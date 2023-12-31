@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2023-07-01"
-source: "https://zh.odat.ch/cc/631.1-121.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/631.1-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23108"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -312,11 +312,11 @@ Der Einkommenssteuer sind nicht unterworfen:
 - d. die Unterstützungen aus öffentlichen oder privaten Mitteln,
 - e. die Leistungen in Erfüllung familienrechtlicher Verpflichtungen, ausgenommen die Unterhaltsbeiträge gemäss § 23 lit. f,
 - f. [^23] der Sold für Militär- und Schutzdienst sowie das Taschengeld für Zivildienst,
-- g. [^26] der Sold der Milizfeuerwehrleute bis zum Betrag von jährlich Fr. 8000 für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt,
+- g. [^26] der Sold der Milizfeuerwehrleute bis zum Betrag von jährlich Fr. 8300 für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt,
 - h. die Zahlung von Genugtuungssummen,
 - i. die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung,
 - j. die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem Bundesgesetz vom 29. September 2017 über Geldspiele (BGS)[^27] zugelassen sind, sofern diese Gewinne nicht aus selbstständiger Erwerbstätigkeit stammen,
-- k. die einzelnen Gewinne bis zum Betrag von 1 Million Franken aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind,
+- k. [^26] die einzelnen Gewinne bis zum Betrag von Fr. 1 033 000 aus der Teilnahme an Grossspielen, die nach dem BGS[^27] zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind,
 - l. die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind,
 - m. die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Art. 1 Abs. 2 Bst. d und e BGS diesem nicht unterstehen, sofern die Grenze von Fr. 1000 nicht überschritten wird.
 
@@ -328,7 +328,7 @@ Zur Ermittlung des Reineinkommens werden von den gesamten steuerbaren Einkünfte
 
 <sup>1</sup> Als Berufskosten werden abgezogen:
 
-- a. die notwendigen Kosten bis zu einem Höchstbetrag von Fr. 5000 für Fahrten zwischen Wohn- und Arbeitsstätte,
+- a. [^26] die notwendigen Kosten bis zu einem Höchstbetrag von Fr. 5200 für Fahrten zwischen Wohn- und Arbeitsstätte,
 - b. die notwendigen Mehrkosten für Verpflegung ausserhalb der Wohnstätte und bei Schichtarbeit,
 - c. die übrigen für die Ausübung des Berufes erforderlichen Kosten; § 31 Abs. 1 lit. k bleibt vorbehalten.
 
@@ -389,26 +389,26 @@ Zur Ermittlung des Reineinkommens werden von den gesamten steuerbaren Einkünfte
 - d. [^23] die gemäss Gesetz, Statut oder Reglement geleisteten Einlagen, Prämien und Beiträge an die Alters-, Hinterlassenen- und Invalidenversicherung und an Einrichtungen der beruflichen Vorsorge,
 - e. Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen Ansprüchen aus anerkannten Formen der gebundenen Selbstvorsorge im Sinn und im Umfang von Art. 82 BVG[^30],
 - f. die Prämien und Beiträge für die Erwerbsersatzordnung, die Arbeitslosenversicherung und die obligatorische Unfallversicherung,
-- g. [^31] die Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und die nicht unter lit. f fallende Unfallversicherung sowie die Zinsen von Sparkapitalien des Steuerpflichtigen und der von ihm unterhaltenen Personen, bis zum Gesamtbetrag von Fr. 5200 für in ungetrennter Ehe lebende Steuerpflichtige und von Fr. 2600 für die übrigen Steuerpflichtigen. Für Steuerpflichtige ohne Beiträge gemäss lit. d und e erhöhen sich diese Abzüge um die Hälfte. Zudem erhöhen sich diese Abzüge um Fr. 1300 für jedes Kind oder jede unterstützungsbedürftige Person, für die der Steuerpflichtige einen Abzug gemäss § 34 Abs. 1 geltend machen kann. Wird bei nicht gemeinsam besteuerten Eltern der Kinderabzug gemäss § 34 Abs. 1 lit. a hälftig aufgeteilt, gilt dies auch für die Erhöhung der Abzüge für jedes Kind um Fr. 1300,
-- h. [^32] die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von Fr. 20 000 für in ungetrennter Ehe lebende Steuerpflichtige und von Fr. 10 000 für die übrigen Steuerpflichtigen an politische Parteien, die
-  - 1. im Parteienregister nach Art. 76 a des Bundesgesetzes vom 17. Dezember 1976 über die politischen Rechte[^33] eingetragen sind,
+- g. [^31] die Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und die nicht unter lit. f fallende Unfallversicherung sowie die Zinsen von Sparkapitalien des Steuerpflichtigen und der von ihm unterhaltenen Personen, bis zum Gesamtbetrag von Fr. 5800 für in ungetrennter Ehe lebende Steuerpflichtige und von Fr. 2900 für die übrigen Steuerpflichtigen. Für Steuerpflichtige ohne Beiträge gemäss lit. d und e erhöhen sich diese Abzüge um die Hälfte. Zudem erhöhen sich diese Abzüge um Fr. 1300 für jedes Kind oder jede unterstützungsbedürftige Person, für die der Steuerpflichtige einen Abzug gemäss § 34 Abs. 1 geltend machen kann. Wird bei nicht gemeinsam besteuerten Eltern der Kinderabzug gemäss § 34 Abs. 1 lit. a hälftig aufgeteilt, gilt dies auch für die Erhöhung der Abzüge für jedes Kind um Fr. 1300,
+- h. [^26] die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von Fr. 20 600 für in ungetrennter Ehe lebende Steuerpflichtige und von Fr. 10 300 für die übrigen Steuerpflichtigen an politische Parteien, die
+  - 1. im Parteienregister nach Art. 76 a des Bundesgesetzes vom 17. Dezember 1976 über die politischen Rechte[^32] eingetragen sind,
 - 2. in einem kantonalen Parlament vertreten sind oder
 - 3. in einem Kanton bei den letzten Wahlen des kantonalen Parlaments mindestens 3 Prozent der Stimmen erreicht haben,
-  - i. [^34] die behinderungsbedingten Kosten des Steuerpflichtigen und der von ihm unterhaltenen Personen mit Behinderungen im Sinne des Behindertengleichstellungsgesetzes vom 13. Dezember 2002, soweit der Steuerpflichtige die Kosten selber trägt,
-  - j. [^35] die nachgewiesenen Kosten, jedoch höchstens Fr. 10 100, für die Drittbetreuung jedes Kindes, das das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen,
-  - k. [^16] die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, bis zum Gesamtbetrag von Fr. 12 000, sofern:
+  - i. [^33] die behinderungsbedingten Kosten des Steuerpflichtigen und der von ihm unterhaltenen Personen mit Behinderungen im Sinne des Behindertengleichstellungsgesetzes vom 13. Dezember 2002, soweit der Steuerpflichtige die Kosten selber trägt,
+  - j. [^34] die nachgewiesenen Kosten, jedoch höchstens Fr. 25 000, für die Drittbetreuung jedes Kindes, das das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen,
+  - k. [^26] die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, bis zum Gesamtbetrag von Fr. 12 400, sofern:
 - 1. ein erster Abschluss auf der Sekundarstufe II vorliegt oder
 - 2. das 20. Lebensjahr vollendet ist und es sich nicht um die Ausbildungskosten bis zum ersten Abschluss auf der Sekundarstufe II handelt.
 
-<sup>2</sup> Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe, werden vom Erwerbseinkommen, das ein Ehegatte unabhängig von Beruf, Geschäft oder Gewerbe des anderen Ehegatten erzielt, Fr. 5900 abgezogen; ein gleicher Abzug ist zulässig bei erheblicher Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des anderen Ehegatten.[^36]
+<sup>2</sup> Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe, werden vom Erwerbseinkommen, das ein Ehegatte unabhängig von Beruf, Geschäft oder Gewerbe des anderen Ehegatten erzielt, Fr. 6100 abgezogen; ein gleicher Abzug ist zulässig bei erheblicher Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des anderen Ehegatten.[^26]
 
-<sup>3</sup> Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, die nicht nach § 24 lit. j–m steuerfrei sind, werden 5 Prozent, jedoch höchstens Fr. 5000, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach § 24 lit. k werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens Fr. 25 000, abgezogen.[^6]
+<sup>3</sup> Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, die nicht nach § 24 lit. j–m steuerfrei sind, werden 5 Prozent, jedoch höchstens Fr. 5200, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach § 24 lit. k werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens Fr. 25 800, abgezogen.[^26]
 
 ###### § 32 b. Von der Höhe des Einkommens abhängige Abzüge
 
 Von den Einkünften werden ferner abgezogen:
 
-- a. [^37] die Krankheits- und Unfallkosten des Steuerpflichtigen und der von ihm unterhaltenen Personen, soweit der Steuerpflichtige die Kosten selber trägt und diese 5 Prozent der um die Aufwendungen gemäss §§ 26–31 verminderten steuerbaren Einkünfte übersteigen,
+- a. [^35] die Krankheits- und Unfallkosten des Steuerpflichtigen und der von ihm unterhaltenen Personen, soweit der Steuerpflichtige die Kosten selber trägt und diese 5 Prozent der um die Aufwendungen gemäss §§ 26–31 verminderten steuerbaren Einkünfte übersteigen,
 - b. [^23] die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an den Bund und seine Anstalten, an Kantone und ihre Anstalten, an Gemeinden und ihre Anstalten und an andere juristische Personen mit Sitz in der Schweiz, die im Hinblick auf öffentliche oder ausschliesslich gemeinnützige Zwecke von der Steuerpflicht befreit sind, wenn die Zuwendungen in der Steuerperiode Fr. 100 erreichen und insgesamt 20 Prozent der um die Aufwendungen gemäss §§ 26–31 verminderten steuerbaren Einkünfte nicht übersteigen.
 
 ###### § 33 6. Nicht abzugsfähige Kosten und Aufwendungen
@@ -416,20 +416,20 @@ Von den Einkünften werden ferner abgezogen:
 Nicht abzugsfähig sind die übrigen Kosten und Aufwendungen, insbesondere:
 
 - a. die Aufwendungen für den Unterhalt des Steuerpflichtigen und seiner Familie sowie der durch die berufliche Stellung des Steuerpflichtigen bedingte Privataufwand,
-- b. . . .[^38]
+- b. . . .[^36]
 - c. die Aufwendungen für Schuldentilgung,
 - d. die Aufwendungen für die Anschaffung, Herstellung oder Wertvermehrung von Vermögensgegenständen,
 - e. Einkommens-, Grundstückgewinn-, Handänderungs- und Vermögenssteuern von Bund, Kantonen und Gemeinden und gleichartige ausländische Steuern.
 
-###### § 34[^39] IV. Sozialabzüge
+###### § 34[^37] IV. Sozialabzüge
 
 <sup>1</sup> Vom Reineinkommen werden für die Steuerberechnung abgezogen:
 
-| a.<sup>[^31]</sup> als Kinderabzug: |  |
+| a.<sup>[^26]</sup> als Kinderabzug: |  |
 |---|---|
-| für minderjährige Kinder unter elterlicher Sorge oder Obhut des Steuerpflichtigen sowie für volljährige Kinder, die in der beruflichen Erstausbildung stehen und deren Unterhalt der Steuerpflichtige zur Hauptsache bestreitet, | je Fr. 9000 |
+| für minderjährige Kinder unter elterlicher Sorge oder Obhut des Steuerpflichtigen sowie für volljährige Kinder, die in der beruflichen Erstausbildung stehen und deren Unterhalt der Steuerpflichtige zur Hauptsache bestreitet, | je Fr. 9300 |
 | Bei nicht gemeinsam besteuerten Eltern wird der Kinderabzug hälftig aufgeteilt, wenn das Kind unter gemeinsamer elterlicher Sorge steht und keine Unterhaltsbeiträge nach § 31 Abs. 1 lit. c für das Kind geltend gemacht werden. |  |
-| b. als Unterstützungsabzug: für erwerbsunfähige oder beschränkt erwerbsfähige Personen, an deren Unterhalt der Steuerpflichtige mindestens in der Höhe des Abzugs beiträgt, | je Fr. 2700 |
+| b.<sup>[^26]</sup> als Unterstützungsabzug: für erwerbsunfähige oder beschränkt erwerbsfähige Personen, an deren Unterhalt der Steuerpflichtige mindestens in der Höhe des Abzugs beiträgt, | je Fr. 2800 |
 
 Der Abzug kann nicht beansprucht werden für den Ehegatten und für Kinder, für die ein Abzug gemäss lit. a oder
 
@@ -439,47 +439,47 @@ Der Abzug kann nicht beansprucht werden für den Ehegatten und für Kinder, für
 
 <sup>3</sup> Bei teilweiser Steuerpflicht werden die Sozialabzüge gemäss Abs. 1 anteilmässig gewährt. Für die Satzbestimmung werden sie voll angerechnet.[^6]
 
-###### § 35[^36] V. Steuerberechnung – 1. Steuertarife
+###### § 35 V. Steuerberechnung – 1. Steuertarife
 
-<sup>1</sup> Die Einkommenssteuer beträgt (Grundtarif):
+<sup>1</sup> Die Einkommenssteuer beträgt (Grundtarif):[^26]
 
-| 0% für die ersten | Fr. 6 700 |
+| 0% für die ersten | Fr. 6 900 |
 |---|---|
-| 2% für die weiteren | Fr. 4 700 |
-| 3% für die weiteren | Fr. 4 700 |
-| 4% für die weiteren | Fr. 7 600 |
-| 5% für die weiteren | Fr. 9 300 |
-| 6% für die weiteren | Fr. 10 700 |
-| 7% für die weiteren | Fr. 12 400 |
-| 8% für die weiteren | Fr. 16 900 |
-| 9% für die weiteren | Fr. 32 500 |
-| 10% für die weiteren | Fr. 32 200 |
-| 11% für die weiteren | Fr. 51 000 |
-| 12% für die weiteren | Fr. 66 200 |
-| 13% für Einkommensteile über | Fr. 254 900 |
+| 2% für die weiteren | Fr. 4 900 |
+| 3% für die weiteren | Fr. 4 800 |
+| 4% für die weiteren | Fr. 7 900 |
+| 5% für die weiteren | Fr. 9 600 |
+| 6% für die weiteren | Fr. 11 000 |
+| 7% für die weiteren | Fr. 12 900 |
+| 8% für die weiteren | Fr. 17 400 |
+| 9% für die weiteren | Fr. 33 600 |
+| 10% für die weiteren | Fr. 33 200 |
+| 11% für die weiteren | Fr. 52 700 |
+| 12% für die weiteren | Fr. 68 400 |
+| 13% für Einkommensteile über | Fr. 263 300 |
 
 <sup>2</sup> Für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und ledige Steuerpflichtige, die mit Kindern im Sinn von § 34 Abs. 1 lit. a zusammenleben, beträgt die Einkommenssteuer (Verheiratetentarif):
 
-| 0% für die ersten |  | Fr. 13 500 |
+| 0% für die ersten |  | Fr. 13 900 |
 |---|---|---|
-| 2% für die weiteren |  | Fr. 6 100 |
-| 3% für die weiteren |  | Fr. 7 700 |
-| 4% für die weiteren |  | Fr. 9 400 |
-| 5% für die weiteren |  | Fr. 10 700 |
-| 6% für die weiteren |  | Fr. 13 900 |
-| 7% für die weiteren |  | Fr. 30 800 |
-| 8% für die weiteren |  | Fr. 30 800 |
-| 9% für die weiteren |  | Fr. 46 400 |
-| 10% für die weiteren |  | Fr. 55 400 |
-| 11% für die weiteren |  | Fr. 60 100 |
-| 12% für die weiteren |  | Fr. 69 300 |
-| 13% für Einkommensteile über |  | Fr. 354 100 |
+| 2% für die weiteren |  | Fr. 6 300 |
+| 3% für die weiteren |  | Fr. 8 000 |
+| 4% für die weiteren |  | Fr. 9 700 |
+| 5% für die weiteren |  | Fr. 11 100 |
+| 6% für die weiteren |  | Fr. 14 300 |
+| 7% für die weiteren |  | Fr. 31 800 |
+| 8% für die weiteren |  | Fr. 31 900 |
+| 9% für die weiteren |  | Fr. 47 900 |
+| 10% für die weiteren |  | Fr. 57 200 |
+| 11% für die weiteren |  | Fr. 62 100 |
+| 12% für die weiteren |  | Fr. 71 600 |
+| 13% für Einkommensteile über |  | Fr. 365 800 |
 
-<sup>2bis</sup> Bei nicht gemeinsam besteuerten Eltern, die mit Kindern unter gemeinsamer elterlicher Sorge zusammenleben und denen der Kinderabzug je zur Hälfte zusteht, hat derjenige Elternteil Anspruch auf den Verheiratetentarif, der aus seinen versteuerten Einkünften den Unterhalt des Kindes zur Hauptsache bestreitet.[^40]
+<sup>2bis</sup> Bei nicht gemeinsam besteuerten Eltern, die mit Kindern unter gemeinsamer elterlicher Sorge zusammenleben und denen der Kinderabzug je zur Hälfte zusteht, hat derjenige Elternteil Anspruch auf den Verheiratetentarif, der aus seinen versteuerten Einkünften den Unterhalt des Kindes zur Hauptsache bestreitet.[^38]
 
 <sup>3</sup> Der Tarif wird nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgelegt.
 
-<sup>4</sup> ...[^41]
+<sup>4</sup> ...[^39]
 
 ###### § 36 2. Sonderfälle – a. Kapitalabfindungen für wiederkehrende Leistungen
 
@@ -487,13 +487,13 @@ Gehören zu den Einkünften Kapitalabfindungen für wiederkehrende Leistungen, w
 
 ###### § 37 b. Kapitalleistungen aus Vorsorge
 
-<sup>1</sup> Kapitalleistungen gemäss § 22 sowie Zahlungen bei Tod und für bleibende körperliche oder gesundheitliche Nachteile werden gesondert zu dem Steuersatz berechnet, der sich ergäbe, wenn anstelle der einmaligen eine jährliche Leistung von einem Zwanzigstel der Kapitalleistung ausgerichtet würde; die einfache Staatssteuer beträgt jedoch mindestens 2 Prozent. Es wird stets eine volle Jahressteuer erhoben.[^42]
+<sup>1</sup> Kapitalleistungen gemäss § 22 sowie Zahlungen bei Tod und für bleibende körperliche oder gesundheitliche Nachteile werden gesondert zu dem Steuersatz berechnet, der sich ergäbe, wenn anstelle der einmaligen eine jährliche Leistung von einem Zwanzigstel der Kapitalleistung ausgerichtet würde; die einfache Staatssteuer beträgt jedoch mindestens 2 Prozent. Es wird stets eine volle Jahressteuer erhoben.[^40]
 
 <sup>2</sup> Die Sozialabzüge gemäss § 34 werden nicht gewährt.
 
 ###### § 37a[^9] VI. Vereinfachtes Abrechnungsverfahren
 
-<sup>1</sup> Für kleine Arbeitsentgelte aus unselbstständiger Erwerbstätigkeit ist die Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge zu einem Satz von 4,5 Prozent zu erheben. Voraussetzung ist, dass Arbeitgeberinnen und Arbeitgeber die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach den Art. 2 und 3 des Bundesgesetzes gegen die Schwarzarbeit vom 17. Juni 2005[^43] entrichten. Damit sind die Einkommenssteuern von Kanton und Gemeinden abgegolten.
+<sup>1</sup> Für kleine Arbeitsentgelte aus unselbstständiger Erwerbstätigkeit ist die Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge zu einem Satz von 4,5 Prozent zu erheben. Voraussetzung ist, dass Arbeitgeberinnen und Arbeitgeber die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach den Art. 2 und 3 des Bundesgesetzes gegen die Schwarzarbeit vom 17. Juni 2005[^41] entrichten. Damit sind die Einkommenssteuern von Kanton und Gemeinden abgegolten.
 
 <sup>2</sup> Die Steuern sind periodisch der zuständigen AHV-Ausgleichskasse abzuliefern. Diese stellt dem Steuerpflichtigen eine Aufstellung oder eine Bestätigung über den Steuerabzug aus. Sie überweist dem kantonalen Steueramt die einkassierten Steuerzahlungen. Die AHV-Ausgleichskasse erhält eine Bezugsprovision. Die Bestimmungen von § 92 Abs. 1 lit. a sowie Abs. 2 und 3 gelten sinngemäss.
 
@@ -525,7 +525,7 @@ Gehören zu den Einkünften Kapitalabfindungen für wiederkehrende Leistungen, w
 
 <sup>3</sup> Der Regierungsrat erlässt die für eine gleichmässige Bewertung von Grundstücken notwendigen Dienstanweisungen. Es kann eine schematische, formelmässige Bewertung vorgesehen werden, wobei jedoch den Qualitätsmerkmalen der Grundstücke, die im Falle der Veräusserung auch den Kaufpreis massgeblich beeinflussen würden, angemessen Rechnung zu tragen ist. Die Formel ist so zu wählen, dass die am oberen Rand der Bandbreite liegenden Schätzungen nicht über dem effektiven Marktwert liegen.[^24]
 
-<sup>4</sup> Führt in Einzelfällen die formelmässige Bewertung dennoch zu einem höheren Vermögenssteuerwert, ist eine individuelle Schätzung vorzunehmen und dabei ein Wert von 90 Prozent des effektiven Marktwertes anzustreben.[^44]
+<sup>4</sup> Führt in Einzelfällen die formelmässige Bewertung dennoch zu einem höheren Vermögenssteuerwert, ist eine individuelle Schätzung vorzunehmen und dabei ein Wert von 90 Prozent des effektiven Marktwertes anzustreben.[^42]
 
 ###### § 39a[^17] III. Mitarbeiterbeteiligungen
 
@@ -546,7 +546,7 @@ Wird ein Grundstück, das zum Ertragswert bewertet wurde, ganz oder teilweise ve
 Die ergänzende Vermögenssteuer wird aufgeschoben bei:
 
 - a. Eigentumswechsel durch Erbgang (Erbfolge, Erbteilung, Vermächtnis), Erbvorbezug oder Schenkung,
-- b. [^14] Handänderungen unter Ehegatten im Zusammenhang mit dem Güterrecht sowie zur Abgeltung ausserordentlicher Beiträge eines Ehegatten an den Unterhalt der Familie (Art. 165 ZGB[^45]) und scheidungsrechtlicher Ansprüche, sofern beide Ehegatten einverstanden sind,
+- b. [^14] Handänderungen unter Ehegatten im Zusammenhang mit dem Güterrecht sowie zur Abgeltung ausserordentlicher Beiträge eines Ehegatten an den Unterhalt der Familie (Art. 165 ZGB[^43]) und scheidungsrechtlicher Ansprüche, sofern beide Ehegatten einverstanden sind,
 - c. Landumlegungen zwecks Güterzusammenlegung, Quartierplanung, Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen sowie bei Landumlegungen im Enteignungsverfahren oder angesichts drohender Enteignung,
 - d. vollständiger oder teilweiser Veräusserung eines land- oder forstwirtschaftlichen Grundstücks, soweit der Erlös innert angemessener Frist zum Erwerb eines selbst bewirtschafteten Ersatzgrundstückes oder zur Verbesserung der eigenen, selbstbewirtschafteten land- oder forstwirtschaftlichen Grundstücke im Kanton verwendet wird.
 
@@ -562,7 +562,7 @@ Die ergänzende Vermögenssteuer wird aufgeschoben bei:
 
 Die ergänzende Vermögenssteuer wird in einem besonderen, vom ordentlichen Einschätzungsverfahren unabhängigen Verfahren festgesetzt.
 
-###### § 45[^31] VI. Lebens- und Rentenversicherungen
+###### § 45[^44] VI. Lebens- und Rentenversicherungen
 
 Lebensversicherungen unterliegen der Vermögenssteuer mit ihrem Rückkaufswert. Ihnen gleichgestellt sind rückkaufsfähige Rentenversicherungen.
 
@@ -572,33 +572,34 @@ Schulden, für die der Steuerpflichtige allein haftet, werden voll abgezogen; an
 
 *VIII. Steuertarif*
 
-| § 47.<sup>[^36]</sup> 0‰ | <sup>1</sup>Die Vermögenssteuer für die ersten | beträgt (Grundtarif): Fr. 77 000 |
+| § 47. | <sup>1</sup>Die Vermögenssteuer beträgt (Grundtarif):<sup>[^26]</sup> |  |
 |---|---|---|
-| ½‰ | für die weiteren | Fr. 231 000 |
-| 1‰ | für die weiteren | Fr. 386 000 |
-| 1½‰ | für die weiteren | Fr. 616 000 |
-| 2‰ | für die weiteren | Fr. 925 000 |
-| 2½‰ | für die weiteren | Fr. 923 000 |
-| 3‰ | für Vermögensteile über | Fr. 3 158 000 |
+| 0‰ | für die ersten | Fr. 80 000 |
+| ½‰ | für die weiteren | Fr. 238 000 |
+| 1‰ | für die weiteren | Fr. 399 000 |
+| 1½‰ | für die weiteren | Fr. 636 000 |
+| 2‰ | für die weiteren | Fr. 956 000 |
+| 2½‰ | für die weiteren | Fr. 953 000 |
+| 3‰ | für Vermögensteile über | Fr. 3 262 000 |
 
 <sup>2</sup> Für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und ledige Steuerpflichtige, die mit Kindern im Sinn von § 34 Abs. 1 lit. a zusammenleben, beträgt die Vermögenssteuer (Verheiratetentarif):
 
-| 0‰ | für die ersten | Fr. 154 000 |
+| 0‰ | für die ersten | Fr. 159 000 |
 |---|---|---|
-| ½‰ | für die weiteren | Fr. 231 000 |
-| 1‰ | für die weiteren | Fr. 385 000 |
-| 1½‰ | für die weiteren | Fr. 616 000 |
-| 2‰ | für die weiteren | Fr. 925 000 |
-| 2½‰ | für die weiteren | Fr. 924 000 |
-| 3‰ | für Vermögensteile über | Fr. 3 235 000 |
+| ½‰ | für die weiteren | Fr. 239 000 |
+| 1‰ | für die weiteren | Fr. 397 000 |
+| 1½‰ | für die weiteren | Fr. 637 000 |
+| 2‰ | für die weiteren | Fr. 955 000 |
+| 2½‰ | für die weiteren | Fr. 955 000 |
+| 3‰ | für Vermögensteile über | Fr. 3 342 000 |
 
-<sup>2bis</sup> Bei nicht gemeinsam besteuerten Eltern, die mit Kindern unter gemeinsamer elterlicher Sorge zusammenleben und denen der Kinderabzug je zur Hälfte zusteht, hat derjenige Elternteil Anspruch auf den Verheiratetentarif, der den Unterhalt des Kindes aus seinen versteuerten Einkünften zur Hauptsache bestreitet.[^40]
+<sup>2bis</sup> Bei nicht gemeinsam besteuerten Eltern, die mit Kindern unter gemeinsamer elterlicher Sorge zusammenleben und denen der Kinderabzug je zur Hälfte zusteht, hat derjenige Elternteil Anspruch auf den Verheiratetentarif, der den Unterhalt des Kindes aus seinen versteuerten Einkünften zur Hauptsache bestreitet.[^38]
 
 <sup>3</sup> Der Tarif wird nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgelegt.
 
 ### D. Ausgleich der kalten Progression
 
-###### § 48[^46] Ausgleich der kalten Progression
+###### § 48[^45] Ausgleich der kalten Progression
 
 <sup>1</sup> Die Folgen der kalten Progression werden durch gleichmässige Anpassung der allgemeinen Abzüge gemäss § 31, der Sozialabzüge gemäss § 34 und der Tarifstufen gemäss §§ 35 und 47 ausgeglichen. Die Beträge sind auf- oder abzurunden.
 
@@ -638,7 +639,7 @@ Schulden, für die der Steuerpflichtige allein haftet, werden voll abgezogen; an
 
 <sup>1</sup> Steuerpflichtige werden erstmals für die Steuerperiode, in der sie volljährig werden, selbstständig eingeschätzt. Vorbehalten bleibt eine selbstständige Einschätzung, soweit sie ein Erwerbseinkommen erzielen oder nicht unter elterlicher Sorge stehen.[^8]
 
-<sup>2</sup> Bei Heirat werden die Ehegatten für die ganze Steuerperiode gemeinsam besteuert.[^47]
+<sup>2</sup> Bei Heirat werden die Ehegatten für die ganze Steuerperiode gemeinsam besteuert.[^46]
 
 <sup>3</sup> Bei Scheidung und bei rechtlicher oder tatsächlicher Trennung wird jeder Ehegatte für die ganze Steuerperiode getrennt besteuert.
 
@@ -722,7 +723,7 @@ Von der Steuerpflicht sind befreit:
 
 - a. der Bund und seine Anstalten nach Massgabe des Bundesrechts,
 - b. der Kanton und seine Anstalten,
-- c. [^48][^49] die von der Verfassung[^50] anerkannten kirchlichen Körperschaften sowie die von der Verfassung[^50] anerkannten jüdischen Gemeinden,
+- c. [^47][^48] die von der Verfassung[^49] anerkannten kirchlichen Körperschaften sowie die von der Verfassung[^49] anerkannten jüdischen Gemeinden,
 - d. die zürcherischen Gemeinden und ihre Anstalten,
 - e. die Einrichtungen der beruflichen Vorsorge von Unternehmen mit Wohnsitz, Sitz oder Betriebsstätte in der Schweiz und von ihnen nahestehenden Unternehmen, sofern die Mittel der Einrichtung dauernd und ausschliesslich der Personalvorsorge dienen,
 - f. die inländischen Sozialversicherungs- und Ausgleichskassen, insbesondere Arbeitslosen-, Krankenversicherungs-, Alters-, Invaliden- und Hinterlassenenversicherungskassen, mit Ausnahme der konzessionierten Versicherungsgesellschaften,
@@ -731,7 +732,7 @@ Von der Steuerpflicht sind befreit:
 - i. die juristischen Personen, die kantonal oder gesamtschweizerisch Kultuszwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind,
 - j. die ausländischen Staaten für ihre ausschliesslich dem unmittelbaren Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Liegenschaften, unter Vorbehalt des Gegenrechts,
 - k. [^9] die kollektiven Kapitalanlagen mit direktem Grundbesitz, sofern deren Anleger ausschliesslich steuerbefreite Einrichtungen der beruflichen Vorsorge nach lit. e oder steuerbefreite inländische Sozialversicherungs- und Ausgleichskassen nach lit. f sind,
-- l. [^26] vom Bund konzessionierte Verkehrs- und Infrastrukturunternehmen, die für diese Tätigkeit Abgeltungen erhalten oder aufgrund ihrer Konzession einen ganzjährigen Betrieb von nationaler Bedeutung aufrechterhalten müssen; die Steuerbefreiung erstreckt sich auch auf Gewinne aus der konzessionierten Tätigkeit, die frei verfügbar sind; von der Steuerbefreiung ausgenommen sind jedoch Nebenbetriebe und Liegenschaften, die keine notwendige Beziehung zur konzessionierten Tätigkeit haben.
+- l. [^50] vom Bund konzessionierte Verkehrs- und Infrastrukturunternehmen, die für diese Tätigkeit Abgeltungen erhalten oder aufgrund ihrer Konzession einen ganzjährigen Betrieb von nationaler Bedeutung aufrechterhalten müssen; die Steuerbefreiung erstreckt sich auch auf Gewinne aus der konzessionierten Tätigkeit, die frei verfügbar sind; von der Steuerbefreiung ausgenommen sind jedoch Nebenbetriebe und Liegenschaften, die keine notwendige Beziehung zur konzessionierten Tätigkeit haben.
 
 ###### § 62 VI. Steuererleichterungen für Unternehmen
 
@@ -950,7 +951,7 @@ Die Gewinnsteuer der Kapitalgesellschaften und Genossenschaften beträgt 7 Proze
 
 <sup>4</sup> Transaktionen, die im Konzern eine ungerechtfertigte Steuerersparnis bewirken, führen zu einer Berichtigung des steuerbaren Reingewinns oder zu einer Kürzung der Ermässigung. Eine ungerechtfertigte Steuerersparnis liegt vor, wenn Kapitalgewinne und Kapitalverluste oder Abschreibungen auf Beteiligungen in kausalem Zusammenhang stehen.
 
-§§ 73–75.[^41]
+§§ 73–75.[^39]
 
 ###### § 76 6. Vereine, Stiftungen und übrige juristische Personen
 
@@ -1247,7 +1248,7 @@ Erfolgt keine nachträgliche ordentliche Veranlagung nach §§ 101 a und 101 b, 
 
 <sup>2</sup> Die Gemeindesteuerämter sind verpflichtet, bei der Einschätzung mitzuwirken. Die Finanzdirektion erlässt Weisungen, in welchen Fällen die Gemeindesteuerämter in Vertretung des kantonalen Steueramtes zur Einschätzung berechtigt und verpflichtet sind.
 
-###### § 108[^47] III. Einschätzungsgemeinde – 1. Bei Besteuerung im ordentlichen Verfahren
+###### § 108[^46] III. Einschätzungsgemeinde – 1. Bei Besteuerung im ordentlichen Verfahren
 
 <sup>1</sup> Die Einschätzung erfolgt in der Gemeinde, in welcher der Steuerpflichtige am Ende der Steuerperiode oder der Steuerpflicht seinen steuerrechtlichen Wohnsitz oder Aufenthalt, seinen Sitz oder seine tatsächliche Verwaltung hat. Vorbehalten bleibt § 190 Abs. 2.
 
@@ -1989,7 +1990,7 @@ Die Gemeinden setzen jedes Kalenderjahr den Steuerfuss in Prozenten der einfache
 
 <sup>2</sup> Die für die Staatssteuern getroffenen Entscheide über Bestand und Umfang der Steuerpflicht gelten auch für die Gemeindesteuern.
 
-###### § 190[^47] b. Bei Verlegung des Wohnsitzes oder Sitzes
+###### § 190[^46] b. Bei Verlegung des Wohnsitzes oder Sitzes
 
 <sup>1</sup> Verlegt ein Steuerpflichtiger seinen steuerrechtlichen Wohnsitz oder seinen Sitz in eine andere zürcherische Gemeinde, kommt die Steuerhoheit für die laufende Steuerperiode der Zuzugsgemeinde zu.
 
@@ -2051,7 +2052,7 @@ Die Personalsteuer beträgt Fr. 24.
 
 ###### § 201 II. Kirchensteuer – 1. Steuerpflicht – a. Im Allgemeinen
 
-<sup>1</sup> Die Kirchgemeinden der kantonalen kirchlichen Körperschaften können nach Massgabe dieses Gesetzes Steuern erheben.[^49]
+<sup>1</sup> Die Kirchgemeinden der kantonalen kirchlichen Körperschaften können nach Massgabe dieses Gesetzes Steuern erheben.[^48]
 
 <sup>2</sup> Juristische Personen, welche konfessionelle Zwecke verfolgen, haben die Kirchensteuer nur der Kirchgemeinde dieser Konfession zu entrichten.
 
@@ -2061,7 +2062,7 @@ Die Personalsteuer beträgt Fr. 24.
 
 <sup>2</sup> Gehört nur ein Ehegatte der Konfession einer staatlich anerkannten Kirchgemeinde an, wird die Kirchensteuer zur Hälfte erhoben.
 
-###### § 203[^49] c. Besteuerung juristischer Personen durch mehrere Kirchgemeinden
+###### § 203[^48] c. Besteuerung juristischer Personen durch mehrere Kirchgemeinden
 
 <sup>1</sup> Bestehen im gleichen Gebiet Kirchgemeinden der kantonalen kirchlichen Körperschaften mit verschiedenen Konfessionen, erheben sie die Kirchensteuer von juristischen Personen anteilmässig, soweit diese nicht konfessionelle oder religiöse Zwecke verfolgen.
 
@@ -2150,7 +2151,7 @@ Das Recht, eine Beschwerde über einen Grundstückgewinnsteuerentscheid des Verw
 <sup>3</sup> Die Grundstückgewinnsteuer wird aufgeschoben bei:
 
 - a. Eigentumswechsel durch Erbgang (Erbfolge, Erbteilung, Vermächtnis), Erbvorbezug oder Schenkung,
-- b. [^14] Handänderungen unter Ehegatten im Zusammenhang mit dem Güterrecht sowie zur Abgeltung ausserordentlicher Beiträge eines Ehegatten an den Unterhalt der Familie (Art. 165 ZGB[^45]) und scheidungsrechtlicher Ansprüche, sofern beide Ehegatten einverstanden sind,
+- b. [^14] Handänderungen unter Ehegatten im Zusammenhang mit dem Güterrecht sowie zur Abgeltung ausserordentlicher Beiträge eines Ehegatten an den Unterhalt der Familie (Art. 165 ZGB[^43]) und scheidungsrechtlicher Ansprüche, sofern beide Ehegatten einverstanden sind,
 - c. Landumlegungen zwecks Güterzusammenlegung, Quartierplanung, Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen sowie bei Landumlegungen im Enteignungsverfahren oder angesichts drohender Enteignung,
 - d. [^20] Umstrukturierungen im Sinne der §§ 19 Abs. 1 sowie 67 Abs. 1 und 3. Vorbehalten bleibt eine nachträgliche Erhebung der Grundstückgewinnsteuer im Nachsteuerverfahren nach den §§ 160–162 in Verbindung mit § 206, wenn die Voraussetzungen gemäss §§ 19 Abs. 2 sowie 67 Abs. 2 und 4 erfüllt sind,
 - e. und
@@ -2169,8 +2170,8 @@ Von der Grundstückgewinnsteuer befreit sind nur Gewinne bei Handänderungen an 
 
 - a. des Bundes und seiner Anstalten nach Massgabe des Bundesrechts,
 - b. des Kantons und seiner Anstalten, der zürcherischen Gemeinden und ihrer Anstalten sowie der Zweckverbände von Gemeinden im Sinn des Gemeinderechts, sofern die Grundstücke unmittelbar öffentlichen oder gemeinnützigen Zwecken oder Kultuszwecken gedient haben,
-- c. [^87][^49] von ausländischen Staaten im Rahmen von § 61 lit. j,
-- d. [^26] der vom Bund konzessionierten Verkehrs- und Infrastrukturunternehmen gemäss § 61 lit. l, insoweit die Gewinne in einem Zeitraum anfielen, während dessen die Grundstücke eine notwendige Beziehung zur konzessionierten Tätigkeit hatten.
+- c. [^87][^48] von ausländischen Staaten im Rahmen von § 61 lit. j,
+- d. [^50] der vom Bund konzessionierten Verkehrs- und Infrastrukturunternehmen gemäss § 61 lit. l, insoweit die Gewinne in einem Zeitraum anfielen, während dessen die Grundstücke eine notwendige Beziehung zur konzessionierten Tätigkeit hatten.
 
 ###### § 219 IV. Steuerobjekt – 1. Grundstückgewinn
 
@@ -2272,7 +2273,7 @@ von weniger als 2 Jahren um 25 Prozent.
 | vollen 19 Jahren um | 47% |
 | vollen 20 Jahren und mehr um | 50% |
 
-<sup>4</sup> Als anrechenbare Besitzesdauer gilt bei Grundstücken der vom Bund konzessionierten Verkehrs- und Infrastrukturunternehmen der Zeitraum, während dessen die Grundstücke keine notwendige Beziehung zur konzessionierten Tätigkeit hatten.[^26]
+<sup>4</sup> Als anrechenbare Besitzesdauer gilt bei Grundstücken der vom Bund konzessionierten Verkehrs- und Infrastrukturunternehmen der Zeitraum, während dessen die Grundstücke keine notwendige Beziehung zur konzessionierten Tätigkeit hatten.[^50]
 
 <sup>5</sup> Grundstückgewinne unter Fr. 5000 werden nicht besteuert.
 
@@ -2784,31 +2785,31 @@ Das aktuelle Präsidium und Vizepräsidium des Steuerrekursgerichts bleibt im Am
 [^23]: Fassung gemäss G vom 5. November 2007 (OS 63, 65; ABl 2007, 14). In Kraft seit 1. Januar 2008.
 [^24]: Fassung gemäss G vom 8. Januar 2001 (OS 56, 517). In Kraft seit 1. Januar 2003 (OS 57, 276).
 [^25]: Aufgehoben durch G vom 17. August 2020 (OS 75, 593; ABl 2019-05-31). In Kraft seit 1. Januar 2021.
-[^26]: Eingefügt durch G vom 28. Oktober 2013 (OS 69, 294; ABl 2012-10-12). In Kraft seit 1. Januar 2015.
+[^26]: Fassung gemäss V über den Ausgleich der kalten Progression bei der Einkommens- und Vermögenssteuer ab 1. Januar 2024 vom 28. Juni 2023 (OS 78, 319; ABl 2023-07-21). In Kraft seit 1. Januar 2024.
 [^27]: SR 935.51.
 [^28]: Fassung gemäss G vom 24. April 2017 (OS 72, 547; ABl 2016-07-08). In Kraft seit 1. Januar 2018.
 [^29]: Fassung gemäss G vom 5. Mai 2014 (OS 69, 406; ABl 2013-03-08). In Kraft seit 1. Januar 2015.
 [^30]: SR 831.40.
-[^31]: Fassung gemäss G vom 5. Mai 2014 (OS 69, 403; ABl 2013-05-17). In Kraft seit 1. Januar 2015.
-[^32]: Fassung gemäss G vom 4. Juli 2011 (OS 66, 832; ABl 2010, 1468). In Kraft seit 1. Januar 2012.
-[^33]: SR 161.1.
-[^34]: Eingefügt durch G vom 13. Dezember 2004 (OS 60, 137; ABl 2004, 505). In Kraft seit 1. Januar 2005.
-[^35]: Eingefügt durch G vom 17. September 2012 (OS 68, 42; ABl 2012, 327). In Kraft seit 1. Januar 2013.
-[^36]: Fassung gemäss V über den Ausgleich der kalten Progression bei der Einkommens- und Vermögenssteuer ab 1. Januar 2012 vom 22. Juni 2011 (OS 66, 508; ABl 2011, 1912). In Kraft seit 1. Januar 2012.
-[^37]: Fassung gemäss G vom 13. Dezember 2004 (OS 60, 137; ABl 2004, 505). In Kraft seit 1. Januar 2005.
-[^38]: Aufgehoben durch G vom 8. Dezember 2014 (OS 70, 249; ABl 2014-06-06). In Kraft seit 1. Januar 2016.
-[^39]: Fassung gemäss G vom 17. September 2012 (OS 68, 42; ABl 2012, 327). In Kraft seit 1. Januar 2013.
-[^40]: Eingefügt durch G vom 5. Mai 2014 (OS 69, 403; ABl 2013-05-17). In Kraft seit 1. Januar 2015.
-[^41]: Aufgehoben durch G vom 1. April 2019 (OS 74, 535; ABl 2018-09-28). In Kraft seit 1. Januar 2020.
-[^42]: Fassung gemäss G vom 14. Dezember 2020 (OS 76, 189; ABl 2020-05-15). In Kraft seit 1. Januar 2022.
-[^43]: SR 822.41.
-[^44]: Eingefügt durch G vom 8. Januar 2001 (OS 56, 517). In Kraft seit 1. Januar 2003 (OS 57, 276).
-[^45]: SR 210.
-[^46]: Fassung gemäss G vom 17. September 2012 (OS 68, 46; ABl 2011, 3254). In Kraft seit 1. Januar 2013.
-[^47]: Fassung gemäss G vom 19. Oktober 2015 (OS 71, 175; ABl 2015-01-09). In Kraft seit 1. Januar 2017.
-[^48]: Eingefügt durch G über die anerkannten jüdischen Gemeinden vom 9. Juli 2007 (OS 62, 476; ABl 2006, 634). In Kraft seit 1. Januar 2008.
-[^49]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
-[^50]: LS 101.
+[^31]: Fassung gemäss G vom 16. Mai 2022 (OS 78, 133; ABl 2021-04-27). In Kraft seit 1. Januar 2024.
+[^32]: SR 161.1.
+[^33]: Eingefügt durch G vom 13. Dezember 2004 (OS 60, 137; ABl 2004, 505). In Kraft seit 1. Januar 2005.
+[^34]: Fassung gemäss G vom 21. August 2023 (OS 78, 484; ABl 2022-08-26). In Kraft seit 1. Januar 2024.
+[^35]: Fassung gemäss G vom 13. Dezember 2004 (OS 60, 137; ABl 2004, 505). In Kraft seit 1. Januar 2005.
+[^36]: Aufgehoben durch G vom 8. Dezember 2014 (OS 70, 249; ABl 2014-06-06). In Kraft seit 1. Januar 2016.
+[^37]: Fassung gemäss G vom 17. September 2012 (OS 68, 42; ABl 2012, 327). In Kraft seit 1. Januar 2013.
+[^38]: Eingefügt durch G vom 5. Mai 2014 (OS 69, 403; ABl 2013-05-17). In Kraft seit 1. Januar 2015.
+[^39]: Aufgehoben durch G vom 1. April 2019 (OS 74, 535; ABl 2018-09-28). In Kraft seit 1. Januar 2020.
+[^40]: Fassung gemäss G vom 14. Dezember 2020 (OS 76, 189; ABl 2020-05-15). In Kraft seit 1. Januar 2022.
+[^41]: SR 822.41.
+[^42]: Eingefügt durch G vom 8. Januar 2001 (OS 56, 517). In Kraft seit 1. Januar 2003 (OS 57, 276).
+[^43]: SR 210.
+[^44]: Fassung gemäss G vom 5. Mai 2014 (OS 69, 403; ABl 2013-05-17). In Kraft seit 1. Januar 2015.
+[^45]: Fassung gemäss G vom 17. September 2012 (OS 68, 46; ABl 2011, 3254). In Kraft seit 1. Januar 2013.
+[^46]: Fassung gemäss G vom 19. Oktober 2015 (OS 71, 175; ABl 2015-01-09). In Kraft seit 1. Januar 2017.
+[^47]: Eingefügt durch G über die anerkannten jüdischen Gemeinden vom 9. Juli 2007 (OS 62, 476; ABl 2006, 634). In Kraft seit 1. Januar 2008.
+[^48]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
+[^49]: LS 101.
+[^50]: Eingefügt durch G vom 28. Oktober 2013 (OS 69, 294; ABl 2012-10-12). In Kraft seit 1. Januar 2015.
 [^51]: SR 0.232.142.2.
 [^52]: SR 232.14.
 [^53]: SR 231.2.
@@ -2860,9 +2861,12 @@ Das aktuelle Präsidium und Vizepräsidium des Steuerrekursgerichts bleibt im Am
 [^99]: Eingefügt durch G vom 1. April 2019 (OS 74, 535; ABl 2018-09-28). In Kraft seit 1. Januar 2021.
 [^100]: Eingefügt durch G vom 9. Juli 2007 (OS 63, 7; ABl 2007, 465). In Kraft seit 1. Januar 2008.
 [^101]: Fassung gemäss G vom 7. Juni 2010 (OS 65, 632; ABl 2009, 716). In Kraft seit 1. Januar 2011.
-[^102]: Fassung gemäss G vom 17. September 2012 (OS 68, 44; ABl 2012-07-06). In Kraft seit 1. Januar 2013.
-[^103]: Eingefügt durch G vom 9. Dezember 2013 (OS 69, 296; ABl 2013-02-08). In Kraft seit 1. Januar 2015.
-[^104]: Fassung gemäss G vom 9. Dezember 2013 (OS 69, 296; ABl 2013-02-08). In Kraft seit 1. Januar 2015.
-[^105]: Fassung gemäss G vom 20. Oktober 2014 (OS 70, 94; ABl 2014-03-21). In Kraft seit 1. Januar 2016.
-[^106]: Fassung gemäss G vom 8. Dezember 2014 (OS 70, 249; ABl 2014-06-06). In Kraft seit 1. Januar 2016.
-[^107]: Fassung gemäss G vom 12. Dezember 2016 (OS 72, 421; ABl 2017-04-21). In Kraft seit 1. Januar 2018.
+[^102]: Fassung gemäss V über den Ausgleich der kalten Progression bei der Einkommens- und Vermögenssteuer ab 1. Januar 2012 vom 22. Juni 2011 (OS 66, 508; ABl 2011, 1912). In Kraft seit 1. Januar 2012.
+[^103]: Fassung gemäss G vom 4. Juli 2011 (OS 66, 832; ABl 2010, 1468). In Kraft seit 1. Januar 2012.
+[^104]: Eingefügt durch G vom 17. September 2012 (OS 68, 42; ABl 2012, 327). In Kraft seit 1. Januar 2013.
+[^105]: Fassung gemäss G vom 17. September 2012 (OS 68, 44; ABl 2012-07-06). In Kraft seit 1. Januar 2013.
+[^106]: Eingefügt durch G vom 9. Dezember 2013 (OS 69, 296; ABl 2013-02-08). In Kraft seit 1. Januar 2015.
+[^107]: Fassung gemäss G vom 9. Dezember 2013 (OS 69, 296; ABl 2013-02-08). In Kraft seit 1. Januar 2015.
+[^108]: Fassung gemäss G vom 20. Oktober 2014 (OS 70, 94; ABl 2014-03-21). In Kraft seit 1. Januar 2016.
+[^109]: Fassung gemäss G vom 8. Dezember 2014 (OS 70, 249; ABl 2014-06-06). In Kraft seit 1. Januar 2016.
+[^110]: Fassung gemäss G vom 12. Dezember 2016 (OS 72, 421; ABl 2017-04-21). In Kraft seit 1. Januar 2018.
