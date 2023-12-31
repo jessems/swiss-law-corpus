@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/1028"
 title: "Ordonnance du 18 novembre 2020 sur les redevances et émoluments dans le domaine des télécommunications (OREDT)"
 short: "OREDT"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1028/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-1028-20220101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1028/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-1028-20240101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les redevances et émoluments dans le domaine <br>des téléc
 
 (OREDT)
 
-du 18 novembre 2020 (Etat le 1<sup>er</sup> janvier 2022)
+du 18 novembre 2020 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -199,16 +199,11 @@ Le coefficient de territoire pour les concessions nationales est de 42 000. Pour
 | 4800 | – | 4999 | 73,1 |
 | 5000 et plus | 80,0 |  |  |
 
-###### Art. 11 Radiocommunications fixes par satellite
+###### Art. 11 Stations terrestres de communication par satellite: Principe[^4]
 
-<sup>1</sup>
+<sup>1</sup> …[^5]
 
-Sont réputées liaisons fixes par satellite:
-
-- a. la liaison menant, sur la même fréquence, d’une station spatiale vers une ou plusieurs stations terriennes;
-- b. la liaison menant, sur la même fréquence, d’une ou plusieurs stations terriennes vers une station spatiale.
-
-<sup>2</sup> La redevance annuelle de concession de radiocommunication pour une liaison fixe par satellite se calcule en multipliant le prix de base pour les fréquences par le coefficient de gamme de fréquences, le coefficient de largeur de bande et le coefficient de territoire.
+<sup>2</sup> La redevance annuelle de concession de radiocommunication pour une station terrestre de communication par satellite se calcule en multipliant le prix de base pour les fréquences par le coefficient de gamme de fréquences, le coefficient de largeur de bande et le coefficient de territoire.[^6]
 
 <sup>3</sup> Le prix de base pour les fréquences s’élève à 2 francs.
 
@@ -221,7 +216,7 @@ Sont réputées liaisons fixes par satellite:
 | de 20 à moins de 30 GHz | 1,0 |
 | 30 GHz et plus | 0,25 |
 
-<sup>5</sup> Le coefficient de largeur de bande se calcule en divisant la largeur de bande attribuée par 25 kHz. Pour les installations à plusieurs canaux, la largeur de bande correspond à la somme des largeurs de bande des différents canaux.
+<sup>5</sup> Le coefficient de largeur de bande se calcule en divisant la largeur de bande attribuée par 1 MHz. Pour les installations à plusieurs canaux, la largeur de bande correspond à la somme des largeurs de bande des différents canaux.[^7]
 
 <sup>6</sup> Le coefficient de territoire se détermine comme suit:
 
@@ -231,9 +226,34 @@ Sont réputées liaisons fixes par satellite:
 | Orbite géostationnaire virtuelle | 0,1 |
 | Orbite non géostationnaire | 1,0 |
 
-###### Art. 12 Radiocommunications mobiles par satellite
+###### Art. 11a[^8] Stations terrestres de communication par satellite: reportages par radiocommunication
 
-<sup>1</sup> La redevance annuelle de concession de radiocommunication pour les radiocommunications mobiles par satellite se calcule en multipliant le prix de base pour les fréquences par le coefficient de gamme de fréquences, le coefficient de largeur de bande et le coefficient de classe de fréquences.
+<sup>1</sup> La redevance annuelle de concession de radiocommunication pour une station terrestre de communication par satellite destinée aux reportages par radiocommunication (*Satellite News Gathering*) se calcule en multipliant le prix de base pour les fréquences par le coefficient de gamme de fréquences, le coefficient de largeur de bande et le coefficient de territoire.
+
+<sup>2</sup> Le prix de base pour les fréquences s’élève à 1 franc.
+
+<sup>3</sup> Le coefficient de gamme de fréquences se détermine comme suit:
+
+| Gamme de fréquences | Coefficient |
+|---|---|
+| 3 à moins de 10 GHz | 1,5 |
+| 10 à moins de 20 GHz | 3,0 |
+| 20 à moins de 30 GHz | 1,0 |
+| 30 GHz et plus | 0,25 |
+
+<sup>4</sup> Le coefficient de largeur de bande se calcule en divisant la largeur de bande attribuée par 1 MHz. Pour les installations à plusieurs canaux, la largeur de bande correspond à la somme des largeurs de bande des différents canaux.
+
+<sup>5</sup> Le coefficient de territoire se détermine comme suit:
+
+| Orbite | Coefficient |
+|---|---|
+| Orbite géostationnaire | 0,05 |
+| Orbite géostationnaire virtuelle | 0,1 |
+| Orbite non géostationnaire | 1,0 |
+
+###### Art. 12 Réseaux de communication par satellite[^9]
+
+<sup>1</sup> La redevance annuelle de concession de radiocommunication pour les réseaux de communication par satellite se calcule en multipliant le prix de base pour les fréquences par le coefficient de gamme de fréquences, le coefficient largeur de bande et le coefficient de classe de fréquences.[^10]
 
 <sup>2</sup> Le prix de base pour les fréquences s’élève à 15 francs.
 
@@ -247,7 +267,7 @@ Sont réputées liaisons fixes par satellite:
 | de 15 à moins de 40 GHz | 1,4 |
 | 40 GHz et plus | 1,0 |
 
-<sup>4</sup> Le coefficient de largeur de bande se calcule en divisant la largeur de bande attribuée par 25 kHz.
+<sup>4</sup> Le coefficient de largeur de bande se calcule en divisant la largeur de bande attribuée par 1 MHz.[^11]
 
 <sup>5</sup>
 
@@ -284,13 +304,13 @@ Le coefficient de classe de fréquences se détermine comme suit:
 | avec 11 à 30 appareils | 0,7 |
 | avec 1 à 10 appareils | 0,2 |
 
-<sup>6</sup> La redevance annuelle de concession de radiocommunication pour les radiocommunications mobiles terrestres de la classe de fréquences B s’élève à 48 francs.
+<sup>6</sup> La redevance annuelle de concession de radiocommunication pour la radiocommunication mobile terrestre de la classe de fréquences B s’élève à 48 francs par tranche entamée de 1 MHz de largeur de bande attribuée.[^12]
 
 <sup>7</sup> La redevance de concession de radiocommunication pour les caméras sans fil utilisées comme installations auxiliaires à la radiodiffusion pour l’information par voie électronique est régie par l’art. 9, al. 2 à 6.
 
 ###### Art. 14 Transmission numérique de données à sens unique dans le domaine VHF/UHF
 
-<sup>1</sup> La redevance annuelle de concession de radiocommunication pour la transmission numérique de données à sens unique dans le domaine VHF/UHF au sens de l’art. 1, al. 2, des directives du 22 décembre 2010 sur les fréquences de radiodiffusion[^4] se calcule en multipliant le prix de base pour les fréquences par le coefficient de largeur de bande et le coefficient de territoire.
+<sup>1</sup> La redevance annuelle de concession de radiocommunication pour la transmission numérique de données à sens unique dans le domaine VHF/UHF au sens de l’art. 1, al. 2, des directives du 22 décembre 2010 sur les fréquences de radiodiffusion[^13] se calcule en multipliant le prix de base pour les fréquences par le coefficient de largeur de bande et le coefficient de territoire.
 
 <sup>2</sup> Le prix de base pour les fréquences s’élève à 5200 francs.
 
@@ -332,16 +352,16 @@ La redevance annuelle de concession de radiocommunication pour les radars terres
 
 Sont réputées entreprises de transports publics au sens de l’art. 39, al. 5, let. b, LTC:
 
-- a. les entreprises de transport qui sont régies par la loi fédérale du 20 mars 2009 sur le transport des voyageurs[^5] et qui disposent d’une concession fédérale ou d’une autorisation cantonale pour transporter des voyageurs;
-- b. les entreprises de transport aérien qui disposent de l’autorisation d’exploitation requise à l’art. 27 de la loi fédérale du 21 décembre 1948 sur l’aviation[^6].
+- a. les entreprises de transport qui sont régies par la loi fédérale du 20 mars 2009 sur le transport des voyageurs[^14] et qui disposent d’une concession fédérale ou d’une autorisation cantonale pour transporter des voyageurs;
+- b. les entreprises de transport aérien qui disposent de l’autorisation d’exploitation requise à l’art. 27 de la loi fédérale du 21 décembre 1948 sur l’aviation[^15].
 
 # Chapitre 3 Émoluments
 
-# Section 1 Concessions de service universel
+## Section 1 Concessions de service universel
 
 ###### Art. 18
 
-<sup>1</sup> Lors de la mise au concours de concessions de service universel, les frais d’acquisition de logiciels peuvent être ajoutés aux émoluments fixés en fonction du temps consacré et aux débours au sens de l’art. 6, al. 2, de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^7].
+<sup>1</sup> Lors de la mise au concours de concessions de service universel, les frais d’acquisition de logiciels peuvent être ajoutés aux émoluments fixés en fonction du temps consacré et aux débours au sens de l’art. 6, al. 2, de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^16].
 
 <sup>2</sup> Les émoluments sont répartis à parts égales entre les candidats.
 
@@ -349,7 +369,7 @@ Sont réputées entreprises de transports publics au sens de l’art. 39, al. 5,
 
 <sup>4</sup> L’émolument pour la surveillance de la concession s’élève à 200 000 francs par année.
 
-# Section 2 Radiocommunications
+## Section 2 Radiocommunications
 
 ###### Art. 19 Mise au concours de concessions de radiocommunication
 
@@ -370,19 +390,21 @@ S’agissant de radiocommunications par faisceaux hertziens, l’émolument pour
 
 S’agissant de raccordements sans fil à large bande, l’émolument pour la gestion et le contrôle technique du spectre des fréquences s’élève à 80 francs par année et par émetteur d’une station centrale, mais au minimum à 2000 francs.
 
-###### Art. 23 Radiocommunications par satellite
+###### Art. 23[^17] Radiocommunications par satellite
 
-S’agissant de radiocommunications par satellite, l’émolument pour la gestion et le contrôle technique du spectre des fréquences et de la position orbitale des satellites s’élève à 36 francs par année et par largeur de bande de 100 kHz, mais au minimum à 300 francs et au maximum à 50 000 francs.
+<sup>1</sup> S’agissant de radiocommunications par satellite, l’émolument pour la gestion et le contrôle technique du spectre des fréquences et de la position orbitale des satellites s’élève à 36 francs par année et par largeur de bande de 4 MHz attribuée, et à 36 francs par largeur de bande de 10 MHz attribuée pour les stations terrestres de communication par satellite destinées aux reportages par radiocommunication.
+
+<sup>2</sup> L’émolument s’élève au minimum à 300 francs et au maximum à 50 000 francs.
 
 ###### Art. 24 Radiocommunications mobiles terrestres sur des fréquences de la classe A
 
 <sup>1</sup>
 
-S’agissant de radiocommunications mobiles terrestres sur des fréquences de la classe A au sens de l’art. 6, let. a, de l’ordonnance du 18 novembre 2020 sur l’utilisation du spectre des fréquences de radiocommunication (OUS)[^8], l’émolument pour la gestion et le contrôle technique du spectre des fréquences s’élève par année et par largeur de bande attribuée de 12,5 kHz à:
+S’agissant de radiocommunications mobiles terrestres sur des fréquences de la classe A au sens de l’art. 6, let. a, de l’ordonnance du 18 novembre 2020 sur l’utilisation du spectre des fréquences de radiocommunication (OUS)[^18], l’émolument pour la gestion et le contrôle technique du spectre des fréquences s’élève par année et par largeur de bande attribuée de 12,5 kHz à:
 
 - a.
   pour une utilisation nationale des fréquences au moyen d’installations fixes:
-  - 1.[^9]
+  - 1.[^19]
     sur des fréquences harmonisées:
     - – jusqu’à une largeur de bande de 20 MHz: 50 francs
     - – pour des largeurs de bande supplémentaires de plus de 20 MHz jusqu’à 200 MHz: 35 francs
@@ -397,13 +419,13 @@ S’agissant de radiocommunications mobiles terrestres sur des fréquences de la
 
 <sup>2</sup> Sont réputées harmonisées les fréquences attribuées au niveau international en vue d’une utilisation uniformisée, à des conditions définies précisément.
 
-<sup>3</sup> Lorsque des largeurs de bande autres que 12,5 kHz sont attribuées, la somme totale est divisée par 12,5 kHz, arrondie au nombre entier supérieur et multipliée par le tarif correspondant mentionné à l’al. 1.[^10]
+<sup>3</sup> Lorsque des largeurs de bande autres que 12,5 kHz sont attribuées, la somme totale est divisée par 12,5 kHz, arrondie au nombre entier supérieur et multipliée par le tarif correspondant mentionné à l’al. 1.[^20]
 
 <sup>4</sup> En cas de co-utilisation d’une installation fixe par plusieurs concessionnaires sans relation clients entre eux dans le domaine des télécommunications, l’émolument pour les fréquences duplex utilisées en commun ne doit être acquitté qu’une seule fois. L’émolument est dû par le principal exploitant de l’installation.
 
 ###### Art. 25 Radiocommunications mobiles terrestres sur des fréquences <br>de la classe B
 
-S’agissant de radiocommunications mobiles terrestres sur des fréquences de la classe B au sens de l’art. 6, let. b, OUS[^11], y compris le canal de coordination, l’émolument pour la gestion et le contrôle technique s’élève à 72 francs par année et par concession.
+S’agissant de radiocommunications mobiles terrestres sur des fréquences de la classe B au sens de l’art. 6, let. b, OUS[^21], y compris le canal de coordination, l’émolument pour la gestion et le contrôle technique s’élève à 72 francs par année et par concession.
 
 ###### Art. 26 Caméras sans fil pour l’information par voie électronique
 
@@ -450,19 +472,17 @@ S’agissant de présentations d’installations de radiocommunication, l’émo
 
 <sup>2</sup> Aucun émolument d’enregistrement n’est prélevé pour les radars de sondage de sols (*Ground Probing Radar,* GPR) et pour les réémetteurs GPS.
 
-###### Art. 35 Installations de télécommunication perturbatrices, systèmes de localisation et de surveillance
+###### Art. 35[^22] Démonstrations, tests et réparations d’installations de radiocommunication exploitées pour assurer la sécurité publique par des opérateurs économiques
 
-<sup>1</sup> S’agissant d’installations de télécommunication perturbatrices ainsi que de systèmes de localisation et de surveillance, l’art. 24 s’applique par analogie.
-
-<sup>2</sup> La largeur de bande maximale facturée par autorisation est de 50 kHz.
+Pour les démonstrations, tests et réparations selon l’art. 59*a* OUS[^23], l’émolument pour la gestion et le contrôle technique du spectre des fréquences s’élève à 312 francs par autorisation.
 
 ###### Art. 36 Réduction des émoluments pour la diffusion de programmes de radio ou de télévision
 
-<sup>1</sup> Lorsque les diffuseurs de programmes de radio ou de télévision qui sont titulaires d’un droit d’accès au sens de l’art. 53, let. b, de la loi fédérale du 24 mars 2006 sur la radio et la télévision[^12] sont grevés directement ou indirectement par des émoluments pour la mise au concours, l’attribution, la modification et l’abrogation de la concession ainsi que pour la gestion et le contrôle technique du spectre des fréquences, l’autorité réduit ces émoluments de 60 %.
+<sup>1</sup> Lorsque les diffuseurs de programmes de radio ou de télévision qui sont titulaires d’un droit d’accès au sens de l’art. 53, let. b, de la loi fédérale du 24 mars 2006 sur la radio et la télévision[^24] sont grevés directement ou indirectement par des émoluments pour la mise au concours, l’attribution, la modification et l’abrogation de la concession ainsi que pour la gestion et le contrôle technique du spectre des fréquences, l’autorité réduit ces émoluments de 60 %.
 
 <sup>2</sup> En mode numérique, la réduction est valable pour la partie de la capacité de transmission requise, dans la concession de radiocommunication, pour la diffusion de programmes avec droit d’accès.
 
-<sup>3</sup> L’émolument peut être réduit davantage s’il s’agit des programmes des diffuseurs visés à l’art. 79, al. 2, de l’ordonnance du 9 mars 2007 sur la radio et la télévision[^13].
+<sup>3</sup> L’émolument peut être réduit davantage s’il s’agit des programmes des diffuseurs visés à l’art. 79, al. 2, de l’ordonnance du 9 mars 2007 sur la radio et la télévision[^25].
 
 ###### Art. 37 Recherche de perturbations
 
@@ -474,7 +494,7 @@ S’agissant de présentations d’installations de radiocommunication, l’émo
 
 Les organisations visées à l’art. 40, al. 1<sup>bis</sup>, LTC sont exemptées des émoluments pour l’attribution, la modification, l’annulation et la surveillance des concessions de radiocommunication ainsi que pour la gestion et le contrôle technique du spectre des fréquences et des positions orbitales des satellites.
 
-# Section 3 Examens et duplicata
+## Section 3 Examens et duplicata
 
 ###### Art. 39 Examen pour l’obtention du certificat restreint d’opérateur pour la navigation de plaisance
 
@@ -525,7 +545,7 @@ L’OFCOM perçoit à l’avance les émoluments visés aux art. 39 à 43. Les �
 
 <sup>3</sup> L’émolument pour l’attribution d’un numéro court se calcule en fonction du temps consacré. Sont exceptés les numéros courts pour le libre choix du fournisseur des liaisons nationales et internationales.
 
-<sup>4</sup> Les émoluments pour la réattribution immédiate de ressources d’adressage au sens de l’art. 7, al. 2, ORAT[^14] sont calculés en fonction du temps consacré si le montant obtenu sur la base des al. 1 et 2 s’avère excessif.
+<sup>4</sup> Les émoluments pour la réattribution immédiate de ressources d’adressage au sens de l’art. 7, al. 2, ORAT[^26] sont calculés en fonction du temps consacré si le montant obtenu sur la base des al. 1 et 2 s’avère excessif.
 
 <sup>5</sup> L’émolument pour l’attribution d’un indicatif d’appel pour la transmission de données par paquets (*packet radio*) sur les fréquences des radiocommunications à usage général s’élève à 35 francs.
 
@@ -560,13 +580,13 @@ Les émoluments pour la gestion d’un numéro attribué individuellement s’é
 
 <sup>8</sup> L’émolument pour la gestion d’un indicatif d’appel en lien avec des installations de radioamateurs s’élève à 50 francs par année, à partir de l’année qui suit l’attribution. L’émolument pour l’établissement d’un duplicata de la carte de légitimation avec photographie délivrée dans le cadre de l’attribution d’un indicatif d’appel s’élève à 50 francs.
 
-<sup>9</sup> Les termes et abréviations utilisés dans le présent article sont explicités dans l’annexe de l’ORAT[^15].
+<sup>9</sup> Les termes et abréviations utilisés dans le présent article sont explicités dans l’annexe de l’ORAT[^27].
 
 ###### Art. 47 Exceptions à la perception d’émoluments
 
 Aucun émolument n’est perçu pour:
 
-- a. la gestion des indicatifs utilisés sans attribution formelle au sens de l’art. 18 ORAT[^16];
+- a. la gestion des indicatifs utilisés sans attribution formelle au sens de l’art. 18 ORAT[^28];
 - b. l’attribution de blocs de numéros au sens de l’art. 23*a*, al. 2, ORAT;
 - c. la gestion de numéros utilisés sans attribution formelle au sens de l’art. 24*a* ORAT;
 - d. l’attribution et la gestion de numéros courts au sens de l’art. 28 ORAT;
@@ -578,12 +598,14 @@ Aucun émolument n’est perçu pour:
 
 Un émolument annuel de 90 francs, TVA non comprise, est facturé au registraire de noms de domaine subordonnés à l’extention «.swiss» pour l’attribution et la gestion:
 
-- a. d’un nom de domaine au sens des art. 27, al. 2, et 53, al. 1 et 3, de l’ordonnance du 5 novembre 2014 sur les domaines Internet (ODI)[^17], ou
+- a. d’un nom de domaine au sens des art. 27, al. 2, et 53, al. 1 et 3, de l’ordonnance du 5 novembre 2014 sur les domaines Internet (ODI)[^29], ou
 - b. d’un nom de domaine sous mandat de nommage au sens des art. 53, al. 1, let. f, et 56 ODI.
 
 <sup>2</sup> Un émolument unique de 2500 francs, TVA non comprise, est facturé au requérant de noms de domaine subordonnés à l’extention «.swiss» pour l’établissement d’un mandat de nommage au sens de l’art. 56 ODI. L’émolument s’élève à 850 francs, TVA non comprise, pour le renouvellement du mandat.
 
 <sup>3</sup> Des suppléments aux émoluments perçus en vertu de l’al. 2 sont calculés en fonction du temps consacré, TVA non comprise, lorsque l’établissement ou le renouvellement d’un mandat de nommage engendre une charge excessive.
+
+<sup>4</sup> Lorsqu’un mandat de nommage est résilié conformément à l’art. 56, al. 8<sup>bis</sup>, ODI, l’OFCOM perçoit un émolument calculé en fonction du temps consacré, TVA non comprise.[^30]
 
 ###### Art. 49 Délégation de tâches de gestion de ressources d’adressage
 
@@ -595,12 +617,12 @@ Si des tâches de gestion de ressources d’adressage sont déléguées à des t
 
 Les ordonnances suivantes sont abrogées:
 
-- a. ordonnance du 7 décembre 2007 sur les redevances et émoluments dans le domaine des télécommunications[^18];
-- b. ordonnance du DETEC du 7 décembre 2007 sur les tarifs des émoluments dans le domaine des télécommunications[^19].
+- a. ordonnance du 7 décembre 2007 sur les redevances et émoluments dans le domaine des télécommunications[^31];
+- b. ordonnance du DETEC du 7 décembre 2007 sur les tarifs des émoluments dans le domaine des télécommunications[^32].
 
 ###### Art. 51 Dispositions transitoires concernant les redevances <br>de concession de radiocommunication pour la diffusion <br>analogique de programmes de radio
 
-<sup>1</sup> Jusqu’à l’abandon de la diffusion analogique des programmes de radio, la redevance de concession de radiocommunication correspond à la redevance de concession selon l’art. 22 de la loi fédérale du 24 mars 2006 sur la radio et la télévision[^20] perçue pour la dernière fois auprès du diffuseur concerné; elle s’élève au minimum à 10 000 francs.
+<sup>1</sup> Jusqu’à l’abandon de la diffusion analogique des programmes de radio, la redevance de concession de radiocommunication correspond à la redevance de concession selon l’art. 22 de la loi fédérale du 24 mars 2006 sur la radio et la télévision[^33] perçue pour la dernière fois auprès du diffuseur concerné; elle s’élève au minimum à 10 000 francs.
 
 <sup>2</sup> En cas de diminution importante de la zone de desserte, une réduction de la redevance de concession de radiocommunication peut être prévue.
 
@@ -619,20 +641,33 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2021.
 [^1]: RS 784.10
 [^2]: RS 172.041.1
 [^3]: RS 784.104
-[^4]: FF 2011 503
-[^5]: RS 745.1
-[^6]: RS 748.0
-[^7]: RS 172.041.1
-[^8]: RS 784.102.1
-[^9]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 749).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 749).
-[^11]: RS 784.102.1
-[^12]: RS 784.40
-[^13]: RS 784.401
-[^14]: RS 784.104
-[^15]: RS 784.104
-[^16]: RS 784.104
-[^17]: RS 784.104.2
-[^18]: [RO 2007 7091; 2009 803; 2012 6583; 2015 4427; 2017 5931 annexe ch. 2, 6333]
-[^19]: [RO 2007 7101; 2009 5851; 2012 6585; 2013 4079; 2014 4379; 2015 2801; 2017 6335]
-[^20]: RS 784.40
+[^4]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 723).
+[^5]: Abrogé par le ch. I de l’O du 22 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 723).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 723).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 723).
+[^8]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 723).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 723).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 723).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 723).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 723).
+[^13]: FF 2011 503
+[^14]: RS 745.1
+[^15]: RS 748.0
+[^16]: RS 172.041.1
+[^17]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 723).
+[^18]: RS 784.102.1
+[^19]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 749).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 749).
+[^21]: RS 784.102.1
+[^22]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 723).
+[^23]: RS 784.102.1
+[^24]: RS 784.40
+[^25]: RS 784.401
+[^26]: RS 784.104
+[^27]: RS 784.104
+[^28]: RS 784.104
+[^29]: RS 784.104.2
+[^30]: Introduit par le ch. II de l’O du 28 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 365).
+[^31]: [RO 2007 7091; 2009 803; 2012 6583; 2015 4427; 2017 5931 annexe ch. 2, 6333]
+[^32]: [RO 2007 7101; 2009 5851; 2012 6585; 2013 4079; 2014 4379; 2015 2801; 2017 6335]
+[^33]: RS 784.40

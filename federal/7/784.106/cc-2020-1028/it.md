@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/1028"
 title: "Ordinanza del 18 novembre 2020 sulle tasse nel settore delle telecomunicazioni (OTST)"
 short: "OTST"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1028/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2020-1028-20220101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1028/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2020-1028-20240101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle tasse nel settore delle telecomunicazioni
 
 (OTST)
 
-del 18 novembre 2020 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 18 novembre 2020 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -199,16 +199,11 @@ Il coefficiente di territorio per le concessioni nazionali è 42 000. Per le con
 | 4800 | – | 4999 | 73,1 |
 | 5000 e oltre | 80,0 |  |  |
 
-###### Art. 11 Collegamenti fissi via satellite
+###### Art. 11 Stazioni satellitari di terra: principio[^4]
 
-<sup>1</sup>
+<sup>1</sup> *...* [^5]
 
-Sono considerati collegamenti fissi via satellite:
-
-- a. il collegamento da una stazione spaziale verso una o più stazioni di terra sulla stessa frequenza;
-- b. il collegamento da una o più stazioni di terra verso una stazione spaziale sulla stessa frequenza.
-
-<sup>2</sup> La tassa di concessione annuale per un collegamento fisso via satellite è calcolata moltiplicando il prezzo di base della frequenza per il coefficiente di gamma delle frequenze, il coefficiente di larghezza di banda e il coefficiente di territorio.
+<sup>2</sup> La tassa di concessione annuale per una stazione satellitare di terra è calcolata moltiplicando il prezzo di base della frequenza per il coefficiente di gamma delle frequenze, il coefficiente di larghezza di banda e il coefficiente di territorio.[^6]
 
 <sup>3</sup> Il prezzo di base della frequenza ammonta a 2 franchi.
 
@@ -221,7 +216,7 @@ Sono considerati collegamenti fissi via satellite:
 | da 20 fino a meno di 30 GHz | 1,0 |
 | 30 GHz e oltre | 0,25 |
 
-<sup>5</sup> Il coefficiente di larghezza di banda è calcolato dividendo la larghezza di banda attribuita per 25 kHz. Per gli impianti multicanale la larghezza di banda risulta dalla somma delle larghezze di banda dei singoli canali.
+<sup>5</sup> Il coefficiente di larghezza di banda è calcolato dividendo la larghezza di banda attribuita per 1 MHz. Per gli impianti multicanale la larghezza di banda risulta dalla somma delle larghezze di banda dei singoli canali.[^7]
 
 <sup>6</sup> Il coefficiente di territorio è determinato come segue:
 
@@ -231,9 +226,34 @@ Sono considerati collegamenti fissi via satellite:
 | Virtual GSO | 0,1 |
 | Non-GSO | 1,0 |
 
-###### Art 12 Collegamenti mobili via satellite
+###### Art. 11a[^8] Stazioni satellitari di terra: radiocomunicazioni a fini di reportage
 
-<sup>1</sup> La tassa di concessione annuale per collegamenti mobili via satellite è calcolata moltiplicando il prezzo di base della frequenza per il coefficiente di gamma delle frequenze, il coefficiente di larghezza di banda e il coefficiente di classe delle frequenze.
+<sup>1</sup> La tassa di concessione annuale per stazioni satellitari di terra per radiocomunicazioni a fini di reportage (*Satellite News Gathering*) è calcolata moltiplicando il prezzo di base della frequenza per il coefficiente di gamma delle frequenze, il coefficiente di larghezza di banda e il coefficiente di territorio.
+
+<sup>2</sup> Il prezzo di base della frequenza ammonta a 1 franco.
+
+<sup>3</sup> Il coefficiente di gamma delle frequenze è determinato come segue:
+
+| Gamma delle frequenze | Coefficiente |
+|---|---|
+| da 3 fino a meno di 10 GHz | 1,5 |
+| da 10 fino a meno di 20 GHz | 3,0 |
+| da 20 fino a meno di 30 GHz | 1,0 |
+| 30 GHz e oltre | 0,25 |
+
+<sup>4</sup> Il coefficiente di larghezza di banda è calcolato dividendo la larghezza di banda attribuita per 1 MHz. Per gli impianti multicanale la larghezza di banda risulta dalla somma delle larghezze di banda dei singoli canali.
+
+<sup>5</sup> Il coefficiente di territorio è determinato come segue:
+
+| Orbita | Coefficiente |
+|---|---|
+| GSO (Geostationary Orbit) | 0,05 |
+| Virtual GSO | 0,1 |
+| Non-GSO | 1,0 |
+
+###### Art 12 Reti di stazioni terrestri per collegamenti via satellite[^9]
+
+<sup>1</sup> La tassa di concessione annuale per reti di stazioni terrestri per collegamenti via satellite è calcolata moltiplicando il prezzo di base della frequenza per il coefficiente di gamma delle frequenze, il coefficiente di larghezza di banda e il coefficiente di classe delle frequenze.[^10]
 
 <sup>2</sup> Il prezzo di base della frequenza ammonta a 15 franchi.
 
@@ -247,7 +267,7 @@ Sono considerati collegamenti fissi via satellite:
 | da 15 a meno di 40 GHz | 1,4 |
 | da 40 GHz e oltre | 1,0 |
 
-<sup>4</sup> Il coefficiente di larghezza di banda è calcolato dividendo la larghezza di banda attribuita per 25 kHz.
+<sup>4</sup> Il coefficiente di larghezza di banda è calcolato dividendo la larghezza di banda attribuita per 1 MHz.[^11]
 
 <sup>5</sup>
 
@@ -284,13 +304,13 @@ Il coefficiente di classe delle frequenze è determinato come segue:
 | da 11 a 30 apparecchi | 0,7 |
 | da 1 a 10 apparecchi | 0,2 |
 
-<sup>6</sup> La tassa di concessione annuale per le radiocomunicazioni mobili terrestri della classe di frequenze B ammonta a 48 franchi.
+<sup>6</sup> La tassa di concessione annuale per le radiocomunicazioni mobili terrestri della classe di frequenze B ammonta a 48 franchi per larghezza di banda attribuita di 1 MHz o parte di essa.[^12]
 
 <sup>7</sup> La tassa di concessione per le radiocomunicazioni mediante telecamere senza filo utilizzate come impianti accessori per la radiodiffusione finalizzata al giornalismo elettronico è disciplinata dall’articolo 9 capoversi 2–6.
 
 ###### Art. 14 Trasmissione digitale unidirezionale di dati nella gamma<br>VHF e UHF
 
-<sup>1</sup> La tassa di concessione annuale per la trasmissione digitale unidirezionale di dati nelle bande VHF e UHF secondo l’articolo 1 capoverso 2 delle direttive del 22 dicembre 2010[^4] sulle frequenze per la radiodiffusione è calcolata moltiplicando il prezzo di base della frequenza per il coefficiente di larghezza di banda e il coefficiente di territorio.
+<sup>1</sup> La tassa di concessione annuale per la trasmissione digitale unidirezionale di dati nelle bande VHF e UHF secondo l’articolo 1 capoverso 2 delle direttive del 22 dicembre 2010[^13] sulle frequenze per la radiodiffusione è calcolata moltiplicando il prezzo di base della frequenza per il coefficiente di larghezza di banda e il coefficiente di territorio.
 
 <sup>2</sup> Il prezzo di base della frequenza ammonta a 5200 franchi.
 
@@ -332,8 +352,8 @@ La tassa di concessione per le radiocomunicazioni per i radar terrestri, le prov
 
 Sono considerate imprese pubbliche di trasporto ai sensi dell’articolo 39 capoverso 5 lettera b LTC:
 
-- a. le imprese di trasporto che sono soggette alla legge federale del 20 marzo 2009[^5] sul trasporto di viaggiatori e che dispongono di una concessione federale o di un’autorizzazione cantonale per il trasporto di persone;
-- b. le imprese di trasporto aereo che dispongono di un’autorizzazione d’esercizio secondo l’articolo 27 della legge federale del 21 dicembre 1948[^6] sulla navigazione aerea.
+- a. le imprese di trasporto che sono soggette alla legge federale del 20 marzo 2009[^14] sul trasporto di viaggiatori e che dispongono di una concessione federale o di un’autorizzazione cantonale per il trasporto di persone;
+- b. le imprese di trasporto aereo che dispongono di un’autorizzazione d’esercizio secondo l’articolo 27 della legge federale del 21 dicembre 1948[^15] sulla navigazione aerea.
 
 # Capitolo 3: Tasse amministrative
 
@@ -341,7 +361,7 @@ Sono considerate imprese pubbliche di trasporto ai sensi dell’articolo 39 capo
 
 ###### Art. 18
 
-<sup>1</sup> In caso di messa a concorso di concessioni per il servizio universale, in aggiunta alle tasse amministrative calcolate in funzione del tempo impiegato e agli esborsi ai sensi dell’articolo 6 capoverso 2 dell’ordinanza generale dell’8 settembre 2004[^7] sugli emolumenti possono essere fatturati i costi per l’acquisizione di software.
+<sup>1</sup> In caso di messa a concorso di concessioni per il servizio universale, in aggiunta alle tasse amministrative calcolate in funzione del tempo impiegato e agli esborsi ai sensi dell’articolo 6 capoverso 2 dell’ordinanza generale dell’8 settembre 2004[^16] sugli emolumenti possono essere fatturati i costi per l’acquisizione di software.
 
 <sup>2</sup> Le tasse amministrative sono ripartite in parti uguali tra i candidati.
 
@@ -370,19 +390,21 @@ La tassa amministrativa annuale per la gestione e il controllo tecnico dello spe
 
 La tassa amministrativa annuale per la gestione e il controllo tecnico dello spettro delle frequenze utilizzato per i collegamenti senza filo a banda larga ammonta a 80 franchi per ogni trasmettitore di una stazione centrale, ma in ogni caso a un minimo di 2000 franchi.
 
-###### Art. 23 Radiocomunicazioni via satellite
+###### Art. 23[^17] Radiocomunicazioni via satellite
 
-La tassa amministrativa annuale per la gestione e il controllo tecnico dello spettro delle frequenze e delle posizioni orbitali dei satelliti utilizzati per le radiocomunicazioni via satellite ammonta a 36 franchi per ogni larghezza di banda di 100 kHz attribuita, ma in ogni caso a un minimo di 300 franchi e a un massimo di 50 000 franchi.
+<sup>1</sup> La tassa amministrativa annuale per la gestione e il controllo tecnico dello spettro delle frequenze e delle posizioni orbitali dei satelliti utilizzati per le radiocomunicazioni via satellite ammonta a 36 franchi per ogni larghezza di banda di 4 MHz attribuita, e nel caso di stazioni satellitari di terra per radiocomunicazioni a fini di reportage ammonta a 36 franchi per ogni larghezza di banda di 10 MHz attribuita.
+
+<sup>2</sup> La tassa amministrativa ammonta a un minimo di 300 franchi e a un massimo di 50 000 franchi.
 
 ###### Art. 24 Radiocomunicazioni mobili terrestri su frequenze della classe A
 
 <sup>1</sup>
 
-Per le radiocomunicazioni mobili terrestri su frequenze della classe A secondo l’articolo 6 lettera a dell’ordinanza del 18 novembre 2020[^8] sull’utilizzazione dello spettro delle radiofrequenze (OUS), la tassa amministrativa annuale per la gestione e il controllo tecnico dello spettro delle frequenze, riscossa per ogni larghezza di banda di 12,5 kHz attribuita, ammonta a:
+Per le radiocomunicazioni mobili terrestri su frequenze della classe A secondo l’articolo 6 lettera a dell’ordinanza del 18 novembre 2020[^18] sull’utilizzazione dello spettro delle radiofrequenze (OUS), la tassa amministrativa annuale per la gestione e il controllo tecnico dello spettro delle frequenze, riscossa per ogni larghezza di banda di 12,5 kHz attribuita, ammonta a:
 
 - a.
   per un’utilizzazione delle frequenze a livello nazionale con un impianto di radiocomunicazione fisso:
-  - 1.[^9]
+  - 1.[^19]
     su frequenze armonizzate:
     - – fino a una larghezza di banda di 20 MHz: 50 franchi,
     - – per larghezze di banda supplementari superiori ai 20 MHz fino a 200 MHz: 35 franchi,
@@ -397,13 +419,13 @@ Per le radiocomunicazioni mobili terrestri su frequenze della classe A secondo l
 
 <sup>2</sup> Sono considerate armonizzate le frequenze attribuite a livello internazionale per un uso univoco a condizioni chiaramente definite.
 
-<sup>3</sup> Se vengono attribuite larghezze di banda diverse da 12,5 kHz, l’intera somma è suddivisa per 12,5 kHz, arrotondata al numero intero superiore e moltiplicata per la tassa corrispondente di cui al capoverso 1.[^10]
+<sup>3</sup> Se vengono attribuite larghezze di banda diverse da 12,5 kHz, l’intera somma è suddivisa per 12,5 kHz, arrotondata al numero intero superiore e moltiplicata per la tassa corrispondente di cui al capoverso 1.[^20]
 
 <sup>4</sup> In caso di coutenza di un impianto di radiocomunicazione fisso da parte di più concessionari senza relazioni con la clientela nel settore delle telecomunicazioni, la tassa per le frequenze duplex utilizzate in comune è versata solo una volta. La tassa è dovuta dal gestore principale dell’impianto.
 
 ###### Art. 25 Radiocomunicazioni mobili terrestri su frequenze della classe B
 
-Per le radiocomunicazioni mobili terrestri su frequenze della classe B secondo l’articolo 6 lettera b OUS[^11], canale di coordinamento incluso, la tassa annuale per la gestione e il controllo tecnico ammonta a 72 franchi per ogni concessione.
+Per le radiocomunicazioni mobili terrestri su frequenze della classe B secondo l’articolo 6 lettera b OUS[^21], canale di coordinamento incluso, la tassa annuale per la gestione e il controllo tecnico ammonta a 72 franchi per ogni concessione.
 
 ###### Art. 26 Telecamere senza filo per il giornalismo elettronico
 
@@ -450,19 +472,17 @@ Per le dimostrazioni d’impianti di radiocomunicazione, la tassa amministrativa
 
 <sup>2</sup> Per i radar terrestri (*ground probing radar,* GPR) e i ripetitori GPS non sono riscosse tasse di registrazione.
 
-###### Art. 35 Sistemi di localizzazione e di sorveglianza nonché impianti di telecomunicazione che provocano interferenze
+###### Art. 35[^22] Dimostrazioni, test e riparazioni di impianti di radiocomunicazione impiegati da operatori economici per garantire la sicurezza pubblica
 
-<sup>1</sup> Per i sistemi di localizzazione e di sorveglianza e per gli impianti di telecomunicazione che provocano interferenze l’articolo 24 si applica per analogia.
-
-<sup>2</sup> Viene fatturata al massimo una larghezza di banda di 50 kHz per ogni autorizzazione.
+In caso di dimostrazioni, test e riparazioni secondo l’articolo 59*a* OUS[^23] la tassa amministrativa per la gestione e il controllo tecnico dello spettro delle frequenze ammonta a 312 franchi per ogni autorizzazione.
 
 ###### Art. 36 Riduzione delle tasse amministrative per la diffusione di programmi radiofonici e televisivi
 
-<sup>1</sup> Se, nell’ambito della diffusione di programmi, le emittenti radiotelevisive con diritto d’accesso ai sensi dell’articolo 53 lettera b della legge federale del 24 marzo 2006[^12] sulla radiotelevisione vengono direttamente o indirettamente gravate da tasse amministrative per la messa a concorso, il rilascio, la modifica e la revoca di concessioni di radiocomunicazione nonché per la gestione e il controllo tecnico dello spettro delle frequenze, l’autorità riduce queste tasse amministrative del 60 per cento.
+<sup>1</sup> Se, nell’ambito della diffusione di programmi, le emittenti radiotelevisive con diritto d’accesso ai sensi dell’articolo 53 lettera b della legge federale del 24 marzo 2006[^24] sulla radiotelevisione vengono direttamente o indirettamente gravate da tasse amministrative per la messa a concorso, il rilascio, la modifica e la revoca di concessioni di radiocomunicazione nonché per la gestione e il controllo tecnico dello spettro delle frequenze, l’autorità riduce queste tasse amministrative del 60 per cento.
 
 <sup>2</sup> Se la diffusione avviene in digitale, la riduzione è applicata alla parte della capacità trasmissiva che, secondo la concessione di radiocomunicazione, viene richiesta per diffondere programmi con diritto d’accesso.
 
-<sup>3</sup> La tassa amministrativa può essere ulteriormente ridotta per i programmi delle emittenti di cui all’articolo 79 capoverso 2 dell’ordinanza del 9 marzo 2007[^13] sulla radiotelevisione.
+<sup>3</sup> La tassa amministrativa può essere ulteriormente ridotta per i programmi delle emittenti di cui all’articolo 79 capoverso 2 dell’ordinanza del 9 marzo 2007[^25] sulla radiotelevisione.
 
 ###### Art. 37 Localizzazione delle interferenze
 
@@ -525,7 +545,7 @@ L’UFCOM riscuote in anticipo le tasse di cui agli articoli 39–43. Le tasse d
 
 <sup>3</sup> La tassa amministrativa per l’attribuzione di un numero breve è calcolata in funzione del tempo impiegato. È fatta eccezione per i numeri brevi per la libera scelta del fornitore di servizio per i collegamenti nazionali e internazionali.
 
-<sup>4</sup> Per la riattribuzione immediata di elementi d’indirizzo secondo l’articolo 7 capoverso 2 ORAT[^14], la tassa amministrativa è calcolata in funzione del tempo impiegato, se le tasse amministrative calcolate in base ai capoversi 1 e 2 sono eccessive.
+<sup>4</sup> Per la riattribuzione immediata di elementi d’indirizzo secondo l’articolo 7 capoverso 2 ORAT[^26], la tassa amministrativa è calcolata in funzione del tempo impiegato, se le tasse amministrative calcolate in base ai capoversi 1 e 2 sono eccessive.
 
 <sup>5</sup> La tassa amministrativa per l’attribuzione di un indicativo di chiamata per la trasmissione dati a pacchetto (*packet radio*) sulle frequenze di radiocomunicazione a uso generale ammonta a 35 franchi.
 
@@ -560,13 +580,13 @@ La tassa amministrativa annuale per la gestione di un numero attribuito individu
 
 <sup>8</sup> La tassa amministrativa annuale per la gestione di un indicativo di chiamata in relazione con impianti per radioamatori ammonta a 50 franchi, a partire dall’anno successivo all’attribuzione. La tassa per l’allestimento di un duplicato della carta d’identità provvista di fotografia conferita nell’ambito dell’attribuzione dell’indicativo di chiamata ammonta a 50 franchi.
 
-<sup>9</sup> I termini e le abbreviazioni utilizzati nel presente articolo sono spiegati nell’allegato dell’ORAT<sup>[^15]</sup>.
+<sup>9</sup> I termini e le abbreviazioni utilizzati nel presente articolo sono spiegati nell’allegato dell’ORAT<sup>[^27]</sup>.
 
 ###### Art. 47 Eccezioni alla riscossione di tasse amministrative
 
 Non è riscossa alcuna tassa amministrativa per:
 
-- a. la gestione di indicativi utilizzati senza attribuzione formale ai sensi dell’articolo 18 ORAT[^16];
+- a. la gestione di indicativi utilizzati senza attribuzione formale ai sensi dell’articolo 18 ORAT[^28];
 - b. l’attribuzione di serie di numeri ai sensi dell’articolo 23*a* capoverso 2 ORAT;
 - c. la gestione di numeri di chiamata senza attribuzione formale ai sensi dell’articolo 24*a* ORAT;
 - d. l’attribuzione e la gestione di numeri brevi ai sensi dell’articolo 28 ORAT;
@@ -578,12 +598,14 @@ Non è riscossa alcuna tassa amministrativa per:
 
 Una tassa annuale di 90 franchi, IVA esclusa, è fatturata al centro di registrazione dei nomi di dominio subordinati al dominio «.swiss» per l’attribuzione e la gestione:
 
-- a. di un nome di dominio conformemente agli articoli 27 capoverso 2 e 53 capoversi 1 e 3 dell’ordinanza del 5 novembre 2014[^17] sui domini Internet (ODIn); o
+- a. di un nome di dominio conformemente agli articoli 27 capoverso 2 e 53 capoversi 1 e 3 dell’ordinanza del 5 novembre 2014[^29] sui domini Internet (ODIn); o
 - b. di un nome di dominio ottenuto tramite mandato di nominazione conformemente agli articoli 53 capoverso 1 lettera f e 56 ODIn.
 
 <sup>2</sup> Una tassa unica di 2500 franchi, IVA esclusa, è fatturata ai richiedenti dei nomi di dominio subordinati al dominio «.swiss» per la preparazione di un mandato di nominazione secondo l’articolo 56 ODIn. La tassa per il rinnovo del mandato ammonta a 850 franchi, IVA esclusa.
 
 <sup>3</sup> Se la preparazione o il rinnovo di un mandato di nominazione comporta un onere eccessivo, oltre alle tasse amministrative riscosse in virtù del capoverso 2 sono calcolati supplementi in funzione del tempo impiegato, IVA esclusa.
+
+<sup>4</sup> Se un mandato di nominazione viene disdetto conformemente all’articolo 56 capoverso 8<sup>bis</sup> ODIn, l’UFCOM riscuote una tassa calcolata in funzione del tempo impiegato, IVA esclusa.[^30]
 
 ###### Art. 49 Delega di compiti di gestione degli elementi d’indirizzo
 
@@ -595,12 +617,12 @@ Se i compiti di gestione degli elementi d’indirizzo sono delegati a terzi sull
 
 Le seguenti ordinanze sono abrogate:
 
-- a. ordinanza del 7 dicembre 2007[^18] sulle tasse nel settore delle telecomunicazioni;
-- b. ordinanza del DATEC del 7 dicembre 2007[^19] sulle tasse amministrative nel settore delle telecomunicazioni.
+- a. ordinanza del 7 dicembre 2007[^31] sulle tasse nel settore delle telecomunicazioni;
+- b. ordinanza del DATEC del 7 dicembre 2007[^32] sulle tasse amministrative nel settore delle telecomunicazioni.
 
 ###### Art. 51 Disposizioni transitorie concernenti le tasse di concessione di radiocomunicazione nella diffusione analogica di programmi radiofonici
 
-<sup>1</sup> Fino all’abbandono della diffusione analogica di programmi radiofonici, la tassa di concessione di radiocomunicazione corrisponde all’ultima tassa di concessione secondo l’articolo 22 della legge federale del 24 marzo 2006[^20] sulla radiotelevisione, riscossa presso la relativa emittente, e ammonta almeno a 10 000 franchi.
+<sup>1</sup> Fino all’abbandono della diffusione analogica di programmi radiofonici, la tassa di concessione di radiocomunicazione corrisponde all’ultima tassa di concessione secondo l’articolo 22 della legge federale del 24 marzo 2006[^33] sulla radiotelevisione, riscossa presso la relativa emittente, e ammonta almeno a 10 000 franchi.
 
 <sup>2</sup> In caso di forte riduzione della zona di diffusione, può essere prevista una riduzione della tassa di concessione di radiocomunicazione.
 
@@ -619,20 +641,33 @@ La presente ordinanza entra in vigore il 1° gennaio 2021.
 [^1]: RS 784.10
 [^2]: RS 172.041.1
 [^3]: RS 784.104
-[^4]: FF 2011 491
-[^5]: RS 745.1
-[^6]: RS 748.0
-[^7]: RS 172.041.1
-[^8]: RS 784.102.1
-[^9]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 749).
-[^10]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 749).
-[^11]: RS 784.102.1
-[^12]: RS 784.40
-[^13]: RS 784.401
-[^14]: RS 784.104
-[^15]: RS 784.104
-[^16]: RS 784.104
-[^17]: RS 784.104.2
-[^18]: [RU 2007 7091; 2012 6583; 2015 4427; 2017 5931 all. n. 2, 6333]
-[^19]: [RU 2007 7101; 2009 5851; 2012 6585; 2013 4079; 2014 4379; 2015 2801; 2017 6335]
-[^20]: RS 784.40
+[^4]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 723).
+[^5]: Abrogato dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 723).
+[^6]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 723).
+[^7]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 723).
+[^8]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 723).
+[^9]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 723).
+[^10]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 723).
+[^11]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 723).
+[^12]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 723).
+[^13]: FF 2011 491
+[^14]: RS 745.1
+[^15]: RS 748.0
+[^16]: RS 172.041.1
+[^17]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 723).
+[^18]: RS 784.102.1
+[^19]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 749).
+[^20]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 749).
+[^21]: RS 784.102.1
+[^22]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 723).
+[^23]: RS 784.102.1
+[^24]: RS 784.40
+[^25]: RS 784.401
+[^26]: RS 784.104
+[^27]: RS 784.104
+[^28]: RS 784.104
+[^29]: RS 784.104.2
+[^30]: Introdotto dalla cifra II dell’O del 28 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 365).
+[^31]: [RU 2007 7091; 2012 6583; 2015 4427; 2017 5931 all. n. 2, 6333]
+[^32]: [RU 2007 7101; 2009 5851; 2012 6585; 2013 4079; 2014 4379; 2015 2801; 2017 6335]
+[^33]: RS 784.40

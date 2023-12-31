@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/1028"
 title: "Verordnung vom 18. November 2020 über die Gebühren im Fernmeldebereich (Fernmeldegebührenverordnung, GebV-FMG)"
 short: "GebV-FMG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1028/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-1028-20220101-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1028/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2020-1028-20240101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Gebühren im Fernmeldebereich
 
 (Fernmeldegebührenverordnung, GebV-FMG)
 
-vom 18. November 2020 (Stand am 1. Januar 2022)
+vom 18. November 2020 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -199,16 +199,11 @@ Der Raumfaktor beträgt für nationale Konzessionen 42 000. Für regionale Konze
 | 4800 | – | 4999 | 73,1 |
 | 5000 und grösser | 80,0 |  |  |
 
-###### Art. 11 Fester Satellitenfunk
+###### Art. 11 Satellitenerdfunkstellen: Grundsatz[^4]
 
-<sup>1</sup>
+<sup>1</sup> …[^5]
 
-Als feste Satellitenfunkverbindung gilt:
-
-- a. die Verbindung von einer Weltraumfunkstelle zu einer oder mehreren Erdfunkstellen auf derselben Frequenz;
-- b. die Verbindung von einer oder mehreren Erdfunkstellen zu einer Weltraumfunkstelle auf derselben Frequenz.
-
-<sup>2</sup> Die jährliche Funkkonzessionsgebühr für eine feste Satellitenfunkverbindung wird berechnet, indem der Frequenzgrundpreis mit dem Frequenzbereichsfaktor, dem Bandbreitefaktor und dem Raumfaktor multipliziert wird.
+<sup>2</sup> Die jährliche Funkkonzessionsgebühr für eine Satellitenerdfunkstelle wird berechnet, indem der Frequenzgrundpreis mit dem Frequenzbereichsfaktor, dem Bandbreitefaktor und dem Raumfaktor multipliziert wird.[^6]
 
 <sup>3</sup> Der Frequenzgrundpreis beträgt 2 Franken.
 
@@ -221,7 +216,7 @@ Als feste Satellitenfunkverbindung gilt:
 | 20 bis weniger als 30 GHz | 1,0 |
 | 30 GHz und mehr | 0,25 |
 
-<sup>5</sup> Der Bandbreitefaktor wird berechnet, indem die zugeteilte Bandbreite durch 25 kHz geteilt wird. Bei Mehrkanalanlagen gilt die Summe der Bandbreiten der einzelnen Kanäle als Bandbreite.
+<sup>5</sup> Der Bandbreitefaktor wird berechnet, indem die zugeteilte Bandbreite durch 1 MHz geteilt wird. Bei Mehrkanalanlagen gilt die Summe der Bandbreiten der einzelnen Kanäle als Bandbreite.[^7]
 
 <sup>6</sup> Der Raumfaktor ist wie folgt bestimmt:
 
@@ -231,9 +226,34 @@ Als feste Satellitenfunkverbindung gilt:
 | Virtuelle geostationäre Umlaufbahn | 0,1 |
 | Nicht geostationäre Umlaufbahn | 1,0 |
 
-###### Art. 12 Mobiler Satellitenfunk
+###### Art. 11a[^8] Satellitenerdfunkstellen: Reportagefunk
 
-<sup>1</sup> Die jährliche Funkkonzessionsgebühr für den mobilen Satellitenfunk wird berechnet, indem der Frequenzgrundpreis mit dem Frequenzbereichsfaktor, dem Bandbreitefaktor und dem Frequenzklassenfaktor multipliziert wird.
+<sup>1</sup> Die jährliche Funkkonzessionsgebühr für eine Satellitenerdfunkstelle für den Reportagefunk (*Satellite News Gathering*) wird berechnet, indem der Frequenzgrundpreis mit dem Frequenzbereichsfaktor, dem Bandbreitefaktor und dem Raumfaktor multipliziert wird.
+
+<sup>2</sup> Der Frequenzgrundpreis beträgt 1 Franken.
+
+<sup>3</sup> Der Frequenzbereichsfaktor ist wie folgt bestimmt:
+
+| Frequenzbereich | Faktor |
+|---|---|
+| 3 bis weniger als 10 GHz | 1,5 |
+| 10 bis weniger als 20 GHz | 3,0 |
+| 20 bis weniger als 30 GHz | 1,0 |
+| 30 GHz und mehr | 0,25 |
+
+<sup>4</sup> Der Bandbreitefaktor wird berechnet, indem die zugeteilte Bandbreite durch 1 MHz geteilt wird. Bei Mehrkanalanlagen gilt die Summe der Bandbreiten der einzelnen Kanäle als Bandbreite.
+
+<sup>5</sup> Der Raumfaktor ist wie folgt bestimmt:
+
+| Umlaufbahn | Faktor |
+|---|---|
+| Geostationäre Umlaufbahn | 0,05 |
+| Virtuelle geostationäre Umlaufbahn | 0,1 |
+| Nicht geostationäre Umlaufbahn | 1,0 |
+
+###### Art. 12 Satellitenfunknetze[^9]
+
+<sup>1</sup> Die jährliche Funkkonzessionsgebühr für Satellitenfunknetze wird berechnet, indem der Frequenzgrundpreis mit dem Frequenzbereichsfaktor, dem Bandbreitefaktor und dem Frequenzklassenfaktor multipliziert wird.[^10]
 
 <sup>2</sup> Der Frequenzgrundpreis beträgt 15 Franken.
 
@@ -247,7 +267,7 @@ Als feste Satellitenfunkverbindung gilt:
 | 15 bis weniger als 40 GHz | 1,4 |
 | 40 GHz und mehr | 1,0 |
 
-<sup>4</sup> Der Bandbreitefaktor wird berechnet, indem die zugeteilte Bandbreite durch 25 kHz geteilt wird.
+<sup>4</sup> Der Bandbreitefaktor wird berechnet, indem die zugeteilte Bandbreite durch 1 MHz geteilt wird.[^11]
 
 <sup>5</sup>
 
@@ -284,13 +304,13 @@ Der Frequenzklassenfaktor ist wie folgt bestimmt:
 | mit 11–30 Geräten | 0,7 |
 | mit 1–10 Geräten | 0,2 |
 
-<sup>6</sup> Die Funkkonzessionsgebühr für den mobilen Landfunk der Frequenzklasse B beträgt jährlich 48 Franken.
+<sup>6</sup> Die Funkkonzessionsgebühr für den mobilen Landfunk der Frequenzklasse B beträgt jährlich 48 Franken pro angefangene zugeteilte Bandbreite von 1 MHz.[^12]
 
 <sup>7</sup> Die Funkkonzessionsgebühr für drahtlose Kameras, die als Zusatzanlagen für den Rundfunk zur elektronischen Berichterstattung verwendet werden, richtet sich nach Artikel 9 Absätze 2–6.
 
 ###### Art. 14 Digitale Einweg-Datenübermittlung im VHF/UHF-Bereich
 
-<sup>1</sup> Die jährliche Funkkonzessionsgebühr für die digitale Einweg-Datenübermittlung im VHF/UHF-Bereich nach Artikel 1 Absatz 2 der Rundfunkfrequenz-Richtlinien vom 22. Dezember 2010[^4] wird berechnet, indem der Frequenzgrundpreis mit dem Bandbreitefaktor und dem Raumfaktor multipliziert wird.
+<sup>1</sup> Die jährliche Funkkonzessionsgebühr für die digitale Einweg-Datenübermittlung im VHF/UHF-Bereich nach Artikel 1 Absatz 2 der Rundfunkfrequenz-Richtlinien vom 22. Dezember 2010[^13] wird berechnet, indem der Frequenzgrundpreis mit dem Bandbreitefaktor und dem Raumfaktor multipliziert wird.
 
 <sup>2</sup> Der Frequenzgrundpreis beträgt 5200 Franken.
 
@@ -332,8 +352,8 @@ Die Funkkonzessionsgebühr für Landradar, Funkversuche und Vorführungen von Fu
 
 Als Unternehmen des öffentlichen Verkehrs nach Artikel 39 Absatz 5 Buchstabe b FMG gelten:
 
-- a. Transportunternehmen, die dem Personenbeförderungsgesetz vom 20. März 2009[^5] unterstehen und über eine eidgenössische Konzession oder kantonale Bewilligung zur Beförderung von Personen verfügen;
-- b. Luftfahrtunternehmen, die über eine Betriebsbewilligung nach Artikel 27 des Luftfahrtgesetzes vom 21. Dezember 1948[^6] verfügen.
+- a. Transportunternehmen, die dem Personenbeförderungsgesetz vom 20. März 2009[^14] unterstehen und über eine eidgenössische Konzession oder kantonale Bewilligung zur Beförderung von Personen verfügen;
+- b. Luftfahrtunternehmen, die über eine Betriebsbewilligung nach Artikel 27 des Luftfahrtgesetzes vom 21. Dezember 1948[^15] verfügen.
 
 # 3. Kapitel: Verwaltungsgebühren
 
@@ -341,7 +361,7 @@ Als Unternehmen des öffentlichen Verkehrs nach Artikel 39 Absatz 5 Buchstabe b 
 
 ###### Art. 18
 
-<sup>1</sup> Bei der Ausschreibung von Grundversorgungskonzessionen können zusätzlich zu den Verwaltungsgebühren nach Zeitaufwand und zu den Auslagen nach Artikel 6 Absatz 2 der Allgemeinen Gebührenverordnung vom 8. September 2004[^7] die Auslagen für die Anschaffung von Software in Rechnung gestellt werden.
+<sup>1</sup> Bei der Ausschreibung von Grundversorgungskonzessionen können zusätzlich zu den Verwaltungsgebühren nach Zeitaufwand und zu den Auslagen nach Artikel 6 Absatz 2 der Allgemeinen Gebührenverordnung vom 8. September 2004[^16] die Auslagen für die Anschaffung von Software in Rechnung gestellt werden.
 
 <sup>2</sup> Die Verwaltungsgebühren werden zu gleichen Teilen auf die Bewerberinnen aufgeteilt.
 
@@ -370,19 +390,21 @@ Beim Richtfunk beträgt die Gebühr für die Verwaltung und technische Kontrolle
 
 Bei drahtlosen Breitbandanschlüssen beträgt die Gebühr für die Verwaltung und technische Kontrolle des Frequenzspektrums jährlich 80 Franken pro Sender einer Zentralstation, mindestens aber 2000 Franken.
 
-###### Art. 23 Satellitenfunk
+###### Art. 23[^17] Satellitenfunk
 
-Beim Satellitenfunk beträgt die Gebühr für die Verwaltung und technische Kontrolle des Frequenzspektrums und der Orbitalpositionen von Satelliten jährlich 36 Franken pro zugeteilte Bandbreite von 100 kHz, mindestens aber 300 Franken und höchstens 50 000 Franken.
+<sup>1</sup> Beim Satellitenfunk beträgt die Gebühr für die Verwaltung und technische Kontrolle des Frequenzspektrums und der Orbitalpositionen von Satelliten jährlich 36 Franken pro zugeteilte Bandbreite von 4 MHz, bei Satellitenerdfunkstellen für den Reportagefunk 36 Franken pro zugeteilte Bandbreite von 10 MHz.
+
+<sup>2</sup> Die Gebühr beträgt mindestens 300 Franken und höchstens 50 000 Franken.
 
 ###### Art. 24 Mobiler Landfunk auf Frequenzen der Klasse A
 
 <sup>1</sup>
 
-Beim mobilen Landfunk auf Frequenzen der Frequenzklasse A nach Artikel 6 Buchstabe a der Verordnung vom 18. November 2020[^8] über die Nutzung des Funkfrequenzspektrums (VNF) beträgt die Gebühr für die Verwaltung und technische Kontrolle des Frequenzspektrums pro zugeteilte Bandbreite von 12,5 kHz jährlich:
+Beim mobilen Landfunk auf Frequenzen der Frequenzklasse A nach Artikel 6 Buchstabe a der Verordnung vom 18. November 2020[^18] über die Nutzung des Funkfrequenzspektrums (VNF) beträgt die Gebühr für die Verwaltung und technische Kontrolle des Frequenzspektrums pro zugeteilte Bandbreite von 12,5 kHz jährlich:
 
 - a.
   für eine landesweite Frequenznutzung mit ortsfesten Funkanlagen:
-  - 1.[^9]
+  - 1.[^19]
     auf harmonisierten Frequenzen:
     - – bis zu einer Bandbreite von 20 MHz: 50 Franken
     - – für zusätzliche Bandbreiten von mehr als 20 MHz bis 200 MHz: 35 Franken
@@ -397,13 +419,13 @@ Beim mobilen Landfunk auf Frequenzen der Frequenzklasse A nach Artikel 6 Buchsta
 
 <sup>2</sup> Als harmonisiert gelten Frequenzen, die auf internationaler Ebene unter genau festgelegten Bedingungen einem einheitlichen Verwendungszweck zugewiesen sind.
 
-<sup>3</sup> Werden von 12,5 kHz abweichende Bandbreiten zugeteilt, so wird die Gesamtsumme durch 12,5 kHz geteilt, auf die nächste ganze Zahl aufgerundet und mit dem entsprechenden Ansatz nach Absatz 1 multipliziert.[^10]
+<sup>3</sup> Werden von 12,5 kHz abweichende Bandbreiten zugeteilt, so wird die Gesamtsumme durch 12,5 kHz geteilt, auf die nächste ganze Zahl aufgerundet und mit dem entsprechenden Ansatz nach Absatz 1 multipliziert.[^20]
 
 <sup>4</sup> Nutzen mehrere Konzessionärinnen ohne Kundenbeziehung im Fernmeldebereich eine ortsfeste Funkanlage gemeinsam, so ist die Gebühr für die gemeinsam genutzten Duplex-Frequenzen nur einfach zu entrichten. Die Gebühr wird von der Hauptbetreiberin der Anlage geschuldet.
 
 ###### Art. 25 Mobiler Landfunk auf Frequenzen der Klasse B
 
-Beim mobilen Landfunk auf Frequenzen der Klasse B nach Artikel 6 Buchstabe b VNF[^11], inklusive Koordinationskanal, beträgt die Gebühr für die Verwaltung und technische Kontrolle jährlich 72 Franken pro Konzession.
+Beim mobilen Landfunk auf Frequenzen der Klasse B nach Artikel 6 Buchstabe b VNF[^21], inklusive Koordinationskanal, beträgt die Gebühr für die Verwaltung und technische Kontrolle jährlich 72 Franken pro Konzession.
 
 ###### Art. 26 Drahtlose Kameras für die elektronische Berichterstattung
 
@@ -450,19 +472,17 @@ Bei Vorführungen von Funkanlagen beträgt die Gebühr für die Verwaltung und t
 
 <sup>2</sup> Für Bodenradar (*ground probing radar*; GPR) und GPS-Repeater werden keine Registrierungsgebühren erhoben.
 
-###### Art. 35 Störende Fernmeldeanlagen sowie Ortungs- und Überwachungssysteme
+###### Art. 35[^22] Vorführungen, Tests und Reparaturen von Funkanlagen zur Wahrung der öffentlichen Sicherheit durch Wirtschaftsakteurinnen
 
-<sup>1</sup> Für störende Fernmeldeanlagen sowie Ortungs- und Überwachungssysteme gilt Artikel 24 sinngemäss.
-
-<sup>2</sup> Es wird maximal eine Bandbreite von 50 kHz pro Bewilligung verrechnet.
+Bei Vorführungen, Tests und Reparaturen nach Artikel 59*a* VNF[^23] beträgt die Gebühr für die Verwaltung und technische Kontrolle des Frequenzspektrums 312 Franken pro Bewilligung.
 
 ###### Art. 36 Reduktion der Verwaltungsgebühren für die Verbreitung <br>von Radio- und Fernsehprogrammen
 
-<sup>1</sup> Werden Radio- und Fernsehveranstalter mit einem Zugangsrecht nach Artikel 53 Buchstabe b des Bundesgesetzes vom 24. März 2006[^12] über Radio und Fernsehen im Bereich der Verbreitung mittel- oder unmittelbar mit Verwaltungsgebühren für die Ausschreibung, Erteilung, Änderung und Aufhebung von Funkkonzessionen sowie für die Verwaltung und technische Kontrolle des Frequenzspektrums belastet, so reduziert die Behörde diese Verwaltungsgebühren um 60 Prozent.
+<sup>1</sup> Werden Radio- und Fernsehveranstalter mit einem Zugangsrecht nach Artikel 53 Buchstabe b des Bundesgesetzes vom 24. März 2006[^24] über Radio und Fernsehen im Bereich der Verbreitung mittel- oder unmittelbar mit Verwaltungsgebühren für die Ausschreibung, Erteilung, Änderung und Aufhebung von Funkkonzessionen sowie für die Verwaltung und technische Kontrolle des Frequenzspektrums belastet, so reduziert die Behörde diese Verwaltungsgebühren um 60 Prozent.
 
 <sup>2</sup> Bei digitaler Verbreitung gilt die Reduktion für den Teil der Übertragungskapazität, der gemäss der Funkkonzession für die Verbreitung von Programmen mit Zugangsrecht beansprucht wird.
 
-<sup>3</sup> Die Verwaltungsgebühr kann weiter reduziert werden, wenn es sich um Programme von Veranstaltern nach Artikel 79 Absatz 2 der Radio- und Fernsehverordnung vom 9. März 2007[^13] handelt.
+<sup>3</sup> Die Verwaltungsgebühr kann weiter reduziert werden, wenn es sich um Programme von Veranstaltern nach Artikel 79 Absatz 2 der Radio- und Fernsehverordnung vom 9. März 2007[^25] handelt.
 
 ###### Art. 37 Störungsermittlung
 
@@ -474,7 +494,7 @@ Bei Vorführungen von Funkanlagen beträgt die Gebühr für die Verwaltung und t
 
 Organisationen nach Artikel 40 Absatz 1<sup>bis</sup> FMG sind für die Erteilung, Änderung und Aufhebung von Funkkonzessionen und die Aufsicht darüber sowie für die Verwaltung und technische Kontrolle des Frequenzspektrums und der Orbitalpositionen von Satelliten von Verwaltungsgebühren befreit.
 
-# 3. Abschnitt: Prüfungen und Ausweisdoppel
+## 3. Abschnitt: Prüfungen und Ausweisdoppel
 
 ###### Art. 39 Prüfung zum Erwerb des beschränkt gültigen Betriebszeugnisses <br>für die Sportschifffahrt
 
@@ -515,7 +535,7 @@ Die Gebühr für die Erstellung eines Ausweisdoppels beträgt 50 Franken.
 
 Das BAKOM erhebt die Gebühren nach den Artikeln 39–43 im Voraus. Die Gebühren sind vor der Prüfung oder der Erstellung eines Ausweisdoppels zu bezahlen.
 
-# 4. Abschnitt: Adressierungselemente
+## 4. Abschnitt: Adressierungselemente
 
 ###### Art. 45 Zuteilung von Adressierungselementen
 
@@ -525,7 +545,7 @@ Das BAKOM erhebt die Gebühren nach den Artikeln 39–43 im Voraus. Die Gebühre
 
 <sup>3</sup> Für die Zuteilung einer Kurznummer wird die Verwaltungsgebühr nach Zeitaufwand berechnet. Ausgenommen sind die Kurznummern für die freie Wahl der Dienstanbieterin für nationale und internationale Verbindungen.
 
-<sup>4</sup> Sind die Pauschalen nach den Absätzen 1 und 2 für eine sofortige Neuzuteilung von Adressierungselementen nach Artikel 7 Absatz 2 AEFV[^14] unangemessen hoch, so wird die Verwaltungsgebühr stattdessen nach dem Zeitaufwand berechnet.
+<sup>4</sup> Sind die Pauschalen nach den Absätzen 1 und 2 für eine sofortige Neuzuteilung von Adressierungselementen nach Artikel 7 Absatz 2 AEFV[^26] unangemessen hoch, so wird die Verwaltungsgebühr stattdessen nach dem Zeitaufwand berechnet.
 
 <sup>5</sup> Für die Zuteilung eines Rufzeichens für die Übertragung von Daten (*Packet Radio*) auf den Frequenzen des Jedermannsfunks beträgt die Verwaltungsgebühr 35 Franken.
 
@@ -560,13 +580,13 @@ Für die Verwaltung von Einzelnummern beträgt die Verwaltungsgebühr ab dem Jah
 
 <sup>8</sup> Für die Verwaltung eines Rufzeichens im Zusammenhang mit Amateurfunkanlagen beträgt die Verwaltungsgebühr ab dem Jahr nach der Zuteilung jährlich 50 Franken. Für die Erstellung eines Doppels des im Rahmen der Zuteilung des Rufzeichens vergebenen Lichtbildausweises beträgt die Gebühr 50 Franken.
 
-<sup>9</sup> Die in diesem Artikel verwendeten Begriffe und Abkürzungen sind im Anhang der AEFV[^15] erklärt.
+<sup>9</sup> Die in diesem Artikel verwendeten Begriffe und Abkürzungen sind im Anhang der AEFV[^27] erklärt.
 
 ###### Art. 47 Ausnahmen von der Gebührenerhebung
 
 Keine Verwaltungsgebühren werden erhoben für:
 
-- a. die Verwaltung der Kennzahlen ohne formelle Zuteilung nach Artikel 18 AEFV[^16];
+- a. die Verwaltung der Kennzahlen ohne formelle Zuteilung nach Artikel 18 AEFV[^28];
 - b. die Zuteilung von Nummernblöcken nach Artikel 23*a* Absatz 2 AEFV;
 - c. die Verwaltung der Nummern ohne formelle Zuteilung nach Artikel 24*a* AEFV;
 - d. die Zuteilung und Verwaltung der Kurznummern nach Artikel 28 AEFV;
@@ -578,12 +598,14 @@ Keine Verwaltungsgebühren werden erhoben für:
 
 Dem Registrar von Domain-Namen mit der Endung «.swiss» wird jährlich eine Verwaltungsgebühr von 90 Franken, ohne Mehrwertsteuer, in Rechnung gestellt für die Zuteilung und Verwaltung:
 
-- a. eines Domain-Namens nach den Artikeln 27 Absatz 2 und 53 Absätze 1 und 3 der Verordnung vom 5. November 2014[^17] über Internet-Domains (VID); oder
+- a. eines Domain-Namens nach den Artikeln 27 Absatz 2 und 53 Absätze 1 und 3 der Verordnung vom 5. November 2014[^29] über Internet-Domains (VID); oder
 - b. eines Domain-Namens, der mittels Namenszuteilungsmandat nach den Artikeln 53 Absatz 1 Buchstabe f und 56 VID zugeteilt wird.
 
 <sup>2</sup> Für die Erstellung eines Namenszuteilungsmandats nach Artikel 56 VID wird den Gesuchstellenden für Domain-Namen mit der Endung «.swiss» eine einmalige Verwaltungsgebühr von 2500 Franken, ohne Mehrwertsteuer, in Rechnung gestellt. Die Gebühr für die Erneuerung des Mandats beträgt 850 Franken, ohne Mehrwertsteuer.
 
 <sup>3</sup> Führt die Erstellung oder Erneuerung eines Namenszuteilungsmandats zu einem übermässigen Aufwand, so werden zusätzlich zu den nach Absatz 2 erhobenen Verwaltungsgebühren Zuschläge nach Zeitaufwand berechnet, ohne Mehrwertsteuer.
+
+<sup>4</sup> Wird nach Artikel 56 Absatz 8<sup>bis</sup> VID ein Namenszuteilungsmandat aufgelöst, so erhebt das BAKOM eine Gebühr, die nach Zeitaufwand berechnet wird, ohne Mehrwertsteuer.[^30]
 
 ###### Art. 49 Übertragung von Aufgaben der Verwaltung von Adressierungselementen
 
@@ -595,12 +617,12 @@ Werden Aufgaben der Verwaltung von Adressierungselementen aufgrund eines Ausschr
 
 Folgende Verordnungen werden aufgehoben:
 
-- a. Verordnung vom 7. Dezember 2007[^18] über die Gebühren im Fernmeldebereich;
-- b. Fernmeldegebührenverordnung UVEK vom 7. Dezember 2007[^19].
+- a. Verordnung vom 7. Dezember 2007[^31] über die Gebühren im Fernmeldebereich;
+- b. Fernmeldegebührenverordnung UVEK vom 7. Dezember 2007[^32].
 
 ###### Art. 51 Übergangsbestimmungen betreffend die Funkkonzessionsgebühren bei analoger Verbreitung von Radioprogrammen
 
-<sup>1</sup> Bis zur Aufgabe der analogen Verbreitung von Radioprogrammen entspricht die Funkkonzessionsgebühr der letztmals beim entsprechenden Veranstalter erhobenen Konzessionsabgabe nach Artikel 22 des Bundesgesetzes vom 24. März 2006<sup>[^20]</sup> über Radio und Fernsehen; sie beträgt mindestens 10 000 Franken.
+<sup>1</sup> Bis zur Aufgabe der analogen Verbreitung von Radioprogrammen entspricht die Funkkonzessionsgebühr der letztmals beim entsprechenden Veranstalter erhobenen Konzessionsabgabe nach Artikel 22 des Bundesgesetzes vom 24. März 2006<sup>[^33]</sup> über Radio und Fernsehen; sie beträgt mindestens 10 000 Franken.
 
 <sup>2</sup> Bei einer starken Reduktion des Verbreitungsgebiets kann eine Reduktion der Funkkonzessionsgebühr vorgesehen werden.
 
@@ -619,20 +641,33 @@ Diese Verordnung tritt am 1. Januar 2021 in Kraft.
 [^1]: SR 784.10
 [^2]: SR 172.041.1
 [^3]: SR 784.104
-[^4]: BBl 2011 525
-[^5]: SR 745.1
-[^6]: SR 748.0
-[^7]: SR 172.041.1
-[^8]: SR 784.102.1
-[^9]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 749).
-[^10]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 749).
-[^11]: SR 784.102.1
-[^12]: SR 784.40
-[^13]: SR 784.401
-[^14]: SR 784.104
-[^15]: SR 784.104
-[^16]: SR 784.104
-[^17]: SR 784.104.2
-[^18]: [AS 2007 7091; 2012 6583; 2015 4427; 2017 5931 Anhang Ziff. 2, 6333]
-[^19]: [AS 2007 7101; 2009 5851; 2012 6585; 2013 4079; 2014 4379; 2015 2801; 2017 6335]
-[^20]: SR 784.40
+[^4]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 723).
+[^5]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 723).
+[^6]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 723).
+[^7]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 723).
+[^8]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 723).
+[^9]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 723).
+[^10]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 723).
+[^11]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 723).
+[^12]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 723).
+[^13]: BBl 2011 525
+[^14]: SR 745.1
+[^15]: SR 748.0
+[^16]: SR 172.041.1
+[^17]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 723).
+[^18]: SR 784.102.1
+[^19]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 749).
+[^20]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 749).
+[^21]: SR 784.102.1
+[^22]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 723).
+[^23]: SR 784.102.1
+[^24]: SR 784.40
+[^25]: SR 784.401
+[^26]: SR 784.104
+[^27]: SR 784.104
+[^28]: SR 784.104
+[^29]: SR 784.104.2
+[^30]: Eingefügt durch Ziff. II der V vom 28. Jun. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^31]: [AS 2007 7091; 2012 6583; 2015 4427; 2017 5931 Anhang Ziff. 2, 6333]
+[^32]: [AS 2007 7101; 2009 5851; 2012 6585; 2013 4079; 2014 4379; 2015 2801; 2017 6335]
+[^33]: SR 784.40
