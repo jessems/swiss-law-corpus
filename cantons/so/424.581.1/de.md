@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "424.581.1"
 title: "Errichtung einer Pensionskasse für die christkatholischen und evangelisch-reformierten Geistlichen des Kantons Solothurn"
 lang: "de"
-version: "1963-06-26"
-source: "https://bgs.so.ch/api/de/texts_of_law/424.581.1/versions/3746/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/424.581.1/versions/5406/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15622"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Errichtung einer Pensionskasse für die christkatholischen und evangelisch-reformierten Geistlichen des Kantons Solothurn
 
-Vom 20.10.1920 (Stand 26.06.1963)
+Vom 20.10.1920 (Stand 01.01.2024)
 
 Der Kantonsrat von Solothurn
 
@@ -37,7 +37,7 @@ beschliesst :
 
 ###### § 4 IV. Statuten
 
-<sup>1</sup> Die von der Hauptversammlung der Versicherten und den Delegierten der beidseitigen Kirchgemeindeverbände festzustellenden und der Genehmigung des Regierungsrates unterliegenden Statuten bestimmen im Rahmen der Grundsätze dieses Beschlusses:
+<sup>1</sup> Die von der Hauptversammlung der Versicherten und den Delegierten der beidseitigen Kirchgemeindeverbände festzustellenden Statuten bestimmen im Rahmen der Grundsätze dieses Beschlusses:\*
 
 - a) die Beiträge der Versicherten an die Pensionskasse;
 - b) die Leistungen der Pensionskasse an die Versicherten und ihre Hinterbliebenen hinsichtlich der Höhe der Renten und durch Umgrenzung des Kreises der Anspruchsberechtigten;
@@ -83,7 +83,7 @@ beschliesst :
 
 - a) die Zinse des Stammkapitals;
 - b) die jährlichen Beiträge (Prämien), die Nachzahlungen und die Wiedereinzahlungen der Mitglieder;
-- c) die jährlichen Beiträge des Staates;
+- c)\* …
 - d) die jährlichen Beiträge der Kirchgemeinden;
 - e) allfällige weitere Subventionen.
 
@@ -95,7 +95,7 @@ beschliesst :
 
 <sup>1</sup> Die jährlichen Beiträge der Kirchgemeinden sind durch verbindliche Zusicherungsbeschlüsse der Gemeinden beziehungsweise Kirchgemeinderäte in ihren Mindestsummen festgesetzt.
 
-###### § 11 d) Staatsbeitrag[^2]
+###### § 11\* …
 
 ###### § 12 VIII. Leistungen der Kasse a) Sicherstellung der Hilfe
 
@@ -115,19 +115,17 @@ beschliesst :
 
 ###### § 15 X. Organisation a) Generalversammlung und Verwaltungskommission
 
-<sup>1</sup> Die Pensionskasse wird durch die Versicherten, die Kirchgemeindeverbände und den Staat verwaltet.
+<sup>1</sup> Die Pensionskasse wird durch die Versicherten und die Kirchgemeindeverbände verwaltet.\*
 
-<sup>2</sup> Die Generalversammlung besteht aus den Versicherten sowie je 3 Delegierten des Verbandes der evangelisch-reformierten Kirchgemeinden und der Gesamtheit der christkatholischen Kirchgemeinden. Der Vertreter des Staates und die Vertreter der beidseitigen Kirchgemeinden in der Verwaltungskommission sind berechtigt, an der Generalversammlung mit beratender Stimme teilzunehmen.
+<sup>2</sup> Die Generalversammlung besteht aus den Versicherten sowie je 3 Delegierten des Verbandes der evangelisch-reformierten Kirchgemeinden und der Gesamtheit der christkatholischen Kirchgemeinden. Die Vertreter der beidseitigen Kirchgemeinden in der Verwaltungskommission sind berechtigt, an der Generalversammlung mit beratender Stimme teilzunehmen.\*
 
-<sup>3</sup> Die Verwaltungskommission setzt sich aus 9 Mitgliedern zusammen. Die Geistlichkeit bezeichnet in der Hauptversammlung in konfessionell getrennter Wahlverhandlung der christkatholischen und evangelisch-reformierten Pfarrer für jede dieser Gruppen 2 Mitglieder. Dem Staat steht ein vom Regierungsrat zu ernennender Vertreter zu. Der Verband der evangelisch-reformierten Kirchgemeinden und die Gesamtheit der christkatholischen Kirchgemeinden bezeichnen je 2 Vertreter.
+<sup>3</sup> Die Verwaltungskommission setzt sich aus 8 Mitgliedern zusammen. Die Geistlichkeit bezeichnet in der Hauptversammlung in konfessionell getrennter Wahlverhandlung der christkatholischen und evangelisch-reformierten Pfarrer für jede dieser Gruppen 2 Mitglieder. Der Verband der evangelisch-reformierten Kirchgemeinden und die Gesamtheit der christkatholischen Kirchgemeinden bezeichnen je 2 Vertreter.\*
 
 ###### § 16 b) Kassa- und Rechnungswesen
 
 <sup>1</sup> Das Kassa- und Rechnungswesen der Pensionskasse wird durch die Verwaltungskommission und einen Verwalter besorgt.
 
-###### § 17 XI. Verhältnis zum Staat
-
-<sup>1</sup> Dem Regierungsrat ist alljährlich durch die Verwaltungskommission ein Bericht mit Vermögens- und Verwaltungsrechnung einzureichen.
+###### § 17\* …
 
 ###### § 18 XII. Auflösung und Vereinigung
 
@@ -153,13 +151,26 @@ GS 67, 766
 |---|---|---|---|---|
 | 20.10.1920 | 20.10.1920 | Erlass | Erstfassung | GS 67, 766 |
 | 26.06.1963 | 26.06.1963 | § 7 Abs. 2 | geändert | - |
+| 17.05.2023 | 01.01.2024 | § 4 Abs. 1 | geändert | GS 2023, 17 |
+| 17.05.2023 | 01.01.2024 | § 8 Abs. 1, c) | aufgehoben | GS 2023, 17 |
+| 17.05.2023 | 01.01.2024 | § 11 | aufgehoben | GS 2023, 17 |
+| 17.05.2023 | 01.01.2024 | § 15 Abs. 1 | geändert | GS 2023, 17 |
+| 17.05.2023 | 01.01.2024 | § 15 Abs. 2 | geändert | GS 2023, 17 |
+| 17.05.2023 | 01.01.2024 | § 15 Abs. 3 | geändert | GS 2023, 17 |
+| 17.05.2023 | 01.01.2024 | § 17 | aufgehoben | GS 2023, 17 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.10.1920 | 20.10.1920 | Erstfassung | GS 67, 766 |
+| § 4 Abs. 1 | 17.05.2023 | 01.01.2024 | geändert | GS 2023, 17 |
 | § 7 Abs. 2 | 26.06.1963 | 26.06.1963 | geändert | - |
+| § 8 Abs. 1, c) | 17.05.2023 | 01.01.2024 | aufgehoben | GS 2023, 17 |
+| § 11 | 17.05.2023 | 01.01.2024 | aufgehoben | GS 2023, 17 |
+| § 15 Abs. 1 | 17.05.2023 | 01.01.2024 | geändert | GS 2023, 17 |
+| § 15 Abs. 2 | 17.05.2023 | 01.01.2024 | geändert | GS 2023, 17 |
+| § 15 Abs. 3 | 17.05.2023 | 01.01.2024 | geändert | GS 2023, 17 |
+| § 17 | 17.05.2023 | 01.01.2024 | aufgehoben | GS 2023, 17 |
 
 [^1]: Heute gilt das Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954.
-[^2]: Die Beiträge des Staates werden nach § 12 des Gesetzes über die Beteiligung des Staates an der Roth-Stiftung des Kantons Solothurn vom 29. März 1925, Fassung vom 31. März 1946 (423.581.2), berechnet.
