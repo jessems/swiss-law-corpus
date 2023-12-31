@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/796"
 title: "Ordonnance du 7 novembre 2018 sur les jeux d'argent (OJAr)"
 short: "OJAr"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/796/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2018-796-20230901-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/796/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-796-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les jeux d’argent
 
 (OJAr)
 
-du 7 novembre 2018 (État le 1<sup>er</sup> septembre 2023)
+du 7 novembre 2018 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -943,6 +943,12 @@ Les maisons de jeu et les exploitants de jeux de grande envergure introduisent d
 
 <sup>4</sup> Les personnes exclues des jeux peuvent contester auprès de la maison de jeu ou de l’exploitant de jeux de grande envergure, l’inscription dans le registre des données qui les concernent.
 
+###### Art. 85a[^9] Transmission des données et compétence en cas de cessation d’activité d’une maison de jeu ou d’un exploitant de jeux de grande envergure
+
+<sup>1</sup> Si une maison de jeu ou un exploitant de jeux de grande envergure cesse d’exercer son activité, les données qu’il a introduites dans le registre des exclusions sont transmises respectivement à la maison de jeu la plus proche ou à l’exploitant de loteries et de paris sportifs dont le siège est le plus proche.
+
+<sup>2</sup> Les demandes de levée de l’exclusion au sens de l’art. 81 LJAr sont traitées par la maison de jeu ou l’exploitant de loteries et de paris sportifs auquel les données ont été transmises.
+
 ###### Art. 86 Rapport sur la protection sociale (art. 84 LJAr)
 
 <sup>1</sup> L’autorité de surveillance compétente vérifie si le rapport visé à l’art. 84 LJAr permet de conclure que les mesures de protection des joueurs prises par la maison de jeu ou l’exploitant de jeux de grande envergure sont efficaces. Elle peut faire appel à des experts externes.
@@ -1005,7 +1011,7 @@ L’exploitant de jeux en ligne met à la disposition du joueur, de manière bie
 
 ###### Art. 92 Délai pour le blocage
 
-Les fournisseurs d’accès à Internet[^9] bloquent l’accès aux offres de jeu communiquées par la CFMJ et l’autorité intercantonale dans un délai maximal de cinq jours ouvrables.
+Les fournisseurs d’accès à Internet[^10] bloquent l’accès aux offres de jeu communiquées par la CFMJ et l’autorité intercantonale dans un délai maximal de cinq jours ouvrables.
 
 ###### Art. 93 Méthode de blocage
 
@@ -1081,7 +1087,7 @@ Elle peut notamment traiter les données personnelles suivantes, y compris les d
 
 <sup>3</sup> La CFMJ s’assure de la sécurité adéquate des données conservées sous forme électronique ou sous forme papier.
 
-<sup>4</sup> Passé le délai prévu à l’al. 1, la CFMJ s’assure de la destruction des données. Les dispositions de la loi du 26 juin 1998 sur l’archivage[^10] sont réservées.
+<sup>4</sup> Passé le délai prévu à l’al. 1, la CFMJ s’assure de la destruction des données. Les dispositions de la loi du 26 juin 1998 sur l’archivage[^11] sont réservées.
 
 ###### Art. 99 Registre
 
@@ -1138,7 +1144,7 @@ La CFMJ peut percevoir des émoluments majorés de 50 % au plus pour des prestat
 
 ###### Art. 108 Échéance, intérêts et prescription
 
-L’ordonnance générale du 8 septembre 2004 sur les émoluments[^11] s’applique par analogie à l’échéance, aux intérêts et à la prescription.
+L’ordonnance générale du 8 septembre 2004 sur les émoluments[^12] s’applique par analogie à l’échéance, aux intérêts et à la prescription.
 
 ## Section 4 Autorité intercantonale de surveillance et d’exécution
 
@@ -1148,7 +1154,7 @@ Sur demande dûment motivée, l’autorité intercantonale donne accès aux auto
 
 ###### Art. 110 Lutte contre la manipulation de compétitions sportives
 
-<sup>1</sup> L’autorité intercantonale est désignée plateforme nationale au sens de l’art. 13 de la Convention du Conseil de l’Europe du 18 septembre 2014 sur la manipulation de compétitions sportives[^12].
+<sup>1</sup> L’autorité intercantonale est désignée plateforme nationale au sens de l’art. 13 de la Convention du Conseil de l’Europe du 18 septembre 2014 sur la manipulation de compétitions sportives[^13].
 
 <sup>2</sup> En sa qualité de centre d’information, elle reçoit les informations en lien avec la lutte contre les manipulations de compétitions sportives, notamment les informations relatives aux paris atypiques et suspects, les collecte, les traite et les transmet conformément à l’art. 73.
 
@@ -1287,7 +1293,7 @@ Pour permettre la vérification du produit brut des jeux en ligne, la maison de 
 
 <sup>2</sup> Un intérêt sur les montants à rembourser est accordé sur le trop-perçu d’acomptes et d’impôts à partir de la date d’exigibilité de l’impôt.
 
-<sup>3</sup> Les taux applicables à l’intérêt moratoire et à l’intérêt sur les montants à rembourser correspondent aux pourcentages fixés par le Département fédéral des finances sur la base des art. 162 à 164 de la loi du 14 décembre 1990 sur l’impôt direct[^13].
+<sup>3</sup> Les taux applicables à l’intérêt moratoire et à l’intérêt sur les montants à rembourser correspondent aux pourcentages fixés par le Département fédéral des finances sur la base des art. 162 à 164 de la loi du 14 décembre 1990 sur l’impôt direct[^14].
 
 ###### Art. 126 Taxation et perception de l’impôt cantonal (art. 123, al. 2, LJAr)
 
@@ -1315,11 +1321,11 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 ###### Art. 129 Exclusions régies par l’ancien droit
 
-Les personnes exclues en application de l’art. 22, al. 1, let. a et b, et 4, de la loi du 18 décembre 1998 sur les maisons de jeu (LMJ)[^14] qui figurent dans les registres des exclusions tenus par les maisons de jeu prévus à l’art. 22, al. 5, LMJ, figureront dans le registre des personnes exclues visées à l’art. 82 LJAr.
+Les personnes exclues en application de l’art. 22, al. 1, let. a et b, et 4, de la loi du 18 décembre 1998 sur les maisons de jeu (LMJ)[^15] qui figurent dans les registres des exclusions tenus par les maisons de jeu prévus à l’art. 22, al. 5, LMJ, figureront dans le registre des personnes exclues visées à l’art. 82 LJAr.
 
 ###### Art. 130 Automates de jeux qualifiés d’automates de jeux d’adresse selon l’ancien droit
 
-Les automates de jeux qualifiés d’automates de jeux d’adresse par décision exécutoire de la CFMJ en application de la LMJ[^15] sont considérés comme des jeux d’adresse exploités de manière automatisée au sens de la LJAr.
+Les automates de jeux qualifiés d’automates de jeux d’adresse par décision exécutoire de la CFMJ en application de la LMJ[^16] sont considérés comme des jeux d’adresse exploités de manière automatisée au sens de la LJAr.
 
 ###### Art. 131 Entrée en vigueur
 
@@ -1328,7 +1334,7 @@ Les automates de jeux qualifiés d’automates de jeux d’adresse par décision
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2019, sous réserve de l’al. 2 et à l’exception des dispositions suivantes:
 
 - a. Les art. 92 à 95 entrent en vigueur le 1<sup>er</sup> juillet 2019;
-- b. Les art. 41*a* et 41*c* de l’annexe 2, ch. II 3, entrent en vigueur en même temps que les art. 11, al. 1, 16 al, 2<sup>bis</sup>, let. a<sup>bis</sup>, 20*a*, 38, al. 3 et 64, al. 1, let. d, de la modification du 28 septembre 2018[^16] de la loi du 13 octobre 1965 sur l’impôt anticipé[^17].
+- b. Les art. 41*a* et 41*c* de l’annexe 2, ch. II 3, entrent en vigueur en même temps que les art. 11, al. 1, 16 al, 2<sup>bis</sup>, let. a<sup>bis</sup>, 20*a*, 38, al. 3 et 64, al. 1, let. d, de la modification du 28 septembre 2018[^17] de la loi du 13 octobre 1965 sur l’impôt anticipé[^18].
 
 <sup>2</sup> Si les résultats de la votation du 10 juin 2018 sont validés après le 24 décembre 2018, la présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2020, à l’exception des dispositions suivantes: les art. 41*a* et 41*c* de l’annexe 2, ch. II 3, entrent en vigueur en même temps que les art. 11, al. 1, 16 al, 2<sup>bis</sup>, let. a<sup>bis</sup>, 20*a*, 38, al. 3 et 64, al. 1, let. d, de la modification du 28 septembre 2018 de la loi du 13 octobre 1965 sur l’impôt anticipé.
 
@@ -1357,14 +1363,14 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 27 mai 1924 relative à la loi fédérale sur les loteries et les paris professionnels[^18];
-- 2. l’ordonnance du 24 septembre 2004 sur les maisons de jeu[^19].
+- 1. l’ordonnance du 27 mai 1924 relative à la loi fédérale sur les loteries et les paris professionnels[^19];
+- 2. l’ordonnance du 24 septembre 2004 sur les maisons de jeu[^20].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^20]
+…[^21]
 
 [^1]: RS 935.51
 [^2]: RS 946.231
@@ -1374,15 +1380,16 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^6]: RS 235.1
 [^7]: Nouvelle teneur selon l’annexe 2 ch. II 134 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^8]: RS 415.0
-[^9]: Nouvelle expression selon l’annexe ch. 1 de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
-[^10]: RS 152.1
-[^11]: RS 172.041.1
-[^12]: RS 0.415.4
-[^13]: RS 642.11
-[^14]: [RO 2000 677, 2006 2197 annexe ch. 133 5599 ch. I 15. RO 2018 5103 annexe ch. I 2]
+[^9]: Introduit par le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 799).
+[^10]: Nouvelle expression selon l’annexe ch. 1 de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^11]: RS 152.1
+[^12]: RS 172.041.1
+[^13]: RS 0.415.4
+[^14]: RS 642.11
 [^15]: [RO 2000 677, 2006 2197 annexe ch. 133 5599 ch. I 15. RO 2018 5103 annexe ch. I 2]
-[^16]: FF 2018 6093
-[^17]: RS 642.21
-[^18]: [RS 10 258; RO 1948 1161 art. 1, 1997 2779 ch. II 63, 2006 4705 ch. II 105, 2007 4477 ch. IV 79, 2011 4913 art. 4]
-[^19]: [RO 2004 4395, 2007 3989 annexe ch. II 9 4477 ch. IV 80, 2009 5037, 2010 5545, 2015 4019 annexe ch. 4, 2017 27]
-[^20]: Les mod. peuvent être consultées au RO 2018 5155.
+[^16]: [RO 2000 677, 2006 2197 annexe ch. 133 5599 ch. I 15. RO 2018 5103 annexe ch. I 2]
+[^17]: FF 2018 6093
+[^18]: RS 642.21
+[^19]: [RS 10 258; RO 1948 1161 art. 1, 1997 2779 ch. II 63, 2006 4705 ch. II 105, 2007 4477 ch. IV 79, 2011 4913 art. 4]
+[^20]: [RO 2004 4395, 2007 3989 annexe ch. II 9 4477 ch. IV 80, 2009 5037, 2010 5545, 2015 4019 annexe ch. 4, 2017 27]
+[^21]: Les mod. peuvent être consultées au RO 2018 5155.
