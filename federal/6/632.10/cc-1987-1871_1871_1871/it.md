@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD)"
 short: "LTD"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20220101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20240101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sulla tariffa delle dogane
 
 (LTD)
 
-del 9 ottobre 1986 (Stato 1° gennaio 2022)
+del 9 ottobre 1986 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -54,11 +54,11 @@ Il Consiglio federale può, di sua iniziativa, aumentare singole aliquote della 
 
 <sup>3</sup>
 
-Se gli interessi dell’economia svizzera lo esigono, il Consiglio federale può, indipendentemente da qualsiasi trattato tariffale e dopo essersi consultato con la Commissione di periti doganali:
+Se gli interessi dell’economia svizzera lo esigono, il Consiglio federale può, indipendentemente da qualsiasi trattato tariffale e dopo essersi consultato con la Commissione per la politica economica:[^7]
 
 - a. diminuire adeguatamente le aliquote;
 - b. ordinare di non riscuotere temporaneamente, totalmente o in parte, i dazi che gravano determinate merci;
-- c.[^7] determinare i contingenti doganali.[^8]
+- c.[^8] determinare i contingenti doganali.[^9]
 
 ###### Art. 5 Tariffa d’esportazione
 
@@ -80,25 +80,25 @@ In circostanze straordinarie, segnatamente nel caso di cataclismi, di carestia o
 
 Se, per effetto di provvedimenti esteri o di condizioni straordinarie all’estero, le relazioni commerciali con l’estero fossero influenzate a tal punto da pregiudicare interessi economici svizzeri essenziali, il Consiglio federale può, fintanto che le condizioni lo esigano, mutare le relative aliquote, gravare di diritti doganali le merci esenti e prendere qualunque altra misura opportuna.
 
-# Sezione 4: Statistica del commercio esterno[^9]
+# Sezione 4: Statistica del commercio esterno[^10]
 
-###### Art. 8[^10]
+###### Art. 8[^11]
 
 Sull’importazione, l’esportazione e il transito delle merci attraverso la linea doganale svizzera è allestita una statistica (statistica del commercio esterno).
 
-# Sezione 5: Modifiche della tariffa generale delle dogane decise dal Consiglio federale sulla base di convenzioni internazionali[^11]
+# Sezione 5: Modifiche della tariffa generale delle dogane decise dal Consiglio federale sulla base di convenzioni internazionali[^12]
 
-###### Art. 9[^12] Modifiche nell’ambito del Sistema armonizzato[^13]
+###### Art. 9[^13] Modifiche nell’ambito del Sistema armonizzato[^14]
 
-<sup>1</sup> Il Consiglio federale è autorizzato a accettare gli emendamenti raccomandati dal Consiglio di cooperazione doganale in virtù dell’articolo 16 della Convenzione internazionale del 14 giugno 1983[^14] sul sistema armonizzato di designazione e di codificazione delle merci e ad adattare la tariffa generale.
+<sup>1</sup> Il Consiglio federale è autorizzato a accettare gli emendamenti raccomandati dal Consiglio di cooperazione doganale in virtù dell’articolo 16 della Convenzione internazionale del 14 giugno 1983[^15] sul sistema armonizzato di designazione e di codificazione delle merci e ad adattare la tariffa generale.
 
 <sup>2</sup> Esso può, giusta l’articolo 3 capoverso 1 lettera c di questa Convenzione, designare delle linee tariffarie della tariffa generale quali linee statistiche nella tariffa d’uso, sempre che ciò non implichi una modificazione dell’aggravio daziario.
 
-###### Art. 9a[^15] Modifiche convenute nell’ambito dell’OMC
+###### Art. 9a[^16] Modifiche convenute nell’ambito dell’OMC
 
-Il Consiglio federale è abilitato a modificare temporaneamente la tariffa generale delle dogane quando una modifica della lista LIX-Svizzera-Liechtenstein<sup>©La_lista_d®</sup>[^16] si applica provvisoriamente.
+Il Consiglio federale è abilitato a modificare temporaneamente la tariffa generale delle dogane quando una modifica della lista LIX-Svizzera-Liechtenstein<sup>©La_lista_d®</sup>[^17] si applica provvisoriamente.
 
-# Sezione 6:[^17] Applicazione di accordi internazionali nel settore agricolo
+# Sezione 6:[^18] Applicazione di accordi internazionali nel settore agricolo
 
 ###### Art. 10 Modificazione delle aliquote di dazio
 
@@ -106,62 +106,62 @@ Il Consiglio federale è abilitato a modificare temporaneamente la tariffa gener
 
 <sup>2</sup> Le autorità incaricate dell’esecuzione registrano con la necessaria frequenza i dati relativi ai quantitativi importati e ai prezzi dei prodotti agricoli indispensabili per fissare le aliquote di dazio.
 
-<sup>3</sup> Se le condizioni di mercato richiedono adeguamenti frequenti, il Consiglio federale può delegare la competenza di cui al capoverso 1 al Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) o all’Ufficio federale dell’agricoltura. Può delegare tale competenza all’Ufficio federale dell’agricoltura soltanto se a quest’ultimo accorda un margine di manovra limitato per determinare le aliquote di dazio.[^18]
+<sup>3</sup> Se le condizioni di mercato richiedono adeguamenti frequenti, il Consiglio federale può delegare la competenza di cui al capoverso 1 al Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) o all’Ufficio federale dell’agricoltura. Può delegare tale competenza all’Ufficio federale dell’agricoltura soltanto se a quest’ultimo accorda un margine di manovra limitato per determinare le aliquote di dazio.[^19]
 
 <sup>4</sup>
 
-Fatto salvo l’articolo 13 capoverso 1 lettere c e d della presente legge, negli articoli 20–22 della legge del 20 aprile 1998[^19] sull’agricoltura sono disciplinati i seguenti principi e competenze:
+Fatto salvo l’articolo 13 capoverso 1 lettere c e d della presente legge, negli articoli 20–22 della legge del 20 aprile 1998[^20] sull’agricoltura sono disciplinati i seguenti principi e competenze:
 
 - a. la determinazione di prezzi soglia;
 - b. la determinazione, la modifica e la ripartizione dei contingenti doganali elencati nell’allegato 2;
-- c. la determinazione, la modifica e la ripartizione di contingenti doganali per prodotti agricoli conformemente all’articolo 4 capoverso 3 lettera c.[^20]
+- c. la determinazione, la modifica e la ripartizione di contingenti doganali per prodotti agricoli conformemente all’articolo 4 capoverso 3 lettera c.[^21]
 
 ###### Art. 11 Clausole di salvaguardia
 
 <sup>1</sup> Secondo le clausole di salvaguardia menzionate negli accordi internazionali relativi al settore agricolo, il Consiglio federale può aumentare temporaneamente le aliquote della tariffa generale concernenti i prodotti agricoli.
 
-<sup>2</sup> In casi urgenti, la decisione è presa dal Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^21].
+<sup>2</sup> In casi urgenti, la decisione è presa dal Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^22].
 
 <sup>3</sup> Il DEFR può istituire una commissione consultiva incaricata di applicare le clausole di salvaguardia in materia di prezzi e quantitativi.
 
-# Sezione 7:[^22] Rapporto, approvazione e modificazione della tariffa delle dogane
+# Sezione 7:[^23] Rapporto, approvazione e modificazione della tariffa delle dogane
 
-###### Art. 12[^23] Modificazione della tariffa generale
+###### Art. 12[^24] Modificazione della tariffa generale
 
-<sup>1</sup> Se il Consiglio federale aumenta singole aliquote della tariffa generale conformemente all’articolo 3, esso propone contemporaneamente la relativa modificazione della legge.[^24]
+<sup>1</sup> Se il Consiglio federale aumenta singole aliquote della tariffa generale conformemente all’articolo 3, esso propone contemporaneamente la relativa modificazione della legge.[^25]
 
 <sup>2</sup> Le relative ordinanze sono valevoli non oltre l’entrata in vigore della modificazione di legge che le sostituisce oppure sino al momento in cui la modificazione proposta fosse respinta dall’Assemblea federale o dal popolo.
 
-###### Art. 13[^25] Applicazione temporanea di accordi e altri provvedimenti
+###### Art. 13[^26] Applicazione temporanea di accordi e altri provvedimenti
 
 <sup>1</sup>
 
-Il Consiglio federale riferisce annualmente all’Assemblea federale, se:[^26]
+Il Consiglio federale riferisce annualmente all’Assemblea federale, se:[^27]
 
 - a. applica accordi a titolo provvisorio (art. 4 cpv. 1);
-- b.[^27] sono adottati provvedimenti in base agli articoli 4–7 e 9*a*o in base alla sezione 6;
+- b.[^28] sono adottati provvedimenti in base agli articoli 4–7 e 9*a*o in base alla sezione 6;
 - c. vengono fissati nuovi prezzi soglia;
 - d. sono stabiliti nuovi quantitativi di contingenti doganali o nuove ripartizioni temporali.
 
 <sup>2</sup> L’Assemblea federale approva gli accordi e decide in merito al mantenimento, al completamento o alla modificazione dei provvedimenti, sempre che non siano già stati abrogati.
 
-# Sezione 8:[^28] Disposizioni finali
+# Sezione 8:[^29] Disposizioni finali
 
-###### Art. 14
+###### Art. 14[^30] Commissione per la politica economica
 
-Il Consiglio federale istituisce una commissione peritale doganale quale organo consultivo.
+Il Consiglio federale istituisce una Commissione per la politica economica quale organo consultivo.
 
 ###### Art. 15 Esecuzione
 
 <sup>1</sup> Il Consiglio federale è incaricato dell’esecuzione. Esso emana le disposizioni transitorie.
 
-<sup>2</sup> L’Ufficio federale della dogana e della sicurezza dei confini pubblica la tariffa d’uso.[^29]
+<sup>2</sup> L’Ufficio federale della dogana e della sicurezza dei confini pubblica la tariffa d’uso.[^31]
 
 ###### Art. 16 Modificazione e abrogazione del diritto federale vigente
 
 <sup>1</sup> Il Consiglio federale adatta alla tariffa generale della presente legge le disposizioni della legislazione federale che recano voci tariffali e le mette in vigore simultaneamente alla presente legge.
 
-<sup>2</sup> La legge federale del 19 giugno 1959[^30] su la tariffa delle dogane svizzere è abrogata.
+<sup>2</sup> La legge federale del 19 giugno 1959[^32] su la tariffa delle dogane svizzere è abrogata.
 
 ###### Art. 17 Referendum e entrata in vigore
 
@@ -169,15 +169,23 @@ Il Consiglio federale istituisce una commissione peritale doganale quale organo 
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1988[^31]
+Data dell’entrata in vigore: 1° gennaio 1988[^33]
 
-# Disposizione finale[^32]
+# Disposizione finale[^34]
 
 Il Consiglio federale è autorizzato ad adeguare la tariffa generale in seguito alla soppressione della denaturazione dei cereali panificabili nell’ambito dell’abrogazione della legge sui cereali.
 
-Allegati 1 e 2
+Allegato 1
 
-# Tariffa Doganale[^33]
+(art. 1 cpv. 1)
+
+# Tariffa generale: Tariffa doganale svizzera[^35]
+
+Allegato 2
+
+(art. 1 cpv. 1 e 10 cpv. 4 lett. b)
+
+# Tariffa generale: Contingenti doganali<sup>[^36]</sup>
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta l’all. n. 1 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
@@ -185,30 +193,33 @@ Allegati 1 e 2
 [^4]: Nuovo testo giusta l’all. n. 1 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
 [^5]: Nuovo testo giusta l’all. n. 1 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
 [^6]: RS 946.201
-[^7]: Introdotta dall’all. n. 3 della LF del 29 apr. 1998 sull’agricoltura, in vigore dal 1° gen. 1999 (RU 1998 3033; FF 1996 IV 1).
-[^8]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° feb. 1992 (RU 1992 217; FF 1991 I 892).
-[^9]: Originaria Sez. 5. Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
-[^10]: Originario art. 10. Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
-[^11]: Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236; FF 1997 II 1).
-[^12]: Originario art. 11.
-[^13]: Introdotto dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236; FF 1997 II 1).
-[^14]: RS 0.632.11
-[^15]: Introdotto dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236; FF 1997 II 1).
-[^16]: La lista LIX-Svizzera-Liechtenstein non é pubblicata né nella RU, né nella RS. Un estratto può essere studiato o richiesto presso l’Ufficio federale della dogana e della sicurezza dei confini, Direzione generale delle dogane, Tariffa doganale, 3003 Berna (031/322 67 11).
-[^17]: Introdotta dal n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
-[^18]: Nuovo testo giusta l’all. n. 4 della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
-[^19]: RS 910.1
-[^20]: Nuovo testo giusta l’all. n. 3 della LF del 29 apr. 1998 sull’agricoltura, in vigore dal 1° gen. 1999 (RU 1998 3033; FF 1996 IV 1).
-[^21]: Nuova espr. giusta il n. I 16 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
-[^22]: Originaria Sez. 4.
-[^23]: Originario art. 8.
-[^24]: Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
-[^25]: Originario art. 9. Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
-[^26]: Nuovo testo giusta il n. I 1 della LF del 24 mar. 2006 sul nuovo dispositivo normativo concernente il rapporto sulla politica economica esterna, in vigore dal 1° gen. 2007 (RU 2006 4097; FF 2006 1709).
-[^27]: Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236; FF 1997 II 1).
-[^28]: Originaria Sez. 7. Gli originari art. 12 a 15 diventano art. 14 a 17.
-[^29]: Nuovo testo giusta il n. I 17 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^30]: [RU 1959 1397]
-[^31]: Art. 1 dell’O del 4 nov. 1987 (RU 1987 2309).
-[^32]: N. IV della LF del 24 mar. 2000 concernente l’abrogazione della L sui cereali, in vigore dal 1° lug. 2001 (RU 2001 1539; FF 1999 8173).
-[^33]: Giusta l’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), la tariffa generale non è pubblicata nella RU. L’O con il testo di queste mod. può essere consultata presso la Direzione generale delle dogane, 3003 Berna. Inoltre le modificazioni sono inserite nella tariffa generale pubblicata su Internet all’indirizzo www.ezv.admin.ch e nella tariffa doganale pubblicata in virtù dell’art. 15 cpv. 2 della L del 9 ott. 1986 sulla tariffa delle dogane, consultabile all’indirizzo www.tares.ch (RU 1987 1876 2311, 1988 1067, 1989 139 art. 1 1124 art. 1 2389 art. 1, 1991 1599 art. 1, 1992 1232 art. 1, 1993 955 all. 2004 art. 1, 1994 1430 art. 1 1634 n. I 9 2785 art. 1, 1995 1829 art. 1 4932 art. 1 e 2 5366 art. 1, 1996 3045 all. n. 1 3310 art. 1 3371 all. 2 n. 3, 1997 2236 2632 art. 1 2633 art. 1 2831 art. 1, 1998 1592 art. 1, 1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1, 2001 2091 art. 1 2409 art. 1 cpv. 2, 2002 3643, 2003 529 art. 1, 2005 503 art. 1 e 2 5447 art. 1, 2006 867 art. 1 – 3 2995 art. 1 – 3, 2007 2271 art. 1 2885 art. 1 2887 art. 1, 2010 5057 n. I cpv. 1, 2011 3331 art. 1 e 2 5249 n. I cpv. 1 5923 art. 1, 2016 1401 n. II 2445 art. 1 2647 art. 1, 2020 3749 art.1, 2021 445 art. 1 e 2).
+[^7]: Nuovo testo giusta il n. I 1 dell’O del 9 dic. 2022 sull’adeguamento di leggi in seguito alla verifica del 2022 delle commissioni extraparlamentari, in vigore dal 1° gen. 2024 (RU 2022 843).
+[^8]: Introdotta dall’all. n. 3 della LF del 29 apr. 1998 sull’agricoltura, in vigore dal 1° gen. 1999 (RU 1998 3033; FF 1996 IV 1).
+[^9]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° feb. 1992 (RU 1992 217; FF 1991 I 892).
+[^10]: Originaria Sez. 5. Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
+[^11]: Originario art. 10. Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
+[^12]: Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236; FF 1997 II 1).
+[^13]: Originario art. 11.
+[^14]: Introdotta dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236; FF 1997 II 1).
+[^15]: RS 0.632.11
+[^16]: Introdotto dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236; FF 1997 II 1).
+[^17]: La lista LIX-Svizzera-Liechtenstein non è pubblicata né nella RU, né nella RS. Un estratto può essere studiato o richiesto presso l’Ufficio federale della dogana e della sicurezza dei confini, Direzione generale delle dogane, Tariffa doganale, 3003 Berna (031/322 67 11).
+[^18]: Introdotta dal n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
+[^19]: Nuovo testo giusta l’all. n. 4 della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^20]: RS 910.1
+[^21]: Nuovo testo giusta l’all. n. 3 della LF del 29 apr. 1998 sull’agricoltura, in vigore dal 1° gen. 1999 (RU 1998 3033; FF 1996 IV 1).
+[^22]: Nuova espr. giusta il n. I 16 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
+[^23]: Originaria Sez. 4.
+[^24]: Originario art. 8.
+[^25]: Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
+[^26]: Originario art. 9. Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
+[^27]: Nuovo testo giusta il n. I 1 della LF del 24 mar. 2006 sul nuovo dispositivo normativo concernente il rapporto sulla politica economica esterna, in vigore dal 1° gen. 2007 (RU 2006 4097; FF 2006 1709).
+[^28]: Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236; FF 1997 II 1).
+[^29]: Originaria Sez. 7. Gli originari art. 12 a 15 diventano art. 14 a 17.
+[^30]: Nuovo testo giusta il n. I 1 dell’O del 9 dic. 2022 sull’adeguamento di leggi in seguito alla verifica del 2022 delle commissioni extraparlamentari, in vigore dal 1° gen. 2024 (RU 2022 843).
+[^31]: Nuovo testo giusta il n. I 17 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^32]: [RU 1959 1397]
+[^33]: Art. 1 dell’O del 4 nov. 1987 (RU 1987 2309).
+[^34]: N. IV della LF del 24 mar. 2000 concernente l’abrogazione della L sui cereali, in vigore dal 1° lug. 2001 (RU 2001 1539; FF 1999 8173).
+[^35]: La Tariffa generale non è pubblicata nella RU. Può essere consultata gratuitamente nel sito Internet dell’Ufficio federale della dogana e della sicurezza dei confini all’indirizzo www.bazg.admin.ch > Documentazione > Basi legali > Riscossione di tributi > Tariffa doganale Il contenuto dell’ultima modifica è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/86 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^36]: La Tariffa generale non è pubblicata nella RU. Può essere consultata gratuitamente nel sito Internet dell’Ufficio federale della dogana e della sicurezza dei confini all’indirizzo www.bazg.admin.ch > Documentazione > Basi legali > Riscossione di tributi > Tariffa doganale
