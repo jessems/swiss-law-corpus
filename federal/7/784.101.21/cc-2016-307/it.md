@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordinanza dell'UFCOM sugli impianti di telecomunicazione (OOIT)"
 short: "OOIT"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2016-307-20230101-it-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2016-307-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFCOM<br>sugli impianti di telecomunicazione
 
 (OOIT)
 
-del 26 maggio 2016 (Stato 1° gennaio 2023)
+del 26 maggio 2016 (Stato 1° gennaio 2024)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 
@@ -28,13 +28,17 @@ ordina:
 
 I requisiti essenziali supplementari applicabili di cui all’articolo 7 capoverso 3 OIT e gli impianti di radiocomunicazione ai quali essi si riferiscono figurano nell’allegato 1.
 
+###### Art. 1a[^4] Impianti di radiocomunicazione compatibili con un dispositivo di ricarica standardizzato e relative specifiche tecniche
+
+Gli impianti di telecomunicazione che ai sensi dell’articolo 7 capoverso 2<sup>bis</sup> OIT devono essere compatibili con un dispositivo di ricarica standardizzato sono elencati nell’allegato 7 numero 1, mentre le specifiche tecniche per le capacità di ricarica sono elencate nell’allegato 7 numero 2.
+
 ###### Art. 2 Interfacce
 
 <sup>1</sup> Le prescrizioni tecniche applicabili alle interfacce di cui all’articolo 3 capoverso 1 OIT figurano nell’allegato 2.
 
-<sup>2</sup> Le prescrizioni relative all’ubicazione delle interfacce prescritte figurano nell’allegato 1 n. 4 dell’ordinanza dell’Ufficio federale delle comunicazioni del 9 dicembre 1997[^4] sui servizi di telecomunicazione e gli elementi d’indirizzo.
+<sup>2</sup> Le prescrizioni relative all’ubicazione delle interfacce prescritte figurano nell’allegato 1 n. 4 dell’ordinanza dell’Ufficio federale delle comunicazioni del 9 dicembre 1997[^5] sui servizi di telecomunicazione e gli elementi d’indirizzo.
 
-###### Art. 2a[^5] Informazione relativa alle restrizioni d’esercizio
+###### Art. 2a[^6] Informazione relativa alle restrizioni d’esercizio
 
 <sup>1</sup> L’informazione relativa alle restrizioni d’esercizio che deve figurare sull’imballaggio conformemente all’articolo 19 capoverso 3 OIT deve essere riportata in modo visibile e leggibile.
 
@@ -53,6 +57,14 @@ b. dicitura «restrizioni o requisiti in» in una lingua facilmente compresa dag
 
 <sup>4</sup> Per un impianto di radiocomunicazione recante i due marchi di conformità, l’informazione deve essere riportata in una delle forme previste al capoverso 3.
 
+###### Art. 2b[^7] Informazioni relative alle capacità di ricarica e ai dispositivi di ricarica
+
+Nel caso di impianti di telecomunicazione di cui all’articolo 7 capoverso 2<sup>bis</sup> OIT caricabili tramite cavo, devono essere riportate le informazioni seguenti:
+
+- a. le indicazioni di cui all’allegato 7 numero 3 in merito alla capacità di ricarica degli impianti di telecomunicazione e ai dispositivi di ricarica compatibili ai sensi dell’articolo 19 capoverso 2 lettera d OIT: nelle istruzioni di sicurezza;
+- b. le indicazioni riguardanti la presenza o meno di un dispositivo di ricarica annesso ai sensi dell’articolo 19 capoverso 2 lettera d OIT: mediante un pittogramma conformemente all’allegato 7 numero 4;
+- c. le indicazioni riguardanti la capacità di ricarica dell’impianto di telecomunicazione e i dispositivi di ricarica compatibili ai sensi dell’articolo 19 capoverso 2 lettera d OIT: mediante un’etichetta conformemente all’allegato 7 numero 5.
+
 ###### Art. 3 Obblighi per gli organismi di valutazione della conformità
 
 Gli organismi di valutazione della conformità devono partecipare alle attività di regolamentazione in materia di impianti di radiocomunicazione e di pianificazione delle frequenze dei seguenti enti:
@@ -66,9 +78,9 @@ Gli organismi di valutazione della conformità devono partecipare alle attività
 
 <sup>2</sup> Le prescrizioni tecniche e amministrative applicabili agli impianti di radiocomunicazione destinati a essere impiegati dalle autorità di cui all’articolo 27 capoverso 4 OIT per garantire la sicurezza pubblica figurano nell’allegato 5.
 
-###### Art. 5[^6] Autorizzazione per la messa a disposizione sul mercato di impianti di radiocomunicazione destinati a essere impiegati dalle autorità per garantire la sicurezza pubblica
+###### Art. 5[^8] Autorizzazione per la messa a disposizione sul mercato di impianti di radiocomunicazione destinati a essere impiegati dalle autorità per garantire la sicurezza pubblica
 
-<sup>1</sup> Per ottenere un’autorizzazione di mettere a disposizione sul mercato impianti di radiocomunicazione destinati a essere impiegati dalle autorità per garantire la sicurezza pubblica (art. 27 OIT), il richiedente deve disporre di un dirigente tecnico ai sensi dell’articolo 32 capoverso 2 dell’ordinanza del 18 novembre 2020[^7] sull’utilizzazione dello spettro delle radiofrequenze (OUS).
+<sup>1</sup> Per ottenere un’autorizzazione di mettere a disposizione sul mercato impianti di radiocomunicazione destinati a essere impiegati dalle autorità per garantire la sicurezza pubblica (art. 27 OIT), il richiedente deve disporre di un dirigente tecnico ai sensi dell’articolo 32 capoverso 2 dell’ordinanza del 18 novembre 2020[^9] sull’utilizzazione dello spettro delle radiofrequenze (OUS).
 
 <sup>2</sup> L’articolo 32 capoverso 3 OUS si applica per analogia.
 
@@ -84,10 +96,10 @@ Le prescrizioni tecniche e amministrative concernenti l’installazione e l’es
 
 I trasmettitori per radioamatori disponibili in commercio, nuovi o usati, possono essere ceduti unicamente:
 
-- a.[^8] ai titolari di un indicativo di chiamata ai sensi dell’articolo 47*f* dell'ordinanza del 6 ottobre 1997[^9] concernente gli elementi d’indirizzo nel settore delle telecomunicazioni, dietro ricevuta e presentazione della fattura dell'anno in corso in merito alla tassa riscossa per la gestione dell'indicativo di chiamata (art. 46 cpv. 8 dell’ordinanza del 18 novembre 2020[^10] sulle tasse nel settore delle telecomunicazioni);
+- a.[^10] ai titolari di un indicativo di chiamata ai sensi dell’articolo 47*f* dell'ordinanza del 6 ottobre 1997[^11] concernente gli elementi d’indirizzo nel settore delle telecomunicazioni, dietro ricevuta e presentazione della fattura dell'anno in corso in merito alla tassa riscossa per la gestione dell'indicativo di chiamata (art. 46 cpv. 8 dell’ordinanza del 18 novembre 2020[^12] sulle tasse nel settore delle telecomunicazioni);
 - b. agli operatori economici, dietro ricevuta.
 
-<sup>3</sup> La ricevuta deve recare il numero, il marchio e il tipo degli impianti di radiocomunicazione ceduti, l’indirizzo e la firma della persona a cui sono stati ceduti, nonché, eventualmente, l'indicativo di chiamata riportato sulla fattura presentata. La ricevuta non dev’essere firmata se la consegna degli impianti avviene per posta.[^11]
+<sup>3</sup> La ricevuta deve recare il numero, il marchio e il tipo degli impianti di radiocomunicazione ceduti, l’indirizzo e la firma della persona a cui sono stati ceduti, nonché, eventualmente, l'indicativo di chiamata riportato sulla fattura presentata. La ricevuta non dev’essere firmata se la consegna degli impianti avviene per posta.[^13]
 
 <sup>4</sup> Chiunque cede un impianto di radiocomunicazione conformemente al capoverso 2 lettera a deve conservare la ricevuta per due anni.
 
@@ -103,15 +115,19 @@ In caso di modifica di una norma tecnica designata, l’UFCOM pubblica nel Fogli
 
 ###### Art. 10 Abrogazione di un altro atto normativo
 
-L’ordinanza dell’Ufficio federale delle comunicazioni del 14 giugno 2002[^12] sugli impianti di telecomunicazione è abrogata.
+L’ordinanza dell’Ufficio federale delle comunicazioni del 14 giugno 2002[^14] sugli impianti di telecomunicazione è abrogata.
 
-###### Art. 10a[^13] Disposizione transitoria della modifica del 12 novembre 2019
+###### Art. 10a[^15] Disposizione transitoria della modifica del 12 novembre 2019
 
 I telefoni cellulari con funzionalità informatiche avanzate che non soddisfano il requisito essenziale supplementare di cui all’articolo 7 capoverso 3 lettera g OIT in combinato disposto con l’allegato 1 numero 6 possono essere immessi in commercio fino al 16 marzo 2022.
 
-###### Art. 10b[^14] Disposizione transitoria relativa alla modifica del 21 luglio 2022
+###### Art. 10b[^16] Disposizione transitoria della modifica del 21 luglio 2022
 
-Gli impianti di radiocomunicazione che sono sottoposti ai requisiti essenziali supplementari di cui all’articolo 7 capoverso 3 lettere d–f OIT in combinato disposto con l’allegato 1 n. 7–9 e che non rispettano tali requisiti possono essere immessi in commercio fino al 31 luglio 2024.
+Gli impianti di radiocomunicazione che sono sottoposti ai requisiti essenziali supplementari di cui all’articolo 7 capoverso 3 lettere d–f OIT in combinato disposto con l’allegato 1 numeri 7–9 e che non rispettano tali requisiti possono essere immessi in commercio fino al 31 luglio 2025.
+
+###### Art. 10c[^17] Disposizione transitoria relativa alla modifica del 1° gennaio 2024
+
+Gli impianti di radiocomunicazione che sono sottoposti alle specifiche tecniche di cui all’articolo 7 capoverso 2<sup>bis</sup> in combinato disposto con l’allegato 7 numeri 1.1–1.12, e che tuttavia non le adempiono, possono essere messi a disposizione sul mercato fino al 28 dicembre 2024 e gli impianti di radiocomunicazione di cui al numero 1.13 fino al 28 aprile 2026.
 
 ###### Art. 11 Entrata in vigore
 
@@ -125,24 +141,24 @@ Allegato 1
 
 |  | Impianti di radiocomunicazione | Requisiti essenziali supplementari applicabili | Riferimento/fonte |
 |---|---|---|---|
-| 1 | Impianti di radiocomunicazione sottoposti all’Accordo regionale del 18 aprile 2012 concernente il servizio di radiotelefono nelle vie di navigazione interna[^15] | art. 7 cpv. 3 lett. g OIT | Decisione 2000/637/CE[^16] |
-| 2 | Impianti di radiocomunicazione marittimi che devono essere installati su navi marittime non sottoposte alla Convenzione internazionale del 1° novembre 1974[^17] per la salvaguardia della vita umana in mare (convenzione SOLAS) per partecipare al sistema mondiale di soccorso e sicurezza in mare (SMSSM) | art. 7 cpv. 3 lett. g OIT | Decisione 2013/638/UE[^18] |
-| 3 | Impianti di ricerca in valanga che <br>operano sulla frequenza 457 kHz | art. 7 cpv. 3 lett. g OIT | Decisione 2001/148/CE[^19] |
-| 4 | Impianti di radiocomunicazione del sistema d’identificazione automatico (AIS) installati su imbarcazioni che non sottostanno alla convenzione SOLAS | art. 7 cpv. 3 lett. g OIT | Decisione 2005/53/CE[^20] |
-| 5 | Luci di localizzazione Cospas-Sarsat (406 MHz) | art. 7 cpv. 3 lett. g OIT | Decisione 2005/631/CE[^21] |
-| 6 | Telefoni cellulari con funzionalità informatiche avanzate | art. 7 cpv. 3 lett. g OIT | Regolamento delegato (UE) 2019/320[^22] |
-| 7 | Impianti di radiocomunicazione collegati direttamente o indirettamente a Internet. Fanno eccezione:– i dispositivi medici ai sensi dell’articolo 2 comma 1) del regolamento (UE) 2017/745[^23] comprendenti un impianto di radiocomunicazione; – i dispositivi medico-diagnostici in vitro ai sensi dell’articolo 2 comma 2) del regolamento (UE) 2017/746[^24] comprendenti un impianto di radiocomunicazione. | art. 7 cpv. 3 lett. d OIT | Regolamento delegato (UE) 2022/30[^25] |
-| 8 | Gli impianti di radiocomunicazione seguenti se in grado di procedere al trattamento di dati personali: | art. 7 cpv. 3 lett. e OIT | Regolamento delegato (UE) 2022/30[^26] |
-|  | – impianti di radiocomunicazione collegati a Internet;– impianti di radiocomunicazione ideati per il monitoraggio dei bambini o destinati esclusivamente a tale scopo;– giocattoli secondo l’ordinanza del DFI del 15 agosto 2012[^27] concernente la sicurezza dei giocattoli comprendenti un impianto di radiocomunicazione;– impianti di radiocomunicazione ideati per o destinati, esclusivamente o meno, a essere indossati, allacciati o sospesi su: – qualsiasi parte del corpo, compresi la testa, il collo, il torso, le braccia, le mani, le gambe e i piedi,– qualsiasi abito indossato da esseri umani, compresi capi che coprono la testa, le mani e i piedi. Fanno eccezione:– i dispositivi medici secondo l’articolo 2 comma 1) del regolamento (UE) 2017/745[^28] comprendenti un impianto di radiocomunicazione;– i dispositivi medico-diagnostici in vitro secondo l’articolo 2 comma 2) del regolamento (UE) 2017/746[^29] comprendenti un impianto di radiocomunicazione;– gli impianti di radiocomunicazione per la sicurezza aerea secondo il regolamento (UE) 2018/1139[^30];– gli impianti di radiocomunicazione nei veicoli secondo l’ordinanza del 19 giugno 1995[^31] concernente le esigenze tecniche per i veicoli stradali;– i sistemi di telepedaggio stradale secondo l’articolo 2 comma 10) della direttiva (UE) 2019/520[^32] comprendenti un impianto di radiocomunicazione. |  |  |
-| 9 | Impianti di radiocomunicazione collegati a Internet che consentono di trasferire denaro, valore monetario o una valuta virtuale come definita all’articolo 2 lettera d) della direttiva (UE) 2019/713[^33] | art. 7 cpv. 3 lett. f OIT | Regolamento delegato (UE) 2022/30[^34] |
-|  | Fanno eccezione:– i dispositivi medici secondo l’articolo 2 comma 1) del regolamento (UE) 2017/745[^35] comprendenti un impianto di radiocomunicazione; – i dispositivi medico-diagnostici in vitro secondo l’articolo 2 comma 2) del regolamento (UE) 2017/746[^36] comprendenti un impianto di radiocomunicazione;– gli impianti di radiocomunicazione per la sicurezza aerea secondo il regolamento (UE) 2018/1139[^37]; |  |  |
-|  | – gli impianti di radiocomunicazione nei veicoli secondo l’ordinanza del 19 giugno 1995[^38] concernente le esigenze tecniche per i veicoli stradali; – sistemi di telepedaggio stradale secondo l’articolo 2 comma 10) della direttiva (UE) 2019/520[^39] comprendenti un impianto di radiocomunicazione. |  |  |
+| 1 | Impianti di radiocomunicazione sottoposti all’Accordo regionale del 18 aprile 2012 concernente il servizio di radiotelefono nelle vie di navigazione interna[^18] | art. 7 cpv. 3 lett. g OIT | Decisione 2000/637/CE[^19] |
+| 2 | Impianti di radiocomunicazione marittimi che devono essere installati su navi marittime non sottoposte alla Convenzione internazionale del 1° novembre 1974[^20] per la salvaguardia della vita umana in mare (convenzione SOLAS) per partecipare al sistema mondiale di soccorso e sicurezza in mare (SMSSM) | art. 7 cpv. 3 lett. g OIT | Decisione 2013/638/UE[^21] |
+| 3 | Impianti di ricerca in valanga che <br>operano sulla frequenza 457 kHz | art. 7 cpv. 3 lett. g OIT | Decisione 2001/148/CE[^22] |
+| 4 | Impianti di radiocomunicazione del sistema d’identificazione automatico (AIS) installati su imbarcazioni che non sottostanno alla convenzione SOLAS | art. 7 cpv. 3 lett. g OIT | Decisione 2005/53/CE[^23] |
+| 5 | Luci di localizzazione Cospas-Sarsat (406 MHz) | art. 7 cpv. 3 lett. g OIT | Decisione 2005/631/CE[^24] |
+| 6 | Telefoni cellulari con funzionalità informatiche avanzate | art. 7 cpv. 3 lett. g OIT | Regolamento delegato (UE) 2019/320[^25] |
+| 7 | Impianti di radiocomunicazione collegati direttamente o indirettamente a Internet. Fanno eccezione:– i dispositivi medici ai sensi dell’articolo 2 comma 1) del regolamento (UE) 2017/745[^26] comprendenti un impianto di radiocomunicazione; – i dispositivi medico-diagnostici in vitro ai sensi dell’articolo 2 comma 2) del regolamento (UE) 2017/746[^27] comprendenti un impianto di radiocomunicazione. | art. 7 cpv. 3 lett. d OIT | Regolamento delegato (UE) 2022/30[^28] |
+| 8 | Gli impianti di radiocomunicazione seguenti se in grado di procedere al trattamento di dati personali: | art. 7 cpv. 3 lett. e OIT | Regolamento delegato (UE) 2022/30[^29] |
+|  | – impianti di radiocomunicazione collegati a Internet;– impianti di radiocomunicazione ideati per il monitoraggio dei bambini o destinati esclusivamente a tale scopo;– giocattoli secondo l’ordinanza del DFI del 15 agosto 2012[^30] concernente la sicurezza dei giocattoli comprendenti un impianto di radiocomunicazione;– impianti di radiocomunicazione ideati per o destinati, esclusivamente o meno, a essere indossati, allacciati o sospesi su: – qualsiasi parte del corpo, compresi la testa, il collo, il torso, le braccia, le mani, le gambe e i piedi,– qualsiasi abito indossato da esseri umani, compresi capi che coprono la testa, le mani e i piedi. Fanno eccezione:– i dispositivi medici secondo l’articolo 2 comma 1) del regolamento (UE) 2017/745[^31] comprendenti un impianto di radiocomunicazione;– i dispositivi medico-diagnostici in vitro secondo l’articolo 2 comma 2) del regolamento (UE) 2017/746[^32] comprendenti un impianto di radiocomunicazione;– gli impianti di radiocomunicazione per la sicurezza aerea secondo il regolamento (UE) 2018/1139[^33];– gli impianti di radiocomunicazione nei veicoli secondo l’ordinanza del 19 giugno 1995[^34] concernente le esigenze tecniche per i veicoli stradali;– i sistemi di telepedaggio stradale secondo l’articolo 2 comma 10) della direttiva (UE) 2019/520[^35] comprendenti un impianto di radiocomunicazione. |  |  |
+| 9 | Impianti di radiocomunicazione collegati a Internet che consentono di trasferire denaro, valore monetario o una valuta virtuale come definita all’articolo 2 lettera d) della direttiva (UE) 2019/713[^36] | art. 7 cpv. 3 lett. f OIT | Regolamento delegato (UE) 2022/30[^37] |
+|  | Fanno eccezione:– i dispositivi medici secondo l’articolo 2 comma 1) del regolamento (UE) 2017/745[^38] comprendenti un impianto di radiocomunicazione; – i dispositivi medico-diagnostici in vitro secondo l’articolo 2 comma 2) del regolamento (UE) 2017/746[^39] comprendenti un impianto di radiocomunicazione;– gli impianti di radiocomunicazione per la sicurezza aerea secondo il regolamento (UE) 2018/1139[^40]; |  |  |
+|  | – gli impianti di radiocomunicazione nei veicoli secondo l’ordinanza del 19 giugno 1995[^41] concernente le esigenze tecniche per i veicoli stradali; – sistemi di telepedaggio stradale secondo l’articolo 2 comma 10) della direttiva (UE) 2019/520[^42] comprendenti un impianto di radiocomunicazione. |  |  |
 
 Allegato 2
 
 (art. 2 cpv. 1)
 
-# Prescrizioni tecniche applicabili alle interfacce di cui all’articolo 3 capoverso 1 OIT<sup>[^40]</sup>
+# Prescrizioni tecniche applicabili alle interfacce di cui all’articolo 3 capoverso 1 OIT<sup>[^43]</sup>
 
 | N. | Titolo del documento | Edizione |
 |---|---|---|
@@ -152,18 +168,18 @@ Allegato 2
 | RIR0103 | Sorveglianza aeronautica | 8 |
 | RIR0104 | Sistemi d’emergenza aeronautica | 4 |
 | RIR0105 | Telemetria/telecomando aeronautica | 3 |
-| RIR0201 | Emittenti di radiodiffusione terrestre | 16 |
-| RIR0203 | Servizi per realizzazione di programmi e di eventi speciali (PMSE) | 22 |
+| RIR0201 | Emittenti di radiodiffusione terrestre | 17 |
+| RIR0203 | Servizi per realizzazione di programmi e di eventi speciali (PMSE) | 23 |
 | RIR0301 | Ponti radio punto a multipunto | 12 |
-| RIR0302 | Ponti radio punto a punto | 30 |
-| RIR0501 | Telefonia digitale cellulare | 18 |
+| RIR0302 | Ponti radio punto a punto | 31 |
+| RIR0501 | Telefonia digitale cellulare | 19 |
 | RIR0503 | Telefoni senza filo | 9 |
 | RIR0504 | Impianti di radiocomunicazione del servizio di emergenza | 11 |
 | RIR0506 | Impianti di ricerca di persona (pager) | 9 |
 | RIR0507 | Impianti di radiocomunicazione PMR/PAMR | 18 |
 | RIR0510 | Sistemi intelligenti di trasporto (ITS) | 7 |
 | RIR0601 | Stazioni terminali per il sistema mondiale di soccorso e sicurezza in mare | 10 |
-| RIR0603 | Comunicazione marittima | 9 |
+| RIR0603 | Comunicazione marittima | 10 |
 | RIR0604 | Radionavigazione marittima | 11 |
 | RIR0702 | Sonde meteorologiche | 7 |
 | RIR0703 | Radar meteorologici | 8 |
@@ -180,11 +196,11 @@ Allegato 2
 | RIR1006 | Applicazioni senza filo nel settore sanitario | 19 |
 | RIR1007 | Telecomandi di modelli ridotti | 9 |
 | RIR1008 | Applicazioni non specifiche a corta portata | 22 |
-| RIR1009 | Microfoni senza filo | 25 |
+| RIR1009 | Microfoni senza filo | 26 |
 | RIR1010 | Sistemi di trasmissione dati a banda larga | 19 |
 | RIR1011 | Identificazione tramite radiofrequenza (RFID) | 12 |
 | RIR1012 | Telematica dei trasporti e del traffico (TTT) | 16 |
-| RIR1013 | Applicazioni audio senza filo | 16 |
+| RIR1013 | Applicazioni audio senza filo | 17 |
 | RIR1021 | Telecomando, trasmissione di dati e telemetria a potenza elevata | 12 |
 | RIR1023 | Applicazioni a banda ultra larga (UWB) | 11 |
 | RIR1101 | Impianti per radioamatori | 14 |
@@ -199,17 +215,17 @@ Allegato 3
 
 | Impianto/tipo di impianto | Prescrizione |
 |---|---|
-| UHF PMR con un’ampiezza di banda di 25 kHz (Soppressione dell’ampiezza di banda di 25 kHz nelle frequenze UHF a seguito della modifica della RIR 0507[^41]) | Fatta salva una concessione corrispondente, l’esercizio non è più autorizzato dal 1° gennaio 2008. |
+| UHF PMR con un’ampiezza di banda di 25 kHz (Soppressione dell’ampiezza di banda di 25 kHz nelle frequenze UHF a seguito della modifica della RIR 0507[^44]) | Fatta salva una concessione corrispondente, l’esercizio non è più autorizzato dal 1° gennaio 2008. |
 
 Allegato 4
 
 (art. 4 cpv. 1)
 
-# Procedura di omologazione degli impianti di radiocomunicazione destinati ad essere impiegati dalle autorità per garantire la sicurezza pubblica
+# Procedura di omologazione per impianti di radiocomunicazione destinati ad essere utilizzati dalle autorità per garantire la sicurezza pubblica
 
 ## 1 Domanda di omologazione
 
-- 1.1 Chi vuole ottenere l’omologazione di un impianto di radiocomunicazione destinato ad essere impiegato dalle autorità per garantire la sicurezza pubblica deve farne domanda all’UFCOM mediante l’apposito modulo[^42], corredato dei documenti e informazioni necessari all’omologazione.
+- 1.1 Chi vuole ottenere l’omologazione di un impianto di radiocomunicazione destinato ad essere impiegato dalle autorità per garantire la sicurezza pubblica deve farne domanda all’UFCOM mediante l’apposito modulo[^45], corredato dei documenti e informazioni necessari all’omologazione.
 - 1.2 Le relazioni sulle prove effettuate (art. 14 cpv. 4 lett. h OIT) circa i requisiti in materia di compatibilità elettromagnetica e di utilizzazione dello spettro delle frequenze (art. 26 cpv. 3 OIT) devono essere allestite da un laboratorio di prova riconosciuto conformemente all’articolo 17 OIT.
 - 1.3 Se il richiedente vuole basarsi su una relazione sulle prove effettuate o un certificato d’omologazione allestiti da terzi, deve provare che il suo impianto di telecomunicazione corrisponde in tutti i punti all’impianto originariamente sottoposto a prova o omologato.
 
@@ -221,13 +237,23 @@ Allegato 4
 ## 3 Obbligo di notifica
 
 - 3.1 Il titolare dell’omologazione deve notificare preventivamente all’UFCOM la sua intenzione di modificare il contrassegno (art. 18 cpv. 4 OIT) o di cambiare la ragione sociale o l’indirizzo, oppure, trattandosi di una persona giuridica, se quest’ultima viene sciolta.
-- 3.2 Deve comunicare all’UFCOM, mediante l’apposito modulo[^43], tutte le modifiche tecniche che intende apportare all’impianto. L’UFCOM decide quanto prima se le modifiche previste necessitano di una nuova omologazione.
+- 3.2 Deve comunicare all’UFCOM, mediante l’apposito modulo[^46], tutte le modifiche tecniche che intende apportare all’impianto. L’UFCOM decide quanto prima se le modifiche previste necessitano di una nuova omologazione.
 
 ## 4 Durata dell’omologazione
 
 - 4.1 Di regola, l’omologazione è rilasciata per una durata indeterminata.
-- 4.2 Si estingue con il decesso del titolare o, trattandosi di una persona giuridica, all’atto di scioglimento di quest’ultima.
-- 4.3 L’UFCOM stabilisce se l’estinzione dell’omologazione si ripercuote sugli impianti di radiocomunicazione che sono già immessi in commercio.
+- 4.2 Si estingue in particolare:
+- a. tramite la revoca di cui al numero 4*a*;
+- b. una volta superata la durata di validità, nel caso essa sia limitata;
+- c. con il decesso del titolare o, trattandosi di una persona giuridica, all’atto di scioglimento di quest’ultima.
+- 4.3 L’UFCOM stabilisce se l’estinzione dell’omologazione ai sensi del numero 4.2 lettere a e c si ripercuote sugli impianti di radiocomunicazione che sono già offerti, immessi in commercio, fabbricati o messi in esercizio. Nella sua analisi tiene in debita considerazione i rischi nonché la necessità di proteggere gli investimenti delle autorità coinvolte.
+
+## 4a Revoca dell’omologazione
+
+Tenendo conto dei rischi e della protezione degli investimenti, per motivi giustificati l’UFCOM può revocare senza indennizzo l’omologazione, in particolare in caso di:
+
+- a. modifica alla presente ordinanza o alle relative prescrizioni tecniche e amministrative;
+- b. mancato rispetto, da parte del titolare dell’omologazione, della presente ordinanza o delle condizioni che disciplinano l’omologazione.
 
 ## 5 Numero di omologazione
 
@@ -243,7 +269,7 @@ Allegato 5
 
 (art. 4 cpv. 2 e art. 6)
 
-# Prescrizioni tecniche e amministrative varie<sup>[^44]</sup>
+# Prescrizioni tecniche e amministrative varie<sup>[^47]</sup>
 
 | N. | Titolo del documento | Edizione |
 |---|---|---|
@@ -268,7 +294,7 @@ Allegato 6
 
 <sup>4</sup> Per un impianto di radiocomunicazione recante il marchio di conformità estero secondo l’allegato 1 numero 2 OIT riporta, sotto o accanto al simbolo di cui al capoverso 2, le abbreviazioni dei Paesi in cui esistono restrizioni d’esercizio.
 
-<sup>5</sup> Le abbreviazioni di cui al capoverso 4 sono definite nell’allegato II del regolamento di esecuzione (UE) 2017/1354[^45]; sono completate dai Paesi seguenti:
+<sup>5</sup> Le abbreviazioni di cui al capoverso 4 sono definite nell’allegato II del regolamento di esecuzione (UE) 2017/1354[^48]; sono completate dai Paesi seguenti:
 
 - a. Svizzera: CH;
 - b. Liechtenstein: LI;
@@ -287,48 +313,113 @@ Allegato 6
 | [Bild] | CH | IT | DE |
 |---|---|---|---|
 
+Allegato 7
+
+(art. 1*a*e 2*b*)
+
+# Impianti di radiocomunicazione compatibili con un dispositivo di ricarica standardizzato
+
+## 1 Impianti di radiocomunicazione di cui all’art. 7 cpv. 2<sup>bis</sup> OIT
+
+| N. | Categoria |
+|---|---|
+| 1. | Telefoni cellulari |
+| 2. | Tablet |
+| 3. | Fotocamere digitali |
+| 4. | Cuffie |
+| 5. | Cuffie microfono |
+| 6. | Console portatili per videogiochi |
+| 7. | Altoparlanti portatili |
+| 8. | Lettori elettronici |
+| 9. | Tastiere |
+| 10. | Mouse |
+| 11. | Sistemi di navigazione portatili |
+| 12. | Auricolari |
+| 13. | Laptop |
+
+## 2 Specifiche tecniche per capacità di ricarica
+
+| N. | Categoria | Specifiche tecniche applicabili |
+|---|---|---|
+| 1. | Impianti di radiocomunicazione ricaricabili mediante cavo: | Gli impianti di radiocomunicazione devono: – essere dotati di una presa USB tipo C, come descritto nella norma EN IEC 62680-1-2: 2021, Interfacce del Bus Seriale Universale per dati e alimentazione – parti 1–3: Componenti comuni – Specifica del cavo e del connettore USB tipo C®, e la presa deve rimanere accessibile e operativa in ogni momento;– devono poter essere ricaricati con cavi conformi alla norma EN IEC 62680-1-3:2021 Interfacce del Bus Seriale Universale (Universal Serial Bus) per dati e alimentazione – parti 1–3: Componenti comuni – Specifica del cavo e del connettore USB tipo C®. |
+| 2. | Impianti di radiocomunicazione che possono essere ricaricati mediante cavo e con tensione superiore a 5 volt, corrente superiore a 3 ampère o potenza superiore a 15 watt: | Gli impianti di radiocomunicazione devono: – integrare il protocollo USB Power Delivery, come descritto nella norma EN IEC 62680-1-2:2021, Interfacce per bus universali seriali per dati e alimentazione elettrica – parti 1–2: Componenti comuni – Specifiche di alimentazione tramite USB;– garantire che qualsiasi protocollo di ricarica supplementare consenta la piena funzionalità del protocollo USB Power Delivery a prescindere dal dispositivo di ricarica utilizzato. |
+
+## 3 Indicazioni in merito alle capacità di ricarica e ai dispositivi di ricarica compatibili ai sensi dell’art. 19 cpv. 2 lett. d OIT
+
+| N. | Categoria | Indicazioni in merito alle capacità di ricarica e ai dispositivi di ricarica compatibili |
+|---|---|---|
+| 1. | Per le categorie che rientrano nel campo di applicazione dell’articolo 7 capoverso 2<sup>bis</sup> OIT e che sottostanno ai requisiti di cui all’allegato 2 vanno indicate le informazioni seguenti: | Una descrizione dei requisiti di potenza dei dispositivi di ricarica con cavo che possono essere utilizzati con tale apparecchiatura radio, compresa la potenza minima richiesta per caricare l’apparecchiatura radio, e la potenza massima richiesta per caricare l’apparecchiatura radio alla massima velocità di ricarica espressa in watt, mediante l’apposizione del testo: *La potenza fornita dal caricabatteria deve essere tra min [xx] watt richiesta dall’apparecchiatura radio e max [yy] watt per raggiungere la massima velocità di ricarica*. Il numero di watt deve esprimere, rispettivamente, la potenza minima richiesta e la potenza massima richiesta per raggiungere la massima velocità di ricarica. |
+| 2. | Per gli impianti di radiocomunicazione che rientrano nel campo di applicazione dell’articolo 7 capoverso 2<sup>bis</sup> OIT e che sottostanno ai requisiti di cui all’allegato 7 numero 2 vanno indicate anche le informazioni seguenti: | Una descrizione delle specifiche relative alle capacità di ricarica, compresa l’indicazione che è supportato il protocollo di ricarica USB Power Delivery mediante l’apposizione del testo *«**Ricarica rapida USB PD**»* e l’indicazione di qualsiasi altro protocollo di ricarica supportato mediante l’apposizione del relativo nome in formato di testo. |
+
+## 4 Pittogramma
+
+1. Il pittogramma deve presentarsi nei formati seguenti e comprendere il simbolo seguente
+
+- a. per gli impianti di radiocomunicazione offerti in combinazione con un dispositivo di ricarica:
+
+[Bild]
+
+- b. per gli impianti di radiocomunicazione offerti senza un dispositivo di ricarica:
+
+[Bild]
+
+2. Il pittogramma può variare nell’aspetto, ad esempio può essere di colori diversi, avere forma vuota o piena, linee di spessore differente, purché rimanga visibile e leggibile. In caso di riduzione o di ingrandimento del pittogramma, devono essere mantenute le proporzioni indicate nei simboli di cui al punto 1. La dimensione «a» deve essere superiore o pari a 7 mm, indipendentemente dalla variazione.
+
+## 5 Etichetta
+
+1. L’etichetta deve presentare il formato seguente e contenere il simbolo seguente:
+
+[Bild]
+
+2. Le lettere XX sono sostituite dalla cifra corrispondente alla potenza minima richiesta dall’apparecchiatura radio per la ricarica, che determina la potenza minima che un dispositivo di ricarica deve fornire per caricare l’apparecchiatura radio. Le lettere YY sono sostituite dalla cifra corrispondente alla potenza massima richiesta dall’apparecchiatura radio per raggiungere la massima velocità di ricarica, che determina la potenza minima che un dispositivo di ricarica deve fornire per raggiungere tale massima velocità di ricarica. La dicitura USB PD (USB Power Delivery) figura se l’apparecchiatura radio supporta tale protocollo di comunicazione per la ricarica.
+
+3. L’etichetta può variare nell’aspetto, ad esempio può essere di colori diversi, avere forma vuota o piena, linee di spessore differente, purché rimanga visibile e leggibile. In caso di riduzione o di ingrandimento dell’etichetta, devono essere mantenute le proporzioni indicate nel simbolo di cui al punto 1 della presente parte. La dimensione «a» di cui al punto 1 della presente parte deve essere superiore o pari a 7 mm, indipendentemente dalla variazione.
+
 [^1]: RS 784.10
 [^2]: RS 784.101.2
 [^3]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 21 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7137).
-[^4]: RS 784.101.113
-[^5]: Introdotto dal n. I dell’O dell’UFCOM del 21 nov. 2017, in vigore dal 9 ago. 2018 (RU 2017 7137).
-[^6]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5277).
-[^7]: RS 784.102.1
-[^8]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 5 lug. 2021, in vigore dal 1° set. 2021 (RU 2021 475).
-[^9]: RS 784.104
-[^10]: RS 784.106
-[^11]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 5 lug. 2021, in vigore dal 1° set. 2021 (RU 2021 475).
-[^12]: [RU 2002 2111, 2005 2219 5139, 2007 1001 7081, 2008 1907 6471, 2009 4229 5839 6543, 2010 959 3549 5067, 2011 1391 4339 5265, 2012 1921 4337 6565, 2013 2649 4129, 2014 919 4357, 2015 2771 4977]
-[^13]: Introdotto dal n. I dell’O dell’UFCOM del 12 nov. 2019 (RU 2019 4241). Nuovo testo giusta il n. I dell’O dell’UFCOM del 27 lug. 2020, in vigore dal 1° set. 2020 (RU 2020 3563).
-[^14]: Introdotto dal n. I dell’O dell’UFCOM del 21 lug. 2022, in vigore dal 1° set. 2022 (RU 2022 437).
-[^15]: Il testo dell’accordo può essere ottenuto dietro pagamento presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne, o gratuitamente all’indirizzo Internet seguente: www.rainwat.bipt.be.
-[^16]: 2000/637/CE: Decisione della Commissione, del 22 settembre 2000, relativa all’applicazione dell’articolo 3, paragrafo 3, lettera e), della direttiva 1999/5/CE alle apparecchiature radio contemplate dall’accordo regionale concernente il servizio di radiotelefono nelle vie di navigazione interna, versione della GU L 269 del 21.10.2000, pag. 50.
-[^17]: RS 0.747.363.33
-[^18]: 2013/638/UE: Decisione della Commissione del 12 agosto 2013 sui requisiti essenziali dell’attrezzatura di radiocomunicazione marittima che deve essere installata su navi marittime non SOLAS e partecipare al Sistema mondiale di soccorso e sicurezza in mare (SMSSM), versione della GU L 296 del 7.11.2013, pag. 22.
-[^19]: 2001/148/CE: Decisione della Commissione, del 21 febbraio 2001, relativa all’applicazione dell’articolo 3, paragrafo 3, lettera e), della direttiva 1999/5/CE agli apparecchi di ricerca in valanga, versione della GU L 55 del 24.2.2001, pag. 65.
-[^20]: 2005/53/CE: Decisione della Commissione, del 25 gennaio 2005, riguardante l’applicazione dell’articolo 3, paragrafo 3, lettera e), della direttiva 1999/5/CE del Parlamento europeo e del Consiglio alle apparecchiature radio destinate a far parte del sistema d’identificazione automatica (AIS), versione della GU L 22 del 26.1.2005, pag. 14.
-[^21]: 2005/631/CE: Decisione della Commissione, del 29 agosto 2005, riguardante i requisiti essenziali di cui alla direttiva 1999/5/CE del Parlamento europeo e del Consiglio per assicurare ai servizi d’emergenza l’accesso alle luci di localizzazione Cospas-Sarsat, versione della GU L 225 del 31.8.2005, pag. 28.
-[^22]: Regolamento delegato (UE) 2019/320 della Commissione, del 12 dicembre 2018, che integra la direttiva 2014/53/UE del Parlamento europeo e del Consiglio per quanto riguarda l’applicazione dei requisiti essenziali di cui all’articolo 3, paragrafo 3, lettera g), di tale direttiva, al fine di garantire la localizzazione del chiamante nelle comunicazioni di emergenza da dispositivi mobili, versione della GU L 55 del 25.2.2019, pag. 1.
-[^23]: Regolamento (UE) 2017/745 del Parlamento europeo e del Consiglio, del 5 aprile 2017, relativo ai dispositivi medici che modifica la direttiva 2001/83/CE, il regolamento (CE) no 178/2002 e il regolamento (CE) no 1223/2009 e che abroga le direttive 90/385/CEE e 93/42/CEE, GU L 117 del 5.5.2017, pag. 1; modificato da ultimo dal regolamento (UE) 2020/561, GU L 130 del 24.4.2020, pag. 18.
-[^24]: Regolamento (UE) 2017/746 del Parlamento europeo e del Consiglio, del 5 aprile 2017, relativo ai dispositivi medico-diagnostici in vitro e che abroga la direttiva 98/79/CE e la decisione 2010/227/UE della Commissione; versione della GU L 117 del 5.5.2017, pag. 176; modificato da ultimo dal regolamento (UE) 2022/112, GU L 19 del 28.1.2022, pag. 3.
-[^25]: Regolamento delegato (UE) 2022/30 della Commissione del 29 ottobre 2021 che integra la direttiva 2014/53/UE del Parlamento europeo e del Consiglio per quanto riguarda l’applicazione dei requisiti essenziali di cui all’articolo 3, paragrafo 3, lettere d), e) e f), di tale direttiva, versione della GU L 7 del 12.1.2022, pag. 6.
-[^26]: Cfr. nota a piè pagina relativa al n. 7.
-[^27]: RS 817.023.11
-[^28]: Cfr. nota a piè pagina relativa al n. 7
-[^29]: Cfr. nota a piè pagina relativa al n. 7
-[^30]: Regolamento (UE) 2018/1139 del Parlamento europeo e del Consiglio, del 4 luglio 2018, recante norme comuni nel settore dell’aviazione civile, che istituisce un’Agenzia dell’Unione europea per la sicurezza aerea e che modifica i regolamenti (CE) n. 2111/2005, (CE) n. 1008/2008, (UE) n. 996/2010, (UE) n. 376/2014 e le direttive 2014/30/UE e 2014/53/UE del Parlamento europeo e del Consiglio, e abroga i regolamenti (CE) n. 552/2004 e (CE) n. 216/2008 del Parlamento europeo e del Consiglio e il regolamento (CEE) n. 3922/91 del Consiglio, nella versione che vincola la Svizzera in virtù del numero 3 dell’allegato dell’Accordo del 21 giugno 1999 tra la Confederazione svizzera e la Comunità europea sul trasporto aereo (RS 0.748.127.192.68).
-[^31]: RS 741.41
-[^32]: Direttiva (UE) 2019/520 del Parlamento europeo e del Consiglio, del 19 marzo 2019, concernente l’interoperabilità dei sistemi di telepedaggio stradale e intesa ad agevolare lo scambio transfrontaliero di informazioni sul mancato pagamento dei pedaggi stradali nell’Unione, GU L 91 del 29.3.2019, pag. 45; modificata da ultimo dalla direttiva (UE) 2022/362, GU L 69 del 4.3.2022, pag. 1.
-[^33]: Direttiva (UE) 2019/713 del Parlamento europeo e del Consiglio, del 17 aprile 2019, relativa alla lotta contro le frodi e le falsificazioni di mezzi di pagamento diversi dai contanti e che sostituisce la decisione quadro 2001/413/GAI del Consiglio, versione della GU L 123 del 10.5.2019, pag. 18.
-[^34]: Cfr. nota a piè pagina relativa al n. 7
-[^35]: Cfr. nota a piè pagina relativa al n. 7
-[^36]: Cfr. nota a piè pagina relativa al n. 7
-[^37]: Cfr. nota a piè pagina relativa al n. 8
-[^38]: Cfr. nota a piè pagina relativa al n. 8
-[^39]: Cfr. nota a piè pagina relativa al n. 8
-[^40]: Le prescrizioni applicabili alle interfacce sono ottenibili gratuitamente presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure consultabili in rete al seguente indirizzo: www.ufcom.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Apparecchi e impianti > Prescrizioni tecniche delle interfacce (RIR).
-[^41]: Cfr. all. 2.
-[^42]: Questo formulario è ottenibile presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2500 Bienne.
-[^43]: Questo formulario è ottenibile presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2500 Bienne.
-[^44]: Queste prescrizioni tecniche e amministrative sono ottenibili gratuitamente presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne, oppure consultabili in rete all’indirizzo: www.ufcom.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Apparecchi e impianti > Altre prescrizioni.
-[^45]: Regolamento di esecuzione (UE) 2017/1354 della Commissione, del 20 luglio 2017, che specifica le modalità di presentazione delle informazioni di cui all’articolo 10, paragrafo 10, della direttiva 2014/53/UE del Parlamento europeo e del Consiglio, versione GU L 190 del 21.7.2017, pag. 7.
+[^4]: Introdotto dal n. I dell’O dell’UFCOM del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 721).
+[^5]: RS 784.101.113
+[^6]: Introdotto dal n. I dell’O dell’UFCOM del 21 nov. 2017, in vigore dal 9 ago. 2018 (RU 2017 7137).
+[^7]: Introdotto dal n. I dell’O dell’UFCOM del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 721).
+[^8]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5277).
+[^9]: RS 784.102.1
+[^10]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 5 lug. 2021, in vigore dal 1° set. 2021 (RU 2021 475).
+[^11]: RS 784.104
+[^12]: RS 784.106
+[^13]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 5 lug. 2021, in vigore dal 1° set. 2021 (RU 2021 475).
+[^14]: [RU 2002 2111; 2005 2219, 5139; 2007 1001, 7081; 2008 1907, 6471; 2009 4229, 5839, 6543; 2010 959, 3549, 5067; 2011 1391, 4339, 5265; 2012 1921, 4337, 6565; 2013 2649, 4129; 2014 919, 4357; 2015 2771, 4977]
+[^15]: Introdotto dal n. I dell’O dell’UFCOM del 12 nov. 2019 (RU 2019 4241). Nuovo testo giusta il n. I dell’O dell’UFCOM del 27 lug. 2020, in vigore dal 1° set. 2020 (RU 2020 3563).
+[^16]: Introdotto dal n. I dell’O dell’UFCOM del 21 lug. 2022 (RU 2022 437). Nuovo testo giusta il n. I dell’O dell’UFCOM del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 721).
+[^17]: Introdotto dal n. I dell’O dell’UFCOM del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 721).
+[^18]: Il testo dell’accordo può essere ottenuto dietro pagamento presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne, o gratuitamente all’indirizzo Internet seguente: www.rainwat.bipt.be
+[^19]: 2000/637/CE: Decisione della Commissione, del 22 settembre 2000, relativa all’applicazione dell’articolo 3, paragrafo 3, lettera e), della direttiva 1999/5/CE alle apparecchiature radio contemplate dall’accordo regionale concernente il servizio di radiotelefono nelle vie di navigazione interna, versione della GU L 269 del 21.10.2000, pag. 50.
+[^20]: RS 0.747.363.33
+[^21]: 2013/638/UE: Decisione della Commissione del 12 agosto 2013 sui requisiti essenziali dell’attrezzatura di radiocomunicazione marittima che deve essere installata su navi marittime non SOLAS e partecipare al Sistema mondiale di soccorso e sicurezza in mare (SMSSM), versione della GU L 296 del 7.11.2013, pag. 22.
+[^22]: 2001/148/CE: Decisione della Commissione, del 21 febbraio 2001, relativa all’applicazione dell’articolo 3, paragrafo 3, lettera e), della direttiva 1999/5/CE agli apparecchi di ricerca in valanga, versione della GU L 55 del 24.2.2001, pag. 65.
+[^23]: 2005/53/CE: Decisione della Commissione, del 25 gennaio 2005, riguardante l’applicazione dell’articolo 3, paragrafo 3, lettera e), della direttiva 1999/5/CE del Parlamento europeo e del Consiglio alle apparecchiature radio destinate a far parte del sistema d’identificazione automatica (AIS), versione della GU L 22 del 26.1.2005, pag. 14.
+[^24]: 2005/631/CE: Decisione della Commissione, del 29 agosto 2005, riguardante i requisiti essenziali di cui alla direttiva 1999/5/CE del Parlamento europeo e del Consiglio per assicurare ai servizi d’emergenza l’accesso alle luci di localizzazione Cospas-Sarsat, versione della GU L 225 del 31.8.2005, pag. 28.
+[^25]: Regolamento delegato (UE) 2019/320 della Commissione, del 12 dicembre 2018, che integra la direttiva 2014/53/UE del Parlamento europeo e del Consiglio per quanto riguarda l’applicazione dei requisiti essenziali di cui all’articolo 3, paragrafo 3, lettera g), di tale direttiva, al fine di garantire la localizzazione del chiamante nelle comunicazioni di emergenza da dispositivi mobili, versione della GU L 55 del 25.2.2019, pag. 1.
+[^26]: Regolamento (UE) 2017/745 del Parlamento europeo e del Consiglio, del 5 aprile 2017, relativo ai dispositivi medici che modifica la direttiva 2001/83/CE, il regolamento (CE) no 178/2002 e il regolamento (CE) no 1223/2009 e che abroga le direttive 90/385/CEE e 93/42/CEE, GU L 117 del 5.5.2017, pag. 1; modificato da ultimo dal regolamento (UE) 2020/561, GU L 130 del 24.4.2020, pag. 18.
+[^27]: Regolamento (UE) 2017/746 del Parlamento europeo e del Consiglio, del 5 aprile 2017, relativo ai dispositivi medico-diagnostici in vitro e che abroga la direttiva 98/79/CE e la decisione 2010/227/UE della Commissione; versione della GU L 117 del 5.5.2017, pag. 176; modificato da ultimo dal regolamento (UE) 2022/112, GU L 19 del 28.1.2022, pag. 3.
+[^28]: Regolamento delegato (UE) 2022/30 della Commissione del 29 ottobre 2021 che integra la direttiva 2014/53/UE del Parlamento europeo e del Consiglio per quanto riguarda l’applicazione dei requisiti essenziali di cui all’articolo 3, paragrafo 3, lettere d), e) e f), di tale direttiva, versione della GU L 7 del 12.1.2022, pag. 6.
+[^29]: Cfr. nota a piè pagina relativa al n. 7.
+[^30]: RS 817.023.11
+[^31]: Cfr. nota a piè pagina relativa al n. 7
+[^32]: Cfr. nota a piè pagina relativa al n. 7
+[^33]: Regolamento (UE) 2018/1139 del Parlamento europeo e del Consiglio, del 4 luglio 2018, recante norme comuni nel settore dell’aviazione civile, che istituisce un’Agenzia dell’Unione europea per la sicurezza aerea e che modifica i regolamenti (CE) n. 2111/2005, (CE) n. 1008/2008, (UE) n. 996/2010, (UE) n. 376/2014 e le direttive 2014/30/UE e 2014/53/UE del Parlamento europeo e del Consiglio, e abroga i regolamenti (CE) n. 552/2004 e (CE) n. 216/2008 del Parlamento europeo e del Consiglio e il regolamento (CEE) n. 3922/91 del Consiglio, nella versione che vincola la Svizzera in virtù del numero 3 dell’allegato dell’Accordo del 21 giugno 1999 tra la Confederazione svizzera e la Comunità europea sul trasporto aereo (RS 0.748.127.192.68).
+[^34]: RS 741.41
+[^35]: Direttiva (UE) 2019/520 del Parlamento europeo e del Consiglio, del 19 marzo 2019, concernente l’interoperabilità dei sistemi di telepedaggio stradale e intesa ad agevolare lo scambio transfrontaliero di informazioni sul mancato pagamento dei pedaggi stradali nell’Unione, GU L 91 del 29.3.2019, pag. 45; modificata da ultimo dalla direttiva (UE) 2022/362, GU L 69 del 4.3.2022, pag. 1.
+[^36]: Direttiva (UE) 2019/713 del Parlamento europeo e del Consiglio, del 17 aprile 2019, relativa alla lotta contro le frodi e le falsificazioni di mezzi di pagamento diversi dai contanti e che sostituisce la decisione quadro 2001/413/GAI del Consiglio, versione della GU L 123 del 10.5.2019, pag. 18.
+[^37]: Cfr. nota a piè pagina relativa al n. 7
+[^38]: Cfr. nota a piè pagina relativa al n. 7
+[^39]: Cfr. nota a piè pagina relativa al n. 7
+[^40]: Cfr. nota a piè pagina relativa al n. 8
+[^41]: Cfr. nota a piè pagina relativa al n. 8
+[^42]: Cfr. nota a piè pagina relativa al n. 8
+[^43]: Le prescrizioni applicabili alle interfacce sono ottenibili gratuitamente presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure consultabili in rete al seguente indirizzo: www.ufcom.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Apparecchi e impianti > Prescrizioni tecniche delle interfacce (RIR).
+[^44]: Cfr. all. 2.
+[^45]: Questo formulario è ottenibile presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2500 Bienne.
+[^46]: Questo formulario è ottenibile presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2500 Bienne.
+[^47]: Queste prescrizioni tecniche e amministrative sono ottenibili gratuitamente presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne, oppure consultabili in rete all’indirizzo: www.ufcom.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Apparecchi e impianti > Altre prescrizioni.
+[^48]: Regolamento di esecuzione (UE) 2017/1354 della Commissione, del 20 luglio 2017, che specifica le modalità di presentazione delle informazioni di cui all’articolo 10, paragrafo 10, della direttiva 2014/53/UE del Parlamento europeo e del Consiglio, versione GU L 190 del 21.7.2017, pag. 7.
