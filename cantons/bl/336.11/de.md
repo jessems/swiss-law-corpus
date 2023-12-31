@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "336.11"
 title: "Verordnung über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/221797/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/252326/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2739"
 format: "pdf"
 ---
@@ -15,14 +15,13 @@ format: "pdf"
 
 Verordnung
 über die Wehrpflichtersatzabgabe
-Vom 27. September 2005 (Stand 1. Januar 2012)
+Vom 27. September 2005 (Stand 1. Januar 2024)
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf Artikel 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841), beschliesst:
 § 1
 Wehrpflichtersatzverwaltung
 1
-Die kantonale Behörde für die Wehrpflichtersatzabgabe ist das Amt für Militär
-und Bevölkerungsschutz (AMB), Bereich Zentrale Dienste (im Folgenden:
-Wehrpflichtersatzverwaltung).
+Die für die Wehrpflichtersatzabgabe zuständige kantonale Behörde ist das
+Amt für Militär und Bevölkerungsschutz (AMB) (im Folgenden: Wehrpflichtersatzverwaltung). *
 2
 Sie ist zuständig für:
 a.
@@ -39,49 +38,43 @@ f.
 sämtliche Massnahmen und Verfügungen, die das Bundesrecht dem
 Kanton überträgt und für die nachfolgend keine andere Behörde als zuständig erklärt wird.
 § 2
-Zuständigkeit des Kreiskommandanten
-1
-Der Kreiskommandant
-a.
-meldet der Wehrpflichtersatzverwaltung alle relevanten Änderungen der
-Kontrolldaten von Ersatzpflichtigen;
-b.
-wirkt mit bei der Behandlung von Erlassgesuchen betreffend Ersatzabgabe sowie bei Nachforschungen durch die Wehrpflichtersatzverwaltung.
-2
-Die Wehrpflichtersatzverwaltung stellt dem Kreiskommandanten die notwendigen Daten zur Verfügung.
 
+Zuständigkeit der Kreiskommandantin resp. des Kreiskommandanten *
+1
+Die Kreiskommandantin bzw. der Kreiskommandant: *
+a. * meldet der Wehrpflichtersatzverwaltung alle relevanten Änderungen der
+Kontrolldaten von Ersatzpflichtigen.
+b. * …
+2
+Die Wehrpflichtersatzverwaltung stellt der Kreiskommandantin resp. dem
+Kreiskommandanten die notwendigen Daten zur Verfügung. *
+§ 3
+Zuständigkeit der kantonalen Steuerverwaltung
+1
+Die kantonale Steuerverwaltung meldet der Wehrpflichtersatzverwaltung von
+jedem im Kanton wohnhaften Ersatzpflichtigen:
+a. * die für die Veranlagung der Ersatzabgabe massgebenden Einkommensbestandteile aufgrund der Einschätzung zur direkten Bundessteuer;
 1) GS 29.276, SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0672
 
-2
-
 336.11
 
-§ 3
-Zuständigkeit der kantonalen Steuerverwaltung
-1
-Die kantonale Steuerverwaltung meldet der Wehrpflichtersatzverwaltung von
-jedem im Kanton wohnhaften Ersatzpflichtigen:
-a.
-die für die Veranlagung der Ersatzabgabe massgebenden Einkommensbestandteile aufgrund der Einschätzung zur direkten Bundessteuer oder,
-wenn keine solche vorliegt, aufgrund der Einschätzung zur Staatssteuer;
-b.
-das Ergebnis von Revisionen für die direkte Bundessteuer oder für die
-Staatssteuer;
-c.
+2
+b. *
+c. *
+
+das Ergebnis von Revisionen für die direkte Bundessteuer;
 die Eröffnung und das Ergebnis von Nachsteuerverfahren für die direkte
-Bundessteuer oder für die Staatssteuer;
+Bundessteuer;
 d.
 eingetretene Kapitalgewinne und Wertvermehrungen, die der direkten
 Bundessteuer unterliegen.
 2
 Die kantonale Steuerverwaltung gewährt der Wehrpflichtersatzverwaltung
-Einsicht in die Akten der direkten Bundessteuer und der Staatssteuer von
-Ersatzpflichtigen und ermöglicht den Zugriff auf alle für die Veranlagung und
-den Bezug der Wehrpflichtersatzabgabe erforderlichen Daten.
+Einsicht in die Akten der direkten Bundessteuer von Ersatzpflichtigen und ermöglicht den Zugriff auf alle für die Veranlagung und den Bezug der Wehrpflichtersatzabgabe erforderlichen Daten. *
 3
 Sofern das Steuererklärungsformular geändert wird, nimmt die kantonale
 Steuerverwaltung Rücksprache mit der Wehrpflichtersatzverwaltung.
@@ -100,24 +93,13 @@ Strafverfügungen der Wehrpflichtersatzverwaltung, die auf Bussen lauten.
 Strafverfolgung und Urteilsvollzug
 1
 Zuständigkeit und Verfahren für die Strafverfolgung und den Urteilsvollzug
-richten sich nach der Schweizerischen Strafprozessordnung 3) sowie dem Strafvollzugsgesetz4).
+richten sich nach der Schweizerischen Strafprozessordnung3) sowie dem Strafvollzugsgesetz4).
 § 7
 Rechnungswesen
 1
-Die Wehrpflichtersatzverwaltung führt eine Buchhaltung über die eingegangenen Ersatzbeiträge, Gebühren und Bussen sowie über die rückerstatteten Beträge.
+Die Wehrpflichtersatzverwaltung führt eine Buchhaltung über die eingegangenen Ersatzabgabebeträge, Gebühren und Bussen sowie über die rückerstatteten Beträge. *
 2
 Die eingegangenen Beträge sind periodisch der Staatskasse zu überweisen.
-2) GS 25.427, SGS 331
-3) SR 312.0
-4) GS 35.1092, SGS 261
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0672
-
-336.11
-
-3
 § 8*
 
 …
@@ -127,17 +109,33 @@ Schweigepflicht
 1
 Die Schweigepflicht richtet sich nach dem Bundesrecht und nach § 111 des
 Steuergesetzes5).
+2)
+3)
+4)
+5)
+
+GS 25.427, SGS 331
+SR 312.0
+GS 35.1092, SGS 261
+GS 25.427, SGS 331
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0672
+
+336.11
+
+3
+
 § 10
 Aufhebung bisherigen Rechts
 1
 Die Verordnung vom 3. September 1996 6) über die Wehrpflichtersatzabgabe
 wird aufgehoben.
-§ 11
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Oktober 2005 in Kraft.
+§ 11 *
 
-5) GS 25.427, SGS 331
+…
+
 6) GS 32.550, SGS 336.11
 
 * Änderungstabellen am Schluss des Erlasses
@@ -189,6 +187,126 @@ totalrevidiert
 
 mit GS 37.681
 
+29.08.2023
+
+01.01.2024
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2023.062
+
+29.08.2023
+
+01.01.2024
+
+§2
+
+Titel geändert
+
+GS 2023.062
+
+29.08.2023
+
+01.01.2024
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2023.062
+
+29.08.2023
+
+01.01.2024
+
+§ 2 Abs. 1, Bst. a.
+
+geändert
+
+GS 2023.062
+
+29.08.2023
+
+01.01.2024
+
+§ 2 Abs. 1, Bst. b.
+
+aufgehoben
+
+GS 2023.062
+
+29.08.2023
+
+01.01.2024
+
+§ 2 Abs. 2
+
+geändert
+
+GS 2023.062
+
+29.08.2023
+
+01.01.2024
+
+§ 3 Abs. 1, Bst. a.
+
+geändert
+
+GS 2023.062
+
+29.08.2023
+
+01.01.2024
+
+§ 3 Abs. 1, Bst. b.
+
+geändert
+
+GS 2023.062
+
+29.08.2023
+
+01.01.2024
+
+§ 3 Abs. 1, Bst. c.
+
+geändert
+
+GS 2023.062
+
+29.08.2023
+
+01.01.2024
+
+§ 3 Abs. 2
+
+geändert
+
+GS 2023.062
+
+29.08.2023
+
+01.01.2024
+
+§ 7 Abs. 1
+
+geändert
+
+GS 2023.062
+
+29.08.2023
+
+01.01.2024
+
+§ 11
+
+aufgehoben
+
+GS 2023.062
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0672
@@ -197,7 +315,7 @@ GS 35.0672
 
 5
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
 Beschlussdatum
@@ -218,6 +336,106 @@ Erstfassung
 
 GS 35.0672
 
+§ 1 Abs. 1
+
+29.08.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.062
+
+§2
+
+29.08.2023
+
+01.01.2024
+
+Titel geändert
+
+GS 2023.062
+
+§ 2 Abs. 1
+
+29.08.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.062
+
+§ 2 Abs. 1, Bst. a.
+
+29.08.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.062
+
+§ 2 Abs. 1, Bst. b.
+
+29.08.2023
+
+01.01.2024
+
+aufgehoben
+
+GS 2023.062
+
+§ 2 Abs. 2
+
+29.08.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.062
+
+§ 3 Abs. 1, Bst. a.
+
+29.08.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.062
+
+§ 3 Abs. 1, Bst. b.
+
+29.08.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.062
+
+§ 3 Abs. 1, Bst. c.
+
+29.08.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.062
+
+§ 3 Abs. 2
+
+29.08.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.062
+
 §6
 
 08.11.2011
@@ -228,6 +446,16 @@ totalrevidiert
 
 mit GS 37.681
 
+§ 7 Abs. 1
+
+29.08.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.062
+
 §8
 
 22.02.2011
@@ -237,6 +465,16 @@ mit GS 37.681
 aufgehoben
 
 GS 37.401
+
+§ 11
+
+29.08.2023
+
+01.01.2024
+
+aufgehoben
+
+GS 2023.062
 
 * Änderungstabellen am Schluss des Erlasses
 
