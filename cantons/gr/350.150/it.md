@@ -3,127 +3,70 @@ jurisdiction: "GR"
 number: "350.150"
 title: "Verordnung zur DNA-Profil-Gesetzgebung des Bundes"
 lang: "it"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/51361/it"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/263086/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9747"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-350.150
+Ordinanza relativa alla legislazione federale sui profili del DNA
 
-Ordinanza relativa alla legislazione federale sui profili del
-DNA
-del 27 novembre 2007 (stato 1 gennaio 2010)
+del 19 dicembre 2023 (stato 1 gennaio 2024)
 
-emanata dal Governo il 27 novembre 2007
-visto l'art. 45 cpv. 1 della Costituzione cantonale1)
-Art. 1
-Ufficio centrale di notifica per cancellazioni
-1
-Secondo l'articolo 12 capoverso 1 dell'ordinanza sui profili del DNA del Consiglio
-federale2), la Polizia cantonale (Polizia scientifica), quale Ufficio centrale, informa le
-autorità federali competenti dell'adempimento delle condizioni legali per la cancellazione dei profili.
-Art. 2
-Notifica di cancellazioni
-1
-La responsabilità per la notifica delle cancellazioni, con la data di cancellazione, e
-dell'annullamento di termini previsti per la cancellazione, entro 20 giorni dal verificarsi delle circostanze determinanti per la cancellazione o l'annullamento, all'Ufficio
-centrale di notifica spetta alle rispettive autorità che conducono il procedimento, ovvero:
-a)
-alla Polizia cantonale nei casi di cui all'articolo 16 capoverso 1 lettere a e b,
-nonché all'articolo 18 lettera a e all'articolo 19 della legge sui profili del
-DNA3);
-b)
-alla Procura pubblica nei casi di cui all'articolo 16 capoverso 1 lettere a, b e d,
-nonché all'articolo 18 lettera a della legge sui profili del DNA;
-c) * ai tribunali o altre autorità giudicanti nei casi di cui all'articolo 16 capoverso 1 lettere a – f, nonché all'articolo 18 lettera a della legge sui profili del
-DNA;
-d) * all'Ufficio per l'esecuzione giudiziaria nei casi di cui all'articolo 16 capoverso 1 lettere b e f, nonché all'articolo 16 capoverso 4 della legge sui profili del
-DNA.
-1)
-2)
-3)
+emanata dal Governo il 19 dicembre 2023
 
-CSC 110.100
-RS 363.1
-RS 363
+visto l'art. 45 cpv. 1 della Costituzione cantonale[^1]
 
-* Tabelle con le modifiche in fondo all'atto normativo
+###### Art. 1 Identificazione al di fuori del procedimento penale
 
-1
+<sup>1</sup> La Polizia cantonale dei Grigioni è competente per disporre l'identificazione di persone al di fuori del procedimento penale conformemente all'articolo 6 della legge federale sull'utilizzo di profili del DNA nel procedimento penale e per l'identificazione di persone sconosciute o scomparse (legge sui profili del DNA[^2]).
 
-350.150
-2
+###### Art. 2 Distruzione dei campioni
 
-In tutti gli altri casi, la notifica di relative cancellazioni all'Ufficio centrale di notifica compete alla Procura pubblica.
-Art. 3
-Distruzione di campioni
-1
-Se è adempiuta una delle condizioni di cui all'articolo 9 capoverso 1 della legge sui
-profili del DNA1), l'autorità competente in quel momento per la procedura la comu nica all'autorità disponente.
-Art. 4
-Entrata in vigore
-1
-La presente ordinanza entra in vigore il 1° gennaio 2008.
+<sup>1</sup> Se l'autorità competente per il procedimento o quella che si è occupata per ultima della pratica accerta che uno dei presupposti conformemente all'articolo 9 capoverso 1 della legge sui profili del DNA è soddisfatto, lo comunica all'autorità disponente al più tardi 20 giorni dopo la presa d'atto.
 
-1)
+###### Art. 3 Cancellazione di profili del DNA 1. Servizio centrale di comunicazione
 
-2
+<sup>1</sup> La Polizia cantonale (Polizia scientifica) in qualità di servizio centrale di comunicazione ai sensi dell'articolo 12 capoverso 1 dell'ordinanza sull'utilizzo di profili del DNA nel procedimento penale e per l'identificazione di persone sconosciute o scomparse (ordinanza sui profili del DNA[^3]) è responsabile per la comunicazione della cancellazione.
 
-RS 363
+###### Art. 4 2. Comunicazione della cancellazione
 
-350.150
+<sup>1</sup> Le seguenti autorità comunicano al servizio centrale di comunicazione la cancellazione con la relativa data e l'annullamento di termini di cancellazione:
+
+- a) i tribunali nei casi di cui all'articolo 18 lettera a della legge sui profili del DNA;
+- b) la Polizia cantonale nei casi di cui all'articolo 16 capoverso 1 lettera a e lettera b, nonché all'articolo 18 lettera a e all'articolo 19 della legge sui profili del DNA;
+- c) l'Ufficio per l'esecuzione giudiziaria nei casi di cui all'articolo 16 capoverso 1 lettera b e all'articolo 16 capoverso 6 della legge sui profili del DNA;
+- d) la Procura pubblica nei casi di cui all'articolo 16 capoverso 1 lettera a e lettera b e all'articolo 18 lettera a della legge sui profili del DNA nonché nei casi che non sono assegnati ad alcuna autorità.
+
+<sup>2</sup> Se per l'inizio della decorrenza del termine di cancellazione è determinante la data della sentenza, la comunicazione avviene al più tardi 20 giorni dopo che la sentenza determinante è passata in giudicato. Negli altri casi la comunicazione avviene al più tardi 20 giorni dal verificarsi della circostanza determinante per la cancellazione o l'annullamento.
+
+###### Art. 5 3. Proroga della durata di conservazione da parte dell'autorità giudicante
+
+<sup>1</sup> La procedura per la proroga della durata di conservazione da parte dell'autorità giudicante si conforma alle regole di diritto di processuale penale relative all'emanazione di una decisione successiva del giudice (art. 363 CPP[^4]).
+
+<sup>2</sup> Presentando domanda la Procura pubblica e l'Ufficio per l'esecuzione giudiziaria possono chiedere l'avvio del procedimento.
+
+<sup>3</sup> Se l'autorità giudicante proroga la durata di conservazione, comunica al servizio centrale di comunicazione questa decisione appena essa è passata in giudicato.
+
+###### Art. 6 Disposizioni transitorie
+
+<sup>1</sup> Il servizio centrale di comunicazione comunica all'Ufficio federale di polizia la cancellazione di profili del DNA creati nel quadro di procedimenti penali prima dell'emanazione della legge sui profili del DNA, i quali hanno portato a una condanna a seguito di contravvenzione.
+
+<sup>2</sup> La Procura pubblica comunica al servizio centrale di comunicazione la cancellazione di profili del DNA i quali sono stati creati prima dell'entrata in vigore della modifica della legge sui profili del DNA del 17 dicembre 2021 e non sono ancora stati cancellati, nella misura in cui i termini di cancellazione siano stati determinati sulla base del diritto in vigore in precedenza. Il servizio centrale di comunicazione trasmette alla Procura pubblica i dati personali necessari per la nuova determinazione dei termini di cancellazione.
 
 Tabella modifiche - Secondo decisione
-Decisione
-27.11.2007
-24.12.2009
-24.12.2009
 
-Entrata in vigore
-01.01.2008
-01.01.2010
-01.01.2010
-
-Elemento
-atto normativo
-Art. 2 cpv. 1, c)
-Art. 2 cpv. 1, d)
-
-Cambiamento
-prima versione
-modifica
-modifica
-
-Rimando AGS
--
-
-3
-
-350.150
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 19.12.2023 | 01.01.2024 | atto normativo | prima versione | 2023-040 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-Art. 2 cpv. 1, c)
-Art. 2 cpv. 1, d)
 
-4
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 19.12.2023 | 01.01.2024 | prima versione | 2023-040 |
 
-Decisione
-27.11.2007
-24.12.2009
-24.12.2009
-
-Entrata in vigore
-01.01.2008
-01.01.2010
-01.01.2010
-
-Cambiamento
-prima versione
-modifica
-modifica
-
-Rimando AGS
--
+[^1]: CSC 110.100
+[^2]: RS 363
+[^3]: RS 363.1
+[^4]: RS 312.0
