@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/371_385_384"
 title: "Bundesgesetz vom 13. Oktober 1965 über die Verrechnungssteuer (Verrechnungssteuergesetz, VStG)"
 short: "VStG"
 lang: "de"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20230201/de/xml/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20230201-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20240101-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Verrechnungssteuer
 
 (Verrechnungssteuergesetz, VStG)[^1]
 
-vom 13. Oktober 1965 (Stand am 1. Februar 2023)
+vom 13. Oktober 1965 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -487,7 +487,7 @@ Ausländische Inhaber von Anteilen an einer kollektiven Kapitalanlage gemäss KA
 
 <sup>2</sup> Soweit die Rückerstattung der Verrechnungssteuer den Kantonen übertragen ist, sorgt die ESTV für die gleichmässige Handhabung der Bundesvorschriften.
 
-### 1a. Elektronische Verfahren
+#### 1a. Elektronische Verfahren
 
 ###### Art. 34a[^84]
 
@@ -509,6 +509,16 @@ Ausländische Inhaber von Anteilen an einer kollektiven Kapitalanlage gemäss KA
 
 <sup>4</sup> Die kantonalen Vollzugsvorschriften zu diesem Gesetze sind dem Bund[^85] zur Genehmigung zu unterbreiten.
 
+### 2a. Elektronische Verfahren <br>im Kanton
+
+###### Art. 35a[^86]
+
+<sup>1</sup> Die Kantone sehen die Möglichkeit elektronischer Verfahren vor. Dabei stellen sie die Authentizität und Integrität der übermittelten Daten nach kantonalem Recht sicher.
+
+<sup>2</sup> Sie sehen bei der elektronischen Einreichung von Eingaben, deren Unterzeichnung gesetzlich vorgeschrieben ist, anstelle der Unterzeichnung die Möglichkeit einer elektronischen Bestätigung der Angaben durch die antragstellende Person vor.
+
+<sup>3</sup> Sie sehen vor, dass die Steuerbehörde der antragstellenden Person mit deren Einverständnis Dokumente in elektronischer Form zustellt.
+
 ### II. Amtshilfe
 
 ###### Art. 36
@@ -517,17 +527,17 @@ Ausländische Inhaber von Anteilen an einer kollektiven Kapitalanlage gemäss KA
 
 <sup>2</sup> Die Verwaltungsbehörden des Bundes und die andern als die in Absatz 1 genannten Behörden der Kantone, Bezirke, Kreise und Gemeinden sind gegenüber der ESTV auskunftspflichtig, sofern die verlangten Auskünfte für die Durchführung dieses Gesetzes von Bedeutung sein können. Eine Auskunft darf nur verweigert werden, soweit ihr wesentliche öffentliche Interessen, insbesondere die innere oder äussere Sicherheit des Bundes oder der Kantone entgegenstehen, oder die Auskunft die angegangene Behörde in der Durchführung ihrer Aufgabe wesentlich beeinträchtigen würde. Das Post-, Telefon- und Telegrafengeheimnis ist zu wahren.
 
-<sup>3</sup> Anstände über die Auskunftspflicht von Verwaltungsbehörden des Bundes entscheidet der Bundesrat, Anstände über die Auskunftspflicht von Behörden der Kantone, Bezirke, Kreise und Gemeinden, sofern die kantonale Regierung das Auskunftsbegehren abgelehnt hat, das Bundesgericht (Art. 110 ff. des Bundesrechtspflegegesetzes vom 16. Dez. 1943[^86]).
+<sup>3</sup> Anstände über die Auskunftspflicht von Verwaltungsbehörden des Bundes entscheidet der Bundesrat, Anstände über die Auskunftspflicht von Behörden der Kantone, Bezirke, Kreise und Gemeinden, sofern die kantonale Regierung das Auskunftsbegehren abgelehnt hat, das Bundesgericht (Art. 110 ff. des Bundesrechtspflegegesetzes vom 16. Dez. 1943[^87]).
 
 <sup>4</sup> Die mit öffentlich-rechtlichen Aufgaben betrauten Organisationen sind im Rahmen dieser Aufgaben gleich den Behörden zur Auskunft verpflichtet; Absatz 3 findet sinngemässe Anwendung.
 
 ### IIa. Datenbearbeitung
 
-###### Art. 36a[^87]
+###### Art. 36a[^88]
 
 <sup>1</sup> Die ESTV betreibt zur Erfüllung der Aufgaben nach diesem Gesetz ein Informationssystem. Dieses kann besonders schützenswerte Personendaten über administrative und strafrechtliche Sanktionen enthalten, die steuerrechtlich wesentlich sind.
 
-<sup>2</sup> Die ESTV und die Behörden nach Artikel 36 Absatz 1 geben einander die Daten weiter, die für die Erfüllung ihrer Aufgaben dienlich sein können. Die Behörden nach Artikel 36 Absätze 2 und 4 geben der ESTV die Daten weiter, die für die Durchführung dieses Gesetzes von Bedeutung sein können. …[^88]
+<sup>2</sup> Die ESTV und die Behörden nach Artikel 36 Absatz 1 geben einander die Daten weiter, die für die Erfüllung ihrer Aufgaben dienlich sein können. Die Behörden nach Artikel 36 Absätze 2 und 4 geben der ESTV die Daten weiter, die für die Durchführung dieses Gesetzes von Bedeutung sein können. …[^89]
 
 <sup>3</sup> Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt. Sie können auch mittels eines Abrufverfahrens zugänglich gemacht werden. Diese Amtshilfe ist kostenlos.
 
@@ -546,7 +556,7 @@ Ausländische Inhaber von Anteilen an einer kollektiven Kapitalanlage gemäss KA
 Keine Geheimhaltungspflicht besteht:
 
 - a. bei Leistung von Amtshilfe nach Artikel 36 Absatz 1 und bei Erfüllung einer Pflicht zur Anzeige strafbarer Handlungen;
-- b. gegenüber Organen der Rechtspflege und der Verwaltung, die vom Bundesrat allgemein oder vom Eidgenössischen Finanzdepartement[^89] im Einzelfalle zur Einholung amtlicher Auskünfte bei den mit dem Vollzug dieses Gesetzes betrauten Behörden ermächtigt worden sind.
+- b. gegenüber Organen der Rechtspflege und der Verwaltung, die vom Bundesrat allgemein oder vom Eidgenössischen Finanzdepartement[^90] im Einzelfalle zur Einholung amtlicher Auskünfte bei den mit dem Vollzug dieses Gesetzes betrauten Behörden ermächtigt worden sind.
 
 ## B. Verfahren
 
@@ -560,11 +570,11 @@ Keine Geheimhaltungspflicht besteht:
 
 <sup>2</sup> Der Steuerpflichtige hat der ESTV bei Fälligkeit der Steuer (Art. 16) unaufgefordert die vorgeschriebene Abrechnung mit den Belegen einzureichen und gleichzeitig die Steuer zu entrichten oder die an ihre Stelle tretende Meldung (Art. 19 und 20) zu erstatten.
 
-<sup>3</sup> Für Meldeverfahren nach Artikel 20*a*Absatz 1 ist die Meldung innert 90 Tagen nach Fälligkeit der steuerbaren Leistung zusammen mit den Belegen und einer Wohnsitzbestätigung der Gewinnerin oder des Gewinners zu erstatten.[^90]
+<sup>3</sup> Für Meldeverfahren nach Artikel 20*a*Absatz 1 ist die Meldung innert 90 Tagen nach Fälligkeit der steuerbaren Leistung zusammen mit den Belegen und einer Wohnsitzbestätigung der Gewinnerin oder des Gewinners zu erstatten.[^91]
 
-<sup>4</sup> Bei Meldungen nach Artikel 19 über Versicherungsleistungen an inländische natürliche Personen ist deren AHV-Nummer anzugeben.[^91]
+<sup>4</sup> Bei Meldungen nach Artikel 19 über Versicherungsleistungen an inländische natürliche Personen ist deren AHV-Nummer anzugeben.[^92]
 
-<sup>5</sup> Inländische natürliche Personen mit Anspruch auf Versicherungsleistungen nach Artikel 7 müssen der nach Artikel 19 meldepflichtigen Person ihre AHV-Nummer bekanntgeben. Fehlt die Selbstauskunft, so werden die Verzugsfolgen aus Gesetz oder Vertrag bei der meldepflichtigen Person bis zum Erhalt der AHV-Nummer aufgeschoben. Artikel 19 Absatz 3 bleibt vorbehalten.[^92]
+<sup>5</sup> Inländische natürliche Personen mit Anspruch auf Versicherungsleistungen nach Artikel 7 müssen der nach Artikel 19 meldepflichtigen Person ihre AHV-Nummer bekanntgeben. Fehlt die Selbstauskunft, so werden die Verzugsfolgen aus Gesetz oder Vertrag bei der meldepflichtigen Person bis zum Erhalt der AHV-Nummer aufgeschoben. Artikel 19 Absatz 3 bleibt vorbehalten.[^93]
 
 #### 2. Auskunftspflicht
 
@@ -579,7 +589,7 @@ Der Steuerpflichtige hat der ESTV über alle Tatsachen, die für die Steuerpflic
 
 <sup>2</sup> Die Bestreitung der Pflicht, die Verrechnungssteuer zu entrichten oder eine an ihre Stelle tretende Meldung zu erstatten, entbindet nicht von der Auskunftspflicht.
 
-<sup>3</sup> Wird die Auskunftspflicht bestritten, so trifft die ESTV eine Verfügung.[^93]
+<sup>3</sup> Wird die Auskunftspflicht bestritten, so trifft die ESTV eine Verfügung.[^94]
 
 #### 3. Überprüfung
 
@@ -593,7 +603,7 @@ Der Steuerpflichtige hat der ESTV über alle Tatsachen, die für die Steuerpflic
 
 <sup>4</sup> Lässt sich der Anstand nicht erledigen, so trifft die ESTV einen Entscheid.
 
-<sup>5</sup> Die anlässlich einer Prüfung gemäss Absatz 1 oder 2 bei einer Bank oder Sparkasse im Sinne des Bankengesetzes vom 8. November 1934[^94], bei der Schweizerischen Nationalbank oder bei einer Pfandbriefzentrale gemachten Feststellungen dürfen ausschliesslich für die Durchführung der Verrechnungssteuer verwendet werden. Das Bankgeheimnis ist zu wahren.
+<sup>5</sup> Die anlässlich einer Prüfung gemäss Absatz 1 oder 2 bei einer Bank oder Sparkasse im Sinne des Bankengesetzes vom 8. November 1934[^95], bei der Schweizerischen Nationalbank oder bei einer Pfandbriefzentrale gemachten Feststellungen dürfen ausschliesslich für die Durchführung der Verrechnungssteuer verwendet werden. Das Bankgeheimnis ist zu wahren.
 
 #### 4. Entscheide <br>der ESTV
 
@@ -605,7 +615,7 @@ Die ESTV trifft alle Verfügungen und Entscheide, welche die Erhebung der Verrec
 - b. für einen bestimmten Fall vorsorglich die amtliche Feststellung der Steuerpflicht, der Grundlagen der Steuerberechnung, der Mithaftung oder der Überwälzungspflicht beantragt wird;
 - c. der Steuerpflichtige oder Mithaftende die gemäss Abrechnung geschuldete Steuer nicht entrichtet.
 
-#### 5. Einsprache<sup>[^95]</sup>
+#### 5. Einsprache<sup>[^96]</sup>
 
 ###### Art. 42
 
@@ -619,9 +629,9 @@ Die ESTV trifft alle Verfügungen und Entscheide, welche die Erhebung der Verrec
 
 <sup>5</sup> Der Einspracheentscheid ist zu begründen und hat eine Rechtsmittelbelehrung zu enthalten.
 
-###### Art. 42a[^96]
+###### Art. 42a[^97]
 
-###### Art. 43[^97]
+###### Art. 43[^98]
 
 #### 6. Kosten
 
@@ -641,13 +651,13 @@ Die ESTV trifft alle Verfügungen und Entscheide, welche die Erhebung der Verrec
 
 <sup>2</sup> Ist die Steuerforderung noch nicht rechtskräftig festgesetzt und wird sie bestritten, so unterbleibt ihre endgültige Kollokation, bis ein rechtskräftiger Steuerentscheid vorliegt.
 
-##### b. Übergang der Rückgriffsansprüche<sup>[^98]</sup>
+##### b. Übergang der Rückgriffsansprüche<sup>[^99]</sup>
 
 ###### Art. 46
 
 <sup>1</sup> Fällt der Steuerpflichtige in Konkurs oder wird in einer gegen ihn gerichteten Betreibung das Pfändungsbegehren gestellt, bevor er seiner Pflicht zur Steuerüberwälzung nachgekommen ist, so gehen die ihm zustehenden Rückgriffsansprüche bis zur Höhe der noch nicht bezahlten Steuer auf den Bund über.
 
-<sup>2</sup> …[^99]
+<sup>2</sup> …[^100]
 
 ##### c. Sicherstellung
 
@@ -661,13 +671,13 @@ Die ESTV kann Steuern, Zinsen und Kosten, auch wenn sie weder rechtskräftig fes
 - b. der Zahlungspflichtige keinen Wohnsitz in der Schweiz hat oder Anstalten trifft, den Wohnsitz in der Schweiz aufzugeben oder sich im Handelsregister löschen zu lassen;
 - c. der Zahlungspflichtige mit der Zahlung der Steuer in Verzug ist oder wiederholt in Verzug war.
 
-<sup>2</sup> Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicherzustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben. Wird die Sicherstellung aufgrund von Absatz 1 Buchstabe a oder b angeordnet, so gilt die Sicherstellungsverfügung als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs[^100]; die Einsprache gegen den Arrestbefehl ist ausgeschlossen.[^101]
+<sup>2</sup> Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicherzustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben. Wird die Sicherstellung aufgrund von Absatz 1 Buchstabe a oder b angeordnet, so gilt die Sicherstellungsverfügung als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs[^101]; die Einsprache gegen den Arrestbefehl ist ausgeschlossen.[^102]
 
-<sup>3</sup> Gegen Sicherstellungsverfügungen der ESTV kann beim Bundesverwaltungsgericht Beschwerde geführt werden.[^102]
+<sup>3</sup> Gegen Sicherstellungsverfügungen der ESTV kann beim Bundesverwaltungsgericht Beschwerde geführt werden.[^103]
 
-<sup>4</sup> Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wirkung.[^103]
+<sup>4</sup> Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wirkung.[^104]
 
-<sup>5</sup> …[^104]
+<sup>5</sup> …[^105]
 
 ### II. Steuerrückerstattung
 
@@ -766,7 +776,7 @@ Der Kanton kann in seinen Vollzugsvorschriften bestimmen, dass sich das Einsprac
 
 ##### e. Beschwerde an das Bundesgericht
 
-###### Art. 56[^105]
+###### Art. 56[^106]
 
 Der Entscheid der kantonalen Rekurskommission kann durch Beschwerde beim Bundesgericht angefochten werden.
 
@@ -794,25 +804,25 @@ Der Entscheid der kantonalen Rekurskommission kann durch Beschwerde beim Bundesg
 
 <sup>3</sup> Stellt der Beschwerdeentscheid fest, dass keine Rückleistungspflicht besteht, so fällt die vorsorgliche Kürzung dahin; schützt er den Rückleistungsanspruch ganz oder zum Teil, so wird die Kürzung in diesem Umfange endgültig.
 
-<sup>4</sup> Macht das Verrechnungssteueramt ohne Zustimmung der ESTV die Rückleistung nicht geltend oder hat es sie in seinem rechtskräftig gewordenen Entscheid nicht in der vollen Höhe geltend gemacht, so wird die vorsorgliche Kürzung endgültig, sofern sie der Kanton nicht innert neun Monaten nach ihrer Eröffnung durch Klage beim Bundesgericht anficht (Art. 120 des Bundesgerichtsgesetzes vom 17. Juni 2005[^106]).[^107]
+<sup>4</sup> Macht das Verrechnungssteueramt ohne Zustimmung der ESTV die Rückleistung nicht geltend oder hat es sie in seinem rechtskräftig gewordenen Entscheid nicht in der vollen Höhe geltend gemacht, so wird die vorsorgliche Kürzung endgültig, sofern sie der Kanton nicht innert neun Monaten nach ihrer Eröffnung durch Klage beim Bundesgericht anficht (Art. 120 des Bundesgerichtsgesetzes vom 17. Juni 2005[^107]).[^108]
 
-<sup>5</sup> Der rechtskräftige Rückleistungsentscheid des kantonalen Verrechnungssteueramtes oder der kantonalen Rekurskommission steht einem vollstreckbaren Gerichtsurteil im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes[^108] gleich.
+<sup>5</sup> Der rechtskräftige Rückleistungsentscheid des kantonalen Verrechnungssteueramtes oder der kantonalen Rekurskommission steht einem vollstreckbaren Gerichtsurteil im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes[^109] gleich.
 
-## D. Revision und Erläuterung von Entscheiden<sup>[^109]</sup>
+## D. Revision und Erläuterung von Entscheiden<sup>[^110]</sup>
 
 ###### Art. 59
 
-<sup>1</sup> Auf die Revision und die Erläuterung von Entscheiden der ESTV und der kantonalen Behörden werden die Artikel 66–69 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^110] sinngemäss angewandt.[^111]
+<sup>1</sup> Auf die Revision und die Erläuterung von Entscheiden der ESTV und der kantonalen Behörden werden die Artikel 66–69 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^111] sinngemäss angewandt.[^112]
 
-<sup>2</sup> …[^112]
+<sup>2</sup> …[^113]
 
-<sup>3</sup> …[^113]
+<sup>3</sup> …[^114]
 
 ## E. Berichtigung von kantonalen Abrechnungen
 
 ###### Art. 60
 
-<sup>1</sup> Rechnungsfehler und Schreibversehen in der Abrechnung der Kantone gemäss Artikel 57 können innert drei Jahren seit der Rechnungsstellung berichtigt werden.[^114]
+<sup>1</sup> Rechnungsfehler und Schreibversehen in der Abrechnung der Kantone gemäss Artikel 57 können innert drei Jahren seit der Rechnungsstellung berichtigt werden.[^115]
 
 <sup>2</sup> Lässt sich der Anstand nicht erledigen, so trifft die zuständige Behörde einen Entscheid, der mit Einsprache und Beschwerde angefochten werden kann.
 
@@ -822,15 +832,15 @@ Der Entscheid der kantonalen Rekurskommission kann durch Beschwerde beim Bundesg
 
 ### I. Hinterziehung
 
-###### Art. 61[^115]
+###### Art. 61[^116]
 
-Wer vorsätzlich oder fahrlässig, zum eigenen oder zum Vorteil eines andern
+Wer vorsätzlich oder fahrlässig, zum eigenen oder zum Vorteil eines andern:
 
 - a. dem Bunde Verrechnungssteuern vorenthält,
 - b. die Pflicht zur Meldung einer steuerbaren Leistung (Art. 19 und 20) nicht erfüllt oder eine unwahre Meldung erstattet,
 - c. eine ungerechtfertigte Rückerstattung der Verrechnungssteuer oder einen andern unrechtmässigen Steuervorteil erwirkt,
 
-wird, sofern nicht die Strafbestimmung von Artikel 14 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^116] zutrifft, wegen Hinterziehung mit Busse bis zu 30 000 Franken oder, sofern dies einen höheren Betrag ergibt, bis zum Dreifachen der hinterzogenen Steuer oder des unrechtmässigen Vorteils bestraft.
+wird, sofern nicht die Strafbestimmung von Artikel 14 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^117] zutrifft, wegen Hinterziehung mit Busse bis zu 30 000 Franken oder, sofern dies einen höheren Betrag ergibt, bis zum Dreifachen der hinterzogenen Steuer oder des unrechtmässigen Vorteils bestraft.
 
 ### II. Steuergefährdung
 
@@ -843,14 +853,14 @@ Wer die gesetzmässige Durchführung der Verrechnungssteuer gefährdet, indem er
 - a. im Steuererhebungsverfahren der Pflicht zur Anmeldung als Steuerpflichtiger, zur Einreichung von Steuererklärungen, Aufstellungen und Abrechnungen, zur Erteilung von Auskünften und zur Vorlage von Geschäftsbüchern und Belegen nicht nachkommt;
 - b. als Steuerpflichtiger oder an seiner Stelle eine unrichtige Abzugsbescheinigung aushändigt (Art. 14 Abs. 2);
 - c. in einer Aufstellung oder Abrechnung, in einer Meldung oder einem Affidavit (Art. 11), in einem Antrag auf Rückerstattung der Steuer, in einem Gesuch um Steuererlass oder -befreiung unwahre Angaben macht oder erhebliche Tatsachen verschweigt oder dabei unwahre Belege über erhebliche Tatsachen vorlegt;
-- d.[^117] als Steuerpflichtiger, Antragsteller oder auskunftspflichtiger Dritter unrichtige Auskünfte erteilt;
+- d.[^118] als Steuerpflichtiger, Antragsteller oder auskunftspflichtiger Dritter unrichtige Auskünfte erteilt;
 - e. Rückerstattungsansprüche geltend macht, die ihm nicht zustehen oder für die er bereits befriedigt worden ist;
 - f. der Pflicht zur ordnungsgemässen Führung und Aufbewahrung der Geschäftsbücher, Register und Belege zuwiderhandelt, oder
 - g. die ordnungsgemässe Durchführung einer Buchprüfung oder andern amtlichen Kontrolle erschwert, behindert oder verunmöglicht,
 
-wird, sofern nicht eine der Strafbestimmungen der Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^118] zutrifft, mit Busse bis zu 20 000 Franken bestraft.[^119]
+wird, sofern nicht eine der Strafbestimmungen der Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^119] zutrifft, mit Busse bis zu 20 000 Franken bestraft.[^120]
 
-<sup>2</sup> Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe *g* bleibt die Strafverfolgung nach Artikel 285 des Strafgesetzbuches[^120] vorbehalten.
+<sup>2</sup> Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe *g* bleibt die Strafverfolgung nach Artikel 285 des Strafgesetzbuches[^121] vorbehalten.
 
 ### III. Verletzung der Überwälzungsvorschrift
 
@@ -869,17 +879,17 @@ Mit Busse bis zu 5000 Franken wird bestraft, wer:
 - a. eine Bedingung, an welche eine besondere Bewilligung geknüpft wurde, nicht einhält;
 - b. einer Vorschrift dieses Gesetzes, einer Ausführungsverordnung oder einer aufgrund solcher Vorschriften erlassenen allgemeinen Weisung oder unter Hinweis auf die Strafdrohung dieses Artikels an ihn gerichteten Einzelverfügung zuwiderhandelt;
 - c. für die Handlungen nach Artikel 20 Absatz 3 die Fristen nach dessen Ausführungsbestimmungen nicht einhält;
-- d. die Frist nach Artikel 20*a* Absatz 2 nicht einhält.[^121]
+- d. die Frist nach Artikel 20*a* Absatz 2 nicht einhält.[^122]
 
 <sup>2</sup> Strafbar ist auch die fahrlässige Begehung.
 
-###### Art. 65 und 66[^122]
+###### Art. 65 und 66[^123]
 
-## B. Verhältnis zum Bundesgesetz über die Verwaltungsstrafrecht; <br>Besonderheiten für Widerhandlungen im kantonalen Verfahren<sup>[^123]</sup>
+## B. Verhältnis zum Bundesgesetz über die Verwaltungsstrafrecht; <br>Besonderheiten für Widerhandlungen im kantonalen Verfahren<sup>[^124]</sup>
 
 ###### Art. 67
 
-<sup>1</sup> Das Verwaltungsstrafrechtsgesetz vom 22. März 1974[^124] findet Anwendung; verfolgende und urteilende Verwaltungsbehörde im Sinne jenes Gesetzes ist die ESTV.[^125]
+<sup>1</sup> Das Verwaltungsstrafrechtsgesetz vom 22. März 1974[^125] findet Anwendung; verfolgende und urteilende Verwaltungsbehörde im Sinne jenes Gesetzes ist die ESTV.[^126]
 
 <sup>2</sup> Wird die Widerhandlung im Verfahren vor einer kantonalen Behörde begangen, so ist diese zur Anzeige an die ESTV verpflichtet.
 
@@ -891,7 +901,7 @@ Mit Busse bis zu 5000 Franken wird bestraft, wer:
 
 ###### Art. 68
 
-…[^126]
+…[^127]
 
 ## B. Übergangsrecht
 
@@ -901,27 +911,27 @@ Mit Busse bis zu 5000 Franken wird bestraft, wer:
 
 <sup>1</sup> Ausländische Inhaber von Obligationen, die von einer inländischen öffentlich-rechtlichen Körperschaft vor dem 10. Oktober 1921 mit dem Versprechen ausgegeben worden sind, dass die Zinsen ohne jeden Steuerabzug ausbezahlt werden, haben Anspruch auf Rückerstattung der von diesen Zinsen abgezogenen Verrechnungssteuer.
 
-<sup>2</sup> …[^127]
+<sup>2</sup> …[^128]
 
 ### II. …
 
-###### Art. 70[^128]
+###### Art. 70[^129]
 
-### III. Übergangsbestimmung zur Änderung vom 10. Oktober 1997<sup>[^129]</sup>
+### III. Übergangsbestimmung zur Änderung vom 10. Oktober 1997<sup>[^130]</sup>
 
-###### Art. 70a[^130]
+###### Art. 70a[^131]
 
 Die Artikel 4*a*, 12 Absatz 1<sup>bis</sup> und 16 Absatz 2 sind auch auf Tatbestände anwendbar, welche vor Inkrafttreten dieser Bestimmungen eingetreten sind, es sei denn, die Steuerforderung sei verjährt oder bereits rechtskräftig festgesetzt.
 
 ### IV. Übergangsbestimmung zur Änderung vom 15. Dezember <br>2000
 
-###### Art. 70b[^131]
+###### Art. 70b[^132]
 
 Natürliche Personen haben ihren Antrag auf Rückerstattung der Verrechnungssteuer für die vor dem 1. Januar 2001 fälligen steuerbaren Einkünfte bei der Steuerbehörde desjenigen Kantons einzureichen, in dem sie zu Beginn des der Fälligkeit der steuerbaren Leistung folgenden Kalenderjahres Wohnsitz hatten.
 
 ### V. Übergangsbestimmungen zur Änderung vom 30. <br>September 2016
 
-###### Art. 70c[^132]
+###### Art. 70c[^133]
 
 <sup>1</sup> Die Artikel 16 Absatz 2<sup>bis</sup> und 20 sind auch auf Sachverhalte anwendbar, die vor Inkrafttreten der Änderungen vom 30. September 2016 eingetreten sind, es sei denn, die Steuerforderung oder die Verzugszinsforderung sei verjährt oder bereits vor dem 1. Januar 2011 rechtskräftig festgesetzt worden.
 
@@ -931,7 +941,7 @@ Natürliche Personen haben ihren Antrag auf Rückerstattung der Verrechnungssteu
 
 ### VI. Übergangsbestimmung zur Änderung vom 28. September 2018
 
-###### Art. 70d[^133]
+###### Art. 70d[^134]
 
 Artikel 23 Absatz 2 gilt für Ansprüche, die seit dem 1. Januar 2014 entstanden sind, sofern über den Anspruch auf Rückerstattung der Verrechnungssteuer noch nicht rechtskräftig entschieden worden ist.
 
@@ -945,7 +955,7 @@ Artikel 23 Absatz 2 gilt für Ansprüche, die seit dem 1. Januar 2014 entstanden
 
 <sup>3</sup> Ist die Abgabe auf Coupons ausländischer Wertpapiere durch einmalige Pauschalzahlung entrichtet worden, so wird für Coupons, die nach dem Inkrafttreten dieses Gesetzes fällig werden, kein anteilmässiger Betrag zurückerstattet.
 
-<sup>4</sup> Die Coupons im Sinne des Bundesgesetzes vom 25. Juni 1921[^134] betreffend die Stempelabgabe auf Coupons und die ihnen durch die eidgenössische Stempelgesetzgebung gleichgestellten Urkunden dürfen von den Kantonen nicht mit Stempelabgaben oder Registrierungsgebühren belegt werden.
+<sup>4</sup> Die Coupons im Sinne des Bundesgesetzes vom 25. Juni 1921[^135] betreffend die Stempelabgabe auf Coupons und die ihnen durch die eidgenössische Stempelgesetzgebung gleichgestellten Urkunden dürfen von den Kantonen nicht mit Stempelabgaben oder Registrierungsgebühren belegt werden.
 
 ## D. Aufhebung bisherigen Rechts
 
@@ -955,11 +965,11 @@ Artikel 23 Absatz 2 gilt für Ansprüche, die seit dem 1. Januar 2014 entstanden
 
 Mit dem Inkrafttreten dieses Gesetzes sind aufgehoben:
 
-- a. der Bundesratsbeschluss vom 1. September 1943[^135] über die Verrechnungssteuer;
-- b. der Bundesratsbeschluss vom 13. Februar 1945[^136] über die Sicherung der Steueransprüche bei Versicherungen;
-- c. die Artikel 34–40 und 48 des Bundesbeschlusses vom 22. Dezember 1938[^137] über die Durchführung der Übergangsordnung des Finanzhaushaltes.
+- a. der Bundesratsbeschluss vom 1. September 1943[^136] über die Verrechnungssteuer;
+- b. der Bundesratsbeschluss vom 13. Februar 1945[^137] über die Sicherung der Steueransprüche bei Versicherungen;
+- c. die Artikel 34–40 und 48 des Bundesbeschlusses vom 22. Dezember 1938[^138] über die Durchführung der Übergangsordnung des Finanzhaushaltes.
 
-<sup>2</sup> Die Artikel 35–40 und 48 des Bundesbeschlusses vom 22. Dezember 1938[^138] über die Durchführung der Übergangsordnung des Finanzhaushaltes bleiben anwendbar auf alle während ihrer Gültigkeitsdauer eingetretenen Tatsachen.
+<sup>2</sup> Die Artikel 35–40 und 48 des Bundesbeschlusses vom 22. Dezember 1938[^139] über die Durchführung der Übergangsordnung des Finanzhaushaltes bleiben anwendbar auf alle während ihrer Gültigkeitsdauer eingetretenen Tatsachen.
 
 ## E. Vollzug
 
@@ -975,7 +985,7 @@ Mit dem Inkrafttreten dieses Gesetzes sind aufgehoben:
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-Datum des Inkrafttretens: 1. Januar 1967[^139]
+Datum des Inkrafttretens: 1. Januar 1967[^140]
 
 [^1]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5981; BBl 2011 6615).
 [^2]: [BS 1 3; AS 1958 362, 1985 1026]. Den genannten Bestimmungen entsprechen heute Art. 132 Abs. 2 und 134 der BV vom 18. April 1999 (SR 101).
@@ -1062,57 +1072,58 @@ Datum des Inkrafttretens: 1. Januar 1967[^139]
 [^83]: Fassung gemäss Ziff. I 3 des BG vom 15. Dez. 2000 zur Koordination und Vereinfachung der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältnis, in Kraft seit 1. Jan. 2001 (AS 2001 1050; BBl 2000 3898).
 [^84]: Eingefügt durch Ziff. I 5 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
 [^85]: Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^86]: [BS 3 531; AS 1948 485 Art. 86; 1955 871 Art. 118; 1959 902; 1969 737 Art. 80 Bst. b, 767; 1977 237 Ziff. II 3, 862 Art. 52 Ziff. 2, 1323 Ziff. III; 1978 688 Art. 88 Ziff. 3, 1450; 1979 42; 1980 31 Ziff. IV, 1718 Art. 52 Ziff. 2, 1819 Art. 12 Abs. 1; 1982 1676 Anhang Ziff. 13; 1983 1886 Art. 36 Ziff. 1; 1986 926 Art. 59 Ziff. 1; 1987 226 Ziff. II 1, 1665 Ziff. II; 1988 1776 Anhang Ziff. II 1; 1989 504 Art. 33 Bst. a; 1990 938 Ziff. III Abs. 5; 1992 288; 1993 274 Art. 75 Ziff. 1, 1945 Anhang Ziff. 1; 1995 1227 Anhang Ziff. 3, 4093 Anhang Ziff. 4; 1996 508 Art. 36, 750 Art. 17, 1445 Anhang Ziff. 2, 1498 Anhang Ziff. 2; 1997 1155 Anhang Ziff. 6, 2465 Anhang Ziff. 5; 1998 2847 Anhang Ziff. 3, 3033 Anhang Ziff. 2; 1999 1118 Anhang Ziff. 1, 3071 Ziff. I 2; 2000 273 Anhang Ziff. 6, 416 Ziff. I 2, 505 Ziff. I 1, 2355 Anhang Ziff. 1, 2719; 2001 114 Ziff. I 4, 894 Art. 40 Ziff. 3, 1029 Art. 11 Abs. 2; 2002 863 Art. 35, 1904 Art. 36 Ziff. 1, 2767 Ziff. II, 3988 Anhang Ziff. 1; 2003 2133 Anhang Ziff. 7, 3543 Anhang Ziff. II 4 Bst. a, 4557 Anhang Ziff. II 1; 2004 1985 Anhang Ziff. II 1, 4719 Anhang Ziff. II 1; 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]. Siehe heute das Bundesgerichtsgesetz vom 17. Juni 2005 (SR 173.110).
-[^87]: Eingefügt durch Ziff. VI 2 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
-[^88]: Dritter Satz gegenstandslos (AS 2021 673 Ziff. II; BBl 2020 4705).
-[^89]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-[^90]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 433; BBl 2018 2325).
-[^91]: Eingefügt durch Ziff. I 5 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Febr. 2023 (AS 2021 673; BBl 2020 4705).
-[^92]: Eingefügt durch Ziff. I 5 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Sept. 2022 (AS 2021 673; BBl 2020 4705).
-[^93]: Fassung gemäss Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^94]: SR 952.0
-[^95]: Fassung gemäss Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^96]: Eingefügt durch Anhang Ziff. 28 des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II 465). Aufgehoben durch Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^97]: Aufgehoben durch Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^98]: Fassung gemäss Anhang Ziff. 12 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^99]: Aufgehoben durch Anhang Ziff. 12 des BG vom 16. Dez. 1994, mit Wirkung seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^100]: SR 281.1
-[^101]: Fassung gemäss Anhang Ziff. 12 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^102]: Fassung gemäss Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^103]: Eingefügt durch Anhang Ziff. 28 des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II 465). Fassung gemäss Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^104]: Eingefügt durch Anhang Ziff. 28 des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II 465). Aufgehoben durch Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^105]: Fassung gemäss Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^106]: SR 173.110
-[^107]: Fassung gemäss Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^108]: SR 281.1
-[^109]: Fassung gemäss Art. 52 des BG vom 27. Juni 1973 über die Stempelabgaben, in Kraft seit 1. Juli 1974 (AS 1974 11; BBl 1972 II 1278).
-[^110]: SR 172.021
-[^111]: Fassung gemäss Art. 52 des BG vom 27. Juni 1973 über die Stempelabgaben, in Kraft seit 1. Juli 1974 (AS 1974 11; BBl 1972 II 1278).
-[^112]: Aufgehoben durch Art. 52 des BG vom 27. Juni 1973 über die Stempelabgaben, mit Wirkung seit 1. Juli 1974 (AS 1974 11; BBl 1972 II 1278).
-[^113]: Aufgehoben durch Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^114]: Fassung gemäss Art. 52 des BG vom 27. Juni 1973 über die Stempelabgaben, in Kraft seit 1. Juli 1947 (AS 1974 11; BBl 1972 II 1278).
-[^115]: Fassung gemäss Ziff. 10 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^116]: SR 313.0
-[^117]: Fassung gemäss Ziff. 10 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^118]: SR 313.0
-[^119]: Fassung des letzten Satzes gemäss Ziff. 10 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^120]: SR 311.0
-[^121]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 433; BBl 2018 2325).
-[^122]: Aufgehoben durch Ziff. 10 des Anhangs zum VStrR, mit Wirkung seit 1. Jan 1975 (AS 1974 1857; BBl 1971 I 993).
-[^123]: Fassung gemäss Ziff. 10 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^124]: SR 313.0
-[^125]: Fassung gemäss Ziff. 10 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^126]: Die Änderungen können unter AS 1966 385 konsultiert werden.
-[^127]: Aufgehoben durch Anhang Ziff. II 8 des Kollektivanlagengesetzes vom 23. Juni 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 5379; BBl 2005 6395).
+[^86]: Eingefügt durch Ziff. I 5 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2024 (AS 2021 673; BBl 2020 4705).
+[^87]: [BS 3 531; AS 1948 485 Art. 86; 1955 871 Art. 118; 1959 902; 1969 737 Art. 80 Bst. b, 767; 1977 237 Ziff. II 3, 862 Art. 52 Ziff. 2, 1323 Ziff. III; 1978 688 Art. 88 Ziff. 3, 1450; 1979 42; 1980 31 Ziff. IV, 1718 Art. 52 Ziff. 2, 1819 Art. 12 Abs. 1; 1982 1676 Anhang Ziff. 13; 1983 1886 Art. 36 Ziff. 1; 1986 926 Art. 59 Ziff. 1; 1987 226 Ziff. II 1, 1665 Ziff. II; 1988 1776 Anhang Ziff. II 1; 1989 504 Art. 33 Bst. a; 1990 938 Ziff. III Abs. 5; 1992 288; 1993 274 Art. 75 Ziff. 1, 1945 Anhang Ziff. 1; 1995 1227 Anhang Ziff. 3, 4093 Anhang Ziff. 4; 1996 508 Art. 36, 750 Art. 17, 1445 Anhang Ziff. 2, 1498 Anhang Ziff. 2; 1997 1155 Anhang Ziff. 6, 2465 Anhang Ziff. 5; 1998 2847 Anhang Ziff. 3, 3033 Anhang Ziff. 2; 1999 1118 Anhang Ziff. 1, 3071 Ziff. I 2; 2000 273 Anhang Ziff. 6, 416 Ziff. I 2, 505 Ziff. I 1, 2355 Anhang Ziff. 1, 2719; 2001 114 Ziff. I 4, 894 Art. 40 Ziff. 3, 1029 Art. 11 Abs. 2; 2002 863 Art. 35, 1904 Art. 36 Ziff. 1, 2767 Ziff. II, 3988 Anhang Ziff. 1; 2003 2133 Anhang Ziff. 7, 3543 Anhang Ziff. II 4 Bst. a, 4557 Anhang Ziff. II 1; 2004 1985 Anhang Ziff. II 1, 4719 Anhang Ziff. II 1; 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]. Siehe heute das Bundesgerichtsgesetz vom 17. Juni 2005 (SR 173.110).
+[^88]: Eingefügt durch Ziff. VI 2 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
+[^89]: Dritter Satz gegenstandslos (AS 2021 673 Ziff. II; BBl 2020 4705).
+[^90]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+[^91]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 433; BBl 2018 2325).
+[^92]: Eingefügt durch Ziff. I 5 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Febr. 2023 (AS 2021 673; BBl 2020 4705).
+[^93]: Eingefügt durch Ziff. I 5 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Sept. 2022 (AS 2021 673; BBl 2020 4705).
+[^94]: Fassung gemäss Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^95]: SR 952.0
+[^96]: Fassung gemäss Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^97]: Eingefügt durch Anhang Ziff. 28 des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II 465). Aufgehoben durch Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^98]: Aufgehoben durch Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^99]: Fassung gemäss Anhang Ziff. 12 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^100]: Aufgehoben durch Anhang Ziff. 12 des BG vom 16. Dez. 1994, mit Wirkung seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^101]: SR 281.1
+[^102]: Fassung gemäss Anhang Ziff. 12 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^103]: Fassung gemäss Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^104]: Eingefügt durch Anhang Ziff. 28 des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II 465). Fassung gemäss Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^105]: Eingefügt durch Anhang Ziff. 28 des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II 465). Aufgehoben durch Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^106]: Fassung gemäss Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^107]: SR 173.110
+[^108]: Fassung gemäss Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^109]: SR 281.1
+[^110]: Fassung gemäss Art. 52 des BG vom 27. Juni 1973 über die Stempelabgaben, in Kraft seit 1. Juli 1974 (AS 1974 11; BBl 1972 II 1278).
+[^111]: SR 172.021
+[^112]: Fassung gemäss Art. 52 des BG vom 27. Juni 1973 über die Stempelabgaben, in Kraft seit 1. Juli 1974 (AS 1974 11; BBl 1972 II 1278).
+[^113]: Aufgehoben durch Art. 52 des BG vom 27. Juni 1973 über die Stempelabgaben, mit Wirkung seit 1. Juli 1974 (AS 1974 11; BBl 1972 II 1278).
+[^114]: Aufgehoben durch Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^115]: Fassung gemäss Art. 52 des BG vom 27. Juni 1973 über die Stempelabgaben, in Kraft seit 1. Juli 1947 (AS 1974 11; BBl 1972 II 1278).
+[^116]: Fassung gemäss Ziff. 10 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^117]: SR 313.0
+[^118]: Fassung gemäss Ziff. 10 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^119]: SR 313.0
+[^120]: Fassung des letzten Satzes gemäss Ziff. 10 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^121]: SR 311.0
+[^122]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 433; BBl 2018 2325).
+[^123]: Aufgehoben durch Ziff. 10 des Anhangs zum VStrR, mit Wirkung seit 1. Jan 1975 (AS 1974 1857; BBl 1971 I 993).
+[^124]: Fassung gemäss Ziff. 10 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^125]: SR 313.0
+[^126]: Fassung gemäss Ziff. 10 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^127]: Die Änderungen können unter AS 1966 385 konsultiert werden.
 [^128]: Aufgehoben durch Anhang Ziff. II 8 des Kollektivanlagengesetzes vom 23. Juni 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 5379; BBl 2005 6395).
-[^129]: AS 1988 669
-[^130]: Eingefügt durch Ziff. I 4 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
-[^131]: Eingefügt durch Ziff. I 3 des BG vom 15. Dez. 2000 zur Koordination und Vereinfachung der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältnis, in Kraft seit 1. Jan. 2001 (AS 2001 1050; BBl 2000 3898).
-[^132]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 15. Febr. 2017 (AS 2017 497; BBl 2015 5331 5365).
-[^133]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 433; BBl 2018 2325).
-[^134]: [BS 127]
-[^135]: [BS 6 326; AS 1949 II 1801 Art. 1 Bst. B Ziff. 1 Bst. d; 1950 II 1463 Art. 2 ad Art. 2; 1954 1314 Art. 2; 1958 362]
-[^136]: [BS 6 345; AS 1949 II 1801 Art. 1 Bst. B Ziff. 1 Bst. e; 1950 II 1463 Art. 2 ad Art. 2; 1954 1314 Art. 2]
-[^137]: [BS 6 38 40; AS 1949 II 1801 Art. 1 Bst. A; 1950 II 1463 Art. 2 ad Art. 1; 1954 1314 Art. 2]
+[^129]: Aufgehoben durch Anhang Ziff. II 8 des Kollektivanlagengesetzes vom 23. Juni 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 5379; BBl 2005 6395).
+[^130]: AS 1988 669
+[^131]: Eingefügt durch Ziff. I 4 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
+[^132]: Eingefügt durch Ziff. I 3 des BG vom 15. Dez. 2000 zur Koordination und Vereinfachung der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältnis, in Kraft seit 1. Jan. 2001 (AS 2001 1050; BBl 2000 3898).
+[^133]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 15. Febr. 2017 (AS 2017 497; BBl 2015 5331 5365).
+[^134]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 433; BBl 2018 2325).
+[^135]: [BS 127]
+[^136]: [BS 6 326; AS 1949 II 1801 Art. 1 Bst. B Ziff. 1 Bst. d; 1950 II 1463 Art. 2 ad Art. 2; 1954 1314 Art. 2; 1958 362]
+[^137]: [BS 6 345; AS 1949 II 1801 Art. 1 Bst. B Ziff. 1 Bst. e; 1950 II 1463 Art. 2 ad Art. 2; 1954 1314 Art. 2]
 [^138]: [BS 6 38 40; AS 1949 II 1801 Art. 1 Bst. A; 1950 II 1463 Art. 2 ad Art. 1; 1954 1314 Art. 2]
-[^139]: BRB vom 28. Jan. 1966
+[^139]: [BS 6 38 40; AS 1949 II 1801 Art. 1 Bst. A; 1950 II 1463 Art. 2 ad Art. 1; 1954 1314 Art. 2]
+[^140]: BRB vom 28. Jan. 1966
