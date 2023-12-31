@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "261.11"
 title: "Vollzugsverordnung über die kantonalrechtlichen Ordnungsbussen"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/229278/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/251488/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13056"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vollzugsverordnung
 über die kantonalrechtlichen Ordnungsbussen
 (Kantonale Ordnungsbussenverordnung, kOBV)
-vom 20. September 2016 (Stand 1. November 2020)
+vom 20. September 2016 (Stand 1. Januar 2024)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 97
@@ -134,6 +134,12 @@ NG 826.3
 261.11
 5.3
 
+6.
+
+7.
+
+8. *
+
 Absichtliches Reizen eines Hundes gemäss
 Art. 19 Ziff. 4 HuG:
 5.4 Nicht gehörige Verwahrung, Beaufsichtigung
@@ -159,13 +165,16 @@ unter 18 Jahren gemäss Art. 38 Abs. 1 i.V.m.
 Art. 47 Abs. 1 GGG:
 7.2 Nichtbefolgung von Anordnungen der verantwortlichen Person zur Einhaltung von Ruhe,
 Ordnung und guter Sitte durch den Gast gemäss Art. 47 Abs. 1 Ziff. 3 GGG:
+Fischereigesetz (kFG)9)
+8.1 Fischfang ohne ausreichende Berechtigung
+(Art. 6 kFG):
+8.2 Fischfang mit einem fremden Patent (Art. 11
+kFG):
+8.3 Fischfang als Inhaberin oder Inhaber eines
+Gewerbepatents mit mehr als zwei Gehilfinnen
+und Gehilfen (Art. 12 Abs. 2 kFG):
 
-6.
-
-7.
-
-§ 3
-
+500.–
 100.–
 40.–
 100.–
@@ -177,25 +186,48 @@ Ordnung und guter Sitte durch den Gast gemäss Art. 47 Abs. 1 Ziff. 3 GGG:
 300.–
 
 100.–
-
-Inkrafttreten
-
-1
-
-Diese Verordnung tritt am 1. Januar 2017 in Kraft.
-
-7)
+50.50.250.-
 
 NG 831.1
 NG 854.1
-
+9)
+842.1
+7)
 8)
-
-500.–
 
 3
 
 261.11
+8.4
+
+Fischfang als Inhaberin oder Inhaber eines
+Gewerbepatents mit Gehilfinnen und Gehilfen
+unter 15 Jahren (Art. 12 Abs. 3 kFG):
+8.5 Begleitung beim Fischfang durch mehr als
+einen Gast bei einem Gäste-Zusatzpatent (Art.
+15 Abs. 4 kFG):
+8.6 Fang von Krebsen ohne Bewilligung (Art. 18
+kFG); je Krebs:
+8.7 Begleitung beim Fischfang durch mehr als
+zwei Minderjährige (Art. 19 kFG):
+8.8 Fischfang ohne oder mit einer fremden Fischereikarte (Art. 29 kFG):
+8.9 Fischfang mit unerlaubten Fangmethoden und
+Fanggeräten (Art. 35 kFG):
+8.10 Verstoss beim Fischfang gegen die Schonzeiten und die Fangmindestmasse (Art. 36 kFG):
+8.11 Fischfang ohne Mitführen der vorgeschriebenen Ausweise (Art. 49 kFG):
+§ 3
+1
+
+4
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2017 in Kraft.
+
+250.100.100.50.100.100.100.20.-
+
+261.11
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -227,9 +259,20 @@ geändert
 
 A 2020, 2031
 
-4
+26.09.2023
+
+01.01.2024
+
+§ 2 Abs. 1, 8.
+
+eingefügt
+
+2023-046
+
+5
 
 261.11
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -261,4 +304,14 @@ geändert
 
 A 2020, 2031
 
-5
+§ 2 Abs. 1, 8.
+
+26.09.2023
+
+01.01.2024
+
+eingefügt
+
+2023-046
+
+6
