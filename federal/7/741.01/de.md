@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)"
 short: "SVG"
 lang: "de"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20231001/de/xml/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20231001-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20240101-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Strassenverkehrsgesetz
 
 (SVG)<sup>[^1]</sup>
 
-vom 19. Dezember 1958 (Stand am 1. Oktober 2023)
+vom 19. Dezember 1958 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1042,7 +1042,9 @@ Er erlässt Bestimmungen über:
 
 <sup>4</sup> …[^134]
 
-<sup>5</sup> Der Bundesrat kann vorschreiben, dass
+<sup>5</sup>
+
+Der Bundesrat kann vorschreiben, dass:
 
 - a. Insassen von Motorwagen Rückhaltevorrichtungen (Sicherheitsgurten u. dgl.) benützen;
 - b.[^135] Führer und Mitfahrer von motorisierten Zweirädern sowie von Leicht-, Klein- und dreirädrigen Motorfahrzeugen Schutzhelme tragen.[^136]
@@ -1330,61 +1332,73 @@ Der Bundesrat regelt:
 
 ###### Art. 76[^176]
 
-<sup>1</sup> Die in der Schweiz zum Betrieb der Motorfahrzeug-Haftpflichtversicherung zugelassenen Versicherungseinrichtungen bilden und betreiben gemeinsam den Nationalen Garantiefonds, der eigene Rechtspersönlichkeit hat.
+<sup>1</sup> Die in der Schweiz zum Betrieb der Motorfahrzeug-Haftpflichtversicherung zugelassenen Versicherungseinrichtungen bilden und betreiben gemeinsam den Nationalen Garantiefonds.
 
-<sup>2</sup>
-
-Der Nationale Garantiefonds hat folgende Aufgaben:
-
-- a.[^177]
-  Er deckt die Haftung für Schäden, die in der Schweiz verursacht werden durch:
-  - 1. nicht ermittelte oder nicht versicherte Motorfahrzeuge und Anhänger, soweit nach diesem Gesetz eine Versicherungspflicht besteht,
-  - 2. Radfahrer oder Benützer fahrzeugähnlicher Geräte, sofern der Schädiger nicht ermittelt werden kann oder der Schaden weder vom Schädiger noch von einer Haftpflichtversicherung noch von einer für ihn verantwortlichen Person oder einer anderen Versicherung gedeckt wird.
-- b. Er deckt die Haftung für Schäden, die durch in der Schweiz zugelassene Motorfahrzeuge und Anhänger verursacht werden, wenn über den leistungspflichtigen Haftpflichtversicherer der Konkurs eröffnet worden ist.
-- c. Er betreibt die Entschädigungsstelle nach Artikel 79*d*.
+<sup>2</sup> Der Nationale Garantiefonds hat eigene Rechtspersönlichkeit.
 
 <sup>3</sup>
 
-Der Bundesrat regelt:
+Er hat folgende Aufgaben:
 
-- a. die Aufgaben des Nationalen Garantiefonds nach Absatz 2;
-- a. einen Selbstbehalt des Geschädigten für Sachschäden;
-- b. die Koordination der Leistungen der Sozialversicherungen mit den Schadenersatzleistungen des Nationalen Garantiefonds.
+- a.
+  Er deckt die Haftung für Schäden, die in der Schweiz verursacht werden durch:
+  - 1. nicht ermittelte oder nicht versicherte Motorfahrzeuge und Anhänger, soweit nach diesem Gesetz eine Versicherungspflicht besteht,
+  - 2. Radfahrer oder Benützer fahrzeugähnlicher Geräte, sofern der Schädiger nicht ermittelt werden kann oder der Schaden weder vom Schädiger noch von einer Haftpflichtversicherung noch von einer für ihn verantwortlichen Person oder einer anderen Versicherung gedeckt wird;
+- b. Er betreibt die Entschädigungsstelle nach Artikel 79*d.*
 
-<sup>4</sup> Im Falle von Absatz 2 Buchstabe a entfällt die Leistungspflicht des Nationalen Garantiefonds in dem Umfange, in dem der Geschädigte Leistungen aus einer Schadensversicherung oder einer Sozialversicherung beanspruchen kann.
+<sup>4</sup>
+
+Wird über einen Motorfahrzeug-Haftpflichtversicherer, der aus Schäden leistungspflichtig ist, die durch in der Schweiz zugelassene Motorfahrzeuge und Anhänger verursacht worden sind:
+
+- a. der Versicherungskonkurs eröffnet, so führt der Nationale Garantiefonds das Verfahren zur vorgezogenen Regulierung erfüllbarer Ansprüche und deckt denjenigen Teil der Ansprüche, für den die Konkursverwaltung einen Verlustschein ausstellt;
+- b. ein Sanierungsverfahren nach Artikel 52*a* des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004[^177] eröffnet und dabei von der zuständigen Behörde eine Kürzung der Schadenzahlungen verfügt, so übernimmt der Nationale Garantiefonds den Betrag, um den die betreffenden Schadenzahlungen gekürzt worden sind.
 
 <sup>5</sup>
 
-Der Bundesrat kann im Falle von Absatz 2 Buchstabe a:
+Der Bundesrat regelt:
 
-- a.[^178] den Nationalen Garantiefonds zur Vorleistung verpflichten, wenn der Schädiger keine leistungspflichtige Haftpflichtversicherung hat oder das Fehlen einer solchen Versicherung strittig ist;
+- a. die Aufgaben des Nationalen Garantiefonds nach Absatz 3;
+- b. die Konkurs- und Sanierungsdeckung nach Absatz 4, namentlich deren maximalen Umfang;
+- c. einen Selbstbehalt der geschädigten Person für Sachschäden;
+- d. die Koordination der Leistungen der Sozialversicherungen mit den Schadenersatzleistungen des Nationalen Garantiefonds;
+- e. das Verfahren zur vorgezogenen Regulierung erfüllbarer Ansprüche nach der Eröffnung eines eine Leistungspflicht des Nationalen Garantiefonds auslösenden Konkursverfahrens.
+
+<sup>6</sup> Im Falle von Absatz 3 Buchstabe a entfällt die Leistungspflicht des Nationalen Garantiefonds in dem Umfang, in dem die geschädigte Person Leistungen aus einer Schadensversicherung oder einer Sozialversicherung beanspruchen kann.
+
+<sup>7</sup>
+
+Der Bundesrat kann im Falle von Absatz 3 Buchstabe a:
+
+- a. den Nationalen Garantiefonds zur Vorleistung verpflichten, wenn der Schädiger keine leistungspflichtige Haftpflichtversicherung hat oder das Fehlen einer solchen Versicherung strittig ist;
 - b. die Leistungspflicht des Nationalen Garantiefonds gegenüber im Ausland wohnhaften ausländischen Geschädigten bei fehlender Reziprozität beschränken oder aufheben.
 
-<sup>6</sup> Mit der Zahlung der Ersatzleistung an den Geschädigten tritt der Nationale Garantiefonds für die von ihm gedeckten gleichartigen Schadensposten in die Rechte des Geschädigten ein.
+<sup>8</sup> Mit der Zahlung der Ersatzleistung an die geschädigte Person tritt der Nationale Garantiefonds für die von ihm gedeckten gleichartigen Schadensposten in die Rechte der geschädigten Person ein. Für Leistungen nach Absatz 4 nimmt der Nationale Garantiefonds nur dann Rückgriff, wenn der Halter oder Lenker des Fahrzeugs den Schaden grobfahrlässig oder absichtlich verursacht hat. Ist der Nationale Garantiefonds nach Absatz 4 leistungspflichtig, so hat die geschädigte Person keine Ansprüche gegenüber dem Halter oder Lenker des Fahrzeugs, mit dem der Schaden verursacht wurde.
 
 ### Finanzierung, Durchführung
 
-###### Art. 76a[^179]
+###### Art. 76a[^178]
 
-<sup>1</sup> Der Halter eines Motorfahrzeuges leistet jährlich je einen Beitrag nach der Art des versicherten Risikos, der zur Deckung des Aufwandes nach den Artikeln 74, 76, 79*a* und 79*d* bestimmt ist.[^180]
+<sup>1</sup> Der Halter eines Motorfahrzeuges leistet jährlich je einen Beitrag nach der Art des versicherten Risikos, der zur Deckung des Aufwandes nach den Artikeln 74, 76, 79*a* und 79*d* bestimmt ist.[^179]
 
-<sup>2</sup> Das nationale Versicherungsbüro und der nationale Garantiefonds bestimmen diese Beiträge; sie bedürfen der Genehmigung durch die Eidgenössische Finanzmarktaufsicht (FINMA).[^181]
+<sup>2</sup> Das nationale Versicherungsbüro und der nationale Garantiefonds bestimmen diese Beiträge; sie bedürfen der Genehmigung durch die Eidgenössische Finanzmarktaufsicht (FINMA).[^180]
 
-<sup>3</sup> Die Motorfahrzeug-Haftpflichtversicherer erheben diese Beiträge gleichzeitig mit der Prämie.[^182]
+<sup>3</sup> Die Motorfahrzeug-Haftpflichtversicherer erheben diese Beiträge gleichzeitig mit der Prämie.[^181]
 
 <sup>4</sup> Der Bund sowie seine Betriebe und Anstalten sind von der Beitragspflicht ausgenommen. Kantone als Halter von Motorfahrzeugen, für die keine Haftpflichtversicherungspflicht besteht (Art. 73 Abs. 1), sind insoweit beitragspflichtig, als ihre Fahrzeuge versichert sind.
+
+<sup>4bis</sup> Hat die FINMA ein Sanierungs- oder ein Versicherungskonkursverfahren über einen Motorfahrzeug-Haftpflichtversicherer eröffnet, so erstellt der Nationale Garantiefonds eine Schätzung über die zu erwartenden künftigen Zahlungsverpflichtungen. Diese sind ausschliesslich im Anhang zur Jahresrechnung (Art. 959*c* des Obligationenrechts[^182]) zu dokumentieren.[^183]
 
 <sup>5</sup> Der Bundesrat bestimmt die Einzelheiten; er regelt namentlich die Berechnungsgrundlagen für den Beitrag und dessen Genehmigung.
 
 ### Gemeinsame <br>Bestimmungen für das Nationale Versicherungsbüro und den Nationalen <br>Garantiefonds
 
-###### Art. 76b[^183]
+###### Art. 76b[^184]
 
 <sup>1</sup> Geschädigte haben ein Forderungsrecht unmittelbar gegen das Nationale Versicherungsbüro und den Nationalen Garantiefonds.
 
-<sup>2</sup> Das Nationale Versicherungsbüro und der Nationale Garantiefonds stehen unter der Aufsicht des ASTRA[^184].
+<sup>2</sup> Das Nationale Versicherungsbüro und der Nationale Garantiefonds stehen unter der Aufsicht des ASTRA[^185].
 
-<sup>3</sup> Personen, die Aufgaben des Nationalen Versicherungsbüros und des Nationalen Garantiefonds wahrnehmen oder deren Ausführung beaufsichtigen, sind Dritten gegenüber zur Verschwiegenheit verpflichtet. Sie sind zur Erfüllung der ihnen übertragenen Aufgaben befugt, die dafür benötigten Personendaten, einschliesslich besonders schützenswerter Personendaten, zu bearbeiten oder bearbeiten zu lassen.[^185]
+<sup>3</sup> Personen, die Aufgaben des Nationalen Versicherungsbüros und des Nationalen Garantiefonds wahrnehmen oder deren Ausführung beaufsichtigen, sind Dritten gegenüber zur Verschwiegenheit verpflichtet. Sie sind zur Erfüllung der ihnen übertragenen Aufgaben befugt, die dafür benötigten Personendaten, einschliesslich besonders schützenswerter Personendaten, zu bearbeiten oder bearbeiten zu lassen.[^186]
 
 <sup>4</sup>
 
@@ -1404,19 +1418,19 @@ Der Bundesrat erlässt Bestimmungen über die Aufgaben und Befugnisse des Nation
 
 ###### Art. 77
 
-<sup>1</sup> Gibt ein Kanton Fahrzeugausweise und Kontrollschilder für Motorfahrzeuge ab, ohne dass die vorgeschriebene Versicherung besteht, so haftet er im Rahmen der gesetzlichen Mindestversicherung für den Schaden, für den die Halter der Motorfahrzeuge aufzukommen haben.[^186] Er haftet in gleicher Weise, wenn er es versäumt, Fahrzeugausweis und Kontrollschilder innert 60 Tagen nach der Meldung des Versicherers im Sinne von Artikel 68 oder nach der Meldung des Halters über die endgültige Ausserverkehrsetzung eines Fahrzeuges einzuziehen.[^187]
+<sup>1</sup> Gibt ein Kanton Fahrzeugausweise und Kontrollschilder für Motorfahrzeuge ab, ohne dass die vorgeschriebene Versicherung besteht, so haftet er im Rahmen der gesetzlichen Mindestversicherung für den Schaden, für den die Halter der Motorfahrzeuge aufzukommen haben.[^187] Er haftet in gleicher Weise, wenn er es versäumt, Fahrzeugausweis und Kontrollschilder innert 60 Tagen nach der Meldung des Versicherers im Sinne von Artikel 68 oder nach der Meldung des Halters über die endgültige Ausserverkehrsetzung eines Fahrzeuges einzuziehen.[^188]
 
 <sup>2</sup> Der Kanton oder sein Versicherer hat den Rückgriff gegen den Halter, der nicht im guten Glauben war, er sei durch die vorgeschriebene Versicherung gedeckt.
 
-<sup>3</sup> Diese Bestimmungen gelten sinngemäss für die Abgabe von Fahrzeugausweisen und Kontrollschildern durch den Bund.[^188]
+<sup>3</sup> Diese Bestimmungen gelten sinngemäss für die Abgabe von Fahrzeugausweisen und Kontrollschildern durch den Bund.[^189]
 
-###### Art. 78[^189]
+###### Art. 78[^190]
 
-###### Art. 79[^190]
+###### Art. 79[^191]
 
 ### Auskunftsstelle
 
-###### Art. 79a[^191]
+###### Art. 79a[^192]
 
 <sup>1</sup> Die Auskunftsstelle erteilt Geschädigten und Sozialversicherungen die erforderlichen Auskünfte, damit sie Schadenersatzansprüche geltend machen können.
 
@@ -1426,7 +1440,7 @@ Der Bundesrat erlässt Bestimmungen über die Aufgaben und Befugnisse des Nation
 
 ### Schadenregulierungsbeauftragte
 
-###### Art. 79b[^192]
+###### Art. 79b[^193]
 
 <sup>1</sup> In der Schweiz zum Betrieb der Motorfahrzeug-Haftpflichtversicherung zugelassene Versicherungseinrichtungen sind verpflichtet, in jedem Staat des Europäischen Wirtschaftsraumes einen Schadenregulierungsbeauftragten zu benennen. Sie übermitteln dessen Namen und Adresse den Auskunftsstellen dieser Staaten und der Auskunftsstelle nach Artikel 79*a*.
 
@@ -1446,7 +1460,7 @@ Sie müssen:
 
 ### Schadenregulierung
 
-###### Art. 79c[^193]
+###### Art. 79c[^194]
 
 <sup>1</sup>
 
@@ -1461,7 +1475,7 @@ Die in der Schweiz zum Betrieb der Motorfahrzeug-Haftpflichtversicherung zugelas
 
 ### Entschädigungsstelle
 
-###### Art. 79d[^194]
+###### Art. 79d[^195]
 
 <sup>1</sup>
 
@@ -1480,47 +1494,47 @@ Keine Ansprüche gegen die Entschädigungsstelle bestehen, wenn die geschädigte
 
 ### Reziprozität
 
-###### Art. 79e[^195]
+###### Art. 79e[^196]
 
 <sup>1</sup> Die Artikel 79*a*–79*d* sind gegenüber einem anderen Staat nur anwendbar, wenn der betreffende Staat der Schweiz Gegenrecht gewährt.
 
-<sup>2</sup> Die FINMA veröffentlicht eine Liste der Staaten, welche Gegenrecht gewähren.[^196]
+<sup>2</sup> Die FINMA veröffentlicht eine Liste der Staaten, welche Gegenrecht gewähren.[^197]
 
 ## 4. Abschnitt: Verhältnis zu andern Versicherungen
 
 ### Obligatorische Unfallversicherung
 
-###### Art. 80[^197]
+###### Art. 80[^198]
 
-Geschädigten, die nach dem Unfallversicherungsgesetz vom 20. März 1981[^198] versichert sind, bleiben die Ansprüche aus diesem Gesetz gewahrt.
+Geschädigten, die nach dem Unfallversicherungsgesetz vom 20. März 1981[^199] versichert sind, bleiben die Ansprüche aus diesem Gesetz gewahrt.
 
 ### Militärversicherung
 
-###### Art. 81[^199]
+###### Art. 81[^200]
 
-Wird ein Versicherter der Militärversicherung durch ein Militärfahrzeug verletzt oder getötet, so hat der Bund den Schaden ausschliesslich nach dem Bundesgesetz vom 19. Juni 1992[^200] über die Militärversicherung zu decken.
+Wird ein Versicherter der Militärversicherung durch ein Militärfahrzeug verletzt oder getötet, so hat der Bund den Schaden ausschliesslich nach dem Bundesgesetz vom 19. Juni 1992[^201] über die Militärversicherung zu decken.
 
 ## 5. Abschnitt: Gemeinsame Bestimmungen
 
 ### Versicherer
 
-###### Art. 82[^201]
+###### Art. 82[^202]
 
 Die durch dieses Gesetz vorgeschriebenen Versicherungen sind bei einer zum Geschäftsbetrieb in der Schweiz zugelassenen Versicherungseinrichtung abzuschliessen. Vorbehalten bleibt die Anerkennung der im Ausland abgeschlossenen Versicherungen für ausländische Fahrzeuge.
 
 ### Verjährung
 
-###### Art. 83[^202]
+###### Art. 83[^203]
 
-<sup>1</sup> Schadenersatz- und Genugtuungsansprüche aus Unfällen mit Motorfahrzeugen, Fahrrädern und fahrzeugähnlichen Geräten verjähren nach den Bestimmungen des Obligationenrechts[^203] über die unerlaubten Handlungen.
+<sup>1</sup> Schadenersatz- und Genugtuungsansprüche aus Unfällen mit Motorfahrzeugen, Fahrrädern und fahrzeugähnlichen Geräten verjähren nach den Bestimmungen des Obligationenrechts[^204] über die unerlaubten Handlungen.
 
 <sup>2</sup> Der Rückgriff unter den Haftpflichtigen aus einem Unfall mit Motorfahrzeugen, Fahrrädern oder fahrzeugähnlichen Geräten und die übrigen in diesem Gesetz vorgesehenen Rückgriffsrechte verjähren in drei Jahren vom Tag hinweg, an dem die zugrunde liegende Leistung vollständig erbracht und der Pflichtige bekannt wurde.
 
-###### Art. 84[^204]
+###### Art. 84[^205]
 
-###### Art. 85[^205]
+###### Art. 85[^206]
 
-###### Art. 86[^206]
+###### Art. 86[^207]
 
 ### Vereinbarungen
 
@@ -1540,13 +1554,13 @@ Wird einem Geschädigten durch Versicherungsleistungen der Schaden nicht voll ge
 
 ###### Art. 89
 
-<sup>1</sup> Der Bundesrat kann Motorfahrzeuge von geringer Motorkraft oder Geschwindigkeit und solche, die selten auf öffentlichen Strassen verwendet werden, von den Bestimmungen dieses Titels ganz oder teilweise ausnehmen und nötigenfalls ergänzende Vorschriften für sie aufstellen.[^207]
+<sup>1</sup> Der Bundesrat kann Motorfahrzeuge von geringer Motorkraft oder Geschwindigkeit und solche, die selten auf öffentlichen Strassen verwendet werden, von den Bestimmungen dieses Titels ganz oder teilweise ausnehmen und nötigenfalls ergänzende Vorschriften für sie aufstellen.[^208]
 
 <sup>2</sup> Er erlässt die erforderlichen Vorschriften über die Versicherung bei Händlerschildern, Wechselschildern und in ähnlichen Fällen.
 
-<sup>3</sup> Gegen Verfügungen der kantonalen Behörden über die Unterstellung eines Fahrzeugs, eines Unternehmens oder einer sportlichen Veranstaltung unter die Haftpflichtbestimmungen dieses Gesetzes und unter die Versicherungspflicht kann nach den allgemeinen Bestimmungen über die Bundesrechtspflege Beschwerde geführt werden.[^208]
+<sup>3</sup> Gegen Verfügungen der kantonalen Behörden über die Unterstellung eines Fahrzeugs, eines Unternehmens oder einer sportlichen Veranstaltung unter die Haftpflichtbestimmungen dieses Gesetzes und unter die Versicherungspflicht kann nach den allgemeinen Bestimmungen über die Bundesrechtspflege Beschwerde geführt werden.[^209]
 
-# IVa.[^209] Titel: Informationssysteme
+# IVa.[^210] Titel: Informationssysteme
 
 ## 1. Abschnitt: Informationssystem Verkehrszulassung
 
@@ -1558,7 +1572,7 @@ Wird einem Geschädigten durch Versicherungsleistungen der Schaden nicht voll ge
 
 <sup>2</sup> Die Kantone liefern dem ASTRA die Daten der Verkehrszulassung.
 
-<sup>3</sup> Die Daten des IVZ stehen unter der Datenhoheit des ASTRA. …[^210]
+<sup>3</sup> Die Daten des IVZ stehen unter der Datenhoheit des ASTRA. …[^211]
 
 <sup>4</sup> Das ASTRA definiert die technischen Schnittstellen und die Verfahren zum Datenabgleich.
 
@@ -1575,16 +1589,16 @@ Das IVZ dient der Erfüllung folgender Aufgaben:
   - 3. Fahrtschreiberkarten;
 - b. Durchführung von Administrativ- und Strafverfahren gegen Fahrzeugführer im Strassenverkehr;
 - c. Fahrzeugtypisierung, Fahrzeugprüfung und Zulassung von Fahrzeugen zum Strassenverkehr;
-- d.[^211] Kontrolle der Versicherung, Verzollung und Versteuerung nach dem AStG[^212] der zum Strassenverkehr zugelassenen Fahrzeuge;
+- d.[^212] Kontrolle der Versicherung, Verzollung und Versteuerung nach dem AStG[^213] der zum Strassenverkehr zugelassenen Fahrzeuge;
 - e. Identifikation von Fahrzeughaltern und Fahrzeugfahndung;
 - f. Verkehrsopferschutz;
 - g. Treibstoffrationierung sowie Belegung oder Einmietung von Fahrzeugen für Armee, Zivilschutz und wirtschaftliche Landesversorgung;
 - h. Erstellen von Statistiken, namentlich in den Bereichen Fahrberechtigungen, Administrativmassnahmen, Fahrzeugtypen, Fahrzeugzulassungen, Strassenverkehrsunfälle und Strassenverkehrskontrollen;
 - i. Erarbeiten von Grundlagen der Verkehrs-, Umwelt- und Energiepolitik;
-- j.[^213] Erhebung der kantonalen Motorfahrzeugsteuern und weiterer Abgaben sowie Erhebung und Überprüfung der Entrichtung der Schwerverkehrsabgaben und der Nationalstrassenabgaben;
+- j.[^214] Erhebung der kantonalen Motorfahrzeugsteuern und weiterer Abgaben sowie Erhebung und Überprüfung der Entrichtung der Schwerverkehrsabgaben und der Nationalstrassenabgaben;
 - k. Unterstützung in- und ausländischer Behörden beim Vollzug der Vorschriften über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer;
 - l. Zulassung und Kontrolle von Strassentransportunternehmen im Personen- und im Güterverkehr;
-- m.[^214] Vollzug der Verminderung der CO<sub>2</sub>-Emissionen von Fahrzeugen nach dem CO<sub>2</sub>-Gesetz vom 23. Dezember 2011[^215].
+- m.[^215] Vollzug der Verminderung der CO<sub>2</sub>-Emissionen von Fahrzeugen nach dem CO<sub>2</sub>-Gesetz vom 23. Dezember 2011[^216].
 
 ### Inhalt
 
@@ -1617,31 +1631,31 @@ Das IVZ enthält:
 
 ###### Art. 89d
 
-Folgende Behörden und Stellen bearbeiten die Daten des IVZ:[^216]
+Folgende Behörden und Stellen bearbeiten die Daten des IVZ:[^217]
 
 - a. das ASTRA;
 - b. die für das Erteilen und den Entzug der Fahrberechtigungen und der Fahrzeugausweise zuständigen Behörden des Bundes und der Kantone: die Daten in ihrem Zuständigkeitsbereich;
 - c. die für die Treibstoffrationierung sowie die Belegung und Einmietung von Fahrzeugen für die Armee, den Zivilschutz und die wirtschaftliche Landesversorgung zuständigen Behörden: die Fahrzeughalter- und Fahrzeugdaten;
 - d. die für die Abnahme von Führer- und Fahrzeugausweisen zuständigen Polizeiorgane: die Fahrberechtigungs- und Fahrzeugdaten;
-- e.[^217] die für die Kontrolle der Verzollung und Versteuerung nach dem AStG[^218] zuständigen Behörden: die Daten in ihrem Zuständigkeitsbereich;
-- f.[^219] die für die Erhebung der leistungsabhängigen Schwerverkehrsabgabe nach dem Schwerverkehrsabgabegesetz vom 19. Dezember 1997[^220] zuständigen Behörden: die Daten in ihrem Zuständigkeitsbereich;
-- g.[^221] die mit der Erhebung und der Überprüfung der Entrichtung der Nationalstrassenabgabe nach dem Nationalstrassenabgabegesetz vom 19. März 2010[^222] betrauten Stellen: die Fahrzeughalter- und Fahrzeugdaten;
-- h.[^223] die für den Vollzug der Verminderung der CO<sub>2</sub>-Emissionen von Fahrzeugen nach dem CO<sub>2</sub>-Gesetz vom 23. Dezember 2011[^224] zuständigen Behörden: die Daten in ihrem Zuständigkeitsbereich.
+- e.[^218] die für die Kontrolle der Verzollung und Versteuerung nach dem AStG[^219] zuständigen Behörden: die Daten in ihrem Zuständigkeitsbereich;
+- f.[^220] die für die Erhebung der leistungsabhängigen Schwerverkehrsabgabe nach dem Schwerverkehrsabgabegesetz vom 19. Dezember 1997[^221] zuständigen Behörden: die Daten in ihrem Zuständigkeitsbereich;
+- g.[^222] die mit der Erhebung und der Überprüfung der Entrichtung der Nationalstrassenabgabe nach dem Nationalstrassenabgabegesetz vom 19. März 2010[^223] betrauten Stellen: die Fahrzeughalter- und Fahrzeugdaten;
+- h.[^224] die für den Vollzug der Verminderung der CO<sub>2</sub>-Emissionen von Fahrzeugen nach dem CO<sub>2</sub>-Gesetz vom 23. Dezember 2011[^225] zuständigen Behörden: die Daten in ihrem Zuständigkeitsbereich.
 
 ### Zugriff im Abrufverfahren
 
 ###### Art. 89e
 
-Folgende Behörden und Stellen können durch ein Abrufverfahren Einsicht in die folgenden Daten nehmen:[^225]
+Folgende Behörden und Stellen können durch ein Abrufverfahren Einsicht in die folgenden Daten nehmen:[^226]
 
-- a.[^226] die nach Artikel 89*d* zur Datenbearbeitung berechtigten Behörden und Stellen: in die Daten, die sie gestützt auf jene Bestimmung bearbeiten;
-- a.<sup>bis</sup>[^227] die Polizeiorgane: in die Daten, die für die Kontrolle der Fahrberechtigung und der Verkehrszulassung, für die Identifikation des Halters und des Versicherers sowie für die Fahrzeugfahndung erforderlich sind;
-- b.[^228] das Bundesamt für Zoll und Grenzsicherheit: in die Daten, die für die Kontrolle der Fahrberechtigung und der Verkehrszulassung sowie für die Fahrzeugfahndung erforderlich sind;
+- a.[^227] die nach Artikel 89*d* zur Datenbearbeitung berechtigten Behörden und Stellen: in die Daten, die sie gestützt auf jene Bestimmung bearbeiten;
+- a<sup>bis</sup>. [^228] die Polizeiorgane: in die Daten, die für die Kontrolle der Fahrberechtigung und der Verkehrszulassung, für die Identifikation des Halters und des Versicherers sowie für die Fahrzeugfahndung erforderlich sind;
+- b.[^229] das Bundesamt für Zoll und Grenzsicherheit: in die Daten, die für die Kontrolle der Fahrberechtigung und der Verkehrszulassung sowie für die Fahrzeugfahndung erforderlich sind;
 - c. die Strafverfolgungs- und Gerichtsbehörden: im Rahmen von Verfahren zur Beurteilung von Strassenverkehrswiderhandlungen in die Fahrberechtigungs- und Administrativmassnahmendaten;
 - d. die für die Fahrzeugprüfungen zuständigen Behörden des Bundes und der Kantone sowie die für die Durchführung von amtlichen Fahrzeugprüfungen bezeichneten Stellen: in die Daten der Fahrzeugzulassung und der Fahrzeugtypen;
 - e. das Bundesamt für Statistik: in die Fahrzeugdaten;
 - f. das Bundesamt für Verkehr: im Zusammenhang mit der Zulassung als Strassentransportunternehmen in die Fahrzeugzulassungs- und Administrativmassnahmendaten;
-- g.[^229] das Bundesamt für Energie: in die Fahrzeugdaten, die für den Vollzug der Verminderung der CO<sub>2</sub>-Emissionen von Fahrzeugen nach dem CO<sub>2</sub>-Gesetz vom 23. Dezember 2011[^230] erforderlich sind;
+- g.[^230] das Bundesamt für Energie: in die Fahrzeugdaten, die für den Vollzug der Verminderung der CO<sub>2</sub>-Emissionen von Fahrzeugen nach dem CO<sub>2</sub>-Gesetz vom 23. Dezember 2011[^231] erforderlich sind;
 - h. das Nationale Versicherungsbüro und der Nationale Garantiefonds: in die Daten, die zur Erfüllung ihrer öffentlichen Aufgaben erforderlich sind (Art. 74 und 76);
 - i. ausländische, für die Erteilung der Fahrerkarten zuständige Behörden: in die Fahrerkartendaten;
 - j. ausländische, für die Kontrolle der Arbeits- und Ruhezeiten der berufsmässigen Motorfahrzeugführer zuständige Kontrollorgane: in den Kartenstatus der Fahrerkarten.
@@ -1795,7 +1809,7 @@ Es führt in Zusammenarbeit mit den Kantonen ein Informationssystem Strassenverk
 - a. einem System zur Erfassung der Strassenverkehrskontrollen (Erfassungssystem);
 - b. einem System zur Auswertung der Strassenverkehrskontrollen (Auswertungssystem).
 
-<sup>3</sup> Die Kantone geben die Daten, die im Zusammenhang mit Strassenverkehrskontrollen erhoben worden sind, ins Erfassungssystem ein.[^231]
+<sup>3</sup> Die Kantone geben die Daten, die im Zusammenhang mit Strassenverkehrskontrollen erhoben worden sind, ins Erfassungssystem ein.[^232]
 
 <sup>4</sup> Der Bundesrat kann weitere Stellen zur Eingabe von Strassenverkehrskontroll-Daten verpflichten, wenn dadurch die Erfüllung von Aufgaben nach Artikel 89*p* unterstützt wird.
 
@@ -1808,7 +1822,7 @@ Das Informationssystem dient der Erfüllung folgender Aufgaben:
 - a. das Erfassungssystem: der Unterstützung der zuständigen Behörden bei der Durchführung von Administrativ- und Strafverfahren gegen Fahrzeugführer;
 - b.
   das Auswertungssystem:
-  - 1. der Erfüllung der Berichterstattungspflichten aus dem Abkommen vom 21. Juni 1999[^232] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Güter- und Personenverkehr auf Schiene und Strasse,
+  - 1. der Erfüllung der Berichterstattungspflichten aus dem Abkommen vom 21. Juni 1999[^233] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Güter- und Personenverkehr auf Schiene und Strasse,
   - 2. der Auswertung und Analyse von Strassenverkehrskontrollen,
   - 3. dem Erarbeiten von Grundlagen der Verkehrssicherheitspolitik.
 
@@ -1870,7 +1884,7 @@ Der Bundesrat regelt:
 
 ## Verletzung der Verkehrsregeln
 
-###### Art. 90[^233]
+###### Art. 90[^234]
 
 <sup>1</sup> Mit Busse wird bestraft, wer Verkehrsregeln dieses Gesetzes oder der Vollziehungsvorschriften des Bundesrates verletzt.
 
@@ -1878,9 +1892,9 @@ Der Bundesrat regelt:
 
 <sup>3</sup> Mit Freiheitsstrafe von einem bis zu vier Jahren wird bestraft, wer durch vorsätzliche Verletzung elementarer Verkehrsregeln das hohe Risiko eines Unfalls mit Schwerverletzten oder Todesopfern eingeht, namentlich durch besonders krasse Missachtung der zulässigen Höchstgeschwindigkeit, waghalsiges Überholen oder Teilnahme an einem nicht bewilligten Rennen mit Motorfahrzeugen.
 
-<sup>3bis</sup> Die Mindeststrafe von einem Jahr kann bei Widerhandlungen gemäss Absatz 3 unterschritten werden, wenn ein Strafmilderungsgrund nach Artikel 48 StGB[^234] vorliegt, insbesondere wenn der Täter aus achtenswerten Beweggründen gehandelt hat.[^235]
+<sup>3bis</sup> Die Mindeststrafe von einem Jahr kann bei Widerhandlungen gemäss Absatz 3 unterschritten werden, wenn ein Strafmilderungsgrund nach Artikel 48 StGB[^235] vorliegt, insbesondere wenn der Täter aus achtenswerten Beweggründen gehandelt hat.[^236]
 
-<sup>3ter</sup> Der Täter kann bei Widerhandlungen gemäss Absatz 3 mit Freiheitsstrafe bis zu vier Jahren oder Geldstrafe bestraft werden, wenn er nicht innerhalb der letzten zehn Jahre vor der Tat wegen eines Verbrechens oder Vergehens im Strassenverkehr mit ernstlicher Gefahr für die Sicherheit anderer, respektive mit Verletzung oder Tötung anderer verurteilt wurde.[^236]
+<sup>3ter</sup> Der Täter kann bei Widerhandlungen gemäss Absatz 3 mit Freiheitsstrafe bis zu vier Jahren oder Geldstrafe bestraft werden, wenn er nicht innerhalb der letzten zehn Jahre vor der Tat wegen eines Verbrechens oder Vergehens im Strassenverkehr mit ernstlicher Gefahr für die Sicherheit anderer, respektive mit Verletzung oder Tötung anderer verurteilt wurde.[^237]
 
 <sup>4</sup>
 
@@ -1889,13 +1903,13 @@ Eine besonders krasse Missachtung der zulässigen Höchstgeschwindigkeit liegt v
 - a. mindestens 40 km/h, wo die Höchstgeschwindigkeit höchstens 30 km/h beträgt;
 - b. mindestens 50 km/h, wo die Höchstgeschwindigkeit höchstens 50 km/h beträgt;
 - c. mindestens 60 km/h, wo die Höchstgeschwindigkeit höchstens 80 km/h beträgt;
-- d. mindestens 80 km/h, wo die Höchstgeschwindigkeit mehr als 80 km/h beträgt.[^237]
+- d. mindestens 80 km/h, wo die Höchstgeschwindigkeit mehr als 80 km/h beträgt.[^238]
 
-<sup>5</sup> Artikel 237 Ziffer 2 des Strafgesetzbuches[^238] findet in diesen Fällen keine Anwendung.
+<sup>5</sup> Artikel 237 Ziffer 2 des Strafgesetzbuches[^239] findet in diesen Fällen keine Anwendung.
 
 ## Einziehung und Verwertung von Motorfahrzeugen
 
-###### Art. 90a[^239]
+###### Art. 90a[^240]
 
 <sup>1</sup>
 
@@ -1908,7 +1922,7 @@ Das Gericht kann die Einziehung eines Motorfahrzeugs anordnen, wenn:
 
 ## Fahren in fahrunfähigem Zustand und Missachtung des Verbots, unter Alkoholeinfluss zu fahren
 
-###### Art. 91[^240]
+###### Art. 91[^241]
 
 <sup>1</sup>
 
@@ -1922,12 +1936,12 @@ Mit Busse wird bestraft, wer:
 
 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer:
 
-- a.[^241] in angetrunkenem Zustand mit qualifizierter Atemalkohol- oder Blutalkoholkonzentration ein Motorfahrzeug führt;
+- a.[^242] in angetrunkenem Zustand mit qualifizierter Atemalkohol- oder Blutalkoholkonzentration ein Motorfahrzeug führt;
 - b. aus anderen Gründen fahrunfähig ist und ein Motorfahrzeug führt.
 
 ## Vereitelung von <br>Massnahmen zur <br>Feststellung der <br>Fahrunfähigkeit
 
-###### Art. 91a[^242]
+###### Art. 91a[^243]
 
 <sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer sich als Motorfahrzeugführer vorsätzlich einer Blutprobe, einer Atemalkoholprobe oder einer anderen vom Bundesrat geregelten Voruntersuchung, die angeordnet wurde oder mit deren Anordnung gerechnet werden musste, oder einer zusätzlichen ärztlichen Untersuchung widersetzt oder entzogen hat oder den Zweck dieser Massnahmen vereitelt hat.
 
@@ -1935,7 +1949,7 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer:
 
 ## Pflichtwidriges Verhalten bei <br>Unfall
 
-###### Art. 92[^243]
+###### Art. 92[^244]
 
 <sup>1</sup> Mit Busse wird bestraft, wer bei einem Unfall die Pflichten verletzt, die ihm dieses Gesetz auferlegt.
 
@@ -1943,7 +1957,7 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer:
 
 ## Nicht betriebssichere Fahrzeuge
 
-###### Art. 93[^244]
+###### Art. 93[^245]
 
 <sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich die Betriebssicherheit eines Fahrzeugs beeinträchtigt, sodass die Gefahr eines Unfalls entsteht. Handelt der Täter fahrlässig, so ist die Strafe Busse.
 
@@ -1956,7 +1970,7 @@ Mit Busse wird bestraft, wer:
 
 ## Entwendung eines Fahrzeugs zum Gebrauch
 
-###### Art. 94[^245]
+###### Art. 94[^246]
 
 <sup>1</sup>
 
@@ -1971,11 +1985,11 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer:
 
 <sup>4</sup> Mit Busse wird bestraft, wer ein Fahrrad unberechtigt verwendet. Ist der Täter ein Angehöriger oder Familiengenosse des Besitzers, so erfolgt die Bestrafung nur auf Antrag.
 
-<sup>5</sup> Artikel 141 des Strafgesetzbuches[^246] findet in diesen Fällen keine Anwendung.
+<sup>5</sup> Artikel 141 des Strafgesetzbuches[^247] findet in diesen Fällen keine Anwendung.
 
 ## Fahren ohne Berechtigung
 
-###### Art. 95[^247]
+###### Art. 95[^248]
 
 <sup>1</sup>
 
@@ -1987,7 +2001,7 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer:
 - d. ohne Lernfahrausweis oder ohne die vorgeschriebene Begleitung Lernfahrten ausführt;
 - e. ein Motorfahrzeug einem Führer überlässt, von dem er weiss oder bei pflichtgemässer Aufmerksamkeit wissen kann, dass er den erforderlichen Ausweis nicht hat.
 
-<sup>2</sup> Mit Geldstrafe wird bestraft, wer ein Motorfahrzeug führt, obwohl die Gültigkeitsdauer des Führerausweises auf Probe abgelaufen ist.[^248]
+<sup>2</sup> Mit Geldstrafe wird bestraft, wer ein Motorfahrzeug führt, obwohl die Gültigkeitsdauer des Führerausweises auf Probe abgelaufen ist.[^249]
 
 <sup>3</sup>
 
@@ -2006,7 +2020,7 @@ Mit Busse wird bestraft, wer:
 
 ## Fahren ohne Fahrzeugaus-weis, Bewilligung oder Haftpflichtversicherung
 
-###### Art. 96[^249]
+###### Art. 96[^250]
 
 <sup>1</sup>
 
@@ -2016,19 +2030,19 @@ Mit Busse wird bestraft, wer:
 - b. ohne Bewilligung Fahrten durchführt, die nach diesem Gesetz einer Bewilligung bedürfen;
 - c. die mit dem Fahrzeugausweis oder der Bewilligung von Gesetzes wegen oder im Einzelfall verbundenen Beschränkungen oder Auflagen, namentlich über das zulässige Gesamtgewicht, missachtet.
 
-<sup>2</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer ein Motorfahrzeug führt, obwohl er weiss oder bei pflichtgemässer Aufmerksamkeit wissen kann, dass die vorgeschriebene Haftpflichtversicherung nicht besteht. In leichten Fällen ist die Strafe Geldstrafe.[^250]
+<sup>2</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer ein Motorfahrzeug führt, obwohl er weiss oder bei pflichtgemässer Aufmerksamkeit wissen kann, dass die vorgeschriebene Haftpflichtversicherung nicht besteht. In leichten Fällen ist die Strafe Geldstrafe.[^251]
 
 <sup>3</sup> Den gleichen Strafandrohungen untersteht der Halter oder die Person, die an seiner Stelle über das Fahrzeug verfügt, wenn er oder sie von der Widerhandlung Kenntnis hatte oder bei pflichtgemässer Aufmerksamkeit haben konnte.
 
 ## Missbrauch von Ausweisen und Schildern
 
-###### Art. 97[^251]
+###### Art. 97[^252]
 
 <sup>1</sup>
 
 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer:
 
-- a.[^252] Ausweise oder Kontrollschilder verwendet, die nicht für ihn oder sein Fahrzeug bestimmt sind;
+- a.[^253] Ausweise oder Kontrollschilder verwendet, die nicht für ihn oder sein Fahrzeug bestimmt sind;
 - b. ungültige oder entzogene Ausweise oder Kontrollschilder trotz behördlicher Aufforderung nicht abgibt;
 - c. andern Ausweise oder Kontrollschilder zur Verwendung überlässt, die nicht für sie oder ihre Fahrzeuge bestimmt sind;
 - d. vorsätzlich durch unrichtige Angaben, Verschweigen erheblicher Tatsachen oder Vorlage von falschen Bescheinigungen einen Ausweis oder eine Bewilligung erschleicht;
@@ -2036,11 +2050,11 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer:
 - f. falsche oder verfälschte Kontrollschilder verwendet;
 - g. sich vorsätzlich Kontrollschilder widerrechtlich aneignet, um sie zu verwenden oder andern zum Gebrauch zu überlassen.
 
-<sup>2</sup> Die besonderen Bestimmungen des Strafgesetzbuches[^253] finden in diesen Fällen keine Anwendung.
+<sup>2</sup> Die besonderen Bestimmungen des Strafgesetzbuches[^254] finden in diesen Fällen keine Anwendung.
 
 ## Signale und Markierungen
 
-###### Art. 98[^254]
+###### Art. 98[^255]
 
 Mit Busse wird bestraft, wer:
 
@@ -2051,14 +2065,14 @@ Mit Busse wird bestraft, wer:
 
 ## Warnungen <br>vor Verkehrskontrollen
 
-###### Art. 98a[^255]
+###### Art. 98a[^256]
 
 <sup>1</sup>
 
 Mit Busse wird bestraft, wer:
 
 - a. Geräte oder Vorrichtungen, die dazu bestimmt sind, die behördliche Kontrolle des Strassenverkehrs zu erschweren, zu stören oder unwirksam zu machen, einführt, anpreist, weitergibt, verkauft, sonst wie abgibt oder überlässt, in Fahrzeuge einbaut, darin mitführt, an ihnen befestigt oder in irgendeiner Form verwendet;
-- b. bei den Tatbeständen nach Buchstabe a Hilfe leistet (Art. 25 des Strafgesetzbuches[^256]).
+- b. bei den Tatbeständen nach Buchstabe a Hilfe leistet (Art. 25 des Strafgesetzbuches[^257]).
 
 <sup>2</sup> Die Kontrollorgane stellen solche Geräte oder Vorrichtungen sicher. Das Gericht verfügt die Einziehung und Vernichtung.
 
@@ -2070,11 +2084,11 @@ Mit Busse wird bestraft, wer:
 - b. eine entgeltliche Dienstleistung anbietet, mit der vor solchen Kontrollen gewarnt wird;
 - c. Geräte oder Vorrichtungen, die nicht primär zur Warnung vor behördlichen Kontrollen des Strassenverkehrs bestimmt sind, zu solchen Zwecken verwendet.
 
-<sup>4</sup> In schweren Fällen ist die Strafe Geldstrafe.[^257]
+<sup>4</sup> In schweren Fällen ist die Strafe Geldstrafe.[^258]
 
 ## Weitere Widerhandlungen
 
-###### Art. 99[^258]
+###### Art. 99[^259]
 
 <sup>1</sup>
 
@@ -2087,7 +2101,7 @@ Mit Busse wird bestraft, wer:
 - e. unerlaubterweise Kennzeichen der Verkehrspolizei verwendet;
 - f. unerlaubterweise an Motorfahrzeugen Lautsprecher verwendet;
 - g. unerlaubterweise motor- oder radsportliche Veranstaltungen oder Versuchsfahrten durchführt oder bei bewilligten Veranstaltungen dieser Art die verlangten Sicherheitsmassnahmen nicht trifft;
-- h.–j. …[^259]
+- h.–j. …[^260]
 
 <sup>2</sup> Mit Busse bis zu 100 Franken wird der Halter bestraft, der nach Übernahme eines Motorfahrzeugs oder Motorfahrzeuganhängers von einem andern Halter oder nach Verlegung des Standorts in einen andern Kanton nicht fristgemäss einen neuen Fahrzeugausweis einholt.
 
@@ -2097,9 +2111,9 @@ Mit Busse wird bestraft, wer:
 
 <sup>1.</sup> Bestimmt es dieses Gesetz nicht ausdrücklich anders, so ist auch die fahrlässige Handlung strafbar.
 
-In besonders leichten Fällen wird von der Strafe Umgang genommen.[^260]
+In besonders leichten Fällen wird von der Strafe Umgang genommen.[^261]
 
-<sup>2.</sup> Der Arbeitgeber oder Vorgesetzte, der eine nach diesem Gesetz strafbare Handlung des Motorfahrzeugführers veranlasst oder nicht nach seinen Möglichkeiten verhindert hat, untersteht der gleichen Strafandrohung wie der Führer.[^261]
+<sup>2.</sup> Der Arbeitgeber oder Vorgesetzte, der eine nach diesem Gesetz strafbare Handlung des Motorfahrzeugführers veranlasst oder nicht nach seinen Möglichkeiten verhindert hat, untersteht der gleichen Strafandrohung wie der Führer.[^262]
 
 Ist für die Tat nur Busse angedroht, so kann der Richter den Führer milder bestrafen oder von seiner Bestrafung Umgang nehmen, wenn die Umstände es rechtfertigen.
 
@@ -2107,9 +2121,9 @@ Ist für die Tat nur Busse angedroht, so kann der Richter den Führer milder bes
 
 Der Fahrschüler ist verantwortlich, soweit er eine Widerhandlung nach dem Stand seiner Ausbildung hätte vermeiden können.
 
-<sup>4.</sup> Missachtet der Führer eines Feuerwehr-, Sanitäts-, Polizei- oder Zollfahrzeugs auf dringlichen oder taktisch notwendigen Dienstfahrten Verkehrsregeln oder besondere Anordnungen für den Verkehr, so macht er sich nicht strafbar, wenn er alle Sorgfalt walten lässt, die nach den Umständen erforderlich ist. Auf dringlichen Dienstfahrten ist die Missachtung nur dann nicht strafbar, wenn der Führer zudem die erforderlichen Warnsignale abgibt; die Abgabe der Warnsignale ist ausnahmsweise nicht erforderlich, wenn sie der Erfüllung der gesetzlichen Aufgabe entgegensteht. Hat der Führer nicht die Sorgfalt walten lassen, die nach den Umständen erforderlich war, oder hat er auf dringlichen Dienstfahrten nicht die erforderlichen Warnsignale abgegeben, so bleibt seine Strafbarkeit bestehen, die Strafe ist aber zu mildern.[^262] [^263]
+<sup>4.</sup> Missachtet der Führer eines Feuerwehr-, Sanitäts-, Polizei- oder Zollfahrzeugs auf dringlichen oder taktisch notwendigen Dienstfahrten Verkehrsregeln oder besondere Anordnungen für den Verkehr, so macht er sich nicht strafbar, wenn er alle Sorgfalt walten lässt, die nach den Umständen erforderlich ist. Auf dringlichen Dienstfahrten ist die Missachtung nur dann nicht strafbar, wenn der Führer zudem die erforderlichen Warnsignale abgibt; die Abgabe der Warnsignale ist ausnahmsweise nicht erforderlich, wenn sie der Erfüllung der gesetzlichen Aufgabe entgegensteht. Hat der Führer nicht die Sorgfalt walten lassen, die nach den Umständen erforderlich war, oder hat er auf dringlichen Dienstfahrten nicht die erforderlichen Warnsignale abgegeben, so bleibt seine Strafbarkeit bestehen, die Strafe ist aber zu mildern.[^263] [^264]
 
-<sup>5.</sup> Im Falle von Geschwindigkeitsüberschreitungen, die auf dringlichen oder aus taktischen Gründen notwendigen Dienstfahrten begangen werden, wird lediglich die Differenz zur Geschwindigkeit berücksichtigt, die für den Einsatz angemessen gewesen wäre.[^264]
+<sup>5.</sup> Im Falle von Geschwindigkeitsüberschreitungen, die auf dringlichen oder aus taktischen Gründen notwendigen Dienstfahrten begangen werden, wird lediglich die Differenz zur Geschwindigkeit berücksichtigt, die für den Einsatz angemessen gewesen wäre.[^265]
 
 ## Widerhandlungen im Ausland
 
@@ -2121,9 +2135,9 @@ Der Fahrschüler ist verantwortlich, soweit er eine Widerhandlung nach dem Stand
 
 ## Verhältnis zu andern Strafgesetzen
 
-###### Art. 102[^265]
+###### Art. 102[^266]
 
-<sup>1</sup> Die allgemeinen Bestimmungen des Strafgesetzbuches[^266] sind anwendbar, soweit dieses Gesetz keine abweichenden Vorschriften enthält.
+<sup>1</sup> Die allgemeinen Bestimmungen des Strafgesetzbuches[^267] sind anwendbar, soweit dieses Gesetz keine abweichenden Vorschriften enthält.
 
 <sup>2</sup> Die besonderen Bestimmungen des Strafgesetzbuches bleiben vorbehalten, ebenso die Gesetzgebung über die Bahnpolizei.
 
@@ -2141,15 +2155,15 @@ Der Fahrschüler ist verantwortlich, soweit er eine Widerhandlung nach dem Stand
 
 ## Meldungen
 
-###### Art. 104[^267]
+###### Art. 104[^268]
 
 <sup>1</sup> Die Polizei- und die Strafbehörden müssen der zuständigen Behörde alle Widerhandlungen melden, die eine in diesem Gesetz vorgesehene Massnahme nach sich ziehen könnten.
 
 <sup>2</sup> Die Polizei- und die Strafbehörden müssen dem Bundesamt für Verkehr schwere oder wiederholte Widerhandlungen gegen dieses Gesetz oder die Vollzugsvorschriften des Bundesrates melden, die durch im Personen- oder im Güterverkehr tätige Strassentransportunternehmen sowie deren Mitarbeiter begangen wurden.
 
-###### Art. 104a und 104b[^268]
+###### Art. 104a und 104b[^269]
 
-###### Art. 104c und 104d [^269]
+###### Art. 104c und 104d [^270]
 
 ## Steuern und <br>Gebühren
 
@@ -2157,9 +2171,9 @@ Der Fahrschüler ist verantwortlich, soweit er eine Widerhandlung nach dem Stand
 
 <sup>1</sup> Das Recht der Kantone zur Besteuerung der Fahrzeuge und zur Erhebung von Gebühren bleibt gewahrt. Kantonale Durchgangsgebühren sind jedoch nicht zulässig.
 
-<sup>2</sup> Fahrzeuge, deren Standort in einen anderen Kanton verlegt wird, können im neuen Standortkanton von dem Tag an besteuert werden, an dem sie mit dem Fahrzeugausweis und den Kontrollschildern des neuen Standortkantons versehen werden oder hätten versehen werden müssen. Der alte Standortkanton muss Steuern, die für weitere Zeit erhoben wurden, zurückerstatten.[^270]
+<sup>2</sup> Fahrzeuge, deren Standort in einen anderen Kanton verlegt wird, können im neuen Standortkanton von dem Tag an besteuert werden, an dem sie mit dem Fahrzeugausweis und den Kontrollschildern des neuen Standortkantons versehen werden oder hätten versehen werden müssen. Der alte Standortkanton muss Steuern, die für weitere Zeit erhoben wurden, zurückerstatten.[^271]
 
-<sup>3</sup> …[^271]
+<sup>3</sup> …[^272]
 
 <sup>4</sup> Die Kantone können die Motorfahrzeuge des Bundes für ihre ausserdienstliche Verwendung besteuern. Fahrräder des Bundes sind steuer- und gebührenfrei.
 
@@ -2171,31 +2185,31 @@ Der Fahrschüler ist verantwortlich, soweit er eine Widerhandlung nach dem Stand
 
 ###### Art. 106
 
-<sup>1</sup> Der Bundesrat erlässt die zum Vollzug dieses Gesetzes notwendigen Vorschriften und bezeichnet die zur Durchführung zuständigen eidgenössischen Behörden. Er kann das ASTRA zur Regelung von Einzelheiten ermächtigen.[^272]
+<sup>1</sup> Der Bundesrat erlässt die zum Vollzug dieses Gesetzes notwendigen Vorschriften und bezeichnet die zur Durchführung zuständigen eidgenössischen Behörden. Er kann das ASTRA zur Regelung von Einzelheiten ermächtigen.[^273]
 
 <sup>2</sup> Im Übrigen führen die Kantone dieses Gesetz durch. Sie treffen die dafür notwendigen Massnahmen und bezeichnen die zuständigen kantonalen Behörden.
 
-<sup>2bis</sup> Der Bundesrat kann das ASTRA ermächtigen, in besonderen Einzelfällen Ausnahmen von Verordnungsbestimmungen zu bewilligen.[^273]
+<sup>2bis</sup> Der Bundesrat kann das ASTRA ermächtigen, in besonderen Einzelfällen Ausnahmen von Verordnungsbestimmungen zu bewilligen.[^274]
 
 <sup>3</sup> Die Kantone bleiben zuständig zum Erlass ergänzender Vorschriften über den Strassenverkehr, ausgenommen für Motorfahrzeuge und Fahrräder sowie für Eisenbahnfahrzeuge.
 
-<sup>4</sup> Der Bundesrat kann Fragen der Durchführung dieses Gesetzes durch Sachverständige oder Fachkommissionen begutachten lassen. …[^274]
+<sup>4</sup> Der Bundesrat kann Fragen der Durchführung dieses Gesetzes durch Sachverständige oder Fachkommissionen begutachten lassen. …[^275]
 
 <sup>5</sup> Beim Auftreten neuer technischer Erscheinungen auf dem Gebiete des Strassenverkehrs sowie zur Durchführung zwischenstaatlicher Vereinbarungen kann der Bundesrat die vorläufigen Massnahmen treffen, die sich bis zur gesetzlichen Regelung als notwendig erweisen.
 
 <sup>6</sup> Für die Personen, die im Genuss der diplomatischen Vorrechte und Befreiungen stehen, kann der Bundesrat die Zuständigkeit der Behörden abweichend regeln und die weiteren Ausnahmen von diesem Gesetz vorsehen, die sich aus den völkerrechtlichen Gepflogenheiten ergeben.
 
-<sup>7</sup> …[^275]
+<sup>7</sup> …[^276]
 
-<sup>8</sup> Der Bundesrat kann Fahrten ausländischer Fahrzeuge verbieten, kontingentieren, der Bewilligungspflicht unterstellen oder andern Beschränkungen unterwerfen, wenn ein ausländischer Staat gegenüber schweizerischen Fahrzeugen und deren Führern solche Massnahmen anordnet oder strengere Verkehrsvorschriften anwendet als für die eigenen Fahrzeuge und deren Führer.[^276]
+<sup>8</sup> Der Bundesrat kann Fahrten ausländischer Fahrzeuge verbieten, kontingentieren, der Bewilligungspflicht unterstellen oder andern Beschränkungen unterwerfen, wenn ein ausländischer Staat gegenüber schweizerischen Fahrzeugen und deren Führern solche Massnahmen anordnet oder strengere Verkehrsvorschriften anwendet als für die eigenen Fahrzeuge und deren Führer.[^277]
 
-<sup>9</sup> …[^277]
+<sup>9</sup> …[^278]
 
-<sup>10</sup> Der Bundesrat kann die Ausführung bestimmter Arbeiten an Fahrzeugen einer Bewilligungspflicht unterstellen, soweit die Verkehrssicherheit oder der Umweltschutz dies erfordern. Er legt die Bewilligungsvoraussetzungen fest und regelt die Aufsicht.[^278]
+<sup>10</sup> Der Bundesrat kann die Ausführung bestimmter Arbeiten an Fahrzeugen einer Bewilligungspflicht unterstellen, soweit die Verkehrssicherheit oder der Umweltschutz dies erfordern. Er legt die Bewilligungsvoraussetzungen fest und regelt die Aufsicht.[^279]
 
 ## Völkerrechtliche Verträge
 
-###### Art. 106a[^279]
+###### Art. 106a[^280]
 
 <sup>1</sup>
 
@@ -2204,7 +2218,7 @@ Der Bundesrat kann mit ausländischen Staaten Verträge abschliessen über den g
 - a. auf den Umtausch des Führerausweises bei Wohnsitzwechsel über die Landesgrenzen verzichten;
 - b. Bewilligungen vorsehen für Fahrten von schweizerischen und ausländischen Fahrzeugen, welche die in Artikel 9 festgelegten Gewichte überschreiten; die Bewilligungen erteilt er nur ausnahmsweise und soweit es die Interessen der Verkehrssicherheit und des Umweltschutzes gestatten.
 
-<sup>2</sup> Der Bundesrat kann völkerrechtliche Verträge über den Bau und die Ausrüstung von Fahrzeugen, die Ausrüstung der Fahrzeugbenützer und die gegenseitige Anerkennung damit zusammenhängender Prüfungen abschliessen. Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation kann Änderungen technischer Regelungen zu solchen Verträgen übernehmen, wenn das schweizerische Recht nicht angepasst werden muss. Es kann auch Änderungen der Anlagen des Übereinkommens vom 30. September 1957[^280] über die internationale Beförderung gefährlicher Güter auf der Strasse übernehmen.
+<sup>2</sup> Der Bundesrat kann völkerrechtliche Verträge über den Bau und die Ausrüstung von Fahrzeugen, die Ausrüstung der Fahrzeugbenützer und die gegenseitige Anerkennung damit zusammenhängender Prüfungen abschliessen. Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation kann Änderungen technischer Regelungen zu solchen Verträgen übernehmen, wenn das schweizerische Recht nicht angepasst werden muss. Es kann auch Änderungen der Anlagen des Übereinkommens vom 30. September 1957[^281] über die internationale Beförderung gefährlicher Güter auf der Strasse übernehmen.
 
 <sup>3</sup> Der Bundesrat kann mit ausländischen Staaten Verträge über den gegenseitigen Austausch von Fahrzeughalter-, Fahrberechtigungs- und Motorfahrzeugdaten sowie die Vollstreckung von Geldstrafen oder Bussen bei Widerhandlungen gegen Strassenverkehrsvorschriften abschliessen. Die Verträge können vorsehen, dass nicht vollstreckbare Geldstrafen oder Bussen in Freiheitsstrafen umgewandelt werden.
 
@@ -2218,25 +2232,25 @@ Der Bundesrat kann mit ausländischen Staaten Verträge abschliessen über den g
 
 <sup>2</sup> Er erlässt die notwendigen Übergangsbestimmungen, namentlich für die Anpassung der bestehenden Haftpflichtversicherungsverträge an dieses Gesetz.
 
-<sup>3</sup> Alle diesem Gesetz widersprechenden Bestimmungen sind aufgehoben, namentlich das Bundesgesetz vom 15. März 1932[^281] über den Motorfahrzeug- und Fahrradverkehr.
+<sup>3</sup> Alle diesem Gesetz widersprechenden Bestimmungen sind aufgehoben, namentlich das Bundesgesetz vom 15. März 1932[^282] über den Motorfahrzeug- und Fahrradverkehr.
 
 ## Übergangsbestimmung zur Änderung vom 29. September 2017
 
-###### Art. 108[^282]
+###### Art. 108[^283]
 
 Bei Führerausweisinhabern, die sich einer vertrauensärztlichen Untersuchung nach Artikel 15*d* Absatz 2 des bisherigen Rechts unterzogen haben, darf die Heraufsetzung der Altersgrenze auf das vollendete 75. Altersjahr nicht dazu führen, dass das Zweijahresintervall der Untersuchung verkürzt wird.
 
 Datum des Inkrafttretens:
 
-Art. 10 Abs. 3, 104–107: 1. Oktober 1959[^283] <sup><br></sup>Art. 58–75, 77–89, 96, 97, 99 Ziff. 4: 1. Januar 1960[^284] <sup><br></sup>Art. 8, 9, 93. 100, 101, 103: 1. November 1960[^285] <sup><br></sup>Art. 10 Abs. 1, 2, 4, Art. 95, 99 Ziff. 3: 1. Dezember 1960[^286] <sup><br></sup>Alle übrigen Bestimmungen ohne Art. 12: 1. Januar 1963[^287] <br>Art. 12: 1. März 1967[^288]
+Art. 10 Abs. 3, 104–107: 1. Oktober 1959[^284] <sup><br></sup>Art. 58–75, 77–89, 96, 97, 99 Ziff. 4: 1. Januar 1960[^285] <sup><br></sup>Art. 8, 9, 93. 100, 101, 103: 1. November 1960[^286] <sup><br></sup>Art. 10 Abs. 1, 2, 4, Art. 95, 99 Ziff. 3: 1. Dezember 1960[^287] <sup><br></sup>Alle übrigen Bestimmungen ohne Art. 12: 1. Januar 1963[^288] <br>Art. 12: 1. März 1967[^289]
 
-# Schlussbestimmungen der Änderung vom 23. Juni 1995[^289]
+# Schlussbestimmungen der Änderung vom 23. Juni 1995[^290]
 
 <sup>1</sup> Der geänderte Artikel 63 Absatz 3 Buchstabe a ist auf alle Schadenereignisse anwendbar, die ab Inkrafttreten dieser Änderung eintreten. Anders lautende Bestimmungen des Versicherungsvertrages sind unwirksam.
 
 <sup>2</sup> Die Versicherungsverträge sind bis Ende des Versicherungsjahres an den geänderten Artikel 63 Absatz 3 Buchstabe a anzupassen.
 
-# Schlussbestimmungen der Änderung vom 14. Dezember 2001[^290]
+# Schlussbestimmungen der Änderung vom 14. Dezember 2001[^291]
 
 <sup>1</sup> Nach den Vorschriften dieser Änderung wird beurteilt, wer nach ihrem Inkrafttreten eine leichte, mittelschwere oder schwere Widerhandlung gegen die Strassenverkehrsvorschriften begeht.
 
@@ -2244,7 +2258,7 @@ Art. 10 Abs. 3, 104–107: 1. Oktober 1959[^283] <sup><br></sup>Art. 58–75, 77
 
 <sup>3</sup> Die Bestimmungen der Artikel 16*b* Absatz 2 Buchstabe f und 16*c* Absatz 2 Buchstabe e gelten auch für Führerausweisentzüge nach dem bisherigen Artikel 16 Absatz 3 Buchstabe e.
 
-# Ursprüngliche Fassung des Art. 25 Abs. 3 Bst. e[^291]
+# Ursprüngliche Fassung des Art. 25 Abs. 3 Bst. e[^292]
 
 <sup>3</sup> Der Bundesrat stellt nach Anhören der Kantone Vorschriften auf über:
 
@@ -2425,119 +2439,120 @@ Art. 10 Abs. 3, 104–107: 1. Oktober 1959[^283] <sup><br></sup>Art. 58–75, 77
 [^173]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 222; BBl 2002 4397).
 [^174]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 222; BBl 2002 4397).
 [^175]: Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Jan. 1976 (AS 1975 1257 1857 Ziff. III; BBl 1973 II 1173).
-[^176]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 222; BBl 2002 4397).
-[^177]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 4925; BBl 2010 4137 4149).
-[^178]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 4925; BBl 2010 4137 4149).
-[^179]: Eingefügt durch Ziff. I des BG vom 20. Juni 1980, in Kraft seit 1. Jan. 1981 (AS 1980 1509; BBl 1980 I 477). Siehe auch Art. 108 hiernach.
-[^180]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 222; BBl 2002 4397).
-[^181]: Fassung gemäss Anhang Ziff. 10 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^182]: Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5462; BBl 1995 I 49).
-[^183]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 222; BBl 2002 4397).
-[^184]: Ausdruck gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447). Die Anpassung wurde im ganzen Text vorgenommen.
-[^185]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 60 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^186]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 4925; BBl 2010 4137 4149).
-[^187]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 6. Okt. 1989, in Kraft seit 1. Febr. 1991 (AS 1991 71; BBl 1986 III 209).
-[^188]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 4925; BBl 2010 4137 4149).
-[^189]: Aufgehoben durch Ziff. 7 des Anhangs zum BG vom 20. März 1981 über die Unfallversicherung, mit Wirkung seit 1. Jan. 1984 (AS 1982 1676; BBl 1976 III 141).
-[^190]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Febr. 2003 (AS 2003 222; BBl 2002 4397).
-[^191]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 222; BBl 2002 4397).
+[^176]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2022, in Kraft seit 1. Jan. 2024 (AS 2023 355; BBl 2020 8967).
+[^177]: SR 961.01
+[^178]: Eingefügt durch Ziff. I des BG vom 20. Juni 1980, in Kraft seit 1. Jan. 1981 (AS 1980 1509; BBl 1980 I 477). Siehe auch Art. 108 hiernach.
+[^179]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 222; BBl 2002 4397).
+[^180]: Fassung gemäss Anhang Ziff. 10 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^181]: Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5462; BBl 1995 I 49).
+[^182]: SR 220
+[^183]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2022, in Kraft seit 1. Jan. 2024 (AS 2023 355; BBl 2020 8967).
+[^184]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 222; BBl 2002 4397).
+[^185]: Ausdruck gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447). Die Anpassung wurde im ganzen Text vorgenommen.
+[^186]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 60 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^187]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 4925; BBl 2010 4137 4149).
+[^188]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 6. Okt. 1989, in Kraft seit 1. Febr. 1991 (AS 1991 71; BBl 1986 III 209).
+[^189]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 4925; BBl 2010 4137 4149).
+[^190]: Aufgehoben durch Ziff. 7 des Anhangs zum BG vom 20. März 1981 über die Unfallversicherung, mit Wirkung seit 1. Jan. 1984 (AS 1982 1676; BBl 1976 III 141).
+[^191]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Febr. 2003 (AS 2003 222; BBl 2002 4397).
 [^192]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 222; BBl 2002 4397).
 [^193]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 222; BBl 2002 4397).
 [^194]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 222; BBl 2002 4397).
 [^195]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 222; BBl 2002 4397).
-[^196]: Fassung gemäss Anhang Ziff. 10 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^197]: Fassung gemäss Anhang Ziff. 4 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^198]: SR 832.20
-[^199]: Fassung gemäss Anhang Ziff. 4 des BG vom 19. Juni 1992 über die Militärversicherung, in Kraft seit 1. Jan. 1994 (AS 1993 3043; BBl 1990 III 201).
-[^200]: SR 833.1
-[^201]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994 (AS 1993 3330, 1994 815; BBl 1993 I 805).
-[^202]: Fassung gemäss Anhang Ziff. 12 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^203]: SR 220
-[^204]: Aufgehoben durch Anhang Ziff. 17 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^205]: Aufgehoben durch Ziff. I Bst. d des Anhangs zum IPRG vom 18. Dez. 1987, mit Wirkung seit 1. Jan. 1989 (AS 1988 1776; BBl 1983 I 263).
-[^206]: Aufgehoben durch Anhang 1 Ziff. II 21 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^207]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
-[^208]: Fassung gemäss Anhang Ziff. 73 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^209]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, Abschn. 2 in Kraft seit 1. Jan. 2013, Abschn. 3 in Kraft seit 1. Jan. 2014 und Abschn. 1 in Kraft seit 1. Jan. 2019 (AS 2012 6291, 2013 4669, 2018 4985; BBl 2010 8447).
-[^210]: Tritt zu einem späteren Zeitpunkt in Kraft.
-[^211]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
-[^212]: SR 641.51
-[^213]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^196]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 222; BBl 2002 4397).
+[^197]: Fassung gemäss Anhang Ziff. 10 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^198]: Fassung gemäss Anhang Ziff. 4 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^199]: SR 832.20
+[^200]: Fassung gemäss Anhang Ziff. 4 des BG vom 19. Juni 1992 über die Militärversicherung, in Kraft seit 1. Jan. 1994 (AS 1993 3043; BBl 1990 III 201).
+[^201]: SR 833.1
+[^202]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994 (AS 1993 3330, 1994 815; BBl 1993 I 805).
+[^203]: Fassung gemäss Anhang Ziff. 12 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^204]: SR 220
+[^205]: Aufgehoben durch Anhang Ziff. 17 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^206]: Aufgehoben durch Ziff. I Bst. d des Anhangs zum IPRG vom 18. Dez. 1987, mit Wirkung seit 1. Jan. 1989 (AS 1988 1776; BBl 1983 I 263).
+[^207]: Aufgehoben durch Anhang 1 Ziff. II 21 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^208]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
+[^209]: Fassung gemäss Anhang Ziff. 73 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^210]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, Abschn. 2 in Kraft seit 1. Jan. 2013, Abschn. 3 in Kraft seit 1. Jan. 2014 und Abschn. 1 in Kraft seit 1. Jan. 2019 (AS 2012 6291, 2013 4669, 2018 4985; BBl 2010 8447).
+[^211]: Tritt zu einem späteren Zeitpunkt in Kraft.
+[^212]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^213]: SR 641.51
 [^214]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
-[^215]: SR 641.71
-[^216]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
-[^217]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
-[^218]: SR 641.51
-[^219]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
-[^220]: SR 641.81
-[^221]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
-[^222]: SR 741.71
-[^223]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
-[^224]: SR 641.71
-[^225]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
-[^226]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
-[^227]: Ursprünglich: Bst. a.
-[^228]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^215]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^216]: SR 641.71
+[^217]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^218]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^219]: SR 641.51
+[^220]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^221]: SR 641.81
+[^222]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^223]: SR 741.71
+[^224]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^225]: SR 641.71
+[^226]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^227]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^228]: Ursprünglich: Bst. a.
 [^229]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
-[^230]: SR 641.71
-[^231]: Die Berichtigung der RedK der BVers vom 6. Mai 2015 betrifft nur den französischen Text (AS 2015 1387).
-[^232]: SR 0.740.72
-[^233]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
-[^234]: SR 311.0
-[^235]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^230]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^231]: SR 641.71
+[^232]: Die Berichtigung der RedK der BVers vom 6. Mai 2015 betrifft nur den französischen Text (AS 2015 1387).
+[^233]: SR 0.740.72
+[^234]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
+[^235]: SR 311.0
 [^236]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
-[^237]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
-[^238]: SR 311.0
-[^239]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
-[^240]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2014 (AS 2012 6291, 2013 4669; BBl 2010 8447).
-[^241]: Bereinigt gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
-[^242]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2001 (AS 2002 2767; BBl 1999 4462). Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
-[^243]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
+[^237]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^238]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^239]: SR 311.0
+[^240]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
+[^241]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2014 (AS 2012 6291, 2013 4669; BBl 2010 8447).
+[^242]: Bereinigt gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^243]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2001 (AS 2002 2767; BBl 1999 4462). Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
 [^244]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
 [^245]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
-[^246]: SR 311.0
-[^247]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 3267; BBl 2010 3917 3927).
-[^248]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
-[^249]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
-[^250]: Fassung gemäss Ziff. I 22 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^251]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 4925; BBl 2010 4137 4149).
-[^252]: Berichtigung der RedK der BVers vom 10. Dez. 2013, veröffentlicht am 27. Dez. 2013 (AS 2013 5577).
-[^253]: SR 311.0
-[^254]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
-[^255]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
-[^256]: SR 311.0
-[^257]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
-[^258]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2019 (AS 2012 6291, 2018 4985; BBl 2010 8447).
-[^259]: Treten zu einem späteren Zeitpunkt in Kraft.
-[^260]: Fassung des zweiten Satzes durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005 (AS 2002 2767, 2004 2849; BBl 1999 4462).
-[^261]: Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975 (AS 1975 1257 1268 Art. 1; BBl 1973 II 1173).
-[^262]: Fassung des dritten Satzes gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
-[^263]: Fassung gemäss Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^264]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
-[^265]: Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975 (AS 1975 1257 1268 Art. 1; BBl 1973 II 1173).
-[^266]: SR 311.0
-[^267]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
-[^268]: Eingefügt durch Ziff. I des BG vom 18. Juni 1999 (AS 2000 2795, 2003 3368; BBl 1997 IV 1293). Aufgehoben durch Ziff. I des BG vom 15. Juni 2012, mit Wirkung seit 1. Jan. 2019 (AS 2012 6291, 2018 4985; BBl 2010 8447).
-[^269]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2001 (AS 2002 2767; BBl 1999 4462). Aufgehoben durch Ziff. I des BG vom 15. Juni 2012, mit Wirkung seit 1. Jan. 2019 (AS 2012 6291, 2018 4985; BBl 2010 8447).
-[^270]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
-[^271]: Aufgehoben durch Ziff. I des BG vom 1. Okt. 2010, mit Wirkung seit 1. Jan. 2012 (AS 2011 4925; BBl 2010 4137 4149).
-[^272]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. April 2003 (AS 2002 2767; BBl 1999 4462).
-[^273]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
-[^274]: Zweiter und dritter Satz aufgehoben durch Ziff. I des BG vom 14. Dez. 2001, mit Wirkung seit 1. April 2003 (AS 2002 2767; BBl 1999 4462).
-[^275]: Aufgehoben durch Ziff. I des BG vom 15. Juni 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
-[^276]: Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975 (AS 1975 1257 1268 Art. 1; BBl 1973 II 1173).
-[^277]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1989 (AS 1991 71; BBl 1986 III 209). Aufgehoben durch Ziff. I des BG vom 15. Juni 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
-[^278]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994 (AS 1993 3330, 1994 815; BBl 1993 I 805).
-[^279]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
-[^280]: SR 0.741.621
-[^281]: [BS 7 595 614; AS 1948 531; 1949 II 1491 Art. 4; 1960 1157 Art. 28 Abs. 1 Ziff. 1, 1308 Art. 4 Abs. 6; 1962 1364 Art. 99 Abs. 3]
-[^282]: Eingefügt durch Ziff. I des BG vom 20. Juni 1980 (AS 1980 1509; BBl 1980 I 477). Fassung gemäss Ziff. I des BG vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 2807; BBl 2017 3649 3833).
-[^283]: Ziff. 4 des BRB vom 25. Aug. 1959 (AS 1959 715).
-[^284]: Art. 61 Abs. 1 der V vom 20. Nov. 1959 (SR 741.31). Siehe jedoch die Art. 71 Abs. 1 und 73 Abs. 1 dieser Verordnung.
-[^285]: Art. 29 Abs. 1 Bst. a und Art. 30 des BRB vom 21. Okt. 1960 (AS 1960 1157).
-[^286]: Art. 4 Abs. 1 des BRB vom 8. Nov. 1960 (AS 1960 1308).
-[^287]: Art. 99 Abs. 2 der V vom 13. Nov. 1962 (SR 741.11).
-[^288]: Art. 14 Abs. 1 des BRB vom 22. Nov. 1966 (AS 1966 1493).
-[^289]: AS 1995 5462; BBl 1995 I 49
-[^290]: AS 2002 2767; 2004 2849, 5053; BBl 1999 4462
-[^291]: Gilt bis zum Inkrafttreten des Artikels 16e der Ziffer I der Änderung vom 15. Juni 2012 (AS 2016 2307).
+[^246]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
+[^247]: SR 311.0
+[^248]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 3267; BBl 2010 3917 3927).
+[^249]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^250]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
+[^251]: Fassung gemäss Ziff. I 22 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^252]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 4925; BBl 2010 4137 4149).
+[^253]: Berichtigung der RedK der BVers vom 10. Dez. 2013, veröffentlicht am 27. Dez. 2013 (AS 2013 5577).
+[^254]: SR 311.0
+[^255]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
+[^256]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
+[^257]: SR 311.0
+[^258]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^259]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2019 (AS 2012 6291, 2018 4985; BBl 2010 8447).
+[^260]: Treten zu einem späteren Zeitpunkt in Kraft.
+[^261]: Fassung des zweiten Satzes durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005 (AS 2002 2767, 2004 2849; BBl 1999 4462).
+[^262]: Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975 (AS 1975 1257 1268 Art. 1; BBl 1973 II 1173).
+[^263]: Fassung des dritten Satzes gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^264]: Fassung gemäss Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^265]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^266]: Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975 (AS 1975 1257 1268 Art. 1; BBl 1973 II 1173).
+[^267]: SR 311.0
+[^268]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
+[^269]: Eingefügt durch Ziff. I des BG vom 18. Juni 1999 (AS 2000 2795, 2003 3368; BBl 1997 IV 1293). Aufgehoben durch Ziff. I des BG vom 15. Juni 2012, mit Wirkung seit 1. Jan. 2019 (AS 2012 6291, 2018 4985; BBl 2010 8447).
+[^270]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2001 (AS 2002 2767; BBl 1999 4462). Aufgehoben durch Ziff. I des BG vom 15. Juni 2012, mit Wirkung seit 1. Jan. 2019 (AS 2012 6291, 2018 4985; BBl 2010 8447).
+[^271]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
+[^272]: Aufgehoben durch Ziff. I des BG vom 1. Okt. 2010, mit Wirkung seit 1. Jan. 2012 (AS 2011 4925; BBl 2010 4137 4149).
+[^273]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. April 2003 (AS 2002 2767; BBl 1999 4462).
+[^274]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^275]: Zweiter und dritter Satz aufgehoben durch Ziff. I des BG vom 14. Dez. 2001, mit Wirkung seit 1. April 2003 (AS 2002 2767; BBl 1999 4462).
+[^276]: Aufgehoben durch Ziff. I des BG vom 15. Juni 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
+[^277]: Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975 (AS 1975 1257 1268 Art. 1; BBl 1973 II 1173).
+[^278]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1989 (AS 1991 71; BBl 1986 III 209). Aufgehoben durch Ziff. I des BG vom 15. Juni 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
+[^279]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994 (AS 1993 3330, 1994 815; BBl 1993 I 805).
+[^280]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
+[^281]: SR 0.741.621
+[^282]: [BS 7 595 614; AS 1948 531; 1949 II 1491 Art. 4; 1960 1157 Art. 28 Abs. 1 Ziff. 1, 1308 Art. 4 Abs. 6; 1962 1364 Art. 99 Abs. 3]
+[^283]: Eingefügt durch Ziff. I des BG vom 20. Juni 1980 (AS 1980 1509; BBl 1980 I 477). Fassung gemäss Ziff. I des BG vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 2807; BBl 2017 3649 3833).
+[^284]: Ziff. 4 des BRB vom 25. Aug. 1959 (AS 1959 715).
+[^285]: Art. 61 Abs. 1 der V vom 20. Nov. 1959 (SR 741.31). Siehe jedoch die Art. 71 Abs. 1 und 73 Abs. 1 dieser Verordnung.
+[^286]: Art. 29 Abs. 1 Bst. a und Art. 30 des BRB vom 21. Okt. 1960 (AS 1960 1157).
+[^287]: Art. 4 Abs. 1 des BRB vom 8. Nov. 1960 (AS 1960 1308).
+[^288]: Art. 99 Abs. 2 der V vom 13. Nov. 1962 (SR 741.11).
+[^289]: Art. 14 Abs. 1 des BRB vom 22. Nov. 1966 (AS 1966 1493).
+[^290]: AS 1995 5462; BBl 1995 I 49
+[^291]: AS 2002 2767; 2004 2849, 5053; BBl 1999 4462
+[^292]: Gilt bis zum Inkrafttreten des Artikels 16e der Ziffer I der Änderung vom 15. Juni 2012 (AS 2016 2307).
