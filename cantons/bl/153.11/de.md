@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2022-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.11/versions/3086/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.11/versions/3842/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Arbeitszeit
 
-Vom 04.01.2000 (Stand 01.01.2022)
+Vom 04.01.2000 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -207,7 +207,7 @@ beschliesst:
 
 <sup>5</sup> Bei Absenzen aufgrund Ferien oder planbarer bezahlter Kurzurlaube wird Teilzeitarbeitenden die ihrem vertraglichen Beschäftigungsgrad entsprechende tägliche Sollarbeitszeit der Arbeitszeit angerechnet. \*
 
-###### § 16a \* Absenzen infolge Krankheit, Unfalls, Ferien, öffentlicher Dienstleistung oder bezahlten Urlaubs für Pilotanwender SAP Zeitwirtschaft
+###### § 16a \* Absenzen infolge Krankheit, Unfalls, Ferien, öffentlicher Dienstleistung oder bezahlten Urlaubs im Rahmen der SAP Zeitwirtschaft \*
 
 <sup>1</sup> Absenzen infolge Krankheit, Unfalls, Ferien, öffentlicher Dienstleistung oder bezahlten Urlaubs werden für die Zeiterfassung wie Arbeitszeit behandelt.
 
@@ -540,6 +540,7 @@ GS 33.1033
 | 20.04.2021 | 01.05.2021 | § 6 Abs. 5<sup>bis</sup> | eingefügt | GS 2021.040 |
 | 31.08.2021 | 31.08.2021 | § 7 Abs. 4<sup>bis</sup> | geändert | GS 2021.073 |
 | 31.08.2021 | 01.01.2022 | § 7c Abs. 3<sup>bis</sup> | eingefügt | GS 2021.073 |
+| 19.12.2023 | 01.01.2024 | § 16a | Titel geändert | GS 2023.103 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -590,6 +591,7 @@ GS 33.1033
 | § 16 Abs. 4 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 16 Abs. 5 | 11.01.2011 | 01.01.2011 | eingefügt | GS 37.369 |
 | § 16a | 15.11.2016 | 01.01.2017 | eingefügt | GS 2016.062 |
+| § 16a | 19.12.2023 | 01.01.2024 | Titel geändert | GS 2023.103 |
 | § 17 Abs. 2 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 17 Abs. 3 | 18.09.2012 | 01.01.2013 | aufgehoben | GS 37.1039 |
 | § 17 Abs. 4 | 18.09.2012 | 01.01.2013 | aufgehoben | GS 37.1039 |
