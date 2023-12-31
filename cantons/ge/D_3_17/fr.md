@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2023-09-16"
-source: "https://www.lexfind.ch/tolv/232332/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/235877/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 16 septembre 2023
+Dernières modifications au 1er janvier 2024
 
 Loi de procédure fiscale
 (LPFisc)
@@ -27,7 +27,7 @@ Le GRAND CONSEIL de la République et canton de Genève,
 vu la loi fédérale sur l’harmonisation des impôts directs des cantons et des communes, du 14 décembre 1990,
 décrète ce qui suit :
 
-1re partie
+Partie I
 
 Champ d’application et autorités
 
@@ -53,7 +53,7 @@ Autorités de surveillance et d’exécution
 Art. 4
 Département et autorités subordonnées
 1 Toutes les opérations qui incombent au département des finances, des ressources humaines et des affaires
-extérieures(41) (ci-après : département), en vertu de la législation fiscale, sont assurées, sous la direction du
+extérieures(42) (ci-après : département), en vertu de la législation fiscale, sont assurées, sous la direction du
 conseiller d’Etat chargé du département, par l’administration fiscale cantonale et sous la signature de son
 directeur ou d’un remplaçant autorisé.
 2 Le département détermine la forme et le contenu des formulaires à employer, conformément à l’article 71,
@@ -78,7 +78,7 @@ rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 
 le Tribunal administratif de première instance(21).
 2 La chambre administrative de la Cour de justice (21) est l'autorité de seconde instance compétente pour
-connaître des recours contre les décisions du Tribunal administratif de première instance(21).
+connaître des recours contre les décisions du Tribunal administratif de première instance (21).
 Art. 8
 Autorité en matière d’inventaire au décès
 L’inventaire est établi et les scellés apposés par l’autorité compétente mentionnée à l’article 8 du règlement
@@ -89,7 +89,7 @@ Autorités en matière pénale
 par le département.
 2 La poursuite des délits incombe aux autorités judiciaires.
 
-2e partie
+Partie II
 
 Procédure
 
@@ -165,8 +165,7 @@ c) à la commission des allocations spéciales, à la chambre des assurances soc
 administrative de la Cour de justice pour l'instruction des cas dont ils sont saisis;(20)
 d) au personnel du service du logement et du service de la surtaxe chargé du contrôle des conditions relatives
 aux locataires et de la perception des surtaxes;
-e) au personnel des communes genevoises, chargé du traitement des bordereaux de la taxe professionnelle
-communale;
+e)(41)
 f) au personnel de l’office du registre foncier(36);
 g) au personnel de l’office cantonal de la statistique chargé de l’élaboration des statistiques cantonales en
 matière fiscale et en matière de revenus;(29)
@@ -189,7 +188,7 @@ p) à l’office cantonal de l’inspection et des relations du travail(5);
 q) au personnel de l’autorité compétente chargée de l’application de la loi sur l’énergie, du 18 septembre
 1986;
 r) au personnel du service cantonal d’avance et de recouvrement des pensions alimentaires, au sens de la
-loi sur l’avance et le recouvrement des pensions alimentaires, du 22 avril 1977;(31)
+loi sur l’avance et le recouvrement des pensions alimentaires, du 22 avril 1977; (31)
 s) au personnel des offices et services chargés de l’application de la loi sur le revenu déterminant unifié, du
 19 mai 2005;(31)
 t) au personnel des offices et services chargés de l'application de la loi fédérale concernant des mesures en
@@ -202,7 +201,7 @@ v) au personnel de l’office cantonal de la population et des migrations.(31)
 En cas de poursuite pénale
 3 Le département fournit au Ministère public (21) tous les renseignements utiles à la constatation d’infractions et à
 la recherche de leurs auteurs dans le cadre d’une poursuite pénale.
-4 Les demandes de renseignements sont adressées par écrit au département. (14) Elles précisent la nature des
+4 Les demandes de renseignements sont adressées par écrit au département.(14) Elles précisent la nature des
 renseignements demandés.
 5 Tout document qui s’avère inutile est restitué immédiatement au département.
 En faveur de tiers
@@ -210,13 +209,13 @@ En faveur de tiers
 délivre une autorisation écrite, ou si une base légale fédérale ou cantonale le prévoit expressément et que le
 demandeur fait une requête écrite accompagnée du texte de la disposition légale formelle dont il entend se
 prévaloir.
-Source SILGENEVE PUBLIC, 3
-
-rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 
 Chapitre III
 
 Collaboration entre autorités
+Source SILGENEVE PUBLIC, 3
+
+rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 
 Art. 13
 Collaboration entre autorités fiscales
@@ -284,10 +283,10 @@ Consultation du dossier
 vivant en ménage commun a le droit de consulter le dossier.
 2 Le contribuable peut prendre connaissance des autres pièces une fois les faits établis et à condition que la
 sauvegarde d’intérêts publics ou privés ne s’y oppose pas.
+3 Il en est de même pour le mandataire qualifié porteur d’une autorisation écrite.
 Source SILGENEVE PUBLIC, 4
 
 rsGE D 3 17: Loi de procédure fiscale (LPFisc)
-3 Il en est de même pour le mandataire qualifié porteur d’une autorisation écrite.
 4 Lorsque le département refuse au contribuable le droit de consulter une pièce du dossier, il ne peut se baser
 
 sur ce document pour trancher au détriment du contribuable que s’il lui a donné connaissance, oralement ou
@@ -350,10 +349,10 @@ c) lorsqu’une demande tendant à l’obtention d’une remise d’impôt est d
 d) lorsqu’une poursuite pénale est introduite ensuite de soustraction d’impôt consommée ou de délit fiscal.
 4 La prescription du droit de procéder à la taxation est acquise dans tous les cas 15 ans après la fin de la période
 fiscale.
+Art. 23(10)
 Source SILGENEVE PUBLIC, 5
 
 rsGE D 3 17: Loi de procédure fiscale (LPFisc)
-Art. 23(10)
 
 Titre III
 
@@ -425,18 +424,20 @@ et qui n’ont pas reçu de formule à la retirer auprès du département.
 Art. 29
 Annexes
 1 Les personnes physiques doivent joindre à leur déclaration, notamment :
+a) les certificats de salaire concernant tous les revenus provenant d’une activité lucrative dépendante;
 Source SILGENEVE PUBLIC, 6
 
 rsGE D 3 17: Loi de procédure fiscale (LPFisc)
-a) les certificats de salaire concernant tous les revenus provenant d’une activité lucrative dépendante;
 b) les attestations concernant les prestations que le contribuable a obtenues en sa qualité de membre du
 conseil d’administration ou d’un autre organe d’une personne morale;
 c) l’état complet des titres et des créances ainsi que celui des dettes.
 2 Les personnes physiques dont le revenu provient d’une activité lucrative indépendante et les personnes
-morales doivent joindre à leur déclaration, à chaque période fiscale, les extraits de comptes signés (bilan,
-compte de résultats et, le cas échéant, annexe) de la période concernée ou, à défaut d’une comptabilité tenue
-conformément à l’usage commercial, un état des actifs et des passifs, un relevé des recettes et des dépenses
-ainsi que des prélèvements et apports privés.
+morales doivent joindre à leur déclaration, à chaque période fiscale :
+a) les comptes annuels signés (bilan, compte de résultats et, le cas échéant, annexe) de la période fiscale
+concernée; ou
+b) en cas de tenue d’une comptabilité simplifiée en vertu de l’article 957, alinéa 2, du code des obligations :
+un relevé des recettes et des dépenses, de l’état de la fortune ainsi que des prélèvements et apports privés
+concernant la période fiscale.(43)
 3 Pour la taxation de l’impôt sur le bénéfice, les sociétés de capitaux et les sociétés coopératives doivent en
 outre indiquer, à la fin de la période fiscale ou de l’assujettissement, le montant de leur capital propre. Ce capital
 propre comprend le capital-actions ou le capital social libéré, les réserves issues d’apports de capital au sens
@@ -463,7 +464,8 @@ Collaboration ultérieure du contribuable
 livres comptables, les pièces justificatives et autres attestations ainsi que les pièces concernant ses relations
 d’affaires.
 3 Les personnes physiques qui exercent une activité lucrative indépendante et les personnes morales doivent
-conserver pendant dix ans les documents et pièces justificatives en relation avec leur activité.
+conserver pendant 10 ans les documents et pièces justificatives en relation avec leur activité. Le mode de tenue
+et de conservation de ces documents est régi par les articles 957 à 958f du code des obligations.(43)
 
 Chapitre III
 
@@ -488,12 +490,12 @@ Renseignements de tiers
 Les associés, les copropriétaires et les propriétaires communs doivent donner gratuitement à la demande du
 département des renseignements sur leurs rapports de droit avec le contribuable, notamment sur sa part, ses
 droits et ses revenus.
-Art. 34
-Informations de tiers
-1 Pour chaque période fiscale, une attestation doit être remise au département par :
 Source SILGENEVE PUBLIC, 7
 
 rsGE D 3 17: Loi de procédure fiscale (LPFisc)
+Art. 34
+Informations de tiers
+1 Pour chaque période fiscale, une attestation doit être remise au département par :
 a) les personnes morales, sur les prestations versées aux membres de l’administration ou d’autres organes;
 les fondations, en outre, sur les prestations fournies à leurs bénéficiaires;
 b) les institutions de prévoyance professionnelle et de la prévoyance individuelle liée, sur les prestations en
@@ -554,15 +556,16 @@ qui suit l’année fiscale;
 b) si le contribuable personne morale dépose sa formule de déclaration après la fin du neuvième mois qui
 suit la clôture de l’exercice social.
 4 Les articles 22, alinéas 2 à 4, et 37 sont réservés.
+Source SILGENEVE PUBLIC, 8
+
+rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 
 Titre IIIA
 
 (38)
 
 Procédure en matière d’impôt à la source
-Source SILGENEVE PUBLIC, 8
 
-rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 Art. 38A(38) Obligations du débiteur de la prestation imposable
 1 Le débiteur de la prestation imposable est responsable du paiement de l’impôt à la source. Il est tenu :
 a) de retenir l’impôt dû à l’échéance des prestations en espèces et de prélever auprès du contribuable l’impôt
@@ -617,13 +620,13 @@ perd de sa validité pendant la procédure de taxation, l’autorité fiscale im
 pour l’indication d’une nouvelle adresse de notification. Si ce délai échoit sans avoir été utilisé, l’impôt à la
 source se substitue à l’impôt cantonal et communal sur le revenu de l’activité lucrative perçu selon la procédure
 ordinaire. L’article 41, alinéa 3, de la présente loi est applicable par analogie.
-Art. 38E(38) Rectification de l’impôt à la source à la demande du contribuable et du débiteur de la
-prestation imposable
+
 Source SILGENEVE PUBLIC, 9
 
 rsGE D 3 17: Loi de procédure fiscale (LPFisc)
+Art. 38E(38) Rectification de l’impôt à la source à la demande du contribuable et du débiteur de la
+prestation imposable
 1 Le contribuable peut, jusqu’au 31 mars de l’année fiscale qui suit l’échéance de la prestation, exiger que
-
 l’autorité fiscale rende une décision relative à l’existence et l’étendue de l’assujettissement :
 a) s’il conteste l’impôt à la source indiqué sur l’attestation mentionnée à l’article 38A, alinéa 1, lettre b, ou;
 b) si l’employeur ne lui a pas remis l’attestation mentionnée à l’article 38A, alinéa 1, lettre b.
@@ -675,11 +678,11 @@ remboursée au travailleur; s’il est insuffisant, la différence est réclamé
 2 Les cantons se prêtent gratuitement l’assistance administrative et l’entraide judiciaire pour le prélèvement de
 l’impôt à la source.
 Art. 38K(38) Voies de droit
-Le contribuable ou le débiteur de la prestation imposable peut s’opposer à une décision en matière d’imposition
-à la source en présentant une réclamation selon l’article 39. Les articles 40 à 43 s’appliquent par analogie.
 Source SILGENEVE PUBLIC, 10
 
 rsGE D 3 17: Loi de procédure fiscale (LPFisc)
+Le contribuable ou le débiteur de la prestation imposable peut s’opposer à une décision en matière d’imposition
+à la source en présentant une réclamation selon l’article 39. Les articles 40 à 43 s’appliquent par analogie.
 
 Titre IV
 
@@ -748,18 +751,18 @@ Art. 44(19) Composition
 Lorsqu’il est compétent pour statuer en matière fiscale, le Tribunal administratif de première instance siège
 dans la composition d’un juge, qui le préside, et de deux juges assesseurs spécialisés dans les affaires fiscales.
 [Art. 45, 46, 47, 48](12)
-
-Section 2
-
-Procédure
 Source SILGENEVE PUBLIC, 11
 
 rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 
+Section 2
+
+Procédure
+
 Art. 49
 Conditions du recours
 1 Le contribuable peut s'opposer à la décision sur réclamation du département en s'adressant, dans les 30 jours
-à compter de la notification de la décision attaquée, au Tribunal administratif de première instance(21).
+à compter de la notification de la décision attaquée, au Tribunal administratif de première instance (21).
 2 Il doit indiquer dans l’acte de recours ses conclusions et les faits sur lesquels elles sont fondées, ainsi que les
 moyens de preuve dont il entend se prévaloir. Les documents servant de preuve doivent être joints à l’acte ou
 décrits avec précision. Lorsque le recours est incomplet, un délai équitable est imparti au contribuable pour y
@@ -770,14 +773,14 @@ Art. 50
 Procédure
 1 Le Tribunal administratif de première instance(21) invite le département à se déterminer et à lui faire parvenir le
 dossier. Lorsque l'avis présenté par le département en réponse au recours du contribuable contient de
-nouveaux arguments de fait ou de droit, le Tribunal administratif de première instance(21) invite le contribuable à
+nouveaux arguments de fait ou de droit, le Tribunal administratif de première instance (21) invite le contribuable à
 s'exprimer également sur ceux-ci.(12)
 2 Dans la procédure de recours, le Tribunal administratif de première instance (21) a les mêmes compétences que
 le département dans la procédure de taxation.(12)
 3 Le droit du contribuable de consulter le dossier est régi par l’article 17.
 Art. 51
 Décision
-1 Le Tribunal administratif de première instance(21) prend sa décision après instruction du recours. Il peut à
+1 Le Tribunal administratif de première instance (21) prend sa décision après instruction du recours. Il peut à
 nouveau déterminer tous les éléments imposables et, après avoir entendu le contribuable, il peut également
 modifier la taxation au désavantage de ce dernier.(12)
 2 La décision est motivée et notifiée par écrit au contribuable ainsi qu’au département, partie à la procédure.
@@ -799,7 +802,7 @@ Chambre administrative de la Cour de justice
 (21)
 
 Art. 53(12) Recours à la chambre administrative de la Cour de justice(21)
-En cas de recours du contribuable ou du département à la chambre administrative de la Cour de justice(21), si le
+En cas de recours du contribuable ou du département à la chambre administrative de la Cour de justice (21), si le
 contribuable n'a pas encore acquitté la somme qu'il reconnaît devoir, l'Etat peut, à la première audience, obtenir
 par provision jugement pour la somme reconnue. Ce jugement est immédiatement exécutoire.
 Art. 54(12) Pouvoir de décision de la chambre administrative de la Cour de justice(21)
@@ -820,15 +823,15 @@ Motifs
 1 Une décision ou un prononcé entré en force peut être révisé en faveur du contribuable, à sa demande ou
 d’office :
 a) lorsque des faits importants ou des preuves concluantes sont découverts;
+
+Source SILGENEVE PUBLIC, 12
+
+rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 b) lorsque l’autorité qui a statué n’a pas tenu compte de faits importants ou de preuves concluantes qu’elle
 connaissait ou devait connaître, ou qu’elle a violé de quelque autre manière l’une des règles essentielles
 de la procédure;
 c) lorsqu’un crime ou un délit a influé sur la décision ou le prononcé.
-Source SILGENEVE PUBLIC, 12
-
-rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 2 La révision est exclue lorsque le requérant a invoqué des motifs qu’il aurait déjà pu faire valoir au cours de la
-
 procédure ordinaire s’il avait fait preuve de toute la diligence qui pouvait raisonnablement être exigée de lui.
 Art. 56
 Délai
@@ -875,7 +878,7 @@ Procédure
 en main propre au contribuable par le département.
 2 Si, au moment de l’ouverture de la procédure en rappel d’impôt, aucune procédure pénale pour soustraction
 d’impôt n’est ouverte ni pendante ni ne peut être exclue d’emblée, le contribuable est avisé qu’une procédure
-pénale pour soustraction d’impôt pourra ultérieurement être ouverte contre lui. (18)
+pénale pour soustraction d’impôt pourra ultérieurement être ouverte contre lui.(18)
 3 Lorsqu’au décès du contribuable, la procédure n’est pas encore introduite ou qu’elle n’est pas terminée, elle
 peut être ouverte ou continuée contre les héritiers.(18)
 4 Au surplus, les dispositions concernant les principes généraux de procédure et les procédures de taxation et
@@ -889,13 +892,13 @@ force était incomplète.
 également l’ouverture de la procédure de rappel d’impôt.
 3 Le droit de procéder au rappel de l’impôt s’éteint 15 ans après la fin de la période fiscale à laquelle il se
 rapporte.
+Source SILGENEVE PUBLIC, 13
+
+rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 Art. 61A(18) Rappel d’impôt simplifié pour les héritiers
 1 Chacun des héritiers a droit, indépendamment des autres, au rappel d’impôt simplifié sur les éléments de la
 fortune et du revenu soustraits par le défunt, à condition :
 a) qu’aucune autorité fiscale n’ait connaissance de la soustraction d’impôt;
-Source SILGENEVE PUBLIC, 13
-
-rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 b) qu’il collabore sans réserve avec l’administration pour déterminer les éléments de la fortune et du revenu
 soustraits;
 c) qu’il s’efforce d’acquitter le rappel d’impôt dû.
@@ -959,13 +962,13 @@ Mesures conservatoires
 1 Les héritiers et les personnes qui administrent ou ont la garde des biens successoraux ne peuvent pas en
 disposer, avant l’inventaire, sans l’assentiment du département.
 2 Afin d’assurer l’exactitude de l’inventaire, le département peut ordonner l’apposition immédiate de scellés.
+Source SILGENEVE PUBLIC, 14
+
+rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 Art. 65
 Obligation de collaborer
 1 Les héritiers, les représentants légaux d’héritiers, l’administrateur de la succession et l’exécuteur
 testamentaire doivent :
-Source SILGENEVE PUBLIC, 14
-
-rsGE D 3 17: Loi de procédure fiscale (LPFisc)
 a) donner, conformément à la vérité, tous renseignements utiles à la détermination de la fortune du défunt,
 de son conjoint ainsi que de celle des enfants mineurs sous son autorité parentale;
 b) produire tous les livres, pièces justificatives, relevés de situation ou autres documents permettant d’établir
@@ -982,7 +985,7 @@ ou sous curatelle de portée générale ou le mandataire pour cause d’inaptitu
 5 En cas d’absence de tout héritier et des représentants légaux des héritiers mineurs ou sous curatelle de portée
 générale et à défaut d’un mandataire désigné par la Justice de paix, le département fait procéder à l’inventaire,
 en demandant à la Justice de paix de commettre un notaire à cette fin. Lorsque les héritiers sont connus,
-l’administration fiscale procède au préalable à une nouvelle convocation. (27)
+l’administration fiscale procède au préalable à une nouvelle convocation.(27)
 6 L’autorité chargée de dresser l’inventaire attire l’attention des personnes qui assistent à la prise d’inventaire
 sur :
 a) les obligations de collaboration qui leur sont imposées;
@@ -1009,7 +1012,7 @@ complété.(27)
 droit fiscal, le défunt avait son dernier domicile ou se trouvait en séjour au moment de son décès.
 4 Le Conseil d’Etat arrête les dispositions d’exécution du présent titre.
 
-3e partie
+Partie III
 
 Dispositions pénales
 
@@ -1029,11 +1032,12 @@ a) en ne déposant pas une déclaration d’impôt ou les annexes qui doivent l�
 b) en ne fournissant pas les attestations, renseignements ou informations qu’il est tenu de donner;
 c) en ne s’acquittant pas des obligations qui lui incombent dans une procédure d’inventaire, en sa qualité
 d’héritier ou de tiers.
-2 L’amende est de 1 000 francs au plus; elle est de 10 000 francs au plus dans les cas graves ou en cas de
-récidive.
 Source SILGENEVE PUBLIC, 15
 
 rsGE D 3 17: Loi de procédure fiscale (LPFisc)
+2 L’amende est de 1 000 francs au plus; elle est de 10 000 francs au plus dans les cas graves ou en cas de
+
+récidive.
 
 Chapitre II
 
@@ -1088,23 +1092,22 @@ poursuite pénale pour dissimulation ou distraction de biens successoraux dans l
 les autres infractions commises dans le cadre de cette procédure (dénonciation spontanée non punissable), à
 condition :
 a) qu’aucune autorité fiscale n’ait connaissance de l’infraction;
-b) que la personne concernée collabore sans réserve avec l’administration pour corriger l’inventaire.(18)
+b) que la personne concernée collabore sans réserve avec l’administration pour corriger l’inventaire. (18)
 Art. 73(18) Responsabilité des époux en cas de soustraction
 Le contribuable marié qui vit en ménage commun avec son conjoint ne répond que de la soustraction des
 éléments imposables qui lui sont propres. L’article 71 est réservé. Le seul fait de contresigner la déclaration
 d’impôts commune n’est pas constitutif d’une infraction au sens de l’article 71.
-
-Chapitre III
-Art. 74
-
-Personnes morales
-
-En général(18)
 Source SILGENEVE PUBLIC, 16
 
 rsGE D 3 17: Loi de procédure fiscale (LPFisc)
-1 La personne morale au profit de laquelle des obligations de procédure ont été violées ou au profit de laquelle
 
+Chapitre III
+
+Personnes morales
+
+Art. 74
+En général(18)
+1 La personne morale au profit de laquelle des obligations de procédure ont été violées ou au profit de laquelle
 une soustraction ou une tentative de soustraction a été commise, sera punie d’une amende.
 2 La poursuite pénale des organes ou des représentants de la personne morale en vertu de l’article 71 de la
 présente loi est réservée.
@@ -1163,11 +1166,11 @@ menace d’une amende en cas de violation d’une obligation de procédure. (18)
 3 Les frais occasionnés par des mesures spéciales d’instruction (expertise comptable, rapports d’experts,
 notamment) sont, en principe, à la charge de la personne reconnue coupable de soustraction d’impôt; ils
 peuvent également être mis à la charge de la personne qui a obtenu un non-lieu lorsqu’en raison de son
-comportement fautif, elle a amené le département à entreprendre la poursuite pénale ou qu’elle a
-considérablement compliqué ou ralenti l’instruction.(18)
 Source SILGENEVE PUBLIC, 17
 
 rsGE D 3 17: Loi de procédure fiscale (LPFisc)
+comportement fautif, elle a amené le département à entreprendre la poursuite pénale ou qu’elle a
+considérablement compliqué ou ralenti l’instruction.(18)
 
 Chapitre V
 
@@ -1220,8 +1223,8 @@ poursuite pénale pour détournement de l’impôt à la source et pour les autr
 de détourner des impôts à la source. Cette disposition s’applique également aux cas visés aux articles 71,
 alinéa 3, et 74A, alinéas 3 et 4.
 Art. 80(4) Procédure
-1 Le département dénonce le délit fiscal au Ministère public. (19)
-2 Les dispositions du code de procédure pénale suisse, du 5 octobre 2007, s’appliquent.(25)
+1 Le département dénonce le délit fiscal au Ministère public.(19)
+2 Les dispositions du code de procédure pénale suisse, du 5 octobre 2007, s’appliquent. (25)
 Art. 81(40) Prescription de la poursuite pénale
 1 La poursuite pénale des délits fiscaux se prescrit par 15 ans à compter du jour où l’auteur a commis sa dernière
 infraction.
@@ -1231,15 +1234,14 @@ prescription.
 Titre III
 
 Dispositions générales du code pénal suisse
-
-Art. 82
-Les dispositions générales du code pénal suisse, du 21 décembre 1937, sont applicables à la troisième partie
-de la présente loi, sous réserve des prescriptions légales contraires.
 Source SILGENEVE PUBLIC, 18
 
 rsGE D 3 17: Loi de procédure fiscale (LPFisc)
+Art. 82
+Les dispositions générales du code pénal suisse, du 21 décembre 1937, sont applicables à la troisième partie
+de la présente loi, sous réserve des prescriptions légales contraires.
 
-4e partie
+Partie IV
 
 Dispositions finales et transitoires
 
@@ -1296,9 +1298,6 @@ a. : 45, 46, 47, 48, 52/4
 15. n.: (d. : 10/1c-d >> 10/1d-e) 10/1c, 16A;
 n.t. : 1/a, 10/1b, chap. IV du titre I de la
 2e partie
-16. n.t. : 12/1 phr. 1, 12/1a
-17. n.t. : rectification selon 7C/1, B 2 05
-(12/1a)
 
 Date
 d'adoption
@@ -1348,15 +1347,12 @@ vigueur
 24.11.2009
 01.01.2010
 
-17.12.2009
-18.05.2010
-
-01.06.2012
-18.05.2010
-
 Source SILGENEVE PUBLIC, 19
 
 rsGE D 3 17: Loi de procédure fiscale (LPFisc)
+16. n.t. : 12/1 phr. 1, 12/1a
+17. n.t. : rectification selon 7C/1, B 2 05
+(12/1a)
 18. n.: (d. : 60/2-3 >> 60/3-4) 60/2, 61A,
 69/4, 71/3, 72/4, 74 (note), 74A, (d. : 76/2
 >> 76/3) 76/2, 79/3, 88;
@@ -1413,9 +1409,12 @@ du 30.10.2017, confirmé par Arrêt TF
 2C_1023/2017, du 21.12.2018)
 36. n.t. : rectification selon 7C/1, B 2 05 (4/1,
 12/1f)
-37. n. : 29/3; n.t. : 39/1
-38. n. : 1/d, titre IIIA de la 2e partie, 38A,
-38B, 38C, 38D, 38E, 38F, 38G, 38H, 38I,
+
+17.12.2009
+18.05.2010
+
+01.06.2012
+18.05.2010
 
 23.09.2010
 
@@ -1476,27 +1475,36 @@ du 30.10.2017, confirmé par Arrêt TF
 18.02.2019
 
 18.02.2019
+Source SILGENEVE PUBLIC, 20
+
+rsGE D 3 17: Loi de procédure fiscale (LPFisc)
+37. n. : 29/3; n.t. : 39/1
+38. n. : 1/d, titre IIIA de la 2e partie, 38A,
+38B, 38C, 38D, 38E, 38F, 38G, 38H, 38I,
+38J, 38K, 79A;
+n.t. : 69/1
+39. n.t. : 12/1 phr. 1, 12/1u
+40. n.t. : 77, 79/1, 81, 84
+41. a.: 12/1e
+42. n.t. : rectification selon 7C/1, B 2 05 (4/1)
+43. n.t. : 29/2, 31/3
 
 19.05.2019
 16.01.2020
 
 01.01.2020
 01.01.2021
-Source SILGENEVE PUBLIC, 20
-
-rsGE D 3 17: Loi de procédure fiscale (LPFisc)
-38J, 38K, 79A;
-n.t. : 69/1
-39. n.t. : 12/1 phr. 1, 12/1u
-40. n.t. : 77, 79/1, 81, 84
-41. n.t. : rectification selon 7C/1, B 2 05 (4/1)
 
 28.01.2021
 23.06.2023
+11.05.2023
 29.08.2023
+13.10.2023
 
 27.03.2021
 16.09.2023
+01.01.2024
 29.08.2023
+01.01.2024
 
 Source SILGENEVE PUBLIC, 21
