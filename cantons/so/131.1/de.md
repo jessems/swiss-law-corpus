@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2023-05-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.1/versions/5317/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.1/versions/5318/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15770"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gemeindegesetz
 
 (GG)
 
-Vom 16.02.1992 (Stand 01.05.2023)
+Vom 16.02.1992 (Stand 01.01.2024)
 
 Der Kantonsrat von Solothurn
 
@@ -49,17 +49,19 @@ beschliesst:
 
 ###### § 3 I. Einwohnerkontrolle 1. Melde- und Hinterlegungspflicht
 
-<sup>1</sup> Wer in einer Einwohnergemeinde Wohnsitz oder Aufenthalt begründet, hat sich innert 14 Tagen anzumelden und seine Ausweispapiere zu hinterlegen.
+<sup>1</sup> Wer in einer Einwohnergemeinde Niederlassung (Hauptwohnsitz) oder Aufenthalt (Nebenwohnsitz) begründet, hat sich innert 14 Tagen anzumelden und die erforderlichen Dokumente zu hinterlegen.\*
 
-<sup>2</sup> Wer seinen Wohnsitz oder Aufenthalt aufgibt, hat sich innert 14 Tagen abzumelden.
+<sup>2</sup> Wer seine Niederlassung oder seinen Aufenthalt aufgibt, hat sich innert 14 Tagen abzumelden.\*
+
+<sup>3</sup> Die Meldepflicht besteht auch bei Umzügen innerhalb der Gemeinde oder eines Gebäudes.\*
 
 ###### § 4\* II. Strafbestimmung
 
-<sup>1</sup> Wer vorsätzlich oder fahrlässig die Meldepflichten verletzt, wer die Ausweispapiere nicht hinterlegt oder bei der An- oder Abmeldung die Auskunft verweigert oder unwahre Angaben macht, wird vom Friedensrichter mit Busse bestraft.
+<sup>1</sup> Wer vorsätzlich oder fahrlässig die Meldepflichten verletzt, wer die erforderlichen Dokumente nicht hinterlegt oder bei der An-, Um- oder Abmeldung die Auskunft verweigert oder unwahre Angaben macht, wird vom Friedensrichter mit Busse bestraft.\*
 
-###### § 5 III. Wohnsitz und Aufenthalt, besondere Domizile
+###### § 5 III. Niederlassung und Aufenthalt, besondere Domizile\*
 
-<sup>1</sup> Wohnsitz und Aufenthalt einer Person richten sich nach dem Zivilrecht.
+<sup>1</sup> Niederlassung und Aufenthalt einer Person richten sich nach der Registerharmonisierungsgesetzgebung.\*
 
 <sup>2</sup> Vorbehalten sind gesetzliche Bestimmungen über das politische Domizil, das Steuerdomizil und andere besondere Domizilarten.
 
@@ -2107,6 +2109,12 @@ GS 92, 325
 | 28.06.2022 | 01.01.2023 | § 205 | Sachüberschrift geändert | GS 2022, 22 |
 | 28.06.2022 | 01.01.2023 | Titel 12.3.<sup>bis</sup> | eingefügt | GS 2022, 22 |
 | 28.06.2022 | 01.01.2023 | § 217<sup>octies</sup> | eingefügt | GS 2022, 22 |
+| 07.09.2022 | 01.01.2024 | § 3 Abs. 1 | geändert | GS 2022, 35 |
+| 07.09.2022 | 01.01.2024 | § 3 Abs. 2 | geändert | GS 2022, 35 |
+| 07.09.2022 | 01.01.2024 | § 3 Abs. 3 | eingefügt | GS 2022, 35 |
+| 07.09.2022 | 01.01.2024 | § 4 Abs. 1 | geändert | GS 2022, 35 |
+| 07.09.2022 | 01.01.2024 | § 5 | Sachüberschrift geändert | GS 2022, 35 |
+| 07.09.2022 | 01.01.2024 | § 5 Abs. 1 | geändert | GS 2022, 35 |
 | 12.03.2023 | 01.05.2023 | § 190<sup>bis</sup> Abs. 1 | geändert | GS 2023, 8 |
 | 12.03.2023 | 01.05.2023 | § 190<sup>bis</sup> Abs. 1, a) | eingefügt | GS 2023, 8 |
 | 12.03.2023 | 01.05.2023 | § 190<sup>bis</sup> Abs. 1, b) | eingefügt | GS 2023, 8 |
@@ -2119,7 +2127,13 @@ GS 92, 325
 |---|---|---|---|---|
 | Erlass | 16.02.1992 | 01.07.1992 | Erstfassung | GS 92, 325 |
 | § 1 Abs. 1, e) | 28.06.2022 | 01.01.2023 | geändert | GS 2022, 22 |
+| § 3 Abs. 1 | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 35 |
+| § 3 Abs. 2 | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 35 |
+| § 3 Abs. 3 | 07.09.2022 | 01.01.2024 | eingefügt | GS 2022, 35 |
 | § 4 | 26.01.2005 | 01.06.2005 | totalrevidiert | - |
+| § 4 Abs. 1 | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 35 |
+| § 5 | 07.09.2022 | 01.01.2024 | Sachüberschrift geändert | GS 2022, 35 |
+| § 5 Abs. 1 | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 35 |
 | § 6 | 21.02.2001 | 01.01.2003 | totalrevidiert | - |
 | § 7 | 21.02.2001 | 01.01.2003 | aufgehoben | - |
 | § 8 | 06.07.1993 | 01.01.1994 | totalrevidiert | - |
