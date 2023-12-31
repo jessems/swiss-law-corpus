@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.83"
 title: "Verordnung über die Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen"
 lang: "fr"
-version: "2023-10-31"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.83/versions/7846/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.83/versions/8443/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6482"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant les conditions de retraite des agents et agentes de la force publique
 
-du 07.12.2021 (version entrée en vigueur le 31.10.2023)
+du 07.12.2021 (version entrée en vigueur le 01.01.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -33,11 +33,11 @@ Arrête:
 
 <sup>1</sup> Ont le statut d'agents et agentes de la force publique au sens de la présente ordonnance:
 
-- a) les agents et agentes de police au sens de l'article 8 al. 1 let. a de la loi du 15 novembre 1990 sur la Police cantonale;
-- b) les assistants et assistantes de sécurité publique qui sont armés au sens de l'article 4 de l'ordonnance du 31 octobre 2023 sur les agents et agentes auxiliaires de la Police cantonale et leurs chef-fe-s, à l'exclusion des autres assistants et assistantes de sécurité publique autorisés à être armés par le commandant ou la commandante selon l'article 4 al. 2 de l'ordonnance précitée;
-- b1) les agents et agentes de police judiciaire spécialisés qui sont armés au sens de l'article 7 de l'ordonnance du 31 octobre 2023 sur les agents et agentes auxiliaires de la Police cantonale, à l'exclusion des autres agents et agentes de police judiciaire spécialisés autorisés à être armés par le commandant ou la commandante selon l'article 7 al. 2 de l'ordonnance précitée;
-- c) les collaborateurs et collaboratrices de l'Etablissement de détention fribourgeois chargés de la surveillance et de l'encadrement au sens de l'article 32 al. 2 de la loi du 7 octobre 2016 sur l'exécution des peines et des mesures;
-- d) les garde-faune, au sens de l'article 10 al. 2 de l'ordonnance du 16 décembre 2003 sur la surveillance de la faune et de la flore, de la chasse et de la pêche (OSurv).
+- a) les agents et agentes de police au sens de l'article 8 al. 1 let. a de la loi du 15 novembre 1990 sur la Police cantonale[^1];
+- b) les assistants et assistantes de sécurité publique qui sont armés au sens de l'article 4 de l'ordonnance du 31 octobre 2023 sur les agents et agentes auxiliaires de la Police cantonale[^2] et leurs chef-fe-s, à l'exclusion des autres assistants et assistantes de sécurité publique autorisés à être armés par le commandant ou la commandante selon l'article 4 al. 2 de l'ordonnance précitée[^3];
+- b1) les agents et agentes de police judiciaire spécialisés qui sont armés au sens de l'article 7 de l'ordonnance du 31 octobre 2023 sur les agents et agentes auxiliaires de la Police cantonale[^4], à l'exclusion des autres agents et agentes de police judiciaire spécialisés autorisés à être armés par le commandant ou la commandante selon l'article 7 al. 2 de l'ordonnance précitée[^5];
+- c) les collaborateurs et collaboratrices de l'Etablissement de détention fribourgeois chargés de la surveillance et de l'encadrement au sens de l'article 32 al. 2 de la loi du 7 octobre 2016 sur l'exécution des peines et des mesures[^6];
+- d) les garde-faune, au sens des articles 27 et suivants de l'ordonnance du 9 octobre 2023 sur la surveillance de la faune et de la flore, de la chasse et de la pêche (OSurv)[^7].
 
 ###### Art. 2 Droit aux prestations
 
@@ -51,13 +51,13 @@ Arrête:
 
 ###### Art. 3 Âge limite de la retraite
 
-<sup>1</sup> Pour les agents et agentes de la force publique engagés dès le 1<sup>er</sup> janvier 2019, qui ne bénéficient pas des mesures transitoires au sens de l'article 29c LCP, l'âge limite de la retraite est fixé à 62 ans.
+<sup>1</sup> Pour les agents et agentes de la force publique engagés dès le 1<sup>er</sup> janvier 2019, qui ne bénéficient pas des mesures transitoires au sens de l'article 29c LCP[^8], l'âge limite de la retraite est fixé à 62 ans.
 
-<sup>2</sup> Pour les agents et agentes de la force publique engagés avant le 31 décembre 2018 et âgés de moins de 45 ans au 1er janvier 2022, qui ne bénéficient pas des mesures transitoires au sens de l'article 29c LCP, l'âge limite de la retraite est fixé à 62 ans.
+<sup>2</sup> Pour les agents et agentes de la force publique engagés avant le 31 décembre 2018 et âgés de moins de 45 ans au 1er janvier 2022, qui ne bénéficient pas des mesures transitoires au sens de l'article 29c LCP[^9], l'âge limite de la retraite est fixé à 62 ans.
 
-<sup>3</sup> Pour les agents et agentes de la force publique engagés avant le 31 décembre 2018 et âgés de plus de 45 ans au 1<sup>er</sup> janvier 2022, qui bénéficient des mesures transitoires au sens de l'article 29c LCP, l'âge limite de la retraite est fixé à 60 ans.
+<sup>3</sup> Pour les agents et agentes de la force publique engagés avant le 31 décembre 2018 et âgés de plus de 45 ans au 1<sup>er</sup> janvier 2022, qui bénéficient des mesures transitoires au sens de l'article 29c LCP[^10], l'âge limite de la retraite est fixé à 60 ans.
 
-<sup>4</sup> Pour les titulaires de la fonction de chef/fe convoyeur/euse et de convoyeur/euse engagés avant le 31 décembre 2018 et âgés de plus de 45 ans au 1<sup>er</sup> janvier 2022, qui bénéficient des mesures transitoires au sens de l'article 29c LCP, l'âge limite de la retraite passe de 65 à 62 ans.
+<sup>4</sup> Pour les titulaires de la fonction de chef/fe convoyeur/euse et de convoyeur/euse engagés avant le 31 décembre 2018 et âgés de plus de 45 ans au 1<sup>er</sup> janvier 2022, qui bénéficient des mesures transitoires au sens de l'article 29c LCP[^11], l'âge limite de la retraite passe de 65 à 62 ans.
 
 <sup>5</sup> Dès le mois suivant celui au cours duquel l'agent ou l'agente de la force publique a atteint l'âge limite de la retraite fixé aux alinéas 1 à 4, les rapports de service cessent de plein droit.
 
@@ -67,13 +67,13 @@ Arrête:
 
 <sup>2</sup> La retraite volontaire entre 58 et 60 ans ne peut pas être partielle.
 
-<sup>3</sup> La retraite volontaire entre 60 et 62 ans est régie conformément à l'article 37 du règlement du personnel de l'Etat du 17 décembre 2002 (RPers).
+<sup>3</sup> La retraite volontaire entre 60 et 62 ans est régie conformément à l'article 37 du règlement du personnel de l'Etat du 17 décembre 2002 (RPers)[^12].
 
 # 3 Prestations de retraite pour les agents et agentes de la force publique selon l'article 3 al. 1, 2 et 4
 
 ###### Art. 5 Participation de l'Etat-employeur au rachat de la réduction actuarielle – Principes
 
-<sup>1</sup> Les agents et agentes de la force publique bénéficient d'une participation financière de l'Etat-employeur afin de compenser la baisse actuarielle du taux de conversion fixé par les annexes techniques du RRP, entre l'âge limite ordinaire de 65 ans selon la LPers et l'âge limite de 62 ans.
+<sup>1</sup> Les agents et agentes de la force publique bénéficient d'une participation financière de l'Etat-employeur afin de compenser la baisse actuarielle du taux de conversion fixé par les annexes techniques du RRP, entre l'âge limite ordinaire de 65 ans selon la LPers[^13] et l'âge limite de 62 ans.
 
 <sup>2</sup> La participation financière se compose comme suit:
 
@@ -122,7 +122,7 @@ Arrête:
 
 ###### Art. 10 Remboursement de l'avance AVS en cas de retraite volontaire entre 58 ans et l'âge limite de 62 ans
 
-<sup>1</sup> En cas de retraite volontaire entre 58 ans et l'âge limite de 62 ans, l'Etat participe au financement du remboursement de l'avance AVS consentie par la CPPEF, en vertu de l'article 45 RRP. Les conditions de cette participation sont celles qui sont fixées à l'article 37 al. 2 et 3 RPers.
+<sup>1</sup> En cas de retraite volontaire entre 58 ans et l'âge limite de 62 ans, l'Etat participe au financement du remboursement de l'avance AVS consentie par la CPPEF, en vertu de l'article 45 RRP. Les conditions de cette participation sont celles qui sont fixées à l'article 37 al. 2 et 3 RPers[^14].
 
 <sup>2</sup> La participation au remboursement de l'avance AVS est égale à 90 % de la rente maximale AVS, montant réduit proportionnellement par mois d'anticipation du départ volontaire à la retraite avant l'âge de 60 ans.
 
@@ -134,7 +134,7 @@ Arrête:
 
 ###### Art. 12 Remboursement de l'avance AVS en cas de retraite volontaire entre 58 et 60 ans
 
-<sup>1</sup> En cas de retraite volontaire entre 58 ans et l'âge limite de 60 ans, l'Etat participe au financement du remboursement de l'avance AVS consentie par la CPPEF en vertu de l'article 45 RRP. Les conditions de cette participation sont celles qui sont fixées à l'article 37 al. 2 et 3 RPers.
+<sup>1</sup> En cas de retraite volontaire entre 58 ans et l'âge limite de 60 ans, l'Etat participe au financement du remboursement de l'avance AVS consentie par la CPPEF en vertu de l'article 45 RRP. Les conditions de cette participation sont celles qui sont fixées à l'article 37 al. 2 et 3 RPers[^15].
 
 <sup>2</sup> La participation au remboursement de l'avance AVS est égale à 90 % de la rente maximale AVS, montant réduit proportionnellement par mois d'anticipation du départ volontaire à la retraite avant l'âge de 60 ans.
 
@@ -145,6 +145,7 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 07.12.2021 | Acte | acte de base | 01.01.2022 | 2021_164 |
+| 09.10.2023 | Art. 1 al. 1, d) | modifié | 01.01.2024 | 2023_081 |
 | 31.10.2023 | Art. 1 al. 1, b) | modifié | 31.10.2023 | 2023_090 |
 | 31.10.2023 | Art. 1 al. 1, b1) | introduit | 31.10.2023 | 2023_090 |
 
@@ -155,3 +156,20 @@ Arrête:
 | Acte | acte de base | 07.12.2021 | 01.01.2022 | 2021_164 |
 | Art. 1 al. 1, b) | modifié | 31.10.2023 | 31.10.2023 | 2023_090 |
 | Art. 1 al. 1, b1) | introduit | 31.10.2023 | 31.10.2023 | 2023_090 |
+| Art. 1 al. 1, d) | modifié | 09.10.2023 | 01.01.2024 | 2023_081 |
+
+[^1]: RSF 551.1
+[^2]: RSF 551.23
+[^3]: RSF 551.23
+[^4]: RSF 551.23
+[^5]: RSF 551.23
+[^6]: RSF 340.1
+[^7]: RSF 922.21
+[^8]: RSF 122.73.1
+[^9]: RSF 122.73.1
+[^10]: RSF 122.73.1
+[^11]: RSF 122.73.1
+[^12]: RSF 122.70.11
+[^13]: RSF 122.70.1
+[^14]: RSF 122.70.11
+[^15]: RSF 122.70.11
