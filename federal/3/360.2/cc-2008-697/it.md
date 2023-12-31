@@ -4,8 +4,8 @@ sr: "360.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/697"
 title: "Ordinanza del 15 ottobre 2008 sul sistema nazionale di indagine (Ordinanza SNI)"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2008-697-20230901-it-xml-9.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2008-697-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul sistema nazionale di indagine[^1]
 
 (Ordinanza SNI[^2])
 
-del 15 ottobre 2008 (Stato 1° settembre 2023)
+del 15 ottobre 2008 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -307,7 +307,10 @@ Nella misura in cui sia indispensabile per ottenere le informazioni di cui neces
 - f.[^61] ...
 - g. Commissione federale delle case da gioco;
 - h. Segreteria di Stato dell’economia;
-- i.[^62] autorità federali incaricate dei controlli di sicurezza relativi alle persone e di misure atte a tutelare la sicurezza ai sensi dell’articolo 2 capoverso 2 lettere a e b LMSI[^63];
+- i.[^62]
+  autorità federali incaricate:
+  - 1. dei controlli di sicurezza relativi alle persone secondo gli articoli 27–48 della legge del 18 dicembre 2020[^63] sulla sicurezza delle informazioni (LSIn),
+  - 2. delle misure di protezione secondo l’articolo 2 capoverso 2 lettera b LMSI[^64];
 - j. Ufficio federale dell’aviazione civile;
 - k. autorità competenti in materia di acquisto di fondi da parte di persone residenti all’estero;
 - l. organizzazioni non governative, segnatamente quelle che operano in favore della lotta contro lo sfruttamento sessuale a fini commerciali, nella misura in cui si tratti di impedire e d’individuare forme particolari di criminalità;
@@ -317,15 +320,15 @@ Nella misura in cui sia indispensabile per ottenere le informazioni di cui neces
 
 La PGF può inoltre comunicare previa richiesta i dati personali registrati in SNI alle seguenti autorità, nella misura in cui i dati servano all’adempimento dei compiti legali dell’autorità richiedente:
 
-- a.[^64] autorità di altri Paesi che svolgono funzioni di perseguimento penale, per le loro indagini di polizia giudiziaria, conformemente all’articolo 13 capoverso 2 LUC;
-- b.[^65] tribunali e organizzazioni internazionali che svolgono compiti in materia di perseguimento penale e di polizia (segnatamente Europol e Interpol), per il trattamento di casi concreti, conformemente all’articolo 13 capoverso 2 LUC;
+- a.[^65] autorità di altri Paesi che svolgono funzioni di perseguimento penale, per le loro indagini di polizia giudiziaria, conformemente all’articolo 13 capoverso 2 LUC;
+- b.[^66] tribunali e organizzazioni internazionali che svolgono compiti in materia di perseguimento penale e di polizia (segnatamente Europol e Interpol), per il trattamento di casi concreti, conformemente all’articolo 13 capoverso 2 LUC;
 - c. autorità federali e cantonali competenti in materia finanziaria, per le loro indagini di polizia giudiziaria nell’ambito fiscale;
 - d. Amministrazione federale delle finanze, per i suoi procedimenti di diritto penale amministrativo;
-- e.[^66] Autorità federale di vigilanza sui mercati finanziari [^67], a sostegno dell’attività di vigilanza svolta nell’ambito delle leggi sui mercati finanziari ai sensi dell’articolo 1 capoverso 1 della legge federale del 22 giugno 2007[^68] sulla vigilanza dei mercati finanziari, sempreché si tratti di informazioni attendibili, necessarie in sede di procedimento o atte ad avviare un procedimento;
-- f.[^69] ...
+- e.[^67] Autorità federale di vigilanza sui mercati finanziari [^68], a sostegno dell’attività di vigilanza svolta nell’ambito delle leggi sui mercati finanziari ai sensi dell’articolo 1 capoverso 1 della legge federale del 22 giugno 2007[^69] sulla vigilanza dei mercati finanziari, sempreché si tratti di informazioni attendibili, necessarie in sede di procedimento o atte ad avviare un procedimento;
+- f.[^70] ...
 - g. Commissione federale delle case da gioco, a sostegno della sua attività di vigilanza nell’ambito della legislazione sui giochi d’azzardo;
-- h.[^70] autorità federali incaricate dei controlli di sicurezza relativi alle persone e di misure atte a tutelare la sicurezza ai sensi dell’articolo 2 capoverso 2 lettere a e b LMSI, per i loro accertamenti, nella misura in cui si tratti di informazioni attendibili;
-- i.[^71] servizi di polizia cantonali incaricati dei controlli dei precedenti personali ai sensi dell’articolo 108*b* e seguenti della legge federale del 21 dicembre 1948[^72] sulla navigazione aerea, per i loro accertamenti, nella misura in cui si tratti di dati del sistema di sostegno alle indagini di polizia giudiziaria della Confederazione.
+- h.[^71] autorità federali incaricate dei controlli di sicurezza relativi alle persone secondo gli articoli 27–48 LSIn oppure delle misure di protezione secondo l’articolo 2 capoverso 2 lettera b LMSI;
+- i.[^72] servizi di polizia cantonali incaricati dei controlli dei precedenti personali ai sensi dell’articolo 108*b* e seguenti della legge federale del 21 dicembre 1948[^73] sulla navigazione aerea, per i loro accertamenti, nella misura in cui si tratti di dati del sistema di sostegno alle indagini di polizia giudiziaria della Confederazione.
 
 <sup>3</sup> Tutti i dati personali sono comunicati, su richiesta, alle autorità di vigilanza della Confederazione e dei Cantoni, nonché all’Incaricato federale della protezione dei dati e della trasparenza per l’adempimento delle loro funzioni di controllo.
 
@@ -343,64 +346,64 @@ La PGF può inoltre comunicare previa richiesta i dati personali registrati in S
 
 ###### Art. 21 Trattamento di dati in sistemi d’analisi esterni
 
-<sup>1</sup> I dati di SNI possono essere copiati e trattati in un sistema d’analisi esterno da specialisti della PGF e dei servizi cantonali incaricati dei compiti di polizia criminale per eseguire un mandato d’analisi il cui contenuto e durata sono stabiliti.[^73]
+<sup>1</sup> I dati di SNI possono essere copiati e trattati in un sistema d’analisi esterno da specialisti della PGF e dei servizi cantonali incaricati dei compiti di polizia criminale per eseguire un mandato d’analisi il cui contenuto e durata sono stabiliti.[^74]
 
-<sup>2</sup> Il contenuto e la durata del mandato sono stabiliti dalla direzione della divisione Analisi criminale.[^74]
+<sup>2</sup> Il contenuto e la durata del mandato sono stabiliti dalla direzione della divisione Analisi criminale.[^75]
 
 <sup>3</sup> Fedpol definisce le modalità nel regolamento sul trattamento dei dati.
 
 ###### Art. 22 Durata di conservazione
 
-<sup>1</sup> La durata di conservazione di ogni blocco di dati registrato in SNI scade dieci anni dopo la registrazione dell’ultimo dato.[^75]
+<sup>1</sup> La durata di conservazione di ogni blocco di dati registrato in SNI scade dieci anni dopo la registrazione dell’ultimo dato.[^76]
 
-<sup>2</sup> ...[^76]
+<sup>2</sup> ...[^77]
 
 <sup>3</sup> È fatta salva la cancellazione secondo gli articoli 15 e 16.
 
-<sup>4</sup> I dati delle sottocategorie connessi alla cooperazione con Europol sono cancellati conformemente all’articolo 9 paragrafo 8 dell’Accordo del 24 settembre 2004[^77] tra la Confederazione svizzera e l’Ufficio europeo di polizia.
+<sup>4</sup> I dati delle sottocategorie connessi alla cooperazione con Europol sono cancellati conformemente all’articolo 9 paragrafo 8 dell’Accordo del 24 settembre 2004[^78] tra la Confederazione svizzera e l’Ufficio europeo di polizia.
 
-<sup>5</sup> I dati delle sottocategorie che sono trasmessi come informazioni complementari nell’ambito della cooperazione con altri Stati Schengen sono cancellati conformemente all’articolo 45 dell’ordinanza N-SIS del 7 maggio 2008[^78].
+<sup>5</sup> I dati delle sottocategorie che sono trasmessi come informazioni complementari nell’ambito della cooperazione con altri Stati Schengen sono cancellati conformemente all’articolo 45 dell’ordinanza N-SIS del 7 maggio 2008[^79].
 
 <sup>6</sup> I dati delle sottocategorie «Gestione delle pratiche e degli atti» e «Sistema dei rapporti di polizia» non connessi ad altri sottosistemi o sottocategorie sono cancellati tre anni dopo la registrazione.
 
 <sup>7</sup> I dati delle sottocategorie di cui all’articolo 5 lettere i e j non connessi ad altri sottosistemi o sottocategorie sono cancellati dieci anni dopo la registrazione.
 
-<sup>8</sup> Per quanto concerne i termini di cancellazione, sono fatti salvi i dati su reati imprescrittibili. Questi ultimi sono cancellati dopo 80 anni.[^79]
+<sup>8</sup> Per quanto concerne i termini di cancellazione, sono fatti salvi i dati su reati imprescrittibili. Questi ultimi sono cancellati dopo 80 anni.[^80]
 
-###### Art. 23[^80] Comunicazione della cancellazione dei dati
+###### Art. 23[^81] Comunicazione della cancellazione dei dati
 
 Se i dati di SNI sono cancellati, il Servizio di sorveglianza di fedpol può informarne previamente il servizio che li ha registrati.
 
 ###### Art. 24 Archiviazione
 
-<sup>1</sup> La consegna all’Archivio federale di dati contenuti nel sistema d’informazione è retta dall’articolo 38 della legge federale del 25 settembre 2020[^81] sulla protezione dei dati (LPD) e dalla legge federale del 26 giugno 1998[^82] sull’archiviazione.[^83]
+<sup>1</sup> La consegna all’Archivio federale di dati contenuti nel sistema d’informazione è retta dall’articolo 38 della legge federale del 25 settembre 2020[^82] sulla protezione dei dati (LPD) e dalla legge federale del 26 giugno 1998[^83] sull’archiviazione.[^84]
 
-<sup>2</sup> e <sup>3</sup> ...[^84]
+<sup>2</sup> e <sup>3</sup> ...[^85]
 
 # Sezione 5: Protezione dei dati e sicurezza dei dati
 
-###### Art. 25[^85] Diritto d’accesso delle persone interessate
+###### Art. 25[^86] Diritto d’accesso delle persone interessate
 
 <sup>1</sup>
 
 Le domande d’informazione concernenti SNI sono rette:
 
 - a. dall’articolo 8 LSIP per i dati di cui all’articolo 3 capoversi 1 e 2 lettera a;
-- b. dall’articolo 8 LSIP per i dati trattati nell’ambito della cooperazione con Europol; la consultazione della parte che trasmette le informazioni richiesta dall’articolo 7 paragrafo 5 dell’Accordo del 24 settembre 2004[^86] tra la Confederazione svizzera e l’Ufficio europeo di polizia è eseguita nell’ambito della verifica di cui all’articolo 8 capoverso 1 lettera a LSIP;
+- b. dall’articolo 8 LSIP per i dati trattati nell’ambito della cooperazione con Europol; la consultazione della parte che trasmette le informazioni richiesta dall’articolo 7 paragrafo 5 dell’Accordo del 24 settembre 2004[^87] tra la Confederazione svizzera e l’Ufficio europeo di polizia è eseguita nell’ambito della verifica di cui all’articolo 8 capoverso 1 lettera a LSIP;
 - c. dal diritto cantonale per i dati registrati secondo l’articolo 3 capoverso 4.
 
 <sup>2</sup> Per i dati di cui all’articolo 3 capoverso 1 che sono trattati dopo l’apertura del procedimento penale, il diritto d’accesso è retto dall’articolo 7 capoverso 4 LSIP.
 
-###### Art. 26[^87] Sicurezza dei dati
+###### Art. 26[^88] Sicurezza dei dati
 
 Per garantire la sicurezza dei dati si applicano:
 
-- a.[^88] l’ordinanza del 31 agosto 2022[^89] sulla protezione dei dati (OPDa);
-- b. l’ordinanza del 27 maggio 2020[^90] sui ciber-rischi.
+- a.[^89] l’ordinanza del 31 agosto 2022[^90] sulla protezione dei dati (OPDa);
+- b.[^91] l’ordinanza dell’8 novembre 2023[^92] sulla sicurezza delle informazioni (OSIn).
 
 ###### Art. 27 Verbalizzazione
 
-<sup>1</sup> Ogni trattamento di dati in SNI è verbalizzato. I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^91]
+<sup>1</sup> Ogni trattamento di dati in SNI è verbalizzato. I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^93]
 
 <sup>2</sup> Il DFGP emana istruzioni sull’utilizzazione dei dati verbalizzati.
 
@@ -419,9 +422,9 @@ I Cantoni assumono le spese:
 
 <sup>1</sup> I terminali utilizzati dai Cantoni devono corrispondere alle esigenze tecniche della Confederazione.
 
-<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^92]
+<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^94]
 
-# Sezione 5a:[^93] Piattaforme di valutazione
+# Sezione 5a:[^95] Piattaforme di valutazione
 
 ###### Art. 29a Immissione di dati
 
@@ -455,7 +458,7 @@ Oltre alle piattaforme di valutazione non possono essere utilizzati altri mezzi 
 
 Nella misura in cui sia necessario all’adempimento dei loro compiti legali, i seguenti servizi hanno accesso online ai dati trattati da loro o su loro incarico nelle piattaforme di valutazione generale e dettagliata:
 
-- a. i servizi competenti di fedpol, per adempiere i compiti loro assegnati dalla legge federale del 7 ottobre 1994[^94] sugli Uffici centrali dei polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati, dal Codice di procedura penale (CPP)[^95], dalla legge del 20 marzo 1981[^96] sull’assistenza in materia penale e dall’ordinanza del 17 novembre 1999[^97] sull’organizzazione del Dipartimento federale di giustizia e polizia;
+- a. i servizi competenti di fedpol, per adempiere i compiti loro assegnati dalla legge federale del 7 ottobre 1994[^96] sugli Uffici centrali dei polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati, dal Codice di procedura penale (CPP)[^97], dalla legge del 20 marzo 1981[^98] sull’assistenza in materia penale e dall’ordinanza del 17 novembre 1999[^99] sull’organizzazione del Dipartimento federale di giustizia e polizia;
 - b. i servizi competenti dell’Ufficio federale di giustizia, per adempiere i compiti loro assegnati dalla legge sull’assistenza in materia penale e dall’ordinanza sull’organizzazione del Dipartimento federale di giustizia e polizia;
 - c. i servizi competenti del Ministero pubblico della Confederazione, per adempiere i compiti loro assegnati dal CPP;
 - d. i servizi di fedpol incaricati di compiti in materia di protezione dei dati, per adempiere tali compiti;
@@ -480,7 +483,7 @@ I dati personali salvati nelle piattaforme di valutazione possono essere comunic
 
 <sup>1</sup> L’utilizzo delle piattaforme di valutazione deve essere verbalizzato.
 
-<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^98]
+<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^100]
 
 ###### Art. 29j Durata di conservazione e cancellazione dei dati
 
@@ -491,24 +494,24 @@ I dati personali salvati nelle piattaforme di valutazione possono essere comunic
 Se sono stati acquisiti agli atti di un procedimento penale, i dati sono cancellati nelle piattaforme di valutazione:
 
 - a. al momento della ricezione della sentenza passata in giudicato;
-- b. al momento dell’abbandono del procedimento, qualora l’abbandono non sia avvenuto in applicazione dell’articolo 319 capoverso 1 lettera a o c CPP[^99];
+- b. al momento dell’abbandono del procedimento, qualora l’abbandono non sia avvenuto in applicazione dell’articolo 319 capoverso 1 lettera a o c CPP[^101];
 - c. dopo la scadenza del termine di prescrizione dell’azione penale.
 
 <sup>3</sup> Se sono stati acquisiti agli atti di una procedura di assistenza giudiziaria internazionale, i dati delle piattaforme di valutazione sono cancellati automaticamente cinque anni dopo il passaggio in giudicato di una decisione finale, sempreché l’autorità di sorveglianza o di esecuzione non vi si sia opposta. L’autorità di sorveglianza o di esecuzione può prorogare il termine di cancellazione d’intesa con lo Stato richiedente l’assistenza giudiziaria, tuttavia al massimo fino al termine di prescrizione dell’azione penale.
 
 ###### Art. 29k Esame degli atti
 
-Chi dirige il procedimento oppure l’autorità di sorveglianza o di esecuzione fornisce, su richiesta, informazioni concernenti i dati trattati e conservati nelle piattaforme di valutazione per il sistema di sostegno alle indagini di polizia giudiziaria della Confederazione di cui all’articolo 10 LSIP. Le restrizioni sono rette dal CPP[^100].
+Chi dirige il procedimento oppure l’autorità di sorveglianza o di esecuzione fornisce, su richiesta, informazioni concernenti i dati trattati e conservati nelle piattaforme di valutazione per il sistema di sostegno alle indagini di polizia giudiziaria della Confederazione di cui all’articolo 10 LSIP. Le restrizioni sono rette dal CPP[^102].
 
 ###### Art. 29l Diritto d’accesso
 
-<sup>1</sup> Su richiesta, fedpol fornisce informazioni concernenti i dati trattati nel sistema di trattamento dei dati relativi ai reati federali di cui all’articolo 11 LSIP. Le restrizioni sono rette dall’articolo 26 LPD[^101].[^102]
+<sup>1</sup> Su richiesta, fedpol fornisce informazioni concernenti i dati trattati nel sistema di trattamento dei dati relativi ai reati federali di cui all’articolo 11 LSIP. Le restrizioni sono rette dall’articolo 26 LPD[^103].[^104]
 
 <sup>2</sup> Per motivi di sicurezza delle informazioni non è accordato il diritto di consultare sul posto i dati delle piattaforme di valutazione.
 
 ###### Art. 29m Archiviazione dei dati
 
-Quando non sono più necessari o prima che debbano essere cancellati, i dati trattati nelle piattaforme di valutazione in virtù dell’articolo 10 LSIP sono offerti all’Archivio federale per l’archiviazione conformemente alla legge del 26 giugno 1998[^103] sull’archiviazione.
+Quando non sono più necessari o prima che debbano essere cancellati, i dati trattati nelle piattaforme di valutazione in virtù dell’articolo 10 LSIP sono offerti all’Archivio federale per l’archiviazione conformemente alla legge del 26 giugno 1998[^105] sull’archiviazione.
 
 ###### Art. 29n Sicurezza dei dati
 
@@ -516,26 +519,26 @@ Quando non sono più necessari o prima che debbano essere cancellati, i dati tra
 
 Per garantire la sicurezza dei dati si applicano:
 
-- a.[^104] l’OPDa[^105];
-- b. l’ordinanza del 27 maggio 2020[^106] sui ciber-rischi.[^107]
+- a.[^106] l’OPDa[^107];
+- b.[^108] l’OSIn[^109].[^110]
 
 <sup>2</sup> Fedpol adotta le ulteriori misure necessarie per impedire che persone non autorizzate accedano ai dati.
 
-# Sezione 5b:[^108] Registro dei dati sul terrorismo[^109]
+# Sezione 5b:[^111] Registro dei dati sul terrorismo[^112]
 
 ###### Art. 29o Autorità responsabile
 
 Fedpol è responsabile della gestione tecnica, della manutenzione e dello sviluppo del registro dei dati sul terrorismo.
 
-###### Art. 29p[^110]
+###### Art. 29p[^113]
 
-###### Art. 29q[^111] Confronto di informazioni
+###### Art. 29q[^114] Confronto di informazioni
 
 Per il confronto di informazioni secondo l’articolo 17*a* capoverso 2 LSIP, fedpol impiega tecnologie conformi allo stato della tecnica. Provvede affinché nessun dato personale venga trattato in modo illecito.
 
 ###### Art. 29r Utilizzo e accesso nel singolo caso
 
-<sup>1</sup> Il registro dei dati sul terrorismo è utilizzato dai servizi di fedpol incaricati della gestione dell’Ufficio centrale nazionale Interpol per adempiere i compiti loro assegnati dall’ordinanza del 21 giugno 2013[^112] sull’Ufficio centrale nazionale Interpol Berna.
+<sup>1</sup> Il registro dei dati sul terrorismo è utilizzato dai servizi di fedpol incaricati della gestione dell’Ufficio centrale nazionale Interpol per adempiere i compiti loro assegnati dall’ordinanza del 21 giugno 2013[^115] sull’Ufficio centrale nazionale Interpol Berna.
 
 <sup>2</sup>
 
@@ -544,13 +547,13 @@ Possono inoltre accedervi:
 - a. i servizi di fedpol incaricati di compiti in materia di protezione dei dati, per adempiere tali compiti;
 - b. i servizi dell’Amministrazione federale incaricati di compiti tecnici, per adempiere tali compiti.
 
-###### Art. 29s[^113]
+###### Art. 29s[^116]
 
 ###### Art. 29t Verbalizzazione delle consultazioni
 
 <sup>1</sup> L’utilizzo del registro dei dati sul terrorismo deve essere verbalizzato.
 
-<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^114]
+<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^117]
 
 ###### Art. 29u Aggiornamento dei dati
 
@@ -558,9 +561,9 @@ I dati registrati nel registro dei dati sul terrorismo sono sovrascritti durante
 
 ###### Art. 29v Diritto d’accesso
 
-<sup>1</sup> Su richiesta, fedpol fornisce informazioni concernenti i dati confrontati nel registro dei dati sul terrorismo. Le restrizioni sono rette dall’articolo 26 LPD[^115].[^116]
+<sup>1</sup> Su richiesta, fedpol fornisce informazioni concernenti i dati confrontati nel registro dei dati sul terrorismo. Le restrizioni sono rette dall’articolo 26 LPD[^118].[^119]
 
-<sup>2</sup> Non è accordato il diritto di consultare sul posto il registro dei dati sul terrorismo.[^117]
+<sup>2</sup> Non è accordato il diritto di consultare sul posto il registro dei dati sul terrorismo.[^120]
 
 ###### Art. 29w Sicurezza dei dati
 
@@ -568,8 +571,8 @@ I dati registrati nel registro dei dati sul terrorismo sono sovrascritti durante
 
 Per garantire la sicurezza dei dati si applicano:
 
-- a.[^118] l’OPDa[^119];
-- b. l’ordinanza del 27 maggio 2020[^120] sui ciber-rischi.[^121]
+- a.[^121] l’OPDa[^122];
+- b.[^123] l’OSIn[^124].[^125]
 
 <sup>2</sup> Fedpol adotta le ulteriori misure necessarie per impedire che persone non autorizzate accedano ai dati.
 
@@ -577,7 +580,7 @@ Per garantire la sicurezza dei dati si applicano:
 
 ###### Art. 30 Diritto previgente: abrogazione
 
-L’ordinanza JANUS del 30 novembre 2001[^122] è abrogata.
+L’ordinanza JANUS del 30 novembre 2001[^126] è abrogata.
 
 ###### Art. 31 Entrata in vigore
 
@@ -2126,64 +2129,68 @@ Allegato 2
 [^59]: Nuovo testo giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^60]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo. Precedentemente: Commissione federale delle banche.
 [^61]: Abrogata dal n. I dell’O del 16 ago. 2023, con effetto dal 1° set. 2023 (RU 2023 464).
-[^62]: Nuovo testo giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^63]: RS 120
-[^64]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
+[^62]: Nuovo testo giusta l’all. 8 n. II 3 dell’O dell’8 nov. 2023 sui controlli di sicurezza relativi alle persone, in vigore dal 1° gen. 2024 (RU 2023 736).
+[^63]: RS 128
+[^64]: RS 120
 [^65]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
-[^66]: Nuovo testo giusta l’all. 1 n. 5 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
-[^67]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
-[^68]: RS 956.1
-[^69]: Abrogata l’all. 1 n. 5 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5413).
-[^70]: Nuovo testo giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^71]: Introdotta dal n. I dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
-[^72]: RS 748.0
-[^73]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
+[^66]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
+[^67]: Nuovo testo giusta l’all. 1 n. 5 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
+[^68]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+[^69]: RS 956.1
+[^70]: Abrogata l’all. 1 n. 5 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5413).
+[^71]: Nuovo testo giusta l’all. 8 n. II 3 dell’O dell’8 nov. 2023 sui controlli di sicurezza relativi alle persone, in vigore dal 1° gen. 2024 (RU 2023 736).
+[^72]: Introdotta dal n. I dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
+[^73]: RS 748.0
 [^74]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
 [^75]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
-[^76]: Abrogato dal n. I dell’O del 16 ago. 2023, con effetto dal 1° set. 2023 (RU 2023 464).
-[^77]: RS 0.362.2
-[^78]: RS 362.0
-[^79]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
-[^80]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
-[^81]: RS 235.1
-[^82]: RS 152.1
-[^83]: Nuovo testo giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^84]: Abrogati dal n. I dell’O del 16 ago. 2023, con effetto dal 1° set. 2023 (RU 2023 464).
-[^85]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
-[^86]: RS 0.362.2
-[^87]: Nuovo testo giusta l’all. n. 17 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^88]: Nuovo testo giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^89]: RS 235.11
-[^90]: RS 120.73
-[^91]: Nuovo testo del per. giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^92]: Nuovo testo giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^93]: Introdotta dal n. I dell’O del 17 dic. 2004, in vigore dal 1° feb. 2015 (RU 2015 269).
-[^94]: RS 360
-[^95]: RS 312.0
-[^96]: RS 351.1
-[^97]: RS 172.213.1
-[^98]: Nuovo testo del per. giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^99]: RS 312.0
-[^100]: RS 312.0
-[^101]: RS 235.1
-[^102]: Nuovo testo del per. giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^103]: RS 152.1
-[^104]: Nuovo testo giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^105]: RS 235.11
-[^106]: RS 120.73
-[^107]: Nuovo testo giusta l’all. n. 17 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^108]: Introdotta dal n. I dell’O del 17 dic. 2004, in vigore dal 1° feb. 2015 (RU 2015 269).
-[^109]: Nuova espr. giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301). Di detta mod. è tenuto conto in tutto il presente testo.
-[^110]: Abrogato dal n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, con effetto dal 1° giu. 2022 (RU 2022 301).
-[^111]: Nuovo testo giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^112]: RS 366.1
+[^76]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
+[^77]: Abrogato dal n. I dell’O del 16 ago. 2023, con effetto dal 1° set. 2023 (RU 2023 464).
+[^78]: RS 0.362.2
+[^79]: RS 362.0
+[^80]: Introdotto dal n. I dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
+[^81]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
+[^82]: RS 235.1
+[^83]: RS 152.1
+[^84]: Nuovo testo giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^85]: Abrogati dal n. I dell’O del 16 ago. 2023, con effetto dal 1° set. 2023 (RU 2023 464).
+[^86]: Nuovo testo giusta il n. I dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
+[^87]: RS 0.362.2
+[^88]: Nuovo testo giusta l’all. n. 17 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^89]: Nuovo testo giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^90]: RS 235.11
+[^91]: Nuovo testo giusta l’all. 2 n. II 17 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^92]: RS 128.1
+[^93]: Nuovo testo del per. giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^94]: Nuovo testo giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^95]: Introdotta dal n. I dell’O del 17 dic. 2004, in vigore dal 1° feb. 2015 (RU 2015 269).
+[^96]: RS 360
+[^97]: RS 312.0
+[^98]: RS 351.1
+[^99]: RS 172.213.1
+[^100]: Nuovo testo del per. giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^101]: RS 312.0
+[^102]: RS 312.0
+[^103]: RS 235.1
+[^104]: Nuovo testo del per. giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^105]: RS 152.1
+[^106]: Nuovo testo giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^107]: RS 235.11
+[^108]: Nuovo testo giusta l’all. 2 n. II 17 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^109]: RS 128.1
+[^110]: Nuovo testo giusta l’all. n. 17 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^111]: Introdotta dal n. I dell’O del 17 dic. 2004, in vigore dal 1° feb. 2015 (RU 2015 269).
+[^112]: Nuova espr. giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301). Di detta mod. è tenuto conto in tutto il presente testo.
 [^113]: Abrogato dal n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, con effetto dal 1° giu. 2022 (RU 2022 301).
-[^114]: Nuovo testo giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^115]: RS 235.1
-[^116]: Nuovo testo del per. giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^117]: Nuovo testo giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^118]: Nuovo testo giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^119]: RS 235.11
-[^120]: RS 120.73
-[^121]: Nuovo testo giusta l’all. n. 17 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^122]: [RU 2002 96, 2006 941, 2007 6707]
+[^114]: Nuovo testo giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^115]: RS 366.1
+[^116]: Abrogato dal n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, con effetto dal 1° giu. 2022 (RU 2022 301).
+[^117]: Nuovo testo giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^118]: RS 235.1
+[^119]: Nuovo testo del per. giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^120]: Nuovo testo giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^121]: Nuovo testo giusta l’all. 2 n. II 41 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^122]: RS 235.11
+[^123]: Nuovo testo giusta l’all. 2 n. II 17 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^124]: RS 128.1
+[^125]: Nuovo testo giusta l’all. n. 17 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^126]: [RU 2002 96, 2006 941, 2007 6707]

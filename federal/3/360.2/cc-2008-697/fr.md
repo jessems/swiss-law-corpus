@@ -4,8 +4,8 @@ sr: "360.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/697"
 title: "Ordonnance du 15 octobre 2008 sur le Système national d’enquête (Ordonnance SNE)"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2008-697-20230901-fr-xml-9.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-697-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le Système national d’enquête<sup>[^1]</sup>
 
 (Ordonnance SNE<sup>[^2]</sup>)
 
-du 15 octobre 2008 (État le 1<sup>er</sup> septembre 2023)
+du 15 octobre 2008 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -307,7 +307,10 @@ Si cela lui est nécessaire pour obtenir les renseignements dont elle a besoin e
 - f.[^62] …
 - g. la Commission fédérale des maisons de jeu;
 - h. le Secrétariat d’État à l’Économie;
-- i.[^63] les autorités fédérales chargées des contrôles de sécurité relatifs à des personnes et des mesures de protection au sens de l’art. 2, al. 2, let. a et b, LMSI[^64];
+- i.[^63]
+  les autorités fédérales chargées:
+  - 1. des contrôles de sécurité relatifs aux personnes visés aux art. 27 à 48 de la loi du 18 décembre 2020 sur la sécurité de l’information (LSI)[^64],
+  - 2. des mesures de protection au sens de l’art. 2, al. 2, let. b, LMSI[^65];
 - j. l’Office fédéral de l’aviation civile;
 - k. les autorités compétentes en matière d’acquisition de terrains par des personnes résidant à l’étranger;
 - l. les organisations non étatiques qui œuvrent notamment en faveur de la lutte contre l’exploitation sexuelle à des fins commerciales, dans la mesure où il s’agit de prévenir et d’identifier des formes spécifiques de criminalité;
@@ -315,17 +318,17 @@ Si cela lui est nécessaire pour obtenir les renseignements dont elle a besoin e
 
 <sup>2</sup>
 
-Fedpol peut en outre communiquer, sur demande, des données personnelles enregistrées dans le SNE aux autorités suivantes, pour autant qu’elles en aient besoin dans l’accomplissement de leurs tâches légales:[^65]
+La PJF peut en outre communiquer, sur demande, des données personnelles enregistrées dans le SNE aux autorités suivantes, pour autant qu’elles en aient besoin dans l’accomplissement de leurs tâches légales:[^66]
 
-- a.[^66] les autorités d’autres États exerçant des fonctions de poursuite pénale, pour leurs enquêtes de police judiciaire, conformément à l’art. 13, al. 2, LOC;
-- b.[^67] les tribunaux internationaux ainsi que les organisations internationales exerçant des fonctions de poursuite pénale et de police (notamment Europol et Interpol), pour le traitement d’affaires déterminées, conformément à l’art. 13, al. 2, LOC;
+- a.[^67] les autorités d’autres États exerçant des fonctions de poursuite pénale, pour leurs enquêtes de police judiciaire, conformément à l’art. 13, al. 2, LOC;
+- b.[^68] les tribunaux internationaux ainsi que les organisations internationales exerçant des fonctions de poursuite pénale et de police (notamment Europol et Interpol), pour le traitement d’affaires déterminées, conformément à l’art. 13, al. 2, LOC;
 - c. les autorités financières de la Confédération et des cantons, pour leurs enquêtes de police judiciaire dans le domaine fiscal;
 - d. l’Administration fédérale des finances, dans le cadre des procédures pénales administratives qu’elle mène;
-- e.[^68] l’Autorité fédérale de surveillance des marchés financiers, pour l’assister dans son activité de surveillance dans le cadre de la loi sur les marchés financiers conformément à l’art. 1, al. 1, de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^69], s’il s’agit d’informations fiables qui sont nécessaires à une procédure ou susceptibles d’entraîner l’ouverture d’une procédure;
-- f.[^70] …
+- e.[^69] l’Autorité fédérale de surveillance des marchés financiers, pour l’assister dans son activité de surveillance dans le cadre de la loi sur les marchés financiers conformément à l’art. 1, al. 1, de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^70], s’il s’agit d’informations fiables qui sont nécessaires à une procédure ou susceptibles d’entraîner l’ouverture d’une procédure;
+- f.[^71] …
 - g. la Commission fédérale des maisons de jeu, pour l’assister dans son activité de surveillance découlant de la législation sur les jeux de hasard;
-- h.[^71] les autorités fédérales chargées des contrôles de sécurité relatifs à des personnes et des mesures de protection au sens de l’art. 2, al. 2, let. a et b, LMSI pour leurs investigations, s’il s’agit d’informations fiables;
-- i.[^72] les services de police cantonaux chargés des vérifications d’antécédents en vertu de l’art. 108*b*ss de la loi fédérale du 21 décembre 1948 sur l’aviation[^73] pour leurs investigations, pour autant qu’il s’agisse de données provenant du système d’appui aux enquêtes de police judiciaire.
+- h.[^72] les autorités fédérales chargées des contrôles de sécurité relatifs aux personnes visés aux art. 27 à 48 LSI ou des mesures de protection au sens de l’art. 2, al. 2, let. b, LMSI;
+- i.[^73] les services de police cantonaux chargés des vérifications d’antécédents en vertu de l’art. 108*b*ss de la loi fédérale du 21 décembre 1948 sur l’aviation[^74] pour leurs investigations, pour autant qu’il s’agisse de données provenant du système d’appui aux enquêtes de police judiciaire.
 
 <sup>3</sup> Toutes les données personnelles sont communiquées sur requête aux autorités de surveillance de la Confédération et des cantons, ainsi qu’au Préposé fédéral à la protection des données et à la transparence, pour l’exercice de leurs fonctions de contrôle.
 
@@ -343,64 +346,64 @@ Fedpol peut en outre communiquer, sur demande, des données personnelles enregis
 
 ###### Art. 21 Traitement de données dans des systèmes d’analyse externes
 
-<sup>1</sup> Les données du SNE peuvent être copiées et traitées dans un système externe dédié à l’analyse pour que des spécialistes de la PJF et des services cantonaux chargés de tâches de police criminelle puissent exécuter un mandat d’analyse dont le contenu et la durée sont définis.[^74]
+<sup>1</sup> Les données du SNE peuvent être copiées et traitées dans un système externe dédié à l’analyse pour que des spécialistes de la PJF et des services cantonaux chargés de tâches de police criminelle puissent exécuter un mandat d’analyse dont le contenu et la durée sont définis.[^75]
 
-<sup>2</sup> Le contenu et la durée du mandat sont définis par la direction de la Division Analyse criminelle.[^75]
+<sup>2</sup> Le contenu et la durée du mandat sont définis par la direction de la Division Analyse criminelle.[^76]
 
 <sup>3</sup> Fedpol précise les modalités dans le règlement sur le traitement des données.
 
 ###### Art. 22 Durée de conservation
 
-<sup>1</sup> La durée de conservation de chaque bloc de données contenu dans le SNE échoit dix ans après la saisie de la dernière donnée.[^76]
+<sup>1</sup> La durée de conservation de chaque bloc de données contenu dans le SNE échoit dix ans après la saisie de la dernière donnée.[^77]
 
-<sup>2</sup> …[^77]
+<sup>2</sup> …[^78]
 
 <sup>3</sup> Un effacement selon les dispositions des art. 15 et 16 demeure réservé.
 
-<sup>4</sup> Les données enregistrées dans les sous-catégories liées à la coopération avec Europol sont effacées conformément à l’art. 9, ch. 8, de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^78].
+<sup>4</sup> Les données enregistrées dans les sous-catégories liées à la coopération avec Europol sont effacées conformément à l’art. 9, ch. 8, de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^79].
 
-<sup>5</sup> Les données enregistrées dans les sous-catégories et qui ont été transmises à titre d’informations complémentaires dans le cadre de la coopération avec d’autres États Schengen sont effacées conformément à l’art. 45 de l’ordonnance N-SIS du 7 mai 2008[^79].
+<sup>5</sup> Les données enregistrées dans les sous-catégories et qui ont été transmises à titre d’informations complémentaires dans le cadre de la coopération avec d’autres États Schengen sont effacées conformément à l’art. 45 de l’ordonnance N-SIS du 7 mai 2008[^80].
 
 <sup>6</sup> Les données des sous-catégories «Gestion des affaires et des dossiers» et «Rapports de police» qui ne sont pas mises en relation avec d’autres sous-systèmes ou sous-catégories sont effacées trois ans après la saisie.
 
 <sup>7</sup> Les données des sous-catégories visées à l’art. 5, let. i et j, qui ne sont pas mises en relation avec d’autres sous-systèmes ou sous-catégories sont effacées dix ans après la saisie.
 
-<sup>8</sup> Les données relatives à des infractions imprescriptibles demeurent réservées concernant ces délais d’effacement. Elles sont effacées après 80 ans.[^80]
+<sup>8</sup> Les données relatives à des infractions imprescriptibles demeurent réservées concernant ces délais d’effacement. Elles sont effacées après 80 ans.[^81]
 
-###### Art. 23[^81] Communication de l’effacement des données
+###### Art. 23[^82] Communication de l’effacement des données
 
 En cas d’effacement de données dans le SNE, le Service de surveillance de fedpol peut informer à l’avance le service ayant effectué la saisie.
 
 ###### Art. 24 Archivage
 
-<sup>1</sup> Conformément à l’art. 38 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^82], la remise de données du système d’information aux Archives fédérales est régie par la loi fédérale du 26 juin 1998 sur l’archivage[^83].[^84]
+<sup>1</sup> Conformément à l’art. 38 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^83], la remise de données du système d’information aux Archives fédérales est régie par la loi fédérale du 26 juin 1998 sur l’archivage[^84].[^85]
 
-<sup>2</sup> et <sup>3</sup> …[^85]
+<sup>2</sup> et <sup>3</sup> …[^86]
 
 # Section 5 Protection et sécurité des données
 
-###### Art. 25[^86] Droit d’accès des personnes concernées
+###### Art. 25[^87] Droit d’accès des personnes concernées
 
 <sup>1</sup>
 
 Toute demande de renseignements concernant le SNE est régie par:
 
 - a. l’art. 8 LSIP pour les données visées à l’art. 3, al. 1 et 2, let. a;
-- b. l’art. 8 LSIP pour les données traitées dans le cadre de la coopération avec Europol; la consultation de la partie qui transmet les données demandée par l’art. 7, al. 5, de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^87] a lieu dans le cadre de la vérification exercée en vertu de l’art. 8, al. 1, let. a, LSIP;
+- b. l’art. 8 LSIP pour les données traitées dans le cadre de la coopération avec Europol; la consultation de la partie qui transmet les données demandée par l’art. 7, al. 5, de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^88] a lieu dans le cadre de la vérification exercée en vertu de l’art. 8, al. 1, let. a, LSIP;
 - c. le droit cantonal pour les données visées à l’art. 3, al. 4.
 
 <sup>2</sup> Pour les données visées à l’art. 3, al. 1, qui sont traitées après que la procédure pénale est ouverte, le droit d’accès est régi par l’art. 7, al. 4, LSIP.
 
-###### Art. 26[^88] Sécurité des données
+###### Art. 26[^89] Sécurité des données
 
 La sécurité des données est garantie par:
 
-- a.[^89] l’ordonnance du 31 août 2022 sur la protection des données (OPDo)[^90];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^91].
+- a.[^90] l’ordonnance du 31 août 2022 sur la protection des données (OPDo)[^91];
+- b.[^92] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information (OSI)[^93].
 
 ###### Art. 27 Journalisation
 
-<sup>1</sup> Tout traitement de données figurant dans le SNE est consigné dans un procès-verbal. Les procès-verbaux de journalisation sont conservés durant un an, séparément du système dans lequel les données personnelles sont traitées.[^92]
+<sup>1</sup> Tout traitement de données figurant dans le SNE est consigné dans un procès-verbal. Les procès-verbaux de journalisation sont conservés durant un an, séparément du système dans lequel les données personnelles sont traitées.[^94]
 
 <sup>2</sup> Le DFJP précise, dans une directive, les modalités régissant l’évaluation de la journalisation du traitement des données.
 
@@ -421,7 +424,7 @@ Les cantons assument:
 
 <sup>2</sup> Fedpol règle les détails dans le règlement sur le traitement des données.
 
-# Section 5a[^93] Plates-formes d’évaluation
+# Section 5a[^95] Plates-formes d’évaluation
 
 ###### Art. 29a Enregistrement des données
 
@@ -455,7 +458,7 @@ Outre les plates-formes d’évaluation, aucun moyen informatique de police ne p
 
 Les services suivants peuvent, pour autant que cela soit nécessaire à l’accomplissement de leurs tâches légales, consulter en ligne les données de la plate-forme d’évaluation globale ou détaillée qu’ils ont traitées eux-mêmes ou qui ont été traitées sur leur mandat:
 
-- a. les services compétents de fedpol, pour accomplir leurs tâches conformément à la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d’autres États[^94], au code de procédure pénale (CPP)[^95], à la loi du 20 mars 1981 sur l’entraide pénale internationale[^96] et à l’ordonnance du 17 novembre 1999 sur l’organisation du Département fédéral de justice et police[^97];
+- a. les services compétents de fedpol, pour accomplir leurs tâches conformément à la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d’autres États[^96], au code de procédure pénale (CPP)[^97], à la loi du 20 mars 1981 sur l’entraide pénale internationale[^98] et à l’ordonnance du 17 novembre 1999 sur l’organisation du Département fédéral de justice et police[^99];
 - b. les services compétents de l’Office fédéral de la justice, pour accomplir leurs tâches conformément à la loi sur l’entraide pénale internationale et à l’ordonnance sur l’organisation du Département fédéral de justice et police;
 - c. les services compétents du Ministère public de la Confédération, pour accomplir leurs tâches conformément au CPP;
 - d. les services de fedpol chargés de tâches découlant du droit sur la protection des données, pour accomplir leurs tâches;
@@ -480,7 +483,7 @@ Les données personnelles enregistrées sur les plates-formes d’évaluation pe
 
 <sup>1</sup> L’utilisation des plates-formes d’évaluation est consignée dans un procès-verbal.
 
-<sup>2</sup> Les procès-verbaux de journalisation sont conservés durant un an, séparément du système dans lequel les données personnelles sont traitées.[^98]
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés durant un an, séparément du système dans lequel les données personnelles sont traitées.[^100]
 
 ###### Art. 29j Durée de conservation et effacement des données
 
@@ -491,51 +494,51 @@ Les données personnelles enregistrées sur les plates-formes d’évaluation pe
 Si les données ont été versées au dossier d’une procédure pénale, elles sont effacées sur les plates-formes d’évaluation:
 
 - a. au moment où le jugement exécutoire est transmis;
-- b. au moment du classement de la procédure, dans la mesure où il n’a pas eu lieu en application de l’art. 319, al. 1, let. a ou c, CPP[^99];
+- b. au moment du classement de la procédure, dans la mesure où il n’a pas eu lieu en application de l’art. 319, al. 1, let. a ou c, CPP[^101];
 - c. après l’expiration du délai de prescription de l’action pénale.
 
 <sup>3</sup> Si les données ont été versées au dossier d’une procédure d’entraide judiciaire internationale, les données sont automatiquement effacées sur les plates-formes d’évaluation cinq ans après l’entrée en force d’une décision de clôture, pour autant que l’autorité d’exécution ou de surveillance ne s’y soit pas opposée. L’autorité d’exécution ou de surveillance peut,après entente avec l’État requérant l’entraide judiciaire, prolonger le délai d’effacement, qui ne doit cependant pas dépasser le délai de prescription de l’action pénale.
 
 ###### Art. 29k Consultation des dossiers
 
-La direction de la procédure ou l’autorité d’exécution ou de surveillance répond aux demandes de renseignements quant aux données traitées et conservées sur les plates-formes d’évaluation pour le système d’appui aux enquêtes de police judiciaire de la Confédération visé à l’art. 10 LSIP. Les restrictions sont régies par le CPP[^100].
+La direction de la procédure ou l’autorité d’exécution ou de surveillance répond aux demandes de renseignements quant aux données traitées et conservées sur les plates-formes d’évaluation pour le système d’appui aux enquêtes de police judiciaire de la Confédération visé à l’art. 10 LSIP. Les restrictions sont régies par le CPP[^102].
 
-###### Art. 29l Droit d’accès[^101]
+###### Art. 29l Droit d’accès[^103]
 
-<sup>1</sup> Fedpol répond aux demandes de renseignements quant aux données enregistrées sur les plates-formes d’évaluation pour le système de traitement des données relatives aux infractions fédérales visé à l’art. 11 LSIP. Les restrictions sont régies par l’art. 26 LPD[^102].[^103]
+<sup>1</sup> Fedpol répond aux demandes de renseignements quant aux données enregistrées sur les plates-formes d’évaluation pour le système de traitement des données relatives aux infractions fédérales visé à l’art. 11 LSIP. Les restrictions sont régies par l’art. 26 LPD[^104].[^105]
 
 <sup>2</sup> Pour des raisons de sécurité des informations, le droit de consulter sur place les données des plates-formes d’évaluation n’est pas accordé.
 
 ###### Art. 29m Archivage des données
 
-Les données traitées sur les plates-formes d’évaluation visées à l’art. 10 LSIP sont, lorsqu’elles ne sont plus nécessaires ou avant qu’elles ne doivent être effacées, proposées aux Archives fédérales conformément à la loi fédérale du 26 juin 1998 sur l’archivage[^104].
+Les données traitées sur les plates-formes d’évaluation visées à l’art. 10 LSIP sont, lorsqu’elles ne sont plus nécessaires ou avant qu’elles ne doivent être effacées, proposées aux Archives fédérales conformément à la loi fédérale du 26 juin 1998 sur l’archivage[^106].
 
 ###### Art. 29n Sécurité des données
 
 <sup>1</sup>
 
-La garantie de la sécurité des données est régie par:
+La sécurité des données est garantie par:[^107]
 
-- a.[^105] l’OPDo[^106];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^107].[^108]
+- a.[^108] l’OPDo[^109];
+- b.[^110] l’OSI[^111].
 
 <sup>2</sup> Fedpol prend les autres mesures nécessaires afin d’empêcher les tiers non autorisés d’accéder aux données.
 
-# Section 5b[^109] Index des données sur le terrorisme[^110]
+# Section 5b[^112] Index des données sur le terrorisme[^113]
 
 ###### Art. 29o Autorité responsable
 
 Fedpol est responsable de l’exploitation technique, de la maintenance et du développement de l’index des données sur le terrorisme.
 
-###### Art. 29p[^111]
+###### Art. 29p[^114]
 
-###### Art. 29q[^112] Comparaison d’informations
+###### Art. 29q[^115] Comparaison d’informations
 
 Fedpol utilise des technologies de pointe pour la comparaison d’informations en vertu de l’art. 17*a*, al. 2, LSIP. Il s’assure qu’aucune donnée personnelle n’est traitée illicitement.
 
 ###### Art. 29r Utilisation et accès dans des cas d’espèce
 
-<sup>1</sup> L’index des données sur le terrorisme est utilisé par les services compétents de fedpol chargés de la gestion du Bureau central national d’Interpol conformément à l’ordonnance du 21 juin 2013 concernant le Bureau central national Interpol Bern[^113].
+<sup>1</sup> L’index des données sur le terrorisme est utilisé par les services compétents de fedpol chargés de la gestion du Bureau central national d’Interpol conformément à l’ordonnance du 21 juin 2013 concernant le Bureau central national Interpol Bern[^116].
 
 <sup>2</sup>
 
@@ -544,32 +547,32 @@ Peuvent aussi y avoir accès:
 - a. les services de fedpol chargés de tâches découlant du droit sur la protection des données, pour accomplir leurs tâches;
 - b. les services de l’administration fédérale chargés de tâches techniques, pour accomplir leurs tâches.
 
-###### Art. 29s[^114]
+###### Art. 29s[^117]
 
 ###### Art. 29t Journalisation des consultations
 
 <sup>1</sup> L’utilisation de l’index des données sur le terrorisme est consignée dans un procès-verbal.
 
-<sup>2</sup> Les procès-verbaux de journalisation sont conservés durant un an, séparément du système dans lequel les données personnelles sont traitées.[^115]
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés durant un an, séparément du système dans lequel les données personnelles sont traitées.[^118]
 
 ###### Art. 29u Mise à jour des données
 
 Les données enregistrées dans l’index des données sur le terrorisme sont effacées à chaque mise à jour.
 
-###### Art. 29v Droit d’accès[^116]
+###### Art. 29v Droit d’accès[^119]
 
-<sup>1</sup> Fedpol répond aux demandes de renseignements quant aux données comparées au moyen de l’index des données sur le terrorisme. Les restrictions sont régies par l’art. 26 LPD[^117].[^118]
+<sup>1</sup> Fedpol répond aux demandes de renseignements quant aux données comparées au moyen de l’index des données sur le terrorisme. Les restrictions sont régies par l’art. 26 LPD[^120].[^121]
 
-<sup>2</sup> Le droit de consulter sur place les données de l’index des données sur le terrorisme n’est pas accordé.[^119]
+<sup>2</sup> Le droit de consulter sur place les données de l’index des données sur le terrorisme n’est pas accordé.[^122]
 
 ###### Art. 29w Sécurité des données
 
 <sup>1</sup>
 
-La garantie de la sécurité des données est régie par:
+La sécurité des données est garantie par:[^123]
 
-- a.[^120] l’OPDo[^121];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^122].[^123]
+- a.[^124] l’OPDo[^125];
+- b.[^126] l’OSI[^127].
 
 <sup>2</sup> Fedpol prend les autres mesures nécessaires afin d’empêcher les tiers non autorisés d’accéder aux données.
 
@@ -577,7 +580,7 @@ La garantie de la sécurité des données est régie par:
 
 ###### Art. 30 Abrogation du droit en vigueur
 
-L’ordonnance JANUS du 30 novembre 2001[^124] est abrogée.
+L’ordonnance JANUS du 30 novembre 2001[^128] est abrogée.
 
 ###### Art. 31 Entrée en vigueur
 
@@ -2130,65 +2133,69 @@ Annexe 2
 [^60]: Nouvelle teneur selon l’annexe 2 ch. II 41 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^61]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte. Précédemment: la Commission fédérale des banques.
 [^62]: Abrogée par le ch. I de l’O du 16 août 2023, avec effet au 1er sept. 2023 (RO 2023 464).
-[^63]: Nouvelle teneur selon le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
-[^64]: RS 120
-[^65]: Nouvelle teneur selon le ch. I de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
-[^66]: Nouvelle teneur selon le ch. I de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
+[^63]: Nouvelle teneur selon l’annexe 8 ch. II 3 de l’O du 8 nov. 2023 sur les contrôles de sécurité relatifs aux personnes, en vigueur depuis le 1er janv. 2024 (RO 2023 736).
+[^64]: RS 128
+[^65]: RS 120
+[^66]: Nouvelle teneur selon l’annexe 8 ch. II 3 de l’O du 8 nov. 2023 sur les contrôles de sécurité relatifs aux personnes, en vigueur depuis le 1er janv. 2024 (RO 2023 736).
 [^67]: Nouvelle teneur selon le ch. I de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
-[^68]: Nouvelle teneur selon l’annexe 1 ch. 5 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
-[^69]: RS 956.1
-[^70]: Abrogée par l’annexe 1 ch. 5 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
-[^71]: Nouvelle teneur selon le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
-[^72]: Introduite par le ch. I de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
-[^73]: RS 748.0
-[^74]: Nouvelle teneur selon le ch. I de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
+[^68]: Nouvelle teneur selon le ch. I de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
+[^69]: Nouvelle teneur selon l’annexe 1 ch. 5 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
+[^70]: RS 956.1
+[^71]: Abrogée par l’annexe 1 ch. 5 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
+[^72]: Nouvelle teneur selon l’annexe 8 ch. II 3 de l’O du 8 nov. 2023 sur les contrôles de sécurité relatifs aux personnes, en vigueur depuis le 1er janv. 2024 (RO 2023 736).
+[^73]: Introduite par le ch. I de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
+[^74]: RS 748.0
 [^75]: Nouvelle teneur selon le ch. I de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
 [^76]: Nouvelle teneur selon le ch. I de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
-[^77]: Abrogé par le ch. I de l’O du 16 août 2023, avec effet au 1er sept. 2023 (RO 2023 464).
-[^78]: RS 0.362.2
-[^79]: RS 362.0
-[^80]: Introduit par le ch. I de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
-[^81]: Nouvelle teneur selon le ch. I de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
-[^82]: RS 235.1
-[^83]: RS 152.1
-[^84]: Nouvelle teneur selon l’annexe 2 ch. II 41 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^85]: Abrogés par le ch. I de l’O du 16 août 2023, avec effet au 1er sept. 2023 (RO 2023 464).
-[^86]: Nouvelle teneur selon le ch. I de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
-[^87]: RS 0.362.2
-[^88]: Nouvelle teneur selon l’annexe ch. 17 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^89]: Nouvelle teneur selon l’annexe 2 ch. II 41 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^90]: RS 235.11
-[^91]: RS 120.73
-[^92]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 41 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^93]: Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015 (RO 2015 269).
-[^94]: RS 360
-[^95]: RS 312.0
-[^96]: RS 351.1
-[^97]: RS 172.213.1
-[^98]: Nouvelle teneur selon l’annexe 2 ch. II 41 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^99]: RS 312.0
-[^100]: RS 312.0
-[^101]: Nouvelle teneur selon le ch. I de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
-[^102]: RS 235.1
-[^103]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 41 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^104]: RS 152.1
-[^105]: Nouvelle teneur selon l’annexe 2 ch. II 41 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^106]: RS 235.11
-[^107]: RS 120.73
-[^108]: Nouvelle teneur selon l’annexe ch. 17 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^109]: Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015 (RO 2015 269).
-[^110]: Nouvelle expression selon le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301). Il a été tenu compte de cette mod. dans tout le texte.
-[^111]: Abrogé par le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, avec effet au 1er juin 2022 (RO 2022 301).
-[^112]: Nouvelle teneur selon le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
-[^113]: RS 366.1
+[^77]: Nouvelle teneur selon le ch. I de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
+[^78]: Abrogé par le ch. I de l’O du 16 août 2023, avec effet au 1er sept. 2023 (RO 2023 464).
+[^79]: RS 0.362.2
+[^80]: RS 362.0
+[^81]: Introduit par le ch. I de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
+[^82]: Nouvelle teneur selon le ch. I de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
+[^83]: RS 235.1
+[^84]: RS 152.1
+[^85]: Nouvelle teneur selon l’annexe 2 ch. II 41 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^86]: Abrogés par le ch. I de l’O du 16 août 2023, avec effet au 1er sept. 2023 (RO 2023 464).
+[^87]: Nouvelle teneur selon le ch. I de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
+[^88]: RS 0.362.2
+[^89]: Nouvelle teneur selon l’annexe ch. 17 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^90]: Nouvelle teneur selon l’annexe 2 ch. II 41 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^91]: RS 235.11
+[^92]: Nouvelle teneur selon l’annexe 2 ch. II 17 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^93]: RS 128.1
+[^94]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 41 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^95]: Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015 (RO 2015 269).
+[^96]: RS 360
+[^97]: RS 312.0
+[^98]: RS 351.1
+[^99]: RS 172.213.1
+[^100]: Nouvelle teneur selon l’annexe 2 ch. II 41 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^101]: RS 312.0
+[^102]: RS 312.0
+[^103]: Nouvelle teneur selon le ch. I de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
+[^104]: RS 235.1
+[^105]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 41 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^106]: RS 152.1
+[^107]: Nouvelle teneur selon l’annexe 2 ch. II 17 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^108]: Nouvelle teneur selon l’annexe 2 ch. II 41 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^109]: RS 235.11
+[^110]: Nouvelle teneur selon l’annexe 2 ch. II 17 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^111]: RS 128.1
+[^112]: Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015 (RO 2015 269).
+[^113]: Nouvelle expression selon le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301). Il a été tenu compte de cette mod. dans tout le texte.
 [^114]: Abrogé par le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, avec effet au 1er juin 2022 (RO 2022 301).
-[^115]: Nouvelle teneur selon l’annexe 2 ch. II 41 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^116]: Nouvelle teneur selon le ch. I de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
-[^117]: RS 235.1
-[^118]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 41 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^119]: Nouvelle teneur selon le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
-[^120]: Nouvelle teneur selon l’annexe 2 ch. II 41 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^121]: RS 235.11
-[^122]: RS 120.73
-[^123]: Nouvelle teneur selon l’annexe ch. 17 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^124]: [RO 2002 96; 2006 941; 2007 6707]
+[^115]: Nouvelle teneur selon le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
+[^116]: RS 366.1
+[^117]: Abrogé par le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, avec effet au 1er juin 2022 (RO 2022 301).
+[^118]: Nouvelle teneur selon l’annexe 2 ch. II 41 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^119]: Nouvelle teneur selon le ch. I de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
+[^120]: RS 235.1
+[^121]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 41 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^122]: Nouvelle teneur selon le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
+[^123]: Nouvelle teneur selon l’annexe 2 ch. II 17 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^124]: Nouvelle teneur selon l’annexe 2 ch. II 41 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^125]: RS 235.11
+[^126]: Nouvelle teneur selon l’annexe 2 ch. II 17 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^127]: RS 128.1
+[^128]: [RO 2002 96; 2006 941; 2007 6707]

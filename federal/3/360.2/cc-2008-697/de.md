@@ -4,8 +4,8 @@ sr: "360.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/697"
 title: "Verordnung vom 15. Oktober 2008 über das Nationale Ermittlungssystem (NES-Verordnung)"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2008-697-20230901-de-xml-9.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2008-697-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das Nationale Ermittlungssystem[^1]
 
 (NES[^2]-Verordnung)
 
-vom 15. Oktober 2008 (Stand am 1. September 2023)
+vom 15. Oktober 2008 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -307,7 +307,10 @@ Die BKP kann, soweit dies zur Erlangung der von ihr benötigten Auskünfte und z
 - f.[^61] …
 - g. der Eidgenössischen Spielbankenkommission;
 - h. dem Staatssekretariat für Wirtschaft;
-- i.[^62] Bundesbehörden, die mit Personensicherheitsüberprüfungen und Schutzmassnahmen im Sinne von Artikel 2 Absatz 2 Buchstaben a und b BWIS[^63] betraut sind;
+- i.[^62]
+  Bundesbehörden, die betraut sind mit:
+  - 1. Personensicherheitsüberprüfungen nach den Artikeln 27–48 des Informationssicherheitsgesetzes (ISG) vom 18. Dezember 2020[^63],
+  - 2. Schutzmassnahmen im Sinne von Artikel 2 Absatz 2 Buchstabe b BWIS[^64];
 - j. dem Bundesamt für Zivilluftfahrt;
 - k. den Behörden, welche zuständig sind für den Erwerb von Grundstücken durch Personen im Ausland;
 - l. nichtstaatlichen Organisationen, namentlich solchen, die sich für die Bekämpfung der kommerziellen sexuellen Ausbeutung einsetzen, soweit es um die Verhinderung und Aufdeckung spezieller Kriminalitätsformen geht;
@@ -317,15 +320,15 @@ Die BKP kann, soweit dies zur Erlangung der von ihr benötigten Auskünfte und z
 
 Darüber hinaus kann die BKP im NES gespeicherte Personendaten folgenden Behörden auf Anfrage bekannt geben, soweit die Daten zur Erfüllung der gesetzlichen Aufgabe der anfragenden Behörde erforderlich sind:
 
-- a.[^64] den Behörden anderer Länder, die Strafverfolgungsfunktionen wahrnehmen, für deren gerichtspolizeiliche Ermittlungen: nach Massgabe von Artikel 13 Absatz 2 ZentG;
-- b.[^65] den internationalen Gerichten sowie den internationalen Organisationen, welche Strafverfolgungs- und Polizeiaufgaben wahrnehmen (namentlich Europol und Interpol), für die Bearbeitung konkreter Fälle: nach Massgabe von Artikel 13 Absatz 2 ZentG;
+- a.[^65] den Behörden anderer Länder, die Strafverfolgungsfunktionen wahrnehmen, für deren gerichtspolizeiliche Ermittlungen: nach Massgabe von Artikel 13 Absatz 2 ZentG;
+- b.[^66] den internationalen Gerichten sowie den internationalen Organisationen, welche Strafverfolgungs- und Polizeiaufgaben wahrnehmen (namentlich Europol und Interpol), für die Bearbeitung konkreter Fälle: nach Massgabe von Artikel 13 Absatz 2 ZentG;
 - c. den Finanzbehörden des Bundes und der Kantone für deren gerichtspolizeiliche Ermittlungen im Fiskalbereich;
 - d. der Eidgenössischen Finanzverwaltung für deren verwaltungsstrafrechtliche Verfahren;
-- e.[^66] der Eidgenössischen Finanzmarktaufsicht zur Unterstützung von deren Aufsichtstätigkeit im Rahmen der Finanzmarktgesetze gemäss Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^67], soweit es sich um gesicherte Informationen handelt, die für ein Verfahren benötigt werden oder ein solches in Gang setzen können;
-- f.[^68] …
+- e.[^67] der Eidgenössischen Finanzmarktaufsicht zur Unterstützung von deren Aufsichtstätigkeit im Rahmen der Finanzmarktgesetze gemäss Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^68], soweit es sich um gesicherte Informationen handelt, die für ein Verfahren benötigt werden oder ein solches in Gang setzen können;
+- f.[^69] …
 - g. der Eidgenössischen Spielbankenkommission zur Unterstützung derer Aufsichtstätigkeit im Rahmen der Glücksspielgesetzgebung;
-- h.[^69] den mit Personensicherheitsüberprüfungen und Schutzmassnahmen im Sinne von Artikel 2 Absatz 2 Buchstaben a und b BWIS betrauten Bundesbehörden für deren Abklärungen, soweit es sich um gesicherte Informationen handelt;
-- i.[^70] den mit Zuverlässigkeitsüberprüfungen im Sinne von Artikel 108*b* ff. des Luftfahrtgesetzes vom 21. Dezember 1948[^71] betrauten kantonalen Polizeistellen für deren Abklärungen, soweit es sich um Daten aus dem System zur Unterstützung gerichtspolizeilicher Ermittlungen des Bundes handelt.
+- h.[^70] Bundesbehörden, die mit Personensicherheitsüberprüfungen nach den Artikeln 27–48 ISG oder Schutzmassnahmen im Sinne von Artikel 2 Absatz 2 Buchstabe b BWIS betraut sind;
+- i.[^71] den mit Zuverlässigkeitsüberprüfungen im Sinne von Artikel 108*b* ff. des Luftfahrtgesetzes vom 21. Dezember 1948[^72] betrauten kantonalen Polizeistellen für deren Abklärungen, soweit es sich um Daten aus dem System zur Unterstützung gerichtspolizeilicher Ermittlungen des Bundes handelt.
 
 <sup>3</sup> Zur Erfüllung ihrer Kontrollfunktionen werden den Aufsichtsbehörden des Bundes und der Kantone sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten auf Verlangen alle Personendaten bekannt gegeben.
 
@@ -343,66 +346,66 @@ Darüber hinaus kann die BKP im NES gespeicherte Personendaten folgenden Behörd
 
 ###### Art. 21 Bearbeitung von Daten in externen Analysesystemen
 
-<sup>1</sup> Daten aus dem NES dürfen in ein externes Analysesystem überführt und dort von Spezialistinnen und Spezialisten der BKP und der kantonalen Dienste mit kriminalpolizeilichen Aufgaben zur Durchführung eines nach Inhalt und Dauer festgelegten Analyseauftrages bearbeitet werden.[^72]
+<sup>1</sup> Daten aus dem NES dürfen in ein externes Analysesystem überführt und dort von Spezialistinnen und Spezialisten der BKP und der kantonalen Dienste mit kriminalpolizeilichen Aufgaben zur Durchführung eines nach Inhalt und Dauer festgelegten Analyseauftrages bearbeitet werden.[^73]
 
-<sup>2</sup> Der Auftrag ist inhaltlich und zeitlich von der Leitung der Abteilung Kriminalanalyse festzulegen.[^73]
+<sup>2</sup> Der Auftrag ist inhaltlich und zeitlich von der Leitung der Abteilung Kriminalanalyse festzulegen.[^74]
 
 <sup>3</sup> Fedpol regelt die Einzelheiten im Bearbeitungsreglement.
 
 ###### Art. 22 Aufbewahrungsdauer
 
-<sup>1</sup> Die Aufbewahrungsdauer für jeden im NES registrierten Datenblock endet zehn Jahre nach der Erfassung des letzten Eintrags.[^74]
+<sup>1</sup> Die Aufbewahrungsdauer für jeden im NES registrierten Datenblock endet zehn Jahre nach der Erfassung des letzten Eintrags.[^75]
 
-<sup>2</sup> …[^75]
+<sup>2</sup> …[^76]
 
 <sup>3</sup> Die Löschung nach den Artikeln 15 und 16 bleibt vorbehalten.
 
-<sup>4</sup> Die in den Unterkategorien gespeicherten Daten, die einen Bezug aufweisen zur Zusammenarbeit mit Europol, werden entsprechend Artikel 9 Ziffer 8 des Abkommen vom 24. September 2004[^76] zwischen der Schweiz und dem Europäischen Polizeiamt gelöscht.
+<sup>4</sup> Die in den Unterkategorien gespeicherten Daten, die einen Bezug aufweisen zur Zusammenarbeit mit Europol, werden entsprechend Artikel 9 Ziffer 8 des Abkommen vom 24. September 2004[^77] zwischen der Schweiz und dem Europäischen Polizeiamt gelöscht.
 
-<sup>5</sup> Die in den Unterkategorien gespeicherten Daten, die als Zusatzinformation im Rahmen der Zusammenarbeit mit anderen Schengen-Staaten übermittelt wurden, werden gemäss Artikel 45 der N-SIS Verordnung vom 7. Mai 2008[^77] gelöscht.
+<sup>5</sup> Die in den Unterkategorien gespeicherten Daten, die als Zusatzinformation im Rahmen der Zusammenarbeit mit anderen Schengen-Staaten übermittelt wurden, werden gemäss Artikel 45 der N-SIS Verordnung vom 7. Mai 2008[^78] gelöscht.
 
 <sup>6</sup> Daten der Unterkategorien «Geschäfts- und Aktenverwaltung» und «Polizeirapportsystem», die nicht mit anderen Subsystemen oder Unterkategorien verknüpft sind, werden drei Jahre nach deren Erfassung gelöscht.
 
 <sup>7</sup> Daten der Unterkategorien nach Artikel 5 Bst. i und j, die nicht mit anderen Subsystemen oder Unterkategorien verknüpft sind, werden zehn Jahre nach deren Erfassung gelöscht.
 
-<sup>8</sup> Vorbehalten zu diesen Löschfristen bleiben die Daten zu unverjährbaren Straftaten. Sie werden nach 80 Jahren gelöscht.[^78]
+<sup>8</sup> Vorbehalten zu diesen Löschfristen bleiben die Daten zu unverjährbaren Straftaten. Sie werden nach 80 Jahren gelöscht.[^79]
 
-###### Art. 23[^79] Mitteilung der Löschung von Daten
+###### Art. 23[^80] Mitteilung der Löschung von Daten
 
 Die Aufsicht fedpol kann die erfassende Stelle vorgängig über eine Löschung von Daten im NES informieren.
 
 ###### Art. 24 Archivierung
 
-<sup>1</sup> Die Ablieferung von Daten aus dem Informationssystem an das Bundesarchiv richtet sich nach Artikel 38 des Datenschutzgesetzes vom 25. September 2020[^80] (DSG) und nach dem Archivierungsgesetz vom 26. Juni 1998[^81].[^82]
+<sup>1</sup> Die Ablieferung von Daten aus dem Informationssystem an das Bundesarchiv richtet sich nach Artikel 38 des Datenschutzgesetzes vom 25. September 2020[^81] (DSG) und nach dem Archivierungsgesetz vom 26. Juni 1998[^82].[^83]
 
-<sup>2</sup> und <sup>3</sup> …[^83]
+<sup>2</sup> und <sup>3</sup> …[^84]
 
 # 5. Abschnitt: Datenschutz und Datensicherheit
 
-###### Art. 25[^84] Auskunftsrecht von betroffenen Personen
+###### Art. 25[^85] Auskunftsrecht von betroffenen Personen
 
 <sup>1</sup>
 
 Gesuche um Auskunft betreffend NES richten sich:
 
 - a. nach Artikel 8 BPI bei Daten nach Artikel 3 Absätze 1 und 2 Buchstabe a;
-- b. nach Artikel 8 BPI bei Daten, die bei der Zusammenarbeit mit Europol bearbeitet werden; die nach Artikel 7 Absatz 5 des Abkommens vom 24. September 2004[^85] zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt verlangte Konsultation der übermittelnden Partei wird im Rahmen der Prüfung nach Artikel 8 Absatz 1 Buchstabe a BPI durchgeführt;
+- b. nach Artikel 8 BPI bei Daten, die bei der Zusammenarbeit mit Europol bearbeitet werden; die nach Artikel 7 Absatz 5 des Abkommens vom 24. September 2004[^86] zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt verlangte Konsultation der übermittelnden Partei wird im Rahmen der Prüfung nach Artikel 8 Absatz 1 Buchstabe a BPI durchgeführt;
 - c. nach kantonalem Recht bei Daten nach Artikel 3 Absatz 3.
 
 <sup>2</sup> Bei Daten nach Artikel 3 Absatz 1, die nach Eröffnung der Strafverfahren bearbeitet werden, richtet sich das Auskunftsrecht nach Artikel 7 Absatz 4 BPI.
 
-###### Art. 26[^86] Datensicherheit
+###### Art. 26[^87] Datensicherheit
 
 Für die Gewährleistung der Datensicherheit gelten:
 
-- a.[^87] die Datenschutzverordnung vom 31. August 2022[^88] (DSV);
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^89].
+- a.[^88] die Datenschutzverordnung vom 31. August 2022[^89] (DSV);
+- b.[^90] die Informationssicherheitsverordnung vom 8. November 2023[^91] (ISV).
 
 ###### Art. 27 Protokollierung
 
-<sup>1</sup> Jede Bearbeitung von Daten im NES ist in einem Protokoll festzuhalten. Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^90]
+<sup>1</sup> Jede Bearbeitung von Daten im NES ist in einem Protokoll festzuhalten. Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^92]
 
-<sup>2</sup> Das EJPD[^91] erlässt Weisungen über die Auswertung der Protokollierungsdaten.
+<sup>2</sup> Das EJPD[^93] erlässt Weisungen über die Auswertung der Protokollierungsdaten.
 
 ###### Art. 28 Finanzierung
 
@@ -421,7 +424,7 @@ Die Kantone übernehmen:
 
 <sup>2</sup> Fedpol regelt die Einzelheiten im Bearbeitungsreglement.
 
-# 5a. Abschnitt:[^92] Auswertungsplattformen
+# 5a. Abschnitt:[^94] Auswertungsplattformen
 
 ###### Art. 29a Dateneinspeisung
 
@@ -455,7 +458,7 @@ Neben den Auswertungsplattformen dürfen für die Zwecke nach Artikel 29*c* kein
 
 Folgende Stellen haben, soweit es zur Erfüllung ihrer gesetzlichen Aufträge notwendig ist, einen Online-Zugriff auf die von ihnen oder in ihrem Auftrag bearbeiteten Daten der Grob- und der Feinauswertungsplattform:
 
-- a. die zuständigen Stellen von fedpol zur Erfüllung ihrer Aufgaben nach dem ZentG vom 7. Oktober 1994, nach der Strafprozessordnung (StPO)[^93], nach dem Rechtshilfegesetz vom 20. März 1981[^94] und nach der Organisationsverordnung vom 17. November 1999[^95] für das Eidgenössische Justiz- und Polizeidepartement;
+- a. die zuständigen Stellen von fedpol zur Erfüllung ihrer Aufgaben nach dem ZentG vom 7. Oktober 1994, nach der Strafprozessordnung (StPO)[^95], nach dem Rechtshilfegesetz vom 20. März 1981[^96] und nach der Organisationsverordnung vom 17. November 1999[^97] für das Eidgenössische Justiz- und Polizeidepartement;
 - b. die zuständigen Stellen des Bundesamtes für Justiz zur Erfüllung ihrer Aufgaben nach dem Rechtshilfegesetz und der Organisationsverordnung für das Eidgenössische Justiz- und Polizeidepartement;
 - c. die zuständigen Stellen der Bundesanwaltschaft zur Erfüllung ihrer Aufgaben nach der Strafprozessordnung;
 - d. die mit datenschutzrechtlichen Aufgaben betrauten Stellen von fedpol zur Erfüllung ihrer Aufgaben;
@@ -480,7 +483,7 @@ Auf den Auswertungsplattformen gespeicherte Personendaten können auf Anfrage od
 
 <sup>1</sup> Die Benutzung der Auswertungsplattformen ist zu protokollieren.
 
-<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^96]
+<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^98]
 
 ###### Art. 29j Aufbewahrungsdauer und Datenlöschung
 
@@ -491,24 +494,24 @@ Auf den Auswertungsplattformen gespeicherte Personendaten können auf Anfrage od
 Wurden die Daten zu den Akten eines Strafverfahrens genommen, so werden sie auf den Auswertungsplattformen gelöscht:
 
 - a. mit Eingang des rechtskräftigen Urteils;
-- b. mit Einstellung des Verfahrens, soweit diese nicht in Anwendung von Artikel 319 Absatz 1 Buchstabe a oder c StPO[^97] erfolgte;
+- b. mit Einstellung des Verfahrens, soweit diese nicht in Anwendung von Artikel 319 Absatz 1 Buchstabe a oder c StPO[^99] erfolgte;
 - c. mit Ablauf der Verfolgungsverjährung.
 
 <sup>3</sup> Wurden die Daten zu den Akten eines internationalen Rechtshilfeverfahrens genommen, so werden die Daten auf den Auswertungsplattformen ohne Gegenbericht der Vollzugs- oder der Aufsichtsbehörde fünf Jahre nach Eintritt der Rechtskraft einer Schlussverfügung automatisch gelöscht. Die Aufsichts- oder die Vollzugsbehörde kann nach Rücksprache mit dem um Rechtshilfe ersuchenden Staat die Löschfrist verlängern, längstens jedoch bis zur Verfolgungsverjährung.
 
 ###### Art. 29k Akteneinsicht
 
-Die Verfahrensleitung oder die Aufsichts- oder die Vollzugsbehörde erteilt auf Ersuchen Auskunft über Daten, die auf den Auswertungsplattformen für das System zur Unterstützung gerichtspolizeilicher Ermittlungen des Bundes gemäss Artikel 10 BPI bearbeitet und aufbewahrt werden. Die Einschränkungen richten sich nach der StPO[^98].
+Die Verfahrensleitung oder die Aufsichts- oder die Vollzugsbehörde erteilt auf Ersuchen Auskunft über Daten, die auf den Auswertungsplattformen für das System zur Unterstützung gerichtspolizeilicher Ermittlungen des Bundes gemäss Artikel 10 BPI bearbeitet und aufbewahrt werden. Die Einschränkungen richten sich nach der StPO[^100].
 
 ###### Art. 29l Auskunftsrecht
 
-<sup>1</sup> Fedpol erteilt auf Ersuchen Auskunft über Daten, die auf den Auswertungsplattformen für das System Bundesdelikte gemäss Artikel 11 BPI aufbereitet werden. Die Einschränkungen richten sich nach Artikel 26 DSG[^99].[^100]
+<sup>1</sup> Fedpol erteilt auf Ersuchen Auskunft über Daten, die auf den Auswertungsplattformen für das System Bundesdelikte gemäss Artikel 11 BPI aufbereitet werden. Die Einschränkungen richten sich nach Artikel 26 DSG[^101].[^102]
 
 <sup>2</sup> Ein Recht auf Einsicht vor Ort in die Daten der Auswertungsplattformen wird aus Gründen der Informationssicherheit nicht gewährt.
 
 ###### Art. 29m Archivierung der Daten
 
-Die auf den Auswertungsplattformen nach Artikel 10 BPI bearbeiteten Daten werden, wenn sie nicht mehr benötigt werden oder bevor sie gelöscht werden müssen, dem Bundesarchiv gemäss Archivierungsgesetz vom 26. Juni 1998[^101] zur Übernahme angeboten.
+Die auf den Auswertungsplattformen nach Artikel 10 BPI bearbeiteten Daten werden, wenn sie nicht mehr benötigt werden oder bevor sie gelöscht werden müssen, dem Bundesarchiv gemäss Archivierungsgesetz vom 26. Juni 1998[^103] zur Übernahme angeboten.
 
 ###### Art. 29n Datensicherheit
 
@@ -516,26 +519,26 @@ Die auf den Auswertungsplattformen nach Artikel 10 BPI bearbeiteten Daten werden
 
 Für die Gewährleistung der Datensicherheit gelten:
 
-- a.[^102] die DSV[^103];
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^104].[^105]
+- a.[^104] die DSV[^105];
+- b.[^106] die ISV[^107].[^108]
 
 <sup>2</sup> Fedpol trifft die weiteren erforderlichen Massnahmen, um den Zugriff unbefugter Personen auf die Daten zu verhindern.
 
-# 5b. Abschnitt:[^106] Datenindex Terrorismus[^107]
+# 5b. Abschnitt:[^109] Datenindex Terrorismus[^110]
 
 ###### Art. 29o Verantwortliche Behörde
 
 Fedpol ist für den technischen Betrieb, die Wartung und die Weiterentwicklung des Datenindex Terrorismus verantwortlich.
 
-###### Art. 29p[^108]
+###### Art. 29p[^111]
 
-###### Art. 29q[^109] Informationsabgleich
+###### Art. 29q[^112] Informationsabgleich
 
 Für den Informationsabgleich nach Artikel 17*a* Absatz 2 BPI setzt fedpol dem Stand der Technik entsprechende Technologien ein. Es stellt sicher, dass keine Personendaten unrechtmässig bearbeitet werden.
 
 ###### Art. 29r Verwendung und Zugriff im Einzelfall
 
-<sup>1</sup> Der Datenindex Terrorismus wird von den zuständigen Stellen von fedpol verwendet, die für die Führung des Nationalen Zentralbüros Interpol zur Erfüllung der Aufgaben nach der Verordnung vom 21. Juni 2013[^110] über das Nationale Zentralbüro Interpol Bern zuständig sind.
+<sup>1</sup> Der Datenindex Terrorismus wird von den zuständigen Stellen von fedpol verwendet, die für die Führung des Nationalen Zentralbüros Interpol zur Erfüllung der Aufgaben nach der Verordnung vom 21. Juni 2013[^113] über das Nationale Zentralbüro Interpol Bern zuständig sind.
 
 <sup>2</sup>
 
@@ -544,13 +547,13 @@ Zugriff nehmen können zudem:
 - a. die mit datenschutzrechtlichen Aufgaben betrauten Stellen von fedpol zur Erfüllung ihrer Aufgaben;
 - b. die mit technischen Aufgaben betrauten Stellen der Bundesverwaltung zur Erfüllung ihrer Aufgaben.
 
-###### Art. 29s[^111]
+###### Art. 29s[^114]
 
 ###### Art. 29t Protokollierung der Abfragen
 
 <sup>1</sup> Die Benutzung des Datenindex Terrorismus ist zu protokollieren.
 
-<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^112]
+<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^115]
 
 ###### Art. 29u Datenaktualisierung
 
@@ -558,9 +561,9 @@ Die im Datenindex Terrorismus abgelegten Daten werden bei jeder Aktualisierung �
 
 ###### Art. 29v Auskunftsrecht
 
-<sup>1</sup> Fedpol erteilt auf Ersuchen Auskunft über Daten, die im Datenindex Terrorismus abgeglichen werden. Die Einschränkungen richten sich nach Artikel 26 DSG[^113].[^114]
+<sup>1</sup> Fedpol erteilt auf Ersuchen Auskunft über Daten, die im Datenindex Terrorismus abgeglichen werden. Die Einschränkungen richten sich nach Artikel 26 DSG[^116].[^117]
 
-<sup>2</sup> Ein Recht auf Einsicht vor Ort in den Datenindex Terrorismus wird nicht gewährt.[^115]
+<sup>2</sup> Ein Recht auf Einsicht vor Ort in den Datenindex Terrorismus wird nicht gewährt.[^118]
 
 ###### Art. 29w Datensicherheit
 
@@ -568,8 +571,8 @@ Die im Datenindex Terrorismus abgelegten Daten werden bei jeder Aktualisierung �
 
 Für die Gewährleistung der Datensicherheit gelten:
 
-- a.[^116] die DSV[^117];
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^118].[^119]
+- a.[^119] die DSV[^120];
+- b.[^121] die ISV[^122].[^123]
 
 <sup>2</sup> Fedpol trifft die weiteren erforderlichen Massnahmen, um den Zugriff unbefugter Personen auf die Daten zu verhindern.
 
@@ -577,7 +580,7 @@ Für die Gewährleistung der Datensicherheit gelten:
 
 ###### Art. 30 Aufhebung bisherigen Rechts
 
-Die JANUS-Verordnung vom 30. November 2001[^120] wird aufgehoben.
+Die JANUS-Verordnung vom 30. November 2001[^124] wird aufgehoben.
 
 ###### Art. 31 Inkrafttreten
 
@@ -2126,62 +2129,66 @@ Anhang 2
 [^59]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
 [^60]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen. Vormals: Eidgenössische Bankenkommission.
 [^61]: Aufgehoben durch Ziff. I der V vom 16. Aug. 2023, mit Wirkung seit 1. Sept. 2023 (AS 2023 464).
-[^62]: Fassung gemäss Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^63]: SR 120
-[^64]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
+[^62]: Fassung gemäss Anhang 8 Ziff. II 3 der V vom 8. Nov. 2023 über die Personensicherheitsprüfungen, in Kraft seit 1. Jan. 2024 (AS 2023 736).
+[^63]: SR 128
+[^64]: SR 120
 [^65]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
-[^66]: Fassung gemäss Anhang 1 Ziff. 5 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-[^67]: SR 956.1
-[^68]: Aufgehoben durch Anhang 1 Ziff. 5 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
-[^69]: Fassung gemäss Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^70]: Eingefügt durch Ziff. I der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
-[^71]: SR 748.0
-[^72]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
+[^66]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
+[^67]: Fassung gemäss Anhang 1 Ziff. 5 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+[^68]: SR 956.1
+[^69]: Aufgehoben durch Anhang 1 Ziff. 5 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
+[^70]: Fassung gemäss Anhang 8 Ziff. II 3 der V vom 8. Nov. 2023 über die Personensicherheitsprüfungen, in Kraft seit 1. Jan. 2024 (AS 2023 736).
+[^71]: Eingefügt durch Ziff. I der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
+[^72]: SR 748.0
 [^73]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
 [^74]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
-[^75]: Aufgehoben durch Ziff. I der V vom 16. Aug. 2023, mit Wirkung seit 1. Sept. 2023 (AS 2023 464).
-[^76]: SR 0.362.2
-[^77]: SR 362.0
-[^78]: Eingefügt durch Ziff. I der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
-[^79]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
-[^80]: SR 235.1
-[^81]: SR 152.1
-[^82]: Fassung gemäss Anhang 2 Ziff. II 41 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^83]: Aufgehoben durch Ziff. I der V vom 16. Aug. 2023, mit Wirkung seit 1. Sept. 2023 (AS 2023 464).
-[^84]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
-[^85]: SR 0.362.2
-[^86]: Fassung gemäss Anhang Ziff. 17 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^87]: Fassung gemäss Anhang 2 Ziff. II 41 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^88]: SR 235.11
-[^89]: SR 120.73
-[^90]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 41 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^91]: Ausdruck gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
-[^92]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015 (AS 2015 269).
-[^93]: SR 312.0
-[^94]: SR 351.1
-[^95]: SR 172.213.1
-[^96]: Fassung gemäss Anhang 2 Ziff. II 41 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^97]: SR 312.0
-[^98]: SR 312.0
-[^99]: SR 235.1
-[^100]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 41 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^101]: SR 152.1
-[^102]: Fassung gemäss Anhang 2 Ziff. II 41 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^103]: SR 235.11
-[^104]: SR 120.73
-[^105]: Fassung gemäss Anhang Ziff. 17 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^106]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015 (AS 2015 269).
-[^107]: Ausdruck gemäss Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^108]: Aufgehoben durch Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, mit Wirkung seit 1. Juni 2022 (AS 2022 301).
-[^109]: Fassung gemäss Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^110]: SR 366.1
+[^75]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
+[^76]: Aufgehoben durch Ziff. I der V vom 16. Aug. 2023, mit Wirkung seit 1. Sept. 2023 (AS 2023 464).
+[^77]: SR 0.362.2
+[^78]: SR 362.0
+[^79]: Eingefügt durch Ziff. I der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
+[^80]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
+[^81]: SR 235.1
+[^82]: SR 152.1
+[^83]: Fassung gemäss Anhang 2 Ziff. II 41 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^84]: Aufgehoben durch Ziff. I der V vom 16. Aug. 2023, mit Wirkung seit 1. Sept. 2023 (AS 2023 464).
+[^85]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
+[^86]: SR 0.362.2
+[^87]: Fassung gemäss Anhang Ziff. 17 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^88]: Fassung gemäss Anhang 2 Ziff. II 41 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^89]: SR 235.11
+[^90]: Fassung gemäss Anhang 2 Ziff. II 17 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^91]: SR 128.1
+[^92]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 41 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^93]: Ausdruck gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
+[^94]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015 (AS 2015 269).
+[^95]: SR 312.0
+[^96]: SR 351.1
+[^97]: SR 172.213.1
+[^98]: Fassung gemäss Anhang 2 Ziff. II 41 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^99]: SR 312.0
+[^100]: SR 312.0
+[^101]: SR 235.1
+[^102]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 41 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^103]: SR 152.1
+[^104]: Fassung gemäss Anhang 2 Ziff. II 41 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^105]: SR 235.11
+[^106]: Fassung gemäss Anhang 2 Ziff. II 17 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^107]: SR 128.1
+[^108]: Fassung gemäss Anhang Ziff. 17 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^109]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015 (AS 2015 269).
+[^110]: Ausdruck gemäss Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^111]: Aufgehoben durch Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, mit Wirkung seit 1. Juni 2022 (AS 2022 301).
-[^112]: Fassung gemäss Anhang 2 Ziff. II 41 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^113]: SR 235.1
-[^114]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 41 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^115]: Fassung gemäss Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^116]: Fassung gemäss Anhang 2 Ziff. II 41 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^117]: SR 235.11
-[^118]: SR 120.73
-[^119]: Fassung gemäss Anhang Ziff. 17 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^120]: [AS 2002 96; 2006 941; 2007 6707]
+[^112]: Fassung gemäss Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^113]: SR 366.1
+[^114]: Aufgehoben durch Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, mit Wirkung seit 1. Juni 2022 (AS 2022 301).
+[^115]: Fassung gemäss Anhang 2 Ziff. II 41 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^116]: SR 235.1
+[^117]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 41 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^118]: Fassung gemäss Ziff. I 9 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^119]: Fassung gemäss Anhang 2 Ziff. II 41 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^120]: SR 235.11
+[^121]: Fassung gemäss Anhang 2 Ziff. II 17 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^122]: SR 128.1
+[^123]: Fassung gemäss Anhang Ziff. 17 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^124]: [AS 2002 96; 2006 941; 2007 6707]
