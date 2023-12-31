@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Ordonnance du 3 octobre 1994 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité (Ordonnance sur le libre passage, OLP)"
 short: "OLP"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20220101-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
 831.425
 
-Ordonnance<br>sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité
+Ordonnance<br>sur le libre passage dans la prévoyance <br>professionnelle vieillesse, survivants et invalidité
 
 (Ordonnance sur le libre passage, OLP)
 
-du 3 octobre 1994 (État le 1<sup>er</sup> janvier 2022)
+du 3 octobre 1994 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -67,31 +67,31 @@ Le taux d’intérêt visé à l’art. 17, al. 1 et 4, LFLP correspond au taux 
 
 <sup>3</sup> La part des prestations d’entrée apportées qui a servi au financement des prestations selon l’art. 17, al. 2, let. a à c, LFLP, ne doit pas être prise en considération pour calculer la prestation minimale.
 
-<sup>4</sup> Les cotisations destinées à financer les rentes transitoires de l’AVS peuvent être déduites en vertu de l’art. 17, al. 1, let. c, LFLP lorsque l’octroi des rentes en question débute au plus tôt cinq ans avant que les personnes assurées n’atteignent l’âge ordinaire de la retraite au sens de l’AVS. Si des motifs suffisants le justifient, ce délai peut être porté à dix ans au maximum.
+<sup>4</sup> Les cotisations destinées à financer les rentes transitoires de l’AVS peuvent être déduites en vertu de l’art. 17, al. 2, let. c, LFLP lorsque l’octroi des rentes en question débute au plus tôt cinq ans avant que les assurés n’atteignent l’âge de référence fixé à l’art. 13, al. 1, LPP. Si des motifs suffisants le justifient, ce délai peut être porté à dix ans au maximum.[^10]
 
 <sup>5</sup> La majoration prévue à l’art. 17, al. 1, LFLP, est, à 21 ans, de 4 pour cent et elle augmente de 4 pour cent par an.
 
-###### Art. 6a[^10] Rachat des prestations réglementaires
+###### Art. 6a[^11] Rachat des prestations réglementaires
 
-La limitation prévue à l’art. 60*a* de l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2)[^11] s’applique au rachat des prestations réglementaires complètes (art. 9, al. 2, LFLP).
+La limitation prévue à l’art. 60*a* de l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2)[^12] s’applique au rachat des prestations réglementaires complètes (art. 9, al. 2, LFLP).
 
-###### Art. 7[^12] Taux de l’intérêt moratoire
+###### Art. 7[^13] Taux de l’intérêt moratoire
 
-Le taux de l’intérêt moratoire correspond au taux d’intérêt minimal fixé dans la LPP[^13], augmenté de 1 %. L’art. 65*d*, al. 4, LPP n’est pas applicable.
+Le taux de l’intérêt moratoire correspond au taux d’intérêt minimal fixé dans la LPP[^14], augmenté de 1 %. L’art. 65*d*, al. 4, LPP n’est pas applicable.
 
-###### Art. 8[^14] Taux d’intérêt technique
+###### Art. 8[^15] Taux d’intérêt technique
 
 Le taux d’intérêt technique est fixé dans une fourchette comprise entre 1,0 et 3,5 %.
 
-###### Art. 8a[^15] Taux d’intérêt en cas de partage de la prestation de sortie à la suite d’un divorce ou de la dissolution judiciaire d’un partenariat enregistré[^16]
+###### Art. 8a[^16] Taux d’intérêt en cas de partage de la prestation de sortie<br>à la suite d’un divorce ou de la dissolution judiciaire d’un partenariat enregistré[^17]
 
-<sup>1</sup> Lors du partage de la prestation de sortie en cas de divorce, conformément à l’art. 22 LFLP, le taux d’intérêt applicable aux prestations de sortie et de libre passage acquises au moment de la conclusion du mariage et aux versements uniques effectués jusqu’au moment du divorce correspond au taux minimal fixé à l’art. 12 OPP 2[^17]. L’art. 65*d*, al. 4, LPP[^18] n’est pas applicable.[^19]
+<sup>1</sup> Lors du partage de la prestation de sortie en cas de divorce, conformément à l’art. 22 LFLP, le taux d’intérêt applicable aux prestations de sortie et de libre passage acquises au moment de la conclusion du mariage et aux versements uniques effectués jusqu’au moment du divorce correspond au taux minimal fixé à l’art. 12 OPP 2[^18]. L’art. 65*d*, al. 4, LPP[^19] n’est pas applicable.[^20]
 
-<sup>1bis</sup> L’al. 1 s’applique par analogie lors du partage de la prestation de sortie en cas de dissolution judiciaire du partenariat enregistré, conformément à l’art. 22*d* LFLP.[^20]
+<sup>1bis</sup> L’al. 1 s’applique par analogie lors du partage de la prestation de sortie en cas de dissolution judiciaire du partenariat enregistré, conformément à l’art. 22*d* LFLP.[^21]
 
 <sup>2</sup> Le taux de 4 % s’applique à la période antérieure au 1<sup>er</sup> janvier 1985.
 
-###### Art. 9[^21]
+###### Art. 9[^22]
 
 # Section 2 Maintien de la prévoyance
 
@@ -104,15 +104,15 @@ Le taux d’intérêt technique est fixé dans une fourchette comprise entre 1,0
 Par polices de libre passage, on entend des assurances de capital ou de rentes, y compris d’éventuelles assurances complémentaires décès ou invalidité, qui sont affectées exclusivement et irrévocablement à la prévoyance et qui ont été conclues:
 
 - a. auprès d’une institution d’assurance soumise à la surveillance ordinaire des assurances ou auprès d’un groupe réunissant de telles institutions d’assurance, ou
-- b. auprès d’une institution d’assurance de droit public au sens de l’art. 67, al. 1, LPP[^22].
+- b. auprès d’une institution d’assurance de droit public au sens de l’art. 67, al. 1, LPP[^23].
 
-<sup>3</sup> Par comptes de libre passage, on entend des contrats spéciaux qui sont affectés exclusivement et irrévocablement à la prévoyance et qui ont été conclus avec une fondation qui remplit les conditions fixées à l’art. 19[^23]. Ces contrats peuvent être complétés par une assurance décès ou invalidité.
+<sup>3</sup> Par comptes de libre passage, on entend des contrats spéciaux qui sont affectés exclusivement et irrévocablement à la prévoyance et qui ont été conclus avec une fondation qui remplit les conditions fixées à l’art. 19[^24]. Ces contrats peuvent être complétés par une assurance décès ou invalidité.
 
 ###### Art. 11 Réserves pour raisons de santé
 
-Les art. 14 LFLP et 331*c* du code des obligations (CO)[^24] sont applicables par analogie aux polices de libre passage ainsi qu’aux assurances complémentaires visées à l’art. 10, al. 3, deuxième phrase.
+Les art. 14 LFLP et 331*c* du code des obligations (CO)[^25] sont applicables par analogie aux polices de libre passage ainsi qu’aux assurances complémentaires visées à l’art. 10, al. 3, deuxième phrase.
 
-###### Art. 12[^25] Transmission
+###### Art. 12[^26] Transmission
 
 <sup>1</sup> La prestation de sortie peut être transférée de la dernière institution de prévoyance en date à deux institutions de libre passage au maximum.
 
@@ -122,13 +122,13 @@ Les art. 14 LFLP et 331*c* du code des obligations (CO)[^24] sont applicables pa
 
 <sup>1</sup> L’étendue des prestations en cas de vieillesse, de décès ou d’invalidité ressort du contrat ou du règlement.
 
-<sup>2</sup> Les prestations sont versées conformément au contrat ou au règlement sous la forme d’une rente ou d’un capital. Le paiement en espèces (art. 5 LFLP) ainsi que le prêt anticipé (art. 30*c* LPP[^26] et art. 331*e* CO[^27]) sont également considérés comme des prestations.
+<sup>2</sup> Les prestations sont versées conformément au contrat ou au règlement sous la forme d’une rente ou d’un capital. Le paiement en espèces (art. 5 LFLP) ainsi que le prêt anticipé (art. 30*c* LPP[^27] et art. 331*e* CO[^28]) sont également considérés comme des prestations.
 
 <sup>3</sup> Les rentes de survivants et d’invalidité doivent être adaptées à l’évolution des prix conformément à l’art. 36, al. 1, LPP, dans les limites de la prévoyance minimale légale. Celle-ci est déterminée par l’avoir de vieillesse acquis par l’assuré en vertu de la LPP en cas de libre passage.
 
-<sup>4</sup> Pour la police de libre passage, le montant du capital de prévoyance correspond à la réserve mathématique. [^28]
+<sup>4</sup> Pour la police de libre passage, le montant du capital de prévoyance correspond à la réserve mathématique. [^29]
 
-<sup>5</sup> Pour un compte de libre passage sous forme d’épargne pure, le montant du capital de prévoyance correspond à la prestation de sortie apportée, majorée des intérêts, et, pour un compte de libre passage sous forme d’épargne liée à des placements (épargne-titres), à la valeur actuelle de ces derniers. Les frais administratifs et le coût des assurances complémentaires au sens de l’art. 10, al. 3, 2<sup>e</sup> phrase, peuvent être déduits si cela a été convenu par écrit.[^29]
+<sup>5</sup> Pour un compte de libre passage sous forme d’épargne pure, le montant du capital de prévoyance correspond à la prestation de sortie apportée, majorée des intérêts, et, pour un compte de libre passage sous forme d’épargne liée à des placements (épargne-titres), à la valeur actuelle de ces derniers. Les frais administratifs et le coût des assurances complémentaires au sens de l’art. 10, al. 3, 2<sup>e</sup> phrase, peuvent être déduits si cela a été convenu par écrit. [^30]
 
 ###### Art. 14 Paiement en espèces
 
@@ -141,24 +141,24 @@ L’art. 5 LFLP s’applique par analogie au paiement en espèces.
 Les personnes suivantes ont qualité de bénéficiaires s’agissant du maintien de la prévoyance:
 
 - a. en cas de survie, les assurés;
-- b.[^30]
+- b.[^31]
   en cas de décès, les personnes ci-après dans l’ordre suivant:
-  - 1.[^31] les survivants au sens des art. 19, 19*a* et 20 LPP[^32],
+  - 1.[^32] les survivants au sens des art. 19, 19*a* et 20 LPP[^33],
   - 2. les personnes à l’entretien desquelles l’assuré subvenait de façon substantielle, ou la personne qui avait formé avec lui une communauté de vie ininterrompue d’au moins cinq ans immédiatement avant le décès ou qui doit subvenir à l’entretien d’un ou de plusieurs enfants communs,
   - 3. les enfants du défunt qui ne remplissent pas les conditions de l’art. 20 LPP, les parents ou les frères et sœurs,
   - 4. les autres héritiers légaux, à l’exclusion des collectivités publiques.
 
-<sup>2</sup> L’assuré peut préciser dans le contrat les droits de chacun des bénéficiaires et inclure dans le cercle des personnes défini à l’al. 1, let. b, ch. 1, celles qui sont mentionnées au ch. 2.[^33]
+<sup>2</sup> L’assuré peut préciser dans le contrat les droits de chacun des bénéficiaires et inclure dans le cercle des personnes défini à l’al. 1, let. b, ch. 1, celles qui sont mentionnées au ch. 2.[^34]
 
-###### Art. 15a[^34] Réduction des prestations lorsque le bénéficiaire a causé intentionnellement la mort de l’assuré
+###### Art. 15a[^35] Réduction des prestations lorsque le bénéficiaire a causé intentionnellement la mort de l’assuré
 
 <sup>1</sup> L’institution de libre passage peut prévoir dans son règlement de réduire ou de refuser la prestation en faveur d’un bénéficiaire si elle a connaissance du fait que ce dernier a causé intentionnellement la mort de l’assuré.
 
 <sup>2</sup> La prestation rendue disponible est attribuée aux bénéficiaires qui suivent dans l’ordre prévu à l’art. 15.
 
-###### Art. 16[^35] Paiement des prestations de vieillesse
+###### Art. 16[^36] Paiement des prestations de vieillesse
 
-<sup>1</sup> Les prestations de vieillesse dues en vertu des polices et des comptes de libre passage peuvent être versées au plus tôt cinq ans avant que l’assuré n’atteigne l’âge ordinaire de la retraite visé à l’art. 13, al. 1, LPP[^36] et au plus tard cinq ans après.[^37]
+<sup>1</sup> Les prestations de vieillesse dues en vertu des polices et des comptes de libre passage peuvent être versées au plus tôt cinq ans avant que l’assuré atteigne l’âge de référence. Elles sont échues dès que l’assuré atteint cet âge. Si l’assuré prouve qu’il continue à exercer une activité lucrative, il peut ajourner la perception de ces prestations jusqu’à cinq ans au plus après l’âge de référence.[^37]
 
 <sup>2</sup> Si l’assuré perçoit une rente entière d’invalidité de l’assurance fédérale et si le risque d’invalidité n’est pas assuré à titre complémentaire au sens de l’art. 10, al. 2 et 3, deuxième phrase, la prestation de vieillesse lui est versée plus tôt, sur sa demande.
 
@@ -225,7 +225,7 @@ Le registre peut être consulté par:
 
 ###### Art. 19c[^57] Avoirs de prévoyance oubliés et avoirs de prévoyance pour lesquels le contact a été rompu
 
-<sup>1</sup> Les avoirs de prévoyance oubliés au sens de l’art. 24*d*, al. 2, LFLP sont les avoirs des personnes qui ont atteint l’âge de la retraite au sens de l’art. 13, al. 1, LPP[^58] et n’ont pas encore fait valoir leur droit aux prestations de vieillesse.
+<sup>1</sup> Les avoirs de prévoyance oubliés au sens de l’art. 24*d*, al. 2, LFLP sont les avoirs des personnes qui ont atteint l’âge de référence et n’ont pas encore fait valoir leur droit aux prestations de vieillesse ni apporté la preuve qu’elles continuent à exercer une activité lucrative.[^58]
 
 <sup>2</sup> Les avoirs de prévoyance pour lesquels le contact a été rompu sont les avoirs des personnes que l’institution de prévoyance ou de libre passage n’est plus en mesure de contacter.
 
@@ -253,17 +253,17 @@ Le fonds de garantie fait état, dans son rapport annuel, des activités de la C
 
 <sup>1</sup> Si le conjoint débiteur atteint l’âge de la retraite pendant la procédure de divorce, l’institution de prévoyance peut réduire la prestation de sortie à partager au sens de l’art. 123 CC ainsi que la rente de vieillesse. La réduction correspond au maximum au montant dont auraient été amputées les prestations jusqu’à l’entrée en force du jugement de divorce si leur calcul s’était basé sur l’avoir diminué de la part transférée de la prestation de sortie. Le montant équivalent à la réduction est partagé par moitié entre les deux conjoints.
 
-<sup>2</sup> Si le conjoint débiteur perçoit une rente d’invalidité et qu’il atteint l’âge réglementaire de la retraite pendant la procédure de divorce, l’institution de prévoyance peut réduire la prestation de sortie au sens de l’art. 124, al. 1, CC ainsi que la rente de vieillesse. La réduction correspond au maximum au montant dont auraient été amputées les prestations entre le moment où l’âge réglementaire de la retraite a été atteint et l’entrée en force du jugement de divorce si leur calcul s’était basé sur l’avoir diminué de la part transférée de la prestation de sortie. Le montant équivalent à la réduction est partagé par moitié entre les deux conjoints.
+<sup>2</sup> Si le conjoint débiteur perçoit une rente d’invalidité et qu’il atteint l’âge de référence réglementaire pendant la procédure de divorce, l’institution de prévoyance peut réduire la prestation de sortie au sens de l’art. 124, al. 1, CC ainsi que la rente de vieillesse. La réduction correspond au maximum au montant dont auraient été amputées les prestations entre le moment où l’âge de référence réglementaire a été atteint et l’entrée en force du jugement de divorce si leur calcul s’était basé sur l’avoir diminué de la part transférée de la prestation de sortie. Le montant équivalent à la réduction est partagé par moitié entre les deux conjoints.[^63]
 
 ###### Art. 19h Conversion de la part de rente attribuée au conjoint créancier en rente viagère (art. 124a, al. 3, ch. 1, CC)
 
-<sup>1</sup> L’institution de prévoyance du conjoint débiteur convertit la part de rente attribuée au conjoint créancier en rente viagère selon la formule indiquée dans l’annexe. L’Office fédéral des assurances sociales met gratuitement à disposition un outil électronique de conversion[^63].
+<sup>1</sup> L’institution de prévoyance du conjoint débiteur convertit la part de rente attribuée au conjoint créancier en rente viagère selon la formule indiquée dans l’annexe. L’Office fédéral des assurances sociales met gratuitement à disposition un outil électronique de conversion[^64].
 
 <sup>2</sup> La date déterminante pour la conversion est celle de l’entrée en force du jugement de divorce.
 
-###### Art. 19i Partage de la prévoyance en cas d’ajournement de la rente de vieillesse (art. 124a, al. 3, ch. 2, CC)
+###### Art. 19i[^65] Partage de la prévoyance en cas d’ajournement de la rente de vieillesse (art. 124a, al. 3, ch. 2, CC)
 
-Lorsqu’un conjoint a atteint l’âge réglementaire de la retraite au moment de l’introduction de la procédure de divorce et qu’il a ajourné la perception de sa prestation de vieillesse, la prestation de sortie à partager correspond à son avoir de prévoyance à ce moment-là.
+Lorsqu’un conjoint a atteint l’âge de référence réglementaire au moment de l’introduction de la procédure de divorce et qu’il a ajourné la perception de sa prestation de vieillesse, la prestation de sortie à partager correspond à son avoir de prévoyance à ce moment-là.
 
 ###### Art. 19j Modalités de transfert d’une part de rente à une institution de prévoyance ou de libre passage (art. 22c, al. 3, LFLP)
 
@@ -289,42 +289,46 @@ En cas de divorce, l’institution de prévoyance ou de libre passage doit, sur 
 - f. le montant de la rente d’invalidité ou de vieillesse;
 - g. si une rente d’invalidité est réduite et, le cas échéant, l’ampleur de la réduction; si la réduction est due à un concours de prestations de l’assurance-accidents ou de l’assurance militaire et, le cas échéant, si la rente d’invalidité n’était pas réduite en l’absence de rentes pour enfant;
 - h. le montant de la prestation de sortie auquel le bénéficiaire d’une rente d’invalidité aurait droit en cas de suppression de cette rente;
-- i. le montant de l’adaptation de la rente d’invalidité visée à l’art. 24, al. 5, LPP[^64];
+- i. le montant de l’adaptation de la rente d’invalidité visée à l’art. 24, al. 5, LPP[^66];
 - j. les autres informations nécessaires à l’exécution du partage de la prévoyance.
 
 # Section 3 Dispositions finales
 
-###### Art. 20[^65]
+###### Art. 20[^67]
 
 ###### Art. 21 Abrogation du droit en vigueur
 
-L’ordonnance du 12 novembre 1986[^66] sur le maintien de la prévoyance et le libre passage est abrogée.
+L’ordonnance du 12 novembre 1986[^68] sur le maintien de la prévoyance et le libre passage est abrogée.
 
 ###### Art. 22 Modification du droit en vigueur
 
-…[^67]
+…[^69]
 
-###### Art. 23[^68]
+###### Art. 23[^70]
 
-###### Art. 23a[^69]
+###### Art. 23a[^71]
 
 ###### Art. 24 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1995.
 
-# Dispositions transitoires de la modification du 19 septembre 2008[^70]
+# Dispositions transitoires de la modification du 19 septembre 2008[^72]
 
-# Dispositions transitoires de la modification du 17 septembre 2010[^71]
+# Dispositions transitoires de la modification du 17 septembre 2010[^73]
 
-Le placement des fonds appartenant aux fondations de libre passage doit être adapté aux dispositions des modifications du 19 septembre 2008[^72] et du 17 septembre 2010 d’ici au 1<sup>er</sup> janvier 2012.
+Le placement des fonds appartenant aux fondations de libre passage doit être adapté aux dispositions des modifications du 19 septembre 2008[^74] et du 17 septembre 2010 d’ici au 1<sup>er</sup> janvier 2012.
 
-# Disposition transitoire de la modification du 10 juin 2016[^73]
+# Disposition transitoire de la modification du 10 juin 2016[^75]
 
 En 2017, les institutions de prévoyance et les institutions qui gèrent des comptes ou des polices de libre passage doivent remplir leur obligation d’annoncer visée à l’art. 24*a* LFLP pour le 31 mars.
 
-# Disposition transitoire de la modification du 26 août 2020[^74]
+# Disposition transitoire de la modification du 26 août 2020[^76]
 
 Pour la conversion de la part de rente en une rente viagère selon l’art. 19*h*, le taux d’intérêt technique est de 2 % jusqu’au 31 décembre 2020.
+
+# Disposition transitoire de la modification du 30 août 2023[^77]
+
+Les personnes qui devraient percevoir leurs prestations de vieillesse au sens de l’art. 16, al. 1, pendant les années 2024 à 2029 parce qu’elles ont atteint ou dépassé l’âge de référence et qui n’exercent plus d’activité lucrative peuvent ajourner le versement de ces prestations jusqu’au 31 décembre 2029, mais au plus tard cinq ans après avoir atteint l’âge de référence.
 
 Annexe
 
@@ -343,7 +347,7 @@ Annexe
 - [Bild] correspond aux expectatives de rente du conjoint débiteur (en fonction de son sexe et de son âge) calculées selon la méthode collective sur la base de la rente viagère de conjoint due mensuellement;
 - [Bild] correspond au rapport entre le montant de la rente de conjoint réglementaire et celui de la rente de vieillesse en cours du conjoint débiteur.
 
-3. Les valeurs actuelles et expectatives de rentes sont calculées d’après les bases techniques LPP pertinentes au moment déterminant pour le calcul. Les tables de génération sans renforcement pour l’année civile considérée et la moyenne pondérée des taux d’intérêt techniques moyens indiquées dans le dernier rapport sur la situation financière des institutions de prévoyance publié par la Commission de haute surveillance de la prévoyance professionnelle[^75] sont appliquées.
+3. Les valeurs actuelles et expectatives de rentes sont calculées d’après les bases techniques LPP pertinentes au moment déterminant pour le calcul. Les tables de génération sans renforcement pour l’année civile considérée et la moyenne pondérée des taux d’intérêt techniques moyens indiquées dans le dernier rapport sur la situation financière des institutions de prévoyance publié par la Commission de haute surveillance de la prévoyance professionnelle[^78] sont appliquées.
 
 [^1]: RS 831.42
 [^2]: RS 210
@@ -354,34 +358,34 @@ Annexe
 [^7]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
 [^8]: RS 831.40
 [^9]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 27 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4643).
-[^10]: Introduit par le ch. II de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3086).
-[^11]: RS 831.441.1
-[^12]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 27 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4643).
-[^13]: RS 831.40
-[^14]: Nouvelle teneur selon le ch. I 1 de l’O du 26 août 2020 portant modification de dispositions dans la prévoyance professionnelle, en vigueur depuis le 1er oct. 2020 (RO 2020 3755).
-[^15]: Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000 (RO 1999 3604).
-[^16]: Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en oeuvre de la loi du 18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
-[^17]: RS 831.441.1
-[^18]: RS 831.40
-[^19]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 27 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4643).
-[^20]: Introduit par le ch. I 2 de l’O du 29 sept. 2006 sur la mise en oeuvre de la loi du 18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
-[^21]: Abrogé par l’annexe ch. 3 de l’O du 27 oct. 2004, avec effet au 1er janv. 2005 (RO 2004 4643).
-[^22]: RS 831.40
-[^23]: Actuellement: art. 19 et 19a.
-[^24]: RS 220
-[^25]: Nouvelle teneur selon le ch. II de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3086).
-[^26]: RS 831.40
-[^27]: RS 220
-[^28]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4431).
-[^29]: Introduit par le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4431).
-[^30]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 27 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4643).
-[^31]: Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en oeuvre de la loi du 18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
-[^32]: RS 831.40
-[^33]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 27 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4643).
-[^34]: Introduit par le ch. I 1 de l’O du 26 août 2020 portant modification de dispositions dans la prévoyance professionnelle, en vigueur depuis le 1er oct. 2020 (RO 2020 3755).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 3450).
-[^36]: RS 831.40
-[^37]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 27 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4643).
+[^10]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^11]: Introduit par le ch. II de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3086).
+[^12]: RS 831.441.1
+[^13]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 27 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4643).
+[^14]: RS 831.40
+[^15]: Nouvelle teneur selon le ch. I 1 de l’O du 26 août 2020 portant modification de dispositions dans la prévoyance professionnelle, en vigueur depuis le 1er oct. 2020 (RO 2020 3755).
+[^16]: Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000 (RO 1999 3604).
+[^17]: Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en oeuvre de la loi du 18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
+[^18]: RS 831.441.1
+[^19]: RS 831.40
+[^20]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 27 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4643).
+[^21]: Introduit par le ch. I 2 de l’O du 29 sept. 2006 sur la mise en oeuvre de la loi du 18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
+[^22]: Abrogé par l’annexe ch. 3 de l’O du 27 oct. 2004, avec effet au 1er janv. 2005 (RO 2004 4643).
+[^23]: RS 831.40
+[^24]: Actuellement: art. 19 et 19a.
+[^25]: RS 220
+[^26]: Nouvelle teneur selon le ch. II de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3086).
+[^27]: RS 831.40
+[^28]: RS 220
+[^29]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4431).
+[^30]: Introduit par le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4431).
+[^31]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 27 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4643).
+[^32]: Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en oeuvre de la loi du 18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
+[^33]: RS 831.40
+[^34]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 27 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4643).
+[^35]: Introduit par le ch. I 1 de l’O du 26 août 2020 portant modification de dispositions dans la prévoyance professionnelle, en vigueur depuis le 1er oct. 2020 (RO 2020 3755).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 3450).
+[^37]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
 [^38]: Introduit par l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
 [^39]: Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en œuvre de la loi du 18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
 [^40]: RS 831.40
@@ -402,21 +406,24 @@ Annexe
 [^55]: Introduit par l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
 [^56]: Introduite par l’annexe ch. 2 de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
 [^57]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
-[^58]: RS 831.40
+[^58]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
 [^59]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
 [^60]: RS 831.432.1
 [^61]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
 [^62]: Introduite par l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
-[^63]: L’outil électronique de conversion sera disponible à partir du 1er janvier 2017 sur le site www.bsv.admin.ch/olp19h-conversion.
-[^64]: RS 831.40
-[^65]: Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^66]: [RO 1986 2008]
-[^67]: Les mod. peuvent être consultées au RO 1994 2399.
-[^68]: Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^69]: Introduit par le ch. I de l’O du 19 avril 1999 (RO 1999 1773). Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^70]: RO 2008 4651. Abrogées par le ch. I de l’O du 17 sept. 2010, avec effet au 1er janv. 2011 (RO 2010 4431).
-[^71]: RO 2010 4431
-[^72]: RO 2008 4651
-[^73]: RO 2016 2347
-[^74]: RO 2020 3755
-[^75]: Consultable sous: www.oak-bv.admin.ch > Thèmes > Recensement situation financière.
+[^63]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^64]: L’outil électronique de conversion sera disponible à partir du 1er janvier 2017 sur le site www.bsv.admin.ch/olp19h-conversion.
+[^65]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^66]: RS 831.40
+[^67]: Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^68]: [RO 1986 2008]
+[^69]: Les mod. peuvent être consultées au RO 1994 2399.
+[^70]: Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^71]: Introduit par le ch. I de l’O du 19 avril 1999 (RO 1999 1773). Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^72]: RO 2008 4651. Abrogées par le ch. I de l’O du 17 sept. 2010, avec effet au 1er janv. 2011 (RO 2010 4431).
+[^73]: RO 2010 4431
+[^74]: RO 2008 4651
+[^75]: RO 2016 2347
+[^76]: RO 2020 3755
+[^77]: RO 2023 506
+[^78]: Consultable sous: www.oak-bv.admin.ch > Thèmes > Recensement situation financière
