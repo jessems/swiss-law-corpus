@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "164"
 title: "Gesetz über die elektronische Geschäftsabwicklung und Kommunikation"
 lang: "de"
-version: "2023-09-10"
-source: "https://www.lexfind.ch/tolv/232227/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33751"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die elektronische Geschäftsabwicklung und
 Kommunikation (E-Government-Gesetz, E-GovG)
-Vom 10. September 2020 (Stand 10. September 2023)
+Vom 10. September 2020 (Stand 1. Januar 2024)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Abs. 1 und § 81 Abs. 1 Bst. c der Verfassung des Kantons
 Basel-Landschaft vom 17. Mai 19841),
@@ -27,6 +27,8 @@ beschliesst:2)
 Grundsatz
 1
 Die elektronische Geschäftsabwicklung und Kommunikation zwischen Bevölkerung, Unternehmen und Behörden sorgen für eine effiziente Leistungserbringung der Verwaltung und erleichtern den amtlichen Verkehr.
+2
+Sie erfüllen die Anforderungen des Behindertenrechtegesetzes BL 3). *
 § 2
 Regelungsbereich
 1
@@ -45,6 +47,7 @@ Online-Service-Plattform des Kantons.
 2) Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 12. November 2020. Beschluss des
 Landrats gemäss § 63 GpR (SGS 120) mit Verfügung der Landeskanzlei vom 13. November 2020 (publiziert im
 Amtsblatt Nr. 47 vom 19. November 2020) für rechtskräftig erklärt.
+3) SGS 109
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -60,7 +63,7 @@ Begriffe
 In diesem Gesetz bezeichnet der Begriff:
 a.
 «Behörden»: die kantonale Verwaltung und die Besonderen Behörden
-(Landeskanzlei, Ombudsstelle, Aufsichtsstelle Datenschutz, Finanzkontrolle, Staatsanwaltschaft); ferner die Einwohnergemeinden und die anderen Träger öffentlicher Aufgaben (§ 80 KV3)), die gemäss § 16 die OnlineService-Plattform nutzen;
+(Landeskanzlei, Ombudsstelle, Aufsichtsstelle Datenschutz, Finanzkontrolle, Staatsanwaltschaft); ferner die Einwohnergemeinden und die anderen Träger öffentlicher Aufgaben (§ 80 KV4)), die gemäss § 16 die OnlineService-Plattform nutzen;
 b.
 «Benutzerinnen»/«Benutzer»: die natürlichen und juristischen Personen
 sowie leistungsnachfragende Behörden, die die Online-Service-Plattform
@@ -74,7 +77,7 @@ Basel-Landschaft
 (VwVG
 BL)
 vom
-13. Juni 19884);
+13. Juni 19885);
 e.
 «Behördengang»: eine Tätigkeit einer Benutzerin oder eines Benutzers,
 wie eine Meldung, eine Bestellung, ein Gesuch oder ein Rechtsmittel, mit
@@ -99,8 +102,8 @@ Die Behörden stellen zur Verfügung:
 a.
 im Rahmen von Behördengängen ein elektronisches Zahlungsverfahren;
 b. * die elektronische Rechnungsstellung durch sie und an sie.
-3) SGS 100
-4) SGS 175
+4) SGS 100
+5) SGS 175
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -220,11 +223,11 @@ Haftung der Behörden
 Der Kanton sowie die Einwohnergemeinden und anderen Träger öffentlicher
 Aufgaben, die gemäss § 16 die Online-Service-Plattform nutzen, haften für die
 von ihnen über diese erbrachten Leistungen nach dem Gesetz vom
-24. April 20085) über die Haftung des Kantons und der Gemeinden (Haftungsgesetz).
+24. April 20086) über die Haftung des Kantons und der Gemeinden (Haftungsgesetz).
 2
 Sie haften nicht für Schäden, die daraus entstehen, dass die Online-ServicePlattform oder Teile davon nicht genutzt werden können.
 
-5) SGS 105
+6) SGS 105
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -285,6 +288,26 @@ Inhalt geändert
 
 GS 2023.058
 
+26.01.2023
+
+01.01.2024
+
+§ 1 Abs. 2
+
+eingefügt
+
+GS 2023.088
+
+26.01.2023
+
+01.01.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.088
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.115
@@ -313,6 +336,16 @@ Erlass
 Erstfassung
 
 GS 2021.115
+
+§ 1 Abs. 2
+
+26.01.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.088
 
 § 5 Abs. 1, lit. b.
 
@@ -344,6 +377,16 @@ Inhalt geändert
 
 GS 2023.058
 
+Anhang 1
+
+26.01.2023
+
+01.01.2024
+
+Inhalt geändert
+
+GS 2023.088
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.115
@@ -371,19 +414,29 @@ In Kraft seit
 01.01.2022 (mit Ausnahme von § 5 Abs. 1 Bst. b und Abs. 2, § 7
 Abs. 1 Bst. c, d und f, Titel 2.3 mit §§ 10–13)
 
-> Übersicht Gesetzessammlung des Kantons BL
-www.bl.ch
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
-weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
-den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+> Startseite Gesetzessammlungen des Kantons Basel-Landschaft
+Hinweise:
+- Die Links in der Spalte «Datum» führen zum jeweiligen Landratsprotokoll der 2. Lesung.
+- Die Links unter «GS-Nr.» und «In Kraft seit» führen zu den entsprechenden Dokumenten in der chronologischen und in der systematischen Gesetzessammlung.
+- Die Links unter «Dazugehörige Landratsvorlage/Bemerkungen» führen zu den Landratsvorlagen (mit der Übersicht zu den Dokumenten und Beschlüssen) und allfälligen
+weiteren Informationen (z. B. Abstimmungsresultate).
+- Weitere Informationen zum Landrat finden sich unter «Landrat / Parlament».
+Weitere Informationen zu den Gesetzessammlungen finden sich unter «Gesetzessammlung».
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
+In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
+
+26.01.2023 2023.088
+
+01.01.2024 2022/461, Verfassungsinitiative «Für eine kantonale Behindertengleichstellung»; Gegenvorschlag für ein Gesetz des Kantons BaselLandschaft über die Rechte von Menschen mit
+Behinderungen (Behindertenrechtegesetz BL,
+BRG BL)
+
 29.08.2023 2023.058
 
-In Kraft seit Bemerkungen
 10.09.2023 RRB Nr. 2023-1125 vom 29. August 2023:
 
 Inkraftsetzung von § 5 Abs. 1 Bst. b und
