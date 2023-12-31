@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.0"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/312.0/versions/2721/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/312.0/versions/3263/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18610"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application du code de procédure pénale suisse
 
 (LACPP)
 
-du 11.02.2009 (état 01.01.2021)
+du 11.02.2009 (état 01.01.2024)
 
 Le Grand Conseil du canton du Valais
 
@@ -67,46 +67,48 @@ ordonne:
 
 ## 2.2 Ministère public
 
-###### Art. 6 Compétences du procureur général
+###### Art. 6 Compétences du procureur général \*
 
-<sup>1</sup> Le procureur général organise et dirige l'activité du ministère public sur le territoire cantonal, et assure une politique uniforme en matière de lutte contre la criminalité.
+<sup>1</sup> Le procureur général définit et assure une politique uniforme en matière de lutte contre la criminalité. \*
 
-<sup>2</sup> Il veille à la bonne marche des offices régionaux du ministère public et, au besoin, dirige les procédures qui leur sont confiées, en veillant notamment au principe de célérité.
+<sup>2</sup> Il veille à la bonne marche du ministère public, notamment s'agissant de la répartition équitable de la charge de travail entre les magistrats et du respect des principes régissant la procédure pénale. \*
 
-<sup>3</sup> Il veille à une répartition équitable de la charge de travail entre les représentants du ministère public.
+<sup>3</sup> … \*
 
 <sup>4</sup> Il a la compétence de:
 
-- a) donner des instructions et édicter des directives aux premiers procureurs, procureurs et substituts, à la police et aux autorités dans les domaines touchant l'instruction pénale;
+- a) \* donner des instructions et édicter des directives au procureur général adjoint, aux premiers procureurs, aux procureurs, aux substituts et aux greffiers, à la police et aux autres autorités de poursuite pénale;
 - b) prendre position lors des procédures de consultation en matière pénale;
-- c) saisir un premier procureur, un procureur ou un substitut d'une cause;
-- d) dessaisir un premier procureur, un procureur ou un substitut d'un dossier, pour s'en charger lui-même ou en charger un autre premier procureur, un procureur ou un substitut.
+- c) \* se saisir lui-même ou saisir le procureur général adjoint, un premier procureur, un procureur, un substitut ou un greffier d'un dossier;
+- d) \* se dessaisir ou dessaisir le procureur général adjoint, un premier procureur, un procureur, un substitut ou un greffier d'un dossier pour en charger un autre magistrat ou un autre greffier du même office ou s'en charger lui-même.
 
-###### Art. 7 Compétences de l'office central du ministère public
+###### Art. 7 Compétences des offices du ministère public \*
 
-<sup>1</sup> L'office central du ministère public est compétent:
+<sup>1</sup> L'office central du ministère public est compétent sur l'ensemble du territoire: \*
 
 - a) pour les affaires importantes, notamment de criminalité économique, de stupéfiants et de crime organisé;
 - b) en matière d'entraide judiciaire;
 - c) en matière de conflits de fors.
 
-###### Art. 8 Compétences du premier procureur et de l'office régional du ministère public
+<sup>2</sup> Les offices régionaux du ministère public connaissent des affaires qui ne relèvent pas de la compétence matérielle de l'office central, selon les règles de for du Code de procédure pénale. \*
 
-<sup>1</sup> Sous réserve des compétences du procureur général, le premier procureur veille à la bonne marche de son office et assume la responsabilité de sa direction administrative. Il veille à la répartition équitable de la charge de travail entre les procureurs et les substituts de son office et à l'application des directives. Il a la compétence de:
+###### Art. 8 Compétences du procureur général adjoint et des premiers procureurs \*
 
-- a) donner des instructions sur les dossiers de son office;
-- b) saisir un procureur ou un substitut de son office d'une cause;
-- c) dessaisir un procureur ou un substitut de son office d'une cause pour s'en charger lui-même, ou la confier à un procureur ou un substitut de son office.
+<sup>1</sup> Sous réserve des compétences du procureur général, le procureur général adjoint et les premiers procureurs veillent à la bonne marche de leur office, à la répartition équitable de la charge de travail entre les procureurs, les substituts et les greffiers de leur office et à l'application des directives. Ils ont la compétence de: \*
+
+- a) \* donner des instructions sur les dossiers de leur office;
+- b) \* se saisir eux-mêmes ou saisir un procureur, un substitut ou un greffier de leur office d'un dossier;
+- c) \* se dessaisir ou dessaisir un procureur, un substitut ou un greffier de leur office d'un dossier pour en charger un autre magistrat ou un autre greffier de leur office ou s'en charger eux-mêmes.
 
 <sup>2</sup> … \*
 
-<sup>3</sup> L'office régional connaît des affaires qui ne relèvent pas de la compétence de l'office central.
+<sup>3</sup> … \*
 
-###### Art. 9 Compétences du substitut
+###### Art. 9 Compétences du substitut \*
 
-<sup>1</sup> Le substitut est compétent pour rendre des ordonnances pénales.
+<sup>1</sup> Le substitut est compétent dans toutes les affaires où le prévenu encourt une amende, une peine pécuniaire de 180 jours-amende au plus ou une peine privative de liberté de six mois au plus. \*
 
-<sup>2</sup> Aux conditions de l'alinéa 3, le procureur général, le procureur général adjoint ou le premier procureur peut confier à un substitut les actes d'instruction et de représentation suivants:
+<sup>2</sup> Aux conditions de l'alinéa 3, le procureur général, le procureur général adjoint, un premier procureur ou un procureur peut confier à un substitut les actes d'instruction et de représentation suivants: \*
 
 - a) l'audition du prévenu;
 - b) l'audition du témoin;
@@ -121,9 +123,21 @@ ordonne:
 - k) la délivrance de mandats de comparution, d'amener et de recherches se rapportant directement à l'administration déléguée d'un moyen de preuve;
 - l) la représentation du ministère public dans les affaires de la compétence du juge de district.
 
-<sup>3</sup> Ces actes d'instruction et de représentation sont limités à l'infraction pour laquelle la procédure est engagée. Le substitut tient le procureur général, le procureur général adjoint ou le premier procureur informé.
+<sup>3</sup> Ces actes d'instruction et de représentation sont limités à l'infraction pour laquelle la procédure est engagée. Le substitut informe au fur et à mesure le procureur général, le procureur général adjoint, le premier procureur ou le procureur qui lui a confié ces actes. \*
 
 <sup>4</sup> La délégation de l'administration des preuves et de la représentation du ministère public devant le juge de district n'est pas sujette à recours.
+
+###### Art. 9a \* Compétences du greffier
+
+<sup>1</sup> Le greffier assiste les magistrats du ministère public, notamment par l'étude de dossiers, la rédaction d'avis de droit, la tenue de procès-verbaux et l'élaboration de projet de décisions.
+
+<sup>2</sup> Le procureur général, le procureur général adjoint, un premier procureur ou un procureur peut déléguer à un greffier la compétence de mener l'instruction et prononcer une ordonnance pénale lorsque la peine encourue ne semble pas dépasser une amende ou une peine pécuniaire de 90 jours-amende au plus.
+
+<sup>3</sup> Aux conditions de l'alinéa 4, le procureur général, le procureur général adjoint, un premier procureur ou un procureur peut confier à un greffier les actes d'instruction énumérés à l'article 9 alinéa 2 lettres a à k de la présente loi, lorsque la peine encourue semble ne pas dépasser 180 jours-amende ou une privation de liberté de six mois.
+
+<sup>4</sup> Ces actes d'instruction sont limités à l'infraction pour laquelle la procédure est engagée. Le greffier informe au fur et à mesure le procureur général, le procureur général adjoint, le premier procureur ou le procureur qui lui a confié ces actes.
+
+<sup>5</sup> La délégation de l'administration des preuves n'est pas sujette à recours.
 
 ## 2.3 Tribunaux et autres autorités \*
 
@@ -341,8 +355,10 @@ ordonne:
 
 <sup>1</sup> Les ordonnances de classement, de non-entrée en matière et de suspension doivent être approuvées:
 
-- a) pour l'office central, par le procureur général ou son adjoint;
+- a) \* pour l'office central, par le procureur général adjoint;
 - b) pour les offices régionaux, par le premier procureur.
+
+<sup>1<sup>bis</sup></sup> Dans tous les cas, l’approbation peut être donnée par le procureur général. \*
 
 <sup>2</sup> La procédure d'approbation est arrêtée dans le règlement interne ou par voie de directive.
 
@@ -352,8 +368,10 @@ ordonne:
 
 <sup>1</sup> Les ordonnances pénales doivent être approuvées:
 
-- a) pour l'office central, par le procureur général ou son adjoint;
+- a) \* pour l'office central, par le procureur général adjoint;
 - b) pour les offices régionaux, par le premier procureur.
+
+<sup>1<sup>bis</sup></sup> Dans tous les cas, l’approbation peut être donnée par le procureur général. \*
 
 <sup>2</sup> La procédure d'approbation est arrêtée dans le règlement interne ou par voie de directive.
 
@@ -380,11 +398,15 @@ ordonne:
 
 ###### Art. 40 Qualité pour interjeter recours
 
-<sup>1</sup> Le premier procureur ou le procureur qui a procédé en première instance a qualité pour interjeter recours.
+<sup>1</sup> Le premier procureur, le procureur ou le substitut qui a procédé en première instance a qualité pour interjeter recours. \*
+
+<sup>1<sup>bis</sup></sup> Le procureur général adjoint ou le premier procureur ont également la qualité d’interjeter recours auprès du Tribunal cantonal, s’agissant des affaires de leur office. \*
 
 <sup>2</sup> L'autorité administrative compétente en matière de contraventions n'a pas qualité pour interjeter recours.
 
-<sup>3</sup> Le procureur général a toujours qualité, subsidiairement, pour interjeter recours.
+<sup>3</sup> … \*
+
+<sup>4</sup> Le procureur général a toujours qualité pour interjeter recours. \*
 
 # 9 Frais de procédure et indemnités
 
@@ -420,7 +442,7 @@ ordonne:
 
 <sup>1</sup> Le droit cantonal traitant de la procédure pénale est adapté comme il suit:
 
-- a) les compétences attribuées au juge d'instruction relèvent du premier procureur, du procureur ou du substitut;
+- a) \* les compétences attribuées au juge d'instruction relèvent du procureur général, du procureur général adjoint, du premier procureur, du procureur, du substitut ou du greffier;
 - b) les moyens de la plainte et de l'appel s'entendent du recours et de l'appel au sens du code de procédure pénale suisse;
 - c) toute référence au code cantonal de procédure pénale concerne la disposition correspondante du code de procédure pénale suisse.
 
@@ -493,6 +515,36 @@ RCV BO/Abl. 13/2009, 26/2010
 | 09.09.2020 | 01.01.2021 | Art. 31 al. 1<sup>bis</sup> | introduit | RO/AGS 2020-082, 2020-083 |
 | 09.09.2020 | 01.01.2021 | Art. 31 al. 2 | abrogé | RO/AGS 2020-082, 2020-083 |
 | 09.09.2020 | 01.01.2021 | Art. 31 al. 3 | introduit | RO/AGS 2020-082, 2020-083 |
+| 07.09.2023 | 01.01.2024 | Art. 6 | titre modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 6 al. 1 | modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 6 al. 2 | modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 6 al. 3 | abrogé | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 6 al. 4, a) | modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 6 al. 4, c) | modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 6 al. 4, d) | modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 7 | titre modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 7 al. 1 | modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 7 al. 2 | introduit | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 8 | titre modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 8 al. 1 | modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 8 al. 1, a) | modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 8 al. 1, b) | modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 8 al. 1, c) | modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 8 al. 3 | abrogé | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 9 | titre modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 9 al. 1 | modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 9 al. 2 | modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 9 al. 3 | modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 9a | introduit | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 36 al. 1, a) | modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 36 al. 1<sup>bis</sup> | introduit | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 37 al. 1, a) | modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 37 al. 1<sup>bis</sup> | introduit | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 40 al. 1 | modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 40 al. 1<sup>bis</sup> | introduit | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 40 al. 3 | abrogé | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 40 al. 4 | introduit | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 45 al. 1, a) | modifié | RO/AGS 2023-130 |
 
 # Tableau des modifications par disposition
 
@@ -501,7 +553,28 @@ RCV BO/Abl. 13/2009, 26/2010
 | Acte législatif | 11.02.2009 | 01.01.2011 | première version | BO/Abl. 13/2009, 26/2010 |
 | Art. 2 al. 1 | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 52/2012 |
 | Art. 2 al. 2 | 13.09.2012 | 01.01.2013 | abrogé | BO/Abl. 39/2012, 52/2012 |
+| Art. 6 | 07.09.2023 | 01.01.2024 | titre modifié | RO/AGS 2023-130 |
+| Art. 6 al. 1 | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. 6 al. 2 | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. 6 al. 3 | 07.09.2023 | 01.01.2024 | abrogé | RO/AGS 2023-130 |
+| Art. 6 al. 4, a) | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. 6 al. 4, c) | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. 6 al. 4, d) | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. 7 | 07.09.2023 | 01.01.2024 | titre modifié | RO/AGS 2023-130 |
+| Art. 7 al. 1 | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. 7 al. 2 | 07.09.2023 | 01.01.2024 | introduit | RO/AGS 2023-130 |
+| Art. 8 | 07.09.2023 | 01.01.2024 | titre modifié | RO/AGS 2023-130 |
+| Art. 8 al. 1 | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. 8 al. 1, a) | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. 8 al. 1, b) | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. 8 al. 1, c) | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
 | Art. 8 al. 2 | 09.05.2019 | 01.01.2021 | abrogé | RO/AGS 2020-054 |
+| Art. 8 al. 3 | 07.09.2023 | 01.01.2024 | abrogé | RO/AGS 2023-130 |
+| Art. 9 | 07.09.2023 | 01.01.2024 | titre modifié | RO/AGS 2023-130 |
+| Art. 9 al. 1 | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. 9 al. 2 | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. 9 al. 3 | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. 9a | 07.09.2023 | 01.01.2024 | introduit | RO/AGS 2023-130 |
 | Titre 2.3 | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 52/2012 |
 | Art. 11 | 13.09.2012 | 01.01.2013 | révisé totalement | BO/Abl. 39/2012, 52/2012 |
 | Art. 23 al. 2 | 09.05.2019 | 01.03.2020 | modifié | RO/AGS 2019-077, 2019-078 |
@@ -521,6 +594,15 @@ RCV BO/Abl. 13/2009, 26/2010
 | Art. 31 al. 2 | 09.09.2020 | 01.01.2021 | abrogé | RO/AGS 2020-082, 2020-083 |
 | Art. 31 al. 3 | 09.09.2020 | 01.01.2021 | introduit | RO/AGS 2020-082, 2020-083 |
 | Art. 34a | 11.11.2016 | 01.01.2018 | introduit | BO/Abl. 49/2016, 49/2017 |
+| Art. 36 al. 1, a) | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. 36 al. 1<sup>bis</sup> | 07.09.2023 | 01.01.2024 | introduit | RO/AGS 2023-130 |
+| Art. 37 al. 1, a) | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. 37 al. 1<sup>bis</sup> | 07.09.2023 | 01.01.2024 | introduit | RO/AGS 2023-130 |
 | Art. 38 al. 2 | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 52/2012 |
 | Art. 38 al. 2, a) | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 52/2012 |
 | Art. 38 al. 2, b) | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 52/2012 |
+| Art. 40 al. 1 | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. 40 al. 1<sup>bis</sup> | 07.09.2023 | 01.01.2024 | introduit | RO/AGS 2023-130 |
+| Art. 40 al. 3 | 07.09.2023 | 01.01.2024 | abrogé | RO/AGS 2023-130 |
+| Art. 40 al. 4 | 07.09.2023 | 01.01.2024 | introduit | RO/AGS 2023-130 |
+| Art. 45 al. 1, a) | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
