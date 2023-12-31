@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2023-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20231201/it/xml/fedlex-data-admin-ch-eli-cc-2007-252-20231201-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2007-252-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFF<br>sulle agevolazioni doganali per le merci in base allo scopo
 
 (Ordinanza sulle agevolazioni doganali, OADo)
 
-del 4 aprile 2007 (Stato 1° dicembre 2023)
+del 4 aprile 2007 (Stato 1° gennaio 2024)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -379,10 +379,10 @@ Allegato 1
 | 1008. 10 29 | Grano saraceno | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
 | 1008. 29 29 | Miglio | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
 | 1008. 30 20 | Scagliola | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
-| 1008. 40 29 | Fonio *(Digitaria spp.)* | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.50 |
-| 1008. 50 29 | Quinoa *(Chenopodium quinoa)* | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.50 |
+| 1008. 40 29 | Fonio (*Digitaria spp.*) | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 6.— |
+| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 6.— |
 | 1008. 60 39 | Triticale | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 6.00 |
-| 1008. 90 27 | Altri cereali | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.50 |
+| 1008. 90 27 | Altri cereali | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 6.— |
 | 1102. 20 10 | Farina di granturco | per l’alimentazione umana, senza residui per il foraggiamento | 20.— |
 | 1102. 90 51 | Farina di riso | per l’alimentazione umana, senza residui per il foraggiamento | 20.— |
 | 1102. 90 61 | Farine di altri cereali | per l’alimentazione umana, senza residui per il foraggiamento | 20.— |
