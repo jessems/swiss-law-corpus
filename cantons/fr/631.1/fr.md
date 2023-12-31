@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.1"
 title: "Gesetz über die direkten Kantonssteuern"
 lang: "fr"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/7713/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/7931/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32093"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les impôts cantonaux directs
 
 (LICD)
 
-du 06.06.2000 (version entrée en vigueur le 01.01.2023)
+du 06.06.2000 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -541,7 +541,7 @@ Décrète:
 - i) un montant qui équivaut au revenu restant après prise en compte des déductions des lettres a à h est accordé au contribuable séjournant de façon durable dans un établissement du canton dans lequel il aurait droit à une prestation complémentaire lorsque:
   -  le revenu total dont dispose le contribuable, y compris les prestations complémentaires et déduction faite des frais de pension, n'excède pas le montant laissé au pensionnaire pour ses dépenses personnelles en vertu de la législation cantonale sur les prestations complémentaires, et
   -  le contribuable a une fortune nette dont le total ne dépasse pas le montant limite non pris en compte pour une personne seule en vertu de la législation fédérale sur les prestations complémentaires;
-- j) le montant effectivement reçu à titre d'indemnités forfaitaires en matière d'aide et de soins à domicile, au maximum 9000 francs par an.
+- j) le montant effectivement reçu à titre d'indemnités forfaitaires en matière d'aide et de soins à domicile.
 
 <sup>2</sup> Sont en outre déductibles:
 
@@ -837,7 +837,7 @@ Décrète:
 - d) pour la tranche de fortune comprise entre 200'001 et 400'000 francs:
 - e) pour la tranche de fortune comprise entre 400'001 et 700'000 francs:
 - f) pour la tranche de fortune comprise entre 700'001 et 1'000'000 de francs:
-- g) pour la tranche de fortune comprise entre 1'000'000 et 1'200'000 francs:
+- g) pour la tranche de fortune comprise entre 1'000'001 et 1'200'000 francs:
 - h) pour les montants supérieurs à 1'200'000 francs:
 
 <sup>2</sup> Les fractions de fortune sont arrondies au millier inférieur.
@@ -1504,7 +1504,7 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 <sup>1</sup> Le capital propre imposable des sociétés de capitaux et des sociétés coopératives qui sont en liquidation à la fin d'une période fiscale correspond à leur fortune nette.
 
-<sup>2</sup> La fortune nette est déterminée conformément aux dispositions applicables aux personnes physiques.
+<sup>2</sup> …
 
 ###### Art. 120 Associations, fondations et autres personnes morales
 
@@ -1624,6 +1624,29 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 <sup>3</sup> Dans le cadre des attributions prévues aux alinéas 1 et 2, le Service cantonal des contributions interconnecte les données provenant du registre du contrôle des habitants avec les données de son registre des contribuables par procédure d'appel, par le biais de la plate-forme informatique cantonale prévue à l'article 16 de la loi du 23 mai 1986 sur le contrôle des habitants. Cet appariement peut être effectué à des fins de vérification de l'exhaustivité du registre des contribuables ainsi qu'à des fins d'investigation fiscale.
 
+###### Art. 137a Registre des personnes morales
+
+<sup>1</sup> Le Service cantonal des contributions établit et tient à jour un registre des personnes morales qui ont leur siège ou un établissement stable dans le canton de Fribourg afin d'assurer l'exhaustivité de la taxation et de la perception des impôts prévus dans la présente loi.
+
+<sup>2</sup> Le registre des personnes morales est établi et mis à jour par interfaçage:
+
+- a) avec les données du registre du commerce, pour les personnes morales domiciliées dans le canton;
+- b) avec les données du registre foncier, pour les personnes morales imposées de manière limitée dans le canton en raison d'un immeuble.
+
+<sup>3</sup> Le Service cantonal des contributions peut en outre, à des fins d'investigation fiscale, procéder à des appariements de données entre le registre des personnes morales, le registre du commerce et le registre foncier.
+
+###### Art. 137b Registre des immeubles
+
+<sup>1</sup> Le Service cantonal des contributions établit et tient à jour un registre des immeubles situés dans le canton de Fribourg afin d'assurer l'exhaustivité de la taxation et de la perception des impôts prévus dans la présente loi, ainsi que la taxe sur la plus-value prévue à l'article 113a de la loi du 2 décembre 2008 sur l'aménagement du territoire et les constructions.
+
+<sup>2</sup> Le registre comporte les immeubles imposés dans le canton de Fribourg, leurs valeurs fiscale, locative, de rendement ainsi que, le cas échéant, leur valeur vénale. Il comporte également les données concernant le ou la propriétaire, les charges et droits pour autant qu'ils soient pertinents pour la détermination des valeurs précitées ainsi que les informations liées aux frais d'entretien d'immeuble.
+
+<sup>3</sup> Le registre des immeubles est établi et mis à jour par interfaçage avec les données du registre foncier. Cet interfaçage peut être effectué à des fins de tenue et de vérification de l'exhaustivité du registre ainsi qu'à des fins d'investigation fiscale. Le Conseil d'Etat précise les données qui sont transmises de manière automatique.
+
+<sup>4</sup> En sus des données transmises automatiquement, le Service cantonal des contributions peut obtenir, de manière subsidiaire et sur demande, les actes notariés contenus dans les bases de données du registre foncier lorsque cela est nécessaire pour déterminer les données mentionnées à l'alinéa 2.
+
+<sup>5</sup> Il peut également obtenir les informations liées aux permis de construire octroyés par le Service des constructions et de l'aménagement ainsi que les estimations des valeurs d'assurance de l'Etablissement cantonal d'assurance des bâtiments lorsque ces informations sont nécessaires à la taxation et qu'elles ne sont pas transmises spontanément ou sur demande par le ou la contribuable.
+
 ## 5.2 Principes généraux de procédure
 
 ### 5.2.1 Devoirs des autorités
@@ -1672,6 +1695,8 @@ sont soumises à l'impôt à la source sur ces prestations.
 <sup>1</sup> Les autorités administratives et judiciaires de l'Etat et des communes communiquent sur demande et gratuitement, sous réserve du secret professionnel, tous les renseignements nécessaires à l'application de la présente loi aux autorités chargées de son exécution. Elles peuvent signaler spontanément à celles-ci les cas qui pourraient avoir fait l'objet d'une imposition incomplète.
 
 <sup>2</sup> Les organes des corporations et établissements auxquels ont été déléguées des tâches incombant à une administration publique sont assimilés, en ce qui concerne le devoir de collaborer, aux autorités mentionnées à l'alinéa 1.
+
+<sup>2a</sup> L'Office de la circulation et de la navigation fournit sur demande les renseignements relatifs à un véhicule et à son détenteur ainsi que les renseignements tirés du permis de circulation.
 
 <sup>3</sup> Les organes de La Poste Suisse et des établissements publics de crédit sont libérés de l'obligation de donner des renseignements et des informations concernant les faits sur lesquels ils doivent garder le secret en vertu de dispositions légales spéciales.
 
@@ -2163,7 +2188,7 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 <sup>2</sup> Lorsque, au décès du contribuable, la procédure n'est pas encore introduite ou qu'elle n'est pas terminée, elle peut être ouverte ou continuée contre les héritiers.
 
-<sup>3</sup> Les frais de mesures d'instruction peuvent être mis à la charge du contribuable en application de l'article 155 al. 2.
+<sup>3</sup> Les frais de mesures d'instruction peuvent être mis à la charge du contribuable en application de l'article 228 al. 2.
 
 <sup>4</sup> Au surplus, les dispositions concernant les principes généraux de procédure, les procédures de taxation et de recours s'appliquent par analogie.
 
@@ -2300,7 +2325,7 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 <sup>4</sup> Les montants payés en trop sont restitués avec intérêts rémunératoires.
 
-<sup>5</sup> Les montants encore dus sont exigés avec intérêts compensatoires à partir du terme général d'échéance de l'impôt.
+<sup>5</sup> …
 
 <sup>6</sup> Si le solde fixé dans le décompte final n'est pas acquitté au plus tard le trentième jour qui suit son échéance, il porte intérêts moratoires.
 
@@ -2332,7 +2357,7 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 <sup>2</sup> Le montant de l'impôt perçu à la source doit être versé au Service cantonal des contributions au plus tard le trentième jour qui suit l'échéance de l'impôt.
 
-<sup>3</sup> Des intérêts moratoires ou compensatoires sont dus en cas de paiement tardif ou insuffisant de l'impôt. Les montants payés en trop sont restitués avec intérêts rémunératoires. Les intérêts sont perçus aux conditions fixées par la Direction.
+<sup>3</sup> Des intérêts moratoires sont dus en cas de paiement tardif ou insuffisant de l'impôt. Les montants payés en trop sont restitués avec intérêts rémunératoires. Les intérêts sont perçus aux conditions fixées par la Direction.
 
 ###### Art. 209 Remboursement d'impôt
 
@@ -2425,6 +2450,8 @@ sont soumises à l'impôt à la source sur ces prestations.
 ###### Art. 217 Hypothèque légale
 
 <sup>1</sup> Les immeubles imposables sont grevés d'une hypothèque légale (art. 73 LACC) qui garantit le paiement de l'impôt sur les gains immobiliers et les bénéfices immobiliers réalisés dans un délai de trois ans depuis le jour où l'aliénation a déployé ses effets juridiques. Cette hypothèque garantit également le paiement de l'impôt sur le revenu, la fortune et le bénéfice afférent aux immeubles de l'année courante et des deux années précédentes.
+
+<sup>2</sup> Lorsque le débiteur de l'impôt ne s'acquitte pas de l'impôt sur les gains immobiliers ou de l'impôt sur le revenu ou le bénéfice dus suite à l'aliénation de l'immeuble et qu'il n'est plus propriétaire des immeubles grevés, le Service cantonal des contributions introduit une procédure d'exécution forcée contre ce dernier. Le gage n'est réalisé que si cette procédure échoue.
 
 ###### Art. 218 Sûretés en cas d'activité d'intermédiaire dans le commerce d'immeubles
 
@@ -3230,6 +3257,16 @@ BL/AGS 2000 f 267 / d 259
 | 12.10.2022 | Art. 133 al. 2 | introduit | 01.01.2023 | 2022_108 |
 | 12.10.2022 | Art. 192 al. 1 | modifié | 01.01.2023 | 2022_108 |
 | 12.10.2022 | Art. 206 al. 1, d) | abrogé | 01.01.2023 | 2022_108 |
+| 12.10.2023 | Art. 36 al. 1, j) | modifié | 01.01.2024 | 2023_086 |
+| 12.10.2023 | Art. 62 al. 1a, g) | modifié | 01.01.2024 | 2023_086 |
+| 12.10.2023 | Art. 119 al. 2 | abrogé | 01.01.2024 | 2023_086 |
+| 12.10.2023 | Art. 137a | introduit | 01.01.2024 | 2023_086 |
+| 12.10.2023 | Art. 137b | introduit | 01.01.2024 | 2023_086 |
+| 12.10.2023 | Art. 142 al. 2a | introduit | 01.01.2024 | 2023_086 |
+| 12.10.2023 | Art. 194 al. 3 | modifié | 01.01.2024 | 2023_086 |
+| 12.10.2023 | Art. 205 al. 5 | abrogé | 01.01.2024 | 2023_086 |
+| 12.10.2023 | Art. 208 al. 3 | modifié | 01.01.2024 | 2023_086 |
+| 12.10.2023 | Art. 217 al. 2 | introduit | 01.01.2024 | 2023_086 |
 
 # Tableau des modifications – Par article
 
@@ -3324,6 +3361,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 36 al. 1, b) | modifié | 12.10.2022 | 01.01.2023 | 2022_108 |
 | Art. 36 al. 1, c) | modifié | 12.10.2022 | 01.01.2023 | 2022_108 |
 | Art. 36 al. 1, d) | modifié | 21.11.2019 | 01.01.2020 | 2019_091 |
+| Art. 36 al. 1, j) | modifié | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 36 al. 2, a) | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 36 al. 2, a) | modifié | 12.10.2022 | 01.01.2023 | 2022_108 |
 | Art. 36 al. 2, b) | modifié | 12.10.2022 | 01.01.2023 | 2022_108 |
@@ -3386,6 +3424,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 62 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 62 al. 1 | abrogé | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 62 al. 1a | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 62 al. 1a, g) | modifié | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 62 al. 2 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 62 al. 3 | introduit | 16.10.2020 | 01.01.2022 | 2020_140 |
 | Art. 62a | introduit | 11.09.2003 | 01.01.2004 | 2003_112 |
@@ -3496,6 +3535,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 114 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 114 al. 1 | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 117 | abrogé | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 119 al. 2 | abrogé | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 120a | introduit | 11.10.2017 | 01.01.2018 | 2017_085 |
 | Art. 121 | modifié | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 121 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
@@ -3520,8 +3560,11 @@ BL/AGS 2000 f 267 / d 259
 | Art. 135 | modifié | 05.11.2003 | 01.01.2003 | 2003_156 |
 | Art. 137 | modifié | 16.11.2010 | 01.07.2010 | 2009_121 |
 | Art. 137 | modifié | 11.10.2017 | 01.01.2018 | 2017_085 |
+| Art. 137a | introduit | 12.10.2023 | 01.01.2024 | 2023_086 |
+| Art. 137b | introduit | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 139 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 140 al. 7 | introduit | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 142 al. 2a | introduit | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 143 | titre modifié | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 143 al. 1 | modifié | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 143 al. 2 | modifié | 07.11.2018 | 01.01.2019 | 2018_099 |
@@ -3572,16 +3615,19 @@ BL/AGS 2000 f 267 / d 259
 | Art. 192 | modifié | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 192 al. 1 | modifié | 12.10.2022 | 01.01.2023 | 2022_108 |
 | Art. 194 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
+| Art. 194 al. 3 | modifié | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 194 al. 5 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 194a | introduit | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 198 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 198 | modifié | 06.07.2012 | 01.01.2013 | 2012_052a |
 | Art. 198 | modifié | 06.07.2012 | 01.01.2013 | 2012_052a (f) |
 | Art. 200 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
+| Art. 205 al. 5 | abrogé | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 206 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 206 al. 1, d) | abrogé | 12.10.2022 | 01.01.2023 | 2022_108 |
 | Art. 207 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 208 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 208 al. 3 | modifié | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 210 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 212 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 212 | abrogé | 15.12.2015 | 01.01.2016 | 2015_147 |
@@ -3599,6 +3645,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 216 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
 | Art. 217 | modifié | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 217 | modifié | 10.02.2012 | 01.01.2013 | 2012_016 |
+| Art. 217 al. 2 | introduit | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Section 5.11 | introduit | 11.10.2017 | 01.01.2018 | 2017_085 |
 | Art. 218a | introduit | 11.10.2017 | 01.01.2018 | 2017_085 |
 | Art. 220 | modifié | 06.10.2009 | 01.01.2010 | 2009_110 |

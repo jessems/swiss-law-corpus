@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.1"
 title: "Gesetz über die direkten Kantonssteuern"
 lang: "de"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/7713/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/7931/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32093"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die direkten Kantonssteuern
 
 (DStG)
 
-vom 06.06.2000 (Fassung in Kraft getreten am 01.01.2023)
+vom 06.06.2000 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -541,7 +541,7 @@ beschliesst:
 - i) ein Betrag, der dem nach den Abzügen der Buchstaben a–h verbleibenden Einkommen entspricht, wird der steuerpflichtigen Person, die sich dauernd in einem Heim des Kantons, in dem sie Anspruch auf Ergänzungsleistungen hätte, aufhält, gewährt, wenn:
   -  das Gesamteinkommen, über welches die steuerpflichtige Person verfügt, einschliesslich der Ergänzungsleistungen und des Abzugs der Pflegekosten, nicht den Betrag übersteigt, welcher den Heimbewohnern im Sinne der kantonalen Gesetzgebung über die Ergänzungsleistungen für persönliche Auslagen überlassen bleibt, und
   -  die steuerpflichtige Person über ein Reinvermögen verfügt, das den anrechenbaren Betrag für eine alleinstehende Person im Sinne der eidgenössischen Gesetzgebung über die Ergänzungsleistungen nicht übersteigt;
-- j) die effektiv erhaltenen Pauschalentschädigungen für die Hilfe und Pflege zu Hause, bis zum Betrag von jährlich 9000 Franken.
+- j) die effektiv erhaltenen Pauschalentschädigungen für die Hilfe und Pflege zu Hause.
 
 <sup>2</sup> Zusätzlich werden abgezogen:
 
@@ -837,7 +837,7 @@ beschliesst:
 - d) für die Vermögenstranche von 200'001 bis 400'000 Franken:
 - e) für die Vermögenstranche von 400'001 bis 700'000 Franken:
 - f) für die Vermögenstranche von 700'001 bis 1'000'000 Franken:
-- g) für die Vermögenstranche von 1'000'000 bis 1'200'000 Franken:
+- g) für die Vermögenstranche von 1'000'001 bis 1'200'000 Franken:
 - h) für die Vermögensbeträge über 1'200'000 Franken:
 
 <sup>2</sup> Vermögensbruchteile werden auf den nächst tieferen Betrag von 1000 Franken abgerundet.
@@ -1504,7 +1504,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>1</sup> Als steuerbares Eigenkapital von Kapitalgesellschaften und Genossenschaften, die sich am Ende einer Steuerperiode in Liquidation befinden, gilt das Reinvermögen.
 
-<sup>2</sup> Die Ermittlung des Reinvermögens richtet sich nach den für die natürlichen Personen geltenden Vorschriften.
+<sup>2</sup> …
 
 ###### Art. 120 Vereine, Stiftungen und übrige juristische Personen
 
@@ -1624,6 +1624,29 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>3</sup> Im Rahmen der Befugnisse nach den Absätzen 1 und 2 kann die Kantonale Steuerverwaltung die Daten der kantonalen Informatikplattform des Einwohnerregisters nach Artikel 16 des Gesetzes vom 23. Mai 1986 über die Einwohnerkontrolle im Abrufverfahren mit den Daten ihres Steuerregisters abgleichen. Dieser Abgleich kann zur Prüfung der Vollständigkeit des Steuerregisters sowie zu Steuerprüfungszwecken erfolgen.
 
+###### Art. 137a Register der juristischen Personen
+
+<sup>1</sup> Die Kantonale Steuerverwaltung erstellt und führt ein Register der juristischen Personen, die ihren Sitz oder eine Betriebsstätte im Kanton Freiburg haben, um eine vollständige Veranlagung und den vollständigen Bezug der in diesem Gesetz vorgesehenen Steuern zu gewährleisten.
+
+<sup>2</sup> Das Register der juristischen Personen wird über eine Schnittstelle zur Verknüpfung mit folgenden Daten erstellt und nachgeführt:
+
+- a) Daten des Handelsregisters, für die im Kanton domizilierten juristischen Personen;
+- b) Grundbuchdaten, für die juristischen Personen, die im Kanton aufgrund eines Grundstücks beschränkt besteuert werden.
+
+<sup>3</sup> Die Kantonale Steuerverwaltung kann zudem zu Steuerprüfungszwecken Daten des Registers der juristischen Personen, des Handelsregisters und des Grundbuchs untereinander abgleichen.
+
+###### Art. 137b Register der Grundstücke
+
+<sup>1</sup> Die Kantonale Steuerverwaltung erstellt und führt ein Register der im Kanton Freiburg gelegenen Grundstücke, um eine vollständige Veranlagung und den vollständigen Bezug der in diesem Gesetz vorgesehenen Steuern sowie der Mehrwertabgabe nach Artikel 113a des Raumplanungs- und Baugesetzes zu gewährleisten.
+
+<sup>2</sup> Das Register enthält die im Kanton Freiburg besteuerten Grundstücke, ihren Steuerwert, ihren Mietwert, ihren Ertragswert und gegebenenfalls ihren Verkehrswert. Es enthält auch Angaben über den Eigentümer, zu Grundlasten und Rechten, soweit sie für die Bestimmung der oben genannten Werte relevant sind, und Informationen über die Liegenschaftsunterhaltskosten.
+
+<sup>3</sup> Das Register der Grundstücke wird über eine Schnittstelle zur Verknüpfung mit den Grundbuchdaten erstellt und nachgeführt. Diese Verknüpfung kann zur Registerführung und Prüfung der Vollständigkeit des Registers sowie zu Steuerprüfungszwecken erfolgen. Der Staatsrat bestimmt, welche Daten automatisch übertragen werden.
+
+<sup>4</sup> Zusätzlich zu den automatisch übertragenen Daten kann sich die Kantonale Steuerverwaltung subsidiär und auf Antrag auch notarielle Urkunden aus den Grundbuchdatenbanken verschaffen, wenn dies zur Bestimmung der Angaben nach Absatz 2 erforderlich ist.
+
+<sup>5</sup> Die Kantonale Steuerverwaltung kann auch Informationen zu Baubewilligungen des Bau- und Raumplanungsamts und Schätzungen der Versicherungswerte der Kantonalen Gebäudeversicherung einholen, wenn diese Informationen für die Veranlagung erforderlich sind und nicht spontan oder auf Anfrage von der steuerpflichtigen Person übermittelt werden.
+
 ## 5.2 Allgemeine Verfahrensgrundsätze
 
 ### 5.2.1 Amtspflichten
@@ -1672,6 +1695,8 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 <sup>1</sup> Unter Vorbehalt des Berufsgeheimnisses erteilen die Verwaltungs- und Gerichtsbehörden des Staates und der Gemeinden kostenlos den mit dem Vollzug dieses Gesetzes beauftragten Behörden auf Ersuchen hin alle erforderlichen Auskünfte. Sie können den Steuerbehörden von sich aus Mitteilung machen, wenn sie vermuten, dass eine Veranlagung unvollständig ist.
 
 <sup>2</sup> Organe von Körperschaften und Anstalten, soweit sie Aufgaben der öffentlichen Verwaltung wahrnehmen, haben die gleiche Pflicht zur Amtshilfe wie die Behörden nach Absatz 1.
+
+<sup>2a</sup> Das Amt für Strassenverkehr und Schifffahrt erteilt auf Anfrage Auskünfte zu einem Fahrzeug und zum Fahrzeughalter und Auskünfte aus dem Fahrzeugausweis.
 
 <sup>3</sup> Von der Auskunfts- und Mitteilungspflicht ausgenommen sind die Organe der Schweizerischen Post und der öffentlichen Kreditinstitute für Tatsachen, die einer besonderen, gesetzlich auferlegten Geheimhaltung unterstehen.
 
@@ -2163,7 +2188,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>2</sup> Das Verfahren, das beim Tod der steuerpflichtigen Person noch nicht eingeleitet oder noch nicht abgeschlossen ist, wird gegenüber den Erben eingeleitet oder fortgesetzt.
 
-<sup>3</sup> Die Kosten von Untersuchungsmassnahmen können der steuerpflichtigen Person in Anwendung von Artikel 155 Abs. 2 auferlegt werden.
+<sup>3</sup> Die Kosten von Untersuchungsmassnahmen können in Anwendung von Artikel 228 Abs. 2 der steuerpflichtigen Person auferlegt werden.
 
 <sup>4</sup> Im Übrigen gelten die Vorschriften über die Verfahrensgrundsätze, das Veranlagungs- und das Beschwerdeverfahren sinngemäss.
 
@@ -2300,7 +2325,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>4</sup> Zuviel bezahlte Beträge werden mit einem Vergütungszins zurückerstattet.
 
-<sup>5</sup> Noch ausstehende Beträge werden mit Ausgleichszins ab dem allgemeinen Fälligkeitstermin der Steuer nachgefordert.
+<sup>5</sup> …
 
 <sup>6</sup> Wird der in der Schlussabrechnung festgelegte Restbetrag nicht spätestens am dreissigsten Tag nach Fälligkeit entrichtet, so wird ein Verzugszins geschuldet.
 
@@ -2332,7 +2357,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>2</sup> Der Betrag der Quellensteuer ist der Kantonalen Steuerverwaltung innert 30 Tagen nach Fälligkeit zu überweisen.
 
-<sup>3</sup> Verzugs- oder Ausgleichszinsen werden im Fall einer verspäteten oder unvollständigen Bezahlung der Steuer geschuldet. Zuviel bezahlte Beträge werden mit einem Vergütungszins zurückerstattet. Die Zinsen werden gemäss den von der Direktion festgelegten Bedingungen erhoben.
+<sup>3</sup> Verzugszinsen werden im Fall einer verspäteten oder unvollständigen Bezahlung der Steuer geschuldet. Zuviel bezahlte Beträge werden mit einem Vergütungszins zurückerstattet. Die Zinsen werden gemäss den von der Direktion festgelegten Bedingungen erhoben.
 
 ###### Art. 209 Steuerrückerstattung
 
@@ -2425,6 +2450,8 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 ###### Art. 217 Gesetzliches Grundpfandrecht
 
 <sup>1</sup> Auf den der Steuer unterliegenden Grundstücken besteht ein gesetzliches Grundpfandrecht (Art. 73 EGZGB) für die Grundstückgewinnsteuer und die Liegenschaftsgewinne, die innert 3 Jahren seit dem Tag erzielt wurden, an dem die Veräusserung rechtswirksam geworden ist. Dieses Pfandrecht garantiert auch die Zahlung der auf die Grundstücke entfallenden Einkommens-, Vermögens- und Gewinnsteuer des laufenden und der letzten 2 Jahre.
+
+<sup>2</sup> Entrichtet der Steuerschuldner die nach einer Grundstückveräusserung anfallende Grundstückgewinnsteuer bzw. Einkommens- oder Gewinnsteuer nicht und ist er nicht mehr Eigentümer der belasteten Grundstücke, so leitet die Kantonale Steuerverwaltung ein Zwangsvollstreckungsverfahren gegen ihn ein. Die Grundpfandverwertung erfolgt nur, wenn dieses Verfahren scheitert.
 
 ###### Art. 218 Sicherstellung der für die Vermittlungstätigkeit an Grundstücken geschuldeten Steuern
 
@@ -3232,6 +3259,16 @@ BL/AGS 2000 f 267 / d 259
 | 12.10.2022 | Art. 133 Abs. 2 | eingefügt | 01.01.2023 | 2022_108 |
 | 12.10.2022 | Art. 192 Abs. 1 | geändert | 01.01.2023 | 2022_108 |
 | 12.10.2022 | Art. 206 Abs. 1, d) | aufgehoben | 01.01.2023 | 2022_108 |
+| 12.10.2023 | Art. 36 Abs. 1, j) | geändert | 01.01.2024 | 2023_086 |
+| 12.10.2023 | Art. 62 Abs. 1a, g) | geändert | 01.01.2024 | 2023_086 |
+| 12.10.2023 | Art. 119 Abs. 2 | aufgehoben | 01.01.2024 | 2023_086 |
+| 12.10.2023 | Art. 137a | eingefügt | 01.01.2024 | 2023_086 |
+| 12.10.2023 | Art. 137b | eingefügt | 01.01.2024 | 2023_086 |
+| 12.10.2023 | Art. 142 Abs. 2a | eingefügt | 01.01.2024 | 2023_086 |
+| 12.10.2023 | Art. 194 Abs. 3 | geändert | 01.01.2024 | 2023_086 |
+| 12.10.2023 | Art. 205 Abs. 5 | aufgehoben | 01.01.2024 | 2023_086 |
+| 12.10.2023 | Art. 208 Abs. 3 | geändert | 01.01.2024 | 2023_086 |
+| 12.10.2023 | Art. 217 Abs. 2 | eingefügt | 01.01.2024 | 2023_086 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -3326,6 +3363,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 36 Abs. 1, b) | geändert | 12.10.2022 | 01.01.2023 | 2022_108 |
 | Art. 36 Abs. 1, c) | geändert | 12.10.2022 | 01.01.2023 | 2022_108 |
 | Art. 36 Abs. 1, d) | geändert | 21.11.2019 | 01.01.2020 | 2019_091 |
+| Art. 36 Abs. 1, j) | geändert | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 36 Abs. 2, a) | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 36 Abs. 2, a) | geändert | 12.10.2022 | 01.01.2023 | 2022_108 |
 | Art. 36 Abs. 2, b) | geändert | 12.10.2022 | 01.01.2023 | 2022_108 |
@@ -3388,6 +3426,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 62 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 62 Abs. 1 | aufgehoben | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 62 Abs. 1a | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 62 Abs. 1a, g) | geändert | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 62 Abs. 2 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 62 Abs. 3 | eingefügt | 16.10.2020 | 01.01.2022 | 2020_140 |
 | Art. 62a | eingefügt | 11.09.2003 | 01.01.2004 | 2003_112 |
@@ -3498,6 +3537,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 114 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 114 Abs. 1 | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 117 | aufgehoben | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 119 Abs. 2 | aufgehoben | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 120a | eingefügt | 11.10.2017 | 01.01.2018 | 2017_085 |
 | Art. 121 | geändert | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 121 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
@@ -3522,8 +3562,11 @@ BL/AGS 2000 f 267 / d 259
 | Art. 135 | geändert | 05.11.2003 | 01.01.2003 | 2003_156 |
 | Art. 137 | geändert | 16.11.2010 | 01.07.2010 | 2009_121 |
 | Art. 137 | geändert | 11.10.2017 | 01.01.2018 | 2017_085 |
+| Art. 137a | eingefügt | 12.10.2023 | 01.01.2024 | 2023_086 |
+| Art. 137b | eingefügt | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 139 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 140 Abs. 7 | eingefügt | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 142 Abs. 2a | eingefügt | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 143 | Titel geändert | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 143 Abs. 1 | geändert | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 143 Abs. 2 | geändert | 07.11.2018 | 01.01.2019 | 2018_099 |
@@ -3574,16 +3617,19 @@ BL/AGS 2000 f 267 / d 259
 | Art. 192 | geändert | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 192 Abs. 1 | geändert | 12.10.2022 | 01.01.2023 | 2022_108 |
 | Art. 194 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
+| Art. 194 Abs. 3 | geändert | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 194 Abs. 5 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 194a | eingefügt | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 198 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 198 | geändert | 06.07.2012 | 01.01.2013 | 2012_052a |
 | Art. 198 | geändert | 06.07.2012 | 01.01.2013 | 2012_052a (f) |
 | Art. 200 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
+| Art. 205 Abs. 5 | aufgehoben | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 206 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 206 Abs. 1, d) | aufgehoben | 12.10.2022 | 01.01.2023 | 2022_108 |
 | Art. 207 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 208 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 208 Abs. 3 | geändert | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 210 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 212 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 212 | aufgehoben | 15.12.2015 | 01.01.2016 | 2015_147 |
@@ -3601,6 +3647,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 216 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
 | Art. 217 | geändert | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 217 | geändert | 10.02.2012 | 01.01.2013 | 2012_016 |
+| Art. 217 Abs. 2 | eingefügt | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Abschnitt 5.11 | eingefügt | 11.10.2017 | 01.01.2018 | 2017_085 |
 | Art. 218a | eingefügt | 11.10.2017 | 01.01.2018 | 2017_085 |
 | Art. 220 | geändert | 06.10.2009 | 01.01.2010 | 2009_110 |
