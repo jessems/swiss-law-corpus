@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "fr"
-version: "2021-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/2935/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/3540/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application du code pénal
 
 (LACP)
 
-du 12.05.2016 (état 01.09.2021)
+du 12.05.2016 (état 01.01.2024)
 
 Le Grand Conseil du canton du Valais
 
@@ -232,6 +232,12 @@ ordonne:[^1]
 ###### Art. 24 d) Département dont relève la santé publique
 
 <sup>1</sup> Le département dont relève la santé publique est l'autorité compétente pour recevoir, à des fins statistiques, les annonces en matière d'interruption de grossesse.
+
+###### Art. 24a \* e) Préposé à la protection des données et à la transparence
+
+<sup>1</sup> Dans le domaine de la protection des données personnelles, lorsque l’autorité compétente pour le traitement est cantonale, le préposé cantonal à la protection des données et à la transparence (préposé cantonal) est compétent en lieu et place du préposé fédéral.
+
+<sup>2</sup> Une vérification au sens de l’article 349g CP ne peut être effectuée qu’à l’encontre d’une autorité assujettie à la surveillance du préposé cantonal.
 
 ## 2.3 Procédures
 
@@ -855,12 +861,14 @@ RCV BO/Abl. 24/2016, 40/2017
 | 13.09.2019 | 01.01.2020 | Art. T2-1 | introduit | RO/AGS 2020-014, 2020-015 |
 | 08.06.2021 | 01.09.2021 | Titre 5.3 | introduit | RO/AGS 2021-101, 2021-102 |
 | 08.06.2021 | 01.09.2021 | Art. 86a | introduit | RO/AGS 2021-101, 2021-102 |
+| 16.03.2023 | 01.01.2024 | Art. 24a | introduit | RO/AGS 2023-089 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 12.05.2016 | 01.01.2018 | première version | BO/Abl. 24/2016, 40/2017 |
+| Art. 24a | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
 | Art. 28 al. 3 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-014, 2020-015 |
 | Art. 28 al. 4 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-014, 2020-015 |
 | Titre 5.3 | 08.06.2021 | 01.09.2021 | introduit | RO/AGS 2021-101, 2021-102 |
