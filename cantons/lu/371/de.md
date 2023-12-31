@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "371"
 title: "Verordnung über den Bevölkerungsschutz"
 lang: "de"
-version: "2023-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/371/versions/3986/show_as_json"
+version: "2024-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/371/versions/4290/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11699"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über den Bevölkerungsschutz
 
-vom 08.04.2008 (Stand 01.01.2023)
+vom 08.04.2008 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 5 Absatz 1, 6, 12a Absatz 4, 12b und 13 des Gesetzes über den Bevölkerungsschutz vom 19. Juni 2007[^1],
+gestützt auf die §§ 5 Absatz 1, 6, 12a Absatz 4, 12b und 13 des Gesetzes über den Bevölkerungsschutz vom 19. Juni 2007[^1] sowie § 1 Absatz 3 des Gesetzes über das öffentlich-rechtliche Arbeitsverhältnis (Personalgesetz, PG) vom 26. Juni 2001[^2],
 
 auf Antrag des Justiz- und Sicherheitsdepartementes, \*
 
@@ -31,7 +31,11 @@ beschliesst:
 
 ###### § 1a \* Kantonaler Führungsstab
 
-<sup>1</sup> Der kantonale Führungsstab ist für die Erstellung einer kantonalen Gefahren- und Risikoanalyse sowie für die in § 12a des Gesetzes über den Bevölkerungsschutz[^2] genannten Aufgaben beim Schutz kritischer Infrastrukturen von kantonaler Bedeutung zuständig.
+<sup>1</sup> Der kantonale Führungsstab ist für die Erstellung einer kantonalen Gefahren- und Risikoanalyse sowie für die in § 12a des Gesetzes über den Bevölkerungsschutz[^3] genannten Aufgaben beim Schutz kritischer Infrastrukturen von kantonaler Bedeutung zuständig.
+
+###### § 1b \* Regierungsrat
+
+<sup>1</sup> Der Regierungsrat regelt in einem Leistungsauftrag die Zielsetzungen und Aufgaben des kantonalen Führungsstabes, um die Lageverfolgung, die Vorsorgeplanung sowie die Grundbereitschaft für die Bewältigung von Katastrophen und Notlagen sicherzustellen.
 
 ###### § 2 Führung durch den Kanton
 
@@ -39,7 +43,7 @@ beschliesst:
 
 - a. Epidemien und Seuchen das Gesundheits- und Sozialdepartement,
 - b. Flüchtlingsströmen das Gesundheits- und Sozialdepartement,
-- c. Verkehrsereignissen die Luzerner Polizei[^3],
+- c. Verkehrsereignissen die Luzerner Polizei[^4],
 - d. Terror und Extremismus die Luzerner Polizei,
 - e. Unfällen mit Flugobjekten die Luzerner Polizei,
 - f. Trockenheit und Wassermangel die Dienststelle Umwelt und Energie.
@@ -52,7 +56,7 @@ beschliesst:
 
 <sup>1</sup> Das Justiz- und Sicherheitsdepartement regelt in einem Leistungsauftrag Aufgaben, Ausbildung, Entschädigung und Organisation der Notfallseelsorge.
 
-<sup>2</sup> Aufgabe, Ausbildung, Entschädigung und Organisation der Notfallärzte richten sich nach § 32 des Gesundheitsgesetzes vom 13. September 2005[^4].
+<sup>2</sup> Aufgabe, Ausbildung, Entschädigung und Organisation der Notfallärzte richten sich nach § 32 des Gesundheitsgesetzes vom 13. September 2005[^5].
 
 <sup>3</sup> Das Gesundheits- und Sozialdepartement und das Justiz- und Sicherheitsdepartement können mit weiteren Organisationen Leistungsverträge abschliessen.
 
@@ -60,17 +64,17 @@ beschliesst:
 
 ###### § 4 Kantonaler Führungsstab und Stabschef oder Stabschefin
 
-<sup>1</sup> Der kantonale Führungsstab (KFS) besteht aus einem Kernstab und weiteren Fachpersonen.
+<sup>1</sup> Der kantonale Führungsstab (KFS) gliedert sich in verschiedene Führungsgrundgebiete, die jeweils durch ein Stabsmitglied geleitet werden. \*
 
-<sup>2</sup> Der Stabschef oder die Stabschefin und deren Stellvertretung führen den kantonalen Führungsstab und sind verantwortlich für dessen Organisation und Ausbildung.
+<sup>2</sup> Der Stabschef oder die Stabschefin und deren Stellvertretung führen den kantonalen Führungsstab und sind verantwortlich für dessen Organisation und Ausbildung. Sie legen nach Rücksprache mit dem Justiz- und Sicherheitsdepartement in einer Weisung die Grundlagen für die Bereitschaft, die Führung und die Ausbildung des kantonalen Führungsstabes fest. \*
 
-<sup>3</sup> Sie werden von einem Sekretariat unterstützt.
+<sup>3</sup> Sie werden von der Abteilung Bevölkerungsschutz der Dienststelle Militär, Zivilschutz und Justizvollzug unterstützt. \*
 
 <sup>4</sup> Der kantonale Führungsstab hat einen Kommandoposten. \*
 
-###### § 5 Kernstab
+###### § 5 Fachbereiche \*
 
-<sup>1</sup> Im Kernstab sind mindestens folgende Fachbereiche vertreten:
+<sup>1</sup> Im kantonalen Führungsstab sind mindestens folgende Fachbereiche vertreten: \*
 
 - a. Polizei,
 - b. Feuerwehr,
@@ -85,7 +89,7 @@ beschliesst:
 
 ###### § 6 Weitere Fachpersonen
 
-<sup>1</sup> Es können bei Bedarf weitere Fachpersonen aus kantonalen oder kommunalen Verwaltungen oder aus der Privatwirtschaft hinzugezogen werden.
+<sup>1</sup> Bei Bedarf kann der kantonale Führungsstab um weitere Fachpersonen aus kantonalen oder kommunalen Verwaltungen oder aus der Privatwirtschaft ergänzt werden. \*
 
 <sup>2</sup> Das Justiz- und Sicherheitsdepartement bestimmt die Fachbereiche und die dafür verantwortlichen Fachpersonen im Einvernehmen mit den zuständigen Departementen.
 
@@ -95,22 +99,26 @@ beschliesst:
 
 <sup>5</sup> Sie sind verantwortlich für ihre fachliche Aus- und Weiterbildung.
 
-<sup>6</sup> Als Fachpersonen werden auch die Katastropheneinsatzleiterinnen und -leiter der Gebäudeversicherung sowie die Einsatzleiterinnen und -leiter der Polizei und des Zivilschutzes eingesetzt. Diese werden von der Gebäudeversicherung Luzern[^5] in Absprache mit dem Stabschef oder der Stabschefin ausgebildet. \*
+<sup>6</sup> Als Fachpersonen werden auch die Katastropheneinsatzleiterinnen und -leiter der Gebäudeversicherung sowie die Einsatzleiterinnen und -leiter der Polizei und des Zivilschutzes eingesetzt. Diese werden von der Gebäudeversicherung Luzern[^6] in Absprache mit dem Stabschef oder der Stabschefin ausgebildet. \*
 
-###### § 6a \* Entschädigung für Angehörige des kantonalen Führungsstabes
+###### § 6a \* Entschädigung und Zulagen für Angehörige des kantonalen Führungsstabes \*
 
-<sup>1</sup> Angehörigen des kantonalen Führungsstabes werden jährlich maximal folgende Pauschalen entrichtet:
+<sup>1</sup> Die Entschädigung für Angehörige des kantonalen Führungsstabes richtet sich nach Anhang 3 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^7]. \*
 
-- a. Stabschef oder Stabschefin
-- b. Personen im Kernstab
-- c. weitere Fachpersonen
+- a. \* …
+- b. \* …
+- c. \* …
 
-<sup>2</sup> Die Höhe der Pauschale wird im Einzelnen durch den Stabschef oder die Stabschefin festgelegt. Für den Stabschef oder die Stabschefin erfolgt die Festlegung durch das Justiz- und Sicherheitsdepartement.
+<sup>2</sup> Gehört die Tätigkeit im kantonalen Führungsstab zum Aufgabenbereich eines oder einer Angestellten des Kantons oder eines anderen Arbeitgebers, gilt die Teilnahme als Arbeitszeit und es besteht kein Anspruch auf Entschädigung. Ebenfalls kein Anspruch auf Entschädigung besteht, wenn eine Person für ihre Tätigkeit im kantonalen Führungsstab Sold oder Entschädigungen gemäss der Erwerbsersatzordnung erhält. \*
 
-<sup>3</sup> Kein Anspruch auf Entschädigung besteht, wenn
+<sup>3</sup> Der Stabschef oder die Stabschefin entscheidet über den Anspruch auf Entschädigung. Über den Anspruch des Stabschefs oder der Stabschefin auf Entschädigung entscheidet das Justiz- und Sicherheitsdepartement. \*
 
-- a. die Tätigkeit im kantonalen Führungsstab im Rahmen der beruflichen Tätigkeit für einen Arbeitgeber erbracht wird oder
-- b. diese Personen für die Tätigkeit im kantonalen Führungsstab Sold oder Entschädigungen gemäss der Erwerbsersatzordnung erhalten.
+- a. \* …
+- b. \* …
+
+<sup>4</sup> Für Angehörige des kantonalen Führungsstabes gelten bei Einsätzen die Regelungen über Vergütungen für Nacht- und Sonntagsarbeit sowie Pikettdienst der Besoldungsverordnung für das Staatspersonal[^8] sinngemäss. \*
+
+<sup>5</sup> Der Regierungsrat kann einzelnen Angehörigen des kantonalen Führungsstabes für unvermittelte Einsätze mit hoher Intensität eine Einsatzzulage von maximal 1500 Franken pro Einsatz zusprechen. \*
 
 ###### § 7 Einsatz und Verantwortung
 
@@ -118,7 +126,7 @@ beschliesst:
 
 <sup>2</sup> Der kantonale Führungsstab kann auch durch den Regierungsrat oder das Justiz- und Sicherheitsdepartement aufgeboten werden.
 
-<sup>3</sup> Der kantonale Führungsstab schlägt dem Regierungsrat die notwendigen Massnahmen vor. Dieser entscheidet gemäss dem Organisationsgesetz vom 13. März 1995[^6]. Bei Gefahr im Verzug können der Stabschef oder die Stabschefin oder deren Stellvertretung Massnahmen anordnen, wobei sie über eine Finanzkompetenz von maximal 200 000 Franken verfügen. Danach ist unverzüglich der Regierungsrat zu informieren.
+<sup>3</sup> Der kantonale Führungsstab schlägt dem Regierungsrat die notwendigen Massnahmen vor. Dieser entscheidet gemäss dem Organisationsgesetz vom 13. März 1995[^9]. Bei Gefahr im Verzug können der Stabschef oder die Stabschefin oder deren Stellvertretung Massnahmen anordnen, wobei sie über eine Finanzkompetenz von maximal 200 000 Franken verfügen. Danach ist unverzüglich der Regierungsrat zu informieren.
 
 <sup>4</sup> Für Drittpersonen, die zur Unterstützung aufgeboten werden oder die sich zur Verfügung stellen, schliesst der Kanton eine Personenversicherung ab.
 
@@ -174,7 +182,7 @@ beschliesst:
 
 <sup>2<sup>bis</sup></sup> Die Feuerwehr stellt die Installation, den Unterhalt, die ständige Einsatzbereitschaft und den Einsatz der mobilen Sirenen sicher. \*
 
-<sup>2<sup>ter</sup></sup> Die Gemeinden stellen die telefonische Alarmierung von Personen in abgelegenen Wohnbauten sicher. \*
+<sup>2<sup>ter</sup></sup> Die Gemeinden stellen die Alarmierung von Personen in abgelegenen Wohnbauten per Telefon oder über weitere Kanäle sicher. \*
 
 <sup>3</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug plant die Alarmierung, führt das Inventar der Alarmierungsmittel, koordiniert die Partnerorganisationen und führt unter Mithilfe der Partnerorganisationen den jährlichen Test des Bundes durch. \*
 
@@ -185,6 +193,10 @@ beschliesst:
 <sup>1</sup> Die Polizei ist zuständig für die gemeinsamen Kommunikationssysteme von Bund, Kantonen und Dritten.
 
 # 5 Schlussbestimmung
+
+###### § 12b \* Übergangsbestimmung zur Änderung vom 5. November 2024
+
+<sup>1</sup> Ist für einen Angehörigen oder eine Angehörige des kantonalen Führungsstabes die bisherige Regelung der Entschädigung in § 6a dieser Verordnung günstiger als diejenige gemäss der Änderung vom 5. November 2024, gilt für ihn oder sie bis am 31. Dezember 2024 die bisherige Regelung.
 
 ###### § 13
 
@@ -198,13 +210,32 @@ G 2008 143
 |---|---|---|---|---|
 | Erlass | 08.04.2008 | 01.05.2008 | Erstfassung | G 2008 143 |
 | Ingress | 08.11.2022 | 01.01.2023 | geändert | G 2022-064 |
+| Ingress | 05.11.2024 | 01.01.2024 | geändert | G 2024-071 |
 | § 1a | 08.11.2022 | 01.01.2023 | eingefügt | G 2022-064 |
+| § 1b | 05.11.2024 | 01.01.2024 | eingefügt | G 2024-071 |
+| § 4 Abs. 1 | 05.11.2024 | 01.01.2024 | geändert | G 2024-071 |
+| § 4 Abs. 2 | 05.11.2024 | 01.01.2024 | geändert | G 2024-071 |
+| § 4 Abs. 3 | 05.11.2024 | 01.01.2024 | geändert | G 2024-071 |
 | § 4 Abs. 4 | 08.11.2022 | 01.01.2023 | eingefügt | G 2022-064 |
+| § 5 | 05.11.2024 | 01.01.2024 | Titel geändert | G 2024-071 |
+| § 5 Abs. 1 | 05.11.2024 | 01.01.2024 | geändert | G 2024-071 |
 | § 5 Abs. 1, c. | 08.11.2022 | 01.01.2023 | geändert | G 2022-064 |
 | § 5 Abs. 1, f. <sup>bis</sup> | 08.11.2022 | 01.01.2023 | eingefügt | G 2022-064 |
 | § 5 Abs. 1, f. <sup>ter</sup> | 08.11.2022 | 01.01.2023 | eingefügt | G 2022-064 |
+| § 6 Abs. 1 | 05.11.2024 | 01.01.2024 | geändert | G 2024-071 |
 | § 6 Abs. 6 | 08.11.2022 | 01.01.2023 | geändert | G 2022-064 |
 | § 6a | 08.11.2022 | 01.01.2023 | eingefügt | G 2022-064 |
+| § 6a | 05.11.2024 | 01.01.2024 | Titel geändert | G 2024-071 |
+| § 6a Abs. 1 | 05.11.2024 | 01.01.2024 | geändert | G 2024-071 |
+| § 6a Abs. 1, a. | 05.11.2024 | 01.01.2024 | aufgehoben | G 2024-071 |
+| § 6a Abs. 1, b. | 05.11.2024 | 01.01.2024 | aufgehoben | G 2024-071 |
+| § 6a Abs. 1, c. | 05.11.2024 | 01.01.2024 | aufgehoben | G 2024-071 |
+| § 6a Abs. 2 | 05.11.2024 | 01.01.2024 | geändert | G 2024-071 |
+| § 6a Abs. 3 | 05.11.2024 | 01.01.2024 | geändert | G 2024-071 |
+| § 6a Abs. 3, a. | 05.11.2024 | 01.01.2024 | aufgehoben | G 2024-071 |
+| § 6a Abs. 3, b. | 05.11.2024 | 01.01.2024 | aufgehoben | G 2024-071 |
+| § 6a Abs. 4 | 05.11.2024 | 01.01.2024 | eingefügt | G 2024-071 |
+| § 6a Abs. 5 | 05.11.2024 | 01.01.2024 | eingefügt | G 2024-071 |
 | § 8 Abs. 2 | 08.11.2022 | 01.01.2023 | geändert | G 2022-064 |
 | § 8 Abs. 4 | 08.11.2022 | 01.01.2023 | geändert | G 2022-064 |
 | § 9 Abs. 1 | 08.11.2022 | 01.01.2023 | geändert | G 2022-064 |
@@ -215,8 +246,10 @@ G 2008 143
 | § 12 Abs. 2 | 08.11.2022 | 01.01.2023 | geändert | G 2022-064 |
 | § 12 Abs. 2<sup>bis</sup> | 08.11.2022 | 01.01.2023 | eingefügt | G 2022-064 |
 | § 12 Abs. 2<sup>ter</sup> | 08.11.2022 | 01.01.2023 | eingefügt | G 2022-064 |
+| § 12 Abs. 2<sup>ter</sup> | 05.11.2024 | 01.01.2024 | geändert | G 2024-071 |
 | § 12 Abs. 3 | 08.11.2022 | 01.01.2023 | geändert | G 2022-064 |
 | § 12a | 08.11.2022 | 01.01.2023 | eingefügt | G 2022-064 |
+| § 12b | 05.11.2024 | 01.01.2024 | eingefügt | G 2024-071 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -243,10 +276,34 @@ G 2008 143
 | 08.11.2022 | 01.01.2023 | § 12 Abs. 2<sup>ter</sup> | eingefügt | G 2022-064 |
 | 08.11.2022 | 01.01.2023 | § 12 Abs. 3 | geändert | G 2022-064 |
 | 08.11.2022 | 01.01.2023 | § 12a | eingefügt | G 2022-064 |
+| 05.11.2024 | 01.01.2024 | Ingress | geändert | G 2024-071 |
+| 05.11.2024 | 01.01.2024 | § 1b | eingefügt | G 2024-071 |
+| 05.11.2024 | 01.01.2024 | § 4 Abs. 1 | geändert | G 2024-071 |
+| 05.11.2024 | 01.01.2024 | § 4 Abs. 2 | geändert | G 2024-071 |
+| 05.11.2024 | 01.01.2024 | § 4 Abs. 3 | geändert | G 2024-071 |
+| 05.11.2024 | 01.01.2024 | § 5 | Titel geändert | G 2024-071 |
+| 05.11.2024 | 01.01.2024 | § 5 Abs. 1 | geändert | G 2024-071 |
+| 05.11.2024 | 01.01.2024 | § 6 Abs. 1 | geändert | G 2024-071 |
+| 05.11.2024 | 01.01.2024 | § 6a | Titel geändert | G 2024-071 |
+| 05.11.2024 | 01.01.2024 | § 6a Abs. 1 | geändert | G 2024-071 |
+| 05.11.2024 | 01.01.2024 | § 6a Abs. 1, a. | aufgehoben | G 2024-071 |
+| 05.11.2024 | 01.01.2024 | § 6a Abs. 1, b. | aufgehoben | G 2024-071 |
+| 05.11.2024 | 01.01.2024 | § 6a Abs. 1, c. | aufgehoben | G 2024-071 |
+| 05.11.2024 | 01.01.2024 | § 6a Abs. 2 | geändert | G 2024-071 |
+| 05.11.2024 | 01.01.2024 | § 6a Abs. 3 | geändert | G 2024-071 |
+| 05.11.2024 | 01.01.2024 | § 6a Abs. 3, a. | aufgehoben | G 2024-071 |
+| 05.11.2024 | 01.01.2024 | § 6a Abs. 3, b. | aufgehoben | G 2024-071 |
+| 05.11.2024 | 01.01.2024 | § 6a Abs. 4 | eingefügt | G 2024-071 |
+| 05.11.2024 | 01.01.2024 | § 6a Abs. 5 | eingefügt | G 2024-071 |
+| 05.11.2024 | 01.01.2024 | § 12 Abs. 2<sup>ter</sup> | geändert | G 2024-071 |
+| 05.11.2024 | 01.01.2024 | § 12b | eingefügt | G 2024-071 |
 
 [^1]: SRL Nr. 370. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^2]: SRL Nr. 370
-[^3]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^4]: SRL Nr. 800
-[^5]: Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde die Bezeichnung «Gebäudeversicherung des Kantons Luzern» durch «Gebäudeversicherung Luzern» ersetzt.
-[^6]: SRL Nr. 20
+[^2]: SRL Nr. 51
+[^3]: SRL Nr. 370
+[^4]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^5]: SRL Nr. 800
+[^6]: Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde die Bezeichnung «Gebäudeversicherung des Kantons Luzern» durch «Gebäudeversicherung Luzern» ersetzt.
+[^7]: SRL Nr. 73a
+[^8]: SRL Nr. 73a
+[^9]: SRL Nr. 20
