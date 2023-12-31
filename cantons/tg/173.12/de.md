@@ -1,170 +1,98 @@
 ---
 jurisdiction: "TG"
 number: "173.12"
-title: "Verordnung des Obergerichts über die personelle Organisation der Bezirksgerichte"
+title: "Verordnung über die personelle Organisation der Bezirksgerichte"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206621/de"
+version: "2024-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/173.12/versions/2851/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18520"
-format: "pdf"
+format: "lexwork"
 ---
 
 173.12
 
-Verordnung des Obergerichts über die personelle
-Organisation der Bezirksgerichte
-vom 18. Februar 2010 (Stand 1. Januar 2021)
+Verordnung über die personelle Organisation der Bezirksgerichte \*
 
-§ 1
-Zahl der Richterinnen und Richter
-1 Es sind zu wählen:
-1.
-für die Bezirksgerichte Arbon und Frauenfeld: Präsidentin oder Präsident, drei
-weitere Berufsrichterinnen oder Berufsrichter, vier nebenamtliche Mitglieder
-und drei Ersatzmitglieder;
-2.
-für die Bezirksgerichte Kreuzlingen, Münchwilen und Weinfelden: Präsidentin oder Präsident, zwei weitere Berufsrichterinnen oder Berufsrichter, vier
-nebenamtliche Mitglieder und drei Ersatzmitglieder.
-§ 2
-Gesamter Beschäftigungsgrad der Berufsrichterinnen und Berufsrichter
-1 Der gesamte Beschäftigungsgrad der Berufsrichterinnen und Berufsrichter einschliesslich Präsidium beträgt:
-1. * für das Bezirksgericht Arbon:
-340 %;
-2.
-für das Bezirksgericht Frauenfeld:
-380 %;
-3. * für das Bezirksgericht Kreuzlingen:
-310 %;
-4.
-für das Bezirksgericht Münchwilen:
-260 %;
-5.
-für das Bezirksgericht Weinfelden:
-300 %.
-§ 3
-Voll- und Teilamt
-1 Die Berufsrichterinnen und Berufsrichter der Bezirksgerichte sind mindestens zu
-50 % und höchstens zu 100 % tätig.
-2 Der Beschäftigungsgrad des Präsidiums und des Vizepräsidiums eines Bezirksgerichts muss mindestens 80 % betragen.
-§ 4
-Beschäftigungsgrad der einzelnen Berufsrichterinnen und Berufsrichter
-1 Die Berufsrichterinnen und Berufsrichter der Bezirksgerichte legen ihr Pensum im
-Rahmen von § 2 in gegenseitiger Absprache fest. Kommt keine Einigung zustande,
-entscheidet das Obergericht.
+vom 18.02.2010 (Stand 01.01.2024)
 
-* Änderungstabelle am Schluss des Erlasses
+Erlassen vom Obergericht gestützt auf § 2 Abs. 4 des Gesetzes über die Zivil- und Strafrechtspflege (ZSRG)[^1].
 
-1
+###### § 1 Zahl der Richterinnen und Richter
 
-173.12
+<sup>1</sup> Es sind zu wählen:
 
-Personelle Organisation der Bezirksgerichte - V des Obergerichts
+- 1. für die Bezirksgerichte Arbon und Frauenfeld: Präsidentin oder Präsident, drei weitere Berufsrichterinnen oder Berufsrichter, vier nebenamtliche Mitglieder und drei Ersatzmitglieder
+- 2. für die Bezirksgerichte Kreuzlingen, Münchwilen und Weinfelden: Präsidentin oder Präsident, zwei weitere Berufsrichterinnen oder Berufsrichter, vier nebenamtliche Mitglieder und drei Ersatzmitglieder
 
-Liegt das gesamte von den Berufsrichterinnen und Berufsrichtern eines Bezirksgerichts festgelegte Pensum zu tief, um die Aufgabenerfüllung des Gerichts zu
-gewährleisten, kann es dem Obergericht eine Umwandlung von Pensen beantragen.
-Das Obergericht kann mit einem Faktor von 1,5 in beschränktem Umfang der Umwandlung von Richterpensen in Gerichtsschreiberpensen zustimmen, sofern es die
-Verhältnisse zulassen. Andernfalls ordnet das Obergericht Nachwahlen an. *
-2
+###### § 2 Gesamter Beschäftigungsgrad der Berufsrichterinnen und Berufsrichter
 
-§ 5
-Gesamtpensum der Gerichtsschreiberinnen und Gerichtsschreiber
-1 Das Gesamtpensum der Gerichtsschreiberinnen und Gerichtsschreiber des Bezirksgerichts beträgt:
-1. * für das Bezirksgericht Arbon:
-290 %;
-2. * für das Bezirksgericht Frauenfeld:
-325 %;
-3. * für das Bezirksgericht Kreuzlingen:
-265 %;
-4. * für das Bezirksgericht Münchwilen:
-220 %;
-5. * für das Bezirksgericht Weinfelden:
-255 %.
-2 Der Beschäftigungsgrad der einzelnen Gerichtsschreiberinnen und Gerichtsschreiber wird vom Bezirksgericht festgelegt.
-3 Der Einsatz von ausserordentlichen Gerichtsschreiberinnen und Gerichtsschreibern
-bleibt vorbehalten.
-§ 5a *
-Gesamtpensum des Kanzleipersonals
-1 Das gesamte Pensum des Kanzleipersonals des Bezirksgerichts einschliesslich des
-Weibeldienstes darf das Anderthalbfache des Ansatzes gemäss § 2 nicht überschrei ten. Das Obergerichtspräsidium kann Ausnahmen bewilligen.
-§ 5b *
-Besoldung der Gerichtsschreiberinnen und Gerichtsschreiber
-1 Das Obergerichtspräsidium erlässt nach Absprache mit dem Departement für Justiz
-und Sicherheit sowie dem Personalamt Richtlinien für die besoldungstechnische
-Einreihung der Gerichtsschreiberinnen und Gerichtsschreiber der Bezirksgerichte.
-§ 6
-Inkrafttreten
-1 Diese Verordnung tritt auf den 1. Januar 2011 in Kraft.
+<sup>1</sup> Der gesamte Beschäftigungsgrad der Berufsrichterinnen und Berufsrichter einschliesslich Präsidium beträgt:
 
-2
+- 1. \* für das Bezirksgericht Arbon:
+- 2. für das Bezirksgericht Frauenfeld:
+- 3. \* für das Bezirksgericht Kreuzlingen:
+- 4. für das Bezirksgericht Münchwilen:
+- 5. für das Bezirksgericht Weinfelden:
 
-Personelle Organisation der Bezirksgerichte - V des Obergerichts
+###### § 3 Voll- und Teilamt
 
-173.12
+<sup>1</sup> Die Berufsrichterinnen und Berufsrichter der Bezirksgerichte sind mindestens zu 50 % und höchstens zu 100 % tätig.
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-§ 2 Abs. 1, 1.
-§ 2 Abs. 1, 3.
-§ 4 Abs. 2
-§ 5 Abs. 1, 1.
-§ 5 Abs. 1, 2.
-§ 5 Abs. 1, 3.
-§ 5 Abs. 1, 4.
-§ 5 Abs. 1, 5.
-§ 5a
-§ 5b
+<sup>2</sup> Der Beschäftigungsgrad des Präsidiums und des Vizepräsidiums eines Bezirksgerichts muss mindestens 80 % betragen.
 
-Beschluss
-18.02.2010
-26.03.2021
-26.03.2021
-26.03.2021
-26.03.2021
-26.03.2021
-26.03.2021
-26.03.2021
-26.03.2021
-22.10.2012
-22.10.2012
+###### § 4 Beschäftigungsgrad der einzelnen Berufsrichterinnen und Berufsrichter
 
-Inkrafttreten
-01.01.2011
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2013
-01.01.2013
+<sup>1</sup> Die Berufsrichterinnen und Berufsrichter der Bezirksgerichte legen ihr Pensum im Rahmen von § 2 in gegenseitiger Absprache fest. Kommt keine Einigung zustande, entscheidet das Obergericht.
 
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
+<sup>2</sup> Liegt das gesamte von den Berufsrichterinnen und Berufsrichtern eines Bezirksgerichts festgelegte Pensum zu tief, um die Aufgabenerfüllung des Gerichts zu gewährleisten, kann es dem Obergericht eine Umwandlung von Pensen beantragen. Das Obergericht kann mit einem Faktor von 1,5 in beschränktem Umfang der Umwandlung von Richterpensen in Gerichtsschreiberpensen zustimmen, sofern es die Verhältnisse zulassen. Andernfalls ordnet das Obergericht Nachwahlen an. \*
 
-Amtsblatt
+###### § 5 Gesamtpensum der Gerichtsschreiberinnen und Gerichtsschreiber
+
+<sup>1</sup> Das Gesamtpensum der Gerichtsschreiberinnen und Gerichtsschreiber des Bezirksgerichts beträgt:
+
+- 1. \* für das Bezirksgericht Arbon:
+- 2. \* für das Bezirksgericht Frauenfeld:
+- 3. \* für das Bezirksgericht Kreuzlingen:
+- 4. \* für das Bezirksgericht Münchwilen:
+- 5. \* für das Bezirksgericht Weinfelden:
+
+<sup>2</sup> Der Beschäftigungsgrad der einzelnen Gerichtsschreiberinnen und Gerichtsschreiber wird vom Bezirksgericht festgelegt.
+
+<sup>3</sup> Der Einsatz von ausserordentlichen Gerichtsschreiberinnen und Gerichtsschreibern bleibt vorbehalten.
+
+###### § 5a \* Gesamtpensum des Kanzleipersonals
+
+<sup>1</sup> Das gesamte Pensum des Kanzleipersonals des Bezirksgerichts einschliesslich des Weibeldienstes darf das Anderthalbfache des Ansatzes gemäss § 2 nicht überschreiten. Das Obergerichtspräsidium kann Ausnahmen bewilligen.
+
+###### § 5b \* Besoldung der Gerichtsschreiberinnen und Gerichtsschreiber
+
+<sup>1</sup> Das Obergerichtspräsidium erlässt nach Absprache mit dem Departement für Justiz und Sicherheit sowie dem Personalamt Richtlinien für die besoldungstechnische Einreihung der Gerichtsschreiberinnen und Gerichtsschreiber der Bezirksgerichte.
+
+###### § 6 \* …
+
 ABl. 9/2010
-21/2021
-21/2021
-21/2021
-21/2021
-21/2021
-21/2021
-21/2021
-21/2021
-45/2012
-45/2012
 
-3
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 18.02.2010 | 01.01.2011 | Erstfassung | ABl. 9/2010 |
+| Erlasstitel | 11.07.2024 | 01.01.2024 | geändert | 32/2024 |
+| § 2 Abs. 1, 1. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 2 Abs. 1, 3. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 4 Abs. 2 | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 5 Abs. 1, 1. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 5 Abs. 1, 1. | 11.07.2024 | 01.01.2024 | geändert | 32/2024 |
+| § 5 Abs. 1, 2. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 5 Abs. 1, 2. | 11.07.2024 | 01.01.2024 | geändert | 32/2024 |
+| § 5 Abs. 1, 3. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 5 Abs. 1, 3. | 11.07.2024 | 01.01.2024 | geändert | 32/2024 |
+| § 5 Abs. 1, 4. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 5 Abs. 1, 4. | 11.07.2024 | 01.01.2024 | geändert | 32/2024 |
+| § 5 Abs. 1, 5. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 5 Abs. 1, 5. | 11.07.2024 | 01.01.2024 | geändert | 32/2024 |
+| § 5a | 22.10.2012 | 01.01.2013 | eingefügt | 45/2012 |
+| § 5b | 22.10.2012 | 01.01.2013 | eingefügt | 45/2012 |
+| § 6 | 11.07.2024 | 01.01.2024 | aufgehoben | 32/2024 |
+
+[^1]: RB 271.1
