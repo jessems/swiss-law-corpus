@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordonnance du 16 décembre 1985 sur la protection de l'air (OPair)"
 short: "OPair"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20230101-fr-xml-20.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20240101-fr-xml-17.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection de l’air
 
 (OPair)
 
-du 16 décembre 1985 (État le 1<sup>er</sup> janvier 2023)
+du 16 décembre 1985 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -1624,7 +1624,17 @@ Lorsqu’il s’agit d’une installation dans laquelle des produits sont trait�
 
 Les dispositifs pour l’entreposage de lisier et de produits méthanisés liquides doivent être équipés d’une couverture durablement efficace afin de limiter les émissions d’ammoniac et d’odeurs. L’OFEV et l’Office fédéral de l’agriculture établissent ensemble des recommandations en la matière.
 
-#### 552 …[^82]
+#### 552 Épandage d’engrais de ferme liquides
+
+<sup>1</sup> Le lisier et les produits méthanisés liquides doivent être épandus, sur les surfaces dont la déclivité est inférieure ou égale à 18 %, selon des techniques appropriées de sorte à limiter le plus possible les émissions, lorsque l’exploitation dispose de 3 ha ou plus de ce type de surfaces.
+
+<sup>2</sup> Sont considérées comme des techniques appropriées au sens de l’al. 1:
+
+- a. l’épandage en bande par distributeur avec rampe d’épandage à tuyaux souples (pendillards) ou à tuyaux semi-rigides équipés de socs;
+- b. l’épandage par enfouissement dans des sillons ouverts ou fermés;
+- c. l’épandage avec un déflecteur sur des surfaces de terres arables, pour autant que les engrais de ferme liquides épandus soient enfouis dans le sol dans les heures qui suivent.
+
+<sup>3</sup> Sur demande écrite, l’autorité peut octroyer, au cas par cas, des dérogations justifiées pour des raisons relevant de la technique ou de l’exploitation.
 
 ### 56 Torréfaction du café et du cacao
 
@@ -1702,7 +1712,7 @@ Lorsqu’il s’agit d’une installation dans laquelle des produits sont trait�
 - h. les déchets gazeux selon l’annexe 5, ch. 41, al. 2;
 - i. les déchets selon l’annexe 5, ch. 31, al. 2, let. b.
 
-<sup>3</sup> Sont réputés déchets spéciaux les déchets désignés comme tels dans la liste des déchets établie en vertu de l’art. 2 de l’ordonnance du 22 juin 2005 sur les mouvements de déchets (OMD)[^83].
+<sup>3</sup> Sont réputés déchets spéciaux les déchets désignés comme tels dans la liste des déchets établie en vertu de l’art. 2 de l’ordonnance du 22 juin 2005 sur les mouvements de déchets (OMD)[^82].
 
 #### 712 Applicabilité de l’annexe 1
 
@@ -1734,7 +1744,7 @@ Lorsqu’il s’agit d’une installation dans laquelle des produits sont trait�
 - h. ammoniac et composés de l’ammonium, exprimés en ammoniac: 5 mg/m3;
 - i. matières organiques sous forme de gaz, exprimées en carbone total: 20 mg/m3;
 - k. monoxyde de carbone: 50 mg/m3;
-- l. dibenzo-p-dioxines polychlorées (dioxines) et dibenzofuranes (furanes), exprimés en somme des équivalents de toxicité selon la norme EN 1948-1[^84]: 0,1 ng/m3.
+- l. dibenzo-p-dioxines polychlorées (dioxines) et dibenzofuranes (furanes), exprimés en somme des équivalents de toxicité selon la norme EN 1948-1[^83]: 0,1 ng/m3.
 
 <sup>2</sup> Pour les installations présentant une teneur en oxydes d’azote (monoxyde et dioxyde), exprimés en dioxyde d’azote, de 1000 mg/m<sup>3</sup> ou plus dans le gaz brut, l’autorité peut, en dérogation de l’al. 1, let. h, fixer une valeur limite d’émission moins sévère pour l’ammoniac et les composés de l’ammonium.
 
@@ -2260,7 +2270,7 @@ Dans les installations de combustion d’une puissance calorifique inférieure �
 | – Oxydes d’azote (NO<sub>x</sub>), exprimés en dioxyde d’azote (NO<sub>2</sub>) | mg/m<sup>3</sup> | <sup>2</sup> | <sup>2</sup> | <sup>2</sup> | <sup>2</sup> | 150 |
 | – Substances organiques sous forme de gaz, exprimées en carbone total | mg/m<sup>3</sup> | – | – | – | – | 50 |
 | – Ammoniac et composés de l’ammonium, exprimés en ammoniac | mg/m<sup>3</sup> | – | – | – | 30 | 30 |
-| Remarques:– Un tiret dans le tableau signifie qu’aucune limitation n’est prescrite ni dans l’annexe 3 ni dans l’annexe 1.<sup>1</sup> Pour les poêles fixes fabriqués in situ selon la norme SN EN 15544 (Poêles en faïence, poêles en maçonnerie fabriqués in situ – dimensionnement)[^85], quelle que soit leur puissance calorifique, on se référera aux valeurs limites d’émission applicables aux particules solides et au CO jusqu’à 70 kW.<sup>2</sup> Cf. valeur limite pour l’oxyde d’azote, annexe 1, ch. 6.<sup>3</sup> Cette limite d’émission n’a de sens que pour les installations de combustion équipées d’un dispositif de dénitrification. |  |  |  |  |  |  |
+| Remarques:– Un tiret dans le tableau signifie qu’aucune limitation n’est prescrite ni dans l’annexe 3 ni dans l’annexe 1.<sup>1</sup> Pour les poêles fixes fabriqués in situ selon la norme SN EN 15544 (Poêles en faïence, poêles en maçonnerie fabriqués in situ – dimensionnement)[^84], quelle que soit leur puissance calorifique, on se référera aux valeurs limites d’émission applicables aux particules solides et au CO jusqu’à 70 kW.<sup>2</sup> Cf. valeur limite pour l’oxyde d’azote, annexe 1, ch. 6.<sup>3</sup> Cette limite d’émission n’a de sens que pour les installations de combustion équipées d’un dispositif de dénitrification. |  |  |  |  |  |  |
 
 <sup>2</sup> Les émissions d’oxydes de soufre, exprimées en anhydride sulfureux et rapportées à une teneur en oxygène dans les effluents gazeux de 6 %, ne dépasseront pas les valeurs suivantes:
 
@@ -2291,12 +2301,12 @@ Dans les installations de combustion d’une puissance calorifique inférieure �
 
 #### 524 Mesure et contrôle
 
-<sup>1</sup> Les chauffages de locaux individuels fabriqués en série visés au ch. 22, let. f, sont exemptés de la mesure de réception s’il est attesté, au moyen d’une déclaration de conformité au sens de l’art. 7 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur les exigences relatives à l’efficacité énergétique (OEEE)[^86] que l’installation remplit les exigences fixées à l’annexe 1.19 OEEE.
+<sup>1</sup> Les chauffages de locaux individuels fabriqués en série visés au ch. 22, let. f, sont exemptés de la mesure de réception s’il est attesté, au moyen d’une déclaration de conformité au sens de l’art. 7 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur les exigences relatives à l’efficacité énergétique (OEEE)[^85] que l’installation remplit les exigences fixées à l’annexe 1.19 OEEE.
 
 <sup>2</sup> Les chauffages de locaux individuels fabriqués par un artisan visés au ch. 22, let. f, sont exemptés de la mesure de réception:
 
 - a. s’ils ont été construits selon une méthode de calcul agréée, notamment selon le programme de calcul pour les poêles en faïence de l’association feusuisse, ou
-- b. s’ils sont équipés d’un système de captage des poussières qui correspond à l’état de la technique, notamment aux exigences définies dans la directive VDI 3670[^87] (Abgasreinigung – Nachgeschaltete Staubminderungseinrichtungen für Kleinfeuerungsanlagen für feste Brennstoffe).
+- b. s’ils sont équipés d’un système de captage des poussières qui correspond à l’état de la technique, notamment aux exigences définies dans la directive VDI 3670[^86] (Abgasreinigung – Nachgeschaltete Staubminderungseinrichtungen für Kleinfeuerungsanlagen für feste Brennstoffe).
 
 <sup>3</sup> Les poêles historiques dignes de protection d’un volume maximal de 0,4 m<sup>3</sup> et les cuisinières artisanales sont également exemptés de la mesure de réception s’ils ont été construits selon les règles de la technique de combustion ou s’ils sont équipés d’un système de captage des poussières au sens de l’al. 2, let. b.
 
@@ -2385,9 +2395,9 @@ G<sub>m</sub> = G<sub>1</sub> × <sub>[Bild]</sub> + G<sub>2</sub> × <sub>[Bild
 Signification:
 
 - G<sub>m</sub> = valeur limite pondérée du mélange de combustibles, rapportée à une teneur en oxygène B<sub>1</sub>
-- G<sub>1</sub>, G<sub>2</sub> ... G<sub>n</sub> = valeur limite d’émission des différents combustibles[^88]
+- G<sub>1</sub>, G<sub>2</sub> ... G<sub>n</sub> = valeur limite d’émission des différents combustibles[^87]
 - E<sub>1</sub>, E<sub>2</sub> ... E<sub>n</sub> = énergie fournie par combustible et par heure
-- E<sub>tot</sub> = E<sub>1</sub> + E<sub>2</sub> + ... E<sub>n</sub>
+- E<sub>tot</sub> = E<sub>1</sub> + E<sub>2</sub> + .... E<sub>n</sub>
 - B<sub>1</sub>, B<sub>2</sub> ... B<sub>n</sub> = grandeur de référence (teneur en oxygène à laquelle sont rapportées les valeurs limites d’émission pour le premier, le deuxième et les autres combustibles)
 
 <sup>3</sup> On procédera par analogie à l’al. 2 pour calculer le taux d’émission déterminant du soufre.
@@ -2408,11 +2418,11 @@ La présente annexe s’applique aux machines de chantier et à leurs systèmes 
 
 ### 31 Normes relatives aux machines de chantier
 
-<sup>1</sup> Les émissions des machines de chantier doivent satisfaire aux exigences définies pour les engins mobiles non routiers de la directive 97/68/CE[^89] pour leur année de fabrication.
+<sup>1</sup> Les émissions des machines de chantier doivent satisfaire aux exigences définies pour les engins mobiles non routiers de la directive 97/68/CE[^88] pour leur année de fabrication.
 
-<sup>2</sup> Les émissions des machines de chantier ne doivent en outre pas dépasser 1×10<sup>12</sup> 1/kWh particules solides d’un diamètre supérieur à 23 nm dans les gaz d’échappement, valeur déterminée conformément à l’état reconnu de la technique, notamment au programme de mesure des particules de la CEE-ONU[^90] et aux cycles d’essais de la directive 97/68/CE.
+<sup>2</sup> Les émissions des machines de chantier ne doivent en outre pas dépasser 1×10<sup>12</sup> 1/kWh particules solides d’un diamètre supérieur à 23 nm dans les gaz d’échappement, valeur déterminée conformément à l’état reconnu de la technique, notamment au programme de mesure des particules de la CEE-ONU[^89] et aux cycles d’essais de la directive 97/68/CE.
 
-<sup>2bis</sup> Les exigences des al. 1 et 2 sont réputées respectées si la machine de chantier remplit les exigences de l’annexe II du règlement (UE) 2016/1628[^91].
+<sup>2bis</sup> Les exigences des al. 1 et 2 sont réputées respectées si la machine de chantier remplit les exigences de l’annexe II du règlement (UE) 2016/1628[^90].
 
 <sup>3</sup> Les exigences selon l’al. 2 sont réputées respectées si la machine de chantier est équipée d’un système de filtre à particules qui répond aux normes selon le ch. 32.
 
@@ -2429,7 +2439,7 @@ La présente annexe s’applique aux machines de chantier et à leurs systèmes 
 - g. fonctionner sans additifs contenant du cuivre ni revêtements catalytiques à base de cuivre dans le système de gaz d’échappement, et
 - h. limiter les émissions secondaires de polluants dans la mesure que permettent l’état de la technique et les conditions de fonctionnement, et pour autant que cela soit économiquement supportable.
 
-<sup>2</sup> Les méthodes de mesure ainsi que les procédures d’essai sont définis conformément à l’état reconnu de la technique, notamment à la norme SN 277206[^92] ou au règlement UNECE n<sup>o</sup> 132[^93].
+<sup>2</sup> Les méthodes de mesure ainsi que les procédures d’essai sont définis conformément à l’état reconnu de la technique, notamment à la norme SN 277206[^91] ou au règlement UNECE n<sup>o</sup> 132[^92].
 
 ### 33 Marquage
 
@@ -2460,7 +2470,7 @@ La présente annexe s’applique aux machines de chantier et à leurs systèmes 
 
 ### 41 Exigences relatives aux machines et appareils équipés d’un moteur à combustion
 
-<sup>1</sup> Les moteurs à combustion des machines et appareils doivent remplir les exigences du règlement (UE) 2016/1628[^94].
+<sup>1</sup> Les moteurs à combustion des machines et appareils doivent remplir les exigences du règlement (UE) 2016/1628[^93].
 
 <sup>2</sup> La limitation des émissions fixée à l’annexe 1 n’est pas applicable.
 
@@ -2482,7 +2492,7 @@ Annexe 5
 
 <sup>1</sup> Par huile de chauffage «extra-légère», on entend l’huile de chauffage «extra-légère Euro» et l’huile de chauffage «extra-légère Eco».
 
-<sup>2</sup> L’huile végétale à l’état naturel et l’ester méthylique d’huile végétale satisfaisant aux exigences de la norme SN EN 14214 (Produits pétroliers liquides – esters méthyliques d’acides gras (EMAG) pour moteurs diesel et comme combustible de chauffage – exigences et méthodes d’essai)[^95] sont assimilés à l’huile de chauffage «extra-légère Eco».
+<sup>2</sup> L’huile végétale à l’état naturel et l’ester méthylique d’huile végétale satisfaisant aux exigences de la norme SN EN 14214 (Produits pétroliers liquides – esters méthyliques d’acides gras (EMAG) pour moteurs diesel et comme combustible de chauffage – exigences et méthodes d’essai)[^94] sont assimilés à l’huile de chauffage «extra-légère Eco».
 
 ### 11<sup>bis</sup> Teneur en soufre de l’huile de chauffage
 
@@ -2562,8 +2572,8 @@ La teneur en soufre du charbon, des briquettes et du coke ne doit pas dépasser 
 
 Les granulés et les briquettes de bois, réputés bois à l’état naturel au sens du ch. 31, al. 1, let. a et b, ne peuvent être importés à titre commercial ou mis dans le commerce que si:
 
-- a. les granulés répondent aux exigences de la norme SN EN ISO 17225-2 (Biocombustibles solides – Classes et spécifications des combustibles – Partie 2: Classes de granulés de bois[^96]), posées aux classes de propriétés A1 ou A2, ou sont de qualité équivalente;
-- b. les briquettes répondent aux exigences de la norme SN EN 17225-3 (Biocombustibles solides – Classes et spécifications des combustibles – Partie 3: Classes de briquettes de bois[^97]), posées aux classes de propriétés A1 ou A2, ou sont de qualité équivalente.
+- a. les granulés répondent aux exigences de la norme SN EN ISO 17225-2 (Biocombustibles solides – Classes et spécifications des combustibles – Partie 2: Classes de granulés de bois[^95]), posées aux classes de propriétés A1 ou A2, ou sont de qualité équivalente;
+- b. les briquettes répondent aux exigences de la norme SN EN 17225-3 (Biocombustibles solides – Classes et spécifications des combustibles – Partie 3: Classes de briquettes de bois[^96]), posées aux classes de propriétés A1 ou A2, ou sont de qualité équivalente.
 
 ## 4 Combustibles et carburants gazeux
 
@@ -2895,19 +2905,18 @@ Annexe 7
 [^79]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
 [^80]: Source: Station de recherche Agroscope Reckenholz-Tänikon (ART), 8356 Ettenhausen.
 [^81]: Source: Institut für Nutzierwissenschaften, ETH-Zentrum, 8092 Zürich.
-[^82]: En vigueur le 1er janvier 2024 (RO 2021 682, 789).
-[^83]: RS 814.610
-[^84]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^85]: La norme peut être consultée gratuitement auprès de l’Office fédéral de l’environnement, Worblentalstrasse 68, 3063 Ittigen ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^86]: RS 730.02
-[^87]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^88]: Remarque: pour les oxydes de soufre, on utilisera les valeurs limites d’émission suivantes: a. Pour l’huile «extra-légère»: G = 330 mg/m3, rapporté à une teneur en oxygène des effluents gazeux de 3 % (% vol); b. Pour le gaz: G = 38 mg/m3, rapporté à une teneur en oxygène des effluents gazeux de 3 % (% vol)
-[^89]: JO L 059 du 27.2.1998, p. 1, modifiée en dernier lieu par la directive 2012/46/UE, JO L 353 du 6.12.2012, p. 80.
-[^90]: Règlement UNECE no 49, du 15 avril 1982, sur les prescriptions uniformes concernant les mesures à prendre pour réduire les émissions de gaz polluants et de particules émises par les moteurs à allumage par compression utilisés pour la propulsion des véhicules et les émissions de gaz polluants émises par les moteurs à allumage commandé fonctionnant au gaz naturel ou au gaz de pétrole liquéfié utilisés pour la propulsion des véhicules; modifié en dernier lieu par la série d’amendements 04, complément 8, en vigueur dès le 22 janvier 2015, annexe 4C, Procédure d’essai de mesure du nombre de particules. Commande: www.unece.org. Le règlement peut être consulté gratuitement auprès de l’Office fédéral de l’environnement, Worblentalstrasse 68, 3063 Ittigen.
-[^91]: Voir note de bas de page ad art. 19b, al. 1bis.
-[^92]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^93]: Règlement UNECE no 132, du 17 juin 2014, sur les prescriptions uniformes relatives à l’homologation des dispositifs antipollution de mise à niveau (DAM) destinés aux véhicules utilitaires lourds, tracteurs agricoles et forestiers et engins mobiles non routiers à moteurs à allumage par compression; modifié par la série d’amendements 01, en vigueur dès le 22 janvier 2015 (Add. 131 Rév.1). Commande: www. unece.org. Le règlement peut être consulté gratuitement auprès de l’Office fédéral de l’environnement, Worblentalstrasse 68, 3063 Ittigen.
-[^94]: Voir note de bas de page ad art. 19b, al. 1bis.
+[^82]: RS 814.610
+[^83]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^84]: La norme peut être consultée gratuitement auprès de l’Office fédéral de l’environnement, Worblentalstrasse 68, 3063 Ittigen ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^85]: RS 730.02
+[^86]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^87]: Remarque: pour les oxydes de soufre, on utilisera les valeurs limites d’émission suivantes: a. Pour l’huile «extra-légère»: G = 330 mg/m3, rapporté à une teneur en oxygène des effluents gazeux de 3 % (% vol); b. Pour le gaz: G = 38 mg/m3, rapporté à une teneur en oxygène des effluents gazeux de 3 % (% vol)
+[^88]: JO L 059 du 27.2.1998, p. 1, modifiée en dernier lieu par la directive 2012/46/UE, JO L 353 du 6.12.2012, p. 80.
+[^89]: Règlement UNECE no 49, du 15 avril 1982, sur les prescriptions uniformes concernant les mesures à prendre pour réduire les émissions de gaz polluants et de particules émises par les moteurs à allumage par compression utilisés pour la propulsion des véhicules et les émissions de gaz polluants émises par les moteurs à allumage commandé fonctionnant au gaz naturel ou au gaz de pétrole liquéfié utilisés pour la propulsion des véhicules; modifié en dernier lieu par la série d’amendements 04, complément 8, en vigueur dès le 22 janvier 2015, annexe 4C, Procédure d’essai de mesure du nombre de particules. Commande: www.unece.org. Le règlement peut être consulté gratuitement auprès de l’Office fédéral de l’environnement, Worblentalstrasse 68, 3063 Ittigen.
+[^90]: Voir note de bas de page ad art. 19b, al. 1bis.
+[^91]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^92]: Règlement UNECE no 132, du 17 juin 2014, sur les prescriptions uniformes relatives à l’homologation des dispositifs antipollution de mise à niveau (DAM) destinés aux véhicules utilitaires lourds, tracteurs agricoles et forestiers et engins mobiles non routiers à moteurs à allumage par compression; modifié par la série d’amendements 01, en vigueur dès le 22 janvier 2015 (Add. 131 Rév.1). Commande: www. unece.org. Le règlement peut être consulté gratuitement auprès de l’Office fédéral de l’environnement, Worblentalstrasse 68, 3063 Ittigen.
+[^93]: Voir note de bas de page ad art. 19b, al. 1bis.
+[^94]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
 [^95]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
 [^96]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^97]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.

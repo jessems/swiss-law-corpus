@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinanza del 16 dicembre 1985 contro l'inquinamento atmosferico (OIAt)"
 short: "OIAt"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20230101-it-xml-20.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20240101-it-xml-17.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>contro l’inquinamento atmosferico
 
 (OIAt)[^1]
 
-del 16 dicembre 1985 (Stato 1° gennaio 2023)
+del 16 dicembre 1985 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -966,8 +966,6 @@ Sono considerate cancerogene le sostanze designate come tali (K) nell’Elenco d
 
 <sup>3</sup> Se il gas di scarico contiene più sostanze della stessa classe, il valore limite secondo il capoverso 2 vale per la somma di dette sostanze.
 
-<br>
-
 ### 83 Tabella delle sostanze cancerogene
 
 | Sostanza | Formula chimica | Classe |
@@ -1020,7 +1018,7 @@ Allegato 2
 ## Sommario
 
 - **1** **Pietre e terre**
-- 11 Forni per cemento e forni per clinker[^78] di calcio
+- 11 Forni per cemento e forni per clinker di calcio
 - 12 Impianti per la cottura di prodotti in ceramica a base di argilla
 - 13 Vetrerie
 - 14 Impianti di miscelazione dell’asfalto
@@ -1029,7 +1027,7 @@ Allegato 2
 - 22 Impianti di Claus
 - 23 Impianti per la produzione di cloro
 - 24 Impianti per la produzione di 1, 2-dicloroetano e di cloruro di vinile
-- 25 ...
+- 25 …
 - 26 Fabbricazione e confezione di prodotti fitosanitari
 - 27 Impianti per la produzione di nerofumo
 - 28 Impianti per la produzione di carbonio (carbone artificiale) o elettrografite mediante combustione
@@ -1079,7 +1077,7 @@ Allegato 2
 
 <sup>1</sup> La cifra 81 non è applicabile per i forni per cemento.
 
-<sup>2</sup> I rifiuti possono essere riciclati nei forni per cemento soltanto se vi si prestano secondo l’articolo 24 dell’ordinanza del 4 dicembre 2015[^79] sui rifiuti (OPSR).
+<sup>2</sup> I rifiuti possono essere riciclati nei forni per cemento soltanto se vi si prestano secondo l’articolo 24 dell’ordinanza del 4 dicembre 2015[^78] sui rifiuti (OPSR).
 
 #### 111<sup>bis</sup> Grandezze di riferimento
 
@@ -1122,7 +1120,7 @@ La somma delle emissioni di piombo e zinco e dei loro composti, indicati come me
 
 #### 118 Diossine e furani
 
-Le emissioni di policlorodibenzo-p-diossine (diossine) e dibenzofurani (furani), espresse come somma degli equivalenti di tossicità secondo EN 1948-1[^80], non devono superare 0,1 ng/m<sup>3</sup>.
+Le emissioni di policlorodibenzo-p-diossine (diossine) e dibenzofurani (furani), espresse come somma degli equivalenti di tossicità secondo EN 1948-1[^79], non devono superare 0,1 ng/m<sup>3</sup>.
 
 #### 119 Sorveglianza
 
@@ -1413,7 +1411,7 @@ Per il deposito si devono prevedere serbatoi con tetto fisso ma membrana gallegg
 <sup>3</sup> I distributori di benzina devono essere equipaggiati e funzionare in modo tale che:
 
 - a. i gas e i vapori organici compressi durante l’operazione di riempimento del serbatoio del distributore vengano captati e ricondotti nel contenitore di trasporto (ricupero dei vapori); il sistema per il ricupero dei vapori e l’impianto allacciato non devono presentare alcuna apertura verso l’aria libera durante il loro funzionamento normale;
-- b. durante l’operazione di rifornimento degli autoveicoli muniti di bocchettone normalizzato[^81]del serbatoio venga emesso al massimo il 10 per cento delle sostanze organiche contenute nell’aria compressa; questa esigenza è considerata adempiuta quando i risultati delle misurazioni effettuate da un organo ufficiale lo attestano e quando il sistema di recupero dei vapori è stato installato e funziona conformemente alle norme.
+- b. durante l’operazione di rifornimento degli autoveicoli muniti di bocchettone normalizzato[^80]del serbatoio venga emesso al massimo il 10 per cento delle sostanze organiche contenute nell’aria compressa; questa esigenza è considerata adempiuta quando i risultati delle misurazioni effettuate da un organo ufficiale lo attestano e quando il sistema di recupero dei vapori è stato installato e funziona conformemente alle norme.
 
 <sup>4</sup> Le disposizioni del capoverso 3 lettera b non sono applicabili per il rifornimento mediante piccoli apparecchi di distribuzione.
 
@@ -1537,7 +1535,7 @@ Le emissioni totali sotto forma di polvere non devono superare 5 mg/m<sup>3</sup
 
 #### 483 Diossine e furani
 
-Le emissioni di policloro-dibenzo-p-diossine (diossine) e di policloro dibenzofurano (furani) prodotte dai forni elettrici ad arco, indicate come totale degli equivalenti di tossicità secondo EN 1948-1<sup>[^82]</sup>, non devono superare 0,1 ng/m<sup>3</sup>.
+Le emissioni di policloro-dibenzo-p-diossine (diossine) e di policloro dibenzofurano (furani) prodotte dai forni elettrici ad arco, indicate come totale degli equivalenti di tossicità secondo EN 1948-1<sup>[^81]</sup>, non devono superare 0,1 ng/m<sup>3</sup>.
 
 ## 5 Agricoltura e generi alimentari
 
@@ -1549,11 +1547,11 @@ Le disposizioni della presente cifra valgono per gli impianti per l’allevament
 
 #### 512 Distanze minime
 
-Gli impianti devono essere costruiti rispettando le distanze minime dalle zone abitate, conformemente alle norme riconosciute per la detenzione di animali. Sono considerate in particolare come norme per la detenzione di animali le raccomandazioni della Stazione di ricerca d’economia aziendale e di genio rurale[^83].
+Gli impianti devono essere costruiti rispettando le distanze minime dalle zone abitate, conformemente alle norme riconosciute per la detenzione di animali. Sono considerate in particolare come norme per la detenzione di animali le raccomandazioni della Stazione di ricerca d’economia aziendale e di genio rurale[^82].
 
 #### 513 Impianti di ventilazione
 
-Gli impianti di ventilazione devono essere conformi alle regole tecniche riconosciute in materia di ventilazione. Come tali valgono in particolare le raccomandazioni delle Norme svizzere sul clima nelle stalle[^84].
+Gli impianti di ventilazione devono essere conformi alle regole tecniche riconosciute in materia di ventilazione. Come tali valgono in particolare le raccomandazioni delle Norme svizzere sul clima nelle stalle[^83].
 
 #### 514 Ammoniaca
 
@@ -1626,7 +1624,17 @@ Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in conta
 
 Gli impianti per il deposito di colaticcio e di prodotti della fermentazione liquidi devono essere equipaggiati con una copertura che limiti efficacemente le emissioni di ammoniaca e gli odori. L’UFAM e l’Ufficio federale dell’agricoltura (UFAG) emanano raccomandazioni congiunte.
 
-#### 552 ...[^85]
+#### 552 Spandimento di concimi aziendali liquidi
+
+<sup>1</sup> Il colaticcio e i prodotti della fermentazione liquidi devono essere sparsi su superfici con pendenze fino al 18 per cento con tecniche adeguate e, per quanto possibile, a basse emissioni, sempreché l’azienda disponga complessivamente di almeno 3 ettari di tali superfici.
+
+<sup>2</sup> Per tecniche adeguate secondo il capoverso 1 si intendono:
+
+- a. lo spandimento a nastro con spandiliquami a tubo o a cucchiaio;
+- b. lo spandimento in solchi con solchi aperti o chiusi;
+- c. lo spandimento con getto a ventaglio in campicoltura, a condizione che il concime aziendale liquido sia incorporato nel terreno entro poche ore.
+
+<sup>3</sup> Su richiesta scritta, l’autorità può, caso per caso, concedere deroghe tecniche od operative motivate.
 
 ### 56 Impianti di torrefazione del caffè e del cacao
 
@@ -1704,7 +1712,7 @@ Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in conta
 - h. gas di rifiuto ai sensi dell’allegato 5 cifra 41 capoverso 2;
 - i. rifiuti ai sensi dell’allegato 5 cifra 31 capoverso 2 lettera b.
 
-<sup>3</sup> Sono considerati rifiuti speciali quelli designati come tali nell’elenco dei rifiuti emanato secondo l’articolo 2 dell’ordinanza del 22 giugno 2005[^86] sul traffico di rifiuti (OTRif).
+<sup>3</sup> Sono considerati rifiuti speciali quelli designati come tali nell’elenco dei rifiuti emanato secondo l’articolo 2 dell’ordinanza del 22 giugno 2005[^84] sul traffico di rifiuti (OTRif).
 
 #### 712 Applicabilità dell’allegato 1
 
@@ -1736,7 +1744,7 @@ Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in conta
 - h. Ammoniaca e composti dell’ammoniaca, indicati<br> come ammoniaca 5 mg/m<sup>3</sup>
 - i. Sostanze organiche gassose, indicate come <br> carbonio totale 20 mg/m<sup>3</sup>
 - k. Monossido di carbonio 50 mg/m<sup>3</sup>
-- l. Policloro-dibenzo-p-diossine (diossine) e policloro<br> dibenzofurano (furani), indicati come totale degli<br> equivalenti di tossicità secondo EN 1948-1[^87] 0,1 ng/m<sup>3</sup>
+- l. Policloro-dibenzo-p-diossine (diossine) e policloro<br> dibenzofurano (furani), indicati come totale degli<br> equivalenti di tossicità secondo EN 1948-1[^85] 0,1 ng/m<sup>3</sup>
 
 <sup>2</sup> Per gli impianti con un tenore di ossidi d’azoto (monossido e diossido), indicati come diossido d’azoto, nel gas grezzo, pari o superiore a 1000 mg/m<sup>3</sup>, l’autorità può stabilire, in deroga al capoverso 1 lettera h, un valore limite d’emissione dell’ammoniaca e dei composti dell’ammoniaca meno severo.
 
@@ -2265,7 +2273,7 @@ Negli impianti a combustione con una potenza termica inferiore a 1 MW possono es
 | – Ossidi d’azoto (NO<sub>x</sub>) indicati come diossido d’azoto (NO<sub>2</sub>) | mg/m<sup>3</sup> | <sup>2</sup> | <sup>2</sup> | <sup>2</sup> | <sup>2</sup> | 150 |
 | – Sostanze organiche gassose, indicate come carbonio totale | mg/m<sup>3</sup> | – | – | – | – | 50 |
 | – Ammoniaca e suoi composti, indicati come ammoniaca<sup>3</sup> | mg/m<sup>3</sup> | – | – | – | 30 | 30 |
-| Osservazioni:– Nella tabella, il trattino indica che non è prescritta alcuna limitazione, né nell’allegato 3 né nell’allegato 1. <sup>1</sup> Per le stufe tradizionali costruite in opera secondo la norma EN 15544 (Stufe tradizionali piene in maiolica/intonacate costruite in opera – Dimensionamento)[^88] si applicano le limitazioni delle emissioni di particelle solide e CO fino a 70 kW, indipendentemente dalla potenza termica.<sup>2</sup> Si veda l’allegato 1 cifra 6, valore limite per gli ossidi di azoto.<sup>3</sup> La presente limitazione delle emissioni concerne unicamente gli impianti muniti di un dispositivo di denitrificazione. |  |  |  |  |  |  |
+| Osservazioni:– Nella tabella, il trattino indica che non è prescritta alcuna limitazione, né nell’allegato 3 né nell’allegato 1. <sup>1</sup> Per le stufe tradizionali costruite in opera secondo la norma EN 15544 (Stufe tradizionali piene in maiolica/intonacate costruite in opera – Dimensionamento)[^86] si applicano le limitazioni delle emissioni di particelle solide e CO fino a 70 kW, indipendentemente dalla potenza termica.<sup>2</sup> Si veda l’allegato 1 cifra 6, valore limite per gli ossidi di azoto.<sup>3</sup> La presente limitazione delle emissioni concerne unicamente gli impianti muniti di un dispositivo di denitrificazione. |  |  |  |  |  |  |
 
 <sup>2</sup> Le emissioni di ossidi di zolfo, indicate come anidride solforosa e riferite a un tenore in ossigeno nei gas di scarico del 6 %, non devono superare i seguenti valori:
 
@@ -2296,12 +2304,12 @@ Negli impianti a combustione con una potenza termica inferiore a 1 MW possono es
 
 #### 524 Misurazioni e controlli
 
-<sup>1</sup> Gli apparecchi per il riscaldamento d’ambiente locale prodotti in serie di cui alla cifra 22 lettera f sono esentati da una misurazione di collaudo se è disponibile una dichiarazione di conformità di cui all’articolo 7 dell’ordinanza del 1° novembre 2017[^89] sull’efficienza energetica (OEEne) che attesta che l’impianto soddisfa i requisiti di cui all’allegato 1.19 OEEne.
+<sup>1</sup> Gli apparecchi per il riscaldamento d’ambiente locale prodotti in serie di cui alla cifra 22 lettera f sono esentati da una misurazione di collaudo se è disponibile una dichiarazione di conformità di cui all’articolo 7 dell’ordinanza del 1° novembre 2017[^87] sull’efficienza energetica (OEEne) che attesta che l’impianto soddisfa i requisiti di cui all’allegato 1.19 OEEne.
 
 <sup>2</sup> Gli apparecchi per il riscaldamento d’ambiente locale realizzati artigianalmente di cui alla cifra 22 lettera f sono esentati dalle misurazioni in occasione del collaudo se:
 
 - a. sono stati costruiti secondo un metodo di calcolo riconosciuto, in particolare secondo il programma per la progettazione di stufe in maiolica dell’Associazione feusuisse; o
-- b. sono stati dotati di un sistema di separazione delle polveri che corrisponda allo stato della tecnica, in particolare ai requisiti della norma tecnica VDI 3670[^90] (depurazione dei gas di scarico – sistemi di riduzione delle polveri a valle per piccoli impianti a combustione alimentati con combustibili solidi).
+- b. sono stati dotati di un sistema di separazione delle polveri che corrisponda allo stato della tecnica, in particolare ai requisiti della norma tecnica VDI 3670[^88] (depurazione dei gas di scarico – sistemi di riduzione delle polveri a valle per piccoli impianti a combustione alimentati con combustibili solidi).
 
 <sup>3</sup> Anche le stufe storiche meritevoli di protezione con un volume pari o inferiore a 0,4 m<sup>3</sup>e le termocucine realizzate artigianalmente sono esentate dalle misurazioni in occasione del collaudo se sono state costruite secondo le norme riconosciute della tecnica della combustione o dotate di un sistema di separazione delle polveri di cui al capoverso 2 lettera b.
 
@@ -2391,7 +2399,7 @@ dove:
 
 G<sub>m</sub> = valore limite di miscela per combustibili misti, riferito ad un tenore in ossigeno B<sub>1</sub>
 
-G<sub>1</sub>, G<sub>2</sub> … G<sub>n</sub> = valore limite d’emissione dei diversi combustibili[^91]
+G<sub>1</sub>, G<sub>2</sub> … G<sub>n</sub> = valore limite d’emissione dei diversi combustibili[^89]
 
 E<sub>1</sub>, E<sub>2</sub> … E<sub>n</sub> = energia fornita all’ora dai singoli combustibili
 
@@ -2417,11 +2425,11 @@ Le disposizioni del presente allegato si applicano alle macchine di cantiere e a
 
 ### 31 Esigenze per le macchine di cantiere
 
-<sup>1</sup> Le emissioni delle macchine di cantiere devono soddisfare, in riferimento all’anno di fabbricazione, le esigenze definite per le macchine mobili non stradali secondo la direttiva 97/68/CE[^92].
+<sup>1</sup> Le emissioni delle macchine di cantiere devono soddisfare, in riferimento all’anno di fabbricazione, le esigenze definite per le macchine mobili non stradali secondo la direttiva 97/68/CE[^90].
 
-<sup>2</sup> Le emissioni delle macchine di cantiere non devono inoltre superare 1×10<sup>12</sup> 1/kWh di particelle solide di diametro superiore a 23 nm nei gas di scarico, misurate secondo lo stato della tecnica riconosciuto, segnatamente in base al programma UN/ECE sulla misurazione delle particelle<sup>[^93]</sup> e in base ai cicli di prova della direttiva 97/68/CE.
+<sup>2</sup> Le emissioni delle macchine di cantiere non devono inoltre superare 1×10<sup>12</sup> 1/kWh di particelle solide di diametro superiore a 23 nm nei gas di scarico, misurate secondo lo stato della tecnica riconosciuto, segnatamente in base al programma UN/ECE sulla misurazione delle particelle<sup>[^91]</sup> e in base ai cicli di prova della direttiva 97/68/CE.
 
-<sup>2bis</sup> Le esigenze di cui ai capoversi 1 e 2 si considerano rispettate se la macchina di cantiere soddisfa i requisiti di cui all’allegato II del regolamento (UE) 2016/1628[^94].
+<sup>2bis</sup> Le esigenze di cui ai capoversi 1 e 2 si considerano rispettate se la macchina di cantiere soddisfa i requisiti di cui all’allegato II del regolamento (UE) 2016/1628[^92].
 
 <sup>3</sup> Le esigenze di cui al capoverso 2 si considerano soddisfatte se la macchina di cantiere è munita di un sistema di filtro antiparticolato che soddisfa le esigenze di cui al numero 32.
 
@@ -2438,7 +2446,7 @@ Le disposizioni del presente allegato si applicano alle macchine di cantiere e a
 - g. funzionare senza additivi contenenti rame né rivestimenti catalitici a base di rame nel sistema di trattamento dei gas di scarico; e
 - h. limitare le emissioni secondarie di inquinanti per quanto possibile dal punto di vista tecnico e dell’esercizio, e sostenibile sotto il profilo economico.
 
-<sup>2</sup> I metodi di misura e lo svolgimento delle prove sono stabiliti in base allo stato della tecnica riconosciuto, segnatamente secondo la norma SN 277206[^95] oppure secondo il regolamento n. 132 UN/ECE[^96].
+<sup>2</sup> I metodi di misura e lo svolgimento delle prove sono stabiliti in base allo stato della tecnica riconosciuto, segnatamente secondo la norma SN 277206[^93] oppure secondo il regolamento n. 132 UN/ECE[^94].
 
 ### 33 Contrassegno
 
@@ -2469,7 +2477,7 @@ Le disposizioni del presente allegato si applicano alle macchine di cantiere e a
 
 ### 41 Esigenze per le macchine e gli apparecchi con motore a combustione interna
 
-<sup>1</sup> I motori a combustione interna delle macchine e degli apparecchi devono rispettare le esigenze applicabili secondo il regolamento (UE) 2016/1628[^97].
+<sup>1</sup> I motori a combustione interna delle macchine e degli apparecchi devono rispettare le esigenze applicabili secondo il regolamento (UE) 2016/1628[^95].
 
 <sup>2</sup> Le limitazioni delle emissioni di cui all’allegato 1 non sono applicabili.
 
@@ -2491,7 +2499,7 @@ Allegato 5
 
 <sup>1</sup> Per olio «extra leggero» s’intendono gli oli da riscaldamento «extra leggero Euro» ed «extra leggero Eco».
 
-<sup>2</sup> L’olio vegetale allo stato naturale e il metilestere di olio vegetale che soddisfa i requisiti della norma EN 14214 (Prodotti petroliferi liquidi – Esteri metilici di acidi grassi (FAME) per motori diesel e per impianti di riscaldamento – Requisiti e metodi di prova)[^98] sono equiparati all’olio da riscaldamento «extra leggero Eco».
+<sup>2</sup> L’olio vegetale allo stato naturale e il metilestere di olio vegetale che soddisfa i requisiti della norma EN 14214 (Prodotti petroliferi liquidi – Esteri metilici di acidi grassi (FAME) per motori diesel e per impianti di riscaldamento – Requisiti e metodi di prova)[^96] sono equiparati all’olio da riscaldamento «extra leggero Eco».
 
 ### 11<sup>bis</sup> Tenore in zolfo degli oli da riscaldamento
 
@@ -2573,9 +2581,9 @@ Il tenore in zolfo nel carbone, nelle mattonelle di carbone e nel coke non deve 
 
 Il pellet e le mattonelle, considerati legno allo stato naturale ai sensi della cifra 31 capoverso 1 lettere a e b, possono essere importati a scopo commerciale e messi in commercio soltanto se:
 
-il pellet adempie i requisiti della norma SN EN ISO 17225-2 (Biocombustibili solidi - Specifiche e classificazione del combustibile - parte 2: Definizione delle classi di pellet di legno)[^99] relativi alle classi di qualità A1 o A2 o è di qualità equivalente;
+il pellet adempie i requisiti della norma SN EN ISO 17225-2 (Biocombustibili solidi - Specifiche e classificazione del combustibile - parte 2: Definizione delle classi di pellet di legno)[^97] relativi alle classi di qualità A1 o A2 o è di qualità equivalente;
 
-le mattonelle adempiono i requisiti della norma SN EN ISO 17225-3 (Biocombustibili solidi - Specifiche e classificazione del combustibile - parte 3: Definizione delle classi di bricchette di legno)[^100] relativi alle classi di qualità A1 o A2 o sono di qualità equivalente.
+le mattonelle adempiono i requisiti della norma SN EN ISO 17225-3 (Biocombustibili solidi - Specifiche e classificazione del combustibile - parte 3: Definizione delle classi di bricchette di legno)[^98] relativi alle classi di qualità A1 o A2 o sono di qualità equivalente.
 
 ## 4 Combustibili e carburanti gassosi
 
@@ -2841,7 +2849,7 @@ Allegato 7
 | Tallio (Tl) nella ricaduta di polvere | 2 µg/(m<sup>2</sup> × d) | Valore annuo medio (media aritmetica) |
 | Osservazioni: mg = milligrammo: 1 mg = 0,001 g µg = microgrammo: 1 µg = 0,001 mg ng = nanogrammo: 1 ng = 0,001 µg d = giorno Il segno «≤» significa «inferiore o uguale». <sup>a</sup> Sostanze finemente disperse in sospensione con un diametro aerodinamico inferiore a 10 µm.<sup>b</sup> Sostanze finemente disperse in sospensione con un diametro aerodinamico inferiore a 2,5 µm. |  |  |
 
-[^1]: RU 1986 208 RU 1986 835
+[^1]: RU 1986 835
 [^2]: RS 814.01
 [^3]: Introdotta dal n. I dell’O del 20 nov. 1991, in vigore dal 1° feb. 1992 (RU 1992 124).
 [^4]: Nuovo testo giusta il n. I dell’O del 18 giu. 2010, in vigore dal 15 lug. 2010 (RU 2010 2965).
@@ -2918,26 +2926,24 @@ Allegato 7
 [^75]: Sono segnatamente considerate sostanze per le quali esiste il sospetto fondato di un effetto cancerogeno le sostanze che figurano nella sezione III (krebserregende Arbeitsstoffe) nelle categorie da 3 a 5 della lista «MAK- und BAT-Werte-Liste» della Deutsche Forschungsgemeinschaft. Fonte: Wiley-VCH Verlag GmbH, D-69469 Weinheim.
 [^76]: RS 814.81
 [^77]: Fonte: Istituto nazionale svizzero di assicurazione contro gli infortuni INSAI, Casella postale, 6002 Lucerna.
-[^78]: Nuova espr. giusta il n. I dell’O del 20 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 632). Di detta mod. é tenuto conto in tutto il presente testo.
-[^79]: RS 814.600
-[^80]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^81]: ISO 13331. Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^82]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^83]: Ottenibili presso: Stazione di ricerca Agroscope Reckenholz-Tänikon (ART), 8356 Ettenhausen.
-[^84]: Ottenibile presso l’Istituto delle scienze degli animali da reddito, Centro PF, 8092 Zurigo.
-[^85]: In vigore il 1° gen. 2024 (RU 2021 682, 789).
-[^86]: RS 814.610
-[^87]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^78]: RS 814.600
+[^79]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^80]: ISO 13331. Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^81]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^82]: Ottenibili presso: Stazione di ricerca Agroscope Reckenholz-Tänikon (ART), 8356 Ettenhausen.
+[^83]: Ottenibile presso l’Istituto delle scienze degli animali da reddito, Centro PF, 8092 Zurigo.
+[^84]: RS 814.610
+[^85]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^86]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^87]: RS 730.02
 [^88]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^89]: RS 730.02
-[^90]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^91]: Osservazione: Come valori limite d’emissione per gli ossidi di zolfo valgono: a. per l’olio da riscaldamento «extra leggero»: G = 330 mg/m3, riferito ad un tenore di ossigeno dei gas di scarico del 3 per cento (% vol); b. per il gas: G = 38 mg/m3, riferito ad un tenore di ossigeno dei gas di scarico del 3 per cento (% vol).
-[^92]: GU L 059 del 27.02.1998, pag. 1; modificata da ultimo dalla direttiva 2012/46/UE, GU L 353 del 06.12.2012, pag. 80.
-[^93]: Regolamento n. 49 della Commissione economica per l’Europa delle Nazioni Unite (UN/ECE) del 15 aprile 1982 - Prescrizioni uniformi relative ai provvedimenti da prendere contro le emissioni di inquinanti gassosi e di particolato prodotte dai motori ad accensione spontanea destinati alla propulsione di veicoli e contro le emissioni di inquinanti gassosi prodotte dai motori ad accensione comandata alimentati con gas naturale o con gas di petrolio liquefatto destinati alla propulsione di veicoli; modificato l’ultima volta dal supplemento 8 alla serie di modifiche 4 in vigore dal 22 gennaio 2015, allegato 4C - Metodo di prova per misurare il numero di particelle. Fonte: www.unece.org. Questo regolamento può essere consultato gratuitamente presso l’Ufficio federale dell’ambiente, Worblentalstrasse 68, 3063 Ittigen.
-[^94]: Cfr. nota a piè di pagina relativa all’art. 19b cpv. 1bis.
-[^95]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^96]: Regolamento n. 132 della Commissione economica per l’Europa delle Nazioni Unite (UN/ECE) del 17 giugno 2014 - Prescrizioni uniformi relative all’omologazione dei dispositivi retrofit di controllo delle emissioni (REC) per veicoli utilitari pesanti, trattori agricoli e forestali nonché macchine e apparecchi mobili, equipaggiati di motori ad accensione e compressione; modificato dalla serie di modifiche 1 in vigore dal 22 gennaio 2015 (add. 131 rev. 1). Fonte: www. unece.org. Questo regolamento può essere consultato gratuitamente presso l’Ufficio federale dell’ambiente, Worblentalstrasse 68, 3063 Ittigen.
-[^97]: Cfr. nota a piè di pagina relativa all’art. 19b cpv.1bis.
+[^89]: Osservazione: Come valori limite d’emissione per gli ossidi di zolfo valgono: a. per l’olio da riscaldamento «extra leggero»: G = 330 mg/m3, riferito ad un tenore di ossigeno dei gas di scarico del 3 per cento (% vol); b. per il gas: G = 38 mg/m3, riferito ad un tenore di ossigeno dei gas di scarico del 3 per cento (% vol).
+[^90]: GU L 059 del 27.02.1998, pag. 1; modificata da ultimo dalla direttiva 2012/46/UE, GU L 353 del 06.12.2012, pag. 80.
+[^91]: Regolamento n. 49 della Commissione economica per l’Europa delle Nazioni Unite (UN/ECE) del 15 aprile 1982 - Prescrizioni uniformi relative ai provvedimenti da prendere contro le emissioni di inquinanti gassosi e di particolato prodotte dai motori ad accensione spontanea destinati alla propulsione di veicoli e contro le emissioni di inquinanti gassosi prodotte dai motori ad accensione comandata alimentati con gas naturale o con gas di petrolio liquefatto destinati alla propulsione di veicoli; modificato l’ultima volta dal supplemento 8 alla serie di modifiche 4 in vigore dal 22 gennaio 2015, allegato 4C - Metodo di prova per misurare il numero di particelle. Fonte: www.unece.org. Questo regolamento può essere consultato gratuitamente presso l’Ufficio federale dell’ambiente, Worblentalstrasse 68, 3063 Ittigen.
+[^92]: Cfr. nota a piè di pagina relativa all’art. 19b cpv. 1bis.
+[^93]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^94]: Regolamento n. 132 della Commissione economica per l’Europa delle Nazioni Unite (UN/ECE) del 17 giugno 2014 - Prescrizioni uniformi relative all’omologazione dei dispositivi retrofit di controllo delle emissioni (REC) per veicoli utilitari pesanti, trattori agricoli e forestali nonché macchine e apparecchi mobili, equipaggiati di motori ad accensione e compressione; modificato dalla serie di modifiche 1 in vigore dal 22 gennaio 2015 (add. 131 rev. 1). Fonte: www. unece.org. Questo regolamento può essere consultato gratuitamente presso l’Ufficio federale dell’ambiente, Worblentalstrasse 68, 3063 Ittigen.
+[^95]: Cfr. nota a piè di pagina relativa all’art. 19b cpv.1bis.
+[^96]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^97]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^98]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^99]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^100]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.

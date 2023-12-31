@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV)"
 short: "LRV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20230101-de-xml-20.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20240101-de-xml-17.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Luftreinhalte-Verordnung
 
 (LRV)
 
-vom 16. Dezember 1985 (Stand am 1. Januar 2023)
+vom 16. Dezember 1985 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -679,7 +679,7 @@ Die Feuerungswärmeleistung bezeichnet die Wärmeenergie, die einer Anlage pro Z
 
 Beträgt der Massenstrom an Staub 0,20 kg/h oder mehr, so dürfen die staubförmigen Emissionen gesamthaft 20 mg/m<sup>3</sup> nicht überschreiten.
 
-### 42 Immissionsbegrenzung für die Inhaltsstoffe des Staubes
+### 42 Emmissionsbegrenzung für die Inhaltsstoffe des Staubes
 
 Für die Begrenzung der einzelnen Inhaltsstoffe des Staubes gelten die Anforderungen nach den Ziffern 5, 7 und 8.
 
@@ -1674,7 +1674,17 @@ Für Anlagen, in denen Güter durch unmittelbare Berührung mit Feuerungsabgasen
 
 Einrichtungen für die Lagerung von Gülle und flüssigen Vergärungsprodukten sind mit einer dauerhaft wirksamen Abdeckung zur Begrenzung der Ammoniak- und Geruchsemissionen auszustatten. Das BAFU und das Bundesamt für Landwirtschaft erlassen gemeinsam Empfehlungen.
 
-#### 552 …[^81]
+#### 552 Ausbringung von flüssigen Hofdüngern
+
+<sup>1</sup> Gülle und flüssige Vergärungsprodukte sind auf Flächen mit Hangneigungen bis 18 Prozent durch geeignete Verfahren möglichst emissionsarm auszubringen, wenn diese Flächen auf dem Betrieb insgesamt 3 oder mehr Hektare betragen.
+
+<sup>2</sup> Als geeignete Verfahren gemäss Absatz 1 gelten:
+
+- a. die bandförmige Ausbringung mit Schleppschlauch- oder Schleppschuhverteilern;
+- b. das Schlitzdrillverfahren mit offenem oder geschlossenem Schlitz;
+- c. die Ausbringung mit Breitverteilern im Ackerbau, sofern die ausgebrachten flüssigen Hofdünger innerhalb von wenigen Stunden in den Boden eingearbeitet werden.
+
+<sup>3</sup> Die Behörde kann auf schriftliches Gesuch im Einzelfall technisch oder betrieblich begründete Ausnahmen gewähren.
 
 ### 56 Kaffee- und Kakao-Röstereien
 
@@ -1752,7 +1762,7 @@ Für Anlagen, in denen Güter durch unmittelbare Berührung mit Feuerungsabgasen
 - h. Abfallgase nach Anhang 5 Ziffer 41 Absatz 2;
 - i. Abfälle nach Anhang 5 Ziffer 31 Absatz 2 Buchstabe b.
 
-<sup>3</sup> Sonderabfälle sind Abfälle, die im Abfallverzeichnis, das nach Artikel 2 der Verordnung vom 22. Juni 2005[^82] über den Verkehr mit Abfällen (VeVA) erlassen wurde, als Sonderabfälle bezeichnet sind.
+<sup>3</sup> Sonderabfälle sind Abfälle, die im Abfallverzeichnis, das nach Artikel 2 der Verordnung vom 22. Juni 2005[^81] über den Verkehr mit Abfällen (VeVA) erlassen wurde, als Sonderabfälle bezeichnet sind.
 
 #### 712 Verhältnis zu Anhang 1
 
@@ -1784,7 +1794,7 @@ Für Anlagen, in denen Güter durch unmittelbare Berührung mit Feuerungsabgasen
 - h. Ammoniak und Ammoniumverbindungen, angegeben <br> als Ammoniak 5 mg/m<sup>3</sup>
 - i. Gasförmige organische Stoffe, angegeben als <br> Gesamtkohlenstoff 20 mg/m<sup>3</sup>
 - k. Kohlenmonoxid 50 mg/m<sup>3</sup>
-- l. Polychlorierte Dibenzo-p-dioxine (Dioxine) und <br> Dibenzofurane (Furane), angegeben als Summenwert der Toxizitätsäquivalente nach EN 1948-1[^83] 0,1 ng/m<sup>3</sup>
+- l. Polychlorierte Dibenzo-p-dioxine (Dioxine) und <br> Dibenzofurane (Furane), angegeben als Summenwert der Toxizitätsäquivalente nach EN 1948-1[^82] 0,1 ng/m<sup>3</sup>
 
 <sup>2</sup> Für Anlagen mit einem Gehalt an Stickoxiden (Stickstoffmonoxid und Stickstoffdioxid), angegeben als Stickstoffdioxid, von 1000 mg/m<sup>3</sup> oder mehr im Rohgas, kann die Behörde abweichend von Absatz 1 Buchstabe h einen milderen Emissionsgrenzwert für Ammoniak und Ammoniumverbindungen festlegen.
 
@@ -2313,7 +2323,7 @@ In Feuerungsanlagen mit einer Feuerungswärmeleistung unter 1 MW dürfen nur Koh
 | – Stickoxide (NO<sub>x</sub>), angegeben als Stickstoffdioxid (NO<sub>2</sub>) | mg/m<sup>3</sup> | <sup>2</sup> | <sup>2</sup> | <sup>2</sup> | <sup>2</sup> | 150 |
 | – Gasförmige organische Stoffe, angegeben als Gesamtkohlenstoff | mg/m<sup>3</sup> | – | – | – | – | 50 |
 | – Ammoniak und Ammoniumverbindungen, angegeben als Ammoniak<sup>3</sup> | mg/m<sup>3</sup> | – | – | – | 30 | 30 |
-| Hinweise:– Die Angabe eines Strichs in der Tabelle bedeutet, dass weder nach Anhang 3 noch nach <br>Anhang 1 eine Begrenzung vorgeschrieben ist.<sup>1</sup> Bei ortsfest gesetzten Grundöfen nach der SN EN 15544 (Ortsfest gesetzte Kachelgrundöfen/Putzgrundöfen – Auslegung)[^84] gelten ungeachtet ihrer Feuerungswärmeleistung die Emissionsbegrenzungen für Feststoffe und CO bis 70 kW.<sup>2</sup> Siehe Stickoxid-Grenzwert Anhang 1 Ziffer 6.<sup>3</sup> Diese Emissionsbegrenzung ist nur für Feuerungsanlagen mit Entstickungseinrichtung von Bedeutung. |  |  |  |  |  |  |
+| Hinweise:– Die Angabe eines Strichs in der Tabelle bedeutet, dass weder nach Anhang 3 noch nach <br>Anhang 1 eine Begrenzung vorgeschrieben ist.<sup>1</sup> Bei ortsfest gesetzten Grundöfen nach der SN EN 15544 (Ortsfest gesetzte Kachelgrundöfen/Putzgrundöfen – Auslegung)[^83] gelten ungeachtet ihrer Feuerungswärmeleistung die Emissionsbegrenzungen für Feststoffe und CO bis 70 kW.<sup>2</sup> Siehe Stickoxid-Grenzwert Anhang 1 Ziffer 6.<sup>3</sup> Diese Emissionsbegrenzung ist nur für Feuerungsanlagen mit Entstickungseinrichtung von Bedeutung. |  |  |  |  |  |  |
 
 <sup>2</sup> Die Emissionen von Schwefeloxiden, angegeben als Schwefeldioxid und bezogen auf einen Sauerstoffgehalt im Abgas von 6 %, dürfen folgende Werte nicht überschreiten:
 
@@ -2344,12 +2354,12 @@ In Feuerungsanlagen mit einer Feuerungswärmeleistung unter 1 MW dürfen nur Koh
 
 #### 524 Messung und Kontrolle
 
-<sup>1</sup> Serienmässig hergestellte Einzelraumfeuerungen nach Ziffer 22 Buchstabe f sind von einer Abnahmemessung ausgenommen, wenn mittels einer Konformitätserklärung nach Artikel 7 der Energieeffizienzverordnung vom 1. November 2017[^85] (EnEV) bestätigt wird, dass die Anlage den in Anhang 1.19 EnEV festgelegten Anforderungen entspricht.
+<sup>1</sup> Serienmässig hergestellte Einzelraumfeuerungen nach Ziffer 22 Buchstabe f sind von einer Abnahmemessung ausgenommen, wenn mittels einer Konformitätserklärung nach Artikel 7 der Energieeffizienzverordnung vom 1. November 2017[^84] (EnEV) bestätigt wird, dass die Anlage den in Anhang 1.19 EnEV festgelegten Anforderungen entspricht.
 
 <sup>2</sup> Handwerklich hergestellte Einzelraumfeuerungen nach Ziffer 22 Buchstabe f sind von einer Abnahmemessung ausgenommen, wenn:
 
 - a. sie nach einem anerkannten Berechnungsverfahren, insbesondere dem Kachelofenberechnungsprogramm des Verbandes feusuisse, gebaut wurden; oder
-- b. sie mit einem Staubabscheidesystem ausgerüstet sind, welches dem Stand der Technik, namentlich den Anforderungen der technischen Regel VDI 3670[^86] (Abgasreinigung – Nachgeschaltete Staubminderungseinrichtungen für Kleinfeuerungsanlagen für feste Brennstoffe) entspricht.
+- b. sie mit einem Staubabscheidesystem ausgerüstet sind, welches dem Stand der Technik, namentlich den Anforderungen der technischen Regel VDI 3670[^85] (Abgasreinigung – Nachgeschaltete Staubminderungseinrichtungen für Kleinfeuerungsanlagen für feste Brennstoffe) entspricht.
 
 <sup>3</sup> Schützenswerte historische Zimmeröfen bis zu einem Volumen von 0,4 m<sup>3</sup> und handwerklich hergestellte Kochherde sind ebenfalls von der Abnahmemessung ausgenommen, wenn sie nach den anerkannten Regeln der Feuerungstechnik gebaut wurden oder mit einem Staubabscheidesystem nach Absatz 2 Buchstabe b ausgerüstet sind.
 
@@ -2439,7 +2449,7 @@ Dabei bedeuten:
 
 G<sub>m</sub> = Mischgrenzwert, bezogen auf einen Sauerstoffgehalt B<sub>1</sub>
 
-G<sub>1</sub>, G<sub>2</sub> … G<sub>n</sub> = Emissionsgrenzwert für die verschiedenen Brennstoffe[^87]
+G<sub>1</sub>, G<sub>2</sub> … G<sub>n</sub> = Emissionsgrenzwert für die verschiedenen Brennstoffe[^86]
 
 E<sub>1</sub>, E<sub>2</sub> … E<sub>n</sub> = Energie, die pro Stunde durch die einzelnen Brennstoffe zugeführt wird
 
@@ -2465,11 +2475,11 @@ Die Bestimmungen dieses Anhanges gelten für Baumaschinen und deren Partikelfilt
 
 ### 31 Anforderungen an Baumaschinen
 
-<sup>1</sup> Die Emissionen von Baumaschinen müssen die für ihr Baujahr massgebenden Anforderungen an mobile Maschinen und Geräte nach der Richtlinie 97/68/EG[^88] einhalten.
+<sup>1</sup> Die Emissionen von Baumaschinen müssen die für ihr Baujahr massgebenden Anforderungen an mobile Maschinen und Geräte nach der Richtlinie 97/68/EG[^87] einhalten.
 
-<sup>2</sup> Die Emissionen von Baumaschinen dürfen zudem den Anzahlwert von 1×10<sup>12</sup> 1/kWh für Feststoffpartikel mit einem Durchmesser ab 23 nm im Abgas nicht übersteigen, ermittelt nach dem anerkannten Stand der Technik, namentlich nach dem Programm der UNECE zur Partikelmessung[^89] und nach den Prüfzyklen der Richtlinie 97/68/EG.
+<sup>2</sup> Die Emissionen von Baumaschinen dürfen zudem den Anzahlwert von 1×10<sup>12</sup> 1/kWh für Feststoffpartikel mit einem Durchmesser ab 23 nm im Abgas nicht übersteigen, ermittelt nach dem anerkannten Stand der Technik, namentlich nach dem Programm der UNECE zur Partikelmessung[^88] und nach den Prüfzyklen der Richtlinie 97/68/EG.
 
-<sup>2bis</sup> Die Anforderungen nach den Absätzen 1 und 2 gelten als eingehalten, wenn die Baumaschine die Anforderungen von Anhang II der Verordnung (EU) Nr. 2016/1628[^90] erfüllt.
+<sup>2bis</sup> Die Anforderungen nach den Absätzen 1 und 2 gelten als eingehalten, wenn die Baumaschine die Anforderungen von Anhang II der Verordnung (EU) Nr. 2016/1628[^89] erfüllt.
 
 <sup>3</sup> Die Anforderungen nach Absatz 2 gelten als eingehalten, wenn die Baumaschine mit einem Partikelfiltersystem betrieben wird, das die Anforderungen nach Ziffer 32 erfüllt.
 
@@ -2486,7 +2496,7 @@ Die Bestimmungen dieses Anhanges gelten für Baumaschinen und deren Partikelfilt
 - g. ohne kupferhaltige Zusätze oder katalytische kupferhaltige Beschichtungen im Abgasbehandlungssystem betrieben werden; und
 - h. die bei ihrem Betrieb entstehenden sekundären Schadstoffemissionen so weit begrenzen, als dies technisch und betrieblich möglich sowie wirtschaftlich tragbar ist.
 
-<sup>2</sup> Die Messverfahren sowie die Prüfabläufe richten sich nach dem anerkannten Stand der Technik, namentlich nach der SN 277206[^91] oder nach dem UNECE Reglement Nr. 132[^92].
+<sup>2</sup> Die Messverfahren sowie die Prüfabläufe richten sich nach dem anerkannten Stand der Technik, namentlich nach der SN 277206[^90] oder nach dem UNECE Reglement Nr. 132[^91].
 
 ### 33 Kennzeichnung
 
@@ -2517,7 +2527,7 @@ Die Bestimmungen dieses Anhanges gelten für Baumaschinen und deren Partikelfilt
 
 ### 41 Anforderungen an Maschinen und Geräte mit Verbrennungsmotor
 
-<sup>1</sup> Die Verbrennungsmotoren von Maschinen und Geräten müssen die massgebenden Anforderungen nach der Verordnung (EU) Nr. 2016/1628[^93] einhalten.
+<sup>1</sup> Die Verbrennungsmotoren von Maschinen und Geräten müssen die massgebenden Anforderungen nach der Verordnung (EU) Nr. 2016/1628[^92] einhalten.
 
 <sup>2</sup> Die Emissionsbegrenzungen nach Anhang 1 gelten nicht.
 
@@ -2539,7 +2549,7 @@ Anhang 5
 
 <sup>1</sup> Als Heizöl «Extra leicht» gelten Heizöl «Extra leicht Euro» und Heizöl «Extra leicht Öko».
 
-<sup>2</sup> Naturbelassenes Pflanzenöl sowie Pflanzenölmethylester, der den Anforderungen der Norm SN EN 14214 (Flüssige Mineralölerzeugnisse – Fettsäure-Methylester (FAME) zur Verwendung in Dieselmotoren und als Heizöl – Anforderungen und Prüfverfahren)[^94] entspricht, sind Heizöl «Extra leicht Öko» gleichgestellt.
+<sup>2</sup> Naturbelassenes Pflanzenöl sowie Pflanzenölmethylester, der den Anforderungen der Norm SN EN 14214 (Flüssige Mineralölerzeugnisse – Fettsäure-Methylester (FAME) zur Verwendung in Dieselmotoren und als Heizöl – Anforderungen und Prüfverfahren)[^93] entspricht, sind Heizöl «Extra leicht Öko» gleichgestellt.
 
 ### 11<sup>bis</sup> Schwefelgehalt von Heizölen
 
@@ -2621,8 +2631,8 @@ Der Schwefelgehalt von Kohle, Kohlebriketts und Koks darf 3,0 Prozent (% Masse) 
 
 Holzpellets und -briketts, die als naturbelassenes Holz im Sinne von Ziffer 31 Absatz 1 Buchstaben a und b gelten, dürfen nur gewerbsmässig eingeführt oder in Verkehr gebracht werden, wenn:
 
-- a. die Holzpellets den Anforderungen der Norm SN EN ISO 17225-2 (Feste Biobrennstoffe - Brennstoffspezifikationen und -klassen - Teil 2: Einteilung von Holzpellets)[^95] an die Eigenschaftsklassen A1 oder A2 entsprechen oder von gleichwertiger Qualität sind;
-- b. die Holzbriketts den Anforderungen der Norm SN EN ISO 17225-3 (Feste Biobrennstoffe - Brennstoffspezifikationen und -klassen - Teil 3: Einteilung von Holzbriketts)[^96] an die Eigenschaftsklassen A1 oder A2 entsprechen oder von gleichwertiger Qualität sind.
+- a. die Holzpellets den Anforderungen der Norm SN EN ISO 17225-2 (Feste Biobrennstoffe - Brennstoffspezifikationen und -klassen - Teil 2: Einteilung von Holzpellets)[^94] an die Eigenschaftsklassen A1 oder A2 entsprechen oder von gleichwertiger Qualität sind;
+- b. die Holzbriketts den Anforderungen der Norm SN EN ISO 17225-3 (Feste Biobrennstoffe - Brennstoffspezifikationen und -klassen - Teil 3: Einteilung von Holzbriketts)[^95] an die Eigenschaftsklassen A1 oder A2 entsprechen oder von gleichwertiger Qualität sind.
 
 ## 4 Gasbrennstoffe und Gastreibstoffe
 
@@ -2966,21 +2976,20 @@ Anhang 7
 [^76]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^77]: ISO 13331 Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^78]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^79]: Bezugsquelle: Forschungsanstalt Agroscope Reckenholz-Tänikon (ART), 8356 Ettenhausen.
+[^79]: Bezugsquelle: Forschungsanstalt Agroscope Reckenholz-Tänikon ( ART ), 8356 Ettenhausen.
 [^80]: Bezugsquelle: Institut für Nutztierwissenschaften, ETH-Zentrum, 8092 Zürich.
-[^81]: Tritt am 1. Jan. 2024 in Kraft (AS 2021 682, 789).
-[^82]: SR 814.610
+[^81]: SR 814.610
+[^82]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^83]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^84]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^85]: SR 730.02
-[^86]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^87]: Hinweis: Als Emissionsgrenzwerte für Schwefeldioxide sind einzusetzen: a. für Heizöl «Extra leicht»: G = 330 mg/m3, bezogen auf einen Sauerstoffgehalt im Abgas von 3 Prozent (% vol); b. für Gas: G = 38 mg/m3, bezogen auf einen Sauerstoffgehalt im Abgas von 3 Prozent (% vol).
-[^88]: ABl. L 59 vom 27.02.1998, S. 1; zuletzt geändert durch Richtlinie 2012/46/EU, ABl. L 353 vom 06.12.2012, S. 80.
-[^89]: UNECE-Reglement Nr. 49 vom 15. April 1982 über einheitliche Vorschriften der zu ergreifenden Massnahmen zur Reduktion der gasförmigen Schadstoffemissionen sowie der Partikelemissionen von Selbstzündungsmotoren zum Antrieb von Fahrzeugen sowie zur Reduktion von gasförmigen Schadstoffemissionen von Fremdzündungsmotoren zum Antrieb von Fahrzeugen, die mit Erdgas oder mit Flüssiggas betrieben werden; zuletzt geändert durch Änderungsserie 04 Ergänzung 8, in Kraft seit 22. Januar 2015, Annex 4C, Particle Number Measurement Test Procedure. Bezugsquelle: www.unece.org. Dieses Reglement kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos eingesehen werden.
-[^90]: Siehe Fussnote zu Art. 19b Abs. 1bis.
-[^91]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^92]: UNECE-Reglement Nr. 132 vom 17. Juni 2014 über einheitliche Vorschriften für die Genehmigung von Nachrüst-Abgasreinigungsanlagen (REC) für schwere Nutzfahrzeuge, land- und forstwirtschaftliche Traktoren und für mobile Maschinen und Geräte, ausgerüstet mit Kompressionszündungsmotoren; geändert durch Änderungsserie 01, in Kraft seit 22. Jan. 2015 (Add.131 Rev.1). Bezugsquelle: www. unece.org. Dieses Reglement kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos eingesehen werden.
-[^93]: Siehe Fussnote zu Art. 19b Abs. 1bis.
+[^84]: SR 730.02
+[^85]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^86]: Hinweis: Als Emissionsgrenzwerte für Schwefeldioxide sind einzusetzen: a. für Heizöl «Extra leicht»: G = 330 mg/m3, bezogen auf einen Sauerstoffgehalt im Abgas von 3 Prozent (% vol); b. für Gas: G = 38 mg/m3, bezogen auf einen Sauerstoffgehalt im Abgas von 3 Prozent (% vol).
+[^87]: ABl. L 59 vom 27.02.1998, S. 1; zuletzt geändert durch Richtlinie 2012/46/EU, ABl. L 353 vom 06.12.2012, S. 80.
+[^88]: UNECE-Reglement Nr. 49 vom 15. April 1982 über einheitliche Vorschriften der zu ergreifenden Massnahmen zur Reduktion der gasförmigen Schadstoffemissionen sowie der Partikelemissionen von Selbstzündungsmotoren zum Antrieb von Fahrzeugen sowie zur Reduktion von gasförmigen Schadstoffemissionen von Fremdzündungsmotoren zum Antrieb von Fahrzeugen, die mit Erdgas oder mit Flüssiggas betrieben werden; zuletzt geändert durch Änderungsserie 04 Ergänzung 8, in Kraft seit 22. Januar 2015, Annex 4C, Particle Number Measurement Test Procedure. Bezugsquelle: www.unece.org. Dieses Reglement kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos eingesehen werden.
+[^89]: Siehe Fussnote zu Art. 19b Abs. 1bis.
+[^90]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^91]: UNECE-Reglement Nr. 132 vom 17. Juni 2014 über einheitliche Vorschriften für die Genehmigung von Nachrüst-Abgasreinigungsanlagen (REC) für schwere Nutzfahrzeuge, land- und forstwirtschaftliche Traktoren und für mobile Maschinen und Geräte, ausgerüstet mit Kompressionszündungsmotoren; geändert durch Änderungsserie 01, in Kraft seit 22. Jan. 2015 (Add.131 Rev.1). Bezugsquelle: www. unece.org. Dieses Reglement kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos eingesehen werden.
+[^92]: Siehe Fussnote zu Art. 19b Abs. 1bis.
+[^93]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^94]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^95]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^96]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
