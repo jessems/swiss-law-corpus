@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.11"
 title: "Vollzugsverordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2020-11-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/611.11/versions/1190/show_as_json"
+version: "2024-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/611.11/versions/1223/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12652"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Planungs- und Baugesetz[^1]
 
 (Planungs- und Bauverordnung, PBV)
 
-vom 25.11.2014 (Stand 01.11.2020)
+vom 25.11.2014 (Stand 01.01.2024)
 
 Der Regierungsrat von Nidwalden,
 
@@ -661,43 +661,66 @@ beschliesst:
 
 <sup>3</sup> Diese übertragenen anrechenbaren Gebäudeflächen ergeben sich mittels Division der übertragenen anrechenbaren Bruttogeschossflächen durch die im Zeitpunkt der Übertragung zulässige Anzahl Vollgeschosse.
 
+###### § 62b \* Übergangsbestimmungen zur Änderung vom 12. Dezember 2023 betreffend die Bewilligung für Photovoltaik-Grossanlagen 1. Gegenstand
+
+<sup>1</sup> Diese Übergangsbestimmungen regeln die Zuständigkeit und das Verfahren für die Bewilligung von Photovoltaik-Grossanlagen gemäss Art. 71a des eidgenössischen Energiegesetzes (EnG)[^21]. Nicht erfasst sind Anschlussleitungen und Anlagenteile, die eine Genehmigung des Bundes bedürfen.
+
+###### § 62c \* 2. Zuständigkeit
+
+<sup>1</sup> Der Regierungsrat ist Bewilligungsinstanz für Photovoltaik-Grossanlagen gemäss Art. 9g der eidgenössischen Energieverordnung (EnV)[^22].
+
+<sup>2</sup> Die Direktion führt das Bewilligungsverfahren durch.
+
+###### § 62d \* 3. Verfahren
+
+<sup>1</sup> Das Baugesuch ist bei der Direktion einzureichen.
+
+<sup>2</sup> Neben den Unterlagen gemäss § 42 f. muss das Baugesuch zusätzlich enthalten:
+
+- 1. die Angaben gemäss Art. 9h Abs. 2 EnV[^23];
+- 2. ein Konzept einschliesslich einer Kostenschätzung zum vollständigen Rückbau und zur Wiederherstellung der Ausgangslage.
+
+<sup>3</sup> Die Direktion veröffentlicht das Baugesuch und legt es sowohl auf der Direktion als auch in den Standortgemeinden öffentlich auf.
+
+<sup>4</sup> Sie holt die Zustimmung der Standortgemeinde gemäss Art. 71a Abs. 3 EnG[^24] ein.
+
 ###### § 63 Änderung bisherigen Rechts 1. Regierungsratsverordnung
 
-<sup>1</sup> Der Anhang der Vollzugsverordnung vom 7. Juli 1998 zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)[^21] wird wie folgt geändert: …
+<sup>1</sup> Der Anhang der Vollzugsverordnung vom 7. Juli 1998 zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)[^25] wird wie folgt geändert: …
 
 ###### § 64 2. Gebührenverordnung
 
-<sup>1</sup> Der Anhang der Vollzugsverordnung vom 4. Dezember 2001 zum Gesetz über die amtlichen Kosten (Gebührenverordnung)[^22] wird wie folgt geändert: …
+<sup>1</sup> Der Anhang der Vollzugsverordnung vom 4. Dezember 2001 zum Gesetz über die amtlichen Kosten (Gebührenverordnung)[^26] wird wie folgt geändert: …
 
 ###### § 65 3. Landratsbeschluss Moorschutz
 
-<sup>1</sup> Der Landratsbeschluss vom 15. Dezember 1999 über den Schutz der Moore von nationaler Bedeutung[^23] wird wie folgt geändert: …
+<sup>1</sup> Der Landratsbeschluss vom 15. Dezember 1999 über den Schutz der Moore von nationaler Bedeutung[^27] wird wie folgt geändert: …
 
 ###### § 66 4. Landschaftsschutzverordnung
 
-<sup>1</sup> Die Verordnung vom 1. April 1998 über die Landschaftsschutzzonen (Landschaftsschutzverordnung)[^24] wird wie folgt geändert: …
+<sup>1</sup> Die Verordnung vom 1. April 1998 über die Landschaftsschutzzonen (Landschaftsschutzverordnung)[^28] wird wie folgt geändert: …
 
 ###### § 67 5. Kantonale Energieverordnung
 
-<sup>1</sup> Die Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Kantonale Energieverordnung, kEnV)[^25] wird wie folgt geändert: …
+<sup>1</sup> Die Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Kantonale Energieverordnung, kEnV)[^29] wird wie folgt geändert: …
 
 ###### § 68 6. Kantonale Umweltschutzverordnung
 
-<sup>1</sup> Die Vollzugsverordnung vom 12. Juli 2005 zum kantonalen Umweltschutzgesetz (Kantonale Umweltschutzverordnung, kUSV)[^26] wird wie folgt geändert: …
+<sup>1</sup> Die Vollzugsverordnung vom 12. Juli 2005 zum kantonalen Umweltschutzgesetz (Kantonale Umweltschutzverordnung, kUSV)[^30] wird wie folgt geändert: …
 
 ###### § 69 7. Kantonale Landwirtschaftsverordnung
 
-<sup>1</sup> Die Vollzugsverordnung vom 19. Februar 2002 zum Landwirtschaftsgesetz (Kantonale Landwirtschaftsverordnung, kLwV)[^27] wird wie folgt geändert: …
+<sup>1</sup> Die Vollzugsverordnung vom 19. Februar 2002 zum Landwirtschaftsgesetz (Kantonale Landwirtschaftsverordnung, kLwV)[^31] wird wie folgt geändert: …
 
 ###### § 70 8. Kantonale Waldverordnung
 
-<sup>1</sup> Die Vollzugsverordnung vom 25, Mai 2003 zum kantonalen Waldgesetz (Kantonale Waldverordnung)[^28] wird wie folgt geändert: …
+<sup>1</sup> Die Vollzugsverordnung vom 25, Mai 2003 zum kantonalen Waldgesetz (Kantonale Waldverordnung)[^32] wird wie folgt geändert: …
 
 ###### § 71 Inkrafttreten
 
 <sup>1</sup> Die §§ 1–5, 8 und 40–71 treten am 1. Januar 2015 in Kraft.
 
-<sup>2</sup> Die übrigen Bestimmungen treten gestützt auf Art. 207 Abs. 2 PBG[^29] gemeindeweise in Kraft[^30].
+<sup>2</sup> Die übrigen Bestimmungen treten gestützt auf Art. 207 Abs. 2 PBG[^33] gemeindeweise in Kraft[^34].
 
 # A1 Anhang
 
@@ -770,6 +793,9 @@ A 2014, 2144
 | 18.09.2018 | 01.10.2018 | § 41 Abs. 2 | geändert | A 2018, 1611 |
 | 18.09.2018 | *keine Angabe* | § 62a | eingefügt | A 2018, 1611 |
 | 13.10.2020 | 01.11.2020 | § 34 | aufgehoben | A 2020, 2031 |
+| 12.12.2023 | 01.01.2024 | § 62b | eingefügt | 2023-048 |
+| 12.12.2023 | 01.01.2024 | § 62c | eingefügt | 2023-048 |
+| 12.12.2023 | 01.01.2024 | § 62d | eingefügt | 2023-048 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -816,6 +842,9 @@ A 2014, 2144
 | § 60 | 12.12.2017 | 01.03.2018 | aufgehoben | A 2018, 16 |
 | § 61 | 12.12.2017 | 01.03.2018 | aufgehoben | A 2018, 16 |
 | § 62a | 18.09.2018 | *keine Angabe* | eingefügt | A 2018, 1611 |
+| § 62b | 12.12.2023 | 01.01.2024 | eingefügt | 2023-048 |
+| § 62c | 12.12.2023 | 01.01.2024 | eingefügt | 2023-048 |
+| § 62d | 12.12.2023 | 01.01.2024 | eingefügt | 2023-048 |
 
 [^1]: Die mit ►◄ gekennzeichneten §§ treten gemäss NG 611.11 gemeindeweise in Kraft
 [^2]: NG 611.1
@@ -837,13 +866,17 @@ A 2014, 2144
 [^18]: Abs. 2 und 3 bereits in Kraft
 [^19]: NG 611.1
 [^20]: NG 611.1
-[^21]: NG 152.11
-[^22]: NG 265.51
-[^23]: NG 332.13
-[^24]: NG 332.21
-[^25]: NG 641.11
-[^26]: NG 721.11
-[^27]: NG 821.11
-[^28]: NG 831.11
-[^29]: NG 611.1
-[^30]: Gemeindeweises Inkrafttreten gemäss NG 611.111
+[^21]: SR 730.0
+[^22]: SR 730.01
+[^23]: SR 730.01
+[^24]: SR 730.0
+[^25]: NG 152.11
+[^26]: NG 265.51
+[^27]: NG 332.13
+[^28]: NG 332.21
+[^29]: NG 641.11
+[^30]: NG 721.11
+[^31]: NG 821.11
+[^32]: NG 831.11
+[^33]: NG 611.1
+[^34]: Gemeindeweises Inkrafttreten gemäss NG 611.111
