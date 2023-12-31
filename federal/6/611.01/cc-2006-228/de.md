@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/228"
 title: "Finanzhaushaltverordnung vom 5. April 2006 (FHV)"
 short: "FHV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2006-228-20230901-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2006-228-20240101-de-xml-16.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Finanzhaushaltverordnung
 
 (FHV)
 
-vom 5. April 2006 (Stand am 1. September 2023)
+vom 5. April 2006 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -215,7 +215,8 @@ Für den Voranschlag und die Nachträge gelten folgende Grundsätze:
 - b. *Vollständigkeit:* Im Voranschlag sind alle mutmasslichen Aufwände und Erträge sowie Investitionsausgaben und Investitionseinnahmen aufzuführen. Diese dürfen nicht direkt über Rückstellungen und Spezialfinanzierungen abgerechnet werden.
 - c. *Jährlichkeit:* Das Voranschlagsjahr entspricht dem Kalenderjahr. Nicht beanspruchte Kredite verfallen am Ende des Voranschlagsjahres.
 - d.[^26] *Spezifikation:* Ein Kredit darf nur für den bei der Bewilligung festgelegten Zweck verwendet werden (Art. 57 Abs. 2 FHG).
-- [tab] <sup>2</sup> Sind mehrere Verwaltungseinheiten an der Finanzierung eines Vorhabens beteiligt, so ist eine Verwaltungseinheit zu bezeichnen, die die Federführung hat. Diese muss das Gesamtbudget offenlegen.
+
+<sup>2</sup> Sind mehrere Verwaltungseinheiten an der Finanzierung eines Vorhabens beteiligt, so ist eine Verwaltungseinheit zu bezeichnen, die die Federführung hat. Diese muss das Gesamtbudget offenlegen.
 
 <sup>3</sup> Über die Gliederung der Kredite im Botschaftsentwurf entscheidet die Finanzverwaltung nach Rücksprache mit dem zuständigen Departement.[^27]
 
@@ -405,7 +406,8 @@ Für die Buchführung gelten die folgenden Grundsätze:
 - b. *Richtigkeit:* Die Buchungen müssen den Tatsachen entsprechen und sind nach den Weisungen der Finanzverwaltung (Art. 32 Abs. 2) vorzunehmen.
 - c. *Rechtzeitigkeit:* Die Buchhaltung ist aktuell zu halten und der Geldverkehr tagesaktuell zu erfassen. Die Vorgänge sind chronologisch festzuhalten.
 - d. *Nachprüfbarkeit**:* Die Vorgänge sind klar und verständlich zu erfassen. Korrekturen sind zu kennzeichnen und Buchungen durch Belege nachzuweisen.
-- [tab] <sup>2</sup> Die Grundsätze für die Rechnungslegung (Art. 54) gelten sinngemäss.
+
+<sup>2</sup> Die Grundsätze für die Rechnungslegung (Art. 54) gelten sinngemäss.
 
 ###### Art. 29 Zeitpunkt der Verbuchung (Art. 38 FHG)
 
@@ -526,18 +528,25 @@ Die Finanzverwaltung kann eine zwischen Verwaltungseinheiten vereinbarte kreditw
 
 ###### Art. 42 Ermächtigung und Zweck
 
-<sup>1</sup> Die Finanzverwaltung und das Bundesamt für Bauten und Logistik bearbeiten Personendaten auf Papier und in einem oder mehreren Informationssystemen für die Abwicklung der Supportprozesse Finanzen und Logistik in der Bundesverwaltung.
+<sup>1</sup>
+
+Die folgenden Bundesämter bearbeiten Personendaten auf Papier und in einem oder mehreren Informationssystemen zu den folgenden Zwecken:
+
+- a. die Finanzverwaltung: für die Abwicklung des Supportprozesses Finanzen;
+- b. das Bundesamt für Bauten und Logistik: für die Abwicklung der Supportprozesse Beschaffung, Immobilien und Logistik;
+- c. das Bundesamt für Informatik und Telekommunikation: für die Abwicklung der Kundenbeziehungsprozesse im Rahmen der Erbringung von Leistungen der Informations- und Kommunikationstechnologie.[^55]
 
 <sup>2</sup>
 
-Die Bearbeitung von Personendaten dient der Erfüllung der Aufgaben nach dieser Verordnung und nach der Verordnung vom 24. Oktober 2012[^55] über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung sowie der Verordnung vom 5. Dezember 2008[^56] über das Immobilienmanagement und die Logistik des Bundes, insbesondere:
+Die Bearbeitung von Personendaten dient der Erfüllung der Aufgaben nach dieser Verordnung, der Verordnung vom 24. Oktober 2012[^56] über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung, der Verordnung vom 5. Dezember 2008[^57] über das Immobilienmanagement und die Logistik des Bundes sowie der Organisationsverordnung vom 17. Februar 2010[^58] für das Eidgenössische Finanzdepartement, insbesondere:[^59]
 
 - a. der Erstellung der Staatsrechnung und der Gesamtsteuerung des Bundeshaushalts;
 - b. der Buchführung und Abwicklung des Zahlungsverkehrs und des Inkassos;
 - c. dem Immobilienmanagement;
 - d. der Grundversorgung mit Standardprodukten sowie Sortimentsartikeln;
 - e. dem Vertrieb von Bundespublikationen und Drucksachen;
-- f. der Aufbereitung und Ausgabe von Bundesdaten.
+- f. der Aufbereitung und Ausgabe von Bundesdaten;
+- g.[^60] der Abwicklung der Kundenbeziehungsprozesse.
 
 ###### Art. 43 Datenkategorien
 
@@ -552,9 +561,10 @@ Zur Aufgabenerfüllung können folgende Personendaten von Angestellten der Bunde
 - e. Angaben zur Abwicklung des Immobilienmanagements;
 - f. Angaben zur Grundversorgung mit Standardprodukten sowie Sortimentsartikeln;
 - g. Angaben zum Vertrieb von Bundespublikationen und Drucksachen;
-- h. Angaben zur Aufbereitung und Ausgabe von Bundesdaten.
+- h. Angaben zur Aufbereitung und Ausgabe von Bundesdaten;
+- i.[^61] Angaben zur Abwicklung der Kundenbeziehungsprozesse.
 
-<sup>2</sup> Die Personendaten der Angestellten der Bundesverwaltung nach Absatz 1 können aus dem Informationssystem Personaldatenmanagement bezogen werden.[^57]
+<sup>2</sup> Die Personendaten der Angestellten der Bundesverwaltung können aus dem Informationssystem Personaldatenmanagement (Art. 27 des Bundespersonalgesetzes vom 24. März 2000[^62]) oder aus dem zentralen Identitätsspeicher (Art. 13 der Verordnung vom 19. Oktober 2016[^63] über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes) bezogen werden.[^64]
 
 ###### Art. 44 Bearbeitende Verwaltungseinheiten
 
@@ -565,7 +575,7 @@ Sämtliche Verwaltungseinheiten des Bundes:
 
 ###### Art. 45 Datensicherheit
 
-<sup>1</sup> Die Finanzverwaltung und das Bundesamt für Bauten und Logistik tragen je für ihren Bereich die Verantwortung für die Sicherheit der Informationssysteme.
+<sup>1</sup> Die Finanzverwaltung, das Bundesamt für Bauten und Logistik und das Bundesamt für Informatik und Telekommunikation tragen in ihrem jeweiligen Bereich die Verantwortung für die Sicherheit der Informationssysteme.[^65]
 
 <sup>2</sup> Sämtliche Verwaltungseinheiten des Bundes sind für den Schutz der Daten zuständig.
 
@@ -583,7 +593,7 @@ Sämtliche Verwaltungseinheiten des Bundes:
 
 <sup>1</sup> Die Bekanntgabe der Personendaten nach Artikel 43 erfolgt so weit, als dies für die Abwicklung des Zahlungsverkehrs und des Inkassos nach dieser Verordnung notwendig ist.
 
-<sup>2</sup> Im Übrigen gelten für die Bekanntgabe der Daten der Angestellten der Bundesverwaltung an andere Informationssysteme die Voraussetzungen von Artikel 34 der Verordnung vom 22. November 2017[^58] über den Schutz von Personendaten des Bundespersonals.[^59]
+<sup>2</sup> Im Übrigen gelten für die Bekanntgabe der Daten der Angestellten der Bundesverwaltung an andere Informationssysteme die Voraussetzungen von Artikel 34 der Verordnung vom 22. November 2017[^66] über den Schutz von Personendaten des Bundespersonals.[^67]
 
 ###### Art. 48
 
@@ -623,7 +633,7 @@ Die Finanzverwaltung erlässt Weisungen über:
 - a. den Abschluss von Versicherungsverträgen in besonderen Fällen;
 - b. die vertragliche Übernahme der Haftung für Schäden Dritter;
 - c. die freiwillige Ersatzleistung für Sachschäden, die Bundesbedienstete im Zusammenhang mit ihrer dienstlichen Tätigkeit erleiden;
-- d.[^60] die finanzielle Erledigung von Personen-, Sach- und Vermögensschäden.
+- d.[^68] die finanzielle Erledigung von Personen-, Sach- und Vermögensschäden.
 
 <sup>4</sup> Sie koordiniert die Berichterstattung gegenüber dem Bundesrat.
 
@@ -639,39 +649,39 @@ Die Finanzverwaltung erlässt Weisungen über:
 
 <sup>2</sup> Die Finanzverwaltung regelt die Einzelheiten in Weisungen.
 
-###### Art. 52a[^61]
+###### Art. 52a[^69]
 
 # 4. Kapitel: Rechnungslegung
 
 ## 1. Abschnitt: Standards und Grundsätze
 
-###### Art. 53[^62] Standards (Art. 10 und 48 FHG)
+###### Art. 53[^70] Standards (Art. 10 und 48 FHG)
 
-<sup>1</sup> Die Rechnungslegung richtet sich nach den International Public Sector Accounting Standards[^63] (IPSAS).
+<sup>1</sup> Die Rechnungslegung richtet sich nach den International Public Sector Accounting Standards[^71] (IPSAS).
 
 <sup>2</sup> Wesentliche Abweichungen von den IPSAS werden in Anhang 2 geregelt und im Anhang zur Jahresrechnung begründet.
 
-###### Art. 54[^64]
+###### Art. 54[^72]
 
 ## 2. Abschnitt: …
 
-###### Art. 55–60[^65]
+###### Art. 55–60[^73]
 
 ## 3. Abschnitt: Besondere Finanzierungsarten
 
-###### Art. 61[^66] Spezialfonds (Art. 52 FHG)
+###### Art. 61[^74] Spezialfonds (Art. 52 FHG)
 
 <sup>1</sup> Die Spezialfonds werden unter dem Eigenkapital bilanziert, wenn die zuständige Verwaltungseinheit die Art oder den Zeitpunkt der Mittelverwendung beeinflussen kann.
 
 <sup>2</sup> In den anderen Fällen erfolgt die Bilanzierung unter dem Fremdkapital.
 
-###### Art. 62[^67] Spezialfinanzierungen (Art. 53 FHG)
+###### Art. 62[^75] Spezialfinanzierungen (Art. 53 FHG)
 
 <sup>1</sup> Die Spezialfinanzierungen werden unter dem Eigenkapital bilanziert, wenn die zuständige Verwaltungseinheit die Art oder den Zeitpunkt der Mittelverwendung beeinflussen kann.
 
 <sup>2</sup> In den anderen Fällen erfolgt die Bilanzierung unter dem Fremdkapital.
 
-###### Art. 63[^68]
+###### Art. 63[^76]
 
 ###### Art. 64 Zuwendungen
 
@@ -689,11 +699,11 @@ Die Finanzverwaltung erlässt Weisungen über:
 
 ## 4. Abschnitt: …
 
-###### Art. 64a[^69]
+###### Art. 64a[^77]
 
-###### Art. 64a<sup>bis</sup>[^70]
+###### Art. 64a<sup>bis</sup>[^78]
 
-###### Art. 64b–64 d–
+###### Art. 64b–64d[^79]
 
 # 5. Kapitel: Aufgaben und Zuständigkeiten der Bundesverwaltung
 
@@ -703,11 +713,11 @@ Die Finanzverwaltung erlässt Weisungen über:
 
 <sup>1</sup> Der gesamte Zahlungsverkehr des Bundes wird über die Finanzverwaltung abgewickelt. Diese kann Ausnahmen bewilligen.
 
-<sup>2</sup> …[^71]
+<sup>2</sup> …[^80]
 
 <sup>3</sup> Die Verwaltungseinheiten sind gehalten, ihren Zahlungsverpflichtungen fristgerecht nachzukommen.
 
-###### Art. 65a[^72]
+###### Art. 65a[^81]
 
 ###### Art. 66 Kassenführung (Art. 57 und 59 Abs. 1 FHG)
 
@@ -721,7 +731,7 @@ Die Finanzverwaltung erlässt Weisungen über:
 
 ###### Art. 67 Zahlungsfristen und Mahnungen (Art. 57 FHG)
 
-Zahlungsfristen und Mahnungen richten sich nach Artikel 12 Absätze 2–4 der Allgemeinen Gebührenverordnung vom 8. September 2004[^73].
+Zahlungsfristen und Mahnungen richten sich nach Artikel 12 Absätze 2–4 der Allgemeinen Gebührenverordnung vom 8. September 2004[^82].
 
 ###### Art. 68 Zentrale Inkassostelle (Art. 59 FHG)
 
@@ -747,7 +757,7 @@ Zahlungsfristen und Mahnungen richten sich nach Artikel 12 Absätze 2–4 der Al
 
 <sup>2</sup> Sie bestimmt die Sätze für die Verzinsung der Spezialfonds und der übrigen Guthaben beim Bund, soweit sie nicht in Gesetzen, Verordnungen oder Verträgen festgelegt sind. Sie berücksichtigt dabei die Marktverhältnisse sowie die Art und die Dauer der Guthaben.
 
-###### Art. 70a[^74] Fremdwährungsrisiken (Art. 60 FHG)
+###### Art. 70a[^83] Fremdwährungsrisiken (Art. 60 FHG)
 
 <sup>1</sup>
 
@@ -771,7 +781,7 @@ Müssen aufgrund eines Verpflichtungskredites Zahlungen in fremder Währung gele
 
 <sup>3</sup> Titel müssen jedoch innerhalb von 20 Jahren, Zinscoupons innerhalb von 10 Jahren nach Eintritt der Fälligkeit eingelöst werden.
 
-###### Art. 72[^75] Geschäftstätigkeit der Sparkasse Bundespersonal (Art. 60a Abs. 1 FHG)
+###### Art. 72[^84] Geschäftstätigkeit der Sparkasse Bundespersonal (Art. 60a Abs. 1 FHG)
 
 <sup>1</sup>
 
@@ -783,7 +793,7 @@ Das Finanzdepartement regelt in einer Verordnung die Grundsätze der Geschäftst
 
 <sup>2</sup> Die Finanzverwaltung legt die allgemeinen Geschäftsbedingungen fest.
 
-###### Art. 72a[^76] Kontoberechtigte (Art. 60a Abs. 3 FHG)
+###### Art. 72a[^85] Kontoberechtigte (Art. 60a Abs. 3 FHG)
 
 <sup>1</sup>
 
@@ -791,7 +801,7 @@ Die SKB kann Konten führen für:
 
 - a. Angestellte der Bundesverwaltung, der Parlamentsdienste und der eidgenössischen Gerichte;
 - b. Angestellte der Bundesanwaltschaft und des Sekretariats der Aufsichtsbehörde über die Bundesanwaltschaft;
-- c. Magistratspersonen des Bundes nach dem Bundesgesetz vom 6. Oktober 1989[^77] über Besoldung und berufliche Vorsorge der Magistratspersonen;
+- c. Magistratspersonen des Bundes nach dem Bundesgesetz vom 6. Oktober 1989[^86] über Besoldung und berufliche Vorsorge der Magistratspersonen;
 - d. weitere Personen, die dem Bund nahestehen;
 - e. Personen, die gestützt auf eine Beziehung zum Bund nach den Buchstaben a–d eine Rente oder ein Ruhegehalt von PUBLICA beziehen;
 - f. Personen, die als Entscheidungsträger einer eidgenössischen Aufsichtsbehörde im Finanzmarktbereich tätig sind.
@@ -805,7 +815,7 @@ Die SKB führt keine Konten für:
 - c. Personen, die im Ausland rekrutiert und eingesetzt werden;
 - d. langfristig beurlaubte Personen;
 - e. befristet angestellte Personen;
-- f.[^78] Personen, die ihren Wohnsitz im Ausland haben.
+- f.[^87] Personen, die ihren Wohnsitz im Ausland haben.
 
 <sup>2bis</sup>
 
@@ -813,11 +823,11 @@ Personen nach Absatz 2 Buchstaben d und f bleiben zur Kontobeziehung mit der SKB
 
 - a. vom Bund im Ausland eingesetzt sind;
 - b. für einen Einsatz in internationalen Organisationen beurlaubt sind; oder
-- c. beurlaubt sind, um als Begleitperson einer Person nach Buchstabe a oder b ins Ausland zu folgen.[^79]
+- c. beurlaubt sind, um als Begleitperson einer Person nach Buchstabe a oder b ins Ausland zu folgen.[^88]
 
 <sup>3</sup> Das Finanzdepartement führt den Kreis der Kontoberechtigten näher aus.
 
-###### Art. 72b[^80] Auflösung der Kontobeziehung (Art. 60b FHG)
+###### Art. 72b[^89] Auflösung der Kontobeziehung (Art. 60b FHG)
 
 <sup>1</sup> Die SKB löst die Kontobeziehung insbesondere auf, wenn eine Person nicht mehr dazu berechtigt ist, ein Konto bei der SKB führen zu lassen.
 
@@ -825,11 +835,11 @@ Personen nach Absatz 2 Buchstaben d und f bleiben zur Kontobeziehung mit der SKB
 
 <sup>3</sup> Kann die Kontobeziehung nicht aufgelöst werden, so geht die SKB nach Artikel 60*b* Absatz 4 FHG vor.
 
-###### Art. 72c[^81] Revisionsstelle der SKB
+###### Art. 72c[^90] Revisionsstelle der SKB
 
 Die Eidgenössische Finanzkontrolle amtet als externe Revisionsstelle.
 
-###### Art. 72d[^82] Datenschutz in der SKB (Art. 60c Abs. 6 FHG)
+###### Art. 72d[^91] Datenschutz in der SKB (Art. 60c Abs. 6 FHG)
 
 <sup>1</sup>
 
@@ -870,33 +880,33 @@ Die SKB bearbeitet in Papierform und in einem Informationssystem folgende Daten 
 Sie erlässt Weisungen namentlich:
 
 - a. zum Eingabeverfahren für den Voranschlag (Art. 18 Abs. 3);
-- a<sup>bis</sup>.[^83] zur Steuerung und Berichterstattung im verwaltungseigenen Bereich (Art. 27*i*);
-- a<sup>ter</sup>.[^84] zur Aufbewahrung der Geschäftsbücher und Buchungsbelege (Art. 31);
+- a<sup>bis</sup>.[^92] zur Steuerung und Berichterstattung im verwaltungseigenen Bereich (Art. 27*i*);
+- a<sup>ter</sup>.[^93] zur Aufbewahrung der Geschäftsbücher und Buchungsbelege (Art. 31);
 - b. zur Ausgestaltung des Finanz- und Rechnungswesens der Verwaltungseinheiten (Art. 32 Abs. 2);
 - c. zur Kontierung (Art. 33);
 - d. für die Führung der Inventare und zu den Ausnahmen von der Inventarisierungspflicht (Art. 34);
 - e. zum internen Kontrollsystem (Art. 36 Abs. 2);
-- f.[^85] zur Unterschriftenregelung (Art. 37);
+- f.[^94] zur Unterschriftenregelung (Art. 37);
 - g. zu den Vergütungen zwischen Verwaltungseinheiten (Art. 41);
-- h.[^86] …
+- h.[^95] …
 - i. über die formellen Anforderungen an die Bestellung und Verwaltung der Sicherstellungen (Art. 49);
 - j. zur Risikotragung und Schadenerledigung (Art. 50 Abs. 3);
-- k.[^87] zum Abschluss von Leasingverträgen (Art. 52 Abs. 2);
-- l.[^88] zu den Bilanzierungs- und Bewertungsgrundsätzen und Offenlegungsvorschriften sowie zur konsolidierten Rechnung (Art. 53);
-- m.–o.[^89] …
-- o<sup>bis</sup>.[^90] …
+- k.[^96] zum Abschluss von Leasingverträgen (Art. 52 Abs. 2);
+- l.[^97] zu den Bilanzierungs- und Bewertungsgrundsätzen und Offenlegungsvorschriften sowie zur konsolidierten Rechnung (Art. 53);
+- m.–o.[^98] …
+- o<sup>bis</sup>.[^99] …
 - p. zum Inkasso und zur Zwangsvollstreckung (Art. 67–69);
-- q.[^91] zur Absicherung von Fremdwährungsrisiken (Art. 70*a*).
+- q.[^100] zur Absicherung von Fremdwährungsrisiken (Art. 70*a*).
 
 ###### Art. 76 Aufhebung bisherigen Rechts
 
-Die Finanzhaushaltverordnung vom 11. Juni 1990[^92] wird aufgehoben.
+Die Finanzhaushaltverordnung vom 11. Juni 1990[^101] wird aufgehoben.
 
 ###### Art. 77 Änderung bisherigen Rechts
 
-…[^93]
+…[^102]
 
-###### Art. 78[^94] Übergangsbestimmung zur Änderung vom 22. November 2017
+###### Art. 78[^103] Übergangsbestimmung zur Änderung vom 22. November 2017
 
 Die SKB löst Kontobeziehungen von Kontoinhaberinnen und Kontoinhabern, die keinen Wohnsitz in der Schweiz haben (Art. 72*a* Abs. 2 Bst. f), innerhalb eines Jahres nach Inkrafttreten dieser Änderung auf. Kann die SKB eine Kontobeziehung nicht auflösen, so erbringt sie spätestens ein Jahr nach Inkrafttreten dieser Änderung keine Dienstleistungen mehr. Sie kann das Konto zinslos stellen.
 
@@ -991,43 +1001,52 @@ Anhang 3
 [^52]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
 [^53]: Eingefügt durch Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
 [^54]: Fassung gemäss Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
-[^55]: SR 172.056.15
-[^56]: SR 172.010.21
-[^57]: Fassung gemäss Anhang 8 Ziff. II 5 der V vom 22. Nov. 2017 über den Schutz von Personendaten des Bundespersonals, in Kraft seit 1. Jan. 2018 (AS 2017 7271).
-[^58]: SR 172.220.111.4
-[^59]: Fassung gemäss Anhang 8 Ziff. II 5 der V vom 22. Nov. 2017 über den Schutz von Personendaten des Bundespersonals, in Kraft seit 1. Jan. 2018 (AS 2017 7271).
-[^60]: Fassung gemäss Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
-[^61]: Eingefügt durch Ziff. I der V vom 5. Dez. 2008 (AS 2008 6455). Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 807).
-[^62]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
-[^63]: www.ifac.org/public-sector
-[^64]: Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 807).
-[^65]: Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 807).
-[^66]: Fassung gemäss Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
-[^67]: Fassung gemäss Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
-[^68]: Aufgehoben durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), mit Wirkung seit 1. Jan. 2016 (AS 2015 4019).
+[^55]: Fassung gemäss Anhang der V vom 22. Nov. 2022 über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben, in Kraft seit 1. Jan. 2024 (AS 2023 754).
+[^56]: SR 172.056.15
+[^57]: SR 172.010.21
+[^58]: SR 172.215.1
+[^59]: Fassung gemäss Anhang der V vom 22. Nov. 2022 über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben, in Kraft seit 1. Jan. 2024 (AS 2023 754).
+[^60]: Eingefügt durch Anhang der V vom 22. Nov. 2022 über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben, in Kraft seit 1. Jan. 2024 (AS 2023 754).
+[^61]: Eingefügt durch Anhang der V vom 22. Nov. 2022 über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben, in Kraft seit 1. Jan. 2024 (AS 2023 754).
+[^62]: SR 172.220.1
+[^63]: SR 172.010.59
+[^64]: Fassung gemäss Anhang der V vom 22. Nov. 2022 über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben, in Kraft seit 1. Jan. 2024 (AS 2023 754).
+[^65]: Fassung gemäss Anhang der V vom 22. Nov. 2022 über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben, in Kraft seit 1. Jan. 2024 (AS 2023 754).
+[^66]: SR 172.220.111.4
+[^67]: Fassung gemäss Anhang 8 Ziff. II 5 der V vom 22. Nov. 2017 über den Schutz von Personendaten des Bundespersonals, in Kraft seit 1. Jan. 2018 (AS 2017 7271).
+[^68]: Fassung gemäss Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
 [^69]: Eingefügt durch Ziff. I der V vom 5. Dez. 2008 (AS 2008 6455). Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 807).
-[^70]: Eingefügt durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung) (AS 2015 4019). Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 807).
-[^71]: Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 807).
-[^72]: Eingefügt durch Ziff. I der V vom 21. März 2012 (AS 2012 1599). Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 807).
-[^73]: SR 172.041.1
-[^74]: Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6455).
+[^70]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
+[^71]: www.ifac.org/public-sector
+[^72]: Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 807).
+[^73]: Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 807).
+[^74]: Fassung gemäss Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
 [^75]: Fassung gemäss Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
-[^76]: Eingefügt durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
-[^77]: SR 172.121
-[^78]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6747).
-[^79]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6747).
-[^80]: Eingefügt durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
-[^81]: Eingefügt durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
-[^82]: Eingefügt durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
-[^83]: Eingefügt durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
-[^84]: Eingefügt durch Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
-[^85]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
-[^86]: Aufgehoben durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), mit Wirkung seit 1. Jan. 2016 (AS 2015 4019).
-[^87]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
-[^88]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
-[^89]: Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 807).
-[^90]: Eingefügt durch Ziff. I der V vom 5. Dez. 2008 (AS 2008 6455). Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 807).
-[^91]: Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6455).
-[^92]: [AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043, 1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537, 2004 4471 Art. 15]
-[^93]: Die Änderung kann unter AS 2006 1295 konsultiert werden.
-[^94]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6747).
+[^76]: Aufgehoben durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), mit Wirkung seit 1. Jan. 2016 (AS 2015 4019).
+[^77]: Eingefügt durch Ziff. I der V vom 5. Dez. 2008 (AS 2008 6455). Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 807).
+[^78]: Eingefügt durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung) (AS 2015 4019). Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 807).
+[^79]: Eingefügt durch Ziff. I der V vom 5. Dez. 2008 (AS 2008 6455). Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 807).
+[^80]: Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 807).
+[^81]: Eingefügt durch Ziff. I der V vom 21. März 2012 (AS 2012 1599). Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 807).
+[^82]: SR 172.041.1
+[^83]: Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6455).
+[^84]: Fassung gemäss Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
+[^85]: Eingefügt durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
+[^86]: SR 172.121
+[^87]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6747).
+[^88]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6747).
+[^89]: Eingefügt durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
+[^90]: Eingefügt durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
+[^91]: Eingefügt durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
+[^92]: Eingefügt durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
+[^93]: Eingefügt durch Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
+[^94]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
+[^95]: Aufgehoben durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), mit Wirkung seit 1. Jan. 2016 (AS 2015 4019).
+[^96]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
+[^97]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
+[^98]: Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 807).
+[^99]: Eingefügt durch Ziff. I der V vom 5. Dez. 2008 (AS 2008 6455). Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 807).
+[^100]: Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6455).
+[^101]: [AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043, 1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537, 2004 4471 Art. 15]
+[^102]: Die Änderung kann unter AS 2006 1295 konsultiert werden.
+[^103]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6747).
