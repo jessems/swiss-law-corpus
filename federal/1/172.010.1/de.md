@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1999-170-20230901-de-xml-14.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1999-170-20240101-de-xml-16.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regierungs- und<br>Verwaltungsorganisationsverordnung
 
 (RVOV)
 
-vom 25. November 1998 (Stand am 1. September 2023)
+vom 25. November 1998 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -1060,18 +1060,20 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |---|---|---|---|---|---|
 |  |  | **1.** | **Verwaltungseinheiten der**zentralen**Bundesverwaltung:** |  |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-VBS) Secrétariat général (SG-DDPS) Segreteria generale (SG-DDPS) Secretariat general (SG-DDPS) |  |
+|  |  |  | 1.1*a* | Staatssekretariat für Sicherheitspolitik (SEPOS) Secrétariat d’État à la politique de sécurité (SEPOS) Segreteria di Stato della politica di sicurezza (SEPOS) Secretariat da stadi per la politica da segirezza (SEPOS) |  |
 |  |  |  | 1.2 | Nachrichtendienst des Bundes (NDB) Service de renseignement de la Confédération (SRC) Servizio delle attività informative della Confederazione (SIC) Servetsch d’infurmaziun da la Confederaziun (SIC) |  |
 |  |  |  | 1.3 | Oberauditorat (OA) Office de l’auditeur en chef (OAC) Ufficio dell’uditore in capo (UUC) Auditorat superiur (AS) |  |
 |  |  |  | 1.4 | Gruppe Verteidigung Groupement Défense Aggruppamento Difesa Gruppa da defensiun |  |
 |  |  |  |  | 1.4.1 | Armeestab (A Stab) État-major de l’armée (EM A) Stato maggiore dell’esercito (SM Es) Stab da l’armada (StA) |
 |  |  |  |  | 1.4.2 | Kommando Operationen (Kdo Op) Commandement des opérations (Cdmt Op) Comando Operazioni (Cdo Op) Commando d’operaziuns (Cdo Op) |
 |  |  |  |  | 1.4.3 | Logistikbasis der Armee (LBA) Base logistique de l’armée (BLA) Base logistica dell’esercito (BLEs) Basa da logistica da l’armada (BLA) |
-|  |  |  |  | 1.4.4 | Führungsunterstützungsbasis (FUB) Base d’aide au commandement (BAC) Base d’aiuto alla condotta (BAC) Basa d’agid al commando (BAC) |
+|  |  |  |  | 1.4.4 | Kommando Cyber (Kdo Cy) Commandement Cyber (cdmt Cyber) Comando Ciber (Cdo Ci) Commando Cyber (Cdo Cy) |
 |  |  |  |  | 1.4.5 | Kommando Ausbildung (Kdo Ausb) Commandement de l’instruction (Cdmt Instr) Comando Istruzione (Cdo Istr) Commando d’instrucziun (Cdo Instr) |
 |  |  |  | 1.5 | Bundesamt für Rüstung (armasuisse) Office fédéral de l’armement (armasuisse) Ufficio federale dell’armamento (armasuisse) Uffizi federal da l’armament (armasuisse) |  |
 |  |  |  | 1.5*a* | Bundesamt für Landestopografie (swisstopo) Office fédéral de topographie (swisstopo) Ufficio federale di topografia (swisstopo) Uffizi federal da topografia (swisstopo) |  |
 |  |  |  | 1.6 | Bundesamt für Bevölkerungsschutz (BABS) Office fédéral de la protection de la population (OFPP) Ufficio federale della protezione della popolazione (UFPP) Uffizi federal da protecziun da la populaziun (UFPP) |  |
 |  |  |  | 1.7 | Bundesamt für Sport (BASPO) Office fédéral du sport (OFSPO) Ufficio federale dello sport (UFSPO) Uffizi federal da sport (UFSPO) |  |
+|  |  |  | 1.8 | Bundesamt für Cybersicherheit (BACS) Office fédéral de la cybersécurité (OFCS) Ufficio federale della cibersicurezza (UFCS) Uffizi federal da la cybersegirezza (UFCS) |  |
 |  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwaltung:** |  |  |
 |  |  |  | 2.1 | Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersönlichkeit: |  |
 |  |  |  |  | 2.1.1 | Unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten Autorité de surveillance indépendante des activités de renseignement Autorità de vigilanza indipendente sulle attività informative Autoridad da surveglianza independenta davart las activitads d'informaziun |
@@ -1182,10 +1184,10 @@ Anhang 2
 | Zuständiges <br>Departement | Ausserparlamentarische Kommission |
 |---|---|
 | EDA | Beratende Kommission für internationale Zusammenarbeit Schweizerische UNESCO-Kommission |
-| EDI | Aufsichtskommission für die Sammlung Oskar Reinhart Am <br>Römerholz in Winterthur Eidgenössische Arzneimittelkommission Eidgenössische Designkommission Eidgenössische Ernährungskommission Eidgenössische Filmkommission Eidgenössische Kommission der Gottfried-Keller-Stiftung Eidgenössische Kommission für allgemeine Leistungen und <br>Grundsatzfragen Eidgenössische Kommission für Analysen, Mittel und Gegenstände Eidgenössische Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung Eidgenössische Kommission für die Belange des Artenschutzübereinkommens CITES Eidgenössische Kommission für die berufliche Vorsorge Eidgenössische Kommission für Familienfragen Eidgenössische Kommission für Fragen zu sexuell übertragbaren Infektionen Eidgenössische Kommission für Fragen zu Sucht und Prävention nichtübertragbarer Krankheiten Eidgenössische Kommission für Frauenfragen Eidgenössische Kommission für Impffragen Eidgenössische Kommission für Kinder- und Jugendfragen Eidgenössische Kommission für Pandemievorbereitung und <br>‑bewältigung Eidgenössische Kommission gegen Rassismus Eidgenössische Kunstkommission Fachkommission Filmförderung Fachkommission für den Tabakpräventionsfonds Kommission der Schweizerischen Nationalbibliothek Kommission für die Bundesstatistik Kommission für die Vermittlung schweizerischer Bildung im Ausland Kommission für Stalleinrichtungen |
-| EFD | Kommission für die Harmonisierung der direkten Steuern des <br>Bundes, der Kantone und der Gemeinden Schlichtungskommission nach Gleichstellungsgesetz Mehrwertsteuer-Konsultativgremium |
-| EJPD | Eidgenössische Fachkommission für das Handelsregister Eidgenössische Migrationskommission[^114] Fachausschuss für die Begutachtung von Gesuchen für Beiträge an Modellversuche Eidgenössische Kommission für Schuldbetreibung und Konkurs Beratende Kommission für die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 |
-| WBF | Beratende Kommission für Landwirtschaft Tripartite eidgenössische Kommission für Angelegenheiten der IAO Eidgenössische Arbeitskommission Eidgenössische Berufsbildungskommission Eidgenössische Kommission für Konsumentenfragen Eidgenössische Kommission für Weltraumfragen Eidgenössische Kommission für Wohnungswesen Eidgenössische Akkreditierungskommission Eidgenössische Berufsmaturitätskommission Eidgenössische Einigungsstelle zur Beilegung von kollektiven Arbeitsstreitigkeiten Eidgenössische Stipendienkommission für ausländische Studierende Fachkommission für Zolltariffragen KMU-Forum Kommission für Wirtschaftspolitik Kommission für das Beschaffungswesen Bund-Kantone Landwirtschaftlicher Forschungsrat Schweizerisches nationales FAO-Komitee Tripartite Kommission des Bundes im Rahmen der flankierenden Massnahmen zum freien Personenverkehr Eidgenössische Kommission zur Beratung des Nationalen Kontaktpunktes für die OECD-Leitsätze für multinationale Unternehmen |
+| EDI | Aufsichtskommission für die Sammlung Oskar Reinhart Am <br>Römerholz in Winterthur Eidgenössische Arzneimittelkommission Eidgenössische Designkommission Eidgenössische Ernährungskommission Eidgenössische Filmkommission Eidgenössische Kommission der Gottfried-Keller-Stiftung Eidgenössische Kommission für allgemeine Leistungen und <br>Grundsatzfragen Eidgenössische Kommission für Analysen, Mittel und Gegenstände Eidgenössische Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung Eidgenössische Kommission für die Belange des Artenschutzübereinkommens CITES Eidgenössische Kommission für die berufliche Vorsorge Eidgenössische Kommission für Familienfragen Eidgenössische Kommission für Fragen zu sexuell übertragbaren Infektionen Eidgenössische Kommission für Fragen zu Sucht und Prävention nichtübertragbarer Krankheiten Eidgenössische Kommission für Frauenfragen Eidgenössische Kommission für Impffragen Eidgenössische Kommission für Kinder- und Jugendfragen Eidgenössische Kommission für Pandemievorbereitung[^114] Eidgenössische Kommission gegen Rassismus Eidgenössische Kunstkommission Fachkommission Filmförderung Fachkommission für den Tabakpräventionsfonds Kommission der Schweizerischen Nationalbibliothek Kommission für die Bundesstatistik Kommission für die Vermittlung schweizerischer Bildung im Ausland Kommission für Stalleinrichtungen |
+| EFD | Schlichtungskommission nach Gleichstellungsgesetz Mehrwertsteuer-Konsultativgremium |
+| EJPD | Eidgenössische Fachkommission für das Handelsregister Eidgenössische Migrationskommission[^115] Fachausschuss für die Begutachtung von Gesuchen für Beiträge an Modellversuche Eidgenössische Kommission für Schuldbetreibung und Konkurs Beratende Kommission für die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 |
+| WBF | Beratende Kommission für Landwirtschaft Tripartite eidgenössische Kommission für Angelegenheiten der IAO Eidgenössische Arbeitskommission Eidgenössische Berufsbildungskommission Eidgenössische Kommission für Konsumentenfragen Eidgenössische Kommission für Weltraumfragen Eidgenössische Kommission für Wohnungswesen Eidgenössische Akkreditierungskommission Eidgenössische Berufsmaturitätskommission Eidgenössische Einigungsstelle zur Beilegung von kollektiven Arbeitsstreitigkeiten Eidgenössische Stipendienkommission für ausländische Studierende KMU-Forum Kommission für Wirtschaftspolitik Kommission für das Beschaffungswesen Bund-Kantone Landwirtschaftlicher Forschungsrat Schweizerisches nationales FAO-Komitee Tripartite Kommission des Bundes im Rahmen der flankierenden Massnahmen zum freien Personenverkehr Eidgenössische Kommission zur Beratung des Nationalen Kontaktpunktes für die OECD-Leitsätze für multinationale Unternehmen |
 | UVEK | Eidgenössische Arbeitszeitgesetzkommission Fachkommission für die VOC-Lenkungsabgabe Kommission für Forschung im Strassenwesen |
 | VBS | Eidgenössische Kommission für Jugend- und Rekrutenbefragungen Eidgenössische Kommission für Telematik im Bereich Rettung und Sicherheit Rüstungskommission |
 
@@ -1210,7 +1212,7 @@ Anhang 3
 
 # Zuordnung der verselbstständigten Einheiten zum Departement mit dem engsten Sachbezug und gemeinsame Ausübung der Eignerrechte mit der EFV
 
-| Verselbstständigte Einheit | Departement mit engstem <br>Sachbezug und zuständige Verwaltungseinheit | Gemeinsame Ausübung <br>der Eignerrechte |
+| Verselbstständigte Einheit | Departement mit engstem <br>Sachbezug und zuständige <br>Verwaltungseinheit | Gemeinsame Ausübung <br>der Eignerrechte |
 |---|---|---|
 | SNM | EDI (GS) |  |
 | Pro Helvetia | EDI (GS) |  |
@@ -1227,7 +1229,7 @@ Anhang 3
 | Identitas AG | EDI (GS) / WBF (GS) |  |
 | Innosuisse | WBF (GS) |  |
 | RUAG MRO Holding AG | VBS (GS) | EFD (EFV) |
-| RUAG International Holding AG | EFD (EFV) | VBS (GS) |
+| RUAG International Holding AG | EFD (EFV) |  |
 | Swisscom AG | UVEK (GS) | EFD (EFV) |
 | Schweizerische Post AG | UVEK (GS) | EFD (EFV) |
 | SBB AG | UVEK (GS) | EFD (EFV) |
@@ -1348,4 +1350,5 @@ Anhang 3
 [^111]: AS 2009 6137
 [^112]: AS 2010 3175
 [^113]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. August 2021 angepasst.
-[^114]: Die Bezeichnung der Kommission wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2016 angepasst.
+[^114]: Die Bezeichnung der Kommission wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2024 angepasst.
+[^115]: Die Bezeichnung der Kommission wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2016 angepasst.
