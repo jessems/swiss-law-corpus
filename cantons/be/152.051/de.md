@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.051"
 title: "Verordnung über die Gemeinderegistersysteme-Plattform"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200121/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23339"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gemeinderegistersysteme-Plattform (GERES V)
-vom 20.01.2021 (Stand 01.03.2021)
+vom 20.01.2021 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 7, 8, 10, 12, 13 Absatz 2, 16, 17 bis 22 des Gesetzes
@@ -41,11 +41,9 @@ Geltungsbereich
 Diese Verordnung gilt für die Behörden nach Artikel 2 Absatz 6 sowie deren
 Beauftragten nach Artikel 16 des Datenschutzgesetzes vom 19. Februar 1986
 (KDSG)4).
-2
-
 Die Behörden und Beauftragten sind entweder Lieferantinnen und Lieferanten
 oder Bezügerinnen und Bezüger von Personendaten der GERES-Plattform.
-1)
+2
 
 BSG 152.05
 BSG 122.11
@@ -55,6 +53,7 @@ BSG 211.1
 BSG 152.04
 * Änderungstabellen am Schluss des Erlasses
 21-006
+1)
 2)
 
 152.051
@@ -70,9 +69,8 @@ a
 b
 c
 
-der Erfüllung der Aufgaben des Kantons nach dem Bundesgesetz vom 23.
-Juni 2006 über die Harmonisierung der Einwohnerregister und anderer
-amtlicher Personenregister (Registerharmonisierungsgesetz, RHG) 1),
+der Erfüllung der Aufgaben des Kantons nach dem Bundesgesetz vom
+23. Juni 2006 über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG) 1),
 nach dem Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG)2) sowie nach dem GNA,
 als Quelldatensammlung für die Behörden nach Artikel 2 zur Erfüllung ihrer gesetzlichen Aufgaben,
 statistischen und anderen Zwecken nach dem Kantons- oder Bundesrecht.
@@ -138,10 +136,10 @@ Personen und deren Merkmale
 1
 In der GERES-Plattform werden die Niedergelassenen und Aufenthalter im
 Sinne der Artikel 3 und 4 GNA sowie Artikel 12 AIG geführt.
-2
-
 Die GERES-Plattform beinhaltet zu den in Absatz 1 genannten Personen die
 folgenden Merkmale:
+2
+
 a
 b
 c
@@ -274,10 +272,9 @@ Art. 15
 Sperren und Einschränkungen der Datenbekanntgabe
 1
 Adress- und Auskunftssperren nach Artikel 13 KDSG gegenüber privaten Personen werden in der GERES-Plattform vermerkt.
-2
-
 Die Daten von Personen mit Einschränkungen der Datenbekanntgabe nach
 Artikel 14 KDSG werden den Behörden, ihren Beauftragten oder deren Systemen nicht im Abruf- oder Meldeverfahren bekanntgegeben.
+2
 
 152.051
 
@@ -303,11 +300,10 @@ KAIO.
 2
 Anderen Behörden oder privaten Personen sind die Daten auf Gesuch hin bekanntzugeben, sofern ihre Interessen das öffentliche oder private Interesse an
 der Einschränkung der Datenbekanntgabe überwiegen.
-3
-
 Über die Gesuche entscheidet das KAIO. Die betroffene Person wird angehört, ausser, wenn dadurch das überwiegende Interesse des Gesuchstellers
 vereitelt wird. Es kann auch die für die Datenerhebung zuständigen Behörden
 anhören.
+3
 
 3 Informationssicherheit und Datenschutz
 3.1 Allgemeines
@@ -340,18 +336,17 @@ Art. 18
 Form und Geltungsbereich
 1
 Die Direktionen und die Staatskanzlei regeln die Antrags- und Zugriffsrechte
-sowie den Zugriff via Systeme durch Direktionsverordnungen, die Justizleitung
-durch ein Reglement.
+sowie den Zugriff via Systeme durch Direktionsverordnungen, die Justizverwaltungsleitung durch ein Reglement. *
 2
 
 Die Berechtigungsregeln gelten für die folgenden Einheiten der erlassenden
 Behörde:
 a
 b
-c
 
 Unterstellte Organisationseinheiten,
 Beaufsichtigte selbständige Trägerinnen und Träger öffentlicher Aufgaben,
+c
 Beauftragte, die im Auftrag der Behörde Personendaten bearbeiten.
 3
 Die Behörden nach dem Gemeindegesetz vom 16. März 1998 (GG) 1) und
@@ -392,13 +387,13 @@ BSG 410.11
 
 8
 
-2
-
 Nur die Vorgesetzten einer Organisationseinheit, einer Abteilung oder eines
 Bereiches einer Behörde oder Beauftragten können nach Absatz 1 Buchstabe
 h berechtigt werden, beim KAIO für ihre unterstellten Funktionen oder Systeme
 den Antrag auf Eröffnung, Änderung oder Aufhebung eines Benutzerkontos zu
 stellen.
+2
+
 Art. 20
 Verfahren
 1
@@ -408,11 +403,11 @@ PDSG). Das Datum der Stellungnahme ist in den Berechtigungsregeln zu vermerken.
 
 Die Berechtigungsregeln sind nach deren rechtskräftigen Erlass oder Revision dem KAIO zur Publikation im Internet zuzustellen, sofern sie nicht in der
 Berner Systematischen Gesetzessammlung (BSG) erfasst werden.
-3
-
 Die Publikation erfolgt, wenn die Berechtigungsregeln den Anforderungen
 nach Artikel 19 und Artikel 20 Absatz 1 entsprechen. Andernfalls werden sie
 vom KAIO zur Verbesserung zurückgewiesen.
+3
+
 Art. 21
 Berechtigungsverwaltung
 1
@@ -443,10 +438,10 @@ entlang der Grenzen der Einwohnergemeinden verlaufen.
 
 152.051
 
-2
-
 Diese Behörden dürfen nur diejenigen Personendaten bearbeiten, die ihre
 Gruppenmitglieder betreffen. Dabei haben sie wie folgt vorzugehen:
+2
+
 a
 
 Die Behörde identifiziert die Person, deren Daten sie abrufen will, anhand
@@ -458,10 +453,9 @@ identifizierten Person im Umfang ihrer Berechtigung und Anfrage.
 3
 Das KAIO überprüft die Datenabrufe regelmässig, mindestens jährlich, stichprobenweise auf ihre Plausibilität. Bei Anzeichen von Missbrauch sperrt es das
 betreffende Benutzerkonto bis zum Nachweis der Berechtigung der anfragenden Behörde.
-4
-
 Diese Bearbeitungsvorschriften gelten solange, wie die Personengruppen
 nicht in der GERES-Plattform abgebildet werden können.
+4
 
 3.3 Datenvernichtung
 Art. 23
@@ -483,21 +477,20 @@ Administrative Wohnungsnummer
 1
 Die Gemeinden können eine administrative Wohnungsnummer vergeben und
 im Einwohnerregister führen.
-2
-
 Sie übermitteln die Nummer als «Wohnungsnummer des Kantons oder der
 Gemeinde» nach Artikel 8 Absatz 3 Buchstabe b VGWR der für die Führung
 des GWR zuständigen Behörde des Bundes.
+2
 
 152.051
 
 10
 
-3
-
 Sie können Dritte mit der Vergabe der Nummer und mit der für die Führung
 der amtlichen Register notwendigen Zuordnung von Personen zu Wohnungen
 beauftragen.
+3
+
 Art. 26
 Physische Wohnungsnummer
 1
@@ -508,11 +501,11 @@ der administrativen Wohnungsnummer beschriften.
 Das Nummerierungsschema sowie die Ausgestaltung und Platzierung der
 Nummernschilder richten sich nach den Empfehlungen des Bundesamtes für
 Statistik.
-3
-
 Die Wohnungseigentümerinnen und -eigentümer sowie die Bewohnerinnen
 und Bewohner sind verpflichtet, beschädigte oder entfernte Nummernschilder
 der Gemeinde zu melden.
+3
+
 Art. 27
 Mutationen und deren Meldung
 1
@@ -548,7 +541,8 @@ Art. 28
 Erfüllung von Meldepflichten
 1
 Mit der Meldung bei der Einwohnerkontrolle ist auch die Meldepflicht nach Artikel 27 des Bundesgesetzes vom 3. Februar 1995 über die Armee und die Militärverwaltung (Militärgesetz, MG)1) sowie nach Artikel 25 Absatz 1 Buchstaben
-a und b der eidgenössischen Verordnung vom 11. November 2020 über den Zivilschutz (Zivilschutzverordnung, ZSV)2) erfüllt.
+a und b der eidgenössischen Verordnung vom 11. November 2020 über den
+Zivilschutz (Zivilschutzverordnung, ZSV)2) erfüllt.
 Art. 29
 Datenverantwortung und -berichtigung
 1
@@ -564,9 +558,9 @@ und ihrer Einwohnerkontrolle feststellen.
 Nachdem die Gemeinden von der GERES-Plattform, vom KAIO oder von
 dessen Clearing-Stelle eine Fehlermeldung erhalten haben, melden sie innert
 fünf Arbeitstagen die berichtigten Personendaten.
+Das KAIO kann die erneute Lieferung der Daten anordnen und die Gemeinden anweisen, die Qualität ihrer Registerdaten zu überprüfen.
 3
 
-Das KAIO kann die erneute Lieferung der Daten anordnen und die Gemeinden anweisen, die Qualität ihrer Registerdaten zu überprüfen.
 Art. 30
 Auskunft industrieller Werke
 1
@@ -582,11 +576,11 @@ c
 die Übermittlung den Werken den Umständen nach zumutbar ist.
 2
 Die Verfügung bestimmt die zu übermittelnden Personendaten, den betreffenden Personenkreis sowie die Form und die Periodizität der Übermittlung.
-3
-
 Übermitteln die Werke die geforderten Personendaten nicht, kann die
 Gemeinde von ihnen, neben anderen Formen des Verwaltungszwangs, aufwandsabhängige Gebühren für den Aufwand erheben, welcher der Gemeinde
 für die Bestimmung und Nachführung des EGID und EWID entsteht.
+3
+
 1)
 2)
 
@@ -607,10 +601,10 @@ des Kantons.
 2
 
 Es ist die für die Koordination, Durchführung und Qualitätskontrolle der Registerharmonisierung zuständige Behörde nach Artikel 9 RHG.
-3
-
 Es übermittelt nach Massgabe des Bundesrechts und der besonderen Gesetzgebung die Personendaten der GERES-Plattform an die dazu berechtigten
 Behörden.
+3
+
 Art. 32
 Datenbekanntgabe
 1
@@ -620,9 +614,9 @@ KDSG Personendaten aus der GERES-Plattform bekannt geben.
 2
 
 Die mehrmalige unterjährige oder laufende Datenbekanntgabe setzt Berechtigungsregeln nach Artikel 18 ff. voraus.
+Die Datenbekanntgabe durch das KAIO an Beauftragte einer berechtigten Behörde ist auf Gesuch der Behörde unter den folgenden Voraussetzungen gestattet:
 3
 
-Die Datenbekanntgabe durch das KAIO an Beauftragte einer berechtigten Behörde ist auf Gesuch der Behörde unter den folgenden Voraussetzungen gestattet:
 a
 b
 
@@ -677,9 +671,9 @@ Das KAIO prüft und zertifiziert auf schriftlichen Antrag hin EinwohnerregisterS
 
 Die Antragstellerinnen und Antragsteller sind zur Mitwirkung an der Prüfung
 verpflichtet.
+Die Zertifizierung bestätigt, dass die geprüfte Version der Schnittstellensoftware für die Datenübermittlung an die GERES-Plattform tauglich und zugelassen ist.
 3
 
-Die Zertifizierung bestätigt, dass die geprüfte Version der Schnittstellensoftware für die Datenübermittlung an die GERES-Plattform tauglich und zugelassen ist.
 Art. 35
 Antragsberechtigte
 1
@@ -759,10 +753,9 @@ bei einer Verletzung der Zertifizierungsauflagen.
 
 152.051
 
-2
-
 Die Zertifizierung erlischt ohne weiteres, wenn die Version der Schnittstellensoftware, die durch die geprüfte Version der Schnittstelle umgesetzt wird, nicht
 mehr für die Datenübermittlung auf die GERES-Plattform zugelassen ist.
+2
 
 6 Kosten
 Art. 39
@@ -780,10 +773,10 @@ Datenlieferung
 Die Datenlieferung an die Behörden der Kantonsverwaltung ohne Rechtspersönlichkeit sowie an die Einwohner-, Burger- und Kirchgemeinden erfolgt
 kostenlos, soweit nicht die Kosten für Sedex betreffend. Diese können vom
 KAIO weiter verrechnet werden.
-2
-
 Anderen autonomen Trägerinnen und Trägern öffentlicher Aufgaben der
 Kantonsverwaltung und nach den Bestimmungen des GG oder des LKG werden auch die übrigen externen Kosten des KAIO auferlegt.
+2
+
 3
 
 Datenbezügerinnen und Datenbezügern, die auch einen kommerziellen
@@ -815,15 +808,16 @@ BSG 154.21
 Art. 42
 Übergangsrecht
 1
-Die Einschränkungen der Datenbekanntgabe nach Artikel 15 Absatz 2 und Artikel 16 Absatz 1 sind auf der GERES-Plattform innert drei Jahren nach Inkrafttreten dieser Verordnung umzusetzen.
+Die Einschränkungen der Datenbekanntgabe nach Artikel 15 Absatz 2 und
+Artikel 16 Absatz 1 sind auf der GERES-Plattform innert drei Jahren nach Inkrafttreten dieser Verordnung umzusetzen.
 2
 
 Die Berechtigungsregeln nach Artikel 18 ff. sind innert eines Jahres nach Inkrafttreten dieser Verordnung zu erlassen oder zu aktualisieren. Danach werden Anträge auf Erstellung oder Anpassung von Benutzerkonten vom KAIO zurückgewiesen und die bestehenden Benutzerkonten gelöscht.
-3
-
 Bis zur Inkraftsetzung der Berechtigungsregeln nach Artikel 18 ff. gelten die
 Berechtigungen nach Artikel 14 in Verbindung mit Anhang 1 der Verordnung
 vom 12. März 2008 über die Harmonisierung amtlicher Register (RegV) 1) weiterhin.
+3
+
 Art. 43
 Änderung von Erlassen
 1
@@ -847,7 +841,7 @@ g
 
 Einführungsverordnung vom 23. Dezember 2009 zum eidgenössischen
 Ausweisgesetz (EV AwG)2),
-Verordnung vom 10. Dezember 1980 über das Stimmregister 3),
+Verordnung vom 10. Dezember 1980 über das Stimmregister3),
 Verordnung vom 27. Oktober 2010 über die elektronische Stimmabgabe
 von Auslandschweizerinnen (ESASV)4),
 Verordnung vom 24. Januar 2018 über die Informations- und Telekommunikationstechnik der Kantonsverwaltung (ICTV)5),
@@ -871,24 +865,23 @@ BSG 410.111
 
 h
 
-Verordnung vom 2. November 2011 über die Angebote der sozialen Integration (ASIV)1).
+Verordnung vom 2. November 2011 über die Angebote der sozialen Integration (ASIV)8).
 
 Art. 44
 Aufhebung eines Erlasses
 1
-Die Verordnung vom 12. März 2008 über die Harmonisierung amtlicher Register (RegV)2) wird aufgehoben.
+Die Verordnung vom 12. März 2008 über die Harmonisierung amtlicher Register (RegV)9) wird aufgehoben.
 Art. 45
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. März 2021 in Kraft.
-2
-
 Artikel 15 Absatz 2 und Artikel 16 Absatz 1 sind ab dem 1. März 2024 anwendbar.
+2
 
 Bern, 20. Januar 2021
 
-1)
-2)
+8)
+9)
 
 BSG 860.113
 BSG 152.051
@@ -904,18 +897,23 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 20.01.2021
+25.10.2023
 
 Inkrafttreten
 01.03.2021
+01.01.2024
 
 Element
 Erlass
+Art. 18 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 21-006
+23-068
 
 19
 
@@ -924,18 +922,23 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 18 Abs. 1
 
 Beschluss
 20.01.2021
+25.10.2023
 
 Inkrafttreten
 01.03.2021
+01.01.2024
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 21-006
+23-068
 
 1
 

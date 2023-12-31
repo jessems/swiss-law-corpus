@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.051"
 title: "Verordnung über die Gemeinderegistersysteme-Plattform"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200121/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233256/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23339"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la plate-forme des systèmes des registres communaux (O GERES)
-du 20.01.2021 (état au 01.03.2021)
+du 20.01.2021 (état au 01.01.2024)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 7, 8, 10, 13, alinéa 2, 16 et 17 à 22 de la loi du 10 mars 2020 sur
@@ -42,13 +42,10 @@ Champ d'application
 La présente ordonnance s'applique aux autorités au sens de l'article 2, alinéa
 6 et à leurs mandataires au sens de l'article 16 de la loi du 19 février 1986 sur
 la protection des données (LCPD)4).
-2
-
 Les autorités et leurs mandataires sont soit transmetteurs ou transmetteuses,
 soit interrogateurs ou interrogatrices de données personnelles figurant sur la
 plate-forme GERES.
-
-1)
+2
 
 RSB 152.05
 RSB 122.11
@@ -58,6 +55,7 @@ RSB 211.1
 RSB 152.04
 * Tableaux des modifications à la fin du document
 21-006
+1)
 2)
 
 152.051
@@ -151,9 +149,9 @@ Personnes et leurs caractères
 1
 La plate-forme GERES gère les données des personnes établies ou en séjour
 au sens des articles 3 et 4 LES et de l'article 12 LEI.
+Elle contient les caractères suivants sur les personnes mentionnées à l'alinéa 1:
 2
 
-Elle contient les caractères suivants sur les personnes mentionnées à l'alinéa 1:
 a
 b
 c
@@ -189,11 +187,11 @@ Art. 8
 Etendue territoriale et durée de conservation des données
 1
 La plate-forme GERES permet d'interroger ou d'annoncer des données relatives à des personnes d'une commune municipale ou d'une paroisse, d'un ensemble de communes municipales ou de paroisses ou de tout le territoire cantonal.
-2
-
 Grâce à l'historisation, la plate-forme GERES permet d'afficher les annonces
 d'événements antérieurs, dans la limite de celles des cinq années précédant la
 plus récente.
+2
+
 Art. 9
 Données personnelles particulièrement dignes de protection
 1
@@ -296,10 +294,9 @@ Blocages et limitations de la communication de données
 1
 Les blocages d'adresses et de renseignements au sens de l'article 13 LCPD
 vis-à-vis des particuliers sont mentionnés sur la plate-forme GERES.
-2
-
 Les données personnelles dont la communication est limitée conformément à
 l'article 14 LCPD ne sont pas communiquées aux autorités, ni à leurs mandataires ou à leurs systèmes en procédure d'appel ou en procédure d'annonce.
+2
 
 152.051
 
@@ -323,10 +320,9 @@ l'OIO.
 2
 Ces données doivent être communiquées à d'autres autorités ou à des particuliers qui en font la demande si leurs intérêts sont prépondérants par rapport
 à l'intérêt public ou aux intérêts privés fondant la limitation de la communication.
-3
-
 L'OIO statue ces demandes. Il consulte la personne concernée à moins que
 cela ne soit contraire à l'intérêt prépondérant du demandeur ou de la demandeuse. Il peut aussi consulter les autorités chargées de la collecte des données.
+3
 
 3 Sécurité de l'information et protection des données
 3.1 Généralités
@@ -360,7 +356,8 @@ Art. 18
 Forme et champ d'application
 1
 Les Directions et la Chancellerie d'Etat règlent, par voie d'ordonnance de Direction, les droits à demander l’accès et les droits d’accès, ainsi que l'accès via
-des systèmes. La Direction de la magistrature les arrête par voie de règlement.
+des systèmes. La Direction administrative de la magistrature les arrête par voie
+de règlement. *
 2
 
 La réglementation des droits d'accès s'applique aux unités suivantes de l'au torité qui les édicte:
@@ -391,7 +388,6 @@ c
 d
 e
 f
-g
 1)
 2)
 
@@ -404,7 +400,6 @@ les fonctions des autorités ou de leurs mandataires habilitant à l'accès;
 les systèmes des autorités ou de leurs mandataires disposant d'un droit
 d'accès;
 l'attribution du profil de base ou des profils standard par fonction ou système;
-l'attribution des fonctionnalités par fonction ou système;
 RSB 170.11
 RSB 410.11
 
@@ -412,8 +407,10 @@ RSB 410.11
 
 8
 
+g
 h
 
+l'attribution des fonctionnalités par fonction ou système;
 les fonctions des autorités ou mandataires habilitant à demander la création, la modification ou la suppression d'un compte d'utilisateur.
 2
 Seuls les responsables d'une unité administrative, d'une section, d'un service
@@ -423,15 +420,15 @@ Art. 20
 Procédure
 1
 Avant d'être édictée et avant toute révision, la règlementation des droits d'accès doit être soumise, pour avis, à l'autorité de surveillance de la protection des
-données compétente (art. 11, al. 1 LFDP). La date de l'avis doit être mentionnée dans la règlementation.
+données compétente (art. 11, al. 1 LFDP). La date de l'avis doit être mention née dans la règlementation.
 2
 
 Une fois que la règlementation des droit d'accès ou sa révision est entrée en
 vigueur, elle doit être envoyée à l'OIO pour qu'il la publie sur Internet, à moins
 qu'elle ne soit publiée dans le Recueil systématique des lois bernoises (RSB).
+La réglementation des droit d'accès est publiée si elle est conforme aux articles 19 et 20, alinéa 1. Dans le cas contraire, l'OIO la retourne pour rectification.
 3
 
-La réglementation des droit d'accès est publiée si elle est conforme aux articles 19 et 20, alinéa 1. Dans le cas contraire, l'OIO la retourne pour rectification.
 Art. 21
 Gestion des droits d'accès
 1
@@ -460,10 +457,10 @@ des communes municipales.
 
 152.051
 
-2
-
 Ces autorités sont exclusivement autorisées à traiter les données personnelles concernant les membres de leur groupe. Elles doivent procéder de la
 manière suivante:
+2
+
 a
 
 L'autorité interrogeant la plate-forme GERES identifie la personne dont
@@ -476,10 +473,9 @@ identifiée, dans la limite de ses droits d'accès et des données qu'elle deman
 L'OIO contrôle par sondages, au moins une fois par an, la validité de leurs
 sessions d'interrogation de GERES. En cas de signes d'abus, il bloque l'interrogation de données au moyen du compte d'utilisateur concerné jusqu'à ce que
 l'autorité demandeuse prouve qu'elle a un droit d'accès.
-4
-
 Ces règles de traitement s'appliquent tant que ces groupes de personnes ne
 peuvent pas être indiqués sur la plate-forme GERES.
+4
 
 3.3 Destruction des données
 Art. 23
@@ -508,10 +504,10 @@ gérer ces numéros dans leur registre des habitants.
 
 10
 
-2
-
 Elles transmettent ce numéro à l'autorité fédérale chargée de la tenue
 du RegBL en tant que «numéro de logement attribué par le canton ou la commune» selon l'article 8, alinéa 3, lettre b ORegBL.
+2
+
 3
 
 Elles peuvent déléguer à des tiers l'attribution de ces numéros et les charger
@@ -521,11 +517,11 @@ Art. 26
 Plaque de numérotation des logements
 1
 Les communes peuvent inscrire le numéro administratif de logement sur certains ou tous les logements de leur territoire.
-2
-
 Leur plan de numérotation, ainsi que la forme et l'emplacement des plaques
 numérotées doivent répondre aux recommandations de l'Office fédéral de la
 statistique.
+2
+
 3
 
 Les propriétaires et les habitants des logements ont l'obligation de signaler à
@@ -535,10 +531,10 @@ Modifications et leur annonce
 1
 Les données personnelles figurant sur la plate-forme GERES sont en principe
 modifiées exclusivement par l'annonce d'un événement émanant de la commune compétente.
-2
-
 A titre exceptionnel, l'OIO peut lui-même modifier des données personnelles
 figurant sur la plate-forme GERES, à condition que
+2
+
 a
 b
 
@@ -547,11 +543,10 @@ qu'elle l’ait investi de ce mandat par écrit en exposant ses motivations.
 3
 Les communes transmettent au fur et à mesure à la plate-forme GERES,
 mais au moins une fois par jour ouvré, les événements se rapportant à des caractères personnels figurant dans leurs registres.
-4
-
 Les annonces à effectuer en perspective du vote électronique interviennent
 conformément à l'ordonnance du 27 octobre 2010 sur le vote électronique des
 électeurs et électrices suisses de l'étranger (OVEESE)1).
+4
 
 1)
 
@@ -580,10 +575,10 @@ entre ces données et celles de leur service de contrôle des habitants.
 2
 Les communes qui reçoivent un message d'erreur de la plate-forme GERES,
 de l'OIO ou du service de contrôle de celui-ci transmettent les données personnelles rectifiées dans un délai de cinq jours ouvrés.
-3
-
 L'OIO peut ordonner à ces communes de transmettre à nouveau les données
 et de contrôler la qualité des données de leur registre.
+3
+
 Art. 30
 Renseignements détenus par des services industriels
 1
@@ -602,11 +597,11 @@ la transmission puisse être exigée de ces services au vu des circonstances.
 2
 La décision définit les données personnelles à transmettre et le cercle des
 personnes concernées, ainsi que la forme et la périodicité de la transmission.
-3
-
 Si ces services ne transmettent pas les données personnelles demandées, la
 commune peut, entre autres mesures de contrainte administrative, leur facturer
 un émolument proportionnel à la charge de travail que lui occasionnent la détermination et la mise à jour de l'EGID et de l'EWID.
+3
+
 1)
 2)
 
@@ -628,10 +623,10 @@ cantonale.
 
 Il est en particulier l'autorité chargée de coordonner et d'appliquer les mesures d'harmonisation des registres et d'assurer le contrôle de qualité au sens
 de l'article 9 LHR.
-3
-
 Il transmet aux autorités habilitées les données personnelles figurant sur la
 plate-forme GERES, dans le respect du droit fédéral et de la législation spéciale.
+3
+
 Art. 32
 Communication de données
 1
@@ -644,11 +639,11 @@ de statistiques ou de planification conformément à l'article 15 LCPD.
 Toute communication de données intervenant plusieurs fois dans l'année ou
 de manière continue requiert une réglementation des droits d'accès au sens
 des articles 18 et suivants.
-3
-
 A la demande de l'autorité habilitée à utiliser la plate-forme GERES, l'OIO est
 autorisé à communiquer des données personnelles à des mandataires aux
 conditions suivantes:
+3
+
 a
 b
 
@@ -704,10 +699,10 @@ transmettre des données personnelles des registres des habitants à la platefor
 
 Les demandeurs et demandeuses sont tenus de collaborer au contrôle.
 
-3
-
 La certification atteste que la version du logiciel d'interface ayant été contrôlée est appropriée à la transmission de données à la plate-forme GERES et
 qu'elle est agréée.
+3
+
 Art. 35
 Personnes habilitées à demander la certification
 1
@@ -809,11 +804,11 @@ Fourniture de données
 1
 Les données sont fournies gratuitement aux autorités de l'administration cantonale qui ne sont pas dotées de la personnalité juridique, ainsi qu'aux paroisses et aux communes municipales ou bourgeoises, sauf pour ce qui
 concerne les coûts d'utilisation de Sedex, que l'OIO peut leur refacturer.
-2
-
 L'OIO facture en plus les autres coûts externes aux organisations autonomes
 chargées de tâches publiques incombant à l'administration cantonale et aux
 autorités au sens de la LCo ou de la LEgN.
+2
+
 3
 
 Il facture les coûts, aussi bien internes qu'externes, à toute organisation interrogeant GERES qui poursuit aussi un but commercial.
@@ -851,10 +846,10 @@ Les réglementations des droits d'accès au sens des articles 18 et suivants
 doivent être édictées ou actualisées dans un délai d'un an à compter de l'entrée en vigueur de la présente ordonnance. Passé ce délai, l'OIO rejettera toute
 demande de création ou de modification de comptes d'utilisateur et supprimera
 les comptes existants.
-3
-
 Les droits d'accès au sens de l'article 14 en relation avec l'annexe 1 de l'ordonnance du 12 mars 2008 sur l'harmonisation des registres officiels (OReg) 1)
 sont valables jusqu'à l'entrée en vigueur des réglementations des droits d'accès.
+3
+
 Art. 43
 Modifications d'actes législatifs
 1
@@ -903,7 +898,7 @@ g
 ordonnance du 24 avril 2019 sur les Eglises nationales bernoises
 (OEgN)8),
 ordonnance du 2 novembre 2011 sur les prestations d’insertion sociale
-(OPIS)2).
+(OPIS)9).
 
 h
 
@@ -911,25 +906,23 @@ Art. 44
 Abrogation d'un acte législatif
 1
 L'ordonnance du 12 mars 2008 sur l'harmonisation des registres officiels
-(OReg)3) est abrogée.
+(OReg)10) est abrogée.
 Art. 45
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er mars 2021.
-2
-
 L'article 15, alinéa 2 et l'article 16, alinéa 1 s'appliquent à partir du 1 er mars
 2024.
+2
 
 Berne, le 20 janvier 2021
 
-8)
-2)
-3)
-
 RSB 410.111
 RSB 860.113
+10)
 RSB 152.051
+8)
+9)
 
 Au nom du Conseil-exécutif,
 le président: Schnegg
@@ -942,9 +935,11 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 20.01.2021
+25.10.2023
 
 Entrée en vigueur
 01.03.2021
+01.01.2024
 
 Elément
 
@@ -953,10 +948,13 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 18 al. 1
 
 première version
+modifié
 
 21-006
+23-068
 
 19
 
@@ -968,19 +966,24 @@ Elément
 Décision
 
 Texte législatif
+Art. 18 al. 1
 
 20.01.2021
+25.10.2023
 
 Entrée en vigueur
 01.03.2021
+01.01.2024
 
 Modification
 
 Référence ROB
 
 première version
+modifié
 
 21-006
+23-068
 
 1.9
 
