@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/725"
 title: "Loi du 18 mars 2016 sur les amendes d'ordre (LAO)"
 short: "LAO"
 lang: "fr"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20231001/fr/xml/fedlex-data-admin-ch-eli-cc-2017-725-20231001-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-725-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur les amendes d’ordre[^1]*
 
 (LAO)
 
-du 18 mars 2016 (État le 1<sup>er</sup> octobre 2023)
+du 18 mars 2016 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -139,7 +139,7 @@ La quittance de l’amende d’ordre contient les indications suivantes:
 - d. le montant de l’amende;
 - e. le cas échéant, la description des objets et valeurs patrimoniales confisqués;
 - f. le lieu et la date de l’établissement de la quittance;
-- g. le nom et le prénom de la personne ayant établi la quittance.
+- g.[^33] l’information indiquant qui a établi la quittance.
 
 <sup>2</sup>
 
@@ -155,7 +155,7 @@ Le formulaire prévoyant un délai de réflexion contient les indications suivan
 - h. le montant de l’amende;
 - i. le cas échéant, la description des objets et valeurs patrimoniales confisqués;
 - j. le lieu et la date de l’établissement du formulaire;
-- k. le nom et le prénom de la personne ayant établi le formulaire.
+- k.[^34] l’information indiquant qui a établi le formulaire.
 
 <sup>3</sup> Dans les cas visés à l’art. 7, le formulaire prévoyant un délai de réflexion peut être placé directement sur le véhicule à l’intention du conducteur. Il contient l’immatriculation du véhicule au lieu des indications prévues à l’al. 2, let. a.
 
@@ -177,7 +177,7 @@ Il n’est pas perçu de frais dans la procédure de l’amende d’ordre.
 
 <sup>1</sup> Le représentant de l’organe compétent est tenu d’informer le prévenu qu’il peut s’opposer à la procédure de l’amende d’ordre.
 
-<sup>2</sup> Si le prévenu s’oppose à la procédure de l’amende d’ordre, une procédure pénale ordinaire est engagée; l’art. 15, al. 3, LVA[^33] est réservé.
+<sup>2</sup> Si le prévenu s’oppose à la procédure de l’amende d’ordre, une procédure pénale ordinaire est engagée; l’art. 15, al. 3, LVA[^35] est réservé.
 
 ###### Art. 14 Amende d’ordre infligée dans la procédure pénale ordinaire
 
@@ -193,11 +193,11 @@ L’abrogation et la modification d’autres actes sont réglées en annexe.
 
 ###### Art. 17 Coordination
 
-À l’entrée en vigueur de la loi du 20 juin 2014 sur les denrées alimentaires[^34], la disposition ci-après aura la teneur suivante:
+À l’entrée en vigueur de la loi du 20 juin 2014 sur les denrées alimentaires[^36], la disposition ci-après aura la teneur suivante:
 
 Art. 1, al. 1, let. a, ch. 12
 
-…[^35]
+…[^37]
 
 ###### Art. 18 Référendum et entrée en vigueur
 
@@ -205,7 +205,7 @@ Art. 1, al. 1, let. a, ch. 12
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2020[^36]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2020[^38]
 
 Annexe
 
@@ -215,13 +215,13 @@ Annexe
 
 I
 
-La loi du 24 juin 1970 sur les amendes d’ordre[^37] est abrogée.
+La loi du 24 juin 1970 sur les amendes d’ordre[^39] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^38]
+…[^40]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -255,9 +255,11 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^30]: RS 741.71
 [^31]: Nouvelle teneur selon l’annexe 1 ch. II 1 de la LF du 17 mars 2023, en vigueur depuis le 1er oct. 2023 (RO 2023 453; FF 2021 3026).
 [^32]: RS 311.0
-[^33]: RS 741.71
-[^34]: RS 817.0
-[^35]: Texte inséré.
-[^36]: O du 16 janv. 2019 (RO 2019 527)
-[^37]: [RO 1972 742, 1996 1075, 2006 3545 art. 44 ch. 4, 2012 6291 ch. II, 2013 4669]
-[^38]: Les mod. peuvent être consultées au RO 2017 6559.
+[^33]: Nouvelle teneur selon l’annexe 1 ch. 8 de la LF du 17 juin 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 468; FF 2019 6351).
+[^34]: Nouvelle teneur selon l’annexe 1 ch. 8 de la LF du 17 juin 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 468; FF 2019 6351).
+[^35]: RS 741.71
+[^36]: RS 817.0
+[^37]: Texte inséré.
+[^38]: O du 16 janv. 2019 (RO 2019 527)
+[^39]: [RO 1972 742, 1996 1075, 2006 3545 art. 44 ch. 4, 2012 6291 ch. II, 2013 4669]
+[^40]: Les mod. peuvent être consultées au RO 2017 6559.

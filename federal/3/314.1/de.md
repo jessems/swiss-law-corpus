@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/725"
 title: "Ordnungsbussengesetz vom 18. März 2016 (OBG)"
 short: "OBG"
 lang: "de"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20231001/de/xml/fedlex-data-admin-ch-eli-cc-2017-725-20231001-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2017-725-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussengesetz
 
 (OBG)
 
-vom 18. März 2016 (Stand am 1. Oktober 2023)
+vom 18. März 2016 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -139,7 +139,7 @@ Die Quittung für die Ordnungsbusse enthält folgende Angaben:
 - d. den Bussenbetrag;
 - e. die Beschreibung der allenfalls eingezogenen Gegenstände und Vermögenswerte;
 - f. Ort und Datum der Ausstellung;
-- g. Name und Vorname der Person, welche die Quittung ausstellt.
+- g.[^33] die Information, aus der sich ergibt, wer die Quittung ausstellt.
 
 <sup>2</sup>
 
@@ -155,7 +155,7 @@ Das Bedenkfristformular enthält folgende Angaben:
 - h. den Bussenbetrag;
 - i. die Beschreibung der allenfalls sichergestellten Gegenstände und Vermögenswerte;
 - j. Ort und Datum der Ausstellung;
-- k. Name und Vorname der Person, die das Formular ausstellt.
+- k.[^34] die Information, aus der sich ergibt, wer das Formular ausstellt.
 
 <sup>3</sup> In Fällen nach Artikel 7 kann das Bedenkfristformular als Steckzettel verwendet werden. Das Bedenkfristformular enthält anstelle der Personalien nach Absatz 2 Buchstabe a das Fahrzeugkennzeichen.
 
@@ -177,7 +177,7 @@ Im Ordnungsbussenverfahren werden keine Kosten erhoben.
 
 <sup>1</sup> Die Vertreterin oder der Vertreter des zuständigen Organs hat der beschuldigten Person mitzuteilen, dass sie das Ordnungsbussenverfahren ablehnen kann.
 
-<sup>2</sup> Lehnt die beschuldigte Person das Verfahren ab, so wird ein ordentliches Strafverfahren durchgeführt; vorbehalten bleibt Artikel 15 Absatz 3 NSAG[^33].
+<sup>2</sup> Lehnt die beschuldigte Person das Verfahren ab, so wird ein ordentliches Strafverfahren durchgeführt; vorbehalten bleibt Artikel 15 Absatz 3 NSAG[^35].
 
 ###### Art. 14 Ordnungsbusse im ordentlichen Strafverfahren
 
@@ -193,7 +193,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 ###### Art. 17 Koordinationsbestimmung
 
-…[^34]
+…[^36]
 
 ###### Art. 18 Referendum und Inkrafttreten
 
@@ -201,7 +201,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2020[^35]
+Datum des Inkrafttretens: 1. Januar 2020[^37]
 
 Anhang
 
@@ -211,13 +211,13 @@ Anhang
 
 I
 
-Das Ordnungsbussengesetz vom 24. Juni 1970[^36] wird aufgehoben.
+Das Ordnungsbussengesetz vom 24. Juni 1970[^38] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^37]
+…[^39]
 
 [^1]: SR 101
 [^2]: BBl 2015 959
@@ -251,8 +251,10 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^30]: SR 741.71
 [^31]: Fassung gemäss Anhang 1 Ziff. II 1 des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
 [^32]: SR 311.0
-[^33]: SR 741.71
-[^34]: Text eingefügt hiervor.
-[^35]: V vom 16. Jan. 2019 (AS 2019 527)
-[^36]: [AS 1972 734; 1996 1075; 2006 3545 Art. 44 Ziff. 4; 2012 6291 Ziff. II; 2013 4669]
-[^37]: Die Änderungen können unter AS 2017 6559 konsultiert werden.
+[^33]: Fassung gemäss Anhang 1 Ziff. 8 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
+[^34]: Fassung gemäss Anhang 1 Ziff. 8 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
+[^35]: SR 741.71
+[^36]: Text eingefügt hiervor.
+[^37]: V vom 16. Jan. 2019 (AS 2019 527)
+[^38]: [AS 1972 734; 1996 1075; 2006 3545 Art. 44 Ziff. 4; 2012 6291 Ziff. II; 2013 4669]
+[^39]: Die Änderungen können unter AS 2017 6559 konsultiert werden.
