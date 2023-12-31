@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/182.10-120.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/182.10-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -34,11 +34,11 @@ im Willen, die je eigenen kirchlichen und staatskirchenrechtlichen Zuständigkei
 
 im Rahmen des kirchlichen und des staatlichen Rechts, folgende Kirchenordnung:
 
-# I. Die Körperschaft
+# I. Körperschaft[^4]
 
 ###### Art. 1 Bestand, Autonomie
 
-Die Römisch-katholische Körperschaft des Kantons Zürich vereinigt die römisch-katholischen Kantonseinwohnerinnen und -einwohner und ihre Kirchgemeinden in einer selbstständigen Körperschaft des öffentlichen Rechts gemäss Art. 130 Abs. 1 lit. b der Verfassung des Kantons Zürich[^4].
+Die Römisch-katholische Körperschaft des Kantons Zürich vereinigt die römisch-katholischen Kantonseinwohnerinnen und -einwohner und ihre Kirchgemeinden in einer selbstständigen Körperschaft des öffentlichen Rechts gemäss Art. 130 Abs. 1 lit. b der Verfassung des Kantons Zürich[^5].
 
 ###### Art. 2 Mitgliedschaft
 
@@ -61,9 +61,9 @@ Die Organe der Körperschaft sind:
 - 3. der Synodalrat
 - 4. die Rekurskommission
 
-###### Art. 4 Aufgaben
+###### Art. 4[^4] Aufgaben
 
-<sup>1</sup> Die Körperschaft schafft auf ihrem Gebiet Voraussetzungen für die Entfaltung des kirchlichen Lebens.
+<sup>1</sup> Die Körperschaft schafft auf ihrem Gebiet Voraussetzungen für die Entfaltung des kirchlichen Lebens. Sie engagiert sich für gesellschaftspolitische und sozialethische Themen und tritt insbesondere ein für eine generationenübergreifende Gemeinschaft und für die Gleichberechtigung der Geschlechter unabhängig von Zivilstand und Lebensform. Sie setzt sich für die Beseitigung bestehender Nachteile ein, auch im Hinblick auf die Weiterentwicklung des kirchlichen Rechts.
 
 <sup>2</sup> Sie nimmt überregionale und solche regionale Aufgaben wahr, welche einzelne Kirchgemeinden oder Verbindungen von Kirchgemeinden nicht erfüllen können.
 
@@ -77,23 +77,41 @@ Die Organe der Körperschaft sind:
 
 <sup>7</sup> Sie gewährt finanzielle Beiträge namentlich an: Spezialseelsorge, Jugend- und Erwachsenenbildung, Aus- und Weiterbildung der in der Kirche Mitarbeitenden, soziale Institutionen, Medien, kirchliche Hilfen im In- und Ausland.
 
+<sup>8</sup> Sie kann zur Erfüllung von Aufgaben eine juristische Person errichten, Mitglied einer solchen werden, sich an einer bestehenden juristischen Person beteiligen oder einer solchen Aufgaben übertragen.
+
 ###### Art. 5 Ökumene und interreligiöser Dialog
 
 Die Körperschaft fördert zusammen mit den kirchlichen Organen die Ökumene und den interreligiösen Dialog.
+
+###### Art. 5a[^6] Öffentlichkeitsarbeit
+
+<sup>1</sup> Die Körperschaft stellt die Präsenz und die Vertretung der Anliegen der katholischen Kirche im Kanton Zürich in der Öffentlichkeit sicher.
+
+<sup>2</sup> Zu diesem Zweck unterhält die Körperschaft eine Kommunikationsstelle.
+
+<sup>3</sup> Die Kommunikationsstelle kommuniziert intern und extern über Werthaltungen, Anliegen und Wirkungsfelder der katholischen Kirche im Kanton Zürich.
+
+<sup>4</sup> Die Kommunikationsstelle pflegt die digitalen und analogen Kommunikationskanäle der Körperschaft und entwickelt sie entsprechend gesellschaftlichen und medialen Erfordernissen weiter.
 
 ###### Art. 6 Subsidiäres Recht
 
 Wo die Körperschaft keine eigenen Bestimmungen erlässt, wendet sie das staatliche Recht sinngemäss als eigenes Recht an.
 
-###### Art. 7 Datenschutz
+###### Art. 7[^4] Datenschutz
 
-<sup>1</sup> Erfassung und Bearbeitung von Personendaten erfolgen auf der Grundlage der staatlichen Datenschutzgesetzgebung. Jede Kirchenpflege bezeichnet eine in Datenschutzfragen zuständige Ansprechperson.
+<sup>1</sup> Die Erfassung, Bearbeitung und Bekanntgabe von Informationen, Personendaten und besonderen Personendaten erfolgen auf der Grundlage des Gesetzes über die Information und den Datenschutz[^7]. Der Synodalrat und jede Kirchenpflege bezeichnen je eine in Datenschutzfragen zuständige Ansprechperson.
 
-<sup>2</sup> Zur Gewährleistung der gemeinschaftsbildenden Ziele gemäss kirchlicher Ordnung tragen insbesondere die Pfarrämter die Verantwortung für die Erfassung und Bearbeitung der notwendigen Personendaten. Vorbehältlich individueller Sperrvermerke sind sie befugt, unter Beachtung ihrer Schweigepflicht Daten zur Erfüllung kirchlicher Aufgaben zu bearbeiten oder untereinander auszutauschen. Der Datenaustausch gilt ausdrücklich auch für den Verkehr in der zwischenkirchlichen Zusammenarbeit unter Kirchen verschiedener Konfessionen, wo der Dienst in ökumenischer Verantwortung wahrgenommen wird.
+<sup>2</sup> Zur Gewährleistung der gemeinschaftsbildenden Ziele gemäss kirchlicher Ordnung tragen insbesondere die Pfarrämter die Verantwortung für die Erfassung, Bearbeitung und Bekanntgabe der notwendigen Informationen, Personendaten und besonderen Personendaten. Vorbehältlich individueller Sperrvermerke sind sie befugt, unter Beachtung ihrer Schweigepflicht Daten zur Erfüllung kirchlicher Aufgaben zu bearbeiten oder untereinander auszutauschen. Der Datenaustausch gilt ausdrücklich auch für den Verkehr in der zwischenkirchlichen Zusammenarbeit unter Kirchen verschiedener Konfessionen, wo der Dienst in ökumenischer Verantwortung wahrgenommen wird, sowie für den Verkehr mit dem Kanton, den politischen Gemeinden und Schulgemeinden.
 
 <sup>3</sup> Der Synodalrat regelt Einzelheiten in einem Datenschutzreglement. Er kann dies in Absprache mit den zuständigen Organen anderer öffentlich-rechtlich anerkannter Kirchen tun.
 
-# II. Die Gesamtheit der Stimmberechtigten
+###### Art. 7a[^6] Mitgliederregister
+
+<sup>1</sup> Der Synodalrat kann für die Körperschaft und die Kirchgemeinden ein Mitgliederregister einrichten und betreiben oder sich an einem solchen beteiligen.
+
+<sup>2</sup> Die Synode legt in einer Verordnung die im Mitgliederregister zu erfassenden Identifikatoren und Merkmale der Mitglieder der Körperschaft fest.
+
+# II. Gesamtheit der Stimmberechtigten[^4]
 
 ###### Art. 8 Bestand
 
@@ -104,16 +122,14 @@ Die Stimmberechtigten sind das oberste Organ der Körperschaft.
 Den Stimmberechtigten kommen folgende Aufgaben zu:
 
 - a. Wahl der Synode,
-- b. Abstimmung über alle Gegenstände, die ihnen nach der Kantonsverfassung[^4] und dem Kirchengesetz[^3] und gemäss dieser Kirchenordnung zur Abstimmung zu unterbreiten sind,
+- b. Abstimmung über alle Gegenstände, die ihnen nach der Kantonsverfassung[^5] und dem Kirchengesetz[^3] und gemäss dieser Kirchenordnung zur Abstimmung zu unterbreiten sind,
 - c. Ausübung des Initiativ- und Referendumsrechtes.
 
-###### Art. 10 Stimm- und Wahlrecht
+###### Art. 10[^4] Stimm- und Wahlrecht
 
 <sup>1</sup> Stimm- und wahlberechtigt sind die Mitglieder der Körperschaft, welche das 18. Altersjahr zurückgelegt haben und im Besitze des Schweizer Bürgerrechtes oder der Niederlassungs- oder Aufenthaltsbewilligung sind.
 
-<sup>2</sup> Die Kirchgemeinden führen ein Register der stimm- und wahlberechtigten Personen.
-
-<sup>3</sup> Unvereinbarkeit, Rücktritt und Entlassung aus dem Amt richten sich unter Vorbehalt der Bestimmungen der Kirchenordnung nach dem Gesetz über die politischen Rechte (GPR)[^5].
+<sup>2</sup> Der Synodalrat regelt die Einzelheiten betreffend die zulässigen ausländerrechtlichen Bewilligungen in Bezug auf das Mitgliederstimm- und -wahlrecht von ausländischen Staatsangehörigen in einem separaten Beschluss.
 
 ###### Art. 11 Obligatorisches Referendum
 
@@ -128,16 +144,16 @@ Dem obligatorischen Referendum unterstehen:
 
 - a. Teilrevisionen der Kirchenordnung, welche weder das Stimm- und Wahlrecht noch weitere Befugnisse der Stimmberechtigten betreffen,
 - b. Beschlüsse der Synode, welche die Rechte und Pflichten der Mitglieder der Körperschaft oder der Kirchgemeinden betreffen,
-- c. Beschlüsse der Synode über neue, einmalige Ausgaben von mehr als Fr. 3 000 000 oder neue, jährlich wiederkehrende Ausgaben von mehr als Fr. 300 000.
+- c. [^4] Beschlüsse der Synode über neue einmalige Ausgaben über Fr. 3 000 000 für einen bestimmten Zweck und neue wiederkehrende Ausgaben von jährlich über Fr. 300 000 für einen bestimmten Zweck.
 
 <sup>2</sup> Die Synode kann von sich aus einzelne Beschlüsse der Volksabstimmung unterstellen.
 
-###### Art. 13 Ausnahmen
+###### Art. 13[^4] Ausnahmen
 
 Folgende Beschlüsse der Synode unterstehen nicht dem fakultativen Referendum:
 
-- a. Festsetzung der Beitragssätze zur Ermittlung der Zentralkassenbeiträge der Kirchgemeinden,
-- b. Genehmigung des Voranschlages der Zentralkasse.
+- a. Festsetzung der Beitragssätze für die finanziellen Leistungen der Kirchgemeinden an die Körperschaft,
+- b. Genehmigung des Budgets der Körperschaft.
 
 ###### Art. 14 Berechtigte
 
@@ -181,35 +197,99 @@ Initiativbegehren, welche den Erlass, die Aufhebung oder die Änderung von einze
 
 <sup>2</sup> Die Unterschriftenlisten sind ihm gesamthaft und spätestens 6 Monate nach der Veröffentlichung der Initiative im kantonalen Amtsblatt einzureichen.
 
-# III. Die Synode
+# III. Synode, Synodalrat und Rekurskommission[^4]
+
+## A. Allgemeine Bestimmungen[^6]
+
+###### Art. 19a[^6] Amtsdauer
+
+<sup>1</sup> Die Wahl der Mitglieder der Synode, des Synodalrates und der Rekurskommission erfolgt für eine Amtsdauer von vier Jahren, bei Ersatzwahlen für den Rest der Amtsdauer.
+
+<sup>2</sup> Mitglieder der Synode können dreimal und die Mitglieder des Synodalrates zweimal wiedergewählt werden. Angebrochene Amtsdauern werden nicht mitgezählt. Für die Mitglieder der Rekurskommission gilt keine Amtszeitbeschränkung.
+
+###### Art. 19b[^6] Amtsgeheimnis und Entbindung
+
+<sup>1</sup> Mitglieder von Behörden, Organen, Kommissionen und Arbeitsgruppen sind über Angelegenheiten, die sie in ihrer amtlichen oder dienstlichen Stellung wahrgenommen haben, zur Verschwiegenheit verpflichtet, wenn an der Geheimhaltung ein überwiegendes kirchliches, öffentliches oder privates Interesse gemäss dem Gesetz über die Information und den Datenschutz besteht oder wenn eine besondere Vorschrift dies vorsieht.
+
+<sup>2</sup> Diese Verpflichtung bleibt nach Beendigung des Amts- und Dienstverhältnisses bestehen.
+
+<sup>3</sup> Der Synodalrat ist für die Entbindung vom Amtsgeheimnis für die Personen gemäss Abs. 1 zuständig.
+
+###### Art. 19c[^6] Unvereinbarkeit – a. wegen Organfunktion
+
+Die Mitglieder der Synode, des Synodalrates und der Rekurskommission dürfen nicht gleichzeitig ein anderes Amt in der Körperschaft ausüben.
+
+###### Art. 19d[^6] b. wegen Anstellungs- oder Aufsichtsverhältnis
+
+<sup>1</sup> Ämter und Anstellungen, die in einem unmittelbaren Anstellungs- oder Aufsichtsverhältnis zueinanderstehen, sind unvereinbar.
+
+<sup>2</sup> Die Anstellung bei einem Organ gemäss Art. 3 Ziff. 2–4 schliesst die Anstellung oder Mitgliedschaft in einem anderen dieser Organe aus.
+
+<sup>3</sup> Die Anstellung beim Generalvikariat schliesst die Anstellung und Mitgliedschaft im Synodalrat, in der Aufsichtskommission über Kirchgemeinden und Zweckverbände sowie in der Rekurskommission aus.
+
+<sup>4</sup> Die Mehrheit der Mitglieder der Synode und des Synodalrates dürfen nicht in einem Anstellungsverhältnis nach der Anstellungsordnung der Körperschaft stehen.
+
+<sup>5</sup> Ist die Zahl der in die Synode gewählten Angestellten zu hoch, entscheidet das Los, wer auszuscheiden hat. Das Los ist durch die Präsidentin oder den Präsidenten des Synodalrates zu ziehen.
+
+<sup>6</sup> Ist die Zahl der in den Synodalrat gewählten Angestellten zu hoch, fallen diejenigen angestellten Personen mit der geringsten Stimmenzahl aus der Wahl.
+
+###### Art. 19e[^6] c. wegen Verwandtschaft
+
+<sup>1</sup> Dem Synodalrat und der Rekurskommission dürfen nicht angehören:
+
+- a. Ehegattinnen und Ehegatten und eingetragene Partnerinnen und Partner,
+- b. Eltern, Kinder und ihre Ehegattinnen und Ehegatten oder ihre eingetragenen Partnerinnen und Partner,
+- c. Geschwister und ihre Ehegattinnen und Ehegatten oder ihre eingetragenen Partnerinnen und Partner.
+
+<sup>2</sup> Personen in faktischer Lebensgemeinschaft sind den Ehegattinnen und Ehegatten bzw. den eingetragenen Partnerinnen und Partnern gleichgestellt.
+
+###### Art. 19f[^6] Ausstand
+
+<sup>1</sup> Personen, die eine Anordnung zu treffen, dabei mitzuwirken oder sie vorzubereiten haben, treten in den Ausstand, wenn sie in der Sache persönlich befangen erscheinen, insbesondere:
+
+- a. in der Sache ein persönliches Interesse haben,
+- b. mit einer Partei in gerader Linie oder in der Seitenlinie bis zum dritten Grad verwandt oder verschwägert oder durch Ehe, Verlobung, eingetragene Partnerschaft, faktische Lebensgemeinschaft oder Kindesannahme verbunden sind,
+- c. aus anderen Gründen, insbesondere wegen Freundschaft oder Feindschaft mit einer Partei oder ihrer Vertreterin bzw. ihrem Vertreter, befangen sein könnten.
+
+<sup>2</sup> Ist der Ausstand streitig, entscheidet darüber die Aufsichtsbehörde oder, wenn es sich um den Ausstand eines Mitglieds einer Kollegialbehörde handelt, diese Behörde unter Ausschluss des betreffenden Mitglieds.
+
+###### Art. 19g[^6] Amtszwang
+
+Für die Mitglieder von Behörden und Organen der Körperschaft besteht kein Amtszwang.
+
+###### Art. 19h[^6] Vorzeitige Entlassung
+
+Wer die Wählbarkeit verliert, ersucht bei der Synode schriftlich um vorzeitige Entlassung aus dem Amt.
+
+###### Art. 19i[^6] Beendigung der Amtsdauer
+
+Gibt ein Mitglied des Synodalrates oder der Rekurskommission den erforderlichen Wohnsitz auf, kann die Synode auf Gesuch hin die Beendigung der Amtsdauer bewilligen, sofern das betroffene Organ dem zustimmt und die Aufgabenerfüllung sichergestellt ist.
+
+## B. Synode[^6]
 
 ###### Art. 20 Bestand
 
 Die Synode ist neben der Gesamtheit der Stimmberechtigten die Legislative der Körperschaft.
 
-###### Art. 21 Wahl
+###### Art. 21[^4] Wahl
 
-<sup>1</sup> Die Synodenmitglieder werden durch die Kirchgemeinden an der Urne aus dem Kreis ihrer stimm- und wahlberechtigten Mitglieder gewählt.
+<sup>1</sup> Die Synodenmitglieder werden durch die Kirchgemeinden aus dem Kreis ihrer stimm- und wahlberechtigten Mitglieder gewählt. Die Wahl erfolgt an der Urne. Die Kirchgemeindeordnung kann vorsehen, dass die Wahl an der Kirchgemeindeversammlung oder durch das Kirchgemeindeparlament erfolgt.
 
-<sup>2</sup> Die Wahl erfolgt für eine Amtsdauer von vier Jahren, bei Ersatzwahlen für den Rest der Amtsdauer. Wiederwahl ist zweimal möglich. Angebrochene Amtsdauern werden nicht mitgezählt.
+<sup>2</sup> Jede Kirchgemeinde wählt mindestens ein Synodenmitglied. Kirchgemeinden mit mehr als 5000 Mitgliedern steht pro 5000 Mitglieder sowie für den verbleibenden Rest je ein Mitglied zu.
 
-<sup>3</sup> Jede Kirchgemeinde wählt mindestens ein Synodenmitglied. Kirchgemeinden mit mehr als 6000 Mitgliedern steht für 6000 Mitglieder und den verbleibenden Restwert je ein Mitglied zu.
+<sup>3</sup> Die Wahlen finden nach dem Majorzverfahren statt.
 
-<sup>4</sup> Die Wahlen finden nach dem Majorzverfahren statt.
+<sup>4</sup> Gibt ein Mitglied der Synode während der laufenden Amtsdauer den für die Ausübung des Amtes erforderlichen Wohnsitz in der Kirchgemeinde auf oder verliert es diesen infolge eines Zusammenschlusses von Kirchgemeinden, kann die Synode auf Gesuch des Mitglieds der Synode und nach vorgängiger Rücksprache mit der Kirchgemeinde die Beendigung der Amtsdauer bewilligen, sofern die Aufgabenerfüllung sichergestellt ist.
 
-###### Art. 22 Wahlverfahren
+###### Art. 22[^4] Wahlverfahren
 
-Für das Wahlverfahren gelten die Bestimmungen des kantonalen Gesetzes über die politischen Rechte sinngemäss als subsidiäres Recht gemäss Art. 6. Das Vorverfahren mit der Möglichkeit der stillen Wahl findet bei Erneuerungs- und Ersatzwahlen statt. Sind die Voraussetzungen für die stille Wahl nicht erfüllt, werden gedruckte Wahlvorschläge verwendet.
+<sup>1</sup> Für das Wahlverfahren an der Urne gelten die Bestimmungen des kantonalen Gesetzes über die politischen Rechte[^8] sinngemäss als subsidiäres Recht gemäss Art. 6. Sind die Voraussetzungen für die stille Wahl nicht erfüllt, werden gedruckte Wahlvorschläge verwendet.
 
-###### Art. 23 Unvereinbarkeit
+<sup>2</sup> Findet die Wahl an der Kirchgemeindeversammlung oder durch das Kirchgemeindeparlament statt, sind für das Wahlverfahren die Bestimmungen des Kirchgemeindereglements anwendbar.
 
-<sup>1</sup> Die Mehrheit der Synodenmitglieder darf nicht in einem Anstellungsverhältnis nach der Anstellungsordnung der Körperschaft stehen.
+###### Art. 23[^4] Besondere Unvereinbarkeit
 
-<sup>2</sup> Ist die Zahl der gewählten Angestellten nach Abs. 1 zu hoch, entscheidet das Los, wer auszuscheiden hat.
-
-<sup>3</sup> Das Los ist durch die Präsidentin oder den Präsidenten des Synodalrates zu ziehen.
-
-<sup>4</sup> Die Mitgliedschaft in der Synode ist unvereinbar mit einem Anstellungsverhältnis beim Sekretariat des Synodalrates und beim Generalvikariat.
+Zusätzlich zu den Unvereinbarkeiten gemäss Art. 19 c und 19 d dürfen die Mitglieder der Synode nicht gleichzeitig Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände sein.
 
 ###### Art. 24 Geschäftsleitung; Geschäftsordnung
 
@@ -222,7 +302,7 @@ Für das Wahlverfahren gelten die Bestimmungen des kantonalen Gesetzes über die
 - c. der Aktuarin oder dem Aktuar und
 - d. vier Stimmenzählerinnen oder Stimmenzählern.
 
-<sup>3</sup> Ihre Aufgaben und Kompetenzen werden in der Geschäftsordnung geregelt.
+<sup>3</sup> Aufgaben und Kompetenzen werden in der Geschäftsordnung der Synode geregelt.[^4]
 
 ###### Art. 25 Einladung von Vertretungen
 
@@ -236,7 +316,7 @@ Für das Wahlverfahren gelten die Bestimmungen des kantonalen Gesetzes über die
 
 <sup>2</sup> Das ressortverantwortliche Mitglied des Synodalrates hat das Recht, dessen Anträge in den vorberatenden Kommissionen zu vertreten.
 
-###### Art. 27 Aufgaben
+###### Art. 27[^4] Aufgaben
 
 Die Synode ist zuständig für:
 
@@ -244,50 +324,53 @@ Die Synode ist zuständig für:
 
 - a. Wahl der Präsidentin oder des Präsidenten, der Vizepräsidentin oder des Vizepräsidenten, der weiteren Mitglieder der Geschäftsleitung, der Geschäftsprüfungs- und der Finanzkommission sowie weiterer ständiger Kommissionen und deren Präsidien,
 - b. Wahl des Synodalrates und seiner Präsidentin oder seines Präsidenten auf die Amtsdauer der Synode,
-- c. Wahl der Präsidentin oder des Präsidenten und der Mitglieder und Ersatzmitglieder der Rekurskommission,
+- c. Wahl der Präsidentin oder des Präsidenten und der Mitglieder der Rekurskommission,
 - d. Wahl der Ombudspersonen der Personalombudsstelle,
 - e. Wahl ihrer Vertretung in Organisationen,
-- f. [^6] Wahl der Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände.
+- f. [^9] Wahl der Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände.
 
 <sup>2</sup> Folgende Rechtserlasse:
 
 - a. Beschlüsse über die Kirchenordnung nach Massgabe von Art. 11 und 12,
 - b. Geschäftsordnung der Synode,
 - c. Reglement über die Rekurskommission,
-- d. [^7] Finanzordnung[^8],
+- d. [^10] Finanzordnung[^11],
 - e. Reglement über Baukostenbeiträge an die Kirchgemeinden,
 - f. Reglement über die Entschädigung der Organe,
 - g. Anstellungsordnung für die Angestellten der Kirchgemeinden und der Körperschaft,
-- h. Reglement über die Neuwahl der Pfarrer und die Wahl der Gemeindeleitungen,
-- i. weitere Reglemente von grundlegender Bedeutung.
+- h. Reglement über die Wahl der Pfarrer und Pfarreibeauftragten[^12],
+- i. Kirchgemeindereglement[^13] und Finanzreglement der Kirchgemeinden[^14],
+- j. weitere Reglemente von grundlegender Bedeutung.
 
 <sup>3</sup> Folgende allgemeine Verwaltungshandlungen:
 
-- a. [^9] Zusammenstellung, Bekanntmachung und Erwahrung von Wahl und Abstimmungsergebnissen in der Körperschaft sowie Behandlung von Rekursen hinsichtlich der Wahlergebnisse der Mitglieder der Synode,
+- a. Zusammenstellung, Bekanntmachung und Erwahrung von Wahl- und Abstimmungsergebnissen in der Körperschaft sowie Behandlung von Rekursen hinsichtlich der Wahlergebnisse der Mitglieder der Synode auf Antrag des Synodalrates,
 - b. Aufsicht über den Synodalrat,
-- c. Genehmigung des Voranschlages und Abnahme von Jahresrechnung und Jahresbericht,
-- d. Festsetzung der Beitragssätze für die finanziellen Leistungen der Kirchgemeinden an die Zentralkasse,
-- e. Beschlussfassung über Neubildung, Namensänderung, Zusammenschluss und Auflösung von Kirchgemeinden,
+- c. Genehmigung des Budgets und Abnahme von Jahresrechnung und Jahresbericht,
+- d. Festsetzung der Beitragssätze für die finanziellen Leistungen der Kirchgemeinden an die Körperschaft,
+- e. Beschlussfassung über Neubildung, Zusammenschluss und Auflösung von Kirchgemeinden,
 - f. Schaffung und Aufhebung von Dienststellen, welche von der Körperschaft finanziert werden,
 - g. Stellungnahmen zu kantonalen Gesetzen, welche die Körperschaft unmittelbar betreffen,
 - h. Abschluss einer Vereinbarung mit dem Diözesanbischof betreffend eine paritätische Schlichtungsstelle und Wahl der Vertreter der Körperschaft in diese,
 - i. Beitritt der Körperschaft zu Organisationen und Verbänden, wenn damit finanzielle Verpflichtungen verbunden sind, welche die Finanzkompetenz des Synodalrates übersteigen.
 
-###### Art. 28 Finanzkompetenzen
+###### Art. 28[^4] Finanzkompetenzen
 
-Die Synode beschliesst über die Finanzen der Körperschaft, insbesondere über Voranschlag und Abnahme der Jahresrechnung. Sie ist unter Vorbehalt der Kompetenzen des Synodalrates und des fakultativen Referendums allein befugt, Ausgaben zu bewilligen.
+<sup>1</sup> Die Synode beschliesst über die Finanzen der Körperschaft, insbesondere über Budget und Abnahme der Jahresrechnung.
+
+<sup>2</sup> Sie ist unter Vorbehalt des fakultativen Referendums für die Bewilligung von neuen einmaligen Ausgaben über Fr. 500 000 für einen bestimmten Zweck oder über Fr. 1 000 000 bei Bauvorhaben und von neuen wiederkehrenden Ausgaben von jährlich über Fr. 150 000 für einen bestimmten Zweck zuständig.
 
 ###### Art. 29 Parlamentarische Instrumente
 
-<sup>1</sup> Der Synode stehen die folgenden parlamentarischen Instrumente zur Verfügung:
+<sup>1</sup> Der Synode stehen die folgenden parlamentarischen Instrumente zur Verfügung:[^4]
 
-- a. Motion
-- b. Postulat
-- c. Parlamentarische Initiative
-- d. Interpellation
-- e. Schriftliche Anfrage
-- f. Fragestunde
-- g. Resolution
+- a. Motion,
+- b. Postulat,
+- c. parlamentarische Initiative,
+- d. Interpellation,
+- e. schriftliche Anfrage,
+- f. Fragestunde,
+- g. Resolution.
 
 <sup>2</sup> Die Ausgestaltung der Instrumente wird in der Geschäftsordnung der Synode geregelt.
 
@@ -305,25 +388,25 @@ Die Präsidentin oder der Präsident lädt die Synode jährlich zu mindestens zw
 
 <sup>1</sup> Die Geschäftsprüfungskommission umfasst sieben Mitglieder. Sie prüft die Jahresberichte des Synodalrates und der Rekurskommission sowie den Vollzug der von der Synode dem Synodalrat überwiesenen Geschäfte. Die Synode kann ihr weitere Geschäfte zur Prüfung und Berichterstattung übertragen.
 
-<sup>2</sup> Ihre weiteren Aufgaben und Kompetenzen werden in der Geschäftsordnung geregelt.
+<sup>2</sup> Ihre weiteren Aufgaben und Kompetenzen werden in der Geschäftsordnung der Synode geregelt.[^4]
 
-###### Art. 32 Finanzkommission
+###### Art. 32[^4] Finanzkommission
 
-<sup>1</sup> Die Finanzkommission umfasst sieben Mitglieder. Sie prüft den Voranschlag und die Jahresrechnung der Körperschaft.
+<sup>1</sup> Die Finanzkommission umfasst sieben Mitglieder. Sie prüft das Budget und die Jahresrechnung der Körperschaft.
 
-<sup>2</sup> Ihre weiteren Aufgaben und Kompetenzen werden in der Geschäftsordnung geregelt.
+<sup>2</sup> Ihre weiteren Aufgaben und Kompetenzen werden in der Geschäftsordnung der Synode geregelt.
 
 ###### Art. 33 Ständige Kommissionen
 
 <sup>1</sup> Die Synode kann weitere ständige Kommissionen bilden.
 
-<sup>2</sup> Die Bezeichnung und Aufgaben dieser Kommissionen sowie die Zahl ihrer Mitglieder werden in der Geschäftsordnung geregelt.
+<sup>2</sup> Die Bezeichnung und Aufgaben dieser Kommissionen sowie die Zahl ihrer Mitglieder werden in der Geschäftsordnung der Synode geregelt.[^4]
 
 ###### Art. 34 Fraktionen
 
 <sup>1</sup> Die Mitglieder der Synode können sich zu Fraktionen zusammenschliessen.
 
-<sup>2</sup> Das Nähere regelt die Geschäftsordnung.
+<sup>2</sup> Einzelheiten regelt die Geschäftsordnung der Synode.[^4]
 
 ###### Art. 35 Tagungsort, Öffentlichkeit
 
@@ -333,7 +416,7 @@ Die Präsidentin oder der Präsident lädt die Synode jährlich zu mindestens zw
 
 <sup>3</sup> Die Synode sorgt für eine angemessene Bekanntmachung ihrer Verhandlungen und Beschlüsse.
 
-# IV. Der Synodalrat
+## C. Synodalrat[^4]
 
 ###### Art. 36 Bestand
 
@@ -341,25 +424,20 @@ Die Präsidentin oder der Präsident lädt die Synode jährlich zu mindestens zw
 
 <sup>2</sup> Er setzt sich zusammen aus der Präsidentin oder dem Präsidenten und acht weiteren Mitgliedern.
 
-###### Art. 37 Wahl
+###### Art. 37[^4] Wahl
 
 <sup>1</sup> Die Mitglieder und die Präsidentin oder der Präsident werden von der Synode aus dem Kreis der stimm- und wahlberechtigten Mitglieder der Körperschaft gewählt.
 
-<sup>2</sup> Die Wahl erfolgt für eine Amtsdauer von vier Jahren, bei Ersatzwahlen für den Rest der Amtsdauer. Wiederwahl ist zweimal möglich. Angebrochene Amtsdauern werden nicht mitgezählt.
+<sup>2</sup> Mindestens ein Mitglied des Synodalrates muss über eine missio canonica verfügen und dem Seelsorgekapitel des Kantons Zürich angehören. Den im Kanton Zürich tätigen Mitgliedern des Seelsorgekapitels steht ein Vorschlagsrecht zuhanden der Synode zu.
 
-<sup>3</sup> Mindestens ein Mitglied des Synodalrates muss dem geistlichen Stand angehören und in der Regel Priester sein. Den im Kanton Zürich tätigen Mitgliedern des Seelsorgekapitels steht ein Vorschlagsrecht zuhanden der Synode zu.
+###### Art. 38[^4] Besondere Unvereinbarkeit
 
-###### Art. 38 Unvereinbarkeit
+<sup>1</sup> Für die Mitglieder des Synodalrates gelten zusätzlich zu Art. 19 c–19 e die nachfolgenden Unvereinbarkeiten. Sie dürfen nicht gleichzeitig
 
-<sup>1</sup> Die Mitgliedschaft im Synodalrat ist unvereinbar mit der Mitgliedschaft in der Synode, in einer Kirchenpflege oder im Vorstand eines Zweckverbandes von Kirchgemeinden.
+- a. ein Amt in einer Kirchgemeinde oder im Vorstand eines Zweckverbandes von Kirchgemeinden ausüben,
+- b. Mitglieder in der Aufsichtskommission über Kirchgemeinden und Zweckverbände sein.
 
-<sup>2</sup> Kein Mitglied des Synodalrates darf gleichzeitig der Aufsichtskommission über Kirchgemeinden und Zweckverbände angehören.[^6]
-
-<sup>3</sup> Für die Unvereinbarkeit wegen Verwandtschaft gilt § 28 des kantonalen Gesetzes über die politischen Rechte[^5] als subsidiäres Recht gemäss Art. 6.
-
-<sup>4</sup> Die Mehrheit der Mitglieder des Synodalrates darf nicht in einem Anstellungsverhältnis nach der Anstellungsordnung der Körperschaft stehen.
-
-<sup>5</sup> Die Mitgliedschaft im Synodalrat ist unvereinbar mit einem Anstellungsverhältnis beim Sekretariat des Synodalrates und beim Generalvikariat.
+<sup>2</sup> Abs. 1 gilt auch für die Generalsekretärin oder den Generalsekretär des Synodalrates.
 
 ###### Art. 39 Konstituierung
 
@@ -371,14 +449,14 @@ Die Präsidentin oder der Präsident lädt die Synode jährlich zu mindestens zw
 
 Der Generalvikar für den Kanton Zürich und die Generalsekretärin oder der Generalsekretär nehmen an den Sitzungen des Synodalrates mit beratender Stimme teil.
 
-###### Art. 41 Aufgaben
+###### Art. 41[^4] Aufgaben
 
 Dem Synodalrat kommen zu:
 
 - a. Antragstellung an die Synode,
 - b. Vollzug der Beschlüsse der Synode,
 - c. Erlass von Ausführungsbestimmungen zu Beschlüssen der Synode,
-- d. Erarbeitung des Voranschlages zuhanden der Synode,
+- d. Erarbeitung des Budgets zuhanden der Synode,
 - e. Erstattung von Jahresbericht und Jahresrechnung,
 - f. Vertretung der Körperschaft nach aussen und Stellungnahme zu Geschäften des Kantons, welche die Körperschaft betreffen, unter Vorbehalt der Befugnisse der Synode,
 - g. Verwaltung des Vermögens der Körperschaft,
@@ -386,129 +464,142 @@ Dem Synodalrat kommen zu:
 - i. Anstellung der Generalsekretärin oder des Generalsekretärs,
 - j. Wahl von Kommissionen, die nicht von der Synode gewählt werden,
 - k. Aufsicht über die Dienststellen der Körperschaft und Erlass einer Dienststellenordnung,
-- l. [^7] Vollzug des Finanzausgleichs gemäss Finanzordnung[^8],
+- l. [^10] Vollzug des Finanzausgleichs gemäss Finanzordnung[^11],
 - m. Entscheide über Streitigkeiten zwischen Kirchgemeinden, Kirchgemeinden und Zweckverbänden oder Letzteren,
 - n. Oberaufsicht über die Kirchgemeinden und Zweckverbände,
 - o. Entscheide über Rekurse zu personalrechtlichen Anordnungen der Kirchgemeinden und Zweckverbände,
 - p. Information der Synode und der Öffentlichkeit über seine Tätigkeiten von allgemeinem Interesse,
 - q. Erfüllung aller weiteren Aufgaben der Körperschaft, welche die Kirchenordnung nicht einer anderen Behörde überträgt,
-- r. [^6] Entscheide über Rekurse gegen aufsichtsrechtliche Anordnungen der Aufsichtskommission über Kirchgemeinden und Zweckverbände.
+- r. Entscheide über Rekurse gegen Anordnungen der Aufsichtskommission über Kirchgemeinden und Zweckverbände,
+- s. Abschluss von Vereinbarungen über die Zusammenarbeit zwischen der Körperschaft und dem Generalvikariat,
+- t. Wahlleitung bei körperschaftlichen Wahlen und Abstimmungen an der Urne, sofern diese nicht den staatlichen Organen übertragen wird.
 
-###### Art. 42 Finanzkompetenzen
+###### Art. 42[^4] Finanzkompetenzen
 
-<sup>1</sup> Der Synodalrat beschliesst Ausgaben im Rahmen des Voranschlages und der besonderen Ausgabenbeschlüsse der Synode.
+Der Synodalrat beschliesst über:
 
-<sup>2</sup> In eigener Kompetenz beschliesst er über:
+- a. gebundene Ausgaben,
+- b. im Budget enthaltene neue einmalige Ausgaben bis Fr. 500 000 für einen bestimmten Zweck oder bis Fr. 1 000 000 bei Bauvorhaben, über neue jährlich wiederkehrende Ausgaben bis Fr. 150 000 für einen bestimmten Zweck sowie über den Verzicht auf Einnahmen in dieser Höhe,
+- c. im Budget nicht enthaltene neue einmalige Ausgaben bis Fr. 100 000 für einen bestimmten Zweck, insgesamt aber nicht mehr als Fr. 400 000 im Jahr, und über neue jährlich wiederkehrende Ausgaben bis Fr. 20 000 für einen bestimmten Zweck, insgesamt aber nicht mehr als Fr. 60 000 im Jahr,
+- d. Zusatzkredite für die Erhöhung von einmaligen Ausgaben und jährlich wiederkehrenden Ausgaben für einen bestimmten Zweck bis zum Betrag gemäss lit. c, sofern der Gesamtbetrag nicht in die Zuständigkeit der Synode fällt.
 
-- a. Ausgaben, die zwingende Folgen von gesetzlichen Vorschriften oder Beschlüssen der Synode sind,
-- b. Ausgaben, die im Voranschlag nicht enthalten sind, und über die Erhöhung bereits bewilligter Ausgaben in folgendem Umfang:
-  - 1. einmalige Ausgaben im Einzelfall bis zu Fr. 75 000, insgesamt aber nicht mehr als Fr. 300 000 im Jahr,
-  - 2. jährlich wiederkehrende Ausgaben im Einzelfall bis zu Fr. 15 000, insgesamt aber nicht mehr als Fr. 45 000 im Jahr.
+###### Art. 42a[^4] Aufgabenübertragung, Kommissionen und Sachverständige
 
-<sup>3</sup> Erreicht die Teuerung gemäss Zürcher Städteindex der Konsumentenpreise seit der letzten Anpassung 5%, stellt der Synodalrat der Synode Antrag auf Anpassung der Ansätze.
+<sup>1</sup> Der Synodalrat kann einzelnen oder mehreren seiner Mitglieder und Angestellten der Verwaltung Aufgaben zur selbstständigen Erledigung übertragen. Die Aufgaben und die Entscheidungsbefugnisse werden in der Geschäftsordnung des Synodalrates festgelegt.
 
-###### Art. 42a[^6] Aufsicht über die Kirchgemeinden und Zweckverbände
+<sup>2</sup> Er kann für einzelne Geschäftsbereiche Kommissionen und zur Bearbeitung einzelner Geschäfte Arbeitsgruppen bestellen oder Sachverständige beiziehen. Er legt deren Aufträge und Befugnisse in der Geschäftsordnung des Synodalrates oder in separaten Beschlüssen fest.
 
-<sup>1</sup> Die allgemeine Aufsicht über die Kirchgemeinden und Zweckverbände obliegt einer eigenständigen und weisungsunabhängigen Kommission des Synodalrates. Sie führt Visitationen durch und ordnet die im Kirchgemeindereglement vorgesehenen aufsichtsrechtlichen Massnahmen an.
+###### Art. 42b[^6] Aufsicht über die Kirchgemeinden und Zweckverbände
+
+<sup>1</sup> Die allgemeine Aufsicht über die Kirchgemeinden und Zweckverbände obliegt einer eigenständigen Kommission des Synodalrates. Sie führt Visitationen durch und ordnet die im Kirchgemeindereglement[^13] vorgesehenen aufsichtsrechtlichen Massnahmen an.
 
 <sup>2</sup> Die Aufsichtskommission über Kirchgemeinden und Zweckverbände besteht aus einer Präsidentin oder einem Präsidenten und vier weiteren Mitgliedern. Sie konstituiert sich selbst.
 
-<sup>3</sup> Die Wahl der fünf Mitglieder erfolgt durch die Synode auf Vorschlag des Synodalrates. Die Wahl erfolgt für eine Amtsdauer von vier Jahren, bei Ersatzwahlen für den Rest der laufenden Amtsdauer. Die Wahl findet in der Mitte der Amtsdauer der Synode statt.
+<sup>3</sup> Die Mitgliedschaft in der Aufsichtskommission über Kirchgemeinden und Zweckverbände ist unvereinbar mit der Mitgliedschaft in Behörden von Kirchgemeinden.
 
-# V. Die Rekurskommission
+<sup>4</sup> Die Wahl der fünf Mitglieder erfolgt durch die Synode auf Vorschlag des Synodalrates. Die Wahl erfolgt für eine Amtsdauer von vier Jahren, bei Ersatzwahlen für den Rest der laufenden Amtsdauer. Die Wahl findet in der Mitte der Amtsdauer der Synode statt.
 
-###### Art. 43[^9] Bestand
+## D. Rekurskommission[^4]
+
+###### Art. 43[^15] Bestand
 
 <sup>1</sup> Die Rekurskommission ist die Judikative der Körperschaft. Sie ist unabhängig und nur dem Recht verpflichtet.
 
 <sup>2</sup> Sie setzt sich aus der Präsidentin oder dem Präsidenten und vier Mitgliedern zusammen.
 
-###### Art. 44 Wahl
+###### Art. 44[^4] Wahl
 
-<sup>1</sup> Die Präsidentin oder der Präsident sowie die Mitglieder und Ersatzmitglieder werden von der Synode aus dem Kreis der stimmberechtigten Mitglieder der Körperschaft gewählt.
+Die Präsidentin oder der Präsident sowie die Mitglieder werden von der Synode aus dem Kreis der stimmberechtigten Mitglieder der Körperschaft gewählt.
 
-<sup>2</sup> Die Wahl erfolgt für eine Amtsdauer von vier Jahren, bei Ersatzwahlen für den Rest der laufenden Amtsdauer. Wiederwahl ist möglich.
+###### Art. 45[^4] Besondere Unvereinbarkeit
 
-###### Art. 45 Unvereinbarkeit
+Für die Mitglieder der Rekurskommission gelten zusätzlich zu Art. 19 c–19 e die nachfolgenden Unvereinbarkeiten. Sie dürfen nicht gleichzeitig
 
-<sup>1</sup> Die Mitgliedschaft in der Rekurskommission ist unvereinbar mit der Mitgliedschaft in der Synode, im Synodalrat, in der Aufsichtskommission über Kirchgemeinden und Zweckverbände, in einer Kirchenpflege oder im Vorstand eines Zweckverbands von Kirchgemeinden.[^9]
+- a. in einer Kirchgemeinde oder einem Zweckverband von Kirchgemeinden angestellt sein,
+- b. ein Amt in einer Kirchgemeinde oder im Vorstand eines Zweckverbandes von Kirchgemeinden ausüben,
+- c. der Aufsichtskommission über Kirchgemeinden und Zweckverbände angehören.
 
-<sup>2</sup> Für die Unvereinbarkeit wegen Aufsichtsverhältnis und Verwandtschaft werden die §§ 26 und 28 GPR[^5] als subsidiäres Recht gemäss Art. 6 angewendet.
+###### Art. 46[^4] Aufgaben
 
-###### Art. 46 Aufgaben
+Die Rekurskommission beurteilt Rekurse in Dreierbesetzung. Vorbehalten ist die Zuständigkeit staatlicher Organe gemäss dem Kirchengesetz[^3] bei Akten, die sich allein unmittelbar auf kantonales Recht stützen.
 
-<sup>1</sup> Die Rekurskommission beurteilt Rekurse in Dreierbesetzung. Vorbehalten ist die Zuständigkeit staatlicher Organe nach § 18 Abs. 1 des Kirchengesetzes[^3] bei Anordnungen, welche sich allein unmittelbar auf kantonales Recht stützen.
-
-<sup>2</sup> ...[^10]
-
-###### Art. 47[^9] Rekurse
+###### Art. 47[^4] Rekurse
 
 Mit Rekurs können angefochten werden:
 
 - a. Anordnungen und Erlasse des Synodalrates, insbesondere:
   - 1. Entscheide des Synodalrates über Streitigkeiten zwischen Kirchgemeinden, Kirchgemeinden und Zweckverbänden oder Letzteren,
   - 2. Aufsichtsrechtliche Entscheide und Anordnungen des Synodalrates gegenüber Kirchgemeinden und Zweckverbänden,
-  - 3. Entscheide des Synodalrates über Rekurse zu personalrechtlichen Anordnungen der Kirchgemeinden und Zweckverbände,
-  - 4. Personalrechtliche Anordnungen des Synodalrates,
+  - 3. Entscheide des Synodalrates über finanzielle Leistungen der Körperschaft oder über Finanzausgleichsbeiträge an die Kirchgemeinden oder von Kirchgemeinden an die Körperschaft oder den Finanzausgleich,
+  - 4. Entscheide des Synodalrates über Rekurse zu personalrechtlichen Anordnungen der Kirchgemeinden und Zweckverbände,
+  - 5. personalrechtliche Anordnungen des Synodalrates,
 - b. Anordnungen und Erlasse der Kirchgemeinden und Zweckverbände sowie ihrer Organe,
 - c. Unrechtmässiges Verweigern oder Verzögern einer anfechtbaren Anordnung durch den Synodalrat, eine Kirchgemeinde, einen Zweckverband oder ihre Organe,
 - d. Handlungen und Unterlassungen der Organe der Körperschaft und der Kirchgemeinden, die das Initiativ-, das Referendums- oder das Stimm- und Wahlrecht der Mitglieder der Körperschaft oder der Kirchgemeinden verletzen,
-- e. Reglemente, Beschlüsse und andere nicht referendumspflichtige Rechtsakte der Synode, die nicht unter lit. d fallen, wenn geltend gemacht wird, dass sie gegen die Kirchenordnung oder staatliches Recht verstossen. Ausgenommen sind die Erwahrung von Wahl- und Abstimmungsergebnissen, die Genehmigung des Voranschlages und die Abnahme der Jahresrechnung und des Jahresberichts sowie die Festsetzung der Beitragssätze zur Ermittlung der Zentralkassenbeiträge der Kirchgemeinden,
+- e. Reglemente, Beschlüsse und andere nicht referendumspflichtige Rechtsakte der Synode, die nicht unter lit. d fallen, wenn geltend gemacht wird, dass sie gegen die Kirchenordnung oder staatliches Recht verstossen. Ausgenommen sind die Erwahrung von Wahl- und Abstimmungsergebnissen, die Genehmigung des Budgets und die Abnahme der Jahresrechnung und des Jahresberichts sowie die Festsetzung der Beitragssätze für die finanziellen Leistungen der Kirchgemeinden an die Körperschaft,
 - f. Einspracheentscheide der Kirchenpflegen in Steuersachen, wenn die Zugehörigkeit zur Kirche bestritten wird.
 
-###### Art. 48 Rekursverfahren
+###### Art. 48[^4] Rekursverfahren
 
-<sup>1</sup> Für das Rekursverfahren finden die für das Verwaltungsgericht geltenden Bestimmungen des kantonalen Verwaltungsrechtspflegegesetzes[^11] als subsidiäres Recht gemäss Art. 6 Anwendung.[^9]
+<sup>1</sup> Für das Rekursverfahren finden die für das Verwaltungsgericht geltenden Bestimmungen des kantonalen Verwaltungsrechtspflegegesetzes[^16] als subsidiäres Recht gemäss Art. 6 Anwendung.[^15]
 
-<sup>2</sup> Für die Revision von erstinstanzlichen Anordnungen und von Entscheiden der Rekurskommission gilt in gleicher Weise der vierte Abschnitt des kantonalen Verwaltungsrechtspflegegesetzes[^11].
+<sup>2</sup> Die Rekurskommission kann bei Rekursen in Stimmrechtssachen die Vernehmlassungsfrist auf längstens 30 Tage ansetzen.
 
-###### Art. 49 Besondere Ausstands-bestimmung
+<sup>3</sup> Für die Revision von erstinstanzlichen Anordnungen und von Entscheiden der Rekurskommission gilt der vierte Abschnitt des Verwaltungsrechtspflegegesetze[^16].
 
-Ein Mitglied der Rekurskommission hat in Angelegenheiten der eigenen Kirchgemeinde oder des eigenen Zweckverbandes in den Ausstand zu treten.
+###### Art. 49[^4] Besondere Ausstands-bestimmung
 
-###### Art. 50[^10]
+Ein Mitglied der Rekurskommission hat in Angelegenheiten der eigenen Kirchgemeinde in den Ausstand zu treten.
+
+###### Art. 50[^17]
 
 ###### Art. 51 Berichterstattung
 
 Die Rekurskommission erstattet der Synode jährlich Bericht über ihre Tätigkeit.
 
-###### Art. 52 Geschäftsordnung und Sekretariat
+###### Art. 52[^4] Geschäftsordnung und Sekretariat
 
-Die Rekurskommission gibt sich eine Geschäftsordnung und bestellt ihr Sekretariat.
+Die Rekurskommission gibt sich eine Geschäftsordnung und kann ihr Sekretariat bestellen.
 
-# VI. Die Kirchgemeinden
+# IV. Kirchgemeinden[^4]
 
-###### Art. 53 Bestand
+###### Art. 53[^4] Bestand
 
-<sup>1</sup> Die Körperschaft ist in Kirchgemeinden eingeteilt. Die bestehenden Kirchgemeinden sind in einem Verzeichnis im Anhang aufgeführt.
+<sup>1</sup> Die Körperschaft ist in Kirchgemeinden eingeteilt. Die bestehenden Kirchgemeinden sind in einem Verzeichnis zur Kirchenordnung aufgeführt.
 
 <sup>2</sup> Sie umfassen die auf ihrem Gebiet wohnhaften Mitglieder der Körperschaft.
 
-<sup>3</sup> Für die Neubildung, die Namensänderung, den Zusammenschluss und die Auflösung von Kirchgemeinden ist die Synode zuständig. Gebietsveränderungen bedürfen der Genehmigung des Synodalrates.
+<sup>3</sup> Für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden ist auf Gesuch der betreffenden Kirchgemeinden an den Synodalrat oder auf Antrag des Synodalrates die Synode zuständig.
 
-###### Art. 54 Autonomie; Stimm- und Wahlrecht; subsidiäres Recht
+<sup>4</sup> Namens- und Gebietsveränderungen von Kirchgemeinden bedürfen der Genehmigung des Synodalrates.
 
-<sup>1</sup> Die Kirchgemeinden sind selbstständige Körperschaften des öffentlichen Rechts gemäss Art. 130 Abs. 1 lit. b der Verfassung des Kantons Zürich[^4].
+###### Art. 54[^4] Autonomie; Stimm- und Wahlrecht; subsidiäres Recht
+
+<sup>1</sup> Die Kirchgemeinden sind selbstständige Körperschaften des öffentlichen Rechts gemäss Art. 130 Abs. 1 lit. b der Verfassung des Kantons Zürich[^5].
 
 <sup>2</sup> Sie regeln ihre Angelegenheiten im Rahmen der Kirchenordnung autonom.
 
-<sup>3</sup> Stimm- und wahlberechtigt sind die Mitglieder der Kirchgemeinde, welche das 18. Altersjahr zurückgelegt haben und im Besitze des Schweizer Bürgerrechtes oder der Niederlassungs- oder Aufenthaltsbewilligung sind.
+<sup>3</sup> Stimm- und wahlberechtigt sind die Mitglieder der Kirchgemeinde, welche die Voraussetzungen gemäss Art. 10 erfüllen. Das Kirchgemeindereglement kann für die Wählbarkeit der Behördenmitglieder Ausnahmen von der Wohnsitzpflicht vorsehen.
 
-<sup>4</sup> Wo die Kirchgemeindeordnung und das Kirchgemeindereglement[^12] keine eigenen Bestimmungen enthalten, wird das staatliche Recht sinngemäss als eigenes Recht angewendet.[^9]
+<sup>4</sup> Die Kirchgemeinden führen ein Register der stimm- und wahlberechtigten Personen.
 
-###### Art. 55 Organisation
+<sup>5</sup> Wo das körperschaftliche Recht keine eigenen Bestimmungen enthält, wird auf die Kirchgemeinden das staatliche Recht sinngemäss als eigenes Recht angewendet.
 
-<sup>1</sup> Die Kirchgemeinden regeln ihre Organisation sowie Zuständigkeit und Aufgaben ihrer Organe im Rahmen des Kirchengesetzes[^3], der Kirchenordnung und des Kirchgemeindereglements[^12] in einer Kirchgemeindeordnung.[^9]
+###### Art. 55[^4] Organisation
 
-<sup>2</sup> Die Kirchenpflege besteht aus mindestens fünf Mitgliedern.
+<sup>1</sup> Die Kirchgemeinden regeln ihre Organisation sowie Zuständigkeit und Aufgaben ihrer Organe im Rahmen des Kirchengesetzes[^3], der Kirchenordnung, des Kirchgemeindereglements[^13] und des Finanzreglements der Kirchgemeinden[^14] in einer Kirchgemeindeordnung.
 
-<sup>3</sup> Der Pfarrer sowie der Diakon, die Pastoralassistentin oder der Pastoralassistent mit Gemeindeleitungsfunktion können nicht Mitglieder der Kirchenpflege sein. Sie nehmen an den Sitzungen mit beratender Stimme teil. Die Kirchgemeindeordnung kann die Teilnahme von weiteren Mitarbeitenden der Kirchgemeinde vorsehen.
+<sup>2</sup> Die Kirchgemeinden können anstelle der Kirchgemeindeversammlung ein Kirchgemeindeparlament einführen. Das Kirchgemeindereglement regelt die Einzelheiten.
 
-<sup>4</sup> Die Kirchgemeindeordnung bedarf der Genehmigung durch den Synodalrat.
+<sup>3</sup> Die Kirchenpflege besteht aus mindestens fünf Mitgliedern.
+
+<sup>4</sup> Der Pfarrer und die oder der Pfarreibeauftragte können nicht Mitglieder der Kirchenpflege sein. Sie nehmen an deren Sitzungen mit beratender Stimme teil.
+
+<sup>5</sup> Die Kirchgemeindeordnung bedarf der Genehmigung durch den Synodalrat.
 
 ###### Art. 56 Aufgaben
 
-<sup>1</sup> Die Kirchgemeinden schaffen auf ihrem Gebiet Voraussetzungen für die Entfaltung des kirchlichen Lebens.
+<sup>1</sup> Die Kirchgemeinden schaffen auf ihrem Gebiet Voraussetzungen für die Entfaltung des kirchlichen Lebens im Sinne von Art. 4 Abs. 1.[^4]
 
 <sup>2</sup> Sie beachten bei der Aufgabenerfüllung die von Synode und Synodalrat erlassenen Richtlinien.
 
@@ -520,27 +611,25 @@ Die Rekurskommission gibt sich eine Geschäftsordnung und bestellt ihr Sekretari
 
 <sup>3</sup> Wird die Zugehörigkeit zur Kirche bestritten, kann bei der Kirchenpflege Einsprache erhoben werden. Der Einspracheentscheid ist bei der Rekurskommission der Körperschaft anfechtbar. Für die Verfahren gilt das kantonale Recht als subsidiäres Recht gemäss Art. 6.
 
-###### Art. 58 Wahl der Pfarrer
+###### Art. 58[^4] Wahl der Pfarrer
 
-<sup>1</sup> Die Kirchgemeinden wählen nach den Bestimmungen der §§ 113–118 GPR[^5] die Pfarrer auf eine Amtsdauer von sechs Jahren.
+<sup>1</sup> Die Kirchgemeinden wählen die Pfarrer auf eine Amtsdauer von sechs Jahren.
 
-<sup>2</sup> Pfarradministratoren mit Gemeindeleitungsfunktion müssen sich nach spätestens zwei Jahren der Wahl nach Abs. 1 unterziehen.
+<sup>2</sup> Die Neuwahl der Pfarrer erfolgt an der Kirchgemeindeversammlung. Verfügt die Kirchgemeinde über ein Kirchgemeindeparlament, findet die Neuwahl an der Urne statt.
 
-<sup>3</sup> Wählbar sind Personen, welche die Voraussetzungen für die Amtsausübung nach der kirchlichen Ordnung erfüllen.
+<sup>3</sup> Die Bestätigungswahl erfolgt an der Urne, sofern keine stille Wahl zustande kommt. In Kirchgemeinden ohne Kirchgemeindeparlament kann die Kirchgemeindeordnung festlegen, dass die Bestätigungswahl an der Kirchgemeindeversammlung erfolgt.
 
-<sup>4</sup> Für das Wahlverfahren gelten das GPR[^5] sowie das Reglement über die Neuwahl der Pfarrer und die Wahl der Gemeindeleitungen. Die Kirchgemeindeordnungen bestimmen, ob die Neuwahl der Pfarrer an der Kirchgemeindeversammlung oder an der Urne erfolgt.
+<sup>4</sup> Pfarradministratoren mit Gemeindeleitungsfunktion müssen sich nach spätestens zwei Jahren der Wahl unterziehen.
 
-<sup>5</sup> Die vorzeitige Entlassung nach § 115 GPR[^5] regelt die Synode im Reglement.
+<sup>5</sup> Die Wahlverfahren werden im Reglement über die Wahl der Pfarrer und Pfarreibeauftragten[^12] geregelt.
 
-###### Art. 59 Wahl der Gemeindeleitung
+###### Art. 59[^4] Wahl der Pfarreibeauftragten
 
-<sup>1</sup> Kann kein Priester als Pfarrer gewählt werden, wählt die Kirchgemeinde den Diakon, die Pastoralassistentin oder den Pastoralassistenten mit Gemeindeleitungsfunktion auf eine Amtsdauer von drei Jahren.
+Kann kein Priester als Pfarrer gewählt werden, wählt die Kirchgemeinde in der Kirchgemeindeversammlung die Pfarreibeauftragte oder den Pfarreibeauftragten auf eine Amtsdauer von sechs Jahren nach dem Reglement über die Wahl der Pfarrer und Pfarreibeauftragten[^12].
 
-<sup>2</sup> Wählbar sind Personen, welche die Voraussetzungen für die Amtsausübung nach der kirchlichen Ordnung erfüllen.
+###### Art. 59a[^6] Vorzeitige Entlassung der Pfarrer und Pfarreibeauftragten
 
-<sup>3</sup> Für das Wahlverfahren gilt das Reglement über die Neuwahl der Pfarrer und die Wahl der Gemeindeleitungen. Die Wahl erfolgt an der Kirchgemeindeversammlung.
-
-<sup>4</sup> Beabsichtigt der Bischof, die Beauftragung nicht zu erneuern, wird rechtzeitig ein Einigungsverfahren zwischen dem Bischof und der Kirchgemeinde durchgeführt, um die Einvernehmlichkeit herzustellen.
+Die vorzeitige Entlassung gewählter Pfarrer und der Pfarreibeauftragten ist im Reglement über die Wahl der Pfarrer und Pfarreibeauftragten geregelt.
 
 ###### Art. 60 Zusammenwirken mit der Pfarrei
 
@@ -550,33 +639,45 @@ Die Rekurskommission gibt sich eine Geschäftsordnung und bestellt ihr Sekretari
 
 ###### Art. 61 Zusammenarbeit unter den Kirchgemeinden
 
-<sup>1</sup> Die Kirchgemeinden können sich zu Zweckverbänden zusammenschliessen.[^9]
+<sup>1</sup> Die Kirchgemeinden können sich zu Zweckverbänden zusammenschliessen.[^15]
 
 <sup>2</sup> Sie können auch vertraglich eine Zusammenarbeit vereinbaren, namentlich für die Organisation von Seelsorgeräumen und für die Seelsorge Anderssprachiger.
 
-###### Art. 62[^9] Aufsicht
+###### Art. 61a[^6] Datenübermittlung an den Synodalrat
+
+<sup>1</sup> Die Kirchgemeinden übermitteln die Daten, die der Synodalrat zur Erfüllung von körperschaftlichen Aufgaben von den Kirchgemeinden benötigt, elektronisch.
+
+<sup>2</sup> Der Synodalrat kann den Kirchgemeinden die Verwendung von Softwareprogrammen vorschreiben, wenn diese für die Erfüllung seiner Aufgaben gemäss Abs. 1 notwendig sind.
+
+###### Art. 62[^15] Aufsicht
 
 Die Kirchgemeinden und ihre Verbindungen unterstehen der Aufsicht der Aufsichtskommission über Kirchgemeinden und Zweckverbände sowie der Oberaufsicht des Synodalrates.
 
-# VII. Finanzen
+# V. Finanzen der Körperschaft[^4]
 
-###### Art. 63 Zentralkasse
+###### Art. 63[^4] Finanzierung
 
-<sup>1</sup> Die Körperschaft führt eine Zentralkasse.
+Die Körperschaft finanziert sich insbesondere durch:
 
-<sup>2</sup> Mit der Zentralkasse finanziert sie ihre Aufgaben sowie Baukostenbeiträge und allfällige weitere Leistungen an die Kirchgemeinden.
-
-<sup>3</sup> Die Zentralkasse wird durch Beiträge der Kirchgemeinden, Kostenbeiträge des Staates sowie Zuwendungen gespeist.
+- a. Beiträge der Kirchgemeinden,
+- b. Beiträge des Kantons,
+- c. Zuwendungen,
+- d. Erträge des Finanzvermögens.
 
 ###### Art. 64 Beiträge der Kirchgemeinden
 
-<sup>1</sup> Die Kirchgemeinden entrichten jährlich die festgesetzten Beiträge an die Zentralkasse.
+<sup>1</sup> Die Kirchgemeinden entrichten jährlich die festgesetzten Beiträge an die Körperschaft.[^4]
 
 <sup>2</sup> Die Beitragsberechnung erfolgt aufgrund der von der Synode festgesetzten Beitragssätze und der eingegangenen Kirchensteuern.
 
-###### Art. 65[^7] Beiträge des Staates
+###### Art. 65[^4] Mittelverwendung
 
-Die Verwendung von Kostenbeiträgen des Staates an die Körperschaft richtet sich nach den gesetzlichen Bestimmungen und der Finanzordnung[^8].
+<sup>1</sup> Die Körperschaft verwendet ihre Mittel für:
+
+- a. die Finanzierung ihrer Aufgaben,
+- b. Baukostenbeiträge und allfällige weitere Leistungen an die Kirchgemeinden.
+
+<sup>2</sup> Die Verwendung von Beiträgen des Kantons an die Körperschaft richtet sich nach den gesetzlichen Bestimmungen und der Finanzordnung[^11].
 
 ###### Art. 66 Finanzausgleich
 
@@ -586,70 +687,69 @@ Die Verwendung von Kostenbeiträgen des Staates an die Körperschaft richtet sic
 
 <sup>3</sup> Der Finanzausgleich wird durch Kirchgemeinden mit überdurchschnittlicher Steuerkraft finanziert.
 
-###### Art. 67 Finanzdaten der Kirchgemeinden
+###### Art. 67[^4] Finanzdaten der Kirchgemeinden
 
-<sup>1</sup> Zur Ermittlung der Zentralkassenbeiträge und Finanzausgleichsleistungen stellen die Kirchgemeinden der Körperschaft die erforderlichen Finanzdaten zur Verfügung.
+<sup>1</sup> Zur Ermittlung der Beiträge der Kirchgemeinden an die Körperschaft und der Finanzausgleichsleistungen stellen die Kirchgemeinden der Körperschaft die erforderlichen Finanzdaten elektronisch zur Verfügung.
 
-<sup>2</sup> Erfolgt die Datenübergabe nicht innert der in der Finanzordnung[^8] festgelegten Frist, setzt der Synodalrat den Beitrag fest.[^7]
+<sup>2</sup> Erfolgt die Datenübermittlung nicht innert der in der Finanzordnung[^11] festgelegten Frist, setzt der Synodalrat den Beitrag fest.
 
 ###### Art. 68 Baukostenbeiträge
 
 <sup>1</sup> An Bauten, die zur Entfaltung des kirchlichen Lebens nötig sind, werden den Kirchgemeinden Beiträge ausgerichtet.
 
-<sup>2</sup> Das Reglement über Baukostenbeiträge regelt die Ausgestaltung der Beiträge und das Verfahren.
+<sup>2</sup> Das Reglement über Baukostenbeiträge[^18] regelt die Ausgestaltung der Beiträge, die sich insbesondere an den Kriterien der Nachhaltigkeit und der Ökologie orientieren, und das Verfahren.[^4]
 
 ###### Art. 69 Sonderbeiträge
 
 <sup>1</sup> An Ausgaben, welche die Finanzkraft einer Kirchgemeinde übermässig beanspruchen, können Sonderbeiträge ausgerichtet werden.
 
-<sup>2</sup> Die Finanzordnung[^8] regelt die Einzelheiten für die Ausrichtung von Beiträgen für Sonderaufwendungen.[^7]
+<sup>2</sup> Die Finanzordnung[^11] regelt die Einzelheiten für die Ausrichtung von Beiträgen für Sonderaufwendungen.[^10]
 
-###### Art. 70[^7] Kürzung von Finanzausgleichsbeiträgen
+###### Art. 70[^10] Kürzung von Finanzausgleichsbeiträgen
 
-Der Synodalrat kann Beiträge der Kirchgemeinden aus dem Finanzausgleich oder an den Finanzausgleich gemäss den Bestimmungen der Finanzordnung[^8] kürzen.
+Der Synodalrat kann Beiträge der Kirchgemeinden aus dem Finanzausgleich oder an den Finanzausgleich gemäss den Bestimmungen der Finanzordnung[^11] kürzen.
 
-###### Art. 71 Rekurs
-
-Entscheide des Synodalrates über finanzielle Leistungen der Körperschaft oder über Finanzausgleichsbeiträge an die Kirchgemeinden oder von Kirchgemeinden an die Körperschaft oder an den Finanzausgleich sind mit Rekurs bei der Rekurskommission anfechtbar.
+###### Art. 71[^19]
 
 ###### Art. 72 Steuer-Zweckverbände
 
 Auf Zweckverbände von Kirchgemeinden mit einheitlichem Steuerfuss und zentralem Steuerbezug (Steuer-Zweckverbände) sind bezüglich des Finanzwesens die Bestimmungen über die Kirchgemeinden sinngemäss anwendbar.
 
-###### Art. 72a[^13] Prüfung der Zentralkasse
+###### Art. 72a[^6] Revision
 
-<sup>1</sup> Die Finanzkontrolle des Kantons Zürich prüft die Zentralkasse und erstattet darüber dem Synodalrat und der Synode schriftlich Bericht.
+<sup>1</sup> Die Revisionsstelle prüft den Finanzhaushalt der Körperschaft.
 
-<sup>2</sup> Die Synode wählt eine andere Revisionsstelle, wenn die Finanzkontrolle diese Aufgabe nicht übernimmt.
+<sup>2</sup> Die Revisionsstelle wird auf Antrag des Synodalrates durch die Synode bestimmt. Sie erstattet dem Synodalrat, der Synode und dem Kantonsrat schriftlich über das Ergebnis der Prüfung Bericht.
 
-###### Art. 73[^7] Finanzordnung
+###### Art. 73[^4] Finanzordnung
 
-<sup>1</sup> Die Finanzordnung[^8] regelt für die Römisch-katholische Körperschaft des Kantons Zürich (Körperschaft)
+<sup>1</sup> Die Finanzordnung regelt für die Körperschaft
 
 - a. den Finanzhaushalt und die Rechnungslegung,
-- b. die Führung der Zentralkasse,
-- c. das Ausgabenrecht.
+- b. das Ausgabenrecht.
 
-<sup>2</sup> Ausserdem regelt die Finanzordnung für die Körperschaft und die Kirchgemeinden
+<sup>2</sup> Ausserdem regelt sie für die Körperschaft und die Kirchgemeinden
 
-- a. die Beiträge der Kirchgemeinden an die Zentralkasse und deren Verwendung,
+- a. die Beiträge der Kirchgemeinden an die Körperschaft und deren Verwendung,
 - b. die Ausgestaltung des Programms über die Tätigkeiten von gesamtgesellschaftlicher Bedeutung,
 - c. die Konkretisierung der negativen Zweckbindung der Steuern der juristischen Personen,
 - d. den Finanzausgleich zwischen den Kirchgemeinden.
 
-# VIII. Übergangs- und Schlussbestimmungen
+# VI. Übergangs- und Schlussbestimmungen[^4]
 
 ###### Art. 74 Inkrafttreten
 
-<sup>1</sup> Die Kirchenordnung tritt nach Annahme durch die Stimmberechtigten und Genehmigung durch den Regierungsrat[^14] zusammen mit dem neuen kantonalen Kirchengesetz[^3] in Kraft[^15].
+<sup>1</sup> Die Kirchenordnung tritt nach Annahme durch die Stimmberechtigten und Genehmigung durch den Regierungsrat[^20] zusammen mit dem neuen kantonalen Kirchengesetz[^3] in Kraft[^21].
 
 <sup>2</sup> Sie ersetzt die Kirchenordnung vom 28. November 1982 mit seitherigen Änderungen.
 
-###### Art. 75 Übergangsbestimmung
+###### Art. 75[^4] Übergangsbestimmung
 
-<sup>1</sup> Die gewählten Organe bleiben bis zum Ablauf der Amtsdauer nach bisherigem Recht im Amt.
+Mitglieder von Behörden und Organen bleiben bis zum Ablauf der Amtsdauer nach bisherigem Recht im Amt.
 
-<sup>2</sup> Die Rekurskommission wird vor dem Inkrafttreten der neuen Kirchenordnung gewählt. Sie tritt ihr Amt mit deren Inkrafttreten an.
+###### Art. 76[^6] Übergangsbestimmung zur Änderung vom 1. Dezember 2022
+
+Erhöht sich aufgrund der Änderung von Art. 21 Abs. 2 die Zahl der auf eine Kirchgemeinde entfallenden Mitglieder der Synode, sind Ergänzungswahlen durchzuführen. Die Wahl der neuen Mitglieder erfolgt für den Rest der Amtsdauer 2023–2027. Stichtag für die Zahl der Mitglieder in der Synode pro Kirchgemeinde ist der 31. Dezember 2021.
 
 # Anhang:
 
@@ -659,8 +759,8 @@ Auf Zweckverbände von Kirchgemeinden mit einheitlichem Steuerfuss und zentralem
 |---|---|
 | Adliswil | Adliswil |
 | Affoltern a. A. | Aeugst a. A., Affoltern a. A., Hedingen, Obfelden, Ottenbach |
-| Andelfingen-Feuerthalen<sup>[^16]</sup><sup>[^17]</sup><sup>[^18]</sup> | Andelfingen, Benken, Dachsen, Feuerthalen, Flurlingen, Kleinandelfingen, Laufen-Uhwiesen, Marthalen, Ossingen, Stammheim, Trüllikon, Truttikon |
-| Bauma<sup>[^19]</sup> | Bäretswil, Bauma, Fischenthal |
+| Andelfingen-Feuerthalen<sup>[^22]</sup><sup>[^23]</sup><sup>[^24]</sup> | Andelfingen, Benken, Dachsen, Feuerthalen, Flurlingen, Kleinandelfingen, Laufen-Uhwiesen, Marthalen, Ossingen, Stammheim, Trüllikon, Truttikon |
+| Bauma<sup>[^25]</sup> | Bäretswil, Bauma, Fischenthal |
 | Birmensdorf | Aesch, Birmensdorf, Uitikon |
 | Bonstetten | Bonstetten, Stallikon, Wettswil a. A. |
 | Bülach | Bachenbülach, Bülach, Hochfelden, Höri, Winkel |
@@ -668,17 +768,17 @@ Auf Zweckverbände von Kirchgemeinden mit einheitlichem Steuerfuss und zentralem
 | Dietikon | Dietikon |
 | Dübendorf | Dübendorf, Fällanden, Schwerzenbach |
 | Egg | Egg, Maur, Mönchaltorf, Oetwil a. S. |
-| Elgg<sup>[^20]</sup> | Elgg, Hagenbuch |
+| Elgg<sup>[^26]</sup> | Elgg, Hagenbuch |
 | Geroldswil | Geroldswil, Oetwil a. d. L., Weiningen |
-| Glattfelden-Eglisau-Rafz<sup>[^21]</sup> | Eglisau, Glattfelden, Hüntwangen, Rafz, Stadel, Wasterkingen, Weiach, Wil |
+| Glattfelden-Eglisau-Rafz<sup>[^27]</sup> | Eglisau, Glattfelden, Hüntwangen, Rafz, Stadel, Wasterkingen, Weiach, Wil |
 | Hausen-Mettmenstetten | Hausen a. A., Kappel a. A., Knonau, Maschwanden, Mettmenstetten, Rifferswil |
 | Herrliberg | Herrliberg |
 | Hinwil | Hinwil |
 
-| Hombrechtikon<sup>[^22]</sup> | Bubikon (Gemeindeteil Wolfhausen), Grüningen, Hombrechtikon |
+| Hombrechtikon<sup>[^28]</sup> | Bubikon (Gemeindeteil Wolfhausen), Grüningen, Hombrechtikon |
 |---|---|
-| Horgen<sup>[^23]</sup><sup>[^24]</sup> | Horgen |
-| Illnau-Effretikon<sup>[^25]</sup> | Brütten, Illnau-Effretikon (ohne Gemeindeteil Kyburg), Lindau |
+| Horgen<sup>[^29]</sup><sup>[^30]</sup> | Horgen |
+| Illnau-Effretikon<sup>[^31]</sup> | Brütten, Illnau-Effretikon (ohne Gemeindeteil Kyburg), Lindau |
 | Kilchberg | Kilchberg |
 | Kloten | Bassersdorf, Kloten, Nürensdorf |
 | Küsnacht-Erlenbach | Erlenbach, Küsnacht |
@@ -692,12 +792,12 @@ Auf Zweckverbände von Kirchgemeinden mit einheitlichem Steuerfuss und zentralem
 | Regensdorf | Boppelsen, Buchs, Dällikon, Dänikon, Hüttikon, Otelfingen, Regensdorf |
 | Rheinau | Rheinau |
 | Richterswil | Richterswil |
-| Rickenbach-Seuzach<sup>[^26]</sup> | Altikon, Dägerlen, Dinhard, Ellikon a. d. Th., Elsau, Hettlingen, Rickenbach, Seuzach, Thalheim a. d. Th., Wiesendangen |
+| Rickenbach-Seuzach<sup>[^32]</sup> | Altikon, Dägerlen, Dinhard, Ellikon a. d. Th., Elsau, Hettlingen, Rickenbach, Seuzach, Thalheim a. d. Th., Wiesendangen |
 | Rümlang | Rümlang |
-| Rüti<sup>[^22]</sup> | Bubikon (Gemeindeteil Bubikon), Dürnten, Rüti |
+| Rüti<sup>[^28]</sup> | Bubikon (Gemeindeteil Bubikon), Dürnten, Rüti |
 | Schlieren | Schlieren |
-| St. Petrus Embrachertal<sup>[^27]</sup> | Embrach, Freienstein-Teufen, Lufingen, Oberembrach, Rorbas |
-| St. Pirminius Pfungen<sup>[^28]</sup> | Berg a. I., Buch a. I., Dättlikon, Dorf, Flaach, Henggart, Neftenbach, Pfungen, Volken |
+| St. Petrus Embrachertal<sup>[^33]</sup> | Embrach, Freienstein-Teufen, Lufingen, Oberembrach, Rorbas |
+| St. Pirminius Pfungen<sup>[^34]</sup> | Berg a. I., Buch a. I., Dättlikon, Dorf, Flaach, Henggart, Neftenbach, Pfungen, Volken |
 | Stäfa | Stäfa |
 | Thalwil-Rüschlikon | Rüschlikon, Thalwil |
 | Turbenthal | Turbenthal, Wila, Wildberg |
@@ -705,13 +805,13 @@ Auf Zweckverbände von Kirchgemeinden mit einheitlichem Steuerfuss und zentralem
 | Urdorf | Urdorf |
 |---|---|
 | Uster | Greifensee, Uster, Volketswil |
-| Wädenswil<sup>[^29]</sup><sup>[^24]</sup> | Wädenswil |
+| Wädenswil<sup>[^35]</sup><sup>[^30]</sup> | Wädenswil |
 | Wald | Wald |
 | Wallisellen | Dietlikon, Wallisellen, Wangen-Brüttisellen |
 | Wetzikon | Gossau, Seegräben, Wetzikon |
 | Winterthur | Winterthur |
-| Zell<sup>[^25]</sup> | Illnau-Effretikon (Gemeindeteil Kyburg), Schlatt, Weisslingen, Zell |
-| Zollikon-Zumikon<sup>[^30]</sup> | Zollikon, Zumikon |
+| Zell<sup>[^31]</sup> | Illnau-Effretikon (Gemeindeteil Kyburg), Schlatt, Weisslingen, Zell |
+| Zollikon-Zumikon<sup>[^36]</sup> | Zollikon, Zumikon |
 | Zürich-Allerheiligen | Zürich (Teile der Quartiere Affoltern, Seebach, Oerlikon und Unterstrass) |
 | Zürich-Bruder Klaus | Zürich (Teile der Quartiere Oberstrass und Unterstrass) |
 | Zürich-Dreikönigen | Zürich (Quartier Enge) |
@@ -741,30 +841,37 @@ Auf Zweckverbände von Kirchgemeinden mit einheitlichem Steuerfuss und zentralem
 [^1]: OS 64, 790.
 [^2]: ABl 2009, 1384.
 [^3]: LS 180.1.
-[^4]: LS 101.
-[^5]: LS 161.
-[^6]: Eingefügt durch B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
-[^7]: Fassung gemäss B vom 12. April 2018 (OS 73, 427; ABl 2018-06-08). In Kraft seit 1. Januar 2019.
-[^8]: LS 182.25.
-[^9]: Fassung gemäss B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
-[^10]: Aufgehoben durch B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
-[^11]: LS 175.2.
-[^12]: LS 182.60.
-[^13]: Eingefügt durch B vom 4. Dezember 2014 (OS 70, 261). In Kraft seit 1. November 2015.
-[^14]: Vom Regierungsrat genehmigt am 25. November 2009.
-[^15]: Inkrafttreten: 1. Januar 2010 (OS 63, 152).
-[^16]: Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober 2012.
-[^17]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
-[^18]: Fassung gemäss B vom 28. November 2022 (ABl 2022-12-09). In Kraft seit 1. Januar 2023.
-[^19]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
-[^20]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
-[^21]: Fassung gemäss B vom 6. Dezember 2012 (OS 68, 207). In Kraft seit 1. Juni 2013.
-[^22]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 457; ABl 2016-06-10). In Kraft seit 1. Januar 2017.
-[^23]: Fassung gemäss B vom 27. August 2018 (OS 73, 434; ABl 2018-09-14). In Kraft seit 1. Oktober 2018.
-[^24]: Die Kirchgemeinde Hirzel-Schönenberg-Hütten wurde nach dem Zusammenschluss der Politischen Gemeinden Horgen bzw. Wädenswil auf den 1. Januar 2020 aufgelöst und der entsprechenden Kirchgemeinde zugeordnet (OS 74, 565; ABl 2019-10-11). In Kraft seit 1. Januar 2020.
-[^25]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 455; ABl 2016-06-10). In Kraft seit 26. Oktober 2016.
-[^26]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
-[^27]: Fassung gemäss B vom 5. November 2015 (OS 71, 116). In Kraft seit 1. Juli 2016.
-[^28]: Fassung gemäss B vom 17. Juni 2021 (ABl 2021-07-02). In Kraft seit 2. Juli 2021.
-[^29]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
-[^30]: Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober 2012.
+[^4]: Fassung gemäss B vom 1. Dezember 2022 (OS 78, 427; ABl 2022-12-16). In Kraft seit 1. Januar 2024.
+[^5]: LS 101.
+[^6]: Eingefügt durch B vom 1. Dezember 2022 (OS 78, 427; ABl 2022-12-16). In Kraft seit 1. Januar 2024.
+[^7]: LS 170.4.
+[^8]: LS 161.
+[^9]: Eingefügt durch B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
+[^10]: Fassung gemäss B vom 12. April 2018 (OS 73, 427; ABl 2018-06-08). In Kraft seit 1. Januar 2019.
+[^11]: LS 182.25.
+[^12]: LS 182.22.
+[^13]: LS 182.60.
+[^14]: LS 182.63.
+[^15]: Fassung gemäss B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
+[^16]: LS 175.2.
+[^17]: Aufgehoben durch B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
+[^18]: LS 182.26.
+[^19]: Aufgehoben durch B vom 1. Dezember 2022 (OS 78, 427; ABl 2022-12-16). In Kraft seit 1. Januar 2024.
+[^20]: Vom Regierungsrat genehmigt am 25. November 2009.
+[^21]: Inkrafttreten: 1. Januar 2010 (OS 63, 152).
+[^22]: Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober 2012.
+[^23]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
+[^24]: Fassung gemäss B vom 28. November 2022 (ABl 2022-12-09). In Kraft seit 1. Januar 2023.
+[^25]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
+[^26]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
+[^27]: Fassung gemäss B vom 6. Dezember 2012 (OS 68, 207). In Kraft seit 1. Juni 2013.
+[^28]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 457; ABl 2016-06-10). In Kraft seit 1. Januar 2017.
+[^29]: Fassung gemäss B vom 27. August 2018 (OS 73, 434; ABl 2018-09-14). In Kraft seit 1. Oktober 2018.
+[^30]: Die Kirchgemeinde Hirzel-Schönenberg-Hütten wurde nach dem Zusammenschluss der Politischen Gemeinden Horgen bzw. Wädenswil auf den 1. Januar 2020 aufgelöst und der entsprechenden Kirchgemeinde zugeordnet (OS 74, 565; ABl 2019-10-11). In Kraft seit 1. Januar 2020.
+[^31]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 455; ABl 2016-06-10). In Kraft seit 26. Oktober 2016.
+[^32]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+[^33]: Fassung gemäss B vom 5. November 2015 (OS 71, 116). In Kraft seit 1. Juli 2016.
+[^34]: Fassung gemäss B vom 17. Juni 2021 (ABl 2021-07-02). In Kraft seit 2. Juli 2021.
+[^35]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
+[^36]: Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober 2012.
+[^37]: Eingefügt durch B vom 4. Dezember 2014 (OS 70, 261). In Kraft seit 1. November 2015.
