@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.211"
 title: "Sozialhilfe- und Präventionsverordnung"
 lang: "de"
-version: "2023-05-01"
-source: "https://www.lexfind.ch/tolv/230103/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233164/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/49"
 format: "pdf"
 ---
@@ -12,14 +12,14 @@ format: "pdf"
 851.211
 
 Sozialhilfe- und Präventionsverordnung (SPV)
-Vom 28. August 2002 (Stand 1. Mai 2023)
+Vom 28. August 2002 (Stand 1. Januar 2024)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 10, 11 Abs. 2, 17 Abs. 2, 18 Abs. 1 bis und 4, 19 Abs. 1 und 5, 19b
-Abs. 1, 20 Abs. 2, 24, 27 Abs. 1 lit. d, 31 Abs. 3, 33 lit. d, 41b, 51 Abs. 4 und 63 des
-Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und
-Präventionsgesetz, SPG) vom 6. März 2001 1) und § 13 Abs. 2 des Gesetzes über die
-Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985 2), *
+gestützt auf die §§ 10, 11 Abs. 2, 17 Abs. 2, 18 Abs. 1bis und 4, 19b Abs. 1, 19c Abs. 2,
+19d Abs. 1, 19e Abs. 1, 20 Abs. 2, 24, 27 Abs. 1 lit. d, 31 Abs. 3 lit. b, 31 Abs. 3 bis,
+33 lit. d, 41b, 47 Abs. 3bis, 51 Abs. 4 und 5 sowie § 63 des Gesetzes über die öffentliche
+Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom
+6. März 2001 1) und § 13 Abs. 2 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985 2), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -181,7 +181,8 @@ Vermögensfreigrenzen überschreiten. *
 pro Unterstützungseinheit gemäss § 32 Abs. 3. *
 § 12
 
-Personen in gleicher Wohn- und Lebensgemeinschaft; eheähnliche Beziehung
+Personen in gleicher Wohn- und Lebensgemeinschaft; eheähnliche
+Beziehung
 1 Einer unterstützten Person, die in einer stabilen, eheähnlichen Beziehung lebt, werden die finanziellen Mittel der Partnerin oder des Partners ganz oder teilweise angerechnet, sofern nicht glaubhaft gemacht werden kann, dass die Beziehung keinen eheähnlichen Charakter aufweist. Beim Umfang der anzurechnenden finanziellen Mittel
 ist den konkreten Umständen, insbesondere bestehenden Verpflichtungen, angemessen Rechnung zu tragen.
 
@@ -457,6 +458,134 @@ SR 142.31
 
 hebungen des Bundesamtes für Migration notwendigen Daten zu erheben und dorthin
 weiterzuleiten. Sie können gestützt auf die Daten Auswertungen zum Zweck der Planung und Prüfung ihrer Tätigkeiten vornehmen. *
+§ 19f * Observation; Anordnung (§ 19c SPG)
+1 Die Anordnung einer Observation erfolgt schriftlich.
+2 Sie hält die im betroffenen Einzelfall vorliegenden konkreten Anhaltspunkte gemäss
+§ 19c Abs. 1 lit. a SPG fest und führt aus, ob die Voraussetzung gemäss § 19c Abs. 1
+lit. b SPG im konkreten Einzelfall erfüllt ist.
+§ 19g * Eignung der durchführenden Person (§ 19c SPG)
+1 Die für die Durchführung der Observation zuständige Person ist geeignet, wenn sie
+a)
+die persönlichen und fachlichen Anforderungen gemäss Absatz 2 und 3 erfüllt,
+oder
+b)
+über die Bewilligung des Bundesamts für Sozialversicherungen (BSV) gemäss
+Art. 7a ff. der Verordnung über den Allgemeinen Teil des Sozialversicherungsrechts (ATSV) vom 11. September 2002 1) zur Durchführung von Observationen verfügt und Absatz 4 erfüllt.
+2 Die persönlichen Anforderungen sind erfüllt, wenn
+a)
+im Privatauszug der durchführenden Person gemäss Art. 41 des Bundesgesetzes
+über das Strafregister-Informationssystem VOSTRA (Strafregistergesetz,
+StReG) vom 17. Juni 2016 2) kein Delikt aufgeführt ist, das einen Bezug zur
+Tätigkeit (Durchführung der Observation) erkennen lässt; die durchführende
+Person weist dies mit Vorlage des Privatauszugs nach, und
+b)
+gegen die durchführende Person keine hängigen Strafverfahren und keine hängigen oder in den letzten zehn Jahren abgeschlossenen Zivilverfahren wegen
+einer Persönlichkeitsverletzung gemäss den Art. 28–28b des schweizerischen
+Zivilgesetzbuchs vom 10. Dezember 1907 3) vorliegen, die einen Bezug zur Tätigkeit (Durchführung der Observation) erkennen lassen und die Gewähr für
+eine einwandfreie Ausübung dieser Tätigkeit und den guten Ruf beeinträchtigen können; die durchführende Person legt eine entsprechende schriftliche Erklärung vor, und
+c)
+gegen die durchführende Person keine Verlustscheine bestehen; die durchführende Person weist dies mit Registerauszügen des Betreibungs- und Konkursamts aller Wohnorte der letzten zehn Jahre nach.
+
+1)
+2)
+3)
+
+SR 830.11
+SR 330
+SR 210
+
+13
+
+851.211
+3 Die fachlichen Anforderungen sind mit Vorlage des entsprechenden Nachweises er-
+
+füllt, wenn die durchführende Person in Kenntnis über die Observationsbestimmungen des kantonalen Sozialhilferechts ist und
+a)
+eine polizeiliche Ausbildung oder eine andere gleichwertige Observationsausoder -weiterbildung erfolgreich absolviert hat und dabei auch die für die rechtskonforme Durchführung der Observation erforderlichen Rechtskenntnisse erworben hat, und
+b)
+in den letzten fünf Jahren mindestens zwölf sozialversicherungsrechtliche
+und/oder sozialhilferechtliche Observationen durchgeführt hat.
+4 Die Inhaberin oder der Inhaber der Bewilligung gemäss Absatz 1 lit. b ist in Kenntnis
+über die Observationsbestimmungen des kantonalen Sozialhilferechts. Zudem bestätigt die Inhaberin oder der Inhaber, dass bezüglich der eigenen Bewilligung kein Verfahren gemäss Art. 7e ATSV (Meldung wesentlicher Änderungen und Bewilligungsentzug) hängig ist.
+5 Die Sozialbehörde stellt sicher, dass die durchführende Person die Anforderungen
+in persönlicher und fachlicher Hinsicht erfüllt. Dies gilt auch für den Fall, dass sie
+geeignete Dritte mit der Observation beauftragt.
+§ 19h * Ort der Observation (§ 19c SPG)
+1 Als allgemein zugänglicher Ort gilt öffentlicher oder privater Grund und Boden, bei
+dem in der Regel geduldet wird, dass die Allgemeinheit ihn betritt.
+2 Ein Ort gilt als nicht von einem allgemein zugänglichen Ort aus frei einsehbar, wenn
+er zur geschützten Privatsphäre der zu observierenden Person gehört, insbesondere
+a)
+das Innere eines Wohnhauses, einschliesslich die von aussen durch ein Fenster
+einsehbaren Räume,
+b)
+unmittelbar zu einem Haus gehörende umfriedete Plätze, Höfe und Gärten, die
+üblicherweise Blicken von aussen entzogen sind.
+§ 19i * Mittel der Observation (§ 19c SPG)
+1 Für Bildaufzeichnungen dürfen keine Instrumente eingesetzt werden, die das natürliche menschliche Wahrnehmungsvermögen wesentlich erweitern, namentlich keine
+Nachtsichtgeräte.
+2 Für Tonaufzeichnungen dürfen keine Instrumente eingesetzt werden, die das natürliche menschliche Hörvermögen erweitern, namentlich keine Wanzen, Richtmikrofone und Tonverstärkungsgeräte.
+3 Tonaufzeichnungen des nicht öffentlich gesprochenen Wortes dürfen nicht verwertet werden; sind diese Aufzeichnungen in Bildaufzeichnungen enthalten, sind die
+Bildaufzeichnungen ohne die Tonaufzeichnungen dennoch verwertbar.
+4 Der Einsatz von Fluggeräten wie zum Beispiel Drohnen ist nicht erlaubt.
+
+14
+
+851.211
+§ 19j * Verlängerung der Observationsdauer (§ 19c SPG)
+1 Soll die Observationsdauer verlängert werden, reicht die Gemeinde beim Kantonalen Sozialdienst ein Gesuch ein mit Antrag auf Genehmigung der Verlängerung samt
+a)
+Angaben zu der von der Observation betroffenen Person,
+b)
+erfolgter schriftlicher Anordnung gemäss § 19f Abs. 1,
+c)
+Angaben zu der durchführenden Person der bereits erfolgten und der künftigen
+Observation sowie der Eignung der Person,
+d)
+Angaben zum Ort der bereits erfolgten Observation,
+e)
+Angaben zu den bereits eingesetzten Mitteln der Observation,
+f)
+Angabe der Anzahl Verlängerungstage und
+g)
+Begründung, weshalb die Observation zu verlängern ist.
+2 Das vollständige Gesuch hat spätestens fünf Arbeitstage vor Ablauf der 30-tägigen
+Observationsdauer beim Kantonalen Sozialdienst einzutreffen. Auf verspätet oder unvollständig eingereichte Gesuche wird nicht eingetreten.
+3 Der Kantonale Sozialdienst genehmigt die Verlängerung, wenn die bereits erfolgte
+und die künftige Observation die Zulässigkeitsvoraussetzungen erfüllen und die Begründung gemäss Absatz 1 lit. g die Verlängerung rechtfertigt.
+4 Er kann weniger als die beantragten Verlängerungstage genehmigen.
+§ 19k * Mitteilung an betroffene Person (§ 19c SPG)
+1 Die Mitteilung an die betroffene Person gemäss § 19c Abs. 7 SPG erfolgt innerhalb
+von 30 Tagen nach Abschluss der durchgeführten Observation.
+§ 19l * Aufbewahrung und Vernichtung des Observationsmaterials (§ 19d SPG)
+1 Sind im Observationsmaterial Personendaten unbeteiligter Dritter erfasst, sind diese
+zu löschen oder zu anonymisieren.
+2 Das Observationsmaterial ist innerhalb von 100 Tagen nach Rechtskraft des Entscheids (§ 19c Abs. 6 SPG) beziehungsweise nach Versand der schriftlichen Mitteilung (§ 19c Abs. 7 SPG) zu löschen, soweit es nicht weiterhin für ein Verwaltungs-,
+Straf- oder Zivilverfahren benötigt wird.
+§ 19m * Berichterstattung (§ 19e SPG)
+1 Die schriftliche Berichterstattung erfolgt jährlich und ist jeweils elektronisch bis
+zum 31. März des Folgejahres einzureichen. Der Kantonale Sozialdienst stellt den
+Gemeinden ein entsprechendes Formular zur Verfügung.
+2
+Sie enthält folgende Angaben:
+a)
+Anzahl der angeordneten Observationen,
+b)
+Anzahl der durchgeführten Observationen,
+c)
+Grund, eingesetzte Mittel, Dauer und allfällige Verlängerung jeder durchgeführten Observation sowie die dabei gemachten Feststellungen und die getroffenen Konsequenzen für die Sozialhilfeleistungen,
+
+15
+
+851.211
+d)
+e)
+f)
+
+für jede durchgeführte Observation Name der Dritten, sofern diese von der Gemeinde für die Durchführung beauftragt wurden,
+erhobene Rechtsmittel gegen die Observation, Stand und, sofern bereits bekannt, Ausgang des Verfahrens und
+für jede durchgeführte Observation die Kosten der Observation sowie die Einsparungen bei den Sozialhilfeleistungen, welche die Gemeinde aufgrund der
+Observation erzielt hat.
 
 3. Rückerstattung
 § 20
@@ -475,7 +604,7 @@ des doppelten Grundbedarfs für den Lebensunterhalt, der effektiven Wohnkosten u
 Schuldzinsen und Schuldentilgung sowie weitere begründete Auslagen nach effektivem Aufwand.
 b) * Die Rückzahlungen aus Einkommen sind auf eine zumutbare Dauer zu begrenzen.
 
-13
+16
 
 851.211
 4 Zu den rückerstattungspflichtigen Leistungen und Personen gelten folgende Aus-
@@ -505,7 +634,7 @@ Arbeits- und Beschäftigungsprogrammen, regelmässige Einsätze in der Freiwilli
 3 Die Integrationszulage wird nach Massgabe des Arbeitspensums gewährt. Bei einer
 Vollzeitbeschäftigung beträgt sie Fr. 200.– pro Monat.
 
-14
+17
 
 851.211
 § 20c * Obergrenze der kumulierten Integrationszulagen und Einkommensfreibeträge
@@ -542,9 +671,9 @@ vorhanden ist.
 
 1)
 
-SAR 837.200
+18
 
-15
+SAR 837.200
 
 851.211
 § 23
@@ -580,20 +709,35 @@ Information (§ 29 SPG)
 1 Der Kantonale Sozialdienst stellt den Gemeinden das für die generelle und individuelle Information zweckdienliche Informationsmaterial zur Verfügung.
 
 4.3. Inkassohilfe
+§ 25a * Notwendige Fachkenntnisse (§ 31 SPG)
+1 Fachkenntnisse gemäss § 31 Abs. 2bis und 2ter lit. a SPG liegen namentlich vor, wenn
+die Inkassohilfe leistende Person
+a)
+eine Aus- oder Weiterbildung im Bereich Inkassohilfe absolviert hat oder berufsbegleitend absolviert, oder
+b)
+seit mindestens zwei Jahren mit einem Pensum von mindestens 50 Stellenprozent im Bereich Inkassohilfe tätig ist, oder
+c)
+über eine gleichwertige Qualifikation verfügt.
+
+19
+
+851.211
 § 26
-Kostenbeteiligung und Gebühr (§ 31 SPG)
-1 Gute finanzielle Verhältnisse liegen vor, wenn die zur Bevorschussung von Unterhaltsbeiträgen berechtigenden Grenzbeträge gemäss § 27 dieser Verordnung überschritten werden in Bezug auf *
+
+Erforderliche Mittel für Kostenbeteiligung und Kostentragung
+(§ 31 SPG) *
+1 Die erforderlichen Mittel gemäss § 31 Abs. 3 lit. b und Abs. 3 bis SPG liegen vor,
+wenn die Grenzbeträge gemäss § 27 überschritten werden in Bezug auf *
 a)
 das Reinvermögen,
 b)
 die Einkünfte um 20 %.
-2 Die Gebühr beträgt Fr. 800.– für das ganze Jahr. Ist der Aufwand im Einzelfall nur
-geringfügig, kann die Gebühr angemessen reduziert werden. *
+1bis Die Grenzbeträge gemäss § 27 sind sinngemäss auf alle unterhaltsberechtigten
+Personen anwendbar. Im Übrigen gilt Absatz 1. *
+2 Die Kostenbeteiligung gemäss § 31 Abs. 3 lit. b SPG beträgt Fr. 800.– für das ganze
+Jahr. Ist der Bearbeitungsaufwand im Einzelfall nur geringfügig, kann die Kostenbeteiligung angemessen reduziert werden. *
 3…*
 
-16
-
-851.211
 4.4. Bevorschussung von Unterhaltsbeiträgen für Kinder
 § 27
 Anspruchsberechtigung; Grenzbeträge (§ 33 SPG) *
@@ -605,7 +749,20 @@ a) * …
 b) * …
 c) * …
 d) * …
-1bis Bei der Berechnung der Grenzbeträge ist von folgenden Referenzbeträgen auszugehen (Indexstand September 2018 von 101,9 Punkten; Basis Dezember 2015 =
+
+1)
+
+20
+
+Die aktuellen Grenzbeträge sind im Handbuch Soziales einsehbar
+https://www.ag.ch/alimentenbevorschussung/anspruchsvoraussetzungen.
+
+unter
+
+851.211
+1bis Bei der Berechnung der Grenzbeträge ist von folgenden Referenzbeträgen auszu-
+
+gehen (Indexstand September 2018 von 101,9 Punkten; Basis Dezember 2015 =
 100,0 Punkte): *
 a)
 Beim nicht unterhaltsbeitragspflichtigen, alleinstehenden Elternteil:
@@ -627,38 +784,23 @@ Voraussichtliche Jahreseinkünfte: Fr. 53'500.– zuzüglich Fr. 10'100.– für
 jedes unterhaltsberechtigte Kind, Fr. 10'100.– für jedes Kind des Eheteils
 beziehungsweise der Partnerin oder des Partners, wenn es unter deren
 oder dessen Obhut steht, oder bei geleisteten Unterhaltszahlungen.
-
-1)
-
-Die aktuellen Grenzbeträge sind im Handbuch Soziales einsehbar
-https://www.ag.ch/alimentenbevorschussung/anspruchsvoraussetzungen.
-
-unter
-
-17
-
-851.211
 c)
-
 Beim nicht unterhaltsbeitragspflichtigen, in Wohn- und Wirtschaftsgemeinschaft lebenden Elternteil:
 1.
 Reinvermögen: Fr. 34'500.– zuzüglich Fr. 6'900.– für jedes unterhaltsberechtigte Kind,
 2.
 Voraussichtliche Jahreseinkünfte: Fr. 30'300.– zuzüglich Fr. 10'100.– für
 jedes unterhaltsberechtigte Kind.
+d)
 Beim minderjährigen Kind, wenn es nicht im Haushalt des obhutsberechtigten
 Elternteils wohnt, sowie beim volljährigen Kind, wenn es nicht bei einem Elternteil wohnt:
 1.
 Reinvermögen: Fr. 13'800.–,
 2.
 Voraussichtliche Jahreseinkünfte: Fr. 15'100.–.
-
-d)
-
 2…*
 3…*
 4 Zu den Jahreseinkünften gehört das Erwerbseinkommen unter Berücksichtigung der
-
 folgenden Beträge: *
 a) * zuzüglich Familienzulagen,
 b) * zuzüglich Leistungen von privaten und öffentlich-rechtlichen Versicherungen
@@ -667,7 +809,13 @@ Partner gemäss § 12 Abs. 2 und des Kindes,
 c) * zuzüglich Vermögenserträge,
 d) * zuzüglich erhältliche familienrechtliche Unterhaltsbeiträge ohne die Kinderunterhaltsbeiträge, um deren Bevorschussung nachgesucht wird,
 e) * abzüglich Berufsauslagen,
-f) * abzüglich Ausgaben für die ausgewiesene und notwendige familienergänzende
+
+21
+
+851.211
+f) *
+
+abzüglich Ausgaben für die ausgewiesene und notwendige familienergänzende
 Kinderbetreuung unter Anrechnung der Unterstützungsbeiträge gemäss dem
 Gesetz über die familienergänzende Kinderbetreuung (Kinderbetreuungsgesetz, KiBeG) vom 12. Januar 2016 1),
 g) * abzüglich Einkommensfreibetrag nach Massgabe des Arbeitspensums. Bei einer Vollzeitbeschäftigung beträgt dieser Fr. 300.– pro Monat,
@@ -676,18 +824,11 @@ h) * abzüglich geleisteter Sozialversicherungsbeiträge sowie Prämien der obli
 gemäss SPG, freiwillige Zuwendungen Dritter, Stipendien, Prämienverbilligungen
 und Ergänzungsleistungen. *
 5 Ist das Kind in einem Heim, einer Anstalt oder einer Pflegefamilie untergebracht,
-erfolgt die Bevorschussung innerhalb der in den Absätzen 1 und 1bis festgelegten
+erfolgt die Bevorschussung innerhalb der in den Absätzen 1 und 1 bis festgelegten
 Grenzen nur bis zum Betrag, der zur Deckung des Kostgeldes einschliesslich der erforderlichen Nebenauslagen notwendig ist. *
 6 Auf volljährige Kinder bis zum vollendeten 20. Altersjahr, die im Haushalt des nicht
 unterhaltsbeitragspflichtigen Elternteils leben, finden die Absätze 1 und 1 bis lit. a, b
 oder c Anwendung. *
-1)
-
-18
-
-SAR 815.300
-
-851.211
 § 28
 Höhe der Bevorschussung (§ 35 SPG)
 1 Übersteigen die Jahreseinkünfte zuzüglich die aus einem Rechtstitel zu bevorschussenden Unterhaltsbeiträge den gemäss § 27 Abs. 1 dieser Verordnung massgebenden Grenzbetrag, so entspricht die Bevorschussung der Differenz zwischen dem
@@ -700,8 +841,7 @@ Dem Gesuch sind zwingend beizulegen:
 a)
 der Rechtstitel mit einer Vollstreckbarkeitsbescheinigung der zuständigen
 Stelle;
-b)
-eine auf Kosten der gesuchstellenden Person beglaubigte Übersetzung des ausländischen Rechtstitels;
+b) * …
 c)
 eine Aufstellung über die ausstehenden Unterhaltsbeiträge;
 d)
@@ -709,7 +849,16 @@ Unterlagen über die Einkommens- und Vermögensverhältnisse;
 e)
 die Adresse des unterhaltsbeitragspflichtigen Elternteils, sofern diese bekannt
 ist.
+
+1)
+
+22
+
+SAR 815.300
+
+851.211
 2 Das Gesuch um Bevorschussung von Unterhaltsbeiträgen ist durch die gesetzliche
+
 Vertretung beziehungsweise das volljährige Kind zu stellen. *
 3 Die Gemeinde teilt dem unterhaltsbeitragspflichtigen Elternteil schriftlich den Übergang des Forderungsrechts auf die Gemeinde mit und hält ihn zur Zahlung der bevorschussten Unterhaltsbeiträge an die Gemeinde an.
 4 Die Auszahlung der Bevorschussung erfolgt an die gesetzliche Vertretung beziehungsweise das volljährige Kind. Bei Vorliegen besonderer Umstände kann die Auszahlung ausnahmsweise direkt an das minderjährige Kind oder an Dritte erfolgen. *
@@ -723,10 +872,6 @@ Beschäftigungsprogramme (§ 41 SPG)
 dass es die Lebensqualität durch eine geordnete Tagesstruktur verbessert und ein erwünschtes soziales Verhalten unterstützt. Soweit möglich ist eine erneute berufliche
 Eingliederung anzustreben.
 2…*
-
-19
-
-851.211
 § 30a * Einarbeitungszuschüsse; Dauer und Höhe, Modalitäten (§ 41b SPG)
 1 Einarbeitungszuschüsse werden für längstens sechs Monate ausgerichtet, in begründeten Ausnahmefällen für längstens zwölf Monate.
 2 Die Einarbeitungszuschüsse betragen für den 1. und 2. Monat maximal 60 %, für
@@ -737,8 +882,12 @@ zusammen mit einer Bestätigung des Arbeitgebers vor Antritt des Arbeitsverhält
 5 Einarbeitungszuschüsse werden an Arbeitgebende ausbezahlt. Diese entrichten den
 Arbeitnehmenden von Anfang an einen branchen- und marktüblichen Lohn. Einarbeitungszuschüsse werden nur für unbefristet abgeschlossene Arbeitsverträge gewährt.
 6…*
-7…*
+7
+…*
 
+23
+
+851.211
 5. Behörden
 § 31
 Auskunft und Aktenherausgabe (§ 46 SPG)
@@ -756,22 +905,22 @@ c) * im Rahmen des Aussendiensts die Sachverhaltsabklärung vor Ort bei Sozialhi
 3 Der Kantonale Sozialdienst schliesst mit der Gemeinde, welche einen entsprechenden Auftrag erteilt, eine Leistungsvereinbarung gegen kostendeckende Entschädigung
 ab.
 
-20
-
-851.211
 6. Kostentragung und Kostenteilung
 § 32
 Definitionen (§ 47 SPG) *
 1 Als Fall gemäss § 47 Abs. 3 SPG (kostenintensiver Sozialhilfefall) gilt die Ausrichtung von Leistungen gemäss § 47 Abs. 1 lit. a, b und e SPG an eine Person beziehungsweise eine Unterstützungseinheit innerhalb eines Kalenderjahres. *
 2 Als Nettokosten gemäss § 47 Abs. 3 SPG gelten die innerhalb eines Kalenderjahres
-ausgerichteten Leistungen gemäss § 47 Abs. 1 lit. a, b und e SPG abzüglich der im
-gleichen Zeitraum eingegangenen Zahlungen, insbesondere Rückerstattungen, Rückzahlungen oder Kostenersatz. *
+ausgerichteten Leistungen gemäss § 47 Abs. 1 lit. a, b und e SPG abzüglich der dieselben Leistungen betreffenden Einnahmen, insbesondere Rückerstattungen, Rückzahlungen oder Kostenersatz. Massgebend für die Zuordnung von erbrachten Leistungen zu einem Kalenderjahr ist deren Fälligkeit. *
 3 Als Unterstützungseinheit gelten Einzelpersonen, Ehepaare sowie Familien im gleichen Haushalt. In Bezug auf einen kostenintensiven Sozialhilfefall gemäss Absatz 1
 sind Eltern und deren fremdplatzierte minderjährige Kinder einer Unterstützungseinheit gleichgestellt, sofern deren Unterstützungswohnsitze in derselben Gemeinde liegen. Nicht zur Unterstützungseinheit gehören insbesondere volljährige Kinder mit eigenem Unterstützungsbudget, Personen in einer Wohn- und Lebensgemeinschaft sowie Einzelpersonen im Haushalt einer Unterstützungseinheit. *
+
+24
+
+851.211
 § 33
 Kostenintensive Sozialhilfefälle; Verfahren *
-1 Die Gemeinde meldet Fälle gemäss § 47 Abs. 3 SPG spätestens bis zum 31. März
-des Folgejahres dem Kantonalen Sozialdienst auf dem von diesem zur Verfügung gestellten Formular. *
+1 Die Gemeinde meldet Fälle unter Angabe der Nettokosten gemäss § 32 Abs. 2 spätestens bis zum 31. März des Folgejahres dem Kantonalen Sozialdienst auf dem von
+diesem zur Verfügung gestellten Formular. *
 2 Die Gemeinde meldet nachträgliche Rückerstattungen gemäss § 47 Abs. 4 SPG umgehend, jedoch spätestens bis zum 31. März des Folgejahres, dem Kantonalen Sozialdienst auf dem von diesem zur Verfügung gestellten Formular. *
 3 Der Kantonale Sozialdienst überprüft die Angaben und verifiziert sie gegebenenfalls. Er kann die abrechnungsrelevante Fallführung kontrollieren. *
 4 Der Kantonale Sozialdienst berechnet aufgrund der gemeldeten Fälle den Finanzierungsanteil der einzelnen Gemeinden und stellt ihnen diesen in Rechnung. Er leitet
@@ -780,23 +929,19 @@ SPG weiter. *
 5…*
 § 34
 Kostentragung durch den Kanton; Verfahren (§ 51 SPG)
-1
-Für Flüchtlinge gilt § 47 Abs. 2 SPG sinngemäss, solange der Bund dem Kanton
-Abgeltungen leistet. *
-2 Für die vom Kanton gemäss § 51 Abs. 1 lit. b, c und d SPG voll zu vergütenden
-Sozialhilfekosten stellen die Gemeinden dem Kantonalen Sozialdienst vierteljährlich
-innert 60 Tagen nach Quartalsende Rechnung. *
-
-21
-
-851.211
-3 Die Gemeinde ist verpflichtet, jene Fälle, in denen der Kanton die Kosten trägt, dem
-
-Kantonalen Sozialdienst umgehend zu melden. Dieser stellt für die Meldung ein entsprechendes Formular zur Verfügung. Meldepflichtig sind insbesondere geleistete
-Unterstützungen an:
-a)
-Personen ohne Unterstützungswohnsitz;
-b) * Personen, die in den Anwendungsbereich internationaler Abkommen fallen.
+1 Für Flüchtlinge gelten die §§ 47 Abs. 2 und 51 Abs. 5 SPG sinngemäss, solange der
+Bund dem Kanton Abgeltungen leistet. *
+2 Die Gemeinde stellt dem Kantonalen Sozialdienst für Flüchtlinge sowie für die vom
+Kanton gemäss § 51 Abs. 1 lit. b, c und d SPG voll zu vergütenden Sozialhilfekosten
+innert drei Monaten nach Quartalsende Rechnung. Massgebend für die Zuordnung der
+erbrachten Leistungen zu einem Quartal ist deren Fälligkeit. *
+2bis
+In Fällen, in denen der Anspruch auf Kostenersatz noch nicht feststeht, beginnt die
+Verwirkungsfrist gemäss Absatz 2 erst mit Vorliegen eines vollstreckbaren Entscheids zu laufen. Dies gilt insbesondere bei ungeklärtem Unterstützungswohnsitz
+oder ungeklärtem aufenthaltsrechtlichen Status der betroffenen Person. *
+2ter In Fällen, in denen eine sozialhilfebeziehende Person gemäss Absatz 2 eine Rechnung erst nach Eintritt der Fälligkeit bei der Gemeinde einreicht, ist das Zahlungsdatum der Gemeinde massgebend für die Zuordnung der erbrachten Leistung zu einem
+Quartal. *
+3…*
 § 35 *
 
 …*
@@ -808,7 +953,12 @@ Beiträge an Institutionen der Sozialhilfe und der sozialen Prävention
 (§ 54 SPG)
 1 Betriebsbeiträge des Kantons an ambulante private Institutionen der Sozialhilfe und
 der sozialen Prävention erfolgen subsidiär.
+
+25
+
+851.211
 2 Beiträge können gewährt werden, wenn
+
 a)
 ein öffentliches Interesse und Bedürfnis nachgewiesen sind,
 b) * …
@@ -837,10 +987,6 @@ c) * Streitigkeiten zwischen Gemeinden beziehungsweise einer Gemeinde und dem
 Kantonalen Sozialdienst im Bereich der kostenintensiven Sozialhilfefälle gemäss § 47 Abs. 3 SPG;
 d) * Streitigkeiten zwischen Gemeinden im Bereich des Kostenersatzes gemäss § 53
 SPG;
-
-22
-
-851.211
 e)
 Streitigkeiten zwischen Kanton und Gemeinde im Bereich des Kostenersatzes;
 f)
@@ -857,30 +1003,21 @@ Mitteilungspflicht (§ 58 SPG) *
 1…*
 2 Das Verwaltungsgericht und der Regierungsrat übermitteln dem Departement Gesundheit und Soziales und dem Kantonalen Sozialdienst je eine Ausfertigung ihrer
 Entscheide, die gestützt auf die Bestimmungen des SPG und der SPV ergehen. *
+26
 
+851.211
 9. Übergangs- und Schlussbestimmungen
-§ 41
-Übergangsrecht (§ 60 SPG)
-1 Die Geltendmachung von Ansprüchen auf Rückerstattung, Unterhalt und Verwandtenunterstützung im Sinne von § 60 Absatz 4 SPG richtet sich materiell nach den §§ 7
-beziehungsweise 20 ff. SPG. Die Zuständigkeit liegt beim Kantonalen Sozialdienst.
-Die Gemeinde, welche Zahlungen erhält, auf die der Kanton Anspruch hat, meldet
-diese dem Kanton.
-2 Nach Ablauf der Übergangsfrist von 5 Jahren übergibt der Kantonale Sozialdienst
-die Akten der jeweils zuständigen Gemeinde. Verfahren, in denen der Kantonale Sozialdienst im Zeitpunkt des Übergangs bereits verfügt hat beziehungsweise die prozessual rechtshängig, aber noch nicht rechtskräftig sind, werden vom Kantonalen Sozialdienst zu Ende betreut.
-§ 41a * Übergangsrecht der Änderung vom 4. August 2004
-1 Die §§ 19a–19e gelten auch für die Nothilfe an Personen, auf deren Asylgesuch vor
-dem Inkrafttreten dieser Bestimmungen nicht eingetreten wurde.
+§ 41 *
+
+…
+
+§ 41a * …
 § 41b * Übergangsrecht der Änderung vom 4. November 2015
 1 Die im Zeitpunkt des Inkrafttretens der Änderung vom 4. November 2015 in einer
 Gemeinde untergebrachten Personen bleiben weiterhin in deren Zuständigkeit, auch
 wenn die Gemeinde damit mehr Personen unterbringt, als sie gemäss Aufnahmequote
 verpflichtet ist. In diesem Fall werden keine neuen Zuweisungen vorgenommen.
-
-23
-
-851.211
-§ 41c * Übergangsrecht der Änderung vom 26. Oktober 2016
-1 Die Gemeinden sind verpflichtet, die SKOS-Richtlinien in der Fassung vom 1. Januar 2017 ab 1. April 2017 anzuwenden.
+§ 41c * …
 § 42
 Aufhebung bisherigen Rechts (§ 61 SPG)
 1 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
@@ -894,6 +1031,21 @@ und die gesundheitliche Vorsorge für vorschulpflichtige Kinder (Säuglingsfürs
 Änderung bisherigen Rechts (§ 61 SPG)
 1 Die Verordnung über die Gebühren auf dem Gebiete des Gesundheits- und Zivilschutzwesens vom 10. Juni 1991 3) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
+
+1)
+
+2)
+3)
+
+AGS Bd. 11 S. 29; Bd. 12 S. 16, 157; Bd. 13 S. 426; Bd. 14 S. 91, 219, 539, 662; 1996 S. 51,
+73; 1998 S. 367; 2000 S. 30, 314, 2002 S. 7 (SAR 851.111)
+AGS Bd. 3 S. 536, Bd. 5 S. 332; Bd. 6 S. 315. 697; Bd. 7 S. 401
+AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999 S. 381, 2002
+S. 70 (SAR 301.151)
+
+27
+
+851.211
 § 44
 Publikation und Inkrafttreten
 1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar
@@ -907,18 +1059,7 @@ HASLER
 Staatsschreiber
 PFIRTER
 
-1)
-
-2)
-3)
-
-24
-
-AGS Bd. 11 S. 29; Bd. 12 S. 16, 157; Bd. 13 S. 426; Bd. 14 S. 91, 219, 539, 662; 1996 S. 51,
-73; 1998 S. 367; 2000 S. 30, 314, 2002 S. 7 (SAR 851.111)
-AGS Bd. 3 S. 536, Bd. 5 S. 332; Bd. 6 S. 315. 697; Bd. 7 S. 401
-AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999 S. 381, 2002 S.
-70 (SAR 301.151)
+28
 
 851.211
 Änderungstabelle - Nach Beschluss
@@ -1252,7 +1393,7 @@ AGS Fundstelle
 2011/3-36
 2011/3-36
 
-25
+29
 
 851.211
 Beschluss
@@ -1462,7 +1603,7 @@ Anhang 1
 § 32 Abs. 1
 § 32 Abs. 2
 
-26
+30
 
 Änderung
 geändert
@@ -1946,7 +2087,7 @@ AGS Fundstelle
 2022/12-10
 2022/12-10
 
-27
+31
 
 851.211
 Beschluss
@@ -2042,7 +2183,85 @@ Anhang 1
 § 2a Abs. 1
 Anhang 1
 
-28
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Ingress
+§ 19f
+§ 19g
+§ 19h
+§ 19i
+§ 19j
+§ 19k
+§ 19l
+§ 19m
+§ 25a
+§ 26
+§ 26 Abs. 1
+§ 26 Abs. 1bis
+§ 26 Abs. 2
+§ 29 Abs. 1, lit. b)
+§ 32 Abs. 2
+§ 33 Abs. 1
+§ 34 Abs. 1
+§ 34 Abs. 2
+§ 34 Abs. 2bis
+§ 34 Abs. 2ter
+§ 34 Abs. 3
+§ 41
+§ 41a
+§ 41c
+
+32
 
 Änderung
 eingefügt
@@ -2073,6 +2292,31 @@ geändert
 Name und Inhalt geändert
 geändert
 Name und Inhalt geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 2022/12-10
@@ -2103,10 +2347,36 @@ AGS Fundstelle
 2022/13-01
 2023/04-06
 2023/04-06
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
 
 851.211
 Änderungstabelle - Nach Paragraph
 Element
+Ingress
 Ingress
 Ingress
 Ingress
@@ -2170,12 +2440,12 @@ Ingress
 § 17f Abs. 2, lit. c)
 § 17f Abs. 2, lit. c), 1.
 § 17f Abs. 2, lit. c), 1.
-§ 17f Abs. 2, lit. c), 2.
 
 Beschluss
 07.05.2008
 25.05.2011
 04.11.2015
+18.10.2023
 21.05.2008
 22.06.2022
 15.02.2023
@@ -2236,12 +2506,12 @@ Beschluss
 12.05.2021
 08.11.2017
 12.05.2021
-08.11.2017
 
 Inkrafttreten
 01.07.2008
 01.07.2011
 01.01.2016
+01.01.2024
 01.01.2009
 01.01.2023
 01.05.2023
@@ -2302,9 +2572,9 @@ Inkrafttreten
 01.07.2021
 01.01.2018
 01.07.2021
-01.01.2018
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -2368,12 +2638,12 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
 
 AGS Fundstelle
 2008 S. 137
 2011/3-36
 2015/6-23
+2023/10-14
 2008 S. 470
 2022/13-01
 2023/04-06
@@ -2434,12 +2704,12 @@ AGS Fundstelle
 2021/07-09
 2017/9-26
 2021/07-09
-2017/9-26
 
-29
+33
 
 851.211
 Element
+§ 17f Abs. 2, lit. c), 2.
 § 17f Abs. 2, lit. c), 2.
 § 17f Abs. 2, lit. c), 3.
 § 17f Abs. 2, lit. c), 4.
@@ -2473,6 +2743,14 @@ Element
 § 19e Abs. 1
 § 19e Abs. 2
 § 19e Abs. 2
+§ 19f
+§ 19g
+§ 19h
+§ 19i
+§ 19j
+§ 19k
+§ 19l
+§ 19m
 § 20
 § 20 Abs. 2
 § 20 Abs. 2
@@ -2498,19 +2776,11 @@ Element
 § 21 Abs. 1ter
 § 21 Abs. 1quater
 § 21 Abs. 3
-§ 21 Abs. 4
-§ 21a
-§ 21b
-§ 21b
-§ 21b Abs. 1
-§ 22 Abs. 1bis
-§ 22 Abs. 1ter
-§ 22 Abs. 2
-§ 22 Abs. 2
 
-30
+34
 
 Beschluss
+08.11.2017
 12.05.2021
 08.11.2017
 08.11.2017
@@ -2544,6 +2814,14 @@ Beschluss
 11.05.2011
 07.05.2008
 11.05.2011
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
 22.06.2022
 26.11.2008
 21.06.2017
@@ -2569,17 +2847,9 @@ Beschluss
 22.11.2006
 22.11.2006
 26.05.2004
-26.05.2004
-22.11.2006
-26.05.2004
-19.10.2016
-30.05.2012
-18.05.2022
-18.05.2022
-26.11.2008
-18.05.2022
 
 Inkrafttreten
+01.01.2018
 01.07.2021
 01.01.2018
 01.01.2018
@@ -2613,6 +2883,14 @@ Inkrafttreten
 01.08.2011
 01.07.2008
 01.08.2011
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2023
 01.01.2009
 31.12.2017
@@ -2638,17 +2916,9 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.07.2004
-01.07.2004
-01.01.2007
-01.07.2004
-01.01.2017
-01.01.2013
-01.01.2023
-01.01.2023
-01.01.2009
-01.01.2023
 
 Änderung
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -2682,6 +2952,14 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 Titel geändert
 geändert
 geändert
@@ -2707,17 +2985,9 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
 
 AGS Fundstelle
+2017/9-26
 2021/07-09
 2017/9-26
 2017/9-26
@@ -2751,6 +3021,14 @@ AGS Fundstelle
 2011/3-28
 2008 S. 137
 2011/3-28
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
 2022/13-01
 2008 S. 572
 2017/9-08
@@ -2776,21 +3054,26 @@ AGS Fundstelle
 2006 S. 306
 2006 S. 306
 2004 S. 79
-2004 S. 79
-2006 S. 306
-2004 S. 79
-2016/7-25
-2012/6-07
-2022/12-10
-2022/12-10
-2008 S. 572
-2022/12-10
 
 851.211
 Element
+§ 21 Abs. 4
+§ 21a
+§ 21b
+§ 21b
+§ 21b Abs. 1
+§ 22 Abs. 1bis
+§ 22 Abs. 1ter
+§ 22 Abs. 2
+§ 22 Abs. 2
 § 22 Abs. 2bis
 § 22 Abs. 2ter
+§ 25a
+§ 26
 § 26 Abs. 1
+§ 26 Abs. 1
+§ 26 Abs. 1bis
+§ 26 Abs. 2
 § 26 Abs. 2
 § 26 Abs. 3
 § 27
@@ -2829,6 +3112,7 @@ Element
 § 27 Abs. 5
 § 27 Abs. 6
 § 27 Abs. 6
+§ 29 Abs. 1, lit. b)
 § 29 Abs. 2
 § 29 Abs. 4
 § 30 Abs. 2
@@ -2840,27 +3124,26 @@ Element
 § 31a
 § 31a Abs. 1, lit. c)
 § 32
-§ 32 Abs. 1
-§ 32 Abs. 1
-§ 32 Abs. 1
-§ 32 Abs. 2
-§ 32 Abs. 3
-§ 32 Abs. 3
-§ 33
-§ 33 Abs. 1
-§ 33 Abs. 2
-§ 33 Abs. 3
-§ 33 Abs. 4
-§ 33 Abs. 5
-§ 34 Abs. 1
-§ 34 Abs. 2
-§ 34 Abs. 3, lit. b)
 
 Beschluss
-18.05.2022
-18.05.2022
+26.05.2004
 22.11.2006
+26.05.2004
+19.10.2016
+30.05.2012
+18.05.2022
+18.05.2022
 26.11.2008
+18.05.2022
+18.05.2022
+18.05.2022
+18.10.2023
+18.10.2023
+22.11.2006
+18.10.2023
+18.10.2023
+26.11.2008
+18.10.2023
 18.05.2022
 22.11.2006
 26.11.2008
@@ -2898,6 +3181,7 @@ Beschluss
 18.05.2022
 30.05.2012
 18.05.2022
+18.10.2023
 30.05.2012
 30.05.2012
 22.06.2022
@@ -2909,27 +3193,26 @@ Beschluss
 25.05.2011
 16.11.2011
 21.06.2017
-30.05.2012
-21.06.2017
-22.06.2022
-21.06.2017
-21.06.2017
-22.06.2022
-21.06.2017
-21.06.2017
-21.06.2017
-21.06.2017
-21.06.2017
-21.06.2017
-07.05.2008
-21.06.2017
-18.10.2017
 
 Inkrafttreten
-01.01.2023
-01.01.2023
+01.07.2004
 01.01.2007
+01.07.2004
+01.01.2017
+01.01.2013
+01.01.2023
+01.01.2023
 01.01.2009
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2024
+01.01.2024
+01.01.2007
+01.01.2024
+01.01.2024
+01.01.2009
+01.01.2024
 01.07.2022
 01.01.2007
 01.01.2009
@@ -2967,6 +3250,7 @@ Inkrafttreten
 01.01.2023
 01.01.2013
 01.01.2023
+01.01.2024
 01.01.2013
 01.01.2013
 01.01.2023
@@ -2978,24 +3262,23 @@ Inkrafttreten
 01.07.2011
 01.01.2012
 31.12.2017
-01.01.2013
-31.12.2017
-01.01.2023
-31.12.2017
-31.12.2017
-01.01.2023
-31.12.2017
-31.12.2017
-31.12.2017
-31.12.2017
-31.12.2017
-31.12.2017
-01.07.2008
-31.12.2017
-08.04.2018
 
 Änderung
+aufgehoben
+aufgehoben
 eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -3036,6 +3319,7 @@ eingefügt
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -3047,27 +3331,26 @@ aufgehoben
 eingefügt
 eingefügt
 Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
 
 AGS Fundstelle
-2022/12-10
-2022/12-10
+2004 S. 79
 2006 S. 306
+2004 S. 79
+2016/7-25
+2012/6-07
+2022/12-10
+2022/12-10
 2008 S. 572
+2022/12-10
+2022/12-10
+2022/12-10
+2023/10-14
+2023/10-14
+2006 S. 306
+2023/10-14
+2023/10-14
+2008 S. 572
+2023/10-14
 2022/12-10
 2006 S. 306
 2008 S. 572
@@ -3105,6 +3388,7 @@ AGS Fundstelle
 2022/12-10
 2012/6-07
 2022/12-10
+2023/10-14
 2012/6-07
 2012/6-07
 2022/13-01
@@ -3116,26 +3400,33 @@ AGS Fundstelle
 2011/3-36
 2011/6-28
 2017/9-08
-2012/6-07
-2017/9-08
-2022/13-01
-2017/9-08
-2017/9-08
-2022/13-01
-2017/9-08
-2017/9-08
-2017/9-08
-2017/9-08
-2017/9-08
-2017/9-08
-2008 S. 137
-2017/9-08
-2017/9-19
 
-31
+35
 
 851.211
 Element
+§ 32 Abs. 1
+§ 32 Abs. 1
+§ 32 Abs. 1
+§ 32 Abs. 2
+§ 32 Abs. 2
+§ 32 Abs. 3
+§ 32 Abs. 3
+§ 33
+§ 33 Abs. 1
+§ 33 Abs. 1
+§ 33 Abs. 2
+§ 33 Abs. 3
+§ 33 Abs. 4
+§ 33 Abs. 5
+§ 34 Abs. 1
+§ 34 Abs. 1
+§ 34 Abs. 2
+§ 34 Abs. 2
+§ 34 Abs. 2bis
+§ 34 Abs. 2ter
+§ 34 Abs. 3
+§ 34 Abs. 3, lit. b)
 § 35
 § 35
 § 35 Abs. 4, lit. c)
@@ -3157,12 +3448,37 @@ Element
 § 40 Abs. 1
 § 40 Abs. 2
 § 40 Abs. 2
+§ 41
+§ 41a
 § 41a
 § 41b
+§ 41c
 § 41c
 Anhang 1
 
 Beschluss
+30.05.2012
+21.06.2017
+22.06.2022
+21.06.2017
+18.10.2023
+21.06.2017
+22.06.2022
+21.06.2017
+21.06.2017
+18.10.2023
+21.06.2017
+21.06.2017
+21.06.2017
+21.06.2017
+07.05.2008
+18.10.2023
+21.06.2017
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2023
+18.10.2017
 24.11.2004
 18.05.2022
 24.11.2004
@@ -3184,12 +3500,37 @@ Beschluss
 21.05.2008
 10.08.2005
 29.08.2012
+18.10.2023
 04.08.2004
+18.10.2023
 04.11.2015
 19.10.2016
+18.10.2023
 23.11.2016
 
 Inkrafttreten
+01.01.2013
+31.12.2017
+01.01.2023
+31.12.2017
+01.01.2024
+31.12.2017
+01.01.2023
+31.12.2017
+31.12.2017
+01.01.2024
+31.12.2017
+31.12.2017
+31.12.2017
+31.12.2017
+01.07.2008
+01.01.2024
+31.12.2017
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+08.04.2018
 01.01.2005
 01.07.2022
 01.01.2005
@@ -3211,9 +3552,12 @@ Inkrafttreten
 01.01.2009
 01.09.2005
 01.01.2013
+01.01.2024
 01.09.2004
+01.01.2024
 01.01.2016
 01.01.2017
+01.01.2024
 01.01.2017
 
 Anhang 1
@@ -3228,9 +3572,31 @@ Anhang 1
 
 01.05.2023
 
-32
+36
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
 Titel geändert
 aufgehoben
 geändert
@@ -3252,14 +3618,39 @@ Titel geändert
 aufgehoben
 geändert
 geändert
+aufgehoben
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
-eingefügt
+aufgehoben
 Name und Inhalt geändert
 Name und Inhalt geändert
 Name und Inhalt geändert
 
 AGS Fundstelle
+2012/6-07
+2017/9-08
+2022/13-01
+2017/9-08
+2023/10-14
+2017/9-08
+2022/13-01
+2017/9-08
+2017/9-08
+2023/10-14
+2017/9-08
+2017/9-08
+2017/9-08
+2017/9-08
+2008 S. 137
+2023/10-14
+2017/9-08
+2023/10-14
+2023/10-14
+2023/10-14
+2023/10-14
+2017/9-19
 2004 S. 340
 2022/12-10
 2004 S. 340
@@ -3281,9 +3672,12 @@ AGS Fundstelle
 2008 S. 470
 2005 S. 448
 2012/6-12
+2023/10-14
 2004 S. 106
+2023/10-14
 2015/6-23
 2016/7-25
+2023/10-14
 2016/7-50
 2022/13-01
 2023/04-06
