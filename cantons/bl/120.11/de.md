@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "120.11"
 title: "Verordnung zum Gesetz über die politischen Rechte"
 lang: "de"
-version: "2023-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/120.11/versions/3725/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/120.11/versions/3830/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3221"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die politischen Rechte \*
 
 (Vo GpR)
 
-Vom 17.12.1991 (Stand 01.01.2023)
+Vom 17.12.1991 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -118,6 +118,10 @@ beschliesst:
 ###### § 9 Einreichung von Unterschriftenlisten
 
 <sup>1</sup> Die Unterschriftenlisten für kantonale Initiativen und Referenden sind getrennt nach Gemeinden gesamthaft der Landeskanzlei einzureichen. Nachlieferungen sind unzulässig.
+
+###### § 9a \* Unterzeichnung für schreibunfähige Stimmberechtigte
+
+<sup>1</sup> Stimmberechtigte, die eine Initiative oder ein Referendum für andere, schreibunfähige Stimmberechtigte unterzeichnen, tragen deren Personalien vollständig in die Unterschriftenliste ein. In der Rubrik «eigenhändige Unterschrift» tragen sie in Blockschrift samt dem Hinweis «im Auftrag / i. A.» ihre eigenen Namen und Vornamen ein und fügen ihre eigene Unterschrift bei.
 
 ###### § 10 Stimmrechtsbescheinigung
 
@@ -297,6 +301,7 @@ GS 30.773
 | 18.10.2022 | 01.01.2023 | § 13b Abs. 1, Bst. c. | eingefügt | GS 2022.097 |
 | 18.10.2022 | 01.01.2023 | § 13b Abs. 2 | geändert | GS 2022.097 |
 | 18.10.2022 | 01.01.2023 | § 17a | eingefügt | GS 2022.097 |
+| 28.11.2023 | 01.01.2024 | § 9a | eingefügt | GS 2023.093 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -333,6 +338,7 @@ GS 30.773
 | § 8 Abs. 4 | 18.10.2022 | 01.01.2023 | geändert | GS 2022.097 |
 | § 8 Abs. 5 | 18.10.2022 | 01.01.2023 | geändert | GS 2022.097 |
 | § 8a | 18.10.2022 | 01.01.2023 | eingefügt | GS 2022.097 |
+| § 9a | 28.11.2023 | 01.01.2024 | eingefügt | GS 2023.093 |
 | § 12a | 22.01.2002 | 01.02.2002 | eingefügt | GS 34.405 |
 | § 12a | 22.03.2022 | 01.04.2022 | Titel geändert | GS 2022.039 |
 | § 12a Abs. 1 | 22.03.2022 | 01.04.2022 | geändert | GS 2022.039 |
