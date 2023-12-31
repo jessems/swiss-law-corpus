@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.23"
 title: "Règlement fixant les montants destinés à déterminer le financement résiduel selon l’article 25a de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2021-03-27"
-source: "https://www.lexfind.ch/tolv/247168/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/248010/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32062"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 3 05.23: Règlement fixant les montants destinés à déterminer le finan
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 mars 2021
+Dernières modifications au 1er janvier 2024
 
 Règlement fixant les montants
 destinés à déterminer le
@@ -31,7 +31,7 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 25a de la loi fédérale sur l'assurance-maladie, du 18 mars 1994 (ci-après : la loi fédérale);
 vu l'article 7 de l'ordonnance du Département fédéral de l’intérieur sur les prestations dans l'assurance-maladie
 obligatoire des soins en cas de maladie, du 29 septembre 1995 (ci-après : l’ordonnance fédérale);
-vu la loi sur l’organisation du réseau de soins en vue du maintien à domicile, du 28 janvier 2021; (2)
+vu la loi sur l’organisation du réseau de soins en vue du maintien à domicile, du 28 janvier 2021;(2)
 vu le règlement d’application de la loi sur l’organisation du réseau de soins en vue du maintien à domicile, du
 10 mars 2021,(2)
 arrête :
@@ -90,17 +90,17 @@ l’ordonnance fédérale)
 
 52,60 fr.(1)
 
-2 Les coûts horaires pour le calcul de la part résiduelle des soins délivrés par les organisations de soins à
+2 Les coûts horaires pour le calcul de la part résiduelle des soins délivrés par les organisations d’aide et de
 
-domicile sont les suivants :
+soins à domicile sont les suivants :
 Type de soins
 Coût horaire
 total des
 soins
 
 Evaluation, conseils et
-coordination (art. 7, al.
-2, lettre a, de
+coordination (art. 7,
+al. 2, lettre a, de
 l’ordonnance fédérale)
 Examens et traitements
 (art. 7, al. 2, lettre b, de
@@ -115,17 +115,17 @@ art. 7a, al. 1, lettres a, b et
 c, de l’ordonnance
 fédérale
 
-115 fr.
+120 fr.
 
 76,90 fr.
 
-90 fr.
+98 fr.
 
 63 fr.
 
-66 fr.
+82 fr.
 
-52,60 fr.(1)
+52,60 fr.(3)
 
 3 Les
 
@@ -158,6 +158,7 @@ loi fédérale sur l’assurancemaladie
 Modifications :
 1. n.t. : 3/1, 3/2
 2. n.t. : 3°cons., 4°cons.
+3. n.t. : 3/2
 
 Date
 d'adoption
@@ -171,8 +172,10 @@ vigueur
 
 27.04.2020
 10.03.2021
+27.11.2024
 
 29.04.2020
 27.03.2021
+01.01.2024
 
 Source SILGENEVE PUBLIC, 2
