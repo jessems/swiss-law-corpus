@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/190"
 title: "Règlement de prévoyance du 15 juin 2007 pour les personnes employées et les bénéficiaires de rentes de la Caisse de prévoyance de la Confédération (RPEC)"
 short: "RPEC"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/190/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-190-20230101-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/190/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-190-20240101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Règlement de prévoyance<br>pour les personnes employées et les bénéficiaire
 
 (RPEC)
 
-du 15 juin 2007 (État le 1<sup>er</sup> janvier 2023) (État le 1<sup>er</sup> janvier 2023)
+du 15 juin 2007 (État le 1<sup>er</sup> janvier 2024)
 
 L’organe paritaire de la caisse de prévoyance de la Confédération (OPC),
 
@@ -34,9 +34,9 @@ arrête:
 
 ###### Art. 2[^3] Champ d’application
 
-Le présent règlement s’applique aux employeurs affiliés à la caisse de prévoyance de la Confédération, à leurs employés, aux bénéficiaires de rentes, aux personnes dont la couverture d’assurance est maintenue en vertu de l’art. 18*d* et aux personnes auxquelles PUBLICA verse des prestations à la suite d’un divorce.
+Le présent règlement s’applique aux employeurs affiliés à la caisse de prévoyance de la Confédération, à leurs employés, aux bénéficiaires de rentes, aux personnes assurées en vertu du présent règlement conformément à l’art. 3, al. 3, du règlement de prévoyance du 6 décembre 2011 pour les bénéficiaires d’honoraires de la caisse de prévoyance de la Confédération[^4], aux personnes dont la couverture d’assurance est maintenue en vertu de l’art. 18*d* et aux personnes auxquelles PUBLICA verse des prestations à la suite d’un divorce.
 
-###### Art. 3[^4] Plans de prévoyance
+###### Art. 3[^5] Plans de prévoyance
 
 <sup>1</sup>
 
@@ -45,25 +45,25 @@ Les plans de prévoyance suivants sont prévus pour les cotisations d’épargne
 - a. plan standard: pour l’assurance des personnes employées jusqu’à et y compris la classe de salaire 23;
 - b. plan pour cadres: pour l’assurance des personnes employées à partir de la classe de salaire 24.
 
-<sup>2</sup> Les personnes employées par des employeurs qui ne définissent pas les salaires selon OPers sont assurées dans le plan de prévoyance standard ou dans le plan de prévoyance pour cadres conformément à l’ordonnance sur le personnel de leur employeur.[^5]
+<sup>2</sup> Les personnes employées par des employeurs qui ne définissent pas les salaires selon OPers sont assurées dans le plan de prévoyance standard ou dans le plan de prévoyance pour cadres conformément à l’ordonnance sur le personnel de leur employeur.[^6]
 
-###### Art. 3a[^6] Plans de prévoyance destinés aux personnes appartenant à des catégories particulières de personnel
+###### Art. 3a[^7] Plans de prévoyance destinés aux personnes appartenant à des catégories particulières de personnel
 
 <sup>1</sup> Tant que l’employeur verse en leur faveur des cotisations d’épargne supplémentaires selon l’art. 3 ORCPP, les personnes appartenant à des catégories particulières de personnel sont assurées dans l’un des plans de prévoyance de l’annexe 6*a*.
 
 <sup>2</sup> En dérogation à l’art. 24, al. 2, le paiement des cotisations d’épargne s’effectue selon l’annexe 6*a*, ch. I.
 
-<sup>3</sup> En dérogation à l’art. 25, al. 1 et 2, le versement des cotisations d’épargne volontaires s’effectue selon l’annexe 6*a*, ch. II.[^7]
+<sup>3</sup> En dérogation à l’art. 25, al. 1 et 2, le versement des cotisations d’épargne volontaires s’effectue selon l’annexe 6*a*, ch. II.[^8]
 
-<sup>3bis</sup> Les personnes qui à compter du 1<sup>er</sup> mai 2019 au plus tôt appartiennent aux catégories particulières de personnel visées à l’art. 2, let. a, ch. 1 et 2, et b, ch. 1, 2 et 4, ORCPP ne peuvent pas payer des cotisations d’épargne volontaires. Les autres personnes appartenant à ces catégories de personnel ne peuvent pas payer des cotisations d’épargne volontaires à partir de cette date, si elles n’ont pas atteint l’âge de 50 ans ni achevé leur 23<sup>e</sup> année de service avant le 1<sup>er</sup> janvier 2020.[^8]
+<sup>3bis</sup> Les personnes qui à compter du 1<sup>er</sup> mai 2019 au plus tôt appartiennent aux catégories particulières de personnel visées à l’art. 2, let. a, ch. 1 et 2, et b, ch. 1, 2 et 4, ORCPP ne peuvent pas payer des cotisations d’épargne volontaires. Les autres personnes appartenant à ces catégories de personnel ne peuvent pas payer des cotisations d’épargne volontaires à partir de cette date, si elles n’ont pas atteint l’âge de 50 ans ni achevé leur 23<sup>e</sup> année de service avant le 1<sup>er</sup> janvier 2020.[^9]
 
-<sup>3ter</sup> Les personnes qui appartiennent aux catégories particulières de personnel visées à l’art. 2, let. a, ch. 3, ORCPP ne peuvent pas payer des cotisations d’épargne volontaires.[^9]
+<sup>3ter</sup> Les personnes qui appartiennent aux catégories particulières de personnel visées à l’art. 2, let. a, ch. 3, ORCPP ne peuvent pas payer des cotisations d’épargne volontaires.[^10]
 
 <sup>4</sup> Le rachat s’effectue selon l’annexe 6*a*, ch. III.
 
-###### Art. 4 Objectif de prévoyance
+###### Art. 4[^11] Objectif de prévoyance et âge de référence
 
-Les modèles de calculs présentés dans le présent règlement sont fondés sur une retraite à l’âge de 65 ans.
+Les modèles de calculs présentés dans le présent règlement sont fondés sur l’âge de référence visé à l’art. 13 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^12].
 
 ###### Art. 5 Abréviations
 
@@ -87,24 +87,24 @@ Le financement des frais administratifs, des taxes de l’autorité de surveilla
 
 ###### Art. 10 Obligation de renseigner et d’annoncer des personnes assurées, des bénéficiaires de rentes et des survivants
 
-<sup>1</sup> Les personnes employées en instance d’admission, de même que les personnes assurées, les bénéficiaires de rentes et leurs survivants sont tenus de fournir à PUBLICA des renseignements véridiques sur tous les faits essentiels ayant trait à leurs relations avec PUBLICA, ainsi que toutes les pièces justificatives requises.[^10]
+<sup>1</sup> Les personnes employées en instance d’admission, de même que les personnes assurées, les bénéficiaires de rentes et leurs survivants sont tenus de fournir à PUBLICA des renseignements véridiques sur tous les faits essentiels ayant trait à leurs relations avec PUBLICA, ainsi que toutes les pièces justificatives requises.[^13]
 
 <sup>2</sup>
 
 Les personnes assurées et les bénéficiaires de rentes ayant droit à des prestations de PUBLICA, ou leurs survivants, doivent notamment annoncer, sans délai et par écrit:
 
 - a. leur mariage ou leur remariage, ainsi que la conclusion d’une union libre au sens de l’art. 45, s’il existe un droit à une rente de viduité ou à une rente de partenaire;
-- b.[^11] …
+- b.[^14] …
 - c. l’achèvement de la formation ou le recouvrement de la capacité de gain de l’enfant âgé de plus de 18 ans pour lequel il existe un droit à une rente pour enfant ou à une rente d’orphelin;
 - d. le décès de la personne assurée ou de la personne bénéficiaire d’une rente.
 
-<sup>3</sup> Les personnes assurées et les bénéficiaires de rentes ayant droit à des prestations d’invalidité de PUBLICA doivent en outre annoncer par écrit, sans délai et spontanément, les prestations et les revenus à prendre en compte selon l’art. 77, al. 1, toute modification de ces prestations et revenus ainsi que tout changement du taux d’invalidité et du montant de la rente.[^12]
+<sup>3</sup> Les personnes assurées et les bénéficiaires de rentes ayant droit à des prestations d’invalidité de PUBLICA doivent en outre annoncer par écrit, sans délai et spontanément, les prestations et les revenus à prendre en compte selon l’art. 77, al. 1, toute modification de ces prestations et revenus ainsi que tout changement du taux d’invalidité et du montant de la rente.[^15]
 
 <sup>4</sup> Les prétentions envers d’autres assurances ou envers des responsables doivent être annoncées à PUBLICA par écrit, sans délai et spontanément.
 
 ###### Art. 11 Conséquences de la violation de l’obligation de renseigner et d’annoncer
 
-<sup>1</sup> Les personnes employées en instance d’admission, de même que les personnes assurées, les bénéficiaires de rentes et leurs survivants doivent rembourser les coûts résultant des dépenses supplémentaires assumées par PUBLICA en raison de la non-transmission d’informations, de leur transmission tardive ou de la transmission d’informations erronées. Les modalités sont définies dans le règlement sur les coûts.[^13]
+<sup>1</sup> Les personnes employées en instance d’admission, de même que les personnes assurées, les bénéficiaires de rentes et leurs survivants doivent rembourser les coûts résultant des dépenses supplémentaires assumées par PUBLICA en raison de la non-transmission d’informations, de leur transmission tardive ou de la transmission d’informations erronées. Les modalités sont définies dans le règlement sur les coûts.[^16]
 
 <sup>2</sup> Sont considérés comme une violation de l’obligation d’annoncer et de renseigner, l’annonce tardive ou la transmission tardive de renseignements, ainsi que le refus de renseigner ou d’annoncer.
 
@@ -114,15 +114,15 @@ Les personnes assurées et les bénéficiaires de rentes ayant droit à des pres
 
 <sup>5</sup> Les prestations ne sont dans tous les cas versées que lorsque l’ayant droit a fourni tous les documents nécessaires pour l’évaluation du droit aux prestations. En cas de transmission tardive de ces documents, les prestations sont versées sans intérêts.
 
-###### Art. 12 Obligation d’informer de PUBLICA, certificat de prévoyance[^14]
+###### Art. 12 Obligation d’informer de PUBLICA, certificat de prévoyance[^17]
 
-<sup>1</sup> Lors de son admission à PUBLICA, la personne assurée reçoit un certificat de prévoyance. Celui-ci contient toutes les données déterminantes concernant sa prévoyance professionnelle. Un certificat de prévoyance est remis aux personnes assurées au moins une fois par an.[^15]
+<sup>1</sup> Lors de son admission à PUBLICA, la personne assurée reçoit un certificat de prévoyance. Celui-ci contient toutes les données déterminantes concernant sa prévoyance professionnelle. Un certificat de prévoyance est remis aux personnes assurées au moins une fois par an.[^18]
 
 <sup>2</sup> PUBLICA informe au moins une fois par an, de manière adéquate, les personnes assurées sur son organisation et le financement, ainsi que sur la composition de l’organe paritaire.
 
 ###### Art. 13 Obligation d’annoncer de l’employeur
 
-<sup>1</sup> L’employeur annonce à PUBLICA, dans les délais prescrits, les personnes employées devant être assurées et fournit toutes les données nécessaires à la gestion de la prévoyance professionnelle, en particulier le salaire annuel déterminant, le taux d’occupation, l’état civil, la date de mariage, ainsi que les informations pertinentes concernant les enfants pour lesquels il existe un droit aux prestations prévues aux art. 41, 47 et 58.[^16] L’employeur répond de l’intégralité et de l’exactitude des données.
+<sup>1</sup> L’employeur annonce à PUBLICA, dans les délais prescrits, les personnes employées devant être assurées et fournit toutes les données nécessaires à la gestion de la prévoyance professionnelle, en particulier le salaire annuel déterminant, le taux d’occupation, l’état civil, la date de mariage, ainsi que les informations pertinentes concernant les enfants pour lesquels il existe un droit aux prestations prévues aux art. 41, 47 et 58.[^19] L’employeur répond de l’intégralité et de l’exactitude des données.
 
 <sup>2</sup> En cas d’annonce tardive d’une modification, les rapports d’assurance de la personne assurée sont corrigés à la date effective de la modification.
 
@@ -130,20 +130,23 @@ Les personnes assurées et les bénéficiaires de rentes ayant droit à des pres
 
 ###### Art. 14 Conditions d’admission dans l’assurance
 
-Les personnes employées sont obligatoirement assurées contre les risques de décès et d’invalidité dès le 1<sup>er</sup> janvier qui suit la date à laquelle elles ont eu 17 ans. Dès le 1<sup>er</sup> janvier qui suit la date à laquelle elles ont eu 21 ans, elles sont également assurées pour la vieillesse.
+<sup>1</sup> Les personnes employées sont obligatoirement assurées contre les risques de décès et d’invalidité dès le 1<sup>er</sup> janvier qui suit la date à laquelle elles ont eu 17 ans. Dès le 1<sup>er</sup> janvier qui suit la date à laquelle elles ont eu 21 ans, elles sont également assurées pour la vieillesse.
 
-###### Art. 15 et 16[^17]
+<sup>2</sup> Les personnes qui exercent une activité accessoire auprès d’un employeur affilié à la caisse de prévoyance de la Confédération et qui sont déjà assujetties à l’assurance obligatoire pour une activité lucrative exercée à titre principal sont également assurées.[^20]
 
-###### Art. 17 Personnes non admises dans l’assurance
+###### Art. 15 et 16[^21]
+
+###### Art. 17[^22] Personnes non admises dans l’assurance
 
 Ne sont pas admises dans l’assurance de PUBLICA, les personnes employées:
 
-- a.[^18] engagées pour une durée limitée ne dépassant pas trois mois; l’art. 1*k* OPP 2 est réservé;
-- b. n’exerçant qu’une activité accessoire auprès d’un employeur affilié à la caisse de prévoyance de la Confédération, si elles sont déjà assujetties à l’assurance obligatoire pour une activité lucrative exercée à titre principal ou si elles exercent une activité lucrative indépendante à titre principal;
-- c. invalides au sens de la LAI, à raison de 70 % au moins;
-- c<sup>bis</sup>.[^19] qui, au sens de l’art. 26*a* LPP, restent assurées à titre provisoire auprès de l’institution de prévoyance tenue de leur verser des prestations;
-- d. travaillant à l’étranger à titre de personnel local non transférable du DFAE et pour lequel le DFAE n’est pas soumis à l’obligation de payer des cotisations à l’AVS, ou
-- e. qui ont atteint l’âge de 65 ans.
+- a. qui sont engagées pour une durée limitée ne dépassant pas trois mois; l’art. 1*k* de l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2)[^23] est réservé;
+- b. qui n’exercent qu’une activité accessoire auprès d’un employeur affilié à la caisse de prévoyance de la Confédération et exercent une activité lucrative indépendante à titre principal;
+- c. qui sont invalides au sens de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI)[^24], à raison de 70 % au moins;
+- d. qui, au sens de l’art. 26*a* LPP[^25], restent assurées à titre provisoire auprès de l’institution de prévoyance tenue de leur verser des prestations;
+- e. qui travaillent à l’étranger à titre de personnel local non transférable du DFAE et pour lesquelles le DFAE n’est pas soumis à l’obligation de payer des cotisations à l’AVS;
+- f*.* qui ont atteint l’âge de référence;
+- g. qui exercent une activité accessoire auprès de l’employeur dans un organe dirigeant élu ou dans une commission extraparlementaire et qui sont déjà assujetties à l’assurance obligatoire pour une activité lucrative exercée à titre principal ou exercent une activité lucrative indépendante à titre principal.
 
 ###### Art. 18 Fin de l’assurance
 
@@ -151,36 +154,38 @@ Ne sont pas admises dans l’assurance de PUBLICA, les personnes employées:
 
 L’assurance prend fin:
 
-- a.[^20] avec la cessation des rapports de travail, pour autant qu’à ce moment aucun droit à des prestations de vieillesse ou d’invalidité ne soit exigible et que l’assurance ne soit pas maintenue en vertu de l’art. 18*d*;
-- b.[^21] lorsque la personne assurée a 65 ans, sous réserve de l’art. 18*b*.
-- c.[^22] …
+- a.[^26] avec la cessation des rapports de travail, pour autant qu’à ce moment aucun droit à des prestations de vieillesse ou d’invalidité ne soit exigible et que l’assurance ne soit pas maintenue en vertu de l’art. 18*d*;
+- b.[^27] lorsque la personne assurée a l’âge de référence[^28], sous réserve de l’art. 18*b*.
+- c.[^29] …
 
 <sup>2</sup>
 
 La personne concernée demeure assurée pour les risques de décès et d’invalidité durant:
 
 - a. un mois après la cessation des rapports de travail;
-- b. dix mois au plus après la fin du versement du salaire au sens des dispositions sur le droit du travail, si les rapports de travail continuent; en cas de suspension provisoire des rapports de travail, l’art. 10 de l’ordonnance du 31 août 1983 sur l’assurance-chômage (OACI)[^23] est réservé.[^24]
+- b. dix mois au plus après la fin du versement du salaire au sens des dispositions sur le droit du travail, si les rapports de travail continuent; en cas de suspension provisoire des rapports de travail, l’art. 10 de l’ordonnance du 31 août 1983 sur l’assurance-chômage (OACI)[^30] est réservé.[^31]
 
-<sup>3</sup> Dans les cas visés à l’al. 2, les prestations correspondent à celles assurées à la cessation des rapports de travail. Si un nouveau rapport de prévoyance est établi dans le délai prévu à l’al. 2, let. a ou b, c’est la nouvelle institution de prévoyance qui est compétente.[^25]
+<sup>3</sup> Dans les cas visés à l’al. 2, les prestations correspondent à celles assurées à la cessation des rapports de travail. Si un nouveau rapport de prévoyance est établi dans le délai prévu à l’al. 2, let. a ou b, c’est la nouvelle institution de prévoyance qui est compétente.[^32]
 
-###### Art. 18a[^26] Maintien de la prévoyance en cas de congé non payé
+###### Art. 18a[^33] Maintien de la prévoyance en cas de congé non payé
 
 Sur demande de la personne assurée, la couverture d’assurance en vigueur jusqu’à présent est maintenue intégralement ou partiellement selon l’OPers pendant un congé non payé ou partiellement payé.
 
-###### Art. 18b[^27] Continuation de la prévoyance vieillesse après 65 ans
+###### Art. 18b[^34] Maintien de la prévoyance vieillesse au-delà de l’âge de référence
 
-Si les rapports de travail continuent après l’âge de 65 ans, la prévoyance vieillesse se poursuit jusqu’à leur fin sur demande de la personne assurée, mais au plus tard jusqu’à ce que celle-ci ait 70 ans.
+<sup>1</sup> Si les rapports de travail continuent après l’âge de référence, à la demande de la personne assurée, la prévoyance vieillesse est maintenue ou le versement de la prestation de vieillesse est ajourné selon l’art. 13*b* LPP[^35], dans les deux cas jusqu’à la fin des rapports de travail, mais au plus tard jusqu’à ce que la personne ait 70 ans.
 
-###### Art. 18c[^28] Continuation de la prévoyance en cas de réduction du salaire annuel déterminant
+<sup>2</sup> En cas d’ajournement du versement de la prestation de vieillesse, l’avoir de vieillesse est rémunéré conformément à l’art. 36*b*, al. 2.
+
+###### Art. 18c[^36] Continuation de la prévoyance en cas de réduction du salaire annuel déterminant
 
 <sup>1</sup> Si le salaire annuel déterminant d’une personne assurée ayant atteint l’âge de 58 ans est diminué de moitié au maximum, la prévoyance se poursuit entièrement ou partiellement selon le gain assuré précédent, sur demande de la personne assurée.
 
-<sup>2</sup> L’assurance est prolongée au niveau du gain assuré précédent jusqu’à la fin des rapports de travail. Elle cesse dans tous les cas lorsque la personne assurée a 65 ans.
+<sup>2</sup> L’assurance est maintenue au niveau du dernier gain assuré au plus tard jusqu’à la fin des rapports de travail. Elle cesse dans tous les cas lorsque la personne assurée atteint l’âge de référence.[^37]
 
-###### Art. 18d[^29] Maintien de l’assurance en cas de résiliation du contrat de travail par l’employeur ou d’un commun accord
+###### Art. 18d[^38] Maintien de l’assurance en cas de résiliation du contrat de travail par l’employeur ou d’un commun accord
 
-<sup>1</sup> Si le contrat de travail d’une personne assurée est résilié après l’âge de 58 ans et avant l’âge de 65 ans par l’employeur ou d’un commun accord, l’assurance peut être maintenue en application de l’art. 47*a*, al. 2 à 6, LPP à la demande de la personne assurée. La communication écrite du maintien de l’assurance doit parvenir à PUBLICA dans un délai de trois mois après la résiliation du contrat de travail.
+<sup>1</sup> Si le contrat de travail d’une personne assurée est résilié après l’âge de 58 ans et avant l’âge de référence par l’employeur ou d’un commun accord, l’assurance peut être maintenue en application de l’art. 47*a*, al. 2 à 6, LPP à la demande de la personne assurée. La communication écrite du maintien de l’assurance doit parvenir à PUBLICA dans un délai de trois mois après la résiliation du contrat de travail.
 
 <sup>2</sup> La personne assurée paie les frais administratifs prévus par le règlement sur les coûts et la prime de risque de l’assurance pour les risques de décès et d’invalidité. Si elle maintient aussi la prévoyance vieillesse, elle paie, en plus de ses propres cotisations d’épargne, les cotisations d’épargne de l’employeur; elle peut verser des cotisations d’épargne volontaires.
 
@@ -188,9 +193,9 @@ Si les rapports de travail continuent après l’âge de 65 ans, la prévoyance 
 
 <sup>4</sup> Au surplus, la personne assurée a les mêmes droits que celles qui bénéficient d’un contrat de travail.
 
-<sup>5</sup> Le maintien de l’assurance prend fin à la survenance du risque de décès ou d’invalidité ou lorsque la personne assurée atteint l’âge de 65 ans. En cas d’invalidité partielle, le gain assuré est réduit dans une mesure correspondant au droit à la rente d’invalidité.
+<sup>5</sup> Le maintien de l’assurance prend fin à la survenance du risque de décès ou d’invalidité ou lorsque la personne assurée atteint l’âge de référence. En cas d’invalidité partielle, le gain assuré est réduit dans une mesure correspondant au droit à la rente d’invalidité.
 
-<sup>6</sup> Si la personne assurée s’affilie à une nouvelle institution avant l’âge de 65 ans, la prestation de sortie est transférée au moins à hauteur du montant qui permet le rachat de toutes les prestations réglementaires dans la nouvelle institution.
+<sup>6</sup> Si la personne assurée s’affilie à une nouvelle institution avant l’âge de référence, la prestation de sortie est transférée au moins à hauteur du montant qui permet le rachat de toutes les prestations réglementaires dans la nouvelle institution.
 
 <sup>7</sup> Si, après ce transfert, il reste au moins un tiers de la prestation de sortie auprès de PUBLICA, l’assurance est maintenue. Le gain assuré est réduit dans une mesure correspondant à la prestation de sortie qui a été transférée.
 
@@ -216,7 +221,7 @@ Si l’assurance s’arrête suite à la résiliation par la personne assurée o
 
 <sup>2</sup> Les critères décisifs pour le calcul du salaire annuel déterminant doivent être définis par l’employeur pour chaque catégorie de personnes assurées, selon des principes unifiés, en tenant compte des dispositions de la LPP et de ses dispositions d’exécution.
 
-<sup>3</sup> Le salaire annuel déterminant ne doit pas dépasser le revenu de la personne assurée soumis à l’AVS. Les art. 18*a* et 18*c* demeurent réservés.[^30]
+<sup>3</sup> Le salaire annuel déterminant ne doit pas dépasser le revenu de la personne assurée soumis à l’AVS. Les art. 18*a* et 18*c* demeurent réservés.[^39]
 
 <sup>4</sup> L’employeur peut définir à l’avance le salaire annuel déterminant en se basant sur le dernier salaire annuel connu. Les modifications déjà convenues pour l’année en cours doivent être prises en compte. Dans les cas où le taux d’occupation ou le montant du revenu est soumis à de fortes variations, le salaire annuel déterminant est fixé de manière forfaitaire, sur la base du salaire moyen du groupe de la profession en question.
 
@@ -224,17 +229,19 @@ Si l’assurance s’arrête suite à la résiliation par la personne assurée o
 
 <sup>6</sup> Si une personne assurée est employée pendant moins d’une année, le salaire qu’elle obtiendrait si elle était occupée toute l’année est réputé salaire annuel déterminant.
 
+<sup>7</sup> Si une personne assurée exerce plusieurs activités auprès du même employeur affilié à la caisse de prévoyance de la Confédération, la totalité du salaire qu’elle a obtenu est prise en compte pour le calcul du salaire annuel déterminant.[^40]
+
 ###### Art. 20 Gain assuré
 
 <sup>1</sup> Le gain assuré correspond au salaire annuel déterminant, déduction faite du montant de coordination.
 
 <sup>2</sup> Le montant de coordination correspond à 30 % du salaire annuel déterminant, mais au plus au montant limite inférieur selon l’art. 8, al. 1, LPP.
 
-<sup>3</sup> En cas d’invalidité partielle d’une personne assurée, l’art. 21 s’applique par analogie au calcul du gain assuré.[^31]
+<sup>3</sup> En cas d’invalidité partielle d’une personne assurée, l’art. 21 s’applique par analogie au calcul du gain assuré.[^41]
 
-<sup>4</sup> Le gain assuré valable immédiatement avant la réduction sert de base de calcul pour le gain assuré antérieur maximum.[^32]
+<sup>4</sup> Le gain assuré valable immédiatement avant la réduction sert de base de calcul pour le gain assuré antérieur maximum.[^42]
 
-###### Art. 21[^33] Activité à temps partiel
+###### Art. 21[^43] Activité à temps partiel
 
 Le salaire annuel déterminant des personnes assurées exerçant une activité à temps partiel correspond au salaire qu’elles obtiendraient à un taux d’occupation de 100 %. Le gain assuré correspond au salaire annuel déterminant, déduction faite du montant de coordination, converti au taux d’occupation déterminant pour l’assurance.
 
@@ -274,13 +281,13 @@ Les différents plans de prévoyance prévoient les cotisations d’épargne sui
 | 35–44 | 7,25 | 9,00 | 16,25 |
 | 45–54 | 9,70 | 19,20 | 28,90 |
 | 55–65 | 12,80 | 24,30 | 37,10 |
-| 66–70 | 5,95 | 5,95 | 11,90 .[^34] |
+| 66–70 | 5,95 | 5,95 | 11,90 .[^44] |
 
 <sup>3</sup> L’âge pour fixer les cotisations d’épargne, et ainsi les bonifications de vieillesse, correspond à la différence entre l’année civile en cours et l’année de naissance de la personne assurée.
 
 <sup>4</sup> Le changement de classe de cotisation selon l’al. 1 a lieu le 1<sup>er</sup> janvier de l’année au cours de laquelle est atteinte la classe d’âge correspondante.
 
-<sup>5</sup> …[^35]
+<sup>5</sup> …[^45]
 
 ###### Art. 25 Cotisation d’épargne volontaire
 
@@ -291,24 +298,24 @@ Les différents plans de prévoyance prévoient les cotisations d’épargne sui
 | Classe d’âge (classe de cotisation) | Cotisation d’épargne volontaire (%) Variante 1 | Cotisation d’épargne volontaire (%) Variante 2 |
 |---|---|---|
 | 22–44 | 1,0 | 2,0 |
-| 45–70 | 2,0 | 5,0 .[^36] |
+| 45–70 | 2,0 | 5,0 .[^46] |
 
 <sup>2bis</sup> La personne assurée dans le plan pour cadres peut opter pour les cotisations d’épargne volontaires suivantes:
 
 | Classe d’âge (classe de cotisation) | Cotisation d’épargne volontaire (%) Variante 1 | Cotisation d’épargne volontaire (%) Variante 2 |
 |---|---|---|
 | 22–44 | 1,0 | 2,0 |
-| 45–70 | 3,0 | 6,0 .[^37] |
+| 45–70 | 3,0 | 6,0 .[^47] |
 
-<sup>3</sup> …[^38]
+<sup>3</sup> …[^48]
 
-<sup>4</sup> La cotisation d’épargne volontaire est fixée sur la base du gain assuré de la personne assurée.[^39]
+<sup>4</sup> La cotisation d’épargne volontaire est fixée sur la base du gain assuré de la personne assurée.[^49]
 
-<sup>5</sup> L’employeur annonce sans délai à PUBLICA le versement de la cotisation d’épargne volontaire, la modification du montant de celle-ci ou la renonciation complète à son paiement.[^40]
+<sup>5</sup> La personne assurée communique à l’employeur sa décision de verser des cotisations d’épargne volontaires, de modifier le montant de celles‑ci ou de renoncer complètement à leur paiement. L’employeur annonce sans délai à PUBLICA la décision de la personne assurée.[^50]
 
-<sup>6</sup> La mutation prend effet le premier jour du mois qui suit l’annonce. Une nouvelle mutation prend effet au plus tôt une demi-année après la précédente.[^41]
+<sup>6</sup> La mutation prend effet le premier jour du mois qui suit l’annonce.[^51]
 
-<sup>7</sup> Les cotisations d’épargne volontaires sont portées au crédit de l’avoir d’épargne spécial[^42] (art. 36*a*).[^43]
+<sup>7</sup> Les cotisations d’épargne volontaires sont portées au crédit de l’avoir d’épargne spécial[^52] (art. 36*a*).[^53]
 
 ###### Art. 26 Prime de risque
 
@@ -322,29 +329,29 @@ L’obligation de payer la prime existe dès l’admission dans l’assurance. E
 
 - a. au décès de la personne assurée;
 - b. à la cessation des rapports de travail;
-- c. lorsque la personne assurée atteint l’âge de 65 ans;
+- c. lorsque la personne assurée atteint l’âge de référence;
 - d. en cas d’invalidité au sens de l’art. 53.
 
 <sup>4</sup>
 
 La prime de risque n’est pas payée par l’employeur dans les cas suivants:
 
-- a. en cas de perte de travail à prendre en considération au sens de l’art. 10 OACI[^44] en relation avec l’art. 18, al. 2, let. b, du présent règlement;
-- b. en cas de maintien de l’assurance en vertu de l’art. 18*d*, al. 2.[^45]
+- a. en cas de perte de travail à prendre en considération au sens de l’art. 10 OACI[^54] en relation avec l’art. 18, al. 2, let. b, du présent règlement;
+- b. en cas de maintien de l’assurance en vertu de l’art. 18*d*, al. 2.[^55]
 
 ###### Art. 27 Paiement des cotisations d’épargne et de la prime de risque
 
 <sup>1</sup> Les cotisations d’épargne et la prime de risque sont dues dans leur totalité par l’employeur. Elles doivent être versées mensuellement à PUBLICA. La cotisation d’épargne (art. 24 et 25) de la personne assurée est déduite chaque mois de son salaire.
 
-<sup>2</sup> En cas de maintien de l’assurance en vertu de l’art. 18*d*, les cotisations d’épargne et la prime de risque sont dues dans leur totalité par la personne assurée. Elles sont imputées mensuellement à cette dernière.[^46]
+<sup>2</sup> En cas de maintien de l’assurance en vertu de l’art. 18*d*, les cotisations d’épargne et la prime de risque sont dues dans leur totalité par la personne assurée. Elles sont imputées mensuellement à cette dernière.[^56]
 
-###### Art. 28 Obligation de payer la cotisation et la prime en cas d’entrée ou de sortie en cours de mois, de congé non payé, de réduction du salaire annuel déterminant et de décès[^47]
+###### Art. 28 Obligation de payer la cotisation et la prime en cas d’entrée ou de sortie en cours de mois, de congé non payé, de réduction du salaire annuel déterminant et de décès[^57]
 
 <sup>1</sup> Lorsqu’une personne assurée est admise dans l’assurance avant le quinze du mois, la cotisation est due pour le mois entier. Si l’admission a lieu le quinze du mois ou après, la cotisation est due à partir du 1<sup>er</sup> du mois suivant.
 
 <sup>2</sup> Lorsque la sortie d’une personne assurée a lieu avant le quinze du mois, aucune cotisation n’est due pour le mois en cours. Si la sortie a lieu le quinze du mois ou après, la cotisation est due pour le mois entier.
 
-<sup>3</sup> La règle prévue aux al. 1 et 2 s’applique par analogie au congé non payé (art. 29) et à la continuation de la prévoyance en cas de réduction du salaire annuel déterminant (art. 29*a*).[^48]
+<sup>3</sup> La règle prévue aux al. 1 et 2 s’applique par analogie au congé non payé (art. 29) et à la continuation de la prévoyance en cas de réduction du salaire annuel déterminant (art. 29*a*).[^58]
 
 <sup>4</sup> En cas de décès de la personne assurée, la cotisation est due pour le mois entier.
 
@@ -352,9 +359,9 @@ La prime de risque n’est pas payée par l’employeur dans les cas suivants:
 
 <sup>1</sup> Sans avis contraire de l’employeur, mais tout au moins pendant deux mois, l’assurance est maintenue pendant le congé non payé ou partiellement payé.
 
-<sup>2</sup> Dès le 3<sup>e</sup> mois de congé, la personne assurée peut également continuer l’assurance seulement pour les risques décès et invalidité. Dans ce cas, l’avoir de vieillesse et l’éventuel avoir d’épargne spécial sont rémunérés jusqu’à la fin du congé (art. 36*b*).[^49]
+<sup>2</sup> Dès le 3<sup>e</sup> mois de congé, la personne assurée peut également continuer l’assurance seulement pour les risques décès et invalidité. Dans ce cas, l’avoir de vieillesse et l’éventuel avoir d’épargne spécial sont rémunérés jusqu’à la fin du congé (art. 36*b*).[^59]
 
-###### Art. 29a[^50] Cotisation d’épargne et prime de risque lorsque la prévoyance continue en cas de réduction du salaire annuel déterminant
+###### Art. 29a[^60] Cotisation d’épargne et prime de risque lorsque la prévoyance continue en cas de réduction du salaire annuel déterminant
 
 <sup>1</sup> Si la personne assurée maintient sa prévoyance en vertu de l’art. 18*c* en cas de réduction du salaire annuel déterminant, elle doit verser ses propres cotisations d’épargne ainsi que celles de l’employeur et la prime de risque (art. 24 et 26) pour poursuivre l’assurance au niveau du gain assuré précédent.
 
@@ -364,44 +371,44 @@ La prime de risque n’est pas payée par l’employeur dans les cas suivants:
 
 Les prestations de sortie acquises auprès d’autres institutions de prévoyance et les avoirs existants auprès d’institutions de libre passage doivent être transférés à PUBLICA lors de l’admission. Ils sont portés dans leur totalité au crédit de l’avoir de vieillesse de la personne assurée.
 
-###### Art. 31[^51]
+###### Art. 31[^61]
 
 ###### Art. 32 Rachat
 
 <sup>1</sup> Sous réserve de l’al. 4, le rachat est autorisé dans les limites fixées par la LPP, conformément à l’annexe 2. L’âge et le gain assuré au moment du rachat sont déterminants. Pour les personnes assurées conformément à l’art. 19, al. 4 (salaire annuel), le montant déterminant est le gain assuré mensuel moyen, multiplié par douze, calculé sur les douze derniers mois au maximum.
 
-<sup>2</sup> Dans les 90 jours qui suivent l’admission dans l’assurance, la personne assurée peut, dans les limites fixées à l’al. 1, librement décider du montant du premier rachat. Une fois ce délai écoulé, le montant minimum est de 2000 francs par rachat. Si la somme de rachat résiduelle est inférieure à 2000 francs, la totalité de la somme doit être versée en une seule fois.[^52]
+<sup>2</sup> Dans les 90 jours qui suivent l’admission dans l’assurance, la personne assurée peut, dans les limites fixées à l’al. 1, librement décider du montant du premier rachat. Une fois ce délai écoulé, le montant minimum est de 2000 francs par rachat. Si la somme de rachat résiduelle est inférieure à 2000 francs, la totalité de la somme doit être versée en une seule fois.[^62]
 
-<sup>2bis</sup> Les rachats sont portés au crédit de l’avoir de vieillesse (art. 36) jusqu’à concurrence du montant maximum de ce dernier. Les rachats dépassant ce montant sont portés au crédit de l’éventuel avoir d’épargne spécial (art. 36*a*) jusqu’à concurrence du montant maximum de ce dernier. Tout montant excédentaire est remboursé.[^53]
+<sup>2bis</sup> Les rachats sont portés au crédit de l’avoir de vieillesse (art. 36) jusqu’à concurrence du montant maximum de ce dernier. Les rachats dépassant ce montant sont portés au crédit de l’éventuel avoir d’épargne spécial (art. 36*a*) jusqu’à concurrence du montant maximum de ce dernier. Tout montant excédentaire est remboursé.[^63]
 
-<sup>3</sup> Les bénéficiaires de prestations de vieillesse, âgés de moins de 65 ans, qui prennent un emploi auprès d’un employeur affilié à la caisse de prévoyance de la Confédération ne peuvent racheter des prestations réglementaires que pour la part de celles-ci qui dépasse le niveau de prévoyance qui existait avant la survenance du cas de prévoyance vieillesse.
+<sup>3</sup> Les bénéficiaires de prestations de vieillesse qui n’ont pas encore atteint l’âge de référence et qui prennent un emploi auprès d’un employeur affilié à la caisse de prévoyance de la Confédération ne peuvent racheter des prestations réglementaires que pour la part de celles‑ci qui dépasse le niveau de prévoyance qui existait avant la survenance du cas de prévoyance vieillesse.[^64]
 
 <sup>4</sup> Les rachats payés après la survenance de l’incapacité de travail invalidante sont révoqués (art. 57, al. 3).
 
-<sup>5</sup> Si des versements anticipés ont été perçus dans le cadre de l’encouragement à la propriété du logement, des rachats ne peuvent être effectués que lorsque les versements anticipés ont été remboursés.[^54]
+<sup>5</sup> Si des versements anticipés ont été perçus dans le cadre de l’encouragement à la propriété du logement, des rachats ne peuvent être effectués que lorsque les versements anticipés ont été remboursés.[^65]
 
-###### Art. 32a[^55] Rachat en vue d’augmenter la rente de vieillesse en cas de sortie avant 65 ans[^56]
+###### Art. 32a[^66] Rachat en vue d’augmenter la rente de vieillesse en cas de sortie avant l’âge de référence[^67]
 
-<sup>1</sup> La personne assurée peut, par l’intermédiaire d’un rachat, augmenter sa rente de vieillesse à hauteur maximum de sa rente d’invalidité assurée, au plus tôt lors du dépôt de la demande de rente avant l’âge de 65 ans. L’avoir éventuel découlant des cotisations d’épargne volontaires n’est pas pris en compte pour calculer la rente de vieillesse. Si l’annonce de ce rachat intervient moins de trois mois avant la sortie, les frais administratifs seront imputés à la personne assurée conformément au règlement relatif aux émoluments.
+<sup>1</sup> La personne assurée peut, par l’intermédiaire d’un rachat, augmenter sa rente de vieillesse à hauteur maximum de sa rente d’invalidité assurée, au plus tôt lors du dépôt de la demande de rente avant l’âge de référence. L’avoir éventuel découlant des cotisations d’épargne volontaires n’est pas pris en compte pour calculer la rente de vieillesse. Si l’annonce de ce rachat intervient moins de trois mois avant la sortie, les frais administratifs seront imputés à la personne assurée conformément au règlement relatif aux émoluments.
 
 <sup>2</sup> Seul un paiement direct unique permet d’augmenter la rente de vieillesse.
 
 <sup>3</sup> Le montant destiné à financer l’augmentation de la rente de vieillesse est remboursé si PUBLICA le reçoit après la retraite de la personne assurée.
 
-###### Art. 32b[^57] Rachat après l’âge de 65 ans
+###### Art. 32b[^68] Rachat après l’âge de référence
 
 <sup>1</sup>
 
-Un rachat après l’âge de 65 ans est possible si la personne assurée:
+Un rachat après l’âge de référence est possible si la personne assurée:[^69]
 
-- a. n’a pas effectué, à l’âge de 65 ans, le rachat complet des prestations réglementaires, et
-- b. a maintenu sa prévoyance vieillesse après l’âge de 65 ans, conformément à l’art. 18*b*.
+- a. n’a pas effectué, à l’âge de référence, le rachat complet des prestations réglementaires, et
+- b.[^70] a maintenu sa prévoyance vieillesse ou a fait ajourner le versement de la prestation de vieillesse après l’âge de référence, conformément à l’art. 18*b*.
 
 <sup>2</sup>
 
 Sont déterminants pour le calcul de la somme de rachat:
 
-- a. le gain assuré à l’âge de 65 ans;
+- a. le gain assuré à l’âge de référence;
 - b. les facteurs applicables selon l’annexe 2, et
 - c. l’avoir de vieillesse disponible au moment du rachat.
 
@@ -415,7 +422,7 @@ Sont déterminants pour le calcul de la somme de rachat:
 
 ###### Art. 34 Mesures en cas de découvert
 
-<sup>1</sup> Si les vérifications actuarielles font état d’un découvert au sens de la LPP, l’organe paritaire est tenu de mettre en œuvre, dans le respect des dispositions légales, des mesures d’assainissement.[^58]
+<sup>1</sup> Si les vérifications actuarielles font état d’un découvert au sens de la LPP, l’organe paritaire est tenu de mettre en œuvre, dans le respect des dispositions légales, des mesures d’assainissement.[^71]
 
 <sup>2</sup> Si d’autres mesures ne permettent pas d’atteindre cet objectif, l’organe paritaire peut percevoir auprès des employeurs, des personnes assurées et, dans les limites de l’art. 65*d*, al. 3, let. b, LPP, des bénéficiaires de rentes une contribution d’assainissement limitée dans le temps. La cotisation de l’employeur doit être au moins aussi élevée que la somme des cotisations des personnes assurées.
 
@@ -442,7 +449,7 @@ Si une contribution d’assainissement est perçue, l’organe paritaire de la C
 
 <sup>1</sup> Les cotisations d’assainissement à payer par l’employeur et par les personnes assurées sont dues dans leur totalité par l’employeur.
 
-<sup>1bis</sup> En cas de maintien de l’assurance en vertu de l’art. 18*d*, la personne assurée paie sa cotisation d’assainissement. Cette dernière lui est imputée.[^59]
+<sup>1bis</sup> Si elle fait ajourner le versement de la prestation de vieillesse conformément à l’art. 18*b* ou maintient l’assurance conformément à l’art. 18*d*, la personne assurée paie sa cotisation d’assainissement. Cette dernière lui est imputée.[^72]
 
 <sup>2</sup>
 
@@ -463,11 +470,11 @@ La part de contribution est:
 
 L’avoir de vieillesse se compose:
 
-- a.[^60] des bonifications de vieillesse selon l’art. 24 et l’annexe 6*a*, ch. I;
+- a.[^73] des bonifications de vieillesse selon l’art. 24 et l’annexe 6*a*, ch. I;
 - b. des prestations de sortie apportées au sens de l’art. 30;
-- c.[^61] des montants crédités à la suite d’un divorce, selon l’art. 100, al. 1;
-- d.[^62] des rachats portés au crédit de cet avoir conformément à l’art. 32, al. 2<sup>bis</sup>;
-- d<sup>bis</sup>.[^63] des rachats après divorce, selon l’art. 100, al. 2, 3<sup>e</sup> phrase;
+- c.[^74] des montants crédités à la suite d’un divorce, selon l’art. 100, al. 1;
+- d.[^75] des rachats portés au crédit de cet avoir conformément à l’art. 32, al. 2<sup>bis</sup>;
+- d<sup>bis</sup>.[^76] des rachats après divorce, selon l’art. 100, al. 2, 3<sup>e</sup> phrase;
 - e. des remboursements des versements anticipés obtenus pour la propriété du logement ou du versement du produit obtenu lors de la réalisation du gage grevant l’avoir de prévoyance;
 - f. des éventuelles bonifications supplémentaires;
 - g. des éventuels rachats payés par l’employeur;
@@ -477,25 +484,25 @@ L’avoir de vieillesse se compose:
 
 Sont déduits de l’avoir de vieillesse:
 
-- a.[^64] les versements anticipés obtenus pour la propriété du logement ou le produit obtenu lors de la réalisation du gage grevant l’avoir de prévoyance, s’ils ne peuvent pas être déduits de l’éventuel avoir d’épargne spécial (art. 97, al. 1);
-- b.[^65] la part de prestation de sortie transférée à la suite d’un divorce en faveur du conjoint créancier ou de la conjointe créancière, si elle ne peut pas être déduite de l’éventuel avoir d’épargne spécial (art. 100, al. 2, 1<sup>re</sup> phrase);
-- c.[^66] la part de l’avoir de vieillesse qui, suite à une retraite partielle, a été convertie en prestation de vieillesse (art. 38).
+- a.[^77] les versements anticipés obtenus pour la propriété du logement ou le produit obtenu lors de la réalisation du gage grevant l’avoir de prévoyance, s’ils ne peuvent pas être déduits de l’éventuel avoir d’épargne spécial (art. 97, al. 1);
+- b.[^78] la part de prestation de sortie transférée à la suite d’un divorce en faveur du conjoint créancier ou de la conjointe créancière, si elle ne peut pas être déduite de l’éventuel avoir d’épargne spécial (art. 100, al. 2, 1<sup>re</sup> phrase);
+- c.[^79] la part de l’avoir de vieillesse qui, suite à une retraite partielle, a été convertie en prestation de vieillesse (art. 38).
 
-<sup>4</sup> à<sup>8</sup> …[^67]
+<sup>4</sup> à<sup>8</sup> …[^80]
 
-###### Art. 36a[^68] Avoir d’épargne spécial
+###### Art. 36a[^81] Avoir d’épargne spécial
 
-<sup>1</sup> Un avoir d’épargne spécial est constitué individuellement pour chaque personne assurée qui verse des cotisations d’épargne volontaires selon l’art. 25 ou en faveur de qui l’employeur verse une cotisation d’épargne supplémentaire selon l’annexe 6*a*, ch. I.[^69]
+<sup>1</sup> Un avoir d’épargne spécial est constitué individuellement pour chaque personne assurée qui verse des cotisations d’épargne volontaires selon l’art. 25 ou en faveur de qui l’employeur verse une cotisation d’épargne supplémentaire selon l’annexe 6*a*, ch. I.[^82]
 
 <sup>2</sup>
 
 L’avoir d’épargne spécial se compose:
 
 - a. des cotisations d’épargne volontaires au sens de l’art. 25;
-- a<sup>bis</sup>.[^70] des cotisations d’épargne supplémentaires de l’employeur selon l’annexe 6*a*, ch. I;
-- a<sup>ter</sup>.[^71] de la bonification unique selon l’art. 9 ORCPP;
+- a<sup>bis</sup>.[^83] des cotisations d’épargne supplémentaires de l’employeur selon l’annexe 6*a*, ch. I;
+- a<sup>ter</sup>.[^84] de la bonification unique selon l’art. 9 ORCPP;
 - b. des rachats portés au crédit de cet avoir conformément à l’art. 32, al. 2<sup>bis</sup>;
-- b<sup>bis</sup>.[^72] des rachats après divorce, selon l’art. 100, al. 2, 3<sup>e</sup> phrase, s’ils ne sont pas portés au crédit de l’avoir de vieillesse;
+- b<sup>bis</sup>.[^85] des rachats après divorce, selon l’art. 100, al. 2, 3<sup>e</sup> phrase, s’ils ne sont pas portés au crédit de l’avoir de vieillesse;
 - c. des remboursements des versements anticipés obtenus pour la propriété du logement et du versement du produit obtenu lors de la réalisation du gage grevant l’avoir de prévoyance, s’ils ne sont pas portés au crédit de l’avoir de vieillesse;
 - d. des intérêts selon l’annexe 1.
 
@@ -504,15 +511,15 @@ L’avoir d’épargne spécial se compose:
 Sont déduits de l’avoir d’épargne spécial:
 
 - a. les versements anticipés obtenus pour la propriété du logement et le produit obtenu lors de la réalisation du gage grevant l’avoir de prévoyance (art. 97, al. 1);
-- b.[^73] la part de prestation de sortie transférée à la suite d’un divorce en faveur du conjoint créancier ou de la conjointe créancière (art. 100, al. 2, 1<sup>re</sup> phrase);
+- b.[^86] la part de prestation de sortie transférée à la suite d’un divorce en faveur du conjoint créancier ou de la conjointe créancière (art. 100, al. 2, 1<sup>re</sup> phrase);
 - c. la part de l’avoir d’épargne spécial qui a été convertie en une prestation de vieillesse suite à la retraite partielle (art. 38, al. 3);
-- d.[^74] la part de l’avoir d’épargne spécial perçue à la suite d’une invalidité partielle, sous forme d’indemnité en capital (art. 55, al. 1, let. b).
+- d.[^87] la part de l’avoir d’épargne spécial perçue à la suite d’une invalidité partielle, sous forme d’indemnité en capital (art. 55, al. 1, let. b).
 
-###### Art. 36b[^75] Rémunération
+###### Art. 36b[^88] Rémunération
 
 <sup>1</sup> Pour l’année en cours, l’avoir de vieillesse est crédité des bonifications de vieillesse sans intérêt.
 
-<sup>2</sup> À la fin de l’année, l’avoir de vieillesse existant à la fin de l’année civile précédente est rémunéré à l’aide de l’intérêt indiqué à l’annexe 1, ch. 1.[^76] Les éventuelles bonifications de l’avoir de vieillesse selon l’art. 36, al. 2, let. b à g, sont rémunérées au prorata temporis avec le même taux d’intérêt.
+<sup>2</sup> À la fin de l’année, l’avoir de vieillesse existant à la fin de l’année civile précédente est rémunéré à l’aide de l’intérêt indiqué à l’annexe 1, ch. 1.[^89] Les éventuelles bonifications de l’avoir de vieillesse selon l’art. 36, al. 2, let. b à g, sont rémunérées au prorata temporis avec le même taux d’intérêt.
 
 <sup>3</sup> Si un calcul de la prestation de sortie est nécessaire, en particulier lors d’un cas de prévoyance ou d’une sortie de la caisse, l’avoir de vieillesse existant à la fin de l’année civile précédente sera rémunéré au prorata temporis à l’aide du taux d’intérêt indiqué à l’annexe 1, ch. 2.
 
@@ -527,57 +534,59 @@ Sont déduits de l’avoir d’épargne spécial:
 
 ###### Art. 37 Début et fin du droit aux prestations de vieillesse
 
-<sup>1</sup> Le droit aux prestations de vieillesse prend naissance avec la cessation des rapports de travail, au plus tôt le 1<sup>er</sup> du mois après que la personne assurée a atteint l’âge de 60 ans et au plus tard le 1<sup>er</sup> du mois après qu’elle a atteint l’âge de 70 ans.[^77]
+<sup>1</sup> Le droit aux prestations de vieillesse prend naissance avec la cessation des rapports de travail, au plus tôt le 1<sup>er</sup> du mois après que la personne assurée a atteint l’âge de 60 ans et au plus tard le 1<sup>er</sup> du mois après qu’elle a atteint l’âge de 70 ans.[^90]
 
 <sup>2</sup> Il s’éteint à la fin du mois au cours duquel décède la personne bénéficiaire d’une rente.
 
-<sup>3</sup> Si, à la cessation des rapports de travail, une personne assurée a droit à une rente de vieillesse et si elle n’a pas atteint l’âge de 70 ans, elle peut demander, en lieu et place de cette rente, le transfert de sa prestation de sortie à l’institution de prévoyance de son nouvel employeur. Si elle n’a pas atteint l’âge de 65 ans et si elle est inscrite au chômage, elle peut demander, en lieu et place de cette rente, le transfert de la prestation de sortie à une institution de libre passage (art. 84).[^78]
+<sup>3</sup> Si, à la cessation des rapports de travail, une personne assurée a droit à une rente de vieillesse et si elle n’a pas encore atteint l’âge de 70 ans, elle peut demander, en lieu et place de cette rente, le transfert de sa prestation de sortie à l’institution de prévoyance de son nouvel employeur. Si elle n’a pas encore atteint l’âge référence et si elle est inscrite au chômage, elle peut demander, en lieu et place de cette rente, le transfert de la prestation de sortie à une institution de libre passage (art. 84).[^91]
 
-<sup>4</sup> La personne assurée doit demander par écrit à PUBLICA, au plus tard 30 jours avant la cessation des rapports de travail, le transfert de sa prestation de sortie. Si la demande est faite moins de 30 jours avant la cessation des rapports de travail, ou après la cessation de ceux-ci, des frais administratifs ad hoc peuvent être facturés pour autant que le règlement sur les coûts le prévoie.[^79]
+<sup>4</sup> La personne assurée doit demander par écrit à PUBLICA, au plus tard 30 jours avant la cessation des rapports de travail, le transfert de sa prestation de sortie. Si la demande est faite moins de 30 jours avant la cessation des rapports de travail, ou après la cessation de ceux-ci, des frais administratifs ad hoc peuvent être facturés pour autant que le règlement sur les coûts le prévoie.[^92]
 
 ###### Art. 38 Retraite partielle
 
-<sup>1</sup> En cas de réduction de salaire en une ou plusieurs fois, une personne assurée de plus de 60 ans a droit, pour chaque réduction, à une rente de vieillesse correspondant à la réduction du gain assuré.[^80]
+<sup>1</sup> En cas de réduction de salaire en une ou plusieurs fois, une personne assurée de plus de 60 ans a droit, pour chaque réduction, à une prestation de vieillesse. Dans tous les cas, la part de la prestation de vieillesse perçue de manière anticipée ne doit pas dépasser la part de la réduction de salaire.[^93]
 
-<sup>2</sup> …[^81]
+<sup>2</sup> …[^94]
 
-<sup>3</sup> En cas de retraite partielle, l’avoir de vieillesse (art. 36) et l’éventuel avoir d’épargne spécial (art. 36*a*) sont proportionnellement convertis en une prestation partielle de vieillesse selon l’art. 39. Les parts résiduelles de l’avoir de vieillesse et de l’éventuel avoir d’épargne spécial continuent d’être gérées. Le gain assuré résiduel se calcule conformément aux dispositions applicables à l’activité à temps partiel (art. 21).[^82]
+<sup>3</sup> En cas de retraite partielle, l’avoir de vieillesse (art. 36) et l’éventuel avoir d’épargne spécial (art. 36*a*) sont proportionnellement convertis en une prestation partielle de vieillesse selon l’art. 39. Les parts résiduelles de l’avoir de vieillesse et de l’éventuel avoir d’épargne spécial continuent d’être gérées. Le gain assuré résiduel se calcule conformément aux dispositions applicables à l’activité à temps partiel (art. 21).[^95]
 
-<sup>4</sup> Si, à la cessation des rapports de travail, la personne assurée a droit à une rente partielle de vieillesse et si elle est âgée de moins de 70 ans, l’art. 37, al. 3 et 4, est applicable par analogie, sous réserve d’une continuation de la prévoyance en vertu de l’art. 18*c*.[^83]
+<sup>4</sup> Si, à la cessation des rapports de travail, la personne assurée a droit à une rente partielle de vieillesse et si elle est âgée de moins de 70 ans, l’art. 37, al. 3 et 4, est applicable par analogie, sous réserve d’une continuation de la prévoyance en vertu de l’art. 18*c*.[^96]
 
 ###### Art. 39 Rente de vieillesse
 
 <sup>1</sup> Sous réserve de l’art. 40, la prestation de vieillesse est versée sous forme de rente.
 
-<sup>2</sup> Le montant de la rente annuelle de vieillesse correspond à la somme de l’avoir de vieillesse selon l’art. 36, disponible au moment de la retraite, et d’un éventuel avoir d’épargne spécial (art. 36*a*) multipliée par le taux de conversion déterminant à l’âge de la retraite, conformément à l’annexe 3; en cas de divorce, l’art. 100, al. 4 et 5, est réservé.[^84]
+<sup>2</sup> Le montant de la rente annuelle de vieillesse correspond à la somme de l’avoir de vieillesse selon l’art. 36, disponible au moment de la retraite, et d’un éventuel avoir d’épargne spécial (art. 36*a*) multipliée par le taux de conversion déterminant à l’âge de la retraite, conformément à l’annexe 3; en cas de divorce, l’art. 100, al. 4 et 5, est réservé.[^97]
 
 <sup>3</sup> Le taux de conversion est déterminé au mois près.
 
 ###### Art. 40 Retrait en capital
 
-<sup>1</sup> Lors de la retraite, la personne assurée peut retirer, sous forme d’indemnité unique en capital, jusqu’à 100 % de la somme de l’avoir de vieillesse selon l’art. 36 et de l’éventuel avoir d’épargne spécial (art. 36*a*) disponible à ce moment-là pour la prestation de vieillesse. Si la personne assurée annonce le retrait en capital moins de trois mois avant la retraite, les frais administratifs prévus par le règlement sur les coûts lui sont imputés; le versement de l’indemnité en capital est effectué après le paiement des frais administratifs.[^85]
+<sup>1</sup> Lors de la retraite, la personne assurée peut retirer, sous forme d’indemnité unique en capital, jusqu’à 100 % de la somme de l’avoir de vieillesse selon l’art. 36 et de l’éventuel avoir d’épargne spécial (art. 36*a*) disponible à ce moment-là pour la prestation de vieillesse. Si la personne assurée annonce le retrait en capital moins de trois mois avant la retraite, les frais administratifs prévus par le règlement sur les coûts lui sont imputés; le versement de l’indemnité en capital est effectué après le paiement des frais administratifs.[^98]
 
-<sup>2</sup> …[^86]
+<sup>1bis</sup> Le retrait de la prestation de vieillesse sous forme de capital peut se faire en trois étapes au plus. Une étape comprend l’ensemble des retraits de prestations de vieillesse en capital effectués au cours d’une année civile.[^99]
 
-<sup>3</sup> Si les rapports de travail d’une personne assurée pouvant retirer une indemnité unique en capital sont, sans qu’il y ait faute de celle-ci, résiliés par l’employeur, cette personne peut, jusqu’à la retraite, annoncer un retrait en capital ou modifier une seule fois l’annonce déjà effectuée. L’al. 1 s’applique par analogie au paiement des frais administratifs.[^87]
+<sup>2</sup> …[^100]
+
+<sup>3</sup> …[^101]
 
 <sup>4</sup> Pour les personnes assurées mariées, le retrait sous forme d’indemnité en capital nécessite le consentement écrit et légalisé du conjoint ou de la conjointe. En lieu et place d’une légalisation, le conjoint ou la conjointe peut signer personnellement la déclaration de consentement, auprès de PUBLICA, sur présentation d’une pièce d’identité officielle.
 
 <sup>5</sup> La rente de vieillesse et les autres prestations assurées qui en découlent, à l’exception de la rente transitoire, sont réduites dans la mesure du retrait sous forme d’indemnité en capital.
 
-<sup>5bis</sup> Les parts de l’avoir de vieillesse financées par l’employeur au moment de la retraite de la personne assurée sont exclues du retrait en capital selon les dispositions relatives au droit du travail.[^88]
+<sup>5bis</sup> Les parts de l’avoir de vieillesse financées par l’employeur au moment de la retraite de la personne assurée sont exclues du retrait en capital selon les dispositions relatives au droit du travail.[^102]
 
-<sup>6</sup> Les prestations résultant d’un rachat (art. 32) ne peuvent être versées sous forme de capital avant l’échéance d’un délai de trois ans. Les rachats effectués en cas de divorce en vertu de l’art. 22*d* LFLP ne sont pas soumis à limitation.[^89]
+<sup>6</sup> Les prestations résultant d’un rachat (art. 32) ne peuvent être versées sous forme de capital avant l’échéance d’un délai de trois ans. Les rachats effectués en cas de divorce en vertu de l’art. 22*d* LFLP ne sont pas soumis à limitation.[^103]
 
-<sup>7</sup> Le retrait du capital est exclu si le maintien de l’assurance en vertu de l’art. 18*d* a duré plus de deux ans.[^90]
+<sup>7</sup> Le retrait du capital est exclu si le maintien de l’assurance en vertu de l’art. 18*d* a duré plus de deux ans.[^104]
 
 ###### Art. 41 Droit à une rente pour enfant du bénéficiaire d’une rente de vieillesse
 
 <sup>1</sup> Les bénéficiaires de rentes de vieillesse ont droit à une rente pour enfant pour tout enfant qui, à leur décès, aurait droit à une rente d’orphelin.
 
-<sup>2</sup> Pour les enfants âgés de plus de 18 ans qui sont en formation, une attestation de formation doit être fournie spontanément chaque année. À défaut d’attestation, le paiement de la rente pour enfant du bénéficiaire d’une rente de vieillesse est suspendu.[^91]
+<sup>2</sup> Pour les enfants âgés de plus de 18 ans qui sont en formation, une attestation de formation doit être fournie spontanément chaque année. À défaut d’attestation, le paiement de la rente pour enfant du bénéficiaire d’une rente de vieillesse est suspendu.[^105]
 
-###### Art. 42[^92] Montant de la rente pour enfant du bénéficiaire d’une rente de vieillesse
+###### Art. 42[^106] Montant de la rente pour enfant du bénéficiaire d’une rente de vieillesse
 
 La rente pour enfant du bénéficiaire d’une rente de vieillesse s’élève à un sixième de la rente de vieillesse en cours; en cas de divorce, l’art. 100, al. 6, 1<sup>re</sup> phrase, est réservé.
 
@@ -596,16 +605,16 @@ Un droit à des prestations pour survivants existe:
 
 <sup>2</sup>
 
-L’éventuel avoir d’épargne spécial (art. 36*a*) est dans tous les cas payé sous forme d’indemnité en capital, dans l’ordre suivant:[^93]
+L’éventuel avoir d’épargne spécial (art. 36*a*) est dans tous les cas payé sous forme d’indemnité en capital, dans l’ordre suivant:[^107]
 
 - a. au conjoint survivant ou à la conjointe survivante, ainsi qu’aux enfants ayant droit à une rente d’orphelin;
-- b.[^94] aux personnes à l’entretien desquelles la personne défunte subvenait de façon substantielle, ou à la personne qui avait formé avec elle une communauté de vie selon l’art. 45, al. 3, ininterrompue d’au moins cinq ans immédiatement avant le décès, ou à la personne qui doit subvenir à l’entretien d’un ou de plusieurs enfants communs;
+- b.[^108] aux personnes à l’entretien desquelles la personne défunte subvenait de façon substantielle, ou à la personne qui avait formé avec elle une communauté de vie selon l’art. 45, al. 3, ininterrompue d’au moins cinq ans immédiatement avant le décès, ou à la personne qui doit subvenir à l’entretien d’un ou de plusieurs enfants communs;
 - c. aux enfants n’ayant pas droit à une rente d’orphelin;
 - d. aux parents;
 - e. aux frères et sœurs;
-- f. aux héritiers légaux à l’exclusion des collectivités publiques.[^95]
+- f. aux héritiers légaux à l’exclusion des collectivités publiques.[^109]
 
-<sup>3</sup> L’indemnité en capital est répartie en parts égales entre tous les ayants droit du même groupe de bénéficiaires.[^96]
+<sup>3</sup> L’indemnité en capital est répartie en parts égales entre tous les ayants droit du même groupe de bénéficiaires.[^110]
 
 ###### Art. 44 Droit à une rente de viduité
 
@@ -614,7 +623,7 @@ L’éventuel avoir d’épargne spécial (art. 36*a*) est dans tous les cas pay
 En cas de décès de la personne assurée ou de la personne bénéficiaire d’une rente, la conjointe survivante ou le conjoint survivant a droit à une rente de viduité:
 
 - a. si elle ou s’il doit subvenir à l’entretien d’un enfant au moins;
-- b.[^97] si elle ou s’il a atteint l’âge de 40 ans et que le mariage avec la personne défunte a duré au moins deux ans, ou
+- b.[^111] si elle ou s’il a atteint l’âge de 40 ans et que le mariage avec la personne défunte a duré au moins deux ans, ou
 - c. si elle ou s’il perçoit une rente entière de l’AI ou acquiert le droit à une telle rente dans les deux ans qui suivent le décès de la conjointe ou du conjoint.
 
 <sup>2</sup>
@@ -622,15 +631,15 @@ En cas de décès de la personne assurée ou de la personne bénéficiaire d’u
 Le conjoint survivant ou la conjointe survivante qui ne remplit aucune de ces conditions a droit:
 
 - a. au décès de la personne assurée, à une indemnité unique équivalant au montant du capital-décès selon l’art. 50;
-- b. au décès de la personne bénéficiaire d’une rente, à une indemnité unique équivalant à trois rentes annuelles de viduité selon la LPP.[^98]
+- b. au décès de la personne bénéficiaire d’une rente, à une indemnité unique équivalant à trois rentes annuelles de viduité selon la LPP.[^112]
 
-<sup>2bis</sup> Si, dans l’un des cas visés à l’al. 2, le droit à une rente de viduité prend naissance après le versement de l’indemnité au conjoint survivant ou à la conjointe survivante, l’indemnité est prise en compte dans le calcul de la rente de viduité.[^99]
+<sup>2bis</sup> Si, dans l’un des cas visés à l’al. 2, le droit à une rente de viduité prend naissance après le versement de l’indemnité au conjoint survivant ou à la conjointe survivante, l’indemnité est prise en compte dans le calcul de la rente de viduité.[^113]
 
 <sup>3</sup> Le droit à la rente de viduité prend naissance au décès de la personne assurée ou de la personne bénéficiaire d’une rente, mais au plus tôt le lendemain du jour où cesse le droit de la personne défunte au salaire, à la jouissance du salaire, ou à la rente de vieillesse ou d’invalidité.
 
 <sup>4</sup> Le droit à la rente s’éteint en cas de mariage, de remariage ou de décès.
 
-<sup>5</sup> Le conjoint divorcé ou la conjointe divorcée a droit à une rente de viduité si le mariage a duré dix ans au moins et qu’une rente lui a été octroyée à la suite du divorce en vertu de l’art. 124*e*, al. 1, ou 126, al. 1, CC. Le droit existe aussi longtemps que cette rente doit être versée.[^100]
+<sup>5</sup> Le conjoint divorcé ou la conjointe divorcée a droit à une rente de viduité si le mariage a duré dix ans au moins et qu’une rente lui a été octroyée à la suite du divorce en vertu de l’art. 124*e*, al. 1, ou 126, al. 1, CC. Le droit existe aussi longtemps que cette rente doit être versée.[^114]
 
 ###### Art. 45 Droit à une rente de partenaire
 
@@ -638,7 +647,7 @@ Le conjoint survivant ou la conjointe survivante qui ne remplit aucune de ces co
 
 En cas de décès de la personne assurée ou de la personne bénéficiaire d’une rente, la partenaire survivante ou le partenaire survivant a droit à une rente de partenaire si elle ou s’il ne perçoit pas de rente de viduité, ou si elle ou s’il ne perçoit pas déjà une rente de partenaire d’une autre institution de prévoyance relevant du 2<sup>e</sup> pilier pour un autre cas de prévoyance, et:
 
-- a.[^101] si elle ou s’il a atteint l’âge de 40 ans et a formé avec la personne défunte une union libre ininterrompue au moins pendant les cinq dernières années précédant le décès, ou
+- a.[^115] si elle ou s’il a atteint l’âge de 40 ans et a formé avec la personne défunte une union libre ininterrompue au moins pendant les cinq dernières années précédant le décès, ou
 - b. si elle ou s’il doit subvenir à l’entretien d’un ou de plusieurs enfants communs qui, selon le présent règlement, ont droit à une rente d’orphelin.
 
 <sup>2</sup> Le droit à la rente de partenaire n’existe que si l’union libre a été annoncée à PUBLICA sous la forme d’un contrat de partenariat écrit. L’original du contrat, dûment signé par les deux partenaires, doit être remis du vivant de ceux-ci à PUBLICA.
@@ -647,7 +656,7 @@ En cas de décès de la personne assurée ou de la personne bénéficiaire d’u
 
 <sup>4</sup> Le droit à la rente de partenaire prend naissance au décès de la personne assurée ou de la personne bénéficiaire d’une rente, mais au plus tôt le lendemain du jour où cesse le droit de la personne défunte au salaire, à la jouissance du salaire, ou à la rente de vieillesse ou d’invalidité. Le partenaire survivant ou la partenaire survivante doit faire valoir son droit à une rente de partenaire au plus tard six mois après le décès de la personne assurée ou de la personne bénéficiaire d’une rente.
 
-<sup>5</sup> La durée d’une union libre est prise en compte dans le calcul de la durée du mariage subséquent lors de l’examen des conditions de l’art. 44, al. 1, let. b, en vue de l’octroi d’une rente de viduité, pour autant que l’original d’un contrat de partenariat, dûment signé par les deux partenaires, ait été remis à PUBLICA de leur vivant.[^102]
+<sup>5</sup> La durée d’une union libre est prise en compte dans le calcul de la durée du mariage subséquent lors de l’examen des conditions de l’art. 44, al. 1, let. b, en vue de l’octroi d’une rente de viduité, pour autant que l’original d’un contrat de partenariat, dûment signé par les deux partenaires, ait été remis à PUBLICA de leur vivant.[^116]
 
 <sup>6</sup>
 
@@ -673,35 +682,29 @@ Le droit à la rente s’éteint:
 
 La rente annuelle de viduité, de même que la rente de partenaire, s’élève:
 
-- a.
-  en cas de décès d’une personne assurée âgée de moins de 65 ans:
-  - – aux deux tiers de la rente d’invalidité assurée;
-- b.
-  en cas de décès d’une personne qui perçoit une rente de vieillesse ou d’invalidité:
-  - – aux deux tiers de la rente en cours;
-- c.
-  en cas de décès d’une personne assurée qui a atteint l’âge de 65 ans:
-  - – aux deux tiers de la rente de vieillesse acquise par la personne assurée au moment de son décès. La rente est calculée sur la base de l’avoir de vieillesse selon l’art. 36.
+- a. en cas de décès d’une personne assurée n’ayant pas encore atteint l’âge de référence: aux deux tiers de la rente d’invalidité assurée;
+- b. en cas de décès d’une personne qui perçoit une rente de vieillesse ou d’invalidité: aux deux tiers de la rente en cours;
+- c. en cas de décès d’une personne assurée ayant atteint l’âge de référence: aux deux tiers de la rente de vieillesse acquise par la personne assurée au moment de son décès. La rente est calculée sur la base de l’avoir de vieillesse selon l’art. 36.[^117]
 
-<sup>2</sup> Si le conjoint survivant ou la conjointe survivante, le partenaire survivant ou la partenaire survivante est plus jeune de plus de quinze ans que la personne défunte, que la durée du mariage ou de l’union libre est inférieure à cinq ans, et que la personne survivante ne doit pas subvenir à l’entretien d’un enfant au moins, la rente est diminuée de 2 % de son montant total pour chaque année entière ou partielle dépassant les quinze ans de différence d’âge existant entre l’ayant droit et la personne défunte.[^103]
+<sup>2</sup> Si le conjoint survivant ou la conjointe survivante, le partenaire survivant ou la partenaire survivante est plus jeune de plus de quinze ans que la personne défunte, que la durée du mariage ou de l’union libre est inférieure à cinq ans, et que la personne survivante ne doit pas subvenir à l’entretien d’un enfant au moins, la rente est diminuée de 2 % de son montant total pour chaque année entière ou partielle dépassant les quinze ans de différence d’âge existant entre l’ayant droit et la personne défunte.[^118]
 
-<sup>3</sup> La rente de viduité visée à l’art. 44, al. 5, correspond au plus au montant de la rente de viduité selon la LPP. …[^104]
+<sup>3</sup> La rente de viduité visée à l’art. 44, al. 5, correspond au plus au montant de la rente de viduité selon la LPP. …[^119]
 
-<sup>4</sup> Si, ajoutée aux prestations de survivants de l’AVS, elle dépasse le montant des prétentions découlant du jugement de divorce, elle est réduite du montant excédentaire. Les rentes de survivants de l’AVS ne sont prises en compte dans le calcul que dans la mesure où elles dépassent un droit propre à une rente d’invalidité de l’AI ou à une rente de vieillesse de l’AVS.[^105]
+<sup>4</sup> Si, ajoutée aux prestations de survivants de l’AVS, elle dépasse le montant des prétentions découlant du jugement de divorce, elle est réduite du montant excédentaire. Les rentes de survivants de l’AVS ne sont prises en compte dans le calcul que dans la mesure où elles dépassent un droit propre à une rente d’invalidité de l’AI ou à une rente de vieillesse de l’AVS.[^120]
 
-###### Art. 46a[^106] Perception du capital au lieu d’une rente de viduité ou d’une rente de partenaire
+###### Art. 46a[^121] Perception du capital au lieu d’une rente de viduité ou d’une rente de partenaire
 
 <sup>1</sup> La rente de viduité et la rente de partenaire mentionnées à l’art. 46, al. 1, let. a et c, peuvent être perçues entièrement ou partiellement sous forme d’indemnité unique en capital. Cela s’applique également à la rente de viduité et à la rente de partenaire en vertu de l’art. 46, al. 1, let. b, si la personne décédée percevait une rente d’invalidité.
 
-<sup>2</sup> Si l’ayant droit souhaite percevoir entièrement ou partiellement la rente de viduité ou la rente de partenaire sous forme de capital, il doit adresser à PUBLICA une déclaration écrite correspondante signée de sa main. Cette déclaration doit parvenir à PUBLICA au plus tard trois mois après le décès de la personne assurée ou de la personne bénéficiaire d’une rente. Les éventuels paiements de la rente sont déduits de l’indemnité en capital.[^107]
+<sup>2</sup> Si l’ayant droit souhaite percevoir entièrement ou partiellement la rente de viduité ou la rente de partenaire sous forme de capital, il doit adresser à PUBLICA une déclaration écrite correspondante signée de sa main. Cette déclaration doit parvenir à PUBLICA au plus tard trois mois après le décès de la personne assurée ou de la personne bénéficiaire d’une rente. Les éventuels paiements de la rente sont déduits de l’indemnité en capital.[^122]
 
 <sup>3</sup> L’indemnité en capital correspond à la valeur actualisée de la rente ainsi perçue.
 
 <sup>4</sup> La rente de viduité et la rente de partenaire sont réduites dans la mesure du retrait sous forme d’indemnité en capital.
 
-<sup>5</sup> Si le conjoint survivant ou la conjointe survivante, le partenaire survivant ou la partenaire survivante n’a pas encore 45 ans, l’indemnité en capital est diminuée de 2 % pour chaque année entière ou partielle entre l’âge de l’ayant droit au moment du décès de la personne assurée ou de celle qui percevait une rente d’invalidité et 45 ans. Toutefois, l’indemnité en capital entière équivaut au moins au capital-décès selon l’art. 50.[^108]
+<sup>5</sup> Si le conjoint survivant ou la conjointe survivante, le partenaire survivant ou la partenaire survivante n’a pas encore 45 ans, l’indemnité en capital est diminuée de 2 % pour chaque année entière ou partielle entre l’âge de l’ayant droit au moment du décès de la personne assurée ou de celle qui percevait une rente d’invalidité et 45 ans. Toutefois, l’indemnité en capital entière équivaut au moins au capital-décès selon l’art. 50.[^123]
 
-###### Art. 46b[^109] Capital-décès complémentaire
+###### Art. 46b[^124] Capital-décès complémentaire
 
 Si le capital-décès en vertu de l’art. 50 est supérieur à la réserve mathématique nécessaire à la rente selon l’art. 46, al. 1, la part excédentaire est versée sous forme d’indemnité unique en capital à l’ayant droit désigné à l’art. 44 ou 45.
 
@@ -713,7 +716,7 @@ Si le capital-décès en vertu de l’art. 50 est supérieur à la réserve math
 
 <sup>3</sup> Le droit à une rente d’orphelin dure jusqu’à ce que l’enfant ait eu 18 ans. Il dure jusqu’à l’âge de 25 ans s’il est démontré que l’enfant est encore en formation, ou s’il est invalide à raison de 70 % au moins au sens de la LAI.
 
-<sup>4</sup> Pour les enfants âgés de plus de 18 ans qui sont en formation, une attestation de formation doit être fournie spontanément chaque année. À défaut d’attestation, le paiement de la rente d’orphelin est suspendu.[^110]
+<sup>4</sup> Pour les enfants âgés de plus de 18 ans qui sont en formation, une attestation de formation doit être fournie spontanément chaque année. À défaut d’attestation, le paiement de la rente d’orphelin est suspendu.[^125]
 
 <sup>5</sup> Ont également droit à une rente d’orphelin les enfants confiés en garde et les enfants du conjoint ou de la conjointe, à l’entretien desquels la personne assurée ou la personne bénéficiaire d’une rente était tenue de subvenir.
 
@@ -723,15 +726,9 @@ Si le capital-décès en vertu de l’art. 50 est supérieur à la réserve math
 
 La rente d’orphelin s’élève:
 
-- a.
-  en cas de décès d’une personne assurée âgée de moins de 65 ans:
-  - – à un sixième de la rente d’invalidité assurée;
-- b.[^111]
-  en cas de décès d’une personne qui perçoit une rente de vieillesse ou d’invalidité:
-  - – à un sixième de la rente en cours; en cas de divorce, l’art. 100, al. 6, 2<sup>e</sup> phrase, est réservé;
-- c.
-  en cas de décès d’une personne assurée qui a atteint l’âge de 65 ans:
-  - – à un sixième de la rente de vieillesse acquise par la personne assurée au moment du décès. La rente est calculée sur la base de l’avoir de vieillesse selon l’art. 36.
+- a. en cas de décès d’une personne assurée n’ayant pas encore atteint l’âge de référence: à un sixième de la rente d’invalidité assurée;
+- b. en cas de décès d’une personne qui perçoit une rente de vieillesse ou d’invalidité: à un sixième de la rente en cours; en cas de divorce, l’art. 100, al. 6, 2<sup>e</sup> phrase, est réservé;
+- c. en cas de décès d’une personne assurée ayant atteint l’âge de référence: à un sixième de la rente de vieillesse acquise par la personne assurée au moment du décès; la rente est calculée sur la base de l’avoir de vieillesse selon l’art. 36.[^126]
 
 <sup>2</sup> Les orphelins de père et de mère perçoivent la double rente d’orphelin.
 
@@ -739,28 +736,29 @@ La rente d’orphelin s’élève:
 
 <sup>1</sup>
 
-Lorsqu’une personne assurée décède et qu’il n’existe aucun droit selon les art. 44 et 45, PUBLICA verse un capital-décès.[^112] Indépendamment du droit successoral, les ayants droit sont, dans l’ordre suivant:
+Lorsqu’une personne assurée décède et qu’il n’existe aucun droit à une rente en vertu des art. 44, al. 1 et 2, et 45, PUBLICA verse un capital-décès. Le droit à un capital-décès n’est pas exclu en cas d’octroi d’une rente de viduité au conjoint divorcé ou à la conjointe divorcée selon l’art. 44, al. 5. Indépendamment du droit successoral, les ayants droit sont, dans l’ordre suivant:[^127]
 
 - a. des personnes qui étaient soutenues de manière substantielle par la personne assurée;
-- b.[^113] la personne qui a formé avec la personne assurée une communauté de vie ininterrompue d’au moins cinq ans immédiatement avant le décès ou qui doit subvenir à l’entretien d’un ou de plusieurs enfants communs, pour autant que soient réunies les conditions du droit aux prestations prévues à l’art. 45, al. 2 et 3;
+- b.[^128] la personne qui a formé avec la personne assurée une communauté de vie ininterrompue d’au moins cinq ans immédiatement avant le décès ou qui doit subvenir à l’entretien d’un ou de plusieurs enfants communs, pour autant que soient réunies les conditions du droit aux prestations prévues à l’art. 45, al. 2 et 3;
 - c. les enfants de la personne assurée;
-- d. les parents.
+- d. les parents;
+- e.[^129] les frères et sœurs.
 
-<sup>2</sup> N’ont pas droit à des prestations les personnes visées à l’al. 1, let. a et b, qui perçoivent une rente de viduité ou une rente de partenaire d’une autre institution de prévoyance.[^114]
+<sup>2</sup> N’ont pas droit à des prestations les personnes visées à l’al. 1, let. a et b, qui perçoivent une rente de viduité ou une rente de partenaire d’une autre institution de prévoyance.[^130]
 
 <sup>3</sup> Le capital-décès est réparti en parts égales entre les ayants droit du même groupe de bénéficiaires.
 
-<sup>4</sup> Si personne ne fait valoir de droit à des prestations dans le délai d’un an à compter du décès de la personne assurée, le capital-décès revient à la caisse de prévoyance de la Confédération.[^115]
+<sup>4</sup> Si personne ne fait valoir de droit à des prestations dans le délai d’un an à compter du décès de la personne assurée, le capital-décès revient à la caisse de prévoyance de la Confédération.[^131]
 
-###### Art. 50 Montant du capital-décès
+###### Art. 50[^132] Montant du capital-décès
 
-Le capital-décès équivaut à la moitié de l’avoir de vieillesse au moment du décès de la personne assurée. Il est diminué de la valeur actualisée d’une éventuelle rente d’orphelin (art. 47 et 48).[^116]
+Le capital-décès correspond à une indemnité en capital d’un montant égal à 100 % de l’avoir de vieillesse au moment du décès de la personne assurée. Il est diminué de la valeur actuelle d’une rente d’orphelin (art. 47 et 48) et d’une rente de viduité octroyée à un conjoint divorcé ou à une conjointe divorcée (art. 44, al. 5).
 
 ## Section 3 Prestations d’invalidité
 
 ###### Art. 51 Invalidité
 
-<sup>1</sup> …[^117]
+<sup>1</sup> …[^133]
 
 <sup>2</sup>
 
@@ -772,15 +770,15 @@ Le capital-décès équivaut à la moitié de l’avoir de vieillesse au moment 
 
 <sup>3</sup> Est réputée incapacité de travail toute perte, totale ou partielle, de l’aptitude de la personne assurée à accomplir dans sa profession ou son domaine d’activité le travail qui peut raisonnablement être exigé d’elle, si cette perte résulte d’une atteinte à sa santé physique, mentale ou psychique. En cas d’incapacité de travail de longue durée, l’activité qui peut être exigée d’elle peut aussi relever d’une autre profession ou d’un autre domaine d’activité (art. 6 LPGA).
 
-<sup>4</sup> En cas de retraite avant l’âge de 65 ans, le droit à une rente d’invalidité ne peut prendre naissance que si l’incapacité de travail invalidante est survenue avant la retraite.
+<sup>4</sup> En cas de retraite avant l’âge de référence, le droit à une rente d’invalidité ne prend naissance que si l’incapacité de travail invalidante est survenue avant la retraite.[^134]
 
-###### Art. 52[^118] Début du droit et du paiement des prestations
+###### Art. 52[^135] Début du droit et du paiement des prestations
 
 <sup>1</sup> Les dispositions de la LAI s’appliquent par analogie au début du droit aux prestations d’invalidité (art. 26, al. 1, LPP).
 
 <sup>2</sup> Le paiement de prestations d’invalidité suppose une décision définitive de l’AI. Il commence le premier jour qui suit la fin du droit de la personne invalide au salaire versé par l’employeur.
 
-###### Art. 52a[^119] Fin du droit
+###### Art. 52a[^136] Fin du droit
 
 <sup>1</sup>
 
@@ -788,11 +786,11 @@ Le droit de la personne bénéficiaire d’une rente à des prestations d’inva
 
 - a. au décès de celle-ci;
 - b. dans la mesure du recouvrement de la capacité de gain, sous réserve de l’art. 52*b*, al. 1 et 2, ou
-- c. à l’âge de 65 ans.
+- c. à l’âge de référence.
 
-<sup>2</sup> Dès l’âge de 65 ans, une rente de vieillesse est versée en lieu et place de la rente d’invalidité. Cette rente de vieillesse ne peut pas être perçue sous forme de capital.
+<sup>2</sup> Dès l’âge de référence, une rente de vieillesse est versée en lieu et place de la rente d’invalidité. Cette rente de vieillesse ne peut pas être perçue sous forme de capital.
 
-###### Art. 52b[^120] Droit en cas de réduction ou de suppression de la rente AI
+###### Art. 52b[^137] Droit en cas de réduction ou de suppression de la rente AI
 
 <sup>1</sup> Si la rente AI est réduite ou supprimée du fait de l’abaissement du taux d’invalidité, la personne bénéficiaire d’une rente reste assurée avec les mêmes droits durant trois ans, pour autant qu’elle ait, avant la réduction ou la suppression de sa rente AI, participé à des mesures de nouvelle réadaptation, ou que sa rente AI ait été réduite ou supprimée du fait de la reprise d’une activité lucrative ou d’une augmentation de son taux d’activité (art. 26*a*, al. 1, LPP).
 
@@ -804,7 +802,7 @@ Le droit de la personne bénéficiaire d’une rente à des prestations d’inva
 
 ###### Art. 53 Libération de l’obligation du paiement des cotisations d’épargne et de la prime de risque
 
-<sup>1</sup> Tant que dure le droit aux prestations d’invalidité, la personne invalide et l’employeur sont libérés, dans une mesure correspondant au droit à la rente, du paiement des cotisations d’épargne selon l’art. 24 et de la prime de risque selon l’art. 26.[^121]
+<sup>1</sup> Tant que dure le droit aux prestations d’invalidité, la personne invalide et l’employeur sont libérés, dans une mesure correspondant au droit à la rente, du paiement des cotisations d’épargne selon l’art. 24 et de la prime de risque selon l’art. 26.[^138]
 
 <sup>2</sup>
 
@@ -817,13 +815,13 @@ Cette libération:
 
 <sup>1</sup> L’avoir de vieillesse de la personne invalide est réparti en fonction du droit à la rente, en une part active et une part passive.
 
-<sup>2</sup> La part passive de l’avoir de vieillesse de la personne assurée est augmentée des bonifications annuelles de vieillesse qui lui auraient été créditées si elle n’était pas devenue invalide; le gain assuré au moment de la survenance de l’incapacité de travail invalidante est déterminant. D’éventuelles compensations du renchérissement accordées jusqu’au début du droit à la rente d’invalidité ne sont pas prises en compte.[^122]
+<sup>2</sup> La part passive de l’avoir de vieillesse de la personne assurée est augmentée des bonifications annuelles de vieillesse qui lui auraient été créditées si elle n’était pas devenue invalide; le gain assuré au moment de la survenance de l’incapacité de travail invalidante est déterminant. D’éventuelles compensations du renchérissement accordées jusqu’au début du droit à la rente d’invalidité ne sont pas prises en compte.[^139]
 
 <sup>3</sup> Pour le calcul de la rente de vieillesse, l’art. 39 est applicable par analogie.
 
-<sup>4</sup> En cas de réinsertion, la prestation de sortie correspond à la part de l’avoir de vieillesse constitué selon l’al. 2 qui redevient active suite à l’extinction du droit à la rente d’invalidité; en cas de divorce, l’art. 100, al. 3, 1<sup>re</sup> phrase, est réservé.[^123]
+<sup>4</sup> En cas de réinsertion, la prestation de sortie correspond à la part de l’avoir de vieillesse constitué selon l’al. 2 qui redevient active suite à l’extinction du droit à la rente d’invalidité; en cas de divorce, l’art. 100, al. 3, 1<sup>re</sup> phrase, est réservé.[^140]
 
-###### Art. 55[^124] Traitement de l’avoir d’épargne spécial en cas d’invalidité
+###### Art. 55[^141] Traitement de l’avoir d’épargne spécial en cas d’invalidité
 
 <sup>1</sup>
 
@@ -836,29 +834,42 @@ En cas d’invalidité partielle, l’ayant droit peut disposer de son avoir d�
 
 <sup>3</sup> En cas de décès, l’avoir d’épargne spécial est versé selon l’art. 43, al. 2.
 
-###### Art. 56 Étendue du droit à la rente d’invalidité
+###### Art. 56[^142] Étendue du droit à la rente d’invalidité
 
-La personne invalide a droit:
+<sup>1</sup> L’étendue de la rente d’invalidité dépend du taux d’invalidité au sens de la LAI[^143] et correspond à un pourcentage de la rente d’invalidité entière:
 
-- a. à un quart de rente, en cas d’invalidité de 40 % au moins au sens de la LAI;
-- b. à une demi-rente, en cas d’invalidité de 50 % au moins au sens de la LAI;
-- c. à trois quarts de rente, en cas d’invalidité de 60 % au moins au sens de la LAI;
-- d. à une rente entière, en cas d’invalidité de 70 % au moins au sens de la LAI.
+| Taux d’invalidité au sens de la LAI | Étendue de la rente d’invalidité |
+|---|---|
+| 0–39 % | 0,0 % |
+| 40 % | 25,0 % |
+| 41 % | 27,5 % |
+| 42 % | 30,0 % |
+| 43 % | 32,5 % |
+| 44 % | 35,0 % |
+| 45 % | 37,5 % |
+| 46 % | 40,0 % |
+| 47 % | 42,5 % |
+| 48 % | 45,0 % |
+| 49 % | 47,5 % |
+| 50–69 % | correspond au taux d’invalidité variant entre 50 et 69 % |
+| 70–100 % | 100,0 % |
+
+<sup>2</sup> La modification de l’étendue de la rente d’invalidité suppose une modification d’au moins 5 points de pourcentage du taux d’invalidité au sens de la LAI (art. 17, al. 1, let. a, LPGA[^144]); l’art. 52*b*, al. 1 et 2, est réservé.
 
 ###### Art. 57 Calcul de la rente d’invalidité
 
 <sup>1</sup>
 
-Les prestations d’invalidité sont calculées sur la base du taux de conversion applicable à l’âge ordinaire de l’AVS (annexe 3). Sous réserve, en cas de divorce, de l’art. 100, al. 3, l’avoir de vieillesse pris en compte se compose:[^125]
+Les prestations d’invalidité sont calculées sur la base du taux de conversion applicable à l’âge de référence[^145] (annexe 3). Sous réserve, en cas de divorce, de l’art. 100, al. 3, l’avoir de vieillesse pris en compte se compose:[^146]
 
 - a. de l’avoir de vieillesse selon l’art. 36 que la personne assurée a accumulé jusqu’à la naissance du droit à la prestation d’invalidité, et
-- b. de la somme des bonifications de vieillesse selon l’art. 24, depuis la naissance du droit à la prestation d’invalidité jusqu’à l’âge de 65 ans. Le gain assuré au moment de la survenance de l’incapacité de travail invalidante est déterminant pour le montant des bonifications de vieillesse. D’éventuelles compensations du renchérissement accordées jusqu’au début du droit à la rente d’invalidité ne sont pas prises en compte.[^126]
+- b. de la somme des bonifications de vieillesse selon l’art. 24, depuis la naissance du droit à la prestation d’invalidité jusqu’à l’âge de référence. Le gain assuré au moment de la survenance de l’incapacité de travail invalidante est déterminant pour le montant des bonifications de vieillesse. D’éventuelles compensations du renchérissement accordées jusqu’au début du droit à la rente d’invalidité ne sont pas prises en compte.[^147]
 
-<sup>2</sup> L’avoir de vieillesse et les bonifications de vieillesse sont rémunérés à hauteur de 2 %. L’art. 36*b*, al. 1 et 2, est applicable.[^127]
+<sup>2</sup> L’avoir de vieillesse et les bonifications de vieillesse sont rémunérés à hauteur de 2 %. L’art. 36*b*, al. 1 et 2, est applicable.[^148]
 
-<sup>3</sup> Les rachats payés après la survenance de l’incapacité de travail invalidante ne sont pas pris en compte lors du calcul de l’avoir de vieillesse selon l’al. 1. Ces rachats sont restitués.[^128]
+<sup>3</sup> Les rachats payés après la survenance de l’incapacité de travail invalidante ne sont pas pris en compte lors du calcul de l’avoir de vieillesse selon l’al. 1. Ces rachats sont restitués.[^149]
 
-<sup>4</sup> La prestation d’invalidité ne doit pas dépasser 60 % du gain assuré à la survenance de l’incapacité de travail invalidante. D’éventuelles compensations du renchérissement accordées jusqu’à début du droit à la rente d’invalidité ne sont pas prises en compte.[^129]
+<sup>4</sup> La prestation d’invalidité ne doit pas dépasser 60 % du gain assuré à la survenance de l’incapacité de travail invalidante. D’éventuelles compensations du renchérissement accordées jusqu’à début du droit à la rente d’invalidité ne sont pas prises en compte.[^150]
 
 <sup>5</sup> Si le droit à une rente d’invalidité prend naissance lors d’un congé non payé ou partiellement payé, le dernier gain assuré avant le début du congé est déterminant pour le calcul de la rente d’invalidité.
 
@@ -868,34 +879,34 @@ Les prestations d’invalidité sont calculées sur la base du taux de conversio
 
 <sup>1</sup> Les bénéficiaires d’une rente d’invalidité ont droit à une rente pour enfant pour chaque enfant qui, à leur décès, aurait droit à une rente d’orphelin.
 
-<sup>2</sup> Pour les enfants âgés de plus de 18 ans qui sont en formation, une attestation de formation doit être fournie spontanément chaque année. À défaut d’attestation, le paiement de la rente pour enfant du bénéficiaire d’une rente d’invalidité est suspendu.[^130]
+<sup>2</sup> Pour les enfants âgés de plus de 18 ans qui sont en formation, une attestation de formation doit être fournie spontanément chaque année. À défaut d’attestation, le paiement de la rente pour enfant du bénéficiaire d’une rente d’invalidité est suspendu.[^151]
 
-###### Art. 59[^131] Montant de la rente pour enfant du bénéficiaire d’une rente d’invalidité
+###### Art. 59[^152] Montant de la rente pour enfant du bénéficiaire d’une rente d’invalidité
 
 La rente pour enfant du bénéficiaire d’une rente d’invalidité s’élève à un sixième de la rente d’invalidité; en cas de divorce, l’art. 100, al. 6, 1<sup>re</sup> phrase, est réservé.
 
-# Chapitre 7 Rente transitoire et plan social[^132]
+# Chapitre 7 Rente transitoire et plan social[^153]
 
 ###### Art. 60 Droit
 
-<sup>1</sup> Les bénéficiaires d’une rente de vieillesse ont droit à une rente transitoire, qui correspond au taux de retraite, dès qu’ils perçoivent une rente de vieillesse, et ce, jusqu’à l’âge ordinaire de l’AVS.[^133]
+<sup>1</sup> Les bénéficiaires d’une rente de vieillesse ont droit à une rente transitoire, qui correspond au taux de retraite, dès qu’ils perçoivent une rente de vieillesse, et ce, jusqu’à l’âge de référence.[^154]
 
 <sup>2</sup> La personne assurée doit communiquer à PUBLICA, au plus tard trois mois avant de percevoir la rente de vieillesse, si elle veut recevoir une rente transitoire entière, une rente transitoire partielle, ou si elle ne veut pas en recevoir du tout.
 
 <sup>3</sup> L’employeur et la personne assurée doivent, au plus tard à la naissance du droit à la rente, verser à PUBLICA leur participation respective, définie par les dispositions du droit du travail, au financement de la rente transitoire sollicitée.
 
-<sup>4</sup> La personne assurée communique à PUBLICA, au plus tard trois mois avant de percevoir la rente transitoire, sa décision quant au mode de financement de sa part, celui-ci devant s’effectuer selon l’un des principes de calcul suivants:[^134]
+<sup>4</sup> La personne assurée communique à PUBLICA, au plus tard trois mois avant de percevoir la rente transitoire, sa décision quant au mode de financement de sa part, celui-ci devant s’effectuer selon l’un des principes de calcul suivants:[^155]
 
-a. par une réduction immédiate et à vie de la rente de vieillesse à laquelle elle a droit selon l’art. 39 (annexe 4, ch. I, tableau 1 ou 2);
+a.[^156] par une réduction immédiate et à vie de la rente de vieillesse à laquelle elle a droit selon l’art. 39 (annexe 4, ch. I);
 
 - b. par un rachat de la réduction prévue à la let. a (annexe 4, ch. II), ou
-- c. par une réduction à vie, dès l’âge ordinaire de l’AVS, de la rente de vieillesse à laquelle elle a droit selon l’art. 39 et des prestations qui découlent de cette rente (annexe 5, ch. I, tableau 1 ou 2).[^135]
+- c.[^157] par une réduction à vie, dès l’âge de référence, de la rente de vieillesse à laquelle elle a droit selon l’art. 39 et des prestations qui découlent de cette rente (annexe 5, ch. I).[^158]
 
-<sup>4bis</sup> Si la personne assurée communique à PUBLICA sa décision relative au financement moins de trois mois avant la perception de la rente transitoire, les frais administratifs prévus par le règlement sur les coûts lui sont facturés.[^136]
+<sup>4bis</sup> Si la personne assurée communique à PUBLICA sa décision relative au financement moins de trois mois avant la perception de la rente transitoire, les frais administratifs prévus par le règlement sur les coûts lui sont facturés.[^159]
 
-<sup>5</sup> Si la personne bénéficiaire d’une rente, qui avait opté pour le financement selon l’al. 4, let. c, décède avant d’atteindre l’âge ordinaire de l’AVS, les prestations pour survivants sont réduites de manière actuarielle (annexe 5, ch. II).[^137]
+<sup>5</sup> Si la personne bénéficiaire d’une rente, qui avait opté pour le financement selon l’al. 4, let. c, décède avant d’atteindre l’âge de référence, les prestations pour survivants sont réduites de manière actuarielle (annexe 5, ch. II).[^160]
 
-<sup>6</sup> La personne qui perçoit sa rente de vieillesse sous forme de capital ne peut demander le versement d’une rente transitoire que si elle procède au rachat selon l’al. 4, let. b.[^138]
+<sup>6</sup> La personne qui perçoit sa rente de vieillesse sous forme de capital ne peut demander le versement d’une rente transitoire que si elle procède au rachat selon l’al. 4, let. b.[^161]
 
 ###### Art. 61 Montant de la rente transitoire
 
@@ -903,9 +914,9 @@ a. par une réduction immédiate et à vie de la rente de vieillesse à laquelle
 
 <sup>2</sup> Les employeurs annoncent à PUBLICA le taux d’occupation moyen, au plus tard trois mois avant le départ à la retraite de la personne assurée.
 
-###### Art. 62et 63[^139]
+###### Art. 62et 63[^162]
 
-###### Art. 64[^140] Prestations du plan social[^141]
+###### Art. 64[^163] Prestations du plan social[^164]
 
 <sup>1</sup> Si, compte tenu des dispositions relatives au droit du travail, les rapports de travail sont résiliés selon un plan social, la personne assurée a droit à une rente de vieillesse à vie et à une rente transitoire selon l’art. 61, intégralement financée par l’employeur.
 
@@ -913,14 +924,15 @@ a. par une réduction immédiate et à vie de la rente de vieillesse à laquelle
 
 Si la personne assurée est âgée de plus de 60 ans mais de moins de 63 ans au moment de la naissance du droit aux prestations de vieillesse, elle perçoit la rente de vieillesse qui lui reviendrait en cas de départ à la retraite après l’âge de 63 ans. L’avoir de vieillesse pris en compte se compose:
 
-- a. de l’avoir de vieillesse selon l’art. 36 que la personne assurée a accumulé jusqu’à la naissance du droit aux prestations de vieillesse, et
-- b. de la somme des bonifications de vieillesse selon l’art. 24, depuis la naissance du droit aux prestations de vieillesse jusqu’à l’âge de 63 ans; le gain assuré immédiatement avant la naissance du droit aux prestations de vieillesse est déterminant pour le montant des bonifications de vieillesse.
+- a. de l’avoir de vieillesse selon l’art. 36 que la personne assurée a accumulé jusqu’à la naissance du droit aux prestations de vieillesse;
+- b. de la somme des bonifications de vieillesse selon l’art. 24, depuis la naissance du droit aux prestations de vieillesse jusqu’à l’âge de 63 ans; le gain assuré immédiatement avant la naissance du droit aux prestations de vieillesse est déterminant pour le montant des bonifications de vieillesse, et
+- c.[^165] d’un intérêt annuel de 2 %, depuis la naissance du droit aux prestations de vieillesse jusqu’à l’âge de 63 ans; l’art. 36*b*, al. 1 et 2, est applicable par analogie.
 
 <sup>3</sup> Si la personne assurée a atteint l’âge de 63 ans au moment de la naissance du droit aux prestations de vieillesse, elle perçoit la rente de vieillesse selon l’art. 39.
 
 <sup>4</sup> L’éventuel avoir d’épargne spécial peut être utilisé pour augmenter la rente de vieillesse définie selon les al. 2 et 3. L’avoir de vieillesse et l’éventuel avoir d’épargne spécial peuvent être retirés sous forme d’indemnité unique en capital conformément à l’art. 40.
 
-<sup>5</sup> L’employeur verse à PUBLICA la réserve mathématique nécessaire au financement de la rente de vieillesse selon l’al. 2 et de la rente transitoire.[^142]
+<sup>5</sup> L’employeur verse à PUBLICA la réserve mathématique nécessaire au financement de la rente de vieillesse selon l’al. 2 et de la rente transitoire.[^166]
 
 # Chapitre 8 Dispositions communes relatives aux prestations
 
@@ -934,11 +946,11 @@ Si la personne assurée est âgée de plus de 60 ans mais de moins de 63 ans au 
 
 <sup>1</sup>
 
-En lieu et place d’une rente, PUBLICA alloue toujours une indemnité en capital calculée selon ses propres principes actuariels:[^143]
+En lieu et place d’une rente, PUBLICA alloue toujours une indemnité en capital calculée selon ses propres principes actuariels:[^167]
 
 - a. si la rente de vieillesse est inférieure à 10 %, ou si la rente pour enfant du bénéficiaire d’une rente de vieillesse est inférieure à 2 %, du montant minimum de la rente de vieillesse au sens de l’art. 34 LAVS;
 - b. si la rente de viduité ou la rente de partenaire est inférieure à 6 %, ou si la rente d’orphelin est inférieure à 2 %, du montant minimum de la rente de vieillesse au sens de l’art. 34 LAVS;
-- c.[^144] si la rente d’invalidité est inférieure à 10 % ou si la rente pour enfant du bénéficiaire d’une rente d’invalidité est inférieure à 2 % du montant minimum de la rente de vieillesse au sens de l’art. 34 LAVS.
+- c.[^168] si la rente d’invalidité est inférieure à 10 % ou si la rente pour enfant du bénéficiaire d’une rente d’invalidité est inférieure à 2 % du montant minimum de la rente de vieillesse au sens de l’art. 34 LAVS.
 
 <sup>2</sup> Le paiement sous forme de capital éteint toute autre prétention de la personne assurée ou de ses survivants envers PUBLICA, spécialement à d’éventuelles adaptations à l’évolution des prix, imposées par la loi ou volontaires, ainsi qu’à une rente pour enfant du bénéficiaire d’une rente de vieillesse ou d’invalidité.
 
@@ -962,19 +974,19 @@ Si PUBLICA est tenue de verser la prestation préalable parce que l’institutio
 
 <sup>2</sup> Les prestations périodiques de PUBLICA sont toujours versées dans les dix premiers jours du mois.
 
-<sup>3</sup> Les prestations sous forme d’indemnité en capital sont versées dans les 30 jours qui suivent la naissance du droit à la prestation.[^145]
+<sup>3</sup> Les prestations sous forme d’indemnité en capital sont versées dans les 30 jours qui suivent la naissance du droit à la prestation.[^169]
 
 <sup>4</sup> Une prestation complète est versée pour le mois au cours duquel le droit à celle-ci prend naissance ou s’éteint.
 
-###### Art. 71[^146] Rectification des prestations
+###### Art. 71[^170] Rectification des prestations
 
 <sup>1</sup> S’il s’avère ultérieurement qu’une prestation n’a pas été correctement fixée, PUBLICA corrige l’erreur.
 
-<sup>2</sup> Si PUBLICA a versé des rentes trop basses, elle effectue sans délai le paiement complémentaire dû suite à la rectification, sans intérêts. Si PUBLICA est mise en demeure, elle paie des intérêts moratoires selon l’annexe 1.[^147]
+<sup>2</sup> Si PUBLICA a versé des rentes trop basses, elle effectue sans délai le paiement complémentaire dû suite à la rectification, sans intérêts. Si PUBLICA est mise en demeure, elle paie des intérêts moratoires selon l’annexe 1.[^171]
 
 ###### Art. 72 Remboursement de prestations indûment perçues
 
-<sup>1</sup> La personne qui accepte une prestation de PUBLICA à laquelle elle n’a pas droit doit la rembourser avec les intérêts (annexe 1, ch. 4).[^148]
+<sup>1</sup> La personne qui accepte une prestation de PUBLICA à laquelle elle n’a pas droit doit la rembourser avec les intérêts (annexe 1, ch. 4).[^172]
 
 <sup>2</sup> PUBLICA peut renoncer partiellement ou totalement au remboursement des prestations en présence de cas de rigueur ou pour des raisons d’économie administrative. La Commission de la caisse définit les modalités dans un règlement sur les cas de rigueur.
 
@@ -1000,7 +1012,7 @@ Les rentes de vieillesse, de survivants et d’invalidité sont adaptées à l�
 
 <sup>2</sup> En présence de cas de rigueur, on pourra renoncer, en tout ou en partie, à la réduction des prestations. La Commission de la caisse définit les modalités dans un règlement sur les cas de rigueur.
 
-###### Art. 77[^149] Surindemnisation
+###### Art. 77[^173] Surindemnisation
 
 <sup>1</sup> Le calcul de surindemnisation est soumis aux art. 34*a* LPP et 24, 24*a* et 25 OPP 2. En dérogation à l’art. 34*a*, al. 1, LPP, les prestations de survivants, d’invalidité et d’invalidité professionnelle de PUBLICA ajoutées aux autres prestations ayant la même nature et le même but et aux autres revenus à prendre en compte ne doivent pas dépasser 100 % du gain annuel dont on peut présumer que l’intéressé est privé.
 
@@ -1028,7 +1040,7 @@ Dès la survenance de l’événement dommageable, PUBLICA est subrogée, jusqu�
 
 ###### Art. 80 Droit en cas de résiliation du contrat de travail avant le 1<sup>er</sup> janvier qui suit le 21<sup>e</sup> anniversaire
 
-Si les rapports de travail cessent avant le 1<sup>er</sup> janvier de l’année qui suit le 21<sup>e</sup> anniversaire de la personne assurée, aucune prestation de sortie n’est due, à moins que la personne assurée n’ait apporté une prestation de sortie lors de son admission à PUBLICA. Dans ce cas, elle a droit à la prestation de sortie apportée, y compris les intérêts (annexe 1, ch. 5).[^150]
+Si les rapports de travail cessent avant le 1<sup>er</sup> janvier de l’année qui suit le 21<sup>e</sup> anniversaire de la personne assurée, aucune prestation de sortie n’est due, à moins que la personne assurée n’ait apporté une prestation de sortie lors de son admission à PUBLICA. Dans ce cas, elle a droit à la prestation de sortie apportée, y compris les intérêts (annexe 1, ch. 5).[^174]
 
 ###### Art. 81 Droit en cas de résiliation totale du contrat de travail avant l’âge de 60 ans
 
@@ -1036,7 +1048,7 @@ Si les rapports de travail cessent avant le 1<sup>er</sup> janvier de l’année
 
 <sup>2</sup> En cas d’invalidité partielle de la personne assurée, le droit à la prestation de sortie est limité à la part active de l’assurance.
 
-###### Art. 81a[^151] Droit en cas d’arrêt de l’assurance en vertu de l’art. 18d
+###### Art. 81a[^175] Droit en cas d’arrêt de l’assurance en vertu de l’art. 18d
 
 Lorsque l’assurance en vertu de l’art. 18*d* s’arrête sans qu’un cas d’assurance se soit produit, le droit à la prestation de sortie est régi par l’art. 18*d*, al. 8 et 9.
 
@@ -1050,9 +1062,9 @@ Lorsque l’assurance en vertu de l’art. 18*d* s’arrête sans qu’un cas d�
 
 <sup>4</sup> À défaut de communication de la personne assurée, PUBLICA transfère la prestation de sortie à l’institution supplétive, au plus tôt après un délai de six mois et au plus tard après deux ans.
 
-<sup>5</sup> La rémunération de la prestation de sortie est régie par l’art. 2, al. 3 et 4, LFLP (annexe 1, ch. 6).[^152]
+<sup>5</sup> La rémunération de la prestation de sortie est régie par l’art. 2, al. 3 et 4, LFLP (annexe 1, ch. 6).[^176]
 
-<sup>6</sup> Si une personne assurée réduit son taux d’occupation, sans qu’un cas de prévoyance ne soit survenu, la totalité de l’avoir de vieillesse accumulé jusqu’à cette date reste à PUBLICA. Dans les trois mois qui suivent la réduction du taux d’occupation, la personne assurée peut toutefois solliciter, par écrit, le transfert de l’avoir de vieillesse correspondant à cette réduction. Les al. 1 et 3 sont applicables par analogie pour le transfert de cette part. Est réservée la continuation de la prévoyance en vertu de l’art. 18*c* pour les personnes assurées après leur 58<sup>e</sup> anniversaire, mais avant leur 60<sup>e</sup>. L’art. 84*a* s’applique aux réductions du taux d’occupation après l’âge de 60 ans.[^153]
+<sup>6</sup> Si une personne assurée réduit son taux d’occupation, sans qu’un cas de prévoyance ne soit survenu, la totalité de l’avoir de vieillesse accumulé jusqu’à cette date reste à PUBLICA. Dans les trois mois qui suivent la réduction du taux d’occupation, la personne assurée peut toutefois solliciter, par écrit, le transfert de l’avoir de vieillesse correspondant à cette réduction. Les al. 1 et 3 sont applicables par analogie pour le transfert de cette part. Est réservée la continuation de la prévoyance en vertu de l’art. 18*c* pour les personnes assurées après leur 58<sup>e</sup> anniversaire, mais avant leur 60<sup>e</sup>. L’art. 84*a* s’applique aux réductions du taux d’occupation après l’âge de 60 ans.[^177]
 
 ###### Art. 83 Paiement en espèces
 
@@ -1061,12 +1073,12 @@ Lorsque l’assurance en vertu de l’art. 18*d* s’arrête sans qu’un cas d�
 La personne assurée peut exiger le paiement en espèces de la prestation de sortie:
 
 - a. lorsqu’elle quitte définitivement la Suisse et qu’elle ne s’établit pas dans la principauté du Liechtenstein; l’al. 4 est réservé;
-- b.[^154] lorsqu’elle s’établit à son compte en Suisse et n’est plus soumise à la prévoyance professionnelle obligatoire, ou
+- b.[^178] lorsqu’elle s’établit à son compte en Suisse et n’est plus soumise à la prévoyance professionnelle obligatoire, ou
 - c. lorsque le montant de la prestation de sortie est inférieur au montant annuel des cotisations qu’elle a versées.
 
 <sup>2</sup>
 
-La personne assurée doit prouver que le paiement en espèces est justifié.[^155] Elle doit notamment produire:
+La personne assurée doit prouver que le paiement en espèces est justifié.[^179] Elle doit notamment produire:
 
 - a. une attestation du contrôle des habitants si elle quitte définitivement la Suisse;
 - b. une attestation de la caisse de compensation AVS si elle s’établit à son compte.
@@ -1075,13 +1087,13 @@ La personne assurée doit prouver que le paiement en espèces est justifié.[^15
 
 <sup>4</sup> Si la personne assurée transfère son domicile dans l’un des états membres de l’Union européenne, en Islande ou en Norvège et qu’elle continue d’être soumise à l’assurance obligatoire contre les risques vieillesse, décès et invalidité dans l’un de ces pays, elle ne peut pas demander le paiement en espèces de l’avoir de vieillesse acquis selon l’art. 15 LPP jusqu’à sa sortie de PUBLICA.
 
-<sup>5</sup> …[^156]
+<sup>5</sup> …[^180]
 
 <sup>6</sup> Pour les personnes assurées mariées, le paiement en espèces de la prestation de sortie nécessite le consentement écrit et légalisé du conjoint ou de la conjointe. En lieu et place d’une légalisation, le conjoint ou la conjointe peut signer personnellement la déclaration de consentement, auprès de PUBLICA, sur présentation d’une pièce d’identité officielle.
 
 <sup>7</sup> Si la personne assurée a, au cours des trois dernières années précédant le versement en espèces, effectué un rachat pour améliorer sa prévoyance, les éventuelles restrictions légales au paiement sont réservées.
 
-###### Art. 84 Droit en cas de résiliation totale ou partielle des rapports de travail après l’âge de 60 ans[^157]
+###### Art. 84 Droit en cas de résiliation totale ou partielle des rapports de travail après l’âge de 60 ans[^181]
 
 <sup>1</sup>
 
@@ -1089,20 +1101,20 @@ Si les rapports de travail d’une personne assurée âgée de plus de 60 ans so
 
 - a. le transfert de la prestation de sortie à l’institution de prévoyance de son nouvel employeur;
 - b. la perception des prestations de vieillesse, ou
-- c.[^158] le transfert de la prestation de sortie à une institution de libre passage, si elle est inscrite au chômage.
+- c.[^182] le transfert de la prestation de sortie à une institution de libre passage, si elle est inscrite au chômage.
 
-<sup>2</sup> Les personnes assurées qui ont atteint l’âge de 65 ans ne peuvent demander le transfert de la prestation de sortie selon l’al. 1, let. a, que si elles sont admises dans l’assurance en vertu du règlement de l’institution de prévoyance de leur nouvel employeur et continuent la prévoyance conformément à l’art. 33*b* LPP.[^159]
+<sup>2</sup> Les personnes assurées qui ont atteint l’âge de référence ne peuvent demander le transfert de la prestation de sortie selon l’al. 1, let. a, que si elles sont admises dans l’assurance en vertu du règlement de l’institution de prévoyance de leur nouvel employeur et si elles maintiennent leur prévoyance conformément à l’art. 33*b* LPP[^183] ou font ajourner le versement de la prestation de vieillesse conformément à l’art. 13*b* LPP.[^184]
 
-###### Art. 84a[^160] Droit en cas de réduction du salaire annuel déterminant après l’âge de 60 ans
+###### Art. 84a[^185] Droit en cas de réduction du salaire annuel déterminant après l’âge de 60 ans
 
-Si le salaire annuel déterminant d’une personne assurée est diminué après l’âge de 60 ans pour une raison autre que l’invalidité, cette personne peut, en plus des possibilités énoncées à l’art. 84, choisir de:[^161]
+Si le salaire annuel déterminant d’une personne assurée est diminué après l’âge de 60 ans pour une raison autre que l’invalidité, cette personne peut, en plus des possibilités énoncées à l’art. 84, choisir de:[^186]
 
 - a. conserver auprès de PUBLICA l’avoir de vieillesse accumulé jusqu’à cette date;
-- b.[^162] continuer la prévoyance selon les conditions prévues à l’art. 18*c*.
+- b.[^187] continuer la prévoyance selon les conditions prévues à l’art. 18*c*.
 
 ###### Art. 85 Calcul
 
-<sup>1</sup> La prestation de sortie est calculée sur la base de l’art. 15 LFLP (droit de la personne assurée en primauté des cotisations). Elle correspond à la somme de l’avoir de vieillesse acquis selon l’art. 36 au moment de la cessation des rapports de travail et de l’éventuel avoir d’épargne spécial selon l’art. 36*a*. Dans tous les cas, la personne assurée a droit au moins à la prestation de sortie selon l’art. 17 LFLP, ou à l’avoir de vieillesse selon l’art. 15 LPP si celui-ci est plus élevé que la prestation de sortie selon l’art. 17 LFLP.[^163]
+<sup>1</sup> La prestation de sortie est calculée sur la base de l’art. 15 LFLP (droit de la personne assurée en primauté des cotisations). Elle correspond à la somme de l’avoir de vieillesse acquis selon l’art. 36 au moment de la cessation des rapports de travail et de l’éventuel avoir d’épargne spécial selon l’art. 36*a*. Dans tous les cas, la personne assurée a droit au moins à la prestation de sortie selon l’art. 17 LFLP, ou à l’avoir de vieillesse selon l’art. 15 LPP si celui-ci est plus élevé que la prestation de sortie selon l’art. 17 LFLP.[^188]
 
 <sup>2</sup>
 
@@ -1110,39 +1122,44 @@ Le montant minimum au sens de l’art. 17 LFLP se compose, déduction faite des 
 
 - a. des prestations de sortie apportées par la personne assurée et des rachats effectués, intérêts y compris;
 - b. des cotisations d’épargne (art. 24 et 25) versées par la personne assurée pendant la période de cotisation, majorées de 4 % par année d’âge suivant la 20<sup>e</sup> année, jusqu’à 100 % au maximum; l’al. 5 est réservé;
-- c. des éventuels rachats de l’employeur au sens de l’art. 87, intérêts y compris.[^164]
+- c. des éventuels rachats de l’employeur au sens de l’art. 87, intérêts y compris.[^189]
 
-<sup>3</sup> Le taux d’intérêt servant à la rémunération selon l’al. 2 repose sur la LFLP. Aussi longtemps qu’il existe un découvert, ce taux peut être réduit au taux auquel les avoirs de vieillesse sont rémunérés.[^165]
+<sup>3</sup> Le taux d’intérêt servant à la rémunération selon l’al. 2 repose sur la LFLP. Aussi longtemps qu’il existe un découvert, ce taux peut être réduit au taux auquel les avoirs de vieillesse sont rémunérés.[^190]
 
-<sup>4</sup> Les éventuelles contributions servant à résorber un découvert (art. 34) ne sont pas prises en compte dans la prestation de sortie (art. 17, al. 2, let. f, LFLP). …[^166]
+<sup>4</sup> Les éventuelles contributions servant à résorber un découvert (art. 34) ne sont pas prises en compte dans la prestation de sortie (art. 17, al. 2, let. f, LFLP). …[^191]
 
-<sup>5</sup> La majoration prévue à l’al. 2, let. b, ne s’applique pas aux cotisations d’épargne que la personne assurée a acquittées en lieu et place de l’employeur en cas de congé non payé selon l’art. 18*a*, de continuation de la prévoyance en vertu de l’art. 18*c*ou de maintien de l’assurance en vertu de l’art. 18*d*.[^167]
+<sup>5</sup> La majoration prévue à l’al. 2, let. b, ne s’applique pas aux cotisations d’épargne que la personne assurée a acquittées en lieu et place de l’employeur en cas de congé non payé selon l’art. 18*a*, de continuation de la prévoyance en vertu de l’art. 18*c*ou de maintien de l’assurance en vertu de l’art. 18*d*.[^192]
 
-<sup>6</sup> …[^168]
+<sup>6</sup> …[^193]
 
 ###### Art. 86 Rectification de prestations de sortie
 
-Si PUBLICA a versé une prestation de sortie trop basse, l’intérêt sur le paiement complémentaire est celui défini à l’art. 7 OLP (annexe 1, ch. 7).[^169]
+Si PUBLICA a versé une prestation de sortie trop basse, l’intérêt sur le paiement complémentaire est celui défini à l’art. 7 OLP (annexe 1, ch. 7).[^194]
 
 ###### Art. 87 Participation de l’employeur au rachat
 
-<sup>1</sup> Si l’employeur a participé au rachat des prestations de prévoyance de la personne assurée, le montant correspondant est déduit de la prestation de sortie.[^170]
+<sup>1</sup> Si l’employeur a participé au rachat des prestations de prévoyance de la personne assurée, le montant correspondant est déduit de la prestation de sortie.[^195]
 
 <sup>2</sup> Cette déduction est réduite, par année de cotisation, d’un dixième du montant financé par l’employeur. La partie inutilisée est attribuée aux réserves de cotisations de l’employeur.
 
 ###### Art. 88 Informations en cas de libre passage
 
-En cas de libre passage, PUBLICA adresse à la personne assurée ainsi qu’à la nouvelle institution de prévoyance, à l’institution de libre passage ou à la Fondation institution supplétive, les informations suivantes:[^171]
+En cas de libre passage, PUBLICA adresse à la personne assurée ainsi qu’à la nouvelle institution de prévoyance, à l’institution de libre passage ou à la Fondation institution supplétive, les informations suivantes:[^196]
 
 - a. le montant de l’avoir de vieillesse selon l’art. 36;
-- b. le montant du montant minimum selon l’art. 85, al. 2 (art. 17 LFLP);
+- b.[^197] le montant minimum au sens de l’art. 85, al. 2 (art. 17 LFLP[^198]);
 - c. le montant de l’avoir de vieillesse selon l’art. 15 LPP;
-- d.[^172] …
-- e.[^173] les informations relatives aux versements anticipés obtenus dans le cadre de l’encouragement à la propriété du logement selon les art. 91 à 98;
+- d.[^199] …
+- e.[^200] les informations relatives aux versements anticipés obtenus dans le cadre de l’encouragement à la propriété du logement selon les art. 91 à 98;
 - f. les informations relatives à la mise en gage de prestations de prévoyance selon les art. 91 et 94;
-- g.[^174] le cas échéant, le montant de l’avoir de vieillesse accumulé à l’âge de 50 ans révolus;
+- g.[^201] le cas échéant, le montant de l’avoir de vieillesse accumulé à l’âge de 50 ans révolus;
 - h. le cas échéant, le montant de l’avoir de vieillesse accumulé à la date du mariage, respectivement celui au 1<sup>er</sup> janvier 1995;
-- i.[^175] les informations relatives aux montants qui ont été transférés à la suite d’un divorce, selon l’art. 100, al. 1.
+- i.[^202] les informations relatives aux montants qui ont été transférés à la suite d’un divorce, selon l’art. 100, al. 1;
+- j.[^203]
+  si la personne assurée perçoit ou a perçu une prestation de vieillesse ou si elle perçoit une rente à la suite d’une invalidité partielle, les informations relatives à la prestation de vieillesse ou d’invalidité perçue qui sont nécessaires:
+  - 1. au calcul de la possibilité de rachat,
+  - 2. au calcul du gain assuré à titre obligatoire,
+  - 3. au respect du nombre maximal des retraits en capital.
 
 ###### Art. 89 Maintien de la prévoyance dans des cas particuliers
 
@@ -1150,7 +1167,7 @@ Si la personne assurée est transférée de la caisse de prévoyance de la Conf�
 
 ###### Art. 90 Restitution à PUBLICA de la prestation de sortie
 
-<sup>1</sup> Si PUBLICA a l’obligation de verser des prestations de survivants ou d’invalidité après qu’elle a transféré la prestation de sortie à la nouvelle institution de prévoyance ou à une institution de libre passage, cette prestation de sortie, y compris les intérêts (annexe 1, ch. 8), doit lui être restituée dans la mesure où la restitution est nécessaire pour accorder le paiement de prestations de survivants ou d’invalidité.[^176]
+<sup>1</sup> Si PUBLICA a l’obligation de verser des prestations de survivants ou d’invalidité après qu’elle a transféré la prestation de sortie à la nouvelle institution de prévoyance ou à une institution de libre passage, cette prestation de sortie, y compris les intérêts (annexe 1, ch. 8), doit lui être restituée dans la mesure où la restitution est nécessaire pour accorder le paiement de prestations de survivants ou d’invalidité.[^204]
 
 <sup>2</sup> Si la prestation de sortie a été versée à la personne invalide ou à ses survivants, le montant des prestations d’invalidité ou de survivants est calculé sur la base du montant de la prestation de sortie restituée.
 
@@ -1158,11 +1175,11 @@ Si la personne assurée est transférée de la caisse de prévoyance de la Conf�
 
 ###### Art. 91 Versement anticipé et mise en gage
 
-<sup>1</sup> Pour financer la propriété d’un logement pour ses propres besoins au sens des art. 1 à 4 OEPL, la personne assurée peut demander à PUBLICA le versement de ses prestations avant qu’elles ne soient exigibles, ou la mise en gage de son droit aux prestations ou d’un montant jusqu’à concurrence de sa prestation de sortie.[^177]
+<sup>1</sup> Pour financer la propriété d’un logement pour ses propres besoins au sens des art. 1 à 4 OEPL, la personne assurée peut demander à PUBLICA le versement de ses prestations avant qu’elles ne soient exigibles, ou la mise en gage de son droit aux prestations ou d’un montant jusqu’à concurrence de sa prestation de sortie.[^205]
 
-<sup>1bis</sup> Si le maintien de l’assurance en vertu de l’art. 18*d* a duré plus de deux ans, il n’existe aucun droit à un versement anticipé ou à une mise en gage.[^178]
+<sup>1bis</sup> Si le maintien de l’assurance en vertu de l’art. 18*d* a duré plus de deux ans, il n’existe aucun droit à un versement anticipé ou à une mise en gage.[^206]
 
-<sup>2</sup> PUBLICA peut percevoir des frais administratifs pour le versement anticipé et la mise en gage pour le financement de la propriété du logement. Ces frais sont définis dans le règlement sur les coûts et, sur demande, communiqués préalablement à la personne assurée.[^179]
+<sup>2</sup> PUBLICA peut percevoir des frais administratifs pour le versement anticipé et la mise en gage pour le financement de la propriété du logement. Ces frais sont définis dans le règlement sur les coûts et, sur demande, communiqués préalablement à la personne assurée.[^207]
 
 ###### Art. 92 Versement anticipé
 
@@ -1170,7 +1187,7 @@ Si la personne assurée est transférée de la caisse de prévoyance de la Conf�
 
 <sup>2</sup> Le montant minimal du versement anticipé est de 20 000 francs. Cette limitation ne s’applique pas à l’acquisition de parts sociales de coopératives d’habitation et de formes similaires de participation.
 
-<sup>3</sup> Un versement anticipé peut être demandé jusqu’à l’âge de 62 ans, tous les cinq ans.[^180] Si la personne assurée a obtenu, avant son admission à PUBLICA, un versement anticipé auprès d’une autre institution de prévoyance, les années écoulées doivent être prises en compte.
+<sup>3</sup> Un versement anticipé peut être demandé jusqu’à l’âge de 62 ans, tous les cinq ans.[^208] Si la personne assurée a obtenu, avant son admission à PUBLICA, un versement anticipé auprès d’une autre institution de prévoyance, les années écoulées doivent être prises en compte.
 
 <sup>4</sup> Jusqu’à l’âge de 50 ans, la personne assurée peut obtenir un montant jusqu’à concurrence de la prestation de sortie.
 
@@ -1183,7 +1200,7 @@ Si la personne assurée est âgée de plus de 50 ans, elle peut obtenir au maxim
 
 <sup>6</sup> Pour les personnes assurées mariées, le versement anticipé nécessite le consentement écrit du conjoint ou de la conjointe. PUBLICA peut exiger la légalisation de la signature. En lieu et place d’une légalisation, le conjoint ou la conjointe peut signer personnellement la déclaration de consentement, auprès de PUBLICA, sur présentation d’une pièce d’identité officielle.
 
-<sup>7</sup> Au surplus, les dispositions légales relatives à l’encouragement à la propriété du logement au moyen de la prévoyance professionnelle sont applicables.[^181]
+<sup>7</sup> Au surplus, les dispositions légales relatives à l’encouragement à la propriété du logement au moyen de la prévoyance professionnelle sont applicables.[^209]
 
 ###### Art. 93 Remboursement
 
@@ -1199,11 +1216,11 @@ Le montant perçu doit être remboursé si:
 
 Le remboursement est autorisé:
 
-- a.[^182] jusqu’à l’âge de 65 ans;
+- a.[^210] jusqu’à l’âge de référence;
 - b. jusqu’à la survenance d’un autre cas de prévoyance, ou
 - c. jusqu’au paiement en espèces de la prestation de libre passage.
 
-<sup>3</sup> Si la personne assurée rembourse le versement anticipé, le montant correspondant est crédité, à la date de valeur du remboursement, à l’avoir de vieillesse au sens de l’art. 36, al. 2, let. e. Le montant minimal d’un remboursement est de 10 000 francs. Si le solde du versement anticipé à rembourser est inférieur à cette somme, le remboursement doit être effectué en une seule fois.[^183]
+<sup>3</sup> Si la personne assurée rembourse le versement anticipé, le montant correspondant est crédité, à la date de valeur du remboursement, à l’avoir de vieillesse au sens de l’art. 36, al. 2, let. e. Le montant minimal d’un remboursement est de 10 000 francs. Si le solde du versement anticipé à rembourser est inférieur à cette somme, le remboursement doit être effectué en une seule fois.[^211]
 
 ###### Art. 94 Mise en gage
 
@@ -1223,7 +1240,7 @@ Le consentement écrit du créancier gagiste est nécessaire pour affecter le mo
 
 <sup>5</sup> Si la personne assurée change d’institution de prévoyance, PUBLICA doit indiquer au créancier gagiste à qui la prestation de sortie est transférée et à concurrence de quel montant.
 
-<sup>6</sup> Au surplus, les dispositions légales relatives à l’encouragement à la propriété du logement au moyen de la prévoyance professionnelle sont applicables.[^184]
+<sup>6</sup> Au surplus, les dispositions légales relatives à l’encouragement à la propriété du logement au moyen de la prévoyance professionnelle sont applicables.[^212]
 
 ###### Art. 95 Documents à fournir
 
@@ -1239,13 +1256,13 @@ Si une personne assurée souhaite faire usage du versement anticipé ou de la mi
 
 <sup>4</sup> Si le paiement du montant n’est pas possible ou ne peut pas être exigé dans le délai de six mois en raison de problèmes de liquidités, PUBLICA établit un ordre de priorité, qu’elle communique à l’autorité de surveillance.
 
-###### Art. 97 Incidences sur la prévoyance[^185]
+###### Art. 97 Incidences sur la prévoyance[^213]
 
-<sup>1</sup> En cas de versement anticipé ou de réalisation du gage, l’éventuel avoir d’épargne spécial et, si nécessaire, l’avoir de vieillesse sont diminués du montant correspondant. L’avoir de vieillesse selon la LPP est réduit dans la même proportion que le montant total de l’éventuel avoir d’épargne spécial et de l’avoir de vieillesse. Les prestations assurées sont réduites dans la même mesure.[^186]
+<sup>1</sup> En cas de versement anticipé ou de réalisation du gage, l’éventuel avoir d’épargne spécial et, si nécessaire, l’avoir de vieillesse sont diminués du montant correspondant. L’avoir de vieillesse selon la LPP est réduit dans la même proportion que le montant total de l’éventuel avoir d’épargne spécial et de l’avoir de vieillesse. Les prestations assurées sont réduites dans la même mesure.[^214]
 
-<sup>2</sup> Afin d’éviter que la couverture de prévoyance ne soit restreinte par la diminution des prestations en cas de décès ou d’invalidité, PUBLICA informe la personne assurée des possibilités de conclure une assurance risque auprès d’une compagnie d’assurance privée.[^187]
+<sup>2</sup> Afin d’éviter que la couverture de prévoyance ne soit restreinte par la diminution des prestations en cas de décès ou d’invalidité, PUBLICA informe la personne assurée des possibilités de conclure une assurance risque auprès d’une compagnie d’assurance privée.[^215]
 
-<sup>3</sup> Si la personne assurée rembourse le versement anticipé ou le versement résultant de la réalisation du gage, le montant remboursé est crédité, à la date de valeur du remboursement, à hauteur du montant de la réduction opérée selon l’al. 1. L’avoir de vieillesse selon la LPP est augmenté dans la proportion correspondant à la réduction opérée selon l’al. 1.[^188]
+<sup>3</sup> Si la personne assurée rembourse le versement anticipé ou le versement résultant de la réalisation du gage, le montant remboursé est crédité, à la date de valeur du remboursement, à hauteur du montant de la réduction opérée selon l’al. 1. L’avoir de vieillesse selon la LPP est augmenté dans la proportion correspondant à la réduction opérée selon l’al. 1.[^216]
 
 ###### Art. 98 Remboursement des impôts payés
 
@@ -1253,21 +1270,21 @@ Le droit au remboursement des impôts payés s’éteint dans les trois ans à p
 
 # Chapitre 11 Divorce
 
-###### Art. 99[^189] Partage de la prévoyance professionnelle
+###### Art. 99[^217] Partage de la prévoyance professionnelle
 
 Les dispositions pertinentes du CC, du CPC, de la LPP, de la LFLP et leurs dispositions d’exécution sont applicables au partage de la prévoyance professionnelle en cas de divorce.
 
-###### Art. 100[^190] Incidences sur la prévoyance
+###### Art. 100[^218] Incidences sur la prévoyance
 
 <sup>1</sup> À la suite du divorce, la part de prestation de sortie transférée en faveur de la personne assurée ou la part de rente qui lui est transférée sous forme de rente viagère ou de capital est créditée à l’avoir de vieillesse selon la LPP et à l’avoir de vieillesse selon le présent règlement dans la même proportion que le montant ayant été prélevé sur la prévoyance du conjoint débiteur ou de la conjointe débitrice.
 
-<sup>2</sup> La part de prestation de sortie transférée à la suite du divorce au détriment de la personne assurée est déduite de l’éventuel avoir d’épargne spécial et, si nécessaire, de l’avoir de vieillesse. L’avoir de vieillesse selon la LPP est réduit dans la même proportion que le montant total de l’éventuel avoir d’épargne spécial et de l’avoir de vieillesse. La personne assurée a la possibilité de procéder au rachat de la prestation de sortie transférée; en cas de rachat, l’avoir de vieillesse selon la LPP est augmenté dans la proportion correspondant à la réduction qui a été opérée. L’art. 32, al. 4, est applicable.[^191]
+<sup>2</sup> La part de prestation de sortie transférée à la suite du divorce au détriment de la personne assurée est déduite de l’éventuel avoir d’épargne spécial et, si nécessaire, de l’avoir de vieillesse. L’avoir de vieillesse selon la LPP est réduit dans la même proportion que le montant total de l’éventuel avoir d’épargne spécial et de l’avoir de vieillesse. La personne assurée a la possibilité de procéder au rachat de la prestation de sortie transférée; en cas de rachat, l’avoir de vieillesse selon la LPP est augmenté dans la proportion correspondant à la réduction qui a été opérée. L’art. 32, al. 4, est applicable.[^219]
 
 <sup>3</sup> Le transfert, à la suite du divorce, d’une part de prestation de sortie d’une personne assurée invalide en faveur du conjoint créancier ou de la conjointe créancière entraîne une réduction de la prestation de sortie. Cette dernière est calculée selon l’art. 54, al. 4. La réduction de la rente d’invalidité de la personne débitrice est calculée selon l’art. 19, al. 2 et 3, OPP 2. Le présent alinéa s’applique par analogie aux personnes atteintes d’une invalidité professionnelle.
 
 <sup>4</sup> Le transfert, à la suite du divorce, d’une part de rente sous forme de rente viagère ou de capital en faveur du conjoint créancier ou de la conjointe créancière entraîne une réduction des prestations versées par PUBLICA à la personne débitrice. La part de rente transférée n’entre pas dans la rente en cours de la personne débitrice au sens de l’art. 46, al. 1, let. b, ou de l’art. 48, al. 1, let. b. Elle ne donne à la personne créancière aucun droit à d’autres prestations de PUBLICA. Avant le premier transfert annuel de la rente à l’institution de prévoyance ou de libre passage de la personne créancière, cette dernière peut convenir avec PUBLICA que la part de rente soit transférée sous forme de capital.
 
-<sup>5</sup> Si le cas de prévoyance vieillesse survient pendant la procédure de divorce ou qu’une personne invalide ou présentant une invalidité professionnelle atteint l’âge de 65 ans pendant la procédure de divorce, PUBLICA réduit les prestations selon l’art. 19*g* OLP.
+<sup>5</sup> Si le cas de prévoyance vieillesse survient pendant la procédure de divorce ou qu’une personne invalide ou présentant une invalidité professionnelle atteint l’âge de référence pendant la procédure de divorce, PUBLICA réduit les prestations selon l’art. 19*g* OLP[^220].[^221]
 
 <sup>6</sup> Le droit à une rente pour enfant du bénéficiaire d’une rente de vieillesse, d’une rente d’invalidité ou d’une rente d’invalidité professionnelle existant au moment de l’introduction de la procédure de divorce n’est pas touché par le partage de la prévoyance professionnelle. Si la rente pour enfant n’a pas été touchée, la rente d’orphelin est calculée sur les mêmes bases que la rente pour enfant.
 
@@ -1285,15 +1302,15 @@ Les dispositions pertinentes du CC, du CPC, de la LPP, de la LFLP et leurs dispo
 
 ## Section 1 Dispositions transitoires
 
-###### Art. 102[^192]
+###### Art. 102[^222]
 
-###### Art. 103[^193] Prestations d’assurance soumises à l’ancien droit
+###### Art. 103[^223] Prestations d’assurance soumises à l’ancien droit
 
 <sup>1</sup> Toutes les rentes, tous les suppléments fixes, ainsi que les rentes transitoires et les rentes de substitution AI, ayant pris naissance sous l’ancien droit, sont transférés à hauteur du même montant.
 
 <sup>2</sup> La réduction des rentes de vieillesse suite à la perception d’une rente transitoire soumise à l’ancien droit est régie par l’ancien droit (annexe 6).
 
-<sup>3</sup> Les rentes octroyées en cas de résiliation administrative des rapports de service au sens de l’art. 32 des statuts de la CFA et de l’art. 43 des statuts de la CFP sont converties, à l’âge ordinaire de l’AVS, en rentes de vieillesse de même montant.
+<sup>3</sup> Les rentes octroyées en cas de résiliation administrative des rapports de service au sens de l’art. 32 des statuts de la CFA et de l’art. 43 des statuts de la CFP sont converties, à l’âge de référence, en rentes de vieillesse de même montant.
 
 <sup>4</sup>
 
@@ -1306,26 +1323,26 @@ Pour les rentes ayant pris naissance sous l’ancien droit qui ont été transf�
 - e.
   au calcul de surindemnisation (art. 77):
   - 1. au décès de la personne bénéficiaire d’une rente,
-  - 2. lorsque la personne bénéficiaire d’une rente atteint l’âge ordinaire de l’AVS, ou
+  - 2. lorsque la personne bénéficiaire d’une rente atteint l’âge de référence, ou
   - 3. lors d’un nouveau calcul du droit aux prestations de l’AM, de l’AA ou d’une autre assurance sociale.
 
-###### Art. 104[^194] Supplément fixe, rente transitoire et rente de substitution AI selon l’ancien droit
+###### Art. 104[^224] Supplément fixe, rente transitoire et rente de substitution AI selon l’ancien droit
 
 <sup>1</sup>
 
 Le droit au supplément fixe et à la rente transitoire ayant pris naissance sous l’ancien droit s’éteint:
 
-- a. au décès de la personne bénéficiaire d’une rente, mais au plus tard lorsque celle-ci atteint l’âge ordinaire de l’AVS;
-- b. lorsque le conjoint ou la conjointe d’une personne bénéficiaire d’une rente décède, mais au plus tard lorsqu’il ou elle atteint l’âge ordinaire de l’AVS, ou en cas de divorce, pour autant que la personne bénéficiaire d’une rente perçoive un supplément au sens de l’art. 29, al. 1, let. b, ch. 3, des statuts de la CFA ou de l’art. 40, al. 1, let. b, ch. 3, des statuts de la CFP, ou
+- a. au décès de la personne bénéficiaire d’une rente, mais au plus tard lorsque celle-ci atteint l’âge de référence;
+- b. lorsque le conjoint ou la conjointe d’une personne bénéficiaire d’une rente décède, mais au plus tard lorsqu’il ou elle atteint l’âge de référence, ou en cas de divorce, pour autant que la personne bénéficiaire d’une rente perçoive un supplément au sens de l’art. 29, al. 1, let. b, ch. 3, des statuts de la CFA ou de l’art. 40, al. 1, let. b, ch. 3, des statuts de la CFP, ou
 - c. lorsqu’un droit à une rente AI est octroyé pour la première fois, lorsque le droit à une rente AI est modifié, ou lorsque le service médical constate que le taux d’invalidité professionnelle a diminué ou augmenté, avec effet après l’entrée en vigueur du présent règlement.
 
 <sup>2</sup> Si le droit au supplément fixe s’éteint selon l’al. 1, let. c, la personne bénéficiaire d’une rente d’invalidité ayant pris naissance avant le 1<sup>er</sup> juin 2003 a droit à une rente de substitution AI, calculée selon le présent règlement, en fonction du taux d’invalidité professionnelle encore existant. Il en va de même lorsque la personne n’avait pas droit à un supplément fixe et que le droit à une rente AI est diminué pour la première fois, avec effet après l’entrée en vigueur du présent règlement.
 
 <sup>3</sup> En cas de diminution du taux d’invalidité professionnelle suite à une décision de l’AI ou du service médical avec effet après l’entrée en vigueur du présent règlement, le montant de la rente de substitution AI ayant pris naissance sous l’ancien droit est réduit proportionnellement à la diminution du taux d’invalidité professionnelle.
 
-<sup>4</sup> Le droit à la rente de substitution AI ayant pris naissance sous l’ancien droit s’éteint au décès de la personne bénéficiaire d’une rente, mais au plus tard lorsque celle-ci atteint l’âge ordinaire de l’AVS.
+<sup>4</sup> Le droit à la rente de substitution AI ayant pris naissance sous l’ancien droit s’éteint au décès de la personne bénéficiaire d’une rente, mais au plus tard lorsque celle-ci atteint l’âge de référence.
 
-###### Art. 105[^195] Rentes d’invalidité transférées
+###### Art. 105[^225] Rentes d’invalidité transférées
 
 <sup>1</sup> Les rentes d’invalidité ayant pris naissance avant le 1<sup>er</sup> juin 2003, ainsi que les rentes d’invalidité professionnelle PUBLICA ayant pris naissance avant l’entrée en vigueur du présent règlement, sont transférées à hauteur du même montant en tant que rentes d’invalidité professionnelle.
 
@@ -1333,53 +1350,53 @@ Le droit au supplément fixe et à la rente transitoire ayant pris naissance sou
 
 <sup>3</sup> Pour les rentes d’invalidité ou d’invalidité professionnelle selon les al. 1 et 2, le présent règlement est applicable aux conditions (art. 62 et 51) et à l’étendue (art. 62 et 56) du droit à la rente. Il est également applicable au début (art. 62 et 52) et au calcul (art. 63 et 57) du droit aux prestations résultant d’une augmentation du taux d’invalidité ou d’invalidité professionnelle, lorsque cette augmentation prend effet après l’entrée en vigueur du présent règlement.
 
-<sup>4</sup> Pour les rentes d’invalidité selon l’al. 1, l’art. 62, al. 6, est applicable à la fin du droit à la rente; est réservé le cas dans lequel la personne a droit à une rente de vieillesse AVS. Pour les rentes d’invalidité selon l’al. 2, l’art. 52*a*, al. 1, let. a et b, est applicable à la fin du droit à la rente.[^196]
+<sup>4</sup> Pour les rentes d’invalidité selon l’al. 1, l’art. 62, al. 6, est applicable à la fin du droit à la rente; est réservé le cas dans lequel la personne a droit à une rente de vieillesse AVS. Pour les rentes d’invalidité selon l’al. 2, l’art. 52*a*, al. 1, let. a et b, est applicable à la fin du droit à la rente.[^226]
 
 <sup>5</sup> En cas de diminution du droit à une rente d’invalidité ou d’invalidité professionnelle selon les al. 1 et 2 suite à une décision de l’AI ou du service médical avec effet après l’entrée en vigueur du présent règlement, le montant de la rente est réduit proportionnellement à la diminution du droit. Lorsqu’un droit à une rente AI est octroyé pour la première fois ou lorsque le droit à une rente AI est modifié pour la première fois, avec effet après l’entrée en vigueur du présent règlement, le montant de la rente d’invalidité ayant pris naissance avant le 1<sup>er</sup> juin 2003 reste inchangé.
 
-###### Art. 106[^197] Réinsertion de bénéficiaires d’une rente d’invalidité transférée[^198]
+###### Art. 106[^227] Réinsertion de bénéficiaires d’une rente d’invalidité transférée[^228]
 
-Si la réinsertion d’une personne bénéficiaire d’une rente d’invalidité ayant pris naissance avant le 1<sup>er</sup> juin 2003 ou d’une rente d’invalidité professionnelle PUBLICA ou d’une rente d’invalidité PUBLICA ayant pris naissance avant le 1<sup>er</sup> juillet 2008 (art. 105, al. 1 ou 2) prend effet après l’entrée en vigueur du présent règlement, une prestation de sortie est calculée selon les art. 46 OCFP 1 et 27, al. 3, OCFP 2 au jour précédant l’entrée en vigueur du présent règlement.[^199] Ce montant est pris en compte dans l’avoir de vieillesse accumulé dès l’entrée en vigueur du présent règlement, conformément à l’art. 54, al. 2, pour le calcul de la prestation de sortie (art. 54, al. 4).
+Si la réinsertion d’une personne bénéficiaire d’une rente d’invalidité ayant pris naissance avant le 1<sup>er</sup> juin 2003 ou d’une rente d’invalidité professionnelle PUBLICA ou d’une rente d’invalidité PUBLICA ayant pris naissance avant le 1<sup>er</sup> juillet 2008 (art. 105, al. 1 ou 2) prend effet après l’entrée en vigueur du présent règlement, une prestation de sortie est calculée selon les art. 46 OCFP 1 et 27, al. 3, OCFP 2 au jour précédant l’entrée en vigueur du présent règlement.[^229] Ce montant est pris en compte dans l’avoir de vieillesse accumulé dès l’entrée en vigueur du présent règlement, conformément à l’art. 54, al. 2, pour le calcul de la prestation de sortie (art. 54, al. 4).
 
-###### Art. 107[^200]
+###### Art. 107[^230]
 
 ###### Art. 108 Garantie selon l’art. 25 LPUBLICA
 
-<sup>1</sup> Pour bénéficier de la garantie, il est nécessaire que l’employeur et la personne employée aient versé jusqu’à la naissance du droit aux prestations l’intégralité des cotisations d’épargne réglementaires correspondant au taux d’occupation au jour précédant l’entrée en vigueur du présent règlement.[^201]
+<sup>1</sup> Pour bénéficier de la garantie, il est nécessaire que l’employeur et la personne employée aient versé jusqu’à la naissance du droit aux prestations l’intégralité des cotisations d’épargne réglementaires correspondant au taux d’occupation au jour précédant l’entrée en vigueur du présent règlement.[^231]
 
-<sup>2</sup> …[^202]
+<sup>2</sup> …[^232]
 
 <sup>3</sup> Les rachats effectués, les remboursements de versements anticipés obtenus pour la propriété du logement ou les apports transférés suite au divorce après l’entrée en vigueur du présent règlement n’ont pas d’influence sur le droit à la garantie.
 
 <sup>4</sup> Les versements anticipés obtenus pour la propriété du logement, le produit obtenu lors de la réalisation du gage grevant l’avoir de prévoyance et les transferts exécutés suite au divorce après l’entrée en vigueur du présent règlement entraînent une réduction actuarielle du droit à la garantie.
 
-<sup>5</sup> Si pour des motifs visés à l’al. 4, l’avoir de vieillesse de la personne assurée est réduit et qu’il y a remboursement complet ou rachat complet avant la retraite, le droit initial à la garantie renaît. Sinon, une réduction actuarielle du droit initial à la garantie est opérée dans la mesure du montant qui n’a pas été remboursé ou du rachat qui n’a pas été effectué.[^203]
+<sup>5</sup> Si pour des motifs visés à l’al. 4, l’avoir de vieillesse de la personne assurée est réduit et qu’il y a remboursement complet ou rachat complet avant la retraite, le droit initial à la garantie renaît. Sinon, une réduction actuarielle du droit initial à la garantie est opérée dans la mesure du montant qui n’a pas été remboursé ou du rachat qui n’a pas été effectué.[^233]
 
-###### Art. 108a[^204] Dispositions transitoires des modifications du 8 septembre 2010
+###### Art. 108a[^234] Dispositions transitoires des modifications du 8 septembre 2010
 
 <sup>1</sup> Après l’entrée en vigueur des présentes modifications, les dispositions relatives à la continuation de la prévoyance en vertu de l’art. 18*c* (art. 29*a*, 85, al. 5) s’appliqueront aux personnes assurées ayant conservé leur prévoyance selon l’ancien droit lors d’une réduction du taux d’occupation.
 
-<sup>2</sup> La rémunération appliquée au calcul de la prestation de sortie (art. 36*b*, al. 4, let. b) en 2011 se base sur le taux d’intérêt défini fin 2010.[^205]
+<sup>2</sup> La rémunération appliquée au calcul de la prestation de sortie (art. 36*b*, al. 4, let. b) en 2011 se base sur le taux d’intérêt défini fin 2010.[^235]
 
-###### Art. 108b[^206] Dispositions transitoires relatives à la modification du 21 juin 2011
+###### Art. 108b[^236] Dispositions transitoires relatives à la modification du 21 juin 2011
 
-<sup>1</sup> La réduction à vie dès l’âge AVS, consécutive à la rente transitoire perçue, des rentes de vieillesse ayant pris naissance entre le 1<sup>er</sup> juillet 2008 et l’entrée en vigueur de la modification du 21 juin 2011 est régie par analogie par l’art. 103, al. 2.
+<sup>1</sup> La réduction à vie dès l’âge de référence[^237], consécutive à la rente transitoire perçue, des rentes de vieillesse ayant pris naissance entre le 1<sup>er</sup> juillet 2008 et l’entrée en vigueur de la modification du 21 juin 2011 est régie par analogie par l’art. 103, al. 2.
 
-<sup>2</sup> La réduction des prestations pour survivants nées après l’entrée en vigueur de la modification du 21 juin 2011, en cas de décès avant l’âge AVS de la personne bénéficiaire d’une rente de vieillesse ayant pris naissance entre le 1<sup>er</sup> juillet 2008 et l’entrée en vigueur de cette modification, est régie par analogie par l’art. 103, al. 4, let. b.
+<sup>2</sup> La réduction des prestations pour survivants nées après l’entrée en vigueur de la modification du 21 juin 2011, en cas de décès avant l’âge de référence de la personne bénéficiaire d’une rente de vieillesse ayant pris naissance entre le 1<sup>er</sup> juillet 2008 et l’entrée en vigueur de cette modification, est régie par analogie par l’art. 103, al. 4, let. b.
 
-###### Art. 108c[^207] Dispositions transitoires relatives à la modification du 15 octobre 2013
+###### Art. 108c[^238] Dispositions transitoires relatives à la modification du 15 octobre 2013
 
-<sup>1</sup> La réduction à vie dès l’âge AVS, consécutive à la rente transitoire perçue, des rentes de vieillesse ayant pris naissance entre le 1<sup>er</sup> juillet 2012 et l’entrée en vigueur de la modification du 15 octobre 2013 est régie par analogie par l’art. 103, al. 2.
+<sup>1</sup> La réduction à vie dès l’âge de référence, consécutive à la rente transitoire perçue, des rentes de vieillesse ayant pris naissance entre le 1<sup>er</sup> juillet 2012 et l’entrée en vigueur de la modification du 15 octobre 2013 est régie par analogie par l’art. 103, al. 2.
 
-<sup>2</sup> La réduction des prestations pour survivants nées après l’entrée en vigueur de la modification du 15 octobre 2013, en cas de décès avant l’âge AVS de la personne bénéficiaire d’une rente de vieillesse ayant pris naissance entre le 1<sup>er</sup> juillet 2012 et l’entrée en vigueur de cette modification, est régie par analogie par l’art. 103, al. 4, let. b.
+<sup>2</sup> La réduction des prestations pour survivants nées après l’entrée en vigueur de la modification du 15 octobre 2013, en cas de décès avant l’âge de référence de la personne bénéficiaire d’une rente de vieillesse ayant pris naissance entre le 1<sup>er</sup> juillet 2012 et l’entrée en vigueur de cette modification, est régie par analogie par l’art. 103, al. 4, let. b.
 
-###### Art. 108d[^208] Dispositions transitoires relatives à la modification du 25 novembre 2015
+###### Art. 108d[^239] Dispositions transitoires relatives à la modification du 25 novembre 2015
 
 <sup>1</sup> Les personnes assurées au 31 décembre 2016 dans le plan pour cadres 2 sont transférées au 1<sup>er</sup> janvier 2017 dans le plan pour cadres (anciennement: plan pour cadres 1).
 
 <sup>2</sup> Les dispositions relatives au plan pour cadres 2 selon l’ancien droit sont applicables jusqu’au 31 décembre 2017 aux personnes assurées qui ont été transférées au 1<sup>er</sup> juillet 2008 dans le système de la primauté des cotisations et dans le plan pour cadres 2 et qui atteindront l’âge de 60 ans au plus tard le 31 décembre 2016.
 
-###### Art. 108e[^209] Dispositions transitoires relatives à la modification du 6 septembre 2016
+###### Art. 108e[^240] Dispositions transitoires relatives à la modification du 6 septembre 2016
 
 <sup>1</sup> Le conjoint divorcé ou la conjointe divorcée qui, avant l’entrée en vigueur de la modification du 6 septembre 2016, a bénéficié, à la suite du divorce, d’une rente ou d’une indemnité en capital en lieu et place d’une rente viagère a droit aux prestations de survivants selon l’ancien droit.
 
@@ -1387,9 +1404,9 @@ Si la réinsertion d’une personne bénéficiaire d’une rente d’invalidité
 
 <sup>3</sup> Les parts de prestations de sortie transférées, à la suite d’un divorce, en faveur du conjoint créancier ou de la conjointe créancière après l’entrée en vigueur de la modification du 6 septembre 2016, entraînent une réduction actuarielle du droit à la garantie selon l’art. 108.
 
-<sup>4</sup> Pour les rentes ayant pris naissance avant le 1<sup>er</sup> juillet 2008 et transférées à hauteur du même montant selon l’art. 103, al. 1, l’art. 100, al. 3 à 5, s’applique à la réduction de la prestation de sortie et des prestations à la suite d’un divorce. La réduction de ces rentes est calculée à l’aide des bases techniques en vigueur à la date où le jugement de divorce a acquis force de chose jugée.[^210]
+<sup>4</sup> Pour les rentes ayant pris naissance avant le 1<sup>er</sup> juillet 2008 et transférées à hauteur du même montant selon l’art. 103, al. 1, l’art. 100, al. 3 à 5, s’applique à la réduction de la prestation de sortie et des prestations à la suite d’un divorce. La réduction de ces rentes est calculée à l’aide des bases techniques en vigueur à la date où le jugement de divorce a acquis force de chose jugée.[^241]
 
-###### Art. 108f[^211] Disposition transitoire relative à la modification du 15 février 2018: garantie nominale des acquis pour la rente de vieillesse de la génération transitoire
+###### Art. 108f[^242] Disposition transitoire relative à la modification du 15 février 2018: garantie nominale des acquis pour la rente de vieillesse de la génération transitoire
 
 <sup>1</sup> Les personnes assurées âgées d’au moins 60 ans au 31 décembre 2018 ont droit, au moment de leur départ à la retraite, à une garantie nominale des acquis à concurrence de la rente de vieillesse qu’elles auraient obtenue si leur départ à la retraite était intervenu au 31 décembre 2018, en application des paramètres techniques en vigueur à cette date.
 
@@ -1401,7 +1418,7 @@ Le droit s’éteint si, à compter du 1<sup>er</sup> janvier 2019, la personne 
 - b. prend une retraite partielle, ou
 - c. sort de la caisse de prévoyance de la Confédération.
 
-###### Art. 108g[^212] Disposition transitoire relative à la modification du 15 février 2018: revalorisation de la rente de vieillesse, d’invalidité ou de survivants de la génération transitoire
+###### Art. 108g[^243] Disposition transitoire relative à la modification du 15 février 2018: revalorisation de la rente de vieillesse, d’invalidité ou de survivants de la génération transitoire
 
 <sup>1</sup> Les avoirs de vieillesse et avoirs d’épargne spéciaux des personnes assurées âgées d’au moins 60 ans au 31 décembre 2018 et affiliées à la caisse de prévoyance de la Confédération de manière ininterrompue entre le 1<sup>er</sup> janvier 2018 et le 31 décembre 2018, sont revalorisés.
 
@@ -1455,7 +1472,7 @@ Si le droit à une rente d’invalidité ou d’invalidité professionnelle a pr
 
 <sup>8</sup> Si une personne assurée décède après le 31 décembre 2018, la revalorisation effectuée pour calculer la rente de survivants porte sur l’avoir de vieillesse disponible au 31 décembre 2018. Si la rente de viduité ou la rente de partenaire est perçue entièrement ou partiellement sous forme d’indemnité unique en capital, la revalorisation est réduite en proportion.
 
-###### Art. 108h[^213] Disposition transitoire relative à la modification du 15 février 2018: versement unique de la caisse de prévoyance de la Confédération
+###### Art. 108h[^244] Disposition transitoire relative à la modification du 15 février 2018: versement unique de la caisse de prévoyance de la Confédération
 
 <sup>1</sup> La caisse de prévoyance de la Confédération augmente, par le biais d’un versement unique, les avoirs de vieillesse et éventuels avoirs d’épargne spéciaux des personnes assurées âgées, au 31 décembre 2018, de 45 ans ou plus mais de moins de 60 ans, et affiliées à la caisse de prévoyance de la Confédération de manière interrompue entre le 1<sup>er</sup> janvier 2018 et le 31 décembre 2018. Ce versement unique est acquis par échéances mensuelles partielles d’égal montant, échelonnées sur trois ans.
 
@@ -1476,28 +1493,60 @@ Si le droit à une rente d’invalidité ou d’invalidité professionnelle a pr
 - a. le droit aux prestations d’invalidité s’éteint à l’âge de 65 ans;
 - b. le droit aux prestations d’invalidité professionnelle prend fin une fois l’âge AVS atteint.
 
-###### Art. 108i[^214] Disposition transitoire relative à la modification du 15 février 2018: réduction des rentes de vieillesse et de survivants résultant de la perception d’une rente transitoire
+###### Art. 108i[^245] Disposition transitoire relative à la modification du 15 février 2018: réduction des rentes de vieillesse et de survivants résultant de la perception d’une rente transitoire
 
 <sup>1</sup> La réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge AVS, aux rentes de vieillesse ayant pris naissance entre le 1<sup>er</sup> janvier 2015 et le 31 décembre 2018 est régie par analogie par l’art. 103, al. 2.
 
 <sup>2</sup> En cas de décès avant l’âge AVS d’une personne bénéficiaire d’une rente de vieillesse ayant pris naissance entre le 1<sup>er</sup> janvier 2015 et le 31 décembre 2018, la réduction des rentes de survivants nées après l’entrée en vigueur de la modification du 15 février 2018 est régie par analogie par l’art. 103, al. 4, let. b.
 
-###### Art. 108j[^215] Dispositions transitoires relatives à la modification du 21 mars 2019
+###### Art. 108j[^246] Dispositions transitoires relatives à la modification du 21 mars 2019
 
-<sup>1</sup> Pour les personnes qui entrent au plus tard le 30 avril 2019 dans les catégories particulières de personnel visées à l’art. 2, let. a, ch. 1 et 2, et b, ch. 1, 2 et 4, ORCPP et qui ont atteint l’âge de 50 ans ou achevé leur 23<sup>e</sup> année de service avant le 1<sup>er</sup> janvier 2020, les cotisations d’épargne, le paiement de cotisations d’épargne volontaires et le rachat sont régis par l’annexe 6*a*, dans sa version du 15 février 2018[^216]. Pour les personnes qui appartiennent aux catégories de personnel visées à l’art. 2, let. a, ch. 1 et 2, ORCPP, l’assujettissement au nouveau droit en vertu de l’art. 9*a*, al. 3, ORCPP est réservé.
+<sup>1</sup> Pour les personnes qui entrent au plus tard le 30 avril 2019 dans les catégories particulières de personnel visées à l’art. 2, let. a, ch. 1 et 2, et b, ch. 1, 2 et 4, ORCPP et qui ont atteint l’âge de 50 ans ou achevé leur 23<sup>e</sup> année de service avant le 1<sup>er</sup> janvier 2020, les cotisations d’épargne, le paiement de cotisations d’épargne volontaires et le rachat sont régis par l’annexe 6*a*, dans sa version du 15 février 2018[^247]. Pour les personnes qui appartiennent aux catégories de personnel visées à l’art. 2, let. a, ch. 1 et 2, ORCPP, l’assujettissement au nouveau droit en vertu de l’art. 9*a*, al. 3, ORCPP est réservé.
 
 <sup>2</sup> Pour les personnes qui entrent dans ces catégories de personnel au plus tard le 30 avril 2019 et qui n’ont pas atteint l’âge de 50 ans ni achevé leur 23<sup>e</sup> année de service avant le 1<sup>er</sup> janvier 2020, les cotisations d’épargne, le paiement de cotisations d’épargne volontaires et le rachat sont régis jusqu’au 31 décembre 2019 par l’annexe 6*a*, dans sa version du 15 février 2018.
 
-###### Art. 108k[^217] Disposition transitoire relative à la modification du 30 septembre 2019
+###### Art. 108k[^248] Disposition transitoire relative à la modification du 30 septembre 2019
 
 Les réserves pour raisons de santé existantes deviendront caduques à l’entrée en vigueur de la modification du 30 septembre 2019.
 
-###### Art. 108l[^218] Disposition transitoire relative à la modification des 17 et 26 novembre 2020
+###### Art. 108l[^249] Disposition transitoire relative à la modification des 17 et 26 novembre 2020
 
 Les personnes assurées qui ont atteint l’âge de 62 ans avant le 1<sup>er</sup> décembre 2020 et qui, le 1<sup>er</sup> janvier 2021, n’ont pas encore remboursé les avances qu’elles ont reçues au titre de l’encouragement à la propriété du logement:
 
 - a. ne peuvent plus rembourser les avances; les obligations visées à l’art. 93, al. 1, sont supprimées;
 - b. peuvent effectuer des rachats dans la mesure où, ajoutés aux avances, ils ne dépassent pas les prestations maximales fixées par le présent règlement.
+
+###### Art. 108m[^250] Disposition transitoire relative à la modification du 7 août 2023: système de rentes linéaire
+
+<sup>1</sup> Pour les personnes nées en 1966 ou antérieurement dont le droit a pris naissance avant le 1<sup>er</sup> janvier 2022, le droit à une rente d’invalidité est régi par les dispositions réglementaires en vigueur jusqu’au 31 décembre 2023.
+
+<sup>2</sup>
+
+Pour les personnes nées en 1967 ou ultérieurement dont le droit a pris naissance avant le 1<sup>er</sup> janvier 2022, le droit à une rente d’invalidité est régi par les dispositions réglementaires en vigueur jusqu’au 31 décembre 2023, sous réserve de l’al. 4 et de l’art. 52*b*, al. 1 et 2, et aux conditions suivantes:
+
+- a. le taux d’invalidité au sens de la LAI[^251] subit une modification de moins de 5 points de pourcentage (art. 17, al. 1, let. a, LPGA[^252]);
+- b.
+  le taux d’invalidité au sens de la LAI subit une modification d’au moins 5 points de pourcentage et entraîne, lors du calcul selon le nouveau droit:
+  - 1. une réduction de l’étendue de la rente d’invalidité s’il a subi une augmentation,
+  - 2. une augmentation de l’étendue de la rente d’invalidité s’il a subi une réduction.
+
+<sup>3</sup> L’al. 2 s’applique également à toutes les personnes dont le droit a pris naissance durant la période allant du 1<sup>er</sup> janvier 2022 au 31 décembre 2023.
+
+<sup>4</sup> Pour les personnes nées en 1992 ou ultérieurement dont le droit a pris naissance avant le 1<sup>er</sup> janvier 2024, l’étendue de la rente d’invalidité est régie jusqu’au 31 décembre 2031 au plus tard par les dispositions réglementaires en vigueur jusqu’au 31 décembre 2023. Si l’étendue de la rente d’invalidité est réduite du fait de l’application de ces nouvelles dispositions, l’étendue précédente est maintenue jusqu’à ce que le taux d’invalidité au sens de la LAI subisse une modification d’au moins 5 points de pourcentage (art. 17, al. 1, let. a, LPGA); l’art. 52*b*, al. 1 et 2, est réservé.
+
+###### Art. 108n[^253] Disposition transitoire relative à la modification du 7 août 2023: âge de référence pour les personnes de la génération transitoire
+
+<sup>1</sup>
+
+Pour les femmes de la génération transitoire, l’âge de référence suivant s’applique au droit à la rente transitoire visée à l’art. 60, ainsi qu’au calcul de cette rente:
+
+- a. 64 ans pour les femmes nées en 1960 ou antérieurement;
+- b. 64 ans et 3 mois pour les femmes nées en 1961;
+- c. 64 ans et 6 mois pour les femmes nées en 1962;
+- d. 64 ans et 9 mois pour les femmes nées en 1963;
+- e. 65 ans pour les femmes nées en 1964 ou ultérieurement.
+
+<sup>2</sup> Pour les autres dispositions, l’âge de référence de 65 ans est applicable pour les femmes.
 
 ## Section 2 Entrée en vigueur
 
@@ -1507,7 +1556,7 @@ Les personnes assurées qui ont atteint l’âge de 62 ans avant le 1<sup>er</su
 
 <sup>2</sup> Toute modification du règlement de prévoyance constitue une modification du contrat d’affiliation. Pour être valable, le consentement des partenaires au contrat d’affiliation et de l’organe paritaire est nécessaire.
 
-# Annexes[^219]
+# Annexes[^254]
 
 Annexe 1 Intérêts
 
@@ -1522,16 +1571,16 @@ Annexe 4 Rente transitoire
 
 Annexe 5 Rente transitoire
 
-- I. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge AVS, de la rente mensuelle de vieillesse
+- I. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge de référence, de la rente mensuelle de vieillesse
 - II. Réduction des rentes de survivants
 
 Annexe 6 Rente transitoire
 
-I. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge AVS, de la rente mensuelle de vieil lesse née entre le 1<sup>er</sup> juillet 2008 et le 30 juin 2012
+I. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge de référence, de la rente mensuelle de vieil lesse née entre le 1<sup>er</sup> juillet 2008 et le 30 juin 2012
 
-II. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge AVS, de la rente mensuelle de vieil lesse née entre le 1<sup>er</sup> juillet 2012 et le 31 décembre 2014
+II. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge de référence, de la rente mensuelle de vieil lesse née entre le 1<sup>er</sup> juillet 2012 et le 31 décembre 2014
 
-- III. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge AVS, de la rente mensuelle de vieil lesse née entre le 1<sup>er</sup> janvier 2015 et le 31 décembre 2018
+- III. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge de référence, de la rente mensuelle de vieil lesse née entre le 1<sup>er</sup> janvier 2015 et le 31 décembre 2018
 
 Annexe 6*a* Plans de prévoyance destinés aux personnes appartenant à des catégories particulières de personnel
 
@@ -1543,7 +1592,7 @@ Annexe 1
 
 # Intérêts
 
-|  |  | état au 1<sup>er</sup> janvier 2017[^220] |
+|  |  | état au 1<sup>er</sup> janvier 2017[^255] |
 |---|---|---|
 | 1. Art. 36*b* | Rémunération de l’avoir de vieillesse durant l’année en cours | *à définir* |
 | 2. Art. 36*b* | Rémunération pour le calcul de la prestation de sortie durant l’année en cours | 1,00 % |
@@ -1688,80 +1737,61 @@ Annexe 4
 
 ## I. Réduction immédiate et à vie de la rente mensuelle de vieillesse dès le début de la perception de la rente transitoire (art. 60, al. 4, let. a)
 
-Tableau 1: âge AVS 65
+Tableau 1: hommes
 
-|  | Mois |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|
-|  |  | **0** | 1 | 2 | 3 | 4 | 5 |
-| Âge au début<br>de la perception<br>de la rente | 60 | **208,55** | 205,55 | 202,55 | 199,60 | 196,60 | 193,60 |
-|  | **61** | **172,65** | 169,45 | 166,25 | 163,05 | 159,85 | 156,65 |
-|  | **62** | **134,20** | 130,75 | 127,30 | 123,85 | 120,40 | 116,95 |
-|  | **63** | **92,80** | 89,10 | 85,35 | 81,65 | 77,95 | 74,20 |
-|  | **64** | **48,20** | 44,20 | 40,15 | 36,15 | 32,15 | 28,10 |
-|  | **65** | **0,00** | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Âge au début de la perception de la rente | 60 | 208.55 |
+|---|---|---|
+|  | **61** | 172.65 |
+|  | **62** | 134.20 |
+|  | **63** | 92.80 |
+|  | **64** | 48.20 |
+|  | **65** | 0.00 |
 
-|  | Mois |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|
-|  |  | 6 | 7 | 8 | 9 | 10 | 11 |
-| Âge au début<br>de la perception<br>de la rente | 60 | 190,60 | 187,60 | 184,60 | 181,65 | 178,65 | 175,65 |
-|  | **61** | 153,45 | 150,20 | 147,00 | 143,80 | 140,60 | 137,40 |
-|  | **62** | 113,50 | 110,05 | 106,60 | 103,15 | 99,70 | 96,25 |
-|  | **63** | 70,50 | 66,80 | 63,05 | 59,35 | 55,65 | 51,90 |
-|  | **64** | 24,10 | 20,10 | 16,05 | 12,05 | 8,05 | 4,00 |
-|  | **65** | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+Tableau 2: femmes (selon l’année de naissance)
 
-Tableau 2: âge AVS 64
+|  |  | 1960 ou antérieurement | 1961 | 1962 | 1963 | 1964 ou ultérieurement |
+|---|---|---|---|---|---|---|
+| Âge au début de la perception de la rente | 60 | 179.20 | 189.80 | 200.35 | 210.90 | 221.45 |
+|  | **61** | 139.45 | 150.50 | 161.60 | 172.65 | 183.75 |
+|  | **62** | 96.55 | 108.20 | 119.85 | 131.45 | 143.10 |
+|  | **63** | 50.20 | 62.45 | 74.70 | 86.95 | 99.20 |
+|  | **64** | 0.00 | 12.90 | 25.85 | 38.75 | 51.65 |
+|  | **65** | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
 
-|  | Mois |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|
-|  |  | **0** | 1 | 2 | 3 | 4 | 5 |
-| Âge au début<br>de la perception<br>de la rente | 60 | **179,20** | 175,90 | 172,60 | 169,25 | 165,95 | 162,65 |
-|  | **61** | **139,45** | 135,90 | 132,30 | 128,75 | 125,15 | 121,60 |
-|  | **62** | **96,55** | 92,70 | 88,85 | 84,95 | 81,10 | 77,25 |
-|  | **63** | **50,20** | 46,00 | 41,85 | 37,65 | 33,45 | 29,30 |
-|  | **64** | **0,00** | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-
-|  | Mois |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|
-|  |  | 6 | 7 | 8 | 9 | 10 | 11 |
-| Âge au début<br>de la perception<br>de la rente | 60 | 159,35 | 156,00 | 152,70 | 149,40 | 146,10 | 142,75 |
-|  | **61** | 118,00 | 114,45 | 110,85 | 107,30 | 103,70 | 100,15 |
-|  | **62** | 73,40 | 69,50 | 65,65 | 61,80 | 57,95 | 54,05 |
-|  | **63** | 25,10 | 20,90 | 16,75 | 12,55 | 8,35 | 4,20 |
-|  | **64** | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+La réduction est déterminée au mois près.
 
 **Explication:**
 
 1. Les montants figurant dans les tableaux 1 et 2 correspondent à la réduction de la rente par millier de francs de rente transitoire perçue, si la personne bénéficiaire d’une rente transitoire la finance elle-même en totalité.
 
-2. Si, conformément aux dispositions de l’OPers relatives au droit du travail, une participation de l’employeur au financement est prévue, les montants figurant dans les tableaux 1 et 2 doivent être pondérés en fonction du pourcentage financé par la personne assurée.
+2. Si, conformément aux dispositions de l’OPers[^256] relatives au droit du travail, une participation de l’employeur au financement est prévue, les montants figurant dans les tableaux 1 et 2 doivent être pondérés en fonction du pourcentage financé par la personne assurée.
 
 **Exemple 1:**
 
-La rente transitoire (RT) s’élève à 27 840 francs par an (2320 francs par mois). Elle est servie dès l’âge de 60 ans. L’employeur prend en charge 50 % des coûts.
+La rente transitoire (RT) s’élève à 27 840 francs par an (2320 francs par mois). Elle est servie dès l’âge de 62 ans et 3 mois (pour une personne née en 1962). L’employeur prend en charge 50 % des coûts.
 
 Calcul:
 
-Montant selon tableaux 1 ou 2 × part du salarié × (RT mensuelle/1000) = réduction à vie de la rente de vieillesse par mois.
+Montant selon tableaux 1 ou 2 × part du salarié × (RT mensuelle/1000) = réduction à vie de la rente de vieillesse par mois
 
-- a. âge AVS 65:<br> 208,55 × 0,5 × 2,32 = **241,90 francs**
-- b. âge AVS 64:<br> 179,20 × 0,5 × 2,32 = **207,85 francs**
+- a. Hommes:<br> Réduction à l’âge de 62 ans et 3 mois: 134.20 + (92.80 – 134.20) / 12 × 3 = 123.85<br> 123.85 × 0,5 × 2.32 = **143.65 francs**
+- b. Femmes (nées en 1962):<br> Réduction à l’âge de 62 ans et 3 mois: 119.85 + (74.70 – 119.85) / 12 × 3 = 108.55<br> 108.55 × 0,5 × 2.32 = **125.95 francs**
 
 ## II. Rachat de la réduction de la rente mensuelle de vieillesse en cas de réduction immédiate et à vie (art. 60, al. 4, let. b)
 
-| Valeur actuelle pour le rachat de la réduction de la rente |  |  |
+| **Valeur actuelle pour le rachat de la réduction de la rente** |  |  |
 |---|---|---|
 | Âge | Hommes | Femmes |
-| 60 | 22,571 | 21,346 |
-| 61 | 22,060 | 20,807 |
-| 62 | 21,543 | 20,261 |
-| 63 | 21,019 | 19,707 |
-| 64 | 20,490 | 19,147 |
-| 65 | 19,954 | 18,581 |
+| 60 | 22 571 | 21 346 |
+| 61 | 22 060 | 20 807 |
+| 62 | 21 543 | 20 261 |
+| 63 | 21 019 | 19 707 |
+| 64 | 20 490 | 19 147 |
+| 65 | 19 954 | 18 581 |
 
 **Exemple 2:**
 
-La personne assurée prend sa retraite à 60 ans et perçoit une rente transitoire.
+La personne assurée (née en 1962) prend sa retraite à l’âge de 60 ans et 3 mois et perçoit une rente transitoire.
 
 L’employeur participe au financement de cette rente à raison de 50 %.
 
@@ -1769,10 +1799,10 @@ La personne assurée souhaite éviter la réduction à vie de la rente de vieill
 
 Calcul:
 
-(facteur selon chiffre II × réduction mensuelle [selon exemple 1] × 12) = part du salarié = montant du versement unique
+Facteur selon chiffre II × réduction mensuelle (selon exemple 1) × 12 = part du salarié = montant du versement unique
 
-- a. âge AVS 65:<br> 22,571 × 241,90 × 12 = **65 519,10 francs**
-- b. âge AVS 64:<br> 21,346 × 207,85 × 12 = **53 241,20 francs**
+- a. Hommes:<br> Valeur actuelle à l’âge de 62 ans et 3 mois: 21 543 + (21 019 – 21 543) / 12 × 3) = 21 412<br> 21 412 × 143.65 × 12 = **36 909.75 francs**
+- b. Femmes (nées en 1962):<br> Valeur actuelle à l’âge de 62 ans et 3 mois: 20 261 + (19 707 – 20 261) / 12 × 3) = 20 122<br> 20 122 × 125.95 × 12 = **30 412.80 francs**
 
 Annexe 5
 
@@ -1780,97 +1810,89 @@ Annexe 5
 
 # Rente transitoire
 
-## I. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge AVS, de la rente mensuelle de vieillesse (art. 60, al. 4, let. c)
+## I. Réduction de la rente mensuelle de vieillesse résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge de référence (art. 60, al. 4, let. c)
 
-Tableau 1: âge AVS 65
+Tableau 1: hommes
 
-|  | Mois |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|
-|  |  | **0** | 1 | 2 | 3 | 4 | 5 |
-| Âge au début<br>de la perception<br>de la rente | 60 | **267,75** | 263,05 | 258,40 | 253,70 | 249,00 | 244,30 |
-|  | **61** | **211,50** | 206,95 | 202,35 | 197,80 | 193,20 | 188,65 |
-|  | **62** | **156,60** | 152,15 | 147,70 | 143,20 | 138,75 | 134,30 |
-|  | **63** | **103,05** | 98,70 | 94,35 | 90,00 | 85,65 | 81,30 |
-|  | **64** | **50,85** | 46,60 | 42,40 | 38,15 | 33,90 | 29,65 |
-|  | **65** | **0,00** | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Âge au début <br>de la perception <br>de la rente | 60 | 267.75 |
+|---|---|---|
+|  | **61** | 211.50 |
+|  | **62** | 156.60 |
+|  | **63** | 103.05 |
+|  | **64** | 50.85 |
+|  | **65** | 0.00 |
 
-|  | Mois |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|
-|  |  | 6 | 7 | 8 | 9 | 10 | 11 |
-| Âge au début<br>de la perception<br>de la rente | 60 | 239,65 | 234,95 | 230,25 | 225,55 | 220,90 | 216,20 |
-|  | **61** | 184,05 | 179,50 | 174,90 | 170,35 | 165,75 | 161,20 |
-|  | **62** | 129,85 | 125,35 | 120,90 | 116,45 | 112,00 | 107,50 |
-|  | **63** | 76,95 | 72,60 | 68,25 | 63,90 | 59,55 | 55,20 |
-|  | **64** | 25,45 | 21,20 | 16,95 | 12,70 | 8,50 | 4,25 |
-|  | **65** | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+Tableau 2: femmes (selon l’année de naissance)
 
-Tableau 2: âge AVS 64
+|  |  | 1960 ou antérieurement | 1961 | 1962 | 1963 | 1964 ou ultérieurement |
+|---|---|---|---|---|---|---|
+| Âge au début <br>de la perception <br>de la rente | 60 | 219.20 | 235.25 | 251.70 | 268.60 | 285.90 |
+|  | **61** | 162.50 | 177.75 | 193.45 | 209.55 | 226.05 |
+|  | **62** | 107.05 | 121.60 | 136.50 | 151.80 | 167.55 |
+|  | **63** | 52.90 | 66.70 | 80.90 | 95.45 | 110.35 |
+|  | **64** | 0.00 | 13.10 | 26.55 | 40.35 | 54.55 |
 
-|  | Mois |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|
-|  |  | **0** | 1 | 2 | 3 | 4 | 5 |
-| Âge au début<br>de la perception<br>de la rente | 60 | **219,20** | 214,50 | 209,75 | 205,05 | 200,30 | 195,60 |
-|  | **61** | **162,50** | 157,90 | 153,25 | 148,65 | 144,00 | 139,40 |
-|  | **62** | **107,05** | 102,55 | 98,05 | 93,50 | 89,00 | 84,50 |
-|  | **63** | **52,90** | 48,50 | 44,10 | 39,70 | 35,25 | 30,85 |
-|  | **64** | **0,00** | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-
-|  | Mois |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|
-|  |  | 6 | 7 | 8 | 9 | 10 | 11 |
-| Âge au début<br>de la perception<br>de la rente | 60 | 190,85 | 186,15 | 181,40 | 176,70 | 171,95 | 167,25 |
-|  | **61** | 134,80 | 130,15 | 125,55 | 120,90 | 116,30 | 111,65 |
-|  | **62** | 80,00 | 75,45 | 70,95 | 66,45 | 61,95 | 57,40 |
-|  | **63** | 26,45 | 22,05 | 17,65 | 13,25 | 8,80 | 4,40 |
-|  | **64** | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+La réduction est déterminée au mois près.
 
 **Explication:**
 
 1. Les montants figurant dans les tableaux 1 et 2 correspondent à la réduction de la rente par millier de francs de rente transitoire perçue, si la personne bénéficiaire d’une rente transitoire la finance elle-même en totalité.
 
-2. Si, conformément aux dispositions de l’OPers relatives au droit du travail, une participation de l’employeur au financement est prévue, les montants figurant dans les tableaux 1 et 2 doivent être pondérés en fonction du pourcentage financé par la personne assurée.
+2. Si, conformément aux dispositions de l’OPers[^257] relatives au droit du travail, une participation de l’employeur au financement est prévue, les montants figurant dans les tableaux 1 et 2 doivent être pondérés en fonction du pourcentage financé par la personne assurée.
 
 **Exemple 1:**
 
-La rente transitoire s’élève à 27 840 francs par an (2320 francs par mois). Elle est servie dès l’âge de 60 ans. L’employeur prend en charge 50 % des coûts.
+La rente transitoire (RT) s’élève à 27 840 francs par an (2320 francs par mois). Elle est servie dès l’âge de 62 ans et 3 mois (pour une personne née en 1962). L’employeur prend en charge 50 % des coûts.
 
 Calcul:
 
-Montant selon tableaux 1 ou 2 × part du salarié × (RT mensuelle/1000) = réduction à vie de la rente de vieillesse par mois.
+Montant selon tableaux 1 ou 2 × part du salarié × (RT mensuelle/1000) = réduction à vie de la rente de vieillesse par mois
 
-- a. âge AVS 65:<br> 267,75 × 0,5 × 2,32 = **310,60 francs**
-- b. âge AVS 64: <br> 219,20 × 0,5 × 2,32 = **254,25 francs**
+- a. Hommes:<br> réduction à l’âge de 62 ans et 3 mois: 156.60 + (103.05 – 156.60) / 12 × 3 = 143.20<br> 143.20 × 0,5 × 2.32 = **166.10 francs**
+- b. Femmes (nées en 1962): <br> réduction à l’âge de 62 ans et 3 mois: 136.50 + (80.90 – 136.50) / 12 × 3 = 122.60<br> 122.60 × 0,5 × 2.32 = **142.20 francs**
 
 ## II. Réduction des rentes de survivants (art. 60, al. 5)
 
-|  | Taux d’atténuation applicable à la réduction à vie prévue dès l’âge de l’AVS, en cas de décès avant l’âge de l’AVS |  |
+Taux d’atténuation applicable à la réduction à vie prévue dès l’âge de référence, en cas de décès avant l’âge de référence
+
+a. Hommes
+
+| Âge au début de la perception de la rente | 60 | 4,42 % |
 |---|---|---|
-| Âge au début de<br>la perception de la rente de vieillesse | a. âge AVS 65 | b. âge AVS 64 |
-| 60 | 4,42 % | 4,56 % |
-| 61 | 4,59 % | 4,73 % |
-| 62 | 4,77 % | 4,90 % |
-| 63 | 4,97 % | 5,10 % |
-| 64 | 5,21 % | 0,0 % |
-| 65 | 0,0 % |  |
+|  | **61** | 4,59 % |
+|  | **62** | 4,77 % |
+|  | **63** | 4,97 % |
+|  | **64** | 5,21 % |
+|  | **65** | 0,00 % |
+
+b. Femmes (selon l’année de naissance)
+
+|  |  | 1960 ou antérieurement | 1961 | 1962 | 1963 | 1964 ou ultérieurement |
+|---|---|---|---|---|---|---|
+| Âge au début de la perception de la rente | 60 | 4,56 % | 4,55 % | 4,53 % | 4,52 % | 4,51 % |
+|  | **61** | 4,73 % | 4,72 % | 4,71 % | 4,69 % | 4,68 % |
+|  | **62** | 4,90 % | 4,90 % | 4,89 % | 4,87 % | 4,86 % |
+|  | **63** | 5,10 % | 5,10 % | 5,09 % | 5,07 % | 5,06 % |
+|  | **64** | 0,00 % | 5,32 % | 5,30 % | 5,28 % | 5,27 % |
 
 **Exemple de calcul:**
 
-Un assuré prend sa **retraite à 60 ans** et a droit à une rente de vieillesse de 6000 francs par mois. Il perçoit une rente transitoire de 2320 francs par mois. Il **décède à l’âge de 63 ans**.
+Une personne assurée prend sa retraite à l’âge de 62 ans et 3 mois et a droit à une rente de vieillesse de 6000 francs par mois. Elle perçoit une rente transitoire de 2320 francs par mois. Elle décède à l’âge de 63 ans.
 
 Calcul/réduction de la rente de viduité ou de partenaire:
 
-- 1. L’âge de la retraite détermine le taux d’atténuation applicable à la réduction à vie.<br>  Pour un homme de 60 ans, il est de 4,42 %.
-- 2. Ce taux doit être multiplié par le nombre d’années séparant l’âge de l’assuré au moment de son décès de l’âge de l’AVS.<br>  L’assuré est mort à 63 ans, la différence entre l’âge au moment du décès et l’âge de l’AVS est donc de 2 ans.<br>  Le taux d’atténuation applicable à la réduction à vie prévue pour la rente mensuelle de vieillesse dès l’âge de l’AVS est de 2 × 4,42 % = 8,84 %.
-- 3. Le montant de la réduction à vie de la rente mensuelle de vieillesse dès l’âge de l’AVS doit être atténué à hauteur de ce taux.<br>  La réduction mensuelle à l’âge de l’AVS, en cas de retraite à 60 ans, est de 310,60 francs (selon annexe 5, ch. I, exemple 1, let. a) et elle est atténuée de 27,45 francs (8,84 % de 310,60 francs). La réduction définitive s’élève ainsi à 283,15 francs.
-- 4. La rente de vieillesse réduite s’élève donc à 5716,85 francs (6000 francs moins 283,15 francs), et la rente de survivants à 3811,35 francs (⅔ de la rente de vieillesse réduite).
+- 1. L’âge de la retraite détermine le taux d’atténuation applicable à la réduction à vie. <br> 🡪 Pour un homme de 62 ans et 3 mois, il est de 4,82 %.
+- 2. Ce taux doit être multiplié par le nombre d’années séparant l’âge de l’assuré au moment de son décès de l’âge de référence. <br> 🡪 La personne assurée est décédée à 63 ans, la différence entre l’âge au moment du décès et l’âge de référence est donc de 2 ans. <br> 🡪 Le taux d’atténuation applicable à la réduction à vie prévue pour la rente mensuelle de vieillesse dès l’âge de référence est de 2 × 4,82 % = 9,64 %.
+- 3. Le montant de la réduction à vie de la rente mensuelle de vieillesse dès l’âge de référence doit être atténué à hauteur de ce taux. <br> 🡪 La réduction mensuelle à l’âge de référence, en cas de retraite à l’âge de 62 ans et 3 mois, est de 166.10 francs (selon annexe 5, ch. I, exemple 1, let. a) et elle est atténuée de 16.00 francs (9,64 % de 166.10 francs). La réduction définitive s’élève ainsi à 150.10 francs.
+- 4. La rente de vieillesse réduite s’élève donc à 5849.90 francs (6000 francs moins 150.10 francs), et la rente de survivants à 3899.95 francs (⅔ de la rente de vieillesse réduite).
 
 Annexe 6
 
-(art. 103, al. 2, 108*b*, al. 1, 108*c*, al. 1, et 108*i*, al. 1)
+(art. 103, al. 2, 108*b*, al. 1, 108*c*, al. 1, et 108i, al. 1)
 
 # Rente transitoire
 
-## I. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge AVS, de la rente mensuelle de vieillesse née entre le 1<sup>er</sup>juillet 2008 et le 30 juin 2012<br>(art. 108b, al. 1)
+## I. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge de référence, de la rente mensuelle de vieillesse née entre le 1<sup>er</sup>juillet 2008 et le 30 juin 2012<br>(art. 108b, al. 1)
 
 Tableau 1: âge AVS 65
 
@@ -1931,7 +1953,7 @@ Montant selon tableaux 1 ou 2 × part du salarié × (RT mensuelle/1000) = rédu
 - a. âge AVS 65:<br> 368,20 × 0,5 × 2,21 = **406,85 francs**
 - b. âge AVS 64: <br> 280,30 × 0,5 × 2,21 = **309,75 francs**
 
-## II. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge AVS, de la rente mensuelle de vieillesse née entre le 1<sup>er</sup> juillet 2012 et le 31 décembre 2014 <br>(art. 108c, al. 1)
+## II. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge de référence, de la rente mensuelle de vieillesse née entre le 1<sup>er</sup> juillet 2012 et le 31 décembre 2014 <br>(art. 108c, al. 1)
 
 Tableau 1: âge AVS 65
 
@@ -1992,7 +2014,7 @@ Montant selon tableaux 1 ou 2 × part du salarié × (RT mensuelle/1000) = rédu
 - a. âge AVS 65:<br> 338,25 × 0,5 × 2,32 = **392,35 francs**
 - b. âge AVS 64: <br> 271,95 × 0,5 × 2,32 = **315,45 francs**
 
-## III. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge AVS, de la rente mensuelle de vieillesse née entre le 1<sup>er</sup> janvier 2015 et le 31 décembre 2018 <br>(art. 108i, al. 1)
+## III. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge de référence, de la rente mensuelle de vieillesse née entre le 1<sup>er</sup> janvier 2015 et le 31 décembre 2018 <br>(art. 108i, al. 1)
 
 Tableau 1: âge AVS 65
 
@@ -2116,7 +2138,7 @@ La personne assurée dans les plans de prévoyance destinés aux personnes emplo
 
 ### III. Rachat
 
-<sup>1</sup> La personne assurée dans les plans de prévoyance destinés aux militaires de carrière et aux membres du Corps des gardes-frontière peut effectuer, dans les limites fixées par la LPP, un rachat jusqu’à l’âge de 65 ans, conformément au tableau suivant:
+<sup>1</sup> La personne assurée dans les plans de prévoyance destinés aux militaires de carrière et aux membres du Corps des gardes-frontière peut effectuer, dans les limites fixées par la LPP, un rachat jusqu’à l’âge de référence, conformément au tableau suivant:
 
 | Standard |  |  | Cadres |  |  |
 |---|---|---|---|---|---|
@@ -2195,7 +2217,7 @@ Exemple:
 | **Montant de rachat maximum dans le plan standard en cas de versement de cotisations d’épargne supplémentaires de l’employeur par rapport au montant de rachat maximum dans le plan standard** | **Fr. 79 650,00** |
 |---|---|
 
-<sup>2</sup> La personne assurée dans les plans de prévoyance destinés aux personnes employées du DFAE soumises à la discipline des transferts peut effectuer, dans les limites fixées par la LPP, un rachat jusqu’à l’âge de 65 ans, conformément au tableau suivant:
+<sup>2</sup> La personne assurée dans les plans de prévoyance destinés aux personnes employées du DFAE soumises à la discipline des transferts peut effectuer, dans les limites fixées par la LPP, un rachat jusqu’à l’âge de référence, conformément au tableau suivant:
 
 | Standard |  |  |  |  | Cadres |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|
@@ -2331,221 +2353,258 @@ Annexe 7
 
 [^1]: RS 172.220.1
 [^2]: FF 2008 5371
-[^3]: Nouvelle teneur selon le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
-[^4]: Nouvelle teneur selon le ch. I de la D de l’OPC du 25 nov. 2015, approuvée par le CF le 3 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 1789).
-[^5]: Introduit par le ch. I de la D de l’OPC des 19 juin et 8 oct. 2018, approuvée par le CF le 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4749).
-[^6]: Introduit par le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
-[^7]: Nouvelle teneur selon le ch. I de la D de l’OPC du 25 nov. 2015, approuvée par le CF le 3 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 1789).
-[^8]: Introduit par le ch. I de la D de l’OPC du 21 mars 2019, approuvée par le CF le 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1241).
-[^9]: Introduit par le ch. I de la D de l’OPC du 21 mars 2019, approuvée par le CF le 10 avr. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 1241).
-[^10]: Nouvelle teneur selon le ch. I de la D de l’OPC des 21 mars, 7 mai et 30 sept. 2019, approuvée par le CF le 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3447).
-[^11]: Abrogée par le ch. I de la D de l’OPC du 13 sept. 2022, approuvée par le CF le 23 nov. 2022, avec effet au 1er juil. 2022 (RO 2022 748).
-[^12]: Nouvelle teneur selon le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er mai 2018 (RO 2018 2431).
-[^13]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^14]: Nouvelle teneur selon le ch. I de la D de l’OPC des 19 juin et 8 oct. 2018, approuvée par le CF le 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4749).
-[^15]: Nouvelle teneur selon le ch. I de la D de l’OPC des 19 juin et 8 oct. 2018, approuvée par le CF le 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4749).
+[^3]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^4]: RS 172.220.141.2
+[^5]: Nouvelle teneur selon le ch. I de la D de l’OPC du 25 nov. 2015, approuvée par le CF le 3 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 1789).
+[^6]: Introduit par le ch. I de la D de l’OPC des 19 juin et 8 oct. 2018, approuvée par le CF le 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4749).
+[^7]: Introduit par le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
+[^8]: Nouvelle teneur selon le ch. I de la D de l’OPC du 25 nov. 2015, approuvée par le CF le 3 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 1789).
+[^9]: Introduit par le ch. I de la D de l’OPC du 21 mars 2019, approuvée par le CF le 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1241).
+[^10]: Introduit par le ch. I de la D de l’OPC du 21 mars 2019, approuvée par le CF le 10 avr. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 1241).
+[^11]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^12]: RS 831.40
+[^13]: Nouvelle teneur selon le ch. I de la D de l’OPC des 21 mars, 7 mai et 30 sept. 2019, approuvée par le CF le 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3447).
+[^14]: Abrogée par le ch. I de la D de l’OPC du 13 sept. 2022, approuvée par le CF le 23 nov. 2022, avec effet au 1er juil. 2022 (RO 2022 748).
+[^15]: Nouvelle teneur selon le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er mai 2018 (RO 2018 2431).
 [^16]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^17]: Abrogés par le ch. I de la D de l’OPC des 21 mars, 7 mai et 30 sept. 2019, approuvée par le CF le 30 oct. 2019 et avec effet au 1er janv. 2020 (RO 2019 3447).
-[^18]: Nouvelle teneur selon les D de l’OPC des 2 et 15 sept. et du 20 oct. 2009, approuvées par le CF le 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (FF 2009 7669).
-[^19]: Introduite par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^20]: Nouvelle teneur selon le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
-[^21]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^22]: Abrogée par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, avec effet au 1er janv. 2011 (FF 2010 8281).
-[^23]: RS 837.02
-[^24]: Nouvelle teneur selon le ch. I de la D de l’OPC du 13 sept. 2022, approuvée par le CF le 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 748).
-[^25]: Introduit par le ch. I de la D de l’OPC du 13 sept. 2022, approuvée par le CF le 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 748).
-[^26]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^27]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^28]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^29]: Introduit par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
-[^30]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^31]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^32]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^33]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^34]: Nouvelle teneur selon le ch. I de la D de l’OPC des 21 mars, 7 mai et 30 sept. 2019, approuvée par le CF le 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3447).
-[^35]: Abrogé par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, avec effet au 1er janv. 2011 (FF 2010 8281).
-[^36]: Nouvelle teneur selon le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
-[^37]: Introduit par le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
-[^38]: Abrogé par le ch. I de la D de l’OPC du 25 nov. 2015, approuvée par le CF le 3 juin 2016, avec effet au 1er janv. 2017 (RO 2016 1789).
-[^39]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^40]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^41]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^42]: Nouvelle expression selon le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783). Il a été tenu compte de cette mod. dans tout le texte.
+[^17]: Nouvelle teneur selon le ch. I de la D de l’OPC des 19 juin et 8 oct. 2018, approuvée par le CF le 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4749).
+[^18]: Nouvelle teneur selon le ch. I de la D de l’OPC des 19 juin et 8 oct. 2018, approuvée par le CF le 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4749).
+[^19]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^20]: Introduit par le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^21]: Abrogés par le ch. I de la D de l’OPC des 21 mars, 7 mai et 30 sept. 2019, approuvée par le CF le 30 oct. 2019 et avec effet au 1er janv. 2020 (RO 2019 3447).
+[^22]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^23]: RS 831.411.1
+[^24]: RS 831.20
+[^25]: RS 831.40
+[^26]: Nouvelle teneur selon le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
+[^27]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^28]: Nouvelle expression selon le ch. I al. 1 de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774). Il n’a été tenu compte de cette mod. que dans les disp.mentionnées dans le RO.
+[^29]: Abrogée par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, avec effet au 1er janv. 2011 (FF 2010 8281).
+[^30]: RS 837.02
+[^31]: Nouvelle teneur selon le ch. I de la D de l’OPC du 13 sept. 2022, approuvée par le CF le 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 748).
+[^32]: Introduit par le ch. I de la D de l’OPC du 13 sept. 2022, approuvée par le CF le 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 748).
+[^33]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^34]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010 (FF 2010 8281). Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^35]: RS 831.40
+[^36]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^37]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^38]: Introduit par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
+[^39]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^40]: Introduit par le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^41]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^42]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
 [^43]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^44]: RS 837.02
-[^45]: Introduit par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020 (RO 2020 5903). Nouvelle teneur selon le ch. I de la D de l’OPC du 13 sept. 2022, approuvée par le CF le 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 748).
-[^46]: Introduit par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
-[^47]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^48]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^49]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^50]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^51]: Abrogé par le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, avec effet au 1er janv. 2017 (RO 2017 3279).
-[^52]: Nouvelle teneur selon le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le 19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
-[^53]: Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^54]: Nouvelle teneur selon le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
-[^55]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^56]: Nouvelle teneur selon le ch. I de la D de l’OPC des 21 mars, 7 mai et 30 sept. 2019, approuvée par le CF le 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3447).
-[^57]: Introduit par le ch. I de la D de l’OPC des 21 mars, 7 mai et 30 sept. 2019, approuvée par le CF le 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3447).
-[^58]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-[^59]: Introduit par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
-[^60]: Nouvelle teneur selon le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
-[^61]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^62]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^63]: Introduite par le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^64]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^65]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^66]: Introduite par le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le 19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
-[^67]: Abrogés par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, avec effet au 1er janv. 2011 (FF 2010 8281).
-[^68]: Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^69]: Nouvelle teneur selon le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
-[^70]: Introduite par le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
-[^71]: Introduite par le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
-[^72]: Introduite par le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^73]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^74]: Introduite par le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
-[^75]: Anciennement art. 36a. Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^76]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^77]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^78]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^79]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^80]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^81]: Abrogé par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, avec effet au 1er janv. 2011 (FF 2010 8281).
-[^82]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^83]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^84]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^85]: Nouvelle teneur selon le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
-[^86]: Abrogé par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, avec effet au 1er janv. 2021 (RO 2020 5903).
-[^87]: Nouvelle teneur selon le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le 19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
-[^88]: Introduit par le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le 19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
-[^89]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^90]: Introduit par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
-[^91]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^92]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^93]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^94]: Nouvelle teneur selon les D de l’OPC des 2 et 15 sept. et du 20 oct. 2009, approuvées par le CF le 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (FF 2009 7669).
-[^95]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-[^96]: Introduit par la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-[^97]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-[^98]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^99]: Introduit par le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^100]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^101]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-[^102]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^103]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^104]: Phrase abrogée par la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, avec effet au 1er févr. 2009 (FF 2009 2363).
-[^105]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^106]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^44]: Nouvelle teneur selon le ch. I de la D de l’OPC des 21 mars, 7 mai et 30 sept. 2019, approuvée par le CF le 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3447).
+[^45]: Abrogé par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, avec effet au 1er janv. 2011 (FF 2010 8281).
+[^46]: Nouvelle teneur selon le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
+[^47]: Introduit par le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
+[^48]: Abrogé par le ch. I de la D de l’OPC du 25 nov. 2015, approuvée par le CF le 3 juin 2016, avec effet au 1er janv. 2017 (RO 2016 1789).
+[^49]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^50]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^51]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^52]: Nouvelle expression selon le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783). Il a été tenu compte de cette mod. dans tout le texte.
+[^53]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^54]: RS 837.02
+[^55]: Introduit par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020 (RO 2020 5903). Nouvelle teneur selon le ch. I de la D de l’OPC du 13 sept. 2022, approuvée par le CF le 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 748).
+[^56]: Introduit par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
+[^57]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^58]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^59]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^60]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^61]: Abrogé par le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, avec effet au 1er janv. 2017 (RO 2017 3279).
+[^62]: Nouvelle teneur selon le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le 19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
+[^63]: Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^64]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^65]: Nouvelle teneur selon le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
+[^66]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^67]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^68]: Introduit par le ch. I de la D de l’OPC des 21 mars, 7 mai et 30 sept. 2019, approuvée par le CF le 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3447).
+[^69]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^70]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^71]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+[^72]: Introduit par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020 (RO 2020 5903). Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^73]: Nouvelle teneur selon le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
+[^74]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^75]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^76]: Introduite par le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^77]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^78]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^79]: Introduite par le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le 19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
+[^80]: Abrogés par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, avec effet au 1er janv. 2011 (FF 2010 8281).
+[^81]: Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^82]: Nouvelle teneur selon le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
+[^83]: Introduite par le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
+[^84]: Introduite par le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
+[^85]: Introduite par le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^86]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^87]: Introduite par le ch. I de la D de l’OPC du 21 mai 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1783).
+[^88]: Anciennement art. 36a. Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^89]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^90]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^91]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^92]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^93]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^94]: Abrogé par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, avec effet au 1er janv. 2011 (FF 2010 8281).
+[^95]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^96]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^97]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^98]: Nouvelle teneur selon le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
+[^99]: Introduit par le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^100]: Abrogé par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, avec effet au 1er janv. 2021 (RO 2020 5903).
+[^101]: Abrogé par le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 774).
+[^102]: Introduit par le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le 19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
+[^103]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^104]: Introduit par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
+[^105]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^106]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
 [^107]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^108]: Nouvelle teneur selon le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er mai 2018 (RO 2018 2431).
-[^109]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^110]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^111]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^112]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-[^113]: Nouvelle teneur selon le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le 19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
-[^114]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^108]: Nouvelle teneur selon les D de l’OPC des 2 et 15 sept. et du 20 oct. 2009, approuvées par le CF le 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (FF 2009 7669).
+[^109]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+[^110]: Introduit par la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+[^111]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+[^112]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^113]: Introduit par le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^114]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
 [^115]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
 [^116]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^117]: Abrogé par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, avec effet au 1er janv. 2013 (RO 2013 979).
-[^118]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^119]: Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^120]: Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^121]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^122]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^123]: Introduit par la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009 (FF 2009 2363). Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^124]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^125]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^126]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^127]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^128]: Nouvelle teneur selon le ch. I de la D de l’OPC des 19 juin et 8 oct. 2018, approuvée par le CF le 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4749).
-[^129]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^130]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^131]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^132]: Nouvelle teneur selon le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
-[^133]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^134]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^135]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+[^117]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^118]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^119]: Phrase abrogée par la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, avec effet au 1er févr. 2009 (FF 2009 2363).
+[^120]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^121]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^122]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^123]: Nouvelle teneur selon le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er mai 2018 (RO 2018 2431).
+[^124]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^125]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^126]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^127]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^128]: Nouvelle teneur selon le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le 19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
+[^129]: Introduite par le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^130]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^131]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+[^132]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^133]: Abrogé par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, avec effet au 1er janv. 2013 (RO 2013 979).
+[^134]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^135]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
 [^136]: Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^137]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-[^138]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-[^139]: Abrogés par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, avec effet au 1er janv. 2021 (RO 2020 5903).
-[^140]: Nouvelle teneur selon le ch. I de la D de l’OPC du 21 oct. 2014, approuvée par le CF le 5 déc. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4569).
-[^141]: Introduit par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
-[^142]: Nouvelle teneur selon le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
-[^143]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^144]: Nouvelle teneur selon le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
-[^145]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^146]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^147]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^148]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^149]: Nouvelle teneur selon le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er mai 2018 (RO 2018 2431).
+[^137]: Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^138]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^139]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^140]: Introduit par la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009 (FF 2009 2363). Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^141]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^142]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^143]: RS 831.20
+[^144]: RS 830.1
+[^145]: Nouvelle expression selon le ch. I al. 2 de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774). Il n’a été tenu compte de cette mod. que dans les disp.mentionnées dans le RO.
+[^146]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^147]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^148]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^149]: Nouvelle teneur selon le ch. I de la D de l’OPC des 19 juin et 8 oct. 2018, approuvée par le CF le 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4749).
 [^150]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^151]: Introduit par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
-[^152]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^153]: 4e et 5e phrases introduites par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^154]: Nouvelle teneur selon le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
-[^155]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^156]: Abrogé par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, avec effet au 1er janv. 2021 (RO 2020 5903).
-[^157]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^158]: Introduite par les D de l’OPC des 2 et 15 sept. et du 20 oct. 2009, approuvées par le CF le 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (FF 2009 7669).
-[^159]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^160]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^161]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^162]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^163]: Nouvelle teneur selon le ch. I de la D de l’OPC des 19 juin et 8 oct. 2018, approuvée par le CF le 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4749).
-[^164]: Nouvelle teneur selon le ch. I de la D de l’OPC des 19 juin et 8 oct. 2018, approuvée par le CF le 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4749).
-[^165]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^166]: Phrase introduite par les D de l’OPC des 2 et 15 sept. et du 20 oct. 2009, approuvées par le CF le 11 nov. 2009 (FF 2009 7669). Abrogée par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, avec effet au 1er janv. 2011 (FF 2010 8281).
-[^167]: Nouvelle teneur selon le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
-[^168]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010 (FF 2010 8281). Abrogé par le ch. I de la D de l’OPC des 19 juin et 8 oct. 2018, approuvée par le CF le 30 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4749).
+[^151]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^152]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^153]: Nouvelle teneur selon le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
+[^154]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^155]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^156]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^157]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^158]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+[^159]: Introduit par le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^160]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+[^161]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+[^162]: Abrogés par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, avec effet au 1er janv. 2021 (RO 2020 5903).
+[^163]: Nouvelle teneur selon le ch. I de la D de l’OPC du 21 oct. 2014, approuvée par le CF le 5 déc. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4569).
+[^164]: Introduit par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
+[^165]: Introduite par le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^166]: Nouvelle teneur selon le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
+[^167]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^168]: Nouvelle teneur selon le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
 [^169]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
 [^170]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^171]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^172]: Abrogée par la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, avec effet au 1er févr. 2009 (FF 2009 2363).
-[^173]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^174]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^175]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^171]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^172]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^173]: Nouvelle teneur selon le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er mai 2018 (RO 2018 2431).
+[^174]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^175]: Introduit par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
 [^176]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^177]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^178]: Introduit par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
-[^179]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^180]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^177]: 4e et 5e phrases introduites par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^178]: Nouvelle teneur selon le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
+[^179]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^180]: Abrogé par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, avec effet au 1er janv. 2021 (RO 2020 5903).
 [^181]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^182]: Nouvelle teneur selon le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
-[^183]: Nouvelle teneur selon le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er mai 2018 (RO 2018 2431).
-[^184]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^185]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^186]: Nouvelle teneur selon le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er mai 2018 (RO 2018 2431).
-[^187]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^188]: Introduit par le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^189]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^190]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^191]: Nouvelle teneur selon le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er mai 2018 (RO 2018 2431).
-[^192]: Abrogé par le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, avec effet au 1er janv. 2017 (RO 2017 3279).
-[^193]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-[^194]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-[^195]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-[^196]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^197]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
-[^198]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^199]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^200]: Abrogé par le ch. I de la D de l’OPC des 19 juin et 8 oct. 2018, approuvée par le CF le 30 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4749).
-[^201]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^202]: Abrogé par le ch. I de la D de l’OPC des 19 juin et 8 oct. 2018, approuvée par le CF le 30 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4749).
-[^203]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^204]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
-[^205]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
-[^206]: Introduit par le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le 19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
-[^207]: Introduit par le ch. I de la D de l’OPC du 15 oct. 2013, approuvée par le CF le 20 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2947).
-[^208]: Introduit par le ch. I de la D de l’OPC du 25 nov. 2015, approuvée par le CF le 3 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 1789).
-[^209]: Introduit par le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^210]: Nouvelle teneur selon le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er mai 2018 (RO 2018 2431).
-[^211]: Introduit par le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
-[^212]: Introduit par le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
-[^213]: Introduit par le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
-[^214]: Introduit par le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
-[^215]: Introduit par le ch. I de la D de l’OPC du 21 mars 2019, approuvée par le CF le 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1241).
-[^216]: RO 2018 2431
-[^217]: Introduit par le ch. I de la D de l’OPC des 21 mars, 7 mai et 30 sept. 2019, approuvée par le CF le 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3447).
-[^218]: Introduit par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
-[^219]: Nouvelle teneur selon le ch. II de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
-[^220]: Les taux d’intérêts actuels peuvent être consultés sur le site Internet de PUBLICA.
+[^182]: Introduite par les D de l’OPC des 2 et 15 sept. et du 20 oct. 2009, approuvées par le CF le 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (FF 2009 7669).
+[^183]: RS 831.40
+[^184]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^185]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^186]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^187]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^188]: Nouvelle teneur selon le ch. I de la D de l’OPC des 19 juin et 8 oct. 2018, approuvée par le CF le 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4749).
+[^189]: Nouvelle teneur selon le ch. I de la D de l’OPC des 19 juin et 8 oct. 2018, approuvée par le CF le 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4749).
+[^190]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^191]: Phrase introduite par les D de l’OPC des 2 et 15 sept. et du 20 oct. 2009, approuvées par le CF le 11 nov. 2009 (FF 2009 7669). Abrogée par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, avec effet au 1er janv. 2011 (FF 2010 8281).
+[^192]: Nouvelle teneur selon le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
+[^193]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010 (FF 2010 8281). Abrogé par le ch. I de la D de l’OPC des 19 juin et 8 oct. 2018, approuvée par le CF le 30 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4749).
+[^194]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^195]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^196]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^197]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^198]: RS 831.42
+[^199]: Abrogée par la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, avec effet au 1er févr. 2009 (FF 2009 2363).
+[^200]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^201]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^202]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^203]: Introduite par le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^204]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^205]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^206]: Introduit par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
+[^207]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^208]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^209]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^210]: Nouvelle teneur selon le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
+[^211]: Nouvelle teneur selon le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er mai 2018 (RO 2018 2431).
+[^212]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^213]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^214]: Nouvelle teneur selon le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er mai 2018 (RO 2018 2431).
+[^215]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^216]: Introduit par le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^217]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^218]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^219]: Nouvelle teneur selon le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er mai 2018 (RO 2018 2431).
+[^220]: RS 831.425
+[^221]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^222]: Abrogé par le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, avec effet au 1er janv. 2017 (RO 2017 3279).
+[^223]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+[^224]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+[^225]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+[^226]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^227]: Nouvelle teneur selon la D de l’OPC du 5 nov. 2008, approuvée par le CF le 14 janv. 2009, en vigueur depuis le 1er févr. 2009 (FF 2009 2363).
+[^228]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^229]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^230]: Abrogé par le ch. I de la D de l’OPC des 19 juin et 8 oct. 2018, approuvée par le CF le 30 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4749).
+[^231]: Nouvelle teneur selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^232]: Abrogé par le ch. I de la D de l’OPC des 19 juin et 8 oct. 2018, approuvée par le CF le 30 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4749).
+[^233]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^234]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
+[^235]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
+[^236]: Introduit par le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le 19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
+[^237]: Nouvelle expression selon le ch. I al. 3 de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774). Il n’a été tenu compte de cette mod. que dans les disp.mentionnées dans le RO.
+[^238]: Introduit par le ch. I de la D de l’OPC du 15 oct. 2013, approuvée par le CF le 20 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2947).
+[^239]: Introduit par le ch. I de la D de l’OPC du 25 nov. 2015, approuvée par le CF le 3 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 1789).
+[^240]: Introduit par le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^241]: Nouvelle teneur selon le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er mai 2018 (RO 2018 2431).
+[^242]: Introduit par le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
+[^243]: Introduit par le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
+[^244]: Introduit par le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
+[^245]: Introduit par le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
+[^246]: Introduit par le ch. I de la D de l’OPC du 21 mars 2019, approuvée par le CF le 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1241).
+[^247]: RO 2018 2431
+[^248]: Introduit par le ch. I de la D de l’OPC des 21 mars, 7 mai et 30 sept. 2019, approuvée par le CF le 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3447).
+[^249]: Introduit par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
+[^250]: Introduit par le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^251]: RS 831.20
+[^252]: RS 830.1
+[^253]: Introduit par le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^254]: Nouvelle teneur selon le ch. II de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
+[^255]: Les taux d’intérêts actuels peuvent être consultés sur le site Internet de PUBLICA.
+[^256]: RS 172.220.111.3
+[^257]: RS 172.220.111.3
