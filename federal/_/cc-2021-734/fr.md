@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/734"
 title: "Ordonnance du 10 novembre 2021 sur le système d’entrée et de sortie (OEES)"
 short: "OEES"
 lang: "fr"
-version: "2023-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/734/20230913/fr/xml/fedlex-data-admin-ch-eli-cc-2021-734-20230913-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/734/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-734-20240101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système d’entrée et de sortie
 
 (OEES)
 
-du 10 novembre 2021 (État le 13 septembre 2023)
+du 10 novembre 2021 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -226,7 +226,7 @@ Le SEM rectifie, complète ou efface, sur demande, les données des ressortissan
 S’agissant des autorités fédérales, la sécurité des données est régie en outre par:
 
 - a.[^14] l’ordonnance du 31 août 2022 sur la protection des données[^15];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques<sup>[^16]</sup>.
+- b.[^16] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^17].
 
 ###### Art. 21 Statistiques
 
@@ -238,7 +238,7 @@ S’agissant des autorités fédérales, la sécurité des données est régie e
 
 ###### Art. 22 Responsabilité du traitement des données (art. 103f, let. g, LEI)
 
-Le SEM est l’autorité nationale au sens de l’art. 39, par. 1, du règlement (UE) 2017/2226<sup>[^17]</sup>. Il est chargé de remplir les tâches définies dans ce paragraphe.
+Le SEM est l’autorité nationale au sens de l’art. 39, par. 1, du règlement (UE) 2017/2226<sup>[^18]</sup>. Il est chargé de remplir les tâches définies dans ce paragraphe.
 
 ###### Art. 23 Surveillance du traitement des données (art. 103f, let. f, LEI)
 
@@ -246,7 +246,7 @@ Le SEM est l’autorité nationale au sens de l’art. 39, par. 1, du règlement
 
 <sup>2</sup> Dans l’exercice de ses tâches, le PFPDT collabore avec le Contrôleur européen de la protection des données; il est le point de contact national de ce dernier.
 
-<sup>3</sup> Le PFPDT est l’autorité de contrôle nationale au sens de l’art. 55, par. 2, du règlement (UE) 2017/2226<sup>[^18]</sup>. Il est chargé de remplir les tâches définies dans ce paragraphe.
+<sup>3</sup> Le PFPDT est l’autorité de contrôle nationale au sens de l’art. 55, par. 2, du règlement (UE) 2017/2226<sup>[^19]</sup>. Il est chargé de remplir les tâches définies dans ce paragraphe.
 
 # Section 7 Entrée en vigueur
 
@@ -262,12 +262,12 @@ Annexe 1
 
 Les accords d’association à Schengen comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen<sup>[^19]</sup>;
-- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs<sup>[^20]</sup>;
-- c. Arrangement du 22 septembre 2011 entre l’Union Européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission Européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen<sup>[^21]</sup>;
-- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège<sup>[^22]</sup>;
-- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne<sup>[^23]</sup>;
-- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen<sup>[^24]</sup>.
+- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen<sup>[^20]</sup>;
+- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs<sup>[^21]</sup>;
+- c. Arrangement du 22 septembre 2011 entre l’Union Européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission Européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen<sup>[^22]</sup>;
+- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège<sup>[^23]</sup>;
+- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne<sup>[^24]</sup>;
+- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen<sup>[^25]</sup>.
 
 Annexe 2
 
@@ -323,7 +323,7 @@ Services habilités:
 | Date et heure d’entrée | A | B | A | A | B | B | B | B | B | B |
 | Point de passage frontalier lors de l’entrée | A | B | A | A | B | B | B | B | B | B |
 | Autorité compétente | A | B | A | A | B | B | B | B | B | B |
-| Membres de la famille d’un ressortissant d’États tiers au sens de l’art. 2, par. 3, let. b, du règlement (UE) 2017/2226[^25] (oui/non) | A | A | A | A | A | A | A | A | A | A |
+| Membres de la famille d’un ressortissant d’États tiers au sens de l’art. 2, par. 3, let. b, du règlement (UE) 2017/2226[^26] (oui/non) | A | A | A | A | A | A | A | A | A | A |
 | Numéro de la vignette visa | A | A | A | A | A | A | A | A | A | A |
 | Code de l’État de délivrance de la vignette visa | A | A | A | A | A | A | A | A | A | A |
 | Durée de validité du visa: dates de début et d’expiration | A | A | A | A | A | A | A | A | A | A |
@@ -378,13 +378,14 @@ Services habilités:
 [^13]: Cf. note de bas de page relative à l’art. 1, let. a.
 [^14]: Nouvelle teneur selon l’annexe 2 ch. II 5 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^15]: RS 235.11
-[^16]: RS 120.73
-[^17]: Cf. note de bas de page relative à l’art. 1, let. a.
+[^16]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^17]: RS 128.1
 [^18]: Cf. note de bas de page relative à l’art. 1, let. a.
-[^19]: RS 0.362.31
-[^20]: RS 0.362.1
-[^21]: RS 0.362.11
-[^22]: RS 0.362.32
-[^23]: RS 0.362.33
-[^24]: RS 0.362.311
-[^25]: Cf. note de bas de page relative à l’art. 1, let. a.
+[^19]: Cf. note de bas de page relative à l’art. 1, let. a.
+[^20]: RS 0.362.31
+[^21]: RS 0.362.1
+[^22]: RS 0.362.11
+[^23]: RS 0.362.32
+[^24]: RS 0.362.33
+[^25]: RS 0.362.311
+[^26]: Cf. note de bas de page relative à l’art. 1, let. a.

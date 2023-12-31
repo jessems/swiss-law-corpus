@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/734"
 title: "Ordinanza del 10 novembre 2021 sul sistema di ingressi/uscite (OEES)"
 short: "OEES"
 lang: "it"
-version: "2023-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/734/20230913/it/xml/fedlex-data-admin-ch-eli-cc-2021-734-20230913-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/734/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2021-734-20240101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sul sistema di ingressi/uscite
 
 (OEES)
 
-del 10 novembre 2021 (Stato 13 settembre 2023)
+del 10 novembre 2021 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -225,8 +225,8 @@ La SEM rettifica, integra o cancella, su richiesta, dati di cittadini di Stati t
 
 La sicurezza dei dati per le autorità federali è inoltre retta:
 
-- a.[^14] dall’ordinanza del 31 agosto 2022[^15] sulla protezione dei dati;
-- b. dell’ordinanza del 27 maggio 2020[^16] sui ciber-rischi.
+- a.[^14] all’ordinanza del 31 agosto 202215 sulla protezione dei dati;
+- b.[^15] dall’ordinanza dell’8 novembre 2023[^16]<sup></sup>sulla sicurezza delle informazioni.
 
 ###### Art. 21 Statistiche
 
@@ -377,8 +377,8 @@ Servizi autorizzati all’accesso:
 [^12]: Cfr. nota a piè di pagina relativa all’art. 1 lett. a.
 [^13]: Cfr. nota a piè di pagina relativa all’art. 1 lett. a.
 [^14]: Nuovo testo giusta l’all. 2 n. II 5 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^15]: RS 235.11
-[^16]: RS 120.73
+[^15]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^16]: RS 128.1
 [^17]: Cfr. nota a piè di pagina relativa all’art. 1 lett. a.
 [^18]: Cfr. nota a piè di pagina relativa all’art. 1 lett. a.
 [^19]: RS 0.362.31
