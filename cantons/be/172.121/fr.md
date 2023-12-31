@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224173/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242301/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ format: "pdf"
 
 Arrêté du Conseil-exécutif
 concernant l'orthographe officielle des noms des communes
-du 07.02.1956 (état au 01.01.2023)
+du 07.02.1956 (état au 01.01.2024)
 
 Le Conseil-exécutif du canton de Berne,
 en application de l'arrêté du Conseil fédéral du 5 février 1954 concernant les
-noms des lieux, des communes et des gares 1), ainsi que de la liste officielle des
+noms des lieux, des communes et des gares1), ainsi que de la liste officielle des
 communes de la Suisse éditée en 1954 par la Chancellerie fédérale,
 sur proposition de la Direction des travaux publics,
 arrête:
@@ -44,11 +44,12 @@ Art. 4
 Les noms qui désignent une seule commune politique, mais qui sont en outre
 employés pour la désignation de lieux, ont été pourvus, pour les besoins du
 trafic postal, d’une adjonction qui ne constitue toutefois pas une partie intégrante du nom, par exemple: Radelfingen2). *
+1)
+
 Abrogé par l'ACF du 30. 12. 1970 concernant les noms des lieux, des communes et des gares.
 Radelfingen bei Aarberg
 * Tableaux des modifications à la fin du document
 1956 d 9 | f 10
-1)
 2)
 
 172.121
@@ -133,10 +134,10 @@ z*
 District de Thoune: Amsoldingen, Blumenstein, Buchholterberg, Eriz,
 Fahrni [Fahrni bei Thun], Forst-Längenbühl, Heiligenschwendi, Heimberg,
 Hilterfingen, Homberg [Homberg bei Thun], Horrenbach-Buchen, Oberhofen am Thunersee, Oberlangenegg, Pohlern, Sigriswil, Steffisburg, Stocken-Höfen, Teuffenthal (BE) [Teuffenthal bei Thun], Thierachern, Thun,
-Uebeschi, Uetendorf, Unterlangenegg, Wachseldorn, Zwieselberg.
+Uebeschi, Uetendorf, Unterlangenegg, Wachseldorn.
 aa District de Trachselwald: Affoltern im Emmental, Dürrenroth, Eriswil, Huttwil, Lützelflüh, Rüegsau, Sumiswald, Trachselwald, Walterswil (BE), Wyssachen.
 ab * District de Wangen: Attiswil, Berken, Bettenhausen, Farnern, Graben,
-Heimenhausen, Herzogenbuchsee, Inkwil, Niederbipp, Niederönz, Oberbipp, Ochlenberg, Rumisberg, Seeberg, Thörigen, Walliswil bei Niederbipp, Walliswil bei Wangen, Wangen an der Aare, Wangenried, Wiedlisbach.
+Heimenhausen, Herzogenbuchsee, Inkwil, Niederbipp, Niederönz, Oberbipp, Ochlenberg, Rumisberg, Seeberg, Thörigen, Walliswil bei Niederbipp, Walliswil bei Wangen, Wangen an der Aare, Wiedlisbach.
 Art. 6
 1
 Les sceaux comportant des noms de communes non conformes à la liste cidessus seront modifiés jusqu'à fin 1956; les entêtes imprimés du papier à
@@ -395,6 +396,8 @@ Décision
 16.12.2020
 20.10.2021
 23.11.2022
+08.11.2023
+08.11.2023
 
 6
 Entrée en vigueur
@@ -416,6 +419,8 @@ Entrée en vigueur
 01.01.2021
 01.01.2022
 01.01.2023
+01.01.2024
+01.01.2024
 
 Elément
 
@@ -441,7 +446,11 @@ Art. 5 al. 1, f
 Art. 5 al. 1, x
 Art. 5 al. 1, o
 Art. 5 al. 1, i
+Art. 5 al. 1, z
+Art. 5 al. 1, ab
 
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -479,6 +488,8 @@ modifié
 20-141
 21-089
 22-108
+23-071
+23-071
 
 7
 
@@ -725,6 +736,8 @@ Art. 5 al. 1, z
 Art. 5 al. 1, z
 Art. 5 al. 1, z
 Art. 5 al. 1, z
+Art. 5 al. 1, z
+Art. 5 al. 1, ab
 Art. 5 al. 1, ab
 Art. 5 al. 1, ab
 Art. 5 al. 1, ab
@@ -744,11 +757,13 @@ Art. 5 al. 1, ab
 01.12.2010
 06.11.2013
 06.11.2019
+08.11.2023
 24.10.2007
 15.10.2008
 01.12.2010
 28.10.2015
 06.11.2019
+08.11.2023
 
 Entrée en vigueur
 01.01.2014
@@ -764,16 +779,20 @@ Entrée en vigueur
 01.01.2011
 01.01.2014
 01.01.2020
+01.01.2024
 01.01.2008
 01.01.2009
 01.01.2011
 01.01.2016
 01.01.2020
+01.01.2024
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -806,8 +825,10 @@ modifié
 10-106
 13-98
 19-068
+23-071
 07-132
 08-116
 10-106
 15-89
 19-068
+23-071
