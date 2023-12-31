@@ -4,8 +4,8 @@ sr: "0.412.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/16"
 title: "Accordo del 30 ottobre 2014 tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein sul riconoscimento reciproco di attestati di capacità e certificati di formazione pratica della formazione professionale di base (con all.)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2015-16-20230101-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2015-16-20240101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo<br>tra il Consiglio federale svizzero e il Governo <br>del Principato de
 
 Concluso il 30 ottobre 2014<br>Entrato in vigore mediante scambio di note il 1° gennaio 2015
 
-(Stato 1° gennaio 2023)
+(Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero
 
@@ -117,6 +117,11 @@ Allegato
 
 | Numero della professione | Denominazione maschile CH/FL | Denominazione femminile CH/FL | Indirizzo professionale |
 |---|---|---|---|
+| 47606 | Addetto agli impianti di riscaldamento CFP / Addetto agli impianti di riscaldamento CP (campo professionale tecnica della costruzione) | Addetta agli impianti di riscaldamento CFP / Addetta agli impianti di riscaldamento CP (campo professionale tecnica della costruzione) |  |
+| 56505 | Addetto agli impianti di trasporto <br>a fune CFP / Addetto agli impianti di trasporto a fune CP | Addetta agli impianti di trasporto <br>a fune CFP / Addetta agli impianti di trasporto a fune CP |  |
+| 47607 | Addetto agli impianti di ventilazione CFP / Addetto agli impianti di ventilazione CP (campo professionale tecnica della costruzione) | Addetta agli impianti di ventilazione CFP / Addetta agli impianti di ventilazione CP (campo professionale tecnica della costruzione) |  |
+| 47608 | Addetto agli impianti sanitari CFP / Addetto agli impianti sanitari CP (campo professionale tecnica della costruzione) | Addetta agli impianti sanitari CFP / Addetta agli impianti sanitari CP (campo professionale tecnica della costruzione) |  |
+| 47609 | Addetto ai lavori di lattoneria CFP / Addetto ai lavori di lattoneria CP (campo professionale tecnica della costruzione) | Addetta ai lavori di lattoneria CFP / Addetta ai lavori di lattoneria CP (campo professionale tecnica della costruzione) |  |
 | 51923 | Addetto al montaggio di avvolgibili CFP (campo professionale dell’involucro edilizio)/ Addetto al montaggio di avvolgibili CP (campo professionale dell’involucro edilizio) | Addetta al montaggio di avvolgibili CFP (campo professionale dell’involucro edilizio)/ Addetta al montaggio di avvolgibili CP (campo professionale dell’involucro edilizio) |  |
 | 21415 | Addetto alimentarista CFP/<br>Addetto alimentarista CP | Addetta alimentarista CFP/<br>Addetta alimentarista CP |  |
 | 47116 | Addetto all’informatica CFP/ Addetto all’informatica CP | Addetta all’informatica CFP/<br>Addetta all’informatica CP |  |
@@ -135,8 +140,8 @@ Allegato
 | 95511 | Addetto alla logistica CFP/ Addetto alla logistica CP | Addetta alla logistica CFP/ Addetta alla logistica CP |  |
 | 95505 | Addetto alla logistica CFP/<br>Addetto alla logistica CP | Addetta alla logistica CFP/<br>Addetta alla logistica CP |  |
 | 47705 | Addetto alla tecnica della costruzione CFP/Addetto alla tecnica della costruzione CP | Addetta alla tecnica della costruzione CFP/Addetta alla tecnica della costruzione CP |  |
-| 21604 | Addetto alla trasformazione lattiero-casearia CFP/Addetto <br>alla trasformazione lattiero-casearia CP | Addetta alla trasformazione <br>lattiero-casearia CFP/Addetta <br>alla trasformazione lattiero-casearia CP |  |
 | 21607 | Addetto alla trasformazione lattiero-casearia CFP / <br>Addetto alla trasformazione lattiero-casearia CP | Addetta alla trasformazione <br>lattiero-casearia CFP / <br>Addetta alla trasformazione <br>lattiero-casearia CP |  |
+| 21604 | Addetto alla trasformazione lattiero-casearia CFP/Addetto <br>alla trasformazione lattiero-casearia CP | Addetta alla trasformazione <br>lattiero-casearia CFP/Addetta <br>alla trasformazione lattiero-casearia CP |  |
 | 15008 | Addetto alle attività agricole CFP/<br>Addetto alle attività agricole CP | Addetta alle attività agricole CFP/<br>Addetta alle attività agricole CP |  |
 | 15009 | Addetto alle attività agricole CFP/<br>Addetto alle attività agricole CP | Addetta alle attività agricole CFP/<br>Addetta alle attività agricole CP | Agricoltura |
 | 15010 | Addetto alle attività agricole CFP/<br>Addetto alle attività agricole CP | Addetta alle attività agricole CFP/<br>Addetta alle attività agricole CP | Colture speciali |
@@ -148,12 +153,12 @@ Allegato
 | 79614 | Addetto d’economia <br>domestica CFP/Addetto d’economia domestica CP | Addetta d’economia <br>domestica CFP/Addetta d’economia domestica CP |  |
 | 79616 | Addetto d’economia domestica CFP/ Addetto d’economia domestica CP | Addetta d’economia domestica CFP/ Addetta d’economia domestica CP |  |
 | 56503 | Addetto degli impianti di trasporto a fune CFP/ Addetto degli impianti di trasporto a fune CP | Addetta degli impianti di trasporto a fune CFP/ Addetta degli impianti di trasporto a fune CP |  |
-| 56505 | Addetto agli impianti di trasporto <br>a fune CFP / Addetto agli impianti di trasporto a fune CP | Addetta agli impianti di trasporto <br>a fune CFP / Addetta agli impianti di trasporto a fune CP |  |
 | 46320 | Addetto del pneumatico CFP/<br>Addetto del pneumatico CP | Addetta del pneumatico CFP/<br>Addetta del pneumatico CP |  |
 | 79022 | Addetto di cucina CFP/<br>Addetto di cucina CP | Addetta di cucina CFP/<br>Addetta di cucina CP |  |
 | 21807 | Addetto di macelleria CFP/<br>Addetto di macelleria CP | Addetta di macelleria CFP/<br>Addetta di macelleria CP |  |
-| 79023 | Addetto di ristorazione CFP/<br>Addetto di ristorazione CP | Addetta di ristorazione CFP/<br>Addetta di ristorazione CP |  |
 | 79024 | Addetto di ristorazione CFP/ Addetto di ristorazione CP | Addetta di ristorazione CFP/ Addetta di ristorazione CP |  |
+| 79023 | Addetto di ristorazione CFP/<br>Addetto di ristorazione CP | Addetta di ristorazione CFP/<br>Addetta di ristorazione CP |  |
+| 80203 | Addetto operatore di edifici e infrastrutture CFP / Addetto operatore di edifici e infrastrutture CP | Addetta operatrice di edifici e infrastrutture CFP / Addetta operatrice di edifici e infrastrutture CP |  |
 | 80201 | Addetto operatore di edifici e infrastrutture CFP/ Addetto operatore di edifici e infrastrutture CP | Addetta operatrice di edifici e infrastrutture CFP/ Addetta operatrice di edifici e infrastrutture CP |  |
 | 19103 | Addetto selvicoltore CFP/<br>Addetto selvicoltore CP | Addetta selvicoltrice CFP/<br>Addetta selvicoltrice CP |  |
 | 51412 | Addetto sondatore CFP (campo professionale Costruzione <br>delle vie di traffico)/Addetto sondatore CP (campo professionale Costruzione delle vie <br>di traffico) | Addetta sondatrice CFP (campo professionale Costruzione <br>delle vie di traffico)/Addetta sondatrice CP (campo professionale Costruzione delle vie <br>di traffico) |  |
@@ -198,15 +203,14 @@ Allegato
 | 71197 | Assistente del commercio al <br>dettaglio CFP/Assistente del <br>commercio al dettaglio CP | Assistente del commercio al <br>dettaglio CFP/Assistente del <br>commercio al dettaglio CP | Rami: Chioschi |
 | 71198 | Assistente del commercio al <br>dettaglio CFP/Assistente del <br>commercio al dettaglio CP | Assistente del commercio al <br>dettaglio CFP/Assistente del <br>commercio al dettaglio CP | Rami: Posta |
 | 71800– 71822 | Assistente del commercio al dettaglio CFP / <br>Assistente del commercio al dettaglio CP | Assistente del commercio al dettaglio CFP / <br>Assistente del commercio al dettaglio CP |  |
-| 71900– 71922 | Impiegato del commercio al dettaglio AFC & <br>Impiegato del commercio al dettaglio AC | Impiegata del commercio al dettaglio AFC / <br>Impiegata del commercio al dettaglio AC |  |
-| 86912 | Assistente dentale AFC/<br>Assistente dentale AC | Assistente dentale AFC/<br>Assistente dentale AC |  |
 | 86916 | Assistente dentale AFC / <br>Assistente dentale AC | Assistente dentale AFC / <br>Assistente dentale AC |  |
-| 70610 | Assistente di farmacia AFC/<br>Assistente di farmacia AC | Assistente di farmacia AFC/<br>Assistente di farmacia AC |  |
+| 86912 | Assistente dentale AFC/<br>Assistente dentale AC | Assistente dentale AFC/<br>Assistente dentale AC |  |
 | 70611 | Assistente di farmacia AFC / <br>Assistente di farmacia AC | Assistente di farmacia AFC / <br>Assistente di farmacia AC |  |
-| 46317 | Assistente di manutenzione per automobili CFP/Assistente di manutenzione per automobili CP | Assistente di manutenzione per automobili CFP/Assistente di manutenzione per automobili CP |  |
+| 70610 | Assistente di farmacia AFC/<br>Assistente di farmacia AC | Assistente di farmacia AFC/<br>Assistente di farmacia AC |  |
 | 46318 | Assistente di manutenzione per automobili CFP/ Assistente di manutenzione per automobili CP | Assistente di manutenzione per automobili CFP/ Assistente di manutenzione per automobili CP |  |
-| 86910 | Assistente di studio medico AFC/<br>Assistente di studio medico AC | Assistente di studio medico AFC/<br>Assistente di studio medico AC |  |
+| 46317 | Assistente di manutenzione per automobili CFP/Assistente di manutenzione per automobili CP | Assistente di manutenzione per automobili CFP/Assistente di manutenzione per automobili CP |  |
 | 86915 | Assistente di studio medico AFC/ Assistente di studio medico AC | Assistente di studio medico AFC/ Assistente di studio medico AC |  |
+| 86910 | Assistente di studio medico AFC/<br>Assistente di studio medico AC | Assistente di studio medico AFC/<br>Assistente di studio medico AC |  |
 | 45305 | Assistente verniciatore CFP/<br>Assistente verniciatore CP | Assistente verniciatrice CFP/<br>Assistente verniciatrice CP |  |
 | 73305 | Autista di veicoli leggeri CFP/ Autista di veicoli leggeri CP | Autista di veicoli leggeri CFP/ Autista di veicoli leggeri CP |  |
 | 73304 | Autista di veicoli pesanti AFC/<br>Autista di veicoli pesanti AC | Autista di veicoli pesanti AFC/<br>Autista di veicoli pesanti AC |  |
@@ -215,9 +219,9 @@ Allegato
 | 36105 | Calzolaio ortopedico AFC/<br>Calzolaio ortopedico AC | Calzolaia ortopedica AFC/<br>Calzolaia ortopedico AC |  |
 | 22603 | Cantiniere AFC (campo professionale agricoltura)/ Cantiniere AC (campo professionale agricoltura) | Cantiniera AFC (campo professionale agricoltura)/ Cantiniera AC (campo professionale agricoltura) |  |
 | 30303 | Carpentiere AFC/<br>Carpentiere AC | Carpentiera AFC/<br>Carpentiera AC |  |
-| 45307 | Carrozziere verniciatore AFC/ Carrozziere verniciatore AC | Carrozziera verniciatrice AFC/ Carrozziera verniciatrice AC |  |
 | 45306 | Carrozziere lattoniere AFC/ Carrozziere lattoniere AC | Carrozziera lattoniera AFC/ Carrozziera lattoniera AC |  |
 | 45303 | Carrozziere lattoniere AFC/<br>Carrozziere lattoniere AC | Carrozziera lattoniera AFC/<br>Carrozziera lattoniera AC |  |
+| 45307 | Carrozziere verniciatore AFC/ Carrozziere verniciatore AC | Carrozziera verniciatrice AFC/ Carrozziera verniciatrice AC |  |
 | 45304 | Carrozziere verniciatore AFC/<br>Carrozziere verniciatore AC | Carrozziera verniciatrice AFC/<br>Carrozziera verniciatrice AC |  |
 | 39506 | Ceramista AFC/Ceramista AC | Ceramista AFC/Ceramista AC |  |
 | 51915 | Copritetto AFC (campo professionale dell’involucro edilizio)/ Copritetto AC (campo professionale dell’involucro edilizio) | Copritetto AFC (campo professionale dell’involucro edilizio)/ Copritetto AC (campo professionale dell’involucro edilizio) |  |
@@ -276,6 +280,7 @@ Allegato
 | 17015 | Giardiniere AFC/Giardiniere AC | Giardiniera AFC/Giardiniera AC | Floricoltura |
 | 17016 | Giardiniere CFP/Giardiniere CP | Giardiniera CFP/Giardiniera CP | Paesaggismo |
 | 17017 | Giardiniere CFP/Giardiniere CP | Giardiniera CFP/Giardiniera CP | Produzione <br>di piante |
+| 90306 | Grafico AFC / Grafico AC | Grafica AFC / Grafica AC |  |
 | 90305 | Grafico AFC/Grafico AC | Grafica AFC/Grafica AC |  |
 | 18110 | Guardiano di animali AFC/<br>Guardiano di animali AC | Guardiana di animali AFC/<br>Guardiana di animali AC |  |
 | 18111 | Guardiano di animali AFC/<br>Guardiano di animali AC | Guardiana di animali AFC/<br>Guardiana di animali AC | Animali da compagnia |
@@ -344,6 +349,7 @@ Allegato
 | 71395 | Impiegato del commercio al <br>dettaglio AFC/Impiegato del <br>commercio al dettaglio AC | Impiegata del commercio al <br>dettaglio AFC/Impiegata del <br>commercio al dettaglio AC | Gestione delle merci/Rami: Gestione pezzi di ricambio |
 | 71397 | Impiegato del commercio al <br>dettaglio AFC/Impiegato del <br>commercio al dettaglio AC | Impiegata del commercio al <br>dettaglio AFC/Impiegata del <br>commercio al dettaglio AC | Gestione delle merci/Rami: Chioschi |
 | 71398 | Impiegato del commercio al <br>dettaglio AFC/Impiegato del <br>commercio al dettaglio AC | Impiegata del commercio al <br>dettaglio AFC/Impiegata del <br>commercio al dettaglio AC | Gestione delle merci/Rami: Posta |
+| 71900– 71922 | Impiegato del commercio al dettaglio AFC & <br>Impiegato del commercio al dettaglio AC | Impiegata del commercio al dettaglio AFC / <br>Impiegata del commercio al dettaglio AC |  |
 | 68500 | Impiegato di commercio AFC/<br>Impiegato di commercio AC | Impiegata di commercio AFC/<br>Impiegata di commercio AC | Formazione di base |
 | 68501 | Impiegato di commercio AFC/<br>Impiegato di commercio AC | Impiegata di commercio AFC/<br>Impiegata di commercio AC | Formazione di base/Rami: Automobili |
 | 68502 | Impiegato di commercio AFC/<br>Impiegato di commercio AC | Impiegata di commercio AFC/<br>Impiegata di commercio AC | Formazione di base/Rami: Banca |
@@ -388,15 +394,37 @@ Allegato
 | 68619 | Impiegato di commercio AFC/<br>Impiegato di commercio AC | Impiegata di commercio AFC/<br>Impiegata di commercio AC | Formazione estesa/Rami: Ospedali/<br>cliniche/istituti di cura |
 | 68620 | Impiegato di commercio AFC/<br>Impiegato di commercio AC | Impiegata di commercio AFC/<br>Impiegata di commercio AC | Formazione estesa/Rami: Trasporto |
 | 68621 | Impiegato di commercio AFC/<br>Impiegato di commercio AC | Impiegata di commercio AFC/<br>Impiegata di commercio AC | Formazione estesa/Rami: Fiduciario/<br>immobiliare |
+| 68800 | Impiegato di commercio CFC / Impiegato di commercio CC | Impiegata di commercio CFC / Impiegata di commercio CC |  |
+| 68801 | Impiegato di commercio CFC / Impiegato di commercio CC | Impiegata di commercio CFC / Impiegata di commercio CC | Rami: Automobili |
+| 68802 | Impiegato di commercio CFC / Impiegato di commercio CC | Impiegata di commercio CFC / Impiegata di commercio CC | Rami: Banca |
+| 68803 | Impiegato di commercio CFC / Impiegato di commercio CC | Impiegata di commercio CFC / Impiegata di commercio CC | Rami: Costruire e abitare |
+| 68805 | Impiegato di commercio CFC / Impiegato di commercio CC | Impiegata di commercio CFC / Impiegata di commercio CC | Rami: Servizi e amministrazione (SA) |
+| 68806 | Impiegato di commercio CFC / Impiegato di commercio CC | Impiegata di commercio CFC / Impiegata di commercio CC | Rami: Salute |
+| 68807 | Impiegato di commercio CFC / Impiegato di commercio CC | Impiegata di commercio CFC / Impiegata di commercio CC | Rami: Commercio |
+| 68808 | Impiegato di commercio CFC / Impiegato di commercio CC | Impiegata di commercio CFC / Impiegata di commercio CC | Rami: Alberghiero-Gastronomico-Turistico |
+| 68809 | Impiegato di commercio CFC / Impiegato di commercio CC | Impiegata di commercio CFC / Impiegata di commercio CC | Rami: Logistica e spedizione internazionale (LSI) |
+| 68810 | Impiegato di commercio CFC / Impiegato di commercio CC | Impiegata di commercio CFC / Impiegata di commercio CC | Rami: Assicurazione malattie e assicurazioni sociali |
+| 68811 | Impiegato di commercio CFC / Impiegato di commercio CC | Impiegata di commercio CFC / Impiegata di commercio CC | Rami: Marketing & Comunicazione |
+| 68812 | Impiegato di commercio CFC / Impiegato di commercio CC | Impiegata di commercio CFC / Impiegata di commercio CC | Rami: Industria metalmeccanica ed elettrica (MEM) |
+| 68813 | Impiegato di commercio CFC / Impiegato di commercio CC | Impiegata di commercio CFC / Impiegata di commercio CC | Rami: Industria alimentare |
+| 68815 | Impiegato di commercio CFC / Impiegato di commercio CC | Impiegata di commercio CFC / Impiegata di commercio CC | Rami: Amministrazione pubblica |
+| 68816 | Impiegato di commercio CFC / Impiegato di commercio CC | Impiegata di commercio CFC / Impiegata di commercio CC | Rami: Assicurazione privata |
+| 68817 | Impiegato di commercio CFC / Impiegato di commercio CC | Impiegata di commercio CFC / Impiegata di commercio CC | Rami: Viaggi |
+| 68818 | Impiegato di commercio CFC / Impiegato di commercio CC | Impiegata di commercio CFC / Impiegata di commercio CC | Rami: Trasporti |
+| 68819 | Impiegato di commercio CFC / Impiegato di commercio CC | Impiegata di commercio CFC / Impiegata di commercio CC | Rami: Fiduciario/immobiliare |
+| 68104 | Impiegato di commercio CFP / Impiegato di commercio CP | Impiegata di commercio CFP / Impiegata di commercio CP |  |
 | 79008 | Impiegato di gastronomia standardizzata AFC/Impiegato di gastronomia standardizzata AC | Impiegata di gastronomia standardizzata AFC/Impiegata di gastronomia standardizzata AC |  |
-| 78704 | Impiegato di ristorazione<br>AFC/AC | Impiegata di ristorazione AFC/<br>Impiegata di ristorazione AC |  |
 | 78705 | Impiegato di ristorazione AFC/ Impiegato di ristorazione AC | Impiegata di ristorazione AFC/ Impiegata di ristorazione AC |  |
+| 78704 | Impiegato di ristorazione<br>AFC/AC | Impiegata di ristorazione AFC/<br>Impiegata di ristorazione AC |  |
 | 79200 | Impiegato in comunicazione alberghiera/ Impiegato in comunicazione alberghiera AFC/ Impiegato in comunicazione alberghiera/ Impiegato in comunicazione alberghiera AC | Impiegata in comunicazione alberghiera/ Impiegato in comunicazione alberghiera AFC/ Impiegata in comunicazione alberghiera/ Impiegato in comunicazione alberghiera AC |  |
 | 95506 | Impiegato in logistica AFC/ Impiegato in logistica AC | Impiegata in logistica AFC/ Impiegata in logistica AC |  |
 | 95507 | Impiegato in logistica AFC/ Impiegato in logistica AC | Impiegata in logistica AFC/ Impiegata in logistica AC | Distribuzione |
 | 95508 | Impiegato in logistica AFC/ Impiegato in logistica AC | Impiegata in logistica AFC/ Impiegata in logistica AC | Magazzino |
 | 95509 | Impiegato in logistica AFC/ Impiegato in logistica AC | Impiegata in logistica AFC/ Impiegata in logistica AC | Trasporto |
 | 95504 | Impiegato in logistica AFC/<br>Impiegato in logistica AC | Impiegata in logistica AFC/<br>Impiegata in logistica AC |  |
+| 88611 | Informatico AFC / Informatico AC | Informatica AFC / Informatica AC |  |
+| 88612 | Informatico AFC / Informatico AC | Informatica AFC / Informatica AC | Gestione di infrastrutture |
+| 88613 | Informatico AFC / Informatico AC | Informatica AFC / Informatica AC | Sviluppo di applicazioni |
 | 47110 | Informatico AFC/Informatico AC | Informatica AFC/Informatica AC |  |
 | 47112 | Informatico AFC/Informatico AC | Informatica AFC/Informatica AC | Indirizzo generale |
 | 47113 | Informatico AFC/Informatico AC | Informatica AFC/Informatica AC | Opzione di approfondimento «sviluppo applicazione» |
@@ -406,27 +434,30 @@ Allegato
 | 88601 | Informatico AFC/Informatico AC | Informatica AFC/Informatica AC | Sviluppo di applicazioni |
 | 88602 | Informatico AFC/Informatico AC | Informatica AFC/Informatica AC | Informatica aziendale |
 | 88603 | Informatico AFC/Informatico AC | Informatica AFC/Informatica AC | Tecnica dei sistemi |
-| 88611 | Informatico AFC / Informatico AC | Informatica AFC / Informatica AC |  |
-| 88612 | Informatico AFC / Informatico AC | Informatica AFC / Informatica AC | Gestione di infrastrutture |
-| 88613 | Informatico AFC / Informatico AC | Informatica AFC / Informatica AC | Sviluppo di applicazioni |
 | 88607 | Informatico degli edifici AFC / <br>Informatico degli edifici AC | Informatica degli edifici AFC / <br>Informatica degli edifici AC |  |
 | 88608 | Informatico degli edifici AFC / <br>Informatico degli edifici AC | Informatica degli edifici AFC / <br>Informatica degli edifici AC | Progettazione |
 | 88609 | Informatico degli edifici AFC / <br>Informatico degli edifici AC | Informatica degli edifici AFC / <br>Informatica degli edifici AC | Domotica |
 | 88610 | Informatico degli edifici AFC / <br>Informatico degli edifici AC | Informatica degli edifici AFC / <br>Informatica degli edifici AC | Comunicazione e multimedia |
 | 47704 | Installatore di impianti <br>sanitari AFC/Installatore <br>di impianti sanitari AC | Installatrice di impianti <br>sanitari AFC/Installatrice <br>di impianti sanitari AC |  |
 | 47706 | Installatore di impianti sanitari AFC / Installatore di impianti sanitari AC | Installatrice di impianti sanitari AFC / Installatrice di impianti sanitari AC |  |
-| 47604 | Installatore di riscaldamenti AFC/<br>Installatore di riscaldamenti AC | Installatrice di riscaldamenti AFC/<br>Installatrice di riscaldamenti AC |  |
 | 47605 | Installatore di riscaldamenti AFC / Installatore di riscaldamenti AC | Installatrice di riscaldamenti AFC / Installatrice di riscaldamenti AC |  |
+| 47604 | Installatore di riscaldamenti AFC/<br>Installatore di riscaldamenti AC | Installatrice di riscaldamenti AFC/<br>Installatrice di riscaldamenti AC |  |
+| 47806 | Installatore di sistemi di refrigerazione AFC / Installatore di sistemi di refrigerazione AC | Installatrice di sistemi di refrigerazione AFC / Installatrice di sistemi di refrigerazione AC |  |
 | 47418 | Installatore elettricista AFC/ Installatore elettricista AC | Installatrice elettricista AFC Installatrice elettricista AC |  |
 | 47413 | Installatore elettricista AFC/<br>Installatore elettricista AC | Installatrice elettricista AFC/<br>Installatrice elettricista AC |  |
 | 47117 | Interactive Media Designer AFC/ Interactive Media Designer AC | Interactive Media Designer AFC/ Interactive Media Designer AC |  |
+| 65400 | Laboratorista AFC / Laboratorista AC | Laboratorista AFC / Laboratorista AC |  |
+| 65401 | Laboratorista AFC / Laboratorista AC | Laboratorista AFC / Laboratorista AC | Biologia |
+| 65402 | Laboratorista AFC / Laboratorista AC | Laboratorista AFC / Laboratorista AC | Chimica |
+| 65403 | Laboratorista AFC / Laboratorista AC | Laboratorista AFC / Laboratorista AC | Tessili |
+| 65404 | Laboratorista AFC / Laboratorista AC | Laboratorista AFC / Laboratorista AC | Pittura e vernice |
 | 65324 | Laboratorista AFC/<br>Laboratorista AC | Laboratorista AFC/<br>Laboratorista AC | Biologia |
 | 65325 | Laboratorista AFC/<br>Laboratorista AC | Laboratorista AFC/<br>Laboratorista AC | Chimica |
 | 65326 | Laboratorista AFC/<br>Laboratorista AC | Laboratorista AFC/<br>Laboratorista AC | Tessili |
 | 65327 | Laboratorista AFC/<br>Laboratorista AC | Laboratorista AFC/<br>Laboratorista AC | Pittura e Vernice |
 | 65328 | Laboratorista in fisica AFC/ Laboratorista in fisica AC | Laboratorista in fisica AFC/ Laboratorista in fisica AC |  |
-| 45404 | Lattoniere AFC/Lattoniere AC | Lattoniera AFC/Lattoniera AC |  |
 | 45405 | Lattoniere AFC / Lattoniere AC | Lattoniera AFC / Lattoniera AC |  |
+| 45404 | Lattoniere AFC/Lattoniere AC | Lattoniera AFC/Lattoniera AC |  |
 | 70512 | Libraio AFC/Libraio AC | Libraia AFC/Libraia AC |  |
 | 21808 | Macellaio-salumiere AFC/ Macellaio-salumiere AC | Macellaia-salumiera AFC/ Macellaia-salumiera AC |  |
 | 21809 | Macellaio-salumiere AFC/ Macellaio-salumiere AC | Macellaia-salumiera AFC/ Macellaia-salumiera AC | Produzione |
@@ -435,26 +466,26 @@ Allegato
 | 21806 | Macellaio-salumiere AFC/<br>Macellaio-salumiere AC | Macellaia-salumiera AFC/<br>Macellaia-salumiera AC |  |
 | 21812 | Macellaio-salumiere CFP/ Macellaio-salumiere CP | Macellaia-salumiera CFP/ Macellaia-salumiera CP |  |
 | 43907 | Meccanico d’apparecchi <br>a motore AFC/Meccanico d’apparecchi a motore AC | Meccanica d’apparecchi <br>a motore AFC/Meccanica d’apparecchi a motore AC |  |
-| 46321 | Meccatronico d’automobili AFC/ Meccatronico d’automobili AC | Meccatronica d’automobili AFC/ Meccatronica d’automobili AC |  |
-| 46322 | Meccatronico d’automobili AFC/ Meccatronico d’automobili AC | Meccatronica d’automobili AFC/ Meccatronica d’automobili AC | Veicoli leggeri |
-| 46323 | Meccatronico d’automobili AFC/ Meccatronico d’automobili AC | Meccatronica d’automobili AFC/ Meccatronica d’automobili AC | Veicoli utilitari |
 | 46105 | Meccanico di biciclette AFC/<br>Meccanico di biciclette AC | Meccanica di biciclette AFC/<br>Meccanica di biciclette AC |  |
 | 43905 | Meccanico di macchine <br>agricole AFC/Meccanico <br>di macchine agricole AC | Meccanica di macchine <br>agricole AFC/Meccanica <br>di macchine agricole AC |  |
 | 43906 | Meccanico di macchine <br>edili AFC/Meccanico <br>di macchine edili AC | Meccanica di macchine <br>edili AFC/Meccanica <br>di macchine edili AC |  |
-| 46314 | Meccanico di manutenzione per automobili AFC/Meccanico di manutenzione per automobili AC | Meccanica di manutenzione per automobili AFC/Meccanica di manutenzione per automobili AC |  |
 | 46324 | Meccanico di manutenzione per automobili AFC/ Meccanico di manutenzione per automobili AC | Meccanica di manutenzione per automobili AFC/ Meccanica di manutenzione per automobili AC |  |
 | 46325 | Meccanico di manutenzione per automobili AFC/ Meccanico di manutenzione per automobili AC | Meccanica di manutenzione per automobili AFC/ Meccanica di manutenzione per automobili AC | Veicoli leggeri |
 | 46326 | Meccanico di manutenzione per automobili AFC/ Meccanico di manutenzione per automobili AC | Meccanica di manutenzione per automobili AFC/ Meccanica di manutenzione per automobili AC | Veicoli utilitari |
+| 46314 | Meccanico di manutenzione per automobili AFC/Meccanico di manutenzione per automobili AC | Meccanica di manutenzione per automobili AFC/Meccanica di manutenzione per automobili AC |  |
 | 46315 | Meccanico di manutenzione per automobili AFC/Meccanico di manutenzione per automobili AC | Meccanica di manutenzione per automobili AFC/Meccanica di manutenzione per automobili AC | Veicoli leggeri |
 | 46316 | Meccanico di manutenzione per automobili AFC/Meccanico di manutenzione per automobili AC | Meccanica di manutenzione per automobili AFC/Meccanica di manutenzione per automobili AC | Veicoli utilitari |
 | 46106 | Meccanico di motoleggere e biciclette AFC/Meccanico di motoleggere e biciclette AC | Meccanica di motoleggere e <br>biciclette AFC/Meccanica di motoleggere e biciclette AC |  |
 | 46204 | Meccanico di motoveicoli AFC/<br>Meccanico di motoveicoli AC | Meccanica di motoveicoli AFC/<br>Meccanica di motoveicoli AC |  |
 | 45716 | Meccanico di produzione AFC/<br>Meccanico di produzione AC | Meccanica di produzione AFC/<br>Meccanica di produzione AC |  |
+| 46321 | Meccatronico d’automobili AFC/ Meccatronico d’automobili AC | Meccatronica d’automobili AFC/ Meccatronica d’automobili AC |  |
+| 46322 | Meccatronico d’automobili AFC/ Meccatronico d’automobili AC | Meccatronica d’automobili AFC/ Meccatronica d’automobili AC | Veicoli leggeri |
+| 46323 | Meccatronico d’automobili AFC/ Meccatronico d’automobili AC | Meccatronica d’automobili AFC/ Meccatronica d’automobili AC | Veicoli utilitari |
 | 46311 | Meccatronico d’automobili AFC/<br>Meccatronico d’automobili AC | Meccatronica d’automobili AFC/<br>Meccatronica d’automobili AC |  |
 | 46312 | Meccatronico d’automobili AFC/<br>Meccatronico d’automobili AC | Meccatronica d’automobili AFC/<br>Meccatronica d’automobili AC | Veicoli leggeri |
 | 46313 | Meccatronico d’automobili AFC/<br>Meccatronico d’automobili AC | Meccatronica d’automobili AFC/<br>Meccatronica d’automobili AC | Veicoli utilitari |
-| 56502 | Meccatronico degli impianti di trasporto a fune AFC/ Meccatronico degli impianti di trasporto a fune AC | Meccatronica degli impianti di trasporto a fune AFC/ Meccatronica degli impianti di trasporto a fune AC |  |
 | 56504 | Meccatronico degli impianti <br>di trasporto a fune AFC / Meccatronico degli impianti <br>di trasporto a fune AC | Meccatronica degli impianti <br>di trasporto a fune AFC / Meccatronica degli impianti <br>di trasporto a fune AC |  |
+| 56502 | Meccatronico degli impianti di trasporto a fune AFC/ Meccatronico degli impianti di trasporto a fune AC | Meccatronica degli impianti di trasporto a fune AFC/ Meccatronica degli impianti di trasporto a fune AC |  |
 | 47121 | Mediamatico AFC/ Mediamatico AC | Mediamatica AFC/ Mediamatica AC |  |
 | 88606 | Mediamatico AFC/ Mediamatico AC | Mediamatica AFC/ Mediamatica AC |  |
 | 44504 | Metalcostruttore AFC/<br>Metalcostruttore AC | Metalcostruttrice AFC/<br>Metalcostruttrice AC | Metalcostruzione |
@@ -482,23 +513,24 @@ Allegato
 | 35313 | Operatore postpress AFC/<br>Operatore postpress AC | Operatrice postpress AFC/<br>Operatrice postpress AC | Legatura artigianale (Durata 4 anni) |
 | 35314 | Operatore postpress AFC/<br>Operatore postpress AC | Operatrice postpress AFC/<br>Operatrice postpress AC | Tecnologia della spedizione di prodotti stampati (Durata 4 anni) |
 | 35315 | Operatore postpress AFC/<br>Operatore postpress AC | Operatrice postpress AFC/<br>Operatrice postpress AC | Allestimento <br>di prodotti stampati <br>(Durata 3 anni) |
-| 53106 | Operatore pubblicitario AFC/<br>Operatore pubblicitario AC | Operatrice pubblicitaria AFC/<br>Operatrice pubblicitaria AC |  |
 | 53108 | Operatore pubblicitario AFC Operatore pubblicitario AC | Operatrice pubblicitaria AFC Operatrice pubblicitaria AC |  |
 | 53109 | Operatore pubblicitario AFC / <br>Operatore pubblicitario AC | Operatore pubblicitario AFC / <br>Operatore pubblicitario AC |  |
+| 53106 | Operatore pubblicitario AFC/<br>Operatore pubblicitario AC | Operatrice pubblicitaria AFC/<br>Operatrice pubblicitaria AC |  |
+| 94308 | Operatore socioassistenziale AFC / Operatore socioassistenziale AC | Operatrice socioassistenziale AFC / Operatrice socioassistenziale AC |  |
+| 94309 | Operatore socioassistenziale AFC / Operatore socioassistenziale AC | Operatrice socioassistenziale AFC / Operatrice socioassistenziale AC | Indirizzo professionale infanzia |
+| 94310 | Operatore socioassistenziale AFC / Operatore socioassistenziale AC | Operatrice socioassistenziale AFC / Operatrice socioassistenziale AC | Indirizzo professionale persone con disabilità |
+| 94311 | Operatore socioassistenziale AFC / Operatore socioassistenziale AC | Operatrice socioassistenziale AFC / Operatrice socioassistenziale AC | Indirizzo professionale persone anziane |
 | 94303 | Operatore socioassistenziale AFC/<br>Operatore socioassistenziale AC | Operatrice socioassistenziale AFC/<br>Operatrice socioassistenziale AC |  |
 | 94304 | Operatore socioassistenziale AFC/<br>Operatore socioassistenziale AC | Operatrice socioassistenziale AFC/<br>Operatrice socioassistenziale AC | Assistenza agli handicappati |
 | 94305 | Operatore socioassistenziale AFC/<br>Operatore socioassistenziale AC | Operatrice socioassistenziale AFC/<br>Operatrice socioassistenziale AC | Assistenza agli anziani |
 | 94306 | Operatore socioassistenziale AFC/<br>Operatore socioassistenziale AC | Operatrice socioassistenziale AFC/<br>Operatrice socioassistenziale AC | Assistenza all’infanzia |
 | 94307 | Operatore socioassistenziale AFC/<br>Operatore socioassistenziale AC | Operatrice socioassistenziale AFC/<br>Operatrice socioassistenziale AC | Formazione generica |
-| 94308 | Operatore socioassistenziale AFC / Operatore socioassistenziale AC | Operatrice socioassistenziale AFC / Operatrice socioassistenziale AC |  |
-| 94309 | Operatore socioassistenziale AFC / Operatore socioassistenziale AC | Operatrice socioassistenziale AFC / Operatrice socioassistenziale AC | Indirizzo professionale infanzia |
-| 94310 | Operatore socioassistenziale AFC / Operatore socioassistenziale AC | Operatrice socioassistenziale AFC / Operatrice socioassistenziale AC | Indirizzo professionale persone con disabilità |
-| 94311 | Operatore socioassistenziale AFC / Operatore socioassistenziale AC | Operatrice socioassistenziale AFC / Operatrice socioassistenziale AC | Indirizzo professionale persone anziane |
-| 86911 | Operatore sociosanitario AFC/<br>Operatore sociosanitario AC | Operatrice sociosanitaria AFC/<br>Operatrice sociosanitaria AC |  |
 | 86914 | Operatore sociosanitario AFC/ Operatore sociosanitario AC | Operatrice sociosanitaria AFC/ Operatrice sociosanitaria AC |  |
+| 86911 | Operatore sociosanitario AFC/<br>Operatore sociosanitario AC | Operatrice sociosanitaria AFC/<br>Operatrice sociosanitaria AC |  |
 | 17011 | Orticoltore AFC (campo professionale agricoltura)/ Orticoltore AC (campo professionale agricoltura) | Orticoltrice AFC (campo professionale agricoltura)/ Orticoltrice AC (campo professionale agricoltura) |  |
-| 85504 | Ottico AFC/Ottico AC | Ottica AFC/Ottica AC |  |
 | 85506 | Ottico AFC / Ottico AC | Ottico AFC / Ottico AC |  |
+| 85504 | Ottico AFC/Ottico AC | Ottica AFC/Ottica AC |  |
+| 21107 | Panettiere-pasticciere-confettiere CFP/Panettiere-pasticciere-confettiere CP | Panettiera-pasticciera-confettiera CFP/Panettiera-pasticciera-confettiera CP |  |
 | 21104 | Panettiere-pasticciere-confettiere AFC/ Panettiere-pasticciere-confettiere AC | Panettiera-pasticciera-confettiera AFC/ Panettiera-pasticciera-confettiera AC |  |
 | 21105 | Panettiere-pasticciere-confettiere AFC/ Panettiere-pasticciere-confettiere AC | Panettiera-pasticciera-confettiera AFC/ Panettiera-pasticciera-confettiera AC | Panetteria-pasticceria |
 | 21106 | Panettiere-pasticciere-confettiere AFC/ Panettiere-pasticciere-confettiere AC | Panettiera-pasticciera-confettiera AFC/ Panettiera-pasticciera-confettiera AC | Pasticceria-confetteria |
@@ -509,18 +541,18 @@ Allegato
 | 64504 | Pianificatore elettricista AFC/<br>Pianificatore elettricista AC | Pianificatrice elettricista AFC/<br>Pianificatrice elettricista AC |  |
 | 51103 | Piastrellista AFC/Piastrellista AC | Piastrellista AFC/Piastrellista AC |  |
 | 53002 | Pittore AFC/ Pittore AC | Pittrice AFC/ Pittrice AC |  |
-| 82116 | Podologo AFC/Podologo AC | Podologa AFC/Podologo AC |  |
-| 82117 | Podologo AFC/ Podologo AC | Podologa AFC/ Podologo AC |  |
 | 82118 | Podologo AFC / Podologo AC | Podologa AFC / Podologa AC |  |
+| 82117 | Podologo AFC/ Podologo AC | Podologa AFC/ Podologo AC |  |
+| 82116 | Podologo AFC/Podologo AC | Podologa AFC/Podologo AC |  |
 | 51908 | Policostruttore AFC/<br>Policostruttore AC | Policostruttrice AFC/<br>Policostruttrice AC | Impermeabilizzazione |
 | 51909 | Policostruttore AFC/<br>Policostruttore AC | Policostruttrice AFC/<br>Policostruttrice AC | Copertura di tetti |
 | 51910 | Policostruttore AFC/<br>Policostruttore AC | Policostruttrice AFC/<br>Policostruttrice AC | Costruzione di facciate |
 | 51911 | Policostruttore AFC/<br>Policostruttore AC | Policostruttrice AFC/<br>Policostruttrice AC | Costruzione di ponteggi |
 | 51912 | Policostruttore AFC/<br>Policostruttore AC | Policostruttrice AFC/<br>Policostruttrice AC | Sistemi per la protezione solare |
+| 34711 | Poligrafo AFC / Poligrafo AC | Poligrafa AFC / Poligrafa AC |  |
 | 34708 | Poligrafo AFC/Poligrafo AC | Poligrafa AFC/Poligrafa AC | Concezione dei media |
 | 34709 | Poligrafo AFC/Poligrafo AC | Poligrafa AFC/Poligrafa AC | Produzione dei media |
 | 34710 | Poligrafo AFC/Poligrafo AC | Poligrafa AFC/Poligrafa AC |  |
-| 34711 | Poligrafo AFC / Poligrafo AC | Poligrafa AFC / Poligrafa AC |  |
 | 45705 | Polimeccanico AFC/<br>Polimeccanico AC | Polimeccanica AFC/<br>Polimeccanica AC |  |
 | 45706 | Polimeccanico AFC/<br>Polimeccanico AC | Polimeccanica AFC/<br>Polimeccanica AC | Profilo G |
 | 45707 | Polimeccanico AFC/<br>Polimeccanico AC | Polimeccanica AFC/<br>Polimeccanica AC | Profilo E |
@@ -546,8 +578,8 @@ Allegato
 | 64618 | Progettista nella tecnica della costruzione impianti sanitari AFC/<br>Progettista nella tecnica della costruzione impianti sanitari AC | Progettista nella tecnica della costruzione impianti sanitari AFC/<br>Progettista nella tecnica della costruzione impianti sanitari AC |  |
 | 64616 | Progettista nella tecnica della costruzione riscaldamento AFC/<br>Progettista nella tecnica della costruzione riscaldamento AC | Progettista nella tecnica della costruzione riscaldamento AFC/<br>Progettista nella tecnica della costruzione riscaldamento AC |  |
 | 64617 | Progettista nella tecnica della costruzione ventilazione AFC/<br>Progettista nella tecnica della costruzione ventilazione AC | Progettista nella tecnica della costruzione ventilazione AFC/<br>Progettista nella tecnica della costruzione ventilazione AC |  |
-| 95005 | Riciclatore AFC/Riciclatore AC | Riciclatrice AFC/Riciclatrice AC |  |
 | 95006 | Riciclatore AFC/ Riciclatore AC | Riciclatrice AFC/ Riciclatrice AC |  |
+| 95005 | Riciclatore AFC/Riciclatore AC | Riciclatrice AFC/Riciclatrice AC |  |
 | 36106 | Riparatore di calzature CFP/<br>Riparatore di calzature CP | Riparatrice di calzature CFP/<br>Riparatrice di calzature CP |  |
 | 39204 | Scalpellino AFC (Campo professionale operatore della pietra naturale)/Scalpellino AC <br>(Campo professionale operatore della pietra naturale) | Scalpellina AFC (Campo professionale operatore della pietra naturale)/Scalpellina AC <br>(Campo professionale operatore della pietra naturale) |  |
 | 39207 | Scalpellino AFC / Scalpellino AC | Scalpellina AFC / Scalpellina AC |  |
@@ -559,27 +591,30 @@ Allegato
 | 30003 | Segantino di produzione per l’industria del legno AFC/ Segantino di produzione per l’industria del legno AC | Segantina di produzione per l’industria del legno AFC/ Segantina di produzione per l’industria del legno AC |  |
 | 51410 | Selciatore AFC (campo professionale Costruzione delle vie <br>di traffico)/Selciatore AC <br>(campo professionale <br>Costruzione delle vie di traffico) | Selciatrice AFC (campo professionale Costruzione delle vie <br>di traffico)/Selciatrice AC <br>(campo professionale <br>Costruzione delle vie di traffico) |  |
 | 51419 | Selciatore AFC (campo professionale Costruzione delle vie <br>di traffico)/Selciatore AC <br>(campo professionale <br>Costruzione delle vie di traffico) | Selciatrice AFC (campo professionale Costruzione delle vie <br>di traffico)/Selciatrice AC <br>(campo professionale <br>Costruzione delle vie di traffico) |  |
-| 19102 | Selvicoltore AFC/<br>Selvicoltore AC | Selvicoltrice AFC/<br>Selvicoltrice AC |  |
 | 19104 | Selvicoltore AFC / <br>Selvicoltore AC | Selvicoltrice AFC / <br>Selvicoltrice AC | 19104 |
+| 19102 | Selvicoltore AFC/<br>Selvicoltore AC | Selvicoltrice AFC/<br>Selvicoltrice AC |  |
 | 51408 | Sondatore AFC (campo professionale Costruzione delle vie di traffico)/Sondatore AC (campo professionale Costruzione <br>delle vie di traffico) | Sondatrice AFC (campo professionale Costruzione delle vie di traffico)/Sondatrice AC (campo professionale Costruzione <br>delle vie di traffico) |  |
 | 51417 | Sondatore AFC (campo professionale Costruzione delle vie di traffico)/Sondatore AC (campo professionale Costruzione <br>delle vie di traffico) | Sondatrice AFC (campo professionale Costruzione delle vie di traffico)/Sondatrice AC (campo professionale Costruzione <br>delle vie di traffico) |  |
+| 80004 | Spazzacamino AFC / Spazzacamino AC | Spazzacamino AFC / Spazzacamino AC |  |
 | 80003 | Spazzacamino AFC/<br>Spazzacamino AC | Spazzacamino AFC/<br>Spazzacamino AC |  |
 | 35210 | Specialista in fotografia AFC/<br>Specialista in fotografia AC | Specialista in fotografia AFC/<br>Specialista in fotografia AC |  |
 | 35211 | Specialista in fotografia AFC/<br>Specialista in fotografia AC | Specialista in fotografia AFC/<br>Specialista in fotografia AC | Fotografia |
 | 35212 | Specialista in fotografia AFC/<br>Specialista in fotografia AC | Specialista in fotografia AFC/<br>Specialista in fotografia AC | Finishing |
 | 35213 | Specialista in fotografia AFC/<br>Specialista in fotografia AC | Specialista in fotografia AFC/<br>Specialista in fotografia AC | Consulenza e vendita |
+| 69201 | Sviluppatore business digitale AFC / Sviluppatore business digitale AC | Sviluppatrice business digitale AFC / Sviluppatrice business digitale AC |  |
 | 28420 | Tappezziere-decoratore AFC / Tappezziere-decoratore AC | Tappezziera-decoratrice AFC / Tappezziera-decoratrice AC |  |
 | 21416 | Tecnico alimentarista AFC/<br>Tecnico alimentarista AC | Tecnica alimentarista AFC/<br>Tecnica alimentarista AC |  |
 | 34201 | Tecnologo dei media AFC/ Tecnologo dei media AC | Tecnologa dei media AFC/ Tecnologa dei media AC | Print |
 | 34202 | Tecnologo dei media AFC/ Tecnologo dei media AC | Tecnologa dei media AFC/ Tecnologa dei media AC | Tecnica printmedia |
 | 34203 | Tecnologo dei media AFC/ Tecnologo dei media AC | Tecnologa dei media AFC/ Tecnologa dei media AC | Serigrafia |
-| 21605 | Tecnologo del latte AFC/<br>Tecnologo del latte AC | Tecnologa del latte AFC/<br>Tecnologa del latte AC |  |
 | 21606 | Tecnologo del latte AFC / Tecnologo del latte AC | Tecnologa del latte AFC / Tecnologa del latte AC |  |
+| 21605 | Tecnologo del latte AFC/<br>Tecnologo del latte AC | Tecnologa del latte AFC/<br>Tecnologa del latte AC |  |
 | 35317 | Tecnologo di rilegatura AFC / <br>Tecnologo di rilegatura AC | Tecnologa di rilegatura AFC / <br>Tecnologa di rilegatura AC |  |
 | 34126 | Tecnologo di stampa AFC/<br>Tecnologo di stampa AC | Tecnologa di stampa AFC/<br>Tecnologa di stampa AC | Serigrafia |
 | 34127 | Tecnologo di stampa AFC/<br>Tecnologo di stampa AC | Tecnologa di stampa AFC/<br>Tecnologa di stampa AC | Reprografia |
 | 34128 | Tecnologo di stampa AFC/<br>Tecnologo di stampa AC | Tecnologa di stampa AFC/<br>Tecnologa di stampa AC | Stampa a fogli |
 | 34129 | Tecnologo di stampa AFC/<br>Tecnologo di stampa AC | Tecnologa di stampa AFC/<br>Tecnologa di stampa AC | Stampa in rotativa |
+| 87101 | Tecnologo per dispositivi medici AFC / Tecnologo per dispositivi medici AC | Tecnologa per dispositivi medici AFC / Tecnologa per dispositivi medici AC |  |
 | 47420 | Telematico AFC/ Telematico AC | Telematica AFC/ Telematica AC |  |
 | 47415 | Telematico AFC/Telematico AC | Telematica AFC/Telematica AC |  |
 | 53304 | Verniciatore industriale AFC/ Verniciatore industriale AC | Verniciatrice industriale AFC/ Verniciatrice industriale AC |  |
