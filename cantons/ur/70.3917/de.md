@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "70.3917"
 title: "REGLEMENT über Geldspiele"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193481/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/241376/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18193"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über Geldspiele
 (Geldspielreglement; GSR)
-(vom 1. Dezember 20201; Stand am 1. Januar 2021)
+(vom 1. Dezember 20201; Stand am 1. Januar 2024)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 2, 4, 5, 6, 9, 13, 14 und 15 der Verordnung vom
@@ -55,6 +55,9 @@ dem Amt für Kantonspolizei.
 
 Verwendung der Mittel des Lotteriefonds, für alle Entscheide zuständig,
 soweit nicht ausdrücklich etwas anderes geregelt ist.
+4 Es kann für die Wahrnehmung der Aufsichts- und Vollzugsaufgaben Richt-
+
+linien erlassen.
 
 AB vom 11. Dezember 2020
 RB 70.3915
@@ -66,9 +69,6 @@ RB 10.4113
 1
 
 70.3917
-4 Es kann für die Wahrnehmung der Aufsichts- und Vollzugsaufgaben Richt-
-
-linien erlassen.
 Artikel 3
 
 Gesundheits-, Sozial- und Umweltdirektion
@@ -122,10 +122,11 @@ Ziehung und Publikation
 2 Die Veranstalterin oder der Veranstalter hat im Amtsblatt zu publizieren:
 
 a) den Zeitpunkt der erfolgten Ziehung;
+b) die Bezugsquellen für Ziehungslisten;
+
 2
 
 70.3917
-b) die Bezugsquellen für Ziehungslisten;
 c) den Hinweis darauf, dass Gewinne, die nicht innert einem halben Jahr
 nach Publikation abgeholt werden, der Veranstalterin oder dem Veranstalter verfallen.
 3 Die Publikation im Amtsblatt hat innert 14 Tagen nach der Ziehung zu
@@ -211,18 +212,20 @@ a) Veranstalterin und Veranstalter
 tungsanlass können nur juristische Personen mit Sitz im Kanton Uri sein.
 2 Die Bewilligung ist nicht übertragbar.
 
-Artikel 12
+4
+
+70.3917
+Artikel 124
 
 b) Zulässige Einsätze
 
 Für Kleinlotterien an einem Unterhaltungsanlass gelten folgende Höchstbeträge:
 a) für einen einzelnen Einsatz
 5 Franken
-b) für die Summe aller Einsätze
+b) für Mehrfach- oder Tageskarten
+50 Franken
+c) für die Summe aller Einsätze
 50 000 Franken
-4
-
-70.3917
 Artikel 13
 
 c) Minimale Gewinnmöglichkeit
@@ -250,6 +253,14 @@ b) die Unkosten der Durchführung der Kleinlotterie an einem Unterhaltungsanlass
 c) die ausgerichtete Gewinnsumme;
 d) die der Veranstalterin oder dem Veranstalter zufallende Gewinnsumme;
 e) die Art der Verwendung des Reingewinns.
+
+Fassung gemäss RRB vom 12. Dezember 2023, in Kraft gesetzt auf den 1. Januar 2024
+(AB vom 15. Dezember 2023).
+4
+
+5
+
+70.3917
 5. Abschnitt:
 
 Spiellokale
@@ -270,9 +281,6 @@ e) die Anzahl und Art der Spielgeräte.
 2 Zur Prüfung der persönlichen Voraussetzungen der verantwortlichen
 
 Person sind dem Gesuch eine Wohnsitzbestätigung und ein Strafregisterauszug beizulegen.
-5
-
-70.3917
 3 Das Direktionssekretariat der Sicherheitsdirektion leitet die Gesuchsunter-
 
 lagen zur Stellungnahme an den Gemeinderat der Einwohnergemeinde
@@ -306,6 +314,10 @@ kulturelle Aktionen, Veranstaltungen, Körperschaften und Organisationen.
 
 a) einheimische kulturelle Projekte, Veranstaltungen und Aktionen zu unterstützen;
 b) einheimische kulturelle Organisationen und Einrichtungen zu unterstützen;
+
+6
+
+70.3917
 c) das einheimische kulturelle Erbe zu sammeln, zu erschliessen und zu
 erhalten;
 d) den Austausch mit anderen Kulturen zu pflegen;
@@ -316,10 +328,12 @@ g) gemeinnützige und wohltätige Organisationen, Körperschaften und
 Einrichtungen zu unterstützen;
 h) Notlagen zu lindern und weitere humanitäre Hilfe zu leisten;
 i) die Entwicklungszusammenarbeit zu fördern.
+3 Beiträge aus dem Lotteriefonds an bauliche Massnahmen sind ausge-
 
-6
-
-70.3917
+schlossen. Der Regierungsrat kann bei Beiträgen unter 10 000 Franken von
+dieser Bestimmung abweichen, sofern es sich um Beiträge an bauliche
+Massnahmen handelt, die für den Erhalt von mobilen oder immateriellen
+Kulturgütern notwendig sind.5
 Artikel 19
 
 Unterstützte Personen, Körperschaften und Organisationen
@@ -347,6 +361,14 @@ c) eine zumutbare Eigenleistung erbracht wird.
 2 Die Beiträge können mit Bedingungen und Auflagen verbunden werden.
 
 Insbesondere kann der Regierungsrat verlangen, dass die unterstützte
+
+Eingefügt durch RRB vom 12. Dezember 2023, in Kraft gesetzt auf den 1. Januar 2024
+(AB vom 15. Dezember 2023).
+5
+
+7
+
+70.3917
 Person, Körperschaft oder Organisation dem Kanton einen Schlussbericht
 und eine Schlussabrechnung einreicht.
 3 Zugesicherte Beiträge verfallen nach drei Jahren, falls sie innert dieser
@@ -371,10 +393,6 @@ Die Höhe der Beiträge entspricht:
 a) bei gemeinnützigen und kulturellen Beiträgen dem gesellschaftlichen
 bzw. kulturellen Wert des Vorhabens
 b) bei wohltätigen Beiträgen der Bedeutung des unterstützten Vorhabens.
-
-7
-
-70.3917
 Artikel 23
 
 Gesuch
@@ -399,6 +417,10 @@ ein.
 
 entsprechende Vorhaben auf Antrag einer Direktion oder auf Initiative des
 Regierungsrats erfolgt.
+
+8
+
+70.3917
 Artikel 24
 
 Auszahlung
@@ -429,14 +451,10 @@ pro Jahr
 1 000 Franken
 200 Franken
 
-2 Die Abgabe wird jeweils am 1. Januar für das ganze Jahr fällig. Werden
+2 Die Abgaben werden jährlich erhoben. Die Rechnungstellung erfolgt an
 
-Geschicklichkeitsspielautomaten während des Jahrs in Betrieb genommen
-oder ausser Betrieb gesetzt, wird die Abgabe anteilmässig in Rechnung
-gestellt bzw. zurückerstattet. Ein angebrochener Monat wird voll berechnet.
-8
-
-70.3917
+die Veranstalterin oder den Veranstalter. Werden Geschicklichkeitsspielautomaten während des Jahres in Betrieb genommen oder ausser Betrieb
+gesetzt, wird die Abgabe anteilsmässig in Rechnung gestellt oder zurückerstattet. Ein angebrochener Monat wird voll berechnet. 6
 Artikel 27
 
 Spiellokale
@@ -455,6 +473,14 @@ Summe aller Einsätze.
 2 Die Abgabe wird mit dem Beginn des Losverkaufs fällig. Eine Minderung
 
 aufgrund unbefriedigenden Abverkaufs wird nicht gewährt.
+
+Fassung gemäss RRB vom 12. Dezember 2023, in Kraft gesetzt auf den 1. Januar 2024
+(AB vom 15. Dezember 2023).
+6
+
+9
+
+70.3917
 Artikel 29
 
 Kleinlotterien an einem Unterhaltungsanlass
@@ -489,7 +515,7 @@ pro Wettkampftag
 
 2 Die Abgabe wird mit dem Einreichen der Abrechnung nach Artikel 38
 
-Geldspielgesetz4 fällig.
+Geldspielgesetz7 fällig.
 Artikel 31
 
 Kleine Pokerturniere
@@ -505,27 +531,20 @@ und Ort
 50 Franken
 
 b) von 51 bis 100 Teilnehmenden pro Turnier und Tag
+und Ort
 
 250 Franken
 
-4
-
-SR 935.51
-
-9
-
-70.3917
-und Ort
 c) ab 101 Teilnehmenden
+
+200 Franken
 
 pro Turnier und Tag
 und Ort
 
-200 Franken
-
 2 Die Abgabe wird mit dem Einreichen der Abrechnung nach Artikel 38
 
-Geldspielgesetz5 fällig.
+Geldspielgesetz8 fällig.
 8. Abschnitt:
 
 Schlussbestimmungen
@@ -535,20 +554,26 @@ Artikel 32
 Aufhebung bisherigen Rechts
 
 Das Reglement vom 3. April 2007 über die Verwendung der finanziellen
-Mittel des Lotteriefonds6 wird aufgehoben.
+Mittel des Lotteriefonds9 wird aufgehoben.
+
+SR 935.51
+SR 935.51
+9
+RB 70.3917
+7
+8
+
+10
+
+70.3917
 Artikel 33
 
 Inkrafttreten
 
 Dieses Reglement tritt am 1. Januar 2021 in Kraft.
+
 Im Namen des Regierungsrats
 Der Landammann: Urban Camenzind
 Der Kanzleidirektor: Roman Balli
 
-5
-6
-
-SR 935.51
-RB 70.3917
-
-10
+11
