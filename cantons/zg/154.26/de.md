@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.26"
 title: "Regierungsratsbeschluss über die Ausrichtung einer Teuerungszulage an das Staatspersonal"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227509/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/243629/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19916"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Regierungsratsbeschluss über die Ausrichtung einer
 Teuerungszulage an das Staatspersonal
-Vom 19. Oktober 2022 (Stand 1. Januar 2023)
+Vom 24. Oktober 2023 (Stand 1. Januar 2024)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 5 Abs. 2 des Gesetzes über die Rechtsstellung der Mitglieder
@@ -27,8 +27,8 @@ vom 21. Oktober 19763) und § 9 Abs. 2 des Gesetzes über die Entschädigung der
 beschliesst:
 § 1
 1
-Ab 1. Januar 2023 wird auf die Jahresgehälter gemäss Personalgesetz vom
-1. September 19945) eine Teuerungszulage von 2,19% ausgerichtet.
+Ab 1. Januar 2024 wird auf die Jahresgehälter gemäss Personalgesetz vom
+1. September 19945) eine Teuerungszulage von 1,66% ausgerichtet.
 2
 Eine analog zu Abs. 1 angepasste Teuerungszulage wird zudem ausgerichtet auf:
 a) die Pauschalen gemäss § 3 Abs. 1 und 2 des Lehrpersonalgesetzes
@@ -51,7 +51,7 @@ BGS 154.21
 BGS 412.31
 BGS 412.312
 
-GS 2022/055
+GS 2023/068
 
 1
 
@@ -63,44 +63,32 @@ das Regierungratsgehalt gemäss § 5 Abs. 1 des Gesetzes über die
 Rechtsstellung der Mitglieder des Regierungsrats vom 1. Februar
 19908);
 die in den §§ 4 bis 8 des Nebenamtsgesetzes vom 27. Januar
-19942)enthaltenen Entschädigungsansätze.
+19949)enthaltenen Entschädigungsansätze.
 
 § 2
 1
 Mit der Ausrichtung dieser Teuerungszulage auf die seit dem 1. Januar
-2009 geltenden Jahresgehälter und Entschädigungen, welche auf einem
-Landesindex der Konsumentenpreise von 100.4 Punkten basieren, ist ein
-Stand von 102.6 Indexpunkten (September 2022) ausgeglichen (Dezember
+2023 geltenden Jahresgehälter und Entschädigungen, welche auf einem
+Landesindex der Konsumentenpreise von 102.6 Punkten basieren, ist ein
+Stand von 104.3 Indexpunkten (September 2023) ausgeglichen (Dezember
 2010 = 100).
-§ 3
-1
-Dieser Beschluss tritt vorbehältlich der Genehmigung des Budgets durch
-den Kantonsrat3) am 1. Januar 2023 in Kraft. Gleichzeitig werden die Regierungsratsbeschlüsse über die Ausrichtung einer Teuerungszulage an das
-Staatspersonal vom 12. November 20084) sowie vom 22. Oktober 2013
-(Stand 1. Januar 2022)5) aufgehoben.
 
 8)
-2)
-3)
-4)
-5)
+9)
 
 2
 
 BGS 151.2
 BGS 154.25
-Vom Kantonsrat genehmigt am 24. November 2022
-GS 29, 219
-BGS 154.261
 
 154.26
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-19.10.2022
+24.10.2023
 
 Inkrafttreten
-01.01.2023
+01.01.2024
 
 Element
 Erlass
@@ -109,7 +97,7 @@ Erlass
 Erstfassung
 
 GS Fundstelle
-GS 2022/055
+GS 2023/068
 
 3
 
@@ -122,13 +110,13 @@ Erlass
 4
 
 Beschluss
-19.10.2022
+24.10.2023
 
 Inkrafttreten
-01.01.2023
+01.01.2024
 
 Änderung
 Erstfassung
 
 GS Fundstelle
-GS 2022/055
+GS 2023/068
