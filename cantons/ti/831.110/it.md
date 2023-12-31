@@ -3,25 +3,24 @@ jurisdiction: "TI"
 number: "831.110"
 title: "Regolamento generale della legge cantonale di applicazione della legge federale sulla protezione dell’ambiente"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/102327/it"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233585/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19840"
 format: "pdf"
 ---
 
 831.110
-
 Regolamento
-generale della legge cantonale di applicazione
-della legge federale sulla protezione dell’ambiente
+generale della legge cantonale di applicazione della legge federale sulla
+protezione dell’ambiente
 (RLaLPAmb)
-(del 17 maggio 2005)
+del 17 maggio 2005 (stato 1° gennaio 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-vista la legge cantonale di applicazione della legge federale sulla protezione dell’ambiente (LaLPAmb)
-del 24 marzo 2004, in particolare l’art. 4,
+vista la legge cantonale di applicazione della legge federale sulla protezione dell’ambiente del 24
+marzo 2004 (LaLPAmb), in particolare l’art. 4,
 decreta:
-Titolo I
+TITOLO I
 Autorità cantonali competenti
 Consiglio di Stato
 Art. 1
@@ -47,22 +46,23 @@ LaLPAmb.
 Divisione dell’ambiente
 Art. 2a1 La Divisione dell’ambiente è competente per il perseguimento e il giudizio delle
 contravvenzioni di cui all’art. 27 cpv. 2 LaLPAmb.
-Sezione della protezione dell’aria, dell’acqua
-e del suolo2
-Art. 33
-La Sezione della protezione dell’aria, dell’acqua e del suolo (in seguito SPAAS):
+Sezione della protezione dell’aria, dell’acqua e del suolo
+Art. 32
+La Sezione della protezione dell’aria, dell’acqua e del suolo (di seguito SPAAS):
 a) è il servizio della protezione dell’ambiente ai sensi dell’art. 42 LPAmb;
 b) coadiuva il Dipartimento nello svolgimento dei compiti e delle competenze decisionali ad esso
 attribuiti;
 c) può emanare direttive nell’ambito della protezione dell’ambiente;
 d) è competente per le decisioni e i provvedimenti in materia di siti inquinati, fatta eccezione degli
 ordini di risanamento e delle relative decisioni di ripartizione delle spese.
-Titolo II
+TITOLO II
+Rapporto cantonale sulla protezione dell’ambiente e piani dei provvedimenti
 Rapporto cantonale sulla protezione dell’ambiente
-e piani dei provvedimenti
+1Il Rapporto cantonale sulla protezione dell’ambiente (di seguito Rapporto cantonale) (art.
+Art. 4
+7 LaLPAmb):
 Art. introdotto dal R 15.12.2009; in vigore dal 1.1.2010 - BU 2009, 558.
-Nota marginale modificata dal R 8.10.2014; in vigore dal 10.10.2014 - BU 2014, 470.
-3 Art. modificato dal R 8.10.2014; in vigore dal 10.10.2014 - BU 2014, 470; precedente modifica: BU 2009,
+Art. modificato dal R 8.10.2014; in vigore dal 10.10.2014 - BU 2014, 470; precedente modifica: BU 2009,
 558.
 1
 2
@@ -70,12 +70,9 @@ Nota marginale modificata dal R 8.10.2014; in vigore dal 10.10.2014 - BU 2014, 4
 1
 
 831.110
+a)
 
-Rapporto cantonale sulla protezione dell’ambiente
-1Il Rapporto cantonale sulla protezione dell’ambiente (in seguito: Rapporto cantonale) (art.
-Art. 4
-7 LaLPAmb):
-a) raccoglie i dati sullo stato e sull’evoluzione del carico inquinante e informa sui problemi della
+raccoglie i dati sullo stato e sull’evoluzione del carico inquinante e informa sui problemi della
 protezione dell’ambiente nel Cantone;
 b) fissa, in modo coordinato ed integrato, gli obiettivi e le priorità a medio e lungo termine della
 politica di protezione dell’ambiente nei vari settori, promuovendo i principi dello sviluppo
@@ -102,7 +99,54 @@ quali possono formulare le loro osservazioni e proposte entro il termine stabili
 tecnica. Per la modifica sono applicabili le norme valide per l’adozione, fatta eccezione per le modifiche
 di importanza marginale e per i casi di particolare e comprovata urgenza. In quest’ultimo caso la
 procedura di cui ai cpv. 2 e 3 deve comunque essere avviata sollecitamente dopo la modifica.
-Titolo III
+Sistema informatico cantonale degli impianti fissi
+Art. 6a3 1Il sistema informatico cantonale degli impianti fissi ai sensi della LPAmb (di seguito
+SICIF) raggruppa le banche dati che permettono di gestire e archiviare i dati e gli interventi relativi
+ai seguenti impianti:
+impianti termotecnici;
+serbatoi;
+stabili commerciali e industriali;
+sonde geotermiche;
+infrastrutture acque sotterranee;
+edifici;
+ferrovie;
+strade;
+siti inquinati;
+pannelli solari;
+veicoli.
+2La SPAAS è l’organo responsabile del SICIF e lo gestisce con il supporto tecnico del Centro sistemi
+informativi. Esso assolve in particolare i seguenti compiti:
+a) è responsabile dell’utilizzo e del trattamento dei dati contenuti nel SICIF in maniera conforme
+allo scopo stabilito della legge;
+b) gestisce e coordina gli accessi al sistema informatico;
+c) si assicura che il sistema informatico sia regolarmente aggiornato.
+3Nel SICIF sono visibili i dati relativi a:
+impianto e fondo;
+titolare dell’impianto;
+rapporto giuridico con l’impianto o il fondo;
+autorizzazioni o concessioni;
+progettista, persona di contatto e altre indicazioni per la gestione delle pratiche.
+4Accedono al SICIF in qualità di organi partecipanti:
+a) le autorità cantonali e comunali incaricate dell’applicazione della legislazione sulla protezione
+ambientale;
+b) i controllori incaricati.
+3
+
+2
+
+Art. introdotto dal R 6.12.2023; in vigore dal 1.1.2024 - BU 2023, 363.
+
+831.110
+5Accedono al SICIF in qualità di utenti:
+
+a) la SPAAS;
+b) la Sezione forestale;
+c) l’Ufficio di statistica.
+6I dati archiviati nel SICIF possono essere elaborati a scopo di ricerca e statistica, nel rispetto delle
+disposizioni concernenti la protezione dei dati personali.
+7Le misure di sicurezza adottate dalla SPAAS per tutelare i dati elaborati sono stabilite nelle direttive
+emanate dal Consiglio di Stato.
+TITOLO III
 Disposizioni sulla procedura
 In generale
 1Nella misura in cui la legislazione federale sulla protezione dell’ambiente e le relative
@@ -122,18 +166,13 @@ presentazione in forma scritta.
 2Una volta esperiti gli accertamenti di cui ai capoversi precedenti, i Comuni adottano le decisioni di
 loro competenza o, negli altri casi, trasmettono i dati e le informazioni raccolti alla SPAAS per le
 decisioni di competenza cantonale.
-Competenza per sussidi, indennità e
-costi di risanamento
+Competenza per sussidi, indennità e costi di risanamento
 Art. 9
 Le autorità competenti a concedere sussidi e indennità e a coprire costi di risanamento
 sono quelle stabilite dall’art. 23 LaLPAmb, riservata la competenza del Dipartimento per importi fino a
 fr. 100'000.-- e della SPAAS per importi fino a fr. 30'000.--.
-Titolo IV
+TITOLO IV
 Tasse
-2
-
-831.110
-
 Tasse
 1L’autorità e i servizi specializzati prelevano una tassa per le proprie prestazioni e
 Art. 10
@@ -141,7 +180,7 @@ controlli.
 2L’ammontare delle singole tasse e spese è stabilito nel tariffario per le prestazioni in materia
 ambientale emanato dalla Divisione dell’ambiente del Dipartimento del territorio.4
 3…5
-Titolo V
+TITOLO V
 Disposizioni transitorie e finali
 Regolamenti comunali
 Art. 11
@@ -150,20 +189,27 @@ LaLPAmb entro due anni dall’entrata in vigore del presente regolamento.
 Entrata in vigore
 Art. 12
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
-ed entra in vigore6 unitamente ai suoi allegati contemporaneamente alla Legge cantonale di
-applicazione della legge federale sulla protezione dell’ambiente (LaLPAmb) del 24 marzo 2004.
+ed entra in vigore6 unitamente ai suoi allegati contemporaneamente alla legge cantonale di
+applicazione della legge federale sulla protezione dell’ambiente del 24 marzo 2004 (LaLPAmb).
+
+Cpv. modificato dal R 18.12.2019; in vigore dal 1.1.2020 - BU 2019, 452.
+Cpv. abrogato dal R 18.12.2019; in vigore dal 1.1.2020 - BU 2019, 452.
+6 Entrata in vigore: 1° gennaio 2006 - BU 2005, 341.
+4
+5
+
+3
+
+831.110
 7
 
 Allegato
 
 Pubblicato nel BU 2005, 350.
 
-Cpv. modificato dal R 18.12.2019; in vigore dal 1.1.2020 - BU 2019, 452.
-Cpv. abrogato dal R 18.12.2019; in vigore dal 1.1.2020 - BU 2019, 452.
-6 Entrata in vigore: 1° gennaio 2006 - BU 2005, 341.
-7 Allegato abrogato dal R 18.12.2019; in vigore dal 1.1.2020 - BU 2019, 452; precedenti modifiche: BU
+Allegato abrogato dal R 18.12.2019; in vigore dal 1.1.2020 - BU 2019, 452; precedenti modifiche: BU
 2007, 423; BU 2011, 369; BU 2012, 525; BU 2014, 481.
-4
-5
 
-3
+7
+
+4
