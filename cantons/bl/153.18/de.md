@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.18"
 title: "Verordnung über die Vergütung von Mandaten an unselbständig Erwerbende"
 lang: "de"
-version: "2022-05-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.18/versions/3313/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.18/versions/3843/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3890"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Vergütung von Mandaten an unselbständig Erwerbende
 
-Vom 12.03.2013 (Stand 01.05.2022)
+Vom 12.03.2013 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -256,19 +256,15 @@ beschliesst:
   -  Leitung eines 75-minütigen Trainings: pauschal CHF 100.–;
   -  Aufnahme-, Zwischen-, Endtest pro Test: pauschal CHF 100.–.
 
-###### § 31 Wachbeauftragte in Bezirksgefängnissen
-
-<sup>1</sup> Ein Wachauftrag von 17.15 Uhr bis 07.30 Uhr in den Bezirksgefängnissen wird pauschal mit CHF 225.– entschädigt. Die Pauschale beinhaltet auch die Inkonvenienzzulagen, die Pikettentschädigung, die Nacht- und Schichtzulagen.
-
-<sup>2</sup> Beauftragte zur Besuchsüberwachung in den Gefängnissen werden pauschal mit CHF 50.– pro Stunde entschädigt.
+###### § 31 \* …
 
 ###### § 32 Trainingsprogramm gegen häusliche Gewalt
 
-<sup>1</sup> Die Durchführung eines Kurses gegen häusliche Gewalt wird pauschal mit CHF 300.– pro Kurs vergütet.
+<sup>1</sup> Die Durchführung eines Kurses gegen häusliche Gewalt wird pauschal mit CHF 310.– pro Kurs vergütet. \*
 
-<sup>2</sup> Die Vorbereitung der Kurse, Intervisionen und Supervisionen werden mit CHF 60.– pro Stunde vergütet.
+<sup>2</sup> Die Vorbereitung von Kursen, Intervisionen und Supervisionen wird mit CHF 62.– pro Stunde vergütet. \*
 
-<sup>3</sup> Einzel- und Paargespräche werden mit CHF 90.– pro Stunde vergütet.
+<sup>3</sup> Einzel- und Paargespräche werden mit CHF 93.– pro Stunde vergütet. \*
 
 ###### § 32a \* …
 
@@ -320,6 +316,10 @@ GS 38.0081
 | 26.04.2022 | 01.05.2022 | § 28 Abs. 3 | geändert | GS 2022.047 |
 | 26.04.2022 | 01.05.2022 | § 28 Abs. 4 | geändert | GS 2022.047 |
 | 26.04.2022 | 01.05.2022 | § 30 Abs. 1, Bst. i. | geändert | GS 2022.047 |
+| 19.12.2023 | 01.01.2024 | § 31 | aufgehoben | GS 2023.104 |
+| 19.12.2023 | 01.01.2024 | § 32 Abs. 1 | geändert | GS 2023.104 |
+| 19.12.2023 | 01.01.2024 | § 32 Abs. 2 | geändert | GS 2023.104 |
+| 19.12.2023 | 01.01.2024 | § 32 Abs. 3 | geändert | GS 2023.104 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -347,6 +347,10 @@ GS 38.0081
 | § 30 Abs. 1, Bst. j., 1. | 10.03.2020 | 01.01.2020 | geändert | GS 2020.021 |
 | § 30 Abs. 1, Bst. j., 2. | 10.03.2020 | 01.01.2020 | geändert | GS 2020.021 |
 | § 30 Abs. 1, Bst. k., 1. | 10.03.2020 | 01.01.2020 | geändert | GS 2020.021 |
+| § 31 | 19.12.2023 | 01.01.2024 | aufgehoben | GS 2023.104 |
+| § 32 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | GS 2023.104 |
+| § 32 Abs. 2 | 19.12.2023 | 01.01.2024 | geändert | GS 2023.104 |
+| § 32 Abs. 3 | 19.12.2023 | 01.01.2024 | geändert | GS 2023.104 |
 | § 32a | 03.12.2013 | 01.01.2014 | eingefügt | wg. GS 38.318 |
 | § 32a | 26.11.2019 | 01.12.2019 | aufgehoben | GS 2019.068 |
 
