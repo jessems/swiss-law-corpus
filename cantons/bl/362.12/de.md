@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.12"
 title: "Verordnung über die Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224379/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/248473/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2669"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Prämienverbilligung in der
 Krankenpflegeversicherung
 (Prämienverbilligungsverordnung, PVV)
-Vom 12. November 2002 (Stand 1. Januar 2023)
+Vom 12. November 2002 (Stand 1. Januar 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf die §§ 2 Abs. 1, 8a Abs. 2, 9 Abs. 5 Bst. b, 11 Abs. 3, 13 Abs. 2
 sowie 15 Abs. 1 des Einführungsgesetzes vom 25. März 19961) zum Bundesgesetz über die Krankenversicherung (EG KVG), *
@@ -71,7 +71,7 @@ Die Sozialhilfebehörden melden der Ausgleichskasse den Beginn und das
 Ende einer Sozialhilfeabhängigkeit von Personen, die Sozialhilfe beziehen. *
 3
 Die Ausgleichskasse meldet der zuständigen Sozialhilfebehörde den Beginn
-und das Ende des Anspruchs auf Prämienverbilligung von Personen, die Sozi alhilfe beziehen, sowie die Höhe des Anspruchs und jede Änderung dessen
+und das Ende des Anspruchs auf Prämienverbilligung von Personen, die Sozialhilfe beziehen, sowie die Höhe des Anspruchs und jede Änderung dessen
 Höhe. *
 4
 Die Meldungen gemäss Abs. 2 und 3 erfolgen unter Angabe der Sozialversicherungsnummer. *
@@ -79,9 +79,9 @@ Die Meldungen gemäss Abs. 2 und 3 erfolgen unter Angabe der Sozialversicherungs
 Richtprämie (§ 8a Abs. 2 EG KVG)
 1
 Die Richtprämie beträgt: *
-a. * CHF 305.– im Monat für Erwachsene;
-b. * CHF 271.– im Monat für junge Erwachsene;
-c. * CHF 142.– im Monat für Kinder.
+a. * CHF 340.– im Monat für Erwachsene;
+b. * CHF 293.– im Monat für junge Erwachsene;
+c. * CHF 151.– im Monat für Kinder.
 1bis
 …*
 1ter
@@ -265,12 +265,11 @@ GS 34.0694
 Einkommensuntergrenzen für günstige wirtschaftliche Verhältnisse
 1
 Personen, die ein Gesuch nach § 14a stellen, haben Anspruch auf Prämienverbilligung, wenn das gemäss § 14b ermittelte massgebende Jahreseinkommen ihrer Eltern höchstens um den Faktor 2,75 grösser ist als die anspruchsabschliessende Obergrenze des massgebenden Jahreseinkommens der jeweiligen Berechnungseinheit gemäss Dekret vom 21. September 2006 3)
-über die Einkommensobergrenzen und über den Prozentanteil in der Prämienv
-erbilligung. Vorbehalten bleibt Abs. 1bis. *
+über die Einkommensobergrenzen und über den Prozentanteil in der Prämienverbilligung. Vorbehalten bleibt Abs. 1bis. *
 1bis
 Bei Berechnungseinheiten ohne minderjährige Kinder erhöht sich die Einkommensgrenze gemäss Abs. 1 um einen pauschalen Unterhaltszuschlag für
 junge erwachsene Personen, für welche die Eltern eine Ausbildungszulage
-nach dem Bundesgesetz vom 24. März 2006 4) über die Familienzulagen ausgerichtet wird. Der Unterhaltszuschlag beträgt: *
+nach dem Bundesgesetz vom 24. März 20064) über die Familienzulagen ausgerichtet wird. Der Unterhaltszuschlag beträgt: *
 a.
 bei einer jungen erwachsenen Person
 CHF 21‘000.–;
@@ -278,8 +277,7 @@ b.
 bei 2 jungen erwachsenen Personen
 CHF 37‘000.–;
 c.
-pro weitere junge erwachsene Person
-zusätzlich jeweils CHF 11‘000.–.
+pro weitere junge erwachsene Person zusätzlich jeweils CHF 11‘000.–.
 2
 Leben die Eltern der gesuchstellenden Person nicht miteinander in ungetrennter Ehe, besteht Anspruch auf Prämienverbilligung, wenn das massgebende Jahreseinkommen beider Elternteile je einzeln die Grenze nach Abs. 1
 oder nach Abs. 1bis nicht überschreitet. Haben beide Elternteile Anspruch auf
@@ -442,14 +440,14 @@ Es werden aufgehoben:
 a.
 die Verordnung vom 3. Oktober 1995 6) über den Vollzug der Prämienverbilligung in der Krankenversicherung (Verordnung I zur Prämienverbilligung),
 b.
-die Verordnung vom 3. Oktober 1995 7) über die Zuständigkeiten beim
+die Verordnung vom 3. Oktober 19957) über die Zuständigkeiten beim
 Vollzug der Prämienverbilligung in der Krankenversicherung (Verordnung
 II zur Prämienverbilligung),
 c.
 die Verordnung vom 24. September 19968) über den Zahlungsverzug von
 Krankenversicherten,
 d.
-die Verordnung vom 7. November 2000 9) über die Richtprämie für die
+die Verordnung vom 7. November 20009) über die Richtprämie für die
 Prämienverbilligung in der Krankenpflegeversicherung,
 e.
 die Verordnung vom 17. Oktober 2000 10) über die Prämienverbilligung in
@@ -478,8 +476,8 @@ GS 34.0694
 
 10
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -583,7 +581,7 @@ GS 35.1040
 
 01.01.2007
 
-§ 9 Abs. 1, lit. a.
+§ 9 Abs. 1, Bst. a.
 
 geändert
 
@@ -593,7 +591,7 @@ GS 35.1040
 
 01.01.2007
 
-§ 9 Abs. 1, lit. b.
+§ 9 Abs. 1, Bst. b.
 
 geändert
 
@@ -653,7 +651,7 @@ GS 35.1040
 
 01.01.2007
 
-§ 19 Abs. 1, lit. e.
+§ 19 Abs. 1, Bst. e.
 
 eingefügt
 
@@ -693,7 +691,7 @@ GS 37.775
 
 01.01.2012
 
-§ 9 Abs. 1, lit. c.
+§ 9 Abs. 1, Bst. c.
 
 aufgehoben
 
@@ -773,7 +771,7 @@ GS 37.775
 
 01.01.2015
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 geändert
 
@@ -803,7 +801,7 @@ GS 2014.101
 
 01.01.2015
 
-§ 9 Abs. 1, lit. a.
+§ 9 Abs. 1, Bst. a.
 
 geändert
 
@@ -813,7 +811,7 @@ GS 2014.101
 
 01.01.2015
 
-§ 9 Abs. 1, lit. b.
+§ 9 Abs. 1, Bst. b.
 
 geändert
 
@@ -823,7 +821,7 @@ GS 2014.101
 
 01.01.2015
 
-§ 9 Abs. 1, lit. c.
+§ 9 Abs. 1, Bst. c.
 
 aufgehoben
 
@@ -876,7 +874,7 @@ GS 34.0694
 362.12
 
 11
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -950,7 +948,7 @@ GS 2014.101
 
 01.01.2016
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 geändert
 
@@ -960,7 +958,7 @@ GS 2015.061
 
 01.01.2016
 
-§ 5 Abs. 1, lit. b.
+§ 5 Abs. 1, Bst. b.
 
 geändert
 
@@ -970,7 +968,7 @@ GS 2015.061
 
 01.01.2016
 
-§ 5 Abs. 1, lit. c.
+§ 5 Abs. 1, Bst. c.
 
 geändert
 
@@ -1070,7 +1068,7 @@ GS 2017.049
 
 01.01.2019
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 geändert
 
@@ -1080,7 +1078,7 @@ GS 2018.058
 
 01.01.2019
 
-§ 5 Abs. 1, lit. b.
+§ 5 Abs. 1, Bst. b.
 
 geändert
 
@@ -1090,7 +1088,7 @@ GS 2018.058
 
 01.01.2019
 
-§ 5 Abs. 1, lit. c.
+§ 5 Abs. 1, Bst. c.
 
 geändert
 
@@ -1150,7 +1148,7 @@ GS 2018.083
 
 01.01.2019
 
-§ 7 Abs. 1, lit. a.
+§ 7 Abs. 1, Bst. a.
 
 eingefügt
 
@@ -1160,7 +1158,7 @@ GS 2018.083
 
 01.01.2019
 
-§ 7 Abs. 1, lit. b.
+§ 7 Abs. 1, Bst. b.
 
 eingefügt
 
@@ -1170,7 +1168,7 @@ GS 2018.083
 
 01.01.2019
 
-§ 7 Abs. 1, lit. c.
+§ 7 Abs. 1, Bst. c.
 
 eingefügt
 
@@ -1230,7 +1228,7 @@ GS 2018.083
 
 01.01.2019
 
-§ 14b Abs. 1, lit. a.
+§ 14b Abs. 1, Bst. a.
 
 geändert
 
@@ -1240,7 +1238,7 @@ GS 2018.083
 
 01.01.2019
 
-§ 14b Abs. 1, lit. b.
+§ 14b Abs. 1, Bst. b.
 
 geändert
 
@@ -1303,7 +1301,7 @@ GS 34.0694
 362.12
 
 12
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -1367,7 +1365,7 @@ GS 2021.004
 
 01.01.2020
 
-§ 5 Abs. 1, lit. b.
+§ 5 Abs. 1, Bst. b.
 
 geändert
 
@@ -1437,7 +1435,7 @@ GS 2022.109
 
 01.01.2023
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 geändert
 
@@ -1447,7 +1445,7 @@ GS 2022.109
 
 01.01.2023
 
-§ 5 Abs. 1, lit. b.
+§ 5 Abs. 1, Bst. b.
 
 geändert
 
@@ -1457,7 +1455,7 @@ GS 2022.109
 
 01.01.2023
 
-§ 5 Abs. 1, lit. c.
+§ 5 Abs. 1, Bst. c.
 
 geändert
 
@@ -1483,6 +1481,36 @@ aufgehoben
 
 GS 2022.109
 
+19.12.2023
+
+01.01.2024
+
+§ 5 Abs. 1, Bst. a.
+
+geändert
+
+GS 2023.109
+
+19.12.2023
+
+01.01.2024
+
+§ 5 Abs. 1, Bst. b.
+
+geändert
+
+GS 2023.109
+
+19.12.2023
+
+01.01.2024
+
+§ 5 Abs. 1, Bst. c.
+
+geändert
+
+GS 2023.109
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0694
@@ -1494,7 +1522,7 @@ GS 34.0694
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -1642,7 +1670,7 @@ geändert
 
 GS 2022.109
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 30.09.2014
 
@@ -1652,7 +1680,7 @@ geändert
 
 GS 2014.101
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 27.10.2015
 
@@ -1662,7 +1690,7 @@ geändert
 
 GS 2015.061
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 28.08.2018
 
@@ -1672,7 +1700,7 @@ geändert
 
 GS 2018.058
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 20.12.2022
 
@@ -1682,7 +1710,17 @@ geändert
 
 GS 2022.109
 
-§ 5 Abs. 1, lit. b.
+§ 5 Abs. 1, Bst. a.
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.109
+
+§ 5 Abs. 1, Bst. b.
 
 27.10.2015
 
@@ -1692,7 +1730,7 @@ geändert
 
 GS 2015.061
 
-§ 5 Abs. 1, lit. b.
+§ 5 Abs. 1, Bst. b.
 
 28.08.2018
 
@@ -1702,7 +1740,7 @@ geändert
 
 GS 2018.058
 
-§ 5 Abs. 1, lit. b.
+§ 5 Abs. 1, Bst. b.
 
 09.04.2019
 
@@ -1712,7 +1750,7 @@ geändert
 
 GS 2021.004
 
-§ 5 Abs. 1, lit. b.
+§ 5 Abs. 1, Bst. b.
 
 20.12.2022
 
@@ -1722,7 +1760,17 @@ geändert
 
 GS 2022.109
 
-§ 5 Abs. 1, lit. c.
+§ 5 Abs. 1, Bst. b.
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.109
+
+§ 5 Abs. 1, Bst. c.
 
 27.10.2015
 
@@ -1732,7 +1780,7 @@ geändert
 
 GS 2015.061
 
-§ 5 Abs. 1, lit. c.
+§ 5 Abs. 1, Bst. c.
 
 28.08.2018
 
@@ -1742,7 +1790,7 @@ geändert
 
 GS 2018.058
 
-§ 5 Abs. 1, lit. c.
+§ 5 Abs. 1, Bst. c.
 
 20.12.2022
 
@@ -1751,6 +1799,16 @@ GS 2018.058
 geändert
 
 GS 2022.109
+
+§ 5 Abs. 1, Bst. c.
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.109
 
 § 5 Abs. 1bis
 
@@ -1832,7 +1890,7 @@ geändert
 
 GS 2018.083
 
-§ 7 Abs. 1, lit. a.
+§ 7 Abs. 1, Bst. a.
 
 18.12.2018
 
@@ -1842,7 +1900,7 @@ eingefügt
 
 GS 2018.083
 
-§ 7 Abs. 1, lit. b.
+§ 7 Abs. 1, Bst. b.
 
 18.12.2018
 
@@ -1852,7 +1910,24 @@ eingefügt
 
 GS 2018.083
 
-§ 7 Abs. 1, lit. c.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0694
+
+362.12
+
+14
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 7 Abs. 1, Bst. c.
 
 18.12.2018
 
@@ -1881,23 +1956,6 @@ GS 35.1040
 aufgehoben
 
 GS 2018.083
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0694
-
-362.12
-
-14
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 7 Abs. 3
 
@@ -1929,7 +1987,7 @@ geändert
 
 GS 2014.101
 
-§ 9 Abs. 1, lit. a.
+§ 9 Abs. 1, Bst. a.
 
 28.11.2006
 
@@ -1939,7 +1997,7 @@ geändert
 
 GS 35.1040
 
-§ 9 Abs. 1, lit. a.
+§ 9 Abs. 1, Bst. a.
 
 30.09.2014
 
@@ -1949,7 +2007,7 @@ geändert
 
 GS 2014.101
 
-§ 9 Abs. 1, lit. b.
+§ 9 Abs. 1, Bst. b.
 
 28.11.2006
 
@@ -1959,7 +2017,7 @@ geändert
 
 GS 35.1040
 
-§ 9 Abs. 1, lit. b.
+§ 9 Abs. 1, Bst. b.
 
 30.09.2014
 
@@ -1969,7 +2027,7 @@ geändert
 
 GS 2014.101
 
-§ 9 Abs. 1, lit. c.
+§ 9 Abs. 1, Bst. c.
 
 20.12.2011
 
@@ -1979,7 +2037,7 @@ aufgehoben
 
 GS 37.775
 
-§ 9 Abs. 1, lit. c.
+§ 9 Abs. 1, Bst. c.
 
 30.09.2014
 
@@ -2189,7 +2247,7 @@ eingefügt
 
 GS 2014.101
 
-§ 14b Abs. 1, lit. a.
+§ 14b Abs. 1, Bst. a.
 
 18.12.2018
 
@@ -2199,7 +2257,7 @@ geändert
 
 GS 2018.083
 
-§ 14b Abs. 1, lit. b.
+§ 14b Abs. 1, Bst. b.
 
 18.12.2018
 
@@ -2279,6 +2337,23 @@ totalrevidiert
 
 GS 37.775
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0694
+
+362.12
+
+15
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 15
 
 05.07.2016
@@ -2308,23 +2383,6 @@ GS 37.775
 geändert
 
 GS 2018.083
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0694
-
-362.12
-
-15
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 16 Abs. 3
 
@@ -2486,7 +2544,7 @@ eingefügt
 
 GS 2018.083
 
-§ 19 Abs. 1, lit. e.
+§ 19 Abs. 1, Bst. e.
 
 28.11.2006
 
