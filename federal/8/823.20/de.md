@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/231"
 title: "Bundesgesetz vom 8. Oktober 1999 über die flankierenden Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und über die Kontrolle der in Normalarbeitsverträgen vorgesehenen Mindestlöhne (Entsendegesetz, EntsG)"
 short: "EntsG"
 lang: "de"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20200401/de/xml/fedlex-data-admin-ch-eli-cc-2003-231-20200401-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2003-231-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die flankierenden Massnahmen bei entsandten Arbeitnehmeri
 
 (Entsendegesetz, EntsG)[^1]
 
-vom 8. Oktober 1999 (Stand am 1. April 2020)
+vom 8. Oktober 1999 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -187,13 +187,23 @@ Die Einhaltung der Anforderungen nach diesem Gesetz wird kontrolliert:
 
 <sup>1</sup> Die Kontrollorgane nach Artikel 7 koordinieren ihre Tätigkeiten und arbeiten zusammen, soweit dies zur Erfüllung ihrer Aufgabe notwendig ist.
 
-<sup>2</sup> Sie tauschen untereinander die erforderlichen Auskünfte und Unterlagen aus.
+<sup>2</sup> Sie tauschen untereinander die erforderlichen Auskünfte und Unterlagen aus. Sie können zu diesem Zweck die Plattform für die elektronische Kommunikation nach Artikel 8*a* verwenden.[^31]
 
 <sup>3</sup> Die zuständigen Behörden können mit den Behörden anderer Länder zusammenarbeiten, um über die grenzüberschreitende Beschäftigung von Arbeitnehmerinnen und Arbeitnehmern Informationen auszutauschen, die Verstösse gegen dieses Gesetz verhindern.
 
-<sup>4</sup> Die Arbeitslosenkassen informieren die kantonalen tripartiten Kommissionen nach Artikel 360*b* OR[^31] sowie die mit der Durchsetzung eines allgemeinverbindlich erklärten Gesamtarbeitsvertrags betrauten paritätischen Organe über Feststellungen, die sie im Rahmen ihrer Tätigkeit machen und die Anhaltspunkte für eine Verletzung der orts- und berufsüblichen Lohn- und Arbeitsbedingungen sind.[^32]
+<sup>4</sup> Die Arbeitslosenkassen informieren die kantonalen tripartiten Kommissionen nach Artikel 360*b* OR[^32] sowie die mit der Durchsetzung eines allgemeinverbindlich erklärten Gesamtarbeitsvertrags betrauten paritätischen Organe über Feststellungen, die sie im Rahmen ihrer Tätigkeit machen und die Anhaltspunkte für eine Verletzung der orts- und berufsüblichen Lohn- und Arbeitsbedingungen sind.[^33]
 
-###### Art. 9 Verwaltungssanktionen[^33]
+###### Art. 8a[^34] Plattform für die elektronische Kommunikation
+
+<sup>1</sup> Das Staatssekretariat für Wirtschaft (SECO) stellt eine Plattform für die elektronische Kommunikation zur Verfügung, über die die Kontrollorgane nach Artikel 7 Absatz 1 Informationen nach Artikel 8 Absatz 2 bekannt geben können.
+
+<sup>2</sup> Es kann die über die Plattform bekannt gegebenen Daten von natürlichen und juristischen Personen, einschliesslich Daten über verwaltungs- und strafrechtliche Verfolgungen oder Sanktionen, aufbewahren. Es kann zudem die für die Wartung der Plattform notwendigen Arbeiten ausführen.
+
+<sup>3</sup> Die Plattform stellt eine Schnittstelle für die Anbindung von Fachanwendungen an die Plattform zur Verfügung. Die Bekanntgabe der Informationen erfolgt in verschlüsselter Form.
+
+<sup>4</sup> Der Bundesrat erlässt die Ausführungsbestimmungen zur Datensicherheit; insbesondere legt er die technischen Anforderungen an die Plattform und an die Schnittstelle fest. Er regelt zudem den Zugriff der Kontrollorgane nach Artikel 7 Absatz 1 sowie die Dauer, während der die Daten auf der Plattform aufbewahrt werden können.
+
+###### Art. 9 Verwaltungssanktionen[^35]
 
 <sup>1</sup> Die Kontrollorgane melden jeden Verstoss gegen dieses Gesetz der zuständigen kantonalen Behörde.
 
@@ -212,12 +222,12 @@ Die zuständige kantonale Behörde nach Artikel 7 Absatz 1 Buchstabe d kann:
   - 1. die eine Belastung durch einen Betrag bis 5000 Franken vorsieht, oder
   - 2. den betreffenden Unternehmen verbietet, während ein bis fünf Jahren in der Schweiz ihre Dienste anzubieten;
 - e. bei Verstössen im Sinne von Artikel 12 Absatz 1 Buchstabe a oder b oder bei Nichtbezahlung des Betrags der rechtskräftigen Verwaltungssanktion nach Buchstabe a, b oder d den betreffenden Unternehmen verbieten, während ein bis fünf Jahren in der Schweiz ihre Dienste anzubieten;
-- f. gegen Arbeitgeber, die Arbeitnehmerinnen und Arbeitnehmer in der Schweiz anstellen und die gegen die Bestimmungen über den Mindestlohn in einem Normalarbeitsvertrag nach Artikel 360*a* OR[^34] verstossen, eine Verwaltungssanktion aussprechen, die eine Belastung durch einen Betrag bis 30 000 Franken vorsieht;
-- g. den fehlbaren Unternehmen die Kontrollkosten ganz oder teilweise auferlegen.[^35]
+- f. gegen Arbeitgeber, die Arbeitnehmerinnen und Arbeitnehmer in der Schweiz anstellen und die gegen die Bestimmungen über den Mindestlohn in einem Normalarbeitsvertrag nach Artikel 360*a* OR[^36] verstossen, eine Verwaltungssanktion aussprechen, die eine Belastung durch einen Betrag bis 30 000 Franken vorsieht;
+- g. den fehlbaren Unternehmen die Kontrollkosten ganz oder teilweise auferlegen.[^37]
 
-<sup>3</sup> Die Behörde, die eine Sanktion ausspricht, stellt dem Staatssekretariat für Wirtschaft (SECO) und dem zuständigen paritätischen Kontrollorgan nach Artikel 7 Absatz 1 Buchstabe a eine Kopie ihres Entscheids zu. Das SECO führt eine Liste der Unternehmen, gegen die in einem rechtskräftigen Entscheid eine Sanktion verhängt worden ist. Diese Liste ist öffentlich.[^36]
+<sup>3</sup> Die Behörde, die eine Sanktion ausspricht, stellt dem SECO und dem zuständigen paritätischen Kontrollorgan nach Artikel 7 Absatz 1 Buchstabe a eine Kopie ihres Entscheids zu.[^38] Das SECO führt eine Liste der Unternehmen, gegen die in einem rechtskräftigen Entscheid eine Sanktion verhängt worden ist. Diese Liste ist öffentlich.[^39]
 
-###### Art. 10[^37]
+###### Art. 10[^40]
 
 ###### Art. 11 Klagerecht
 
@@ -227,28 +237,28 @@ Die Organisationen, die nach ihren Statuten die sozialen und wirtschaftlichen In
 
 <sup>1</sup>
 
-Mit Busse bis zu 40 000 Franken wird bestraft, sofern nicht ein mit höherer Strafe bedrohtes Verbrechen oder Vergehen des Strafgesetzbuches[^38] vorliegt, wer:[^39]
+Mit Busse bis zu 40 000 Franken wird bestraft, sofern nicht ein mit höherer Strafe bedrohtes Verbrechen oder Vergehen des Strafgesetzbuches[^41] vorliegt, wer:[^42]
 
 - a. in Verletzung der Auskunftspflicht wissentlich falsche Auskünfte erteilt oder die Auskunft verweigert;
 - b. sich der Kontrolle der zuständigen Behörde widersetzt oder in irgendeiner Weise die Kontrolle verunmöglicht;
-- c.[^40] einer rechtskräftigen Dienstleistungssperre nach Artikel 9 Absatz 2 Buchstabe b, d oder e nicht Folge leistet;
-- d.[^41] Arbeitnehmerinnen und Arbeitnehmer in der Schweiz anstellt und systematisch und in gewinnsüchtiger Absicht gegen Bestimmungen über den Mindestlohn, die in einem Normalarbeitsvertrag im Sinne von Artikel 360*a* OR[^42] vorgeschrieben sind, verstösst.
+- c.[^43] einer rechtskräftigen Dienstleistungssperre nach Artikel 9 Absatz 2 Buchstabe b, d oder e nicht Folge leistet;
+- d.[^44] Arbeitnehmerinnen und Arbeitnehmer in der Schweiz anstellt und systematisch und in gewinnsüchtiger Absicht gegen Bestimmungen über den Mindestlohn, die in einem Normalarbeitsvertrag im Sinne von Artikel 360*a* OR[^45] vorgeschrieben sind, verstösst.
 
-<sup>2</sup> …[^43]
+<sup>2</sup> …[^46]
 
 <sup>3</sup> Mit Busse bis zu 1 000 000 Franken wird bestraft, sofern nicht ein mit höherer Strafe bedrohtes Verbrechen oder Vergehen des Strafgesetzbuches vorliegt, wer in seiner Funktion als Arbeitgeber einer Arbeitnehmerin oder einem Arbeitnehmer die in Artikel 2 genannten Mindestbedingungen systematisch und in gewinnsüchtiger Absicht nicht garantiert.
 
-<sup>4</sup> …[^44]
+<sup>4</sup> …[^47]
 
 ###### Art. 13 Strafverfolgung
 
 Strafbare Handlungen gegen dieses Gesetz werden von den Kantonen verfolgt und beurteilt.
 
-###### Art. 14[^45] Aufsicht über den Vollzug
+###### Art. 14[^48] Aufsicht über den Vollzug
 
 Das Staatssekretariat für Wirtschaft beaufsichtigt den Vollzug dieses Gesetzes. Es kann den Kontrollorganen nach Artikel 7 Weisungen erteilen.
 
-###### Art. 14a[^46] Übergangsbestimmungen zur Änderung vom 14. Dezember 2012 (Art. 5 Subunternehmer)
+###### Art. 14a[^49] Übergangsbestimmungen zur Änderung vom 14. Dezember 2012 (Art. 5 Subunternehmer)
 
 <sup>1</sup> Der Erstunternehmer haftet nicht nach Artikel 5 in der Fassung vom 14. Dezember 2012 für Subunternehmer, wenn der Vertrag, mit dem er die betreffenden Arbeiten an den ersten Subunternehmer der Auftragskette übertragen hat, vor dem Inkrafttreten dieser Änderung abgeschlossen worden ist.
 
@@ -258,9 +268,9 @@ Das Staatssekretariat für Wirtschaft beaufsichtigt den Vollzug dieses Gesetzes.
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten dieses Gesetzes; es gilt so lange das Abkommen vom 21. Juni 1999[^47] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit in Kraft ist.
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten dieses Gesetzes; es gilt so lange das Abkommen vom 21. Juni 1999[^50] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit in Kraft ist.
 
-Datum des Inkrafttretens:[^48] <br>Anhang Ziff. 2 (Art. 360*b* und 360*c* OR): 1. Juni 2003 <br>alle übrigen Bestimmungen: 1. Juni 2004
+Datum des Inkrafttretens:[^51] <br>Anhang Ziff. 2 (Art. 360*b* und 360*c* OR): 1. Juni 2003 <br>alle übrigen Bestimmungen: 1. Juni 2004
 
 Anhang
 
@@ -268,15 +278,15 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^49]
+…[^52]
 
 [^1]: Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703; BBl 2012 3397).
 [^2]: SR 101
 [^3]: BBl 1999 6128
 [^4]: Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703; BBl 2012 3397).
 [^5]: SR 220
-[^6]: Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703; BBl 2012 3397).
-[^7]: Letzter Satz eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 15. Juli 2013 (AS 2012 6703; BBl 2012 3397).
+[^6]: Letzter Satz eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 15. Juli 2013 (AS 2013 2121; BBl 2012 3397).
+[^7]: Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703; BBl 2012 3397).
 [^8]: Eingefügt durch Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703; BBl 2012 3397).
 [^9]: Eingefügt durch Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703; BBl 2012 3397).
 [^10]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. Sept. 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit, in der für die Schweiz gemäss Anhang II zum Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft andererseits über die Freizügigkeit (SR 0.142.112.681) jeweils verbindlichen Fassung.
@@ -290,7 +300,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^18]: Fassung gemäss Anhang Ziff. 3 des BG vom 14. Dez. 2018 (Verfahrensregelungen und Informationssysteme), in Kraft seit 1. April 2020 (AS 2019 1413, 2020 881; BBl 2018 1685).
 [^19]: Zweiter Satz eingefügt durch Anhang Ziff. 3 des BG vom 14. Dez. 2018 (Verfahrensregelungen und Informationssysteme), in Kraft seit 1. April 2020 (AS 2019 1413, 2020 881; BBl 2018 1685).
 [^20]: Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703; BBl 2012 3397).
-[^21]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 15. Juli 2013 (AS 2012 6703; BBl 2012 3397).
+[^21]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 15. Juli 2013 (AS 2013 2121; BBl 2012 3397).
 [^22]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. April 2017 (AS 2017 2077; BBl 2015 5845).
 [^23]: Fassung gemäss Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006 (AS 2006 979; BBl 2004 5891 6565).
 [^24]: Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Mai 2013 (AS 2012 6703; BBl 2012 3397).
@@ -300,22 +310,25 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^28]: Eingefügt durch Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006 (AS 2006 979; BBl 2004 5891 6565).
 [^29]: SR 220
 [^30]: Ausdruck gemäss Ziff. I 20 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655).
-[^31]: SR 220
-[^32]: Eingefügt durch Ziff. II 2 des BG vom 19. März 2010, in Kraft seit 1. April 2011 (AS 2011 1167; BBl 2008 7733).
-[^33]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. April 2017 (AS 2017 2077; BBl 2015 5845).
-[^34]: SR 220
+[^31]: Zweiter Satz eingefügt durch Ziff. I des BG vom 16. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 641; BBl 2022 3190).
+[^32]: SR 220
+[^33]: Eingefügt durch Ziff. II 2 des BG vom 19. März 2010, in Kraft seit 1. April 2011 (AS 2011 1167; BBl 2008 7733).
+[^34]: Eingefügt durch Ziff. I des BG vom 16. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 641; BBl 2022 3190).
 [^35]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. April 2017 (AS 2017 2077; BBl 2015 5845).
-[^36]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. April 2017 (AS 2017 2077; BBl 2015 5845).
-[^37]: Aufgehoben durch Anhang Ziff. 102 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^38]: SR 311.0
+[^36]: SR 220
+[^37]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. April 2017 (AS 2017 2077; BBl 2015 5845).
+[^38]: Fassung durch Ziff. I des BG vom 16. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 641; BBl 2022 3190).
 [^39]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. April 2017 (AS 2017 2077; BBl 2015 5845).
-[^40]: Eingefügt durch Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit (AS 2012 6703; BBl 2012 3397). Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. April 2017 (AS 2017 2077; BBl 2015 5845).
-[^41]: Eingefügt durch Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703; BBl 2012 3397).
-[^42]: SR 220
-[^43]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. April 2017 (AS 2017 2077; BBl 2015 5845).
-[^44]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. April 2017 (AS 2017 2077; BBl 2015 5845).
-[^45]: Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703; BBl 2012 3397).
-[^46]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 15. Juli 2013 (AS 2012 6703; BBl 2012 3397).
-[^47]: SR 0.142.112.681
-[^48]: BRB vom 14. Mai 2003
-[^49]: Die Änderungen können unter AS 2003 1370 konsultiert werden.
+[^40]: Aufgehoben durch Anhang Ziff. 102 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^41]: SR 311.0
+[^42]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. April 2017 (AS 2017 2077; BBl 2015 5845).
+[^43]: Eingefügt durch Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit (AS 2012 6703; BBl 2012 3397). Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. April 2017 (AS 2017 2077; BBl 2015 5845).
+[^44]: Eingefügt durch Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703; BBl 2012 3397).
+[^45]: SR 220
+[^46]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. April 2017 (AS 2017 2077; BBl 2015 5845).
+[^47]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. April 2017 (AS 2017 2077; BBl 2015 5845).
+[^48]: Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703; BBl 2012 3397).
+[^49]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 15. Juli 2013 (AS 2013 2121; BBl 2012 3397).
+[^50]: SR 0.142.112.681
+[^51]: BRB vom 14. Mai 2003
+[^52]: Die Änderungen können unter AS 2003 1370 konsultiert werden.
