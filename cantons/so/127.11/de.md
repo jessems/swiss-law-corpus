@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "127.11"
 title: "Verordnung über das Anwaltsregister"
 lang: "de"
-version: "2015-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/127.11/versions/4347/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/127.11/versions/5310/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15003"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Anwaltsregister
 
-Vom 25.09.2000 (Stand 01.01.2015)
+Vom 25.09.2000 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -45,7 +45,7 @@ beschliesst:
 <sup>2</sup> Dem Antrag sind beizulegen:
 
 - a) die Kopie des Anwaltspatentes;
-- b) die Wohnsitzbescheinigung oder das Handlungsfähigkeitszeugnis;
+- b)\* die Niederlassungsbescheinigung oder das Handlungsfähigkeitszeugnis;
 - c) der aktuelle Auszug aus dem eidgenössischen Strafregister;
 - d) der aktuelle Auszug aus dem Betreibungsregister des Wohnsitzes und der Geschäftsadresse;
 - e) die persönliche Erklärung über die unabhängige Berufsausübung nach Art. 8 BGFA;
@@ -153,6 +153,7 @@ GS 95, 267
 | 19.02.2013 | 01.07.2013 | § 10 Abs. 1, b) | geändert | GS 2013, 4 |
 | 28.10.2014 | 01.01.2015 | § 10 Abs. 1, b) | geändert | GS 2014, 48 |
 | 28.10.2014 | 01.01.2015 | § 10 Abs. 2 | eingefügt | GS 2014, 48 |
+| 10.01.2023 | 01.01.2024 | § 2 Abs. 2, b) | geändert | GS 2023, 1 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -161,6 +162,7 @@ GS 95, 267
 | Erlass | 25.09.2000 | 01.01.2001 | Erstfassung | GS 95, 267 |
 | § 1 Abs. 1, b) | 28.05.2002 | 01.08.2002 | geändert | - |
 | § 1 Abs. 2 | 28.09.2010 | 01.01.2011 | geändert | - |
+| § 2 Abs. 2, b) | 10.01.2023 | 01.01.2024 | geändert | GS 2023, 1 |
 | § 5 Abs. 2 | 12.08.2003 | 01.11.2003 | eingefügt | - |
 | Titel 3. | 28.05.2002 | 01.08.2002 | geändert | - |
 | § 7 | 28.05.2002 | 01.08.2002 | totalrevidiert | - |
