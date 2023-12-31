@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Ordonnance du 25 novembre 2015 sur les installations de télécommunication (OIT)"
 short: "OIT"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-24-20220101-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-24-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les installations de télécommunication
 
 (OIT)
 
-du 25 novembre 2015 (Etat le 1<sup>er</sup> janvier 2022)
+du 25 novembre 2015 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -112,22 +112,27 @@ Un importateur ou un distributeur est assimilé à un fabricant:
 
 <sup>2</sup> En dérogation à l’al. 1, la mise à disposition sur le marché d’installations de radiocommunication destinées à être exploitées pour assurer la sécurité publique par les autorités est soumise aux art. 26 et 27, pour autant qu’aucune installation conforme aux autres prescriptions de la présente ordonnance et servant aux mêmes fins ne soit disponible sur le marché.
 
+<sup>3</sup> En dérogation à l’al. 1, la mise à disposition sur le marché d’installations de radiocommunication destinées à être exploitées par l’armée ou la protection civile dans les domaines de fréquences prévus pour une utilisation tant militaire que civile est soumise à l’art. 29*a*, pour autant qu’aucune installation conforme aux autres prescriptions de la présente ordonnance et servant aux mêmes fins ne soit disponible sur le marché.[^11]
+
 ###### Art. 7 Exigences essentielles
 
 <sup>1</sup>
 
 Les installations de radiocommunication doivent être construites de telle sorte qu’elles garantissent:
 
-- a. la protection de la santé et de la sécurité des personnes et des animaux domestiques, et la protection des biens, y compris les objectifs relatifs aux exigences de sécurité figurant dans l’ordonnance du 25 novembre 2015 sur les matériels électriques à basse tension (OMBT)[^11], mais sans limites de tension;
-- b. un niveau adéquat de compatibilité électromagnétique, conformément à l’ordonnance du 25 novembre 2015 sur la compatibilité électromagnétique (OCEM)[^12].
+- a. la protection de la santé et de la sécurité des personnes et des animaux domestiques, et la protection des biens, y compris les objectifs relatifs aux exigences de sécurité figurant dans l’ordonnance du 25 novembre 2015 sur les matériels électriques à basse tension (OMBT)[^12], mais sans limites de tension;
+- b. un niveau adéquat de compatibilité électromagnétique, conformément à l’ordonnance du 25 novembre 2015 sur la compatibilité électromagnétique (OCEM)[^13].
 
 <sup>2</sup> Les installations de radiocommunication doivent être construites de telle sorte qu’elles utilisent efficacement le spectre des fréquences et contribuent à son utilisation optimisée afin d’éviter les perturbations.
 
+<sup>2bis</sup> Les installations de radiocommunication qui peuvent être chargées au moyen d’un câble et sont répandues sur le marché doivent pouvoir être chargées au moyen d’un connecteur USB Type-C. L’OFCOM définit les catégories d’installations et les spécifications applicables aux puissances et aux protocoles de charge de ces installations. Il édicte les prescriptions administratives nécessaires en tenant compte des actes délégués correspondants de la Commission européenne.[^14]
+
 <sup>3</sup>
 
-L’OFCOM détermine les exigences essentielles additionnelles applicables, ainsi que les installations de radiocommunication ou classes d’installations concernées, en tenant compte des actes délégués correspondants de la Commission européenne. Les exigences additionnelles sont les suivantes:
+L’OFCOM détermine les exigences essentielles additionnelles applicables, ainsi que les installations de radiocommunication ou classes d’installations concernées, en tenant compte des actes délégués correspondants de la Commission européenne. Les exigences additionnelles sont les suivantes:[^15]
 
-- a. les installations doivent fonctionner avec des accessoires déterminés, notamment avec des chargeurs universels;
+- a.[^16] les installations doivent pouvoir fonctionner avec d’autres accessoires, en plus des dispositifs de charge visés à l’al. 2<sup>bis</sup>;
+- a<sup>bis</sup>.[^17] les installations de radiocommunication qui peuvent être chargées sans câble et qui sont répandues sur le marché doivent pouvoir être chargées au moyen d’un chargeur par induction ou résonnance magnétique.
 - b. les installations doivent interagir au travers des réseaux avec les autres installations de radiocommunication;
 - c. les installations peuvent être raccordées à des interfaces du type approprié en Suisse;
 - d. les installations ne doivent pas porter atteinte au réseau ou à son fonctionnement ni faire une mauvaise utilisation des ressources du réseau, provoquant ainsi une détérioration inacceptable du service;
@@ -141,7 +146,7 @@ L’OFCOM détermine les exigences essentielles additionnelles applicables, ains
 
 <sup>1</sup> Les installations de radiocommunication fabriquées selon les normes techniques visées à l’art. 31, al. 2, let. a, LTC, sont présumées conformes aux exigences essentielles pour ce qui est de leurs aspects soumis à ladite disposition.
 
-<sup>2</sup> En cas de modification d’une norme technique désignée, l’OFCOM publie dans la Feuille fédérale la date à partir de laquelle la présomption de conformité cesse pour les installations de radiocommunication conformes à la version précédente.[^13]
+<sup>2</sup> En cas de modification d’une norme technique désignée, l’OFCOM publie dans la Feuille fédérale la date à partir de laquelle la présomption de conformité cesse pour les installations de radiocommunication conformes à la version précédente.[^18]
 
 ###### Art. 9 Respect des exigences d’utilisation du spectre des fréquences
 
@@ -155,7 +160,7 @@ Une installation de radiocommunication ne peut être mise à disposition sur le 
 
 <sup>3</sup> L’OFCOM, en tenant compte de la pratique internationale, détermine les catégories ou classes d’installations de radiocommunication soumises aux exigences de l’al. 1 et édicte les prescriptions administratives nécessaires.
 
-###### Art. 11[^14] Enregistrement d’installations de radiocommunication
+###### Art. 11[^19] Enregistrement d’installations de radiocommunication
 
 <sup>1</sup> L’OFCOM, en tenant compte de la pratique internationale, détermine les catégories d’installations de radiocommunication qui présentent un faible niveau de conformité aux exigences essentielles de la présente ordonnance.
 
@@ -177,7 +182,7 @@ Une installation de radiocommunication ne peut être mise à disposition sur le 
 
 <sup>1</sup>
 
-Le fabricant doit démontrer la conformité des installations de radiocommunication aux exigences essentielles énoncées à l’art. 7, al. 1, au moyen de l’une des procédures d’évaluation de la conformité suivantes, au choix:
+Le fabricant doit démontrer la conformité des installations de radiocommunication aux exigences essentielles énoncées à l’art. 7, al. 1 et 2<sup>bis</sup> au moyen de l’une des procédures d’évaluation de la conformité suivantes:[^20]
 
 - a. le contrôle interne de la fabrication (annexe 2);
 - b. l’examen de type suivi par la conformité au type sur la base du contrôle interne de la fabrication (annexe 3);
@@ -198,7 +203,7 @@ Le fabricant établit la documentation technique avant la mise sur le marché de
 
 <sup>2</sup> La documentation technique précise les exigences applicables et couvre, dans la mesure nécessaire à l’évaluation, la conception, la fabrication et le fonctionnement de l’installation de radiocommunication.
 
-<sup>3</sup> La documentation technique inclut une analyse et une évaluation adéquates du ou des risques.[^15]
+<sup>3</sup> La documentation technique inclut une analyse et une évaluation adéquates du ou des risques.[^21]
 
 <sup>4</sup>
 
@@ -241,7 +246,7 @@ La documentation technique doit comporter, le cas échéant, au moins les élém
 le prestataire de services d’exécution des commandes est soumis à l’obligation mentionnée à l’al. 1:
 
 - a. si le fabricant et son mandataire ne sont pas établis en Suisse, et
-- b. si l’importateur importe l’installation pour son propre usage.[^16]
+- b. si l’importateur importe l’installation pour son propre usage.[^22]
 
 ###### Art. 17 Laboratoire d’essai et organisme d’évaluation de la conformité
 
@@ -249,7 +254,7 @@ le prestataire de services d’exécution des commandes est soumis à l’obliga
 
 Les laboratoires d’essai et les organismes d’évaluation de la conformité qui établissent des rapports ou des attestations doivent:
 
-- a. être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation (OAccD)[^17],
+- a. être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation (OAccD)[^23],
 - b. être reconnus en Suisse en vertu d’accords internationaux, ou
 - c. être habilités à un autre titre par le droit suisse.
 
@@ -280,7 +285,7 @@ En plus des obligations prévues par l’OAccD, les organismes d’évaluation d
 
 <sup>6</sup> Si le fabricant n’est pas établi en Suisse, chaque installation de radiocommunication doit également porter le nom, la raison sociale ou la marque déposée de l’importateur, ainsi que l’adresse postale à laquelle il peut être contacté. Lorsque ce n’est pas possible, ces informations doivent figurer sur l’emballage de l’installation ou dans un document l’accompagnant. Les coordonnées sont indiquées dans une langue aisément compréhensible par les utilisateurs finaux.
 
-<sup>6bis</sup> Si le fabricant et son mandataire ne sont pas établis en Suisse, et que l’importateur importe l’installation pour son propre usage, chaque installation de radiocommunication doit également porter le nom, la raison sociale ou la marque déposée du prestataire de services d’exécution des commandes, ainsi que l’adresse postale à laquelle il peut être contacté. Lorsque ce n’est pas possible, ces informations doivent figurer sur l’emballage de l’installation ou dans un document l’accompagnant. Les coordonnées sont indiquées dans une langue aisément compréhensible par les utilisateurs finaux.[^18]
+<sup>6bis</sup> Si le fabricant et son mandataire ne sont pas établis en Suisse, et que l’importateur importe l’installation pour son propre usage, chaque installation de radiocommunication doit également porter le nom, la raison sociale ou la marque déposée du prestataire de services d’exécution des commandes, ainsi que l’adresse postale à laquelle il peut être contacté. Lorsque ce n’est pas possible, ces informations doivent figurer sur l’emballage de l’installation ou dans un document l’accompagnant. Les coordonnées sont indiquées dans une langue aisément compréhensible par les utilisateurs finaux.[^24]
 
 <sup>7</sup> L’OFCOM édicte les prescriptions administratives nécessaires.
 
@@ -294,19 +299,20 @@ Chaque installation de radiocommunication émettrice doit également être accom
 
 - a. les bandes de fréquences utilisées par l’installation de radiocommunication;
 - b. la puissance d’émission maximale transmise sur les bandes de fréquences utilisées par l’installation de radiocommunication;
-- c. le cas échéant, les restrictions d’exploitation, en particulier l’obligation de disposer d’une concession pour son exploitation.
+- c. le cas échéant, les restrictions d’exploitation, en particulier l’obligation de disposer d’une concession pour son exploitation;
+- d.[^25] pour les installations visées à l’art. 7, al. 2<sup>bis</sup>, les informations relatives aux capacités de chargement, aux dispositifs de charge compatibles ainsi qu’au dispositif de charge éventuellement fourni.
 
-<sup>3</sup> L’indication prévue à l’al. 2, let. c, sera également inscrite sur l’emballage.
+<sup>3</sup> Les informations requises à l’al. 2, let. c et d, doivent aussi figurer sur l’emballage. Pour la vente à distance, les informations requises à l’al. 2, let. d, doivent figurer à proximité du prix. Si aucun emballage n’est présent, les informations relatives aux capacités de chargement et aux dispositifs de charge compatibles doivent être apposées sur l’installation elle-même. Lorsque la taille ou la nature de l’installation ne le permet pas, l’utilisateur doit pouvoir imprimer ces informations sous la forme d’un document d’accompagnement séparé.[^26]
 
 <sup>4</sup> Toute offre faite sans présentation physique d’un échantillon, en particulier sur Internet ou au moyen de prospectus, d’une installation de radiocommunication dont l’exploitation est soumise à restriction doit clairement indiquer cette restriction.
 
-<sup>5</sup> Les informations sont rédigées de manière compréhensible pour les utilisateurs, dans la langue officielle du lieu où l’installation est mise en vente. Dans les lieux bilingues, elles doivent être rédigées dans les deux langues officielles.
+<sup>5</sup> Les informations doivent être bien visibles, lisibles et compréhensibles pour les utilisateurs, et être rédigées dans la langue officielle du lieu où l’installation est mise en vente. Dans les lieux bilingues, elles doivent être fournies dans les deux langues officielles.[^27]
 
 <sup>6</sup> L’OFCOM édicte les prescriptions administratives nécessaires en tenant compte de la pratique internationale.
 
 ###### Art. 20 Restrictions
 
-Lorsqu’une installation réceptrice de radiocommunication permet d’écouter à la fois des émissions de radiocommunications publiques et des émissions de radiocommunication non publiques au sens de l’art. 179<sup>bis</sup> du code pénal[^19], l’offre et les informations fournies avec l’installation doivent se borner à mentionner l’écoute des émissions publiques.
+Lorsqu’une installation réceptrice de radiocommunication permet d’écouter à la fois des émissions de radiocommunications publiques et des émissions de radiocommunication non publiques au sens de l’art. 179<sup>bis</sup> du code pénal[^28], l’offre et les informations fournies avec l’installation doivent se borner à mentionner l’écoute des émissions publiques.
 
 ## Section 4 Obligations générales des opérateurs économiques
 
@@ -333,9 +339,9 @@ Les importateurs et les distributeurs doivent s’assurer que, tant qu’une ins
 
 <sup>3</sup> Les distributeurs qui considèrent ou ont des raisons de supposer qu’une installation de radiocommunication qu’ils ont mise à disposition sur le marché n’est pas conforme à la présente ordonnance doivent s’assurer que les mesures correctives nécessaires soient prises pour la mettre en conformité ou, si nécessaire, la retirer ou la rappeler.
 
-<sup>4</sup> Si l’installation de radiocommunication présente un risque, les fabricants, les mandataires, les importateurs et les distributeurs doivent en informer immédiatement l’OFCOM, en fournissant notamment des précisions sur la non-conformité et sur les mesures correctives prises.[^20]
+<sup>4</sup> Si l’installation de radiocommunication présente un risque, les fabricants, les mandataires, les importateurs et les distributeurs doivent en informer immédiatement l’OFCOM, en fournissant notamment des précisions sur la non-conformité et sur les mesures correctives prises.[^29]
 
-<sup>5</sup> Si l’installation de radiocommunication présente un risque, les prestataires de services d’exécution des commandes doivent en informer immédiatement l’OFCOM, en fournissant notamment des précisions sur la non-conformité et sur les mesures correctives prises, pour autant que ni le fabricant ni son mandataire ne soient établis en Suisse et que l’importateur ait importé l’installation pour son propre usage.[^21]
+<sup>5</sup> Si l’installation de radiocommunication présente un risque, les prestataires de services d’exécution des commandes doivent en informer immédiatement l’OFCOM, en fournissant notamment des précisions sur la non-conformité et sur les mesures correctives prises, pour autant que ni le fabricant ni son mandataire ne soient établis en Suisse et que l’importateur ait importé l’installation pour son propre usage.[^30]
 
 ###### Art. 24 Obligations de collaboration
 
@@ -343,7 +349,13 @@ Les importateurs et les distributeurs doivent s’assurer que, tant qu’une ins
 
 <sup>2</sup> Les informations et documents doivent être communiqués par écrit sur support papier ou par voie électronique, dans une langue aisément compréhensible par l’OFCOM.
 
-<sup>3</sup> Sur demande de l’OFCOM, les opérateurs économiques et les prestataires de services de la société de l’information lui apportent leur coopération à la mise en œuvre de toute mesure destinée à éliminer les risques présentés par une installation de radiocommunication qu’ils ont mise à disposition sur le marché. Cette obligation vaut également pour le mandataire en ce qui concerne les installations de radiocommunication couvertes par son mandat.[^22]
+<sup>3</sup> Sur demande de l’OFCOM, les opérateurs économiques et les prestataires de services de la société de l’information lui apportent leur coopération à la mise en œuvre de toute mesure destinée à éliminer les risques présentés par une installation de radiocommunication qu’ils ont mise à disposition sur le marché. Cette obligation vaut également pour le mandataire en ce qui concerne les installations de radiocommunication couvertes par son mandat.[^31]
+
+## Section 5[^32] Offre combinée d’installations de radiocommunication et de dispositifs de charge
+
+###### Art 24a
+
+Les acteurs économiques qui offrent des installations de radiocommunication visées à l’art. 7, al. 2<sup>bis</sup> avec un dispositif de charge, doivent également les offrir sans celui-ci.
 
 # Chapitre 3 Exceptions
 
@@ -353,23 +365,23 @@ Les importateurs et les distributeurs doivent s’assurer que, tant qu’une ins
 
 Ne sont pas soumises aux dispositions du chapitre 2:
 
-- a.[^23] les installations de radiocommunication qui sont mises en place et exploitées exclusivement sur des fréquences attribuées à l’armée, à des fins militaires, à des fins de protection civile ou à d’autres fins visant des situations extraordinaires, pour autant qu’elles ne soient pas mises en place et exploitées dans un réseau de radiocommunication commun avec d’autres organismes;
+- a.[^33] les installations de radiocommunication qui sont mises en place et exploitées exclusivement sur des fréquences attribuées à l’armée, à des fins militaires, à des fins de protection civile ou à d’autres fins visant des situations extraordinaires, pour autant qu’elles ne soient pas mises en place et exploitées dans un réseau de radiocommunication commun avec d’autres organismes;
 - b. les installations de radiocommunication qui sont mises en place et exploitées exclusivement à des fins d’essai technique en vertu d’une concession de radiocommunication octroyée à cet effet;
 - c. les installations de radiocommunication qui sont mises en place et exploitées sur des fréquences supérieures à 3000 GHz;
 - d. les installations de radiocommunication pour radioamateurs qui ne sont pas mises à disposition sur le marché;
 - e. les kits de montage (art. 2, al. 5) pour radioamateurs, mis ou non à disposition sur le marché;
-- f.[^24] les installations de radiocommunication pour radioamateurs mises à disposition sur le marché, qui ont été modifiées par un radioamateur habilité au sens de l’art. 44, al. 1, let. a et b, de l’ordonnance du 18 novembre 2020 sur l’utilisation du spectre des fréquences de radiocommunication (OUS)[^25] pour son propre usage;
+- f.[^34] les installations de radiocommunication pour radioamateurs mises à disposition sur le marché, qui ont été modifiées par un radioamateur habilité au sens de l’art. 44, al. 1, let. a et b, de l’ordonnance du 18 novembre 2020 sur l’utilisation du spectre des fréquences de radiocommunication (OUS)[^35] pour son propre usage, conformément à l’art. 47, al. 3 et 4, OUS;
 - g.
   les installations de radiocommunication mises provisoirement en place et exploitées par des personnes ayant leur domicile ou leur siège à l’étranger pour une période ne dépassant pas trois mois:
   - 1. lorsque leur mise en place et leur exploitation sont autorisées dans l’État concerné, et
   - 2. lorsque leur puissance et leurs fréquences sont conformes aux prescriptions techniques fixées par l’OFCOM;
-- h.[^26] les installations de radiotéléphonie et de radionavigation qui sont mises en place et exploitées exclusivement et à demeure dans des aéronefs avec occupants, qui servent à la coordination du trafic aérien ainsi qu’à la sécurité du pilotage, et qui sont reconnues à cet effet par l’Office fédéral de l’aviation civile; ce dernier informe l’OFCOM des installations reconnues;
-- h<sup>bis</sup>.[^27] les installations de radiocommunication installées dans des aéronefs sans occupants, dont la conception est certifiée conformément à l’art. 56, par. 1, du règlement (UE) 2018/1139[^28] et qui sont destinées à fonctionner uniquement sur des fréquences attribuées par le règlement des radiocommunications du 17 novembre 1995[^29] pour une utilisation aéronautique protégée;
+- h.[^36] les installations de radiocommunication qui sont mises en place et exploitées exclusivement et à demeure dans des aéronefs avec occupants, qui servent à la coordination du trafic aérien ainsi qu’à la sécurité du pilotage, et qui sont reconnues à cet effet par l’Office fédéral de l’aviation civile; ce dernier informe l’OFCOM des installations reconnues;
+- h<sup>bis</sup>.[^37] les installations de radiocommunication installées dans des aéronefs sans occupants, dont la conception est certifiée conformément à l’art. 56, par. 1, du règlement (UE) 2018/1139[^38] et qui sont destinées à fonctionner uniquement sur des fréquences attribuées par le règlement des radiocommunications du 17 novembre 1995[^39] pour une utilisation aéronautique protégée;
 - i. les kits d’évaluation sur mesure destinés aux professionnels pour être utilisés uniquement dans des installations de recherche et de développement à de telles fins;
 - j. les installations de radiocommunication émettrices de mesure et de test qui, mises en place et exploitées par des personnes spécialisées dans le domaine des télécommunications, sont destinées à détecter et à diagnostiquer les problèmes lors de la mise en service, de la mise en place ou de l’exploitation d’installations de télécommunication, ou encore à établir leurs caractéristiques et vérifier leur bon fonctionnement;
 - k. les installations de radiocommunication réceptrices de mesure et de test qui sont destinées à détecter et à diagnostiquer les problèmes lors de la mise en service, de la mise en place ou de l’exploitation d’installations de télécommunication, ou encore à établir leurs caractéristiques et vérifier leur bon fonctionnement.
 
-<sup>2</sup> Les installations de radiocommunication qui entrent dans le champ d’application du chapitre 3 de la présente ordonnance sont soumises à l’OMBT[^30] et à l’OCEM[^31] en ce qui concerne les conditions de la mise à disposition sur le marché. Les art. 36 à 40 de la présente ordonnance sont réservés.
+<sup>2</sup> Les installations de radiocommunication qui entrent dans le champ d’application du chapitre 3 de la présente ordonnance sont soumises à l’OMBT[^40] et à l’OCEM[^41] en ce qui concerne les conditions de la mise à disposition sur le marché. Les art. 36 à 40 de la présente ordonnance sont réservés.
 
 <sup>3</sup> Les installations de radiocommunication visées à l’al. 1, let. b et g, ne peuvent pas être mises à disposition sur le marché.
 
@@ -383,15 +395,22 @@ Ne sont pas soumises aux dispositions du chapitre 2:
 
 <sup>2</sup> Les installations visées à l’al. 1 doivent remplir les exigences essentielles figurant à l’art. 7, al. 1, let. a.
 
-<sup>3</sup> Les installations visées à l’al. 1 doivent également remplir certaines exigences en matière d’utilisation du spectre au sens des art. 7, al. 2, et 9, ainsi qu’en matière de compatibilité électromagnétique au sens de l’art. 7, al. 1, let. b.[^32]
+<sup>3</sup> Les installations visées à l’al. 1 doivent également remplir certaines exigences en matière d’utilisation du spectre au sens des art. 7, al. 2, et 9, ainsi qu’en matière de compatibilité électromagnétique au sens de l’art. 7, al. 1, let. b.[^42]
 
 <sup>4</sup> Les installations homologuées doivent être identifiées conformément à l’art. 18, al. 4, et porter le numéro d’homologation délivré par l’OFCOM. Elles doivent être accompagnées des informations nécessaires à l’utilisation prévue.
 
 <sup>5</sup> L’OFCOM édicte les prescriptions techniques et administratives nécessaires.
 
-###### Art. 27 Autorisation de mise à disposition sur le marché
+###### Art. 27 Autorisation pour les acteurs économiques[^43]
 
-<sup>1</sup> Quiconque veut mettre à disposition sur le marché des installations de radiocommunication visées à l’art. 26, al. 1 doit obtenir au préalable une autorisation de l’OFCOM. Ce dernier peut l’assortir de conditions et des charges. Il édicte les prescriptions administratives nécessaires.
+<sup>1</sup>
+
+Doit obtenir au préalable une autorisation de l’OFCOM quiconque:
+
+- a. veut importer des installations de radiocommunication visées à l’art. 6, al. 2, ou les mettre à disposition sur le marché conformément à l’art. 26, al. 1;
+- b. veut mettre en place des installations perturbatrices au sens de l’art. 32*b*LTC.[^44]
+
+<sup>1bis</sup> L’OFCOM peut assortir l’autorisation de conditions et de charges. Il édicte les prescriptions administratives nécessaires.[^45]
 
 <sup>2</sup> En cas de non-respect des conditions et charges attachées à l’autorisation, l’OFCOM peut retirer celle-ci sans dédommagement.
 
@@ -404,19 +423,20 @@ Les installations de radiocommunication visées à l’art. 26, al. 1, ne peuven
 - a. les autorités de police, de poursuite pénale ou d’exécution des peines;
 - b. le Service de renseignement de la Confédération;
 - c. l’armée;
-- d. les autorités compétentes pour effectuer des recherches en cas d’urgence ou des recherches de personnes condamnées.[^33]
+- d. les autorités compétentes pour effectuer des recherches en cas d’urgence ou des recherches de personnes condamnées;
+- e.[^46] les titulaires d’une autorisation prévue à l’al. 1.[^47]
 
-###### Art. 27a[^34] Démonstration
+###### Art. 27a[^48] Démonstration, test et réparation
 
-<sup>1</sup> Quiconque veut mettre en place et exploiter à des fins de démonstration une installation de radiocommunication destinée à être exploitée pour assurer la sécurité publique par des autorités et qui n’a pas été homologuée par l’OFCOM a besoin d’une autorisation octroyée par ce dernier.
+Quiconque veut mettre en place et exploiter, à des fins de démonstration, de test ou de réparation, une installation de radiocommunication destinée à être exploitée par des autorités pour assurer la sécurité publique doit obtenir une autorisation de l’OFCOM, conformément à l’art. 59*a*OUS[^49].
 
-<sup>2</sup> L’OFCOM octroie l’autorisation si la démonstration n’entrave pas de manière excessive l’exploitation régulière actuelle ou future des fréquences dans les bandes concernées.
+###### Art. 28[^50] Restriction d’exploitation
 
-<sup>3</sup> La démonstration est autorisée uniquement dans le cadre fixé par l’OFCOM. Celui-ci fixe notamment la durée de la démonstration, le lieu où elle se déroule et les bandes de fréquences dans lesquelles des émissions sont autorisées. Les émissions hors de ces bandes doivent être aussi faibles que possible.
+Les installations de radiocommunication visées à l’art. 6, al. 2, ne peuvent être exploitées qu’aux conditions fixées aux art. 53 à 59*a*OUS[^51].
 
-###### Art. 28[^35] Restrictions d’exploitation
+###### Art 28a[^52] Adresse de correspondance
 
-Les installations de radiocommunication visées à l’art. 26, al. 1, ne peuvent être exploitées que par les autorités visées à l’art. 27, al. 4, et aux conditions fixées aux art. 53 à 59 OUS[^36].
+Les requérants qui ont leur siège à l’étranger doivent indiquer une adresse de correspondance en Suisse, à laquelle les communications et les décisions peuvent en particulier être valablement notifiées.
 
 ## Section 2 Exposition et démonstration
 
@@ -424,28 +444,34 @@ Les installations de radiocommunication visées à l’art. 26, al. 1, ne peuven
 
 <sup>1</sup> Quiconque expose une installation de radiocommunication ne satisfaisant pas aux conditions requises pour sa mise à disposition sur le marché doit clairement indiquer que cette installation n’est pas conforme aux prescriptions et qu’elle ne peut pas être mise à disposition sur le marché ni mise en service.
 
-<sup>2</sup> Quiconque veut mettre en place et exploiter à des fins de démonstration une installation de radiocommunication ne satisfaisant pas aux conditions requises pour sa mise à disposition sur le marché doit obtenir la concession nécessaire (art. 30 OUS[^37]).[^38]
+<sup>2</sup> Quiconque veut mettre en place et exploiter à des fins de démonstration une installation de radiocommunication ne satisfaisant pas aux conditions requises pour sa mise à disposition sur le marché doit obtenir la concession nécessaire (art. 30 OUS[^53]).[^54]
 
-<sup>3</sup> Les art. 22 OMBT[^39] et 22 OCEM[^40] sont réservés.
+<sup>3</sup> Les art. 22 OMBT[^55] et 22 OCEM[^56] sont réservés.
+
+## Section 3[^57] Installations de radiocommunication destinées à être exploitées par l’armée ou la protection civile dans les domaines de fréquences prévus pour une utilisation tant militaire que civile
+
+###### Art 29a
+
+Les installations de radiocommunication visées à l’art. 6, al. 3, ne peuvent être mises à disposition sur le marché, mises en place et exploitées que dans le respect des paramètres techniques définis par l’OFCOM après consultation de l’organisme militaire compétent, conformément à l’art. 8, al. 2, let. i, OUS[^58].
 
 # Chapitre 5 Mise à disposition sur le marché et démonstration d’installations de télécommunication filaires neuves
 
 ###### Art. 30 Mise à disposition sur le marché
 
-<sup>1</sup> Les installations de télécommunication filaires ne peuvent être mises à disposition sur le marché que si elles satisfont aux dispositions applicables de l’OMBT[^41] et de l’OCEM[^42] en ce qui concerne les conditions de la mise à disposition sur le marché.
+<sup>1</sup> Les installations de télécommunication filaires ne peuvent être mises à disposition sur le marché que si elles satisfont aux dispositions applicables de l’OMBT[^59] et de l’OCEM[^60] en ce qui concerne les conditions de la mise à disposition sur le marché.
 
 <sup>2</sup>
 
 Ne sont pas soumises à l’al. 1 mais ne peuvent être mises en service et exploitées que si elles ne mettent pas en danger les personnes et les biens et si elles ne perturbent pas les télécommunications et la radiodiffusion, les installations terminales de télécommunication filaires:
 
 - a. mises en service et exploitées uniquement à des fins d’essai technique, pendant 18 mois au maximum;
-- b. mises en service et exploitées exclusivement par les bénéficiaires institutionnels de privilèges, d’immunités et de facilités visés à l’art. 2, al. 1, let. a, b, d à f, i, k et l, de la loi du 22 juin 2007 sur l’État hôte[^43], à l’intérieur de leurs bâtiments ou sur un terrain contigu.
+- b. mises en service et exploitées exclusivement par les bénéficiaires institutionnels de privilèges, d’immunités et de facilités visés à l’art. 2, al. 1, let. a, b, d à f, i, k et l, de la loi du 22 juin 2007 sur l’État hôte[^61], à l’intérieur de leurs bâtiments ou sur un terrain contigu.
 
 ###### Art. 31 Démonstration
 
 <sup>1</sup> Quiconque veut mettre en service et exploiter à des fins de démonstration une installation terminale de télécommunication filaire ne satisfaisant pas aux conditions requises pour sa mise à disposition sur le marché, en la raccordant à un réseau d’un fournisseur de services de télécommunication, doit obtenir l’accord de ce dernier.
 
-<sup>2</sup> Les art. 22 OMBT[^44] et 22 OCEM[^45] sont réservés.
+<sup>2</sup> Les art. 22 OMBT[^62] et 22 OCEM[^63] sont réservés.
 
 # Chapitre 6 Mise en service, mise en place et exploitation d’installations de télécommunication
 
@@ -453,7 +479,7 @@ Ne sont pas soumises à l’al. 1 mais ne peuvent être mises en service et expl
 
 <sup>1</sup> Les installations de radiocommunication couvertes par la présente ordonnance et mises en service doivent être conformes à la présente ordonnance.
 
-<sup>2</sup> Les installations de télécommunication filaires mises en service doivent être conformes aux dispositions applicables de l’OCEM[^46] en ce qui concerne les conditions de mise en service.
+<sup>2</sup> Les installations de télécommunication filaires mises en service doivent être conformes aux dispositions applicables de l’OCEM[^64] en ce qui concerne les conditions de mise en service.
 
 <sup>3</sup> Les installations de télécommunication doivent être dûment installées et entretenues, et exploitées conformément aux fins prévues.
 
@@ -491,15 +517,15 @@ En cas de modifications substantielles des normes ou prescriptions techniques ap
 
 ###### Art. 36 Principes
 
-<sup>1</sup> L’OFCOM vérifie que les installations de télécommunication mises à disposition sur le marché, mises en service, mises en place ou exploitées sont conformes aux dispositions de la présente ordonnance et à ses propres prescriptions (art. 33, al. 1, LTC). Le contrôle des aspects touchant la protection de la santé et la sécurité (art. 7, al. 1, let. a) incombe à l’autorité d’exécution de l’OMBT[^47].
+<sup>1</sup> L’OFCOM vérifie que les installations de télécommunication mises à disposition sur le marché, mises en service, mises en place ou exploitées sont conformes aux dispositions de la présente ordonnance et à ses propres prescriptions (art. 33, al. 1, LTC). Le contrôle des aspects touchant la protection de la santé et la sécurité (art. 7, al. 1, let. a) incombe à l’autorité d’exécution de l’OMBT[^65].
 
-<sup>2</sup> Il procède à cet effet à des contrôles par sondage. Il effectue aussi un contrôle lorsqu’il a des raisons de supposer qu’une installation de télécommunication n'est pas conforme aux dispositions de la présente ordonnance et aux prescriptions de l’OFCOM. Il est également habilité à procéder à des contrôles sur les installations de télécommunication à la suite d’une demande de concession.
+<sup>2</sup> Il procède à cet effet à des contrôles par sondage. Il effectue aussi un contrôle lorsqu’il a des raisons de supposer qu’une installation de télécommunication n’est pas conforme aux dispositions de la présente ordonnance et aux prescriptions de l’OFCOM. Il est également habilité à procéder à des contrôles sur les installations de télécommunication à la suite d’une demande de concession.
 
-<sup>3</sup> Il peut demander à l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^48] de lui fournir, pour une période déterminée, des renseignements sur les importations d’installations de télécommunication.
+<sup>3</sup> Il peut demander à l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^66] de lui fournir, pour une période déterminée, des renseignements sur les importations d’installations de télécommunication.
 
 <sup>4</sup> Si l’OFDF découvre dans le cadre de ses activités ordinaires des installations de télécommunication qu’il soupçonne, sur la base d’une liste de contrôle fournie par l’OFCOM, de ne pas être conformes aux dispositions de la présente ordonnance, il en prélève un échantillon qu’il transmet sans délai à l’OFCOM.
 
-<sup>5</sup> L’ordonnance du 2 mai 1990 sur la protection des ouvrages[^49] demeure réservée pour les installations de télécommunication militaires.
+<sup>5</sup> L’ordonnance du 2 mai 1990 sur la protection des ouvrages[^67] demeure réservée pour les installations de télécommunication militaires.
 
 ###### Art. 37 Compétences
 
@@ -537,7 +563,7 @@ L’OFCOM fait procéder à des essais sur une installation de télécommunicati
 
 <sup>4</sup>
 
-Lorsque l’OFCOM informe la population en application de l’art. 33, al. 4, LTC, il publie ou rend accessibles en ligne en particulier les informations suivantes:[^50]
+Lorsque l’OFCOM informe la population en application de l’art. 33, al. 4, LTC, il publie ou rend accessibles en ligne en particulier les informations suivantes:[^68]
 
 - a. les mesures prises;
 - b. l’usage auquel l’installation de télécommunication est destinée;
@@ -561,11 +587,11 @@ Lorsque l’OFCOM informe la population en application de l’art. 33, al. 4, LT
 
 ###### Art. 42 Abrogation d’un autre acte
 
-L’ordonnance du 14 juin 2002 sur les installations de télécommunication[^51] est abrogée.
+L’ordonnance du 14 juin 2002 sur les installations de télécommunication[^69] est abrogée.
 
 ###### Art. 43 Modification d’autres actes
 
-<sup>1</sup> et <sup>2</sup> …[^52]
+<sup>1</sup> et <sup>2</sup> …[^70]
 
 ###### Art. 44 Dispositions transitoires
 
@@ -575,11 +601,18 @@ L’ordonnance du 14 juin 2002 sur les installations de télécommunication[^51]
 
 Peuvent encore être mises sur le marché jusqu’au 12 juin 2017 les installations de radiocommunication qui ne sont pas conformes à la présente ordonnance, mais:
 
-- a. qui sont conformes à l’ordonnance du 14 juin 2002 sur les installations de télécommunication[^53], ou
+- a. qui sont conformes à l’ordonnance du 14 juin 2002 sur les installations de télécommunication[^71], ou
 - b.
   qui étaient exemptées d’une évaluation de la conformité ainsi que de la caractérisation au sens de l’art. 16, let. g<sup>bis</sup> à h<sup>bis</sup>, de l’ordonnance du 14 juin 2002 sur les installations de télécommunication et:
-  - 1. qui étaient conformes et à l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension[^54] et à l’ordonnance du 18 novembre 2009 sur la compatibilité électromagnétique[^55], ou
-  - 2. qui sont conformes et à l’ordonnance du 25 novembre 2015 sur les matériels électriques à basse tension[^56] et à l’ordonnance du 25 novembre 2015 sur la compatibilité électromagnétique[^57].
+  - 1. qui étaient conformes et à l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension[^72] et à l’ordonnance du 18 novembre 2009 sur la compatibilité électromagnétique[^73], ou
+  - 2. qui sont conformes et à l’ordonnance du 25 novembre 2015 sur les matériels électriques à basse tension[^74] et à l’ordonnance du 25 novembre 2015 sur la compatibilité électromagnétique[^75].
+
+###### Art. 44a[^76] Disposition transitoire relative à la modification du 23 novembre 2023
+
+Les installations de radiocommunication qui ne satisfont pas aux exigences fixées aux art. 7, al. 2<sup>bis</sup>, 19, al. 2, let. d, et 3, et 24*a*peuvent être mises à disposition sur le marché jusqu’aux dates suivantes:
+
+- a. ordinateurs portables: 26 avril 2026;
+- b. autres installations de radiocommunication: 28 décembre 2024.
 
 ###### Art. 45 Entrée en vigueur
 
@@ -601,7 +634,7 @@ Annexe 1
 
 - 1.2 En cas de réduction ou d’agrandissement de la marque de conformité, les proportions de celle-ci doivent être respectées.
 - **2.** **Marque de conformité étrangère**
-- 2.1 Est admise la marque de conformité définie à l’annexe II du règlement (CE) n<sup>o</sup> 765/2008<sup>[^58]</sup>. L’illustration a un caractère informatif.
+- 2.1 Est admise la marque de conformité définie à l’annexe II du règlement (CE) n<sup>o</sup> 765/2008<sup>[^77]</sup>. L’illustration a un caractère informatif.
 
 [Bild]
 
@@ -704,7 +737,7 @@ Annexe 4
   - f. des rapports concernant la qualité, tels que les rapports d’inspection, les données d’essais et d’étalonnage, les rapports sur les qualifications du personnel, etc.;
   - g. des moyens de surveillance permettant de vérifier que les objectifs en matière de qualité de la conception et du produit sont atteints et que le système de qualité fonctionne correctement.
 - 3.3 L’organisme d’évaluation de la conformité évalue le système de qualité afin de déterminer s’il satisfait aux exigences visées au ch. 3.2.
-- Il présume la conformité à ces exigences pour les éléments du système de qualité qui sont conformes aux spécifications correspondantes de la norme applicable désignée par le SECO (annexe 2 OAccD[^59]).
+- Il présume la conformité à ces exigences pour les éléments du système de qualité qui sont conformes aux spécifications correspondantes de la norme applicable désignée par le SECO (annexe 2 OAccD[^78]).
 - L’équipe d’inspecteurs doit posséder une expérience des systèmes de gestion de la qualité, connaître les exigences applicables de la présente ordonnance et comporter au moins un membre ayant une expérience d’évaluateur dans le domaine et la technologie des installations de radiocommunication concernées. L’inspection comprend une visite d’évaluation dans les installations du fabricant. Les inspecteurs examinent la documentation technique visée au ch. 3.1, let. b, afin de contrôler la capacité du fabricant à identifier les exigences de la présente ordonnance qui le concernent et à procéder aux examens nécessaires pour garantir la conformité des installations de radiocommunications à ces exigences.
 - La décision est notifiée au fabricant ou à son mandataire.
 - La notification comprend les conclusions de l’inspection et la décision d’évaluation motivée.
@@ -763,7 +796,7 @@ Annexe 5
   - [tab] (lieu et date d’établissement):
   - [tab] (nom, fonction) (signature):
 
-<sup>2</sup> La déclaration de conformité pour une installation de radiocommunication portant la marque de conformité étrangère selon l’annexe 1, ch. 2, doit être établie selon le modèle visé à l’annexe VI de la directive 2014/53/UE<sup>[^60]</sup>.
+<sup>2</sup> La déclaration de conformité pour une installation de radiocommunication portant la marque de conformité étrangère selon l’annexe 1, ch. 2, doit être établie selon le modèle visé à l’annexe VI de la directive 2014/53/UE<sup>[^79]</sup>.
 
 Annexe 6
 
@@ -776,7 +809,7 @@ Annexe 6
 - – Le soussigné, [nom du fabricant], déclare que l’installation de radiocommunication du type [désignation du type] est conforme à l’ordonnance du 25 novembre 2015 sur les installations de télécommunication.
 - – Le texte complet de la déclaration de conformité est disponible à l’adresse internet suivante: [adresse exacte]
 
-<sup>2</sup> La déclaration de conformité simplifiée pour une installation de radiocommunication portant la marque de conformité étrangère selon l’annexe 1, ch. 2, doit être établie selon le modèle visé à l’annexe VII de la directive 2014/53/UE<sup>[^61]</sup>.
+<sup>2</sup> La déclaration de conformité simplifiée pour une installation de radiocommunication portant la marque de conformité étrangère selon l’annexe 1, ch. 2, doit être établie selon le modèle visé à l’annexe VII de la directive 2014/53/UE<sup>[^80]</sup>.
 
 [^1]: RS 784.10
 [^2]: RS 946.51
@@ -788,54 +821,73 @@ Annexe 6
 [^8]: Ces prescriptions peuvent être consultées ou obtenues contre paiement auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou à l’adresse Internet suivante: www.ofcom.ch
 [^9]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch, ou auprès de l’ASUT, Klösterlistutz 8, 3013 Berne.
 [^10]: Cette liste peut être consultée ou obtenue contre paiement auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou à l’adresse Internet suivante: www.ofcom.ch
-[^11]: RS 734.26
-[^12]: RS 734.5
-[^13]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
-[^14]: En vigueur depuis le 12 juin 2018 (voir art. 45 al. 2).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
-[^16]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6213).
-[^17]: RS 946.512
-[^18]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6213).
-[^19]: RS 311.0
-[^20]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6213).
-[^21]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6213).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6213).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
-[^25]: RS 784.102.1
-[^26]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
-[^27]: Introduite par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
-[^28]: Règlement (UE) 2018/1139 du Parlement européen et du Conseil du 4 juillet 2018 concernant des règles communes dans le domaine de l’aviation civile et instituant une Agence de l’Union européenne pour la sécurité aérienne, et modifiant les règlements (CE) no 2111/2005, (CE) no 1008/2008, (UE) no 996/2010, (UE) no 376/2014 et les directives 2014/30/UE et 2014/53/UE du Parlement européen et du Conseil, et abrogeant les règlements (CE) no 552/2004 et (CE) no 216/2008 du Parlement européen et du Conseil ainsi que le règlement (CEE) no 3922/91 du Conseil, version du JO L 212 du 22.08.2018, p. 1.
-[^29]: RS 0.784.403.1
-[^30]: RS 734.26
-[^31]: RS 734.5
-[^32]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
+[^11]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^12]: RS 734.26
+[^13]: RS 734.5
+[^14]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^17]: Introduite par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
+[^19]: En vigueur depuis le 12 juin 2018 (voir art. 45 al. 2).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
+[^22]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6213).
+[^23]: RS 946.512
+[^24]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6213).
+[^25]: Introduite par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^28]: RS 311.0
+[^29]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6213).
+[^30]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6213).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6213).
+[^32]: Introduite par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
 [^33]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
-[^34]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
-[^36]: RS 784.102.1
-[^37]: RS 784.102.1
-[^38]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
-[^39]: RS 734.26
-[^40]: RS 734.5
-[^41]: RS 734.26
-[^42]: RS 734.5
-[^43]: RS 192.12
-[^44]: RS 734.26
-[^45]: RS 734.5
-[^46]: RS 734.5
-[^47]: RS 734.26
-[^48]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
-[^49]: RS 510.518.1
-[^50]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
-[^51]: [RO 2002 2086, 2003 4771, 2005 677, 2007 995 7085 ch. II, 2008 1903, 2009 58376243 annexe 3 ch. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 al. 2 let. e]
-[^52]: Les mod. peuvent être consultées au RO 2016 179.
-[^53]: [RO 2002 2086, 2003 4771, 2005 677, 2007 995 7085 ch. II, 2008 1903, 2009 58376243 annexe 3 ch. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 al. 2 let. e]
-[^54]: [RO 1997 1016, 2000 734art. 19 ch. 2762 ch. I 3, 2007 4477 ch. IV 23, 2009 6243 annexe 3 ch. II 4, 2010 2583 annexe 4 ch. II 12749 ch. I 1, 2013 3509 annexe ch. 2. RO 2016 105 art. 29]
-[^55]: [RO 2009 6243, 2014 4159. RO 2016 119 art. 30 al. 1]
-[^56]: RS 734.26
-[^57]: RS 734.5
-[^58]: Règlement (CE) no 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) no 339/93 du Conseil, version du JO L 218, du 13.08.2008, p. 30.
-[^59]: RS 946.512
-[^60]: Directive 2014/53/UE du Parlement européen et du Conseil du 26 février 2014 relative à l’harmonisation des législations des Etats membres concernant la mise à disposition sur le marché d’équipements radioélectriques et abrogeant la directive 1999/5/CE, version du JO L 153, du 22.05.2014, p. 62.
-[^61]: Cf. note de bas de page relative à l’annexe 5 al. 2
+[^34]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^35]: RS 784.102.1
+[^36]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^37]: Introduite par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
+[^38]: Règlement (UE) 2018/1139 du Parlement européen et du Conseil du 4 juillet 2018 concernant des règles communes dans le domaine de l’aviation civile et instituant une Agence de l’Union européenne pour la sécurité aérienne, et modifiant les règlements (CE) no 2111/2005, (CE) no 1008/2008, (UE) no 996/2010, (UE) no 376/2014 et les directives 2014/30/UE et 2014/53/UE du Parlement européen et du Conseil, et abrogeant les règlements (CE) no 552/2004 et (CE) no 216/2008 du Parlement européen et du Conseil ainsi que le règlement (CEE) no 3922/91 du Conseil, version du JO L 212 du 22.08.2018, p. 1.
+[^39]: RS 0.784.403.1
+[^40]: RS 734.26
+[^41]: RS 734.5
+[^42]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^45]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^46]: Introduite par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
+[^48]: Introduit par le ch. I de l’O du 18 nov. 2020 (RO 2020 6213). Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^49]: RS 784.102.1
+[^50]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^51]: RS 784.102.1
+[^52]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^53]: RS 784.102.1
+[^54]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
+[^55]: RS 734.26
+[^56]: RS 734.5
+[^57]: Introduite par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^58]: RS 784.102.1
+[^59]: RS 734.26
+[^60]: RS 734.5
+[^61]: RS 192.12
+[^62]: RS 734.26
+[^63]: RS 734.5
+[^64]: RS 734.5
+[^65]: RS 734.26
+[^66]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^67]: RS 510.518.1
+[^68]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
+[^69]: [RO 2002 2086, 2003 4771, 2005 677, 2007 995 7085 ch. II, 2008 1903, 2009 58376243 annexe 3 ch. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 al. 2 let. e]
+[^70]: Les mod. peuvent être consultées au RO 2016 179.
+[^71]: [RO 2002 2086, 2003 4771, 2005 677, 2007 995 7085 ch. II, 2008 1903, 2009 58376243 annexe 3 ch. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 al. 2 let. e]
+[^72]: [RO 1997 1016, 2000 734art. 19 ch. 2762 ch. I 3, 2007 4477 ch. IV 23, 2009 6243 annexe 3 ch. II 4, 2010 2583 annexe 4 ch. II 12749 ch. I 1, 2013 3509 annexe ch. 2. RO 2016 105 art. 29]
+[^73]: [RO 2009 6243, 2014 4159. RO 2016 119 art. 30 al. 1]
+[^74]: RS 734.26
+[^75]: RS 734.5
+[^76]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^77]: Règlement (CE) no 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) no 339/93 du Conseil, version du JO L 218, du 13.08.2008, p. 30.
+[^78]: RS 946.512
+[^79]: Directive 2014/53/UE du Parlement européen et du Conseil du 26 février 2014 relative à l’harmonisation des législations des Etats membres concernant la mise à disposition sur le marché d’équipements radioélectriques et abrogeant la directive 1999/5/CE, version du JO L 153, du 22.05.2014, p. 62.
+[^80]: Cf. note de bas de page relative à l’annexe 5 al. 2
