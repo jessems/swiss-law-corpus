@@ -1,23 +1,23 @@
 ---
 jurisdiction: "OW"
 number: "416.213"
-title: "Ausführungsbestimmungen über die Aufnahme in Berufsmaturitätsschulen und Fachmittelschulen"
+title: "Ausführungsbestimmungen über die Aufnahme in Fachmittelschulen und Mittelschulen mit Berufsabschluss"
 lang: "de"
-version: "2021-08-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/416.213/versions/1523/show_as_json"
+version: "2024-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/416.213/versions/1839/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13628"
 format: "lexwork"
 ---
 
 416.213
 
-Ausführungsbestimmungen<br>über die Aufnahme in Berufsmaturitätsschulen und Fachmittelschulen
+Ausführungsbestimmungen<br>über die Aufnahme in Fachmittelschulen und Mittelschulen mit Berufsabschluss
 
-vom 01.07.2021 (Stand 01.08.2021)
+vom 05.12.2023 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Obwalden,
 
-in Ausführung von Artikel 25 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^1] und der Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) vom 24. Juni 2009[^2],
+in Ausführung von Artikel 25 des Bundesgesetzes über die Berufsbildung (Berufsbildungsgesetz, BBG) vom 13. Dezember 2002[^1] und von Artikel 14 der Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) vom 24. Juni 2009[^2],
 
 gestützt auf Artikel 104 des Bildungsgesetzes vom 16. März 2006[^3],
 
@@ -25,61 +25,92 @@ beschliesst:
 
 ###### Art. 1 Geltungsbereich
 
-<sup>1</sup> Diese Ausführungsbestimmungen regeln die Aufnahme in lehrbegleitende, vollzeitliche oder berufsbegleitende Berufsmaturitätsschulen oder in Fachmittelschulen.
+<sup>1</sup> Diese Ausführungsbestimmungen regeln die Bedingungen und das Verfahren für die Aufnahme von Personen mit Wohnsitz im Kanton in Fachmittelschulen und Mittelschulen mit Berufsabschluss.
 
-###### Art. 2 Prüfungsfreie Aufnahme
+###### Art. 2 Gesuch
 
-<sup>1</sup> Gesuchstellerinnen und Gesuchsteller mit Wohnsitz im Kanton Obwalden können, wenn sie die nachfolgenden Bedingungen erfüllen, prüfungsfrei in eine lehrbegleitende, vollzeitliche oder berufsbegleitende Berufsmaturitätsschule oder in eine Fachmittelschule aufgenommen werden.
+<sup>1</sup> Das Gesuch um Aufnahme in eine Fachmittelschule oder in eine Mittelschule mit Berufsabschluss ist durch die Gesuchstellerin oder den Gesuchsteller bis zum festgelegten Zeitpunkt an das Amt für Berufsbildung einzureichen. Dem Gesuch sind die zur Beurteilung nötigen Unterlagen beizulegen.
 
-<sup>2</sup> Für Schülerinnen und Schüler aus der Orientierungsschule oder aus dem kantonalen Brückenangebot müssen folgende Bedingungen erfüllt sein:
+<sup>2</sup> Das Amt für Berufsbildung kann das Gesuch für die Durchführung des Aufnahmeverfahrens an die Schule weiterleiten.
 
-- a. es gilt das zweitletzte Semesterzeugnis der Orientierungsschule;
-- b. massgebend sind die Fächer Deutsch, Französisch, Englisch und Mathematik, wobei alle Fächer im Niveau A besucht sein müssen. Mathematik zählt doppelt;
-- c. der Notendurchschnitt der unter Bst. b definierten Fächer beträgt mindestens 5.0.
+###### Art. 3 Aufnahmebedingungen
 
-<sup>3</sup> Für Schülerinnen und Schüler aus dem Gymnasium müssen folgende Bedingungen erfüllt sein:
+<sup>1</sup> Die Aufnahmebedingungen der einzelnen Schule richten sich zusätzlich nach den Regelungen des zuständigen Kantons, soweit sie über die allgemeine Aufnahmeprüfung bzw. die prüfungsfreie Aufnahme hinausgehen.
 
-- a. es gilt das zweitletzte Semesterzeugnis vor dem Ausbildungsbeginn der lehrbegleitenden Berufsmaturitätsschule oder Fachmittelschule;
-- b. massgebend sind die Fächer Deutsch, Französisch, Englisch und Mathematik, wobei Mathematik doppelt zählt;
-- c. der Notendurchschnitt der unter Bst. b definierten Fächer beträgt mindestens 4.7.
+<sup>2</sup> Kennt die aufnehmende Schule eine provisorische und eine definitive Aufnahme, so wird die Art der Aufnahme während des Aufnahmeverfahrens nach Art. 4 ff. dieser Ausführungsbestimmungen entschieden. Sie wirkt sich auf die geltende Promotionsordnung im ersten Jahr der Schule aus. Vorbehalten bleiben abweichende Bestimmungen für einzelne Studiengänge.
 
-<sup>4</sup> Für Berufsleute mit einer abgeschlossenen beruflichen Grundbildung müssen folgende Bedingungen erfüllt sein:
+###### Art. 4 Prüfungsfreie Aufnahme a. Aus der Orientierungsschule oder dem Brückenangebot
 
-- a. es liegt ein erfolgreicher Abschluss einer mindestens dreijährigen beruflichen Grundbildung mit Eidgenössischem Fähigkeitszeugnis (EFZ) vor;
-- b. der Notendurchschnitt aller im Notenausweis ausgewiesenen Qualifikationsbereiche beträgt mindestens 5.0;
-- c. der Abschluss der beruflichen Grundbildung liegt nicht länger als zwei Schuljahre, bezogen auf den Ausbildungsbeginn der Vollzeit- oder berufsbegleitenden Berufsmaturitätsschule oder der Fachmittelschule, zurück.
+<sup>1</sup> Schülerinnen und Schüler aus der Orientierungsschule oder aus dem kantonalen Brückenangebot müssen
 
-###### Art. 3 Aufnahmeprüfung
+- a. im zweiten Semesterzeugnis der zweiten Klasse der Orientierungsschule
+- b. Zeugnisnoten in mindestens drei Fächern im Niveau A von je mindestens 5.0, in einem Fach im Niveau A von mindestens 4.5 und im Fach Natur und Technik von mindestens 4.5 vorweisen können.
 
-<sup>1</sup> Werden die Bedingungen gemäss Art. 2 nicht erfüllt, ist eine Aufnahmeprüfung zu bestehen.[^4] Interessierte mit Wohnsitz im Kanton Obwalden absolvieren diese in der Regel am Berufs- und Weiterbildungszentrum.
+<sup>2</sup> Für eine definitive Aufnahme müssen diese Zeugnisnoten auch im ersten Semester der dritten Klasse der Orientierungsschule vorliegen. Vorbehalten bleiben abweichende Bestimmungen einzelner Studiengänge.
 
-###### Art. 4 Gesuch
+###### Art. 5 b. Aus dem Gymnasium
 
-<sup>1</sup> Das Gesuch um Aufnahme an eine Berufsmaturitätsschule oder eine Fachmittelschule ist durch die Gesuchstellerin oder den Gesuchsteller bis zum festgelegten Zeitpunkt an das Amt für Berufsbildung einzureichen. Dem Gesuch sind die zur Beurteilung nötigen Unterlagen beizulegen.
+<sup>1</sup> Schülerinnen und Schüler aus dem Gymnasium müssen
 
-###### Art. 5 Entscheid
+- a. im zweiten Semesterzeugnis der zweiten Klasse des Langzeitgymnasiums
+- b. Zeugnisnoten in den Fächern Deutsch, Französisch, Englisch und Mathematik von je mindestens 4.5 vorweisen können.
 
-<sup>1</sup> Das Amt für Berufsbildung entscheidet über die Aufnahme an eine Berufsmaturitätsschule oder eine Fachmittelschule.
+<sup>2</sup> Schülerinnen und Schüler aus dem Gymnasium, die die zweite Klasse noch in der Orientierungsschule verbracht haben, müssen Zeugnisnoten gemäss Art. 4 Abs. 1 Bst. b dieser Ausführungsbestimmungen vorweisen können.
+
+<sup>3</sup> Für eine definitive Aufnahme müssen die unter Absatz 1 Bst. b genannten Zeugnisnoten des Gymnasiums auch im ersten Semester der dritten Klasse des Langzeitgymnasiums oder der ersten Klasse des Kurzzeitgymnasiums vorliegen. Vorbehalten bleiben abweichende Bestimmungen einzelner Studiengänge.
+
+###### Art. 6 Aufnahmeprüfung
+
+<sup>1</sup> Sind die Voraussetzungen für eine prüfungsfreie Aufnahme nicht erfüllt, so ist eine Aufnahmeprüfung zu bestehen.
+
+<sup>2</sup> Die Aufnahmeprüfung findet im Herbst statt.
+
+<sup>3</sup> Die Aufnahmeprüfung kann durch Lehrpersonen des Berufs- und Weiterbildungszentrums durchgeführt und beurteilt werden.
+
+<sup>4</sup> Der Prüfungsstoff richtet sich nach dem Inhalt des Lehrplans der öffentlichen Orientierungsschule bis zur Aufnahmeprüfung. Die Prüfung umfasst die Fächer Mathematik, Deutsch, Französisch und Englisch.
+
+<sup>5</sup> Die Aufnahmeprüfung ist bestanden, wenn der Notendurchschnitt der beiden Bereiche Mathematik und Sprachen (Deutsch, Französisch, Englisch) mindestens 4.0 beträgt.
+
+<sup>6</sup> Für eine definitive Aufnahme müssen die Notenwerte gemäss Art. 4 Abs. 1 bzw. Art. 5 Abs. 1 dieser Ausführungsbestimmungen auch im Semesterzeugnis, welches auf die bestandene Aufnahmeprüfung hin folgt, vorliegen. Vorbehalten bleiben abweichende Bestimmungen einzelner Studiengänge.
+
+###### Art. 7 Entscheid
+
+<sup>1</sup> Das Amt für Berufsbildung entscheidet über die prüfungsfreie Aufnahme oder über das Bestehen der Aufnahmeprüfung.
+
+<sup>2</sup> Der Entscheid bleibt bis zu einem Ausbildungsstart im nächsten oder in den zwei darauffolgenden Schuljahren gültig.
+
+###### Art. 8 Übergangsbestimmungen
+
+<sup>1</sup> Diese Ausführungsbestimmungen gelangen, mit Ausnahme der in Absatz 2 genannten Bestimmungen, ab einem Eintritt im Schuljahr 2024/2025 zur Anwendung.
+
+<sup>2</sup> Die Art. 3 Abs. 2, Art. 4 Abs. 1 Bst. a und Abs. 2, Art. 5 Abs. 1 Bst. a und Abs. 2 und 3 sowie Art. 6 Abs. 2 und 6 dieser Ausführungsbestimmungen gelangen ab einem Eintritt im Schuljahr 2025/2026 zur Anwendung.
+
+<sup>3</sup> Soweit die Ausführungsbestimmungen noch nicht zur Anwendung gelangen, richtet sich die Aufnahme nach den Ausführungsbestimmungen über die Aufnahme in Berufsmaturitätsschulen und Fachmittelschulen vom 1. Juli 2021.
 
 **Informationen zum Erlass**
 
-Ursprüngliche Fundstelle: OGS 2021, 26
+Ursprüngliche Fundstelle: OGS 2023, 41
 
-OGS 2021, 26
+Ursprüngliches Inkrafttreten: 1. Januar 2024
+
+Aufgehobener Erlass:
+
+Ausführungsbestimmungen über die Aufnahme in Berufsmaturitätsschulen und Fachmittelschulen vom 1. Juli 2021 (OGS 2021, 26)
+
+OGS 2023, 41
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 01.07.2021 | 01.08.2021 | Erlass | Erstfassung | OGS 2021, 26 |
+| 05.12.2023 | 01.01.2024 | Erlass | Erstfassung | OGS 2023, 41 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 01.07.2021 | 01.08.2021 | Erstfassung | OGS 2021, 26 |
+| Erlass | 05.12.2023 | 01.01.2024 | Erstfassung | OGS 2023, 41 |
 
 [^1]: SR 412.10
 [^2]: SR 412.103.1
 [^3]: GDB 410.1
-[^4]: Für die Berufsmaturitätsschule am BWZ OW: Ausführungsbestimmungen über die Berufsmaturitätsschule, GDB 416.212
