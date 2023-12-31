@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Ordonnance du 7 décembre 1998 sur la terminologie agricole et la reconnaissance des formes d'exploitation (Ordonnance sur la terminologie agricole, OTerm)"
 short: "OTerm"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-13-20230101-fr-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-13-20240101-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la terminologie agricole et la reconnaissance des formes d’e
 
 (Ordonnance sur la terminologie agricole, OTerm)
 
-du 7 décembre 1998 (État le 1<sup>er</sup> janvier 2023)
+du 7 décembre 1998 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -247,7 +247,7 @@ Ne sont pas reconnues comme surfaces agricoles utiles:
 - c. les surfaces situées dans une zone à bâtir, légalisée après le 31 décembre 2013;
 - d. les terrains à bâtir équipés, légalisés avant le 31 décembre 2013;
 - e. les surfaces comprises dans les terrains de golf et de camping, les aérodromes et les terrains d’entraînement militaire ou les surfaces délimitées des bas-côtés des lignes ferroviaires et des routes publiques;
-- f. les surfaces comportant des installations photovoltaïques.[^38]
+- f.[^38] les surfaces comportant des installations solaires.[^39]
 
 <sup>2</sup>
 
@@ -259,22 +259,32 @@ L’affectation principale d’une surface n’est pas l’exploitation agricole
 
 <sup>3</sup>
 
-Les surfaces au sens de l’al. 1, let. d et e, sont considérées comme surfaces agricoles utiles si l’exploitant prouve:[^39]
+Les surfaces au sens de l’al. 1, let. d et e, sont considérées comme surfaces agricoles utiles si l’exploitant prouve:[^40]
 
 - a. que les surfaces sont situées en dehors du périmètre à usage non agricole et que leur affectation principale est l’exploitation agricole;
 - b. qu’il s’agit de surfaces au sens de l’art. 14, al. 1, let. a, b, d ou e, dont il est propriétaire ou pour lesquelles il a conclu un bail à ferme par écrit;
-- c.[^40] que le bail à ferme pour les surfaces visées à l’al. 1, let. e, a été conclu par écrit conformément aux dispositions y relatives de la LBFA[^41], et
-- d. que la surface utilisée d’un seul tenant par l’exploitant a une superficie de 25 ares au moins.[^42]
+- c.[^41] que le bail à ferme pour les surfaces visées à l’al. 1, let. e, a été conclu par écrit conformément aux dispositions y relatives de la LBFA[^42], et
+- d. que la surface utilisée d’un seul tenant par l’exploitant a une superficie de 25 ares au moins.[^43]
 
-<sup>4</sup> Les surfaces ou parties de surfaces fortement envahies par le souchet comestible sont comptabilisées dans la surface agricole utile, en dérogation à l’al. 1, let. b, si le service cantonal compétent octroie une autorisation d’assainissement de la surface au moyen d’une jachère nue. La surface doit être exploitée conformément à la feuille d’information du 24 janvier 2022 de la Conférence des services phytosanitaires cantonaux «La jachère noire en tant qu’instrument de lutte contre le souchet comestible»[^43].[^44]
+<sup>4</sup> Les surfaces ou parties de surfaces fortement envahies par le souchet comestible sont comptabilisées dans la surface agricole utile, en dérogation à l’al. 1, let. b, si le service cantonal compétent octroie une autorisation d’assainissement de la surface au moyen d’une jachère nue. La surface doit être exploitée conformément à la feuille d’information du 24 janvier 2022 de la Conférence des services phytosanitaires cantonaux «La jachère noire en tant qu’instrument de lutte contre le souchet comestible»[^44].[^45]
 
-###### Art. 17[^45] Surfaces à l’étranger
+<sup>5</sup>
+
+Les surfaces comportant des installations solaires sont considérées comme surfaces agricoles utiles si les conditions suivantes sont réunies:
+
+- a. les installations solaires remplissent l’une des conditions de l’art. 32*c*, al. 1, let. a ou c, de l’ordonnance du 28 juin 2000 sur l’aménagement du territoire (OAT)[^46];
+- b.
+  l’exploitant prouve:
+  - 1. qu’il s’agit de surfaces au sens de l’art. 14, al. 1, let. a, d ou e, dont il est propriétaire ou pour lesquelles il a conclu un bail à ferme par écrit, et
+  - 2. que des permis de construire exécutoires ont été délivrés pour les installations solaires.[^47]
+
+###### Art. 17[^48] Surfaces à l’étranger
 
 <sup>1</sup>
 
 Les surfaces exploitées à l’étranger sont comptées dans la surface agricole utile de l’exploitation:
 
-- a. si elles sont situées dans la zone frontière étrangère définie à l’art. 43 de la loi du 18 mars 2005 sur les douanes[^46];
+- a. si elles sont situées dans la zone frontière étrangère définie à l’art. 43 de la loi du 18 mars 2005 sur les douanes[^49];
 - b. si les conditions requises pour l’importation en franchise des denrées produites sur ces surfaces sont remplies, et
 - c. si le centre de l’exploitation est situé dans la zone frontière suisse.
 
@@ -282,37 +292,50 @@ Les surfaces exploitées à l’étranger sont comptées dans la surface agricol
 
 <sup>3</sup> Lorsqu’une surface cultivée à l’étranger par tradition est cédée, elle peut être remplacée par une surface d’étendue égale, même si celle-ci n’y est pas cultivée par tradition, à condition que la première ne soit pas reprise par un producteur gérant une exploitation dans la zone frontière suisse.
 
-<sup>4</sup> Les cantons tiennent un registre des surfaces exploitées par tradition à l’étranger.
+<sup>4</sup> Les cantons tiennent un registre des surfaces exploitées par tradition à l’étranger et des autres surfaces situées à l’étranger qui sont gérées par une exploitation en Suisse.[^50]
 
 ###### Art. 18 Terres assolées
 
-<sup>1</sup> Par terres assolées, on entend les terres soumises à la rotation culturale (assolement). Elles se composent des terres ouvertes et des prairies temporaires[^47].
+<sup>1</sup> Par terres assolées, on entend les terres soumises à la rotation culturale (assolement). Elles se composent des terres ouvertes et des prairies temporaires[^51].
 
-<sup>2</sup> Par terres ouvertes, on entend les surfaces affectées à des cultures annuelles des champs, à la culture de légumes et de baies annuels ou à celle de plantes aromatiques et médicinales annuelles. Les jachères florales, les jachères tournantes et les ourlets sur terres assolées font partie des terres ouvertes.[^48]
+<sup>2</sup> Par terres ouvertes, on entend les surfaces affectées à des cultures annuelles des champs, à la culture de légumes et de baies annuels ainsi qu’aux plantes aromatiques et médicinales annuelles. Les jachères florales, les jachères tournantes, les ourlets sur terres assolées et les bandes semées pour organismes utiles aménagées sur des terres ouvertes font partie des terres ouvertes.[^52]
 
 <sup>3</sup> Par prairies temporaires, on entend les prairies ensemencées qui sont exploitées pendant un cycle de végétation au moins dans le cadre de l’assolement.
 
-###### Art. 18a[^49] Culture principale
+###### Art. 18a[^53] Culture principale
 
 <sup>1</sup> La culture principale est la culture qui occupe le plus longtemps le sol pendant la période de végétation et qui est mise en place au plus tard le 1<sup>er</sup> juin.
 
-<sup>2</sup> Si la culture principale ne peut être récoltée en raison de dégâts dus à un cas de force majeure au sens de l’art. 106, al. 2, let. f et g, et 3, OPD[^50] et qu’elle est labourée après le 1<sup>er</sup> juin, la culture plantée ultérieurement, au plus tard à la fin du mois de juin, est considérée comme la culture principale, à condition que celle-ci puisse être récoltée de manière usuelle.
+<sup>2</sup>
+
+Si la culture principale ne peut être récoltée en raison de dégâts dus à un cas de force majeure au sens de l’art. 106, al. 2, let. f et g, et 3, OPD[^54] et qu’elle est labourée après le 1<sup>er</sup> juin, la culture plantée ultérieurement est considérée comme la culture principale, si les conditions suivantes sont réunies:
+
+- a. elle est plantée au plus tard à la fin du mois de juin;
+- b. elle peut être récoltée de manière usuelle.[^55]
+
+<sup>3</sup>
+
+Une culture plantée après le 1<sup>er</sup> juin ne peut être considérée comme la culture principale que si les conditions suivantes sont réunies:
+
+- a. il s’agit de la première culture depuis la récolte de la culture principale l’année précédente;
+- b. elle est plantée au plus tard à la fin du mois de juin;
+- c. elle peut être récoltée de manière usuelle.[^56]
 
 ###### Art. 19 Surfaces herbagères permanentes
 
-<sup>1</sup> Par surfaces herbagères permanentes, on entend les surfaces couvertes de graminées et d’herbacées qui sont situées en dehors des surfaces d’estivage (art. 24). Elles existent sous la forme de prairies ou de pâturages depuis plus de six ans.[^51]
+<sup>1</sup> Par surfaces herbagères permanentes, on entend les surfaces couvertes de graminées et d’herbacées qui sont situées en dehors des surfaces d’estivage (art. 24). Elles existent sous la forme de prairies ou de pâturages depuis plus de six ans.[^57]
 
 <sup>2</sup> Par prairies permanentes, on entend les surfaces qui sont fauchées au moins une fois par an pour la production de fourrages.
 
 <sup>3</sup> Par pâturages permanents, on entend les surfaces servant exclusivement au pacage du bétail. Les parties embroussaillées ou improductives ne sont pas imputables à ces surfaces. En revanche, les surfaces de pâturages boisés servant au pacage sont imputables s’il ne s’agit pas de surfaces d’estivage.
 
-<sup>4</sup> Les pâturages boisés sont des surfaces sur lesquelles alternent des peuplements boisés et des pâturages sans couvert au sens de l’art. 2 de l’ordonnance du 30 novembre 1992 sur les forêts[^52].
+<sup>4</sup> Les pâturages boisés sont des surfaces sur lesquelles alternent des peuplements boisés et des pâturages sans couvert au sens de l’art. 2 de l’ordonnance du 30 novembre 1992 sur les forêts[^58].
 
 <sup>5</sup>
 
 Les prairies de fauche situées dans la région d’estivage font partie des surfaces herbagères permanentes si:
 
-- a.[^53] elles sont fauchées chaque année et que ce mode d’utilisation répond à une longue tradition ininterrompue, et
+- a.[^59] elles sont fauchées chaque année et que ce mode d’utilisation répond à une longue tradition ininterrompue, et
 - b. le fourrage grossier récolté est utilisé dans l’exploitation pour l’affouragement d’hiver.
 
 <sup>6</sup>
@@ -323,7 +346,7 @@ Les surfaces qui ne sont pas fauchées chaque année, mais qui remplissent les c
 - b. leur utilisation n’est pas dangereuse, et
 - c. elles sont détenues en propriété ou en affermage.
 
-<sup>7</sup> Par surfaces herbagères permanentes, on entend aussi une châtaigneraie entretenue dont la couverture herbeuse est intégrale et qui compte au maximum 50 arbres par hectare.[^54]
+<sup>7</sup> Par surfaces herbagères permanentes, on entend aussi une châtaigneraie entretenue dont la couverture herbeuse est intégrale et qui compte au maximum 50 arbres par hectare.[^60]
 
 ###### Art. 20 Surfaces herbagères
 
@@ -344,9 +367,9 @@ Par cultures pérennes, on entend:
 - c. les cultures de baies pluriannuelles;
 - d. les plantes aromatiques et médicinales pluriannuelles;
 - e. le houblon;
-- f.[^55] les cultures maraîchères pluriannuelles, telles que les asperges, la rhubarbe et les champignons en pleine terre;
+- f.[^61] les cultures maraîchères pluriannuelles, telles que les asperges, la rhubarbe et les champignons en pleine terre;
 - g. les cultures horticoles de plein champ, telles que les pépinières horticoles et forestières en dehors des zones boisées;
-- h.[^56] les châtaigneraies entretenues comptant au maximum 100 arbres par hectare;
+- h.[^62] les châtaigneraies entretenues comptant au maximum 100 arbres par hectare;
 - i. les cultures pluriannuelles, telles que les sapins de Noël et le roseau de Chine (Miscanthus).
 
 <sup>2</sup>
@@ -355,7 +378,7 @@ Par cultures fruitières, on entend les vergers de forme compacte comprenant:
 
 - a. 300 arbres par hectare au moins s’il s’agit de pommiers, de poiriers, de pruniers, de cognassiers, d’arbres à kiwis, de sureaux, d’arbres à kakis, de figuiers, de noisetiers, d’amandiers et d’oliviers;
 - b. 200 arbres par hectare au moins s’il s’agit d’abricotiers et de pêchers;
-- c. 100 arbres par hectare au moins s’il s’agit de cerisiers, de noyers et de châtaigniers isolés hors des châtaigneraies (selves).[^57]
+- c. 100 arbres par hectare au moins s’il s’agit de cerisiers, de noyers et de châtaigniers isolés hors des châtaigneraies (selves).[^63]
 
 ###### Art. 23 Haies, bosquets champêtres et berges boisées
 
@@ -383,19 +406,19 @@ Par surfaces d’estivage, on entend:
 - b. les pâturages d’estivage;
 - c. les prairies de fauche dont l’herbe récoltée sert à l’affouragement durant l’estivage.
 
-<sup>2</sup> Les surfaces situées dans la région d’estivage définie à l’art. 1, al. 2, de l’ordonnance du 7 décembre 1998 sur les zones agricoles[^58] sont également considérées comme surfaces d’estivage même si elles sont utilisées à d’autres fins.
+<sup>2</sup> Les surfaces situées dans la région d’estivage définie à l’art. 1, al. 2, de l’ordonnance du 7 décembre 1998 sur les zones agricoles[^64] sont également considérées comme surfaces d’estivage même si elles sont utilisées à d’autres fins.
 
 ###### Art. 25 Pâturages communautaires
 
 Par pâturages communautaires, on entend les surfaces appartenant à une collectivité de droit public ou de droit privé, exploitées traditionnellement en commun comme pâturages par des détenteurs de bétail, qui font partie d’une exploitation de pâturages communautaires (art. 8).
 
-###### Art. 26[^59] Pâturages d’estivage
+###### Art. 26[^65] Pâturages d’estivage
 
 Par pâturages d’estivage, on entend les surfaces utilisées exclusivement pour le pacage qui servent à estiver les animaux et qui font partie d’une exploitation d’estivage (art. 9).
 
 ## Section 4 Animaux de rente
 
-###### Art. 27[^60]
+###### Art. 27[^66]
 
 <sup>1</sup> Les coefficients fixés à l’annexe servent à convertir les animaux de rente des diverses catégories en unités de gros bétail (UGB) ou en unités de gros bétail consommant des fourrages grossiers (UGBFG).
 
@@ -403,7 +426,7 @@ Par pâturages d’estivage, on entend les surfaces utilisées exclusivement pou
 
 <sup>3</sup> D’autres facteurs peuvent, au besoin, être fixés par l’Office fédéral de l’agriculture sur la base des déjections d’azote et de phosphore des animaux.
 
-## Section 5[^61] Aliments pour animaux
+## Section 5[^67] Aliments pour animaux
 
 ###### Art. 28 Fourrage de base
 
@@ -419,38 +442,38 @@ Sont considérés comme du fourrage de base:
 
 ###### Art. 29 Aliments concentrés
 
-Sont considérés comme des aliments concentrés tous les aliments pour animaux visés à l’art. 3, al. 1, de l’ordonnance du 26 octobre 2011 sur les aliments pour animaux[^62] qui ne sont pas couverts par l’art. 28.
+Sont considérés comme des aliments concentrés tous les aliments pour animaux visés à l’art. 3, al. 1, de l’ordonnance du 26 octobre 2011 sur les aliments pour animaux[^68] qui ne sont pas couverts par l’art. 28.
 
-# Chapitre 3[^63] Reconnaissance des formes d’exploitations et de communautés, vérification des surfaces
+# Chapitre 3[^69] Reconnaissance des formes d’exploitations et de communautés, vérification des surfaces
 
-###### Art. 29a[^64] Reconnaissance des formes d’exploitations (art. 6 à 9), des communautés d’exploitation (art. 10) et des communautés partielles d’exploitation (art. 12)
+###### Art. 29a[^70] Reconnaissance des formes d’exploitations (art. 6 à 9), des communautés d’exploitation (art. 10) et des communautés partielles d’exploitation (art. 12)
 
-<sup>1</sup> Les exploitations à partir d’une charge minimale en travail de 0,20 UMOS, les exploitations de pâturages communautaires et d’estivage, ainsi que les communautés d’exploitation et les communautés partielles d’exploitation doivent être reconnues par l’autorité cantonale compétente.[^65]
+<sup>1</sup> Les exploitations à partir d’une charge minimale en travail de 0,20 UMOS, les exploitations de pâturages communautaires et d’estivage, ainsi que les communautés d’exploitation et les communautés partielles d’exploitation doivent être reconnues par l’autorité cantonale compétente.[^71]
 
-<sup>2</sup> Dans une entreprise agricole au sens de la loi fédérale du 4 octobre 1991 sur le droit foncier rural (LDFR)[^66], seule une exploitation peut être reconnue.
+<sup>2</sup> Dans une entreprise agricole au sens de la loi fédérale du 4 octobre 1991 sur le droit foncier rural (LDFR)[^72], seule une exploitation peut être reconnue.
 
-<sup>3</sup> Le loyer ou le fermage d’un local de stabulation au sens de l’art. 6, al. 2<sup>bis</sup>, requiert l’accord de l’autorité compétente en vertu de l’art. 32.[^67]
+<sup>3</sup> Le loyer ou le fermage d’un local de stabulation au sens de l’art. 6, al. 2<sup>bis</sup>, requiert l’accord de l’autorité compétente en vertu de l’art. 32.[^73]
 
-###### Art. 29b[^68] Reconnaissance des partages d’exploitation
+###### Art. 29b[^74] Reconnaissance des partages d’exploitation
 
 Les exploitations issues du partage d’une entreprise existante peuvent être reconnues dans les conditions suivantes:
 
 - a. l’exploitation divisée
-  - 1. englobait jusqu’à présent plusieurs entreprises au sens de la LDFR[^69] et le partage a été effectué en fonction de ces entreprises, ou
+  - 1. englobait jusqu’à présent plusieurs entreprises au sens de la LDFR[^75] et le partage a été effectué en fonction de ces entreprises, ou
   - 2. comprenait une entreprise qui, avec l’accord de l’autorité compétente, a été définitivement partagée en plusieurs entreprises, et
 - b. pendant cinq ans au moins,
   - 1. les exploitants ne sont pas les propriétaires, copropriétaires ou fermiers en commun de terres, de bâtiments ou d’installations de l’exploitation partagée, et
   - 2. chaque exploitant est le seul propriétaire de son capital fermier et gère l’exploitation à titre personnel.
 
-###### Art. 30 Procédure de reconnaissance[^70]
+###### Art. 30 Procédure de reconnaissance[^76]
 
-<sup>1</sup> L’exploitant doit adresser la demande de reconnaissance, accompagnée de tous les documents requis, au canton compétent. Ce dernier vérifie ensuite si les conditions énoncées aux art. 6 à 12 sont remplies.[^71]
+<sup>1</sup> L’exploitant doit adresser la demande de reconnaissance, accompagnée de tous les documents requis, au canton compétent. Ce dernier vérifie ensuite si les conditions énoncées aux art. 6 à 12 sont remplies.[^77]
 
 <sup>2</sup> La décision de reconnaissance prend effet à la date du dépôt de la demande. Lorsqu’une date ultérieure a été convenue pour l’entrée en vigueur du contrat instituant une communauté, la décision de reconnaissance prend effet à la date convenue.
 
-<sup>3</sup> …[^72]
+<sup>3</sup> …[^78]
 
-###### Art. 30a[^73] Vérification de la reconnaissance
+###### Art. 30a[^79] Vérification de la reconnaissance
 
 <sup>1</sup> Les cantons vérifient périodiquement si les exploitations et les communautés satisfont aux conditions requises. Si tel n’est pas le cas, ils révoquent la reconnaissance accordée formellement ou tacitement. Le canton fixe la date à laquelle la révocation prend effet.
 
@@ -464,7 +487,7 @@ Les cantons vérifient la reconnaissance des communautés d’exploitation, nota
   - 1. détenues en copropriété par les exploitants, ou
   - 2. prises à bail par ces derniers en commun.
 
-<sup>3</sup> L’évaluation quant aux conditions fixées à l’al. 2, let. b, se fonde sur les rapports de propriété, d’affermage et d’utilisation des surfaces et des bâtiments, ainsi que sur les parts à la valeur de rendement des terres et des unités de production, habitations non comprises. Les valeurs de rendement des bâtiments construits, achetés ou pris à bail en commun sont réparties entre les exploitants au prorata de leur participation.[^74]
+<sup>3</sup> L’évaluation quant aux conditions fixées à l’al. 2, let. b, se fonde sur les rapports de propriété, d’affermage et d’utilisation des surfaces et des bâtiments, ainsi que sur les parts à la valeur de rendement des terres et des unités de production, habitations non comprises. Les valeurs de rendement des bâtiments construits, achetés ou pris à bail en commun sont réparties entre les exploitants au prorata de leur participation.[^80]
 
 ###### Art. 31 Vérification des données concernant les surfaces et de la délimitation des surfaces
 
@@ -476,11 +499,11 @@ Les cantons vérifient la reconnaissance des communautés d’exploitation, nota
 
 ###### Art. 32 Compétence
 
-<sup>1</sup> Est compétent pour la reconnaissance des formes d’exploitation et de communauté et pour le contrôle des surfaces le canton dans lequel sont situées l’exploitation, l’exploitation de pâturages communautaires ou d’estivage, la communauté d’exploitation ou la communauté partielle d’exploitation ou la surface visée.[^75]
+<sup>1</sup> Est compétent pour la reconnaissance des formes d’exploitation et de communauté et pour le contrôle des surfaces le canton dans lequel sont situées l’exploitation, l’exploitation de pâturages communautaires ou d’estivage, la communauté d’exploitation ou la communauté partielle d’exploitation ou la surface visée.[^81]
 
 <sup>2</sup> S’il existe un lien entre des exploitations se trouvant dans des cantons différents, la reconnaissance et le contrôle relèvent de la compétence du canton où est situé le centre d’exploitation de l’exploitation la plus grande.
 
-<sup>3</sup> Lorsque des exploitations de différents cantons se regroupent pour former une communauté d’exploitation ou une communauté partielle d’exploitation, la reconnaissance relève du canton où est située l’exploitation du membre ayant été désigné pour représenter la communauté.[^76]
+<sup>3</sup> Lorsque des exploitations de différents cantons se regroupent pour former une communauté d’exploitation ou une communauté partielle d’exploitation, la reconnaissance relève du canton où est située l’exploitation du membre ayant été désigné pour représenter la communauté.[^82]
 
 # Chapitre 4 Dispositions finales
 
@@ -490,9 +513,9 @@ Les cantons vérifient la reconnaissance des communautés d’exploitation, nota
 
 <sup>2</sup> L’Office fédéral de l’agriculture surveille l’application de la présente ordonnance.
 
-###### Art. 34[^77]
+###### Art. 34[^83]
 
-###### Art. 34a[^78] Disposition transitoire concernant la modification du 26 novembre 2003
+###### Art. 34a[^84] Disposition transitoire concernant la modification du 26 novembre 2003
 
 Les communautés d’élevage reconnues jusqu’au 31 décembre 2003 sont assimilées aux communautés partielles d’exploitation selon l’art. 12.
 
@@ -522,20 +545,20 @@ Annexe
 | 2.1.1 de plus de 900 jours | 0,70 |
 | 2.1.2 de plus de 180 à 900 jours | 0,50 |
 | 2.1.3 jusqu’à 180 jours | 0,30 |
-| **2.2****Hauteur au garrot jusqu’à 148 cm** |  |
+| **2.2****Hauteur au garrot jusqu’à****148****cm** |  |
 | 2.2.1 de plus de 900 jours | 0,35 |
 | 2.2.2 de plus de 180 à 900 jours | 0,25 |
 | 2.2.3 jusqu’à 180 jours | 0,15 |
 | 3. Moutons |  |
-| 3.1 Brebis traites | 0,25 |
-| 3.2 Autres moutons de plus d’un an | 0,17 |
-| 3.3 Agneaux de moins d’un an (compris dans le coefficient des brebis) | 0,00 |
-| 3.4 Agneaux de pâturage (engraissement) de moins de six mois, non imputables aux mères (engraissement à l’année d’agneaux sur pâturage) | 0,03 |
+| 3.1 Brebis laitières | 0,25 |
+| 3.2 Autres moutons de plus de 365 jours | 0,17 |
+| 3.3 Jeunes moutons de 180 à 365 jours | 0,06 |
+| 3.4 Agneaux jusqu’à 180 jours | 0,03 |
 | 4. Chèvres |  |
-| 4.1 Chèvres traites | 0,20 |
-| 4.2 Autres chèvres de plus d’un an | 0,17 |
-| 4.3 Chevreaux de moins d’un an (compris dans le coefficient des chèvres) | 0,00 |
-| 4.4 Chèvres naines de plus d’un an: garde d’animaux de rente (effectifs importants, à des fins lucratives) | 0,085 |
+| 4.1 Chèvres laitières | 0,20 |
+| 4.2 Autres chèvres de plus de 365 jours | 0,17 |
+| 4.3 Chevreaux de 180 à 365 jours | 0,06 |
+| 4.4 Cabris jusqu’à 180 jours | 0,03 |
 | 5. Autres animaux consommant des fourrages grossiers |  |
 | 5.1 Bisons de plus de 900 jours (adultes destinés à l’élevage) | 1,00 |
 | 5.2 Bisons jusqu’à 900 jours (élevage et engraissement) | 0,40 |
@@ -602,44 +625,50 @@ Annexe
 [^35]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4525).
 [^36]: RS 921.0
 [^37]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3901).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3901).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 699).
 [^39]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3901).
 [^40]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3901).
-[^41]: RS 221.213.2
-[^42]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5869).
-[^43]: La feuille d’information peut être consultée à l’adresse suivante: www.blw.admin.ch > Instruments > Paiements directs > Conditions/Termes > Documentation.
-[^44]: Introduit par le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 753).
-[^45]: Nouvelle teneur selon l’annexe 4 ch. 50 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^46]: RS 631.0
-[^47]: Nouvelle expression selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 753). Il a été tenu compte de cette mod. dans tout le texte.
-[^48]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 3813).
-[^49]: Introduit par l’annexe ch. 3 de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 264).
-[^50]: RS 910.13
-[^51]: Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2493).
-[^52]: RS 921.01
-[^53]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4873).
-[^54]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3315).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3901).
-[^56]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3901).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 753).
-[^58]: RS 912.1
-[^59]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3901).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3901).
-[^61]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 264).
-[^62]: RS 916.307
-[^63]: Anciennement avant l’art. 30. Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4873).
-[^64]: Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4873).
-[^65]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4525).
-[^66]: RS 211.412.11
-[^67]: Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2493).
-[^68]: Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4873).
-[^69]: RS 211.412.11
-[^70]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4873).
-[^71]: Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2493).
-[^72]: Abrogé par le ch. I de l’O du 9 juin 2006, avec effet au 1er janv. 2007 (RO 2006 2493).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3901).
+[^42]: RS 221.213.2
+[^43]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5869).
+[^44]: La feuille d’information peut être consultée à l’adresse suivante: www.blw.admin.ch/fr/paiements-directs-apercu
+[^45]: Introduit par le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 753).
+[^46]: RS 700.1
+[^47]: Introduit par le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 699).
+[^48]: Nouvelle teneur selon l’annexe 4 ch. 50 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^49]: RS 631.0
+[^50]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 699).
+[^51]: Nouvelle expression selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 753). Il a été tenu compte de cette mod. dans tout le texte.
+[^52]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 699).
+[^53]: Introduit par l’annexe ch. 3 de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 264).
+[^54]: RS 910.13
+[^55]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 699).
+[^56]: Introduit par le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 699).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2493).
+[^58]: RS 921.01
+[^59]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4873).
+[^60]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3315).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3901).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3901).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 753).
+[^64]: RS 912.1
+[^65]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3901).
+[^66]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3901).
+[^67]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 264).
+[^68]: RS 916.307
+[^69]: Anciennement avant l’art. 30. Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4873).
+[^70]: Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4873).
+[^71]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4525).
+[^72]: RS 211.412.11
 [^73]: Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2493).
-[^74]: Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3901).
-[^75]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3901).
+[^74]: Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4873).
+[^75]: RS 211.412.11
 [^76]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4873).
-[^77]: Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 4873).
-[^78]: Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4873).
+[^77]: Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2493).
+[^78]: Abrogé par le ch. I de l’O du 9 juin 2006, avec effet au 1er janv. 2007 (RO 2006 2493).
+[^79]: Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2493).
+[^80]: Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3901).
+[^81]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3901).
+[^82]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4873).
+[^83]: Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 4873).
+[^84]: Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4873).
