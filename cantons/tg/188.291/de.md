@@ -1,255 +1,213 @@
 ---
 jurisdiction: "TG"
 number: "188.291"
-title: "Verordnung der Katholischen Synode über die Archivalien, Kult- und Kunstgegenstände"
+title: "Archivverordnung des Katholischen Kirchenrats"
 lang: "de"
-version: "1996-03-02"
-source: "https://www.lexfind.ch/tolv/214097/de"
+version: "2024-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/188.291/versions/2733/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18489"
-format: "pdf"
+format: "lexwork"
 ---
 
 188.291
 
-Verordnung der Katholischen Synode über die Archivalien,
-Kult- und Kunstgegenstände (Archivverordnung)
-vom 4. Dezember 1995 (Stand 2. März 1996)
+Archivverordnung des Katholischen Kirchenrats
 
-Die Katholische Synode, gestützt auf § 103, § 44, und § 21 Ziff. 12 KOG1),
-beschliesst:
+(AV)
 
-1. Kirchgemeindearchive
-1.1. Zweck
-§ 1
-Archiv
-1 Jede Kirchgemeinde unterhält ein Archiv.
-2 Es ist unveräusserliches öffentliches Eigentum der Kirchgemeinde.
-§ 2
+vom 06.12.2023 (Stand 01.01.2024)
 
-Zweck
+Erlassen vom Katholischen Kirchenrat des Kantons Thurgau gestützt auf § 28 Abs. 2 Ziff. 2 lit. c der Verfassung der Katholischen Landeskirche (LKV)[^1].
 
-Das Archiv ist dazu bestimmt, eine fortlaufende dokumentarische Überlieferung
-des wesentlichen Geschehens in Kirchgemeinde und Pfarrei sicherzustellen und die
-hiefür notwendigen Akten dauernd aufzubewahren. Die Bestände sind laufend zu ergänzen.
-2 Das Archiv dient sowohl der Rechtssicherheit im Bereich der Kirchgemeinde und
-der Pfarrei als auch der zeitgenössischen und zukünftigen historischen Forschung.
-1
+# 1. Kirchgemeindearchive
 
-1.2. Organisation
-§ 3
-Archivraum und Archivmaterial
-1 Das Archiv der Kirchgemeinde ist in einem geeigneten separaten Raum sach- und
-formgerecht unterzubringen. Der Raum hat Schutz zu bieten gegen Feuer, Wasser
-und Diebstahl.
-2 Zudem ist auf ein zuträgliches und konstantes Klima zu achten.
-1)
+## 1.1. Zweck
 
-RB 188.21
+###### § 1 Archiv
 
-* Änderungstabelle am Schluss des Erlasses
+<sup>1</sup> Jede Kirchgemeinde führt ein Archiv.
 
-1
+<sup>2</sup> Das Archiv ist unveräusserliches öffentliches Eigentum der Kirchgemeinde.
 
-188.291
+###### § 2 Zweck
 
-Kath. Synode - Archivverordnung
+<sup>1</sup> Das Archiv ist dazu bestimmt, eine fortlaufende dokumentarische Überlieferung des wesentlichen Geschehens in Kirchgemeinde und Pfarrei sicherzustellen und die dazu notwendigen Akten dauernd aufzubewahren. Die Bestände sind laufend zu ergänzen.
 
-Die Archivalien sind in Behältnissen aufzubewahren, die den konservatorischen
-Anforderungen Genüge leisten.
-3
+<sup>2</sup> Das Archiv dient sowohl der Rechtssicherheit im Bereich der Kirchgemeinde und der Pfarrei als auch der zeitgenössischen und zukünftigen historischen Forschung.
 
-§ 4
-Verantwortlichkeit
-1 Die Kirchenvorsteherschaft bestimmt eine geeignete Person, welcher die Pflege des
-Archivs obliegt.
-2 Diese ist dem Kirchenrat mitzuteilen, der ein entsprechendes Register führt.
+## 1.2. Organisation
 
-1.3. Aufgaben des Archivverantwortlichen
-§ 5
-Unterstellung, Aufgaben
-1 Die für das Archiv verantwortliche Person untersteht direkt der Kirchenvorsteherschaft und legt jährlich Rechenschaft ab.
-2 Sie hat folgende Aufgaben:
-1.
-regelt in Absprache mit der Kirchenvorsteherschaft die Zugänglichkeit des
-Archivs,
-2.
-ordnet, verzeichnet, verpackt und beschriftet die Archivbestände sach- und
-fachgerecht,
-3.
-erstellt die geeigneten Findmittel,
-4.
-betreut die Archivbenutzer und die Aktenausleihe und führt darüber Kontrolle.
+###### § 3 Organisation
 
-1.4. Aktenablieferung und Archivordnung
-§ 6
-Einlieferung
-1 Die Behörden der Kirchgemeinde und die Verantwortlichen der Pfarrei geben periodisch ihre nicht mehr benötigten Akten und Bücher ins Archiv.
-2 Der Kirchenrat legt die Liste der einzuliefernden Dokumente fest.
-§ 7
-Archivplan
-1 Die Archivalien sind nach dem vom Kirchenrat zu erstellenden Plan zu ordnen und
-zu verzeichnen, ebenso jeder Zuwachs.
-§ 8
-Aktenverzeichnis
-1 Die für das Archiv verantwortliche Person hält jede Aktenablieferung in einem detaillierten Aktenverzeichnis fest und erstellt eine Quittung.
+<sup>1</sup> Das Archiv der Kirchgemeinde ist in einem geeigneten separaten Raum sach- und formgerecht unterzubringen. Der Raum hat Schutz zu bieten gegen Feuer, Wasser und Diebstahl.
 
-2
+<sup>2</sup> Zudem ist auf ein zuträgliches und konstantes Klima zu achten.
 
-Kath. Synode - Archivverordnung
+<sup>3</sup> Die Archivalien sind in Behältnissen aufzubewahren, die den konservatorischen Anforderungen Genüge leisten.
 
-188.291
+<sup>4</sup> Erfolgt die Archivierung rein elektronisch, hat sie in Zusammenarbeit mit dem Staatsarchiv des Kantons Thurgau zu erfolgen.
 
-1.5. Benützung
-§ 9
-Öffentlichkeit
-1 Die Archive der Kirchgemeinden sind öffentlich.
-§ 10
-Akteneinsicht
-1 Die Akteneinsicht erfolgt nach Vereinbarung und im Beisein des Archivverantwortlichen. Benützer haben sich auf Verlangen auszuweisen.
-§ 11
-Ausleihe
-1 An Kirchgemeindebehörden und Vertreter der Pfarrei können Akten ausgeliehen
-werden, sofern die Sicherheit der Archivalien gewährleistet bleibt. Die Ausleihe erfolgt gegen Quittung. Die ausgehenden Akten sind als Archivgut zu kennzeichnen.
-Privatpersonen haben die Akten im Archiv einzusehen.
-2 In besonderen Fällen wie bei Gesuchen von Behörden, Einsicht zur wissenschaftlichen Forschung etc. entscheidet im Zweifelsfalle der Kirchenrat.
-§ 12
-Sperrfrist
-1 Akten sind grundsätzlich erst nach Ablauf der entsprechenden Sperrfrist für die Öffentlichkeit zugänglich. Die Sperrfristen werden vom Kirchenrat festgelegt.
+###### § 4 Verantwortlichkeit
 
-1.6. Aufsicht und Beratung
-§ 13
-Aufsichtsbehörde
-1 Die Archive der Kirchgemeinden unterstehen der Aufsicht des Kirchenrates.
-§ 14
-Inspektion
-1 Der Kirchenrat nimmt periodisch Inspektionen vor. Er ist berechtigt, diese dem
-Staatsarchiv des Kantons Thurgau zu übertragen.
-§ 15
-Beratung
-1 Der Kirchenrat berät die Kirchgemeinden, allenfalls unter Beizug des Staatsarchives, bei Bau und Ausrüstung der Archivräume, bei Personalfragen (Auswahl, Einarbeitung etc.) und weiteren archivtechnischen Fragen.
+<sup>1</sup> Der Kirchgemeinderat bestimmt eine geeignete Person, der die Pflege des Archivs obliegt.
 
-3
+<sup>2</sup> Er meldet diese Person dem Kirchenrat.
 
-188.291
-§ 16
+<sup>3</sup> Der Kirchenrat führt eine Liste der für die Pflege der Archive zuständigen Personen.
 
-Kath. Synode - Archivverordnung
+## 1.3. Aufgaben der archivverantwortlichen Person
 
-Zusammenarbeit mit dem Staatsarchiv
+###### § 5 Unterstellung, Aufgaben
 
-Der Kirchenrat regelt die Zusammenarbeit mit dem Staatsarchiv und die Abgeltung
-der Leistungen des Staatsarchivs in einer Vereinbarung mit dem zuständigen Departement.
-1
+<sup>1</sup> Die für das Archiv verantwortliche Person untersteht direkt dem Kirchgemeinderat und legt jährlich Rechenschaft über ihre Tätigkeit ab.
 
-2. Archiv der Katholischen Landeskirche des Kantons Thurgau
-2.1. Zweck
-§ 17
-Archiv der Landeskirche
-1 Der Kirchenrat unterhält das Archiv der Katholischen Landeskirche.
-§ 18
-Zweck
-1 Es ist dazu bestimmt, eine fortlaufende, dokumentarische Überlieferung des wesentlichen Geschehens in den Geschäftsbereichen der Synode, des Kirchenrates, des
-Bischöflichen Kommissariates beziehungsweise des Regionaldekanats und der
-Dekanate sicherzustellen und die hiefür notwendigen Akten dauernd aufzubewahren.
-2 Es dient sowohl der Rechtssicherheit im Bereich der Landeskirche als auch der
-zeitgenössischen und der zukünftigen historischen Forschung.
+<sup>2</sup> Die verantwortliche Person:
 
-2.2. Eigentumsverhältnisse und Verwaltung
-§ 19
-Archiv der Landeskirche
-1 Das Archiv der Katholischen Landeskirche ist ihr unveräusserliches öffentliches
-Eigentum, soweit das Eigentum nicht Dritten zusteht.
+- 1 regelt in Absprache mit dem Kirchgemeinderat die Zugänglichkeit des Archivs
+- 2 ordnet, verzeichnet, verpackt und beschriftet die Archivbestände sach- und fachgerecht
+- 3 erstellt die geeigneten Findmittel
+- 4 betreut die Archivbenutzer und die Aktenausleihe und führt darüber Kontrolle
 
-2.3. Standort und Betreuung
-§ 20
-Zusammenarbeit mit Staatsarchiv
-1 Das Archiv der Katholischen Landeskirche wird, mit Zustimmung des Regierungsrates, im Staatsarchiv als selbständige Hauptabteilung aufbewahrt und betreut.
+<sup>3</sup> Der Kirchgemeinderat kann diese Aufgaben einem externen Archivdienstleister übertragen.
 
-4
+## 1.4. Aktenführung, -ablieferung und -erschliessung
 
-Kath. Synode - Archivverordnung
+###### § 6 Registratur- und Archivplan
 
-§ 21
+<sup>1</sup> Analoge und digitale Aktenführung und Archivierung basieren auf dem Registratur- und Archivplan; dieser wird vom Kirchenrat erlassen.
 
-188.291
+<sup>2</sup> Der Registratur- und Archivplan legt die Ordnungsstruktur, die Benennungen der Aktenreihen, die Archivwürdigkeit und die Schutzfristen fest.
 
-Verwaltung und Archivbenutzung
+<sup>3</sup> Die Archivalien sind nach Registratur- und Archivplan zu ordnen und zu verzeichnen, ebenso jeder Zuwachs.
 
-Verwaltung und Benutzung des Archivs der Katholischen Landeskirche erfolgt im
-Rahmen der geltenden gesetzlichen und reglementarischen Bestimmungen über das
-Staatsarchiv1).
-1
+###### § 7 Einlieferung
 
-§ 22
-Vereinbarung mit DIV
-1 Die Modalitäten der Zusammenarbeit mit dem Staatsarchiv sowie die Abgeltung
-der Leistungen des Staatsarchivs werden vom Kirchenrat mit dem zuständigen Departement vertraglich geregelt.
+<sup>1</sup> Die Behörden der Kirchgemeinde und die Verantwortlichen der Pfarrei geben periodisch ihre nicht mehr benötigten Akten und Bücher ins Archiv.
 
-3. Betreuung der Kult- und Kunstgegenstände
-§ 23
-Kult- und Kunstgegenstände, Verantwortlichkeit
-1 Die Kirchenvorsteherschaft sorgt dafür, dass alle Kult- und Kunstgegenstände
-sorgfältig aufbewahrt und fachgerecht gepflegt werden.
-2 Sie bestimmt eine geeignete Person, welcher die Pflege der Kult- und Kunstgegenstände obliegt. Diese ist dem Kirchenrat mitzuteilen, der ein entsprechendes Register
-führt.
-3 Über die fachgerechte Pflege und Reparaturen sind die Weisungen der Denkmalpflege einzuholen.
-§ 24
-Inventarisierung
-1 Alle Kult- und Kunstgegenstände sind in Zusammenarbeit mit der Denkmalpflege
-zu inventarisieren. Neuerwerbungen sind in den Inventaren laufend nachzutragen.
-Ein Exemplar des Inventars befindet sich im Archiv der Kirchgemeinde, ein zweites
-im Archiv der Katholischen Landeskirche.
-2 Veräusserungen von Kult- und Kunstgegenständen von kunsthistorischem Wert
-sind unzulässig (§ 112 KOG2)).
-§ 25
-Aufbewahrung
-1 Kult- und Kunstgegenstände von besonderem Wert sind in einem Tresor aufzubewahren.
-2 Die Verfügungsberechtigung und die Aushändigung der Tresorschlüssel sind von
-der Kirchenvorsteherschaft zu regeln und protokollarisch festzuhalten.
+<sup>2</sup> Der Kirchenrat legt die Liste der einzuliefernden Dokumente fest.
 
-1)
-2)
+###### § 8 Archivverzeichnis
 
-RB 432.111
-RB 188.21
+<sup>1</sup> Die für das Archiv verantwortliche Person erstellt auf Grundlage des Registratur- und Archivplans ein detailliertes Archivverzeichnis.
 
-5
+## 1.5. Benützung
 
-188.291
-§ 26
+###### § 9 Öffentlichkeit
 
-Kath. Synode - Archivverordnung
+<sup>1</sup> Die Archive der Kirchgemeinden sind öffentlich.
 
-Massnahmen bei Verlust
+###### § 10 Schutzfrist
 
-Bei Verlusten sorgt die Kirchenvorsteherschaft sofort für die geeigneten Massnahmen zur Wiederauffindung. Sie informiert den Kirchenrat und die Denkmalpflege.
-1
+<sup>1</sup> Die allgemeine Schutzfrist für Akten beträgt 20 Jahre.
 
-4. Schlussbestimmung
-§ 27
-Schlussbestimmung
-1 Diese Verordnung tritt mit der Annahme durch die Synode in Kraft.
+<sup>2</sup> Die Schutzfrist für Akten mit besonders schützenswerten Personendaten beträgt 100 Jahre.
 
-6
+###### § 11 Akteneinsicht
 
-188.291
+<sup>1</sup> Der Kirchgemeinderat kann in Absprache mit der für das Archiv verantwortlichen Person auf Gesuch hin vor Ablauf der Schutzfrist Zugang zu Archivgut gewähren, wenn keine gesetzlichen Vorschriften der Einsichtnahme entgegenstehen und wenn die angeführten Gründe die öffentlichen oder schützenswerten privaten Interessen überwiegen oder die betroffene Person in die Einsichtnahme einwilligt.
 
-Kath. Synode - Archivverordnung
+<sup>2</sup> Das Gesuch ist schriftlich und begründet beim Kirchgemeinderat einzureichen.
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
+<sup>3</sup> Der Kirchgemeinderat oder die für das Archiv verantwortliche Person können die Bewilligung an Bedingungen knüpfen.
 
-Beschluss
-04.12.1995
+<sup>4</sup> Die Akteneinsicht erfolgt nach Vereinbarung und im Beisein der für das Archiv verantwortlichen Person. Benutzer und Benutzerinnen haben sich auf Verlangen auszuweisen.
 
-Inkrafttreten
-02.03.1996
+###### § 12 Ausleihe
 
-Änderung
-Erstfassung
+<sup>1</sup> An Kirchgemeindebehörden und Vertreter der Pfarrei können Akten ausgeliehen werden, sofern die Sicherheit der Archivalien gewährleistet bleibt. Die Ausleihe erfolgt gegen Quittung. Die ausgehenden Akten sind als Archivgut zu kennzeichnen.
 
-Amtsblatt
-9/1996
+<sup>2</sup> In besonderen Fällen wie bei Gesuchen von Behörden oder der Einsicht zur wissenschaftlichen Forschung entscheidet im Zweifelsfall der Kirchenrat.
 
-7
+## 1.6. Aufsicht und Beratung
+
+###### § 13 Aufsichtsbehörde
+
+<sup>1</sup> Die Archive der Kirchgemeinden unterstehen der Aufsicht des Kirchenrates.
+
+###### § 14 Inspektion
+
+<sup>1</sup> Der Kirchenrat nimmt periodisch Inspektionen vor. Er ist berechtigt, diese dem Staatsarchiv zu übertragen.
+
+###### § 15 Beratung
+
+<sup>1</sup> Der Kirchenrat berät die Kirchgemeinden, allenfalls unter Beizug des Staatsarchives, bei Bau und Ausrüstung der Archivräume, bei Personalfragen (Auswahl, Einarbeitung etc.) und weiteren archivtechnischen Fragen.
+
+###### § 16 Zusammenarbeit mit dem Staatsarchiv
+
+<sup>1</sup> Der Kirchenrat regelt die Zusammenarbeit mit dem Staatsarchiv und die Abgeltung der Leistungen des Staatsarchivs in einer Vereinbarung mit dem Staatsarchiv oder dem zuständigen Departement.
+
+# 2. Archiv der Katholischen Landeskirche des Kantons Thurgau
+
+## 2.1. Zweck
+
+###### § 17 Archiv der Landeskirche
+
+<sup>1</sup> Der Kirchenrat unterhält das Archiv der Katholischen Landeskirche.
+
+###### § 18 Zweck
+
+<sup>1</sup> Das Archiv ist dazu bestimmt, auf der Grundlage des Registratur- und Archivplans eine fortlaufende, dokumentarische Überlieferung des wesentlichen Geschehens in den Geschäftsbereichen von Synode und Kirchenrat sicherzustellen und die dazu notwendigen analogen oder digitalen Akten dauernd aufzubewahren.
+
+<sup>2</sup> Es dient sowohl der Rechtssicherheit im Bereich der Landeskirche als auch der zeitgenössischen und der zukünftigen historischen Forschung.
+
+## 2.2. Eigentumsverhältnisse und Verwaltung
+
+###### § 19 Archiv der Landeskirche
+
+<sup>1</sup> Das Archiv der Katholischen Landeskirche ist ihr unveräusserliches öffentliches Eigentum, soweit das Eigentum nicht Dritten zusteht.
+
+## 2.3. Standort und Betreuung
+
+###### § 20 Zusammenarbeit mit Staatsarchiv
+
+<sup>1</sup> Das Archiv der Katholischen Landeskirche wird, mit Zustimmung des Regierungsrates, im Staatsarchiv als selbständige Hauptabteilung aufbewahrt und betreut.
+
+###### § 21 Verwaltung und Archivbenutzung
+
+<sup>1</sup> Die Verwaltung und Benutzung des Archivs der Katholischen Landeskirche erfolgt im Rahmen des Gesetzes über Aktenführung und Archivierung (ArchivG)[^2] und dessen Ausführungsbestimmungen.
+
+###### § 22 Zusammenarbeit mit dem Staatsarchiv
+
+<sup>1</sup> Die Modalitäten der Zusammenarbeit mit dem Staatsarchiv sowie die Abgeltung der Leistungen des Staatsarchivs werden vom Kirchenrat mit dem Staatsarchiv oder dem zuständigen Departement vertraglich geregelt.
+
+# 3. Betreuung der Kult- und Kunstgegenstände
+
+###### § 23 Kult- und Kunstgegenstände, Verantwortlichkeit
+
+<sup>1</sup> Der Kirchgemeinderat sorgt dafür, dass alle Kult- und Kunstgegenstände sorgfältig aufbewahrt und fachgerecht gepflegt werden.
+
+<sup>2</sup> Sie bestimmt eine geeignete Person, der die Pflege der Kult- und Kunstgegenstände obliegt. Diese ist dem Kirchenrat mitzuteilen, der ein entsprechendes Register führt.
+
+<sup>3</sup> Über die fachgerechte Pflege und Reparaturen sind die Weisungen der Denkmalpflege einzuholen.
+
+###### § 24 Inventarisierung
+
+<sup>1</sup> Alle Kult- und Kunstgegenstände sind in Zusammenarbeit mit der Denkmalpflege zu inventarisieren. Neuerwerbungen sind in den Inventaren laufend nachzutragen. Ein Exemplar des Inventars befindet sich im Archiv der Kirchgemeinde, ein zweites im Archiv der Katholischen Landeskirche und ein drittes bei der Denkmalpflege.
+
+<sup>2</sup> Die Denkmalpflege führt das Inventar der kirchlichen Kunst.
+
+<sup>3</sup> Veräusserungen von Kult- und Kunstgegenständen von kunsthistorischem Wert sind nur mit Zustimmung des Kirchenrats und des Bischofs zulässig (vgl. § 23 Abs. 2 des Gesetzes der Katholischen Synode über die katholischen Kirchgemeinden des Kantons Thurgau [KGG][^3]).
+
+<sup>4</sup> Vor der Zustimmung fragt der Kirchenrat bei der Denkmalpflege an, ob es sich um Objekte von grosser Wichtigkeit für den Kanton handelt, die nicht veräusserbar sind.
+
+###### § 25 Aufbewahrung
+
+<sup>1</sup> Kult- und Kunstgegenstände von besonderem Wert sind in in Absprache mit der Denkmalpflege fachgerecht aufzubewahren.
+
+<sup>2</sup> Die Verfügungsberechtigung und die Zugänglichkeit sind vom Kirchgemeinderat zu regeln und protokollarisch festzuhalten.
+
+###### § 26 Massnahmen bei Verlust
+
+<sup>1</sup> Bei Verlusten von jeglichen Kult- und Kunstgegenständen sorgt der Kirchgemeinderat sofort für die geeigneten Massnahmen zur Wiederauffindung. Sie informiert den Kirchenrat und die Denkmalpflege unmittelbar.
+
+50/2023
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 06.12.2023 | 01.01.2024 | Erstfassung | 50/2023 |
+
+[^1]: RB 188.21
+[^2]: RB 432.10
+[^3]: RB 188.23
