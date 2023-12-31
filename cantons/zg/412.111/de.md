@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.111"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2021-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.111/versions/2262/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.111/versions/2578/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20798"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Schulgesetz \*
 
 (Schulverordnung; SchulV)
 
-Vom 7. Juli 1992 (Stand 1. Oktober 2021)
+Vom 7. Juli 1992 (Stand 1. Januar 2024)
 
 Der Regierungsrat des Kantons Zug,
 
-in Vollziehung des Schulgesetzes vom 27. September 1990[^1],
+in Vollziehung des Schulgesetzes (SchulG) vom 27. September 1990[^1], \*
 
 beschliesst:
 
@@ -192,6 +192,27 @@ beschliesst:
 ###### § 10a \* Administrative Daten
 
 <sup>1</sup> Administrative Daten von Schülern sind deren Name und Vorname, Geburtsdatum, Adresse, Telefonnummer, bisherige Klasse, bisherige Lehrperson, Staatszugehörigkeit, Muttersprache, Konfession, Inhaberin oder Inhaber der elterlichen Sorge sowie allenfalls Vorname, Name, Adresse und Telefonnummer einer allfälligen Tagesbetreuung.
+
+###### § 10b \* Kantonale Leistungstests
+
+<sup>1</sup> Die Direktion für Bildung und Kultur führt im Rahmen des Bildungsmonitorings kantonale Leistungstests durch und legt die Durchführungszeitpunkte fest. Die Ergebnisse der kantonalen Leistungstests dienen
+
+- a) der individuellen Förderung der Schülerinnen und der Schüler;
+- b) zur Standortbestimmung im Hinblick auf die weitere schulische oder berufliche Laufbahn;
+- c) der Unterrichts- und Schulentwicklung;
+- d) als Information über die Wirksamkeit des kantonalen Bildungssystems.
+
+<sup>2</sup> Über einen Schülerfragebogen können Daten erhoben werden, die der Darstellung der Testergebnisse nach Geschlecht, der sozioökonomischen Herkunft und der Muttersprache der Schülerinnen und Schüler dienen. Die Daten werden ausschliesslich anonymisiert ausgewertet.
+
+<sup>3</sup> Die Lehrperson erhält die individuellen Testergebnisse der Schülerinnen und Schüler ihrer Klasse, die Testergebnisse ihrer Klasse sowie die anonymisierten Testergebnisse aller anderen teilnehmenden Klassen desselben Schuljahrs. Sie kann die Ergebnisse des Tests der übernehmenden Lehrperson weitergeben. Sie teilt den Schülerinnen und Schülern sowie deren Erziehungsberechtigten die individuellen Testergebnisse in geeigneter Form mit.
+
+<sup>4</sup> Die Schulleitung erhält die Testergebnisse der Klassen ihrer Schuleinheit, das Gesamtergebnis ihrer Schuleinheit und die anonymisierten Testergebnisse der anderen teilnehmenden Schuleinheiten. Sie kann Einsicht in die individuellen Testergebnisse einzelner Schülerinnen und Schüler ihrer Schuleinheit nehmen, soweit es für die Aufgabenerfüllung erforderlich ist.
+
+<sup>5</sup> Der Gemeinderat erhält das Gesamtergebnis seiner Schulen und die anonymisierten Gesamtergebnisse aller teilnehmenden Schulen.
+
+<sup>6</sup> Die Direktion für Bildung und Kultur erhält die Testergebnisse aller teilnehmenden Klassen und Schulen. Der Bildungsrat erhält die anonymisierten Gesamtergebnisse der Gemeinden. Die Direktion für Bildung und Kultur informiert die Öffentlichkeit in angemessener Weise.
+
+<sup>7</sup> Die Direktion für Bildung und Kultur und die gemeindlichen Schulen treffen je die geeigneten und notwendigen Sicherungsmassnahmen zur Vermeidung eines unbefugten Zugriffs durch Dritte auf Daten, die bei den Leistungstests anfallen.
 
 # 2<sup>bis</sup>. Sonderschulung \*
 
@@ -727,6 +748,8 @@ GS 24, 55
 | 21.09.2021 | 01.10.2021 | § 15 Abs. 1 | geändert | GS 2021/047 |
 | 21.09.2021 | 01.10.2021 | § 16 Abs. 1 | geändert | GS 2021/047 |
 | 21.09.2021 | 01.10.2021 | § 17a | eingefügt | GS 2021/047 |
+| 04.06.2024 | 01.01.2024 | Ingress | geändert | GS 2024/037 |
+| 04.06.2024 | 01.01.2024 | § 10b | eingefügt | GS 2024/037 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -735,6 +758,7 @@ GS 24, 55
 | Erlass | 07.07.1992 | 01.08.1992 | Erstfassung | GS 24, 55 |
 | Erlasstitel | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | Erlasstitel | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
+| Ingress | 04.06.2024 | 01.01.2024 | geändert | GS 2024/037 |
 | § 1 Abs. 2 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 1 Abs. 2 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 2 Abs. 2 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
@@ -805,6 +829,7 @@ GS 24, 55
 | § 10 Abs. 2 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 10 Abs. 3 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 10a | 09.07.2013 | 01.08.2013 | eingefügt | GS 2013/038 |
+| § 10b | 04.06.2024 | 01.01.2024 | eingefügt | GS 2024/037 |
 | Titel 2<sup>bis</sup>. | 15.01.2008 | 01.01.2008 | eingefügt | GS 29, 623 |
 | § 11 | 15.01.2008 | 01.01.2008 | totalrevidiert | GS 29, 623 |
 | § 11<sup>bis</sup> | 15.01.2008 | 01.01.2008 | eingefügt | GS 29, 623 |
