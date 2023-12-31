@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.31"
 title: "Gesetz über das Dienstverhältnis und die Besoldung der Lehrpersonen an den gemeindlichen Schulen"
 lang: "de"
-version: "2016-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.31/versions/1510/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.31/versions/2488/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20400"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über das Dienstverhältnis und die Besoldung der Lehrpersonen an den 
 
 (Lehrpersonalgesetz)
 
-Vom 21. Oktober 1976 (Stand 1. August 2016)
+Vom 21. Oktober 1976 (Stand 1. Januar 2024)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Bst. b der Kantonsverfassung[^1], \*
+gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^1], \*
 
 beschliesst:
 
@@ -76,24 +76,21 @@ beschliesst:
 
 <sup>1</sup> Die Einwohnergemeinden haben an die Lehrpersonen folgende Besoldungen auszurichten: \*
 
-- 1. Jahresgehalt, bestehend aus:
-  -  Grundgehalt (12/13 des Jahresgehaltes)
-  -  13. Monatsgehalt (1/13 des Jahresgehaltes)
+- 1. \* Jahreslohn, bestehend aus:
+  -  Grundlohn (12/13 des Jahreslohns)
+  -  13. Monatslohn (1/13 des Jahreslohns)
 - 2. Teuerungszulage
 - 3. Familienzulage
 - 4. Kinderzulage
-- 5. Treue- und Erfahrungszulage
+- 5. \* …
 - 6. allfällige Zulagen gemäss § 17.
 
-<sup>2</sup> Die einzelnen Kategorien von Lehrpersonen werden entsprechend der Unterrichtsstufe wie folgt den Gehaltsklassen gemäss Personalgesetz[^2] zugeordnet: \*
+<sup>2</sup> Die einzelnen Kategorien von Lehrpersonen werden entsprechend der Unterrichtsstufe wie folgt den Lohnklassen gemäss Personalgesetz[^2] zugeordnet: \*
 
-- A. \* Kindergartenstufe
-  -  Lehrpersonen mit Kindergartenlehrdiplom oder Bachelorabschluss für die Kindergartenstufe: Klassen 10 – 13
-  -  Lehrpersonen für Deutschunterricht als Zweitsprache mit Primarlehrdiplom, Bachelorabschluss für die Primarstufe oder Bachelor Kindergarten/Unterstufe: Klassen 12 – 15 (Unterrichtszeit der Primarstufe)
-  -  Schulische Heilpädagoginnen und -pädagogen sowie Sonderschullehrpersonen mit Lehrdiplom in Schulischer Heilpädagogik, Masterabschluss für Schulische Heilpädagogik, Kleinklassenlehrdiplom oder Sonderschullehrdiplom: Klassen 13 – 16 plus Zulage (Unterrichtszeit der Primarstufe)
-- B. \* Primarstufe und Grund- oder Basisstufe
+- A. \* …
+- B. \* Kindergarten-, Primarstufe und Grund- oder Basisstufe
   -  Lehrpersonen mit Primarlehrdiplom, Bachelorabschluss für die Primarstufe oder Bachelor Kindergarten/Unterstufe: Klassen 12 – 15
-  -  Lehrpersonen mit Kindergartenlehrdiplom für den Unterricht auf der Grund- oder Basisstufe: Klassen 12 - 15 (Unterrichtszeit der Primarstufe)
+  -  Lehrpersonen mit Kindergartenlehrdiplom, Kindergartenlehrdiplom für den Unterricht auf der Grund- oder Basisstufe oder Bachelorabschluss für die Kindergartenstufe sowie Lehrpersonen für Deutschunterricht als Zweitsprache mit Primarlehrdiplom, Bachelorabschluss für die Primarstufe oder Bachelor Kindergarten/Unterstufe: Klassen 12–15 (Unterrichtszeit der Primarstufe)
   -  Fachlehrpersonen mit Lehrdiplom für Turnen und Sport, Bachelorabschluss für Turnen und Sport, Lehrdiplom für Textiles Werken oder Lehrdiplom für Bildnerisches Gestalten: Klassen 12 – 15
   -  Kleinklassenlehrpersonen mit Primarlehrdiplom oder Bachelorabschluss für die Primarstufe: Klassen 12 – 15 plus Zulage
   -  Schulische Heilpädagoginnen und -pädagogen, Kleinklassenlehrpersonen sowie Sonderschullehrpersonen mit Lehrdiplom in Schulischer Heilpädagogik, Masterabschluss für Schulische Heilpädagogik, Kleinklassenlehrdiplom oder Sonderschullehrdiplom: Klassen 13 – 16 plus Zulage
@@ -101,7 +98,7 @@ beschliesst:
 - C. Sekundarstufe I
   -  Lehrpersonen mit Sekundarlehrdiplom phil. I oder phil. II, Masterabschluss für die Sekundarstufe I, Diplom für die kooperative Oberstufe, Diplom für die Realschule, Diplom für die Werkschule, Diplom für Schulische Heilpädagogik, Masterabschluss für Schulische Heilpädagogik oder Sonderschullehrdiplom: Klassen 15 – 18
   -  Schulische Heilpädagoginnen und -pädagogen, Sonderschullehrpersonen sowie Lehrpersonen der Werkschule mit Lehrdiplom in Schulischer Heilpädagogik und Sekundarlehrdiplom, Masterabschluss für Schulische Heilpädagogik und Sekundarlehrdiplom, Sonderschullehrdiplom und Sekundarlehrdiplom oder Werkschullehrdiplom und Sekundarlehrdiplom: Klassen 15 – 18 plus Zulage
-  -  Fachlehrpersonen mit einem Diplom für eines oder mehrere der nachstehenden Fächer aber ohne Sekundarlehrdiplom phil. I oder II oder ohne Masterabschluss einer Pädagogischen Hochschule: Turnen, Werken, Bildnerisches Gestalten, Musik, Textiles Werken, Hauswirtschaft, Sprachen, Informatik, Maschinenschreiben: Klassen 14 – 17
+  -  Lehrpersonen mit einem Diplom für eines oder mehrere der nachstehenden Fächer ohne Sekundarlehrdiplom phil. I oder II oder ohne Masterabschluss einer Pädagogischen Hochschule: Turnen, Werken, Bildnerisches Gestalten, Musik, Textiles Werken, Hauswirtschaft, Informatik: Klassen 15–18
 - D. Schulleitungsfunktionen
   -  Schulleiterinnen und -leiter: Klassen 17 – 20
   -  Prorektorinnen und Prorektoren: Klassen 18 – 21
@@ -111,19 +108,19 @@ beschliesst:
 
 <sup>4</sup> Lehrpersonen ohne Lehrdiplom der entsprechenden Stufe sind wie folgt tiefer einzureihen:
 
-- a) Lehrdiplom einer tieferen Schulstufe: eine Klasse tiefer
+- a) \* Lehrdiplom einer tieferen oder höheren Schulstufe: eine Klasse tiefer
 - b) ohne Lehrdiplom: drei Klassen tiefer
-- c) Lehrdiplom einer höheren Schulstufe: gemäss Abs. 2
+- c) \* …
 
 <sup>5</sup> Bei der Besoldungseinreihung sind Ausbildung, Berufserfahrung und die ausserberufliche Erfahrung, soweit diese für die Arbeit von Nutzen sind, sowie Fähigkeit und Eignung zu berücksichtigen. Die Dauer gleichwertiger Tätigkeit innerhalb oder ausserhalb des Staatsdienstes kann angemessen angerechnet werden. \*
 
-<sup>6</sup> Jede Gehaltsklasse besteht aus zehn Gehaltsstufen. Die erste Stufe entspricht dem Minimum der Gehaltsklasse. Die weiteren Stufen erhöhen sich jeweils um den neunten Teil der Differenz zwischen dem Klassenmaximum und dem Klassenminimum. Die zehnte Stufe entspricht dem Maximum der Gehaltsklasse. \*
+<sup>6</sup> Jede Lohnklasse besteht aus zehn Lohnstufen. Die erste Stufe entspricht dem Minimum der Lohnklasse. Die weiteren Stufen erhöhen sich jeweils um den neunten Teil der Differenz zwischen dem Klassenmaximum und dem Klassenminimum. Die zehnte Stufe entspricht dem Maximum der Lohnklasse. \*
 
-<sup>7</sup> Der Aufstieg innerhalb der Gehaltsklasse erfolgt in einjährigen Stufen. Der Stufenanstieg erfolgt jeweils auf Beginn eines Kalenderjahres. Bei ungenügender Leistung, Fähigkeit oder Eignung kann der Stufenaufstieg jederzeit hinausgeschoben oder verweigert werden. Vor dieser Massnahme ist das rechtliche Gehör zu gewähren. Die Massnahme ist zu begründen. \*
+<sup>7</sup> Der Aufstieg innerhalb der Lohnklasse erfolgt in einjährigen Stufen. Der Stufenanstieg erfolgt jeweils auf Beginn eines Kalenderjahres. Bei ungenügender Leistung, Fähigkeit oder Eignung kann der Stufenaufstieg jederzeit hinausgeschoben oder verweigert werden. Vor dieser Massnahme ist das rechtliche Gehör zu gewähren. Die Massnahme ist zu begründen. \*
 
 <sup>8</sup> Bei unbezahltem Urlaub, Krankheit oder Unfall von mehr als einem halben Jahr wird der nächste Stufenaufstieg entsprechend hinausgeschoben. \*
 
-<sup>9</sup> Bei guter Leistung, Fähigkeit und Eignung erfolgt der Aufstieg in die höhere Gehaltsklasse zu Beginn jenes Kalenderjahres, in welchem das 3., 12. und 24. Dienstjahr erfüllt wird. Beim Klassenaufstieg nach dem 3. und 12. Dienstjahr wird die Zahl der angerechneten Stufen um eine reduziert. Mitglieder der Schulleitung werden bezüglich der Schulleitungsfunktion nach den Bestimmungen des kantonalen Personalgesetzes befördert. Bei ungenügender Leistung, Fähigkeit oder Eignung kann der Klassenaufstieg hinausgeschoben oder verweigert werden. Vor dieser Massnahme ist das rechtliche Gehör zu gewähren. Die Massnahme ist zu begründen. \*
+<sup>9</sup> Bei guter Leistung, Fähigkeit und Eignung erfolgt der Aufstieg in die höhere Lohnklasse zu Beginn jenes Kalenderjahres, in welchem das 3., 12. und 24. Dienstjahr erfüllt wird. Beim Klassenaufstieg nach dem 3. und 12. Dienstjahr wird die Zahl der angerechneten Stufen um eine reduziert. Mitglieder der Schulleitung werden bezüglich der Schulleitungsfunktion nach den Bestimmungen des kantonalen Personalgesetzes befördert. Bei ungenügender Leistung, Fähigkeit oder Eignung kann der Klassenaufstieg hinausgeschoben oder verweigert werden. Vor dieser Massnahme ist das rechtliche Gehör zu gewähren. Die Massnahme ist zu begründen. \*
 
 ###### § 6<sup>bis</sup> \*
 
@@ -135,10 +132,10 @@ beschliesst:
 
 <sup>1</sup> Für die Erfüllung ihres beruflichen Auftrages wird die Lehrperson nach Massgabe der Unterrichtszeit besoldet.
 
-<sup>2</sup> Der ungekürzte Anspruch auf das gesetzliche Gehalt besteht bei folgender wöchentlicher Unterrichtszeit, wobei eine Lektion 45 Minuten dauert: \*
+<sup>2</sup> Der ungekürzte Anspruch auf den gesetzlichen Lohn besteht bei folgender wöchentlicher Unterrichtszeit, wobei eine Lektion 45 Minuten dauert: \*
 
-- a) \* für Kindergartenlehrpersonen: 28 Lektionen;
-- b) \* für Lehrpersonen der Primarstufe, Logopädinnen und Logopäden sowie Psychomotoriktherapeutinnen und -therapeuten: 30 Lektionen;
+- a) \* …
+- b) \* für Lehrpersonen der Kindergarten- und der Primarstufe, Logopädinnen und Logopäden, Psychomotoriktherapeutinnen und -therapeuten sowie Lehrpersonen für Deutschunterricht als Zweitsprache mit Primarlehrdiplom, Bachelorabschluss für die Primarstufe oder Bachelor Kindergarten/Unterstufe: 30 Lektionen;
 - c) \* …
 - d) \* für Lehrpersonen der Sekundarstufe I: 29 Lektionen.
 
@@ -146,17 +143,17 @@ beschliesst:
 
 <sup>3</sup> Als Unterrichtszeit gilt auch \*
 
-- a) \* die individuelle Förderung der Schüler auf der Kindergarten-, Primar- und Sekundarstufe I;
+- a) \* die individuelle Förderung der Schüler auf der Primar- und Sekundarstufe I;
 - b) \* der Unterricht mit Halbklassen im Kindergarten und in den ersten vier Primarklassen.
 
 Die entsprechende Unterrichtszeit ist im Stundenplan einzutragen.
 
-<sup>4</sup> Als Unterrichtszeit angerechnet werden: \*
+<sup>4</sup> Als Unterrichtszeit angerechnet werden \*
 
-- a) \* zwei Lektionen pro Klasse auf der Primar- und Sekundarstufe I für die Aufgabe der Klassenlehrperson;
+- a) \* zwei Lektionen pro Klasse auf der Kindergarten-, Primar- und Sekundarstufe I für die Aufgabe der Klassenlehrperson;
 - b) \* eine Lektion in der 6. Primarklasse für Arbeiten im Zusammenhang mit dem Übertrittsverfahren;
 - c) \* eine Lektion für Klassenlehrpersonen auf der Kindergarten-, Primar- und Sekundarstufe I für Arbeiten, die sich aus der integrativen Sonderschulung eines Kindes oder mehrerer Kinder in einer Klasse ergeben;
-- d) \* 30 Minuten pro Klasse auf der Kindergartenstufe für die Aufgabe der Klassenlehrperson.
+- d) \* …
 
 <sup>5</sup> Die Direktion für Bildung und Kultur kann in Absprache mit den gemeindlichen Schulbehörden Lehrpersonen für die Übernahme von Aufgaben im Auftrag und auf Kosten des Kantons vom Unterricht entlasten. Für eine Freistellung vom Unterricht von einer Lektion während eines Schuljahres sind 50 Jahresarbeitsstunden zu leisten. \*
 
@@ -164,53 +161,63 @@ Die entsprechende Unterrichtszeit ist im Stundenplan einzutragen.
 
 <sup>1</sup> Die Einwohnergemeinden haben die Lehrpersonen der Musikschulen mindestens in nachstehende Besoldungsklassen einzureihen:
 
-- a) 8. – 11. Klasse: Lehrpersonen ohne konservatorische Berufsausbildung (Hilfslehrpersonen)
-- b) 9. – 12. Klasse: Lehrpersonen mit folgender musikpädagogischer Ausbildung
-  -  Ausweis A der Schweizerischen Arbeitsgemeinschaft für Jugendmusik und Musikerziehung (SAJM)
-  -  Zertifikat für Laienmusiker (z.B. Tambourenleiterkurse des Schweizerischen Tambourenverbandes)
-  -  Bläserkurs Oberstufe des eidg. Musikverbandes (EMV)
-- c) 10. – 13. Klasse: Lehrpersonen mit folgender musikpädagogischer Ausbildung
+- a) \* 8.–11. Klasse: Lehrpersonen ohne musikpädagogische Ausbildung
+- b) \* 9.–12. Klasse: Lehrpersonen mit Ausweis A der Schweizerischen Arbeitsgemeinschaft für Jugendmusik und Musikerziehung (SAJM)
+  -  …
+  -  …
+  -  …
+- c) \* 10.–13. Klasse: Lehrpersonen mit folgender musikpädagogischer Ausbildung:
   -  SAJM-Fähigkeitsausweis A und B
-  -  Musikstudierende der Berufsausbildung ohne Abschluss der Theorie- und Pädagogikfächer
-  -  Schulmusikdiplom I (für Instrumentalunterricht)
-  -  Ausweis des Schweizerischen Akkordeonlehrerverbandes (SALV)
-  -  Ausweis für Mandolinenlehrer des Schweizerischen Mandolinen- und Gitarren-Orchesterverbandes (SMGOV)
-  -  EMV-Dirigentenkurs Oberstufe
-- d) 12. – 15. Klasse: Lehrpersonen mit folgender musikpädagogischer Ausbildung
+  -  Akkordeonlehrpersonen Schweizerischer Akkordeonlehrerverband (SALV)
+  -  Musikstudierende ohne Abschluss auf Stufe Bachelor
+  -  Grundschullehrpersonen mit Abschluss Master Pädagogik Instrumental
+  -  …
+  -  …
+- d) \* 12.–15. Klasse: Lehrpersonen mit folgender musikpädagogischer Ausbildung:
   -  SAJM-Fähigkeitsausweis C
-  -  Fähigkeitsausweis für musikalische Früherziehung und Grundschulung
-  -  Musikstudierende der Berufsausbildung nach Abschluss der Theorie- und Pädagogikfächer
-  -  Schulmusikdiplom I (für Theorie-, Chor- und Ensembleleitung)
-  -  Blasmusik-Dirigentendiplom B (für Instrumentalunterricht)
-- e) 13. – 16. Klasse: Lehrpersonen mit konservatorischer Ausbildung im Unterrichtsfach
-  -  Absolventen staatlich anerkannter Musikberufsschulen mit Teilabschluss im Hauptfach oder mit gleichwertigem Spezialausweis
-  -  Rhythmikdiplom (für Grundschulung)
-  -  Schulmusikdiplom II (für Instrumentalunterricht)
-  -  Blasmusik-Dirigentendiplom A (für Instrumentalunterricht)
-  -  Blasmusik-Dirigentendiplom B (für Ensembleleitung)
-  -  Kirchenmusikdiplom B (für Orgel- und Ensembleleitung)
-  -  Bachelor of Music (USA)
-- f) 15. – 18. Klasse: Lehrpersonen mit Berufsdiplom im Unterrichtsfach
-  -  Lehrdiplom staatlich anerkannter Musikberufsschulen
-  -  Lehrdiplom des Schweizerischen Musikpädagogischen Verbandes (SMPV)
-  -  Schulmusikdiplom II (für Theorie-, Chor- und Ensembleleitung)
-  -  Blasmusik-Dirigentendiplom A (für Ensembleleitung)
-  -  Kirchenmusikdiplom A (für Orgel- und Ensembleleitung)
-  -  Master of Arts (USA)
-  -  Master of Music (GB)
+  -  Fähigkeitsausweis für Musikalische Früherziehung und Grundschule
+  -  Bachelor Musik und Bewegung (berufsqualifizierend)
+  -  Bachelor Instrumental CH (nicht berufsqualifizierend)
+  -  …
+- e) \* 13.–16. Klasse: Lehrpersonen mit folgender musikpädagogischer Ausbildung:
+  -  Bachelor Instrumental EU/USA berufsqualifizierend (Dauer vier Jahre)
+  -  Master of Arts Performance (ohne Pädagogikausbildung)
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+- f) \* 15.–18. Klasse: Lehrpersonen mit Master of Arts Musikpädagogik
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
 
-<sup>2</sup> Das Anfangsgehalt der Musikschullehrpersonen gilt bis Ende jenes Kalenderjahres, in welchem die Lehrperson das 22. Altersjahr erfüllt.
+<sup>2</sup> Der Anfangslohn der Musikschullehrpersonen gilt bis Ende jenes Kalenderjahres, in welchem die Lehrperson das 22. Altersjahr erfüllt. \*
 
-<sup>3</sup> Der Gehaltsanstieg innerhalb der Gehaltsklasse des Anfangsgehalts erfolgt entsprechend den Altersjahren der betreffenden Lehrperson in weiteren einjährigen Stufen. Der Aufstieg in die nächst höhere Besoldungsklasse erfolgt in jenem Kalenderjahr, in welchem die Lehrperson das 34., 44., bzw. 54. Altersjahr erfüllt.
+<sup>3</sup> Der Lohnanstieg innerhalb der Lohnklasse des Anfangslohns erfolgt entsprechend den Altersjahren der betreffenden Lehrperson in weiteren einjährigen Stufen. Der Aufstieg in die nächsthöhere Besoldungsklasse erfolgt in jenem Kalenderjahr, in welchem die Lehrperson das 34., 44. bzw. 54. Altersjahr erfüllt. \*
 
 ###### § 8 \*
 
-<sup>1</sup> Die Lehrpersonen der gemeindlichen Musikschulen haben Anspruch auf das gesetzliche Gehalt bei folgenden Unterrichtszeiten:
+<sup>1</sup> Die Lehrpersonen der gemeindlichen Musikschulen haben Anspruch auf den gesetzlichen Lohn bei folgenden Unterrichtszeiten: \*
 
 - a) bei Instrumentalunterricht: 29 Lektionen zu 60 Minuten
 - b) bei der musikalischen Grundschulung: 29 Lektionen zu 45 Minuten
 
 <sup>2</sup> Bei der Unterrichtszeit für die Lehrpersonen, die musikalische Grundschulung erteilen, ist berücksichtigt, dass sie im Sinne von § 4 dieses Gesetzes zur Mitwirkung bei der Gestaltung und Weiterentwicklung der Schule sowie für gemeindliche und schulhausinterne Weiterbildung beigezogen werden.
+
+###### § 8<sup>bis</sup> \*
+
+<sup>1</sup> Lehrpersonen werden pro Schuljahr folgende Entlastungen an ihr Pensum angerechnet:
+
+- a) ab dem Schuljahr, in welchem sie das 45. Altersjahr erfüllen, eine Lektion;
+- b) ab dem Schuljahr, in welchem sie das 55. Altersjahr erfüllen, zwei zusätzliche Lektionen;
+- c) ab dem Schuljahr, in welchem sie das 60. Altersjahr erfüllen, eine weitere Lektion.
+
+<sup>2</sup> Die Entlastungen werden anteilsmässig entsprechend dem Pensum entrichtet.
 
 ###### § 9 \*
 
@@ -226,11 +233,12 @@ Die entsprechende Unterrichtszeit ist im Stundenplan einzutragen.
 
 <sup>2</sup> Im Übrigen haben die Lehrpersonen die gleichen Ansprüche wie die Lehrpersonen der kantonalen Schulen in folgenden Bereichen:
 
-- a) Altersentlastung,
-- b) Treue- und Erfahrungszulage,
+- a) \* …
+- b) \* …
 - c) Familien- und Kinderzulagen,
-- d) Besoldung und Urlaub im Falle von Krankheit, Unfall, Schwangerschaft, Militär und Zivilschutzdienst,
-- e) Teuerungszulage.
+- d) \* Besoldung und Urlaub im Falle von Krankheit, Unfall, Mutterschaft, Vaterschaft, Betreuung eines gesundheitlich schwer beeinträchtigten Kindes, Militär und Zivilschutzdienst;
+- e) \* Teuerungszulage;
+- f) \* Dienstaltersgeschenk.
 
 ###### § 11 \* …
 
@@ -248,11 +256,11 @@ Die entsprechende Unterrichtszeit ist im Stundenplan einzutragen.
 
 ###### § 17 \*
 
-<sup>1</sup> Es werden folgende jährliche Zulagen zum Jahresgehalt gemäss § 6 Abs. 2 ausgerichtet an:
+<sup>1</sup> Es werden folgende jährliche Zulagen zum Jahreslohn gemäss § 6 Abs. 2 ausgerichtet an: \*
 
-- a) \* Kleinklassen- und Sonderschullehrpersonen sowie Logopädinnen und Logopäden: Fr. 3 417.–
+- a) \* Kleinklassen- und Sonderschullehrpersonen, Logopädinnen und Logopäden sowie Psychomotoriktherapeutinnen und -therapeuten: Fr. 3 417.–
 - b) \* Lehrpersonen, welche in einer drei- oder mehrklassigen Abteilung auf einer Schulstufe unterrichten, mit Ausnahme der Lehrpersonen der Grund- oder Basisstufe: Fr. 2 605.–
-- c) \* Kindergartenlehrpersonen, welche die Funktion der Klassenlehrperson ausüben: 2,4 % des aktuellen Bruttojahresgehalts.
+- c) \* …
 
 ###### § 18 \*
 
@@ -268,7 +276,7 @@ Die entsprechende Unterrichtszeit ist im Stundenplan einzutragen.
 
 ###### § 21<sup>bis</sup> \*
 
-<sup>1</sup> Lehrpersonen, welche am 31. Dezember 2007 aufgrund des bisherigen Lehrerbesoldungsgesetzes in eine höhere Gehaltsklasse und -stufe eingereiht sind, bleiben solange in der betreffenden Gehaltsklasse und -stufe, bis die Gehaltseinreihung nach neuem Gesetz höher ist.
+<sup>1</sup> Lehrpersonen, welche am 31. Dezember 2007 aufgrund des bisherigen Lehrerbesoldungsgesetzes in eine höhere Lohnklasse und -stufe eingereiht sind, bleiben solange in der betreffenden Lohnklasse und -stufe, bis die Lohneinreihung nach neuem Gesetz höher ist. \*
 
 # 5. Schlussbestimmung
 
@@ -356,6 +364,73 @@ GS 20, 739
 | 02.07.2015 | 01.08.2016 | § 6<sup>ter</sup> Abs. 4, d) | eingefügt | GS 2015/043 |
 | 02.07.2015 | 01.08.2016 | § 6<sup>ter</sup> Abs. 5 | geändert | GS 2015/043 |
 | 02.07.2015 | 01.08.2016 | § 17 Abs. 1, c) | eingefügt | GS 2015/043 |
+| 27.10.2022 | 01.01.2024 | Ingress | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6 Abs. 1, 1. | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6 Abs. 1, 1., a) | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6 Abs. 1, 1., b) | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6 Abs. 1, 5. | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6 Abs. 2 | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6 Abs. 2, A. | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6 Abs. 2, B. | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6 Abs. 2, B., a1) | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6 Abs. 2, C., c) | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6 Abs. 4, a) | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6 Abs. 4, c) | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6 Abs. 6 | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6 Abs. 7 | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6 Abs. 9 | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6<sup>ter</sup> Abs. 2 | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6<sup>ter</sup> Abs. 2, a) | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6<sup>ter</sup> Abs. 2, b) | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6<sup>ter</sup> Abs. 3, a) | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6<sup>ter</sup> Abs. 4 | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6<sup>ter</sup> Abs. 4, a) | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 6<sup>ter</sup> Abs. 4, d) | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, a) | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, b) | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, b), 1. | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, b), 2. | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, b), 3. | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, c) | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, c), 2. | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, c), 3. | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, c), 4. | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, c), 5. | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, c), 6. | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, d) | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, d), 2. | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, d), 3. | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, d), 4. | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, d), 5. | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, e) | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, e), 1. | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, e), 2. | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, e), 3. | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, e), 4. | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, e), 5. | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, e), 6. | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, e), 7. | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, f) | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, f), 1. | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, f), 2. | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, f), 3. | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, f), 4. | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, f), 5. | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, f), 6. | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 1, f), 7. | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 2 | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 7 Abs. 3 | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 8 Abs. 1 | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 8<sup>bis</sup> | eingefügt | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 10 Abs. 2, a) | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 10 Abs. 2, b) | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 10 Abs. 2, d) | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 10 Abs. 2, e) | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 10 Abs. 2, f) | eingefügt | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 17 Abs. 1 | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 17 Abs. 1, a) | geändert | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 17 Abs. 1, c) | aufgehoben | GS 2023/058 |
+| 27.10.2022 | 01.01.2024 | § 21<sup>bis</sup> Abs. 1 | geändert | GS 2023/058 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -365,6 +440,7 @@ GS 20, 739
 | Erlasstitel | 30.08.2007 | 01.01.2008 | geändert | GS 29, 373 |
 | Ingress | 02.04.2015 | 01.08.2016 | geändert | GS 2015/065 |
 | Ingress | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
+| Ingress | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
 | § 1 | 30.08.2007 | 01.01.2008 | totalrevidiert | GS 29, 373 |
 | § 1 Abs. 2 | 31.01.2008 | 01.01.2008 | aufgehoben | GS 29, 693 |
 | § 2 | 30.08.2007 | 01.01.2008 | totalrevidiert | GS 29, 373 |
@@ -378,43 +454,105 @@ GS 20, 739
 | § 5<sup>ter</sup> | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 373 |
 | Titel 2. | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
 | § 6 Abs. 1 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 267 |
+| § 6 Abs. 1, 1. | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 6 Abs. 1, 1., a) | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 6 Abs. 1, 1., b) | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 6 Abs. 1, 5. | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
 | § 6 Abs. 2 | 31.01.2008 | 01.01.2008 | geändert | GS 29, 693 |
 | § 6 Abs. 2 | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
+| § 6 Abs. 2 | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
 | § 6 Abs. 2, A. | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
+| § 6 Abs. 2, A. | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
 | § 6 Abs. 2, A., a) | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
 | § 6 Abs. 2, A., b) | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
 | § 6 Abs. 2, B. | 02.04.2015 | 01.08.2016 | geändert | GS 2015/065 |
+| § 6 Abs. 2, B. | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
 | § 6 Abs. 2, B., a) | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
 | § 6 Abs. 2, B., a1) | 02.04.2015 | 01.08.2016 | eingefügt | GS 2015/065 |
+| § 6 Abs. 2, B., a1) | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 6 Abs. 2, C., c) | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
 | § 6 Abs. 2, D., a) | 23.05.2013 | 01.08.2013 | geändert | GS 2013/046 |
 | § 6 Abs. 3 | 31.01.2008 | 01.01.2008 | aufgehoben | GS 29, 693 |
+| § 6 Abs. 4, a) | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 6 Abs. 4, c) | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
 | § 6 Abs. 5 | 31.01.2008 | 01.01.2008 | geändert | GS 29, 693 |
 | § 6 Abs. 6 | 01.09.1994 | 01.01.1995 | geändert | GS 24, 535 |
+| § 6 Abs. 6 | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
 | § 6 Abs. 7 | 31.01.2008 | 01.01.2008 | geändert | GS 29, 693 |
+| § 6 Abs. 7 | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
 | § 6 Abs. 8 | 01.09.1994 | 01.01.1995 | geändert | GS 24, 535 |
 | § 6 Abs. 9 | 31.01.2008 | 01.01.2008 | geändert | GS 29, 693 |
+| § 6 Abs. 9 | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
 | § 6<sup>bis</sup> | 31.01.2008 | 01.01.2008 | totalrevidiert | GS 29, 693 |
 | § 6<sup>ter</sup> | 31.01.2008 | 01.01.2008 | totalrevidiert | GS 29, 693 |
 | § 6<sup>ter</sup> Abs. 2 | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
+| § 6<sup>ter</sup> Abs. 2 | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
 | § 6<sup>ter</sup> Abs. 2, a) | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
+| § 6<sup>ter</sup> Abs. 2, a) | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
 | § 6<sup>ter</sup> Abs. 2, b) | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
+| § 6<sup>ter</sup> Abs. 2, b) | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
 | § 6<sup>ter</sup> Abs. 2, c) | 02.07.2015 | 01.08.2016 | aufgehoben | GS 2015/043 |
 | § 6<sup>ter</sup> Abs. 2, d) | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
 | § 6<sup>ter</sup> Abs. 2a | 02.04.2015 | 01.08.2016 | eingefügt | GS 2015/065 |
 | § 6<sup>ter</sup> Abs. 3 | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
 | § 6<sup>ter</sup> Abs. 3, a) | 02.07.2015 | 01.08.2016 | eingefügt | GS 2015/043 |
+| § 6<sup>ter</sup> Abs. 3, a) | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
 | § 6<sup>ter</sup> Abs. 3, b) | 02.07.2015 | 01.08.2016 | eingefügt | GS 2015/043 |
 | § 6<sup>ter</sup> Abs. 4 | 06.05.2010 | 01.08.2010 | geändert | GS 30, 531 |
 | § 6<sup>ter</sup> Abs. 4 | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
+| § 6<sup>ter</sup> Abs. 4 | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
 | § 6<sup>ter</sup> Abs. 4, a) | 02.07.2015 | 01.08.2016 | eingefügt | GS 2015/043 |
+| § 6<sup>ter</sup> Abs. 4, a) | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
 | § 6<sup>ter</sup> Abs. 4, b) | 02.07.2015 | 01.08.2016 | eingefügt | GS 2015/043 |
 | § 6<sup>ter</sup> Abs. 4, c) | 02.07.2015 | 01.08.2016 | eingefügt | GS 2015/043 |
 | § 6<sup>ter</sup> Abs. 4, d) | 02.07.2015 | 01.08.2016 | eingefügt | GS 2015/043 |
+| § 6<sup>ter</sup> Abs. 4, d) | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
 | § 6<sup>ter</sup> Abs. 5 | 02.07.2015 | 01.08.2016 | geändert | GS 2015/043 |
 | § 7 | 30.08.2007 | 01.01.2008 | totalrevidiert | GS 29, 373 |
+| § 7 Abs. 1, a) | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 7 Abs. 1, b) | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 7 Abs. 1, b), 1. | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 7 Abs. 1, b), 2. | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 7 Abs. 1, b), 3. | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 7 Abs. 1, c) | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 7 Abs. 1, c), 2. | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 7 Abs. 1, c), 3. | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 7 Abs. 1, c), 4. | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 7 Abs. 1, c), 5. | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 7 Abs. 1, c), 6. | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 7 Abs. 1, d) | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 7 Abs. 1, d), 2. | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 7 Abs. 1, d), 3. | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 7 Abs. 1, d), 4. | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 7 Abs. 1, d), 5. | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 7 Abs. 1, e) | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 7 Abs. 1, e), 1. | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 7 Abs. 1, e), 2. | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 7 Abs. 1, e), 3. | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 7 Abs. 1, e), 4. | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 7 Abs. 1, e), 5. | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 7 Abs. 1, e), 6. | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 7 Abs. 1, e), 7. | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 7 Abs. 1, f) | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 7 Abs. 1, f), 1. | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 7 Abs. 1, f), 2. | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 7 Abs. 1, f), 3. | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 7 Abs. 1, f), 4. | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 7 Abs. 1, f), 5. | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 7 Abs. 1, f), 6. | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 7 Abs. 1, f), 7. | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 7 Abs. 2 | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 7 Abs. 3 | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
 | § 8 | 30.08.2007 | 01.01.2008 | totalrevidiert | GS 29, 373 |
+| § 8 Abs. 1 | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 8<sup>bis</sup> | 27.10.2022 | 01.01.2024 | eingefügt | GS 2023/058 |
 | § 9 | 30.08.2007 | 01.01.2008 | totalrevidiert | GS 29, 373 |
 | § 10 | 30.08.2007 | 01.01.2008 | totalrevidiert | GS 29, 373 |
+| § 10 Abs. 2, a) | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 10 Abs. 2, b) | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
+| § 10 Abs. 2, d) | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 10 Abs. 2, e) | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
+| § 10 Abs. 2, f) | 27.10.2022 | 01.01.2024 | eingefügt | GS 2023/058 |
 | § 11 | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 373 |
 | § 12 | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 373 |
 | § 13 | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 373 |
@@ -422,13 +560,17 @@ GS 20, 739
 | § 15 | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 373 |
 | § 16 | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 373 |
 | § 17 | 01.09.1994 | 01.01.1995 | totalrevidiert | GS 24, 535 |
+| § 17 Abs. 1 | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
 | § 17 Abs. 1, a) | 17.12.1998 | 01.08.2000 | geändert | GS 26, 305 |
+| § 17 Abs. 1, a) | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
 | § 17 Abs. 1, b) | 02.04.2015 | 01.08.2016 | geändert | GS 2015/065 |
 | § 17 Abs. 1, c) | 02.07.2015 | 01.08.2016 | eingefügt | GS 2015/043 |
+| § 17 Abs. 1, c) | 27.10.2022 | 01.01.2024 | aufgehoben | GS 2023/058 |
 | § 18 | 31.01.2008 | 01.01.2008 | totalrevidiert | GS 29, 693 |
 | § 19 | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 373 |
 | § 20 | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 373 |
 | § 21<sup>bis</sup> | 31.01.2008 | 01.01.2008 | totalrevidiert | GS 29, 693 |
+| § 21<sup>bis</sup> Abs. 1 | 27.10.2022 | 01.01.2024 | geändert | GS 2023/058 |
 
 [^1]: BGS 111.1
 [^2]: BGS 154.21
