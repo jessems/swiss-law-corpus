@@ -4,8 +4,8 @@ sr: "235.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/487"
 title: "Ordinanza del 17 agosto 2016 concernente il sistema d'informazione E-VERA (Ordinanza E-VERA)"
 lang: "it"
-version: "2023-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20231201/it/xml/fedlex-data-admin-ch-eli-cc-2016-487-20231201-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2016-487-20240101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente il sistema d’informazione E-VERA
 
 (Ordinanza E-VERA)
 
-del 17 agosto 2016 (Stato 1° dicembre 2023)
+del 17 agosto 2016 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -169,11 +169,11 @@ I dati relativi a una persona vengono distrutti dopo cinque anni dalla registraz
 
 <sup>1</sup>
 
-La sicurezza informatica è retta:
+La sicurezza dei dati e delle informazioni è retta:[^22]
 
-- a.[^22] dall’ordinanza del 31 agosto 2022<sup>[^23]</sup> sulla protezione dei dati;
-- b.[^24] dall’ordinanza del 27 maggio 2020[^25] sui ciber-rischi;
-- c.[^26] ...
+- a.[^23] dall’ordinanza del 31 agosto 2022<sup>[^24]</sup> sulla protezione dei dati;
+- b.[^25] dall’ordinanza dell’8 novembre 2023[^26] sulla sicurezza delle informazioni;
+- c.[^27] ...
 
 <sup>2</sup> La DC emana un regolamento per il trattamento dei dati. Il regolamento contiene le misure organizzative e tecniche volte a garantire la sicurezza dei dati e il controllo del trattamento dei dati.
 
@@ -181,19 +181,19 @@ La sicurezza informatica è retta:
 
 <sup>1</sup> Gli accessi a E-VERA e il trattamento dei dati in E-VERA sono costantemente verbalizzati.
 
-<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^27]
+<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^28]
 
 # Sezione 5: Disposizioni finali
 
 ###### Art. 16 Abrogazione di un altro atto normativo
 
-L’ordinanza VERA del 7 giugno 2004[^28] è abrogata.
+L’ordinanza VERA del 7 giugno 2004[^29] è abrogata.
 
 ###### Art. 17 Modifica di altri atti normativi
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^29]
+...[^30]
 
 ###### Art. 18 Entrata in vigore
 
@@ -291,11 +291,12 @@ Allegato 2
 [^19]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^20]: Nuovo testo giusta il n. I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
 [^21]: RS 852.12
-[^22]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^23]: RS 235.11
-[^24]: Nuovo testo giusta l’all. n. 12 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^25]: RS 120.73
-[^26]: Abrogata dall’all. n. 12 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
-[^27]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^28]: [RU 2004 2997, 2007 6719 all. n. 4,2012 337 art. 19]
-[^29]: Le mod. possono essere consultate alla RU 2016 2933.
+[^22]: Nuovo testo giusta l’all. 2 n. II 12 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^23]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^24]: RS 235.11
+[^25]: Nuovo testo giusta l’all. 2 n. II 12 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^26]: RS 128.1
+[^27]: Abrogata dall’all. n. 12 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^28]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^29]: [RU 2004 2997, 2007 6719 all. n. 4,2012 337 art. 19]
+[^30]: Le mod. possono essere consultate alla RU 2016 2933.
