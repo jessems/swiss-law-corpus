@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordonnance du 16 mars 2007 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-159-20220101-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-159-20240101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>fixant les droits de douane préférentiels<br>en faveur des pays 
 
 (Ordonnance sur les préférences tarifaires)
 
-du 16 mars 2007 (Etat le 1<sup>er</sup> janvier 2022)
+du 16 mars 2007 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -37,13 +37,13 @@ Sont réputés pays en développement au sens de la présente ordonnance les pay
 
 <sup>2</sup> Ils ne sont octroyés que sur présentation des preuves de l’origine conformément aux dispositions de l’ordonnance du 30 mars 2011 relative aux règles d’origine[^3].
 
-<sup>3</sup> Les taux fixés dans l’annexe 1 de l’ordonnance du 1<sup>er</sup> mai 2019 sur la suspension temporaire des droits de douane sur les matières et matières intermédiaires textiles[^4] sont applicables aux matières et matières intermédiaires textiles énumérées dans cette même annexe.[^5]
+<sup>3</sup> …[^4]
 
-###### Art. 4[^6] Contingents tarifaires
+###### Art. 4[^5] Contingents tarifaires
 
-<sup>1</sup> Les marchandises dont le volume d’importation annuel à des conditions préférentielles est limité (contingents tarifaires) sont indiquées à l’annexe 2.[^7]
+<sup>1</sup> Les marchandises dont le volume d’importation annuel à des conditions préférentielles est limité (contingents tarifaires) sont indiquées à l’annexe 2.[^6]
 
-<sup>2</sup> En cas de pénurie sur le marché intérieur, le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^8] peut relever temporairement le contingent tarifaire pour les produits des numéros 1701.1300/1400 du tarif[^9], après avoir consulté les milieux concernés.
+<sup>2</sup> En cas de pénurie sur le marché intérieur, le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^7] peut relever temporairement le contingent tarifaire pour les produits des numéros 1701.1300/1400 du tarif[^8], après avoir consulté les milieux concernés.
 
 <sup>3</sup> Le DEFR peut baisser et relever le contingent tarifaire pour les produits du numéro du tarif 1701.9999, après avoir consulté les milieux concernés, si les prix intérieurs du sucre ne correspondent pas aux prix de marché pratiqués dans l’Union européenne.
 
@@ -53,13 +53,13 @@ Sont réputés pays en développement au sens de la présente ordonnance les pay
 
 <sup>6</sup> Le jour où le contingent tarifaire respectif arrive à épuisement, le solde est réparti proportionnellement entre les requérants dont les demandes sont arrivées le jour en question.
 
-<sup>7</sup> L’Office fédéral de la douane et de la sécurité des frontières[^10] publie périodiquement, par voie électronique, l’état d’épuisement des contingents tarifaires.
+<sup>7</sup> L’Office fédéral de la douane et de la sécurité des frontières[^9] publie périodiquement, par voie électronique, l’état d’épuisement des contingents tarifaires.
 
 ###### Art. 5 Exception des produits compétitifs à l’échelle internationale
 
 <sup>1</sup> Les préférences tarifaires peuvent être suspendues pour les marchandises des pays en développement plus avancés si leur octroi conduit ou risque de conduire à la mise à l’écart de marchandises provenant d’autres pays en développement.
 
-<sup>2</sup> La suspension des préférences tarifaires suppose que le pays visé soit compétitif dans le commerce international dans une section de la nomenclature figurant en annexe de la Convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises (SH)[^11] (nomenclature). Un pays est réputé compétitif dans le commerce international lorsque sa part aux exportations mondiales dans la section concernée dépasse 3,25 pour cent; la valeur moyenne des exportations pendant les trois dernières années est déterminante.
+<sup>2</sup> La suspension des préférences tarifaires suppose que le pays visé soit compétitif dans le commerce international dans une section de la nomenclature figurant en annexe de la Convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises (SH)[^10] (nomenclature). Un pays est réputé compétitif dans le commerce international lorsque sa part aux exportations mondiales dans la section concernée dépasse 3,25 pour cent; la valeur moyenne des exportations pendant les trois dernières années est déterminante.
 
 <sup>3</sup> Pour un même pays, les préférences tarifaires peuvent être suspendues pour les marchandises de plusieurs sections du SH.
 
@@ -73,7 +73,7 @@ Sont réputés pays en développement au sens de la présente ordonnance les pay
 
 ###### Art. 7 Coopération administrative
 
-<sup>1</sup> L’entraide administrative et la coopération administrative sont régies par les art. 38 à 45 de l’ordonnance du 30 mars 2011 relative aux règles d’origine[^12].
+<sup>1</sup> L’entraide administrative et la coopération administrative sont régies par les art. 38 à 45 de l’ordonnance du 30 mars 2011 relative aux règles d’origine[^11].
 
 <sup>2</sup> Le DEFR peut suspendre toutes les préférences tarifaires octroyées à un pays bénéficiaire si celui-ci n’accorde pas sa coopération administrative en matière de contrôle des preuves de l’origine et de lutte contre les pratiques frauduleuses.
 
@@ -85,13 +85,13 @@ Sont réputés pays en développement au sens de la présente ordonnance les pay
 
 <sup>3</sup> Si les préférences tarifaires sont suspendues en vertu de l’al. 1, les taux mentionnés à l’annexe 2 sont applicables, pendant la durée de la suspension, dans les lignes tarifaires concernées, à tous les pays auxquels des préférences particulières sont octroyées aux termes de l’art. 6.
 
-<sup>4</sup> Le Conseil fédéral présente un rapport à l’Assemblée fédérale sur les mesures prises au titre de l’al. 1. conformément à l’art. 10, al. 4, de la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures[^13].
+<sup>4</sup> Le Conseil fédéral présente un rapport à l’Assemblée fédérale sur les mesures prises au titre de l’al. 1. conformément à l’art. 10, al. 4, de la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures[^12].
 
 ###### Art. 9 Abrogation du droit en vigueur
 
-L’ordonnance du 29 janvier 1997 fixant les droits de douane préférentiels en faveur des pays en développement[^14] est abrogée.
+L’ordonnance du 29 janvier 1997 fixant les droits de douane préférentiels en faveur des pays en développement[^13] est abrogée.
 
-###### Art. 10[^15]
+###### Art. 10[^14]
 
 ###### Art. 11 Entrée en vigueur
 
@@ -103,11 +103,15 @@ Annexe 1
 
 # Liste des pays et des territoires en développement
 
-- Colonne A: Code ISO du pays
-- Colonne B: Nom du pays
-- Colonne C: Pays relevant du régime spécial en faveur des pays les moins avancés (art. 6, al. 1)
-- Colonne D: Pays qui ont adhéré à une initiative internationale de désendettement et qui ne sont pas encore désendettés (art. 6, al. 2)
-- Colonne E: Suspension de préférences tarifaires (art. 5, al. 4; art. 2, al. 1 de la loi du 9 oct. 1981 sur les préférences tarifaires)
+Colonne A: Code ISO du pays
+
+Colonne B: Nom du pays
+
+Colonne C: Pays relevant du régime spécial en faveur des pays les moins avancés (art. 6, al. 1)
+
+Colonne D: Pays qui ont adhéré à une initiative internationale de désendettement et qui ne sont pas encore désendettés (art. 6, al. 2)
+
+Colonne E: Suspension de préférences tarifaires (art. 5, al. 4; art. 2, al. 1 de la loi du 9 oct. 1981 sur les préférences tarifaires)
 
 | A | B | C | D | E |
 |---|---|---|---|---|
@@ -164,7 +168,7 @@ Annexe 1
 | KI | Kiribati | X |  |  |
 | KM | Comores | X | X |  |
 | KN | Saint-Kitts-et-Nevis |  |  |  |
-| KP | République populaire démocratique de Corée |  |  | Les droits de douane préférentiels des chap. 50 à 64 du tarif des douanes suisses (matières textiles et ouvrages en ces matières, chaussures) ainsi que des numéros 9405.9912 (abat-jour) et ex 9619.0000 (serviettes et tampons hygiéniques, couches, langes et articles similaires, en matières textiles) ne sont pas applicables aux marchandises originaires de ce pays ou territoire, à l’exclusion des marchandises des numéros ex 5007.2010 (tissus de pongée, habutaï, honan, shantung, corah et tissus similaires d’Extrême-Orient, de soie pure, non mélangés de bourre de soie, de déchets de bourre de soie ou d’autres textiles), 5101.1100/1900, 5307.2000, 5310.1000/9000, 5607.9020, ex 5608.9000 (produits en jute et en coco), 5701.1000/5703.9000, 5705.0000, 5805.0000, 6305.1000, ex 6305.9000 (produits en coco). |
+| KP | République populaire démocratique de Corée |  |  |  |
 | KZ | Kazakhstan |  |  |  |
 | LA | Laos | X |  |  |
 | LC | Sainte-Lucie |  |  |  |
@@ -237,7 +241,7 @@ Annexe 2
 
 # Liste des préférences tarifaires
 
-| N° du tarif<sup>[^16]</sup> |  | Taux préférentiel |  | Contingents tarifaires; dispositions particulières |
+| N° du tarif<sup>[^15]</sup> |  | Taux préférentiel |  | Contingents tarifaires; dispositions particulières |
 |---|---|---|---|---|
 |  | applicable | taux normal moins |  |  |
 |  | Fr./pièce | Fr./pièce |  |  |
@@ -343,7 +347,7 @@ Annexe 2
 | 69 20 | exempt |  |  |  |
 | 0402.21 11 |  | 25.— |  |  |
 | 91 10 |  | 5.— |  |  |
-| 0403.20 91/20 99 | em[^17] |  |  |  |
+| 0403.20 91/20 99 | em[^16] |  |  |  |
 | 90 31, 90 41 | em |  |  |  |
 | 90 49, 90 61 | em |  |  |  |
 | 90 72/90 79 | em |  |  |  |
@@ -753,77 +757,9 @@ Annexe 2
 | 19 90 | exempt |  |  |  |
 | 91 90 | 7.30 |  |  |  |
 | 92 00/99 00 | exempt |  |  |  |
-| 2501.00 10/ 2706.0000 | exempt |  |  |  |
-| 2708.1000 | exempt |  |  |  |
-| 2712.1000/ 2853.9000 | exempt |  |  |  |
-| 2903.1100/ 2904.9090 | exempt |  |  |  |
-| 2905.11 90, 12 90 | exempt |  |  |  |
-| 13 00, 14 90 | exempt |  |  |  |
-| 16 90, 17 00 | exempt |  |  |  |
-| 19 80, 22 99 | exempt |  |  |  |
-| 29 99/42 00 | exempt |  |  |  |
-| 43 00 | em |  |  |  |
-| 44 00/59 90 | exempt |  |  |  |
-| 2906.11 90/ 2908.99 80 | exempt |  |  |  |
-| 2909.11 00, 19 99 | exempt |  |  |  |
-| 20 99, 30 99 | exempt |  |  |  |
-| 41 00, 43 90 | exempt |  |  |  |
-| 44 80, 49 99 | exempt |  |  |  |
-| 50 99, 60 90 | exempt |  |  |  |
-| 2910.1000/ 3403.11 00 | exempt |  |  |  |
-| 3403.91 00 | exempt |  |  |  |
-| 3404.20 00/ 3407.00 00 | exempt |  |  |  |
-| 3503.0000/ 3504.00 00 | exempt |  |  |  |
-| 3506.10 00/91 80 | exempt |  |  |  |
-| 99 10 |  | 6.— |  |  |
-| 99 90 | exempt |  |  |  |
-| 3507.1010/ |  |  |  |  |
-| 3603.10 00/60 00 | exempt |  |  |  |
-| 3604.10 00/90 00 | exempt |  |  |  |
-| 3605.00 00/ |  |  |  |  |
-| 3808.99 00 | exempt |  |  |  |
-| 3809.10 90/ |  |  |  |  |
-| 3811.29 00 | exempt |  |  |  |
-| 3811.90 90/ |  |  |  |  |
-| 3813.00 00 | exempt |  |  |  |
-| 3814.00 90/ |  |  |  |  |
-| 3816.00 00 | exempt |  |  |  |
-| 3817.00 90/ |  |  |  |  |
-| 3822.90 00 | exempt |  |  |  |
-| 3823.11 90 |  | 1.— |  |  |
-| 12 90/13 00 | exempt |  |  |  |
-| 19 90/70 00 | exempt |  |  |  |
+| 3506.99 10 |  | 6.— |  |  |
 | 3824.10 10 |  | 1.50 |  |  |
-| 19 90/99 19 | exempt |  |  |  |
 | 99 91 |  | 2.— |  |  |
-| 99 99 | exempt |  |  |  |
-| 3825.10 00/69 00 | exempt |  |  |  |
-| 90 90 | exempt |  |  |  |
-| 3826.00 90/ 3827.90 00 | exempt |  |  |  |
-| 3901.10 00/ 4911.99 90 | exempt |  |  |  |
-| 5004.00 10/ 5007.90 30 |  | 50 % |  |  |
-| 5104.00 00/ 5109.90 00 |  | 50 % |  |  |
-| 5110.00 10/00 90 | exempt |  |  |  |
-| 5111.11 00/ 5112.90 90 |  | 50 % |  |  |
-| 5113.00 00 | exempt |  |  |  |
-| 5204.11 00/ 5212.25 00 |  | 50 % |  |  |
-| 5306.10 10/ 5311.00 00 | exempt |  |  |  |
-| 5401.10 00/ 5606.00 90 |  | 50 % |  |  |
-| 5607.21 00/29 00 | exempt |  |  |  |
-| 41 00/50 00 |  | 50 % |  |  |
-| 90 10/90 20 | exempt |  |  |  |
-| 5607.90 80/ 5608.19 00 |  | 50 % |  |  |
-| 5608.90 00 | exempt |  |  |  |
-| 5609.00 00/ 5702.10 00 |  | 50 % |  |  |
-| 5702.20 00 | exempt |  |  |  |
-| 5702.31 00/ 5704.90 00 |  | 50 % |  |  |
-| 5705.00 00 | exempt |  |  |  |
-| 5801.10 00/ 6304.99 90 |  | 50 % |  |  |
-| 6305.10 00 | exempt |  |  |  |
-| 6305.20 00/ 6309.00 00 |  | 50 % |  |  |
-| 6401.10 00/ 6507.00 00 | exempt |  |  |  |
-| 6601.10 00/99 00 | exempt |  |  |  |
-| 6602.00 00/ 9706.90 00 | exempt |  |  |  |
 
 Annexe 2a
 
@@ -854,17 +790,16 @@ numéros de tarif 1701.1100/9999 (sucres de canne ou de betterave et saccharose 
 [^1]: RS 632.91
 [^2]: RS 632.10
 [^3]: RS 946.39. Le renvoi a été adapté en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^4]: RS 632.102.1
-[^5]: Introduit par l’annexe 2 ch. 1 de l’O du 18 nov. 2015 sur la réduction temporaire des droits de douane sur les textiles (RO 2015 4935). Nouvelle teneur selon l’annexe 2 ch. II 2 de l’O du 1er mai 2019 sur la suspension temporaire des droits de douane sur les matières et matières intermédiaires textiles, en vigueur du 1er juil. 2019 au 31 déc. 2023 (RO 2019 1611).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 7053).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1149).
-[^8]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^9]: Nouveaux numéros selon le ch. 11 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
-[^10]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RO 2015 3989), avec effet au 1er janv. 2022.
-[^11]: RS 0.632.11
-[^12]: RS 946.39. Le renvoi a été adapté en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^13]: RS 946.201
-[^14]: [RO 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 ch. III 2, 2004 1427 4707, 2005 581 2291, 2006 797 867 annexe ch. 4 2995 annexe 4 ch. II 9 5751]
-[^15]: Abrogé par le ch. 11 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des douanes, avec effet au 1er janv. 2012 (RO 2011 3331).
-[^16]: RS 632.10 annexe
-[^17]: élément mobile
+[^4]: Introduit par l’annexe 2 ch. 1 de l’O du 18 nov. 2015 sur la réduction temporaire des droits de douane sur les textiles (RO 2015 4935). Abrogé par l’annexe 2 ch. II 6 de l’O du 15 fév. 2023 modifiant le tarif des douanes, avec effet au 1er janv. 2024 (RO 2023 86).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 7053).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1149).
+[^7]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: Nouveaux numéros selon le ch. 11 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
+[^9]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RO 2015 3989), avec effet au 1er janv. 2022.
+[^10]: RS 0.632.11
+[^11]: RS 946.39. Le renvoi a été adapté en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^12]: RS 946.201
+[^13]: [RO 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 ch. III 2, 2004 1427 4707, 2005 581 2291, 2006 797 867 annexe ch. 4 2995 annexe 4 ch. II 9 5751]
+[^14]: Abrogé par le ch. 11 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des douanes, avec effet au 1er janv. 2012 (RO 2011 3331).
+[^15]: RS 632.10 annexe
+[^16]: élément mobile
