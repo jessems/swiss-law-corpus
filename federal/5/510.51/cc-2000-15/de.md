@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/15"
 title: "Verordnung vom 13. Dezember 1999 über das Plangenehmigungsverfahren für militärische Bauten und Anlagen (Militärische Plangenehmigungsverordnung, MPV)"
 short: "MPV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/15/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2000-15-20210101-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/15/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2000-15-20240101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Plangenehmigungsverfahren für militärische<br>Bauten u
 
 (Militärische Plangenehmigungsverordnung, MPV)
 
-vom 13. Dezember 1999 (Stand am 1. Januar 2021)
+vom 13. Dezember 1999 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -319,21 +319,23 @@ Die Genehmigungsbehörde kann mit der Plangenehmigung Ausnahmen gewähren, wenn:
 
 Nachträgliche Projektanpassungen sind der Genehmigungsbehörde anzuzeigen. Bei wesentlichen Anpassungen ordnet sie ein neues Plangenehmigungsverfahren an.
 
-###### Art. 32a[^28] Nachführung der amtlichen Vermessung[^29]
+###### Art. 32a[^28] Meldungen an die kantonale Vermessungsaufsicht
 
-Die zuständige Stelle des VBS orientiert die für die Aufsicht über die amtliche Vermessung zuständige kantonale Stelle innert 30 Tagen nach Abschluss der Bauarbeiten über Veränderungen, die eine Nachführung der amtlichen Vermessung notwendig machen.
+<sup>1</sup> Die Genehmigungsbehörde informiert die kantonale Vermessungsaufsicht über die Eröffnung eines Plangenehmigungsverfahrens.
+
+<sup>2</sup> Die Bauherrschaft informiert die kantonale Vermessungsaufsicht innert 20 Tagen nach Abschluss der Bauarbeiten über Änderungen ihrer Bauten und Anlagen, die eine Nachführung der amtlichen Vermessung notwendig machen.
 
 # 6. Kapitel: Schlussbestimmungen
 
 ###### Art. 33 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 25. September 1995[^30] über das Bewilligungsverfahren für militärische Bauten und Anlagen wird aufgehoben.
+Die Verordnung vom 25. September 1995[^29] über das Bewilligungsverfahren für militärische Bauten und Anlagen wird aufgehoben.
 
 ###### Art. 34 Übergangsbestimmung
 
 Auf Abschnitte von Verfahren, die beim Inkrafttreten dieser Verordnung hängig sind, findet das neue Recht Anwendung, wenn diese Verfahrensabschnitte nach altem Recht notwendig sind, aber noch nicht begonnen haben.
 
-###### Art. 34a[^31] Übergangsbestimmung zur Änderung vom 19. August 2020
+###### Art. 34a[^30] Übergangsbestimmung zur Änderung vom 19. August 2020
 
 Enteignungsverfahren, die vor dem Inkrafttreten dieser Änderung eingeleitet und bei Inkrafttreten noch hängig sind, werden nach bisherigem Recht zu Ende geführt.
 
@@ -368,7 +370,6 @@ Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 [^25]: Aufgehoben durch Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, mit Wirkung seit 1. Jan. 2021 (AS 2020 3995).
 [^26]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
 [^27]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
-[^28]: Eingefügt gemäss Anhang Ziff. 2 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
-[^29]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
-[^30]: [AS 1995 4784]
-[^31]: Eingefügt durch Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^28]: Eingefügt gemäss Anhang Ziff. 2 der V vom 21. Mai 2008 (AS 2008 2745). Fassung gemäss Anhang Ziff. 4 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^29]: [AS 1995 4784]
+[^30]: Eingefügt durch Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/15"
 title: "Ordonnance du 13 décembre 1999 concernant la procédure d'approbation des plans de constructions militaires (Ordonnance concernant l'approbation des plans de constructions militaires, OAPCM)"
 short: "OAPCM"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/15/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-15-20210101-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/15/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-15-20240101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant la procédure d’approbation des plans de construction
 
 (Ordonnance concernant l’approbation des plans de constructions militaires, OAPCM)
 
-du 13 décembre 1999 (Etat le 1<sup>er</sup> janvier 2021)
+du 13 décembre 1999 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -241,7 +241,7 @@ L’autorité d’approbation soumet au requérant les prises de position, les o
 
 # Chapitre 4[^21] Procédure d’expropriation
 
-# Section 1 Procédure combinée d’expropriation
+## Section 1 Procédure combinée d’expropriation
 
 ###### Art. 23
 
@@ -319,21 +319,23 @@ L’autorité d’approbation peut accorder des dérogations avec l’approbatio
 
 Les adaptations ultérieures du projet doivent être soumises à l’autorité d’approbation. En cas de modifications importantes, celle-ci ordonne une nouvelle procédure d’approbation des plans.
 
-###### Art. 32a[^28] Mise à jour de la mensuration officielle[^29]
+###### Art. 32a[^28] Annonces au service cantonal du cadastre
 
-Le service compétent du DDPS informe dans un délai de 30 jours après la fin des travaux de construction le service cantonal chargé de la surveillance de la mensuration officielle de toute modification rendant nécessaire une mise à jour de la mensuration officielle.
+<sup>1</sup> L’autorité d’approbation informe le service cantonal du cadastre de l’ouverture d’une procédure d’approbation des plans.
+
+<sup>2</sup> Le maître d’ouvrage informe le service cantonal du cadastre, dans un délai de 20 jours après la fin des travaux de construction, de toute modification de ses constructions et installations rendant nécessaire une mise à jour de la mensuration officielle.
 
 # Chapitre 6 Dispositions finales
 
 ###### Art. 33 Abrogation du droit en vigueur
 
-L’ordonnance du 25 septembre 1995 concernant la procédure d’octroi des permis de construire militaires[^30] est abrogée.
+L’ordonnance du 25 septembre 1995 concernant la procédure d’octroi des permis de construire militaires[^29] est abrogée.
 
 ###### Art. 34 Disposition transitoire
 
 Le nouveau droit est applicable aux phases des procédures en cours lors de l’entrée en vigueur de la présente ordonnance si lesdites phases sont, selon l’ancien droit, encore nécessaires bien que n’ayant pas encore débuté.
 
-###### Art. 34a[^31] Disposition transitoire de la modification du 19 août 2020
+###### Art. 34a[^30] Disposition transitoire de la modification du 19 août 2020
 
 Les procédures d’expropriation ouvertes avant l’entrée en vigueur de la présente modification et qui sont encore pendantes à l’entrée en vigueur sont régies par l’ancien droit.
 
@@ -368,7 +370,6 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2000.
 [^25]: Abrogée par le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, avec effet au 1er janv. 2021 (RO 2020 3995).
 [^26]: Nouvelle teneur selon le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
 [^27]: Nouvelle teneur selon le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
-[^28]: Introduit par l’annexe ch. 2 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^29]: Nouvelle teneur selon le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
-[^30]: [RO 1995 4784]
-[^31]: Introduit par le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^28]: Introduit par l’annexe ch. 2 de l’O du 21 mai 2008 (RO 2008 2745). Nouvelle teneur selon l’annexe ch. 4 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^29]: [RO 1995 4784]
+[^30]: Introduit par le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
