@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.5"
 title: "Randdatenverordnung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/134590/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/253855/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24147"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les données secondaires de communication (ODSC)
-du 20.11.2019 (état au 01.01.2020)
+du 20.11.2019 (état au 01.01.2024)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 12e, alinéa 1 de la loi sur le personnel du 16 septembre 2004
@@ -42,8 +42,7 @@ autorité responsable, l’autorité qui est responsable de la protection des
 données.
 
 2 Droits d’accès, conservation et destruction
-Art. 2
-Droits d'accès aux données
+Art. 2 Droits d'accès aux données
 1
 Seuls ont droit d'accéder aux données administrées
 a
@@ -68,13 +67,11 @@ en a confié le mandat ou a donné son accord.
 2
 L’accès aux données non administrées est exclusivement réservé à l’autorité
 qui utilise les appareils sur lesquels ces données sont enregistrées.
-Art. 3
-Conservation sécurisée des données
+Art. 3 Conservation sécurisée des données
 1
 Les données doivent être conservées de manière sécurisée conformément
 aux prescriptions SIPD.
-Art. 4
-Durée de conservation et destruction des données administrées
+Art. 4 Durée de conservation et destruction des données administrées
 1
 Pour autant que les finalités de l’évaluation l'exigent, les données administrées peuvent être conservées comme suit:
 a
@@ -94,11 +91,9 @@ Elles doivent être détruites au plus tard trois mois après la fin de l’éva
 ou après le terme du délai de conservation prévu à l’alinéa 1.
 3
 
-Dans des cas particuliers, le Conseil-exécutif peut décider de prolonger la durée de conservation de certaines catégories de données résultant de l'utilisation de l'infrastructure électronique (al. 1, lit. b) pour assurer la sécurité des informations et des prestations. La Direction de la magistrature peut prendre
-cette décision pour des données qui sont traitées à l'aide des applications spécialisées des autorités judiciaires et du Ministère public.
-Art. 5
-
-Durée de conservation et destruction des données non administrées
+Dans des cas particuliers, le Conseil-exécutif peut décider de prolonger la durée de conservation de certaines catégories de données résultant de l'utilisation de l'infrastructure électronique (al. 1, lit. b) pour assurer la sécurité des informations et des prestations. La Direction administrative de la magistrature
+peut prendre cette décision pour des données qui sont traitées à l'aide des applications spécialisées des autorités judiciaires et du Ministère public. *
+Art. 5 Durée de conservation et destruction des données non administrées
 1
 La durée de conservation des données non administrées dépend de la capacité de stockage de l'appareil considéré, à moins qu'il ne soit techniquement
 possible de les détruire rapidement et automatiquement après leur utilisation.
@@ -111,9 +106,7 @@ possible de les détruire rapidement et automatiquement après leur utilisation.
 
 L’autorité désignée à l’article 2, alinéa 2 doit détruire les données non administrées de manière irréversible au plus tard lorsque l'appareil sur lequel elles
 sont enregistrées est cédé ou éliminé.
-Art. 6
-
-Responsabilité de la conservation et de la destruction des données
+Art. 6 Responsabilité de la conservation et de la destruction des données
 1
 La responsabilité de la conservation sécurisée des données et de leur destruction dans les délais incombe,
 a
@@ -123,8 +116,7 @@ pour les données administrées, à l’autorité responsable et, sur mandat de
 celle-ci ou avec son accord, à l’exploitant du système et aux services désignés dans un concept SIPD;
 pour les données non administrées, à l’autorité désignée à l’article 2, alinéa 2.
 
-Art. 7
-Traitement lié à des travaux techniques
+Art. 7 Traitement lié à des travaux techniques
 1
 Les personnes chargées de travaux techniques tels que la maintenance et la
 gestion de l'infrastructure électronique ne peuvent traiter les données que si
@@ -134,9 +126,7 @@ l'accomplissement de ces travaux l'exige.
 La sécurité de l’information doit être garantie.
 
 3 Conditions régissant les évaluations
-Art. 8
-
-Evaluations ne se rapportant pas aux personnes (art. 12d, al. 1
+Art. 8 Evaluations ne se rapportant pas aux personnes (art. 12d, al. 1
 LPers)
 1
 L’autorité responsable et, sur mandat de celle-ci ou avec son accord, l’exploitant du système et les services désignés dans un concept SIPD peuvent, dans
@@ -155,10 +145,8 @@ Ces évaluations peuvent être effectuées sans limite de temps ni de contenu.
 
 4
 
-Art. 9
-
-Evaluations non nominales se rapportant aux personnes (art. 12d,
-al. 2 LPers)
+Art. 9 Evaluations non nominales se rapportant aux personnes (art. 12d, al.
+2 LPers)
 1
 L’autorité responsable et, sur mandat de celle-ci ou avec son accord, l’exploitant du système et les services désignés dans un concept SIPD peuvent, dans
 les buts prévus par la loi, procéder de leur propre chef, par sondage, à des
@@ -167,11 +155,8 @@ les buts prévus par la loi, procéder de leur propre chef, par sondage, à des
 
 L’autorité désignée à l’article 2, alinéa 2, peut, dans les buts prévus par la loi,
 procéder elle-même ou charger des tiers de procéder, par sondage, à des évaluations non nominales se rapportant aux personnes de données non administrées.
-Art. 10
-
-Mandats d'évaluations nominales se rapportant aux personnes en
-cas d'utilisation abusive soupçonnée ou avérée (art. 12d, al. 3, lit.
-a LPers)
+Art. 10 Mandats d'évaluations nominales se rapportant aux personnes en
+cas d'utilisation abusive soupçonnée ou avérée (art. 12d, al. 3, lit. a LPers)
 1
 En cas de soupçon d’utilisation abusive ou d'abus avéré, l’autorité pour laquelle travaille l'utilisateur ou l’utilisatrice de l'infrastructure électronique procède elle-même ou charge des tiers de procéder à l'évaluation nominale se
 rapportant à cette personne de données administrées ou non administrées.
@@ -181,10 +166,8 @@ Il y a abus lorsque l'utilisation de l'infrastructure électronique enfreint les
 3
 
 Si la personne concernée ne consent pas à l’évaluation, la direction de l’autorité doit l’autoriser.
-Art. 11
-
-Déroulement des évaluations nominales se rapportant aux personnes en cas d'utilisation abusive soupçonnée ou avérée (art.
-12d, al. 3, lit. a LPers)
+Art. 11 Déroulement des évaluations nominales se rapportant aux personnes
+en cas d'utilisation abusive soupçonnée ou avérée (art. 12d, al. 3, lit. a LPers)
 1
 L’autorité chargée de l’évaluation nominale se rapportant à une personne vérifie au préalable
 a
@@ -205,10 +188,9 @@ l'avis du Bureau cantonal pour la surveillance de la protection des données.
 3
 
 L'évaluation nominale se rapportant à une personne de données non administrées ne peut avoir lieu que dans les délais fixés à l’article 4, alinéa 1, si la personne concernée ne consent pas à l'évaluation.
-Art. 12
-
-Evaluations nominales se rapportant aux personnes visant à analyser et remédier à des pannes et à prévenir des menaces
-concrètes (art. 12d, al. 3, lit. b LPers)
+Art. 12 Evaluations nominales se rapportant aux personnes visant à analyser
+et remédier à des pannes et à prévenir des menaces concrètes (art. 12d, al. 3,
+lit. b LPers)
 1
 L’autorité responsable, l’exploitant du système et les services désignés dans
 un concept SIPD peuvent procéder de leur propre chef à une évaluation nominale se rapportant aux personnes de données administrées afin d’analyser et
@@ -226,11 +208,8 @@ si l'infrastructure électronique ou les données risquent d'être endommagées 
 3
 L’autorité désignée à l’article 2, alinéa 2 peut, aux mêmes conditions, procéder elle-même ou charger des tiers de procéder à une évaluation nominale se
 rapportant aux personnes de données non administrées.
-Art. 13
-
-Evaluations nominales se rapportant aux personnes concernant
-les prestations et le temps de travail individuel (art. 12d, al. 3, lit. c
-à e LPers)
+Art. 13 Evaluations nominales se rapportant aux personnes concernant les
+prestations et le temps de travail individuel (art. 12d, al. 3, lit. c à e LPers)
 1
 L’autorité responsable peut procéder elle-même ou charger des tiers de procéder à une évaluation nominale se rapportant aux personnes de données administrées, notamment
 a
@@ -243,8 +222,7 @@ facturer ou
 pour contrôler le temps de travail des utilisateurs et des utilisatrices qui
 travaillent pour elle.
 
-Art. 14
-Absence de droit des utilisateurs et utilisatrices à une évaluation
+Art. 14 Absence de droit des utilisateurs et utilisatrices à une évaluation
 1
 Les utilisateurs et les utilisatrices de l'infrastructure électronique du canton
 n'ont aucun droit à une évaluation de leurs données personnelles au sens de la
@@ -255,8 +233,7 @@ présente ordonnance.
 6
 
 4 Résultats des évaluations
-Art. 15
-Information sur les résultats des évaluations
+Art. 15 Information sur les résultats des évaluations
 1
 Le service chargé de l’évaluation en présente les résultats à l’autorité qui en a
 donné le mandat.
@@ -264,21 +241,18 @@ donné le mandat.
 
 En cas d’évaluation nominale se rapportant à une personne pour utilisation
 abusive soupçonnée ou avérée, l'autorité qui a donné le mandat informe la personne concernée des résultats.
-Art. 16
-Conservation et destruction des résultats des évaluations
+Art. 16 Conservation et destruction des résultats des évaluations
 1
 Le service chargé de l’évaluation conserve de manière sécurisée les résultats
 et les données copiées aux fins de l’évaluation conformément aux prescriptions
 SIPD et les détruit au plus tard après une année.
 
 5 Dispositions transitoires et dispositions finales
-Art. 17
-Disposition transitoire
+Art. 17 Disposition transitoire
 1
 Les systèmes TIC qui ne permettent pas de mettre en œuvre la présente ordonnance doivent être modifiés dans un délai de cinq ans à compter de son
 entrée en vigueur.
-Art. 18
-Modification d'actes législatifs
+Art. 18 Modification d'actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 a
@@ -287,20 +261,20 @@ c
 d
 e
 
-1)
 2)
 3)
 4)
 5)
+6)
 
 ordonnance exploratoire du 21 novembre 2018 sur l'annonce électronique
-des déménagements (OE eDéménagement)1),
+des déménagements (OE eDéménagement)2),
 ordonnance du 24 janvier 2018 sur les technologies de l’information et de
-la communication de l’administration cantonale (OTIC)2),
+la communication de l’administration cantonale (OTIC)3),
 ordonnance du 12 mars 2008 sur l'harmonisation des registres officiels
-(OReg)3),
-ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction des finances (OO FIN)4),
-ordonnance du 18 mai 2005 sur le personnel (OPers) 5).
+(OReg)4),
+ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction des finances (OO FIN)5),
+ordonnance du 18 mai 2005 sur le personnel (OPers)6).
 
 RSB 122.162
 RSB 152.042
@@ -312,8 +286,7 @@ RSB 153.011.1
 
 153.011.5
 
-Art. 19
-Entrée en vigueur
+Art. 19 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2020.
 
@@ -330,9 +303,11 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 20.11.2019
+25.10.2023
 
 Entrée en vigueur
 01.01.2020
+01.01.2024
 
 Elément
 
@@ -341,10 +316,13 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 4 al. 3
 
 première version
+modifié
 
 19-080
+23-068
 
 9
 
@@ -356,16 +334,21 @@ Elément
 Décision
 
 Texte législatif
+Art. 4 al. 3
 
 20.11.2019
+25.10.2023
 
 Entrée en vigueur
 01.01.2020
+01.01.2024
 
 Modification
 
 Référence ROB
 
 première version
+modifié
 
 19-080
+23-068
