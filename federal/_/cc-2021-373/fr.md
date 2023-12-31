@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/373"
 title: "Loi fédérale du 19 juin 2020 sur les prestations transitoires pour les chômeurs âgés (LPtra)"
 short: "LPtra"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/373/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-373-20230101-fr-xml-8.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/373/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-373-20240101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale<br>sur les prestations transitoires pour les chômeurs âgés
 
 (LPtra)
 
-du 19 juin 2020 (État le 1<sup>er</sup> janvier 2023)
+du 19 juin 2020 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -41,8 +41,8 @@ La présente loi vise à améliorer la protection sociale des personnes, âgées
 
 Les personnes âgées de 60 ans ou plus qui sont arrivées en fin de droit dans l’assurance-chômage ont droit à des prestations transitoires destinées à couvrir leurs besoins vitaux jusqu’au moment où elles:
 
-- a. atteignent l’âge ordinaire de la retraite dans l’assurance-vieillesse et survivants (AVS), ou
-- b. ont droit au plus tôt au versement anticipé de la rente de vieillesse, s’il est prévisible qu’elles auront droit à des prestations complémentaires au sens de la loi du 6 octobre 2006 sur les prestations complémentaires (LPC)[^4] à l’âge ordinaire de la retraite.
+- a. atteignent l’âge de référence au sens de l’art. 21, al. 1, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^4], ou
+- b. ont droit au plus tôt au versement anticipé de la rente de vieillesse, s’il est prévisible qu’elles auront droit à des prestations complémentaires au sens de la loi du 6 octobre 2006 sur les prestations complémentaires (LPC)[^5] à l’âge de référence.[^6]
 
 <sup>2</sup> Une personne est arrivée en fin de droit lorsqu’elle a épuisé son droit aux indemnités de l’assurance-chômage ou lorsque son droit aux indemnités de l’assurance-chômage s’est éteint à l’expiration du délai-cadre d’indemnisation et qu’elle n’a pas pu ouvrir un nouveau délai-cadre d’indemnisation.
 
@@ -57,7 +57,7 @@ Les prestations transitoires se composent:
 - a. de la prestation transitoire annuelle;
 - b. du remboursement des frais de maladie et d’invalidité.
 
-<sup>2</sup> La prestation transitoire annuelle est une prestation en espèces (art. 15 LPGA[^5]); le remboursement des frais de maladie et d’invalidité est une prestation en nature (art. 14 LPGA).
+<sup>2</sup> La prestation transitoire annuelle est une prestation en espèces (art. 15 LPGA[^7]); le remboursement des frais de maladie et d’invalidité est une prestation en nature (art. 14 LPGA).
 
 # Section 3 Conditions d’octroi des prestations transitoires
 
@@ -65,29 +65,29 @@ Les prestations transitoires se composent:
 
 <sup>1</sup>
 
-Ont droit aux prestations transitoires les personnes ayant leur domicile et leur résidence habituelle en Suisse (art. 13 LPGA[^6]):
+Ont droit aux prestations transitoires les personnes ayant leur domicile et leur résidence habituelle en Suisse (art. 13 LPGA[^8]):
 
 - a. qui sont arrivées en fin de droit dans l’assurance-chômage au plus tôt pendant le mois au cours duquel elles ont atteint l’âge de 60 ans;
-- b. qui ont été assurées à l’AVS pendant au moins 20 ans, dont au moins cinq ans après 50 ans, et ont réalisé un revenu annuel provenant d’une activité lucrative qui atteint au moins 75 % du montant maximal de la rente de vieillesse prévu à l’art. 34, al. 3 et 5, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^7], ou qui peuvent faire valoir des bonifications pour tâches d’assistance et tâches éducatives correspondantes selon la LAVS, et
-- c. qui disposent d’une fortune nette inférieure à la moitié des seuils fixés à l’art. 9*a* LPC[^8].
+- b. qui ont été assurées à l’AVS pendant au moins 20 ans, dont au moins cinq ans après 50 ans, et ont réalisé un revenu annuel provenant d’une activité lucrative qui atteint au moins 75 % du montant maximal de la rente de vieillesse prévu à l’art. 34, al. 3 et 5, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^9], ou qui peuvent faire valoir des bonifications pour tâches d’assistance et tâches éducatives correspondantes selon la LAVS, et
+- c. qui disposent d’une fortune nette inférieure à la moitié des seuils fixés à l’art. 9*a* LPC[^10].
 
 <sup>2</sup>
 
 Font notamment partie de la fortune nette:
 
-- a. les prestations réglementaires de la prévoyance professionnelle rachetées pendant le maintien de l’assurance visé aux art. 47 et 47*a* de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^9];
+- a. les prestations réglementaires de la prévoyance professionnelle rachetées pendant le maintien de l’assurance visé aux art. 47 et 47*a* de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^11];
 - b. le remboursement de montants perçus de manière anticipée par l’ayant droit pour acquérir un logement lui servant d’habitation et l’amortissement d’hypothèques effectués durant les trois années précédant la fin du droit au chômage;
 - c. les avoirs de la prévoyance professionnelle dans la mesure où ils dépassent le montant défini par le Conseil fédéral.
 
 <sup>3</sup> N’ont pas droit aux prestations transitoires les personnes qui ont droit à une rente de l’assurance-invalidité ou qui perçoivent la rente de vieillesse de manière anticipée en vertu de l’art. 40 LAVS.
 
-<sup>4</sup> Le Conseil fédéral règle le droit aux prestations transitoires des personnes libérées des conditions relatives à la période de cotisation en vertu de l’art. 14 de la loi du 25 juin 1982 sur l’assurance-chômage (LACI)[^10].
+<sup>4</sup> Le Conseil fédéral règle le droit aux prestations transitoires des personnes libérées des conditions relatives à la période de cotisation en vertu de l’art. 14 de la loi du 25 juin 1982 sur l’assurance-chômage (LACI)[^12].
 
 <sup>5</sup> Le Conseil fédéral peut prévoir que les bénéficiaires de prestations transitoires doivent démontrer qu’ils poursuivent leurs efforts d’intégration du marché du travail.
 
 ###### Art. 6 Primauté du droit aux prestations complémentaires
 
-Lorsqu’une personne remplit simultanément les conditions d’octroi de prestations transitoires et les conditions d’octroi de prestations complémentaires au sens de la LPC[^11], ou lorsqu’une personne remplit les conditions d’octroi de prestations transitoires et que son conjoint a droit à des prestations complémentaires au sens de la LPC, le droit aux prestations complémentaires prime.
+Lorsqu’une personne remplit simultanément les conditions d’octroi de prestations transitoires et les conditions d’octroi de prestations complémentaires au sens de la LPC[^13], ou lorsqu’une personne remplit les conditions d’octroi de prestations transitoires et que son conjoint a droit à des prestations complémentaires au sens de la LPC, le droit aux prestations complémentaires prime.
 
 # Section 4 Montant des prestations transitoires
 
@@ -118,13 +118,13 @@ Si les prestations transitoires sont versées dans un État membre de l’Union 
 
 Les dépenses reconnues comprennent:
 
-- a.[^12]
+- a.[^14]
   les montants destinés à la couverture des besoins vitaux, soit par année:
   - 1. 20 100 francs pour les personnes seules,
   - 2. 30 150 francs pour les couples,
   - 3. 10 515 francs pour les enfants mineurs âgés de 11 ans ou plus et pour les enfants encore en formation âgés de moins de 25 ans, la totalité du montant déterminant étant prise en compte pour les deux premiers enfants, les deux tiers pour deux autres enfants et un tiers pour chacun des enfants suivants,
   - 4. 7380 francs pour les enfants âgés de moins de 11 ans; ce montant est applicable au premier enfant; le montant applicable à chaque enfant supplémentaire est obtenu par réduction d’un sixième du montant applicable à l’enfant qui précède; le montant pour le cinquième enfant s’applique aussi aux enfants suivants;
-- b.[^13]
+- b.[^15]
   le loyer d’un appartement et les frais accessoires y relatifs; en cas de présentation d’un décompte final des frais accessoires, ni demande de restitution, ni paiement rétroactif ne peuvent être pris en considération; le montant annuel maximal reconnu est de:
   - 1. pour une personne vivant seule: 17 580 francs dans la région 1, 17 040 francs dans la région 2 et 15 540 francs dans la région 3,
   - 2.
@@ -137,7 +137,7 @@ Les dépenses reconnues comprennent:
 - d. les frais d’obtention du revenu, jusqu’à concurrence du revenu brut de l’activité lucrative;
 - e. les frais d’entretien des bâtiments et les intérêts hypothécaires jusqu’à concurrence du rendement brut de l’immeuble;
 - f. les cotisations aux assurances sociales de la Confédération, y compris les cotisations à la prévoyance professionnelle, à l’exclusion des primes d’assurance-maladie;
-- g. en cas d’assurance facultative, les contributions aux coûts du risque et aux frais administratifs ainsi que les éventuelles contributions d’assainissement au titre de la prévoyance professionnelle visées à l’art. 47 et 47*a* LPP[^14];
+- g. en cas d’assurance facultative, les contributions aux coûts du risque et aux frais administratifs ainsi que les éventuelles contributions d’assainissement au titre de la prévoyance professionnelle visées à l’art. 47 et 47*a* LPP[^16];
 - h. le montant pour l’assurance obligatoire des soins; il consiste en un montant forfaitaire annuel qui correspond au montant de la prime moyenne cantonale ou régionale pour l’assurance obligatoire des soins (couverture accidents comprise), mais qui n’excède pas celui de la prime effective;
 - i. les contributions d’entretien versées en vertu du droit de la famille.
 
@@ -166,18 +166,18 @@ Les revenus déterminants comprennent:
 
 - a. deux tiers des ressources en espèces ou en nature provenant de l’exercice d’une activité lucrative, pour autant qu’elles excèdent annuellement 1000 francs pour les personnes seules et 1500 francs pour les couples et les personnes qui ont des enfants mineurs ou des enfants encore en formation âgés de moins de 25 ans; le revenu de l’activité lucrative du conjoint qui n’a pas droit aux prestations transitoires est pris en compte à hauteur de 80 %;
 - b. le produit de la fortune mobilière et immobilière, y compris la valeur annuelle d’un usufruit ou d’un droit d’habitation ou la valeur locative annuelle d’un immeuble dont le bénéficiaire de prestations transitoires ou une autre personne comprise dans le calcul de ces prestations est propriétaire, et qui sert d’habitation à l’une de ces personnes au moins;
-- c. un quinzième de la fortune nette, dans la mesure où elle dépasse 30 000 francs pour les personnes seules, 50 000 francs pour les couples et 15 000 francs pour les enfants mineurs ou les enfants encore en formation âgés de moins de 25 ans; si le bénéficiaire de prestations transitoires ou une autre personne comprise dans le calcul de ces prestations est propriétaire d’un immeuble qui sert d’habitation à l’une de ces personnes au moins, seule la valeur de l’immeuble supérieure à 112 500 francs entre en considération au titre de la fortune; les contributions de solidarité prévues à l’art. 4, al. 1, de la loi fédérale du 30 septembre 2016 sur les mesures de coercition à des fins d’assistance et les placements extrafamiliaux antérieurs à 1981[^15] n’entrent pas en considération au titre de la fortune;
+- c. un quinzième de la fortune nette, dans la mesure où elle dépasse 30 000 francs pour les personnes seules, 50 000 francs pour les couples et 15 000 francs pour les enfants mineurs ou les enfants encore en formation âgés de moins de 25 ans; si le bénéficiaire de prestations transitoires ou une autre personne comprise dans le calcul de ces prestations est propriétaire d’un immeuble qui sert d’habitation à l’une de ces personnes au moins, seule la valeur de l’immeuble supérieure à 112 500 francs entre en considération au titre de la fortune; les contributions de solidarité prévues à l’art. 4, al. 1, de la loi fédérale du 30 septembre 2016 sur les mesures de coercition à des fins d’assistance et les placements extrafamiliaux antérieurs à 1981[^17] n’entrent pas en considération au titre de la fortune;
 - d. les rentes, pensions et autres prestations périodiques;
 - e. les prestations touchées en vertu d’un contrat d’entretien viager ou de toute autre convention analogue;
 - f. les allocations familiales;
 - g. les contributions d’entretien prévues par le droit de la famille;
-- h. la réduction individuelle des primes au sens de l’art. 65, al. 1, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^16].
+- h. la réduction individuelle des primes au sens de l’art. 65, al. 1, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^18].
 
 <sup>2</sup>
 
 Ne sont pas pris en compte:
 
-- a. les aliments fournis par les parents en vertu des art. 328 à 330 du code civil[^17];
+- a. les aliments fournis par les parents en vertu des art. 328 à 330 du code civil[^19];
 - b. les prestations d’aide sociale;
 - c. les allocations pour impotent des assurances sociales;
 - d. les bourses d’études et autres aides financières destinées à l’instruction qui sont octroyées pour les enfants en formation âgés de moins de 25 ans.
@@ -194,7 +194,7 @@ Le Conseil fédéral règle:
 
 ###### Art. 12 Adaptation du montant des dépenses reconnues et des revenus déterminants
 
-Le Conseil fédéral peut, lorsqu’il fixe les nouvelles rentes conformément à l’art. 33<sup>ter</sup> LAVS[^18], adapter de manière appropriée le montant des dépenses reconnues et des revenus déterminants.
+Le Conseil fédéral peut, lorsqu’il fixe les nouvelles rentes conformément à l’art. 33<sup>ter</sup> LAVS[^20], adapter de manière appropriée le montant des dépenses reconnues et des revenus déterminants.
 
 ###### Art. 13 Renonciation à des revenus ou parts de fortune
 
@@ -210,7 +210,7 @@ Le Conseil fédéral peut, lorsqu’il fixe les nouvelles rentes conformément �
 
 <sup>2</sup> Le droit aux prestations transitoires s’éteint à la fin du mois au cours duquel l’une des conditions d’octroi cesse d’être remplie.
 
-<sup>3</sup> Le droit aux prestations transitoires s’éteint en outre si au moment auquel l’assuré a droit au plus tôt au versement anticipé d’une rente de vieillesse la naissance du droit à des prestations complémentaires au sens de la LPC[^19] à l’âge ordinaire de la retraite est prévisible.
+<sup>3</sup> Le droit aux prestations transitoires s’éteint en outre si au moment auquel l’assuré a droit au plus tôt au versement anticipé d’une rente de vieillesse la naissance du droit à des prestations complémentaires au sens de la LPC[^21] à l’âge de référence est prévisible.[^22]
 
 ###### Art. 15 Exécution forcée et compensation
 
@@ -224,13 +224,13 @@ Les créances en restitution peuvent être compensées avec:
 - b. les prestations échues qui sont dues en vertu de lois régissant d’autres assurances sociales, pour autant que ces lois autorisent la compensation;
 - c. les prestations échues relevant de la prévoyance professionnelle.
 
-<sup>3</sup> Avant de procéder à la compensation, la remise de l’obligation de restituer prévue à l’art. 25, al. 1, LPGA[^20] doit être examinée d’office.
+<sup>3</sup> Avant de procéder à la compensation, la remise de l’obligation de restituer prévue à l’art. 25, al. 1, LPGA[^23] doit être examinée d’office.
 
 <sup>4</sup> Si un organe d’exécution a annoncé la compensation d’une prestation échue à une autre assurance sociale ou à une autre institution de prévoyance, cet organisme ne peut plus se libérer en versant la prestation à l’assuré à concurrence de la compensation.
 
 ###### Art. 16 Exclusion du recours contre le tiers responsable
 
-Les art. 72 à 75 LPGA[^21] ne sont pas applicables.
+Les art. 72 à 75 LPGA[^24] ne sont pas applicables.
 
 # Section 5 Remboursement de frais de maladie et d’invalidité
 
@@ -244,7 +244,7 @@ Les bénéficiaires d’une prestation transitoire annuelle ont droit au rembour
 - b. frais liés à un régime alimentaire particulier;
 - c. frais de transport vers le lieu de soins le plus proche;
 - d. moyens auxiliaires;
-- e. participation aux coûts au sens de l’art. 64 LAMal[^22].
+- e. participation aux coûts au sens de l’art. 64 LAMal[^25].
 
 <sup>2</sup>
 
@@ -266,7 +266,7 @@ Les frais de maladie et d’invalidité sont remboursés:
 
 ###### Art. 19 Organes compétents
 
-<sup>1</sup> Sont compétents pour la réception et l’examen des demandes, pour la fixation des prestations transitoires et pour leur versement les organes désignés en vertu de l’art. 21, al. 2, LPC[^23] par le canton dans lequel le bénéficiaire est domicilié.
+<sup>1</sup> Sont compétents pour la réception et l’examen des demandes, pour la fixation des prestations transitoires et pour leur versement les organes désignés en vertu de l’art. 21, al. 2, LPC[^26] par le canton dans lequel le bénéficiaire est domicilié.
 
 <sup>2</sup> La comptabilité, la révision et la responsabilité des organes visés à l’art. 21, al. 2, LPC en cas de dommages sont régies par les dispositions correspondantes de la LPC.
 
@@ -274,30 +274,31 @@ Les frais de maladie et d’invalidité sont remboursés:
 
 <sup>1</sup>
 
-Sont applicables par analogie les dispositions de la LAVS[^24], y compris lorsqu’elles dérogent à la LPGA[^25], qui régissent:
+Sont applicables par analogie les dispositions de la LAVS[^27], y compris lorsqu’elles dérogent à la LPGA[^28], qui régissent:
 
-- a. le traitement de données personnelles: art. 49*a* LAVS[^26];
+- a. le traitement de données personnelles: art. 49*a* LAVS[^29];
 - b. la communication de données: art. 50*a* LAVS;
 - c. l’attribution du numéro AVS: art. 50*c* LAVS;
 - d. l’utilisation systématique du numéro AVS comme numéro de sécurité sociale: art. 50*d* LAVS;
 - e. la divulgation du numéro AVS dans l’application du droit cantonal: art. 50*f* LAVS;
 - f. les mesures de précaution: art. 50*g* LAVS.
-- [tab] <sup>2</sup> Les organes visés à l’art. 19, al. 1, ont accès en ligne au registre central des prestations en cours de la Centrale de compensation (art. 50*b* LAVS).
+
+<sup>2</sup> Les organes visés à l’art. 19, al. 1, ont accès en ligne au registre central des prestations en cours de la Centrale de compensation (art. 50*b* LAVS).
 
 ###### Art. 21 Communication des prestations transitoires et saisie dans le système d’information PC
 
-Les organes visés à l’art. 21, al. 2, LPC[^27] communiquent les bénéficiaires de prestations transitoires et le montant des prestations versées à la Centrale de compensation régie par l’art. 71 LAVS[^28] qui saisit ces données dans le système d’information PC visé à l’art. 26*b* LPC.
+Les organes visés à l’art. 21, al. 2, LPC[^30] communiquent les bénéficiaires de prestations transitoires et le montant des prestations versées à la Centrale de compensation régie par l’art. 71 LAVS[^31] qui saisit ces données dans le système d’information PC visé à l’art. 26*b* LPC.
 
 ###### Art. 22 Accès au système d’information PC
 
 Peuvent accéder en ligne aux données du système d’information PC visées à l’art. 21:
 
-- a. les organes visés à l’art. 21, al. 2, LPC[^29];
+- a. les organes visés à l’art. 21, al. 2, LPC[^32];
 - b. l’Office fédéral des assurances sociales.
 
 ###### Art. 23 Effet suspensif
 
-Les organes visés à l’art. 21, al. 2, LPC[^30] peuvent prévoir, dans leur décision, qu’un recours éventuel n’aura pas d’effet suspensif, même si la décision porte sur une prestation pécuniaire; au surplus, l’art. 55, al. 2 à 4, de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^31] est applicable.
+Les organes visés à l’art. 21, al. 2, LPC[^33] peuvent prévoir, dans leur décision, qu’un recours éventuel n’aura pas d’effet suspensif, même si la décision porte sur une prestation pécuniaire; au surplus, l’art. 55, al. 2 à 4, de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^34] est applicable.
 
 ###### Art. 24 Surveillance de la Confédération
 
@@ -321,12 +322,12 @@ Les organes visés à l’art. 21, al. 2, LPC[^30] peuvent prévoir, dans leur d
 
 <sup>1</sup>
 
-Est puni, à moins qu’il ne s’agisse d’un crime ou d’un délit frappé d’une peine plus élevée par le code pénal[^32], d’une peine pécuniaire n’excédant pas 180 jours-amende quiconque:
+Est puni, à moins qu’il ne s’agisse d’un crime ou d’un délit frappé d’une peine plus élevée par le code pénal[^35], d’une peine pécuniaire n’excédant pas 180 jours-amende quiconque:
 
 - a. par des indications fausses ou incomplètes, ou de toute autre manière, obtient d’un canton ou d’une institution d’utilité publique, pour lui-même ou pour autrui, l’octroi indu d’une prestation au sens de la présente loi;
 - b. par des indications fausses ou incomplètes, ou de toute autre manière, obtient sans droit une subvention au sens de la présente loi;
 - c. n’observe pas l’obligation de garder le secret ou abuse, dans l’application de la présente loi, de sa fonction ou tire avantage de sa situation professionnelle au détriment de tiers ou pour son propre profit;
-- d. manque à son obligation de communiquer (art. 31, al. 1, LPGA[^33]).
+- d. manque à son obligation de communiquer (art. 31, al. 1, LPGA[^36]).
 
 <sup>2</sup>
 
@@ -335,7 +336,7 @@ Est puni d’une amende de 5000 francs au plus, à moins que les faits ne relèv
 - a. en violation de son obligation, donne sciemment des renseignements inexacts ou refuse d’en donner;
 - b. s’oppose à un contrôle ordonné par l’autorité compétente ou rend ce contrôle impossible de toute autre manière.
 
-<sup>3</sup> L’art. 90 LAVS[^34] est applicable.
+<sup>3</sup> L’art. 90 LAVS[^37] est applicable.
 
 # Section 9 Relation avec le droit européen
 
@@ -343,16 +344,16 @@ Est puni d’une amende de 5000 francs au plus, à moins que les faits ne relèv
 
 <sup>1</sup>
 
-Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse ou d’un ou de plusieurs États de l’Union européenne et qui sont des ressortissants suisses ou des ressortissants de l’un des États de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un État de l’Union européenne, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’annexe II, section A, de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^35] (accord sur la libre circulation des personnes) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
+Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse ou d’un ou de plusieurs États de l’Union européenne et qui sont des ressortissants suisses ou des ressortissants de l’un des États de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un État de l’Union européenne, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’annexe II, section A, de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^38] (accord sur la libre circulation des personnes) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
 
-- a. le règlement (CE) n<sup>o</sup> 883/2004[^36];
-- b. le règlement (CE) n<sup>o</sup> 987/2009[^37];
-- c. le règlement (CEE) n<sup>o</sup> 1408/71[^38];
-- d. le règlement (CEE) n<sup>o</sup> 574/72[^39].
+- a. le règlement (CE) n<sup>o</sup> 883/2004[^39];
+- b. le règlement (CE) n<sup>o</sup> 987/2009[^40];
+- c. le règlement (CEE) n<sup>o</sup> 1408/71[^41];
+- d. le règlement (CEE) n<sup>o</sup> 574/72[^42].
 
 <sup>2</sup>
 
-Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de Libre-Échange (AELE)[^40] (convention AELE) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
+Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de Libre-Échange (AELE)[^43] (convention AELE) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
 
 - a. le règlement (CE) n<sup>o</sup> 883/2004;
 - b. le règlement (CE) n<sup>o</sup> 987/2009;
@@ -379,7 +380,7 @@ La modification d’autres actes est réglée en annexe.
 
 <sup>1</sup> Les personnes qui sont arrivées en fin de droit dans l’assurance-chômage avant l’entrée en vigueur de la présente loi n’ont pas droit aux prestations transitoires.
 
-<sup>1bis</sup> ...[^41]
+<sup>1bis</sup> ...[^44]
 
 <sup>2</sup> L’art. 10, al. 1, let. c, 3<sup>e</sup> partie de la phrase, s’applique également aux contributions de solidarité versées avant l’entrée en vigueur de la présente loi.
 
@@ -389,7 +390,7 @@ La modification d’autres actes est réglée en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juillet 2021[^42]
+Date de l’entrée en vigueur: 1<sup>er</sup> juillet 2021[^45]
 
 Annexe
 
@@ -399,48 +400,51 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^43]
+...[^46]
 
 [^1]: RS 101
 [^2]: FF 2019 7797
 [^3]: RS 830.1
-[^4]: RS 831.30
-[^5]: RS 830.1
-[^6]: RS 830.1
-[^7]: RS 831.10
-[^8]: RS 831.30
-[^9]: RS 831.40
-[^10]: RS 837.0
-[^11]: RS 831.30
-[^12]: Montants mis à jour par l’art. 1 de l’O 23 du 12 oct. 2022 concernant les adaptations dans le régime des prestations complémentaires à l’AVS/AI et dans celui des prestations transitoires pour les chômeurs âgés, en vigueur depuis le 1er janv. 2023 (RO 2022 608).
-[^13]: Montants mis à jour par l’art. 2 de l’O 23 du 12 oct. 2022 concernant les adaptations dans le régime des prestations complémentaires à l’AVS/AI et dans celui des prestations transitoires pour les chômeurs âgés, en vigueur depuis le 1er janv. 2023 (RO 2022 608).
-[^14]: RS 831.40
-[^15]: RS 211.223.13
-[^16]: RS 832.10
-[^17]: RS 210
-[^18]: RS 831.10
-[^19]: RS 831.30
-[^20]: RS 830.1
-[^21]: RS 830.1
-[^22]: RS 832.10
-[^23]: RS 831.30
-[^24]: RS 831.10
-[^25]: RS 830.1
-[^26]: Voir actuellement l’art. 49b.
-[^27]: RS 831.30
-[^28]: RS 831.10
-[^29]: RS 831.30
+[^4]: RS 831.10
+[^5]: RS 831.30
+[^6]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 17 déc. 2021 (AVS 21), en vigueur depuis le 1er janv. 2024 (RO 2023 92; FF 2019 5979).
+[^7]: RS 830.1
+[^8]: RS 830.1
+[^9]: RS 831.10
+[^10]: RS 831.30
+[^11]: RS 831.40
+[^12]: RS 837.0
+[^13]: RS 831.30
+[^14]: Montants mis à jour par l’art. 1 de l’O 23 du 12 oct. 2022 concernant les adaptations dans le régime des prestations complémentaires à l’AVS/AI et dans celui des prestations transitoires pour les chômeurs âgés, en vigueur depuis le 1er janv. 2023 (RO 2022 608).
+[^15]: Montants mis à jour par l’art. 2 de l’O 23 du 12 oct. 2022 concernant les adaptations dans le régime des prestations complémentaires à l’AVS/AI et dans celui des prestations transitoires pour les chômeurs âgés, en vigueur depuis le 1er janv. 2023 (RO 2022 608).
+[^16]: RS 831.40
+[^17]: RS 211.223.13
+[^18]: RS 832.10
+[^19]: RS 210
+[^20]: RS 831.10
+[^21]: RS 831.30
+[^22]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 17 déc. 2021 (AVS 21), en vigueur depuis le 1er janv. 2024 (RO 2023 92; FF 2019 5979).
+[^23]: RS 830.1
+[^24]: RS 830.1
+[^25]: RS 832.10
+[^26]: RS 831.30
+[^27]: RS 831.10
+[^28]: RS 830.1
+[^29]: Voir actuellement l’art. 49f.
 [^30]: RS 831.30
-[^31]: RS 172.021
-[^32]: RS 311.0
-[^33]: RS 830.1
-[^34]: RS 831.10
-[^35]: RS 0.142.112.681
-[^36]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29.4.2004 portant sur la coordination des systèmes de sécurité sociale, JO L 166 du 30.4.2004, p. 1; une version consolidée non contraignante de ce règlement est publiée dans le RS 0.831.109.268.1.
-[^37]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16.9.2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (avec annexes), JO L 284 du 30.10.2009, p. 1; une version consolidée non contraignante de ce règlement est publiée au RS 0.831.109.268.11.
-[^38]: Règlement (CEE) no 1408/71 du Conseil du 14.6.1971 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2004 121; 2008 4219 4273; 2009 4831) et la convention AELE révisée.
-[^39]: Règlement (CEE) no 574/72 du Conseil du 21.3.1972 fixant les modalités d’application du Règlement (CEE) no 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2005 3909; 2008 4273; 2009 621 4845) et la convention AELE révisée.
-[^40]: RS 0.632.31
-[^41]: Introduit par le ch. II 2 de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 1er juil. au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
-[^42]: ACF du 11 juin 2021
-[^43]: Les mod. peuvent être consultées au RO 2021 373.
+[^31]: RS 831.10
+[^32]: RS 831.30
+[^33]: RS 831.30
+[^34]: RS 172.021
+[^35]: RS 311.0
+[^36]: RS 830.1
+[^37]: RS 831.10
+[^38]: RS 0.142.112.681
+[^39]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29.4.2004 portant sur la coordination des systèmes de sécurité sociale, JO L 166 du 30.4.2004, p. 1; une version consolidée non contraignante de ce règlement est publiée dans le RS 0.831.109.268.1.
+[^40]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16.9.2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (avec annexes), JO L 284 du 30.10.2009, p. 1; une version consolidée non contraignante de ce règlement est publiée au RS 0.831.109.268.11.
+[^41]: Règlement (CEE) no 1408/71 du Conseil du 14.6.1971 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2004 121; 2008 4219 4273; 2009 4831) et la convention AELE révisée.
+[^42]: Règlement (CEE) no 574/72 du Conseil du 21.3.1972 fixant les modalités d’application du Règlement (CEE) no 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2005 3909; 2008 4273; 2009 621 4845) et la convention AELE révisée.
+[^43]: RS 0.632.31
+[^44]: Introduit par le ch. II 2 de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 1er juil. au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
+[^45]: ACF du 11 juin 2021
+[^46]: Les mod. peuvent être consultées au RO 2021 373.
