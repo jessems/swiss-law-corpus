@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Legge del 23 marzo 2007 sull'approvvigionamento elettrico (LAEl)"
 short: "LAEl"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2007-418-20230901-it-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2007-418-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sull’approvvigionamento elettrico
 
 (LAEl)
 
-del 23 marzo 2007 (Stato 1° settembre 2023)
+del 23 marzo 2007 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -32,7 +32,7 @@ decreta:
 
 <sup>2</sup>
 
-La presente legge fissa inoltre le condizioni quadro per:
+La pre202sente legge fissa inoltre le condizioni quadro per:
 
 - a. garantire un approvvigionamento di energia elettrica affidabile e sostenibile in tutte le regioni del Paese;
 - b. mantenere e potenziare la competitività internazionale dell’economia svizzera nel settore dell’energia elettrica.
@@ -445,15 +445,15 @@ In particolare, la società di rete:
 
 <sup>4</sup> Per adempiere i propri compiti, nel singolo caso la società di rete può chiedere l’espropriazione alla ElCom. Le disposizioni procedurali della legge federale del 20 giugno 1930[^38] sull’espropriazione non sono applicabili.
 
-###### Art. 20a[^39] Controlli di sicurezza relativi alle persone
+###### Art. 20a[^39] Verifica dell’affidabilità
 
-<sup>1</sup> Le persone incaricate presso la società nazionale di rete di svolgere compiti nell’ambito dei quali possono influenzare la sicurezza della rete di trasporto e il suo esercizio affidabile e performante devono sottoporsi regolarmente a un controllo di sicurezza relativo alle persone.
+<sup>1</sup> Ai fini della valutazione del rischio per la sicurezza, le persone alle quali la società nazionale di rete affida funzioni critiche o estremamente critiche sono sottoposte a una verifica periodica dell’affidabilità.
 
-<sup>2</sup> Il contenuto del controllo e la rilevazione dei dati sono retti dall’articolo 20 della legge federale del 21 marzo 1997[^40] sulle misure per la salvaguardia della sicurezza interna. I dati possono essere trattati.
+<sup>2</sup> Il Consiglio federale designa i gruppi di persone soggetti alla verifica. Al riguardo si limita allo stretto necessario.
 
-<sup>3</sup> La società nazionale di rete dispone lo svolgimento del controllo. Il risultato, corredato da una breve motivazione, deve esserle comunicato.
+<sup>3</sup> Il servizio specializzato secondo l’articolo 31 capoverso 2 della legge del 18 dicembre 2020[^40] sulla sicurezza delle informazioni (LSIn) esegue la verifica dell’affidabilità. La procedura è retta per analogia dalle pertinenti disposizioni della LSIn.
 
-<sup>4</sup> Il Consiglio federale indica le persone soggette al controllo e disciplina la procedura di controllo.
+<sup>4</sup> La società nazionale di rete dispone lo svolgimento della verifica. Il risultato, corredato di una breve motivazione, le è comunicato.
 
 # Capitolo 4: Commissione dell’energia elettrica
 
@@ -663,8 +663,8 @@ Le leggi qui appresso sono modificate come segue:
 [^36]: Introdotta dal n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
 [^37]: Introdotta dal n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
 [^38]: RS 711
-[^39]: Introdotto dall’all. n. II 9 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^40]: RS 120
+[^39]: Introdotto dall’all. n. II 9 della LF del 30 set. 2016 sull’energia (RU 2017 6839; FF 2013 6489). Nuovo testo giusta l’all. 1 n. 15 della L del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2022 232; 2023 650; FF 2017 2563).
+[^40]: RS 128
 [^41]: Nuova espr. giusta il n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
 [^42]: Introdotto dal n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
 [^43]: Introdotto dal n. III della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 729; FF 2021 1314, 1316).

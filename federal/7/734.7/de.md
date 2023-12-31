@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)"
 short: "StromVG"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2007-418-20230901-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2007-418-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Stromversorgung
 
 (Stromversorgungsgesetz, StromVG)
 
-vom 23. März 2007 (Stand am 1. September 2023)
+vom 23. März 2007 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -445,15 +445,15 @@ Insbesondere hat sie folgende Aufgaben:
 
 <sup>4</sup> Die nationale Netzgesellschaft kann zur Erfüllung ihrer Aufgaben im Einzelfall bei der ElCom die Enteignung beantragen. Die Verfahrensbestimmungen des Bundesgesetzes vom 20. Juni 1930[^36] über die Enteignung sind nicht anwendbar.
 
-###### Art. 20a[^37] Personensicherheitsprüfung
+###### Art. 20a[^37] Prüfung der Vertrauenswürdigkeit
 
-<sup>1</sup> Personen, die bei der nationalen Netzgesellschaft mit Aufgaben betraut sind, in deren Rahmen sie die Sicherheit des Übertragungsnetzes und dessen zuverlässigen und leistungsfähigen Betrieb beeinflussen können, müssen sich periodisch einer Personensicherheitsprüfung unterziehen.
+<sup>1</sup> Personen, die von der nationalen Netzgesellschaft in kritischen oder höchstkritischen Funktionen eingesetzt werden, werden zur Beurteilung des Sicherheitsrisikos periodisch auf ihre Vertrauenswürdigkeit hin geprüft.
 
-<sup>2</sup> Prüfungsinhalt und Datenerhebung richten sich nach Artikel 20 des Bundesgesetzes vom 21. März 1997[^38] über Massnahmen zur Wahrung der inneren Sicherheit. Die Daten dürfen bearbeitet werden.
+<sup>2</sup> Der Bundesrat legt fest, welche Personengruppen geprüft werden müssen. Er beschränkt sich dabei auf das erforderliche Mindestmass.
 
-<sup>3</sup> Die nationale Netzgesellschaft ersucht um Durchführung der Prüfung. Das Ergebnis ist ihr mitzuteilen und kurz zu begründen.
+<sup>3</sup> Die Vertrauenswürdigkeitsprüfungen werden von der Fachstelle nach Artikel 31 Absatz 2 des Informationssicherheitsgesetzes vom 18. Dezember 2020[^38] (ISG) durchgeführt. Das Verfahren richtet sich sinngemäss nach den entsprechenden Bestimmungen des ISG.
 
-<sup>4</sup> Der Bundesrat bezeichnet die der Prüfung unterstehenden Personen und regelt das Prüfverfahren.
+<sup>4</sup> Die nationale Netzgesellschaft ersucht um Prüfung. Das Ergebnis ist ihr mitzuteilen und kurz zu begründen.
 
 # 4. Kapitel: Elektrizitätskommission
 
@@ -661,8 +661,8 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^34]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2021 (AS 2019 1349; BBl 2016 3865).
 [^35]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
 [^36]: SR 711
-[^37]: Eingefügt durch Anhang Ziff. II 9 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^38]: SR 120
+[^37]: Eingefügt durch Anhang Ziff. II 9 des Energiegesetzes vom 30. Sept. 2016 (AS 2017 6839; BBl 2013 7561). Fassung gemäss Anhang 1 Ziff. 15 des Informationssicherheitsgesetzes vom 18. Dez. 2020, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
+[^38]: SR 128
 [^39]: Ausdruck gemäss Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
 [^40]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2021 (AS 2019 1349; BBl 2016 3865).
 [^41]: Eingefügt durch Ziff. III des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
