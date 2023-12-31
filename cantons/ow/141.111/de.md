@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.111"
 title: "Ausführungsbestimmungen über die Stellenbewertung und Entlöhnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227707/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234698/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12989"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 141.111
 Ausführungsbestimmungen
 über die Stellenbewertung und Entlöhnung
-vom 23. Juni 1998 (Stand 1. Januar 2023)
+vom 23. Juni 1998 (Stand 1. Januar 2024)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 46 Buchstabe d, e, f und i der Personalverordnung vom 29. Januar 19981),
 beschliesst:
@@ -328,8 +328,14 @@ Lehrpersonen vom 21. September 2010, in Kraft seit 1. Januar 2011
 2020, 54),
 - Nachtrag vom 1. Juli 2021, in Kraft seit 1. August 2021 (OGS 2021, 24),
 - Nachtrag vom 20. September 2022, in Kraft seit 1. Januar 2023 (OGS
-2022, 30 und 34)
+2022, 30 und 34),
 7
+
+141.111
+- Nachtrag vom 17. Oktober 2023, in Kraft seit 1. Januar 2024 (OGS
+2023, 33)
+
+8
 
 141.111
 
@@ -538,8 +544,7 @@ geändert
 
 OGS 2020, 54
 OGS 2020, 54
-
-8
+9
 
 141.111
 Beschluss
@@ -572,13 +577,22 @@ Inhalt geändert
 aufgehoben
 Inhalt geändert
 
+17.10.2023
+
+01.01.2024
+
+Anhang 1
+
+Inhalt geändert
+
 OGS 2020, 54
 OGS 2020, 54
 OGS 2021, 24
 OGS 2022, 30
 und 34
+OGS 2023, 33
 
-9
+10
 
 141.111
 
@@ -787,8 +801,7 @@ OGS 2020, 54
 OGS 2008, 99
 OGS 2020, 54
 OGS 2020, 54
-
-10
+11
 
 141.111
 Element
@@ -821,86 +834,113 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
+Anhang 1
+
+17.10.2023
+
+01.01.2024
+
+Inhalt geändert
+
 OGS 2014, 41
 OGS 2019, 14
 OGS 2020, 54
 OGS 2022, 30
 und 34
+OGS 2023, 33
 
-11
+12
 
 141.111
-Anhang A1:
-Merkmalskatalog (BSG)
+
+Anhang A1: Merkmalskatalog (BSG)
 Merkmal für Bewertung
 A Ausbildung und Weiterbildung
+
+B
+
+C
+
+D
+
+E
 
 Ausprägung und Bewertung
 1: Minimale Schulbildung, kurze Einarbeitung, Anlehre
 2: Eidgenössisches Berufsattest (EBA)
 3: Eidgenössisches Fähigkeitszeugnis (EFZ) und/oder Matura
 4: Höhere Berufsbildung (eidg. Fachausweis)
-5: Höhere Berufsbildung (eidg. Diplom) oder Hochschulabschluss
-(Bachelor)
+5: Höhere Berufsbildung (eidg. Diplom) oder Hochschulabschluss (Bachelor)
 6: Hochschulabschluss (Master)
-B Notwendige funktionsrelevante
+Notwendige funktionsrelevante
 1: Funktionsrelevante Erfahrung erwünscht
 Erfahrung
 2: 2 bis 3 Jahre
 3: 4 bis 7 Jahre
 4: Langjährige Erfahrung (mehr als 7 Jahre)
-C Kommunikationsfähigkeit (Flexibilität 1: Keine speziellen Anforderungen
-der Kommunikation, Schwierigkeits- 2: Mittel, im Rahmen solider Berufspraxis
+Kommunikationsfähigkeit (Flexibilität der1: Keine speziellen Anforderungen
+Kommunikation, Schwierigkeits2: Mittel, im Rahmen solider Berufspraxis
 grad der Botschaft, Sprachen)
 3: Hohe Anforderungen
 4: Sehr hohe Anforderungen
-D Körperliche Beanspruchung
+Körperliche Beanspruchung
 1: Gering, wechselnde Positionen mit leichter Körperbelastung
 2: Arbeitsausführung oft stehend, dauernde mittlere Körperbelastung
+3: Erhebliche Körperbelastung über längere Zeit oder starke kurzzeitige
+Belastung
+4: Starke Körperbelastung über längere Zeit
+Umfang, Vielfalt des Aufgabenbereichs 1: Gering, homogene Materie
+2: Mittel, innerhalb eines Berufsgebiets
+3: Hoch, heterogener Aufgabenkomplex
+4: Sehr hoch, verschiedenste Disziplinen
+
 1
 
 Fassung Anhang A gemäss Nachtrag vom 22. Januar 2019
 
 141.111
 
-E Umfang, Vielfalt des
-Aufgabenbereichs
-
 F Bestimmtheit der Aufgabenerfüllung
 
 G Schwierigkeitsgrad der
 Entscheidungssituationen
 
-3: Erhebliche Körperbelastung über längere Zeit oder starke kurzzeitige
-Belastung
-4: Starke Körperbelastung über längere Zeit
-1: Gering, homogene Materie
-2: Mittel, innerhalb eines Berufsgebiets
-3: Hoch, heterogener Aufgabenkomplex
-4: Sehr hoch, verschiedenste Disziplinen
+H Schwierigkeitsgrad der Realisierung
+
+I
+
+Ausführungsverantwortung
+
 1: Arbeitsausführung nach klaren Vorgaben, eindeutige Handlungsabläufe
 2: Arbeitsausführung nach bekannten Regeln und/oder Prozessen
 3: Arbeitsausführung nach generellen und/oder vielfältigen Grundlagen
 4: Im Rahmen von Richtlinien, Normen und Usanzen
-5: Ziele sind bekannt, Zeitpunkt und Art der Massnahmen müssen
-selbständig bestimmt werden
+5: Ziele sind bekannt, Zeitpunkt und Art der Massnahmen müssen selbständig
+bestimmt werden
 6: Es liegen nur allgemeine Ziele vor. Teilziele und Massnahmen müssen
 selbständig abgeleitet werden
 1: Keine eigentlichen Entscheide zu treffen
 2: Beurteilungselemente und Folgen der Entscheide klar. Entscheide
 wiederholen sich häufig
 3: Beurteilungselemente und Folgen der Entscheide gut zu bestimmen
-4: Entscheide basieren zum Teil auf ungewissen Annahmen.
-Erfahrungswerte bekannt.
+4: Entscheide basieren zum Teil auf ungewissen Annahmen. Erfahrungswerte
+bekannt.
 5: Entscheide sind im allgemeinen komplex und häufig neuartig
 6: Entscheide sind sehr komplex und risikoreich
+1: Realisierung erfordert keine besonderen Vorbereitungen/Planung
+2: Realisierung erfordert eine gute Arbeitsvorbereitung
+3: Realisierung erfordert eine organisatorische Planung mit einem Zeithorizont
+von bis zu einigen Monaten
+4: Realisierung erfordert eine komplexe Planung mit einem Zeithorizont von
+einem bis mehreren Jahren
+1: Verantwortung für Sorgfalt und/oder benötigte Sachmittel mit geringem Wert.
+Häufige Kontrollen durch vorgesetzte Person
+2: Verantwortung für (formale) Richtigkeit und/oder Sachmittel mit erhöhtem
+finanziellen Wert. Gelegentliche Kontrollen durch vorgesetzte Person
+3: Verantwortung für fachliche Richtigkeit und/oder Finanz-/Sachmittel mit
+erheblichem finanziellen Wert oder Verantwortung für grosse Projekte
 
 141.111
-H Schwierigkeitsgrad der Realisierung
-
-I
-
-Ausführungsverantwortung
 
 J Führungsverantwortung und
 Durchsetzung
@@ -908,20 +948,11 @@ Durchsetzung
 K Eigenständige Fach- bzw.
 Projektverantwortung
 
-1: Realisierung erfordert keine besonderen Vorbereitungen/Planung
-2: Realisierung erfordert eine gute Arbeitsvorbereitung
-3: Realisierung erfordert eine organisatorische Planung mit einem
-Zeithorizont von bis zu einigen Monaten
-4: Realisierung erfordert eine komplexe Planung mit einem Zeithorizont von
-einem bis mehreren Jahren
-1: Verantwortung für Sorgfalt und/oder benötigte Sachmittel mit geringem
-Wert. Häufige Kontrollen durch vorgesetzte Person
-2: Verantwortung für (formale) Richtigkeit und/oder Sachmittel mit erhöhtem
-finanziellen Wert. Gelegentliche Kontrollen durch vorgesetzte Person
-3: Verantwortung für fachliche Richtigkeit und/oder Finanz-/Sachmittel mit
-erheblichem finanziellen Wert oder Verantwortung für grosse Projekte
-4: Integrierte Qualitäts- und Finanz-/Ressourcenverantwortung für
-Leistungen mit zentraler Bedeutung für die gesamte Verwaltung
+L Arbeitsbedingungen: Umwelt,
+Arbeitszeit, Stresseinflüsse
+
+4: Integrierte Qualitäts- und Finanz-/Ressourcenverantwortung für Leistungen
+mit zentraler Bedeutung für die gesamte Verwaltung
 1: Keine Verantwortung
 2: Keine direkte Führungsverantwortung, lediglich indirekt als Stellvertreter
 3: Vorhanden, Folgen sofort feststellbar, wenige Unterstellte
@@ -931,12 +962,6 @@ Leistungen mit zentraler Bedeutung für die gesamte Verwaltung
 1: Geringe, nicht spezielle Verantwortung, bekannte Problemlage
 2: Mittel, Anspruchsvolle Verantwortung/Problemlage
 3: Hoch, komplexe Verantwortung/Problemlage
-
-141.111
-
-L Arbeitsbedingungen: Umwelt,
-Arbeitszeit, Stresseinflüsse
-
 4: Sehr hoch, oft strategische/politische Problemlage
 1: Im allgemeinen gute Arbeitsbedingungen
 2: Manchmal Beeinträchtigung
@@ -944,145 +969,250 @@ Arbeitszeit, Stresseinflüsse
 4: Dauernd starke Beeinträchtigung
 
 141.111
-Anhang B:2
-Funktionsstufen und Lohnleitlinien
+
+Anhang B:2 Funktionsstufen und Lohnleitlinien
 Lohnerhöhungen im Jahr
+Funktionsstufe
 
 2
-
-Funktionsstufe
 
 Funktionswert
 
 Startjahr
 
-Lohnminimum
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-
-15 - 17
-18 - 21
-22 - 23
-24 - 25
-26 - 27
-28 - 29
-30 - 31
-32 - 33
-34 - 35
-36 - 37
-38 - 39
-40 - 41
-
-19
-19
-20
-22
-22
-25
-25
-25
-28
-28
-28
-28
-
-3‘580
-3‘940
-4‘340
-4‘780
-5'280
-5'840
-6'510
-7'170
-7'920
-8'740
-9'580
-10'520
+Lohn-
 
 Lohnmaximum
-1-5
-2.5%
-2.5%
-3.0%
-3.0%
-3.0%
-3.5%
-3.5%
-3.5%
-4.0%
-4.0%
-4.0%
-4.0%
 
-Fassung von Anhang B gemäss Nachtrag vom 20. September 2022
+minimum
+1-5
 
 6-10
-2.0%
-2.0%
-2.5%
-2.5%
-2.5%
-2.5%
-2.5%
-2.5%
-3.0%
-3.0%
-3.0%
-3.0%
 
 11-15
-2.0%
-2.0%
-1.5%
-1.5%
-1.5%
-1.5%
-1.5%
-1.5%
-1.0%
-1.0%
-1.0%
-1.0%
 
 16-20
+
+1
+
+15 - 17
+
+19
+
+3'640
+
+2.5%
+
+2.0%
+
+2.0%
+
 1.5%
+
+5'824
+
+2
+
+18 - 21
+
+19
+
+4'000
+
+2.5%
+
+2.0%
+
+2.0%
+
 1.5%
+
+6'400
+
+3
+
+22 - 23
+
+20
+
+4'410
+
+3.0%
+
+2.5%
+
+1.5%
+
 1.0%
+
+7'056
+
+4
+
+24 - 25
+
+22
+
+4'860
+
+3.0%
+
+2.5%
+
+1.5%
+
 1.0%
+
+7'776
+
+5
+
+26 - 27
+
+22
+
+5'360
+
+3.0%
+
+2.5%
+
+1.5%
+
 1.0%
+
+8'576
+
+6
+
+28 - 29
+
+25
+
+5'930
+
+3.5%
+
+2.5%
+
+1.5%
+
 0.5%
+
+9'488
+
+7
+
+30 - 31
+
+25
+
+6'610
+
+3.5%
+
+2.5%
+
+1.5%
+
 0.5%
+
+10'576
+
+8
+
+32 - 33
+
+25
+
+7'280
+
+3.5%
+
+2.5%
+
+1.5%
+
 0.5%
-0.0%
-0.0%
-0.0%
+
+11'648
+
+9
+
+34 - 35
+
+28
+
+8'040
+
+4.0%
+
+3.0%
+
+1.0%
+
 0.0%
 
-5'728
-6'304
-6'944
-7'648
-8'448
-9'344
-10'416
-11'472
-12'672
-13'984
-15'328
-16'832
+12'864
+
+10
+
+36 - 37
+
+28
+
+8'880
+
+4.0%
+
+3.0%
+
+1.0%
+
+0.0%
+
+14'208
+
+11
+
+38 - 39
+
+28
+
+9'730
+
+4.0%
+
+3.0%
+
+1.0%
+
+0.0%
+
+15'568
+
+12
+
+40 - 41
+
+28
+
+10'680
+
+4.0%
+
+3.0%
+
+1.0%
+
+0.0%
+
+17'088
+
+Fassung von Anhang B gemäss Nachtrag vom 17. Oktober 2023
 
 141.111
+
 Anhang C:3
 
 Anhang D:4
@@ -1094,4 +1224,5 @@ Geändert durch Nachtrag vom 10. Dezember 2002, aufgehoben durch Nachtrag vom 1.
 Aufgehoben durch Nachtrag vom 22. September 2014
 
 141.111
+
 Anhang E: (Anhang E eingefügt durch Nachtrag vom 22. Januar 2019)
