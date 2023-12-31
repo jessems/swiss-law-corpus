@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/15"
 title: "Ordinanza del 13 dicembre 1999 concernente la procedura di approvazione dei piani per costruzioni e impianti militari (Ordinanza concernente l'approvazione dei piani di costruzioni militari, OAPCM)"
 short: "OAPCM"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/15/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2000-15-20210101-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/15/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2000-15-20240101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la procedura di approvazione dei piani<br>per costruzio
 
 (Ordinanza concernente l’approvazione dei piani di costruzioni <br>militari, OAPCM)
 
-del 13 dicembre 1999 (Stato 1° gennaio 2021)
+del 13 dicembre 1999 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -319,17 +319,23 @@ Con l’approvazione dei piani, l’autorità competente per l’approvazione de
 
 Gli adattamenti ulteriori del progetto devono essere sottoposti all’autorità competente per l’approvazione dei piani. Essa ordina una nuova procedura di approvazione dei piani qualora si tratti di adattamenti importanti.
 
-###### Art. 32a[^28] Aggiornamento della misurazione ufficiale[^29]
+###### Art. 32a[^28] Notifiche al servizio cantonale di vigilanza sulle misurazioni
 
-L’organo competente del DDPS informa entro 30 giorni dalla conclusione dei lavori il servizio cantonale competente per la vigilanza sulla misurazione ufficiale in merito a modifiche che rendono necessaria una tenuta a giorno della misurazione ufficiale.
+<sup>1</sup> L’autorità competente per l’approvazione dei piani informa il servizio cantonale di vigilanza sulle misurazioni in merito all’apertura di una procedura di approvazione dei piani.
+
+<sup>2</sup> Il committente informa entro 20 giorni dalla conclusione dei lavori il servizio cantonale di vigilanza sulle misurazioni in merito a modifiche delle proprie costruzioni e dei propri impianti che rendono necessaria una tenuta a giorno della misurazione ufficiale.
 
 # Capitolo 6: Disposizioni finali
 
 ###### Art. 33 Diritto previgente: abrogazione
 
-L’ordinanza del 25 settembre 1995[^30] concernente la procedura d’autorizzazione per costruzioni e impianti militari è abrogata.
+L’ordinanza del 25 settembre 1995[^29] concernente la procedura d’autorizzazione per costruzioni e impianti militari è abrogata.
 
-###### Art. 34[^31] Disposizione transitoria della modifica del 19 agosto 2020
+###### Art. 34 Disposizione transitoria
+
+Alle fasi delle procedure in sospeso al momento dell’entrata in vigore della presente ordinanza è applicabile il nuovo diritto, se esse sono necessarie secondo il vecchio diritto, ma non hanno ancora avuto inizio.
+
+###### Art. 34a[^30] Disposizione transitoria della modifica del 19 agosto 2020
 
 Le procedure di espropriazione avviate prima dell’entrata in vigore della presente modifica e ancora pendenti sono concluse conformemente al diritto previgente.
 
@@ -364,7 +370,6 @@ La presente ordinanza entra in vigore il 1° gennaio 2000.
 [^25]: Abrogata dal n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, con effetto dal 1° gen. 2021 (RU 2020 3995).
 [^26]: Nuovo testo giusta il n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
 [^27]: Nuovo testo giusta il n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
-[^28]: Introdotto dal n. 2 dell’all. all’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^29]: Nuovo testo giusta il n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
-[^30]: [RU 1995 4784]
-[^31]: Nuovo testo giusta il n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^28]: Introdotto dall’all. n. 2 all’O del 21 mag. 2008 (RU 2008 2745). Nuovo testo giusta l’all. n. 4 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^29]: [RU 1995 4784]
+[^30]: Introdotto dal n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
