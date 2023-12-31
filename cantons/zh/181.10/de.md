@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.10"
 title: "Kirchenordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/226431/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233738/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23713"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Zürich besteht aufgrund des Wortes Gottes, das im Evangelium von
 Jesus Christus Gestalt gefunden hat.
 2 Sie führt die von Huldrych Zwingli und Heinrich Bullinger begonnene Reformation weiter.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 1
 
@@ -144,7 +144,7 @@ namentlich mit mission 21.
 3 Sie unterstützt insbesondere das Hilfswerk der Evangelischen Kirchen Schweiz HEKS als Werk der Evangelisch-reformierten Kirche
 Schweiz.34
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 3
 
@@ -248,7 +248,7 @@ Information und den Datenschutz8 besteht oder wenn eine besondere
 Vorschrift dies vorsieht.26
 2 Diese Verpflichtung bleibt nach Beendigung des Amts- und Dienstverhältnisses sowie der freiwilligen Mitarbeit bestehen.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 5
 
@@ -336,7 +336,7 @@ Art. 28 Der Kirchenrat fördert Bestrebungen zur Gewinnung Gewinnung
 von Mitgliedern
 von Mitgliedern der Landeskirche.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 7
 
@@ -423,7 +423,7 @@ gliedern
 Gestaltung des Gottesdienstes ab.
 3 Sie beziehen bei der Gestaltung von Gottesdiensten nach Möglichkeit Gemeindeglieder mit ein.
 4 Pfarrerinnen und Pfarrer tragen in der Regel den Talar.
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 9
 
@@ -525,7 +525,7 @@ gefeiert.
 Sie feiert im Abendmahl die Gemeinschaft mit Jesus Christus und
 erfährt die Kraft der Versöhnung mit Gott und untereinander.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 11
 
@@ -621,7 +621,7 @@ der Suche einer Vertretung.34
 3 Pfarrerinnen und Pfarrer, die auswärts eine Trauung übernehmen,
 verständigen sich im Voraus mit dem Pfarramt am Ort der Trauung.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 13
 
@@ -709,7 +709,7 @@ den Pfarrerinnen und Pfarrern.
 4 Der Kirchenrat setzt sich für den Zugang der Kirchgemeinden zu
 fachlichem diakonischem Handeln ein.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 15
 
@@ -787,7 +787,7 @@ Art. 73 1 Kirchgemeinden und Landeskirche fördern die Zusam- Unterstützung
 menarbeit zwischen Kirche und Schule.
 2 Sie setzen sich für den schulischen Religionsunterricht ein.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 17
 
@@ -877,7 +877,7 @@ Art. 85 1 Die Landeskirche fördert die Herausgabe und Verbrei- Theologischer
 tung der Zürcher Bibel und von Publikationen insbesondere aus den Verlag Zürich
 Bereichen Theologie, Kirchengeschichte, Religionspädagogik, Spiritualität und Lebensgestaltung.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 19
 
@@ -964,7 +964,7 @@ Grundsatz
 führen Archive. Die Kirchensynode und ihre Kommissionen sowie die
 Rekurskommission übergeben ihre Akten dem Kirchenrat zur Archivierung.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 21
 
@@ -1054,7 +1054,7 @@ Art. 105 1 Der Kirchenrat sorgt für Aus- und Weiterbildungsmög- Angestellte
 lichkeiten für die Angestellten der Kirchgemeinden und der Landeskirche.
 2 Er fördert die Zusammenarbeit mit privaten und staatlichen Ausbildungsinstitutionen zur Aus- und Weiterbildung kirchlicher Angestellter.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 23
 
@@ -1135,7 +1135,7 @@ Aufgaben und Pflichten:
 a. Gottesdienst, Abendmahl, Taufe und Konfirmation,
 b. Trauungen und Abdankungen,
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 25
 
@@ -1219,7 +1219,7 @@ gelten die Bestimmungen über das Gemeindepfarramt.
 Art. 12026 1 Jede Kirchgemeinde teilt die ihr gemäss Art. 117 zuge- Aufteilung
 wiesenen Stellenprozente so auf, dass die Stellenpensen der Pfarrerin- von Pfarrstellen
 nen und Pfarrer in der Regel mindestens je 30% betragen.
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 27
 
@@ -1305,7 +1305,7 @@ der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre
 Zulassung zum Kirchendienst13 das Wahlfähigkeitszeugnis erhalten
 hat und ordiniert worden ist oder
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 29
 
@@ -1397,7 +1397,7 @@ der Kirchgemeinde in der Aufgabenerfüllung und nehmen die durch Kirchgemeindesc
 die Kirchenpflege übertragenen Aufgaben wahr.
 Art. 138 Sekretariatsangestellte übernehmen administrative Auf- Sekretariatsgaben in der Kirchgemeinde. Sie besorgen die Kirchgemeindeverwal- angestellte
 tung.
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 31
 
@@ -1480,7 +1480,7 @@ wenn sie Pflichtverletzungen oder Missstände feststellen. Liegen diese
 ausserhalb ihrer Zuständigkeit, so erstatten sie der zuständigen Stelle
 Meldung.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 33
 
@@ -1561,7 +1561,7 @@ und des übergeordneten Rechts selbstständig.
 Art. 15326 1 Die Kirchgemeinden regeln ihre Organisation und die KirchgemeindeZuständigkeit ihrer Organe im Rahmen des übergeordneten Rechts in ordnung
 einer Kirchgemeindeordnung.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 35
 
@@ -1650,7 +1650,7 @@ Versammlungen
 Anliegen zu freien Versammlungen einladen.
 2 Beschlüsse solcher Versammlungen haben die Wirkung von Anregungen.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 37
 
@@ -1742,7 +1742,7 @@ Kirchgemeindeversammlung vorsieht.
 3 Die Kirchgemeindeordnung kann für die Mitglieder der Kirchenpflege auf den politischen Wohnsitz in der Kirchgemeinde verzichten.
 4 Eine Person kann gleichzeitig nur einer Kirchenpflege angehören.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 39
 
@@ -1832,7 +1832,7 @@ Art. 165 1 Die Kirchenpflege erstattet der Kirchgemeindever- c. Berichtsammlung 
 fentlichkeit jährlich Bericht über ihre Tätigkeit und das kirchliche Ge- Öffentlichkeitsarbeit
 meindeleben.26
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 41
 
@@ -1919,7 +1919,7 @@ und den Freiwilligen der Kirchgemeinde. Er stellt den Informationsaustausch sich
 Verfügung stehenden Mitteln, eine zielorientierte Arbeitsweise und
 die Qualitätsentwicklung der kirchgemeindlichen Arbeit.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 43
 
@@ -2009,7 +2009,7 @@ der Landeskirche und freiwillige Zuwendungen.
 über die Kirchgemeinden sinngemäss anwendbar. Der Kirchenrat kann
 Ausnahmen vorsehen.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 45
 
@@ -2093,7 +2093,7 @@ setzung
 2 Sie besteht aus mindestens fünf Mitgliedern, einschliesslich der
 Präsidentin oder des Präsidenten. Der Kirchenrat setzt die Mitgliederzahl der Bezirkskirchenpflegen fest.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 47
 
@@ -2185,7 +2185,7 @@ Dienst der Landeskirche oder einer mit dieser verbundenen Institution stehen und
 haben, nehmen dort Einsitz in das Pfarrkapitel. Über Ausnahmen entscheidet der Kirchenrat.
 Art. 18834 1 Das Pfarrkapitel konstituiert sich auf Einladung der Konstituierung
 Dekanin oder des Dekans binnen dreier Monate seit Beginn der Amtsdauer der Pfarrerinnen und Pfarrer.
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 49
 
@@ -2284,7 +2284,7 @@ dem Präsidenten und zwei weiteren Mitgliedern.
 Präsidenten gemeinsam wahr, bestimmt der Vorstand die geschäftsführende Präsidentin oder den geschäftsführenden Präsidenten und die
 Zuständigkeiten.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 51
 
@@ -2373,7 +2373,7 @@ und 3 sowie 197–200 sind sinngemäss anwendbar.
 Art. 201 Organe der Landeskirche sind die Gesamtheit der Stimm- Organe
 berechtigten, die Kirchensynode, der Kirchenrat und die Rekurskommission.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 53
 
@@ -2473,7 +2473,7 @@ Art. 21026 1 Die Wahl der Kirchensynode erfolgt im Verfahren Wahlverfahren
 der Mehrheitswahl an der Urne. Bei Erneuerungswahlen ist die stille
 Wahl ausgeschlossen.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 55
 
@@ -2570,7 +2570,7 @@ und die weiteren Mitglieder des Kirchenrates,
 3. die Mitglieder und Ersatzleute für die Synode der Evangelischreformierten Kirche Schweiz,
 b. die Synodalpredigerin oder den Synodalprediger.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 57
 
@@ -2643,7 +2643,7 @@ die Gemeindepfarrämter und die Angestellten der Kirchgemeinden,
 n. Aufsicht über die selbstständigen, aufgrund des Zivilgesetzbuches14
 zur Förderung von Aufgaben der Landeskirche geschaffenen kirchlichen Stiftungen,
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 59
 
@@ -2718,7 +2718,7 @@ b. diese Daten an Behörden, die mit der Administrativuntersuchung
 zusammenhängende straf- und verwaltungsrechtliche Verfahren führen, weiterzuleiten.
 3 Der Kirchenrat regelt die Einzelheiten.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 61
 
@@ -2811,7 +2811,7 @@ jeder Anstellung in der Landeskirche unvereinbar.
 Art. 23234 Die Landeskirche trägt die Kosten für das Tätigwerden Kosten
 der kantonalen Ombudsstelle für die Kirchgemeinden.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 63
 
@@ -2922,7 +2922,7 @@ häusern, Pfarrwohnungen und weiteren kirchlichen Liegenschaften,
 sofern nicht aufgrund besonderer Rechtsverhältnisse der Kanton oder
 Dritte zuständig sind.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 65
 
@@ -3019,7 +3019,7 @@ und Pfarrern
 erfolgt an der Urne nach den Bestimmungen des Gesetzes über die
 politischen Rechte7 betreffend die Bestätigungswahl. Der Kirchenrat
 bestimmt deren Zeitpunkt und regelt die Einzelheiten des Verfahrens.
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 67
 
@@ -3093,7 +3093,7 @@ Kirchenrates für die Amtsdauer 2019–2023 anwendbar.
 XIV. Auf im Zeitpunkt des Inkrafttretens dieser Änderung der Kirchenordnung hängige Verfahren finden Art. 228 Abs. 1 lit. c sowie
 Abs. 3 und 4 keine Anwendung.
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 69
 
@@ -3176,7 +3176,11 @@ Kraft seit 1. Januar 2023.
 1. März 2023.
 35 Aufgehoben durch B vom 12. Juli 2022 (OS 78, 57; ABl 2022-07-15). In Kraft
 seit 1. März 2023.
-1. 4. 23 - 120
+36 Eingefügt durch B vom 27. Juni 2023 (OS 78, 417; ABl 2023-06-30). In Kraft
+seit 1. Januar 2024.
+37 Fassung gemäss B vom 27. Juni 2023 (OS 78, 417; ABl 2023-06-30). In Kraft
+seit 1. Januar 2024.
+1. 1. 24 - 123
 
 71
 
@@ -3243,18 +3247,18 @@ Seegräben
 Wald
 Wetzikon
 
-Bezirk Uster
+Bezirk Uster37
+Brüttiseller Kreuz36
 DübendorfSchwerzenbach21
 Egg
-Fällanden
 
+Fällanden
 Greifensee
 Maur
+
 Mönchaltorf
 Uster
-
 Volketswil
-Wangen-Brüttisellen
 
 72
 
@@ -3307,20 +3311,19 @@ Laufen
 Stammheim
 Weinland Mitte29
 
-Bezirk Bülach28
+Bezirk Bülach28, 37
 Breite29
 Bülach
-Dietlikon
 Eglisau
 Embrach-OberembrachLufingen
-
 Glattfelden
+
 Kloten
 Opfikon
 Rafz
 Rorbas-FreiensteinTeufen
-
 Wallisellen
+
 Wil-Hüntwangen-Wasterkingen
 
 Bezirk Dielsdorf
@@ -3338,7 +3341,7 @@ Steinmaur-Neerach
 Wehntal15
 Weiach
 
-1. 4. 23 - 120
+1. 1. 24 - 123
 
 73
 
