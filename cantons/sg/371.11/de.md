@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "371.11"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/371.11/versions/3404/show_as_json"
+version: "2024-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/371.11/versions/3555/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14554"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen
 
-vom 05.12.2017 (Stand 01.01.2023)
+vom 05.12.2017 (Stand 01.01.2024)
 
 Die Regierung des Kantons St.Gallen
 
@@ -103,13 +103,31 @@ als Verordnung:[^2]
 
 <sup>3</sup> Kommt keine Leistungsvereinbarung zustande, erlässt die kantonale Familienausgleichskasse eine Verfügung.
 
+# (2<sup>bis</sup>.) II<sup>bis</sup>. Finanzierung der Familienzulagen für Nichterwerbstätige\*
+
+###### Art. 8a\* Beitrag
+
+<sup>1</sup> Nichterwerbstätige leisten einen Beitrag von 20 Prozent ihrer AHV-Beiträge an die Finanzierung der Familienzulagen für Nichterwerbstätige nach Art. 17a des Einführungsgesetzes zur Bundesgesetzgebung über die Familienzulagen[^10], sofern ihre AHV-Beiträge den Mindestbeitrag nach Art. 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^11] übersteigen.
+
+<sup>2</sup> Für Nichterwerbstätige über dem Mindestbeitrag nach Art. 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^12] wird der geschuldete Beitrag ab dem ersten Franken berechnet.
+
+###### Art. 8b\* Verfahren
+
+<sup>1</sup> Die Familienausgleichskassen melden die eingenommenen Beitragssummen nach Art. 8a dieses Erlasses bis zum 15. Juni des nachfolgenden Jahres dem Departement des Innern mittels von der Revisionsstelle geprüftem und bestätigtem Formular.
+
+<sup>2</sup> Für Familienausgleichskassen, die keine Beiträge von Nichterwerbstätigen eingenommen haben, wird das Verfahren nach Abs. 1 dieser Bestimmung sachgemäss angewendet.
+
+<sup>3</sup> Das Departement des Innern stellt aufgrund der Meldungen den Familienausgleichskassen die entsprechende Beitragssumme in Rechnung.
+
+<sup>4</sup> Der Kanton entschädigt den Familienausgleichskassen den administrativen Aufwand für den Beitragsbezug bei den Nichterwerbstätigen mit 3 Prozent der eingenommenen Beiträge, wenigstens aber mit Fr. 500.– je Jahr.
+
 # (3.) III. Zulagenzahlungen und Lastenausgleich
 
 ###### Art. 9 Ausscheidung der Zulagen
 
 <sup>1</sup> Die Arbeitgeberin oder der Arbeitgeber scheidet die Familienzulagen betragsmässig aus, wenn sie oder er die Zulagen zusammen mit dem Lohn ausbezahlt.
 
-###### Art. 10 Lastenausgleich[^10]
+###### Art. 10 Lastenausgleich[^13]
 
 <sup>1</sup> Die Familienausgleichskassen melden der zuständigen Stelle des Departementes des Innern jährlich bis 15. Juni:
 
@@ -124,7 +142,7 @@ als Verordnung:[^2]
 
 ###### Art. 11 Kassenwechsel
 
-<sup>1</sup> Arbeitgebende und Selbständigerwerbende, deren Kassenzugehörigkeit am 1. Januar 2018 nicht Art. 8 des Einführungsgesetzes zur Bundesgesetzgebung über die Familienzulagen vom 27. Juni 2017[^11] entspricht, nehmen den Wechsel der Kassenzugehörigkeit nach Art. 7 dieses Erlasses spätestens auf 1. Januar 2021 vor.
+<sup>1</sup> Arbeitgebende und Selbständigerwerbende, deren Kassenzugehörigkeit am 1. Januar 2018 nicht Art. 8 des Einführungsgesetzes zur Bundesgesetzgebung über die Familienzulagen vom 27. Juni 2017[^14] entspricht, nehmen den Wechsel der Kassenzugehörigkeit nach Art. 7 dieses Erlasses spätestens auf 1. Januar 2021 vor.
 
 nGS 2018-011
 
@@ -135,6 +153,9 @@ nGS 2018-011
 | Erlass | Grunderlass | 2018-011 | 05.12.2017 | 01.01.2018 |
 | Art. 3, Abs. 3, b) | geändert | 2022-052 | 27.09.2022 | 01.01.2023 |
 | Art. 3, Abs. 4 | eingefügt | 2022-052 | 27.09.2022 | 01.01.2023 |
+| Gliederungstitel 2<sup>bis</sup>. | eingefügt | 2023-067 | 12.12.2023 | 01.01.2024 |
+| Art. 8a | eingefügt | 2023-067 | 12.12.2023 | 01.01.2024 |
+| Art. 8b | eingefügt | 2023-067 | 12.12.2023 | 01.01.2024 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -143,6 +164,9 @@ nGS 2018-011
 | 05.12.2017 | 01.01.2018 | Erlass | Grunderlass | 2018-011 |
 | 27.09.2022 | 01.01.2023 | Art. 3, Abs. 3, b) | geändert | 2022-052 |
 | 27.09.2022 | 01.01.2023 | Art. 3, Abs. 4 | eingefügt | 2022-052 |
+| 12.12.2023 | 01.01.2024 | Gliederungstitel 2<sup>bis</sup>. | eingefügt | 2023-067 |
+| 12.12.2023 | 01.01.2024 | Art. 8a | eingefügt | 2023-067 |
+| 12.12.2023 | 01.01.2024 | Art. 8b | eingefügt | 2023-067 |
 
 [^1]: sGS 371.1.; abgekürzt EG-FamZG.
 [^2]: Im Amtsblatt veröffentlicht am 18. Dezember 2017, ABl 2017, 3711 ff.; in Vollzug ab 1. Januar 2018.
@@ -153,5 +177,8 @@ nGS 2018-011
 [^7]: Art. 14 der eidgV über die Familienzulagen vom 31. Oktober 2007, SR 836.21.
 [^8]: sGS 371.1.
 [^9]: SR 836.2.
-[^10]: Art. 13 EG-FamZG.
-[^11]: sGS 371.1.
+[^10]: sGS 371.1 (in der Fassung gemäss II. Nachtrag).
+[^11]: SR 831.10.
+[^12]: SR 831.10.
+[^13]: Art. 13 EG-FamZG.
+[^14]: sGS 371.1.
