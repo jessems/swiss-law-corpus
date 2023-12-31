@@ -4,8 +4,8 @@ sr: "910.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Ordinanza del 16 giugno 2006 concernente le tasse dell'Ufficio federale dell'agricoltura (Ordinanza sulle tasse UFAG)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2006-415-20220101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2006-415-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente le tasse dell’Ufficio federale dell’agricoltura
 
 (Ordinanza sulle tasse UFAG)
 
-del 16 giugno 2006 (Stato 1° gennaio 2022)
+del 16 giugno 2006 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -81,15 +81,15 @@ Allegato 1
 
 |  |  | Franchi |
 |---|---|---|
-| 1 | Ordinanza del 22 settembre 1997**[^18]** sull’agricoltura biologica |  |
+| 1 | Ordinanza del 22 settembre 1997[^18] sull’agricoltura biologica |  |
 | 1.1 | Esame dell’ammissibilità della conversione per tappe (art. 9) | 200 |
 | 1.2 | Esame di una domanda di utilizzazione temporanea di ingredienti di origine agricola non autorizzati dal Dipartimento (art. 16*k* cpv. 3) | 250 |
 | 1.3 | Esame per la proroga di autorizzazioni concesse | 100 |
-| 2 | Ordinanza del 7 dicembre 1998**[^19]** sulle zone agricole |  |
+| 2 | Ordinanza del 7 dicembre 1998[^19] sulle zone agricole |  |
 | 2.1 | Decisione di non entrata nel merito su una domanda di modifica dei limiti delle zone (art. 6) | 300 |
 | 2.2 | Decisione sostanziale in merito a una domanda di modifica dei limiti delle zone (art. 6) | 600 |
 | 2.3 | Decisione sostanziale in merito a una domanda di modifica dei limiti delle zone (art. 6); più richiedenti | 1200 |
-| 3 | Ordinanza dell’UFAG del 7 dicembre 1998**[^20]** concernente il controllo dei mosti d’uva, dei succhi d’uva e dei vini destinati all’esportazione |  |
+| 3 | Ordinanza dell’UFAG del 7 dicembre 1998[^20] concernente il controllo dei mosti d’uva, dei succhi d’uva e dei vini destinati all’esportazione |  |
 | 3.1 | Analisi standard per il controllo della qualità del mosto d’uva e del succo d’uva (art. 2 cpv. 1 lett. a) | 180 |
 | 3.2 | Analisi standard per il controllo della qualità del vino e del mosto d’uva parzialmente fermentato (art. 2 cpv. 1 lett. b) | 250 |
 | 3.3 | Analisi supplementari (art. 2 cpv. 2): |  |
@@ -99,14 +99,14 @@ Allegato 1
 |  | d. lieviti e batteri lattici (analisi microbiologica) | 80 |
 |  | e. metanolo (GC) | 80 |
 |  | f. cloruri e solfati (fotometria) | 50 |
-| 4 | Ordinanza del 7 dicembre 1998**[^21]** sul materiale di moltiplicazione |  |
+| 4 | Ordinanza del 7 dicembre 1998[^21] sul materiale di moltiplicazione |  |
 | 4.1 | Trattamento di una domanda d’iscrizione nel catalogo nazionale delle varietà o nella lista delle varietà (art. 4 e 9) | 150 |
 | 4.2 | Controllo di sementi e piante (art. 22 cpv. 4): |  |
 | 4.2.1 | Prelievo di campioni | 50 |
 | 4.2.2 | Analisi completa (purezza, facoltà germinativa, numero di sementi estranee) di campioni depurati per la certificazione di sementi di: |  |
 |  | a. cereali, mais e leguminose a grossi granelli | 55 |
 |  | b. altre specie | 90 |
-| 5 | Ordinanza del DEFR del 7 dicembre 1998**[^22]** sulle sementi e i tuberi-seme |  |
+| 5 | Ordinanza del DEFR del 7 dicembre 1998[^22] sulle sementi e i tuberi-seme |  |
 | 5.1 | Esame ufficiale del valore agronomico e di utilizzazione (art. 17); tassa annua per: |  |
 |  | a. patate: |  |
 |  | 1. una varietà | 4000 |
@@ -118,20 +118,18 @@ Allegato 1
 | 5.3 | Controllo colturale su campi di sementi di pre-base e base, per campione (art. 24 cpv. 3) | 40 |
 | 5.4 | Esame e approvazione di una designazione della varietà (art. 16*a*) | 100 |
 | 6 | ... |  |
-| 7 | Ordinanza del 10 gennaio 2001**[^23]** sui concimi |  |
-| 7.1 | Trattamento di una domanda d’iscrizione di un tipo di concime nella relativa lista (art. 7) | 200 |
-| 7.2 | Trattamento di una domanda di autorizzazione di un concime (art. 10) | 200 |
-| 7.3 | Trattamento di una notifica di un concime (art. 19) | 100 |
-| 7.4 | Analisi di controllo (art. 29): |  |
-|  | analisi del compost SS, SO, conduttività, N, P, K, Ca, Mg, Cd, Cr, Cu, Hg, Ni, Pb, Zn | 570 |
-| 8 | Ordinanza del 26 ottobre 2011**[^24]** sugli alimenti per animali |  |
+| 7 | Ordinanza del 1° novembre 2023[^23] sui concimi |  |
+| 7.1 | Trattamento di una domanda d’iscrizione di un tipo di concime (art. 20) | 200 |
+| 8 | Ordinanza del 26 ottobre 2011[^24] sugli alimenti per animali |  |
 | 8.1 | Trattamento di una domanda d’iscrizione nell’elenco degli additivi autorizzati per alimenti per animali (art. 20) | 100 |
 | 8.2 | Trattamento di una domanda di autorizzazione di un additivo per alimenti per animali (art. 22) | 1400 |
 | 8.3 | Trattamento di una domanda d’iscrizione nell’elenco degli alimenti OGM per animali (art. 62) | 1400 |
 | 8.4 | Controllo degli alimenti per animali (art. 70) a condizione che il prodotto sia in ordine; in caso contrario, la tassa è calcolata secondo l’articolo 4 capoverso 2 | 70 |
 | 8.5 | Trattamento del rinnovo (art. 31) o dell’estensione di un’autorizzazione esistente (art. 22) per un additivo utilizzato negli alimenti per animali | 400 |
+| 8.6 | Maggiori controlli degli alimenti per animali provenienti da Paesi terzi, anche se non danno luogo a contestazioni (art. 58 in combinato disposto con l’art. 3 dell’ordinanza del 26 ottobre 2011[^25] sul libro dei prodotti destinati all’alimentazione animale, OLAIA), tassa per lotto | 50 |
+| 8.7 | Analisi nel quadro dei maggiori controlli di alimenti per animali provenienti da Paesi terzi (art. 58 in combinato disposto con l’art. 3 OLAIA) | costi effettivi |
 | 9 | ... |  |
-| 10 | Ordinanza del 23 ottobre 2013**[^25]** sui sistemi d’informazione nel campo dell’agricoltura |  |
+| 10 | Ordinanza del 23 ottobre 2013[^26] sui sistemi d’informazione nel campo dell’agricoltura |  |
 | 10.1 | Allacciamento di un sistema d’informazione esterno al sistema IAM del portale Internet Agate (art. 20*a* cpv. 4): |  |
 |  | a. importo forfetario unico per i lavori di allacciamento | 1300–3300 |
 |  | b. importo forfetario annuo a copertura dei costi per la licenza e l’assistenza | 500–2000 |
@@ -161,7 +159,7 @@ Allegato 2
 |  | e. Quantitativi di valorizzazione mensile per prodotto e per valorizzatore incl. i seguenti dati:– comune d’appartenenza;– cantone d’appartenenza;– azienda annuale / d’estivazione;– vendita diretta sì / no;– valorizzazione di latte biologico sì / no;– valorizzazione di latte prodotto da animali cui non vengono somministrati insilati sì / no | 0.50 per prodotto trasformato in base alla lista dei prodotti della TSM e per valorizzatore del latte, al massimo<br>però 5 per valorizzatore del latte |
 | 1.3 | Non sono riscosse tasse |  |
 |  | a. da aziende soggette all’obbligo di comunicare i dati che esse stesse acquisiscono dati sul latte; |  |
-|  | b. per l’acquisizione di dati sul latte di cui agli allegati 1 e 2 dell’ordinanza del 30 ottobre 2002[^26] sulle organizzazioni di categoria e sulle organizzazioni di produttori. |  |
+|  | b. per l’acquisizione di dati sul latte di cui agli allegati 1 e 2 dell’ordinanza del 30 ottobre 2002[^27] sulle organizzazioni di categoria e sulle organizzazioni di produttori. |  |
 | 2 | Valutazioni standard |  |
 |  | Abbonamento annuale per l’accesso alla piattaforma di valutazione dell’UFAG per poter accedere a valutazioni standard dei seguenti ambiti:– Strutture delle aziende lattiere svizzere– Valorizzazione– Mercato– Uscite della Confederazione | Abbonamento<br>per 1 persona fisica 300 all’anno; abbonamento aziendale (2–5 persone fisiche) 600 all’anno |
 | 3 | Valutazioni individuali su richiesta e acquisizione di singole valutazioni standard |  |
@@ -172,7 +170,7 @@ Allegato 3
 
 (art. 4 cpv. 1<sup>bis</sup>)
 
-# Tasse per prestazioni e decisioni in relazione all’ordinanza del 31 ottobre 2018[^27] sulla salute dei vegetali (OSalV)
+# Tasse per prestazioni e decisioni in relazione all’ordinanza del 31 ottobre 2018[^28] sulla salute dei vegetali (OSalV)
 
 |  |  | Franchi/tempo richiesto/ spese effettive |
 |---|---|---|
@@ -232,6 +230,7 @@ Allegato 3
 [^22]: RS 916.151.1
 [^23]: RS 916.171
 [^24]: RS 916.307
-[^25]: RS 919.117.71
-[^26]: RS 919.117.72
-[^27]: RS 916.20
+[^25]: RS 916.307.1
+[^26]: RS 919.117.71
+[^27]: RS 919.117.72
+[^28]: RS 916.20
