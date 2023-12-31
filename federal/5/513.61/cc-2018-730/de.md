@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/730"
 title: "Verordnung vom 21. November 2018 über die Militärische Sicherheit (VMS)"
 short: "VMS"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/730/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2018-730-20230901-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/730/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2018-730-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Militärische Sicherheit
 
 (VMS)
 
-vom 21. November 2018 (Stand am 1. September 2023)
+vom 21. November 2018 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -32,7 +32,7 @@ verordnet:
 
 Diese Verordnung regelt die Aufgaben im Bereich Militärische Sicherheit und ihre Wahrnehmung durch folgende Organe:
 
-- a. Informations- und Objektsicherheit (IOS) im Generalsekretariat des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS);
+- a.[^2] Integrale Sicherheit Verteidigung (IS V);
 - b. Militärpolizei (MP);
 - c. Dienst für präventiven Schutz der Armee (DPSA).
 
@@ -55,7 +55,7 @@ Die Organe der Militärischen Sicherheit beschaffen die Informationen, die zur E
 Zur Erfüllung der Aufgaben nach dieser Verordnung arbeiten die Organe der Militärischen Sicherheit mit den militärischen und zivilen Fachstellen zusammen, insbesondere mit:
 
 - a. den zivilen Sicherheitsorganen des Bundes, der Kantone und der Gemeinden;
-- b. den Sicherheitsbeauftragten der Industrie;
+- b.[^3] …
 - c. den Umweltstellen des Bundes, der Kantone und der Gemeinden.
 
 <sup>2</sup> Die Organe der Militärischen Sicherheit unterstützen sich gegenseitig.
@@ -66,37 +66,36 @@ Zur Erfüllung der Aufgaben nach dieser Verordnung arbeiten die Organe der Milit
 
 <sup>2</sup> Im Assistenz- und im Aktivdienst können die Organe der Militärischen Sicherheit Personendaten nach Absatz 1 ohne Wissen der betroffenen Personen bearbeiten, soweit es aufgrund überwiegender öffentlicher Interessen erforderlich ist.
 
-<sup>3</sup> Im Übrigen sind die Bestimmungen des Bundesgesetzes vom 21. März 1997[^2] über Massnahmen zur Wahrung der inneren Sicherheit, des Militärstrafprozesses vom 23. März 1979[^3] und des Datenschutzgesetzes vom 25. September 2020[^4] anwendbar.[^5]
+<sup>3</sup> Im Übrigen sind die Bestimmungen des Bundesgesetzes vom 21. März 1997[^4] über Massnahmen zur Wahrung der inneren Sicherheit, des Militärstrafprozesses vom 23. März 1979[^5] und des Datenschutzgesetzes vom 25. September 2020[^6] anwendbar.[^7]
 
-###### Art. 5[^6] Ausnahme von der Pflicht zur Meldung der Bearbeitungstätigkeiten an den EDÖB
+###### Art. 5[^8] Ausnahme von der Pflicht zur Meldung der Bearbeitungstätigkeiten an den EDÖB
 
 <sup>1</sup> Datenbearbeitungstätigkeiten, die im Rahmen eines Assistenz- oder eines Aktivdienstes durchgeführt werden, müssen dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) nicht gemeldet werden, wenn dies die Informationsbeschaffung und die Erfüllung der Aufgaben nach dieser Verordnung gefährden würde.
 
 <sup>2</sup> Die Organe der Militärischen Sicherheit informieren den EDÖB in einer allgemeinen Form über diese Datenbearbeitungstätigkeiten.
 
-# 3. Abschnitt: IOS
+# 3. Abschnitt:[^9] IS V
 
 ###### Art. 6 Aufgaben
 
-<sup>1</sup> Die IOS leitet das Sicherheitsmanagement des VBS und der Armee für die Sicherheit von Personen und von militärischen Informationen sowie für den Schutz militärischer Objekte.
+<sup>1</sup> Die IS V leitet das Sicherheitsmanagement der Gruppe Verteidigung und der Armee für die Sicherheit von Personen, Informationen, militärischen Bauten und Armeematerial.
 
 <sup>2</sup>
 
-Sie erfüllt folgende Aufgaben:
+Sie erfüllt in diesen Bereichen folgende Aufgaben:
 
-- a. Sie erstellt Konzepte für die Sicherheit und den Schutz in den Bereichen nach Absatz 1.
-- b. Sie steuert und unterstützt die Ausbildung in diesen Bereichen.
-- c. Sie unterstützt die Sicherheitsverantwortliche oder den Sicherheitsverantwortlichen des VBS beim Erlass von Weisungen und Richtlinien in diesen Bereichen.
-- d. Sie gewährleistet die Sicherheitsberatung in diesen Bereichen.
-- e. Sie führt im VBS, in der Armee und in der Industrie in diesen Bereichen ein fachspezifisches Controlling durch und regelt die dafür erforderlichen Meldepflichten.
-- f. Sie verfügt über Kontrollrechte im VBS, in der Armee und in der Industrie.
-- g. Sie instruiert Widerhandlungen von Bundesangestellten gegen Sicherheits- und Schutzmassnahmen.
-- h. Sie sorgt für die Ausarbeitung und den Vollzug von Informationsschutzvereinbarungen mit dem Ausland.
-- i. Sie stellt Sicherheitsbescheinigungen für Geheimnisträgerinnen und -träger aus.
+- a. Sie erstellt Konzepte für Sicherheit und Schutz.
+- b. Sie erarbeitet die nötigen Vorgaben und überwacht deren Vollzug.
+- c. Sie steuert und unterstützt die Ausbildung.
+- d. Sie gewährleistet die Sicherheitsberatung.
+- e. Sie führt ein fachspezifisches Controlling und legt die dafür erforderlichen Meldepflichten fest.
+- f. Sie gewährleistet im Zusammenhang mit Munition und Explosivstoffen den Katastrophenschutz im Sinne von Artikel 10 des Umweltschutzgesetzes vom 7. Oktober 1983[^10].
 
-###### Art. 7 Organisation
+<sup>3</sup> Sie verfügt im Rahmen ihrer Aufgaben über Kontrollrechte in der Gruppe Verteidigung und in der Armee.
 
-Die IOS setzt sich aus zivilen Bundesangestellten zusammen.
+###### Art. 7
+
+Aufgehoben
 
 # 4. Abschnitt: MP
 
@@ -150,7 +149,7 @@ Er erfüllt folgende Aufgaben:
 - b. Er koordiniert den damit zusammenhängenden Informationsaustausch innerhalb der Armee und mit den zivilen Behörden.
 - c. Er berät und unterstützt die armeeinternen Stellen im Bereich Eigenschutz.
 
-<sup>3</sup> Er kann zur Erfüllung seiner gesetzlichen Aufgaben im Rahmen von Einsätzen im Ausland mit ausländischen Behörden und Kommandostellen auf bi- und multilateraler Ebene zusammenarbeiten. Regelmässige Kontakte bedürfen einer jährlichen Genehmigung durch den Bundesrat.[^7]
+<sup>3</sup> Er kann zur Erfüllung seiner gesetzlichen Aufgaben im Rahmen von Einsätzen im Ausland mit ausländischen Behörden und Kommandostellen auf bi- und multilateraler Ebene zusammenarbeiten. Regelmässige Kontakte bedürfen einer jährlichen Genehmigung durch den Bundesrat.[^11]
 
 ###### Art. 12 Organisation
 
@@ -158,23 +157,28 @@ Der DPSA setzt sich aus militärischem Personal zusammen.
 
 # 6. Abschnitt: Schlussbestimmungen
 
-###### Art. 13 Vollzug
+###### Art. 13[^12] Vollzug
 
-Die Generalsekretärin oder der Generalsekretär des VBS und die Chefin oder der Chef der Armee vollziehen diese Verordnung und erlassen die erforderlichen Weisungen.
+Die Chefin oder der Chef der Armee vollzieht diese Verordnung und erlässt die erforderlichen Weisungen.
 
 ###### Art. 14 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 14. Dezember 1998<sup>[^8]</sup> über die Militärische Sicherheit wird aufgehoben.
+Die Verordnung vom 14. Dezember 1998<sup>[^13]</sup> über die Militärische Sicherheit wird aufgehoben.
 
 ###### Art. 15 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 
 [^1]: SR 510.10
-[^2]: SR 120
-[^3]: SR 322.1
-[^4]: SR 235.1
-[^5]: Fassung gemäss Anhang 2 Ziff. II 64 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^6]: Fassung gemäss Anhang 2 Ziff. II 64 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^7]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 774).
-[^8]: [AS 1999 887; 2003 5011 Ziff. II 2; 2008 6405 Ziff. III; 2016 1785 Anhang Ziff. 3]
+[^2]: Fassung gemäss Ziff. II 11 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
+[^3]: Aufgehoben durch Ziff. II 11 der V vom 22. Nov. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 746).
+[^4]: SR 120
+[^5]: SR 322.1
+[^6]: SR 235.1
+[^7]: Fassung gemäss Anhang 2 Ziff. II 64 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^8]: Fassung gemäss Anhang 2 Ziff. II 64 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^9]: Fassung gemäss Ziff. II 11 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
+[^10]: SR 814.01
+[^11]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 774).
+[^12]: Fassung gemäss Ziff. II 11 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
+[^13]: [AS 1999 887; 2003 5011 Ziff. II 2; 2008 6405 Ziff. III; 2016 1785 Anhang Ziff. 3]

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/730"
 title: "Ordinanza del 21 novembre 2018 sulla sicurezza militare (OSM)"
 short: "OSM"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/730/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2018-730-20230901-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/730/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2018-730-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla sicurezza militare
 
 (OSM)
 
-del 21 novembre 2018 (Stato 1° settembre 2023)
+del 21 novembre 2018 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -32,7 +32,7 @@ ordina:
 
 La presente ordinanza disciplina i compiti nell’ambito della sicurezza militare e la loro assunzione da parte degli organi seguenti:
 
-- a. la Sicurezza delle informazioni e degli oggetti (SIO) in seno alla Segreteria generale del Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS);
+- a.[^2] la Sicurezza integrale Difesa (SI D);
 - b. la Polizia militare (PM);
 - c. il Servizio di protezione preventiva dell’esercito (SPPEs).
 
@@ -55,7 +55,7 @@ Gli organi della sicurezza militare acquisiscono le informazioni necessarie per 
 Per l’adempimento dei compiti secondo la presente ordinanza, gli organi della sicurezza militare collaborano con i servizi specializzati militari e civili, in particolare con:
 
 - a. gli organi di sicurezza civili della Confederazione, dei Cantoni e dei Comuni;
-- b. gli incaricati della sicurezza dell’industria;
+- b.[^3] ...
 - c. i servizi della Confederazione, dei Cantoni e dei Comuni incaricati della protezione dell’ambiente.
 
 <sup>2</sup> Gli organi della sicurezza militare si assistono reciprocamente.
@@ -66,37 +66,36 @@ Per l’adempimento dei compiti secondo la presente ordinanza, gli organi della 
 
 <sup>2</sup> In servizio d’appoggio e in servizio attivo, gli organi della sicurezza militare possono trattare dati personali secondo il capoverso 1 all’insaputa della persona interessata, nella misura in cui interessi pubblici preponderanti lo rendano necessario.
 
-<sup>3</sup> Del rimanente, sono applicabili le disposizioni della legge federale del 21 marzo 1997[^2] sulle misure per la salvaguardia della sicurezza interna, della procedura penale militare del 23 marzo 1979[^3] e della legge federale del 25 settembre 2020[^4] sulla protezione dei dati.[^5]
+<sup>3</sup> Del rimanente, sono applicabili le disposizioni della legge federale del 21 marzo 1997[^4] sulle misure per la salvaguardia della sicurezza interna, della procedura penale militare del 23 marzo 1979[^5] e della legge federale del 25 settembre 2020[^6] sulla protezione dei dati.[^7]
 
-###### Art. 5[^6] Deroga all’obbligo di notificare le attività di trattamento all’IFPDT
+###### Art. 5[^8] Deroga all’obbligo di notificare le attività di trattamento all’IFPDT
 
 <sup>1</sup> Le attività di trattamento di dati eseguite nel quadro di un servizio d’appoggio o di un servizio attivo non devono essere notificate all’Incaricato federale della protezione dei dati e della trasparenza (IFPDT), se ciò può pregiudicare l’acquisizione d’informazioni e l’adempimento dei compiti secondo la presente ordinanza.
 
 <sup>2</sup> Gli organi della sicurezza militare informano in maniera generale l’IFPDT su tali attività di trattamento di dati.
 
-# Sezione 3: SIO
+# Sezione 3:[^9] SI D
 
 ###### Art. 6 Compiti
 
-<sup>1</sup> La SIO dirige la gestione della sicurezza del DDPS e dell’esercito per quanto riguarda la sicurezza delle persone e delle informazioni militari nonché la protezione di oggetti militari.
+<sup>1</sup> La SI D dirige la gestione della sicurezza dell’Aggruppamento Difesa e dell’esercito per quanto riguarda la sicurezza delle persone, delle informazioni, delle costruzioni militari e del materiale dell’esercito.
 
 <sup>2</sup>
 
-La SIO adempie i compiti seguenti:
+In questi settori adempie i compiti seguenti:
 
-- a. allestisce concetti per la sicurezza e la protezione negli ambiti di cui al capoverso 1;
-- b. dirige e appoggia l’istruzione in tali ambiti;
-- c. appoggia i responsabili della sicurezza del DDPS nell’emanazione di istruzioni e direttive in tali ambiti;
-- d. garantisce la consulenza in materia di sicurezza in tali ambiti;
-- e. esegue in seno al DDPS, all’esercito e all’industria una supervisione tecnica specifica in tali ambiti e disciplina gli obblighi d’annuncio necessari;
-- f. dispone di diritti di controllo nel DDPS, nell’esercito e nell’industria;
-- g. istruisce i casi d’infrazione alle misure di sicurezza e protezione da parte di impiegati dell’Amministrazione federale;
-- h. provvede all’elaborazione e all’esecuzione di convenzioni con l’estero in materia di protezione delle informazioni;
-- i. rilascia attestazioni di sicurezza per i depositari di segreti.
+- a. allestisce concetti per la sicurezza e la protezione;
+- b. elabora le direttive necessarie e ne sorveglia l’esecuzione;
+- c. dirige e appoggia l’istruzione;
+- d. garantisce la consulenza in materia di sicurezza;
+- e. esegue una supervisione tecnica specifica e disciplina gli obblighi d’annuncio necessari;
+- f. in relazione alle munizioni e alle sostanze esplosive, garantisce la protezione dalle catastrofi secondo l’articolo 10 della legge del 7 ottobre 1983[^10] sulla protezione dell’ambiente;
 
-###### Art. 7 Organizzazione
+<sup>3</sup> Nell’ambito dei propri compiti dispone di diritti di controllo in seno all’Aggruppamento Difesa e all’esercito.
 
-La SIO è composta da impiegati civili della Confederazione.
+###### Art. 7
+
+*Abrogato*
 
 # Sezione 4: PM
 
@@ -150,7 +149,7 @@ Il SPPEs adempie i compiti seguenti:
 - b. coordina il relativo scambio di informazioni in seno all’esercito e con le autorità civili;
 - c. fornisce consulenza e sostegno agli organi interni all’esercito nell’ambito dell’autoprotezione.
 
-<sup>3</sup> Per adempiere i suoi compiti stabiliti dalla legge, nel quadro di impieghi all’estero può collaborare con autorità e posti di comando stranieri a livello bilaterale e multilaterale. In caso di contatti regolari è necessaria un’autorizzazione annuale da parte del Consiglio federale.[^7]
+<sup>3</sup> Per adempiere i suoi compiti stabiliti dalla legge, nel quadro di impieghi all’estero può collaborare con autorità e posti di comando stranieri a livello bilaterale e multilaterale. In caso di contatti regolari è necessaria un’autorizzazione annuale da parte del Consiglio federale.[^11]
 
 ###### Art. 12 Organizzazione
 
@@ -158,23 +157,28 @@ Il SPPEs è composto da personale militare.
 
 # Sezione 6: Disposizioni finali
 
-###### Art. 13 Esecuzione
+###### Art. 13[^12] Esecuzione
 
-Il segretario generale del DDPS e il capo dell’esercito sono incaricati dell’esecuzione della presente ordinanza ed emanano le istruzioni necessarie.
+Il capo dell’esercito è incaricato dell’esecuzione della presente ordinanza ed emana le istruzioni necessarie.
 
 ###### Art. 14 Abrogazione di un altro atto normativo
 
-L’ordinanza del 14 dicembre 1998[^8] sulla sicurezza militare è abrogata.
+L’ordinanza del 14 dicembre 1998[^13] sulla sicurezza militare è abrogata.
 
 ###### Art. 15 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2019.
 
 [^1]: RS 510.10
-[^2]: RS 120
-[^3]: RS 322.1
-[^4]: RS 235.1
-[^5]: Nuovo testo giusta l’all. 2 n. II 64 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^6]: Nuovo testo giusta l’all. 2 n. II 64 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^7]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 774).
-[^8]: [RU 1999 887, 2003 5011 n. II 2, 2008 6405 n. III, 2016 1785 all. n. 3]
+[^2]: Nuovo testo giusta il n. II 11 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^3]: Abrogata dal n. II 11 dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 746).
+[^4]: RS 120
+[^5]: RS 322.1
+[^6]: RS 235.1
+[^7]: Nuovo testo giusta l’all. 2 n. II 64 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^8]: Nuovo testo giusta l’all. 2 n. II 64 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^9]: Nuovo testo giusta il n. II 11 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^10]: RS 814.01
+[^11]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 774).
+[^12]: Nuovo testo giusta il n. II 11 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^13]: [RU 1999 887, 2003 5011 n. II 2, 2008 6405 n. III, 2016 1785 all. n. 3]
