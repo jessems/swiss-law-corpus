@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "175.515"
 title: "DÉCRET fixant les modalités d'application de la loi sur les péréquations intercommunales"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214810/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/245844/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19133"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2022 (Actuelle)
-Document généré le : 15.03.2022
+Entrée en vigueur dès le 01.01.2024 jusqu'au 31.12.2024 (Actuelle)
+Document généré le : 24.09.2024
 
 DÉCRET
 175.515
@@ -250,6 +250,18 @@ Dispositions transitoires du décret du 14 décembre 2021 5
 
 48 points d'impôt communaux.
 
+Art. 9e
+
+Dispositions transitoires du décret du 12 décembre 2023 6
+
+1 Pour l'année 2024, le plafond de l'effort prévu à l'article 5 du présent décret est maintenu à 48 points
+
+d'impôt communaux.
+
+2 Pour l'année 2024, le plafond de l'aide prévu à l'article 7 du présent décret est fixé à 10 points d'impôt
+
+communaux.
+
 Art. 10
 
 2
@@ -265,10 +277,12 @@ conformément à l'article 10 ci-dessus.
 
 4
 5
+6
 2
 
 Modifié par le décret du 18.12.2019 entré en vigueur le 01.01.2020
 Modifié par le décret du 14.12.2021 entré en vigueur le 01.01.2022
+Modifié par le décret du 12.12.2023 entré en vigueur le 01.01.2024
 Modifié par le décret du 13.09.2016 entré en vigueur le 01.01.2019
 
 4
