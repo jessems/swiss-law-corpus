@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60"
 title: "Loi sur le tourisme"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/218616/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/239407/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31512"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 1 60: Loi sur le tourisme (LTour)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2021
+Dernières modifications au 1er janvier 2024
 
 Loi sur le tourisme
 (LTour)
@@ -78,7 +78,7 @@ publiques ou privées, et de les coordonner;(11)
 Source SILGENEVE PUBLIC, 1
 
 rsGE I 1 60: Loi sur le tourisme (LTour)
-g) de mettre en œuvre une politique active de promotion touristique de Genève, en Suisse et à l’étranger;(11)
+g) de mettre en œuvre une politique active de promotion touristique de Genève, en Suisse et à l’étranger; (11)
 h) de veiller au développement coordonné des activités et de la promotion touristique à l’échelle régionale,
 nationale et internationale;(11)
 i) de décider de l’octroi d’une aide financière à des projets privés ou publics en faveur du développement du
@@ -135,7 +135,7 @@ Il est perçu une taxe de séjour, dont le produit est affecté au financement d
 l'assistance touristiques, ainsi que de manifestations et d'installations directement liées au tourisme, créées
 pour les hôtes et utiles de manière prépondérante à ceux-ci. Une partie du produit de cette taxe de séjour est
 également affectée au financement d’un titre de transport valable sur Unireso et à d’autres avantages et offres
-pour la durée du séjour des touristes; la part en est fixée par le Conseil d’Etat.(16)
+pour la durée du séjour des touristes; la part en est fixée par le Conseil d’Etat. (16)
 Art. 9
 Assujettissement
 Sont assujettis à la taxe de séjour tous les hôtes de passage ou en séjour, qui n’ont pas leur domicile fiscal
@@ -158,7 +158,7 @@ Mode de perception
 La taxe de séjour est perçue par personne et par nuitée ou par forfait.
 Art. 12(5) Taxe par nuitée
 1 La taxe de séjour, par personne et par nuitée, fait l’objet d’un tarif unique compris entre 3,5 francs et 5 francs,
-qui est fixé par le règlement d’application de la présente loi. (16)
+qui est fixé par le règlement d’application de la présente loi.(16)
 2 En dérogation à l’alinéa 1, la taxe de séjour pour les nuitées dans les campings est comprise entre 2 francs
 et 3 francs.(16)
 3 Le montant de la taxe est adopté par le Conseil d'Etat après consultation des organismes concernés. Il en va
@@ -180,7 +180,7 @@ Débiteurs de la taxe
 une place de camping, une auberge de jeunesse ou toute autre forme d’établissement d’hébergement, ou qui
 tire profit d’une chose louée.(16)
 2 Le débiteur de la taxe de séjour par personne et par nuitée est responsable de son encaissement auprès des
-hôtes ou des locataires et de son versement à l’autorité de perception.(16)
+hôtes ou des locataires et de son versement à l’autorité de perception. (16)
 3 Le débiteur de la taxe par personne et par nuitée peut conclure un accord avec un exploitant de plateforme
 électronique d’hébergement portant sur l’encaissement par ce dernier de la taxe de séjour par personne et par
 nuitée auprès du touriste et son versement à l’autorité de perception. Cela présuppose l’existence d’un contrat
@@ -199,7 +199,7 @@ l’autorité de perception jusqu’au 31 janvier de l’année suivante au plus
 3 L’autorité de perception contrôle la liste récapitulative. Elle rend une décision de taxation motivée lorsqu’elle
 s’écarte des indications fournies par le débiteur de la taxe.
 4 Le débiteur de la taxe forfaitaire au sens de l’article 15, alinéa 4, remplit chaque année une formule de
-déclaration. Sur la base de cette formule, l’autorité de perception établit et notifie un bordereau de taxation.(16)
+déclaration. Sur la base de cette formule, l’autorité de perception établit et notifie un bordereau de taxation. (16)
 
 Chapitre V
 
@@ -268,7 +268,7 @@ entre 130 et 180 francs
 5 Pour l’année civile 2021, la taxe visée aux alinéas 1 à 4 n’est pas perçue. (17)
 6 Pour l’année civile 2022, la taxe visée aux alinéas 1 à 4 est perçue pour moitié. (17)
 Art. 25B(5) Imposition dans le temps
-1 La taxe est exigible dès le 1er janvier pour l'année civile en cours. En cas de nouvelle activité assujettie à la
+1 La taxe est exigible dès le 1 er janvier pour l'année civile en cours. En cas de nouvelle activité assujettie à la
 taxe de promotion du tourisme au sens de l'article 25, la taxe est calculée au prorata du nombre de mois restant
 à courir jusqu'à la fin de l'année civile.
 2 En cas de cessation de l'activité en cours d'année civile, l'autorité de perception émet un bordereau calculé
@@ -302,10 +302,7 @@ Dispositions communes
 
 Art. 28
 Rôles des débiteurs de taxes – Renseignements
-1 Les rôles des débiteurs de taxes sont établis et mis à jour par les autorités de perception.
-2 Les autorités communales de taxation en matière de taxe professionnelle sont tenues de fournir gratuitement
-à l’autorité de perception tous les renseignements nécessaires à la création et à la tenue des rôles des débiteurs
-de taxes, au sens des articles 15, alinéa 1, et 25.
+Les rôles des débiteurs de taxes sont établis et mis à jour par les autorités de perception.
 Art. 29
 Taxation d’office
 1 Lorsque le débiteur de la taxe ne fournit pas en temps voulu les indications nécessaires pour la taxation, ou
@@ -338,16 +335,16 @@ au recouvrement conformément à la loi fédérale sur la poursuite pour dettes 
 Art. 32(5) Intérêt
 1 Le montant des taxes porte intérêt au taux fixé selon les dispositions de l’article 28 de la loi relative à la
 perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008,
-dès le 1er janvier de l’année qui suit celle pour laquelle la taxe est due.(7)
+dès le 1er janvier de l’année qui suit celle pour laquelle la taxe est due. (7)
 2 Le montant des émoluments, frais et amendes porte intérêt au taux fixé selon les dispositions de l’article 28
 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales,
 du 26 juin 2008, dès l’expiration du délai de 30 jours à compter de la notification de la décision. (7)
+3 Les montants des taxes arriérées au sens de l’article 31, alinéa 1, portent également intérêt au taux fixé selon
+les dispositions de l’article 28 de la loi relative à la perception et aux garanties des impôts des personnes
+
 Source SILGENEVE PUBLIC, 5
 
 rsGE I 1 60: Loi sur le tourisme (LTour)
-3 Les montants des taxes arriérées au sens de l’article 31, alinéa 1, portent également intérêt au taux fixé selon
-
-les dispositions de l’article 28 de la loi relative à la perception et aux garanties des impôts des personnes
 physiques et des personnes morales, du 26 juin 2008, dès le 1 er janvier de l’année qui suit celle pour laquelle
 la taxe est due.(7)
 4 L'intérêt se calcule sur tous les montants impayés pour quelque raison que ce soit dans la mesure où ils sont
@@ -401,12 +398,12 @@ Modifications :
 3. n. : 4/2; n.t. : titre V; a. : 36
 4. n.t. : 10/a
 5. n. : 8 phr. 2, 25A, 25B, 31A, 33A, 36;
-n.t. : 2/b, 4/1c, 4/1d, 5/2, chap. III du titre
-I, 6, 7, 12, 14, 17/1d, 18, 19, chap. IV du
-titre III, 25, 26, 32;
-a. : 17/1a, 17/1b, 17/1c, chap. II du titre
-III 20-21, chap. III du titre III 22, 23, 24,
-titre V (d. : titre VI >> titre V)
+n.t. : 2/b, 4/1c, 4/1d, 5/2, chap. III du
+titre I, 6, 7, 12, 14, 17/1d, 18, 19, chap. IV
+du titre III, 25, 26, 32;
+a. : 17/1a, 17/1b, 17/1c, chap. II du
+titre III, 20, 21, chap. III du titre III, 22, 23,
+24, titre V (d. : titre VI >> titre V)
 6. n.t. : 35
 7. n.t. : 32/1, 32/2, 32/3
 8. n.t. : 10/a
@@ -440,6 +437,7 @@ vigueur
 27.01.2007
 01.01.2009
 01.01.2010
+
 Source SILGENEVE PUBLIC, 6
 
 rsGE I 1 60: Loi sur le tourisme (LTour)
@@ -466,6 +464,7 @@ titre III >> chap. VI)
 n.t. : 1/2a, 3/3, 4/3, 8 phr. 2, 12/1, 15/1,
 15/2, 16/1, 16/4, 18
 17. n. : 25A/5, 25A/6, 25C
+18. a. : 28/2
 
 31.08.2010
 
@@ -492,7 +491,9 @@ n.t. : 1/2a, 3/3, 4/3, 8 phr. 2, 12/1, 15/1,
 01.01.2020
 
 29.01.2021
+11.05.2023
 
 01.01.2021
+01.01.2024
 
 Source SILGENEVE PUBLIC, 7
