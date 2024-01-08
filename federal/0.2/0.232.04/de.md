@@ -4,8 +4,8 @@ sr: "0.232.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/620_620_620"
 title: "Pariser Übereinkunft vom 20. März 1883 zum Schutz des gewerblichen Eigentums, revidiert in Stockholm am 14. Juli 1967"
 lang: "de"
-version: "2021-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20211005/de/xml/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20211005-de-xml-8.xml"
+version: "2024-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20240109/de/xml/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20240109-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Pariser Übereinkunft <br>zum Schutz des gewerblichen Eigentums <br>revidiert in
 
 Abgeschlossen in Stockholm am 14. Juli 1967 <br>Von der Bundesversammlung genehmigt am 2. Dezember 1969[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 26. Januar 1970 <br>In Kraft getreten für die Schweiz am 26. April 1970
 
-(Stand am 5. Oktober 2021)
+(Stand am 9. Januar 2024)
 
 ###### Art. 1 [Errichtung des Verbandes – Bereich des gewerblichen Eigentums]
 
@@ -83,7 +83,7 @@ Hinsichtlich der Merkmale, die in der oder den Anmeldungen, deren Priorität in 
 
 G. – 1) Ergibt die Prüfung, dass eine Patentanmeldung nicht einheitlich ist, so kann der Anmelder die Anmeldung in eine Anzahl von Teilanmeldungen teilen, wobei ihm für jede Teilanmeldung als Anmeldezeitpunkt der Zeitpunkt der ursprünglichen Anmeldung und gegebenenfalls das Prioritätsvorrecht erhalten bleiben.
 
-<sup>(2)</sup> Der Anmelder kann auch von sich aus die Patentanmeldung teilen, wobei ihm für jede Teilanmeldung als Anmeldezeitpunkt der Zeitpunkt der ursprünglichen Anmeldung und gegebenenfalls das Prioritätsvorrecht erhalten bleiben. Jedem Verbandsland steht es frei, die Bedingungen festzulegen, unter denen diese Teilung zugelassen wird.
+2) Der Anmelder kann auch von sich aus die Patentanmeldung teilen, wobei ihm für jede Teilanmeldung als Anmeldezeitpunkt der Zeitpunkt der ursprünglichen Anmeldung und gegebenenfalls das Prioritätsvorrecht erhalten bleiben. Jedem Verbandsland steht es frei, die Bedingungen festzulegen, unter denen diese Teilung zugelassen wird.
 
 H. – Die Priorität kann nicht deshalb verweigert werden, weil bestimmte Merkmale der Erfindung, für welche die Priorität beansprucht wird, nicht in den in der Patentanmeldung des Ursprungslandes aufgestellten Patentansprüchen enthalten sind, sofern nur die Gesamtheit der Anmeldungsunterlagen diese Merkmale deutlich offenbart.
 
@@ -178,7 +178,8 @@ Die gewerblichen Muster und Modelle werden in allen Verbandsländern geschützt.
 
 2) Das Verbot der amtlichen Prüf‑ und Gewährzeichen und ‑stempel findet nur dann Anwendung, wenn die Marken mit diesen Zeichen für gleiche oder gleichartige Waren bestimmt sind.
 
-- 3) a) Für die Anwendung dieser Bestimmungen kommen die Verbandsländer überein, durch Vermittlung des Internationalen Büros ein Verzeichnis der staatlichen Hoheitszeichen und amtlichen Prüf‑ und Gewährzeichen und ‑stempel auszutauschen, die sie jetzt oder in Zukunft unumschränkt oder in gewissen Grenzen unter den Schutz dieses Artikels zu stellen wünschen; dies gilt auch für alle späteren Änderungen dieses Verzeichnisses. Jedes Verbandsland soll die notifizierten Verzeichnisse rechtzeitig öffentlich zugänglich machen. Diese Notifikation ist jedoch für Staatsflaggen nicht erforderlich.
+- 3) a) Für die Anwendung dieser Bestimmungen kommen die Verbandsländer überein, durch Vermittlung des Internationalen Büros ein Verzeichnis der staatlichen Hoheitszeichen und amtlichen Prüf‑ und Gewährzeichen und ‑stempel auszutauschen, die sie jetzt oder in Zukunft unumschränkt oder in gewissen Grenzen unter den Schutz dieses Artikels zu stellen wünschen; dies gilt auch für alle späteren Änderungen dieses Verzeichnisses. Jedes Verbandsland soll die notifizierten Verzeichnisse rechtzeitig öffentlich zugänglich machen.
+- Diese Notifikation ist jedoch für Staatsflaggen nicht erforderlich.
 - b) Die Bestimmungen des Absatzes 1) Buchstabe b) sind nur auf die Wappen, Flaggen und anderen Kennzeichen, Sigel und Bezeichnungen der internationalen zwischenstaatlichen Organisationen anwendbar, die diese durch Vermittlung des Internationalen Büros den Verbandsländern mitgeteilt haben.
 
 4) Jedes Verbandsland kann innerhalb einer Frist von zwölf Monaten nach dem Eingang der Notifikation seine etwaigen Einwendungen durch das Internationale Büro dem betreffenden Land oder der betreffenden internationalen zwischenstaatlichen Organisation übermitteln.
@@ -363,7 +364,7 @@ Der Handelsname wird in allen Verbandsländern, ohne Verpflichtung zur Hinterleg
 - 6) a) Der Exekutivausschuss
   - i) bereitet den Entwurf der Tagesordnung der Versammlung vor;
   - ii) unterbreitet der Versammlung Vorschläge zu den vom Generaldirektor vorbereiteten Entwürfen des Programms und des Zweijahres-Haushaltsplans[^7] des Verbandes;
-  - iii)[^8] ...
+  - iii)[^8] …
   - iv) unterbreitet der Versammlung mit entsprechenden Bemerkungen die periodischen Berichte des Generaldirektors und die jährlichen Berichte über die Rechnungsprüfung;
   - v) trifft alle zweckdienlichen Massnahmen zur Durchführung des Programms des Verbandes durch den Generaldirektor in Übereinstimmung mit den Beschlüssen der Versammlung und unter Berücksichtigung der zwischen zwei ordentlichen Tagungen der Versammlung eintretenden Umstände;
   - vi) nimmt alle anderen Aufgaben wahr, die ihm im Rahmen dieser Übereinkunft übertragen werden.
@@ -405,8 +406,7 @@ Der Handelsname wird in allen Verbandsländern, ohne Verpflichtung zur Hinterleg
 ###### Art. 16 [Finanzen]
 
 - 1) a) Der Verband hat einen Haushaltsplan.
-- b) Der Haushaltsplan des Verbandes umfasst die eigenen Einnahmen und Ausgaben des Verbandes, dessen Beitrag zum Haushaltsplan der gemeinsamen
-- Ausgaben der Verbände sowie gegebenenfalls den dem Haushaltsplan der Konferenz der Organisation zur Verfügung gestellten Betrag.
+- b) Der Haushaltsplan des Verbandes umfasst die eigenen Einnahmen und Ausgaben des Verbandes, dessen Beitrag zum Haushaltsplan der gemeinsamen Ausgaben der Verbände sowie gegebenenfalls den dem Haushaltsplan der Konferenz der Organisation zur Verfügung gestellten Betrag.
 - c) Als gemeinsame Ausgaben der Verbände gelten die Ausgaben, die nicht ausschliesslich dem Verband, sondern auch einem oder mehreren anderen von der Organisation verwalteten Verbände zuzurechnen sind. Der Anteil des Verbandes an diesen gemeinsamen Ausgaben entspricht dem Interesse, das der Verband an ihnen hat.
 
 2) Der Haushaltsplan des Verbandes wird unter Berücksichtigung der Notwendigkeit seiner Abstimmung mit den Haushaltsplänen der anderen von der Organisation verwalteten Verbände aufgestellt.
@@ -569,7 +569,7 @@ Geschehen zu Stockholm am 14. Juli 1967.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 5. Oktober 2021
+Geltungsbereich am 9. Januar 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -619,6 +619,7 @@ Geltungsbereich am 5. Oktober 2021
 | El Salvador | 18. November | 1993 B | 19. Februar | 1994 |
 | Estland | 24. Mai | 1994 B | 24. August | 1994 |
 | Eswatini | 12. Februar | 1991 B | 12. Mai | 1991 |
+| Fidschi* | 19. Oktober | 2023 B | 19. Januar | 2024 |
 | Finnland | 8. Juni | 1970 | 15. September | 1970<sup>a</sup> |
 |  | 17. Juli | 1975 | 21. Oktober | 1975<sup>b</sup> |
 | Frankreich | 2. Mai | 1975 | 12. August | 1975 |
@@ -663,10 +664,12 @@ Geltungsbereich am 5. Oktober 2021
 | Kamerun | 17. Januar | 1975 | 20. April | 1975 |
 | Kanada | 26. März | 1970 B | 7. Juli | 1970<sup>a</sup> |
 |  | 26. Februar | 1996 | 26. Mai | 1996<sup>b</sup> |
+| Kap Verde | 6. April | 2022 B | 6. Juli | 2022 |
 | Kasachstan* | 16. Februar | 1993 N | 25. Dezember | 1991 |
 | Katar | 5. April | 2000 B | 5. Juli | 2000 |
 | Kenia | 5. Juli | 1971 | 26. Oktober | 1971 |
 | Kirgisistan* | 14. Februar | 1994 N | 25. Dezember | 1991 |
+| Kiribati | 5. November | 2021 B | 5. Februar | 2022 |
 | Kolumbien | 3. Juni | 1996 B | 3. September | 1996 |
 | Komoren | 3. Januar | 2005 B | 5. April | 2005 |
 | Kongo (Brazzaville) | 2. September | 1975 B | 5. Dezember | 1975 |
@@ -781,7 +784,7 @@ Geltungsbereich am 5. Oktober 2021
 | Vietnam* <sup>f</sup> | 7. April | 1981 | 2. Juli | 1976 |
 | Zentralafrikanische Republik | 23. Mai | 1978 | 5. September | 1978 |
 | Zypern | 21. Dezember | 1983 B | 3. April | 1984 |
-| * Vorbehalte und Erklärungen. Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): www.wipo.int > Français > Savoirs > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Ratifikation der Art. 13–30.<sup>b</sup> Ratifikation der Art. 1–12.<sup>c</sup> In Anwendung von Art. 20.2)a) der Übereinkunft sind die Art. 1–12 für diesen Staat entweder am 26. April 1970 (drei Monate nach der Hinterlegung der zehnten <br>Ratifikations- oder Beitrittsurkunde) oder aber am 19. Mai 1970 (drei Monate nach der Hinterlegung der elften Ratifikations- oder Beitrittsurkunde) in Kraft getreten, je nachdem er die seinerzeit von ihm bestrittene Gültigkeit des Beitrittes der Deutschen <br>Demokratischen Republik anerkennt oder nicht. Die Art. 13–30 der Übereinkunft sind für diesen Staat am 26. April 1970 in Kraft getreten.<sup>d</sup> Vom 16. Nov. 1977 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>e</sup> Auf Grund einer Erklärung der Volksrepublik China vom 30. Nov. 1999 ist das Übereink. seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.<sup>f</sup> Anwendungserklärung. |  |  |  |  |
+| * Vorbehalte und Erklärungen. Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): www.wipo.int > Français > Trouver et découvrir > Traités administrés par l’OMPI > Convention de Paris eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Ratifikation der Art. 13–30.<sup>b</sup> Ratifikation der Art. 1–12.<sup>c</sup> In Anwendung von Art. 20.2)a) der Übereinkunft sind die Art. 1–12 für diesen Staat entweder am 26. April 1970 (drei Monate nach der Hinterlegung der zehnten <br>Ratifikations- oder Beitrittsurkunde) oder aber am 19. Mai 1970 (drei Monate nach der Hinterlegung der elften Ratifikations- oder Beitrittsurkunde) in Kraft getreten, je nachdem er die seinerzeit von ihm bestrittene Gültigkeit des Beitrittes der Deutschen <br>Demokratischen Republik anerkennt oder nicht. Die Art. 13–30 der Übereinkunft sind für diesen Staat am 26. April 1970 in Kraft getreten.<sup>d</sup> Vom 16. Nov. 1977 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>e</sup> Auf Grund einer Erklärung der Volksrepublik China vom 30. Nov. 1999 ist das Übereink. seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.<sup>f</sup> Anwendungserklärung. |  |  |  |  |
 
 [^1]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung. Die Artikel der Übereinkunft sind mit Überschriften versehen worden, um die Benützung des Textes zu erleichtern; der Originaltext enthält keine Artikelüberschriften.
 [^2]: Art. 1 Ziff. 2 des BB vom 2. Dez. 1969 (AS 1970 600)
@@ -793,7 +796,7 @@ Geltungsbereich am 5. Oktober 2021
 [^8]: Aufgehoben, mit Wirkung seit Juni 1984 (AS 1984 824).
 [^9]: SR 0.231.14
 [^10]: SR 0.232.03
-[^11]: [AS 7 517, 16 358, 19 212; BS 11 965]
+[^11]: [AS 7 517; 16 358; 19 212; BS 11 965]
 [^12]: SR 0.232.0l/.03
 [^13]: SR 0.232.03
 [^14]: SR 0.232.02

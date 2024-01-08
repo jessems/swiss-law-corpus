@@ -4,8 +4,8 @@ sr: "0.232.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/620_620_620"
 title: "Convenzione di Parigi del 20 marzo 1883 per la protezione della proprietà industriale, riveduta a Stoccolma il 14 luglio 1967"
 lang: "it"
-version: "2021-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20211005/it/xml/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20211005-it-xml-8.xml"
+version: "2024-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20240109/it/xml/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20240109-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione di Parigi<br>per la protezione della proprietà industriale<br>rived
 
 Conchiusa a Stoccolma il 14 luglio 1967<br>Approvata dall’Assemblea federale il 2 dicembre 1969[^2]<br>Istrumento di ratificazione depositato dalla Svizzera il 26 gennaio 1970<br>Entrata in vigore per la Svizzera il 26 aprile 1970
 
-(Stato 5 ottobre 2021)
+(Stato 9 gennaio 2024)
 
 ###### Art. 1 [Istituzione dell’Unione; settore della proprietà industriale]
 
@@ -420,22 +420,15 @@ Il nome commerciale sarà protetto in tutti i paesi dell’Unione senza obbligo 
 - iii) il ricavo della vendita di pubblicazioni dell’Ufficio internazionale concernenti l’Unione, e i diritti inerenti a queste pubblicazioni;
 - iv) i doni, i lasciti e le sovvenzioni;
 - v) le pigioni, gli interessi e altri diversi proventi.
-- 4) a) Per determinare la loro quota contributiva al bilancio, i paesi dell’Unione si ripartiscono in sette classi, e pagano contributi annui in rapporto al seguente numero di unità:
-
-Classe I 25
-
-Classe II 20
-
-Classe III 15
-
-Classe IV 10
-
-Classe V 5
-
-Classe VI 3
-
-Classe VII 1
-
+- 4) a)
+  Per determinare la loro quota contributiva al bilancio, i paesi dell’Unione si ripartiscono in sette classi, e pagano contributi annui in rapporto al seguente numero di unità:
+  - Classe I 25
+  - Classe II 20
+  - Classe III 15
+  - Classe IV 10
+  - Classe V 5
+  - Classe VI 3
+  - Classe VII 1
 - b) Salvo che non l’abbia già fatto, ciascun paese indica, al momento del deposito del suo strumento di ratifica o d’adesione, in quale delle classi suindicate desidera essere collocato. Esso conserva nondimeno la facoltà di cambiare classe; tuttavia, se sceglie una classe inferiore, lo deve comunicare all’Assemblea in occasione di una delle sue sessioni ordinarie. Il cambiamento di classe prenderà effetto all’inizio dell’anno civile successivo a tale sessione.
 - c) Il rapporto tra l’ammontare del contributo annuo di ciascun paese e il totale dei contributi annui al bilancio dell’Unione pagati da questi paesi è uguale al rapporto tra il numero di unità della classe in cui il paese è collocato e il numero totale di unità dell’insieme dei paesi.
 - d) I contributi sono esigibili al l° gennaio di ogni anno.
@@ -580,9 +573,9 @@ Fatto a Stoccolma, il 14 luglio 1967.
 
 (Seguono le firme)
 
-Campo d’applicazione il 5 ottobre 2021
+Campo d’applicazione il 9 gennaio 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 14 febbraio | 2017 A | 14 maggio | 2017 |
 | Albania | 4 luglio | 1995 A | 4 ottobre | 1995 |
@@ -619,6 +612,7 @@ Campo d’applicazione il 5 ottobre 2021
 | Camerun | 17 gennaio | 1975 | 20 aprile | 1975 |
 | Canada | 26 marzo | 1970 A | 7 luglio | 1970<sup>a</sup> |
 |  | 26 febbraio | 1996 | 26 maggio | 1996<sup>b</sup> |
+| Capo Verde | 6 aprile | 2022 A | 6 luglio | 2022 |
 | Ceca, Repubblica | 18 dicembre | 1992 S | 1° gennaio | 1993 |
 | Ciad | 26 giugno | 1970 A | 26 settembre | 1970 |
 | Cile | 13 marzo | 1991 A | 14 giugno | 1991 |
@@ -645,6 +639,7 @@ Campo d’applicazione il 5 ottobre 2021
 | Emirati Arabi Uniti | 19 giugno | 1996 A | 19 settembre | 1996 |
 | Estonia | 24 maggio | 1994 A | 24 agosto | 1994 |
 | Eswatini | 12 febbraio | 1991 A | 12 maggio | 1991 |
+| Figi* | 19 ottobre | 2023 A | 19 gennaio | 2024 |
 | Filippine <sup>a</sup> | 14 aprile | 1980 | 16 luglio | 1980 |
 | Finlandia | 8 giugno | 1970 | 15 settembre | 1970<sup>a</sup> |
 |  | 17 luglio | 1975 | 21 ottobre | 1975<sup>b</sup> |
@@ -690,6 +685,7 @@ Campo d’applicazione il 5 ottobre 2021
 | Kazakstan* | 16 febbraio | 1993 S | 25 dicembre | 1991 |
 | Kenya | 5 luglio | 1971 | 26 ottobre | 1971 |
 | Kirghizistan* | 14 febbraio | 1994 S | 25 dicembre | 1991 |
+| Kiribati | 5 novembre | 2021 A | 5 febbraio | 2022 |
 | Kuwait | 2 settembre | 2014 A | 2 dicembre | 2014 |
 | Laos* | 8 luglio | 1998 A | 8 ottobre | 1998 |
 | Lesotho* | 27 giugno | 1989 A | 28 settembre | 1989 |
@@ -792,7 +788,7 @@ Campo d’applicazione il 5 ottobre 2021
 | Yemen* | 15 novembre | 2006 A | 15 febbraio | 2007 |
 | Zambia <sup>a</sup> | 14 febbraio | 1977 A | 14 maggio | 1977 |
 | Zimbabwe | 29 settembre | 1981 A | 30 dicembre | 1981 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.<sup>a</sup> Ratificazione degli art. 13–30.<sup>b</sup> Ratificazione degli art. 1–12.<sup>c</sup> Giusta l’art. 20.2) a) della Conv., gli art. l-12 sono entrati in vigore per questo Stato il <br>26 apr. 1970 (tre mesi dopo il deposito del decimo istrumento di ratifica o d’adesione) oppure il 19 mag. 1970 (tre mesi dopo l’undicesimo istrumento di ratifica o d’adesione) a seconda se esso ammette o non la validità d’adesione della Repubblica democratica tedesca, all’epoca contestata. Gli art. 13–30 della Conv. sono entrati in vigore per questo Stato il 26 apr. 1970.<sup>d</sup> Dal 16 nov. 1977 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.<br>In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>e</sup> In base a una dichiarazione della Repubblica Popolare Cinese del 30 nov. 1999, la Conv. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.<sup>f</sup> Dichiarazione d’applicazione. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int > Français > Trouver et découvrir > Traités administrés par l’OMPI > Convention de Paris oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Ratificazione degli art. 13–30.<sup>b</sup> Ratificazione degli art. 1–12.<sup>c</sup> Giusta l’art. 20.2) a) della Conv., gli art. l-12 sono entrati in vigore per questo Stato il <br>26 apr. 1970 (tre mesi dopo il deposito del decimo istrumento di ratifica o d’adesione) oppure il 19 mag. 1970 (tre mesi dopo l’undicesimo istrumento di ratifica o d’adesione) a seconda se esso ammette o non la validità d’adesione della Repubblica democratica tedesca, all’epoca contestata. Gli art. 13–30 della Conv. sono entrati in vigore per questo Stato il 26 apr. 1970.<sup>d</sup> Dal 16 nov. 1977 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.<br>In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>e</sup> In base a una dichiarazione della Repubblica Popolare Cinese del 30 nov. 1999, la Conv. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.<sup>f</sup> Dichiarazione d’applicazione. |  |  |  |  |
 
 [^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta. Dei titoli sono stati aggiunti agli articoli al fine di facilitarne l’identificazione. Il testo francese firmato è privo di titoli.
 [^2]: Art. 1 n. 2 del DF del 2 dic. 1969 (RU 1970 601).
