@@ -4,8 +4,8 @@ sr: "0.232.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/620_620_620"
 title: "Convention de Paris du 20 mars 1883 pour la protection de la propriété industrielle, révisée à Stockholm le 14 juillet 1967"
 lang: "fr"
-version: "2021-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20211005/fr/xml/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20211005-fr-xml-8.xml"
+version: "2024-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20240109/fr/xml/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20240109-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Texte original[^1]
 
 Convention de Paris<br>pour la protection de la propriété industrielle revisée à Stockholm le 14 juillet 1967
 
-Conclue à Stockholm le 14 juillet 1967
+Conclue à Stockholm le 14 juillet 1967<br>Approuvée par l’Assemblée fédérale le 2 décembre 1969[^2]<br>Instrument de ratification déposé par la Suisse le 26 janvier 1970<br>Entrée en vigueur pour la Suisse le 26 avril 1970
 
-Approuvée par l’Assemblée fédérale le 2 décembre 1969[^2]
-
-Instrument de ratification déposé par la Suisse le 26 janvier 1970
-
-Entrée en vigueur pour la Suisse le 26 avril 1970
-
-(État le 5 octobre 2021)
+(État le 9 janvier 2024)
 
 ###### Art. 1 [Constitution de l’Union; domaine de la propriété industrielle]
 
@@ -424,9 +418,9 @@ Le nom commercial sera protégé dans tous les pays de l’union sans obligation
 - iii) le produit de la vente des publications du Bureau international concernant l’Union et les droits afférents à ces publications;
 - iv) les dons, legs et subventions;
 - v) les loyers, intérêts et autres revenus divers.
-
-- 4) a) Pour déterminer sa part contributive dans le budget, chaque pays de l’Union est rangé dans une classe et paie ses contributions annuelles sur la base d’un nombre d’unités fixé comme suit:
-- Classe I 25
+- 4) a)
+  Pour déterminer sa part contributive dans le budget, chaque pays de l’Union est rangé dans une classe et paie ses contributions annuelles sur la base d’un nombre d’unités fixé comme suit:
+  - Classe I 25
   - Classe II 20
   - Classe III 15
   - Classe IV 10
@@ -444,7 +438,8 @@ Le nom commercial sera protégé dans tous les pays de l’union sans obligation
 - 6) a) L’Union possède un fonds de roulement constitué par un versement unique effectué par chaque pays de l’Union. Si le fonds devient insuffisant l’Assemblée décide de son augmentation.
 - b) Le montant du versement initial de chaque pays au fonds précité ou de sa participation à l’augmentation de celui-ci est proportionnel à la contribution de ce pays pour l’année au cours de. Laquelle le fonds est constitué ou l’augmentation décidée.
 - c) La proportion et les modalités de versement sont arrêtées par l’Assemblée sur proposition du Directeur général et après avis du Comité de coordination de l’Organisation.
-- 7) a) L’Accord de siège conclu avec le pays sur le territoire duquel l’Organisation a son siège prévoit que, si le fonds de roulement est insuffisant, ce pays accorde des avances. Le montant de ces avances et les conditions dans lesquelles elles sont accordées font l’objet, dans chaque cas, d’accords séparés entre le pays en cause et l’organisation. Aussi longtemps qu’il est tenu d’accorder des avances, ce pays dispose ex officio d’un siège au Comité exécutif. b) Le pays visé au sous-alinéa a) et l’Organisation ont chacun le droit de dénoncer l’engagement d’accorder des avances moyennant notification par écrit. La dénonciation prend effet trois ans après la fin de l’année au cours de laquelle elle a été notifiée.
+- 7) a) L’Accord de siège conclu avec le pays sur le territoire duquel l’Organisation a son siège prévoit que, si le fonds de roulement est insuffisant, ce pays accorde des avances. Le montant de ces avances et les conditions dans lesquelles elles sont accordées font l’objet, dans chaque cas, d’accords séparés entre le pays en cause et l’organisation. Aussi longtemps qu’il est tenu d’accorder des avances, ce pays dispose ex officio d’un siège au Comité exécutif.
+- b) Le pays visé au sous-alinéa a) et l’Organisation ont chacun le droit de dénoncer l’engagement d’accorder des avances moyennant notification par écrit. La dénonciation prend effet trois ans après la fin de l’année au cours de laquelle elle a été notifiée.
 
 8) La vérification des comptes est assurée, selon les modalités prévues par le règlement financier, par un ou plusieurs pays de l’Union ou par des contrôleurs extérieurs, qui sont, avec leur consentement, désignés par l’Assemblée.
 
@@ -471,8 +466,8 @@ Il est entendu que les pays de l’Union se réservent le droit de prendre sépa
 ###### Art. 20 [Ratification ou adhésion par des pays de l’Union; entrée en vigueur]
 
 - 1) a) Chacun des pays de l’Union qui a signé le présent Acte peut le ratifier et, s’il ne l’a pas signé, peut y adhérer. Les instruments de ratification et d’adhésion sont déposés auprès du Directeur général.
-- [tab]
-  b) Chacun des pays de l’Union peut déclarer, dans son instrument de ratification ou d’adhésion, que sa ratification ou son adhésion n’est pas applicable:
+- b)
+  Chacun des pays de l’Union peut déclarer, dans son instrument de ratification ou d’adhésion, que sa ratification ou son adhésion n’est pas applicable:
   - i) aux art. 1 à 12 ou
   - ii) aux art. 13 à 17.
 - c) Chacun des pays de l’Union qui, conformément au sous-alinéa b), a exclu des effets de sa ratification ou de son adhésion l’un des deux groupes d’articles visés dans ledit sous-alinéa peut, à tout moment ultérieur, déclarer qu’il étend les effets de sa ratification ou de son adhésion à ce groupe d’articles. Une telle déclaration est déposée auprès du Directeur général.
@@ -490,9 +485,7 @@ Il est entendu que les pays de l’Union se réservent le droit de prendre sépa
   À l’égard de tout pays étranger à l’Union qui a déposé son instrument d’adhésion un mois ou plus avant la date d’entrée en vigueur des dispositions du présent Acte, celui-ci entre en vigueur à la date à laquelle les dispositions sont entrées en vigueur pour la première fois en application de l’art. 20.2)a) ou b), à moins qu’une date postérieure n’ait été indiquée dans l’instrument d’adhésion; toutefois:
   - i) si les art. 1 à 12 ne sont pas entrés en vigueur à cette date, un tel pays sera lié, durant la période intérimaire avant l’entrée en vigueur de ces dispositions, et en remplacement de celles-ci, par les art. 1 à 12 de l’Acte de Lisbonne[^10],
   - ii) si les art. 13 à 17 ne sont pas entrée en vigueur à cette date, un tel pays sera lié, durant la période intérimaire avant l’entrée en vigueur de ces dispositions, et en remplacement de celles-ci, par les art. 13 et 14, 3), 4) et 5) de l’Acte de Lisbonne.
-
-Si les pays indiquent une date postérieure dans son instrument d’adhésion, le présent Acte entre en vigueur à l’égard de ce pays à la date ainsi indiquée.
-
+- Si les pays indiquent une date postérieure dans son instrument d’adhésion, le présent Acte entre en vigueur à l’égard de ce pays à la date ainsi indiquée.
 - b) À l’égard de tout pays étranger à l’Union qui a déposé son instrument d’adhésion à une date postérieure à l’entrée en vigueur d’un seul groupe d’articles du présent Acte ou à une date qui la précède de moins d’un mois, le présent Acte entre en vigueur, sous réserve de ce qui est prévu au sous-alinéa a), trois mois après la date à laquelle son adhésion a été notifiée par le Directeur général, à moins qu’une date postérieure n 1 ait été indiquée dans l’instrument d’adhésion. Dans ce dernier cas, le présent Acte entre en vigueur à l’égard de ce pays à la date ainsi indiquée.
 
 3) À l’égard de tout pays étranger à l’Union qui a déposé son instrument d’adhésion après la date d’entrée en vigueur du présent Acte dans sa totalité, ou moins d’un mois avant cette date, le présent Acte entre en vigueur trois mois après la date à laquelle son adhésion a été notifiée par le Directeur général, à moins qu’une date postérieure n’ait été indiquée dans l’instrument d’adhésion. Dans ce dernier cas, le présent Acte entre en vigueur à l’égard de ce pays à la date ainsi indiquée.
@@ -580,7 +573,7 @@ Fait à Stockholm, le 14 juillet 1967.
 
 (Suivent les signatures)
 
-Champ d’application le 5 octobre 2021
+Champ d’application le 9 janvier 2024
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -621,6 +614,7 @@ Champ d’application le 5 octobre 2021
 | Cameroun | 17 janvier | 1975 | 20 avril | 1975 |
 | Canada | 26 mars | 1970 A | 7 juillet | 1970<sup>a</sup> |
 |  | 26 février | 1996 | 26 mai | 1996<sup>b</sup> |
+| Cap-Vert | 6 avril | 2022 A | 6 juillet | 2022 |
 | Chili | 13 mars | 1991 A | 14 juin | 1991 |
 | Chine* | 19 décembre | 1984 A | 19 mars | 1985 |
 | Hong Kong <sup>d</sup> | 6 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
@@ -649,6 +643,7 @@ Champ d’application le 5 octobre 2021
 | Eswatini | 12 février | 1991 A | 12 mai | 1991 |
 | États-Unis* | 25 mai | 1970 | 5 septembre | 1970<sup>a</sup> |
 |  | 22 mai | 1973 | 25 août | 1974<sup>b</sup> |
+| Fidji* | 19 octobre | 2023 A | 19 janvier | 2024 |
 | Finlande* | 8 juin | 1970 | 15 septembre | 1970<sup>a</sup> |
 |  | 17 juillet | 1975 | 21 octobre | 1975<sup>b</sup> |
 | France | 2 mai | 1975 | 12 août | 1975 |
@@ -660,7 +655,7 @@ Champ d’application le 5 octobre 2021
 | Polynésie française | 2 mai | 1975 | 12 août | 1975 |
 | Réunion | 2 mai | 1975 | 12 août | 1975 |
 | Saint-Pierre-et-Miquelon | 2 mai | 1975 | 12 août | 1975 |
-| Terres australes et antarctiques françaises | 2 mai | 1975 | 12 août | 1975 |
+| Terres australes et antarctiques<br> françaises | 2 mai | 1975 | 12 août | 1975 |
 | Gabon | 6 mars | 1975 | 10 juin | 1975 |
 | Gambie | 21 octobre | 1991 A | 21 janvier | 1992 |
 | Géorgie* | 18 janvier | 1994 S | 25 décembre | 1991 |
@@ -692,6 +687,7 @@ Champ d’application le 5 octobre 2021
 | Kazakhstan* | 16 février | 1993 S | 25 décembre | 1991 |
 | Kenya | 5 juillet | 1971 | 26 octobre | 1971 |
 | Kirghizistan* | 14 février | 1994 S | 25 décembre | 1991 |
+| Kiribati | 5 novembre | 2021 A | 5 février | 2022 |
 | Koweït | 2 septembre | 2014 A | 2 décembre | 2014 |
 | Laos* | 8 juillet | 1998 A | 8 octobre | 1998 |
 | Lesotho* | 27 juin | 1989 A | 28 septembre | 1989 |
@@ -792,7 +788,7 @@ Champ d’application le 5 octobre 2021
 | Yémen* | 15 novembre | 2006 A | 15 février | 2007 |
 | Zambie <sup>a</sup> | 14 février | 1977 A | 14 mai | 1977 |
 | Zimbabwe | 29 septembre | 1981 A | 30 décembre | 1981 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle (OMPI): www.wipo.int > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Ratification des art. 13 à 30.<sup>b</sup> Ratification des art. 1 à 12.<sup>c</sup> En application de l’art. 20.2)a) de la convention, les art. 1 à 12 sont entrés en vigueur pour cet État, soit le 26 avril 1970 (trois mois après le dépôt du dixième instrument de ratification ou d’adhésion, soit le 19 mai 1970 (trois mois après le dépôt du onzième instrument de ratification ou d’adhésion), selon qu’il admet ou non la validité de l’adhésion de la République démocratique allemande qu’il avait contestée à l’époque. Les art. 1 à 13 de la convention sont entrés en vigueur pour cet Etat le 26 avril 1970.<sup>d</sup> Du 16 nov. 1977 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>e</sup> En vertu d’une déclaration de la République populaire de Chine du 30 nov. 1999, la Convention est applicable à la Région administrative spéciale (RAS) de Macao à partir du 20 déc. 1999.<sup>f</sup> Déclaration d’application. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle (OMPI): www.wipo.int > Français > Trouver et découvrir > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Ratification des art. 13 à 30.<sup>b</sup> Ratification des art. 1 à 12.<sup>c</sup> En application de l’art. 20.2)a) de la convention, les art. 1 à 12 sont entrés en vigueur pour cet État, soit le 26 avril 1970 (trois mois après le dépôt du dixième instrument de ratification ou d’adhésion, soit le 19 mai 1970 (trois mois après le dépôt du onzième instrument de ratification ou d’adhésion), selon qu’il admet ou non la validité de l’adhésion de la République démocratique allemande qu’il avait contestée à l’époque. Les art. 1 à 13 de la convention sont entrés en vigueur pour cet Etat le 26 avril 1970.<sup>d</sup> Du 16 nov. 1977 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>e</sup> En vertu d’une déclaration de la République populaire de Chine du 30 nov. 1999, la Convention est applicable à la Région administrative spéciale (RAS) de Macao à partir du 20 déc. 1999.<sup>f</sup> Déclaration d’application. |  |  |  |  |
 
 [^1]: Des titres ont été ajoutés aux articles de la Conv. afin d’en faciliter la lecture; le texte original ne contient pas de titres.
 [^2]: Art. 1 ch. 2 de l’AF du 2 déc. 1969 (RO 1970 601).
