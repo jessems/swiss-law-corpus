@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2023-12-12"
-source: "https://www.lexfind.ch/tolv/233075/de"
+version: "2024-01-09"
+source: "https://www.lexfind.ch/tolv/234693/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 12. Dezember 2023)
+vom 4. Juli 2017 (Stand 9. Januar 2024)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 2013 1
@@ -112,6 +112,7 @@ Schwarzenberg *
 Hildisrieden *
 Schlierbach *
 Schongau *
+Beromünster *
 
 4. März 2018
 9. März 2018
@@ -146,6 +147,7 @@ Schongau *
 23. Mai 2023
 20. Juni 2023
 5. Juni 2023
+27. November 2022
 
 3. Juli 2018
 19. März 2019
@@ -180,6 +182,7 @@ Schongau *
 28. November 2023
 28. November 2023
 12. Dezember 2023
+9. Januar 2024
 
 Nr. 736a
 
@@ -511,6 +514,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Schlierbach"
 Ziff. 1 Abs. 1, Tabelle,
 "Schongau"
+Ziff. 1 Abs. 1, Tabelle,
+"Beromünster"
 
 Nr. 736a
 Beschlussdatum
@@ -548,6 +553,14 @@ G 2023-093
 eingefügt
 
 G 2023-101
+
+09.01.2024
+
+09.01.2024
+
+eingefügt
+
+G 2024-001
 
 Nr. 736a
 
@@ -891,6 +904,10 @@ Inkrafttreten
 
 12.12.2023
 
+09.01.2024
+
+09.01.2024
+
 Element
 Ziff. 1 Abs. 1, Tabelle,
 "Schwarzenberg"
@@ -900,6 +917,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Schlierbach"
 Ziff. 1 Abs. 1, Tabelle,
 "Schongau"
+Ziff. 1 Abs. 1, Tabelle,
+"Beromünster"
 
 Änderung
 eingefügt
@@ -918,3 +937,7 @@ G 2023-093
 eingefügt
 
 G 2023-101
+
+eingefügt
+
+G 2024-001
