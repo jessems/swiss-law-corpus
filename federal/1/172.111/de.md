@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/812"
 title: "Organisationsverordnung für den Bundesrat vom 29. November 2013 (OV-BR)"
 short: "OV-BR"
 lang: "de"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20170701/de/xml/fedlex-data-admin-ch-eli-cc-2013-812-20170701-de-xml-5.xml"
+version: "2024-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20240110/de/xml/fedlex-data-admin-ch-eli-cc-2013-812-20240110-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Organisationsverordnung<br>für den Bundesrat
 
 (OV-BR)
 
-vom 29. November 2013 (Stand am 1. Juli 2017)
+vom 29. November 2013 (Stand am 10. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 24 des Regierungs- und Verwaltungsorganisationsgesetzes<br>vom 21. März 1997[^1] (RVOG),
+gestützt auf Artikel 24 des Regierungs- und Verwaltungsorganisationsgesetzes <br>vom 21. März 1997[^1] (RVOG),
 
 verordnet:
 
@@ -32,7 +32,7 @@ verordnet:
 
 <sup>2</sup> Sie gilt insbesondere für die Leitung des Kollegiums im Falle der Abwesenheit der Bundespräsidentin oder des Bundespräsidenten und der Vizepräsidentin oder des Vizepräsidenten und für die Sprechordnung im Bundesrat.
 
-###### Art. 2 Departementsverteilung und Vorbereitung<br>der Departementsübernahme (Art. 35 RVOG)
+###### Art. 2 Departementsverteilung und Vorbereitung <br>der Departementsübernahme (Art. 35 RVOG)
 
 <sup>1</sup> Nach der Gesamterneuerung des Bundesrates oder der Wahl eines neuen Mitglieds verteilt der Bundesrat in seiner neuen Zusammensetzung die Departemente.
 
@@ -103,7 +103,12 @@ Die Beilagen umfassen:
 
 ###### Art. 7 Dokumente
 
-<sup>1</sup> Dokumente, die im Namen des Bundesrates verfasst werden, werden von der Bundespräsidentin oder dem Bundespräsidenten und von der Bundeskanzlerin oder dem Bundeskanzler gemeinsam unterzeichnet.
+<sup>1</sup>
+
+Dokumente, die im Namen des Bundesrates verfasst werden, werden auf eine der folgenden Arten unterzeichnet:
+
+- a. von der Bundespräsidentin oder dem Bundespräsidenten und von der Bundeskanzlerin oder dem Bundeskanzler je handschriftlich oder mit einer qualifizierten elektronischen Signatur nach Artikel 2 Buchstabe e des Bundesgesetzes vom 18. März 2016[^3] über die elektronische Signatur (ZertES);
+- b. von der Bundeskanzlei mit einem auf den Bundesrat lautenden geregelten elektronischen Siegel nach Artikel 2 Buchstabe d ZertES.[^4]
 
 <sup>2</sup> Die Bundeskanzlerin oder der Bundeskanzler unterzeichnet vom Bundesrat bestimmte Schreiben im Auftrag des Bundesrates.
 
@@ -165,8 +170,10 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^3]
+…[^5]
 
 [^1]: SR 172.010
 [^2]: Eingefügt durch Ziff. I der V vom 17. Mai 2017, in Kraft seit 1. Juli 2017 (AS 2017 3277).
-[^3]: Die Änderungen können unter AS 2013 4561 konsultiert werden.
+[^3]: SR 943.03
+[^4]: Fassung gemäss Ziff. I der V vom 8. Dez. 2023, in Kraft seit 10. Jan. 2024 (AS 2023 810).
+[^5]: Die Änderungen können unter AS 2013 4561 konsultiert werden.
