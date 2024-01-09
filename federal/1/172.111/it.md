@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/812"
 title: "Ordinanza sull'organizzazione del Consiglio federale del 29 novembre 2013 (OOrg-CF)"
 short: "OOrg-CF"
 lang: "it"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20170701/it/xml/fedlex-data-admin-ch-eli-cc-2013-812-20170701-it-xml-5.xml"
+version: "2024-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20240110/it/xml/fedlex-data-admin-ch-eli-cc-2013-812-20240110-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Consiglio federale
 
 (OOrg-CF)
 
-del 29 novembre 2013 (Stato 1° luglio 2017)
+del 29 novembre 2013 (Stato 10 gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -103,7 +103,12 @@ Gli allegati comprendono:
 
 ###### Art. 7 Documenti
 
-<sup>1</sup> I documenti redatti in nome del Consiglio federale sono firmati dal presidente della Confederazione e dal cancelliere della Confederazione.
+<sup>1</sup>
+
+I documenti redatti in nome del Consiglio federale sono firmati in uno dei seguenti modi:
+
+- a. dal presidente della Confederazione e dal cancelliere della Confederazione a mano o con una firma elettronica qualificata secondo l’articolo 2 lettera e della legge del 18 marzo 2016 sulla firma elettronica (FiEle)<sup>2</sup>;
+- b. dalla Cancelleria federale con un sigillo elettronico regolamentato secondo l’articolo 2 lettera d FiEle, intestato al Consiglio federale.[^4]
 
 <sup>2</sup> Su mandato del Consiglio federale il cancelliere della Confederazione firma documenti designati dal Consiglio federale.
 
@@ -163,9 +168,10 @@ Allegato
 
 # Modifica di altri atti normativi
 
-…[^4]
+…[^5]
 
 [^1]: RS 172.010
 [^2]: Correzione del 21 gen. 2014 (RU 2014 241).
 [^3]: Introdotto dal n. I dell’O del 17 mag. 2017, in vigore dal 1° lug. 2017 (RU 2017 3277).
-[^4]: Le mod. possono essere consultate alla RU 2013 4561.
+[^4]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 10 gen. 2024 (RU 2023 810).
+[^5]: Le mod. possono essere consultate alla RU 2013 4561.
