@@ -4,8 +4,8 @@ sr: "531.215.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/351"
 title: "Ordonnance du DEFR du 20 mai 2019 sur le stockage obligatoire de médicaments"
 lang: "fr"
-version: "2020-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/351/20200115/fr/xml/fedlex-data-admin-ch-eli-cc-2019-351-20200115-fr-xml-2.xml"
+version: "2024-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/351/20240115/fr/xml/fedlex-data-admin-ch-eli-cc-2019-351-20240115-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DEFR<br>sur le stockage obligatoire de médicaments
 
-du 20 mai 2019 (Etat le 15 janvier 2020)
+du 20 mai 2019 (État le 15 janvier 2024)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR),
 
@@ -58,27 +58,21 @@ La quantité totale d’inhibiteurs de neuraminidase en stock, listés dans l’
 - c. 3 000 000 gélules de Tamiflu® à 30 mg;
 - d. 1300 kg du principe actif oseltamivir.
 
-###### Art. 6 Quantités à stocker d’analgésiques puissants, d’opiacés et de vaccins à usage humain
+###### Art. 6 Quantités à stocker d’analgésiques, de vaccins et de médicaments oncologiques à usage humain[^3]
 
 <sup>1</sup>
 
-La quantité totale de médicaments en stock, listés dans l’annexe 1, ch. 4 et 5, doit couvrir les besoins moyens de la population suisse pour la durée suivante:
+La quantité totale de marchandises stockées listées dans l’annexe 1, ch. 4 à 5*a*, doit couvrir les besoins moyens de la population suisse pour la durée suivante:
 
-- a. analgésiques puissants et opiacés: 3 mois;
-- b. vaccins: 4 mois.
+- a. analgésiques: 3 mois;
+- b. vaccins: 4 mois;
+- c. médicaments oncologiques: 3 mois.[^4]
 
 <sup>2</sup> Le stockage se fait en formule dosée, prête à l’emploi. Pour chaque forme galénique et dosage d’un produit, l’assortiment des réserves doit être proportionnel aux quantités mises sur le marché.
 
-###### Art. 6a[^3] Quantités à stocker d’autres médicaments à usage humain
+###### Art. 6a[^5] Quantités à stocker d’autres médicaments à usage humain
 
-<sup>1</sup>
-
-Les quantités totales de médicaments stockés, listés à l’annexe 1, ch. 5*a*, doivent couvrir les besoins moyens de la population suisse pour la durée suivante:
-
-- a. adrénaline: 3 mois;
-- b. ocytocine: 3 mois;
-- c. produits de contraste au baryum pour radiographie: 3 mois;
-- d. produits de contraste pour échographie: 3 mois.
+<sup>1</sup> La quantité totale de marchandises stockées listées dans l’annexe 1, ch. 5*b*, doit couvrir les besoins moyens de la population suisse durant 3 mois.[^6]
 
 <sup>2</sup> Le stockage se fait en formule dosée, prête à l’emploi. Pour chaque forme galénique et dosage d’un produit, l’assortiment des réserves doit être proportionnel aux quantités mises sur le marché.
 
@@ -136,7 +130,7 @@ Annexe 1
 
 ## 1 Anti-infectieux à usage humain en formule dosée, prête à l’emploi
 
-| Code ATC[^4] | Désignation de la marchandise |
+| Code ATC[^7] | Désignation de la marchandise |
 |---|---|
 | A07A | anti-infectieux intestinaux |
 | J01A | tétracyclines |
@@ -169,25 +163,24 @@ Annexe 1
 |---|---|
 | J05AH02 | Oseltamivir (principe actif) |
 
-## 4 Analgésiques et opiacés puissants à usage humain
+## 4 Analgésiques à usage humain
 
-| Code ATC | Désignation de la marchandise |
-|---|---|
-| N02AA01 | morphine |
-| N02AA03 | hydromorphone |
-| N02AA04 | nicomorphine |
-| N02AA05 | oxycodone |
-| N02AA51 | morphine en associations |
-| N02AA55 | oxycodone en associations |
-| N02AB02 | péthidine |
-| N02AB03 | fentanyl |
-| N02AB52 | péthidine, associations sans psycholeptiques |
-| N02AB72 | péthidine associations avec psycholeptiques |
-| N02AC52 | méthadone, associations sans psycholeptiques |
-| N02AG01 | morphine et antispasmodiques |
-| N02AG03 | péthidine et antispasmodiques |
-| N02AG04 | hydromorphone et antispasmodiques |
-| N07BC02 | méthadone |
+| Code ATC | Désignation de la marchandise | Remarque |
+|---|---|---|
+| N01AH06 | rémifentanil |  |
+| N02AA01 | morphine |  |
+| N02AA03 | hydromorphone |  |
+| N02AA05 | oxycodone |  |
+| N02AA51 | morphine, associations |  |
+| N02AA55 | oxycodone avec naloxone |  |
+| N02AB03 | fentanyl |  |
+| N02AC52 | méthadone, associations | sauf psycholeptiques |
+| N02AE01 | buprénorphine |  |
+| N02AG01 | morphine et antispasmodiques |  |
+| N02AG04 | hydromorphone et antispasmodiques |  |
+| N02BA01 | acide acétylsalicylique y c. acétylsalicylate de lysine | formes parentérales |
+| N07BC02 | méthadone |  |
+| N07BC05 | lévométhadone |  |
 
 ## 5 Vaccins à usage humain
 
@@ -208,42 +201,67 @@ Annexe 1
 | J07BM | vaccins contre les virus du papillome humain |
 | J07CA | vaccins bactériens et viraux combinés |
 
-## 5a Autres médicaments à usage humain
+## 5a Médicaments oncologiques à usage humain
 
 | Code ATC | Désignation de la marchandise | Remarque |
 |---|---|---|
-| C01CA24 | adrénaline | seringues préremplies |
+| L01AA03 | melphalan |  |
+| L01BA01 | méthotrexate | formes parentérales |
+| L01BB03 | tioguanine |  |
+| L01BC01 | cytarabine |  |
+| L01BC05 | gemcitabine |  |
+| L01CB01 | étoposide |  |
+| L01CE02 | irinotécan | ancien code ATC L01XX19 |
+| L01DB01 | doxorubicine | non liposomale |
+| L01XA01 | cisplatine |  |
+| L01XA02 | carboplatine |  |
+| L01XA03 | oxaliplatine |  |
+| L02BA01 | tamoxifène |  |
+| L03AX03 | vaccin BCG |  |
+
+## 5b Autres médicaments à usage humain
+
+| Code ATC | Désignation de la marchandise | Remarque |
+|---|---|---|
+| B01AD02 | altéplase | dosage > 2 mg |
+| C01CA03 | noradrénaline |  |
+| C01CA07 | dobutamine |  |
+| C01CA24 | adrénaline | auto-injecteurs |
+| C03CA01 | furosémide | formes parentérales |
 | H01BB02 | ocytocine | formes parentérales |
-| V08BA | produits de contraste au baryum pour radiographie |  |
+| M03AC09 | rocuronium |  |
+| N01AX10 | propofol |  |
+| V08BA | produits de contraste barytés |  |
 | V08DA | produits de contraste pour échographie |  |
 
 ## 6 Anti-infectieux en médecine vétérinaire
 
-| Code ATCvet<sup>[^5]</sup> |  | Désignation de la marchandise |
+| Code ATCvet* |  | Désignation de la marchandise |
 |---|---|---|
 | QA07A | QA07AA01 | néomycine |
 |  | QA07AA10 | colistine |
-|  | QA07AA51 | néomycine en associations |
+|  | QA07AA51 | néomycine, associations |
 |  | QA07AB03 | sulfaguanidine |
-|  | QA07AB20 | sulfamides en associations |
+|  | QA07AB20 | sulfamides, associations |
 | QG51A | QG51AA01 | oxytétracycline |
 |  | QG51AA02 | tétracycline |
 |  | QG51AA04 | gentamicine |
 |  | QG51AA05 | céfapirine |
 | QJ01A |  | tétracyclines |
 | QJ01B |  | amphénicols |
-| QJ01C |  | antibiotiques au bêta-lactame, pénicillines |
-| QJ01D |  | autres antibiotiques au bêta-lactame |
-| QJ01E |  | sulfamides et triméthoprimes |
+| QJ01C |  | bêta-lactamines, pénicillines |
+| QJ01D |  | autres bêta-lactamines |
+| QJ01E |  | sulfamides et triméthoprime |
 | QJ01F |  | macrolides et lincosamides |
 | QJ01G |  | aminosides |
 | QJ01M |  | quinolones |
-| QJ01R |  | associations d’antibiotiques et d’agents chimiothérapeutiques |
+| QJ01R |  | associations d’antibiotiques ou d’agents chimiothérapeutiques |
 | QJ01X | QJ01XQ01 | tiamuline |
 |  | QJ01XQ02 | valnémuline |
-| QJ51C |  | antibiotiques au bêta-lactame, pénicillines à usage intramammaire |
-| QJ51D |  | autres antibiotiques au bêta-lactame à usage intramammaire |
+| QJ51C |  | bêta-lactamines, pénicillines à usage intramammaire |
+| QJ51D |  | autres bêta-lactamines à usage intramammaire |
 | QJ51R |  | associations d’antibiotiques à usage intramammaire |
+| * Les codes ATCvet (*Anatomical Therapeutic Chemical Classification system for**veterinary**medicinal products*) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no/ATCvet > ATCvet Index. |  |  |
 
 Annexe 2
 
@@ -253,26 +271,28 @@ Annexe 2
 
 ## 1 Médicaments à usage humain prêts à l’emploi
 
-Est exemptée de l’obligation de passer un contrat de stockage toute personne qui met sur le marché, par année civile, moins de 5000 doses journalières définies[^6] d’un certain médicament (somme de tous les dosages et des formes de vente galéniques).
+Est exemptée de l’obligation de passer un contrat de stockage toute personne qui met sur le marché, par année civile, moins de 5000 doses journalières définies[^8] d’un certain médicament (somme de tous les dosages et des formes de vente galéniques).
 
 ## 2 Anti-infectieux en médecine vétérinaire
 
 Est exemptée de l’obligation de passer un contrat de stockage toute personne qui met sur le marché, par année civile, des principes actifs en quantités inférieures à celles listées ci-dessous:
 
-| Forme Famille de principe actif | Traitement individuel kilogramme | Traitement du cheptel: (prémélange médicamenteux) kilogramme |
+| Forme <br>Famille de principe actif | Traitement individuel en kg | Traitement collectif: (prémélange médicamenteux) en kg |
 |---|---|---|
-| 1000/2000 – bêta-lactames | 50 | 200 |
+| 1000/2000 – bêta-lactamines | 50 | 200 |
 | 3000 – chloramphénicols | 20 | – |
 | 4000 – tétracyclines | 20 | 200 |
 | 5000 – macrolides | 10 | 200 |
 | 9XXX – autres antibiotiques | 10 | 25 |
-| 9500 – aminoglucosides | 5 | 25 |
+| 9500 – aminosides | 5 | 25 |
 | 9900 – quinolones | 50 | 25 |
-| 11000 – sulfamides / triméthoprimes | 10 | 25 |
+| 11000 – sulfamides / triméthoprime | 10 | 25 |
 
 [^1]: RS 531.215.31
 [^2]: Introduit par le ch. I de l’O du DEFR du 4 déc. 2019, en vigueur depuis le 15 janv. 2020 (RO 2019 4759).
-[^3]: Introduit par le ch. I de l’O du DEFR du 4 déc. 2019, en vigueur depuis le 15 janv. 2020 (RO 2019 4759).
-[^4]: Les codes ATC (Anatomical Therapeutic Chemical Classification System) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index.
-[^5]: Les codes ATCvet (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no/ATCvet > ATCvet Index.
-[^6]: La dose journalière définie est fixée par l’OMS dans sa liste de DDD (Defined Daily Dose). Elle se trouve sur le site de l’OMS Collaborating Centre for Drug Statistics Methodology à l’adresse suivante: www.whocc.no/atc_ddd_index/.
+[^3]: Nouvelle teneur selon le ch. I de l’O du DEFR du 24 nov. 2023, en vigueur depuis le 15 janv. 2024 (RO 2023 801).
+[^4]: Nouvelle teneur selon le ch. I de l’O du DEFR du 24 nov. 2023, en vigueur depuis le 15 janv. 2024 (RO 2023 801).
+[^5]: Introduit par le ch. I de l’O du DEFR du 4 déc. 2019, en vigueur depuis le 15 janv. 2020 (RO 2019 4759).
+[^6]: Nouvelle teneur selon le ch. I de l’O du DEFR du 24 nov. 2023, en vigueur depuis le 15 janv. 2024 (RO 2023 801).
+[^7]: Les codes ATC (Anatomical Therapeutic Chemical Classification System) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index.
+[^8]: La dose journalière définie est fixée par l’OMS dans sa liste de DDD (Defined Daily Dose). Elle se trouve sur le site de l’OMS Collaborating Centre for Drug Statistics Methodology à l’adresse suivante: www.whocc.no/atc_ddd_index/.

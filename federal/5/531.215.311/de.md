@@ -4,8 +4,8 @@ sr: "531.215.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/351"
 title: "Verordnung des WBF vom 20. Mai 2019 über die Pflichtlagerhaltung von Arzneimitteln"
 lang: "de"
-version: "2020-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/351/20200115/de/xml/fedlex-data-admin-ch-eli-cc-2019-351-20200115-de-xml-2.xml"
+version: "2024-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/351/20240115/de/xml/fedlex-data-admin-ch-eli-cc-2019-351-20240115-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des WBF<br>über die Pflichtlagerhaltung von Arzneimitteln
 
-vom 20. Mai 2019 (Stand am 15. Januar 2020)
+vom 20. Mai 2019 (Stand am 15. Januar 2024)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF),
 
@@ -58,27 +58,21 @@ Die Gesamtmenge der einzulagernden Neuraminidasehemmer nach Anhang 1 Ziffer 3 be
 - c. Tamiflu®, 30 mg: 3 000 000 Kapseln;
 - d. Oseltamivir: 1300 kg.
 
-###### Art. 6 Pflichtlagermenge an starken Analgetika, Opiaten und Impfstoffen der Humanmedizin
+###### Art. 6 Pflichtlagermenge an Analgetika, Impfstoffen und Onkologika der Humanmedizin[^3]
 
 <sup>1</sup>
 
-Die Gesamtmenge der folgenden eingelagerten Waren nach Anhang 1 Ziffern 4 und 5 muss den durchschnittlichen Bedarf der Schweizer Bevölkerung für die nachstehend aufgeführte Dauer decken:
+Die Gesamtmenge der folgenden eingelagerten Waren nach Anhang 1 Ziffern 4–5*a* muss den durchschnittlichen Bedarf der Schweizer Bevölkerung für die nachstehend aufgeführte Dauer decken:
 
-- a. starke Analgetika und Opiate: 3 Monate;
-- b. Impfstoffe: 4 Monate.
+- a. Analgetika: 3 Monate;
+- b. Impfstoffe: 4 Monate;
+- c. Onkologika: 3 Monate.[^4]
 
 <sup>2</sup> Die Waren sind in dosierten Handelsformen zu lagern. Der Anteil der galenischen Formen und Dosierungen hat dem Anteil der in Verkehr gebrachten Mengen zu entsprechen.
 
-###### Art. 6a[^3] Pflichtlagermenge an anderen Arzneimitteln der Humanmedizin
+###### Art. 6a[^5] Pflichtlagermenge an anderen Arzneimitteln der Humanmedizin
 
-<sup>1</sup>
-
-Die Gesamtmenge der folgenden eingelagerten Waren nach Anhang 1 Ziffer 5*a* muss den durchschnittlichen Bedarf der Schweizer Bevölkerung für die nachstehend aufgeführte Dauer decken:
-
-- a. Adrenalin: 3 Monate;
-- b. Oxytocin: 3 Monate;
-- c. bariumhaltige Röntgenkontrastmittel: 3 Monate;
-- d. Ultraschallkontrastmittel: 3 Monate.
+<sup>1</sup> Die Gesamtmenge der eingelagerten Waren nach Anhang 1 Ziffer 5*b* muss den durchschnittlichen Bedarf der Schweizer Bevölkerung während 3 Monaten decken.[^6]
 
 <sup>2</sup> Die Waren sind in dosierten Handelsformen zu lagern. Der Anteil der galenischen Formen und Dosierungen hat dem Anteil der in Verkehr gebrachten Mengen zu entsprechen.
 
@@ -136,7 +130,7 @@ Anhang 1
 
 ## 1 Antiinfektiva der Humanmedizin in dosierten Handelsformen
 
-| ATC-Code[^4] | Warenbezeichnung |
+| ATC-Code[^7] | Warenbezeichnung |
 |---|---|
 | A07A | Intestinale Antiinfektiva |
 | J01A | Tetracycline |
@@ -169,25 +163,24 @@ Anhang 1
 |---|---|
 | J05AH02 | Oseltamivir (Wirkstoff) |
 
-## 4 Starke Analgetika und Opiate der Humanmedizin
+## 4 Analgetika der Humanmedizin
 
-| ATC-Code | Warenbezeichnung |
-|---|---|
-| N02AA01 | Morphin |
-| N02AA03 | Hydromorphon |
-| N02AA04 | Nicomorphin |
-| N02AA05 | Oxycodon |
-| N02AA51 | Morphin, Kombinationen |
-| N02AA55 | Oxycodon, Kombinationen |
-| N02AB02 | Pethidin |
-| N02AB03 | Fentanyl |
-| N02AB52 | Pethidin, Kombinationen, exkl. Psycholeptika |
-| N02AB72 | Pethidin, Kombinationen mit Psycholeptika |
-| N02AC52 | Methadon, Kombinationen, exkl. Psycholeptika |
-| N02AG01 | Morphin und Spasmolytika |
-| N02AG03 | Pethidin und Spasmolytika |
-| N02AG04 | Hydromorphon und Spasmolytika |
-| N07BC02 | Methadon |
+| ATC-Code | Warenbezeichnung | Bemerkung |
+|---|---|---|
+| N01AH06 | Remifentanil |  |
+| N02AA01 | Morphin |  |
+| N02AA03 | Hydromorphon |  |
+| N02AA05 | Oxycodon |  |
+| N02AA51 | Morphin, Kombinationen |  |
+| N02AA55 | Oxycodon und Naloxon |  |
+| N02AB03 | Fentanyl |  |
+| N02AC52 | Methadon, Kombinationen | exkl. Psycholeptika |
+| N02AE01 | Buprenorphin |  |
+| N02AG01 | Morphin und Spasmolytika |  |
+| N02AG04 | Hydromorphon und Spasmolytika |  |
+| N02BA01 | Acetylsalicylsäure, inkl. Lysinacetylsalicylat | parenterale Formen |
+| N07BC02 | Methadon |  |
+| N07BC05 | Levomethadon |  |
 
 ## 5 Impfstoffe der Humanmedizin
 
@@ -208,24 +201,48 @@ Anhang 1
 | J07BM | Papillomvirus-Impfstoffe |
 | J07CA | Bakterielle und virale Impfstoffe, kombiniert |
 
-## 5a Andere Arzneimittel der Humanmedizin
+## 5a Onkologika der Humanmedizin
 
 | ATC-Code | Warenbezeichnung | Bemerkung |
 |---|---|---|
-| C01CA24 | Adrenalin | Fertigspritzen |
+| L01AA03 | Melphalan |  |
+| L01BA01 | Methotrexat | parenterale Formen |
+| L01BB03 | Tioguanin |  |
+| L01BC01 | Cytarabin |  |
+| L01BC05 | Gemcitabin |  |
+| L01CB01 | Etoposid |  |
+| L01CE02 | Irinotecan | alter ATC-Code: L01XX19 |
+| L01DB01 | Doxorubicin | nicht liposomal |
+| L01XA01 | Cisplatin |  |
+| L01XA02 | Carboplatin |  |
+| L01XA03 | Oxaliplatin |  |
+| L02BA01 | Tamoxifen |  |
+| L03AX03 | BCG Impfstoff |  |
+
+## 5b Andere Arzneimittel der Humanmedizin
+
+| ATC-Code | Warenbezeichnung | Bemerkung |
+|---|---|---|
+| B01AD02 | Alteplase | Dosierung > 2 mg |
+| C01CA03 | Noradrenalin |  |
+| C01CA07 | Dobutamin |  |
+| C01CA24 | Adrenalin | Autoinjektoren |
+| C03CA01 | Furosemid | parenterale Formen |
 | H01BB02 | Oxytocin | parenterale Formen |
+| M03AC09 | Rocuronium |  |
+| N01AX10 | Propofol |  |
 | V08BA | Bariumhaltige Röntgenkontrastmittel |  |
 | V08DA | Ultraschallkontrastmittel |  |
 
 ## 6 Antiinfektiva der Veterinärmedizin
 
-| ATCvet-Code<sup>[^5]</sup> |  | Warenbezeichnung |
+| ATCvet-Code* |  | Warenbezeichnung |
 |---|---|---|
 | QA07A | QA07AA01 | Neomycin |
 |  | QA07AA10 | Colistin |
-|  | QA07AA51 | Neomycin, Komb. |
+|  | QA07AA51 | Neomycin, Kombinationen |
 |  | QA07AB03 | Sulfaguanidin |
-|  | QA07AB20 | Sulfonamide, Komb. |
+|  | QA07AB20 | Sulfonamide, Kombinationen |
 | QG51A | QG51AA01 | Oxytetracyclin |
 |  | QG51AA02 | Tetracyclin |
 |  | QG51AA04 | Gentamicin |
@@ -238,12 +255,13 @@ Anhang 1
 | QJ01F |  | Makrolide und Linkosamide |
 | QJ01G |  | Aminoglykoside |
 | QJ01M |  | Chinolone |
-| QJ01R |  | Kombinationen von Antibiotika und/oder Chemo-therapeutika |
+| QJ01R |  | Kombinationen von Antibiotika und/oder Chemotherapeutika |
 | QJ01X | QJ01XQ01 | Tiamulin |
 |  | QJ01XQ02 | Valnemulin |
 | QJ51C |  | Betalactam-Antibiotika, Penicilline zur intramammären Anwendung |
 | QJ51D |  | Andere Betalactam-Antibiotika zur intramammären Anwendung |
 | QJ51R |  | Kombinationen von Antibiotika zur intramammären Anwendung |
+| * Der ATCvet-Code (*Anatomical Therapeutic Chemical Classification system for**veterinary**medicinal products*) kann auf Englisch (offizielle Fassung) auf der Webseite des WHO *Collaborating**Centre for Drug Statistics Methodology* unter folgender Adresse abgerufen werden: www.whocc.no/ATCvet > ATCvet Index. |  |  |
 
 Anhang 2
 
@@ -253,7 +271,7 @@ Anhang 2
 
 ## 1 Arzneimittel der Humanmedizin in dosierten Handelsformen
 
-Von der Pflicht zum Abschluss eines Pflichtlagervertrags kann befreit werden, wer pro Kalenderjahr weniger als 5000 definierte Tagesdosen[^6] eines Produkts (Total aller Dosierungen und galenischen Handelsformen) in Verkehr bringt.
+Von der Pflicht zum Abschluss eines Pflichtlagervertrags kann befreit werden, wer pro Kalenderjahr weniger als 5000 definierte Tagesdosen[^8] eines Produkts (Total aller Dosierungen und galenischen Handelsformen) in Verkehr bringt.
 
 ## 2 Antiinfektiva der Veterinärmedizin
 
@@ -272,7 +290,9 @@ Von der Pflicht zum Abschluss eines Pflichtlagervertrags kann befreit werden, we
 
 [^1]: SR 531.215.31
 [^2]: Eingefügt durch Ziff. I der V des WBF vom 4. Dez. 2019, in Kraft seit 15. Jan. 2020 (AS 2019 4759).
-[^3]: Eingefügt durch Ziff. I der V des WBF vom 4. Dez. 2019, in Kraft seit 15. Jan. 2020 (AS 2019 4759).
-[^4]: Der ATC-Code (Anatomical Therapeutic Chemical Classification System) kann auf Englisch (offizielle Fassung) auf der Webseite des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no > ATC/DDD Index.
-[^5]: Der ATCvet-Code (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) kann auf Englisch (offizielle Fassung) auf der Webseite des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no/ATCvet > ATCvet Index
-[^6]: Als definierte Tagesdosis gilt die von der WHO publizierte Defined Daily Dose. Sie kann auf der Website des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no/atc_ddd_index/.
+[^3]: Fassung gemäss Ziff. I der V des WBF vom 24. Nov. 2023, in Kraft seit 15. Jan. 2024 (AS 2023 801).
+[^4]: Fassung gemäss Ziff. I der V des WBF vom 24. Nov. 2023, in Kraft seit 15. Jan. 2024 (AS 2023 801).
+[^5]: Eingefügt durch Ziff. I der V des WBF vom 4. Dez. 2019, in Kraft seit 15. Jan. 2020 (AS 2019 4759).
+[^6]: Fassung gemäss Ziff. I der V des WBF vom 24. Nov. 2023, in Kraft seit 15. Jan. 2024 (AS 2023 801).
+[^7]: Der ATC-Code (Anatomical Therapeutic Chemical Classification System) kann auf Englisch (offizielle Fassung) auf der Webseite des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no > ATC/DDD Index.
+[^8]: Als definierte Tagesdosis gilt die von der WHO publizierte Defined Daily Dose. Sie kann auf der Website des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no/atc_ddd_index/.
