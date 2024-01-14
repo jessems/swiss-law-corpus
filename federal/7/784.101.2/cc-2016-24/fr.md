@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Ordonnance du 25 novembre 2015 sur les installations de télécommunication (OIT)"
 short: "OIT"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-24-20240101-fr-xml-3.xml"
+version: "2024-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20240115/fr/xml/fedlex-data-admin-ch-eli-cc-2016-24-20240115-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les installations de télécommunication
 
 (OIT)
 
-du 25 novembre 2015 (État le 1<sup>er</sup> janvier 2024)
+du 25 novembre 2015 (État le 15 janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -611,8 +611,8 @@ Peuvent encore être mises sur le marché jusqu’au 12 juin 2017 les installati
 
 Les installations de radiocommunication qui ne satisfont pas aux exigences fixées aux art. 7, al. 2<sup>bis</sup>, 19, al. 2, let. d, et 3, et 24*a*peuvent être mises à disposition sur le marché jusqu’aux dates suivantes:
 
-- a. ordinateurs portables: 26 avril 2026;
-- b. autres installations de radiocommunication: 28 décembre 2024.
+- a. ordinateurs portables: 27 avril 2026;
+- b. autres installations de radiocommunication: 27 décembre 2024.
 
 ###### Art. 45 Entrée en vigueur
 
@@ -886,7 +886,7 @@ Annexe 6
 [^73]: [RO 2009 6243, 2014 4159. RO 2016 119 art. 30 al. 1]
 [^74]: RS 734.26
 [^75]: RS 734.5
-[^76]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720).
+[^76]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 720). Erratum du 15 janv. 2024 (RO 2024 22).
 [^77]: Règlement (CE) no 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) no 339/93 du Conseil, version du JO L 218, du 13.08.2008, p. 30.
 [^78]: RS 946.512
 [^79]: Directive 2014/53/UE du Parlement européen et du Conseil du 26 février 2014 relative à l’harmonisation des législations des Etats membres concernant la mise à disposition sur le marché d’équipements radioélectriques et abrogeant la directive 1999/5/CE, version du JO L 153, du 22.05.2014, p. 62.

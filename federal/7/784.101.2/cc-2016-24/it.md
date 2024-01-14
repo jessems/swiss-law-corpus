@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Ordinanza del 25 novembre 2015 sugli impianti di telecomunicazione (OIT)"
 short: "OIT"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2016-24-20240101-it-xml-3.xml"
+version: "2024-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20240115/it/xml/fedlex-data-admin-ch-eli-cc-2016-24-20240115-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli impianti di telecomunicazione
 
 (OIT)
 
-del 25 novembre 2015 (Stato 1° gennaio 2024)
+del 25 novembre 2015 (Stato 15 gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -609,8 +609,8 @@ Possono ancora essere immessi in commercio fino al 12 giugno 2017 gli impianti d
 
 Gli impianti di radiocomunicazione che non soddisfano i requisiti di cui agli articoli 7 capoverso 2<sup>bis</sup>, 19 capoverso 2 lettera d e 3 nonché 24*a*, possono essere messi a disposizione sul mercato fino alle seguenti date:
 
-- a. laptop: fino al 26 aprile 2026;
-- b. altri impianti di radiocomunicazione: fino al 28 dicembre 2024
+- a. laptop: fino al 27 aprile 2026;
+- b. altri impianti di radiocomunicazione: fino al 27 dicembre 2024.
 
 ###### Art. 45 Entrata in vigore
 
@@ -817,9 +817,9 @@ Allegato 6
 [^5]: RS 783.0
 [^6]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
 [^7]: Introdotta dal n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
-[^8]: Queste prescrizioni possono essere consultate o ottenute dietro pagamento presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne o al seguente indirizzo Internet: www.ufcom.ch.
+[^8]: Queste prescrizioni possono essere consultate o ottenute dietro pagamento presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne o al seguente indirizzo Internet: www.ufcom.ch
 [^9]: Le norme possono essere consultate gratuitamente od ottenute a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch, o presso l’ASUT, Klösterlistutz 8, 3013 Berna.
-[^10]: Questo elenco può essere consultato o ottenuto dietro pagamento presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne o al seguente indirizzo Internet: www.ufcom.ch.
+[^10]: Questo elenco può essere consultato o ottenuto dietro pagamento presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne o al seguente indirizzo Internet: www.ufcom.ch
 [^11]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
 [^12]: RS 734.26
 [^13]: RS 734.5
@@ -885,7 +885,7 @@ Allegato 6
 [^73]: [RU 2009 6243, 2014 4159. RU 2016 119 art. 30 cpv. 1]
 [^74]: RS 734.26
 [^75]: RS 734.5
-[^76]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720).
+[^76]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 720). Correzione del 15 gen. 2024 (RU 2024 22).
 [^77]: Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93 del Consiglio, versione della GU L 218, del 13.08.2008, pag. 30.
 [^78]: RS 946.512
 [^79]: Direttiva 2014/53/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, concernente l’armonizzazione delle legislazioni degli Stati membri relative alla compatibilità elettromagnetica e che abroga la direttiva 1999/5/CE, GU L 153 del 22.05.2014, pag. 62.
