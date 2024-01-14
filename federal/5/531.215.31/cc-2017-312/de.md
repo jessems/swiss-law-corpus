@@ -4,8 +4,8 @@ sr: "531.215.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/312"
 title: "Verordnung vom 10. Mai 2017 über die Pflichtlagerhaltung von Arzneimitteln"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/312/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-312-20220101-de-xml-2.xml"
+version: "2024-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/312/20240115/de/xml/fedlex-data-admin-ch-eli-cc-2017-312-20240115-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Pflichtlagerhaltung von Arzneimitteln
 
-vom 10. Mai 2017 (Stand am 1. Januar 2022)
+vom 10. Mai 2017 (Stand am 15. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -122,25 +122,24 @@ Anhang
 |---|---|
 | J05AH | Neuraminidase-Hemmer |
 
-## 3 Starke Analgetika und Opiate
+## 3 Analgetika
 
-| ATC-Code | Warenbezeichnung |
-|---|---|
-| N02AA01 | Morphin |
-| N02AA03 | Hydromorphon |
-| N02AA04 | Nicomorphin |
-| N02AA05 | Oxycodon |
-| N02AA51 | Morphin, Kombinationen |
-| N02AA55 | Oxycodon, Kombinationen |
-| N02AB02 | Pethidin |
-| N02AB03 | Fentanyl |
-| N02AB52 | Pethidin, Kombinationen, exkl. Psycholeptika |
-| N02AB72 | Pethidin, Kombinationen mit Psycholeptika |
-| N02AC52 | Methadon, Kombinationen, exkl. Psycholeptika |
-| N02AG01 | Morphin und Spasmolytika |
-| N02AG03 | Pethidin und Spasmolytika |
-| N02AG04 | Hydromorphon und Spasmolytika |
-| N07BC02 | Methadon |
+| ATC-Code | Warenbezeichnung | Bemerkung |
+|---|---|---|
+| N01AH06 | Remifentanil |  |
+| N02AA01 | Morphin |  |
+| N02AA03 | Hydromorphon |  |
+| N02AA05 | Oxycodon |  |
+| N02AA51 | Morphin, Kombinationen |  |
+| N02AA55 | Oxycodon und Naloxon |  |
+| N02AB03 | Fentanyl |  |
+| N02AC52 | Methadon, Kombinationen | exkl. Psycholeptika |
+| N02AE01 | Buprenorphin |  |
+| N02AG01 | Morphin und Spasmolytika |  |
+| N02AG04 | Hydromorphon und Spasmolytika |  |
+| N02BA01 | Acetylsalicylsäure, inkl. Lysinacetylsalicylat | parenterale Formen |
+| N07BC02 | Methadon |  |
+| N07BC05 | Levomethadon |  |
 
 ## 4 Impfstoffe
 
@@ -161,12 +160,36 @@ Anhang
 | J07BM | Papillomvirus-Impfstoffe |
 | J07CA | Bakterielle und virale Impfstoffe, kombiniert |
 
-## 5 Andere
+## 5 Onkologika
 
 | ATC-Code | Warenbezeichnung | Bemerkung |
 |---|---|---|
-| C01CA24 | Adrenalin | Fertigspritzen |
+| L01AA03 | Melphalan |  |
+| L01BA01 | Methotrexat | parenterale Formen |
+| L01BB03 | Tioguanin |  |
+| L01BC01 | Cytarabin |  |
+| L01BC05 | Gemcitabin |  |
+| L01CB01 | Etoposid |  |
+| L01CE02 | Irinotecan | alter ATC-Code L01XX19 |
+| L01DB01 | Doxorubicin | nicht liposomal |
+| L01XA01 | Cisplatin |  |
+| L01XA02 | Carboplatin |  |
+| L01XA03 | Oxaliplatin |  |
+| L02BA01 | Tamoxifen |  |
+| L03AX03 | BCG Impfstoff |  |
+
+## 6 Andere Arzneimittel
+
+| ATC-Code | Warenbezeichnung | Bemerkung |
+|---|---|---|
+| B01AD02 | Alteplase | Dosierung > 2 mg |
+| C01CA03 | Noradrenalin |  |
+| C01CA07 | Dobutamin |  |
+| C01CA24 | Adrenalin | Autoinjektoren |
+| C03CA01 | Furosemid | parenterale Formen |
 | H01BB02 | Oxytocin | parenterale Formen |
+| M03AC09 | Rocuronium |  |
+| N01AX10 | Propofol |  |
 | V08BA | Bariumhaltige Röntgenkontrastmittel |  |
 | V08DA | Ultraschallkontrastmittel |  |
 

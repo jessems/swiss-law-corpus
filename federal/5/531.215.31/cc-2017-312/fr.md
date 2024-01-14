@@ -4,8 +4,8 @@ sr: "531.215.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/312"
 title: "Ordonnance du 10 mai 2017 sur le stockage obligatoire de médicaments"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/312/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-312-20220101-fr-xml-2.xml"
+version: "2024-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/312/20240115/fr/xml/fedlex-data-admin-ch-eli-cc-2017-312-20240115-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>sur le stockage obligatoire de médicaments
 
-du 10 mai 2017 (Etat le 1<sup>er</sup> janvier 2022)
+du 10 mai 2017 (État le 15 janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -122,25 +122,24 @@ Annexe
 |---|---|
 | J05AH | inhibiteurs de neuraminidase |
 
-## 3 Analgésiques et opiacés puissants
+## 3 Analgésiques
 
-| Code ATC | Désignation de la marchandise |
-|---|---|
-| N02AA01 | morphine |
-| N02AA03 | hydromorphone |
-| N02AA04 | nicomorphine |
-| N02AA05 | oxycodone |
-| N02AA51 | morphine, associations |
-| N02AA55 | oxycodone, associations |
-| N02AB02 | péthidine |
-| N02AB03 | fentanyl |
-| N02AB52 | péthidine, associations sans psycholeptiques |
-| N02AB72 | péthidine, associations avec psycholeptiques |
-| N02AC52 | méthadone, associations sans psycholeptiques |
-| N02AG01 | morphine et antispasmodiques |
-| N02AG03 | péthidine et antispasmodiques |
-| N02AG04 | hydromorphone et antispasmodiques |
-| N07BC02 | méthadone |
+| Code ATC | Désignation de la marchandise | Remarque |
+|---|---|---|
+| N01AH06 | rémifentanil |  |
+| N02AA01 | morphine |  |
+| N02AA03 | hydromorphone |  |
+| N02AA05 | oxycodone |  |
+| N02AA51 | morphine, associations |  |
+| N02AA55 | oxycodone avec naloxone |  |
+| N02AB03 | fentanyl |  |
+| N02AC52 | méthadone, associations | sauf psycholeptiques |
+| N02AE01 | buprénorphine |  |
+| N02AG01 | morphine et antispasmodiques |  |
+| N02AG04 | hydromorphone et antispasmodiques |  |
+| N02BA01 | acide acétylsalicylique, y c. acétylsalicylate de lysine | formes parentérales |
+| N07BC02 | méthadone |  |
+| N07BC05 | lévométhadone |  |
 
 ## 4 Vaccins
 
@@ -161,17 +160,41 @@ Annexe
 | J07BM | vaccins contre les virus du papillome humain |
 | J07CA | vaccins bactériens et viraux combinés |
 
-## 5 Autres
+## 5 Médicaments oncologiques
 
 | Code ATC | Désignation de la marchandise | Remarque |
 |---|---|---|
-| C01CA24 | adrénaline | seringues préremplies |
+| L01AA03 | melphalan |  |
+| L01BA01 | méthotrexate | formes parentérales |
+| L01BB03 | tioguanine |  |
+| L01BC01 | cytarabine |  |
+| L01BC05 | gemcitabine |  |
+| L01CB01 | étoposide |  |
+| L01CE02 | irinotécan | ancien code ATC L01XX19 |
+| L01DB01 | doxorubicine | non liposomale |
+| L01XA01 | cisplatine |  |
+| L01XA02 | carboplatine |  |
+| L01XA03 | oxaliplatine |  |
+| L02BA01 | tamoxifène |  |
+| L03AX03 | vaccin BCG |  |
+
+## 6 Autres médicaments
+
+| Code ATC | Désignation de la marchandise | Remarque |
+|---|---|---|
+| B01AD02 | altéplase | dosage > 2 mg |
+| C01CA03 | noradrénaline |  |
+| C01CA07 | dobutamine |  |
+| C01CA24 | adrénaline | auto-injecteurs |
+| C03CA01 | furosémide | formes parentérales |
 | H01BB02 | ocytocine | formes parentérales |
-| V08BA | produits de contraste au baryum pour radiographie |  |
+| M03AC09 | rocuronium |  |
+| N01AX10 | propofol |  |
+| V08BA | produits de contraste barytés |  |
 | V08DA | produits de contraste pour échographie |  |
 
 [^1]: RS 531
 [^2]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^3]: [RO 1983 1004, 2004 1361, 2013 1633, 2014 2305, 2016 1671]
+[^3]: [RO 1983 1004; 2004 1361; 2013 1633; 2014 2305; 2016 1671]
 [^4]: Les codes ATC (Anatomical Therapeutic Chemical Classification System) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index.
 [^5]: Les codes ATCvet (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no/ATCvet > ATCvet Index.
