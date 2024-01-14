@@ -4,8 +4,8 @@ sr: "531.215.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/312"
 title: "Ordinanza del 10 maggio 2017 concernente la costituzione di scorte obbligatorie di medicamenti"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/312/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-312-20220101-it-xml-2.xml"
+version: "2024-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/312/20240115/it/xml/fedlex-data-admin-ch-eli-cc-2017-312-20240115-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>concernente la costituzione di scorte obbligatorie<br>di medicamenti
 
-del 10 maggio 2017 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 10 maggio 2017 (Stato 15 gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -122,25 +122,24 @@ Allegato
 |---|---|
 | J05AH | inibitori della neuramidasi |
 
-## 3 Analgesici e oppiacei potenti
+## 3 Analgesici
 
-| Codice ATC | Designazione della merce |
-|---|---|
-| N02AA01 | morfina |
-| N02AA03 | idromorfone |
-| N02AA04 | nicomorfina |
-| N02AA05 | ossicodone |
-| N02AA51 | morfina, combinazioni |
-| N02AA55 | ossicodone, combinazioni |
-| N02AB02 | petidina |
-| N02AB03 | fentanile |
-| N02AB52 | petidina, combinazioni senza psicofarmaci |
-| N02AB72 | petidina, combinazioni con psicofarmaci |
-| N02AC52 | metadone, combinazioni senza psicofarmaci |
-| N02AG01 | morfina e spasmolitici |
-| N02AG03 | petidina e spasmolitici |
-| N02AG04 | idromorfone e spasmolitici |
-| N07BC02 | metadone |
+| Codice ATC | Designazione della merce | Osservazioni |
+|---|---|---|
+| N01AH06 | remifentanile |  |
+| N02AA01 | morfina |  |
+| N02AA03 | idromorfone |  |
+| N02AA05 | ossicodone |  |
+| N02AA51 | morfina, combinazioni |  |
+| N02AA55 | ossicodone e naloxone |  |
+| N02AB03 | fentanile |  |
+| N02AC52 | metadone, combinazioni | senza psicofarmaci |
+| N02AE01 | buprenorfina |  |
+| N02AG01 | morfina e spasmolitici |  |
+| N02AG04 | idromorfone e spasmolitici |  |
+| N02BA01 | acido acetilsalicilico, incl. acetilsalicilato di lisina | forme parenterali |
+| N07BC02 | metadone |  |
+| N07BC05 | levometadone |  |
 
 ## 4 Vaccini
 
@@ -161,12 +160,36 @@ Allegato
 | J07BM | vaccino contro il virus del papilloma umano |
 | J07CA | vaccini virali e batterici combinati |
 
-## 5 Altri medicamenti della medicina umana
+## 5 Medicamenti oncologici
 
-| Codice ATC | Designazione della merce | Osservazione |
+| Codice ATC | Designazione della merce | Osservazioni |
 |---|---|---|
+| L01AA03 | melfalan |  |
+| L01BA01 | metotrexato | forme parenterali |
+| L01BB03 | tioguanina |  |
+| L01BC01 | citarabina |  |
+| L01BC05 | gemcitabina |  |
+| L01CB01 | etoposide |  |
+| L01CE02 | irinotecano | vecchio codice ATC L01XX19 |
+| L01DB01 | doxorubicina | non liposomiale |
+| L01XA01 | cisplatino |  |
+| L01XA02 | carboplatino |  |
+| L01XA03 | oxaliplatino |  |
+| L02BA01 | tamoxifene |  |
+| L03AX03 | vaccino BCG |  |
+
+## 6 Altri medicamenti
+
+| Codice ATC | Designazione della merce | Osservazioni |
+|---|---|---|
+| B01AD02 | alteplasi | dosaggio > 2 mg |
+| C01CA03 | noradrenalina |  |
+| C01CA07 | dobutamina |  |
 | C01CA24 | adrenalina | siringhe pronte all’uso |
+| C03CA01 | furosemide | forme parenterali |
 | H01BB02 | ossitocina | forme parenterali |
+| M03AC09 | rocuronio |  |
+| N01AX10 | propofol |  |
 | V08BA | mezzi di contrasto radiologici contenenti solfato di bario |  |
 | V08DA | mezzi di contrasto per ultrasonologia |  |
 
