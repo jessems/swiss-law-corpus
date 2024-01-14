@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordinanza dell'UFCOM sugli impianti di telecomunicazione (OOIT)"
 short: "OOIT"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2016-307-20240101-it-xml-3.xml"
+version: "2024-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20240115/it/xml/fedlex-data-admin-ch-eli-cc-2016-307-20240115-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFCOM<br>sugli impianti di telecomunicazione
 
 (OOIT)
 
-del 26 maggio 2016 (Stato 1° gennaio 2024)
+del 26 maggio 2016 (Stato 15 gennaio 2024)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 
@@ -127,7 +127,7 @@ Gli impianti di radiocomunicazione che sono sottoposti ai requisiti essenziali s
 
 ###### Art. 10c[^17] Disposizione transitoria relativa alla modifica del 1° gennaio 2024
 
-Gli impianti di radiocomunicazione che sono sottoposti alle specifiche tecniche di cui all’articolo 7 capoverso 2<sup>bis</sup> in combinato disposto con l’allegato 7 numeri 1.1–1.12, e che tuttavia non le adempiono, possono essere messi a disposizione sul mercato fino al 28 dicembre 2024 e gli impianti di radiocomunicazione di cui al numero 1.13 fino al 28 aprile 2026.
+Gli impianti di radiocomunicazione che sono sottoposti alle specifiche tecniche di cui all’articolo 7 capoverso 2<sup>bis</sup> in combinato disposto con l’allegato 7 numeri 1.1–1.12, e che tuttavia non le adempiono, possono essere messi a disposizione sul mercato fino al 27 dicembre 2024 e gli impianti di radiocomunicazione di cui al numero 1.13 fino al 27 aprile 2026.
 
 ###### Art. 11 Entrata in vigore
 
@@ -391,7 +391,7 @@ Allegato 7
 [^14]: [RU 2002 2111; 2005 2219, 5139; 2007 1001, 7081; 2008 1907, 6471; 2009 4229, 5839, 6543; 2010 959, 3549, 5067; 2011 1391, 4339, 5265; 2012 1921, 4337, 6565; 2013 2649, 4129; 2014 919, 4357; 2015 2771, 4977]
 [^15]: Introdotto dal n. I dell’O dell’UFCOM del 12 nov. 2019 (RU 2019 4241). Nuovo testo giusta il n. I dell’O dell’UFCOM del 27 lug. 2020, in vigore dal 1° set. 2020 (RU 2020 3563).
 [^16]: Introdotto dal n. I dell’O dell’UFCOM del 21 lug. 2022 (RU 2022 437). Nuovo testo giusta il n. I dell’O dell’UFCOM del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 721).
-[^17]: Introdotto dal n. I dell’O dell’UFCOM del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 721).
+[^17]: Introdotto dal n. I dell’O dell’UFCOM del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 721). Correzione del 15 gen. 2024 (RU 2024 23).
 [^18]: Il testo dell’accordo può essere ottenuto dietro pagamento presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne, o gratuitamente all’indirizzo Internet seguente: www.rainwat.bipt.be
 [^19]: 2000/637/CE: Decisione della Commissione, del 22 settembre 2000, relativa all’applicazione dell’articolo 3, paragrafo 3, lettera e), della direttiva 1999/5/CE alle apparecchiature radio contemplate dall’accordo regionale concernente il servizio di radiotelefono nelle vie di navigazione interna, versione della GU L 269 del 21.10.2000, pag. 50.
 [^20]: RS 0.747.363.33

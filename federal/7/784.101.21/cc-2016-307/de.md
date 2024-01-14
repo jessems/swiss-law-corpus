@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Verordnung des BAKOM vom 26. Mai 2016 über Fernmeldeanlagen (VFAV)"
 short: "VFAV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2016-307-20240101-de-xml-3.xml"
+version: "2024-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20240115/de/xml/fedlex-data-admin-ch-eli-cc-2016-307-20240115-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAKOM<br>über Fernmeldeanlagen
 
 (VFAV)
 
-vom 26. Mai 2016 (Stand am 1. Januar 2024)
+vom 26. Mai 2016 (Stand am 15. Januar 2024)
 
 Das Bundesamt für Kommunikation (BAKOM),
 
@@ -128,7 +128,7 @@ Funkanlagen, die den zusätzlichen grundlegenden Anforderungen nach Artikel 7 Ab
 
 ###### Art. 10c[^17] Übergangsbestimmung zur Änderung vom 1. Januar 2024
 
-Funkanlagen, die den technischen Spezifikationen nach Artikel 7 Absatz 2<sup>bis</sup> in Verbindung mit Anhang 7 Ziffern 1.1–1.12 unterliegen, diese aber nicht erfüllen, dürfen bis zum 28. Dezember 2024 auf dem Markt bereitgestellt werden, Funkanlagen nach Ziffer 1.13 bis zum 28. April 2026.
+Funkanlagen, die den technischen Spezifikationen nach Artikel 7 Absatz 2<sup>bis</sup> in Verbindung mit Anhang 7 Ziffern 1.1–1.12 unterliegen, diese aber nicht erfüllen, dürfen bis zum 27. Dezember 2024 auf dem Markt bereitgestellt werden, Funkanlagen nach Ziffer 1.13 bis zum 27. April 2026.
 
 ###### Art. 11 Inkrafttreten
 
@@ -389,7 +389,7 @@ Anhang 7
 [^14]: [AS 2002 2111; 2005 2219, 5139; 2007 1001, 7081; 2008 1907, 6471; 2009 4229, 5839, 6543; 2010 959, 3549, 5067; 2011 1391, 4339, 5265; 2012 1921, 4337, 6565; 2013 2649, 4129; 2014 919, 4357; 2015 2771, 4977]
 [^15]: Eingefügt durch Ziff. I der V des BAKOM vom 12. Nov. 2019 (AS 2019 4241). Fassung gemäss Ziff. I der V des BAKOM vom 27. Juli 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3563).
 [^16]: Eingefügt durch Ziff. I der V des BAKOM vom 21. Juli 2022 (AS 2022 437). Fassung gemäss Ziff. I der V des BAKOM vom 23. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 721).
-[^17]: Eingefügt durch Ziff. I der V des BAKOM vom 23. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 721).
+[^17]: Eingefügt durch Ziff. I der V des BAKOM vom 23. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 721). Berichtigung vom 15. Jan. 2024 (AS 2024 23).
 [^18]: Der Text der Vereinbarung kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, gegen Bezahlung bezogen oder kostenlos unter www.rainwat.bipt.be > Arrangement abgerufen werden.
 [^19]: 2000/637/EG: Entscheidung der Kommission vom 22. September 2000 über die Anwendung von Artikel 3 Absatz 3 Buchstabe e der Richtlinie 1999/5/EG auf Funkanlagen, die der Regionalen Vereinbarung über den Binnenschifffahrtsfunk unterliegen, Fassung gemäss ABl. L 269 vom 21.10.2000, S. 50.
 [^20]: SR 0.747.363.33
