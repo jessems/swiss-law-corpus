@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Ordinance of 25 November 2015 on Telecommunications Installations (FAV)"
 short: "FAV"
 lang: "en"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2016-24-20240101-en-xml-2.xml"
+version: "2024-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20240115/en/xml/fedlex-data-admin-ch-eli-cc-2016-24-20240115-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Telecommunications Installations
 
 (TIO)
 
-of 25 November 2015 (Status as of 1 January 2024)
+of 25 November 2015 (Status as of 15 January 2024)
 
 The Swiss Federal Council,
 
@@ -612,8 +612,8 @@ Until 12 June 2017, radio equipment that does not comply with this Ordinance may
 
 Radio equipment that does not meet the requirements of Articles 7 paragraph 2<sup>bis</sup>, 19 paragraphs 2 letter d and 3 and 24*a* may be made available on the market until the following dates:
 
-- a. laptops: until 26 April 2026;
-- b. other radio equipment: until 28 December 2024.
+- a. laptops: until 27 April 2026;
+- b. other radio equipment: until 27 December 2024.
 
 ###### Art. 45 Commencement
 
@@ -890,7 +890,7 @@ Annex 6
 [^76]: [AS 2009 6243, 2014 4159. AS 2016 119 Art. 30 para. 1]
 [^77]: SR 734.26
 [^78]: SR 734.5
-[^79]: Inserted by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^79]: Inserted by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720). Correction of 15 Jan. 2024 (AS 2024 22).
 [^80]: Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealed Regulation (EEC) No 339/93 of the Council, version in accordance with OJ L 218, of 13.8.2008, p. 30.
 [^81]: SR 946.512
 [^82]: Directive 2014/53/EU of the European Parliaments and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment and repealing Directive 1999/5/EC, amended by OJ L 153, of 225.2014, p. 62

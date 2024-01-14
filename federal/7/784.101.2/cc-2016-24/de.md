@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Verordnung vom 25. November 2015 über Fernmeldeanlagen (FAV)"
 short: "FAV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2016-24-20240101-de-xml-3.xml"
+version: "2024-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20240115/de/xml/fedlex-data-admin-ch-eli-cc-2016-24-20240115-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Fernmeldeanlagen
 
 (FAV)
 
-vom 25. November 2015 (Stand am 1. Januar 2024)
+vom 25. November 2015 (Stand am 15. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -610,8 +610,8 @@ Bis zum 12. Juni 2017 dürfen Funkanlagen, die nicht der vorliegenden Verordnung
 
 Funkanlagen, welche die Anforderungen nach den Artikeln 7 Absatz 2<sup>bis</sup>, 19 Absätze 2 Buchstabe d und 3 sowie 24*a* nicht erfüllen, dürfen auf dem Markt bis zum folgenden Zeitpunkt bereitgestellt werden:
 
-- a. Laptops: bis 26. April 2026;
-- b. übrige Funkanlagen: bis 28. Dezember 2024.
+- a. Laptops: bis 27. April 2026;
+- b. übrige Funkanlagen: bis 27. Dezember 2024.
 
 ###### Art. 45 Inkrafttreten
 
@@ -888,7 +888,7 @@ Anhang 6
 [^76]: [AS 2009 6243; 2014 4159. AS 2016 119 Art. 30 Abs. 1]
 [^77]: SR 734.26
 [^78]: SR 734.5
-[^79]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^79]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720). Berichtigung vom 15. Jan. 2024 (AS 2024 22).
 [^80]: Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, Fassung gemäss ABl. L 218, vom 13.08.2008, S. 30
 [^81]: SR 946.512
 [^82]: Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 über die Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von Funkanlagen auf dem Markt und zur Aufhebung der Richtlinie 1999/5/EG, Fassung gemäss ABl. L 153, vom 22. Mai 2014, S. 62
