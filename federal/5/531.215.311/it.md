@@ -4,8 +4,8 @@ sr: "531.215.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/351"
 title: "Ordinanza del DEFR del 20 maggio 2019 concernente la costituzione di scorte obbligatorie di medicamenti"
 lang: "it"
-version: "2020-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/351/20200115/it/xml/fedlex-data-admin-ch-eli-cc-2019-351-20200115-it-xml-2.xml"
+version: "2024-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/351/20240115/it/xml/fedlex-data-admin-ch-eli-cc-2019-351-20240115-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DEFR<br>concernente la costituzione di scorte obbligatorie<br>di medicamenti
 
-del 20 maggio 2019 (Stato 15 gennaio 2020)
+del 20 maggio 2019 (Stato 15 gennaio 2024)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR),
 
@@ -58,27 +58,21 @@ Il quantitativo totale degli inibitori della neuraminidasi di cui all’allegato
 - c. Tamiflu®, 30 mg: 3 000 000 capsule;
 - d. Oseltamivir: 1300 kg.
 
-###### Art. 6 Volume delle scorte obbligatorie di analgesici e oppiacei potenti e vaccini della medicina umana
+###### Art. 6 Volume delle scorte obbligatorie di analgesici, vaccini e medicamenti oncologici della medicina umana[^3]
 
 <sup>1</sup>
 
-Il quantitativo totale dei seguenti prodotti di cui all’allegato 1 numeri 4 e 5 copre il fabbisogno medio della popolazione svizzera per la durata indicata:
+Il quantitativo totale dei seguenti prodotti di cui all’allegato 1 numeri 4–5*a* copre il fabbisogno medio della popolazione svizzera per la durata indicata:
 
-- a. analgesici e oppiacei potenti: 3 mesi;
-- b. vaccini: 4 mesi.
+- a. analgesici: 3 mesi;
+- b. vaccini: 4 mesi;
+- c. medicamenti oncologici: 3 mesi.[^4]
 
 <sup>2</sup> Le merci sono depositate pronte all’uso. La quota delle forme galeniche e dei dosaggi corrisponde a quella dei quantitativi immessi in commercio.
 
-###### Art. 6a[^3] Volume delle scorte obbligatorie di altri medicamenti per la medicina umana
+###### Art. 6a[^5] Volume delle scorte obbligatorie di altri medicamenti per la medicina umana
 
-<sup>1</sup>
-
-Il quantitativo totale dei seguenti prodotti di cui all’allegato 1 numero 5*a* copre il fabbisogno medio della popolazione svizzera per la durata indicata:
-
-- a. adrenalina: 3 mesi;
-- b. ossitocina: 3 mesi;
-- c. mezzi di contrasto radiologici contenenti solfato di bario: 3 mesi;
-- d. mezzi di contrasto per ultrasonologia: 3 mesi.
+<sup>1</sup> Il quantitativo totale delle merci depositate di cui all’allegato 1 numero 5*b* copre il fabbisogno medio della popolazione svizzera per tre mesi.[^6]
 
 <sup>2</sup> Le merci sono depositate pronte all’uso. La quota delle forme galeniche e dei dosaggi corrisponde a quella dei quantitativi immessi in commercio.
 
@@ -136,7 +130,7 @@ Allegato 1
 
 ## 1 Antinfettivi della medicina umana pronti all’uso
 
-| Codice ATC<sup>[^4]</sup> | Designazione della merce |
+| Codice ATC<sup>[^7]</sup> | Designazione della merce |
 |---|---|
 | A07A | antinfettivi intestinali |
 | J01A | tetraciclina |
@@ -169,25 +163,24 @@ Allegato 1
 |---|---|
 | J05AH02 | oseltamivir (principio attivo) |
 
-## 4. Analgesici e oppiacei potenti della medicina umana
+## 4 Analgesici della medicina umana
 
-| Codice ATC | Designazione della merce |
-|---|---|
-| N02AA01 | morfina |
-| N02AA03 | idromorfone |
-| N02AA04 | nicomorfina |
-| N02AA05 | ossicodone |
-| N02AA51 | morfina, combinazioni |
-| N02AA55 | ossicodone, combinazioni |
-| N02AB02 | petidina |
-| N02AB03 | fentanile |
-| N02AB52 | petidina, combinazioni senza psicofarmaci |
-| N02AB72 | petidina, combinazioni con psicofarmaci |
-| N02AC52 | metadone, combinazioni senza psicofarmaci |
-| N02AG01 | morfina e spasmolitici |
-| N02AG03 | petidina e spasmolitici |
-| N02AG04 | idromorfone e spasmolitici |
-| N07BC02 | metadone |
+| Codice ATC | Designazione della merce | Osservazioni |
+|---|---|---|
+| N01AH06 | remifentanil |  |
+| N02AA01 | morfina |  |
+| N02AA03 | idromorfone |  |
+| N02AA05 | ossicodone |  |
+| N02AA51 | morfina, combinazioni |  |
+| N02AA55 | ossicodone e naloxone |  |
+| N02AB03 | fentanile |  |
+| N02AC52 | metadone, combinazioni | senza psicofarmaci |
+| N02AE01 | buprenorfina |  |
+| N02AG01 | morfina e spasmolitici |  |
+| N02AG04 | idromorfone e spasmolitici |  |
+| N02BA01 | acido acetilsalicilico, incl. acetilsalicilato di lisina | forme parenterali |
+| N07BC02 | metadone |  |
+| N07BC05 | levometadone |  |
 
 ## 5 Vaccini della medicina umana
 
@@ -208,25 +201,49 @@ Allegato 1
 | J07BM | vaccino contro il virus del papilloma umano |
 | J07CA | vaccini virali e batterici combinati |
 
-## 5a Altri medicamenti della medicina umana
+## 5a Medicamenti oncologici della medicina umana
 
-| Codice ATC | Designazione della merce | Osservazione |
+| Codice ATC | Designazione della merce | Osservazioni |
 |---|---|---|
-| C01CA24 | adrenalina | siringhe pronte all’uso |
+| L01AA03 | melfalan |  |
+| L01BA01 | metotrexato | forme parenterali |
+| L01BB03 | tioguanina |  |
+| L01BC01 | citarabina |  |
+| L01BC05 | gemcitabina |  |
+| L01CB01 | etoposide |  |
+| L01CE02 | irinotecano | vecchio codice ATC: L01XX19 |
+| L01DB01 | doxorubicina | non liposomiale |
+| L01XA01 | cisplatino |  |
+| L01XA02 | carboplatino |  |
+| L01XA03 | oxaliplatino |  |
+| L02BA01 | tamoxifene |  |
+| L03AX03 | vaccino BCG |  |
+
+## 5b Altri medicamenti della medicina umana
+
+| Codice ATC | Designazione della merce | Osservazioni |
+|---|---|---|
+| B01AD02 | alteplasi | dosaggio > 2 mg |
+| C01CA03 | noradrenalina |  |
+| C01CA07 | dobutamina |  |
+| C01CA24 | adrenalina | autoiniettori |
+| C03CA01 | furosemide | forme parenterali |
 | H01BB02 | ossitocina | forme parenterali |
+| M03AC09 | rocuronio |  |
+| N01AX10 | propofol |  |
 | V08BA | mezzi di contrasto radiologici contenenti solfato di bario |  |
 | V08DA | mezzi di contrasto per ultrasonologia |  |
 
-## 6. Antinfettivi della medicina veterinaria
+## 6 Antinfettivi della medicina veterinaria
 
-| Codice ATCvet[^5] |  | Designazione della merce |
+| Codice ATCve*t |  | Designazione della merce |
 |---|---|---|
 | QA07A | QA07AA01 | neomicina |
 |  | QA07AA10 | colistina |
-|  | QA07AA51 | neomicina, comb. |
+|  | QA07AA51 | neomicina, combinazioni |
 |  | QA07AB03 | sulfaguanidina |
-|  | QA07AB20 | sulfonamide, comb. |
-| QG51A | QG51AA01 | oxitetraciclina |
+|  | QA07AB20 | sulfonamide, combinazioni |
+| QG51A | QG51AA01 | ossitetraciclina |
 |  | QG51AA02 | tetraciclina |
 |  | QG51AA04 | gentamicina |
 |  | QG51AA05 | cefapirina |
@@ -234,7 +251,7 @@ Allegato 1
 | QJ01B |  | amfenicoli |
 | QJ01C |  | antibiotici beta-lattamici, penicillina |
 | QJ01D |  | altri antibiotici beta-lattamici |
-| QJ01E |  | sulfonamidi e trimetoprim |
+| QJ01E |  | sulfonamidi e trimetoprima |
 | QJ01F |  | macrolidi e lincosamidi |
 | QJ01G |  | aminoglicosidi |
 | QJ01M |  | chinoloni |
@@ -244,6 +261,7 @@ Allegato 1
 | QJ51C |  | antibiotici beta-lattamici, penicillina per uso intramammario |
 | QJ51D |  | altri antibiotici beta-lattamici per uso intramammario |
 | QJ51R |  | combinazioni di antibiotici per uso intramammario |
+| * Il codice ATCvet (*Anatomical Therapeutic Chemical Classification system for veterinary medicinal products*) può essere consultato in inglese (versione ufficiale) sul sito dell’OMS (WHO *Collaborating Centre for Drug Statistics Methodology*) all’indirizzo seguente: www.whocc.no/ATCvet > ATCvet Index. |  |  |
 
 Allegato 2
 
@@ -253,13 +271,13 @@ Allegato 2
 
 ## 1. Medicamenti per la medicina umana pronti all’uso
 
-Può essere esonerato dall’obbligo di concludere un contratto per la costituzione di scorte obbligatorie chi, per anno civile, immette in commercio quantitativi inferiori a 5000 dosi giornaliere[^6] di un prodotto (totale di tutti i dosaggi e di tutte le forme galeniche).
+Può essere esonerato dall’obbligo di concludere un contratto per la costituzione di scorte obbligatorie chi, per anno civile, immette in commercio quantitativi inferiori a 5000 dosi giornaliere[^8] di un prodotto (totale di tutti i dosaggi e di tutte le forme galeniche).
 
-## 2. Antinfettivi della medicina veterinaria
+## 2 Antinfettivi della medicina veterinaria
 
 Può essere esonerato dall’obbligo di concludere un contratto per la costituzione di scorte obbligatorie chi, per anno civile, immette in commercio quantitativi di principi attivi inferiori ai limiti sotto indicati:
 
-| Forma Gruppo di principi attivi | Trattamento di singoli animali chilogrammi | Trattamento di allevamenti (premiscela di medicamenti) chilogrammi |
+| Forma <br>Gruppo di principi attivi | Trattamento di singoli animali chilogrammi | Trattamento di allevamento (premiscela di medicamenti) chilogrammi |
 |---|---|---|
 | 1000/2000 – beta-lattamici | 50 | 200 |
 | 3000 – cloramfenicolo | 20 | – |
@@ -268,11 +286,13 @@ Può essere esonerato dall’obbligo di concludere un contratto per la costituzi
 | 9XXX – altri antibiotici | 10 | 25 |
 | 9500 – aminoglicosidi | 5 | 25 |
 | 9900 – chinolone | 50 | 25 |
-| 11000 – sulfonamidi / trimetoprim | 10 | 25 |
+| 11000 – sulfonamidi / trimetoprima | 10 | 25 |
 
 [^1]: RS 531.215.31
 [^2]: Introdotto dal n. I dell’O del DEFR del 4 dic. 2019, in vigore dal 15 gen. 2020 (RU 2019 4759).
-[^3]: Introdotto dal n. I dell’O del DEFR del 4 dic. 2019, in vigore dal 15 gen. 2020 (RU 2019 4759).
-[^4]: Il codice ATC (Anatomical Therapeutic Chemical Classification System) può essere consultato in inglese (versione ufficiale) sul sito dell’OMS (WHO Collaborating Centre for Drug Statistics Methodology), all’indirizzo: www.whocc.no > ATC/DDD Index.
-[^5]: Il codice ATCvet (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) può essere consultato in inglese (versione ufficiale) sul sito dell’OMS (WHO Collaborating Centre for Drug Statistics Methodology) all’indirizzo www.whocc.no/ATCvet > ATCvet Index.
-[^6]: La dose definita giornaliera è la defined daily dose (DDD) pubblicata dall’OMS. Può essere consultata sul sito dell’OMS (WHO Collaborating Centre for Drug Statistics Methodology) all’indirizzo www.whocc.no > ATC/DDD Index.
+[^3]: Nuovo testo giusta il n. I dell’O del DEFR del 24 nov. 2023, in vigore dal 15 gen. 2024 (RU 2023 801).
+[^4]: Nuovo testo giusta il n. I dell’O del DEFR del 24 nov. 2023, in vigore dal 15 gen. 2024 (RU 2023 801).
+[^5]: Introdotto dal n. I dell’O del DEFR del 4 dic. 2019, in vigore dal 15 gen. 2020 (RU 2019 4759).
+[^6]: Nuovo testo giusta il n. I dell’O del DEFR del 24 nov. 2023, in vigore dal 15 gen. 2024 (RU 2023 801).
+[^7]: Il codice ATC (Anatomical Therapeutic Chemical Classification System) può essere consultato in inglese (versione ufficiale) sul sito dell’OMS (WHO Collaborating Centre for Drug Statistics Methodology), all’indirizzo: www.whocc.no > ATC/DDD Index.
+[^8]: La dose definita giornaliera è la defined daily dose (DDD) pubblicata dall’OMS. Può essere consultata sul sito dell’OMS (WHO Collaborating Centre for Drug Statistics Methodology) all’indirizzo www.whocc.no > ATC/DDD Index.
