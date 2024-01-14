@@ -4,16 +4,16 @@ sr: "531.215.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/544"
 title: "Ordinanza del 12 agosto 2015 sul centro di notifica per i medicamenti a uso umano d'importanza vitale"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2015-544-20240101-it-xml-2.xml"
+version: "2024-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20240115/it/xml/fedlex-data-admin-ch-eli-cc-2015-544-20240115-it-xml-6.xml"
 format: "akn"
 ---
 
-531.215.32
+531.80
 
 Ordinanza<br>sul centro di notifica per i medicamenti a uso umano d’importanza vitale
 
-del 12 agosto 2015 (Stato 1° gennaio 2024)
+del 12 agosto 2015 (Stato 15 gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -165,22 +165,66 @@ Allegato
 
 # Lista dei principi attivi
 
-| Codice ATC<sup>[^10]2</sup> | Principio attivo | Osservazioni |
+| Codice ATC* | Principio attivo | Osservazioni |
 |---|---|---|
 | A07A | antinfettivi intestinali |  |
 | A09AA02 | polienzimi (lipasi, proteasi, ecc.) |  |
 | A10A | insuline e analoghi |  |
-| A12CC02 | magnesio solfato | forma parenterale |
+| A11CC05 | colecalciferolo (vitamina D3) | forme parenterali |
+| A11DA01 | tiamina (vitamina B1) | forme parenterali |
+| A11DB | vitamina B1 in combinazione con vitamina B6 e/o vitamina B12 | forme parenterali |
+| A11GA01 | acido ascorbico (vitamina C) | forme parenterali |
+| A11HA02 | piridossina (vitamina B6) | forme parenterali |
+| A11HA04 | riboflavina (vitamina B2) | forme parenterali |
+| A12CC02 | magnesio solfato | forme parenterali |
+| A12CE02 | selenito di sodio | forme parenterali |
+| B01AA04 | fenprocumone |  |
+| B01AA07 | acenocumarolo |  |
+| B01AB01 | eparina | > 100 IE/ml |
+| B01AB02 | antitrombina III |  |
+| B01AB04 | dalteparina |  |
+| B01AB05 | enoxaparina |  |
+| B01AB06 | nadroparina |  |
+| B01AB09 | danaproid |  |
+| B01AD02 | alteplasi | dosaggio > 2 mg |
+| B01AD04 | urochinasi |  |
+| B01AD11 | tenecteplase |  |
+| B01AE03 | argatroban |  |
+| B01AE07 | dabigatran |  |
+| B01AF01 | rivaroxaban |  |
+| B01AF02 | apixaban |  |
+| B01AF03 | edoxaban |  |
+| B01AX05 | fondaparinux |  |
+| B02AA02 | acido tranexamico | forme parenterali |
 | B02BD | fattori della coagulazione del sangue |  |
-| B02AA02 | acido tranexamico | forma parenterale |
+| B05AA01 | albumina |  |
+| B05BA01 | aminoacidi | forme parenterali |
+| B05BA02 | emulsioni di grassi | forme parenterali |
+| B05BA03 | carboidrati | forme parenterali con una concentrazione di glucosio ≥ 20 % w/V, volume > 50 ml |
+| B05BA10 | soluzioni nutrizionali parenterali, combinazioni | per sistemi con sacca a tre compartimenti e catetere venoso centrale |
+| B05BB01 | soluzioni di elettroliti |  |
+| B05DB | soluzioni ipertoniche per dialisi peritoneale |  |
+| B05XA14 | sodio glicerofosfato | forme parenterali |
+| B05XA31 | elettroliti in combinazione con altri farmaci, incl. microelementi allo stato puro | forme parenterali |
+| B05XB02 | alanilglutamina | forme parenterali |
+| B05XC | vitamine | forme parenterali |
+| B05ZB | emofiltrati |  |
 | C01CA02 | isoprenalina |  |
+| C01CA03 | noradrenalina |  |
+| C01CA07 | dobutamina |  |
 | C01CA24 | adrenalina |  |
-| C07AB02 | metoprololo | forma parenterale |
+| C03CA01 | furosemide | forme parenterali |
+| C07AB02 | metoprololo | forme parenterali |
 | C07AG01 | labetalolo |  |
+| D08AC52 | clorexidina, combinazioni | volume > 100 ml |
+| D08AG02 | povidone-iodio | volume > 100 ml |
+| D08AJ57 | octenidina, combinazioni |  |
+| D08AX05 | isopropanolo |  |
+| D08AX53 | propanolo, combinazioni |  |
 | G02AD05 | sulprostone |  |
 | H01AA02 | tetracosactide |  |
-| H01BA02 | desmopressina | forma parenterale |
-| H01BB02 | ossitocina | forma parenterale |
+| H01BA02 | desmopressina | forme parenterali |
+| H01BB02 | ossitocina | forme parenterali |
 | H01BB03 | carbetocina |  |
 | J01 | antibiotici per uso sistemico | senza J01Z |
 | J02 | antimicotici per uso sistemico |  |
@@ -189,76 +233,149 @@ Allegato
 | J05AB14 | valganciclovir |  |
 | J05AD01 | foscarnet |  |
 | J05AH02 | oseltamivir |  |
-| J06BA01 | immunoglobuline umane <br>normali per somministrazione extravascolare |  |
-| J06BA02 | immunoglobuline umane <br>normali per somministrazione intravascolare |  |
-| J06BB01 | immunoglobulina anti-D |  |
+| J06BA01 | immunoglobuline umane | normali, per somministrazione extravascolare |
+| J06BA02 | immunoglobuline umane | normali, per somministrazione intravascolare |
+| J06BB01 | immunoglobuline anti-D |  |
 | J06BB02 | immunoglobulina antitetanica |  |
-| J06BB03 | immunoglobulina <br>antivaricella/zoster |  |
+| J06BB03 | immunoglobulina antivaricella/zoster |  |
 | J06BB04 | immunoglobulina antiepatite B |  |
 | J06BB05 | immunoglobulina antirabica |  |
-
-| Codice ATC | Principio attivo | Osservazioni |
-|---|---|---|
-| J07 | vaccinivaccini |  |
-| L01AA02 | clorambucile |  |
+| J07 | vaccini |  |
+| L01AA01 | ciclofosfamide |  |
 | L01AA03 | melfalan |  |
-| L01AX04 | decarbazina |  |
-| L01BA01 | metotressato |  |
+| L01AA06 | ifosfamide |  |
+| L01AA09 | bendamustina |  |
+| L01AB01 | busulfano |  |
+| L01AC01 | tiotepa |  |
+| L01AD01 | carmustina |  |
+| L01AX03 | temozolomide |  |
+| L01AX04 | dacarbazina |  |
+| L01BA01 | metotressato | forme parenterali |
 | L01BB02 | mercaptopurina |  |
 | L01BB03 | tioguanina |  |
+| L01BB04 | cladribina | forme parenterali |
 | L01BB05 | fludarabina |  |
+| L01BB07 | nelarabina |  |
 | L01BC01 | citarabina |  |
+| L01BC02 | fluorouracile |  |
 | L01BC05 | gemcitabina |  |
+| L01BC06 | capecitabina |  |
+| L01BC07 | azacitidina |  |
+| L01CA02 | vincristina |  |
+| L01CA04 | vinorelbina |  |
+| L01CB01 | etoposide |  |
+| L01CD01 | paclitaxel |  |
+| L01CD02 | docetaxel |  |
+| L01CD04 | cabazitaxel |  |
+| L01CE02 | irinotecano | vecchio codice ATC: L01XX19 |
+| L01CX01 | trabectedina |  |
 | L01DB01 | doxorubicina |  |
 | L01DB03 | epirubicina |  |
-| L01DB07 | mitoxantrone |  |
 | L01DC01 | bleomicina |  |
+| L01EA01 | imatinib |  |
+| L01EB04 | osimertinib |  |
+| L01EC02 | dabrafenib |  |
+| L01EE01 | trametinib |  |
+| L01EH02 | neratinib |  |
+| L01EL01 | ibrutinib |  |
+| L01EX04 | vandetanib |  |
+| L01EX10 | midostaurina |  |
+| L01FA01 | rituximab |  |
+| L01FB01 | inotuzumab ozogamicina |  |
+| L01FC01 | daratumumab |  |
+| L01FD01 | trastuzumab |  |
+| L01FD02 | pertuzumab |  |
+| L01FD03 | trastuzumab emtansine |  |
+| L01FE01 | cetuximab |  |
+| L01FF02 | pembrolizumab |  |
+| L01FF03 | durvalumab |  |
+| L01FF05 | atezolizumab |  |
+| L01FG01 | bevacizumab |  |
+| L01FG02 | ramucirumab |  |
+| L01FX02 | gemtuzumab ozogamicina |  |
+| L01FX04 | ipilimumab |  |
+| L01FX05 | brentuximab vedotin |  |
+| L01FX07 | blinatumomab |  |
 | L01XA01 | cisplatino |  |
 | L01XA02 | carboplatino |  |
-| L01XX01 | amsacrina |  |
-| L01XX19 | irinotecan |  |
+| L01XA03 | oxaliplatino |  |
+| L01XF01 | tretinoina |  |
+| L01XG01 | bortezomib |  |
+| L01XG02 | carfilzomib |  |
+| L01XH03 | panobinostat |  |
+| L01XJ01 | vismodegib |  |
+| L01XX05 | idroxicarbamide |  |
+| L01XX23 | mitotano |  |
+| L01XX24 | pegaspargasi |  |
+| L01XX27 | arsenico triossido |  |
+| L01XX52 | venetoclax |  |
+| L02AE03 | goserelin |  |
+| L02BA01 | tamoxifene |  |
+| L02BA03 | fulvestrant |  |
+| L03AX03 | vaccino BCG |  |
 | L04AA04 | immunoglobulina antimonocitaria (coniglio) |  |
 | L04AA13 | leflunomide |  |
-| L04AC02 | basiliximab |  |
 | L04AB06 | golimumab |  |
-| L04AX01 | azatioprina | forma perorale |
+| L04AC02 | basiliximab |  |
+| L04AX01 | azatioprina | forme perorali |
+| L04AX03 | metotrexato | forme perorali |
+| L04AX04 | lenalidomide |  |
+| M01AB05 | diclofenac | forme parenterali |
+| M01AB15 | ketorolac | forme parenterali |
+| M01AE17 | dexketoprofene | forme parenterali |
 | M03AB01 | suxamethonium |  |
+| M03AC04 | atracurio |  |
 | M03AC09 | rocuronio |  |
+| M03AC11 | cisatracurio |  |
 | M03CA01 | dantrolene |  |
 | N01AB07 | desflurano |  |
 | N01AF03 | thiopental |  |
-| N01AH | anestetici oppioidi | forma parenterale |
+| N01AH | anenestetici oppiodi | forme parenterali |
+| N01AH06 | remifentanil |  |
 | N01AX03 | ketamina |  |
 | N01AX10 | propofol |  |
-| N01BB02 | lidocaina | forma parenterale |
+| N01BB02 | lidocaina | forme parenterali |
 | N01BB03 | mepivacaina |  |
 | N01BB04 | prilocaina |  |
 | N02AA01 | morfina |  |
 | N02AA03 | idromorfone |  |
 | N02AA05 | ossicodone |  |
+| N02AA08 | diidrocodeina | senza antitussivi |
 | N02AA55 | ossicodone e naloxone |  |
 | N02AB02 | petidina |  |
 | N02AB03 | fentanile |  |
+| N02AE01 | buprenorfina |  |
+| N02AF02 | nalbufina |  |
+| N02AJ06 | codeina con paracetamolo |  |
+| N02AJ13 | tramadolo con paracetamolo |  |
+| N02AX01 | tilidina |  |
+| N02AX02 | tramadolo |  |
+| N02AX06 | tapentadolo |  |
+| N02BA01 | acido acetilsalicilico, incl. acetilsalicilato di lisina | forme parenterali |
+| N02BB02 | metamizolo sodico | forme parenterali |
+| N02BE01 | paracetamolo | forme parenterali |
 | N03AX18 | lacosamide |  |
-| N05BA01 | diazepam | forma parenterale e gocce |
-| N05BA06 | lorazepam | forma parenterale |
+| N05BA01 | diazepam | forme parenterali e gocce |
+| N05BA06 | lorazepam | forme parenterali |
 | N07BC02 | metadone |  |
-| R03CC02 | salbutamolo | forma parenterale |
+| N07BC05 | levometadone |  |
+| R03CC02 | salbutamolo | forme parenterali |
 | R03CC05 | exoprenalina |  |
 | S01AD03 | aciclovir | pomata oftalmica |
 | S01JA01 | fluorescina | collirio |
 | V03AB14 | protamina |  |
 | V03AB35 | sugammadex |  |
-| V03AF03 | calcio folinato/acido folinico |  |
 | V03AE02 | sevelamer |  |
 | V03AE03 | lantanio carbonato |  |
 | V03AE05 | ossidrossido sucroferrico |  |
 | V03AE07 | calcio acetato |  |
+| V03AF03 | calcio folinato (acido folinico) |  |
 | V08AA | mezzi di contrasto radiologici, idrosolubili, nefrotropici, ad alta osmolarità |  |
 | V08AB | mezzi di contrasto radiologici, idrosolubili, nefrotropici, a bassa osmolarità |  |
-| V08BA | mezzi di contrasto radiologici <br>contenenti solfato di bario |  |
+| V08BA | mezzi di contrasto radiologici contenenti solfato di bario |  |
 | V08CA | mezzi di contrasto paramagnetici |  |
 | V08DA | mezzi di contrasto per ultrasonologia |  |
+| * Il codice ATC (codice del principio attivo secondo l’*Anatomical Therapeutic Chemical Classification System*) può essere consultato nella versione ufficiale inglese sul sito del *Collaborating**Centre for Drug Statistics Methodology* dell’Organizzazione mondiale della sanità (OMS) all’indirizzo seguente: www.whocc.no > ATC/DDD Index. I prodotti sono catalogati secondo la classificazione ATC dell’Istituto svizzero per gli agenti terapeutici. |  |  |
 
 [^1]: RS 531
 [^2]: Nuovo testo giusta il n. I 1 dell’O del 10 mag. 2017, in vigore dal 1° giu. 2017 (RU 2017 3179).
@@ -269,4 +386,3 @@ Allegato
 [^7]: Nuovo testo giusta l’all. 2 n. II 33 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
 [^8]: RS 128.1
 [^9]: Nuovo testo giusta l’all. n. 29 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^10]: 2 Il codice ATC (codice del principio attivo secondo l’«Anatomical Therapeutic Chemical Classification System») può essere consultato nella versione ufficiale inglese sul sito Internet del «Collaborating Centre for Drug Statistics Methodology» dell’Organizzazione mondiale della sanità (OMS): www.whocc.no > ATC/DDD Index. I prodotti sono catalogati secondo la classificazione ATC dell’Istituto svizzero per gli agenti terapeutici.

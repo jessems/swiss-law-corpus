@@ -4,16 +4,16 @@ sr: "531.215.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/544"
 title: "Ordonnance du 12 août 2015 sur le bureau de notification pour les médicaments vitaux à usage humain"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-544-20240101-fr-xml-2.xml"
+version: "2024-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20240115/fr/xml/fedlex-data-admin-ch-eli-cc-2015-544-20240115-fr-xml-6.xml"
 format: "akn"
 ---
 
-531.215.32
+531.80
 
 Ordonnance<br>sur le bureau de notification<br>pour les médicaments vitaux à usage humain
 
-du 12 août 2015 (État le 1<sup>er</sup> janvier 2024)
+du 12 août 2015 (État le 15 janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -165,66 +165,173 @@ Annexe
 
 # Liste des principes actifs
 
-| Code ATC<sup>[^9]2</sup> | Principe actif | Remarque |
+| Code ATC* | Principe actif | Remarque |
 |---|---|---|
 | A07A | anti-infectieux intestinaux |  |
 | A09AA02 | enzymes multiples (lipase, protéase, etc.) |  |
 | A10A | insulines et analogues |  |
+| A11CC05 | cholécalciférol (vitamine D3) | formes parentérales |
+| A11DA01 | thiamine (vitamine B1) | formes parentérales |
+| A11DB | vitamine B1 en association avec vitamine B6 et/ou vitamine B12 | formes parentérales |
+| A11GA01 | acide ascorbique (vitamine C) | formes parentérales |
+| A11HA02 | pyridoxine (vitamine B6) | formes parentérales |
+| A11HA04 | riboflavine (vitamine B2) | formes parentérales |
 | A12CC02 | sulfate de magnésium | formes parentérales |
-| B02BD | hémostatiques |  |
+| A12CE02 | sélénite de sodium | formes parentérales |
+| B01AA04 | phenprocoumone |  |
+| B01AA07 | acénocoumarol |  |
+| B01AB01 | héparine | > 100 UI/ml |
+| B01AB02 | antithrombine III |  |
+| B01AB04 | daltéparine |  |
+| B01AB05 | énoxaparine |  |
+| B01AB06 | nadroparine |  |
+| B01AB09 | danaparoïde |  |
+| B01AD02 | altéplase | dosage > 2 mg |
+| B01AD04 | urokinase |  |
+| B01AD11 | ténectéplase |  |
+| B01AE03 | argatroban |  |
+| B01AE07 | dabigatran |  |
+| B01AF01 | rivaroxaban |  |
+| B01AF02 | apixaban |  |
+| B01AF03 | édoxaban |  |
+| B01AX05 | fondaparinux |  |
 | B02AA02 | acide tranexamique | formes parentérales |
+| B02BD | facteurs de coagulation |  |
+| B05AA01 | albumine |  |
+| B05BA01 | acides aminés | formes parentérales |
+| B05BA02 | émulsions lipidiques | formes parentérales |
+| B05BA03 | hydrates de carbone | formes parentérales avec concentration de glucose ≥ 20 % w/v, volume > 50 ml |
+| B05BA10 | solutions pour l’alimentation parentérale, associations | poches tricompartimentées pour la voie veineuse centrale |
+| B05BB01 | électrolytes |  |
+| B05DB | solutions hypertoniques pour la dialyse péritonéale |  |
+| B05XA14 | glycérophosphate de sodium | formes parentérales |
+| B05XA31 | électrolytes, associations, y c. oligo-éléments purs | formes parentérales |
+| B05XB02 | alanyl-glutamine | formes parentérales |
+| B05XC | vitamines | formes parentérales |
+| B05ZB | solutions pour hémofiltration |  |
 | C01CA02 | isoprénaline |  |
+| C01CA03 | noradrénaline |  |
+| C01CA07 | dobutamine |  |
 | C01CA24 | adrénaline |  |
+| C03CA01 | furosémide | formes parentérales |
 | C07AB02 | métoprolol | formes parentérales |
 | C07AG01 | labétalol |  |
+| D08AC52 | chlorhexidine, associations | volume > 100 ml |
+| D08AG02 | povidone iodée | volume > 100 ml |
+| D08AJ57 | octénidine, associations |  |
+| D08AX05 | isopropanol |  |
+| D08AX53 | propanol, associations |  |
 | G02AD05 | sulprostone |  |
 | H01AA02 | tétracosactide |  |
 | H01BA02 | desmopressine | formes parentérales |
 | H01BB02 | ocytocine | formes parentérales |
 | H01BB03 | carbétocine |  |
-| J01 | antibiotiques à usage systémique | sans J01Z |
+| J01 | antibiotiques à usage systémique | sauf J01Z |
 | J02 | antifongiques à usage systémique |  |
 | J04A | antituberculeux |  |
 | J05AB06 | ganciclovir |  |
 | J05AB14 | valganciclovir |  |
 | J05AD01 | foscarnet |  |
 | J05AH02 | oseltamivir |  |
-| J06BA01 | immunoglobulines humaines, aspécifiques, extravasculaires |  |
-| J06BA02 | immunoglobulines humaines, aspécifiques, <br>intravasculaires |  |
+| J06BA01 | immunoglobulines humaines | non spécifiques, application extravasculaire |
+| J06BA02 | immunoglobulines humaines | non spécifiques, application intravasculaire |
 | J06BB01 | immunoglobuline anti-D |  |
 | J06BB02 | immunoglobuline antitétanique |  |
-| J06BB03 | immunoglobuline contre <br>la varicelle et le zona |  |
+| J06BB03 | immunoglobuline anti-varicelle/zona |  |
 | J06BB04 | immunoglobuline anti-hépatite B |  |
 | J06BB05 | immunoglobuline antirabique |  |
 | J07 | vaccins |  |
-| L01AA02 | chlorambucil |  |
+| L01AA01 | cyclophosphamide |  |
 | L01AA03 | melphalan |  |
+| L01AA06 | ifosfamide |  |
+| L01AA09 | bendamustine |  |
+| L01AB01 | busulfan |  |
+| L01AC01 | thiotépa |  |
+| L01AD01 | carmustine |  |
+| L01AX03 | témozolomide |  |
 | L01AX04 | dacarbazine |  |
-| L01BA01 | méthotrexate |  |
+| L01BA01 | méthotrexate | formes parentérales |
 | L01BB02 | mercaptopurine |  |
 | L01BB03 | tioguanine |  |
+| L01BB04 | cladribine | formes parentérales |
 | L01BB05 | fludarabine |  |
+| L01BB07 | nélarabine |  |
 | L01BC01 | cytarabine |  |
+| L01BC02 | fluorouracile |  |
 | L01BC05 | gemcitabine |  |
+| L01BC06 | capécitabine |  |
+| L01BC07 | azacitidine |  |
+| L01CA02 | vincristine |  |
+| L01CA04 | vinorelbine |  |
+| L01CB01 | étoposide |  |
+| L01CD01 | paclitaxel |  |
+| L01CD02 | docétaxel |  |
+| L01CD04 | cabazitaxel |  |
+| L01CE02 | irinotécan | ancien code ATC L01XX19 |
+| L01CX01 | trabectédine |  |
 | L01DB01 | doxorubicine |  |
 | L01DB03 | épirubicine |  |
-| L01DB07 | mitoxantrone |  |
 | L01DC01 | bléomycine |  |
+| L01EA01 | imatinib |  |
+| L01EB04 | osimertinib |  |
+| L01EC02 | dabrafénib |  |
+| L01EE01 | tramétinib |  |
+| L01EH02 | nératinib |  |
+| L01EL01 | ibrutinib |  |
+| L01EX04 | vandétanib |  |
+| L01EX10 | midostaurine |  |
+| L01FA01 | rituximab |  |
+| L01FB01 | inotuzumab ozogamicine |  |
+| L01FC01 | daratumumab |  |
+| L01FD01 | trastuzumab |  |
+| L01FD02 | pertuzumab |  |
+| L01FD03 | trastuzumab emtansine |  |
+| L01FE01 | cétuximab |  |
+| L01FF02 | pembrolizumab |  |
+| L01FF03 | durvalumab |  |
+| L01FF05 | atézolizumab |  |
+| L01FG01 | bévacizumab |  |
+| L01FG02 | ramucirumab |  |
+| L01FX02 | gemtuzumab ozogamicine |  |
+| L01FX04 | ipilimumab |  |
+| L01FX05 | brentuximab védotine |  |
+| L01FX07 | blinatumomab |  |
 | L01XA01 | cisplatine |  |
 | L01XA02 | carboplatine |  |
-| L01XX01 | amsacrine |  |
-| L01XX19 | irinotécan |  |
-| L04AA04 | immunoglobuline antithymocytes (lapin) |  |
+| L01XA03 | oxaliplatine |  |
+| L01XF01 | trétinoïne |  |
+| L01XG01 | bortézomib |  |
+| L01XG02 | carfilzomib |  |
+| L01XH03 | panobinostat |  |
+| L01XJ01 | vismodégib |  |
+| L01XX05 | hydroxycarbamide |  |
+| L01XX23 | mitotane |  |
+| L01XX24 | pégaspargase |  |
+| L01XX27 | trioxyde d’arsenic |  |
+| L01XX52 | vénétoclax |  |
+| L02AE03 | goséréline |  |
+| L02BA01 | tamoxifène |  |
+| L02BA03 | fulvestrant |  |
+| L03AX03 | vaccin BCG |  |
+| L04AA04 | immunoglobuline anti-thymocytes (lapin) |  |
 | L04AA13 | léflunomide |  |
-| L04AC02 | basiliximab |  |
 | L04AB06 | golimumab |  |
-| L04AX01 | azathioprine | formes orales |
+| L04AC02 | basiliximab |  |
+| L04AX01 | azathioprine | formes perorales |
+| L04AX03 | méthotrexate | formes perorales |
+| L04AX04 | lénalidomide |  |
+| M01AB05 | diclofénac | formes parentérales |
+| M01AB15 | kétorolac | formes parentérales |
+| M01AE17 | dexkétoprofène | formes parentérales |
 | M03AB01 | suxaméthonium |  |
+| M03AC04 | atracurium |  |
 | M03AC09 | rocuronium |  |
+| M03AC11 | cisatracurium |  |
 | M03CA01 | dantrolène |  |
 | N01AB07 | desflurane |  |
 | N01AF03 | thiopental |  |
-| N01AH | anesthésique opioïde | formes parentérales |
+| N01AH | anesthésiques opioïdes | formes parentérales |
+| N01AH06 | rémifentanil |  |
 | N01AX03 | kétamine |  |
 | N01AX10 | propofol |  |
 | N01BB02 | lidocaïne | formes parentérales |
@@ -233,29 +340,42 @@ Annexe
 | N02AA01 | morphine |  |
 | N02AA03 | hydromorphone |  |
 | N02AA05 | oxycodone |  |
-| N02AA55 | oxycodone et naloxone |  |
+| N02AA08 | dihydrocodéine | sauf antitussifs |
+| N02AA55 | oxycodone avec naloxone |  |
 | N02AB02 | péthidine |  |
 | N02AB03 | fentanyl |  |
+| N02AE01 | buprénorphine |  |
+| N02AF02 | nalbuphine |  |
+| N02AJ06 | codéine avec paracétamol |  |
+| N02AJ13 | tramadol avec paracétamol |  |
+| N02AX01 | tilidine |  |
+| N02AX02 | tramadol |  |
+| N02AX06 | tapentadol |  |
+| N02BA01 | acide acétylsalicylique, y c. acétylsalicylate de lysine | formes parentérales |
+| N02BB02 | métamizole sodique | formes parentérales |
+| N02BE01 | paracétamol | formes parentérales |
 | N03AX18 | lacosamide |  |
-| N05BA01 | diazépam | formes parentérales <br>et gouttes |
-| N05BA06 | lorazépam | formes parentérale |
+| N05BA01 | diazépam | formes parentérales et gouttes |
+| N05BA06 | lorazépam | formes parentérales |
 | N07BC02 | méthadone |  |
+| N07BC05 | lévométhadone |  |
 | R03CC02 | salbutamol | formes parentérales |
 | R03CC05 | hexoprénaline |  |
 | S01AD03 | aciclovir | pommade ophtalmique |
-| S01JA01 | fluorescéine | collyre |
+| S01JA01 | fluorescéine | gouttes ophtalmiques |
 | V03AB14 | protamine |  |
 | V03AB35 | sugammadex |  |
-| V03AF03 | folinate de calcium/acide folinique |  |
 | V03AE02 | sévélamer |  |
 | V03AE03 | carbonate de lanthane III |  |
-| V03AE05 | complexe d’oxyhydroxyde de fer(III), <br>de saccharose et d’amidon |  |
+| V03AE05 | complexe d’oxyhydroxyde de fer III, de saccharose et d’amidon |  |
 | V03AE07 | acétate de calcium |  |
-| V08AA | produits de contraste radiographiques, <br>hyperosmolaires, hydrosolubles, néphrotropes |  |
-| V08AB | produits de contraste radiographiques, <br>hypo-osmolaires, hydrosolubles, néphrotropes |  |
-| V08BA | produits de contraste au baryum pour radiographie |  |
+| V03AF03 | folinate de calcium (acide folinique) |  |
+| V08AA | produits de contraste hydrosolubles, à élimination rénale, de haute osmolarité |  |
+| V08AB | produits de contraste hydrosolubles, à élimination rénale, de basse osmolarité |  |
+| V08BA | produits de contraste barytés |  |
 | V08CA | produits de contraste paramagnétiques |  |
 | V08DA | produits de contraste pour échographie |  |
+| * Les codes ATC (codes des principes actifs figurant dans le *Anatomical Therapeutic**Chemical**Classification System*) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index. La répartition des produits reflète les codes ATC attribués par l’Institut suisse des produits thérapeutiques. |  |  |
 
 [^1]: RS 531
 [^2]: Nouvelle teneur selon le ch. I 1 de l’O du 10 mai 2017, en vigueur depuis le 1er juin 2017 (RO 2017 3179).
@@ -265,4 +385,3 @@ Annexe
 [^6]: Nouvelle teneur selon l’annexe 2 ch. II 33 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
 [^7]: RS 128.1
 [^8]: Nouvelle teneur selon l’annexe ch. 29 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^9]: 2 Les codes ATC (codes des principes actifs figurant dans le Anatomical Therapeutic Chemical Classification System) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index. La répartition des produits reflète les codes ATC attribués par l’Institut suisse des produits thérapeutiques.
