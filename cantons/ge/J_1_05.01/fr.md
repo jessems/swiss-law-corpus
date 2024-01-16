@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05.01"
 title: "Règlement d’application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2023-10-18"
-source: "https://www.lexfind.ch/tolv/232602/fr"
+version: "2024-01-17"
+source: "https://www.lexfind.ch/tolv/234761/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les rel
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 18 octobre 2023
+Dernières modifications au 17 janvier 2024
 
 Règlement d’application de la loi
 sur l'inspection et les relations
@@ -48,12 +48,12 @@ Art. 1A(20) Inspection paritaire des entreprises
 prérogatives visées à l’article 2B de la loi sur l’inspection et les relations du travail, du 12 mars 2004 (ci-après :
 la loi).(27)
 Nombre des inspecteurs paritaires
-2 Pour la période du 1er décembre 2018 au 30 novembre 2023, les inspecteurs paritaires sont au nombre de
-30.(25)
+2 Pour la période du 1er février 2024 au 31 janvier 2029, les inspecteurs paritaires sont au nombre de 32, en
+comptant les 4 membres du bureau paritaire conformément à l'article 2A, alinéa 3, de la loi. (31)
 Prestation de serment
 3 Avant d’entrer en fonction, les inspecteurs paritaires prêtent, devant le conseiller d’Etat responsable du
 département chargé de la surveillance du marché du travail (ci-après : département), le serment prévu à l’article
-4, alinéa 1, de la loi sur la prestation des serments, du 24 septembre 1965, applicable par analogie. (25)
+4, alinéa 1, de la loi sur la prestation des serments, du 24 septembre 1965, applicable par analogie.(25)
 Rémunération et financement
 4 Les membres de l’inspection paritaire des entreprises sont rémunérés, conformément aux honoraires prévus
 à l’article 24, alinéa 10, du règlement sur les commissions officielles, du 10 mars 2010, pour les tâches
@@ -85,8 +85,8 @@ c) consulter et se faire remettre tous les documents et informations nécessaire
 mission;
 d) prélever des échantillons;
 e) requérir auprès d'autorités, institutions de droit public, partenaires sociaux ou personnes privées les
-documents et informations nécessaires à l'accomplissement de leurs tâches.(19)
-2 Toute entrave à l'une de ces actions est passible des sanctions prévues par le droit fédéral et par la loi. (27)
+documents et informations nécessaires à l'accomplissement de leurs tâches. (19)
+2 Toute entrave à l'une de ces actions est passible des sanctions prévues par le droit fédéral et par la loi.(27)
 Art. 3
 Promotion des activités de l'office
 1 En sus de ses tâches d'exécution des lois, l'office peut :
@@ -164,7 +164,9 @@ Art. 11(19) Obligation d’informer
 L'employeur doit informer spontanément tout tiers appelé à concevoir, construire, modifier ou remettre en état
 des installations de son entreprise, sur les particularités, besoins ou risques inhérents à ses activités ainsi que
 sur les exigences relatives à l’examen des plans.
-Art. 12(19) Entreprises industrielles ou assimilées
+Art. 12(19)
+
+Entreprises industrielles ou assimilées
 Procédure d’approbation des plans
 1 Les plans d’une entreprise industrielle ou assimilée, au sens de l'article 1, alinéa 2, de l'ordonnance 4 relative
 à la loi sur le travail, du 18 août 1993 (ci-après : l’ordonnance 4), doivent être adressés à l'office en 2
@@ -187,7 +189,9 @@ dispositions de l'ordonnance 4 et des articles 20, 36 et 40 de l’ordonnance su
 accessibilité des dispositifs d'alarme et du matériel de lutte contre le feu, information des travailleurs).
 8 L'office peut en outre requérir l'avis technique de la direction de l’inspectorat de la construction. (22)
 9 Les compétences du département chargé des autorisations de construire sont réservées pour le surplus.(25)
-Art. 13(19) Entreprises non industrielles
+Art. 13(19)
+
+Entreprises non industrielles
 Procédure de préavis
 1 Les plans d’une entreprise non industrielle doivent être adressés à l'office en 2 exemplaires avec les pièces
 mentionnées à l’article 38 de l’ordonnance 4.
@@ -272,7 +276,7 @@ concernant la sécurité et la protection de la santé, l'organisation du travai
 travail, ainsi que les mesures prévues à l'article 17e de la loi sur le travail concernant le travail de nuit,
 conformément aux articles 48 de la loi sur le travail, 70 et 71 de l’ordonnance 1.(19)
 4 A leur demande, les travailleurs ou leurs représentants dans l'entreprise doivent être associés d'une manière
-appropriée aux visites et investigations de l'office, conformément à l'article 6 de l’ordonnance 3.(19)
+appropriée aux visites et investigations de l'office, conformément à l'article 6 de l’ordonnance 3. (19)
 
 Section 4
 
@@ -458,7 +462,9 @@ elles sont liées par une convention collective de travail en vigueur à Genève
 2 En cas de doute quant au respect des conditions d'exonération prévues à l'alinéa 1, la commission paritaire
 instituée par la convention collective de travail concernée est tenue de fournir à l'office tous les renseignements
 utiles.
-Art. 42(29) Attestation du respect des usages
+Art. 42(29)
+
+Attestation du respect des usages
 Source SILGENEVE PUBLIC, 7
 
 rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
@@ -512,7 +518,9 @@ Conventions collectives de travail
 Art. 43(19) Mesures de promotion de la paix sociale
 L'office promeut activement la paix sociale. Il met notamment à la disposition des organisations professionnelles
 des informations en vue de favoriser la conclusion de conventions collectives de travail.
-Art. 44(19) Extension des conventions collectives
+Art. 44(19)
+
+Extension des conventions collectives
 Compétences fédérales
 1 Les décisions portant sur l'extension des conventions collectives de travail de caractère intercantonal ou
 fédéral sont du ressort du Conseil fédéral conformément à l’article 7, alinéa 1, de la loi fédérale permettant
@@ -544,7 +552,7 @@ Requête d'extension ordinaire
 1 L'extension doit être demandée par toutes les parties signataires et adressée au Conseil d'Etat avec copie
 pour l'office.
 2 Le Conseil d'Etat nomme, le cas échéant, les experts indépendants, au sens de l'article 11 de la loi fédérale
-permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956. (19)
+permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956.(19)
 3 Le Conseil d'Etat statue relativement aux frais engendrés par la procédure d'extension. Cette décision est
 assimilée à un jugement exécutoire, conformément à l'article 15 de la loi fédérale permettant d'étendre le champ
 d'application de la convention collective de travail, du 28 septembre 1956. (19)
@@ -576,7 +584,7 @@ comporter les dates d'adoption, d'entrée en vigueur et d'échéance;(25)
 b) recevoir gratuitement de toute association concernée, en format électronique et en un exemplaire papier
 conforme à l'original, dans les 15 jours qui suivent leur signature, toute convention collective dont le champ
 d'application dépasse celui du canton de Genève. Les conventions collectives doivent être munies de la
-signature des parties et comporter les dates d'adoption, d'entrée en vigueur et d'échéance; (25)
+signature des parties et comporter les dates d'adoption, d'entrée en vigueur et d'échéance;(25)
 c) déterminer, pour chaque convention collective, les associations d'employeurs et d'employés signataires,
 ainsi que les adhésions individuelles et en tenir les listes et statistiques à jour;
 d) tenir à la disposition des intéressés toutes les décisions des extensions du champ d'application des
@@ -717,7 +725,7 @@ Le répertoire vise en particulier à :
 a) rationaliser la gestion des services de l'administration;
 b) fournir des informations à l'administration et aux particuliers, dans les limites des articles 61 et 62; (19)
 c) mettre à jour le registre fédéral des entreprises et établissements;
-d) servir de base à des travaux de planification, de statistique et d'étude.(19)
+d) servir de base à des travaux de planification, de statistique et d'étude. (19)
 Art. 59
 
 Contenu
@@ -762,7 +770,7 @@ cas de refus, l'office rend une décision.
 Art. 62(19) Données accessibles au public
 1 Sont accessibles au public les données mentionnées à l'article 59, lettres a à n.
 2 Elles peuvent être consultées par tout intéressé sur le site Internet du répertoire. Sur demande, l'office fournit
-des extraits sur la base de critères déterminés; l'article 71 fixe les émoluments y relatifs.(26)
+des extraits sur la base de critères déterminés; l'article 71 fixe les émoluments y relatifs. (26)
 3 Les extraits accessibles aux détenteurs d'un compte e-démarches sont gratuits.(26)
 4 L'utilisation et l’exploitation des données à des fins illicites, notamment de revente, fait l’objet des sanctions
 prévues par l'article 46 de la loi. Les sanctions administratives ou pénales fondées sur d’autres lois fédérales
@@ -778,7 +786,9 @@ anonymisées.
 Art. 64(19) Protection des données
 L'office prend les mesures organisationnelles et techniques propres à protéger les données contre tout
 traitement illicite.
-Art. 65(19) Exclusion de responsabilité
+Art. 65(19)
+
+Exclusion de responsabilité
 Source SILGENEVE PUBLIC, 12
 
 rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
@@ -1094,7 +1104,9 @@ rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les rel
 compte du degré de gravité de l'infraction. Le dessein de lucre et les cas de récidive constituent notamment
 des circonstances aggravantes.
 6 L’article 66, alinéa 9, du présent règlement est applicable pour le surplus. (19)
-Art. 76(29) Violation de l'obligation de collaborer
+Art. 76(29)
+
+Violation de l'obligation de collaborer
 Violation du devoir de renseigner
 1 Constitue une violation du devoir de renseigner :
 a) le refus de fournir les renseignements ou les documents requis;
@@ -1124,7 +1136,7 @@ Art. 78
 Clause abrogatoire
 Sont abrogés :
 a) le règlement instituant un répertoire des entreprises du canton de Genève, du 28 juin 1989;
-b) le règlement d'application de la loi instituant un service des relations du travail, du 1er décembre 1943;
+b) le règlement d'application de la loi instituant un service des relations du travail, du 1 er décembre 1943;
 c) le règlement d'application de la loi fédérale sur le travail à domicile, du 5 mai 1970;
 d) le règlement d'exécution de la loi d'application de la loi fédérale sur le travail, du 20 décembre 1972;
 e) le règlement d'exécution de la loi fédérale sur la sécurité d'installations et d'appareils techniques, du 10
@@ -1244,6 +1256,7 @@ n.t. : 1A/1, 1A/4c, 1A/6, 2/2
 n.t. : 40, 40A, 41, 42, 42A/1, 56, 75/1, 76,
 77
 30. n.t. : 56E
+31. n.t. : 1A/2
 
 11.11.2008
 
@@ -1314,7 +1327,9 @@ n.t. : 40, 40A, 41, 42, 42A/1, 56, 75/1, 76,
 01.06.2023
 
 11.10.2023
+10.01.2024
 
 18.10.2023
+17.01.2024
 
 Source SILGENEVE PUBLIC, 17
