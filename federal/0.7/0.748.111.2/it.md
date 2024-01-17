@@ -4,14 +4,14 @@ sr: "0.748.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1408_1408_1412"
 title: "Accordo del 7 dicembre 1944 concernente il transito dei servizi aerei internazionali"
 lang: "it"
-version: "2019-11-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20191114/it/xml/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20191114-it-xml-2.xml"
+version: "2024-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20240118/it/xml/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20240118-it-xml-4.xml"
 format: "akn"
 ---
 
-[^1]AS AS
-
 0.748.111.2
+
+RS **13**651
 
 Traduzione
 
@@ -19,7 +19,7 @@ Accordo<br>concernente il transito dei servizi aerei <br>internazionali
 
 Conchiuso a Chicago il 7 dicembre 1944<br>Firmato e accettato dalla Svizzera il 6 luglio 1945<br>Entrato in vigore per la Svizzera il 6 luglio 1945
 
-(Stato 14 novembre 2019)
+(Stato 18 gennaio 2024)
 
 Gli Stati che, in quanto membri dell’Organizzazione internazionale dell’aviazione civile, firmano ed accettano il presente Accordo sul transito dei servizi aerei internazionali,
 
@@ -89,13 +89,13 @@ Il presente Accordo entrerà in vigore, tra gli Stati contraenti, alla data dell
 
 *In fede di che,* i sottoscritti, debitamente autorizzati a tale scopo, firmano il presente Accordo in nome dei loro Governi rispettivi, alla data che figura a lato delle loro rispettive firme.
 
-Fatto a Chicago, il sette dicembre millenovecentoquarantaquattro, in lingua inglese. Un testo redatto nelle lingue inglese, francese e spagnuola, ciascuna facendo parimente fede, sarà aperto alle firme a Washington, D. C.[^2] due testi saranno depositati negli archivi del Governo degli Stati Uniti d’America, il quale ne trasmetterà copie certificate conformi ai Governi di tutti gli Stati che firmeranno o accetteranno il presente Accordo.
+Fatto a Chicago, il sette dicembre millenovecentoquarantaquattro, in lingua inglese. Un testo redatto nelle lingue inglese, francese e spagnuola, ciascuna facendo parimente fede, sarà aperto alle firme a Washington, D. C.[^1] due testi saranno depositati negli archivi del Governo degli Stati Uniti d’America, il quale ne trasmetterà copie certificate conformi ai Governi di tutti gli Stati che firmeranno o accetteranno il presente Accordo.
 
 *(Seguono le firme)*
 
-Campo d’applicazione il 14 novembre 2019
+Campo d’applicazione il 18 gennaio 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 17 maggio | 1945 | 17 maggio | 1945 |
 | Albania | 21 ottobre | 1997 A | 21 ottobre | 1997 |
@@ -114,6 +114,7 @@ Campo d’applicazione il 14 novembre 2019
 | Benin | 23 aprile | 1963 | 23 aprile | 1963 |
 | Bolivia | 4 aprile | 1947 | 4 aprile | 1947 |
 | Bosnia ed Erzegovina | 3 marzo | 1995 S | 6 marzo | 1992 |
+| Brasile | 20 luglio | 2022 | 20 luglio | 2022 |
 | Brunei | 4 dicembre | 1984 S | 1° gennaio | 1984 |
 | Bulgaria | 21 settembre | 1970 | 21 settembre | 1970 |
 | Burkina Faso | 25 settembre | 1992 A | 25 settembre | 1992 |
@@ -160,7 +161,6 @@ Campo d’applicazione il 14 novembre 2019
 | Iraq | 15 giugno | 1945 | 15 giugno | 1945 |
 | Irlanda | 15 novembre | 1957 | 15 novembre | 1957 |
 | Islanda | 21 marzo | 1947 | 21 marzo | 1947 |
-| Isole Cook | 18 aprile | 2005 A | 18 aprile | 2005 |
 | Israele | 16 giugno | 1954 | 16 giugno | 1954 |
 | Italia | 27 giugno | 1984 A | 27 giugno | 1984 |
 | Kazakstan | 9 luglio | 2007 A | 9 luglio | 2007 |
@@ -192,6 +192,7 @@ Campo d’applicazione il 14 novembre 2019
 | Nigeria | 25 gennaio | 1961 | 25 gennaio | 1961 |
 | Norvegia | 30 gennaio | 1945 | 30 gennaio | 1945 |
 | Nuova Zelanda | 19 aprile | 1945 | 19 aprile | 1945 |
+| Isole Cook | 18 aprile | 2005 A | 18 aprile | 2005 |
 | Oman | 23 febbraio | 1973 A | 23 febbraio | 1973 |
 | Paesi Bassi | 12 gennaio | 1945 | 12 gennaio | 1945 |
 | Aruba | 9 giugno | 1996 | 1° gennaio | 1986 |
@@ -204,6 +205,7 @@ Campo d’applicazione il 14 novembre 2019
 | Portogallo | 1° settembre | 1959 | 1° settembre | 1959 |
 | Qatar | 25 giugno | 2008 | 25 giugno | 2008 |
 | Regno Unito<sup>*</sup> | 31 maggio | 1945 | 31 maggio | 1945 |
+| Romania | 14 luglio | 2021 | 14 luglio | 2021 |
 | Ruanda | 6 luglio | 1964 | 6 luglio | 1964 |
 | San Marino | 29 giugno | 2007 | 29 giugno | 2007 |
 | Seicelle | 16 ottobre | 1979 | 16 ottobre | 1979 |
@@ -233,9 +235,8 @@ Campo d’applicazione il 14 novembre 2019
 | Venezuela | 28 marzo | 1946 | 28 marzo | 1946 |
 | Zambia | 13 ottobre | 1965 | 13 ottobre | 1965 |
 | Zimbabwe | 29 febbraio | 2008 A | 29 febbraio | 2008 |
-| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere consultati sul sito Internet del Governo degli Stati Uniti: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Agreement Texts, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna |  |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere consultati sul sito Internet del Governo degli Stati Uniti: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Depositary > Status Lists > Status Lists for Treaties for Which the United States is Depositary > Transportation, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | a Dal 31 mag. 1945 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 3 giu. 1997 la Conv. è applicabile dal 1° lug. 1997 anche alla RAS Hong Kong. |  |  |  |  |
 | b Dal 1° set. 1959 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 ott. 1999 la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao. |  |  |  |  |
 
-[^1]: CS 13 601
-[^2]: Tali traduzioni, che fanno parimente fede, non sono mai state aperte alle firme.
+[^1]: Tali traduzioni, che fanno parimente fede, non sono mai state aperte alle firme.
