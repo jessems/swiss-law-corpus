@@ -4,8 +4,8 @@ sr: "0.748.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1408_1408_1412"
 title: "Vereinbarung vom 7. Dezember 1944 über den Transit internationaler Luftverkehrslinien"
 lang: "de"
-version: "2019-11-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20191114/de/xml/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20191114-de-xml-2.xml"
+version: "2024-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20240118/de/xml/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20240118-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Vereinbarung <br>über den Transit internationaler Luftverkehrslinien
 
 Abgeschlossen in Chicago am 7. Dezember 1944 <br>Unterzeichnet und angenommen von der Schweiz am 6. Juli 1945 <br>In Kraft getreten für die Schweiz am 6. Juli 1945
 
-(Stand am 14. November 2019)
+(Stand am 18. Januar 2024)
 
 Die Staaten, welche als Mitglieder der Internationalen Zivilluftfahrtsorganisation diese Vereinbarung über den Transit internationaler Luftverkehrslinien <br>unterzeichnen und annehmen, erklären:
 
@@ -91,7 +91,7 @@ Diese Vereinbarung soll zwischen den Vertragsstaaten mit ihrer Annahme durch jed
 
 *(Es folgen die Unterschriften)*
 
-Geltungsbereich am 14. November 2019
+Geltungsbereich am 18. Januar 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -113,6 +113,7 @@ Geltungsbereich am 14. November 2019
 | Benin | 23. April | 1963 | 23. April | 1963 |
 | Bolivien | 4. April | 1947 | 4. April | 1947 |
 | Bosnien und Herzegowina | 3. März | 1995 N | 6. März | 1992 |
+| Brasilien | 20. Juli | 2022 | 20. Juli | 2022 |
 | Brunei | 4. Dezember | 1984 N | 1. Januar | 1984 |
 | Bulgarien | 21. September | 1970 | 21. September | 1970 |
 | Burkina Faso | 25. September | 1992 B | 25. September | 1992 |
@@ -121,7 +122,6 @@ Geltungsbereich am 14. November 2019
 | China* |  |  |  |  |
 | Hongkong <sup>a</sup> | 3. Juni | 1997 | 1. Juli | 1997 |
 | Macau <sup>b</sup> | 6. Oktober | 1999 | 20. Dezember | 1999 |
-| Cook-Inseln | 18. April | 2005 B | 18. April | 2005 |
 | Costa Rica | 1. Mai | 1958 | 1. Mai | 1958 |
 | Côte d’Ivoire | 20. März | 1961 | 20. März | 1961 |
 | Dänemark | 1. Dezember | 1948 | 1. Dezember | 1948 |
@@ -181,6 +181,7 @@ Geltungsbereich am 14. November 2019
 | Nauru | 25. August | 1975 B | 24. September | 1975 |
 | Nepal | 23. November | 1965 | 23. November | 1965 |
 | Neuseeland | 19. April | 1945 | 19. April | 1945 |
+| Cook-Inseln | 18. April | 2005 B | 18. April | 2005 |
 | Nicaragua | 28. Dezember | 1945 | 28. Dezember | 1945 |
 | Niederlande | 12. Januar | 1945 | 12. Januar | 1945 |
 | Aruba | 9. Juni | 1996 | 1. Januar | 1986 |
@@ -199,6 +200,7 @@ Geltungsbereich am 14. November 2019
 | Polen | 6. April | 1945 | 6. April | 1945 |
 | Portugal | 1. September | 1959 | 1. September | 1959 |
 | Ruanda | 6. Juli | 1964 | 6. Juli | 1964 |
+| Rumänien | 14. Juli | 2021 | 14. Juli | 2021 |
 | Sambia | 13. Oktober | 1965 | 13. Oktober | 1965 |
 | San Marino | 29. Juni | 2007 | 29. Juni | 2007 |
 | Schweden | 19. November | 1945 | 19. November | 1945 |
@@ -231,7 +233,7 @@ Geltungsbereich am 14. November 2019
 | Vereinigte Staaten* | 8. Februar | 1945 | 8. Februar | 1945 |
 | Vereinigtes Königreich* | 31. März | 1945 | 31. März | 1945 |
 | Zypern | 12. Oktober | 1961 | 12. Oktober | 1961 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Vereinigten Staaten von Amerika, Depositar für dieses Übereink.: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Agreement Texts eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 31. Mai 1945 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Vom 1. Sept. 1959 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Vereinigten Staaten: www.state.gov > Policy Issues > Treaties and International Agreements > Office of Treaty Affairs > Depositary Information eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Vom 31. Mai 1945 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Vom 1. Sept. 1959 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
 
 [^1]: Siehe SR 0.748.0
 [^2]: Solche in gleicher Weise gültige Übersetzungen wurden nie aufgelegt.

@@ -4,8 +4,8 @@ sr: "0.748.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1408_1408_1412"
 title: "Accord du 7 décembre 1944 relatif au transit des services aériens internationaux"
 lang: "fr"
-version: "2019-11-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20191114/fr/xml/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20191114-fr-xml-2.xml"
+version: "2024-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20240118/fr/xml/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20240118-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Signé et accepté par la Suisse le 6 juillet 1945
 
 Entré en vigueur pour la Suisse le 6 juillet 1945
 
-(Etat le 14 novembre 2019)
+(État le 18 janvier 2024)
 
 Les États qui, étant membres de l’Organisation Internationale de l’Aviation Civile, signent et acceptent le présent Accord sur le Transit des Services Aériens Internationaux
 
@@ -99,7 +99,7 @@ Fait à Chicago, le sept décembre mil neuf cent quarante-quatre, en langue angl
 
 (Suivent les signatures)
 
-Champ d’application le 14 novembre 2019
+Champ d’application le 18 janvier 2024
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -122,6 +122,7 @@ Champ d’application le 14 novembre 2019
 | Bénin | 23 avril | 1963 | 23 avril | 1963 |
 | Bolivie | 4 avril | 1947 | 4 avril | 1947 |
 | Bosnie et Herzégovine | 3 mars | 1995 S | 6 mars | 1992 |
+| Brésil | 20 juillet | 2022 | 20 juillet | 2022 |
 | Brunéi | 4 décembre | 1984 S | 1<sup>er</sup> janvier | 1984 |
 | Bulgarie | 21 septembre | 1970 | 21 septembre | 1970 |
 | Burkina Faso | 25 septembre | 1992 A | 25 septembre | 1992 |
@@ -160,7 +161,6 @@ Champ d’application le 14 novembre 2019
 | Guyana* | 28 avril | 1986 | 28 avril | 1986 |
 | Honduras | 13 novembre | 1945 | 13 novembre | 1945 |
 | Hongrie | 15 janvier | 1973 A | 15 janvier | 1973 |
-| Îles Cook | 18 avril | 2005 A | 18 avril | 2005 |
 | Inde | 2 mai | 1945 | 2 mai | 1945 |
 | Iran | 19 avril | 1950 | 19 avril | 1950 |
 | Iraq | 15 juin | 1945 | 15 juin | 1945 |
@@ -200,6 +200,7 @@ Champ d’application le 14 novembre 2019
 | Nigéria | 25 janvier | 1961 | 25 janvier | 1961 |
 | Norvège | 30 janvier | 1945 | 30 janvier | 1945 |
 | Nouvelle-Zélande | 19 avril | 1945 | 19 avril | 1945 |
+| Îles Cook | 18 avril | 2005 A | 18 avril | 2005 |
 | Oman | 23 février | 1973 A | 23 février | 1973 |
 | Ouzbékistan | 17 février | 1997 A | 17 février | 1997 |
 | Pakistan | 24 mars | 1948 S | 15 août | 1947 |
@@ -214,6 +215,7 @@ Champ d’application le 14 novembre 2019
 | Portugal | 1<sup>er</sup> septembre | 1959 | 1<sup>er</sup> septembre | 1959 |
 | Qatar | 25 juin | 2008 | 25 juin | 2008 |
 | République tchèque | 13 décembre | 1994 S | 1<sup>er</sup> janvier | 1993 |
+| Roumanie | 14 juillet | 2021 | 14 juillet | 2021 |
 | Royaume-Uni* | 31 mai | 1945 | 31 mai | 1945 |
 | Rwanda | 6 juillet | 1964 | 6 juillet | 1964 |
 | Saint-Marin | 29 juin | 2007 | 29 juin | 2007 |
@@ -239,7 +241,7 @@ Champ d’application le 14 novembre 2019
 | Venezuela | 28 mars | 1946 | 28 mars | 1946 |
 | Zambie | 13 octobre | 1965 | 13 octobre | 1965 |
 | Zimbabwe | 29 février | 2008 A | 29 février | 2008 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet des États-Unis d’Amérique: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Agreement Texts, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 3 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 oct. 1999, la Convention est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet des États-Unis d’Amérique: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Depositary > Status Lists > Status Lists for Treaties for Which the United States is Depositary > Transportation ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 3 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 oct. 1999, la Convention est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
 
 [^1]: RS 0.748.0
 [^2]: De telles traductions faisant également foi n’ont jamais été ouvertes à la signature.
