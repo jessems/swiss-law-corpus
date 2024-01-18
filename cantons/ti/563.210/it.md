@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "563.210"
 title: "Regolamento concernente l’uniformazione dei gradi e delle condizioni di stipendio dei corpi di polizia cantonale e comunali"
 lang: "it"
-version: "2023-03-31"
-source: "https://www.lexfind.ch/tolv/229720/it"
+version: "2024-01-19"
+source: "https://www.lexfind.ch/tolv/260012/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23464"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Regolamento
 concernente l’uniformazione dei gradi e delle condizioni di stipendio dei
 corpi di polizia cantonale e comunali
 (RUGraS)
-del 1° giugno 2017 (stato 31 marzo 2023)
+del 1° giugno 2017 (stato 19 gennaio 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamati:
@@ -119,36 +119,36 @@ Seguono le tabelle da A a D con la seguente legenda:
 rod
 CAS CEP
 CAS FIP
-cours tactique pour of
-EM
+cours tactique pour of EM
 S CC1
 CC1
 FQ1 B
 FQ1 ICT
+UF1
 
 regolamento organico dei dipendenti
-Certificate of Advanced Studies - Conduite engagement
-de police
+Certificate of Advanced Studies - Conduite engagement de
+police
 Certificate of Advanced Studies - Führung Polizeieinsatz
 cours tactique pour officiers d'état-major
 seminario corso condotta tattico per sottufficiali
 corso di condotta tattico per Quadri di primo livello
 formazione base per quadri sottufficiali
 formazione Quadri 1 – introduzione alla condotta tattica
+formazione pedagogica - base
 
 Art. modificato dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
 Art. modificato dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
 5 Art. modificato dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
 6 Entrata in vigore: 6 giugno 2017 - BU 2017, 145.
-7 Allegato modificato dal R 29.3.2023; in vigore dal 31.3.2023 - BU 2023, 130; precedenti modifiche: BU
-2018, 6; BU 2020, 295.
+7 Allegato modificato dal R 17.1.2024; in vigore dal 19.1.2024 - BU 2024, 8; precedenti modifiche: BU
+2018, 6; BU 2020, 295; BU 2023, 130.
 3
 4
 
 2
 
 563.210
-UF1
 S CC2
 CC2
 EPS
@@ -170,7 +170,6 @@ agt
 agt in formazione
 asp
 
-formazione pedagogica - base
 seminario corso di condotta per quadri superiori
 corso di condotta tattico per Quadri di secondo livello
 esame professionale superiore
@@ -205,7 +204,7 @@ vice comandante
 
 fino a cap
 
-Classe
+classe
 dirigenti
 (direttori)
 secondo
@@ -250,11 +249,9 @@ sgtm
 7
 
 sgt c
-
-7
-
 sgt
 
+7
 6
 
 cpl
@@ -265,6 +262,17 @@ app
 
 5
 
+agt
+
+4
+
+agt in
+formazione
+
+salario
+annuo
+64'376.15
+
 sottufficiali
 
 agenti
@@ -274,78 +282,61 @@ obbligatoria
 
 Osservazioni
 
-CAS CEP/CAS FIP,
-cours tactique pour of
-EM
+CAS CEP/CAS FIP, cours
+tactique pour of EM
 
-CAS CEP/CAS FIP,
-cours tactique pour of
-EM
+CAS CEP/CAS FIP, cours
+tactique pour of EM
 CAS CEP/CAS FIP
 CAS CEP/CAS FIP
 Formazione
-possono essere promossi
-specialistica definita
-ai gradi di sgt fino a sgtm
-ad hoc in funzione dei anche gli agenti SAD 3, in
-compiti, che può
-modo da permettere che
-integrare periodi di
-venga loro assegnata la
-classe 7 analogamente
-stage pratici
-comprensivi di un
-agli isp della polizia
-lavoro d’esame. Giorni cantonale
-minimi di formazione
-sgt-sgt css: 15 sgtm:
-20
-S CC1, CC1, FQ1 B, aiut c dev’essere il
-FQ1 ICT, UF1, S CC2, sostituto di un ufficiale
-CC2 e EPS
-S CC1, CC1, FQ1 B,
-FQ1 ICT, UF1, S CC2,
-CC2 e EPS
-S CC1, CC1, FQ1 B,
-FQ1 ICT, UF1, S CC2
-e CC2
-S CC1, CC1, FQ1 B,
-FQ1 ICT e UF1
-S CC1, CC1, FQ1 B,
-FQ1 ICT
-di regola il grado viene
-conseguito dopo 8 anni
-dall’ultima promozione
-di regola il grado viene
-conseguito dopo 6 anni
-dall’ultima promozione
+possono essere promossi ai
+specialistica definita ad hoc in gradi di sgt fino a sgtm anche
+funzione dei compiti, che può gli agenti SAD 3, in modo da
+integrare periodi di stage
+permettere che venga loro
+pratici comprensivi di un
+assegnata la classe 7
+lavoro d’esame. Giorni minimi analogamente agli isp della
+di formazione sgt-sgt css: 15 polizia cantonale
+sgtm: 20
+S CC1, CC1, FQ1 B, FQ1 ICT, aiut c dev’essere il sostituto di
+UF1, S CC2, CC2 e EPS
+un ufficiale
+S CC1, CC1, FQ1 B, FQ1 ICT,
+UF1, S CC2, CC2 e EPS
+S CC1, CC1, FQ1 B, FQ1 ICT,
+UF1, S CC2 e CC2
+S CC1, CC1, FQ1 B, FQ1 ICT
+e UF1
+S CC1, CC1, FQ1 B, FQ1 ICT
+il grado viene conseguito dopo
+8 anni dall’ultima promozione
+il grado viene conseguito dopo
+6 anni dall’ultima promozione
 di regola il grado viene
 conseguito dopo 3 anni di
 servizio quale agente
+la promozione a agente
+avviene dopo il superamento
+degli esami federali di
+professione al termine del
+secondo anno
+di formazione
+la promozione a agente in
+formazione avviene dopo il
+superamento degli esami
+preliminari di verifica delle
+capacità operative posti al
 
 3
 
 563.210
-
+termine della Scuola di polizia
+del V Circondario di esami
 aspiranti
 
-agt
-
-4
-
-agt in
-formazione
-
-Salario
-annuo
-62’806
-
 asp
-
-Salario
-annuo
-55’011
-4
 
 operatore di
 assistenti I
@@ -368,14 +359,16 @@ supporto logistico,
 ausiliario polizia
 comunale
 
-3
-
+salario
+annuo
+56'386.20
 4
 
-Scuola assistenti di
-polizia
-Scuola assistenti di
-polizia
+Scuola assistenti di polizia
+
+3
+
+Scuola assistenti di polizia
 
 2
 
@@ -398,7 +391,7 @@ ten
 sgt
 sgt ccs
 
-Secondo
+secondo
 ROD
 comunale,
 fino al max
@@ -439,78 +432,6 @@ cpl
 
 5
 
-sottufficiali
-
-la promozione a agente
-avviene dopo il
-superamento degli esami
-federali i professione al
-termine del secondo anno
-di formazione
-la promozione a agente in
-formazione avviene dopo il
-superamento degli esami
-preliminari di verifica delle
-capacità operative posti al
-termine della Scuola di
-polizia del V Circondario di
-esami
-
-Formazione
-obbligatoria
-
-Osservazioni
-
-CAS CEP/CAS FIP,
-cours tactique pour of
-EM
-CAS CEP/CAS FIP
-CAS CEP/CAS FIP
-capo sezione/capo area
-Formazione
-possono essere promossi
-specialistica definita
-ai gradi di sgt fino a sgt
-ad hoc in funzione dei ccs anche gli agenti SAD
-compiti, che può
-3, in modo da permettere
-integrare periodi di
-che venga loro assegnata
-stage pratici
-la classe 7 analogamente
-comprensivi di un
-agli isp della polizia
-lavoro d’esame. Giorni cantonale
-minimi di formazione
-sft-sgt ccs: 15
-S CC1, CC1, FQ1 B, aiut c dev’essere il
-FQ1 ICT, UF1, S CC2, sostituto di un ufficiale. Per
-CC2 e EPS
-il resto: Capo sezione /
-capogruppo / responsabile
-di un servizio o rispettivi
-sostituti
-S CC1, CC1, FQ1 B,
-FQ1 ICT, UF1, S CC2,
-CC2 e EPS
-S CC1, CC1, FQ1 B,
-FQ1 ICT, UF1, S CC2
-e CC2
-S CC1, CC1, FQ1 B,
-FQ1 ICT, e UF1
-
-S CC1, CC1, FQ1
-B, FQ1 ICT
-di regola il grado viene
-conseguito dopo 8 anni
-dall’ultima promozione
-di regola il grado viene
-conseguito dopo 6 anni
-
-563.210
-
-agenti
-
 app
 
 5
@@ -524,15 +445,92 @@ formazione
 
 salario
 annuo
-62’806
+64'376.15
 
 aspiranti
 
 asp
 
 operatore di
+
+assistenti I
+
+salario
+annuo
+56'386.20
+4
+
+sottufficiali
+
+agenti
+
+4
+
+Formazione
+obbligatoria
+
+Osservazioni
+
+CAS CEP/CAS FIP, cours
+tactique pour of EM
+
+CAS CEP/CAS FIP
+CAS CEP/CAS FIP
+capo sezione/capo area
+Formazione specialistica
+possono essere promossi ai
+definita ad hoc in funzione dei gradi di sgt fino a sgt ccs
+compiti, che può integrare
+anche gli agenti SAD 3, in
+periodi di stage pratici
+modo da permettere che
+comprensivi di un lavoro
+venga loro assegnata la classe
+d’esame. Giorni minimi di
+7 analogamente agli isp della
+formazione sft-sgt ccs: 15
+polizia cantonale
+S CC1, CC1, FQ1 B, FQ1 ICT, aiut c dev’essere il sostituto di
+UF1, S CC2, CC2 e EPS
+un ufficiale. Per il resto: Capo
+sezione / capogruppo /
+responsabile di un servizio o
+rispettivi sostituti
+S CC1, CC1, FQ1 B, FQ1 ICT,
+UF1, S CC2, CC2 e EPS
+S CC1, CC1, FQ1 B, FQ1 ICT,
+UF1, S CC2 e CC2
+S CC1, CC1, FQ1 B, FQ1 ICT,
+e UF1
+
+S CC1, CC1, FQ1 B, FQ1
+ICT
+il grado viene conseguito dopo
+8 anni dall’ultima promozione
+il grado viene conseguito dopo
+6 anni dall’ultima promozione
+di regola il grado viene
+conseguito dopo 3 anni di
+servizio
+la promozione a agente
+avviene dopo il superamento
+degli esami federali di
+professione al termine del
+secondo anno di formazione
+la promozione a agente in
+formazione avviene dopo il
+superamento degli esami
+preliminari di verifica delle
+capacità operative posti al
+termine della Scuola di polizia
+del V Circondario di esami
+
+Scuola assistenti di polizia
+
+563.210
 centrale (117/118)
 operatore del
+assistente II
 traffico (controllo
 traffico, radar),
 assistenti di
@@ -541,26 +539,16 @@ operatore di
 centrale polizia
 comunale
 operatore di
+assistente III /
 sportello,
+ausiliario
 cancelleria,
 supporto
 logistico,
 ausiliario polizia
 comunale
 
-assistenti I
-
-salario
-annuo
-55’011
-4
-
-assistente II
-
 3
-
-assistente III /
-ausiliario
 
 2
 
@@ -572,36 +560,29 @@ Classi
 comandante
 vice comandante
 
+Scuola assistenti di polizia
+
+Formazione
+obbligatoria
+
 ten
 aiut c
 aiut
+sgtm c
 
 12
 10
 9
-
-sottufficiali
-superiori
-
-sgtm c
-
 8
-
-sottufficiali
-superiori
 
 sgtm
 
 7
 
-sottufficiali
-
 sgt c
-
-7
-
 sgt
 
+7
 6
 
 cpl
@@ -619,82 +600,10 @@ agt
 agt in
 formazione
 
-Salario
+salario
 annuo
-62’806
+64'376.15
 
-agenti
-
-dall’ultima promozione
-di regola il grado viene
-conseguito dopo 3 anni di
-servizio
-la promozione a agente
-avviene dopo il
-superamento degli esami
-federali di professione al
-termine del secondo anno
-di formazione
-la promozione a agente in
-formazione avviene dopo il
-superamento degli esami
-preliminari di verifica delle
-capacità operative posti al
-termine della Scuola di
-polizia del V Circondario di
-esami
-
-Scuola assistenti di
-polizia
-Scuola assistenti di
-polizia
-
-Formazione
-obbligatoria
-
-Osservazioni
-
-CAS CEP/CAS FIP
-S CC1, CC1, FQ1 B,
-FQ1 ICT, UF1, S CC2,
-CC2 e EPS
-S CC1, CC1, FQ1 B, responsabile del servizio
-FQ1 ICT e UF1, S
-esterno
-CC2 e CC2
-S CC1, CC1, FQ1 B, capo gruppo/responsabile
-FQ1 ICT e UF1
-di un servizio o rispettivi
-sostituti
-S CC1, CC1, FQ1 B,
-FQ1 ICT
-di regola il grado viene
-conseguito dopo 8 anni
-dall’ultima promozione
-di regola il grado viene
-conseguito dopo 6 anni
-dall’ultima promozione
-di regola il grado viene
-conseguito dopo 3 anni di
-servizio
-la promozione a agente
-avviene dopo il
-superamento degli esami
-federali di professione al
-termine del secondo anno
-di formazione
-la promozione a agente in
-formazione avviene dopo il
-superamento degli esami
-preliminari di verifica delle
-capacità operative posti al
-termine della Scuola di
-
-5
-
-563.210
-polizia del V Circondario di
-esami
 aspiranti
 
 asp
@@ -719,19 +628,31 @@ comunale
 
 assistenti I
 
-Salario
+salario
 annuo
-55’011
+56'386.20
 4
+
+Scuola assistenti di polizia
 
 assistente II
 
 3
 
+Scuola assistenti di polizia
+
 assistente III /
 ausiliario
 
 2
+
+sottufficiali
+superiori
+sottufficiali
+superiori
+sottufficiali
+
+agenti
 
 Tabella D Polizia strutturata 2
 Funzione
@@ -739,25 +660,71 @@ Grado
 Classi
 (min - max)
 comandante
+vice comandante
 
 aiut c
 aiut
+sgtm c
 
 10
 9
-
-vice comandante
-
-sgtm c
-sgtm
-
 8
-7
+
+Osservazioni
+
+CAS CEP/CAS FIP
+S CC1, CC1, FQ1 B, FQ1 ICT,
+UF1, S CC2, CC2 e EPS
+S CC1, CC1, FQ1 B, FQ1 ICT responsabile del servizio
+e UF1, S CC2 e CC2
+esterno
+S CC1, CC1, FQ1 B, FQ1 ICT capo gruppo/responsabile di
+e UF1
+un servizio o rispettivi sostituti
+S CC1, CC1, FQ1 B, FQ1 ICT
+il grado viene conseguito dopo
+8 anni dall’ultima promozione
+il grado viene conseguito dopo
+6 anni dall’ultima promozione
+di regola il grado viene
+conseguito dopo 3 anni di
+servizio
+la promozione a agente
+avviene dopo il superamento
+degli esami federali di
+professione al termine del
+secondo anno di formazione
+la promozione a agente in
+formazione avviene dopo il
+superamento degli esami
+preliminari di verifica delle
+capacità operative posti al
+termine della Scuola di polizia
+del V Circondario di esami
+
+Formazione
+obbligatoria
+
+Osservazioni
+
+S CC1, CC1, FQ1 B, FQ1
+ICT, UF1, S CC2, CC2, EPS
+S CC1, CC1, FQ1 B, FQ1
+
+5
+
+563.210
 
 sottufficiali
 
+agenti
+
+aspiranti
+
+sgtm
 sgt c
 
+7
 7
 
 sgt
@@ -779,17 +746,28 @@ agt
 agt in
 formazione
 
-Salario
+salario
 annuo
-62’806
-
-aspiranti
+64'376.15
 
 asp
 
+salario
+annuo
+56'386.20
+4
+
+Scuola assistenti di polizia
+
+3
+
+Scuola assistenti di polizia
+
 operatore di
+assistenti I
 centrale (117/118)
 operatore del
+assistente II
 traffico (controllo
 traffico, radar),
 assistenti di
@@ -798,84 +776,40 @@ operatore di
 centrale polizia
 comunale
 operatore di
-sportello,
-
-assistenti I
-
-Salario
-annuo
-55’011
-4
-
-assistente II
-
-3
-
 assistente III /
+sportello,
 ausiliario
-
-2
-
-agenti
-
-6
-
-Scuola assistenti di
-polizia
-Scuola assistenti di
-polizia
-
-Formazione
-obbligatoria
-S CC1, CC1, FQ1 B,
-FQ1 ICT, UF1, S
-CC2, CC2, EPS
-S CC1, CC1, FQ1 B,
-FQ1 ICT, UF1, S
-CC2, CC2,
-S CC1, CC1, FQ1 B,
-FQ1 ICT
-
-Scuola assistenti di
-polizia
-Scuola assistenti di
-polizia
-
-Osservazioni
-
-capo gruppo/ responsabile
-di un servizio
-sostituto capo
-gruppo/responsabile
-servizio o sostituto oppure
-il grado viene conseguito
-di regola dopo 8 anni
-dall’ultima promozione
-di regola il grado viene
-conseguito dopo 6 anni
-dall’ultima promozione
-di regola il grado viene
-conseguito dopo 3 anni di
-servizio
-la promozione a agente
-avviene dopo il
-superamento degli esami
-federali di professione al
-termine del secondo anno
-di formazione
-la promozione a agente in
-formazione avviene dopo il
-superamento degli esami
-preliminari di verifica delle
-capacità operative posti al
-termine della Scuola di
-polizia del V Circondario di
-esami
-
-563.210
 cancelleria,
 supporto logistico,
 ausiliario polizia
 comunale
 
-7
+6
+
+2
+
+ICT, UF1, S CC2, CC2,
+S CC1, CC1, FQ1 B, FQ1 ICT capo gruppo/ responsabile di
+un servizio
+sostituto capo
+gruppo/responsabile servizio o
+sostituto oppure il grado viene
+conseguito dopo 8 anni
+dall’ultima promozione
+il grado viene conseguito dopo
+6 anni dall’ultima promozione
+di regola il grado viene
+conseguito dopo 3 anni di
+servizio
+la promozione a agente
+avviene dopo il superamento
+degli esami federali di
+professione al termine del
+secondo anno di formazione
+la promozione a agente in
+formazione avviene dopo il
+superamento degli esami
+preliminari di verifica delle
+capacità operative posti al
+termine della Scuola di polizia
+del V Circondario di esami
