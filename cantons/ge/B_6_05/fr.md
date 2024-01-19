@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234527/fr"
+version: "2024-01-20"
+source: "https://www.lexfind.ch/tolv/234800/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 6 05: Loi sur l’administration des communes (LAC)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 20 janvier 2024
 
 Loi sur l’administration des
 communes
@@ -195,7 +195,7 @@ Serment
 1 Avant d’entrer en fonctions, les conseillers municipaux et conseillers municipaux suppléants, en séance du
 conseil municipal, prêtent serment :
 a) entre les mains du doyen d’âge;
-b) en cours de législature, entre les mains du président du conseil municipal. (64)
+b) en cours de législature, entre les mains du président du conseil municipal.(64)
 2 La formule du serment est la suivante :
 « Je jure ou je promets solennellement :
 d’être fidèle à la République et canton de Genève;
@@ -224,9 +224,9 @@ Commissions
 3 Les commissions font rapport au conseil municipal sur l’objet de leurs travaux.
 4 Le conseil municipal peut, par règlement, prévoir que les commissions sont habilitées à modifier et amender
 les propositions qui leur sont soumises, y compris le projet de budget. Les propositions amendées,
-accompagnées du projet initial, sont soumises au conseil municipal, qui peut les amender. (50)
+accompagnées du projet initial, sont soumises au conseil municipal, qui peut les amender.(50)
 5 Sauf disposition contraire, les séances des commissions ne sont pas publiques. Elles ont lieu à huis clos pour
-l’examen des objets à traiter à huis clos devant le conseil municipal.(50)
+l’examen des objets à traiter à huis clos devant le conseil municipal. (50)
 6 Les procès-verbaux des séances de commissions ne sont pas publics. (50)
 Art. 11
 Séance d’installation
@@ -462,9 +462,9 @@ t) la création de fondations d’intérêt public communal, de fondations de dr
 desquelles la commune veut participer;
 u) la création et la dissolution de groupements intercommunaux, l’adhésion de la commune et son retrait,
 ainsi que ses statuts et leur modification;(46)
-v) les traitements, les indemnités alloués aux conseillers administratifs, maires et adjoints, dans le respect
-des dispositions adoptées par le Conseil d’Etat, ainsi que les jetons de présence et indemnités alloués aux
-conseillers municipaux;(53)
+v) les traitements, les indemnités et les indemnités de fin de fonction alloués aux conseillers administratifs,
+maires et adjoints, dans le respect des dispositions adoptées par le Conseil d’Etat, ainsi que les jetons de
+présence et indemnités alloués aux conseillers municipaux;(67)
 w) le statut du personnel communal et l’échelle des traitements et des salaires;
 x) les demandes de naturalisation d’étrangers âgés de plus de 25 ans; toutefois le conseil municipal peut, par
 délégation révocable en tout temps, charger le conseil administratif ou le maire de préaviser sur ces
@@ -564,7 +564,7 @@ Art. 36C(5) Décision sur la prise en considération
 1 Au plus tard avant l’échéance d’un délai de 3 mois suivant la publication dans la Feuille d’avis officielle de la
 décision du Conseil d’Etat sur la validité de l’initiative, celle-ci est portée à l’ordre du jour du conseil municipal
 avec un rapport du maire ou du conseil administratif sur sa prise en considération. Ce délai est suspendu en
-cas de recours contre la décision sur la validité de l’initiative.(44)
+cas de recours contre la décision sur la validité de l’initiative. (44)
 2 Le conseil municipal se prononce sur la prise en considération de l’initiative au plus tard 12 mois après la
 constatation de son aboutissement; ce délai est suspendu en cas de recours contre la décision sur la validité
 de l’initiative.(40)
@@ -671,7 +671,7 @@ Incompatibilités
 14 octobre 2012.(40)
 2 Les conseillers administratifs, maires et adjoints ne doivent être, notamment par l’entreprise dont ils sont
 propriétaires ou dans laquelle ils exercent une influence sensible, ni fournisseurs de la commune ou chargés
-de travaux ou de mandats pour le compte de cette dernière et des institutions qui en dépendent. (40)
+de travaux ou de mandats pour le compte de cette dernière et des institutions qui en dépendent.(40)
 Source SILGENEVE PUBLIC, 9
 
 rsGE B 6 05: Loi sur l’administration des communes (LAC)
@@ -689,7 +689,9 @@ e) les conseillers administratifs de la Ville de Genève.
 2 Il édicte les règles impératives minimales relatives à :
 a) l’affiliation à un système de prévoyance professionnelle;
 b) les indemnités journalières consécutives à une incapacité de travail pour cause de maladie, de grossesse
-ou d’accident.
+ou d’accident;
+c) les indemnités de fin de fonction, tenant compte de la durée du mandat ainsi que du traitement et des
+indemnités visés à l’alinéa 1.(67)
 
 Chapitre II
 
@@ -723,8 +725,8 @@ p) d’accomplir toutes les autres fonctions qui lui sont attribuées par la lé
 q) d’afficher dans la commune les lois adoptées par le Grand Conseil, en mentionnant simplement leur date,
 leur intitulé et la date de leur publication dans la Feuille d’avis officielle, ainsi que l’expiration du délai
 référendaire;
-r) d’engager et de nommer le personnel de l’administration municipale, de fixer son salaire, de le contrôler et
-de le révoquer conformément au statut du personnel;
+r) d’engager et de nommer le personnel de l’administration municipale, de fixer son salaire, de le contrôler
+et de le révoquer conformément au statut du personnel;
 s) d’assermenter les agents municipaux ainsi que les autres personnes qui sont tenus au secret par une
 disposition légale expresse;
 t) de présenter à la nomination du Conseil d’Etat les officiers d’état civil et leurs suppléants;
@@ -737,13 +739,12 @@ x) de former opposition dans le cadre de la procédure d’adoption des plans de
 quartier, des plans de site et leurs règlements, des plans d’extraction, des règlements spéciaux, en
 particulier lorsque le conseil municipal a formulé un préavis négatif.(18)
 y) de se prononcer sur les demandes de levée du secret de fonction des conseillers administratifs ou du
-maire et de ses adjoints, ainsi que des membres du personnel de l’administration municipale.(23)
-Art. 49
-
-Compétences de police
+maire et de ses adjoints, ainsi que des membres du personnel de l’administration municipale. (23)
 Source SILGENEVE PUBLIC, 10
 
 rsGE B 6 05: Loi sur l’administration des communes (LAC)
+Art. 49
+Compétences de police
 Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des
 services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises
 par le Conseil d’Etat ou le département des institutions et du numérique(66).
@@ -789,7 +790,7 @@ L’arrêté du Conseil d’Etat, qui approuve la délibération créant le grou
 de corporation de droit public.
 Art. 54
 Responsabilité civile
-1 La loi sur la responsabilité de l’Etat et des communes, du 24 février 1989,(2) est applicable par analogie.
+1 La loi sur la responsabilité de l’Etat et des communes, du 24 février 1989, (2) est applicable par analogie.
 2 Les communes membres sont toutefois solidairement responsables des dettes découlant de la responsabilité
 civile du groupement.
 Art. 55
@@ -811,7 +812,6 @@ Art. 57
 Financement
 1 Les dépenses du groupement, y compris celles qui se rapportent au service des emprunts, doivent être
 couvertes par des contributions financières correspondantes des communes membres.
-
 Source SILGENEVE PUBLIC, 11
 
 rsGE B 6 05: Loi sur l’administration des communes (LAC)
@@ -989,7 +989,9 @@ doivent également être approuvées par le Conseil d'Etat.
 plus les buts ou les conditions prévus par la loi et les statuts.
 3 La liquidation est réalisée par les organes de la communauté; ceux-ci doivent se conformer aux modalités
 prévues à cet effet dans les statuts.
-Art. 76(46) Responsabilité civile
+Art. 76(46)
+
+Responsabilité civile
 Source SILGENEVE PUBLIC, 14
 
 rsGE B 6 05: Loi sur l’administration des communes (LAC)
@@ -1022,7 +1024,7 @@ municipaux
 1 Les conseils municipaux des communes peuvent s’opposer aux décisions de l’Association des communes
 genevoises portant sur :
 a) la modification de ses statuts;
-b) la modification du montant des contributions annuelles des communes en sa faveur;(49)
+b) la modification du montant des contributions annuelles des communes en sa faveur; (49)
 c) les domaines de subventionnement du Fonds intercommunal, prises au titre de l’article 27, alinéa 2, de la
 loi sur le renforcement de la péréquation financière intercommunale et le développement de
 l’intercommunalité, du 3 avril 2009.
@@ -1098,7 +1100,7 @@ Contrôle des délibérations
 
 Art. 88(46) Transmission des délibérations
 1 Toutes les délibérations du conseil municipal sont transmises au département.
-2 Sous réserve des dispositions concernant le référendum facultatif et des articles 89, 90, 91, 92 et 93 (47) ainsi
+2 Sous réserve des dispositions concernant le référendum facultatif et des articles 89, 90, 91, 92 et 93(47) ainsi
 que de toute loi spéciale, elles sont exécutoires de plein droit.
 Art. 89(46) Annulation de délibération
 Le Conseil d’Etat annule toute délibération du conseil municipal prise :
@@ -1222,11 +1224,11 @@ Art. 100(49) Délibérations
 1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours à la chambre administrative de la Cour
 de justice(36), ce recours est communiqué au Conseil d’Etat, qui a accès au dossier de la cause.
 2 La chambre administrative de la Cour de justice (36) peut impartir un délai convenable au Conseil d’Etat pour
-décider s’il entend annuler la délibération attaquée en application de l’article 89(47) de la présente loi.
+décider s’il entend annuler la délibération attaquée en application de l’article 89 (47) de la présente loi.
 Art. 101(49) (a) Personnel communal
 1 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une
 réglementation analogue à celle de l’article 31 de la loi générale relative au personnel de l’administration
-cantonale, du pouvoir judiciaire et des établissements publics médicaux(34), du 4 décembre 1997.(29)
+cantonale, du pouvoir judiciaire et des établissements publics médicaux (34), du 4 décembre 1997.(29)
 2 Le statut du personnel peut également instituer une instance de recours spéciale pour connaître des litiges
 relatifs à son application.(29)
 
@@ -1397,7 +1399,7 @@ l’arrêté et doit être porté à l’ordre du jour d’une des prochaines s�
 intéressée.
 3 Le recours a un effet suspensif.
 Art. 117(49) Informations aux communes
-1 Le département des finances, des ressources humaines et des affaires extérieures (66) transmet au conseil
+1 Le département des finances, des ressources humaines et des affaires extérieures(66) transmet au conseil
 administratif, au maire et à ses adjoints les informations de nature fiscale nécessaires à l’établissement du
 budget. Le conseil administratif, le maire et ses adjoints peuvent transmettre ces informations aux conseils
 municipaux.
@@ -1531,7 +1533,7 @@ Art. 130(49) Dispositions transitoires
 1 Le Conseil d’Etat fixe le délai dans lequel le règlement du conseil municipal prévu à l’article 17 doit être adopté.
 Modification du 19 novembre 2010
 2 L’Association des communes genevoises, telle qu’instaurée par l’article 77(47), reprend l’intégralité des actifs et
-passifs de l’association de droit privé à laquelle elle succède, en date du 25 janvier 2011.(35)
+passifs de l’association de droit privé à laquelle elle succède, en date du 25 janvier 2011. (35)
 Modification du 17 mars 2017
 3 La modification du 17 mars 2017 ne s’applique qu’aux délibérations adoptées après son entrée en vigueur. (52)
 Modification du 3 juin 2016 – Passage au modèle MCH2
@@ -1542,7 +1544,7 @@ b) les provisions et les comptes de régularisation sont retraités afin de corr
 dans le modèle MCH2;
 c) les fonds et les financements spéciaux sont retraités afin de correspondre aux définitions inscrites dans le
 modèle MCH2. Tous les fonds doivent disposer d'un règlement établi par le conseil administratif, le maire
-et ses adjoints. Les dissolutions de fonds doivent être validées par le conseil municipal. (49)
+et ses adjoints. Les dissolutions de fonds doivent être validées par le conseil municipal.(49)
 5 Les résultats de retraitement sont portés aux passifs dans les réserves liées aux retraitements. (49)
 6 Les biens du patrimoine administratif ne sont pas retraités. (49)
 Art. 131(57) Dispositions transitoires relatives à la mise en œuvre de la troisième réforme de
@@ -1820,6 +1822,7 @@ titre V >> chap. III-IV du titre V), 94, 95,
 65. a. : 30/1c
 66. n.t. : rectification selon 7C/1, B 2 05 (49,
 109, 110 (note), 110/1, 117/1, 117/2)
+67. n. : 47A/2c; n.t. : 30/1v
 
 15.05.2014
 14.11.2014
@@ -1881,5 +1884,9 @@ titre V >> chap. III-IV du titre V), 94, 95,
 06.11.2021
 01.01.2024
 29.08.2023
+
+17.11.2023
+
+20.01.2024
 
 Source SILGENEVE PUBLIC, 25
