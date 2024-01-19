@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/263"
 title: "Verordnung vom 2. April 2008 über die Sicherheit von Maschinen (Maschinenverordnung, MaschV)"
 short: "MaschV"
 lang: "de"
-version: "2021-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/263/20210716/de/xml/fedlex-data-admin-ch-eli-cc-2008-263-20210716-de-xml-2.xml"
+version: "2024-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/263/20240120/de/xml/fedlex-data-admin-ch-eli-cc-2008-263-20240120-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Sicherheit von Maschinen
 
 (Maschinenverordnung, MaschV)
 
-vom 2. April 2008 (Stand am 16. Juli 2021)
+vom 2. April 2008 (Stand am 20. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -64,21 +64,23 @@ Die Konformitätsbewertungsstellen müssen für den betreffenden Fachbereich:
 - b. von der Schweiz im Rahmen eines internationalen Abkommens anerkannt sein; oder
 - c. durch das Bundesrecht anderweitig ermächtigt sein.
 
+<sup>1bis</sup> Konformitätsbewertungsstellen, die Konformitätsbewertungen nach der Verordnung (EU) 2023/1230[^19] (EU-Maschinenverordnung) durchführen, müssen nach der Akkreditierungs- und Bezeichnungsverordnung akkreditiert sein und die Voraussetzungen nach Artikel 30 der EU-Maschinenverordnung erfüllen.[^20]
+
 <sup>2</sup> Die Konformitätsbewertungsstellen unterrichten die im betreffenden Sachbereich zuständigen Bundesbehörden, wenn die Baumusterprüfbescheinigung oder die Zulassung des Qualitätssicherungssystems ausgesetzt, widerrufen oder mit Einschränkungen versehen wird oder sich ein Eingreifen der zuständigen Behörde als erforderlich erweisen könnte.
 
-###### Art. 4a[^19] Pflichten der Wirtschaftsakteure
+###### Art. 4a[^21] Pflichten der Wirtschaftsakteure
 
-Die Pflichten folgender Wirtschaftsakteure ergeben sich unbeschadet der Bestimmungen der EU-Maschinenrichtlinie[^20] aus den Bestimmungen der EU-Marktüberwachungsverordnung[^21]:
+Die Pflichten folgender Wirtschaftsakteure ergeben sich unbeschadet der Bestimmungen der EU-Maschinenrichtlinie[^22] aus den Bestimmungen der EU-Marktüberwachungsverordnung[^23]:
 
 - a. Hersteller: aus Artikel 5 der EU-Maschinenrichtlinie sowie Artikel 4 Absätze 3 und 4 der EU-Marktüberwachungsverordnung;
 - b. Bevollmächtigter: aus Artikel 5 der EU-Maschinenrichtlinie sowie Artikel 4 Absätze 3 und 4 und Artikel 5 der EU-Marktüberwachungsverordnung;
 - c. Importeur, Händler und Fulfilment-Dienstleister: aus Artikel 4 Absätze 3 und 4 der EU-Marktüberwachungsverordnung.
 
-###### Art. 5 Marktüberwachung[^22]
+###### Art. 5 Marktüberwachung[^24]
 
-<sup>1</sup> Die Marktüberwachung richtet sich nach den Artikeln 20–28 der PrSV[^23].[^24]
+<sup>1</sup> Die Marktüberwachung richtet sich nach den Artikeln 19–29 der PrSV[^25].[^26]
 
-<sup>2</sup> Hat die Europäische Kommission eine Massnahme nach Artikel 8 oder 9 der EU-Maschinenrichtlinie[^25] ergriffen, so setzen die zuständigen Kontrollorgane die Massnahme für die Schweiz um. Allfällige Verbote oder Einschränkungen des Inverkehrbringens oder Rückrufe von Maschinen werden im Bundesblatt veröffentlicht.
+<sup>2</sup> Hat die Europäische Kommission eine Massnahme nach Artikel 8 oder 9 der EU-Maschinenrichtlinie[^27] ergriffen, so setzen die zuständigen Kontrollorgane die Massnahme für die Schweiz um. Allfällige Verbote oder Einschränkungen des Inverkehrbringens oder Rückrufe von Maschinen werden im Bundesblatt veröffentlicht.
 
 ###### Art. 6 Änderung bisherigen Rechts
 
@@ -98,7 +100,7 @@ Anhang 1
 
 # Entsprechungen von Ausdrücken und anwendbarem Recht
 
-1. Die nachstehenden Ausdrücke der EU-Maschinenrichtlinie[^26] und der EU-Marktüberwachungsverordnung[^27] sowie der vorliegenden Verordnung entsprechen sich wie folgt:
+1. Die nachstehenden Ausdrücke der EU-Maschinenrichtlinie[^28] und der EU-Marktüberwachungsverordnung[^29] sowie der vorliegenden Verordnung entsprechen sich wie folgt:
 
 - a. Deutsche Ausdrücke
 
@@ -168,7 +170,7 @@ Anhang 2
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^28]
+…[^30]
 
 [^1]: SR 930.11
 [^2]: SR 832.20
@@ -188,13 +190,15 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^16]: Fassung gemäss Ziff. I der V vom 17. Febr. 2021, in Kraft seit 16. Juli 2021 (AS 2021 131).
 [^17]: Siehe Fussnote zu Art. 1 Abs. 1.
 [^18]: SR 946.512
-[^19]: Eingefügt durch Ziff. I der V vom 17. Febr. 2021, in Kraft seit 16. Juli 2021 (AS 2021 131).
-[^20]: Siehe Fussnote zu Art. 1 Abs. 1.
-[^21]: Siehe Fussnote zu Art. 1 Abs. 2bis.
-[^22]: Fassung gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2583).
-[^23]: SR 930.111
+[^19]: Verordnung (EU) 2023/1230 des Europäischen Parlaments und des Rates vom 14. Juni 2023 über Maschinen und zur Aufhebung der Richtlinie 2006/42/EG des Europäischen Parlaments und des Rates und der Richtlinie 73/361/EWG des Rates, Fassung gemäss ABl. L 165 vom 29.6.2023, S. 1.
+[^20]: Eingefügt durch Ziff. I der V vom 8. Nov. 2023, in Kraft seit 20. Jan. 2024 (AS 2023 663).
+[^21]: Eingefügt durch Ziff. I der V vom 17. Febr. 2021, in Kraft seit 16. Juli 2021 (AS 2021 131).
+[^22]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^23]: Siehe Fussnote zu Art. 1 Abs. 2bis.
 [^24]: Fassung gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2583).
-[^25]: Siehe Fussnote zu Art. 1 Abs. 1.
-[^26]: Siehe Fussnote zu Art. 1 Abs. 1.
-[^27]: Siehe Fussnote zu Art. 1 Abs. 2bis.
-[^28]: Die Änderungen können unter AS 2008 1785 konsultiert werden.
+[^25]: SR 930.111. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2010 angepasst.
+[^26]: Fassung gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2583).
+[^27]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^28]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^29]: Siehe Fussnote zu Art. 1 Abs. 2bis.
+[^30]: Die Änderungen können unter AS 2008 1785 konsultiert werden.
