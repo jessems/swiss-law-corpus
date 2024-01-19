@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2023-03-25"
-source: "https://www.lexfind.ch/tolv/229642/fr"
+version: "2024-01-20"
+source: "https://www.lexfind.ch/tolv/234799/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31701"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 3 05: Loi d’application de la loi fédérale sur l’assurance-maladie 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 25 mars 2023
+Dernières modifications au 20 janvier 2024
 
 Loi d’application de la loi fédérale
 sur l’assurance-maladie
@@ -807,6 +807,9 @@ calculée par l’Office fédéral de la santé publique, arrondi au franc supé
 lettre b, le montant des subsides pour l’année 2023 des groupes 1 à 8 couvre le 50% du montant de la prime
 moyenne calculée par l’Office fédéral de la santé publique, arrondi au franc supérieur et augmenté de
 15 francs.(39)
+Modification du 17 novembre 2023 – Dérogation relative au montant des subsides pour
+l’année 2024
+12 Les alinéas 9 à 11 du présent article s’appliquent au montant des subsides pour l’année 2024. (40)
 
 RSG
 J 3 05
@@ -848,9 +851,6 @@ n.t. : 20/3, 23/6, 23/7, 37/c
 19. n.t. : rectification selon 7C/1, B 2 05
 (20/1b, 22/6, 23A (note), 23A/1, 33/2)
 20. n.t. : 27/a
-21. n.t. : 40/1a, 46/1
-22. a. : 3/2b
-23. a. : 40/2 phr. 2
 
 Date
 d'adoption
@@ -915,17 +915,14 @@ vigueur
 11.11.2008
 
 27.09.2009
-19.03.2010
-07.05.2010
-02.07.2010
 
 01.01.2010
-18.05.2010
-06.07.2010
-31.08.2010
 Source SILGENEVE PUBLIC, 13
 
 rsGE J 3 05: Loi d’application de la loi fédérale sur l’assurance-maladie (LaLAMal)
+21. n.t. : 40/1a, 46/1
+22. a. : 3/2b
+23. a. : 40/2 phr. 2
 24. n.t. : 36, 38/3, 40/1a, 45/1
 25. n. : (d. : 22/7 >> 22/8) 22/7;
 n.t. : 20/1b, 22/6, 23A
@@ -949,10 +946,17 @@ a. : 16E/1 (d. : 16E/2-3 >> 16E/1-2)
 37. n. : 16B/5g, 16B/5h; n.t. : 16B/2, 16F/2
 38. n. : 51/8; n.t. : 22/7, 23A/1; a. : 23A/5
 39. n. : 51/9, 51/10, 51/11
+40. n. : 51/12
 
+19.03.2010
+07.05.2010
+02.07.2010
 26.09.2010
 11.02.2011
 
+18.05.2010
+06.07.2010
+31.08.2010
 01.01.2011
 01.11.2012
 
@@ -989,9 +993,11 @@ a. : 16E/1 (d. : 16E/2-3 >> 16E/1-2)
 28.08.2020
 29.01.2021
 27.01.2023
+17.11.2023
 
 31.10.2020
 01.04.2021
 25.03.2023
+20.01.2024
 
 Source SILGENEVE PUBLIC, 14
