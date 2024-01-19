@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "F 1 50"
 title: "Loi sur l’organisation des établissements et le statut du personnel pénitentiaires"
 lang: "fr"
-version: "2021-06-26"
-source: "https://www.lexfind.ch/tolv/218520/fr"
+version: "2024-01-20"
+source: "https://www.lexfind.ch/tolv/234801/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31004"
 format: "pdf"
 ---
 
-rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel ...
+rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel pénitentiaires ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 26 juin 2021
+Dernières modifications au 20 janvier 2024
 
 Loi sur l’organisation des
 établissements et le statut du
@@ -78,7 +78,7 @@ Gouvernance
 loi et aux instructions du département chargé de la sécurité (ci-après : département) et de la direction générale.
 Source SILGENEVE PUBLIC, 1
 
-rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel ...
+rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel pénitentiaires ...
 2 Il prend toutes mesures nécessaires au bon fonctionnement de l’établissement et à l’organisation du travail,
 
 selon les aptitudes et les besoins du personnel pénitentiaire.
@@ -150,7 +150,7 @@ Les membres du personnel pénitentiaire doivent tout leur temps à leurs fonctio
 aux horaires de service.
 Source SILGENEVE PUBLIC, 2
 
-rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel ...
+rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel pénitentiaires ...
 Art. 12
 Activité hors service
 1 Les membres du personnel pénitentiaire ne peuvent exercer une activité incompatible avec la dignité de leur
@@ -220,7 +220,7 @@ mesure d’acquérir les compétences requises.
 développement personnel des personnes concernées.
 Source SILGENEVE PUBLIC, 3
 
-rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel ...
+rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel pénitentiaires ...
 8 Les formations sont adaptées à l’accomplissement des diverses missions des agents de détention et tiennent
 
 compte de leur évolution et du contexte sécuritaire et pénitentiaire genevois.
@@ -287,7 +287,7 @@ détention de son obligation de travailler.
 
 Source SILGENEVE PUBLIC, 4
 
-rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel ...
+rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel pénitentiaires ...
 8 La résiliation des rapports de service du directeur et de son suppléant est soumise à la loi générale relative au
 
 personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4
@@ -355,7 +355,7 @@ son choix.
 prononcée sans qu’une enquête administrative, dont le membre du personnel pénitentiaire concerné est
 Source SILGENEVE PUBLIC, 5
 
-rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel ...
+rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel pénitentiaires ...
 immédiatement informé, ait été ordonnée par le conseiller d’Etat chargé du département et sans que l’intéressé
 ait été entendu par ce magistrat.
 3 Les résultats de l’enquête administrative et la sanction disciplinaire proposée sont communiqués à l’intéressé
@@ -423,7 +423,7 @@ personnel de l’administration cantonale, du pouvoir judiciaire et des établis
 décembre 1997.(2)
 Source SILGENEVE PUBLIC, 6
 
-rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel ...
+rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel pénitentiaires ...
 2 Le personnel pénitentiaire affilié à la Caisse de prévoyance des fonctionnaires de police et des établissements
 
 pénitentiaires (CP) au moment de l’entrée en vigueur de la présente loi a le libre choix de rester affilié à cette
@@ -443,9 +443,8 @@ b) assurance-maladie.
 5 En dérogation à l’article 7, alinéa 2, les contrats existants au moment de l’entrée en vigueur de la présente loi,
 conclus entre le département et les prestataires privés et portant sur les conduites de détenus, les conduites
 médicales et les surveillances hospitalières, ainsi que sur la surveillance externe et interne des établissements
-pénitentiaires, peuvent être exécutés jusqu’à leur terme prévu, mais ne peuvent être reconduits par le
-département. Au plus tard 5 ans après l’entrée en vigueur de la présente loi, ces tâches seront exercées par
-des agents publics.
+pénitentiaires, peuvent être exécutés et reconduits selon les conditions prévues par la loi sur le convoyage et
+la surveillance des détenus hors des établissements pénitentiaires, du 18 octobre 2019.(3)
 Modifications du 25 mai 2018
 6 La prise en charge de l’assurance-maladie, au sens de l’alinéa 4, lettre b, est remplacée, dès le 1 er janvier
 2019, par le paiement d’une indemnité forfaitaire mensuelle de 583,30 francs, pour les collaborateurs qui
@@ -472,6 +471,7 @@ valoir son choix.(2)
 demeurent affiliés à la Caisse de prévoyance de l’Etat de Genève (CPEG), conformément à l’alinéa 9. (2)
 
 RSG
+F 1 50
 
 Intitulé
 
@@ -481,7 +481,7 @@ personnel pénitentiaires
 Modifications :
 1. n. : 36/6, 36/7, 36/8
 2. n. : 36/9, 36/10; n.t. : 32, 36/1, 36/2
-F 1 50
+3. n.t. : 36/5
 
 Date
 d'adoption
@@ -495,8 +495,10 @@ vigueur
 
 25.05.2018
 29.04.2021
+16.11.2023
 
 28.07.2018
 26.06.2021
+20.01.2024
 
 Source SILGENEVE PUBLIC, 7
