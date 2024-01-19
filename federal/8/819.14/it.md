@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/263"
 title: "Ordinanza del 2 aprile 2008 concernente la sicurezza delle macchine (Ordinanza sulle macchine, OMacch)"
 short: "OMacch"
 lang: "it"
-version: "2021-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/263/20210716/it/xml/fedlex-data-admin-ch-eli-cc-2008-263-20210716-it-xml-2.xml"
+version: "2024-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/263/20240120/it/xml/fedlex-data-admin-ch-eli-cc-2008-263-20240120-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la sicurezza delle macchine
 
 (Ordinanza sulle macchine, OMacch)
 
-del 2 aprile 2008 (Stato 16 luglio 2021) (Stato 16 luglio 2021)
+del 2 aprile 2008 (Stato 20 gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -46,7 +46,7 @@ ordina:
 - b. soddisfano le esigenze fissate nelle seguenti disposizioni della direttiva UE relativa alle macchine: articolo 5 paragrafo 1 lettere a–e, nonché paragrafi 2 e 3, e articoli 12 e 13; e
 - c. un operatore economico secondo l’articolo 4 paragrafo 2 del regolamento UE sulla vigilanza del mercato[^16] adempie gli obblighi di cui all’articolo 4*a*.[^17]
 
-equivale all’immissione sul mercato se quest’ultima non è avvenuta in precedenza.
+<sup>2</sup> La messa in servizio di macchine equivale alla messa in circolazione se quest’ultima non è avvenuta in precedenza.
 
 <sup>3</sup> Per la presentazione di macchine in occasione di fiere, esposizioni o manifestazioni simili si applica l’articolo 6 paragrafo 3 della direttiva UE relativa alle macchine.
 
@@ -64,21 +64,23 @@ Gli organismi di valutazione della conformità devono, ciascuno per il campo di 
 - b. essere riconosciuti dalla Svizzera nel quadro di un accordo internazionale; oppure
 - c. essere altrimenti abilitati dal diritto federale.
 
+<sup>1bis</sup> Gli organismi di valutazione della conformità che effettuano valutazioni della conformità secondo il regolamento (UE) 2023/1230[^21] (regolamento UE relativo alle macchine) devono essere accreditati ai sensi dell’ordinanza sull’accreditamento e sulla designazione nonché soddisfare le condizioni di cui all’articolo 30 del regolamento UE relativo alle macchine.[^22]
+
 <sup>2</sup> Gli organismi di valutazione della conformità informano l’autorità federale competente del relativo campo specifico se l’attestato d’esame del tipo o l’ammissione del sistema di garanzia della qualità sono sospesi, revocati o sottoposti a limitazioni, oppure se è necessario l’intervento dell’autorità competente.
 
-###### Art. 4a[^21] Obblighi degli operatori economici
+###### Art. 4a[^23] Obblighi degli operatori economici
 
-Gli obblighi spettanti ai seguenti operatori economici derivano dalle disposizioni del regolamento UE sulla vigilanza del mercato[^22], fatte salve le disposizioni della direttiva UE relativa alle macchine[^23]:
+Gli obblighi spettanti ai seguenti operatori economici derivano dalle disposizioni del regolamento UE sulla vigilanza del mercato[^24], fatte salve le disposizioni della direttiva UE relativa alle macchine[^25]:
 
 - a. fabbricante: dall’articolo 5 della direttiva UE relativa alle macchine e dall’articolo 4 paragrafi 3 e 4 del regolamento UE sulla vigilanza del mercato;
 - b. mandatario: dall’articolo 5 della direttiva UE relativa alle macchine nonché dall’articolo 4 capoversi 3 e 4 e dall’articolo 5 del regolamento UE sulla vigilanza del mercato;
 - c. importatore, distributore e fornitore di servizi di logistica: dall’articolo 4 paragrafi 3 e 4 del regolamento UE sulla vigilanza del mercato.
 
-###### Art. 5 Sorveglianza del mercato[^24]
+###### Art. 5 Sorveglianza del mercato[^26]
 
-<sup>1</sup> La sorveglianza del mercato è disciplinata negli articoli 20–28 OSPro[^25].[^26]
+<sup>1</sup> La sorveglianza del mercato è disciplinata negli articoli 19–29 OSPro[^27].[^28]
 
-<sup>2</sup> I competenti organi di controllo attuano in Svizzera i provvedimenti decisi dalla Commissione europea in base agli articoli 8 e 9 della direttiva UE relativa alle macchine[^27].[^28] I divieti o le limitazioni di immissione sul mercato o le revoche di macchine sono pubblicati nel Foglio federale.
+<sup>2</sup> I competenti organi di controllo attuano in Svizzera i provvedimenti decisi dalla Commissione europea in base agli articoli 8 e 9 della direttiva UE relativa alle macchine[^29].[^30] I divieti o le limitazioni di immissione sul mercato o le revoche di macchine sono pubblicati nel Foglio federale.
 
 ###### Art. 6 Modifica del diritto vigente
 
@@ -98,7 +100,7 @@ Allegato 1
 
 # Equivalenze terminologiche e diritto applicabile
 
-1. Le espressioni qui appresso della direttiva UE relativa alle macchine[^29] e del regolamento UE sulla vigilanza del mercato[^30] hanno nella presente ordinanza gli equivalenti seguenti:
+1. Le espressioni qui appresso della direttiva UE relativa alle macchine[^31] e del regolamento UE sulla vigilanza del mercato[^32] hanno nella presente ordinanza gli equivalenti seguenti:
 
 - a. Espressioni italiane
 
@@ -168,7 +170,7 @@ Allegato 2
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…[^31]
+…[^33]
 
 [^1]: RS 930.11
 [^2]: RS 832.20
@@ -190,14 +192,16 @@ Le ordinanze qui appresso sono modificate come segue:
 [^18]: Si veda la nota a piè di pagina all’art. 1 cpv. 1.
 [^19]: Nuovo testo giusta il n. I dell’O del 17 feb. 2021, in vigore dal 16 lug. 2021 (RU 2021 131).
 [^20]: RS 946.512
-[^21]: Introdotto dal n. I dell’O del 17 feb. 2021, in vigore dal 16 lug. 2021 (RU 2021 131).
-[^22]: Si veda la nota a piè di pagina all’art. 1 cpv. 2bis.
-[^23]: Si veda la nota a piè di pagina all’art. 1 cpv. 1.
-[^24]: Nuovo testo giusta l’all. 4 n. II 8 dell’O del 19 mag. 2010 sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
-[^25]: RS 930.111
+[^21]: Regolamento (UE) 2023/1230 del Parlamento europeo e del Consiglio, del 14 giugno 2023, relativo alle macchine e che abroga la direttiva 2006/42/CE del Parlamento europeo e del Consiglio e la direttiva 73/361/CEE del Consiglio, versione della GU L 165 del 29.6.2023, pag. 1.
+[^22]: Introdotto dal n. I dell’O dell’8 nov. 2023, in vigore dal 20 gen. 2024 (RU 2023 663).
+[^23]: Introdotto dal n. I dell’O del 17 feb. 2021, in vigore dal 16 lug. 2021 (RU 2021 131).
+[^24]: Si veda la nota a piè di pagina all’art. 1 cpv. 2bis.
+[^25]: Si veda la nota a piè di pagina all’art. 1 cpv. 1.
 [^26]: Nuovo testo giusta l’all. 4 n. II 8 dell’O del 19 mag. 2010 sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
-[^27]: Si veda la nota a piè di pagina all’art. 1 cpv. 1.
-[^28]: Nuovo testo giusta il n. I dell’O del 17 feb. 2021, in vigore dal 16 lug. 2021 (RU 2021 131).
+[^27]: RS 930.111. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2010.
+[^28]: Nuovo testo giusta l’all. 4 n. II 8 dell’O del 19 mag. 2010 sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
 [^29]: Si veda la nota a piè di pagina all’art. 1 cpv. 1.
-[^30]: Si veda la nota a piè di pagina all’art. 1 cpv. 2bis.
-[^31]: Le mod. possono essere consultate alla RU 2008 1785.
+[^30]: Nuovo testo giusta il n. I dell’O del 17 feb. 2021, in vigore dal 16 lug. 2021 (RU 2021 131).
+[^31]: Si veda la nota a piè di pagina all’art. 1 cpv. 1.
+[^32]: Si veda la nota a piè di pagina all’art. 1 cpv. 2bis.
+[^33]: Le mod. possono essere consultate alla RU 2008 1785.
