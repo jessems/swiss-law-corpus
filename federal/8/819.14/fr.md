@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/263"
 title: "Ordonnance du 2 avril 2008 sur la sécurité des machines (Ordonnance sur les machines, OMach)"
 short: "OMach"
 lang: "fr"
-version: "2021-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/263/20210716/fr/xml/fedlex-data-admin-ch-eli-cc-2008-263-20210716-fr-xml-2.xml"
+version: "2024-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/263/20240120/fr/xml/fedlex-data-admin-ch-eli-cc-2008-263-20240120-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la sécurité des machines
 
 (Ordonnance sur les machines, OMach)
 
-du 2 avril 2008 (Etat le 16 juillet 2021)
+du 2 avril 2008 (État le 20 janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -64,21 +64,23 @@ Les organismes d’évaluation de la conformité doivent, chacun dans leur domai
 - b. être reconnus par la Suisse dans le cadre d’un accord international, ou
 - c. être habilités à un autre titre par le droit fédéral.
 
+<sup>1bis</sup> Les organismes d’évaluation de la conformité qui procèdent à des évaluations de la conformité selon le règlement (UE) 2023/1230[^22] (règlement UE sur les machines), doivent être accrédités selon l’ordonnance sur l’accréditation et la désignation et remplir les exigences fixées à l’art. 30 du règlement de l’UE sur les machines.[^23]
+
 <sup>2</sup> Si le certificat d’examen de type ou l’approbation d’un système d’assurance de la qualité est suspendu ou annulé ou soumis à des restrictions, ou encore si une intervention de l’autorité compétente peut se révéler nécessaire, l’organisme d’évaluation de la conformité en informe l’autorité fédérale compétente dans le domaine concerné.
 
-###### Art. 4a[^22] Obligations des opérateurs économiques
+###### Art. 4a[^24] Obligations des opérateurs économiques
 
-Les obligations incombant aux opérateurs économiques ci-dessous sont fixées dans les dispositions suivantes du règlement UE sur la surveillance du marché[^23], sous réserve de celles de la directive UE relative aux machines[^24]:
+Les obligations incombant aux opérateurs économiques ci-dessous sont fixées dans les dispositions suivantes du règlement UE sur la surveillance du marché[^25], sous réserve de celles de la directive UE relative aux machines[^26]:
 
 - a. fabricant: art. 5 de la directive UE relative aux machines et art. 4, par. 3 et 4, du règlement UE sur la surveillance du marché;
 - b. mandataire: art. 5 de la directive UE relative aux machines et art. 4, par. 3 et 4, et art. 5 du règlement UE sur la surveillance du marché;
 - c. importateur, distributeur et prestataire de services d’exécution des commandes: art. 4, par. 3 et 4, du règlement UE sur la surveillance du marché.
 
-###### Art. 5 Surveillance du marché[^25]
+###### Art. 5 Surveillance du marché[^27]
 
-<sup>1</sup> La surveillance du marché est régi par les art. 20 à 28 OSPro[^26].[^27]
+<sup>1</sup> La surveillance du marché est régi par les art. 19 à 29 OSPro[^28].[^29]
 
-<sup>2</sup> Les organes de contrôle compétents mettent en œuvre en Suisse les mesures prises par la Commission européenne sur la base de l’art. 8 ou de l’art. 9 de la directive UE relative aux machines[^28].[^29] Les interdictions de mise sur le marché de machines, ses limitations et les retraits de machines sont publiés dans la Feuille fédérale.
+<sup>2</sup> Les organes de contrôle compétents mettent en œuvre en Suisse les mesures prises par la Commission européenne sur la base de l’art. 8 ou de l’art. 9 de la directive UE relative aux machines[^30].[^31] Les interdictions de mise sur le marché de machines, ses limitations et les retraits de machines sont publiés dans la Feuille fédérale.
 
 ###### Art. 6 Modification du droit en vigueur
 
@@ -98,7 +100,7 @@ Annexe 1
 
 # Équivalences terminologiques et juridiques
 
-1. Les équivalences entre les expressions figurant dans la directive UE relative aux machines[^30] et le règlement UE sur la surveillance du marché[^31] et les expressions figurant dans la présente ordonnance sont les suivantes:
+1. Les équivalences entre les expressions figurant dans la directive UE relative aux machines[^32] et le règlement UE sur la surveillance du marché[^33] et les expressions figurant dans la présente ordonnance sont les suivantes:
 
 - a. Termes français
 
@@ -168,7 +170,7 @@ Annexe 2
 
 Les ordonnances ci-après sont modifiées comme suit:
 
-…[^32]
+…[^34]
 
 [^1]: RS 930.11
 [^2]: RS 832.20
@@ -191,14 +193,16 @@ Les ordonnances ci-après sont modifiées comme suit:
 [^19]: Cf. note de bas de page relative à l’art. 1, al. 1.
 [^20]: Nouvelle teneur selon le ch. I de l’O du 17 fév. 2021, en vigueur depuis le 16 juil. 2021 (RO 2021 131).
 [^21]: RS 946.512
-[^22]: Introduit par le ch. I de l’O du 17 fév. 2021, en vigueur depuis le 16 juil. 2021 (RO 2021 131).
-[^23]: Cf. note de bas de page relative à l’art. 1, al. 2bis.
-[^24]: Cf. note de bas de page relative à l’art. 1, al. 1.
-[^25]: Nouvelle teneur selon l’annexe 4 ch. II 8 de l’O du 19 mai 2010 sur la sécurité des produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2583).
-[^26]: RS 930.111
+[^22]: Règlement (UE) 2023/1230 du Parlement européen et du Conseil du 14 juin 2023 sur les machines, abrogeant la directive 2006/42/CE du Parlement européen et du Conseil et la directive 73/361/CEE du Conseil, version du JO L 165 du 29.6.2023, p. 1.
+[^23]: Introduit par le ch. I de l’O du 8 nov. 2023, en vigueur depuis le 20 janv. 2024 (RO 2023 663).
+[^24]: Introduit par le ch. I de l’O du 17 fév. 2021, en vigueur depuis le 16 juil. 2021 (RO 2021 131).
+[^25]: Cf. note de bas de page relative à l’art. 1, al. 2bis.
+[^26]: Cf. note de bas de page relative à l’art. 1, al. 1.
 [^27]: Nouvelle teneur selon l’annexe 4 ch. II 8 de l’O du 19 mai 2010 sur la sécurité des produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2583).
-[^28]: Cf. note de bas de page relative à l’art. 1, al. 1.
-[^29]: Nouvelle teneur selon le ch. I de l’O du 17 fév. 2021, en vigueur depuis le 16 juil. 2021 (RO 2021 131).
+[^28]: RS 930.111. Le renvoi a été adapté au 1er juil. 2010 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^29]: Nouvelle teneur selon l’annexe 4 ch. II 8 de l’O du 19 mai 2010 sur la sécurité des produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2583).
 [^30]: Cf. note de bas de page relative à l’art. 1, al. 1.
-[^31]: Cf. note de bas de page relative à l’art. 1, al. 2bis.
-[^32]: Les mod. peuvent être consultées au RO 2008 1785.
+[^31]: Nouvelle teneur selon le ch. I de l’O du 17 fév. 2021, en vigueur depuis le 16 juil. 2021 (RO 2021 131).
+[^32]: Cf. note de bas de page relative à l’art. 1, al. 1.
+[^33]: Cf. note de bas de page relative à l’art. 1, al. 2bis.
+[^34]: Les mod. peuvent être consultées au RO 2008 1785.
