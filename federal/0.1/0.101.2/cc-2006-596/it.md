@@ -4,8 +4,8 @@ sr: "0.101.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/596"
 title: "Regolamento della Corte europea dei diritti dell'uomo del 4 novembre 1998"
 lang: "it"
-version: "2023-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20231030/it/xml/fedlex-data-admin-ch-eli-cc-2006-596-20231030-it-xml-3.xml"
+version: "2024-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20240122/it/xml/fedlex-data-admin-ch-eli-cc-2006-596-20240122-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Traduzione
 
 Regolamento<br>della Corte europea dei diritti dell’uomo<sup>[^1]</sup>
 
-del 4 novembre 1998 (Stato 30 ottobre 2023)
+del 4 novembre 1998 (Stato 22 gennaio 2024)
 
 La Corte europea dei diritti dell’uomo,
 
@@ -342,9 +342,9 @@ Partecipano anche in qualità di giudici unici:
 
 <sup>5.</sup> In applicazione dell’articolo 24 paragrafo 2 della Convenzione, ogni giudice unico delibera con l’assistenza di un relatore non giudiziario.
 
-###### Art. 28 Impedimento, astensione o dispensa
+###### Art. 28 Impedimento e ricusazione
 
-<sup>1.</sup> Ogni giudice impedito a prendere parte alle sedute per le quali è convocato deve darne comunicazione, nel più breve tempo possibile, al presidente della Camera.
+<sup>1.</sup> Ogni giudice è tenuto a partecipare a tutti i casi assegnatigli, salvo che, per una delle ragioni di cui al paragrafo 2 del presente articolo, non possa partecipare all’esame del caso.
 
 <sup>2.</sup>
 
@@ -356,11 +356,11 @@ Nessun giudice può partecipare all’esame di un caso:
 - d) se ha espresso in pubblico, attraverso i media, per scritto, con azioni pubbliche o con ogni altro mezzo, opinioni che sono oggettivamente di natura tale da nuocere alla sua imparzialità;
 - e) se, per qualsiasi altra ragione, la sua indipendenza o la sua imparzialità possono legittimamente essere messe in dubbio.
 
-<sup>3.</sup> Qualora un giudice si astenga per una delle succitate ragioni, ne informa il presidente della Camera, il quale lo dispensa dal partecipare.
+<sup>3.</sup> Ogni giudice che per una delle ragioni di cui al paragrafo 2 del presente articolo ritenga di essere impedito a partecipare a un caso particolare per il quale è stato convocato deve, se si tratta di un caso assegnato a una composizione di Comitato o di Camera, darne comunicazione, nel più breve tempo possibile, al presidente della Sezione, che deciderà se occorre dispensarlo dal partecipare. In caso di dubbio da parte del giudice interessato o del presidente circa l’esistenza di una delle cause di astensione di cui al paragrafo 2 del presente articolo, decide la Camera. Essa sente il giudice interessato, poi delibera e vota in assenza di quest’ultimo. Ai fini delle deliberazioni e del voto in questione, l’interessato è sostituito dal primo giudice supplente della Camera. Lo stesso avviene se il giudice siede a titolo di ogni Parte contraente in virtù degli articoli 29 e 30 del presente regolamento.
 
-<sup>4.</sup> Se il giudice interessato o il presidente della Camera hanno dubbi circa l’esistenza di una delle cause d’astensione enumerate nel paragrafo 2 del presente articolo, decide la Camera. Essa sente il giudice interessato, poi delibera e vota in assenza di quest’ultimo. Ai fini delle deliberazioni e del voto in questione, l’interessato è sostituito dal primo giudice supplente della Camera. Lo stesso avviene se il giudice siede a titolo di una Parte contraente interessata conformemente agli articoli 29 e 30 del presente regolamento.
+<sup>4.</sup> Solo le Parti alla procedura possono, per una delle ragioni di cui al paragrafo 2 del presente articolo, chiedere la ricusazione di un giudice chiamato a partecipare al caso in questione. Ogni domanda di questo tipo deve essere debitamente motivata e presentata nel più breve tempo possibile, non appena il suo autore viene a conoscenza dell’esistenza di queste ragioni. La Camera decide in merito a tale domanda secondo la procedura di cui al paragrafo 3 del presente articolo. Le Parti sono informate dell’accettazione o del rifiuto della domanda.
 
-<sup>5.</sup> Le precedenti disposizioni si applicano parimenti ai giudici chiamati a sedere in una Camera o in un Comitato; in tal caso la notifica prevista ai paragrafi 1 e 3 è indirizzata al presidente della Sezione.
+<sup>5.</sup> Le precedenti disposizioni si applicano, *mutatis mutandis*, ai casi deferiti alla Grande Camera, e – sotto l’autorità del presidente della Corte – ai giudici chiamati a partecipare come giudici unici in virtù dell’articolo 27 della Convenzione o come giudice di turno in virtù dell’articolo 39 del presente regolamento.
 
 ###### Art. 29 Giudici ad hoc
 
@@ -615,7 +615,7 @@ Ogni ricorso depositato ai sensi dell’articolo 34 della Convenzione è present
 
 - a) il nome, la data di nascita, la nazionalità e l’indirizzo del ricorrente e, qualora il ricorrente sia una persona giuridica, la denominazione completa, la data di costituzione o di registrazione, il numero ufficiale di registrazione (ove presente) e l’indirizzo ufficiale della stessa;
 - b) se del caso, il nome e l’indirizzo, i numeri di telefono e di fax e l’indirizzo di posta elettronica del suo rappresentante;
-- c) se il ricorrente ha un rappresentante, la data e la firma originale del ricorrente nel riquadro del formulario di ricorso riservato alla delega; nello stesso riquadro deve essere apposta anche la firma originale del rappresentante da cui si evince che quest’ultimo ha accettato di agire in nome del ricorrente;
+- c) se il ricorrente ha un rappresentante, la data e la firma originale del ricorrente nel riquadro del formulario di ricorso riservato alla delega; nello stesso riquadro deve essere apposta anche la firma originale del rappresentante da cui si evince che quest’ultimo ha accettato di agire in nome del ricorrente; la Corte può accettare una copia delle firme o di altre deleghe valide nel diritto interno delle Parti contraenti se sono presentati motivi imperativi per l’inosservanza di tali obblighi e se il formulario di delega fornito dalla Corte, munito delle firme originali, è comunicato alla Corte entro un congruo termine;
 - d) la o le Parti contraenti contro le quali è introdotto il ricorso;
 - e) un’esposizione dei fatti concisa e leggibile;
 - f) un’esposizione concisa e leggibile della o delle pretese violazioni della Convenzione e le pertinenti argomentazioni; e
@@ -632,7 +632,7 @@ Ogni ricorso depositato ai sensi dell’articolo 34 della Convenzione è present
 
 3.2. I documenti a sostegno del ricorso devono essere indicati in ordine cronologico in un elenco, numerati progressivamente e chiaramente identificati.
 
-<sup>4.</sup> Il ricorrente che desidera conservare l’anonimato deve precisarlo ed esporre i motivi che giustificano una deroga alla normale regola della pubblicità del procedimento davanti alla Corte. Il presidente della Camera può autorizzare l’anonimato o decidere di accordarlo d’ufficio.
+<sup>4.</sup> Il ricorrente che desidera conservare l’anonimato deve precisarlo ed esporre i motivi che giustificano una deroga alla normale regola della pubblicità del procedimento davanti alla Corte. Quest’ultima può autorizzare l’anonimato o decidere di accordarlo d’ufficio.
 
 5.1. In caso di inosservanza degli obblighi previsti nei paragrafi 1–3 del presente articolo, il ricorso non è esaminato dalla Corte salvo che:
 
@@ -1273,8 +1273,8 @@ L’applicazione delle disposizioni relative al funzionamento interno della Cort
 
 Il presente regolamento entra in vigore il 1° novembre 1998.
 
-[^1]: Questa nuova versione comprende gli emendamenti elencati nella nota all’art. 117 (RU 2019 35, 2489, 4281; 2020 429; 2022 223; 2022 275; 2023 189, 716). Gli all. non sono pubblicati nella RU. I testi in francese possono essere consultati nel sito Internet della Corte: www.echr.coe.int
+[^1]: Questa nuova versione comprende gli emendamenti elencati nella nota all’art. 117 (RU 2019 35, 2489, 4281; 2020 429; 2022 223; 2022 275; 2023 189, 716; 2024 99). Gli all. non sono pubblicati nella RU. I testi in francese possono essere consultati nel sito Internet della Corte: www.echr.coe.int
 [^2]: RS 0.101
 [^3]: RS 0.101.06, 0.101.07, 0.101.09, 0.101.093
 [^4]: RS 0.192.110.36
-[^5]: Gli emendamenti adottati l’8 dic. 2000 sono entrati in vigore immediatamente. Gli emendamenti adottati il 17 giu. e l’8 lug. 2002 sono entrati in vigore il 1° ott. 2002. Gli emendamenti adottati il 7 lug. 2003 sono entrati in vigore il 1° nov. 2003. Gli emendamenti adottati il 13 dic. 2004 sono entrati in vigore il 1° mar. 2005. Gli emendamenti adottati il 4 lug. 2005 sono entrati in vigore il 3 ott. 2005. Gli emendamenti adottati il 7 nov. 2005 sono entrati in vigore il 1° dic. 2005. Gli emendamenti adottati il 29 mag. 2006 sono entrati in vigore il 1° lug. 2006. Gli emendamenti adottati il 14 mag. 2007 sono entrati in vigore il 1° lug. 2007. Gli emendamenti adottati l’11 dic. 2007, il 22 set. e il 1° dic. 2008 sono entrati in vigore il 1° gen. 2009. Gli emendamenti adottati il 29 giu. 2009 sono entrati in vigore il 1° lug. 2009. Gli emendamenti adottati il 16 nov. 2009 sono entrati in vigore il 1° dic. 2009. Gli emendamenti relativi al Prot. n. 14 della Conv., adottati il 13 nov. 2006 e il 14 mag. 2007, sono entrati in vigore il 1° giu. 2010. Gli emendamenti adottati il 21 feb. 2011 sono entrati in vigore il 1° apr. 2011. Gli emendamenti adottati il 16 gen. 2012 sono entrati in vigore il 1° feb. 2012. Gli emendamenti adottati il 20 feb. 2012 sono entrati in vigore il 1° mag. 2012. Gli emendamenti adottati il 2 apr. 2012 sono entrati in vigore il 1° set. 2012. Gli emendamenti adottati il 14 gen. e il 6 feb. 2013 sono entrati in vigore il 1° mag. 2013. Gli emendamenti adottati il 6 mag. 2013 sono entrati in vigore il 1° lug. 2013 e il 1° gen. 2014. Gli emendamenti adottati il 14 apr. e il 23 giu. 2014 sono entrati in vigore il 1° lug. 2014. Alcuni emendamenti adottati il 1° giu. 2015 sono entrati in vigore immediatamente. Gli emendamenti all’art. 47 adottati il 1° giu. e il 5 ott. 2015 sono entrati in vigore il 1° gen. 2016. Gli emendamenti all’art. 8 adottati il 19 set. 2016 sono entrati in vigore alla stessa data. Gli emendamenti adottati il 14 nov. 2016 sono entrati in vigore alla stessa data. Gli emendamenti all’art. 29 adottati il 16 apr. 2018 sono entrati in vigore alla stessa data. Gli emendamenti adottati il 19 set. 2016 sono entrati in vigore il 1° ago. 2018. L’emendamento all’art. 29 par. 1 adottato il 3 giu. 2019 è entrato in vigore alla stessa data. Gli emendamenti agli art. 27a e 52a adottati il 9 set. 2019 sono entrati in vigore alla stessa data. Gli emendamenti adottati il 4 nov. 2019 sono entrati in vigore il 1° gen. 2020. Gli emendamenti all’art. 8 adottati il 2 giu. 2021 sono entrati in vigore alla stessa data. Gli emendamenti agli art. 24, 93, 94 e 101 adottati l’11 ott. 2021 sono entrati in vigore il 18 ott. 2021. Gli emendamenti agli art. 36 e 44d adottati il 7 feb. 2022 sono entrati in vigore alla stessa data. L’emendamento all’art. 8 par. 5 adottato il 30 mag. 2022 è entrato in vigore alla stessa data. L’emendamento all’art. 44 par. 4 adottato il 3 giu. 2022 è entrato in vigore alla stessa data. L’emendamento all’art. 44 par. 2 e 3 b) adottato il 3 mar. 2023 è entrato in vigore alla stessa data. Gli emendamenti agli art. 7 e 7a adottati il 23 giu. 2023 sono entrati in vigore alla stessa data. Gli emendamenti agli art. 33 par. 1 e 44f adottati il 25 set. 2023 sono entrati in vigore il 30 ott. 2023.
+[^5]: Gli emendamenti adottati l’8 dic. 2000 sono entrati in vigore immediatamente. Gli emendamenti adottati il 17 giu. e l’8 lug. 2002 sono entrati in vigore il 1° ott. 2002. Gli emendamenti adottati il 7 lug. 2003 sono entrati in vigore il 1° nov. 2003. Gli emendamenti adottati il 13 dic. 2004 sono entrati in vigore il 1° mar. 2005. Gli emendamenti adottati il 4 lug. 2005 sono entrati in vigore il 3 ott. 2005. Gli emendamenti adottati il 7 nov. 2005 sono entrati in vigore il 1° dic. 2005. Gli emendamenti adottati il 29 mag. 2006 sono entrati in vigore il 1° lug. 2006. Gli emendamenti adottati il 14 mag. 2007 sono entrati in vigore il 1° lug. 2007. Gli emendamenti adottati l’11 dic. 2007, il 22 set. e il 1° dic. 2008 sono entrati in vigore il 1° gen. 2009. Gli emendamenti adottati il 29 giu. 2009 sono entrati in vigore il 1° lug. 2009. Gli emendamenti adottati il 16 nov. 2009 sono entrati in vigore il 1° dic. 2009. Gli emendamenti relativi al Prot. n. 14 della Conv., adottati il 13 nov. 2006 e il 14 mag. 2007, sono entrati in vigore il 1° giu. 2010. Gli emendamenti adottati il 21 feb. 2011 sono entrati in vigore il 1° apr. 2011. Gli emendamenti adottati il 16 gen. 2012 sono entrati in vigore il 1° feb. 2012. Gli emendamenti adottati il 20 feb. 2012 sono entrati in vigore il 1° mag. 2012. Gli emendamenti adottati il 2 apr. 2012 sono entrati in vigore il 1° set. 2012. Gli emendamenti adottati il 14 gen. e il 6 feb. 2013 sono entrati in vigore il 1° mag. 2013. Gli emendamenti adottati il 6 mag. 2013 sono entrati in vigore il 1° lug. 2013 e il 1° gen. 2014. Gli emendamenti adottati il 14 apr. e il 23 giu. 2014 sono entrati in vigore il 1° lug. 2014. Alcuni emendamenti adottati il 1° giu. 2015 sono entrati in vigore immediatamente. Gli emendamenti all’art. 47 adottati il 1° giu. e il 5 ott. 2015 sono entrati in vigore il 1° gen. 2016. Gli emendamenti all’art. 8 adottati il 19 set. 2016 sono entrati in vigore alla stessa data. Gli emendamenti adottati il 14 nov. 2016 sono entrati in vigore alla stessa data. Gli emendamenti all’art. 29 adottati il 16 apr. 2018 sono entrati in vigore alla stessa data. Gli emendamenti adottati il 19 set. 2016 sono entrati in vigore il 1° ago. 2018. L’emendamento all’art. 29 par. 1 adottato il 3 giu. 2019 è entrato in vigore alla stessa data. Gli emendamenti agli art. 27a e 52a adottati il 9 set. 2019 sono entrati in vigore alla stessa data. Gli emendamenti adottati il 4 nov. 2019 sono entrati in vigore il 1° gen. 2020. Gli emendamenti all’art. 8 adottati il 2 giu. 2021 sono entrati in vigore alla stessa data. Gli emendamenti agli art. 24, 93, 94 e 101 adottati l’11 ott. 2021 sono entrati in vigore il 18 ott. 2021. Gli emendamenti agli art. 36 e 44d adottati il 7 feb. 2022 sono entrati in vigore alla stessa data. L’emendamento all’art. 8 par. 5 adottato il 30 mag. 2022 è entrato in vigore alla stessa data. L’emendamento all’art. 44 par. 4 adottato il 3 giu. 2022 è entrato in vigore alla stessa data. L’emendamento all’art. 44 par. 2 e 3 b) adottato il 3 mar. 2023 è entrato in vigore alla stessa data. Gli emendamenti agli art. 7 e 7a adottati il 23 giu. 2023 sono entrati in vigore alla stessa data. Gli emendamenti agli art. 33 par. 1 e 44f adottati il 25 set. 2023 sono entrati in vigore il 30 ott. 2023. Gli emendamenti concernenti l’art. 28 adottati il 15 dic. 2023 e l’art. 47 adottati il 18 gen. 2024, sono entrati in vigore il 22 gen. 2024.
