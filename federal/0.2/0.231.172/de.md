@@ -4,8 +4,8 @@ sr: "0.231.172"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718"
 title: "Übereinkommen vom 29. Oktober 1971 zum Schutz der Hersteller von Tonträgern gegen die unerlaubte Vervielfältigung ihrer Tonträger"
 lang: "de"
-version: "2020-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718/20200506/de/xml/fedlex-data-admin-ch-eli-cc-1993-2718_2718_2718-20200506-de-xml-2.xml"
+version: "2024-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718/20240123/de/xml/fedlex-data-admin-ch-eli-cc-1993-2718_2718_2718-20240123-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 24. Juni 1993
 
 In Kraft getreten für die Schweiz am 30. September 1993
 
-(Stand am 6. Mai 2020)
+(Stand am 23. Januar 2024)
 
 Die Vertragsstaaten,
 
@@ -37,7 +37,7 @@ in dem Bestreben, bereits in Kraft befindliche internationale Verträge in keine
 
 ###### Art. 1
 
-Für die Zwecke dieses Übereinkommens versteht man unter
+Für die Zwecke dieses Übereinkommens versteht man unter:
 
 - a) «Tonträger» jede ausschliesslich auf den Ton beschränkte Festlegung der Töne einer Darbietung oder anderer Töne;
 - b) «Hersteller von Tonträgern» die natürliche oder juristische Person, die zum ersten Mal die Töne einer Darbietung oder andere Töne festlegt;
@@ -122,7 +122,9 @@ Vorbehalte zu diesem Übereinkommen sind nicht zulässig.
 
 <sup>(2)</sup> Amtliche Texte werden vom Generaldirektor der Weltorganisation für geistiges Eigentum nach Konsultierung der beteiligten Regierungen in arabischer, deutscher, italienischer, niederländischer und portugiesischer Sprache hergestellt.
 
-<sup>(3)</sup> Der Generalsekretär der Vereinten Nationen notifiziert dem Generaldirektor der Weltorganisation für geistiges Eigentum, dem Generaldirektor der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur sowie dem Generaldirektor des Internationalen Arbeitsamts
+<sup>(3)</sup>
+
+Der Generalsekretär der Vereinten Nationen notifiziert dem Generaldirektor der Weltorganisation für geistiges Eigentum, dem Generaldirektor der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur sowie dem Generaldirektor des Internationalen Arbeitsamts:
 
 - a) die Unterzeichnungen dieses Übereinkommens;
 - b) die Hinterlegung von Ratifikations‑, Annahme‑ oder Beitrittsurkunden;
@@ -140,7 +142,7 @@ Geschehen zu Genf am 29. Oktober 1971.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 6. Mai 2020
+Geltungsbereich am 23. Januar 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -205,6 +207,7 @@ Geltungsbereich am 6. Mai 2020
 | Peru | 7. Mai | 1985 B | 24. August | 1985 |
 | Rumänien | 1. Juli | 1998 B | 1. Oktober | 1998 |
 | Russland | 9. Dezember | 1994 B | 13. März | 1995 |
+| Saudi-Arabien | 4. April | 2023 B | 4. Juli | 2023 |
 | Schweden | 18. Januar | 1973 | 18. April | 1973 |
 | Schweiz | 24. Juni | 1993 | 30. September | 1993 |
 | Serbien | 10. März | 2003 | 10. Juni | 2003 |
@@ -231,7 +234,7 @@ Geltungsbereich am 6. Mai 2020
 | Montserrat | 4. Dezember | 1974 | 4. März | 1975 |
 | Vietnam | 6. April | 2005 B | 6. Juli | 2005 |
 | Zypern | 25. Juni | 1993 B | 30. September | 1993 |
-| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.<br>Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 4. März 1975 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 17. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/treaties/fr > Français > Trouver et découvrir > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Vom 4. März 1975 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 17. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 Bst. c des BB vom 4. Juni 1992 (AS 1993 2634).
 [^2]: SR 0.231.171

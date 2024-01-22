@@ -4,28 +4,22 @@ sr: "0.231.172"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718"
 title: "Convention du 29 octobre 1971 pour la protection des producteurs de phonogrammes contre la reproduction non autorisée de leurs phonogrammes"
 lang: "fr"
-version: "2020-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718/20200506/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2718_2718_2718-20200506-fr-xml-2.xml"
+version: "2024-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718/20240123/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2718_2718_2718-20240123-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.231.172
 
-RO **1993** 2718; FF **1989** III 465
+<sup></sup>RO **1993** 2718; FF **1989** III 465
 
 Texte original
 
 Convention<br>pour la protection des producteurs de phonogrammes contre la reproduction non autorisée de leurs phonogrammes
 
-Conclue à Genève le 29 octobre 1971
+Conclue à Genève le 29 octobre 1971<br>Approuvée par l’Assemblée fédérale le 4 juin 1992[^1]<br>Instrument de ratification déposé par la Suisse le 24 juin 1993<br>Entrée en vigueur pour la Suisse le 30 septembre 1993
 
-Approuvée par l’Assemblée fédérale le 4 juin 1992[^1]
-
-Instrument de ratification déposé par la Suisse le 24 juin 1993
-
-Entrée en vigueur pour la Suisse le 30 septembre 1993
-
-(Etat le 6 mai 2020)
+(État le 23 janvier 2024)
 
 Les États contractants,
 
@@ -144,12 +138,13 @@ Fait à Genève, ce vingt-neuf octobre 1971.
 
 (Suivent les signatures)
 
-Champ d’application le 6 mai 2020
+Champ d’application le 23 janvier 2024
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 26 mars | 2001 | 26 juin | 2001 |
 | Allemagne | 7 février | 1974 | 18 mai | 1974 |
+| Arabie saoudite | 4 avril | 2023 A | 4 juillet | 2023 |
 | Argentine | 19 mars | 1973 A | 30 juin | 1973 |
 | Arménie | 31 octobre | 2002 A | 31 janvier | 2003 |
 | Australie | 12 mars | 1974 A | 22 juin | 1974 |
@@ -163,7 +158,7 @@ Champ d’application le 6 mai 2020
 | Burkina Faso | 14 octobre | 1987 A | 30 janvier | 1988 |
 | Chili | 15 décembre | 1976 A | 24 mars | 1977 |
 | Chine | 5 janvier | 1993 A | 30 avril | 1993 |
-| [tab]Hong Kong <sup>a</sup> | 17 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Hong Kong <sup>a</sup> | 17 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
 | Chypre | 25 juin | 1993 A | 30 septembre | 1993 |
 | Colombie | 14 février | 1994 | 16 mai | 1994 |
 | Congo (Kinshasa) | 25 juillet | 1977 A | 29 novembre | 1977 |
@@ -214,12 +209,12 @@ Champ d’application le 6 mai 2020
 | République tchèque | 30 septembre | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 1<sup>er</sup> juillet | 1998 A | 1<sup>er</sup> octobre | 1998 |
 | Royaume-Uni | 5 décembre | 1972 | 18 avril | 1973 |
-| [tab]Bermudes | 4 décembre | 1974 | 4 mars | 1975 |
-| [tab]Gibraltar | 4 décembre | 1974 | 4 mars | 1975 |
-| [tab]Île de Man | 4 décembre | 1974 | 4 mars | 1975 |
-| [tab]Îles Cayman | 4 décembre | 1974 | 4 mars | 1975 |
-| [tab]Îles Vierges britanniques | 4 décembre | 1974 | 4 mars | 1975 |
-| [tab]Montserrat | 4 décembre | 1974 | 4 mars | 1975 |
+| Bermudes | 4 décembre | 1974 | 4 mars | 1975 |
+| Gibraltar | 4 décembre | 1974 | 4 mars | 1975 |
+| Île de Man | 4 décembre | 1974 | 4 mars | 1975 |
+| Îles Cayman | 4 décembre | 1974 | 4 mars | 1975 |
+| Îles Vierges britanniques | 4 décembre | 1974 | 4 mars | 1975 |
+| Montserrat | 4 décembre | 1974 | 4 mars | 1975 |
 | Russie | 9 décembre | 1994 A | 13 mars | 1995 |
 | Sainte-Lucie | 2 janvier | 2001 A | 2 avril | 2001 |
 | Saint-Siège | 4 avril | 1977 | 18 juillet | 1977 |
@@ -235,7 +230,7 @@ Champ d’application le 6 mai 2020
 | Uruguay | 6 octobre | 1982 | 18 janvier | 1983 |
 | Venezuela | 30 juillet | 1982 A | 18 novembre | 1982 |
 | Vietnam | 6 avril | 2005 A | 6 juillet | 2005 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 4 mars 1975 au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 17 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 4 mars 1975 au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 17 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 let. c de l’AF du 4 juin 1992 (RO 1993 2634).
 [^2]: RS 0.193.501
