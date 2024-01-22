@@ -4,8 +4,8 @@ sr: "0.814.294"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/888"
 title: "Convention internationale de 2001 du 23 mars 2001 sur la responsabilité civile pour les dommages dus à la pollution par les hydrocarbures de soute (avec annexe)"
 lang: "fr"
-version: "2021-11-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20211124/fr/xml/fedlex-data-admin-ch-eli-cc-2013-888-20211124-fr-xml-2.xml"
+version: "2024-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20240123/fr/xml/fedlex-data-admin-ch-eli-cc-2013-888-20240123-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 24 septembre 2013
 
 Entrée en vigueur pour la Suisse le 24 décembre 2013
 
-(Etat le 24 novembre 2021)
+(État le 23 janvier 2024)
 
 Les États parties à la présente Convention,
 
@@ -281,7 +281,7 @@ La présente Convention est établie en un seul exemplaire original en langues a
 
 Fait à Londres, ce vingt-trois mars deux mille un.
 
-(*Suivent les signatures*)
+(Suivent les signatures)
 
 Annexe
 
@@ -340,7 +340,7 @@ Notes explicatives:
 
 5. Dans la rubrique «Adresse de l’assureur (ou des assureurs) et/ou du garant (ou des garants)», il convient d’indiquer l’adresse de l’établissement principal de l’assureur (ou des assureurs) et/ou du garant (ou des garants). Si nécessaire, il convient d’indiquer le lieu de l’établissement auprès duquel l’assurance ou la garantie a été souscrite.
 
-Champ d’application le 24 novembre 2021
+Champ d’application le 23 janvier 2024
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -351,17 +351,17 @@ Champ d’application le 24 novembre 2021
 | Australie | 16 mars | 2009 | 16 juin | 2009 |
 | Autriche | 30 janvier | 2013 A | 30 avril | 2013 |
 | Azerbaïdjan | 22 juin | 2010 A | 22 septembre | 2010 |
-| Bahamas<sup>*</sup> | 30 janvier | 2008 A | 21 novembre | 2008 |
+| Bahamas* | 30 janvier | 2008 A | 21 novembre | 2008 |
 | Barbade | 15 octobre | 2009 A | 15 janvier | 2010 |
-| Bélarus | 5 septembre | 2019 A | 5 septembre | 2019 |
-| Belgique<sup>*</sup> | 11 septembre | 2009 A | 11 novembre | 2009 |
+| Bélarus | 5 septembre | 2019 A | 5 décembre | 2019 |
+| Belgique* | 11 août | 2009 A | 11 novembre | 2009 |
 | Belize | 22 août | 2011 A | 22 novembre | 2011 |
-| Bulgarie<sup>*</sup> | 6 juillet | 2007 A | 21 novembre | 2008 |
+| Bulgarie* | 6 juillet | 2007 A | 21 novembre | 2008 |
 | Canada | 2 octobre | 2009 A | 2 janvier | 2010 |
-| Chine<sup>*</sup> | 9 décembre | 2008 A | 9 mars | 2009 |
+| Chine* | 9 décembre | 2008 A | 9 mars | 2009 |
 | Hong Kong | 22 janvier | 2010 | 22 janvier | 2010 |
 | Macao | 9 mars | 2009 | 9 mars | 2009 |
-| Chypre | 10 janvier | 2005 | 21 novembre | 2008 |
+| Chypre | 10 janvier | 2005 A | 21 novembre | 2008 |
 | Comores | 1<sup>er</sup> février | 2018 A | 1<sup>er</sup> mai | 2018 |
 | Congo (Kinshasa) | 19 mai | 2014 A | 19 août | 2014 |
 | Corée (Nord) | 17 juillet | 2009 A | 17 octobre | 2009 |
@@ -371,10 +371,10 @@ Champ d’application le 24 novembre 2021
 | Danemark | 23 juillet | 2008 | 21 novembre | 2008 |
 | Îles Féroé | 9 janvier | 2019 | 9 janvier | 2019 |
 | Djibouti | 12 octobre | 2015 A | 12 janvier | 2016 |
-| Égypte<sup>*</sup> | 15 février | 2010 A | 15 mai | 2010 |
+| Égypte* | 15 février | 2010 A | 15 mai | 2010 |
 | Émirats arabes unis | 23 mars | 2021 | 23 juin | 2021 |
-| Espagne<sup>*</sup> | 10 décembre | 2003 | 21 novembre | 2008 |
-| Estonie<sup>*</sup> | 5 octobre | 2006 A | 21 novembre | 2008 |
+| Espagne* | 10 décembre | 2003 | 21 novembre | 2008 |
+| Estonie* | 5 octobre | 2006 A | 21 novembre | 2008 |
 | Éthiopie | 17 février | 2009 A | 17 mai | 2009 |
 | Fidji | 8 mars | 2016 A | 8 juin | 2016 |
 | Finlande | 18 novembre | 2008 | 18 février | 2009 |
@@ -382,15 +382,17 @@ Champ d’application le 24 novembre 2021
 | Gabon | 17 avril | 2019 A | 17 juillet | 2019 |
 | Géorgie | 13 septembre | 2018 A | 13 décembre | 2018 |
 | Grèce | 22 décembre | 2005 A | 21 novembre | 2008 |
-| Grenade | 26 juillet | 2018 | 26 octobre | 2018 |
+| Grenade | 26 juillet | 2018 A | 26 octobre | 2018 |
+| Guinée-Bissau | 12 mai | 2022 A | 12 août | 2022 |
 | Guyana | 20 février | 2019 A | 20 mai | 2019 |
+| Honduras | 15 février | 2022 A | 15 mai | 2022 |
 | Hongrie | 30 janvier | 2008 A | 21 novembre | 2008 |
-| Îles Cook | 21 août | 2008 A | 21 novembre | 2008 |
 | Îles Marshall | 9 mai | 2008 A | 21 novembre | 2008 |
 | Îles Salomon | 15 octobre | 2020 A | 15 janvier | 2021 |
 | Indonésie | 11 septembre | 2014 A | 11 décembre | 2014 |
 | Iran | 21 novembre | 2011 A | 21 février | 2012 |
-| Irlande<sup>*</sup> | 23 décembre | 2008 A | 23 mars | 2009 |
+| Iraq | 8 août | 2023 A | 8 novembre | 2023 |
+| Irlande* | 23 décembre | 2008 A | 23 mars | 2009 |
 | Italie | 18 novembre | 2010 | 18 février | 2011 |
 | Jamaïque | 2 mai | 2003 A | 21 novembre | 2008 |
 | Japon | 1<sup>er</sup> juillet | 2020 A | 1<sup>er</sup> octobre | 2020 |
@@ -401,10 +403,10 @@ Champ d’application le 24 novembre 2021
 | Liban | 5 avril | 2017 A | 5 juillet | 2017 |
 | Libéria | 21 août | 2008 A | 21 novembre | 2008 |
 | Lituanie | 14 septembre | 2007 A | 21 novembre | 2008 |
-| Luxembourg<sup>*</sup> | 21 novembre | 2005 A | 21 novembre | 2008 |
+| Luxembourg* | 21 novembre | 2005 A | 21 novembre | 2008 |
 | Madagascar | 11 juillet | 2017 A | 11 octobre | 2017 |
 | Malaisie | 21 novembre | 2008 A | 12 février | 2009 |
-| Malte<sup>*</sup> | 12 novembre | 2008 A | 12 février | 2009 |
+| Malte* | 12 novembre | 2008 A | 12 février | 2009 |
 | Maroc | 14 avril | 2010 | 14 juillet | 2010 |
 | Maurice | 17 juillet | 2013 A | 17 octobre | 2013 |
 | Mongolie | 28 septembre | 2011 A | 28 décembre | 2011 |
@@ -414,19 +416,20 @@ Champ d’application le 24 novembre 2021
 | Nauru | 23 mars | 2020 A | 23 juin | 2020 |
 | Nicaragua | 4 avril | 2014 A | 4 juillet | 2014 |
 | Nigéria | 1<sup>er</sup> octobre | 2010 A | 1<sup>er</sup> janvier | 2011 |
-| Nioué | 18 mai | 2012 A | 18 août | 2012 |
-| Norvège<sup>*</sup> | 25 mars | 2008 | 21 novembre | 2008 |
+| Norvège* | 25 mars | 2008 | 21 novembre | 2008 |
 | Nouvelle-Zélande <sup>a</sup> | 4 avril | 2014 A | 4 juillet | 2014 |
+| Îles Cook | 21 août | 2008 A | 21 novembre | 2008 |
+| Nioué | 18 mai | 2012 A | 18 août | 2012 |
 | Oman | 30 avril | 2020 A | 30 juillet | 2020 |
 | Palaos | 28 septembre | 2011 A | 28 décembre | 2011 |
 | Panama | 17 février | 2009 A | 17 mai | 2009 |
 | Pays-Bas | 23 décembre | 2010 A | 23 mars | 2011 |
 | Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 1<sup>er</sup> octobre | 2021 | 1<sup>er</sup> octobre | 2021 |
-| Pologne<sup>*</sup> | 15 décembre | 2006 A | 21 novembre | 2008 |
+| Pologne* | 15 décembre | 2006 A | 21 novembre | 2008 |
 | Portugal | 21 juillet | 2015 A | 21 octobre | 2015 |
 | République tchèque | 20 décembre | 2012 A | 20 mars | 2013 |
-| Roumanie<sup>*</sup> | 15 juin | 2009 A | 15 septembre | 2009 |
-| Royaume-Uni<sup>*</sup> | 29 juin | 2006 | 21 novembre | 2008 |
+| Roumanie* | 15 juin | 2009 A | 15 septembre | 2009 |
+| Royaume-Uni* | 29 juin | 2006 | 21 novembre | 2008 |
 | Bermudes | 16 janvier | 2009 | 16 janvier | 2009 |
 | Gibraltar | 28 novembre | 2009 | 28 novembre | 2009 |
 | Île de Man | 21 novembre | 2008 | 21 novembre | 2008 |
@@ -438,18 +441,19 @@ Champ d’application le 24 novembre 2021
 | Saint-Vincent-et-les Grenadines | 26 novembre | 2008 A | 26 février | 2009 |
 | Sainte-Lucie | 26 mai | 2016 A | 26 août | 2016 |
 | Samoa | 18 mai | 2004 A | 21 novembre | 2008 |
+| Sao Tomé-et-Principe | 15 août | 2022 A | 15 novembre | 2022 |
 | Serbie | 8 juillet | 2010 A | 8 octobre | 2010 |
 | Seychelles | 23 août | 2019 A | 23 novembre | 2019 |
 | Sierra Leone | 21 novembre | 2007 A | 21 novembre | 2008 |
-| Singapour<sup>*</sup> | 31 mars | 2006 A | 21 novembre | 2008 |
+| Singapour* | 31 mars | 2006 A | 21 novembre | 2008 |
 | Slovaquie | 1<sup>er</sup> mai | 2013 A | 1<sup>er</sup> août | 2013 |
 | Slovénie | 20 mai | 2004 A | 21 novembre | 2008 |
-| Suède<sup>*</sup> | 3 juin | 2013 | 3 septembre | 2013 |
+| Suède* | 3 juin | 2013 | 3 septembre | 2013 |
 | Suisse | 24 septembre | 2013 A | 24 décembre | 2013 |
-| Syrie<sup>*</sup> | 24 avril | 2009 A | 24 juillet | 2009 |
+| Syrie* | 24 avril | 2009 A | 24 juillet | 2009 |
 | Togo | 23 avril | 2012 A | 23 juillet | 2012 |
 | Tonga | 18 septembre | 2003 A | 21 novembre | 2008 |
-| Tunisie<sup>*</sup> | 5 septembre | 2011 A | 5 décembre | 2011 |
+| Tunisie* | 5 septembre | 2011 A | 5 décembre | 2011 |
 | Turquie | 12 septembre | 2013 A | 12 décembre | 2013 |
 | Tuvalu | 12 janvier | 2009 A | 12 avril | 2009 |
 | Vanuatu | 20 août | 2008 A | 21 novembre | 2008 |
