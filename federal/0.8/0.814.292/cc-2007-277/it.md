@@ -4,14 +4,14 @@ sr: "0.814.292"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/277"
 title: "Convenzione internazionale del 1992 del 27 novembre 1992 sull'istituzione di un Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento da idrocarburi (Convenzione del 1992 sull'istituzione del Fondo)"
 lang: "it"
-version: "2020-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20200609/it/xml/fedlex-data-admin-ch-eli-cc-2007-277-20200609-it-xml-2.xml"
+version: "2024-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20240123/it/xml/fedlex-data-admin-ch-eli-cc-2007-277-20240123-it-xml-2.xml"
 format: "akn"
 ---
 
 0.814.292
 
-RU **2007** 1913; FF **1995** IV 229
+<sup></sup>RU **2007** 1913; FF **1995** IV 229
 
 Traduzione
 
@@ -19,15 +19,9 @@ Convenzione internazionale del 1992 <br>sull’istituzione di un Fondo internazi
 
 (Convenzione del 1992 sull’istituzione del Fondo)
 
-Conclusa il 27 novembre 1992 a Londra
+Conclusa il 27 novembre 1992 a Londra<br>Approvata dall’Assemblea federale l’11 dicembre 1995[^1]<br>Ratificata dalla Svizzera con strumento depositato il 10 ottobre 2005<br>Entrata in vigore per la Svizzera il 10 ottobre 2006
 
-Approvata dall’Assemblea federale l’11 dicembre 1995[^1]
-
-Ratificata dalla Svizzera con strumento depositato il 10 ottobre 2005
-
-Entrata in vigore per la Svizzera il 10 ottobre 2006
-
-(Stato 9 giugno 2020)
+(Stato 23 gennaio 2024)
 
 # Disposizioni generali
 
@@ -405,9 +399,9 @@ Le clausole finali della presente Convenzione sono gli articoli 28–39 del Prot
 
 (Seguono le firme)
 
-Campo d’applicazione il 9 giugno 2020
+Campo d’applicazione il 23 gennaio 2024
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 30 giugno | 2005 A | 30 giugno | 2006 |
 | Algeria | 11 giugno | 1998 A | 11 giugno | 1999 |
@@ -417,10 +411,10 @@ Campo d’applicazione il 9 giugno 2020
 | Australia | 9 ottobre | 1995 A | 9 ottobre | 1996 |
 | Bahamas | 1° aprile | 1997 A | 1° aprile | 1998 |
 | Bahrein | 3 maggio | 1996 A | 3 maggio | 1997 |
-| Barbados | 7 febbraio | 1998 A | 7 febbraio | 1999 |
+| Barbados | 7 luglio | 1998 A | 7 luglio | 1999 |
 | Belgio | 6 ottobre | 1998 A | 6 ottobre | 1999 |
 | Belize | 27 novembre | 1998 A | 27 novembre | 1999 |
-| Benin | 5 febbraio | 2010 | 5 febbraio | 2011 |
+| Benin | 5 febbraio | 2010 A | 5 febbraio | 2011 |
 | Brunei | 31 gennaio | 2002 A | 31 gennaio | 2003 |
 | Bulgaria | 18 novembre | 2005 A | 18 novembre | 2006 |
 | Cambogia | 8 giugno | 2001 A | 8 giugno | 2002 |
@@ -434,14 +428,15 @@ Campo d’applicazione il 9 giugno 2020
 | Comore | 5 gennaio | 2000 A | 5 gennaio | 2001 |
 | Congo (Brazzaville) | 7 agosto | 2002 A | 7 agosto | 2003 |
 | Corea (Sud)* | 7 marzo | 1997 A | 16 maggio | 1998 |
-| Costa d’Avorio | 8 luglio | 2013 | 8 luglio | 2014 |
+| Costa d’Avorio | 8 luglio | 2013 A | 8 luglio | 2014 |
+| Costa Rica | 19 maggio | 2021 A | 19 maggio | 2022 |
 | Croazia | 12 gennaio | 1998 A | 12 gennaio | 1999 |
 | Danimarca | 30 maggio | 1995 | 30 maggio | 1996 |
 | Dominica | 31 agosto | 2001 A | 31 agosto | 2002 |
 | Dominicana, Repubblica | 24 giugno | 1999 A | 24 giugno | 2000 |
 | Ecuador | 11 dicembre | 2007 A | 11 dicembre | 2008 |
 | Emirati Arabi Uniti | 19 novembre | 1997 A | 19 novembre | 1998 |
-| Estonia | 8 agosto | 2004 A | 8 agosto | 2005 |
+| Estonia | 6 agosto | 2004 A | 6 agosto | 2005 |
 | Figi | 30 novembre | 1999 A | 30 novembre | 2000 |
 | Filippine | 7 luglio | 1997 A | 7 luglio | 1998 |
 | Finlandia | 24 novembre | 1995 | 24 novembre | 1996 |
@@ -451,18 +446,18 @@ Campo d’applicazione il 9 giugno 2020
 | Georgia | 18 aprile | 2000 A | 18 aprile | 2001 |
 | Germania* | 29 settembre | 1994 | 30 maggio | 1996 |
 | Ghana | 3 febbraio | 2003 A | 3 febbraio | 2004 |
-| Giamaica | 24 giugno | 1997 A | 24 giugno | 1997 |
+| Giamaica | 24 giugno | 1997 A | 24 giugno | 1998 |
 | Giappone | 24 agosto | 1994 A | 30 maggio | 1996 |
 | Gibuti | 8 gennaio | 2001 A | 8 gennaio | 2002 |
 | Grecia | 9 ottobre | 1995 | 9 ottobre | 1996 |
 | Grenada | 7 gennaio | 1998 A | 7 gennaio | 1999 |
 | Guinea | 2 ottobre | 2002 A | 2 ottobre | 2003 |
+| Guinea-Bissau | 12 maggio | 2022 A | 12 maggio | 2023 |
 | Guyana | 20 febbraio | 2019 A | 20 febbraio | 2020 |
 | India | 21 giugno | 2000 A | 21 giugno | 2001 |
 | Iran | 5 novembre | 2008 A | 5 novembre | 2009 |
 | Irlanda* | 15 maggio | 1997 A | 16 maggio | 1998 |
 | Islanda | 13 novembre | 1998 A | 13 novembre | 1999 |
-| Isole Cook | 12 marzo | 2007 A | 12 marzo | 2008 |
 | Isole Marshall | 16 ottobre | 1995 A | 16 ottobre | 1996 |
 | Israele | 21 ottobre | 2004 A | 21 ottobre | 2005 |
 | Italia | 16 settembre | 1999 A | 16 settembre | 2000 |
@@ -477,7 +472,7 @@ Campo d’applicazione il 9 giugno 2020
 | Maldive | 20 maggio | 2005 A | 20 maggio | 2006 |
 | Malta | 6 gennaio | 2000 A | 6 gennaio | 2001 |
 | Marocco | 22 agosto | 2000 | 22 agosto | 2001 |
-| Mauritania | 4 maggio | 2012 A | 4 maggio | 2012 |
+| Mauritania | 4 maggio | 2012 A | 4 maggio | 2013 |
 | Maurizio* | 6 dicembre | 1999 A | 6 dicembre | 2000 |
 | Messico | 13 maggio | 1994 A | 30 maggio | 1996 |
 | Monaco | 8 novembre | 1996 | 8 novembre | 1997 |
@@ -487,9 +482,10 @@ Campo d’applicazione il 9 giugno 2020
 | Nauru | 23 marzo | 2020 A | 23 marzo | 2021 |
 | Nicaragua | 4 aprile | 2014 A | 4 aprile | 2015 |
 | Nigeria | 24 maggio | 2002 A | 24 maggio | 2003 |
-| Niue | 27 giugno | 2012 A | 27 giugno | 2013 |
 | Norvegia | 3 aprile | 1995 | 30 maggio | 1996 |
 | Nuova Zelanda* | 25 giugno | 1998 A | 25 giugno | 1999 |
+| Cook, Isole | 12 marzo | 2007 A | 12 marzo | 2008 |
+| Niue | 27 giugno | 2012 A | 27 giugno | 2013 |
 | Oman | 8 luglio | 1994 A | 30 maggio | 1996 |
 | Paesi Bassi | 15 novembre | 1996 A | 15 novembre | 1997 |
 | Aruba | 12 aprile | 2006 | 12 aprile | 2006 |
@@ -524,8 +520,9 @@ Campo d’applicazione il 9 giugno 2020
 | Saint Lucia | 20 maggio | 2004 A | 20 maggio | 2005 |
 | Saint Vincent e Grenadine | 9 ottobre | 2001 A | 9 ottobre | 2002 |
 | Samoa | 1° febbraio | 2002 A | 1° febbraio | 2003 |
+| San Marino | 19 aprile | 2021 A | 19 aprile | 2022 |
 | Seicelle | 23 luglio | 1999 A | 23 luglio | 2000 |
-| Senegal | 2 agosto | 2011 | 2 agosto | 2012 |
+| Senegal | 2 agosto | 2011 A | 2 agosto | 2012 |
 | Serbia | 25 maggio | 2011 A | 25 maggio | 2012 |
 | Sierra Leone | 4 giugno | 2001 A | 4 giugno | 2002 |
 | Singapore | 31 dicembre | 1997 A | 31 dicembre | 1998 |
