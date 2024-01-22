@@ -4,8 +4,8 @@ sr: "0.814.294"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/888"
 title: "Internationales Übereinkommen von 2001 vom 23. März 2001 über die zivilrechtliche Haftung für Bunkerölverschmutzungsschäden (mit Anhang)"
 lang: "de"
-version: "2021-11-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20211124/de/xml/fedlex-data-admin-ch-eli-cc-2013-888-20211124-de-xml-2.xml"
+version: "2024-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20240123/de/xml/fedlex-data-admin-ch-eli-cc-2013-888-20240123-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen von 2001 <br>über die zivilrechtliche Haftung <b
 
 Abgeschlossen in London am 23. März 2001 <br>Von der Bundesversammlung genehmigt am 22. März 2013[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 24. September 2013 <br>Für die Schweiz in Kraft getreten am 24. Dezember 2013
 
-(Stand am 24. November 2021)
+(Stand am 23. Januar 2024)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -334,7 +334,7 @@ Erläuterungen
 
 5. Die Eintragung «Anschrift» des (der) Versicherers (Versicherer) und/oder Sicherheitsgebers (Sicherheitsgeber) hat die Anschrift des Hauptgeschäftssitzes des (der) Versicherers (Versicherer) und/oder Sicherheitsgebers (Sicherheitsgeber) zu enthalten. Gegebenenfalls ist der Geschäftssitz anzugeben, an dem die Versicherung oder sonstige Sicherheit abgeschlossen wurde.
 
-Geltungsbereich am 24. November 2021
+Geltungsbereich am 23. Januar 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -346,14 +346,13 @@ Geltungsbereich am 24. November 2021
 | Australien | 16. März | 2009 | 16. Juni | 2009 |
 | Bahamas<sup>*</sup> | 30. Januar | 2008 B | 21. November | 2008 |
 | Barbados | 15. Oktober | 2009 B | 15. Januar | 2010 |
-| Belarus | 5. September | 2019 B | 5. September | 2019 |
-| Belgien<sup>*</sup> | 11. September | 2009 B | 11. November | 2009 |
+| Belarus | 5. September | 2019 B | 5. Dezember | 2019 |
+| Belgien* | 11. August | 2009 B | 11. November | 2009 |
 | Belize | 22. August | 2011 B | 22. November | 2011 |
 | Bulgarien<sup>*</sup> | 6. Juli | 2007 B | 21. November | 2008 |
 | China<sup>*</sup> | 9. Dezember | 2008 B | 9. März | 2009 |
 | Hongkong | 22. Januar | 2010 | 22. Januar | 2010 |
 | Macau | 9. März | 2009 | 9. März | 2009 |
-| Cook-Inseln | 21. August | 2008 B | 21. November | 2008 |
 | Côte d’Ivoire | 8. Juli | 2013 B | 8. Oktober | 2013 |
 | Deutschland | 24. April | 2007 | 21. November | 2008 |
 | Dänemark | 23. Juli | 2008 | 21. November | 2008 |
@@ -365,10 +364,13 @@ Geltungsbereich am 24. November 2021
 | Frankreich | 19. Oktober | 2010 B | 19. Januar | 2011 |
 | Gabun | 17. April | 2019 B | 17. Juli | 2019 |
 | Georgien | 13. September | 2018 B | 13. Dezember | 2018 |
-| Grenada | 26. Juli | 2018 | 26. Oktober | 2018 |
+| Grenada | 26. Juli | 2018 B | 26. Oktober | 2018 |
 | Griechenland | 22. Dezember | 2005 B | 21. November | 2008 |
+| Guinea-Bissau | 12. Mai | 2022 B | 12. August | 2022 |
 | Guyana | 20. Februar | 2019 B | 20. Mai | 2019 |
+| Honduras | 15. Februar | 2022 B | 15. Mai | 2022 |
 | Indonesien | 11. September | 2014 B | 11. Dezember | 2014 |
+| Irak | 8. August | 2023 B | 8. November | 2023 |
 | Iran | 21. November | 2011 B | 21. Februar | 2012 |
 | Irland<sup>*</sup> | 23. Dezember | 2008 B | 23. März | 2009 |
 | Italien | 18. November | 2010 | 18. Februar | 2011 |
@@ -400,11 +402,12 @@ Geltungsbereich am 24. November 2021
 | Namibia | 15. Juli | 2020 B | 15. Oktober | 2020 |
 | Nauru | 23. März | 2020 B | 23. Juni | 2020 |
 | Neuseeland <sup>a</sup> | 4. April | 2014 B | 4. Juli | 2014 |
+| Cook-Inseln | 21. August | 2008 B | 21. November | 2008 |
+| Niue | 18. Mai | 2012 B | 18. August | 2012 |
 | Nicaragua | 4. April | 2014 B | 4. Juli | 2014 |
 | Niederlande | 23. Dezember | 2010 B | 23. März | 2011 |
-| Karibische Gebiete (Bonaire, <br>Sint Eustatius und Saba) | 01. Oktober | 2021 | 01. Oktober | 2021 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 01. Oktober | 2021 | 01. Oktober | 2021 |
 | Nigeria | 1. Oktober | 2010 B | 1. Januar | 2011 |
-| Niue | 18. Mai | 2012 B | 18. August | 2012 |
 | Norwegen<sup>*</sup> | 25. März | 2008 | 21. November | 2008 |
 | Oman | 30. April | 2020 B | 30. Juli | 2020 |
 | Österreich | 30. Januar | 2013 B | 30. April | 2013 |
@@ -417,6 +420,7 @@ Geltungsbereich am 24. November 2021
 | Salomoninseln | 15. Oktober | 2020 B | 15. Januar | 2021 |
 | Samoa | 18. Mai | 2004 B | 21. November | 2008 |
 | San Marino | 19. April | 2021 B | 19. Juli | 2021 |
+| São Tomé und Príncipe | 15. August | 2022 B | 15. November | 2022 |
 | Saudi-Arabien | 29. Oktober | 2018 B | 29. Januar | 2019 |
 | Schweden<sup>*</sup> | 3. Juni | 2013 | 3. September | 2013 |
 | Schweiz | 24. September | 2013 B | 24. Dezember | 2013 |
@@ -447,7 +451,7 @@ Geltungsbereich am 24. November 2021
 | Insel Man | 21. November | 2008 | 21. November | 2008 |
 | Kaimaninseln | 12. Januar | 2011 | 12. Januar | 2011 |
 | Vietnam | 18. Juni | 2010 B | 18. September | 2010 |
-| Zypern | 10. Januar | 2005 | 21. November | 2008 |
+| Zypern | 10. Januar | 2005 B | 21. November | 2008 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
 | Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für <br>Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
