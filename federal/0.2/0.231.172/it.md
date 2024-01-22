@@ -4,8 +4,8 @@ sr: "0.231.172"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718"
 title: "Convenzione del 29 ottobre 1971 per la protezione dei produttori di fonogrammi contro la riproduzione non autorizzata dei loro fonogrammi"
 lang: "it"
-version: "2020-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718/20200506/it/xml/fedlex-data-admin-ch-eli-cc-1993-2718_2718_2718-20200506-it-xml-2.xml"
+version: "2024-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718/20240123/it/xml/fedlex-data-admin-ch-eli-cc-1993-2718_2718_2718-20240123-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,13 @@ format: "akn"
 
 RU **1993** 2718; FF **1989** III 413
 
-Testo ufficiale italiano
+Testo ufficiale italiano giusta articolo 13 capoverso 2
 
 Convenzione <br>per la protezione dei produttori di fonogrammi <br>contro la riproduzione non autorizzata <br>dei loro fonogrammi
 
-Conclusa a Ginevra il 29 ottobre 1971
+Conclusa a Ginevra il 29 ottobre 1971<br>Approvata dall’Assemblea federale il 4 giugno 1992[^1]<br>Ratificata dalla Svizzera con strumento depositato il 24 giugno 1993<br>Entrata in vigore per la Svizzera il 30 settembre 1993
 
-Approvata dall’Assemblea federale il 4 giugno 1992[^1]
-
-Ratificata dalla Svizzera con strumento depositato il 24 giugno 1993
-
-Entrata in vigore per la Svizzera il 30 settembre 1993
-
-(Stato 6 maggio 2020)
+(Stato 23 gennaio 2024)
 
 Gli Stati contraenti,
 
@@ -146,11 +140,12 @@ Fatto a Ginevra il 29 ottobre 197 l.
 
 (Seguono le firme)
 
-Campo d’applicazione il 6 maggio 2020
+Campo d’applicazione il 23 gennaio 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 26 marzo | 2001 | 26 giugno | 2001 |
+| Arabia Saudita | 4 aprile | 2023 A | 4 luglio | 2023 |
 | Argentina | 19 marzo | 1973 A | 30 giugno | 1973 |
 | Armenia | 31 ottobre | 2002 A | 31 gennaio | 2003 |
 | Australia | 12 marzo | 1974 A | 22 giugno | 1974 |
@@ -237,7 +232,7 @@ Campo d’applicazione il 6 maggio 2020
 | Uzbekistan | 25 gennaio | 2019 A | 25 aprile | 2019 |
 | Venezuela | 30 luglio | 1982 A | 18 novembre | 1982 |
 | Vietnam | 6 aprile | 2005 A | 6 luglio | 2005 |
-| * Riserve e dichiarazioni.Le riserve, dichiarazioni, non sono pubblicate nella RU Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.<sup>a</sup> Dal 4 mar. 1975 al 30 giu. 1997 la Conv. è stata applicata a Hong Kong sulla base di una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è divenuta una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 17 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>b</sup> Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve, dichiarazioni, non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 4 mar. 1975 al 30 giu. 1997 la Conv. è stata applicata a Hong Kong sulla base di una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è divenuta una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 17 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>b</sup> Per il Regno in Europa. |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 lett. c del DF del 4 giu. 1992 (RU 1993 2634).
 [^2]: RS 0.193.501
