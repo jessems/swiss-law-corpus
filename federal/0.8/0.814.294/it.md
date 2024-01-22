@@ -4,28 +4,22 @@ sr: "0.814.294"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/888"
 title: "Convenzione internazionale del 2001 del 23 marzo 2001 sulla responsabilità civile per i danni derivanti dall'inquinamento determinato dal carburante delle navi (con all.)"
 lang: "it"
-version: "2021-11-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20211124/it/xml/fedlex-data-admin-ch-eli-cc-2013-888-20211124-it-xml-2.xml"
+version: "2024-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20240123/it/xml/fedlex-data-admin-ch-eli-cc-2013-888-20240123-it-xml-2.xml"
 format: "akn"
 ---
 
 0.814.294
 
-RU **2013** 5527; FF **2012** 7595
+<sup></sup>RU **2013** 5527; FF **2012** 7595
 
 Traduzione
 
 Convenzione internazionale del 2001 <br>sulla responsabilità civile per i danni derivanti dall’inquinamento determinato dal carburante delle navi
 
-Conclusa a Londra il 23 marzo 2001
+Conclusa a Londra il 23 marzo 2001<br>Approvata dall’Assemblea federale il 22 marzo 2013[^1]<br>Strumento di adesione depositato dalla Svizzera il 24 settembre 2013<br>Entrata in vigore per la Svizzera il 24 dicembre 2013
 
-Approvata dall’Assemblea federale il 22 marzo 2013[^1]
-
-Strumento di adesione depositato dalla Svizzera il 24 settembre 2013
-
-Entrata in vigore per la Svizzera il 24 dicembre 2013
-
-(Stato 24 novembre 2021)
+(Stato 23 gennaio 2024)
 
 Gli Stati contraenti della presente Convenzione,
 
@@ -340,7 +334,7 @@ Note esplicative
 
 5. La voce «nome e indirizzo dell’assicuratore (o degli assicuratori) e/o del garante (o dei garanti)» deve contenere l’indirizzo della sede principale dell’assicuratore (o degli assicuratori) e/o del garante (o dei garanti). Se necessario, andrà indicato il luogo della sede presso cui l’assicurazione o la garanzia sono state sottoscritte.
 
-Campo d’applicazione il 24 novembre 2021
+Campo d’applicazione il 23 gennaio 2024
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -352,19 +346,18 @@ Campo d’applicazione il 24 novembre 2021
 | Azerbaigian | 22 giugno | 2010 A | 22 settembre | 2010 |
 | Bahama<sup>*</sup> | 30 gennaio | 2008 A | 21 novembre | 2008 |
 | Barbados | 15 ottobre | 2009 A | 15 gennaio | 2010 |
-| Belarus | 5 settembre | 2019 A | 5 settembre | 2019 |
-| Belgio<sup>*</sup> | 11 settembre | 2009 A | 11 novembre | 2009 |
+| Belgio<sup>*</sup> | 11 agosto | 2009 A | 11 novembre | 2009 |
 | Belize | 22 agosto | 2011 A | 22 novembre | 2011 |
+| Bielorussia | 5 settembre | 2019 A | 5 dicembre | 2019 |
 | Bulgaria<sup>*</sup> | 6 luglio | 2007 A | 21 novembre | 2008 |
 | Canada | 2 ottobre | 2009 A | 2 gennaio | 2010 |
 | Ceca, Repubblica | 20 dicembre | 2012 A | 20 marzo | 2013 |
 | Cina<sup>*</sup> | 9 dicembre | 2008 A | 9 marzo | 2009 |
 | Hong Kong | 22 gennaio | 2010 | 22 gennaio | 2010 |
 | Macao | 9 marzo | 2009 | 9 marzo | 2009 |
-| Cipro | 10 gennaio | 2005 | 21 novembre | 2008 |
+| Cipro | 10 gennaio | 2005 A | 21 novembre | 2008 |
 | Comore | 1° febbraio | 2018 A | 1° maggio | 2018 |
 | Congo (Kinshasa) | 19 maggio | 2014 A | 19 agosto | 2014 |
-| Cook, Isole | 21 agosto | 2008 A | 21 novembre | 2008 |
 | Corea del Nord | 17 luglio | 2009 A | 17 ottobre | 2009 |
 | Corea del Sud | 28 agosto | 2009 A | 28 novembre | 2009 |
 | Costa d’Avorio | 8 luglio | 2013 A | 8 ottobre | 2013 |
@@ -386,10 +379,13 @@ Campo d’applicazione il 24 novembre 2021
 | Gibuti | 12 ottobre | 2015 A | 12 gennaio | 2016 |
 | Giordania | 24 marzo | 2010 A | 24 giugno | 2010 |
 | Grecia | 22 dicembre | 2005 A | 21 novembre | 2008 |
-| Grenada | 26 luglio | 2018 | 26 ottobre | 2018 |
+| Grenada | 26 luglio | 2018 A | 26 ottobre | 2018 |
+| Guinea-Bissau | 12 maggio | 2022 A | 12 agosto | 2022 |
 | Guyana | 20 febbraio | 2019 A | 20 maggio | 2019 |
+| Honduras | 15 febbraio | 2022 A | 15 maggio | 2022 |
 | Indonesia | 11 settembre | 2014 A | 11 dicembre | 2014 |
 | Iran | 21 novembre | 2011 A | 21 febbraio | 2012 |
+| Iraq | 8 agosto | 2023 A | 8 novembre | 2023 |
 | Irlanda<sup>*</sup> | 23 dicembre | 2008 A | 23 marzo | 2009 |
 | Isole Salomone | 15 ottobre | 2020 A | 15 gennaio | 2021 |
 | Italia | 18 novembre | 2010 | 18 febbraio | 2011 |
@@ -413,9 +409,10 @@ Campo d’applicazione il 24 novembre 2021
 | Nauru | 23 marzo | 2020 A | 23 giugno | 2020 |
 | Nicaragua | 4 aprile | 2014 A | 4 luglio | 2014 |
 | Nigeria | 1° ottobre | 2010 A | 1° gennaio | 2011 |
-| Niue | 18 maggio | 2012 A | 18 agosto | 2012 |
 | Norvegia<sup>*</sup> | 25 marzo | 2008 | 21 novembre | 2008 |
 | Nuova Zelanda <sup>a</sup> | 4 aprile | 2014 A | 4 luglio | 2014 |
+| Cook, Isole | 21 agosto | 2008 A | 21 novembre | 2008 |
+| Niue | 18 maggio | 2012 A | 18 agosto | 2012 |
 | Oman | 30 aprile | 2020 A | 30 luglio | 2020 |
 | Paesi Bassi | 23 dicembre | 2010 A | 23 marzo | 2011 |
 | Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 1° ottobre | 2021 | 1° ottobre | 2021 |
@@ -436,6 +433,7 @@ Campo d’applicazione il 24 novembre 2021
 | Samoa | 18 maggio | 2004 A | 21 novembre | 2008 |
 | San Marino | 19 aprile | 2021 A | 19 luglio | 2021 |
 | Santa Lucia | 26 maggio | 2016 A | 26 agosto | 2016 |
+| São Tomé e Príncipe | 15 agosto | 2022 A | 15 novembre | 2022 |
 | Seicelle | 23 agosto | 2019 A | 23 novembre | 2019 |
 | Serbia | 8 luglio | 2010 A | 8 ottobre | 2010 |
 | Sierra Leone | 21 novembre | 2007 A | 21 novembre | 2008 |
@@ -454,7 +452,7 @@ Campo d’applicazione il 24 novembre 2021
 | Ungheria | 30 gennaio | 2008 A | 21 novembre | 2008 |
 | Vanuatu | 20 agosto | 2008 A | 21 novembre | 2008 |
 | Vietnam | 18 giugno | 2010 A | 18 settembre | 2010 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazione non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO):www.imo.org > Publications > Catalogue & Code Listings, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue et listes de code, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna |  |  |  |  |
 | <sup>a</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 lett. b del DF del 22 mar. 2013 (RU 2013 5523).
