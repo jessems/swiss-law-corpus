@@ -4,8 +4,8 @@ sr: "0.814.292"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/277"
 title: "Internationales Übereinkommen von 1992 vom 27. November 1992 über die Errichtung eines Internationalen Fonds zur Entschädigung für Ölverschmutzungsschäden (Fondsübereinkommen von 1992)"
 lang: "de"
-version: "2020-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20200609/de/xml/fedlex-data-admin-ch-eli-cc-2007-277-20200609-de-xml-2.xml"
+version: "2024-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20240123/de/xml/fedlex-data-admin-ch-eli-cc-2007-277-20240123-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 10. Oktober 2005
 
 In Kraft getreten für die Schweiz am 10. Oktober 2006
 
-(Stand am 9. Juni 2020)
+(Stand am 23. Januar 2024)
 
 # Allgemeine Bestimmungen
 
@@ -407,7 +407,7 @@ Die Schlussbestimmungen dieses Übereinkommens sind die Artikel 28–39 des Prot
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 9. Juni 2020
+Geltungsbereich am 23. Januar 2024
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -419,23 +419,23 @@ Geltungsbereich am 9. Juni 2020
 | Australien | 9. Oktober | 1995 B | 9. Oktober | 1996 |
 | Bahamas | 1. April | 1997 B | 1. April | 1998 |
 | Bahrain | 3. Mai | 1996 B | 3. Mai | 1997 |
-| Barbados | 7. Februar | 1998 B | 7. Februar | 1999 |
+| Barbados | 7. Juli | 1998 B | 7. Juli | 1999 |
 | Belgien | 6. Oktober | 1998 B | 6. Oktober | 1999 |
 | Belize | 27. November | 1998 B | 27. November | 1999 |
-| Benin | 5. Februar | 2010 | 5. Februar | 2011 |
+| Benin | 5. Februar | 2010 B | 5. Februar | 2011 |
 | Brunei | 31. Januar | 2002 B | 31. Januar | 2003 |
 | Bulgarien | 18. November | 2005 B | 18. November | 2006 |
 | China* |  |  |  |  |
 | Hongkong | 5. Januar | 1999 | 5. Januar | 2000 |
-| Cook-Inseln | 12. März | 2007 B | 12. März | 2008 |
-| Côte d’Ivoire | 8. Juli | 2013 | 8. Juli | 2014 |
+| Costa Rica | 19. Mai | 2021 B | 19. Mai | 2022 |
+| Côte d’Ivoire | 8. Juli | 2013 B | 8. Juli | 2014 |
 | Dänemark | 30. Mai | 1995 | 30. Mai | 1996 |
 | Deutschland* | 29. September | 1994 | 30. Mai | 1996 |
 | Dominica | 31. August | 2001 B | 31. August | 2002 |
 | Dominikanische Republik | 24. Juni | 1999 B | 24. Juni | 2000 |
 | Dschibuti | 8. Januar | 2001 B | 8. Januar | 2002 |
 | Ecuador | 11. Dezember | 2007 B | 11. Dezember | 2008 |
-| Estland | 8. August | 2004 B | 8. August | 2005 |
+| Estland | 6. August | 2004 B | 6. August | 2005 |
 | Fidschi | 30. November | 1999 B | 30. November | 2000 |
 | Finnland | 24. November | 1995 | 24. November | 1996 |
 | Frankreich | 29. September | 1994 | 30. Mai | 1996 |
@@ -446,6 +446,7 @@ Geltungsbereich am 9. Juni 2020
 | Grenada | 7. Januar | 1998 B | 7. Januar | 1999 |
 | Griechenland | 9. Oktober | 1995 | 9. Oktober | 1996 |
 | Guinea | 2. Oktober | 2002 B | 2. Oktober | 2003 |
+| Guinea-Bissau | 12. Mai | 2022 B | 12. Mai | 2023 |
 | Guyana | 20. Februar | 2019 B | 20. Februar | 2020 |
 | Indien | 21. Juni | 2000 B | 21. Juni | 2001 |
 | Iran | 5. November | 2008 B | 5. November | 2009 |
@@ -453,7 +454,7 @@ Geltungsbereich am 9. Juni 2020
 | Island | 13. November | 1998 B | 13. November | 1999 |
 | Israel | 21. Oktober | 2004 B | 21. Oktober | 2005 |
 | Italien | 16. September | 1999 B | 16. September | 2000 |
-| Jamaika | 24. Juni | 1997 B | 24. Juni | 1997 |
+| Jamaika | 24. Juni | 1997 B | 24. Juni | 1998 |
 | Japan | 24. August | 1994 B | 30. Mai | 1996 |
 | Kambodscha | 8. Juni | 2001 B | 8. Juni | 2002 |
 | Kamerun | 15. Oktober | 2001 B | 15. Oktober | 2002 |
@@ -477,7 +478,7 @@ Geltungsbereich am 9. Juni 2020
 | Malta | 6. Januar | 2000 B | 6. Januar | 2001 |
 | Marokko | 22. August | 2000 | 22. August | 2001 |
 | Marshallinseln | 16. Oktober | 1995 B | 16. Oktober | 1996 |
-| Mauretanien | 4. Mai | 2012 B | 4. Mai | 2012 |
+| Mauretanien | 4. Mai | 2012 B | 4. Mai | 2013 |
 | Mauritius* | 6. Dezember | 1999 B | 6. Dezember | 2000 |
 | Mexiko | 13. Mai | 1994 B | 30. Mai | 1996 |
 | Monaco | 8. November | 1996 | 8. November | 1997 |
@@ -486,6 +487,8 @@ Geltungsbereich am 9. Juni 2020
 | Namibia | 18. Dezember | 2002 B | 18. Dezember | 2003 |
 | Nauru | 23. März | 2020 B | 23. März | 2021 |
 | Neuseeland* | 25. Juni | 1998 B | 25. Juni | 1999 |
+| Cook-Inseln | 12. März | 2007 B | 12. März | 2008 |
+| Niue | 27. Juni | 2012 B | 27. Juni | 2013 |
 | Nicaragua | 4. April | 2014 B | 4. April | 2015 |
 | Niederlande | 15. November | 1996 B | 15. November | 1997 |
 | Aruba | 12. April | 2006 | 12. April | 2006 |
@@ -493,7 +496,6 @@ Geltungsbereich am 9. Juni 2020
 | Karibische Gebiete (Bonaire,<br> Sint Eustatius und Saba) | 21. Dezember | 2005 | 21. Dezember | 2005 |
 | Sint Maarten | 21. Dezember | 2005 | 21. Dezember | 2005 |
 | Nigeria | 24. Mai | 2002 B | 24. Mai | 2003 |
-| Niue | 27. Juni | 2012 B | 27. Juni | 2013 |
 | Norwegen | 3. April | 1995 | 30. Mai | 1996 |
 | Oman | 8. Juli | 1994 B | 30. Mai | 1996 |
 | Palau | 29. September | 2011 B | 29. September | 2012 |
@@ -504,9 +506,10 @@ Geltungsbereich am 9. Juni 2020
 | Portugal | 13. November | 2001 B | 13. November | 2002 |
 | Russland | 20. März | 2000 B | 20. März | 2001 |
 | Samoa | 1. Februar | 2002 B | 1. Februar | 2003 |
+| San Marino | 19. April | 2021 B | 19. April | 2022 |
 | Schweden | 25. Mai | 1995 | 30. Mai | 1996 |
 | Schweiz | 10. Oktober | 2005 B | 10. Oktober | 2006 |
-| Senegal | 2. August | 2011 | 2. August | 2012 |
+| Senegal | 2. August | 2011 B | 2. August | 2012 |
 | Serbien | 25. Mai | 2011 B | 25. Mai | 2012 |
 | Seychellen | 23. Juli | 1999 B | 23. Juli | 2000 |
 | Sierra Leone | 4. Juni | 2001 B | 4. Juni | 2002 |

@@ -4,8 +4,8 @@ sr: "0.814.292"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/277"
 title: "Convention Internationale de 1992 du 27 novembre 1992 portant création d'un Fonds international d'indemnisation pour les dommages dus à la pollution par les hydrocarbures (Convention de 1992 portant création du Fonds)"
 lang: "fr"
-version: "2020-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20200609/fr/xml/fedlex-data-admin-ch-eli-cc-2007-277-20200609-fr-xml-2.xml"
+version: "2024-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20240123/fr/xml/fedlex-data-admin-ch-eli-cc-2007-277-20240123-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Instrument de ratification déposé par la Suisse le 10 octobre 2005
 
 Entrée en vigueur pour la Suisse le 10 octobre 2006
 
-(Etat le 9 juin 2020)
+(État le 23 janvier 2024)
 
 # Dispositions générales
 
@@ -405,9 +405,9 @@ Les clauses finales de la présente Convention sont les art. 28 à 39 du Protoco
 
 (Suivent les signatures)
 
-Champ d’application le 9 juin 2020
+Champ d’application le 23 janvier 2024
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 1<sup>er</sup> octobre | 2004 A | 1<sup>er</sup> octobre | 2005 |
 | Albanie | 30 juin | 2005 A | 30 juin | 2006 |
@@ -419,10 +419,10 @@ Champ d’application le 9 juin 2020
 | Australie | 9 octobre | 1995 A | 9 octobre | 1996 |
 | Bahamas | 1<sup>er</sup> avril | 1997 A | 1<sup>er</sup> avril | 1998 |
 | Bahreïn | 3 mai | 1996 A | 3 mai | 1997 |
-| Barbade | 7 février | 1998 A | 7 février | 1999 |
+| Barbade | 7 juillet | 1998 A | 7 juillet | 1999 |
 | Belgique | 6 octobre | 1998 A | 6 octobre | 1999 |
 | Belize | 27 novembre | 1998 A | 27 novembre | 1999 |
-| Bénin | 5 février | 2010 | 5 février | 2011 |
+| Bénin | 5 février | 2010 A | 5 février | 2011 |
 | Brunéi | 31 janvier | 2002 A | 31 janvier | 2003 |
 | Bulgarie | 18 novembre | 2005 A | 18 novembre | 2006 |
 | Cambodge | 8 juin | 2001 A | 8 juin | 2002 |
@@ -436,7 +436,8 @@ Champ d’application le 9 juin 2020
 | Comores | 5 janvier | 2000 A | 5 janvier | 2001 |
 | Congo (Brazzaville) | 7 août | 2002 A | 7 août | 2003 |
 | Corée (Sud)* | 7 mars | 1997 A | 16 mai | 1998 |
-| Côte d’Ivoire | 8 juillet | 2013 | 8 juillet | 2014 |
+| Costa Rica | 19 mai | 2021 A | 19 mai | 2022 |
+| Côte d’Ivoire | 8 juillet | 2013 A | 8 juillet | 2014 |
 | Croatie | 12 janvier | 1998 A | 12 janvier | 1999 |
 | Danemark | 30 mai | 1995 | 30 mai | 1996 |
 | Djibouti | 8 janvier | 2001 A | 8 janvier | 2002 |
@@ -444,7 +445,7 @@ Champ d’application le 9 juin 2020
 | Émirats arabes unis | 19 novembre | 1997 A | 19 novembre | 1998 |
 | Équateur | 11 décembre | 2007 A | 11 décembre | 2008 |
 | Espagne* | 6 juillet | 1995 A | 16 mai | 1998 |
-| Estonie | 8 août | 2004 A | 8 août | 2005 |
+| Estonie | 6 août | 2004 A | 6 août | 2005 |
 | Fidji | 30 novembre | 1999 A | 30 novembre | 2000 |
 | Finlande | 24 novembre | 1995 | 24 novembre | 1996 |
 | France | 29 septembre | 1994 | 30 mai | 1996 |
@@ -455,9 +456,9 @@ Champ d’application le 9 juin 2020
 | Grèce | 9 octobre | 1995 | 9 octobre | 1996 |
 | Grenade | 7 janvier | 1998 A | 7 janvier | 1999 |
 | Guinée | 2 octobre | 2002 A | 2 octobre | 2003 |
+| Guinée-Bissau | 12 mai | 2022 A | 12 mai | 2023 |
 | Guyana | 20 février | 2019 A | 20 février | 2020 |
 | Hongrie | 30 mars | 2007 A | 30 mars | 2008 |
-| Îles Cook | 12 mars | 2007 A | 12 mars | 2008 |
 | Îles Marshall | 16 octobre | 1995 A | 16 octobre | 1996 |
 | Inde | 21 juin | 2000 A | 21 juin | 2001 |
 | Iran | 5 novembre | 2008 A | 5 novembre | 2009 |
@@ -465,7 +466,7 @@ Champ d’application le 9 juin 2020
 | Islande | 13 novembre | 1998 A | 13 novembre | 1999 |
 | Israël | 21 octobre | 2004 A | 21 octobre | 2005 |
 | Italie | 16 septembre | 1999 A | 16 septembre | 2000 |
-| Jamaïque | 24 juin | 1997 A | 24 juin | 1997 |
+| Jamaïque | 24 juin | 1997 A | 24 juin | 1998 |
 | Japon | 24 août | 1994 A | 30 mai | 1996 |
 | Kenya | 2 février | 2000 A | 2 février | 2001 |
 | Kiribati | 5 février | 2007 A | 5 février | 2008 |
@@ -479,7 +480,7 @@ Champ d’application le 9 juin 2020
 | Malte | 6 janvier | 2000 A | 6 janvier | 2001 |
 | Maroc | 22 août | 2000 | 22 août | 2001 |
 | Maurice* | 6 décembre | 1999 A | 6 décembre | 2000 |
-| Mauritanie | 4 mai | 2012 A | 4 mai | 2012 |
+| Mauritanie | 4 mai | 2012 A | 4 mai | 2013 |
 | Mexique | 13 mai | 1994 A | 30 mai | 1996 |
 | Monaco | 8 novembre | 1996 | 8 novembre | 1997 |
 | Monténégro | 29 novembre | 2011 A | 29 novembre | 2012 |
@@ -488,9 +489,10 @@ Champ d’application le 9 juin 2020
 | Nauru | 23 mars | 2020 A | 23 mars | 2021 |
 | Nicaragua | 4 avril | 2014 A | 4 avril | 2015 |
 | Nigéria | 24 mai | 2002 A | 24 mai | 2003 |
-| Nioué | 27 juin | 2012 A | 27 juin | 2013 |
 | Norvège | 3 avril | 1995 | 30 mai | 1996 |
 | Nouvelle-Zélande* | 25 juin | 1998 A | 25 juin | 1999 |
+| Îles Cook | 12 mars | 2007 A | 12 mars | 2008 |
+| Nioué | 27 juin | 2012 A | 27 juin | 2013 |
 | Oman | 8 juillet | 1994 A | 30 mai | 1996 |
 | Palaos | 29 septembre | 2011 A | 29 septembre | 2012 |
 | Panama | 18 mars | 1999 A | 18 mars | 2000 |
@@ -525,9 +527,10 @@ Champ d’application le 9 juin 2020
 | Russie | 20 mars | 2000 A | 20 mars | 2001 |
 | Sainte-Lucie | 20 mai | 2004 A | 20 mai | 2005 |
 | Saint-Kitts-et-Nevis | 2 mars | 2005 A | 2 mars | 2006 |
+| Saint-Marin | 19 avril | 2021 A | 19 avril | 2022 |
 | Saint-Vincent-et-les Grenadines | 9 octobre | 2001 A | 9 octobre | 2002 |
 | Samoa | 1<sup>er</sup> février | 2002 A | 1<sup>er</sup> février | 2003 |
-| Sénégal | 2 août | 2011 | 2 août | 2012 |
+| Sénégal | 2 août | 2011 A | 2 août | 2012 |
 | Serbie | 25 mai | 2011 A | 25 mai | 2012 |
 | Seychelles | 23 juillet | 1999 A | 23 juillet | 2000 |
 | Sierra Leone | 4 juin | 2001 A | 4 juin | 2002 |
