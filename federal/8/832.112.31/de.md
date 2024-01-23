@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20240101-de-xml-10.xml"
+version: "2024-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20240124/de/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20240124-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über Leistungen in der obligatorischen <br>Krankenpflege
 
 (Krankenpflege-Leistungsverordnung, KLV)
 
-vom 29. September 1995 (Stand am 1. Januar 2024)
+vom 29. September 1995 (Stand am 24. Januar 2024)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -787,7 +787,7 @@ Geburtsgebrechen im Sinne von Absatz 1 sind:
 - 38. Kongenitale Paralysen und Paresen;
 - 39. *Ptosis palpebrae congenita*;
 - 40. Aplasie der Tränenwege;
-- 41. *Anophtalmus*;
+- 41. *Anophthalmus*;
 - 42. Angeborene Tumoren der Augenhöhle;
 - 43. *Atresia auris congenita* inklusive Anotie und Microtie;
 - 44. Angeborene Missbildungen des Ohrmuschelskelettes;
@@ -1090,14 +1090,14 @@ Die IT-Gruppen werden in folgende Einheiten nach Artikel 65*d* Absatz 1 KVV eing
   - 2. Lunge und Atmung (03),
   - 3. Infektionskrankheiten (08),
   - 4. Gynaecologika (09),
-  - 5. Ophtalmologika (11),
+  - 5. Ophthalmologika (11),
   - 6. Oto-Rhinolaryngologika (12),
   - 6*a*.[^257] Weitere Arzneimittel Komplementärmedizin (20),
   - 7. Herz und Kreislauf Komplementärmedizin (52),
   - 8. Lunge und Atmung Komplementärmedizin (53),
   - 9. Infektionskrankheiten Komplementärmedizin (58),
   - 10. Gynaecologika Komplementärmedizin (59),
-  - 11. Ophtalmologika Komplementärmedizin (61),
+  - 11. Ophthalmologika Komplementärmedizin (61),
   - 12. Oto-Rhinolaryngologika Komplementärmedizin (62).[^258]
 
 <sup>2</sup>
@@ -1656,7 +1656,7 @@ Anhang 4
 [^84]: Ursprünglich Art. 9a.
 [^85]: Fassung gemäss Ziff. I der V des EDI vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 440).
 [^86]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 528).
-[^87]: Fassung gemäss Ziff. I der V des EDI vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 807).
+[^87]: Fassung gemäss Ziff. I der V des EDI vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 807). Die Berichtigung vom 24. Jan. 2024 betrifft nur den französischen und italienischen Text (AS 2024 36).
 [^88]: Eingefügt durch Ziff. I der V des EDI vom 6. Dez. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 5329).
 [^89]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 528).
 [^90]: Fassung gemäss Ziff. I der V des EDI vom 16. Mai 2014, in Kraft seit 1. Juli 2014 (AS 2014 1251).
