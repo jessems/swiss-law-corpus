@@ -4,18 +4,18 @@ sr: "0.747.341.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639"
 title: "Convenzione internazionale del 1978 sugli standard di addestramento, abilitazione e tenuta della guardia per i marittimi, del 7 luglio 1978 (con allegato)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20230101-it-xml-2.xml"
+version: "2024-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20240124/it/xml/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20240124-it-xml-3.xml"
 format: "akn"
 ---
 
 0.747.341.2
 
-RU **1988** 1639; FF **1986** II 541
+<sup></sup>RU **1988** 1639; FF **1986** II 541
 
 Traduzione
 
-Convenzione internazionale del 1978*<br>*sugli standard di addestramento, abilitazione<br>e tenuta della guardia per i marittimi
+Convenzione internazionale del 1978 *<br>*sugli standard di addestramento, abilitazione <br>e tenuta della guardia per i marittimi
 
 Conclusa a Londra il 7 luglio 1978
 
@@ -25,7 +25,7 @@ Ratificata dalla Svizzera con strumento depositato il 15 dicembre 1987
 
 Entrata in vigore per la Svizzera il 15 marzo 1988
 
-(Stato 1° gennaio 2023)
+(Stato 24 gennaio 2024)
 
 I Contraenti di questa Convenzione,
 
@@ -238,7 +238,7 @@ Redatto a Londra questo settimo giorno del mese di luglio dell’anno millenovec
 
 Allegato
 
-Campo d’applicazione il 18 agosto 2020
+Campo d’applicazione il 24 gennaio 2024
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -248,7 +248,7 @@ Campo d’applicazione il 18 agosto 2020
 | Antigua e Barbuda | 5 febbraio | 1997 A | 5 maggio | 1997 |
 | Arabia Saudita | 29 novembre | 1990 A | 1° marzo | 1991 |
 | Argentina | 6 ottobre | 1982 A | 28 aprile | 1984 |
-| Australia<sup>*</sup> | 7 novembre | 1983 | 28 aprile | 1984 |
+| Australia* | 7 novembre | 1983 | 28 aprile | 1984 |
 | Austria | 29 gennaio | 1997 A | 29 aprile | 1997 |
 | Azerbaigian | 1° luglio | 1997 A | 1° ottobre | 1997 |
 | Bahamas | 7 giugno | 1983 A | 28 aprile | 1984 |
@@ -264,11 +264,11 @@ Campo d’applicazione il 18 agosto 2020
 | Bulgaria | 31 marzo | 1982 A | 28 aprile | 1984 |
 | Cambogia | 8 giugno | 2001 A | 8 settembre | 2001 |
 | Camerun | 6 giugno | 1989 A | 6 settembre | 1989 |
-| Canada<sup>*</sup> | 6 novembre | 1987 A | 6 febbraio | 1988 |
+| Canada* | 6 novembre | 1987 A | 6 febbraio | 1988 |
 | Capo Verde | 18 settembre | 1989 A | 18 dicembre | 1989 |
 | Ceca, Repubblica | 19 ottobre | 1993 S | 1° gennaio | 1993 |
-| Cile<sup>*</sup> | 9 giugno | 1987 A | 9 settembre | 1987 |
-| Cina<sup>*</sup> | 8 giugno | 1981 | 28 aprile | 1984 |
+| Cile* | 9 giugno | 1987 A | 9 settembre | 1987 |
+| Cina* | 8 giugno | 1981 | 28 aprile | 1984 |
 | Hong Kong <sup>a</sup> | 5 giugno | 1997 | 1° luglio | 1997 |
 | Macao | 18 maggio | 2005 | 18 maggio | 2005 |
 | Cipro | 28 marzo | 1985 A | 28 giugno | 1985 |
@@ -283,7 +283,7 @@ Campo d’applicazione il 18 agosto 2020
 | Costa Rica | 6 giugno | 2018 A | 6 settembre | 2018 |
 | Croazia | 27 luglio | 1992 S | 8 ottobre | 1991 |
 | Cuba | 5 dicembre | 1989 A | 5 marzo | 1990 |
-| Danimarca<sup>*</sup> <sup>b</sup> | 20 gennaio | 1981 | 28 aprile | 1984 |
+| Danimarca* <sup>b</sup> | 20 gennaio | 1981 | 28 aprile | 1984 |
 | [tab]Faeröer, Isole | 20 gennaio | 1981 | 28 aprile | 1984 |
 | Dominica | 21 giugno | 2000 A | 21 settembre | 2000 |
 | Dominicana, Repubblica | 9 giugno | 2016 A | 9 settembre | 2016 |
@@ -305,15 +305,15 @@ Campo d’applicazione il 18 agosto 2020
 | Ghana | 26 gennaio | 1989 A | 26 aprile | 1989 |
 | Giamaica | 19 febbraio | 1987 A | 19 maggio | 1987 |
 | Giappone | 27 maggio | 1982 A | 28 aprile | 1984 |
-| Gibuti | 12 ottobre | 2015 | 12 gennaio | 2016 |
+| Gibuti | 12 ottobre | 2015 A | 12 gennaio | 2016 |
 | Giordania | 17 maggio | 2000 A | 17 agosto | 2000 |
 | Grecia | 22 marzo | 1983 | 28 aprile | 1984 |
-| Grenada | 28 giugno | 2004 A | 28 giugno | 2004 |
+| Grenada | 28 giugno | 2004 A | 28 settembre | 2004 |
 | Guatemala | 17 settembre | 2002 A | 17 dicembre | 2002 |
 | Guinea | 5 agosto | 1994 A | 5 novembre | 1994 |
 | Guinea equatoriale | 24 aprile | 1996 A | 24 luglio | 1996 |
 | Guinea-Bissau | 24 ottobre | 2016 A | 24 gennaio | 2017 |
-| Guyana | 26 novembre | 1997 | 26 febbraio | 1998 |
+| Guyana | 26 novembre | 1997 A | 26 febbraio | 1998 |
 | Haiti | 6 aprile | 1989 A | 6 luglio | 1989 |
 | Honduras | 24 settembre | 1985 A | 24 dicembre | 1985 |
 | India | 16 novembre | 1984 A | 16 febbraio | 1985 |
@@ -357,9 +357,8 @@ Campo d’applicazione il 18 agosto 2020
 | Niue | 18 maggio | 2012 A | 18 agosto | 2012 |
 | Norvegia | 18 gennaio | 1982 | 28 aprile | 1984 |
 | Nuova Zelanda <sup>c</sup> | 30 luglio | 1986 A | 30 ottobre | 1986 |
-| [tab]Cook, Isole | 30 luglio | 1986 | 30 ottobre | 1986 |
 | Oman | 24 settembre | 1990 A | 24 dicembre | 1990 |
-| Paesi Bassi<sup>*</sup> |  |  |  |  |
+| Paesi Bassi* |  |  |  |  |
 | Aruba | 24 dicembre | 1985 | 1° gennaio | 1986 |
 | Curaçao | 26 luglio | 1985 | 26 ottobre | 1985 |
 | Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 26 luglio | 1985 | 26 ottobre | 1985 |
@@ -381,10 +380,11 @@ Campo d’applicazione il 18 agosto 2020
 | Romania | 11 gennaio | 1993 A | 11 aprile | 1993 |
 | Russia | 9 ottobre | 1979 F | 28 aprile | 1984 |
 | Saint Kitts e Nevis | 11 giugno | 2004 A | 11 giugno | 2004 |
-| Saint Lucia | 20 maggio | 2004 A | 20 aprile | 2004 |
+| Saint Lucia | 20 maggio | 2004 A | 20 agosto | 2004 |
 | Saint Vincent e Grenadine | 28 giugno | 1995 A | 28 settembre | 1995 |
 | Salomone, Isole | 1° giugno | 1994 A | 1° settembre | 1994 |
 | Samoa | 24 maggio | 1993 A | 24 agosto | 1993 |
+| San Marino | 19 aprile | 2021 A | 19 luglio | 2021 |
 | São Tomé e Príncipe | 29 ottobre | 1998 A | 29 gennaio | 1999 |
 | Seicelle | 22 agosto | 1988 A | 22 novembre | 1988 |
 | Senegal | 16 gennaio | 1997 A | 16 aprile | 1997 |
@@ -404,6 +404,7 @@ Campo d’applicazione il 18 agosto 2020
 | Svizzera | 15 dicembre | 1987 | 15 marzo | 1988 |
 | Tanzania | 27 ottobre | 1982 A | 28 aprile | 1984 |
 | Thailandia | 19 giugno | 1997 A | 19 settembre | 1997 |
+| Timor Est | 12 ottobre | 2022 A | 12 gennaio | 2023 |
 | Togo | 19 luglio | 1989 A | 19 ottobre | 1989 |
 | Tonga | 7 febbraio | 1995 A | 7 maggio | 1995 |
 | Trinidad e Tobago | 3 febbraio | 1989 A | 3 maggio | 1989 |
@@ -426,6 +427,6 @@ Campo d’applicazione il 18 agosto 2020
 
 - [tab]
 
-[^1]: Art. 1 cpv. 1 lett. b del DF del 9 marzo 1987 (RU 1988 1240)
-[^2]: Dopo il 22 maggio 1982, l’Organizzazione porta il nome d’«Organizzazione Marittima Internazionale».
+[^1]: Art. 1 cpv. 1 lett. b del DF del 9 mar. 1987 (RU 1988 1240).
+[^2]: Dopo il 22 mag. 1982, l’Organizzazione porta il nome d’«Organizzazione Marittima Internazionale».
 [^3]: RS 0.120
