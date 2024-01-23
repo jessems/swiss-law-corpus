@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20240101-it-xml-10.xml"
+version: "2024-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20240124/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20240124-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sulle prestazioni dell’assicurazione obbligatoria<br>dell
 
 (Ordinanza sulle prestazioni, OPre)[^1]
 
-del 29 settembre 1995 (Stato 1° gennaio 2024)
+del 29 settembre 1995 (Stato 24 gennaio 2024)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -380,7 +380,7 @@ La procedura di controllo serve a verificare la valutazione dei bisogni e a cont
 I dietisti autorizzati ai sensi dell’articolo 50*a* OAMal e le organizzazioni di dietetica autorizzate ai sensi dell’articolo 52*c* OAMal prestano consulenza, previa prescrizione medica o su mandato medico, ai pazienti affetti dalle malattie seguenti:[^84]
 
 - a.[^85] turbe del metabolismo;
-- b.[^86] obesità (indice di massa corporea ≥ 30 kg/m<sup>2</sup>) e sovrappeso (indice di massa corporea ≥ 25 kg/m<sup>2</sup>), con malattia conseguente che può essere favorevolmente influenzata dalla riduzione del peso;
+- b.[^86] obesità (indice di massa corporea ≥ 30 kg/m<sup>2</sup>) e sovrappeso (indice di massa corporea ≥ 25 kg/m<sup>2</sup>) associato ad una malattia secondaria che la perdita di peso può influenzare favorevolmente;
 - b<sup>bis</sup>.[^87] obesità e sovrappeso nel quadro di una «terapia individuale multiprofessionale ambulatoriale strutturata per bambini e adolescenti affetti da sovrappeso o obesità » di cui all’allegato 1 numero 4;
 - c. malattie cardiovascolari;
 - d. malattie del sistema digestivo;
@@ -1530,41 +1530,41 @@ L’articolo 34*b* capoverso 2 lettera a si applica anche alle procedure che al 
 
 <sup>1</sup> Le disposizioni della modifica del 22 settembre 2023 si applicano anche alle procedure pendenti presso l’UFSP al momento dell’entrata in vigore della presente modifica.
 
-<sup>2</sup> Alle procedure di riesame delle condizioni di ammissione ogni tre anni secondo [^338]fica del 22 settembre 2023 si applica il diritto anteriore.
+<sup>2</sup> Alle procedure di riesame delle condizioni di ammissione ogni tre anni secondo modifica del 22 settembre 2023 si applica il diritto anteriore.
 
-# Disposizione transitoria della modifica del 29 novembre 2023[^339]
+# Disposizione transitoria della modifica del 29 novembre 2023[^338]
 
-Alle procedure di riesame delle condizioni di ammissione ogni tre anni secondo l’articolo 34*d* dell’anno 2023 che al momento dell’entrata in vigore della modifica del 29 novembre 2023 sono pendenti presso l’UFSP si applica l’articolo 34*b* capoverso 2 lettera a nella versione del 19 aprile 2023[^340].
+Alle procedure di riesame delle condizioni di ammissione ogni tre anni secondo l’articolo 34*d* dell’anno 2023 che al momento dell’entrata in vigore della modifica del 29 novembre 2023 sono pendenti presso l’UFSP si applica l’articolo 34*b* capoverso 2 lettera a nella versione del 19 aprile 2023[^339].
 
 Allegato 1
 
 (art. 1)
 
-# Rimunerazione da parte dellʼassicurazione obbligatoria delle cure medico-sanitarie di determinate prestazioni mediche[^341]
+# Rimunerazione da parte dellʼassicurazione obbligatoria delle cure medico-sanitarie di determinate prestazioni mediche[^340]
 
 Allegato 1a
 
 (art. 3*c* cpv. 4)
 
-# Limitazione dellʼassunzione dei costi per determinati interventi elettivi[^342]
+# Limitazione dellʼassunzione dei costi per determinati interventi elettivi[^341]
 
 Allegato 2
 
 (art. 20*a*)
 
-# Elenco dei mezzi e degli apparecchi[^343]
+# Elenco dei mezzi e degli apparecchi[^342]
 
 Allegato 3
 
 (art. 28)
 
-# Elenco delle analisi[^344]
+# Elenco delle analisi[^343]
 
 Allegato 4
 
 (art. 29)
 
-# Elenco dei medicamenti con tariffa (EMT)[^345]
+# Elenco dei medicamenti con tariffa (EMT)[^344]
 
 [^1]: Nuovo testo giusta il n. I dellʼO del DFI del 7 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3670).
 [^2]: RS 832.102
@@ -1651,7 +1651,7 @@ Allegato 4
 [^83]: Originario art. 9a.
 [^84]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
 [^85]: Nuovo testo giusta il n. I dellʼO del DFI del 18 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 528).
-[^86]: Nuovo testo giusta il n. I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
+[^86]: Nuovo testo giusta il n. I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807). Correzione del 24. gen. 2024 (RU 2024 36).
 [^87]: Introdotta dal n. I dellʼO del DFI del 6 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 5329).
 [^88]: Introdotta dal n. I dellʼO del DFI del 18 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 528).
 [^89]: Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2002, in vigore dal 1° gen. 2003 (RU 2002 4253).
@@ -1903,11 +1903,10 @@ Allegato 4
 [^335]: RU 2021 440
 [^336]: RU 2023 195
 [^337]: RU 2023 571
-[^338]: RU 2023 571
-[^339]: RU 2023 807
-[^340]: RU 2023 195
+[^338]: RU 2023 807
+[^339]: RU 2023 195
+[^340]: Il contenuto del presentr all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/807 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^341]: Il contenuto del presentr all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/807 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^342]: Il contenuto del presentr all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/807 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^343]: Il contenuto del presentr all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/807 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^344]: Il contenuto del presentr all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/807 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^345]: Il contenuto del presentr all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/807 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
