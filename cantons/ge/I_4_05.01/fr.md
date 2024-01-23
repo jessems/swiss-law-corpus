@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05.01"
 title: "Règlement d’exécution de la loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/231821/fr"
+version: "2024-01-24"
+source: "https://www.lexfind.ch/tolv/245421/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31509"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement e
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 24 janvier 2024
 
 Règlement d’exécution de la loi
 générale sur le logement et la
@@ -1765,6 +1765,11 @@ Modification du 9 novembre 2022
 Pour la période du 1er avril 2023 au 31 mars 2024, le montant maximal de l'allocation de logement, tel que
 prévu par l'article 24, alinéa 2, est fixé à 1 400 francs par pièce; toutefois, l'allocation ne peut dépasser la moitié
 du loyer effectif.(41)
+Modification du 17 janvier 2024
+3
+Pour la période du 1er avril 2024 au 31 mars 2025, le montant maximal de l'allocation de logement, tel que
+prévu par l'article 24, alinéa 2, est fixé à 1 400 francs par pièce; toutefois, l'allocation ne peut dépasser la moitié
+du loyer effectif.(43)
 Art. 91(32) Dispositions transitoires relatives à la subvention personnalisée HM et à l'allocation de
 logement – Exceptions aux articles 23B, alinéa 4, et 39A, alinéa 4, de la loi
 Modification du 5 février 2014
@@ -1774,13 +1779,14 @@ l'assurance-vieillesse, survivants et invalidité est, sur demande, possible jus
 locataires ayant pris à bail un appartement entre le 19 mai 2005 et le 1er avril 2013, et étant au bénéfice de
 prestations complémentaires fédérales et cantonales à l'assurance-vieillesse, survivants et invalidité lors de la
 conclusion du bail ainsi qu'au 31 mars 2013.
-2
-Le cumul entre l'allocation de logement et les prestations complémentaires fédérales et cantonales à
-l'assurance-vieillesse, survivants et invalidité est, sur demande, possible jusqu'au 31 mars 2016 pour les
-locataires ayant pris à bail un appartement proposé par l'office du logement entre le 19 mai 2005 et le 1 er avril
 Source SILGENEVE PUBLIC, 20
 
 rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection des ...
+2
+
+Le cumul entre l'allocation de logement et les prestations complémentaires fédérales et cantonales à
+l'assurance-vieillesse, survivants et invalidité est, sur demande, possible jusqu'au 31 mars 2016 pour les
+locataires ayant pris à bail un appartement proposé par l'office du logement entre le 19 mai 2005 et le 1er avril
 2013, et étant au bénéfice de prestations complémentaires fédérales et cantonales à l'assurance-vieillesse,
 survivants et invalidité ne couvrant pas l'intégralité de leur loyer lors de la conclusion du bail.
 Art. 92(36) Dispositions transitoires concernant les conditions relatives au logement
@@ -1793,6 +1799,17 @@ définitives portant sur chaque immeuble concerné.
 2
 Restent réservées les transformations et rénovations de ces immeubles postérieures à l'entrée en vigueur de
 la modification du 21 février 2018, lesquelles sont régies par cette dernière.
+Annexes :
+Annexe 1 Règles et usages locatifs du canton de Genève
+applicables aux immeubles soumis à la LGL ou la LGZD
+Annexe 2 Contrat de bail à loyer pour appartements (HBM)
+Annexe 3 Contrat de bail à loyer pour appartements (HLM)
+Annexe 4 Contrat de bail à loyer pour appartements (HCM)
+Annexe 5 Contrat de bail à loyer pour appartements (HM)
+Annexe 6 Contrat de bail à loyer pour appartements (immeuble
+soumis à la loi générale sur les zones de développement)
+Annexe 7 Contrat de bail à loyer pour garage ou emplacement de
+parc
 
 RSG
 
@@ -1805,40 +1822,27 @@ Modifications :
 1. n. : 89
 2. n.t. : 22/1e
 3. n.t. : 89
-4. a. : chap. XII (84-85)
+4. a. : chap. XII, 84, 85
 5. n.t. : dénomination du département (58,
 83, 89)
 6. n.t. : 13
-7. a. : 38-39
+7. a. : 38, 39
 8. n.t. : 21, 23/2, 28/2
 9. n.t. : 15/1, 82
 10. n. : 7/7, (d. : 9/4 >> 9/5) 9/4,
 (d. : section 4 du chap. II >> section 5 du
-chap. II) section 4 du chap. II (20A-20K);
-n.t. : 6/4, 7/4, 9/1-2, 11/3, 24/1
+chap. II) section 4 du chap. II, 20A, 20B,
+20C, 20D, 20E, 20F, 20G, 20H, 20I, 20J,
+20K;
+n.t. : 6/4, 7/4, 9/1, 9/2, 11/3, 24/1
 11. n. : 22/1g;
 n.t. : 9/1, 20H, 21, 23/2, 25/2, 31
-12. n.t. : 1-4
+12. n.t. : 1, 2, 3, 4
 13. n.t. : 1/6 tableau, 4/1, 36 (note), 37,
 chap. VIII, 56/1, 57, 59, 63/2, 76/b, 79/1,
 80/1, 82/7, 89;
-a. : 1/2, chap. IV, 40-44, 61/c, 74/d, 76/a,
-77/5, 87/2-3
-14. n. : 21A, section 6 du chap. II, 34A-34C;
-n.t. : 5/1, 5/4-5, 6/1, 6/4-5, 7/2, 7/5-6, 8/1,
-9/2, 10/2, 12/2, 13, 14/1-2, 20, 20J, 21,
-23/2, 29/1, 34;
-a. : 7/1, 7/7, 15-16, 18/2, 20B/1, 22/1g
-15. n. : 9A, section 7 du chap. II, 34D-34H;
-n.t. : 9, 21A, 24, 37, 46, 67
-16. n. : 90; n.t. : 22/1c-d, 24/2, chap. XIII
-17. n. : 34 I; n.t. : 34G, 34H
-18. n. : 21B
-19. n.t. : 82/3, 82/4
-20. n.t. : rectification selon 7C/1, B 2 05 (9/5)
-21. n.t. : 58
-22. n.t. : 9A/1
-23. n.t. : 76; a. : 51
+a. : 1/2, chap. IV, 40, 41, 42, 43, 44, 61/c,
+74/d, 76/a, 77/5, 87/2, 87/3
 
 Date
 d'adoption
@@ -1884,34 +1888,27 @@ vigueur
 01.04.1998
 01.01.2001
 
-20.12.2000
-
-01.04.2001
-
-06.11.2002
-
-14.11.2002
-
-27.09.2004
-16.02.2005
-26.04.2006
-05.12.2007
-11.11.2008
-01.12.2008
-13.01.2010
-10.02.2010
-
-01.12.2004
-24.02.2005
-04.05.2006
-13.12.2007
-11.11.2008
-01.01.2009
-21.01.2010
-18.02.2010
 Source SILGENEVE PUBLIC, 21
 
 rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection des ...
+14. n. : 21A, section 6 du chap. II, 34A, 34B,
+34C;
+n.t. : 5/1, 5/4, 5/5, 6/1, 6/4, 6/5, 7/2, 7/5,
+7/6, 8/1, 9/2, 10/2, 12/2, 13, 14/1, 14/2,
+20, 20J, 21, 23/2, 29/1, 34;
+a. : 7/1, 7/7, 15, 16, 18/2, 20B/1, 22/1g
+15. n. : 9A, section 7 du chap. II, 34D, 34E,
+34F, 34G, 34H;
+n.t. : 9, 21A, 24, 37, 46, 67
+16. n. : 90; n.t. : 22/1c, 22/1d, 24/2,
+chap. XIII
+17. n. : 34I; n.t. : 34G, 34H
+18. n. : 21B
+19. n.t. : 82/3, 82/4
+20. n.t. : rectification selon 7C/1, B 2 05 (9/5)
+21. n.t. : 58
+22. n.t. : 9A/1
+23. n.t. : 76; a. : 51
 24. n.t. : 21B/3, 63, 67/g, 67/h, 73/1, 74/a,
 76/b
 25. n. : 2°cons., 83A;
@@ -1938,9 +1935,36 @@ n.t. : 6/1b, 22/1b, 22/2
 41. n. : 90/2
 42. n.t. : rectification selon 7C/1, B 2 05 (58,
 83)
+43. n. : 90/3
 
+20.12.2000
+
+01.04.2001
+
+06.11.2002
+
+14.11.2002
+
+27.09.2004
+
+01.12.2004
+
+16.02.2005
+26.04.2006
+05.12.2007
+11.11.2008
+01.12.2008
+13.01.2010
+10.02.2010
 03.03.2010
 
+24.02.2005
+04.05.2006
+13.12.2007
+11.11.2008
+01.01.2009
+21.01.2010
+18.02.2010
 11.03.2010
 
 03.11.2010
@@ -1988,5 +2012,9 @@ n.t. : 6/1b, 22/1b, 22/2
 
 16.11.2022
 29.08.2023
+
+17.01.2024
+
+24.01.2024
 
 Source SILGENEVE PUBLIC, 22
