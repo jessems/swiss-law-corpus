@@ -4,8 +4,8 @@ sr: "0.747.341.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639"
 title: "Convention internationale de 1978 sur les normes de formation des gens de mer, de délivrance des brevets et de veille, du 7 juillet 1978 (avec annexe)"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20230101-fr-xml-2.xml"
+version: "2024-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20240124/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20240124-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 15 décembre 1987
 
 Entrée en vigueur pour la Suisse le 15 mars 1988
 
-(État le 1<sup>er</sup> janvier 2023)
+(État le 24 janvier 2024)
 
 Les Parties à la présente Convention,
 
@@ -238,7 +238,7 @@ Fait à Londres ce sept juillet mil neuf cent soixante‑dix‑huit.
 
 Annexe
 
-Champ d’application le 18 août 2020
+Champ d’application le 24 janvier 2024
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -285,6 +285,7 @@ Champ d’application le 18 août 2020
 | Cuba | 5 décembre | 1989 A | 5 mars | 1990 |
 | Danemark* <sup>b</sup> | 20 janvier | 1981 | 28 avril | 1984 |
 | Îles Féroé | 20 janvier | 1981 | 28 avril | 1984 |
+| Djibouti | 12 octobre | 2015 A | 12 janvier | 2016 |
 | Dominique | 21 juin | 2000 A | 21 septembre | 2000 |
 | Égypte | 22 septembre | 1980 A | 28 avril | 1984 |
 | El Salvador | 29 novembre | 2012 A | 1<sup>er</sup> mars | 2013 |
@@ -303,10 +304,12 @@ Champ d’application le 18 août 2020
 | Géorgie | 19 avril | 1994 A | 19 juillet | 1994 |
 | Ghana | 26 janvier | 1989 A | 26 avril | 1989 |
 | Grèce | 22 mars | 1983 | 28 avril | 1984 |
+| Grenade | 28 juin | 2004 A | 28 septembre | 2004 |
 | Guatemala | 17 septembre | 2002 A | 17 décembre | 2002 |
 | Guinée | 5 août | 1994 A | 5 novembre | 1994 |
 | Guinée-Bissau | 24 octobre | 2016 A | 24 janvier | 2017 |
 | Guinée équatoriale | 24 avril | 1996 A | 24 juillet | 1996 |
+| Guyana | 26 novembre | 1997 A | 26 février | 1998 |
 | Haïti | 6 avril | 1989 A | 6 juillet | 1989 |
 | Honduras | 24 septembre | 1985 A | 24 décembre | 1985 |
 | Hongrie | 15 octobre | 1985 A | 15 janvier | 1986 |
@@ -383,7 +386,9 @@ Champ d’application le 18 août 2020
 | Îles Vierges britanniques | 19 juin | 2006 | 19 juin | 2006 |
 | Russie | 9 octobre | 1979 Si | 28 avril | 1984 |
 | Saint-Kitts-et-Nevis | 11 juin | 2004 A | 11 juin | 2004 |
+| Saint-Marin | 19 avril | 2021 A | 19 juillet | 2021 |
 | Saint-Vincent-et-les‑<br> Grenadines | 28 juin | 1995 A | 28 septembre | 1995 |
+| Sainte-Lucie | 20 mai | 2004 A | 20 août | 2004 |
 | Samoa | 24 mai | 1993 A | 24 août | 1993 |
 | Sao Tomé-et-Principe | 29 octobre | 1998 A | 29 janvier | 1999 |
 | Sénégal | 16 janvier | 1997 A | 16 avril | 1997 |
@@ -401,6 +406,7 @@ Champ d’application le 18 août 2020
 | Syrie | 20 juillet | 2001 A | 20 octobre | 2001 |
 | Tanzanie | 27 octobre | 1982 A | 28 avril | 1984 |
 | Thaïlande | 19 juin | 1997 A | 19 septembre | 1997 |
+| Timor-Leste | 12 octobre | 2022 A | 12 janvier | 2023 |
 | Togo | 19 juillet | 1989 A | 19 octobre | 1989 |
 | Tonga | 7 février | 1995 A | 7 mai | 1995 |
 | Trinité-et-Tobago | 3 février | 1989 A | 3 mai | 1989 |

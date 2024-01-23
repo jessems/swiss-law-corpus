@@ -4,8 +4,8 @@ sr: "0.747.341.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639"
 title: "Internationales Übereinkommen von 1978 über Normen für die Ausbildung, die Erteilung von Fähigkeitsausweisen und den Wachdienst von Seeleuten, vom 7. Juli 1978 (mit Anlage)"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20230101-de-xml-2.xml"
+version: "2024-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20240124/de/xml/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20240124-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Übersetzung
 
-Internationales Übereinkommen von 1978*<br>*über Normen für die Ausbildung, die Erteilung von<br>Fähigkeitsausweisen und den Wachdienst von Seeleuten
+Internationales Übereinkommen von 1978 *<br>*über Normen für die Ausbildung, die Erteilung von <br>Fähigkeitsausweisen und den Wachdienst von Seeleuten
 
 Abgeschlossen in London am 7. Juli 1978
 
@@ -23,7 +23,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 15. Dezember 1987
 
 In Kraft getreten für die Schweiz am 15. März 1988
 
-(Stand am 1. Januar 2023)
+(Stand am 24. Januar 2024)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -225,7 +225,7 @@ Geschehen zu London am 7. Juli 1978.
 
 Anlage
 
-Geltungsbereich am 18. August 2020
+Geltungsbereich am 24. Januar 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -262,7 +262,7 @@ Geltungsbereich am 18. August 2020
 | Deutschland | 28. Mai | 1982 | 28. April | 1984 |
 | Dominica | 21. Juni | 2000 B | 21. September | 2000 |
 | Dominikanische Republik | 9. Juni | 2016 B | 9. September | 2016 |
-| Dschibuti | 12. Oktober | 2015 | 12. Januar | 2016 |
+| Dschibuti | 12. Oktober | 2015 B | 12. Januar | 2016 |
 | Ecuador | 17. Mai | 1988 B | 17. August | 1988 |
 | El Salvador | 29. November | 2012 B | 1. März | 2013 |
 | Eritrea | 22. April | 1996 B | 22. Juli | 1996 |
@@ -274,12 +274,12 @@ Geltungsbereich am 18. August 2020
 | Gambia | 1. November | 1991 B | 1. Februar | 1992 |
 | Georgien | 19. April | 1994 B | 19. Juli | 1994 |
 | Ghana | 26. Januar | 1989 B | 26. April | 1989 |
-| Grenada | 28. Juni | 2004 B | 28. Juni | 2004 |
+| Grenada | 28. Juni | 2004 B | 28. September | 2004 |
 | Griechenland | 22. März | 1983 | 28. April | 1984 |
 | Guatemala | 17. September | 2002 B | 17. Dezember | 2002 |
 | Guinea | 5. August | 1994 B | 5. November | 1994 |
 | Guinea-Bissau | 24. Oktober | 2016 B | 24. Januar | 2017 |
-| Guyana | 26. November | 1997 | 26. Februar | 1998 |
+| Guyana | 26. November | 1997 B | 26. Februar | 1998 |
 | Haiti | 6. April | 1989 B | 6. Juli | 1989 |
 | Honduras | 24. September | 1985 B | 24. Dezember | 1985 |
 | Indien | 16. November | 1984 B | 16. Februar | 1985 |
@@ -336,7 +336,6 @@ Geltungsbereich am 18. August 2020
 | Namibia | 24. Januar | 2005 B | 24. April | 2005 |
 | Nauru | 18. Juni | 2018 B | 18. September | 2018 |
 | Neuseeland <sup>c</sup> | 30. Juli | 1986 B | 30. Oktober | 1986 |
-| Cook-Inseln | 30. Juli | 1986 | 30. Oktober | 1986 |
 | Nicaragua | 9. März | 2009 B | 9. Juni | 2009 |
 | Niederlande | 26. Juli | 1985 B | 26. Oktober | 1985 |
 | Aruba | 24. Dezember | 1985 | 1. Januar | 1986 |
@@ -360,6 +359,7 @@ Geltungsbereich am 18. August 2020
 | Russland | 9. Oktober | 1979 U | 28. April | 1984 |
 | Salomoninseln | 1. Juni | 1994 B | 1. September | 1994 |
 | Samoa | 24. Mai | 1993 B | 24. August | 1993 |
+| San Marino | 19. April | 2021 B | 19. Juli | 2021 |
 | São Tomé und Príncipe | 29. Oktober | 1998 B | 29. Januar | 1999 |
 | Saudi-Arabien | 29. November | 1990 B | 1. März | 1991 |
 | Schweden | 8. Januar | 1981 | 28. April | 1984 |
@@ -374,7 +374,7 @@ Geltungsbereich am 18. August 2020
 | Spanien | 21. Oktober | 1980 B | 28. April | 1984 |
 | Sri Lanka | 22. Januar | 1987 B | 22. April | 1987 |
 | St. Kitts und Nevis | 11. Juni | 2004 B | 11. Juni | 2004 |
-| St. Lucia | 20. Mai | 2004 B | 20. April | 2004 |
+| St. Lucia | 20. Mai | 2004 B | 20. August | 2004 |
 | St. Vincent und die Grenadinen | 28. Juni | 1995 B | 28. September | 1995 |
 | Südafrika | 27. Juli | 1983 B | 28. April | 1984 |
 | Sudan | 26. Februar | 1997 B | 26. Mai | 1997 |
@@ -382,6 +382,7 @@ Geltungsbereich am 18. August 2020
 | Syrien | 20. Juli | 2001 B | 20. Oktober | 2001 |
 | Tansania | 27. Oktober | 1982 B | 28. April | 1984 |
 | Thailand | 19. Juni | 1997 B | 19. September | 1997 |
+| Timor-Leste | 12. Oktober | 2022 B | 12. Januar | 2023 |
 | Togo | 19. Juli | 1989 B | 19. Oktober | 1989 |
 | Tonga | 7. Februar | 1995 B | 7. Mai | 1995 |
 | Trinidad und Tobago | 3. Februar | 1989 B | 3. Mai | 1989 |
