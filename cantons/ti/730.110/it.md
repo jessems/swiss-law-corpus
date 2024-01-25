@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "730.110"
 title: "Regolamento di applicazione della legge sulle commesse pubbliche e del concordato intercantonale sugli appalti pubblici"
 lang: "it"
-version: "2023-06-02"
-source: "https://www.lexfind.ch/tolv/230565/it"
+version: "2024-01-26"
+source: "https://www.lexfind.ch/tolv/234835/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22459"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Regolamento
 di applicazione della legge sulle commesse pubbliche e del concordato
 intercantonale sugli appalti pubblici
 (RLCPubb/CIAP)1
-del 12 settembre 2006 (stato 2 giugno 2023)
+del 12 settembre 2006 (stato 26 gennaio 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sulle commesse pubbliche del 20 febbraio 2001 e l’art. 2 del decreto legislativo
@@ -899,15 +899,14 @@ Legge sui musei etnografici regionali del 18 giugno 1990
 Legge sul cinema del 9 novembre 2005 e regolamento della legge sul cinema del 19 ottobre
 2010
 Regolamento del Fondo Swisslos del 7 novembre 2012
-Regolamento del Fondo Sport-toto del 18 gennaio 2011
+Regolamento del Fondo Sport del 18 gennaio 2011
 DFE
 Legge federale sull’assicurazione obbligatoria contro la disoccupazione e l’indennità per
 insolvenza del 25 giugno 1982 (LADI) e ordinanza sull’assicurazione obbligatoria contro la
 disoccupazione e l’indennità per insolvenza del 31 agosto 1983 (OADI)
 Allegati abrogati dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
-Allegato modificato dal R 31.5.2023; in vigore dal 2.6.2023 - BU 2023, 192; precedente modifica: BU
-2019, 218.
-
+Allegato modificato dal R 24.1.2024; in vigore dal 1.1.2024 - BU 2024, 24; precedenti modifiche: BU
+2019, 218; BU 2023, 192.
 79
 80
 
