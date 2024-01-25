@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 2 05"
 title: "Loi sur la navigation dans les eaux genevoises"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/218593/fr"
+version: "2024-01-26"
+source: "https://www.lexfind.ch/tolv/235206/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE H 2 05: Loi sur la navigation dans les eaux genevoises (LNav)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er mai 2018
+Dernières modifications au 26 janvier 2024
 
 Loi sur la navigation dans les
 eaux genevoises
@@ -150,10 +150,10 @@ même si l'occupation n'a subsisté qu'une partie de l'année.
 durée d'examen du dossier.
 4 Le montant des redevances annuelles est fixé par le Conseil d’Etat par voie réglementaire et varie, hors
 indexation :(3)
-a) entre 46 francs et 60 francs par m2, en fonction des dimensions globales des bateaux, pour les places
+a) entre 46 francs et 60 francs par m 2, en fonction des dimensions globales des bateaux, pour les places
 d’amarrage sur le lac;(3)
 b) entre 100 francs et 200 francs pour les amarrages sur les cours d'eau;
-c) entre 26 francs et 60 francs par m2, en fonction des dimensions globales des bateaux, pour les places
+c) entre 26 francs et 60 francs par m 2, en fonction des dimensions globales des bateaux, pour les places
 d’amarrage sur corps-morts;(3)
 d) entre 200 francs et 300 francs pour les places à terre;
 e) entre 50 francs et 200 francs pour les emplacements pour les planches à voile.
@@ -230,22 +230,8 @@ Autorisations pour bateaux étrangers
 Les détenteurs de bateaux habituellement stationnés à l'étranger doivent être au bénéfice d'une autorisation
 pour la mise à l’eau du bateau.
 
-Section 2(2)
-
-Contrôle de la capacité de conduire
-
-Art. 21(2) Mesures de contrôle
-1 Les mesures permettant de contrôler la capacité de conduire des conducteurs de bateaux ou des personnes
-impliquées dans un accident, notamment les tests préliminaires, l’usage de l’éthylomètre, l’analyse du sang et
-des urines, l’examen médical et le recours à l’avis d’experts, sont ordonnées par :
-a) le Ministère public;
-b) tout policier(5).
-2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver
-la compétence pour ordonner les mesures précitées à des policiers (5) titulaires d’un grade ou d’une fonction
-déterminés.
-Art. 22(2) Dispositions applicables
-Les articles 10 à 19 de l’ordonnance sur le contrôle de la circulation routière, du 28 mars 2007, s’appliquent par
-analogie.
+Section 2(7)
+[Art. 21, 22](7)
 
 Chapitre V
 
@@ -274,11 +260,7 @@ d’une autorisation de mise en service peuvent être accordées.
 l’ordonnance peuvent également être admis, sur dérogation, à prendre part à une manifestation.
 3 Cette règle s’applique par analogie aux conducteurs étrangers en ce qui concerne le permis de conduire.
 Art. 26
-
 Dérogations
-Source SILGENEVE PUBLIC, 4
-
-rsGE H 2 05: Loi sur la navigation dans les eaux genevoises (LNav)
 Dans le cadre d’une manifestation nautique autorisée, des dérogations à certaines dispositions relatives à la
 construction et à l’équipement de bateaux peuvent être accordées, si la sécurité de la navigation n’en est pas
 affectée.
@@ -291,6 +273,10 @@ Surveillance
 1 L’autorité compétente veille à ce qu’un contrôle particulier de la navigation ait lieu aux abords de la zone
 occupée par la manifestation.
 2 Au besoin, elle y pourvoit elle-même. Dans ce cas, les frais sont mis à la charge des organisateurs.
+Source SILGENEVE PUBLIC, 4
+
+rsGE H 2 05: Loi sur la navigation dans les eaux genevoises (LNav)
+
 Art. 29
 Signalisation
 1 L’autorité compétente fixe le lieu et le genre de signaux à installer ou à enlever durant la manifestation.
@@ -348,9 +334,6 @@ Art. 33
 Modalités
 L’autorisation mentionne les conditions auxquelles elle est soumise, ainsi que le nombre, le type et le numéro
 de contrôle des bateaux que son titulaire loue.
-Source SILGENEVE PUBLIC, 5
-
-rsGE H 2 05: Loi sur la navigation dans les eaux genevoises (LNav)
 Art. 34
 Obligations
 1 Les loueurs de bateaux ont l’obligation d’indiquer à leurs clients, notamment les endroits où la navigation est
@@ -362,7 +345,11 @@ de sauvetage.
 4 En cas de sinistre, ils sont tenus de porter immédiatement secours, même lorsque aucun de leurs bateaux ne
 navigue à ce moment-là.
 Art. 35
+
 Bateliers
+Source SILGENEVE PUBLIC, 5
+
+rsGE H 2 05: Loi sur la navigation dans les eaux genevoises (LNav)
 Les bateliers doivent être âgés de 18 ans révolus, savoir nager et être titulaires d'un permis de conduire pour
 bateaux de la catégorie utilisée.
 Art. 36
@@ -413,12 +400,12 @@ et frais liés à la mise en fourrière.
 4 Si, après sommation, le bateau n'est pas retiré, il peut être vendu aux enchères ou de gré à gré ou détruit
 selon son état.
 
-Chapitre VII(6)
+Chapitre VII
+
+(6)
 
 Gardes-ports
-Source SILGENEVE PUBLIC, 6
 
-rsGE H 2 05: Loi sur la navigation dans les eaux genevoises (LNav)
 Art. 40A(6) Compétences
 1 Les gardes-ports assument des tâches d’information et d’accueil des navigateurs, ainsi que de contrôle et de
 police portuaire, en particulier en vue du respect des règles de navigation dans les ports.
@@ -430,7 +417,11 @@ d) l’utilisation des places d’amarrage, des grues, des emplacements d’hive
 provisoire;
 e) la conformité des bouées et l’état d’entretien des bateaux;
 f) l’utilisation des prises électriques, des prises d’eau et des autres installations.
+Source SILGENEVE PUBLIC, 6
+
+rsGE H 2 05: Loi sur la navigation dans les eaux genevoises (LNav)
 3 Ils sont compétents pour prendre les dispositions nécessaires, afin de prévenir ou faire cesser les actes
+
 illicites, à savoir en particulier déplacer un bateau qui occupe sans droit une place d’amarrage, et pour dresser
 des procès-verbaux de contravention; au besoin, ils signalent les infractions à l’autorité compétente.
 4 Ils sont habilités, en tant qu’agents en uniforme, au sens de l’article 12, alinéa 2, de la loi d’application de la
@@ -465,13 +456,20 @@ Art. 40C(6) Arme de défense personnelle
 1 Les gardes-ports sont autorisés à porter une arme pour leur défense personnelle.
 2 Les conditions de port et d’usage relèvent d’un ordre de service.
 
-Chapitre VIII(6) Dispositions pénales
+Chapitre VIII
+
+(6)
+
+Dispositions pénales
+
 Art. 41
 Contraventions
 1 Les contrevenants à la présente loi ou à ses règlements d’application sont passibles de l'amende. (1)
 2 L’application d’autres dispositions pénales est réservée.
 
-Chapitre IX(6)
+Chapitre IX
+
+(6)
 
 Dispositions finales et transitoires
 
@@ -481,9 +479,6 @@ Le Conseil d’Etat fixe, par règlements, les dispositions relatives à l’app
 a) à l’usage des ports, des quais et des installations portuaires;
 b) à la composition et à l’organisation de la commission des ports, à la durée du mandat de ses membres et
 à ses frais d’administration;
-Source SILGENEVE PUBLIC, 7
-
-rsGE H 2 05: Loi sur la navigation dans les eaux genevoises (LNav)
 c) au montant des frais, émoluments et redevances perçus par les services de l’Etat.
 Art. 43
 Clause abrogatoire
@@ -493,9 +488,18 @@ Entrée en vigueur
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle.
 
 RSG
-H 2 05
 
 Intitulé
+
+Date
+d'adoption
+
+Entrée en
+vigueur
+Source SILGENEVE PUBLIC, 7
+
+rsGE H 2 05: Loi sur la navigation dans les eaux genevoises (LNav)
+H 2 05
 
 L sur la navigation dans les eaux
 genevoises
@@ -504,16 +508,11 @@ Modifications :
 2. n.t. : section 2 du chap. IV, 21, 22
 3. n.t. : 11/4 phr. 1, 11/4a, 11/4c
 4. n.t. : 3/1
-5. n.t. : rectification selon 7C/1, B 2 05 (21/1b,
-21/2)
-6. n. : (d. : chap. VII-VIII >> chap. VIII-IX) chap.
-VII, 40A, 40B, 40C
-
-Date
-d'adoption
-
-Entrée en
-vigueur
+5. n.t. : rectification selon 7C/1, B 2 05
+(21/1b, 21/2)
+6. n. : (d. : chap. VII-VIII >> chap. VIII-IX)
+chap. VII, 40A, 40B, 40C
+7. a. : section 2 du chap. IV, 21, 22
 
 17.03.2006
 
@@ -534,5 +533,9 @@ vigueur
 31.08.2017
 
 01.05.2018
+
+26.01.2024
+
+26.01.2024
 
 Source SILGENEVE PUBLIC, 8
