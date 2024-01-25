@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07"
 title: "Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes"
 lang: "fr"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230972/fr"
+version: "2024-01-26"
+source: "https://www.lexfind.ch/tolv/235207/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31840"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 07: Loi sur les agents de la police municipale, les contrôleurs munici
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er juillet 2023
+Dernières modifications au 26 janvier 2024
 
 Loi sur les agents de la police
 municipale, les contrôleurs
@@ -126,7 +126,7 @@ par délégation de pouvoir de l'Etat, relevant notamment de :
 7° la surveillance des chiens,
 8° l’exploitation d'entreprises vouées à la restauration, au débit de boissons, à l’hébergement et au
 divertissement;(7)
-b) les prescriptions fédérales que les agents de la police municipale sont habilités à faire appliquer. (3)
+b) les prescriptions fédérales que les agents de la police municipale sont habilités à faire appliquer.(3)
 Art. 10A(3) Tâches de police judiciaire
 1 En application de l’article 10A de la loi d’application du code pénal suisse et d’autres lois fédérales en matière
 pénale, du 27 août 2009, les agents de la police municipale exercent les tâches de police judiciaire incombant
@@ -139,8 +139,8 @@ rsGE F 1 07: Loi sur les agents de la police municipale, les contrôleurs munici
 2 Dans ces mêmes limites, ils sont compétents pour ordonner ou exécuter les mesures de contrainte qui peuvent
 
 l’être par la police aux termes du droit fédéral (art. 198, al. 2 CPP).
-3 Toutefois, seuls les commissaires (10) de police, au sens de l’article 6, lettre c, de la loi sur la police, du 9
-septembre 2014(10), sont compétents pour :
+3 Toutefois, seuls les commissaires de police au sens des articles 6, alinéa 3, et 12 de la loi sur la police, du 9
+septembre 2014, sont compétents pour :(13)
 a) ordonner l’arrestation provisoire et la conduite au poste de police municipale d’une personne soupçonnée,
 sur la base d’une enquête ou d’autres informations fiables, d’avoir commis un crime ou un délit (art. 217,
 al. 2, CPP);
@@ -304,6 +304,7 @@ rsGE F 1 07: Loi sur les agents de la police municipale, les contrôleurs munici
 11. n.t. : rectification selon 7C/1, B 2 05
 (11A/a)
 12. n.t. : 11/5
+13. n.t. : 10A/3 phr. 1
 
 23.09.2016
 20.11.2016
@@ -318,7 +319,9 @@ rsGE F 1 07: Loi sur les agents de la police municipale, les contrôleurs munici
 15.11.2022
 
 23.03.2023
+26.01.2024
 
 01.07.2023
+26.01.2024
 
 Source SILGENEVE PUBLIC, 5
