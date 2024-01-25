@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/797"
 title: "Accordo quadro del 28 agosto 2023 tra il Consiglio federale svizzero e il Governo della Repubblica di Slovenia concernente l’attuazione del secondo contributo svizzero ad alcuni Stati membri dell’Unione europea per la riduzione delle disparità economiche e sociali nell’Unione europea"
 lang: "it"
-version: "2023-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/797/20230828/it/xml/fedlex-data-admin-ch-eli-cc-2023-797-20230828-it-xml-2.xml"
+version: "2024-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/797/20240126/it/xml/fedlex-data-admin-ch-eli-cc-2023-797-20240126-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Traduzione
 
 Accordo quadro<br>tra il Consiglio federale svizzero e il Governo della Repubblica di Slovenia concernente l’attuazione del secondo contributo svizzero ad alcuni Stati membri dell’Unione europea per la riduzione delle disparità economiche e sociali nell’Unione europea
 
-Concluso il 28 agosto 2023<br>Applicato provvisoriamente dal 28 agosto 2023
+Concluso il 28 agosto 2023<br>Applicato provvisoriamente dal 28 agosto 2023<br>Entrato in vigore con scambio di note il 26 gennaio 2024[^1]
 
-(Stato 28 agosto 2023)
+(Stato 26 gennaio 2024)
 
 Il Consiglio federale svizzero <br>(in seguito denominato «Svizzera»)<br>e<br>il Governo della Repubblica di Slovenia<br>(in seguito denominato «Slovenia»),<br>in seguito congiuntamente denominati «Parti» e individualmente «Parte»,
 
@@ -51,7 +51,7 @@ convengono quanto segue:
 Ai fini del presente Accordo quadro valgono le seguenti definizioni:
 
 - – «contributo»: contributo finanziario massimo non rimborsabile concesso dalla Svizzera alla Slovenia in virtù del presente Accordo quadro;
-- – «accordo specifico per il Paese» (allegato[^1]): assegnazione tematica e geografica del contributo e regole specifiche concordate tra la Svizzera e la Slovenia nonché attribuzione delle responsabilità e dei compiti agli organismi coinvolti nell’attuazione del programma di cooperazione tra la Svizzera e la Slovenia e nelle misure di sostegno;
+- – «accordo specifico per il Paese» (allegato[^2]): assegnazione tematica e geografica del contributo e regole specifiche concordate tra la Svizzera e la Slovenia nonché attribuzione delle responsabilità e dei compiti agli organismi coinvolti nell’attuazione del programma di cooperazione tra la Svizzera e la Slovenia e nelle misure di sostegno;
 - – «memorandum d’intesa»: memorandum d’intesa tra l’Unione europea e la Svizzera relativo a un contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE nonché a sostegno della cooperazione in ambito migratorio, sottoscritto il 30 giugno 2022 e complessivamente pari a 1 302 000 000 franchi (un miliardo trecentodue milioni di franchi svizzeri), destinato ad alcuni Stati membri dell’UE per cooperare negli ambiti della coesione e della migrazione;
 - – «unità di coordinamento nazionale»: ente pubblico nazionale della Slovenia incaricato di attuare il programma di cooperazione tra la Svizzera e la Slovenia;
 - – «programma»: insieme coerente di componenti di programma in linea con le priorità, le politiche o le strategie della Slovenia realizzate con il sostegno fornito dal contributo, che formano un quadro unico globale di attuazione e di bilancio con obiettivi generali. Un programma può essere affiancato da un dialogo politico;
@@ -180,4 +180,5 @@ Fatto a Ljubljana il 28 agosto 2023 in due esemplari originali in lingua inglese
 | Per il <br>Consiglio federale svizzero: Ignazio Cassis | Per il <br>Governo della Repubblica di Slovenia: Aleksander Jevšek |
 |---|---|
 
-[^1]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/797 > Informazioni generali > Portata della pubblicazione > Pubblicazione mediante rimando.
+[^1]: RU 2024 50
+[^2]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/797 > Informazioni generali > Portata della pubblicazione > Pubblicazione mediante rimando.

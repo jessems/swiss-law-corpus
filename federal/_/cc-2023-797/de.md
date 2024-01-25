@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/797"
 title: "Rahmenabkommen vom 28. August 2023 zwischen dem Schweizerischen Bundesrat und der Republik von Slowenien über die Umsetzung des zweiten Schweizer Beitrags an ausgewählte Mitgliedstaaten der Europäischen Union zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der Europäischen Union"
 lang: "de"
-version: "2023-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/797/20230828/de/xml/fedlex-data-admin-ch-eli-cc-2023-797-20230828-de-xml-2.xml"
+version: "2024-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/797/20240126/de/xml/fedlex-data-admin-ch-eli-cc-2023-797-20240126-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ AS **2023** 797
 
 Rahmenabkommen<br>zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Slowenien über die Umsetzung des zweiten Schweizer Beitrags an ausgewählte Mitgliedstaaten der Europäischen Union zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der Europäischen Union
 
-Abgeschlossen am 28. August 2023 <br>Vorläufig angewendet ab dem 28. August 2023
+Abgeschlossen am 28. August 2023 <br>Vorläufig angewendet ab dem 28. August 2023 <br>In Kraft getreten durch Notenaustausch am 26. Januar 2024[^1]
 
-(Stand am 28. August 2023)
+(Stand am 26. Januar 2024)
 
 Der Schweizerische Bundesrat <br>(nachfolgend als «Schweiz» bezeichnet) <br>und <br>die Regierung der Republik Slowenien <br>(nachfolgend als «Slowenien» bezeichnet) <br>nachfolgend gemeinsam als «Parteien» und einzeln als «Partei» bezeichnet,
 
@@ -51,7 +51,7 @@ sind wie folgt übereingekommen:
 Für die Zwecke dieses Rahmenabkommens bezeichnet der Ausdruck:
 
 - – «Beitrag» den von der Schweiz im Rahmen dieses Rahmenabkommens gewährten, nicht rückzahlbaren finanziellen Beitrag an Slowenien;
-- – «länderspezifische Vereinbarung» (Anhang[^1]) die vereinbarte thematische und geografische Aufteilung des Beitrags und die spezifischen Regeln zwischen der Schweiz und Slowenien sowie die Zuweisung von Zuständigkeiten und Aufgaben an Einrichtungen, die an der Umsetzung des schweizerisch-slowenischen Zusammenarbeitsprogramms bzw. an Unterstützungsmassnahmen beteiligt sind;
+- – «länderspezifische Vereinbarung» (Anhang[^2]) die vereinbarte thematische und geografische Aufteilung des Beitrags und die spezifischen Regeln zwischen der Schweiz und Slowenien sowie die Zuweisung von Zuständigkeiten und Aufgaben an Einrichtungen, die an der Umsetzung des schweizerisch-slowenischen Zusammenarbeitsprogramms bzw. an Unterstützungsmassnahmen beteiligt sind;
 - – «Vereinbarung» die am 30. Juni 2022 unterzeichnete Vereinbarung zwischen der Europäischen Union und der Schweiz über einen Beitrag der Schweiz zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten und zur Zusammenarbeit im Bereich Migration in der Europäischen Union über einen Gesamtbetrag von 1 302 000 000 Schweizer Franken (eine Milliarde dreihundertzwei Millionen Schweizer Franken) an ausgewählte EU-Mitgliedstaaten für die Zusammenarbeit in den Bereichen Kohäsion und Migration;
 - – «Nationale Koordinationsstelle» die nationale öffentliche Behörde von Slowenien, die für die Umsetzung des schweizerisch-slowenischen Zusammenarbeitsprogramms zuständig ist;
 - – «Programm» ein kohärentes Paket von Programmkomponenten, die im Einklang mit den nationalen Prioritäten, Politiken und Strategien von Slowenien mithilfe des Beitrags umgesetzt werden und einen einzigen umfassenden Durchführungs- und Haushaltsrahmen mit übergeordneten Zielen bilden; die Programme können von einem politischen Dialog begleitet werden;
@@ -180,4 +180,5 @@ Unterzeichnet in Ljubljana am 28. August 2023 in zwei Ausfertigungen in englisch
 | Für den <br>Schweizerischen Bundesrat: Ignazio Cassis | Für die <br>Regierung der Republik Slowenien: Aleksander Jevšek |
 |---|---|
 
-[^1]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/797 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^1]: AS 2024 50
+[^2]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/797 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
