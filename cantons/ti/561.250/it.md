@@ -3,17 +3,16 @@ jurisdiction: "TI"
 number: "561.250"
 title: "Regolamento concernente le tasse per prestazioni della polizia cantonale"
 lang: "it"
-version: "2021-01-29"
-source: "https://www.lexfind.ch/tolv/195112/it"
+version: "2024-01-26"
+source: "https://www.lexfind.ch/tolv/234837/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20761"
 format: "pdf"
 ---
 
 561.250
-
 Regolamento
 concernente le tasse per prestazioni della polizia cantonale
-(del 29 settembre 2016)
+del 29 settembre 2016 (stato 26 gennaio 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visti l’art. 10 della legge sulla polizia del 12 dicembre 1989 e l’art. 4 del regolamento sulla polizia del
@@ -115,6 +114,8 @@ rilascio copia del formulario «incidente della circolazione per
 il quale non si è proceduto all’accertamento dei fatti», tassa
 unica
 fr. 10.–
+–
+fax, per ogni pagina inviata:
 
 Art. modificato dal R 27.1.2021; in vigore dal 29.1.2021 - BU 2021, 63; precedenti modifiche: BU 2019,
 129 e 142; BU 2020, 25.
@@ -124,8 +125,6 @@ Art. modificato dal R 27.1.2021; in vigore dal 29.1.2021 - BU 2021, 63; preceden
 1
 
 561.250
-–
-fax, per ogni pagina inviata:
 –
 in Svizzera
 fr. 1.–
@@ -254,12 +253,11 @@ fr. 100.–
 –
 accertamento uso stupefacenti (DrugWipe) quando positivo
 fr. 60.–
+–
+rilevamento delle impronte digitali per procedure
 2
 
 561.250
-–
-
-rilevamento delle impronte digitali per procedure
 amministrative e private, compresi certificazione e rilascio
 delle copie
 fr. 100.–
@@ -386,11 +384,12 @@ Costi effettivi
 costi di trasporto
 Costi effettivi
 Cancellazione dati da dispositivi elettronici:
+–
+cancellazione completa dal dispositivo
+fr. 120.–
 3
 
 561.250
-–
-cancellazione completa dal dispositivo
 –
 cancellazione selettiva dal dispositivo
 j) Prestazioni varie dipendenti da libero impegno contrattuale
@@ -402,26 +401,28 @@ Prestazioni di formazione:
 organizzazione e gestione della formazione per aspiranti
 agenti di polizia, assistenti e ausiliari di polizia
 –
-organizzazione e gestione di corsi di perfezionamento
-e specializzazione per agenti di polizia
+organizzazione e gestione di corsi di perfezionamento e
+specializzazione per agenti di polizia
 –
 organizzazione e gestione di ogni altro corso a favore
 di terzi, o per partecipazione, da parte di terzi, a corsi
 organizzati dalla polizia
-k) …
 
-fr. 120.–
 fr. 600.–
-Costi effettivi
-Costi effettivi
-Costi effettivi
-Costi effettivi
+Importo forfettario
+Importo forfettario
+Importo forfettario
+Importo forfettario2
 
 Le prestazioni di cui alle lettere a) - i) sono assoggettate all’imposta sul valore aggiunto
 conformemente alla legge federale concernente l’imposta sul valore aggiunto del 12 giugno 2009.
+L’importo forfettario delle prestazioni di cui alla lettera j) può essere adeguato in sede di consuntivo
+al fine di coprire i costi effettivi sostenuti dalla Polizia cantonale per erogare la prestazione. L’importo
+forfettario di base può essere aggiornato annualmente, prima dell’inizio della prestazione, in base
+all’analisi dei costi effettivi sostenuti negli esercizi precedenti.3
 1Il conteggio delle tasse dovute è allestito dalla polizia cantonale conformemente all’art.
 Art. 2
-5 del regolamento sulla polizia del 6 marzo 1990.2
+5 del regolamento sulla polizia del 6 marzo 1990.4
 2Gli importi elencati all’art. 1 lett. b) - i) sono da intendersi come forfettari. Si procede ad un
 adeguamento secondo la lett. a) di questo decreto soltanto nei casi per i quali è fatta esplicita
 menzione, oppure nei casi che comportano un particolare dispendio di lavoro e/o materiale.
@@ -438,13 +439,14 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed en
 il 1° ottobre 2016.
 Disposizione transitoria della modifica del 27 gennaio 2021
 Le tariffe di cui all’art.1 lett. d) cfr. 2 relative allarmi già collegati con la polizia entrano in vigore con
-la modifica dell’allacciamento ma al più tardi entro il 30 giugno 2021.3
+la modifica dell’allacciamento ma al più tardi entro il 30 giugno 2021.5
 Pubblicato nel BU 2016, 410.
 
+Lett. modificata dal R 24.1.2024; in vigore dal 26.1.2024 - BU 2024, 19.
+Frase modificata dal R 24.1.2024; in vigore dal 26.1.2024 - BU 2024, 19.
+4 Cpv. modificato dal R 27.1.2021; in vigore dal 29.1.2021 - BU 2021, 63.
+5 Disposizione transitoria introdotta dal R 27.1.2021; in vigore dal 29.1.2021 - BU 2021, 66.
 2
 3
 
 4
-
-Cpv. modificato dal R 27.1.2021; in vigore dal 29.1.2021 - BU 2021, 63.
-Disposizione transitoria introdotta dal R 27.1.2021; in vigore dal 29.1.2021 - BU 2021, 66.
