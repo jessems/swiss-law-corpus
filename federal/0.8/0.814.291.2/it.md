@@ -4,8 +4,8 @@ sr: "0.814.291.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031"
 title: "Protocollo del 1992 del 27 novembre 1992 che modifica la Convenzione internazionale del 1969 sulla responsabilità civile per i danni derivanti da inquinamento da idrocarburi (con allegato)"
 lang: "it"
-version: "2020-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20200609/it/xml/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20200609-it-xml-5.xml"
+version: "2024-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20240129/it/xml/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20240129-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Protocollo del 1992<br>che modifica la Convenzione internazionale del 1969<br>su
 
 Concluso a Londra il 27 novembre 1992<br>Approvato dall’Assemblea federale l’11 dicembre 1995[^1]<br>Ratificato dalla Svizzera con strumento depositato il 4 luglio 1996<br>Entrato in vigore per la Svizzera il 4 luglio 1997
 
-(Stato 9 giugno 2020)
+(Stato 29 gennaio 2024)
 
 Le Parti del presente Protocollo,
 
@@ -193,7 +193,7 @@ Nel caso in cui uno Stato, al momento di un incidente, sia nel contempo Parte de
 
 # Articolo XII<sup>ter</sup>Clausole finali
 
-Le clausole finali della presente Convenzione sono gli articoli 12-18 del Protocollo del 1992 che modifica la Convenzione del 1969 sulla responsabilità. Nella presente Convenzione, i riferimenti agli Stati contraenti sono considerati riferimenti agli Stati contraenti del presente Protocollo.
+Le clausole finali della presente Convenzione sono gli articoli 12–18 del Protocollo del 1992 che modifica la Convenzione del 1969 sulla responsabilità. Nella presente Convenzione, i riferimenti agli Stati contraenti sono considerati riferimenti agli Stati contraenti del presente Protocollo.
 
 ###### Art. 10
 
@@ -311,9 +311,9 @@ Fatto a Londra, il 27 novembre 1992.
 
 (Seguono le firme)
 
-Campo d’applicazione il 9 giugno 2020
+Campo d’applicazione il 29 gennaio 2024
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 30 giugno | 2005 A | 30 giugno | 2006 |
 | Algeria | 11 giugno | 1998 A | 11 giugno | 1999 |
@@ -329,7 +329,6 @@ Campo d’applicazione il 9 giugno 2020
 | Belgio | 6 ottobre | 1998 A | 6 ottobre | 1999 |
 | Belize | 27 novembre | 1998 A | 27 novembre | 1999 |
 | Benin | 5 febbraio | 2010 A | 5 febbraio |  |
-| Brasile | 18 gennaio | 2008 | 17 aprile | 2008 |
 | Brunei | 3 gennaio | 2002 A | 3 gennaio | 2003 |
 | Bulgaria | 28 novembre | 2003 A | 28 novembre | 2004 |
 | Cambogia | 8 giugno | 2001 A | 8 giugno | 2002 |
@@ -344,8 +343,10 @@ Campo d’applicazione il 9 giugno 2020
 | Colombia | 19 novembre | 2001 A | 19 novembre | 2002 |
 | Comore | 15 gennaio | 2000 A | 15 gennaio | 2001 |
 | Congo (Brazzaville) | 7 agosto | 2002 A | 7 agosto | 2003 |
-| Corea (Sud)* | 7 marzo | 1997 A | 16 maggio | 1998 |
+| Corea del Sud* | 7 marzo | 1997 A | 16 maggio | 1998 |
+| Corea del Nord | 13 luglio | 2021 A | 13 luglio | 2022 |
 | Costa d’Avorio | 8 luglio | 2013 A | 8 luglio | 2014 |
+| Costa Rica | 19 maggio | 2021 A | 19 maggio | 2022 |
 | Croazia | 12 gennaio | 1998 A | 12 gennaio | 1999 |
 | Danimarca | 30 maggio | 1995 | 30 maggio | 1996 |
 | Dominica | 31 agosto | 2001 A | 31 agosto | 2002 |
@@ -354,7 +355,7 @@ Campo d’applicazione il 9 giugno 2020
 | Egitto | 21 aprile | 1995 A | 30 maggio | 1996 |
 | El Salvador | 2 gennaio | 2002 A | 2 gennaio | 2003 |
 | Emirati Arabi Uniti | 19 novembre | 1997 A | 19 novembre | 1998 |
-| Estonia | 8 agosto | 2004 A | 8 agosto | 2005 |
+| Estonia | 6 agosto | 2004 A | 6 agosto | 2005 |
 | Figi | 30 novembre | 1999 A | 30 novembre | 2000 |
 | Filippine | 7 luglio | 1997 A | 7 luglio | 1998 |
 | Finlandia | 24 novembre | 1995 | 24 novembre | 1996 |
@@ -372,14 +373,15 @@ Campo d’applicazione il 9 giugno 2020
 | Grenada | 7 gennaio | 1998 A | 7 gennaio | 1999 |
 | Guatemala | 2 agosto | 2016 A | 2 agosto | 2017 |
 | Guinea | 2 ottobre | 2002 A | 2 ottobre | 2003 |
+| Guinea-Bissau | 12 maggio | 2022 A | 12 maggio | 2023 |
 | Guyana | 20 febbraio | 2019 A | 20 febbraio | 2020 |
+| Honduras | 26 giugno | 2019 A | 26 giugno | 2020 |
 | India | 15 novembre | 1999 A | 15 novembre | 2000 |
 | Indonesia | 6 luglio | 1999 A | 6 luglio | 2000 |
 | Iran | 24 ottobre | 2007 A | 24 ottobre | 2008 |
+| Iraq | 30 settembre | 2021 A | 30 settembre | 2022 |
 | Irlanda* | 15 maggio | 1997 A | 16 maggio | 1998 |
 | Islanda | 13 novembre | 1998 A | 13 novembre | 1999 |
-| Honduras | 26 giugno | 2019 A | 26 giugno | 2020 |
-| Isole Cook | 12 marzo | 2007 A | 12 marzo | 2008 |
 | Isole Marshall | 16 ottobre | 1995 A | 16 ottobre | 1996 |
 | Israele | 21 ottobre | 2004 A | 21 ottobre | 2005 |
 | Italia | 16 settembre | 1999 A | 16 settembre | 2000 |
@@ -396,7 +398,7 @@ Campo d’applicazione il 9 giugno 2020
 | Maldive | 20 maggio | 2005 A | 20 maggio | 2006 |
 | Malta | 6 gennaio | 2000 A | 6 gennaio | 2001 |
 | Marocco | 22 agosto | 2000 | 22 agosto | 2001 |
-| Mauritania | 4 maggio | 2012 A | 4 maggio | 2012 |
+| Mauritania | 4 maggio | 2012 A | 4 maggio | 2013 |
 | Maurizio** | 6 dicembre | 1999 A | 6 dicembre | 2000 |
 | Messico | 13 maggio | 1994 A | 30 maggio | 1996 |
 | Moldova | 11 ottobre | 2005 A | 11 ottobre | 2006 |
@@ -406,19 +408,20 @@ Campo d’applicazione il 9 giugno 2020
 | Mozambico | 26 aprile | 2002 A | 26 aprile | 2003 |
 | Myanmar | 12 luglio | 2016 A | 12 luglio | 2017 |
 | Namibia | 18 dicembre | 2002 A | 18 dicembre | 2003 |
-| Nauru | 30 marzo | 2020 A | 23 marzo | 2021 |
+| Nauru | 23 marzo | 2020 A | 23 marzo | 2021 |
 | Nicaragua | 4 aprile | 2014 A | 4 aprile | 2015 |
 | Nigeria | 24 maggio | 2002 A | 24 maggio | 2003 |
-| Niue | 27 giugno | 2012 A | 27 giugno | 2013 |
 | Norvegia | 3 aprile | 1995 | 30 maggio | 1996 |
 | Nuova Zelanda <sup>a</sup> | 25 giugno | 1998 A | 25 giugno | 1999 |
+| Cook, Isole | 12 marzo | 2007 A | 12 marzo | 2008 |
+| Niue | 27 giugno | 2012 A | 27 giugno | 2013 |
 | Oman | 8 luglio | 1994 A | 30 maggio | 1996 |
 | Paesi Bassi | 15 novembre | 1996 A | 15 novembre | 1997 |
 | Aruba | 12 aprile | 2006 | 12 aprile | 2006 |
 | Curaçao | 10 ottobre | 2010 | 10 ottobre | 2010 |
 | Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba) | 10 ottobre | 2010 | 10 ottobre | 2010 |
 | Sint Maarten | 10 ottobre | 2010 | 10 ottobre | 2010 |
-| Pakistan | 2 marzo | 2005 | 2 marzo | 2006 |
+| Pakistan | 2 marzo | 2005 A | 2 marzo | 2006 |
 | Palau | 29 settembre | 2011 A | 29 settembre | 2012 |
 | Panama | 18 marzo | 1999 A | 18 marzo | 2000 |
 | Papua Nuova Guinea | 23 gennaio | 2001 A | 23 gennaio | 2002 |
@@ -450,8 +453,9 @@ Campo d’applicazione il 9 giugno 2020
 | Saint Vincent e Grenadine | 9 ottobre | 2001 A | 9 ottobre | 2002 |
 | Salomone, Isole | 30 giugno | 2004 A | 30 giugno | 2005 |
 | Samoa | 1° febbraio | 2002 A | 1° febbraio | 2003 |
+| San Marino | 19 aprile | 2021 A | 19 aprile | 2022 |
 | Seicelle | 23 luglio | 1999 A | 23 luglio | 2000 |
-| Senegal | 2 agosto | 2011 | 2 agosto | 2012 |
+| Senegal | 2 agosto | 2011 A | 2 agosto | 2012 |
 | Serbia | 25 maggio | 2011 A | 25 dicembre | 2012 |
 | Sierra Leone | 4 giugno | 2001 A | 4 giugno | 2002 |
 | Singapore | 18 settembre | 1997 A | 18 settembre | 1998 |
@@ -481,7 +485,7 @@ Campo d’applicazione il 9 giugno 2020
 | Yemen | 20 settembre | 2006 A | 20 settembre | 2007 |
 | * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi in inglese <br>possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure presso la <br>Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. non si applica a Tokelau. |  |  |  |  |
 
-[^1]: RU 1998 1031; FF 1995 IV 229 Art. 1 cpv. 1 let. c del DF del 11 dic. 1995 (RU 1998 1015).
+[^1]: RU 1998 1031; FF 1995 IV 229 Art. 1 cpv. 1 lett. c del DF del 11 dic. 1995 (RU 1998 1015).
 [^2]: RS 0.814.291
 [^3]: [RU 1998 1046]
 [^4]: RS 0.814.291
