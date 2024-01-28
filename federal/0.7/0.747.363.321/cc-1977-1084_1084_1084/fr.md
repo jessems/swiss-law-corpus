@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Convention du 20 octobre 1972 sur le règlement international de 1972 pour prévenir les abordages en mer (avec règlement et annexes)"
 lang: "fr"
-version: "2023-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20230530/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20230530-fr-xml-4.xml"
+version: "2024-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20240129/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20240129-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>sur le règlement international de 1972<br>pour prévenir les abor
 
 Conclue à Londres le 20 octobre 1972<br>Approuvée par l’Assemblée fédérale le 24 septembre 1975[^1]<br>Instrument de ratification déposé par la Suisse le 30 décembre 1975<br>Entrée en vigueur pour la Suisse le 15 juillet 1977
 
-(État le 30 mai 2023)
+(État le 29 janvier 2024)
 
 Les parties à la présente Convention,
 
@@ -1035,7 +1035,7 @@ Annexe IV
 - a) morceau de toile de couleur orange soit avec un carré et un cercle de couleur noire soit avec un autre symbole approprié (pour repérage aérien);
 - b) colorant.
 
-Champ d’application le 18 août 2020
+Champ d’application le 29 janvier 2024
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -1059,6 +1059,7 @@ Champ d’application le 18 août 2020
 | Belize | 9 avril | 1991 A | 9 avril | 1991 |
 | Bénin | 1<sup>er</sup> novembre | 1985 A | 1<sup>er</sup> novembre | 1985 |
 | Bolivie | 4 juin | 1999 A | 4 juin | 1999 |
+| Bosnie et Herzégovine | 22 septembre | 2020 A | 22 septembre | 2020 |
 | Brésil | 26 novembre | 1974 | 15 juillet | 1977 |
 | Brunéi | 5 février | 1987 A | 5 février | 1987 |
 | Bulgarie | 29 avril | 1975 | 15 juillet | 1977 |
@@ -1113,6 +1114,7 @@ Champ d’application le 18 août 2020
 | Grenade | 28 juin | 2004 A | 20 juin | 2004 |
 | Guatemala | 15 décembre | 1993 A | 15 décembre | 1993 |
 | Guinée | 19 janvier | 1981 A | 19 janvier | 1981 |
+| Guinée-Bissau | 12 mai | 2022 A | 12 mai | 2022 |
 | Guinée équatoriale | 24 avril | 1996 A | 24 avril | 1996 |
 | Guyana | 10 décembre | 1997 A | 10 décembre | 1997 |
 | Honduras | 24 septembre | 1985 A | 24 septembre | 1985 |
@@ -1195,6 +1197,7 @@ Champ d’application le 18 août 2020
 | Sainte-Hélène et dépendances <br> (Ascension et Tristan da <br> Cunha) | 8 août | 1977 A | 15 juillet | 1977 |
 | Russie | 9 novembre | 1973 A | 15 juillet | 1977 |
 | Saint-Kitts-et-Nevis | 11 juin | 2004 A | 11 juin | 2004 |
+| Saint-Marin | 19 avril | 2021 A | 19 avril | 2021 |
 | Saint-Vincent-et-les Grenadines | 28 octobre | 1983 A | 28 octobre | 1983 |
 | Sainte-Lucie | 20 mai | 2004 | 20 mai | 2004 |
 | Samoa | 23 octobre | 1979 A | 23 octobre | 1979 |
@@ -1202,17 +1205,18 @@ Champ d’application le 18 août 2020
 | Sénégal | 27 octobre | 1978 A | 27 octobre | 1978 |
 | Serbie-et-Monténégro | 23 mars | 1976 A | 15 juillet | 1977 |
 | Seychelles | 22 août | 1988 A | 22 août | 1988 |
-| Sierra Leone | 26 juillet | 2001 A | 26 juillet | 2001 |
+| Sierra Leone | 20 juillet | 2001 A | 20 juillet | 2001 |
 | Singapour | 29 avril | 1977 A | 15 juillet | 1977 |
 | Slovaquie | 30 janvier | 1995 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 12 novembre | 1992 S | 25 juin | 1991 |
-| Soudan | 11 mars | 2003 | 11 mars | 2003 |
+| Soudan | 11 mars | 2003 A | 11 mars | 2003 |
 | Sri Lanka | 4 janvier | 1978 A | 4 janvier | 1978 |
 | Suède | 28 avril | 1975 | 15 juillet | 1977 |
 | Suisse | 30 décembre | 1975 | 15 juillet | 1977 |
 | Syrie | 16 février | 1976 A | 15 juillet | 1977 |
 | Tanzanie | 16 mai | 2006 A | 16 mai | 2006 |
 | Thaïlande | 6 août | 1979 A | 6 août | 1979 |
+| Timor-Leste | 12 octobre | 2022 A | 12 octobre | 2022 |
 | Togo | 19 juillet | 1989 A | 19 juillet | 1989 |
 | Tonga | 12 avril | 1977 A | 15 juillet | 1977 |
 | Trinité-et-Tobago | 15 février | 1979 A | 15 février | 1979 |

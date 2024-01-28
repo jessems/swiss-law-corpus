@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Übereinkommen vom 20. Oktober 1972 über die internationalen Regeln zur Verhütung von Zusammenstössen auf See von 1972 (mit Seestrassenordnung und Anhängen)"
 lang: "de"
-version: "2023-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20230530/de/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20230530-de-xml-4.xml"
+version: "2024-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20240129/de/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20240129-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS**1977** 1084; BBl**1975** I 929
 
 Abgeschlossen in London am 20. Oktober 1972 <br>Von der Bundesversammlung genehmigt am 24. September 1975[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 30. Dezember 1975 <br>In Kraft getreten für die Schweiz am 15. Juli 1977
 
-(Stand am 30. Mai 2023)
+(Stand am 29. Januar 2024)
 
 Die vertragsschliessenden Parteien dieses Übereinkommens
 
@@ -1033,7 +1033,7 @@ Anhang IV
 - a) ein Stück orangefarbenes Segeltuch mit einem schwarzen Quadrat oder Kreis oder mit einem anderen entsprechenden Zeichen (zur Erkennung aus der Luft);
 - b) ein Seewasserfärber.
 
-Geltungsbereich am 18. August 2020
+Geltungsbereich am 29. Januar 2024
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N)<br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1056,6 +1056,7 @@ Geltungsbereich am 18. August 2020
 | Belize | 9. April | 1991 B | 9. April | 1991 |
 | Benin | 1. November | 1985 B | 1. November | 1985 |
 | Bolivien | 4. Juni | 1999 B | 4. Juni | 1999 |
+| Bosnien und Herzegowina | 22. September | 2020 B | 22. September | 2020 |
 | Brasilien | 26. November | 1974 | 15. Juli | 1977 |
 | Brunei | 5. Februar | 1987 B | 5. Februar | 1987 |
 | Bulgarien | 29. April | 1975 | 15. Juli | 1977 |
@@ -1063,7 +1064,6 @@ Geltungsbereich am 18. August 2020
 | China* | 7. Januar | 1980 B | 7. Januar | 1980 |
 | Hongkong <sup>a</sup> | 5. Juni | 1997 | 1. Juli | 1997 |
 | Macau <sup>b</sup> | 11. Dezember | 1999 | 20. Dezember | 1999 |
-| Cook-Inseln | 21. Dezember | 2001 B | 21. Dezember | 2001 |
 | Côte d’Ivoire | 5. Oktober | 1987 B | 5. Oktober | 1987 |
 | Dänemark | 24. Januar | 1974 | 15. Juli | 1977 |
 | Deutschland* | 14. Juli | 1976 | 15. Juli | 1977 |
@@ -1085,6 +1085,7 @@ Geltungsbereich am 18. August 2020
 | Griechenland | 17. Dezember | 1974 | 15. Juli | 1977 |
 | Guatemala | 15. Dezember | 1993 B | 15. Dezember | 1993 |
 | Guinea | 19. Januar | 1981 B | 19. Januar | 1981 |
+| Guinea-Bissau | 12. Mai | 2022 B | 12. Mai | 2022 |
 | Guyana | 10. Dezember | 1997 B | 10. Dezember | 1997 |
 | Honduras | 24. September | 1985 B | 24. September | 1985 |
 | Indien | 30. Mai | 1973 U | 15. Juli | 1977 |
@@ -1140,6 +1141,8 @@ Geltungsbereich am 18. August 2020
 | Namibia | 27. November | 2000 B | 27. November | 2000 |
 | Nauru | 18. Juni | 2018 B | 18. Juni | 2018 |
 | Neuseeland | 26. November | 1976 | 15. Juli | 1977 |
+| Cook-Inseln | 21. Dezember | 2001 B | 21. Dezember | 2001 |
+| Niue | 18. Mai | 2012 B | 18. Mai | 2012 |
 | Nicaragua | 2. Dezember | 1999 B | 2. Dezember | 1999 |
 | Niederlande | 4. Februar | 1976 B | 15. Juli | 1977 |
 | Aruba | 24. Dezember | 1995 | 1. Januar | 1986 |
@@ -1147,7 +1150,6 @@ Geltungsbereich am 18. August 2020
 | Karibische Gebiete <br> (Bonaire, Sint Eustatius und <br> Saba) | 24. Mai | 1984 B | 1. Juli | 1984 |
 | Sint Maarten | 24. Mai | 1984 B | 1. Juli | 1984 |
 | Nigeria | 17. Januar | 1974 B | 15. Juli | 1977 |
-| Niue | 18. Mai | 2012 B | 18. Mai | 2012 |
 | Norwegen | 13. August | 1974 | 15. Juli | 1977 |
 | Oman | 25. April | 1985 B | 25. April | 1985 |
 | Österreich | 8. Juni | 1977 B | 15. Juli | 1977 |
@@ -1163,6 +1165,7 @@ Geltungsbereich am 18. August 2020
 | Russland | 9. November | 1973 B | 15. Juli | 1977 |
 | Salomoninseln | 12. März | 1982 N | 7. Juli | 1978 |
 | Samoa | 23. Oktober | 1979 B | 23. Oktober | 1979 |
+| San Marino | 19. April | 2021 B | 19. April | 2021 |
 | São Tomé und Príncipe | 29. Oktober | 1998 B | 29. Oktober | 1998 |
 | Saudi-Arabien | 3. Juli | 1978 B | 3. Juli | 1978 |
 | Schweden | 28. April | 1975 | 15. Juli | 1977 |
@@ -1170,7 +1173,7 @@ Geltungsbereich am 18. August 2020
 | Senegal | 27. Oktober | 1978 B | 27. Oktober | 1978 |
 | Serbien | 23. März | 1976 B | 15. Juli | 1977 |
 | Seychellen | 22. August | 1988 B | 22. August | 1988 |
-| Sierra Leone | 26. Juli | 2001 B | 26. Juli | 2001 |
+| Sierra Leone | 20. Juli | 2001 B | 20. Juli | 2001 |
 | Singapur | 29. April | 1977 B | 15. Juli | 1977 |
 | Slowakei | 30. Januar | 1995 N | 1. Januar | 1993 |
 | Slowenien | 12. November | 1992 N | 25. Juni | 1991 |
@@ -1180,10 +1183,11 @@ Geltungsbereich am 18. August 2020
 | St. Lucia | 20. Mai | 2004 B | 20. Mai | 2004 |
 | St. Vincent und die Grenadinen | 28. Oktober | 1983 B | 28. Oktober | 1983 |
 | Südafrika | 20. Dezember | 1976 B | 15. Juli | 1977 |
-| Sudan | 11. März | 2003 | 11. März | 2003 |
+| Sudan | 11. März | 2003 B | 11. März | 2003 |
 | Syrien | 16. Februar | 1976 B | 15. Juli | 1977 |
 | Tansania | 16. Mai | 2006 B | 16. Mai | 2006 |
 | Thailand | 6. August | 1979 B | 6. August | 1979 |
+| Timor-Leste | 12. Oktober | 2022 B | 12. Oktober | 2022 |
 | Togo | 19. Juli | 1989 B | 19. Juli | 1989 |
 | Tonga | 12. April | 1977 B | 15. Juli | 1977 |
 | Trinidad und Tobago | 15. Februar | 1979 B | 15. Februar | 1979 |
@@ -1208,7 +1212,7 @@ Geltungsbereich am 18. August 2020
 | Palmyra | 1. April | 1977 B | 15. Juli | 1977 |
 | Pazifik-Inseln unter ameri-<br> kanischer Verwaltung | 1. April | 1977 B | 15. Juli | 1977 |
 | Puerto Rico | 1. April | 1977 B | 15. Juli | 1977 |
-| Wake, Midway, Johnston- <br> Inseln | 1. April | 1977 B | 15. Juli | 1977 |
+| Wake, Midway, <br> Johnston-Inseln | 1. April | 1977 B | 15. Juli | 1977 |
 | Vereinigtes Königreich* ** <sup>d</sup> | 28. Juni | 1974 | 15. Juli | 1977 |
 | Bermudas | 8. August | 1977 B | 15. Juli | 1977 |
 | Britische Jungferninseln | 8. August | 1977 B | 15. Juli | 1977 |

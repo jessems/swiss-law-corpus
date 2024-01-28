@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Convenzione del 20 ottobre 1972 sul regolamento internazionale del 1972 per prevenire gli abbordi in mare (con R e All.)"
 lang: "it"
-version: "2023-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20230530/it/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20230530-it-xml-4.xml"
+version: "2024-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20240129/it/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20240129-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sul regolamento internazionale del 1972<br>per prevenire gli abbo
 
 Conchiusa a Londra il 20 ottobre 1972<br>Approvata dall’Assemblea federale il 24 settembre 1975[^1]<br>Ratificata dalla Svizzera con strumento depositato il 30 dicembre 1975<br>Entrata in vigore per la Svizzera il 15 luglio 1977
 
-(Stato 30 maggio 2023)
+(Stato 29 gennaio 2024)
 
 Le Parti della presente Convenzione,
 
@@ -1035,7 +1035,7 @@ Allegato IV
 - a) pezzo di tela di colore arancio, sia con un quadrato o un cerchio di colore nero, sia con un altro simbolo adeguato (per il rilevamento aereo);
 - b) colorante.
 
-Campo d’applicazione il 18 agosto 2020
+Campo d’applicazione il 29 gennaio 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S)<br>Firma senza riserva di ratifica (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -1057,6 +1057,7 @@ Campo d’applicazione il 18 agosto 2020
 | Belize | 9 aprile | 1991 A | 9 aprile | 1991 |
 | Benin | 1° novembre | 1985 A | 1° novembre | 1985 |
 | Bolivia | 4 giugno | 1999 A | 4 giugno | 1999 |
+| Bosnia ed Erzegovina | 22 settembre | 2020 A | 22 settembre | 2020 |
 | Brasile | 26 novembre | 1974 | 15 luglio | 1977 |
 | Brunei | 5 febbraio | 1987 A | 5 febbraio | 1987 |
 | Bulgaria | 29 aprile | 1975 | 15 luglio | 1977 |
@@ -1106,6 +1107,7 @@ Campo d’applicazione il 18 agosto 2020
 | Grenada | 28 giugno | 2004 A | 28 giugno | 2004 |
 | Guatemala | 15 dicembre | 1993 A | 15 dicembre | 1993 |
 | Guinea | 19 gennaio | 1981 A | 19 gennaio | 1981 |
+| Guinea-Bissau | 12 maggio | 2022 A | 12 maggio | 2022 |
 | Guinea equatoriale | 24 aprile | 1996 A | 24 aprile | 1996 |
 | Guyana | 10 dicembre | 1997 A | 10 dicembre | 1997 |
 | Honduras | 24 settembre | 1985 A | 24 settembre | 1985 |
@@ -1184,11 +1186,12 @@ Campo d’applicazione il 18 agosto 2020
 | Saint Vincent e Grenadine | 28 ottobre | 1983 A | 28 ottobre | 1983 |
 | Salomone, Isole | 12 marzo | 1982 S | 7 luglio | 1978 |
 | Samoa | 23 ottobre | 1979 A | 23 ottobre | 1979 |
+| San Marino | 19 aprile | 2021 A | 19 aprile | 2021 |
 | São Tomé e Príncipe | 29 ottobre | 1998 A | 29 ottobre | 1998 |
 | Seicelle | 22 agosto | 1988 A | 22 agosto | 1988 |
 | Senegal | 27 ottobre | 1978 A | 27 ottobre | 1978 |
 | Serbia | 23 marzo | 11976 A | 15 luglio | 1977 |
-| Sierra Leone | 26 luglio | 2001 A | 26 luglio | 2001 |
+| Sierra Leone | 20 luglio | 2001 A | 20 luglio | 2001 |
 | Singapore | 29 aprile | 1977 A | 15 luglio | 1977 |
 | Siria | 16 febbraio | 1976 A | 15 luglio | 1977 |
 | Slovacchia | 30 gennaio | 1995 S | 1° gennaio | 1993 |
@@ -1206,11 +1209,12 @@ Campo d’applicazione il 18 agosto 2020
 | Scoglio Kingman | 1° aprile | 1977 A | 15 luglio | 1977 |
 | Territorio sotto tutela delle<br> Isole del Pacifico | 1° aprile | 1977 A | 15 luglio | 1977 |
 | Sudafrica | 20 dicembre | 1976 A | 15 luglio | 1977 |
-| Sudan | 11 marzo | 2003 | 11 marzo | 2003 |
+| Sudan | 11 marzo | 2003 A | 11 marzo | 2003 |
 | Svezia | 28 aprile | 1975 | 15 luglio | 1977 |
 | Svizzera | 30 dicembre | 1975 | 15 luglio | 1977 |
 | Tanzania | 16 maggio | 2006 A | 16 maggio | 2006 |
 | Thailandia | 6 agosto | 1979 A | 6 agosto | 1979 |
+| Timor Est | 12 ottobre | 2022 A | 12 ottobre | 2022 |
 | Togo | 19 luglio | 1989 A | 19 luglio | 1989 |
 | Tonga | 12 aprile | 1977 A | 15 luglio | 1977 |
 | Trinidad e Tobago | 15 febbraio | 1979 A | 15 febbraio | 1979 |
@@ -1226,13 +1230,7 @@ Campo d’applicazione il 18 agosto 2020
 | Venezuela | 3 agosto | 1983 A | 3 agosto | 1983 |
 | Vietnam | 18 dicembre | 1990 A | 18 dicembre | 1990 |
 | Yemen | 6 marzo | 1979 A | 6 marzo | 1979 |
-| * | Riserve e dichiarazioni. |  |  |  |
-| ** | Obiezioni. |  |  |  |
-|  | Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi possono essere consultati sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |
-| <sup>a</sup> | Dal 15 lug. 1977 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile dal 1° lug. 1997 anche alla RAS Hong Kong. |  |  |  |
-| <sup>b</sup> | Dal 22 mar. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese dell’11 dic. 1999, la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao. |  |  |  |
-| <sup>c</sup> | Il processo di retrocessione progressivo della Zona del Canale di Panama convenuto nell'anno 1977 entro le State Unite d'America e il Panama fosse terminato il 31 dic. 1999. Da quel tempo il Panama esercita la piena sovranità sul territorio della Zona del Canale e del proprio Canale. |  |  |  |
-| <sup>d</sup> | Allargamento dell'applicazione conformemente all'art. III della Conv. |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi possono essere consultati sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 15 lug. 1977 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile dal 1° lug. 1997 anche alla RAS Hong Kong.<sup>b</sup> Dal 22 mar. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese dell’11 dic. 1999, la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao.<sup>c</sup> Il processo di retrocessione progressivo della Zona del Canale di Panama convenuto nell'anno 1977 entro le State Unite d'America e il Panama fosse terminato il 31 dic. 1999. Da quel tempo il Panama esercita la piena sovranità sul territorio della Zona del Canale e del proprio Canale.<sup>d</sup> Allargamento dell'applicazione conformemente all’art. III della Conv. |  |  |  |  |
 
 [^1]: Art. 1 lett. a del DF del 24 set. 1975 (RU 1977 1074).
 [^2]: [RU 1965 693]
@@ -1281,8 +1279,8 @@ Campo d’applicazione il 18 agosto 2020
 [^45]: Introdotto dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
 [^46]: Nuovo testo giusta la Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 29 nov. 2003 (RU 2025 322).
 [^47]: Nuovo testo giusta la Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 29 nov. 2003 (RU 2025 322).
-[^48]: Introdotto dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^49]: Originaria lett. d. La correzione del 30 mag. 2023 concerne soltanto il testo tedesco (RU 2023 257).
+[^48]: Introdotto dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876). La correzione del 30 mag. 2023 concerne soltanto il testo tedesco (RU 2023 257).
+[^49]: Originaria lett. d.
 [^50]: Originaria lett. e.
 [^51]: Originaria lett. f.
 [^52]: Originaria lett. g.
