@@ -4,8 +4,8 @@ sr: "0.814.291.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031"
 title: "Protocole de 1992 du 27 novembre 1992 modifiant la Convention internationale de 1969 sur la responsabilité civile pour les dommages dus à la pollution par les hydrocarbures (avec annexe)"
 lang: "fr"
-version: "2020-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20200609/fr/xml/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20200609-fr-xml-5.xml"
+version: "2024-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20240129/fr/xml/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20240129-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument d’adhésion déposé par la Suisse le 4 juillet 1996
 
 Entré en vigueur pour la Suisse le 4 juillet 1997
 
-(État le 9 juin 2020)
+(État le 29 janvier 2024)
 
 Les Parties au présent Protocole,
 
@@ -317,7 +317,7 @@ Fait à Londres, ce vingt-sept novembre mil neuf cent quatre-vingt-douze.
 
 (Suivent les signatures)
 
-Champ d’application le 9 juin 2020
+Champ d’application le 29 janvier 2024
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -337,7 +337,6 @@ Champ d’application le 9 juin 2020
 | Belgique | 6 octobre | 1998 A | 6 octobre | 1999 |
 | Belize | 27 novembre | 1998 A | 27 novembre | 1999 |
 | Bénin | 5 février | 2010 A | 5 février | 2011 |
-| Brésil | 18 janvier | 2008 | 17 avril | 2008 |
 | Brunéi | 3 janvier | 2002 A | 3 janvier | 2003 |
 | Bulgarie | 28 novembre | 2003 A | 28 novembre | 2004 |
 | Cambodge | 8 juin | 2001 A | 8 juin | 2002 |
@@ -346,13 +345,15 @@ Champ d’application le 9 juin 2020
 | Cap-Vert | 4 juillet | 2003 A | 4 juillet | 2004 |
 | Chili | 29 mai | 2002 A | 29 mai | 2003 |
 | Chine | 5 janvier | 1999 A | 5 janvier | 2000 |
-| [tab] Hong Kong | 5 janvier | 1999 | 5 janvier | 2000 |
+| Hong Kong | 5 janvier | 1999 | 5 janvier | 2000 |
 | Macao | 24 juin | 2005 | 24 juin | 2005 |
 | Chypre | 12 mai | 1997 A | 12 mai | 1998 |
 | Colombie | 19 novembre | 2001 A | 19 novembre | 2002 |
 | Comores | 15 janvier | 2000 A | 15 janvier | 2001 |
 | Congo (Brazzaville) | 7 août | 2002 A | 7 août | 2003 |
+| Corée (Nord) | 13 juillet | 2021 A | 13 juillet | 2022 |
 | Corée (Sud)* | 7 mars | 1997 A | 16 mai | 1998 |
+| Costa Rica | 19 mai | 2021 A | 19 mai | 2022 |
 | Côte d’Ivoire | 8 juillet | 2013 A | 8 juillet | 2014 |
 | Croatie | 12 janvier | 1998 A | 12 janvier | 1999 |
 | Danemark | 30 mai | 1995 | 30 mai | 1996 |
@@ -363,7 +364,7 @@ Champ d’application le 9 juin 2020
 | Émirats arabes unis | 19 novembre | 1997 A | 19 novembre | 1998 |
 | Équateur | 11 décembre | 2007 A | 11 décembre | 2008 |
 | Espagne | 6 juillet | 1995 A | 6 juillet | 1996 |
-| Estonie | 8 août | 2004 A | 8 août | 2005 |
+| Estonie | 6 août | 2004 A | 6 août | 2005 |
 | Fidji | 30 novembre | 1999 A | 30 novembre | 2000 |
 | Finlande | 24 novembre | 1995 | 24 novembre | 1996 |
 | France | 29 septembre | 1994 | 30 mai | 1996 |
@@ -375,15 +376,16 @@ Champ d’application le 9 juin 2020
 | Grenade | 7 janvier | 1998 A | 7 janvier | 1999 |
 | Guatemala | 2 août | 2016 A | 2 août | 2017 |
 | Guinée | 2 octobre | 2002 A | 2 octobre | 2003 |
+| Guinée-Bissau | 12 mai | 2022 A | 12 mai | 2023 |
 | Guyana | 20 février | 2019 A | 20 février | 2020 |
 | Honduras | 26 juin | 2019 A | 26 juin | 2020 |
 | Hongrie | 30 mars | 2007 A | 30 mars | 2008 |
-| Îles Cook | 12 mars | 2007 A | 12 mars | 2008 |
 | Îles Marshall | 16 octobre | 1995 A | 16 octobre | 1996 |
 | Îles Salomon | 30 juin | 2004 A | 30 juin | 2005 |
 | Inde | 15 novembre | 1999 A | 15 novembre | 2000 |
 | Indonésie | 6 juillet | 1999 A | 6 juillet | 2000 |
 | Iran | 24 octobre | 2007 A | 24 octobre | 2008 |
+| Iraq | 30 septembre | 2021 A | 30 septembre | 2022 |
 | Irlande* | 15 mai | 1997 A | 16 mai | 1998 |
 | Islande | 13 novembre | 1998 A | 13 novembre | 1999 |
 | Israël | 21 octobre | 2004 A | 21 octobre | 2005 |
@@ -405,7 +407,7 @@ Champ d’application le 9 juin 2020
 | Malte | 6 janvier | 2000 A | 6 janvier | 2001 |
 | Maroc | 22 août | 2000 | 22 août | 2001 |
 | Maurice** | 6 décembre | 1999 A | 6 décembre | 2000 |
-| Mauritanie | 4 mai | 2012 A | 4 mai | 2012 |
+| Mauritanie | 4 mai | 2012 A | 4 mai | 2013 |
 | Mexique | 13 mai | 1994 A | 30 mai | 1996 |
 | Moldova | 11 octobre | 2005 A | 11 octobre | 2006 |
 | Monaco | 8 novembre | 1996 | 8 novembre | 1997 |
@@ -414,14 +416,15 @@ Champ d’application le 9 juin 2020
 | Mozambique | 26 avril | 2002 A | 26 avril | 2003 |
 | Myanmar | 12 juillet | 2016 A | 12 juillet | 2017 |
 | Namibie | 18 décembre | 2002 A | 18 décembre | 2003 |
-| Nauru | 30 mars | 2020 A | 23 mars | 2021 |
+| Nauru | 23 mars | 2020 A | 23 mars | 2021 |
 | Nicaragua | 4 avril | 2014 A | 4 avril | 2015 |
 | Nigéria | 24 mai | 2002 A | 24 mai | 2003 |
-| Nioué | 27 juin | 2012 A | 27 juin | 2013 |
 | Norvège | 3 avril | 1995 | 30 mai | 1996 |
 | Nouvelle-Zélande <sup>a</sup> | 25 juin | 1998 A | 25 juin | 1999 |
+| Îles Cook | 12 mars | 2007 A | 12 mars | 2008 |
+| Nioué | 27 juin | 2012 A | 27 juin | 2013 |
 | Oman | 8 juillet | 1994 A | 30 mai | 1996 |
-| Pakistan | 2 mars | 2005 | 2 mars | 2006 |
+| Pakistan | 2 mars | 2005 A | 2 mars | 2006 |
 | Palaos | 29 septembre | 2011 A | 29 septembre | 2012 |
 | Panama | 18 mars | 1999 A | 18 mars | 2000 |
 | Papouasie-Nouvelle-Guinée | 23 janvier | 2001 A | 23 janvier | 2002 |
@@ -456,10 +459,11 @@ Champ d’application le 9 juin 2020
 | Territoire britannique de<br> l’Océan Indien | 20 février | 1998 | 20 février | 1998 |
 | Russie* | 20 mars | 2000 A | 20 mars | 2001 |
 | Saint-Kitts-et-Nevis | 7 octobre | 2004 A | 7 octobre | 2005 |
+| Saint-Marin | 19 avril | 2021 A | 19 avril | 2022 |
 | Sainte-Lucie | 20 mai | 2004 A | 20 mai | 2005 |
 | Saint-Vincent-et-les Grenadines | 9 octobre | 2001 A | 9 octobre | 2002 |
 | Samoa | 1<sup>er</sup> février | 2002 A | 1<sup>er</sup> février | 2003 |
-| Sénégal | 2 août | 2011 | 2 août | 2012 |
+| Sénégal | 2 août | 2011 A | 2 août | 2012 |
 | Serbie | 25 mai | 2011 A | 25 décembre | 2012 |
 | Seychelles | 23 juillet | 1999 A | 23 juillet | 2000 |
 | Sierra Leone | 4 juin | 2001 A | 4 juin | 2002 |
