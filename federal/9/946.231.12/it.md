@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo"
 lang: "it"
-version: "2023-12-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20231221/it/xml/fedlex-data-admin-ch-eli-cc-2005-442-20231221-it-xml-2.xml"
+version: "2024-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20240130/it/xml/fedlex-data-admin-ch-eli-cc-2005-442-20240130-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della <br>Repubblica democratica del Congo
 
-del 22 giugno 2005 (Stato 21 dicembre 2023)
+del 22 giugno 2005 (Stato 30 gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -168,4 +168,4 @@ Allegato 2
 [^19]: Introdotta dal n. I 6 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 [^20]: La lista è consultabile al seguente indirizzo Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > The Democratic Republic of Congo Sanctions Committee > Sanctions List Materials.
 [^21]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
-[^22]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/816 > Informazioni generali > Portata
+[^22]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/43 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
