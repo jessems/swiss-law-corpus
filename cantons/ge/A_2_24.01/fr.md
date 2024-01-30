@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 24.01"
 title: "Règlement sur l’organisation des institutions de droit public"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234522/fr"
+version: "2024-01-31"
+source: "https://www.lexfind.ch/tolv/235078/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32056"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 31 janvier 2024
 
 Règlement sur l’organisation des
 institutions de droit public
@@ -97,8 +97,9 @@ a) président
 120 000 francs
 b) vice-président
 7 500 francs
-c) président de commission ou de comité
+c) président de commission ou de
 7 500 francs
+comité
 d) membre
 5 000 francs
 2 Les jetons de présence des membres du conseil des établissements de droit public principaux sont les
@@ -108,19 +109,18 @@ aucun
 b) vice-président
 500 francs par
 séance
-c) président de commission ou de comité
+c) président de commission ou de
 500 francs par
+comité
 séance
 d) membre
 500 francs par
 séance
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
 Art. 6(1)
-
-Autres institutions de droit public (art. 3, al. 1, lettres g, i, m à r, t, u et w, et 22, al. 1, de la
-loi)(5)
-1 La rémunération annuelle des membres du conseil des institutions figurant à l’article 3, alinéa 1, lettres g, i, m
-à r, t, u et w, de la loi est fixée comme suit :(5)
+Autres institutions de droit public (art. 3, al. 1, lettres g, i, m, s, t et v, et 22, al. 1, de la loi) (12)
+1 La rémunération annuelle des membres du conseil des institutions figurant à l’article 3, alinéa 1, lettres g, i,
+m, s, t et v, de la loi est fixée comme suit :(12)
 a) président
 45 000 francs
 b) vice-président
@@ -142,6 +142,61 @@ d) membre
 500 francs par
 séance
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
+Art. 6A(12) Fondations immobilières de droit public (art. 3, al. 1, lettres n à r, et 22, al. 1, de la loi)
+1 La rémunération annuelle des membres du conseil de la Fondation HBM Camille Martin, de la Fondation HBM
+Emma Kammacher, de la Fondation HBM Jean Dutoit, de la Fondation HBM Emile Dupont et de la Fondation
+René et Kate Block (ci-après : fondations immobilières) est fixée comme suit :
+a) président
+45 000 francs
+b) vice-président
+7 500 francs
+c) secrétaire
+7 500 francs
+d) membre
+5 000 francs
+2 Les jetons de présence pour les séances de conseil des fondations immobilières sont les suivants :
+a) président
+aucun
+Source SILGENEVE PUBLIC, 2
+
+rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
+b)
+
+vice-président
+
+500 francs par
+séance
+c) secrétaire
+500 francs par
+séance
+d) membre
+500 francs par
+séance
+3 La rémunération pour les séances de commission et pour les vacations des membres de conseil des
+fondations immobilières est la suivante :
+a) président
+aucune
+b) vice-président
+100 francs par heure,
+max. 7 500 francs par
+an
+c) secrétaire
+100 francs par heure,
+max. 7 500 francs par
+an
+d) membre
+100 francs par heure,
+max. 5 000 francs par
+an
+4 Par vacation, on entend toute activité exercée en dehors des séances de conseil et de commission, pour le
+compte et sur ordre de la fondation immobilière et dûment validée par le bureau de la commission administrative
+des fondations immobilières de droit public au sens de l'article 14F de la loi générale sur le logement et la
+protection des locataires, du 4 décembre 1977 (ci-après : la commission administrative).
+5 La présidente ou le président de la commission administrative perçoit une rémunération annuelle de
+45 000 francs, non cumulable avec la rémunération prévue à l'alinéa 1. Seuls les membres de la commission
+administrative qui ne sont pas présidente ou président d'une fondation immobilière touchent des jetons de
+présence à hauteur de 500 francs par séance.
+6 Il n’y a pas d’indemnités forfaitaires pour frais.
 Art. 7(1)
 Caisse publique de prêts sur gages (art. 3, al. 1, lettre h, et 22, al. 1, de la loi)
 1 La rémunération annuelle des membres du conseil de la caisse publique de prêts sur gages est fixée comme
@@ -158,13 +213,7 @@ d) membre
 a) président
 200 francs par
 séance
-Source SILGENEVE PUBLIC, 2
-
-rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
-b)
-
-vice-président
-
+b) vice-président
 200 francs par
 séance
 c) administrateur-délégué
@@ -190,9 +239,17 @@ a) président
 85 francs par heure
 b) vice-président
 65 francs par heure
-c) membre
+Source SILGENEVE PUBLIC, 3
+
+rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
+c)
+
+membre
+
 65 francs par heure
+
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
+
 Art. 9(1)
 Maison de Vessy (art. 3, al. 1, lettre k, et 22, al. 1, de la loi)
 1 La rémunération annuelle des membres du conseil de la Maison de Vessy est fixée comme suit :
@@ -240,14 +297,8 @@ c) membre
 65 francs par heure
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
 Art. 11(11)
-Art. 12(1)
-
-Fondation pour les zones agricoles spéciales (art. 3, al. 1, lettre v, et 22, al. 1, de la loi)
-Source SILGENEVE PUBLIC, 3
-
-rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
+Art. 12(1) Fondation pour les zones agricoles spéciales (art. 3, al. 1, lettre u, et 22, al. 1, de la loi) (12)
 1 La rémunération annuelle des membres du conseil de la Fondation pour les zones agricoles spéciales est
-
 fixée comme suit :
 a) président
 1 800 francs
@@ -275,6 +326,9 @@ relative à l’office cantonal des assurances sociales, du 20 septembre 2002, a
 loi sur la Fondation officielle de la jeunesse, du 3 juin 2016, et art. 7, al. 3, de la loi relative
 aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation
 socioculturelle, du 15 mai 1998)
+Source SILGENEVE PUBLIC, 4
+
+rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
 Les montants de la rémunération indiqués à l’article 6 sont applicables aux membres des conseils de l’office
 cantonal des assurances sociales, de la Fondation officielle de la jeunesse et de la Fondation genevoise pour
 l’animation socioculturelle.
@@ -327,10 +381,6 @@ b) vice-président
 c) membre
 100 francs par heure(10)
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
-Source SILGENEVE PUBLIC, 4
-
-rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
-
 Art. 20(1)
 
 Autorité cantonale de surveillance des fondations et des institutions de prévoyance (art. 22,
@@ -356,6 +406,10 @@ c) membre
 500 francs par
 séance
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
+
+Source SILGENEVE PUBLIC, 5
+
+rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
 Art. 21(1)
 
 Fonds cantonal de compensation de l’assurance-maternité (art. 22, al. 1, de la loi ainsi
@@ -406,11 +460,7 @@ président de commission n’est pas cumulable.
 la séance.
 3 Si un membre du conseil cesse d’exercer ses fonctions en cours d’année, l’indemnité annuelle lui est versée
 pro rata temporis.
-Source SILGENEVE PUBLIC, 5
-
-rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
 4 Toute indemnité ou tout jeton de présence touché par un membre du conseil dans le cadre de la représentation
-
 de l’institution au sein d’une autre entité est reversé à l’institution. L’institution reverse au membre une somme
 à concurrence du montant versé, mais au maximum selon le tarif des jetons de présence. Lorsque le membre
 du conseil est nommé président de l’entité externe, le montant maximal des jetons de présence est porté à
@@ -428,6 +478,9 @@ de l’égalité des salaires menée en leur sein, mandater à leur choix une en
 de l’article 13d, alinéa 1, lettre a, une organisation au sens de l’article 13d, alinéa 1, lettre b, ou une
 représentation des travailleurs au sens de l’article 13d, alinéa 1, lettre b, de la loi fédérale sur l’égalité entre
 femmes et hommes, du 24 mars 1995.
+Source SILGENEVE PUBLIC, 6
+
+rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
 2 Les personnes en apprentissage ne sont pas comptabilisées dans l'effectif de 100 personnes.
 3 Les institutions publient les résultats détaillés de l'analyse de l'égalité des salaires et de sa vérification.
 
@@ -471,9 +524,6 @@ ayant le droit de vote.
 6 Les institutions peuvent faire appel au service des votations et élections notamment pour le dépouillement ou
 le vote électronique. L’article 33 du règlement d’application de la loi sur l’exercice des droits politiques, du
 12 décembre 1994, est applicable.
-Source SILGENEVE PUBLIC, 6
-
-rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
 Art. 31A(8) Respect de la parité : principe (art. 15, al. 3, et 15A à 15C de la loi)
 1 Lorsque plusieurs personnes doivent être élues, il doit y avoir autant de candidates élues que de candidats
 élus.
@@ -489,7 +539,12 @@ A défaut de règles spécifiques, la procédure prévue par la loi sur l’exer
 1982, s’applique.
 Art. 33(1) Communication, constatation et validation des résultats (art. 39 et 47, al. 3, de la loi)
 1 L’institution communique les résultats de l’élection au département chargé de sa surveillance.
+
+Source SILGENEVE PUBLIC, 7
+
+rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
 2 Ce dernier constate et valide par arrêté les résultats de l’élection du représentant du personnel; cet arrêté est
+
 publié dans la Feuille d’avis officielle de la République et canton de Genève.
 
 Chapitre V
@@ -535,6 +590,8 @@ chap. II, (d. : 5-14 >> 26-35) 5, 6, 7, 8, 9,
 9. n.t. : 29, 31B/2
 10. n.t. : 19/1, 19/2
 11. a. : 11
+12. n. : 6A;
+n.t. : 6 (note), 6/1 phr. 1, 12 (note)
 
 Date
 d'adoption
@@ -560,6 +617,7 @@ vigueur
 30.08.2023
 20.12.2023
 20.12.2023
+24.01.2024
 
 01.01.2019
 06.02.2019
@@ -571,8 +629,6 @@ vigueur
 02.09.2023
 23.12.2023
 01.01.2024
-Source SILGENEVE PUBLIC, 7
-
-rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
+31.01.2024
 
 Source SILGENEVE PUBLIC, 8
