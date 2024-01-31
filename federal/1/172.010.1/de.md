@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1999-170-20240101-de-xml-16.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20240201/de/xml/fedlex-data-admin-ch-eli-cc-1999-170-20240201-de-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regierungs- und<br>Verwaltungsorganisationsverordnung
 
 (RVOV)
 
-vom 25. November 1998 (Stand am 1. Januar 2024)
+vom 25. November 1998 (Stand am 1. Februar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -577,13 +577,13 @@ Die Planungen des Bundesrates bestehen aus:
 
 <sup>1</sup> Die Jahresziele des Bundesrates umschreiben die Grundzüge der Regierungstätigkeit für das nächste Jahr, bestimmen Ziele und Massnahmen und bezeichnen die zuhanden der eidgenössischen Räte zu verabschiedenden Geschäfte.
 
-<sup>2</sup> Die Jahresziele bilden eine Grundlage für die Geschäftsplanung des Bundesrates nach Artikel 2, für das Controlling nach Artikel 21, für die Aufsicht nach Abschnitt 5 sowie für die jährliche Geschäftsberichterstattung nach Artikel 45 des Geschäftsverkehrsgesetzes vom 23. März 1962[^73]<sup></sup>(GVG).
+<sup>2</sup> Die Jahresziele bilden eine Grundlage für die Geschäftsplanung des Bundesrates nach Artikel 2, für das Controlling nach Artikel 21, für die Aufsicht nach Abschnitt 5 sowie für die jährliche Geschäftsberichterstattung nach Artikel 45 des Geschäftsverkehrsgesetzes vom 23. März 1962[^73] (GVG).
 
 ###### Art. 20 Jahresziele der Departemente und der Bundeskanzlei (Art. 51 RVOG)
 
 <sup>1</sup> Die Departemente und die Bundeskanzlei stimmen ihre Jahresziele auf die Planungen des Bundesrates ab und unterbreiten sie dem Bundesrat zur Kenntnisnahme.
 
-<sup>2</sup> Sie erstatten im Rahmen der jährlichen Geschäftsberichterstattung des Bundesrates nach Artikel 45 GVG[^74]<sup></sup>Bericht über ihre Tätigkeit.
+<sup>2</sup> Sie erstatten im Rahmen der jährlichen Geschäftsberichterstattung des Bundesrates nach Artikel 45 GVG[^74] Bericht über ihre Tätigkeit.
 
 ###### Art. 21 Controlling
 
@@ -1003,7 +1003,7 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |---|---|---|---|---|
 |  |  | **1.** | **Verwaltungseinheiten der**zentralen**Bundesverwaltung:** |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-EDA) Secrétariat général (SG-DFAE) Segreteria generale (SG-DFAE) Secretariat general (SG-DFAE) |
-|  |  |  | 1.2 | Staatssekretariat EDA Secrétariat d’Etat du DFAE Segreteria di Stato del DFAE Secretariat da stadi dal DFAE |
+|  |  |  | 1.2 | Staatssekretariat EDA (STS-EDA) Secrétariat d’Etat du DFAE (SEE-DFAE) Segreteria di Stato del DFAE (SES-DFAE) Secretariat da stadi dal DFAE (SES-DFAE) |
 |  |  |  | 1.3 | *Aufgehoben* |
 |  |  |  | 1.4 | Direktion für Völkerrecht (DV) Direction du droit international public (DDIP) Direzione del diritto internazionale pubblico (DDIP) Direcziun da dretg internaziunal public (DDIP) |
 |  |  |  | 1.5 | Direktion für Entwicklung und Zusammenarbeit (DEZA) Direction du développement et de la coopération (DDC) Direzione dello sviluppo e della cooperazione (DSC) Direcziun da svilup e da cooperaziun (DSC) |
@@ -1184,9 +1184,9 @@ Anhang 2
 | Zuständiges <br>Departement | Ausserparlamentarische Kommission |
 |---|---|
 | EDA | Beratende Kommission für internationale Zusammenarbeit Schweizerische UNESCO-Kommission |
-| EDI | Aufsichtskommission für die Sammlung Oskar Reinhart Am <br>Römerholz in Winterthur Eidgenössische Arzneimittelkommission Eidgenössische Designkommission Eidgenössische Ernährungskommission Eidgenössische Filmkommission Eidgenössische Kommission der Gottfried-Keller-Stiftung Eidgenössische Kommission für allgemeine Leistungen und <br>Grundsatzfragen Eidgenössische Kommission für Analysen, Mittel und Gegenstände Eidgenössische Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung Eidgenössische Kommission für die Belange des Artenschutzübereinkommens CITES Eidgenössische Kommission für die berufliche Vorsorge Eidgenössische Kommission für Familienfragen Eidgenössische Kommission für Fragen zu sexuell übertragbaren Infektionen Eidgenössische Kommission für Fragen zu Sucht und Prävention nichtübertragbarer Krankheiten Eidgenössische Kommission für Frauenfragen Eidgenössische Kommission für Impffragen Eidgenössische Kommission für Kinder- und Jugendfragen Eidgenössische Kommission für Pandemievorbereitung[^114] Eidgenössische Kommission gegen Rassismus Eidgenössische Kunstkommission Fachkommission Filmförderung Fachkommission für den Tabakpräventionsfonds Kommission der Schweizerischen Nationalbibliothek Kommission für die Bundesstatistik Kommission für die Vermittlung schweizerischer Bildung im Ausland Kommission für Stalleinrichtungen |
+| EDI | Aufsichtskommission für die Sammlung Oskar Reinhart Am <br>Römerholz in Winterthur Eidgenössische Arzneimittelkommission Eidgenössische Designkommission Eidgenössische Ernährungskommission Eidgenössische Filmkommission Eidgenössische Kommission der Gottfried-Keller-Stiftung Eidgenössische Kommission für allgemeine Leistungen und <br>Grundsatzfragen Eidgenössische Kommission für Analysen, Mittel und Gegenstände Eidgenössische Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung Eidgenössische Kommission für die Belange des Artenschutzübereinkommens CITES Eidgenössische Kommission für die berufliche Vorsorge Eidgenössische Kommission für Familienfragen Eidgenössische Kommission für Fragen zu sexuell übertragbaren Infektionen Eidgenössische Kommission für Fragen zu Sucht und Prävention nichtübertragbarer Krankheiten Eidgenössische Kommission für Frauenfragen Eidgenössische Kommission für Impffragen Eidgenössische Kommission für Kinder- und Jugendfragen Eidgenössische Kommission für Pandemievorbereitung[^114] Eidgenössische Kommission gegen Rassismus Eidgenössische Kunstkommission Fachkommission Filmförderung Fachkommission für den Tabakpräventionsfonds Kommission der Schweizerischen Nationalbibliothek[^115] Kommission für die Bundesstatistik Kommission für die Vermittlung schweizerischer Bildung im Ausland |
 | EFD | Schlichtungskommission nach Gleichstellungsgesetz Mehrwertsteuer-Konsultativgremium |
-| EJPD | Eidgenössische Fachkommission für das Handelsregister Eidgenössische Migrationskommission[^115] Fachausschuss für die Begutachtung von Gesuchen für Beiträge an Modellversuche Eidgenössische Kommission für Schuldbetreibung und Konkurs Beratende Kommission für die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 |
+| EJPD | Eidgenössische Fachkommission für das Handelsregister Eidgenössische Migrationskommission[^116] Fachausschuss für die Begutachtung von Gesuchen für Beiträge an Modellversuche Eidgenössische Kommission für Schuldbetreibung und Konkurs Beratende Kommission für die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 |
 | WBF | Beratende Kommission für Landwirtschaft Tripartite eidgenössische Kommission für Angelegenheiten der IAO Eidgenössische Arbeitskommission Eidgenössische Berufsbildungskommission Eidgenössische Kommission für Konsumentenfragen Eidgenössische Kommission für Weltraumfragen Eidgenössische Kommission für Wohnungswesen Eidgenössische Akkreditierungskommission Eidgenössische Berufsmaturitätskommission Eidgenössische Einigungsstelle zur Beilegung von kollektiven Arbeitsstreitigkeiten Eidgenössische Stipendienkommission für ausländische Studierende KMU-Forum Kommission für Wirtschaftspolitik Kommission für das Beschaffungswesen Bund-Kantone Landwirtschaftlicher Forschungsrat Schweizerisches nationales FAO-Komitee Tripartite Kommission des Bundes im Rahmen der flankierenden Massnahmen zum freien Personenverkehr Eidgenössische Kommission zur Beratung des Nationalen Kontaktpunktes für die OECD-Leitsätze für multinationale Unternehmen |
 | UVEK | Eidgenössische Arbeitszeitgesetzkommission Fachkommission für die VOC-Lenkungsabgabe Kommission für Forschung im Strassenwesen |
 | VBS | Eidgenössische Kommission für Jugend- und Rekrutenbefragungen Eidgenössische Kommission für Telematik im Bereich Rettung und Sicherheit Rüstungskommission |
@@ -1303,7 +1303,7 @@ Anhang 3
 [^64]: Fassung gemäss Art. 53 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3989).
 [^65]: Fassung gemäss Art. 53 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3989).
 [^66]: Eingefügt durch Art. 53 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3989).
-[^67]: Fassung gemäss Ziff. II der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^67]: Eingefügt durch Ziff. II der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
 [^68]: Eingefügt durch Anhang Ziff. 5 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
 [^69]: [AS 1990 985; 1995 836 Ziff. II; 1996 3042; 1997 2022 Anhang Ziff. 2, 2465 Anhang Ziff. 11; 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5; 1999 3131; 2000 273 Anhang Ziff. 7; 2001 707 Art. 31 Ziff. 2; 2002 2471;2003 535, 3543 Anhang Ziff. II 7, 4265, 5191; 2004 1633 Ziff. I 6, 1985 Anhang Ziff. II 3. AS 2006 1275 Art. 64]. Siehe heute das Finanzhaushaltgesetz vom 7. Okt. 2005 (SR 611.0).
 [^70]: [AS 1990 996; 1993 820 Anhang Ziff. 4; 1995 3204; 1996 2243 Ziff. I 42, 3043; 1999 1167 Anhang Ziff. 5; 2000 198 Art. 32 Ziff. 1; 2001 267 Art. 33 Ziff. 2; 2003 537; 2004 4471 Art. 15. AS 2006 1295 Art. 76]. Siehe heute die Finanzhaushaltverordnung vom 5. April 2006 (SR 611.01).
@@ -1351,4 +1351,5 @@ Anhang 3
 [^112]: AS 2010 3175
 [^113]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. August 2021 angepasst.
 [^114]: Die Bezeichnung der Kommission wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2024 angepasst.
-[^115]: Die Bezeichnung der Kommission wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2016 angepasst.
+[^115]: Diese Kommission wurde auf Ende 2020 aufgelöst.
+[^116]: Die Bezeichnung der Kommission wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2016 angepasst.
