@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/183"
 title: "Ordinanza del DFI del 16 dicembre 2016 sui requisiti igienici per il trattamento delle derrate alimentari (Ordinanza del DFI sui requisiti igienici, ORI)"
 short: "ORI"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/183/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2017-183-20200701-it-xml-5.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/183/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2017-183-20240201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sui requisiti igienici per il trattamento delle derrate ali
 
 (Ordinanza del DFI sui requisiti igienici, ORI)
 
-del 16 dicembre 2016 (Stato 1° luglio 2020) (Stato 1° luglio 2020)
+del 16 dicembre 2016 (Stato 1° febbraio 2024)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -195,6 +195,8 @@ In particolare, ove necessario, devono essere adempiuti i requisiti seguenti:
 
 <sup>7</sup> I contenitori utilizzati per il trasporto di derrate alimentari che devono essere mantenute a una determinata temperatura devono essere concepiti in modo da consentire la conservazione delle derrate alimentari a una temperatura adeguata e il controllo delle temperatura durante il trasporto.
 
+<sup>8</sup> Le attrezzature e i contenitori adibiti al trasporto utilizzati per il trasporto o il deposito di una delle sostanze o dei prodotti menzionati nell’allegato 6 dell’ordinanza del DFI del 16 dicembre 2016[^7] concernente le informazioni sulle derrate alimentari (OID) che provocano allergie o altre reazioni indesiderate non possono essere utilizzati per il trasporto o il deposito di derrate alimentari che non contengono questa sostanza o questo prodotto, a meno che tali attrezzature e i contenitori adibiti al trasporto non siano stati puliti e controllati almeno per verificare l’assenza di eventuali residui visibili di tali sostanze o prodotti.[^8]
+
 ###### Art. 13 Attrezzature
 
 <sup>1</sup>
@@ -236,7 +238,7 @@ Sono eccettuati:
 
 ###### Art. 16 Rifornimento idrico
 
-<sup>1</sup> Nelle aziende alimentari deve essere disponibile in quantità sufficiente acqua potabile ai sensi dell’ordinanza del DFI del 16 dicembre 2016[^7] sull’acqua potabile e sulle acque per piscine e docce accessibili al pubblico.
+<sup>1</sup> Nelle aziende alimentari deve essere disponibile in quantità sufficiente acqua potabile ai sensi dell’ordinanza del DFI del 16 dicembre 2016[^9] sull’acqua potabile e sulle acque per piscine e docce accessibili al pubblico.
 
 <sup>2</sup> Quando si deve garantire che le derrate alimentari non vengano contaminate, si utilizza sempre acqua potabile.
 
@@ -324,7 +326,12 @@ Il responsabile disciplina l’accesso di persone estranee all’azienda, soprat
 
 <sup>3</sup> I prodotti surgelati devono essere conservati a una temperatura di –18 °C o inferiore. La catena del freddo non deve essere interrotta. La temperatura di conservazione può essere aumentata per breve tempo durante il trasporto e lo sbrinamento dei congelatori nel commercio al dettaglio. La temperatura dei prodotti non deve tuttavia superare i –15 °C negli strati marginali.
 
-<sup>4</sup> I prodotti surgelati devono essere preimballati. I prodotti greggi o intermedi, destinati alla trasformazione industriale o artigianale, costituiscono un’eccezione.
+<sup>4</sup>
+
+I prodotti surgelati devono essere preimballati. Costituiscono un’eccezione:
+
+- a. i prodotti greggi o intermedi, destinati alla trasformazione industriale o artigianale;
+- b. i prodotti surgelati nella vendita al dettaglio destinati alla consegna diretta ai consumatori. [^10]
 
 <sup>5</sup> Lo scongelamento dei prodotti surgelati deve avvenire in modo da ridurre al minimo il rischio di proliferazione di microrganismi patogeni o la formazione di tossine nelle derrate alimentari. Lo scongelamento deve avvenire a una temperatura che non comporti rischi per la salute. Qualora possa costituire un rischio per la salute, il liquido proveniente dal processo di scongelamento deve essere eliminato. Dopo lo scongelamento, le derrate alimentari devono essere trattate in modo da ridurre al minimo il rischio di proliferazione di microrganismi patogeni o la formazione di tossine.
 
@@ -369,6 +376,29 @@ Per tutte le derrate alimentari consegnate ai consumatori in contenitori ermetic
 
 <sup>3</sup> La conservazione a freddo e a caldo delle derrate alimentari e dei cibi deve essere garantita in ogni momento mediante termometri adeguati e impianti di raffreddamento, surgelazione o riscaldamento ed essere oggetto di un controllo autonomo.
 
+# Capitolo 4a:[^11] Ridistribuzione di derrate alimentari
+
+###### Art. 27a
+
+<sup>1</sup>
+
+Le aziende alimentari che ridistribuiscono derrate alimentari devono verificare regolarmente che le derrate alimentari sotto la loro responsabilità non siano dannose per la salute e siano adatte al consumo secondo l’articolo 7 capoverso 2 della legge del 20 giugno 2014[^12] sulle derrate alimentari. Se l’esito della verifica è soddisfacente, le aziende alimentari possono ridistribuire le derrate alimentari in accordo con il capoverso 2:
+
+- a. per le derrate alimentari alle quali si applica una data di scadenza conformemente all’articolo 13 capoverso 2 OID[^13], prima della scadenza di tale data;
+- b. per le derrate alimentari alle quali si applica un termine minimo di conservazione conformemente all’articolo 13 capoverso 1 OID, fino a tale data e successivamente;
+- c. per le derrate alimentari per le quali non è richiesto un termine minimo di conservazione conformemente all’allegato 8 numero 1.4 OID, in qualsiasi momento.
+
+<sup>2</sup>
+
+Le aziende alimentari che trattano le derrate alimentari di cui al capoverso 1 valutano che le derrate alimentari non siano dannose per la salute e siano adatte al consumo, tenendo conto a tal proposito almeno dei seguenti aspetti:
+
+- a. il termine minimo di conservazione o la data di scadenza, assicurandosi che il periodo di conservabilità residuo sia sufficiente per consentire la sicurezza della ridistribuzione e dell’uso da parte del consumatore finale;
+- b. se del caso, l’integrità dell’imballaggio;
+- c. le corrette condizioni di deposito e trasporto, compresi i requisiti applicabili in materia di temperatura;
+- d. se del caso, la data di congelamento conformemente all’allegato 8 numero 3 OID;
+- e. le caratteristiche organolettiche;
+- f. garantire la rintracciabilità.
+
 # Capitolo 5: Disposizioni particolari sulle derrate alimentari di origine animale
 
 ## Sezione 1: Carne e prodotti a base di carne
@@ -397,17 +427,17 @@ L’azienda deve essere dotata di:
 
 <sup>1</sup>
 
-Dopo la macellazione o la fabbricazione, la carne e i prodotti della sua trasformazione devono essere portati al più presto e conservati alle temperature interne seguenti:[^8]
+Dopo la macellazione o la fabbricazione, la carne e i prodotti della sua trasformazione devono essere portati al più presto e conservati alle temperature interne seguenti:[^14]
 
 - a. carne di ungulati domestici, rettili d’allevamento e selvaggina; fanno eccezione gli uccelli selvatici, i conigli selvatici e le lepri: 7 °C;
 - b. carne di volatili da cortile, ratiti, conigli domestici, uccelli selvatici, conigli selvatici, lepri, marmotte e nutrie: 4 °C;
 - c. preparati e prodotti a base di carne: 4 °C;
-- d. sottoprodotti della macellazione, quali frattaglie e sangue, di specie animali ai sensi dell’articolo 2 lettere a–f dell’ordinanza del DFI del 16 dicembre 2016[^9] sulle derrate alimentari di origine animale: 3 °C;
+- d. sottoprodotti della macellazione, quali frattaglie e sangue, di specie animali ai sensi dell’articolo 2 lettere a–f dell’ordinanza del DFI del 16 dicembre 2016[^15] sulle derrate alimentari di origine animale: 3 °C;
 - e. carne macinata: 2 °C.
 
 <sup>2</sup> Durante la refrigerazione, la carne di ungulati domestici deve essere sottoposta a un’adeguata aerazione al fine di evitare la formazione di acqua di condensazione sulla sua superficie.
 
-<sup>3</sup> La carne e i prodotti della sua trasformazione destinati alla surgelazione devono essere surgelati immediatamente e rimanerlo durante il deposito e il trasporto. Se necessario, prima della congelazione, è ammesso un certo periodo di maturazione. Le aziende di commercio al dettaglio non devono soddisfare tali requisiti, purché la sicurezza delle derrate alimentari sia costantemente garantita.[^10]
+<sup>3</sup> La carne e i prodotti della sua trasformazione destinati alla surgelazione devono essere surgelati immediatamente e rimanerlo durante il deposito e il trasporto. Se necessario, prima della congelazione, è ammesso un certo periodo di maturazione. Le aziende di commercio al dettaglio non devono soddisfare tali requisiti, purché la sicurezza delle derrate alimentari sia costantemente garantita.[^16]
 
 <sup>4</sup>
 
@@ -426,9 +456,9 @@ Il trasporto di carcasse, mezzene o quarti oppure di mezzene affettate in tre pe
 - d. un’azienda alimentare che riceve per la prima volta carcasse, mezzene o quarti oppure mezzene affettate in tre pezzi che, prima del trasporto, non sono stati refrigerati alla temperatura interna di cui al capoverso 1 lettera a, informa in via preliminare al riguardo l’autorità competente nel luogo di destinazione;
 - e. il veicolo di trasporto è dotato di uno strumento che controlla e registra la temperatura dell’aria all’interno del veicolo e la durata del trasporto, in modo tale che si possa verificare il rispetto delle prescrizioni;
 - f. per poter essere trasportati nello stesso compartimento insieme a pezzi di carne già refrigerati alla temperatura interna di cui al capoverso 1 lettera a, i pezzi di carne trasportati conformemente alle disposizioni del presente capoverso devono avere una temperatura interna massima di 15° C all’inizio del trasporto;
-- g. la partita è accompagnata da una dichiarazione (p. es. un bollettino di consegna) del macello o dell’azienda di sezionamento adiacente da cui si evince per quali pezzi di carne il trasporto avviene secondo le disposizioni del presente capoverso.[^11]
+- g. la partita è accompagnata da una dichiarazione (p. es. un bollettino di consegna) del macello o dell’azienda di sezionamento adiacente da cui si evince per quali pezzi di carne il trasporto avviene secondo le disposizioni del presente capoverso.[^17]
 
-<sup>4ter</sup> Se i trasporti durano più di sei ore e in caso di trasporti transfrontalieri verso l’Unione europea, per quanto riguarda le temperature durante il trasporto delle carni si applicano le condizioni stabilite dall’articolo 1 del regolamento (UE) 2017/1981[^12].[^13]
+<sup>4ter</sup> Se i trasporti durano più di sei ore e in caso di trasporti transfrontalieri verso l’Unione europea, per quanto riguarda le temperature durante il trasporto delle carni si applicano le condizioni stabilite dall’articolo 1 del regolamento (UE) 2017/1981[^18].[^19]
 
 <sup>5</sup> Alla vendita, la carne e i prodotti della sua trasformazione devono essere conservati a una temperatura non superiore a 5 °C.
 
@@ -438,13 +468,13 @@ Le prescrizioni sulla temperatura non sono applicabili a:
 
 - a. prodotti sterilizzati;
 - b. insaccati crudi maturati e insaccati salmistrati crudi;
-- c. altri prodotti a base di carne con un’attività dell’acqua (valore a<sub>w</sub>) inferiore a 0,93.
+- c. altri prodotti a base di carne con un’attività dell’acqua (valore a<sub>w</sub>) inferiore
 
 ###### Art. 30 Sezionamento della carne
 
 <sup>1</sup> La carne può essere sezionata prima di aver raggiunto la temperatura di cui all’articolo 29 capoverso 1, se il locale di sezionamento si trova nello stesso luogo del macello, oppure se le carcasse alla temperatura di macellazione sono state trasportate entro due ore dal macello al luogo dell’ulteriore lavorazione.
 
-<sup>1bis</sup> Carcasse, mezzene o quarti oppure mezzene affettate in non più di tre pezzi possono essere sezionati e disossati prima di raggiungere la temperatura di cui all’articolo 29 capoverso 1 lettera a, se sono stati trasportati nei termini della deroga di cui all’articolo 29 capoverso 4<sup>bis</sup>. In questo caso, durante il sezionamento e il disossamento la carne deve essere esposta a una temperatura dell’aria che garantisca una diminuzione continua della temperatura della carne. Non appena sezionata e, se del caso, imballata, la carne deve essere refrigerata alla temperatura di cui all’articolo 29 capoverso 1 lettera a.[^14]
+<sup>1bis</sup> Carcasse, mezzene o quarti oppure mezzene affettate in non più di tre pezzi possono essere sezionati e disossati prima di raggiungere la temperatura di cui all’articolo 29 capoverso 1 lettera a, se sono stati trasportati nei termini della deroga di cui all’articolo 29 capoverso 4<sup>bis</sup>. In questo caso, durante il sezionamento e il disossamento la carne deve essere esposta a una temperatura dell’aria che garantisca una diminuzione continua della temperatura della carne. Non appena sezionata e, se del caso, imballata, la carne deve essere refrigerata alla temperatura di cui all’articolo 29 capoverso 1 lettera a.[^20]
 
 <sup>2</sup> Se un’azienda è autorizzata a sezionare carne di specie animali diverse, occorre evitare contaminazioni incrociate. A questo scopo il sezionamento di specie diverse deve essere effettuato in tempi o in luoghi ben distinti.
 
@@ -489,7 +519,7 @@ Se la carne è separata meccanicamente, dopo la macellazione le materie prime no
 
 <sup>5</sup> La carne separata meccanicamente surgelata non deve essere conservata per più di tre mesi. Dopo essere stata scongelata, non può essere ricongelata.
 
-<sup>6</sup> Se è dimostrato che non soddisfa il criterio microbiologico di cui all’allegato 1 parte 1 numero 1.7, una partita di carne separata meccanicamente può essere utilizzata nella filiera agroalimentare soltanto per la fabbricazione di prodotti a base di carne trattati termicamente da parte di aziende autorizzate conformemente all’articolo 21 ODerr.[^15]
+<sup>6</sup> Se è dimostrato che non soddisfa il criterio microbiologico di cui all’allegato 1 parte 1 numero 1.7, una partita di carne separata meccanicamente può essere utilizzata nella filiera agroalimentare soltanto per la fabbricazione di prodotti a base di carne trattati termicamente da parte di aziende autorizzate conformemente all’articolo 21 ODerr.[^21]
 
 ###### Art. 33 Consegna di fegato di volatili
 
@@ -554,7 +584,7 @@ Per il procedimento di fabbricazione di collagene destinato al consumo umano si 
 - b.
   altre materie prime sono sottoposte a un processo di trasformazione comprendente il lavaggio e la regolazione del pH con acido o soluzione alcalina, seguiti da:
   - 1. uno o più risciacqui e successiva filtrazione, frantumazione o estrusione, o
-  - 2. un processo riconosciuto equivalente.[^16]
+  - 2. un processo riconosciuto equivalente.[^22]
 
 <sup>4</sup> Dopo essere stato sottoposto al procedimento di cui al capoverso 3, il collagene può subire un procedimento di essiccazione.
 
@@ -578,21 +608,7 @@ Ogni azienda di trasformazione deve disporre di:
 
 <sup>1</sup> Le materie prime utilizzate per la fabbricazione di grassi fusi di origine animale e ciccioli devono essere trasportate e immagazzinate fino al momento della loro fusione in condizioni igieniche ineccepibili e a una temperatura interna non superiore a 7 °C. Le materie prime possono essere immagazzinate e trasportate senza refrigerazione, purché siano sottoposte a fusione entro 12 ore dal giorno in cui sono state prodotte.
 
-<sup>2</sup>
-
-I ciccioli ottenuti a una temperatura non superiore a 70 °C devono essere conservati:
-
-- a. a una temperatura non superiore a 7 °C per al massimo 24 ore; oppure
-- b. surgelati.
-
-<sup>3</sup>
-
-I ciccioli ottenuti a una temperatura superiore a 70 °C e con un tenore di umidità pari o superiore al 10 per cento (m/m) devono essere conservati:
-
-- a. a una temperatura non superiore a 7 °C per un periodo non superiore a 48 ore o a qualsiasi rapporto tempo/temperatura che dia una garanzia equivalente; oppure
-- b. surgelati.
-
-<sup>4</sup> I ciccioli ottenuti a una temperatura superiore a 70 °C e con un tenore di umidità inferiore al 10 per cento (m/m) non soggiacciono a particolari prescrizioni di conservazione.
+<sup>2</sup> a <sup>4</sup> ... [^23]
 
 ## Sezione 5: Molluschi bivalvi vivi
 
@@ -628,7 +644,7 @@ Durante la vendita o il deposito di prodotti della pesca:
 
 <sup>4</sup> Le fasi di lavorazione quali la sfilettatura e l’affettatura devono essere eseguite in modo da evitare la contaminazione o l’insudiciamento dei filetti e dei tranci. I filetti e i tranci non devono restare sui tavoli di lavoro più del tempo richiesto per la loro fabbricazione. Devono essere confezionati e, se necessario, imballati, e refrigerati al più presto una volta prodotti.
 
-<sup>5</sup> I contenitori utilizzati per il trasporto, la spedizione o la conservazione di prodotti freschi della pesca devono essere stagni e concepiti in modo da assicurare che l’acqua di fusione del ghiaccio non sia a contatto con i prodotti.
+<sup>5</sup> I contenitori utilizzati per il trasporto, la spedizione o la conservazione di prodotti freschi della pesca non imballati e conservati sotto ghiaccio devono essere concepiti in modo da assicurare che l’acqua di fusione del ghiaccio venga scaricata e non venga a contatto con i prodotti della pesca.[^24]
 
 <sup>6</sup> I prodotti della pesca destinati alla surgelazione devono essere surgelati il più presto possibile e conservati in tale stato. I depositi devono essere muniti di un termografo, il cui sensore deve essere situato nella zona del locale dove la temperatura è più elevata.
 
@@ -709,7 +725,7 @@ Immediatamente dopo la produzione, le cosce di rana devono essere accuratamente 
 È possibile derogare a queste temperature, se:
 
 - a. il latte crudo è raccolto o trasformato entro due ore dalla fine della mungitura; oppure
-- b. con il latte crudo è fabbricato formaggio ai sensi dell’articolo 14 capoverso 7 dell’ordinanza del DFI del 23 novembre 2005[^17] concernente l’igiene nella produzione lattiera.
+- b. con il latte crudo è fabbricato formaggio ai sensi dell’articolo 14 capoverso 7 dell’ordinanza del DFI del 23 novembre 2005[^25] concernente l’igiene nella produzione lattiera.
 
 ###### Art. 47 Consegna di latte crudo
 
@@ -734,7 +750,7 @@ Le aziende che fabbricano prodotti a base di latte devono mettere in atto proced
 - b. latte trattato termicamente impiegato per la fabbricazione di prodotti a base di latte: tenore di germi inferiore a 100 000 per ml a 30 °C;
 - c. panna: tenore di germi inferiore a 300 000 per ml a 30 °C.
 
-<sup>4</sup> Per la verifica dei valori di cui al capoverso 3 va applicata, quale procedura di riferimento, la norma «SN EN ISO 4833-1, 2013, Mikrobiologie der Lebensmittel kette – Horizontales Verfahren zur Zählung von Mikroorganismen – Teil 1: Kolonie-zählverfahren bei 30 °C mittels Gussplattenverfahren» (Microbiologia della catena alimentare - Metodo orizzontale per la conta dei microrganismi - Parte 1: Conta delle colonie a 30 °C con la tecnica dell’inseminazione in profondità)[^18].[^19]
+<sup>4</sup> Per la verifica dei valori di cui al capoverso 3 va applicata, quale procedura di riferimento, la norma «SN EN ISO 4833-1, 2013, Mikrobiologie der Lebensmittel kette – Horizontales Verfahren zur Zählung von Mikroorganismen – Teil 1: Kolonie-zählverfahren bei 30 °C mittels Gussplattenverfahren» (Microbiologia della catena alimentare - Metodo orizzontale per la conta dei microrganismi - Parte 1: Conta delle colonie a 30 °C con la tecnica dell’inseminazione in profondità)[^26].[^27]
 
 ###### Art. 49 Trattamento
 
@@ -742,7 +758,7 @@ Le aziende che fabbricano prodotti a base di latte devono mettere in atto proced
 
 Il latte è considerato pronto al consumo soltanto se è stato sottoposto a un trattamento sufficiente. Sono considerati tali:
 
-- a.[^20] il riscaldamento a una temperatura minima di 72 °C durante 15 secondi o rapporti tempo/temperatura con effetti uguali, che portino a una reazione negativa al test della fosfatasi e positiva a quello della perossidasi (pastorizzazione), oppure il riscaldamento a una temperatura compresa tra 85 e 135 °C, che porti altresì a una reazione negativa al test della perossidasi (pastorizzazione alta); per determinare l’attività della fosfatasi va applicata, quale procedura di riferime nto, la norma «SN EN ISO 11816-1, 2013, Milch und Milcherzeugnisse – Bestimmung der Aktivität der alkalischen Phosphatase – Teil 1: Fluorimetrisches Verfahren für Milch und flüssige Milchprodukte» (Latte e prodotti del latte – Determinazione dell’attività della fosfatasi alcalina - Parte 1: Metodo fluorimetrico per latte e bevande a base di latte)[^21];
+- a.[^28] il riscaldamento a una temperatura minima di 72 °C durante 15 secondi o rapporti tempo/temperatura con effetti uguali, che portino a una reazione negativa al test della fosfatasi e positiva a quello della perossidasi (pastorizzazione), oppure il riscaldamento a una temperatura compresa tra 85 e 135 °C, che porti altresì a una reazione negativa al test della perossidasi (pastorizzazione alta); per determinare l’attività della fosfatasi va applicata, quale procedura di riferime nto, la norma «SN EN ISO 11816-1, 2013, Milch und Milcherzeugnisse – Bestimmung der Aktivität der alkalischen Phosphatase – Teil 1: Fluorimetrisches Verfahren für Milch und flüssige Milchprodukte» (Latte e prodotti del latte – Determinazione dell’attività della fosfatasi alcalina - Parte 1: Metodo fluorimetrico per latte e bevande a base di latte)[^29];
 - b. il trattamento UHT ai sensi dell’articolo 26 capoverso 2 lettera b;
 - c.
   la sterilizzazione ai sensi dell’articolo 26 capoverso 2 lettera c, purché la stabilità microbiologica dei prodotti sia assicurata dopo:
@@ -793,7 +809,7 @@ Il latte è considerato pronto al consumo soltanto se è stato sottoposto a un t
 
 <sup>2</sup> Le uova devono essere immagazzinate e trasportate a una temperatura che garantisca al meglio una conservazione ottimale delle loro caratteristiche igieniche. La temperatura deve essere mantenuta, nella misura del possibile, costante.
 
-<sup>3</sup> Le uova devono essere consegnate al consumatore entro 21 giorni dalla data di deposizione.
+<sup>3</sup> ... [^30]
 
 ###### Art. 55 Aziende di lavorazione delle uova
 
@@ -832,13 +848,13 @@ Le aziende di lavorazione delle uova devono essere costruite, sistemate e attrez
 
 ###### Art. 58
 
-Se per la fabbricazione di una derrata alimentare sono utilizzati prodotti di base di origine animale contenenti anche ingredienti di origine vegetale, in particolare per i ravioli, i prodotti di base di origine animale devono essere ottenuti e trasformati secondo le disposizioni particolari del presente capitolo e dell’ordinanza del DFI del 16 dicembre 2016[^22] sulle derrate alimentari di origine animale.
+Se per la fabbricazione di una derrata alimentare sono utilizzati prodotti di base di origine animale contenenti anche ingredienti di origine vegetale, in particolare per i ravioli, i prodotti di base di origine animale devono essere ottenuti e trasformati secondo le disposizioni particolari del presente capitolo e dell’ordinanza del DFI del 16 dicembre 2016[^31] sulle derrate alimentari di origine animale.
 
 # Capitolo 6: Disposizioni speciali sulla trasformazione igienica del latte nelle aziende di estivazione
 
-###### Art. 59 Principio
+###### Art. 59[^32] Principio
 
-Per le aziende di estivazione nelle quali viene trasformato latte, le disposizioni del presente capitolo prevalgono sugli articoli 7, 9, 13, 14, 20 e 48.
+Per le aziende di estivazione nelle quali viene trasformato latte, le disposizioni del presente capitolo prevalgono sugli articoli 7, 9, 13, 14, 20 e 48 e sull’articolo 14 capoverso 7 dell’ordinanza del DFI del 23 novembre 2005[^33] concernente l’igiene nella produzione lattiera (OIgPL).
 
 ###### Art. 60 Disposizioni particolari per i locali delle aziende di estivazione
 
@@ -903,7 +919,7 @@ Devono in particolare adempiere i requisiti seguenti:
 
 <sup>2</sup> Se non è trasformato immediatamente dopo la mungitura, il latte crudo deve essere raffreddato entro due ore a una temperatura di 8 °C o inferiore e in seguito conservato a questa temperatura fino alla trasformazione.
 
-<sup>3</sup> Il latte crudo destinato alla fabbricazione di formaggio può essere conservato a una temperatura più elevata. La temperatura di deposito non deve tuttavia essere superiore a 18 °C. Se la temperatura di deposito è superiore a 8 °C, la lavorazione deve avvenire entro 24 ore dalla mungitura più vecchia. La sicurezza delle derrate alimentari deve essere garantita in ogni momento.
+<sup>3</sup> Il latte crudo destinato alla fabbricazione di formaggio può essere conservato a una temperatura più elevata se ciò è necessario per ragioni tecnologiche e la sicurezza delle derrate alimentari è garantita in ogni momento.[^34]
 
 # Capitolo 7: Disposizioni particolari per l’analisi e la campionatura microbiologiche
 
@@ -915,13 +931,13 @@ Il responsabile deve prendere tutti i provvedimenti necessari nell’ambito del 
 
 - a. siano rispettati i criteri di igiene del processo per le materie prime e le derrate alimentari sottoposte al suo controllo;
 - b. siano rispettati i criteri di sicurezza alimentare applicabili all’intero periodo di conservabilità dei prodotti a condizioni ragionevolmente prevedibili di distribuzione, conservazione e uso;
-- c.[^23] i prodotti fabbricati, trasformati o preparati rispettino i valori microbiologici di riferimento per la verifica della buona prassi procedurale durante il periodo di conservabilità.
+- c.[^35] i prodotti fabbricati, trasformati o preparati rispettino i valori microbiologici di riferimento per la verifica della buona prassi procedurale durante il periodo di conservabilità.
 
 <sup>2</sup> Se necessario, durante la fabbricazione dei prodotti il responsabile è tenuto a effettuare le analisi di cui all’allegato 3, al fine di verificare il rispetto dei criteri durante l’intero periodo di conservabilità del prodotto. In particolare ciò si applica alle derrate alimentari pronte al consumo che costituiscono terreno favorevole alla crescita di Listeria monocytogenes e che possono costituire un rischio per la salute pubblica in quanto mezzo di diffusione di questo batterio.
 
 <sup>3</sup> Nel convalidare o verificare il corretto funzionamento delle sue procedure basate sui principi HACCP o di altre misure di controllo dell’igiene, il responsabile è tenuto ad analizzare, ove necessario, i criteri microbiologici definiti nell’allegato 1 parti 1 e 2.
 
-<sup>4</sup> Per verificare la buona prassi procedurale, il responsabile è tenuto ad analizzare i prodotti fabbricati, trasformati o preparati durante il loro periodo di conservabilità in base ai valori microbiologici di riferimento stabiliti nelle direttive settoriali secondo l’articolo 80 ODerr. Se il settore non ha stabilito valori microbiologici di riferimento, essi possono essere fissati dall’Ufficio federale della sicurezza alimentare e di veterinaria (USAV).[^24]
+<sup>4</sup> Per verificare la buona prassi procedurale, il responsabile è tenuto ad analizzare i prodotti fabbricati, trasformati o preparati durante il loro periodo di conservabilità in base ai valori microbiologici di riferimento stabiliti nelle direttive settoriali secondo l’articolo 80 ODerr. Se il settore non ha stabilito valori microbiologici di riferimento, essi possono essere fissati dall’Ufficio federale della sicurezza alimentare e di veterinaria (USAV).[^36]
 
 <sup>5</sup> Le aziende che non utilizzano direttive settoriali sono tenute a elaborare e rispettare un sistema di buona prassi procedurale equivalente adeguato all’azienda.
 
@@ -941,7 +957,7 @@ Il responsabile deve prendere tutti i provvedimenti necessari nell’ambito del 
 
 <sup>2</sup> La frequenza della campionatura può essere adeguata alla natura e alle dimensioni dell’azienda alimentare purché la sicurezza delle derrate alimentari sia garantita in ogni momento.
 
-<sup>3</sup> Il responsabile di un macello o di un’azienda alimentare che fabbrica carne macinata, preparati a base di carne, carni separate meccanicamente o carne fresca di pollame deve prelevare almeno una volta alla settimana campioni per l’analisi microbiologica. Il giorno di campionatura deve variare di settimana in settimana, affinché sia coperto ogni giorno della stessa.[^25]
+<sup>3</sup> Il responsabile di un macello o di un’azienda alimentare che fabbrica carne macinata, preparati a base di carne, carni separate meccanicamente o carne fresca di pollame deve prelevare almeno una volta alla settimana campioni per l’analisi microbiologica. Il giorno di campionatura deve variare di settimana in settimana, affinché sia coperto ogni giorno della stessa.[^37]
 
 <sup>4</sup>
 
@@ -956,11 +972,11 @@ La frequenza della campionatura può essere ridotta:
 
 ###### Art. 69 Campionatura nei settori di trasformazione e nelle attrezzature
 
-<sup>1</sup> Se necessario per garantire il rispetto dei criteri, sono prelevati campioni nei settori di trasformazione e dalle attrezzature utilizzate. Per questi prelievi è impiegata come metodo di riferimento la norma «SN EN ISO 18593 2018, Mikrobiologie von Lebensmitteln und Futtermitteln – Horizontales Verfahren für Probenahmetechniken von Oberflächen» (Microbiologia della catena alimentare - Metodi orizzontali per il campionamento di superficie)[^26].[^27]
+<sup>1</sup> Se necessario per garantire il rispetto dei criteri, sono prelevati campioni nei settori di trasformazione e dalle attrezzature utilizzate. Per questi prelievi è impiegata come metodo di riferimento la norma «SN EN ISO 18593 2018, Mikrobiologie von Lebensmitteln und Futtermitteln – Horizontales Verfahren für Probenahmetechniken von Oberflächen» (Microbiologia della catena alimentare - Metodi orizzontali per il campionamento di superficie)[^38].[^39]
 
 <sup>2</sup> Le aziende alimentari che fabbricano derrate alimentari pronte al consumo, che possono comportare un rischio per la salute umana dovuto a *Listeria monocytogenes*, sono tenute ad analizzare, nell’ambito del loro piano di campionatura, campioni prelevati nei settori di lavorazione e dalle attrezzature utilizzate per individuare la presenza di *Listeria monocytogenes*.
 
-<sup>3</sup> Le aziende alimentari che fabbricano alimenti in polvere per lattanti o derrate alimentari in polvere a fini medici speciali destinate a bambini di età inferiore ai sei mesi che possono comportare un rischio dovuto a *Cronobacter*spp.*(Enterobacter sakazakii)* sono tenute ad analizzare, nell’ambito del loro piano di campionatura, i settori di lavorazione e le attrezzature utilizzate per individuare la presenza di *Enterobacteriaceae*.
+<sup>3</sup> Le aziende alimentari che fabbricano alimenti in polvere per lattanti o alimenti in polvere a fini medici speciali destinati a bambini di età inferiore ai sei mesi che possono comportare un rischio dovuto a *Cronobacter* spp. sono tenute ad analizzare, nell’ambito del loro piano di campionatura, i settori di trasformazione e le attrezzature utilizzate per individuare la presenza di *Enterobacteriaceae*.[^40]
 
 ###### Art. 70 Analisi delle tendenze
 
@@ -975,7 +991,7 @@ Qualora i risultati delle analisi fondate sui criteri di cui all’allegato 1 si
 - a. individuare la causa dei risultati insoddisfacenti al fine di evitare che la contaminazione microbiologica inaccettabile si verifichi nuovamente;
 - b. se i risultati dell’analisi dei criteri di sicurezza alimentare di cui all’allegato 1 parte 1 sono insoddisfacenti, ritirare o richiamare il prodotto o la partita di derrate alimentari conformemente all’articolo 84 ODerr. I prodotti immessi sul mercato che non hanno ancora raggiunto lo stadio della vendita al dettaglio possono essere sottoposti a un’ulteriore trasformazione destinata a eliminare il rischio in questione. Questo trattamento può essere eseguito soltanto da un’azienda alimentare che non appartiene al livello della vendita al dettaglio;
 - c. se i risultati insoddisfacenti riguardano i criteri di igiene del processo, attuare le misure previste nell’allegato 1 parte 2;
-- d.[^28] in caso di superamento dei valori microbiologici di riferimento la buona prassi procedurale è considerata inadempiuta; in questo caso devono essere attuate le misure correttive necessarie.
+- d.[^41] in caso di superamento dei valori microbiologici di riferimento la buona prassi procedurale è considerata inadempiuta; in questo caso devono essere attuate le misure correttive necessarie.
 
 <sup>2</sup> I prodotti o le partite di derrate alimentari ritirati o richiamati possono essere utilizzati per scopi diversi da quelli a cui erano destinati inizialmente, purché tale uso non comporti un rischio per la salute umana o animale, sia stato deciso nell’ambito delle procedure basate sui principi HACCP e sia autorizzato dalla competente autorità di esecuzione.
 
@@ -983,7 +999,7 @@ Qualora i risultati delle analisi fondate sui criteri di cui all’allegato 1 si
 
 ###### Art. 72 Aggiornamento degli allegati
 
-<sup>1</sup> L’USAV adegua gli allegati allo stato della scienza e della tecnica e al diritto dei principali partner commerciali della Svizzera.[^29]
+<sup>1</sup> L’USAV adegua gli allegati allo stato della scienza e della tecnica e al diritto dei principali partner commerciali della Svizzera.[^42]
 
 <sup>2</sup> Può stabilire disposizioni transitorie.
 
@@ -991,16 +1007,20 @@ Qualora i risultati delle analisi fondate sui criteri di cui all’allegato 1 si
 
 Sono abrogate:
 
-- a. l’ordinanza del DFI del 23 novembre 2005[^30] sui requisiti igienici;
-- b. l’ordinanza del DFI dell’11 maggio 2009[^31] concernente la trasformazione igienica del latte nelle aziende di estivazione.
+- a. l’ordinanza del DFI del 23 novembre 2005[^43] sui requisiti igienici;
+- b. l’ordinanza del DFI dell’11 maggio 2009[^44] concernente la trasformazione igienica del latte nelle aziende di estivazione.
 
 ###### Art. 74 Disposizione transitoria
 
 Per il criterio di igiene del processo per *Campylobacter* secondo l’allegato 1 parte 2 numero 2.1.6 è previsto un termine transitorio fino al 30 aprile 2018.
 
-###### Art. 74a[^32] Disposizione transitoria della modifica del 27 maggio 2020
+###### Art. 74a[^45] Disposizione transitoria della modifica del 27 maggio 2020
 
 Le derrate alimentari non conformi alla modifica del 27 maggio 2020 possono essere importate e fabbricate secondo il diritto anteriore sino al 30 giugno 2021 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
+
+###### Art. 74b[^46] Disposizione transitoria della modifica dell’8 dicembre 2023
+
+Le derrate alimentari non conformi alla modifica dell’8 dicembre 2023 possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 31 gennaio 2025 e consegnate ai consumatori fino a esaurimento delle scorte.
 
 ###### Art. 75 Entrata in vigore
 
@@ -1033,19 +1053,19 @@ c = numero di unità campionarie i cui valori si situano tra m e M
 
 ### 1. Categorie alimentari
 
-| Categoria alimentare | Microrganismi/loro tossine, metaboliti | Piano di campionatura |  | Limiti<sup>[^33]</sup> |  | Metodo di analisi di riferimento<sup>[^34]</sup> | Fase di applicazione del criterio |
+| Categoria alimentare | Microrganismi/loro tossine, metaboliti | Piano di campionatura |  | Limiti<sup>[^47]</sup> |  | Metodo di analisi di riferimento<sup>[^48]</sup> | Fase di applicazione del criterio |
 |---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |
-| 1.1 Derrate alimentari pronte al consumo destinate ai lattanti e a fini medici speciali[^35] | Listeria monocytogenes | 10 | 0 | Assente in 25 g |  | SN EN ISO 11290-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
+| 1.1 Derrate alimentari pronte al consumo destinate ai lattanti e a fini medici speciali[^49] | Listeria monocytogenes | 10 | 0 | Assente in 25 g |  | SN EN ISO 11290-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
 | Categoria alimentare | Microrganismi/loro tossine, metaboliti | Piano di campionatura |  | Limiti |  | Metodo di analisi di riferimento | Fase di applicazione del criterio |
 |  |  | n | c | m | M |  |  |
-| 1.2 Derrate alimentari pronte al consumo, diverse da quelle destinate ai lattanti e a fini medici speciali, che costituiscono terreno favorevole alla crescita di *L. monocytogenes* | Listeria monocytogenes | 5 | 0 | 100 UFC/g[^36] |  | SN EN/ISO 11290-2[^37] | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
-|  |  | 5 | 0 | Assente in 25 g[^38] |  | SN EN ISO 11290-1 | Prima che le derrate alimentari non siano più sotto il controllo diretto del responsabile dell’azienda che li produce |
+| 1.2 Derrate alimentari pronte al consumo, diverse da quelle destinate ai lattanti e a fini medici speciali, che costituiscono terreno favorevole alla crescita di *L. monocytogenes* | Listeria monocytogenes | 5 | 0 | 100 UFC/g[^50] |  | SN EN/ISO 11290-2[^51] | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
+|  |  | 5 | 0 | Assente in 25 g[^52] |  | SN EN ISO 11290-1 | Prima che le derrate alimentari non siano più sotto il controllo diretto del responsabile dell’azienda che li produce |
 
 | Categoria alimentare | Microrganismi/loro tossine, metaboliti | Piano di campionatura |  | Limiti |  | Metodo di analisi di riferimento | Fase di applicazione del criterio |
 |---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |
-| 1.3 Derrate alimentari pronte al consumo, diverse da quelle destinate ai lattanti e a fini medici speciali, che non costituiscono terreno favorevole alla crescita di *L. mono**cytogenes*[^39]<sup>,</sup>[^40] | Listeria monocytogenes | 5 | 0 | 100 UFC/g |  | SN EN/ISO 11290-2[^41] | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
+| 1.3 Derrate alimentari pronte al consumo, diverse da quelle destinate ai lattanti e a fini medici speciali, che non costituiscono terreno favorevole alla crescita di *L. mono**cytogenes*[^53]<sup>,</sup>[^54] | Listeria monocytogenes | 5 | 0 | 100 UFC/g |  | SN EN/ISO 11290-2[^55] | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
 | 1.4 Carne macinata e preparati a base di carne destinati a essere consumati crudi | Salmonella | 5 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
 | 1.5 Carne macinata e preparati a base di carne di pollame destinati a essere consumati cotti | Salmonella | 5 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
 | 1.6 Carne macinata e preparati a base di carne di animali diversi dal pollame destinati a essere consumati cotti | Salmonella | 5 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
@@ -1053,37 +1073,37 @@ c = numero di unità campionarie i cui valori si situano tra m e M
 | 1.8 Prodotti a base di carne destinati a essere consumati crudi, esclusi i prodotti per i quali il procedimento di fabbricazione o la cui composizione escludono il rischio di salmonella | Salmonella | 5 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
 | 1.9 Prodotti a base di carne di pollame destinati a essere consumati cotti | Salmonella | 5 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
 | 1.10 Gelatina e collagene | Salmonella | 5 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
-| 1.11 Formaggi, burro e panna ottenuti da latte crudo o da latte sottoposto a trattamento termico a temperatura più bassa della pastorizzazione[^42] | Salmonella | 5 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
+| 1.11 Formaggi, burro e panna ottenuti da latte crudo o da latte sottoposto a trattamento termico a temperatura più bassa della pastorizzazione[^56] | Salmonella | 5 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
 | 1.12 Latte in polvere e siero di latte in polvere | Salmonella | 5 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
-| 1.13 Gelati[^43], esclusi i prodotti per i quali il procedimento di fabbricazione o la composizione del prodotto escludono il rischio di salmonella | Salmonella | 5 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
+| 1.13 Gelati[^57], esclusi i prodotti per i quali il procedimento di fabbricazione o la composizione del prodotto escludono il rischio di salmonella | Salmonella | 5 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
 | 1.14 Ovoprodotti, esclusi i prodotti per i quali il procedimento di fabbricazione o la cui composizione escludono il rischio di salmonella | Salmonella | 5 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
 | 1.15 Alimenti pronti al consumo contenenti uova crude, esclusi i prodotti per i quali il procedimento di fabbricazione o la composizione del prodotto escludono il rischio di salmonella | Salmonella | 5 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
 | 1.16 Crostacei e molluschi cotti | Salmonella | 5 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
 | 1.17 Molluschi bivalvi vivi ed echinodermi, tunicati e gasteropodi vivi | Salmonella | 5 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
-| 1.18 Semi germogliati pronti al consumo[^44] | Salmonella | 5 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
+| 1.18 Semi germogliati pronti al consumo[^58] | Salmonella | 5 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
 | 1.19 Frutta e verdura pretagliata pronta al consumo | Salmonella | 5 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
-| 1.20 Succhi di frutta e di verdura non pastorizzati[^45] pronti al consumo | Salmonella | 5 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
+| 1.20 Succhi di frutta e di verdura non pastorizzati[^59] pronti al consumo | Salmonella | 5 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
 | 1.21 Formaggi, latte in polvere e siero di latte in polvere, come indicati nei criteri relativi agli stafilococchi coagulasi-positivi nella parte 2.2 del presente allegato | Enterotossine stafilococciche | 5 | 0 | Assente in 25 g |  | SN EN ISO 19020 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
 | 1.22 Alimenti in polvere per lattanti e alimenti dietetici in polvere a fini medici speciali destinati ai bambini di età inferiore ai 6 mesi | Salmonella | 30 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
 | 1.23 Alimenti di proseguimento in polvere | Salmonella | 30 | 0 | Assente in 25 g |  | SN EN ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
-| 1.24 Alimenti in polvere per lattanti e alimenti dietetici in polvere a fini medici speciali destinati ai bambini di età inferiore ai 6 mesi[^46] | Cronobacter spp. | 30 | 0 | Assente in 10 g |  | SN EN ISO 22964 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
-| 1.25 Molluschi bivalvi vivi ed echinodermi, tunicati e gasteropodi vivi | E. coli[^47] | 5[^48] | 1 | 230 MPN/<br>100 g di carne e liquido intravalvare | 700 MPN/<br>100 g di carne e liquido intravalvare [gh8] | SN EN ISO 16649-3 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
-| 1.26 Prodotti della pesca ottenuti da specie ittiche associate con un elevato tenore di istidina[^49] | Istamina | 9[^50] | 2 | 100 mg/kg | 200 mg/kg | SN EN ISO 19343 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
-| 1.27 Prodotti della pesca, eccetto i prodotti della categoria alimentare 1.27a, sottoposti a un trattamento di maturazione enzimatica in salamoia e ottenuti da specie ittiche associate con un elevato tenore di istidina[^51] | Istamina | 9[^52] | 2 | 200 mg/kg | 400 mg/kg | SN EN ISO 19343 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
-| 1.27a Salsa di pesce prodotta mediante la fermentazione di prodotti della pesca | Istamina | 1 | 0 | 500 mg/kg[^53] |  | SN EN ISO 19343 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
+| 1.24 Alimenti in polvere per lattanti e alimenti dietetici in polvere a fini medici speciali destinati ai bambini di età inferiore ai sei mesi[^60] | Cronobacter spp. | 30 | 0 | Non rilevabile in 10 g |  | SN EN ISO 22964 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
+| 1.25 Molluschi bivalvi vivi ed echinodermi, tunicati e gasteropodi vivi | E. coli[^61] | 5[^62] | 1 | 230 MPN/<br>100 g di carne e liquido intravalvare | 700 MPN/<br>100 g di carne e liquido intravalvare [gh8] | SN EN ISO 16649-3 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
+| 1.26 Prodotti della pesca ottenuti da specie ittiche associate con un elevato tenore di istidina[^63] | Istamina | 9[^64] | 2 | 100 mg/kg | 200 mg/kg | SN EN ISO 19343 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
+| 1.27 Prodotti della pesca, eccetto i prodotti della categoria alimentare 1.27a, sottoposti a un trattamento di maturazione enzimatica in salamoia e ottenuti da specie ittiche associate con un elevato tenore di istidina[^65] | Istamina | 9[^66] | 2 | 200 mg/kg | 400 mg/kg | SN EN ISO 19343 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
+| 1.27a Salsa di pesce prodotta mediante la fermentazione di prodotti della pesca | Istamina | 1 | 0 | 500 mg/kg[^67] |  | SN EN ISO 19343 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
 
 | Categoria alimentare | Microrganismi/loro tossine, metaboliti | Piano di campionatura |  | Limiti |  | Metodo di analisi di riferimento | Fase di applicazione del criterio |
 |---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |
-| 1.28 Carne fresca di pollame[^54] | Salmonella Typhimurium[^55] Salmonella Enteritidis | 5 | 0 | Assente in 25 g |  | SN EN/ISO 6579-1 (per la rilevazione) schema White-Kaufmann-Le Minor (per la sierotipizzazione) | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
-| 1.29 Germogli[^56] [^57] [^58] | *E. coli* produttori di tossine Shiga (STEC) O157, O26, O111, O103, O145 e O104:H4 | 5 | 0 | Assente in 25 g |  | CEN/ISO TS 13136 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
-| 1.30 Carne di rettili[^59] | *Salmonella* | 5 | 0 | Assente in 25 g<br> | SN EN/ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |  |
+| 1.28 Carne fresca di pollame[^68] | Salmonella Typhimurium[^69] Salmonella Enteritidis | 5 | 0 | Assente in 25 g |  | SN EN/ISO 6579-1 (per la rilevazione) schema White-Kaufmann-Le Minor (per la sierotipizzazione) | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
+| 1.29 Germogli[^70] [^71] [^72] | *E. coli* produttori di tossine Shiga (STEC) O157, O26, O111, O103, O145 e O104:H4 | 5 | 0 | Assente in 25 g |  | CEN/ISO TS 13136 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |
+| 1.30 Carne di rettili[^73] | *Salmonella* | 5 | 0 | Assente in 25 g<br> | SN EN/ISO 6579-1 | Prodotti immessi sul mercato durante il loro periodo di conservabilità |  |
 
 Interpretazione dei risultati delle analisi concernenti le categorie alimentari
 
 I valori limite indicati si riferiscono a ogni unità campionaria sottoposta ad analisi.
 
-I risultati delle prove dimostrano la qualità microbiologica della partita esaminata[^60].
+I risultati delle prove dimostrano la qualità microbiologica della partita esaminata[^74].
 
 *L. monocytogenes* in derrate alimentari pronte al consumo destinate ai lattanti e a fini medici speciali:
 
@@ -1147,26 +1167,26 @@ c = numero di unità campionarie i cui valori si situano tra m e M
 
 ### 2.1 Carne e prodotti a base di carne
 
-| Categoria alimentare | Microorganismi | Piano di campionatura |  | Limiti<sup>[^61]</sup> |  | Metodo di analisi di riferimento<sup>[^62]</sup> | Fase di applicazione del criterio | Misure in caso di risultati insoddisfacenti |
+| Categoria alimentare | Microorganismi | Piano di campionatura |  | Limiti<sup>[^75]</sup> |  | Metodo di analisi di riferimento<sup>[^76]</sup> | Fase di applicazione del criterio | Misure in caso di risultati insoddisfacenti |
 |---|---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |  |
-| 2.1.1 Carcasse di bovini, ovini, caprini ed equini[^63] | Germi aerobi mesofili |  |  | 3,5 log UFC/cm<sup>2</sup> log medio giornaliero | 5,0 log UFC/cm<sup>2</sup> log medio giornaliero | SN EN ISO 4833-1 | Carcasse dopo la macellazione, ma prima del raffreddamento | Miglioramento delle condizioni igieniche durante la macellazione e revisione dei controlli del processo |
+| 2.1.1 Carcasse di bovini, ovini, caprini ed equini[^77] | Germi aerobi mesofili |  |  | 3,5 log UFC/cm<sup>2</sup> log medio giornaliero | 5,0 log UFC/cm<sup>2</sup> log medio giornaliero | SN EN ISO 4833-1 | Carcasse dopo la macellazione, ma prima del raffreddamento | Miglioramento delle condizioni igieniche durante la macellazione e revisione dei controlli del processo |
 |  | *Enterobacteriaceae* |  |  | 1,5 log UFC/cm<sup>2</sup> log medio giornaliero | 2,5 log UFC/cm<sup>2</sup> log medio giornaliero | SN EN ISO 21528-2 | Carcasse dopo la macellazione, ma prima del raffreddamento | Miglioramento delle condizioni igieniche durante la macellazione e revisione dei controlli del processo |
 
 | Categoria alimentare | Microorganismi | Piano di campionatura |  | Limiti |  | Metodo di analisi di riferimento | Fase di applicazione del criterio | Misure in caso di risultati insoddisfacenti |
 |---|---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |  |
-| 2.1.2 Carcasse di suini[^64] | Germi aerobi mesofili |  |  | 4,0 log UFC/cm<sup>2</sup> log medio giornaliero | 5,0 log UFC/cm<sup>2</sup> log medio giornaliero | SN EN ISO 4833-1 | Carcasse dopo la macellazione, ma prima del raffreddamento | Miglioramento delle condizioni igieniche durante la macellazione e revisione dei controlli del processo |
+| 2.1.2 Carcasse di suini[^78] | Germi aerobi mesofili |  |  | 4,0 log UFC/cm<sup>2</sup> log medio giornaliero | 5,0 log UFC/cm<sup>2</sup> log medio giornaliero | SN EN ISO 4833-1 | Carcasse dopo la macellazione, ma prima del raffreddamento | Miglioramento delle condizioni igieniche durante la macellazione e revisione dei controlli del processo |
 |  | *Enterobacteriaceae* |  |  | 2,0 log UFC/cm<sup>2</sup> log medio giornaliero | 3,0 log UFC/cm<sup>2</sup> log medio giornaliero | SN EN ISO 21528-2 | Carcasse dopo la macellazione, ma prima del raffreddamento | Miglioramento delle condizioni igieniche durante la macellazione e revisione dei controlli del processo |
-| 2.1.3 Carcasse di bovini, ovini, caprini ed equini | Salmonella | 50 | 2[^65] | Assente nell’area esaminata per carcassa |  | SN EN ISO 6579-1 | Carcasse dopo la macellazione, ma prima del raffreddamento | Miglioramento delle condizioni igieniche durante la macellazione, revisione dei controlli del processo e dell’origine degli animali |
-| 2.1.4 Carcasse di suini | Salmonella | 50 | 3[^66] | Assente nell’area esaminata per carcassa |  | SN EN ISO 6579-1 | Carcasse dopo la macellazione, ma prima del raffreddamento | Miglioramento delle condizioni igieniche durante la macellazione e revisione dei controlli del processo, dell’origine degli animali e delle misure di biosicurezza nelle aziende di origine |
-| 2.1.5 Carcasse di polli da ingrasso e tacchini | *Salmonella* spp.[^67] | 50 | 5[^68] | Assente in 25 g di un campione aggregato di pelle del collo |  | SN EN ISO 6579-1 | Carcasse dopo il affreddamento | Miglioramento delle condizioni igieniche durante la macellazione e revisione dei controlli del processo, dell’origine degli animali e delle misure di biosicurezza nelle aziende di origine |
-| 2.1.6 Carcasse di polli da ingrasso | Campylobacter spp. | 50 | 15[^69] | 1000 UFC/g | ISO 10272-2 | Carcasse dopo il raffreddamento | Miglioramento delle condizioni igieniche durante la macellazione, misure di riduzione dei germi, revisione dei controlli del processo, dell’origine degli animali e delle misure di biosicurezza nelle aziende di origine |  |
-| 2.1.7 Carne macinata | Germi aerobi mesofili[^70] | 5 | 2 | 5 × 10<sup>5</sup> UFC/g | 5 × 10<sup>6</sup> UFC/g | SN EN ISO 4833-1 | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione e della scelta e/o dell’origine delle materie prime |
-| [tab] | *E. coli*[^71] | 5 | 2 | 50 UFC/g | 500 UFC/g | ISO 16649-1 o 2 | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione e miglioramento della scelta e/o dell’origine delle materie prime |
+| 2.1.3 Carcasse di bovini, ovini, caprini ed equini | Salmonella | 50 | 2[^79] | Assente nell’area esaminata per carcassa |  | SN EN ISO 6579-1 | Carcasse dopo la macellazione, ma prima del raffreddamento | Miglioramento delle condizioni igieniche durante la macellazione, revisione dei controlli del processo e dell’origine degli animali |
+| 2.1.4 Carcasse di suini | Salmonella | 50 | 3[^80] | Assente nell’area esaminata per carcassa |  | SN EN ISO 6579-1 | Carcasse dopo la macellazione, ma prima del raffreddamento | Miglioramento delle condizioni igieniche durante la macellazione e revisione dei controlli del processo, dell’origine degli animali e delle misure di biosicurezza nelle aziende di origine |
+| 2.1.5 Carcasse di polli da ingrasso e tacchini | *Salmonella* spp.[^81] | 50 | 5[^82] | Assente in 25 g di un campione aggregato di pelle del collo |  | SN EN ISO 6579-1 | Carcasse dopo il affreddamento | Miglioramento delle condizioni igieniche durante la macellazione e revisione dei controlli del processo, dell’origine degli animali e delle misure di biosicurezza nelle aziende di origine |
+| 2.1.6 Carcasse di polli da ingrasso | Campylobacter spp. | 50 | 15[^83] | 1000 UFC/g | ISO 10272-2 | Carcasse dopo il raffreddamento | Miglioramento delle condizioni igieniche durante la macellazione, misure di riduzione dei germi, revisione dei controlli del processo, dell’origine degli animali e delle misure di biosicurezza nelle aziende di origine |  |
+| 2.1.7 Carne macinata | Germi aerobi mesofili[^84] | 5 | 2 | 5 × 10<sup>5</sup> UFC/g | 5 × 10<sup>6</sup> UFC/g | SN EN ISO 4833-1 | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione e della scelta e/o dell’origine delle materie prime |
+| [tab] | *E. coli*[^85] | 5 | 2 | 50 UFC/g | 500 UFC/g | ISO 16649-1 o 2 | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione e miglioramento della scelta e/o dell’origine delle materie prime |
 | 2.1.8 Carni separate meccanicamente | Germi aerobi mesofili | 5 | 2 | 5 × 10<sup>5</sup> UFC/g | 5 × 10<sup>6</sup> UFC/g | SN EN ISO 4833-1 | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione e miglioramento della scelta e/o dell’origine delle materie prime |
-|  | *E. coli*[^72] | 5 | 2 | 50 UFC/g | 500 UFC/g | ISO 16649-1 o 2 | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione e miglioramento della scelta e/o dell’origine delle materie prime |
-| 2.1.9 Preparati a base di carne | *E. coli*[^73] | 5 | 2 | 500 UFC/g | 5000 UFC/g | ISO 16649-1 o 2 | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione e miglioramento della scelta e/o dell’origine delle materie prime |
+|  | *E. coli*[^86] | 5 | 2 | 50 UFC/g | 500 UFC/g | ISO 16649-1 o 2 | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione e miglioramento della scelta e/o dell’origine delle materie prime |
+| 2.1.9 Preparati a base di carne | *E. coli*[^87] | 5 | 2 | 500 UFC/g | 5000 UFC/g | ISO 16649-1 o 2 | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione e miglioramento della scelta e/o dell’origine delle materie prime |
 
 Interpretazione dei risultati delle analisi relative a carni e prodotti a base di carne
 
@@ -1204,24 +1224,24 @@ i risultati delle singole serie di campioni sono indicati come numero di UFC/g d
 
 ### 2.2 Latte e prodotti a base di latte
 
-| Categoria alimentare | Microorganismi | Piano di campionatura |  | Limiti<sup>[^74]</sup> |  | Metodo di analisi di riferimento<sup>[^75]</sup> | Fase di applicazione del criterio | Misure in caso di risultati insoddisfacenti |
+| Categoria alimentare | Microorganismi | Piano di campionatura |  | Limiti<sup>[^88]</sup> |  | Metodo di analisi di riferimento<sup>[^89]</sup> | Fase di applicazione del criterio | Misure in caso di risultati insoddisfacenti |
 |---|---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |  |
-| 2.2.1 Latte pastorizzato e altri prodotti a base di latte liquidi pastorizzati[^76] | Enterobacteriaceae | 5 | 0 | 10 UFC/ml |  | SN EN ISO 21528-2 | Fine del processo di fabbricazione | Controllo dell’efficacia del trattamento termico e prevenzione della ricontaminazione, nonché verifica della qualità delle materie prime |
-| 2.2.2 Formaggi a base di latte o siero di latte sottoposto a trattamento termico | E. coli[^77] | 5 | 2 | 100 UFC/g | 1000 UFC/g | ISO 16649-1 o 2 | Fase del processo di fabbricazione in cui si prevede il più alto numero di *E. coli* | Miglioramento delle condizioni igieniche durante la fabbricazione e della scelta delle materie prime |
+| 2.2.1 Latte pastorizzato e altri prodotti a base di latte liquidi pastorizzati[^90] | Enterobacteriaceae | 5 | 0 | 10 UFC/ml |  | SN EN ISO 21528-2 | Fine del processo di fabbricazione | Controllo dell’efficacia del trattamento termico e prevenzione della ricontaminazione, nonché verifica della qualità delle materie prime |
+| 2.2.2 Formaggi a base di latte o siero di latte sottoposto a trattamento termico | E. coli[^91] | 5 | 2 | 100 UFC/g | 1000 UFC/g | ISO 16649-1 o 2 | Fase del processo di fabbricazione in cui si prevede il più alto numero di *E. coli* | Miglioramento delle condizioni igieniche durante la fabbricazione e della scelta delle materie prime |
 | [tab][tab][tab][tab][tab] |  |  |  |  |  |  |  |  |
 | Categoria alimentare | Microorganismi | Piano di campionatura |  | Limiti |  | Metodo di analisi di riferimento | Fase di applicazione del criterio | Misure in caso di risultati insoddisfacenti |
 |  |  | n | c | m | M |  |  |  |
-| 2.2.3 Formaggi a base di latte crudo | Stafilococchi coagulasi-positivi | 5 | 2 | 10<sup>4</sup> UFC/g | 10<sup>5</sup> UFC/g | SN EN ISO 6888-2 | Fase del processo di fabbricazione in cui si prevede il più alto numero di stafilococchi[^78] | Miglioramento delle condizioni igieniche durante la fabbricazione e della scelta delle materie prime Se si rilevano valori superiori a 10<sup>5</sup> UFC/g, la partita deve essere sottoposta alle analisi sulle enterotossine stafilococciche |
-| 2.2.4 Formaggi a base di latte sottoposto a trattamento termico a temperatura inferiore a quella della pastorizzazione[^79] e formaggi stagionati a base di latte o siero di latte sottoposto a pastorizzazione o a trattamento termico a una temperatura superiore a quella della pastorizzazione[^80] | Stafilococchi coagulasi-positivi | 5 | 2 | 100 UFC/g | 1000 UFC/g | SN EN ISO 6888-1 o 2 |  |  |
-| 2.2.5 Formaggi a pasta molle non stagionati (formaggi freschi) a base di latte o siero di latte sottoposto a pastorizzazione o a trattamento termico a una temperatura superiore a quella della pastorizzazione[^81] | Stafilococchi coagulasi-positivi | 5 | 2 | 10 UFC/g | 100 UFC/g | SN EN ISO 6888-1 o 2 | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione. Se si rilevano valori superiori a 10<sup>5</sup> UFC/g, la partita deve essere sottoposta alle analisi sulle enterotossine stafilococciche. |
-| 2.2.6 Burro e panna a base di latte crudo o di latte sottoposto a trattamento termico a temperatura inferiore a quella della pastorizzazione | E. coli[^82] | 5 | 2 | 10 UFC/g | 100 UFC/g | ISO 16649-1 o 2 | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione e della scelta delle materie prime |
-| 2.2.7 Latte in polvere e siero di latte in polvere[^83] | Enterobacteriaceae | 5 | 0 | 10 UFC/g |  | SN EN ISO 21528-2 | Fine del processo di fabbricazione | Controllo dell’efficacia del trattamento termico e prevenzione della ricontaminazione |
+| 2.2.3 Formaggi a base di latte crudo | Stafilococchi coagulasi-positivi | 5 | 2 | 10<sup>4</sup> UFC/g | 10<sup>5</sup> UFC/g | SN EN ISO 6888-2 | Fase del processo di fabbricazione in cui si prevede il più alto numero di stafilococchi[^92] | Miglioramento delle condizioni igieniche durante la fabbricazione e della scelta delle materie prime Se si rilevano valori superiori a 10<sup>5</sup> UFC/g, la partita deve essere sottoposta alle analisi sulle enterotossine stafilococciche |
+| 2.2.4 Formaggi a base di latte sottoposto a trattamento termico a temperatura inferiore a quella della pastorizzazione[^93] e formaggi stagionati a base di latte o siero di latte sottoposto a pastorizzazione o a trattamento termico a una temperatura superiore a quella della pastorizzazione[^94] | Stafilococchi coagulasi-positivi | 5 | 2 | 100 UFC/g | 1000 UFC/g | SN EN ISO 6888-1 o 2 |  |  |
+| 2.2.5 Formaggi a pasta molle non stagionati (formaggi freschi) a base di latte o siero di latte sottoposto a pastorizzazione o a trattamento termico a una temperatura superiore a quella della pastorizzazione[^95] | Stafilococchi coagulasi-positivi | 5 | 2 | 10 UFC/g | 100 UFC/g | SN EN ISO 6888-1 o 2 | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione. Se si rilevano valori superiori a 10<sup>5</sup> UFC/g, la partita deve essere sottoposta alle analisi sulle enterotossine stafilococciche. |
+| 2.2.6 Burro e panna a base di latte crudo o di latte sottoposto a trattamento termico a temperatura inferiore a quella della pastorizzazione | E. coli[^96] | 5 | 2 | 10 UFC/g | 100 UFC/g | ISO 16649-1 o 2 | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione e della scelta delle materie prime |
+| 2.2.7 Latte in polvere e siero di latte in polvere[^97] | Enterobacteriaceae | 5 | 0 | 10 UFC/g |  | SN EN ISO 21528-2 | Fine del processo di fabbricazione | Controllo dell’efficacia del trattamento termico e prevenzione della ricontaminazione |
 | [tab] | Stafilococchi coagulasi-positivi | 5 | 2 | 10 UFC/g | 100 UFC/g | SN EN ISO 6888-1 o 2 | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione. Se si rilevano valori superiori a 10<sup>5</sup> UFC/g, la partita deve essere sottoposta alle analisi sulle enterotossine stafilococciche. |
-| 2.2.8 Gelati[^84] e dessert a base di latte congelati | Enterobacteriaceae | 5 | 2 | 10 UFC/g | 100 UFC/g | SN EN ISO 21528-2 | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione |
-| 2.2.9 Alimenti in polvere per lattanti e alimenti in polvere a fini medici speciali destinati ai bambini di età inferiore ai 6 mesi | Enterobacteriaceae | 10 | 0 | Assente in 10 g |  | SN EN ISO 21528-1 | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione per minimizzare la contaminazione[^85] |
+| 2.2.8 Gelati[^98] e dessert a base di latte congelati | Enterobacteriaceae | 5 | 2 | 10 UFC/g | 100 UFC/g | SN EN ISO 21528-2 | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione |
+| 2.2.9 Alimenti in polvere per lattanti e alimenti in polvere a fini medici speciali destinati ai bambini di età inferiore ai 6 mesi | Enterobacteriaceae | 10 | 0 | Assente in 10 g |  | SN EN ISO 21528-1 | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione per minimizzare la contaminazione[^99] |
 | 2.2.10 Alimenti di proseguimento in polvere | Enterobacteriaceae | 5 | 0 | Assente in 10 g |  | SN EN ISO 21528-1 | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione per minimizzare la contaminazione |
-| 2.2.11 Alimenti in polvere per lattanti e alimenti dietetici in polvere a fini medici speciali destinati ai bambini di età inferiore ai 6 mesi | Presunto *Bacillus cereus* | 5 | 1 | 50 UFC/g | 500 UFC/g | SN EN/ISO 7932[^86] | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione. Prevenzione della ricontaminazione. Scelta delle materie prime |
+| 2.2.11 Alimenti in polvere per lattanti e alimenti dietetici in polvere a fini medici speciali destinati ai bambini di età inferiore ai 6 mesi | Presunto *Bacillus cereus* | 5 | 1 | 50 UFC/g | 500 UFC/g | SN EN/ISO 7932[^100] | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione. Prevenzione della ricontaminazione. Scelta delle materie prime |
 
 Interpretazione dei risultati delle analisi relative al latte e ai prodotti a base di latte
 
@@ -1248,7 +1268,7 @@ Presunto *Bacillus cereus* in alimenti in polvere per lattanti e alimenti dietet
 
 ### 2.3 Ovoprodotti
 
-| Categoria alimentare | Microorganismi | Piano di campionatura |  | Limiti |  | Metodo di analisi di riferimento<sup>[^87]</sup> | Fase di applicazione del criterio | Misure in caso di risultati insoddisfacenti |
+| Categoria alimentare | Microorganismi | Piano di campionatura |  | Limiti |  | Metodo di analisi di riferimento<sup>[^101]</sup> | Fase di applicazione del criterio | Misure in caso di risultati insoddisfacenti |
 |---|---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |  |
 | 2.3.1 Ovoprodotti | Enterobacteriaceae | 5 | 2 | 10 UFC/g o ml | 100 UFC/g o ml | SN EN ISO 21528-2 | Fine del processo di fabbricazione | Controllo dell’efficacia del trattamento termico e prevenzione della ricontaminazione |
@@ -1267,7 +1287,7 @@ I risultati delle prove dimostrano la qualità microbiologica del processo di fa
 
 ### 2.4 Prodotti della pesca
 
-| Categoria alimentare | Microorganismi | Piano di campionatura |  | Limiti |  | Metodo di analisi di riferimento<sup>[^88]</sup> | Fase di applicazione del criterio | Misure in caso di risultati insoddisfacenti |
+| Categoria alimentare | Microorganismi | Piano di campionatura |  | Limiti |  | Metodo di analisi di riferimento<sup>[^102]</sup> | Fase di applicazione del criterio | Misure in caso di risultati insoddisfacenti |
 |---|---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |  |
 | 2.4.1 Prodotti a base di crostacei e molluschi cotti e sgusciati | E. coli | 5 | 2 | 1 NPP/g | 10 NPP/g | SN EN ISO 16649-3 | Fine del processo di fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione |
@@ -1293,11 +1313,11 @@ Stafilococchi coagulasi-positivi in crostacei e molluschi cotti e sgusciati:
 
 ### 2.5 Verdura, frutta e prodotti derivati
 
-| Categoria alimentare | Microorganismi | Piano di campionatura |  | Limiti |  | Metodo di analisi di riferimento<sup>[^89]</sup> | Fase di applicazione del criterio | Misure in caso di risultati insoddisfacenti |
+| Categoria alimentare | Microorganismi | Piano di campionatura |  | Limiti |  | Metodo di analisi di riferimento<sup>[^103]</sup> | Fase di applicazione del criterio | Misure in caso di risultati insoddisfacenti |
 |---|---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |  |
 | 2.5.1 Frutta e verdura pretagliata pronta al consumo | E. coli | 5 | 2 | 100 UFC/g | 1000 UFC/g | ISO 16649-1 o 2 | Durante la fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione e della scelta delle materie prime |
-| 2.5.2 Succhi di frutta e di ortaggi non pastorizzati[^90] (pronti al consumo) | E. coli | 5 | 2 | 100 UFC/g | 1000 UFC/g | ISO 16649-1 o 2 | Durante la fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione e della scelta delle materie prime |
+| 2.5.2 Succhi di frutta e di ortaggi non pastorizzati[^104] (pronti al consumo) | E. coli | 5 | 2 | 100 UFC/g | 1000 UFC/g | ISO 16649-1 o 2 | Durante la fabbricazione | Miglioramento delle condizioni igieniche durante la fabbricazione e della scelta delle materie prime |
 
 Interpretazione dei risultati delle analisi relative a frutta, verdura e prodotti derivati
 
@@ -1346,7 +1366,7 @@ Allegato 2
 
 - 1. Controllo e registrazione delle temperature
 - 1.1 I mezzi di trasporto e i locali di immagazzinamento e di conservazione delle derrate alimentari surgelate devono essere dotati di adeguati strumenti di registrazione che misurino a intervalli regolari la temperatura dell’aria in cui si trovano i prodotti surgelati.
-- 1.2 Tutti gli strumenti di misurazione utilizzati per controllare la temperatura devo-no essere conformi alle norme «SN EN 12830, 2019-01, Temperaturre-gistriergeräte für den Transport, die Lagerung und die Verteilung von tempe-raturempfindlichen Produkten - Prüfungen, Leistung, Gebrauchstauglichkeit» (Registratori di temperatura per il trasporto, la conservazione e la distribuzione di merci sensibili alla temperatura - Prove, prestazioni e idoneità all’'utilizzo), «SN EN 13485,: 2001, Thermometer zur Messung der Luft- und Produkt-temperatur für den Transport, die Lagerung und die Verteilung von gekühlten, gefrorenen, tiefgefrorenen Lebensmitteln und Eiskrem - Prüfungen, Leistung, Gebrauchstauglichkeit» (Termometri per la misurazione della temperatura dell’'aria e dei prodotti per il trasporto, la conservazione e la distribuzione di prodotti alimentari refrigerati, congelati, surgelati e dei gelati - Prove, prestazi-oni e idoneità all’'utilizzo), e «SN EN 13486,: 2001, Temperaturregistriergerä-te und Thermometer für den Transport, die Lagerung und die Verteilung von gekühlten, gefrorenen, tiefgefrorenen Lebensmitteln und Eiskrem - Regelmäs-sige Prüfungen » (Registratori di temperatura e termometri per il trasporto, la conservazione e la distribuzione di prodotti alimentari refrigerati, congelati, surgelati e dei gelati - Verifiche periodiche) .Tutti gli strumenti di misurazione utilizzati per controllare la temperatura devono essere conformi alle norme EN 12830, EN 13485 ed EN 13486[^91].
+- 1.2 Tutti gli strumenti di misurazione utilizzati per controllare la temperatura devo-no essere conformi alle norme «SN EN 12830, 2019-01, Temperaturre-gistriergeräte für den Transport, die Lagerung und die Verteilung von tempe-raturempfindlichen Produkten - Prüfungen, Leistung, Gebrauchstauglichkeit» (Registratori di temperatura per il trasporto, la conservazione e la distribuzione di merci sensibili alla temperatura - Prove, prestazioni e idoneità all’'utilizzo), «SN EN 13485,: 2001, Thermometer zur Messung der Luft- und Produkt-temperatur für den Transport, die Lagerung und die Verteilung von gekühlten, gefrorenen, tiefgefrorenen Lebensmitteln und Eiskrem - Prüfungen, Leistung, Gebrauchstauglichkeit» (Termometri per la misurazione della temperatura dell’'aria e dei prodotti per il trasporto, la conservazione e la distribuzione di prodotti alimentari refrigerati, congelati, surgelati e dei gelati - Prove, prestazi-oni e idoneità all’'utilizzo), e «SN EN 13486,: 2001, Temperaturregistriergerä-te und Thermometer für den Transport, die Lagerung und die Verteilung von gekühlten, gefrorenen, tiefgefrorenen Lebensmitteln und Eiskrem - Regelmäs-sige Prüfungen » (Registratori di temperatura e termometri per il trasporto, la conservazione e la distribuzione di prodotti alimentari refrigerati, congelati, surgelati e dei gelati - Verifiche periodiche) .Tutti gli strumenti di misurazione utilizzati per controllare la temperatura devono essere conformi alle norme EN 12830, EN 13485 ed EN 13486[^105].
 - 1.3 Le registrazioni delle temperature devono essere datate e conservate dal responsabile dell’azienda alimentare per almeno un anno o, a seconda della natura e della durata di conservazione della derrata alimentare surgelata, per un periodo più lungo.
 - 2. Deroghe
 - 2.1 Nelle aziende di commercio al dettaglio la temperatura dell’aria nei banchi espositori può essere misurata anche soltanto con almeno un termometro facilmente visibile.
@@ -1377,88 +1397,102 @@ Allegato 3
 [^4]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
 [^5]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
 [^6]: RS 910.91
-[^7]: RS 817.022.11
-[^8]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
-[^9]: RS 817.022.108
-[^10]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
-[^11]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
-[^12]: Regolamento (UE) 2017/1981 della Commissione, del 31 ottobre 2017, che modifica l’allegato III del regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio per quanto riguarda le condizioni di temperatura durante il trasporto di carni, versione della GU L 285 dell’1.11.2017, pag. 10.
-[^13]: Introdotto dal n. I dell'O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
-[^14]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
-[^15]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
+[^7]: RS 817.022.16
+[^8]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 829).
+[^9]: RS 817.022.11
+[^10]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 829).
+[^11]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 829).
+[^12]: RS 817.0
+[^13]: RS 817.022.16
+[^14]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
+[^15]: RS 817.022.108
 [^16]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
-[^17]: RS 916.351.021.1
-[^18]: I testi delle norme menzionate possono essere consultati gratuitamente o ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^19]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
-[^20]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
-[^21]: I testi delle norme menzionate possono essere consultati gratuitamente o ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^22]: RS 817.022.108
-[^23]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
-[^24]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
-[^25]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
-[^26]: I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^17]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
+[^18]: Regolamento (UE) 2017/1981 della Commissione, del 31 ottobre 2017, che modifica l’allegato III del regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio per quanto riguarda le condizioni di temperatura durante il trasporto di carni, versione della GU L 285 dell’1.11.2017, pag. 10.
+[^19]: Introdotto dal n. I dell'O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
+[^20]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
+[^21]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
+[^22]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
+[^23]: Abrogati dal n. I dell’O del DFI dell’8 dic. 2023, con effetto dal 1° feb. 2024 (RU 2023 829).
+[^24]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 829).
+[^25]: RS 916.351.021.1
+[^26]: I testi delle norme menzionate possono essere consultati gratuitamente o ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^27]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
 [^28]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
-[^29]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
-[^30]: [RU 2005 6521, 2006 5129, 2008 1167 6125, 2009 2393, 2010 4773, 2013 5307]
-[^31]: [RU 2009 2395]
-[^32]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
-[^33]: Per i numeri 1.1–1.25, 1.27a, 1.28 e 1.30: m = M
-[^34]: Si applica la versione più recente della norma. I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^35]: Unʼanalisi regolare relativa a questo criterio è priva di utilità in circostanze normali per le seguenti derrate alimentari pronte al consumo: – derrate alimentari sottoposte a un trattamento termico o ad altra trasformazione per eliminare la Listeria monocytogenes, se dopo il trattamento non è possibile una ricontaminazione (p. es. prodotti sottoposti a trattamento termico al momento del confezionamento finale); – frutta e verdura fresca non tagliata e non trasformata; – pane, biscotti e prodotti analoghi; – acqua, bibite analcoliche, birra, sidro, vino, bevande spiritose e prodotti analoghi imbottigliati o confezionati; – zucchero, miele e dolciumi, compresi i prodotti a base di cacao e cioccolato; – molluschi bivalvi vivi; – sale commestibile.
-[^36]: Il responsabile deve essere in grado di dimostrare, con soddisfazione della competente autorità di esecuzione, che il prodotto non supererà il valore limite di 100 UFC/g durante il periodo di conservabilità.
-[^37]: 1 ml di inoculo viene posto su una piastra di Petri di 140 mm di diametro o su tre piastre di Petri di 90 mm di diametro.
-[^38]: Questo criterio si applica ai prodotti prima che non siano più sotto il controllo diretto del responsabile dellʼazienda che li produce, se questi non è in grado di dimostrare, con soddisfazione della competente autorità di esecuzione, che il prodotto non supererà il valore limite di 100 UFC/g durante il periodo di conservabilità.
-[^39]: Unʼanalisi regolare relativa a questo criterio è priva di utilità in circostanze normali per le seguenti derrate alimentari pronte al consumo: – derrate alimentari sottoposte a un trattamento termico o ad altra trasformazione per eliminare la Listeria monocytogenes, se dopo il trattamento non è possibile una ricontaminazione (p. es. prodotti sottoposti a trattamento termico al momento del confezionamento finale); – frutta e verdura fresca non tagliata e non trasformata; – pane, biscotti e prodotti analoghi; – acqua, bibite analcoliche, birra, sidro, vino, bevande spiritose e prodotti analoghi imbottigliati o confezionati; – zucchero, miele e dolciumi, compresi i prodotti a base di cacao e cioccolato; – molluschi bivalvi vivi; – sale commestibile.
-[^40]: I prodotti con pH ≤ 4,4 o aw ≤ 0,92, i prodotti con pH ≤ 5,0 e aw ≤ 0,94; i prodotti con un periodo di conservabilità inferiore a 5 giorni sono automaticamente considerati appartenenti a questa categoria. Anche altri tipi di prodotti possono appartenere a questa categoria, purché vi sia una giustificazione scientifica.
-[^41]: 1 ml di inoculo viene posto su una piastra di Petri di 140 mm di diametro o su tre piastre di Petri di 90 mm di diametro.
-[^42]: Esclusi i prodotti per i quali il responsabile è in grado di dimostrare, con soddisfazione della competente autorità di esecuzione, che sulla base del tempo di maturazione e, ove opportuno, dellʼaw del prodotto, non vi è rischio di salmonella.
-[^43]: Soltanto i gelati contenenti ingredienti a base di latte.
-[^44]: Sono esclusi i germogli sottoposti a trattamenti efficaci per eliminare la Salmonella spp. e gli STEC.
-[^45]: Il termine «non pastorizzati» indica che il succo non è stato sottoposto a pastorizzazione ottenuta mediante combinazioni di tempo-temperatura o ad altri processi validati per conseguire un effetto battericida equivalente a quello della pastorizzazione su Salmonella
-[^46]: Deve essere eseguita unʼanalisi parallela per Enterobatteriaceae e Cronobacter spp., a meno che non sia stata riscontrata una correlazione tra questi microrganismi a livello delle singole aziende. Se in unʼunità campionaria di unʼazienda sono rilevate Enterobatteriaceae, la partita deve essere sottoposta anche allʼanalisi per Cronobacter spp. Il responsabile deve dimostrare, con soddisfazione dellʼautorità dʼesecuzione competente, che cʼè una tale relazione tra Enterobatteriaceae e Cronobacter spp.
-[^47]: E. coli è qui utilizzato come indicatore di contaminazione fecale.
-[^48]: Ogni unità di campionamento comprende un numero minimo di singoli animali secondo la norma EN ISO 6887-3.
-[^49]: Soprattutto specie ittiche delle famiglie: Scombridae, Clupeidae, Engraulidae, Coryfenidae, Pomatomidae e Scombraesosidae.
-[^50]: Singoli campioni possono essere prelevati nel commercio al dettaglio. In questo caso non vale la supposizione, prevista dallʼarticolo 5 dellʼordinanza del … concernente lʼesecuzione della legislazione sulle derrate alimentari (RS…), secondo la quale lʼintera partita va considerata non sicura, a meno che il risultato sia superiore a M.
-[^51]: Soprattutto specie ittiche delle famiglie: Scombridae, Clupeidae, Engraulidae, Coryfenidae, Pomatomidae e Scombraesosidae.
-[^52]: Singoli campioni possono essere prelevati nel commercio al dettaglio. In questo caso non vale la supposizione, prevista dallʼarticolo 5 dellʼordinanza del … concernente lʼesecuzione della legislazione sulle derrate alimentari (RS…), secondo la quale lʼintera partita va considerata non sicura, a meno che il risultato sia superiore a M.
-[^53]: Valore limite riferito a un tenore di azoto di 20 g/l
-[^54]: Questo criterio si applica alla carne fresca di esemplari da riproduzione di Gallus gallus, galline ovaiole, polli da ingrasso e branchi di tacchini da riproduzione e da ingrasso.
-[^55]: Incluso il ceppo monofasico di Salmonella typhimurium con formula 1,4,[5],12:i:-.
-[^56]: È considerato germoglio il prodotto ottenuto dalla germinazione del seme e dalla sua crescita in acqua o in altro mezzo di coltura, raccolto prima dello sviluppo di foglie vere e proprie e destinato a essere consumato integralmente, incluso il seme.
-[^57]: Sono esclusi i germogli sottoposti a trattamenti efficaci per eliminare la Salmonella spp. e gli STEC.
-[^58]: Per la campionatura e gli esami dei germogli si applicano le disposizioni di cui alla parte 3.
-[^59]: Carne di rettili: parti commestibili, non lavorate o lavorate, di rettili d’allevamento
-[^60]: I risultati delle analisi possono essere utilizzati anche per dimostrare lʼefficacia della procedura basata sui principi HACCP o della corretta igiene del processo.
-[^61]: Per i numeri 2.1.3–2.1.5: m = M
-[^62]: Deve essere applicata la versione più recente della norma. I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^63]: I valori limite (m e M) si applicano unicamente ai campioni prelevati con metodo distruttivo. Il log medio giornaliero è determinato prendendo un valore log di ciascun risultato delle singole analisi e calcolandone la media.
-[^64]: I valori limite (m e M) si applicano unicamente ai campioni prelevati con metodo distruttivo. Il log medio giornaliero è determinato prendendo un valore log di ciascun risultato delle singole analisi e calcolandone la media.
-[^65]: Numero di campioni in cui si rileva la presenza di salmonella. Il valore c va adeguato in base ai progressi compiuti nel ridurre la prevalenza della salmonella.
-[^66]: Numero di campioni in cui si rileva la presenza di salmonella. Il valore c va adeguato in base ai progressi compiuti nel ridurre la prevalenza della salmonella.
-[^67]: Qualora venga rilevata Salmonella spp., vengono poi sierotipizzati gli isolati Salmonella Typhimurium e Salmonella Enteritidis al fine di verificare se soddisfano il criterio microbiologico secondo la parte 1 numero 1.28.
-[^68]: Numero di campioni in cui si rileva la presenza di salmonella. Il valore c va adeguato in base ai progressi compiuti nel ridurre la prevalenza della salmonella.
-[^69]: A partire dall'1.1.2025: c = 10
-[^70]: Questo criterio non si applica alla carne macinata prodotta al dettaglio quando la conservabilità del prodotto è inferiore a 24 ore.
-[^71]: E. coli è qui utilizzato come indicatore di contaminazione fecale.
-[^72]: E. coli è qui utilizzato come indicatore di contaminazione fecale.
-[^73]: E. coli è qui utilizzato come indicatore di contaminazione fecale.
-[^74]: Per i numeri 2.2.1, 2.2.8, 2.2.10 e 2.2.11: m = M
-[^75]: Deve essere applicata la versione più recente della norma. I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^76]: Il criterio non si applica ai prodotti destinati a essere ulteriormente trasformati nellʼindustria alimentare.
-[^77]: E. coli è qui utilizzato come indicatore del livello dʼigiene.
-[^78]: In genere, per i formaggi a pasta molle e semidura durante la fase del processo «formaggio prima del bagno in salamoia», per i formaggi a pasta dura ed extradura durante la fase «inizio cottura» (estrarre soltanto i grani di formaggio).
-[^79]: Questo criterio non si applica se il responsabile è in grado di dimostrare, con soddisfazione della competente autorità di esecuzione, che il prodotto non presenta un rischio di contaminazione con lʼenterotossina stafilococcica.
-[^80]: Questo criterio non si applica se il responsabile è in grado di dimostrare, con soddisfazione della competente autorità di esecuzione, che il prodotto non presenta un rischio di contaminazione con lʼenterotossina stafilococcica.
-[^81]: Questo criterio non si applica se il responsabile è in grado di dimostrare, con soddisfazione della competente autorità di esecuzione, che il prodotto non presenta un rischio di contaminazione con lʼenterotossina stafilococcica.
-[^82]: E. coli è qui utilizzato come indicatore del livello dʼigiene.
-[^83]: Il criterio non si applica ai prodotti destinati a essere ulteriormente trasformati nellʼindustria alimentare.
-[^84]: Soltanto i gelati contenenti ingredienti a base di latte.
-[^85]: Deve essere eseguita unʼanalisi parallela per Enterobatteriaceae e Cronobacter spp., a meno che non sia stata riscontrata una correlazione tra questi microrganismi a livello delle singole aziende. Se in unʼunità campionaria di unʼazienda sono rilevate Enterobatteriaceae, la partita deve essere sottoposta anche allʼanalisi per Cronobacter spp.. La persona responsabile deve dimostrare, con soddisfazione dellʼautorità esecutiva competente, che tra Enterobatteriaceae e Cronobacter spp. esiste una tale relazione.
-[^86]: 1 ml di inoculo viene posto su una piastra di Petri di 140 mm di diametro o su tre piastre di Petri di 90 mm di diametro.
-[^87]: Deve essere utilizzata la versione più recente della norma. I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^88]: Deve essere utilizzata la versione più recente della norma. I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^89]: Deve essere utilizzata la versione più recente della norma. I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^90]: Il termine «non pastorizzati» indica che il succo non è stato sottoposto a pastorizzazione ottenuta mediante combinazioni di tempo-temperatura o ad altri processi validati per conseguire un effetto battericida equivalente a quello della pastorizzazione su E. coli
-[^91]: I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^29]: I testi delle norme menzionate possono essere consultati gratuitamente o ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^30]: Abrogato dal n. I dell’O del DFI dell’8 dic. 2023, con effetto dal 1° feb. 2024 (RU 2023 829).
+[^31]: RS 817.022.108
+[^32]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 829).
+[^33]: RS 916.351.021.1
+[^34]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 829).
+[^35]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
+[^36]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
+[^37]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
+[^38]: I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^39]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
+[^40]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 829).
+[^41]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
+[^42]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
+[^43]: [RU 2005 6521, 2006 5129, 2008 1167 6125, 2009 2393, 2010 4773, 2013 5307]
+[^44]: [RU 2009 2395]
+[^45]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2429).
+[^46]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 829).
+[^47]: Per i numeri 1.1–1.25, 1.27a, 1.28 e 1.30: m = M
+[^48]: Si applica la versione più recente della norma. I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^49]: Unʼanalisi regolare relativa a questo criterio è priva di utilità in circostanze normali per le seguenti derrate alimentari pronte al consumo: – derrate alimentari sottoposte a un trattamento termico o ad altra trasformazione per eliminare la Listeria monocytogenes, se dopo il trattamento non è possibile una ricontaminazione (p. es. prodotti sottoposti a trattamento termico al momento del confezionamento finale); – frutta e verdura fresca non tagliata e non trasformata; – pane, biscotti e prodotti analoghi; – acqua, bibite analcoliche, birra, sidro, vino, bevande spiritose e prodotti analoghi imbottigliati o confezionati; – zucchero, miele e dolciumi, compresi i prodotti a base di cacao e cioccolato; – molluschi bivalvi vivi; – sale commestibile.
+[^50]: Il responsabile deve essere in grado di dimostrare, con soddisfazione della competente autorità di esecuzione, che il prodotto non supererà il valore limite di 100 UFC/g durante il periodo di conservabilità.
+[^51]: 1 ml di inoculo viene posto su una piastra di Petri di 140 mm di diametro o su tre piastre di Petri di 90 mm di diametro.
+[^52]: Questo criterio si applica ai prodotti prima che non siano più sotto il controllo diretto del responsabile dellʼazienda che li produce, se questi non è in grado di dimostrare, con soddisfazione della competente autorità di esecuzione, che il prodotto non supererà il valore limite di 100 UFC/g durante il periodo di conservabilità.
+[^53]: Unʼanalisi regolare relativa a questo criterio è priva di utilità in circostanze normali per le seguenti derrate alimentari pronte al consumo: – derrate alimentari sottoposte a un trattamento termico o ad altra trasformazione per eliminare la Listeria monocytogenes, se dopo il trattamento non è possibile una ricontaminazione (p. es. prodotti sottoposti a trattamento termico al momento del confezionamento finale); – frutta e verdura fresca non tagliata e non trasformata; – pane, biscotti e prodotti analoghi; – acqua, bibite analcoliche, birra, sidro, vino, bevande spiritose e prodotti analoghi imbottigliati o confezionati; – zucchero, miele e dolciumi, compresi i prodotti a base di cacao e cioccolato; – molluschi bivalvi vivi; – sale commestibile.
+[^54]: I prodotti con pH ≤ 4,4 o aw ≤ 0,92, i prodotti con pH ≤ 5,0 e aw ≤ 0,94; i prodotti con un periodo di conservabilità inferiore a 5 giorni sono automaticamente considerati appartenenti a questa categoria. Anche altri tipi di prodotti possono appartenere a questa categoria, purché vi sia una giustificazione scientifica.
+[^55]: 1 ml di inoculo viene posto su una piastra di Petri di 140 mm di diametro o su tre piastre di Petri di 90 mm di diametro.
+[^56]: Esclusi i prodotti per i quali il responsabile è in grado di dimostrare, con soddisfazione della competente autorità di esecuzione, che sulla base del tempo di maturazione e, ove opportuno, dellʼaw del prodotto, non vi è rischio di salmonella.
+[^57]: Soltanto i gelati contenenti ingredienti a base di latte.
+[^58]: Sono esclusi i germogli sottoposti a trattamenti efficaci per eliminare la Salmonella spp. e gli STEC.
+[^59]: Il termine «non pastorizzati» indica che il succo non è stato sottoposto a pastorizzazione ottenuta mediante combinazioni di tempo-temperatura o ad altri processi validati per conseguire un effetto battericida equivalente a quello della pastorizzazione su Salmonella
+[^60]: Deve essere eseguita un’analisi parallela per Enterobatteriaceae e Cronobacter spp., a meno che non sia stata riscontrata una correlazione tra questi microrganismi a livello delle singole aziende. Se in un’unità campionaria di un’azienda sono rilevate Enterobatteriaceae, la partita deve essere sottoposta anche all’analisi per Cronobacter spp. La persona responsabile deve accertare, con soddisfazione dell’autorità esecutiva competente, se tra Enterobatteriaceae e Cronobacter spp. esiste una tale relazione.
+[^61]: E. coli è qui utilizzato come indicatore di contaminazione fecale.
+[^62]: Ogni unità di campionamento comprende un numero minimo di singoli animali secondo la norma EN ISO 6887-3.
+[^63]: Soprattutto specie ittiche delle famiglie: Scombridae, Clupeidae, Engraulidae, Coryfenidae, Pomatomidae e Scombraesosidae.
+[^64]: Singoli campioni possono essere prelevati nel commercio al dettaglio. In questo caso non vale la supposizione, prevista dallʼarticolo 5 dellʼordinanza del … concernente lʼesecuzione della legislazione sulle derrate alimentari (RS…), secondo la quale lʼintera partita va considerata non sicura, a meno che il risultato sia superiore a M.
+[^65]: Soprattutto specie ittiche delle famiglie: Scombridae, Clupeidae, Engraulidae, Coryfenidae, Pomatomidae e Scombraesosidae.
+[^66]: Singoli campioni possono essere prelevati nel commercio al dettaglio. In questo caso non vale la supposizione, prevista dallʼarticolo 5 dellʼordinanza del … concernente lʼesecuzione della legislazione sulle derrate alimentari (RS…), secondo la quale lʼintera partita va considerata non sicura, a meno che il risultato sia superiore a M.
+[^67]: Valore limite riferito a un tenore di azoto di 20 g/l
+[^68]: Questo criterio si applica alla carne fresca di esemplari da riproduzione di Gallus gallus, galline ovaiole, polli da ingrasso e branchi di tacchini da riproduzione e da ingrasso.
+[^69]: Incluso il ceppo monofasico di Salmonella typhimurium con formula 1,4,[5],12:i:-.
+[^70]: È considerato germoglio il prodotto ottenuto dalla germinazione del seme e dalla sua crescita in acqua o in altro mezzo di coltura, raccolto prima dello sviluppo di foglie vere e proprie e destinato a essere consumato integralmente, incluso il seme.
+[^71]: Sono esclusi i germogli sottoposti a trattamenti efficaci per eliminare la Salmonella spp. e gli STEC.
+[^72]: Per la campionatura e gli esami dei germogli si applicano le disposizioni di cui alla parte 3.
+[^73]: Carne di rettili: parti commestibili, non lavorate o lavorate, di rettili d’allevamento
+[^74]: I risultati delle analisi possono essere utilizzati anche per dimostrare lʼefficacia della procedura basata sui principi HACCP o della corretta igiene del processo.
+[^75]: Per i numeri 2.1.3–2.1.5: m = M
+[^76]: Deve essere applicata la versione più recente della norma. I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^77]: I valori limite (m e M) si applicano unicamente ai campioni prelevati con metodo distruttivo. Il log medio giornaliero è determinato prendendo un valore log di ciascun risultato delle singole analisi e calcolandone la media.
+[^78]: I valori limite (m e M) si applicano unicamente ai campioni prelevati con metodo distruttivo. Il log medio giornaliero è determinato prendendo un valore log di ciascun risultato delle singole analisi e calcolandone la media.
+[^79]: Numero di campioni in cui si rileva la presenza di salmonella. Il valore c va adeguato in base ai progressi compiuti nel ridurre la prevalenza della salmonella.
+[^80]: Numero di campioni in cui si rileva la presenza di salmonella. Il valore c va adeguato in base ai progressi compiuti nel ridurre la prevalenza della salmonella.
+[^81]: Qualora venga rilevata Salmonella spp., vengono poi sierotipizzati gli isolati Salmonella Typhimurium e Salmonella Enteritidis al fine di verificare se soddisfano il criterio microbiologico secondo la parte 1 numero 1.28.
+[^82]: Numero di campioni in cui si rileva la presenza di salmonella. Il valore c va adeguato in base ai progressi compiuti nel ridurre la prevalenza della salmonella.
+[^83]: A partire dall'1.1.2025: c = 10
+[^84]: Questo criterio non si applica alla carne macinata prodotta al dettaglio quando la conservabilità del prodotto è inferiore a 24 ore.
+[^85]: E. coli è qui utilizzato come indicatore di contaminazione fecale.
+[^86]: E. coli è qui utilizzato come indicatore di contaminazione fecale.
+[^87]: E. coli è qui utilizzato come indicatore di contaminazione fecale.
+[^88]: Per i numeri 2.2.1, 2.2.8, 2.2.10 e 2.2.11: m = M
+[^89]: Deve essere applicata la versione più recente della norma. I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^90]: Il criterio non si applica ai prodotti destinati a essere ulteriormente trasformati nellʼindustria alimentare.
+[^91]: E. coli è qui utilizzato come indicatore del livello dʼigiene.
+[^92]: In genere, per i formaggi a pasta molle e semidura durante la fase del processo «formaggio prima del bagno in salamoia», per i formaggi a pasta dura ed extradura durante la fase «inizio cottura» (estrarre soltanto i grani di formaggio).
+[^93]: Questo criterio non si applica se il responsabile è in grado di dimostrare, con soddisfazione della competente autorità di esecuzione, che il prodotto non presenta un rischio di contaminazione con lʼenterotossina stafilococcica.
+[^94]: Questo criterio non si applica se il responsabile è in grado di dimostrare, con soddisfazione della competente autorità di esecuzione, che il prodotto non presenta un rischio di contaminazione con lʼenterotossina stafilococcica.
+[^95]: Questo criterio non si applica se il responsabile è in grado di dimostrare, con soddisfazione della competente autorità di esecuzione, che il prodotto non presenta un rischio di contaminazione con lʼenterotossina stafilococcica.
+[^96]: E. coli è qui utilizzato come indicatore del livello dʼigiene.
+[^97]: Il criterio non si applica ai prodotti destinati a essere ulteriormente trasformati nellʼindustria alimentare.
+[^98]: Soltanto i gelati contenenti ingredienti a base di latte.
+[^99]: Deve essere eseguita unʼanalisi parallela per Enterobatteriaceae e Cronobacter spp., a meno che non sia stata riscontrata una correlazione tra questi microrganismi a livello delle singole aziende. Se in unʼunità campionaria di unʼazienda sono rilevate Enterobatteriaceae, la partita deve essere sottoposta anche allʼanalisi per Cronobacter spp.. La persona responsabile deve dimostrare, con soddisfazione dellʼautorità esecutiva competente, che tra Enterobatteriaceae e Cronobacter spp. esiste una tale relazione.
+[^100]: 1 ml di inoculo viene posto su una piastra di Petri di 140 mm di diametro o su tre piastre di Petri di 90 mm di diametro.
+[^101]: Deve essere utilizzata la versione più recente della norma. I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^102]: Deve essere utilizzata la versione più recente della norma. I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^103]: Deve essere utilizzata la versione più recente della norma. I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^104]: Il termine «non pastorizzati» indica che il succo non è stato sottoposto a pastorizzazione ottenuta mediante combinazioni di tempo-temperatura o ad altri processi validati per conseguire un effetto battericida equivalente a quello della pastorizzazione su E. coli
+[^105]: I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
