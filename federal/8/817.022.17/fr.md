@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/181"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires d'origine végétale, les champignons et le sel comestible (ODAlOV)"
 short: "ODAlOV"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-181-20200701-fr-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-181-20240201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les denrées alimentaires d’origine végétale, les c
 
 (ODAlOV)
 
-du 16 décembre 2016 (Etat le 1<sup>er</sup> juillet 2020)
+du 16 décembre 2016 (État le 1<sup>er</sup> février 2024)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -75,11 +75,9 @@ La présente ordonnance définit les denrées alimentaires suivantes, fixe les e
 
 <sup>2</sup> Elle s’applique également aux denrées alimentaires au sens de l’art. 1 contenant des composantes d’origine animale.
 
-###### Art. 3 Plantes qui ne doivent pas être utilisées comme denrées alimentaires
+###### Art. 3[^2] Plantes qui ne doivent pas être utilisées pour la fabrication de denrées alimentaires
 
-<sup>1</sup> Les plantes, parties de plantes et préparations à base de plantes énumérées à l’annexe 1 ne doivent pas être utilisées comme denrées alimentaires ni ajoutées aux denrées alimentaires.
-
-<sup>2</sup> L’utilisation des arômes de plantes, parties de plantes et préparations à base de plantes mentionnées à l’al. 1 est régie par l’ordonnance du DFI du 16 décembre 2016 sur les arômes[^2].
+Les plantes et parties de plantes, ainsi que les préparations et substances à base de plantes et parties de plantes énumérées à l’annexe 1 ne doivent pas être utilisées comme denrées alimentaires, ni ajoutées à des denrées alimentaires.
 
 # Chapitre 2 Graines oléagineuses
 
@@ -212,9 +210,9 @@ Peuvent être remises au consommateur:
 
 <sup>4</sup> Pour les huiles d’olive vierges extra ou vierges, la campagne de récolte peut être indiquée uniquement lorsque 100 % du contenu de l’emballage provient de cette récolte.
 
-<sup>5</sup> Seules les huiles d’olive vierges extra ou vierges peuvent porter des indications sur les caractéristiques organoleptiques faisant référence au goût ou à l’odeur. Les termes visés à l’annexe XII, point 3.3, du règlement (CEE) n<sup>o</sup> 2568/91[^7] ne peuvent figurer sur l’étiquetage que s’ils sont fondés sur les résultats d’une évaluation organoleptique, prévue à l’annexe XII du règlement (CEE) n<sup>o</sup> 2568/91.
+<sup>5</sup> Seules les huiles d’olive vierges extra ou vierges peuvent porter des indications sur les caractéristiques organoleptiques faisant référence au goût ou à l’odeur. Les termes visés à l’annexe II du règlement délégué (UE) 2022/2104[^7] ne peuvent figurer sur l’étiquetage que s’ils sont fondés sur les résultats d’une évaluation organoleptique, prévue à l’annexe I du règlement d’exécution (UE) 2022/2105[^8], ou sur une méthode équivalente, validée et qui donne des résultats identiques à ceux obtenus au moyen de l’évaluation imposée par ledit règlement.[^9]
 
-<sup>6</sup> La mention de l’acidité ou de l’acidité maximale de l’huile d’olive, de l’huile d’olive vierge, de l’huile d’olive vierge extra ou de l’huile de grignons d’olive peut figurer uniquement si elle est accompagnée de la mention, dans des caractères de même taille et dans le même champ visuel, des valeurs de l’indice de peroxydes, de la teneur en cires et de l’absorbance dans l’ultraviolet, déterminés conformément au règlement (CEE) n<sup>o</sup> 2568/91.
+<sup>6</sup> La mention de l’acidité ou de l’acidité maximale de l’huile d’olive, de l’huile d’olive vierge, de l’huile d’olive vierge extra ou de l’huile de grignons d’olive peut figurer uniquement si elle est accompagnée de la mention, dans des caractères de même taille et dans le même champ visuel, des valeurs de l’indice de peroxydes, de la teneur en cires et de l’absorbance dans l’ultraviolet, déterminées conformément à l’annexe I du règlement d’exécution (UE) 2022/2105 ou sur la base d’une méthode équivalente, validée et qui donne des résultats identiques à ceux obtenus au moyen des méthodes imposées par ledit règlement.[^10]
 
 <sup>7</sup> Concernant les mélanges visés à l’art. 11, al. 2, il ne peut être fait état de la présence de l’huile d’olive sur l’étiquetage par des images ou des représentations graphiques que dans le cas où son pourcentage est supérieur à 50 %.
 
@@ -261,7 +259,7 @@ La teneur en matière grasse doit être conforme aux valeurs suivantes:
 
 ###### Art. 16 Indications complémentaires
 
-<sup>1</sup> Les indications requises à l’art. 3 OIDAl[^8] doivent être complétées par la teneur en matière grasse en pour-cent.[^9]
+<sup>1</sup> Les indications requises à l’art. 3 OIDAl[^11] doivent être complétées par la teneur en matière grasse en pour-cent.[^12]
 
 <sup>2</sup> L’adjonction d’une graisse ou d’une huile définie, telle que l’huile de tournesol, ne peut être mentionnée que si l’ingrédient utilisé n’a pas été hydrogéné ni transesterifié.
 
@@ -324,7 +322,7 @@ On distingue les types de fruits suivants:
 
 <sup>2</sup> La purée de fruit désigne la partie comestible du fruit entier, épluché ou épépiné si besoin est, cette partie comestible étant réduite en purée par tamisage ou autre procédé similaire.
 
-<sup>3</sup> La purée de fruits concentrée est le produit obtenu à partir de purée de fruits par l’élimination physique d’une partie déterminée de l’eau de constitution. Des arômes peuvent lui être restitués. Les arômes à restituer sont obtenus par les moyens physiques appropriés définis à l’annexe 3 de l’ordonnance du DFI du 16 décembre 2016 sur les boissons[^10] et récupérés en totalité à partir de fruits de la même espèce.
+<sup>3</sup> La purée de fruits concentrée est le produit obtenu à partir de purée de fruits par l’élimination physique d’une partie déterminée de l’eau de constitution. Des arômes peuvent lui être restitués. Les arômes à restituer sont obtenus par les moyens physiques appropriés définis à l’annexe 3 de l’ordonnance du DFI du 16 décembre 2016 sur les boissons[^13] et récupérés en totalité à partir de fruits de la même espèce.
 
 <sup>4</sup> L’extrait aqueux d’un fruit correspond à la partie des fruits soluble dans l’eau, à l’exception des pertes inévitables selon les bonnes pratiques de fabrication.
 
@@ -401,7 +399,7 @@ Les emballages et les étiquettes des micro-algues doivent porter le nom de l’
 
 <sup>2</sup> Les champignons comestibles transformés sont des denrées alimentaires obtenues à partir de champignons comestibles frais ou conservés, transformés sous forme de granulés, de poudre, de pâte, de masse à garnir, d’extrait ou de concentré et remis au consommateur en l’état ou sous forme de denrées alimentaires prêtes à être cuisinées.
 
-###### Art. 31[^11] Exigences
+###### Art. 31[^14] Exigences
 
 Les champignons comestibles qui ne peuvent être mis sur le marché que selon certaines exigences particulières, de même que les exigences correspondantes, figurent à l’annexe 4.
 
@@ -459,7 +457,7 @@ Les conserves de champignons comestibles destinées à être remises au consomma
 
 <sup>6</sup> Les concentrés de champignons sont des extraits de champignons comestibles conservés par concentration jusqu’à obtention d’un liquide visqueux, avec adjonction éventuelle de sel comestible.
 
-<sup>7</sup> Le «jus de truffes» est le liquide extrait lors de la première stérilisation de truffes entières ou en morceaux des espèces *Tuber*.[^12]
+<sup>7</sup> Le «jus de truffes» est le liquide extrait lors de la première stérilisation de truffes entières ou en morceaux des espèces *Tuber*.[^15]
 
 <sup>8</sup> L’adjonction de sel comestible (au maximum 5 % masse), d’épices ou d’eau-de-vie est admise.
 
@@ -488,20 +486,20 @@ Les tolérances fixées à l’annexe 5 s’appliquent aux champignons comestibl
 
 <sup>1</sup>
 
-Les indications requises à l’art. 3 OIDAl[^13] doivent être complétées par les informations suivantes:
+Les indications requises à l’art. 3 OIDAl[^16] doivent être complétées par les informations suivantes:
 
 - a. dans le cas des produits à base de champignons séchés, une mention telle que «fabriqué à partir de champignons séchés»;
 - b. dans le cas des champignons comestibles cultivés frais, la mention «champignon de culture» ou «champignon cultivé»;
-- c.[^14] dans le cas des champignons comestibles frais visés à l’annexe 4: les exigences spécifiques liées à la préparation.
+- c.[^17] dans le cas des champignons comestibles frais visés à l’annexe 4: les exigences spécifiques liées à la préparation.
 
 <sup>2</sup>
 
 Les denrées alimentaires contenant des truffes doivent être étiquetées comme suit:
 
 - a. «truffé» ou «avec truffes», si la part en truffes est d’au moins 3 % masse par rapport au produit fini;
-- b.[^15] «truffé à X %» ou «avec X % de truffes», si la part en truffes est de moins de 3 % masse par rapport au produit fini.
+- b.[^18] «truffé à X %» ou «avec X % de truffes», si la part en truffes est de moins de 3 % masse par rapport au produit fini.
 
-<sup>3</sup> ...[^16]
+<sup>3</sup> ...[^19]
 
 ## Section 3 Confiture, gelée, marmelade, crème de marrons, produit à tartiner et confiture de lait
 
@@ -624,7 +622,7 @@ Les fruits, y compris tomates, parties comestibles des tiges de rhubarbe, carott
 
 <sup>1</sup>
 
-Pour les produits définis aux art. 39, 41 et 43, les indications requises à l’art. 3 OIDAl[^17] doivent être complétées par les informations suivantes:
+Pour les produits définis aux art. 39, 41 et 43, les indications requises à l’art. 3 OIDAl[^20] doivent être complétées par les informations suivantes:
 
 - a. une mention telle que «préparé avec ... g de fruits pour 100 g de produit fini», dans le même champ visuel que la dénomination spécifique, après déduction du poids de l’eau utilisée pour la préparation des extraits aqueux;
 - b. la mention «teneur totale en sucres: ... g par 100 g», dans le même champ visuel que la dénomination spécifique, pour autant que cette indication ne figure pas déjà sur un étiquetage nutritionnel; le chiffre indiqué représente la valeur réfractométrique du produit fini, déterminée à 20 °C; une tolérance de plus ou moins 3 % masse est admise lors de la détermination réfractométrique.
@@ -643,7 +641,7 @@ Les fèves de cacao, le cacao en grains et leurs dérivés, le chocolat, les pro
 
 ###### Art. 51 Exigences
 
-<sup>1</sup> Les autres produits visés à l’art. 50 doivent être conformes aux exigences fixées à l’annexe 6. Les mono- et disaccharides au sens de l’ordonnance du DFI du 16 décembre 2016 sur les nouvelles sortes de denrées alimentaires[^18] sont admis en plus de sucres selon l’annexe 9.
+<sup>1</sup> Les autres produits visés à l’art. 50 doivent être conformes aux exigences fixées à l’annexe 6. Les mono- et disaccharides au sens de l’ordonnance du DFI du 16 décembre 2016 sur les nouvelles sortes de denrées alimentaires[^21] sont admis en plus de sucres selon l’annexe 9.
 
 <sup>2</sup> L’adjonction aux chocolats définis à l’annexe 6, ch. 6 à 9, 11 et 12, des matières grasses végétales autres que le beurre de cacao, énumérées à l’annexe 7, est admise. L’adjonction ne doit pas dépasser 5 % masse, après déduction des autres ingrédients visés à l’al. 3. En cas d’adjonction, la teneur minimale prescrite en beurre de cacao ou en matière sèche totale de cacao ne doit pas être réduite.
 
@@ -690,7 +688,7 @@ Une mention dans la dénomination spécifique des ingrédients selon l’art. 51
 
 <sup>1</sup>
 
-Les indications requises à l’art. 3 OIDAl[^19] doivent être complétées par les informations suivantes:
+Les indications requises à l’art. 3 OIDAl[^22] doivent être complétées par les informations suivantes:
 
 - a. pour les produits définis à l’annexe 6, ch. 5.3 et 5.4, 6 à 8, 11 et 12, indication de la teneur minimale en matière sèche de cacao, en pour-cent masse, par la mention «cacao: ... % minimum»;
 - b. pour le cacao pauvre en graisse ou maigre en poudre, sucré ou non, indication de la teneur minimale en beurre de cacao.
@@ -818,7 +816,7 @@ La farine normale doit présenter les teneurs suivantes en sels minéraux, ou en
 - b. farine mi-blanche: de 0,64 à 0,90 % masse;
 - c. farine bise: de 0,91 à 1,69 % masse.
 
-<sup>3</sup> Pour faciliter la panification, il est admis d’incorporer à la farine normale, jusqu’à concurrence de 5 % masse, des ingrédients tels qu’épeautre, seigle, farines de gonflement, gluten, germes de blé, farine de malt enzymatiquement active et poudre d’acérola ou tout autre ingrédient naturellement riche en acide ascorbique.
+<sup>3</sup> Pour améliorer la panification, il est admis d’ajouter à la farine normale, jusqu’à concurrence de 5 % masse, des ingrédients tels qu’épeautre, seigle, farines de gon-flement, gluten, germes de blé, farine de malt enzymatiquement active et poudre d’acérola ou toute autre denrée alimentaire appropriée ayant une teneur naturelle élevée en acide ascorbique.[^23]
 
 <sup>4</sup> La poudre d’acérola peut contenir à titre de support des ingrédients tels qu’amidon ou maltodextrine, jusqu’à concurrence de 70 % masse.
 
@@ -832,7 +830,7 @@ La farine normale doit présenter les teneurs suivantes en sels minéraux, ou en
 
 <sup>1</sup> Le malt, la farine de malt, l’extrait de malt et les farines complètes spéciales doivent porter l’indication de la céréale utilisée, telle que malt d’orge ou farine complète de seigle.
 
-<sup>2</sup> Toute adjonction au sens de l’art. 67, al. 3, y compris les ingrédients naturellement riches en acide ascorbique, doit figurer dans la liste des ingrédients.
+<sup>2</sup> Toute adjonction au sens de l’art. 67, al. 3, y compris des supports de la source naturelle d’acide ascorbique, doit figurer dans la liste des ingrédients.[^24]
 
 ## Section 2 Pâtes
 
@@ -1048,7 +1046,7 @@ Le sel comestible et le sel comestible additionné d’ingrédients particuliers
 
 ###### Art. 94 Fines herbes et épices
 
-<sup>1</sup> Les fines herbes sont des plantes et parties de plantes, telles que fleurs, feuilles et jeunes pousses, fraîches ou séchées, riches en arôme, qui sont ajoutées aux denrées alimentaires pour leur conférer une certaine sapidité.[^20]
+<sup>1</sup> Les fines herbes sont des plantes et parties de plantes, telles que fleurs, feuilles et jeunes pousses, fraîches ou séchées, riches en arôme, qui sont ajoutées aux denrées alimentaires pour leur conférer une certaine sapidité.[^25]
 
 <sup>2</sup> Les épices sont des parties de végétaux, telles que racines, rhizomes, oignons, écorces, feuilles, herbes aromatiques, fleurs, fruits, graines ou des parties de ceux-ci, séchées, possédant une saveur et une odeur fortes, qui sont ajoutées aux denrées alimentaires pour leur conférer une certaine sapidité.
 
@@ -1100,7 +1098,7 @@ Dans le cas du condiment, les mentions et les illustrations indiquant la présen
 
 <sup>1</sup> Le condiment en poudre est un produit solide, miscible aux aliments, à base de sel comestible.
 
-<sup>2</sup> L’adjonction d’ingrédients, tels que levure, légumes, champignons et épices, de même que d’ingrédients destinés à faciliter le saupoudrage, tels qu’amidon ou matières grasses, est admise.[^21]
+<sup>2</sup> L’adjonction d’ingrédients, tels que levure, légumes, champignons et épices, de même que d’ingrédients destinés à faciliter le saupoudrage, tels qu’amidon ou matières grasses, est admise.[^26]
 
 ###### Art. 103 Mélange de condiments
 
@@ -1121,7 +1119,7 @@ Sont réputés vinaigres de fermentation:
 - c. le vinaigre d’alcool ou vinaigre d’alcool pur: vinaigre de fermentation obtenu à partir d’alcool provenant de matières végétales;
 - d. le vinaigre de petit-lait: vinaigre de fermentation obtenu à partir de petit-lait;
 - e. le vinaigre de sérum de lait: vinaigre de fermentation obtenu à partir de sérum de lait ou d’ultra-filtrat (perméat);
-- f. les autres sortes de vinaigre de fermentation telles que vinaigre de malt, de bière ou de miel: vinaigres de fermentation obtenus par la fermentation alcoolique et acétique de denrées alimentaires contenant des hydrates de carbone.
+- f.[^27] les autres sortes de vinaigre de fermentation telles que vinaigre de riz, de malt, de bière ou de miel: vinaigres de fermentation obtenus par la fermentation alcoolique et acétique de denrées alimentaires contenant des hydrates de carbone.
 
 <sup>3</sup>
 
@@ -1152,7 +1150,7 @@ Le vinaigre de fermentation doit satisfaire aux exigences suivantes:
 
 Les différents vinaigres de fermentation, leurs matières premières et leurs ingrédients doivent satisfaire de surcroît aux exigences suivantes:
 
-- a. le vin et le cidre destinés à la fabrication de vinaigre doivent satisfaire aux exigences du titre 6, chap. 3 et 7, de l’ordonnance du DFI du 16 décembre 2016 sur les boissons[^22], à l’exception de la piqûre acétique et de la turbidité;
+- a. le vin et le cidre destinés à la fabrication de vinaigre doivent satisfaire aux exigences du titre 6, chap. 3 et 7, de l’ordonnance du DFI du 16 décembre 2016 sur les boissons[^28], à l’exception de la piqûre acétique et de la turbidité;
 - b. le vinaigre de vin doit contenir au moins 14 % masse d’extrait sans sucre, rapporté à l’acidité totale calculée en acide acétique; la teneur en cendres, calculée de la même manière, doit être de 1,4 % masse au moins.
 - c. le vin vinaigré doit avoir une acidité totale, calculée en acide acétique, de 30 à 45 g par litre et une teneur en alcool de 3 à 6 % vol.;
 - d. le vinaigre de petit-lait ou de sérum de lait doit contenir principalement, comme acides, de l’acide acétique et de l’acide lactique, la teneur en acide acétique devant être prédominante; la teneur résiduelle en lactose ne peut dépasser 5 g par litre;
@@ -1183,7 +1181,7 @@ L’«aceto balsamico» doit satisfaire aux exigences suivantes:
 
 <sup>2</sup>
 
-Les indications requises à l’art. 3 OIDAl[^23] doivent être complétées par les informations suivantes:
+Les indications requises à l’art. 3 OIDAl[^29] doivent être complétées par les informations suivantes:
 
 - a. la teneur en acide, calculée en acide acétique, exprimée en pour-cent masse ou en grammes par litre;
 - b. dans le cas du vin vinaigré: la teneur en alcool, exprimée en pour-cent vol..
@@ -1235,7 +1233,7 @@ La teneur en huile comestible doit atteindre:
 
 <sup>2</sup> L’adjonction d’ingrédients tels que sel comestible ou sucres est admise pour lui conférer une certaine sapidité.
 
-###### Art. 115 Exigences s’appliquant à la sauce au soja[^24]
+###### Art. 115 Exigences s’appliquant à la sauce au soja[^30]
 
 La sauce au soja doit satisfaire aux exigences de l’annexe 11.
 
@@ -1289,7 +1287,7 @@ Les autres produits à base de protéines végétales sont des produits fabriqu�
 
 ###### Art. 122 Dénomination spécifique d’autres produits à base de protéines végétales
 
-La dénomination spécifique est fixée à l’art. 6 OIDAl[^25].
+La dénomination spécifique est fixée à l’art. 6 OIDAl[^31].
 
 # Chapitre 11 Actualisation des annexes
 
@@ -1305,16 +1303,20 @@ La dénomination spécifique est fixée à l’art. 6 OIDAl[^25].
 
 Sont abrogées:
 
-- 1. l’ordonnance du DFI du 23 novembre 2005 sur les sucres, les denrées alimentaires sucrées et les produits à base de cacao[^26];
-- 2. l’ordonnance du DFI du 23 novembre 2005 sur les potages, les épices et le vinaigre[^27];
-- 3. l’ordonnance du DFI du 23 novembre 2005 sur les huiles et graisses comestibles et leurs dérivés[^28];
-- 4. l’ordonnance du DFI du 23 novembre 2005 sur les champignons comestibles et la levure[^29];
-- 5. l’ordonnance du DFI du 23 novembre 2005 sur les fruits, les légumes, les confitures et produits similaires[^30];
-- 6. l’ordonnance du DFI du 23 novembre 2005 sur les céréales, les légumineuses, les protéines végétales et leurs dérivés[^31].
+- 1. l’ordonnance du DFI du 23 novembre 2005 sur les sucres, les denrées alimentaires sucrées et les produits à base de cacao[^32];
+- 2. l’ordonnance du DFI du 23 novembre 2005 sur les potages, les épices et le vinaigre[^33];
+- 3. l’ordonnance du DFI du 23 novembre 2005 sur les huiles et graisses comestibles et leurs dérivés[^34];
+- 4. l’ordonnance du DFI du 23 novembre 2005 sur les champignons comestibles et la levure[^35];
+- 5. l’ordonnance du DFI du 23 novembre 2005 sur les fruits, les légumes, les confitures et produits similaires[^36];
+- 6. l’ordonnance du DFI du 23 novembre 2005 sur les céréales, les légumineuses, les protéines végétales et leurs dérivés[^37].
 
-###### Art. 124a[^32] Disposition transitoire de la modification du 27 mai 2020
+###### Art. 124a[^38] Disposition transitoire de la modification du 27 mai 2020
 
 Les denrées alimentaires non conformes à la modification du 27 mai 2020 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 30 juin 2021 et remises au consommateur jusqu’à épuisement des stocks.
+
+###### Art. 124b[^39] Disposition transitoire de la modification du 8 décembre 2023
+
+Les denrées alimentaires non conformes à la modification du 8 décembre 2023 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 31 janvier 2025 et remises aux consommateurs jusqu’à épuisement des stocks.
 
 ###### Art. 125 Entrée en vigueur
 
@@ -1324,150 +1326,305 @@ Annexe 1
 
 (art. 3)
 
-# Liste des plantes, parties de plantes et préparations à base de plantes dont l’utilisation n’est pas admise dans les denrées alimentaires
+# Plantes et parties de plantes, ainsi que préparations et substances à base de plantes et parties de plantes dont l’utilisation n’est pas admise dans les denrées alimentaires
+
+## Partie A: Plantes, parties de plantes et préparations à base de parties de plantes dont l’utilisation n’est pas admise dans les denrées alimentaires
 
 | Nom scientifique, botanique | Nom français | Parties de plantes | Remarques |
 |---|---|---|---|
+| Abrus precatorius L. | Pois rouge, haricot paternoster | Feuille, graine |  |
 | Aconitum napellus L. | Aconit napel | Toutes les parties de la plante |  |
 | Acorus calamus L. | Acore | Rhizome | Forme tétraploïde |
+| Actaea spicata L. | Actée en épi, herbe de Saint-Christophe | Toutes les parties de la plante |  |
+| Adenium spp |  | Toutes les parties de la plante |  |
 | Adonis vernalis L. | Adonis de printemps | Herbe |  |
-| Alkanna tuberculata (FORSSK.) MEIKLE | Orcanette des teinturiers | Racine |  |
-| Aloe barbadensis MILL. | Aloe vera | Sève des feuilles (exsudat) | À l’exception du gel à partir de parenchyme de feuilles |
-| Aloe ferox MILL. | Aloès du Cap | Sève des feuilles (exsudat) | À l’exception du gel à partir de parenchyme de feuilles |
+| Aethusa cynapium L. | Petite ciguë, éthuse ciguë | Toutes les parties de la plante |  |
+| Agapanthus spp. | Agapanthe | Rhizome, oignon |  |
+| Agrostemma githago L. | Nielle des blés | Toutes les parties de la plante |  |
+| Aleurites spp. |  | Toutes les parties de la plante |  |
+| Alkanna tinctoria (L.) Tausch | Orcanette des teinturiers | Racine |  |
+| Amaryllis spp. | Amaryllis | Toutes les parties de la plante |  |
+| Anacyclus pyrethrum (L.) Lag. | Pyrèthre d’afrique, camomille marocaine | Racine |  |
+| Anadenanthera spp. |  | Graine |  |
+| Anagallis arvensis L. | Mouron des champs | Herbe |  |
+| Anamirta cocculus (L.) Wight & Arn. | Coque du Levant | Fruit |  |
+| Anchusa spp. | Buglosse | Herbe |  |
+| Andromeda spp. | Andromède | Feuille, fleur |  |
 | Anemone spp. | Espèces du genre Anemone | Toutes les parties de la plante |  |
+| Angostura trifoliata (Willd.) T.S.Elias | Angusture, angusture vraie | Toutes les parties de la plante |  |
+| Antiaris toxicaria Lesch. | Upas | Toutes les parties de la plante |  |
 | Aquilegia vulgaris L. | Ancolie commune | Toutes les parties de la plante |  |
-| Arctostaphylos uva-ursi (L.) SPRENGEL | Raisin d’ours | Feuille |  |
+| Arctostaphylos uva-ursi (L.) Spreng. | Raisin d’ours | Feuille |  |
 | Areca catechu L. | Palmier à bétel | Fruit |  |
-| Argyreia nervosa (BURM. f.) BOJ. | Liane d’argent | Graine |  |
+| Argyreia nervosa (Burm. f.) Bojer | Liane d’argent | Graine |  |
+| Arisaema spp. |  | Rhizome |  |
 | Aristolochia spp. | Espèces du genre Aristolochia | Toutes les parties de la plante |  |
+| Arnica chamissonis Less. | Arnica de Chamisso | Fleur |  |
 | Arnica montana L. | Arnica | Fleur |  |
-| Artemisia cina O.C. BERG | Semen-contra | Fleur, graine |  |
+| Artemisia cina Berg ex Poljakov | Semen-contra | Fleur, fruit |  |
+| Artemisia maritima L. | Arisème | Toutes les parties de la plante |  |
 | Arum spp. | Espèces du genre Arum | Toutes les parties de la plante |  |
+| Asarum canadense L. | Asaret du Canada | Rhizome |  |
 | Asarum europaeum L. | Asaret d’Europe | Toutes les parties de la plante |  |
-| Aspidosperma quebrachoblanco SCHLECHT. | Quebracho blanc | Écorce, bois |  |
+| Aspidosperma quebracho-blanco Schltdl. | Quebracho blanc | Écorce, bois |  |
+| Atractylis gummifera (L.) Less. | Chardon à glu, carline à gomme | Toutes les parties de la plante |  |
 | Atropa belladonna L. | Belladone | Toutes les parties de la plante |  |
-| Azadirachta indica A. Juss. | Margousier | Feuilles, graines |  |
-| Banisteriopsis caapi (SPRUCE ex GRISEB.) MORTON | Banisteriopsis caapi | Écorce, bois |  |
+| Aucuba japonica Thunb. | Aucuba du Japon | Fruit |  |
+| Azadirachta indica A.Juss. | Margousier | Feuille, graine |  |
+| Baccharis coridifolia DC. |  | Toutes les parties de la plante |  |
+| Banisteriopsis caapi (Spruce ex Griseb.) Morton | Banisteriopsis caapi | Écorce, bois |  |
+| Baptisia spp. | Baptisia | Racine |  |
+| Berberis vulgaris L. | Epine-vinette | Écorce |  |
+| Berberis vulgaris L. | Epine-vinette | Racine, écorce de la racine |  |
+| Brachyglottis spp. |  | Toutes les parties de la plante |  |
 | Brugmansia spp. | Espèces du genre Brugmansia | Toutes les parties de la plante |  |
+| Brunfelsia spp. | Brunfelsia | Fruit, racine |  |
 | Bryonia spp. | Bryonia | Toutes les parties de la plante |  |
 | Buxus sempervirens L. | Buis commun | Toutes les parties de la plante |  |
-| Cassia senna L. | Séné | Feuille, fruit |  |
-| Catharanthus roseus (L.) G. DON | Pervenche de Madagascar | Toutes les parties de la plante |  |
-| Caulophyllum thalictroides (L.) MICHX. | Cohosh bleu | Toutes les parties de la plante |  |
-| Cephaelis ipecacuanha (BROT.) A. RICH. | Ipécacuanha | Racine |  |
+| Caladium bicolor (Ait.) Vent. | Oreilles d’éléphant, ailes d’ange | Toutes les parties de la plante |  |
+| Calea ternifolia Kunth | Herbe rêveuse | Parties aériennes |  |
+| Calla palustris L. | Calla des marais | Toutes les parties de la plante |  |
+| Caltha palustris L. | Populage | Toutes les parties de la plante |  |
+| Caragana arborescens Lam. | Arbre aux pois, caraganier de Sibérie, caragan arborescent | Toutes les parties de la plante |  |
+| Carapichea ipecacuanha (Brot.) L.Andersson | Ipécacuanha | Toutes les parties de la plante |  |
+| Caryota spp. | Palmier queue-de-poisson | Sève |  |
+| Cascabela thevetia (L.) Lippold | Thévétia du Pérou, ahouaï | Toutes les parties de la plante |  |
+| Catharanthus roseus (L.) G. Don | Pervenche de Madagascar | Toutes les parties de la plante |  |
+| Caulophyllum thalictroides (L.) Michx. | Cohosh bleu | Toutes les parties de la plante |  |
+| Cestrum spp. | Cestreau | Feuille, fruit |  |
+| Chamaedaphne calyculata (L.) Moench | Cassandre caliculé | Toutes les parties de la plante |  |
+| Chamaelirium luteum (L.) A. Gray | Fausse unicorne | Racine |  |
 | Chelidonium majus L. | Grande chélidoine, grande éclaire | Herbe |  |
-| Chenopodium ambrosioides L. var. Anthelminticum A. GRAY | Épazote | Toutes les parties de la plante |  |
-| Chondodendron tomentosum RUIZ et PAV. | Chondodendron tomentosum | Toutes les parties de la plante |  |
+| Chondrodendron tomentosum Ruiz & Pav. | Chondodendron tomentosum | Toutes les parties de la plante |  |
 | Cicuta virosa L. | Ciguë aquatique, ciguë vireuse | Toutes les parties de la plante |  |
-| Cimicifuga racemosa (L.) NUTT. | Actée à grappe | Rhizome |  |
-| Citrullus colocynthis (L.) SCHRAD. | Coloquinte | Toutes les parties de la plante |  |
+| Cimicifuga racemosa (L.) Nutt. | Actée à grappe | Rhizome |  |
+| Citrullus colocynthis (L.) Schrad. | Coloquinte | Toutes les parties de la plante |  |
+| Clivia miniata (Lindl.) Bosse | Clivie vermillon | Toutes les parties de la plante |  |
+| Clusia rosea Jacq. | Clusier | Sève, fruit |  |
 | Colchicum autumnale L. | Colchique d’automne | Toutes les parties de la plante |  |
 | Colutea arborescens L. | Baguenaudier | Toutes les parties de la plante |  |
 | Conium spp. | Cicutaire | Toutes les parties de la plante |  |
 | Convallaria majalis L. | Muguet de mai | Toutes les parties de la plante |  |
-| Convolvulus scammonia L. | Scammonée | Toutes les parties de la plante |  |
+| Convolvulus arvensis L. | Liseron des champs | Herbe, racine |  |
+| Convolvulus pseudoscammonia C. Koch | Scammonée | Toutes les parties de la plante |  |
+| Coriaria myrtifolia L. | Corroyère à feuilles de myrte, redoul | Fruit, pousse, racine |  |
+| Coriaria ruscifolia subsp. microphylla (Poir.) J.E.Skog |  | Toutes les parties de la plante |  |
+| Corydalis spp. | Corydale | Toutes les parties de la plante |  |
+| Cotoneaster Medik. spp. | Cotonéaster | Toutes les parties de la plante |  |
+| Crinum spp. | Crinum | Oignon |  |
+| Crotalaria spp. | Crotalaria | Toutes les parties de la plante |  |
 | Croton spp. | Espèces du genre Croton | Toutes les parties de la plante |  |
+| Cryptostegia spp. |  | Toutes les parties de la plante |  |
+| Cycas spp. | Cycas | Graine, feuille, tige |  |
 | Cyclamen spp. | Espèces du genre Cyclamen | Tubercule |  |
 | Cynoglossum officinale L. | Langue de chien | Herbe |  |
-| Cytisus scoparius (L.) LINK | Genêt à balais | Toutes les parties de la plante |  |
+| Cypripedium calceolus L. | Sabot de Vénus | Racine |  |
+| Cytisus scoparius (L.) Link | Genêt à balais | Toutes les parties de la plante |  |
+| Dalechampia scandens L. | Liane ortie | Toutes les parties de la plante |  |
 | Daphne spp. | Espèces du genre Daphne | Toutes les parties de la plante |  |
 | Datura spp. | Datura | Toutes les parties de la plante |  |
 | Delphinium elatum L. | Dauphinelle élevée | Toutes les parties de la plante |  |
 | Delphinium staphisagria L. | Staphisaigre | Toutes les parties de la plante |  |
+| Derris spp. | Derris | Racine |  |
+| Dictamnus albus L. | Fraxinelle, dictame blanc | Parties aériennes, racine |  |
+| Dieffenbachia spp. | Dieffenbachia, canne du muet | Toutes les parties de la plante |  |
 | Digitalis spp. | Espèces du genre Digitalis | Toutes les parties de la plante |  |
-| Dryopteris filix-mas (L.) SCHOTT | Fougère mâle | Toutes les parties de la plante |  |
-| Ecballium elaterium (L.) A. RICH | Concombre d’âne, cornichon d’âne | Toutes les parties de la plante |  |
-| Echinopsis peruviana (BRITTON et ROSE) H.FRIEDRICH et G.D.ROWLEY | Torche péruvienne | Toutes les parties de la plante |  |
+| Dioscorea communis (L.) Caddick & Wilkin | Tamier commun, herbe aux femmes battues | Toutes les parties de la plante |  |
+| Dirca palustris L. | Dirca des marais | Toutes les parties de la plante |  |
+| Drimia maritima (L.) Stearn | Scille maritime, scille officinale | Oignon |  |
+| Dryopteris filix-mas (L.) Schott | Fougère mâle | Toutes les parties de la plante |  |
+| Duboisia spp. |  | Feuille |  |
+| Dysphania ambrosioides (L.) Mosyakin & Clemants | Chénopode fausse-ambroisie, thé du Mexique | Graine |  |
+| Dysphania chilensis (Schrad.) Mosyakin & Clemants | Épazote | Toutes les parties de la plante |  |
+| Ecballium elaterium (L.) A. Rich. | Concombre d’âne, cornichon d’âne | Toutes les parties de la plante |  |
+| Echinopsis peruviana (Britton & Rose) Friedrich & G.D.Rowley | Torche péruvienne | Toutes les parties de la plante |  |
+| Echium spp. | Vipérine | Toutes les parties de la plante |  |
 | Ephedra spp. | Éphédrales | Toutes les parties de la plante |  |
-| Erysimum cheiri (L.) CRANTZ | Giroflée des murailles | Toutes les parties de la plante |  |
+| Eranthis hyemalis (L.) Salisb. | Eranthe d’hiver | Toutes les parties de la plante |  |
+| Erysimum cheiri (L.) Crantz | Giroflée des murailles | Toutes les parties de la plante |  |
+| Erythrina spp. | Erythrine, arbre-à-corail | Toutes les parties de la plante |  |
+| Euonymus atropurpureus Jacq. | Fusain noir-pourpré, fusain purpre, fusain de l’Est | Toutes les parties de la plante |  |
+| Euonymus europaeus L. | Bois carré, fusain d’Europe | Écorce, racine |  |
 | Euphorbia spp. | Espèces du genre Euphorbia | Toutes les parties de la plante |  |
+| Excoecaria agallocha L. | Arbre aveuglant, géor | Toutes les parties de la plante |  |
+| Ficaria verna Huds. | Ficaire, renoncule ficaire | Toutes les parties de la plante |  |
+| Frangula alnus Mill. | Bourdaine, bourgène | Fruit, écorce |  |
+| Frangula purshiana Cooper | Cascara | Écorce |  |
+| Fritillaria imperialis L. | Fritillaire impériale, couronne impériale | Oignon |  |
 | Galanthus spp. | Perce-neige | Toutes les parties de la plante |  |
 | Galega officinalis L | Galéga officinal | Toutes les parties de la plante |  |
-| Gelsemium sempervirens (L.) JAUME ST.-HIL. | Gelsémie toujours verte, jasmin de Caroline | Rhizome |  |
+| Garcinia hanburyi Hook. f. | Gomme-gutte | Résine |  |
+| Geissospermum spp. |  | Écorce |  |
+| Gelsemium sempervirens (L.) J.St.-Hil. | Gelsémie toujours verte, jasmin de Caroline | Rhizome |  |
 | Genista tinctoria L. | Genêt des teinturiers | Fleur |  |
-| Gloriosa superba L. et Gloriosa rothschildiana O’BRIEN. et Gloriosa simplex L. | Glorieuse, lis glorieux, lis de Malabar | Toutes les parties de la plante |  |
+| Globularia alypum L. | Globulaire alypum, globulaire turbith, globulaire buissonnante, turbith | Feuille |  |
+| Gloriosa superba L. | Glorieuse, lis glorieux, lis de Malabar | Toutes les parties de la plante |  |
 | Gratiola officinalis L. | Gratiole officinale | Toutes les parties de la plante |  |
 | Griffonia simplicifolia Baill. | Griffonia | Graine |  |
-| Gymnema silvestre (WILLD.) R. BR. | Gymnéma | Feuille |  |
+| Gymnema silvestre (Retz.) R.Br. ex Sm. | Gymnéma | Feuille |  |
+| Hagenia abyssinica (Bruce) J.F.Gmel. | Cousso | Fleur |  |
+| Hedera helix L. | Lierre | Feuille |  |
+| Heimia spp. |  | Toutes les parties de la plante |  |
+| Heliotropium arborescens L. | Héliotrope | Toutes les parties de la plante |  |
 | Helleborus spp. | Espèces du genre Helleborus | Toutes les parties de la plante |  |
+| Hepatica nobilis Mill. | Hépatique à trois lobes | Herbe |  |
 | Heracleum mantegazzianum Sommier et Levier | Berce du Caucase, berce de Mantegazzi | Toutes les parties de la plante |  |
-| Hoodia gordonii (MASS.) SWEET | Hoodia | Toutes les parties de la plante |  |
-| Hyoscyamus spp | Espèces de jusquiame | Toutes les parties de la plante |  |
+| Hippomane mancinella L. | Mancenillier | Toutes les parties de la plante |  |
+| Hoodia goordonii (Masson) Sweet ex Decne. | Hoodia | Toutes les parties de la plante |  |
+| Homalomena spp. |  | Parties aériennes |  |
+| Hura crepitans L. | Arbre au diable, sablier blanc | Toutes les parties de la plante |  |
+| Hyacinthus orientalis L. | Jacinthe, jacinthe orientale | Toutes les parties de la plante |  |
+| Hydrastis canadensis L. | Fard inolien, hydraste du Canada | Rhizome |  |
+| Hyoscyamus spp. | Espèces de jusquiame | Toutes les parties de la plante |  |
 | Hypericum perforatum L. | Millepertuis | Herbe, fleur | Seulement comme arôme dans les boissons alcooliques |
-| Ilex aquifolium L. | Houx | Fuit, feuille |  |
-| Ipomoea purga (WENDER.) HAYNE | Jalap | Toutes les parties de la plante |  |
+| Iberis amara L. | Ibéris amer | Toutes les parties de la plante |  |
+| Ilex aquifolium L. | Houx | Fruit, feuille |  |
+| Illicium anisatum L. | Badiane japonaise | Fruit, graine |  |
+| Ipomoea purga (Wender.) Hayne | Jalap | Toutes les parties de la plante |  |
 | Ipomoea violacea L. | Belle de nuit | Graine |  |
+| Jatropha curcas L. | Pourghère | Toutes les parties de la plante |  |
+| Juglans nigra L. | Noyer noir, noyer noir d’Amerique | Feuille, écorce |  |
 | Juniperus sabina L. | Genévrier sabine | Toutes les parties de la plante |  |
-| Laburnum anagyroides MEDICUS | Cytise faux ébénier, cytise à grappes, cytise aubour, faux ébénier | Toutes les parties de la plante |  |
-| Lactuca virosa L. | Laitue vireuse, laitue sauvage | Toutes les parties de la plante |  |
+| Kalmia latifolia L. | Laurier des montagnes, kalmie à larges feuilles | Feuille, nectar |  |
+| Laburnum anagyroides Medik. | Cytise faux ébénier, cytise à grappes, Cytise aubour, faux ébénier | Toutes les parties de la plante |  |
+| Lactuca virosa Habl. | Laitue vireuse, laitue sauvage | Toutes les parties de la plante |  |
+| Lamprocapnos spectabilis (L.) Fukuhara | Coeur de Marie | Toutes les parties de la plante |  |
+| Larrea tridentata (Sessé & Moc. ex DC.) Coville | Créosotier | Parties aériennes |  |
 | Ledum palustre L. | Lédon des marais | Herbe |  |
 | Leucojum vernum L. | Nivéole de printemps | Toutes les parties de la plante |  |
 | Ligustrum vulgare L. | Troène commun | Toutes les parties de la plante |  |
+| Lithospermum spp. | Grémil | Toutes les parties de la plante |  |
 | Lobelia spp. | Espèces du genre Lobelia | Toutes les parties de la plante |  |
+| Lonchocarpus spp. |  | Écorce, graine |  |
+| Lonicera caprifolium L. | Chèvrefeuille des jardins, clématite des jardins | Fleur, fruit |  |
 | Lycopodium clavatum L. | Lycopode en massue | Herbe |  |
-| Lycopus europaeus L. und Lycopus virginicus L. | Lycopes | Herbe |  |
-| Mandragora officinarum L. | Mandragore | Racine |  |
-| Mitragyna speciosa Korth. | Kratom | Feuille |  |
+| Lycopus europaeus L. | Lycope d’Europe, pied de loup | Herbe |  |
+| Lycopus virginicus L. | Lycope de Virginie | Herbe |  |
+| Lycoris spp. | Lycoris | Oignon |  |
+| Maianthemum bifolium (L.) F.W. Schmidt | Petit muguet, maïanthème à deux feuilles | Toutes les parties de la plante |  |
+| Mallotus philippensis (Lam.) Müll. Arg. | Kamala, rottlière des teinturiers | Fruit |  |
+| Mandragora officinarum L. | Mandragore officinale | Racine |  |
+| Menispermum canadense L. | Ménisperme du Canada | Toutes les parties de la plante |  |
+| Mercurialis annua L. | Mercuriale annuelle | Toutes les parties de la plante |  |
+| Mercurialis perennis L. | Mercuriale vivace | Herbe |  |
+| Mesembryanthemum spp. | Ficoïde | Toutes les parties de la plante |  |
+| Mimosa spp. | Mimosa | Écorce |  |
+| Mitragyna speciosa (Korth.) Havil. | Kratom | Feuille |  |
 | Mucuna pruriens (L.) DC. | Pois mascate | Toutes les parties de la plante |  |
+| Myoporum laetum G. Forst. | Arbre Ngaio | Feuille, fruit |  |
 | Narcissus spp. | Narcisses | Toutes les parties de la plante |  |
 | Nerium oleander L. | Laurier-rose | Toutes les parties de la plante |  |
+| Nymphaea alba L. | Nymphéa blanc, nénuphar blanc | Racine |  |
+| Nymphaea odorata Aiton | Nymphéa odorant, nymphée odorante | Toutes les parties de la plante |  |
+| Ochrosia spp. |  | Toutes les parties de la plante |  |
+| Ornithogalum spp. | Ornithogale | Toutes les parties de la plante |  |
 | Papaver somniferum L. | Pavot somnifère, pavot à opium | Toutes les parties de la plante | À l’exception de la graine |
-| Pausinystalia yohimbe (K.SCHUM.) PIERRE ex BEILLE | Yohimbe | Toutes les parties de la plante |  |
+| Paris quadrifolia L. | Parisette à quatre feuilles | Toutes les parties de la plante |  |
+| Parthenocissus quinquefolia (L.) Planch. | Vigne vierge à cinq folioles | Fruit |  |
+| Pausinystalia johimbe (K.Schum.) Pierre ex Beille | Yohimbe | Toutes les parties de la plante |  |
 | Peganum harmala L. | Harmal, rue de Syrie | Toutes les parties de la plante |  |
 | Petasites spp. | Espèces du genre Petasites | Toutes les parties de la plante |  |
-| Physostigma venenosum BALFOUR | Fève de Calabar | Graine |  |
+| Peumus boldus Molina | Boldo | Feuille |  |
+| Philodendron spp. | Philodendron | Parties aériennes |  |
+| Physostigma venenosum Balf. | Fève de Calabar | Graine |  |
 | Phytolacca americana L. | Raisin d’Amérique, teinturier | Fruit |  |
-| Pilocarpus jaborandi HOLMES | Jaborandi officinal | Feuille |  |
-| Piper methysticum G. FORST. | Kava-kava | Rhizome |  |
+| Pieris japonica (Thunb.) D. Don ex G. Don | Piéride du Japon | Feuille, fleur, bois, Nectar |  |
+| Pilocarpus jaborandi Holmes | Jaborandi officinal | Feuille |  |
+| Pinellia ternata (Thunb.) Makino ex Breitenbach | Pinellie ternée | Racine |  |
+| Piper methysticum G.Forst. | Kava-kava | Rhizome |  |
+| Piscidia piscipula (L.) Sarg. | Piscidia | Écorce de la racine |  |
 | Podophyllum peltatum L. | Podophylle pelté, podophylle d’Amérique, pomme de mai | Racine, résine |  |
-| Polygonatum multiflorum (L.) ALL. | Sceau de Salomon multiflore | Toutes les parties de la plante |  |
-| Psychotria viridis RUIZ et PAV. | Chacrona, chacruna | Toutes les parties de la plante |  |
-| Pteridium aquilinum (L.) KUHN | Fougère-aigle, grande fougère | Toutes les parties de la plante |  |
-| Pulsatilla pratensis (L.) MILL. | Pulsatille des prés | Toutes les parties de la plante |  |
-| Pulsatilla vulgaris MILL. | Anémone pulsatille, coquerelle | Toutes les parties de la plante |  |
-| Rauvolfia serpentina (L.) BENTH. ex KURZ | Rauwolfia, peau de cobra, arbre aux serpents, sarpagandha de l’Inde | Racine |  |
-| Rhamnus catharticus L. | Nerprun purgatif, nerprun cathartique, nerprun officinal | Fruit, écorce |  |
-| Rhamnus frangula L. | Bourdaine, bourgène | Fruit, écorce |  |
-| Rhamnus purshiana DC. | Cascara | Écorce |  |
-| Rheum officinale BAILLON et Rheum palmatum L. | Rhubarbe | Racine | Seulement comme arôme dans les boissons alcooliques |
-| Rhus toxicodendron L. | Sumac grimpant, herbe à puce, bois de chien, sumac vénéneux | Toutes les parties de la plante |  |
+| Polygonatum multiflorum (L.) All. | Sceau de Salomon multiflore | Toutes les parties de la plante |  |
+| Psoralea spp. | Psoralée, psoralier | Graine |  |
+| Psychotria viridis Ruiz et Pav. | Chacrona, chacruna | Toutes les parties de la plante |  |
+| Pteridium aquilinum (L.) Kuhn | Fougère-aigle, grande fougère | Toutes les parties de la plante |  |
+| Pulsatilla pratensis (L.) Mill. | Pulsatille des prés | Toutes les parties de la plante |  |
+| Pulsatilla vulgaris Mill. | Anémone pulsatille, coquerelle | Toutes les parties de la plante |  |
+| Ranunculus spp. | Renoncule | Toutes les parties de la plante |  |
+| Rauvolfia serpentina (L.) Benth. ex Kurz | Rauwolfia, peau de cobra, arbre aux serpents, sarpagandha de l’Inde | Racine |  |
+| Rhamnus cathartica L. | Nerprun purgatif, nerprun cathartique, nerprun officinal | Fruit, écorce |  |
+| Rheum officinale Baill. | Rhubarbe officinale | Racine | Seulement comme arôme dans les boissons alcooliques |
+| Rheum palmatum L. | Rhubarbe palmée | Racine | Seulement comme arôme dans les boissons alcooliques |
+| Rhodomyrtus spp. | Myrte | Parties aériennes |  |
+| Rhynchosia spp. |  | Graine |  |
 | Ricinus communis L. | Ricin commun | Graine |  |
 | Rubia tinctorum L. | Garance des teinturiers | Racine |  |
+| Sanguinaria canadensis L. | Sanguinaire du Canada | Feuille, racine |  |
+| Sansevieria spp. | Langue de belle-mère, sansévière | Toutes les parties de la plante |  |
 | Sassafras spp. | Sassafras | Toutes les parties de la plante |  |
-| Schoenocaulon officinale (SCHLECHTEND. et CHAM.) A. GRAY | Cévadille | Graine |  |
+| Schefflera spp. | Schefflera, arbre ombrelle | Feuille, sève |  |
+| Schoenocaulon officinale (Schlechtend. et Cham.) A. Gray | Cévadille | Graine |  |
+| Scindapsus spp. | Liane du diable, pothos, arum grimpant | Toutes les parties de la plante |  |
 | Scopolia spp. | Espèces du genre Scopolia | Toutes les parties de la plante |  |
+| Scrophularia spp. | Scrophulaire | Toutes les parties de la plante |  |
+| Securigera varia (L.) Lassen | Coronille bigarrée | Toutes les parties de la plante |  |
 | Senecio spp. | Séneçons véritables | Toutes les parties de la plante |  |
+| Senna alexandrina Mill. | Séné | Feuille, gousse |  |
+| Sesbania spp. |  | Parties aériennes |  |
 | Sida cordifolia L. | Mauve des sables, bala, herbe sida | Toutes les parties de la plante |  |
+| Simarouba amara Aubl. | Quassia de Surinam, quinine de Cayenne | Écorce |  |
+| Solandra spp. | Solandra | Parties aériennes |  |
 | Solanum dulcamara L. | Douce-amère, morelle douce-amère | Tige |  |
-| Solanum nigrum L. emend. MILL. | Morelle noire, tue-chien, raisin de loup | Toutes les parties de la plante |  |
+| Solanum nigrum L. | Morelle noire, tue-chien, raisin de loup | Toutes les parties de la plante |  |
+| Solenostemma argel (Delile) Hayne |  | Toutes les parties de la plante |  |
 | Spartium junceum L. | Spartier à tiges de jonc, spartier | Toutes les parties de la plante |  |
+| Spathiphyllum spp. | Spathiphyllum | Toutes les parties de la plante |  |
+| Spigelia anthelmia L. | Spigélie anthelminthique, spigélie vermifuge, Brinvilliers, herbe de Brinvilliers | Toutes les parties de la plante |  |
+| Spigelia marilandica L. | Spigélie du Maryland | Toutes les parties de la plante |  |
+| Sprekelia spp. | Lis de St-Jacques | Oignon |  |
+| Stephanotis spp. | Jasmin de Madagascar | Toutes les parties de la plante |  |
+| Sternbergia spp. | Amaryllis doré | Oignon |  |
 | Strophantus spp. | Espèces du genre Strophantus | Toutes les parties de la plante |  |
-| Strychnos ignatii BERG. | Fève de Saint-Ignace | Graine |  |
+| Strychnos ignatii P.J. Bergius | Fève de Saint-Ignace | Graine |  |
 | Strychnos nux vomica L. | Vomiquier | Graine |  |
-| Tabernanthe iboga BAILL. | Iboga | Racine |  |
-| Tamus communis L. | Tamier commun, herbe aux femmes battues | Toutes les parties de la plante |  |
+| Symphoricarpos albus (L.) S.F.Blake | Symphorine blanche | Fruit |  |
+| Tabernanthe iboga Baill. | Iboga | Racine |  |
+| Tanacetum cinerariifolium (Trevir.) Sch. Bip | Pyrèthre, tanaisie à feuilles de cinéraire | Fleur |  |
 | Tanacetum vulgare L. | Tanaisie commune, barbotine | Fleur, herbe |  |
-| Taxus spp. | Ifs | Toutes les parties de la plante | À l’exception de l’arille |
-| Teucrium chamaedrys L. | Germandrée petit-chêne | Toutes les parties de la plante |  |
-| Thevetia peruviana (PERS.) K. SCHUM. | Thévétia du Pérou, ahouaï | Toutes les parties de la plante |  |
+| Taxus spp. | Ifs | Toutes les parties de la plante | À l’exception de l’arille (arille rouge du fruit) |
+| Tephrosia spp. | Téphrosie | Feuille |  |
+| Tetraclinis articulata (Vahl.) Mast. | Cyprès de l’Atlas, thuja de Barbarie, sandaraque | Résine |  |
+| Teucrium chamaedrys L. | Germandrée petit-chêne | Toutes les parties de la plante | Seulement comme arôme dans les boissons alcooliques |
+| Teucrium polium L. | Germandrée tomenteuse, germandrée polium | Herbe |  |
 | Thuja spp. | Thuyas | Toutes les parties de la plante |  |
-| Urginea maritima (L.) BAKER | Scille maritime, scille officinale | Oignon |  |
+| Toxicodendron pubescens Mill. | Sumac grimpant, herbe à puce, bois de chien, sumac vénéneux | Toutes les parties de la plante |  |
+| Trichodesma incanum (Bunge) A. DC. |  | Toutes les parties de la plante |  |
+| Trollius europaeus L. | Trolle d’Europe | Toutes les parties de la plante |  |
+| Tulipa spp. | Tulipe | Toutes les parties de la plante |  |
+| Turbina corymbosa (L.) Raf. | Belle de Nuit, piritai | Graine, feuille, racine |  |
+| Tylophora asthmatica (L. f.) Wight & Arn. |  | Feuille |  |
+| Valeriana edulis subsp. procera (Kunth) F.G. Mey. |  | Racine |  |
 | Veratrum album L. | Vératre blanc, hellébore blanc, faux hellébore | Rhizome |  |
 | Viburnum lantana L. | Viorne lantane, lantane, viorne mancienne, mancienne, cochène | Toutes les parties de la plante |  |
 | Viburnum opulus L. | Viorne obier | Toutes les parties de la plante |  |
+| Viburnum prunifolium L. | Viorne américain, viorne à feuilles de prunier | Écorce |  |
 | Vinca minor L. | Petite pervenche | Herbe |  |
+| Vincetoxicum hirundinaria Medik. | Dompte-venin officinal | Toutes les parties de la plante |  |
 | Viscum album L. | Gui | Fruit, herbe |  |
-| Voacanga africana STAPF. und Voacanga thuarsii Roem-Schu | Voacanga | Toutes les parties de la plante |  |
+| Voacanga africana Stapf. ex Scott-Elliot | Voacanga | Toutes les parties de la plante |  |
+| Voacanga thuarsii Roem-Schu | Voacanga | Toutes les parties de la plante |  |
+| Wikstroemia spp. | Wikstroemia | Toutes les parties de la plante |  |
 | Wisteria spp. | Glycines | Toutes les parties de la plante |  |
-| Xysmalobium undulatum (L.) R. BR. | Uzara | Racine |  |
+| Xysmalobium undulatum (L.) W.T.Aiton | Uzara | Racine |  |
+| Zigadenus spp. | Zigadénus | Oignon |  |
+
+## Partie B: Substances végétales et préparations contenant les substances dont l’utilisation n’est pas admise dans les denrées alimentaires
+
+L’aloe-émodine et toutes les préparations contenant cette substance;
+
+La dantrone et toutes les préparations contenant cette substance;
+
+L’émodine et toutes les préparations contenant cette substance;
+
+Les préparations à base des feuilles des espèces d’Aloe contenant des dérivés hydroxyanthracéniques.
 
 Annexe 2
 
 (art. 9, let. d, et 10, al. 2)
 
-# Exigences s’appliquant aux huiles d’olive et aux huiles <br>de grignons d’olive
+# Exigences s’appliquant aux huiles d’olive et aux huiles de grignons d’olive
 
-Les huiles d’olive et les huiles de grignons d’olive sont soumises aux exigences de l’annexe I du règlement (CEE) n<sup>o</sup> 2568/91[^33]. Les méthodes d’échantillonnage et d’analyse qui s’appliquent sont celles des annexes Ia et II à XX de ce même règlement.
+Les huiles d’olive et les huiles de grignons d’olive sont soumises aux exigences de l’annexe I du règlement délégué (UE) 2022/2104[^40]. Les méthodes d’échantillonnage et d’analyse qui s’appliquent sont celles des annexes I, II et IV du règlement d’exécution (UE) 2022/2105[^41] ou des méthodes équivalentes, validées et qui donnent des résultats identiques à ceux obtenus au moyen des méthodes imposées par ledit règlement.
 
 Annexe 3
 
@@ -1550,12 +1707,12 @@ Annexe 4
 | *Armillaria cepistipes*Velen. [as*'cepaestipes'*], České Houby | [tab] | [tab]Armillaire pied-bot |  |
 | *Armillaria gallica*Marxm. & Romagn*.* | *Armillaria bulbosa*sensu auct. brit*.* | [tab]Armillaire à voile jaune |  |
 | [tab]*Armillaria mellea*(Vahl) P. Kumm. agg. | [tab] | [tab]Armillaire couleur de miel |  |
-| *Armillaria ostoyae*(Romagn.) Herink | *Armillari**a obscura*sensu auct. | [tab]Armillaire obscure |  |
+| *Armillaria ostoyae*(Romagn.) Herink | *Armillaria obscura*sensu auct. | [tab]Armillaire obscure |  |
 | *Armillaria tabescens*Scop. | *Desarmillaria tabescens* (Scop.) R.A. Koch & Aime | [tab]Armillaire sans anneau |  |
 | Boletus | [tab] |  |  |
 | *Boletus erythropus*Pers. | *Neoboletus erythropus*(Pers.) C. Hahn | [tab]Bolet à pied rouge | Cuire au moins 20 minutes. |
 | Chlorophyllum | [tab] | [tab] |  |
-| *Chlorophyllum rhacodes*(Vittad.) Vellinga | *Macrolepiota rachodes*(Vittad.) Singer *Macrolepiota rhacodes*(Vittad.) Singer | [tab]Lépiote déguenillée | Cuire / griller au moins 20 minutes. Ne préparer que le chapeau, pas le pied. |
+| *Chlorophyllum olivieri*(Barla) Vellinga | *Chlorophyllum rhacodes*(Vittad.) Vellinga *Macrolepiota**rachodes* (Vittad.) Singer *Macrolepiota rhacodes*(Vittad.) Singer | [tab]Lépiote déguenillée | Cuire / griller au moins 20 minutes Ne préparer que le chapeau, pas le pied |
 | Kuehneromyces | [tab] | [tab] |  |
 | Kuehneromyces mutabilis (Schaeff.) Singer & A.H. Sm. | *Pholiota mutabilis*(Schaeff.) P. Kumm. | [tab]Pholiote changeante | Culture seulement (risque de confusion avec *Galerina marginata*) |
 | Lentinula | [tab] |  |  |
@@ -1702,6 +1859,14 @@ Si la dénomination «chocolat» est complétée par la mention «de couverture�
 - a. du lait ou de la matière sèche lactique provenant de l’évaporation du lait; le produit fini ne peut contenir plus de 5 % masse de matière sèche lactique;
 - b. des amandes, des noisettes et d’autres fruits à coque, entiers ou en morceaux, dans une proportion telle que le poids de ces ingrédients, y compris celui des noisettes finement broyées, ne dépasse pas 60 % masse du poids du produit.
 
+### 6.5 Chocolat portant une mention de qualité
+
+Si la dénomination spécifique «chocolat» est complétée par une mention se rapportant à des critères de qualité, le produit doit présenter les caractéristiques suivantes:
+
+| a. Matière sèche totale de cacao | min. 43 % masse (rapporté à la part de chocolat) |
+|---|---|
+| b. dont beurre de cacao | min. 26 % masse (rapporté à la part de chocolat) |
+
 ## 7. Produits à base de chocolat au lait
 
 ### 7.1 Chocolat au lait
@@ -1759,6 +1924,15 @@ Matière grasse lactique min. 10 % masse
 Si, dans la dénomination «chocolat au lait», l’expression «au lait» est remplacée par «au lait maigre», le produit à base de chocolat au lait dot présenter les caractéristiques suivantes (calcul selon l’art. 52):
 
 Matière grasse lactique max. 1 % masse
+
+### 7.8 Chocolat au lait portant une mention de qualité
+
+Si la dénomination spécifique «chocolat au lait» est complétée par une mention se rapportant à des critères de qualité, le produit doit présenter les caractéristiques suivantes:
+
+| a. Matière sèche totale de cacao | min. 30 % masse |
+|---|---|
+| b. Matière sèche lactique | min. 18 % masse de lait entier partiellement ou entièrement déshydraté, de lait partiellement ou entièrement écrémé, de crème, de crème partiellement ou entièrement déshydratée, de beurre ou de matière grasse lactique |
+| c. dont matière grasse lactique | min. 4,5 % masse |
 
 ## 8. Chocolat de ménage au lait
 
@@ -1858,7 +2032,7 @@ Annexe 7
 # Matières grasses végétales autres que le beurre de cacao admises dans le chocolat
 
 - 1. Les matières grasses végétales sont, seules ou en mélange, des équivalents de beurre de cacao et doivent répondre aux critères suivants:
-- 1.1 Ce sont des matières grasses végétales non lauriques riches en triglycérides symétriques mono-insaturés du type POP, POSt et StOSt[^34].
+- 1.1 Ce sont des matières grasses végétales non lauriques riches en triglycérides symétriques mono-insaturés du type POP, POSt et StOSt[^42].
 - 1.2 Elles sont en toute proportion miscibles avec le beurre de cacao et compatibles avec ses propriétés physiques (point de fusion et température de cristallisation, vitesse de fusion, nécessité d’un tempérage).
 - 1.3 Elles sont obtenues uniquement par raffinage ou fractionnement, ce qui exclut de modifier la structure du triglycéride de manière enzymatique.
 - 2. Conformément aux critères fixés au ch. 1, les matières grasses végétales suivantes, obtenues à partir des plantes énumérées ci-dessous, peuvent être utilisées:
@@ -2100,36 +2274,44 @@ Sont admis pour la fabrication du *tofu* les agents coagulants suivants:
 - 6. cultures de ferments lactiques inoffensifs
 
 [^1]: RS 817.02
-[^2]: RS 817.022.41
+[^2]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 821).
 [^3]: Nouvelle teneur selon le ch. I de l’O du DFI du 28 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1247).
 [^4]: RS 817.022.16
 [^5]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2353).
 [^6]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2353).
-[^7]: Voir note de bas de page relative à l’art. 10, al. 2.
-[^8]: RS 817.022.16
-[^9]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2353).
-[^10]: RS 817.022.12
-[^11]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2353).
+[^7]: Règlement délégué (UE) 2022/2104 de la Commission du 29 juillet 2022 complétant le règlement (UE) no 1308/2013 du Parlement européen et du Conseil en ce qui concerne les normes de commercialisation de l’huile d’olive et abrogeant le règlement (CEE) no 2568/91 de la Commission et le règlement d’exécution (UE) no 29/2012 de la Commission, version du JO L 284 du 4.11.2022, p. 1.
+[^8]: Règlement d’exécution (UE) 2022/2105 de la Commission du 29 juillet 2022 fixant les règles relatives aux contrôles de conformité des normes de commercialisation de l’huile d’olive et aux méthodes d’analyse des caractéristiques de l’huile d’olive, version du JO L 284 du 4.11.2022, p. 23.
+[^9]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 821).
+[^10]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 821).
+[^11]: RS 817.022.16
 [^12]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2353).
-[^13]: RS 817.022.16
-[^14]: Introduite par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2353).
+[^13]: RS 817.022.12
+[^14]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2353).
 [^15]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2353).
-[^16]: Abrogé par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2353).
-[^17]: RS 817.022.16
-[^18]: RS 817.022.2
-[^19]: RS 817.022.16
-[^20]: Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1247).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1247).
-[^22]: RS 817.022.12
-[^23]: RS 817.022.16
-[^24]: Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1247).
-[^25]: RS 817.022.16
-[^26]: [RO 2005 5909, 2006 4913, 2009 1977 2565, 2010 885]
-[^27]: [RO 2005 5941, 2006 4917, 2009 1995]
-[^28]: [RO 2005 6009, 2006 4941, 2008 993, 2009 1023, 2013 4943, 2015 1053 3403]
-[^29]: [RO 2005 6017, 2008 995]
-[^30]: [RO 2005 6033, 2006 4945, 2008 1007, 2010 4631, 2012 5427]
-[^31]: [RO 2005 6087, 2006 4965, 2010 4639, 2013 4975]
-[^32]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2353).
-[^33]: Règlement (CEE) n° 2568/91 de la Commission du 11 juillet 1991 relatif aux caractéristiques des huiles d’olive et des huiles de grignons d’olive ainsi qu’aux méthodes d’analyse y afférentes, JO L 248 du 5.9.1991, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2019/1604, JO L 250 du 30.9.2019, p. 14
-[^34]: P (acide palmitique), O (acide oléique), St (acide stéarique)
+[^16]: RS 817.022.16
+[^17]: Introduite par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2353).
+[^18]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2353).
+[^19]: Abrogé par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2353).
+[^20]: RS 817.022.16
+[^21]: RS 817.022.2
+[^22]: RS 817.022.16
+[^23]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 821).
+[^24]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 821).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1247).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1247).
+[^27]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 821).
+[^28]: RS 817.022.12
+[^29]: RS 817.022.16
+[^30]: Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1247).
+[^31]: RS 817.022.16
+[^32]: [RO 2005 5909, 2006 4913, 2009 1977 2565, 2010 885]
+[^33]: [RO 2005 5941, 2006 4917, 2009 1995]
+[^34]: [RO 2005 6009, 2006 4941, 2008 993, 2009 1023, 2013 4943, 2015 1053 3403]
+[^35]: [RO 2005 6017, 2008 995]
+[^36]: [RO 2005 6033, 2006 4945, 2008 1007, 2010 4631, 2012 5427]
+[^37]: [RO 2005 6087, 2006 4965, 2010 4639, 2013 4975]
+[^38]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2353).
+[^39]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 821).
+[^40]: Cf. note de bas de page relative à l’art. 12, al. 5.
+[^41]: Cf. note de bas de page relative à l’art. 12, al. 5.
+[^42]: P (acide palmitique), O (acide oléique), St (acide stéarique)
