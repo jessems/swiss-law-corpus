@@ -4,8 +4,8 @@ sr: "817.022.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/220"
 title: "Ordinanza del DFI del 16 dicembre 2016 sulle bevande"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/220/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2017-220-20200701-it-xml-3.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/220/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2017-220-20240201-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DFI<br>sulle bevande
 
-del 16 dicembre 2016 (Stato 1° luglio 2020)
+del 16 dicembre 2016 (Stato 1° febbraio 2024)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -464,7 +464,12 @@ Le bevande contenenti caffeina sono bevande aromatizzate contenenti caffeina o d
 
 ###### Art. 38 Requisiti
 
-<sup>1</sup> Il tenore di caffeina non deve essere superiore a 160 mg per razione giornaliera indicata nell’allegato 7 dell’ordinanza del DFI del 16 dicembre 2016[^23] sull’aggiunta di vitamine, minerali e talune altre sostanze alle derrate alimentari (OAVM).
+<sup>1</sup>
+
+Il tenore di caffeina non deve essere superiore a 160 mg per razione giornaliera, laddove per razione giornaliera si intende:
+
+- a. la razione giornaliera indicata nella caratterizzazione;
+- b. se la caratterizzazione non indica una razione giornaliera: 500 g di bevanda o 100 g di Energy Shot secondo lʼallegato 7 dellʼordinanza del DFI del 16 dicembre 2016[^23] sullʼaggiunta di vitamine, sali minerali e altre sostanze alle derrate alimentari (OAVM).[^24]
 
 <sup>2</sup> Le bevande contenenti caffeina che presentano un tenore di caffeina superiore a 150 mg per litro possono, in deroga all’allegato 1 OAVM, contenere al massimo le quantità massime indicate nell’allegato 7. Il tenore massimo è determinante al momento della consegna ai consumatori.
 
@@ -472,10 +477,10 @@ Le bevande contenenti caffeina sono bevande aromatizzate contenenti caffeina o d
 
 <sup>1</sup>
 
-Oltre alle indicazioni ai sensi dell’articolo 3 OID[^24] devono figurare:
+Oltre alle indicazioni ai sensi dell’articolo 3 OID[^25] devono figurare:
 
-- a.[^25] per i prodotti con un tenore di caffeina superiore a 30 mg per litro e massimo di 150 mg/l: almeno la menzione «contiene caffeina», eccetto le bevande a base di caffè, tè o estratto di caffè o tè la cui denominazione specifica comprende il termine «caffè» o «tè»;
-- b.[^26] per i prodotti con un tenore di caffeina superiore a 150 mg/l: le indicazioni supplementari di cui all’allegato 2 parte B numero 4 OID;
+- a.[^26] per i prodotti con un tenore di caffeina superiore a 30 mg per litro e massimo di 150 mg/l: almeno la menzione «contiene caffeina», eccetto le bevande a base di caffè, tè o estratto di caffè o tè la cui denominazione specifica comprende il termine «caffè» o «tè»;
+- b.[^27] per i prodotti con un tenore di caffeina superiore a 150 mg/l: le indicazioni supplementari di cui all’allegato 2 parte B numero 4 OID;
 - c.
   per le bevande con un tenore di caffeina superiore a 150 mg per litro:
   - 1. una menzione che a causa dell’elevato tenore di caffeina la bevanda dovrebbe essere consumata con moderazione,
@@ -629,7 +634,7 @@ La denominazione specifica può essere completata dall’indicazione «concentra
 
 <sup>1</sup>
 
-Per gli estratti di caffè e di cicoria, le indicazioni secondo l’articolo 3 OID[^27] devono essere completate con:
+Per gli estratti di caffè e di cicoria, le indicazioni secondo l’articolo 3 OID[^28] devono essere completate con:
 
 - a. la menzione «decaffeinato» o «senza caffeina» per i corrispondenti estratti;
 - b. il contenuto minimo di sostanza secca proveniente dal caffè o dai surrogati di caffè, espresso in per cento in massa del prodotto finito, per l’estratto in forma liquida o in pasta;
@@ -646,9 +651,9 @@ Per gli estratti di caffè e di cicoria, le indicazioni secondo l’articolo 3 O
 
 <sup>2</sup> Il tè decaffeinato o tè senza caffeina è tè con un tenore di caffeina non superiore allo 0,1 per cento in massa.
 
-<sup>3</sup> Per mate (yerba, tè del Paraguay) si intendono le foglie contenenti caffeina, leggermente torrefatte e sminuzzate grossolanamente, di *Ilex paraguariensis*.[^28]
+<sup>3</sup> Per mate (yerba, tè del Paraguay) si intendono le foglie contenenti caffeina, leggermente torrefatte e sminuzzate grossolanamente, di *Ilex paraguariensis*.[^29]
 
-<sup>4</sup> I tè di erbe e di frutti sono costituiti di parti di piante, di frutti o di loro estratti, i quali per infusione in acqua danno una bevanda aromatica, destinata al rinfresco o al piacere di bere.
+<sup>4</sup> I tè di erbe e di frutti sono costituiti di parti di piante, di frutti o di loro estratti, i quali aggiunti all’acqua danno una bevanda aromatica, destinata al rinfresco o al piacere di bere.[^30]
 
 ###### Art. 59 Requisiti
 
@@ -665,7 +670,7 @@ Il tenore di acqua non deve essere superiore al:
 
 <sup>4</sup> Per la preparazione di tè di erbe sono autorizzate, oltre alle verdure e alle erbe per cucina o alle spezie, unicamente erbe non velenose e che non presentano un effetto farmacologico prevalente.
 
-<sup>5</sup> Per la preparazione di tè di frutti si possono utilizzare unicamente i frutti menzionati all’articolo 21 dell’ordinanza del DFI del 16 dicembre 2016[^29] concernente le derrate alimentari di origine vegetale, i funghi e il sale commestibile. Invece dei frutti interi possono essere usate anche parti di essi (per es. la buccia).
+<sup>5</sup> Per la preparazione di tè di frutti si possono utilizzare unicamente i frutti menzionati all’articolo 21 dell’ordinanza del DFI del 16 dicembre 2016[^31] concernente le derrate alimentari di origine vegetale, i funghi e il sale commestibile. Invece dei frutti interi possono essere usate anche parti di essi (per es. la buccia).
 
 ###### Art. 60 Denominazione specifica
 
@@ -681,17 +686,17 @@ Per il tè nero, il tè di erbe o il tè di frutti aromatizzato, la denominazion
 
 <sup>2</sup> Le definizioni riportate nell’allegato 8 dei titoli alcolometrici sono applicabili a tutti i prodotti menzionati nella presente ordinanza.
 
-<sup>3</sup> Per i prodotti vitivinicoli non definiti nella legislazione svizzera in materia di derrate alimentari valgono le definizioni dell’allegato II parte IV punti 4‒12 del regolamento (CE) n. 1308/2013[^30].
+<sup>3</sup> Per i prodotti vitivinicoli non definiti nella legislazione svizzera in materia di derrate alimentari valgono le definizioni dell’allegato II parte IV punti 4‒12 del regolamento (CE) n. 1308/2013[^32].
 
 <sup>4</sup> Per le altre categorie di prodotti vitivinicoli non definiti nella legislazione svizzera in materia di derrate alimentari valgono le definizioni dell’allegato VII parte II del regolamento (CE) n. 1308/2013.
 
-<sup>5</sup> Le disposizioni dei capitoli 3 e 5 si applicano a tutti i vini, vini spumanti e vini frizzanti, al mosto d’uva e al vino liquoroso. I vini svizzeri devono inoltre soddisfare i requisiti di cui agli articoli 27*a*–27*e* e 48*b* dell’ordinanza del 14 novembre 2007[^31] sul vino.[^32]
+<sup>5</sup> Le disposizioni dei capitoli 3 e 5 si applicano a tutti i vini, vini spumanti e vini frizzanti, al mosto d’uva e al vino liquoroso. I vini svizzeri devono inoltre soddisfare i requisiti di cui agli articoli 27*a*–27*e* e 48*b* dell’ordinanza del 14 novembre 2007[^33] sul vino.[^34]
 
-###### Art. 62[^33]
+###### Art. 62[^35]
 
-###### Art. 62a[^34] Coordinamento dell’esecuzione
+###### Art. 62a[^36] Coordinamento dell’esecuzione
 
-Nelle aziende che sottostanno al controllo del commercio dei vini (art. 33 cpv. 1 dell’ordinanza del 14 novembre 2007[^35] sul vino) le autorità esecutive di cui alla legislazione sulle derrate alimentari attuano gli articoli 69–76 e 84–86 conformemente alla legislazione sulle derrate alimentari.
+Nelle aziende che sottostanno al controllo del commercio dei vini (art. 33 cpv. 1 dell’ordinanza del 14 novembre 2007[^37] sul vino) le autorità esecutive di cui alla legislazione sulle derrate alimentari attuano gli articoli 69–76 e 84–86 conformemente alla legislazione sulle derrate alimentari.
 
 ## Capitolo 2: Birra, birra analcolica
 
@@ -699,11 +704,11 @@ Nelle aziende che sottostanno al controllo del commercio dei vini (art. 33 cpv. 
 
 ###### Art. 63 Definizione
 
-<sup>1</sup> La birra è una bevanda alcolica contenente anidride carbonica e prodotta mediante fermentazione alcolica di acqua, cereali maltati o non maltati, lievito e luppolo. Possono essere utilizzati anche altri ingredienti.[^36]
+<sup>1</sup> La birra è una bevanda alcolica contenente anidride carbonica e prodotta mediante fermentazione alcolica di acqua, cereali maltati o non maltati, lievito e luppolo. Possono essere utilizzati anche altri ingredienti.[^38]
 
 <sup>2</sup> Il termine luppolo comprende anche gli estratti di luppolo.
 
-###### Art. 64[^37]
+###### Art. 64[^39]
 
 ###### Art. 65 Denominazione specifica
 
@@ -716,15 +721,15 @@ In base al tenore di mosto iniziale, è consentito impiegare anche le seguenti d
 - a. «birra leggera» fino al 10,0 per cento in massa;
 - b. «birra normale» a partire dall’10,0 per cento in massa;
 - c. «birra speciale» a partire dall’11,5 per cento in massa;
-- d. «birra forte» a partire dal 14,0 per cento in massa.[^38]
+- d. «birra forte» a partire dal 14,0 per cento in massa.[^40]
 
-<sup>3</sup> …[^39]
+<sup>3</sup> …[^41]
 
 <sup>4</sup> La denominazione «birra povera di carboidrati» può essere utilizzata se la concentrazione volumetrica di carboidrati non è superiore a 7,5 g/l e il tenore di alcool non è superiore al 4,5 per cento vol.
 
 ###### Art. 66 Caratterizzazione complementare
 
-<sup>1</sup> …[^40]
+<sup>1</sup> …[^42]
 
 <sup>2</sup> La denominazione «birra a…», completata dalla natura della materia di origine vegetale impiegata, è riservata alla birra aromatizzata mediante fermentazione o macerazione di frutta, verdura o erbe o tramite aggiunta di succo di frutta o di verdura, succo di frutta o di verdura concentrato o estratti vegetali. Queste materie prime aromatizzanti non devono superare il 10 per cento del volume del prodotto finito.
 
@@ -750,11 +755,11 @@ La birra senz’alcool, la birra dealcolizzata o la birra analcolica è una birr
 
 <sup>1</sup> Il vino è una bevanda prodotta per fermentazione alcolica, totale o parziale, di uve, anche ammostate, oppure di mosto d’uva fresco.
 
-<sup>2</sup> e <sup>3</sup> …[^41]
+<sup>2</sup> e <sup>3</sup> …[^43]
 
 <sup>4</sup> Dopo le eventuali operazioni di arricchimento di cui all’allegato 9, il vino deve presentare un titolo alcolometrico volumico effettivo non inferiore a 8,5 per cento vol. e un titolo alcolometrico volumico totale non superiore a 15 per cento vol.
 
-<sup>5</sup> …[^42]
+<sup>5</sup> …[^44]
 
 <sup>6</sup> I vini esteri che recano una denominazione d’origine (DOP, DOC ecc.) o qualsiasi altra denominazione protetta tutelata da una legislazione estera devono rispettare i limiti massimi e minimi dei titoli alcolometrici effettivo e totale fissati in tale legislazione.
 
@@ -788,7 +793,7 @@ Il vino frizzante è il prodotto:
 
 I prodotti di cui al presente capitolo possono essere fabbricati o trattati soltanto mediante le pratiche enologiche menzionate nell’allegato 9, fatti salvi gli articoli 73 e 74.
 
-###### Art. 73[^43] Taglio e assemblaggio di vini esteri
+###### Art. 73[^45] Taglio e assemblaggio di vini esteri
 
 Alla consegna, i vini esteri che recano una denominazione d’origine (DOP, DOC, ecc.) o qualsiasi altra denominazione geografica protetta tutelata da una legislazione estera devono rispettare le disposizioni di tale legislazione in materia di taglio e assemblaggio.
 
@@ -815,7 +820,7 @@ Sull’etichetta devono figurare le seguenti indicazioni:
 - a. la denominazione specifica del prodotto ai sensi dell’articolo 76;
 - b. il nome o la ragione sociale del produttore, del vinificatore, del negoziante, dell’importatore, dell’imbottigliatore o del venditore, corredato del rispettivo indirizzo; nella ragione sociale può figurare un termine definito in una legislazione federale o cantonale soltanto se soddisfa i requisiti definiti in detta legislazione;
 - c. il Paese di produzione dei vini, sempre che esso non possa essere desunto dalla denominazione specifica o dal nome, dalla ragione sociale o dall’indirizzo del produttore;
-- d. le informazioni di cui all’articolo 3 capoverso 1 lettere l, m e o OID[^44];
+- d. le informazioni di cui all’articolo 3 capoverso 1 lettere l, m e o OID[^46];
 - e. le indicazioni di cui all’articolo 10 OID, se la presenza degli ingredienti interessati può essere individuata nel prodotto finale; i pittogrammi di cui all’allegato 10 possono sostituire le indicazioni corrispondenti;
 - f. l’indicazione «trattato con radiazioni ionizzanti» oppure «irradiato» nel caso in cui sia stato impiegato tale procedimento.
 
@@ -847,9 +852,9 @@ Per gli altri vini può figurare, in base al tenore di zucchero residuo per litr
 
 <sup>7</sup> Nel caso in cui figuri l’annata, il vino deve essere prodotto con almeno l’85 per cento di uve raccolte nell’annata indicata.
 
-###### Art. 76[^45] Denominazione specifica
+###### Art. 76[^47] Denominazione specifica
 
-<sup>1</sup> La denominazione specifica dei vini coincide con le definizioni degli articoli 69–71 della presente ordinanza e degli articoli 27*a*–27*e* dell’ordinanza del 14 novembre 2007[^46] sul vino.
+<sup>1</sup> La denominazione specifica dei vini coincide con le definizioni degli articoli 69–71 della presente ordinanza e degli articoli 27*a*–27*e* dell’ordinanza del 14 novembre 2007[^48] sul vino.
 
 <sup>2</sup> Alla consegna, i vini esteri che recano una denominazione d’origine (DOP, DOC, ecc.) o qualsiasi altra denominazione protetta tutelata da una legislazione estera devono rispettare le disposizioni di tale legislazione in materia di denominazione specifica.
 
@@ -883,7 +888,7 @@ Il vino analcolico o lo spumante analcolico sono vini ai quali è stato sottratt
 
 <sup>1</sup> La denominazione specifica è «vino (spumante) analcolico» o «vino (spumante) senz’alcol» o «vino (spumante) dealcolizzato».
 
-<sup>2</sup> L’indicazione dell’origine, del vitigno o dell’anno di produzione non è ammessa.
+<sup>2</sup> ...[^49]
 
 <sup>3</sup> L’aggiunta di aromi in misura maggiore alla quantità di componenti volatili deve essere dichiarata.
 
@@ -1251,17 +1256,17 @@ L’edulcorazione è il procedimento che consiste nell’impiegare, per la fabbr
 - e. sciroppo di carruba;
 - f. qualsiasi altra sostanza glucidica naturale avente un effetto analogo a quello dei prodotti sopraelencati.
 
-<sup>2</sup> L’edulcorazione delle diverse bevande spiritose è disciplinata nell’allegato 16.[^47]
+<sup>2</sup> L’edulcorazione delle diverse bevande spiritose è disciplinata nell’allegato 16.[^50]
 
-###### Art. 120[^48] Aromatizzazione
+###### Art. 120[^51] Aromatizzazione
 
-Non è consentito aromatizzare le bevande spiritose di cui agli articoli 122–136, 140–142 e 147.
+Non è consentito aromatizzare le bevande spiritose di cui agli articoli 122–136, 140–142, 144 capoverso 4 e 147.
 
-###### Art. 121[^49] Colorazione
+###### Art. 121[^52] Colorazione
 
 La colorazione delle bevande spiritose è soggetta alle seguenti limitazioni:
 
-- a. è vietata per le categorie di cui agli articoli 130–136 e 139 e 140;
+- a.[^53] è vietata per le categorie di cui agli articoli 130–136 nonché 139, 140 e 144 capoverso 4;
 - b. le bevande spiritose di cui agli articoli 122–129 possono essere colorate esclusivamente mediante l’aggiunta di caramello.
 
 ### Sezione 2: Categorie specifiche di bevande spiritose
@@ -1434,19 +1439,21 @@ La genziana o acquavite di genziana è la bevanda spiritosa proveniente da un di
 
 <sup>2</sup> È consentito aggiungere altre sostanze aromatizzanti naturali, estratti naturali di aromi o piante aromatiche. Il sapore delle bacche di ginepro deve rimanere predominante.
 
-###### Art. 144 Gin
+###### Art. 144[^54] Gin
 
-<sup>1</sup> Il gin è la bevanda spiritosa al ginepro ottenuta dall’aromatizzazione di alcool etilico di origine agricola, avente le caratteristiche organolettiche appropriate, con bacche di ginepro (*Juniperus communis L.*) e altre sostanze aromatizzanti naturali o estratti naturali di aromi. Il sapore delle bacche di ginepro deve rimanere predominante.
+<sup>1</sup> Il gin è la bevanda spiritosa al ginepro ottenuta dall’aromatizzazione di alcool etilico di origine agricola, avente le caratteristiche organolettiche appropriate, con bacche di ginepro (*Juniperus communis L.)* e altre sostanze aromatizzanti naturali o estratti naturali di aromi. L’aroma di ginepro deve rimanere predominante.
 
-<sup>2</sup> Il gin distillato (per es. «London Gin») è la bevanda spiritosa a base di bacche di ginepro ottenuta esclusivamente dalla ridistillazione di alcool etilico di origine agricola di qualità che presenti le caratteristiche organolettiche desiderate, e aggiungendo bacche di ginepro e altre sostanze vegetali naturali.
+<sup>2</sup> Il gin distillato è la bevanda spiritosa a base di bacche di ginepro ottenuta esclusivamente dalla ridistillazione di alcool etilico di origine agricola con caratteristiche organolettiche desiderate, e aggiungendo bacche di ginepro e altre sostanze vegetali naturali.
 
 <sup>3</sup>
 
 Il gin distillato deve soddisfare i seguenti requisiti minimi:
 
 - a. il prodotto iniziale della ridistillazione deve presentare un titolo alcolometrico originale almeno del 96 per cento vol.;
-- b. nella ridistillazione il sapore di ginepro deve rimanere predominante;
+- b. nella ridistillazione l’aroma di ginepro deve rimanere predominante;
 - c. per l’aromatizzazione possono essere aggiunte anche sostanze aromatizzanti naturali oppure estratti naturali di aromi.
+
+<sup>4</sup> «London Gin» è un gin distillato ottenuto esclusivamente con alcool etilico di origine agricola. Il suo aroma è prodotto esclusivamente dalla distillazione di alcool etilico con l’aggiunta di tutte le sostanze vegetali naturali utilizzate. Il titolo alcolometrico volumico minimo del distillato deve essere del 70 per cento in volume.
 
 ###### Art. 145 Bevande spiritose all’anice
 
@@ -1465,7 +1472,7 @@ Le bevande spiritose all’anice sono bevande ottenute dall’aromatizzazione di
 
 <sup>1</sup> Il pastis è la bevanda spiritosa aromatizzata all’anice che contiene anche estratti naturali della radice di liquirizia (*Glycyrrhiza*spp.), che comporta la presenza di sostanze coloranti dette «calconi» e di acido glicirrizico, i cui tenori minimo e massimo devono essere di 0,05 e 0,5 g/l.
 
-<sup>2</sup> Il pastis deve presentare un tenore di anetolo minimo di 1,5 e massimo di 2 g/l.[^50]
+<sup>2</sup> Il pastis deve presentare un tenore di anetolo minimo di 1,5 e massimo di 2 g/l.[^55]
 
 ###### Art. 147 Assenzio
 
@@ -1492,23 +1499,25 @@ Le bevande spiritose di sapore amaro o bitter sono bevande spiritose dal sapore 
 
 <sup>1</sup> Il liquore è la bevanda spiritosa ottenuta dall’aromatizzazione di alcool etilico di origine agricola, di un distillato di origine agricola, di una o più bevande spiritose o di una miscela di tali prodotti, edulcorati e addizionati di prodotti di origine agricola o prodotti alimentari quali panna, latte o altri prodotti lattiero-caseari, frutta, vino e vino aromatizzato.
 
-<sup>2</sup> …[^51]
+<sup>2</sup> …[^56]
 
-###### Art. 151[^52] Crema di [nome del frutto o della materia prima impiegata]
+###### Art. 151[^57] Crema di [nome del frutto o della materia prima impiegata]
 
 Qualsiasi bevanda spiritosa denominata «Crema di» seguita dal nome del frutto o della materia prima impiegata, esclusi i prodotti lattiero-caseari, è un liquore.
 
-###### Art. 152[^53]
+###### Art. 152[^58]
 
-###### Art. 153[^54] Nocino
+###### Art. 153[^59] Nocino
 
-Il nocino è il liquore che viene aromatizzato principalmente dalla macerazione e/o dalla distillazione di noci verdi intere (*Juglans regia* L.).
+Il nocino è il liquore che viene aromatizzato principalmente dalla macerazione o dalla distillazione di noci verdi intere (*Juglans regia* L.) oppure dalla combinazione di entrambi i procedimenti.
 
 ###### Art. 154 Liquore a base di uova o advocaat o avocat o advokat
 
 <sup>1</sup> Il liquore a base di uova o advocaat o avocat o advokat è la bevanda spiritosa, aromatizzata o no, ottenuta a partire da alcool etilico di origine agricola, distillato e/o acquavite, i cui elementi caratteristici sono tuorlo d’uovo, albume e zucchero o miele.
 
-<sup>2</sup> Il tenore minimo di tuorlo d’uovo puro è di 140 g/l di prodotto finito.[^55]
+<sup>2</sup> Il tenore minimo di tuorlo d’uovo puro è di 140 g/l di prodotto finito.[^60]
+
+<sup>3</sup> Per la fabbricazione possono essere utilizzati latte e prodotti lattiero-caseari.[^61]
 
 ###### Art. 155 Liquore all’uovo
 
@@ -1566,9 +1575,11 @@ Per le seguenti acquaviti, la denominazione «acquavite di …» può essere sos
 
 <sup>1</sup> Per indicare un’età, è determinante l’ingrediente alcolico più giovane. È vietata la designazione «vecchio» per prodotti di una distillazione il cui ingrediente più giovane è stato fabbricato meno di un anno prima, nonché indicazioni di età che si contraddicono o che si prestano a confusione.
 
-<sup>2</sup> Se sono date indicazioni geografiche, la fase di produzione nella quale la bevanda spiritosa ha assunto il suo carattere definitivo deve essersi svolta nella regione geografica menzionata. Sono fatte salve le disposizioni dell’ordinanza del 28 maggio 1997[^56] DOP/IPG. L’indicazione del Paese di produzione è disciplinata dall’articolo 15 OID[^57].
+<sup>2</sup> Se sono date indicazioni geografiche, la fase di produzione nella quale la bevanda spiritosa ha assunto il suo carattere definitivo deve essersi svolta nella regione geografica menzionata. Sono fatte salve le disposizioni dell’ordinanza del 28 maggio 1997[^62] DOP/IPG. L’indicazione del Paese di produzione è disciplinata dall’articolo 15 OID[^63].
 
 <sup>3</sup> Se la designazione, la presentazione o la caratterizzazione di una bevanda spiritosa reca l’indicazione della materia prima impiegata per produrre l’alcool etilico di origine agricola, ciascun alcool agricolo utilizzato è menzionato secondo l’ordine decrescente dei quantitativi impiegati.
+
+<sup>4</sup> Il gin, il gin distillato e il London Gin possono contenere la menzione «dry» se il tenore di edulcoranti aggiunti nella bevanda spiritosa non supera 0,1 grammi per litro di prodotto finito, espresso come zucchero invertito.[^64]
 
 # Titolo 7: Aggiornamento degli allegati
 
@@ -1584,13 +1595,13 @@ Per le seguenti acquaviti, la denominazione «acquavite di …» può essere sos
 
 Sono abrogate:
 
-- 1. l’ordinanza del DFI del 23 novembre 2005[^58] concernente l’acqua potabile, l’acqua sorgiva e l’acqua minerale;
-- 2. l’ordinanza del DFI del 29 novembre 2013[^59] sulle bevande alcoliche;
-- 3. l’ordinanza del DFI del 23 novembre 2005[^60] sulle bevande analcoliche (in particolare tè, tè di erbe, caffè, succhi, sciroppi, gazose).
+- 1. l’ordinanza del DFI del 23 novembre 2005[^65] concernente l’acqua potabile, l’acqua sorgiva e l’acqua minerale;
+- 2. l’ordinanza del DFI del 29 novembre 2013[^66] sulle bevande alcoliche;
+- 3. l’ordinanza del DFI del 23 novembre 2005[^67] sulle bevande analcoliche (in particolare tè, tè di erbe, caffè, succhi, sciroppi, gazose).
 
-###### Art. 161a[^61] Disposizione transitoria della modifica del 27 maggio 2020
+###### Art. 161a[^68] Disposizione transitoria della modifica dell’8 dicembre 2023
 
-Le derrate alimentari che rientrano nel campo d’applicazione della presente ordinanza non conformi alla modifica del 27 maggio 2020 della presente ordinanza possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore fino al 30 giugno 2021. Esse possono essere consegnate ai consumatori fino a esaurimento delle scorte.
+Le derrate alimentari non conformi alla modifica dell’8 dicembre 2023 possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 31 gennaio 2025 e consegnate ai consumatori fino a esaurimento delle scorte.
 
 ###### Art. 162 Entrata in vigore
 
@@ -1707,7 +1718,7 @@ Per le derrate alimentari di cui all’articolo 16 capoversi 1–4 e 6, nonché 
 - 6. bentonite;
 - 7. gel di silice;
 - 8. carboni;
-- 9. coadiuvanti di filtrazione e agenti precipitanti chimicamente inerti (perlite, diatomite lavata, cellulosa, poliammide insolubile, polivinilpolipirolidone, polistirene), conformi al regolamento (CE) n. 1935/2004[^62];
+- 9. coadiuvanti di filtrazione e agenti precipitanti chimicamente inerti (perlite, diatomite lavata, cellulosa, poliammide insolubile, polivinilpolipirolidone, polistirene), conformi al regolamento (CE) n. 1935/2004[^69];
 - 10. coadiuvanti di assorbimento chimicamente inerti conformi al regolamento (CE) n. 1935/2004, utilizzati per ridurre il tenore di limonoidi e naringina del succo di agrumi senza incidere in modo rilevante sul tenore di glucosidi dei limonoidi, acido, zuccheri (compresi gli oligosaccaridi) o minerali;
 - 11. per i succhi di frutta: proteine vegetali ottenute da piselli.
 
@@ -1765,7 +1776,7 @@ Allegato 5
 | *Ribes rubrum*L. | Ribes rossi | 25 |
 | *Ribes uva-crispa*L. | Uva spina | 30 |
 | *Rosa canina* L. | Cinorrodi | 40 |
-| *Rubus fruticosus* L.agg., syn*. Rubus sect. Rubus* | More | 40 |
+| *Rubus fruticosus* L.agg., syn*.**Rubus sect. Rubus* | More | 40 |
 | *Rubus idaeus*L. | Lamponi | 40 |
 | *Sambucus nigra*L. | Bacche di sambuco | 50 |
 | *Solanum quitoense*Lam. | Morelle di Quito | 25 |
@@ -1774,7 +1785,7 @@ Allegato 5
 | Vaccinium macrocarpon Ait. Vaccinium oxycoccos L. Vaccinium vitis-idaea L. | Mirtilli giganti americani e mirtilli rossi | 25 |
 |  | Altra frutta di questa categoria | 25 |
 
-### 2. Frutta con bassa acidità o molta polpa oppure frutti molto aromatici con succo non idoneo al consumo immediato
+## 2. Frutta con bassa acidità o molta polpa oppure frutti molto aromatici con succo non idoneo al consumo immediato
 
 | Nome botanico | Nome comune del frutto | Per cento in volume (rif. al prodotto finito) |
 |---|---|---|
@@ -1793,7 +1804,7 @@ Allegato 5
 | *Spondias tuberosa* Arruda ex H.Kost. | Frutti di imbu | 25 |
 |  | Altra frutta di questa categoria | 25 |
 
-### 3. Frutta con succo idoneo al consumo immediato
+## 3. Frutta con succo idoneo al consumo immediato
 
 | Nome botanico | Nome comune del frutto | Per cento in volume (rif. al prodotto finito) |
 |---|---|---|
@@ -1863,11 +1874,11 @@ Allegato 9
 
 (art. 69 cpv. 4, 72, 74 cpv. 1 e 2, 75 cpv. 5 e 86 cpv. 1)
 
-# Elenco delle pratiche e dei trattamenti enologici consentiti e loro limiti e condizioni[^63]
+# Elenco delle pratiche e dei trattamenti enologici consentiti e loro limiti e condizioni[^70]
 
-Le pratiche e i trattamenti enologici consentiti corrispondono a quelli descritti negli allegati I, II A e III A del regolamento delegato (UE) 2019/934[^64]. Salvo se altrimenti specificato, la pratica o il trattamento descritti possono essere utilizzati per il vino (1), il vino nuovo ancora in fermentazione (2), il vino liquoroso (3), il vino spumante (4), il vino spumante di qualità (5), il vino spumante di qualità del tipo aromatico (6), il vino spumante gassificato (7), il vino frizzante (8), il vino frizzante gassificato (9), il mosto d’uva (10), il mosto d’uva parzialmente fermentato (11), il mosto d’uva parzialmente fermentato ottenuto con uve appassite (12), il mosto d’uva concentrato (13), il mosto d’uva concentrato rettificato (14), il vino ottenuto da uve appassite (15), il vino di uve stramature (16) nonché per le uve fresche e il mosto d’uva parzialmente fermentato destinato al consumo umano diretto tal quale.
+Le pratiche e i trattamenti enologici consentiti corrispondono a quelli descritti negli allegati I, II A e III A del regolamento delegato (UE) 2019/934[^71]. Salvo se altrimenti specificato, la pratica o il trattamento descritti possono essere utilizzati per il vino (1), il vino nuovo ancora in fermentazione (2), il vino liquoroso (3), il vino spumante (4), il vino spumante di qualità (5), il vino spumante di qualità del tipo aromatico (6), il vino spumante gassificato (7), il vino frizzante (8), il vino frizzante gassificato (9), il mosto d’uva (10), il mosto d’uva parzialmente fermentato (11), il mosto d’uva parzialmente fermentato ottenuto con uve appassite (12), il mosto d’uva concentrato (13), il mosto d’uva concentrato rettificato (14), il vino ottenuto da uve appassite (15), il vino di uve stramature (16) nonché per le uve fresche e il mosto d’uva parzialmente fermentato destinato al consumo umano diretto tal quale.
 
-La Svizzera è considerata parte della zona C I in base a quanto definito nell’appendice I del regolamento (UE) n. 1308/2013[^65].
+La Svizzera è considerata parte della zona C I in base a quanto definito nell’appendice I del regolamento (UE) n. 1308/2013[^72].
 
 Le altre pratiche e gli altri trattamenti enologici ammessi dalla legislazione europea sono consentiti a condizione di rispettare le relative condizioni di utilizzo.
 
@@ -1942,7 +1953,7 @@ Allegato 14
 - metanolo 0,3
 - estratto secco 0,015
 - basi azotate volatili, espresse in azoto 0,001
-- furfurolo non rilevabile
+- furfurolo 0,005
 
 Allegato 15
 
@@ -1951,8 +1962,9 @@ Allegato 15
 # Titolo alcolometrico volumico minimo (tenore di alcool) delle bevande spiritose
 
 - a. Pastis di Marsiglia, assenzio 45,0 %
-- b. Whisky, acquavite di patate, pastis, assenzio, Mistrà[^66] 40,0 %
+- b. Whisky, acquavite di patate, pastis, assenzio, Mistrà[^73] 40,0 %
 - c. Acquavite di fecce, acquavite di birra, sambuca 38,0 %
+- c<sup>bis</sup>. Topinambur 38,0 %
 - d. Acquavite di vino, acquavite di vinacce, marc, acquavite di frutta, acquavite di castagne, acquavite di sidro di mele o di sidro di pere, acquavite di residui di frutta, acquavite di fecce di frutta, acquavite di [nome del frutto] ottenuta dalla macerazione e dalla distillazione, gin, gin distillato, London gin, acquavite di genziana, rum, acquavite di erbe, vodka, aquavit, acquavite di uve essiccate o raisin brandy, Geist 37,5 %
 - e. Weinbrand, brandy 36,0 %
 - f. Bevanda spiritosa di cereali, acquavite di cereali, anice, anice distillato, acquavite di miele 35,0 %
@@ -2014,46 +2026,53 @@ Allegato 16
 [^21]: RS 817.022.16
 [^22]: Abrogata dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2299).
 [^23]: RS 817.022.32
-[^24]: RS 817.022.16
-[^25]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2299).
+[^24]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 6).
+[^25]: RS 817.022.16
 [^26]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2299).
-[^27]: RS 817.022.16
-[^28]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2299).
-[^29]: RS 817.022.17
-[^30]: Regolamento (UE) n. 1308/2013 del Parlamento europeo e del Consiglio, del 17 dicembre 2013, recante organizzazione comune dei mercati dei prodotti agricoli e che abroga i regolamenti (CEE) n. 922/72, (CEE) n. 234/79, (CE) n. 1037/2001 e (CE) n. 1234/2007 del Consiglio, GU L 347 del 20.12.2013, pag. 671; modificato da ultimo dal regolamento (UE) 2016/791, GU L 135 del 24.5.2016, pag. 1.
-[^31]: RS 916.140
-[^32]: Introdotto dal n. I dell’O del DFI del 3 gen. 2019, in vigore dal 1° feb. 2019 (RU 2019 331).
-[^33]: Abrogato dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2299).
+[^27]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2299).
+[^28]: RS 817.022.16
+[^29]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2299).
+[^30]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 6).
+[^31]: RS 817.022.17
+[^32]: Regolamento (UE) n. 1308/2013 del Parlamento europeo e del Consiglio, del 17 dicembre 2013, recante organizzazione comune dei mercati dei prodotti agricoli e che abroga i regolamenti (CEE) n. 922/72, (CEE) n. 234/79, (CE) n. 1037/2001 e (CE) n. 1234/2007 del Consiglio, GU L 347 del 20.12.2013, pag. 671; modificato da ultimo dal regolamento (UE) 2016/791, GU L 135 del 24.5.2016, pag. 1.
+[^33]: RS 916.140
 [^34]: Introdotto dal n. I dell’O del DFI del 3 gen. 2019, in vigore dal 1° feb. 2019 (RU 2019 331).
-[^35]: RS 916.140
-[^36]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2299).
-[^37]: Abrogato dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2299).
+[^35]: Abrogato dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2299).
+[^36]: Introdotto dal n. I dell’O del DFI del 3 gen. 2019, in vigore dal 1° feb. 2019 (RU 2019 331).
+[^37]: RS 916.140
 [^38]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2299).
 [^39]: Abrogato dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2299).
-[^40]: Abrogato dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2299).
-[^41]: Abrogati dal n. I dell’O del DFI del 3 gen. 2019, con effetto dal 1° feb. 2019 (RU 2019 331).
-[^42]: Abrogato dal n. I dell’O del DFI del 3 gen. 2019, con effetto dal 1° feb. 2019 (RU 2019 331).
-[^43]: Nuovo testo giusta il n. I dell’O del DFI del 3 gen. 2019, in vigore dal 1° feb. 2019 (RU 2019 331).
-[^44]: RS 817.022.16
+[^40]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2299).
+[^41]: Abrogato dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2299).
+[^42]: Abrogato dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2299).
+[^43]: Abrogati dal n. I dell’O del DFI del 3 gen. 2019, con effetto dal 1° feb. 2019 (RU 2019 331).
+[^44]: Abrogato dal n. I dell’O del DFI del 3 gen. 2019, con effetto dal 1° feb. 2019 (RU 2019 331).
 [^45]: Nuovo testo giusta il n. I dell’O del DFI del 3 gen. 2019, in vigore dal 1° feb. 2019 (RU 2019 331).
-[^46]: RS 916.140
-[^47]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2299).
-[^48]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2299).
-[^49]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2299).
-[^50]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2299).
-[^51]: Abrogato dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2299).
+[^46]: RS 817.022.16
+[^47]: Nuovo testo giusta il n. I dell’O del DFI del 3 gen. 2019, in vigore dal 1° feb. 2019 (RU 2019 331).
+[^48]: RS 916.140
+[^49]: Abrogato dal n. I dell’O del DFI dell’8 dic. 2023, con effetto dal 1° feb. 2024 (RU 2024 6).
+[^50]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2299).
+[^51]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 6).
 [^52]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2299).
-[^53]: Abrogato dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2299).
-[^54]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2299).
+[^53]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 6).
+[^54]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 6).
 [^55]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2299).
-[^56]: RS 910.12
-[^57]: RS 817.022.16
-[^58]: [RU 2005 5929, 2013 2731 4915]
-[^59]: [RU 2013 4977]
-[^60]: [RU 2005 6135, 2006 4975, 2008 1021, 2009 2023, 2013 5017]
-[^61]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2299).
-[^62]: Regolamento (CE) n. 1935/2004 del Parlamento europeo e del Consiglio del 27 ottobre 2004 riguardante i materiali e gli oggetti destinati a venire a contatto con i prodotti alimentari e che abroga le direttive 80/590/CEE e 89/109/CEE, GU L 338 del 13.11.2004, pag. 4; modificato da ultimo dal regolamento (CE) n. 596/2009, GU L 188 del 18.07.2009, pag. 14.
-[^63]: Lʼelenco non è pubblicato sulla RU. Può essere ottenuto presso lʼUSAV, Schwarzenburgstrasse 155, 3003 Berna o consultato in Internet allʼindirizzo seguente: www.usav.admin.ch > Alimenti e nutrizione > Basi legali ed esecutive > Legislazione
-[^64]: Regolamento delegato (UE) 2019/934 della Commissione, del 12 marzo 2019, che integra il regolamento (UE) n. 1308/2013 del Parlamento europeo e del Consiglio per quanto riguarda le zone viticole in cui il titolo alcolometrico può essere aumentato, le pratiche enologiche autorizzate e le restrizioni applicabili in materia di produzione e conservazione dei prodotti vitivinicoli, la percentuale minima di alcole per i sottoprodotti e la loro eliminazione, nonché la pubblicazione delle schede dell’OIV, GU L 149 del 7.6.2019, pag. 1.
-[^65]: Cfr. nota a piè di pagina relativa all’art. 61 cpv. 3
-[^66]: Il titolo alcolometrico volumico minimo del Mistrà è pari al 40 % e il suo titolo alcolometrico volumico massimo è pari al 47 %.
+[^56]: Abrogato dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2299).
+[^57]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2299).
+[^58]: Abrogato dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2299).
+[^59]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 6).
+[^60]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2299).
+[^61]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 6).
+[^62]: RS 910.12
+[^63]: RS 817.022.16
+[^64]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 6).
+[^65]: [RU 2005 5929; 2013 2731, 4915]
+[^66]: [RU 2013 4977]
+[^67]: [RU 2005 6135, 2006 4975, 2008 1021, 2009 2023, 2013 5017]
+[^68]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020 (RU 2020 2299). Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 6).
+[^69]: Regolamento (CE) n. 1935/2004 del Parlamento europeo e del Consiglio del 27 ottobre 2004 riguardante i materiali e gli oggetti destinati a venire a contatto con i prodotti alimentari e che abroga le direttive 80/590/CEE e 89/109/CEE, GU L 338 del 13.11.2004, pag. 4; modificato da ultimo dal regolamento (CE) n. 596/2009, GU L 188 del 18.07.2009, pag. 14.
+[^70]: Lʼelenco non è pubblicato sulla RU. Può essere ottenuto presso lʼUSAV, Schwarzenburgstrasse 155, 3003 Berna o consultato in Internet allʼindirizzo seguente: www.usav.admin.ch > Alimenti e nutrizione > Basi legali ed esecutive > Legislazione
+[^71]: Regolamento delegato (UE) 2019/934 della Commissione, del 12 marzo 2019, che integra il regolamento (UE) n. 1308/2013 del Parlamento europeo e del Consiglio per quanto riguarda le zone viticole in cui il titolo alcolometrico può essere aumentato, le pratiche enologiche autorizzate e le restrizioni applicabili in materia di produzione e conservazione dei prodotti vitivinicoli, la percentuale minima di alcole per i sottoprodotti e la loro eliminazione, nonché la pubblicazione delle schede dell’OIV, GU L 149 del 7.6.2019, pag. 1.
+[^72]: Cfr. nota a piè di pagina relativa all’art. 61 cpv. 3
+[^73]: Il titolo alcolometrico volumico minimo del Mistrà è pari al 40 % e il suo titolo alcolometrico volumico massimo è pari al 47 %.
