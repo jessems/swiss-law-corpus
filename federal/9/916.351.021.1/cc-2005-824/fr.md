@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/824"
 title: "Ordonnance du DFI du 23 novembre 2005 réglant l'hygiène dans la production laitière (OHyPL)"
 short: "OHyPL"
 lang: "fr"
-version: "2020-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20201208/fr/xml/fedlex-data-admin-ch-eli-cc-2005-824-20201208-fr-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2005-824-20240201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Ordonnance du DFI<br>réglant l’hygiène dans la production laitière
 
 (OHyPL)
 
-du 23 novembre 2005 (Etat le 8 décembre 2020)
+du 23 novembre 2005 (État le 1<sup>er</sup> février 2024)
 
-Le Département fédéral de l’intérieur (DFI)*[^1]*,
+Le Département fédéral de l’intérieur (DFI)[^1],
 
 vu l’art. 2 de l’ordonnance du 20 octobre 2010 sur le contrôle du lait[^2],<br>vu l’art. 7, al. 1, de l’ordonnance du 23 novembre 2005 sur la production primaire[^3],[^4]
 
@@ -127,7 +127,7 @@ Il est interdit de livrer le lait suivant:
 - e. provenant de mamelles visiblement enflammées et de mamelles positives au test de Schalm;
 - f. provenant d’animaux ayant des blessures ouvertes et purulentes à la mamelle ou à proximité de celle-ci ou d’autres blessures qui peuvent altérer le lait;
 - g. obtenu durant les huit premiers jours suivant le début de la lactation;
-- h.[^14] ...
+- h.[^14] …
 - i. provenant de vaches dont la production journalière est inférieure à deux litres;
 - j. inapproprié au mode de mise en valeur prévu;
 - k. des premiers jets.
@@ -136,7 +136,7 @@ Il est interdit de livrer le lait suivant:
 
 <sup>3</sup> Le lait provenant d’animaux présentant des signes cliniques de maladie affectant la mamelle ne peut être utilisé pour la consommation humaine si ce n’est conformément aux instructions du vétérinaire.
 
-<sup>4</sup> Le colostrum au sens de l’art. 66*a* de l’ordonnance du DFI du 23 novembre 2005 sur les denrées alimentaires d’origine animale[^15], trait au cours des cinq premiers jours au plus suivant la mise bas, peut être commercialisé. Le colostrum doit être séparé de l’autre lait et identifié en tant que tel pour pouvoir être livré. Il est interdit de mélanger le colostrum au lait. Les prescriptions d’hygiène en matière de production laitière s’appliquent par analogie.[^16]
+<sup>4</sup> …[^15] Le colostrum doit être séparé de l’autre lait et identifié en tant que tel pour pouvoir être livré. Il est interdit de mélanger le colostrum au lait. Les prescriptions d’hygiène en matière de production laitière s’appliquent par analogie.[^16]
 
 # Section 5 Production de lait
 
@@ -174,13 +174,13 @@ Il est interdit de livrer le lait suivant:
 
 <sup>3</sup> Si le lait est livré une fois par jour, il doit être ramené dans les deux heures qui suivent la traite à une température de 8 °C ou inférieure et être entreposé à cette température.
 
-<sup>4</sup> Si le lait est livré tous les deux jours, il doit être refroidi une seconde fois à une température de 6°C ou moins et être entreposé à cette température.
+<sup>4</sup> Si le lait n’est pas livré tous les jours, il doit être refroidi à une température de 6 °C ou moins et être entreposé à cette température.[^18]
 
 <sup>5</sup> Le producteur doit vérifier régulièrement la durée de refroidissement et la température d’entreposage. Durant le refroidissement et l’entreposage, aucune altération de la matière grasse préjudiciable à la qualité du lait ne doit se produire.
 
-<sup>6</sup> La première traite peut être entreposée pendant 48 heures au maximum jusqu’à son acheminement vers l’établissement de transformation.
+<sup>6</sup> Lorsqu’il s’agit de lait de vache, la première traite peut être entreposée pendant deux jours calendaires au maximum jusqu’à son acheminement vers l’établissement de transformation.[^19]
 
-<sup>7</sup> Pour la fabrication de fromages, le transformateur de lait peut fixer d’autres températures de refroidissement. La température d’entreposage ne peut cependant dépasser 18 °C. Si elle dépasse 8 °C, le lait doit être transformé au plus tard 24 heures après la traite la plus ancienne. La sécurité alimentaire doit être garantie à tout moment.[^18]
+<sup>7</sup> Pour la fabrication de fromages, le transformateur de lait peut fixer d’autres températures de refroidissement. La température d’entreposage ne peut cependant dépasser 18 °C. Si elle dépasse 8 °C, le lait doit être transformé au plus tard 24 heures après la traite la plus ancienne.[^20]
 
 ###### Art. 15 Transport du lait
 
@@ -204,7 +204,7 @@ Les surfaces des équipements destinés à entrer en contact avec le lait doiven
 
 <sup>2</sup> Après utilisation, ces surfaces doivent être nettoyées et, au besoin, désinfectées.
 
-<sup>3</sup> Après chaque transport, ou chaque série de transports lorsque l’intervalle séparant le déchargement du chargement suivant est de très courte durée, mais dans tous les cas au moins une fois par jour, les récipients et citernes utilisés pour le transport du lait doivent être nettoyés et désinfectés avant d’être réutilisés. Le nettoyage quotidien n’est pas applicable aux récipients et citernes utilisés pour livrer le lait à intervalle de deux jours.
+<sup>3</sup> Les récipients et citernes utilisés pour le transport du lait doivent être nettoyés et désinfectés après chaque utilisation. S’ils sont utilisés plusieurs fois le même jour pour livrer le lait et que l’intervalle séparant le déchargement du chargement suivant est de très courte durée, un nettoyage et une désinfection quotidiens suffisent.[^21]
 
 ###### Art. 17 Locaux de nettoyage
 
@@ -231,7 +231,7 @@ La qualité de l’eau utilisée pour le nettoyage et spécialement le rinçage 
 
 <sup>2</sup> Le matériel auxiliaire servant au nettoyage des ustensiles à lait ne doit pas être utilisé à d’autres fins.
 
-###### Art. 21[^19] Entretien
+###### Art. 21[^22] Entretien
 
 Les producteurs doivent veiller à ce que les installations de traite fonctionnent de façon irréprochable. Les travaux d’entretien des installations de traite doivent être effectués au moins une fois par année et dans les exploitations d’estivage au moins une fois tous les deux ans par un spécialiste et selon des normes reconnues au niveau international. Les fiches d’entretien doivent être conservées durant trois ans.
 
@@ -241,7 +241,7 @@ Les producteurs doivent veiller à ce que les installations de traite fonctionne
 
 <sup>1</sup> Les locaux de stabulation et les aires extérieures doivent être aménagés de manière à assurer à l’animal de bonnes conditions de vie, de propreté et de santé. Les lieux de traite doivent être conçus de façon à garantir la propreté et l’hygiène de la traite.
 
-- [tab] <sup>2</sup> Les sols des espaces d’attente et des lieux de traite doivent être pourvus d’un revêtement stable.
+<sup>2</sup> Les sols des espaces d’attente et des lieux de traite doivent être pourvus d’un revêtement stable.
 
 ###### Art. 23 Locaux, récipients et ustensiles destinés à l’entreposage du lait
 
@@ -273,7 +273,7 @@ Si le lait est entreposé dans une citerne fermée, cette dernière doit être s
 
 ###### Art. 26 Abrogation du droit en vigueur
 
-L’ordonnance du DFE du 13 avril 1999 réglant l’assurance de la qualité dans l’exploitation de production laitière[^20] est abrogée.
+L’ordonnance du DFE du 13 avril 1999 réglant l’assurance de la qualité dans l’exploitation de production laitière[^23] est abrogée.
 
 ###### Art. 27 Entrée en vigueur
 
@@ -299,8 +299,7 @@ La distribution des fourrages ci-dessous aux animaux laitiers et aux animaux dé
 - – Graines de crucifères à l’exception du colza
 - – Graines de légumes à l’exception des pois protéagineux, de la féverole et du soja
 - – Déchets de légumes à l’exception des légumes visés au ch. 2
-- – Poireaux, oignon, ail et autres *Allioideae*
-- – Fourrages ne répondant pas aux exigences de l’ordonnance du 10 juin 1999 sur le Livre des aliments pour animaux[^21]
+- – Fourrages ne répondant pas aux exigences de l’ordonnance du 10 juin 1999 sur le Livre des aliments pour animaux[^24]
 - – Fourrages composés qui ne sont pas destinés aux animaux laitiers.
 
 ## 2. Fourrages à usage quantitativement limité
@@ -320,7 +319,7 @@ En cas d’affouragement de petit-lait et d’autres sous-produits laitiers, il 
 - – L’affouragement doit avoir lieu à l’extérieur de l’étable et de la zone de traite.
 - – La place d’affouragement doit être stable, facile à nettoyer et munie d’un égout relié à la fosse à purin. Les exploitations d’estivage peuvent être dotées d’un écoulement par infiltration, à condition que les normes de la protection des eaux soient respectées; la zone d’infiltration ne doit pas être accessible aux animaux.
 - – Les abreuvoirs et les récipients d’entreposage doivent être en acier au chrome-nickel ou en matière plastique.
-- – Avant l’affouragement, le petit-lait et les autres sous-produits laitiers liquides sont soumis à un traitement thermique conformément aux dispositions de l’annexe 5, ch. 31*a*, de l’ordonnance du 25 mai 2011 sur l’élimination des sous-produits animaux[^22].
+- – Avant l’affouragement, le petit-lait et les autres sous-produits laitiers liquides sont soumis à un traitement thermique conformément aux dispositions de l’annexe 5, ch. 31*a*, de l’ordonnance du 25 mai 2011 sur l’élimination des sous-produits animaux[^25].
 - – Les récipients de transport du lait peuvent être utilisés pour la reprise mais non pour l’entreposage du petit-lait ou d’autres sous-produits laitiers liquides. Après le transport, ces récipients doivent être immédiatement nettoyés et désinfectés.
 - – Les récipients d’entreposage et autres récipients de transport doivent être nettoyés après leur vidange et désinfectés au moins une fois par semaine.
 - – L’utilisation d’abreuvoirs automatiques pour l’affouragement est interdite.
@@ -405,11 +404,14 @@ Les exigences suivantes sont à remplir pour l’affouragement d’ensilage à d
 [^12]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le 1er mars 2008 (RO 2008 567).
 [^13]: Introduit par le ch. I de l’O du DFI du 20 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5025).
 [^14]: Abrogée par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2545).
-[^15]: [RO 2005 6043, 2006 4949, 2008 1009 6037, 2009 2019, 2010 4637, 2013 4969. RO 2017 973 art. 105]. Voir actuellement l’O du DFI du 16 décembre 2016 (RS 817.022.108).
+[^15]: Phrase abrogée par le ch. I de l’O du DFI du 8 déc. 2023, avec effet au 1er fév. 2024 (RO 2023 832).
 [^16]: Introduit par le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le 1er mars 2008 (RO 2008 567).
 [^17]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 mai 2017, en vigueur depuis le 1er juin 2017 (RO 2017 3213).
-[^18]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le 1er mars 2008 (RO 2008 567).
-[^19]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le 1er mars 2008 (RO 2008 567).
-[^20]: [RO 1999 1930, 2000 2707, 2003 343, 2004 4093]
-[^21]: [RO 1999 2084, 2002 4313, 2003 5467, 2005 981 6655, 2006 5213 5217, 2007 4477 ch. V 21, 2008 3663, 2009 2853, 2010 381 2511. RO 2011 5699 art. 22]. Voir actuellement l’O du DEFR du 26 oct. 2011(RS 916.307.1).
-[^22]: RS 916.441.22
+[^18]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 832).
+[^19]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 832).
+[^20]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 832).
+[^21]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 832).
+[^22]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le 1er mars 2008 (RO 2008 567).
+[^23]: [RO 1999 1930; 2000 2707; 2003 343; 2004 4093]
+[^24]: [RO 1999 2084, 2002 4313, 2003 5467, 2005 981 6655, 2006 5213 5217, 2007 4477 ch. V 21, 2008 3663, 2009 2853, 2010 381 2511. RO 2011 5699 art. 22]. Voir actuellement l’O du DEFR du 26 oct. 2011(RS 916.307.1).
+[^25]: RS 916.441.22
