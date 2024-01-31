@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.102"
 title: "Verordnung über die briefliche Stimmabgabe"
 lang: "de"
-version: "2021-05-05"
-source: "https://lex.vs.ch/api/fr/texts_of_law/160.102/versions/2892/show_as_json"
+version: "2024-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/160.102/versions/3287/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18724"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die briefliche Stimmabgabe
 
-vom 12.03.2008 (Stand 05.05.2021)
+vom 12.03.2008 (Stand 01.02.2024)
 
 Der Staatsrat des Kantons Wallis
 
@@ -69,7 +69,7 @@ verordnet:
 
 - a) \* für die eidgenössischen Abstimmungen und für die Nationalratswahlen frühestens vier Wochen, spätestens aber drei Wochen vor dem Abstimmungstag;
 - b) \* …
-- c) für die kantonalen und kommunalen Wahlen und Abstimmungen mindestens 15 Tage vor dem Urnengang; für die zweiten Wahlgänge und für die kommunalen Ergänzungswahlen verkürzt sich diese Frist auf fünf Tage.
+- c) \* für die kantonalen und kommunalen Wahlen und Abstimmungen mindestens 15 Tage vor dem Urnengang; für die kantonalen Wahlen (2. Wahlgang) verkürzt sich diese Frist auf 8 Tage; für die kommunalen Wahlen (2. Wahlgang und Ergänzungswahlen) verkürzt sich diese Frist auf 5 Tage.
 
 ###### Art. 7 Gleichzeitige Zustellung
 
@@ -86,19 +86,11 @@ verordnet:
 
 ###### Art. 9 Rücksendungsblatt
 
-<sup>1</sup> Das Rücksendungsblatt wird vom Kanton vorbereitet und von der Gemeinde vervollständigt. Nebst dem Namen und dem Wappen der Gemeinde sowie dem Datum und der Art des Urnengangs, muss es alle Angaben enthalten, welche die Identifizierung des Stimmbürgers ermöglichen (Name, Vorname, Geschlecht, Geburtsjahr und Adresse). Es muss auch erwähnen, dass der Stimmbürger seine Unterschrift anbringen und die persönliche selbstklebende Etikette aufkleben muss, andernfalls die Stimmabgabe ungültig ist. Vorbehalten bleibt Artikel 9a Absatz 4. \*
+<sup>1</sup> Das Rücksendungsblatt wird vom Kanton vorbereitet und von der Gemeinde vervollständigt. Nebst dem Namen und dem Wappen der Gemeinde sowie dem Datum und der Art des Urnengangs, muss es alle Angaben enthalten, welche die Identifizierung des Stimmbürgers ermöglichen (Name, Vorname, Geschlecht, Geburtsjahr und Adresse). Es muss auch erwähnen, dass der Stimmbürger seine Unterschrift anbringen muss, andernfalls die Stimmabgabe ungültig ist. \*
 
 <sup>2</sup> Jedesmal, wenn das Stimmvolk zu einem Urnengang einberufen wird, ist ein neues Rücksendungsblatt auszustellen.
 
-###### Art. 9a \* Selbstklebende Etikette
-
-<sup>1</sup> Zu Beginn der Verwaltungsperiode stellt die Gemeinde jedem Stimmbürger selbstklebende Etiketten mit seinen persönlichen Daten (Name, Vorname, geografische Angabe) zu. Gleiches gilt namentlich bei jeder neuen Eintragung eines Stimmbürgers ins Stimmregister.
-
-<sup>2</sup> Der brieflich abstimmende Stimmbürger muss seine persönliche selbstklebende Etikette auf das Rücksendungsblatt, in das dafür vorgesehene Feld kleben, andernfalls die Stimmabgabe ungültig ist.
-
-<sup>3</sup> Der Stimmbürger, der seine persönlichen selbstklebenden Etiketten verloren hat, kann bei der Gemeindeverwaltung schriftlich einen neuen Satz beantragen. Diese kann die Erstattung der Kosten verlangen.
-
-<sup>4</sup> Die Vorschrift der selbstklebenden Etikette findet für die im zentralen Stimmregister für Auslandschweizer eingtragenen Stimmbürger keine Anwendung.
+###### Art. 9a \* …
 
 ###### Art. 10 Stimmkarte
 
@@ -122,7 +114,7 @@ verordnet:
 
 <sup>2</sup> Er legt sodann das oder die Stimmkuverts, gegebenenfalls mit der Stimmkarte, in den Übermittlungsumschlag.
 
-<sup>3</sup> Er unterschreibt das Rücksendungsblatt und bringt die persönliche selbstklebende Etikette sowie, sofern die Empfängergemeinde nicht vorgedruckt ist, die Adresse der Gemeindeverwaltung an. \*
+<sup>3</sup> Er unterschreibt das Rücksendungsblatt und bringt, sofern die Empfängergemeinde nicht vorgedruckt ist, die Adresse der Gemeindeverwaltung an. \*
 
 <sup>4</sup> Er schiebt das Rücksendungsblatt derart in den Übermittlungsumschlag, dass die Adresse der Empfängergemeinde im Sichtfenster erscheint. Sodann verschliesst er den Übermittlungsumschlag.
 
@@ -183,7 +175,7 @@ verordnet:
 <sup>1</sup> Die briefliche Stimmabgabe oder die Stimmabgabe durch Hinterlegung bei der Gemeinde sind ungültig:
 
 - a) wenn der Stimmbürger nicht den amtlichen Übermittlungsumschlag und die amtlichen Stimmkuverts benützt hat;
-- b) \* wenn die Stimmkarte fehlt oder das Rücksendungsblatt nicht die handschriftliche Unterschrift des Stimmbürgers trägt oder der Stimmbürger seine selbstklebende Etikette nicht auf das Rücksendungsblatt geklebt hat. Vorbehalten bleibt Artikel 9a Absatz 4;
+- b) \* wenn die Stimmkarte fehlt oder das Rücksendungsblatt nicht die handschriftliche Unterschrift des Stimmbürgers trägt;
 - c) wenn der Übermittlungsumschlag nicht über die Post zugestellt oder nicht in die auf der Gemeindeverwaltung bereitgestellte versiegelte Urne gelegt wurde (z.B. Einwerfen des Übermittlungsumschlags in den Briefkasten der Gemeindeverwaltung);
 - d) wenn ein Übermittlungsumschlag das Stimmmaterial von mehreren Stimmbürgern enthält (gruppierter Versan;
 - e) wenn die Stimmkuverts Angaben enthalten, die auf deren Herkunft schliessen lassen; diese werden nicht geöffnet.
@@ -198,7 +190,7 @@ verordnet:
 
 <sup>1</sup> Die Gemeinden bestellen beim Staatsökonomat die Übermittlungsumschläge, die Stimmkuverts und die Rücksendungsblätter.
 
-<sup>2</sup> Der Kanton liefert den Gemeinden die Übermittlungsumschläge, die Stimmkuverts und die Rücksendungsblätter für die eidgenössischen, kantonalen und kommunalen Urnengänge sowie die leeren persönlichen selbstklebenden Etiketten unentgeltlich. \*
+<sup>2</sup> Der Kanton liefert den Gemeinden die Übermittlungsumschläge, die Stimmkuverts und das Rücksendungsblatt für die eidgenössischen, kantonalen und kommunalen Urnengänge unentgeltlich. \*
 
 <sup>3</sup> Die Rücksendungsblätter werden vom Kanton vorbereitet und von den Gemeinden vervollständigt. Die Gemeinden dürfen die Rücksendungsblätter selber erstellen, wobei diese die Angaben gemäss Artikel 9 Absatz 1 zu enthalten haben.
 
@@ -234,6 +226,12 @@ CSW BO/Abl. 13/2008
 | 10.03.2021 | 05.05.2021 | Art. 19 Abs. 3 | geändert | RO/AGS 2021-057, 2021-058 |
 | 10.03.2021 | 05.05.2021 | Art. 20 Abs. 1, b) | geändert | RO/AGS 2021-057, 2021-058 |
 | 10.03.2021 | 05.05.2021 | Art. 22 Abs. 2 | geändert | RO/AGS 2021-057, 2021-058 |
+| 13.12.2023 | 01.02.2024 | Art. 6 Abs. 1, c) | geändert | RO/AGS 2024-007 |
+| 13.12.2023 | 01.02.2024 | Art. 9 Abs. 1 | geändert | RO/AGS 2024-007 |
+| 13.12.2023 | 01.02.2024 | Art. 9a | aufgehoben | RO/AGS 2024-007 |
+| 13.12.2023 | 01.02.2024 | Art. 13 Abs. 3 | geändert | RO/AGS 2024-007 |
+| 13.12.2023 | 01.02.2024 | Art. 20 Abs. 1, b) | geändert | RO/AGS 2024-007 |
+| 13.12.2023 | 01.02.2024 | Art. 22 Abs. 2 | geändert | RO/AGS 2024-007 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -242,16 +240,22 @@ CSW BO/Abl. 13/2008
 | Erlass | 12.03.2008 | 28.03.2008 | Erstfassung | BO/Abl. 13/2008 |
 | Art. 6 Abs. 1, a) | 10.03.2021 | 05.05.2021 | geändert | RO/AGS 2021-057, 2021-058 |
 | Art. 6 Abs. 1, b) | 10.03.2021 | 05.05.2021 | aufgehoben | RO/AGS 2021-057, 2021-058 |
+| Art. 6 Abs. 1, c) | 13.12.2023 | 01.02.2024 | geändert | RO/AGS 2024-007 |
 | Art. 7 Abs. 1 | 10.03.2021 | 05.05.2021 | geändert | RO/AGS 2021-057, 2021-058 |
 | Art. 8 Abs. 1, a) | 10.03.2021 | 05.05.2021 | geändert | RO/AGS 2021-057, 2021-058 |
 | Art. 8 Abs. 1, d) | 10.03.2021 | 05.05.2021 | geändert | RO/AGS 2021-057, 2021-058 |
 | Art. 9 Abs. 1 | 10.03.2021 | 05.05.2021 | geändert | RO/AGS 2021-057, 2021-058 |
+| Art. 9 Abs. 1 | 13.12.2023 | 01.02.2024 | geändert | RO/AGS 2024-007 |
 | Art. 9a | 10.03.2021 | 05.05.2021 | eingefügt | RO/AGS 2021-057, 2021-058 |
+| Art. 9a | 13.12.2023 | 01.02.2024 | aufgehoben | RO/AGS 2024-007 |
 | Art. 13 Abs. 3 | 10.03.2021 | 05.05.2021 | geändert | RO/AGS 2021-057, 2021-058 |
+| Art. 13 Abs. 3 | 13.12.2023 | 01.02.2024 | geändert | RO/AGS 2024-007 |
 | Art. 15 Abs. 1 | 10.03.2021 | 05.05.2021 | geändert | RO/AGS 2021-057, 2021-058 |
 | Art. 16 Abs. 2 | 10.03.2021 | 05.05.2021 | geändert | RO/AGS 2021-057, 2021-058 |
 | Art. 18 Abs. 2 | 10.03.2021 | 05.05.2021 | geändert | RO/AGS 2021-057, 2021-058 |
 | Art. 19 Abs. 3 | 10.03.2021 | 05.05.2021 | geändert | RO/AGS 2021-057, 2021-058 |
 | Art. 20 Abs. 1, b) | 10.03.2021 | 05.05.2021 | geändert | RO/AGS 2021-057, 2021-058 |
+| Art. 20 Abs. 1, b) | 13.12.2023 | 01.02.2024 | geändert | RO/AGS 2024-007 |
 | Art. 22 Abs. 2 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
 | Art. 22 Abs. 2 | 10.03.2021 | 05.05.2021 | geändert | RO/AGS 2021-057, 2021-058 |
+| Art. 22 Abs. 2 | 13.12.2023 | 01.02.2024 | geändert | RO/AGS 2024-007 |
