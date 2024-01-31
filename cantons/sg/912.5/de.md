@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "912.5"
 title: "Einführungsgesetz zur Bundesgesetzgebung über das Kindes- und Erwachsenenschutzrecht"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/912.5/versions/2498/show_as_json"
+version: "2024-02-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/912.5/versions/3587/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17113"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zur Bundesgesetzgebung über das Kindes- und Erwachsenensc
 
 (EG-KES)
 
-vom 24.04.2012 (Stand 01.01.2019)
+vom 24.04.2012 (Stand 01.02.2024)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -216,7 +216,11 @@ als Gesetz:[^2]
 
 <sup>2</sup> Die Verfahrenskosten werden in der Verfügung über die Hauptsache festgelegt.
 
-<sup>3</sup> Die Kosten für die Verfahrensvertretung des Kindes nach Art. 314a<sup>bis</sup> ZGB gelten als Verfahrenskosten.\*
+<sup>3</sup> Die Verfahrenskosten, insbesondere die Kosten für Gutachten oder Verfahrensvertretungen nach Art. 314a<sup>bis</sup> und 449a ZGB, werden der betroffenen Person auferlegt, es sei denn, besondere Umstände rechtfertigen eine andere Verlegung oder den Verzicht auf die Erhebung von Verfahrenskosten.\*
+
+<sup>4</sup> In Kindesschutzverfahren und insbesondere in Verfahren betreffend den persönlichen Verkehr, die elterliche Sorge oder den Unterhalt werden die Verfahrenskosten in der Regel von den Eltern getragen.\*
+
+<sup>5</sup> Keine Verfahrenskosten werden erhoben, wenn das zuständige Departement ein Gesuch um unentgeltliche Rechtspflege bewilligt. Nicht gedeckte Verfahrenskosten trägt die Trägerschaft der Kindes- und Erwachsenenschutzbehörde.\*
 
 ###### Art. 26 Mitteilung an andere Behörden und Stellen a) Grundsatz\*
 
@@ -359,6 +363,10 @@ als Gesetz:[^2]
 
 ###### Art. 55 [^35]
 
+###### Art. 55a\* Übergangsbestimmung des III. Nachtrags vom 23. Januar 2024
+
+<sup>1</sup> Für die im Zeitpunkt des Vollzugsbeginns des III. Nachtrags zu diesem Erlass bei einer Kindes- und Erwachsenenschutzbehörde hängigen Verfahren gilt das neue Recht.
+
 ###### Art. 56 Vollzugsbeginn
 
 <sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
@@ -402,11 +410,15 @@ nGS 47–149
 | Art. 23a | eingefügt | 2019-018 | 20.11.2018 | 01.01.2019 |
 | Art. 24, Abs. 1 | geändert | 2019-018 | 20.11.2018 | 01.01.2019 |
 | Art. 25, Abs. 3 | eingefügt | 2019-018 | 20.11.2018 | 01.01.2019 |
+| Art. 25, Abs. 3 | geändert | 2024-001 | 23.01.2024 | 01.02.2024 |
+| Art. 25, Abs. 4 | eingefügt | 2024-001 | 23.01.2024 | 01.02.2024 |
+| Art. 25, Abs. 5 | eingefügt | 2024-001 | 23.01.2024 | 01.02.2024 |
 | Art. 26 | Artikeltitel geändert | 2015-017 | 18.11.2014 | 01.01.2015 |
 | Art. 26a | eingefügt | 2015-017 | 18.11.2014 | 01.01.2015 |
 | Art. 38, Abs. 2 | geändert | 2019-018 | 20.11.2018 | 01.01.2019 |
 | Art. 38, Abs. 2, a) | eingefügt | 2019-018 | 20.11.2018 | 01.01.2019 |
 | Art. 38, Abs. 2, b) | eingefügt | 2019-018 | 20.11.2018 | 01.01.2019 |
+| Art. 55a | eingefügt | 2024-001 | 23.01.2024 | 01.02.2024 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -450,6 +462,10 @@ nGS 47–149
 | 20.11.2018 | 01.01.2019 | Art. 38, Abs. 2 | geändert | 2019-018 |
 | 20.11.2018 | 01.01.2019 | Art. 38, Abs. 2, a) | eingefügt | 2019-018 |
 | 20.11.2018 | 01.01.2019 | Art. 38, Abs. 2, b) | eingefügt | 2019-018 |
+| 23.01.2024 | 01.02.2024 | Art. 25, Abs. 3 | geändert | 2024-001 |
+| 23.01.2024 | 01.02.2024 | Art. 25, Abs. 4 | eingefügt | 2024-001 |
+| 23.01.2024 | 01.02.2024 | Art. 25, Abs. 5 | eingefügt | 2024-001 |
+| 23.01.2024 | 01.02.2024 | Art. 55a | eingefügt | 2024-001 |
 
 [^1]: ABl 2011, 2846 ff.
 [^2]: Abgekürzt EG-KES. Vom Kantonsrat erlassen am 21. Februar 2012; nach unbenützter Referendumsfrist rechtsgültig geworden am 24. April 2012; Art. 2 bis 4 in Vollzug ab 1. Juli 2012, übrige Bestimmungen in Vollzug ab 1. Januar 2013.
