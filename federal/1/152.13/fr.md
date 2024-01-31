@@ -4,8 +4,8 @@ sr: "152.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/209"
 title: "Règlement du 9 décembre 2010 sur l'archivage au Tribunal administratif fédéral"
 lang: "fr"
-version: "2011-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/209/20110501/fr/xml/fedlex-data-admin-ch-eli-cc-2011-209-20110501-fr-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/209/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2011-209-20240201-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Règlement<br>sur l’archivage au Tribunal administratif fédéral
 
-du 9 décembre 2010 (État le 1<sup>er</sup> mai 2011)
+du 9 décembre 2010 (État le 1<sup>er</sup> février 2024)
 
 Le Tribunal administratif fédéral,
 
@@ -129,7 +129,7 @@ La consultation des actes des procédures pendant le délai de protection peut n
 
 ###### Art. 12 Décision
 
-<sup>1</sup> Le secrétaire général statue sur la demande de consultation des archives. Il entend la cour concernée avant de prendre sa décision.
+<sup>1</sup> Le secrétaire général statue sur la demande de consultation des archives. En cas de doute, il entend au préalable le service anciennement responsable du document concerné.[^3]
 
 <sup>2</sup> Le refus ou la limitation du droit de consultation doivent être motivés. Sur demande, une décision sujette à recours est rendue.
 
@@ -145,13 +145,13 @@ La consultation des actes des procédures pendant le délai de protection peut n
 
 ###### Art. 14 Recours
 
-Les art. 82 à 89 de la loi du 17 juin 2005 sur le Tribunal fédéral[^3] s’appliquent aux voies de recours.
+Les art. 82 à 89 de la loi du 17 juin 2005 sur le Tribunal fédéral[^4] s’appliquent aux voies de recours.
 
 ###### Art. 15 Emoluments
 
 <sup>1</sup> Les prestations du Tribunal administratif fédéral permettant la consultation des archives sont gratuites pour autant qu’elles n’exigent pas un travail extraordinaire.
 
-<sup>2</sup> D’autres prestations, en particulier la reproduction de documents, sont facturées en fonction du temps consacré et du matériel utilisé. Le règlement du 21 février 2008 sur les émoluments administratifs du Tribunal administratif fédéral[^4] est applicable.
+<sup>2</sup> D’autres prestations, en particulier la reproduction de documents, sont facturées en fonction du temps consacré et du matériel utilisé. Le règlement du 21 février 2008 sur les émoluments administratifs du Tribunal administratif fédéral[^5] est applicable.
 
 ###### Art. 16 Entrée en vigueur
 
@@ -159,5 +159,6 @@ Le présent règlement entre en vigueur le 1<sup>er</sup> mai 2011.
 
 [^1]: RS 152.1
 [^2]: RS 173.320.1
-[^3]: RS 173.110
-[^4]: RS 173.320.3
+[^3]: Nouvelle teneur selon le ch. I de l’O du TAF du 12 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 11).
+[^4]: RS 173.110
+[^5]: RS 173.320.3

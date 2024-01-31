@@ -4,8 +4,8 @@ sr: "152.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/209"
 title: "Reglement vom 9. Dezember 2010 über die Archivierung beim Bundesverwaltungsgericht"
 lang: "de"
-version: "2011-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/209/20110501/de/xml/fedlex-data-admin-ch-eli-cc-2011-209-20110501-de-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/209/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2011-209-20240201-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Reglement<br>über die Archivierung beim Bundesverwaltungsgericht
 
-vom 9. Dezember 2010 (Stand am 1. Mai 2011)
+vom 9. Dezember 2010 (Stand am 1. Februar 2024)
 
 Das Bundesverwaltungsgericht,
 
@@ -129,7 +129,7 @@ Einsicht in die Prozessakten während der Schutzfrist kann insbesondere gewährt
 
 ###### Art. 12 Entscheid
 
-<sup>1</sup> Die Generalsekretärin oder der Generalsekretär entscheidet über Gesuche um Ein- sichtnahme in das Archivgut. Sie oder er hört vorher die zuständige Abteilung an.
+<sup>1</sup> Die Generalsekretärin oder der Generalsekretär entscheidet über Gesuche um Einsichtnahme in das Archivgut. Im Zweifelsfall hört sie oder er vorgängig die für das betreffende Dokument vormals zuständige Stelle an.[^3]
 
 <sup>2</sup> Die Verweigerung oder Einschränkung der Einsichtnahme ist zu begründen. Auf Verlangen ist eine anfechtbare Verfügung zu erlassen.
 
@@ -145,13 +145,13 @@ Einsicht in die Prozessakten während der Schutzfrist kann insbesondere gewährt
 
 ###### Art. 14 Beschwerde
 
-Die Beschwerdemöglichkeit richtet sich nach den Artikeln 82–89 des Bundesgerichtsgesetzes vom 17. Juni 2005[^3].
+Die Beschwerdemöglichkeit richtet sich nach den Artikeln 82–89 des Bundesgerichtsgesetzes vom 17. Juni 2005[^4].
 
 ###### Art. 15 Gebühren
 
 <sup>1</sup> Die Dienstleistungen des Bundesverwaltungsgerichts, welche die Einsichtnahme in das Archivgut betreffen, sind unentgeltlich, soweit sie keinen aussergewöhnlichen Aufwand erfordern.
 
-<sup>2</sup> Weitergehende Dienstleistungen und das Kopieren von Unterlagen werden nach Zeit- und Materialaufwand berechnet. Es gilt das Reglement vom 21. Februar 2008[^4] über die Verwaltungsgebühren des Bundesverwaltungsgerichts.
+<sup>2</sup> Weitergehende Dienstleistungen und das Kopieren von Unterlagen werden nach Zeit- und Materialaufwand berechnet. Es gilt das Reglement vom 21. Februar 2008[^5] über die Verwaltungsgebühren des Bundesverwaltungsgerichts.
 
 ###### Art. 16 Inkrafttreten
 
@@ -159,5 +159,6 @@ Dieses Reglement tritt am 1. Mai 2011 in Kraft.
 
 [^1]: SR 152.1
 [^2]: SR 173.320.1
-[^3]: SR 173.110
-[^4]: SR 173.320.3
+[^3]: Fassung gemäss Ziff. I der V des BVGer vom 12. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 11).
+[^4]: SR 173.110
+[^5]: SR 173.320.3

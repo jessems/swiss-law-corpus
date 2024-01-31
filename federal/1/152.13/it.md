@@ -4,8 +4,8 @@ sr: "152.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/209"
 title: "Regolamento del 9 dicembre 2010 del Tribunale amministrativo federale concernente l'archiviazione"
 lang: "it"
-version: "2011-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/209/20110501/it/xml/fedlex-data-admin-ch-eli-cc-2011-209-20110501-it-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/209/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2011-209-20240201-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Regolamento<br>del Tribunale amministrativo federale<br>concernente l’archiviazione
 
-del 9 dicembre 2010 (Stato 1° maggio 2011)
+del 9 dicembre 2010 (Stato 1° febbraio 2024)
 
 Il Tribunale amministrativo federale,
 
@@ -100,7 +100,7 @@ Per ogni processo sono archiviati i seguenti atti:
 
 <sup>2</sup> Il segretario generale tiene un elenco, accessibile al pubblico, dei documenti per i quali il termine di protezione è stato prorogato.
 
-###### Art. 9 Consultazione degli atti di un processo<br>durante il termine di protezione (art. 13 LAr)
+###### Art. 9 Consultazione degli atti di un processo durante il termine di protezione (art. 13 LAr)
 
 <sup>1</sup>
 
@@ -129,7 +129,7 @@ La consultazione degli atti di un processo durante il termine di protezione può
 
 ###### Art. 12 Decisione
 
-<sup>1</sup> Il segretario generale decide in merito alla domanda di consultazione degli archivi. Prima di decidere, consulta la Corte competente.
+<sup>1</sup> Il segretario generale decide in merito alla domanda di consultazione degli archivi. In caso di dubbi, consulta dapprima il servizio precedentemente responsabile del documento in questione.[^3]
 
 <sup>2</sup> Il rifiuto o la limitazione del diritto di consultazione necessita una motivazione. Su richiesta è pronunciata una decisione impugnabile.
 
@@ -145,13 +145,13 @@ La consultazione degli atti di un processo durante il termine di protezione può
 
 ###### Art. 14 Ricorso
 
-Le possibilità di ricorso sono disciplinate dagli articoli 82–89 della legge del 17 giugno 2005[^3] sul Tribunale federale.
+Le possibilità di ricorso sono disciplinate dagli articoli 82–89 della legge del 17 giugno 2005[^4] sul Tribunale federale.
 
 ###### Art. 15 Tasse
 
 <sup>1</sup> Le prestazioni di base fornite dal Tribunale amministrativo federale per permettere la consultazione degli archivi sono gratuite, sempre che non cagionino oneri straordinari.
 
-<sup>2</sup> I costi di prestazioni ulteriori, come pure della riproduzione di documenti, sono fatturati in base al dispendio di tempo e di materiale. Si applica il regolamento del 21 febbraio 2008[^4] sulle tasse amministrative del Tribunale amministrativo federale.
+<sup>2</sup> I costi di prestazioni ulteriori, come pure della riproduzione di documenti, sono fatturati in base al dispendio di tempo e di materiale. Si applica il regolamento del 21 febbraio 2008[^5] sulle tasse amministrative del Tribunale amministrativo federale.
 
 ###### Art. 16 Entrata in vigore
 
@@ -159,5 +159,6 @@ Il presente regolamento entra in vigore il 1° maggio 2011.
 
 [^1]: RS 152.1
 [^2]: RS 173.320.1
-[^3]: RS 173.110
-[^4]: RS 173.320.3
+[^3]: Nuovo testo giusta il n. I del R del TAF del 12 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 11).
+[^4]: RS 173.110
+[^5]: RS 173.320.3
