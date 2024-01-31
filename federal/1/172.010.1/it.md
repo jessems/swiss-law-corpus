@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20240101-it-xml-16.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20240201/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20240201-it-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Governo e dell’Amministrazione
 
 (OLOGA)
 
-del 25 novembre 1998 (Stato 1° gennaio 2024)
+del 25 novembre 1998 (Stato 1° febbraio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -610,7 +610,11 @@ I dipartimenti o i servizi da essi designati concludono con le loro unità ammin
 - a. gli obiettivi annui del Consiglio federale e dei dipartimenti secondo gli articoli 19 e 20;
 - b. altri importanti progetti, comprese le tappe e le scadenze;
 - c. gli obiettivi in materia di prestazioni e risultati dei gruppi di prestazioni, di regola corredati da parametri e valori di riferimento.
-- [tab] <sup>2</sup> Non è necessario concludere convenzioni sulle prestazioni con:
+
+<sup>2</sup>
+
+Non è necessario concludere convenzioni sulle prestazioni con:
+
 - a. la Cancelleria federale;
 - b. l’Incaricato federale della protezione dei dati e della trasparenza;
 - c. la Commissione federale delle case da gioco;
@@ -991,7 +995,7 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  | I. | Eidgenössisches Departement für auswärtige Angelegenheiten (EDA) Département fédéral des affaires étrangères (DFAE)<br>Dipartimento federale degli affari esteri (DFAE)<br>Departament federal d’affars exteriurs (DFAE) |  |  |
 |  |  | **1.** | **Unità amministrative dell’Amministrazione federale** centrale**:** |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-EDA) Secrétariat général (SG-DFAE) Segreteria generale (SG-DFAE) Secretariat general (SG-DFAE) |
-|  |  |  | 1.2 | Staatssekretariat EDA Secrétariat d’Etat du DFAE Segreteria di Stato del DFAE Secretariat da stadi dal DFAE |
+|  |  |  | 1.2 | Staatssekretariat EDA (STS-EDA) Secrétariat d’Etat du DFAE (SEE-DFAE) Segreteria di Stato del DFAE (SES-DFAE) Secretariat da stadi dal DFAE (SES-DFAE) |
 |  |  |  | 1.3 | *Abrogato* |
 |  |  |  | 1.4 | Direktion für Völkerrecht (DV) Direction du droit international public (DDIP) Direzione del diritto internazionale pubblico (DDIP) Direcziun da dretg internaziunal public (DDIP) |
 |  |  |  | 1.5 | Direktion für Entwicklung und Zusammenarbeit (DEZA) Direction du développement et de la coopération (DDC) Direzione dello sviluppo e della cooperazione (DSC) Direcziun da svilup e da cooperaziun (DSC) |
@@ -1173,7 +1177,7 @@ Allegato 2
 | Dipartimento competente | Commissione extraparlamentare |
 |---|---|
 | DFAE | Commissione consultiva per la cooperazione internazionale Commissione svizzera per l’UNESCO |
-| DFI | Commissione di sorveglianza della Collezione Oskar Reinhart <br>Am Römerholz a Winterthur Commissione federale dei medicamenti Commissione federale del design Commissione federale per la nutrizione Commissione federale del cinema Commissione federale della fondazione Gottfried Keller Commissione federale delle prestazioni generali e delle questioni fondamentali Commissione federale delle analisi, dei mezzi e degli apparecchi Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità Commissione federale della previdenza professionale Commissione federale per le questioni femminili Commissione federale per le vaccinazioni Commissione federale per l’infanzia e la gioventù Commissione federale per la preparazione alle pandemie[^112] Commissione federale per le questioni relative alle infezioni sessualmente trasmissibili Commissione federale contro il razzismo Commissione federale per le questioni familiari Commissione federale delle belle arti Commissione peritale per il fondo per la prevenzione del tabagismo Commissione di esperti per la promozione cinematografica Commissione della Biblioteca nazionale svizzera Commissione della statistica federale Commissione per la diffusione della formazione svizzera all’estero Commissione federale per gli affari riguardanti la Convenzione sulla protezione delle specie CITES Commissione per gli impianti di stabulazione Commissione federale per le questioni relative alle dipendenze e alla prevenzione delle malattie non trasmissibili |
+| DFI | Commissione di sorveglianza della Collezione Oskar Reinhart <br>Am Römerholz a Winterthur Commissione federale dei medicamenti Commissione federale del design Commissione federale per la nutrizione Commissione federale del cinema Commissione federale della fondazione Gottfried Keller Commissione federale delle prestazioni generali e delle questioni fondamentali Commissione federale delle analisi, dei mezzi e degli apparecchi Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità Commissione federale della previdenza professionale Commissione federale per le questioni femminili Commissione federale per le vaccinazioni Commissione federale per l’infanzia e la gioventù Commissione federale per la preparazione alle pandemie[^112] Commissione federale per le questioni relative alle infezioni sessualmente trasmissibili Commissione federale contro il razzismo Commissione federale per le questioni familiari Commissione federale delle belle arti Commissione peritale per il fondo per la prevenzione del tabagismo Commissione di esperti per la promozione cinematografica Commissione della Biblioteca nazionale svizzera[^113] Commissione della statistica federale Commissione per la diffusione della formazione svizzera all’estero Commissione federale per gli affari riguardanti la Convenzione sulla protezione delle specie CITES Commissione federale per le questioni relative alle dipendenze e alla prevenzione delle malattie non trasmissibili |
 | DFF | Commissione di conciliazione secondo la legge sulla parità dei sessi Organo consultivo per l’imposta sul valore aggiunto |
 | DFGP | Commissione federale della migrazione Commissione federale degli esperti del registro di commercio Commissione incaricata di esaminare le domande di sussidio per progetti sperimentali Commissione federale in materia di esecuzione e fallimento Commissione consultiva per le misure coercitive a scopo assistenziale e i collocamenti extrafamiliari prima del 1981 |
 | DEFR | Commissione consultiva per l’agricoltura Commissione federale tripartita inerente alle attività dell’OIL Commissione federale del lavoro Commissione federale della formazione professionale Commissione federale del consumo Commissione federale dell’abitazione Commissione federale di accreditamento Commissione federale di maturità professionale Ufficio federale di conciliazione per i conflitti collettivi di lavoro Commissione federale per le questioni spaziali Commissione federale delle borse per studenti stranieri Forum PMI Commissione per la politica economica Commissione degli appalti pubblici Confederazione-Cantoni Consiglio della ricerca agronomica Comitato nazionale svizzero per la FAO Commissione tripartita federale per le misure accompagnatorie alla libera circolazione delle persone Commissione federale per la consulenza al Punto di contatto nazionale per le Linee guida dell’OCSE destinate alle imprese multinazionali |
@@ -1299,7 +1303,7 @@ Allegato 3
 [^71]: Vedi ora la L del 13 dic. 2002 sul Parlamento (RS 171.10).
 [^72]: Vedi ora la L del 13 dic. 2002 sul Parlamento (RS 171.10).
 [^73]: Nuovo testo giusta l’art. 20 n. 3 dell’O GEVER del 3 apr. 2019, in vigore dal 1° gen. 2020 (RU 2019 1311).
-[^74]: RS 170.010.441
+[^74]: RS 172.010.441
 [^75]: Introdotta dall’all. n. 1 dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
 [^76]: Nuovo testo giusta il n. I 1 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
 [^77]: Introdotta dal n. III dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6747).
@@ -1316,7 +1320,7 @@ Allegato 3
 [^88]: RS 172.220.111.3
 [^89]: RS 172.021
 [^90]: RS 172.021
-[^91]: Introdotto dall’all. 2 n. II 14 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^91]: Nuovo testo giusta l’all. 2 n. II 14 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^92]: RS 235.1
 [^93]: Introdotto dal n. I dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
 [^94]: Introdotto dal n. I dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
@@ -1338,3 +1342,4 @@ Allegato 3
 [^110]: RU 2010 3175
 [^111]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° ago. 2021.
 [^112]: La designazione della commissione è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2024.
+[^113]: Questo commissione è stata sciolta alla fine del 2020.
