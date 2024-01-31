@@ -4,8 +4,8 @@ sr: "414.131.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/728"
 title: "Ordinanza del PF di Zurigo del 14 novembre 2017 sulle limitazioni dell'ammissione al ciclo di studi bachelor in medicina umana del PF di Zurigo (Ordinanza sulle limitazioni dell'ammissione al bachelor in medicina del PF di Zurigo)"
 lang: "it"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/728/20210601/it/xml/fedlex-data-admin-ch-eli-cc-2017-728-20210601-it-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/728/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2017-728-20240201-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza del PF di Zurigo <br>sulle limitazioni dell’ammissione al ciclo di s
 
 (Ordinanza sulle limitazioni dell’ammissione al bachelor in medicina del PF di Zurigo)
 
-del 14 novembre 2017 (Stato 1° giugno 2021)
+del 14 novembre 2017 (Stato 1° febbraio 2024)
 
 La Direzione del PF di Zurigo (Direzione),
 
-visto l’articolo 16*a* capoverso 5 della legge del 4 ottobre 1991[^1] sui PF; <br>vista la decisione del Consiglio dei PF del 7/8 dicembre 2016[^2] sulla limitazione dell’ammissione degli studenti al ciclo di studi bachelor in medicina umana del PF di Zurigo,
+visto l’articolo 16*a* capoversi 2 e 5 della legge del 4 ottobre 1991[^1] sui PF,[^2]
 
 ordina:
 
@@ -179,10 +179,12 @@ La Zulassungsbeschränkungsverordnung Medizin ETH Zürich del 1° novembre 2016[
 
 ###### Art. 21 Entrata in vigore e durata di validità
 
-La presente ordinanza entra in vigore il 1° gennaio 2018 con effetto sino al 31 gennaio 2024.
+<sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2018 con effetto sino al 31 gennaio 2024.
+
+<sup>2</sup> Con effetto dal 1° febbraio 2024, non è più limitata nel tempo.[^20]
 
 [^1]: RS 414.110
-[^2]: FF 2017 132
+[^2]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 12 ott. 2023, in vigore dal 1° feb. 2024 (RU 2023 612).
 [^3]: RS 414.131.52
 [^4]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 15 apr. 2021, in vigore dal 1° giu. 2021 (RU 2021 237).
 [^5]: RS 414.131.52
@@ -200,3 +202,4 @@ La presente ordinanza entra in vigore il 1° gennaio 2018 con effetto sino al 31
 [^17]: RS 414.131.52
 [^18]: Un elenco delle università con le quali il PF di Zurigo ha stipulato un accordo di rilevamento è pubblicato sul sito: www.hest.ethz.ch > Studium > Humanmedizin > Master.
 [^19]: Non è pubblicata nella RU.
+[^20]: Introdotto dal n. I dell’O della Direzione del PF di Zurigo del 12 ott. 2023, in vigore dal 1° feb. 2024 (RU 2023 612).

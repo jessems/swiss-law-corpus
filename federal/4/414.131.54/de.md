@@ -4,8 +4,8 @@ sr: "414.131.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/728"
 title: "Verordnung der ETH Zürich vom 14. November 2017 über die Zulassungsbeschränkungen für den Bachelor-Studiengang Humanmedizin an der ETH Zürich (Zulassungsbeschränkungsverordnung Medizin der ETH Zürich)"
 lang: "de"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/728/20210601/de/xml/fedlex-data-admin-ch-eli-cc-2017-728-20210601-de-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/728/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2017-728-20240201-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Verordnung der ETH Zürich<br>über die Zulassungsbeschränkungen für den Bache
 
 (Zulassungsbeschränkungsverordnung Medizin der ETH Zürich)
 
-vom 14. November 2017 (Stand am 1. Juni 2021)
+vom 14. November 2017 (Stand am 1. Februar 2024)
 
 Die Schulleitung der ETH Zürich (Schulleitung),
 
-gestützt auf Artikel 16*a* Absatz 5 des ETH-Gesetzes vom 4. Oktober 1991[^1] <br>und auf den Beschluss des ETH-Rates vom 7./8. Dezember 2016[^2] über die Beschränkung der Zulassung Studierender für das Bachelor-Studium Humanmedizin an der ETH Zürich,
+gestützt auf Artikel 16*a* Absätze 2 und 5 des ETH-Gesetzes vom 4. Oktober 1991[^1],[^2]
 
 verordnet:
 
@@ -56,7 +56,8 @@ Studienanwärterinnen und -anwärter mit ausländischer Staatsangehörigkeit kö
 - f. Kinder, ungeachtet ihrer Staatsangehörigkeit, von Staatsangehörigen eines Mitgliedstaates der Europäischen Union, von Island, Norwegen oder des Fürstentums Liechtenstein, wenn sie in der Schweiz eine Aufenthaltsbewilligung mit dem Vermerk «Familiennachzug» als Familienmitglied einer Bürgerin oder eines Bürgers der EU/EFTA besitzen;
 - g. Kinder, deren Eltern in der Schweiz Diplomatenstatus geniessen und die eine Legitimationskarte des Eidgenössischen Departements für auswärtige Angelegenheiten des Typs «B», «C» oder «D blau» besitzen;
 - h. Flüchtlinge, die von der Schweiz anerkannt sind.
-- [tab] <sup>2</sup> Die Dokumente nach Absatz 1, die den rechtlichen Status für die Zugangsberechtigung zum Medizinstudium belegen, müssen spätestens bis zum letzten Tag der Anmeldefrist für das Medizinstudium (Art. 6 Abs. 1) vorgelegt werden. Gegebenenfalls müssen auch die Mindestdauern nach Absatz 1 Buchstabe c, d oder e bis zu diesem Datum erfüllt sein.
+
+<sup>2</sup> Die Dokumente nach Absatz 1, die den rechtlichen Status für die Zugangsberechtigung zum Medizinstudium belegen, müssen spätestens bis zum letzten Tag der Anmeldefrist für das Medizinstudium (Art. 6 Abs. 1) vorgelegt werden. Gegebenenfalls müssen auch die Mindestdauern nach Absatz 1 Buchstabe c, d oder e bis zu diesem Datum erfüllt sein.
 
 ###### Art. 3 Erforderliche Vorbildungsausweise
 
@@ -178,10 +179,12 @@ Die Zulassungsbeschränkungsverordnung Medizin ETH Zürich vom 1. November 2016[
 
 ###### Art. 21 Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 1. Januar 2018 in Kraft und gilt bis zum 31. Januar 2024.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2018 in Kraft und gilt bis zum 31. Januar 2024.
+
+<sup>2</sup> Sie gilt ab dem 1. Februar 2024 unbefristet.[^20]
 
 [^1]: SR 414.110
-[^2]: BBl 2017 138
+[^2]: Fasssung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 12. Okt. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 612).
 [^3]: SR 414.131.52
 [^4]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 15. April 2021, in Kraft seit 1. Juni 2021 (AS 2021 237).
 [^5]: SR 414.131.52
@@ -199,3 +202,4 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft und gilt bis zum 31. Januar 20
 [^17]: SR 414.131.52
 [^18]: Eine Liste der Universitäten, mit denen die ETH Zürich solche Übernahmevereinbarungen abgeschlossen hat, ist zu finden unter www.hest.ethz.ch > Studium > Humanmedizin > Master.
 [^19]: Nicht in der AS publiziert.
+[^20]: Eingefügt durch Ziff. I der V der Schulleitung der ETH Zürich vom 12. Okt. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 612).
