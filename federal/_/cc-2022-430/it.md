@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/430"
 title: "Ordinanza del 27 luglio 2022 concernente la restrizione d’uso di alteplase"
 lang: "it"
-version: "2022-07-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/430/20220729/it/xml/fedlex-data-admin-ch-eli-cc-2022-430-20220729-it-xml-3.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/430/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2022-430-20240201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza<br>concernente la restrizione d’uso di alteplase
 
-del 27 luglio 2022 (Stato 29 luglio 2022)
+del 27 luglio 2022 (Stato 1° febbraio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -48,5 +48,8 @@ Il principio attivo di cui all’articolo 1 può essere utilizzato unicamente ne
 
 <sup>2</sup> Ha effetto fino al 31 gennaio 2024.
 
+<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 31 gennaio 2025.[^3]
+
 [^1]: RS 531
 [^2]: Il codice ATC (Anatomical Therapeutic Chemical Classification System) può essere consultato in inglese (versione ufficiale) sul sito del Collaborating Centre for Drug Statistics Methodology dell’OMS all’indirizzo seguente: www.whocc.no > ATC/DDD Index.
+[^3]: Introdotto dal n. I dell’O del 15 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 3).
