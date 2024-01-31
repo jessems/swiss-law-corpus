@@ -3,18 +3,17 @@ jurisdiction: "TI"
 number: "165.100"
 title: "Legge sulla procedura amministrativa"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211306/it"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/235106/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21104"
 format: "pdf"
 ---
 
 165.100
-
 Legge
 sulla procedura amministrativa
 (LPAmm)
-(del 24 settembre 2013)
+del 24 settembre 2013 (stato 1° febbraio 2024)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 –
@@ -69,11 +68,10 @@ cantonale o federale, e ne dà comunicazione all’istante o ricorrente.
 2I termini si ritengono rispettati se lo furono con le insinuazioni all’autorità incompetente.
 3Se la competenza è dubbia oppure se più autorità cantonali e federali sono adite
 contemporaneamente, prima di decidere sulla competenza si procede ad uno scambio di opinioni.
-
+d) conflitti
 1
 
 165.100
-d) conflitti
 1I conflitti di competenza fra il Consiglio di Stato e il Tribunale cantonale amministrativo
 Art. 7
 sono decisi dal Gran Consiglio.
@@ -82,6 +80,7 @@ di enti pubblici analoghi, dal Consiglio di Stato.
 3Quelli fra autorità amministrative cantonali e autorità di istituti cantonali autonomi o di organismi
 incaricati di compiti di diritto pubblico, dal Tribunale cantonale amministrativo.
 4Quelli fra autorità giudiziarie civili o penali e autorità amministrative, dal Tribunale di appello.
+
 Pretese di risarcimento
 Art. 8
 Pretese di risarcimento di privati contro il Cantone, i Comuni o altri enti di diritto pubblico,
@@ -129,9 +128,10 @@ decorre a partire dal giorno successivo.
 2Il termine fissato a mesi o ad anni scade nel giorno corrispondente per il numero a quello da cui
 comincia a decorrere. Mancando tale giorno nell’ultimo mese, il termine scade l’ultimo giorno di detto
 mese.
-
-Cpv. non ancora in vigore - BU 2013, 453.
-Cpv. non ancora in vigore - BU 2013, 453.
+3Se l’ultimo giorno del termine scade in sabato, in domenica o in un giorno ufficialmente riconosciuto
+come festivo, la scadenza del termine è protratta al prossimo giorno feriale.
+Cpv. in vigore dal 1.2.2024 - BU 2013, 453 e BU 2024, 1.
+Cpv. in vigore dal 1.2.2024 - BU 2013, 453 e BU 2024, 1.
 3 Cpv. in vigore dal 1.1.2022 - BU 2013, 453 e BU 2021, 342.
 1
 2
@@ -139,15 +139,12 @@ Cpv. non ancora in vigore - BU 2013, 453.
 2
 
 165.100
-3Se l’ultimo giorno del termine scade in sabato, in domenica o in un giorno ufficialmente riconosciuto
-
-come festivo, la scadenza del termine è protratta al prossimo giorno feriale.
 4Quando la comunicazione di un atto si fa per posta, il termine si reputa osservato se la consegna
-
 alla posta è fatta prima della mezzanotte del giorno della scadenza.
 5Il termine per il pagamento di un anticipo è osservato se l’importo dovuto è versato
 tempestivamente alla posta svizzera, o addebitato a un conto postale o bancario in Svizzera, in
 favore dell’autorità.
+
 b) perentorietà e proroga
 1I termini stabiliti dalla legge sono perentori.
 Art. 14
@@ -200,14 +197,14 @@ in violazione dell’articolo 11 capoverso 3, non abbia designato un recapito in
 c) in una causa con più di venti parti;
 d) in una causa nella quale le parti non possono essere determinate tutte senza oneri
 particolarmente eccessivi.
+2La notificazione è considerata avvenuta il giorno della pubblicazione.
+
 4
 
 Art. in vigore dal 1.1.2022 - BU 2013, 453 e BU 2021, 342.
 3
 
 165.100
-2La notificazione è considerata avvenuta il giorno della pubblicazione.
-
 d) notificazione difettosa
 Art. 20
 Una notificazione difettosa non può cagionare alle parti alcun pregiudizio.
@@ -268,11 +265,10 @@ secondo la legge federale del 23 giugno 2000 sugli avvocati.
 3L’autorità può dichiarare inammissibili le domande formulate nei procedimenti menzionati alle
 lettere a) e b) del primo capoverso, qualora le parti neghino la cooperazione necessaria e
 ragionevolmente esigibile.
+c) assunzione delle prove
 4
 
 165.100
-
-c) assunzione delle prove
 1L’autorità può affidare l’assunzione delle prove ad uno dei suoi membri, ad un suo
 Art. 27
 dipendente o anche ad una persona ad essa estranea espressamente incaricata.
@@ -282,6 +278,7 @@ necessari a loro tutela.
 3Se la prova dev’essere assunta fuori Cantone, si procede per rogatoria. Eccezionalmente, l’autorità
 può trasferirsi in un Cantone per esperire una prova o per assistervi, in quanto ciò sia compatibile
 con le leggi di quel Cantone. In questi casi, la prova può essere assunta in assenza delle parti.
+
 d) mezzi di prova
 1L’autorità si serve, se necessario, dei seguenti mezzi di prova:
 Art. 28
@@ -331,14 +328,14 @@ b) modalità
 Art. 35
 2L’autorità sente le parti prima di adottare una decisione.
 3Essa non è tenuta a sentirle, prima di prendere, in particolare:
+a) una decisione incidentale o pregiudiziale non impugnabile con ricorso a titolo indipendente;
+b) una decisione impugnabile mediante opposizione o reclamo;
 5
 
-Cpv. non ancora in vigore - BU 2013, 453.
+Cpv. in vigore dal 1.2.2024 - BU 2013, 453 e BU 2024, 1.
 5
 
 165.100
-a) una decisione incidentale o pregiudiziale non impugnabile con ricorso a titolo indipendente;
-b) una decisione impugnabile mediante opposizione o reclamo;
 c) una decisione interamente conforme alle domande delle parti;
 d) una misura d’esecuzione.
 4L’autorità non sente le parti prima di adottare una decisione se, in un procedimento di prima istanza,
@@ -397,11 +394,11 @@ a) a titolo universale
 Art. 43
 In caso di decesso di una parte o in un altro caso di successione a titolo universale, il
 successore subentra alla parte nel procedimento.
+b) a titolo particolare
 
 6
 
 165.100
-b) a titolo particolare
 1Se l’oggetto della causa è alienato durante il procedimento, l’acquirente può subentrare
 Art. 44
 nel procedimento al posto dell’alienante.
@@ -409,6 +406,7 @@ nel procedimento al posto dell’alienante.
 solidalmente per le spese già maturate.
 3Se non vi è alienazione dell’oggetto di causa, la sostituzione di parte può avvenire solo con il
 consenso della controparte.
+
 Chiamata in causa
 1L’autorità giudicante può ordinare d’ufficio o su istanza di parte la chiamata in causa di
 Art. 45
@@ -462,17 +460,15 @@ a) motivi
 Art. 50
 Le persone a cui spetti di prendere o di preparare una decisione devono ricusarsi:
 a) se hanno un interesse personale nella causa o in altra vertenza su identica questione di diritto;
-
+b) se hanno partecipato alla medesima causa in altra veste, segnatamente come membri di
+un’autorità, patrocinatore di una parte, perito, testimone o mediatore;
 7
 
 165.100
-b)
 c)
 d)
 e)
 
-se hanno partecipato alla medesima causa in altra veste, segnatamente come membri di
-un’autorità, patrocinatore di una parte, perito, testimone o mediatore;
 se sono o sono stati coniugi o partner registrati di una parte, del suo patrocinatore o di una
 persona che ha partecipato alla medesima causa come membro dell’autorità inferiore oppure
 se convivono di fatto con uno di loro;
@@ -532,18 +528,16 @@ provvedimento impugnato.
 a) trattandosi di pagamento di una somma di denaro o di prestazione di garanzie, nelle forme della
 legge federale sulla esecuzione e sul fallimento dell’11 aprile 1889;
 b) mediante esecuzione d’ufficio a spese dell’obbligato;
-
+c) mediante coercizione diretta nei confronti dell’obbligato; a tale scopo può essere chiesto
+l’intervento della polizia comunale e, in via sussidiaria, della polizia cantonale.
+4Restano riservate le sanzioni del Codice penale per disobbedienza a decisione dell’autorità.
 8
 
 165.100
-c)
-
-mediante coercizione diretta nei confronti dell’obbligato; a tale scopo può essere chiesto
-l’intervento della polizia comunale e, in via sussidiaria, della polizia cantonale.
-4Restano riservate le sanzioni del Codice penale per disobbedienza a decisione dell’autorità.
 5L’esecuzione d’ufficio e l’impiego della forza devono essere preceduti, salvo casi urgenti, da una
 diffida inappellabile ad adempiere entro breve termine.
 6La decisione di esecuzione è impugnabile con i rimedi ordinari di diritto.
+
 Revisione
 a) motivi
 Art. 57
@@ -598,15 +592,16 @@ Domanda di accertamento
 1La domanda intesa ad accertare l’esistenza, l’inesistenza o l’estensione di diritti od
 Art. 63
 obblighi può essere proposta all’autorità di prima istanza competente nel merito da chi giustifichi un
+interesse degno di protezione. In particolare, l’istanza può concernere l’accertamento della nullità di
+un atto amministrativo.
+2La decisione di accertamento è impugnabile con i rimedi ordinari di diritto.
 
 9
 
 165.100
-interesse degno di protezione. In particolare, l’istanza può concernere l’accertamento della nullità di
-un atto amministrativo.
-2La decisione di accertamento è impugnabile con i rimedi ordinari di diritto.
 3Nessun pregiudizio può derivare alla parte che abbia agito fondandosi legittimamente su una
 decisione di accertamento.
+
 Decisione per atti materiali
 1Chiunque ha un interesse degno di protezione può esigere che l’autorità competente
 Art. 64
@@ -661,14 +656,13 @@ b) l’accertamento inesatto o incompleto dei fatti giuridicamente rilevanti;
 c) l’inadeguatezza.
 2La censura di inadeguatezza è ammissibile davanti al Tribunale cantonale amministrativo nei casi
 previsti dalla legge.
-
-10
-
-165.100
 Contenuto e forma del ricorso
 1Il ricorso, in tante copie quante sono le parti, più una per l’autorità di ricorso, deve
 Art. 70
 contenere le conclusioni, i motivi, l’indicazione dei mezzi di prova richiesti e la firma del ricorrente o
+10
+
+165.100
 del suo patrocinatore. Devono essere allegati la decisione impugnata e i documenti indicati come
 mezzi di prova, se sono in possesso del ricorrente.
 2Il ricorso può addurre fatti nuovi e proporre nuovi mezzi di prova. Non sono ammesse nuove
@@ -726,12 +720,13 @@ Art. 77
 In caso di assunzione di prove, deve essere data alle parti facoltà di discussione verbale
 o scritta.
 Udienza d’istruzione
-11
-
-165.100
 Art. 78
 In ogni stadio del procedimento, l’autorità di ricorso può convocare le parti ad un’udienza
 d’istruzione e ordinare un dibattimento.
+
+11
+
+165.100
 Pubblicazione delle decisioni
 1Le autorità di ricorso procedono alla pubblicazione delle loro decisioni cresciute in
 Art. 79
@@ -788,14 +783,12 @@ merito, ha accertato la fattispecie in modo incompleto o ha violato norme essenz
 3I motivi della sentenza di rinvio devono essere posti a fondamento della nuova decisione.
 4Il Tribunale cantonale amministrativo può modificare la decisione impugnata a vantaggio o a
 pregiudizio di una parte.
-
+5Se il Tribunale cantonale amministrativo intende modificare la decisione impugnata a pregiudizio
+di una parte, deve informarla della sua intenzione e darle la possibilità di esprimersi.
+Esecutività
 12
 
 165.100
-5Se il Tribunale cantonale amministrativo intende modificare la decisione impugnata a pregiudizio
-
-di una parte, deve informarla della sua intenzione e darle la possibilità di esprimersi.
-Esecutività
 Art. 87
 
 Le decisioni del Tribunale cantonale amministrativo sono immediatamente esecutive.
@@ -852,22 +845,22 @@ Risposta
 Art. 94
 Al convenuto viene assegnato un congruo termine per la risposta, la quale deve essere
 stesa nella forma prevista dall’articolo 222 CPC.
+Replica e duplica
+1La risposta viene notificata all’attore, che può presentare un allegato di replica entro un
+Art. 95
+termine di 15 giorni.
 6
 
 Cpv. modificato dalla L 24.6.2020; in vigore dal 1.1.2021 - BU 2020, 319.
 13
 
 165.100
-
-Replica e duplica
-1La risposta viene notificata all’attore, che può presentare un allegato di replica entro un
-Art. 95
-termine di 15 giorni.
 2In questo caso, la replica viene notificata al convenuto, che può presentare un allegato di duplica
 entro un termine di 15 giorni.
 3In casi eccezionali e per giustificati motivi, il Tribunale cantonale amministrativo può prorogare i
 termini di cui ai capoversi 1 e 2 o fissare un termine superiore a 15 giorni.
 4Il Tribunale cantonale amministrativo può ordinare eccezionalmente un ulteriore scambio di scritti.
+
 Udienza d’istruzione
 Art. 96
 In ogni stadio del procedimento, il Tribunale cantonale amministrativo può convocare le
@@ -915,13 +908,12 @@ c) hanno un interesse degno di protezione all’annullamento o alla modificazion
 Termine di ricorso
 Art. 102 1Il ricorso dev’essere presentato per iscritto entro 30 giorni dall’intimazione e, in assenza
 di questa, dalla conoscenza della decisione impugnata.
+2Sono riservati i termini previsti da leggi speciali.
+3Il ricorso per ritardata o denegata giustizia può essere interposto in ogni momento.
+Motivi di ricorso
 14
 
 165.100
-2Sono riservati i termini previsti da leggi speciali.
-3Il ricorso per ritardata o denegata giustizia può essere interposto in ogni momento.
-
-Motivi di ricorso
 Art. 103 Il ricorrente può far valere:
 a) la violazione del diritto, compreso l’eccesso o l’abuso del potere di apprezzamento;
 b) l’accertamento inesatto o incompleto dei fatti giuridicamente rilevanti;
@@ -972,13 +964,12 @@ Decisione
 Art. 110 1La decisione del Gran Consiglio è intimata a cura dei servizi del Gran Consiglio ed è
 accompagnata dal rapporto o dai rapporti commissionali. Il dispositivo della decisione è pubblicato
 nel Foglio ufficiale.
+2I servizi del Gran Consiglio, a richiesta delle parti, comunicano in seguito il verbale della seduta del
+Gran Consiglio.
+Impugnabilità della decisione
 15
 
 165.100
-2I servizi del Gran Consiglio, a richiesta delle parti, comunicano in seguito il verbale della seduta del
-Gran Consiglio.
-
-Impugnabilità della decisione
 Art. 111 Contro la decisione del Gran Consiglio è dato ricorso al Tribunale cantonale
 amministrativo nei casi previsti dalla legge.
 TITOLO VII
