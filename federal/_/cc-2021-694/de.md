@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/694"
 title: "Verordnung des BLV vom 8. November 2021 über den Tierschutz beim Schlachten (VTSchS)"
 short: "VTSchS"
 lang: "de"
-version: "2022-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/694/20220207/de/xml/fedlex-data-admin-ch-eli-cc-2021-694-20220207-de-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/694/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2021-694-20240201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des BLV<br>über den Tierschutz beim Schlachten
 
 (VTSchS)
 
-vom 8. November 2021 (Stand am 7. Februar 2022)
+vom 8. November 2021 (Stand am 1. Februar 2024)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -36,7 +36,7 @@ Sie gilt in und ausserhalb von Schlachtbetrieben für die Schlachtung von:
 - a. Schlachtvieh nach Artikel 3 Buchstabe b der Verordnung vom 16. Dezember 2016[^2] über das Schlachten und die Fleischkontrolle (VSFK);
 - b. Hausgeflügel nach Artikel 3 Buchstabe c VSFK;
 - c. Hauskaninchen;
-- d. Laufvögeln;
+- d.[^3] Laufvögeln nach Artikel 3 Buchstabe d VSFK;
 - e. Gehegewild nach Artikel 3 Buchstabe e VSFK;
 - f. Fischen und Panzerkrebsen in Aquakultur-, Handels- und Gastronomiebetrieben.
 
@@ -289,7 +289,7 @@ Betriebe müssen die Überprüfung des Betäubungserfolges nach Artikel 6, die �
 
 ###### Art. 29 Aufhebung eines anderen Erlasses
 
-Die Verordnung des BLV vom 12. August 2010<sup>[^3]</sup> über den Tierschutz beim Schlachten wird aufgehoben.
+Die Verordnung des BLV vom 12. August 2010<sup>[^4]</sup> über den Tierschutz beim Schlachten wird aufgehoben.
 
 ###### Art. 30 Übergangsbestimmungen
 
@@ -462,7 +462,7 @@ Anhang 3
 
 ## 2 Kopfschlagbetäubung von Hausgeflügel
 
-- 2.1 Die Kopfschlagbetäubung von Hausgeflügel ist in Grossbetrieben nach Artikel 3 Buchstabe l VSFK<sup>[^4]</sup> nur als Ersatzverfahren bei Ausfall einer anderen bewilligten Methode und zur Nachbetäubung zugelassen.
+- 2.1 Die Kopfschlagbetäubung von Hausgeflügel ist in Grossbetrieben nach Artikel 3 Buchstabe l VSFK<sup>[^5]</sup> nur als Ersatzverfahren bei Ausfall einer anderen bewilligten Methode und zur Nachbetäubung zugelassen.
 - 2.2 Die Kopfschlagbetäubung darf nur bei Tieren mit einem Lebendgewicht von höchstens 5 kg durchgeführt werden.
 - 2.3 Eine Person darf pro Tag höchstens 70 Tiere durch Kopfschlag betäuben.
 - 2.4 Die Betäubung muss mit einem harten, stumpfen und schweren Gegenstand durch einen ausreichend kräftigen, gezielten Schlag auf den Hinterkopf erfolgen. Es muss eine schwerwiegende Schädigung des Gehirns hervorgerufen werden.
@@ -867,7 +867,7 @@ Gasbetäubungsanlagen für Hühner und Truthühner müssen folgende Anforderunge
 - 2.5 Für die Festlegung der geeigneten Gasmischung und Gaskonzentration sowie der Verweildauer im Gas muss eine erfolgreiche Betäubung bei mindestens 1000 Tieren im Normalbetrieb belegt werden.
 - 2.6
   Für die Festlegung des Zeitintervalls zwischen Betäubung und Entblutung muss eine erfolgreiche Betäubung belegt werden:
-  - a. bei mindestens 10 000 Tieren in Grossbetrieben nach Artikel 3 Buchstabe l VSFK[^5];
+  - a. bei mindestens 10 000 Tieren in Grossbetrieben nach Artikel 3 Buchstabe l VSFK[^6];
   - b. bei mindestens 1000 Tieren in Schlachtbetrieben mit geringer Kapazität nach Artikel 3 Buchstabe m VSFK.
 - 2.7 Änderungen an den technischen Einstellungen der Anlage dürfen nur von der dafür qualifizierten Person vorgenommen werden; sie sind zu dokumentieren.
 
@@ -908,6 +908,7 @@ Gasbetäubungsanlagen für Hühner und Truthühner müssen folgende Anforderunge
 
 [^1]: SR 455.1
 [^2]: SR 817.190
-[^3]: [AS 2010 4245, 4957; 2011 4489; 2018 637 Ziff. II]
-[^4]: SR 817.190
+[^3]: Fassung gemäss Ziff. I der V des BLV vom 8. Dez 2023, in Kraft seit 1. Febr. 2024 (AS 2023 824).
+[^4]: [AS 2010 4245, 4957; 2011 4489; 2018 637 Ziff. II]
 [^5]: SR 817.190
+[^6]: SR 817.190
