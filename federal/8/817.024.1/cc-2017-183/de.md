@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/183"
 title: "Verordnung des EDI vom 16. Dezember 2016 über die Hygiene beim Umgang mit Lebensmitteln (Hygieneverordnung EDI, HyV)"
 short: "HyV"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/183/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2017-183-20200701-de-xml-5.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/183/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2017-183-20240201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über die Hygiene beim Umgang mit Lebensmitteln
 
 (Hygieneverordnung EDI, HyV)
 
-vom 16. Dezember 2016 (Stand am 1. Juli 2020)
+vom 16. Dezember 2016 (Stand am 1. Februar 2024)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -195,6 +195,8 @@ Insbesondere müssen erforderlichenfalls folgende Anforderungen erfüllt sein:
 
 <sup>7</sup> Transportbehälter, die zur Beförderung von Lebensmitteln verwendet werden, die auf einer bestimmten Temperatur gehalten werden müssen, müssen so beschaffen sein, dass die Lebensmittel auf der geeigneten Temperatur gehalten werden können und dass eine Überwachung der Transporttemperatur möglich ist.
 
+<sup>8</sup> Ausrüstungen und Transportbehälter, die zur Beförderung oder Lagerung eines der in Anhang 6 der Verordnung des EDI vom 16. Dezember 2016[^7] betreffend die Information über Lebensmittel (LIV) genannten Stoffe oder Erzeugnisse, die Allergien oder andere unerwünschte Reaktionen auslösen, verwendet werden, dürfen nicht für die Beförderung oder Lagerung von Lebensmitteln verwendet werden, die diesen Stoff oder dieses Erzeugnis nicht enthalten, es sei denn, die Ausrüstungen und Transportbehälter wurden gereinigt und es wurde zumindest überprüft, dass sie keine sichtbaren Reste dieses Stoffes oder Erzeugnisses enthalten.[^8]
+
 ###### Art. 13 Ausrüstungen
 
 <sup>1</sup>
@@ -236,7 +238,7 @@ Ausgenommen sind:
 
 ###### Art. 16 Wasserversorgung
 
-<sup>1</sup> In Lebensmittelbetrieben muss in ausreichender Menge Trinkwasser nach der Verordnung des EDI vom 16. Dezember 2016[^7] über Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen zur Verfügung stehen.
+<sup>1</sup> In Lebensmittelbetrieben muss in ausreichender Menge Trinkwasser nach der Verordnung des EDI vom 16. Dezember 2016[^9] über Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen zur Verfügung stehen.
 
 <sup>2</sup> Trinkwasser ist immer dann zu verwenden, wenn gewährleistet sein muss, dass Lebensmittel nicht kontaminiert werden.
 
@@ -324,7 +326,12 @@ Die verantwortliche Person regelt den Zutritt betriebsfremder Personen, namentli
 
 <sup>3</sup> Tiefgefrorene Lebensmittel müssen bei –18 °C oder kälter gehalten werden. Die Kühlkette darf nicht unterbrochen werden. Die Lagertemperatur darf während des Transportes und beim Abtauen der Tiefkühlgeräte im Detailhandel kurzfristig erhöht werden. Die Produkttemperatur darf in den Randschichten –15 °C jedoch nicht übersteigen.
 
-<sup>4</sup> Tiefgefrorene Lebensmittel müssen vorverpackt sein. Ausgenommen sind Roh- oder Zwischenprodukte, die zur industriellen oder gewerblichen Verarbeitung bestimmt sind.
+<sup>4</sup>
+
+Tiefgefrorene Lebensmittel müssen vorverpackt sein. Ausgenommen sind:
+
+- a. Roh- oder Zwischenprodukte, die zur industriellen oder gewerblichen Verarbeitung bestimmt sind;
+- b. tiefgefrorene Lebensmittel im Einzelhandel zur direkten Abgabe an die Konsumentinnen und Konsumenten.[^10]
 
 <sup>5</sup> Tiefgefrorene Lebensmittel sind so aufzutauen, dass das Risiko der Entwicklung pathogener Mikroorganismen oder die Bildung von Toxinen in den Lebensmitteln auf ein Mindestmass beschränkt wird. Sie müssen bei einer Temperatur auftauen, die kein Gesundheitsrisiko birgt. Sofern Tauflüssigkeit ein Gesundheitsrisiko darstellt, muss diese abfliessen können. Aufgetaute Lebensmittel müssen so bearbeitet werden, dass das Risiko der Entwicklung pathogener Mikroorganismen oder der Bildung von Toxinen auf ein Mindestmass beschränkt wird.
 
@@ -369,6 +376,29 @@ Für alle Lebensmittel, die in hermetisch verschlossenen Behältnissen an Konsum
 
 <sup>3</sup> Das Kühl- und das Warmhalten von Lebensmitteln und Speisen müssen mit geeigneten Temperaturmessgeräten sowie Kühl-, Tiefgefrier- oder Warmhalteeinrichtungen jederzeit gesichert sein und im Rahmen der Selbstkontrolle kontrolliert werden.
 
+# 4a. Kapitel:[^11] Umverteilung von Lebensmitteln
+
+###### Art. 27a
+
+<sup>1</sup>
+
+Lebensmittelbetriebe, die Lebensmittel umverteilen, müssen routinemässig überprüfen, ob die unter ihre Verantwortung fallenden Lebensmittel nicht gesundheitsschädlich und ob sie nach Artikel 7 Absatz 2 des Lebensmittelgesetzes vom 20. Juni 2014[^12] für den Verzehr durch den Menschen geeignet sind. Fällt die Überprüfung zufriedenstellend aus, so können die Lebensmittelbetriebe die Lebensmittel im Einklang mit Absatz 2 umverteilen:
+
+- a. im Fall von Lebensmitteln, für die gemäss Artikel 13 Absatz 2 LIV[^13] ein Verbrauchsdatum gilt, vor Ablauf dieses Datums;
+- b. im Fall von Lebensmitteln, für die gemäss Artikel 13 Absatz 1 LIV ein Mindesthaltbarkeitsdatum gilt, bis zu und nach diesem Datum; oder
+- c. im Fall von Lebensmitteln, für die gemäss Anhang 8 Ziffer 1.4 LIV kein Mindesthaltbarkeitsdatum vorgeschrieben ist, zu jedem beliebigen Zeitpunkt.
+
+<sup>2</sup>
+
+Lebensmittelbetriebe, die mit den unter Absatz 1 genannten Lebensmittel umgehen, bewerten, ob die Lebensmittel nicht gesundheitsschädlich und für den Verzehr durch den Menschen geeignet sind, wobei sie mindestens folgende Punkte berücksichtigen:
+
+- a. das Mindesthaltbarkeitsdatum oder das Verbrauchsdatum, wobei gewährleistet sein muss, dass die verbleibende Haltbarkeitsdauer ausreicht, um eine sichere Umverteilung und Verwendung durch die Endverbraucherin oder den Endverbraucher zu ermöglichen;
+- b. gegebenenfalls die Unversehrtheit der Verpackung;
+- c. die ordnungsgemässen Lager- und Beförderungsbedingungen, einschliesslich der geltenden Temperaturanforderungen;
+- d. gegebenenfalls das Datum des Einfrierens nach Anhang 8 Ziffer 3 LIV;
+- e. die organoleptischen Eigenschaften;
+- f. die Gewährleistung der Rückverfolgbarkeit.
+
 # 5. Kapitel: Besondere Bestimmungen für Lebensmittel tierischer Herkunft
 
 ## 1. Abschnitt: Fleisch und daraus hergestellte Erzeugnisse
@@ -397,17 +427,17 @@ Der Betrieb muss über folgende Einrichtungen verfügen:
 
 <sup>1</sup>
 
-Fleisch und dessen Verarbeitungserzeugnisse müssen nach der Schlachtung oder nach der Herstellung schnellstmöglich auf folgende Kerntemperaturen abgekühlt und auf diesen gehalten werden:[^8]
+Fleisch und dessen Verarbeitungserzeugnisse müssen nach der Schlachtung oder nach der Herstellung schnellstmöglich auf folgende Kerntemperaturen abgekühlt und auf diesen gehalten werden:[^14]
 
 - a. Fleisch von domestizierten Huftieren, Zuchtreptilien und Wild; ausgenommen sind wilde Vögel, Wildkaninchen und Hasen: 7 °C;
 - b. Fleisch von Hausgeflügel, Laufvögeln, Hauskaninchen, wilden Vögeln, Wildkaninchen, Hasen, Murmeltieren und Nutrias: 4 °C;
 - c. Fleischzubereitungen und Fleischerzeugnisse: 4 °C;
-- d. Nebenprodukte der Schlachtung, wie Innereien und Blut, von Tierarten nach Artikel 2 Buchstaben a–f der Verordnung des EDI vom 16. Dezember 2016[^9] über Lebensmittel tierischer Herkunft: 3 °C;
+- d. Nebenprodukte der Schlachtung, wie Innereien und Blut, von Tierarten nach Artikel 2 Buchstaben a–f der Verordnung des EDI vom 16. Dezember 2016[^15] über Lebensmittel tierischer Herkunft: 3 °C;
 - e. Hackfleisch: 2 °C.
 
 <sup>2</sup> Bei Fleisch von domestizierten Huftieren muss während der Kühlung eine angemessene Belüftung gewährleistet sein, um die Bildung von Kondenswasser auf der Fleischoberfläche zu verhindern.
 
-<sup>3</sup> Fleisch und dessen Verarbeitungserzeugnisse, die zum Tiefgefrieren bestimmt sind, müssen unverzüglich tiefgefroren und andauernd tiefgefroren gelagert und transportiert werden. Vor dem Gefrieren ist erforderlichenfalls eine gewisse Reifungszeit zulässig. Einzelhandelsbetriebe sind von diesen Anforderungen ausgenommen, sofern die Lebensmittelsicherheit jederzeit gewährleistet bleibt.[^10]
+<sup>3</sup> Fleisch und dessen Verarbeitungserzeugnisse, die zum Tiefgefrieren bestimmt sind, müssen unverzüglich tiefgefroren und andauernd tiefgefroren gelagert und transportiert werden. Vor dem Gefrieren ist erforderlichenfalls eine gewisse Reifungszeit zulässig. Einzelhandelsbetriebe sind von diesen Anforderungen ausgenommen, sofern die Lebensmittelsicherheit jederzeit gewährleistet bleibt.[^16]
 
 <sup>4</sup>
 
@@ -426,9 +456,9 @@ Der Transport von Schlachttierkörpern, Schlachttierkörperhälften oder -vierte
 - d. Ein Lebensmittelbetrieb, der zum ersten Mal Schlachttierkörper, Schlachttierkörperhälften oder -viertel oder in drei Teile zerteilte Schlachttierkörperhälften erhält, die vor dem Transport nicht auf die in Absatz 1 Buchstabe a vorgeschriebene Kerntemperatur abgekühlt wurden, unterrichtet die zuständige Behörde am Bestimmungsort vorgängig über diesen Sachverhalt.
 - e. Das Transportfahrzeug ist mit einem Instrument ausgestattet, das die Lufttemperatur im Innern des Fahrzeugs und die Transportzeit überwacht und aufzeichnet, so dass die Einhaltung der Vorgaben überprüft werden kann.
 - f. Fleischteile, die nach den Bestimmungen dieses Absatzes transportiert werden, dürfen nur dann im selben Abteil wie bereits auf die Temperatur nach Absatz 1 Buchstabe a abgekühlten Fleischteilen transportiert werden, wenn sie zu Beginn des Transports eine Kerntemperatur von maximal 15 °C aufweisen.
-- g. Der Sendung liegt eine Erklärung (z. B. ein Lieferschein) des Schlachtbetriebs oder des angrenzenden Zerlegebetriebs bei, aus der hervorgeht, bei welchen Fleischteilen der Transport nach den Bestimmungen dieses Absatzes erfolgt.[^11]
+- g. Der Sendung liegt eine Erklärung (z. B. ein Lieferschein) des Schlachtbetriebs oder des angrenzenden Zerlegebetriebs bei, aus der hervorgeht, bei welchen Fleischteilen der Transport nach den Bestimmungen dieses Absatzes erfolgt.[^17]
 
-<sup>4ter</sup> Bei Transporten von mehr als 6 Stunden und bei grenzüberschreitenden Transporten in die Europäische Union gelten hinsichtlich der Temperaturen während der Beförderung des Fleischs die Transportbedingungen nach Artikel 1 der Verordnung (EU) 2017/1981[^12].[^13]
+<sup>4ter</sup> Bei Transporten von mehr als 6 Stunden und bei grenzüberschreitenden Transporten in die Europäische Union gelten hinsichtlich der Temperaturen während der Beförderung des Fleischs die Transportbedingungen nach Artikel 1 der Verordnung (EU) 2017/1981[^18].[^19]
 
 <sup>5</sup> Im Verkauf müssen Fleisch und dessen Verarbeitungserzeugnisse bei einer Temperatur von nicht mehr als 5 °C gehalten werden.
 
@@ -444,7 +474,7 @@ Die Temperaturvorschriften gelten nicht für:
 
 <sup>1</sup> Fleisch kann vor Erreichen der in Artikel 29 Absatz 1 genannten Temperaturen zerlegt werden, wenn sich der Zerlegeraum am gleichen Ort wie die Schlachtanlage befindet oder wenn schlachtwarme Schlachttierkörper innerhalb von 2 Stunden von einer Schlachtanlage zur weiteren Verarbeitung transportiert worden sind.
 
-<sup>1bis</sup> Schlachttierkörper, Schlachttierkörperhälften oder -viertel oder in höchstens drei Teile zerteilte Schlachttierkörperhälften können vor dem Erreichen der in Artikel 29 Absatz 1 Buchstabe a genannten Temperatur zerlegt und entbeint werden, wenn sie gemäss der Ausnahmeregelung nach Artikel 29 Absatz 4<sup>bis</sup> befördert wurden. In diesem Fall muss das Fleisch bei einer Lufttemperatur zerlegt und entbeint werden, die eine kontinuierliche Senkung der Temperatur des Fleisches gewährleistet. Sobald das Fleisch zerlegt und gegebenenfalls verpackt ist, muss es auf die Temperatur nach Artikel 29 Absatz 1 Buchstabe a abgekühlt werden.[^14]
+<sup>1bis</sup> Schlachttierkörper, Schlachttierkörperhälften oder -viertel oder in höchstens drei Teile zerteilte Schlachttierkörperhälften können vor dem Erreichen der in Artikel 29 Absatz 1 Buchstabe a genannten Temperatur zerlegt und entbeint werden, wenn sie gemäss der Ausnahmeregelung nach Artikel 29 Absatz 4<sup>bis</sup> befördert wurden. In diesem Fall muss das Fleisch bei einer Lufttemperatur zerlegt und entbeint werden, die eine kontinuierliche Senkung der Temperatur des Fleisches gewährleistet. Sobald das Fleisch zerlegt und gegebenenfalls verpackt ist, muss es auf die Temperatur nach Artikel 29 Absatz 1 Buchstabe a abgekühlt werden.[^20]
 
 <sup>2</sup> Ist ein Betrieb für das Zerlegen von Fleisch verschiedener Tierarten zugelassen, so muss sichergestellt sein, dass Kreuzkontaminationen vermieden werden. Das Zerlegen muss entweder zeitlich oder räumlich getrennt erfolgen.
 
@@ -479,7 +509,7 @@ Wird Separatorenfleisch hergestellt, so müssen die nicht entbeinten Rohstoffe i
 
 - a. wenn sie direkt aus einem angegliederten Schlachthof kommen: 7 Tage;
 - b. in den übrigen Fällen: 5 Tage;
-- c.[^15] ausgenommen von der Frist nach Buchstabe b sind Hausgeflügel-Schlachttierkörper: für sie gilt eine Frist von 3 Tagen.
+- c.[^21] ausgenommen von der Frist nach Buchstabe b sind Hausgeflügel-Schlachttierkörper: für sie gilt eine Frist von 3 Tagen.
 
 <sup>2</sup> Findet die maschinelle Gewinnung von Separatorenfleisch nicht unmittelbar nach dem Entbeinen statt, so müssen die fleischtragenden Knochen bei nicht mehr als 2 °C oder tiefgefroren gelagert und befördert werden.
 
@@ -489,7 +519,7 @@ Wird Separatorenfleisch hergestellt, so müssen die nicht entbeinten Rohstoffe i
 
 <sup>5</sup> Gefrorenes Separatorenfleisch darf nicht länger als 3 Monate gelagert werden. Nach dem Auftauen darf es nicht wieder eingefroren werden.
 
-<sup>6</sup> Eine Partie Separatorenfleisch, die das mikrobiologische Kriterium nach Anhang 1 Teil 1 Ziffer 1.7 nachweislich nicht erfüllt, darf in der Lebensmittelkette nur zur Herstellung hitzebehandelter Fleischerzeugnisse in Betrieben verwendet werden, die nach Artikel 21 LGV bewilligt sind.[^16]
+<sup>6</sup> Eine Partie Separatorenfleisch, die das mikrobiologische Kriterium nach Anhang 1 Teil 1 Ziffer 1.7 nachweislich nicht erfüllt, darf in der Lebensmittelkette nur zur Herstellung hitzebehandelter Fleischerzeugnisse in Betrieben verwendet werden, die nach Artikel 21 LGV bewilligt sind.[^22]
 
 ###### Art. 33 Abgabe von Geflügelleber
 
@@ -554,7 +584,7 @@ Für das Verfahren zur Herstellung von Kollagen für den menschlichen Konsum gil
 - b.
   Andere Rohstoffe müssen einem Verarbeitungsprozess unterzogen werden, der das Waschen und eine pH-Anpassung unter Verwendung von Säure oder Lauge umfasst, gefolgt von:
   - 1. einem oder mehreren Spülvorgängen und anschliessendem Filtrieren, Mahlen oder Extrudieren; oder
-  - 2. einem zugelassenen gleichwertigen Verfahren.[^17]
+  - 2. einem zugelassenen gleichwertigen Verfahren.[^23]
 
 <sup>4</sup> Das Kollagen kann nach Anwendung des Verfahrens nach Absatz 3 einem Trocknungsverfahren unterzogen werden.
 
@@ -578,21 +608,7 @@ Verarbeitungsbetriebe müssen über Folgendes verfügen:
 
 <sup>1</sup> Rohstoffe für die Herstellung von ausgeschmolzenen tierischen Fetten und Grieben müssen hygienisch einwandfrei bei einer Kerntemperatur von nicht mehr als 7 °C transportiert und bis zum Ausschmelzen gelagert werden. Sie können jedoch ohne Kühlung gelagert und transportiert werden, wenn sie innerhalb von 12 Stunden nach dem Tag, an dem sie gewonnen wurden, ausgeschmolzen werden.
 
-<sup>2</sup>
-
-Grieben, die bei nicht mehr als 70 °C gewonnen werden, müssen wie folgt gelagert werden:
-
-- a. bei nicht mehr als 7 °C für höchstens 24 Stunden; oder
-- b. tiefgefroren.
-
-<sup>3</sup>
-
-Grieben, die bei über 70 °C gewonnen werden und einen Feuchtigkeitsgehalt von mindestens 10 Prozent (m/m) aufweisen, müssen wie folgt gelagert werden:
-
-- a. bei nicht mehr als 7 °C für maximal 48 Stunden oder einer anderen Zeit‑/Temperaturkombination, die dieselbe Wirkung hat; oder
-- b. tiefgefroren.
-
-<sup>4</sup> Für Grieben, die bei über 70 °C gewonnen werden und einen Feuchtigkeitsgehalt von unter 10 Prozent (m/m) aufweisen, gelten keine besonderen Lagervorschriften.
+<sup>2–4</sup> …[^24]
 
 ## 5. Abschnitt: Lebende Muscheln
 
@@ -628,7 +644,7 @@ Während des Verkaufs oder der Lagerung von Fischereierzeugnissen dürfen:
 
 <sup>4</sup> Bei Arbeitsgängen wie Filetieren und Zerteilen ist darauf zu achten, dass die Filets und die Stücke nicht verunreinigt werden. Die Filets und die Stücke dürfen nur während der für ihre Herstellung erforderlichen Zeit auf den Arbeitstischen verbleiben. Fertige Filets und Stücke müssen umhüllt und erforderlichenfalls verpackt und unverzüglich nach ihrer Herstellung gekühlt werden.
 
-<sup>5</sup> Behältnisse für den Transport, den Versand oder die Lagerung von frischen Fischereierzeugnissen müssen wasserfest und so beschaffen sein, dass die Erzeugnisse nicht mit dem Schmelzwasser in Berührung bleiben.
+<sup>5</sup> Behältnisse für den Transport, den Versand oder die Lagerung von unverpackten zubereiteten frischen Fischereierzeugnissen, die in Eis gelagert werden, müssen so beschaffen sein, dass das Schmelzwasser entleert wird und die Fischereierzeugnisse nicht damit in Berührung kommen.[^25]
 
 <sup>6</sup> Sind Fischereierzeugnisse zum Tiefgefrieren bestimmt, so müssen sie so rasch als möglich tiefgefroren und so gehalten werden. Die Lagerräume müssen mit Temperaturschreibern ausgestattet sein, deren Temperaturfühler im wärmsten Bereich des Raumes angebracht sind.
 
@@ -709,7 +725,7 @@ Froschschenkel müssen unmittelbar nach ihrer Gewinnung unter fliessendem Trinkw
 Von dieser Temperatur darf abgewichen werden, wenn:
 
 - a. die Rohmilch innerhalb von zwei Stunden nach Ende des Melkvorgangs gesammelt oder verarbeitet wird; oder
-- b. aus Rohmilch Käse nach Artikel 14 Absatz 7 der Verordnung des EDI vom 23. November 2005[^18] über die Hygiene bei der Milchproduktion hergestellt wird.
+- b. aus Rohmilch Käse nach Artikel 14 Absatz 7 der Verordnung des EDI vom 23. November 2005[^26] über die Hygiene bei der Milchproduktion hergestellt wird.
 
 ###### Art. 47 Abgabe von Rohmilch
 
@@ -734,7 +750,7 @@ In Betrieben, in denen Milchprodukte hergestellt werden, muss mit geeigneten Ver
 - b. für hitzebehandelte Milch, die zur Herstellung von Milchprodukten verwendet wird: eine Keimzahl von weniger als 100 000 pro ml bei 30 °C;
 - c. für Rahm: eine Keimzahl von weniger als 300 000 pro ml bei 30 °C.
 
-<sup>4</sup> Für die Überprüfung der Werte nach Absatz 3 ist die «SN EN ISO 4833-1, 2013, Mikrobiologie der Lebensmittelkette – Horizontales Verfahren zur Zählung von Mikroorganismen – Teil 1: Koloniezählverfahren bei 30 °C mittels Gussplattenverfahren»[^19] als Referenzverfahren heranzuziehen.[^20]
+<sup>4</sup> Für die Überprüfung der Werte nach Absatz 3 ist die «SN EN ISO 4833-1, 2013, Mikrobiologie der Lebensmittelkette – Horizontales Verfahren zur Zählung von Mikroorganismen – Teil 1: Koloniezählverfahren bei 30 °C mittels Gussplattenverfahren»[^27] als Referenzverfahren heranzuziehen.[^28]
 
 ###### Art. 49 Behandlung
 
@@ -742,7 +758,7 @@ In Betrieben, in denen Milchprodukte hergestellt werden, muss mit geeigneten Ver
 
 Milch gilt nur dann als genussfertig, wenn sie einer ausreichenden Behandlung unterzogen worden ist. Als ausreichend gelten:
 
-- a.[^21] eine Erhitzung auf mindestens 72 °C während 15 Sekunden oder Temperatur-Zeit-Relationen mit gleicher Wirkung, die zu einem negativen Phosphatase- und einem positiven Peroxidasetest führen (Pasteurisation), oder Erhitzung auf eine Temperatur zwischen 85 und 135 °C, die zusätzlich zu einem negativen Peroxidasetest führt (Hochpasteurisation); zur Bestimmung der Aktivität der Phosphathase ist die «SN EN ISO 11816-1, 2013, Milch und Milcherzeugnisse – Bestimmung der Aktivität der alkalischen Phosphatase – Teil 1: Fluorimetrisches Verfahren für Milch und flüssige Milchprodukte»[^22] als Referenzverfahren heranzuziehen;
+- a.[^29] eine Erhitzung auf mindestens 72 °C während 15 Sekunden oder Temperatur-Zeit-Relationen mit gleicher Wirkung, die zu einem negativen Phosphatase- und einem positiven Peroxidasetest führen (Pasteurisation), oder Erhitzung auf eine Temperatur zwischen 85 und 135 °C, die zusätzlich zu einem negativen Peroxidasetest führt (Hochpasteurisation); zur Bestimmung der Aktivität der Phosphathase ist die «SN EN ISO 11816-1, 2013, Milch und Milcherzeugnisse – Bestimmung der Aktivität der alkalischen Phosphatase – Teil 1: Fluorimetrisches Verfahren für Milch und flüssige Milchprodukte»[^30] als Referenzverfahren heranzuziehen;
 - b. die UHT-Behandlung nach Artikel 26 Absatz 2 Buchstabe b;
 - c.
   die Sterilisation nach Artikel 26 Absatz 2 Buchstabe c, sofern die Produkte mikrobiologisch stabil sind nach:
@@ -793,7 +809,7 @@ Milch gilt nur dann als genussfertig, wenn sie einer ausreichenden Behandlung un
 
 <sup>2</sup> Sie müssen bei der Temperatur aufbewahrt und transportiert werden, die die hygienische Beschaffenheit des Erzeugnisses am besten gewährleistet. Die Temperatur sollte möglichst konstant sein.
 
-<sup>3</sup> Sie dürfen längstens während 21 Tagen nach dem Legedatum an Konsumentinnen und Konsumenten abgegeben werden.
+<sup>3</sup> …[^31]
 
 ###### Art. 55 Eiverarbeitungsbetriebe
 
@@ -832,13 +848,13 @@ Eiverarbeitungsbetriebe müssen so gebaut, ausgelegt und ausgerüstet sein, dass
 
 ###### Art. 58
 
-Werden Ausgangsprodukte tierischer Herkunft zur Herstellung eines Lebensmittels verwendet, das auch Zutaten pflanzlicher Herkunft enthält, namentlich Ravioli, so müssen die Ausgangsprodukte tierischer Herkunft nach den besonderen Bestimmungen dieses Kapitels sowie der Verordnung des EDI vom 16. Dezember 2016[^23] über Lebensmittel tierischer Herkunft gewonnen und verarbeitet werden.
+Werden Ausgangsprodukte tierischer Herkunft zur Herstellung eines Lebensmittels verwendet, das auch Zutaten pflanzlicher Herkunft enthält, namentlich Ravioli, so müssen die Ausgangsprodukte tierischer Herkunft nach den besonderen Bestimmungen dieses Kapitels sowie der Verordnung des EDI vom 16. Dezember 2016[^32] über Lebensmittel tierischer Herkunft gewonnen und verarbeitet werden.
 
 # 6. Kapitel: Spezielle Bestimmungen über die hygienische Milchverarbeitung in Sömmerungsbetrieben
 
-###### Art. 59 Grundsatz
+###### Art. 59[^33] Grundsatz
 
-Für Sömmerungsbetriebe, in denen Milch verarbeitet wird, gehen die Bestimmungen dieses Kapitels den Artikeln 7, 9, 13, 14, 20 und 48 vor.
+Für Sömmerungsbetriebe, in denen Milch verarbeitet wird, gehen die Bestimmungen dieses Kapitels den Artikeln 7, 9, 13, 14, 20 und 48 sowie Artikel 14 Absatz 7 der Verordnung des EDI vom 23. November 2005[^34] über die Hygiene bei der Milchproduktion vor.
 
 ###### Art. 60 Besondere Vorschriften für Räume in Sömmerungsbetrieben
 
@@ -903,7 +919,7 @@ Sie müssen insbesondere folgende Anforderungen erfüllen:
 
 <sup>2</sup> Wird die Rohmilch nicht unmittelbar nach dem Melken verarbeitet, so ist sie innerhalb von zwei Stunden auf eine Temperatur von 8 °C oder tiefer abzukühlen und bis zur Verarbeitung bei dieser Temperatur zu halten.
 
-<sup>3</sup> Für die Herstellung von Käse darf die Rohmilch auf einer höheren Temperatur gehalten werden. Die Lagertemperatur darf jedoch höchstens 18 °C betragen. Liegt die Lagertemperatur über 8° C, so muss die Verarbeitung spätestens 24 Stunden nach der Gewinnung des ältesten Gemelkes erfolgen. Die Lebensmittelsicherheit ist jederzeit zu gewährleisten.
+<sup>3</sup> Für die Herstellung von Käse darf die Rohmilch auf einer höheren Temperatur gehalten werden, sofern dies aus technologischen Gründen notwendig und die Lebensmittelsicherheit jederzeit gewährleistet ist.[^35]
 
 # 7. Kapitel: Besondere Bestimmungen für die mikrobiologische Untersuchung und die Probenahme
 
@@ -915,13 +931,13 @@ Die verantwortliche Person muss im Rahmen ihrer Selbstkontrolle alle notwendigen
 
 - a. die Prozesshygienekriterien für die Rohstoffe und die Lebensmittel, die ihrer Kontrolle unterstehen, eingehalten werden;
 - b. die während der gesamten Haltbarkeitsdauer der Produkte geltenden Lebensmittelsicherheitskriterien unter vernünftigerweise vorhersehbaren Bedingungen für den Vertrieb, die Lagerung und die Verwendung eingehalten werden;
-- c.[^24] hergestellte, verarbeitete oder zubereitete Produkte während ihrer Haltbarkeitsdauer die mikrobiologischen Richtwerte für die Überprüfung der guten Verfahrenspraxis einhalten.
+- c.[^36] hergestellte, verarbeitete oder zubereitete Produkte während ihrer Haltbarkeitsdauer die mikrobiologischen Richtwerte für die Überprüfung der guten Verfahrenspraxis einhalten.
 
 <sup>2</sup> Erforderlichenfalls hat die verantwortliche Person bei der Herstellung der Erzeugnisse Untersuchungen nach Anhang 3 durchzuführen, um die Einhaltung der Kriterien während der gesamten Haltbarkeitsdauer des Erzeugnisses zu überprüfen. Dies gilt insbesondere für genussfertige Lebensmittel, die das Wachstum von *Listeria monocytogenes* begünstigen und ein dadurch verursachtes Risiko für die öffentliche Gesundheit bergen können.
 
 <sup>3</sup> Bei der Validierung oder der Überprüfung des ordnungsgemässen Funktionierens ihrer HACCP-gestützten Verfahren oder anderer Hygienekontrollmassnahmen hat die verantwortliche Person, wo dies angemessen ist, Untersuchungen nach den mikrobiologischen Kriterien nach Anhang 1 Teile 1 und 2 durchzuführen.
 
-<sup>4</sup> Zur Überprüfung der guten Verfahrenspraxis hat die verantwortliche Person hergestellte, verarbeitete oder zubereitete Produkte während ihrer Haltbarkeitsdauer nach den mikrobiologischen Richtwerten gemäss Branchenleitlinien nach Artikel 80 LGV zu untersuchen. Hat die Branche keine mikrobiologischen Richtwerte festgelegt, so kann das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) Richtwerte festlegen.[^25]
+<sup>4</sup> Zur Überprüfung der guten Verfahrenspraxis hat die verantwortliche Person hergestellte, verarbeitete oder zubereitete Produkte während ihrer Haltbarkeitsdauer nach den mikrobiologischen Richtwerten gemäss Branchenleitlinien nach Artikel 80 LGV zu untersuchen. Hat die Branche keine mikrobiologischen Richtwerte festgelegt, so kann das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) Richtwerte festlegen.[^37]
 
 <sup>5</sup> Betriebe, die keine Branchenleitlinie benutzen, haben ein dem Betrieb angepasstes, äquivalentes Konzept der guten Verfahrenspraxis zu entwickeln und zu befolgen.
 
@@ -941,7 +957,7 @@ Die verantwortliche Person muss im Rahmen ihrer Selbstkontrolle alle notwendigen
 
 <sup>2</sup> Die Häufigkeit der Probenahme kann an die Art und die Grösse der Lebensmittelbetriebe angepasst werden, sofern die Sicherheit der Lebensmittel jederzeit gewährleistet ist.
 
-<sup>3</sup> Die verantwortliche Person eines Schlachtbetriebs oder eines Lebensmittelbetriebs, der Hackfleisch, Fleischzubereitungen, Separatorenfleisch oder frisches Geflügelfleisch herstellt, hat mindestens einmal wöchentlich Proben zur mikrobiologischen Untersuchung zu entnehmen. Der Tag der Probenahme ist wöchentlich zu ändern, um sicherzustellen, dass jeder Wochentag abgedeckt ist.[^26]
+<sup>3</sup> Die verantwortliche Person eines Schlachtbetriebs oder eines Lebensmittelbetriebs, der Hackfleisch, Fleischzubereitungen, Separatorenfleisch oder frisches Geflügelfleisch herstellt, hat mindestens einmal wöchentlich Proben zur mikrobiologischen Untersuchung zu entnehmen. Der Tag der Probenahme ist wöchentlich zu ändern, um sicherzustellen, dass jeder Wochentag abgedeckt ist.[^38]
 
 <sup>4</sup>
 
@@ -956,11 +972,11 @@ Diese Häufigkeit kann verringert werden:
 
 ###### Art. 69 Probenahme in Verarbeitungsbereichen und bei Ausrüstungen
 
-<sup>1</sup> In den Verarbeitungsbereichen und bei den verwendeten Ausrüstungen sind Proben zu entnehmen, wenn dies notwendig ist, um die Einhaltung der Kriterien sicherzustellen. Bei diesen Probenahmen ist die «SN EN ISO 18593 2018, Mikrobiologie von Lebensmitteln und Futtermitteln – Horizontales Verfahren für Probenahmetechniken von Oberflächen»[^27] als Referenzverfahren heranzuziehen.[^28]
+<sup>1</sup> In den Verarbeitungsbereichen und bei den verwendeten Ausrüstungen sind Proben zu entnehmen, wenn dies notwendig ist, um die Einhaltung der Kriterien sicherzustellen. Bei diesen Probenahmen ist die «SN EN ISO 18593 2018, Mikrobiologie von Lebensmitteln und Futtermitteln – Horizontales Verfahren für Probenahmetechniken von Oberflächen»[^39] als Referenzverfahren heranzuziehen.[^40]
 
 <sup>2</sup> Lebensmittelbetriebe, die genussfertige Lebensmittel herstellen, die ein durch *Listeria monocytogenes*verursachtes Risiko für die menschliche Gesundheit bergen könnten, haben im Rahmen ihres Probenahmeplans Proben aus den Verarbeitungsbereichen und den verwendeten Ausrüstungen auf *Listeria monocytogenes*zu untersuchen.
 
-<sup>3</sup> Lebensmittelbetriebe, die getrocknete Säuglingsanfangsnahrung oder getrocknete Lebensmittel für besondere medizinische Zwecke herstellen, die für Säuglinge unter sechs Monaten bestimmt sind und ein durch *Cronobacter*spp*. (Enterobacter sakazakii)* verursachtes Risiko bergen können, haben im Rahmen ihres Probenahmeplans die Verarbeitungsbereiche und die verwendeten Ausrüstungen auf *Enterobacteriaceae*zu untersuchen.
+<sup>3</sup> Lebensmittelbetriebe, die getrocknete Säuglingsanfangsnahrung oder getrocknete Lebensmittel für besondere medizinische Zwecke herstellen, die für Säuglinge unter sechs Monaten bestimmt sind und ein durch *Cronobacter*spp. verursachtes Risiko bergen können, haben im Rahmen ihres Probenahmeplans die Verarbeitungsbereiche und die verwendeten Ausrüstungen auf *Enterobacteriaceae*zu untersuchen.[^41]
 
 ###### Art. 70 Trendanalysen
 
@@ -975,7 +991,7 @@ Führt die Untersuchung anhand der in Anhang 1 festgelegten Kriterien zu unbefri
 - a. Sie muss die Ursache der unbefriedigenden Ergebnisse finden, um das erneute Auftreten der nicht akzeptablen mikrobiologischen Kontamination zu verhindern.
 - b. Bei unbefriedigenden Ergebnissen hinsichtlich der Untersuchung der Lebensmittelsicherheitskriterien in Anhang 1 Teil 1 muss das Produkt oder die Partie Lebensmittel nach Artikel 84 LGV vom Markt genommen oder zurückgerufen werden. Bereits in den Handel gebrachte Produkte, die noch nicht im Einzelhandel angelangt sind, können einer weiteren Verarbeitung unterzogen werden, die die entsprechende Gefahr beseitigt. Diese Behandlung kann nur von einem Lebensmittelbetrieb durchgeführt werden, der nicht der Einzelhandelsebene angehört.
 - c. Bei unbefriedigenden Ergebnissen, die die Prozesshygienekriterien betreffen, sind die in Anhang 1 Teil 2 aufgeführten Massnahmen zu ergreifen.
-- d.[^29] Bei Überschreitung von mikrobiologischen Richtwerten gilt die gute Verfahrenspraxis als nicht erfüllt; es sind die erforderlichen Korrekturmassnahmen zu treffen.
+- d.[^42] Bei Überschreitung von mikrobiologischen Richtwerten gilt die gute Verfahrenspraxis als nicht erfüllt; es sind die erforderlichen Korrekturmassnahmen zu treffen.
 
 <sup>2</sup> Vom Markt genommene oder zurückgerufene Produkte oder Lebensmittelpartien können für andere als die ursprünglich vorgesehenen Zwecke verwendet werden, sofern diese Verwendung keine Gefahr für die Gesundheit von Mensch oder Tier darstellt und sie im Rahmen der HACCP-gestützten Verfahren festgelegt und von der zuständigen Vollzugsbehörde genehmigt wurde.
 
@@ -983,7 +999,7 @@ Führt die Untersuchung anhand der in Anhang 1 festgelegten Kriterien zu unbefri
 
 ###### Art. 72 Nachführen der Anhänge
 
-<sup>1</sup> Das BLV passt die Anhänge dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der Schweiz an.[^30]
+<sup>1</sup> Das BLV passt die Anhänge dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der Schweiz an.[^43]
 
 <sup>2</sup> Es kann Übergangsbestimmungen festlegen.
 
@@ -991,16 +1007,20 @@ Führt die Untersuchung anhand der in Anhang 1 festgelegten Kriterien zu unbefri
 
 Es werden aufgehoben:
 
-- a. Hygieneverordnung des EDI vom 23. November 2005[^31].
-- b. Verordnung des EDI vom 11. Mai 2009[^32] über die hygienische Milchverarbeitung in Sömmerungsbetrieben;
+- a. Hygieneverordnung des EDI vom 23. November 2005[^44].
+- b. Verordnung des EDI vom 11. Mai 2009[^45] über die hygienische Milchverarbeitung in Sömmerungsbetrieben;
 
 ###### Art. 74 Übergangsbestimmung
 
 Für das Prozesshygienekriterium für *Campylobacter* nach Anhang 1 Teil 2 Ziffer 2.1.6 gilt eine Übergangsfrist bis zum 30. April 2018.
 
-###### Art. 74a[^33] Übergangsbestimmung zur Änderung vom 27. Mai 2020
+###### Art. 74a[^46] Übergangsbestimmung zur Änderung vom 27. Mai 2020
 
 Lebensmittel, die der Änderung vom 27. Mai 2020 nicht entsprechen, dürfen noch bis zum 30. Juni 2021 nach bisherigem Recht eingeführt und hergestellt und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
+###### Art. 74b[^47] Übergangsbestimmung zur Änderung vom 8. Dezember 2023
+
+Lebensmittel, die der Änderung vom 8. Dezember 2023 nicht entsprechen, dürfen noch bis zum 31. Januar 2025 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
 ###### Art. 75 Inkrafttreten
 
@@ -1008,7 +1028,7 @@ Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 
 Anhang 1
 
-(Art. 3 Abs. 2 Bst. b, 5 Abs. 1, 24 Abs. 2, 32 Abs. 6, 66 Abs. 3 und 4, 67 Abs. 1 und 2, 71 Abs. 1 sowie 74)
+(Art. 3 Abs. 2 Bst. b, 5 Abs. 1, 24 Abs. 2, 32 Abs. 6, 66 Abs. 3 und 4, <br>67 Abs. 1 und 2, 71 Abs. 1 sowie 74)
 
 # Mikrobiologische Kriterien für Lebensmittel
 
@@ -1032,17 +1052,17 @@ c = Anzahl der Probeeinheiten, deren Werte zwischen m und M liegen
 
 ### 1. Lebensmittelkategorien
 
-| Lebensmittelkategorie | Mikroorganismen/deren Toxine, Metaboliten | Probenahmeplan |  | Grenzwert<sup>[^34]</sup> |  | Analytische Referenzmethode<sup>[^35]</sup> | Stufe, für die das Kriterium gilt |
+| Lebensmittelkategorie | Mikroorganismen/deren Toxine, Metaboliten | Probenahmeplan |  | Grenzwert<sup>[^48]</sup> |  | Analytische Referenzmethode<sup>[^49]</sup> | Stufe, für die das Kriterium gilt |
 |---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |
-| 1.1 Genussfertige Lebensmittel, die für Säuglinge oder für besondere medizinische Zwecke bestimmt sind[^36] | Listeria monocytogenes | 10 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 11290-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
+| 1.1 Genussfertige Lebensmittel, die für Säuglinge oder für besondere medizinische Zwecke bestimmt sind[^50] | Listeria monocytogenes | 10 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 11290-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
 
 | Lebensmittelkategorie | Mikroorganismen/deren Toxine, Metaboliten | Probenahmeplan |  | Grenzwert |  | Analytische Referenzmethode | Stufe, für die das Kriterium gilt |
 |---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |
-| 1.2 Andere als für Säuglinge oder für besondere medizinische Zwecke bestimmte, genussfertige Lebensmittel, die die Vermehrung von *L. monocytogenes* begünstigen können | Listeria monocytogenes | 5 | 0 | 100 KBE/g[^37] |  | SN EN ISO 11290-[^38] | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
-|  |  | 5 | 0 | In 25 g nicht nachweisbar[^39] |  | SN EN ISO 11290-1 | Bevor das Lebensmittel die unmittelbare Kontrolle der verantwortlichen Person des Herstellerbetriebs verlassen hat |
-| 1.3 Andere als für Säuglinge oder für besondere medizinische Zwecke bestimmte, genussfertige Lebensmittel, die die Vermehrung von *L. monocytogenes* nicht begünstigen können[^40] [^41] | Listeria monocytogenes | 5 | 0 | 100 KBE/g |  | SN EN ISO 11290-[^42] | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
+| 1.2 Andere als für Säuglinge oder für besondere medizinische Zwecke bestimmte, genussfertige Lebensmittel, die die Vermehrung von *L. monocytogenes* begünstigen können | Listeria monocytogenes | 5 | 0 | 100 KBE/g[^51] |  | SN EN ISO 11290-[^52] | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
+|  |  | 5 | 0 | In 25 g nicht nachweisbar[^53] |  | SN EN ISO 11290-1 | Bevor das Lebensmittel die unmittelbare Kontrolle der verantwortlichen Person des Herstellerbetriebs verlassen hat |
+| 1.3 Andere als für Säuglinge oder für besondere medizinische Zwecke bestimmte, genussfertige Lebensmittel, die die Vermehrung von *L. monocytogenes* nicht begünstigen können[^54] [^55] | Listeria monocytogenes | 5 | 0 | 100 KBE/g |  | SN EN ISO 11290-[^56] | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
 | 1.4 Hackfleisch und Fleischzubereitungen, die zum Rohverzehr bestimmt sind | Salmonella | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
 | 1.5 Hackfleisch und Fleischzubereitungen aus Geflügelfleisch, die zum Verzehr in durcherhitztem Zustand bestimmt sind | Salmonella | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
 | 1.6 Hackfleisch und Fleischzubereitungen, die aus anderen Fleischarten als Geflügel hergestellt wurden und zum Verzehr in durcherhitztem Zustand bestimmt sind | Salmonella | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
@@ -1050,33 +1070,33 @@ c = Anzahl der Probeeinheiten, deren Werte zwischen m und M liegen
 | 1.8 Fleischerzeugnisse, die zum Verzehr in rohem Zustand bestimmt sind, ausser Erzeugnissen, bei denen das Salmonellenrisiko durch das Herstellungsverfahren oder die Zusammensetzung des Erzeugnisses ausgeschlossen ist | Salmonella | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
 | 1.9 Fleischerzeugnisse aus Geflügelfleisch, die zum Verzehr in durcherhitztem Zustand bestimmt sind | Salmonella | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
 | 1.10 Gelatine und Kollagen | Salmonella | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
-| 1.11 Käse, Butter und Rahm aus Rohmilch oder aus Milch, die einer Wärmebehandlung unterhalb der Pasteurisierungstemperatur unterzogen wurden[^43] | Salmonella | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
+| 1.11 Käse, Butter und Rahm aus Rohmilch oder aus Milch, die einer Wärmebehandlung unterhalb der Pasteurisierungstemperatur unterzogen wurden[^57] | Salmonella | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
 | 1.12 Milch- und Molkepulver | Salmonella | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
-| 1.13 Speiseeis[^44], ausser Erzeugnissen, bei denen das Salmonellenrisiko durch das Herstellungsverfahren oder die Zusammensetzung des Erzeugnisses ausgeschlossen ist | Salmonella | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
+| 1.13 Speiseeis[^58], ausser Erzeugnissen, bei denen das Salmonellenrisiko durch das Herstellungsverfahren oder die Zusammensetzung des Erzeugnisses ausgeschlossen ist | Salmonella | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
 | 1.14 Eiprodukte, ausser Erzeugnissen, bei denen das Salmonellenrisiko durch das Herstellungsverfahren oder die Zusammensetzung des Erzeugnisses ausgeschlossen ist | Salmonella | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
 | 1.15 Genussfertige Lebensmittel, die rohes Ei enthalten, ausser Erzeugnissen, bei denen das Salmonellenrisiko durch das Herstellungsverfahren oder die Zusammensetzung des Erzeugnisses ausgeschlossen ist | Salmonella | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
 | 1.16 Gekochte Krebs- und Weichtiere | Salmonella | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
 | 1.17 Lebende Muscheln, Stachelhäuter, Manteltiere und Schnecken | Salmonella | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
-| 1.18 Genussfertige Keimlinge[^45] | Salmonella | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
+| 1.18 Genussfertige Keimlinge[^59] | Salmonella | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
 | 1.19 Vorzerkleinertes, genussfertiges Obst und Gemüse | Salmonella | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
-| 1.20 Nicht pasteurisierte[^46] genussfertige Obst- und Gemüsesäfte | Salmonella | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
+| 1.20 Nicht pasteurisierte[^60] genussfertige Obst- und Gemüsesäfte | Salmonella | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
 | 1.21 Käse, Milch- und Molkepulver nach den Kriterien für koagulasepositive Staphylokokken in Teil 2.2 dieses Anhangs | Staphylokokken-Enterotoxine | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 19020 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
 | 1.22 Getrocknete Säuglingsanfangsnahrung und getrocknete diätetische Lebensmittel für besondere medizinische Zwecke, die für Säuglinge unter 6 Monaten bestimmt sind | Salmonella | 30 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
 | 1.23 Getrocknete Folgenahrung | Salmonella | 30 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
-| 1.24 Getrocknete Säuglingsanfangsnahrung und getrocknete diätetische Lebensmittel für besondere medizinische Zwecke, die für Säuglinge unter 6 Monaten bestimmt sind[^47] | Cronobacter spp. | 30 | 0 | In 10 g nicht nachweisbar |  | SN EN ISO 22964 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
-| 1.25 Lebende Muscheln, Stachelhäuter, Manteltiere und Schnecken | E. coli[^48] | 5[^49] | 1 | 230 MPN/<br>100 g Fleisch und Schalenflüssigkeit | 700 MPN/<br>100 g Fleisch und Schalenflüssigkeit | SN EN ISO 16649-3 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
-| 1.26 Fischereierzeugnisse von Fischarten, bei denen ein hoher Gehalt an Histidin auftritt[^50] | Histamin | 9[^51] | 2 | 100 mg/kg | 200 mg/kg | SN EN ISO 19343 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
-| 1.27 Fischereierzeugnisse, ausser Erzeugnissen der Lebensmittelkategorie 1.27a, die einem enzymatischen Reifungsprozess in Salzlösung unterzogen und aus Fischarten hergestellt werden, bei denen ein hoher Gehalt an Histidin auftritt[^52] | Histamin | 9[^53] | 2 | 200 mg/kg | 400 mg/kg | SN EN ISO 19343 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
-| 1.27a Durch Fermentierung von Fischereierzeugnissen hergestellte Fischsauce | Histamin | 1 | 0 | 500 mg/kg[^54] |  | SN EN ISO 19343 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
-| 1.28 Frisches Geflügelfleisch[^55] | Salmonella Typhimurium[^56] Salmonella Enteritidis | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 (für den Nachweis), White-Kaufmann-LeMinor-Schema (für die Serotypisierung) | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
-| 1.29 Sprossen[^57] [^58] [^59] | *Shiga-Toxin bildende E. coli (STEC) O157, O26, O111, O103, O145 und O104:H4* | 5 | 0 | In 25 g nicht nachweisbar |  | CEN/ISO TS 13136 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
-| 1.30 Reptilienfleisch[^60] | *Salmonella* | 5 | 0 | In 25g nicht <br>nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
+| 1.24 Getrocknete Säuglingsanfangsnahrung und getrocknete diätetische Lebensmittel für besondere medizinische Zwecke, die für Säuglinge unter 6 Monaten bestimmt sind[^61] | Cronobacter spp. | 30 | 0 | In 10 g nicht nachweisbar |  | SN EN ISO 22964 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
+| 1.25 Lebende Muscheln, Stachelhäuter, Manteltiere und Schnecken | E. coli[^62] | 5[^63] | 1 | 230 MPN/<br>100 g Fleisch und Schalenflüssigkeit | 700 MPN/<br>100 g Fleisch und Schalenflüssigkeit | SN EN ISO 16649-3 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
+| 1.26 Fischereierzeugnisse von Fischarten, bei denen ein hoher Gehalt an Histidin auftritt[^64] | Histamin | 9[^65] | 2 | 100 mg/kg | 200 mg/kg | SN EN ISO 19343 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
+| 1.27 Fischereierzeugnisse, ausser Erzeugnissen der Lebensmittelkategorie 1.27a, die einem enzymatischen Reifungsprozess in Salzlösung unterzogen und aus Fischarten hergestellt werden, bei denen ein hoher Gehalt an Histidin auftritt[^66] | Histamin | 9[^67] | 2 | 200 mg/kg | 400 mg/kg | SN EN ISO 19343 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
+| 1.27a Durch Fermentierung von Fischereierzeugnissen hergestellte Fischsauce | Histamin | 1 | 0 | 500 mg/kg[^68] |  | SN EN ISO 19343 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
+| 1.28 Frisches Geflügelfleisch[^69] | Salmonella Typhimurium[^70] Salmonella Enteritidis | 5 | 0 | In 25 g nicht nachweisbar |  | SN EN ISO 6579-1 (für den Nachweis), White-Kaufmann-LeMinor-Schema (für die Serotypisierung) | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
+| 1.29 Sprossen[^71] [^72] [^73] | *Shiga-Toxin bildende E. coli (STEC) O157, O26, O111, O103, O145 und O104:H4* | 5 | 0 | In 25 g nicht nachweisbar |  | CEN/ISO TS 13136 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
+| 1.30 Reptilienfleisch[^74] | *Salmonella* | 5 | 0 | In 25g nicht <br>nachweisbar |  | SN EN ISO 6579-1 | In Verkehr gebrachte Erzeugnisse während der Haltbarkeitsdauer |
 
 Interpretation der Untersuchungsergebnisse zu den Lebensmittelkategorien
 
 Die angegebenen Grenzwerte beziehen sich auf jede einzelne untersuchte Probeneinheit.
 
-Die Testergebnisse belegen die mikrobiologische Qualität der untersuchten Partie[^61].
+Die Testergebnisse belegen die mikrobiologische Qualität der untersuchten Partie[^75].
 
 *L. monocytogenes* in genussfertigen Lebensmitteln für Säuglinge und für besondere medizinische Zwecke:
 
@@ -1140,26 +1160,26 @@ c = Anzahl der Probeeinheiten, deren Werte zwischen m und M liegen
 
 ### 2.1 Fleisch und Fleischerzeugnisse
 
-| Lebensmittelkategorie | Mikroorganismen | Probenahmeplan |  | Grenzwert<sup>[^62]</sup> |  | Analytische Referenzmethode<sup>[^63]</sup> | Stufe, für die das Kriterium gilt | Massnahmen im Fall unbefriedigender Ergebnisse |
+| Lebensmittelkategorie | Mikroorganismen | Probenahmeplan |  | Grenzwert<sup>[^76]</sup> |  | Analytische Referenzmethode<sup>[^77]</sup> | Stufe, für die das Kriterium gilt | Massnahmen im Fall unbefriedigender Ergebnisse |
 |---|---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |  |
-| 2.1.1 Schlachttierkörper von Rindern, Schafen, Ziegen und Pferden[^64] | Aerobe mesophile Keime |  |  | 3,5 log KBE/cm<sup>2</sup> tagesdurchschnittlicher Logwert | 5,0 log KBE/cm<sup>2</sup> tagesdurchschnittlicher Logwert | SN EN ISO 4833-1 | Schlachttierkörper nach dem Zurichten, aber vor dem Kühlen | Verbesserungen in der Schlachthygiene und Überprüfung der Prozesskontrolle |
+| 2.1.1 Schlachttierkörper von Rindern, Schafen, Ziegen und Pferden[^78] | Aerobe mesophile Keime |  |  | 3,5 log KBE/cm<sup>2</sup> tagesdurchschnittlicher Logwert | 5,0 log KBE/cm<sup>2</sup> tagesdurchschnittlicher Logwert | SN EN ISO 4833-1 | Schlachttierkörper nach dem Zurichten, aber vor dem Kühlen | Verbesserungen in der Schlachthygiene und Überprüfung der Prozesskontrolle |
 |  | *Enterobacteriaceae* |  |  | 1,5 log KBE/cm<sup>2</sup> tagesdurchschnittlicher Logwert | 2,5 log KBE/cm<sup>2</sup> tagesdurchschnittlicher Logwert | SN EN ISO 21528-2 | Schlachttierkörper nach dem Zurichten, aber vor dem Kühlen | Verbesserungen in der Schlachthygiene und Überprüfung der Prozesskontrolle |
-| 2.1.2 Schlachttierkörper von Schweinen[^65] | Aerobe mesophile Keime |  |  | 4,0 log KBE/cm<sup>2</sup> tagesdurchschnittlicher Logwert | 5,0 log KBE/cm<sup>2</sup> tagesdurchschnittlicher Logwert | SN EN ISO 4833-1 | Schlachttierkörper nach dem Zurichten, aber vor dem Kühlen | Verbesserungen in der Schlachthygiene und Überprüfung der Prozesskontrolle |
+| 2.1.2 Schlachttierkörper von Schweinen[^79] | Aerobe mesophile Keime |  |  | 4,0 log KBE/cm<sup>2</sup> tagesdurchschnittlicher Logwert | 5,0 log KBE/cm<sup>2</sup> tagesdurchschnittlicher Logwert | SN EN ISO 4833-1 | Schlachttierkörper nach dem Zurichten, aber vor dem Kühlen | Verbesserungen in der Schlachthygiene und Überprüfung der Prozesskontrolle |
 |  | *Enterobacteriaceae* |  |  | 2,0 log KBE/cm<sup>2</sup> tagesdurchschnittlicher Logwert | 3,0 log KBE/cm<sup>2</sup> tagesdurchschnittlicher Logwert | SN EN ISO 21528-2 | Schlachttierkörper nach dem Zurichten, aber vor dem Kühlen | Verbesserungen in der Schlachthygiene und Überprüfung der Prozesskontrolle |
-| 2.1.3 Schlachttierkörper von Rindern, Schafen, Ziegen und Pferden | *Salmonella* | 50 | 2[^66] | In dem je Schlachttierkörper beprobten Bereich nicht nachweisbar |  | SN EN ISO 6579-1 | Schlachttierkörper nach dem Zurichten, aber vor dem Kühlen | Verbesserungen in der Schlachthygiene, Überprüfung der Prozesskontrolle und der Herkunft der Tiere |
-| 2.1.4 Schlachttierkörper von Schweinen | *Salmonella* | 50 | 3[^67] | In dem je Schlachttierkörper beprobten Bereich nicht nachweisbar |  | SN EN ISO 6579-1 | Schlachttierkörper nach dem Zurichten, aber vor dem Kühlen | Verbesserungen in der Schlachthygiene, Überprüfung der Prozesskontrolle und der Herkunft der Tiere sowie der Massnahmen im Bereich der Biosicherheit in den Herkunftsbetrieben |
+| 2.1.3 Schlachttierkörper von Rindern, Schafen, Ziegen und Pferden | *Salmonella* | 50 | 2[^80] | In dem je Schlachttierkörper beprobten Bereich nicht nachweisbar |  | SN EN ISO 6579-1 | Schlachttierkörper nach dem Zurichten, aber vor dem Kühlen | Verbesserungen in der Schlachthygiene, Überprüfung der Prozesskontrolle und der Herkunft der Tiere |
+| 2.1.4 Schlachttierkörper von Schweinen | *Salmonella* | 50 | 3[^81] | In dem je Schlachttierkörper beprobten Bereich nicht nachweisbar |  | SN EN ISO 6579-1 | Schlachttierkörper nach dem Zurichten, aber vor dem Kühlen | Verbesserungen in der Schlachthygiene, Überprüfung der Prozesskontrolle und der Herkunft der Tiere sowie der Massnahmen im Bereich der Biosicherheit in den Herkunftsbetrieben |
 
-| Lebensmittelkategorie | Mikroorganismen | Probenahmeplan |  | Grenzwert<sup>[^68]</sup> |  | Analytische Referenzmethode<sup>[^69]</sup> | Stufe, für die das Kriterium gilt | Massnahmen im Fall unbefriedigender Ergebnisse |
+| Lebensmittelkategorie | Mikroorganismen | Probenahmeplan |  | Grenzwert<sup>[^82]</sup> |  | Analytische Referenzmethode<sup>[^83]</sup> | Stufe, für die das Kriterium gilt | Massnahmen im Fall unbefriedigender Ergebnisse |
 |---|---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |  |
-| 2.1.5 Geflügelschlachttierkörper von Masthühnern und Truthühnern | *Salmonella* spp.[^70] | 50 | 5[^71] | In 25 g einer gepoolten Probe von der Halshaut nicht nachweisbar |  | SN EN ISO 6579-1 | Schlachttierkörper nach dem Kühlen | Verbesserungen in der Schlachthygiene, Überprüfung der Prozesskontrolle und der Herkunft der Tiere sowie der Massnahmen im Bereich der Biosicherheit in den Herkunftsbetrieben |
-| 2.1.6 Geflügelschlachttierkörper von Masthühnern | *Campylobacter* spp. | 50 | 15[^72] | 1000 KBE/g |  | ISO 10272-2 | Schlachttierkörper nach dem Kühlen | Verbesserungen in der Schlachthygiene, Massnahmen zur Keimreduktion, Überprüfung der Prozesskontrolle und der Herkunft der Tiere sowie der Massnahmen im Bereich der Biosicherheit in den Herkunftsbetrieben |
-| 2.1.7 Hackfleisch | Aerobe mesophile Keime[^73] | 5 | 2 | 5 × 10<sup>5</sup> KBE/g | 5 × 10<sup>6</sup> KBE/g | SN EN ISO 4833-1 | Ende des Herstellungsprozesses | Verbesserungen in der Herstellungshygiene und bei der Auswahl und/oder der Herkunft der Rohstoffe |
-| [tab] | *E. coli*[^74] | 5 | 2 | 50 KBE/g | 500 KBE/g | ISO 16649-1 oder 2 | Ende des Herstellungsprozesses | Verbesserungen in der Herstellungshygiene und bei der Auswahl und/oder der Herkunft der Rohstoffe |
+| 2.1.5 Geflügelschlachttierkörper von Masthühnern und Truthühnern | *Salmonella* spp.[^84] | 50 | 5[^85] | In 25 g einer gepoolten Probe von der Halshaut nicht nachweisbar |  | SN EN ISO 6579-1 | Schlachttierkörper nach dem Kühlen | Verbesserungen in der Schlachthygiene, Überprüfung der Prozesskontrolle und der Herkunft der Tiere sowie der Massnahmen im Bereich der Biosicherheit in den Herkunftsbetrieben |
+| 2.1.6 Geflügelschlachttierkörper von Masthühnern | *Campylobacter* spp. | 50 | 15[^86] | 1000 KBE/g |  | ISO 10272-2 | Schlachttierkörper nach dem Kühlen | Verbesserungen in der Schlachthygiene, Massnahmen zur Keimreduktion, Überprüfung der Prozesskontrolle und der Herkunft der Tiere sowie der Massnahmen im Bereich der Biosicherheit in den Herkunftsbetrieben |
+| 2.1.7 Hackfleisch | Aerobe mesophile Keime[^87] | 5 | 2 | 5 × 10<sup>5</sup> KBE/g | 5 × 10<sup>6</sup> KBE/g | SN EN ISO 4833-1 | Ende des Herstellungsprozesses | Verbesserungen in der Herstellungshygiene und bei der Auswahl und/oder der Herkunft der Rohstoffe |
+| [tab] | *E. coli*[^88] | 5 | 2 | 50 KBE/g | 500 KBE/g | ISO 16649-1 oder 2 | Ende des Herstellungsprozesses | Verbesserungen in der Herstellungshygiene und bei der Auswahl und/oder der Herkunft der Rohstoffe |
 | 2.1.8 Separatorenfleisch | Aerobe mesophile Keime | 5 | 2 | 5 × 10<sup>5</sup> KBE/g | 5 × 10<sup>6</sup> KBE/g | SN EN ISO 4833-1 | Ende des Herstellungsprozesses | Verbesserungen in der Herstellungshygiene und bei der Auswahl und/oder der Herkunft der Rohstoffe |
-|  | *E. coli*[^75] | 5 | 2 | 50 KBE/g | 500 KBE/g | ISO 16649-1 oder 2 | Ende des Herstellungsprozesses | Verbesserungen in der Herstellungshygiene und bei der Auswahl und/oder der Herkunft der Rohstoffe |
-| 2.1.9 Fleischzubereitungen | *E. coli*[^76] | 5 | 2 | 500 KBE/g | 5000 KBE/g | ISO 16649-1 oder 2 | Ende des Herstellungsprozesses | Verbesserungen in der Herstellungshygiene und bei der Auswahl und/oder der Herkunft der Rohstoffe |
+|  | *E. coli*[^89] | 5 | 2 | 50 KBE/g | 500 KBE/g | ISO 16649-1 oder 2 | Ende des Herstellungsprozesses | Verbesserungen in der Herstellungshygiene und bei der Auswahl und/oder der Herkunft der Rohstoffe |
+| 2.1.9 Fleischzubereitungen | *E. coli*[^90] | 5 | 2 | 500 KBE/g | 5000 KBE/g | ISO 16649-1 oder 2 | Ende des Herstellungsprozesses | Verbesserungen in der Herstellungshygiene und bei der Auswahl und/oder der Herkunft der Rohstoffe |
 
 Interpretation der Untersuchungsergebnisse zu Fleisch und Fleischerzeugnissen
 
@@ -1197,21 +1217,21 @@ Die Ergebnisse der einzelnen Poolproben werden als Anzahl KBE/g Probenmaterial a
 
 ### 2.2 Milch und Milcherzeugnisse
 
-| Lebensmittelkategorie | Mikroorganismen | Probenahmeplan |  | Grenzwert<sup>[^77]</sup> |  | Analytische Referenzmethode<sup>[^78]</sup> | Stufe, für die das Kriterium gilt | Massnahmen im Fall unbefriedigender Ergebnisse |
+| Lebensmittelkategorie | Mikroorganismen | Probenahmeplan |  | Grenzwert<sup>[^91]</sup> |  | Analytische Referenzmethode<sup>[^92]</sup> | Stufe, für die das Kriterium gilt | Massnahmen im Fall unbefriedigender Ergebnisse |
 |---|---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |  |
-| 2.2.1 Pasteurisierte Milch und sonstige pasteurisierte flüssige Milcherzeugnisse[^79] | *Enterobacteriaceae* | 5 | 0 | 10 KBE/ml |  | SN EN ISO 21528-2 | Ende des Herstellungsprozesses | Kontrolle der Wirksamkeit der Hitzebehandlung und Vermeidung einer erneuten Kontamination sowie Kontrolle der Rohstoffqualität |
-| 2.2.2 Käse aus Milch oder Molke, die einer Hitzebehandlung unterzogen wurden | *E. coli*[^80] | 5 | 2 | 100 KBE/g | 1000 KBE/g | ISO 16649-1 oder 2 | Zu einem Zeitpunkt während der Herstellung, zu dem der höchste *E. coli*-Gehalt erwartet wird | Verbesserungen in der Herstellungshygiene und bei der Auswahl der Rohstoffe |
-| 2.2.3 Käse aus Rohmilch | Koagulasepositive Staphylokokken | 5 | 2 | 10<sup>4</sup> KBE/g | 10<sup>5</sup> KBE/g | SN EN ISO 6888-2 | Zu einem Zeitpunkt währendder Herstellung, zu dem der höchste Staphylokokkengehalt erwartet wird[^81] | Verbesserungen in der Herstellungshygiene und bei der Auswahl der Rohstoffe. Sofern Werte > 10<sup>5</sup> KBE/g nachgewiesen werden, ist die Partie auf Staphylokokken-Enterotoxine zu untersuchen. |
-| 2.2.4 Käse aus Milch, die einer Hitzebehandlung unterhalb der Pasteurisierungstemperatur unterzogen wurde[^82], und gereifter Käse aus Milch oder Molke, die pasteurisiert oder einer Hitzebehandlung über der Pasteurisierungstemperatur unterzogen wurde[^83] | Koagulasepositive Staphylokokken | 5 | 2 | 100 KBE/g | 1000 KBE/g | SN EN ISO 6888-1 oder 2 | " | " |
-| 2.2.5 Nicht gereifter Weichkäse (Frischkäse) aus Milch oder Molke, die pasteurisiert oder einer Hitzebehandlung über der Pasteurisierungstemperatur unterzogen wurden[^84] | Koagulasepositive Staphylokokken | 5 | 2 | 10 KBE/g | 100 KBE/g | SN EN ISO 6888-1 oder 2 | Ende des Herstellungsprozesses | Verbesserungen der Herstellungshygiene. Sofern Werte > 10<sup>5</sup> KBE/g nachgewiesen werden, ist die Partie auf Staphylokokken-Enterotoxine zu untersuchen. |
-| 2.2.6 Butter und Rahm aus Rohmilch oder Milch, die einer Hitzebehandlung unterhalb der Pasteurisierungstemperatur unterzogen wurde | E. coli[^85] | 5 | 2 | 10 KBE/g | 100 KBE/g | ISO 16649-1 oder 2 | Ende des Herstellungsprozesses | Verbesserungen in der Herstellungshygiene und bei der Auswahl der Rohstoffe. |
-| 2.2.7 Milch- und Molkepulver[^86] | *Enterobacteriaceae* | 5 | 0 | 10 KBE/g |  | SN EN ISO 21528-2 | Ende des Herstellungsprozesses | Kontrolle der Wirksamkeit der Hitzebehandlung und Verhinderung einer erneuten Kontamination |
+| 2.2.1 Pasteurisierte Milch und sonstige pasteurisierte flüssige Milcherzeugnisse[^93] | *Enterobacteriaceae* | 5 | 0 | 10 KBE/ml |  | SN EN ISO 21528-2 | Ende des Herstellungsprozesses | Kontrolle der Wirksamkeit der Hitzebehandlung und Vermeidung einer erneuten Kontamination sowie Kontrolle der Rohstoffqualität |
+| 2.2.2 Käse aus Milch oder Molke, die einer Hitzebehandlung unterzogen wurden | *E. coli*[^94] | 5 | 2 | 100 KBE/g | 1000 KBE/g | ISO 16649-1 oder 2 | Zu einem Zeitpunkt während der Herstellung, zu dem der höchste *E. coli*-Gehalt erwartet wird | Verbesserungen in der Herstellungshygiene und bei der Auswahl der Rohstoffe |
+| 2.2.3 Käse aus Rohmilch | Koagulasepositive Staphylokokken | 5 | 2 | 10<sup>4</sup> KBE/g | 10<sup>5</sup> KBE/g | SN EN ISO 6888-2 | Zu einem Zeitpunkt währendder Herstellung, zu dem der höchste Staphylokokkengehalt erwartet wird[^95] | Verbesserungen in der Herstellungshygiene und bei der Auswahl der Rohstoffe. Sofern Werte > 10<sup>5</sup> KBE/g nachgewiesen werden, ist die Partie auf Staphylokokken-Enterotoxine zu untersuchen. |
+| 2.2.4 Käse aus Milch, die einer Hitzebehandlung unterhalb der Pasteurisierungstemperatur unterzogen wurde[^96], und gereifter Käse aus Milch oder Molke, die pasteurisiert oder einer Hitzebehandlung über der Pasteurisierungstemperatur unterzogen wurde[^97] | Koagulasepositive Staphylokokken | 5 | 2 | 100 KBE/g | 1000 KBE/g | SN EN ISO 6888-1 oder 2 | " | " |
+| 2.2.5 Nicht gereifter Weichkäse (Frischkäse) aus Milch oder Molke, die pasteurisiert oder einer Hitzebehandlung über der Pasteurisierungstemperatur unterzogen wurden[^98] | Koagulasepositive Staphylokokken | 5 | 2 | 10 KBE/g | 100 KBE/g | SN EN ISO 6888-1 oder 2 | Ende des Herstellungsprozesses | Verbesserungen der Herstellungshygiene. Sofern Werte > 10<sup>5</sup> KBE/g nachgewiesen werden, ist die Partie auf Staphylokokken-Enterotoxine zu untersuchen. |
+| 2.2.6 Butter und Rahm aus Rohmilch oder Milch, die einer Hitzebehandlung unterhalb der Pasteurisierungstemperatur unterzogen wurde | E. coli[^99] | 5 | 2 | 10 KBE/g | 100 KBE/g | ISO 16649-1 oder 2 | Ende des Herstellungsprozesses | Verbesserungen in der Herstellungshygiene und bei der Auswahl der Rohstoffe. |
+| 2.2.7 Milch- und Molkepulver[^100] | *Enterobacteriaceae* | 5 | 0 | 10 KBE/g |  | SN EN ISO 21528-2 | Ende des Herstellungsprozesses | Kontrolle der Wirksamkeit der Hitzebehandlung und Verhinderung einer erneuten Kontamination |
 |  | Koagulasepositive Staphylokokken | 5 | 2 | 10 KBE/g | 100 KBE/g | SN EN ISO 6888-1 oder 2 | Ende des Herstellungsprozesses | Verbesserungen der Herstellungshygiene. Sofern Werte > 10<sup>5</sup> KBE/g nachgewiesen werden, ist die Partie auf Staphylokokken-Enterotoxine zu untersuchen. |
-| 2.2.8 Speiseeis[^87] und vergleichbare gefrorene Erzeugnisse auf Milchbasis | *Enterobacteriaceae* | 5 | 2 | 10 KBE/g | 100 KBE/g | SN EN SN EN ISO 21528-2 | Ende des Herstellungsprozesses | Verbesserungen in der Herstellungshygiene |
-| 2.2.9 Getrocknete Säuglingsanfangsnahrung und getrocknete Lebensmittel für besondere medizinische Zwecke, die für Säuglinge unter 6 Monaten bestimmt sind | *Enterobacteriaceae* | 10 | 0 | In 10 g nicht nachweisbar |  | SN EN ISO 21528-1 | Ende des Herstellungsprozesses | Verbesserungen in der Herstellungshygiene zur Minimierung der Kontamination[^88] |
+| 2.2.8 Speiseeis[^101] und vergleichbare gefrorene Erzeugnisse auf Milchbasis | *Enterobacteriaceae* | 5 | 2 | 10 KBE/g | 100 KBE/g | SN EN SN EN ISO 21528-2 | Ende des Herstellungsprozesses | Verbesserungen in der Herstellungshygiene |
+| 2.2.9 Getrocknete Säuglingsanfangsnahrung und getrocknete Lebensmittel für besondere medizinische Zwecke, die für Säuglinge unter 6 Monaten bestimmt sind | *Enterobacteriaceae* | 10 | 0 | In 10 g nicht nachweisbar |  | SN EN ISO 21528-1 | Ende des Herstellungsprozesses | Verbesserungen in der Herstellungshygiene zur Minimierung der Kontamination[^102] |
 | 2.2.10 Getrocknete Folgenahrung | *Enterobacteriaceae* | 5 | 0 | In 10 g nicht nachweisbar |  | SN EN ISO 21528-1 | Ende des Herstellungsprozesses | Verbesserungen in der Herstellungshygiene zur Minimierung der Kontamination |
-| 2.2.11 Getrocknete Säuglingsanfangsnahrung und getrocknete diätetische Lebensmittel für besondere medizinische Zwecke, die für Säuglinge unter 6 Monaten bestimmt sind | Präsumptiver *Bacillus cereus* | 5 | 1 | 50 KBE/g | 500 KBE/g | SN EN ISO 7932[^89] | Ende des Herstellungsprozesses | Verbesserungen der Herstellungshygiene. Verhinderung der Rekontamination. Auswahl der Rohstoffe. |
+| 2.2.11 Getrocknete Säuglingsanfangsnahrung und getrocknete diätetische Lebensmittel für besondere medizinische Zwecke, die für Säuglinge unter 6 Monaten bestimmt sind | Präsumptiver *Bacillus cereus* | 5 | 1 | 50 KBE/g | 500 KBE/g | SN EN ISO 7932[^103] | Ende des Herstellungsprozesses | Verbesserungen der Herstellungshygiene. Verhinderung der Rekontamination. Auswahl der Rohstoffe. |
 
 Interpretation der Untersuchungsergebnisse zu Milch und Milcherzeugnissen
 
@@ -1238,7 +1258,7 @@ Präsumptiver *Bacillus cereus* in getrockneter Säuglingsanfangsnahrung und get
 
 ### 2.3 Eiprodukte
 
-| Lebensmittelkategorie | Mikroorganismen | Probenahmeplan |  | Grenzwert |  | Analytische Referenzmethode<sup>[^90]</sup> | Stufe, für die das Kriterium gilt | Massnahmen im Fall unbefriedigender Ergebnisse |
+| Lebensmittelkategorie | Mikroorganismen | Probenahmeplan |  | Grenzwert |  | Analytische Referenzmethode<sup>[^104]</sup> | Stufe, für die das Kriterium gilt | Massnahmen im Fall unbefriedigender Ergebnisse |
 |---|---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |  |
 | 2.3.1 Eiprodukte | *Enterobacteriaceae* | 5 | 2 | 10 KBE/g oder ml | 100 KBE/g oder ml | SN EN ISO 21528-2 | Ende des Herstellungsprozesses | Kontrolle der Wirksamkeit der Hitzebehandlung und Verhinderung einer erneuten Kontamination |
@@ -1257,7 +1277,7 @@ Die Testergebnisse weisen auf die mikrobiologischen Bedingungen des entsprechend
 
 ### 2.4 Fischereierzeugnisse
 
-| Lebensmittelkategorie | Mikroorganismen | Probenahmeplan |  | Grenzwert |  | Analytische Referenzmethode<sup>[^91]</sup> | Stufe, für die das Kriterium gilt | Massnahmen im Fall unbefriedigender Ergebnisse |
+| Lebensmittelkategorie | Mikroorganismen | Probenahmeplan |  | Grenzwert |  | Analytische Referenzmethode<sup>[^105]</sup> | Stufe, für die das Kriterium gilt | Massnahmen im Fall unbefriedigender Ergebnisse |
 |---|---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |  |
 | 2.4.1 Erzeugnisse von gekochten Krebs- und Weichtieren ohne Panzer oder Schale | E. coli | 5 | 2 | 1 MPN/g | 10 MPN/g | SN EN ISO 16649-3 | Ende des Herstellungsprozesses | Verbesserungen in der Herstellungshygiene |
@@ -1283,11 +1303,11 @@ Koagulasepositive Staphylokokken in gekochten Krebs- und Weichtieren ohne Panzer
 
 ### 2.5 Gemüse, Obst und daraus hergestellte Erzeugnisse
 
-| Lebensmittelkategorie | Mikroorganismen | Probenahmeplan |  | Grenzwert |  | Analytische Referenzmethode<sup>[^92]</sup> | Stufe, für die das Kriterium gilt | Massnahmen im Fall unbefriedigender Ergebnisse |
+| Lebensmittelkategorie | Mikroorganismen | Probenahmeplan |  | Grenzwert |  | Analytische Referenzmethode<sup>[^106]</sup> | Stufe, für die das Kriterium gilt | Massnahmen im Fall unbefriedigender Ergebnisse |
 |---|---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |  |
 | 2.5.1 Vorzerkleinertes, genussfertiges Obst und Gemüse | E. coli | 5 | 2 | 100 KBE/g | 1000 KBE/g | ISO 16649-1 oder 2 | Während der Herstellung | Verbesserungen in der Herstellungshygiene und bei der Auswahl der Rohstoffe |
-| 2.5.2 Nicht pasteurisierte[^93], genussfertige Obst- und Gemüsesäfte | E. coli | 5 | 2 | 100 KBE/g | 1000 KBE/g | ISO 16649-1 oder 2 | Während der Herstellung | Verbesserungen in der Herstellungshygiene und bei der Auswahl der Rohstoffe |
+| 2.5.2 Nicht pasteurisierte[^107], genussfertige Obst- und Gemüsesäfte | E. coli | 5 | 2 | 100 KBE/g | 1000 KBE/g | ISO 16649-1 oder 2 | Während der Herstellung | Verbesserungen in der Herstellungshygiene und bei der Auswahl der Rohstoffe |
 
 Interpretation der Untersuchungsergebnisse zu Gemüse, Obst und den daraus hergestellten Erzeugnissen
 
@@ -1335,7 +1355,7 @@ Anhang 2
 
 - 1. Temperaturüberwachung und Temperaturaufzeichnung
 - 1.1 Die Beförderungsmittel sowie die Einlagerungs- und Lagereinrichtungen für tiefgefrorene Lebensmittel sind mit geeigneten Aufzeichnungsgeräten auszustatten, um die Lufttemperatur, der die tiefgefrorenen Lebensmittel ausgesetzt sind, in regelmässigen Abständen zu überwachen.
-- 1.2 Alle zur Temperaturüberwachung eingesetzten Messgeräte müssen die Normen «SN EN 12830, 2019-01, Temperaturregistriergeräte für den Transport, die Lagerung und die Verteilung von temperaturempfindlichen Produkten – Prüfungen, Leistung, Gebrauchstauglichkeit», «SN EN 13485, 2001, Thermometer zur Messung der Luft- und Produkttemperatur für den Transport, die Lagerung und die Verteilung von gekühlten, gefrorenen, tiefgefrorenen Lebensmitteln und Eiskrem – Prüfungen, Leistung, Gebrauchstauglichkeit» und «SN EN 13486, 2001, Temperaturregistriergeräte und Thermometer für den Transport, die Lagerung und die Verteilung von gekühlten, gefrorenen, tiefgefrorenen Lebensmitteln und Eiskrem – Regelmässige Prüfungen»[^94] erfüllen.
+- 1.2 Alle zur Temperaturüberwachung eingesetzten Messgeräte müssen die Normen «SN EN 12830, 2019-01, Temperaturregistriergeräte für den Transport, die Lagerung und die Verteilung von temperaturempfindlichen Produkten – Prüfungen, Leistung, Gebrauchstauglichkeit», «SN EN 13485, 2001, Thermometer zur Messung der Luft- und Produkttemperatur für den Transport, die Lagerung und die Verteilung von gekühlten, gefrorenen, tiefgefrorenen Lebensmitteln und Eiskrem – Prüfungen, Leistung, Gebrauchstauglichkeit» und «SN EN 13486, 2001, Temperaturregistriergeräte und Thermometer für den Transport, die Lagerung und die Verteilung von gekühlten, gefrorenen, tiefgefrorenen Lebensmitteln und Eiskrem – Regelmässige Prüfungen»[^108] erfüllen.
 - 1.3 Die Temperaturaufzeichnung ist zu datieren und durch die verantwortliche Person des Lebensmittelbetriebs je nach Art und Haltbarkeit des tiefgefrorenen Lebensmittels mindestens ein Jahr lang oder länger aufzubewahren.
 - 2. Ausnahmen
 - 2.1 In Einzelhandelsbetrieben kann die Lufttemperatur in den Verkaufsmöbeln nur mit mindestens einem leicht sichtbaren Thermometer gemessen werden.
@@ -1366,91 +1386,105 @@ Anhang 3
 [^4]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
 [^5]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
 [^6]: SR 910.91
-[^7]: SR 817.022.11
-[^8]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
-[^9]: SR 817.022.108
-[^10]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
-[^11]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
-[^12]: Verordnung (EU) 2017/1981 der Kommission vom 31. Oktober 2017 zur Änderung des Anhangs III der Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates hinsichtlich der Temperaturbedingungen während der Beförderung von Fleisch, Fassung gemäss ABl. L 285 vom 1.11.2017, S. 10.
-[^13]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
-[^14]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
-[^15]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
-[^16]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
-[^17]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
-[^18]: SR 916.351.021.1
-[^19]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^20]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
+[^7]: SR 817.022.16
+[^8]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 829).
+[^9]: SR 817.022.11
+[^10]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 829).
+[^11]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 829).
+[^12]: SR 817.0
+[^13]: SR 817.022.16
+[^14]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
+[^15]: SR 817.022.108
+[^16]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
+[^17]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
+[^18]: Verordnung (EU) 2017/1981 der Kommission vom 31. Oktober 2017 zur Änderung des Anhangs III der Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates hinsichtlich der Temperaturbedingungen während der Beförderung von Fleisch, Fassung gemäss ABl. L 285 vom 1.11.2017, S. 10.
+[^19]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
+[^20]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
 [^21]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
-[^22]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^23]: SR 817.022.108
-[^24]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
-[^25]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
-[^26]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
+[^22]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
+[^23]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
+[^24]: Aufgehoben durch Ziff. I der V des EDI vom 8. Dez. 2023, mit Wirkung seit 1. Febr. 2024 (AS 2023 829).
+[^25]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 829).
+[^26]: SR 916.351.021.1
 [^27]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^28]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
 [^29]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
-[^30]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
-[^31]: [AS 2005 6521, 2006 5129, 2008 1167 6125, 2009 2393, 2010 4773, 2013 5307]
-[^32]: [AS 2009 2395]
-[^33]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
-[^34]: Bei Nummern Bei Nummern 1.1–1.25, 1.27a, 1.28 und 1.30: m = M.
-[^35]: Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^36]: Eine regelmässige Untersuchung anhand des Kriteriums ist unter normalen Umständen bei folgenden genussfertigen Lebensmitteln nicht sinnvoll: – bei Lebensmitteln, die einer Wärmebehandlung oder einer anderen Verarbeitung unterzogen wurden, durch die Listeria monocytogenes abgetötet werden, wenn eine erneute Kontamination nach der Verarbeitung nicht möglich ist (z. B. bei in der Endverpackung wärmebehandelten Erzeugnissen); – bei frischem nicht zerkleinertem und nicht verarbeitetem Obst und Gemüse; – bei Brot, Keksen und ähnlichen Erzeugnissen; – bei in Flaschen abgefülltem oder abgepacktem Wasser, alkoholfreien Getränken, Bier, Apfelwein, Wein, Spirituosen und ähnlichen Erzeugnissen; – bei Zucker, Honig und Süsswaren, einschliesslich Kakao- und Schokoladeerzeugnissen; – bei lebenden Muscheln; – bei Speisesalz.
-[^37]: Die verantwortliche Person muss zur Zufriedenheit der zuständigen Vollzugsbehörde nachweisen können, dass das Erzeugnis während der gesamten Haltbarkeitsdauer den Wert von 100 KBE/g nicht übersteigt.
-[^38]: 1 ml Inoculum wird auf eine Petrischale (140 mm Durchmesser) oder auf 3 Petrischalen (je 90 mm Durchmesser) aufgebracht.
-[^39]: Dieses Kriterium gilt für Erzeugnisse, bevor sie die unmittelbare Kontrolle der verantwortlichen Person des Herstellerbetriebs verlassen, wenn diese nicht zur Zufriedenheit der zuständigen Vollzugsbehörde nachweisen kann, dass das Erzeugnis den Grenzwert von 100 KBE/g während der gesamten Haltbarkeitsdauer nicht überschreitet.
-[^40]: Eine regelmässige Untersuchung anhand des Kriteriums ist unter normalen Umständen bei folgenden genussfertigen Lebensmitteln nicht sinnvoll: – bei Lebensmitteln, die einer Wärmebehandlung oder einer anderen Verarbeitung unterzogen wurden, durch die Listeria monocytogenes abgetötet werden, wenn eine erneute Kontamination nach der Verarbeitung nicht möglich ist (z. B. bei in der Endverpackung wärmebehandelten Erzeugnissen); – bei frischem nicht zerkleinertem und nicht verarbeitetem Obst und Gemüse; – bei Brot, Keksen und ähnlichen Erzeugnissen; – bei in Flaschen abgefülltem oder abgepacktem Wasser, alkoholfreien Getränken, Bier, Apfelwein, Wein, Spirituosen und ähnlichen Erzeugnissen; – bei Zucker, Honig und Süsswaren, einschliesslich Kakao- und Schokoladeerzeugnissen; – bei lebenden Muscheln; – bei Speisesalz.
-[^41]: Erzeugnisse mit einem pH-Wert von ≤ 4,4 oder aw-Wert von ≤ 0,92, Erzeugnisse mit einem pH-Wert von ≤ 5,0 und aw-Wert von ≤ 0,94; Erzeugnisse mit einer Haltbarkeitsdauer von weniger als 5 Tagen werden automatisch dieser Kategorie zugeordnet. Andere Lebensmittelkategorien können vorbehaltlich einer wissenschaftlichen Begründung ebenfalls zu dieser Kategorie zählen.
-[^42]: 1 ml Inoculum wird auf eine Petrischale (140 mm Durchmesser) oder auf 3 Petrischalen (je 90 mm Durchmesser) aufgebracht.
-[^43]: Ausgenommen Erzeugnisse, für die die verantwortliche Person zur Zufriedenheit der zuständigen Vollzugsbehörde nachweisen kann, dass aufgrund der Reifungszeit und, wo angemessen, des aw-Wertes des Erzeugnisses kein Salmonellenrisiko besteht.
-[^44]: Nur Speiseeis, das Milchbestandteile enthält.
-[^45]: Ausgenommen Sprossen, die einem zur Abtötung von Salmonella spp. und STEC wirksamen Behandlungsverfahren unterzogen wurden.
-[^46]: «Nicht pasteurisiert» bedeutet, dass der Saft keiner Pasteurisierung durch Zeit-/Temperaturkombination und keinen anderen validierten Verfahren unterzogen wurde, mit denen eine der Pasteurisierung im Hinblick auf ihre Wirkung auf Salmonellen gleichwertige bakterizide Wirkung erzielt wird
-[^47]: Eine Paralleluntersuchung auf Enterobacteriaceae und Cronobacter spp. ist durchzuführen, sofern nicht eine Korrelation zwischen diesen Mikroorganismen auf Ebene der einzelnen Betriebe festgestellt wurde. Werden in einem Betrieb in einer Probeneinheit Enterobacteriaceae nachgewiesen, ist die Partie auf Cronobacter spp. (Enterobacter sakazakii) zu untersuchen. Die verantwortliche Person muss zur Zufriedenheit der zuständigen Vollzugsbehörde nachweisen, ob zwischen Enterobacteriaceae und Cronobacter spp. (Enterobacter sakazakii) eine derartige Korrelation besteht.
-[^48]: E. coli wird hier als Indikator für fäkale Kontamination verwendet.
-[^49]: Jede Probenahmeeinheit umfasst eine Mindestanzahl an einzelnen Tieren gemäss EN ISO 6887-3.
-[^50]: Vor allem Fischarten der Familien: Scombridae, Clupeidae, Engraulidae, Coryfenidae, Pomatomidae und Scombraesosidae.
-[^51]: Auf Einzelhandelsebene können einzelne Proben entnommen werden. In diesem Fall gilt die Annahme nach Artikel 5 der Verordnung vom … über den Vollzug der Lebensmittelgesetzgebung (SR …) nicht, nach der die gesamte Partie als unsicher eingestuft werden sollte, es sei denn, das Ergebnis liegt über M.
-[^52]: Vor allem Fischarten der Familien: Scombridae, Clupeidae, Engraulidae, Coryfenidae, Pomatomidae und Scombraesosidae.
-[^53]: Auf Einzelhandelsebene können einzelne Proben entnommen werden. In diesem Fall gilt die Annahme nach Artikel 5 der Verordnung vom … über den Vollzug der Lebensmittelgesetzgebung (SR …) nicht, nach der die gesamte Partie als unsicher eingestuft werden sollte, es sei denn, das Ergebnis liegt über M.
-[^54]: Grenzwert bezogen auf einen Stickstoffgehalt von 20 g/L
-[^55]: Das Kriterium gilt für frisches Geflügelfleisch aus Gallus-gallus-Zuchtherden, von Legehennen, Masthähnchen und aus Zucht- und Masttruthühnerherden.
-[^56]: Einschliesslich des monophasischen Salmonella-typhimurium-Stammes 1,4,[5],12:i:-
-[^57]: Als Sprossen gilt das Produkt, das durch die Keimung von Samen und deren Entwicklung in Wasser oder einem anderen Medium entsteht, und das vor der Bildung vollständiger Laubblätter geerntet wird, um als Lebensmittel mit dem Samen verzehrt zu werden.
-[^58]: Ausgenommen Sprossen, die einem zur Abtötung von Salmonella spp. und STEC wirksamen Behandlungsverfahren unterzogen wurden.
-[^59]: Für die Probenahme und die Untersuchung von Sprossen gelten die Bestimmungen unter Teil 3.
-[^60]: Reptilienfleisch: Essbare Teile, unverarbeitet oder verarbeitet, von Zuchtreptilien.
-[^61]: Die Untersuchungsergebnisse können auch zum Nachweis der Wirksamkeit des HACCP-gestützten Verfahrens oder der guten Hygienepraxis dienen.
-[^62]: Bei Nummern 2.1.3–2.1.5: m = M
-[^63]: Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^64]: Die Grenzwerte (m und M) gelten nur für im destruktiven Verfahren entnommene Proben. Der tagesdurchschnittliche Log-Wert wird berechnet, indem zunächst ein Log-Wert jedes einzelnen Untersuchungsergebnisses ermittelt und dann der Durchschnitt dieser Log-Werte berechnet wird.
-[^65]: Die Grenzwerte (m und M) gelten nur für im destruktiven Verfahren entnommene Proben. Der tagesdurchschnittliche Log-Wert wird berechnet, indem zunächst ein Log-Wert jedes einzelnen Untersuchungsergebnisses ermittelt und dann der Durchschnitt dieser Log-Werte berechnet wird.
-[^66]: Die Anzahl der Proben, in denen Salmonellen nachgewiesen wurden. Der Wert c ist zu überprüfen, damit die Fortschritte bei der Verringerung der Salmonellenprävalenz berücksichtigt werden können.
-[^67]: Die Anzahl der Proben, in denen Salmonellen nachgewiesen wurden. Der Wert c ist zu überprüfen, damit die Fortschritte bei der Verringerung der Salmonellenprävalenz berücksichtigt werden können.
-[^68]: Bei Nummern 2.1.3–2.1.6: m = M
-[^69]: Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^70]: Wird Salmonella spp. nachgewiesen, so werden die Isolate für den Nachweis von Salmonella typhimurium und Salmonella enteritidis weiter serotypisiert, damit die Einhaltung des mikrobiologischen Kriteriums nach Teil 1 Nummer 1.28 verifiziert werden kann.
-[^71]: Die Anzahl der Proben, in denen Salmonellen nachgewiesen wurden. Der Wert c ist zu überprüfen, damit die Fortschritte bei der Verringerung der Salmonellenprävalenz berücksichtigt werden können.
-[^72]: Ab dem 1.1.2025: c = 10
-[^73]: Dieses Kriterium gilt nicht für auf Einzelhandelsebene erzeugtes Hackfleisch, sofern die Haltbarkeitsdauer des Erzeugnisses weniger als 24 Stunden beträgt.
-[^74]: E. coli wird hier als Indikator für fäkale Kontamination verwendet.
-[^75]: E. coli wird hier als Indikator für fäkale Kontamination verwendet.
-[^76]: E. coli wird hier als Indikator für fäkale Kontamination verwendet.
-[^77]: Bei Nummern 2.2.1, 2.2.8, 2.2.10 und 2.2.11: m = M
-[^78]: Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^79]: Dieses Kriterium gilt nicht für Erzeugnisse, die zur weiteren Verarbeitung in der Lebensmittelindustrie bestimmt sind.
-[^80]: E. coli wird hier als Hygieneindikator verwendet.
-[^81]: In der Regel ist dies für Weichkäse und Halbhartkäse beim Prozessschritt «Käse vor Salzbad», für Hart- und Extrahartkäse beim Prozessschritt «Start Brennen» (nur Bruchkörner entnehmen).
-[^82]: Dieses Kriterium gilt nicht, wenn die verantwortliche Person zur Zufriedenheit der zuständigen Vollzugsbehörde nachweisen kann, dass kein Risiko einer Belastung mit Staphylokokken-Enterotoxinen besteht.
-[^83]: Dieses Kriterium gilt nicht, wenn die verantwortliche Person zur Zufriedenheit der zuständigen Vollzugsbehörde nachweisen kann, dass kein Risiko einer Belastung mit Staphylokokken-Enterotoxinen besteht.
-[^84]: Dieses Kriterium gilt nicht, wenn die verantwortliche Person zur Zufriedenheit der zuständigen Vollzugsbehörde nachweisen kann, dass kein Risiko einer Belastung mit Staphylokokken-Enterotoxinen besteht.
-[^85]: E. coli wird hier als Hygieneindikator verwendet.
-[^86]: Dieses Kriterium gilt nicht für Erzeugnisse, die zur weiteren Verarbeitung in der Lebensmittelindustrie bestimmt sind.
-[^87]: Nur Speiseeis, das Milchbestandteile enthält.
-[^88]: Eine Paralleluntersuchung auf Enterobacteriaceae und Cronobacter spp. ist durchzuführen, sofern nicht eine Korrelation zwischen diesen Mikroorganismen auf Ebene der einzelnen Betriebe festgestellt wurde. Werden in einem Betrieb in einer Probeneinheit Enterobacteriaceae nachgewiesen, ist die Partie auch auf Cronobacter spp. zu untersuchen. Die verantwortliche Person muss zur Zufriedenheit der zuständigen Vollzugsbehörde nachweisen, ob zwischen Enterobacteriaceae und Cronobacter spp. eine derartige Korrelation besteht.
-[^89]: 1 ml Inoculum wird auf eine Petrischale (140 mm Durchmesser) oder auf 3 Petrischalen (je 90 mm Durchmesser) aufgebracht.
-[^90]: Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^91]: Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^30]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^31]: Aufgehoben durch Ziff. I der V des EDI vom 8. Dez. 2023, mit Wirkung seit 1. Febr. 2024 (AS 2023 829).
+[^32]: SR 817.022.108
+[^33]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 829).
+[^34]: SR 916.351.021.1
+[^35]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 829).
+[^36]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
+[^37]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
+[^38]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
+[^39]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^40]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
+[^41]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 829).
+[^42]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
+[^43]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
+[^44]: [AS 2005 6521; 2006 5129; 2008 1167, 6125; 2009 2393; 2010 4773; 2013 5307]
+[^45]: [AS 2009 2395]
+[^46]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2429).
+[^47]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 829).
+[^48]: Bei Nummern Bei Nummern 1.1–1.25, 1.27a, 1.28 und 1.30: m = M.
+[^49]: Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^50]: Eine regelmässige Untersuchung anhand des Kriteriums ist unter normalen Umständen bei folgenden genussfertigen Lebensmitteln nicht sinnvoll: – bei Lebensmitteln, die einer Wärmebehandlung oder einer anderen Verarbeitung unterzogen wurden, durch die Listeria monocytogenes abgetötet werden, wenn eine erneute Kontamination nach der Verarbeitung nicht möglich ist (z. B. bei in der Endverpackung wärmebehandelten Erzeugnissen); – bei frischem nicht zerkleinertem und nicht verarbeitetem Obst und Gemüse; – bei Brot, Keksen und ähnlichen Erzeugnissen; – bei in Flaschen abgefülltem oder abgepacktem Wasser, alkoholfreien Getränken, Bier, Apfelwein, Wein, Spirituosen und ähnlichen Erzeugnissen; – bei Zucker, Honig und Süsswaren, einschliesslich Kakao- und Schokoladeerzeugnissen; – bei lebenden Muscheln; – bei Speisesalz.
+[^51]: Die verantwortliche Person muss zur Zufriedenheit der zuständigen Vollzugsbehörde nachweisen können, dass das Erzeugnis während der gesamten Haltbarkeitsdauer den Wert von 100 KBE/g nicht übersteigt.
+[^52]: 1 ml Inoculum wird auf eine Petrischale (140 mm Durchmesser) oder auf 3 Petrischalen (je 90 mm Durchmesser) aufgebracht.
+[^53]: Dieses Kriterium gilt für Erzeugnisse, bevor sie die unmittelbare Kontrolle der verantwortlichen Person des Herstellerbetriebs verlassen, wenn diese nicht zur Zufriedenheit der zuständigen Vollzugsbehörde nachweisen kann, dass das Erzeugnis den Grenzwert von 100 KBE/g während der gesamten Haltbarkeitsdauer nicht überschreitet.
+[^54]: Eine regelmässige Untersuchung anhand des Kriteriums ist unter normalen Umständen bei folgenden genussfertigen Lebensmitteln nicht sinnvoll: – bei Lebensmitteln, die einer Wärmebehandlung oder einer anderen Verarbeitung unterzogen wurden, durch die Listeria monocytogenes abgetötet werden, wenn eine erneute Kontamination nach der Verarbeitung nicht möglich ist (z. B. bei in der Endverpackung wärmebehandelten Erzeugnissen); – bei frischem nicht zerkleinertem und nicht verarbeitetem Obst und Gemüse; – bei Brot, Keksen und ähnlichen Erzeugnissen; – bei in Flaschen abgefülltem oder abgepacktem Wasser, alkoholfreien Getränken, Bier, Apfelwein, Wein, Spirituosen und ähnlichen Erzeugnissen; – bei Zucker, Honig und Süsswaren, einschliesslich Kakao- und Schokoladeerzeugnissen; – bei lebenden Muscheln; – bei Speisesalz.
+[^55]: Erzeugnisse mit einem pH-Wert von ≤ 4,4 oder aw-Wert von ≤ 0,92, Erzeugnisse mit einem pH-Wert von ≤ 5,0 und aw-Wert von ≤ 0,94; Erzeugnisse mit einer Haltbarkeitsdauer von weniger als 5 Tagen werden automatisch dieser Kategorie zugeordnet. Andere Lebensmittelkategorien können vorbehaltlich einer wissenschaftlichen Begründung ebenfalls zu dieser Kategorie zählen.
+[^56]: 1 ml Inoculum wird auf eine Petrischale (140 mm Durchmesser) oder auf 3 Petrischalen (je 90 mm Durchmesser) aufgebracht.
+[^57]: Ausgenommen Erzeugnisse, für die die verantwortliche Person zur Zufriedenheit der zuständigen Vollzugsbehörde nachweisen kann, dass aufgrund der Reifungszeit und, wo angemessen, des aw-Wertes des Erzeugnisses kein Salmonellenrisiko besteht.
+[^58]: Nur Speiseeis, das Milchbestandteile enthält.
+[^59]: Ausgenommen Sprossen, die einem zur Abtötung von Salmonella spp. und STEC wirksamen Behandlungsverfahren unterzogen wurden.
+[^60]: «Nicht pasteurisiert» bedeutet, dass der Saft keiner Pasteurisierung durch Zeit-/Temperaturkombination und keinen anderen validierten Verfahren unterzogen wurde, mit denen eine der Pasteurisierung im Hinblick auf ihre Wirkung auf Salmonellen gleichwertige bakterizide Wirkung erzielt wird
+[^61]: Eine Paralleluntersuchung auf Enterobacteriaceae und Cronobacter spp. ist durchzuführen, sofern nicht eine Korrelation zwischen diesen Mikroorganismen auf Ebene der einzelnen Betriebe festgestellt wurde. Werden in einem Betrieb in einer Probeneinheit Enterobacteriaceae nachgewiesen, so ist die Partie auf Cronobacter spp. zu untersuchen. Die verantwortliche Person muss zur Zufriedenheit der zuständigen Vollzugsbehörde nachweisen, ob zwischen Enterobacteriaceae und Cronobacter spp. eine derartige Korrelation besteht.
+[^62]: E. coli wird hier als Indikator für fäkale Kontamination verwendet.
+[^63]: Jede Probenahmeeinheit umfasst eine Mindestanzahl an einzelnen Tieren gemäss EN ISO 6887-3.
+[^64]: Vor allem Fischarten der Familien: Scombridae, Clupeidae, Engraulidae, Coryfenidae, Pomatomidae und Scombraesosidae.
+[^65]: Auf Einzelhandelsebene können einzelne Proben entnommen werden. In diesem Fall gilt die Annahme nach Artikel 5 der Verordnung vom … über den Vollzug der Lebensmittelgesetzgebung (SR …) nicht, nach der die gesamte Partie als unsicher eingestuft werden sollte, es sei denn, das Ergebnis liegt über M.
+[^66]: Vor allem Fischarten der Familien: Scombridae, Clupeidae, Engraulidae, Coryfenidae, Pomatomidae und Scombraesosidae.
+[^67]: Auf Einzelhandelsebene können einzelne Proben entnommen werden. In diesem Fall gilt die Annahme nach Artikel 5 der Verordnung vom … über den Vollzug der Lebensmittelgesetzgebung (SR …) nicht, nach der die gesamte Partie als unsicher eingestuft werden sollte, es sei denn, das Ergebnis liegt über M.
+[^68]: Grenzwert bezogen auf einen Stickstoffgehalt von 20 g/L
+[^69]: Das Kriterium gilt für frisches Geflügelfleisch aus Gallus-gallus-Zuchtherden, von Legehennen, Masthähnchen und aus Zucht- und Masttruthühnerherden.
+[^70]: Einschliesslich des monophasischen Salmonella-typhimurium-Stammes 1,4,[5],12:i:-
+[^71]: Als Sprossen gilt das Produkt, das durch die Keimung von Samen und deren Entwicklung in Wasser oder einem anderen Medium entsteht, und das vor der Bildung vollständiger Laubblätter geerntet wird, um als Lebensmittel mit dem Samen verzehrt zu werden.
+[^72]: Ausgenommen Sprossen, die einem zur Abtötung von Salmonella spp. und STEC wirksamen Behandlungsverfahren unterzogen wurden.
+[^73]: Für die Probenahme und die Untersuchung von Sprossen gelten die Bestimmungen unter Teil 3.
+[^74]: Reptilienfleisch: Essbare Teile, unverarbeitet oder verarbeitet, von Zuchtreptilien.
+[^75]: Die Untersuchungsergebnisse können auch zum Nachweis der Wirksamkeit des HACCP-gestützten Verfahrens oder der guten Hygienepraxis dienen.
+[^76]: Bei Nummern 2.1.3–2.1.5: m = M
+[^77]: Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^78]: Die Grenzwerte (m und M) gelten nur für im destruktiven Verfahren entnommene Proben. Der tagesdurchschnittliche Log-Wert wird berechnet, indem zunächst ein Log-Wert jedes einzelnen Untersuchungsergebnisses ermittelt und dann der Durchschnitt dieser Log-Werte berechnet wird.
+[^79]: Die Grenzwerte (m und M) gelten nur für im destruktiven Verfahren entnommene Proben. Der tagesdurchschnittliche Log-Wert wird berechnet, indem zunächst ein Log-Wert jedes einzelnen Untersuchungsergebnisses ermittelt und dann der Durchschnitt dieser Log-Werte berechnet wird.
+[^80]: Die Anzahl der Proben, in denen Salmonellen nachgewiesen wurden. Der Wert c ist zu überprüfen, damit die Fortschritte bei der Verringerung der Salmonellenprävalenz berücksichtigt werden können.
+[^81]: Die Anzahl der Proben, in denen Salmonellen nachgewiesen wurden. Der Wert c ist zu überprüfen, damit die Fortschritte bei der Verringerung der Salmonellenprävalenz berücksichtigt werden können.
+[^82]: Bei Nummern 2.1.3–2.1.6: m = M
+[^83]: Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^84]: Wird Salmonella spp. nachgewiesen, so werden die Isolate für den Nachweis von Salmonella typhimurium und Salmonella enteritidis weiter serotypisiert, damit die Einhaltung des mikrobiologischen Kriteriums nach Teil 1 Nummer 1.28 verifiziert werden kann.
+[^85]: Die Anzahl der Proben, in denen Salmonellen nachgewiesen wurden. Der Wert c ist zu überprüfen, damit die Fortschritte bei der Verringerung der Salmonellenprävalenz berücksichtigt werden können.
+[^86]: Ab dem 1.1.2025: c = 10
+[^87]: Dieses Kriterium gilt nicht für auf Einzelhandelsebene erzeugtes Hackfleisch, sofern die Haltbarkeitsdauer des Erzeugnisses weniger als 24 Stunden beträgt.
+[^88]: E. coli wird hier als Indikator für fäkale Kontamination verwendet.
+[^89]: E. coli wird hier als Indikator für fäkale Kontamination verwendet.
+[^90]: E. coli wird hier als Indikator für fäkale Kontamination verwendet.
+[^91]: Bei Nummern 2.2.1, 2.2.8, 2.2.10 und 2.2.11: m = M
 [^92]: Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^93]: «Nicht pasteurisiert» bedeutet, dass der Saft keiner Pasteurisierung durch Zeit-/Temperaturkombination bzw. keinen anderen validierten Verfahren unterzogen wurde, mit denen eine der Pasteurisierung im Hinblick auf ihre Wirkung auf E.Coli gleichwertige bakterizide Wirkung erzielt wird.
-[^94]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^93]: Dieses Kriterium gilt nicht für Erzeugnisse, die zur weiteren Verarbeitung in der Lebensmittelindustrie bestimmt sind.
+[^94]: E. coli wird hier als Hygieneindikator verwendet.
+[^95]: In der Regel ist dies für Weichkäse und Halbhartkäse beim Prozessschritt «Käse vor Salzbad», für Hart- und Extrahartkäse beim Prozessschritt «Start Brennen» (nur Bruchkörner entnehmen).
+[^96]: Dieses Kriterium gilt nicht, wenn die verantwortliche Person zur Zufriedenheit der zuständigen Vollzugsbehörde nachweisen kann, dass kein Risiko einer Belastung mit Staphylokokken-Enterotoxinen besteht.
+[^97]: Dieses Kriterium gilt nicht, wenn die verantwortliche Person zur Zufriedenheit der zuständigen Vollzugsbehörde nachweisen kann, dass kein Risiko einer Belastung mit Staphylokokken-Enterotoxinen besteht.
+[^98]: Dieses Kriterium gilt nicht, wenn die verantwortliche Person zur Zufriedenheit der zuständigen Vollzugsbehörde nachweisen kann, dass kein Risiko einer Belastung mit Staphylokokken-Enterotoxinen besteht.
+[^99]: E. coli wird hier als Hygieneindikator verwendet.
+[^100]: Dieses Kriterium gilt nicht für Erzeugnisse, die zur weiteren Verarbeitung in der Lebensmittelindustrie bestimmt sind.
+[^101]: Nur Speiseeis, das Milchbestandteile enthält.
+[^102]: Eine Paralleluntersuchung auf Enterobacteriaceae und Cronobacter spp. ist durchzuführen, sofern nicht eine Korrelation zwischen diesen Mikroorganismen auf Ebene der einzelnen Betriebe festgestellt wurde. Werden in einem Betrieb in einer Probeneinheit Enterobacteriaceae nachgewiesen, ist die Partie auch auf Cronobacter spp. zu untersuchen. Die verantwortliche Person muss zur Zufriedenheit der zuständigen Vollzugsbehörde nachweisen, ob zwischen Enterobacteriaceae und Cronobacter spp. eine derartige Korrelation besteht.
+[^103]: 1 ml Inoculum wird auf eine Petrischale (140 mm Durchmesser) oder auf 3 Petrischalen (je 90 mm Durchmesser) aufgebracht.
+[^104]: Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^105]: Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^106]: Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^107]: «Nicht pasteurisiert» bedeutet, dass der Saft keiner Pasteurisierung durch Zeit-/Temperaturkombination bzw. keinen anderen validierten Verfahren unterzogen wurde, mit denen eine der Pasteurisierung im Hinblick auf ihre Wirkung auf E.Coli gleichwertige bakterizide Wirkung erzielt wird.
+[^108]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.

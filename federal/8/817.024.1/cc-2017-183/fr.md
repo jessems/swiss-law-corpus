@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/183"
 title: "Ordonnance du DFI du 16 décembre 2016 sur l'hygiène dans les activités liées aux denrées alimentaires (Ordonnance du DFI sur l'hygiène, OHyg)"
 short: "OHyg"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/183/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-183-20200701-fr-xml-5.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/183/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-183-20240201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur l’hygiène dans les activités liées aux denrées al
 
 (Ordonnance du DFI sur l’hygiène, OHyg)
 
-du 16 décembre 2016 (État le 1<sup>er</sup> juillet 2020)
+du 16 décembre 2016 (État le 1<sup>er</sup> février 2024)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -195,6 +195,8 @@ Il y a lieu de satisfaire en particulier si nécessaire aux exigences suivantes:
 
 <sup>7</sup> Les conteneurs destinés au transport de denrées alimentaires qui doivent être maintenues à température contrôlée doivent être conçus de manière que les denrées alimentaires puissent être maintenues à la température adaptée et qu’un contrôle de la température de transport soit possible.
 
+<sup>8</sup> Les équipements et les conteneurs destinés au transport ou à l’entreposage de l’une des substances ou de l’un des produits provoquant des allergies ou d’autres réactions indésirables visés à l’annexe 6 de l’ordonnance du DFI du 16 décembre 2016 concernant l’information sur les denrées alimentaires (OIDAl)[^7] ne peuvent pas être utilisés pour le transport ou l’entreposage de denrées alimentaires qui ne contiennent pas la substance ou le produit en question, à moins que les équipements et les conteneurs servant au transport aient été nettoyés et contrôlés au moins pour vérifier l’absence de résidus visibles de cette substance ou de ce produit.[^8]
+
 ###### Art. 13 Équipements
 
 <sup>1</sup>
@@ -236,7 +238,7 @@ Font exception:
 
 ###### Art. 16 Alimentation en eau
 
-<sup>1</sup> Les établissements du secteur alimentaire doivent disposer, en quantité suffisante, d’eau potable conforme à l’ordonnance du DFI du 16 décembre 2016 sur l’eau potable et l’eau des installations de baignade et de douche accessibles au public[^7].
+<sup>1</sup> Les établissements du secteur alimentaire doivent disposer, en quantité suffisante, d’eau potable conforme à l’ordonnance du DFI du 16 décembre 2016 sur l’eau potable et l’eau des installations de baignade et de douche accessibles au public[^9].
 
 <sup>2</sup> Le recours à l’eau potable est indispensable dès lors qu’il est nécessaire d’éviter toute contamination des denrées alimentaires.
 
@@ -324,7 +326,12 @@ La personne responsable règle l’accès des personnes étrangères à l’éta
 
 <sup>3</sup> Les produits surgelés doivent être conservés à une température égale ou inférieure à –18 °C. La chaîne du froid ne doit pas être interrompue. La température d’entreposage peut être moins basse pendant une courte durée durant le transport ou lors du dégivrage des appareils frigorifiques dans le commerce de détail. La température des produits doit toutefois rester inférieure ou égale à –15 °C dans les couches superficielles.
 
-<sup>4</sup> Les denrées alimentaires surgelées doivent être préemballées. Font exception à cette règle les matières premières et les produits intermédiaires destinés à la transformation industrielle ou artisanale.
+<sup>4</sup>
+
+Les denrées alimentaires congelées doivent être préemballées. Font exception à cette règle:
+
+- a. les matières premières et les produits intermédiaires destinés à la transformation industrielle ou artisanale;
+- b. les denrées alimentaires congelées du commerce de détail, qui sont remises directement au consommateur.[^10]
 
 <sup>5</sup> La décongélation de denrées alimentaires surgelées doit être effectuée de manière à réduire autant que possible le risque de prolifération de microorganismes pathogènes ou la formation de toxines dans les denrées alimentaires. Pendant la décongélation, les denrées alimentaires doivent être soumises à des températures qui n’entraînent pas de risque pour la santé. Tout liquide de décongélation présentant un risque pour la santé doit pouvoir s’écouler de manière appropriée. Après leur décongélation, les denrées alimentaires doivent être traitées de manière à réduire autant que possible le risque de prolifération de microorganismes pathogènes ou la formation de toxines.
 
@@ -369,6 +376,29 @@ Les denrées alimentaires remises aux consommateurs dans des récipients fermés
 
 <sup>3</sup> Le maintien au froid et le maintien au chaud de denrées alimentaires et de mets doivent être assurés en permanence à l’aide de dispositifs thermométriques adéquats et d’installations adaptées à la réfrigération, à la surgélation ou au maintien au chaud et surveillés dans le cadre de l’autocontrôle.
 
+# Chapitre 4a[^11] Redistribution des denrées alimentaires
+
+###### Art. 27a
+
+<sup>1</sup>
+
+Les établissements du secteur alimentaire qui redistribuent des denrées alimentaires vérifient régulièrement que les denrées alimentaires relevant de leur responsabilité ne sont pas préjudiciables à la santé et, conformément à l’art. 7, al. 2, de la loi du 20 juin 2014 sur les denrées alimentaires[^12], qu’elles sont propres à la consommation humaine. Si le résultat de la vérification est satisfaisant, les établissements peuvent redistribuer les denrées alimentaires en se conformant aux dispositions de l’al. 2:
+
+- a. avant l’expiration de la date limite de consommation, lorsque celle-ci est indiquée sur les denrées concernées, conformément à l’art. 13, al. 2 OIDAl[^13];
+- b. jusqu’à la date de durabilité minimale et après cette date, lorsque les denrées concernées portent une date de durabilité minimale, conformément à l’art. 13, al. 1, OIDAl;
+- c. en tout temps, dans le cas de denrées alimentaires pour lesquelles l’indication de la date de durabilité minimale n’est pas requise, conformément à l’annexe 8, ch. 1.4, OIDAl.
+
+<sup>2</sup>
+
+Les établissements du secteur alimentaire qui sont en contact avec les denrées alimentaires visées à l’al. 1 vérifient que les denrées alimentaires ne sont pas préjudiciables à la santé et qu’elles sont propres à la consommation humaine, en tenant compte au moins des éléments suivants:
+
+- a. la date de durabilité minimale ou la date limite de consommation; il s’agit de garantir que la durée de conservation restante est suffisante pour permettre une redistribution sûre et une utilisation par le consommateur final qui soit sans danger pour la santé;
+- b. le cas échéant, l’intégrité de l’emballage;
+- c. les conditions correctes d’entreposage et de transport, y compris les exigences en vigueur en matière de température;
+- d. le cas échéant, la date de congélation, conformément à l’annexe 8, ch. 3, OIDAl;
+- e. les propriétés organoleptiques;
+- f. la garantie de la traçabilité.
+
 # Chapitre 5 Dispositions spécifiques s’appliquant aux denrées alimentaires d’origine animale
 
 ## Section 1 Viande et produits dérivés
@@ -397,17 +427,17 @@ L’établissement doit disposer:
 
 <sup>1</sup>
 
-La viande et ses produits dérivés doivent être réfrigérés aussi rapidement que possible après l’abattage ou la fabrication et être maintenus aux températures à cœur suivantes:[^8]
+La viande et ses produits dérivés doivent être réfrigérés aussi rapidement que possible après l’abattage ou la fabrication et être maintenus aux températures à cœur suivantes:[^14]
 
 - a. viande d’ongulés domestiques, de reptiles d’élevage et de gibier, sauf les oiseaux sauvages, les lapins de garenne et les lièvres: 7 °C;
 - b. viande de volaille domestique, de ratites, de lapins domestiques, d’oiseaux sauvages, de lapins de garenne, de lièvres, de marmottes et de ragondins: 4 °C;
 - c. préparations de viande et produits à base de viande: 4 °C;
-- d. sous-produits d’abattage, tels que les abats, le sang, des espèces animales énumérées à l’art. 2, let. a à f, de l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires d’origine animale[^9]: 3 °C;
+- d. sous-produits d’abattage, tels que les abats, le sang, des espèces animales énumérées à l’art. 2, let. a à f, de l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires d’origine animale[^15]: 3 °C;
 - e. viande hachée: 2 °C.
 
 <sup>2</sup> S’agissant de la viande d’ongulés domestiques, il y a lieu de prévoir une ventilation adéquate durant la réfrigération afin d’éviter toute formation d’eau de condensation à la surface des viandes.
 
-<sup>3</sup> La viande et ses produits dérivés destinés à la surgélation doivent être immédiatement surgelés et conservés à l’état surgelé pendant l’entreposage et le transport. Une période de stabilisation est autorisée avant la congélation si nécessaire. Ces exigences ne s’appliquent pas aux établissements de commerce de détail, tant que la sécurité des denrées alimentaires reste garantie à tout moment.[^10]
+<sup>3</sup> La viande et ses produits dérivés destinés à la surgélation doivent être immédiatement surgelés et conservés à l’état surgelé pendant l’entreposage et le transport. Une période de stabilisation est autorisée avant la congélation si nécessaire. Ces exigences ne s’appliquent pas aux établissements de commerce de détail, tant que la sécurité des denrées alimentaires reste garantie à tout moment.[^16]
 
 <sup>4</sup>
 
@@ -426,9 +456,9 @@ Les carcasses, les demi-carcasses, les quartiers ou les demi-carcasses découpé
 - d. l’établissement du secteur alimentaire doit informer les autorités compétentes du lieu de destination avant de recevoir pour la première fois les carcasses, les demi-carcasses, les quartiers ou les demi-carcasses découpées en trois morceaux de gros n’atteignant pas la température stipulée à l’al. 1, let. a, avant le transport;
 - e. le véhicule de transport est équipé d’un instrument qui surveille et enregistre la température de l’air à l’intérieur du véhicule et la durée du transport, ce qui permet de vérifier le respect des conditions;
 - f. seuls les morceaux de viande ayant une température à cœur de 15 °C au début du transport peuvent être transportés, en vertu des dispositions du présent alinéa, dans le même compartiment que des morceaux de viande déjà réfrigérés à la température prévue à l’al. 1, let. a;
-- g. le lot est accompagné d’une déclaration (bulletin de livraison, p. ex.) établie par l’abattoir ou l’établissement de découpe attenant à l’abattoir qui indique quels morceaux de viande sont transportées selon les dispositions du présent alinéa.[^11]
+- g. le lot est accompagné d’une déclaration (bulletin de livraison, p. ex.) établie par l’abattoir ou l’établissement de découpe attenant à l’abattoir qui indique quels morceaux de viande sont transportées selon les dispositions du présent alinéa.[^17]
 
-<sup>4ter</sup> Dans le cas des transports de plus de six heures ou des transports internationaux vers l’Union européenne, les conditions de transport définies à l’art. 1 du règlement (UE) 2017/1981[^12] s’appliquent en ce qui concerne les températures pendant le transport de la viande.[^13]
+<sup>4ter</sup> Dans le cas des transports de plus de six heures ou des transports internationaux vers l’Union européenne, les conditions de transport définies à l’art. 1 du règlement (UE) 2017/1981[^18] s’appliquent en ce qui concerne les températures pendant le transport de la viande.[^19]
 
 <sup>5</sup> La viande et ses produits dérivés présentés à la vente doivent être maintenus à une température n’excédant pas 5 °C.
 
@@ -444,7 +474,7 @@ Les prescriptions de température ne s’appliquent pas:
 
 <sup>1</sup> La viande peut être découpée avant d’avoir atteint les températures fixées à l’art. 29, al. 1, lorsque l’atelier de découpe se trouve sur le même site que les abattoirs ou lorsque les carcasses fraîchement abattues ont été transportées jusqu’au lieu de transformation dans les 2 heures après l’abattage.
 
-<sup>1bis</sup> Les carcasses, les demi-carcasses, les quartiers ou les demi-carcasses découpées en un maximum de trois morceaux de gros peuvent être désossés et découpés avant d’avoir atteint la température visée à l’art. 29, al. 1, let. a, lorsqu’ils ont été transportés au titre de la dérogation prévue à l’art. 29, al. 4<sup>bis</sup>. Dans ce cas, tout au long du travail de découpe ou de désossage, la viande doit être soumise à des températures de l’air assurant une diminution continue de la température de la viande. Dès qu’elle est découpée et, le cas échéant, emballée, la viande doit être réfrigérée à la température visée à l’art. 29, al. 1, let. a.[^14]
+<sup>1bis</sup> Les carcasses, les demi-carcasses, les quartiers ou les demi-carcasses découpées en un maximum de trois morceaux de gros peuvent être désossés et découpés avant d’avoir atteint la température visée à l’art. 29, al. 1, let. a, lorsqu’ils ont été transportés au titre de la dérogation prévue à l’art. 29, al. 4<sup>bis</sup>. Dans ce cas, tout au long du travail de découpe ou de désossage, la viande doit être soumise à des températures de l’air assurant une diminution continue de la température de la viande. Dès qu’elle est découpée et, le cas échéant, emballée, la viande doit être réfrigérée à la température visée à l’art. 29, al. 1, let. a.[^20]
 
 <sup>2</sup> Si un établissement est autorisé pour la découpe de viandes issues de différentes espèces animales, il y a lieu de prendre toutes les mesures nécessaires pour éviter les contaminations croisées. Les opérations de découpe doivent être effectuées à des moments ou dans des locaux distincts.
 
@@ -489,7 +519,7 @@ En cas de fabrication de viande séparée mécaniquement, les matières premièr
 
 <sup>5</sup> Une fois congelée, la viande séparée mécaniquement ne doit pas être entreposée pendant plus de 3 mois. Elle ne doit pas être recongelée après décongélation.
 
-<sup>6</sup> Un lot de viande séparée mécaniquement qui ne remplit manifestement pas le critère microbiologique défini à l’annexe 1, partie 1, ch. 1.7, ne peut être utilisé dans la chaîne alimentaire que pour fabriquer des produits à base de viande traités par la chaleur dans des établissements autorisés selon l’art. 21 ODAlOUs.[^15]
+<sup>6</sup> Un lot de viande séparée mécaniquement qui ne remplit manifestement pas le critère microbiologique défini à l’annexe 1, partie 1, ch. 1.7, ne peut être utilisé dans la chaîne alimentaire que pour fabriquer des produits à base de viande traités par la chaleur dans des établissements autorisés selon l’art. 21 ODAlOUs.[^21]
 
 ###### Art. 33 Remise de foie de volaille
 
@@ -554,7 +584,7 @@ Les dispositions suivantes s’appliquent au processus de fabrication du collag�
 - b.
   les autres matières premières sont soumises à un procédé de transformation comportant un lavage et une adaptation du pH au moyen d’un acide ou d’un alcali, suivi d’un des procédés suivants:
   - 1. un ou plusieurs rinçages suivis d’une filtration et d’un broyage ou d’une extrusion,
-  - 2. un procédé agréé équivalent.[^16]
+  - 2. un procédé agréé équivalent.[^22]
 
 <sup>4</sup> Après avoir été soumis au procédé visé à l’al. 3, le collagène peut subir un processus de séchage.
 
@@ -578,21 +608,7 @@ Chaque établissement de transformation doit comporter:
 
 <sup>1</sup> Les matières premières servant à la fabrication de graisses animales fondues et de cretons doivent être transportées et entreposées dans de bonnes conditions d’hygiène et à une température à cœur ne dépassant pas 7 °C avant d’être fondues. Elles peuvent toutefois être entreposées et transportées sans réfrigération active pour autant qu’elles soient fondues dans les 12 heures suivant le jour de leur obtention.
 
-<sup>2</sup>
-
-Les cretons qui sont obtenus à une température inférieure ou égale à 70 °C doivent être entreposés:
-
-- a. à une température ne dépassant pas 7 °C pendant une période de 24 heures au maximum, ou
-- b. à l’état surgelé.
-
-<sup>3</sup>
-
-Les cretons qui sont obtenus à une température supérieure à 70 °C et qui ont un taux d’humidité supérieur ou égal à 10 % (m/m) doivent être entreposés:
-
-- a. à une température ne dépassant pas 7 °C pendant une période de 48 heures au maximum ou à toute combinaison de durée et de température ayant le même effet, ou
-- b. à l’état surgelé.
-
-<sup>4</sup> Les cretons qui sont obtenus à une température supérieure à 70 °C et qui ont un taux d’humidité inférieur à 10 % (m/m) ne font l’objet d’aucune prescription d’entreposage particulière.
+<sup>2</sup> à <sup>4</sup> ...[^23]
 
 ## Section 5 Coquillages vivants
 
@@ -628,7 +644,7 @@ Pendant la vente ou l’entreposage des produits de la pêche:
 
 <sup>4</sup> Les opérations telles que le filetage et le tranchage doivent être réalisées de telle sorte que la contamination ou la souillure des filets et des tranches soit évitée. Les filets et les tranches ne doivent pas séjourner sur les tables de travail au-delà de la durée nécessaire à leur préparation. Les filets et les tranches doivent être conditionnés et, s’il y a lieu, emballés et réfrigérés le plus vite possible après leur préparation.
 
-<sup>5</sup> Les conteneurs utilisés pour le transport, l’expédition ou l’entreposage des produits frais de la pêche doivent être résistants à l’eau et permettre à l’eau de fonte de s’écouler sans rester en contact avec les produits.
+<sup>5</sup> Les conteneurs utilisés pour le transport, l’expédition ou l’entreposage des produits de la pêche frais préparés, non emballés et conservés sous glace, doivent permettre à l’eau de fonte de s’écouler, de sorte qu’elle n’entre pas en contact avec les produits.[^24]
 
 <sup>6</sup> Si les produits de la pêche sont destinés à la surgélation, ils doivent être surgelés le plus rapidement possible et conservés à l’état surgelé. Les locaux d’entreposage doivent être munis d’un système de monitorage de la température, dont la sonde thermique doit être située dans la zone la plus chaude.
 
@@ -709,7 +725,7 @@ Après leur préparation, les cuisses de grenouille doivent être abondamment la
 Cette température peut ne pas être respectée si:
 
 - a. le lait cru est collecté ou transformé dans les 2 heures suivant la traite, ou que
-- b. du fromage au lait cru est fabriqué conformément à l’art. 14, al. 7, de l’ordonnance du DFI du 23 novembre 2005 réglant l’hygiène dans la production laitière[^17].
+- b. du fromage au lait cru est fabriqué conformément à l’art. 14, al. 7, de l’ordonnance du DFI du 23 novembre 2005 réglant l’hygiène dans la production laitière[^25].
 
 ###### Art. 47 Remise de lait cru
 
@@ -734,7 +750,7 @@ Les établissements qui fabriquent des produits laitiers doivent mettre en œuvr
 - b. pour le lait traité par la chaleur et utilisé pour la fabrication de produits laitiers: teneur en germes inférieure à 100 000 par ml à 30 °C;
 - c. pour la crème: teneur en germes inférieure à 300 000 par ml à 30 °C.
 
-<sup>4</sup> Les valeurs énumérées à l’al. 3 doivent être vérifiées selon les méthodes de référence de la norme SN EN ISO 4833-1:2013 «Microbiologie de la chaîne alimentaire – Méthode horizontale pour le dénombrement des micro-organismes – Partie 1: Comptage des colonies à 30 degrés C par la technique d’ensemencement en profondeur»[^18].[^19]
+<sup>4</sup> Les valeurs énumérées à l’al. 3 doivent être vérifiées selon les méthodes de référence de la norme SN EN ISO 4833-1:2013 «Microbiologie de la chaîne alimentaire – Méthode horizontale pour le dénombrement des micro-organismes – Partie 1: Comptage des colonies à 30 degrés C par la technique d’ensemencement en profondeur»[^26].[^27]
 
 ###### Art. 49 Traitement
 
@@ -742,7 +758,7 @@ Les établissements qui fabriquent des produits laitiers doivent mettre en œuvr
 
 Le lait est considéré prêt à la consommation uniquement après avoir subi un traitement suffisant. Sont considérés comme traitements suffisants:
 
-- a.[^20] le chauffage à une température minimale de 72 °C durant 15 secondes ou autres couples température/temps équivalents donnant lieu à une réaction négative de la phosphatase et à une réaction positive de la péroxydase (pasteurisation) ou le chauffage à une température entre 85 et 135 °C donnant lieu en sus à une réaction négative de la péroxydase (pasteurisation haute); l’activité de la phosphatase doit être vérifiée selon les méthodes de référence de la norme SN EN ISO 11816-1:2013 «Lait et produits laitiers – Détermination de l’activité de la phosphatase alcaline – Partie 1: Méthode fluorimétrique pour le lait et les boissons à base de lait»[^21];
+- a.[^28] le chauffage à une température minimale de 72 °C durant 15 secondes ou autres couples température/temps équivalents donnant lieu à une réaction négative de la phosphatase et à une réaction positive de la péroxydase (pasteurisation) ou le chauffage à une température entre 85 et 135 °C donnant lieu en sus à une réaction négative de la péroxydase (pasteurisation haute); l’activité de la phosphatase doit être vérifiée selon les méthodes de référence de la norme SN EN ISO 11816-1:2013 «Lait et produits laitiers – Détermination de l’activité de la phosphatase alcaline – Partie 1: Méthode fluorimétrique pour le lait et les boissons à base de lait»[^29];
 - b. le traitement UHT au sens de l’art. 26, al. 2, let. b;
 - c.
   la stérilisation au sens de l’art. 26, al. 2, let. c, pour autant que soit assurée la stabilité microbiologique des produits après:
@@ -793,7 +809,7 @@ Le lait est considéré prêt à la consommation uniquement après avoir subi un
 
 <sup>2</sup> Ils doivent être entreposés et transportés à une température propre à préserver de façon optimale leurs qualités hygiéniques. La température doit si possible être constante.
 
-<sup>3</sup> Ils doivent être remis aux consommateurs dans un délai n’excédant pas 21 jours après la date de ponte.
+<sup>3</sup> ...[^30]
 
 ###### Art. 55 Établissements de transformation des œufs
 
@@ -832,13 +848,13 @@ Les établissements de transformation des œufs doivent être conçus, construit
 
 ###### Art. 58
 
-Si des matières premières d’origine animale sont utilisées pour fabriquer une denrée alimentaire qui contient également des ingrédients d’origine végétale, comme des raviolis, les matières premières d’origine animale doivent être obtenues et transformées conformément aux dispositions du présent chapitre et de l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires d’origine animale[^22].
+Si des matières premières d’origine animale sont utilisées pour fabriquer une denrée alimentaire qui contient également des ingrédients d’origine végétale, comme des raviolis, les matières premières d’origine animale doivent être obtenues et transformées conformément aux dispositions du présent chapitre et de l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires d’origine animale[^31].
 
 # Chapitre 6 Dispositions spéciales relatives à la transformation hygiénique du lait dans les exploitations d’estivage
 
-###### Art. 59 Principe
+###### Art. 59[^32] Principe
 
-Pour les exploitations d’estivage dans lesquelles le lait est transformé, les dispositions du présent chapitre priment les art. 7, 9, 13, 14, 20 et 48.
+Pour les exploitations d’estivage dans lesquelles le lait est transformé, les dispositions du présent chapitre priment les art. 7, 9, 13, 14, 20 et 48, ainsi que l’art. 14, al. 7, de l’ordonnance du DFI du 23 novembre 2005 réglant l’hygiène dans la production laitière (OHyPL)[^33].
 
 ###### Art. 60 Dispositions particulières s’appliquant aux locaux des exploitations d’estivage
 
@@ -903,7 +919,7 @@ Ils doivent en particulier satisfaire aux exigences suivantes:
 
 <sup>2</sup> Si le lait cru n’est pas transformé immédiatement après la traite, il doit être refroidi à une température de 8 °C ou moins en l’espace de deux heures et être conservé à cette température jusqu’à sa transformation.
 
-<sup>3</sup> Le lait cru peut être conservé à une température supérieure s’il est destiné à la fabrication de fromage. La température d’entreposage ne doit toutefois pas dépasser 18 °C. Si la température d’entreposage dépasse 8 °C, la transformation doit avoir lieu au plus tard 24 heures après la traite la plus ancienne. La sécurité des denrées alimentaires doit être garantie en tout temps.
+<sup>3</sup> Le lait cru peut être conservé à une température supérieure s’il est destiné à la fabrication de fromage, pour autant que des raisons technologiques l’imposent et que la sécurité des denrées alimentaires reste garantie en tout temps.[^34]
 
 # Chapitre 7 Dispositions spécifiques concernant l’analyse et l’échantillonnage microbiologiques
 
@@ -915,13 +931,13 @@ La personne responsable est tenue de prendre toutes les mesures nécessaires, da
 
 - a. les critères d’hygiène des procédés soient respectés pour les matières premières et les denrées alimentaires relevant de son contrôle;
 - b. les critères de sécurité des denrées alimentaires applicables pendant toute la durée de conservation des produits soient respectés dans des conditions de distribution, d’entreposage et d’utilisation raisonnablement prévisibles;
-- c.[^23] les produits fabriqués, transformés ou préparés respectent les valeurs indicatives microbiologiques pour le contrôle des bonnes pratiques pendant leur durée de conservation.
+- c.[^35] les produits fabriqués, transformés ou préparés respectent les valeurs indicatives microbiologiques pour le contrôle des bonnes pratiques pendant leur durée de conservation.
 
 <sup>2</sup> La personne responsable de la fabrication des produits est tenue si nécessaire de conduire des analyses conformément à l’annexe 3 afin d’examiner si les critères sont respectés pendant toute la durée de conservation. Cette disposition s’applique en particulier aux denrées alimentaires prêtes à la consommation permettant le développement de *Listeria monocytogenes* et susceptibles de présenter un risque pour la santé publique lié à cette bactérie.
 
 <sup>3</sup> Lorsque la personne responsable valide ou vérifie le bon fonctionnement de ses procédures fondées sur les principes HACCP ou d’autres mesures de contrôle d’hygiène, elle procède, le cas échéant, à des analyses fondées sur les critères microbiologiques définis à l’annexe 1, parties 1 et 2.
 
-<sup>4</sup> Pour le contrôle des bonnes pratiques, la personne responsable est tenue de procéder au contrôle des valeurs indicatives microbiologiques des produits fabriqués, transformés ou préparés pendant toute leur durée de conservation, conformément aux guides par branche d’activité selon l’art. 80 ODAlOUs. Si la branche n’a fixé aucune valeur indicative microbiologique, l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) peut en définir.[^24]
+<sup>4</sup> Pour le contrôle des bonnes pratiques, la personne responsable est tenue de procéder au contrôle des valeurs indicatives microbiologiques des produits fabriqués, transformés ou préparés pendant toute leur durée de conservation, conformément aux guides par branche d’activité selon l’art. 80 ODAlOUs. Si la branche n’a fixé aucune valeur indicative microbiologique, l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) peut en définir.[^36]
 
 <sup>5</sup> Les établissements qui n’utilisent aucun guide de branche d’activité sont tenus de développer et de respecter un concept de bonnes pratiques équivalent, adapté à l’établissement.
 
@@ -941,7 +957,7 @@ La personne responsable est tenue de prendre toutes les mesures nécessaires, da
 
 <sup>2</sup> La fréquence d’échantillonnage peut être adaptée à la nature et à la taille des établissements du secteur alimentaire pour autant que la sécurité des denrées alimentaires soit en tout temps garantie.
 
-<sup>3</sup> La personne responsable d’un abattoir ou d’un établissement du secteur alimentaire produisant de la viande hachée, des préparations de viande, de la viande séparée mécaniquement ou de la viande fraîche de volaille prélève au moins une fois par semaine des échantillons destinés à une analyse microbiologique. Le jour de l’échantillonnage doit être modifié chaque semaine de manière à ce que chaque jour de la semaine soit couvert.[^25]
+<sup>3</sup> La personne responsable d’un abattoir ou d’un établissement du secteur alimentaire produisant de la viande hachée, des préparations de viande, de la viande séparée mécaniquement ou de la viande fraîche de volaille prélève au moins une fois par semaine des échantillons destinés à une analyse microbiologique. Le jour de l’échantillonnage doit être modifié chaque semaine de manière à ce que chaque jour de la semaine soit couvert.[^37]
 
 <sup>4</sup>
 
@@ -956,11 +972,11 @@ La fréquence d’échantillonnage peut être réduite à:
 
 ###### Art. 69 Échantillonnage des lieux de transformation et des équipements
 
-<sup>1</sup> Des échantillons doivent être prélevés sur les lieux de transformation et les équipements utilisés lorsque ces prélèvements sont nécessaires pour s’assurer du respect des critères. Ces prélèvements doivent être vérifiées selon les méthodes de référence de la norme SN EN ISO 18593:2018 «Microbiologie de la chaîne alimentaire – Méthodes horizontales pour les prélèvements de surface»[^26].[^27]
+<sup>1</sup> Des échantillons doivent être prélevés sur les lieux de transformation et les équipements utilisés lorsque ces prélèvements sont nécessaires pour s’assurer du respect des critères. Ces prélèvements doivent être vérifiées selon les méthodes de référence de la norme SN EN ISO 18593:2018 «Microbiologie de la chaîne alimentaire – Méthodes horizontales pour les prélèvements de surface»[^38].[^39]
 
 <sup>2</sup> Les établissements du secteur alimentaire qui fabriquent des denrées alimentaires prêtes à la consommation susceptibles de présenter un risque pour la santé humaine lié à *Listeria monocytogenes,*doivent prélever des échantillons, sur les lieux de transformation et sur les équipements utilisés, en vue de détecter la présence de *Listeria monocytogenes* dans le cadre de leur plan d’échantillonnage.
 
-<sup>3</sup> Les établissements du secteur alimentaire qui fabriquent des préparations déshydratées pour nourrissons ou des denrées alimentaires déshydratées destinées à des fins médicales spéciales pour nourrissons de moins de six mois, présentant un risque lié à *Cronobacter*spp.*(Enterobacter sakazakii)*, surveillent les lieux de transformation et les équipements utilisés en vue de détecter la présence d’*Enterobacteriaceae* dans le cadre de leur plan d’échantillonnage.
+<sup>3</sup> Les établissements du secteur alimentaire qui fabriquent des préparations déshydratées pour nourrissons ou des denrées alimentaires déshydratées destinées à des fins médicales spéciales pour nourrissons de moins de six mois, présentant un risque lié à Cronobacter spp., surveillent les lieux de transformation et les équipements utilisés en vue de détecter la présence d’Enterobacteriaceae dans le cadre de leur plan d’échantillonnage.[^40]
 
 ###### Art. 70 Analyses de tendances
 
@@ -975,7 +991,7 @@ Lorsque les analyses fondées sur les critères définis à l’annexe 1 donnent
 - a. elle doit découvrir la cause des résultats insatisfaisants en vue de prévenir la réapparition de la contamination microbiologique inacceptable;
 - b. lorsque les analyses fondées sur les critères de sécurité des denrées alimentaires définis à l’annexe 1, partie 1 donnent des résultats insatisfaisants, le produit ou le lot de denrées alimentaires doit être retiré du marché ou rappelé selon l’art. 84 ODAlOUs; cependant, les produits déjà mis sur le marché, qui n’en sont pas encore au stade de la vente au détail, peuvent être soumis à une transformation supplémentaire destinée à éliminer le risque considéré; ce traitement ne peut être effectué que par un établissement du secteur alimentaire autre qu’un établissement de commerce de détail;
 - c. si les résultats concernant les critères d’hygiène des procédés sont insatisfaisants, les mesures prévues à l’annexe 1, partie 2, doivent être prises;
-- d.[^28] en cas de dépassement des valeurs indicatives microbiologiques, les bonnes pratiques sont considérées comme non satisfaites; les mesures correctives requises doivent être prises.
+- d.[^41] en cas de dépassement des valeurs indicatives microbiologiques, les bonnes pratiques sont considérées comme non satisfaites; les mesures correctives requises doivent être prises.
 
 <sup>2</sup> Un produit ou un lot de denrées alimentaires retiré du marché ou rappelé peut être utilisé à d’autres fins que celles auxquelles il était destiné à l’origine, à condition que cette utilisation ne présente aucun danger pour la santé de l’homme ou de l’animal, et qu’elle ait été décidée dans le cadre des procédures fondées sur les principes HACCP et autorisée par l’autorité d’exécution compétente.
 
@@ -983,7 +999,7 @@ Lorsque les analyses fondées sur les critères définis à l’annexe 1 donnent
 
 ###### Art. 72 Actualisation des annexes
 
-<sup>1</sup> L’OSAV adapte les annexes à l’évolution des connaissances scientifiques et techniques et des législations des principaux partenaires commerciaux de la Suisse.[^29]
+<sup>1</sup> L’OSAV adapte les annexes à l’évolution des connaissances scientifiques et techniques et des législations des principaux partenaires commerciaux de la Suisse.[^42]
 
 <sup>2</sup> Il peut édicter des dispositions transitoires.
 
@@ -991,16 +1007,20 @@ Lorsque les analyses fondées sur les critères définis à l’annexe 1 donnent
 
 Sont abrogées:
 
-- a. l’ordonnance du DFI du 23 novembre 2005 sur l’hygiène[^30];
-- b. l’ordonnance du DFI du 11 mai 2009 sur la transformation hygiénique du lait dans les exploitations d’estivage[^31].
+- a. l’ordonnance du DFI du 23 novembre 2005 sur l’hygiène[^43];
+- b. l’ordonnance du DFI du 11 mai 2009 sur la transformation hygiénique du lait dans les exploitations d’estivage[^44].
 
 ###### Art. 74 Disposition transitoire
 
 Un délai transitoire s’applique jusqu’au 30 avril 2018 au critère d’hygiène des procédés pour les *Campylobacter* selon l’annexe 1, partie 2, ch. 2.1.6.
 
-###### Art. 74a[^32] Disposition transitoire de la modification du 27 mai 2020
+###### Art. 74a[^45] Disposition transitoire de la modification du 27 mai 2020
 
 Les denrées alimentaires non conformes à la modification du 27 mai 2020 peuvent encore être importées et fabriquées selon l’ancien droit jusqu’au 30 juin 2021 et remises au consommateur jusqu’à épuisement des stocks.
+
+###### Art. 74b[^46] Disposition transitoire de la modification du 8 décembre 2023
+
+Les denrées alimentaires non conformes à la modification du 8 décembre 2023 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 31 janvier 2025 et remises au consommateur jusqu’à épuisement des stocks.
 
 ###### Art. 75 Entrée en vigueur
 
@@ -1024,26 +1044,26 @@ Partie 3 Dispositions relatives au prélèvement d’échantillons de germes
 
 ## 2.1 Viandes et produits à base de viande
 
-| Catégorie de denrées alimentaires | Microorganismes | Plan d’échantillonnage |  | Limites<sup>[^33]</sup> |  | Méthode d’analyse de référence<sup>[^34]</sup> | Stade d’application du critère | Mesures en cas de résultats insatisfaisants |
+| Catégorie de denrées alimentaires | Microorganismes | Plan d’échantillonnage |  | Limites<sup>[^47]</sup> |  | Méthode d’analyse de référence<sup>[^48]</sup> | Stade d’application du critère | Mesures en cas de résultats insatisfaisants |
 |---|---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |  |
-| 2.1.1 Carcasses de bovins, d’ovins, de caprins et d’équidés[^35] | Nombre de colonies aérobies mésophiles |  |  | 3,5 log UFC/cm<sup>2</sup> log moyen quotidien | 5,0 log UFC/cm<sup>2</sup> log moyen quotidien | SN EN ISO 4833-1 | Carcasses après l’habillage, mais avant le ressuage | Améliorations de l’hygiène de l’abattage et réexamen des contrôles de procédé |
+| 2.1.1 Carcasses de bovins, d’ovins, de caprins et d’équidés[^49] | Nombre de colonies aérobies mésophiles |  |  | 3,5 log UFC/cm<sup>2</sup> log moyen quotidien | 5,0 log UFC/cm<sup>2</sup> log moyen quotidien | SN EN ISO 4833-1 | Carcasses après l’habillage, mais avant le ressuage | Améliorations de l’hygiène de l’abattage et réexamen des contrôles de procédé |
 | [tab] | Enterobacteriaceae |  |  | 1,5 log UFC/cm<sup>2</sup> log moyen quotidien | 2,5 log UFC/cm<sup>2</sup> log moyen quotidien | SN EN ISO 21528-2 | Carcasses après l’habillage, mais avant le ressuage | Améliorations de l’hygiène de l’abattage et réexamen des contrôles de procédé |
 
 | Catégorie de denrées alimentaires | Microorganismes | Plan d’échantillonnage |  | Limites |  | Méthode d’analyse de référence | Stade d’application du critère | Mesures en cas de résultats insatisfaisants |
 |---|---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |  |
-| 2.1.2 Carcasses de porcins[^36] | Nombre de colonies aérobies mésophiles |  |  | 4,0 log UFC/cm<sup>2</sup> log moyen quotidien | 5,0 log UFC/cm<sup>2</sup> log moyen quotidien | SN EN ISO 4833-1 | Carcasses après l’habillage, mais avant le ressuage | Améliorations de l’hygiène de l’abattage et réexamen des contrôles de procédé |
+| 2.1.2 Carcasses de porcins[^50] | Nombre de colonies aérobies mésophiles |  |  | 4,0 log UFC/cm<sup>2</sup> log moyen quotidien | 5,0 log UFC/cm<sup>2</sup> log moyen quotidien | SN EN ISO 4833-1 | Carcasses après l’habillage, mais avant le ressuage | Améliorations de l’hygiène de l’abattage et réexamen des contrôles de procédé |
 | [tab] | *Enterobacteriaceae* |  |  | 2,0 log UFC/cm<sup>2</sup> log moyen quotidien | 3,0 log UFC/cm<sup>2</sup> log moyen quotidien | SN EN ISO 21528-2 | Carcasses après l’habillage, mais avant le ressuage | Améliorations de l’hygiène de l’abattage et réexamen des contrôles de procédé |
-| 2.1.3 Carcasses de bovins, d’ovins, de caprins et d’équidés | Salmonella | 50 | 2[^37] | Non décelable dans la partie examinée de la carcasse |  | SN EN ISO 6579-1 | Carcasses après l’habillage, mais avant le ressuage | Améliorations de l’hygiène de l’abattage et réexamen des contrôles de procédé et de l’origine des animaux |
-| 2.1.4 Carcasses de porcins | Salmonella | 50 | 3[^38] | Non décelable dans la partie examinée de la carcasse |  | SN EN ISO 6579-1 | Carcasses après l’habillage, mais avant le ressuage | Améliorations de l’hygiène de l’abattage et réexamen des contrôles de procédé, de l’origine des animaux et des mesures de biosécurité dans les exploitations d’origine |
-| 2.1.5 Carcasses de volailles: poulets de chair et dindes | *Salmonella* spp.[^39] | 50 | 5[^40] | Non décelable dans 25 g d’un échantillon groupé de peau du cou |  | SN EN ISO 6579-1 | Carcasses après le ressuage | Améliorations de l’hygiène de l’abattage et réexamen des contrôles de procédé, de l’origine des animaux et des mesures de biosécurité dans les exploitations d’origine |
-| 2.1.6 Carcasses de volailles: poulets de chair | Campylobacter spp. | 50 | 15[^41] | 1000 UFC/g |  | ISO 10272-2 | Carcasses après le ressuage | Améliorations de l’hygiène de l’abattage, mesures visant à réduire la quantité de germes, et réexamen des contrôles de procédé, de l’origine des animaux et des mesures de biosécurité dans les exploitations d’origine |
-| 2.1.7 Viande hachée | Nombre de colonies aérobies mésophiles[^42] | 5 | 2 | 5 × 10<sup>5</sup> UFC/g | 5 × 10<sup>6</sup> UFC/g | SN EN ISO 4833-1 | Fin du procédé de fabrication | Améliorations de l’hygiène de production et améliorations de la sélection et/ou de l’origine des matières premières |
-| [tab] | *E. coli*[^43] | 5 | 2 | 50 UFC/g | 500 UFC/g | ISO 16649-1 ou 2 | Fin du procédé de fabrication | Améliorations de l’hygiène de production et améliorations de la sélection et/ou de l’origine des matières premières |
+| 2.1.3 Carcasses de bovins, d’ovins, de caprins et d’équidés | Salmonella | 50 | 2[^51] | Non décelable dans la partie examinée de la carcasse |  | SN EN ISO 6579-1 | Carcasses après l’habillage, mais avant le ressuage | Améliorations de l’hygiène de l’abattage et réexamen des contrôles de procédé et de l’origine des animaux |
+| 2.1.4 Carcasses de porcins | Salmonella | 50 | 3[^52] | Non décelable dans la partie examinée de la carcasse |  | SN EN ISO 6579-1 | Carcasses après l’habillage, mais avant le ressuage | Améliorations de l’hygiène de l’abattage et réexamen des contrôles de procédé, de l’origine des animaux et des mesures de biosécurité dans les exploitations d’origine |
+| 2.1.5 Carcasses de volailles: poulets de chair et dindes | *Salmonella* spp.[^53] | 50 | 5[^54] | Non décelable dans 25 g d’un échantillon groupé de peau du cou |  | SN EN ISO 6579-1 | Carcasses après le ressuage | Améliorations de l’hygiène de l’abattage et réexamen des contrôles de procédé, de l’origine des animaux et des mesures de biosécurité dans les exploitations d’origine |
+| 2.1.6 Carcasses de volailles: poulets de chair | Campylobacter spp. | 50 | 15[^55] | 1000 UFC/g |  | ISO 10272-2 | Carcasses après le ressuage | Améliorations de l’hygiène de l’abattage, mesures visant à réduire la quantité de germes, et réexamen des contrôles de procédé, de l’origine des animaux et des mesures de biosécurité dans les exploitations d’origine |
+| 2.1.7 Viande hachée | Nombre de colonies aérobies mésophiles[^56] | 5 | 2 | 5 × 10<sup>5</sup> UFC/g | 5 × 10<sup>6</sup> UFC/g | SN EN ISO 4833-1 | Fin du procédé de fabrication | Améliorations de l’hygiène de production et améliorations de la sélection et/ou de l’origine des matières premières |
+| [tab] | *E. coli*[^57] | 5 | 2 | 50 UFC/g | 500 UFC/g | ISO 16649-1 ou 2 | Fin du procédé de fabrication | Améliorations de l’hygiène de production et améliorations de la sélection et/ou de l’origine des matières premières |
 | 2.1.8 Viande séparée mécaniquement | Nombre de colonies aérobies mésophiles | 5 | 2 | 5 × 10<sup>5</sup> UFC/g | 5 × 10<sup>6</sup> UFC/g | SN EN ISO 4833-1 | Fin du procédé de fabrication | Améliorations de l’hygiène de production et améliorations de la sélection et/ou de l’origine des matières premières |
-| [tab] | *E. coli*[^44] | 5 | 2 | 50 UFC/g | 500 UFC/g | ISO 16649-1 ou 2 | Fin du procédé de fabrication | Améliorations de l’hygiène de production et améliorations de la sélection et/ou de l’origine des matières premières |
-| 2.1.9 Préparations de viande | *E. coli*[^45] | 5 | 2 | 500 UFC/g | 5000 UFC/g | ISO 16649-1 ou 2 | Fin du procédé de fabrication | Améliorations de l’hygiène de production et améliorations de la sélection et/ou de l’origine des matières premières |
+| [tab] | *E. coli*[^58] | 5 | 2 | 50 UFC/g | 500 UFC/g | ISO 16649-1 ou 2 | Fin du procédé de fabrication | Améliorations de l’hygiène de production et améliorations de la sélection et/ou de l’origine des matières premières |
+| 2.1.9 Préparations de viande | *E. coli*[^59] | 5 | 2 | 500 UFC/g | 5000 UFC/g | ISO 16649-1 ou 2 | Fin du procédé de fabrication | Améliorations de l’hygiène de production et améliorations de la sélection et/ou de l’origine des matières premières |
 
 Interprétation des résultats des analyses réalisées sur les viandes et produits à base de viande
 
@@ -1081,25 +1101,25 @@ Nombre d’*E. coli* et de colonies aérobies mésophiles dans la viande hachée
 
 ### 2.2 Lait et produits laitiers
 
-| Catégorie de denrées alimentaires | Microorganismes | Plan d’échantillonnage |  | Limites<sup>[^46]</sup> |  | Méthode d’analyse de référence<sup>[^47]</sup> | Stade d’application du critère | Mesures en cas de résultats insatisfaisants |
+| Catégorie de denrées alimentaires | Microorganismes | Plan d’échantillonnage |  | Limites<sup>[^60]</sup> |  | Méthode d’analyse de référence<sup>[^61]</sup> | Stade d’application du critère | Mesures en cas de résultats insatisfaisants |
 |---|---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |  |
-| 2.2.1 Lait pasteurisé et autres produits laitiers liquides pasteurisés[^48] | Enterobacteriaceae | 5 | 0 | 10 UFC/ml |  | SN EN ISO 21528-2 | Fin du procédé de fabrication | Contrôle de l’efficacité du traitement thermique, prévention de la recontamination et contrôle de la qualité des matières premières |
-| 2.2.2 Fromages à base de lait ou de lactosérum ayant subi un traitement thermique | *E. coli*[^49] | 5 | 2 | 100 UFC/g | 1000 UFC/g | ISO 16649-1 ou 2 | Pendant le procédé de fabrication, au moment où l’on prévoit le nombre d’*E. coli* le plus élevé | Améliorations de l’hygiène de la production et de la sélection des matières premières. |
+| 2.2.1 Lait pasteurisé et autres produits laitiers liquides pasteurisés[^62] | Enterobacteriaceae | 5 | 0 | 10 UFC/ml |  | SN EN ISO 21528-2 | Fin du procédé de fabrication | Contrôle de l’efficacité du traitement thermique, prévention de la recontamination et contrôle de la qualité des matières premières |
+| 2.2.2 Fromages à base de lait ou de lactosérum ayant subi un traitement thermique | *E. coli*[^63] | 5 | 2 | 100 UFC/g | 1000 UFC/g | ISO 16649-1 ou 2 | Pendant le procédé de fabrication, au moment où l’on prévoit le nombre d’*E. coli* le plus élevé | Améliorations de l’hygiène de la production et de la sélection des matières premières. |
 
 | Catégorie de denrées alimentaires | Microorganismes | Plan d’échantillonnage |  | Limites |  | Méthode d’analyse de référence | Stade d’application du critère | Mesures en cas de résultats insatisfaisants |
 |---|---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |  |
-| 2.2.3 Fromages au lait cru | Staphylocoques à coagulase positive | 5 | 2 | 10<sup>4</sup> UFC/g | 10<sup>5</sup> UFC/g | SN EN ISO 6888-2 | Pendant le procédé de fabrication, au moment où l’on prévoit le nombre de staphylocoques le plus élevé.[^50] | Améliorations de l’hygiène de la production et de la sélection des matières premières. Lorsque des valeurs > 10<sup>5</sup> UFC/g sont détectées, le lot doit faire l’objet d’une recherche des entérotoxines staphylococciques. |
-| 2.2.4 Fromages à base de lait ayant subi un traitement thermique à une température inférieure à celle de la pasteurisation[^51], et fromages affinés à base de lait ou de lactosérum pasteurisés ou ayant subi un traitement thermique à une température supérieure à celle de la pasteurisation[^52] | Staphylocoques à coagulase positive | 5 | 2 | 100 UFC/g | 1000 UFC/g | SN EN ISO 6888-1 ou 2 |  |  |
-| 2.2.5 Fromages à pâte molle non affinés (fromages frais) à base de lait ou de lactosérum pasteurisés ou ayant subi un traitement thermique à une température supérieure à celle de la pasteurisation[^53] | Staphylocoques à coagulase positive | 5 | 2 | 10 UFC/g | 100 UFC/g | SN EN ISO 6888-1 ou 2 | Fin du procédé de fabrication | Améliorations de l’hygiène de la production. Lorsque des valeurs > 10<sup>5</sup> UFC/g sont détectées, le lot doit faire l’objet d’une recherche des entérotoxines staphylococciques. |
-| 2.2.6 Beurre et crème au lait cru ou lait ayant subi un traitement thermique à une température inférieure à celle de la pasteurisation | E. coli[^54] | 5 | 2 | 10 UFC/g | 100 UFC/g | ISO 16649-1 ou 2 | Fin du procédé de fabrication | Améliorations de l’hygiène de la production et de la sélection des matières premières. |
-| 2.2.7 Lait en poudre et lacto-sérum en poudre[^55] | Enterobacteriaceae | 5 | 0 | 10 UFC/g |  | SN EN ISO 21528-2 | Fin du procédé de fabrication | Contrôle de l’efficacité du traitement thermique et prévention de la recontamination. |
+| 2.2.3 Fromages au lait cru | Staphylocoques à coagulase positive | 5 | 2 | 10<sup>4</sup> UFC/g | 10<sup>5</sup> UFC/g | SN EN ISO 6888-2 | Pendant le procédé de fabrication, au moment où l’on prévoit le nombre de staphylocoques le plus élevé.[^64] | Améliorations de l’hygiène de la production et de la sélection des matières premières. Lorsque des valeurs > 10<sup>5</sup> UFC/g sont détectées, le lot doit faire l’objet d’une recherche des entérotoxines staphylococciques. |
+| 2.2.4 Fromages à base de lait ayant subi un traitement thermique à une température inférieure à celle de la pasteurisation[^65], et fromages affinés à base de lait ou de lactosérum pasteurisés ou ayant subi un traitement thermique à une température supérieure à celle de la pasteurisation[^66] | Staphylocoques à coagulase positive | 5 | 2 | 100 UFC/g | 1000 UFC/g | SN EN ISO 6888-1 ou 2 |  |  |
+| 2.2.5 Fromages à pâte molle non affinés (fromages frais) à base de lait ou de lactosérum pasteurisés ou ayant subi un traitement thermique à une température supérieure à celle de la pasteurisation[^67] | Staphylocoques à coagulase positive | 5 | 2 | 10 UFC/g | 100 UFC/g | SN EN ISO 6888-1 ou 2 | Fin du procédé de fabrication | Améliorations de l’hygiène de la production. Lorsque des valeurs > 10<sup>5</sup> UFC/g sont détectées, le lot doit faire l’objet d’une recherche des entérotoxines staphylococciques. |
+| 2.2.6 Beurre et crème au lait cru ou lait ayant subi un traitement thermique à une température inférieure à celle de la pasteurisation | E. coli[^68] | 5 | 2 | 10 UFC/g | 100 UFC/g | ISO 16649-1 ou 2 | Fin du procédé de fabrication | Améliorations de l’hygiène de la production et de la sélection des matières premières. |
+| 2.2.7 Lait en poudre et lacto-sérum en poudre[^69] | Enterobacteriaceae | 5 | 0 | 10 UFC/g |  | SN EN ISO 21528-2 | Fin du procédé de fabrication | Contrôle de l’efficacité du traitement thermique et prévention de la recontamination. |
 | [tab] | Staphylocoques à coagulase positive | 5 | 2 | 10 UFC/g | 100 UFC/g | SN EN ISO 6888-1 ou 2 | Fin du procédé de fabrication | Améliorations de l’hygiène de la production. Lorsque des valeurs > 10<sup>5</sup> UFC/g sont détectées, le lot doit faire l’objet d’une recherche des entérotoxines staphylococciques. |
-| 2.2.8 Glaces comestibles[^56] et desserts lactés congelés | *Enterobacteriaceae* | 5 | 2 | 10 UFC/g | 100 UFC/g | SN EN ISO 21528-2 | Fin du procédé de fabrication | Améliorations de l’hygiène de production. |
-| 2.2.9 Préparations déshydratées pour nourrissons et denrées alimentaires déshydratées destinées à des fins médicales spéciales pour nourrissons de moins de six mois | *Enterobacteriaceae* | 10 | 0 | Non décelable dans 10 g |  | SN EN ISO 21528-1 | Fin du procédé de fabrication | Améliorations de l’hygiène de production destinées à minimiser la contamination.[^57] |
+| 2.2.8 Glaces comestibles[^70] et desserts lactés congelés | *Enterobacteriaceae* | 5 | 2 | 10 UFC/g | 100 UFC/g | SN EN ISO 21528-2 | Fin du procédé de fabrication | Améliorations de l’hygiène de production. |
+| 2.2.9 Préparations déshydratées pour nourrissons et denrées alimentaires déshydratées destinées à des fins médicales spéciales pour nourrissons de moins de six mois | *Enterobacteriaceae* | 10 | 0 | Non décelable dans 10 g |  | SN EN ISO 21528-1 | Fin du procédé de fabrication | Améliorations de l’hygiène de production destinées à minimiser la contamination.[^71] |
 | 2.2.10 Préparations de suite déshydratées | *Enterobacteriaceae* | 5 | 0 | Non décelable dans 10 g |  | SN EN ISO 21528-1 | Fin du procédé de fabrication | Améliorations de l’hygiène de production destinées à minimiser la contamination. |
-| 2.2.11 Préparations déshydratées pour nourrissons et denrées alimentaires diététiques déshydratées destinées à des fins médicales spéciales pour nourrissons de moins de six mois | Présomption de *Bacillus cereus* | 5 | 1 | 50 UFC/g | 500 UFC/g | SN EN ISO 7932 [^58] | Fin du procédé de fabrication | Améliorations de l’hygiène de la production. Prévention de la recontamination. Sélection des matières premières. |
+| 2.2.11 Préparations déshydratées pour nourrissons et denrées alimentaires diététiques déshydratées destinées à des fins médicales spéciales pour nourrissons de moins de six mois | Présomption de *Bacillus cereus* | 5 | 1 | 50 UFC/g | 500 UFC/g | SN EN ISO 7932 [^72] | Fin du procédé de fabrication | Améliorations de l’hygiène de la production. Prévention de la recontamination. Sélection des matières premières. |
 
 Interprétation des résultats des analyses réalisées sur le lait et les produits laitiers
 
@@ -1126,7 +1146,7 @@ Présomption de *Bacillus cereus* dans les préparations déshydratées pour nou
 
 ### 2.3 Ovoproduits
 
-| Catégorie de denrées alimentaires | Microorganismes | Plan d’échantillonnage |  | Limites |  | Méthode d’analyse de référence<sup>[^59]</sup> | Stade d’application du critère | Mesures en cas de résultats insatisfaisants |
+| Catégorie de denrées alimentaires | Microorganismes | Plan d’échantillonnage |  | Limites |  | Méthode d’analyse de référence<sup>[^73]</sup> | Stade d’application du critère | Mesures en cas de résultats insatisfaisants |
 |---|---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |  |
 | 2.3.1 Ovoproduits | Enterobacteriaceae | 5 | 2 | 10 UFC/g ou ml | 100 UFC/g ou ml | SN EN ISO 21528-2 | Fin du procédé de fabrication | Contrôle de l’efficacité du traitement thermique et prévention de la recontamination. |
@@ -1145,7 +1165,7 @@ Les résultats des analyses révèlent la qualité microbiologique du procédé 
 
 ### 2.4 Produits de la pêche
 
-| Catégorie de denrées alimentaires | Microorganismes | Plan d’échantillonnage |  | Limites |  | Méthode d’analyse de référence<sup>[^60]</sup> | Stade d’application du critère | Mesures en cas de résultats insatisfaisants |
+| Catégorie de denrées alimentaires | Microorganismes | Plan d’échantillonnage |  | Limites |  | Méthode d’analyse de référence<sup>[^74]</sup> | Stade d’application du critère | Mesures en cas de résultats insatisfaisants |
 |---|---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |  |
 | 2.4.1 Produits décortiqués et décoquillés de crustacés ou de mollusques cuits | E. coli | 5 | 2 | 1 NPP/g | 10 NPP/g | SN EN ISO 16649-3 | Fin du procédé de fabrication | Améliorations de l’hygiène de production. |
@@ -1171,11 +1191,11 @@ Staphylocoques à coagulase positive dans les produits décortiqués et décoqui
 
 ### 2.5 Légumes, fruits et produits à base de légumes et de fruits
 
-| Catégorie de denrées alimentaires | Microorganismes | Plan d’échantillonnage |  | Limites |  | Méthode d’analyse de référence<sup>[^61]</sup> | Stade d’application du critère | Mesures en cas de résultats insatisfaisants |
+| Catégorie de denrées alimentaires | Microorganismes | Plan d’échantillonnage |  | Limites |  | Méthode d’analyse de référence<sup>[^75]</sup> | Stade d’application du critère | Mesures en cas de résultats insatisfaisants |
 |---|---|---|---|---|---|---|---|---|
 |  |  | n | c | m | M |  |  |  |
 | 2.5.1 Fruits et légumes prédécoupés prêts à la consommation | E. coli | 5 | 2 | 100 UFC/g | 1000 UFC/g | ISO 16649-1 ou 2 | Pendant le procédé de fabrication | Améliorations de l’hygiène de la production et de la sélection des matières premières. |
-| 2.5.2 Jus de fruits et de légumes non pasteurisés[^62] prêts à la consommation | E. coli | 5 | 2 | 100 UFC/g | 1000 UFC/g | ISO 16649-1 ou 2 | Pendant le procédé de fabrication | Améliorations de l’hygiène de la production et de la sélection des matières premières. |
+| 2.5.2 Jus de fruits et de légumes non pasteurisés[^76] prêts à la consommation | E. coli | 5 | 2 | 100 UFC/g | 1000 UFC/g | ISO 16649-1 ou 2 | Pendant le procédé de fabrication | Améliorations de l’hygiène de la production et de la sélection des matières premières. |
 
 Interprétation des résultats des analyses réalisées sur les légumes, fruits et produits à base de légumes et de fruits
 
@@ -1197,7 +1217,7 @@ Annexe 2
 
 - 1. Contrôle et enregistrement des températures
 - 1.1 Les moyens de transport et les locaux d’entreposage et de stockage de denrées alimentaires surgelées doivent être équipés d’instruments appropriés d’enregistrement pour contrôler à intervalles réguliers la température de l’air à laquelle sont soumises les denrées alimentaires surgelées.
-- 1.2 Tous les instruments de mesure utilisés pour contrôler la température doivent être conformes aux normes SN EN 12830, 2019-01 « Enregistreurs de température pour le transport, le stockage et la distribution des marchandises thermosensibles – Essais, performance, aptitude à l’emploi », SN EN 13485:2001 « Thermomètres pour le mesurage de la température de l’air et des produits pour le transport, l’entreposage et la distribution de denrées alimentaires réfrigérées, congelées, surgelées et des crèmes glacées – Essais, performance, aptitude à l'emploi » et SN EN 13486 :2001 « Enregistreurs de température et thermomètres pour le transport, l’entreposage et la distribution des denrées alimentaires réfrigérées, congelées et surgelées et des crèmes glacées – Vérification périodique »[^63].
+- 1.2 Tous les instruments de mesure utilisés pour contrôler la température doivent être conformes aux normes SN EN 12830, 2019-01 « Enregistreurs de température pour le transport, le stockage et la distribution des marchandises thermosensibles – Essais, performance, aptitude à l’emploi », SN EN 13485:2001 « Thermomètres pour le mesurage de la température de l’air et des produits pour le transport, l’entreposage et la distribution de denrées alimentaires réfrigérées, congelées, surgelées et des crèmes glacées – Essais, performance, aptitude à l'emploi » et SN EN 13486 :2001 « Enregistreurs de température et thermomètres pour le transport, l’entreposage et la distribution des denrées alimentaires réfrigérées, congelées et surgelées et des crèmes glacées – Vérification périodique »[^77].
 - 1.3 L’enregistrement de la température doit être daté et conservé par la personne responsable de l’entreprise du secteur alimentaire pendant une année au moins ou plus longtemps, selon la nature et la durée de conservation de la denrée alimentaire surgelée.
 - 2. Dérogations
 - 2.1 Dans les établissements de commerce de détail, la température de l’air dans les meubles de vente peut être seulement mesurée au moyen d’au moins un thermomètre aisément visible.
@@ -1228,60 +1248,74 @@ Annexe 3
 [^4]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
 [^5]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
 [^6]: RS 910.91
-[^7]: RS 817.022.11
-[^8]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
-[^9]: RS 817.022.108
-[^10]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
-[^11]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
-[^12]: Règlement (UE) 2017/1981 de la Commission du 31 octobre 2017 modifiant l’annexe III du règlement (CE) n° 853/2004 du Parlement européen et du Conseil en ce qui concerne les conditions de température pendant le transport de viande, version du JO L 285 du 1.11.2017, p. 10
-[^13]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
-[^14]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
-[^15]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
+[^7]: RS 817.022.16
+[^8]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 829).
+[^9]: RS 817.022.11
+[^10]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 829).
+[^11]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 829).
+[^12]: RS 817.0
+[^13]: RS 817.022.16
+[^14]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
+[^15]: RS 817.022.108
 [^16]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
-[^17]: RS 916.351.021
-[^18]: Les normes mentionnées peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^19]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
-[^20]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
-[^21]: Les normes mentionnées peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^22]: RS 817.022.108
-[^23]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
-[^24]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
-[^25]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
+[^17]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
+[^18]: Règlement (UE) 2017/1981 de la Commission du 31 octobre 2017 modifiant l’annexe III du règlement (CE) n° 853/2004 du Parlement européen et du Conseil en ce qui concerne les conditions de température pendant le transport de viande, version du JO L 285 du 1.11.2017, p. 10
+[^19]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
+[^20]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
+[^21]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
+[^22]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
+[^23]: Abrogés par le ch. I de l’O du DFI du 8 déc. 2023, avec effet au 1er fév. 2024 (RO 2023 829).
+[^24]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 829).
+[^25]: RS 916.351.021
 [^26]: Les normes mentionnées peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
 [^27]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
 [^28]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
-[^29]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
-[^30]: [RO 2005 6521, 2006 5129, 2008 1167 6125, 2009 2393, 2010 4773, 2013 5307]
-[^31]: [RO 2009 2395]
-[^32]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
-[^33]: Pour les numéros 2.1.3 à 2.1.6: m = M
-[^34]: La version la plus récente de la norme doit être utilisée. Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^35]: Ces limites (m et M) ne s’appliquent qu’aux échantillons prélevés par la méthode destructive. La valeur log moyenne quotidienne est calculée en prenant tout d’abord une valeur log de chacun des différents résultats d’analyse et en calculant ensuite la moyenne de ces valeurs logs.
-[^36]: Ces limites (m et M) ne s’appliquent qu’aux échantillons prélevés par la méthode destructive. La valeur log moyenne quotidienne est calculée en prenant tout d’abord une valeur log de chacun des différents résultats d’analyse et en calculant ensuite la moyenne de ces valeurs logs.
-[^37]: Nombre d’échantillons dans lesquels la présence de salmonelles est détectée. La valeur c doit être réexaminée afin de prendre en compte les progrès réalisés en matière de réduction de la prévalence des salmonelles.
-[^38]: Nombre d’échantillons dans lesquels la présence de salmonelles est détectée. La valeur c doit être réexaminée afin de prendre en compte les progrès réalisés en matière de réduction de la prévalence des salmonelles.
-[^39]: Lorsque la présence de Salmonella spp. est détectée, les isolats doivent être sérotypés pour Salmonella Typhimurium et Salmonella Enteritidis afin de vérifier le respect du critère microbiologique fixé dans la partie 1, ch. 1.28
-[^40]: Nombre d’échantillons dans lesquels la présence de salmonelles est détectée. La valeur c doit être réexaminée afin de prendre en compte les progrès réalisés en matière de réduction de la prévalence des salmonelles.
-[^41]: À à partir du 1.1.2025, c = 10
-[^42]: Ce critère ne s’applique pas aux viandes hachées produites dans les établissements de commerce de détail lorsque la durée de conservation est inférieure à 24 heures.
-[^43]: E. coli est utilisé ici comme indicateur de contamination fécale.
-[^44]: E. coli est utilisé ici comme indicateur de contamination fécale.
-[^45]: E. coli est utilisé ici comme indicateur de contamination fécale.
-[^46]: Pour les numéros 2.2.1, 2.2.8, 2.2.10 et 2.2.11: m = M
-[^47]: La version la plus récente de la norme doit être utilisée. Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^48]: Ce critère ne s’applique pas aux produits destinés à être encore transformés dans le secteur alimentaire.
-[^49]: E. coli est utilisée ici comme indicateur du niveau d’hygiène.
-[^50]: Normalement, ce moment est atteint pour les fromages à pâte molle et à pâte mi-dure à l’étape «caillé prélevé avant le saumurage», pour les fromages à pâte dure et extra-dure à l’étape de démarrage du chauffage (prélèvement du grain de caillé uniquement).
-[^51]: Ce critère ne s’applique pas si la personne responsable peut démontrer, à la satisfaction de l’autorité d’exécution compétente, qu’un produit ne présente aucun risque de contamination par entérotoxines staphylococciques.
-[^52]: Ce critère ne s’applique pas si la personne responsable peut démontrer, à la satisfaction de l’autorité d’exécution compétente, qu’un produit ne présente aucun risque de contamination par entérotoxines staphylococciques.
-[^53]: Ce critère ne s’applique pas si la personne responsable peut démontrer, à la satisfaction de l’autorité d’exécution compétente, qu’un produit ne présente aucun risque de contamination par entérotoxines staphylococciques.
-[^54]: E. coli est utilisée ici comme indicateur du niveau d’hygiène.
-[^55]: Ce critère ne s’applique pas aux produits destinés à être encore transformés dans le secteur alimentaire.
-[^56]: Uniquement les glaces comestibles qui contiennent des matières premières d’origine laitière.
-[^57]: Des analyses en parallèle doivent être réalisées pour les Enterobacteriaceae et Cronobacter spp., sauf si une corrélation entre ces microorganismes a été établie au niveau d’une usine. Si des Enterobacteriaceae sont détectés dans un échantillon du produit analysé dans cette usine, le lot doit être analysé pour Cronobacter spp. Il appartient à la personne responsable de démontrer, à la satisfaction de l’autorité d’exécution compétente, s’il existe une telle corrélation entre Enterobacteriaceae et Cronobacter spp.
-[^58]: 1 ml d’inoculum est déposé sur une boîte de Petri d’un diamètre de 140 mm ou sur trois boîtes de Petri d’un diamètre de 90 mm.
-[^59]: La version la plus récente de la norme doit être utilisée. Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^60]: La version la plus récente de la norme doit être utilisée. Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^29]: Les normes mentionnées peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^30]: Abrogé par le ch. I de l’O du DFI du 8 déc. 2023, avec effet au 1er fév. 2024 (RO 2023 829).
+[^31]: RS 817.022.108
+[^32]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 829).
+[^33]: RS 916.351.021.1
+[^34]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 829).
+[^35]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
+[^36]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
+[^37]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
+[^38]: Les normes mentionnées peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^39]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
+[^40]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 829).
+[^41]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
+[^42]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
+[^43]: [RO 2005 6521, 2006 5129, 2008 1167 6125, 2009 2393, 2010 4773, 2013 5307]
+[^44]: [RO 2009 2395]
+[^45]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2429).
+[^46]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 829).
+[^47]: Pour les numéros 2.1.3 à 2.1.6: m = M
+[^48]: La version la plus récente de la norme doit être utilisée. Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^49]: Ces limites (m et M) ne s’appliquent qu’aux échantillons prélevés par la méthode destructive. La valeur log moyenne quotidienne est calculée en prenant tout d’abord une valeur log de chacun des différents résultats d’analyse et en calculant ensuite la moyenne de ces valeurs logs.
+[^50]: Ces limites (m et M) ne s’appliquent qu’aux échantillons prélevés par la méthode destructive. La valeur log moyenne quotidienne est calculée en prenant tout d’abord une valeur log de chacun des différents résultats d’analyse et en calculant ensuite la moyenne de ces valeurs logs.
+[^51]: Nombre d’échantillons dans lesquels la présence de salmonelles est détectée. La valeur c doit être réexaminée afin de prendre en compte les progrès réalisés en matière de réduction de la prévalence des salmonelles.
+[^52]: Nombre d’échantillons dans lesquels la présence de salmonelles est détectée. La valeur c doit être réexaminée afin de prendre en compte les progrès réalisés en matière de réduction de la prévalence des salmonelles.
+[^53]: Lorsque la présence de Salmonella spp. est détectée, les isolats doivent être sérotypés pour Salmonella Typhimurium et Salmonella Enteritidis afin de vérifier le respect du critère microbiologique fixé dans la partie 1, ch. 1.28
+[^54]: Nombre d’échantillons dans lesquels la présence de salmonelles est détectée. La valeur c doit être réexaminée afin de prendre en compte les progrès réalisés en matière de réduction de la prévalence des salmonelles.
+[^55]: À à partir du 1.1.2025, c = 10
+[^56]: Ce critère ne s’applique pas aux viandes hachées produites dans les établissements de commerce de détail lorsque la durée de conservation est inférieure à 24 heures.
+[^57]: E. coli est utilisé ici comme indicateur de contamination fécale.
+[^58]: E. coli est utilisé ici comme indicateur de contamination fécale.
+[^59]: E. coli est utilisé ici comme indicateur de contamination fécale.
+[^60]: Pour les numéros 2.2.1, 2.2.8, 2.2.10 et 2.2.11: m = M
 [^61]: La version la plus récente de la norme doit être utilisée. Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^62]: Le terme « non pasteurisé » signifie que le jus n’a pas fait l’objet d’une pasteurisation obtenue par une combinaison de temps et de température ou d’autres procédés validés pour atteindre un effet bactéricide équivalent à la pasteurisation en ce qui concerne son effet sur E. Coli
-[^63]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^62]: Ce critère ne s’applique pas aux produits destinés à être encore transformés dans le secteur alimentaire.
+[^63]: E. coli est utilisée ici comme indicateur du niveau d’hygiène.
+[^64]: Normalement, ce moment est atteint pour les fromages à pâte molle et à pâte mi-dure à l’étape «caillé prélevé avant le saumurage», pour les fromages à pâte dure et extra-dure à l’étape de démarrage du chauffage (prélèvement du grain de caillé uniquement).
+[^65]: Ce critère ne s’applique pas si la personne responsable peut démontrer, à la satisfaction de l’autorité d’exécution compétente, qu’un produit ne présente aucun risque de contamination par entérotoxines staphylococciques.
+[^66]: Ce critère ne s’applique pas si la personne responsable peut démontrer, à la satisfaction de l’autorité d’exécution compétente, qu’un produit ne présente aucun risque de contamination par entérotoxines staphylococciques.
+[^67]: Ce critère ne s’applique pas si la personne responsable peut démontrer, à la satisfaction de l’autorité d’exécution compétente, qu’un produit ne présente aucun risque de contamination par entérotoxines staphylococciques.
+[^68]: E. coli est utilisée ici comme indicateur du niveau d’hygiène.
+[^69]: Ce critère ne s’applique pas aux produits destinés à être encore transformés dans le secteur alimentaire.
+[^70]: Uniquement les glaces comestibles qui contiennent des matières premières d’origine laitière.
+[^71]: Des analyses en parallèle doivent être réalisées pour les Enterobacteriaceae et Cronobacter spp., sauf si une corrélation entre ces microorganismes a été établie au niveau d’une usine. Si des Enterobacteriaceae sont détectés dans un échantillon du produit analysé dans cette usine, le lot doit être analysé pour Cronobacter spp. Il appartient à la personne responsable de démontrer, à la satisfaction de l’autorité d’exécution compétente, s’il existe une telle corrélation entre Enterobacteriaceae et Cronobacter spp.
+[^72]: 1 ml d’inoculum est déposé sur une boîte de Petri d’un diamètre de 140 mm ou sur trois boîtes de Petri d’un diamètre de 90 mm.
+[^73]: La version la plus récente de la norme doit être utilisée. Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^74]: La version la plus récente de la norme doit être utilisée. Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^75]: La version la plus récente de la norme doit être utilisée. Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^76]: Le terme « non pasteurisé » signifie que le jus n’a pas fait l’objet d’une pasteurisation obtenue par une combinaison de temps et de température ou d’autres procédés validés pour atteindre un effet bactéricide équivalent à la pasteurisation en ce qui concerne son effet sur E. Coli
+[^77]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
