@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/155"
 title: "Ordinanza del DFI del 16 dicembre 2016 sugli integratori alimentari (OIAl)"
 short: "OIAl"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/155/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2017-155-20200701-it-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/155/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2017-155-20240201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sugli integratori alimentari
 
 (OIAl)
 
-del 16 dicembre 2016 (Stato 1° luglio 2020)
+del 16 dicembre 2016 (Stato 1° febbraio 2024)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -58,9 +58,9 @@ Possono contenere:
 
 ###### Art. 3 Caratterizzazione
 
-<sup>1</sup> La denominazione specifica per gli integratori alimentari è «integratore alimentare»; essa viene integrata con l’aggiunta del nome delle categorie di vitamine, sali minerali o altre sostanze che caratterizzano il prodotto o di un’indicazione relativa alla natura di tali vitamine, minerali o altre sostanze.
+<sup>1</sup> La denominazione specifica per gli integratori alimentari è «integratore alimentare».[^4]
 
-<sup>2</sup> Per gli integratori alimentari devono essere indicati, in forma numerica per dose giornaliera raccomandata, il tenore di vitamine, sali minerali o altre sostanze e le relative percentuali rispetto alle quantità di riferimento di cui all’allegato 10 parte A dell’ordinanza del DFI del 16 dicembre 2016[^4] concernente le informazioni sulle derrate alimentari (OID). L’indicazione della percentuale può comparire anche in forma grafica.
+<sup>2</sup> Per gli integratori alimentari devono essere indicati, in forma numerica per dose giornaliera raccomandata, il tenore di vitamine, sali minerali o altre sostanze e le relative percentuali rispetto alle quantità di riferimento di cui all’allegato 10 parte A dell’ordinanza del DFI del 16 dicembre 2016[^5] concernente le informazioni sulle derrate alimentari (OID). L’indicazione della percentuale può comparire anche in forma grafica.
 
 <sup>3</sup> Nella caratterizzazione occorre precisare il tenore di vitamine, sali minerali o altre sostanze al momento della consegna ai consumatori. I valori indicati devono basarsi sui valori medi di cui all’articolo 26 capoverso 4 OID.
 
@@ -69,20 +69,20 @@ Possono contenere:
 Nel caso si faccia riferimento a una vitamina, a un sale minerale o a un’altra sostanza, la dose giornaliera raccomandata deve contenere:
 
 - a. per le vitamine e i sali minerali: almeno il 15 per cento della quantità di riferimento di cui all’allegato 10, parte A OID;
-- b. per le altre sostanze: almeno il 15 per cento della quantità massima secondo l’allegato 1.
+- b.[^6] per le altre sostanze: almeno il 15 per cento della quantità massima secondo l’allegato 1; questa percentuale può essere eccezionalmente inferiore se si può dimostrare, sulla base di dati e informazioni scientifici generalmente riconosciuti, che la sostanza è presente in una quantità tale da produrre un effetto nutritivo o fisiologico.
 
 <sup>5</sup>
 
 Nel caso si faccia riferimento a colture batteriche vive o lattasi, la dose giornaliera raccomandata deve contenere:
 
-- a. per le colture batteriche vive: almeno 10<sup>8</sup>UFC[^5];
-- b. per la lattasi: almeno 4500 unità FCC[^6].
+- a. per le colture batteriche vive: almeno 10<sup>8</sup> UFC[^7];
+- b. per la lattasi: almeno 4500 unità FCC[^8].
 
 <sup>6</sup>
 
 L’aggiunta di colture batteriche vive deve figurare nell’elenco degli ingredienti e nella denominazione specifica come segue:
 
-- a. con la nomenclatura scientifica specifica secondo le prescrizioni dell’International Committee on Systematics of Prokaryotes[^7]; oppure
+- a. con la nomenclatura scientifica specifica secondo le prescrizioni dell’International Committee on Systematics of Prokaryotes[^9]; oppure
 - b. con l’indicazione «con batteri acidolattici».
 
 <sup>7</sup>
@@ -93,7 +93,8 @@ Oltre alle indicazioni specificate nell’articolo 3 capoverso 1 lettere a–i, 
 - b. l’avvertenza di non superare la dose giornaliera raccomandata;
 - c. un riferimento al fatto che gli integratori alimentari non devono essere utilizzati in sostituzione di un’alimentazione variata;
 - d. un riferimento al fatto che i prodotti devono essere tenuti fuori dalla portata dei bambini piccoli;
-- e. l’avvertenza o il riferimento al gruppo di destinatari specifico o alle condizioni d’uso di cui all’allegato 1.
+- e. l’avvertenza o il riferimento al gruppo di destinatari specifico o alle condizioni d’uso di cui all’allegato 1;
+- f.[^10] i nomi delle categorie di vitamine, sali minerali o altre sostanze che caratterizzano il prodotto o una menzione relativa alla natura di tali vitamine, sali minerali o altre sostanze.
 
 ###### Art. 4 Riferimenti non ammessi
 
@@ -101,7 +102,7 @@ La caratterizzazione, la presentazione e la pubblicità degli integratori alimen
 
 ###### Art. 5 Criteri di purezza
 
-<sup>1</sup> Per le sostanze elencate nell’allegato 2 valgono i criteri specifici di purezza per gli additivi fissati nell’allegato del regolamento (UE) n. 231/2012[^8] .
+<sup>1</sup> Per le sostanze elencate nell’allegato 2 valgono i criteri specifici di purezza per gli additivi fissati nell’allegato del regolamento (UE) n. 231/2012[^11] .
 
 <sup>2</sup> Per le sostanze elencate nell’allegato 2, per i quali non sono stati fissati criteri di purezza, valgono i criteri di purezza riconosciuti generalmente e raccomandati dagli organismi internazionali quali FAO/OMS e le farmacopee internazionali.
 
@@ -111,13 +112,17 @@ La caratterizzazione, la presentazione e la pubblicità degli integratori alimen
 
 <sup>2</sup> Può stabilire altresì disposizioni transitorie.
 
-###### Art. 6a[^9] Disposizione transitoria della modifica del 12 marzo 2018
+###### Art. 6a[^12] Disposizione transitoria della modifica del 12 marzo 2018
 
 Le derrate alimentari che non soddisfano i requisiti della modifica del 12 marzo 2018 possono essere importate e fabbricate secondo il diritto anteriore fino al 30 aprile 2019 e consegnate ai consumatori fino a esaurimento delle scorte
 
-###### Art. 6b[^10] Disposizione transitoria della modifica del 27 maggio 2020
+###### Art. 6b[^13] Disposizione transitoria della modifica del 27 maggio 2020
 
 Le derrate alimentari non conformi alla modifica del 27 maggio 2020 possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore sino 30 giugno 2022 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
+
+###### Art. 6c[^14] Disposizione transitoria della modifica dell’8 dicembre 2023
+
+Le derrate alimentari non conformi alla modifica dell’8 dicembre 2023 possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 31 gennaio 2025 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
 
 ###### Art. 7 Entrata in vigore
 
@@ -133,21 +138,21 @@ Allegato 1
 
 | Vitamine e sali minerali | Quantità massime ammesse per adulti per dose giornaliera raccomandata | Avvertenze (*corsivo*), condizioni d’uso |
 |---|---|---|
-| **1 Vitamine** |  |  |
+| 1 Vitamine |  |  |
 | Biotina | nessuna |  |
 | Acido folico | 750 µg |  |
-| Niacina | 600 mg; di cui 10 mg come acido nicotinico ed esanicotinato di inositolo (come somma) |  |
+| Niacina | 600 mg; di cui 10 mg al massimo come acido nicotinico ed esanicotinato di inositolo (come somma) |  |
 | Acido pantotenico | nessuna |  |
 | Riboflavina (vitamina B2) | nessuna |  |
 | Tiamina (vitamina B1) | nessuna |  |
-| Vitamina A | 1360 μg[^11] (corrisponde a 8,2 mg di beta-carotene) | Solo come beta-carotene |
+| Vitamina A | 1360 µg[^15] (corrisponde a 8,2 mg di beta-carotene) | Solo come beta-carotene |
 | Vitamina B6 | 15 mg |  |
 | Vitamina B12 | nessuna |  |
 | Vitamina C | 750 mg |  |
 | Vitamina D | 70 µg |  |
 | Vitamina E | 205 mg |  |
 | Vitamina K | 225 µg | *A partire da una dose giornaliera di 25*µg*: i pazienti che assumono anticoagulanti devono consultare il proprio medico prima di assumere preparati a base di vitamina K.* |
-| **2 Sali minerali** |  |  |
+| 2 Sali minerali |  |  |
 | Boro | 1 mg |  |
 | Calcio Cloruro | 750 mg solo come ione di accompagnamento |  |
 | Cromo | 188 µg |  |
@@ -166,24 +171,24 @@ Allegato 1
 
 | Altre sostanze | Quantità massime ammesse per adulti per dose giornaliera raccomandata | Avvertenze (*corsivo*), riferimento al gruppo di destinatari specifico, condizioni d’uso |
 |---|---|---|
-| **1 Aminoacidi** |  |  |
+| 1 Aminoacidi |  |  |
 | L-arginina | 2500 mg |  |
 | L-citrullina | 1000 mg |  |
 | L-glutammina | 10 g |  |
 | Glicina | 5 g |  |
 | L-istidina | 600 mg |  |
-| L-isoleucina | 1200 mg |  |
-| L-leucina | 2400 mg |  |
+| L-isoleucina | 2200 mg |  |
+| L-leucina | 4000 mg |  |
 | L-lisina | 1800 mg |  |
 | L-metionina | 900 mg |  |
 | L-ornitina | 2000 mg |  |
 | L-fenilalanina + L-tirosina (come somma) | 1500 mg |  |
 | L-treonina | 900 mg |  |
 | L-triptofano | 240 mg |  |
-| L-valina | 1600 mg |  |
-| **2 Altre sostanze senza aminoacidi** |  |  |
+| L-valina | 2000 mg |  |
+| 2 Altre sostanze senza aminoacidi |  |  |
 | Acido alfalinoleico (n-3) | 2000 mg |  |
-| Beta-alanina | 3,2 g | *Non assumere per più di 8**–**10 settimane.* – Consegna solo sotto forma di compresse formulate con metodi adeguati (additivi) come compresse «slow-release».– L’assunzione va ripartita in almeno 2 dosi al giorno, preferibilmente durante il pasto. |
+| Beta-alanina | 3,2 g | Non assumere per più di 8–10 settimane. – Consegna solo sotto forma di compresse formulate con metodi adeguati (additivi) come compresse «slow-release».– L’assunzione va ripartita in almeno 2 dosi al giorno, preferibilmente durante il pasto. |
 | Betaina | 1500 mg |  |
 | Carotenoide luteina | 20 mg |  |
 | Carotenoide zeaxantina | 2 mg |  |
@@ -200,7 +205,7 @@ Allegato 1
 | Esperidina | 430 mg | *Se si assumono medicamenti, prima del consumo è opportuno consultare il proprio medico.* |
 | Inositolo | 1000 mg |  |
 | Isoflavone | 50 mg (riferiti all’aglicone) |  |
-| Catechina, epigallocatechinagallato (EGCG) | 90 mg (calcolato come<br> EGCG) | *Non assumere a stomaco vuoto, durante una dieta ipocalorica rigorosa né in concomitanza con altri prodotti a base di tè verde.* |
+| Catechina, epigallocatechinagallato (EGCG) | 300 mg (calcolati come EGCG) | *Non assumere se nello stesso giorno si consumano altri prodotti contenenti tè verde.* *Non può essere assunto dalle donne in gravidanza e in allattamento e dai minori di 18 anni.* *Non assumere a stomaco vuoto.* |
 | Acido linoleico coniugato (CLA) | 3 g | *Non adatto ai diabetici, ai giovani, alle donne in gravidanza e in allattamento.* |
 | Creatina | 3 g |  |
 | L-carnitina | 2000 mg |  |
@@ -222,7 +227,7 @@ Allegato 2
 
 ## 1. Vitamine
 
-Acido pantotenico
+### Acido pantotenico
 
 D-pantotenato, calcio
 
@@ -232,11 +237,11 @@ D-pantenolo
 
 Pantetina
 
-Biotina
+### Biotina
 
 D-biotina
 
-Folato
+### Folato
 
 Acido pteroilglutammico
 
@@ -244,7 +249,7 @@ L-metil-folato di calcio
 
 Acido (6S)-5-metiltetraidrofolico, sale della glucosamina
 
-Niacina
+### Niacina
 
 Acido nicotinico
 
@@ -252,13 +257,15 @@ Nicotinamide
 
 Esanicotinato di inositolo o esaniacinato di inositolo
 
-Riboflavina
+Nicotinamide riboside cloruro
+
+### Riboflavina
 
 Riboflavina
 
 Riboflavina 5’-fosfato, sodio
 
-Tiamina mononitrato
+### Tiamina mononitrato
 
 Tiamina cloridrato
 
@@ -268,11 +275,11 @@ Tiamina monofosfato cloruro
 
 Tiamina pirofosfato cloruro
 
-Vitamina A
+### Vitamina A
 
 Beta-carotene
 
-Vitamina B6
+### Vitamina B6
 
 Piridossina cloridrato
 
@@ -280,7 +287,7 @@ Piridossina-5’-fosfato
 
 Piridossale -5’-fosfato
 
-Vitamina B12
+### Vitamina B12
 
 Cianocobalamina
 
@@ -290,7 +297,7 @@ Idrossocobalamina
 
 Metilcobalamina
 
-Vitamina C
+### Vitamina C
 
 Acido L-ascorbico
 
@@ -306,13 +313,13 @@ L-ascorbato di magnesio
 
 L-ascorbato di zinco
 
-Vitamina D
+### Vitamina D
 
 Vitamina D3 o colecalciferolo
 
 Vitamina D2 o ergocalciferolo
 
-Vitamina E
+### Vitamina E
 
 D-alfa-tocoferolo
 
@@ -324,19 +331,19 @@ DL-alfa-tocoferilacetato
 
 D-alfa-tocoferil succinato
 
-Tocoferoli misti[^12]
+Tocoferoli misti[^16]
 
-Tocotrienolo tocoferolo[^13]
+Tocotrienolo tocoferolo[^17]
 
-Vitamina K
+### Vitamina K
 
 Fillochinone o fitomenadione
 
-Menachinone[^14]
+Menachinone[^18]
 
 ## 2. Sali minerali
 
-Calcio
+### Calcio
 
 Acetato di calcio
 
@@ -380,19 +387,19 @@ Solfato di calcio
 
 Oligosaccaridi di fosforil e calcio
 
-Alghe rosse calcaree o maerl[^15]
+Alghe rosse calcaree o maerl[^19]
 
-Calcio – Magnesio – Miscele
+### Calcio – Magnesio – Miscele
 
 Polvere di dolomite
 
 Polvere di corallo fossile o scleratinia
 
-Cromo
+### Cromo
 
 Cloruro di cromo (III)
 
-Lievito arricchito di cromo[^16]
+Lievito arricchito di cromo[^20]
 
 Cromo (III) lattato triidrato
 
@@ -402,7 +409,7 @@ Picolinato di cromo
 
 Solfato di cromo (III)
 
-Ferro
+### Ferro
 
 Carbonato ferroso
 
@@ -438,7 +445,7 @@ Sodio ferrico EDTA
 
 Ferro (II) taurato
 
-Iodio
+### Iodio
 
 Ioduro di sodio
 
@@ -448,7 +455,7 @@ Ioduro di potassio
 
 Iodato di potassio
 
-Magnesio
+### Magnesio
 
 Acetato di magnesio
 
@@ -459,6 +466,8 @@ Bisglicinato di magnesio
 Carbonato di magnesio
 
 Cloruro di magnesio
+
+Citrato-malato di magnesio
 
 Sali di magnesio dell’acido citrico
 
@@ -492,7 +501,7 @@ Magnesio taurato
 
 Magnesio acetil taurato
 
-Manganese
+### Manganese
 
 Ascorbato di manganese
 
@@ -514,7 +523,7 @@ Pidolato di manganese
 
 Solfato di manganese
 
-Molibdeno (VI)
+### Molibdeno (VI)
 
 Molibdato di ammonio
 
@@ -522,13 +531,13 @@ Molibdato di potassio
 
 Molibdato di sodio
 
-Boro
+### Boro
 
 Acido borico
 
 Borato di sodio
 
-Potassio
+### Potassio
 
 Solfato di potassio
 
@@ -554,7 +563,7 @@ Malato di potassio
 
 Sali di potassio dell’acido ortofosforico
 
-Rame
+### Rame
 
 Carbonato di rame
 
@@ -572,11 +581,11 @@ Complesso rame-lisina
 
 Ossido di rame (II)
 
-Selenio
+### Selenio
 
 L-selenometionina
 
-Lievito arricchito di selenio[^17]
+Lievito arricchito di selenio[^21]
 
 Acido selenioso
 
@@ -586,7 +595,7 @@ Idrogenoselenito di sodio
 
 Selenito di sodio
 
-Silicio
+### Silicio
 
 Acido ortosilicico stabilizzato con colina
 
@@ -596,7 +605,7 @@ Acido silicico (sotto forma di gel)
 
 Silicio organico (monometilsilanetriolo)
 
-Zinco
+### Zinco
 
 Acetato di zinco
 
@@ -670,43 +679,43 @@ L-valina
 
 ### 3.2 Altre sostanze, senza aminoacidi
 
-Acidi grassi omega-3 di oli vegetali, oli di pesce o di alghe
+#### Acidi grassi omega-3 di oli vegetali, oli di pesce o di alghe
 
-Acido linoleico coniugato (CLA)
+#### Acido linoleico coniugato (CLA)
 
 Acido linoleico coniugato (ALC) d’olio di cartamo
 
-Acido linoleico estratto da oli commestibili
+#### Acido linoleico estratto da oli commestibili
 
-Beta-alanina
+#### Beta-alanina
 
 Beta-alanina, n. CAS. 107-95-9, grado di purezza 98–101%; metalli pesanti 10 ppm; Pb ≤ 3 ppm; As ≤ 1 ppm; Hg ≤0.1 ppm; Cd ≤ 1ppm
 
-Betaina
+#### Betaina
 
 Cloridrato di betaina
 
-Caffeina
+#### Caffeina
 
 Caffeina
 
-Catechina, epigallocatechinagallato (EGCG)
+#### Catechina, epigallocatechinagallato (EGCG)
 
 Catechina, epigallocatechinagallato (EGCG) del tè verde
 
-Coenzima NADH
+#### Coenzima NADH
 
 NADH
 
 Disodio NADH
 
-Coenzima Q10
+#### Coenzima Q10
 
 Ubichinone
 
 Ubichinolo
 
-Colina
+#### Colina
 
 Colina
 
@@ -716,43 +725,43 @@ Citrato di colina
 
 Tartrato di colina
 
-Concentrati di pomodoro solubili in acqua WSTC I e II
+#### Concentrati di pomodoro solubili in acqua WSTC I e II
 
 Concentrati di pomodoro solubili in acqua WSTC I e II secondo il parere dell’EFSA Journal 2010; 8(7): 1689
 
-Condroitina solfato
+#### Condroitina solfato
 
 Condroitina solfato
 
-Creatina
+#### Creatina
 
 Monoidrato di creatina
 
 Creatina piruvato
 
-DHA e i suoi esteri ricavati da oli di pesce o di alghe
+#### DHA e i suoi esteri ricavati da oli di pesce o di alghe
 
-EPA e i suoi esteri ricavati da oli di pesce o di alghe
+#### EPA e i suoi esteri ricavati da oli di pesce o di alghe
 
-Esperidina
+#### Esperidina
 
 Esperidina da arance non mature
 
-Glucosamina
+#### Glucosamina
 
 Cloruro di glucosamina
 
 Solfato di glucosamina
 
-Inositolo
+#### Inositolo
 
 Inositolo
 
-Isoflavone
+#### Isoflavone
 
 Isoflavoni estratti da soia o trifoglio rosso
 
-L-carnitina
+#### L-carnitina
 
 L-carnitina
 
@@ -760,31 +769,31 @@ L-cloridrato di carnitina
 
 L-carnitina-L-tartrato
 
-Lattasi
+#### Lattasi
 
-Lattasi FCC[^18]
+Lattasi FCC[^22]
+
+#### Lattulosio
 
 Lattulosio
 
-Lattulosio
-
-Luteina
+#### Luteina
 
 Luteina e suoi esteri ricavati da tagete
 
-Metilsulfonilmetano (MSM)
+#### Metilsulfonilmetano (MSM)
 
 Metilsulfonilmetano (MSM)
 
-Proantocianidine oligomeriche (OPC)
+#### Proantocianidine oligomeriche (OPC)
 
 Proantocianidine oligomeriche (OPC) d’uva o di corteccia di pino
 
-Taurina
+#### Taurina
 
 Taurina
 
-Zeaxantina
+#### Zeaxantina
 
 Zeaxantina da tagete
 
@@ -796,29 +805,34 @@ Allegato 3
 
 - 1 Le colture batteriche vive utilizzate negli integratori alimentari devono essere idonee all’uso alimentare e innocue per la salute.
 - 2 Possono essere impiegate cellule vive di ceppi di una o più specie di batteri (*Species*).
-- 3 Occorre che siano soddisfatti i seguenti criteri:
-- 3.1 le specie di batteri devono essere preferibilmente di origine umana, non devono presentare proprietà patogene per l’uomo né possedere resistenze antibiotiche trasmissibili;
-- 3.2 le specie di batteri devono essere depositate in una collezione di ceppi internazionalmente riconosciuta;
-- 3.3
-  specie e ceppi devono essere caratterizzati con metodi di biologia molecolare. Ciò significa che:
-  - a. *Species:* ibridazione DNA-DNA oppure analisi della sequenza dell’rRNA 16S;
-  - b. *Ceppi:* metodi di biologia molecolare internazionalmente accettati come le procedure di fingerprint PFGE o RAPD.
+- 3
+  Occorre che siano soddisfatti i seguenti criteri:
+  - 3.1 le specie di batteri devono essere preferibilmente di origine umana, non devono presentare proprietà patogene per l’uomo né possedere resistenze antibiotiche trasmissibili;
+  - 3.2 le specie di batteri devono essere depositate in una collezione di ceppi internazionalmente riconosciuta;
+  - 3.3
+    specie e ceppi devono essere caratterizzati con metodi di biologia molecolare. Ciò significa che:
+    - a. *Species:* ibridazione DNA-DNA oppure analisi della sequenza dell’rRNA 16S;
+    - b. *Ceppi:* metodi di biologia molecolare internazionalmente accettati come le procedure di fingerprint PFGE o RAPD.
 
 [^1]: RS 817.02
 [^2]: RS 817.022.2
 [^3]: RS 817.022.32
-[^4]: RS 817.022.16
-[^5]: UFC = Unità formanti colonia
-[^6]: FCC = Food Chemicals Codex
-[^7]: ICSP; www.the-icsp.org
-[^8]: Regolamento (UE) n. 231/2012 della Commissione, del 9 marzo 2012, che stabilisce le specifiche degli additivi alimentari elencati negli allegati II e III del regolamento (CE) n. 1333/2008 del Parlamento europeo e del Consiglio, GU L 83 del 22.3.2012, pag. 1; modificato da ultimo dal regolamento (UE) n. 2015/1739, GU L 253 del 30.9.2015, pag. 3.
-[^9]: Introdotto dal n. I dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1335).
-[^10]: Introdotto dal n. I dell’O dell’USAV del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2309).
-[^11]: Retinolo equivalente, fattore di conversione: beta-carotene = 6 × retinolo equivalente
-[^12]: α-tocoferolo <20 %, β-tocoferolo < 10 %, γ-tocoferolo 50–70 %, e δ-tocoferolo 10–30 %
-[^13]: Livelli tipici dei singoli tocoferoli e tocotrienoli sono: – 115 mg/g α-tocoferolo (minimo 101 mg/g); – 5 mg/g β-tocoferolo (minimo < 1 mg/g); – 45 mg/g γ-tocoferolo (minimo 25 mg/g); – 12 mg/g δ-tocoferolo (minimo 3 mg/g); – 67 mg/g α-tocotrienolo (minimo 30 mg/g); – < 1 mg/g β-tocotrienolo (minimo < 1 mg/g); – 82 mg/g γ-tocotrienolo (minimo 45 mg/g); – 5 mg/g δ-tocotrienolo (minimo 1 mg/g).
-[^14]: Menachinone principalmente sotto forma di menachinone-7 e, in minor misura, di menachinone-6.
-[^15]: Le alghe calcificate delle specie Lithothamnium corallioides e Phymatolithon calcareum o miscele di tali prodotti.
-[^16]: In presenza di cloruro di cromo (III) come fonte di cromo nelle colture di lievito arricchito di cromo Saccharomyces cerevisiae che contengono 230-300 mg di cromo/kg nella forma in polvere commercializzata. I livelli di cromo (VI) non superano lo 0,2 per cento del tenore complessivo di cromo.
-[^17]: Lieviti arricchiti in selenio prodotti in coltura in presenza di selenito di sodio quale fonte di selenio e contenenti, nella forma in polvere commercializzata, non più di 2,5 mg di selenio/g. La specie prevalente di selenio organico presente nel lievito è la selenometionina (tra il 60 % e l’85 % del tenore complessivo di selenio estratto del prodotto). Il tenore di altri composti organici del selenio, compresa la selenocisteina, non supera il 10 % del tenore complessivo di selenio estratto. I livelli di selenio inorganico non superano normalmente l’1 % del tenore complessivo di selenio estratto.
-[^18]: FCC = Food Chemicals Codex
+[^4]: Nuovo testo giusta dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 826).
+[^5]: RS 817.022.16
+[^6]: Nuovo testo giusta dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 826).
+[^7]: UFC = Unità formanti colonia
+[^8]: FCC = Food Chemicals Codex
+[^9]: ICSP; www.the-icsp.org
+[^10]: Introdotta dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 826).
+[^11]: Regolamento (UE) n. 231/2012 della Commissione, del 9 marzo 2012, che stabilisce le specifiche degli additivi alimentari elencati negli allegati II e III del regolamento (CE) n. 1333/2008 del Parlamento europeo e del Consiglio, GU L 83 del 22.3.2012, pag. 1; modificato da ultimo dal regolamento (UE) n. 2015/1739, GU L 253 del 30.9.2015, pag. 3.
+[^12]: Introdotto dal n. I dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1335).
+[^13]: Introdotto dal n. I dell’O dell’USAV del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2309).
+[^14]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 826).
+[^15]: Retinolo equivalente, fattore di conversione: beta-carotene = 6 × retinolo equivalente
+[^16]: α-tocoferolo <20 %, β-tocoferolo < 10 %, γ-tocoferolo 50–70 %, e δ-tocoferolo 10–30 %
+[^17]: Livelli tipici dei singoli tocoferoli e tocotrienoli sono: – 115 mg/g α-tocoferolo (minimo 101 mg/g); – 5 mg/g β-tocoferolo (minimo < 1 mg/g); – 45 mg/g γ-tocoferolo (minimo 25 mg/g); – 12 mg/g δ-tocoferolo (minimo 3 mg/g); – 67 mg/g α-tocotrienolo (minimo 30 mg/g); – < 1 mg/g β-tocotrienolo (minimo < 1 mg/g); – 82 mg/g γ-tocotrienolo (minimo 45 mg/g); – 5 mg/g δ-tocotrienolo (minimo 1 mg/g).
+[^18]: Menachinone principalmente sotto forma di menachinone-7 e, in minor misura, di menachinone-6.
+[^19]: Le alghe calcificate delle specie Lithothamnium corallioides e Phymatolithon calcareum o miscele di tali prodotti.
+[^20]: In presenza di cloruro di cromo (III) come fonte di cromo nelle colture di lievito arricchito di cromo Saccharomyces cerevisiae che contengono 230-300 mg di cromo/kg nella forma in polvere commercializzata. I livelli di cromo (VI) non superano lo 0,2 per cento del tenore complessivo di cromo.
+[^21]: Lieviti arricchiti in selenio prodotti in coltura in presenza di selenito di sodio quale fonte di selenio e contenenti, nella forma in polvere commercializzata, non più di 2,5 mg di selenio/g. La specie prevalente di selenio organico presente nel lievito è la selenometionina (tra il 60 % e l’85 % del tenore complessivo di selenio estratto del prodotto). Il tenore di altri composti organici del selenio, compresa la selenocisteina, non supera il 10 % del tenore complessivo di selenio estratto. I livelli di selenio inorganico non superano normalmente l’1 % del tenore complessivo di selenio estratto.
+[^22]: FCC = Food Chemicals Codex

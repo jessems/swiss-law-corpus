@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/155"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Nahrungsergänzungsmittel (VNem)"
 short: "VNem"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/155/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2017-155-20200701-de-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/155/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2017-155-20240201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über Nahrungsergänzungsmittel
 
 (VNem)
 
-vom 16. Dezember 2016 (Stand am 1. Juli 2020)
+vom 16. Dezember 2016 (Stand am 1. Februar 2024)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -58,9 +58,9 @@ Sie dürfen enthalten:
 
 ###### Art. 3 Kennzeichnung
 
-<sup>1</sup> Die Sachbezeichnung für Nahrungsergänzungsmittel lautet «Nahrungsergänzungsmittel»; sie wird ergänzt mit den Namen der Kategorien der Vitamine, Mineralstoffe oder sonstigen Stoffe, die für das Erzeugnis charakteristisch sind, oder mit einer Angabe zur Beschaffenheit dieser Vitamine, Mineralstoffe oder sonstigen Stoffe.
+<sup>1</sup> Die Sachbezeichnung für Nahrungsergänzungsmittel lautet «Nahrungsergänzungsmittel».[^4]
 
-<sup>2</sup> Bei Nahrungsergänzungsmitteln sind der Gehalt an Vitaminen, Mineralstoffen oder sonstigen Stoffen und deren prozentuale Anteile an den Referenzmengen nach Anhang 10 Teil A der Verordnung des EDI vom 16. Dezember 2016[^4] betreffend die Information über Lebensmittel (LIV) pro empfohlener täglicher Verzehrsmenge in numerischer Form anzugeben. Die Angabe des prozentualen Anteils kann auch in grafischer Form erfolgen.
+<sup>2</sup> Bei Nahrungsergänzungsmitteln sind der Gehalt an Vitaminen, Mineralstoffen oder sonstigen Stoffen und deren prozentuale Anteile an den Referenzmengen nach Anhang 10 Teil A der Verordnung des EDI vom 16. Dezember 2016[^5] betreffend die Information über Lebensmittel (LIV) pro empfohlener täglicher Verzehrsmenge in numerischer Form anzugeben. Die Angabe des prozentualen Anteils kann auch in grafischer Form erfolgen.
 
 <sup>3</sup> Bei der Kennzeichnung ist auf den Gehalt an Vitaminen, Mineralstoffen und sonstigen Stoffen zum Zeitpunkt der Abgabe an die Konsumentinnen und Konsumenten hinzuweisen. Die angegebenen Werte müssen sich auf Durchschnittswerte nach Artikel 26 Absatz 4 LIV stützen.
 
@@ -69,20 +69,20 @@ Sie dürfen enthalten:
 Erfolgt ein Hinweis auf ein Vitamin, einen Mineralstoff oder einen sonstigen Stoff, so müssen pro empfohlener täglicher Verzehrsmenge enthalten sein:
 
 - a. bei Vitaminen und Mineralstoffen: mindestens 15 % der Referenzmenge nach Anhang 10 Teil A LIV;
-- b. bei sonstigen Stoffen: mindestens 15 % der Höchstmenge nach Anhang 1.
+- b.[^6] bei sonstigen Stoffen: mindestens 15 Prozent der Höchstmenge nach Anhang 1; dieser Anteil kann ausnahmsweise unterschritten werden, wenn anhand allgemein anerkannter wissenschaftlicher Daten und Informationen der Nachweis erbracht werden kann, dass der Stoff in einer Menge vorhanden ist, die eine ernährungsspezifische oder physiologische Wirkung erzielt.
 
 <sup>5</sup>
 
 Erfolgt ein Hinweis auf lebende Bakterienkulturen oder Lactase, so müssen pro empfohlener täglicher Verzehrsmenge enthalten sein:
 
-- a. bei lebenden Bakterienkulturen: mindestens 10<sup>8</sup>KBE[^5];
-- b. bei Lactase: mindestens 4500 FCC-Einheiten[^6].
+- a. bei lebenden Bakterienkulturen: mindestens 10<sup>8</sup><sup></sup>KBE[^7];
+- b. bei Lactase: mindestens 4500 FCC-Einheiten[^8].
 
 <sup>6</sup>
 
 Auf den Zusatz lebender Bakterienkulturen muss im Verzeichnis der Zutaten und in der Sachbezeichnung wie folgt hingewiesen werden:
 
-- a. unter der spezifischen wissenschaftlichen Nomenklatur nach den Vorgaben des International Committee on Systematics of Prokaryotes[^7]; oder
+- a. unter der spezifischen wissenschaftlichen Nomenklatur nach den Vorgaben des International Committee on Systematics of Prokaryotes[^9]; oder
 - b. mit der Angabe «mit Milchsäurebakterien».
 
 <sup>7</sup>
@@ -93,7 +93,8 @@ Zusätzlich zu den Angaben nach Artikel 3 Absatz 1 Buchstaben a–i, k, m und o-
 - b. ein Warnhinweis, die angegebene empfohlene Tagesdosis nicht zu überschreiten;
 - c. ein Hinweis, dass Nahrungsergänzungsmittel nicht als Ersatz für eine abwechslungsreiche Ernährung verwendet werden sollen;
 - d. ein Hinweis, dass die Produkte ausserhalb der Reichweite von kleinen Kindern zu lagern sind;
-- e. die Warnhinweise oder der Hinweis auf die spezifische Zielgruppe oder die Verwendungsbedingungen nach Anhang 1.
+- e. die Warnhinweise oder der Hinweis auf die spezifische Zielgruppe oder die Verwendungsbedingungen nach Anhang 1;
+- f.[^10] die Namen der Kategorien der Vitamine, Mineralstoffe oder sonstigen Stoffe, die für das Erzeugnis charakteristisch sind, oder eine Angabe zur Beschaffenheit dieser Vitamine, Mineralstoffe oder sonstigen Stoffe.
 
 ###### Art. 4 Unzulässige Hinweise
 
@@ -101,7 +102,7 @@ Die Kennzeichnung und die Aufmachung von Nahrungsergänzungsmitteln und die Werb
 
 ###### Art. 5 Reinheitsanforderungen
 
-<sup>1</sup> Für die in Anhang 2 aufgeführten Stoffe gelten die spezifischen Reinheitskriterien, die im Anhang der Verordnung (EU) Nr. 231/2012[^8] für Zusatzstoffe festgelegt sind.
+<sup>1</sup> Für die in Anhang 2 aufgeführten Stoffe gelten die spezifischen Reinheitskriterien, die im Anhang der Verordnung (EU) Nr. 231/2012[^11] für Zusatzstoffe festgelegt sind.
 
 <sup>2</sup> Für die in Anhang 2 aufgeführten Stoffe, für die keine Reinheitskriterien festgelegt wurden, gelten die allgemein anerkannten Reinheitskriterien, die von internationalen Gremien, wie FAO/WHO und internationalen Pharmakopöen empfohlen werden.
 
@@ -111,13 +112,17 @@ Die Kennzeichnung und die Aufmachung von Nahrungsergänzungsmitteln und die Werb
 
 <sup>2</sup> Es kann Übergangsbestimmungen festlegen.
 
-###### Art. 6a[^9] Übergangsbestimmung zur Änderung vom 12. März 2018
+###### Art. 6a[^12] Übergangsbestimmung zur Änderung vom 12. März 2018
 
 Lebensmittel, die der Änderung vom 12. März 2018 nicht genügen, dürfen noch bis zum 30. April 2019 nach bisherigem Recht eingeführt und hergestellt und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
-###### Art. 6b[^10] Übergangsbestimmung zur Änderung vom 27. Mai 2020
+###### Art. 6b[^13] Übergangsbestimmung zur Änderung vom 27. Mai 2020
 
 Lebensmittel, die der Änderung vom 27. Mai 2020 nicht entsprechen, dürfen noch bis zum 30. Juni 2022 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
+###### Art. 6c[^14] Übergangsbestimmung zur Änderung vom 8. Dezember 2023
+
+Lebensmittel, die der Änderung vom 8. Dezember 2023 nicht entsprechen, dürfen noch bis zum 31. Januar 2025 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
 ###### Art. 7 Inkrafttreten
 
@@ -133,21 +138,21 @@ Anhang 1
 
 | Vitamine und Mineralstoffe | für Erwachsene zugelassene Höchstmengen pro empfohlener täglicher Verzehrsmenge | Warnhinweise *(kursiv),*Verwendungsbedingungen |
 |---|---|---|
-| **1 Vitamine** |  |  |
+| 1 Vitamine |  |  |
 | Biotin | keine |  |
 | Folsäure | 750 µg |  |
-| Niacin | 600 mg; wovon 10 mg als Nicotinsäure und<br> Inositolhexanicotinat (Summe) |  |
+| Niacin | 600 mg; wovon höchstens 10 mg als Nicotinsäure und Inositolhexanicotinat (Summe) |  |
 | Pantothensäure | keine |  |
 | Riboflavin (Vitamin B2) | keine |  |
 | Thiamin (Vitamin B1) | keine |  |
-| Vitamin A | 1360 μg[^11] (entspricht 8.2 mg Beta-Carotin) | Nur als Beta-Carotin*.* |
+| Vitamin A | 1360 µg[^15] (entspricht 8.2 mg Beta-Carotin) | Nur als Beta-Carotin*.* |
 | Vitamin B6 | 15 mg |  |
 | Vitamin B12 | keine |  |
 | Vitamin C | 750 mg |  |
 | Vitamin D | 70 µg |  |
 | Vitamin E | 205 mg |  |
 | Vitamin K | 225 µg | Ab einer Tagesdosis von 25 µg:*Patientinnen und Patienten, die Antikoagulantien einnehmen, sollten vor der Einnahme von Vitamin K-Präparaten ihre Ärztin oder ihren Arzt konsultieren.* |
-| **2 Mineralstoffe** |  |  |
+| 2 Mineralstoffe |  |  |
 | Bor | 1 mg |  |
 | Calcium | 750 mg |  |
 | Chlorid | nur als Begleition |  |
@@ -168,24 +173,24 @@ Anhang 1
 
 | Sonstige Stoffe | für Erwachsene zugelassene Höchstmengen pro empfohlener täglicher Verzehrsmenge | Warnhinweise *(kursiv),*Hinweis auf spezifische Zielgruppe, Verwendungsbedingungen |
 |---|---|---|
-| **1 Aminosäuren** |  |  |
+| 1 Aminosäuren |  |  |
 | L-Arginin | 2500 mg |  |
 | L-Citrullin | 1000 mg |  |
 | L-Glutamin | 10 g |  |
 | Glycin | 5 g |  |
 | L-Histidin | 600 mg |  |
-| L-Isoleucin | 1200 mg |  |
-| L-Leucin | 2400 mg |  |
+| L-Isoleucin | 2200 mg |  |
+| L-Leucin | 4000 mg |  |
 | L-Lysin | 1800 mg |  |
 | L-Methionin + L-Cystein (Summe) | 900 mg |  |
 | L-Ornithin | 2000 mg |  |
 | L-Phenylalanin + L-Tyrosin (Summe) | 1500 mg |  |
 | L-Threonin | 900 mg |  |
 | L-Tryptophan | 240 mg |  |
-| L-Valin | 1600 mg |  |
-| **2 Sonstige Stoffe, ohne Aminosäuren** |  |  |
+| L-Valin | 2000 mg |  |
+| 2 Sonstige Stoffe, ohne Aminosäuren |  |  |
 | Alpha-Linolensäure (n-3) | 2000 mg |  |
-| Beta-Alanin | 3,2 g | *Nicht länger als 8–10 Wochen einnehmen.* – Abgabe nur als Tabletten, die mit geeigneten Mitteln (Zusatzstoffen) als «slow-release»-Tabletten formuliert werden.– Einnahme muss mindestens auf 2 Dosen pro Tag verteilt werden, vorzugsweise zu einer Mahlzeit. |
+| Beta-Alanin | 3,2 g | Nicht länger als 8–10 Wochen einnehmen. – Abgabe nur als Tabletten, die mit geeigneten Mitteln (Zusatzstoffen) als «slow-release»-Tabletten formuliert werden.– Einnahme muss mindestens auf 2 Dosen pro Tag verteilt werden, vorzugsweise zu einer Mahlzeit. |
 | Betain | 1500 mg |  |
 | Carotinoid Lutein | 20 mg |  |
 | Carotinoid Zeaxanthin | 2 mg |  |
@@ -202,7 +207,7 @@ Anhang 1
 | Hesperidin | 430 mg | *Personen, die Medikamente einnehmen, sollten vor der Einnahme ihre Ärztin oder ihren Arzt konsultieren.* |
 | Inositol | 1000 mg |  |
 | Isoflavone | 50 mg (bezogen auf das Aglykon) |  |
-| Katechine, Epigallocatechingallat (EGCG) | 90 mg (berechnet als<br> EGCG) | *Nicht auf nüchternen Magen, nicht bei strikter, kalorienarmer Ernährung und nicht gleichzeitig mit anderen Produkten auf Basis von Grüntee einnehmen.* |
+| Katechine/Epigallocatechingallat (EGCG) | 300 mg (berechnet als EGCG) | Sollte nicht verzehrt werden, wenn am selben Tag andere Erzeugnisse mit grünem Tee konsumiert werden. Sollte nicht von schwangeren oder stillenden Frauen und Kindern unter 18 Jahren verzehrt werden. Sollte nicht auf nüchternen Magen verzehrt werden. |
 | konjugierte Linolsäure (CLA) | 3 g | *Für Diabetikerinnen und Diabetiker, Jugendliche, schwangere und stillende Frauen nicht geeignet.* |
 | Kreatin | 3 g |  |
 | L-Carnitin | 2000 mg |  |
@@ -243,6 +248,8 @@ Nicotinsäure
 Nicotinamid
 
 Inositolhexanicotinat oder Inositolniacinat
+
+Nicotinamid-Ribosidchlorid
 
 ### Pantothensäure
 
@@ -326,15 +333,15 @@ DL-alpha-Tocopherylacetat
 
 D-alpha-Tocopherylsäuresuccinat
 
-Gemischte Tocopherole[^12]
+Gemischte Tocopherole[^16]
 
-Tocotrienol-Tocopherol[^13]
+Tocotrienol-Tocopherol[^17]
 
 ### Vitamin K
 
 Phyllochinon oder Phytomenadion
 
-Menachinon[^14]
+Menachinon[^18]
 
 ## 2. Mineralstoffe
 
@@ -382,7 +389,7 @@ Calciumsulfat
 
 Calcium-Phosphoryl-Oligosaccharide
 
-Calciumhaltige Rotalgen oder Maerl[^15]
+Calciumhaltige Rotalgen oder Maerl[^19]
 
 ### Calcium – Magnesium – Mischungen
 
@@ -394,7 +401,7 @@ Fossiles Korallenpulver oder Scleratinia
 
 Chrom(III)-chlorid
 
-Chrom-angereicherte Hefe[^16]
+Chrom-angereicherte Hefe[^20]
 
 Chrom(III)-lactattrihydrat
 
@@ -506,6 +513,8 @@ Magnesiumcarbonat
 
 Magnesiumchlorid
 
+Magnesiumcitratmalat
+
 Magnesiumsalze der Zitronensäure
 
 Magnesiumgluconat
@@ -578,7 +587,7 @@ Natriumborat
 
 L-Selenomethionin
 
-Selen-angereicherte Hefe[^17]
+Selen-angereicherte Hefe[^21]
 
 Selenige Säure
 
@@ -756,9 +765,9 @@ L-Carnitin-L-Tartrat
 
 #### Lactase
 
-Lactase FCC[^18]
+Lactase FCC[^22]
 
-### Lactulose
+#### Lactulose
 
 Lactulose
 
@@ -812,18 +821,22 @@ Anhang 3
 [^1]: SR 817.02
 [^2]: SR 817.022.2
 [^3]: SR 817.022.32
-[^4]: SR 817.022.16
-[^5]: KBE = kolonienbildende Einheiten
-[^6]: FCC = Food-Chemicals-Codex
-[^7]: ICSP; www.the-icsp.org
-[^8]: Verordnung (EU) Nr. 231/2012 der Kommission vom 9. März 2012 mit Spezifikationen für die in den Anhängen II und III der Verordnung (EG) Nr. 1333/2008 des Europäischen Parlaments und des Rates aufgeführten Lebensmittelzusatzstoffe, ABl. L 83 vom 22.3.2012, S. 1; zuletzt geändert durch Verordnung (EU) 2015/1739, ABl. L 253 vom 30.9.2015, S. 3.
-[^9]: Eingefügt durch Ziff. I der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1335).
-[^10]: Eingefügt durch Ziff. I der V des BLV vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2309).
-[^11]: Retinol-Äquivalente, Umrechnungsfaktor: Beta-Carotin = 6 × Retinol-Äquivalente
-[^12]: α-Tocopherol < 20 %, β-Tocopherol < 10 %, γ-Tocopherol 50–70 %, und δ-Tocopherol 10–30 %.
-[^13]: Typische Mengen einzelner Tocopherole und Tocotrienole sind: – 115 mg/g α-Tocopherol (101 mg/g Mindestgehalt); – 5 mg/g β-Tocopherol (< 1 mg/g Mindestgehalt); – 45 mg/g γ-Tocopherol (25 mg/g Mindestgehalt); – 12 mg/g δ-Tocopherol (3 mg/g Mindestgehalt); – 67 mg/g α-Tocotrienol (30 mg/g Mindestgehalt); – < 1 mg/g β-Tocotrienol (< 1 mg/g Mindestgehalt); – 82 mg/g γ-Tocotrienol (45 mg/g Mindestgehalt); – 5 mg/g δ-Tocotrienol (1 mg/g Mindestgehalt).
-[^14]: Menachinon kommt in erster Linie als Menachinon-7 und in geringerem Masse als Menachinon-6 vor.
-[^15]: Verkalkte Algen der Gattungen Lithothamnium corallioides und Phymatolithon calcareum oder Mischungen davon
-[^16]: In Gegenwart von Chrom(III)-chlorid als Chromquelle in Kultur von Saccharomyces cerevisiae gewonnene, mit Chrom angereicherte Hefe, die in handelsüblicher getrockneter Form 230-300 mg Chrom/kg enthält. Der Gehalt an Chrom(VI) darf 0,2 % des gesamten Chromgehaltes nicht überschreiten.
-[^17]: In Gegenwart von Natriumselenit als Selenquelle in Kultur gewonnene Arten Selenhefe, die in handelsüblicher getrockneter Form nicht mehr als 2,5 mg Se/g enthalten. Die in der Hefe vorherrschende organische Selenart ist Selenmethionin (zwischen 60 und 85 % des im Produkt enthaltenen Selens). Der Gehalt an anderen organischen Selenverbindungen einschliesslich Selenocystein darf 10 % des gesamten Selenextraktes nicht überschreiten. Der Gehalt an anorganischem Selen darf üblicherweise 1 % des gesamten Selenextraktes nicht überschreiten.
-[^18]: FCC = Food Chemicals Codex
+[^4]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 826).
+[^5]: SR 817.022.16
+[^6]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 826).
+[^7]: KBE = kolonienbildende Einheiten
+[^8]: FCC = Food-Chemicals-Codex
+[^9]: ICSP; www.the-icsp.org
+[^10]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 826).
+[^11]: Verordnung (EU) Nr. 231/2012 der Kommission vom 9. März 2012 mit Spezifikationen für die in den Anhängen II und III der Verordnung (EG) Nr. 1333/2008 des Europäischen Parlaments und des Rates aufgeführten Lebensmittelzusatzstoffe, ABl. L 83 vom 22.3.2012, S. 1; zuletzt geändert durch Verordnung (EU) 2015/1739, ABl. L 253 vom 30.9.2015, S. 3.
+[^12]: Eingefügt durch Ziff. I der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1335).
+[^13]: Eingefügt durch Ziff. I der V des BLV vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2309).
+[^14]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 826).
+[^15]: Retinol-Äquivalente, Umrechnungsfaktor: Beta-Carotin = 6 × Retinol-Äquivalente
+[^16]: α-Tocopherol < 20 %, β-Tocopherol < 10 %, γ-Tocopherol 50–70 %, und δ-Tocopherol 10–30 %.
+[^17]: Typische Mengen einzelner Tocopherole und Tocotrienole sind: – 115 mg/g α-Tocopherol (101 mg/g Mindestgehalt); – 5 mg/g β-Tocopherol (< 1 mg/g Mindestgehalt); – 45 mg/g γ-Tocopherol (25 mg/g Mindestgehalt); – 12 mg/g δ-Tocopherol (3 mg/g Mindestgehalt); – 67 mg/g α-Tocotrienol (30 mg/g Mindestgehalt); – < 1 mg/g β-Tocotrienol (< 1 mg/g Mindestgehalt); – 82 mg/g γ-Tocotrienol (45 mg/g Mindestgehalt); – 5 mg/g δ-Tocotrienol (1 mg/g Mindestgehalt).
+[^18]: Menachinon kommt in erster Linie als Menachinon-7 und in geringerem Masse als Menachinon-6 vor.
+[^19]: Verkalkte Algen der Gattungen Lithothamnium corallioides und Phymatolithon calcareum oder Mischungen davon
+[^20]: In Gegenwart von Chrom(III)-chlorid als Chromquelle in Kultur von Saccharomyces cerevisiae gewonnene, mit Chrom angereicherte Hefe, die in handelsüblicher getrockneter Form 230-300 mg Chrom/kg enthält. Der Gehalt an Chrom(VI) darf 0,2 % des gesamten Chromgehaltes nicht überschreiten.
+[^21]: In Gegenwart von Natriumselenit als Selenquelle in Kultur gewonnene Arten Selenhefe, die in handelsüblicher getrockneter Form nicht mehr als 2,5 mg Se/g enthalten. Die in der Hefe vorherrschende organische Selenart ist Selenmethionin (zwischen 60 und 85 % des im Produkt enthaltenen Selens). Der Gehalt an anderen organischen Selenverbindungen einschliesslich Selenocystein darf 10 % des gesamten Selenextraktes nicht überschreiten. Der Gehalt an anorganischem Selen darf üblicherweise 1 % des gesamten Selenextraktes nicht überschreiten.
+[^22]: FCC = Food Chemicals Codex
