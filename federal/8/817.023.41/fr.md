@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les objets destinés à entrer en contact avec les muqueuses, la peau ou le système pileux et capillaire, et sur les bougies, les allumettes, les briquets et les articles de farces et attrapes (Ordonnance sur les objets destinés à entrer en contact avec le corps humain, OCCH)"
 lang: "fr"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20231101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-811-20231101-fr-xml-3.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2005-811-20240201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI<br>sur les objets destinés à entrer en contact avec les muqu
 
 (Ordonnance sur les objets destinés à entrer en contact avec le corps humain, OCCH)[^1]
 
-du 23 novembre 2005 (État le 1<sup>er</sup> novembre 2023)
+du 23 novembre 2005 (État le 1<sup>er</sup> février 2024)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -32,40 +32,40 @@ La présente ordonnance fixe les exigences s’appliquant:
 - a.
   aux objets usuels suivants destinés à entrer en contact avec les muqueuses, la peau ou le système pileux et capillaire:
   - 1.[^4] objets contenant du métal et destinés à entrer en contact avec la peau,
-  - 2. couleurs de tatouage et couleurs de maquillage permanent, et leur étiquetage,
+  - 2. encres[^5] de tatouage et encres de maquillage permanent, et leur étiquetage,
   - 3. appareils et instruments utilisés pour le piercing, le tatouage et le maquillage permanent,
-  - 4.[^5] …
+  - 4.[^6] …
   - 5. objets usuels destinés aux nourrissons et aux enfants en bas âge,
-  - 6.[^6] produits textiles visés à l’art. 64, al. 1, ODAlOUs en ce qui concerne leur inflammabilité et leur combustibilité, les substances chimiques qu’ils contiennent et leur étiquetage,
-  - 7.[^7] articles en cuir en ce qui concerne les substances chimiques qu’ils contiennent,
-  - 8.[^8] cordons et cordons coulissants sur des vêtements d’enfants;
+  - 6.[^7] produits textiles visés à l’art. 64, al. 1, ODAlOUs en ce qui concerne leur inflammabilité et leur combustibilité, les substances chimiques qu’ils contiennent et leur étiquetage,
+  - 7.[^8] articles en cuir en ce qui concerne les substances chimiques qu’ils contiennent,
+  - 8.[^9] cordons et cordons coulissants sur des vêtements d’enfants;
 - b. aux bougies, allumettes, briquets, articles de farces et attrapes.
 
 # Chapitre 2 Objets usuels destinés à entrer en contact avec les muqueuses, la peau ou le système pileux et capillaire
 
-## Section 1 Exigences s’appliquant aux objets contenant du métal et destinés à entrer en contact avec la peau[^9]
+## Section 1 Exigences s’appliquant aux objets contenant du métal et destinés à entrer en contact avec la peau[^10]
 
-###### Art. 2[^10] Objets contenant du nickel[^11]
+###### Art. 2[^11] Objets contenant du nickel[^12]
 
 <sup>1</sup> Les objets qui sont en contact direct et prolongé avec la peau, tels que boucles d’oreilles, montures de lunettes, colliers, bracelets, chaînes, bagues, boîtiers de montres, bracelets de montres et leurs fermoirs, rivets et boutons-pression, fermetures à glissière, agrafes et garnitures métalliques pour habits, ainsi que boucles de ceinture, ne peuvent céder plus de 0,5 µg de nickel par cm<sup>2</sup> et par semaine.
 
-<sup>2</sup> Si les objets visés à l’al. 1 sont munis d’un revêtement, ce dernier doit être de qualité telle que la valeur limite ne soit pas dépassée en cas d’utilisation normale pendant une période de deux ans.[^12]
+<sup>2</sup> Si les objets visés à l’al. 1 sont munis d’un revêtement, ce dernier doit être de qualité telle que la valeur limite ne soit pas dépassée en cas d’utilisation normale pendant une période de deux ans.[^13]
 
-<sup>3</sup> Les assemblages de tiges introduites, à titre temporaire ou non, dans les oreilles percées ou dans d’autres parties percées du corps humain ne doivent pas céder plus de 0,2 µg de nickel par cm<sup>2</sup> et par semaine. Il en va de même pour les dispositifs de fermeture (poussettes).[^13]
+<sup>3</sup> Les assemblages de tiges ou autres parties de boucles d’oreilles et bijoux de piercing introduites, à titre temporaire ou non, dans les oreilles percées ou dans d’autres parties percées du corps humain ne doivent pas céder plus de 0,2 µg de nickel par cm<sup>2</sup> et par semaine. Cette valeur maximale s’applique aussi aux dispositifs de fermeture (poussettes).[^14]
 
-<sup>4</sup> Les objets visés aux al. 1 à 3 sont présumés conformes aux exigences citées dans la présente section lorsqu’ils satisfont aux normes techniques énumérées dans l’annexe 1 et qu’ils entrent dans le champ d’application de ces normes.[^14]
+<sup>4</sup> Les objets visés aux al. 1 à 3 sont présumés conformes aux exigences citées dans la présente section lorsqu’ils satisfont aux normes techniques énumérées dans l’annexe 1 et qu’ils entrent dans le champ d’application de ces normes.[^15]
 
-###### Art. 2a[^15] Objets contenant du cadmium
+###### Art. 2a[^16] Objets contenant du cadmium
 
-<sup>1</sup> Les articles de bijouterie et de bijouterie fantaisie tels les accessoires pour les cheveux, bracelets, colliers, bagues, bijoux de *piercing*, montres-bracelets, broches et boutons de manchette ne doivent pas contenir de parties métalliques externes dont la teneur en cadmium est de 0,01 % ou plus du poids du métal.[^16]
+<sup>1</sup> Les articles de bijouterie et de bijouterie fantaisie tels les accessoires pour les cheveux, bracelets, colliers, bagues, bijoux de piercing, montres-bracelets, broches et boutons de manchette ne doivent pas contenir de parties métalliques en contact avec la peau dont la teneur en cadmium est de 0,01 % ou plus du poids du métal.[^17]
 
-<sup>2</sup> L’al. 1 ne s’applique pas aux produits d’occasion mentionnés à l’art. 1, al. 4, let. a, de la loi fédérale du 12 juin 2009 sur la sécurité des produits.[^17]
+<sup>2</sup> L’al. 1 ne s’applique pas aux produits d’occasion mentionnés à l’art. 1, al. 4, let. a, de la loi fédérale du 12 juin 2009 sur la sécurité des produits.[^18]
 
-###### Art. 2b[^18] Objets contenant du plomb
+###### Art. 2b[^19] Objets contenant du plomb
 
-<sup>1</sup> Les objets mentionnés à l’art. 2*a*, al. 1, ne doivent pas contenir de parties métalliques externes dont la teneur en plomb est de 0,05 % ou plus du poids du métal.[^19]
+<sup>1</sup> Les articles de bijouterie et de bijouterie fantaisie ne doivent pas contenir de parties métalliques entrant en contact avec la peau dont la teneur en plomb est de 0,05 % ou plus du poids du métal.[^20]
 
-<sup>2</sup> L’al. 1 ne s’applique pas aux objets d’occasion visés à l’art. 1, al. 4, let. a, de la loi fédérale du 12 juin 2009 sur la sécurité des produits[^20].
+<sup>2</sup> L’al. 1 ne s’applique pas aux objets d’occasion visés à l’art. 1, al. 4, let. a, de la loi fédérale du 12 juin 2009 sur la sécurité des produits[^21].
 
 ## Section 2 Piercing, tatouage, maquillage permanent et pratiques apparentées
 
@@ -83,57 +83,73 @@ La présente ordonnance fixe les exigences s’appliquant:
 
 Les personnes qui pratiquent le piercing, le tatouage et le maquillage permanent sur des tiers doivent prendre toutes les précautions raisonnablement nécessaires afin de prévenir la transmission de toute infection.
 
-###### Art. 5 Exigences s’appliquant au piercing, aux couleurs de tatouage et aux couleurs de maquillage permanent
+###### Art. 5[^22] Exigences s’appliquant au piercing
 
-<sup>1</sup> Le piercing ne doit provoquer aucune coloration durable de la peau.
+Le piercing ne doit provoquer aucune coloration durable de la peau.
 
-<sup>2</sup> Les couleurs de tatouage et les couleurs de maquillage permanent ne doivent pas mettre en danger la santé du consommateur lorsqu’elles sont utilisées conformément à l’usage prévu.
-
-<sup>3</sup>
-
-Sont interdits dans ces produits:
-
-- a.[^21] les amines aromatiques énumérées à l’annexe 1*a* et les colorants azoïques ou les pigments qui, par réduction, forment des amines aromatiques énumérées à l’annexe 1*a*; l’art. 21 est applicable par analogie;
-- b. les colorants énumérés à l’annexe 2;
-- c.[^22] les substances visées à l’art. 54, al. 1, ODAlOUs;
-- d.[^23]
-  les colorants visés à l’art. 54, al. 3, ODAlOUs qui:
-  - 1. peuvent être utilisés exclusivement dans les produits à rincer,
-  - 2. ne peuvent être utilisés dans les produits destinés à être appliqués sur les muqueuses,
-  - 3. ne peuvent être utilisés dans les produits pour les yeux;
-- e.[^24] les substances classées comme étant cancérogènes, mutagènes ou toxiques pour la reproduction (CMR), de catégorie 1A, 1B ou 2 dans la version du règlement (CE) n° 1272/2008 figurant à l’annexe 2, ch. 1, de l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim)[^25];
-- f. les substances aromatisantes et les substances parfumantes.
-
-<sup>3bis</sup> Ces produits ne peuvent pas contenir des métaux lourds ou certaines autres substances en quantité supérieure aux concentrations figurant dans l’annexe 2*a*.[^26]
-
-<sup>3ter</sup> La présence de traces de chrome (VI) dans les couleurs de tatouage ou de maquillage permanent doit être indiquée sur l’emballage avec l’avertissement: «Contient du chrome. Peut provoquer des réactions allergiques».[^27]
-
-<sup>3quater</sup> La présence de traces de nickel dans les couleurs de tatouage ou de maquillage permanent doit être indiquée sur l’emballage avec l’avertissement: «Contient du nickel. Peut provoquer des réactions allergiques».[^28]
-
-<sup>4</sup> Les couleurs de tatouage et de maquillage permanent ne peuvent contenir que les agents conservateurs admis à l’art. 54, al. 4, ODAlOUs pour les produits destinés à rester sur la peau.[^29]
-
-###### Art. 6 Exigences s’appliquant à l’hygiène des couleurs de tatouage, des couleurs de maquillage permanent et des tiges de piercing[^30]
-
-<sup>1</sup> Les couleurs de tatouage et les couleurs de maquillage permanent doivent être fabriquées et conditionnées de manière à ce que leur stérilité soit garantie jusqu’à la première utilisation. Une fois l’emballage ouvert, il faut prendre toutes les précautions nécessaires pour éviter toute contamination microbienne.[^31]
-
-<sup>2</sup> Les tiges de piercing doivent être stériles au moment de leur premier emploi.
-
-###### Art. 7[^32] Exigences concernant les appareils et les instruments utilisés pour le piercing, le tatouage et le maquillage permanent
-
-Les appareils et les instruments, ou les parties de ceux-ci, utilisés pour le piercing, le tatouage et le maquillage permanent doivent être stériles dans la mesure où ils entrent en contact avec la peau des consommateurs.
-
-###### Art. 8 Étiquetage des couleurs de tatouage, des couleurs de maquillage permanent et des bijoux piercing
+###### Art. 5a[^23] Exigences s’appliquant aux encres de tatouage et aux encres de maquillage permanent
 
 <sup>1</sup>
 
-Les récipients contenant des couleurs de tatouage ou de maquillage permanent doivent porter au moins les indications suivantes:
+Les encres de tatouage et de maquillage permanent peuvent contenir les substances ci-après dans les concentrations suivantes:
 
-- a. le nom et l’adresse de la personne ou de l’entreprise qui fabrique, importe, conditionne ou remet de telles couleurs;
-- b.[^33] la composition dans l’ordre décroissant de leur importance pondérale, selon une nomenclature usuelle (IUPAC, CAS, INCI ou CI);
-- c. le lot;
-- d.[^34] la date de durée de conservation minimale (avec mention du mois et de l’année) jusqu’à laquelle la couleur conserve ses caractéristiques spécifiques dans des conditions de conservation appropriées;
+- a. les substances visées à l’art. 54, al. 1, ODAlOUs: moins de 0,5 mg/kg;
+- b.
+  les colorants visés à l’art. 54, al. 3, ODAlOUs:
+  - 1. moins de 0,5 mg/kg lorsqu’ils peuvent être utilisés exclusivement dans les produits à rincer,
+  - 2. moins de 0,5 mg/kg lorsqu’ils ne peuvent pas être utilisés dans les produits destinés à être appliqués sur les muqueuses, ou
+  - 3. moins de 0,5 mg/kg lorsqu’ils ne peuvent pas être utilisés dans les produits pour les yeux;
+- c. tous les autres colorants: conformément à l’art. 54, al. 3, ODAlOUs;
+- d. les substances classées comme étant cancérogènes ou mutagènes sur les cellules germinales de catégorie 1A, 1B ou 2 dans la version du règlement (CE) n<sup>o</sup> 1272/2008[^24] mentionnée à l’annexe 2, ch. 1, de l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim)[^25], à l’exception des substances dont la classification est basée sur des effets qui apparaissent uniquement après une exposition par inhalation: moins de 0,5 mg/kg;
+- e. les substances classées comme sensibilisants cutanés de catégorie 1, 1A, ou 1B dans la version du règlement (CE) n<sup>o</sup> 1272/2008 mentionnée à l’annexe 2, ch. 1, OChim: moins de 10 mg/kg;
+- f.
+  les substances classées comme corrosives pour la peau de catégorie 1, 1A, 1B ou 1C, corrosives pour la peau de catégorie 2, causant des lésions oculaires de catégorie 1 ou comme causant une irritation oculaire de catégorie 2 dans la version du règlement (CE) n<sup>o</sup> 1272/2008 mentionnée à l’annexe 2, ch. 1, OChim:
+  - 1. lorsqu’elles sont utilisées exclusivement comme régulateur de pH: moins de 1000 mg/kg,
+  - 2. dans tous les autres cas: moins de 100 mg/kg;
+- g. les substances classées comme étant toxiques pour la reproduction de catégorie 1A, 1B ou 2 dans la version du règlement (CE) n<sup>o</sup> 1272/2008 mentionnée à l’annexe 2, ch. 1, OChim, à l’exception des substances dont la classification est basée sur des effets qui apparaissent uniquement après une exposition par inhalation: moins de 10 mg/kg;
+- h. les métaux lourds et certaines autres substances visés à l’annexe XVII, entrée 75, appendice 13, du règlement (CE) n<sup>o</sup> 1907/2006 (règlement REACH)[^26]: dans les concentrations indiquées dans cet appendice.
+
+<sup>2</sup>
+
+S’agissant de la limite de concentration, les dispositions ci-après s’appliquent en sus aux substances appartenant à certaines catégories:
+
+- a. si une substance entre dans plusieurs des catégories mentionnées à l’al. 1, let. a à f, c’est la limite de concentration la plus stricte fixée aux lettres concernées qui s’applique;
+- b. si une substance entre dans plusieurs des catégories mentionnées à l’al. 1, let. b à g, c’est la limite de concentration la plus stricte fixée aux lettres concernées qui s’applique;
+- c. si une substance visée à l’al. 1, let. a, entre dans la catégorie mentionnée à l’al. 1, let. g, c’est la limite de concentration fixée à la let. g qui s’applique;
+- d. si une substance visée à l’al. 1, let. h, entre dans l’une des catégories mentionnées à l’al. 1, let. a à g, c’est la limite de concentration fixée à la let. h qui s’applique.
+
+<sup>3</sup> Les exigences énoncées à l’al. 1 ne s’appliquent pas aux substances qui sont gazeuses à une température de 20 °C et une pression de 101,3 kPa ou qui exercent à 50 °C une pression de vapeur supérieure à 300 kPa, à l’exception du formaldéhyde (n° CAS 50-00-0, n° CE 200-001-8).
+
+<sup>4</sup> Les encres de tatouage et de maquillage permanent peuvent contenir, dans le respect des restrictions d’utilisation, uniquement les agents conservateurs admis à l’art. 54, al. 4, ODAlOUs pour les produits destinés à rester sur la peau et qui ne libèrent pas de formaldéhyde.
+
+<sup>5</sup> Par dérogation aux dispositions des al. 1, 2 et 4, ce sont les concentrations maximales fixées à l’annexe 2 qui s’appliquent aux substances qui y sont énumérées.
+
+###### Art. 6 Exigences s’appliquant à l’hygiène des encres de tatouage, des encres de maquillage permanent et des tiges de piercing[^27]
+
+<sup>1</sup> Les encres de tatouage et les encres de maquillage permanent doivent être fabriquées et conditionnées de manière à ce que leur stérilité soit garantie jusqu’à la première utilisation. Une fois l’emballage ouvert, il faut prendre toutes les précautions nécessaires pour éviter toute contamination microbienne.[^28]
+
+<sup>2</sup> Les tiges de piercing doivent être stériles au moment de leur premier emploi.
+
+###### Art. 7[^29] Exigences concernant les appareils et les instruments utilisés pour le piercing, le tatouage et le maquillage permanent
+
+Les appareils et les instruments, ou les parties de ceux-ci, utilisés pour le piercing, le tatouage et le maquillage permanent doivent être stériles dans la mesure où ils entrent en contact avec la peau des consommateurs.
+
+###### Art. 8 Étiquetage des encres de tatouage, des encres de maquillage permanent et des bijoux piercing
+
+<sup>1</sup>
+
+Les récipients contenant des encres de tatouage ou de maquillage permanent doivent porter au moins les indications suivantes:
+
+- a. le nom et l’adresse de la personne ou de l’entreprise qui fabrique, importe, conditionne ou remet de telles encres;
+- b.[^30] la composition dans l’ordre décroissant de leur importance pondérale, selon une nomenclature usuelle (INCI, IUPAC, CAS ou CI); lorsque le nom d’une substance utilisée doit déjà être indiquée sur l’étiquette conformément à l’OChim[^31], le composant en question n’a pas besoin d’être indiqué selon la présente ordonnance;
+- c.[^32] un numéro de référence permettant d’identifier clairement le lot;
+- d.[^33] la date de durée de conservation minimale (avec mention du mois et de l’année) jusqu’à laquelle l’encre conserve ses caractéristiques spécifiques dans des conditions de conservation appropriées;
 - e. les conditions de conservation qui doivent être respectées pour que la conservation minimale soit garantie;
-- f. si nécessaire, les instructions et les précautions d’emploi.
+- f.[^34] si nécessaire, les instructions et les précautions d’emploi, pour autant qu’elles ne figurent pas déjà sur l’étiquette en application de l’OChim;
+- g.[^35] la mention «régulateur de pH» pour les substances relevant de l’art. 5*a*, al. 1, let. f, ch. 1;
+- h.[^36] la mention «Mélange pour le tatouage ou le maquillage permanent»;
+- i.[^37] l’avertissement «Contient du chrome. Peut provoquer des réactions allergiques», si la concentration en chrome (IV) des encres de tatouage ou de maquillage permanent est inférieure à la valeur maximale fixée à l’art. *5a*, al. 1, let. h;
+- j.[^38] l’avertissement «Contient du nickel. Peut provoquer des réactions allergiques», si la concentration en nickel des encres de tatouage ou de maquillage permanent est inférieure à la valeur maximale fixée à l’art. *5a*, al. 1, let. h.
 
 <sup>2</sup>
 
@@ -144,29 +160,29 @@ L’emballage des bijoux piercing doit porter les indications suivantes:
 
 <sup>3</sup> Les informations visées aux al. 1 et 2 ainsi que la composition du matériau des bijoux piercing doivent être communiquées sur demande au consommateur.
 
-###### Art. 9[^35] Directives professionnelles
+###### Art. 9[^39] Directives professionnelles
 
-L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) peut évaluer et recommander des directives professionnelles à titre de «bonnes pratiques» pour le *piercing*, le tatouage et le maquillage permanent.
+L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) peut évaluer et recommander des directives professionnelles à titre de «bonnes pratiques» pour le piercing, le tatouage et le maquillage permanent.
 
 ## Section 3 …
 
-###### Art. 10 à 12[^36]
+###### Art. 10 à 12[^40]
 
 ## Section 4 Objets usuels destinés aux nourrissons et aux enfants en bas âge
 
-###### Art. 13 Champ d’application et définition[^37]
+###### Art. 13 Champ d’application et définition[^41]
 
 <sup>1</sup> Les dispositions de la présente section s’appliquent aux objets usuels destinés aux nourrissons et aux enfants en bas âge jusqu’à 36 mois.
 
-<sup>2</sup> Les «articles de puériculture» au sens de la présente section sont des produits destinés à favoriser le sommeil, la détente, l’hygiène ou l’alimentation du nourrisson.[^38]
+<sup>2</sup> Les «articles de puériculture» au sens de la présente section sont des produits destinés à favoriser le sommeil, la détente, l’hygiène ou l’alimentation du nourrisson.[^42]
 
-###### Art. 14[^39] Exigences s’appliquant aux articles de puériculture en général
+###### Art. 14[^43] Exigences s’appliquant aux articles de puériculture en général
 
-<sup>1</sup> Les articles de puériculture ne peuvent contenir plus de 0,1 % masse (valeur limite totale) des esters phtaliques suivants: di-(2-éthylhexyl) phtalate (DEHP[^40]), dibutyl phtalate (DBP[^41]), diisobutyl phtalate (DIBP[^42]) et butylbenzyl phtalate (BBP[^43]).[^44]
+<sup>1</sup> Les articles de puériculture ne peuvent contenir plus de 0,1 % masse (valeur limite totale) des esters phtaliques suivants: di-(2-éthylhexyl) phtalate (DEHP[^44]), dibutyl phtalate (DBP[^45]), diisobutyl phtalate (DIBP[^46]) et butylbenzyl phtalate (BBP[^47]).[^48]
 
-<sup>2</sup> Les articles de puériculture qui peuvent être mis en bouche par les nourrissons et les enfants en bas âge ne peuvent contenir plus de 0,1 % masse (valeur limite totale) des esters phtaliques (plastifiants) suivants: di-isononyl phtalate (DINP[^45]), di-isodecyl phtalate (DIDP[^46]) et di-n-octyl phtalate (DNOP[^47]).
+<sup>2</sup> Les articles de puériculture qui peuvent être mis en bouche par les nourrissons et les enfants en bas âge ne peuvent contenir plus de 0,1 % masse (valeur limite totale) des esters phtaliques (plastifiants) suivants: di-isononyl phtalate (DINP[^49]), di-isodecyl phtalate (DIDP[^50]) et di-n-octyl phtalate (DNOP[^51]).
 
-###### Art. 14a[^48] Tétines pour biberons et sucettes de puériculture
+###### Art. 14a[^52] Tétines pour biberons et sucettes de puériculture
 
 <sup>1</sup>
 
@@ -175,15 +191,15 @@ Les tétines pour biberons et les sucettes de puériculture peuvent céder à un
 - a. 0,01 mg de N-nitrosamine par kg des parties en élastomères ou en caoutchouc;
 - b. 0,1 mg de substances N-nitrosifiables par kg des parties en élastomères ou en caoutchouc.
 
-<sup>2</sup> …[^49]
+<sup>2</sup> …[^53]
 
-###### Art. 14b[^50] Bouteilles-biberons
+###### Art. 14b[^54] Bouteilles-biberons
 
-Les bouteilles-biberons pour nourrissons et enfants en bas âge doivent porter une inscription mettant en garde contre les lésions dentaires causées par l’absorption permanente (succion permanente) de boissons sucrées ou acidulées. …[^51]
+Les bouteilles-biberons pour nourrissons et enfants en bas âge doivent porter une inscription mettant en garde contre les lésions dentaires causées par l’absorption permanente (succion permanente) de boissons sucrées ou acidulées. …[^55]
 
-###### Art. 14c[^52] Articles destinés aux nourrissons et aux enfants en bas âge avec des composants en plastique ou en caoutchouc qui contiennent des HAP
+###### Art. 14c[^56] Articles destinés aux nourrissons et aux enfants en bas âge avec des composants en plastique ou en caoutchouc qui contiennent des HAP
 
-Les articles destinés aux nourrissons et aux enfants en bas âge ne peuvent être mis sur le marché si l’un de leurs composants en plastique ou en caoutchouc contient plus de 0,5 mg/kg d’un hydrocarbure aromatique polycyclique (HAP) figurant à l’annexe 2.9, ch. 2, al. 1, let. d, ch. 2, de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques (ORRChim)[^53].
+Les articles destinés aux nourrissons et aux enfants en bas âge ne peuvent être mis sur le marché si l’un de leurs composants en plastique ou en caoutchouc contient plus de 0,5 mg/kg d’un hydrocarbure aromatique polycyclique (HAP) figurant à l’annexe 2.9, ch. 2, al. 1, let. d, ch. 2, de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques (ORRChim)[^57].
 
 ###### Art. 15 Normes techniques
 
@@ -191,29 +207,29 @@ Les objets usuels destinés aux nourrissons et enfants en bas âge sont présum�
 
 ## Section 5 Inflammabilité et combustibilité des produits textiles
 
-###### Art. 16[^54] Champ d’application
+###### Art. 16[^58] Champ d’application
 
 Les dispositions de la présente section s’appliquent aux produits textiles visés à l’art. 64, al. 1, ODAlOUs.
 
-###### Art. 17[^55]
+###### Art. 17[^59]
 
-###### Art. 18[^56] Exigences
+###### Art. 18[^60] Exigences
 
 <sup>1</sup> Les produits textiles sont conçus de manière à ne pas présenter de risque accru du point de vue de l’inflammabilité et de la combustibilité.
 
 <sup>2</sup> Les articles vestimentaires et les fils de confection sont conçus de manière à rendre impossible toute propagation rapide d’une flamme à la surface d’un matériau sans allumage concomitant de la structure de base («effet éclair en surface»).
 
-<sup>3</sup> L’annexe 5 indique les normes techniques propres à satisfaire aux exigences fixées aux al. 1 et 2. L’OSAV actualise l’annexe. Il se réfère dans la mesure du possible aux normes internationales harmonisées.[^57]
+<sup>3</sup> L’annexe 5 indique les normes techniques propres à satisfaire aux exigences fixées aux al. 1 et 2. L’OSAV actualise l’annexe. Il se réfère dans la mesure du possible aux normes internationales harmonisées.[^61]
 
-###### Art. 19[^58]
+###### Art. 19[^62]
 
-###### Art. 20[^59]
+###### Art. 20[^63]
 
-## Section 6 Substances chimiques dans les produits textiles, les articles en cuir et les autres objets destinés à entrer en contact avec le corps humain[^60]
+## Section 6 Substances chimiques dans les produits textiles, les articles en cuir et les autres objets destinés à entrer en contact avec le corps humain[^64]
 
 ###### Art. 21 Colorants azoïques
 
-<sup>1</sup> Les textiles, les articles en cuir et les parties teintes de ceux-ci visés à l’annexe 6 ne doivent pas contenir de colorants azoïques pouvant libérer, par réduction d’un ou de plusieurs groupements azoïques, une ou plusieurs des amines aromatiques énumérées à l’annexe 7 en concentrations supérieures à 30 mg/kg.[^61]
+<sup>1</sup> Les textiles, les articles en cuir et les parties teintes de ceux-ci visés à l’annexe 6 ne doivent pas contenir de colorants azoïques pouvant libérer, par réduction d’un ou de plusieurs groupements azoïques, une ou plusieurs des amines aromatiques énumérées à l’annexe 7 en concentrations supérieures à 30 mg/kg.[^65]
 
 <sup>2</sup> Les amines aromatiques énumérées à l’annexe 7 doivent être déterminées conformément aux normes techniques énumérées à l’annexe 8.
 
@@ -225,9 +241,9 @@ Il est interdit de traiter les produits textiles avec les substances suivantes:
 
 - a. l’arsenic et ses composés;
 - b. le plomb et ses composés;
-- c.[^62] …
+- c.[^66] …
 
-<sup>1bis</sup> …[^63]
+<sup>1bis</sup> …[^67]
 
 <sup>1ter</sup>
 
@@ -237,13 +253,13 @@ La concentration en composés du dioctylétain ne doit pas dépasser 0,1 % en po
 - b. gants;
 - c. articles chaussants et parties d’articles chaussants;
 - d. articles de puériculture, langes y compris;
-- e. produits d’hygiène féminine.[^64]
+- e. produits d’hygiène féminine.[^68]
 
-<sup>1quater</sup> Les produits textiles et les chaussures définis à l’entrée 72 de l’annexe XVII du règlement (CE) n<sup>o</sup> 1907/2006 (règlement UE-REACH)[^65] ne peuvent contenir de substances dont la concentration, mesurée dans une matière homogène, est égale ou supérieure à la limite fixée pour cette substance à l’appendice 12 dudit règlement.[^66]
+<sup>1quater</sup> Les produits textiles et les chaussures définis à l’entrée 72 de l’annexe XVII du règlement (CE) n<sup>o</sup> 1907/2006 (règlement UE-REACH)[^69] ne peuvent contenir de substances dont la concentration, mesurée dans une matière homogène, est égale ou supérieure à la limite fixée pour cette substance à l’appendice 12 dudit règlement.[^70]
 
-<sup>2</sup> L’utilisation d’autres substances, en particulier les agents ignifuges, est régie par l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^67].
+<sup>2</sup> ...[^71]
 
-## Section 7[^68] Cordons et cordons coulissants sur des vêtements d’enfants
+## Section 7[^72] Cordons et cordons coulissants sur des vêtements d’enfants
 
 ###### Art. 22a
 
@@ -267,7 +283,7 @@ La concentration en composés du dioctylétain ne doit pas dépasser 0,1 % en po
 
 <sup>3</sup> Les emballages entrant en contact direct avec les allumettes (boîtes, pochettes d’allumettes à détacher, etc.) doivent être fabriqués à partir d’un matériau résistant afin de protéger les allumettes contre tout endommagement.
 
-###### Art. 25[^69] Briquets
+###### Art. 25[^73] Briquets
 
 <sup>1</sup> Un briquet est un dispositif actionné manuellement en vue de produire une flamme à partir d’étincelles provoquées par le frottement sur une pierre à briquet ou en utilisant les effets piézoélectriques. Ils servent en règle générale à allumer volontairement des articles pour fumeurs, tels que cigarettes, cigares ou pipes, ou des matériaux, tels que du papier ou des mèches.
 
@@ -277,7 +293,7 @@ La concentration en composés du dioctylétain ne doit pas dépasser 0,1 % en po
 
 Les briquets doivent être pourvus d’une sécurité enfants conformément à l’al. 4. Sont exceptés les briquets rechargeables qui remplissent les conditions suivantes:
 
-- a. chaque briquet doit être accompagné d’une garantie écrite du fabricant d’une durée d’au moins deux ans conformément à la directive 1999/44/CE du 25 mai 1999 du Parlement européen et du Conseil sur certains aspects de la vente et des garanties des biens de consommation[^70];
+- a. chaque briquet doit être accompagné d’une garantie écrite du fabricant d’une durée d’au moins deux ans conformément à la directive 1999/44/CE du 25 mai 1999 du Parlement européen et du Conseil sur certains aspects de la vente et des garanties des biens de consommation[^74];
 - b. les briquets sont conçus de manière à garantir une sécurité d’utilisation prévisible sur une durée de vie (y compris les réparations) d’au moins cinq ans et peuvent être réparés et rechargés sur toute leur durée de vie;
 - c. les parties non consommables, mais susceptibles de s’user ou de cesser de fonctionner en usage continu après la période de garantie, sont accessibles en vue de leur remplacement ou de leur réparation dans un service après-vente ayant son siège en Suisse ou sur le territoire de la Communauté européenne.
 
@@ -294,7 +310,7 @@ Les briquets qui ressemblent à un autre objet attrayant pour un enfant ne peuve
 
 ###### Art. 26 Articles de farces et attrapes
 
-Les articles de farces et attrapes et les objets analogues ne peuvent contenir de substances en quantités telles qu’elles puissent présenter un danger pour la santé. Est notamment interdit l’emploi de:[^71]
+Les articles de farces et attrapes et les objets analogues ne peuvent contenir de substances en quantités telles qu’elles puissent présenter un danger pour la santé. Est notamment interdit l’emploi de:[^75]
 
 - a. parties métalliques;
 - b. poudre de Panama *(Quillaja saponaria)*et ses dérivés contenant des saponines;
@@ -307,13 +323,13 @@ Les articles de farces et attrapes et les objets analogues ne peuvent contenir d
 
 # Chapitre 4 Dispositions finales
 
-###### Art. 27 Actualisation des annexes[^72]
+###### Art. 27 Actualisation des annexes[^76]
 
-<sup>1</sup> L’OSAV adapte les annexes selon l’évolution des connaissances scientifiques et techniques et des législations des principaux partenaires commerciaux de la Suisse.[^73]
+<sup>1</sup> L’OSAV adapte les annexes selon l’évolution des connaissances scientifiques et techniques et des législations des principaux partenaires commerciaux de la Suisse.[^77]
 
 <sup>2</sup> Il se réfère dans la mesure du possible aux normes internationales harmonisées.
 
-<sup>3</sup> Il peut édicter des dispositions transitoires.[^74]
+<sup>3</sup> Il peut édicter des dispositions transitoires.[^78]
 
 ###### Art. 28 Dispositions transitoires
 
@@ -322,55 +338,55 @@ En dérogation à l’art 80, al. 7, ODAlOUs:
 - a. les objets contenant du nickel visés à l’art. 2, al. 3, peuvent encore être importés, fabriqués, étiquetés et remis aux consommateurs selon l’ancien droit jusqu’au 31 août 2006;
 - b. les objets usuels destinés aux nourrissons et aux enfants en bas âge visés aux art. 13 à 15 peuvent encore être importés, fabriqués, étiquetés et remis aux consommateurs selon l’ancien droit jusqu’au 31 décembre 2006;
 - c. les bougies, allumettes, briquets et articles de farces et attrapes visés aux art. 23 à 26 peuvent encore être importés, fabriqués, étiquetés et remis aux consommateurs selon l’ancien droit jusqu’au 31 décembre 2006;
-- d. les couleurs de tatouage et de maquillage permanent peuvent encore être utilisées et remises aux consommateurs selon l’ancien droit jusqu’au 31 décembre 2007.
+- d. les encres de tatouage et de maquillage permanent peuvent encore être utilisées et remises aux consommateurs selon l’ancien droit jusqu’au 31 décembre 2007.
 
-###### Art. 28a[^75] Dispositions transitoires relatives à la modification du 23 octobre 2019
+###### Art. 28a[^79] Dispositions transitoires relatives à la modification du 23 octobre 2019
 
 <sup>1</sup> Les objets qui ne sont pas conformes à l’art. 14, al. 1, de la modification du 23 octobre 2019 peuvent encore être importés, fabriqués, étiquetés et remis aux consommateurs selon l’ancien droit jusqu’au 7 juillet 2020.
 
-<sup>2</sup> Pour les objets qui ne sont pas conformes à l’art. 22, al. 1<sup>quater</sup>, de la modification du 23 octobre 2019, les dispositions transitoires énoncées aux ch. 1 et 2 de l’annexe du règlement (UE) 2018/1513[^76] s’appliquent.
+<sup>2</sup> Pour les objets qui ne sont pas conformes à l’art. 22, al. 1<sup>quater</sup>, de la modification du 23 octobre 2019, les dispositions transitoires énoncées aux ch. 1 et 2 de l’annexe du règlement (UE) 2018/1513[^80] s’appliquent.
 
 <sup>3</sup> Les objets qui ne sont pas conformes aux autres dispositions de la modification du 23 octobre 2019 peuvent encore être importés, fabriqués et étiquetés selon l’ancien droit jusqu’au 30 novembre 2020. Ils peuvent être remis aux consommateurs jusqu’à épuisement des stocks.
 
-###### Art. 28b[^77] Disposition transitoire relative à la modification du 29 septembre 2023
+###### Art. 28b[^81] Disposition transitoire de la modification du 8 décembre 2023
 
-Tant que les lentilles de contact cosmétiques afocales peuvent être commercialisées sans certificat de conformité conformément à l’art. 106 de l’ordonnance du 1<sup>er</sup> juillet 2020 sur les dispositifs médicaux[^78], les exigences prévues à l’ancien chapitre 2, section 3, de la présente ordonnance demeurent applicables. Le contrôle de ces exigences est effectué par les autorités d’exécution au sens de la législation sur les denrées alimentaires et les objets usuels.
+Les objets non conformes à la modification du 8 décembre 2023 de la présente ordonnance peuvent être importés, fabriqués et étiqueté selon l’ancien droit jusqu’au 31 janvier 2025 et remis au consommateur jusqu’à épuisement des stocks.
 
 ###### Art. 29 Abrogation du droit en vigueur
 
-L’ordonnance du 26 juin 1995 sur la combustibilité[^79] est abrogée.
+L’ordonnance du 26 juin 1995 sur la combustibilité[^82] est abrogée.
 
 ###### Art. 30 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2006.
 
-# Disposition transitoire de la modification du 15 novembre 2006[^80]
+# Disposition transitoire de la modification du 15 novembre 2006[^83]
 
 Les objets visés aux art. 14, 14*a* et 14*b* peuvent encore être fabriqués et importés selon l’ancien droit jusqu’au 16 janvier 2007. Ils peuvent encore être remis aux consommateurs jusqu’au 31 mars 2008.
 
-# Dispositions transitoires de la modification du 7 mars 2008[^81]
+# Dispositions transitoires de la modification du 7 mars 2008[^84]
 
 <sup>1</sup> Les vêtements d’enfants peuvent encore être fabriqués et importés selon l’ancien droit jusqu’au 31 septembre 2008. Ils peuvent encore être remis aux consommateurs jusqu’au 31 mars 2009.
 
 <sup>2</sup> Les briquets peuvent encore être remis aux consommateurs conformément à l’ancien droit jusqu’au 31 décembre 2008.
 
-# Dispositions transitoires de la modification du 13 octobre 2010[^82]
+# Dispositions transitoires de la modification du 13 octobre 2010[^85]
 
 <sup>1</sup> Les objets non conformes à l’art. 2*a* dans la modification du 13 octobre 2010 de la présente ordonnance peuvent être fabriqués, importés et remis au consommateur selon l’ancien droit jusqu’au 31 octobre 2011 (un an après l’entrée en vigueur).
 
 <sup>2</sup> Les objets non conformes à l’art. 22, al. 1<sup>ter</sup>, dans la modification du 13 octobre 2010 de la présente ordonnance peuvent être fabriqués, importés et remis au consommateur selon l’ancien droit jusqu’au 31 décembre 2011.
 
-# Dispositions transitoires de la modification du 21 décembre 2011[^83]
+# Dispositions transitoires de la modification du 21 décembre 2011[^86]
 
 Les objets non conformes à l’art. 2*a* dans la modification du 21 décembre 2011 de la présente ordonnance peuvent être fabriqués, étiquetés, importés et remis aux consommateurs selon l’ancien droit jusqu’au 31 juillet 2012.
 
-# Dispositions transitoires relatives à la modification du 25 novembre 2013[^84]
+# Dispositions transitoires relatives à la modification du 25 novembre 2013[^87]
 
 <sup>1</sup> Les objets non conformes à la modification du 25 novembre 2013 de la présente ordonnance peuvent être importés, fabriqués et étiquetés selon l’ancien droit jusqu’au 31 décembre 2015. Ils peuvent être remis au consommateur jusqu’à épuisement des stocks. L’al. 2 demeure réservé.
 
 <sup>2</sup> Les objets non conformes à l’art. 2*b*, dans la version du 25 novembre 2013 de la présente ordonnance, peuvent être importés, fabriqués, étiquetés et remis au consommateur selon l’ancien droit jusqu’au 31 décembre 2014.
 
-# Disposition transitoire de la modification du 16 décembre 2016[^85]
+# Disposition transitoire de la modification du 16 décembre 2016[^88]
 
 Les objets usuels au sens de la présente ordonnance qui ne sont pas conformes à la modification du 16 décembre 2016 de la présente ordonnance peuvent encore être importés, fabriqués et étiquetés selon l’ancien droit jusqu’au 30 avril 2018. Ils peuvent être remis au consommateur jusqu’à épuisement des stocks.
 
@@ -378,146 +394,68 @@ Annexe 1
 
 (art. 2, al. 4)
 
-# Normes techniques s’appliquant à des objets qui libèrent du nickel<sup>[^86]</sup>
+# Normes techniques s’appliquant à des objets qui libèrent du nickel<sup>[^89]</sup>
 
 | Numéro | Titre |
 |---|---|
-| SN EN 1811+A1:2015 | Méthode d’essai de référence relative à la libération du nickel par les assemblages de tiges qui sont introduites dans les parties percées du corps humain et les produits destinés à entrer en contact direct et prolongé avec la peau |
-| SN EN 12472+A1:2009 | Méthode de simulation de l’usure et de la corrosion pour la détermination du nickel libéré par les objets revêtus |
-| SN EN 16128:2011 | Méthode d’essai de référence relative à la libération du nickel par les parties des montures de lunettes et lunettes de soleil destinées à entrer en contact direct et prolongé avec la peau |
+| SN EN 1811:2023 | Méthode d’essai de référence relative à la libération du nickel par les assemblages de tiges qui sont introduites dans les parties percées du corps humain et les produits destinés à entrer en contact direct et prolongé avec la peau |
+| SN EN 12472:2021 | Méthode de simulation de l’usure et de la corrosion accélérées pour la détermination du nickel libéré par les objets revêtus |
+| SN EN 16128:2016 | Optique ophtalmique – Méthode d’essai de référence relative à la libération du nickel par des montures de lunettes et des lunettes de soleil |
 
 Annexe 1a
 
-(art. 5, al. 3, let. a)
-
-# Liste des amines aromatiques interdites dans les couleurs de tatouage et les couleurs de maquillage permanent
-
-| N<sup>o</sup> CAS<sup>[^87]</sup> | Numéro d’index | Numéro CE | Substance |
-|---|---|---|---|
-| 92-67-1 | 612-072-00-6 | 202-177-1 | biphényl-4-ylamine |
-| 92-87-5 | 612-042-00-2 | 202-199-1 | benzidine |
-| 95-69-2 |  | 202-411-6 | 4-chloro-o-toluidine |
-| 91-59-8 | 612-022-00-3 | 202-080-4 | 2-naphtylamine |
-| 97-56-3 | 611-006-00-3 | 202-591-2 | o-aminoazotoluène |
-| 99-55-8 |  | 202-765-8 | 5-nitro-o-toluidine |
-| 106-47-8 |  | 203-401-0 | 4-chloroaniline |
-| 615-05-4 |  | 210-406-1 | 4-méthoxy-m-phénylènediamine |
-| 101-77-9 | 612-051-00-1 | 202-974-4 | 4,4’-méthylènedianiline |
-| 91-94-1 | 612-068-00-4 | 202-109-0 | 3,3’-dichlorobenzidine |
-| 119-90-4 | 612-036-00-X | 204-355-4 | 3,3’-diméthoxybenzidine |
-| 119-93-7 | 612-041-00-7 | 204-358-0 | 3,3’-diméthylbenzidine |
-| 838-88-0 | 612-085-00-7 | 212-658-8 | 4,4’-méthylène-di-o-toluidine |
-| 120-71-8 |  | 204-419-1 | 6-méthoxy-m-toluidine |
-| 101-14-4 | 612-078-00-9 | 202-918-9 | 4,4’-méthylène-bis(2-chloroaniline) |
-| 101-80-4 |  | 202-977-0 | 4,4’-oxydianiline |
-| 139-65-1 |  | 205-370-9 | 4,4’-thiodianiline |
-| 95-53-4 | 612-091-00-X | 202-429-0 | o-toluidine |
-| 95-80-7 | 612-099-00-3 | 202-453-1 | 4-méthyl-m-phénylènediamine |
-| 137-17-7 |  | 205-282-0 | 2,4,5-triméthylaniline |
-| 90-04-0 | 612-035-00-4 | 201-963-1 | o-anisidine |
-| 60-09-3 |  |  | 4-aminoazobenzène |
-| 399-95-1 | 604-028-00-X | 402-230-0 | 4-amino-3-fluorophénol |
-| 95-68-1 |  |  | 2,4’-xylidine |
-| 87-62-7 |  |  | 2,6’-xylidine |
-| 293733-21-8 |  |  | 6-amino-2-éthoxynaphthalène |
-| 106-50-3 |  | 2003-404-7 | paraphénylènediamine |
-
 Annexe 2
 
-(art. 5, al. 3, let. b)
+(art. 5*a*, al. 5)
 
-# Liste des colorants interdits dans les couleurs de tatouage et les couleurs de maquillage permanent
+# Substances contenues dans les encres de tatouage et de maquillage permanent pour lesquelles des limites de concentration spécifiques ont été fixées
 
-| Nom CI[^88] | N° CAS | N° CI |
+| Dénomination de la substance | N° CAS | Concentration maximale (mg/kg) |
 |---|---|---|
-| Acid Green 16 | 12768-78-4 | 44025 |
-| Acid Red 26 | 3761-53-3 | 16150 |
-| Acid Violet 17 | 4129-84-4 | 42650 |
-| Acid Violet 49 | 1694-09-3 | 42640 |
-| Acid Yellow 36 | 587-98-4 | 13065 |
-| Basic Blue 7 | 2390-60-5 | 42595 |
-| Basic Green 1 | 633-03-4 | 42040 |
-| Basic Red 1 | 989-38-8 | 45160 |
-| Basic Red 9 | 569-61-9 | 42500 |
-| Basic Violet 1 | 8004-87-3 | 42535 |
-| Basic Violet 10 | 81-88-9 | 45170 |
-| Basic Violet 3 | 548-62-9 | 42555 |
-| Disperse Blue 1 | 2475-45-8 | 64500 |
-| Disperse Blue 106 | 12223-01-7 | – |
-| Disperse Blue 124 | 61951-51-7 | – |
-| Disperse Blue 3 | 2475-46-9 | 61505 |
-| Disperse Blue 35 | 12222-75-2 | – |
-| Disperse Orange 3 | 730-40-5 | 11005 |
-| Disperse Orange 37 | 12223-33-5 | – |
-| Disperse Red 1 | 2872-52-8 | 11110 |
-| Disperse Red 17 | 3179-89-3 | 11210 |
-| Disperse Yellow 3 | 2832-40-8 | 11855 |
-| Disperse Yellow 9 | 6373-73-5 | 10375 |
-| Pigment Orange 5 | 3468-63-1 | 12075 |
-| Pigment Red 53 | 2092-56-0 | 15585 |
-| Pigment Violet 3 | 1325-82-2 | 42535:2 |
-| Pigment Violet 39 | 64070-98-0 | 42555:2 |
-| Solvent Blue 35 | 17354-14-2 | 61554 |
-| Solvent Orange 7 | 3118-97-6 | 12140 |
-| Solvent Red 24 | 85-83-6 | 26105 |
-| Solvent Red 49 | 509-34-2 | 45170:1 |
-| Solvent Violet 9 | 467-63-0 | 42555:1 |
-| Solvent Yellow 1 | 60-09-3 | 11000 |
-| Solvent Yellow 2 | 60-11-7 | 11020 |
-| Solvent Yellow 3 | 97-56-3 | 11160 |
+| Phénoxyéthanol | 122-99-6 | 1000 |
+| Acide benzoïque | 65-85-0 | 1000 |
+| Alcool isopropylique | 67-63-0 | 5000 |
+| C.I. 51319 | 6358-30-1 | 1000 |
+| C.I. 73900 | 1047-16-1 | 1000 |
+| C.I. 73915 | 980-26-7 | 1000 |
 
 Annexe 2a
 
-(art. 5, al. 3<sup>bis</sup>)
-
-# Liste des métaux lourds et autres substances dont les concentrations dans les couleurs de tatouage et de maquillage permanent ne peuvent pas être supérieures aux concentrations ci-dessous
-
-| Élément ou liaison | Concentration maximale dans le produit prêt à l’emploi |
-|---|---|
-| 1 Métaux lourds |  |
-| Antimoine (Sb) | 2 mg/kg |
-| Arsenic (As) | 2 mg/kg |
-| Baryum (Ba) | 50 mg/kg |
-| Plomb (Pb) | 2 mg/kg |
-| Cadmium (Cd) | 0,2 mg/kg |
-| Chrome (CrVI) | 0,2 mg/kg |
-| Cobalt (Co) | 25 mg/kg |
-| Cuivre (Cu), soluble[^89] | 25 mg/kg |
-| Nickel (Ni) | Selon les bonnes pratiques de fabrication (BPF) |
-| Mercure (Hg) | 0,2 mg/kg |
-| Sélénium (Se) | 2 mg/kg |
-| Zinc (Zn) | 50 mg/kg |
-| Étain (Sn) | 50 mg/kg |
-| 2 Autres substances |  |
-| Hydrocarbures aromatiques polycycliques (HAP) | 0,5 mg/kg |
-| Benzo(a)pyrène (BaP) | 5 µg/kg |
-
 Annexe 3
+
+(art. 10, 11, al. 3, et 12, al. 1)
+
+# Normes techniques s’appliquant aux lentilles de contact cosmétiques afocales<sup>[^90]</sup>
+
+| Numéro | Titre |
+|---|---|
+| SN EN ISO 14534:2015 | Optique ophtalmique – Lentilles de contact et produits d’entretien des lentilles de contact – Exigences fondamentales |
+| SN EN ISO 15223-1:2017 | Dispositifs médicaux – Symboles à utiliser avec les étiquettes, l’étiquetage et les informations à fournir relatifs aux dispositifs médicaux – Partie 1: Exigences générales (ISO 15223-1:2016, version corrigée 2017-03) |
 
 Annexe 4
 
 (art. 15)
 
-# Normes techniques s’appliquant aux objets usuels destinés aux nourrissons et aux enfants en bas âge[^90]
+# Normes techniques s’appliquant aux objets usuels destinés aux nourrissons et aux enfants en bas âge<sup>[^91]</sup>
 
 | Numéro | Titre |
 |---|---|
-| SN EN 1273-1:2005 | Articles de puériculture – Trotteurs – Exigences de sécurité et méthodes d’essai |
-| SN EN 1466:2015 | Articles de puériculture – Couffins et supports – Exigences de sécurité et méthodes d’essai |
-| SN EN 13209-1:2004 | Articles de puériculture – Porte-enfants – Exigences de sécurité et méthodes d’essai Partie 1: Porte-enfants dorsaux avec armature |
-| SN EN 14350-1:2004 | Articles de puériculture – Articles pour l’alimentation liquide Partie 1: Exigences générales et mécaniques et essais |
+| SN EN 1273:2020 | Articles de puériculture – Trotteurs – Exigences de sécurité et méthodes d’essai |
+| SN EN 1466:2023 | Articles de puériculture – Couffins et supports – Exigences de sécurité et méthodes d’essai |
+| SN EN 13209-1:2022 | Articles de puériculture – Porte-enfants – Exigences de sécurité et méthodes d’essai – Partie 1: Porte-enfants dorsaux avec armature |
+| SN EN 14350+A1:2023 | Articles de puériculture – Articles pour l’alimentation liquide – Exigences de sécurité et méthodes d’essai |
 
 Annexe 5
 
 (art. 18, al. 3)
 
-# Normes techniques pour la détermination de la résistance des produits textiles au feu<sup>[^91]</sup>
+# Normes techniques pour la détermination de la résistance des produits textiles au feu<sup>[^92]</sup>
 
 | Numéro | Titre |
 |---|---|
 | SN EN 1101/A1:2005 | Textiles et produits textiles – Comportement au feu – Rideaux et tentures – Procédure détaillée pour déterminer l’allumabilité d’éprouvettes disposées verticalement (petite flamme) |
 | SN EN 1102:2016 | Textiles et produits textiles – Comportement au feu – Rideaux et tentures – Procédure détaillée pour déterminer la propagation de flamme d’éprouvettes disposées verticalement |
-| SN EN 1103:2005 | Textiles – Comportement au feu – Étoffes pour vêtements – Procédure détaillée pour déterminer le comportement au feu des étoffes pour vêtements |
+| SN EN 1103:2006 | Textiles – Étoffes pour vêtements – Procédure détaillée pour déterminer le comportement au feu |
 | SN EN 13772:2011 | Textiles et produits textiles – Comportement au feu – Rideaux et tentures – Mesurage de la propagation de flamme d’éprouvettes orientées verticalement, avec une source d’allumage importante |
 
 Annexe 6
@@ -568,20 +506,20 @@ Annexe 8
 
 (art. 21, al. 2)
 
-# Normes techniques s’appliquant à la détermination des amines aromatiques<sup>[^92]</sup>
+# Normes techniques s’appliquant à la détermination des amines aromatiques<sup>[^93]</sup>
 
 | Numéro | Titre |
 |---|---|
-| SN EN 14362-1:2017 | Textiles – Méthodes de détermination de certaines amines aromatiques dérivées de colorants Partie 1: Détection de l’utilisation de certains colorants azoïques accessibles avec ou sans extraction des fibres |
-| SN EN 14362-3:2017 | Textiles – Méthodes de détermination de certaines amines aromatiques dérivées de colorants Partie 3: Détection de l’utilisation de certains colorants azoïques susceptibles de libérer du 4-aminoazobenzène |
-| SN EN ISO 17234-1:2015 | Cuir – Essais chimiques pour le dosage de certains colorants azoïques dans les cuirs teints Partie 1: Dosage de certaines amines aromatiques dérivées des colorants azoïques |
-| SN EN ISO 17234-2:2011 | Cuir – Essais chimiques pour le dosage de certains colorants azoïques dans les cuirs teints Partie 2: Dosage du 4-amino-azobenzène |
+| SN EN ISO 14362-1:2017 | Textiles – Méthodes de détermination de certaines amines aromatiques dérivées de colorants azoïques – Partie 1: Détection de l’utilisation de certains colorants azoïques accessibles avec et sans extraction des fibres (ISO 14362-1:2017) |
+| SN EN ISO 14362-3:2017 | Textiles – Méthodes de détermination de certaines amines aromatiques dérivées de colorants azoïques – Partie 3: Détection de l’utilisation de certains colorants azoïques susceptibles de libérer du 4-aminoazobenzène (ISO 14362-3:2017) |
+| SN EN ISO 17234-1:2021 | Cuir – Essais chimiques pour le dosage de certains colorants azoïques dans les cuirs teints – Partie 1: Dosage de certaines amines aromatiques dérivées des colorants azoïques (ISO 17234-1:2020) |
+| SN EN ISO 17234-2:2011 | Cuir – Essais chimiques pour le dosage de certains colorants azoïques dans les cuirs teints – Partie 2: Dosage du 4-amino-azobenzène (ISO 17234-2:2011) |
 
 Annexe 8a
 
 (art. 22*a*, al. 2)
 
-# Norme technique s’appliquant aux cordons et cordons coulissants sur des vêtements d’enfants[^93]
+# Norme technique s’appliquant aux cordons et cordons coulissants sur des vêtements d’enfants[^94]
 
 | Numéro | Titre |
 |---|---|
@@ -591,104 +529,105 @@ Annexe 9
 
 (art. 25, al. 6)
 
-# Normes techniques s’appliquant aux briquets<sup>[^94]</sup>
+# Normes techniques s’appliquant aux briquets<sup>[^95]</sup>
 
 | Numéro | Titre |
 |---|---|
-| SN EN ISO 9994/A1:2008 | Briquets – Spécifications de sécurité |
+| SN EN ISO 9994:2019 | Briquets – Spécifications de sécurité (ISO 9994:2018) |
 | SN EN 13869:2016 | Briquets – Briquets de sécurité enfants – Exigences de sécurité et méthodes d’essai |
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
 [^2]: RS 817.02
 [^3]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
 [^4]: Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5301).
-[^5]: Abrogé par l’annexe ch. 4 de l’O du 29 sept. 2023, avec effet au 1er nov. 2023 (RO 2023 576).
-[^6]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
+[^5]: Nouvelle expression selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 837). Il a été tenu compte de cette mod. dans tout le texte.
+[^6]: Abrogé par l’annexe ch. 4 de l’O du 29 sept. 2023, avec effet au 1er nov. 2023 (RO 2023 576).
 [^7]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
-[^8]: Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5301).
-[^9]: Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5301).
-[^10]: Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5121).
-[^11]: Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010 (RO 2010 4763).
-[^12]: Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5301).
-[^13]: Nouvelle teneur selon le ch. I de l’O du DFI du 11 mai 2009, en vigueur depuis le 25 mai 2009 (RO 2009 2391).
-[^14]: Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5301).
-[^15]: Introduit par le ch. I de l’O du DFI du 13 oct. 2010 (RO 2010 4763). Nouvelle teneur selon le ch. I de l’O du DFI du 21 déc. 2011, en vigueur depuis le 1er fév. 2012 (RO 2012 401). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^16]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
-[^17]: RS 930.11
-[^18]: Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5301).
-[^19]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
-[^20]: RS 930.11
-[^21]: Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 1161). Erratum du 23 août 2016 (RO 2016 2967).
-[^22]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
-[^23]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
-[^24]: Nouvelle teneur selon le ch. II 5 de l’O du DFI du 5 juin 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1981).
+[^8]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
+[^9]: Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5301).
+[^10]: Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5301).
+[^11]: Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5121).
+[^12]: Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010 (RO 2010 4763).
+[^13]: Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5301).
+[^14]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 837).
+[^15]: Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5301).
+[^16]: Introduit par le ch. I de l’O du DFI du 13 oct. 2010 (RO 2010 4763). Nouvelle teneur selon le ch. I de l’O du DFI du 21 déc. 2011, en vigueur depuis le 1er fév. 2012 (RO 2012 401). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^17]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 837).
+[^18]: RS 930.11
+[^19]: Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5301).
+[^20]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 837).
+[^21]: RS 930.11
+[^22]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 837).
+[^23]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 837).
+[^24]: Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) no 1907/2006.
 [^25]: RS 813.11
-[^26]: Introduit par le ch. I de l’O du DFI du 25 nov. 2013 (RO 2013 5301). Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
-[^27]: Introduit par le ch. I de l’O du DFI du 25 nov. 2013 (RO 2013 5301). Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
-[^28]: Introduit par le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
-[^29]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
-[^30]: Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5121).
-[^31]: Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5121).
-[^32]: Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 1161).
-[^33]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
-[^34]: Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5121).
-[^35]: Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5301).
-[^36]: Abrogés par l’annexe ch. 4 de l’O du 29 sept. 2023, avec effet au 1er nov. 2023 (RO 2023 576).
-[^37]: Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5121).
-[^38]: Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5121).
-[^39]: Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5121). Voir aussi la disp. trans. de cette mod. à la fin du texte.
-[^40]: No Chemical Abstract Service (CAS) 117-81-7; no Inventaire européen des substances chimiques commerciales (Einecs) 204-211-0
-[^41]: No CAS 84-74-2; no Einecs 201-557-4
-[^42]: No CAS 84-69-5; no Einecs 201-553-2
-[^43]: No CAS 85-68-7; no Einecs 201-622-7
-[^44]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3405).
-[^45]: No CAS 28553-12-0 et 68515-48-0; no Einecs 249-079-5 et 271-090-9
-[^46]: No CAS 26761-40-0 et 68515-49-1; no Einecs 247-977-1 et 271-91-4
-[^47]: No CAS 117-84-0; no Einecs 204.214-7
-[^48]: Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5121). Voir aussi la disp. trans. de cette mod. à la fin du texte.
-[^49]: Abrogé par le ch. I de l’O du DFI du 13 oct. 2010, avec effet au 1er nov. 2010 (RO 2010 4763).
-[^50]: Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5121). Voir aussi la disp. trans. de cette mod. à la fin du texte.
-[^51]: Abrogé par le ch. I de l’O du DFI du 16 déc. 2016, avec effet au 1er mai 2017 (RO 2017 1619).
-[^52]: Introduit par le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
-[^53]: RS 814.81
-[^54]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
-[^55]: Abrogé par le ch. I de l’O du DFI du 26 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 6123).
-[^56]: Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6123).
-[^57]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
-[^58]: Abrogé par le ch. I de l’O du DFI du 26 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 6123).
-[^59]: Abrogé par le ch. I de l’O du DFI du 16 déc. 2016, avec effet au 1er mai 2017 (RO 2017 1619).
-[^60]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010 (RO 2010 4763).
-[^61]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010 (RO 2010 4763).
-[^62]: Abrogée par le ch. I de l’O du DFI du 23 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3405).
-[^63]: Introduit par le ch. I de l’O du DFI du 13 oct. 2010 (RO 2010 4763). Abrogé par le ch. I de l’O du DFI du 25 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 5301).
-[^64]: Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010 (RO 2010 4763). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^65]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) 2018/1513, JO L 256 du 12.10.2018, p. 1.
-[^66]: Introduit par le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3405).
-[^67]: RS 814.81
-[^68]: Introduite par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 1161).
-[^69]: Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 1161).
-[^70]: JO L 171 du 7.7.1999, p. 12
-[^71]: Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5121).
-[^72]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
-[^73]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
-[^74]: Introduit par le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
-[^75]: Introduit par le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3405).
-[^76]: Règlement (UE) 2018/1513 de la Commission du 10 octobre 2018 modifiant l’annexe XVII du règlement (CE) no 1907/2006 du Parlement européen et du Conseil concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), en ce qui concerne certaines substances cancérogènes, mutagènes ou toxiques pour la reproduction (CMR) des catégories 1A ou 1B, JO L 256 du 12.10.2018, p. 1.
-[^77]: Introduit par l’annexe ch. 4 de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 576).
-[^78]: RS 812.213
-[^79]: [RO 1995 3424, 2005 3389 ch. II 3]
-[^80]: RO 2006 5121
-[^81]: RO 2008 1161
-[^82]: RO 2010 4763
-[^83]: RO 2012 401
-[^84]: RO 2013 5301
-[^85]: RO 2017 1619
-[^86]: Ces normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^87]: CAS = Chemical Abstract Service of the American Chemical Society
-[^88]: CI = Colour Index.
-[^89]: Après extraction dans une solution aqueuse à un pH 5,5
-[^90]: Ces normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^26]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil, le règlement (CE) no 1488/94 de la Commission, la directive 76/769/CEE du Conseil ainsi que les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) 2023/1464, JO L 180 du 17.7.2023, p. 12.
+[^27]: Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5121).
+[^28]: Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5121).
+[^29]: Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 1161).
+[^30]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 837).
+[^31]: RS 813.11
+[^32]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 837).
+[^33]: Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5121).
+[^34]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 837).
+[^35]: Introduite par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 837).
+[^36]: Introduite par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 837).
+[^37]: Introduite par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 837).
+[^38]: Introduite par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 837).
+[^39]: Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5301).
+[^40]: Abrogés par l’annexe ch. 4 de l’O du 29 sept. 2023, avec effet au 1er nov. 2023 (RO 2023 576).
+[^41]: Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5121).
+[^42]: Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5121).
+[^43]: Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5121). Voir aussi la disp. trans. de cette mod. à la fin du texte.
+[^44]: No Chemical Abstract Service (CAS) 117-81-7; no Inventaire européen des substances chimiques commerciales (Einecs) 204-211-0
+[^45]: No CAS 84-74-2; no Einecs 201-557-4
+[^46]: No CAS 84-69-5; no Einecs 201-553-2
+[^47]: No CAS 85-68-7; no Einecs 201-622-7
+[^48]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3405).
+[^49]: No CAS 28553-12-0 et 68515-48-0; no Einecs 249-079-5 et 271-090-9
+[^50]: No CAS 26761-40-0 et 68515-49-1; no Einecs 247-977-1 et 271-91-4
+[^51]: No CAS 117-84-0; no Einecs 204.214-7
+[^52]: Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5121). Voir aussi la disp. trans. de cette mod. à la fin du texte.
+[^53]: Abrogé par le ch. I de l’O du DFI du 13 oct. 2010, avec effet au 1er nov. 2010 (RO 2010 4763).
+[^54]: Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5121). Voir aussi la disp. trans. de cette mod. à la fin du texte.
+[^55]: Abrogé par le ch. I de l’O du DFI du 16 déc. 2016, avec effet au 1er mai 2017 (RO 2017 1619).
+[^56]: Introduit par le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
+[^57]: RS 814.81
+[^58]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
+[^59]: Abrogé par le ch. I de l’O du DFI du 26 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 6123).
+[^60]: Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6123).
+[^61]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
+[^62]: Abrogé par le ch. I de l’O du DFI du 26 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 6123).
+[^63]: Abrogé par le ch. I de l’O du DFI du 16 déc. 2016, avec effet au 1er mai 2017 (RO 2017 1619).
+[^64]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010 (RO 2010 4763).
+[^65]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010 (RO 2010 4763).
+[^66]: Abrogée par le ch. I de l’O du DFI du 23 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3405).
+[^67]: Introduit par le ch. I de l’O du DFI du 13 oct. 2010 (RO 2010 4763). Abrogé par le ch. I de l’O du DFI du 25 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 5301).
+[^68]: Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010 (RO 2010 4763). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^69]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) 2018/1513, JO L 256 du 12.10.2018, p. 1.
+[^70]: Introduit par le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3405).
+[^71]: Abrogé par le ch. I de l’O du DFI du 8 déc. 2023, avec effet au 1er fév. 2024 (RO 2023 837).
+[^72]: Introduite par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 1161).
+[^73]: Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 1161).
+[^74]: JO L 171 du 7.7.1999, p. 12
+[^75]: Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5121).
+[^76]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
+[^77]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
+[^78]: Introduit par le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1619).
+[^79]: Introduit par le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3405).
+[^80]: Règlement (UE) 2018/1513 de la Commission du 10 octobre 2018 modifiant l’annexe XVII du règlement (CE) no 1907/2006 du Parlement européen et du Conseil concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), en ce qui concerne certaines substances cancérogènes, mutagènes ou toxiques pour la reproduction (CMR) des catégories 1A ou 1B, JO L 256 du 12.10.2018, p. 1.
+[^81]: Introduit par l’annexe ch. 4 de l’O du 29 sept. 2023 (RO 2023 576). Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 837).
+[^82]: [RO 1995 3424, 2005 3389 ch. II 3]
+[^83]: RO 2006 5121
+[^84]: RO 2008 1161
+[^85]: RO 2010 4763
+[^86]: RO 2012 401
+[^87]: RO 2013 5301
+[^88]: RO 2017 1619
+[^89]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
+[^90]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
 [^91]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
 [^92]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
-[^93]: Ces normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^94]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
+[^93]: Ces normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
+[^94]: Ces normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^95]: Ces normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
