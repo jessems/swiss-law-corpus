@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "151.11"
 title: "Reglement über die Geschäftsordnung des Landrates"
 lang: "de"
-version: "2023-05-01"
-source: "https://www.lexfind.ch/tolv/230582/de"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/235088/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13281"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Reglement
 über die Geschäftsordnung des Landrates *
 (Landratsreglement, LRR)
-vom 16. September 1998 (Stand 1. Mai 2023)
+vom 16. September 1998 (Stand 1. Februar 2024)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 Abs. 3 der Kantonsverfassung sowie in Ausführung
@@ -1439,6 +1439,24 @@ Das Verfahren in den Kommissionen richtet sich sinngemäss nach den
 Bestimmungen, die für die Verhandlungen im Landrat gelten.
 1
 
+§ 87a *
+
+Virtuelle Sitzungen
+
+Virtuelle Sitzungen werden durchgeführt, wenn eine physische Versammlung:
+1.
+infolge höherer Gewalt nicht oder nur erschwert durchgeführt werden kann; oder
+2.
+die Sitzungsteilnehmenden gefährden würde.
+1
+
+Das Landratsbüro stellt fest, ob die Voraussetzungen für virtuelle Sitzungen erfüllt sind.
+2
+
+Der Kanton hat geeignete technische Instrumente für eine sichere
+Durchführung der virtuellen Sitzung zur Verfügung zu stellen.
+3
+
 § 88
 
 Beratung
@@ -1473,6 +1491,9 @@ ausschliesslich nebensächliche Punkte zu bereinigen oder bereinigte Fassungen g
 Behörde zu verabschieden sind.
 1
 
+25
+
+151.11
 Der Antrag für einen Zirkulationsbeschluss wird den Kommissionsmitgliedern zugestellt; er gilt als angenommen, wenn kein Mitglied binnen
 der angesetzten Frist Einsprache erhebt und die Einberufung einer Sitzung verlangt.
 2
@@ -1491,9 +1512,6 @@ ausnahmsweise erstrecken. Der Landrat ist über Fristerstreckungen zu
 orientieren.
 2
 
-25
-
-151.11
 Die Anträge können insbesondere lauten auf:
 1.
 Eintreten oder Nichteintreten;
@@ -1534,6 +1552,9 @@ die wesentlichen Neuerungen gegenüber dem bisherigen Recht;
 über die Auswirkungen auf den Vollzug und die Gemeinden.
 3
 
+26
+
+151.11
 § 93
 
 2. mündliche
@@ -1554,11 +1575,8 @@ dem Landrat einen Wahlvorschlag betreffend Richterwahlen.
 3.7.3 Parlamentarische Aufsichtskommissionen *
 § 94 *
 
-26
-
 …
 
-151.11
 § 95 *
 
 Kontrollen und Prüfungen
@@ -1590,6 +1608,9 @@ Sie prüft durch Nachkontrollen, ob die festgestellten Mängel behoben
 und ihre Empfehlungen verwirklicht worden sind.
 3
 
+27
+
+151.11
 § 97 *
 
 Berichterstattung an den Landrat; direkte Erledigung
@@ -1600,9 +1621,6 @@ Die Aufsichtskommission, die Justizkommission und die Finanzkommission haben dem
 Wo es gegeben erscheint, können sie allfällige Beanstandungen, Anregungen und Anträge der betreffenden Stelle direkt zur Kenntnis bringen.
 2
 
-27
-
-151.11
 3.7.4 Parlamentarische Untersuchungskommission
 § 98
 
@@ -1639,10 +1657,6 @@ Gelegenheit zu geben, sich dazu vor der Untersuchungskommission zu
 äussern.
 3
 
-Die vom Verfahren betroffene Behörde kann sich in einem Bericht zuhanden des Landrates zu den Ergebnissen der Untersuchung und zu
-den Anträgen äussern.
-4
-
 NG 151.1
 NG 165.1
 17)
@@ -1655,6 +1669,10 @@ NG 265.1
 28
 
 151.11
+Die vom Verfahren betroffene Behörde kann sich in einem Bericht zuhanden des Landrates zu den Ergebnissen der Untersuchung und zu
+den Anträgen äussern.
+4
+
 4 Parlamentarische Vorstösse
 4.1 Formen
 § 100
@@ -1697,6 +1715,9 @@ zwei Jahren, entscheidet der Landrat, ob die Frist verlängert oder die
 Initiative abgeschrieben wird.
 3
 
+29
+
+151.11
 § 103
 
 4. Stellungnahme des Regierungsrates
@@ -1704,9 +1725,6 @@ Initiative abgeschrieben wird.
 Der Regierungsrat kann dem Landrat binnen sechs Monaten eine Stellungnahme abgeben.
 1
 
-29
-
-151.11
 § 104
 
 Motion
@@ -1754,6 +1772,9 @@ der nächstfolgenden Landratssitzung beantwortet werden; andernfalls
 wird es an der übernächsten Landratssitzung beantwortet.
 1
 
+30
+
+151.11
 4.2 Verfahren
 § 106
 
@@ -1767,9 +1788,6 @@ als Urheberin beziehungsweise Urheber. Vorstösse von Kommissionen
 sind vom Präsidium zu unterzeichnen.
 1
 
-30
-
-151.11
 Vorstösse zu Angelegenheiten des Rates gehen an das Landratsbüro,
 die übrigen werden vom Landratsbüro dem Regierungsrat überwiesen.
 Das Landratspräsidium gibt dem Landrat zu Beginn der auf die Einreichung folgenden Landratssitzung von den eingegangenen parlamentarischen Vorstössen Kenntnis.
@@ -1812,13 +1830,13 @@ möglich, hat der Regierungsrat die Urheberin beziehungsweise den Urheber des Vo
 Die Begründung des Vorstosses sowie die Stellungnahme des Regierungsrates werden als bekannt vorausgesetzt.
 1
 
+31
+
+151.11
 Bei Motionen und Postulaten lässt das Landratspräsidium sofort über
 Eintreten diskutieren und abstimmen. Bei Interpellationen hat die Urheberin beziehungsweise der Urheber in allen Fällen das Recht zu erklären, ob die erhaltene schriftliche Auskunft befriedigt oder nicht.
 2
 
-31
-
-151.11
 § 110
 
 3. Beratung, Diskussion, schriftliche Erledigung
@@ -1871,13 +1889,13 @@ Landratsbüro einer Kommission zur Prüfung zuweisen oder sie selbst
 prüfen. *
 2
 
+32
+
+151.11
 Der Regierungsrat erstattet in einem besonderen Abschnitt des Rechenschaftsberichtes dem Landrat jährlich Bericht über die noch nicht
 abgeschriebenen Motionen und Postulate.
 3
 
-32
-
-151.11
 § 112a *
 
 5a. Fristverlängerung, Fristversäumnis
@@ -1933,15 +1951,15 @@ Der Regierungsrat oder eine landrätliche Kommission können im Rahmen einer Vor
 Rechenschaftsberichtes beantragen.
 1
 
+33
+
+151.11
 Für Postulate, die vor mehr als drei Jahren gutgeheissen wurden, aber
 noch nicht erfüllt sind, stellt der Regierungsrat in einem besonderen
 Abschnitt des Rechenschaftsberichtes den begründeten Antrag auf
 Abschreibung oder Aufrechterhaltung. *
 2
 
-33
-
-151.11
 Die Aufsichtskommission wacht über die beförderliche Erledigung der
 vor mehr als drei Jahren gutgeheissenen Motionen und Postulate. *
 3
@@ -2489,6 +2507,16 @@ eingefügt
 
 2023-017
 
+27.09.2023
+
+01.02.2024
+
+§ 87a
+
+eingefügt
+
+2024-002
+
 36
 
 151.11
@@ -2833,6 +2861,16 @@ geändert
 
 A 2013, 197
 
+§ 87a
+
+27.09.2023
+
+01.02.2024
+
+eingefügt
+
+2024-002
+
 § 93a
 
 22.10.2003
@@ -2840,16 +2878,6 @@ A 2013, 197
 01.07.2004
 
 eingefügt
-
-A 2003, 1475
-
-Titel 3.7.3
-
-22.10.2003
-
-01.07.2004
-
-geändert
 
 A 2003, 1475
 
@@ -2865,6 +2893,16 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+Titel 3.7.3
+
+22.10.2003
+
+01.07.2004
+
+geändert
+
+A 2003, 1475
 
 § 94
 
