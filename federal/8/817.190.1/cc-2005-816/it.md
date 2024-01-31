@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/816"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente l'igiene nella macellazione (OIgM)"
 short: "OIgM"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2005-816-20200701-it-xml-3.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2005-816-20240201-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,27 +16,31 @@ Ordinanza del DFI <br>concernente l’igiene nella macellazione
 
 (OIgM)
 
-del 23 novembre 2005 (Stato 1° luglio 2020)
+del 23 novembre 2005 (Stato 1° febbraio 2024)
 
-Il Dipartimento federale dell’interno (DFI)*[^1]*,
+Il Dipartimento federale dell’interno (DFI)[^1],
 
-visti gli articoli 4 capoverso 4, 16 capoverso 5, 27 capoverso 4, 30 capoverso 2, 31 capoverso 7, 34 capoverso 1, 38 capoverso 3 e 40 dell’ordinanza del 16 dicembre 2016[^2] concernente la macellazione e il controllo delle carni (OMCC); <br>visto l’articolo 303 dell’ordinanza del 27 giugno 1995[^3] sulle epizoozie,[^4]
+visti gli articoli 4 capoverso 4, 16 capoverso 5, 27 capoverso 4, 30 capoverso 2, 30*a* capoverso 2, 31 capoverso 7, 34 capoverso 1, 38 capoverso 3 e 40 dell’ordinanza del 16 dicembre 2016[^2] concernente la macellazione e il controllo delle carni (OMCC); <br>visto l’articolo 303 dell’ordinanza del 27 giugno 1995[^3] sulle epizoozie (OFE),[^4]
 
 ordina:
 
-# Sezione 1: Esigenze riguardanti i macelli e gli stabilimenti per la lavorazione<br>della selvaggina[^5]
+# Sezione 1: Esigenze riguardanti i macelli, gli stabilimenti per la lavorazione della selvaggina e le aziende nelle quali si eseguono macellazioni occasionali[^5]
 
 ###### Art. 1 ...[^6]
 
-I macelli e stabilimenti per la lavorazione della selvaggina[^7] devono soddisfare le esigenze di cui all’allegato 1.
+<sup>1</sup> I macelli e stabilimenti per la lavorazione della selvaggina[^7] devono soddisfare le esigenze di cui all’allegato 1.
 
-###### Art. 2[^8]
+<sup>2</sup> Le aziende nelle quali si eseguono macellazioni occasionali devono soddisfare le esigenze di cui all’allegato 2.[^8]
 
-# Sezione 2: Misure d’igiene nei macelli e stabilimenti per la lavorazione della selvaggina[^9]
+###### Art. 2[^9]
+
+# Sezione 2: Misure d’igiene nei macelli, negli stabilimenti per la lavorazione della selvaggina e nelle aziende nelle quali si eseguono macellazioni occasionali[^10]
 
 ###### Art. 3
 
-Per le misure d’igiene nei macelli e stabilimenti per la lavorazione della selvaggina[^10] fanno stato le prescrizioni di cui all’allegato 3.
+<sup>1</sup> Per le misure d’igiene nei macelli e stabilimenti per la lavorazione della selvaggina[^11] fanno stato le prescrizioni di cui all’allegato 3.
+
+<sup>2</sup> Per le misure d’igiene nei locali di macellazione e nei locali frigoriferi delle aziende nelle quali si eseguono macellazioni occasionali fanno stato le prescrizioni di cui all’allegato 3*a*.[^12]
 
 # Sezione 3: Procedura di controllo degli animali da macello
 
@@ -52,11 +56,11 @@ Per il controllo degli animali da macello fanno stato le prescrizioni di cui all
 
 <sup>2</sup> Gli organi devono essere presentati con i rispettivi linfonodi, se questi sono soggetti al controllo.
 
-<sup>3</sup> Per le specialità gastronomiche il veterinario ufficiale[^11] può, caso per caso, autorizzare deroghe al modo di presentazione.
+<sup>3</sup> Per le specialità gastronomiche il veterinario ufficiale[^13] può, caso per caso, autorizzare deroghe al modo di presentazione.
 
-###### Art. 6 Controllo
+###### Art. 6 Controllo delle carni[^14]
 
-<sup>1</sup> Il veterinario ufficiale controlla la carcassa e le parti di carcassa conformemente alle prescrizioni di cui all’allegato 6.
+<sup>1</sup> Per il controllo delle carni di una carcassa e delle parti dell’animale fanno stato le prescrizioni di cui all’allegato 6.[^15]
 
 <sup>2</sup>
 
@@ -65,15 +69,15 @@ Se necessario, il veterinario ufficiale estende il controllo segnatamente:
 - a. prelevando campioni per analisi di laboratorio;
 - b. incidendo altre parti della carcassa e i relativi linfonodi.
 
-<sup>2bis</sup> Per i suini domestici è possibile rinunciare al prelievo di un campione per le analisi di laboratorio al fine di verificare la presenza di Trichinella, se sono soddisfatte le condizioni per l’idoneità al consumo o per il trattamento di congelazione secondo lʼallegato 7 numero 1.3.2.[^12]
+<sup>2bis</sup> Per i suini domestici è possibile rinunciare al prelievo di un campione per le analisi di laboratorio al fine di verificare la presenza di Trichinella, se sono soddisfatte le condizioni per l’idoneità al consumo o per il trattamento di congelazione secondo lʼallegato 7 numero 1.3.2.[^16]
 
 <sup>3</sup> Nella misura in cui la presente ordinanza non prescrive il procedimento, occorre applicare metodi di controllo scientificamente riconosciuti e sperimentati, in particolare quelli stabiliti a livello internazionale.
 
 <sup>4</sup> Durante il controllo vanno adottate le necessarie precauzioni per prevenire le contaminazioni.
 
-<sup>5</sup> Qualora diversi veterinari ufficiali partecipino al controllo della carcassa e delle parti di un animale, tutti i risultati che differiscono dallo stato normale devono essere comunicati alla persona che prende la decisione finale.
+<sup>5</sup> Qualora diversi organi di esecuzione ufficiali partecipino al controllo di una carcassa e delle parti dell’animale, tutti i risultati che differiscono dallo stato normale devono essere comunicati alla persona che effettua la valutazione finale.[^17]
 
-<sup>6</sup> Per le specialità gastronomiche il veterinario ufficiale può, di caso in caso, autorizzare deroghe alle procedure di controllo.[^13]
+<sup>6</sup> Per le specialità gastronomiche il veterinario ufficiale può, di caso in caso, autorizzare deroghe alle procedure di controllo.[^18]
 
 ###### Art. 7 Decisione
 
@@ -84,7 +88,7 @@ Se necessario, il veterinario ufficiale estende il controllo segnatamente:
 Il veterinario ufficiale può:
 
 - a. ordinare che, prima della loro eliminazione, le carcasse e le parti non idonee al consumo siano denaturate o contrassegnate in modo particolare;
-- b.[^14] imporre condizioni per l’utilizzazione della carne di animali infortunati e macellati fuori dal macello o dallo stabilimento per la lavorazione della selvaggina.
+- b.[^19] imporre condizioni per l’utilizzazione della carne di animali infortunati e macellati fuori dal macello o dallo stabilimento per la lavorazione della selvaggina.
 
 ###### Art. 8 Bollatura della carne
 
@@ -94,7 +98,7 @@ L’idoneità al consumo è dichiarata:
 
 - a.
   con un bollo di idoneità al consumo:
-  - 1.[^15] apposto sui quarti o sui sesti degli animali della specie equina e bovina; è esclusa la carne di animali della specie bovina di età inferiore a sei settimane,
+  - 1.[^20] apposto sui quarti o sui sesti degli animali della specie equina e bovina; è esclusa la carne di animali della specie bovina di età inferiore a otto mesi la cui carne è sezionata in mezzene,
   - 2. apposto su ognuna delle mezzene dell’altro bestiame da macello; per gli agnelli, i capretti e i porcellini interi è sufficiente un bollo,
   - 3. per la selvaggina, ad eccezione delle lepri e della selvaggina da penna, si applica un solo bollo;
 - b. con un certificato di idoneità al consumo secondo l’allegato 8 per la carne di volatili da cortile, conigli domestici, ratiti, lepri e selvaggina da penna.
@@ -103,17 +107,17 @@ L’idoneità al consumo è dichiarata:
 
 <sup>3</sup> Il bollo di idoneità al consumo può essere impresso con l’inchiostro o a fuoco. Forma e testo sono stabiliti nell’allegato 9.
 
-<sup>4</sup> Per il bollo di idoneità al consumo e per tutte le bollature non ufficiali sono utilizzabili solo coloranti indelebili e ben visibili, ammessi dall’ordinanza del 23 novembre 2005[^16] sugli additivi.
+<sup>4</sup> Per il bollo di idoneità al consumo e per tutte le bollature non ufficiali sono utilizzabili solo coloranti indelebili e ben visibili, ammessi dall’ordinanza del 23 novembre 2005[^21] sugli additivi.
 
 # Sezione 5: Disposizioni di natura organizzativa e tecnica
 
 ###### Art. 9 Tempo richiesto per il controllo delle carni
 
-<sup>1</sup> I macelli e stabilimenti per la lavorazione della selvaggina[^17] con un impianto di trasporto delle carcasse devono regolarne la velocità in modo che per ogni carcassa e per le rispettive parti vi siano a disposizione almeno i seguenti intervalli di tempo per il controllo delle carni:
+<sup>1</sup> I macelli e stabilimenti per la lavorazione della selvaggina[^22] con un impianto di trasporto delle carcasse devono regolarne la velocità in modo che per ogni carcassa e per le rispettive parti vi siano a disposizione almeno i seguenti intervalli di tempo per il controllo delle carni:
 
-| a. per gli animali della specie bovina di età superiore a sei settimane: | 4 minuti |
+| a.[^23] per gli animali della specie bovina di età superiore a otto mesi: | 4 minuti; |
 |---|---|
-| b. per gli animali della specie bovina di età inferiore a sei settimane: | 2 minuti |
+| b.[^24] per gli animali della specie bovina di età inferiore a otto mesi: | 2 minuti; |
 | c. per gli animali delle specie ovina e caprina: | 1 minuto |
 | d. per gli animali della specie suina (senza campionamento ai fini dell’esame trichinoscopico): | 1 minuto |
 | e. per gli animali della specie equina (senza campionamento ai fini dell’esame trichinoscopico): | 4 minuti |
@@ -122,23 +126,35 @@ L’idoneità al consumo è dichiarata:
 | h. per altra selvaggina (senza campionamento ai fini dell’esame trichinoscopico: | 2 minuti |
 | i. per i volatili da cortile e i conigli domestici: | 2,5 secondi |
 
-<sup>2</sup> Gli intervalli di tempo di cui al capoverso 1 si applicano al controllo di carcasse e di parti che non ha dato luogo a contestazioni sostanziali ed è stato eseguito in condizioni favorevoli sia dal profilo tecnico-aziendale che da quello del personale.
+<sup>2</sup>
 
-###### Art. 10 Analisi microbiologica delle carni
+Gli intervalli di tempo di cui al capoverso 1 si applicano al controllo di una carcassa e delle parti dell’animale, se:
 
-<sup>1</sup>
+- a. non ha dato luogo a contestazioni sostanziali;
+- b. non ha rilevato indizi di un possibile rischio per la salute dell’uomo o dell’animale o di un pregiudizio al benessere dell’animale quando era ancora in vita secondo l’articolo 30*a* capoverso 1 OMCC; ed
+- c. è stato eseguito in condizioni favorevoli sia dal profilo tecnico-aziendale che da quello del personale.[^25]
 
-Un’analisi microbiologica delle carni deve essere ordinata se a causa di insudiciamenti o di alterazioni patologiche della carcassa o delle sue parti risulta difficile pronunciare una decisione di idoneità al consumo, segnatamente in caso di:
+###### Art. 10[^26] Analisi microbiologica delle carni
 
-- a. turbe dello stato generale;
-- b. processi infiammatori o necrosi;
-- c.[^18] eviscerazione degli animali, ad eccezione della selvaggina cacciata, avvenuta oltre 45 minuti dopo lo stordimento e l’uccisione o non eseguita a regola d’arte;
-- d. dissanguamento dubbio;
-- e. sospetto di specifiche infezioni con microrganismi patogeni per l’uomo, p. es. salmonelle.
+<sup>1</sup> L’analisi microbiologica delle carni comprende un’analisi batteriologica di parti di muscoli e di organi e un test biologico di rilevamento di sostanze inibitrici.
 
-<sup>2</sup> L’analisi microbiologica delle carni non è necessaria se, a causa di uno dei motivi di contestazione secondo l’allegato 7, la carcassa deve essere eliminata come sottoprodotto di origine animale.
+<sup>2</sup> Un’analisi microbiologica delle carni deve essere presa in considerazione se a causa di alterazioni patologiche della carcassa o delle sue parti risulta difficile pronunciare una decisione di idoneità al consumo.
 
-<sup>3</sup> Il risultato dell’analisi microbiologica delle carni è uno degli elementi che, secondo l’allegato 7, devono essere presi in considerazione per decidere in merito all’utilizzabilità della carcassa. Il risultato favorevole dell’analisi microbiologica non è sufficiente da solo per dichiarare una carcassa senz’altro idonea al consumo.
+<sup>3</sup>
+
+L’idoneità al consumo è incerta segnatamente in caso di:
+
+- a.
+  alterazioni anatomopatologiche che:
+  - 1. costituiscono un focolaio attivo di disseminazione batterica, come gli *Endocarditis valvularis thromboticans*,
+  - 2. possono essere un indizio acuto di disseminazione batterica, come una polmonite tromboembolica acuta, o
+  - 3. costituiscono una porta d’ingresso con segni di disseminazione, come un’ulcera della suola con complicazioni;
+- b. sospetto di infezioni con microrganismi patogeni per l’uomo, come le salmonelle;
+- c. dissanguamento dubbio.
+
+<sup>4</sup> L’analisi microbiologica delle carni non è necessaria se, a causa di uno dei motivi di contestazione secondo l’allegato 7, la carcassa deve essere eliminata come sottoprodotto di origine animale.
+
+<sup>5</sup> Il risultato dell’analisi microbiologica delle carni è uno degli elementi che, secondo l’allegato 7, devono essere presi in considerazione per decidere in merito all’utilizzabilità della carcassa. Il risultato favorevole dell’analisi microbiologica non è sufficiente da solo per dichiarare una carcassa senz’altro idonea al consumo.
 
 ###### Art. 11 Moduli
 
@@ -156,11 +172,19 @@ Occorre utilizzare i seguenti moduli:
 
 <sup>1</sup> In deroga all’articolo 9 capoverso 1 lettere a e b, allegato 5 numeri 1 e 2 e allegato 6 numeri 1 e 2, il limite d’età per i bovini è fissato a 6 mesi fino al 31 dicembre 2006.
 
-<sup>2</sup> Fino al 31 dicembre 2006, al posto del bollo di idoneità al consumo (allegato 9) può essere utilizzato il bollo per il controllo delle carni di cui all’allegato 5 dell’ordinanza del 3 marzo 1995[^19] sul controllo delle carni.
+<sup>2</sup> Fino al 31 dicembre 2006, al posto del bollo di idoneità al consumo (allegato 9) può essere utilizzato il bollo per il controllo delle carni di cui all’allegato 5 dell’ordinanza del 3 marzo 1995[^27] sul controllo delle carni.
+
+###### Art. 12a[^28] Disposizione transitoria della modifica dell’8 dicembre 2023
+
+Si applicano i seguenti termini transitori:
+
+- a. per gli adeguamenti edilizi necessari nelle aziende nelle quali si eseguono macellazioni occasionali secondo l’articolo 1 capoverso 2 e l’allegato 2: 5 anni dall’entrata in vigore della presente ordinanza;
+- b. per gli adeguamenti necessari delle misure di igiene secondo l’articolo 3 capoverso 2 e l’allegato 3*a* nelle aziende nelle quali si eseguono macellazioni occasionali: 1 anno dall’entrata in vigore della presente ordinanza;
+- c. per gli adeguamenti organizzativi e aziendali necessari dei controlli delle carni secondo l’articolo 6 capoverso 1 e l’allegato 6: 5 anni dall’entrata in vigore della presente ordinanza.
 
 ###### Art. 13 Diritto previgente: abrogazione
 
-L’ordinanza del 3 marzo 1995[^20] sul controllo delle carni è abrogata.
+L’ordinanza del 3 marzo 1995[^29] sul controllo delle carni è abrogata.
 
 ###### Art. 14 Entrata in vigore
 
@@ -220,7 +244,7 @@ I locali devono essere illuminati con luce naturale o dotati di un’illuminazio
 
 I locali devono disporre di un’aerazione sufficiente. Se necessario, deve essere disponibile un sistema d’aspirazione del vapore.
 
-### 1.5 Macchine frigorifere
+### 1.5 Locali frigoriferi e di congelazione
 
 I locali frigoriferi e di congelazione devono inoltre essere provvisti di:
 
@@ -264,15 +288,15 @@ Per la pulizia degli utensili che entrano in contatto con le carcasse e i prodot
 - a. recipienti a tenuta stagna, resistenti alla corrosione e facili da pulire; o
 - b. un locale apposito per grandi quantità o per l’immagazzinamento temporaneo.
 
-<sup>4</sup> I recipienti e i locali per collocare sottoprodotti di origine animale devono poter essere chiusi a chiave per evitare qualsiasi contatto con persone non autorizzate. Questi sottoprodotti devono essere refrigerati se non vengono evacuati giornalmente. Per la loro identificazione fa stato l’allegato 4 numero 11 dell’ordinanza del 25 maggio 2011[^21] concernente l’eliminazione dei sottoprodotti di origine animale[^22].
+<sup>4</sup> I recipienti e i locali per collocare sottoprodotti di origine animale devono poter essere chiusi a chiave per evitare qualsiasi contatto con persone non autorizzate. Devono essere refrigerati se i sottoprodotti di origine animale non vengono evacuati giornalmente. Per l’identificazione dei recipienti fa stato l’allegato 4 numero 11 dell’ordinanza del 25 maggio 2011[^30] concernente i sottoprodotti di origine animale (OSOAn).
 
-<sup>5</sup> Nell’area del macello o dello stabilimento per la lavorazione della selvaggina deve essere disponibile un luogo recintato per l’immagazzinamento temporaneo dei prodotti del metabolismo (letame, contenuti del rumine, dello stomaco e dell’intestino), se essi non sono evacuati giornalmente. Questo luogo deve essere concepito in modo tale che le carcasse e i prodotti della macellazione non subiscano influssi dannosi. Deve essere provvisto di una protezione contro gli uccelli e gli animali infestanti e di un drenaggio.
+<sup>5</sup> Nell’area del macello o dello stabilimento per la lavorazione della selvaggina deve essere disponibile un luogo recintato per l’immagazzinamento temporaneo dei prodotti del metabolismo (urina, contenuti del rumine, dello stomaco e dell’intestino) e del letame, se essi non sono evacuati giornalmente. Questo luogo deve essere concepito in modo tale che le carcasse e i prodotti della macellazione non subiscano influssi dannosi. Deve essere provvisto di una protezione contro gli uccelli e gli animali infestanti e di un drenaggio.
 
 ### 1.10 Acque reflue
 
-<sup>1</sup> Allo scopo di separare le sostanze solide dalle acque reflue, i macelli e stabilimenti per la lavorazione della selvaggina[^23] devono essere dotati di un impianto per la pre-depurazione delle acque reflue (impianto di flottazione o di filtrazione) oppure di scarichi nel pavimento coperti da griglie con una grandezza massima delle maglie di 1 cm<sup>2</sup>.
+<sup>1</sup> Allo scopo di separare le sostanze solide dalle acque reflue, i macelli e stabilimenti per la lavorazione della selvaggina devono essere dotati di un impianto per la pre-depurazione delle acque reflue (impianto di flottazione o di filtrazione) oppure di scarichi nel pavimento coperti da griglie con una grandezza massima delle maglie di 1 cm<sup>2</sup>.
 
-<sup>2</sup> Le sostanze solide ritenute devono essere eliminate conformemente all’ordinanza del 25 maggio 2011 concernente l’eliminazione dei sottoprodotti di origine animale[^24].
+<sup>2</sup> Le sostanze solide ritenute devono essere eliminate secondo l’OSOAn.
 
 ## 2 Esigenze generali riguardanti le grandi aziende
 
@@ -295,9 +319,10 @@ Per la pulizia degli utensili che entrano in contatto con le carcasse e i prodot
 <sup>1</sup> Le grandi aziende devono disporre di locali separati per:
 
 - a. l’accoglienza degli animali (recinti d’attesa, stalle);
-- b. la macellazione, con spazi separati per
+- b.
+  la macellazione, con spazi separati per:
   - 1. lo stordimento e il dissanguamento,
-  - 2. l’eviscerazione e la tolettatura;
+  - 2. l’eviscerazione e i lavori di macellazione;
 - c. la lavorazione dei prodotti della macellazione;
 - d. il confezionamento e l’imballaggio dei prodotti della macellazione laddove sia previsto;
 - e. l’immagazzinamento delle carni (locali frigoriferi e di congelazione);
@@ -342,9 +367,12 @@ Per la pulizia degli utensili che entrano in contatto con le carcasse e i prodot
 
 <sup>2</sup> I locali di cui al capoverso 1 lettere b, c e d possono trovarsi anche fuori dal macello o dallo stabilimento per la lavorazione della selvaggina.
 
-<sup>3</sup> Nei nuovi locali di macellazione la superficie minima al suolo deve essere di 25 m<sup>2</sup>. La distanza tra le pareti opposte deve essere di almeno 3,5 m. Ciò non si applica ai locali in cui si macellano esclusivamente volatili e conigli o si lavora la selvaggina cacciata e di allevamento.
+<sup>3</sup> Nei nuovi locali di macellazione la superficie minima al suolo deve essere di 25 m<sup>2</sup>. La distanza tra le pareti opposte deve essere di almeno 3,5 m. Ciò non si applica:
 
-## 4 Esigenze particolari riguardanti i macelli per il bestiameda macello e la selvaggina d’allevamento[^25]
+- a. ai locali in cui si macellano esclusivamente volatili da cortile e conigli domestici o si lavora la selvaggina cacciata e di allevamento;
+- b. ai macelli mobili.
+
+## 4 Esigenze particolari riguardanti i macelli per il bestiameda macello e la selvaggina d’allevamento
 
 ### 4.1 Grandi aziende
 
@@ -356,9 +384,9 @@ Le rampe, i recinti d’attesa, le stalle e i corridoi devono essere provvisti d
 - b. pareti lisce rivestite con materiali solidi e impermeabili, facilmente da pulire e da disinfettare;
 - c. canali di scolo per l’evacuazione dei prodotti del metabolismo;
 - d. attrezzature per semplificare il controllo degli animali da macello e l’identificazione degli animali o di gruppi di animali;
-- e. sistema di drenaggio autonomo che non comprometta la sicurezza delle derrate alimentari.
+- e. sistema di drenaggio separato per evitare che l’acqua reflua comprometta la sicurezza delle derrate alimentari.
 
-### 4.1.2 Ulteriori locali
+#### 4.1.2 Ulteriori locali
 
 <sup>1</sup> È necessario un locale o uno spazio separato da una parete per:
 
@@ -416,14 +444,14 @@ Sono necessarie le seguenti installazioni:
 
 ## 5 Esigenze particolari riguardanti i macelli per i volatili da cortile e i ratiti
 
-<sup>1</sup> Nei grandi macelli per volatili le attività indicate di seguito devono essere svolte in un locale apposito:
+<sup>1</sup> Nella macellazione di volatili da cortile o ratiti in grandi aziende, le attività indicate di seguito devono essere svolte in un locale apposito:
 
 - a. togliere gli animali dai recipienti di trasporto, effettuare il controllo degli animali da macello e prepararli allo stordimento;
 - b. stordirli, dissanguarli, spiumarli o scuoiarli;
-- c. eviscerarli e procedere alla successiva tolettatura, compresa l’aggiunta di condimenti a carcasse intere di pollame;
+- c. eviscerarli e altre procedure di macellazione, compresa l’aggiunta di condimenti a carcasse intere;
 - d. spedire le carni.
 
-<sup>2</sup> Per le persone che trattano volatili vivi o che spiumano volatili, nelle grandi aziende sono necessari uno spogliatoio e servizi igienici separati.
+<sup>2</sup> Per le persone che trattano volatili da cortile o ratiti vivi o che spiumano volatili da cortile o ratiti, nelle grandi aziende sono necessari uno spogliatoio e servizi igienici separati.
 
 <sup>3</sup> Le carcasse devono essere convogliate da un locale all’altro, e quindi nel locale di macellazione, attraverso aperture ridotte. Altre aperture tra questi locali devono avere porte a chiusura automatica.
 
@@ -439,11 +467,60 @@ Sono necessarie le seguenti installazioni:
 
 Allegato 2
 
-(art. 2)
+(art. 1 cpv. 2 e 12*a* lett. b)
+
+# Esigenze riguardanti i locali delle aziende nelle quali si eseguono macellazioni occasionali
+
+## 1 Dotazione dei locali
+
+I locali e le attrezzature devono essere puliti, facili da pulire e disinfettare. Gli scarichi devono essere a prova di odore.
+
+## 2 Acqua
+
+Nei locali nei quali si lavorano le carcasse e i prodotti della macellazione deve essere disponibile acqua potabile fredda e calda.
+
+## 3 Illuminazione
+
+I locali devono essere illuminati con luce naturale o dotati di un’illuminazione artificiale.
+
+## 4 Aerazione
+
+I locali devono essere ben aerati.
+
+## 5 Installazioni di refrigerazione e di congelazione
+
+Devono essere disponibili installazioni di refrigerazione e, se necessario, di congelazione sufficientemente capienti e dotate di un sistema di controllo della temperatura.
+
+## 6. Dispositivi per lavarsi le mani
+
+- 6.1 Vicino a ogni postazione di lavoro deve essere installato un lavandino.
+- 6.2 I lavandini devono essere provvisti di:
+- 6.2.1 rubinetti da cui scorre acqua fredda e calda oppure acqua già temperata;
+- 6.2.2 dispositivi per l’erogazione di prodotti di pulizia e disinfezione;
+- 6.2.3 apparecchi igienici per asciugarsi le mani; gli asciugamani di carta devono essere impilati in un distributore.
+
+## 7 Pulizia e disinfezione degli utensili
+
+Per la pulizia degli utensili, in particolare dei coltelli che entrano in contatto con le carcasse e i prodotti della macellazione, devono essere disponibili installazioni adeguate e, per la loro disinfezione, acqua a una temperatura di almeno 82 °C oppure un sistema alternativo che produca lo stesso risultato vicino alle postazioni di lavoro.
+
+## 8 Attrezzature ed utensili
+
+- 8.1 Le attrezzature e gli utensili devono essere dotati di superfici lisce, facili da pulire e disinfettare, laddove entrano in contatto con le carcasse e i prodotti della macellazione.
+- 8.2 Le attrezzature e gli utensili devono essere utilizzati in modo che le carcasse e i prodotti della macellazione non entrino in diretto contatto con il suolo, le pareti, le porte o gli elementi della costruzione.
+
+## 9 Eliminazione dei sottoprodotti di origine animale
+
+- 9.1 Per la raccolta dei sottoprodotti di origine animale devono essere disponibili recipienti a tenuta stagna, chiudibili, resistenti alla corrosione e facili da pulire. I recipienti devono essere etichettati conformemente all’allegato 4 numero 11 OSOAn[^31].
+- 9.2 I sottoprodotti di origine animale devono essere eliminati immediatamente dopo la macellazione in un punto di raccolta.
+
+## 10 Acque reflue
+
+- 10.1 Allo scopo di separare le sostanze solide dalle acque reflue, devono essere disponibili scarichi nel pavimento coperti da griglie con una grandezza massima delle maglie di 1 cm<sup>2</sup>.
+- 10.2 Le sostanze solide ritenute devono essere eliminate conformemente all’OSOAn.
 
 Allegato 3
 
-(art. 3)
+(art. 3 cpv. 1)
 
 # Misure d’igiene nei macelli e negli stabilimenti per la lavorazione della selvaggina
 
@@ -463,7 +540,7 @@ Allegato 3
 
 <sup>2</sup> Nei luoghi di lavoro è vietato mangiare, bere o fumare.
 
-<sup>3</sup> Queste prescrizioni si applicano per analogia ai visitatori dei macelli e stabilimenti per la lavorazione della selvaggina[^26].
+<sup>3</sup> Queste prescrizioni si applicano per analogia ai visitatori dei macelli e stabilimenti per la lavorazione della selvaggina.
 
 ### 1.2 Impiego delle attrezzature e degli utensili
 
@@ -518,7 +595,7 @@ Al momento della macellazione, devono essere asportate dalla carcassa le parti c
 
 <sup>4</sup> Durante lo scuoiamento, le mammelle che secernono il latte non devono essere incise; il latte o il colostro non devono insudiciare la carcassa.
 
-<sup>5</sup> L’uscita del contenuto del tubo digerente durante l’eviscerazione deve essere evitata e l’eviscerazione deve avvenire il più rapidamente possibile dopo lo stordimento.
+<sup>5</sup> L’uscita del contenuto del tubo digerente durante l’eviscerazione deve essere evitata e l’eviscerazione deve avvenire il più rapidamente possibile, ma al massimo entro 90 minuti, dopo lo stordimento e il dissanguamento.
 
 <sup>6</sup> Se sono destinati a ulteriore trasformazione in derrate alimentari:
 
@@ -582,7 +659,7 @@ Al momento della macellazione, devono essere asportate dalla carcassa le parti c
 
 ### 3.3 Pesci
 
-<sup>1</sup> Le superfici, le attrezzature e il materiale che possono venire a contatto con i pesci devono essere fabbricati con materiale appropriato, resistente alla corrosione, liscio e facile da pulire. Le superfici devono essere rivestite di un materiale solido e non tossico.
+<sup>1</sup> Le superfici, le attrezzature e il materiale che possono venire a contatto con i pesci devono essere fabbricati con materiale appropriato, resistente alla corrosione, liscio e facile da pulire.
 
 <sup>2</sup> Appena possibile dopo il caricamento a bordo, i pesci devono essere posti al riparo dalle contaminazioni e dall’azione del sole o di qualsiasi altra fonte di calore. Se vengono lavati, l’acqua deve essere pulita.
 
@@ -600,11 +677,31 @@ Al momento della macellazione, devono essere asportate dalla carcassa le parti c
 
 <sup>2</sup> Dopo la macellazione, l’epatopancreas delle lumache deve essere rimosso e non può essere consegnato quale derrata alimentare.
 
-<sup>3</sup> Immediatamente dopo la preparazione, le cosce di rana devono essere accuratamente lavate con acqua corrente potabile e refrigerate senza indugio ad una temperatura vicina a quella del ghiaccio fondente, congelate o trasformate.
+<sup>3</sup> Immediatamente dopo la preparazione, le cosce di rana devono essere accuratamente lavate con acqua corrente potabile, refrigerate senza indugio a una temperatura vicina a quella del ghiaccio fondente (tra 0 e 2 °C) e mantenute a questa temperatura, congelate o trasformate.
 
 <sup>4</sup> I crostacei, i molluschi, gli echinodermi e i tunicati che sono forniti vivi al consumatore finale devono essere conservati a temperature che non ne alterino la vitalità e non pregiudichino l’igiene alimentare.
 
-<sup>5</sup> Per i crostacei, i molluschi, gli echinodermi e i tunicati si applicano le disposizioni del numero 3.3.
+<sup>5</sup> Per i crostacei, i molluschi, gli echinodermi e i tunicati si applicano inoltre le disposizioni del numero 3.3.
+
+Allegato 3a
+
+(art. 3 cpv. 2 e 12*a* lett. a)
+
+# Misure d’igiene nei locali delle aziende nelle quali si eseguono macellazioni occasionali
+
+- 1 Le persone addette alla macellazione o che lavorano in locali in cui si trovano carcasse e prodotti della macellazione non imballati devono prestare attenzione all’igiene e alla pulizia. Gli indumenti da lavoro e di protezione devono essere adeguati, chiari e puliti.
+- 2 Devono lavarsi le mani:
+- 2.1 prima di iniziare e di riprendere il lavoro;
+- 2.2 ogni volta che si sono insudiciate;
+- 2.3 dopo essere entrate in contatto con animali malati e le carcasse o le parti di questi animali.
+- 3 Nei luoghi di lavoro è vietato mangiare, bere o fumare.
+- 4 I pavimenti e le pareti non devono entrare in contatto con le carcasse e i prodotti della macellazione.
+- 5 Gli utensili devono essere conservati in un luogo pulito.
+- 6 I locali e gli utensili devono essere puliti dopo o, qualora necessario, durante la macellazione e, se del caso, disinfettati.
+- 7 Durante lo scuoiamento di conigli domestici occorre fare attenzione che il pelame e la pelle scuoiati non entrino in contatto con le carcasse degli animali scuoiati.
+- 8 Durante l’eviscerazione bisogna fare attenzione che il contenuto dello stomaco e dell’intestino non insudici la carcassa. Gli insudiciamenti visibili devono essere rimossi con un coltello e singoli peli o piume con una carta asciutta.
+- 9 Durante la refrigerazione, le carcasse non devono toccarsi. Mediante un’aerazione adeguata deve essere garantito che non si formi condensa sulla carne.
+- 10 Le carcasse devono essere trasportate in contenitori puliti, facili da pulire e disinfettare e protetti da insudiciamenti.
 
 Allegato 4
 
@@ -624,14 +721,16 @@ Allegato 4
 - f. sono rispettate le prescrizioni in materia di protezione degli animali;
 - g. l’animale presenta insudiciamenti evidenti;
 - h. altre constatazioni lasciano supporre che la salute dell’uomo o dell’animale potrebbe essere pregiudicata.
-- [tab] <sup>2</sup> Oltre al controllo del bestiame da macello, il veterinario ufficiale esegue un’ispezione clinica degli animali che il personale del macello o gli assistenti specializzati ufficiali addetti al controllo degli animali da macello e al controllo delle carni hanno scartato.
-- [tab] <sup>3</sup> I sistemi di controllo della qualità delle aziende detentrici di animali che si riferiscono ad animali chiaramente identificabili possono essere presi in considerazione.
+
+<sup>2</sup> Oltre al controllo del bestiame da macello, il veterinario ufficiale esegue un’ispezione clinica degli animali che il personale del macello o gli assistenti specializzati ufficiali addetti al controllo degli animali da macello e al controllo delle carni hanno scartato.
+
+<sup>3</sup> I sistemi di controllo della qualità delle aziende detentrici di animali che si riferiscono ad animali chiaramente identificabili possono essere presi in considerazione.
 
 <sup>4</sup> Se il controllo degli animali da macello è stato eseguito nell’effettivo di provenienza e nulla è emerso dal controllo visivo nonché dal controllo del certificato di sanità (allegato 13), non sono necessari altri controlli.
 
 ## 2 Misure conseguenti al controllo degli animali da macello
 
-<sup>1</sup> A seconda del risultato, il veterinario ufficiale dispone che l’animale:
+<sup>1</sup> A seconda del risultato, è disposto che l’animale:
 
 - a. sia contrassegnato ai fini di un esame più approfondito al momento del controllo delle carni;
 - b. sia isolato a titolo precauzionale;
@@ -642,7 +741,7 @@ Allegato 4
 - g. sia abbattuto e la carcassa eliminata come sottoprodotto di origine animale; oppure
 - h. sia pulito prima della macellazione.
 
-<sup>2</sup> I cavalli possono essere macellati anche in assenza della dichiarazione sanitaria. Questa deve essere consegnata al veterinario ufficiale non appena possibile. In caso contrario, le carcasse e i prodotti della macellazione sono dichiarati non idonei al consumo. Questa prescrizione si applica anche alla macellazione di cavalli fuori dal macello.
+<sup>2</sup> Animali delle specie equina possono essere macellati anche in assenza della dichiarazione sanitaria. Questa deve essere consegnata agli organi di esecuzione ufficiali non appena possibile. In caso contrario, le carcasse e i prodotti della macellazione sono dichiarati non idonei al consumo.
 
 Allegato 5
 
@@ -652,7 +751,7 @@ Allegato 5
 
 ## 1 Animali della specie bovina di età superiore a otto mesi
 
-- 1.1 La carcassa dev’essere presentata come segue:
+- **1.1** **La carcassa dev’essere presentata come segue:**
 - 1.1.1 la carcassa: senza testa, scuoiata, completamente eviscerata, le membra sopra l’osso dello stinco (*os metacarpale*e *os metatarsale*) separate, senza coda; in mezzene, in quarti o in sesti;
 - 1.1.2 la testa: scuoiata, la lingua isolata in modo da consentire un’accurata esplorazione della cavità boccale e retroboccale; negli animali con <br> un peso di macellazione fino a 150 kg lo scuoiamento della testa e l’isolamento della lingua non sono necessari;
 - 1.1.3 il muso, se isolato dalla testa;
@@ -666,7 +765,7 @@ Allegato 5
 - 1.1.11 la mammella: non scuoiata nella zona dei seni galattofori;
 - 1.1.12 gli organi genitali femminili.
 - 1.1.13 le zampe, se sono destinate ad uso alimentare.
-- **1.2** **Le seguenti parti della carcassa possono essere asportate prima del co****n****trollo delle carni:**
+- **1.2** **Le seguenti parti della carcassa possono essere asportate prima del controllo delle carni:**
 - 1.2.1 il sangue;
 - 1.2.2 gli occhi (solo negli animali di età non superiore a 12 mesi), le palpebre e i condotti uditivi esterni;
 - 1.2.3 la pelle;
@@ -681,7 +780,7 @@ Allegato 5
 ## 2 Animali della specie bovina di età inferiore a otto mesi
 
 - **2.1** **La carcassa dev’essere presentata come segue:**
-- 2.1.1 la carcassa: senza testa, scuoiata, eviscerata, con o senza i reni e il tessuto adiposo, le membra sopra l’osso dello stinco (*os metacarpale*e *os met**a**tarsale*) separate, senza coda; in mezzene;
+- 2.1.1 la carcassa: senza testa, scuoiata, eviscerata, con o senza i reni e il tessuto adiposo, le membra sopra l’osso dello stinco (*os metacarpale*e *os metatarsale*) separate, senza coda; in mezzene;
 - 2.1.2 la testa: scuoiata o non scuoiata;
 - 2.1.3 la coda: con i muscoli dell’attaccatura;
 - 2.1.4 le zampe: solo se sono destinate all’uso alimentare;
@@ -692,7 +791,7 @@ Allegato 5
 - 2.1.9 i reni: isolati dal tessuto adiposo e connettivo;
 - 2.1.10 il rumine e lo stomaco con il mesenterio;
 - 2.1.11 l’intestino con il mesenterio, nonché l’ano.
-- **2.2** **Le seguenti parti della carcassa possono essere asportate prima del co****n****trollo delle carni:**
+- **2.2** **Le seguenti parti della carcassa possono essere asportate prima del controllo delle carni:**
 - 2.2.1 il sangue;
 - 2.2.2 gli occhi, le palpebre e i condotti uditivi esterni;
 - 2.2.3 la pelle;
@@ -704,7 +803,7 @@ Allegato 5
 ## 3 Animali della specie ovina e caprina, selvaggina d’allevamento, altro bestiame da macello (non menzionato alle cifre 1, 2, 4 e 5)
 
 - **3.1** **La carcassa dev’essere presentata come segue:**
-- 3.1.1 la carcassa: senza testa o con la testa negli animali di età inferiore a dodici mesi (se con la testa: senza occhi, palpebre, condotti uditivi esterni), scuoiata, eviscerata, con o senza reni isolati dal tessuto adiposo e<br> connettivo, le membra sopra l’osso dello stinco (*os metacarpale*e *os metatars**a**le*) separate, con o senza coda; non divisa o in mezzene;
+- 3.1.1 la carcassa: senza testa o con la testa negli animali di età inferiore a dodici mesi (se con la testa: senza occhi, palpebre, condotti uditivi esterni), scuoiata, eviscerata, con o senza reni isolati dal tessuto adiposo e<br> connettivo, le membra sopra l’osso dello stinco (*os metacarpale*e *os metatarsale*) separate, con o senza coda; non divisa o in mezzene;
 - 3.1.2 la testa: se isolata, scuoiata o non scuoiata; con gli occhi, negli animali <br> di età superiore a dodici mesi;
 - 3.1.3 se del caso la coda;
 - 3.1.4 la trachea e l’esofago, i polmoni (non gonfiati), il cuore non aperto <br> e il diaframma;
@@ -715,7 +814,7 @@ Allegato 5
 - 3.1.9 l’intestino con il mesenterio, nonché l’ano;
 - 3.1.10 la mammella di animali adulti;
 - 3.1.11 gli organi genitali femminili.
-- **3.2** **Le seguenti parti della carcassa possono essere asportate prima del co****n****trollo delle carni:**
+- **3.2** **Le seguenti parti della carcassa possono essere asportate prima del controllo delle carni:**
 - 3.2.1 il sangue;
 - 3.2.2 gli occhi negli animali di età inferiore a dodici mesi, le palpebre e i<br> condotti uditivi esterni;
 - 3.2.3 la pelle;
@@ -729,7 +828,7 @@ Allegato 5
 ## 4 Animali della specie suina
 
 - **4.1** **La carcassa dev’essere presentata come segue:**
-- 4.1.1 la carcassa: con o senza testa, eviscerata, con o senza reni isolati dal tessuto adiposo e connettivo, senza setole o scotennata, senza unghioni, con la coda; in mezzene, in quarti o in sesti; scrofe madri: senza<br> mammelle; scrofe madri e verri adulti: le membra sopra l’osso dello stinco (*os metacarpale*e *os metatarsale*) separate;
+- 4.1.1 la carcassa: con o senza testa, eviscerata, con o senza reni isolati dal tessuto adiposo e connettivo, senza setole o scotennata, senza unghioni, con la coda; in mezzene, in quarti o in sesti; scrofe madri: senza mammelle; scrofe madri e verri adulti: le membra sopra l’osso dello stinco (*os metacarpale*e *os metatarsale*) separate;
 - 4.1.2 la testa: divisa o attaccata alla carcassa, senza occhi, palpebre e condotti uditivi esterni;
 - 4.1.3 la trachea e l’esofago, i polmoni, il pericardio non aperto e il diaframma;
 - 4.1.4 il fegato;
@@ -748,7 +847,7 @@ Allegato 5
 - 4.2.5 il midollo spinale;
 - 4.2.6 la cistifellea;
 - 4.2.7 gli organi genitali maschili;
-- 4.2.8 le mammelle di scrofe madri, purché non siano destinate ad uso <br> alimentare.
+- 4.2.8 le mammelle di scrofe madri, purché non siano destinate ad uso alimentare.
 
 ## 5 Animali della specie equina
 
@@ -764,7 +863,7 @@ Allegato 5
 - 5.1.9 l’intestino con il mesenterio, nonché l’ano;
 - 5.1.10 la mammella;
 - 5.1.11 gli organi genitali femminili.
-- **5.2** **Le seguenti parti della carcassa possono essere asportate prima del co****n****trollo delle carni:**
+- **5.2** **Le seguenti parti della carcassa possono essere asportate prima del controllo delle carni:**
 - 5.2.1 il sangue;
 - 5.2.2 gli occhi;
 - 5.2.3 la pelle;
@@ -777,7 +876,7 @@ Allegato 5
 
 - **6.1** **La carcassa dev’essere presentata come segue:**
 - 6.1.1 la carcassa: spiumata, rispettivamente scuoiata e aperta per esaminare le cavità e i visceri. Se i visceri devono essere asportati dalla carcassa, deve essere possibile risalire alla carcassa da cui provengono.
-- **6.2** **Le seguenti parti della carcassa possono essere asportate prima del co****n****trollo delle carni:**
+- **6.2** **Le seguenti parti della carcassa possono essere asportate prima del controllo delle carni:**
 - 6.2.1 il sangue;
 - 6.2.2 la testa;
 - 6.2.3 la pelle, rispettivamente le piume;
@@ -787,7 +886,7 @@ Allegato 5
 
 - **7.1** **La carcassa dev’essere presentata come segue:**
 - 7.1.1 la carcassa: spiumata, rispettivamente scuoiata, aperta per esaminare le cavità e i visceri. Se i visceri devono essere asportati dalla carcassa, deve essere possibile risalire alla carcassa da cui provengono. Su richiesta del veterinario ufficiale, la testa e la colonna vertebrale devono essere divise a metà longitudinalmente.
-- **7.2** **Le seguenti parti della carcassa possono essere asportate prima del co****n****trollo delle carni:**
+- **7.2** **Le seguenti parti della carcassa possono essere asportate prima del controllo delle carni:**
 - 7.2.1 il sangue;
 - 7.2.2 la testa, eccetto quella dei cinghiali;
 - 7.2.3 la pelle, rispettivamente le piume;
@@ -796,174 +895,243 @@ Allegato 5
 
 Allegato 6
 
-(art. 6 cpv. 1 e 12 cpv. 1)
+(art. 6 cpv. 1, 12 cpv. 1 e 12*a* lett. c)
 
-# Prescrizioni per il controllo delle carni
+# Prescrizioni per il controllo delle carni e il controllo esteso delle carni
 
 |  | Parti della carcassa | da effettuare: |
 |---|---|---|
 | 1 | Animali della specie bovina di età superiore a otto mesi |  |
-| 1.1 | testa, muso | esame visivo |
-|  | gola (cavità boccale e retroboccale) | esame visivo |
-|  | linfonodi retrofaringei, sottomascellari e parotidei *(Lnn. retropharyngeales, ma**n**dibulares et parotidei)* | esame visivo, incisione |
-|  | masseteri esterni *(M. masseter)* | esame visivo, due estese incisioni parallele alla mandibola |
-|  | masseteri interni <br>*(M. pterygoideus lat. et med.)* | esame visivo, incisione lungo un unico piano |
-|  | lingua | separazione, esame visivo, palpazione |
-|  | anello linfatico della laringe, amigdale | esame visivo, asportazione |
-|  |  | Se la testa di animali con un peso di macellazione fino a 150 kg non viene scuoiata, ma è destinata a scottatura e depilazione, essa deve essere oggetto di un accurato esame visivo. Si può prescindere da ulteriori controlli se nell’esame della carcassa e delle altre parti non sono state riscontrate alterazioni patologiche né la presenza di cisticerchi. |
-| 1.2 | polmoni | esame visivo, palpazione, se destinati all’uso alimentare: incisione longitudinale dei rami principali dei bronchi, incisione trasversale dei rami principali dei bronchi nel terzo posteriore dei polmoni; |
-|  | linfonodi bronchiali<br>*(Lnn. bifurcationis, Lnn. eparteriales)* | esame visivo, incisione |
-|  | linfonodi mediastinici<br>*(Lnn. mediastinales)* | esame visivo, incisione |
-|  | trachea | esame visivo; se il polmone è destinato all’uso alimentare: incisione longitudinale |
-|  | esofago | esame visivo |
-| 1.3 | pericardio | apertura, esame visivo |
-|  | cuore e sangue | esame visivo, estese incisioni longitudinali del cuore, apertura di entrambi i ventricoli |
-| 1.4 | diaframma | esame visivo |
-| 1.5 | fegato | esame visivo, palpazione, incisione sulla faccia gastrica *(Facies visceralis)*e alla base del lobo caudato <br>*(Processus caudatus)*per svuotare i dotti biliari; negli animali con un peso di macellazione fino a 150 kg non è necessario incidere il fegato |
-|  | linfonodi periportali (*Lnn. portales*) | esame visivo, incisione |
-| 1.6 | stomaco e intestino | esame visivo |
-|  | mesenterio | esame visivo |
-|  | linfonodi gastrici e mesenterici <br>*(Lnn. gastrici, Lnn. mesenterici craniales et caudales)* | esame visivo, palpazione e, se del caso, incisione |
-| 1.7 | milza | esame visivo |
-| 1.8 | reni | esame visivo |
-| 1.9 | pleura | esame visivo |
-|  | peritoneo | esame visivo |
-| 1.10 | organi genitali (ad eccezione del pene, <br>se già scartato) | esame visivo |
-| 1.11 | mammella e secreto nelle vacche: | se la mammella è destinata all’uso alimentare: esame visivo, ciascuna metà della mammella deve essere aperta con un’incisione lunga e profonda fino alle cavità lattifere (*Sinus lactif**e**res*) |
-|  | linfonodi della mammella *(Lnn. supr**a**mammari)* nelle vacche: | se la mammella è destinata all’uso alimentare: esame visivo, incisione |
-| 1.12 | carne muscolare, tessuto adiposo e<br>connettivo | esame visivo |
-| 1.13 | ossa, articolazioni, guaine tendinee | esame visivo |
-|  | superficie della sezione della colonna vertebrale | esame visivo |
-| 1.14 | superficie della sezione della colonna vertebrale | esame visivo |
-| 1.15 | zampe | se destinate ad uso alimentare: esame visivo |
-| 2 | Animali della specie bovina di età inferiore a otto mesi |  |
-| 2.1 | testa | esame visivo |
-|  | gola (cavità boccale e retroboccale) | esame visivo |
-|  | linfonodi retrofaringei <br>*(Lnn. retropharyngeales)* | esame visivo, incisione |
-|  | lingua | esame visivo, palpazione |
-|  | anello linfatico della faringe, amigdale | esame visivo, asportazione |
-|  |  | Se per la testa non è previsto lo scuoiamento bensì la scottatura e la depilazione, l’esame visivo deve essere accurato. Si può prescindere da ulteriori controlli se nell’esame della carcassa e delle altre parti non sono state riscontrate alterazioni patologiche. |
-| 2.2 | polmoni | esame visivo, palpazione se destinati all’uso alimentare: incisione longitudinale dei rami principali dei bronchi, incisione trasversale dei rami principali dei bronchi nel terzo posteriore dei polmoni; |
-|  | linfonodi bronchiali<br>*(Lnn. bifurcationis, Lnn. eparteriales)* | esame visivo, incisione |
-|  | linfonodi mediastinici<br>*(Lnn. mediastinales)* | esame visivo, incisione |
-|  | trachea | esame visivo, se il polmone è destinato all’uso alimentare: incisione longitudinale |
-|  | esofago | esame visivo |
-| 2.3 | pericardio | apertura, esame visivo |
-|  | cuore e sangue | esame visivo, incisioni longitudinali del cuore, apertura di entrambi i ventricoli |
-| 2.4 | diaframma | esame visivo |
-| 2.5 | fegato | esame visivo, palpazione e, se del caso, incisione |
-|  | linfonodi periportali (*Lnn. portales*) | esame visivo, se del caso, incisione |
-| 2.6 | stomaco e intestino | esame visivo |
-|  | mesenterio | esame visivo |
-|  | linfonodi gastrici e mesenterici <br>*(Lnn. gastrici, Lnn. mesenterici craniales et caudales)* | esame visivo, palpazione e, se del caso, incisione |
-| 2.7 | milza | esame visivo, se del caso, palpazione |
-| 2.8 | reni | esame visivo, se del caso, incisione dei reni e dei<br>linfonodi renali *(Lnn. renales)*; |
-| 2.9 | pleura | esame visivo |
-|  | peritoneo | esame visivo |
-| 2.10 | regione ombelicale | esame visivo, palpazione e, in caso di dubbio, incisione |
-| 2.11 | carne muscolare, tessuto adiposo e connettivo | esame visivo |
-| 2.12 | ossa, articolazioni, guaine tendinee | esame visivo |
-| 2.13 | articolazioni tarsali | esame visivo, in caso di sospetto, incisione |
-| 2.14 | superficie della sezione della colonna vertebrale | esame visivo |
-| 2.15 | zampe | se destinate ad uso alimentare: esame visivo |
-| 3 | Animali delle specie ovina e caprina, selvaggina d’allevamento, altro bestiame da macello (non menzionato alle cifre 1, 2, 4 e 5) |  |
-| 3.1 | testa | esame visivo (salvo se la testa – compresi la lingua e il cervello – è esclusa dall’uso alimentare) |
-| 3.2 | polmoni | esame visivo, palpazione, incisione |
-|  | linfonodi bronchiali<br>*(Lnn. bifurcationis, Lnn. eparteriales)* | esame visivo |
-|  | trachea | esame visivo |
-|  | esofago | esame visivo |
-| 3.3 | pericardio | esame visivo, in caso di dubbio, incisione |
-|  | cuore e sangue | esame visivo, in caso di dubbio, incisione del cuore |
-| 3.4 | diaframma | esame visivo |
-| 3.5 | fegato | esame visivo, palpazione, incisione sulla faccia gastrica *(Lobus principalis)* per<br>esaminare i dotti biliari |
-|  | linfonodi periportali (*Lnn. portales*) | esame visivo, palpazione |
-| 3.6 | stomaco e intestino | esame visivo |
-|  | mesenterio | esame visivo |
-|  | linfonodi gastrici e mesenterici <br>*(Lnn. gastrici, Lnn. mesenterici craniales et caudales)* | esame visivo |
-| 3.7 | milza | esame visivo |
-| 3.8 | reni | esame visivo |
-| 3.9 | pleura | esame visivo |
-|  | peritoneo | esame visivo |
-| 3.10 | organi genitali (ad eccezione del pene, se già scartato) | esame visivo |
-| 3.11 | la mammella e relativi linfonodi di animali adulti | se la mammella è destinata all’uso alimentare: esame visivo |
-| 3.12 | regione ombelicale nei giovani animali | esame visivo, palpazione |
-| 3.13 | carne muscolare, tessuto adiposo e connettivo | esame visivo |
-| 3.14 | ossa, articolazioni, guaine tendinee | esame visivo |
-|  | superficie della sezione della colonna vertebrale | esame visivo |
-| 4 | Animali della specie suina |  |
-| 4.1 | testa | esame visivo |
+| 1.1 | Controllo delle carni |  |
+| 1.1.1 | testa, muso | esame visivo |
 |  | gola | esame visivo |
-|  | linfonodi sottomascellari <br>*(Lnn. mandib**u**lares)* | incisione, esame visivo |
-| 4.2 | polmoni | esame visivo, palpazione; se destinati all’uso alimentare: incisione longitudinale dei rami principali dei bronchi, incisione trasversale dei rami principali dei bronchi nel terzo posteriore dei polmoni |
-|  | linfonodi bronchiali *(Lnn. bifurcationis, Lnn. eparteriales)* | esame visivo, palpazione |
-|  | linfonodi mediastinici <br>*(Lnn. mediastin**a**les)* | esame visivo, palpazione |
+|  | linfonodi retrofaringei, sottomascellari e parotidei *(Lnn. retropharyngeales,**mandibulares**et parotidei)* | esame visivo, incisione |
+|  | masseteri esterni *(M. masseter)* | esame visivo, due estese incisioni parallele alla mandibola |
+|  | masseteri interni *(M. pterygoideus)* | esame visivo, incisione lungo un unico piano |
+|  | cavità boccale e faringe | esame visivo |
+|  | lingua | separazione, esame visivo |
+| 1.1.2 | polmoni | esame visivo, palpazione |
+|  | linfonodi bronchiali <br>(*Lnn. bifurcationes*, *Lnn. eparteriales*) | esame visivo |
+|  | linfonodi mediastinici (*Lnn. mediastinales*) | esame visivo |
 |  | trachea | esame visivo |
 |  | esofago | esame visivo |
-| 4.3 | pericardio | apertura, esame visivo |
-|  | cuore e sangue | esame visivo, incisioni longitudinali del cuore, apertura di entrambi i ventricoli |
-| 4.4 | diaframma | esame visivo |
-| 4.5 | Fegato | esame visivo, palpazione |
-|  | linfonodi periportali e pancreatici <br>(*Lnn. portales*) | esame visivo, palpazione |
-| 4.6 | stomaco e intestino | esame visivo |
-|  | mesenterio (*Mesenterium*) | esame visivo |
-|  | linfonodi gastrici e mesenterici <br>*(Lnn. gastrici, Lnn. mesenterici craniales et caudales)* | esame visivo, palpazione |
-| 4.7 | Milza | esame visivo |
-| 4.8 | Reni | esame visivo |
-| 4.9 | pleura | esame visivo |
-|  | peritoneo | esame visivo |
-| 4.10 | organi genitali (ad eccezione del pene, se già scartato) | esame visivo |
-| 4.11 | mammelle e relativi linfonodi <br>*(Lnn. supramammarii)* | esame visivo; nelle scrofe madri, se le mammelle sono destinate ad uso alimentare: esame visivo e incisione dei linfonodi |
-| 4.12 | regione ombelicale nel porcellino | esame visivo, palpazione |
-| 4.13 | carne muscolare, tessuto adiposo e connettivo | esame visivo |
-| 4.14 | muscolatura | prelievo di campioni per l’esame trichinoscopico |
-| 4.15 | ossa, articolazioni, guaine tendinee | esame visivo |
-|  | superficie della sezione della colonna vertebrale | esame visivo |
-| 4.16 | cotenna | esame visivo |
-| 5 | Animali della specie equina |  |
-| 5.1 | testa | esame visivo |
-|  | gola (cavità boccale e retroboccale)*,*se del caso, laringe | esame visivo |
-|  | mucose delle cavità nasali e delle loro ramificazioni | se del caso, esame visivo dopo ablazione del setto nasale |
-|  | lingua | separazione, esame visivo, palpazione |
-|  | linfonodi sottomascellari, retrofaringei e parotidei *(Lnn. mandibulares,<br> retr**o**pharyngeales et parotidei)* | esame visivo, palpazione |
-|  | amigdale | asportazione |
-| 5.2 | polmoni | esame visivo, palpazione, se destinati all’uso alimentare: incisione longitudinale dei rami principali dei bronchi, incisione trasversale dei rami principali dei bronchi nel terzo posteriore dei polmoni |
-|  | linfonodi bronchiali<br>*(Lnn. bifurcationis, Lnn. bronchiales)* | esame visivo, palpazione |
-|  | trachea | esame visivo |
-|  | esofago | esame visivo |
-| 5.3 | pericardio | apertura, esame visivo |
-|  | cuore e sangue | esame visivo, incisioni longitudinali del cuore, apertura di entrambi i ventricoli |
-| 5.4 | diaframma | esame visivo |
-| 5.5 | fegato | esame visivo, palpazione |
-|  | linfonodi periportali e pancreatici <br>*(Lnn. portales)* | esame visivo |
-| 5.6 | stomaco e intestino | esame visivo |
+| 1.1.3 | pericardio | apertura, esame visivo |
+|  | cuore | esame visivo, estese incisioni longitudinali, apertura di entrambi i ventricoli e taglio del setto interventricolare |
+| 1.1.4 | diaframma | esame visivo |
+| 1.1.5 | fegato | esame visivo, palpazione, incisione sulla faccia gastrica (*Facies visceralis*) e alla base del lobo caudato (*Processus caudatus*) per l’esame dei dotti biliari |
+|  | linfonodi periportali (*Lnn. portales*) | esame visivo |
+| 1.1.6 | stomaco e intestino | esame visivo |
 |  | mesenterio | esame visivo |
-|  | linfonodi gastrici e mesenterici <br>*(Lnn. gastrici, Lnn. mesenterici craniales et caudales)* | esame visivo |
-| 5.7 | milza | esame visivo |
-| 5.8 | reni | esame visivo |
-| 5.9 | pleura | esame visivo |
+|  | linfonodi gastrici e mesenterici (*Lnn. gastrici*, *Lnn. mesenterici craniales et caudales*) | esame visivo |
+| 1.1.7 | milza | esame visivo |
+| 1.1.8 | reni | esame visivo |
+| 1.1.9 | pleura | esame visivo |
 |  | peritoneo | esame visivo |
-| 5.10 | organi genitali (ad eccezione del pene, se già scartato) | esame visivo |
-| 5.11 | mammelle e relativi linfonodi <br>*(Lnn. supramammarii)* | esame visivo |
-| 5.12 | regione ombelicale nei puledri | esame visivo, palpazione |
-| 5.13 | carne muscolare, tessuto adiposo e connettivo | esame visivo |
-| 5.14 | muscolatura | prelievo di campioni per l’esame trichinoscopico |
-| 5.15 | ossa, articolazioni, guaine tendinee | esame visivo |
+| 1.1.10 | organi genitali | esame visivo (ad eccezione del pene, se già asportato) |
+| 1.1.11 | mammella nelle vacche destinata all’uso alimentare | esame visivo |
+|  | linfonodi della mammella <br>*(Lnn. supramammarii)* nelle vacche | esame visivo |
+| 1.1.12 | carne muscolare, tessuto adiposo e connettivo | esame visivo |
+| 1.1.13 | ossa, articolazioni, guaine tendinee | esame visivo |
+| 1.1.14 | superficie della sezione della colonna vertebrale | esame visivo |
+| 1.1.15 | zampe destinate all’uso alimentare | esame visivo |
+| 1.2 | Controllo esteso delle carni |  |
+| 1.2.1 | lingua | palpazione |
+| 1.2.2 | polmoni destinati all’uso alimentare | incisione trasversale dei rami principali dei bronchi nel terzo posteriore dei polmoni |
+|  | linfonodi bronchiali <br>(*Lnn. bifurcationes*, *Lnn. eparteriales*) | incisione |
+|  | linfonodi mediastinici<br>(*Lnn. mediastinales*) | incisione |
+|  | trachea | apertura della trachea e dei rami principali dei bronchi mediante incisione longitudinale |
+| 1.2.3 | linfonodi gastrici e mesenterici <br>(*Lnn. gastrici*, *Lnn. mesenterici craniales et caudales*) | incisione |
+| 1.2.4 | milza | palpazione |
+| 1.2.5 | reni | incisione |
+| 1.2.6 | mammella nelle vacche | palpazione, incisione; apertura di ciascuna metà della mammella mediante incisione lunga e profonda fino alle cavità lattifere |
+|  | linfonodi della mammella <br>(*Lnn. supramammarii*) nelle vacche destinata all’uso alimentare | incisione |
+| 1.2.7 | articolazioni | palpazione e, se del caso, apertura e esame del liquido sinoviale |
+| 2 | Animali della specie bovina di età inferiore a otto mesi |  |
+| 2.1 | Controllo delle carni |  |
+| 2.1.1 | testa | esame visivo |
+|  | gola | esame visivo |
+|  | linfonodi retrofaringei <br>*(Lnn. retropharyngeales)* | esame visivo |
+|  | cavità boccale e faringe | esame visivo |
+| 2.1.2 | polmoni | esame visivo, palpazione |
+|  | linfonodi bronchiali<br>(*Lnn. bifurcationes*, *Lnn. eparteriales*) | esame visivo |
+|  | linfonodi mediastinici<br>*(Lnn. mediastinales)* | esame visivo |
+|  | trachea | esame visivo |
+|  | esofago | esame visivo |
+| 2.1.3 | pericardio | apertura, esame visivo |
+|  | cuore | esame visivo |
+| 2.1.4 | diaframma | esame visivo |
+| 2.1.5 | fegato | esame visivo |
+|  | linfonodi periportali (*Lnn. portales*) | esame visivo |
+| 2.1.6 | stomaco e intestino | esame visivo |
+|  | mesenterio | esame visivo |
+|  | linfonodi gastrici e mesenterici <br>(*Lnn. gastrici*, *Lnn. mesenterici craniales et caudales*) | esame visivo |
+| 2.1.7 | milza | esame visivo |
+| 2.1.8 | reni | esame visivo |
+| 2.1.9 | pleura | esame visivo |
+|  | peritoneo | esame visivo |
+| 2.1.10 | regione ombelicale | esame visivo |
+| 2.1.11 | carne muscolare, tessuto adiposo e connettivo | esame visivo |
+| 2.1.12 | ossa, articolazioni, guaine tendinee | esame visivo |
+| 2.1.13 | superficie della sezione della colonna vertebrale | esame visivo |
+| 2.1.14 | zampe destinate all’uso alimentare | esame visivo |
+| 2.2 | Controllo esteso delle carni |  |
+| 2.2.1 | linfonodi retrofaringei (*Lnn. retropharyngeales*) | incisione |
+|  | masseteri interni (*M. pterygoideus*) | esame visivo, incisione lungo un unico piano |
+|  | lingua | controllo visivo, palpazione |
+| 2.2.2 | polmoni destinati all’uso alimentare | incisione trasversale dei rami principali dei bronchi nel terzo posteriore dei polmoni |
+|  | linfonodi bronchiali <br>(*Lnn. bifurcationes*, *Lnn. eparteriales*) | incisione |
+|  | linfonodi mediastinici (*Lnn. mediastinales*) | incisione |
+|  | trachea | apertura mediante incisione longitudinale della trachea e dei rami principali dei bronchi |
+| 2.2.3 | cuore | incisioni longitudinali del cuore, apertura di entrambi i ventricoli e taglio del setto interventricolare |
+| 2.2.4 | fegato | palpazione, incisione |
+|  | linfonodi gastrici e mesenterici <br>(*Lnn. gastrici*, *Lnn. mesenterici craniales et caudales*) | incisione |
+| 2.2.5 | milza | palpazione |
+| 2.2.6 | reni | incisione |
+| 2.2.7 | regione ombelicale | palpazione e, se del caso, incisione |
+| 2.2.8 | articolazioni | palpazione e, se del caso, apertura ed esame del liquido sinoviale |
+| 3 | Animali della specie suina |  |
+| 3.1 | Controllo delle carni |  |
+| 3.1.1 | testa | esame visivo |
+|  | gola | esame visivo |
+|  | cavità boccale, faringe e lingua | esame visivo |
+| 3.1.2 | polmoni | esame visivo |
+|  | trachea | esame visivo |
+|  | esofago | esame visivo |
+| 3.1.3 | pericardio | apertura, esame visivo |
+|  | cuore | esame visivo, incisioni longitudinali, apertura di entrambi i ventricoli e taglio del setto interventricolare |
+| 3.1.4 | diaframma | esame visivo |
+| 3.1.5 | fegato | esame visivo |
+|  | linfonodi periportali (*Lnn. portales*) | esame visivo |
+| 3.1.6 | stomaco e intestino | esame visivo |
+|  | mesenterio | esame visivo |
+|  | linfonodi gastrici e mesenterici <br>(*Lnn. gastrici*, *Lnn. mesenterici craniales et caudales*) | esame visivo |
+| 3.1.7 | milza | esame visivo |
+| 3.1.8 | reni | esame visivo |
+| 3.1.9 | pleura | esame visivo |
+|  | peritoneo | esame visivo |
+| 3.1.10 | organi genitali | esame visivo (ad eccezione del pene, se già asportato) |
+| 3.1.11 | mammelle e relativi linfonodi <br>(*Lnn. supramammarii*) nelle scrofe madri, se le mammelle sono destinate all’uso alimentare | esame visivo e incisione dei linfonodi |
+| 3.1.12 | regione ombelicale nei porcellini | esame visivo |
+| 3.1.13 | carne muscolare, tessuto adiposo e connettivo | esame visivo |
+| 3.1.14 | muscolatura | se previsto, prelievo di campioni per l’esame trichinoscopico |
+| 3.1.15 | ossa, articolazioni, guaine tendinee | esame visivo |
 |  | superficie della sezione della colonna vertebrale | esame visivo |
-| 5.16 | inoltre, per la ricerca della melanosi e dei melanomi nei cavalli grigi e bianchi: |  |
-|  | reni (devono essere isolati) | incisione attraverso l’intero organo |
+| 3.1.16 | cotenna | esame visivo |
+| 3.2 | Controllo esteso delle carni |  |
+| 3.2.1 | linfonodi sottomascellari <br>*(Lnn. mandibulares)* | esame visivo, incisione |
+| 3.2.2 | polmoni destinati all’uso alimentare | palpazione, incisione trasversale dei rami principali dei bronchi nel terzo posteriore dei polmoni |
+|  | linfonodi bronchiali <br>(*Lnn. bifurcationes*, *Lnn. eparteriales*) | esame visivo |
+|  | linfonodi mediastinici (*Lnn. mediastinales*) | esame visivo |
+|  | trachea | apertura mediante incisione longitudinale della trachea e dei rami principali dei bronchi |
+| 3.2.3 | fegato | palpazione |
+| 3.2.4 | milza | palpazione |
+| 3.2.5 | reni | incisione |
+| 3.2.6 | regione ombelicale nei porcellini | palpazione, e, se del caso, incisione |
+| 3.2.7 | articolazioni | palpazione e, se del caso, apertura ed esame del liquido sinoviale |
+| 4 | Animali della specie equina |  |
+| 4.1 | Controllo delle carni |  |
+| 4.1.1 | testa | esame visivo |
+|  | gola | esame visivo |
+|  | cavità boccale, faringe e lingua | esame visivo |
+| 4.1.2 | polmoni | esame visivo |
+|  | linfonodi bronchiali <br>(*Lnn. bifurcationes*, *Lnn. bronchiales*) | esame visivo |
+|  | linfonodi mediastinici (*Lnn. mediastinales*) | esame visivo |
+|  | trachea | esame visivo |
+|  | esofago | esame visivo |
+| 4.1.3 | pericardio | apertura, esame visivo |
+|  | cuore | esame visivo |
+| 4.1.4 | diaframma | esame visivo |
+| 4.1.5 | fegato | esame visivo |
+|  | linfonodi periportali (*Lnn. portales*) | esame visivo |
+| 4.1.6 | stomaco e intestino | esame visivo |
+|  | mesenterio | esame visivo |
+|  | linfonodi gastrici e mesenterici <br>(*Lnn. gastrici*, *Lnn. mesenterici craniales et caudales*) | esame visivo |
+| 4.1.7 | milza | esame visivo |
+| 4.1.8 | reni | esame visivo |
+| 4.1.9 | pleura | esame visivo |
+|  | peritoneo | esame visivo |
+| 4.1.10 | organi genitali | esame visivo (ad eccezione del pene, se già asportato) |
+| 4.1.11 | mammella e linfonodi della mammella <br>(*Lnn. supramammarii*) | esame visivo |
+| 4.1.12 | regione ombelicale nei puledri | esame visivo |
+| 4.1.13 | carne muscolare, tessuto adiposo e connettivo | esame visivo |
+| 4.1.14 | muscolatura | se previsto, prelievo di campioni per l’esame trichinoscopico |
+| 4.1.15 | ossa, articolazioni, guaine tendinee | esame visivo |
+|  | superficie della sezione della colonna vertebrale | esame visivo |
+| 4.1.16 | inoltre, per la ricerca della melanosi e dei melanomi nei cavalli grigi e bianchi: |  |
 |  | muscolatura della spalla | esame visivo, sotto la cartilagine scapolare previo distacco del legamento di una spalla |
-|  | linfonodi della spalla <br>*(Lnn. subrhombo**i**dei)* | esame visivo |
-| 6 | Volatili da cortile, conigli selvatici |  |
-| 6.1 | tutte le carcasse e parti di esse | esame visivo |
-| 6.2 | visceri e cavità di un campione rappresentativo di animali | controllo quotidiano da parte di un veterinario ufficiale |
-| 6.3 | per ciascuna partita della stessa origine, ispezione approfondita di un campione casuale di parti di volatili o di volatili interi dichiarati non idonei al consumo in seguito al controllo delle carni | controllo approfondito da parte di un veterinario ufficiale |
-| 6.4 |  | controlli supplementari da parte del veterinario ufficiale se esiste motivo di sospettare che le carni dei volatili in causa potrebbero non essere idonee al consumo |
-| 7 | Selvaggina cacciata |  |
-|  | Il controllo si basa sul certificato del cacciatore di cui all’allegato 14 numeri 1 e 2 e in caso di presentazione incompleta anche sui dati forniti dalla persona esperta di cui all’allegato 14 numero 3. |  |
-|  | Lepri e selvaggina da penna sono controllati a campione se non sussistono sospetti particolari. |  |
-| 7.1 | carcasse, cavità e, se necessario, organi | esame visivo per individuare le anomalie di cui all’allegato 7 numero 3.1 o altre anomalie organolettiche; in presenza di un sospetto fondato è ordinato un esame delle sostanze estranee e tutta la selvaggina avente la stessa origine è sequestrata sino a quando sono noti i risultati di laboratorio |
-| 7.2 | organi | esame visivo e, se necessario, palpazione |
-| 7.3 | muscolatura | prelievo di campioni per l’esame trichinoscopico su animali delle specie equina e suina, orsi e nutrie |
+|  | linfonodi della spalla (*Lnn. subrhomboidei*) | esame visivo |
+| 4.2 | Controllo esteso delle carni |  |
+| 4.2.1 | linfonodi retrofaringei, sottomascellari e parotidei (*Lnn. retropharyngeales,**mandibulares**et parotidei*) | esame visivo, incisione |
+| 4.2.2 | polmoni destinati all’uso alimentare | palpazione, incisione trasversale dei rami principali dei bronchi nel terzo posteriore dei polmoni |
+|  | linfonodi bronchiali (*Lnn. bifurcationes*, *Lnn. bronchiales*) e linfonodi mediastinici (*Lnn. mediastinales*) | incisione |
+|  | trachea, se i polmoni sono destinati all’uso alimentare | incisione longitudinale della trachea e dei rami principali dei bronchi |
+| 4.2.3 | cuore | incisioni longitudinali del cuore, apertura di entrambi i ventricoli e taglio del setto interventricolare |
+| 4.2.4 | fegato | palpazione, incisione |
+|  | linfonodi periportali (*Lnn. portales*) | incisione |
+|  | linfonodi gastrici e mesenterici <br>(*Lnn. gastrici*, *Lnn. mesenterici craniales et caudales*) | incisione |
+| 4.2.5 | milza | palpazione |
+| 4.2.6 | reni negli animali grigi e bianchi | incisione attraverso l’intero organo |
+| 4.2.7 | regione ombelicale nei puledri | palpazione e, se del caso, incisione |
+| 4.2.8 | articolazioni | palpazione e, se del caso, apertura ed esame del liquido sinoviale |
+| 5 | Animali delle specie ovina e caprina, altro bestiame da macello e selvaggina d’allevamento |  |
+| 5.1 | Controllo delle carni |  |
+| 5.1.1 | testa destinata all’uso alimentare | esame visivo |
+|  | cavità boccale, faringe e lingua | esame visivo |
+|  | linfonodi parotidei (*Lnn. parotidei*) e linfonodi retrofaringei (*Lnn. retropharyngeales*) | esame visivo |
+| 5.1.2 | polmoni | esame visivo, palpazione |
+|  | linfonodi bronchiali <br>(*Lnn. bifurcationes*, *Lnn. eparteriales*) | esame visivo |
+|  | linfonodi mediastinici (*Lnn. mediastinales*) | esame visivo |
+|  | trachea | esame visivo |
+|  | esofago | esame visivo |
+| 5.1.3 | pericardio | apertura, esame visivo |
+|  | cuore | esame visivo |
+| 5.1.4 | diaframma | esame visivo |
+| 5.1.5 | fegato | esame visivo, palpazione, incisione sulla faccia gastrica (*Lobus principalis*) del fegato per l’esame dei dotti biliari |
+|  | linfonodi periportali (*Lnn. portales*) | esame visivo |
+| 5.1.6 | stomaco e intestino | esame visivo |
+|  | mesenterio | esame visivo |
+|  | linfonodi gastrici e mesenterici <br>(*Lnn. gastrici*, *Lnn. mesenterici craniales et caudales*) | esame visivo |
+| 5.1.7 | milza | esame visivo |
+| 5.1.8 | reni | esame visivo |
+| 5.1.9 | pleura | esame visivo |
+|  | peritoneo | esame visivo |
+| 5.1.10 | organi genitali | esame visivo (ad eccezione del pene, se già asportato) |
+| 5.1.11 | mammella destinata all’uso alimentare e linfonodi della mammella negli animali adulti | esame visivo |
+| 5.1.12 | regione ombelicale negli animali giovani | esame visivo |
+| 5.1.13 | carne muscolare, tessuto adiposo e connettivo | esame visivo |
+| 5.1.14 | ossa, articolazioni, guaine tendinee | esame visivo |
+|  | superficie della sezione della colonna vertebrale | esame visivo |
+| 5.2 | Controllo esteso delle carni |  |
+| 5.2.1 | lingua | palpazione |
+| 5.2.2 | polmoni destinati all’uso alimentare | incisione |
+|  | linfonodi bronchiali <br>(*Lnn. bifurcationes*, *Lnn. eparteriales*) | incisione |
+|  | linfonodi mediastinici (*Lnn. mediastinales*) | incisione |
+|  | trachea | apertura mediante incisione longitudinale della trachea e dei rami principali dei bronchi |
+|  | esofago | incisione |
+| 5.2.3 | cuore | incisione |
+| 5.2.4 | milza | palpazione |
+| 5.2.5 | reni | incisione |
+| 5.2.6 | regione ombelicale negli animali giovani | palpazione e, se del caso, incisione |
+| 5.2.7 | articolazioni | palpazione e, se del caso, incisione ed esame del liquido sinoviale |
+| 6 | Volatili da cortile e conigli domestici |  |
+| 6.1 | Controllo delle carni |  |
+| 6.1.1 | carcassa, visceri e cavità | controllo di un campione rappresentativo di animali di un effettivo della stessa provenienza mediante esame visivo e, se del caso, palpazione o incisione |
+| 6.2 | Controllo esteso delle carni |  |
+| 6.2.1 | se sussiste il sospetto che la carne degli animali potrebbe non essere idonea al consumo | controlli supplementari necessari mediante palpazione o incisione |
+| 6.2.2 | animali interi o loro parti dichiarati non idonei al consumo in seguito al controllo delle carni | controllo approfondito di un campione rappresentativo di animali di un effettivo della stessa provenienza mediante palpazione o incisione |
+| 7 | Ratiti |  |
+| 7.1 | Controllo delle carni |  |
+| 7.1.1 | carcassa | esame visivo e, se del caso, palpazione o incisione |
+| 7.1.2 | visceri e cavità | esame visivo e, se del caso, palpazione o incisione |
+| 7.2 | Controllo esteso delle carni |  |
+| 7.2.1 | se sussiste il sospetto che l’intero animale o sue parti potrebbero non essere idonei al consumo | controllo approfondito specifico e, se del caso, palpazione o incisione |
+| 7.2.2 | animali interi o loro parti dichiarati non idonei al consumo in seguito al controllo delle carni | controllo approfondito dell’animale o di sue parti e, se del caso, palpazione o incisione |
+| 8 | Selvaggina cacciata |  |
+|  | Il controllo si basa sul certificato del cacciatore di cui all’allegato 14 numeri 1 e 2 e, in caso di presentazione incompleta, anche sui dati forniti dalla persona esperta di cui all’allegato 14 numero 3. Lepri e selvaggina da penna sono controllati a campione se non sussistono sospetti particolari. |  |
+| 8.1 | carcassa e cavità | esame visivo per individuare le anomalie di cui all’allegato 7 numero 3.1 o altre anomalie organolettiche; in caso di sospetto fondato che non siano idonee al consumo è ordinato un esame delle sostanze estranee |
+| 8.2 | organi | esame visivo e, se del caso, palpazione e incisione |
+| 8.3 | muscolatura | esame visivo, e, se del caso, palpazione e incisione; se previsto, prelievo di campioni per l’esame trichinoscopico |
+| 8.4 | testa e colonna vertebrale | esame visivo e, se del caso, divisione longitudinale in due metà |
 
 Allegato 7
 
@@ -976,77 +1144,70 @@ Allegato 7
 ### 1.1 Carcassa intera non idonea al consumo
 
 - La carcassa e le sue parti, compreso il sangue, devono essere eliminate come sottoprodotti di origine animale se si costata quanto segue:
-- 1.1.1 epizoozie altamente contagiose (constatazione di tipo clinico o patologico-anatomico):
-- a. afta epizootica;
-- b. stomatite vescicolare;
-- c. malattia vescicolosa dei suini;
-- d. peste bovina;
-- e. peste dei piccoli ruminanti;
-- f. pleuropolmonite contagiosa dei bovini;
-- g. dermatosi nodulare;
-- h. febbre della valle del Rift;
-- i. ...
-- j. vaiolo ovino e caprino;
-- k. peste equina;
-- l. peste suina africana;
-- m. peste suina classica;
-- 1.1.2 altre malattie infettive (constatazione di tipo clinico o patologico anatomico):
-- a. rabbia;
-- b. encefalomieliti equine secondo il titolo terzo capitolo 4 sezione 9*a* dell’ordinanza del 27 giugno 1995[^27] sulle epizoozie;
-- c. morva;
-- d. carbonchio ematico;
-- e. carbonchio sintomatico;
-- f. brucellosi (*Brucella abortus, Brucella melitensis, Brucella suis*) (solo in presenza di agenti patogeni);
-- g. tubercolosi (*Mycobacterium bovis, Mycobacterium caprae*e*Mycobacterium tuberculosis*);
-- h. salmonellosi, se si costata la presenza di agenti patogeni nella muscolatura o negli organi destinati ad uso alimentare (eccetto l’intestino);
-- i. encefalopatie spongiformi trasmissibili;
-- j. scrapie;
-- k. actinobacillosi o actinomicosi generalizzata;
-- l. infiammazione generalizzata dei nodi linfatici;
-- m. tetano;
-- n. erisipela dei suini;
-- o. botulismo;
-- p. listeriosi;
-- q. paratubercolosi;
-- 1.1.3 malattie parassitarie:
-- a. infestazione generalizzata da sarcosporidi;
-- b. infestazione generalizzata da cisticerchi vivi e morti nella muscolatura;
-- c. infestazione da Trichinella (nell’accertamento di agenti patogeni o nell’accertamento sierologico);
-- 1.1.4 altre malattie:
-- a. sintomi clinici o patologico-anatomici di piemia, setticemia, tossiemia, batteromia o viremia;
-- b. tumori;
-- c. ascessi in diverse parti della carcassa;
-- d. ferite gravi in diverse parti della carcassa;
-- e. grave indebolimento (alterazione acquosa del tessuto adiposo nonché del midollo osseo e della muscolatura);
-- 1.1.5 alterazioni estremamente gravi con disturbo del benessere generale a causa di malattie infiammatorie, segnatamente ai seguenti organi:
-- a. polmoni;
-- b. cuore e pericardio;
-- c. pleura e peritoneo;
-- d. stomaco;
-- e. intestino;
-- f. reni;
-- g. ovaie;
-- h. mammelle;
-- i. ombelico;
-- j. più di un’articolazione;
-- k. peritenonio;
-- l. tessuto connettivo (flemmoni);
-- 1.1.6 carenze in relazione allo stordimento e alla macellazione:
-- a. animali morti;
-- b. animali in agonia;
-- c. animali nati morti o abortiti;
-- d. animali non sottoposti al controllo del bestiame da macello;
-- e. animali le cui parti non sono state sottoposte tutte al controllo delle carni;
-- f. animali macellati prima di aver raggiunto l’età di sette giorni;
-- g. carcasse con materiale a rischio specificato di encefalopatie spongiformi trasmissibili (se non è asportato su istruzione del veterinario ufficiale e ad eccezione della colonna vertebrale);
-- h. animali non dissanguati o dissanguati in modo insufficiente;
-- i. carcasse che presentano forti insudiciamenti fecali o scottature eccessive o che contengono corpi estranei;
+- 1.1.1 un’epizoozia altamente contagiosa (constatazione di tipo clinico o patologico-anatomico) secondo l’articolo 2 OFE;
+- 1.1.2
+  altre malattie infettive (constatazione di tipo clinico o patologico anatomico):
+  - a. rabbia,
+  - b. encefalomieliti equine secondo il titolo terzo capitolo 4 sezione 9a dell’ordinanza del 27 giugno 1995[^32] sulle epizoozie,
+  - c. morva,
+  - d. carbonchio ematico,
+  - e. carbonchio sintomatico,
+  - f. brucellosi (Brucella abortus, Brucella melitensis, Brucella suis) (solo in presenza di agenti patogeni),
+  - g. tubercolosi (Mycobacterium bovis, Mycobacterium caprae e Mycobacterium tuberculosis),
+  - h. salmonellosi, se si costata la presenza di agenti patogeni nella muscolatura o negli organi destinati ad uso alimentare (eccetto l’intestino),
+  - i. encefalopatie spongiformi trasmissibili,
+  - j. scrapie,
+  - k. actinobacillosi o actinomicosi generalizzata,
+  - l. infiammazione generalizzata dei nodi linfatici,
+  - m. tetano,
+  - n. erisipela dei suini,
+  - o. botulismo,
+  - p. listeriosi,
+  - q. paratubercolosi;
+- 1.1.3
+  malattie parassitarie:
+  - a. infestazione generalizzata da sarcosporidi,
+  - b. infestazione generalizzata da cisticerchi vivi e morti nella muscolatura,
+  - c. infestazione da Trichinella (nell’accertamento di agenti patogeni o nell’accertamento sierologico);
+- 1.1.4
+  altre malattie:
+  - a. sintomi clinici o patologico-anatomici di piemia, setticemia, tossiemia, batteromia o viremia,
+  - b. tumori in diverse parti del corpo,
+  - c. ascessi in diverse parti della carcassa,
+  - d. ferite gravi in diverse parti della carcassa,
+  - e. grave indebolimento (alterazione acquosa del tessuto adiposo nonché del midollo osseo e della muscolatura);
+- 1.1.5
+  alterazioni estremamente gravi con disturbo del benessere generale a causa di malattie infiammatorie, segnatamente ai seguenti organi:
+  - a. polmoni,
+  - b. cuore e pericardio,
+  - c. pleura e peritoneo,
+  - d. stomaco,
+  - e. intestino,
+  - f. reni,
+  - g. ovaie,
+  - h. mammelle,
+  - i. ombelico,
+  - j. più di un’articolazione,
+  - k. peritenonio,
+  - l. tessuto connettivo (flemmoni);
+- 1.1.6
+  carenze in relazione allo stordimento e alla macellazione:
+  - a. animali morti,
+  - b. animali in agonia,
+  - c. animali nati morti o abortiti,
+  - d. animali non sottoposti al controllo del bestiame da macello,
+  - e. animali le cui parti non sono state sottoposte tutte al controllo delle carni,
+  - f. animali macellati prima di aver raggiunto l’età di sette giorni,
+  - g. carcasse con materiale a rischio specificato di encefalopatie spongiformi trasmissibili (se non è asportato su istruzione del veterinario ufficiale e ad eccezione della colonna vertebrale),
+  - h. animali non dissanguati o dissanguati in modo insufficiente,
+  - i. carcasse che presentano forti insudiciamenti fecali o scottature eccessive o che contengono corpi estranei;
 - 1.1.7 carne che presenta chiare alterazioni per quanto riguarda il colore, l’odore, in particolare un intenso odore sessuale, la consistenza, il sapore, l’aspetto (alterazioni fisiopatologiche);
-- 1.1.8 sostanze estranee e trattamenti:
-- a. superamento di un valore limite;
-- b. avvelenamento acuto;
-- c. individuazione di una sostanza vietata;
-- d. carcasse o loro parti, che hanno subito un trattamento fisico o a base di agenti decontaminanti inammissibile.
+- 1.1.8
+  sostanze estranee e trattamenti:
+  - a. superamento di un valore limite,
+  - b. avvelenamento acuto,
+  - c. individuazione di una sostanza vietata,
+  - d. carcasse o loro parti, che hanno subito un trattamento fisico o a base di agenti decontaminanti inammissibile.
 
 ### 1.2 Parti della carcassa non idonee al consumo
 
@@ -1056,116 +1217,126 @@ Allegato 7
 - 1.2.3 mammelle, organi genitali e sangue degli animali che hanno reagito in modo positivo o dubbio al controllo della brucellosi, anche se non è stata constatata alcuna lesione;
 - 1.2.4 fegato e reni di animali originari di regioni in cui è stata constatata la presenza di metalli pesanti;
 - 1.2.5 parti della carcassa oppure organi con alterazioni patologiche;
-- 1.2.6 organi con alterazioni patologiche di origine parassitaria:
-- a. echinococchi e altri cisticerchi;
-- b. fasciola;
-- c. vermi polmonari;
-- d. ectoparassiti;
-- e. ascaridi;
-- 1.2.7 parti della carcassa o organi con le seguenti alterazioni:
-- a. ferite recenti, fratture ossee;
-- b. ematomi;
-- c. infiammazione localizzata dei nodi linfatici;
-- d. lesioni purulente localizzate e ascessi;
-- e. tumori;
-- f. aderenze fibrose del tessuto connettivo;
-- g. alterazioni estese della cotenna;
-- h. insudiciamenti locali o corpi estranei;
-- i. sangue inquinato dal contenuto stomacale o da altre sostanze nonché sangue che, a causa dello stato di salute dell’animale da macello, può costituire un rischio per la salute;
-- j. alterazioni ripugnanti;
-- k. superamento di un valore limite per un determinato organo.
+- 1.2.6
+  organi con alterazioni patologiche di origine parassitaria:
+  - a. echinococchi e altri cisticerchi,
+  - b. fasciola,
+  - c. vermi polmonari,
+  - d. ectoparassiti,
+  - e. ascaridi;
+- 1.2.7
+  parti della carcassa o organi con le seguenti alterazioni:
+  - a. ferite recenti, fratture ossee,
+  - b. ematomi,
+  - c. infiammazione localizzata dei nodi linfatici,
+  - d. lesioni purulente localizzate e ascessi,
+  - e. tumori,
+  - f. aderenze fibrose del tessuto connettivo,
+  - g. alterazioni estese della cotenna,
+  - h. insudiciamenti locali o corpi estranei,
+  - i. sangue inquinato dal contenuto stomacale o da altre sostanze nonché sangue che, a causa dello stato di salute dell’animale da macello, può costituire un rischio per la salute,
+  - j. alterazioni ripugnanti,
+  - k. superamento di un valore limite per un determinato organo;
 - 1.2.8 parte di carne contenente il microchip, qualora quest’ultimo non possa essere asportato.
 
 ### 1.3 Trattamento obbligatorio della carcassa prima di essere utilizzata come derrata alimentare
 
-- 1.3.1 Carcasse colpite da cisticerchi (*Cysticercus bovis e Cysticercus<br>* *cellul**o**sae;*vivi o morti), fatto salvo il numero 1.1.3 lettera b:
+- 1.3.1 Carcasse colpite da cisticerchi (*Cysticercus bovis e Cysticercus cellulosae;*vivi o morti), fatto salvo il numero 1.1.3 lettera b:
 - devono essere immagazzinate durante un giorno ad una temperatura da 0 a 2 °C e in seguito durante 5 giorni ad una temperatura di –20 °C.
 - 1.3.2 Trattamento di congelazione secondo il metodo di congelazione I
-- a. le carni pervenute già congelate devono essere mantenute congelate;
-- b. l’attrezzatura tecnica e l’alimentazione in energia della cella frigorifera devono essere tali da garantire che la temperatura necessaria sia raggiunta molto rapidamente e mantenuta in tutte le parti della cella frigorifera e all’interno delle carni;
-- c. l’imballaggio isolante deve essere rimosso prima della congelazione, salvo il caso in cui le carni siano già alla temperatura richiesta quando sono introdotte nella cella frigorifera, ovvero nel caso in cui l’imballaggio sia tale da non impedire il raggiungimento della temperatura desiderata entro i termini specificati;
-- d. le spedizioni devono essere tenute nella cella frigorifera separate e sotto chiave;
-- e. occorre registrare la data e l’ora di arrivo di ciascuna spedizione destinata alla cella frigorifera;
-- f. la temperatura nel locale di refrigerazione non può superare i<br> –25 °C. Deve essere misurata mediante apparecchi termoelettrici calibrati e costantemente registrata. La temperatura non deve essere misurata direttamente nella corrente di aria fredda. Gli strumenti devono essere tenuti sotto chiave. I grafici della temperatura devono comprendere i dati del registro d’ispezione delle carni all’importazione, nonché la data e l’ora dell’inizio e della fine del processo di congelazione ed essere conservati per un anno;
-- g. le carni con diametro o spessore inferiore a 25 cm devono essere congelate per un periodo minimo di 240 ore consecutive, mentre le carni con diametro o spessore tra 25 cm e 50 cm devono essere congelate per un periodo minimo di 480 ore consecutive. Le carni con diametro o spessore superiore non possono essere sottoposte a questo processo di congelazione. La durata della congelazione è calcolata dal momento in cui nella cella frigorifera si raggiunge la temperatura di cui alla lettera f.
+  - a. le carni pervenute già congelate devono essere mantenute congelate;
+  - b. l’attrezzatura tecnica e l’alimentazione in energia della cella frigorifera devono essere tali da garantire che la temperatura necessaria sia raggiunta molto rapidamente e mantenuta in tutte le parti della cella frigorifera e all’interno delle carni;
+  - c. l’imballaggio isolante deve essere rimosso prima della congelazione, salvo il caso in cui le carni siano già alla temperatura richiesta quando sono introdotte nella cella frigorifera, ovvero nel caso in cui l’imballaggio sia tale da non impedire il raggiungimento della temperatura desiderata entro i termini specificati;
+  - d. le spedizioni devono essere tenute nella cella frigorifera separate e sotto chiave;
+  - e. occorre registrare la data e l’ora di arrivo di ciascuna spedizione destinata alla cella frigorifera;
+  - f. la temperatura nel locale di refrigerazione non può superare i<br> –25 °C. Deve essere misurata mediante apparecchi termoelettrici calibrati e costantemente registrata. La temperatura non deve essere misurata direttamente nella corrente di aria fredda. Gli strumenti devono essere tenuti sotto chiave. I grafici della temperatura devono comprendere i dati del registro d’ispezione delle carni all’importazione, nonché la data e l’ora dell’inizio e della fine del processo di congelazione ed essere conservati per un anno;
+  - g. le carni con diametro o spessore inferiore a 25 cm devono essere congelate per un periodo minimo di 240 ore consecutive, mentre le carni con diametro o spessore tra 25 cm e 50 cm devono essere congelate per un periodo minimo di 480 ore consecutive. Le carni con diametro o spessore superiore non possono essere sottoposte a questo processo di congelazione. La durata della congelazione è calcolata dal momento in cui nella cella frigorifera si raggiunge la temperatura di cui alla lettera f.
 - 1.3.3 Trattamento di congelazione secondo il metodo di congelazione 2
-- Si applicano le disposizioni generali di cui al numero 1.3.2 (metodo 1) lettere a–e e si osservano le seguenti combinazioni durata/temperatura:
-- a.
-  le carni con diametro o spessore inferiore a 15 cm devono essere congelate secondo le seguenti combinazioni durata/temperatura:
-  - – 20 giorni a meno 15 °C,
-  - – 10 giorni a meno 23 °C,
-  - – 6 giorni a meno 29 °C;
-- b.
-  le carni con diametro o spessore tra 15 e 50 cm devono essere congelate secondo le seguenti combinazioni durata/temperatura:
-  - – 30 giorni a meno 15 °C,
-  - – 20 giorni a meno 25 °C,
-  - – 12 giorni a meno 29 °C.
-- La temperatura nella cella frigorifera non deve superare il livello di temperatura d’inattivazione delle larve di Trichinella prescelto. Deve essere misurata mediante apparecchi termoelettrici calibrati e costantemente registrata. La temperatura non deve essere misurata direttamente nella corrente di aria fredda. Gli strumenti devono essere tenuti sotto chiave. I grafici della temperatura devono comprendere i dati del registro d’ispezione delle carni all’importazione, nonché la data e l’ora dell’inizio e della fine del processo di congelazione ed essere conservati per un anno.
-- Nel caso si ricorra a gallerie di congelazione e le procedure di cui ai numeri 1.3.2. e 1.3.3 non siano seguite alla lettera, l’operatore alimentare deve essere in grado di dimostrare alle competenti autorità che il metodo alternativo garantisce l’eliminazione delle Trichinelle dalle carni di suino.
+-
+  Si applicano le disposizioni generali di cui al numero 1.3.2 (metodo 1) lettere a–e e si osservano le seguenti combinazioni durata/temperatura:
+  - a.
+    le carni con diametro o spessore inferiore a 15 cm devono essere congelate secondo le seguenti combinazioni durata/temperatura:
+    - – 20 giorni a una temperatura uguale o inferiore a –15 °C,
+    - – 10 giorni a una temperatura uguale o inferiore a –23 °C,
+    - – 6 giorni a una temperatura uguale o inferiore a –29 °C;
+  - b.
+    le carni con diametro o spessore tra 15 e 50 cm devono essere congelate secondo le seguenti combinazioni durata/temperatura:
+    - – 30 giorni a una temperatura uguale o inferiore a –15 °C,
+    - – 20 giorni a una temperatura uguale o inferiore a –25 °C,
+    - – 12 giorni a una temperatura uguale o inferiore a –29 °C.
+  - La temperatura nella cella frigorifera non deve superare il livello di temperatura d’inattivazione delle larve di Trichinella prescelto. Deve essere misurata mediante apparecchi termoelettrici calibrati e costantemente registrata. La temperatura non deve essere misurata direttamente nella corrente di aria fredda. Gli strumenti devono essere tenuti sotto chiave. I grafici della temperatura devono comprendere i dati del registro d’ispezione delle carni all’importazione, nonché la data e l’ora dell’inizio e della fine del processo di congelazione ed essere conservati per un anno.
+  - Nel caso si ricorra a gallerie di congelazione e le procedure di cui ai numeri 1.3.2. e 1.3.3 non siano seguite alla lettera, l’operatore alimentare deve essere in grado di dimostrare alle competenti autorità che il metodo alternativo garantisce l’eliminazione delle Trichinelle dalle carni di suino.
 - 1.3.4 Trattamento di congelazione secondo il metodo di congelazione 3
-- Il trattamento consiste nella crioessiccazione commerciale o nella congelazione di carni per combinazioni specifiche di durata/temperatura con monitoraggio della temperatura all’interno di ciascun taglio:
-- a.
-  si applicano le disposizioni generali di cui al numero 3.1.2 (metodo 1) lettere a–e e si osservano le seguenti combinazioni durata/temperatura:
-  - – 106 ore a meno 18 °C,
-  - – 82 ore a meno 21 °C,
-  - – 63 ore a meno 23,5 °C,
-  - – 48 ore a meno 26 °C,
-  - – 35 ore a meno 29 °C,
-  - – 22 ore a meno 32 °C,
-  - – 8 ore a meno 35 °C,
-  - – 0,5 ore a meno 37 °C;
-- b. la temperatura deve essere misurata mediante apparecchi termoelettrici calibrati e costantemente registrata. La sonda del termometro va inserita al centro di un pezzo di carne di dimensioni non inferiori al pezzo di carne più spesso da congelare. Il pezzo in questione deve essere collocato nel punto meno favorevole della cella frigorifera, ossia né a prossimità immediata dell’impianto di raffreddamento, né direttamente nella corrente di aria fredda. Gli strumenti devono essere tenuti sotto chiave. I grafici della temperatura devono comprendere i dati del registro d’ispezione delle carni all’importazione, nonché la data e l’ora dell’inizio e della fine del processo di congelazione ed essere conservati per un anno.
+- Il trattamento consiste nella crioessiccazione commerciale o nella congelazione di carni per combinazioni specifiche di durata/temperatura con monitoraggio della temperatura all’interno di ciascun taglio.
+  - a.
+    Si applicano le disposizioni generali di cui al numero 3.1.2 (metodo 1) lettere a–e e si osservano le seguenti combinazioni durata/temperatura:
+    - – 106 ore a una temperatura uguale o inferiore a –18 °C,
+    - – 82 ore a una temperatura uguale o inferiore a –21 °C,
+    - – 63 ore a una temperatura uguale o inferiore a –23,5 °C,
+    - – 48 ore a una temperatura uguale o inferiore a –26 °C,
+    - – 35 ore a una temperatura uguale o inferiore a –29 °C,
+    - – 22 ore a una temperatura uguale o inferiore a –32 °C,
+    - – 8 ore a una temperatura uguale o inferiore a –35 °C,
+    - – 0,5 ore a una temperatura uguale o inferiore a –37 °C;
+  - b. la temperatura deve essere misurata mediante apparecchi termoelettrici calibrati e costantemente registrata. La sonda del termometro va inserita al centro di un pezzo di carne di dimensioni non inferiori al pezzo di carne più spesso da congelare. Il pezzo in questione deve essere collocato nel punto meno favorevole della cella frigorifera, ossia né a prossimità immediata dell’impianto di raffreddamento, né direttamente nella corrente di aria fredda. Gli strumenti devono essere tenuti sotto chiave. I grafici della temperatura devono comprendere i dati del registro d’ispezione delle carni all’importazione, nonché la data e l’ora dell’inizio e della fine del processo di congelazione ed essere conservati per un anno.
 
-## 2 Conigli domestici, volatili da cortile e ratiti
+## 2 Volatili da cortile, conigli domestici e ratiti
 
 ### 2.1 Carcassa intera non idonea al consumo
 
 - La carcassa e le sue parti, compreso il sangue, devono essere eliminate come sottoprodotti di origine animale se si constata quanto segue:
-- 2.1.1 epizoozie:
-- a. mixomatosi;
-- b. peste aviaria;
-- c. malattia di Newcastle;
-- d. salmonellosi;
+- 2.1.1
+  epizoozie:
+  - a. mixomatosi,
+  - b. peste aviaria,
+  - c. malattia di Newcastle,
+  - d. salmonellosi;
 - 2.1.2 malattie infettive generalizzate e focolai cronici causati da microrganismi (inclusi funghi), i cui agenti patogeni possono causare malattie nell’uomo;
 - 2.1.3 parassitosi importante a livello di sottocute o di muscolatura e parassitosi sistemica;
-- 2.1.4 altre malattie generali:
-- a. tumori multipli;
-- b. lesioni importanti;
-- c. ecchimosi multiple;
-- d. ascite;
-- e. cachessia;
+- 2.1.4
+  altre malattie generali:
+  - a. tumori multipli,
+  - b. lesioni importanti,
+  - c. ecchimosi multiple,
+  - d. ascite,
+  - e. cachessia;
 - 2.1.5 carne che presenta chiare alterazioni per quanto riguarda il colore, l’odore, la consistenza, il sapore, l’aspetto;
-- 2.1.6 carenze in relazione all’uccisione e alla macellazione:
-- a. animali morti;
-- b. animali che non sono stati sottoposti al controllo del bestiame da macello;
-- c. animali le cui parti di carcassa non sono state sottoposte tutte al controllo delle carni;
-- d. animali non dissanguati o dissanguati in modo insufficiente;
-- e. carcasse insudiciate o scottate;
-- 2.1.7 sostanze estranee e trattamenti;
-- a. superamento di un valore limite;
-- b. avvelenamento acuto;
-- c. individuazione di una sostanza vietata;
-- d. carcasse o parti di esse che hanno subíto un trattamento fisico inammissibile.
-- 2.2 Parti della carcassa non idonee al consumo
+- 2.1.6
+  carenze in relazione all’uccisione e alla macellazione:
+  - a. animali morti,
+  - b. animali che non sono stati sottoposti al controllo del bestiame da macello,
+  - c. animali le cui parti di carcassa non sono state sottoposte tutte al controllo delle carni,
+  - d. animali non dissanguati o dissanguati in modo insufficiente,
+  - e. carcasse insudiciate o scottate;
+- 2.1.7
+  sostanze estranee e trattamenti:
+  - a. superamento di un valore limite,
+  - b. avvelenamento acuto,
+  - c. individuazione di una sostanza vietata,
+  - d. carcasse o parti di esse che hanno subíto un trattamento fisico inammissibile.
+
+### 2.2 Parti della carcassa non idonee al consumo
+
 - Se non vi sono contestazioni secondo il numero 2.1 e se vengono constatate lesioni o contaminazioni localizzate che non pregiudicano l’utilizzabilità della carne rimanente, solo le parti in causa devono essere eliminate come sottoprodotti di origine animale.
 
 ## 3 Selvaggina cacciata
 
 ### 3.1 Carcassa intera non idonea al consumo
 
-- La carcassa e le sue parti, compreso il sangue, devono essere eliminate come sottoprodotti di origine animale se si constata quanto segue:
+- La carcassa e le parti degli animali, compreso il sangue, devono essere eliminate come sottoprodotti di origine animale se si constata quanto segue:
 - 3.1.1 tumori o ascessi che si presentino numerosi o sparsi in organi interni o nella muscolatura;
-- 3.1.2 artrite, orchite, alterazione patologica del fegato o della milza, infiammazione dell’intestino o della regione ombelicale;
+- 3.1.2 alterazioni acute in più di un’articolazione (poliartrite);
 - 3.1.3 presenza di corpi estranei non dovuti al processo della caccia, nelle cavità, in particolare nello stomaco e nell’intestino, o nell’urina, con alterazioni del colore della pleura o del peritoneo;
 - 3.1.4 parassitosi importante a livello di sottocute o di muscolatura e parassitosi sistemica;
 - 3.1.4*a* infestazione da Trichinella (nell’accertamento di agenti patogeni o nell’accertamento sierologico);
 - 3.1.5 formazione di gas in notevole quantità nel tubo gastroenterico con alterazione del colore degli organi interni;
-- 3.1.6 notevoli alterazioni del colore, della consistenza o dell’odore della muscolatura o degli organi;
+- 3.1.6 notevoli alterazioni del colore, della consistenza, dell’odore o dell’aspetto della muscolatura o degli organi;
 - 3.1.7 vecchie fratture aperte;
-- 3.1.8 cachessia e/o edema generalizzato o localizzato;
+- 3.1.8 cachessia e/o edema generalizzato;
 - 3.1.9 conglutinazioni o concrescenze recenti di organi con la pleura o il peritoneo;
 - 3.1.10 altre alterazioni notevoli ed evidenti, come ad esempio putrefazione;
-- 3.1.11 indizi che l’animale è morto per motivi diversi dalla caccia.
+- 3.1.11 indizi che l’animale è morto per motivi diversi dalla caccia;
+- 3.1.12 alterazioni patologiche vistose della muscolatura o degli organi di rilevanza sistemica.
 
 ### 3.2 Parti della carcassa non idonee al consumo
 
@@ -1173,11 +1344,11 @@ Allegato 7
 
 Allegato 8
 
-(art. 8 cpv. 1 lett. b)
+(art 8 cpv. 1 lett. d)
 
 # Certificato di idoneità al consumo
 
-Veterinario ufficiale
+Organo di esecuzione ufficiale
 
 Macello
 
@@ -1189,10 +1360,13 @@ Numero di carcasse
 
 Peso
 
-Il sottoscritto veterinario ufficiale dichiara che le carcasse sopraindicate sono idonee al consumo.
+Con la sua firma, l’organo di esecuzione ufficiale dichiara che le carcasse sopraindicate sono idonee al consumo.
 
-| Rilasciato a | il | Firma |
-|---|---|---|
+Rilasciato a
+
+il
+
+Firma
 
 Riproduzione del bollo di idoneità al consumo
 
@@ -1219,7 +1393,7 @@ Il bollo di idoneità al consumo deve presentarsi come segue:
   - a. altezza delle lettere: almeno 0,8 cm
   - b. altezza delle cifre: almeno 1 cm
 
-Il bollo di idoneità al consumo per la carne di suini non sottoposti ad esame trichinoscopico e provenienti da aziende di cui all’articolo 31 capoverso 4 dell’ordinanza del 23 novembre 2005[^28] concernente la macellazione e il controllo delle carni è ovale, ha una larghezza di 4,5 cm, un’altezza di 2,7 cm e riporta il numero di controllo del macello. Il bollo per il controllo delle carni di cui all’allegato 5 dell’ordinanza del 3 marzo 1995[^29] sul controllo delle carni resta valido.
+Il bollo di idoneità al consumo per la carne di suini non sottoposti ad esame trichinoscopico e provenienti da aziende di cui all’articolo 31 capoverso 4 dell’ordinanza del 23 novembre 2005[^33] concernente la macellazione e il controllo delle carni è ovale, ha una larghezza di 4,5 cm, un’altezza di 2,7 cm e riporta il numero di controllo del macello. Il bollo per il controllo delle carni di cui all’allegato 5 dell’ordinanza del 3 marzo 1995[^34] sul controllo delle carni resta valido.
 
 Allegato 10
 
@@ -1249,7 +1423,7 @@ recto
 | Carcasse/parti sequestrate |  | sì | no |  |
 | Luogo, data, ora: |  |  |  |  |
 | I campioni sono stati prelevati in presenza del sottoscritto, che conferma l’esattezza dei dati riguardanti il prelevamento: Per la direzione del macello: |  |  |  |  |
-| Il veterinario ufficiale: |  |  |  |  |
+| L’organo di esecuzione ufficiale: |  |  |  |  |
 | Altre osservazioni e indicazioni: vedi retro | sì | no |  |  |
 
 | Indicazione dei rimedi giuridici, vedi retro | *Analisi microbiologica delle carni |
@@ -1281,7 +1455,7 @@ recto
 |  | Eliminazione come sottoprodotto di origine animale | <br>◻ | <br>◻ |
 |  | Altro | ◻ | ◻ |
 | **Motivazione**(vedi retro) |  |  |  |
-| Conferma di ricevuta: Per il macello: Luogo, data, ora: | Il veterinario ufficiale: Luogo, data, ora: |  |  |
+| Conferma di ricevuta: Per il macello: Luogo, data, ora: | L’organo di esecuzione ufficiale: Luogo, data, ora: |  |  |
 | Notifica all’autorità cantonale | sì | no |  |
 | Altre osservazioni e indicazioni: vedi retro | sì | no |  |
 
@@ -1311,7 +1485,7 @@ Comune:
 |---|---|---|---|---|---|---|
 | Autorizzazione d’esercizio |  |  | Revisioni |  |  |  |
 
-|  | manzo | pecora | capra | suino | cavallo | volatili | altri |
+|  | manzo | pecora | capra | suino | animale delle specie equina | volatile da cortile | altri |
 |---|---|---|---|---|---|---|---|
 | stordimento* |  |  |  |  |  |  |  |
 | frequenza** |  |  |  |  |  |  |  |
@@ -1325,7 +1499,7 @@ Comune:
 | Area, recinto | Sì | No |  |  |  |
 | Pulizia e disinfezione | Veicoli per il trasporto di animali | Sì | No |  |  |
 |  | Veicoli per il trasporto delle carni | Sì | No |  |  |
-| Rampe per animali/Stalle | Sì | No |  |  |  |
+| Rampe per animali / Stalle | Sì | No |  |  |  |
 | Locale di macellazione | Sì | No |  |  |  |
 | Frequenza di macellazione | Sì | No |  |  |  |
 | Impianti di stordimento | Sì | No |  |  |  |
@@ -1418,11 +1592,11 @@ Nome e indirizzo dellʼesperto
 
 Il sottoscritto dichiara che:
 
-- A. [F0A3] la carcassa e i visceri non presentano caratteristiche indicanti che la carne può presentare un rischio per la salute umana;
+- A. ◻ la carcassa e i visceri non presentano caratteristiche indicanti che la carne può presentare un rischio per la salute umana;
 
 oppure
 
-- B. [F0A3] la carcassa presenta le seguenti alterazioni e deve dunque essere sottoposta al controllo ufficiale delle carni prima di essere eventualmente venduta quale derrata alimentare.
+- B. ◻ la carcassa presenta le seguenti alterazioni e deve dunque essere sottoposta al controllo ufficiale delle carni prima di essere eventualmente venduta quale derrata alimentare.
 
 | Rilasciato a | il | Firma |
 |---|---|---|
@@ -1430,29 +1604,34 @@ oppure
 [^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
 [^2]: RS 817.190
 [^3]: RS 916.401
-[^4]: Nuovo testo giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1637).
-[^5]: Nuovo testo giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1637).
+[^4]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 1).
+[^5]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 1).
 [^6]: Abrogata dal n. I dell’O del DFI del 16 dic. 2016, con effetto dal 1° mag. 2017 (RU 2017 1637).
 [^7]: Nuova espr. giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1637). Di detta mod. è stato tenuto conto in tutti gli art. menzionati nella RU.
-[^8]: Abrogato dal n. II 3 dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007 (RU 2007 2711).
-[^9]: Nuova espr. giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1637).
-[^10]: Nuova espr. giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1637).
-[^11]: Nuova espr. giusta l’all. 2 n. 3 dell’O del 24 gen. 2007 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico, in vigore dal 1° apr. 2007 (RU 2007 561). Di detta mod. é tenuto conto in tutto il presente testo.
-[^12]: Introdotto dal n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1637).
-[^13]: Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4811).
-[^14]: Nuovo testo giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1637).
-[^15]: Nuovo testo giusta il n. I dell’O del DFI del 29 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5173).
-[^16]: [RU 2005 6191. RU 2007 2977 art. 7]. Vedi ora l’O del 22 giu. 2007 (RS 817.022.31).
-[^17]: Nuova espr. giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1637).
-[^18]: Nuovo testo giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1637).
-[^19]: [RU 1995 1703]
-[^20]: [RU 1995 1703]
-[^21]: RS 916.441.22
-[^22]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^23]: Nuova espr. giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1637).
-[^24]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^25]: Nuova espressione giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1637). Di detta mod. è stato tenuto conto in tutto il testo.
-[^26]: Nuova espr. giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1637).
-[^27]: RS 916.401
-[^28]: RS 817.190
+[^8]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 1).
+[^9]: Abrogato dal n. II 3 dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007 (RU 2007 2711).
+[^10]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 1).
+[^11]: Nuova espressione giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1637).
+[^12]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 1).
+[^13]: Nuova espressione giusta l’all. 2 n. 3 dell’O del 24 gen. 2007 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico, in vigore dal 1° apr. 2007 (RU 2007 561). Di detta mod. é tenuto conto in tutto il presente testo.
+[^14]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 1).
+[^15]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 1).
+[^16]: Introdotto dal n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1637).
+[^17]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 1).
+[^18]: Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4811).
+[^19]: Nuovo testo giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1637).
+[^20]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 1).
+[^21]: [RU 2005 6191. RU 2007 2977 art. 7]. Vedi ora l’O del 24 nov. 2013 (RS 817.022.31).
+[^22]: Nuova espr. giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1637).
+[^23]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 1).
+[^24]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 1).
+[^25]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 1).
+[^26]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 1).
+[^27]: [RU 1995 1703]
+[^28]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 1).
 [^29]: [RU 1995 1703]
+[^30]: RS 916.441.22
+[^31]: RS 916.441.22
+[^32]: RS 916.401
+[^33]: RS 817.190
+[^34]: [RU 1995 1703]
