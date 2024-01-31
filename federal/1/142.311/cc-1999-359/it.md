@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordinanza 1 dell' 11 agosto 1999 sull'asilo relativa a questioni procedurali (Ordinanza 1 sull'asilo, OAsi 1)"
 short: "OAsi 1"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1999-359-20240101-it-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20240201/it/xml/fedlex-data-admin-ch-eli-cc-1999-359-20240201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza 1<br>sull’asilo relativa a questioni procedurali
 
 (Ordinanza 1 sull’asilo, OAsi 1)
 
-dell’11 agosto 1999 (Stato 1° gennaio 2024)
+dell’11 agosto 1999 (Stato 1° febbraio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -721,33 +721,31 @@ Allegato 2
 
 # Stati d’origine o di provenienza sicuri da persecuzioni
 
-| Albania | Malta |
+| Albania | Macedonia del Nord |
 |---|---|
-| Austria | Moldova (Transnistria esclusa) |
-| Belgio | Mongolia |
-| Benin | Montenegro |
-| Bosnia ed Erzegovina | Norvegia |
-| Bulgaria | Paesi Bassi |
-| Cipro | Polonia |
-| Croazia | Portogallo |
-| Danimarca | Regno Unito |
-| Estonia | Repubblica Ceca |
-| Finlandia | Romania |
-| Francia | Senegal |
-| Georgia | Serbia |
-| Germania | Slovacchia |
-| Ghana | Slovenia |
-| Grecia | Spagna |
-| India | Svezia |
-| Irlanda | Ungheria |
-| Islanda |  |
-| Italia |  |
+| Austria | Malta |
+| Belgio | Moldova (Transnistria esclusa) |
+| Bosnia ed Erzegovina | Mongolia |
+| Bulgaria | Montenegro |
+| Cipro | Norvegia |
+| Croazia | Paesi Bassi |
+| Danimarca | Polonia |
+| Estonia | Portogallo |
+| Finlandia | Regno Unito |
+| Francia | Repubblica Ceca |
+| Georgia | Romania |
+| Germania | Senegal |
+| Ghana | Serbia |
+| Grecia | Slovacchia |
+| India | Slovenia |
+| Irlanda | Spagna |
+| Islanda | Svezia |
+| Italia | Ungheria |
 | Kosovo |  |
 | Lettonia |  |
 | Liechtenstein |  |
 | Lituania |  |
 | Lussemburgo |  |
-| Macedonia del Nord |  |
 
 Allegato 3
 
