@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "122.11"
-title: "Gesetz über Niederlassung und Aufenthalt der Schweizer"
+title: "Gesetz über Niederlassung und Aufenthalt der Schweizerinnen und Schweizer"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/129601/de"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/253348/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23060"
 format: "pdf"
 ---
@@ -14,206 +14,196 @@ format: "pdf"
 122.11
 
 Gesetz
-über Niederlassung und Aufenthalt der Schweizer (GNA)
-vom 12.09.1985 (Stand 01.01.2013)
+über Niederlassung und Aufenthalt der Schweizerinnen und Schweizer *
+(NAG)
+vom 12.09.1985 (Stand 01.02.2024)
 
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 45 der Bundesverfassung 1) und Artikel 80 der Staatsverfassung2),
+gestützt auf Artikel 45 der Bundesverfassung1) und Artikel 80 der Staatsverfassung2),
 auf Antrag des Regierungsrates,
 beschliesst:
-Art. 1
-Anmeldung
+Art. 1 Anmeldung
 1
-Schweizer und Schweizerinnen, die in eine Gemeinde einziehen, haben sich
-innerhalb von 14 Tagen bei der Gemeindepolizeibehörde (Einwohnerkontrolle)
-persönlich anzumelden.3)
-2
+Schweizerinnen und Schweizer, die in eine Gemeinde einziehen, haben sich
+innert 14 Tagen bei der Einwohnerkontrolle anzumelden. *
+1a
 
-Für die rechtzeitige Anmeldung der Minderjährigen und Bevormundeten sind
-deren gesetzliche Vertreter mitverantwortlich.
-Art. 2
-Ausnahmen
-1
-Von der Anmeldung ist befreit,
+Die Anmeldung erfolgt *
+
 a
-
-wer sich nur vorübergehend und nicht länger als drei Monate ausserhalb
-seines Wohnsitzes aufhalten will,
 b
-wer in einem Heim oder in einer Anstalt untergebracht ist.
+
+digital über die vom Regierungsrat bestimmte Plattform oder
+persönlich bei der Einwohnerkontrolle.
+1b
+Die digitale Anmeldung setzt die gleichzeitige digitale Abmeldung in der
+Wegzugsgemeinde voraus. *
 2
-Die Vorschriften über die Gästekontrolle bleiben vorbehalten.
-Art. 3
-Niederlassung (polizeilicher Wohnsitz)
+
+Für die rechtzeitige Anmeldung von Minderjährigen, von Personen unter umfassender Beistandschaft und von Personen, deren Handlungsfähigkeit in Bezug auf Absatz 1 aufgrund einer errichteten Beistandschaft eingeschränkt worden ist, ist deren gesetzliche Vertretung verantwortlich. *
+Art. 2 Ausnahmen
 1
-Wer in eine Gemeinde einzieht, in der er dauernd zu bleiben beabsichtigt oder
-wo sich der Mittelpunkt seiner Lebensbeziehungen befindet, hat sich zur Niederlassung anzumelden.
+Von der Anmeldung ist befreit, *
+a * wer sich nur vorübergehend und nicht länger als drei Monate ausserhalb
+seines Wohnsitzes aufhalten will,
+b * wer in einem Heim oder in einer Anstalt untergebracht ist.
+2
+…*
 
 1)
 
 SR 101
 Aufgehoben durch Verfassung des Kantons Bern vom 6.6.1993; BSG 101.1
-Die Anwendung dieses Absatzes wird bezüglich der persönlichen Anmeldung gemäss Artikel 5
-der Versuchsverordnung vom 21. November 2018 zum elektronischen Umzug (eUmzug VV;
-BSG 122.162) (BAG 18-099) für die gemäss Artikel 4 eUmzug VV an den jeweiligen Versuchsphasen beteiligten Gemeinden ausgesetzt.
 * Änderungstabellen am Schluss des Erlasses
 1986 d 30 | f 34
 2)
-3)
 
 122.11
 
 2
 
-2
-
-Niedergelassene haben ausserhalb ihrer Heimatgemeinde den Heimatschein
-zu hinterlegen und erhalten einen Niederlassungsausweis.
-Art. 4
-Aufenthalt
+Art. 3 Niederlassung (polizeilicher Wohnsitz)
 1
-Wer für länger als drei Monate in die Gemeinde einzieht, ohne die Voraussetzungen der Niederlassung (Art. 3) zu erfüllen, meldet sich zum Aufenthalt an.
+Wer in eine Gemeinde einzieht, in der er dauernd zu bleiben beabsichtigt
+oder wo sich der Mittelpunkt seiner Lebensbeziehungen befindet, hat sich zur
+Niederlassung anzumelden.
 2
 
-Aufenthalter haben einen Heimatausweis zu hinterlegen und erhalten einen
-Aufenthaltsausweis.
-Art. 5 *
-Niederlassung und Aufenthalt minderjähriger Kinder *
+Niedergelassene können bei der Einwohnerkontrolle gegen Gebühr eine
+Wohnsitzbestätigung verlangen. *
+Art. 4 Aufenthalt
 1
-Minderjährige Kinder, die im gemeinsamen Haushalt ihrer miteinander verheirateten Eltern leben, werden mit ihren vollständigen Personalien im Ausweis
-des Vaters oder der Mutter aufgeführt, sofern ihnen kein eigener Ausweis abgegeben wird. *
+Wer für länger als drei Monate in die Gemeinde einzieht, ohne die Voraussetzungen der Niederlassung (Art. 3) zu erfüllen, meldet sich zum Aufenthalt an. *
+1a
+
+Die Anmeldung erfolgt bei der Einwohnerkontrolle persönlich oder schriftlich. *
+1b
+
+Der Regierungsrat kann die digitale Anmeldung durch Verordnung zulassen,
+sobald die Plattform dies ermöglicht. *
 2
 
-Minderjährige Kinder, deren Eltern nicht miteinander verheiratet sind oder die
-nicht im gemeinsamen Haushalt ihrer Eltern leben, erhalten einen eigenen Ausweis. *
+Aufenthalt kann nur begründen, wer in der Schweiz niedergelassen ist. *
+
+3
+
+Der Aufenthalt ist in der Einwohnerkontrolle als befristet zu führen, wobei *
+
+a
+b
+
+die Frist in der Regel nach der Aufenthaltsdauer und der in der Meldung
+der Niederlassungsgemeinde angegebenen Gültigkeitsdauer bemessen
+wird,
+Fristverlängerungen möglich sind.
+
+Art. 5 * … *
 Art. 6
-Ausstellung der Ausweise
 1
-Die Niederlassungs- und Aufenthaltsausweise werden von der Einwohnerkontrolle ausgestellt.
+…*
+
+Zustimmung der gesetzlichen Vertretung *
+
 2
 
-Personen, die nicht selber über Aufenthalt und Niederlassung bestimmen
-können, werden nur mit Zustimmung des gesetzlichen Vertreters oder der Behörde im Einwohnerregister eingetragen. Der Einwohnerregisterführer löscht
-Eintragungen, die ohne die erforderlichen Zustimmungen erfolgt sind, von
-Amtes wegen.
-Art. 7
-Gültigkeitsdauer
-1
-Der Niederlassungsausweis ist unbefristet gültig.
-2
+Personen, die nicht selber über Niederlassung und Aufenthalt bestimmen
+können, werden nur mit Zustimmung der gesetzlichen Vertretung im
+Einwohnerregister eingetragen. *
+3
 
-Der Aufenthaltsausweis wird befristet. Die Frist wird in der Regel nach der
-Aufenthaltsdauer und der Gültigkeit der hinterlegten Ausweisschrift bemessen.
-Fristverlängerungen sind möglich.
+Die Einwohnerkontrolle löscht Eintragungen von Amtes wegen, die ohne die
+erforderliche Zustimmung erfolgt sind. *
+Art. 7 Identifikation *
+1
+Bei der digitalen Umzugsmeldung erfolgt die Identifikation gemäss der Gesetzgebung über die digitale Verwaltung. *
 
 3
 
 122.11
 
-Art. 8
-Auskunftspflicht
-1
-Die Meldepflichtigen haben die zur Erfüllung der gesetzlichen Aufgaben nötigen Angaben über die Person des Zugezogenen zu machen. Insbesondere
-sind ausreichende Bescheinigungen über den Zivilstand und den Familienbestand vorzulegen.1)
 2
 
-Wer Unterkunft gewährt oder eine Wohnung vermietet, hat der Einwohnerkontrolle über Zu- und Weggezogene oder Mieter Auskunft zu erteilen. Arbeitgeber
-haben über die Namen der Arbeitnehmer Auskunft zu geben. *
+Bei der persönlichen Anmeldung prüft die Einwohnerkontrolle die Identität von
+Personen *
+a * aufgrund des Passes oder der Identitätskarte,
+b * auf andere geeignete Weise, wenn ein entsprechender Ausweis fehlt.
+Art. 7a * Meldungen von Kollektivhaushalten
+1
+Der Regierungsrat regelt die Meldungen zu statistischen Zwecken von
+Kollektivhaushalten gemäss Artikel 2 Buchstabe abis der eidgenössischen Registerharmonisierungsverordnung vom 21. November 2007 (RHV) 3) durch Verordnung.
+Art. 8 Auskunftspflicht
+1
+Die Meldepflichtigen haben die zur Erfüllung der gesetzlichen Aufgaben nötigen Angaben über die Person der oder des Zugezogenen zu machen. *
+2
+
+Wer Unterkunft gewährt oder eine Wohnung vermietet, hat der Einwohnerkontrolle über Zu- und Weggezogene oder Mieterinnen und Mieter Auskunft zu
+erteilen. Arbeitgeberinnen und Arbeitgeber haben über die Namen der Arbeitnehmerinnen und Arbeitnehmer Auskunft zu geben. *
 3
 
 Industrielle Werke haben über die Daten Auskunft zu erteilen, die zur Bestimmung und Nachführung des Wohnungsidentifikators einer Person nach dem
-eidgenössischen Gebäude- und Wohnungsregister gemäss der eidgenössischen Verordnung vom 31. Mai 2000 über das eidgenössische Gebäude- und
-Wohnungsregister (GWR-VO)2) erforderlich sind. Die Ausführungsbestimmungen können vorsehen, dass die Auskunft über ein elektronisches Melde- oder
-Abrufverfahren erteilt wird. *
+eidgenössischen Gebäude- und Wohnungsregister gemäss der eidgenössischen Verordnung vom 9. Juni 2017 über das eidgenössische Gebäude- und
+Wohnungsregister (VGWR)4) erforderlich sind. Der Regierungsrat kann durch
+Verordnung vorsehen, dass die Gemeinden die periodische Meldung verlangen
+und die Form der Übermittlung bestimmen können. *
 4
 
 Die Auskünfte werden unentgeltlich erteilt. *
 
 5
 
-Der zur Auskunft Verpflichtete kann zum Nachweis seiner Angaben angehalten werden. Aufenthalter haben auf Verlangen nachzuweisen, dass sie die Voraussetzungen zur Niederlassung (Art. 3) in einer anderen Gemeinde erfüllen. 3)
-Art. 9
-Meldung von Änderungen
-1
-Niedergelassene und Aufenthalter haben der Einwohnerkontrolle innert 14 Tagen zu melden:
-a
-b
+Die oder der zur Auskunft Verpflichtete kann zum Nachweis ihrer oder seiner
+Angaben angehalten werden. Aufenthalterinnen und Aufenthalter haben auf
+Verlangen nachzuweisen, dass sie die Voraussetzungen zur Niederlassung
+(Art. 3) in einer anderen Gemeinde erfüllen. *
 
-Wohnungswechsel innerhalb der Gemeinde;
-im Ausland eingetretene Änderungen ihres Zivilstandes.
-2
-Nach einer Änderung des Namens, des Zivilstandes oder des Bürgerrechts
-sind innert 60 Tagen neue Ausweisschriften zu hinterlegen.
-Art. 10
-Wegzug
-1
-Wer von einer Gemeinde wegzieht, hat sich spätestens am Tage des Wegzugs abzumelden und den neuen Wohnort anzugeben. Die Gemeinde kann die
-persönliche Abmeldung vorschreiben.4) *
-1)
-
-2)
 3)
 4)
 
-Die Anwendung dieses Absatzes wird bezüglich der Identifikationsanforderungen gemäss Artikel
-5 eUmzug VV (BAG 18-099) für die gemäss Artikel 4 eUmzug VV an den jeweiligen Versuchsphasen beteiligten Gemeinden ausgesetzt.
+SR 431.021
 SR 431.841
-Entspricht dem bisherigen Absatz 3
-Die Anwendung dieses Absatzes wird bezüglich der Möglichkeit des Vorschreibens der persönli-
 
 122.11
 
 4
 
+Art. 9 Meldung von Änderungen
+1
+Niedergelassene sowie Aufenthalterinnen und Aufenthalter haben der
+Einwohnerkontrolle Wohnungswechsel innerhalb der Gemeinde innert 14 Tagen zu melden. *
 2
 
-Die hinterlegten Ausweisschriften werden gegen Rückgabe des Niederlassungs- oder Aufenthaltsausweises herausgegeben, wenn nicht eine Person
-oder Behörde, die nach Gesetz über den Aufenthalt zu bestimmen hat, sich der
-Herausgabe widersetzt.1)
-Art. 11
-Register
+Die Niederlassungsgemeinde meldet der Aufenthaltsgemeinde eine Änderung
+des Namens, des Zivilstands oder des Bürgerrechts. *
+Art. 10 Wegzug
 1
-Die Gemeinden führen ein Register der Niedergelassenen und Aufenthalter
-(Einwohnerregister).
-Art. 12
-Bekanntgabe von Personendaten
+Wer von einer Gemeinde wegzieht, hat sich spätestens am Tage des Wegzugs abzumelden und die neue Wohnadresse anzugeben. *
+2
+
+Erfolgt die Meldung des Wegzugs nicht digital, erstattet die Wegzugsgemeinde der Zuzugsgemeinde eine Meldung über den bevorstehenden Zuzug. *
+Art. 11 Register
+1
+Die Gemeinden führen ein Register der Niedergelassenen sowie der Aufenthalterinnen und Aufenthalter (Einwohnerregister). *
+Art. 12 Bekanntgabe von Personendaten
 1
 Die Herausgabe von Personendaten durch die Einwohnerkontrolle richtet sich
-nach den Vorschriften über den Datenschutz.
+nach den Vorschriften über den Datenschutz. *
 2
 
 Besondere gesetzliche Vorschriften bezüglich Auskunftspflicht bleiben vorbehalten.
-Art. 13
-Polizeiliche Vorführung
+Art. 13 Polizeiliche Vorführung
 1
-Wer der gesetzlichen Meldepflicht trotz Mahnung nicht nachkommt, kann polizeilich vorgeführt werden.
-Art. 14
-Ersatzvornahme
-1
-Wird die benötigte Ausweisschrift trotz Mahnung nicht hinterlegt, kann sie
-vom Gemeinderat oder von der nach Gemeindereglement zuständigen Amtsstelle durch Ersatzvornahme beschafft werden. *
-2
-
-Säumige tragen die Kosten des Verfahrens.
-
-Art. 15 *
-Beschwerde
+Wer der gesetzlichen Meldepflicht trotz Mahnung nicht nachkommt, kann polizeilich vorgeführt werden. *
+Art. 14 * …
+Art. 15 * Beschwerde
 1
 Gegen Verfügungen der Gemeindeorgane kann nach den Bestimmungen des
-Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG 2)) Beschwerde erhoben werden.
-Art. 16
-Strafen
+Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG 5)) Beschwerde erhoben werden.
+Art. 16 Strafen
 1
-Widerhandlungen gegen die Pflicht zur Schriftenhinterlage, die Melde- und
-Auskunftspflicht werden mit Busse bis 500 Franken bestraft.
+Widerhandlungen gegen die Melde- und Auskunftspflicht werden mit Busse
+bis 500 Franken bestraft. *
+5)
 
-1)
-
-2)
-
-chen Abmeldung gemäss Artikel 5 eUmzug VV (BAG 18-099) für die gemäss Artikel 4 eUmzug
-VV an den jeweiligen Versuchsphasen beteiligten Gemeinden ausgesetzt.
-Die Anwendung dieses Absatzes wird gemäss Artikel 5 eUmzug VV (BAG 18-099) für die gemäss Artikel 4 eUmzug VV an den jeweiligen Versuchsphasen beteiligten Gemeinden ausgesetzt.
 BSG 155.21
 
 5
@@ -222,23 +212,37 @@ BSG 155.21
 
 2
 
-Die Bussen werden nach den Bestimmungen des Dekretes über das Busseneröffnungsverfahren in den Gemeinden1) verhängt.
-Art. 17
-Ausführungsbestimmungen
+Die Bussen werden nach den Bestimmungen von Artikel 58 bis 60 des
+Gemeindegesetzes vom 16. März 1998 (GG)6) verhängt. *
+Art. 17 Ausführungsbestimmungen
 1
-Der Regierungsrat erlässt die nötigen Ausführungsbestimmungen, namentlich
-über den Heimatausweis, die Registerführung, die Schriftenhinterlage, das
-Meldewesen, die besonderen Arten von Niederlassung und Aufenthalt und die
-von den Gemeinden zu beziehenden Gebühren.
-Art. 18
-Inkrafttreten
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes nötigen Ausführungsbestimmungen, namentlich *
+a*
+b*
+c*
+d*
+e*
+
+zur digitalen Umzugsmeldung,
+zur Registerführung,
+zum Meldewesen,
+zu den besonderen Arten von Niederlassung und Aufenthalt,
+zu den von den Gemeinden zu beziehenden Gebühren.
+
+Art. 18 Inkrafttreten
 1
 Dieses Gesetz tritt auf einen vom Regierungsrat zu bestimmenden Zeitpunkt
-in Kraft2).
+in Kraft7).
 2
 
 Das Gesetz vom 22. Oktober 1961 und das Dekret vom 20. Februar 1962
 über Niederlassung und Aufenthalt der Schweizer Bürger werden aufgehoben.
+
+T1 Übergangsbestimmung der Änderung vom 05.09.2023 *
+Art. T1-1 *
+Spätester Einführungszeitpunkt der digitalen Umzugsmeldung
+1
+Die Gemeinden führen die Möglichkeit der digitalen Umzugsmeldung spätestens zwei Jahre nach Inkrafttreten dieser Änderung ein.
 
 Bern, 12. September 1985
 
@@ -248,10 +252,10 @@ Der Staatsschreiber: Nuspliger
 
 Vom Bundesrat genehmigt am 28. Mai 1986
 
-1)
-2)
+6)
+7)
 
-Aufgehoben durch Gemeindegesetz vom 16. 3. 1998; BSG 170.11
+BSG 170.11
 1. 7. 1986
 
 122.11
@@ -271,6 +275,37 @@ Beschluss
 01.02.2012
 01.02.2012
 01.02.2012
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
 
 Inkrafttreten
 01.07.1986
@@ -284,6 +319,37 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
 
 Element
 Erlass
@@ -297,6 +363,37 @@ Art. 15
 Art. 5
 Art. 5 Abs. 1
 Art. 5 Abs. 2
+Erlasstitel
+Art. 1 Abs. 1
+Art. 1 Abs. 1a
+Art. 1 Abs. 1b
+Art. 1 Abs. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 1, a
+Art. 2 Abs. 1, b
+Art. 2 Abs. 2
+Art. 3 Abs. 2
+Art. 4 Abs. 1
+Art. 4 Abs. 1a
+Art. 4 Abs. 1b
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 5
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 2, a
+Art. 7 Abs. 2, b
+Art. 7a
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 8 Abs. 5
+Art. 9 Abs. 1
 
 Änderung
 Erstfassung
@@ -308,6 +405,37 @@ eingefügt
 geändert
 geändert
 Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+Titel geändert
+aufgehoben
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -323,55 +451,315 @@ BAG-Fundstelle
 12-47
 12-47
 12-47
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
 
 7
+Beschluss
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
 
 122.11
+Inkrafttreten
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+
+Element
+Art. 9 Abs. 1, a
+Art. 9 Abs. 1, b
+Art. 9 Abs. 2
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 11 Abs. 1
+Art. 12 Abs. 1
+Art. 13 Abs. 1
+Art. 14
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 17 Abs. 1
+Art. 17 Abs. 1, a
+Art. 17 Abs. 1, b
+Art. 17 Abs. 1, c
+Art. 17 Abs. 1, d
+Art. 17 Abs. 1, e
+Titel T1
+Art. T1-1
+
+Änderung
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+
+122.11
+
+8
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
+Art. 1 Abs. 1
+Art. 1 Abs. 1a
+Art. 1 Abs. 1b
+Art. 1 Abs. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 1, a
+Art. 2 Abs. 1, b
+Art. 2 Abs. 2
+Art. 3 Abs. 2
+Art. 4 Abs. 1
+Art. 4 Abs. 1a
+Art. 4 Abs. 1b
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 5
 Art. 5
 Art. 5
 Art. 5 Abs. 1
 Art. 5 Abs. 2
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 2, a
+Art. 7 Abs. 2, b
+Art. 7a
+Art. 8 Abs. 1
+Art. 8 Abs. 2
 Art. 8 Abs. 2
 Art. 8 Abs. 3
+Art. 8 Abs. 3
 Art. 8 Abs. 4
-Art. 10 Abs. 1
-Art. 14 Abs. 1
-Art. 15
+Art. 8 Abs. 5
+Art. 9 Abs. 1
+Art. 9 Abs. 1, a
+Art. 9 Abs. 1, b
+Art. 9 Abs. 2
 
 Beschluss
 12.09.1985
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
 08.09.2005
 01.02.2012
+05.09.2023
 01.02.2012
 01.02.2012
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
 28.11.2006
+05.09.2023
 28.11.2006
+05.09.2023
 28.11.2006
-28.11.2006
-08.09.2005
-29.10.2008
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
 
 Inkrafttreten
 01.07.1986
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
 01.01.2007
 01.01.2013
+01.02.2024
 01.01.2013
 01.01.2013
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
 01.07.2007
+01.02.2024
 01.07.2007
+01.02.2024
 01.07.2007
-01.07.2007
-01.01.2007
-01.01.2009
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
 
 Änderung
 Erstfassung
 geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 Titel geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -379,17 +767,157 @@ geändert
 eingefügt
 geändert
 geändert
+aufgehoben
+aufgehoben
 geändert
 
 BAG-Fundstelle
 1986 d 30 | f 34
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
 06-39
 12-47
+24-008
 12-47
 12-47
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
 07-50
+24-008
 07-50
+24-008
 07-50
+24-008
+24-008
+24-008
+24-008
+24-008
+
+9
+Element
+Art. 10 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 11 Abs. 1
+Art. 12 Abs. 1
+Art. 13 Abs. 1
+Art. 14
+Art. 14 Abs. 1
+Art. 15
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 17 Abs. 1
+Art. 17 Abs. 1, a
+Art. 17 Abs. 1, b
+Art. 17 Abs. 1, c
+Art. 17 Abs. 1, d
+Art. 17 Abs. 1, e
+Titel T1
+Art. T1-1
+
+122.11
+Beschluss
+28.11.2006
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+08.09.2005
+29.10.2008
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+05.09.2023
+
+Inkrafttreten
+01.07.2007
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.01.2007
+01.01.2009
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
 07-50
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
 06-39
 08-123
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
+24-008
