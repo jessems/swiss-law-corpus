@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.15"
 title: "Verordnung zum Projekt- und Projektportfolio-Management"
 lang: "de"
-version: "2019-11-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.15/versions/2498/show_as_json"
+version: "2024-02-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.15/versions/3876/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3880"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Projekt- und Projektportfolio-Management
 
 (VPPM)
 
-Vom 24.01.2017 (Stand 01.11.2019)
+Vom 24.01.2017 (Stand 01.02.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung regelt das Vorgehen für die Abwicklung von Programmen und Projekten und das Projektportfolio-Management in der kantonalen Verwaltung.
 
-<sup>2</sup> Als kantonale Verwaltung gelten im Sinne dieser Verordnung die Direktionen und die Landeskanzlei sowie die ihnen unterstellten Dienststellen.
+<sup>2</sup> … \*
 
 ###### § 2 Begriffe
 
@@ -43,8 +43,9 @@ beschliesst:
 | d. | «Projektportfolio-Management»: | umfasst alle Aufgaben und Prozesse, die für die übergeordnete Priorisierung, Koordination, Kontrolle und Unterstützung von geplanten und laufenden Projekten notwendig sind; |
 | e. | «Projekt-Assessment»: | eine punktuelle Prüfung eines Projektes durch Expertinnen und Experten, die vom Projekt unabhängig sind und die den Stand eines Projektes und dessen Einbettung in die Linienorganisation einschätzen, ein fundiertes Urteil über die Erfolgschancen erstellen und bei Bedarf korrigierende Massnahmen empfehlen; |
 | f. | «Gesamtausgaben»: | die Summe aller in Zusammenhang mit einem Projekt stehenden einmaligen Ausgaben (Drittkosten) über die ganze Projektdauer sowie die Folgeausgaben zur Nutzung der Projektergebnisse über eine 4-jährige Nutzungsdauer; \* |
-| g. | «Informatikprojekt»: | ein Projekt, dessen Hauptziel darin besteht, Geschäftsprozesse zu digitalisieren, Datensammlungen aufzubauen oder zu nutzen, eine Fachanwendung einzuführen respektive anzupassen oder Informatikinfrastrukturen aufzubauen oder zu verbessern; |
-| h. | «Schlüsselprojekt»: | Projekte, die im Aufgaben- und Finanzplan und im Jahresbericht ausgewiesen werden. \* |
+| g. | «Informatik- bzw. Digitalisierungsprojekt»: \* | ein Projekt, dessen Hauptziel darin besteht, Geschäftsprozesse zu digitalisieren, Datensammlungen aufzubauen oder zu nutzen, eine Fachanwendung einzuführen respektive anzupassen oder Informatikinfrastrukturen aufzubauen oder zu verbessern; |
+| h. | «Schlüsselprojekt»: | Projekte, die im Aufgaben- und Finanzplan und im Jahresbericht ausgewiesen werden; \* |
+| i. \* | «Digitales Projektportfolio»: | eine einheitliche, auswertbare und aktuelle Zusammenstellung der geplanten und laufenden Informatik- bzw. Digitalisierungsprojekte. |
 
 ###### § 3 Projektkategorien
 
@@ -92,23 +93,23 @@ beschliesst:
 
 <sup>4</sup> Geht die Durchführung eines Projektes auf den Beschluss des Regierungsrats oder eines Gremiums (z.B. Generalsekretärenkonferenz) zurück, so wird jeweils bestimmt, welches Generalsekretariat oder welche Dienststelle die Federführung für das Projekt übernimmt. Diese kann auch von der Landeskanzlei wahrgenommen werden.
 
-###### § 6 Projektleitung
+###### § 6 \* Projektleitung
 
-<sup>1</sup> Leiterinnen und Leiter von Nicht-Informatikprojekten müssen in Abhängigkeit der Projektkategorie die folgenden Anforderungen erfüllen: \*
-
-| Bst. | Projektkategorie | Anforderung |
-|---|---|---|
-| a. | Kleinprojekt | Basisausbildung Projektmanagement; |
-| b. | mittleres Projekt | Basisausbildung Projektmanagement, HERMES Foundation Zertifizierung; |
-| c. | Grossprojekt | Basisausbildung Projektmanagement, HERMES Foundation Zertifizierung, nachweisbare Erfahrung in der Führung von mittleren oder Grossprojekten. |
-
-<sup>2</sup> Leiterinnen und Leiter von Informatikprojekten müssen in Abhängigkeit der Projektkategorie die folgenden Anforderungen erfüllen: \*
+<sup>1</sup> Leiterinnen und Leiter von Informatik- bzw. Digitalisierungsprojekten müssen in Abhängigkeit der Projektkategorie die folgenden Anforderungen erfüllen:
 
 | Bst. | Projektkategorie | Anforderung |
 |---|---|---|
 | a. | Kleinprojekt | Basisausbildung Projektmanagement; |
 | b. | mittleres Projekt | Basisausbildung Projektmanagement, HERMES Advanced Zertifizierung; |
 | c. | Grossprojekt | Basisausbildung Projektmanagement, HERMES Advanced Zertifizierung, nachweisbare Erfahrung in der Führung von mittleren oder Grossprojekten. |
+
+<sup>2</sup> Leiterinnen und Leiter von anderen Projekten müssen in Abhängigkeit der Projektkategorie die folgenden Anforderungen erfüllen:
+
+| Bst. | Projektkategorie | Anforderung |
+|---|---|---|
+| a. | Kleinprojekt | Basisausbildung Projektmanagement; |
+| b. | mittleres Projekt | Basisausbildung Projektmanagement, HERMES Foundation Zertifizierung; |
+| c. | Grossprojekt | Basisausbildung Projektmanagement, HERMES Foundation Zertifizierung, nachweisbare Erfahrung in der Führung von mittleren oder Grossprojekten. |
 
 ###### § 7 Qualitäts- und Risikomanagement
 
@@ -146,39 +147,33 @@ beschliesst:
 
 <sup>3</sup> … \*
 
-###### § 11 Informatikprojekte
+###### § 11 Informatik- bzw. Digitalisierungsprojekte \*
 
-<sup>1</sup> Informatikprojekte der Kategorie mittleres oder Grossprojekt werden in einem zentralen Informatik-Projektportfolio geführt.
+<sup>1</sup> Geplante und laufende Informatik- bzw. Digitalisierungsprojekte aller Kategorien werden in einem gemeinsamen digitalen Projektportfolio geführt. \*
 
-<sup>2</sup> Die Führung des Informatik-Projektportfolios erfolgt gemäss separater Fachweisung zum Informatik-Projektportfolio-Management.
+<sup>2</sup> Die Führung des digitalen Projektportfolios erfolgt gemäss Fachweisung der Dienststelle Digitale Transformation (DiDiT). \*
 
-<sup>3</sup> Die Prozessverantwortung für das Informatik-Projektportfolio-Management liegt bei der Zentralen Informatik.
+<sup>3</sup> Die Prozessverantwortung für das digitale Projektportfolio-Management liegt bei der DiDiT. \*
 
-<sup>4</sup> Die Zentrale Informatik erstellt periodisch führungsrelevante Auswertungen aus dem Informatik-Projektportfolio zuhanden der Informatik- und Organisationsrates, der Direktionen und der Landeskanzlei.
+<sup>4</sup> Die DiDiT erstellt periodisch führungsrelevante Auswertungen aus dem digitalen Projektportfolio. \*
 
 # 4 Projektmanagementkompetenz
 
+###### § 11a \* Zuständigkeit
+
+<sup>1</sup> Die DiDiT:
+
+- a. behandelt methodische, ausbildungsbezogene und praktische Fragen bei der Anwendung von HERMES;
+- b. unterstützt die Direktionen und die Landeskanzlei bei Bedarf;
+- c. verfolgt Entwicklungen im Bereich Projektmanagement und HERMES.
+
 ###### § 12 Ausbildung
 
-<sup>1</sup> Das Personalamt sorgt für ein Kursangebot im Bereich des Projektmanagements und der Projektmanagement-Methode HERMES. Dabei werden die kantonsspezifischen Gegebenheiten und die Bedürfnisse der Zielgruppen berücksichtigt.
+<sup>1</sup> Die DiDiT stellt Arbeitsmittel und Schulungen für die Projektmanagement-Methode HERMES zur Verfügung. Dabei werden die kantonsspezifischen Gegebenheiten und die Bedürfnisse der Zielgruppen berücksichtigt. \*
 
 <sup>2</sup> Die Direktionen und die Landeskanzlei sorgen dafür, dass die in ihrem Zuständigkeitsbereich tätigen Auftraggeberinnen und Auftraggeber sowie Projektleiterinnen und Projektleiter über die notwendigen Ausbildungen und Kompetenzen im Bereich des Projektmanagements und der anwendbaren Projektmanagement-Methode verfügen. \*
 
-###### § 13 Fachgruppe Projektmanagement
-
-<sup>1</sup> Die Fachgruppe Projektmanagement behandelt direktionsübergreifende und methodische Aspekte im Zusammenhang mit dem Projektmanagement. Sie:
-
-- a. \* sorgt für den Erfahrens- und Informationsaustausch unter den Projektleiterinnen und Projektleitern;
-- b. behandelt methodische, ausbildungsbezogene und praktische Fragen bei der Anwendung von HERMES und macht diesbezügliche Empfehlungen;
-- c. tauscht sich mit anderen Anspruchsgruppen über Fragen im Zusammenhang mit der Projektabwicklung aus (z.B. Beschaffungsstelle, Aufsichtsstelle Datenschutz, Finanzkontrolle);
-- d. stellt Anleitungen, Vorlagen und Beispiele sowie kantonsspezifische Ergänzungen zur Verfügung;
-- e. \* organisiert ein Unterstützungsangebot für weniger erfahrene Projektleiterinnen und Projektleiter;
-- f. pflegt ein Verzeichnis der in den Direktionen und bei der Landeskanzlei tätigen Projektleiterinnen und Projektleitern;
-- g. verfolgt die Entwicklung und Trends im Bereich Projektmanagement und HERMES.
-
-<sup>2</sup> Die Direktionen und die Landeskanzlei stellen jeweils mindestens 1 HERMES-zertifizierte Projektleiterin oder 1 HERMES-zertifizierten Projektleiter als Mitglied der Fachgruppe.
-
-<sup>3</sup> Die Generalsekretärenkonferenz erlässt eine Geschäftsordnung und ernennt die Leiterin oder den Leiter der Fachgruppe. Sie oder er erstattet zuhanden der Generalsekretärenkonferenz einmal jährlich Bericht zum Stand des Projektmanagements. \*
+###### § 13 \* …
 
 GS 2017.010
 
@@ -195,8 +190,6 @@ GS 2017.010
 | 29.10.2019 | 01.11.2019 | § 5 Abs. 1 | geändert | GS 2019.057 |
 | 29.10.2019 | 01.11.2019 | § 5 Abs. 2 | geändert | GS 2019.057 |
 | 29.10.2019 | 01.11.2019 | § 5 Abs. 3 | geändert | GS 2019.057 |
-| 29.10.2019 | 01.11.2019 | § 6 Abs. 1 | geändert | GS 2019.057 |
-| 29.10.2019 | 01.11.2019 | § 6 Abs. 2 | geändert | GS 2019.057 |
 | 29.10.2019 | 01.11.2019 | § 7 Abs. 1 | geändert | GS 2019.057 |
 | 29.10.2019 | 01.11.2019 | § 7 Abs. 2 | geändert | GS 2019.057 |
 | 29.10.2019 | 01.11.2019 | § 8 Abs. 1 | geändert | GS 2019.057 |
@@ -210,6 +203,19 @@ GS 2017.010
 | 29.10.2019 | 01.11.2019 | § 13 Abs. 1, Bst. a. | geändert | GS 2019.057 |
 | 29.10.2019 | 01.11.2019 | § 13 Abs. 1, Bst. e. | geändert | GS 2019.057 |
 | 29.10.2019 | 01.11.2019 | § 13 Abs. 3 | geändert | GS 2019.057 |
+| 23.01.2024 | 01.02.2024 | § 1 Abs. 2 | aufgehoben | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 2 Abs. 1, Tabelle, "g." / "Begriff" | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 2 Abs. 1, Tabelle, "h." / "Definition" | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 2 Abs. 1, Tabelle, "i." | eingefügt | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 6 | totalrevidiert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 11 | Titel geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 11 Abs. 1 | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 11 Abs. 2 | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 11 Abs. 3 | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 11 Abs. 4 | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 11a | eingefügt | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 12 Abs. 1 | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 13 | aufgehoben | GS 2024.006 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -217,15 +223,18 @@ GS 2017.010
 |---|---|---|---|---|
 | Erlass | 24.01.2017 | 01.03.2017 | Erstfassung | GS 2017.010 |
 | Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
+| § 1 Abs. 2 | 23.01.2024 | 01.02.2024 | aufgehoben | GS 2024.006 |
 | § 2 Abs. 1, Tabelle, "f." / "Definition" | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 2 Abs. 1, Tabelle, "g." / "Begriff" | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
 | § 2 Abs. 1, Tabelle, "h." / "Definition" | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 2 Abs. 1, Tabelle, "h." / "Definition" | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| § 2 Abs. 1, Tabelle, "i." | 23.01.2024 | 01.02.2024 | eingefügt | GS 2024.006 |
 | § 3 Abs. 3 | 29.10.2019 | 01.11.2019 | eingefügt | GS 2019.057 |
 | § 4 Abs. 4, Bst. a. | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
 | § 5 Abs. 1 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
 | § 5 Abs. 2 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
 | § 5 Abs. 3 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
-| § 6 Abs. 1 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
-| § 6 Abs. 2 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 6 | 23.01.2024 | 01.02.2024 | totalrevidiert | GS 2024.006 |
 | § 7 Abs. 1 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
 | § 7 Abs. 2 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
 | § 8 Abs. 1 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
@@ -235,7 +244,15 @@ GS 2017.010
 | § 10 Abs. 1 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
 | § 10 Abs. 2 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
 | § 10 Abs. 3 | 29.10.2019 | 01.11.2019 | aufgehoben | GS 2019.057 |
+| § 11 | 23.01.2024 | 01.02.2024 | Titel geändert | GS 2024.006 |
+| § 11 Abs. 1 | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| § 11 Abs. 2 | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| § 11 Abs. 3 | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| § 11 Abs. 4 | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| § 11a | 23.01.2024 | 01.02.2024 | eingefügt | GS 2024.006 |
+| § 12 Abs. 1 | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
 | § 12 Abs. 2 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 13 | 23.01.2024 | 01.02.2024 | aufgehoben | GS 2024.006 |
 | § 13 Abs. 1, Bst. a. | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
 | § 13 Abs. 1, Bst. e. | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
 | § 13 Abs. 3 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
