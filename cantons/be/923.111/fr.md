@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "923.111"
 title: "Verordnung über die Fischerei"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/202028/fr"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/253663/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19545"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la pêche (OPê)
-du 20.09.1995 (état au 01.01.2020)
+du 20.09.1995 (état au 01.02.2024)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 32, 41, 67, alinéa 3 ainsi que 68 de la loi du 21 juin 1995 sur la
@@ -24,8 +24,7 @@ sur proposition de la Direction de l'économie publique, *
 arrête:
 
 1 Eaux soumises à patente
-Art. 1
-Eaux dormantes
+Art. 1 Eaux dormantes
 1
 Les lacs suivants sont des eaux soumises à patente:
 1. lac de Brienz,
@@ -70,8 +69,7 @@ Le tronçon de cours d'eau suivant est une eau soumise à patente: *
 
 le canal de la Thielle.
 
-Art. 2 *
-Eaux courantes
+Art. 2 * Eaux courantes
 1
 Les cours d’eau et tronçons de cours d’eau suivants peuplés de poissons
 mixtes sont des eaux soumises à patente:
@@ -140,10 +138,9 @@ entre les cantons de Berne et du Jura,
 23. l’Urbach,
 24. la Zulg (sauf la petite Zulg), en aval du petit pont de pierre sur la Geissegg
 à Innereriz.
-Art. 3
-Eaux frontière
+Art. 3 Eaux frontière
 1
-Le droit de pêcher dans les eaux frontière est régi par les conventions inter cantonales.
+Le droit de pêcher dans les eaux frontière est régi par les conventions intercantonales.
 2
 
 La Direction de l'économie, de l'énergie et de l'environnement est habilitée à
@@ -151,8 +148,7 @@ conclure des contrats avec les cantons voisins. *
 3
 
 Le contenu des contrats est indiqué dans l'annexe à l'ordonnance de Direction sur la pêche (ODPê).
-Art. 4
-Autres eaux
+Art. 4 Autres eaux
 1
 Les affluents des cours d'eau cités aux articles 1 à 3 ainsi que les canaux alimentés par ces eaux et les autres eaux situées dans le canton ne sont pas des
 eaux soumises à patente.
@@ -160,7 +156,7 @@ eaux soumises à patente.
 2 Emoluments de patente
 Art. 5 *
 1
-Les émoluments pour les patentes de pêche à la ligne, les cartes d’adoles cents et de personnes en formation ainsi que pour les patentes de pêche professionnelle correspondent aux montants fixés aux articles 38 et 40 LPê. *
+Les émoluments pour les patentes de pêche à la ligne, les cartes d’adolescents et de personnes en formation ainsi que pour les patentes de pêche professionnelle correspondent aux montants fixés aux articles 38 et 40 LPê. *
 2
 
 Afin de promouvoir la pêche bernoise et d’indemniser des prestations de
@@ -177,7 +173,7 @@ aux agents et agentes de l’Inspection de la pêche,
 
 4
 
-aux pêcheurs et pêcheuses professionnels qui achètent leur 50 e patente.
+aux pêcheurs et pêcheuses professionnels qui achètent leur 50e patente.
 4
 Sont considérées comme personnes en formation de la classe d'âge définie
 par l'article 34, alinéa 4 LPê celles qui suivent une formation du degré secondaire II (notamment dans le cadre d'un apprentissage ou au gymnase) ou du
@@ -185,10 +181,8 @@ degré tertiaire (notamment dans une école supérieure, une haute école spéci
 d
 
 3 Obtention de la patente
-Art. 6
-
-Achat de patentes de pêche à la ligne et retrait de statistiques de
-la pêche *
+Art. 6 Achat de patentes de pêche à la ligne et retrait de statistiques de la
+pêche *
 1
 Les patentes de pêche à la ligne peuvent être achetées *
 a
@@ -211,22 +205,15 @@ fournies conformément à la vérité. *
 
 Une seule statistique de la pêche peut être retirée et tenue à jour par patente
 de pêche à la ligne. *
-Art. 7 *
-Cartes hebdomadaires et journalières
+Art. 7 * Cartes hebdomadaires et journalières
 1
 Durant la période allant du 16 au 31 mars, les cartes journalières et hebdomadaires ne sont valables que dans les cours d’eau mentionnés à l’article 1.
-Art. 8 *
-Droit d’achat des patentes de pêche à la ligne au tarif de base
+Art. 8 * Droit d’achat des patentes de pêche à la ligne au tarif de base
 1
-Ne peuvent acheter une patente de pêche à la ligne au tarif de base confor mément à l’article 38, alinéa 1, lettres a à c LPê que les personnes qui
-a
-b
-c
-
-possèdent un permis d’établissement valable d’une commune municipale
-bernoise,
-sont inscrites en tant qu’étrangers ou étrangères dans une commune municipale bernoise et possèdent un permis B, C ou L,
-sont inscrites en tant que résidants ou résidantes à la semaine dans une
+Ne peuvent acheter une patente de pêche à la ligne au tarif de base conformément à l’article 38, alinéa 1, lettres a à c LPê que les personnes qui
+a * sont établies dans une commune municipale bernoise,
+b * sont inscrites en tant qu’étrangères ou étrangers dans une commune municipale bernoise,
+c * sont inscrites en tant que résidantes ou résidants à la semaine dans une
 commune bernoise pour y faire des études,
 
 5
@@ -240,16 +227,14 @@ avec lesquels le canton de Berne a conclu un accord de réciprocité relatif
 aux émoluments des patentes de pêche à la ligne, dans la mesure où
 elles remplissent les conditions stipulées dans ledit accord.
 
-Art. 9
-Restitution
+Art. 9 Restitution
 1
 L'empêchement d'exercer la pêche ne donne pas droit à la restitution des
 émoluments payés.
 
 3a Travaux de protection et contribution aux mesures de
 protection *
-Art. 9a *
-Travaux de protection
+Art. 9a * Travaux de protection
 1
 Sont considérés comme travaux de protection au sens de l'article 43a, alinéa 1 LPê les travaux réalisés dans les eaux régaliennes sur la base du volontariat, tels que, en particulier,
 a
@@ -270,8 +255,7 @@ les travaux d'information et de sensibilisation sur des thèmes relatifs aux
 poissons et aux eaux.
 2
 Les travaux de protection doivent être effectués en personne.
-Art. 9b *
-Contribution aux mesures de protection
+Art. 9b * Contribution aux mesures de protection
 1
 Le montant annuel de la contribution aux mesures de protection au sens de
 l'article 43a, alinéa 3 LPê est de 50 francs.
@@ -302,8 +286,7 @@ travaux de protection et
 les titulaires d'une patente gratuite au sens de l'article 38, alinéa 4 LPê.
 
 4 Protection contre des perturbations
-Art. 10
-Interventions pendant la période de protection
+Art. 10 Interventions pendant la période de protection
 1
 Toute intervention technique dans les eaux est en principe interdite pendant
 les périodes de protection définies dans l'ordonnance de Direction sur la
@@ -324,11 +307,8 @@ qu'il soit possible de garantir en fixant des charges qu'il n'y aura pas de
 perturbation excessive.
 3
 Les travaux d'urgence au sens de l'article 7 de l'ordonnance du 15 novembre
-1989 sur l'aménagement des eaux1) ne nécessitent pas d'autorisation. *
-Art. 11
-
-Restriction géographique et temporelle des activités sportives
-aquatiques *
+1989 sur l'aménagement des eaux2) ne nécessitent pas d'autorisation. *
+Art. 11 Restriction géographique et temporelle des activités sportives aquatiques *
 1
 Les activités sportives aquatiques peuvent être pratiquées partout, excepté
 dans les eaux et tronçons de cours d'eau énoncés à l'annexe 2. *
@@ -337,13 +317,14 @@ dans les eaux et tronçons de cours d'eau énoncés à l'annexe 2. *
 La pratique des activités sportives aquatiques est permise, du 16 avril au 30
 septembre, de 9 heures (première mise à l'eau) à 19 heures (dernière sortie de
 l'eau); le canyoning est autorisé jusqu'au 31 octobre. Les dispositions saisonnières dérogatoires conformément à l'annexe 2 sont réservées. *
-Art. 11a * Natation et navigation
+Art. 11a *
+Natation et navigation
 1
 La natation n'est soumise à aucune restriction.
 2
 
 La pratique des activités sportives aquatiques qui sont soumises à la législation sur la navigation est exclusivement régie par cette dernière.
-1)
+2)
 
 RSB 751.111.1
 
@@ -352,23 +333,20 @@ RSB 751.111.1
 923.111
 
 Art. 11b *
-
 Restriction des activités sportives aquatiques en cas de danger
 imminent
 1
 Lorsque des eaux ou des tronçons de cours d'eau sont soumis à un danger
 imminent, l'Inspection de la pêche peut ordonner les mesures de restriction des
 activités sportives aquatiques qui s'imposent par voie de décision de portée générale et les rendre publiques dans l'organe de publication officiel.
-Art. 12
-Espèces, races et variétés étrangères
+Art. 12 Espèces, races et variétés étrangères
 1
 Les demandes d'autorisation pour importer et introduire des espèces, des
 races ou des variétés de poissons ou d'écrevisses étrangères au pays ou à la
 région sont présentées à l'Inspection de la pêche.
 
 5 Limitations et subventions
-Art. 13
-Horaires de pêche
+Art. 13 Horaires de pêche
 1
 L'exercice de la pêche à la ligne est interdit entre 24.00 heures et 05.00
 heures durant la période d'heure d'été et entre 20.00 heures et 06.00 heures
@@ -377,15 +355,11 @@ durant la période d'heure d'hiver.
 
 Sont réservées *
 
-a*
-b
-
-les prescriptions de pêche dérogatoires de la Direction de l’économie, de
+a * les prescriptions de pêche dérogatoires de la Direction de l’économie, de
 l'énergie et de l'environnement pour les cours d’eaux comptant des peuplements importants d’espèces de poissons et d’écrevisses nocturnes,
+b
 les autorisations spéciales de l’Inspection de la pêche.
-
-Art. 14
-Subventions
+Art. 14 Subventions
 1
 Les demandes de versement de subventions selon les articles 46 et 47 LPê
 sont présentées à l'Inspection de la pêche.
@@ -394,9 +368,7 @@ sont présentées à l'Inspection de la pêche.
 Le montant des prestations ou des commissions aux tiers engagés contractuellement est fixé dans le contrat. *
 
 6 Dispositions d'exécution, transitoires et finales
-Art. 15
-
-Compétence de la Direction de l'économie, de l'énergie et de l'environnement *
+Art. 15 Compétence de la Direction de l'économie, de l'énergie et de l'environnement *
 1
 La Direction de l'économie, de l'énergie et de l'environnement est habilitée à
 édicter des dispositions d'exécution selon l'article 68, alinéa 2, lettres e à u
@@ -406,13 +378,11 @@ LPê. *
 
 8
 
-Art. 16
-Modification d'un texte législatif
+Art. 16 Modification d'un texte législatif
 1
 L'ordonnance du 22 février 1995 fixant les émoluments de l'administration
-cantonale (ordonnance sur les émoluments, OEmo) 1) est modifiée comme suit:
-Art. 17
-Abrogation de textes législatifs
+cantonale (ordonnance sur les émoluments, OEmo)3) est modifiée comme suit:
+Art. 17 Abrogation de textes législatifs
 1
 Les textes législatifs suivants sont abrogés:
 1.
@@ -433,8 +403,7 @@ ordonnance du 17 mai 1977 concernant la capture de poissons destinés à
 servir d'amorces et d'organismes servant de pâture,
 règlement sur la pêche du 22 juin 1988.
 
-Art. 18
-Entrée en vigueur
+Art. 18 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
@@ -451,7 +420,7 @@ Art. A1-0–A1-4 *
 
 Berne, le 20 septembre 1995
 
-1)
+3)
 
 RSB 154.21
 
@@ -694,6 +663,9 @@ Décision
 16.10.2019
 16.10.2019
 16.10.2019
+06.12.2023
+06.12.2023
+06.12.2023
 
 10
 Entrée en vigueur
@@ -707,6 +679,9 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.02.2024
+01.02.2024
+01.02.2024
 
 Elément
 
@@ -724,6 +699,9 @@ Art. A1-2
 Art. A1-3
 Art. A1-4
 Annexe 2
+Art. 8 al. 1, a
+Art. 8 al. 1, b
+Art. 8 al. 1, c
 
 modifié
 titre modifié
@@ -735,6 +713,9 @@ abrogé
 abrogé
 abrogé
 introduit
+modifié
+modifié
+modifié
 
 19-081
 19-081
@@ -746,6 +727,9 @@ introduit
 19-081
 19-081
 19-081
+24-009
+24-009
+24-009
 
 11
 
@@ -776,6 +760,9 @@ Art. 6 al. 4
 Art. 6 al. 5
 Art. 7
 Art. 8
+Art. 8 al. 1, a
+Art. 8 al. 1, b
+Art. 8 al. 1, c
 Titre 3a
 Art. 9a
 Art. 9b
@@ -794,9 +781,6 @@ Art. 15 al. 1
 Titre T1
 Art. T1-1
 Titre A1
-Titre A1
-Art. A1-0
-Art. A1-0
 
 20.09.1995
 22.10.2003
@@ -818,6 +802,9 @@ Art. A1-0
 26.08.2009
 26.08.2009
 26.08.2009
+06.12.2023
+06.12.2023
+06.12.2023
 16.10.2019
 16.10.2019
 16.10.2019
@@ -836,9 +823,6 @@ Art. A1-0
 26.08.2009
 26.08.2009
 30.01.2002
-16.10.2019
-30.01.2002
-16.10.2019
 
 Entrée en vigueur
 01.01.1996
@@ -861,6 +845,9 @@ Entrée en vigueur
 01.11.2009
 01.11.2009
 01.11.2009
+01.02.2024
+01.02.2024
+01.02.2024
 01.01.2020
 01.01.2020
 01.01.2020
@@ -879,9 +866,6 @@ Entrée en vigueur
 01.11.2009
 01.11.2009
 01.04.2002
-01.01.2020
-01.04.2002
-01.01.2020
 
 Modification
 
@@ -907,6 +891,9 @@ introduit
 introduit
 modifié
 modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -925,9 +912,6 @@ modifié
 introduit
 introduit
 introduit
-abrogé
-introduit
-abrogé
 
 95-63
 03-97
@@ -949,6 +933,9 @@ abrogé
 09-93
 09-93
 09-93
+24-009
+24-009
+24-009
 19-081
 19-081
 19-081
@@ -967,9 +954,6 @@ abrogé
 09-93
 09-93
 02-12
-19-081
-02-12
-19-081
 
 923.111
 
@@ -979,6 +963,9 @@ Elément
 
 Décision
 
+Titre A1
+Art. A1-0
+Art. A1-0
 Art. A1-1
 Art. A1-1
 Art. A1-2
@@ -990,6 +977,9 @@ Art. A1-4
 Art. A1-4 al. 1
 Annexe 2
 
+16.10.2019
+30.01.2002
+16.10.2019
 30.01.2002
 16.10.2019
 30.01.2002
@@ -1002,6 +992,9 @@ Annexe 2
 16.10.2019
 
 Entrée en vigueur
+01.01.2020
+01.04.2002
+01.01.2020
 01.04.2002
 01.01.2020
 01.04.2002
@@ -1017,6 +1010,9 @@ Modification
 
 Référence ROB
 
+abrogé
+introduit
+abrogé
 introduit
 abrogé
 introduit
@@ -1028,6 +1024,9 @@ abrogé
 modifié
 introduit
 
+19-081
+02-12
+19-081
 02-12
 19-081
 02-12
