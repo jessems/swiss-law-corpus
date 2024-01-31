@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.282"
 title: "Reglement über die Maturitätsprüfungen an der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2008-02-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/413.282/versions/2129/show_as_json"
+version: "2024-02-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/413.282/versions/2755/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17958"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Reglement über die Maturitätsprüfungen an der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene
 
-vom 05.12.1995 (Stand 01.02.2008)
+vom 05.12.1995 (Stand 01.02.2024)
+
+Erlassen von der Aufsichtskommission der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene.
 
 ###### § 1 Zulassung
 
@@ -57,7 +59,7 @@ Den Vorsitz führt die Rektorin oder der Rektor.
 
 ###### § 5 \* Maturaarbeit
 
-<sup>1</sup> Die Maturaarbeit wird von einer Lehrkraft in den Fächern Deutsch, Französisch, Englisch, Mathematik, dem Schwerpunktfach oder dem Ergänzungsfach betreut und auf Grund des Arbeitsprozesses, der schriftlichen Arbeit und der mündlichen Präsentation benotet.
+<sup>1</sup> Die Maturaarbeit wird von einer Lehrkraft in einem an der Maturitätsabteilung erteilten Fach betreut und auf Grund des Arbeitsprozesses, der schriftlichen Arbeit und der mündlichen Präsentation benotet. \*
 
 ###### § 6 Prüfungsfächer
 
@@ -136,5 +138,6 @@ ABl. 27/1996
 | § 1 Abs. 1 | 29.03.1999 | 01.08.1999 | geändert | 24/1999 |
 | § 4 | 29.11.2007 | 01.02.2008 | geändert | 7/2008 |
 | § 5 | 29.11.2007 | 01.02.2008 | geändert | 7/2008 |
+| § 5 Abs. 1 | 20.05.2023 | 01.02.2024 | geändert | 1/2 2024 |
 | § 11 | 29.11.2007 | 01.02.2008 | geändert | 7/2008 |
 | § 15 | 29.11.2007 | 01.02.2008 | geändert | 7/2008 |
