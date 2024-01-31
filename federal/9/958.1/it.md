@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/853"
 title: "Legge federale del 19 giugno 2015 sulle infrastrutture del mercato finanziario e il comportamento sul mercato nel commercio di valori mobiliari e derivati (Legge sull'infrastruttura finanziaria, LInFi)"
 short: "LInFi"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2015-853-20240101-it-xml-6.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2015-853-20240201-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle infrastrutture del mercato finanziario<br>e il comportam
 
 (Legge sull’infrastruttura finanziaria, LInFi)
 
-del 19 giugno 2015 (Stato 1° gennaio 2024)
+del 19 giugno 2015 (Stato 1° febbraio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1874,6 +1874,12 @@ Le persone soggette all’obbligo di comunicazione di cui all’articolo 134 o c
 
 È punito con la multa sino a 10 milioni di franchi chiunque, intenzionalmente, non dà seguito all’obbligo di presentare un’offerta (art. 135) stabilito in una decisione passata in giudicato.
 
+###### Art. 152a[^73] Violazione degli obblighi da parte dell’offerente
+
+<sup>1</sup> È punito con la multa sino a 500 000 franchi chiunque, intenzionalmente, fornisce nel prospetto o nell’annuncio indicazioni inveritiere o incomplete (art. 127 e 131 lett. a).
+
+<sup>2</sup> Chi agisce per negligenza è punito con la multa sino a 150 000 franchi.
+
 ###### Art. 153 Violazione degli obblighi da parte della società bersaglio
 
 <sup>1</sup>
@@ -1891,21 +1897,21 @@ Le persone soggette all’obbligo di comunicazione di cui all’articolo 134 o c
 
 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, in qualità di organo o membro di un organo direttivo o di vigilanza di un emittente o di una società che controlla l’emittente o ne è controllata, oppure in qualità di persona che, in virtù della sua partecipazione o della sua attività, ha accesso a informazioni privilegiate, ottiene per sé o per altri un vantaggio patrimoniale:
 
-- a.[^73] sfruttando un’informazione privilegiata per acquistare o alienare valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera oppure per impiegare derivati relativi a tali valori;
+- a.[^74] sfruttando un’informazione privilegiata per acquistare o alienare valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera oppure per impiegare derivati relativi a tali valori;
 - b. comunicando ad altri un’informazione privilegiata;
-- c.[^74] sfruttando un’informazione privilegiata per raccomandare ad altri l’acquisto o l’alienazione di valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera oppure per raccomandare ad altri l’impiego di derivati relativi a tali valori.
+- c.[^75] sfruttando un’informazione privilegiata per raccomandare ad altri l’acquisto o l’alienazione di valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera oppure per raccomandare ad altri l’impiego di derivati relativi a tali valori.
 
 <sup>2</sup> È punito con una pena detentiva sino a cinque anni o con una pena pecuniaria chiunque, commettendo un atto di cui al capoverso 1, ottiene un vantaggio patrimoniale di oltre un milione di franchi.
 
-<sup>3</sup> È punito con una pena detentiva sino a un anno o con una pena pecuniaria chiunque ottiene per sé o per altri un vantaggio patrimoniale sfruttando un’informazione privilegiata oppure una raccomandazione fondata su di essa che gli è stata comunicata da una persona di cui al capoverso 1 o che si è procurato commettendo un crimine o un delitto, per acquistare o alienare valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera oppure per impiegare derivati relativi a tali valori.[^75]
+<sup>3</sup> È punito con una pena detentiva sino a un anno o con una pena pecuniaria chiunque ottiene per sé o per altri un vantaggio patrimoniale sfruttando un’informazione privilegiata oppure una raccomandazione fondata su di essa che gli è stata comunicata da una persona di cui al capoverso 1 o che si è procurato commettendo un crimine o un delitto, per acquistare o alienare valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera oppure per impiegare derivati relativi a tali valori.[^76]
 
-<sup>4</sup> È punito con la multa chiunque, senza appartenere alla cerchia delle persone di cui ai capoversi 1–3, ottiene per sé o per altri un vantaggio patrimoniale sfruttando un’informazione privilegiata oppure una raccomandazione fondata su di essa per acquistare o alienare valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera oppure per impiegare derivati relativi a tali valori.[^76]
+<sup>4</sup> È punito con la multa chiunque, senza appartenere alla cerchia delle persone di cui ai capoversi 1–3, ottiene per sé o per altri un vantaggio patrimoniale sfruttando un’informazione privilegiata oppure una raccomandazione fondata su di essa per acquistare o alienare valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera oppure per impiegare derivati relativi a tali valori.[^77]
 
 ###### Art. 155 Manipolazione dei corsi
 
 <sup>1</sup>
 
-È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, nell’intento di influenzare notevolmente il corso di valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera, per procurare a sé o ad altri un vantaggio patrimoniale:[^77]
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, nell’intento di influenzare notevolmente il corso di valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera, per procurare a sé o ad altri un vantaggio patrimoniale:[^78]
 
 - a. diffonde in malafede informazioni false o fuorvianti;
 - b. effettua acquisti e vendite di siffatti valori mobiliari direttamente o indirettamente per conto della medesima persona o di persone agenti di concerto a tal fine.
@@ -1962,9 +1968,9 @@ Il Consiglio federale stabilisce quali operazioni in derivati ancora in corso al
 
 <sup>2</sup> Il capoverso 1 si applica anche alle partecipazioni interessate dalle disposizioni sulle OPA per la prima volta il 1° maggio 2013.
 
-###### Art. 163a[^78] Disposizione transitoria della modifica del 17 marzo 2023
+###### Art. 163a[^79] Disposizione transitoria della modifica del 17 marzo 2023
 
-Non necessitano di un nuovo riconoscimento secondo l’articolo 41*a* le sedi di negoziazione estere che, all’entrata in vigore della modifica del 17 marzo 2023, dispongono di un riconoscimento della FINMA ai sensi dell’ordinanza del 30 novembre 2018[^79] concernente il riconoscimento di sedi di negoziazione estere per il commercio di titoli di partecipazione di società con sede in Svizzera.
+Non necessitano di un nuovo riconoscimento secondo l’articolo 41*a* le sedi di negoziazione estere che, all’entrata in vigore della modifica del 17 marzo 2023, dispongono di un riconoscimento della FINMA ai sensi dell’ordinanza del 30 novembre 2018[^80] concernente il riconoscimento di sedi di negoziazione estere per il commercio di titoli di partecipazione di società con sede in Svizzera.
 
 ### Sezione 4: Referendum ed entrata in vigore
 
@@ -1976,7 +1982,7 @@ Non necessitano di un nuovo riconoscimento secondo l’articolo 41*a* le sedi di
 
 <sup>3</sup> Pone in vigore gli articoli 112–115 (obbligo di commercio presso una sede di negoziazione o un sistema organizzato di negoziazione) soltanto se opportuno alla luce degli sviluppi internazionali.
 
-Data dell’entrata in vigore: 1° gennaio 2016[^80]<br>Art. 112–115: 1° agosto 2017[^81]
+Data dell’entrata in vigore: 1° gennaio 2016[^81]<br>Art. 112–115: 1° agosto 2017[^82]
 
 Allegato
 
@@ -1986,7 +1992,7 @@ Allegato
 
 Le leggi qui appresso sono modificate come segue:
 
-...[^82]
+...[^83]
 
 [^1]: RS 101
 [^2]: FF 2014 6445
@@ -2060,13 +2066,14 @@ Le leggi qui appresso sono modificate come segue:
 [^70]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
 [^71]: RS 956.1
 [^72]: Nuovo testo giusta l’all. n. II 18 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^73]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^73]: Introdotto dal n. I della LF del 29 set. 2023, in vigore dal 1° feb. 2024 (RU 2024 33; FF 2022 2127, 2023 723).
 [^74]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
 [^75]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
 [^76]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
 [^77]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
-[^78]: Introdotto dal n. I della LF del 17 mar. 2023 (Riconoscimento di sedi di negoziazione estere per il commercio di titoli di partecipazione di società con sede in Svizzera), in vigore dal 1° gen. 2024 al 31 dic. 2028 (RU 2023 731; FF 2022 1673).
-[^79]: RS 958.2
-[^80]: DCF del 25 nov. 2015.
-[^81]: O del 5 lug. 2017 (RU 2017 3713).
-[^82]: Le mod. possono essere consultate alla RU 2015 5339.
+[^78]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^79]: Introdotto dal n. I della LF del 17 mar. 2023 (Riconoscimento di sedi di negoziazione estere per il commercio di titoli di partecipazione di società con sede in Svizzera), in vigore dal 1° gen. 2024 al 31 dic. 2028 (RU 2023 731; FF 2022 1673).
+[^80]: RS 958.2
+[^81]: DCF del 25 nov. 2015.
+[^82]: O del 5 lug. 2017 (RU 2017 3713).
+[^83]: Le mod. possono essere consultate alla RU 2015 5339.

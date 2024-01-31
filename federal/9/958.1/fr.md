@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/853"
 title: "Loi fédérale du 19 juin 2015 sur les infrastructures des marchés financiers et le comportement sur le marché en matière de négociation de valeurs mobilières et de dérivés (Loi sur l'infrastructure des marchés financiers, LIMF)"
 short: "LIMF"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-853-20240101-fr-xml-6.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2015-853-20240201-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les infrastructures des marchés financiers et le comporte
 
 (Loi sur l’infrastructure des marchés financiers, LIMF)
 
-du 19 juin 2015 (État le 1<sup>er</sup> janvier 2024)
+du 19 juin 2015 (État le 1<sup>er</sup> février 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1874,6 +1874,12 @@ Est puni d’une amende de 10 millions de francs au plus quiconque, intentionnel
 
 Est puni d’une amende de 10 millions de francs au plus quiconque, intentionnellement, ne se soumet pas à une décision exécutoire en constatation de l’obligation de présenter une offre (art. 135).
 
+###### Art. 152a[^73] Violation des obligations de l’offrant
+
+<sup>1</sup> Est puni d’une amende de 500 000 francs au plus quiconque fournit intentionnellement des informations fausses ou incomplètes dans le prospectus ou l’annonce préalable (art. 127 et 131, let. a).
+
+<sup>2</sup> Si l’auteur agit par négligence, il est puni d’une amende de 150 000 francs au plus.
+
 ###### Art. 153 Violation des obligations de la société visée
 
 <sup>1</sup>
@@ -1891,21 +1897,21 @@ Est puni d’une amende de 500 000 francs au plus quiconque, intentionnellement:
 
 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, en qualité d’organe ou de membre d’un organe de direction ou de surveillance d’un émetteur ou d’une société contrôlant l’émetteur ou contrôlée par celui-ci, ou en tant que personne qui a accès à des informations d’initiés en raison de sa participation ou de son activité, obtient pour lui-même ou pour un tiers un avantage pécuniaire en utilisant une information d’initié comme suit:
 
-- a.[^73] en l’exploitant pour acquérir ou aliéner des valeurs mobilières admises à la négociation sur une plate-forme de négociation ou auprès d’un système de négociation fondé sur la TRD ayant son siège en Suisse, ou pour utiliser des dérivés relatifs à ces valeurs;
+- a.[^74] en l’exploitant pour acquérir ou aliéner des valeurs mobilières admises à la négociation sur une plate-forme de négociation ou auprès d’un système de négociation fondé sur la TRD ayant son siège en Suisse, ou pour utiliser des dérivés relatifs à ces valeurs;
 - b. en la divulguant à un tiers;
-- c.[^74] en l’exploitant pour recommander à un tiers l’achat ou la vente de valeurs mobilières admises à la négociation sur une plate-forme de négociation ou auprès d’un système de négociation fondé sur la TRD ayant son siège en Suisse, ou pour lui recommander l’utilisation de dérivés relatifs à ces valeurs.
+- c.[^75] en l’exploitant pour recommander à un tiers l’achat ou la vente de valeurs mobilières admises à la négociation sur une plate-forme de négociation ou auprès d’un système de négociation fondé sur la TRD ayant son siège en Suisse, ou pour lui recommander l’utilisation de dérivés relatifs à ces valeurs.
 
 <sup>2</sup> Est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire quiconque obtient un avantage pécuniaire de plus de 1 million de francs en commettant un acte visé à l’al. 1.
 
-<sup>3</sup> Est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire quiconque obtient pour lui-même ou pour un tiers un avantage pécuniaire en exploitant une information d’initié ou une recommandation fondée sur cette information que lui a communiquée ou donnée une des personnes visées à l’al. 1, ou qu’il s’est procurée par un crime ou un délit, afin d’acquérir ou d’aliéner des valeurs mobilières admises à la négociation sur une plate-forme de négociation ou auprès d’un système de négociation fondé sur la TRD ayant son siège en Suisse, ou afin d’utiliser des dérivés relatifs à ces valeurs.[^75]
+<sup>3</sup> Est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire quiconque obtient pour lui-même ou pour un tiers un avantage pécuniaire en exploitant une information d’initié ou une recommandation fondée sur cette information que lui a communiquée ou donnée une des personnes visées à l’al. 1, ou qu’il s’est procurée par un crime ou un délit, afin d’acquérir ou d’aliéner des valeurs mobilières admises à la négociation sur une plate-forme de négociation ou auprès d’un système de négociation fondé sur la TRD ayant son siège en Suisse, ou afin d’utiliser des dérivés relatifs à ces valeurs.[^76]
 
-<sup>4</sup> Est punie d’une amende toute personne qui, n’étant pas visée aux al. 1 à 3, obtient pour elle-même ou pour un tiers un avantage pécuniaire en exploitant une information d’initié ou une recommandation fondée sur cette information afin d’acquérir ou d’aliéner des valeurs mobilières admises à la négociation sur une plate-forme de négociation ou auprès d’un système de négociation fondé sur la TRD ayant son siège en Suisse, ou afin d’utiliser des dérivés relatifs à ces valeurs.[^76]
+<sup>4</sup> Est punie d’une amende toute personne qui, n’étant pas visée aux al. 1 à 3, obtient pour elle-même ou pour un tiers un avantage pécuniaire en exploitant une information d’initié ou une recommandation fondée sur cette information afin d’acquérir ou d’aliéner des valeurs mobilières admises à la négociation sur une plate-forme de négociation ou auprès d’un système de négociation fondé sur la TRD ayant son siège en Suisse, ou afin d’utiliser des dérivés relatifs à ces valeurs.[^77]
 
 ###### Art. 155 Manipulation de cours
 
 <sup>1</sup>
 
-Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, dans le but d’influencer notablement le cours de valeurs mobilières admises à la négociation sur une plate-forme de négociation ou auprès d’un système de négociation fondé sur la TRD ayant son siège en Suisse afin d’obtenir pour lui-même ou pour un tiers un avantage pécuniaire:[^77]
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, dans le but d’influencer notablement le cours de valeurs mobilières admises à la négociation sur une plate-forme de négociation ou auprès d’un système de négociation fondé sur la TRD ayant son siège en Suisse afin d’obtenir pour lui-même ou pour un tiers un avantage pécuniaire:[^78]
 
 - a. diffuse sciemment des informations fausses ou trompeuses;
 - b. effectue des achats et des ventes de ces valeurs mobilières, imputés directement ou indirectement à la même personne ou à des personnes liées dans ce but.
@@ -1962,9 +1968,9 @@ Le Conseil fédéral détermine quelles opérations sur dérivés encore ouverte
 
 <sup>2</sup> L’al. 1 s’applique également aux participations qui, le 1<sup>er</sup> mai 2013, n’étaient pas régies par les dispositions relatives aux OPA.
 
-###### Art. 163a[^78] Disposition transitoire relative à la modification du 17 mars 2023
+###### Art. 163a[^79] Disposition transitoire relative à la modification du 17 mars 2023
 
-Les plates-formes de négociation étrangères qui disposent, à l’entrée en vigueur de la modification du 17 mars 2023, d’une reconnaissance de la FINMA fondée sur l’ordonnance du 30 novembre 2018 concernant la reconnaissance de plates-formes étrangères pour la négociation de titres de participation de sociétés ayant leur siège en Suisse[^79] n’ont pas besoin d’obtenir de nouvelle reconnaissance conformément à l’art. 41*a*.
+Les plates-formes de négociation étrangères qui disposent, à l’entrée en vigueur de la modification du 17 mars 2023, d’une reconnaissance de la FINMA fondée sur l’ordonnance du 30 novembre 2018 concernant la reconnaissance de plates-formes étrangères pour la négociation de titres de participation de sociétés ayant leur siège en Suisse[^80] n’ont pas besoin d’obtenir de nouvelle reconnaissance conformément à l’art. 41*a*.
 
 ### Section 4 Référendum et entrée en vigueur
 
@@ -1976,9 +1982,9 @@ Les plates-formes de négociation étrangères qui disposent, à l’entrée en 
 
 <sup>3</sup> Il ne met en vigueur les art. 112 à 115 (obligation de négocier sur une plate-forme de négociation ou un système organisé de négociation) que si le contexte international l’exige.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2016[^80]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2016[^81]
 
-Art. 112 à 115[^81]: 1<sup>er</sup> août 2017
+Art. 112 à 115[^82]: 1<sup>er</sup> août 2017
 
 Annexe
 
@@ -1988,7 +1994,7 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^82]
+…[^83]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -2062,13 +2068,14 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^70]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
 [^71]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
 [^72]: Nouvelle teneur selon l’annexe ch. II 18 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^73]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^73]: Introduit par le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 33; FF 2022 3127; 2023 723).
 [^74]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
 [^75]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
 [^76]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
 [^77]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
-[^78]: Introduit par le ch. I de la LF du 17 mars 2023 (Reconnaissance de plates-formes étrangères pour la négociation de titres de participation de sociétés ayant leur siège en Suisse), en vigueur du 1er janv. 2024 au 31 déc. 2028 (RO 2023 731; FF 2022 1673).
-[^79]: RS 958.2
-[^80]: ACF du 25 nov. 2015
-[^81]: O du 5 juil. 2017 (RO 2017 3713).
-[^82]: Les mod. peuvent être consultées au RO 2015 5339.
+[^78]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^79]: Introduit par le ch. I de la LF du 17 mars 2023 (Reconnaissance de plates-formes étrangères pour la négociation de titres de participation de sociétés ayant leur siège en Suisse), en vigueur du 1er janv. 2024 au 31 déc. 2028 (RO 2023 731; FF 2022 1673).
+[^80]: RS 958.2
+[^81]: ACF du 25 nov. 2015
+[^82]: O du 5 juil. 2017 (RO 2017 3713).
+[^83]: Les mod. peuvent être consultées au RO 2015 5339.
