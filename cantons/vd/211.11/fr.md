@@ -3,438 +3,183 @@ jurisdiction: "VD"
 number: "211.11"
 title: "LOI sur l'état civil"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/211276/fr"
+version: "2024-02-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/211.11?id=94fef531-940c-41b6-bd43-b982b75c037c"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18356"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2011 (Actuelle)
-Document généré le : 01.01.2022
-
 LOI
+
 sur l'état civil
+
 (LEC)
 
-211.11
+du 7 novembre 2023
 
-du 25 novembre 1987
 LE GRAND CONSEIL DU CANTON DE VAUD
-vu les articles 39 et suivants et 119 du Code civil suisse, 52 du titre final du Code civil suisse [A]
-vu l'article 29 de la loi du 30 novembre 1910 d'introduction du Code civil suisse
-vu l'ordonnance du Conseil fédéral sur l'état civil du 1er juin 1953 (OEC) [B]
+
+vu les articles 39 à 49 du Code civil suisse[^1] ainsi que les articles 52 et 54 de son Titre final
+
+vu l'ordonnance fédérale sur l'état civil du 28 avril 2004[^2]
+
+vu l'article 52 du code de droit privé judiciaire vaudois du 12 janvier 2010[^3]
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
-[A] Code civil suisse du 10 décembre 1907, RS 210
-[B] Ordonnance sur l'état civil du 28.04.2004 (RS 211.112.2)
 
-Chapitre I
-Art. 1
+# Chapitre I Dispositions générales
 
-Organisation
-Arrondissements 3
+###### Art. 1 Objet
 
-1 Le Conseil d'Etat délimite les arrondissements de l'état civil en tenant compte notamment des
+<sup>1</sup> La présente loi a notamment pour objet :
 
-conditions géographiques et démographiques du canton. Il fixe la dénomination de chaque
-arrondissement.
+- a. de désigner les autorités compétentes en matière d'état civil et leur champ d'activité ;
+- b. de définir les principes d'organisation de l'état civil vaudois ;
+- c. de réglementer les rapports de service des officiers de l'état civil et des autres personnes employées à l'état civil ;
+- d. de régler la surveillance de l'état civil.
 
-2 Le Département des institutions et des relations extérieures (ci-après : le département)[C] désigne la
+###### Art. 2 Arrondissement
 
-localité de l'arrondissement dans laquelle doit se trouver le bureau de l'état civil. Cette localité
-constitue le siège de l'arrondissement.
-[C] Voir l'organigramme de l'Etat de Vaud
+<sup>1</sup> Le canton de Vaud forme un seul arrondissement d'état civil, désigné « office de l'état civil du canton de Vaud », dont le siège est à Lausanne.
 
-Art. 2
+###### Art. 3 Conseil d'Etat
 
-Nomination
+<sup>1</sup> Le Conseil d'Etat édicte les dispositions d'exécution du droit fédéral et du droit cantonal.
 
-1 Le département nomme les officiers de l'état civil et les suppléants ordinaires et extraordinaires.
+<sup>2</sup> Le règlement précise, notamment, les aspects suivants :
 
-3
+- a. l'organisation des autorités cantonales d'état civil ;
+- b. l'engagement et la formation des officiers de l'état civil et du personnel employé à l'état civil ;
+- c. la gestion des activités relevant de l'état civil ;
+- d. la surveillance des opérations et des activités relatives à l'état civil ;
+- e. la conservation des pièces justificatives et l'archivage des registres.
 
-Modifié par la loi du 08.11.1999 entrée en vigueur le 01.01.2000
+###### Art. 4 Autorité de surveillance
 
-1
+<sup>1</sup> Le service en charge de l'état civil[^4] (ci-après : le service) est l'autorité cantonale de surveillance compétente au sens de l'article 45 du Code civil[^1] (CC).
 
-Art. 3
+<sup>2</sup> Il exerce les attributions que le Code civil[^1] et l'ordonnance fédérale sur l'état civil[^2] (OEC) réservent à cette autorité, notamment :
 
-…3
+- a. il exerce la surveillance sur l'office de l'état civil et procède aux inspections nécessaires ;
+- b. il assiste et conseille les officiers de l'état civil ;
+- c. il collabore à la tenue du registre électronique et aux procédures liées à l'enregistrement des déclarations et des événements d'état civil ;
+- d. il décide de la reconnaissance et de la transcription des actes et des faits d'état civil survenus à l'étranger et des décisions relatives à l'état civil prises par des autorités étrangères ;
+- e. il procède à l'engagement des personnes employées dans le domaine de l'état civil ;
+- f. il assure la formation et le perfectionnement des officiers de l'état civil et des personnes employées par l'autorité cantonale de surveillance ;
+- g. il pourvoit à la conservation des données des registres conventionnels tenus sur papier ou sous forme électronique depuis 1876 selon l'article 6a, al. 1 OEC et des pièces justificatives ;
+- h. il assure l'archivage des registres ;
+- i. il intente les actions en constatation d'état civil et les actions en inscription, en rectification ou en radiation de données litigieuses relatives à l'état civil (art. 42 CC).
 
-Art. 4
+###### Art. 5 Compétences propres du département en charge de l'état civil
 
-… 3, 5
+<sup>1</sup> Le département en charge de l'état civil[^4] est l'autorité compétente pour :
 
-Art. 5
+- a. autoriser un changement de nom et de prénom (art. 30, al. 1 CC) ;
+- b. prononcer l'adoption (art. 268 CC).
 
-Emoluments 3, 5
+###### Art. 6 Personnel de l'état civil
 
-a) officiers de l'état civil
+<sup>1</sup> Les officiers d'état civil sont engagés par le service et soumis à la législation sur le personnel de l'Etat[^5][^6]de Vaud sous réserve de l'alinéa 2 et des règles spécifiques prévues par la législation fédérale.
 
-1 Le Conseil d'Etat fixe dans un règlement[D] les émoluments dus par les communes.
+<sup>2</sup> Le service peut poser des conditions supplémentaires à la fonction d'officier d'état civil, à la formation et à la prise en charge de la formation de base (art. 4, al. 6 OEC).
 
-a.
+<sup>3</sup> Les officiers de l'état civil ainsi que les collaborateurs de l'office et de l'autorité de surveillance de l'état civil exécutent les tâches qui leur incombent en vertu du droit fédéral.
 
-...
+# Chapitre II Dispositions particulières concernant des opérations d'enregistrement et des actes de procédure exécutés par les autorités d'état civil
 
-b.
+###### Art. 7 Célébration des mariages
 
-...
-[D] Règlement du 10.01.2007 d'application de la loi du 25.11.1987 sur l'état civil (BLV 211.11.1)
+<sup>1</sup> Le service prévoit des salles communales où les mariages peuvent être célébrés.
 
-Art. 6
+<sup>2</sup> Les salles précitées sont aménagées aux frais de la commune où elles sont situées, dans un bâtiment communal qui se prête à cet usage. Elles doivent être agréées par le service.
 
-… 1, 3, 5
+<sup>3</sup> La célébration des mariages peut aussi avoir lieu dans des salles particulières préalablement agréées par le service conformément à l'art. 1a, al. 4 OEC.
 
-Chapitre II
-Art. 7
+<sup>4</sup> Le service règle les heures de célébration des mariages.
 
-Autorités compétentes et responsabilité
+###### Art. 8 Documents étrangers
 
-Autorité de surveillance 3, 5
+<sup>1</sup> Les décisions et les actes étrangers concernant l'état civil doivent en principe être des documents originaux, complets et actuels.
 
-1 Le département est l'autorité cantonale de surveillance au sens de l'article 45 du Code civil [A] . Il
+<sup>2</sup> L'officier ainsi que le collaborateur de l'autorité de surveillance peuvent accorder des exceptions à l'obligation, prévue à l'art. 3, al. 4 OEC, d'accompagner d'une traduction certifiée les actes dressés dans une autre langue que les langues officielles suisses.
 
-exerce son action par l'intermédiaire de l'inspectorat.
+<sup>3</sup> L'autorité cantonale de surveillance peut demander l'examen de l'authenticité des décisions ou des actes d'état civil étrangers et leur légalisation par la représentation suisse compétente.
 
-2 Il exerce les attributions que le Code civil et l'ordonnance fédérale sur l'état civil[B] réservent à cette
+###### Art. 9 Enfant trouvé
 
-autorité.
+<sup>1</sup> L'autorité compétente pour recevoir l'annonce de la découverte d'un enfant de filiation inconnue au sens de l'article 38, al. 1 OEC est le syndic de la commune sur le territoire duquel l'enfant est trouvé.
 
-3 Il assure la formation des officiers de l'état civil.
-4 Il pourvoit à la conservation des données de l'état civil conformément à l'article 39 du Code civil.
+<sup>2</sup> Le syndic procède à l'annonce de naissance à l'office de l'état civil du canton de Vaud dans le délai de trois jours, en se conformant à l'article 38 OEC.
 
-[A] Code civil suisse du 10 décembre 1907, RS 210
-[B] Ordonnance sur l'état civil du 28.04.2004 (RS 211.112.2)
+###### Art. 10 Adoption et changement de nom
 
-Art. 8
+<sup>1</sup> La demande d'adoption et de changement de nom et de prénom est adressée par écrit au département qui peut prendre les mesures d'instruction nécessaires.
 
-Responsabilité 3, 5
+<sup>2</sup> Le département peut procéder à une enquête. S'il prévoit de rejeter la requête, il doit entendre le requérant au préalable.
 
-1 L'Etat est responsable de tout dommage illicite causé, dans l'exercice de leur fonction, par des
+<sup>3</sup> En cas de décision favorable, le département s'assure que les communications prévues aux articles 49, alinéa 1, lettre b et 49a, alinéa 1, lettre b OEC et, cas échéant, les communications prévues par le droit cantonal, sont effectuées.
 
-personnes qui travaillent dans le domaine de l'état civil, conformément à l'article 46 du Code civil [A] .
-2…
+# Chapitre III Recours et contraventions
 
-[A] Code civil suisse du 10 décembre 1907, RS 210
+###### Art. 11 Recours
 
-3
-5
-1
+<sup>1</sup> Les décisions de l'office de l'état civil peuvent faire l'objet d'un recours à l'autorité cantonale de surveillance, sous réserve de l'alinéa 2.
 
-Modifié par la loi du 08.11.1999 entrée en vigueur le 01.01.2000
-Modifié par la loi du 20.01.2004 entrée en vigueur le 01.04.2004
-Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
+<sup>2</sup> Si l'autorité cantonale de surveillance a, dans un cas d'espèce, prescrit à l'office de l'état civil de prendre une décision ou lui a donné des instructions sur le contenu de cette décision, le recours s'exerce au Tribunal cantonal.
 
-2
+###### Art. 12 Contraventions
 
-Chapitre III
-Art. 9
+<sup>1</sup> L'autorité compétente pour poursuivre et juger les contraventions conformément à l'article 91 OEC[^2] est le préfet. La procédure est réglée par la loi du 19 mai 2009 d'introduction du Code de procédure pénale suisse[^7].
 
-Locaux
+# Chapitre IV Protection des données personnelles
 
-Bureau de l'état civil et fourniture du matériel 5
+###### Art. 13 Traitement et sécurité des données
 
-1…
-2…
-3 Le département est seul compétent pour autoriser le déplacement d'un bureau et pour en fixer les
+<sup>1</sup> Les autorités vaudoises de l'état civil peuvent traiter les données personnelles et les pièces justificatives d'état civil nécessaires à l'accomplissement de leurs tâches légales et à l'enregistrement des personnes et des événements d'état civil dans le registre de l'état civil électronique par un système de gestion électronique des dossiers (GED).
 
-heures d'ouverture.
+<sup>2</sup> La protection, la sécurité et la conservation des données concernant l'état civil contenues dans le GED sont régies par le droit fédéral.
 
-Art. 10
+# Chapitre V Emoluments
 
-Salle des mariages et d'enregistrement des partenariats 3, 5, 6
+###### Art. 14 Émoluments en matière d'état civil
 
-1 Dans chaque arrondissement, il y a des salles affectées à la célébration des mariages et à
+<sup>1</sup> Le service perçoit les émoluments, les frais et les débours pour les opérations d'état civil effectuées par les officiers de l'état civil et l'autorité cantonale de surveillance selon la législation fédérale.
 
-l'enregistrement des partenariats qui doivent en règle générale se trouver dans la localité principale de
-l'arrondissement et qui ont en principe une affectation commune. Le Conseil d'Etat fixe dans un
-règlement [D] le nombre et le lieu de telles autres salles d'un même arrondissement.
-2 Les salles précitées sont aménagées aux frais de la commune, dans un bâtiment communal qui se
+###### Art. 15 Émoluments perçus par le département pour ses tâches propres
 
-prête à cet usage; elles doivent être agréées par le département.
+<sup>1</sup> Le département perçoit, pour ses domaines de compétence propre, les émoluments suivants :
 
-[D] Règlement du 10.01.2007 d'application de la loi du 25.11.1987 sur l'état civil (BLV 211.11.1)
+- a. Prononcé d'adoption : Fr. 400.-- à Fr. 2'000.--
+- b. Autorisation de changer de nom ou prénom : Fr. 150.-- à Fr. 2'000.--
 
-Chapitre IV
-Art. 11
+<sup>2</sup> En plus des émoluments prévus à l'alinéa premier, le département peut percevoir un émolument de 75 francs par demi-heure pour les frais spéciaux.
 
-Opérations
+<sup>3</sup> Les frais spéciaux comprennent notamment les frais de recherche, d'étude, d'instruction, d'expertise, d'inspection locale, de communication de dossier ou de renseignements, de recherche dans les archives ou pour d'autres opérations analogues non spécialement prévues, ainsi que les débours (frais de port, téléphone, frais de consultation, de copies de dossier, etc.) liées à des procédures ou à des demandes particulières.
 
-Fiancés ou partenaires étrangers 3, 6
+<sup>4</sup> Le département peut exiger le dépôt préalable d'une avance de frais équivalente aux émoluments, frais spéciaux et débours.
 
-1 Les documents de la procédure préparatoire sont soumis à l'examen du département si l'un des
+<sup>5</sup> La dispense de payer tout ou partie des émoluments, frais spéciaux et débours peut être accordée dans les cas d'indigence dûment constatés.
 
-fiancés ou futurs partenaires enregistrés n'est pas de nationalité suisse. Le département peut accorder
-des dispenses.
+# Chapitre VI Dispositions abrogatoires et finales
 
-Art. 11a
+###### Art. 16 Abrogation du droit en vigueur
 
-Célébration du mariage et de l'enregistrement du partenariat 3, 5, 6
+<sup>1</sup> La loi sur l'état civil du 25 novembre 1987 est abrogée.
 
-1 Le Conseil d'Etat fixe dans un règlement [D] les heures de célébration des mariages et des
+###### Art. 17 Approbation fédérale
 
-enregistrements des partenariats.
+<sup>1</sup> La présente loi est soumise à l'approbation de la Confédération (art. 49 al. 3 CC).
 
-[D] Règlement du 10.01.2007 d'application de la loi du 25.11.1987 sur l'état civil (BLV 211.11.1)
+###### Art. 18 Entrée en vigueur
 
-Art. 12
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84 alinéa 1, lettre a, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-Documents étrangers 3
-
-1 L'autorité de surveillance peut faire authentifier tout document étranger par la représentation suisse
-
-compétente.
-2…
-3…
-
-5
-3
-6
-
-Modifié par la loi du 20.01.2004 entrée en vigueur le 01.04.2004
-Modifié par la loi du 08.11.1999 entrée en vigueur le 01.01.2000
-Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
-
-3
-
-4…
-
-Art. 13
-
-Inscriptions
-
-1 Les inscriptions dans les registres électroniques de l'état civil, les extraits et les communications sont
-
-rédigés en français.
-
-2 Les noms de famille et les prénoms appartenant aux langues nationales sont inscrits tels qu'ils
-
-figurent dans les actes d'état civil ou, à ce défaut, dans les autres pièces probantes.
-
-3 Ceux qui appartiennent à une langue étrangère sont inscrits aussi exactement que possible en lettres
-
-latines.
-
-Art. 14
-
-Reconnaissances 3
-
-1 Lorsque l'auteur d'une reconnaissance ou l'enfant reconnu n'est pas de nationalité suisse, l'officier de
-
-l'état civil auprès duquel les pièces ont été déposées les transmet, pour examen, au département. Celuici peut accorder des dispenses.
-2…
-3…
-
-Chapitre V
-Art. 15
-
-Procédures judiciaires
-
-Rectifications et constatation d'état civil 3, 8
-
-1 Dans les procès en rectification ou en constatation d'état civil, le président du tribunal
-
-d'arrondissement statue après avoir cas échéant procédé aux publications que lui recommande
-l'autorité cantonale de surveillance consultée (art. 42, al. 1 CC [A] ).
-[A] Code civil suisse du 10 décembre 1907, RS 210
-
-3
-8
-
-Modifié par la loi du 08.11.1999 entrée en vigueur le 01.01.2000
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-
-4
-
-Art. 16
-
-… 3, 4, 8
-
-Art. 17
-
-…8
-
-Art. 18
-
-… 3, 5, 8
-
-Art. 19
-
-… 3, 8
-
-Art. 20
-
-… 3, 8
-
-Art. 21
-
-…8
-
-Art. 22
-
-…8
-
-Art. 23
-
-…8
-
-Art. 24
-
-…8
-
-Art. 25
-
-… 3, 8
-
-Art. 26
-
-… 2, 3, 4, 6, 8
-
-Chapitre VI
-Art. 27
-
-Procédures administratives
-
-Changement de nom 8
-
-1 La demande de changement de nom, ou de prénom, est adressée par écrit au département qui peut
-
-prendre les mesures d'instruction nécessaires.
-
-2 Si le département prévoit de rejeter la requête, il doit entendre le requérant au préalable.
-3 S'il admet la requête, il procède aux communications prévues par l'article 41 de l'ordonnance sur l'état
-
-civil du 28 avril 2004[B] et 29 du code de droit privé judiciaire vaudois [E] .
-[B] Ordonnance sur l'état civil du 28.04.2004 (RS 211.112.2)
-
-[E] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-
-Art. 28
-
-Communication d'actes étrangers 8
-
-1 Lorsque le département ordonne la transcription d'une décision ou d'un acte provenant de l'étranger,
-
-la communication prévue par l'ordonnance sur l'état civil (art. 23, al. 2 OEC [F] ) incombe à l'officier de
-l'état civil et le département donne les instructions nécessaires.
-
-3
-4
-8
-5
-2
-6
-
-Modifié par la loi du 08.11.1999 entrée en vigueur le 01.01.2000
-Modifié par la loi du 30.01.2001 entrée en vigueur le 17.04.2001
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-Modifié par la loi du 20.01.2004 entrée en vigueur le 01.04.2004
-Modifié par la loi du 27.02.1990 entrée en vigueur le 27.02.1990
-Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
-
-5
-
-[F] Ordonnance du 28.04.2004 sur l’état civil (RS 211.112.2)
-
-Art. 29
-
-Enfant trouvé
-
-1 Celui qui trouve un enfant d'origine inconnue est tenu d'en informer immédiatement le syndic de la
-
-commune sur le territoire de laquelle l'enfant a été trouvé.
-
-2 Le syndic fait la déclaration de naissance à l'office de l'état civil compétent dans le délai de trois jours
-
-en se conformant aux prescriptions de l'article 72 OEC[B].
-
-[B] Ordonnance sur l'état civil du 28.04.2004 (RS 211.112.2)
-
-Art. 30
-
-…3
-
-Chapitre VII
-Art. 31
-
-Recours, mesures disciplinaires et contravention
-
-Recours 3, 7
-
-1 Les décisions de l'officier de l'état civil sont susceptibles de recours au département.
-2…
-3…
-4 Au surplus, la loi sur la procédure administrative [G] est applicable aux décisions rendues en vertu de la
-
-présente loi, ainsi qu'aux recours contre dites décisions.
-
-[G] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-Art. 32
-
-Mesures disciplinaires 3, 8
-
-1 En matière disciplinaire, les officiers de l'état civil et autres employés des offices sont passibles des
-
-sanctions prévues par l'article 47 du Code civil [A] .
-
-2 Le département instruit l'enquête d'office ou sur plainte. Une suspension peut être prononcée.
-3 Les faits sont consignés dans un rapport qui est communiqué à l'intéressé en l'invitant à se
-
-déterminer par écrit ou à demander son audition, dans un délai de dix jours.
-
-4 L'audition, à laquelle l'intéressé peut se faire assister, fait l'objet d'un procès-verbal signé par
-
-l'intéressé.
-
-5 Le chef du département notifie sa décision motivée, avec indication des voies et des délais de
-
-recours.
-
-6 La même procédure s'applique dans le cas du renvoi prévu à l'article 87 OEC [F] .
-
-3
-7
-8
-
-Modifié par la loi du 08.11.1999 entrée en vigueur le 01.01.2000
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-
-6
-
-[A] Code civil suisse du 10 décembre 1907, RS 210
-[F] Ordonnance du 28.04.2004 sur l’état civil (RS 211.112.2)
-
-Art. 33
-
-Contraventions
-
-1 Les contraventions à l'ordonnance du Conseil fédéral sur l'état civil sont réprimées par le préfet,
-
-conformément à la loi sur la répression des contraventions [H] .
-[H] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-
-Chapitre VIII
-
-Dispositions abrogatoires et finales
-
-Art. 34
-1 La loi du 23 février 1959 sur l'état civil est abrogée.
-
-Art. 35
-
-Entrée en vigueur
-
-1 Sous réserve des dispositions constitutionnelles et de l'approbation du Conseil fédéral, la présente loi
-
-entrera en vigueur le 1er janvier 1988.
-
-Art. 36
-1 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à
-
-l'article 27, chiffre 2, de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté,
-conformément à l'article 35 ci-dessus.
-
-7
+[^1]: Code civil suisse du 10.12.1907, RS 210
+[^2]: Ordonnance du 28.04.2004 sur l'état civil, RS 211.112.2
+[^3]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^4]: Voir l'organigramme de l'Etat de Vaud
+[^5]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
+[^6]: Règlement du 09.12.2002 d'application de la loi du 12.11. 2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
+[^7]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
