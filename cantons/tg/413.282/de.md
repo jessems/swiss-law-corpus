@@ -3,219 +3,141 @@ jurisdiction: "TG"
 number: "413.282"
 title: "Reglement über die Maturitätsprüfungen an der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2008-02-01"
-source: "https://www.lexfind.ch/tolv/214336/de"
+version: "2024-02-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/413.282/versions/2755/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17958"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.282
 
-Reglement über die Maturitätsprüfungen an der
-Thurgauisch-Schaffhauserischen Maturitätsschule für
-Erwachsene
-vom 5. Dezember 1995 (Stand 1. Februar 2008)
+Reglement über die Maturitätsprüfungen an der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene
 
-§ 1
-Zulassung
-1 Zur Prüfung wird zugelassen, wer die Schule ab dem sechsten Semester regulär besucht hat. *
-2 Die Zulassung zu den Prüfungen kann verweigert werden, wenn die zulässige Absenzenzahl im Prüfungssemester überschritten worden ist.
-§ 2
-Organisation
-1 Die Prüfung steht unter der Leitung der Rektorin oder des Rektors. Diese bestimmen die Prüfungsdaten und legen die Prüfungsdauer in den einzelnen Fächern fest.
-Sie bezeichnen die zulässigen Hilfsmittel.
-2 Die Prüfung wird in der Regel von Lehrkräften abgenommen, welche die Studierenden in den Prüfungsfächern unterrichtet haben.
-§ 3
-Prüfungskommission
-1 Die Aufsichtskommission ernennt auf Vorschlag der Rektorin oder des Rektors die
-Expertinnen und Experten. Diese überwachen die mündlichen Prüfungen und wirken
-bei der Notengebung mit.
-2 Die prüfenden Lehrkräfte bilden zusammen mit den Expertinnen und Experten die
-Prüfungskommission.
+vom 05.12.1995 (Stand 01.02.2024)
+
+Erlassen von der Aufsichtskommission der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene.
+
+###### § 1 Zulassung
+
+<sup>1</sup> Zur Prüfung wird zugelassen, wer die Schule ab dem sechsten Semester regulär besucht hat. \*
+
+<sup>2</sup> Die Zulassung zu den Prüfungen kann verweigert werden, wenn die zulässige Absenzenzahl im Prüfungssemester überschritten worden ist.
+
+###### § 2 Organisation
+
+<sup>1</sup> Die Prüfung steht unter der Leitung der Rektorin oder des Rektors. Diese bestimmen die Prüfungsdaten und legen die Prüfungsdauer in den einzelnen Fächern fest. Sie bezeichnen die zulässigen Hilfsmittel.
+
+<sup>2</sup> Die Prüfung wird in der Regel von Lehrkräften abgenommen, welche die Studierenden in den Prüfungsfächern unterrichtet haben.
+
+###### § 3 Prüfungskommission
+
+<sup>1</sup> Die Aufsichtskommission ernennt auf Vorschlag der Rektorin oder des Rektors die Expertinnen und Experten. Diese überwachen die mündlichen Prüfungen und wirken bei der Notengebung mit.
+
+<sup>2</sup> Die prüfenden Lehrkräfte bilden zusammen mit den Expertinnen und Experten die Prüfungskommission.
+
 Den Vorsitz führt die Rektorin oder der Rektor.
-3 Die Prüfungskommission hält die Prüfungsergebnisse fest und entscheidet über das
-Bestehen der Maturität. Sie kann unter Würdigung aller Umstände eine einzelne Maturitätsnote verbessern.
-§ 4*
-Maturitätsfächer
-1 Maturitätsfächer sind:
-1.
-Deutsch
-2.
-Französisch
-3.
-Englisch
-4.
-Mathematik
 
-* Änderungstabelle am Schluss des Erlasses
+<sup>3</sup> Die Prüfungskommission hält die Prüfungsergebnisse fest und entscheidet über das Bestehen der Maturität. Sie kann unter Würdigung aller Umstände eine einzelne Maturitätsnote verbessern.
 
-1
+###### § 4 \* Maturitätsfächer
 
-413.282
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
+<sup>1</sup> Maturitätsfächer sind:
 
-R Maturitätsprüfung-Maturitätschule für Erwachsene TG/SH
+- 1. Deutsch
+- 2. Französisch
+- 3. Englisch
+- 4. Mathematik
+- 5. Biologie
+- 6. Chemie
+- 7. Physik
+- 8. Geschichte
+- 9. Geographie
+- 10. Bildnerisches Gestalten
+- 11. Schwerpunktfach oder -fächergruppe
+- 12. Ergänzungsfach
+- 13. Maturaarbeit
 
-Biologie
-Chemie
-Physik
-Geschichte
-Geographie
-Bildnerisches Gestalten
-Schwerpunktfach oder -fächergruppe
-Ergänzungsfach
-Maturaarbeit
+###### § 5 \* Maturaarbeit
 
-§ 5*
-Maturaarbeit
-1 Die Maturaarbeit wird von einer Lehrkraft in den Fächern Deutsch, Französisch,
-Englisch, Mathematik, dem Schwerpunktfach oder dem Ergänzungsfach betreut und
-auf Grund des Arbeitsprozesses, der schriftlichen Arbeit und der mündlichen Präsentation benotet.
-§ 6
-Prüfungsfächer
-1 Eine Prüfung wird in den folgenden Fächern durchgeführt:
-1.
-Deutsch
-2.
-Französisch
-3.
-Englisch
-4.
-Mathematik
-5.
-Schwerpunktfach oder -fächergruppe.
-2 In den Fächern 1 bis 4 wird schriftlich und mündlich geprüft, ebenfalls in den
-Schwerpunktfächern Latein, Italienisch sowie Wirtschaft und Recht.
-3 In der Schwerpunktfächergruppe Physik/Anwendungen der Mathematik wird in
-beiden Einzelfächern schriftlich geprüft. Zusätzlich wird eine mündliche Prüfung in
-Physik abgenommen.
-4 In der Schwerpunktfächergruppe Biologie/Chemie wird in beiden Einzelfächern
-schriftlich geprüft. Zusätzlich wird eine mündliche Prüfung in Biologie abgenommen.
-§ 7
-Prüfungsdauer
-1 Die schriftlichen Prüfungen dauern in jedem Fach mindestens zwei, höchstens aber
-vier Stunden.
-2 Die mündlichen Prüfungen dauern pro Fach und Studierende oder Studierenden je
-eine Viertelstunde.
+<sup>1</sup> Die Maturaarbeit wird von einer Lehrkraft in einem an der Maturitätsabteilung erteilten Fach betreut und auf Grund des Arbeitsprozesses, der schriftlichen Arbeit und der mündlichen Präsentation benotet. \*
 
-2
+###### § 6 Prüfungsfächer
 
-R Maturitätsprüfung-Maturitätschule für Erwachsene TG/SH
+<sup>1</sup> Eine Prüfung wird in den folgenden Fächern durchgeführt:
 
-§ 8
+- 1. Deutsch
+- 2. Französisch
+- 3. Englisch
+- 4. Mathematik
+- 5. Schwerpunktfach oder -fächergruppe.
 
-413.282
+<sup>2</sup> In den Fächern 1 bis 4 wird schriftlich und mündlich geprüft, ebenfalls in den Schwerpunktfächern Latein, Italienisch sowie Wirtschaft und Recht.
 
-Prüfungsnote
+<sup>3</sup> In der Schwerpunktfächergruppe Physik/Anwendungen der Mathematik wird in beiden Einzelfächern schriftlich geprüft. Zusätzlich wird eine mündliche Prüfung in Physik abgenommen.
 
-Alle Prüfungen werden mit ganzen oder halben Noten bewertet. Die Prüfungsnoten
-werden als arithmetisches Mittel aus der schriftlichen und mündlichen Note, in den
-Fächergruppen aus den zwei schriftlichen und der mündlichen Note errechnet.
-1
+<sup>4</sup> In der Schwerpunktfächergruppe Biologie/Chemie wird in beiden Einzelfächern schriftlich geprüft. Zusätzlich wird eine mündliche Prüfung in Biologie abgenommen.
 
-§ 9
-Erfahrungsnote
-1 Die Erfahrungsnote ist das arithmetische Mittel der beiden letzten Zeugnisnoten. In
-den Fächergruppen werden die einzelnen Fächer gleichgewichtet berücksichtigt.
-2 Fehlen in einem Fach die Grundlagen für die Erfahrungsnote, so kann sie durch
-eine Prüfung ermittelt werden.
-§ 10
-Maturitätsnote
-1 In den Prüfungsfächern wird die Maturitätsnote aus dem auf halbe Noten gerundeten arithmetischen Mittel von Erfahrungsnote und Prüfungsnote gebildet, in den übrigen Fächern ist die auf halbe Noten gerundete Erfahrungsnote auch Maturitätsnote.
-2 Zwischenrundungen bei Erfahrungs- und Prüfungsnoten sind ausgeschlossen.
-§ 11 *
-Bestehen der Prüfung
-1 Die Maturitätsprüfung ist bestanden, wenn in den Maturitätsfächern
-1.
-nicht mehr als vier Noten unter 4 erteilt wurden, und
-2.
-die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser
-ist als die Summe aller Notenabweichungen nach oben.
-§ 12
-Wiederholung der Prüfung
-1 Wer die Prüfung nicht bestanden hat, kann das letzte Schuljahr und die Prüfung
-einmal wiederholen.
-2 Es gelten die Erfahrungsnoten aus dem Repetitionsjahr.
-3 Abgebrochene Prüfungen zählen als nicht bestandene Prüfung.
-4 Studierende, welche in das Abschlusssemester promoviert worden sind und sich bis
-zum Semesterbeginn nicht abgemeldet haben, gelten für die Maturitätsprüfungen als
-angemeldet. Rückzüge dieser Anmeldungen zählen als nicht bestandene Maturitätsprüfung.
-§ 13
-Maturitätszeugnis
-1 Form und Inhalt des Maturitätszeugnisses richten sich nach Art. 20 des MaturitätsAnerkennungsreglementes (MAR).
+###### § 7 Prüfungsdauer
 
-3
+<sup>1</sup> Die schriftlichen Prüfungen dauern in jedem Fach mindestens zwei, höchstens aber vier Stunden.
 
-413.282
-§ 14
+<sup>2</sup> Die mündlichen Prüfungen dauern pro Fach und Studierende oder Studierenden je eine Viertelstunde.
 
-R Maturitätsprüfung-Maturitätschule für Erwachsene TG/SH
+###### § 8 Prüfungsnote
 
-Rechtsmittel
+<sup>1</sup> Alle Prüfungen werden mit ganzen oder halben Noten bewertet. Die Prüfungsnoten werden als arithmetisches Mittel aus der schriftlichen und mündlichen Note, in den Fächergruppen aus den zwei schriftlichen und der mündlichen Note errechnet.
 
-Entscheide der Prüfungskonferenz über das Nichtbestehen der Maturitätsprüfung
-können innert einer Frist von 20 Tagen mit Rekurs bei der Aufsichtskommission
-angefochten werden.
-1
+###### § 9 Erfahrungsnote
 
-§ 15 *
-Übergangsbestimmungen
-1 Die Maturitätsprüfung wird erstmals im Sommer 2011 nach dem neuen Recht
-durchgeführt.
+<sup>1</sup> Die Erfahrungsnote ist das arithmetische Mittel der beiden letzten Zeugnisnoten. In den Fächergruppen werden die einzelnen Fächer gleichgewichtet berücksichtigt.
 
-4
+<sup>2</sup> Fehlen in einem Fach die Grundlagen für die Erfahrungsnote, so kann sie durch eine Prüfung ermittelt werden.
 
-R Maturitätsprüfung-Maturitätschule für Erwachsene TG/SH
+###### § 10 Maturitätsnote
 
-413.282
+<sup>1</sup> In den Prüfungsfächern wird die Maturitätsnote aus dem auf halbe Noten gerundeten arithmetischen Mittel von Erfahrungsnote und Prüfungsnote gebildet, in den übrigen Fächern ist die auf halbe Noten gerundete Erfahrungsnote auch Maturitätsnote.
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-§ 1 Abs. 1
-§4
-§5
-§ 11
-§ 15
+<sup>2</sup> Zwischenrundungen bei Erfahrungs- und Prüfungsnoten sind ausgeschlossen.
 
-Beschluss
-05.12.1995
-29.03.1999
-29.11.2007
-29.11.2007
-29.11.2007
-29.11.2007
+###### § 11 \* Bestehen der Prüfung
 
-Inkrafttreten
-01.02.1997
-01.08.1999
-01.02.2008
-01.02.2008
-01.02.2008
-01.02.2008
+<sup>1</sup> Die Maturitätsprüfung ist bestanden, wenn in den Maturitätsfächern
 
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
+- 1. nicht mehr als vier Noten unter 4 erteilt wurden, und
+- 2. die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen nach oben.
 
-Amtsblatt
+###### § 12 Wiederholung der Prüfung
+
+<sup>1</sup> Wer die Prüfung nicht bestanden hat, kann das letzte Schuljahr und die Prüfung einmal wiederholen.
+
+<sup>2</sup> Es gelten die Erfahrungsnoten aus dem Repetitionsjahr.
+
+<sup>3</sup> Abgebrochene Prüfungen zählen als nicht bestandene Prüfung.
+
+<sup>4</sup> Studierende, welche in das Abschlusssemester promoviert worden sind und sich bis zum Semesterbeginn nicht abgemeldet haben, gelten für die Maturitätsprüfungen als angemeldet. Rückzüge dieser Anmeldungen zählen als nicht bestandene Maturitätsprüfung.
+
+###### § 13 Maturitätszeugnis
+
+<sup>1</sup> Form und Inhalt des Maturitätszeugnisses richten sich nach Art. 20 des Maturitäts-Anerkennungsreglementes (MAR).
+
+###### § 14 Rechtsmittel
+
+<sup>1</sup> Entscheide der Prüfungskonferenz über das Nichtbestehen der Maturitätsprüfung können innert einer Frist von 20 Tagen mit Rekurs bei der Aufsichtskommission angefochten werden.
+
+###### § 15 \* Übergangsbestimmungen
+
+<sup>1</sup> Die Maturitätsprüfung wird erstmals im Sommer 2011 nach dem neuen Recht durchgeführt.
+
 ABl. 27/1996
-24/1999
-7/2008
-7/2008
-7/2008
-7/2008
 
-5
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 05.12.1995 | 01.02.1997 | Erstfassung | ABl. 27/1996 |
+| § 1 Abs. 1 | 29.03.1999 | 01.08.1999 | geändert | 24/1999 |
+| § 4 | 29.11.2007 | 01.02.2008 | geändert | 7/2008 |
+| § 5 | 29.11.2007 | 01.02.2008 | geändert | 7/2008 |
+| § 5 Abs. 1 | 20.05.2023 | 01.02.2024 | geändert | 1/2 2024 |
+| § 11 | 29.11.2007 | 01.02.2008 | geändert | 7/2008 |
+| § 15 | 29.11.2007 | 01.02.2008 | geändert | 7/2008 |
