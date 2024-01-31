@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/180"
 title: "Ordinanza del DFI del 16 dicembre 2016 sulle derrate alimentari destinate alle persone con particolari esigenze nutrizionali (ODPPE)"
 short: "ODPPE"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2017-180-20230701-it-xml-3.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2017-180-20240201-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sulle derrate alimentari destinate<br>alle persone con part
 
 (ODPPE)
 
-del 16 dicembre 2016 (Stato 1° luglio 2023)
+del 16 dicembre 2016 (Stato 1° febbraio 2024)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -94,11 +94,11 @@ Agli alimenti per lattanti sono applicabili i seguenti requisiti:
   sono fabbricati con:
   - 1. le fonti proteiche definite nell’allegato 2 numero 2, e
   - 2. altri ingredienti, la cui idoneità alla particolare alimentazione dei lattanti sin dalla nascita è dimostrata da dati scientifici generalmente riconosciuti;
-- b. la composizione deve soddisfare i requisiti di cui all’allegato 2;
+- b.[^8] la composizione deve soddisfare i requisiti di cui agli allegati 2 e 3*a*;
 - c. gli alimenti per lattanti devono essere pronti al consumo con l’aggiunta di acqua potabile;
 - d.
   per la fabbricazione possono essere aggiunti esclusivamente le sostanze e i composti di cui all’allegato 1. A essi si applicano i seguenti criteri:
-  - 1. se possono essere utilizzati anche come additivi, i criteri di purezza di cui all’allegato 4 dell’ordinanza del 25 novembre 2013[^8] sugli additivi (OAdd),
+  - 1. se possono essere utilizzati anche come additivi, i criteri di purezza di cui all’allegato 4 dell’ordinanza del 25 novembre 2013[^9] sugli additivi (OAdd),
   - 2. se non possono essere utilizzati come additivi oppure se i criteri di purezza di cui all’allegato 4 OAdd non sono applicabili, i criteri di purezza riconosciuti da organismi internazionali.
 
 ###### Art. 7 Caratterizzazione: considerazioni generali
@@ -143,7 +143,7 @@ Non sono ammessi:
 
 <sup>1</sup>
 
-In deroga alle disposizioni di cui alla sezione 11 OID[^9]:
+In deroga alle disposizioni di cui alla sezione 11 OID[^10]:
 
 - a. la dichiarazione del valore nutritivo deve essere espressa per 100 ml del preparato pronto al consumo; tali informazioni possono inoltre essere espresse per 100 g;
 - b. il tenore di sale non deve essere indicato;
@@ -200,11 +200,11 @@ Agli alimenti di proseguimento si applicano i seguenti requisiti:
   sono fabbricati con:
   - 1. le fonti proteiche definite nell’allegato 3 numero 2, e
   - 2. altri ingredienti, la cui idoneità alla particolare alimentazione dei lattanti di età superiore a sei mesi e dei bambini nella prima infanzia è dimostrata da dati scientifici riconosciuti;
-- b. la composizione deve soddisfare i requisiti di cui all’allegato 3;
+- b.[^11] la composizione deve soddisfare i requisiti di cui agli allegati 3 e 3*a*;
 - c. devono essere pronti al consumo con l’aggiunta di acqua potabile;
 - d.
   devono essere aggiunte esclusivamente sostanze e composti di cui all’allegato 1. A tali sostanze e composti si applicano i seguenti criteri:
-  - 1. se possono essere utilizzati anche come additivi: i criteri di purezza di cui all’allegato 4 OAdd[^10],
+  - 1. se possono essere utilizzati anche come additivi: i criteri di purezza di cui all’allegato 4 OAdd[^12],
   - 2. se non possono essere utilizzati come additivi oppure se i criteri di purezza di cui all’allegato 4 OAdd non sono applicabili: i criteri di purezza riconosciuti da organismi internazionali.
 
 ###### Art. 14 Caratterizzazione: considerazioni generali
@@ -257,7 +257,7 @@ Non sono ammessi:
 
 <sup>1</sup>
 
-In deroga alle disposizioni di cui alla sezione 11 OID[^11]:
+In deroga alle disposizioni di cui alla sezione 11 OID[^13]:
 
 - a. la dichiarazione del valore nutritivo deve essere espressa per 100 ml del preparato pronto al consumo; tali informazioni possono inoltre essere espresse per 100 g;
 - b. il tenore di sale non deve essere indicato;
@@ -340,7 +340,7 @@ Oltre alle indicazioni di cui all’articolo 4, l’etichetta deve recare le seg
 - c. la quantità media dei singoli sali minerali e vitamine per i quali negli allegati 5 e 6 sono fissati tenori specifici per 100 g o 100 ml del prodotto disponibile in commercio e, se del caso, per ogni porzione del prodotto;
 - d. se necessario le istruzioni per la preparazione corretta e l’avvertenza di quanto sia importante seguirle.
 
-###### Art. 21[^12] Caratterizzazione: dichiarazione del valore nutritivo
+###### Art. 21[^14] Caratterizzazione: dichiarazione del valore nutritivo
 
 <sup>1</sup> La caratterizzazione del valore nutritivo può contenere il tenore medio delle sostanze indicate nell’allegato 1 per ogni 100 g o 100 ml del prodotto disponibile in commercio e, se del caso, per ogni porzione del prodotto, sempre che tale indicazione non sia già prevista dalle disposizioni dell’articolo 20 lettera c.
 
@@ -358,13 +358,15 @@ Oltre alle indicazioni di cui all’articolo 4, l’etichetta deve recare le seg
 
 <sup>4</sup> I prodotti pronti per la vendita o preparati sulla base delle indicazioni del fabbricante non devono contenere residui di prodotti fitosanitari superiori a 0,01 mg/kg per sostanza attiva.
 
-## Sezione 5:[^13] Requisiti applicabili agli alimenti per lattanti e agli alimenti di proseguimento relativi alle informazioni in materia di alimentazione dei lattanti e dei bambini nella prima infanzia
+## Sezione 5:[^15] Requisiti applicabili agli alimenti per lattanti e agli alimenti di proseguimento relativi alle informazioni in materia di alimentazione dei lattanti e dei bambini nella prima infanzia
 
-**Art. 22**a
+###### Art. 22a
 
 <sup>1</sup> Il materiale informativo di fabbricanti o distributori riprende le raccomandazioni dell’USAV per quanto riguarda l’alimentazione di lattanti e bambini nella prima infanzia.
 
-<sup>2</sup> Questo materiale informativo, in forma scritta o audiovisiva, sull’alimentazione dei lattanti destinato alle donne incinte e alle madri di lattanti e di bambini nella prima infanzia fornisce chiare informazioni su tutti i punti seguenti:
+<sup>2</sup>
+
+Questo materiale informativo, in forma scritta o audiovisiva, sull’alimentazione dei lattanti destinato alle donne incinte e alle madri di lattanti e di bambini nella prima infanzia fornisce chiare informazioni su tutti i punti seguenti:
 
 - a. i benefici e la superiorità dell’allattamento al seno;
 - b. l’alimentazione materna, la preparazione all’allattamento al seno e le modalità per assicurarne il mantenimento;
@@ -431,7 +433,7 @@ Oltre a quelle di cui all’articolo 4, sull’etichetta devono figurare le segu
 
 - a. la menzione che il prodotto deve essere utilizzato sotto sorveglianza medica;
 - b. la menzione se il prodotto sia adatto a essere utilizzato come unica fonte di nutrimento;
-- c.[^14] la dicitura «Indicato per la gestione dietetica di…», completata dal nome della malattia, del disturbo o dello stato patologico per i quali è previsto il prodotto;
+- c.[^16] la dicitura «Indicato per la gestione dietetica di…», completata dal nome della malattia, del disturbo o dello stato patologico per i quali è previsto il prodotto;
 - d. una descrizione delle proprietà e delle caratteristiche del prodotto che lo rendono indicato per la malattia, il disturbo o lo stato patologico per il cui regime alimentare esso è previsto, se necessario tenuto conto della lavorazione e formulazione particolari, con le indicazioni delle sostanze nutritive che sono state aumentate, diminuite, eliminate o altrimenti modificate;
 - e. i motivi che giustificano l’uso del prodotto.
 
@@ -451,7 +453,7 @@ Possono inoltre figurare le seguenti indicazioni:
 
 <sup>1</sup>
 
-Oltre a quelle di cui alla sezione 11 OID[^15], nella dichiarazione del valore nutritivo devono figurare le seguenti indicazioni:
+Oltre a quelle di cui alla sezione 11 OID[^17], nella dichiarazione del valore nutritivo devono figurare le seguenti indicazioni:
 
 - a. la quantità di ogni vitamina e sostanza minerale elencata nell’allegato 9 e contenuta nel prodotto;
 - b. la quantità di componenti di proteine, carboidrati e grassi o di altre sostanze nutritive e dei relativi componenti, qualora questa informazione sia necessaria per il corretto utilizzo del prodotto;
@@ -471,7 +473,7 @@ Oltre a quelle di cui alla sezione 11 OID[^15], nella dichiarazione del valore n
 Oltre agli articoli 28 e 29, agli alimenti a fini medici speciali sviluppati per soddisfare le esigenze nutrizionali dei lattanti si applicano i seguenti requisiti riguardanti la caratterizzazione:
 
 - a. sono ammesse illustrazioni grafiche che facilitino l’identificazione del prodotto e ne spieghino i metodi di preparazione;
-- b.[^16] non sono ammesse immagini di lattanti o altre immagini o diciture che possano idealizzare l’uso del prodotto;
+- b.[^18] non sono ammesse immagini di lattanti o altre immagini o diciture che possano idealizzare l’uso del prodotto;
 - c. la caratterizzazione deve garantire che tali prodotti siano chiaramente distinguibili dagli alimenti per lattanti e di proseguimento e deve escludere qualsiasi rischio di confusione, in particolare per quanto riguarda il testo, le immagini e i colori utilizzati.
 
 ###### Art. 31 Pubblicità degli alimenti a fini medici speciali sviluppati per soddisfare le esigenze nutrizionali dei lattanti
@@ -482,17 +484,19 @@ Oltre agli articoli 28 e 29, agli alimenti a fini medici speciali sviluppati per
 
 <sup>3</sup> I produttorie i distributori non devono offrire alla popolazione, in particolare alle donne in gravidanza, alle madri e ai membri delle relative famiglie, tali alimenti sotto forma di prodotti gratuiti o a basso prezzo, campioni o altri omaggi.
 
-# Capitolo 4: Alimenti per il controllo del peso[^17]
+# Capitolo 4:[^19] Alimenti per il controllo del peso[^20]
 
-# Sezione 1: Sostituti dell’intera razione alimentare giornaliera per il controllo del peso[^18]
+## Sezione 1: Sostituti dell’intera razione alimentare giornaliera per il controllo del peso[^21]
 
-###### Art. 32[^19] Definizione
+###### Art. 32 Definizione
 
 I sostituti dell’intera razione alimentare giornaliera per il controllo del peso sono alimenti di composizione particolare che, se utilizzati secondo le istruzioni del fabbricante, sostituiscono interamente il fabbisogno alimentare quotidiano.
 
-###### Art. 33[^20]
+###### Art. 33
 
-###### Art. 34[^21] Requisiti
+*Abrogato*
+
+###### Art. 34 Requisiti
 
 <sup>1</sup> I sostituti dell’intera razione alimentare giornaliera per il controllo del peso sono conformi ai requisiti relativi alla composizione di cui all’allegato 10.
 
@@ -500,13 +504,13 @@ I sostituti dell’intera razione alimentare giornaliera per il controllo del pe
 
 <sup>3</sup> I sostituti dell’intera razione alimentare giornaliera per il controllo del peso possono contenere ingredienti diversi dalle sostanze elencate all’allegato 10 solo se la loro idoneità è stata stabilita mediante dati scientifici generalmente accettati.
 
-###### Art. 35[^22] Caratterizzazione: disposizioni generali
+###### Art. 35 Caratterizzazione: disposizioni generali
 
 <sup>1</sup> La denominazione specifica è «sostituto dell’intera razione alimentare giornaliera per il controllo del peso».
 
 <sup>2</sup>
 
-Le informazioni obbligatorie di cui all’articolo 3 capoverso 1 OID[^23] sono integrate da:
+Le informazioni obbligatorie di cui all’articolo 3 capoverso 1 OID[^22] sono integrate da:
 
 - a. una dicitura indicante che il prodotto è destinato solo ad adulti obesi o in sovrappeso sani che intendono conseguire una riduzione del peso;
 - b. una dicitura indicante che il prodotto non dovrebbe essere utilizzato, senza il parere di un professionista della sanità, da donne in gravidanza o in allattamento, da adolescenti o da persone che soffrono di una determinata patologia;
@@ -519,9 +523,9 @@ Le informazioni obbligatorie di cui all’articolo 3 capoverso 1 OID[^23] sono i
 
 <sup>3</sup> La caratterizzazione, la presentazione e la pubblicità dei sostituti dell’intera razione alimentare giornaliera per il controllo del peso non fa alcun riferimento al ritmo o all’entità della perdita di peso conseguibili dal loro impiego.
 
-###### Art 35a[^24] Caratterizzazione: dichiarazione del valore nutritivo
+###### Art 35a Caratterizzazione: dichiarazione del valore nutritivo
 
-<sup>1</sup> Oltre alle informazioni di cui all’articolo 22 capoverso 1 OID[^25], la dichiarazione obbligatoria del valore nutritivo per i sostituti dell’intera razione giornaliera per il controllo del peso indica la quantità di ogni sostanza minerale e delle vitamine elencate nell’allegato 10 presenti nel prodotto.
+<sup>1</sup> Oltre alle informazioni di cui all’articolo 22 capoverso 1 OID[^23], la dichiarazione obbligatoria del valore nutritivo per i sostituti dell’intera razione giornaliera per il controllo del peso indica la quantità di ogni sostanza minerale e delle vitamine elencate nell’allegato 10 presenti nel prodotto.
 
 <sup>2</sup> La dichiarazione obbligatoria del valore nutritivo per i sostituti dell’intera razione alimentare giornaliera per il controllo del peso comprende inoltre la quantità di colina presente e, se aggiunte, di fibre alimentari.
 
@@ -553,13 +557,13 @@ Oltre alle informazioni di cui all’articolo 23 capoverso 1 OID, il contenuto d
 
 <sup>13</sup> La dicitura «dieta a basso contenuto calorico» può essere utilizzata per i sostituti dell’intera razione alimentare giornaliera per il controllo del peso, purché il valore energetico del prodotto sia compreso tra 3360 kJ/giorno (800 kcal/giorno) e 5040 kJ/giorno (1200 kcal/giorno).
 
-###### Art. 35b[^26] Indicazioni nutrizionali e sulla salute
+###### Art. 35b Indicazioni nutrizionali e sulla salute
 
 <sup>1</sup> I sostituti dell’intera razione giornaliera per il controllo del peso non recano indicazioni nutrizionali e sulla salute.
 
 <sup>2</sup> In deroga al capoverso 1, l’indicazione nutrizionale «fibre aggiunte» può essere utilizzata per i sostituti dell’intera razione alimentare giornaliera per il controllo del peso, a condizione che il contenuto di fibre alimentari del prodotto non sia inferiore a 10 g.
 
-## Sezione 2:[^27] Sostituto di un pasto per il controllo del peso
+## Sezione 2:[^24] Sostituto di un pasto per il controllo del peso
 
 ###### Art. 35c Definizione
 
@@ -595,7 +599,7 @@ Gli alimenti per sportivi possono contenere:
 - a. vitamine, sali minerali e altre sostanze di cui all’allegato 11 in base ai requisiti ivi stabiliti per i composti di cui all’allegato 12;
 - b.
   sostanze che:
-  - 1. sono ammesse ai sensi dell’ordinanza del DFI del 16 dicembre 2016[^28] sui nuovi tipi di derrate alimentari e il cui utilizzo negli alimenti per sportivi è previsto dalle condizioni di impiego,
+  - 1. sono ammesse ai sensi dell’ordinanza del DFI del 16 dicembre 2016[^25] sui nuovi tipi di derrate alimentari e il cui utilizzo negli alimenti per sportivi è previsto dalle condizioni di impiego,
   - 2. sono state autorizzate dall’USAV come nuove derrate alimentari e il cui utilizzo negli alimenti per sportivi è previsto dalle condizioni di impiego;
 - c. ulteriori alimenti, fatte salve le lettere a e b.
 
@@ -617,7 +621,7 @@ Su richiesta motivata l’USAV può:
 
 ###### Art. 40 Caratterizzazione
 
-<sup>1</sup> La denominazione specifica si basa sull’articolo 6 OID[^29].
+<sup>1</sup> La denominazione specifica si basa sull’articolo 6 OID[^26].
 
 <sup>2</sup> La caratterizzazione degli additivi è disciplinata dall’allegato 11, la denominazione di vitamine, sali minerali e altre sostanze dall’allegato 12.
 
@@ -625,12 +629,27 @@ Su richiesta motivata l’USAV può:
 
 L’aggiunta di colture batteriche vive deve essere indicata nell’elenco degli ingredienti e nella denominazione specifica come segue:
 
-- a. con la nomenclatura scientifica specifica secondo le prescrizioni dell’International Committee on Systematics of Prokaryotes[^30]; oppure
+- a. con la nomenclatura scientifica specifica secondo le prescrizioni dell’International Committee on Systematics of Prokaryotes[^27]; oppure
 - b. con l’indicazione «con batteri acidolattici».
 
 <sup>4</sup> La caratterizzazione deve fare riferimento al tenore di vitamine, sali minerali o altre sostanze al momento della consegna ai consumatori.
 
-<sup>5</sup> Le bevande con un’osmolarità compresa fra 260 e 300 mOsm/litro possono essere definite isotoniche mentre le bevande con un’osmolarità inferiore a 260 mOsm/litro possono essere definite ipotoniche.[^31]
+<sup>5</sup>
+
+Per la categoria b di alimenti per sportivi di cui all’articolo 37, le indicazioni obbligatorie elencate nell’articolo 3 capoverso 1 OID devono essere completate dalle informazioni seguenti:
+
+- a. la dose giornaliera raccomandata espressa in porzioni del prodotto;
+- b. l’avvertenza di non superare la dose giornaliera raccomandata;
+- c. l’indicazione che il prodotto deve essere tenuto fuori dalla portata dei bambini.[^28]
+
+<sup>6</sup> In deroga all’articolo 21 capoverso 1 OID, la dichiarazione del valore nutritivo non è obbligatoria per le derrate alimentari di cui all’articolo 37 lettera b.[^29]
+
+<sup>7</sup>
+
+Per le derrate alimentari di cui all’articolo 37 lettera b, nel caso si faccia riferimento a una vitamina, a un sale minerale o a un’altra sostanza, nella dose giornaliera raccomandata deve essere compreso:
+
+- a. per le vitamine e i sali minerali: almeno il 15 per cento della quantità di riferimento di cui all’allegato 10, parte A OID;
+- b. per le altre sostanze: almeno il 15 per cento della quantità massima secondo l’allegato 11; questa percentuale può essere eccezionalmente inferiore se si può dimostrare, sulla base di dati e informazioni scientifici generalmente riconosciuti, che la sostanza è presente in una quantità tale da produrre un effetto nutritivo o fisiologico.[^30]
 
 # Capitolo 6: Adeguamento degli allegati
 
@@ -644,13 +663,17 @@ L’aggiunta di colture batteriche vive deve essere indicata nell’elenco degli
 
 ###### Art. 42 Abrogazione di un altro atto normativo
 
-L’ordinanza del DFI del 23 novembre 2005[^32] sugli alimenti speciali è abrogata.
+L’ordinanza del DFI del 23 novembre 2005[^31] sugli alimenti speciali è abrogata.
 
 ###### Art. 43 Disposizioni transitorie
 
 <sup>1</sup> Gli alimenti soggetti agli obblighi di notifica secondo gli articoli 11 e 17 che sono già stati immessi sul mercato e notificati secondo il diritto anteriore vengono considerati notificati anche ai sensi della nuova normativa.
 
 <sup>2</sup> L’indicazione di cui all’articolo 8 capoverso 4 lettera d può essere utilizzata esclusivamente per alimenti per lattanti immessi sul mercato prima del 22 febbraio 2025.
+
+###### Art. 43a[^32] Disposizione transitoria della modifica dell’8 dicembre 2023
+
+Le derrate alimentari destinate alle persone con particolari esigenze nutrizionali che non risultano conformi alla modifica dell’8 dicembre 2023 della presente ordinanza possono essere ancora fabbricate, importate e caratterizzate secondo il diritto anteriore sino al 31 gennaio 2025. Esse possono essere consegnate ai consumatori secondo il diritto anteriore fino a esaurimento delle scorte.
 
 ###### Art. 44 Entrata in vigore
 
@@ -675,9 +698,9 @@ Allegato 1
 |  | D-pantotenato di sodio | x | x | x | x | x |
 | Biotina | D-Biotina | x | x | x | x | x |
 | Folato | Acido folico o acido pteroil-monoglutammico | x | x | x | x | x |
-|  | L-metilfolato di calcio |  |  | x | x | x |
+|  | L-metilfolato di calcio | x | x | x | x | x |
 | Niacina | Acido nicotinico | x | x | x | x | x |
-|  | Nicotinamide | x | x | x | x | x |
+|  | Nicotinamide riboside cloruro |  |  | x | x | x |
 | Riboflavina | Riboflavina | x | x | x | x | x |
 |  | Riboflavina-5’-fosfato di sodio | x | x | x | x | x |
 | Tiamina | Tiamina cloridrato | x | x | x | x | x |
@@ -884,24 +907,9 @@ Allegato 2
 | 0,43 g/100 kJ | 0,6 g/100 kJ |
 | (1,8 g/100 kcal) | (2,5 g/100 kcal) |
 
-- A parità di valore energetico, gli alimenti per lattanti a base di proteine di latte vaccino o caprino devono contenere tutti gli aminoacidi essenziali e semiessenziali in quantità almeno pari a quelle della proteina di riferimento (latte materno secondo il n. 26). In questo calcolo è tuttavia possibile sommare i tenori di metionina e cisteina, se il rapporto della metionina con la cisteina non è maggiore di 2. È possibile sommare i tenori di fenilanina e di tirosina, se il rapporto della tirosina con la fenilanina non è maggiore di 2. Il rapporto tra metionina e cisteina e tra tirosina e fenilalanina può essere maggiore di 2 a condizione che l’idoneità del prodotto per le particolari esigenze nutrizionali dei lattanti sia stata dimostrata da studi adeguati, eseguiti in base alle raccomandazioni riconosciute emanate da cerchie specializzate relative alla pianificazione e all’esecuzione di questo genere di studi.
+- A parità di valore energetico, gli alimenti per lattanti a base di proteine del latte vaccino o caprino devono contenere tutti gli aminoacidi essenziali e semiessenziali in quantità almeno pari a quelle della proteina di riferimento (latte materno secondo l’allegato 3*a*, lett. A). In questo calcolo è tuttavia possibile sommare i tenori di metionina e cisteina, se il rapporto della metionina con la cisteina non è maggiore di 2. È possibile sommare i tenori di fenilalanina e di tirosina, se il rapporto della tirosina con la fenilalanina non è maggiore di 2. Il rapporto tra metionina e cisteina e tra tirosina e fenilalanina può essere maggiore di 2, a condizione che l’idoneità del prodotto per le particolari esigenze nutrizionali dei lattanti sia stata dimostrata da un esame sistematico dei dati scientifici generalmente riconosciuti e disponibili relativi ai benefici previsti e alle considerazioni in materia di sicurezza nonché, se necessario, mediante studi adeguati, eseguiti in base agli orientamenti generalmente accettati di esperti sull’elaborazione e sullo svolgimento di tali studi.
 - Il tenore di L-carnitina deve essere di almeno 0,3 mg/100 kJ (1,2 mg/100 kcal).
-- 2.3 Alimenti per lattanti a base di idrolizzati di proteine
-
-| Almeno | Al massimo |
-|---|---|
-| 0,44 g/100 kJ | 0,67 g/100 kJ |
-| (1,86 g/100 kcal) | (2,8 g/100 kcal) |
-
-- Gli idrolizzati di proteine provengono dalle seguenti fonti:
--
-  proteine di siero di latte dolce demineralizzato ottenute dal latte in seguito a precipitazione enzimatica delle caseine mediante impiego di chimosina e costituite dal:
-  - a) 63 per cento di isolato di proteine di siero di latte privo di glicomacropeptidi da caseina con un tenore proteico minimo pari al 95 per cento di materia secca, una denaturazione delle proteine inferiore al 70 per cento e un tenore massimo di ceneri del 3 per cento; e
-  - b) 37 per cento di concentrato proteico di siero di latte dolce con un tenore proteico minimo pari all’87 per cento di materia secca, una denaturazione delle proteine inferiore al 70 per cento e un tenore massimo di ceneri del 3,5 per cento.
-- Le fonti proteiche devono essere trasformate nel modo seguente: processo di idrolisi in due fasi mediante impiego di un preparato di tripsina con una fase di trattamento termico (da 3 a 10 minuti tra 80 e 100 °C) tra le due fasi di idrolisi.
-- A parità di valore energetico, gli alimenti per lattanti a base di idrolizzati di proteine devono contenere tutti gli aminoacidi essenziali e semiessenziali in quantità almeno pari a quelle della proteina di riferimento (latte materno secondo il n. 2.6). In questo calcolo è tuttavia possibile sommare i tenori di metionina e cisteina, se il rapporto della metionina con la cisteina non è maggiore di 2. È possibile sommare i tenori di fenilanina e di tirosina, se il rapporto della tirosina con la fenilanina non è maggiore di 2. Il rapporto tra metionina e cisteina e tra tirosina e fenilalanina può essere maggiore di 2 a condizione che l’idoneità del prodotto per le particolari esigenze nutrizionali dei lattanti sia stata dimostrata da studi adeguati, eseguiti in base alle raccomandazioni riconosciute emanate da cerchie specializzate relative alla pianificazione e all’esecuzione di questo genere di studi.
-- Il tenore di L-carnitina deve essere di almeno 0,3 mg/100 kJ (1,2 mg/100 kcal).
-- 2.4 Alimenti per lattanti a base di isolati di proteine di soia, soli o associati a proteine del latte vaccino o caprino
+- 2.3 Alimenti per lattanti a base di isolati di proteine di soia, soli o associati a proteine del latte vaccino o caprino
 
 | Almeno | Al massimo |
 |---|---|
@@ -909,24 +917,62 @@ Allegato 2
 | (2,25 g/100 kcal) | (2,8 g/100 kcal) |
 
 - Per la fabbricazione di questi alimenti per lattanti devono essere utilizzati soltanto isolati di proteine di soia.
-- A parità di valore energetico, gli alimenti per lattanti a base di isolati di proteine di soia soli o associati a proteine del latte vaccino o caprino devono contenere tutti gli aminoacidi essenziali e semiessenziali in quantità almeno pari a quelle della proteina di riferimento (latte materno secondo il n. 2.6). In questo calcolo è tuttavia possibile sommare i tenori di metionina e cisteina, se il rapporto della metionina con la cisteina non è maggiore di 2. È possibile sommare i tenori di fenilanina e di tirosina, se il rapporto della tirosina con la fenilanina non è maggiore di 2. Il rapporto tra metionina e cisteina e tra tirosina e fenilalanina può essere maggiore di 2 a condizione che l’idoneità del prodotto per le particolari esigenze nutrizionali dei lattanti sia stata dimostrata da studi adeguati, eseguiti in base alle raccomandazioni riconosciute emanate da cerchie specializzate relative alla pianificazione e all’esecuzione di questo genere di studi.
+- A parità di valore energetico, gli alimenti per lattanti a base di isolati di proteine di soia, soli o associati a proteine del latte vaccino o caprino, devono contenere tutti gli aminoacidi essenziali e semiessenziali in quantità almeno pari a quelle della proteina di riferimento (latte materno secondo l’allegato 3*a*, lett. A). In questo calcolo è tuttavia possibile sommare i tenori di metionina e cisteina, se il rapporto della metionina con la cisteina non è maggiore di 2. È possibile sommare i tenori di fenilalanina e di tirosina, se il rapporto della tirosina con la fenilalanina non è maggiore di 2. Il rapporto tra metionina e cisteina e tra tirosina e fenilalanina può essere maggiore di 2, a condizione che l’idoneità del prodotto per le particolari esigenze nutrizionali dei lattanti sia stata dimostrata da un esame sistematico dei dati scientifici generalmente riconosciuti e disponibili relativi ai benefici previsti e alle considerazioni in materia di sicurezza nonché, se necessario, mediante studi adeguati, eseguiti in base agli orientamenti generalmente accettati di esperti sull’elaborazione e sullo svolgimento di tali studi.
 - Il tenore di L-Carnitina deve ammontare almeno a 0,3 mg/100 kJ (1,2 mg/100 kcal).
-- 2.5 In tutti i casi si possono aggiungere aminoacidi esclusivamente allo scopo di migliorare il valore nutritivo delle proteine e unicamente nella proporzione necessaria a tale fine.
-- 2.6 I tenori in aminoacidi essenziali e semiessenziali delle proteine di latte materno sono i seguenti:
+- 2.4 Alimenti per lattanti a base di idrolizzati di proteine
+- Gli alimenti per lattanti a base di idrolizzati di proteine devono soddisfare i requisiti relativi alle proteine di cui al numero 2.4.1, 2.4.2 o 2.4.3.
+- 2.4.1 Requisiti relativi alle proteine, gruppo A
+- 2.4.1.1 Tenore di proteine
 
-| Aminoacidi | Alimenti per lattanti mg/100 kJ | ai sensi dei n. 2.2.+2.4 mg/100 kcal | Alimenti per lattanti mg/100 kJ | ai sensi del numero 2.3 mg/100 kcal |
-|---|---|---|---|---|
-| Arginina Cisteina | – 9 | – 38 | 16 6 | 69 24 |
-| Fenilalanina | 20 | 83 | 15 | 62 |
-| Isoleucina | 22 | 90 | 17 | 72 |
-| Istidina | 10 | 40 | 11 | 45 |
-| Leucina | 40 | 166 | 37 | 156 |
-| Lisina | 27 | 113 | 29 | 122 |
-| Metionina | 5 | 23 | 7 | 29 |
-| Tirosina | 18 | 76 | 14 | 59 |
-| Treonina | 18 | 77 | 19 | 80 |
-| Triptofano | 8 | 32 | 7 | 30 |
-| Valina | 21 | 88 | 19 | 80 |
+| Almeno | Al massimo |
+|---|---|
+| 0,44 g/100 kJ | 0,67 g/100 kJ |
+| (1,86 g/100 kcal) | (2,8 g/100 kcal) |
+
+- 2.4.1.2 Fonte proteica
+-
+  Proteine di siero di latte dolce demineralizzato ottenute dal latte vaccino in seguito a precipitazione enzimatica delle caseine mediante impiego di chimosina e costituite dal:
+  - a. 63 per cento di isolato di proteine di siero di latte privo di glicomacropeptidi da caseina con un tenore proteico minimo pari al 95 per cento di materia secca, una denaturazione delle proteine inferiore al 70 per cento e un tenore massimo di ceneri del 3 per cento; e
+  - b. 37 per cento di concentrato proteico di siero di latte dolce con un tenore proteico minimo pari all’87 per cento di materia secca, una denaturazione delle proteine inferiore al 70 per cento e un tenore massimo di ceneri del 3,5 per cento.
+- 2.4.1.3 Trasformazione delle proteine
+- Processo di idrolisi in due fasi mediante impiego di un preparato di tripsina con una fase di trattamento termico (da 3 a 10 minuti a 80–100 °C) tra le due fasi di idrolisi.
+- 2.4.1.4 Aminoacidi essenziali e semiessenziali e L-carnitina
+- A parità di valore energetico, gli alimenti per lattanti a base di idrolizzati di proteine devono contenere tutti gli aminoacidi essenziali e semiessenziali in quantità almeno pari a quelle della proteina di riferimento di cui all’allegato 3*a*, lettera B. In questo calcolo è tuttavia possibile sommare i tenori di metionina e cisteina, se il rapporto della metionina con la cisteina non è maggiore di 2. È possibile sommare i tenori di fenilalanina e di tirosina, se il rapporto della tirosina con la fenilalanina non è maggiore di 2. Il rapporto tra metionina e cisteina e tra tirosina e fenilalanina può essere maggiore di 2, a condizione che l’idoneità del prodotto per le particolari esigenze nutrizionali dei lattanti sia stata dimostrata da un esame sistematico dei dati scientifici generalmente riconosciuti e disponibili relativi ai benefici previsti e alle considerazioni in materia di sicurezza nonché, se necessario, mediante studi adeguati, eseguiti in base agli orientamenti generalmente accettati di esperti sull’elaborazione e sullo svolgimento di tali studi.
+- Il tenore di L-carnitina deve essere di almeno 0,3 mg/100 kJ (1,2 mg/100 kcal).
+- 2.4.2 Requisiti relativi alle proteine, gruppo B
+- 2.4.2.1 Tenore di proteine
+
+| Almeno | Al massimo |
+|---|---|
+| 0,55 g/100 kJ | 0,67 g/100 kJ |
+| (2,3 g/100 kcal) | (2,8 g/100 kcal) |
+
+- 2.4.2.2 Fonte proteica
+-
+  Proteine di siero di latte derivate dal latte vaccino, costituite dal:
+  - a. 77 per cento di siero di latte acido proveniente da un concentrato proteico di siero di latte con un tenore proteico compreso tra il 35 e l’80 per cento;
+  - b. 23 per cento di siero di latte dolce proveniente da siero di latte dolce demineralizzato con un tenore proteico del 12,5 per cento.
+- 2.4.2.3 Trasformazione delle proteine
+- Il materiale di base è idratato e riscaldato. Dopo la fase di trattamento termico, l’idrolisi è effettuata a un pH compreso tra 7,5 e 8,5 e a una temperatura compresa tra i 55 e i 70 °C mediante l’impiego di una miscela enzimatica di serina endopeptidasi e di un complesso di proteasi/peptidasi. Gli enzimi alimentari sono inattivati in una fase di trattamento termico (da 2 a 10 secondi a 120–150 °C) durante il processo di produzione.
+- 2.4.2.4 Aminoacidi essenziali e semiessenziali e L-carnitina
+- A parità di valore energetico, gli alimenti per lattanti a base di idrolizzati di proteine devono contenere tutti gli aminoacidi essenziali e semiessenziali in quantità almeno pari a quelle della proteina di riferimento di cui all’allegato 3*a*, lettera A. In questo calcolo è tuttavia possibile sommare i tenori di metionina e cisteina, se il rapporto della metionina con la cisteina non è maggiore di 2. È possibile sommare i tenori di fenilalanina e di tirosina, se il rapporto della tirosina con la fenilalanina non è maggiore di 2. Il rapporto tra metionina e cisteina e tra tirosina e fenilalanina può essere maggiore di 2, a condizione che l’idoneità del prodotto per le particolari esigenze nutrizionali dei lattanti sia stata dimostrata da un esame sistematico dei dati scientifici generalmente riconosciuti e disponibili relativi ai benefici previsti e alle considerazioni in materia di sicurezza nonché, se necessario, mediante studi adeguati, eseguiti in base agli orientamenti generalmente accettati di esperti sull’elaborazione e sullo svolgimento di tali studi.
+- Il tenore di L-carnitina deve essere di almeno 0,3 mg/100 kJ (1,2 mg/100 kcal).
+- 2.4.3 Requisiti relativi alle proteine, gruppo C
+- 2.4.3.1 Tenore di proteine
+
+| Almeno | Al massimo |
+|---|---|
+| 0,45 g/100 kJ | 0,67 g/100 kJ |
+| (1,9 g/100 kcal) | (2,8 g/100 kcal) |
+
+- 2.4.3.2 Fonte proteica
+- Proteine di siero di latte ottenute dal latte vaccino, costituite dal 100 per cento di concentrato proteico di siero di latte dolce con un tenore proteico minimo pari all’80 per cento.
+- 2.4.3.3 Trasformazione delle proteine
+- Il materiale di base è idratato e riscaldato. Prima dell’idrolisi, il pH è regolato a un valore compreso tra 6,5 e 7,5 e a una temperatura compresa tra i 50 e i 65 °C. L’idrolisi è effettuata mediante l’impiego di una miscela enzimatica di serina endopeptidasi e di metalloproteasi. Gli enzimi alimentari sono inattivati in una fase di trattamento termico (da 2 a 10 secondi a 110–140 °C) durante il processo di produzione.
+- 2.4.3.4 Aminoacidi essenziali e semiessenziali e L-carnitina
+- A parità di valore energetico, gli alimenti per lattanti a base di idrolizzati di proteine devono contenere tutti gli aminoacidi essenziali e semiessenziali in quantità almeno pari a quelle della proteina di riferimento di cui all’allegato 3*a*, lettera A. In questo calcolo è tuttavia possibile sommare i tenori di metionina e cisteina, se il rapporto della metionina con la cisteina non è maggiore di 2. È possibile sommare i tenori di fenilalanina e di tirosina, se il rapporto della tirosina con la fenilalanina non è maggiore di 2. Il rapporto tra metionina e cisteina e tra tirosina e fenilalanina può essere maggiore di 2, a condizione che l’idoneità del prodotto per le particolari esigenze nutrizionali dei lattanti sia stata dimostrata da un esame sistematico dei dati scientifici generalmente riconosciuti e disponibili relativi ai benefici previsti e alle considerazioni in materia di sicurezza nonché, se necessario, mediante studi adeguati, eseguiti in base agli orientamenti generalmente accettati di esperti sull’elaborazione e sullo svolgimento di tali studi.
+- Il tenore di L-carnitina deve essere di almeno 0,3 mg/100 kJ (1,2 mg/100 kcal).
+- 2.5 In tutti i casi si possono aggiungere aminoacidi esclusivamente allo scopo di migliorare il valore nutritivo delle proteine e unicamente nella proporzione necessaria a tale fine.
 
 ## 3 Taurina
 
@@ -973,11 +1019,11 @@ Se all’alimento per lattanti è aggiunta taurina, il suo tenore non deve super
 
 - 5.5
   È permessa l’aggiunta di altri acidi grassi polinsaturi a lunga catena (atomi di carbonio 20 e 22). In questi casi, la loro parte rispetto al tenore di grassi totale non deve superare:
-  - 551 per acidi grassi polinsaturi a lunga catena: 2 %
-  - 552 per gli acidi arachidonici (20:4 n-6): 1 %
+  - 551 per acidi grassi polinsaturi a lunga catena: 2 per cento
+  - 552 per gli acidi arachidonici (20:4 n-6): 1 per cento
 - Il tenore di acido eicosapentaenico (20:5 n-3) non può essere superiore a quello dell’acido docosaesaenoico (22:6 n-3).
-- 5.6 Il tenore di acidi grassi trans non deve essere superiore al 3 % del tenore di grassi totale.
-- 5.7 Il tenore di acido erucico non deve essere superiore allo 0,4 % del tenore di grassi totali.
+- 5.6 Il tenore di acidi grassi trans non deve essere superiore al 3 per cento del tenore di grassi totale.
+- 5.7 Il tenore di acido erucico non deve essere superiore allo 0,4 per cento del tenore di grassi totali.
 
 ## 6 Fosfolipidi
 
@@ -1119,30 +1165,17 @@ Allegato 3
 
 ## 2 Proteine
 
+- 2.1 Definizioni
 - Tenore di proteine = Tenore di azoto × 6,25.
-- 2.1 Alimenti di proseguimento a base di proteine del latte vaccino o caprino
+- 2.2 Alimenti di proseguimento a base di proteine del latte vaccino o caprino
 
 | Almeno | Al massimo |
 |---|---|
 | 0,38 g/100 kJ | 0,6 g/100 kJ |
 | (1,6 g/100 kcal) | (2,5 g/100 kcal) |
 
-- A parità di valore energetico, gli alimenti di proseguimento a base di proteine di latte vaccino o caprino devono contenere tutti gli aminoacidi essenziali e semiessenziali in quantità almeno pari a quelle della proteina di riferimento (latte materno secondo l’allegato 2 n. 2,6). In questo calcolo è tuttavia possibile sommare i tenori di metionina e cisteina e i tenori di fenilalanina e tirosina.
-- 2.2 Alimenti di proseguimento a base di idrolizzati di proteine
-
-| Almeno | Al massimo |
-|---|---|
-| 0,44 g/100 kJ | 0,67 g/100 kJ |
-| (1,86 g/100 kcal) | (2,8 g/100 kcal) |
-
-- [tab] Gli idrolizzati di proteine provengono dalle seguenti fonti:
-- [tab]
-  proteine di siero di latte dolce demineralizzato ottenute dal latte in seguito a precipitazione enzimatica delle caseine mediante impiego di chimosina e costituite dal:
-  - a) 63 per cento di isolato di proteine di siero di latte privo di glicomacropeptidi da caseina con un tenore proteico minimo pari al 95 per cento di materia secca, una denaturazione delle proteine inferiore al 70 per cento e un tenore massimo di ceneri del 3 per cento; e
-  - b) 37 per cento di concentrato proteico di siero di latte dolce con un tenore proteico minimo pari all’87 per cento di materia secca, una denaturazione delle proteine inferiore al 70 per cento e un tenore massimo di ceneri del 3,5 per cento.
-- Le fonti proteiche devono essere trasformate nel modo seguente: processo di idrolisi in due fasi mediante impiego di un preparato di tripsina con una fase di trattamento termico (da 3 a 10 minuti tra 80 e 100 °C) tra le due fasi di idrolisi.
-- A parità di valore energetico, gli alimenti di proseguimento a base di idrolizzati proteici devono contenere tutti gli aminoacidi essenziali e semiessenziali in quantità almeno pari a quelle della proteina di riferimento (latte materno secondo l’allegato 2 n. 2,6). In questo calcolo è tuttavia possibile sommare i tenori di metionina e cisteina e i tenori di fenilalanina e tirosina.
-- 2.3 Alimenti di proseguimento a base di isolati di proteine di soia, soli o mescolati a proteine del latte vaccino o caprino
+- A parità di valore energetico, gli alimenti di proseguimento a base di proteine del latte vaccino o caprino devono contenere tutti gli aminoacidi essenziali e semiessenziali in quantità almeno pari a quelle della proteina di riferimento (latte materno secondo l’allegato 3*a*, lett. A). In questo calcolo è tuttavia possibile sommare i tenori di metionina e cisteina e i tenori di fenilalanina e tirosina.
+- 2.3 Alimenti di proseguimento a base di isolati di proteine di soia, soli o associati a proteine del latte vaccino o caprino
 
 | Almeno | Al massimo |
 |---|---|
@@ -1150,8 +1183,59 @@ Allegato 3
 | (2,25 g/100 kcal) | (2,8 g/100 kcal) |
 
 - Per la fabbricazione di questi alimenti di proseguimento devono essere utilizzati soltanto isolati di proteine di soia.
-- A parità di valore energetico, gli alimenti di proseguimento a base di isolati di proteine di soia soli o associati a proteine del latte vaccino o caprino devono contenere tutti gli aminoacidi essenziali e semiessenziali in quantità almeno pari a quelle della proteina di riferimento (latte materno secondo l’allegato 2 n. 2,6). In questo calcolo è tuttavia possibile sommare i tenori di metionina e cisteina e i tenori di fenilalanina e tirosina.
-- 2.4 In tutti i casi si possono aggiungere aminoacidi esclusivamente allo scopo di migliorare il valore nutritivo delle proteine e unicamente nella proporzione necessaria a tale fine.
+- A parità di valore energetico, gli alimenti di proseguimento a base di isolati di proteine di soia, soli o associati a proteine del latte vaccino o caprino, devono contenere tutti gli aminoacidi essenziali e semiessenziali in quantità almeno pari a quelle della proteina di riferimento (latte materno secondo l’allegato 3*a*, lett. A). In questo calcolo è tuttavia possibile sommare i tenori di metionina e cisteina e i tenori di fenilalanina e tirosina.
+- 2.4 Alimenti di proseguimento a base di idrolizzati di proteine
+- Gli alimenti di proseguimento a base di idrolizzati di proteine devono soddisfare i requisiti relativi alle proteine di cui al numero 2.4.1, 2.4.2 o 2.4.3.
+- 2.4.1 Requisiti relativi alle proteine, gruppo A
+- 2.4.1.1 Tenore di proteine
+
+| Almeno | Al massimo |
+|---|---|
+| 0,44 g/100 kJ | 0,67 g/100 kJ |
+| (1,86 g/100 kcal) | (2,8 g/100 kcal) |
+
+- 2.4.1.2 Fonte proteica
+-
+  Proteine di siero di latte dolce demineralizzato ottenute dal latte in seguito a precipitazione enzimatica delle caseine mediante impiego di chimosina e costituite dal:
+  - a. 63 per cento di isolato di proteine di siero di latte privo di glicomacropeptidi da caseina con un tenore proteico minimo pari al 95 per cento di materia secca, una denaturazione delle proteine inferiore al 70 per cento e un tenore massimo di ceneri del 3 per cento; e
+  - b. 37 per cento di concentrato proteico di siero di latte dolce con un tenore proteico minimo pari all’87 per cento di materia secca, una denaturazione delle proteine inferiore al 70 per cento e un tenore massimo di ceneri del 3,5 per cento.
+- 2.4.1.3 Trasformazione delle proteine
+- Processo di idrolisi in due fasi mediante impiego di un preparato di tripsina con una fase di trattamento termico (da 3 a 10 minuti a 80–100 °C) tra le due fasi di idrolisi.
+- 2.4.1.4 Aminoacidi essenziali e semiessenziali e L-carnitina
+- A parità di valore energetico, gli alimenti di proseguimento a base di idrolizzati di proteine devono contenere tutti gli aminoacidi essenziali e semiessenziali in quantità almeno pari a quelle della proteina di riferimento di cui all’allegato 3*a*, lettera B. In questo calcolo è tuttavia possibile sommare i tenori di metionina e cisteina e i tenori di fenilalanina e tirosina.
+- 2.4.2 Requisiti relativi alle proteine, gruppo B
+- 2.4.2.1 Tenore di proteine
+
+| Almeno | Al massimo |
+|---|---|
+| 0,55 g/100 kJ | 0,67 g/100 kJ |
+| (2,3 g/100 kcal) | (2,8 g/100 kcal) |
+
+- 2.4.2.2 Fonte proteica
+-
+  Proteine di siero di latte derivate dal latte vaccino, costituite dal:
+  - a. 77 per cento di siero di latte acido proveniente da un concentrato proteico di siero di latte con un tenore proteico compreso tra il 35 e l’80 per cento;
+  - b. 23 per cento di siero di latte dolce proveniente da siero di latte dolce demineralizzato con un tenore proteico del 12,5 per cento.
+- 2.4.2.3 Trasformazione delle proteine
+- Il materiale di base è idratato e riscaldato. Dopo la fase di trattamento termico, l’idrolisi è effettuata a un pH compreso tra 7,5 e 8,5 e a una temperatura compresa tra i 55 e i 70 °C mediante l’impiego di una miscela enzimatica di serina endopeptidasi e di un complesso di proteasi/peptidasi. Gli enzimi alimentari sono inattivati in una fase di trattamento termico (da 2 a 10 secondi a 120–150 °C) durante il processo di produzione.
+- 2.4.2.4 Aminoacidi essenziali e semiessenziali
+- A parità di valore energetico, gli alimenti di proseguimento a base di idrolizzati di proteine devono contenere tutti gli aminoacidi essenziali e semiessenziali in quantità almeno pari a quelle della proteina di riferimento di cui all’allegato 3*a*, lettera A. In questo calcolo è tuttavia possibile sommare i tenori di metionina e cisteina e i tenori di fenilalanina e tirosina.
+- Il tenore di L-carnitina deve essere di almeno 0,3 mg/100 kJ (1,2 mg/100 kcal).
+- 2.4.3 Requisiti relativi alle proteine, gruppo C
+- 2.4.3.1 Tenore di proteine
+
+| Almeno | Al massimo |
+|---|---|
+| 0,45 g/100 kJ | 0,67 g/100 kJ |
+| (1,9 g/100 kcal) | (2,8 g/100 kcal) |
+
+- 2.4.3.2 Fonte proteica
+- Proteine di siero di latte ottenute dal latte vaccino, costituite da 100 per cento di concentrato proteico di siero di latte dolce con un tenore proteico minimo pari all’80 per cento.
+- 2.4.3.3 Trasformazione delle proteine
+- Il materiale di base è idratato e riscaldato. Prima dell’idrolisi, il pH è regolato a un valore compreso tra 6,5 e 7,5 e a una temperatura compresa tra i 50 e i 65 °C. L’idrolisi è effettuata mediante l’impiego di una miscela enzimatica di serina endopeptidasi e di metalloproteasi. Gli enzimi alimentari sono inattivati in una fase di trattamento termico (da 2 a 10 secondi a 110–140 °C) durante il processo di produzione.
+- 2.4.3.4 Aminoacidi essenziali e semiessenziali
+- A parità di valore energetico, gli alimenti di proseguimento a base di idrolizzati di proteine devono contenere tutti gli aminoacidi essenziali e semiessenziali in quantità almeno pari a quelle della proteina di riferimento di cui all’allegato 3*a*, lettera A. In questo calcolo è tuttavia possibile sommare i tenori di metionina e cisteina e i tenori di fenilalanina e tirosina.
+- 2.5 In tutti i casi si possono aggiungere aminoacidi esclusivamente allo scopo di migliorare il valore nutritivo delle proteine e unicamente nella proporzione necessaria a tale fine.
 
 ## 3 Taurina
 
@@ -1175,8 +1259,8 @@ Allegato 3
 | 120 mg/100 kJ | 300 mg/100 kJ |
 | (500 mg/100 kcal) | (1200 mg/100 kcal) |
 
-- 4.3 Il tenore di acidi grassi trans non deve essere superiore al 3 % del tenore di grassi totale.
-- 4.4 Il tenore di acido erucico non deve essere superiore allo 0,4 % del tenore di grassi totali.
+- 4.3 Il tenore di acidi grassi trans non deve essere superiore al 3 per cento del tenore di grassi totale.
+- 4.4 Il tenore di acido erucico non deve essere superiore allo 0,4 per cento del tenore di grassi totali.
 - 4.5 Acido α-linolenico
 
 | Almeno | Al massimo |
@@ -1235,7 +1319,7 @@ Allegato 3
 
 ## 7 Fruttoligosaccaridi e galattoligosaccaridi
 
-- I fruttoligosaccaridi e i galattoligosaccaridi possono essere aggiunti agli alimenti di proseguimento. In questo caso, il loro tenore non deve superare 0,8 g/100 ml nella combinazione di 90 % di oligogalattosil-lattosio e 10 % di oligofruttosil-saccarosio a elevato peso molecolare.
+- I fruttoligosaccaridi e i galattoligosaccaridi possono essere aggiunti agli alimenti di proseguimento. In questo caso, il loro tenore non deve superare 0,8 g/100 ml nella combinazione di 90 per cento di oligogalattosil-lattosio e 10 per cento di oligofruttosil-saccarosio a elevato peso molecolare.
 - Possono essere utilizzate altre combinazioni e impiegati i tenori massimi di fruttoligosaccaridi e galattoligosaccaridi conformemente all’articolo 13 lettera a numero 2.
 
 ## 8 Sali minerali
@@ -1304,6 +1388,52 @@ Allegato 3
 | Inosina-5’ monofosfato | 0,24 | 1,00 |
 | Uridina-5’ monofosfato | 0,42 | 1,75 |
 
+Allegato 3a
+
+(art. 6 lett. b e 13 lett. b)
+
+# Aminoacidi essenziali e semiessenziali nel latte materno
+
+Ai fini dell’allegato 2 numero 2 e dell’allegato 3 numero 2, il latte materno serve da proteina di riferimento alle condizioni indicate rispettivamente nelle lettere A e B del presente allegato.
+
+- A. Alimenti per lattanti e alimenti di proseguimento a base di proteine del latte vaccino o caprino o a base di isolati di proteine di soia, soli o associati a proteine del latte vaccino o caprino, nonché alimenti per lattanti e alimenti di proseguimento a base di idrolizzati di proteine.
+- Ai fini dell’allegato 2 numeri 2.2, 2.3, 2.4.2 e 2.4.3 e dell’allegato 3 numeri 2.2, 2.3, 2.4.2 e 2.4.3, gli aminoacidi essenziali e semiessenziali nel latte materno, espressi in milligrammi per 100 kJ o 100 kcal, sono i seguenti:
+
+| Aminoacidi | Alimenti per lattanti e alimenti di proseguimento |  |
+|---|---|---|
+|  | mg/100 kJ[^56] | mg/100 kcal |
+| Arginina | – | – |
+| Cisteina | 9 | 38 |
+| Fenilalanina | 20 | 83 |
+| Isoleucina | 22 | 90 |
+| Istidina | 10 | 40 |
+| Leucina | 40 | 166 |
+| Lisina | 27 | 113 |
+| Metionina | 5 | 23 |
+| Tirosina | 18 | 76 |
+| Treonina | 18 | 77 |
+| Triptofano | 8 | 32 |
+| Valina | 21 | 88 |
+
+- B. Alimenti per lattanti e alimenti di proseguimento a base di idrolizzati di proteine
+- Ai fini dell’allegato 2 numero 2.4.1 e dell’allegato 3 numero 2.4.1, gli aminoacidi essenziali e semiessenziali nel latte materno, espressi in milligrammi per 100 kJ o 100 kcal, sono i seguenti:
+
+| Aminoacidi | Alimenti per lattanti e alimenti di proseguimento |  |
+|---|---|---|
+|  | mg/100 kJ[^57] | mg/100 kcal |
+| Arginina | 16 | 69 |
+| Cisteina | 6 | 24 |
+| Fenilalanina | 15 | 62 |
+| Isoleucina | 17 | 72 |
+| Istidina | 11 | 45 |
+| Leucina | 37 | 156 |
+| Lisina | 29 | 122 |
+| Metionina | 7 | 29 |
+| Tirosina | 14 | 59 |
+| Treonina | 19 | 80 |
+| Triptofano | 7 | 30 |
+| Valina | 19 | 80 |
+
 Allegato 4
 
 (art. 15 cpv. 1 lett. c e 21 cpv. 2)
@@ -1318,7 +1448,7 @@ Allegato 4
 | Calcio | (mg) | 550 | 400 |
 | Cloruro | (mg) | 500 | – |
 | Ferro | (mg) | 8 | 6 |
-| Folato | (μg-DFE)[^56] | 125 | 100 |
+| Folato | (μg-DFE)[^58] | 125 | 100 |
 | Fosforo | (mg) | 550 | – |
 | Iodio | (μg) | 80 | 70 |
 | Magnesio | (mg) | 80 | – |
@@ -1328,14 +1458,14 @@ Allegato 4
 | Rame | (mg) | 0,5 | 0,4 |
 | Selenio | (μg) | 20 | 10 |
 | Sodio | (mg) | 400 | – |
-| Vitamina A | (μg-ER)[^57] | 400 | 400 |
+| Vitamina A | (μg-ER)[^59] | 400 | 400 |
 | Vitamina B<sub><sub>1</sub></sub> (tiamina) | (mg) | 0,5 | 0,5 |
 | Vitamina B<sub><sub>2</sub></sub> (riboflavina) | (mg) | 0,7 | 0,8 |
 | Vitamina B<sub><sub>12</sub></sub> | (μg) | 0,8 | 0,7 |
 | Vitamina B<sub><sub>6</sub></sub> | (mg) | 0,7 | 0,7 |
 | Vitamina C | (mg) | 45 | 25 |
 | Vitamina D | (μg) | 7 | 10 |
-| Vitamina E | (mg-α-ET)[^58] | 5 | – |
+| Vitamina E | (mg-α-ET)[^60] | 5 | – |
 | Vitamina K | (μg) | 12 | – |
 | Zinco | (mg) | 5 | 4 |
 
@@ -1405,8 +1535,8 @@ Allegato 5
 | Vitamine | per 100 kJ | per 100 kcal |  |  |
 |---|---|---|---|---|
 |  | min. | max. | min. | max. |
-| Vitamina A (µg-ER)[^59] | 14 | 43 | 60 | 180 |
-| Vitamina D (µg)[^60] | 0,25 | 0,75 | 1 | 3 |
+| Vitamina A (µg-ER)[^61] | 14 | 43 | 60 | 180 |
+| Vitamina D (µg)[^62] | 0,25 | 0,75 | 1 | 3 |
 
 - 6.3 I valori massimi riportati si applicano anche quando le vitamine A o D sono aggiunte ad altri alimenti a base di cereali.
 
@@ -1464,9 +1594,12 @@ Allegato 6
 
 ## 5 Vitamine
 
-- 5.1 Vitamina C Nel succo di frutta, nel nettare di frutta e nel succo di verdura il tenore di vitamina C del prodotto finito non deve essere inferiore a 6 mg/100 kJ (25 mg/100 kcal) oppure a 25 mg/100 g.
-- 5.2 Vitamina A Nel succo di verdura il tenore di vitamina A del prodotto finito non deve essere inferiore a 25 µg ER/100 kJ (100 µg ER/100 kcal)[^61]. La vitamina A non può essere aggiunta ad altre pappe di complemento.
-- 5.3 Vitamina D La vitamina D non può essere aggiunta a pappe di complemento.
+- 5.1 Vitamina C
+- Nel succo di frutta, nel nettare di frutta e nel succo di verdura il tenore di vitamina C del prodotto finito non deve essere inferiore a 6 mg/100 kJ (25 mg/100 kcal) oppure a 25 mg/100 g.
+- 5.2 Vitamina A
+- Nel succo di verdura il tenore di vitamina A del prodotto finito non deve essere inferiore a 25 µg ER/100 kJ (100 µg ER/100 kcal)[^63]. La vitamina A non può essere aggiunta ad altre pappe di complemento.
+- 5.3 Vitamina D
+- La vitamina D non può essere aggiunta a pappe di complemento.
 
 Allegato 7
 
@@ -1481,7 +1614,7 @@ Allegato 7
 | Acido folico (µg) | 50 |
 | Acido pantotenico (mg) | 1,5 |
 | Biotina (µg) | 10 |
-| Calcio (mg) | 80/180<sup>[5]</sup>[^62]/100[^63] |
+| Calcio (mg) | 80/180<sup>[5]</sup>[^64]/100[^65] |
 | Ferro (mg) | 3 |
 | Iodio (µg) | 35 |
 | Magnesio (mg) | 40 |
@@ -1489,45 +1622,37 @@ Allegato 7
 | Niacina (mg EN) | 4,5 |
 | Potassio (mg) | 160 |
 | Rame (µg) | 40 |
-| Vitamina A (µg ER) | 180[^64] |
-| Vitamina B<sub>1</sub> (Tiamina) (mg) | 0,25/0,5[^65] |
+| Vitamina A (µg ER) | 180[^66] |
+| Vitamina B<sub>1</sub> (Tiamina) (mg) | 0,25/0,5[^67] |
 | Vitamina B<sub>2</sub> (Riboflavina) (mg) | 0,4 |
 | Vitamina B<sub>6</sub> (mg) | 0,35 |
 | Vitamina B<sub>12</sub> (µg) | 0,35 |
-| Vitamina C (mg) | 12,5/25[^66]/125[^67] |
-| Vitamina D (µg) | 3[^68] |
+| Vitamina C (mg) | 12,5/25[^68]/125[^69] |
+| Vitamina D (µg) | 3[^70] |
 | Vitamina E (mg α-ET) | 3 |
 | Zinco (mg) | 2 |
 
 Allegato 8
 
-(art. 22 cpv. 1–3 e 26)
+(art. 22 cpv. 1–3)
 
-# Osservazioni concernenti i prodotti fitosanitari in alimenti per lattanti, alimenti di proseguimento, alimenti a base di cereali e altre pappe di complemento per lattanti e bambini nella prima infanzia e alimenti destinati a particolari fini nutrizionali sviluppati per soddisfare le esigenze nutrizionali di lattanti e bambini nella prima infanzia
+# Disposizioni concernenti i prodotti fitosanitari in alimenti per lattanti, alimenti di proseguimento, alimenti a base di cereali e altre pappe di complemento per lattanti e bambini nella prima infanzia e alimenti destinati a particolari fini nutrizionali sviluppati per soddisfare le esigenze nutrizionali di lattanti e bambini nella prima infanzia
 
 ## Elenco A: Prodotti fitosanitari vietati
 
-- – Disulfoton (somma di disulfoton, solfosside di disulfoton e solfone di disulfoton, espressa in disulfoton)
-- – Fensulfothion (somma di fensulfothion, del suo analogo d’ossigeno e dei loro solfoni, espressa in fensulfothion)
-- – Fentin, espresso in cationi di trifenilstagno
-- – Alossifop (somma di alossifop, dei suoi sali ed esteri compresi i composti, espressa in alossifop)
-- – Eptacloro e *trans*-eptacloro eposside, espressi in eptacloro
-- – Esaclorobenzene
-- – Nitrofen
-- – Ometoato
-- – Terbufos (somma di terbufos, del suo solfosside e solfone, espressa in terbufos)
-- – Aldrin e dieldrin, espressi in dieldrin
-- – Endrin
+| Denominazione chimica del composto originario della sostanza[^71] |
+|---|
+| – Aldrin– Dieldrin– Disulfoton– Endrin– Fensulfothion– Fentin– Alossifop– Eptacloro– Esaclorobenzene– Nitrofen– Ometoato– Terbufos |
 
-## Elenco B[^69]: Tenori massimi
+## Elenco B: Livello massimo di residui
 
-| Denominazione chimica | Tenori massimi di residui (mg/kg) |
+| Denominazione chimica del composto originario della sostanza[^72] | Livello massimo di residui (mg/kg) |
 |---|---|
 | Cadusafos | 0,006 |
-| Demeton-S-metile/demeton-S-metile-solfone/oxidemeton-metile (isolatamente o insieme, espressi in demeton-S-metile) | 0,006 |
+| Demeton-S-metile Demeton-S-metile-solfone Oxidemeton-metile | 0,006 |
 | Etoprofos | 0,008 |
-| Fipronil (somma di fipronil e fipronil-desulfinyl, espressa in fipronil) | 0,004 |
-| Propineb/propilentiourea (somma di propineb e propilentiourea) | 0,006 |
+| Fipronil | 0,004 |
+| Propineb | 0,006 |
 
 Allegato 9
 
@@ -1540,7 +1665,7 @@ Allegato 9
 Le specificazioni riguardano i prodotti pronti per il consumo, commercializzati in quanto tali o ricostituiti secondo le istruzioni del fabbricante.
 
 - 1.1 I prodotti di cui all’articolo 24 capoverso 1 lettera a, destinati specificatamente ai lattanti, contengono le vitamine e i sali minerali elencati nelle tabelle di cui ai numeri 2.1 e 2.2.
-- I prodotti destinati ai lattanti prematuri devono presentare tenori di vitamine, sali minerali e altri micronutrienti essenziali conformemente alle raccomandazioni del comitato di nutrizione dellʼEuropean Society for Paediatric Gastroenterology, Hepatology, and Nutrition[^70].
+- I prodotti destinati ai lattanti prematuri devono presentare tenori di vitamine, sali minerali e altri micronutrienti essenziali conformemente alle raccomandazioni del comitato di nutrizione dellʼEuropean Society for Paediatric Gastroenterology, Hepatology, and Nutrition[^73].
 - 1.2 I prodotti di cui all’articolo 24 capoverso 1 lettera b, destinati specificatamente ai lattanti, contengono le vitamine e i sali minerali elencati nelle tabelle 2.1 e 2.2; sono fatte salve modifiche di una o più sostanze, sempre che siano rese necessarie dalla destinazione specifica del prodotto.
 - 1.3 Le vitamine e i sali minerali contenuti nei prodotti di cui all’articolo 24 capoverso 1 lettera c, destinati specificatamente ai lattanti, non devono superare i valori massimi indicati nelle tabelle 2.1 e 2.2; sono fatte salve le modifiche di una o più sostanze, sempre che siano rese necessarie dalla destinazione specifica del prodotto.
 - 1.4 A condizione che siano rispettati i requisiti dettati dalla destinazione specifica, gli alimenti a fini medici speciali, destinati specificatamente ai lattanti, devono essere conformi alle disposizioni relative ad altre sostanze applicabili agli alimenti per lattanti o agli alimenti di proseguimento.
@@ -1557,16 +1682,16 @@ Le specificazioni riguardano i prodotti pronti per il consumo, commercializzati 
 |  | Minimo | Massimo |  | Minimo | Massimo |
 | Acido pantotenico (mg) | 0,1 | 0,48 |  | 0,4 | 2 |
 | Biotina (µg) | 0,24 | 4,8 |  | 1 | 20 |
-| Folato (µg-DFE)[^71] | 3,6 | 11,4 |  | 15 | 47,6 |
-| Niacina (mg)[^72] | 0,1 | 0,72 |  | 0,4 | 3 |
-| Vitamina A (µg-ER)[^73] | 16,7 | 43 |  | 70 | 180 |
+| Folato (µg-DFE)[^74] | 3,6 | 11,4 |  | 15 | 47,6 |
+| Niacina (mg)[^75] | 0,1 | 0,72 |  | 0,4 | 3 |
+| Vitamina A (µg-ER)[^76] | 16,7 | 43 |  | 70 | 180 |
 | Vitamina B<sub>1</sub> (tiamina) (µg) | 9,6 | 72 |  | 40 | 300 |
 | Vitamina B<sub>2</sub> (riboflavina) (µg) | 14,3 | 107 |  | 60 | 450 |
 | Vitamina B<sub>6</sub> (µg) | 4,8 | 72 |  | 20 | 300 |
 | Vitamina B<sub>12</sub> (µg) | 0,02 | 0,12 |  | 0,1 | 0,5 |
 | Vitamina C (mg) | 0,96 | 7,2 |  | 4 | 30 |
-| Vitamina D (µg)[^74] | 0,48 | 0,72 |  | 2 | 3 |
-| Vitamina E (mg α-ET)[^75] | 0,14 | 1,2 |  | 0,6 | 5 |
+| Vitamina D (µg)[^77] | 0,48 | 0,72 |  | 2 | 3 |
+| Vitamina E (mg α-ET)[^78] | 0,14 | 1,2 |  | 0,6 | 5 |
 | Vitamina K (µg) | 0,24 | 6 |  | 1 | 25 |
 
 ### 2.2 Minerali
@@ -1574,12 +1699,12 @@ Le specificazioni riguardano i prodotti pronti per il consumo, commercializzati 
 | Sali minerali | per 100 kJ |  |  | per 100 kcal |  |
 |---|---|---|---|---|---|
 |  | Minimo | Massimo |  | Minimo | Massimo |
-| Calcio (mg)[^76] | 12 | 60 |  | 50 | 250 |
+| Calcio (mg)[^79] | 12 | 60 |  | 50 | 250 |
 | Cloruro (mg) | 14,3 | 38,2 |  | 60 | 160 |
 | Cromo (µg) | – | 2,4 |  | – | 10 |
 | Ferro (mg) | 0,07 | 0,6 |  | 0,3 | 2,5 |
 | Fluoruro (µg) | – | 47,8 |  | – | 200 |
-| Fosforo (mg)[^77] | 6 | 24 |  | 25 | 100 |
+| Fosforo (mg)[^80] | 6 | 24 |  | 25 | 100 |
 | Iodio (µg) | 3,6 | 8,4 |  | 15 | 35 |
 | Magnesio (mg) | 1,2 | 3,6 |  | 5 | 15 |
 | Manganese (µg) | 0,24 | 24 |  | 1 | 100 |
@@ -1599,16 +1724,16 @@ Le specificazioni riguardano i prodotti pronti per il consumo, commercializzati 
 |  | Minimo | Massimo |  | Minimo | Massimo |
 | Acido pantotenico (mg) | 0,035 | 0,35 |  | 0,15 | 1,5 |
 | Biotina (µg) | 0,18 | 1,8 |  | 0,75 | 7,5 |
-| Folato (µg-DFE)[^78] | 2,5 | 12,5 |  | 10 | 50 |
-| Niacina (mg EN)[^79] | 0,22 | 0,75 |  | 0,9 | 3 |
-| Vitamina A (µg ER)[^80] | 8,4 | 43 |  | 35 | 180 |
+| Folato (µg-DFE)[^81] | 2,5 | 12,5 |  | 10 | 50 |
+| Niacina (mg EN)[^82] | 0,22 | 0,75 |  | 0,9 | 3 |
+| Vitamina A (µg ER)[^83] | 8,4 | 43 |  | 35 | 180 |
 | Vitamina B<sub>1</sub> (Tiamina) (mg) | 0,015 | 0,12 |  | 0,06 | 0,5 |
 | Vitamina B<sub>2</sub> (Riboflavina) (mg) | 0,02 | 0,12 |  | 0,08 | 0,5 |
 | Vitamina B<sub>6</sub> (mg) | 0,02 | 0,12 |  | 0,08 | 0,5 |
 | Vitamina B<sub>12</sub> (µg) | 0,017 | 0,17 |  | 0,07 | 0,7 |
 | Vitamina C (mg) | 0,54 | 5,25 |  | 2,25 | 22 |
-| Vitamina D (µg)[^81] | 0,12 | 0,65/0,75[^82] |  | 0,5 | 2,5/3[^83] |
-| Vitamina E (mg α-ET)[^84] | 0,5/g di acidi grassi polinsaturi espressi in acido linoleico, ma in nessun caso meno di 0,1 mg per 100 kJ disponibili | 0,75 |  | 0,5/g di acidi grassi polinsaturi espressi in acido linoleico, ma in nessun caso meno di 0,5 mg per 100 kcal disponibili | 3 |
+| Vitamina D (µg)[^84] | 0,12 | 0,65/0,75[^85] |  | 0,5 | 2,5/3[^86] |
+| Vitamina E (mg α-ET)[^87] | 0,5/g di acidi grassi polinsaturi espressi in acido linoleico, ma in nessun caso meno di 0,1 mg per 100 kJ disponibili | 0,75 |  | 0,5/g di acidi grassi polinsaturi espressi in acido linoleico, ma in nessun caso meno di 0,5 mg per 100 kcal disponibili | 3 |
 | Vitamina K (µg) | 0,85 | 5 |  | 3,5 | 20 |
 
 ### 3.2 Minerali
@@ -1616,7 +1741,7 @@ Le specificazioni riguardano i prodotti pronti per il consumo, commercializzati 
 | Sali minerali | per 100 kJ |  |  | per 100 kcal |  |
 |---|---|---|---|---|---|
 |  | Minimo | Massimo |  | Minimo | Massimo |
-| Calcio (mg) | 8,4/12[^85] | 42/60[^86] | 35/50[^87] | 175/250[^88] |  |
+| Calcio (mg) | 8,4/12[^88] | 42/60[^89] | 35/50[^90] | 175/250[^91] |  |
 | Cloruro (mg) | 7,2 | 42 |  | 30 | 175 |
 | Cromo (µg) | 0,3 | 3,6 |  | 1,25 | 15 |
 | Ferro (mg) | 0,12 | 0,5 |  | 0,5 | 2,0 |
@@ -1634,7 +1759,7 @@ Le specificazioni riguardano i prodotti pronti per il consumo, commercializzati 
 
 Allegato 10
 
-(art. 34 nonché 35*a* cpv. 1)
+(art. 34 e 35*a* cpv. 1)
 
 # Requisiti della composizione dei sostituti dell’intera razione alimentare giornaliera per il controllo del peso
 
@@ -1649,7 +1774,7 @@ Il valore energetico dei prodotti sostitutivi dell’intera razione alimentare g
 - 2.1 L’apporto di proteine dei sostituti dell’intera razione alimentare giornaliera per il controllo del peso non deve essere inferiore a 75 g né superiore a 105 g per razione giornaliera intera.
 - 2.2 Ai fini del numero 2.1, per «proteine» si intendono le proteine il cui punteggio degli aminoacidi corretto per la digeribilità proteica corrisponde a 1.0 rispetto alle proteine di riferimento di cui alla tabella sottostante:
 
-| Fabbisogno di aminoacidi[^89] | in g/100 g di proteina |
+| Fabbisogno di aminoacidi[^92] | in g/100 g di proteina |
 |---|---|
 | Cisteina + metionina | 2,2 |
 | Fenilalanina + tirosina | 3,8 |
@@ -1669,10 +1794,9 @@ La colina contenuta nei sostituti dellʼintera razione alimentare giornaliera pe
 
 ## 4 Grassi
 
-- 4.1 **Acido linoleico**
-- [tab] L’acido linoleico contenuto nei sostituti dellʼintera razione alimentare giornaliera per il controllo del peso non deve essere inferiore a 11 g per lʼintera razione giornaliera.
-- 4.2 **Acido alfa-linolenico**
-- [tab] Lʼacido alfa-linolenico contenuto nei sostituti dellʼintera razione alimentare giornaliera per il controllo del peso non deve essere inferiore a 1,4 g per lʼintera razione giornaliera.
+- 4.1 ...
+- 4.2 **Acido α-linoleico**
+- L’acido α-linoleico contenuto nei sostituti dell’intera razione alimentare giornaliera per il controllo del peso non deve essere inferiore a 0,8 g per l’intera razione giornaliera.
 
 ## 5 Carboidrati
 
@@ -1680,24 +1804,24 @@ I carboidrati contenuti nei sostituti dellʼintera razione alimentare giornalier
 
 ## 6 Vitamine e sali minerali
 
-I sostituti dellʼintera razione alimentare giornaliera per il controllo del peso devono fornire almeno le quantità di vitamine e di minerali specificate nella tabella sottostante per lʼintera razione giornaliera.
+I sostituti dell’intera razione alimentare giornaliera per il controllo del peso devono fornire almeno le quantità di vitamine e di sali minerali specificate nella tabella sottostante per l’intera razione giornaliera.
 
-I sostituti dell’intera razione alimentare giornaliera per il controllo del peso non devono contenere più di 250 mg di magnesio per l’intera razione giornaliera.
+I sostituti dell’intera razione alimentare giornaliera per il controllo del peso non devono contenere più di 350 mg di magnesio per l’intera razione giornaliera.
 
 | Sostanza | Unità | Quantità |
 |---|---|---|
-| Folato | (µg-EFA[^90]) | 330 |
+| Folato | (µg-EFA[^93]) | 330 |
 | Acido pantotenico | (mg) | 5 |
 | Biotina | (μg) | 40 |
-| Niacina | (mg EN[^91]) | 17 |
-| Vitamina A | (μg ER[^92]) | 700 |
+| Niacina | (mg EN[^94]) | 17 |
+| Vitamina A | (μg ER[^95]) | 700 |
 | Vitamina B<sub>1</sub>(tiamina) | (mg) | 0,8 |
 | Vitamina B<sub>2</sub> (riboflavina) | (mg) | 1,6 |
 | Vitamina B<sub>6</sub> | (mg) | 1,6 |
 | Vitamina B<sub>12</sub> | (μg) | 3 |
 | Vitamina C | (mg) | 110 |
 | Vitamina D | (μg) | 10 |
-| Vitamina E | (mg[^93]) | 10 |
+| Vitamina E | (mg[^96]) | 10 |
 | Vitamina K | (µg) | 70 |
 | Calcio | (mg) | 950 |
 | Cloruro | (mg) | 830 |
@@ -1726,7 +1850,7 @@ Il valore energetico dei sostituti di un pasto per il controllo del peso è infe
 ## 2 Proteine
 
 - 2.1 Il valore energetico dei sostituti di un pasto per il controllo del peso deve essere composto di almeno il 25 per cento e di al massimo il 50 per cento di proteine.
-- 2.2 L’indice chimico delle proteine deve corrispondere all’indice di aminoacidi definito dall’Organizzazione mondiale della sanità[^94]:
+- 2.2 L’indice chimico delle proteine deve corrispondere all’indice di aminoacidi definito dall’Organizzazione mondiale della sanità[^97]:
 
 | Aminoacidi | g per 100 g di proteine |
 |---|---|
@@ -1751,7 +1875,7 @@ Il valore energetico dei sostituti di un pasto per il controllo del peso è infe
 
 ## 4 Vitamine e sali minerali
 
-I sostituti di un pasto per il controllo del peso devono contenere, per ogni pasto, almeno il 30 per cento dei valori nutritivi di riferimento per le vitamine e i sali minerali di cui all’allegato 10 OID[^95]. Questa disposizione non si applica a fluoruro, cromo, cloruro e molibdeno. La quantità di sodio in un alimento per pasto deve essere pari almeno a 172,5 mg. La quantità di potassio in un almeno per pasto deve essere pari almeno a 500 mg.
+I sostituti di un pasto per il controllo del peso devono contenere, per ogni pasto, almeno il 30 per cento dei valori nutritivi di riferimento per le vitamine e i sali minerali di cui all’allegato 10 OID[^98]. Questa disposizione non si applica a fluoruro, cromo, cloruro e molibdeno. La quantità di sodio in un alimento per pasto deve essere pari almeno a 172,5 mg. La quantità di potassio in un almeno per pasto deve essere pari almeno a 500 mg.
 
 Allegato 11
 
@@ -1759,7 +1883,7 @@ Allegato 11
 
 # Vitamine, sali minerali e altre sostanze nelle quantità massime ammesse per gli adulti
 
-Si applicano i criteri di purezza specifici stabiliti per gli additivi nell’allegato 4 dell’OAdd<sup>[^96]</sup>. Alle sostanze per le quali non sono stati stabiliti requisiti di purezza si applicano i criteri di purezza generalmente riconosciuti, raccomandati da organismi internazionali, quali l’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura (FAO) e l’Organizzazione mondiale della sanità (OMS), o farmacopee internazionali.
+Si applicano i criteri di purezza specifici stabiliti per gli additivi nell’allegato 4 dell’OAdd<sup>[^99]</sup>. Alle sostanze per le quali non sono stati stabiliti requisiti di purezza si applicano i criteri di purezza generalmente riconosciuti, raccomandati da organismi internazionali, quali l’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura (FAO) e l’Organizzazione mondiale della sanità (OMS), o farmacopee internazionali.
 
 | Vitamine, sali minerali e altre sostanze | Quantità massime ammesse per gli adulti per dose giornaliera raccomandata | Avvertenze (corsivo), riferimento al gruppo di destinatari specifico, condizioni d’uso |
 |---|---|---|
@@ -1772,7 +1896,7 @@ Si applicano i criteri di purezza specifici stabiliti per gli additivi nell’al
 |  | di cui 10 mg come acido nicotinico ed esanicotinato di inositolo (totale) |  |
 | Riboflavina (vitamina B<sub>2</sub>) | nessuna |  |
 | Tiamina (vitamina B<sub>1</sub>) | nessuna |  |
-| Vitamina A | 1360 μg[^97] (equivalenti a 8,2 mg di β-carotene) | Solo come β-carotene |
+| Vitamina A | 1360 μg[^100] (equivalenti a 8,2 mg di β-carotene) | Solo come β-carotene |
 | Vitamina B<sub>6</sub> | 15 mg |  |
 | Vitamina B<sub>12</sub> | nessuna |  |
 | Vitamina C | 750 mg |  |
@@ -1808,8 +1932,8 @@ Si applicano i criteri di purezza specifici stabiliti per gli additivi nell’al
 | L-acido glutammico | 10 g |  |
 | Glicina | 5 g |  |
 | L-istidina | 600 mg |  |
-| L-isoleucina | 1200 mg |  |
-| L-leucina | 2400 mg |  |
+| L-isoleucina | 2200 mg |  |
+| L-leucina | 4000 mg |  |
 | L-lisina | 1800 mg |  |
 | L-metionina + L-cisteina (come somma) | 900 mg |  |
 | L-ornitina | 2000 mg |  |
@@ -1819,7 +1943,7 @@ Si applicano i criteri di purezza specifici stabiliti per gli additivi nell’al
 | L-triptofano | 240 mg |  |
 | L-tirosina | 1200 mg |  |
 | L-serina | 40 mg |  |
-| L-valina | 1600 mg |  |
+| L-valina | 2000 mg |  |
 | 2.2 Altre sostanze, senza amminoacidi |  |  |
 | Acido α-linolenico (n-3) | 2000 mg |  |
 | Acido docosaesaenoico (DHA) | 1000 mg | A partire da una dose giornaliera di >450 mg:*«Non adatto alle donne in gravidanza e in allattamento.»* |
@@ -1835,7 +1959,7 @@ Si applicano i criteri di purezza specifici stabiliti per gli additivi nell’al
 | L-carnosina | 55 mg |  |
 | Carotenoide luteina | 20 mg |  |
 | Carotenoide zeaxantina | 2 mg |  |
-| Catechina, epigallocatechinagallato (EGCG) | 90 mg (calcolato come<br> EGCG) | *«Non ingerire a stomaco vuoto, durante una dieta ipocalorica rigorosa e non assumere neppure in concomitanza con altri prodotti a base di tè verde.»* |
+| Catechina, epigallocatechinagallato (EGCG) | 300 mg (calcolati come EGCG) | *«Non assumere se lo stesso giorno si consumano altri prodotti contenenti tè verde».* *«Non può essere assunto dalle donne in gravidanza e in allattamento e dai**minori**di 18 anni».* *«Non assumere a stomaco vuoto».* |
 | Coenzima NADH (nicotinammide adenina dinucleotide) | 20 mg |  |
 | Coenzima Q 10 | 200 mg |  |
 | Colina | 550 mg |  |
@@ -1874,23 +1998,23 @@ Vitamina D<sub>3</sub> o colecalciferolo
 
 DL-α-tocoferilacetato
 
-DL-α-tocoferolo (%)
+DL-α-tocoferolo (per cento)
 
 D-α-tocoferil succinato
 
 D-α-tocoferilacetato
 
-D-α-tocoferolo (%)
+D-α-tocoferolo (per cento)
 
-Tocoferoli misti[^98]
+Tocoferoli misti[^101]
 
-Tocotrienolo tocoferolo[^99]
+Tocotrienolo tocoferolo[^102]
 
 ### 1.4 Vitamina K
 
 Fillochinone o fitomenadione
 
-Menachinone[^100]
+Menachinone[^103]
 
 ### 1.5 Vitamina B<sub>1</sub>
 
@@ -1962,7 +2086,7 @@ D-Biotina
 
 Acido L-ascorbico
 
-L-ascorbato di calcio (può contenere fino al 2 % di treonato)
+L-ascorbato di calcio (può contenere fino al 2 per cento di treonato)
 
 L-ascorbato di magnesio
 
@@ -2242,7 +2366,7 @@ Acido selenioso
 
 Idrogenoselenito di sodio
 
-Lievito arricchito in selenio[^101]
+Lievito arricchito in selenio[^104]
 
 L-selenometionina
 
@@ -2400,7 +2524,7 @@ Inositolo
 
 Isoflavoni estratti da soia o trifoglio rosso
 
-Lattasi FCC[^102]
+Lattasi FCC[^105]
 
 Lattulosio
 
@@ -2438,7 +2562,7 @@ Allegato 13
 - 3.3
   specie e ceppi devono essere caratterizzati con metodi di biologia molecolare. Ciò significa che:
   - a. Species: ibridazione DNA-DNA oppure analisi della sequenza dell’rRNA 16S,
-  - b. Ceppi: metodi di biologia molecolare internazionalmente accettati come le procedure di fingerprint PFGE[^103] o RAPD[^104].
+  - b. Ceppi: metodi di biologia molecolare internazionalmente accettati come le procedure di fingerprint PFGE[^106] o RAPD[^107].
 
 Allegato 14
 
@@ -2452,20 +2576,20 @@ Allegato 14
 
 | a. Carboidrati | Vari tipi di zucchero o prodotti di degradazione dell’amido diversamente riassorbibili |
 |---|---|
-| b. Fonte di energia | Almeno l’80 % da carboidrati |
+| b. Fonte di energia | Almeno l’80 per cento da carboidrati |
 | c. Tenore energetico | Almeno 300 kJ (70 kcal) per 100 ml o 1400 kJ (335 kcal) per 100 g di sostanza secca (riferita al prodotto pronto al consumo) |
 
 ### 1.2 Prodotti ricchi di energia
 
 | a. Tenore energetico | Almeno 1400 kJ (335 kcal) per 100 g di sostanza secca |
 |---|---|
-| b. Fonte di energia | Almeno il 50 % da carboidrati e al massimo il 30 % da grassi |
+| b. Fonte di energia | Almeno il 50 per cento da carboidrati e al massimo il 30 per cento da grassi |
 
 ### 1.3 Bevande sportive
 
 | a. Tenore energetico | Almeno 100 kJ (25 kcal) per 100 ml |
 |---|---|
-| b. Fonte di energia | Almeno il 90 % da carboidrati, al massimo l’1 % da grassi e al massimo il 5 % da proteine |
+| b. Fonte di energia | Almeno il 90 per cento da carboidrati, al massimo l’1 per cento da grassi e al massimo il 5 per cento da proteine |
 
 ### 1.4 Bevande di recupero
 
@@ -2475,7 +2599,7 @@ Allegato 14
 
 ## 2 Requisiti dei preparati contenenti proteine e aminoacidi
 
-| a. Proteine di collagene | Possono ammontare al massimo al 20 % della parte proteica. |
+| a. Proteine di collagene | Possono ammontare al massimo al 20 per cento della parte proteica. |
 |---|---|
 | b. Apporto proteico | Al massimo 2 g per kg di peso corporeo al giorno, comprese le proteine assunte con la normale alimentazione. |
 
@@ -2486,34 +2610,34 @@ Allegato 14
 [^5]: RS 817.022.32
 [^6]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
 [^7]: RS 817.022.16
-[^8]: RS 817.022.31
-[^9]: RS 817.022.16
-[^10]: RS 817.022.31
-[^11]: RS 817.022.16
-[^12]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
-[^13]: Introdotta dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
+[^8]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 846).
+[^9]: RS 817.022.31
+[^10]: RS 817.022.16
+[^11]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 846).
+[^12]: RS 817.022.31
+[^13]: RS 817.022.16
 [^14]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
-[^15]: RS 817.022.16
+[^15]: Introdotta dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
 [^16]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
-[^17]: Nuovo testo giusta il n. I dell’O del DFI del 9 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 290).
-[^18]: Introdotto dal n. I dell’O del DFI del 9 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 290).
+[^17]: RS 817.022.16
+[^18]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
 [^19]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
-[^20]: Abrogato dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2245).
-[^21]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
-[^22]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
+[^20]: Nuovo testo giusta il n. I dell’O del DFI del 9 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 290).
+[^21]: Introdotto dal n. I dell’O del DFI del 9 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 290).
+[^22]: RS 817.022.16
 [^23]: RS 817.022.16
-[^24]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
-[^25]: RS 817.022.16
-[^26]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
-[^27]: Introdotta dal n. I dell’O del DFI del 9 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 290).
-[^28]: RS 817.022.2
-[^29]: RS 817.022.16
-[^30]: www.the-icsp.org
-[^31]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
-[^32]: [RU 2005 5953, 2006 4919, 2007 1065, 2008 961 6035, 2009 1997, 2010 973 4615, 2011 6253, 2013 4919, 2014 405]
+[^24]: Introdotta dal n. I dell’O del DFI del 9 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 290).
+[^25]: RS 817.022.2
+[^26]: RS 817.022.16
+[^27]: www.the-icsp.org
+[^28]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 846).
+[^29]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 846).
+[^30]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 846).
+[^31]: [RU 2005 5953, 2006 4919, 2007 1065, 2008 961 6035, 2009 1997, 2010 973 4615, 2011 6253, 2013 4919, 2014 405]
+[^32]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 846).
 [^33]: RU 2020 2245
 [^34]: Menachinone principalmente sotto forma di menachinone-7 e, in minor misura, di menachinone-6.
-[^35]: Lieviti arricchiti in selenio prodotti in coltura in presenza di selenito di sodio quale fonte di selenio e contenenti, nella forma in polvere commercializzata, non più di 2,5 mg di selenio/g. La specie prevalente di selenio organico presente nel lievito è la selenometionina (tra il 60 % e l’85 % del tenore complessivo di selenio estratto del prodotto). Il tenore di altri composti organici del selenio, compresa la selenocisteina, non supera il 10 % del tenore complessivo di selenio estratto. I livelli di selenio inorganico non possono superare normalmente l’1 % del tenore complessivo di selenio estratto.
+[^35]: Lieviti arricchiti in selenio prodotti in coltura in presenza di selenito di sodio quale fonte di selenio e contenenti, nella forma in polvere commercializzata, non più di 2,5 mg di selenio/g. La specie prevalente di selenio organico presente nel lievito è la selenometionina (tra il 60 per cento e l’85 per cento del tenore complessivo di selenio estratto del prodotto). Il tenore di altri composti organici del selenio, compresa la selenocisteina, non supera il 10 per cento del tenore complessivo di selenio estratto. I livelli di selenio inorganico non possono superare normalmente l’1 per cento del tenore complessivo di selenio estratto.
 [^36]: Per gli aminoacidi aggiunti agli alimenti per lattanti, agli alimenti di proseguimento, agli alimenti a base di cereali e alle altre pappe di complemento possono essere utilizzati esclusivamente i cloridrati indicati espressamente. Per gli aminoacidi aggiunti agli alimenti a fini medici speciali e ai sostituti dell’intera razione alimentare giornaliera per il controllo del peso possono essere utilizzati eventualmente anche i sali di sodio, potassio, calcio e magnesio, come pure i loro cloridrati.
 [^37]: In caso di utilizzo negli alimenti per lattanti, negli alimenti di proseguimento, negli alimenti a base di cereali e negli altri alimenti per la prima infanzia, la cistina può essere utilizzata solo nella forma L-cistina.
 [^38]: Fosforo totale
@@ -2534,52 +2658,55 @@ Allegato 14
 [^53]: α-TE = equivalente d-α-tocoferolo
 [^54]: La concentrazione totale di nucleotidi non deve superare 1,2 mg/100 kJ.
 [^55]: La concentrazione totale di nucleotidi non deve superare 5 mg/100 kcal.
-[^56]: Equivalente di folato dalla dieta: 1 µg DFE (dietary folate equivalent) = 1 µg di folato dagli alimenti = 0,6 µg di acido folico sintetico dagli alimenti.
-[^57]: Vitamina A preformata; ER = equivalente retinolo, tutti trans.
-[^58]: α-ET = equivalente d-α-tocoferolo
-[^59]: ER = equivalente retinolo, tutti trans.
-[^60]: Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 µg = 400 U.I. di vitamina D.
-[^61]: ER = equivalente retinolo, tutti trans
-[^62]: Valore massimo applicabile ai prodotti di cui all’articolo 19 cpv. 1 lett. a e b.
-[^63]: Valore massimo applicabile ai prodotti di cui all’articolo 19 capoverso 1 lettera d.
-[^64]: In conformità con le disposizioni di cui agli allegati 5 e 6.
-[^65]: Valore massimo applicabile alle derrate alimentari a base di cereali trasformate.
-[^66]: Valore massimo applicabile ai prodotti arricchiti di ferro.
-[^67]: Valore massimo applicabile alle pietanze a base di frutta, succhi e nettari di frutta e succhi di verdura.
-[^68]: In conformità con le disposizioni di cui agli allegati 5 e 6.
-[^69]: I valori riportati nell’elenco B si riferiscono ai prodotti pronti al consumo o ricostituiti in base alle istruzioni del fabbricante.
-[^70]: Enteral nutrient supply for preterm infants A comment of the ESPGHAN Committee on Nutrition, ESPGHAN Committee on Nutrition and invited expert guests: C. Agostoni; Buonocore G, Carnielli VP M. De Curtis, Darmaun D, T. Decsi; M. Domellöf, N.D. Embleton, C. Fusch, Genzel-Boroviczeny O, O. Goulet;Kalhan S.C. S. Kolacek; B. Koletzko, A. Lapillonne, W. Mihatsch, L. Moreno; Neu J, Poindexter B, J. Puntis, Putet G , J.Rigo, Riskin A, Salle B, Sauer P, R. Shamir; H. Szajewska; Thureen P, D. Turck, J.B. van Goudoever, Ziegler E (2010).
-[^71]: Equivalente di folato dalla dieta; 1 µg DFE (dietary folate equivalent) = 1 µg di folato dagli alimenti = 0,6 µg di acido folico sintetico dagli alimenti.
-[^72]: Niacina preformata.
-[^73]: Vitamina A preformata; ER = equivalente retinolo, tutti trans.
-[^74]: Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 µg = 400 UI di vitamina D.
-[^75]: α-ET = equivalente d-α-tocoferolo
-[^76]: Il rapporto molare tra calcio e fosforo disponibile non deve essere inferiore a 1 o superiore a 2.
-[^77]: Fosforo totale
-[^78]: Equivalente di folato dalla dieta; 1 µg DFE (dietary folate equivalent) = 1 µg di folato dagli alimenti = 0,6 µg di acido folico sintetico dagli alimenti.
-[^79]: EN = equivalente di niacina
-[^80]: ER = equivalente retinolo, tutti trans.
-[^81]: Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 µg = 400 UI di vitamina D.
-[^82]: Per i prodotti destinati ai bambini di età compresa tra 1 e 10 anni.
-[^83]: Per i prodotti destinati ai bambini di età compresa tra 1 e 10 anni.
-[^84]: α-ET = equivalente d-α-tocoferolo
-[^85]: Per i prodotti destinati ai bambini da 1 a 10 anni.
-[^86]: Per i prodotti destinati ai bambini da 1 a 10 anni.
-[^87]: Per i prodotti destinati ai bambini da 1 a 10 anni.
+[^56]: 1 kJ = 0,239 kcal.
+[^57]: 1 kJ = 0,239 kcal.
+[^58]: Equivalente di folato dalla dieta: 1 µg DFE (dietary folate equivalent) = 1 µg di folato dagli alimenti = 0,6 µg di acido folico sintetico dagli alimenti.
+[^59]: Vitamina A preformata; ER = equivalente retinolo, tutti trans.
+[^60]: α-ET = equivalente d-α-tocoferolo
+[^61]: ER = equivalente retinolo, tutti trans.
+[^62]: Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 µg = 400 U.I. di vitamina D.
+[^63]: ER = equivalente retinolo, tutti trans
+[^64]: Valore massimo applicabile ai prodotti di cui all’articolo 19 cpv. 1 lett. a e b.
+[^65]: Valore massimo applicabile ai prodotti di cui all’articolo 19 capoverso 1 lettera d.
+[^66]: In conformità con le disposizioni di cui agli allegati 5 e 6.
+[^67]: Valore massimo applicabile alle derrate alimentari a base di cereali trasformate.
+[^68]: Valore massimo applicabile ai prodotti arricchiti di ferro.
+[^69]: Valore massimo applicabile alle pietanze a base di frutta, succhi e nettari di frutta e succhi di verdura.
+[^70]: In conformità con le disposizioni di cui agli allegati 5 e 6.
+[^71]: Si applica la definizione dei residui (indicata tra parentesi dopo il composto originario della sostanza) così come figura nell’allegato II, III, IV o V del regolamento (CE) n. 396/2005 del Parlamento europeo e del Consiglio, del 23 febbraio 2005, concernente i livelli massimi di residui di antiparassitari nei o sui prodotti alimentari e mangimi di origine vegetale e animale e che modifica la direttiva 91/414/CEE del Consiglio, GU L 70 del 16.3.2005, pag. 1; modificato da ultimo dal regolamento (UE) 2021/590, GU L 125 del 13.4.2021, pag. 15.
+[^72]: Si applica la definizione dei residui (indicata tra parentesi dopo il composto originario della sostanza) così come figura nell’allegato II, III, IV o V del regolamento (CE) n. 396/2005 del Parlamento europeo e del Consiglio, del 23 febbraio 2005, concernente i livelli massimi di residui di antiparassitari nei o sui prodotti alimentari e mangimi di origine vegetale e animale e che modifica la direttiva 91/414/CEE del Consiglio, GU L 70 del 16.3.2005, pag. 1; modificato da ultimo dal regolamento (UE) 2021/590, GU L 125 del 13.4.2021, pag. 15.
+[^73]: Enteral nutrient supply for preterm infants A comment of the ESPGHAN Committee on Nutrition, ESPGHAN Committee on Nutrition and invited expert guests: C. Agostoni; Buonocore G, Carnielli VP M. De Curtis, Darmaun D, T. Decsi; M. Domellöf, N.D. Embleton, C. Fusch, Genzel-Boroviczeny O, O. Goulet;Kalhan S.C. S. Kolacek; B. Koletzko, A. Lapillonne, W. Mihatsch, L. Moreno; Neu J, Poindexter B, J. Puntis, Putet G , J.Rigo, Riskin A, Salle B, Sauer P, R. Shamir; H. Szajewska; Thureen P, D. Turck, J.B. van Goudoever, Ziegler E (2010).
+[^74]: Equivalente di folato dalla dieta; 1 µg DFE (dietary folate equivalent) = 1 µg di folato dagli alimenti = 0,6 µg di acido folico sintetico dagli alimenti.
+[^75]: Niacina preformata.
+[^76]: Vitamina A preformata; ER = equivalente retinolo, tutti trans.
+[^77]: Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 µg = 400 UI di vitamina D.
+[^78]: α-ET = equivalente d-α-tocoferolo
+[^79]: Il rapporto molare tra calcio e fosforo disponibile non deve essere inferiore a 1 o superiore a 2.
+[^80]: Fosforo totale
+[^81]: Equivalente di folato dalla dieta; 1 µg DFE (dietary folate equivalent) = 1 µg di folato dagli alimenti = 0,6 µg di acido folico sintetico dagli alimenti.
+[^82]: EN = equivalente di niacina
+[^83]: ER = equivalente retinolo, tutti trans.
+[^84]: Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 µg = 400 UI di vitamina D.
+[^85]: Per i prodotti destinati ai bambini di età compresa tra 1 e 10 anni.
+[^86]: Per i prodotti destinati ai bambini di età compresa tra 1 e 10 anni.
+[^87]: α-ET = equivalente d-α-tocoferolo
 [^88]: Per i prodotti destinati ai bambini da 1 a 10 anni.
-[^89]: Joint FAO/WHO/UNU Expert Consultation on Protein and Amino Acid Requirements in Human Nutrition (‎2002: Geneva, Switzerland)‎, Food and Agriculture Organization of the United Nations, World Health Organization & United Nations University. (‎2007)‎. Protein and amino acid requirements in human nutrition: report of a joint FAO/WHO/UNU expert consultation. Geneva: World Health Organization. (WHO Technical Report Series, 935, 284 p), il documento può essere consultato in inglese al seguente indirizzo: https://apps.who.int/iris/handle/10665/43411?locale-attribute=fr&.
-[^90]: Folati equivalenti: 1 μg DFE = 1 μg di folato alimentare = 0,6 μg di acido folico nei prodotti sostitutivi dell’intera razione giornaliera per un’alimentazione mirante al controllo del peso.
-[^91]: Niacina equivalenti.
-[^92]: Retinolo equivalenti.
-[^93]: Attività della vitamina E per il RRR-α-tocoferolo.
-[^94]: Organizzazione mondiale della sanità. Fabbisogno energetico e proteico: Relazione di una riunione congiunta OMS/FAO/UNU. Ginevra: Organizzazione mondiale della sanità, 1985 (serie di relazioni tecniche dell’OMS, n. 724).
-[^95]: RS 817.022.16
-[^96]: RS 817.022.31
-[^97]: Equivalente retinolo, fattore di conversione: β-carotene = 6 × equivalente retinolo
-[^98]: α-tocoferolo <20 %, β-tocoferolo < 10 %, γ-tocoferolo 50–70 %, e δ-tocoferolo 10–30 %
-[^99]: Livelli tipici dei singoli tocoferoli e tocotrienoli sono: – 115 mg/g α-tocoferolo (minimo 101 mg/g); – 5 mg/g β-tocoferolo (minimo < 1 mg/g); – 45 mg/g γ-tocoferolo (minimo 25 mg/g); – 12 mg/g δ-tocoferolo (minimo 3 mg/g); – 67 mg/g α-tocotrienolo (minimo 30 mg/g); – < 1 mg/g β-tocotrienolo (minimo < 1 mg/g); – 82 mg/g γ-tocotrienolo (minimo 45 mg/g); – 5 mg/g δ-tocotrienolo (minimo 1 mg/g).
-[^100]: Menachinone principalmente sotto forma di menachinone-7 e, in minor misura, di menachinone-6.
-[^101]: Lieviti arricchiti in selenio prodotti in coltura in presenza di selenito di sodio quale fonte di selenio e contenenti, nella forma in polvere commercializzata, non più di 2,5 mg di selenio/g. La specie prevalente di selenio organico presente nel lievito è la selenometionina (tra il 60 % e l’85 % del tenore complessivo di selenio estratto del prodotto). Il tenore di altri composti organici del selenio, compresa la selenocisteina, non supera il 10 % del tenore complessivo di selenio estratto. I livelli di selenio inorganico non superano normalmente l’1 % del tenore complessivo di selenio estratto.
-[^102]: FCC = Food Chemicals Codex
-[^103]: PFGE = Pulsed-Field Gel Electrophoresis
-[^104]: RAPD = Random Amplification of Polymorphic DNA
+[^89]: Per i prodotti destinati ai bambini da 1 a 10 anni.
+[^90]: Per i prodotti destinati ai bambini da 1 a 10 anni.
+[^91]: Per i prodotti destinati ai bambini da 1 a 10 anni.
+[^92]: Joint FAO/WHO/UNU Expert Consultation on Protein and Amino Acid Requirements in Human Nutrition (‎2002: Geneva, Switzerland)‎, Food and Agriculture Organization of the United Nations, World Health Organization & United Nations University. (‎2007)‎. Protein and amino acid requirements in human nutrition: report of a joint FAO/WHO/UNU expert consultation. Geneva: World Health Organization. (WHO Technical Report Series, 935, 284 p), il documento può essere consultato in inglese al seguente indirizzo: https://apps.who.int/iris/handle/10665/43411?locale-attribute=fr&
+[^93]: Folati equivalenti: 1 μg DFE = 1 μg di folato alimentare = 0,6 μg di acido folico nei prodotti sostitutivi dell’intera razione giornaliera per un’alimentazione mirante al controllo del peso.
+[^94]: Niacina equivalenti.
+[^95]: Retinolo equivalenti.
+[^96]: Attività della vitamina E per il RRR-α-tocoferolo.
+[^97]: Organizzazione mondiale della sanità. Fabbisogno energetico e proteico: Relazione di una riunione congiunta OMS/FAO/UNU. Ginevra: Organizzazione mondiale della sanità, 1985 (serie di relazioni tecniche dell’OMS, n. 724).
+[^98]: RS 817.022.16
+[^99]: RS 817.022.31
+[^100]: Equivalente retinolo, fattore di conversione: β-carotene = 6 × equivalente retinolo
+[^101]: α-tocoferolo <20 per cento, β-tocoferolo < 10 per cento, γ-tocoferolo 50–70 per cento, e δ-tocoferolo 10–30 per cento
+[^102]: Livelli tipici dei singoli tocoferoli e tocotrienoli sono: – 115 mg/g α-tocoferolo (minimo 101 mg/g); – 5 mg/g β-tocoferolo (minimo < 1 mg/g); – 45 mg/g γ-tocoferolo (minimo 25 mg/g); – 12 mg/g δ-tocoferolo (minimo 3 mg/g); – 67 mg/g α-tocotrienolo (minimo 30 mg/g); – < 1 mg/g β-tocotrienolo (minimo < 1 mg/g); – 82 mg/g γ-tocotrienolo (minimo 45 mg/g); – 5 mg/g δ-tocotrienolo (minimo 1 mg/g).
+[^103]: Menachinone principalmente sotto forma di menachinone-7 e, in minor misura, di menachinone-6.
+[^104]: Lieviti arricchiti in selenio prodotti in coltura in presenza di selenito di sodio quale fonte di selenio e contenenti, nella forma in polvere commercializzata, non più di 2,5 mg di selenio/g. La specie prevalente di selenio organico presente nel lievito è la selenometionina (tra il 60 per cento e l’85 per cento del tenore complessivo di selenio estratto del prodotto). Il tenore di altri composti organici del selenio, compresa la selenocisteina, non supera il 10 per cento del tenore complessivo di selenio estratto. I livelli di selenio inorganico non superano normalmente l’1 per cento del tenore complessivo di selenio estratto.
+[^105]: FCC = Food Chemicals Codex
+[^106]: PFGE = Pulsed-Field Gel Electrophoresis
+[^107]: RAPD = Random Amplification of Polymorphic DNA
