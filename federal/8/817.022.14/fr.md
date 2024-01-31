@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/155"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les compléments alimentaires (OCAl)"
 short: "OCAl"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/155/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-155-20200701-fr-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/155/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-155-20240201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les compléments alimentaires
 
 (OCAl)
 
-du 16 décembre 2016 (Etat le 1<sup>er</sup> juillet 2020)
+du 16 décembre 2016 (État le 1<sup>er</sup> février 2024)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -58,9 +58,9 @@ Ils peuvent contenir:
 
 ###### Art. 3 Étiquetage
 
-<sup>1</sup> La dénomination spécifique d’un complément alimentaire est « complément alimentaire », complétée par le nom des catégories des vitamines, des sels minéraux ou des autres substances caractérisant le produit ou par une mention relative à la nature des vitamines, des sels minéraux ou des autres substances.
+<sup>1</sup> La dénomination spécifique d’un complément alimentaire est «complément alimentaire».[^4]
 
-<sup>2</sup> La teneur en vitamines, en sels minéraux ou en autres substances et leur pourcentage par rapport à l’apport de référence visé à l’annexe 10, partie A, de l’ordonnance du DFI du 16 décembre 2016 concernant l’information sur les denrées alimentaires (OIDAl)[^4] doivent être exprimés sous forme numérique par dose journalière recommandée. Le pourcentage peut aussi être exprimé sous forme graphique.
+<sup>2</sup> La teneur en vitamines, en sels minéraux ou en autres substances et leur pourcentage par rapport à l’apport de référence visé à l’annexe 10, partie A, de l’ordonnance du DFI du 16 décembre 2016 concernant l’information sur les denrées alimentaires (OIDAl)[^5] doivent être exprimés sous forme numérique par dose journalière recommandée. Le pourcentage peut aussi être exprimé sous forme graphique.
 
 <sup>3</sup> L’étiquetage doit mentionner la teneur en vitamines, sels minéraux et autres substances au moment de la remise au consommateur. Les valeurs indiquées doivent se fonder sur les valeurs moyennes visées à l’art. 26, al. 4, OIDAl.
 
@@ -69,16 +69,20 @@ Ils peuvent contenir:
 En cas de mention relative à une vitamine, à un sel minéral ou à une autre substance, doivent être compris par dose journalière recommandée:
 
 - a. pour les vitamines et les sels minéraux: au moins 15 % de l’apport de référence fixé à l’annexe 10, partie A, OIDAl;
-- b. pour les autres substances: au moins 15 % de la quantité maximale prévue à l’annexe 1.
+- b.[^6] pour les autres substances: au moins 15 % de la quantité maximale fixée à l’annexe 1; à titre exceptionnel, ce pourcentage peut être inférieur si, sur la base de données et d’informations scientifiques généralement reconnues, il peut être prouvé que la substance est présente en une quantité permettant d’obtenir un effet nutritionnel ou physiologique.
 
 <sup>5</sup>
 
 En cas de mention relative à des cultures de bactéries vivantes ou à de la lactase, doivent être compris par dose journalière recommandée:
 
-- a. pour les cultures de bactéries vivantes: au moins 10<sup>8</sup> UFC[^5];
-- b. pour la lactase: 4500 unités FCC[^6].
-- [tab] <sup>6</sup> L’adjonction de cultures de bactéries vivantes doit figurer dans la liste des ingrédients et dans la dénomination spécifique sous l’une des formes suivantes:
-- a. sous la nomenclature scientifique spécifique conforme aux prescriptions de l’*International Committee on Systematics of Prokaryotes*[^7];
+- a. pour les cultures de bactéries vivantes: au moins 10<sup>8</sup> UFC[^7];
+- b. pour la lactase: 4500 unités FCC[^8].
+
+<sup>6</sup>
+
+L’adjonction de cultures de bactéries vivantes doit figurer dans la liste des ingrédients et dans la dénomination spécifique sous l’une des formes suivantes:
+
+- a. sous la nomenclature scientifique spécifique conforme aux prescriptions de l’*International Committee on Systematics of Prokaryotes*[^9];
 - b. avec la mention « avec des ferments lactiques ».
 
 <sup>7</sup>
@@ -89,7 +93,8 @@ Les indications visées à l’art. 3, al. 1, let. a à i, k, m et o à q, OIDAl
 - b. un avertissement que la dose journalière recommandée ne doit pas être dépassée;
 - c. une mention précisant que les compléments alimentaires ne doivent pas être utilisés comme substituts d’une alimentation variée;
 - d. une mention indiquant que les produits doivent être tenus hors de la portée des jeunes enfants;
-- e. les avertissements ou la mention concernant le groupe cible spécifique ou les conditions d’utilisation figurant à l’annexe 1.
+- e. les avertissements ou la mention concernant le groupe cible spécifique ou les conditions d’utilisation figurant à l’annexe 1;
+- f.[^10] les noms des catégories des vitamines, des sels minéraux ou des autres substances caractérisant le produit, ou une mention relative à la nature des vitamines, des sels minéraux ou des autres substances.
 
 ###### Art. 4 Mentions interdites
 
@@ -97,7 +102,7 @@ L’étiquetage, la présentation et la publicité des compléments alimentaires
 
 ###### Art. 5 Critères de pureté
 
-<sup>1</sup> Pour les substances énumérées à l’annexe 2, les critères de pureté spécifiques pour les additifs, définis dans l’annexe du règlement (UE) n° 231/2012[^8], sont applicables.
+<sup>1</sup> Pour les substances énumérées à l’annexe 2, les critères de pureté spécifiques pour les additifs, définis dans l’annexe du règlement (UE) n° 231/2012[^11], sont applicables.
 
 <sup>2</sup> Pour les substances énumérées à l’annexe 2 pour lesquelles les critères de pureté n’ont pas été définis, les critères de pureté généralement reconnus, recommandés par des organismes internationaux comme la FAO et l’OMS et les pharmacopées européennes, sont applicables.
 
@@ -107,13 +112,17 @@ L’étiquetage, la présentation et la publicité des compléments alimentaires
 
 <sup>2</sup> Il peut édicter des dispositions transitoires.
 
-###### Art. 6a[^9] Disposition transitoire de la modification du 12 mars 2018
+###### Art. 6a[^12] Disposition transitoire de la modification du 12 mars 2018
 
 Les denrées alimentaires non conformes à la modification du 12 mars 2018 peuvent encore être importées et fabriquées selon l’ancien droit jusqu’au 30 avril 2019 et remises au consommateur jusqu’à épuisement des stocks.
 
-###### Art. 6b[^10] Disposition transitoire de la modification du 27 mai 2020
+###### Art. 6b[^13] Disposition transitoire de la modification du 27 mai 2020
 
 Les denrées alimentaires non conformes à la modification du 27 mai 2020 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 30 juin 2022 et remises au consommateur jusqu’à épuisement des stocks.
+
+###### Art. 6c[^14] Disposition transitoire de la modification du 8 décembre 2023
+
+Les denrées alimentaires non conformes à la modification du 8 décembre 2023 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 31 janvier 2025 et remises au consommateur jusqu’à épuisement des stocks.
 
 ###### Art. 7 Entrée en vigueur
 
@@ -129,21 +138,21 @@ Annexe 1
 
 | Vitamines et sels minéraux | Quantités maximales admises pour les adultes par dose journalière recommandée | Avertissements *(italique)*, conditions d’utilisation |
 |---|---|---|
-| **1 Vitamines** |  |  |
+| 1 Vitamines |  |  |
 | Biotine | aucune |  |
 | Acide folique | 750 µg |  |
-| Niacine | 600 mg; dont 10 mg sous forme d’acide nicotinique et d’hexanicotinate d’inositol (total) |  |
+| Niacine | 600 mg; dont 10 mg au plus sous forme d’acide nicotinique et d’hexanicotinate d’inositol (total) |  |
 | Acide pantothénique | aucune |  |
 | Riboflavine (vitamine B2) | aucune |  |
 | Thiamine (vitamine B1) | aucune |  |
-| Vitamine A | 1360 μg[^11] (correspond à 8,2 mg de bêta-carotène) | Uniquement sous forme de bêta-carotène*.* |
+| Vitamine A | 1360 µg[^15] (correspond à 8,2 mg de bêta-carotène) | Uniquement sous forme de bêta-carotène*.* |
 | Vitamine B<sub>6</sub> | 15 mg |  |
 | Vitamine B<sub>12</sub> | aucune |  |
 | Vitamine C | 750 mg |  |
 | Vitamine D | 70 µg |  |
 | Vitamine E | 205 mg |  |
 | Vitamine K | 225 µg | À partir d’une dose journalière de 25 µg*: il est conseillé aux personnes sous traitement anticoagulant de consulter leur médecin avant de consommer des préparations à base de vitamine K.* |
-| **2 Sels minéraux** |  |  |
+| 2 Sels minéraux |  |  |
 | Bore | 1 mg |  |
 | Calcium | 750 mg |  |
 | Chlore | uniquement comme ion d’accompagnement |  |
@@ -164,24 +173,24 @@ Annexe 1
 
 | Autres substances | Quantités maximales admises pour les adultes par dose journalière recommandée | Avertissements *(italique)*, mention concernant le groupe cible spécifique, conditions d’utilisation |
 |---|---|---|
-| **1 Acides aminés** |  |  |
+| 1 Acides aminés |  |  |
 | L-arginine | 2500 mg |  |
 | L-citrulline | 1000 mg |  |
 | L-glutamine | 10 g |  |
 | Glycine | 5 g |  |
 | L-histidine | 600 mg |  |
-| L-isoleucine | 1200 mg |  |
-| L-leucine | 2400 mg |  |
+| L-isoleucine | 2200 mg |  |
+| L-leucine | 4000 mg |  |
 | L-lysine | 1800 mg |  |
 | L-méthionine + L-cystéine (total) | 900 mg |  |
 | L-ornithine | 2000 mg |  |
 | L-phénylalanine + L-tyrosine (total) | 1500 mg |  |
 | L-thréonine | 900 mg |  |
 | L-tryptophane | 240 mg |  |
-| L-valine | 1600 mg |  |
-| **2 Autres substances, acides aminés non compris** |  |  |
+| L-valine | 2000 mg |  |
+| 2 Autres substances, acides aminés non compris |  |  |
 | Acide alpha-linolénique (n-3) | 2000 mg |  |
-| Bêta-alanine | 3,2 g | *Ne pas consommer pendant plus de 8 à 10 semaines.* – La substance n’est remise que sous forme de comprimés, formulés comme comprimés à libération prolongée à l’aide de produits adéquats (additifs).– La prise doit être répartie en deux doses par jour au moins, de préférence lors d’un repas. |
+| Bêta-alanine | 3,2 g | Ne pas consommer pendant plus de 8 à 10 semaines. – La substance n’est remise que sous forme de comprimés, formulés comme comprimés à libération prolongée à l’aide de produits adéquats (additifs).– La prise doit être répartie en deux doses par jour au moins, de préférence lors d’un repas. |
 | Bétaïne | 1500 mg |  |
 | Caroténoïde lutéine | 20 mg |  |
 | Caroténoïde zéaxanthine | 2 mg |  |
@@ -198,7 +207,7 @@ Annexe 1
 | Hespéridine | 430 mg | *Il est conseillé aux personnes qui prennent des médicaments de consulter leur médecin avant de consommer ces produits.* |
 | Inositol | 1000 mg |  |
 | Isoflavones | 50 mg (rapporté à l’aglycone) |  |
-| Catéchines, épigallocatéchine gallate (EGCG) | 90 mg (calculé comme<br> EGCG) | *Ne pas prendre à jeun, en cas de régime hypocalorique strict ou en même temps que d**’**autres produits à base de thé vert.* |
+| Catéchines, épigallocatéchine gallate (EGCG) | 300 mg (calculé comme EGCG) | *Ne doit pas être consommé le même jour que d’autres produits contenant du thé vert.* *Ne doit pas être consommé par les femmes enceintes ou allaitantes et par les enfants de moins de 18 ans.* *Ne doit pas être consommé à jeun.* |
 | Acide linoléique conjugué (ALC) | 3 g | *Ne convient pas aux personnes diabétiques, aux adolescents et aux femmes enceintes ou qui allaitent.* |
 | Créatine | 3 g |  |
 | L-carnitine | 2000 mg |  |
@@ -249,6 +258,8 @@ Acide nicotinique
 Nicotinamide
 
 Hexanicotinate d’inositol ou hexaniacinate d’inositol
+
+Chlorure de nicotinamide riboside
 
 ### Riboflavine
 
@@ -322,15 +333,15 @@ Acétate de DL-alpha-tocophérol
 
 Succinate acide de D-alpha-tocophérol
 
-Mélanges de tocophérols[^12]
+Mélanges de tocophérols[^16]
 
-Tocotriénol-tocophérol[^13]
+Tocotriénol-tocophérol[^17]
 
 ### Vitamine K
 
 Phylloquinone ou phytoménadione
 
-Ménaquinone[^14]
+Ménaquinone[^18]
 
 ## 2. Sels minéraux
 
@@ -378,7 +389,7 @@ Sulfate de calcium
 
 Oligosaccharides phosphorylés de calcium
 
-Algues rouges calcaires ou maërl[^15]
+Algues rouges calcaires ou maërl[^19]
 
 ### Mélanges calcium-magnésium
 
@@ -390,7 +401,7 @@ Poudre de corail fossile ou Scleractinia
 
 Chlorure de chrome (III)
 
-Levure enrichie en chrome[^16]
+Levure enrichie en chrome[^20]
 
 Lactate de chrome (III) trihydraté
 
@@ -475,6 +486,8 @@ Bisglycinate de magnésium
 Carbonate de magnésium
 
 Chlorure de magnésium
+
+Citrate-malate de magnésium
 
 Sels de magnésium de l’acide citrique
 
@@ -574,7 +587,7 @@ Sels potassiques de l’acide orthophosphorique
 
 L-sélénométhionine
 
-Levure enrichie en sélénium[^17]
+Levure enrichie en sélénium[^21]
 
 Acide sélénieux
 
@@ -758,9 +771,9 @@ L-carnitine-L-tartrate
 
 #### Lactase
 
-Lactase FCC[^18]
+Lactase FCC[^22]
 
-### Lactulose
+#### Lactulose
 
 Lactulose
 
@@ -808,18 +821,22 @@ Annexe 3
 [^1]: RS 817.02
 [^2]: RS 817.022.2
 [^3]: RS 817.022.32
-[^4]: RS 817.022.16
-[^5]: UFC = unités formant colonie
-[^6]: FCC = Food Chemicals Codex
-[^7]: ICSP; www.the-icsp.org
-[^8]: Règlement (UE) n° 231/2012 de la Commission du 9 mars 2012 établissant les spécifications des additifs alimentaires énumérés aux annexes II et III du règlement (CE) n° 1333/2008 du Parlement européen et du Conseil, JO L 83 du 22.3.2012, p. 1 ; modifié en dernier lieu par le règlement (UE) n° 2015/1739, JO L 253 du 30.09.2015, p. 3
-[^9]: Introduit par le ch. I de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1335).
-[^10]: Introduit par le ch. I de l’O de l’OSAV du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2309).
-[^11]: Équivalents rétinol, facteur de conversion: bêta-carotène = 6 × équivalents rétinol
-[^12]: Alpha-tocophérol < 20 %, bêta-tocophérol < 10 %, gamma-tocophérol 50–70 % et delta-tocophérol 10–30 %
-[^13]: Niveaux typiques de certains tocophérols et tocotriénols : - 115 mg/g d'alpha-tocophérol (101 mg/g minimum) ; - 5 mg/g de bêta-tocophérol (< 1 mg/g minimum) ; - 45 mg/g de gamma-tocophérol (25 mg/g minimum) ; - 12 mg/g de delta-tocophérol (3 mg/g minimum) ; - 67 mg/g d'alpha-tocotriénol (30 mg/g minimum) ; - < 1 mg/g de bêta-tocotriénol (< 1 mg/g minimum) ; - 82 mg/g de gamma-tocotriénol (45 mg/g minimum) ; - 5 mg/g de delta-tocotriénol (1 mg/g minimum).
-[^14]: La ménaquinone se présente principalement sous la forme de ménaquinone-7 et, dans une moindre mesure, de ménaquinone-6.
-[^15]: Algues calcifiées des genres Lithothamnium corallioides et Phymatolithon calcareum ou mélanges de ces genres
-[^16]: Levures enrichies en chrome produites par culture de Saccharomyces cerevisiae en présence de chlorure de chrome (III) comme source de chrome et dont la teneur en chrome, sous la forme déshydratée telle que commercialisée, est de 230 à 300 mg/kg. Les teneurs en chrome (VI) ne doivent pas excéder 0,2 % de la teneur totale en chrome.
-[^17]: Levures enrichies en sélénium produites par culture en présence de sélénite de sodium comme source de sélénium et dont la teneur en sélénium, sous la forme déshydratée telle que commercialisée, est de 2,5 mg/g au plus. L’espèce prédominante de sélénium organique présente dans la levure est la sélénométhionine, qui constitue entre 60 et 85 % de la totalité du sélénium extrait dans le produit. La teneur en autres composés contenant du sélénium organique, notamment la sélénocystéine, ne peut dépasser 10 % du total du sélénium extrait. Les teneurs en sélénium inorganique n’excèdent normalement pas 1 % du total du sélénium extrait.
-[^18]: FCC = Food Chemicals Codex
+[^4]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 826).
+[^5]: RS 817.022.16
+[^6]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 826).
+[^7]: UFC = unités formant colonie
+[^8]: FCC = Food Chemicals Codex
+[^9]: ICSP; www.the-icsp.org
+[^10]: Introduite par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 826).
+[^11]: Règlement (UE) n° 231/2012 de la Commission du 9 mars 2012 établissant les spécifications des additifs alimentaires énumérés aux annexes II et III du règlement (CE) n° 1333/2008 du Parlement européen et du Conseil, JO L 83 du 22.3.2012, p. 1 ; modifié en dernier lieu par le règlement (UE) n° 2015/1739, JO L 253 du 30.09.2015, p. 3
+[^12]: Introduit par le ch. I de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1335).
+[^13]: Introduit par le ch. I de l’O de l’OSAV du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2309).
+[^14]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 826).
+[^15]: Équivalents rétinol, facteur de conversion: bêta-carotène = 6 × équivalents rétinol
+[^16]: Alpha-tocophérol < 20 %, bêta-tocophérol < 10 %, gamma-tocophérol 50–70 % et delta-tocophérol 10–30 %
+[^17]: Niveaux typiques de certains tocophérols et tocotriénols : - 115 mg/g d'alpha-tocophérol (101 mg/g minimum) ; - 5 mg/g de bêta-tocophérol (< 1 mg/g minimum) ; - 45 mg/g de gamma-tocophérol (25 mg/g minimum) ; - 12 mg/g de delta-tocophérol (3 mg/g minimum) ; - 67 mg/g d'alpha-tocotriénol (30 mg/g minimum) ; - < 1 mg/g de bêta-tocotriénol (< 1 mg/g minimum) ; - 82 mg/g de gamma-tocotriénol (45 mg/g minimum) ; - 5 mg/g de delta-tocotriénol (1 mg/g minimum).
+[^18]: La ménaquinone se présente principalement sous la forme de ménaquinone-7 et, dans une moindre mesure, de ménaquinone-6.
+[^19]: Algues calcifiées des genres Lithothamnium corallioides et Phymatolithon calcareum ou mélanges de ces genres
+[^20]: Levures enrichies en chrome produites par culture de Saccharomyces cerevisiae en présence de chlorure de chrome (III) comme source de chrome et dont la teneur en chrome, sous la forme déshydratée telle que commercialisée, est de 230 à 300 mg/kg. Les teneurs en chrome (VI) ne doivent pas excéder 0,2 % de la teneur totale en chrome.
+[^21]: Levures enrichies en sélénium produites par culture en présence de sélénite de sodium comme source de sélénium et dont la teneur en sélénium, sous la forme déshydratée telle que commercialisée, est de 2,5 mg/g au plus. L’espèce prédominante de sélénium organique présente dans la levure est la sélénométhionine, qui constitue entre 60 et 85 % de la totalité du sélénium extrait dans le produit. La teneur en autres composés contenant du sélénium organique, notamment la sélénocystéine, ne peut dépasser 10 % du total du sélénium extrait. Les teneurs en sélénium inorganique n’excèdent normalement pas 1 % du total du sélénium extrait.
+[^22]: FCC = Food Chemicals Codex
