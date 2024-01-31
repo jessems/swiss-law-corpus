@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Asylverordnung 1 vom 11. August 1999 über Verfahrensfragen (Asylverordnung 1, AsylV 1)"
 short: "AsylV 1"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1999-359-20240101-de-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20240201/de/xml/fedlex-data-admin-ch-eli-cc-1999-359-20240201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 1*<br>*über Verfahrensfragen
 
 (Asylverordnung 1, AsylV 1)
 
-vom 11. August 1999 (Stand am 1. Januar 2024)
+vom 11. August 1999 (Stand am 1. Februar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -463,7 +463,7 @@ Ein Einbezug in die Flüchtlingseigenschaft eines Ehegatten, einer eingetragenen
 
 <sup>1</sup> Die Anwesenheit einer Person, der die Schweiz Asyl gewährt hat, wird von dem Kanton geregelt, dem sie als asylsuchende Person nach ihrer Einreise zugewiesen wurde. Wurde sie während des Asylverfahrens vom SEM nach Artikel 22 Absatz 2 einem anderen Kanton zugewiesen, so ist dieser Kanton zuständig.
 
-<sup>2</sup> ...[^115]
+<sup>2</sup> …[^115]
 
 ###### Art. 42[^116]
 
@@ -722,29 +722,28 @@ Anhang 2
 | Albanien | Niederlande |
 |---|---|
 | Belgien | Nordmazedonien |
-| Benin | Norwegen |
-| Bosnien und Herzegowina | Österreich |
-| Bulgarien | Polen |
-| Dänemark | Portugal |
-| Deutschland | Rumänien |
-| Estland | Schweden |
-| Finnland | Senegal |
-| Frankreich | Serbien |
-| Georgien | Slowakei |
-| Ghana | Slowenien |
-| Griechenland | Spanien |
-| Indien | Tschechien |
-| Irland | Ungarn |
-| Island | Vereinigtes Königreich |
-| Italien | Zypern |
-| Kosovo |  |
+| Bosnien und Herzegowina | Norwegen |
+| Bulgarien | Österreich |
+| Dänemark | Polen |
+| Deutschland | Portugal |
+| Estland | Rumänien |
+| Finnland | Schweden |
+| Frankreich | Senegal |
+| Georgien | Serbien |
+| Ghana | Slowakei |
+| Griechenland | Slowenien |
+| Indien | Spanien |
+| Irland | Tschechien |
+| Island | Ungarn |
+| Italien | Vereinigtes Königreich |
+| Kosovo | Zypern |
 | Kroatien |  |
 | Lettland |  |
 | Liechtenstein |  |
 | Litauen |  |
 | Luxemburg |  |
 | Malta |  |
-| Moldova (ohne Transnistrien) |  |
+| Moldau (ohne Transnistrien) |  |
 | Mongolei |  |
 | Montenegro |  |
 
