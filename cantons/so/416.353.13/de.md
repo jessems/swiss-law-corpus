@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.353.13"
 title: "Absenzen- und Disziplinarordnung der kantonalen Berufsfachschulen"
 lang: "de"
-version: "2020-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/416.353.13/versions/4902/show_as_json"
+version: "2024-02-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/416.353.13/versions/5410/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16407"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Absenzen- und Disziplinarordnung der kantonalen Berufsfachschulen
 
-Vom 22.06.2009 (Stand 01.08.2020)
+Vom 22.06.2009 (Stand 01.02.2024)
 
 Das Departement für Bildung und Kultur
 
@@ -44,6 +44,12 @@ verfügt:
 <sup>1</sup> Die Lernenden besuchen den Unterricht nach Stundenplan pünktlich und regelmässig.
 
 <sup>2</sup> Das Rektorat kann die Teilnahme an Schulanlässen ausserhalb des Stundenplans für obligatorisch erklären. Es berücksichtigt dabei die Interessen der Lehrbetriebe.
+
+###### § 4<sup>bis</sup>\* Freikurse
+
+<sup>1</sup> Für den Besuch von Freikursen gelten die §§ 5-10 über Absenzen und Dispensationen und § 18 Absatz 2 über Massnahmen bei unentschuldigten Absenzen.
+
+<sup>2</sup> Austritte aus Freikursen sind jeweils auf das Semesterende möglich. In Ausnahmefällen kann das Rektorat auf Gesuch hin einen vorzeitigen Austritt bewilligen.
 
 ###### § 5 Absenz
 
@@ -237,6 +243,7 @@ GS 104, 103
 | 23.03.2020 | 01.08.2020 | § 8 Abs. 4 | aufgehoben | GS 2020, 6 |
 | 23.03.2020 | 01.08.2020 | § 10 Abs. 1 | geändert | GS 2020, 6 |
 | 23.03.2020 | 01.08.2020 | § 10 Abs. 2 | geändert | GS 2020, 6 |
+| 30.10.2023 | 01.02.2024 | § 4<sup>bis</sup> | eingefügt | GS 2023, 45 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -244,6 +251,7 @@ GS 104, 103
 |---|---|---|---|---|
 | Erlass | 22.06.2009 | 01.08.2009 | Erstfassung | GS 104, 103 |
 | § 2 | 25.05.2010 | 01.08.2010 | totalrevidiert | - |
+| § 4<sup>bis</sup> | 30.10.2023 | 01.02.2024 | eingefügt | GS 2023, 45 |
 | § 5 Abs. 2 | 23.03.2020 | 01.08.2020 | geändert | GS 2020, 6 |
 | § 8 Abs. 1 | 23.03.2020 | 01.08.2020 | geändert | GS 2020, 6 |
 | § 8 Abs. 3 | 23.03.2020 | 01.08.2020 | aufgehoben | GS 2020, 6 |
