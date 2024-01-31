@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/153"
 title: "Ordinanza del DFI del 16 dicembre 2016 sull'acqua potabile e sull'acqua per piscine e docce accessibili al pubblico (OPPD)"
 short: "OPPD"
 lang: "it"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2017-153-20210801-it-xml-3.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2017-153-20240201-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sull’acqua potabile e sull’acqua per piscine e docce ac
 
 (OPPD)
 
-del 16 dicembre 2016 (Stato 1° agosto 2021)
+del 16 dicembre 2016 (Stato 1° febbraio 2024)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -47,10 +47,10 @@ Nella presente sezione si intende per:
 - a. *acqua potabile:* acqua allo stato naturale o dopo il trattamento, destinata a essere bevuta o utilizzata per la cucina, per la preparazione di derrate alimentari o per la pulizia di materiali e oggetti ai sensi dell’articolo 5 lettera a della legge del 20 giugno 2014[^2] sulle derrate alimentari;
 - b. *acqua calda:* acqua potabile la cui temperatura è stata aumentata tramite apporto di calore;
 - c. *fornitore di acqua:* fornitore di acqua potabile ai consumatori intermedi o finali;
-- d. *impianto di approvvigionamento idrico:*impianto per la captazione, il trattamento, la conservazione e la distribuzione di acqua potabile;
+- d.[^3] *impianto di approvvigionamento idrico:* impianto per la captazione, il trattamento, la conservazione e la distribuzione di acqua potabile nonché gli impianti domestici;
 - e. *captazione:* struttura mediante la quale una sorgente idrica viene sfruttata per l’approvvigionamento di acqua potabile;
 - f. *rete di distribuzione:* condutture che arrivano fino al punto di raccordo con gli impianti domestici e che comprendono condutture di trasporto, di congiunzione, principali e di erogazione per il trasporto e la distribuzione dell’acqua potabile;
-- g. *impianto domestico:* condutture che arrivano fino al punto di raccordo con la rete di distribuzione e che comprendono le tubature dell’acqua potabile interne alle abitazioni con la relativa rubinetteria e le tubature di allacciamento alle case.
+- g.[^4] *impianto domestico*: condutture che arrivano fino al punto di raccordo con la rete di distribuzione e che comprendono le tubature dell’acqua potabile interne alle abitazioni con la relativa rubinetteria e i relativi impianti per il trattamento e la conservazione di acqua potabile nonché le tubature di allacciamento alle case.
 
 ###### Art. 3 Requisiti dell’acqua potabile
 
@@ -58,23 +58,31 @@ Nella presente sezione si intende per:
 
 <sup>2</sup> L’acqua potabile deve soddisfare i requisiti minimi di cui agli allegati 1–3.
 
-<sup>3</sup> Il gestore di un impianto di approvvigionamento di acqua potabile, in conformità con i requisiti della legge federale del 24 gennaio 1991[^3] sulla protezione delle acque, effettua periodicamente un’analisi dei rischi per le risorse idriche nell’ambito dell’analisi complessiva dei rischi.
+<sup>3</sup> Il gestore di un impianto di approvvigionamento idrico, in conformità con i requisiti della legge federale del 24 gennaio 1991[^5] sulla protezione delle acque, effettua periodicamente un’analisi dei rischi per le risorse idriche nell’ambito dell’analisi complessiva dei rischi. La presente disposizione non si applica ai proprietari e ai gestori di impianti domestici.[^6]
 
-###### Art. 4 Requisiti degli impianti di approvvigionamento idrico
+###### Art. 4[^7] Requisiti degli impianti di approvvigionamento idrico
 
 <sup>1</sup> Chi intende costruire o apportare modifiche edilizie a un impianto di approvvigionamento idrico lo deve preventivamente notificare alla competente autorità esecutiva cantonale. La presente disposizione non si applica ai proprietari e ai gestori di impianti domestici.
 
 <sup>2</sup> Quando si costruisce, si ristruttura o si gestisce un impianto di approvvigionamento idrico si devono rispettare le regole tecniche riconosciute.
 
-<sup>3</sup> Il gestore è tenuto a far eseguire da personale qualificato regolari operazioni di controllo e manutenzione.
+<sup>3</sup> Il gestore è tenuto a far eseguire da personale qualificato regolari operazioni di controllo e manutenzione dell’impianto di approvvigionamento idrico.
 
-<sup>4</sup> Per il trattamento dellʼacqua potabile e la protezione degli impianti di acqua potabile possono essere utilizzate unicamente le sostanze e le procedure di cui allʼallegato 4.[^4]
+<sup>4</sup>
 
-<sup>5</sup> Per la costruzione, la ristrutturazione e la gestione dell’impianto di approvvigionamento di acqua potabile devono essere adoperati materiali utilizzabili a contatto con l’acqua potabile che siano stati considerati idonei per la captazione, il trattamento, il trasporto e la conservazione di acqua potabile in base a metodi riconosciuti di prova e valutazione dei materiali.[^5]
+Per il trattamento dell’acqua potabile e la protezione degli impianti di acqua potabile si applica quanto segue:
 
-###### Art. 5 Informazioni destinate ai consumatori intermedi e finali
+- a. possono essere utilizzate unicamente le procedure e le sostanze di cui all’allegato 4;
+- b. nelle procedure si devono osservare le regole tecniche riconosciute. Riguardo alla purezza, le sostanze devono essere idonee all’uso nell’acqua potabile;
+- c. i biocidi utilizzati per la disinfezione devono essere omologati per la disinfezione dell’acqua potabile o dell’impianto di approvvigionamento idrico secondo l’ordinanza del 18 maggio 2005<sup>[^8]</sup> sui biocidi.
 
-Chi distribuisce acqua potabile attraverso un impianto di approvvigionamento idrico è tenuto a informare i consumatori intermedi e finali almeno una volta all’anno in modo dettagliato sulla qualità di tale acqua.
+<sup>4bis</sup> Per la disinfezione degli impianti di approvvigionamento idrico si applica il capoverso 4 lettere b e c.
+
+<sup>5</sup> Per la costruzione, la ristrutturazione e la gestione dell’impianto di approvvigionamento idrico devono essere adoperati materiali utilizzabili a contatto con l’acqua potabile che siano stati considerati idonei per la captazione, il trattamento, il trasporto e la conservazione di acqua potabile in base a metodi riconosciuti di prova e valutazione dei materiali.
+
+###### Art. 5[^9] Informazioni destinate ai consumatori intermedi e finali
+
+Chi distribuisce acqua potabile attraverso un impianto di approvvigionamento idrico è tenuto a informare i consumatori intermedi e finali almeno una volta all’anno in modo dettagliato sulla qualità di tale acqua. La presente disposizione non si applica ai proprietari e ai gestori di impianti domestici.
 
 ###### Art. 6 Restrizioni nell’etichettatura dell’acqua potabile in recipienti
 
@@ -92,7 +100,7 @@ Nella presente sezione si intende per:
 - d. *bagno minerale:* stabilimento con strutture che utilizzano acque sotterranee per natura fortemente mineralizzate, provenienti da una sorgente o da una trivellazione in profondità;
 - e. *bagno di vapore umido:* ambiente surriscaldato con un’umidità elevata, la cui temperatura è compresa generalmente tra 40 e 50 °C;
 - f. *impianto di balneazione:* stabilimento con vasca artificiale la cui acqua è filtrata, disinfettata, cambiata e riciclata, compresi tutti gli impianti di trattamento dell’acqua necessari al suo funzionamento;
-- g. *impianto di balneazione con rigenerazione biologica dell’acqua:* stabilimento con vasche naturali o artificiali la cui acqua è riciclata ad opera della microflora presente e cambiata, ma non disinfettata, compresi tutti gli impianti di trattamento dell’acqua necessari al suo funzionamento;
+- g.[^10] *impianto di balneazione con rigenerazione biologica dell’acqua:* impianti di balneazione con vasche artificiali la cui acqua è trattata e riciclata con procedure meccaniche e biologiche ma senza l’aggiunta di conservanti o disinfettanti e senza ricambio continuo dell’acqua, compresi gli impianti di trattamento dell’acqua necessari al suo funzionamento;
 - h *impianto accessibile al pubblico o piscina accessibile al pubblico:* impianto o piscina aperto a tutti o a una cerchia di persone autorizzate e che non è destinato a essere utilizzato in un contesto familiare;
 - i. *impianto di trattamento dell’acqua:* impianto per il trattamento dell’acqua delle piscine accessibili al pubblico, inclusi i locali, le apparecchiature e le procedure richiesti a tal fine nonché le sostanze, i preparati chimici e i biocidi necessari per garantire una qualità dell’acqua conforme all’utilizzo previsto e ai requisiti stabiliti. Per le vasche con rigenerazione biologica dell’acqua vengono considerati parte integrante del trattamento anche gli organismi utilizzati.
 
@@ -100,13 +108,15 @@ Nella presente sezione si intende per:
 
 Chi intende costruire un impianto di balneazione accessibile al pubblico o apportarvi modifiche edilizie lo deve preventivamente notificare alla competente autorità esecutiva cantonale.
 
-###### Art. 9 Requisiti microbiologici
+###### Art. 9 Requisiti microbiologici e organolettici[^11]
 
-L’acqua destinata a entrare in contatto con il corpo umano deve soddisfare i requisiti microbiologici indicati nell’allegato 5.
+<sup>1</sup> L’acqua destinata a entrare in contatto con il corpo umano deve soddisfare i requisiti microbiologici indicati nell’allegato 5.
+
+<sup>2</sup> L’acqua nelle docce accessibili al pubblico deve soddisfare i requisiti organolettici per l’acqua potabile di cui all’articolo 3 capoverso 1.[^12]
 
 ###### Art. 10 Disinfettanti autorizzati
 
-<sup>1</sup> …[^6]
+<sup>1</sup> Per la disinfezione dell’acqua per piscine possono essere usate unicamente le sostanze attive e le procedure di cui all’allegato 5*a*. Si possono utilizzare esclusivamente biocidi omologati secondo l’ordinanza del 18 maggio 2005[^13] sui biocidi.[^14]
 
 <sup>2</sup> Per l’acqua delle docce si applicano i requisiti concernenti i disinfettanti previsti per l’acqua potabile ai sensi dell’articolo 4 capoverso 4.
 
@@ -124,9 +134,9 @@ Gli impianti di trattamento delle acque e gli impianti per docce devono essere a
 
 ###### Art. 14 Requisiti per il personale degli impianti di balneazione accessibili al pubblico
 
-<sup>1</sup> In ogni impianto di balneazione accessibile al pubblico deve esserci almeno un dipendente che dispone dell’autorizzazione prevista dall’ordinanza del DFI del 28 giugno 2005[^7] concernente l’autorizzazione speciale per la disinfezione dell’acqua negli impianti di balneazione accessibili al pubblico, ad eccezione degli impianti di balneazione con rigenerazione biologica dell’acqua.
+<sup>1</sup> In ogni impianto di balneazione accessibile al pubblico deve esserci almeno un dipendente che dispone dell’autorizzazione prevista dall’ordinanza del DFI del 28 giugno 2005[^15] concernente l’autorizzazione speciale per la disinfezione dell’acqua negli impianti di balneazione accessibili al pubblico, ad eccezione degli impianti di balneazione con rigenerazione biologica dell’acqua.
 
-<sup>2</sup> e <sup>3</sup> …[^8]
+<sup>2</sup> e <sup>3</sup> …[^16]
 
 # Sezione 4: Adeguamento degli allegati
 
@@ -154,27 +164,25 @@ Allegato 1
 
 # Requisiti microbiologici concernenti l’acqua potabile
 
-| Posizione | Prodotto | Parametri | Valori massimi<br>UFC<sup>[^9]</sup> | Metodo di analisi di riferimento | Note |
+| Posizione | Prodotto | Parametro | Valori massimi <br>UFC * | Metodo di analisi <br>di riferimento ** | Note |
 |---|---|---|---|---|---|
 | 1 | Acqua potabile |  |  |  |  |
-| 1.1 | alla captazione, non trattata | Germi aerobi mesofili | 100/ml | EN/ISO 6222 | Temperatura d’incubazione: 30 °C Durata d’incubazione: 72 ore |
-|  |  | Escherichia coli | nr[^10]/100 ml | EN/ISO 9308-1 |  |
-|  |  | Enterococchi | nr/100 ml | EN/ISO 7899-2 |  |
-| 1.2 | dopo il trattamento | Germi aerobi mesofili | 20/ml | EN/ISO 6222 | Temperatura d’incubazione: 30 °C Durata d’incubazione: 72 ore si applica subito dopo la depurazione o il trattamento dell’acqua |
-|  |  | Escherichia coli | nr/100 ml | EN/ISO 9308-1 |  |
-|  |  | Enterococchi | nr/100 ml | EN/ISO 7899-2 |  |
-| 1.3 | nella rete di distribuzione, trattata o non trattata | Germi aerobi mesofili | 300/ml | EN/ISO 6222 | Temperatura d’incubazione: 30 °C Durata d’incubazione: 72 ore |
-|  |  | Escherichia coli | nr/100 ml | EN/ISO 9308-1 |  |
-|  |  | Enterococchi | nr/100 ml | EN/ISO 7899-2 |  |
-| 1.4 | nella rete di distribuzione e nell’impianto domestico | Escherichia coli Enterococchi | nr/100 ml nr/100 ml | EN/ISO 9308-1 EN/ISO 7899-2 |  |
-| 2 | Acqua potabile (trattata o non trattata) in recipienti o distributori di acqua (galloni o nella rete di distribuzione) |  |  |  |  |
-|  |  | Escherichia coli | nr/100 ml | EN/ISO 9308-1 |  |
-|  |  | Enterococchi | nr/100 ml | EN/ISO 7899-2 |  |
-|  |  | Pseudomonas aeruginosa | nr/100 ml | EN/ISO 16266 |  |
+| 1.1 | alla captazione, non trattata | Germi aerobi mesofili Escherichia coli Enterococchi | 100/ml nr[^17]/100 ml nr/100 ml | EN ISO 6222 EN ISO 9308-1 EN ISO 7899-2 | Temperatura d’incubazione: 30 °C Durata d’incubazione: 72 ore |
+| 1.2 | dopo il trattamento | Escherichia coli Enterococchi | nr/100 ml nr/100 ml | EN ISO 9308-1 EN ISO 7899-2 |  |
+| 1.3 | nella rete di distribuzione, trattata o non trattata | Germi aerobi mesofili Escherichia coli Enterococchi | 300/ml nr/100 ml nr/100 ml | EN ISO 6222 EN ISO 9308-1 EN ISO 7899-2 | Temperatura d’incubazione: 30 °C Durata d’incubazione: 72 ore |
+| 1.4 | nell’impianto domestico | Escherichia coli Enterococchi | nr/100 ml nr/100 ml | EN ISO 9308-1 EN ISO 7899-2 |  |
+| 2 | Acqua potabile fornita al consumatore in recipienti come derrata alimentare, o acqua potabile da distributori di acqua (sistemi a galloni o nell’impianto domestico) |  |  |  |  |
+|  |  | Escherichia coli | nr/100 ml | EN ISO 9308-1 |  |
+|  |  | Enterococchi | nr/100 ml | EN ISO 7899-2 |  |
+|  |  | Pseudomonas aeruginosa | nr/100 ml | EN ISO 16266 |  |
 | 3 | Ghiaccio aggiunto a derrate alimentari o bevande |  |  |  |  |
-|  |  | Escherichia coli | nr/100 ml | EN/ISO 9308-1 |  |
-|  |  | Enterococchi | nr/100 ml | EN/ISO 7899-2 |  |
-|  |  | Pseudomonas aeruginosa | nr/100 ml | EN/ISO 16266 |  |
+|  |  | *Escherichia coli* | nr/100 ml | EN ISO 9308-1 |  |
+|  |  | Enterococchi | nr/100 ml | EN ISO 7899-2 |  |
+|  |  | Pseudomonas aeruginosa | nr/100 ml | EN ISO 16266 |  |
+
+* UFC: Unità formanti colonie
+
+** Metodo di analisi di riferimento: sono ammessi altri metodi di analisi purché siano convalidati rispetto al metodo di riferimento in conformità con i protocolli riconosciuti internazionalmente e giungano alle stesse valutazioni dei metodi di riferimento.
 
 Allegato 2
 
@@ -195,6 +203,7 @@ Allegato 2
 | Arsenico | 10 | µg/l |  |
 | Benzene | 1 | µg/l | V. anche BTEX |
 | Benzo(a)pirene | 0,01 | µg/l |  |
+| Bisfenolo A | 2,5 | µg/l |  |
 | Boro | 1 | mg/l |  |
 | Bromato | 10 | µg/l | Proveniente dal trattamento dell’acqua potabile, senza compromettere la disinfezione. |
 | BTEX | 3 | µg/l | Somma di benzene, metilbenzene, etilbenzene e dimetilbenzene. |
@@ -212,19 +221,19 @@ Allegato 2
 | Cromo | 50 | µg/l |  |
 | Cromo (VI) | 20 | µg/l |  |
 | Dicloroetano, 1,2- | 3 | µg/l | V. anche «Idrocarburi alogenati volatili» |
-| Diclorometano | 20 | µg/l | V. anche «Idrocarburi alogenati volatili» |
+| Diclorometano | 20 | µg/l |  |
 | Diossano, 1,4- | 6 | µg/l |  |
 | Diossido di cloro | 0,05 | mg/l |  |
 | ETBE + MTBE | 5 | µg/l | Somma di 2-metossi-2-metilpropano e 2-etossi-2-metilpropano. Applicabile alla rete di distribuzione (salvo gli impianti domestici). |
 | Ferro | 0,2 | mg/l | Totale |
 | Fluoruro | 1,5 | mg/l |  |
 | Fosfato | 1 | mg/l | Unicamente per l’acqua calda, calcolato in fosforo. |
-| Idrocarburi alogenati volatili: quantità totale di tutte le sostanze alogenate la cui struttura fondamentale è composta da un minimo di uno e un massimo di tre atomi di carbonio e nessun altro gruppo funzionale | 10 | µg/l | Provenienti dalla contaminazione dell’ambiente, senza trialometani THM |
+| Idrocarburi alogenati volatili: quantità totale di tutte le sostanze alogenate la cui struttura fondamentale è composta da un minimo di 1–3 atomi di carbonio e nessun altro gruppo funzionale | 10 | µg/l | Provenienti dalla contaminazione dell’ambiente, senza diclorometano e trialometani. |
 | Idrocarburi aromatici policiclici | 0,1 | µg/l | Somma di benzo[b]fluorantene, benzo[k]fluorantene, benzo[ghi]perilene, indeno[1,2,3-cd]pirene |
 | Indice di idrocarburi C<sub>10</sub>–C<sub>40</sub> | 20 | µg/l | Determinazione con un metodo analogo al metodo ISO 9377-2, ma con un limite di quantificazione più basso. |
 | Manganese | 50 | µg/l |  |
 | Mercurio | 1 | µg/l |  |
-| Nichel | 20 | µg/l | Dagli impianti domestici i campioni devono essere prelevati dopo aver fatto scorrere 500 ml di acqua. |
+| Nichel | 20 | µg/l | Per le analisi dagli impianti domestici vengono prelevati campioni da un litro senza aver fatto scorrere l’acqua. |
 | Nitrato | 40 | mg/l |  |
 | Nitrito | 0,1 | mg/l |  |
 | Ozono | 50 | µg/l |  |
@@ -232,15 +241,13 @@ Allegato 2
 | Perfluoroesano sulfonato (PFHxS) | 0,3 | µg/l |  |
 | Perfluoroottanoato (PFOA) | 0,5 | µg/l |  |
 | Perfluorottano sulfonato (PFOS) | 0,3 | µg/l |  |
-| Pesticidi | 0,1 | µg/l | Per «pesticidi» si intendono le sostanze attive definite all’articolo 2 capoverso 1 lettera a dell’ordinanza del DFI del 16 dicembre 2016[^11] concernente i livelli massimi di residui di antiparassitari nei o sui prodotti di origine vegetale e animale (OAOVA), nonché i metaboliti rilevanti per l’acqua potabile. Il valore massimo si applica a ogni singolo pesticida. Per quanto riguarda l’aldrina, la dieldrina, l’eptacloro e l’eptacloreposside, il valore massimo è di 0,030 µg/l. |
+| Pesticidi | 0,1 | µg/l | Per «pesticidi» si intendono le sostanze attive definite all’articolo 2 capoverso 1 lettera a dell’ordinanza del DFI del 16 dicembre 2016[^18] concernente i livelli massimi di residui di antiparassitari nei o sui prodotti di origine vegetale e animale (OAOVA), nonché i metaboliti rilevanti per l’acqua potabile. Il valore massimo si applica a ogni singolo pesticida. Per quanto riguarda l’aldrina, la dieldrina, l’eptacloro e l’eptacloreposside, il valore massimo è di 0,030 µg/l. |
 | Pesticidi (totale) | 0,5 | µg/l | Per «pesticidi» si intendono le sostanze attive definite all’articolo 2 capoverso 1 OAOVA, nonché i metaboliti rilevanti per l’acqua potabile. Per «Pesticidi (totale)» si intende l’insieme di tutti i pesticidi rilevati e quantificati nel quadro della procedura di controllo. |
-| Piombo | 10 | µg/l | Dagli impianti domestici i campioni devono essere prelevati dopo aver fatto scorrere 500 ml di acqua. |
-| Rame | 1 | mg/l | Dagli impianti domestici i campioni devono essere prelevati dopo aver fatto scorrere 500 ml di acqua. |
+| Piombo | 10 | µg/l | Per le analisi dagli impianti domestici vengono prelevati campioni da un litro senza aver fatto scorrere l’acqua. |
+| Rame | 1 | mg/l | Per le analisi dagli impianti domestici vengono prelevati campioni da un litro senza aver fatto scorrere l’acqua. |
 | Selenio | 10 | µg/l |  |
-| Silicato | 5 | mg/l | Calcolato in silicio. |
-| Silicato | 10 | mg/l | Aggiunto, per 3 mesi al massimo, per la formazione di uno strato protettivo; calcolato in silicio. |
 | Sodio | 200 | mg/l |  |
-| Sostanze di cui all’allegato 2 dell’ordinanza del DFI del 16 dicembre 2016[^12] sui materiali e gli oggetti | LMS/20 | mg/l | I valori limite di migrazione (LMS) di queste sostanze non devono superare i valori indicati nell’allegato 2 dell’ordinanza del DFI sui materiali e gli oggetti divisi per 20 (LMS<sub>acqua</sub>=LMS<sub>derrata alimentare</sub>/20) e in ogni caso non devono superare i 0,5 mg/l espressi come carbonio organico totale (v. allegato 3, Carbonio organico totale). Tale valore (0.5 mg/l) si applica anche alle sostanze per le quali l’allegato 2 dell’ordinanza sui materiali e gli oggetti non prevede valori limite di migrazione specifica. |
+| Sostanze di cui agli allegati 2, 9 e 13 dell’ordinanza del 16 dicembre 2016[^19] sui materiali e gli oggetti | LMS/20 | mg/l | Le concentrazioni delle sostanze per la fabbricazione di materiali e oggetti in plastica e silicone nonché delle sostanze provenienti da vernici e rivestimenti non devono superare i valori limite di migrazione specifica (LMS) indicati negli allegati 2, 9 e 13 dell’ordinanza del DFI sui materiali e gli oggetti divisi per 20 (LMS<sub>acqua</sub>=LMS/20), e in ogni caso non devono superare i 0,5 mg/l espressi come carbonio organico totale (v. all. 3, carbonio organico totale). Tale valore (0,5 mg/l) si applica anche alle sostanze per le quali gli allegati 2, 9 e 13 dell’ordinanza sui materiali e gli oggetti non prevedono valori limite di migrazione specifica. |
 | Tetra- e tricloroetilene | 10 | µg/l | Totale delle concentrazioni dei parametri specificati. |
 | Tetraclorometano | 2 | µg/l |  |
 | Trialometani (totale) THM | 50 | µg/l | Somma di cloroformio, bromoformio, dibromoclorometano e bromodiclorometano. Se al termine del trattamento la concentrazione di THM non è superiore a 10 μg/l, non è necessaria un’analisi dell’acqua potabile nella rete di distribuzione. |
@@ -261,41 +268,44 @@ Allegato 3
 | 2 Radioattività |  |  | Il controllo del radon, del trizio o del valore della dose totale indicativa (DTI) non è necessario se si può dimostrare, mediante un altro programma di controllo rappresentativo o indagini affidabili, che questi valori per il radon, il trizio o la DTI non sono superati. |
 | Radon | ≤100 | Bq/l |  |
 | Trizio | ≤100 | Bq/l | Livelli elevati di trizio possono indicare la presenza di altri radionuclidi artificiali. Se la concentrazione di trizio è superiore al relativo valore parametrico, occorre effettuare un’analisi volta ad accertare l’eventuale presenza di altri radionuclidi artificiali. |
-| Valore indicativo per la dose totale secondo l’articolo 1*a* dell’ordinanza del 16 dicembre 2016[^13] sui contaminanti | ≤ 0,1 | mSv/anno | Dose efficace impegnata (per un anno di ingestione) risultante da tutti i radionuclidi naturali e artificiali la cui presenza è rilevata nell’acqua potabile, a eccezione del trizio, del potassio-40, del radon e dei prodotti di disintegrazione del radon di vita breve. |
+| Valore indicativo per la dose totale secondo l’articolo 1*a* dell’ordinanza del 16 dicembre 2016[^20] sui contaminanti | ≤ 0,1 | mSv/anno | Dose efficace impegnata (per un anno di ingestione) risultante da tutti i radionuclidi naturali e artificiali la cui presenza è rilevata nell’acqua potabile, a eccezione del trizio, del potassio-40, del radon e dei prodotti di disintegrazione del radon di vita breve. |
 
 Allegato 4
 
 (art. 4 cpv. 4)
 
-# Elenco delle procedure e dei prodotti riconosciuti per il trattamento dell’acqua potabile e la protezione degli impianti di approvvigionamento idrico
+# Elenco delle procedure e delle sostanze riconosciute per il trattamento dell’acqua potabile e la protezione degli impianti di approvvigionamento idrico
 
-## 1 Elenco delle procedure per il trattamento dell’acqua potabile eseguite allo scopo di modificare le proprietà fisico-chimiche dell’acqua
+## 1 Elenco delle procedure per il trattamento dell’acqua potabile concernente le proprietà fisico-chimiche
 
 | Procedure | Descrizione e scopo | Utilizzo/Osservazioni ed esempi |
 |---|---|---|
-| Filtrazione | Eliminazione parziale o completa delle particelle insolubili mediante setacciatura meccanica o elettrofisica: nella filtrazione mediante membrane possono essere eliminate anche sostanze insolubili. | Filtrazione mediante materiali granulari: filtro rapido (a uno, due o multipli strati), filtrazione lenta mediante sabbia; passaggio attraverso il suolo; in combinazione con flocculazione: flocculo-filtrazione; filtro a prerivestimento; filtrazione mediante membrane: microfiltrazione, ultrafiltrazione, nanofiltrazione, osmosi inversa; filtrazione mediante carbone attivo |
+| Filtrazione | Eliminazione parziale delle particelle insolubili di ogni tipo mediante setacciatura meccanica o elettrofisica: nella filtrazione mediante membrane possono essere eliminate anche sostanze solubili. | Filtrazione mediante materiali granulari: filtro rapido (a uno o due strati o multistrato), filtrazione lenta mediante sabbia; passaggio attraverso il suolo; in combinazione con flocculazione: flocculo-filtrazione; filtro a prerivestimento; filtrazione mediante membrana: microfiltrazione, ultrafiltrazione, nanofiltrazione, osmosi inversa; filtrazione mediante carbone attivo |
 |  | Deacidificazione mediante mezzi filtranti alcalini |  |
 |  | Degradazione di sostanze da parte di microrganismi | Utilizzo del filtro come supporto di comunità biologiche |
 | Flocculazione e precipitazione | Neutralizzazione delle cariche elettriche delle particelle volta alla formazione di fiocchi filtrabili o sedimentabili, oppure misure che trasformano componenti disciolti in soluzioni vere o colloidali in una forma insolubile sedimentabile o filtrabile. | Flocculo-sedimentazione; flocculo-filtrazione; decarbonizzazione; deferrizzazione; demanganizzazione; eliminazione dell’arsenico |
 | Sedimentazione | Eliminazione di particelle sfruttando la forza di gravità | Sedimentazione; flocculo-sedimentazione |
 | Scambio gassoso/aerazione | Eliminazione di gas indesiderati e/o immissione di ossigeno | Deacidificazione; deferrizzazione, demanganizzazione; strippaggio per eliminare composti organici volatili; espulsione di sostanze che danno odore e sapore; nitrificazione |
 | Ossidazione | Modifica di sostanze inorganiche e/o organiche per favorirne l’eliminazione o la biodegradazione | Deferrizzazione; demanganizzazione; eliminazione dell’arsenico; ozonizzazione; processi AOP; decolorazione; distruzione di sostanze che danno odore e sapore |
-| Adsorbimento | Eliminazione di sostanze disciolte dall’acqua mediante adesione a sostanze solide | Eliminazione di sostanze organiche (apolari) mediante carbone attivo granulare (GAC) o in polvere (PAC); eliminazione dell’ozono; eliminazione dell’arsenico; defluorizzazione. |
+| Adsorbimento | Eliminazione di sostanze disciolte dall’acqua mediante adesione a sostanze solide | Eliminazione di sostanze organiche (apolari) mediante carbone attivo granulare (GAC) o in polvere (PAC); eliminazione dell’arsenico; defluorizzazione. |
 | Procedure biologiche | Degradazione di sostanze da parte di microrganismi (in genere su un supporto) | Filtrazione biologica mediante carbone attivo; filtrazione lenta mediante sabbia; nitrificazione e denitrificazione |
 | Miscelazione | Diluizione per ridurre la concentrazione di sostanze mediante la miscelazione di due o più acque |  |
 | Aggiunta di sostanze | Aggiunta di acidi o basi per alterare il valore pH | Correzione del valore pH |
 | Scambio di ioni | Eliminazione o scambio di anioni o cationi | Riduzione parziale della durezza, decarbonizzazione; eliminazione dei nitrati; eliminazione dell’uranio; defluorizzazione; eliminazione dell’arsenico |
 
-## 2 Elenco delle procedure per il trattamento dell’acqua potabile concernente i microrganismi e la protezione dai microrganismi degli impianti di approvvigionamento idrico
+## 2 Elenco delle procedure per il trattamento dell’acqua potabile concernente i microrganismi
 
 | Procedure | Descrizione e scopo | Utilizzo/osservazioni ed esempi |
 |---|---|---|
 | Aggiunta di diossido di cloro | Disinfezione primaria e/o secondaria (disinfezione finale); protezione della rete idrica; agente disinfettante: ClO<sub>2</sub> | Produzione chimica o elettrochimica di diossido di cloro *in situ* a partire da una soluzione di clorito; processi di fabbricazione: processo clorito/cloro, processo clorito/acido cloridrico, processo clorito/perossidisolfato |
 | Clorazione | Disinfezione primaria e/o secondaria (disinfezione finale); protezione della rete idrica; agente disinfettante: HOCl | Produzione elettrochimica di cloro in situ a partire da una soluzione di cloruro di sodio. Elettrolisi con o senza diaframma. Può essere combinata con diossido di cloro |
 |  |  | Impianto di dosaggio del cloro gassoso sottovuoto. Clorazione con candeggina (dosaggio di una soluzione di ipoclorito di sodio). Può essere combinata con diossido di cloro. Dosaggio di una soluzione di ipoclorito di sodio. |
-| Ozonizzazione | Disinfezione primaria | Produzione di ozono in situ a partire da aria o ossigeno tramite un campo elettrico. |
 | Irradiazione UV | Disinfezione primaria | Reattore con uno o più emettitori a bassa o media pressione. |
-| Utilizzo di argento | Prevenzione della contaminazione microbiologica in singoli apparecchi nella rete dell’acqua fredda dell’impianto domestico Prevenzione della contaminazione microbiologica in cisterne o altri recipienti. | Resina a scambio ionico argentata in impianti di addolcimento negli edifici; compresse di nitrato di argento per l’acqua di emergenza. |
+| Ozonizzazione | Disinfezione primaria | Produzione di ozono in situ a partire da aria o ossigeno tramite un campo elettrico. |
+| Utilizzo di argento | Prevenzione della contaminazione microbiologica in singoli apparecchi nella rete dell’acqua fredda dell’impianto domestico; | Resina a scambio ionico argentata in impianti di addolcimento negli edifici; |
+|  | Prevenzione della contaminazione microbiologica nella rete d’acqua calda degli impianti domestici; | Riduzione dell’infestazione da legionelle in edifici con persone a rischio; |
+|  | Prevenzione della contaminazione microbiologica in cisterne o altri recipienti, senza rete di distribuzione, riserva idrica di emergenza | Compresse di argento per la riserva idrica di emergenza |
+| Ultrafiltrazione | Eliminazione dei microrganismi | Filtrazione mediante una membrana che assicura l’eliminazione dei microrganismi grazie alla dimensione dei pori. |
 
 ## 3 Elenco delle procedure per la protezione degli impianti di approvvigionamento idrico
 
@@ -332,6 +342,7 @@ Allegato 4
 | Carbonato di magnesio | Correzione della durezza, correzione del pH | 546-93-0 |
 | Carbonato di sodio | Correzione della durezza, correzione del pH | 497-19-8 |
 | Carbone attivo, in polvere, granulare o in pellet | Adsorbimento, eliminazione del cloro, eliminazione dell’ozono, filtrazione | 7440-44-0 |
+| Ceramica (ossidoceramica) | Filtrazione | – |
 | Clorito di sodio | Produzione di diossido di cloro | 7758-19-2 |
 | Cloruro di alluminio | Flocculazione, precipitazione | 7446-70-0 |
 | Cloruro di calcio | Correzione della durezza | 10043-52-4 |
@@ -372,6 +383,7 @@ Allegato 4
 | Ossigeno (o aria) | Ossidazione | 7782-44-7 |
 | Ozono | Ossidazione | 10028-15-6 |
 | Perlite | Filtrazione | 130885-09-5 |
+| Perle e granulato di vetro | Filtrazione, eliminazione di particelle, sedimentazione, deferrizzazione e demanganizzazione, decarbonizzazione rapida | 65997-17-3 |
 | Permanganato di potassio | Ossidazione, demanganizzazione | 7722-64-7 |
 | Permanganato di sodio | Ossidazione | 10101-50-5 |
 | Perossidisolfato di sodio | Ossidazione, produzione di diossido di cloro | 7775-27-1 |
@@ -406,25 +418,21 @@ Allegato 4
 
 | Sostanza | Principali funzioni | Numero CAS |
 |---|---|---|
-| Ipoclorito di calcio | Disinfezione | 7778-54-3 |
+| Argento colloidale e argento anodizzato | Prevenzione della contaminazione microbiologica in singoli apparecchi nella rete dell’acqua fredda dell’impianto domestico o in cisterne o altri recipienti, esclusa la rete di distribuzione, protezione della riserva idrica di emergenza; Prevenzione della contaminazione microbiologica nella rete dell’acqua calda degli impianti domestici per la riduzione dell’infestazione da legionelle negli edifici con persone a rischio | 7440-22-4 |
 | Cloro | Disinfezione; produzione di diossido di cloro | 7782-50-5 |
-| Diossido di cloro | Disinfezione | 10049-04-4 |
 | Dicloroisocianurato di sodio | Solo per la riserva idrica di emergenza | 2893-78-9 |
-| Sodio dicloroisocianurato biidrato | Solo per la riserva idrica di emergenza | 51580-86-0 |
+| Diossido di cloro | Disinfezione | 10049-04-4 |
+| Ipoclorito di calcio | Disinfezione | 7778-54-3 |
 | Ozono | Disinfezione, ossidazione | 10028-15-6 |
-| Argento | Prevenzione della contaminazione microbiologica in apparecchi nella rete dell’acqua fredda dell’impianto domestico o in cisterne o altri recipienti. | 7440-22-4 |
-| Nitrato di argento | Prevenzione della contaminazione microbiologica in apparecchi nella rete dell’acqua fredda dell’impianto domestico o in cisterne o altri recipienti. | 7761-88-8 |
+| Sodio dicloroisocianurato biidrato | Solo per la riserva idrica di emergenza | 51580-86-0 |
 
-## 6 Elenco delle sostanze destinate alla protezione degli impianti di approvvigionamento idrico
+## 6 Elenco delle sostanze per la protezione degli impianti di approvvigionamento idrico
 
 | Sostanza | Principali funzioni | Numero CAS |
 |---|---|---|
 | Acido fosforico | Protezione anticorrosione (solo per l’acqua calda) | 7664-38-2 |
 | Alluminio | Protezione anticorrosione anodica e catodica | 7429-90-5 |
-| Argento colloidale e argento anodizzato | Protezione della riserva idrica di emergenza, prevenzione della contaminazione microbiologica, trattamento antibatterico limitato agli apparecchi, esclusa la rete di distribuzione. | 7440-22-4 |
-| Argento, cloruro di argento | Conservazione dell’acqua immagazzinata in impianti per l’approvvigionamento idrico, solo per un utilizzo non sistematico in casi eccezionali. | 7440-22-4 |
 | Bis(diidrogenoortofosfato) di calcio | Protezione anticorrosione (solo per l’acqua calda) | 7758-23-8 |
-| Carbonato di argento | Protezione della riserva idrica di emergenza, prevenzione della contaminazione microbiologica, trattamento antibatterico limitato agli apparecchi, esclusa la rete di distribuzione. | 534-16-7 |
 | Copolimero stirene-divinilbenzene con gruppi imminodiacetici | Addolcimento dell’acqua | 69011-20-7 |
 | Difosfato di tetrapotassio | Protezione anticorrosione (solo per l’acqua calda) | 7320-34-5 |
 | Diidrogenofosfato di potassio | Protezione anticorrosione (solo per l’acqua calda) | 7778-77-0 |
@@ -448,14 +456,12 @@ Allegato 4
 | Magnesio | Protezione anticorrosione, catodica | 7439-95-4 |
 | Metafosfato di sodio | Protezione anticalcare (solo per l’acqua calda) | 10361-03-2 |
 | Metasilicato di sodio | Protezione anticorrosione | 6834-92-0 |
-| Nitrato di argento | Protezione della riserva idrica di emergenza, prevenzione della contaminazione microbiologica, trattamento antibatterico limitato agli apparecchi, esclusa la rete di distribuzione. | 7761-88-8 |
 | Ortofosfato di trisodio | Protezione anticorrosione (solo per l’acqua calda) | 7601-54-9 |
 | Pirofosfato di potassio | Protezione anticorrosione (solo per l’acqua calda) | 7320-34-5 |
 | Pirofosfato di tetrasodio | Protezione anticorrosione (solo per l’acqua calda) | 7722-88-5 |
 | Pirofosfato di tetrasodio | Protezione anticorrosione (solo per l’acqua calda) | 7722-88-5 |
 | Polifosfato di calcio e sodio | Protezione anticalcare (solo per l’acqua calda) | 65997-17-3 |
 | Polifosfato di sodio | Protezione anticorrosione (solo per l’acqua calda) | 68915-31-1 |
-| Solfato di argento | Protezione della riserva idrica di emergenza, prevenzione della contaminazione microbiologica, trattamento antibatterico limitato agli apparecchi, esclusa la rete di distribuzione. | 10294-26-5 |
 | Tripolifosfato di potassio | Protezione anticorrosione (solo per l’acqua calda) | 13845-36-8 |
 | Tripolifosfato di sodio | Protezione anticalcare (solo per l’acqua calda) | 13573-18-7 |
 | Trisilicato di sodio | Protezione anticorrosione | 1344-09-8 |
@@ -464,40 +470,66 @@ Allegato 5
 
 (art. 9)
 
-# Requisiti microbiologici dell’acqua per stabilimenti e impianti per docce accessibili al pubblico
+# Requisiti microbiologici dell’acqua per piscine e docce accessibili al pubblico
 
-| Posizione | Categoria | Criteri di controllo | Valori massimi | Metodo di analisi di riferimento |
+| Posizione | Categoria | Criteri di analisi | Valori massimi<br>UFC* | Metodo di analisi di riferimento** |
 |---|---|---|---|---|
-| 1 | Acqua per stabilimenti accessibili al pubblico | Germi aerobi mesofili | 1000 UFC/ml | EN/ISO 6222 Temperatura d’incubazione: 30 °C Durata d’incubazione: 72 ore |
-|  |  | *Escherichia coli (E. coli)* | nr/100 ml | EN/ISO 9308-1 |
-|  |  | *Pseudomonas aeruginosa* | nr/100 ml | EN/ISO 16266 |
-| 2 | Acqua per impianti di balneazione con rigenerazione biologica dell’acqua | Enterococchi | 50 UFC/100 ml | EN/ISO 7899-2 |
-|  |  | *Escherichia coli (E. coli)* | 100 UFC/100 ml | EN/ISO 9308-1 |
-|  |  | *Pseudomonas aeruginosa* | 10 UFC/100 ml | EN/ISO 16266 |
-| 3 | Acqua di vasche idromassaggio o aventi una temperatura superiore a 23 °C con circuiti che favoriscono la formazione di aerosol | Legionella spp. | 100 UFC/l | EN/ISO 11731 |
-| 4 | Bagno di vapore umido: produzione di acqua con formazione di aerosol | Legionella spp. | 100 UFC/l | EN/ISO 11731 |
-| 5 | Acqua per impianti per docce | Legionella spp. | 1000 UFC/l | EN/ISO 11731 |
+| 1 | Acqua per piscine | Germi aerobi mesofili | 1000/ml | EN ISO 6222 Temperatura d’incubazione: 30 °C Durata d’incubazione: 72 ore |
+|  |  | *Escherichia coli* | nr[^21]/100 ml | EN ISO 9308-1 |
+|  |  | *Pseudomonas aeruginosa* | nr/100 ml | EN ISO 16266 |
+| 2 | Acqua per impianti di balneazione con rigenerazione biologica dell’acqua | Enterococchi | 50/100 ml | EN ISO 7899-2 |
+|  |  | *Escherichia coli* | 100/100 ml | EN ISO 9308-1 |
+|  |  | *Pseudomonas aeruginosa* | 10/100 ml | EN ISO 16266 |
+| 3 | Acqua di vasche idromassaggio o aventi una temperatura superiore a 23 °C con circuiti che favoriscono la formazione di aerosol | Germi aerobi mesofili | 1000/ml | EN ISO 6222 Temperatura d’incubazione: 30 °C Durata d’incubazione: 72 ore |
+|  |  | *Escherichia coli* | nr/100 ml | EN ISO 9308-1 |
+|  |  | *Pseudomonas aeruginosa* | nr/100 ml | EN ISO 16266 |
+|  |  | *Legionella* spp. | 100/l | EN ISO 11731 |
+| 4 | Bagno di vapore umido: produzione di acqua con formazione di aerosol | Germi aerobi mesofili | 1000/ml | EN ISO 6222 Temperatura d’incubazione: 30 °C Durata d’incubazione: 72 ore |
+|  |  | *Escherichia coli* | nr/100 ml | EN ISO 9308-1 |
+|  |  | *Pseudomonas aeruginosa* | nr/100 ml | EN ISO 16266 |
+|  |  | *Legionella* spp. | 100/l | EN ISO 11731 |
+| 5 | Acqua per docce | *Escherichia coli* | nr/100 ml | EN ISO 9308-1 |
+|  |  | Enterococchi | nr/100 ml | EN ISO 7899-2 |
+|  |  | *Legionella* spp. | 1000/l | EN ISO 11731 |
+
+* UFC: Unità formanti colonie
+
+** Metodo di analisi di riferimento: Metodo di analisi di riferimento: sono ammessi altri metodi di analisi purché siano convalidati rispetto al metodo di riferimento in conformità con i protocolli riconosciuti internazionalmente e giungano alle stesse valutazioni dei metodi di riferimento.
+
+Allegato 5a
+
+(art. 10 cpv. 1)
+
+# Elenco delle sostanze attive e delle procedure per la disinfezione dell’acqua per piscine
+
+| Sostanza attiva | Procedure | Numero CAS |
+|---|---|---|
+| Cloro attivo | Prodotto dal cloruro di sodio per elettrolisi |  |
+| Cloro attivo | Rilasciato da cloro | 7782-50-5 |
+| Cloro attivo | Rilasciato da ipoclorito di sodio | 7681-52-9 |
+| Cloro attivo | Rilasciato da ipoclorito di calcio | 7778-54-3 |
+| Ozono | Prodotto dall’ossigeno; per l’ossidazione può essere utilizzato in combinazione con una delle procedure di disinfezione elencate sopra. | 10028-15-6 |
 
 Allegato 6
 
 (art. 11)
 
-# Valori massimi e minimi concernenti l’acqua per stabilimenti e impianti per docce accessibili al pubblico
+# Valori massimi e minimi concernenti l’acqua per piscine e docce accessibili al pubblico
 
 | Posizione | Categoria | Criteri di analisi | Valori minimi | Valori massimi |
 |---|---|---|---|---|
-| 1 | Acqua per stabilimenti accessibili al pubblico |  |  |  |
+| 1 | Vasche senza rigenerazione biologica dell’acqua |  |  |  |
 |  |  | Torbidità |  | 0,5 NTU |
 | 2 | Disinfezione a base di cloro |  |  |  |
-|  | Tutti gli stabilimenti | pH | 6,8 | 7,6 |
+|  | Tutte le vasche | pH (in situ) | 6,8 | 7,6 |
 |  | Vasche per nuoto e non | Cloro libero | 0,2 mg/l | 0,8 mg/l |
 |  | Vasche idromassaggio | Cloro libero | 0,7 mg/l | 1,5 mg/l |
 | 3 | Disinfezione a base di bromo |  |  |  |
-|  | Tutti gli stabilimenti | pH | 6.8 | 7.2 |
+|  | Tutte le vasche | pH (in situ) | 6,8 | 7,2 |
 |  | Vasche per nuoto e non | Bromo libero | 0,5 mg/l | 1,4 mg/l |
 |  | Vasche idromassaggio | Bromo libero | 1,2 mg/l | 2,2 mg/l |
 | 4 | Vasche con rigenerazione biologica dell’acqua |  |  |  |
-|  |  | pH | 6,0 | 9,0 |
+|  |  | pH (in situ) | 6,0 | 9,0 |
 |  |  | Visibilità/ limpidità | > 2,0 m, su tutto il fondo |  |
 | 5 | Acqua per impianti per docce |  |  |  |
 |  | Sono ammessi i disinfettanti di cui all’allegato 4 numero 5 e con i relativi valori massimi di cui all’allegato 2. |  |  |  |
@@ -511,7 +543,7 @@ Allegato 7
 | Posizione | Categoria | Criteri di analisi | Valori massimi |
 |---|---|---|---|
 | 1 | Acqua per stabilimenti accessibili al pubblico |  |  |
-|  | Tutti gli stabilimenti | Bromato | 0,2 mg/l[^14] |
+|  | Tutti gli stabilimenti | Bromato | 0,2 mg/l[^22] |
 |  | Tutti gli stabilimenti | Clorato | 10 mg/l |
 |  | Tutti gli stabilimenti | Ozono | 0,02 mg/l |
 |  | Piscine all’aperto | Urea | 3 mg/l |
@@ -528,15 +560,23 @@ Allegato 7
 
 [^1]: RS 817.02SR ...
 [^2]: RS 817.0
-[^3]: RS 814.20
-[^4]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2287).
-[^5]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2287).
-[^6]: Abrogato dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2287).
-[^7]: RS 814.812.31
-[^8]: Abrogati dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2287).
-[^9]: UFC: Unità formanti colonia
-[^10]: nr: non rilevato
-[^11]: RS 817.023.21
-[^12]: RS 817.023.21
-[^13]: RS 817.022.15
-[^14]: Proveniente dal trattamento dell’acqua per piscine, senza compromettere la disinfezione.
+[^3]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
+[^4]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
+[^5]: RS 814.20
+[^6]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
+[^7]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
+[^8]: RS 813.12
+[^9]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
+[^10]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
+[^11]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
+[^12]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
+[^13]: RS 813.12
+[^14]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
+[^15]: RS 814.812.31
+[^16]: Abrogati dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2287).
+[^17]: nr: non rilevato
+[^18]: RS 817.023.21
+[^19]: RS 817.023.21
+[^20]: RS 817.022.15
+[^21]: nr: non rilevato
+[^22]: Proveniente dal trattamento dell’acqua per piscine, senza compromettere la disinfezione.

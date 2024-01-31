@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/153"
 title: "Ordonnance du DFI du 16 décembre 2016 sur l'eau potable et l'eau des installations de baignade et de douche accessibles au public (OPBD)"
 short: "OPBD"
 lang: "fr"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2017-153-20210801-fr-xml-3.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-153-20240201-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur l’eau potable et l’eau des installations de baignad
 
 (OPBD)
 
-du 16 décembre 2016 (Etat le 1<sup>er</sup> août 2021)
+du 16 décembre 2016 (État le 1<sup>er</sup> février 2024)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -47,10 +47,10 @@ Dans cette section, on entend par:
 - a. *eau potable:* eau, soit en l’état, soit après traitement, destinée à la boisson, à la cuisson, à la préparation de denrées alimentaires ou au nettoyage d’objets usuels selon l’art. 5, let. a, de la loi du 20 juin 2014 sur les denrées alimentaires[^2];
 - b. *eau chaude:* eau potable dont la température a été augmentée par un apport de chaleur;
 - c. *distributeur d’eau**:* prestataire alimentant les consommateurs intermédiaires ou finaux en eau potable;
-- d. *installation servant à la distribution d’eau**:* installation de captage, de traitement, de stockage et de distribution d’eau potable;
+- d.[^3] *installation servant à la distribution d**’**eau:* installation de captage, de traitement, de stockage et de distribution d’eau potable ainsi que les installations domestiques;
 - e. *captage:* installation permettant l’approvisionnement en eau potable à partir d’une nappe ou d’un gisement souterrain;
 - f. *réseau de distribution**:* conduites jusqu’à l’interface avec les installations domestiques, composées de conduites de transport, d’amenée, principales et d’alimentation, pour le transport et la distribution d’eau potable;
-- g. *installations domestiques:* conduites jusqu’à l’interface avec le réseau de distribution, composées des conduites d’alimentation internes en eau potable, ainsi que la robinetterie et les conduites d’amenée domestique correspondantes.
+- g.[^4] *installations domestiques*: conduites jusqu’à l’interface avec le réseau de distribution, composées des conduites d’alimentation internes en eau potable, de la robinetterie et des installations pour traiter et stocker l’eau potable correspondantes ainsi que des conduites d’amenée domestique.
 
 ###### Art. 3 Exigences relatives à l’eau potable
 
@@ -58,23 +58,31 @@ Dans cette section, on entend par:
 
 <sup>2</sup> L’eau potable doit satisfaire aux exigences minimales selon les annexes 1 à 3.
 
-<sup>3</sup> L’exploitant d’une installation servant à la distribution d’eau mène régulièrement une analyse des dangers liés à la ressource en eau, dans le cadre de l’analyse des dangers de l’ensemble de l’exploitation, en tenant compte des exigences fixées dans la loi fédérale du 24 janvier 1991 sur la protection des eaux[^3].
+<sup>3</sup> L’exploitant d’une installation servant à la distribution d’eau mène régulièrement une analyse des dangers liés à la ressource en eau, dans le cadre de l’analyse des dangers de l’ensemble de l’exploitation, en tenant compte des exigences fixées dans la loi fédérale du 24 janvier 1991 sur la protection des eaux[^5]. Les propriétaires et les exploitants d’installations domestiques sont exclus de cette disposition.[^6]
 
-###### Art. 4 Exigences relatives aux installations servant à la distribution d’eau
+###### Art. 4[^7] Exigences relatives aux installations servant à la distribution d’eau
 
 <sup>1</sup> Quiconque entend construire ou modifier une installation servant à la distribution d’eau doit l’annoncer préalablement à l’autorité cantonale d’exécution compétente. Les propriétaires et les exploitants d’installations domestiques sont exclus de cette disposition.
 
 <sup>2</sup> Les règles reconnues de la technique doivent être respectées pour la construction ou la transformation, ainsi que pour l’exploitation d’une installation servant à la distribution d’eau.
 
-<sup>3</sup> L’exploitant est tenu de faire contrôler et entretenir régulièrement l’installation par du personnel spécialement qualifié.
+<sup>3</sup> L’exploitant est tenu de faire contrôler et entretenir régulièrement l’installation servant à la distribution d’eau par du personnel spécialement qualifié.
 
-<sup>4</sup> Seules les substances et les procédés fixés à l’annexe 4 sont admis pour le traitement de l’eau potable et la protection des installations d’eau potable.[^4]
+<sup>4</sup>
 
-<sup>5</sup> Pour la construction ou la transformation et pour l’exploitation de l’installation servant à la distribution d’eau, il convient d’utiliser des matériaux pouvant entrer en contact avec l’eau potable et adaptés pour le captage, la préparation, le transport et le stockage d’eau potable selon des procédures reconnues de contrôle et d’évaluation.[^5]
+Pour le traitement de l’eau potable et la protection des installations servant à la distribution d’eau:
 
-###### Art. 5 Information des consommateurs intermédiaires ou finaux
+- a. seuls les procédés et les substances fixés à l’annexe 4 sont admis;
+- b. s’agissant des procédés, les règles reconnues de la technique doivent être respectées; la pureté des substances doit être adaptée à une utilisation dans l’eau potable;
+- c. les produits biocides utilisés pour la désinfection doivent être autorisés pour la désinfection de l’eau potable ou des installations servant à la distribution d’eau conformément à l’ordonnance du 18 mai 2005 sur les produits biocides[^8].
 
-Quiconque distribue de l’eau potable par une installation servant à la distribution d’eau est tenu de fournir au consommateur intermédiaire ou final, au moins une fois par an, des informations exhaustives sur la qualité de cette eau.
+<sup>4bis</sup> Pour la désinfection des installations servant à la distribution d’eau, l’al. 4, let. b et c, s’applique.
+
+<sup>5</sup> Pour la construction ou la transformation et pour l’exploitation de l’installation servant à la distribution d’eau, il convient d’utiliser des matériaux pouvant entrer en contact avec l’eau potable et adaptés pour le captage, la préparation, le transport et le stockage d’eau potable selon des procédures reconnues de contrôle et d’évaluation.
+
+###### Art. 5[^9] Information des consommateurs intermédiaires ou finaux
+
+Quiconque distribue de l’eau potable par une installation servant à la distribution d’eau est tenu de fournir au consommateur intermédiaire ou final, au moins une fois par an, des informations exhaustives sur la qualité de cette eau. Les propriétaires et les exploitants d’installations domestiques sont exclus de cette disposition.
 
 ###### Art. 6 Restriction pour l’étiquetage de l’eau potable en récipients
 
@@ -92,7 +100,7 @@ Dans cette section, on entend par:
 - d. *bain minéral:* bain avec équipements utilisant de l’eau naturellement fortement minéralisée et issue d’une nappe souterraine qui provient d’une source ou d’un forage profond;
 - e. *bain de vapeur humide:* espace d’air chaud présentant une grande humidité, dont la température est généralement comprise entre 40 °C et 50 °C;
 - f. *installation de baignade:* bain avec bassin artificiel, dont l’eau est filtrée, désinfectée, renouvelée et recyclée et toutes les installations de traitement des eaux requises pour l’exploitation;
-- g. *installation de baignade avec régénération biologique:* bain avec bassin naturel ou artificiel dont l’eau est recyclée et renouvelée par la microflore présente, mais non désinfectée et toutes les installations de régénération des eaux requises pour l’exploitation;
+- g.[^10] *installation de baignade avec régénération biologique:* installation de bain avec bassin artificiel dont l’eau est régénérée et recyclée par un procédé mécanique ou biologique, mais sans adjonction de conservateur ou de produit désinfectant et sans renouvellement continu de l’eau, et les installations de régénération des eaux requises pour l’exploitation;
 - h *installation accessible au public ou bain accessible au public**:* installation ou bain accessible à tous ou à un groupe de personnes autorisées, non destinés à une utilisation dans un cadre familial;
 - i. *installation de traitement**des eaux:* installation de traitement des eaux dans les bains accessibles au public, y compris les locaux, appareils, procédés et substances, préparations chimiques et produits biocides nécessaires, permettant de garantir que la qualité de l’eau est conforme à l’usage prévu et aux exigences fixées; pour les bassins avec régénération biologique de l’eau de baignade, les organismes utilisés sont aussi concernés par le traitement.
 
@@ -100,33 +108,35 @@ Dans cette section, on entend par:
 
 Quiconque entend construire ou modifier un bain accessible au public doit l’annoncer préalablement à l’autorité cantonale d’exécution.
 
-###### Art. 9 Exigences microbiologiques
+###### Art. 9 Exigences microbiologiques et organoleptiques[^11]
 
-Les eaux destinées à entrer en contact avec le corps humain doivent répondre aux exigences microbiologiques fixées à l’annexe 5.
+<sup>1</sup> Les eaux destinées à entrer en contact avec le corps humain doivent répondre aux exigences microbiologiques fixées à l’annexe 5.
+
+<sup>2</sup> L’eau des installations de douche accessibles au public doit satisfaire aux exigences organoleptiques applicables à l’eau potable fixées à l’art. 3, al. 1.[^12]
 
 ###### Art. 10 Produits désinfectants autorisés
 
-<sup>1</sup> …[^6]
+<sup>1</sup> Seuls les substances actives et procédés visés à l’annexe 5*a* sont admis pour la désinfection des eaux de baignade. Seuls les produits biocides autorisés en vertu de l’ordonnance du 18 mai 2005 sur les produits biocides[^13] peuvent être utilisés.[^14]
 
 <sup>2</sup> L’eau des installations de douche est soumise aux exigences relatives aux substances désinfectantes pour l’eau potable prévues à l’art. 4, al. 4.
 
-###### Art. 11 Concentrations en substances désinfectantes
+###### Art. 11[^15] Concentrations en substances désinfectantes
 
-Les concentrations en substances désinfectantes et les paramètres pertinents pour la régénération des eaux sont fixés à l’annexe 6.
+Les concentrations en substances désinfectantes et les paramètres pertinents pour le traitement des eaux sont fixés à l’annexe 6.
 
 ###### Art. 12 Concentrations maximales en contaminants et substances dérivées de la désinfection
 
 Les concentrations maximales en contaminants et substances dérivées de la désinfection sont fixées à l’annexe 7.
 
-###### Art. 13 Installations de douche et de régénération des eaux
+###### Art. 13[^16] Installations de traitement des eaux et installations de douche
 
-Les installations de douche et de régénération des eaux doivent être aménagées, exploitées ou modifiées conformément aux règles reconnues de la technique. Le propriétaire est tenu de les faire contrôler et entretenir régulièrement par du personnel spécialement qualifié.
+Les installations de traitement des eaux et les installations de douche doivent être aménagées, exploitées ou modifiées conformément aux règles reconnues de la technique. Le propriétaire est tenu de les faire contrôler et entretenir régulièrement par du personnel spécialement qualifié.
 
 ###### Art. 14 Exigences relatives au personnel des installations de baignade accessibles au public
 
-<sup>1</sup> Tout bain accessible au public doit disposer d’au moins un titulaire du permis prescrit par l’ordonnance du DFI du 28 juin 2005 relative au permis pour l’emploi des désinfectants pour l’eau des piscines publiques[^7], à l’exception des installations de baignade avec régénération biologique des eaux.
+<sup>1</sup> Tout bain accessible au public doit disposer d’au moins un titulaire du permis prescrit par l’ordonnance du DFI du 28 juin 2005 relative au permis pour l’emploi des désinfectants pour l’eau des piscines publiques[^17], à l’exception des installations de baignade avec régénération biologique des eaux.
 
-<sup>2</sup> et <sup>3</sup> …[^8]
+<sup>2</sup> et <sup>3</sup> …[^18]
 
 # Section 4 Actualisation des annexes
 
@@ -150,31 +160,26 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2017.
 
 Annexe 1
 
-(art. 3, al. 2)
+art. 3, al. 2)
 
 # Exigences microbiologiques relatives à l’eau potable
 
-| Ch. | Produit | Paramètres | Valeurs maximales UFC<sup>[^9]</sup> | Référence analytique Méthode | Remarques |
+| Ch. | Produit | Paramètre | Valeur maximale UFC<sup><sup>*</sup></sup> | Méthode d’analyse de référence<sup><sup>*</sup></sup>* | Remarques |
 |---|---|---|---|---|---|
 | 1 | Eau potable |  |  |  |  |
-| 1.1 | au captage, non traitée | Germes aérobies mésophiles | 100/ml | EN/ISO 6222 | Température d’incubation: 30 °C Durée d’incubation: 72 heures |
-|  |  | *Escherichia coli* | nd[^10]/100 ml | EN/ISO 9308-1 |  |
-|  |  | Entérocoques | nd/100 ml | EN/ISO 7899-2 |  |
-| 1.2 | après le traitement | Germes aérobies mésophiles | 20/ml | EN/ISO 6222 | Température d’incubation: 30 °C Durée d’incubation: 72 heures S’applique immédiatement après le traitement de l’eau |
-|  |  | *Escherichia coli* | nd[^11]/100 ml | EN/ISO 9308-1 |  |
-|  |  | Entérocoques | nd/100 ml | EN/ISO 7899-2 |  |
-| 1.3 | dans le réseau de distribution, traitée ou non traitée | Germes aérobies mésophiles | 300/ml | EN/ISO 6222 | Température d’incubation: 30 °C Durée d’incubation: 72 heures |
-|  |  | *Escherichia coli* | nd[^12]/100 ml | EN/ISO 9308-1 |  |
-|  |  | Entérocoques | nd/100 ml | EN/ISO 7899-2 |  |
-| 1.4 | dans le réseau de distribution et dans l’installation domestique | Escherichia coli Entérocoques | nn/100 ml nn/100 ml | EN/ISO 9308-1 EN/ISO 7899-2 |  |
-| 2 | Eau potable (traitée ou non traitée) en récipients ou dans des fontaines à eau (gallons ou réseau de distribution) |  |  |  |  |
-|  |  | *Escherichia coli* | nd/100 ml | EN/ISO 9308-1 |  |
-|  |  | Entérocoques | nd/100 ml | EN/ISO 7899-2 |  |
-|  |  | *Pseudomonas aeruginosa* | nd/100 ml | EN/ISO 16266 |  |
+| 1.1 | au captage, non traitée | Germes aérobies mésophiles Escherichia coli Entérocoques | 100/ml nd[^19]/100 ml nd/100 ml | EN ISO 6222 EN ISO 9308-1 EN ISO 7899-2 | Température d’incubation: 30 °C Durée d’incubation: 72 heures |
+| 1.2 | après traitement | Escherichia coli Entérocoques | nd/100 ml nd/100 ml | EN ISO 9308-1 EN ISO 7899-2 |  |
+| 1.3 | dans le réseau de distribution, traitée ou non traitée | Germes aérobies mésophiles Escherichia coli Entérocoques | 300/ml nd/100 ml nd/100 ml | EN ISO 6222 EN ISO 9308-1 EN ISO 7899-2 | Température d’incubation: 30 °C Durée d’incubation: 72 heures |
+| 1.4 | dans les installations domestiques | Escherichia coli Entérocoques | nd/100 ml nd/100 ml | EN ISO 9308-1 EN ISO 7899-2 |  |
+| 2 | Eau potable mise en récipients et remise aux consommateurs en tant que denrée alimentaire ou eau potable distribuée dans des fontaines à eau (systèmes à bonbonnes ou raccordées aux installations domestiques) |  |  |  |  |
+|  |  | Escherichia coli | nd/100 ml | EN ISO 9308-1 |  |
+|  |  | Entérocoques | nd/100 ml | EN ISO 7899-2 |  |
+|  |  | Pseudomonas aeruginosa | nd/100 ml | EN ISO 16266 |  |
 | 3 | Glace utilisée pour les mets et les boissons |  |  |  |  |
-|  |  | *Escherichia coli* | nd/100 ml | EN/ISO 9308-1 |  |
-|  |  | Entérocoques | nd/100 ml | EN/ISO 7899-2 |  |
-|  |  | *Pseudomonas aeruginosa* | nd/100 ml | EN/ISO 16266 |  |
+|  |  | *Escherichia coli* | nd/100 ml | EN ISO 9308-1 |  |
+|  |  | Entérocoques | nd/100 ml | EN ISO 7899-2 |  |
+|  |  | Pseudomonas aeruginosa | nd/100 ml | EN ISO 16266 |  |
+| * UFC: unités formant colonie ** Méthode d’analyse de référence: d’autres méthodes d’analyse sont admises pour autant qu’elles aient été validées par rapport à la méthode de référence, conformément aux protocoles reconnus au plan international, et qu’elles aboutissent aux mêmes évaluations que les méthodes de référence. |  |  |  |  |  |
 
 Annexe 2
 
@@ -195,6 +200,7 @@ Annexe 2
 | Arsenic | 10 | µg/l |  |
 | Benzène | 1 | µg/l | V. aussi BTEX |
 | Benzo(a)pyrène | 0,01 | µg/l |  |
+| Bisphénol A | 2,5 | µg/l |  |
 | Bore | 1 | mg/l |  |
 | Bromate | 10 | µg/l | Provenant du traitement de l’eau potable, sans compromettre la désinfection. |
 | BTEX | 3 | µg/l | Somme de benzène, méthylbenzène, éthylbenzène et diméthylbenzène. |
@@ -208,21 +214,21 @@ Annexe 2
 | Chrome (VI) | 20 | µg/l |  |
 | Composé chimique organique de toxicité inconnue mais à la structure chimique connue, ayant des caractéristiques structurelles suggérant un potentiel génotoxique | 0,1 | µg/l | Applicable à tous les composés organiques pour lesquels il n’existe pas de base de données suffisante sur la toxicité et qui sont classés dans la catégorie «substances avec un potentiel génotoxique». En sont exclus les composés de type aflatoxine, les composés azoxy et les composés nitrosés, ainsi que les métaux non essentiels et les composés contenant des métaux, les dioxines et les substances analogues, les stéroïdes et les protéines. |
 | Composé chimique organique de toxicité inconnue mais à la structure chimique connue, sans caractéristique structurelle suggérant un potentiel génotoxique | 10 | µg/l | Applicable à tous les composés organiques pour lesquels il n’existe pas de base de données suffisante sur la toxicité et qui sont classés dans l’une des quatre catégories suivantes: «substances sans potentiel génotoxique» mais avec une toxicité élevée, moyenne ou faible (classes de structure I, II et III selon la classification de Cramer) et organophosphates. En sont exclus les métaux non essentiels et les composés contenant des métaux, les dioxines et les substances analogues, les stéroïdes et les protéines. |
-| Cuivre | 1 | mg/l | Les échantillons provenant d’installations domestiques doivent être prélevés après avoir fait couler un volume de 500 ml. |
+| Cuivre | 1 | mg/l | Pour les analyses effectuées au niveau des installations domestiques, des échantillons d’un litre sont prélevés sans faire couler l’eau au préalable. |
 | Cyanure | 50 | µg/l | Cyanure total sous toutes ses formes, calculé en cyanure. |
 | Dichloroéthane, 1,2- | 3 | µg/l | Voir aussi «Hydrocarbures halogénés, volatils». |
-| Dichlorométhane | 20 | µg/l | Voir aussi «Hydrocarbures halogénés, volatils». |
+| Dichlorométhane | 20 | µg/l |  |
 | Dioxane, 1,4 | 6 | µg/l |  |
 | Dioxyde de chlore | 0,05 | mg/l |  |
 | ETBE + MTBE: | 5 | µg/l | Somme de 2-méthoxy-2-méthylpropane et 2-éthoxy-2-méthylpropane. Applicable dans le réseau de distribution (sauf dans les maisons). |
 | Fer | 0,2 | mg/l | Total |
 | Fluorure | 1,5 | mg/l |  |
 | Hydrocarbures aromatiques polycycliques | 0,1 | µg/l | Somme de benzo[b]fluoranthène, benzo[k]fluoranthène, benzo[ghi]perylène, indéno[1,2,3-cd]pyrène. |
-| Hydrocarbures halogénés, volatils: somme de toutes les substances halogénées dont la structure fondamentale comporte entre un et trois atomes de carbone et aucun autre groupe fonctionnel | 10 | µg/l | provenant de la contamination de l’environnement, sans trihalométhanes THM. |
+| Hydrocarbures halogénés, volatils: somme de toutes les substances halogénées dont la structure fondamentale comporte entre un et trois atomes de carbone et aucun autre groupe fonctionnel | 10 | µg/l | Provenant de la contamination de l’environnement, sans dichlorométhane ni trihalométhanes. |
 | Indice hydrocarbure C<sub>10</sub>–C<sub>40</sub> | 20 | µg/l | Détermination avec une méthode similaire à la méthode ISO 9377-2, mais avec une limite de quantification plus basse. |
 | Manganèse | 50 | µg/l | Manganèse |
 | Mercure | 1 | µg/l |  |
-| Nickel | 20 | µg/l | Les échantillons provenant d’installations domestiques doivent être prélevés après avoir fait couler un volume de 500 ml. |
+| Nickel | 20 | µg/l | Pour les analyses effectuées au niveau des installations domestiques, des échantillons d’un litre sont prélevés sans faire couler l’eau au préalable. |
 | Nitrate | 40 | mg/l |  |
 | Nitrite | 0,1 | mg/l |  |
 | Ozone | 50 | µg/l |  |
@@ -230,15 +236,13 @@ Annexe 2
 | Perfluorohexanesulfonate (PFHxS) | 0,3 | µg/l |  |
 | Perfluorooctanesulfonate (PFOS) | 0,3 | µg/l |  |
 | Perfluorooctanoate (PFOA) | 0,5 | µg/l |  |
-| Pesticides | 0,1 | µg/l | Par «pesticides», on entend les substances actives définies à l’art. 2, al. 1, let. a de l’ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de pesticides présents dans ou sur les produits d’origine végétale ou animale (OPOVA)[^13], ainsi que les métabolites pertinents pour l’eau potable. La valeur maximale s’applique à chaque pesticide particulier. En ce qui concerne l’aldrine, la dieldrine, l’heptachlore et l’heptachlorépoxyde, la valeur maximale est de 0,030 *μ*g/l. |
+| Pesticides | 0,1 | µg/l | Par «pesticides», on entend les substances actives définies à l’art. 2, al. 1, let. a de l’ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de pesticides présents dans ou sur les produits d’origine végétale ou animale (OPOVA)[^20], ainsi que les métabolites pertinents pour l’eau potable. La valeur maximale s’applique à chaque pesticide particulier. En ce qui concerne l’aldrine, la dieldrine, l’heptachlore et l’heptachlorépoxyde, la valeur maximale est de 0,030 *μ*g/l. |
 | Pesticides (somme) | 0,5 | µg/l | Par «pesticides», on entend les substances actives définies à l’art. 2, al. 1, let. a, OPOVA, ainsi que les métabolites pertinents pour l’eau potable. Par la somme des pesticides, on entend la somme de tous les pesticides particuliers détectés et quantifiés dans le cadre de la procédure de contrôle. |
 | Phosphate | 1 | mg/l | Ajouté uniquement pour l’eau chaude, calculée en phosphore. |
-| Plomb | 10 | µg/l | Les échantillons provenant d’installations domestiques doivent être prélevés après avoir fait couler un volume de 500 ml. |
+| Plomb | 10 | µg/l | Pour les analyses effectuées au niveau des installations domestiques, des échantillons d’un litre sont prélevés sans faire couler l’eau au préalable. |
 | Sélénium | 10 | µg/l |  |
-| Silicate | 5 | mg/l | calculé en silicium. |
-| Silicate | 10 | mg/l | ajoutés, pendant 3 mois au maximum, pour la formation d’une couche protectrice. |
 | Sodium | 200 | mg/l |  |
-| Substances figurant à l’annexe 2 de l’ordonnance du 16 décembre 2016 sur les matériaux et objets[^14] | LMS/20 | mg/l | Les valeurs limites de migration (LMS) de ces substances ne doivent pas dépasser les valeurs figurant à l’annexe 2 de l’ordonnance du DFI sur les matériaux et objets divisées par 20 (LMS<sub>eau</sub> = LMS<sub>denrées alimentaires</sub>/20), et en aucun cas la valeur de 0,5 mg/l exprimée en carbone organique total (v. annexe 3, Carbone organique total). Cette valeur (0,5 mg/l) s’applique également aux substances pour lesquelles aucune valeur limite de migration n’est prévue à l’annexe 2 de l’ordonnance sur les matériaux et objets. |
+| Substances figurant aux annexes 2, 9 et 13 de l’ordonnance du 16 décembre 2016 sur les matériaux et objets[^21] | LMS/20 | mg/l | Les concentrations de substances utilisées pour la fabrication de matériaux et objets en matière plastique et silicone ainsi que de substances contenues dans les vernis et revêtements ne doivent pas dépasser les valeurs limites de migration spécifiques (LMS) figurant aux annexes 2, 9 et 13 de l’ordonnance sur les matériaux et objets divisées par 20 (LMS<sub>eau</sub> = LMS/20), et en aucun cas la valeur de 0,5 mg/l exprimée en carbone organique total (v. annexe 3, carbone organique total). Cette valeur (0,5 mg/l) s’applique également aux substances pour lesquelles aucune valeur limite de migration spécifique n’est prévue aux annexes 2, 9 et 13 de l’ordonnance sur les matériaux et objets. |
 | Tétra- et trichloroéthylène | 10 | µg/l | Somme des concentrations de paramètres spécifiés |
 | Tétrachlorométhane | 2 | µg/l |  |
 | Trihalométhanes (somme) THM | 50 | µg/l | Somme du chloroforme, du bromoforme, du dibromochlorométhane et du bromodichlorométhane. Une analyse de l’eau potable dans le réseau de distribution n’est pas nécessaire si la concentration en THM ne dépasse pas 10 µg/l au terme du traitement. |
@@ -259,32 +263,32 @@ Annexe 3
 | 2 Radioactivité |  |  | La surveillance du radon, du tritium ou de la valeur indicative de la dose globale (DI) n’est pas nécessaire si, par une surveillance représentative ou des informations fiables, il peut être démontré que ces valeurs pour le radon, le tritium ou la DI ne sont pas dépassées. |
 | Radon | ≤100 | Bq/l |  |
 | Tritium | ≤100 | Bq/l | Des niveaux élevés de tritium peuvent indiquer la présence d’autres radionucléides artificiels. Si la concentration de tritium est supérieure à sa valeur indicative, une analyse de la présence d’autres radionucléides artificiels est nécessaire. |
-| Valeur indicative de la dose globale (DI) selon l’art. 1*a* de l’ordonnance du 16 décembre 2016 sur les contaminants[^15] | ≤ 0,1 | mSv/an | Dose efficace engagée (pour une année d’ingestion) résultant de tous les radionucléïdes naturels et artificiels dont la présence a été détectée dans l’eau potable, à l’exclusion du tritium, du potassium-40, du radon et des descendants du radon à vie courte. |
+| Valeur indicative de la dose globale (DI) selon l’art. 1*a* de l’ordonnance du 16 décembre 2016 sur les contaminants[^22] | ≤ 0,1 | mSv/an | Dose efficace engagée (pour une année d’ingestion) résultant de tous les radionucléïdes naturels et artificiels dont la présence a été détectée dans l’eau potable, à l’exclusion du tritium, du potassium-40, du radon et des descendants du radon à vie courte. |
 
 Annexe 4
 
 (art. 4, al. 4)
 
-# Liste des procédés et des produits reconnus pour le traitement de l’eau potable et la protection des installations d’eau potable
+# Liste des procédés et des substances reconnus pour le traitement de l’eau potable et la protection des installations servant à la distribution d’eau
 
-## 1 Liste des procédés liés au traitement de l’eau potable afin de modifier ses propriétés physico-chimiques
+## 1 Liste des procédés de traitement de l’eau potable agissant sur ses propriétés physicochimiques
 
 | Procédés | Descriptions et buts | Remarques et exemples |
 |---|---|---|
-| Filtration | Élimination partielle ou totale de particules insolubles par tamisage mécanique ou électrophysique; pour la filtration membranaire des substances insolubles peuvent aussi être éliminées. | Filtration avec des matériaux granuleux: filtration rapide (une couche, deux couche ou plusieurs couches), filtration lente; filtration alluvionnaire; combinaison avec la floculation: filtration par floculation; filtration pré-couche; filtration membranaire: microfiltration, ultrafiltration, nanofiltration, osmose inverse; filtration au charbon actif; |
+| Filtration | Séparation partielle de particules non dissoutes par tamisage mécanique ou électro-physique; la filtration membranaire permet aussi d’éliminer des substances dissoutes | Filtration avec des matériaux granuleux: filtration rapide (une couche, deux couches ou plusieurs couches), filtration lente sur sable; passage dans le sol; en combinaison avec la floculation: filtration par floculation; filtration pré-couche; filtration membranaire: microfiltration, ultrafiltration, nanofiltration, osmose inverse; filtration au charbon actif; |
 |  | Désacidification par filtration par des milieux alcalins |  |
 |  | Élimination de substances par des microorganismes | Utilisation du filtre comme support de communautés biologiques |
 | Floculation et <br>précipitation | Neutralisation des charges électrique superficielles des particules, afin de pouvoir les filtrer ou les précipiter, resp. des mesures qui convertissent les composants solides ou colloïdales dissous en une forme insoluble sédimentable ou filtrable. | Sédimentation par floculation; filtration par floculation; décarbonisation; déferrisation , démanganisation; élimination de l’arsenic |
 | Sédimentation | Élimination de particules par gravité | Sédimentation; sédimentation par floculation |
 | Échange gazeux/aération | Éliminations des gaz indésirables et/ou apport d’oxygène | Désacidification; déferrisation; démanganisation; stripping pour éliminer un composé organique volatil; élimination de subtances d’odeur et de goût; nitrification |
 | Oxidation | Modification de substances anorganiques et/ou organiques, afin qu’elles soient plus faciles à éliminer ou plus biodégradables | Déferrisation, démanganisation; élimination de l’arsenic; ozonisation; procédé d’oxidation avancée (AOP); décoloration; destruction des substances d’odeur et de goût |
-| Adsorption | Élimination de sustances dissoutes dans l’eau par sorption à des matériaux solides | Élimination de substances organiques (non-polaires) par charbon actif en granulé (CAG) ou charbon actif en poudre (CAP); élimination de l’ozone; élimination de l’arsenic; défluorisation |
+| Adsorption | Élimination de substances dissoutes dans l’eau par sorption à des matériaux solides | Élimination de substances organiques (apolaires) par charbon actif en granulés (CAG) ou charbon actif en poudre (CAP); élimination de l’arsenic; défluorisation |
 | Procédés biologiques | Élimination de substances par des microorganismes (souvent sur substrat) | Filtration biologique sur charbon actif; filtration lente sur sable; nitrification et dénitrification |
 | Mélange | Dilution pour réduire la concentration de la substance en mélangeant deux ou plusieurs eaux |  |
-| Addition de substances | Addition de substance acide ou basique pour modifier la valeur <br>du pH | Correction de la valeur du pH |
+| Addition de substances | Addition de substance acide ou basique pour modifier la valeur du pH | Correction de la valeur du pH |
 | Échange d’ions | Élimination ou échange d’anions ou de cations | Élimination partielle du tartre, décarbonisation, élimination des nitrates, élimination de l’uranium, élimination des fluorures, élimination de l’arsenic |
 
-## 2 Liste des procédés de traitement de l’eau potable concernant les microorganismes et de protection de l’eau potable dans les installations servant à la distribution d’eau concernant les microorganismes
+## 2 Liste des procédés de traitement de l’eau potable agissant sur les microorganismes
 
 | Procédés | Descriptions et buts | Remarques et exemples |
 |---|---|---|
@@ -293,19 +297,22 @@ Annexe 4
 |  |  | Installation de dosage de chlore gazeux sous vide; Chloration à l’eau de Javel (dosage de la solution d’hypochlorite de sodium). Combinaison possible avec du dioyde de chlore; Dosage de la solution d’hypochlorite de calcium |
 | Ozonation | Désinfection primaire | Production d’ozone *in situ* à partir de l’air ou d’oxygène au moyen de décharges électriques |
 | Rayonnement UV | Désinfection primaire | Réacteur avec une ou plusieurs lampes à basse ou moyenne pression |
-| Traitement à l’argent | Éviter la contamination microbiologique des appareils dans les installations domestiques pour le circuit de l’eau froide; Éviter la contamination microbiologique dans les citernes ou les récipients | Résines échangeuses d’ions traitées à l’argent dans les installations d’élimination du tartre dans les bâtiments; Comprimés de nitrate d’argent pour l’alimentation en eau en situation de crise |
+| Traitement à l’argent | Prévention de la contamination microbiologique dans certains appareils des installations domestiques pour le circuit de l’eau froide; | Résines échangeuses d’ions traitées à l’argent dans les installations d’élimination du tartre dans les bâtiments; |
+|  | Prévention de la contamination microbiologique dans les installations domestiques pour le circuit de l’eau chaude; | Réduction des contaminations par des légionelles dans les bâtiments où se trouvent des personnes à risque; |
+|  | Prévention de la contamination microbiologique dans les citernes ou récipients, sans le réseau de distribution, alimentation en eau en situation de crise | Comprimés d’argent pour l’alimentation en eau en situation de crise |
+| Ultrafiltration | Séparation des microorganismes | Filtration par une membrane qui, par la taille de ses pores, assure la séparation des microorganismes |
 
-## 3 Liste des procédés destinés à protéger les installations servant à la distribution d’eau
+## 3 Liste des procédés destinés à la protection des installations servant à la distribution d’eau
 
 | Procédés | Descriptions et buts | Remarques et exemples |
 |---|---|---|
-| Addition de substances | Addition de substance acide ou basique pour modifier la valeur <br>du pH; addition de substances <br>pour former un film protecteur | Décarbonatation: correction de la valeur du pH; protection anticorrosion (chimique) |
-| Procédés électrophysiques ou magnétiques | Éviter les dépôts de calcaire, empêcher l’entartrage, les <br>incrustations | Prévention de la formation de tartre |
-| Procédés électrochimiques | Prévention de l’oxydation des armatures en fer, ralentissement <br>de la corrosion | Protection anticorrosion: avec ou sans apport de courant |
+| Addition de substances | Addition de substance acide ou basique pour modifier la valeur du pH; addition de substances pour former un film protecteur | Décarbonatation: correction de la valeur du pH; protection anticorrosion (chimique) |
+| Procédés électrophysiques ou magnétiques | Éviter les dépôts de calcaire, empêcher l’entartrage, les incrustations | Prévention de la formation de tartre |
+| Procédés électrochimiques | Prévention de l’oxydation des armatures en fer, ralentissement de la corrosion | Protection anticorrosion: avec ou sans apport de courant |
 |  | Une électrode sacrificielle empêche le déroulement d’une réaction anodique avec des armatures en fer, protection contre la corrosion |  |
 |  | Les armatures en fer sont utilisées comme cathode pour éviter une oxydation. Utilisation d’une cathode sacrificielle. La soude caustique qui en résulte dissout lentement la cathode. |  |
 
-## 4 Liste des substances pour le traitement de l’eau potable concernant les propriétés physiques ou chimiques
+## 4 Liste des substances de traitement de l’eau potable agissant sur ses propriétés physicochimiques
 
 | Substances | Fonctions principales | N<sup>o</sup> CAS |
 |---|---|---|
@@ -322,10 +329,12 @@ Annexe 4
 | Anthracite | Élimination de particules, élimination du chlore et de l’ozone |  |
 | Bauxite | Filtration, élimination de particules |  |
 | Bentonite | Élimination de particules | 1302-78-9 |
+| Billes et granulés de verre | Filtration, élimination de particules, sédimentation, déferrisation et démanganisation, décarbonatation rapide | 65997-17-3 |
 | Calcaire (enrobé de manganèse) | Démanganisation | – |
 | Carbonate de calcium | Correction du pH, correction de la dureté, élimination de particules, déferrisation et démanganisation | 471-34-1 |
 | Carbonate de magnésium | Correction du pH, correction de la dureté | 546-93-0 |
 | Carbonate de sodium | Correction du pH, correction de la dureté | 497-19-8 |
+| Céramique (oxyde) | Filtration | – |
 | Charbon actif, en poudre, granulé ou cassé | Adsorption, élimination du chlore, élimination de l’ozone, filtration | 7440-44-0 |
 | Chlorite de sodium | Production de dioxyde de chlore | 7758-19-2 |
 | Chlorosulfate de fer III | Floculation | 12410-14-9 |
@@ -402,29 +411,25 @@ Annexe 4
 | Thiosulfate (de sodium) | Réduction |  |
 | Zéolithe de manganèse (Glauconie) | Démanganisation | 90387-66-9 |
 
-## 5 Liste des substances utilisées pour le traitement de l’eau potable concernant les microorganismes
+## 5 Liste des substances de traitement de l’eau potable agissant sur les microorganismes
 
 | Substances | Fonctions principales | N<sup>o</sup> CAS |
 |---|---|---|
-| Argent | Préventions de la contamination microbiologique dans les appareils des installations domestiques pour le circuit de l’eau froide ou dans les citernes ou récipients | 7440-22-4 |
+| Argent colloïdal et argent <br>anodique | Prévention de la contamination microbiologique dans certains appareils des installations domestiques pour le circuit de l’eau froide ou dans des citernes ou récipients, sans réseau de distribution, alimentation en eau en situation de crise; Prévention de la contamination microbiologique dans les installations domestiques pour le circuit de l’eau chaude pour réduire les contaminations par des légionelles dans les bâtiments où se trouvent des personnes à risque | 7440-22-4 |
 | Chlore | Désinfection; production de dioxyde de chlore | 7782-50-5 |
 | Dichloroisocyanurate de sodium | Seulement pour alimentation en eau en situation de crise | 2893-78-9 |
 | Dichloroisocyanurate de sodium dihydraté | Seulement pour alimentation en eau en situation de crise | 51580-86-0 |
 | Dioxyde de chlore | Désinfection | 10049-04-4 |
 | Hypochlorite de calcium | Désinfection | 7778-54-3 |
 | Hypochlorite de sodium | Désinfection | 7681-52-9 |
-| Nitrate d’argent | Préventions de la contamination microbiologique dans les appareils des installations domestiques pour le circuit de l’eau froide ou dans les citernes ou récipients | 7761-88-8 |
 | Ozone | Désinfection, oxydation | 10028-15-6 |
 
-## 6 Liste des substances destinées à la protection des installations d’eau
+## 6 Liste des substances destinées à la protection des installations servant à la distribution d’eau
 
 | Substances | Fonctions principales | N<sup>o</sup> CAS |
 |---|---|---|
 | Acide phosphorique | Protection anticorrosion (seulement pour l’eau chaude) | 7664-38-2 |
 | Aluminium | Protection anticorrosion, anodique et cathodique | 7429-90-5 |
-| Argent colloïdal et argent anodique | Alimentation en situation de crise, prévention des contaminations microbiologiques, protection contre les germes limitée aux appareils, sans le réseau de distribution | 7440-22-4 |
-| Argent, chlorure d’argent | Conservation de l’eau stockée dans les installations servant à la distribution d’eau, uniquement en cas de consommation non systématique et à titre exceptionnel | 7440-22-4 |
-| Carbonate d’argent | Alimentation en situation de crise, prévention des contaminations microbiologiques, protection contre les germes limitée aux appareils, sans le réseau de distribution | 534-16-7 |
 | Copolymère de styrène-divinylbenzène avec groupes d’acide sulfonique | Réduction de la dureté | 69011-20-7 |
 | Dihydrogénodiphosphate de sodium | Protection anticorrosion (seulement pour l’eau chaude) | 7758-16-9 |
 | Dihydrogénodiphosphate disodique | Protection anticorrosion (seulement pour l’eau chaude) | 7758-16-9 |
@@ -448,7 +453,6 @@ Annexe 4
 | Monohydrogénophosphate dipotassique | Protection anticorrosion (seulement pour l’eau chaude) | 7758-11-4 |
 | Monohydrogénophosphate dipotassique | Protection anticorrosion (seulement pour l’eau chaude) |  |
 | Monohydrogénophosphate disodique | Protection anticorrosion (seulement pour l’eau chaude) | 7558-79-4 |
-| Nitrate d’argent | Alimentation en situation de crise, prévention des contaminations microbiologiques, protection contre les germes limitée aux appareils, sans le réseau de distribution | 7761-88-8 |
 | Phosphate de potassium | Protection anticorrosion (seulement pour l’eau chaude) | 7778-53-2 |
 | Phosphate de sodium | Protection anticorrosion (seulement pour l’eau chaude) | 7601-54-9 |
 | Phosphate monocalcique | Protection anticorrosion (seulement pour l’eau chaude) | 7758-23-8 |
@@ -456,7 +460,6 @@ Annexe 4
 | Phosphate trisodique | Protection anticorrosion (seulement pour l’eau chaude) | 7601-54-9 |
 | Polyphosphate de calcium et sodium | Protection anticalcaire (seulement pour l’eau chaude) | 65997-17-3 |
 | Polyphosphate de sodium | Protection anticorrosion (seulement pour l’eau chaude) | 68915-31-1 |
-| Sulfate d’argent | Alimentation en situation de crise, prévention des contaminations microbiologiques, protection contre les germes limitée aux appareils, sans le réseau de distribution | 10294-26-5 |
 | Tripolyphosphate de potassium | Protection anticorrosion (seulement pour l’eau chaude) | 13845-36-8 |
 | Tripolyphosphate de sodium | Protection anticalcaire (seulement pour l’eau chaude) | 13573-18-7 |
 | Trisilicate de sodium | Protection anticorrosion | 1344-09-8 |
@@ -467,38 +470,61 @@ Annexe 5
 
 # Exigences microbiologiques relatives à l’eau des installations de baignade et de douche accessibles au public
 
-| Ch. | Catégorie | Critères d’examen | Valeurs maximales | Méthode de référence analytique |
+| Ch. | Catégorie | Critères d’examen | Valeurs maximales UFC* | Méthode d’analyse de référence** |
 |---|---|---|---|---|
-| 1 | Eau dans les bains accessibles au public | Germes aérobies mésophiles | 1000 UFC/ml | EN/ISO 6222 Température d’incubation: 30 °C Durée d’incubation: 72 heures |
-|  |  | *Escherichia coli (E. coli)* | nd/100 ml | EN/ISO 9308-1 |
-|  |  | *Pseudomonas aeruginosa* | nd/100 ml | EN/ISO 16266 |
-| 2 | Eau dans les installations de baignade accessibles au public avec régénération biologique des eaux | Entérocoques | 50 UFC/100 ml | EN/ISO 7899-2 |
-|  |  | *Escherichia coli (E. coli)* | 100 UFC/100 ml | EN/ISO 9308-1 |
-|  |  | *Pseudomonas aeruginosa* | 10 UFC/100 ml | EN/ISO 16266 |
-| 3 | Eau des bassins à eau bouillonnante, ou remplis d’eau à plus de 23 °C, avec des circuits favorisant la formation d’aérosols | Legionella spp. | 100 UFC/l | EN/ISO 11731 |
-| 4 | Bain de vapeur humide: production d’eau avec formation d’aérosol | Legionella spp. | 100 UFC/l | EN/ISO 11731 |
-| 5 | Eau dans les installations de douche | Legionella spp. | 1000 UFC/l | EN/ISO 11731 |
+| 1 | Eau des bains | Germes aérobies mésophiles | 1000/ml | EN ISO 6222 Température d’incubation: 30 °C Durée d’incubation: 72 heures |
+|  |  | *Escherichia coli* | nd[^23]/100 ml | EN ISO 9308-1 |
+|  |  | *Pseudomonas aeruginosa* | nd/100 ml | EN ISO 16266 |
+| 2 | Eau des installations de baignade avec régénération biologique des eaux | Entérocoques | 50/100 ml | EN ISO 7899-2 |
+|  |  | *Escherichia coli* | 100/100 ml | EN ISO 9308-1 |
+|  |  | *Pseudomonas aeruginosa* | 10/100 ml | EN ISO 16266 |
+| 3 | Eau des bassins à eau bouillonnante ou remplis d’eau à plus de 23 °C, avec des circuits favorisant la formation d’aérosols | Germes aérobies mésophiles | 1000/ml | EN ISO 6222 Température d’incubation: 30 °C Durée d’incubation: 72 heures |
+|  |  | *Escherichia coli* | nd/100 ml | EN ISO 9308-1 |
+|  |  | *Pseudomonas aeruginosa* | nd/100 ml | EN ISO 16266 |
+|  |  | *Legionella* spp. | 100/l | EN ISO 11731 |
+| 4 | Bain de vapeur humide: production d’eau avec formation d’aérosols | Germes aérobies mésophiles | 1000/ml | EN ISO 6222 Température d’incubation: 30 °C Durée d’incubation: 72 heures |
+|  |  | *Escherichia coli* | nd/100 ml | EN ISO 9308-1 |
+|  |  | Pseudomonas aeruginosa | nd/100 ml | EN ISO 16266 |
+|  |  | *Legionella* spp. | 100/l | EN ISO 11731 |
+| 5 | Eau des installations de douche | *Escherichia coli* | nd/100 ml | EN ISO 9308-1 |
+|  |  | Entérocoques | nd/100 ml | EN ISO 7899-2 |
+|  |  | *Legionella* spp. | 1000/l | EN ISO 11731 |
+| * UFC: unités formant colonie ** Méthode d’analyse de référence: d’autres méthodes d’analyse sont admises pour autant qu’elles aient été validées par rapport à la méthode de référence, conformément aux protocoles reconnus au plan international, et qu’elles aboutissent aux mêmes évaluations que les méthodes de référence. |  |  |  |  |
+
+Annexe 5a
+
+(art. 10, al. 1)
+
+# Liste des substances actives et des procédés de désinfection de l’eau de baignade
+
+| Substance active | Procédé | N° CAS |
+|---|---|---|
+| Chlore actif | Généré par électrolyse à partir du chlorure de sodium |  |
+| Chlore actif | Libéré à partir du chlore | 7782-50-5 |
+| Chlore actif | Libéré à partir de l’hypochlorite de sodium | 7681-52-9 |
+| Chlore actif | Libéré à partir de l’hypochlorite de calcium | 7778-54-3 |
+| Ozone | Produit à partir de l’oxygène; pour oxydation, peut être utilisé en combinaison avec l’un des procédés de désinfection énumérés ci-dessus | 10028-15-6 |
 
 Annexe 6
 
 (art. 11)
 
-# Exigences minimales et maximales pour l’eau de baignade et de douche
+# Exigences minimales et maximales relatives à l’eau des installations de baignade et de douche accessibles au public
 
 | Ch. | Catégorie | Critères d’examen | Valeurs minimales | Valeurs maximales |
 |---|---|---|---|---|
-| 1 | Eau dans les bains accessibles au public |  |  |  |
+| 1 | Bassins sans régénération biologique des eaux |  |  |  |
 |  |  | Turbidité |  | 0,5 NTU |
 | 2 | Désinfection à base de chlore |  |  |  |
-|  | Tous les bains | pH | 6,8 | 7,6 |
+|  | Tous les bassins | pH (in situ) | 6,8 | 7,6 |
 |  | Bassins nageurs ou non nageurs | Chlore libre | 0,2 mg/l | 0,8 mg/l |
 |  | Bassins à eau bouillonnante | Chlore libre | 0,7 mg/l | 1,5 mg/l |
 | 3 | Désinfection à base de brome |  |  |  |
-|  | Tous les bains | pH | 6.8 | 7,2 |
+|  | Tous les bassins | pH (in situ) | 6,8 | 7,2 |
 |  | Bassins nageurs ou non nageurs | Brome libre | 0,5 mg/l | 1,4 mg/l |
 |  | Bassins à eau bouillonnante | Brome libre | 1,2 mg/l | 2,2 mg/l |
 | 4 | Bassins avec régénération biologique des eaux |  |  |  |
-|  |  | pH | 6,0 | 9,0 |
+|  |  | pH (in situ) | 6,0 | 9,0 |
 |  |  | Visibilité/limpidité | > 2,0 m, sur tout le fonds |  |
 | 5 | Eau dans les installations de douche |  |  |  |
 |  | Les substances désinfectantes selon l’annexe 4, ch. 5, et les valeurs maximales correspondantes selon l’annexe 2 s’appliquent.. |  |  |  |
@@ -512,7 +538,7 @@ Annexe 7
 | Ch. | Catégorie | Critères d’examen | Valeurs maximales |
 |---|---|---|---|
 | 1 | Eau dans les bains accessibles au public |  |  |
-|  | Tous les bains | Bromate | 0,2 mg/l[^16] |
+|  | Tous les bains | Bromate | 0,2 mg/l[^24] |
 |  | Tous les bains | Chlorate | 10 mg/l |
 |  | Tous les bains | Ozone | 0,02 mg/l |
 |  | Piscines en plein air | Urée | 3 mg/l |
@@ -529,17 +555,25 @@ Annexe 7
 
 [^1]: RS 817.02SR ...
 [^2]: RS 817.0
-[^3]: RS 814.20
-[^4]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2287).
-[^5]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2287).
-[^6]: Abrogé par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2287).
-[^7]: RS 814.812.31
-[^8]: Abrogés par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2287).
-[^9]: UFC: unités formant colonie
-[^10]: nd: non décelable
-[^11]: nd: non décelable
-[^12]: nd: non décelable
-[^13]: RS 817.021.23
-[^14]: RS 817.023.21
-[^15]: RS 817.022.15
-[^16]: Provenant du traitement de l’eau de baignade, sans compromettre la désinfection
+[^3]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 843).
+[^4]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 843).
+[^5]: RS 814.20
+[^6]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 843).
+[^7]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 843).
+[^8]: RS 813.12
+[^9]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 843).
+[^10]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 843).
+[^11]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 843).
+[^12]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 843).
+[^13]: RS 813.12
+[^14]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 843).
+[^15]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 843).
+[^16]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 843).
+[^17]: RS 814.812.31
+[^18]: Abrogés par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2287).
+[^19]: nd: non décelable
+[^20]: RS 817.021.23
+[^21]: RS 817.023.21
+[^22]: RS 817.022.15
+[^23]: nd: non décelable
+[^24]: Provenant du traitement de l’eau de baignade, sans compromettre la désinfection
