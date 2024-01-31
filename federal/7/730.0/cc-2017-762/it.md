@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/762"
 title: "Legge federale sull'energia del 30 settembre 2016 (LEne)"
 short: "LEne"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2017-762-20240101-it-xml-5.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2017-762-20240201-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’energia
 
 (LEne)
 
-del 30 settembre 2016 (Stato 1° gennaio 2024)
+del 30 settembre 2016 (Stato 1° febbraio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -276,7 +276,7 @@ Il Consiglio federale disciplina gli ulteriori dettagli del sistema di rimuneraz
 
 <sup>1</sup> I gestori vendono essi stessi la loro elettricità sul mercato.
 
-<sup>2</sup> Per singoli tipi di impianti, in particolare per quelli di piccole dimensioni, il Consiglio federale può prevedere che i gestori non debbano commercializzare direttamente l’elettricità ma che possano immetterla nella rete al prezzo di mercato di riferimento (art. 23) se la commercializzazione diretta causerebbe loro un onere sproporzionato. Il Consiglio federale può limitare tale diritto nel tempo.
+<sup>2</sup> Per singoli tipi di impianti, in particolare per quelli di piccole dimensioni, il Consiglio federale può prevedere che i gestori non debbano commercializzare direttamente l’elettricità ma che possano immetterla nella rete al prezzo di mercato di riferimento (art. 23) se la commercializzazione diretta causasse loro un onere sproporzionato. Il Consiglio federale può limitare tale diritto nel tempo.
 
 <sup>3</sup> In caso di commercializzazione diretta, la rimunerazione per l’immissione di elettricità destinata al singolo gestore si compone del ricavo da esso conseguito sul mercato e del premio per l’immissione di elettricità. Nei casi di cui al capoverso 2 si compone del prezzo di mercato di riferimento e del premio per l’immissione di elettricità.
 
@@ -1051,9 +1051,31 @@ All’ampliamento della centrale idroelettrica ad accumulazione di cui al capove
 
 <sup>3</sup> Il presente articolo rimane applicabile alle domande depositate pubblicamente entro il 31 dicembre 2025 nonché alle eventuali procedure di ricorso.
 
+###### Art. 71c[^78] Disposizione transitoria della modifica del 16 giugno 2023 (produzione di elettricità supplementare mediante impianti eolici)
+
+<sup>1</sup>
+
+Agli impianti eolici d’interesse nazionale con un piano di utilizzazione emanato dal Comune e passato in giudicato si applicano, fino a quando in Svizzera la potenza installata supplementare complessiva di tali impianti rispetto al 2021 non è pari a 600 MW, le condizioni seguenti:
+
+- a. il Cantone è competente per il rilascio dell’autorizzazione edilizia e delle autorizzazioni di competenza cantonale a essa necessariamente connesse;
+- b. le decisioni concernenti l’autorizzazione edilizia e le altre autorizzazioni di cui alla lettera a sono impugnabili mediante ricorso soltanto al tribunale cantonale superiore conformemente all’articolo 86 capoverso 2 della legge del 17 giugno 2005[^79] sul Tribunale federale;
+- c. la decisione del tribunale cantonale superiore è impugnabile mediante ricorso al Tribunale federale soltanto se si pone una questione di diritto d’importanza fondamentale;
+- d. le autorità di grado superiore giudicano entro un congruo termine e, per quanto possibile, nel merito.
+
+<sup>2</sup>
+
+Le disposizioni del presente articolo si applicano anche nel caso in cui vi sia un piano di utilizzazione emanato dal Cantone e passato in giudicato, se:
+
+- a. la competenza cantonale è prevista da un atto normativo sottostante a referendum;
+- b. tale atto normativo è stato adottato prima dell’entrata in vigore del presente articolo.
+
+<sup>3</sup> Le disposizioni del presente articolo si applicano anche alle domande e ai ricorsi pendenti al momento della sua entrata in vigore. Il richiedente può esigere che l’autorità precedentemente competente giudichi la domanda o il ricorso.
+
+<sup>4</sup> Il presente articolo rimane applicabile alle domande depositate pubblicamente prima del raggiungimento dell’obiettivo di cui al capoverso 1, nonché alle eventuali procedure di ricorso, anche dopo il raggiungimento di tale obiettivo.
+
 ###### Art. 72 Disposizioni transitorie relative al sistema di rimunerazione per l’immissione di elettricità e al supplemento rete
 
-<sup>1</sup> I gestori di impianti che all’entrata in vigore della presente legge ricevono già una rimunerazione conformemente al diritto anteriore (art. 7*a* della legge del 26 giugno 1998[^78] sull’energia) continuano ad avervi diritto. Per l’esercizio corrente si applica il nuovo diritto; il Consiglio federale può disporre altrimenti se interessi degni di protezione dei gestori lo richiedono.
+<sup>1</sup> I gestori di impianti che all’entrata in vigore della presente legge ricevono già una rimunerazione conformemente al diritto anteriore (art. 7*a* della legge del 26 giugno 1998[^80] sull’energia) continuano ad avervi diritto. Per l’esercizio corrente si applica il nuovo diritto; il Consiglio federale può disporre altrimenti se interessi degni di protezione dei gestori lo richiedono.
 
 <sup>2</sup>
 
@@ -1077,13 +1099,13 @@ Ai gestori ai quali la rimunerazione è stata garantita prima dell’entrata in 
 
 ###### Art. 73 Disposizioni transitorie relative ad altri impieghi del supplemento rete
 
-<sup>1</sup> e <sup>2</sup> ...[^79]
+<sup>1</sup> e <sup>2</sup> ...[^81]
 
 <sup>3</sup> Chi, tra il 1° agosto 2013 e l’entrata in vigore della presente legge, ha ricevuto una decisione di massima vincolante in merito alla concessione di una fideiussione a titolo di garanzia a copertura dei rischi per gli impianti geotermici pari al 50 per cento dei costi d’investimento, può chiedere all’UFE, entro 6 mesi dall’entrata in vigore della presente legge, che la decisione di massima sia riesaminata secondo il nuovo diritto. Non sussiste alcun diritto all’aumento della garanzia.
 
 <sup>4</sup>
 
-Per quanto concerne i contratti vigenti tra gestori di rete e produttori indipendenti per il ritiro di elettricità proveniente da impianti che sfruttano energie rinnovabili (finanziamento delle spese[^80] supplementari), le condizioni di raccordo di cui all’articolo 7 nel tenore del 26 giugno 1998[^81] si applicano:
+Per quanto concerne i contratti vigenti tra gestori di rete e produttori indipendenti per il ritiro di elettricità proveniente da impianti che sfruttano energie rinnovabili (finanziamento delle spese[^82] supplementari), le condizioni di raccordo di cui all’articolo 7 nel tenore del 26 giugno 1998[^83] si applicano:
 
 - a. agli impianti idroelettrici sino al 31 dicembre 2035;
 - b. a tutti gli altri impianti sino al 31 dicembre 2025.
@@ -1106,15 +1128,15 @@ Per quanto concerne i contratti vigenti tra gestori di rete e produttori indipen
 
 Per i consumatori finali che hanno concluso una convenzione sugli obiettivi secondo il diritto anteriore l’obbligo di impiegare almeno il 20 per cento dell’importo del rimborso per misure di efficienza energetica decade per i periodi di rimborso successivi all’entrata in vigore della presente legge.
 
-###### Art. 75a[^82] Disposizioni transitorie relative ai contributi d’investimento, ai contributi per l’esplorazione geotermica e alle garanzie per la geotermia
+###### Art. 75a[^84] Disposizioni transitorie relative ai contributi d’investimento, ai contributi per l’esplorazione geotermica e alle garanzie per la geotermia
 
-<sup>1</sup> Il gestore di un impianto che, prima dell’entrata in vigore della modifica del 1° ottobre 2021, ha ricevuto, con decisione di massima, la garanzia di una rimunerazione unica per un impianto fotovoltaico o di un contributo d’investimento per un impianto idroelettrico o a biomassa, continua ad avervi diritto. Si applicano le disposizioni del capitolo 5 del diritto anteriore nel tenore del 30 settembre 2016[^83].
+<sup>1</sup> Il gestore di un impianto che, prima dell’entrata in vigore della modifica del 1° ottobre 2021, ha ricevuto, con decisione di massima, la garanzia di una rimunerazione unica per un impianto fotovoltaico o di un contributo d’investimento per un impianto idroelettrico o a biomassa, continua ad avervi diritto. Si applicano le disposizioni del capitolo 5 del diritto anteriore nel tenore del 30 settembre 2016[^85].
 
 <sup>2</sup> Le domande complete per l’ottenimento di contributi d’investimento per impianti idroelettrici con una potenza superiore a 10 MW, presentate entro l’ultimo giorno di riferimento prima dell’entrata in vigore della modifica del 1° ottobre 2021, sono valutate secondo le disposizioni del capitolo 5 del diritto anteriore nel tenore del 30 settembre 2016.
 
 <sup>3</sup> Chi, prima dell’entrata in vigore della modifica del 1° ottobre 2021, ha presentato una domanda per l’ottenimento di un contributo per l’esplorazione geotermica o di una garanzia per la geotermia secondo l’articolo 33 del diritto anteriore nel tenore del 30 settembre 2016 o ha già concluso un contratto corrispondente, può richiedere all’UFE entro sei mesi dall’entrata in vigore della presente modifica un contributo d’investimento di cui all’articolo 27*b* capoverso 1 lettera b in luogo del contributo per l’esplorazione geotermica o della garanzia per la geotermia.
 
-###### Art. 75b[^84] Disposizione transitoria della modifica del 30 settembre 2022 (obbligo di sfruttamento dell’energia solare per gli edifici)
+###### Art. 75b[^86] Disposizione transitoria della modifica del 30 settembre 2022 (obbligo di sfruttamento dell’energia solare per gli edifici)
 
 I Cantoni emanano le disposizioni relative alle eccezioni di cui all’articolo 45*a* capoverso 2 entro il 1° gennaio 2023. Le domande presentate prima di tale data non sottostanno all’obbligo di cui all’articolo 45*a* capoverso 1.
 
@@ -1128,7 +1150,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2018[^85]
+Data dell’entrata in vigore: 1° gennaio 2018[^87]
 
 Allegato
 
@@ -1138,13 +1160,13 @@ Allegato
 
 I
 
-La legge del 26 giugno 1998[^86] sull’energia è abrogata.
+La legge del 26 giugno 1998[^88] sull’energia è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^87]
+...[^89]
 
 [^1]: RS 101
 [^2]: FF 2013 6489
@@ -1223,13 +1245,15 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^75]: RS 451
 [^76]: RS 922.0
 [^77]: Introdotto dal n. I della LF del 30 set. 2022 (Misure urgenti volte a garantire a breve termine l’approvvigionamento elettrico durante l’inverno), in vigore dal 1° ott. 2022 dal 31 dic. 2025 (RU 2022 543; FF 2022 1536, 1540).
-[^78]: RU 2007 3425
-[^79]: Abrogati dal n. I della LF del 1° ott. 2021, con effetto dal 1° gen. 2023 (RU 2022 729; FF 2021 1314, 1316).
-[^80]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^81]: RU 1999 197
-[^82]: Introdotto dal n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 729; FF 2021 1314, 1316).
-[^83]: RU 2017 6839
-[^84]: Introdotto dal n. I della LF del 30 set. 2022 (Misure urgenti volte a garantire a breve termine l’approvvigionamento elettrico durante l’inverno), in vigore dal 1° ott. 2022 al 31 dic. 2025 (RU 2022 543, qui art. 75a; FF 2022 1536, 1540).
-[^85]: DCF del 1° nov. 2017.
-[^86]: [RU 1999 197; 2004 4719 all. n. II 6; 2006 2197 all. n. 69; 2007 3425 all. n. 2; 2010 4285 n. II 2, 5061 n. I 2, 5065; 2012 3231; 2013 4505; 2014 899 n. I;, 2016 689 all. n. 26]
-[^87]: Le mod. possono essere consultate alla RU 2017 6839.
+[^78]: Introdotto dal n. I 1 della LF del 16 giu. 2023 concernente l’accelerazione della procedura di autorizzazione degli impianti eolici, in vigore dal 1° feb. 2024 (RU 2023 804; FF 2023 344, 588).
+[^79]: RS 173.110
+[^80]: RU 2007 3425
+[^81]: Abrogati dal n. I della LF del 1° ott. 2021, con effetto dal 1° gen. 2023 (RU 2022 729; FF 2021 1314, 1316).
+[^82]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^83]: RU 1999 197
+[^84]: Introdotto dal n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 729; FF 2021 1314, 1316).
+[^85]: RU 2017 6839
+[^86]: Introdotto dal n. I della LF del 30 set. 2022 (Misure urgenti volte a garantire a breve termine l’approvvigionamento elettrico durante l’inverno), in vigore dal 1° ott. 2022 al 31 dic. 2025 (RU 2022 543, qui art. 75a; FF 2022 1536, 1540).
+[^87]: DCF del 1° nov. 2017.
+[^88]: [RU 1999 197; 2004 4719 all. n. II 6; 2006 2197 all. n. 69; 2007 3425 all. n. 2; 2010 4285 n. II 2, 5061 n. I 2, 5065; 2012 3231; 2013 4505; 2014 899 n. I;, 2016 689 all. n. 26]
+[^89]: Le mod. possono essere consultate alla RU 2017 6839.
