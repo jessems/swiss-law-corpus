@@ -1,502 +1,298 @@
 ---
 jurisdiction: "BE"
 number: "122.161"
-title: "Verordnung über Niederlassung und Aufenthalt der Schweizer"
+title: "Verordnung über Niederlassung und Aufenthalt der Schweizerinnen und Schweizer"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200869/de"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/253349/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23044"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung über Niederlassung und Aufenthalt der Schweizerinnen und Schweizer \* (NAV)
 
-122.161
-
-Verordnung
-über Niederlassung und Aufenthalt der Schweizer (VNA)
-vom 18.06.1986 (Stand 01.04.2021)
+vom 18.06.1986 (Stand 01.02.2024)
 
 Der Regierungsrat des Kantons Bern,
-in Ausführung von Artikel 17 des Gesetzes vom 12. September 1985 über Niederlassung und Aufenthalt der Schweizer1),
-auf Antrag der Gemeindedirektion,
+
+gestützt auf Artikel 17 des Gesetzes vom 12. September 1985 über Niederlassung und Aufenthalt der Schweizerinnen und Schweizer (NAG)[^1],
+
+auf Antrag der Direktion für Inneres und Justiz, \*
+
 beschliesst:
-Art. 1
-Heimatausweis
-1
-Der Heimatausweis wird von der Einwohnerkontrolle der Gemeinde, wo der
-Heimatschein hinterlegt ist, zum befristeten Aufenthalt an einem bestimmten
-Ort ausgestellt.
-2
 
-Er enthält die vollständigen Personalien. Mit seiner Abgabe erklärt die
-Gemeinde, dass der Heimatschein bei ihr hinterlegt ist.
-Art. 2
-Registerführung
-1
-In das Einwohnerregister sind einzutragen:
-a*
-b*
+###### Art. 1 Übermittlungsplattform \*
 
-c
+<sup>1</sup> Die Übermittlungsplattform im Sinne von Artikel 1 Absatz 1a Buchstabe a NAG ist die Applikation eumzug.swiss. \*
 
-1)
+<sup>2</sup> … \*
 
-die Angaben gemäss Artikel 6 des Bundesgesetzes vom 23. Juni 2006
-über die Harmonisierung der Einwohnerregister und anderer amtlicher
-Personenregister (Registerharmonisierungsgesetz, RHG2)),
-die administrative und die physische Wohnungsnummer gemäss Artikel
-14a und 15 der Verordnung vom 12. März 2008 über die Harmonisierung
-amtlicher Register (RegV3)), die Korrespondenzsprache, das Datum der
-Anmeldung, die Art der eingelegten Ausweisschrift und des ausgestellten
-Ausweises;
-die Personalien der minderjährigen Kinder, deren Eltern miteinander verheiratet sind, gemäss Familienausweis oder Familienbüchlein der Eltern; 4)
+###### Art. 1a \* Übermittlung der Personenstandsdaten bei Aufenthalt
 
-BSG 122.11
-SR 431.02
-3)
-BSG 152.051
-4)
-Die Buchstaben c bis e entsprechen den bisherigen Buchstaben b bis d
-* Änderungstabellen am Schluss des Erlasses
-1986 d 226 | f 233
-2)
+<sup>1</sup> Wer in einer anderen Gemeinde Aufenthalt begründen will, meldet dies persönlich oder schriftlich der Niederlassungsgemeinde.
 
-122.161
-d*
+<sup>2</sup> Die Niederlassungsgemeinde übermittelt der Aufenthaltsgemeinde die Personenstandsdaten und die Gültigkeitsdauer des Aufenthalts via eine Schnittstellensoftware, welche die Anforderungen gemäss Artikel 36 der Verordnung vom 20. Januar 2021 über die Gemeinderegistersysteme-Plattform (GERES V)[^2] erfüllt.
 
-e
+###### Art. 2 Registerführung
 
-2
+<sup>1</sup> In das Einwohnerregister sind einzutragen: \*
 
-von Personen, die unter umfassender Beistandschaft stehen, sowie von
-Minderjährigen, die unter Vormundschaft stehen, Daten und Gründe der
-Massnahme und ihrer allfälligen Aufhebung, die zuständige Kindes- und
-Erwachsenenschutzbehörde, Name und Adresse der Beiständin oder des
-Beistandes bzw. der Vormundin oder des Vormunds,
-beim Wegzug das Datum der Abmeldung und der Schriftenherausgabe
-sowie der neue Wohnort.2)
+- a \* die Angaben gemäss Artikel 6 des Bundesgesetzes vom 23. Juni 2006 über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG[^3]),
+- b \* die Korrespondenzsprache,
+- c \*…
+- d \* von Personen, die unter umfassender Beistandschaft stehen, sowie von Minderjährigen, die unter Vormundschaft stehen, Daten und Gründe der Massnahme und ihrer allfälligen Aufhebung, die zuständige Kindes- und Erwachsenenschutzbehörde, Name und Adresse der Beiständin oder des Beistandes bzw. der Vormundin oder des Vormunds,
+- e \* beim Wegzug das Datum der Abmeldung sowie die neue Wohnadresse und
+- f \* beim Zuzug das Datum der Anmeldung.
 
-Art. 2a *
+<sup>2</sup> Die Gemeinde kann zusätzlich die E-Mail-Adresse sowie die Telefon- und Mobiltelefonnummer erheben. \*
 
-…
+###### Art. 2a \*…
 
-Art. 3
-Amtliche Meldungen
-1
-Die Gemeinde teilt ihr gemeldete Adressen, die nicht im Gebäude- und Wohnungsregister eingetragen sind, dem Amt für Geoinformation der Direktion für
-Inneres und Justiz mit. *
-2
+###### Art. 3 Amtliche Meldungen
 
-Sobald die Gemeinde Kenntnis von einem Todesfall erhält, erstattet sie dem
-Siegelungsorgan unverzüglich davon Meldung und überlässt ihm eine Kopie
-der amtlichen Todesmitteilung des Zivilstandsamts, das den Todesfall beurkundet hat. *
-3
+<sup>1</sup> Die Gemeinde übermittelt die Daten der bei ihr zur Niederlassung oder Aufenthalt angemeldeten Personen gemäss den Bestimmungen der Gesetzgebung über die Registerharmonisierung des Bundes an die zuständige Bundesstelle. \*
 
-Das Gericht meldet den Einwohnerkontrollen gerichtlich angeordnete Schriftensperrungen. *
-Art. 3a *
+<sup>1a</sup> Die Gemeinde teilt ihr gemeldete Adressen, die nicht im Gebäude- und Wohnungsregister eingetragen sind, dem Amt für Geoinformation der Direktion für Inneres und Justiz mit. \*
 
-…
+<sup>2</sup> Sobald die Gemeinde Kenntnis von einem Todesfall erhält, erstattet sie dem Siegelungsorgan unverzüglich davon Meldung und überlässt ihm eine Kopie der amtlichen Todesmitteilung des Zivilstandsamts, das den Todesfall beurkundet hat. \*
 
-Art. 4 *
-Formulare
-1
-Die Gemeinden können die Formulare für die Ausweise nach eigenem Ermessen gestalten oder amtliche Formulare von der Staatskanzlei beziehen.
-Art. 5 *
-Erfassung der Personalien
-1
-Jede im Kanton Bern wohnhafte Person, welche das Schweizer Bürgerrecht
-besitzt, hat spätestens nach Erreichung des 18. Altersjahres beziehungsweise
-wenn sie Wohnsitz begründet oder eingebürgert wird, bei der Wohngemeinde
-einen Heimatschein zu hinterlegen. Dieser ist für die Erfassung der Personendaten verbindlich.
-2
+<sup>3</sup> Das Gericht meldet den Einwohnerkontrollen gerichtlich angeordnete Schriftensperrungen. \*
 
-Kinder, die im gemeinsamen Haushalt ihrer miteinander verheirateten Eltern
-leben, können gestützt auf den Familienausweis oder das Familienbüchlein der
-Eltern erfasst werden, solange sie minderjährig sind.
+###### Art. 3a–4 \*…
 
-2)
+###### Art. 5 \* Erfassung der Personenstandsdaten \*
 
-Die Buchstaben c bis e entsprechen den bisherigen Buchstaben b bis d
+<sup>1</sup> Jede im Kanton wohnhafte Person, die das Schweizer Bürgerrecht besitzt, ist im Einwohnerregister zu führen. \*
 
-3
+<sup>2</sup> Für die Erfassung der Personenstandsdaten sind die im eidgenössischen Personenstandsregister geführten Daten massgebend. \*
 
-122.161
+<sup>3–4</sup> … \*
 
-3
+###### Art. 5a–5b \*…
 
-Kinder, deren Eltern nicht miteinander verheiratet sind oder die nicht im
-gemeinsamen Haushalt ihrer Eltern leben, hinterlegen einen Heimatschein.
-4
+###### Art. 6 Personen in Ausbildung
 
-Die Identität einer Person, die ihren Heimatschein vorweist, ist von Amtes wegen zu überprüfen. Die missbräuchliche Verwendung eines Heimatscheins ist
-wegen Falschbeurkundung strafbar.1)
-Art. 5a *
-Änderungen im Stand, Namen und Bürgerrecht
-1
-Tritt eine Änderung im Stand, Namen oder Bürgerrecht ein, haben sowohl
-volljährige als auch minderjährige Personen einen neuen Heimatschein zu hinterlegen.
-2
+<sup>1</sup> Personen in Ausbildung, die sich ausserhalb des Orts ihrer Niederlassung aufhalten, melden sich ungeachtet ihres Alters zum Aufenthalt an. \*
 
-Der ungültig gewordene Heimatschein ist von der Dienststelle, bei der er hinterlegt ist, zu vernichten.
-Art. 5b *
-Tod oder Wegzug
-1
-Der Heimatschein einer verstorbenen Person ist zu vernichten oder wenn nötig unbrauchbar zu machen. Er kann auf Wunsch einer Drittperson ausgehändigt werden.
-2
+###### Art. 7 \* Personen unter umfassender Beistandschaft
 
-Bei Wegzug in eine andere Gemeinde ist der Heimatschein der betroffenen
-Person herauszugeben.2) *
-3
+<sup>1</sup> Die gesetzliche Vertretung meldet Personen, die unter umfassender Beistandschaft stehen, am neuen Wohnort zum Aufenthalt an, bis die umfassende Beistandschaft übertragen ist. \*
 
-Bei Wegzug ins Ausland ist der Heimatschein der betroffenen Person zur Aufbewahrung herauszugeben. Er kann für die Anmeldung bei einer schweizerischen konsularischen oder diplomatischen Vertretung im Ausland verwendet
-werden. *
-4
+###### Art. 8 Insassinnen und Insassen von Heimen und Anstalten \*
 
-Verlässt eine Person die Gemeinde ohne Abmeldung mit unbekanntem Ziel,
-darf der Heimatschein zehn Jahre nach der Abreise vernichtet werden. Die
-Herausgabe oder Vernichtung des Heimatscheins ist im Einwohnerregister anzumerken. *
-Art. 6
-Personen in Ausbildung
-1
-Schüler, Kursbesucher, Volontäre, Lehrlinge, Studenten, die sich ausserhalb
-des Ortes ihrer Niederlassung aufhalten, melden sich ungeachtet ihres Alters
-mit einem Heimatausweis an.
-1)
+<sup>1</sup> Kranke, Erholungsbedürftige und Gebrechliche, die sich in Sanatorien, Kliniken oder ähnlichen Anstalten oder Heimen aufhalten, sind ungeachtet der Dauer ihres Aufenthalts gemäss Artikel 2 NAG von der Anmeldepflicht befreit. \*
 
-2)
+<sup>2</sup> Wer beabsichtigt, die Anstalt oder das Heim, wohin er sich begibt, zu seinem Lebensmittelpunkt zu machen, meldet sich dort zur Niederlassung an. \*
 
-Die Anwendung dieses Absatzes wird bezüglich der Identifikationsanforderungen gemäss Artikel
-5 eUmzug VV (BAG 18-099) für die gemäss Artikel 4 eUmzug VV an den jeweiligen Versuchsphasen beteiligten Gemeinden ausgesetzt.
-Die Anwendung dieses Absatzes wird gemäss Artikel 5 eUmzug VV (BAG 18-099) für die gemäss Artikel 4 eUmzug VV an den jeweiligen Versuchsphasen beteiligten Gemeinden ausge setzt.
+###### Art. 9 Wochenaufenthalterinnen und Wochenaufenthalter \*
 
-122.161
+<sup>1</sup> Wer in einer andern Gemeinde als seinem Wohnort erwerbstätig ist, jedoch zur Verbringung der arbeitsfreien Tage regelmässig in die Gemeinde zurückkehrt, in der sich der Mittelpunkt seiner Lebensbeziehungen befindet, meldet sich am Ort, wo er sich während der Woche aufhält, zum Aufenthalt an. \*
 
-4
+###### Art. 10 Mehrfache Niederlassung
 
-Art. 7 *
-Personen unter umfassender Beistandschaft
-1
-Personen, die unter umfassender Beistandschaft stehen, deponieren am neuen Wohnort einen Heimatausweis, bis die umfassende Beistandschaft übertragen ist.
-Art. 8
-Insassen von Heimen und Anstalten
-1
-Kranke, Erholungsbedürftige und Gebrechliche, die sich in Sanatorien, Kliniken oder ähnlichen Anstalten oder Heimen aufhalten, sind ungeachtet der Dauer ihres Aufenthaltes gemäss Artikel 2 GNA1) von der Anmeldepflicht befreit.
-2
+<sup>1</sup> Ist eine Person an mehreren Orten gleichzeitig niedergelassen, hat sie den polizeilichen Wohnsitz in der Gemeinde, in der sie zuerst angemeldet worden ist. \*
 
-Wer beabsichtigt, das Heim oder die Anstalt, wohin er sich begibt, zu seinem
-Lebensmittelpunkt zu machen, legt dort den Heimatschein ein.
-Art. 9
-Wochenaufenthalter
-1
-Wer in einer andern Gemeinde als seinem Wohnort erwerbstätig ist, jedoch
-zur Verbringung der arbeitsfreien Tage regelmässig in die Gemeinde zurückkehrt, in der sich der Mittelpunkt seiner Lebensbeziehungen befindet, legt am
-Ort, wo er sich während der Woche aufhält, einen Heimatausweis ein.
-Art. 10
-Mehrfache Niederlassung
-1
-Wer an mehreren Orten gleichzeitig niedergelassen ist, belässt den Heimatschein in der Gemeinde, wo er schon hinterlegt ist.
-2
+<sup>2</sup> In den übrigen Gemeinden wird sie als Aufenthalterin oder Aufenthalter im Einwohnerregister geführt. \*
 
-In den übrigen Gemeinden legt er einen Heimatausweis ein.
+###### Art. 11 Verhältnis zu andern Wohnsitzen
 
-Art. 11
-Verhältnis zu andern Wohnsitzen
-1
-Der zivilrechtliche, der Stimmrechts-, Steuer-und Unterstützungswohnsitz bestimmen sich grundsätzlich unabhängig von der Art der polizeilichen Anmeldung.
-Art. 12
-Gebühren
-1
-Die Gemeinden erheben für die im Zusammenhang mit Niederlassung und
-Aufenthalt vorzunehmenden Verrichtungen folgende Gebühren: *
-a
-b
-c
-d
-e
-1)
+<sup>1</sup> Der zivilrechtliche, der Stimmrechts-, Steuer-und Unterstützungswohnsitz bestimmen sich grundsätzlich unabhängig von der Art der polizeilichen Anmeldung.
 
-Niederlassungsausweis: CHF 20.–
-Erneuerung des Niederlassungsausweises bei Zivilstands- oder Bürgerrechtsänderungen und Ersatz des Ausweises bei Verlust: 20.–
-Aufenthaltsausweis: 20.–
-Verlängerung des Aufenthaltsausweises: 10.–
-Heimatausweis: 20.–
-BSG 122.11
+###### Art. 12 Gebühren
 
-5
+<sup>1</sup> Die Gemeinden erheben für die im Zusammenhang mit Niederlassung und Aufenthalt vorzunehmenden Verrichtungen folgende Gebühren: \*
 
-122.161
+- a \* An- oder Ummeldung zur Niederlassung: CHF 20 pro volljährige Person,
+- b \*…
+- c \* An- oder Ummeldung zum Aufenthalt: CHF 20 pro Person,
+- d \* Verlängerung des Aufenthalts durch die Niederlassungs- und Aufenthaltsgemeinde: CHF 10 pro Person und Gemeinde,
+- e \* Übermittlung der Personenstandsdaten und der Gültigkeitsdauer von der Niederlassungs- zur Aufenthaltsgemeinde: CHF 20 pro Person,
+- f \*…
+- g \* Einladung zur Regelung des Anwesenheitsverhältnisses und Aufforderung zur Verlängerung des Aufenthalts: CHF 10 pro volljährige Person,
+- h \* Wohnsitzbestätigung und andere Bescheinigungen: CHF 20 pro volljährige Person.
 
-f
+<sup>2</sup> Porti werden besonders berechnet.
 
-Verlängerung des Heimatausweises oder Änderung auf eine andere
-Gemeinde: 10.–
-g
-Einladung zur Regelung des Anwesenheitsverhältnisses, Aufforderung zur
-Abgabe oder Erneuerung der Schriften, Versand der Schriften: 10.–
-h
-Wohnsitz- und andere Bescheinigungen: 20.–
-2
-Porti werden besonders berechnet.
-3
+<sup>3</sup> Minderbemittelten können die Gebühren ermässigt oder erlassen werden.
 
-Minderbemittelten können die Gebühren ermässigt oder erlassen werden.
+###### Art. 13 Inkrafttreten, Übergangsbestimmungen
 
-Art. 13
-Inkrafttreten, Übergangsbestimmungen
-1
-Diese Verordnung tritt auf den 1. Juli 1986 in Kraft.
-2
+<sup>1</sup> Diese Verordnung tritt auf den 1. Juli 1986 in Kraft.
 
-Die Verordnung vom 21. Dezember 1977 über Niederlassung und Aufenthalt
-der Schweizer Bürger (Gebührentarif) wird aufgehoben.
-3
+<sup>2</sup> Die Verordnung vom 21. Dezember 1977 über Niederlassung und Aufenthalt der Schweizer Bürger (Gebührentarif) wird aufgehoben.
 
-Die bisherigen Niederlassungs- und Aufenthaltsbewilligungen oder -scheine
-sind als Niederlassungs- und Aufenthaltsausweise weiterhin gültig.
+<sup>3</sup> Die bisherigen Niederlassungs- und Aufenthaltsbewilligungen oder -scheine sind als Niederlassungs- und Aufenthaltsausweise weiterhin gültig.
 
-Bern, 18. Juni 1986
+# T1 Übergangsbestimmungen der Änderung vom 06.12.2023 \*
 
-Im Namen des Regierungsrates
-Der Präsident: Bärtschi
-Der Staatsschreiber: Nuspliger
+###### Art. T1-1 \* Personenerkennung bei der digitalen Umzugsmeldung
 
-122.161
+<sup>1</sup> Für die Personenerkennung bei der digitalen Umzugsmeldung sind bis zum Inkrafttreten der Bundesregelung gemäss Artikel 15 Absatz 2 des Gesetzes vom 7. März 2022 über die digitale Verwaltung (DVG)[^4] folgende Personenstandsdaten anzugeben:
 
-6
+- a Geschlecht,
+- b amtliche/r Name/n,
+- c Vorname/n
+- d Geburtsdatum,
+- e Gemeinde, Hauptwohnsitz und
+- f Versichertennummer gemäss Artikel 50c des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG)[^5].
+
+###### Art. T1-2 \* Hinterlegte Heimatscheine
+
+<sup>1</sup> Die Gemeinde gibt nach bisherigem Recht bei ihr hinterlegte Heimatscheine der wegziehenden Person zurück.
+
+<sup>2</sup> Sie vernichtet nach bisherigem Recht bei ihr hinterlegte Heimatscheine, wenn die Person
+
+- a eine Änderung im Stand, Namen oder Bürgerrecht erfährt,
+- b stirbt.
+
+<sup>3</sup> Sie vermerkt im Einwohnerregister die Herausgabe oder Vernichtung des Heimatscheins.
+
+###### Art. T1-3 \* Datenübermittlung an die Aufenthaltsgemeinde
+
+<sup>1</sup> Verfügen Gemeinden über keine EWK-Software, die für die Datenübermittlung an die Aufenthaltsgemeinde geeignet ist, können sie bis zur Einführung der digitalen Umzugsmeldung die Daten der Aufenthaltsgemeinde auf andere Art melden.
+
+Bern, 18. Juni 1986 Im Namen des Regierungsrates Der Präsident: Bärtschi Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-18.06.1986
-27.10.2004
-27.10.2004
-27.10.2004
-27.10.2004
-12.03.2008
-12.03.2008
-12.03.2008
-12.03.2008
-12.03.2008
-12.03.2008
-12.03.2008
-12.03.2008
-01.07.2009
-01.07.2009
-24.10.2012
-24.10.2012
-16.10.2013
-09.12.2015
-24.02.2021
-24.02.2021
 
-Inkrafttreten
-01.07.1986
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.10.2009
-01.10.2009
-01.01.2013
-01.01.2013
-01.01.2014
-01.02.2016
-01.04.2021
-01.04.2021
-
-Element
-Erlass
-Art. 3 Abs. 2
-Art. 5
-Art. 5a
-Art. 5b
-Art. 2 Abs. 1, a
-Art. 2a
-Art. 3 Abs. 1
-Art. 3a
-Art. 4
-Art. 5b Abs. 2
-Art. 5b Abs. 3
-Art. 5b Abs. 4
-Art. 2 Abs. 1, b
-Art. 3 Abs. 1
-Art. 2 Abs. 1, d
-Art. 7
-Art. 12 Abs. 1
-Art. 2 Abs. 1, b
-Art. 3 Abs. 1
-Art. 3 Abs. 3
-
-Änderung
-Erstfassung
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-1986 d 226 | f 233
-04-90
-04-90
-04-90
-04-90
-08-40
-08-40
-08-40
-08-40
-08-40
-08-40
-08-40
-08-40
-09-81
-09-81
-12-97
-12-97
-13-81
-16-001
-21-020
-21-020
-
-7
-
-122.161
+| Beschluss |  | Inkrafttreten |  | Element |  | Änderung |  | BAG-Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 18.06.1986 |  | 01.07.1986 |  | Erlass |  | Erstfassung |  | 1986 d 226 \| f 233 |  |
+| 27.10.2004 |  | 01.01.2005 |  | Art. 3 Abs. 2 |  | geändert |  | 04-90 |  |
+| 27.10.2004 |  | 01.01.2005 |  | Art. 5 |  | geändert |  | 04-90 |  |
+| 27.10.2004 |  | 01.01.2005 |  | Art. 5a |  | eingefügt |  | 04-90 |  |
+| 27.10.2004 |  | 01.01.2005 |  | Art. 5b |  | eingefügt |  | 04-90 |  |
+| 12.03.2008 |  | 01.06.2008 |  | Art. 2 Abs. 1, a |  | geändert |  | 08-40 |  |
+| 12.03.2008 |  | 01.06.2008 |  | Art. 2a |  | aufgehoben |  | 08-40 |  |
+| 12.03.2008 |  | 01.06.2008 |  | Art. 3 Abs. 1 |  | geändert |  | 08-40 |  |
+| 12.03.2008 |  | 01.06.2008 |  | Art. 3a |  | aufgehoben |  | 08-40 |  |
+| 12.03.2008 |  | 01.06.2008 |  | Art. 4 |  | geändert |  | 08-40 |  |
+| 12.03.2008 |  | 01.06.2008 |  | Art. 5b Abs. 2 |  | geändert |  | 08-40 |  |
+| 12.03.2008 |  | 01.06.2008 |  | Art. 5b Abs. 3 |  | geändert |  | 08-40 |  |
+| 12.03.2008 |  | 01.06.2008 |  | Art. 5b Abs. 4 |  | geändert |  | 08-40 |  |
+| 01.07.2009 |  | 01.10.2009 |  | Art. 2 Abs. 1, b |  | geändert |  | 09-81 |  |
+| 01.07.2009 |  | 01.10.2009 |  | Art. 3 Abs. 1 |  | geändert |  | 09-81 |  |
+| 24.10.2012 |  | 01.01.2013 |  | Art. 2 Abs. 1, d |  | geändert |  | 12-97 |  |
+| 24.10.2012 |  | 01.01.2013 |  | Art. 7 |  | geändert |  | 12-97 |  |
+| 16.10.2013 |  | 01.01.2014 |  | Art. 12 Abs. 1 |  | geändert |  | 13-81 |  |
+| 09.12.2015 |  | 01.02.2016 |  | Art. 2 Abs. 1, b |  | geändert |  | 16-001 |  |
+| 24.02.2021 |  | 01.04.2021 |  | Art. 3 Abs. 1 |  | geändert |  | 21-020 |  |
+| 24.02.2021 |  | 01.04.2021 |  | Art. 3 Abs. 3 |  | geändert |  | 21-020 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Erlasstitel |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Ingress |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 1 |  | Titel geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 1 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 1 Abs. 2 |  | aufgehoben |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 1a |  | eingefügt |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 2 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 2 Abs. 1, b |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 2 Abs. 1, c |  | aufgehoben |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 2 Abs. 1, e |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 2 Abs. 1, f |  | eingefügt |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 2 Abs. 2 |  | eingefügt |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 3 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 3 Abs. 1a |  | eingefügt |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 4 |  | aufgehoben |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 5 |  | Titel geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 5 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 5 Abs. 2 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 5 Abs. 3 |  | aufgehoben |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 5 Abs. 4 |  | aufgehoben |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 5a |  | aufgehoben |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 5b |  | aufgehoben |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 6 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 7 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 8 |  | Titel geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 8 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 8 Abs. 2 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 9 |  | Titel geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 9 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 10 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 10 Abs. 2 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 12 Abs. 1, a |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 12 Abs. 1, b |  | aufgehoben |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 12 Abs. 1, c |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 12 Abs. 1, d |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 12 Abs. 1, e |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 12 Abs. 1, f |  | aufgehoben |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 12 Abs. 1, g |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 12 Abs. 1, h |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Titel T1 |  | eingefügt |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. T1-1 |  | eingefügt |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. T1-2 |  | eingefügt |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. T1-3 |  | eingefügt |  | 24-009 |  |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 2 Abs. 1, a
-Art. 2 Abs. 1, b
-Art. 2 Abs. 1, b
-Art. 2 Abs. 1, d
-Art. 2a
-Art. 3 Abs. 1
-Art. 3 Abs. 1
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-Art. 3 Abs. 3
-Art. 3a
-Art. 4
-Art. 5
-Art. 5a
-Art. 5b
-Art. 5b Abs. 2
-Art. 5b Abs. 3
-Art. 5b Abs. 4
-Art. 7
-Art. 12 Abs. 1
 
-Beschluss
-18.06.1986
-12.03.2008
-01.07.2009
-09.12.2015
-24.10.2012
-12.03.2008
-12.03.2008
-01.07.2009
-24.02.2021
-27.10.2004
-24.02.2021
-12.03.2008
-12.03.2008
-27.10.2004
-27.10.2004
-27.10.2004
-12.03.2008
-12.03.2008
-12.03.2008
-24.10.2012
-16.10.2013
+| Element |  | Beschluss |  | Inkrafttreten |  | Änderung |  | BAG-Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Erlass |  | 18.06.1986 |  | 01.07.1986 |  | Erstfassung |  | 1986 d 226 \| f 233 |  |
+| Erlasstitel |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Ingress |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 1 |  | 06.12.2023 |  | 01.02.2024 |  | Titel geändert |  | 24-009 |  |
+| Art. 1 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 1 Abs. 2 |  | 06.12.2023 |  | 01.02.2024 |  | aufgehoben |  | 24-009 |  |
+| Art. 1a |  | 06.12.2023 |  | 01.02.2024 |  | eingefügt |  | 24-009 |  |
+| Art. 2 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 2 Abs. 1, a |  | 12.03.2008 |  | 01.06.2008 |  | geändert |  | 08-40 |  |
+| Art. 2 Abs. 1, b |  | 01.07.2009 |  | 01.10.2009 |  | geändert |  | 09-81 |  |
+| Art. 2 Abs. 1, b |  | 09.12.2015 |  | 01.02.2016 |  | geändert |  | 16-001 |  |
+| Art. 2 Abs. 1, b |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 2 Abs. 1, c |  | 06.12.2023 |  | 01.02.2024 |  | aufgehoben |  | 24-009 |  |
+| Art. 2 Abs. 1, d |  | 24.10.2012 |  | 01.01.2013 |  | geändert |  | 12-97 |  |
+| Art. 2 Abs. 1, e |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 2 Abs. 1, f |  | 06.12.2023 |  | 01.02.2024 |  | eingefügt |  | 24-009 |  |
+| Art. 2 Abs. 2 |  | 06.12.2023 |  | 01.02.2024 |  | eingefügt |  | 24-009 |  |
+| Art. 2a |  | 12.03.2008 |  | 01.06.2008 |  | aufgehoben |  | 08-40 |  |
+| Art. 3 Abs. 1 |  | 12.03.2008 |  | 01.06.2008 |  | geändert |  | 08-40 |  |
+| Art. 3 Abs. 1 |  | 01.07.2009 |  | 01.10.2009 |  | geändert |  | 09-81 |  |
+| Art. 3 Abs. 1 |  | 24.02.2021 |  | 01.04.2021 |  | geändert |  | 21-020 |  |
+| Art. 3 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 3 Abs. 1a |  | 06.12.2023 |  | 01.02.2024 |  | eingefügt |  | 24-009 |  |
+| Art. 3 Abs. 2 |  | 27.10.2004 |  | 01.01.2005 |  | geändert |  | 04-90 |  |
+| Art. 3 Abs. 3 |  | 24.02.2021 |  | 01.04.2021 |  | geändert |  | 21-020 |  |
+| Art. 3a |  | 12.03.2008 |  | 01.06.2008 |  | aufgehoben |  | 08-40 |  |
+| Art. 4 |  | 12.03.2008 |  | 01.06.2008 |  | geändert |  | 08-40 |  |
+| Art. 4 |  | 06.12.2023 |  | 01.02.2024 |  | aufgehoben |  | 24-009 |  |
+| Art. 5 |  | 27.10.2004 |  | 01.01.2005 |  | geändert |  | 04-90 |  |
+| Art. 5 |  | 06.12.2023 |  | 01.02.2024 |  | Titel geändert |  | 24-009 |  |
+| Art. 5 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 5 Abs. 2 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 5 Abs. 3 |  | 06.12.2023 |  | 01.02.2024 |  | aufgehoben |  | 24-009 |  |
+| Art. 5 Abs. 4 |  | 06.12.2023 |  | 01.02.2024 |  | aufgehoben |  | 24-009 |  |
+| Art. 5a |  | 27.10.2004 |  | 01.01.2005 |  | eingefügt |  | 04-90 |  |
+| Art. 5a |  | 06.12.2023 |  | 01.02.2024 |  | aufgehoben |  | 24-009 |  |
+| Art. 5b |  | 27.10.2004 |  | 01.01.2005 |  | eingefügt |  | 04-90 |  |
+| Art. 5b |  | 06.12.2023 |  | 01.02.2024 |  | aufgehoben |  | 24-009 |  |
+| Art. 5b Abs. 2 |  | 12.03.2008 |  | 01.06.2008 |  | geändert |  | 08-40 |  |
+| Art. 5b Abs. 3 |  | 12.03.2008 |  | 01.06.2008 |  | geändert |  | 08-40 |  |
+| Art. 5b Abs. 4 |  | 12.03.2008 |  | 01.06.2008 |  | geändert |  | 08-40 |  |
+| Art. 6 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 7 |  | 24.10.2012 |  | 01.01.2013 |  | geändert |  | 12-97 |  |
+| Art. 7 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 8 |  | 06.12.2023 |  | 01.02.2024 |  | Titel geändert |  | 24-009 |  |
+| Art. 8 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 8 Abs. 2 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 9 |  | 06.12.2023 |  | 01.02.2024 |  | Titel geändert |  | 24-009 |  |
+| Art. 9 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 10 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 10 Abs. 2 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 12 Abs. 1 |  | 16.10.2013 |  | 01.01.2014 |  | geändert |  | 13-81 |  |
+| Art. 12 Abs. 1, a |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 12 Abs. 1, b |  | 06.12.2023 |  | 01.02.2024 |  | aufgehoben |  | 24-009 |  |
+| Art. 12 Abs. 1, c |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 12 Abs. 1, d |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 12 Abs. 1, e |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 12 Abs. 1, f |  | 06.12.2023 |  | 01.02.2024 |  | aufgehoben |  | 24-009 |  |
+| Art. 12 Abs. 1, g |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 12 Abs. 1, h |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Titel T1 |  | 06.12.2023 |  | 01.02.2024 |  | eingefügt |  | 24-009 |  |
+| Art. T1-1 |  | 06.12.2023 |  | 01.02.2024 |  | eingefügt |  | 24-009 |  |
+| Art. T1-2 |  | 06.12.2023 |  | 01.02.2024 |  | eingefügt |  | 24-009 |  |
+| Art. T1-3 |  | 06.12.2023 |  | 01.02.2024 |  | eingefügt |  | 24-009 |  |
 
-Inkrafttreten
-01.07.1986
-01.06.2008
-01.10.2009
-01.02.2016
-01.01.2013
-01.06.2008
-01.06.2008
-01.10.2009
-01.04.2021
-01.01.2005
-01.04.2021
-01.06.2008
-01.06.2008
-01.01.2005
-01.01.2005
-01.01.2005
-01.06.2008
-01.06.2008
-01.06.2008
-01.01.2013
-01.01.2014
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-1986 d 226 | f 233
-08-40
-09-81
-16-001
-12-97
-08-40
-08-40
-09-81
-21-020
-04-90
-21-020
-08-40
-08-40
-04-90
-04-90
-04-90
-08-40
-08-40
-08-40
-12-97
-13-81
+[^1]: BSG 122.11
+[^2]: BSG 152.051
+[^3]: SR 431.02
+[^4]: BSG 109.1
+[^5]: SR 831.10

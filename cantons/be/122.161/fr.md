@@ -1,507 +1,296 @@
 ---
 jurisdiction: "BE"
 number: "122.161"
-title: "Verordnung über Niederlassung und Aufenthalt der Schweizer"
+title: "Verordnung über Niederlassung und Aufenthalt der Schweizerinnen und Schweizer"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200869/fr"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/253349/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23044"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance sur l'établissement et le séjour des Suissesses et des Suisses \* (OES)
 
-122.161
-
-Ordonnance
-sur l'établissement et le séjour des Suisses (OES)
-du 18.06.1986 (état au 01.04.2021)
+du 18.06.1986 (état au 01.02.2024)
 
 Le Conseil-exécutif du canton de Berne,
-en application de l'article 17 de la loi du 12 septembre 1985 sur l'établissement
-et le séjour des Suisses (LES)1) , sur proposition de la Direction des affaires
-communales,
+
+vu l'article 17 de la loi du 12 septembre 1985 sur l'établissement et le séjour des Suissesses et des Suisses (LES)[^1], sur proposition de la Direction de l'intérieur et de la justice, \*
+
 arrête:
-Art. 1
-Certificat d'origine
-1
-Le certificat d'origine est délivré par le contrôle des habitants de la commune
-où l'acte d'origine est déposé, en vue d'un séjour limité dans un lieu déterminé.
-2
 
-Il comporte les éléments complets de l'état civil. En le remettant, la commune
-atteste que l'acte d'origine est déposé chez elle.
-Art. 2
-Tenue du registre
-1
-Doivent être inscrits dans le registre des habitants:
-a*
-b*
+###### Art. 1 Plateforme de transmission \*
 
-c
+<sup>1</sup> La plateforme de transmission au sens de l’article 1, alinéa 1a, lettre a LES est l’application eumzug.swiss. \*
 
-1)
+<sup>2</sup> … \*
 
-les données indiquées à l’article 6 de la loi fédérale du 23 juin 2006 sur
-l’harmonisation des registres des habitants et d’autres registres officiels
-de personnes (loi sur l’harmonisation de registres, LHR)2);
-les numéros administratif et physique de logement conformément aux articles 14a et 15 de l'ordonnance du 12 mars 2008 sur l'harmonisation des
-registres officiels (OReg)3), la langue de correspondance, la date de l’annonce, la nature des pièces d’identité déposées et de l’attestation délivrée;
-les éléments de l'état civil des enfants mineurs dont les parents sont mariés ensemble, selon le certificat de famille ou le livret de famille des parents;4)
+###### Art. 1a \* Transmission des données de l'état civil en cas de séjour
 
-RSB 122.11
-RS 431.02
-3)
-RSB 152.051
-4)
-Ancienne lettre b
-* Tableaux des modifications à la fin du document
-1986 d 226 | f 233
-2)
+<sup>1</sup> Quiconque entend se constituer un lieu de séjour dans une autre commune l'annonce personnellement ou par écrit à sa commune d'établissement.
 
-122.161
-d*
+<sup>2</sup> La commune d'établissement transmet les données de l’état civil et communique la durée de validité du séjour à la commune concernée au moyen d'un logiciel d'interface répondant aux exigences énoncées à l'article 36 de l'ordonnance du 20 janvier 2021 sur la plate-forme des systèmes des registres communaux (O GERES)[^2].
 
-e
+###### Art. 2 Tenue du registre
 
-2
+<sup>1</sup> Doivent être inscrits dans le registre des habitantes et des habitants \*
 
-s’il s’agit de personnes sous curatelle de portée générale ou de mineurs
-sous tutelle, la date et les motifs de la mesure et de sa mainlevée éventuelle, l’autorité de protection de l’enfant et de l’adulte compétente, ainsi
-que le nom et l’adresse de la personne gérant la curatelle ou la tutelle;
-lors du départ, la date de l'annonce du départ et de la restitution des
-pièces, le nouveau domicile.2)
+- a \* les données indiquées à l’article 6 de la loi fédérale du 23 juin 2006 sur l’harmonisation des registres des habitants et d’autres registres officiels de personnes (loi sur l’harmonisation de registres, LHR)[^3];
+- b \* la langue de correspondance;
+- c \*…
+- d \* s’il s’agit de personnes sous curatelle de portée générale ou de mineurs sous tutelle, la date et les motifs de la mesure et de sa mainlevée éventuelle, l’autorité de protection de l’enfant et de l’adulte compétente, ainsi que le nom et l’adresse de la personne gérant la curatelle ou la tutelle;
+- e \* lors du départ, la date de l'annonce de celui-ci ainsi que la nouvelle adresse de domicile et
+- f \* lors de l'arrivée, la date de l'annonce de celle-ci.
 
-Art. 2a *
+<sup>2</sup> La commune peut en outre enregistrer l'adresse électronique ainsi que les numéros de téléphone (fixe et portable). \*
 
-…
+###### Art. 2a \*…
 
-Art. 3
-Communications d'office
-1
-La commune communique à l’Office de l’information géographique de la Direction de l'intérieur et de la justice les adresses qui lui ont été annoncées et
-qui ne se trouvent pas dans le registre des bâtiments et des logements. *
-2
+###### Art. 3 Communications d'office
 
-Dès qu'elle a connaissance d'un cas de décès, la commune en donne communication immédiate à l'organe responsable des scellés et lui transmet une
-copie de l'avis de décès de l'office de l'état civil qui a enregistré l'événement. *
-3
+<sup>1</sup> La commune communique au service fédéral compétent les données des personnes annoncées comme établies ou séjournant sur son territoire conformément aux dispositions de la législation fédérale sur l'harmonisation des registres. \*
 
-Le tribunal communique au contrôle des habitants les interdictions de disposer des pièces d'identité ordonnées par le juge. *
-Art. 3a *
+<sup>1a</sup> La commune communique à l’Office de l’information géographique de la Direction de l'intérieur et de la justice les adresses qui lui ont été annoncées et qui ne se trouvent pas dans le registre des bâtiments et des logements. \*
 
-…
+<sup>2</sup> Dès qu'elle a connaissance d'un cas de décès, la commune en donne communication immédiate à l'organe responsable des scellés et lui transmet une copie de l'avis de décès de l'office de l'état civil qui a enregistré l'événement. \*
 
-Art. 4 *
-Formules
-1
-Les communes peuvent adopter, pour les formules des attestations, la présentation de leur choix ou se procurer les formules officielles auprès de la
-Chancellerie d’Etat.
-Art. 5 *
-Saisie des données personnelles
-1
-Toute personne domiciliée dans le canton de Berne et possédant la citoyenneté suisse doit déposer un acte d'origine auprès de sa commune de domicile,
-au plus tard à 18 ans ou au moment où elle élit domicile ou encore au moment
-où elle est naturalisée. Cet acte a force obligatoire pour la saisie des données
-personnelles.
-2
+<sup>3</sup> Le tribunal communique au contrôle des habitants les interdictions de disposer des pièces d'identité ordonnées par le juge. \*
 
-Les enfants qui vivent dans le ménage commun de leurs parents mariés ensemble peuvent être saisis sur la base du certificat de famille ou du livret de fa mille, tant qu'ils sont mineurs.
-3
+###### Art. 3a–4 \*…
 
-Les enfants dont les parents ne sont pas mariés ensemble ou qui ne vivent
-pas dans le ménage commun des parents doivent déposer un acte d'origine.
-2)
+###### Art. 5 \* Saisie des données de l'état civil \*
 
-Ancienne lettre d
+<sup>1</sup> Toute personne domiciliée dans le canton et possédant la citoyenneté suisse doit figurer au registre des habitantes et des habitants. \*
 
-3
+<sup>2</sup> Les données inscrites dans le registre fédéral de l'état civil déterminent la saisie des données en la matière. \*
 
-122.161
+<sup>3–4</sup> … \*
 
-4
+###### Art. 5a–5b \*…
 
-L'identité d'une personne qui dépose son acte d'origine doit être vérifiée d'office. L'utilisation abusive d'un acte d'origine est punissable pour obtention frauduleuse d’une constatation fausse.1)
-Art. 5a *
-Modification de l'état civil, du nom et du droit de cité
-1
-En cas de modification de l'état civil, du nom ou du droit de cité, les personnes mineures et majeures doivent déposer un nouvel acte d'origine.
-2
+###### Art. 6 Personnes suivant une formation
 
-L'ancien acte d'origine doit être détruit par l'organe auprès duquel il est déposé.
-Art. 5b *
-Décès ou départ
-1
-L'acte d'origine d'une personne décédée doit être détruit ou, au besoin, rendu
-inutilisable. Sur demande, il peut être remis à un tiers.
-2
+<sup>1</sup> Les personnes suivant une formation qui séjournent dans un lieu autre que celui où elles sont établies annoncent leur séjour quel que soit leur âge. \*
 
-En cas de départ pour une autre commune, l’acte d’origine doit être confié à
-la personne concernée.2) *
-3
+###### Art. 7 \* Personnes sous curatelle de portée générale
 
-En cas de départ à l’étranger, l’acte d’origine doit être confié à la personne
-concernée pour qu’elle le conserve. Il peut être utilisé pour l’annonce auprès
-d’une représentation consulaire ou diplomatique suisse à l’étranger. *
-4
+<sup>1</sup> La représentante légale ou le représentant légal d'une personne sous curatelle de portée générale annonce cette dernière comme séjournant au nouveau lieu de domicile jusqu’à ce que la curatelle ait été transférée. \*
 
-Si une personne quitte une commune sans annoncer son départ et que sa
-destination n’est pas connue, l’acte d’origine peut être détruit dix ans après son
-départ. La remise de l’acte d’origine ou sa destruction doit être mentionnée
-dans le registre des habitants. *
-Art. 6
-Personnes suivant une formation
-1
-Les écoliers, personnes fréquentant des cours, volontaires, apprentis, étudiants, qui séjournent dans un lieu autre que celui où ils sont établis, s'annoncent quel que soit leur âge en déposant un certificat d'origine.
-Art. 7 *
-Personnes sous curatelle de portée générale
-1
-Les personnes sous curatelle de portée générale déposent un certificat d’origine à leur nouveau lieu de domicile, jusqu’à ce que la curatelle de portée générale ait été transférée.
-1)
+###### Art. 8 Pensionnaires de foyers et d'établissements \*
 
-2)
+<sup>1</sup> Les personnes malades, convalescentes ou infirmes qui séjournent dans un sanatorium, une clinique, un établissement analogue ou un foyer sont dispensées de l'obligation de s'annoncer quelle que soit la durée de leur séjour, conformément à l'article 2 LES. \*
 
-L'application de cet alinéa concernant les exigences en matière d'identification est suspendue
-par l'article 5 de l'ordonnance exploratoire du 21 novembre 2018 sur l'annonce électronique des
-déménagements (OE eDéménagement; RSB 122.162) (ROB 18-099) pour les communes
-concernées par les essais et définies à l’article 4 OE eDéménagement.
-L'application de cet alinéa est suspendue par l'article 5 OE eDéménagement (ROB 18-099)
-pour les communes concernées par les essais et définies à l’article 4 OE eDéménagement.
+<sup>2</sup> La personne qui entend faire de l'établissement ou du foyer où elle séjourne le centre de son existence et de ses intérêts annonce qu'elle s'établit dans la commune concernée. \*
 
-122.161
+###### Art. 9 Personnes qui séjournent à la semaine \*
 
-4
+<sup>1</sup> La personne qui exerce une activité lucrative dans une commune autre que celle de son domicile, mais qui, les jours de congé, retourne régulièrement dans la commune où se trouve le centre de son existence et de ses intérêts, s'annonce également là où elle séjourne pendant la semaine. \*
 
-Art. 8
-Pensionnaires de foyers et d'établissements
-1
-Les malades, convalescents et infirmes qui séjournent dans un sanatorium,
-une clinique, un établissement analogue ou un foyer, sont dispensés de l'obligation de s'annoncer quelle que soit la durée de leur séjour, conformément à
-l'article 2 LES3).
-2
+###### Art. 10 Etablissement multiple
 
-Celui qui entend faire du foyer ou de l'établissement où il séjourne, le centre
-de son existence et de ses intérêts, dépose son acte d'origine dans la commune où se trouve le foyer ou l'établissement.
-Art. 9
-Personnes qui séjournent à la semaine
-1
-Celui qui exerce une activité lucrative dans une commune autre que celle de
-son domicile, mais qui, les jours de congé, retourne régulièrement dans la
-commune où se trouve le centre de son existence et de ses intérêts, dépose
-un certificat d'origine là où il séjourne pendant la semaine.
-Art. 10
-Etablissement multiple
-1
-Celui qui est établi simultanément à plusieurs endroits laisse son acte d'origine dans la commune où il se trouve déjà déposé.
-2
+<sup>1</sup> Le domicile enregistré par la police d'une personne établie simultanément à plusieurs endroits est dans la commune où elle a été annoncée en premier. \*
 
-Dans les autres communes, il dépose un certificat d'origine.
+<sup>2</sup> Cette personne est mentionnée comme étant en séjour dans le registre des habitantes et des habitants des autres communes. \*
 
-Art. 11
-Rapport avec les autres domiciles
-1
-Le domicile civil, le domicile politique, le domicile fiscal et le domicile de l'assistance se déterminent en principe indépendamment du type de l'annonce
-faite à la police.
-Art. 12
-Emoluments
-1
-Pour les opérations à entreprendre en relation avec l’établissement et le séjour, les communes perçoivent les émoluments suivants: *
-a
-b
-c
-d
-e
-f
-3)
+###### Art. 11 Rapport avec les autres domiciles
 
-attestation d’établissement: CHF 20.–
-renouvellement de l’attestation d’établissement en cas de modification de
-l’état civil ou du droit de cité et remplacement de l’attestation en cas de
-perte: CHF 20.–
-attestation de séjour: CHF 20.–
-prolongation de l'attestation de séjour: CHF 10.–
-certificat d'origine: CHF 20.–
-prolongation du certificat d'origine ou modification au nom d'une autre
-commune: CHF 10.–
-RSB 122.11
+<sup>1</sup> Le domicile civil, le domicile politique, le domicile fiscal et le domicile de l'assistance se déterminent en principe indépendamment du type de l'annonce faite à la police.
 
-5
+###### Art. 12 Emoluments
 
-122.161
+<sup>1</sup> Pour les opérations à entreprendre en relation avec l’établissement et le séjour, les communes perçoivent les émoluments suivants: \*
 
-g
+- a \* annonce d'une arrivée ou d'un déménagement en vue d’un établissement, par personne majeure: CHF 20.–
+- b \*…
+- c \* annonce d'une arrivée ou d'un déménagement en vue d’un séjour, par personne: CHF 20.–
+- d \* prolongation de la durée de validité du séjour par la commune d'établissement et par la commune de séjour, par personne et par commune: CHF 10.–
+- e \* transmission des données de l'état civil et de la durée de validité du séjour par la commune d'établissement à la commune de séjour, par personne: CHF 20.–
+- f \*…
+- g \* convocation pour régularisation des conditions de présence, sommation de prolongation de la durée de validité du séjour, par personne majeure: CHF 10.–
+- h \* attestation de domicile et autre, par personne majeure: CHF 20.–
 
-convocation pour régularisation des conditions de présence, sommation
-de remise ou de renouvellement des pièces, envoi des pièces: CHF 10.–
-h
-attestations de domicile et autres: CHF 20.–
-2
-Les frais de port sont comptabilisés séparément.
-3
+<sup>2</sup> Les frais de port sont comptabilisés séparément.
 
-Il peut être fait remise intégrale ou partielle des émoluments aux personnes
-de condition modeste.
-Art. 13
-Entrée en vigueur, dispositions transitoires
-1
-La présente ordonnance entre en vigueur le 1er juillet 1986.
-2
+<sup>3</sup> Il peut être fait remise intégrale ou partielle des émoluments aux personnes de condition modeste.
 
-L'ordonnance du 21 décembre 1977 concernant l'établissement et le séjour
-des citoyens suisses (Tarif d'émoluments) est abrogée.
-3
+###### Art. 13 Entrée en vigueur, dispositions transitoires
 
-Les permis ou certificats d'établissement et de séjour déjà délivrés restent valables à titre d'attestations d'établissement et de séjour.
+<sup>1</sup> La présente ordonnance entre en vigueur le 1er juillet 1986.
 
-Berne, 18 juin 1986
+<sup>2</sup> L'ordonnance du 21 décembre 1977 concernant l'établissement et le séjour des citoyens suisses (Tarif d'émoluments) est abrogée.
 
-Au nom du Conseil-exécutif,
-le président: Bärtschi
-le chancelier: Nuspliger
+<sup>3</sup> Les permis ou certificats d'établissement et de séjour déjà délivrés restent valables à titre d'attestations d'établissement et de séjour.
 
-122.161
+# T1 Dispositions transitoires de la modification du 06.12.2023 \*
 
-6
+###### Art. T1-1 \* Reconnaissance en cas d'annonce électronique d'un déménagement
+
+<sup>1</sup> Jusqu'à l'entrée en vigueur de la réglementation fédérale mentionnée à l'article 15, alinéa 2 de la loi du 7 mars 2022 sur l'administration numérique[^4], la reconnaissance lors de l'annonce électronique d'un déménagement a lieu sur la base des données de l'état civil suivantes:
+
+- a sexe,
+- b nom(s) officiel(s),
+- c prénom(s),
+- d date de naissance,
+- e commune, domicile principal et
+- f numéro AVS au sens de l'article 50c de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)[^5].
+
+###### Art. T1-2 \* Actes d'origine déposés
+
+<sup>1</sup> La commune restitue aux personnes en partance leur acte d'origine déposé en vertu de l'ancien droit.
+
+<sup>2</sup> Elle détruit l'acte d'origine déposé en vertu de l'ancien droit lorsque la personne
+
+- a voit son état civil, son nom ou son droit de cité modifié ou
+- b décède.
+
+<sup>3</sup> Elle mentionne la remise ou la destruction de l'acte d'origine dans le registre des habitantes et des habitants.
+
+###### Art. T1-3 \* Transmission de données à la commune de séjour
+
+<sup>1</sup> Les communes qui ne disposent pas d'un logiciel CdH approprié peuvent transmettre les données à la commune de séjour d'une autre manière jusqu'à l'introduction de l'annonce électronique des déménagements.
+
+Berne, 18 juin 1986 Au nom du Conseil-exécutif, le président: Bärtschi le chancelier: Nuspliger
 
 Tableau des modifications par date de décision
-Décision
-18.06.1986
-27.10.2004
-27.10.2004
-27.10.2004
-27.10.2004
-12.03.2008
-12.03.2008
-12.03.2008
-12.03.2008
-12.03.2008
-12.03.2008
-12.03.2008
-12.03.2008
-01.07.2009
-01.07.2009
-24.10.2012
-24.10.2012
-16.10.2013
-09.12.2015
-24.02.2021
-24.02.2021
 
-Entrée en vigueur
-01.07.1986
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.10.2009
-01.10.2009
-01.01.2013
-01.01.2013
-01.01.2014
-01.02.2016
-01.04.2021
-01.04.2021
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Art. 3 al. 2
-Art. 5
-Art. 5a
-Art. 5b
-Art. 2 al. 1, a
-Art. 2a
-Art. 3 al. 1
-Art. 3a
-Art. 4
-Art. 5b al. 2
-Art. 5b al. 3
-Art. 5b al. 4
-Art. 2 al. 1, b
-Art. 3 al. 1
-Art. 2 al. 1, d
-Art. 7
-Art. 12 al. 1
-Art. 2 al. 1, b
-Art. 3 al. 1
-Art. 3 al. 3
-
-première version
-modifié
-modifié
-introduit
-introduit
-modifié
-abrogé
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-1986 d 226 | f 233
-04-90
-04-90
-04-90
-04-90
-08-40
-08-40
-08-40
-08-40
-08-40
-08-40
-08-40
-08-40
-09-81
-09-81
-12-97
-12-97
-13-81
-16-001
-21-020
-21-020
-
-7
-
-122.161
+| Décision |  | Entrée en vigueur |  | Elément |  | Modification |  | Référence ROB |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 18.06.1986 |  | 01.07.1986 |  | Texte législatif |  | première version |  | 1986 d 226 \| f 233 |  |
+| 27.10.2004 |  | 01.01.2005 |  | Art. 3 al. 2 |  | modifié |  | 04-90 |  |
+| 27.10.2004 |  | 01.01.2005 |  | Art. 5 |  | modifié |  | 04-90 |  |
+| 27.10.2004 |  | 01.01.2005 |  | Art. 5a |  | introduit |  | 04-90 |  |
+| 27.10.2004 |  | 01.01.2005 |  | Art. 5b |  | introduit |  | 04-90 |  |
+| 12.03.2008 |  | 01.06.2008 |  | Art. 2 al. 1, a |  | modifié |  | 08-40 |  |
+| 12.03.2008 |  | 01.06.2008 |  | Art. 2a |  | abrogé |  | 08-40 |  |
+| 12.03.2008 |  | 01.06.2008 |  | Art. 3 al. 1 |  | modifié |  | 08-40 |  |
+| 12.03.2008 |  | 01.06.2008 |  | Art. 3a |  | abrogé |  | 08-40 |  |
+| 12.03.2008 |  | 01.06.2008 |  | Art. 4 |  | modifié |  | 08-40 |  |
+| 12.03.2008 |  | 01.06.2008 |  | Art. 5b al. 2 |  | modifié |  | 08-40 |  |
+| 12.03.2008 |  | 01.06.2008 |  | Art. 5b al. 3 |  | modifié |  | 08-40 |  |
+| 12.03.2008 |  | 01.06.2008 |  | Art. 5b al. 4 |  | modifié |  | 08-40 |  |
+| 01.07.2009 |  | 01.10.2009 |  | Art. 2 al. 1, b |  | modifié |  | 09-81 |  |
+| 01.07.2009 |  | 01.10.2009 |  | Art. 3 al. 1 |  | modifié |  | 09-81 |  |
+| 24.10.2012 |  | 01.01.2013 |  | Art. 2 al. 1, d |  | modifié |  | 12-97 |  |
+| 24.10.2012 |  | 01.01.2013 |  | Art. 7 |  | modifié |  | 12-97 |  |
+| 16.10.2013 |  | 01.01.2014 |  | Art. 12 al. 1 |  | modifié |  | 13-81 |  |
+| 09.12.2015 |  | 01.02.2016 |  | Art. 2 al. 1, b |  | modifié |  | 16-001 |  |
+| 24.02.2021 |  | 01.04.2021 |  | Art. 3 al. 1 |  | modifié |  | 21-020 |  |
+| 24.02.2021 |  | 01.04.2021 |  | Art. 3 al. 3 |  | modifié |  | 21-020 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Titre de l'acte législatif |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Préambule |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 1 |  | titre modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 1 al. 1 |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 1 al. 2 |  | abrogé |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 1a |  | introduit |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 2 al. 1 |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 2 al. 1, b |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 2 al. 1, c |  | abrogé |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 2 al. 1, e |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 2 al. 1, f |  | introduit |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 2 al. 2 |  | introduit |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 3 al. 1 |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 3 al. 1a |  | introduit |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 4 |  | abrogé |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 5 |  | titre modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 5 al. 1 |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 5 al. 2 |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 5 al. 3 |  | abrogé |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 5 al. 4 |  | abrogé |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 5a |  | abrogé |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 5b |  | abrogé |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 6 al. 1 |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 7 al. 1 |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 8 |  | titre modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 8 al. 1 |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 8 al. 2 |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 9 |  | titre modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 9 al. 1 |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 10 al. 1 |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 10 al. 2 |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 12 al. 1, a |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 12 al. 1, b |  | abrogé |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 12 al. 1, c |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 12 al. 1, d |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 12 al. 1, e |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 12 al. 1, f |  | abrogé |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 12 al. 1, g |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 12 al. 1, h |  | modifié |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Titre T1 |  | introduit |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. T1-1 |  | introduit |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. T1-2 |  | introduit |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. T1-3 |  | introduit |  | 24-009 |  |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément |  | Décision |  | Entrée en vigueur |  | Modification |  | Référence ROB |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Texte législatif |  | 18.06.1986 |  | 01.07.1986 |  | première version |  | 1986 d 226 \| f 233 |  |
+| Titre de l'acte législatif |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Préambule |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Art. 1 |  | 06.12.2023 |  | 01.02.2024 |  | titre modifié |  | 24-009 |  |
+| Art. 1 al. 1 |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Art. 1 al. 2 |  | 06.12.2023 |  | 01.02.2024 |  | abrogé |  | 24-009 |  |
+| Art. 1a |  | 06.12.2023 |  | 01.02.2024 |  | introduit |  | 24-009 |  |
+| Art. 2 al. 1 |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Art. 2 al. 1, a |  | 12.03.2008 |  | 01.06.2008 |  | modifié |  | 08-40 |  |
+| Art. 2 al. 1, b |  | 01.07.2009 |  | 01.10.2009 |  | modifié |  | 09-81 |  |
+| Art. 2 al. 1, b |  | 09.12.2015 |  | 01.02.2016 |  | modifié |  | 16-001 |  |
+| Art. 2 al. 1, b |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Art. 2 al. 1, c |  | 06.12.2023 |  | 01.02.2024 |  | abrogé |  | 24-009 |  |
+| Art. 2 al. 1, d |  | 24.10.2012 |  | 01.01.2013 |  | modifié |  | 12-97 |  |
+| Art. 2 al. 1, e |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Art. 2 al. 1, f |  | 06.12.2023 |  | 01.02.2024 |  | introduit |  | 24-009 |  |
+| Art. 2 al. 2 |  | 06.12.2023 |  | 01.02.2024 |  | introduit |  | 24-009 |  |
+| Art. 2a |  | 12.03.2008 |  | 01.06.2008 |  | abrogé |  | 08-40 |  |
+| Art. 3 al. 1 |  | 12.03.2008 |  | 01.06.2008 |  | modifié |  | 08-40 |  |
+| Art. 3 al. 1 |  | 01.07.2009 |  | 01.10.2009 |  | modifié |  | 09-81 |  |
+| Art. 3 al. 1 |  | 24.02.2021 |  | 01.04.2021 |  | modifié |  | 21-020 |  |
+| Art. 3 al. 1 |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Art. 3 al. 1a |  | 06.12.2023 |  | 01.02.2024 |  | introduit |  | 24-009 |  |
+| Art. 3 al. 2 |  | 27.10.2004 |  | 01.01.2005 |  | modifié |  | 04-90 |  |
+| Art. 3 al. 3 |  | 24.02.2021 |  | 01.04.2021 |  | modifié |  | 21-020 |  |
+| Art. 3a |  | 12.03.2008 |  | 01.06.2008 |  | abrogé |  | 08-40 |  |
+| Art. 4 |  | 12.03.2008 |  | 01.06.2008 |  | modifié |  | 08-40 |  |
+| Art. 4 |  | 06.12.2023 |  | 01.02.2024 |  | abrogé |  | 24-009 |  |
+| Art. 5 |  | 27.10.2004 |  | 01.01.2005 |  | modifié |  | 04-90 |  |
+| Art. 5 |  | 06.12.2023 |  | 01.02.2024 |  | titre modifié |  | 24-009 |  |
+| Art. 5 al. 1 |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Art. 5 al. 2 |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Art. 5 al. 3 |  | 06.12.2023 |  | 01.02.2024 |  | abrogé |  | 24-009 |  |
+| Art. 5 al. 4 |  | 06.12.2023 |  | 01.02.2024 |  | abrogé |  | 24-009 |  |
+| Art. 5a |  | 27.10.2004 |  | 01.01.2005 |  | introduit |  | 04-90 |  |
+| Art. 5a |  | 06.12.2023 |  | 01.02.2024 |  | abrogé |  | 24-009 |  |
+| Art. 5b |  | 27.10.2004 |  | 01.01.2005 |  | introduit |  | 04-90 |  |
+| Art. 5b |  | 06.12.2023 |  | 01.02.2024 |  | abrogé |  | 24-009 |  |
+| Art. 5b al. 2 |  | 12.03.2008 |  | 01.06.2008 |  | modifié |  | 08-40 |  |
+| Art. 5b al. 3 |  | 12.03.2008 |  | 01.06.2008 |  | modifié |  | 08-40 |  |
+| Art. 5b al. 4 |  | 12.03.2008 |  | 01.06.2008 |  | modifié |  | 08-40 |  |
+| Art. 6 al. 1 |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Art. 7 |  | 24.10.2012 |  | 01.01.2013 |  | modifié |  | 12-97 |  |
+| Art. 7 al. 1 |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Art. 8 |  | 06.12.2023 |  | 01.02.2024 |  | titre modifié |  | 24-009 |  |
+| Art. 8 al. 1 |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Art. 8 al. 2 |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Art. 9 |  | 06.12.2023 |  | 01.02.2024 |  | titre modifié |  | 24-009 |  |
+| Art. 9 al. 1 |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Art. 10 al. 1 |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Art. 10 al. 2 |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Art. 12 al. 1 |  | 16.10.2013 |  | 01.01.2014 |  | modifié |  | 13-81 |  |
+| Art. 12 al. 1, a |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Art. 12 al. 1, b |  | 06.12.2023 |  | 01.02.2024 |  | abrogé |  | 24-009 |  |
+| Art. 12 al. 1, c |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Art. 12 al. 1, d |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Art. 12 al. 1, e |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Art. 12 al. 1, f |  | 06.12.2023 |  | 01.02.2024 |  | abrogé |  | 24-009 |  |
+| Art. 12 al. 1, g |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Art. 12 al. 1, h |  | 06.12.2023 |  | 01.02.2024 |  | modifié |  | 24-009 |  |
+| Titre T1 |  | 06.12.2023 |  | 01.02.2024 |  | introduit |  | 24-009 |  |
+| Art. T1-1 |  | 06.12.2023 |  | 01.02.2024 |  | introduit |  | 24-009 |  |
+| Art. T1-2 |  | 06.12.2023 |  | 01.02.2024 |  | introduit |  | 24-009 |  |
+| Art. T1-3 |  | 06.12.2023 |  | 01.02.2024 |  | introduit |  | 24-009 |  |
 
-Texte législatif
-Art. 2 al. 1, a
-Art. 2 al. 1, b
-Art. 2 al. 1, b
-Art. 2 al. 1, d
-Art. 2a
-Art. 3 al. 1
-Art. 3 al. 1
-Art. 3 al. 1
-Art. 3 al. 2
-Art. 3 al. 3
-Art. 3a
-Art. 4
-Art. 5
-Art. 5a
-Art. 5b
-Art. 5b al. 2
-Art. 5b al. 3
-Art. 5b al. 4
-Art. 7
-Art. 12 al. 1
-
-18.06.1986
-12.03.2008
-01.07.2009
-09.12.2015
-24.10.2012
-12.03.2008
-12.03.2008
-01.07.2009
-24.02.2021
-27.10.2004
-24.02.2021
-12.03.2008
-12.03.2008
-27.10.2004
-27.10.2004
-27.10.2004
-12.03.2008
-12.03.2008
-12.03.2008
-24.10.2012
-16.10.2013
-
-Entrée en vigueur
-01.07.1986
-01.06.2008
-01.10.2009
-01.02.2016
-01.01.2013
-01.06.2008
-01.06.2008
-01.10.2009
-01.04.2021
-01.01.2005
-01.04.2021
-01.06.2008
-01.06.2008
-01.01.2005
-01.01.2005
-01.01.2005
-01.06.2008
-01.06.2008
-01.06.2008
-01.01.2013
-01.01.2014
-
-Modification
-
-Référence ROB
-
-première version
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-
-1986 d 226 | f 233
-08-40
-09-81
-16-001
-12-97
-08-40
-08-40
-09-81
-21-020
-04-90
-21-020
-08-40
-08-40
-04-90
-04-90
-04-90
-08-40
-08-40
-08-40
-12-97
-13-81
+[^1]: RSB 122.11
+[^2]: RSB 152.051
+[^3]: RS 431.02
+[^4]: RSB 109.1
+[^5]: RS 831.10
