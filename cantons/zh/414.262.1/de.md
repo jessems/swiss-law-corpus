@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.262.1"
 title: "Rahmenordnung für Bachelor- und Masterstudiengänge der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2023-02-01"
-source: "https://zh.odat.ch/cc/414.262.1-119.html"
+version: "2024-02-01"
+source: "https://zh.odat.ch/cc/414.262.1-124.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33830"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -57,7 +57,7 @@ beschliesst:
 - Bachelor of Arts in Musik,
 - Bachelor of Arts in Musik und Bewegung.
 
-<sup>2</sup> Sie bietet folgende Masterstudiengänge an:
+<sup>2</sup> Sie bietet folgende Masterstudiengänge an:[^4]
 
 - Master of Arts in Design,
 - Master of Arts in Dance,
@@ -65,6 +65,7 @@ beschliesst:
 - Master of Arts in Film,
 - Master of Arts in Fine Arts,
 - Master of Arts in Art Education,
+- Master of Arts in Cultural Critique,
 - Master of Arts in Transdisziplinarität in den Künsten,
 - Master of Arts in Music Performance,
 - Master of Arts in Specialized Music Performance,
@@ -278,7 +279,7 @@ Wer zum Studium aufgenommen ist, wird nach Bezahlung der Studiengebühren an der
 
 <sup>1</sup> Die Studierenden erbringen ihre Leistungsnachweise eigenständig.
 
-<sup>2</sup> Disziplinarverstösse wie nicht eigenständig erbrachte Leistungsnachweise, nicht deklarierte Verwertungen fremder Arbeitsergebnisse sowie die Verwendung unerlaubter Hilfsmittel, werden nach der Disziplinarordnung[^4] in der Verordnung zum Fachhochschulgesetz vom 8. April 2009[^5] geahndet.
+<sup>2</sup> Disziplinarverstösse wie nicht eigenständig erbrachte Leistungsnachweise, nicht deklarierte Verwertungen fremder Arbeitsergebnisse sowie die Verwendung unerlaubter Hilfsmittel, werden nach der Disziplinarordnung[^5] in der Verordnung zum Fachhochschulgesetz vom 8. April 2009[^6] geahndet.
 
 <sup>3</sup> Leistungsnachweise können als Einzel- oder Gruppenarbeit erbracht werden.
 
@@ -509,13 +510,13 @@ Die Notenskala entspricht wie folgt:
 
 <sup>3</sup> Die Studienordnung kann abschliessend festhalten, welcher der in Abs. 2 aufgeführten Ausschlussgründe zwingend zum Ausschluss führt.
 
-<sup>4</sup> Ausschlüsse aufgrund der Disziplinarordnung richten sich nach § 8 ff. der Verordnung zum Fachhochschulgesetz vom 8. April 2009[^5].
+<sup>4</sup> Ausschlüsse aufgrund der Disziplinarordnung richten sich nach § 8 ff. der Verordnung zum Fachhochschulgesetz vom 8. April 2009[^6].
 
 ## B. Rechtsschutz
 
 ###### § 46 Grundlage
 
-Das Rechtsmittelverfahren richtet sich nach dem FaHG[^3] und dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^6].
+Das Rechtsmittelverfahren richtet sich nach dem FaHG[^3] und dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^7].
 
 ###### § 47 Rechtsmittel
 
@@ -529,7 +530,7 @@ Das Rechtsmittelverfahren richtet sich nach dem FaHG[^3] und dem Verwaltungsrech
 
 # VIII. Abschnitt: Übergangsbestimmung
 
-###### § 48[^7] Übergangsbestimmung
+###### § 48[^8] Übergangsbestimmung
 
 <sup>1</sup> Bachelorstudierende, die ihr Studium vor dem Herbstsemester 2023/24 begonnen haben, und Masterstudierende, die ihr Studium vor dem Herbstsemester 2024/25 begonnen haben, schliessen es nach bisherigem Recht ab.
 
@@ -538,7 +539,8 @@ Das Rechtsmittelverfahren richtet sich nach dem FaHG[^3] und dem Verwaltungsrech
 [^1]: OS 77, 24; Begründung siehe ABl 2021-11-12.
 [^2]: Inkrafttreten: 1. Februar 2023 (OS 77, 145).
 [^3]: LS 414.10.
-[^4]: LS 415.33.
-[^5]: LS 414.101.
-[^6]: LS 175.2.
-[^7]: Fassung gemäss B vom 15. Februar 2022 (OS 77, 145; ABl 2022-02-25). In Kraft seit 1. Februar 2023.
+[^4]: Fassung gemäss B vom 7. November 2023 (OS 79, 26; ABl 2023-12-01). In Kraft seit 1. Februar 2024.
+[^5]: LS 415.33.
+[^6]: LS 414.101.
+[^7]: LS 175.2.
+[^8]: Fassung gemäss B vom 15. Februar 2022 (OS 77, 145; ABl 2022-02-25). In Kraft seit 1. Februar 2023.
