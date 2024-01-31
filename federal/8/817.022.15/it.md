@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/156"
 title: "Ordinanza del DFI del 16 dicembre 2016 sui tenori massimi di contaminanti (Ordinanza sui contaminanti, OCont)"
 short: "OCont"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2017-156-20200701-it-xml-5.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2017-156-20240201-it-xml-3.xml"
 format: "akn"
 ---
 
 817.022.15
 
-Ordinanza del DFI<br>sui tenori massimi di contaminanti
+Ordinanza del DFI <br>sui tenori massimi di contaminanti
 
 (Ordinanza sui contaminanti, OCont)
 
-del 16 dicembre 2016 (Stato 1° luglio 2020)
+del 16 dicembre 2016 (Stato 1° febbraio 2024)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -58,14 +58,15 @@ Oltre all’usuale documentazione scientifica, l’USAV prende in considerazione
 
 L’USAV determina tenori massimi per:[^9]
 
-- a. il nitrato nell’allegato 1;
+- a.[^10] il nitrato e il perclorato nell’allegato 1;
 - b. le micotossine nell’allegato 2;
 - c. i metalli e metalloidi nell’allegato 3;
-- d.[^10] per il 3-monocloro-1,2-propandiolo (3-MCPD) e i glicidil esteri degli acidi grassi nell’allegato 4;
+- d.[^11] per il 3-monocloro-1,2-propandiolo (3-MCPD) e i glicidil esteri degli acidi grassi nell’allegato 4;
 - e. le diossine e i bifenili policlorurati (PCB) nell’allegato 5;
 - f. gli idrocarburi policiclici aromatici nell’allegato 6;
 - g. la melamina e i suoi analoghi strutturali nell’allegato 7;
 - h. le tossine vegetali naturali nell’allegato 8;
+- h<sup>bis</sup>.[^12] le sostanze perfluoroalchiliche (PFAS) nell’allegato 8*a*;
 - i. ulteriori contaminanti nell’allegato 9.
 
 ###### Art. 3 Definizione dei tenori massimi in caso di incidenti nucleari o di altre emergenze radiologiche
@@ -78,7 +79,7 @@ L’USAV determina tenori massimi per:[^9]
 
 <sup>1</sup>
 
-Per le derrate alimentari essiccate, diluite, trasformate o composte da più di un ingrediente, occorre stabilire nell’ambito del controllo autonomo i tenori massimi basandosi sui tenori massimi fissati, nel rispetto dei seguenti criteri:[^11]
+Per le derrate alimentari essiccate, diluite, trasformate o composte da più di un ingrediente, occorre stabilire nell’ambito del controllo autonomo i tenori massimi basandosi sui tenori massimi fissati, nel rispetto dei seguenti criteri:[^13]
 
 - a. modifiche della concentrazione del contaminante causate dai processi di essiccazione o di diluizione;
 - b. modifiche della concentrazione del contaminante causate dalla trasformazione;
@@ -101,7 +102,7 @@ Per le derrate alimentari essiccate, diluite, trasformate o composte da più di 
 
 <sup>4</sup> Le derrate alimentari che contengono contaminanti di cui all’allegato 2 non possono essere sottoposte a detossificazione mediante trattamenti chimici.
 
-###### Art. 5a[^12] Misure di adempimento della buona prassi procedurale
+###### Art. 5a[^14] Misure di adempimento della buona prassi procedurale
 
 <sup>1</sup>
 
@@ -114,7 +115,7 @@ Le aziende alimentari che fabbricano e immettono sul mercato le derrate alimenta
 
 <sup>3</sup> In caso di superamento dei valori indicativi la buona prassi procedurale è considerata inadempiuta. Devono essere adottate le misure correttive necessarie nell’ambito del controllo autonomo.
 
-###### Art. 5b[^13] Acrilammide: verifica dell’adempimento della buona prassi procedurale
+###### Art. 5b[^15] Acrilammide: verifica dell’adempimento della buona prassi procedurale
 
 <sup>1</sup> In funzione della verifica della buona prassi procedurale, le aziende alimentari eseguono campionamenti e analisi per definire il tenore di acrilammide nelle derrate alimentari di cui all’allegato 11. Esse registrano i risultati.
 
@@ -135,7 +136,7 @@ La deroga di cui al capoverso 2 non si applica alle aziende che:
 
 ###### Art. 7 Direttive alle autorità cantonali d’esecuzione
 
-<sup>1</sup> Qualora gli allegati 1–11 non corrispondano più alle nuove conoscenze o ai nuovi sviluppi e siano necessari provvedimenti immediati a tutela della salute, l’USAV può impartire istruzioni provvisorie alle autorità cantonali d’esecuzione fino a quando gli allegati non sono modificati.[^14]
+<sup>1</sup> Qualora gli allegati 1–11 non corrispondano più alle nuove conoscenze o ai nuovi sviluppi e siano necessari provvedimenti immediati a tutela della salute, l’USAV può impartire istruzioni provvisorie alle autorità cantonali d’esecuzione fino a quando gli allegati non sono modificati.[^16]
 
 <sup>2</sup> Le istruzioni sono pubblicate su Internet.
 
@@ -143,11 +144,17 @@ La deroga di cui al capoverso 2 non si applica alle aziende che:
 
 Le derrate alimentari che non soddisfano i requisiti della presente ordinanza possono essere fabbricate o importate secondo il diritto anteriore fino al 30 aprile 2018. Esse possono essere consegnate ai consumatori fino a esaurimento delle scorte.
 
-###### Art. 8a[^15] Disposizione transitoria della modifica del 27 maggio 2020
+###### Art. 8a[^17] Disposizione transitoria della modifica del 27 maggio 2020
 
 <sup>1</sup> Le derrate alimentari non conformi agli allegati 2–4, 8 e 9 della modifica del 27 maggio 2020 possono essere importate e fabbricate secondo il diritto anteriore sino al 31 dicembre 2020 e consegnate ai consumatori fino a esaurimento delle scorte.
 
 <sup>2</sup> Le misure da adottare secondo gli articoli 5a e 5b devono essere attuate entro il 30 giugno 2021.
+
+###### Art. 8b[^18] Disposizione transitoria della modifica dell’8 dicembre 2023
+
+<sup>1</sup> Le derrate alimentari non conformi alla modifica dell’8 dicembre 2023 possono essere importate e fabbricate secondo il diritto anteriore sino al 31 gennaio 2025 e consegnate ai consumatori fino a esaurimento delle scorte.
+
+<sup>2</sup> In deroga al capoverso 1, le derrate alimentari che non rispettano i tenori massimi di sostanze perfluoroalchiliche (PFAS) secondo l’allegato 8*a* possono essere importate e fabbricate secondo il diritto anteriore sino al 31 luglio 2024 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
 
 ###### Art. 9 Entrata in vigore
 
@@ -157,7 +164,7 @@ Allegato 1
 
 (art. 2 cpv. 3 lett. a, 4 cpv. 4, 5 cpv. 1 e 2, nonché 7 cpv. 1)
 
-# Tenori massimi di nitrato nelle derrate alimentari
+# Tenori massimi di nitrato e perclorato nelle derrate alimentari
 
 ## Parte A: spiegazioni
 
@@ -165,7 +172,7 @@ Allegato 1
 
 2 In assenza di indicazioni sul tipo di coltivazione dell’insalata, si applica il tenore massimo più severo per il nitrato.
 
-3 Le derrate alimentari elencate si riferiscono ai prodotti definiti nell’allegato 1 dell’ordinanza del DFI del 16 dicembre 2016[^16] concernente i livelli massimi per i residui di antiparassitari nei o sui prodotti di origine vegetale e animale.
+3 Per la frutta, la verdura e i cereali si fa riferimento ai prodotti elencati nella rispettiva categoria come definiti nell’allegato 1 dell’ordinanza del DFI del 16 dicembre 2016[^19] concernente i livelli massimi per i residui di antiparassitari nei o sui prodotti di origine vegetale e animale (OAOVA). Il tenore massimo per la frutta non si applica alla frutta con guscio.
 
 ## Parte B: tabella
 
@@ -183,6 +190,16 @@ Allegato 1
 | " | " | 6000 | raccolta fra il 1° aprile e il 30 settembre |
 | " | spinaci | 3500 | freschi; eccetto spinaci destinati alla trasformazione e che vengono direttamente trasportati in blocco dal campo allo stabilimento di trasformazione |
 | " | " | 2000 | in conserva, surgelati o congelati |
+| Perclorato | alimenti a base di cereali destinati ai lattanti e ai bambini piccoli | 0,01 |  |
+| " | alimenti destinati ai lattanti e ai bambini piccoli | 0,02 | eccetto alimenti a base di cereali; riferito alla preparazione pronta al consumo |
+| " | alimenti per lattanti, alimenti di proseguimento e alimenti a fini medici speciali destinati a lattanti e bambini piccoli | 0,01 | riferito alla preparazione pronta al consumo |
+| " | cavolo riccio | 0,1 |  |
+| " | cucurbitacee | 0,1 |  |
+| " | frutta | 0,05 |  |
+| " | ortaggi a foglia ed erbe fresche | 0,5 |  |
+| " | verdura | 0,05 | eccetto verdure a foglia ed erbe fresche, cavolo riccio e cucurbitacee |
+| " | tè (*Camellia sinensis*) | 0,75 | essiccati |
+| " | tè di erbe e di frutti | 0,75 | essiccato |
 
 Allegato 2
 
@@ -204,7 +221,7 @@ Allegato 2
 
 6 Per gli alimenti dietetici a fini medici speciali destinati specificamente ai lattanti, i tenori massimi si riferiscono, nel caso del latte e dei prodotti lattiero-caseari, ai prodotti pronti al consumo (commercializzati come tali o ricostituiti secondo le istruzioni del produttore), mentre nel caso dei prodotti diversi dal latte e dai prodotti lattiero-caseari si riferiscono alla materia secca.
 
-7 I tenori massimi per i cereali non trasformati si applicano ai prodotti commercializzati per la prima trasformazione. Con «prima trasformazione» si intendono tutti i trattamenti fisici o termici della granella, diversi dall’essiccazione. Se non viene esercitata alcuna azione fisica sulla cariosside e quest’ultima rimane intatta dopo la pulizia e la cernita, le procedure di pulizia, di cernita o di essiccazione non sono considerate parte della «prima trasformazione». Nei sistemi di produzione e trasformazione integrati, i tenori massimi si applicano ai cereali non trasformati per quanto essi siano destinati alla prima trasformazione.
+7 Il tenore massimo per i cereali non trasformati si applica dopo l’essiccazione e la pulizia, comprese la cernita (cernita per colore, se opportuno) e le procedure per la spazzolatura, e prima della prima fase di trasformazione o della consegna dei cereali non trasformati ai consumatori. Nei sistemi di produzione e trasformazione integrati, il tenore massimo si applica dopo l’essiccazione e la pulizia, comprese la cernita (cernita per colore, se opportuno) e le procedure per la spazzolatura, e prima della prima fase di trasformazione. I sistemi integrati di produzione e trasformazione sono sistemi in cui tutti i lotti in entrata vengono puliti, selezionati e trasformati nello stesso stabilimento. L’essiccazione e la pulizia, comprese la cernita (cernita per colore, se opportuno) e le procedure di spazzolatura, non sono considerate «prima fase di trasformazione» se l’intero chicco rimane intatto. Per «spazzolatura» si intende la pulizia dei cereali spazzolandoli o strofinandoli vigorosamente e nel rimuovere le polveri (ad es. mediante aspirazione). Qualora la spazzolatura debba essere effettuata in presenza di sclerozi della *Claviceps* spp., è necessario che i cereali siano prima sottoposti a una fase di pulizia.
 
 8 Le arachidi, gli altri semi oleosi, la frutta con guscio, la frutta secca, il riso e il mais non conformi ai tenori massimi di aflatossine validi per i prodotti destinati al consumo diretto o all’utilizzazione come ingredienti di derrate alimentari possono essere commercializzati, purché si tratti di derrate alimentari che:
 
@@ -222,97 +239,141 @@ In assenza di un’indicazione chiara attestante che la destinazione di utilizza
 
 Per le arachidi e gli altri semi oleosi da sottoporre a pressatura, sono ammesse eccezioni per quanto riguarda il rispetto dei tenori massimi definiti nella parte B per i prodotti da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari. In questo caso le partite devono recare un’etichettatura che ne specifichi chiaramente l’utilizzazione, compresa l’indicazione «prodotto da sottoporre a pressatura per la produzione di olio vegetale raffinato». Tale indicazione deve comparire sull’etichetta di ogni unità d’imballaggio quale sacco o cassa e sui documenti di accompagnamento. La destinazione finale deve essere un impianto di pressatura.
 
+10 Per la frutta, la verdura e i cereali si fa riferimento ai prodotti elencati nella rispettiva categoria secondo la definizione di cui all’allegato 1 OAOVA[^20]. Il tenore massimo per la frutta non si applica alla frutta con guscio.
+
+11 Il tenore massimo degli alcaloidi della *Claviceps* spp. si riferisce al limite inferiore («lower bound») della somma dei seguenti dodici alcaloidi della *Claviceps* spp:
+
+– ergocornina/ergocorninina;
+
+– ergocristina/ergocristinina;
+
+– ergocriptina/ergocriptinina (forma α- e β-);
+
+– ergometrina/ergometrinina;
+
+– ergosina/ergosinina;
+
+– ergotamina/ergotaminina.
+
+Nella somma del limite inferiore il contributo di ciascun epimero non quantificato è fissato a zero.
+
 ## Parte B: tabella
 
 | 1 | 2 | 3 | 4 |
 |---|---|---|---|
-| Sostanza | Derrata alimentare | Tenore massimo<br>(µg/kg) | Osservazioni |
-| Aflatossina B<sub>1</sub> | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli | 0,1 |  |
-| " | alimenti dietetici a fini medici speciali destinati specificamente ai lattanti | 0,1 |  |
-| " | arachidi e altri semi oleosi | 8 | eccetto arachidi e altri semi oleosi da sottoporre a pressatura per la produzione di oli vegetali raffinati; da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari |
-| " | arachidi e altri semi oleosi e relativi prodotti di trasformazione | 2 | eccetto oli vegetali crudi destinati alla raffinazione e oli vegetali raffinati destinati al consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari |
-| " | cereali e prodotti derivati da cereali, compresi i prodotti trasformati derivati da cereali | 2 | altri |
-| " | fichi | 6 | secchi |
-| " | frutta con guscio | 5 | altra; da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari |
-| " | frutta con guscio e relativi prodotti di trasformazione | 2 | altri; destinati al consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari |
-| " | frutta secca | 5 | eccetto fichi secchi; da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quale ingrediente di derrate alimentari |
-| " | frutta secca e relativi prodotti di trasformazione | 2 | eccetto fichi secchi e loro prodotti di trasformazione; destinati al consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari |
-| " | mais | 5 | da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quale ingrediente di derrate alimentari |
-| " | mandorle, pistacchi e semi di albicocca | 12 | da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari |
-| " | " | 8 | destinati al consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari |
-| " | nocciole e noci del Brasile | 8 | da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari |
-| " | " | 5 | destinate al consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari |
-| " | paprica e peperoncino in polvere, pepe, noce moscata, zenzero, curcuma | 5 | comprese le miscele di spezie contenenti una o più delle suddette spezie; frutti secchi di paprica e peperoncino derivati da *Capsicum* spp., interi o in polvere, compreso il pepe di Cayenna |
-| " | riso | 5 | da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quale ingrediente di derrate alimentari |
-| Aflatossina M<sub>1</sub> | alimenti dietetici a fini medici speciali destinati specificamente ai lattanti | 0,025 |  |
-| " | alimenti per lattanti e alimenti di proseguimento | 0,025 | compresi il latte per lattanti e il latte di proseguimento |
-| " | latte | 0,05 | latte crudo, latte trattato termicamente e latte destinato alla fabbricazione di prodotti a base di latte |
-| Aflatossine (somma di B<sub>1</sub>, B<sub>2</sub>, G<sub>1</sub> e G<sub>2</sub>) | arachidi e altri semi oleosi | 15 | eccetto arachidi e altri semi oleosi da sottoporre a pressatura per la produzione di oli vegetali raffinati; da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari |
-| " | arachidi e altri semi oleosi e relativi prodotti di trasformazione | 4 | eccetto oli vegetali crudi destinati alla raffinazione e oli vegetali raffinati; destinati al consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari |
-| " | cereali e prodotti derivati dai cereali, compresi prodotti trasformati a base di cereali | 4 | altri |
-| " | fichi | 10 | secchi |
-| " | frutta con guscio | 10 | altra; da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari |
-| " | frutta con guscio e relativi prodotti di trasformazione | 4 | altri; destinati al consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari |
-| " | frutta secca | 10 | eccetto fichi secchi; da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quale ingrediente di derrate alimentari |
-| " | frutta secca e relativi prodotti di trasformazione | 4 | eccetto fichi secchi e loro prodotti di trasformazione; destinati al consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari |
-| " | mais | 10 | da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quale ingrediente di derrate alimentari |
-| " | mandorle, pistacchi e semi di albicocca | 15 | da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari |
-| " | " | 10 | destinati al consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari |
-| " | nocciole e noci del Brasile | 15 | da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari |
-| " | " | 10 | destinate al consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari |
-| " | paprica e peperoncino in polvere, pepe, noce moscata, zenzero, curcuma | 10 | comprese miscele di spezie contenenti una o più delle suddette spezie; frutti secchi di paprica e peperoncino derivati da *Capsicum* spp., interi o in polvere, compreso pepe di Cayenna |
-| " | riso | 10 | da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quale ingrediente di derrate alimentari |
-| Deossinivalenolo | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli | 200 |  |
-| " | avena non trasformata | 1750 |  |
-| " | cereali destinati al consumo umano diretto, farina di cereali, crusca e germi come prodotto finito commercializzato per il consumo umano diretto | 750 | eccetto alimenti a base di cereali e gli altri alimenti destinati ai lattanti e ai bambini piccoli |
-| " | cereali non trasformati | 1250 | eccetto grano duro, avena e mais |
-| " | farina e prodotti della molitura del mais ottenuti per soffiatura o tostatura | 1250 | con una grandezza delle particelle ≤ 500 micrometri, non destinati al consumo umano diretto |
-| " | grano duro non trasformato | 1750 |  |
-| " | mais non trasformato | 1750 | eccetto mais non trasformato destinato alla molitura ad umido |
-| " | pane, compresi piccoli prodotti da forno, prodotti di pasticceria, biscotteria, merende a base di cereali e cereali da colazione | 500 |  |
-| " | pasta | 750 | secca, contenuto di acqua circa 12 % |
-| " | prodotti della molitura del mais sotto forma di semole, semolini e agglomerati in forma di pellet | 750 | con una grandezza delle particelle > 500 micrometri, non destinati al consumo umano diretto |
-| Fumonisine (somma di B<sub>1</sub> e B<sub>2</sub>) | cereali e altri alimenti a base di mais destinati ai lattanti e ai bambini piccoli | 200 |  |
-| " | cereali da colazione e merende a base di mais | 800 |  |
-| " | farina e prodotti della molitura del mais ottenuti per soffiatura o tostatura | 2000 | con una grandezza delle particelle ≤ 500 micrometri, non destinati al consumo umano diretto |
-| " | mais destinato al consumo umano diretto | 1000 | eccetto cereali da colazione e merende a base di mais nonché alimenti a base di mais e altri alimenti destinati ai lattanti e ai bambini piccoli; prodotti a base di mais destinati al consumo umano diretto |
-| " | mais non trasformato | 4000 | eccetto mais non trasformato destinato alla molitura ad umido |
-| " | prodotti della molitura del mais sotto forma di semole, semolini e agglomerati in forma di pellet | 1400 | con una grandezza delle particelle > 500 micrometri, non destinati al consumo umano diretto |
-| Ocratossina A | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli | 0,5 |  |
-| " | alimenti dietetici a fini medici speciali destinati specificamente ai lattanti | 0,5 |  |
-| " | caffè solubile | 10 |  |
-| " | caffè torrefatto | 5 | eccetto caffè solubile; in grani o macinato |
-| " | cereali, non trasformati | 5 |  |
-| " | estratto di liquirizia | 80 | utilizzato nelle derrate alimentari, in determinate bevande e dolciumi; il tenore massimo è riferito all’estratto non diluito, quando 1 kg di estratto è ottenuto da 3 o da 4 kg di radice di liquirizia |
-| " | frutta secca | 20 | altra; riferito alla materia secca |
-| " | glutine di frumento | 8 | non venduto direttamente ai consumatori |
-| " | paprica e peperoncino in polvere | 20 | frutti secchi di paprica e peperoncino derivati da *Capsicum* spp., interi o in polvere, compreso pepe di Cayenna |
-| " | pepe, noce moscata, zenzero, curcuma | 15 | comprese spezie essiccate, le miscele di spezie e le miscele di spezie contenenti *Capsicum*spp. |
-| " | prodotti derivati da cereali non trasformati | 3 | eccetto alimenti dietetici a fini medici speciali, destinati specificatamente ai lattanti, alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli e glutine di frumento; compresi prodotti trasformati a base di cereali e cereali destinati al consumo umano diretto |
-| " | radice di liquirizia | 20 | quale ingrediente per infusioni a base di erbe; *Glycyrrhiza glabra, Glycyrrhiza inflata* e altre specie |
-| " | succo d’uva, succo d’uva concentrato ricostituito e nettare d’uva | 2 | mosto d’uva e mosto d’uva concentrato ricostituito destinati al consumo umano diretto |
-| " | uva | 10 | secca |
-| " | vino | 2 | eccetto vini liquorosi (vini con un tenore alcolico non inferiore al 15 % vol) e vini di frutta; compreso vino spumante |
-| " | vino aromatizzato, bevande aromatizzate a base di vino e cocktail aromatizzati a base di vino | 2 |  |
-| Patulina | alimenti destinati ai lattanti e ai bambini piccoli | 10 | eccetto alimenti a base di cereali |
-| " | bevande spiritose, sidro e altre bevande fermentate derivate dalle mele o contenenti succo di mela | 50 |  |
-| " | prodotti contenenti mele allo stato solido, compresi composta di mele e passato di mele | 25 | eccetto succo di mela e prodotti contenenti mele allo stato solido per lattanti e bambini piccoli, e alimenti destinati ai lattanti e ai bambini piccoli diversi dagli alimenti a base di cereali; destinati al consumo diretto |
-| " | sidro | 50 | altro |
-| " | sidro senz’alcool | 50 |  |
-| " | succhi di frutta, succhi di frutta concentrati ricostituiti e nettari di frutta | 50 |  |
-| " | succo di mela e prodotti contenenti mele allo stato solido, compresi composta e passato di mele, per lattanti e bambini piccoli | 10 | etichettati e venduti come tali |
-| Segale cornuta | cereali | 500 000 | se destinati alla molitura, prelievo di un campione di 1 kg |
-| " | cereali in chicchi | 200 000 | se destinati al consumatore, prelievo di un campione di 1 kg |
-| Zearalenone | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli | 20 | eccetto alimenti a base di mais |
-| " | cereali e farina di cereali | 75 | eccetto mais destinato al consumo umano diretto, merende a base di mais e cereali da colazione a base di mais, alimenti a base di cereali (esclusi quelli a base di mais) e altri alimenti destinati ai lattanti e ai bambini piccoli, derrate alimentari trasformate a base di mais destinate ai lattanti e ai bambini piccoli, prodotti della molitura del mais sotto forma di semole, semolini o agglomerati in forma di pellet, nonché farina e prodotti della molitura del mais ottenuti per soffiatura o tostatura; destinati al consumo umano diretto; crusca e germi come prodotto finito commercializzato per il consumo umano diretto |
-| " | cereali non trasformati | 100 | diversi dal mais |
-| " | derrate alimentari trasformate a base di mais, destinate ai lattanti e ai bambini piccoli | 20 |  |
-| " | farina e prodotti della molitura del mais ottenuti per soffiatura o tostatura | 300 | con una grandezza delle particelle ≤ 500 micrometri, non destinati al consumo umano diretto |
-| " | mais, merende a base di mais e cereali da colazione a base di mais | 100 | destinati al consumo umano diretto |
-| " | mais non trasformato | 350 | eccetto mais non trasformato destinato alla molitura ad umido |
-| " | olio di mais | 400 | raffinato |
-| " | pane, prodotti della pasticceria, biscotteria, merende a base di cereali e cereali da colazione | 50 | eccetto merende a base di mais e cereali da colazione a base di mais; compresi piccoli prodotti da forno |
-| " | prodotti della molitura del mais sotto forma di semole, semolini e agglomerati in forma di pellet | 200 | con una grandezza delle particelle > 500 micrometri, non destinati al consumo umano diretto |
+| Sostanza | Derrata alimentare | Tenore massimo | Osservazioni |
+| Aflatossina B<sub>1</sub> | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli | 0,1 µg/kg |  |
+| " | alimenti dietetici a fini medici speciali destinati specificamente ai lattanti | 0,1 µg/kg |  |
+| " | arachidi e altri semi oleosi | 8 µg/kg | eccetto arachidi e altri semi oleosi da sottoporre a pressatura per la produzione di oli vegetali raffinati; da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari |
+| " | arachidi e altri semi oleosi e relativi prodotti di trasformazione | 2 µg/kg | eccetto oli vegetali crudi destinati alla raffinazione e oli vegetali raffinati destinati al consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari |
+| " | cereali e prodotti derivati da cereali, compresi i prodotti trasformati derivati da cereali | 2 µg/kg | altri |
+| " | fichi | 6 µg/kg | secchi |
+| " | frutta con guscio | 5 µg/kg | altra; da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari |
+| " | frutta con guscio e relativi prodotti di trasformazione | 2 µg/kg | altri; destinati al consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari |
+| " | frutta secca | 5 µg/kg | eccetto fichi secchi; da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quale ingrediente di derrate alimentari |
+| " | frutta secca e relativi prodotti di trasformazione | 2 µg/kg | eccetto fichi secchi e loro prodotti di trasformazione; destinati al consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari |
+| " | mais | 5 µg/kg | da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quale ingrediente di derrate alimentari |
+| " | mandorle, pistacchi e semi di albicocca | 12 µg/kg | da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari |
+| " | " | 8 µg/kg | destinati al consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari |
+| " | nocciole e noci del Brasile | 8 µg/kg | da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari |
+| " | " | 5 µg/kg | destinate al consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari |
+| " | paprica e peperoncino in polvere, pepe, noce moscata, zenzero, curcuma | 5 µg/kg | comprese le miscele di spezie contenenti una o più delle suddette spezie; frutti secchi di paprica e peperoncino derivati da *Capsicum* spp., interi o in polvere, compreso il pepe di Cayenna |
+| " | riso | 5 µg/kg | da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quale ingrediente di derrate alimentari |
+| Aflatossina M<sub>1</sub> | alimenti dietetici a fini medici speciali destinati specificamente ai lattanti | 0,025 µg/kg |  |
+| " | alimenti per lattanti e alimenti di proseguimento | 0,025 µg/kg | compresi il latte per lattanti e il latte di proseguimento |
+| " | latte | 0,05 µg/kg | latte crudo, latte trattato termicamente e latte destinato alla fabbricazione di prodotti a base di latte |
+| Aflatossine (somma di B<sub>1</sub>, B<sub>2</sub>, G<sub>1</sub> e G<sub>2</sub>) | arachidi e altri semi oleosi | 15 µg/kg | eccetto arachidi e altri semi oleosi da sottoporre a pressatura per la produzione di oli vegetali raffinati; da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari |
+| " | arachidi e altri semi oleosi e relativi prodotti di trasformazione | 4 µg/kg | eccetto oli vegetali crudi destinati alla raffinazione e oli vegetali raffinati; destinati al consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari |
+| " | cereali e prodotti derivati dai cereali, compresi prodotti trasformati a base di cereali | 4 µg/kg | altri |
+| " | fichi | 10 µg/kg | secchi |
+| " | frutta con guscio | 10 µg/kg | altra; da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari |
+| " | frutta con guscio e relativi prodotti di trasformazione | 4 µg/kg | altri; destinati al consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari |
+| " | frutta secca | 10 µg/kg | eccetto fichi secchi; da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quale ingrediente di derrate alimentari |
+| " | frutta secca e relativi prodotti di trasformazione | 4 µg/kg | eccetto fichi secchi e loro prodotti di trasformazione; destinati al consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari |
+| " | mais | 10 µg/kg | da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quale ingrediente di derrate alimentari |
+| " | mandorle, pistacchi e semi di albicocca | 15 µg/kg | da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari |
+| " | " | 10 µg/kg | destinati al consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari |
+| " | nocciole e noci del Brasile | 15 µg/kg | da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari |
+| " | " | 10 µg/kg | destinate al consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari |
+| " | paprica e peperoncino in polvere, pepe, noce moscata, zenzero, curcuma | 10 µg/kg | comprese miscele di spezie contenenti una o più delle suddette spezie; frutti secchi di paprica e peperoncino derivati da *Capsicum* spp., interi o in polvere, compreso pepe di Cayenna |
+| " | riso | 10 µg/kg | da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quale ingrediente di derrate alimentari |
+| Alcaloidi della *Claviceps* spp. | alimenti a base di cereali destinati ai lattanti e ai bambini piccoli | 20 µg/kg |  |
+| " | glutine di frumento | 400 µg/kg |  |
+| " | orzo, frumento, spelta e avena | 150 µg/kg | chicchi destinati ai consumatori |
+| " | prodotti di macinazione di orzo, frumento, spelta e avena | 100 µg/kg | con un tenore di ceneri < 900 mg/100 g, fino al 30.6.2024 |
+| " | prodotti di macinazione di orzo, frumento, spelta e avena | 150 µg/kg | con un tenore di ceneri ≥ 900 mg/100 g |
+| " | prodotti di macinazione di segale | 500 µg/kg |  |
+| " | segale | 500 µg/kg | destinata ai consumatori |
+| Deossinivalenolo | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli | 200 µg/kg |  |
+| " | avena non trasformata | 1750 µg/kg |  |
+| " | cereali destinati al consumo umano diretto, farina di cereali, crusca e germi come prodotto finito commercializzato per il consumo umano diretto | 750 µg/kg | eccetto alimenti a base di cereali e gli altri alimenti destinati ai lattanti e ai bambini piccoli |
+| " | cereali non trasformati | 1250 µg/kg | eccetto grano duro, avena e mais |
+| " | farina e prodotti della molitura del mais ottenuti per soffiatura o tostatura | 1250 µg/kg | con una grandezza delle particelle ≤ 500 micrometri, non destinati al consumo umano diretto |
+| " | grano duro non trasformato | 1750 µg/kg |  |
+| " | mais non trasformato | 1750 µg/kg | eccetto mais non trasformato destinato alla molitura ad umido |
+| " | pane, compresi piccoli prodotti da forno, prodotti di pasticceria, biscotteria, merende a base di cereali e cereali da colazione | 500 µg/kg |  |
+| " | pasta | 750 µg/kg | secca, contenuto di acqua circa 12 % |
+| " | prodotti della molitura del mais sotto forma di semole, semolini e agglomerati in forma di pellet | 750 µg/kg | con una grandezza delle particelle > 500 micrometri, non destinati al consumo umano diretto |
+| Fumonisine (somma di B<sub>1</sub> e B<sub>2</sub>) | cereali e altri alimenti a base di mais destinati ai lattanti e ai bambini piccoli | 200 µg/kg |  |
+| " | cereali da colazione e merende a base di mais | 800 µg/kg |  |
+| " | farina e prodotti della molitura del mais ottenuti per soffiatura o tostatura | 2000 µg/kg | con una grandezza delle particelle ≤ 500 micrometri, non destinati al consumo umano diretto |
+| " | mais destinato al consumo umano diretto | 1000 µg/kg | eccetto cereali da colazione e merende a base di mais nonché alimenti a base di mais e altri alimenti destinati ai lattanti e ai bambini piccoli; prodotti a base di mais destinati al consumo umano diretto |
+| " | mais non trasformato | 4000 µg/kg | eccetto mais non trasformato destinato alla molitura ad umido |
+| " | prodotti della molitura del mais sotto forma di semole, semolini e agglomerati in forma di pellet | 1400 µg/kg | con una grandezza delle particelle > 500 micrometri, non destinati al consumo umano diretto |
+| Ocratossina A | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli | 0,5 µg/kg |  |
+| " | alimenti a fini medici speciali destinati ai lattanti e ai bambini nella prima infanzia | 0,5 µg/kg |  |
+| " | bevande analcoliche a base di malto | 3 µg/kg |  |
+| " | cacao in polvere | 3 µg/kg |  |
+| " | caffè, solubile | 5 µg/kg |  |
+| " | caffè, torrefatto | 3 µg/kg | eccetto caffè solubile; in grani o macinato |
+| " | cereali, non trasformati | 5 µg/kg |  |
+| " | erbe aromatiche | 10 µg/kg | essiccate |
+| " | estratto di liquirizia | 80 µg/kg | per l’utilizzazione nelle derrate alimentari, in particolare nelle bevande e nella confetteria, riferito all’estratto puro e non diluito, quando 1 kg di estratto è ottenuto da 3 o da 4 kg di radice di liquirizia |
+| " | fichi | 8 µg/kg | secchi |
+| " | frutta secca | 2 µg/kg | altra |
+| " | glutine di frumento | 8 µg/kg | non consegnato direttamente al consumatore |
+| " | paprica e peperoncino in polvere | 20 µg/kg | frutti secchi, interi o macinati, tra cui paprica e peperoncino in polvere di *Capsicum* spp.; compresi pepe di Caienna e paprica |
+| " | pistacchi | 10 µg/kg | da sottoporre a cernita o ad altro trattamento fisico prima del consumo diretto o dell’utilizzazione come ingredienti di derrate alimentari |
+| " | pistacchi | 5 µg/kg | destinati al consumo diretto o all’utilizzazione come ingredienti di derrate alimentari |
+| " | prodotti da forno, merende a base di cereali e cereali da colazione non contenenti semi oleosi, frutta a guscio o frutta secca | 2 µg/kg |  |
+| " | prodotti da forno, merende a base di cereali e cereali da colazione contenenti almeno il 20 % di uve secche o fichi secchi | 4 µg/kg |  |
+| " | prodotti da forno, merende a base di cereali e cereali da colazione contenenti semi oleosi, frutta a guscio o frutta secca | 3 µg/kg |  |
+| " | prodotti derivati da cereali non trasformati | 3 µg/kg | eccetto bevande analcoliche a base di malto, prodotti da forno, merende a base di cereali e cereali da colazione, alimenti dietetici a fini medici speciali destinati specificatamente ai lattanti, alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli e glutine di frumento; compresi prodotti trasformati a base di cereali e cereali destinati al consumo umano diretto |
+| " | prodotto di confetteria a base di liquirizia | 10 µg/kg | altro |
+| " | prodotto di confetteria a base di liquirizia | 50 µg/kg | con ≥ 97 % di estratto di liquirizia sulla sostanza secca |
+| " | radici di altea/bismalva, radici di dente di leone/tarassaco e fiori d’arancio | 20 µg/kg | per l’uso in infusioni a base di erbe o nei succedanei del caffè |
+| " | radice di liquirizia | 20 µg/kg | quale ingrediente nelle infusioni a base di erbe; *Glycyrrhiza glabra*, *Glycyrrhiza**inflata* e altre specie |
+| " | radici di zenzero | 15 µg/kg | per l’uso in infusioni a base di erbe |
+| " | sciroppo di dattero | 15 µg/kg |  |
+| " | semi di canapa | 5 µg/kg |  |
+| " | semi di cocomero e di melone | 5 µg/kg |  |
+| " | semi di girasole | 5 µg/kg |  |
+| " | semi di soia | 5 µg/kg |  |
+| " | semi di zucca | 5 µg/kg |  |
+| " | spezie e miscele di spezie | 15 µg/kg | eccetto paprica e peperoncino in polvere di *Capsicum* spp., pepe di Caienna e paprica; comprese spezie essiccate |
+| " | succo d’uva, succo d’uva concentrato ricostituito e nettare d’uva | 2 µg/kg | mosto d’uva e mosto d’uva concentrato ricostituito destinati al consumo umano diretto |
+| " | uve secche (uve di Corinto, uva passa, uva sultanina) | 8 µg/kg | essiccate |
+| " | vino | 2 µg/kg | eccetto vini liquorosi (vini con un tenore alcolico non inferiore al 15 % vol) e vini di frutta; compreso vino spumante |
+| " | vino aromatizzato, bevande aromatizzate a base di vino e cocktail aromatizzati a base di vino | 2 µg/kg |  |
+| Patulina | alimenti destinati ai lattanti e ai bambini piccoli | 10 µg/kg | eccetto alimenti a base di cereali |
+| " | bevande spiritose, sidro e altre bevande fermentate derivate dalle mele o contenenti succo di mela | 50 µg/kg |  |
+| " | prodotti contenenti mele allo stato solido, compresi composta di mele e passato di mele | 25 µg/kg | eccetto succo di mela e prodotti contenenti mele allo stato solido per lattanti e bambini piccoli, e alimenti destinati ai lattanti e ai bambini piccoli diversi dagli alimenti a base di cereali; destinati al consumo diretto |
+| " | sidro | 50 µg/kg | altro |
+| " | sidro senz’alcool | 50 µg/kg |  |
+| " | succhi di frutta, succhi di frutta concentrati ricostituiti e nettari di frutta | 50 µg/kg |  |
+| " | succo di mela e prodotti contenenti mele allo stato solido, compresi composta e passato di mele, per lattanti e bambini piccoli | 10 µg/kg | etichettati e venduti come tali |
+| Sclerozi della *Claviceps* spp. | cereali | 0,2 g/kg | non trasformati; eccetto mais, riso e segale |
+| " | segale | 0,5 g/kg | non trasformata |
+| Zearalenone | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli | 20 µg/kg | eccetto alimenti a base di mais |
+| " | cereali e farina di cereali | 75 µg/kg | destinati al consumo umano diretto; compresi crusca e germi come prodotto finito commercializzato per il consumo umano diretto; eccetto mais destinato al consumo umano diretto, merende a base di mais e cereali da colazione a base di mais, alimenti a base di cereali (esclusi quelli a base di mais) e altri alimenti destinati ai lattanti e ai bambini piccoli, derrate alimentari trasformate a base di mais destinate ai lattanti e ai bambini piccoli, prodotti della molitura del mais sotto forma di semole, semolini o agglomerati in forma di pellet, nonché farina e prodotti della molitura del mais ottenuti per soffiatura o tostatura |
+| " | cereali non trasformati | 100 µg/kg | diversi dal mais |
+| " | derrate alimentari trasformate a base di mais, destinate ai lattanti e ai bambini piccoli | 20 µg/kg |  |
+| " | farina e prodotti della molitura del mais ottenuti per soffiatura o tostatura | 300 µg/kg | con una grandezza delle particelle ≤ 500 micrometri, non destinati al consumo umano diretto |
+| " | mais, merende a base di mais e cereali da colazione a base di mais | 100 µg/kg | destinati al consumo umano diretto |
+| " | mais non trasformato | 350 µg/kg | eccetto mais non trasformato destinato alla molitura ad umido |
+| " | olio di mais | 400 µg/kg | raffinato |
+| " | pane, prodotti della pasticceria, biscotteria, merende a base di cereali e cereali da colazione | 50 µg/kg | eccetto merende a base di mais e cereali da colazione a base di mais; compresi piccoli prodotti da forno |
+| " | prodotti della molitura del mais sotto forma di semole, semolini e agglomerati in forma di pellet | 200 µg/kg | con una grandezza delle particelle > 500 micrometri, non destinati al consumo umano diretto |
 
 Allegato 3
 
@@ -326,7 +387,7 @@ Allegato 3
 
 2 Per gli alimenti per lattanti e gli alimenti di proseguimento, compresi il latte per lattanti e il latte di proseguimento, nonché per gli alimenti a base di cereali e gli altri alimenti destinati ai lattanti e ai bambini i tenori massimi si riferiscono ai prodotti nella forma in cui vengono messi in vendita.
 
-3 I tenori massimi si applicano ai prodotti ben lavati o puliti (polvere, terra).
+3 I tenori massimi per la frutta e la verdura si applicano alle parti commestibili ben lavate.
 
 4 I tenori massimi si applicano alle patate sbucciate.
 
@@ -335,6 +396,8 @@ Allegato 3
 6 Qualora i pesci siano destinati a essere consumati per intero, il tenore massimo si applica all’intero pesce.
 
 7 I tenori massimi per i cereali si applicano ai chicchi.
+
+8 Per la frutta, la verdura e i cereali si fa riferimento ai prodotti elencati nella rispettiva categoria secondo la definizione di cui all’allegato 1 OAOVA[^21]. Il tenore massimo per la frutta non si applica alla frutta con guscio.
 
 ## Parte B: tabella
 
@@ -351,111 +414,180 @@ Allegato 3
 | " | minarina | 0,1 |  |
 | " | riso destinato alla produzione di alimenti per lattanti e bambini piccoli | 0,1 |  |
 | " | riso lavorato non parboiled (riso brillato o bianco) | 0,2 |  |
-| " | riso parboiled e riso semigreggio | 0,25 |  |
+| " | riso parboiled o riso semigreggio | 0,25 |  |
 | " | sale commestibile | 1 |  |
 | " | sidro senz’alcool | 0,2 |  |
 | " | succhi di frutta, succhi di frutta diluiti, nettari di frutta e sciroppi di frutta | 0,2 |  |
 | " | vermut e bitter senz’alcool | 0,2 |  |
 | " | vino | 0,2 |  |
 | Cadmio | aceto di fermentazione e acido acetico commestibile | 0,02 |  |
-| " | alghe | 3 | riferito alla massa secca |
+|  | aglio | 0,05 |  |
+| " | agrumi | 0,02 |  |
 | " | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli | 0,04 |  |
-| " | alimenti per lattanti e alimenti di proseguimento a base di isolati proteici della soia, soli o mescolati a proteine di latte vaccino | 0,02 | in polvere |
-| " | " | 0,01 | liquidi |
 | " | alimenti per lattanti e alimenti di proseguimento a base di proteine o di idrolizzati proteici di latte vaccino | 0,01 | in polvere |
-| " | " | 0,005 | liquidi |
-| " | arachidi | 0,5 |  |
-| " | bevande senz’alcool | 0,01 | altre |
+| " | " | 0,005 | liquido |
+| " | alimenti per lattanti e alimenti di proseguimento a base di isolati proteici della soia, soli o mescolati a proteine di latte vaccino | 0,02 | in polvere |
+| " | " | 0,01 | liquido |
+| " | alimenti per sportivi con un tenore definito di vitamine e sali minerali o altre sostanze rilevanti per sportivi | 1 | eccetto le bevande e i prodotti composti esclusivamente o principalmente da alghe marine essiccate, da prodotti derivati da alghe marine o da molluschi bivalvi essiccati |
+| " | ananas | 0,02 |  |
+| " | arachidi | 0,2 |  |
+| " | bacche e piccoli frutti | 0,03 | eccetto i lamponi |
+| " | banane | 0,02 |  |
+| " | barbabietola rossa | 0,06 |  |
+| " | bevande per lattanti e bambini piccoli | 0,02 | commercializzate allo stato liquido o da ricostituire secondo le istruzioni del produttore, ivi compresi succhi di frutta |
 | " | cacao in polvere (100 % sostanza secca di cacao totale) | 0,6 | destinato ai consumatori o come ingrediente nel cacao in polvere zuccherato (cioccolato in polvere) destinato ai consumatori |
-| " | carne di equini | 0,2 | eccetto frattaglie |
-| " | carni di bovini, ovini, suini e pollame | 0,05 | eccetto frattaglie |
+| " | carne di equini | 0,2 | eccetto le frattaglie |
+| " | carni di bovini, ovini, suini e pollame | 0,05 | eccetto le frattaglie |
+| " | cavoli | 0,04 | eccetto cavoli a foglia |
+| " | cavoli a foglia | 0,1 |  |
 | " | cefalopodi | 1 | senza visceri |
-| " | cereali in chicchi | 0,1 | eccetto frumento e riso |
+| " | cereali | 0,1 | eccetto orzo, grano duro, riso, segale, quinoa, glutine di frumento, fibra di frumento e germi di frumento |
 | " | cioccolato (cioccolato al latte) contenente < 30 % di sostanza secca di cacao totale | 0,1 |  |
 | " | cioccolato contenente ≥ 30 % e < 50 % di sostanza secca di cacao totale | 0,3 |  |
 | " | cioccolato contenente ≥ 50 % e < 70 % di sostanza secca di cacao totale | 0,8 |  |
 | " | cioccolato contenente ≥ 70 % di sostanza secca di cacao totale | 0,9 |  |
+| " | collagene | 0,5 |  |
 | " | crostacei | 0,5 | muscolo delle appendici e dell’addome |
+| " | erbe fresche | 0,2 |  |
 | " | fegato di bovini, ovini, suini, pollame e equini | 0,5 |  |
-| " | frumento e riso in chicchi, crusca di frumento e germi di frumento | 0,2 | destinati al consumo diretto |
-| " | funghi | 1 | eccetto champignons, orecchioni, shiitake |
-| " | gelatina e collagene | 0,5 |  |
-| " | granchi e crostacei analoghi *(Brachyura* e *Anomura)* | 0,5 | muscolo delle appendici |
+| " | fibra di frumento | 0,15 |  |
+| " | frutta | 0,05 | altra |
+| " | frutta a granelli | 0,02 |  |
+| " | frutta a nocciolo | 0,02 |  |
+| " | frutta con guscio | 0,2 | eccetto i pinoli |
+| " | funghi coltivati | 0,05 | eccetto fungo ostrica e shiitake |
+| " | funghi selvatici | 0,5 |  |
+| " | fungo ostrica | 0,15 |  |
+| " | gelatina | 0,5 |  |
+| " | germi di frumento | 0,2 |  |
+| " | glutine di frumento | 0,15 |  |
+| " | granchi e crostacei analoghi *(Brachyura* e *Anomura*) | 0,5 | muscolo delle appendici |
+| " | grano duro | 0,18 |  |
 | " | integratori alimentari | 1 | eccetto integratori alimentari composti esclusivamente o principalmente da alghe marine essiccate, da prodotti derivati da alghe marine o da molluschi bivalvi essiccati |
 | " | integratori alimentari composti esclusivamente o principalmente da alghe marine essiccate, da prodotti derivati da alghe marine o da molluschi bivalvi essiccati | 3 |  |
-| " | microalghe | 0,5 | eccetto microalghe utilizzate come integratori alimentari; riferito alla sostanza secca |
+| " | kiwi | 0,02 |  |
+| " | lamponi | 0,04 |  |
+| " | legumi | 0,04 |  |
+| " | leguminose | 0,02 |  |
+| " | manghi | 0,02 |  |
+| " | melanzane | 0,03 |  |
 | " | molluschi bivalvi | 1 |  |
+| " | muscolo di pesce dei seguenti pesci: tombarello (specie *Auxis*) | 0,15 |  |
+| " | muscolo di pesce dei seguenti pesci: *Sicyopterus lagocephalus* sgombro (specie *Scomber*) tonno e tonnetto (specie *Thunnus*, specie *Euthynnus*, specie *Katsuwonus pelamis*) | 0,1 |  |
+| " | muscolo di pesce dei seguenti pesci: acciuga (specie *Engraulis*) pesce spada (*Xiphias gladius*) sardina (*Sardina pilchardus*) | 0,25 |  |
 | " | muscolo di pesce | 0,05 | altri |
-| " | muscolo di pesce dei seguenti pesci:<br>acciuga (*Engraulis species*)<br>pesce spada (*Xiphias gladius*)<br>sardine (*Sardina pilchardus*) | 0,25 |  |
-| " | muscolo di pesce dei seguenti pesci:<br>sicyopterus lagocephalus sgombro (*Scomber species*)<br>tonno e tonnetto (T*hunnus species Euthynnus species*,*Katsuwonus pelamis*) | 0,1 |  |
-| " | muscolo di pesce dei seguenti pesci:<br>tombarello (*Auxis species*) | 0,2 |  |
-| " | rognoni di bovini, ovini, suini, pollame e equini | 1 |  |
+| " | olive da tavola | 0,02 |  |
+| " | ortaggi a bulbo | 0,03 | eccetto aglio |
+| " | ortaggi a frutto | 0,02 | eccetto le melanzane |
+| " | ortaggi a radice e tubero tropici | 0,05 |  |
+| " | ortaggi a radice e tubero | 0,1 | eccetto sedano rapa, rafano, pastinache, radici di prezzemolo, barbabietola rossa, ramolaccio, salsefrica, rapa, ortaggi a radice e tubero tropici |
+| " | orzo | 0,05 |  |
+| " | papaie | 0,02 |  |
+| " | pastinache | 0,2 |  |
+| " | piantine di senape | 0,2 |  |
+| " | pinoli | 0,3 |  |
+| " | porro | 0,04 |  |
+| " | proteine ottenute da legumi | 0,1 |  |
+| " | radici di prezzemolo | 0,05 |  |
+| " | rafano | 0,2 |  |
+| " | ramolaccio | 0,02 |  |
+| " | rapa | 0,05 |  |
+| " | rene di bovini, ovini, suini, pollame e equini | 1 |  |
+| " | riso e quinoa | 0,15 |  |
 | " | sale commestibile | 0,5 |  |
+| " | salsefrica | 0,2 |  |
+| " | sedano | 0,1 |  |
+| " | sedano rapa | 0,15 |  |
+| " | segale | 0,05 |  |
+| " | semi di colza | 0,15 |  |
+| " | semi di girasole | 0,5 |  |
+| " | semi di lino | 0,5 |  |
+| " | semi di papavero | 1,2 |  |
+| " | semi di senape | 0,3 |  |
 | " | semi di soia | 0,2 |  |
-| " | semi oleosi | 1,5 | eccetto semi oleosi per la produzione di oli commestibili |
-| " | sidro senz’alcool | 0,03 |  |
-| " | succhi di frutta, succhi di frutta diluiti, nettari di frutta e sciroppi di frutta | 0,03 |  |
-| " | verdura e frutta | 0,05 | altra, eccetto frutti a guscio |
-| " | verdure a foglia, erbe fresche, cavoli a foglia, sedano rapa, pastinaca, scorzonera, rafano e i seguenti funghi: champignons (Agaricus bisporus), orecchioni (*Pleurotus ostreatus*), shiitake (*Lentinula edodes*) | 0,2 |  |
-| " | verdure a gambo, ortaggi a radice e tubero | 0,1 | eccetto sedano, sedano rapa, pastinaca, salsefrica e rafano |
-| " | vermut e bitter senz’alcool | 0,03 |  |
-| " | vino | 0,01 |  |
+| " | semi oleosi | 0,1 | eccetto arachidi, semi di lino, semi di papavero, semi di colza, semi di senape, semi di soia e semi di girasole |
+| " | shiitake | 0,15 |  |
+| " | spinaci e simili (foglie) | 0,2 |  |
+| " | verdure a gambo | 0,03 | eccetto porri e sedano |
+| " | verdure a foglia | 0,1 | eccetto erbe fresche, piantine di senape, spinaci e simili (foglie) |
 | Cromo | collagene | 10 |  |
 | " | gelatina | 10 |  |
-| Mercurio | bevande senz’alcool | 0,005 | altre |
+| Mercurio | alimenti per sportivi con un tenore definito di vitamine e sali minerali o <br>altre sostanze rilevanti per sportivi | 0,1 | eccetto le bevande |
+| " | cefalopodi | 0,3 |  |
 | " | crostacei | 0,5 | il tenore massimo si applica al muscolo delle appendici e dell’addome |
-| " | gelatina e collagene | 0,15 |  |
+| " | gasteropodi marini | 0,3 |  |
 | " | granchi e crostacei analoghi *(Brachyura* e *Anomura)* | 0,5 | il tenore massimo si applica al muscolo delle appendici |
 | " | integratori alimentari | 0,1 |  |
-| " | molluschi bivalvi | 0,5 |  |
-| " | muscolo di pesce dei seguenti pesci: rana pescatrice (*Lophius species*) pesce lupo (*Anarhichas lupus*) palamita (*Sarda sarda*) anguilla (*Anguilla species*) pesce specchio (*Hoplostethus species*) pesce topo (*Coryphaenoides rupestris*) ippoglosso (*Hippoglossus hippoglossus*) abadeco del Sudafrica (*Genypterus capensis*) marlin (*Makaira species*) rombo del genere Lepidorhombus (*Lepidorhombus species*) triglia (*Mullus species*) abadeco (*Genypterus blacodes*) luccio (*Esox lucius*) palamita bianca (*Orcynopsis unicolor*) cappellano (*Tricopterus minutes*) squalo portoghese (*Centroscymnus coelolepis*) razze (*Raja species*) scorfano del genere Sebastes (*Sebastes marinus, S. mentella, S. Viviparus*) pesce vela del Pacifico (*Istiophorus platypterus*) pesce sciabola (*Lepidopus caudatus, Aphanopus carbo*) pagello (*Pagellus species*) squali (tutte le specie) tirsite (*Lepidocybium flavobrunneum, Ruvettus pretiosus, Gempylus serpens*) storione (*Acipenser species*) pesce spada (*Xiphias gladius*) tonno e tonnetto (*Thunnus species, Euthynnus species, Katsuwonus pelamis*) | 1 |  |
+| " | muscolo di pesce dei seguenti pesci: abadeco (*Genypterus blacodes*) abadeco del Sudafrica (*Genypterus capensis*) cappellano (specie *Trisopterus*) granatiere di roccia (*Coryphaenoides rupestris*) ippoglosso (specie *Hippoglossus*) luccio (specie *Esox*) marlin (specie *Makaira*) occhialone (*Pagellus bogaraveo*) pagello fragolino (*Pagellus erythrinus*) pagello mafrone (*Pagellus acarne*) palamita (*Sarda sarda*) palamita bianca (*Orcynopsis unicolor*) pesce sciabola (*Lepidopus caudatus*) pesce sciabola nero (*Aphanopus carbo*) pesce spada (*Xiphias gladius*) pesce specchio atlantico (*Hoplostethus atlanticus*) pesce vela del Pacifico (specie *Istiophorus*) rombo del genere *Lepidorhombus* (specie *Lepidorhombus*) ruvetto (*Ruvettus pretiosus*) sgombro serpente (*Gempylus serpens*) squali (tutte le specie) storione (specie *Acipenser*) tirsite (*Lepidocybium flavobrunneum*) tonno e tonnetto (specie *Thunnus*, specie *Euthynnus*, *Katsuwonus pelamis*) triglia di fango (*Mullus barbatus barbatus*) triglia di scoglio (*Mullus surmuletus*) | 1 |  |
+| " | muscolo di pesce dei pesci seguenti: acciuga (specie *Engraulis*) aringa (*Clupea harengus*) carpa (*Cyprinidae*) limanda (*Limanda limanda*) merlano (*Merlangius merlangus*) merluzzo bianco (*Gadus morhua*) merluzzo dell’Alaska (*Theragra chalcogrammus*) merluzzo carbonaro (*Pollachius virens*) merluzzo giallo (*Pollachius pollachius*) pangasio basa (*Pangasius bocourti*) pangasio ipoftalmo (*Pangasianodon hypothalamus*) passera di mare (*Pleuronectes platessa*) passera pianuzza (*Platichthys flesus*) salmone e trota (specie *Salmo*e specie *Oncorhynchus*, ad eccezione di*Salmo trutta*) sardina (specie *Dussumieria*, specie *Sardina*, specie *Sardinella* e specie *Sardinops*) sgombro (specie *Scomber*) siluro gigante (*Pangasianodon gigas*) sogliola (*Solea solea*) spratto (*Sprattus sprattus*) | 0,3 |  |
 | " | prodotti della pesca e muscolo di pesce | 0,5 | altri |
 | " | sale commestibile | 0,1 |  |
-| " | sidro senz’alcool | 0,01 |  |
-| " | succhi di frutta, succhi di frutta diluiti, nettari di frutta e sciroppi di frutta | 0,01 |  |
-| " | vermut e bitter senz’alcool | 0,01 |  |
+| " | tutti i prodotti di origine vegetale e animale di cui all’allegato 1 OAOVA |  | si applicano i tenori massimi per i composti di mercurio secondo l’allegato 2 OAOVA. |
 | Piombo | aceto di fermentazione | 0,2 |  |
-| " | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli | 0,05 | eccetto bevande |
-| " | alimenti a fini medici speciali destinati specificamente ai lattanti e ai bambini piccoli | 0,05 | commercializzati in polvere |
+| " | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini | 0,02 | eccetto le bevande |
+| " | alimenti a fini medici speciali destinati specificamente ai lattanti e ai bambini | 0,02 | commercializzati in polvere |
 | " | " | 0,01 | commercializzati allo stato liquido |
-| " | alimenti per lattanti e alimenti di proseguimento | 0,05 | commercializzati in polvere |
+| " | alimenti per lattanti e alimenti di proseguimento | 0,02 | commercializzati in polvere |
 | " | " | 0,01 | commercializzati allo stato liquido |
+| " | alimenti per sportivi con un tenore definito di vitamine e sali minerali o altre sostanze rilevanti per sportivi | 3 | eccetto le bevande |
 | " | bacche di sambuco | 0,2 |  |
-| " | bevande per lattanti e bambini piccoli, etichettate e vendute come tali | 0,03 | altre; commercializzate allo stato liquido o da ricostituire secondo le istruzioni del produttore, compresi succhi di frutta |
-| " | bevande per lattanti e bambini piccoli, etichettate e vendute come tali | 1,5 | altre; da preparare mediante infusione o decozione |
-| " | bevande senz’alcool | 0,2 | altre |
+| " | bevande per lattanti e bambini piccoli | 0,5 | altre; da preparare mediante infusione o decozione; etichettate e vendute come tali |
+| " | " | 0,02 | altre; compresi succhi di frutta; commercializzate allo stato liquido o da ricostituire secondo le istruzioni del produttore; etichettate e vendute come tali |
 | " | carni di bovini, ovini, suini e pollame | 0,1 | eccetto frattaglie |
 | " | cavoli a foglia | 0,3 |  |
+| " | cavolo a infiorescenza | 0,1 |  |
+| " | cavolo rapa | 0,1 |  |
+| " | cavolo a testa | 0,1 |  |
 | " | cefalopodi | 0,3 | senza visceri |
 | " | cereali | 0,2 |  |
+| " | champignon, orecchioni, shiitake | 0,3 |  |
+| " | collagene | 5 |  |
 | " | crostacei | 0,5 | muscolo delle appendici e dell’addome |
-| " | frattaglie di bovini, ovini, suini e pollame | 0,5 |  |
-| " | frutta | 0,1 | eccetto frutta con guscio, mirtilli giganti americani, ribes, sambuco e frutti del corbezzolo |
+| " | curcuma | 0,8 | fresca |
+| " | fior di sale | 2 | raccolto manualmente da paludi saline con fondo argilloso |
+| " | frattaglie di bovini e ovini | 0,2 |  |
+| " | frattaglie di pollame | 0,1 |  |
+| " | frattaglie di suini | 0,15 |  |
+| " | frutta | 0,1 | eccetto frutti del corbezzolo, mirtilli giganti americani, frutta con guscio, sambuco e ribes |
 | " | frutti del corbezzolo | 0,2 |  |
-| " | gelatina e collagene | 5 |  |
-| " | mais dolce | 0,1 |  |
+| " | funghi selvatici | 0,8 |  |
+| " | gelatina | 5 |  |
+| " | grassi e oli commestibili | 0,1 | compreso il grasso del latte |
 | " | integratori alimentari | 3 |  |
-| " | latte crudo, latte trattato termicamente e latte destinato alla fabbricazione di prodotti a base di latte | 0,02 |  |
-| " | leguminose | 0,2 |  |
+| " | latte | 0,02 | crudo, trattato termicamente o per l’ulteriore trasformazione |
+| " | legumi | 0,2 |  |
+| " | leguminose | 0,1 |  |
+| " | mais dolce | 0,1 |  |
 | " | miele | 0,1 |  |
 | " | mirtilli giganti americani | 0,2 |  |
 | " | molluschi bivalvi | 1,5 |  |
 | " | muscolo di pesce | 0,3 |  |
-| " | grassi e oli commestibili | 0,1 | compreso grasso del latte |
-| " | orecchio di giuda (*Auricularia auricula-judae*) | 10 | riferito alla sostanza secca; coltivati all’aperto |
-| " | champignon, orecchioni, shiitake | 0,3 |  |
+| " | orecchio di giuda (*Auricularia auricula-judae*) | 10 | riferito alla sostanza secca; coltivato all’aperto |
+| " | ortaggi a bulbo | 0,1 |  |
+| " | ortaggi a frutto | 0,05 | eccetto granturco dolce |
+| " | ortaggi a radice e tubero | 0,1 | eccetto zenzero, curcuma e salsefrica |
+| " | ortaggi a stelo | 0,1 |  |
 | " | ribes a grappoli | 0,2 |  |
-| " | sale commestibile | 2 |  |
+| " | sale commestibile | 1 | eccetto «fiore di sale» e «sale grigio», raccolti manualmente da paludi saline con fondo argilloso |
+| " | sale grigio | 2 | raccolto manualmente da paludi saline con fondo argilloso |
 | " | salsefrica | 0,3 |  |
+| " | semi | 0,9 |  |
+| " | spezie ottenute da boccioli | 1 |  |
+| " | spezie ottenute da corteccia | 2 |  |
+| " | spezie ottenute da frutta | 0,6 |  |
+| " | spezie ottenute da pistilli di fiori | 1 |  |
+| " | spezie da radici e rizomi | 1,5 |  |
 | " | succhi di frutta, succhi di frutta concentrati ricostituiti e nettari di frutta, esclusivamente da bacche e da altri piccoli frutti | 0,05 |  |
 | " | succhi di frutta, succhi di frutta concentrati ricostituiti e nettari di frutta | 0,03 | altri |
-| " | verdura | 0,1 | altra, eccetto alghe |
 | " | verdure a foglia | 0,3 | eccetto erbe fresche |
-| " | verdure a frutto | 0,05 | eccetto mais dolce |
-| " | vino, sidro e vino di frutta | 0,2 | delle raccolte dal 2001 al 2015 |
-| " | " | 0,15 | delle raccolte a partire dal 2016 |
 | " | vino aromatizzato, bevande aromatizzate a base di vino e cocktail aromatizzati a base di vino | 0,2 | delle raccolte dal 2001 al 2015 |
-| " | " | 0,15 | delle raccolte a partire dal 2016 |
+| " | vino aromatizzato, bevande aromatizzate a base di vino e cocktail aromatizzati a base di vino | 0,15 | delle raccolte dal 2016 al 2021 |
+| " | vino aromatizzato, bevande aromatizzate a base di vino e cocktail aromatizzati a base di vino | 0,1 | delle raccolte a partire dal 2022 |
+| " | vino liquoroso ottenuto da uve | 0,15 | delle raccolte a partire dal 2022 |
+| " | vino, sidro e vino di frutta | 0,2 | delle raccolte dal 2001 al 2015 |
+| " | " | 0,15 | delle raccolte dal 2016 al 2021 |
+| " | " | 0,1 | delle raccolte a partire dal 2022 |
+| " | zenzero | 0,8 | fresco |
 | Rame | collagene | 30 |  |
 | " | gelatina | 30 |  |
 | Stagno (inorganico) | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli | 50 | in scatola |
@@ -481,12 +613,17 @@ Allegato 4
 | 1 | 2 | 3 | 4 |
 |---|---|---|---|
 | Sostanza | Derrata alimentare | Tenore massimo<br>(µg/kg) | Osservazioni |
-| Glicidil esteri degli acidi grassi | alimenti per lattanti, alimenti di proseguimento e alimenti dietetici a fini medici speciali destinati a lattanti e bambini piccoli | 50 | in polvere; il tenore massimo si riferisce ai prodotti nella forma in cui vengono messi in vendita |
-| " | alimenti per lattanti, alimenti di proseguimento e alimenti dietetici a fini medici speciali destinati a lattanti e bambini piccoli | 6 | liquidi; il tenore massimo si riferisce ai prodotti nella forma in cui vengono messi in vendita |
-| " | oli e grassi vegetali | 1000 | altri; espressi in glicidolo; immessi sul mercato per il consumatore finale o per l’uso come ingredienti in derrate alimentari |
-| " | oli e grassi vegetali destinati alla fabbricazione di alimenti a base di cereali e altri alimenti per lattanti e bambini piccoli | 500 |  |
-| 3-MCPD | proteina vegetale idrolizzata | 20 | Il tenore massimo è indicato per il prodotto liquido contenente il 40 % di materia secca, corrispondente a un tenore massimo di 50 µg/kg nella materia secca. Il tenore deve essere proporzionalmente adeguato a seconda del contenuto di materia secca del prodotto. |
-| " | salsa di soia | 20 | Il tenore massimo è indicato per il prodotto liquido contenente il 40 % di materia secca, corrispondente a un tenore massimo di 50 µg/kg nella materia secca. Il tenore deve essere proporzionalmente adeguato a seconda del contenuto di materia secca del prodotto. |
+| Glicidil esteri degli acidi grassi | alimenti per lattanti, alimenti di proseguimento e alimenti a fini medici speciali destinati a lattanti e bambini piccoli | 50 | in polvere; espressi in glicidolo |
+| " | " | 6 | in forma liquida; espressi in glicidolo |
+| " | oli e grassi vegetali, oli di pesce e oli di altri organismi marini destinati al consumatore o all’uso come ingredienti in derrate alimentari | 1000 | eccetto oli e grassi vegetali, oli di pesce e oli di altri organismi marini destinati alla fabbricazione di alimenti a base di cereali e altri alimenti per lattanti e bambini piccoli; espressi in glicidolo |
+| " | oli e grassi vegetali, oli di pesce e oli di altri organismi marini destinati alla fabbricazione di alimenti a base di cereali e altri alimenti per lattanti e bambini piccoli | 500 | espressi in glicidolo |
+| Somma di 3‑monocloropropandiolo (3‑MCPD) e relativi esteri degli acidi grassi | alimenti per lattanti, alimenti di proseguimento e alimenti a fini medici speciali destinati a lattanti e bambini piccoli | 125 | in polvere; espressi come 3‑MCPD |
+| " | " | 15 | in forma liquida; espressi come 3‑MCPD |
+| " | grassi e oli commestibili di cocco, mais, colza, girasole, semi di soia, palmisti e oli di oliva (composti da oli di oliva raffinati e oli di oliva vergini) | 1 250 | eccetto oli di oliva vergini, oli e grassi vegetali destinati alla fabbricazione di alimenti a base di cereali e altri alimenti per lattanti e bambini piccoli; destinati al consumo umano diretto o all’impiego quali ingredienti di derrate alimentari; espressi come 3‑MCPD; il tenore massimo si applica solo alle miscele di questi grassi e oli se la loro composizione è un segreto aziendale e il titolare della merce non lo conosce e non può scoprirlo |
+| " | grassi e oli commestibili di altre piante (compresi oli di sansa d’oliva), oli di pesce e oli di altri organismi marini | 2 500 | eccetto oli e grassi vegetali, oli di pesce e oli di altri organismi marini destinati alla fabbricazione di alimenti a base di cereali e altri alimenti per lattanti e bambini piccoli; destinati al consumo umano diretto o all’impiego quali ingredienti di derrate alimentari; espressi come 3‑MCPD; il tenore massimo si applica solo alle miscele di questi grassi e oli se la loro composizione è un segreto aziendale e il titolare della merce non lo conosce e non può scoprirlo |
+| " | oli e grassi vegetali, oli di pesce e oli di altri organismi marini destinati alla fabbricazione di alimenti a base di cereali e altri alimenti per lattanti e bambini piccoli | 750 | Se il prodotto è una miscela di diversi oli o grassi di origine botanica identica o diversa, il tenore massimo si applica alla miscela; gli oli e i grassi usati come ingredienti per la miscela devono rispettare il tenore massimo stabilito per l’olio e il grasso; espressi come 3‑MCPD |
+| 3‑MCPD | proteina vegetale idrolizzata | 20 | il tenore massimo è indicato per il prodotto liquido contenente il 40 % di materia secca, corrispondente a un tenore massimo di 50 µg/kg nella materia secca; il tenore deve essere proporzionalmente adeguato a seconda del contenuto di materia secca del prodotto |
+| " | salsa di soia | 20 | il tenore massimo è indicato per il prodotto liquido contenente il 40 % di materia secca, corrispondente a un tenore massimo di 50 µg/kg nella materia secca; il tenore deve essere proporzionalmente adeguato a seconda del contenuto di materia secca del prodotto |
 
 Allegato 5
 
@@ -506,13 +643,15 @@ Allegato 5
 
 5 I tenori massimi espressi in rapporto al grasso non si applicano alle derrate alimentari contenenti < 2 % di grassi. Per le derrate alimentari che contengono meno del 2 % di grassi, il tenore massimo applicabile è il tenore in funzione del prodotto corrispondente al tenore in funzione del prodotto per una derrata alimentare contenente 2 % di grassi, calcolato a partire dal tenore massimo fissato in rapporto al grasso, secondo la seguente formula:
 
-- - Tenore massimo espresso in funzione del prodotto per le derrate alimentari contenenti meno del 2 % di grassi = tenore massimo espresso in rapporto al grasso per queste derrate alimentari × 0,02.
+- Tenore massimo espresso in funzione del prodotto per le derrate alimentari contenenti meno del 2 % di grassi = tenore massimo espresso in rapporto al grasso per queste derrate alimentari × 0,02.
 
 6 I tenori massimi sono fissati per i seguenti parametri:
 
-- - Somma di diossine (OMS-PCDD/F-TEQ): somma di PCDD e PCDF di cui alla parte B, tabella 1
-- - Somma di diossine e dl-PCB (OMS-PCDD/ F-PCB-TEQ): somma di PCDD, PCDF e PCB diossina simili di cui alla parte B, tabella 1
-- - Somma degli iPCB: somma di PCB28, PCB52, PCB101, PCB138, PCB153 e PCB180
+- Somma di diossine (OMS-PCDD/F-TEQ): somma di PCDD e PCDF di cui alla parte B, tabella 1
+
+- Somma di diossine e dl-PCB (OMS-PCDD/ F-PCB-TEQ): somma di PCDD, PCDF e PCB diossina simili di cui alla parte B, tabella 1
+
+- Somma degli iPCB: somma di PCB28, PCB52, PCB101, PCB138, PCB153 e PCB180
 
 ## Parte B: tabella 1
 
@@ -528,48 +667,60 @@ Allegato 5
 | 1 | 2 | 3 | 4 |
 |---|---|---|---|
 | Parametro | Derrata alimentare | Tenore massimo | Osservazioni |
-| Somma di diossine (OMS-PCDD/F-TEQ) | carne di bovini e ovini e prodotti a base di carne di bovini e ovini | 2,5 pg/g | eccetto frattaglie; riferito al grasso |
-| " | carne di pollame e prodotti a base di carne di pollame | 1,75 pg/g | eccetto frattaglie; riferito al grasso |
+| Somma di diossine (OMS-PCDD/F-TEQ) | carne e prodotti a base di carne di bovini, ovini e caprini | 2,5 pg/g | eccetto frattaglie; riferito al grasso |
+| " | carne di pollame e prodotti a base di carne di <br>pollame | 1,75 pg/g | eccetto frattaglie; riferito al grasso |
+| " | carne e prodotti a base di carne di selvaggina da penna | 2 pg/g | eccetto frattaglie; riferito al grasso |
+| " | carne e prodotti a base di carne di coniglio | 1 pg/g | eccetto frattaglie; riferito al grasso |
+| " | carne e prodotti a base di carne di equini | 5 pg/g | eccetto frattaglie; riferito al grasso |
+| " | carne e prodotti a base di carne di cervo | 3 pg/g | eccetto frattaglie; riferito al grasso |
+| " | carne e prodotti a base di carne di cinghiale (*Sus scrofa*) | 5 pg/g | eccetto frattaglie; riferito al grasso |
 | " | carne suina e prodotti a base di carne suina | 1 pg/g | eccetto frattaglie; riferito al grasso |
 | " | derrate alimentari destinate ai lattanti e ai bambini piccoli | 0,1 pg/g | riferito al peso fresco |
-| " | fegato di bovini, pollame e suini e prodotti derivati | 0,3 pg/g | riferito al peso fresco |
+| " | fegato di bovini, caprini, pollame, suini ed equini e prodotti derivati | 0,3 pg/g | riferito al peso fresco |
 | " | fegato di ovini e prodotti derivati | 1,25 pg/g | riferito al peso fresco |
+| " | fegato di selvaggina da penna | 2,5 pg/g |  |
 | " | grasso di bovini e ovini | 2,5 pg/g | riferito al grasso |
 | " | grasso di pollame | 1,75 pg/g | riferito al grasso |
 | " | grasso di suini | 1 pg/g | riferito al grasso |
-| " | latte crudo e prodotti lattiero caseari | 2,5 pg/g | riferito al grasso; compreso grasso del burro |
+| " | latte crudo e prodotti lattiero caseari | 2 pg/g | riferito al grasso; compreso grasso del burro |
 | " | miscele di grassi animali | 1,5 pg/g | riferito al grasso |
 | " | muscolo di anguilla selvatica (*Anguilla anguilla*) e prodotti derivati | 3,5 pg/g | riferito al peso fresco |
 | " | muscolo di pesce d’acqua dolce selvatico | 3,5 pg/g | eccetto specie di pesce diadrome catturate in acqua dolce e prodotti derivati; riferito al peso fresco |
 | " | muscolo di pesce, prodotti della pesca e prodotti derivati | 3,5 pg/g | altri; riferito al peso fresco; crostacei: il tenore massimo si applica al muscolo delle appendici e dell’addome. Granchi e crostacei analoghi *(Brachyura* e *Anomura):* il tenore massimo si applica al muscolo delle appendici |
-| Somma di diossine (OMS-PCDD/F-TEQ) | muscolo di spinarolo selvatico e prodotti derivati | 3,5 pg/g | riferito al peso fresco |
+| " | muscolo di spinarolo selvatico e prodotti derivati | 3,5 pg/g | riferito al peso fresco |
 | " | oli di organismi marini quali olio estratto dal corpo del pesce, dal suo fegato e oli di altri organismi marini destinati al consumo umano | 1,75 pg/g | riferito al grasso |
 | " | oli e grassi vegetali | 0,75 pg/g | riferito al grasso |
-| " | uova di galline e ovoprodotti | 2,5 pg/g | riferito al grasso |
-| Somma di diossine e dl-PCB (OMS-PCDD/ F-PCB-TEQ) | carne di bovini e ovini e prodotti a base di carne di bovini e ovini | 4 pg/g | eccetto frattaglie; riferito al grasso |
-| " | carne di pollame e prodotti a base di carne di pollame | 3 pg/g | eccetto frattaglie; riferito al grasso |
+| " | uova di pollame e ovoprodotti | 2,5 pg/g | eccetto uova di oche; riferito al grasso |
+| Somma di diossine e dl-PCB (OMS-PCDD/ F-PCB-TEQ) | carne e prodotti a base di carne di bovini, ovini e caprini | 4 pg/g | eccetto frattaglie; riferito al grasso |
+| " | carne e prodotti a base di carne di coniglio | 1,5 pg/g | eccetto frattaglie; riferito al grasso |
+| " | carne e prodotti a base di carne di equini | 10 pg/g | eccetto frattaglie; riferito al grasso |
+| " | carne e prodotti a base di carne di cervo | 7,5 pg/g | eccetto frattaglie; riferito al grasso |
+| " | carne e prodotti a base di carne di cinghiale (*Sus scrofa*) | 10 pg/g | eccetto frattaglie; riferito al grasso |
+| " | carne di pollame e prodotti a base di carne di <br>pollame | 3 pg/g | eccetto frattaglie; riferito al grasso |
+| " | carne e prodotti a base di carne di selvaggina da penna | 4 pg/g | eccetto frattaglie; riferito al grasso |
 | " | carne suina e prodotti a base di carne suina | 1,25 pg/g | eccetto frattaglie; riferito al grasso |
 | " | derrate alimentari destinate ai lattanti e ai bambini piccoli | 0,2 pg/g | riferito al peso fresco |
-| " | fegato di bovini, pollame e suini e prodotti derivati | 0,5 pg/g | riferito al peso fresco |
+| " | fegato di bovini, caprini, pollame, suini ed equini e prodotti derivati | 0,5 pg/g | riferito al peso fresco |
 | " | fegato di ovini e prodotti derivati | 2 pg/g | riferito al peso fresco |
 | " | fegato di pesce e prodotti derivati | 20 pg/g | eccetto oli di organismi marini quali olio estratto dal corpo del pesce, dal suo fegato e oli di altri organismi marini destinati al consumo umano; riferito al peso fresco |
+| " | fegato di selvaggina da penna | 5 pg/g |  |
 | " | grasso di bovini e ovini | 4 pg/g | riferito al grasso |
 | " | grasso di pollame | 3 pg/g | riferito al grasso |
 | " | grasso di suini | 1,25 pg/g | riferito al grasso |
-| " | latte crudo e prodotti lattiero caseari | 5,5 pg/g | riferito al grasso; compreso grasso del burro |
-| Somma di diossine e dl-PCB (OMS-PCDD/ F-PCB-TEQ) | miscele di grassi animali | 2,5 pg/g | riferito al grasso |
+| " | latte crudo e prodotti lattiero caseari | 4 pg/g | riferito al grasso; compreso grasso del burro |
+| " | miscele di grassi animali | 2,5 pg/g | riferito al grasso |
 | " | muscolo di anguilla selvatica (*Anguilla anguilla*) e prodotti derivati | 10 pg/g | riferito al peso fresco |
 | " | muscolo di pesce d’acqua dolce selvatico | 6,5 pg/g | eccetto specie di pesce diadrome catturate in acqua dolce e prodotti derivati; riferito al peso fresco |
 | " | muscolo di pesce, prodotti della pesca e prodotti derivati | 6,5 pg/g | altri; riferito al peso fresco; crostacei: il tenore massimo si applica al muscolo delle appendici e dell’addome. Granchi e crostacei analoghi *(Brachyura* e *Anomura):* il tenore massimo si applica al muscolo delle appendici |
 | " | muscolo di spinarolo selvatico e prodotti derivati | 6,5 pg/g | riferito al peso fresco |
 | " | oli di organismi marini quali olio estratto dal corpo del pesce, dal suo fegato e oli di altri organismi marini destinati al consumo umano | 6 pg/g | riferito al grasso |
 | " | oli e grassi vegetali | 1,25 pg/g | riferito al grasso |
-| " | uova di galline e ovoprodotti | 5 pg/g | riferito al grasso |
-| Somma degli iPCB | carne di bovini e ovini e prodotti a base di carne di bovini e ovini | 40 ng/g | eccetto frattaglie; riferito al grasso |
+| " | uova di pollame e ovoprodotti | 5 pg/g | eccetto uova di oche; riferito al grasso |
+| Somma degli iPCB | carne e prodotti a base di carne di bovini, ovini e caprini | 40 ng/g | eccetto frattaglie; riferito al grasso |
 | " | carne di pollame e prodotti a base di carne di pollame | 40 ng/g | eccetto frattaglie; riferito al grasso |
 | " | carne suina e prodotti a base di carne suina | 40 ng/g | eccetto frattaglie; riferito al grasso |
 | " | derrate alimentari destinate ai lattanti e ai bambini piccoli | 1 ng/g | riferito al peso fresco |
-| Somma degli iPCB | fegato di bovini, pollame e suini e prodotti derivati | 3 ng/g | riferito al peso fresco |
+| " | fegato di bovini, caprini, pollame, suini ed equini e prodotti derivati | 3,0 ng/g | riferito al peso fresco |
 | " | fegato di ovini e prodotti derivati | 3 ng/g | riferito al peso fresco |
 | " | fegato di pesce e prodotti derivati | 200 ng/g | eccetto oli di organismi marini quali olio estratto dal corpo del pesce, dal suo fegato e oli di altri organismi marini destinati al consumo umano; riferito al peso fresco |
 | " | grasso di bovini e ovini | 40 ng/g | riferito al grasso |
@@ -583,7 +734,7 @@ Allegato 5
 | " | muscolo di spinarolo selvatico e prodotti derivati | 200 ng/g | riferito al peso fresco |
 | " | oli di organismi marini quali olio estratto dal corpo del pesce, dal suo fegato e oli di altri organismi marini destinati al consumo umano | 200 ng/g | riferito al grasso |
 | " | oli e grassi vegetali | 40 ng/g | riferito al grasso |
-| " | uova di galline e ovoprodotti | 40 ng/g | riferito al grasso |
+| " | uova di pollame e ovoprodotti | 40 ng/g | eccetto uova di oche; riferito al grasso |
 
 Allegato 6
 
@@ -609,6 +760,7 @@ Allegato 6
 |---|---|---|---|
 | Sostanza | Derrata alimentare | Tenore massimo<br>(µg/kg) | Osservazioni |
 | Benzo(a)pirene | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli | 1 |  |
+| " | alimenti di origine vegetale in polvere per la preparazione di bevande | 10 | eccetto fave di cacao e fibra di cacao e prodotti da esse derivati |
 | " | alimenti dietetici a fini medici speciali destinati specificamente ai lattanti | 1 |  |
 | " | alimenti per lattanti e alimenti di proseguimento | 1 | compresi latte per lattanti e latte di proseguimento |
 | " | carne e prodotti a base di carne | 5 | trattati termicamente; per la vendita al consumatore |
@@ -628,6 +780,7 @@ Allegato 6
 | " | spezie | 10 | essiccate; eccetto cardamomo e *Capsicum*spp*.*affumicato |
 | " | spratti (*Sprattus sprattus*) | 5 | compresi spratti in scatola; affumicati |
 | Somma di benzo(a)pirene, benzo(a)antracene, benzo(b)fluorantene e crisene | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli | 1 |  |
+| " | alimenti di origine vegetale in polvere per la preparazione di bevande | 50 | eccetto fave di cacao e fibra di cacao e prodotti da esse derivati |
 | " | alimenti dietetici a fini medici speciali destinati specificamente ai lattanti | 1 |  |
 | " | alimenti per lattanti e alimenti di proseguimento | 1 | compresi latte per lattanti e latte di proseguimento |
 | " | carne e prodotti a base di carne | 30 | trattati termicamente; per la vendita al consumatore finale |
@@ -675,17 +828,180 @@ Allegato 8
 
 1 I tenori massimi si applicano alla parte commestibile delle derrate alimentari, salvo disposizioni contrarie.
 
+2 I tenori massimi di alcaloidi pirrolizidinici si riferiscono:
+
+2.1 al limite inferiore della somma delle seguenti 21 sostanze:
+
+– intermedina/licosamina, intermedina N-ossido/licosamina N-ossido, senecionina/senecivernina, senecionina N-ossido/senecivernina N-ossido, senecifillina, senecifillina N-ossido;
+
+– retrorsina, retrorsina N-ossido, echimidina, echimidina N-ossido;
+
+– lasiocarpina, lasiocarpina N-ossido;
+
+– senchirchina;
+
+– europina, europina N-ossido;
+
+– eliotrina ed eliotrina N-ossido; e
+
+2.2 dei seguenti 14 alcaloidi pirrolizidinici aggiuntivi, di cui si sa che possono coeluire con uno o più dei 21 alcaloidi pirrolizidinici identificati sopra, ricorrendo ad alcuni metodi di analisi attualmente utilizzati:
+
+– indicina, echinatina, rinderina (possibile coeluizione con licosamina/intermedina);
+
+– indicina N-ossido, echinatina N-ossido, rinderina N-ossido (possibile coeluizione con licosamina N-ossido/intermedina N-ossido);
+
+– integerrimina (possibile coeluizione con senecivernina e senecionina);
+
+– integerrimina N-ossido (possibile coeluizione con senecivernina N-ossido e senecionina N-ossido);
+
+– eliosupina (possibile coeluizione con echimidina);
+
+– eliosupina N-ossido (possibile coeluizione con echimidina N-ossido);
+
+– spartioidina (possibile coeluizione con senecifillina);
+
+– spartioidina N-ossido (possibile coeluizione con senecifillina N-ossido);
+
+– usaramina (possibile coeluizione con retrorsina);
+
+– usaramina N-ossido (possibile coeluizione con retrorsina N-ossido).
+
+2.3 Gli alcaloidi pirrolizidinici identificabili singolarmente e separatamente con i metodi di analisi utilizzati devono essere quantificati e inclusi nella somma.
+
+3 I tenori massimi per gli alcaloidi oppiacei si riferiscono alla somma di morfina e codeina, dove al tenore di codeina è applicato un fattore di 0,2. Il tenore massimo si riferisce pertanto alla somma di morfina + 0,2 × codeina.
+
+4 Per la frutta, la verdura e i cereali si fa riferimento ai prodotti elencati nella rispettiva categoria secondo la definizione di cui all’allegato 1 OAOVA[^22]. Il tenore massimo per la frutta non si applica alla frutta a guscio.
+
+5 Il tenore massimo per l’acido cianidrico, compreso l’acido cianidrico combinato con glicosidi cianogenetici, non si applica ai semi di lino non trasformati interi, macinati, moliti, frantumati o tritati e alle mandorle amare non trasformate intere, macinate, molite, frantumate o tritate destinate al consumatore in piccole quantità laddove vi è l’avvertenza «Da consumarsi previa cottura. Non consumare crudi!». I semi di lino non trasformati interi, macinati, moliti, frantumati o tritati che presentano l’avvertenza devono rispettare il tenore massimo di 250 mg/kg di acido cianidrico.
+
 ## Parte B: tabella
 
 | 1 | 2 | 3 | 4 |
 |---|---|---|---|
 | Sostanza | Derrata alimentare | Tenore massimo | Osservazioni |
-| Acido cianidrico, compreso lʼacido cianidrico legato in glicosidi cianogenici | Semi di albicocca | 20 mg/kg | non trasformati interi, macinati, moliti, frantumati, tritati immessi sul mercato per il consumatore finale |
-| Acido erucico | alimenti con aggiunta di oli e grassi vegetali | 50 g/kg | eccetto alimenti per lattanti e alimenti di proseguimento; il tenore massimo si riferisce al tenore di acido erucico, calcolato sul tenore totale di acidi grassi nella componente lipidica degli alimenti |
-| " | alimenti per lattanti e alimenti di proseguimento | 10 g/kg | il tenore massimo si riferisce al tenore di acido erucico, calcolato sul tenore totale di acidi grassi nella componente lipidica degli alimenti |
-| " | oli e grassi vegetali | 50 g/kg | il tenore massimo si riferisce al tenore di acido erucico, calcolato sul tenore totale di acidi grassi nella componente lipidica degli alimenti |
-| Atropina | alimenti a base di cereali e altri alimenti destinati a lattanti e bambini piccoli contenenti miglio, sorgo, grano saraceno o loro prodotti derivati | 1 µg/kg | riferito ai prodotti nella forma in cui vengono messi in vendita |
-| Scopolamina | alimenti a base di cereali e altri alimenti destinati a lattanti e bambini piccoli contenenti miglio, sorgo, grano saraceno o loro prodotti derivati | 1 µg/kg | riferito ai prodotti nella forma in cui vengono messi in vendita |
+| Atropina | alimenti a base di cereali e altri alimenti destinati a lattanti e bambini piccoli contenenti miglio, sorgo, grano saraceno, mais o loro prodotti derivati | 1 µg/kg | riferito ai prodotti nella forma in cui vengono messi in vendita |
+| Acido cianidrico, compreso lʼacido cianidrico legato in glicosidi cianogenici | farina di manioca e farina di tapioca | 10 mg/kg |  |
+| " | mandorle | 35 mg/kg | non trasformate intere, macinate, molite, frantumate o tritate destinate al consumatore |
+| " | radice di manioca | 50 mg/kg | fresca, pelata |
+| " | semi di albicocca | 20 mg/kg | non trasformati interi, macinati, moliti, frantumati o tritati destinati al consumatore |
+| " | semi di lino | 250 mg/kg | non trasformati interi, macinati, moliti, frantumati o tritati, eccetto i semi di lino destinati al consumatore |
+| " | semi di lino | 150 mg/kg | non trasformati interi, macinati, moliti, frantumati o tritati destinati al consumatore |
+| Acido erucico | oli e grassi vegetali | 20 g/kg | eccetto olio di camelina, olio di senape e olio di borragine; destinati al consumo umano diretto o all’impiego quali ingredienti di derrate alimentari; il tenore massimo si riferisce al tenore di acido erucico, calcolato sul tenore totale di acidi grassi nella componente lipidica degli alimenti |
+| " | olio di camelina, olio di senape e olio di borragine | 50 g/kg | se autorizzato dall’autorità competente, il tenore massimo non si applica all’olio di senape prodotto e consumato a livello locale; il tenore massimo si riferisce al tenore di acido erucico, calcolato sul tenore totale di acidi grassi nella componente lipidica degli alimenti |
+| " | senape | 35 g/kg | il tenore massimo si riferisce al tenore di acido erucico; calcolato sul tenore totale di acidi grassi nella componente lipidica degli alimenti |
+| Alcaloidi oppiacei | prodotti da forno contenenti semi di papavero o relativi prodotti trasformati | 1,5 mg/kg |  |
+| " | semi di papavero | 20 mg/kg | macinati o moliti destinati al consumatore |
+| Alcaloidi pirrolizidinici | borragine, levistico, maggiorana e origano | 1000 µg/kg | essiccati |
+| " | erbe | 400 µg/kg | eccetto borragine, levistico, maggiorana e origano; essiccati |
+| " | foglie di borragine | 750 µg/kg | fresche o congelate; destinate ai consumatori |
+| " | infusioni a base di erbe di rooibos, anice (*Pimpinella anisum*), melissa, camomilla, timo, menta peperita, verbena odorosa | 400 µg/kg | comprese miscele composte esclusivamente di tali erbe essiccate; eccetto e infusioni a base di erbe destinate a lattanti e bambini piccoli; essiccate |
+| " | integratori alimentari contenenti ingredienti a base di erbe, compresi gli estratti | 400 µg/kg | eccetto integratori alimentari a base di polline |
+| " | integratori alimentari a base di polline | 500 µg/kg |  |
+| " | semi di cumino | 400 µg/kg |  |
+| " | tè (*Camellia sinensis*) | 150 µg/kg | compreso tè aromatizzato; eccetto tè destinato a lattanti e bambini piccoli; essiccato |
+| " | tè (*Camellia sinensis*) e infusione a base di erbe destinati a lattanti e bambini piccoli | 75 µg/kg | compreso tè aromatizzato; essiccato |
+| " | tè (*Camellia sinensis*) e infusioni a base di erbe destinati a lattanti e bambini piccoli | 1 µg/kg | compreso tè aromatizzato; liquido |
+| " | tè di erbe | 200 µg/kg | eccetto rooibos, anice (*Pimpinella anisum*), melissa, camomilla, timo, menta peperita, verbena odorosa e infusioni a base di erbe destinate a lattanti e bambini piccoli; essiccati |
+| " | polline e prodotti a base di polline | 500 µg/kg |  |
+| Scopolamina | alimenti a base di cereali e altri alimenti destinati a lattanti e bambini piccoli contenenti miglio, sorgo, grano saraceno, mais o loro prodotti derivati | 1 µg/kg | riferito ai prodotti nella forma in cui vengono messi in vendita |
+| Alcaloidi tropanici (somma di atropina e scopolamina) | grano saraceno | 10 µg/kg | non trasformato o destinato ai consumatori |
+| " | infusione a base di erbe di semi di anice | 50 µg/kg | essiccate |
+| " | mais | 15 µg/kg | non trasformato; eccetto mais non trasformato destinato alla molitura ad umido e popcorn di mais non trasformato |
+| " | mais | 5 µg/kg | destinato ai consumatori |
+| " | miglio | 5 µg/kg | non trasformato o destinato ai consumatori |
+| " | popcorn di mais | 5 µg/kg |  |
+| " | prodotti di macinazione di grano saraceno | 10 µg/kg |  |
+| " | prodotti di macinazione di miglio, sorgo e mais | 5 µg/kg |  |
+| " | sorgo | 5 µg/kg | non trasformato o destinato ai consumatori |
+| " | tè di erbe | 0,2 µg/kg | liquido |
+| " | tè di erbe | 25 µg/kg | essiccate; eccetto infusione a base di erbe di semi di anice |
+
+Allegato 8a
+
+(art. 2 cpv. 3 lett. h<sup>bis</sup>, 4 cpv. 4, 5 cpv. 1 e 2 nonché 7 cpv. 1)
+
+# Tenori massimi per i PFAS
+
+## Parte A: spiegazioni
+
+1 I tenori massimi si applicano alla somma degli stereoisomeri lineari e ramificati, indipendentemente dalla separazione cromatografica.
+
+2 Per la somma di acido perfluoroottansulfonico (PFOS), acido perfluoroottanoico (PFOA), acido perfluorononanoico (PFNA) e acido perfluoroesano sulfonico (PFHxS), i tenori massimi si applicano alle concentrazioni lower bound, che sono calcolate ipotizzando che tutti i valori inferiori al limite di quantificazione siano pari a zero.
+
+3 Qualora i pesci siano destinati a essere consumati per intero, i tenori massimi si applicano all’intero pesce.
+
+4 Per i prodotti in scatola le analisi sono effettuate su tutto il contenuto del barattolo.
+
+## Parte B: tabella
+
+| 1 | 2 | 3 | 4 |
+|---|---|---|---|
+| Parametro | Derrata alimentare | Tenore massimo<br>(µg/kg) | Osservazioni |
+| PFOS | crostacei | 3 | muscolo delle appendici e dell’addome; riferito al peso fresco |
+| " | granchi e crostacei analoghi (*Brachyura* e *Anomura*) | 3 | muscolo delle appendici; riferito al peso fresco |
+| " | molluschi bivalvi | 3 | riferito al peso fresco |
+| " | muscolo di pesce | 2 | altri; riferito al peso fresco |
+| " | uova | 1 | riferito al peso fresco |
+| " | muscolo di pesce dei seguenti pesci: aringa del Baltico (*Clupea harengus membras*) bottatrice (*Lota lota*) cefalo (*Mugil cephalus*) coregone bianco (*Coregonus albula* e *Coregonus vandesius*) lampreda di mare (*Petromyzon marinus*) luccio (specie *Esox*) lupo di mare (specie *Anarhichas*) palamita (specie *Sarda* e *Orcynopsis*) passera (*Platichthys flesus* e *Glyptocephalus cynoglossus*) platessa (specie *Pleuronectes* e *Lepidopsetta*) pesce gatto di mare (specie *Silurus* e *Pangasius*) *Phosichthys argenteus* salmone selvatico e trota selvatica (specie *Salmo* e *Oncorhynchus* *selvatiche*) sardina (specie *Sardina*) spigola (specie *Dicentrarchus*) spratto (*Sprattus sprattus*) suri/sugarelli (*Trachurus trachurus*) tinca (*Tinca tinca*) | 7 | se non destinati alla produzione di alimenti per lattanti e per bambini piccoli; riferito al peso fresco |
+| " | muscolo di pesce dei seguenti pesci: abramide (specie *Abramis*) acciuga (specie *Engraulis*) anguilla (specie *Anguilla*) barbo (*Barbus barbus*) coregone (specie *Coregonus*) luccioperca (specie *Sander*) pesce persico (P*erca fluviatilis*) salmerino (specie *Salvelinus*) sperlano (specie *Osmerus*) triotto rosso (*Rutilus rutilus*) | 35 | se non destinati alla produzione di alimenti per lattanti e per bambini piccoli; riferito al peso fresco |
+| " | muscolo di pesce dei seguenti pesci: abramide (specie *Abramis*) acciuga (specie *Engraulis*) anguilla (specie *Anguilla*) aringa del Baltico (*Clupea harengus membras*) barbo (*Barbus barbus*) bottatrice (*Lota lota*) cefalo (*Mugil cephalus*) coregone (specie *Coregonus*) spratto (*Sprattus sprattus*) coregone bianco (*Coregonus albula* e *Coregonus vandesius*) lampreda di mare (*Petromyzon marinus*) luccio (specie *Esox*) luccioperca (specie *Sander*) lupo di mare (specie *Anarhichas*) palamita (specie *Sarda* e *Orcynopsis*) passera (*Platichthys flesus* e *Glyptocephalus cynoglossus*) pesce gatto di mare (specie *Silurus* e *Pangasius*) pesce persico (P*erca fluviatilis*) *Phosichthys argenteus* platessa (specie *Pleuronectes* e *Lepidopsetta*) salmerino (specie *Salvelinus*) salmone selvatico e trota selvatica (specie *Salmo* e *Oncorhynchus selvatiche*) sardina (specie *Sardina*) sperlano (specie *Osmerus*) spigola (specie *Dicentrarchus*) suri/sugarelli (*Trachurus trachurus*) tinca (*Tinca tinca*) triotto rosso (*Rutilus rutilus*) | 2 | se destinati alla produzione di alimenti per lattanti e per bambini piccoli |
+| " | carne di bovini, suini e pollame | 0,3 | riferito al peso fresco |
+| " | carne di ovini | 1 | riferito al peso fresco |
+| " | carne di selvaggina | 5 | eccetto carne di orso; riferito al peso fresco |
+| " | frattaglie di bovini, ovini, suini e pollame | 6 | riferito al peso fresco |
+| " | frattaglie di selvaggina | 50 | eccetto frattaglie di orso; riferito al peso fresco |
+| PFOA | crostacei | 0,7 | muscolo delle appendici e dell’addome; riferito al peso fresco |
+| " | granchi e crostacei analoghi (*Brachyura* e *Anomura*) | 0,7 | muscolo delle appendici; riferito al peso fresco |
+| " | molluschi bivalvi | 0,7 | riferito al peso fresco |
+| " | muscolo di pesce | 0,2 | altri; riferito al peso fresco |
+| " | uova | 0,3 | riferito al peso fresco |
+| " | muscolo di pesce dei seguenti pesci: aringa del Baltico (*Clupea harengus membras*) bottatrice (*Lota lota*) cefalo (*Mugil cephalus*) coregone bianco (*Coregonus albula* e *Coregonus vandesius*) lampreda di mare (*Petromyzon marinus*) luccio (specie *Esox*) lupo di mare (specie *Anarhichas*) palamita (specie *Sarda* e *Orcynopsis*) passera (*Platichthys flesus* e *Glyptocephalus cynoglossus*) pesce gatto di mare (specie *Silurus* e *Pangasius*) platessa (specie *Pleuronectes* e *Lepidopsetta*) *Phosichthys argenteus* salmone selvatico e trota selvatica (specie *Salmo* e *Oncorhynchus selvatiche*) sardina (specie *Sardina*) spratto (*Sprattus sprattus*) spigola (specie *Dicentrarchus*) suri/sugarelli (*Trachurus trachurus*) tinca (*Tinca tinca*) | 1 | se non destinati alla produzione di alimenti per lattanti e per bambini piccoli; riferito al peso fresco |
+| " | muscolo di pesce dei seguenti pesci: abramide (specie *Abramis*) acciuga (specie *Engraulis*) anguilla (specie *Anguilla*) barbo (*Barbus barbus*) coregone (specie *Coregonus*) luccioperca (specie *Sander*) salmerino (specie *Salvelinus*) pesce persico (P*erca fluviatilis*) sperlano (specie *Osmerus*) triotto rosso (*Rutilus rutilus*) | 8 | se non destinati alla produzione di alimenti per lattanti e per bambini piccoli; riferito al peso fresco |
+| " | muscolo di pesce dei seguenti pesci: acciuga (specie *Engraulis*) abramide (specie *Abramis*) anguilla (specie *Anguilla*) aringa del Baltico (*Clupea harengus membras*) barbo (*Barbus barbus*) bottatrice (*Lota lota*) cefalo (*Mugil cephalus*) coregone (specie *Coregonus)* coregone bianco (*Coregonus albula* e *Coregonus vandesius*) lampreda di mare (*Petromyzon marinus*) luccio (specie *Esox*) luccioperca (specie *Sander*) lupo di mare (specie *Anarhichas*) palamita (specie *Sarda* e *Orcynopsis*) passera (*Platichthys flesus* e *Glyptocephalus cynoglossus*) pesce gatto di mare (specie *Silurus* e *Pangasius*) pesce persico (P*erca fluviatilis*) *Phosichthys argenteus* platessa (specie *Pleuronectes* e *Lepidopsetta*) salmerino (specie *Salvelinus*) salmone selvatico e trota selvatica (specie *Salmo* e *Oncorhynchus selvatiche*) sardina (specie *Sardina*) sperlano (specie *Osmerus*) spigola (specie *Dicentrarchus*) spratto (*Sprattus sprattus*) suri/sugarelli (*Trachurus trachurus*) tinca (*Tinca tinca*) triotto rosso (*Rutilus rutilus*) | 0,2 | se destinati alla produzione di alimenti per lattanti e per bambini piccoli |
+| " | carne di bovini, suini e pollame | 0,8 | riferito al peso fresco |
+| " | carne di ovini | 0,2 | riferito al peso fresco |
+| " | carne di selvaggina | 3,5 | eccetto carne di orso; riferito al peso fresco |
+| " | frattaglie di bovini, ovini, suini e pollame | 0,7 | riferito al peso fresco |
+| " | frattaglie di selvaggina | 25 | eccetto frattaglie di orso; riferito al peso fresco |
+| PFNA | crostacei | 1 | muscolo delle appendici e dell’addome; riferito al peso fresco |
+| " | granchi e crostacei analoghi (*Brachyura* e *Anomura*) | 1 | muscolo delle appendici; riferito al peso fresco |
+| " | molluschi bivalvi | 1 | riferito al peso fresco |
+| " | muscolo di pesci | 0,5 | altri; riferito al peso fresco |
+| " | uova | 0,7 | riferito al peso fresco |
+| " | muscolo di pesce dei seguenti pesci: aringa del Baltico (*Clupea harengus membras*) bottatrice (*Lota lota*) cefalo (*Mugil cephalus*) coregone bianco (*Coregonus albula* e *Coregonus vandesius*) lampreda di mare (*Petromyzon marinus*) luccio (specie *Esox*) lupo di mare (specie *Anarhichas*) palamita (specie *Sarda* e *Orcynopsis*) passera (*Platichthys flesus* e *Glyptocephalus cynoglossus*) pesce gatto di mare (specie *Silurus* e *Pangasius*) platessa (specie *Pleuronectes* e *Lepidopsetta*) *Phosichthys argenteus* salmone selvatico e trota selvatica (specie *Salmo* e *Oncorhynchus selvatiche*) sardina (specie *Sardina*) spigola (specie *Dicentrarchus*) spratto (*Sprattus sprattus*) suri/sugarelli (*Trachurus trachurus*) tinca (*Tinca tinca*) | 2,5 | se non destinati alla produzione di alimenti per lattanti e per bambini piccoli; riferito al peso fresco |
+| " | muscolo di pesce dei seguenti pesci: abramide (specie *Abramis*) acciuga (specie *Engraulis*) anguilla (specie *Anguilla*) barbo (*Barbus barbus*) coregone (specie *Coregonus*) luccioperca (specie *Sander*) pesce persico (*Perca fluviatilis*) salmerino (specie *Salvelinus*) sperlano (specie *Osmerus*) Triotto rosso (*Rutilus rutilus*) | 8 | se non destinati alla produzione di alimenti per lattanti e per bambini piccoli; riferito al peso fresco |
+| " | muscolo di pesce dei seguenti pesci: abramide (specie *Abramis*) acciuga (specie *Engraulis*) anguilla (specie *Anguilla*) aringa del Baltico (*Clupea harengus membras*) barbo (*Barbus barbus*) bottatrice (*Lota lota*) cefalo (*Mugil cephalus*) coregone (specie *Coregonus*) coregone bianco (*Coregonus albula* e *Coregonus vandesius*) lampreda di mare (*Petromyzon marinus*) luccio (specie *Esox*) luccioperca (specie *Sander*) lupo di mare (specie *Anarhichas*) palamita (specie *Sarda* e *Orcynopsis*) passera (*Platichthys flesus* e *Glyptocephalus cynoglossus*) pesce persico (*Perca fluviatilis*) pesce gatto di mare (specie *Silurus* e *Pangasius*) *Phosichthys argenteus* platessa (specie *Pleuronectes* e *Lepidopsetta*) salmerino (specie *Salvelinus*) salmone selvatico e trota selvatica (specie *Salmo* e *Oncorhynchus selvatiche*) sardina (specie *Sardina*) sperlano (specie *Osmerus*) spigola (specie *Dicentrarchus*) spratto (*Sprattus sprattus*) suri/sugarelli (*Trachurus trachurus*) tinca (*Tinca tinca*) triotto rosso (*Rutilus rutilus*) | 0,5 | se destinati alla produzione di alimenti per lattanti e per bambini piccoli |
+| " | carne di bovini, suini e pollame | 0,2 | riferito al peso fresco |
+| " | carne di ovini | 0,2 | riferito al peso fresco |
+| " | carne di selvaggina | 1,5 | eccetto carne di orso; riferito al peso fresco |
+| " | frattaglie di bovini, ovini, suini e pollame | 0,4 | riferito al peso fresco |
+| " | frattaglie di selvaggina | 45 | eccetto frattaglie di orso; riferito al peso fresco |
+| PFHxS | crostacei | 1,5 | muscolo delle appendici e dell’addome; riferito al peso fresco |
+| " | granchi e crostacei analoghi (*Brachyura* e *Anomura*) | 1,5 | muscolo delle appendici; riferito al peso fresco |
+| " | molluschi bivalvi | 1,5 | riferito al peso fresco |
+| " | muscolo di pesci | 0,2 | altri; riferito al peso fresco |
+| " | uova | 0,3 | riferito al peso fresco |
+| " | muscolo di pesce dei seguenti pesci: aringa del Baltico (*Clupea harengus membras*) bottatrice (*Lota lota*) cefalo (*Mugil cephalus*) coregone bianco (*Coregonus albula* e *Coregonus vandesius*) lampreda di mare (*Petromyzon marinus*) luccio (specie *Esox*) lupo di mare (specie *Anarhichas*) palamita (specie *Sarda* e *Orcynopsis*) passera (*Platichthys flesus* e *Glyptocephalus cynoglossus*) pesce gatto di mare (specie *Silurus* e *Pangasius*) platessa (specie *Pleuronectes* e *Lepidopsetta*) *Phosichthys argenteus* salmone selvatico e trota selvatica (specie *Salmo* e *Oncorhynchus selvatiche*) sardina (specie *Sardina*) spigola (specie *Dicentrarchus*) spratto (*Sprattus sprattus*) suri/sugarelli (*Trachurus trachurus*) tinca (*Tinca tinca*) | 0,2 | se non destinati alla produzione di alimenti per lattanti e per bambini piccoli; riferito al peso fresco |
+| " | muscolo di pesce dei seguenti pesci: abramide (specie *Abramis*) acciuga (specie *Engraulis*) anguilla (specie *Anguilla*) barbo (*Barbus barbus*) coregone (specie *Coregonus*) luccioperca (specie *Sander*) pesce persico (*Perca fluviatilis*) salmerino (specie *Salvelinus*) sperlano (specie *Osmerus*) Triotto rosso (*Rutilus rutilus*) | 1,5 | se non destinati alla produzione di alimenti per lattanti e per bambini piccoli; riferito al peso fresco |
+| " | muscolo di pesce dei seguenti pesci: abramide (specie *Abramis*) acciuga (specie *Engraulis*) anguilla (specie *Anguilla*) aringa del Baltico (*Clupea harengus membras*) barbo (*Barbus barbus*) bottatrice (*Lota lota*) cefalo (*Mugil cephalus*) coregone (specie *Coregonus*) coregone bianco (*Coregonus albula* e *Coregonus vandesius*) lampreda di mare (*Petromyzon marinus*) luccio (specie *Esox*) luccioperca (specie *Sander*) lupo di mare (specie *Anarhichas*) palamita (specie *Sarda* e *Orcynopsis*) passera (*Platichthys flesus* e *Glyptocephalus cynoglossus*) pesce persico (*Perca fluviatilis*) pesce gatto di mare (specie *Silurus* e *Pangasius*) *Phosichthys argenteus* platessa (specie *Pleuronectes* e *Lepidopsetta*) salmerino (specie *Salvelinus*) salmone selvatico e trota selvatica (specie *Salmo* e *Oncorhynchus selvatiche*) sardina (specie *Sardina*) sperlano (specie *Osmerus*) spigola (specie *Dicentrarchus*) spratto (*Sprattus sprattus*) suri/sugarelli (*Trachurus trachurus*) tinca (*Tinca tinca*) triotto rosso (*Rutilus rutilus*) | 0,2 | se destinati alla produzione di alimenti per lattanti e per bambini piccoli |
+| " | carne di bovini, suini e pollame | 0,2 | riferito al peso fresco |
+| " | carne di ovini | 0,2 | riferito al peso fresco |
+| " | carne di selvaggina | 0,6 | eccetto carne di orso; riferito al peso fresco |
+| " | frattaglie di bovini, ovini, suini e pollame | 0,5 | riferito al peso fresco |
+| " | frattaglie di selvaggina | 3 | eccetto frattaglie di orso; riferito al peso fresco |
+| Somma di PFOS, PFOA, PFNA e PFHxS | crostacei | 5 | muscolo delle appendici e dell’addome; riferito al peso fresco |
+| " | granchi e crostacei analoghi (*Brachyura* e *Anomura*) | 5 | muscolo delle appendici; riferito al peso fresco |
+| " | molluschi bivalvi | 5 | riferito al peso fresco |
+| " | muscolo di pesci | 2 | altri; riferito al peso fresco |
+| " | uova | 1,7 | riferito al peso fresco |
+| " | muscolo di pesce dei seguenti pesci: aringa del Baltico (*Clupea harengus membras*) bottatrice (*Lota lota*) cefalo (*Mugil cephalus*) coregone bianco (*Coregonus albula* e *Coregonus vandesius*) lampreda di mare (*Petromyzon marinus*) luccio (specie *Esox*) lupo di mare (specie *Anarhichas*) palamita (specie *Sarda* e *Orcynopsis*) passera (*Platichthys flesus* e *Glyptocephalus cynoglossus*) pesce gatto di mare (specie *Silurus* e *Pangasius*) platessa (specie *Pleuronectes* e *Lepidopsetta*) *Phosichthys argenteus* salmone selvatico e trota selvatica (specie *Salmo* e *Oncorhynchus selvatiche*) sardina (specie *Sardina*) spigola (specie *Dicentrarchus*) spratto (*Sprattus sprattus*) suri/sugarelli (*Trachurus trachurus*) tinca (*Tinca tinca*) | 8 | se non destinati alla produzione di alimenti per lattanti e per bambini piccoli; riferito al peso fresco |
+| " | muscolo di pesce dei seguenti pesci: abramide (specie *Abramis*) acciuga (specie *Engraulis*) anguilla (specie *Anguilla*) barbo (*Barbus barbus*) coregone (specie *Coregonus*) luccioperca (specie *Sander*) pesce persico (*Perca fluviatilis*) salmerino (specie *Salvelinus*) sperlano (specie *Osmerus*) triotto rosso (*Rutilus rutilus*) | 45 | se non destinati alla produzione di alimenti per lattanti e per bambini piccoli; riferito al peso fresco |
+| " | muscolo di pesce dei seguenti pesci: abramide (specie *Abramis*) acciuga (specie *Engraulis*) anguilla (specie *Anguilla*) aringa del Baltico (*Clupea harengus membras*) barbo (*Barbus barbus*) bottatrice (*Lota lota*) cefalo (*Mugil cephalus*) coregone (specie *Coregonus*) coregone bianco (*Coregonus albula* e *Coregonus vandesius*) lampreda di mare (*Petromyzon marinus*) luccio (specie *Esox*) luccioperca (specie *Sander*) lupo di mare (specie *Anarhichas*) palamita (specie *Sarda* e *Orcynopsis*) passera (*Platichthys flesus* e *Glyptocephalus cynoglossus*) pesce persico (*Perca fluviatilis*) pesce gatto di mare (specie *Silurus* e *Pangasius*) *Phosichthys argenteus* platessa (specie *Pleuronectes* e *Lepidopsetta*) salmerino (specie *Salvelinus*) salmone selvatico e trota selvatica (specie *Salmo* e *Oncorhynchus selvatiche*) sardina (specie *Sardina*) sperlano (specie *Osmerus*) spigola (specie *Dicentrarchus*) spratto (*Sprattus sprattus*) suri/sugarelli (*Trachurus trachurus*) tinca (*Tinca tinca*) triotto rosso (*Rutilus rutilus*) | 2 | se destinati alla produzione di alimenti per lattanti e per bambini piccoli |
+| " | carne di bovini, suini e pollame | 1,3 | riferito al peso fresco |
+| " | carne di ovini | 1,6 | riferito al peso fresco |
+| " | carne di selvaggina | 9 | eccetto carne di orso; riferito al peso fresco |
+| " | frattaglie di boni, ovini, suini e pollame | 8 | riferito al peso fresco |
+| " | frattaglie di selvaggina | 50 | eccetto frattaglie di orso; riferito al peso fresco |
 
 Allegato 9
 
@@ -766,8 +1082,9 @@ Allegato 9
 
 ## Parte C: metodi
 
-- 1 Se sono esaminate derrate alimentari per controllarne il tenore di ulteriori tossine microbiche, devono essere considerati i requisiti di cui all’allegato III del regolamento (UE) 2074/2005<sup>[^17]</sup>.
-- 2 Se sono esaminate derrate alimentari per controllarne il tenore di contaminanti derivanti dalla produzione di gelatina e collagene, si applicano i requisiti secondo la *Pharmacopea europea*, 10<sup>a</sup> edizione (Ph. Eur. 10) del novembre 2018<sup>[^18]</sup>.
+1 Se sono esaminate derrate alimentari per controllarne il tenore di ulteriori tossine microbiche, devono essere considerati i requisiti di cui all’allegato III del regolamento (UE) 2074/2005<sup>[^23]</sup>.
+
+2 Se sono esaminate derrate alimentari per controllarne il tenore di contaminanti derivanti dalla produzione di gelatina e collagene, si applicano i requisiti secondo la *Pharmacopea europea*, 10<sup>a</sup> edizione (Ph. Eur. 10) del novembre 2018<sup>[^24]</sup>.
 
 Allegato 10
 
@@ -884,7 +1201,7 @@ Allegato 11
 
 ## Parte B: metodi
 
-Le derrate alimentari devono essere esaminate per il controllo del tenore di acrilammide secondo i requisiti di cui all’allegato III del regolamento (UE) 2017/2158 della Commissione del 20 novembre 2017[^19].
+Le derrate alimentari devono essere esaminate per il controllo del tenore di acrilammide secondo i requisiti di cui all’allegato III del regolamento (UE) 2017/2158 della Commissione del 20 novembre 2017[^25].
 
 [^1]: RS 817.02
 [^2]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
@@ -895,13 +1212,19 @@ Le derrate alimentari devono essere esaminate per il controllo del tenore di acr
 [^7]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
 [^8]: Abrogata dal n. I dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2317).
 [^9]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
-[^10]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
+[^10]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 847).
 [^11]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
-[^12]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
-[^13]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
-[^14]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
-[^15]: Introdotto dal n. I dell’O dell’USAV del 12 mar. 2018 (RU 2018 1539). Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
-[^16]: RS 817.021.23
-[^17]: Regolamento (CE) n. 2074/2005 della Commissione, del 5 dicembre 2005, recante modalità di attuazione relative a taluni prodotti di cui al regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio e all'organizzazione di controlli ufficiali a norma dei regolamenti del Parlamento europeo e del Consiglio (CE) n. 854/2004 e (CE) n. 882/2004, deroga al regolamento (CE) n. 852/2004 del Parlamento europeo e del Consiglio e modifica dei regolamenti (CE) n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005, pag. 27; modificato da ultimo dal regolamento di esecuzione (UE) 2019/1139, GU L 180 del 4.7.2019, pag. 12.
-[^18]: La versione originale della Pharmacopea europea è edita dal Consiglio d’Europa. L’edizione originale francese può essere ottenuta presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita pubblicazioni federali, 3003 Berna, www.pubblicazionifederali.admin.ch, alle condizioni previste dall’ordinanza del 19 nov. 2014 sugli emolumenti per le pubblicazioni. (OEm-Pub; RS 172.041.11). Fino alla pubblicazione della versione tedesca, le bozze di singoli testi in lingua tedesca sono ottenibili presso la divisione della Farmacopea dell’Istituto svizzero per gli agenti terapeutici (Swissmedic).
-[^19]: Regolamento (UE) 2017/2158 della Commissione, del 20 novembre 2017, che istituisce misure di attenuazione e livelli di riferimento per la riduzione della presenza di acrilammide negli alimenti, GU L 304 del 21.11.2017, pag. 24.
+[^12]: Introdotta dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 847).
+[^13]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
+[^14]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
+[^15]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
+[^16]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
+[^17]: Introdotto dal n. I dell’O dell’USAV del 12 mar. 2018 (RU 2018 1539). Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
+[^18]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 847).
+[^19]: RS 817.021.23
+[^20]: RS 817.021.23
+[^21]: RS 817.021.23
+[^22]: RS 817.021.23
+[^23]: Regolamento (CE) n. 2074/2005 della Commissione, del 5 dicembre 2005, recante modalità di attuazione relative a taluni prodotti di cui al regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio e all’organizzazione di controlli ufficiali a norma dei regolamenti del Parlamento europeo e del Consiglio (CE) n. 854/2004 e (CE) n. 882/2004, deroga al regolamento (CE) n. 852/2004 del Parlamento europeo e del Consiglio e modifica dei regolamenti (CE) n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005, pag. 27; modificato da ultimo dal regolamento di esecuzione (UE) 2019/1139, GU L 180 del 4.7.2019, pag. 12.
+[^24]: La versione originale della Pharmacopea europea è edita dal Consiglio d’Europa. L’edizione originale francese può essere ottenuta presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita pubblicazioni federali, 3003 Berna, www.pubblicazionifederali.admin.ch, alle condizioni previste dall’ordinanza del 19 nov. 2014 sugli emolumenti per le pubblicazioni. (OEm-Pub; RS 172.041.11). Fino alla pubblicazione della versione tedesca, le bozze di singoli testi in lingua tedesca sono ottenibili presso la divisione della Farmacopea dell’Istituto svizzero per gli agenti terapeutici (Swissmedic).
+[^25]: Regolamento (UE) 2017/2158 della Commissione, del 20 novembre 2017, che istituisce misure di attenuazione e livelli di riferimento per la riduzione della presenza di acrilammide negli alimenti, GU L 304 del 21.11.2017, pag. 24.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/156"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les teneurs maximales en contaminants (Ordonnance sur les contaminants, OCont)"
 short: "OCont"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-156-20200701-fr-xml-5.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-156-20240201-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les teneurs maximales en contaminants
 
 (Ordonnance sur les contaminants, OCont)
 
-du 16 décembre 2016 (Etat le 1<sup>er</sup> juillet 2020)
+du 16 décembre 2016 (État le 1<sup>er</sup> février 2024)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -51,21 +51,22 @@ Il tient compte non seulement de la documentation scientifique usuelle, mais aus
 - a. de la toxicité de la substance;
 - b. de la concentration techniquement inévitable de la substance dans la denrée alimentaire;
 - c. de l’absorption de la substance, déterminée en fonction de la quantité de denrée alimentaire consommée;
-- d.[^8] ...
+- d.[^8] …
 - e. des teneurs maximales fixées par les principaux partenaires commerciaux de la Suisse.
 
 <sup>3</sup>
 
 Il détermine les teneurs maximales pour:[^9]
 
-- a. les nitrates à l’annexe 1;
+- a.[^10] les nitrates et le perchlorate à l’annexe 1;
 - b. les mycotoxines à l’annexe 2;
 - c. les métaux et les métalloïdes à l’annexe 3;
-- d.[^10] le 3-monochloro-propane-1,2-diol (3-MCPD) et les esters d’acides gras de glycidol à l’annexe 4;
+- d.[^11] le 3-monochloro-propane-1,2-diol (3-MCPD) et les esters d’acides gras de glycidol à l’annexe 4;
 - e. les dioxines et les polychlorobiphényles (PCB) à l’annexe 5;
 - f. les hydrocarbures aromatiques polycycliques à l’annexe 6;
 - g. la mélamine et ses analogues structuraux à l’annexe 7;
 - h. les toxines endogènes des plantes à l’annexe 8;
+- h<sup>bis</sup>.[^12] les substances perfluoroalkylées (PFAS) à l’annexe 8*a*;
 - i. les autres contaminants à l’annexe 9.
 
 ###### Art. 3 Fixation des teneurs maximales après un accident nucléaire ou dans toute autre situation d’urgence radiologique
@@ -78,7 +79,7 @@ Il détermine les teneurs maximales pour:[^9]
 
 <sup>1</sup>
 
-Pour les denrées alimentaires séchées, diluées, transformées ou composées de plus d’un ingrédient, les teneurs maximales doivent être déterminées, dans le cadre de l’autocontrôle, à partir des teneurs maximales définies, en tenant compte des critères suivants:[^11]
+Pour les denrées alimentaires séchées, diluées, transformées ou composées de plus d’un ingrédient, les teneurs maximales doivent être déterminées, dans le cadre de l’autocontrôle, à partir des teneurs maximales définies, en tenant compte des critères suivants:[^13]
 
 - a. les changements apportés à la concentration du contaminant par les processus de séchage ou de dilution;
 - b. les changements apportés à la concentration du contaminant par la transformation;
@@ -101,7 +102,7 @@ Pour les denrées alimentaires séchées, diluées, transformées ou composées 
 
 <sup>4</sup> Les denrées alimentaires contenant des contaminants mentionnés à l’annexe 2 ne peuvent pas être décontaminées par traitement chimique.
 
-###### Art. 5a[^12] Mesures pour le respect des bonnes pratiques
+###### Art. 5a[^14] Mesures pour le respect des bonnes pratiques
 
 <sup>1</sup>
 
@@ -114,7 +115,7 @@ Les établissements du secteur alimentaire qui produisent et commercialisent les
 
 <sup>3</sup> En cas de dépassement des valeurs indicatives, les bonnes pratiques sont considérées comme non satisfaites. Les mesures correctives requises doivent être prises dans le cadre de l’autocontrôle.
 
-###### Art. 5b[^13] Acrylamide: contrôle du respect des bonnes pratiques
+###### Art. 5b[^15] Acrylamide: contrôle du respect des bonnes pratiques
 
 <sup>1</sup> Afin de contrôler le respect des bonnes pratiques, les établissements du secteur alimentaire prélèvent des échantillons et effectuent des analyses pour déterminer la teneur en acrylamide dans les denrées alimentaires visées à l’annexe 11. Ils consignent les résultats dans un registre.
 
@@ -135,7 +136,7 @@ La dérogation prévue à l’al. 2 ne s’applique pas aux établissements qui 
 
 ###### Art. 7 Directives aux autorités cantonales d’exécution
 
-<sup>1</sup> Si les annexes 1 à 11 de la présente ordonnance ne sont plus adaptées aux derniers développements et connaissances et que des mesures immédiates s’imposent pour la protection de la santé, l’OSAV peut donner des directives provisoires aux autorités d’exécution cantonales en attendant que les annexes soient modifiées.[^14]
+<sup>1</sup> Si les annexes 1 à 11 de la présente ordonnance ne sont plus adaptées aux derniers développements et connaissances et que des mesures immédiates s’imposent pour la protection de la santé, l’OSAV peut donner des directives provisoires aux autorités d’exécution cantonales en attendant que les annexes soient modifiées.[^16]
 
 <sup>2</sup> Les directives sont publiées sur Internet.
 
@@ -143,11 +144,17 @@ La dérogation prévue à l’al. 2 ne s’applique pas aux établissements qui 
 
 Les denrées alimentaires qui ne satisfont pas aux exigences de la présente ordonnance peuvent encore être fabriquées ou importées selon l’ancien droit jusqu’au 30 avril 2018. Elles peuvent être remises au consommateur jusqu’à épuisement des stocks.
 
-###### Art. 8a[^15] Disposition transitoire de la modification du 27 mai 2020
+###### Art. 8a[^17] Disposition transitoire de la modification du 27 mai 2020
 
 <sup>1</sup> Les denrées alimentaires non conformes aux annexes 2 à 4, 8 et 9 de la modification du 27 mai 2020 peuvent encore être importées et fabriquées selon l’ancien droit jusqu’au 31 décembre 2020 et remises aux consommateurs jusqu’à épuisement des stocks.
 
 <sup>2</sup> Les mesures à prendre en vertu des art. 5*a* et 5*b* doivent être mises en œuvre jusqu’au 30 juin 2021.
+
+###### Art. 8b[^18] Disposition transitoire de la modification du 8 décembre 2023
+
+<sup>1</sup> Les denrées alimentaires non conformes à la modification du 8 décembre 2023 peuvent encore être importées et fabriquées selon l’ancien droit jusqu’au 31 janvier 2025 et remises au consommateur jusqu’à épuisement des stocks.
+
+<sup>2</sup> Par dérogation à l’al. 1, les denrées alimentaires qui ne sont pas conformes aux teneurs maximales en substances perfluoroalkylées (PFAS) fixées à l’annexe 8*a* peuvent encore être importées et fabriquées selon l’ancien droit jusqu’au 31 juillet 2024 et remises au consommateur jusqu’à épuisement des stocks.
 
 ###### Art. 9 Entrée en vigueur
 
@@ -157,7 +164,7 @@ Annexe 1
 
 (art. 2, al. 3, let. a, 4, al. 4, 5, al. 1 et 2, et 7, al. 1)
 
-# Teneurs maximales en nitrates dans les denrées alimentaires
+# Teneurs maximales en nitrates et en perchlorate dans les denrées alimentaires
 
 ## Partie A: remarques
 
@@ -165,7 +172,7 @@ Annexe 1
 
 2 Si aucune information sur le mode de culture de la salade n’est disponible, il convient d’utiliser la valeur la plus stricte pour les nitrates.
 
-3 Les denrées alimentaires mentionnées se réfèrent aux produits définis dans l’annexe 1 de l’ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de pesticides présents dans ou sur les produits d’origine végétale ou animale[^16].
+3 Pour les fruits, légumes et céréales, il est fait référence aux produits répertoriés dans chaque catégorie, tels que définis à l’annexe 1 de l’ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de pesticides présents dans ou sur les produits d’origine végétale ou animale (OPOVA)[^19]. La teneur maximale applicable aux fruits ne l’est pas aux fruits à coque.
 
 ## Partie B: tableau
 
@@ -183,6 +190,16 @@ Annexe 1
 | " | préparations à base de céréales et aliments pour bébés destinés aux nourrissons et aux enfants en bas âge | 200 | produits prêts à consommer, commercialisés comme tels ou sous la forme indiquée par le fabricant |
 | " | roquette | 7000 | récolte du 1<sup>er</sup> octobre au 31 mars |
 | " | " | 6000 | récolte du 1<sup>er</sup> avril au 30 septembre |
+| Perchlorate | chou frisé | 0,1 |  |
+| " | cucurbitacées | 0,1 |  |
+| " | denrées alimentaires pour bébés destinés aux nourrissons et aux enfants en bas âge | 0,02 | sauf préparations à base de céréales; rapporté à la préparation prête à consommer |
+| " | fruits | 0,05 |  |
+| " | infusion de plantes et de fruits | 0,75 | matière sèche |
+| " | légumes | 0,05 | sauf légumes-feuilles et fines herbes fraîches, chou frisé et cucurbitacées |
+| " | légumes-feuilles et fines herbes fraîches | 0,5 |  |
+| " | préparations à base de céréales destinés aux nourrissons et enfants en bas âge | 0,01 |  |
+| " | préparations pour nourrissons, préparations de suite et denrées alimentaires destinées à des fins médicales spéciales pour nourrissons et enfants en bas âge | 0,01 | rapporté à la préparation prête à consommer |
+| " | thé (*Camellia sinensis*) | 0,75 | séché |
 
 Annexe 2
 
@@ -192,7 +209,7 @@ Annexe 2
 
 ## Partie A: remarques
 
-1 Sauf disposition contraire, les teneurs maximales s'appliquent à la partie comestible des denrées alimentaires.
+1 Sauf disposition contraire, les teneurs maximales s’appliquent à la partie comestible des denrées alimentaires.
 
 2 Les teneurs maximales en aflatoxines se réfèrent à la partie comestible des arachides et des fruits à coque. Si les arachides et les fruits à coque sont analysés «dans leur coque», le calcul de la teneur en aflatoxines part du principe que l’ensemble de la contamination concerne la partie comestible; cette supposition ne s’applique pas aux noix du Brésil.
 
@@ -204,7 +221,7 @@ Annexe 2
 
 6 Pour les aliments diététiques destinés à des fins médicales spéciales spécifiquement pour les nourrissons, les teneurs maximales se réfèrent aux produits prêts à consommer dans le cas du lait et des produits laitiers (commercialisés comme tels ou après reconstitution conformément aux instructions du fabricant) et à la matière sèche dans le cas d’autres produits que le lait et les produits laitiers.
 
-7 Les teneurs maximales fixées pour les céréales brutes s’appliquent aux céréales mises sur le marché en vue de subir une première transformation. On entend par «première transformation» tout traitement physique ou thermique du grain autre que le séchage. Les opérations de nettoyage, de tri et de séchage ne sont pas considérées comme une «première transformation» dans la mesure où aucune action physique n’est exercée sur le grain proprement dit et où le grain reste totalement intact après le nettoyage et le tri. Avec les systèmes de production et de transformation intégrés, les teneurs maximales s’appliquent aux céréales non transformées, dans la mesure où elles sont destinées à la première transformation.
+7 La teneur maximale pour les céréales brutes s’applique après le séchage et le nettoyage, y compris le tri (le tri par couleur, le cas échéant) et l’épointage, et avant la première transformation ou avant la remise des céréales brutes au consommateur. Dans les systèmes intégrés de production et de transformation, la teneur maximale s’applique après le séchage et le nettoyage, y compris le tri (le tri par couleur, le cas échéant) et l’épointage, et avant la première transformation. Par «systèmes intégrés de production et de transformation», on entend des systèmes permettant aux lots entrants d’être nettoyés, triés et transformés dans un même établissement. Le séchage et le nettoyage, y compris le tri (le tri par couleur, le cas échéant) et l’épointage, ne sont pas considérés comme une «première transformation» dans la mesure où le grain entier reste intact. L’épointage consiste en un nettoyage des céréales en les brossant ou en les frottant vigoureusement, combiné à un dépoussiérage (par aspiration, par exemple). Si l’épointage est appliqué en présence de sclérotes d’ergot, les céréales doivent d’abord subir une étape de nettoyage avant cet épointage.
 
 8 Les arachides, les autres graines oléagineuses, les fruits à coque, les fruits séchés, le riz et le maïs dont les produits prêts à être consommés ou destinés à une utilisation comme ingrédient alimentaire ne respectent pas les teneurs maximales fixées en aflatoxines peuvent être mis sur le marché à condition que ces denrées alimentaires:
 
@@ -222,97 +239,141 @@ En l’absence d’une indication claire précisant que les denrées alimentaire
 
 Pour les arachides et autres graines oléagineuses destinées à être broyées, des exceptions sont possibles en ce qui concerne le respect des teneurs maximales fixées à la partie B pour les produits qui doivent être soumis à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire. Dans ce cas, les envois doivent porter un étiquetage mettant clairement en évidence leur usage prévu et comportant la mention suivante: «Produit destiné à être broyé pour la fabrication d’huile végétale raffinée». Cette mention doit figurer sur chaque emballage de l’envoi, tel que sac ou boîte, et sur le(s) document(s) d’accompagnement. La destination définitive doit être une installation de broyage.
 
+10 Pour les fruits, légumes et céréales, il est fait référence aux produits répertoriés dans chaque catégorie, tels que définis à l’annexe 1 OPOVA[^20]. La teneur maximale applicable aux fruits ne l’est pas aux fruits à coque.
+
+11 La teneur maximale en alcaloïdes de l’ergot correspond à la somme inférieure des 12 alcaloïdes de l’ergot suivants:
+
+– ergocornine/ergocorninine;
+
+– ergocristine/ergocristinine;
+
+– ergocryptine/ergocryptinine (formes α- et β-);
+
+– ergométrine/ergométrinine;
+
+– ergosine/ergosinine;
+
+– ergotamine/ergotaminine.
+
+Dans la somme inférieure, la contribution de chaque épimère non quantifié est fixée à zéro.
+
 ## Partie B: tableau
 
 | 1 | 2 | 3 | 4 |
 |---|---|---|---|
-| Substance | Denrée alimentaire | Teneur maximale (µg/kg) | Remarques |
-| Aflatoxine B1 | aliments diététiques destinés à des fins médicales spéciales spécifiquement pour les nourrissons | 0,1 |  |
-| " | amandes, pistaches et noyaux d’abricots | 12 | qui doivent être soumis à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire |
-| " | " | 8 | destinés à la consommation directe ou à une utilisation comme ingrédient alimentaire |
-| " | arachides et autres graines oléagineuses | 8 | sauf arachides et autres graines oléagineuses destinées à être broyées pour la fabrication d’huile végétale raffinée; qui doivent être soumises à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire |
-| " | arachides et autres graines oléagineuses, ainsi que les produits dérivés de leur transformation | 2 | sauf huiles végétales brutes destinées à être raffinées et huiles végétales raffinées; destinés à la consommation directe ou à une utilisation comme ingrédient alimentaire |
-| " | céréales et produits dérivés de céréales, y compris les produits de céréales transformés | 2 | autres |
-| " | figues | 6 | séchées |
-| " | fruits à coque | 5 | autres; qui doivent être soumis à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire |
-| " | fruits à coque et produits dérivés de leur transformation | 2 | autres; destinés à la consommation directe ou à une utilisation comme ingrédient alimentaire |
-| " | fruits séchés | 5 | sauf figues séchées; qui doivent être soumis à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire |
-| " | fruits séchés et produits dérivés de leur transformation | 2 | sauf figues séchées et produits dérivés de leur transformation; destinés à la consommation directe ou à une utilisation comme ingrédient alimentaire |
-| " | maïs | 5 | qui doit être soumis à un tri ou à un autre traitement physique avant sa consommation ou son utilisation comme ingrédient alimentaire |
-| " | noisettes et noix du Brésil | 8 | qui doivent être soumises à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire |
-| " | " | 5 | destinées à la consommation directe ou à une utilisation comme ingrédient alimentaire |
-| " | paprika et poudre de piment, poivre, noix de muscade, gingembre, curcuma | 5 | y compris les mélanges d’épices contenant une ou plusieurs des catégories d’épices mentionnées ci-dessus; fruits séchées de paprika et de piment dérivés de *Capsicum* spp., entiers ou en poudre, y compris le poivre de Cayenne |
-| " | préparations à base de céréales et aliments pour bébés destinés aux nourrissons et aux enfants en bas âge | 0,1 |  |
-| " | riz | 5 | qui doit être soumis à un tri ou à un autre traitement physique avant sa consommation ou son utilisation comme ingrédient alimentaire |
-| Aflatoxine M1 | aliments diététiques destinés à des fins médicales spéciales spécifiquement pour les nourrissons | 0,025 |  |
-| " | lait | 0,05 | lait cru, lait traité thermiquement et lait destiné à une transformation ultérieure |
-| " | préparations pour nourrissons et préparations de suite | 0,025 | y compris aliments lactés pour nourrissons et lait de suite |
-| Aflatoxines (somme de B<sub>1</sub>, B<sub>2</sub>, G<sub>1</sub> et G<sub>2</sub>) | amandes, pistaches et noyaux d’abricots | 15 | qui doivent être soumis à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire |
-| " | " | 10 | destinés à la consommation directe ou à une utilisation comme ingrédient alimentaire |
-| " | arachides et autres graines oléagineuses | 15 | sauf arachides et autres graines oléagineuses destinées à être broyées pour la fabrication d’huile végétale raffinée; qui doivent être soumises à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire |
-| " | arachides et autres graines oléagineuses, ainsi que les produits dérivés de leur transformation | 4 | sauf huiles végétales brutes destinées à être raffinées et huiles végétales raffinées; destinés à la consommation directe ou à une utilisation comme ingrédient alimentaire |
-| " | céréales et produits dérivés de céréales, y compris les produits de céréales transformés | 4 | autres |
-| " | figues | 10 | séchées |
-| " | fruits à coque | 10 | autres; qui doivent être soumis à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire |
-| " | fruits à coque et produits dérivés de leur transformation | 4 | autres; destinés à la consommation directe ou à une utilisation comme ingrédient alimentaire |
-| " | fruits séchés | 10 | sauf figues séchées; qui doivent être soumis à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire |
-| " | fruits séchés et produits dérivés de leur transformation | 4 | sauf figues séchées et produits dérivés de leur transformation; destinés à la consommation directe ou à une utilisation comme ingrédient alimentaire |
-| " | maïs | 10 | qui doit être soumis à un tri ou à un autre traitement physique avant sa consommation ou son utilisation comme ingrédient alimentaire |
-| " | noisettes et noix du Brésil | 15 | qui doivent être soumises à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire |
-| " | " | 10 | destinées à la consommation directe ou à une utilisation comme ingrédient alimentaire |
-| " | paprika et poudre de piment, poivre, noix de muscade, gingembre, curcuma | 10 | y compris les mélanges d’épices contenant une ou plusieurs des catégories d’épices mentionnées ci-dessus; fruits séchées de paprika et piment dérivés de *Capsicum* spp., entiers ou en poudre, y compris le poivre de Cayenne |
-| " | riz | 10 | qui doit être soumis à un tri ou à un autre traitement physique avant sa consommation ou son utilisation comme ingrédient alimentaire |
-| Déoxynivalénol | avoine, brute | 1750 |  |
-| " | blé dur, brut | 1750 |  |
-| " | céréales brutes | 1250 | sauf blé dur, avoine et maïs |
-| " | céréales destinées à la consommation humaine directe, farine de céréales, son et germes en tant que produit fini mis sur le marché pour la consommation humaine directe | 750 | sauf préparations à base de céréales et aliments pour bébés destinés aux nourrissons et aux enfants en bas âge |
-| " | farine et produits de mouture de maïs obtenus par soufflage ou grillage | 1250 | dont la taille des particules est ≤ 500 micromètres, qui ne sont pas destinés à la consommation humaine directe |
-| " | maïs brut | 1750 | sauf maïs brut destiné à être transformé par mouture humide |
-| " | pain, y compris les petits produits de boulangerie, pâtisseries, biscuits, collations aux céréales et céréales pour petit déjeuner | 500 |  |
-| " | pâtes alimentaires | 750 | sèches, teneur en eau env. 12 % |
-| " | préparations à base de céréales et aliments pour bébés destinés aux nourrissons et aux enfants en bas âge | 200 |  |
-| " | produits de mouture de maïs, en gruaux, semoule ou granules | 750 | dont la taille des particules est > 500 micromètres, qui ne sont pas destinés à la consommation humaine directe |
-| Ergot | céréales | 500 000 | destinées à la meunerie; prélèvement d'un échantillon de 1 kg |
-| " | graines céréalières | 200 000 | en cas de remise au consommateur, prélèvement de 1 kg |
-| Fumonisines (somme de B<sub>1</sub> et B<sub>2</sub>) | céréales pour petit déjeuner et collations à base de maïs | 800 |  |
-| " | farine et produits de mouture de maïs obtenus par soufflage ou grillage | 2000 | dont la taille des particules est ≤ 500 micromètres, qui ne sont pas destinés à la consommation humaine directe |
-| " | maïs brut | 4000 | sauf maïs brut destiné à être transformé par mouture humide |
-| " | maïs destiné à la consommation humaine directe | 1000 | sauf céréales pour petit déjeuner et collations à base de maïs et préparations à base de céréales et autres aliments à base de maïs pour nourrissons et enfants en bas âge; denrées alimentaires à base de maïs destinées à la consommation humaine directe |
-| " | préparations à base de céréales et autres aliments à base de maïs pour nourrissons et enfants en bas âge | 200 |  |
-| " | produits de mouture de maïs, en gruaux, semoule ou granules | 1400 | dont la taille des particules est > 500 micromètres, qui ne sont pas destinés à la consommation humaine directe |
-| Ochratoxine A | aliments diététiques destinés à des fins médicales spéciales spécifiquement pour les nourrissons | 0,5 |  |
-| " | café soluble | 10 |  |
-| " | café torréfié | 5 | sauf café soluble; en grains ou moulu |
-| " | céréales, brutes | 5 |  |
-| " | extrait de réglisse | 80 | pour utilisation dans des denrées alimentaires, certaines boissons et confiseries, rapporté à l’extrait non dilué, produit selon un procédé permettant d’obtenir 1 kg d’extrait à partir de 3 à 4 kg de bois de réglisse |
-| " | fruits séchés | 20 | autres; rapporté à la matière sèche |
-| " | gluten de blé | 8 | non vendu directement au consommateur |
-| " | jus de raisin, jus de raisin concentré reconstitué et nectar de raisin | 2 | moût de raisins et moût de raisins concentré reconstitué destinés à la consommation humaine directe |
-| " | paprika et poudre de piment | 20 | fruits séchés de paprika et piment dérivés de *Capsicum* spp., entiers ou en poudre, y compris le poivre de Cayenne |
-| " | poivre, noix de muscade, gingembre, curcuma | 15 | y compris les épices et mélanges d’épices séchés ainsi que les mélanges d’épices contenant *Capsicum* spp. |
-| " | préparations à base de céréales et aliments pour bébés destinés aux nourrissons et aux enfants en bas âge | 0,5 |  |
-| " | produits dérivés de céréales brutes | 3 | sauf aliments diététiques destinés à des fins médicales spéciales spécifiquement pour les nourrissons, préparations à base de céréales et autres aliments pour nourrissons et enfants en bas âge et gluten de blé; y compris les produits de céréales transformés et les céréales destinées à la consommation humaine directe |
-| " | racine de réglisse | 20 | en guise d’ingrédient pour les infusions; *Glycyrrhiza glabra*, *Glycyrrhiza inflata* et autres types |
-| " | raisins | 10 | séchés |
-| " | vin | 2 | sauf vins de liqueur (vins affichant un titre alcoométrique volumique minimal de 15 % vol.) et vins de fruits; y compris les vins mousseux |
-| " | vins aromatisés, boissons aromatisées à base de vin et cocktails aromatisés à base de vin | 2 |  |
-| Patuline | aliments destinés aux nourrissons et enfants en bas âge | 10 | sauf préparations à base de céréales |
-| " | boissons spiritueuses, cidre et autres boissons fermentées produites à partir de pommes ou contenant du jus de pomme | 50 |  |
-| " | cidre | 50 | autres |
-| " | cidre sans alcool | 50 |  |
-| " | jus de fruits, jus de fruits concentrés reconstitués et nectars de fruits | 50 |  |
-| " | jus de pomme et produits à base de morceaux de pomme, y compris la compote et la purée de pommes, destinés aux nourrissons et enfants en bas âge | 10 | étiquetés et vendus comme tels |
-| " | produits à base de morceaux de pomme, y compris la compote de pommes et la purée de pommes | 25 | sauf jus de pomme et produits à base de morceaux de pomme destinés aux nourrissons et enfants en bas âge et aliments autres que les préparations à base de céréales destinés aux nourrissons et enfants en bas âge; destinés à la consommation directe |
-| Zéaralénone | céréales brutes | 100 | sauf maïs |
-| " | céréales et farine de céréales | 75 | sauf maïs destiné à la consommation humaine directe, collations et céréales pour petit déjeuner à base de maïs, préparations à base de céréales (sauf préparations à base de maïs) et autres aliments pour nourrissons et enfants en bas âge, denrées alimentaires transformées à base de maïs destinées aux nourrissons et enfants en bas âge, produits de mouture de maïs, en gruaux, semoule ou granules ainsi que farine et produits de mouture de maïs obtenus par soufflage ou grillage; destinées à la consommation humaine directe; son et germes en tant que produit fini mis sur le marché pour la consommation directe |
-| " | denrées alimentaires transformées à base de maïs destinées aux nourrissons et enfants en bas âge | 20 |  |
-| " | farine et produits de mouture de maïs obtenus par soufflage ou grillage | 300 | dont la taille des particules est ≤ 500 micromètres, qui ne sont pas destinés à la consommation humaine directe |
-| " | huile de maïs | 400 | raffinée |
-| " | maïs brut | 350 | sauf maïs brut destiné à être transformé par mouture humide |
-| " | maïs, collations et céréales pour petit déjeuner à base de maïs | 100 | destinés à la consommation humaine directe |
-| " | pain, pâtisseries, biscuits, collations aux céréales et céréales pour petit déjeuner | 50 | sauf collations au maïs et céréales pour petit déjeuner à base de maïs; y compris les petits produits de boulangerie |
-| " | préparations à base de céréales et aliments pour bébés destinés aux nourrissons et aux enfants en bas âge | 20 | sauf préparations à base de maïs |
-| " | produits de mouture de maïs, en gruaux, semoule ou granules | 200 | dont la taille des particules est > 500 micromètres, qui ne sont pas destinés à la consommation humaine directe |
+| Substance | Denrée alimentaire | Teneur maximale | Remarques |
+| Aflatoxine B1 | aliments diététiques destinés à des fins médicales spéciales spécifiquement pour les nourrissons | 0,1 µg/kg |  |
+| " | amandes, pistaches et noyaux d’abricots | 12 µg/kg | qui doivent être soumis à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire |
+| " | " | 8 µg/kg | destinés à la consommation directe ou à une utilisation comme ingrédient alimentaire |
+| " | arachides et autres graines oléagineuses | 8 µg/kg | sauf arachides et autres graines oléagineuses destinées à être broyées pour la fabrication d’huile végétale raffinée; qui doivent être soumises à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire |
+| " | arachides et autres graines oléagineuses, ainsi que les produits dérivés de leur transformation | 2 µg/kg | sauf huiles végétales brutes destinées à être raffinées et huiles végétales raffinées; destinés à la consommation directe ou à une utilisation comme ingrédient alimentaire |
+| " | céréales et produits dérivés de céréales, y compris les produits de céréales transformés | 2 µg/kg | autres |
+| " | figues | 6 µg/kg | séchées |
+| " | fruits à coque | 5 µg/kg | autres; qui doivent être soumis à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire |
+| " | fruits à coque et produits dérivés de leur transformation | 2 µg/kg | autres; destinés à la consommation directe ou à une utilisation comme ingrédient alimentaire |
+| " | fruits séchés | 5 µg/kg | sauf figues séchées; qui doivent être soumis à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire |
+| " | fruits séchés et produits dérivés de leur transformation | 2 µg/kg | sauf figues séchées et produits dérivés de leur transformation; destinés à la consommation directe ou à une utilisation comme ingrédient alimentaire |
+| " | maïs | 5 µg/kg | qui doit être soumis à un tri ou à un autre traitement physique avant sa consommation ou son utilisation comme ingrédient alimentaire |
+| " | noisettes et noix du Brésil | 8 µg/kg | qui doivent être soumises à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire |
+| " | " | 5 µg/kg | destinées à la consommation directe ou à une utilisation comme ingrédient alimentaire |
+| " | paprika et poudre de piment, poivre, noix de muscade, gingembre, curcuma | 5 µg/kg | y compris les mélanges d’épices contenant une ou plusieurs des catégories d’épices mentionnées ci-dessus; fruits séchées de paprika et de piment dérivés de *Capsicum* spp., entiers ou en poudre, y compris le poivre de Cayenne |
+| " | préparations à base de céréales et aliments pour bébés destinés aux nourrissons et aux enfants en bas âge | 0,1 µg/kg |  |
+| " | riz | 5 µg/kg | qui doit être soumis à un tri ou à un autre traitement physique avant sa consommation ou son utilisation comme ingrédient alimentaire |
+| Aflatoxine M1 | aliments diététiques destinés à des fins médicales spéciales spécifiquement pour les nourrissons | 0,025 µg/kg |  |
+| " | lait | 0,05 µg/kg | lait cru, lait traité thermiquement et lait destiné à une transformation ultérieure |
+| " | préparations pour nourrissons et préparations de suite | 0,025 µg/kg | y compris aliments lactés pour nourrissons et lait de suite |
+| Aflatoxines (somme de B<sub>1</sub>, B<sub>2</sub>, G<sub>1</sub> et G<sub>2</sub>) | amandes, pistaches et noyaux d’abricots | 15 µg/kg | qui doivent être soumis à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire |
+| " | " | 10 µg/kg | destinés à la consommation directe ou à une utilisation comme ingrédient alimentaire |
+| " | arachides et autres graines oléagineuses | 15 µg/kg | sauf arachides et autres graines oléagineuses destinées à être broyées pour la fabrication d’huile végétale raffinée; qui doivent être soumises à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire |
+| " | arachides et autres graines oléagineuses, ainsi que les produits dérivés de leur transformation | 4 µg/kg | sauf huiles végétales brutes destinées à être raffinées et huiles végétales raffinées; destinés à la consommation directe ou à une utilisation comme ingrédient alimentaire |
+| " | céréales et produits dérivés de céréales, y compris les produits de céréales transformés | 4 µg/kg | autres |
+| " | figues | 10 µg/kg | séchées |
+| " | fruits à coque | 10 µg/kg | autres; qui doivent être soumis à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire |
+| " | fruits à coque et produits dérivés de leur transformation | 4 µg/kg | autres; destinés à la consommation directe ou à une utilisation comme ingrédient alimentaire |
+| " | fruits séchés | 10 µg/kg | sauf figues séchées; qui doivent être soumis à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire |
+| " | fruits séchés et produits dérivés de leur transformation | 4 µg/kg | sauf figues séchées et produits dérivés de leur transformation; destinés à la consommation directe ou à une utilisation comme ingrédient alimentaire |
+| " | maïs | 10 µg/kg | qui doit être soumis à un tri ou à un autre traitement physique avant sa consommation ou son utilisation comme ingrédient alimentaire |
+| " | noisettes et noix du Brésil | 15 µg/kg | qui doivent être soumises à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire |
+| " | " | 10 µg/kg | destinées à la consommation directe ou à une utilisation comme ingrédient alimentaire |
+| " | paprika et poudre de piment, poivre, noix de muscade, gingembre, curcuma | 10 µg/kg | y compris les mélanges d’épices contenant une ou plusieurs des catégories d’épices mentionnées ci-dessus; fruits séchées de paprika et piment dérivés de *Capsicum* spp., entiers ou en poudre, y compris le poivre de Cayenne |
+| " | riz | 10 µg/kg | qui doit être soumis à un tri ou à un autre traitement physique avant sa consommation ou son utilisation comme ingrédient alimentaire |
+| Alcaloïdes de l’ergot | gluten de blé | 400 µg/kg |  |
+| " | orge, blé, épeautre et avoine | 150 µg/kg | grains destinés au consommateur |
+| " | préparations à base de céréales destinés aux nourrissons et enfants en bas âge | 20 µg/kg |  |
+| " | produits de la mouture de l’orge, du blé, de l’épeautre et de l’avoine | 100 µg/kg | ayant une teneur en cendres < 900 mg/100 g |
+| " | produits de la mouture de l’orge, du blé, de l’épeautre et de l’avoine | 150 µg/kg | ayant une teneur en cendres ≥ 900 mg/100 g |
+| " | produits de la mouture de seigle | 500 µg/kg |  |
+| " | seigle | 500 µg/kg | destiné au consommateur |
+| Déoxynivalénol | avoine, brute | 1750 µg/kg |  |
+| " | blé dur, brut | 1750 µg/kg |  |
+| " | céréales brutes | 1250 µg/kg | sauf blé dur, avoine et maïs |
+| " | céréales destinées à la consommation humaine directe, farine de céréales, son et germes en tant que produit fini mis sur le marché pour la consommation humaine directe | 750 µg/kg | sauf préparations à base de céréales et aliments pour bébés destinés aux nourrissons et aux enfants en bas âge |
+| " | farine et produits de mouture de maïs obtenus par soufflage ou grillage | 1250 µg/kg | dont la taille des particules est ≤ 500 micromètres, qui ne sont pas destinés à la consommation humaine directe |
+| " | maïs brut | 1750 µg/kg | sauf maïs brut destiné à être transformé par mouture humide |
+| " | pain, y compris les petits produits de boulangerie, pâtisseries, biscuits, collations aux céréales et céréales pour petit déjeuner | 500 µg/kg |  |
+| " | pâtes alimentaires | 750 µg/kg | sèches, teneur en eau env. 12 % |
+| " | préparations à base de céréales et aliments pour bébés destinés aux nourrissons et aux enfants en bas âge | 200 µg/kg |  |
+| " | produits de mouture de maïs, en gruaux, semoule ou granules | 750 µg/kg | dont la taille des particules est > 500 micromètres, qui ne sont pas destinés à la consommation humaine directe |
+| Fumonisines (somme de B<sub>1</sub> et B<sub>2</sub>) | céréales pour petit déjeuner et collations à base de maïs | 800 µg/kg |  |
+| " | farine et produits de mouture de maïs obtenus par soufflage ou grillage | 2000 µg/kg | dont la taille des particules est ≤ 500 micromètres, qui ne sont pas destinés à la consommation humaine directe |
+| " | maïs brut | 4000 µg/kg | sauf maïs brut destiné à être transformé par mouture humide |
+| " | maïs destiné à la consommation humaine directe | 1000 µg/kg | sauf céréales pour petit déjeuner et collations à base de maïs et préparations à base de céréales et autres aliments à base de maïs pour nourrissons et enfants en bas âge; denrées alimentaires à base de maïs destinées à la consommation humaine directe |
+| " | préparations à base de céréales et autres aliments à base de maïs pour nourrissons et enfants en bas âge | 200 µg/kg |  |
+| " | produits de mouture de maïs, en gruaux, semoule ou granules | 1400 µg/kg | dont la taille des particules est > 500 micromètres, qui ne sont pas destinés à la consommation humaine directe |
+| Ochratoxine A | boissons non alcooliques à base de malt | 3 µg/kg |  |
+| " | café soluble | 5 µg/kg |  |
+| " | café torréfié | 3 µg/kg | sauf café soluble; en grains ou moulu |
+| " | céréales, brutes | 5 µg/kg |  |
+| " | chènevis | 5 µg/kg |  |
+| " | confiseries à base de réglisse | 10 µg/kg | autres |
+| " | confiseries à base de réglisse | 50 µg/kg | contenant ≥ 97 % d’extrait de réglisse sur la base de la matière sèche |
+| " | denrées alimentaires destinées à des fins médicales spéciales pour les nourrissons et les enfants en bas | 0,5 µg/kg |  |
+| " | épices et mélanges d’épices | 15 µg/kg | sauf paprika et poudre de piment dérivés de *Capsicum* spp., poivre de Cayenne et paprika; y compris épices séchées |
+| " | extrait de réglisse | 80 µg/kg | destiné à une utilisation dans des denrées alimentaires, en particulier des boissons et des sucreries; rapporté à l’extrait non dilué, produit selon un procédé permettant d’obtenir 1 kg d’extrait à partir de 3 à 4 kg de bois de réglisse |
+| " | fèves de soja | 5 µg/kg |  |
+| " | figues | 8 µg/kg | séchées |
+| " | fruits séchés | 2 µg/kg | autres |
+| " | gluten de blé | 8 µg/kg | non remis directement au consommateur |
+| " | graines de courge | 5 µg/kg |  |
+| " | graines de pastèque et de melon | 5 µg/kg |  |
+| " | graines de tournesol | 5 µg/kg |  |
+| " | herbes | 10 µg/kg | séchées |
+| " | jus de raisin, jus de raisin concentré reconstitué et nectar de raisin | 2 µg/kg | moût de raisins et moût de raisins concentré reconstitué destinés à la consommation humaine directe |
+| " | paprika et poudre de piment | 20 µg/kg | fruits séchés de paprika et piment dérivés de *Capsicum* spp., entiers ou en poudre; y compris le poivre de Cayenne |
+| " | pistaches | 10 µg/kg | destinées à être soumises à un tri ou à un autre traitement physique avant la consommation humaine directe ou leur utilisation comme ingrédients de denrées alimentaires |
+| " | pistaches | 5 µg/kg | destinées à la consommation humaine directe ou à une utilisation comme ingrédients de denrées alimentaires |
+| " | poudre de cacao | 3 µg/kg |  |
+| " | préparations à base de céréales et denrées alimentaires pour bébés destinés aux nourrissons et aux enfants en bas âge | 0,5 µg/kg |  |
+| " | produits de boulangerie, collations aux céréales et céréales pour petit-déjeuner ne contenant pas de graines oléagineuses, de fruits à coque ou de fruits séchés | 2 µg/kg |  |
+| " | produits de boulangerie, collations aux céréales et céréales pour petit-déjeuner contenant au moins 20 % de raisins secs ou de figues séchées | 4 µg/kg |  |
+| " | produits de boulangerie, collations aux céréales et céréales pour petit-déjeuner contenant des graines oléagineuses, des fruits à coque ou des fruits séchés | 3 µg/kg |  |
+| " | produits dérivés de céréales brutes | 3 µg/kg | sauf boissons non alcooliques à base de malt, produits de boulangerie, collations aux céréales et céréales pour petit-déjeuner, aliments diététiques destinés à des fins médicales spéciales spécifiquement pour les nourrissons, préparations à base de céréales et denrées alimentaires pour bébés destinés aux nourrissons et aux enfants en bas âge et gluten de blé; y compris les produits de céréales transformés et les céréales destinées à la consommation humaine directe |
+| " | racines de gingembre | 15 µg/kg | destinées à être utilisées dans des infusions |
+| " | racines de guimauve, racines de pissenlit et fleurs d’oranger | 20 µg/kg | destinées à être utilisées dans des infusions ou des substituts de café |
+| " | racine de réglisse | 20 µg/kg | en guise d’ingrédient pour les infusions; *Glycyrrhiza glabra*, *Glycyrrhiza inflata* et autres types |
+| " | raisins secs (raisins de Corinthe, sultanines et autres raisins secs) | 8 µg/kg | séchés |
+| " | sirop de dattes | 15 µg/kg |  |
+| " | vin | 2 µg/kg | sauf vins de liqueur (vins affichant un titre alcoométrique volumique minimal de 15 % vol.) et vins de fruits; y compris les vins mousseux |
+| " | vins aromatisés, boissons aromatisées à base de vin et cocktails aromatisés à base de vin | 2 µg/kg |  |
+| Patuline | aliments destinés aux nourrissons et enfants en bas âge | 10 µg/kg | sauf préparations à base de céréales |
+| " | boissons spiritueuses, cidre et autres boissons fermentées produites à partir de pommes ou contenant du jus de pomme | 50 µg/kg |  |
+| " | cidre | 50 µg/kg | autres |
+| " | cidre sans alcool | 50 µg/kg |  |
+| " | jus de fruits, jus de fruits concentrés reconstitués et nectars de fruits | 50 µg/kg |  |
+| " | jus de pomme et produits à base de morceaux de pomme, y compris la compote et la purée de pommes, destinés aux nourrissons et enfants en bas âge | 10 µg/kg | étiquetés et vendus comme tels |
+| " | produits à base de morceaux de pomme, y compris la compote de pommes et la purée de pommes | 25 µg/kg | sauf jus de pomme et produits à base de morceaux de pomme destinés aux nourrissons et enfants en bas âge et aliments autres que les préparations à base de céréales destinés aux nourrissons et enfants en bas âge; destinés à la consommation directe |
+| Sclérotes d’ergot | céréales | 0,2 g/kg | brutes; sauf maïs, riz et seigle |
+| " | seigle | 0,5 g/kg | brut |
+| Zéaralénone | céréales brutes | 100 µg/kg | sauf maïs |
+| " | céréales et farine de céréales | 75 µg/kg | pour la consommation humaine directe; y compris son et germes en tant que produit fini mis sur le marché pour la consommation humaine directe; sauf maïs destiné à la consommation humaine directe, collations et céréales pour petit-déjeuner à base de maïs, préparations à base de céréales (sauf préparations à base de maïs) et autres aliments pour nourrissons et enfants en bas âge, denrées alimentaires transformées à base de maïs destinées aux nourrissons et enfants en bas âge, produits de mouture de maïs, en gruaux, semoule ou granules ainsi que farine et produits de mouture de maïs obtenus par soufflage ou grillage |
+| " | denrées alimentaires transformées à base de maïs destinées aux nourrissons et enfants en bas âge | 20 µg/kg |  |
+| " | farine et produits de mouture de maïs obtenus par soufflage ou grillage | 300 µg/kg | dont la taille des particules est ≤ 500 micromètres, qui ne sont pas destinés à la consommation humaine directe |
+| " | huile de maïs | 400 µg/kg | raffinée |
+| " | maïs brut | 350 µg/kg | sauf maïs brut destiné à être transformé par mouture humide |
+| " | maïs, collations et céréales pour petit déjeuner à base de maïs | 100 µg/kg | destinés à la consommation humaine directe |
+| " | pain, pâtisseries, biscuits, collations aux céréales et céréales pour petit déjeuner | 50 µg/kg | sauf collations au maïs et céréales pour petit déjeuner à base de maïs; y compris les petits produits de boulangerie |
+| " | préparations à base de céréales et aliments pour bébés destinés aux nourrissons et aux enfants en bas âge | 20 µg/kg | sauf préparations à base de maïs |
+| " | produits de mouture de maïs, en gruaux, semoule ou granules | 200 µg/kg | dont la taille des particules est > 500 micromètres, qui ne sont pas destinés à la consommation humaine directe |
 
 Annexe 3
 
@@ -326,7 +387,7 @@ Annexe 3
 
 2 Pour les préparations pour nourrissons et les préparations de suite, pour les aliments lactés pour nourrissons et le lait de suite, ainsi que pour les préparations à base de céréales et les autres aliments pour nourrissons et enfants en bas âge, les teneurs maximales se réfèrent au produit disponible dans le commerce.
 
-3 Les teneurs maximales s’appliquent aux produits bien lavés ou nettoyés (poussière, terre).
+3 Les teneurs maximales pour les fruits et les légumes s’appliquent aux parties comestibles après lavage.
 
 4 Les teneurs maximales s’appliquent aux produits pelés dans le cas des pommes de terre.
 
@@ -336,12 +397,14 @@ Annexe 3
 
 7 Les teneurs maximales pour les céréales s’appliquent aux grains.
 
+8 Pour les fruits, légumes et céréales, il est fait référence aux produits répertoriés dans chaque catégorie, tels que définis à l’annexe 1 OPOVA[^21]. La teneur maximale applicable aux fruits ne l’est pas aux fruits à coque.
+
 ## Partie B: tableau
 
 | 1 | 2 | 3 | 4 |
 |---|---|---|---|
 | Substance | Denrée alimentaire | Teneur maximale (mg/kg) | Remarques |
-| Arsenic (inorganique) | algue brune *Sargassum fusiforme (Hizikia fusiformi**s)* | 35 | rapporté à la matière sèche |
+| Arsenic (inorganique) | algue brune *Sargassum fusiforme (Hizikia fusiformis)* | 35 | rapporté à la matière sèche |
 | " | boissons sans alcool | 0,1 | autres |
 | " | collagène | 1 |  |
 | " | galettes de riz soufflé, feuilles de riz, crackers de riz et gâteaux à la farine de riz | 0,3 |  |
@@ -351,54 +414,101 @@ Annexe 3
 | " | margarines | 0,1 |  |
 | " | minarines | 0,1 |  |
 | " | riz destiné à la production de denrées alimentaires pour les nourrissons et les enfants en bas âge | 0,1 |  |
-| " | riz étuvé et riz décortiqué | 0,25 |  |
+| " | riz étuvé ou riz décortiqué | 0,25 |  |
 | " | riz usiné, non étuvé (riz poli ou riz blanc) | 0,2 |  |
 | " | sel comestible | 1 |  |
 | " | vermouth et bitter sans alcool | 0,2 |  |
 | " | vin | 0,2 |  |
 | " | cidre sans alcool | 0,2 |  |
-| Cadmium | algues | 3 | rapporté à la matière sèche |
-| " | arachides | 0,5 |  |
-| " | boissons sans alcool | 0,01 | autres |
-| " | céphalopodes | 1 | sans viscères |
+| Cadmium | agrumes | 0,02 |  |
+| " | ail | 0,05 |  |
+| " | ananas | 0,02 |  |
+| " | arachides | 0,2 |  |
+| " | aubergines | 0,03 |  |
+| " | pleurotes en forme d’huître | 0,15 |  |
+| " | baies et petits fruits | 0,03 | sauf framboises |
+| " | bananes | 0,02 |  |
+| " | betteraves | 0,06 |  |
+| " | blé dur | 0,18 |  |
+| " | boissons pour nourrissons et enfants en bas âge | 0,02 | commercialisées sous forme de liquide ou destinées à être reconstituées en fonction des instructions du fabricant, y compris les jus de fruits |
+| " | brassicacées | 0,04 | sauf choux à feuilles |
+| " | chair musculaire du poisson suivant: auxide (*Auxis species*) | 0,15 |  |
+| " | chair musculaire des poissons suivants: bichique (*Sicyopterus lagocephalus*) maquereau (*Scomber species*) thon (*Thunnus species Euthynnus species*, *Katsuwonus pelamis*) | 0,1 |  |
+| " | chair musculaire des poissons suivants: anchois (espèce *Engraulis*) espadon (*Xiphias gladius*) sardine (*Sardina pilchardus*) | 0,25 |  |
 | " | chair musculaire de poisson | 0,05 | autres |
-| " | chair musculaire des poissons suivants: anchois (espèce *Engraulis*) espadon (*Xiphias gladius*) sardine (*Sardina pilcha**rdus*) | 0,25 |  |
-| " | chair musculaire des poissons suivants: bichique (*Sicyopterus lagocephalus*) maquereau (*Scomber species*) thon (*Thunnus species Euthynnus species*,*Katsuwonus pelamis*) | 0,1 |  |
-| " | chair musculaire du poisson suivant: auxide (*Auxis species*) | 0,2 |  |
-| " | champignons | 1 | sauf champignons de culture, pleurotes en forme d’huître et shiitakes |
+| " | champignons de couche | 0,05 | sauf pleurotes en forme d’huître et shiitake |
+| " | champignons sauvages | 0,5 |  |
 | " | chocolat (chocolat au lait) avec < 30 % de matière sèche totale de cacao | 0,1 |  |
 | " | chocolat avec ≥ 30 % et < 50 % de matière sèche totale de cacao | 0,3 |  |
 | " | chocolat avec ≥ 50 % et < 70 % de matière sèche totale de cacao | 0,8 |  |
-| " | chocolat ≥ 70 % de matière sèche totale de cacao | 0,9 |  |
-| " | compléments alimentaires | 1 | sauf compléments alimentaires composés exclusivement ou principalement d’algues marines séchées, produits issus d’algues marines ou de mollusques bivalves séchés |
+| " | chocolat avec ≥ 70 % de matière sèche totale de cacao | 0,9 |  |
+| " | choux à feuilles | 0,1 |  |
+| " | céleri-branche | 0,1 |  |
+| " | céleri-rave | 0,15 |  |
+| " | céphalopodes | 1 | sans viscères |
+| " | céréales | 0,1 | sauf orge, blé dur, riz, seigle, quinoa, gluten de blé, son de blé et germes de blé |
+| " | collagène | 0,5 |  |
+| " | compléments alimentaires | 1 | sauf compléments alimentaires composés exclusivement ou principalement d’algues marines séchées, de produits issus d’algues marines ou de mollusques bivalves séchés |
 | " | compléments alimentaires composés exclusivement ou principalement d’algues marines séchées, de produits issus d’algues marines ou de mollusques bivalves séchés | 3 |  |
 | " | crabes et crustacés de type crabe (*Brachyura* et *Anomura*) | 0,5 | chair musculaire des appendices |
 | " | crustacés | 0,5 | chair musculaire des appendices et de l’abdomen |
+| " | denrées alimentaires destinées aux sportifs ayant une teneur définie en vitamines et en sels minéraux ou en autres substances pertinentes pour les sportifs | 1 | sauf boissons et produits composés exclusivement ou principalement d’algues marines séchées, de produits issus d’algues marines ou de mollusques bivalves séchés |
+| " | épinards et feuilles similaires | 0,2 |  |
 | " | fèves de soja | 0,2 |  |
-| " | foies de bovin, de mouton, de porc, de volaille et d’équidés | 0,5 |  |
-| " | fruits et légumes | 0,05 | autres, sauf fruits à coque |
-| " | gélatine et collagène | 0,5 |  |
-| " | graines céréalières | 0,1 | sauf blé et riz |
-| " | graines de blé, grains de riz, son de blé, germes de blé | 0,2 | destinés à la consommation directe |
-| " | graines oléagineuses | 1,5 | sauf graines oléagineuses destinées à produire des huiles comestibles |
-| " | jus de fruits, jus de fruits dilués, nectars de fruits et sirops de fruits | 0,03 |  |
-| " | légumes à tiges, légumes-racines et légumes-tubercules | 0,1 | sauf céleri-branche, céleri-rave, panais, scorsonère et raifort |
-| " | légumes-feuilles, fines herbes fraîches, choux à feuilles, céleri-rave, panais, scorsonère, raifort, champignons de culture, pleurote en forme d’huître, shiitake | 0,2 |  |
-| " | micro-algues | 0,5 | sauf micro-algues destinées à des compléments alimentaires; rapporté à la matière sèche |
+| " | fines herbes fraîches | 0,2 |  |
+| " | foie de bovin, d’ovin, de porc, de volaille et d’équidés | 0,5 |  |
+| " | framboises | 0,04 |  |
+| " | fruits | 0,05 | autres |
+| " | fruits à coque | 0,2 | sauf pignons |
+| " | fruits à noyau | 0,02 |  |
+| " | fruits à pépins | 0,02 |  |
+| " | gélatine | 0,5 |  |
+| " | germes de blé | 0,2 |  |
+| " | gluten de blé | 0,15 |  |
+| " | graines de colza | 0,15 |  |
+| " | graines de lin | 0,5 |  |
+| " | graines de moutarde | 0,3 |  |
+| " | graines oléagineuses | 0,1 | sauf arachides, graines de lin, graines de pavot, graines de colza et graines de moutarde, fèves de soja et graines de tournesol |
+| " | graines de pavot | 1,2 |  |
+| " | graines de tournesol | 0,5 |  |
+| " | kiwis | 0,02 |  |
+| " | légumes à tiges | 0,03 | sauf poireaux et céleri-branche |
+| " | légumes-bulbes | 0,03 | sauf ail |
+| " | légumes-feuilles | 0,1 | sauf fines herbes fraîches, plants de moutarde, épinards et feuilles similaires |
+| " | légumes-fruits | 0,02 | sauf aubergines |
+| " | légumes-racines et légumes-tubercules | 0,1 | sauf céleri-rave, raifort, panais, persils à grosse racine, betteraves, radis, scorsonères, navets, légumes-racines et légumes-tubercules tropicaux |
+| " | légumes-racines et légumes-tubercules tropicaux | 0,05 |  |
+| " | légumineuses | 0,04 |  |
+| " | légumineuses potagères | 0,02 |  |
+| " | mangues | 0,02 |  |
 | " | mollusques bivalves | 1 |  |
-| " | poudre de cacao (100 % de matière sèche totale de cacao) | 0,6 | destinée au consommateur ou comme ingrédient dans la poudre de cacao sucrée (poudre de chocolat) destinée au consommateur |
-| " | préparations à base de céréales et aliments pour bébés destinés aux nourrissons et aux enfants en bas âge | 0,04 |  |
-| " | préparations pour nourrissons et préparations de suite produites à partir d’isolats de protéines de soja seules ou mélangées à des protéines de lait de vache | 0,02 | en poudre |
-| " | " | 0,01 | liquides |
+| " | navets | 0,05 |  |
+| " | olives de table | 0,02 |  |
+| " | orge | 0,05 |  |
+| " | panais | 0,2 |  |
+| " | papayes | 0,02 |  |
+| " | persils à grosse racine | 0,05 |  |
+| " | pignons | 0,3 |  |
+| " | plants de moutarde | 0,2 |  |
+| " | poireaux | 0,04 |  |
+| " | poudre de cacao (100 % de matière sèche totale de cacao) | 0,6 | destinée au consommateur ou comme ingrédient dans la poudre de cacao sucrée (poudre de chocolat) destinée au consommateur final |
+| " | préparations à base de céréales et denrées alimentaires pour bébés destinés aux nourrissons et aux enfants en bas âge | 0,04 |  |
 | " | préparations pour nourrissons et préparations de suite produites à partir de protéines de lait de vache ou d’hydrolysats de protéines | 0,01 | en poudre |
 | " | " | 0,005 | liquides |
-| " | rognons de bovin, de mouton, de porc, de volaille et d’équidés | 1 |  |
+| " | préparations pour nourrissons et préparations de suite produites à partir d’isolats de protéines de soja seules ou mélangées à des protéines de lait de vache | 0,02 | en poudre |
+| " | " | 0,01 | liquides |
+| " | protéines provenant de légumineuses | 0,1 |  |
+| " | radis | 0,02 |  |
+| " | raifort | 0,2 |  |
+| " | riz et quinoa | 0,15 |  |
+| " | rognons de bovin, d’ovin, de porc, de volaille et d’équidés | 1 |  |
+| " | seigle | 0,05 |  |
 | " | sel comestible | 0,5 |  |
-| " | vermouth et bitter sans alcool | 0,03 |  |
-| " | viande de bovin, de mouton, de porc et de volaille | 0,05 | sauf abats |
+| " | scorsonères | 0,2 |  |
+| " | shiitake | 0,15 |  |
+| " | son de blé | 0,15 |  |
+| " | viande de bovin, d’ovin, de porc et de volaille | 0,05 | sauf abats |
 | " | viande d’équidés | 0,2 | sauf abats |
-| " | vin | 0,01 |  |
-| " | cidre sans alcool | 0,03 |  |
 | " | vinaigre de fermentation et acide acétique comestible | 0,02 |  |
 | Chrome | collagène | 10 |  |
 | " | gélatine | 10 |  |
@@ -409,66 +519,89 @@ Annexe 3
 | " | boissons en boîte | 100 | y compris les jus de fruits et de légumes |
 | " | préparations à base de céréales et autres aliments destinés aux nourrissons et aux enfants en bas âge | 50 | en conserves |
 | " | préparations pour nourrissons et préparations de suite | 50 | en conserves; y compris les aliments lactés pour nourrissons et le lait de suite |
-| Mercure | boissons sans alcool | 0,005 | autres |
-| " | chair musculaire des poissons suivants: baudroies ou lottes (*Lophius species*) loup de l’Atlantique (*Anarhichas lupus*) bonite (*Sarda sard**a*) anguille (Anguilla species) empereur, hoplostète orange ou hoplostète de Méditerranée (*Hoplostethus species*) grenadier (*Coryphaenoides rupestris*) flétan de l’Atlantique (*Hippoglossus hippoglossus*) abadèche du cap (*Genypterus capensis*) marlin (*Makaira sp**ecies*) cardine (*Lepidorhombus species*) mulet (*Mullus species*) abadèche rose (*Genypterus blacodes*) brochet (*Esox lucius*) palomète (*Orcynopsis unicolor*) capelan de Méditerranée (*Tricopterus minutes*) pailona commun (*Centroscymnus coelolepis*) raies (*Raja speci**es*) grande sébaste (*Sebastes marinus, S. mentella, S. Viviparus*) voilier de l’Indo-Pacifique (*Istiophorus platypterus*) sabre argent et sabre noir (*Lepidopus caudatus, Aphanopus carbo*) dorade, pageot (*Pagellus species*) requins (*toutes espèces*) escolier noir ou stromaté, rouvet, escolier serpent (*Lepidocybium flavobrunneum, Ruvettus pretiosus, Gempylus serpens*) esturgeon (*Acipenser species*) espadon (*Xiphias gladius*) thon (*Thunnus species, Euthynnus species, Katsuwonus pelamis*) | 1 |  |
+| Mercure | tous les produits d’origine végétale ou animale selon l’annexe 1 OPOVA |  | les limites maximales pour les composés du mercure prévues par l’annexe 2 OPOVA s’appliquent |
+| " | céphalopodes | 0,3 |  |
+| " | chair musculaire des poissons suivants: abadèche du Cap (*Genypterus capensis*) abadèche rose (*Genypterus blacodes*) bonite (*Sarda sarda*) brochet (*Esox species*) capelan de Méditerranée (*Trisopterus species*) cardine (*Lepidorhombus species*) dorade rose (*Pagellus bogaraveo*) escolier noir (*Lepidocybium flavobrunneum*) escolier serpent (*Gempylus serpens*) espadon (*Xiphias gladius*) esturgeon (*Acipenser species*) flétan de l’Atlantique (*Hippoglossus species*) grenadier de roche (*Coryphaenoides rupestris*) hoplostète orange (*Hoplostethus atlanticus*) marlin (*Makaira species*) pageot commun (*Pagellus erythrinus*) pageot acarné (*Pagellus acarne*) palomète (*Orcynopsis unicolor*) requins (toutes les espèces) rouget-barbe de roche (*Mullus surmuletus*) rouget de vase (*Mullus barbatus barbatus*) rouvet (*Ruvettus pretiosus*) sabre argenté (*Lepidopus caudatus*) sabre noir (*Aphanopus carbo*) thon (*Thunnus species*, *Euthynnus species*, *Katsuwonus pelamis*) voilier de l’Atlantique (*Istiophorus species*) | 1 |  |
+| " | chair musculaire des poissons suivants: anchois (*Engraulis species*) cabillaud (*Gadus morhua*) carpe (*Cyprinidae*) flet d’Europe (*Platichthys flesus*) hareng de l’Atlantique (*Clupea harengus*) lieu d’Alaska (*Theragra chalcogrammus*) lieu jaune (*Pollachius pollachius*) lieu noir (*Pollachius virens*) limande (*Limanda limanda*) maquereau (*Scomber species*) merlan (*Merlangius merlangus*) pangasius (*Pangasius bocourti*) plie d’Europe (*Pleuronectes platessa*) saumon et truite (*Salmo species* et *Oncorhynchus species*, à l’exclusion de *Salmo trutta*) sardine ou pilchard (*Dussumieria species*, *Sardina species*, *Sardinella species* et *Sardinops species*) silure de verre géant (*Pangasianodon gigas*) silure requin (*Pangasianodon hypothalamus*) sole (*Solea solea*) sprat (*Sprattus sprattus*) | 0,3 |  |
 | " | compléments alimentaires | 0,1 |  |
 | " | crabes et crustacés de type crabe (*Brachyura* et *Anomura*) | 0,5 | la teneur maximale s’applique à la chair musculaire des appendices |
 | " | crustacés | 0,5 | la teneur maximale s’applique à la chair musculaire des appendices et de l’abdomen |
-| " | gélatine et collagène | 0,15 |  |
-| " | jus de fruits, jus de fruits dilués, nectars de fruits et sirops de fruits | 0,01 |  |
-| " | mollusques bivalves | 0,5 |  |
+| " | denrées alimentaires destinées aux sportifs ayant une teneur définie en vitamines et en sels minéraux ou en autres substances pertinentes pour les sportifs | 0,1 | sauf boissons |
+| " | gastéropodes marins | 0,3 |  |
 | " | produits de la pêche et chair musculaire des poissons | 0,5 | autres |
 | " | sel comestible | 0,1 |  |
-| " | vermouth et *bitter* sans alcool | 0,01 |  |
-| " | cidre sans alcool | 0,01 |  |
-| Plomb | abats de bovins, de mouton, de porc et de volaille | 0,5 |  |
-| " | aliments destinés à des fins médicales spéciales, prévus spécifiquement pour les nourrissons | 0,05 | commercialisés sous forme de poudre |
-| " | aliments destinés à des fins médicales spéciales, prévus spécifiquement pour les nourrissons | 0,01 | commercialisés sous forme de liquide |
+| Plomb | abats de bovin et d’ovin | 0,2 |  |
+| " | abats de porc | 0,15 |  |
+| " | abats de volaille | 0,1 |  |
+| " | aliments destinés à des fins médicales spéciales, prévus spécifiquement pour les nourrissons et les enfants en bas âge | 0,02 | commercialisés sous forme de poudre |
+| " | " | 0,01 | commercialisés sous forme de liquide |
 | " | arbouses | 0,2 |  |
 | " | baies de sureau | 0,2 |  |
-| " | boissons destinées aux nourrissons et enfants en bas âge et étiquetées et vendues comme telles | 1,5 | autres; destinées à être préparées par infusion ou décoction |
-| " | " | 0,03 | autres; commercialisées en tant que liquides ou destinées à être reconstituées en fonction des instructions du fabricant, y compris les jus de fruits |
-| " | boissons sans alcool | 0,2 | autres |
-| " | canneberge | 0,2 |  |
+| " | boissons pour nourrissons et enfants en bas âge | 0,5 | autres; destinées à être préparées par infusion ou décoction; étiquetées et vendues comme telles |
+| " | " | 0,02 | autres; y compris les jus de fruits; commercialisées sous forme liquide ou destinées à être reconstituées en fonction des instructions du fabricant; étiquetées et vendues comme telles |
+| " | canneberges | 0,2 |  |
 | " | céphalopodes | 0,3 | sans viscères |
 | " | céréales | 0,2 |  |
 | " | chair musculaire de poisson | 0,3 |  |
-| " | champignons de culture, pleurotes en forme d’huître, shiitake | 0,3 |  |
+| " | champignons de couche, pleurotes en forme d’huître, shiitake | 0,3 |  |
+| " | champignons sauvages | 0,8 |  |
 | " | choux à feuilles | 0,3 |  |
+| " | choux-fleurs | 0,1 |  |
+| " | choux pommés | 0,1 |  |
+| " | choux-raves | 0,1 |  |
+| " | collagène | 5 |  |
 | " | compléments alimentaires | 3 |  |
 | " | crustacés | 0,5 | chair musculaire des appendices et de l’abdomen |
-| " | fruits | 0,1 | sauf canneberges, fruits à coque, groseilles, baies de sureau et baies d’arbouses |
-| " | gélatine, collagène | 5 |  |
+| " | curcuma | 0,8 | frais |
+| " | denrées alimentaires destinées aux sportifs ayant une teneur définie en vitamines et en sels minéraux ou en autres substances pertinentes pour les sportifs | 3 | sauf boissons |
+| " | épices en graines | 0,9 |  |
+| " | épices tirées de boutons | 1 |  |
+| " | épices tirées d’écorces | 2 |  |
+| " | épices tirées de fruits | 0,6 |  |
+| " | épices tirées de pistils de fleurs | 1 |  |
+| " | épices tirées de racines ou de rhizomes | 1,5 |  |
+| " | fleur de sel | 2 | récoltée à la main dans des marais salants à fond argileux |
+| " | fruits | 0,1 | sauf canneberges, arbouses, fruits à coque, baies de sureau et groseilles |
+| " | gélatine | 5 |  |
+| " | gingembre | 0,8 | frais |
 | " | graisses et huiles comestibles | 0,1 | y compris les matières grasses du lait |
 | " | groseilles | 0,2 |  |
 | " | jus de fruits, jus de fruits concentrés reconstitués et nectars de fruits fabriqués exclusivement à partir de baies et autres petits fruits | 0,05 |  |
 | " | jus de fruits, jus de fruits concentrés reconstitués et nectars de fruits | 0,03 | autres |
-| " | lait cru, lait traité thermiquement et lait destiné à une transformation ultérieure | 0,02 |  |
-| " | légumes | 0,1 | autres, sauf algues |
+| " | lait | 0,02 | cru, traité thermiquement ou destiné à une transformation ultérieure |
+| " | légumes à tiges | 0,1 |  |
+| " | légumes-bulbes | 0,1 |  |
 | " | légumes-feuilles | 0,3 | sauf fines herbes fraîches |
 | " | légumes-fruits | 0,05 | sauf maïs doux |
+| " | légumes-racines et légumes-tubercules | 0,1 | sauf gingembre, curcuma et scorsonères |
 | " | légumineuses | 0,2 |  |
+| " | légumineuses potagères | 0,1 |  |
 | " | maïs doux | 0,1 |  |
 | " | miel | 0,1 |  |
 | " | mollusques bivalves | 1,5 |  |
-| " | oreilles de Judas (*Auricularia auricula-judae*) | 10 | rapporté à la matière sèche; culture en plein air |
-| " | préparations à base de céréales et aliments pour bébés destinés aux nourrissons et aux enfants en bas âge | 0,05 | sauf boissons |
-| " | préparations pour nourrissons et préparations de suite | 0,05 | commercialisées sous forme de poudre |
+| " | oreilles de Judas (*Auricularia auricula-judae*) |  | rapporté à la matière sèche; culture en plein air |
+| " | préparations à base de céréales et denrées alimentaires pour bébés destinés aux nourrissons et aux enfants en bas âge | 0,02 | sauf boissons |
+| " | préparations pour nourrissons et préparations de suite | 0,02 | commercialisées sous forme de poudre |
 | " | " | 0,01 | commercialisées sous forme de liquide |
-| " | scorsonère | 0,3 |  |
-| " | sel comestible | 2 |  |
-| " | viande de bovins, de mouton, de porc et de volaille | 0,1 | sauf abats |
-| " | vin, cidre et vin de fruits | 0,2 | à partir des vendanges 2001 à 2015 |
-| " | " | 0,15 | à partir des vendanges 2016 et suivantes |
+| " | sel comestible | 1 | sauf «fleur de sel» et «sel gris», qui sont récoltés à la main dans des marais salants à fond argileux |
+| " | sel gris | 2 | récolté à la main dans des marais salants à fond argileux |
+| " | viande de bovin, d’ovin, de porc et de volaille | 0,1 | sauf abats |
 | " | vinaigre de fermentation | 0,2 |  |
+| " | vin de liqueur obtenu à partir de raisins | 0,15 | à partir des vendanges 2022 et suivantes |
+| " |  |  |  |
+| " | scorsonères | 0,3 |  |
 | " | vins aromatisés, boissons aromatisées à base de vin et cocktails aromatisés à base de vin | 0,2 | à partir des vendanges 2001 à 2015 |
-| " | vins aromatisés, boissons aromatisées à base de vin et cocktails aromatisés à base de vin | 0,15 | à partir des vendanges 2016 et suivantes |
+| " | vins aromatisés, boissons aromatisées à base de vin et cocktails aromatisés à base de vin | 0,15 | à partir des vendanges 2016 à 2021 |
+| " | vins aromatisés, boissons aromatisées à base de vin et cocktails aromatisés à base de vin | 0,1 | à partir des vendanges 2022 et suivantes |
+| " | vin, cidre et vin de fruits | 0,2 | à partir des vendanges 2001 à 2015 |
+| " | " | 0,15 | à partir des vendanges 2016 à 2021 |
+| " | " | 0,1 | à partir des vendanges 2022 et suivantes |
 | Zinc | collagène | 50 |  |
 | " | gélatine | 50 |  |
 
 Annexe 4
 
-art. 2, al. 3, let. d, 4, al. 4, 5, al. 1 et 2, et 7, al. 1)
+(art. 2, al. 3, let. d, 4, al. 4, 5, al. 1 et 2, et 7, al. 1)
 
 # Teneurs maximales en 3-chloropropanediol<br>(3-MCPD) et esters d’acides gras de glycidol dans les denrées alimentaires
 
@@ -480,13 +613,18 @@ art. 2, al. 3, let. d, 4, al. 4, 5, al. 1 et 2, et 7, al. 1)
 
 | 1 | 2 | 3 | 4 |
 |---|---|---|---|
-| Substance | Denrée alimentaire | Teneur maximale (µg/kg) | Remarques |
-| Esters d’acides gras de glycidol | huiles et graisses végétales | 1000 | autres; exprimés en glycidol; pour la vente au consommateur final ou pour une utilisation en tant qu’ingrédient dans les denrées alimentaires |
-| " | huiles et graisses végétales destinées à la production d’aliments pour bébés et de préparations à base de céréales pour nourrissons et enfants en bas âge | 500 |  |
-| " | préparations pour nourrissons, préparations de suite et denrées alimentaires destinées à des fins médicales spéciales pour nourrissons et enfants en bas âge | 50 | en poudre; la teneur maximale porte sur le produit tel qu'il est mis sur le marché. |
-| " | préparations pour nourrissons, préparations de suite et denrées alimentaires destinées à des fins médicales spéciales pour nourrissons et enfants en bas âge | 6 | liquides; la teneur maximale porte sur le produit tel qu'il est mis sur le marché. |
-| 3-MCPD | protéine végétale hydrolysée | 20 | La teneur maximale se réfère au produit liquide contenant 40 % de matière sèche, ce qui correspond à une teneur maximale de 50 µg/kg de la matière sèche. Cette teneur doit être adaptée proportionnellement à la teneur du produit en matière sèche. |
-| " | sauce au soja | 20 | La teneur maximale se réfère au produit liquide contenant 40 % de matière sèche, ce qui correspond à une teneur maximale de 50 µg/kg de la matière sèche. Cette teneur doit être adaptée proportionnellement à la teneur du produit en matière sèche. |
+| Substance | Denrée alimentaire | Teneur maximale <br>(µg/kg) | Remarques |
+| Esters d’acides gras de glycidol | huiles et graisses végétales, huiles de poissons et huiles provenant d’autres organismes marins destinées au consommateur ou pour une utilisation en tant qu’ingrédient dans les denrées alimentaires | 1000 | sauf huiles et graisses végétales, huiles de poissons et huiles provenant d’autres organismes marins destinées à la production de denrées alimentaires pour bébés et de préparations à base de céréales destinés aux nourrissons et enfants en bas âge; exprimés en glycidol |
+| " | huiles et graisses végétales, huiles de poissons et huiles provenant d’autres organismes marins destinées à la production de denrées alimentaires pour bébés et de préparations à base de céréales destinés aux nourrissons et enfants en bas âge | 500 | exprimés en glycidol |
+| " | préparations pour nourrissons, préparations de suite et denrées alimentaires destinées à des fins médicales spéciales pour nourrissons et enfants en bas âge | 50 | en poudre; exprimés en glycidol |
+| " | " | 6 | liquides; exprimés en glycidol |
+| Somme du 3‑chloropropanediol (3‑MCPD) et de ses esters d’acides gras | graisses et huiles comestibles de noix de coco, de maïs, de colza, de tournesol, de soja, de palmiste et huiles d’olive (composées d’huile d’olive raffinée et d’huile d’olive vierge) | 1250 | sauf huiles d’olive vierges, huiles et graisses végétales destinées à la production d’aliments pour bébés et de préparations à base de céréales destinés aux nourrissons et enfants en bas âge; prêtes à être consommées ou destinées à une utilisation comme ingrédient alimentaire; exprimée en 3‑MCPD; la teneur maximale ne s’applique aux mélanges de ces graisses et huiles que si leur composition est un secret d’affaires et que le détenteur de la marchandise ne la connaît pas et n’est pas en mesure de la connaître |
+| " | graisses et huiles comestibles d’autres plantes (y compris huiles de grignons d’olive), huiles de poissons et huiles provenant d’autres organismes marins | 2500 | sauf huiles et graisses végétales, huiles de poissons et huiles provenant d’autres organismes marins destinées à la production d’aliments pour bébés et de préparations à base de céréales destinés aux nourrissons et enfants en bas âge; prêtes à être consommées ou destinées à une utilisation comme ingrédient alimentaire; exprimée en 3-MCPD; la teneur maximale ne s’applique aux mélanges de ces graisses et huiles que si leur composition est un secret d’affaires et que le détenteur de la marchandise ne la connaît pas et n’est pas en mesure de la connaître |
+| " | huiles et graisses végétales, huiles de poissons et huiles provenant d’autres organismes marins destinées à la production de denrées alimentaires pour bébés et de préparations à base de céréales destinés aux nourrissons et enfants en bas âge | 750 | lorsque le produit est un mélange de différentes huiles ou graisses de même origine botanique ou d’origine différente, la teneur maximale s’applique au mélange; les huiles et les graisses utilisées comme ingrédients du mélange doivent respecter la teneur maximale fixée pour les huiles et les graisses; exprimée en 3‑MCPD |
+| " | préparations pour nourrissons, préparations de suite et denrées alimentaires destinées à des fins médicales spéciales pour nourrissons et enfants en bas âge | 125 | en poudre; exprimée en 3‑MCPD |
+| " | " | 15 | liquides; exprimée en 3‑MCPD |
+| 3‑MCPD | protéine végétale hydrolysée | 20 | la teneur maximale se réfère au produit liquide contenant 40 % de matière sèche, ce qui correspond à une teneur maximale de 50 µg/kg de la matière sèche; cette teneur doit être adaptée proportionnellement à la teneur du produit en matière sèche |
+| " | sauce au soja | 20 | la teneur maximale se réfère au produit liquide contenant 40 % de matière sèche, ce qui correspond à une teneur maximale de 50 µg/kg de la matière sèche; cette teneur doit être adaptée proportionnellement à la teneur du produit en matière sèche |
 
 Annexe 5
 
@@ -531,7 +669,7 @@ Annexe 5
 | 1,2,3,4,6,7,8-HpCDD | 0,01 |  |  |
 | OCDD | 0,0003 | *PCB mono ortho* |  |
 |  |  | PCB 105 | 0,00003 |
-| **Dibenzofuranes****(«PCDF»)** |  | PCB 114 | 0,00003 |
+| **Dibenzofuranes («PCDF»)** |  | PCB 114 | 0,00003 |
 | 2,3,7,8-TCDF | 0,1 | PCB 118 | 0,00003 |
 | 1,2,3,7,8-PeCDF | 0,03 | PCB 123 | 0,00003 |
 | 2,3,4,7,8-PeCDF | 0,3 | PCB 156 | 0,00003 |
@@ -554,45 +692,57 @@ Annexe 5
 | " | chair musculaire de poisson, produits de la pêche et produits dérivés | 3,5 pg/g | autres, rapporté au poids frais; crustacés: la teneur maximale s’applique à la chair musculaire des appendices et de l’abdomen. Crabes et crustacés de type crabe (*Brachyura* et *Anomura*): la teneur maximale s’applique à la chair musculaire des appendices |
 | " | denrées alimentaires pour nourrissons et enfants en bas âge | 0,1 pg/g | rapporté au poids frais |
 | " | foies d’ovins et produits dérivés | 1,25 pg/g | rapporté au poids frais |
-| " | foies de bovins, de volailles et de porcs, et produits dérivés de leur transformation | 0,3 pg/g | rapporté au poids frais |
+| " | foies de bovin, de caprin, de volaille, de porc et d’équidés et produits dérivés de leur transformation | 0,3 pg/g | rapportée au poids frais |
 | " | graisse de bovin et de mouton | 2,5 pg/g | rapporté à la matière grasse |
+| " | foies de gibier à plumes | 2,5 pg/g |  |
 | " | graisse de porc | 1 pg/g | rapporté à la matière grasse |
 | " | graisse de volaille | 1,75 pg/g | rapporté à la matière grasse |
 | " | graisses animales mélangées | 1,5 pg/g | rapporté à la matière grasse |
 | " | huiles et graisses végétales | 0,75 pg/g | rapporté à la matière grasse |
 | " | huiles marines telles qu’huile de corps de poisson, huile de foie de poisson et huiles d’autres organismes marins destinés à la consommation humaine | 1,75 pg/g | rapporté à la matière grasse |
-| " | lait cru et produits laitiers | 2,5 pg/g | rapporté à la matière grasse; y compris matière grasse butyrique |
-| " | œufs de poule et ovoproduits | 2,5 pg/g | rapporté à la matière grasse |
+| " | lait cru et produits laitiers | 2 pg/g | rapportée à la matière grasse; y compris matière grasse butyrique |
+| " | œufs de volaille et ovoproduits | 2,5 pg/g | sauf œufs d’oie; rapportée à la matière grasse |
 | " | poisson d’eau douce sauvage capturé | 3,5 pg/g | sauf espèces de poissons diadromes capturées en eau douce, et produits dérivés, rapporté au poids frais |
-| " | viande de bovins et mouton et produits à base de viande de bovins et de mouton | 2,5 pg/g | sauf abats; rapporté à la matière grasse |
+| " | venaison et produits à base de venaison | 3 pg/g | sauf abats; rapportée à la matière grasse |
+| " | viande d’équidés et produits à base de viande d’équidés | 5 pg/g | sauf abats; rapportée à la matière grasse |
+| " | viande de bovin, d’ovin et de caprin et produits à base de viande de bovin, d’ovin et de caprin | 2,5 pg/g | sauf abats; rapportée à la matière grasse |
+| " | viande de gibier à plumes et produits à base de viande de gibier à plumes | 2 pg/g | sauf abats; rapportée à la matière grasse |
+| " | viande de lapin et produits à base de viande de lapin | 1 pg/g | sauf abats; rapportée à la matière grasse |
 | " | viande de porc et produits à base de viande de porc | 1 pg/g | sauf abats; rapporté à la matière grasse |
+| " | viande de sanglier et produits à base de viande de sanglier (*Sus scrofa*) | 5 pg/g | sauf abats; rapportée à la matière grasse |
 | " | viande de volaille et produits à base de viande de volaille | 1,75 pg/g | sauf abats; rapporté à la matière grasse |
 | Somme des dioxines et PCB de type dioxine (PCDD/F-PCB-TEQ) | chair musculaire d’aiguillat sauvage capturé et produits dérivés | 6,5 pg/g | rapporté au poids frais |
 | " | chair musculaire d’anguille sauvage capturée (*Anguilla anguilla*) et produits dérivés | 10 pg/g | rapporté au poids frais |
-| " | chair musculaire de poisson, produits de la pêche et produits dérivés | 6,5 pg/g | autres, rapporté au poids frais; crustacés: la teneur maximale s’applique à la chair musculaire des appendices et de l’abdomen. Crabes et crustacés de type crabe (*Bra**chyura* et *Anomura*): la teneur maximale s’applique à la chair musculaire des appendices |
+| " | chair musculaire de poisson, produits de la pêche et produits dérivés | 6,5 pg/g | autres, rapporté au poids frais; crustacés: la teneur maximale s’applique à la chair musculaire des appendices et de l’abdomen. Crabes et crustacés de type crabe (*Brachyura* et *Anomura*): la teneur maximale s’applique à la chair musculaire des appendices |
 | " | denrées alimentaires pour nourrissons et enfants en bas âge | 0,2 pg/g | rapporté au poids frais |
 | " | foie de poisson et produits dérivés de sa transformation | 20 pg/g | sauf huiles marines (huile de corps de poisson, huile de foie de poisson et huiles d’autres organismes marins destinés à la consommation humaine); rapporté au poids frais |
 | " | foies d’ovins et produits dérivés | 2 pg/g | rapporté au poids frais |
-| " | foies de bovins, de volailles et de porcs, et produits dérivés de leur transformation | 0,5 pg/g | rapporté au poids frais |
+| " | foies de bovin, de caprin, de volaille, de porc et d’équidés et produits dérivés de leur transformation | 0,5 pg/g | rapportée au poids frais |
+| " | foies de gibier à plumes | 5 pg/g |  |
 | " | graisse de bovin et de mouton | 4 pg/g | rapporté à la matière grasse |
 | " | graisse de porc | 1,25 pg/g | rapporté à la matière grasse |
 | " | graisse de volaille | 3 pg/g | rapporté à la matière grasse |
 | " | graisses animales mélangées | 2,5 pg/g | rapporté à la matière grasse |
 | " | huiles et graisses végétales | 1,25 pg/g | rapporté à la matière grasse |
 | " | huiles marines telles qu’huile de corps de poisson, huile de foie de poisson et huiles d’autres organismes marins destinés à la consommation humaine | 6 pg/g | rapporté à la matière grasse |
-| " | lait cru et produits laitiers | 5,5 pg/g | rapporté à la matière grasse; y compris matière grasse butyrique |
-| " | œufs de poule et ovoproduits | 5 pg/g | rapporté à la matière grasse |
+| " | lait cru et produits laitiers | 4 pg/g | rapportée à la matière grasse; y compris matière grasse butyrique |
+| " | œufs de volaille et ovoproduits | 5 pg/g | sauf œufs d’oie; rapportée à la matière grasse |
 | " | poisson d’eau douce sauvage capturé | 6,5 pg/g | sauf espèces de poissons diadromes capturées en eau douce, et produits dérivés, rapporté au poids frais |
-| " | viande de bovins et mouton et produits à base de viande de bovins et de mouton | 4 pg/g | sauf abats; rapporté à la matière grasse |
+| " | venaison et produits à base de venaison | 7,5 pg/g | sauf abats; rapportée à la matière grasse |
+| " | viande de bovin, d’ovin et de caprin et produits à base de viande de bovin, d’ovin et de caprin | 4 pg/g | sauf abats; rapportée à la matière grasse |
+| " | viande de cheval et produits à base de viande de cheval | 10 pg/g | sauf abats; rapportée à la matière grasse |
+| " | viande de gibier à plumes et produits à base de viande de gibier à plumes | 4 pg/g | sauf abats; rapportée à la matière grasse |
+| " | viande de lapin et produits à base de viande de lapin | 1,5 pg/g | sauf abats; rapportée à la matière grasse |
 | " | viande de porc et produits à base de viande de porc | 1,25 pg/g | sauf abats; rapporté à la matière grasse |
+| " | viande de sanglier et produits à base de viande de sanglier (*Sus scrofa*) | 10 pg/g | sauf abats; rapportée à la matière grasse |
 | " | viande de volaille et produits à base de viande de volaille | 3 pg/g | sauf abats; rapporté à la matière grasse |
 | Somme des iPCB | chair musculaire d’aiguillat sauvage capturé et produits dérivés | 200 ng/g | rapporté au poids frais |
-| " | chair musculaire d’anguille sauvage capturée (*Anguilla anguil**la*) et produits dérivés | 300 ng/g | rapporté au poids frais |
+| " | chair musculaire d’anguille sauvage capturée (*Anguilla anguilla*) et produits dérivés | 300 ng/g | rapporté au poids frais |
 | " | chair musculaire de poisson, produits de la pêche et produits dérivés | 75 ng/g | autres, rapporté au poids frais; crustacés: la teneur maximale s’applique à la chair musculaire des appendices et de l’abdomen. Crabes et crustacés de type crabe (*Brachyura* et *Anomura*): la teneur maximale s’applique à la chair musculaire des appendices |
 | " | denrées alimentaires pour nourrissons et enfants en bas âge | 1 ng/g | rapporté au poids frais |
 | " | foie de poisson et produits dérivés de sa transformation | 200 ng/g | sauf huiles marines (huile de corps de poisson, huile de foie de poisson et huiles d’autres organismes marins destinés à la consommation humaine); rapporté au poids frais |
 | " | foies d’ovins et produits dérivés | 3 ng/g | rapporté au poids frais |
-| " | foies de bovins, de volailles et de porcs, et produits dérivés de leur transformation | 3 ng/g | rapporté au poids frais |
+| " | foies de bovin, de caprin, de volaille, de porc et d’équidés et produits dérivés de leur transformation | 3,0 ng/g | rapportée au poids frais |
 | " | graisse de bovin et de mouton | 40 ng/g | rapporté à la matière grasse |
 | " | graisse de porc | 40 ng/g | rapporté à la matière grasse |
 | " | graisse de volaille | 40 ng/g | rapporté à la matière grasse |
@@ -600,9 +750,9 @@ Annexe 5
 | " | huiles et graisses végétales | 40 ng/g | rapporté à la matière grasse |
 | " | huiles marines telles qu’huile de corps de poisson, huile de foie de poisson et huiles d’autres organismes marins destinés à la consommation humaine | 200 ng/g | rapporté à la matière grasse |
 | " | lait cru et produits laitiers | 40 ng/g | rapporté à la matière grasse; y compris matière grasse butyrique |
-| " | œufs de poule et ovoproduits | 40 ng/g | rapporté à la matière grasse |
+| " | œufs de volaille et ovoproduits | 40 ng/g | sauf œufs d’oie; rapportée à la matière grasse |
 | " | poisson d’eau douce sauvage capturé | 125 ng/g | sauf espèces de poissons diadromes capturées en eau douce, et produits dérivés, rapporté au poids frais |
-| " | viande de bovins et mouton et produits à base de viande de bovins et de mouton | 40 ng/g | sauf abats; rapporté à la matière grasse |
+| " | viande de bovin, d’ovin et de caprin et produits à base de viande de bovin, d’ovin et de caprin | 40 ng/g | sauf abats; rapportée à la matière grasse |
 | " | viande de porc et produits à base de viande de porc | 40 ng/g | sauf abats; rapporté à la matière grasse |
 | " | viande de volaille et produits à base de viande de volaille | 40 ng/g | sauf abats; rapporté à la matière grasse |
 
@@ -643,6 +793,7 @@ Annexe 6
 | " | huiles et graisses destinées à la consommation humaine directe ou à une utilisation comme ingrédient alimentaire | 2 | sauf beurre de cacao et huile de coco |
 | " | mollusques bivalves | 6 | fumés |
 | " | " | 5 | frais, réfrigérés ou congelés |
+| " | poudres de denrées alimentaires d’origine végétale utilisées pour la préparation de boissons | 10 | sauf fèves de cacao et fibres de cacao ainsi que produits dérivés |
 | " | préparations à base de céréales et aliments pour bébés destinés aux nourrissons et aux enfants en bas âge | 1 |  |
 | " | préparations pour nourrissons et préparations de suite | 1 | y compris aliments lactés pour nourrissons et lait de suite |
 | " | sprats (*Sprattus sprattus*) | 5 | y compris sprats en conserve; fumés |
@@ -662,6 +813,7 @@ Annexe 6
 | " | huiles et graisses destinées à la consommation humaine directe ou à une utilisation comme ingrédient alimentaire | 10 | sauf beurre de cacao et huile de coco |
 | " | mollusques bivalves | 35 | fumés |
 | " | " | 30 | frais, réfrigérés ou congelés |
+| " | poudres de denrées alimentaires d’origine végétale utilisées pour la préparation de boissons | 50 | sauf fèves de cacao et fibres de cacao ainsi que produits dérivés |
 | " | préparations à base de céréales et aliments pour bébés destinés aux nourrissons et aux enfants en bas âge | 1 |  |
 | " | préparations pour nourrissons et préparations de suite | 1 | y compris aliments lactés pour nourrissons et lait de suite |
 | " | *sprats* (*Sprattus sprattus*) | 30 | y compris *sprats* en conserve; fumés |
@@ -696,17 +848,180 @@ Annexe 8
 
 1 Sauf disposition contraire, les teneurs maximales sont applicables à la partie comestible des denrées alimentaires.
 
+2 La teneur maximale correspond à:
+
+2.1 l’estimation inférieure de la somme des 21 alcaloïdes pyrrolizidiniques suivants:
+
+– intermédine/lycopsamine, intermédine N-oxyde/lycopsamine N-oxyde, sénécionine/sénécivernine, sénécionine N-oxyde / sénécivernine N-oxyde, sénéciphylline, sénéciphylline N-oxyde;
+
+– rétrorsine, rétrorsine N-oxyde, échimidine, échimidine N-oxyde;
+
+– lasiocarpine, lasiocarpine N-oxyde;
+
+– senkirkine;
+
+– europine, europine N-oxyde;
+
+– héliotrine et héliotrine N-oxyde; et
+
+2.2 des 14 autres alcaloïdes pyrrolizidiniques suivants connus pour coéluer avec un ou plusieurs des 21 alcaloïdes pyrrolizidiniques identifiés ci-dessus, en utilisant certaines méthodes d’analyse utilisées actuellement:
+
+– indicine, échinatine, rindérine (possible coélution avec lycopsamine/intermédine);
+
+– indicine N-oxyde, échinatine N-oxyde, rindérine N-oxyde (possible coélution avec lycopsamine N-oxyde / intermédine N-oxyde);
+
+– intégerrimine (possible coélution avec sénécivernine et sénécionine);
+
+– intégerrimine N-oxyde (possible coélution avec sénécivernine N-oxyde et sénécionine N-oxyde);
+
+– héliosupine (possible coélution avec échimidine);
+
+– héliosupine N-oxyde (possible coélution avec échimidine N-oxyde);
+
+– spartioidine (possible coélution avec sénéciphylline);
+
+– spartioidine N-oxyde (possible coélution avec sénéciphylline N-oxyde);
+
+– usaramine (possible coélution avec rétrorsine);
+
+– usaramine N-oxyde (possible coélution avec rétrorsine N-oxyde).
+
+2.3 Les alcaloïdes pyrrolizidiniques, qui peuvent être identifiés individuellement et séparément avec la méthode d’analyse utilisée, sont quantifiés et inclus dans la somme.
+
+3 Dans le cas des alcaloïdes opioïdes, les teneurs maximales se rapportent à la somme de la morphine et de la codéine, pour laquelle un facteur de 0,2 est appliqué à la teneur en codéine. Par conséquent, la teneur maximale se rapporte à la somme de morphine + 0,2 × codéine.
+
+4 Pour les fruits, les légumes et les céréales, il est fait référence aux produits mentionnés dans chaque catégorie, tels que définis à l’annexe 1 de l’OPOVA[^22]. La teneur maximale pour les fruits ne s’applique pas aux fruits à coque.
+
+5 La teneur maximale applicable à l’acide cyanhydrique, dont l’acide cyanhydrique lié dans les glycosides cyanogènes, ne s’applique pas aux graines de lin brutes entières, broyées, moulues, brisées ou concassées ni aux amandes amères non transformées entières, broyées, moulues, brisées ou concassées, et destinées au consommateur et remises en petites quantités lorsque l’avertissement «À utiliser uniquement pour la cuisson et la pâtisserie. Ne pas consommer cru!» apparaît sur l’emballage. Les graines de lin brutes entières, broyées, moulues, brisées ou concassées portant cet avertissement ne doivent pas dépasser la teneur maximale de 250 mg/kg d’acide cyanhydrique.
+
 ## Partie B: tableau
 
 | 1 | 2 | 3 | 4 |
 |---|---|---|---|
 | Substance | Denrée alimentaire | Teneur maximale | Remarques |
-| Acide cyanhydrique, dont l’acide cyanhydrique lié dans les glycosides cyanogènes | amandes d’abricot | 20 mg/kg | non transformées entières, broyées, moulues, brisées ou concassées qui sont mises sur le marché pour la vente au consommateur final |
-| Acide érucique | denrées alimentaires additionnées d’huiles et de graisses végétales | 50 g/kg | sauf préparations pour nourrissons et préparations de suite; les teneurs maximales se réfèrent à la teneur en acide érucique des denrées alimentaires, rapportée à leur teneur totale en acides gras dans la phase grasse |
-| " | huiles et graisses végétales | 50 g/kg | les teneurs maximales se réfèrent à la teneur en acide érucique des denrées alimentaires, calculée sur leur teneur totale en acides gras dans la phase grasse |
-| " | préparations pour nourrissons et préparations de suite | 10 g/kg | les teneurs maximales se réfèrent à la teneur en acide érucique des denrées alimentaires, calculée sur leur teneur totale en acides gras dans la phase grasse |
-| Atropine | préparations à base de céréales et autres aliments pour nourrissons et enfants en bas âge contenant du millet, du sorgho, du sarrasin ou des produits qui en sont dérivés | 1 µg/kg | rapporté au produit tel qu’il est mis sur le marché |
-| Scopolamine | préparations à base de céréales et autres aliments pour nourrissons et enfants en bas âge contenant du millet, du sorgho, du sarrasin ou des produits qui en sont dérivés | 1 µg/kg | rapporté au produit tel qu’il est mis sur le marché |
+| Atropine | préparations à base de céréales et autres aliments pour nourrissons et enfants en bas âge contenant du millet, du sorgho, du sarrasin, du maïs ou des produits qui en sont dérivés | 1 µg/kg | rapportée au produit tel qu’il est mis sur le marché |
+| Acide cyanhydrique, dont l’acide cyanhydrique lié dans les glycosides cyanogènes | amandes d’abricot | 20 mg/kg | non transformées entières, broyées, moulues, brisées ou concassées, et destinées au consommateur |
+| " | amandes | 35 mg/kg | non transformées entières, broyées, moulues, brisées ou concassées, et destinées au consommateur |
+| " | graines de lin | 250 mg/kg | brutes entières, broyées, moulues, brisées ou concassées, sauf graines de lin destinées au consommateur |
+| " | graines de lin | 150 mg/kg | brutes entières, broyées, moulues, brisées ou concassées, et destinées au consommateur |
+| " | manioc (racine de manioc) | 50 mg/kg | frais, épluché |
+| " | farine de manioc et farine de tapioca | 10 mg/kg |  |
+| Acide érucique | huiles et graisses végétales | 20 g/kg | sauf huile de cameline, huile de moutarde et huile de bourrache; destinées à la consommation directe ou à une utilisation comme ingrédient alimentaire; les teneurs maximales se réfèrent à la teneur en acide érucique des denrées alimentaires; rapportée à leur teneur totale en acides gras dans la phase grasse |
+| " | huile de cameline, huile de moutarde et huile de bourrache | 50 g/kg | avec l’approbation de l’autorité compétente, la teneur maximale ne s’applique pas à l’huile de moutarde produite et consommée localement; les teneurs maximales se réfèrent à la teneur en acide érucique des denrées alimentaires; rapportée à leur teneur totale en acides gras dans la phase grasse |
+| " | moutarde | 35 g/kg | les teneurs maximales se réfèrent à la teneur en acide érucique des denrées alimentaires; rapportée à leur teneur totale en acides gras dans la phase grasse |
+| Alcaloïdes opioïdes | graines de pavot | 20 mg/kg | entières ou moulues, et destinées au consommateur |
+| " | produits de boulangerie contenant des graines de pavot ou produits dérivés de leur transformation | 1,5 mg/kg |  |
+| Alcaloïdes pyrrolizidiniques | bourrache, livèche, marjolaine et origan | 1000 µg/kg | séchés |
+| " | compléments alimentaires contenant des ingrédients à base de plantes, y compris des extraits | 400 µg/kg | sauf compléments alimentaires à base de pollen |
+| " | compléments alimentaires à base de pollen | 500 µg/kg |  |
+| " | feuilles de bourrache | 750 µg/kg | fraîches ou congelées; destinées au consommateur |
+| " | graines de cumin | 400 µg/kg |  |
+| " | herbes | 400 µg/kg | sauf bourrache, livèche, marjolaine et origan; séchées |
+| " | infusion | 200 µg/kg | sauf rooibos, anis vert (*Pimpinella anisum*), mélisse, camomille, thym, menthe poivrée, verveine odorante et infusion pour nourrissons et enfants en bas âge; matière sèche |
+| " | infusion de rooibos, d’anis vert (*Pimpinella anisum*), de mélisse, de camomille, de thym, de menthe poivrée, de verveine odorante | 400 µg/kg | y compris mélanges composés exclusivement de ces herbes séchées; sauf infusion pour nourrissons et enfants en bas âge; matière sèche |
+| " | pollen et produits de pollen | 500 µg/kg |  |
+| " | thé (*Camellia sinensis*) | 150 µg/kg | y compris thé aromatisé; sauf thé pour nourrissons et enfants en bas âge; matière sèche |
+| " | thé (*Camellia sinensis*) et infusion pour nourrissons et enfants en bas âge | 75 µg/kg | y compris thé aromatisé; matière sèche |
+| " | thé (*Camellia sinensis*) et infusions pour nourrissons et enfants en bas âge | 1 µg/kg | y compris thé aromatisé; liquides |
+| Scopolamine | préparations à base de céréales et autres aliments pour nourrissons et enfants en bas âge contenant du millet, du sorgho, du sarrasin, du maïs ou des produits qui en sont dérivés | 1 µg/kg | rapportée au produit tel qu’il est mis sur le marché |
+| Alcaloïdes tropaniques (somme de l’atropine et de la scopolamine) | infusion | 0,2 µg/kg | liquide |
+| " | infusion | 25 µg/kg | matière sèche; sauf infusion à base de graines d’anis |
+| " | infusion à base de graines d’anis | 50 µg/kg | matière sèche |
+| " | maïs | 15 µg/kg | brut; sauf maïs brut destiné à être transformé par mouture humide et maïs brut destiné au soufflage |
+| " | maïs | 5 µg/kg | destiné au consommateur |
+| " | maïs destiné au soufflage | 5 µg/kg |  |
+| " | millet | 5 µg/kg | brut ou destiné au consommateur |
+| " | produits de mouture du sarrasin | 10 µg/kg |  |
+| " | produits de mouture du millet, du sorgho et du maïs | 5 µg/kg |  |
+| " | sarrasin | 10 µg/kg | brut ou destiné au consommateur |
+| " | sorgho | 5 µg/kg | brut ou destiné au consommateur |
+
+Annexe 8a
+
+(art. 2, al. 3, let. h<sup>bis</sup>, 4, al. 4, 5, al. 1 et 2, et 7, al. 1)
+
+# Teneurs maximales en PFAS
+
+## Partie A
+
+1 Les teneurs maximales s’appliquent à la somme des stéréo-isomères linéaires et ramifiés, qu’ils soient ou non séparés par chromatographie.
+
+2 Pour la somme du sulfonate de perfluorooctane (PFOS), de l’acide perfluorooctanoïque (PFOA), de l’acide perfluoronanoïque (PFNA) et du sulfonate de perfluorohexane (PFHxS), les teneurs maximales se rapportent aux concentrations inférieures, que l’on calcule en supposant que toutes les valeurs inférieures à la limite de quantification sont égales à zéro.
+
+3 Dans le cas des poissons destinés à être consommés en entier, la teneur maximale s’applique au poisson entier.
+
+4 Dans le cas des produits en conserves, l’analyse porte sur tout le contenu de la conserve.
+
+## Partie B tableau
+
+| 1 | 2 | 3 | 4 |
+|---|---|---|---|
+| Paramètre | Denrée alimentaire | Teneur maximale <br>(µg/kg) | Remarques |
+| PFOS | chair musculaire de poisson | 2 | autres; rapporté au poids frais |
+| " | crabes et crustacés de type crabe (*Brachyura* et *Anomura*) | 3 | chair musculaire des appendices; rapporté au poids frais |
+| " | crustacés | 3 | chair musculaire des appendices et de l’abdomen; rapporté au poids frais |
+| " | mollusques bivalves | 3 | rapporté au poids frais |
+| " | œufs | 1 | rapporté au poids frais |
+| " | chair musculaire des poissons suivants: bar commun (espèces du genre *Dicentrarchus*) bonite (espèces du genre *Sarda*) et palomette (espèces du genre *Orcynopsis*) brochet (espèces du genre *Esox*) chinchard (*Trachurus trachurus*) corégone blanc (*Coregonus albula* et *Coregonus vandesius*) flet (*Platichthys flesus* et *Glyptocephalus cynoglossus*) hareng de la Baltique (*Clupea harengus membras*) lamproie marine (*Petromyzon marinus*) lotte (*Lota lota*) mulet cabot (*Mugil cephalus*) plie (espèces des genres *Pleuronectes* et *Lepidopsetta*) poisson-chat de mer (espèces des genres *Silurus* et *Pangasius*) poisson-loup (espèces du genre *Anarhichas*) sardine et pilchard (espèces du genre *Sardina*) saumon sauvage et truite sauvage (espèces sauvages des genres *Salmo* et *Oncorhynchus*) silverly lightfish (*Phosichthys argenteus*) sprat (*Sprattus sprattus*) tanche (*Tinca tinca*) | 7 | à condition qu’ils ne soient pas destinés à la production d’aliments pour bébés destinés aux nourrissons et enfants en bas âge; rapporté au poids frais |
+| " | chair musculaire des poissons suivants: anchois (espèces du genre *Engraulis*) anguille (espèces du genre *Anguilla*) barbeau (*Barbus barbus*) brème (espèces du genre *Abramis*) corégone (espèces du genre *Coregonus*) éperlan (espèces du genre *Osmerus*) gardon (*Rutilus rutilus*) omble (espèces du genre *Salvelinus*) perche (*Perca fluviatilis*) sandre (espèces du genre *Sander*) | 35 | à condition qu’ils ne soient pas destinés à la production de denrées alimentaires depour bébés destinés aux nourrissons et enfants en bas âge; rapporté au poids frais |
+| " | chair musculaire des poissons suivants: anchois (espèces du genre *Engraulis*) anguille (espèces du genre *Anguilla*) bar commun (espèces du genre *Dicentrarchus*) barbeau (*Barbus barbus*) bonite (espèces du genre *Sarda*) et palomette (espèces du genre *Orcynopsis*) brème (espèces du genre *Abramis*) brochet (espèces du genre *Esox*) chinchard (*Trachurus trachurus*) corégone (espèces du genre *Coregonus*) corégone blanc (*Coregonus albula* et *Coregonus vandesius*) éperlan (espèces du genre *Osmerus*) flet (*Platichthys flesus* et *Glyptocephalus cynoglossus*) gardon (Rutilus rutilus) hareng de la Baltique (*Clupea harengus* *membras*) lamproie marine (*Petromyzon marinus*) lotte (*Lota lota*) mulet cabot (*Mugil cephalus*) omble (espèces du genre *Salvelinus*) perche (*Perca fluviatilis*) plie (espèces des genres *Pleuronectes* et *Lepidopsetta*) poisson-chat de mer (espèces des genres *Silurus* et *Pangasius*) poisson-loup (espèces du genre *Anarhichas*) sandre (espèces du genre *Sander*) sardine et pilchard (espèces du genre *Sardina*) saumon sauvage et truite sauvage (espèces sauvages des genres *Salmo* et *Oncorhynchus*) silverly lightfish (*Phosichthys argenteus*) sprat (*Sprattus sprattus*) tanche (*Tinca tinca*) | 2 | destinés à la production d’aliments pour bébés destinés aux nourrissons et enfants en bas âge |
+| " | abats de bovin, d’ovin, de porc et de volaille | 6 | rapporté au poids frais |
+| " | abats de gibier | 50 | sauf abats d’ours; rapporté au poids frais |
+| " | viande de bovin, de porc et de volaille | 0,3 | rapporté au poids frais |
+| " | viande d’ovin | 1 | rapporté au poids frais |
+| " | viande de gibier | 5 | sauf viande d’ours; rapporté au poids frais |
+| PFOA | chair musculaire de poisson | 0,2 | autres; rapporté au poids frais |
+| " | crabes et crustacés de type crabe (*Brachyura* et *Anomura*) | 0,7 | chair musculaire des appendices; rapporté au poids frais |
+| " | crustacés | 0,7 | chair musculaire des appendices et de l’abdomen; rapporté au poids frais |
+| " | mollusques bivalves | 0,7 | rapporté au poids frais |
+| " | œufs | 0,3 | rapporté au poids frais |
+| " | chair musculaire des poissons suivants: bar commun (espèces du genre *Dicentrarchus*) bonite (espèces du genre *Sarda*) et palomette (espèces du genre *Orcynopsis*) brochet (espèces du genre *Esox*) chinchard (*Trachurus trachurus*) corégone blanc (*Coregonus albula* et *Coregonus vandesius*) flet (*Platichthys flesus* et *Glyptocephalus cynoglossus*) hareng de la Baltique (*Clupea harengus membras*) lamproie marine (*Petromyzon marinus*) lotte (*Lota lota*) mulet cabot (*Mugil cephalus*) plie (espèces des genres *Pleuronectes* et *Lepidopsetta*) poisson-chat de mer (espèces des genres *Silurus* et *Pangasius*) poisson-loup (espèces du genre *Anarhichas*) sardine et pilchard (espèces du genre *Sardina*) saumon sauvage et truite sauvage (espèces sauvages des genres *Salmo* et *Oncorhynchus*) silverly lightfish (*Phosichthys argenteus*) sprat (*Sprattus sprattus*) tanche (*Tinca tinca*) | 1 | à condition qu’ils ne soient pas destinés à la production de denrées alimentaires pour bébés destinés aux nourrissons et enfants en bas âge; rapporté au poids frais |
+| " | anchois (espèces du genre *Engraulis*) anguille (espèces du genre *Anguilla*) barbeau (*Barbus barbus*) brème (espèces du genre *Abramis*) corégone (espèces du genre *Coregonus*) éperlan (espèces du genre *Osmerus*) gardon (*Rutilus rutilus*) omble (espèces du genre *Salvelinus*) perche (*Perca fluviatilis*) sandre (espèces du genre *Sander*) | 8 | à condition qu’ils ne soient pas destinés à la production de denrées alimentaires pour bébés destinés aux nourrissons et enfants en bas âge; rapporté au poids frais |
+| " | chair musculaire des poissons suivants: anchois (espèces du genre *Engraulis*) anguille (espèces du genre *Anguilla*) bar commun (espèces du genre *Dicentrarchus*) barbeau (*Barbus barbus*) bonite (espèces du genre *Sarda*) et palomette (espèces du genre *Orcynopsis*) brème (espèces du genre *Abramis*) brochet (espèces du genre *Esox*) chinchard (*Trachurus trachurus*) corégone (espèces du genre *Coregonus*) corégone blanc (*Coregonus albula* et *Coregonus vandesius*) éperlan (espèces du genre *Osmerus*) flet (*Platichthys flesus* et *Glyptocephalus cynoglossus*) gardon (*Rutilus rutilus*) hareng de la Baltique (*Clupea harengus* *membras*) lamproie marine (*Petromyzon marinus*) lotte (*Lota lota*) mulet cabot (*Mugil cephalus*) omble (espèces du genre *Salvelinus*) perche (Perca fluviatilis) plie (espèces des genres *Pleuronectes* et *Lepidopsetta*) poisson-chat de mer (espèces des genres *Silurus* et *Pangasius*) poisson-loup (espèces du genre *Anarhichas*) sandre (espèces du genre *Sander*) sardine et pilchard (espèces du genre *Sardina*) saumon sauvage et truite sauvage (espèces sauvages des genres *Salmo* et *Oncorhynchus*) silverly lightfish (*Phosichthys argenteus*) sprat (*Sprattus sprattus*) tanche (*Tinca tinca*) | 0,2 | destinés à la production de denrées alimentaires pour bébés destinés aux nourrissons et enfants en bas âge |
+| " | abats de bovin, d’ovin, de porc et de volaille | 0,7 | rapporté au poids frais |
+| " | abats de gibier | 25 | sauf abats d’ours; rapporté au poids frais |
+| " | viande de bovin, de porc et de volaille | 0,8 | rapporté au poids frais |
+| " | viande d’ovin | 0,2 | rapporté au poids frais |
+| " | viande de gibier | 3,5 | sauf viande d’ours; rapporté au poids frais |
+| PFNA | chair musculaire de poisson | 0,5 | autres; rapporté au poids frais |
+| " | crabes et crustacés de type crabe (*Brachyura* et *Anomura*) | 1 | chair musculaire des appendices; rapporté au poids frais |
+| " | crustacés | 1 | chair musculaire des appendices et de l’abdomen; rapporté au poids frais |
+| " | mollusques bivalves | 1 | rapporté au poids frais |
+| " | œufs | 0,7 | rapporté au poids frais |
+| " | chair musculaire des poissons suivants: bar commun (espèces du genre *Dicentrarchus*) bonite (espèces du genre *Sarda*) et palomette (espèces du genre *Orcynopsis*) brochet (espèces du genre *Esox*) chinchard (*Trachurus trachurus*) corégone blanc (*Coregonus albula* et *Coregonus vandesius*) flet (*Platichthys flesus* et *Glyptocephalus cynoglossus*) hareng de la Baltique (*Clupea harengus membras*) lamproie marine (*Petromyzon marinus*) lotte (*Lota lota*) mulet cabot (*Mugil cephalus*) plie (espèces des genres *Pleuronectes* et *Lepidopsetta*) poisson-chat de mer (espèces des genres *Silurus* et *Pangasius*) poisson-loup (espèces du genre *Anarhichas*) sardine et pilchard (espèces du genre *Sardina*) saumon sauvage et truite sauvage (espèces sauvages des genres *Salmo* et *Oncorhynchus*) silverly lightfish (*Phosichthys argenteus*) sprat (*Sprattus sprattus*) tanche (*Tinca tinca*) | 2,5 | à condition qu’ils ne soient pas destinés à la production de denrées alimentaires pour bébés destinés aux nourrissons et enfants en bas âge; rapporté au poids frais |
+| " | anchois (espèces du genre *Engraulis*) anguille (espèces du genre *Anguilla*) barbeau (*Barbus barbus*) brème (espèces du genre *Abramis*) corégone (espèces du genre *Coregonus*) éperlan (espèces du genre *Osmerus*) gardon (*Rutilus rutilus*) omble (espèces du genre *Salvelinus*) perche (*Perca fluviatilis*) sandre (espèces du genre *Sander*) | 8 | à condition qu’ils ne soient pas destinés à la production de denrées alimentaires pour bébés destinés aux nourrissons et enfants en bas âge; rapporté au poids frais |
+| " | chair musculaire des poissons suivants: anchois (espèces du genre *Engraulis*) anguille (espèces du genre *Anguilla*) bar commun (espèces du genre *Dicentrarchus*) barbeau (*Barbus barbus*) bonite (espèces du genre *Sarda*) et palomette (espèces du genre *Orcynopsis*) brème (espèces du genre *Abramis*) brochet (espèces du genre *Esox*) chinchard (*Trachurus trachurus*) corégone (espèces du genre *Coregonus*) corégone blanc (*Coregonus albula* et *Coregonus vandesius*) éperlan (espèces du genre *Osmerus*) flet (*Platichthys flesus* et *Glyptocephalus cynoglossus*) gardon (*Rutilus rutilus*) hareng de la Baltique (*Clupea harengus* *membras*) lamproie marine (*Petromyzon marinus*) lotte (*Lota lota*) mulet cabot (*Mugil cephalus*) omble (espèces du genre *Salvelinus*) perche (*Perca fluviatilis*) plie (espèces des genres *Pleuronectes* et *Lepidopsetta*) poisson-chat de mer (espèces des genres *Silurus* et *Pangasius*) poisson-loup (espèces du genre *Anarhichas*) sandre (espèces du genre *Sander*) sardine et pilchard (espèces du genre *Sardina*) saumon sauvage et truite sauvage (espèces sauvages des genres *Salmo* et *Oncorhynchus*) silverly lightfish (*Phosichthys argenteus*) sprat (*Sprattus sprattus*) tanche (*Tinca tinca*) | 0,5 | destinés à la production de denrées alimentaires pour bébés destinés aux nourrissons et enfants en bas âge |
+| " | abats de bovin, d’ovin, de porc et de volaille | 0,4 | rapporté au poids frais |
+| " | abats de gibier | 45 | sauf abats d’ours; rapporté au poids frais |
+| " | viande de bovin, de porc et de volaille | 0,2 | rapporté au poids frais |
+| " | viande d’ovin | 0,2 | rapporté au poids frais |
+| " | viande de gibier | 1,5 | sauf viande d’ours; rapporté au poids frais |
+| PFHxS | chair musculaire de poisson | 0,2 | autres; rapporté au poids frais |
+| " | crabes et crustacés de type crabe (*Brachyura* et *Anomura*) | 1,5 | chair musculaire des appendices; rapporté au poids frais |
+| " | crustacés | 1,5 | chair musculaire des appendices et de l’abdomen; rapporté au poids frais |
+| " | mollusques bivalves | 1,5 | rapporté au poids frais |
+| " | œufs | 0,3 | rapporté au poids frais |
+| " | chair musculaire des poissons suivants: bar commun (espèces du genre *Dicentrarchus*) bonite (espèces du genre *Sarda*) et palomette (espèces du genre *Orcynopsis*) brochet (espèces du genre *Esox*) chinchard (*Trachurus trachurus*) corégone blanc (*Coregonus albula* et *Coregonus vandesius*) flet (*Platichthys flesus* et *Glyptocephalus cynoglossus*) hareng de la Baltique (*Clupea harengus membras*) lamproie marine (*Petromyzon marinus*) lotte (*Lota lota*) mulet cabot (*Mugil cephalus*) plie (espèces des genres *Pleuronectes* et *Lepidopsetta*) poisson-chat de mer (espèces des genres *Silurus* et *Pangasius*) poisson-loup (espèces du genre *Anarhichas*) sardine et pilchard (espèces du genre *Sardina*) saumon sauvage et truite sauvage (espèces sauvages des genres *Salmo* et *Oncorhynchus*) silverly lightfish (*Phosichthys argenteus*) sprat (*Sprattus sprattus*) tanche (*Tinca tinca*) | 0,2 | à condition qu’ils ne soient pas destinés à la production de denrées alimentaires pour bébés destinés aux nourrissons et enfants en bas âge; rapporté au poids frais |
+| " | anchois (espèces du genre *Engraulis*) anguille (espèces du genre *Anguilla*) barbeau (*Barbus barbus*) brème (espèces du genre *Abramis*) corégone (espèces du genre *Coregonus*) éperlan (espèces du genre *Osmerus*) gardon (*Rutilus rutilus*) omble (espèces du genre *Salvelinus*) perche (*Perca fluviatilis*) sandre (espèces du genre *Sander*) | 1,5 | à condition qu’ils ne soient pas destinés à la production de denrées alimentaires pour bébés destinés aux nourrissons et enfants en bas âge; rapporté au poids frais |
+| " | chair musculaire des poissons suivants: anchois (espèces du genre *Engraulis*) anguille (espèces du genre *Anguilla*) bar commun (espèces du genre *Dicentrarchus*) barbeau (*Barbus barbus*) bonite (espèces du genre *Sarda*) et palomette (espèces du genre *Orcynopsis*) brème (espèces du genre *Abramis*) brochet (espèces du genre *Esox*) chinchard (*Trachurus trachurus*) corégone (espèces du genre *Coregonus*) corégone blanc (*Coregonus albula* et *Coregonus vandesius*) éperlan (espèces du genre *Osmerus*) flet (*Platichthys flesus* et *Glyptocephalus cynoglossus*) gardon (*Rutilus rutilus*) hareng de la Baltique (*Clupea harengus* *membras*) lamproie marine (*Petromyzon marinus*) lotte (*Lota lota*) mulet cabot (*Mugil cephalus*) omble (espèces du genre *Salvelinus*) perche (*Perca fluviatilis*) plie (espèces des genres *Pleuronectes* et *Lepidopsetta*) poisson-chat de mer (espèces des genres *Silurus* et *Pangasius*) poisson-loup (espèces du genre *Anarhichas*) sandre (espèces du genre *Sander*) sardine et pilchard (espèces du genre *Sardina*) saumon sauvage et truite sauvage (espèces sauvages des genres *Salmo* et *Oncorhynchus*) silverly lightfish (*Phosichthys argenteus*) sprat (*Sprattus sprattus*) tanche (*Tinca tinca*) | 0,2 | destinés à la production de denrées alimentaires pour bébés destinés aux nourrissons et enfants en bas âge |
+| " | abats de bovin, d’ovin, de porc et de volaille | 0,5 | rapporté au poids frais |
+| " | abats de gibier | 3 | sauf abats d’ours; rapporté au poids frais |
+| " | viande de bovin, de porc et de volaille | 0,2 | rapporté au poids frais |
+| " | viande d’ovin | 0,2 | rapporté au poids frais |
+| " | viande de gibier | 0,6 | sauf viande d’ours; rapporté au poids frais |
+| Somme des PFOS, PFOA, PFNA et PFHxS | chair musculaire de poisson | 2 | autres; rapportée au poids frais |
+| " | crabes et crustacés de type crabe (*Brachyura* et *Anomura*) | 5 | chair musculaire des appendices; rapportée au poids frais |
+| " | crustacés | 5 | chair musculaire des appendices et de l’abdomen; rapportée au poids frais |
+| " | mollusques bivalves | 5 | rapportée au poids frais |
+| " | œufs | 1,7 | rapportée au poids frais |
+| " | chair musculaire des poissons suivants: bar commun (espèces du genre *Dicentrarchus*) bonite (espèces du genre *Sarda*) et palomette (espèces du genre *Orcynopsis*) brochet (espèces du genre *Esox*) chinchard (*Trachurus trachurus*) corégone blanc (*Coregonus albula*et *Coregonus vandesius*) flet (*Platichthys flesus* et *Glyptocephalus cynoglossus*) hareng de la Baltique (*Clupea harengus membras*) lamproie marine (*Petromyzon marinus*) lotte (*Lota lota*) mulet cabot (*Mugil cephalus*) plie (espèces des genres *Pleuronectes* et *Lepidopsetta*) poisson-chat de mer (espèces des genres *Silurus* et *Pangasius*) poisson-loup (espèces du genre *Anarhichas*) sardine et pilchard (espèces du genre *Sardina*) saumon sauvage et truite sauvage (espèces sauvages des genres *Salmo* et *Oncorhynchus*) silverly lightfish (*Phosichthys argenteus*) sprat (*Sprattus sprattus*) tanche (*Tinca tinca*) | 8 | à condition qu’ils ne soient pas destinés à la production de denrées alimentaires pour bébés destinés aux nourrissons et enfants en bas âge; rapportée au poids frais |
+| " | anchois (espèces du genre *Engraulis*) anguille (espèces du genre *Anguilla*) barbeau (*Barbus barbus*) brème (espèces du genre *Abramis*) corégone (espèces du genre *Coregonus*) éperlan (espèces du genre *Osmerus*) gardon (*Rutilus rutilus*) omble (espèces du genre *Salvelinus*) perche (*Perca fluviatilis*) sandre (espèces du genre *Sander*) | 45 | à condition qu’ils ne soient pas destinés à la production de denrées alimentaires pour bébés destinés aux nourrissons et enfants en bas âge; rapportée au poids frais |
+| " | chair musculaire des poissons suivants: anchois (espèces du genre *Engraulis*) anguille (espèces du genre *Anguilla*) bar commun (espèces du genre *Dicentrarchus*) barbeau (*Barbus barbus*) bonite (espèces du genre *Sarda*) et palomette (espèces du genre *Orcynopsis*) brème (espèces du genre *Abramis*) brochet (espèces du genre *Esox*) chinchard (*Trachurus trachurus*) corégone (espèces du genre *Coregonus*) corégone blanc (*Coregonus albula* et *Coregonus vandesius*) éperlan (espèces du genre *Osmerus*) flet (*Platichthys flesus* et *Glyptocephalus cynoglossus*) gardon (Rutilus rutilus) hareng de la Baltique (*Clupea harengus* *membras*) lamproie marine (*Petromyzon marinus*) lotte (*Lota lota*) mulet cabot (*Mugil cephalus*) omble (espèces du genre *Salvelinus*) perche (*Perca fluviatilis*) plie (espèces des genres *Pleuronectes* et *Lepidopsetta*) poisson-chat de mer (espèces des genres *Silurus* et *Pangasius*) poisson-loup (espèces du genre *Anarhichas*) sandre (espèces du genre *Sander*) sardine et pilchard (espèces du genre *Sardina*) saumon sauvage et truite sauvage (espèces sauvages des genres *Salmo* et *Oncorhynchus*) silverly lightfish (*Phosichthys argenteus*) sprat (*Sprattus sprattus*) tanche (*Tinca tinca*) | 2 | destinés à la production de denrées alimentaires pour bébés destinés aux nourrissons et enfants en bas âge |
+| " | abats de bovin, d’ovin, de porc et de volaille | 8 | rapportée au poids frais |
+| " | abats de gibier | 50 | sauf abats d’ours; rapportée au poids frais |
+| " | viande de bovin, de porc et de volaille | 1,3 | rapportée au poids frais |
+| " | viande d’ovin | 1,6 | rapportée au poids frais |
+| " | viande de gibier | 9 | sauf viande d’ours; rapportée au poids frais |
 
 Annexe 9
 
@@ -745,7 +1060,7 @@ Annexe 9
 | " | gélatine | 10 mg/kg |  |
 | Contaminants dans la production de boissons alcooliques |  |  |  |
 | Carbamate d’éthyle | boissons spiritueuses | 1 mg/l | n’est pas applicable aux spiritueux produits avant 2003 (date de distillation) |
-| Cyanure d’hydrogène | eaux-de-vie de fruits à noyau | 70 mg/l | rapporté à l’alcool pur ; total en HCN |
+| Cyanure d’hydrogène | eaux-de-vie de fruits à noyau | 70 mg/l | rapporté à l’alcool pur; total en HCN |
 | " | eaux-de-vie de marc de fruits à noyau | 70 mg/l | " |
 | Méthanol | boissons spiritueuses | 1000 g/hl | autres; rapporté à l’alcool pur |
 | " | *Brandy ou Weinbrand* | 200 g/hl | rapporté à l’alcool pur |
@@ -776,20 +1091,20 @@ Annexe 9
 | Autres composants d’origine végétale |  |  |  |
 | Morphine | graines de pavot | 30 mg/kg | calculé comme base |
 | Tétrahydrocannabinol, Delta 9- | articles de petite boulangerie, articles de biscuiterie et de biscotterie | 2 mg/kg | produits avec ingrédients de chanvre; rapporté à la matière sèche |
-| " | boissons alcooliques | 200 µg/kg | sauf boissons spiritueuses ; produits avec ingrédients de chanvre |
-| " | boissons sans alcool | 200 µg/kg | produits avec ingrédients de chanvre ; rapporté à la préparation telle que consommée |
-| " | boissons spiritueuses | 5 mg/l | produits avec ingrédients de chanvre ; rapporté à l’alcool pur |
-| " | denrées alimentaires végétales | 1 mg/kg | autres; produits avec ingrédients de chanvre ; rapporté à la matière sèche |
+| " | boissons alcooliques | 200 µg/kg | sauf boissons spiritueuses; produits avec ingrédients de chanvre |
+| " | boissons sans alcool | 200 µg/kg | produits avec ingrédients de chanvre; rapporté à la préparation telle que consommée |
+| " | boissons spiritueuses | 5 mg/l | produits avec ingrédients de chanvre; rapporté à l’alcool pur |
+| " | denrées alimentaires végétales | 1 mg/kg | autres; produits avec ingrédients de chanvre; rapporté à la matière sèche |
 | " | graines de chanvre | 10 mg/kg | rapporté à la matière sèche |
 | " | huile de graines de chanvre | 20 mg/kg |  |
-| " | pâtes alimentaires | 2 mg/kg | produits avec ingrédients de chanvre ; rapporté à la matière sèche |
-| " | plantes et fruits à infusion | 200 µg/kg | produits avec ingrédients de chanvre ; rapporté à la préparation telle que consommée, 15 g de plantes par kg d’eau, verser de l’eau bouillante et maintenir pendant 30 minutes à plus de 85 °C |
+| " | pâtes alimentaires | 2 mg/kg | produits avec ingrédients de chanvre; rapporté à la matière sèche |
+| " | plantes et fruits à infusion | 200 µg/kg | produits avec ingrédients de chanvre; rapporté à la préparation telle que consommée, 15 g de plantes par kg d’eau, verser de l’eau bouillante et maintenir pendant 30 minutes à plus de 85 °C |
 
-## Partie C : méthodes
+## Partie C: méthodes
 
-1 Lorsque des denrées alimentaires sont analysées pour déterminer leur teneur en autres toxines microbiennes, il faut respecter les exigences fixées à l’annexe III du règlement (UE) 2074/2005<sup>[^17]</sup>.
+1 Lorsque des denrées alimentaires sont analysées pour déterminer leur teneur en autres toxines microbiennes, il faut respecter les exigences fixées à l’annexe III du règlement (UE) 2074/2005<sup>[^23]</sup>.
 
-2 Lorsque des denrées alimentaires sont analysées pour déterminer leur teneur en contaminants provenant de la production de gélatine et de collagène, il faut respecter les exigences de la la *Pharmacopoea Europaea*, 10<sup>e</sup> édition (Ph. Eur. 10) de novembre 2018 et le supplément 10.1 à la *Pharmacopoea Europaea* de mars 2019[^18].
+2 Lorsque des denrées alimentaires sont analysées pour déterminer leur teneur en contaminants provenant de la production de gélatine et de collagène, il faut respecter les exigences de la la *Pharmacopoea Europaea*, 10<sup>e</sup> édition (Ph. Eur. 10) de novembre 2018 et le supplément 10.1 à la *Pharmacopoea Europaea* de mars 2019[^24].
 
 Annexe 10
 
@@ -877,7 +1192,7 @@ Annexe 11
 
 # Valeurs indicatives pour le contrôle des bonnes pratiques
 
-## Partie A : tableau
+## Partie A: tableau
 
 | 1 | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|
@@ -888,8 +1203,8 @@ Annexe 11
 | " | produits de pommes de terre | à base de pâte de pommes de terre | 750 | autres |
 | " | pain | à base de blé | 50 |  |
 | " | pain |  | 100 | sauf pain à base de blé |
-| " | céréales pour petit-déjeuner | à base de maïs, d’avoine, d’épeautre, d’orge et de riz | 150 | sauf porridge ; la catégorie est définie sur la base de la céréale prépondérante dans le mélange |
-| " | céréales pour petit-déjeuner | à base de blé et de seigle | 300 | sauf porridge ; la catégorie est définie sur la base de la céréale prépondérante dans le mélange |
+| " | céréales pour petit-déjeuner | à base de maïs, d’avoine, d’épeautre, d’orge et de riz | 150 | sauf porridge; la catégorie est définie sur la base de la céréale prépondérante dans le mélange |
+| " | céréales pour petit-déjeuner | à base de blé et de seigle | 300 | sauf porridge; la catégorie est définie sur la base de la céréale prépondérante dans le mélange |
 | " | céréales pour petit-déjeuner | à base de son et céréales complètes, grains soufflés | 300 | sauf porridge |
 | " | biscuits et gaufrettes |  | 350 |  |
 | " | crackers |  | 400 | sauf crackers à base de pomme de terre |
@@ -904,9 +1219,9 @@ Annexe 11
 | " | préparations à base de céréales et denrées alimentaires pour bébés destinées aux nourrissons et aux enfants en bas âge |  | 40 | sauf biscuits et des biscottes pour nourrissons et enfants en bas âge |
 | " | biscuits et biscottes pour nourrissons et enfants en bas âge |  | 150 |  |
 
-## Partie B : méthodes
+## Partie B: méthodes
 
-Les denrées alimentaires doivent être analysées pour vérifier leur teneur en acrylamide conformément aux exigences de l’annexe III du règlement (UE) 2017/2158[^19].
+Les denrées alimentaires doivent être analysées pour vérifier leur teneur en acrylamide conformément aux exigences de l’annexe III du règlement (UE) 2017/2158[^25].
 
 [^1]: RS 817.02
 [^2]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2317).
@@ -917,13 +1232,19 @@ Les denrées alimentaires doivent être analysées pour vérifier leur teneur en
 [^7]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2317).
 [^8]: Abrogée par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2317).
 [^9]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2317).
-[^10]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2317).
+[^10]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 847).
 [^11]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2317).
-[^12]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2317).
-[^13]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2317).
-[^14]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2317).
-[^15]: Introduit par le ch. I de l’O de l’OSAV du 12 mars 2018 (RO 2018 1539). Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2317).
-[^16]: RS 817.021.23
-[^17]: Règlement (CE) n° 2074/2005 de la Commission du 5 décembre 2005 établissant les mesures d'application relatives à certains produits régis par le règlement (CE) n° 853/2004 du Parlement européen et du Conseil et à l'organisation des contrôles officiels prévus par les règlements (CE) n° 854/2004 du Parlement européen et du Conseil et (CE) n° 882/2004 du Parlement européen et du Conseil, portant dérogation au règlement (CE) n° 852/2004 du Parlement européen et du Conseil et modifiant les règlements (CE) n° 853/2004 et (CE) n° 854/2004, JO L 338 du 22.12.2005, p. 27 ; modifié en dernier lieu par le règlement d'exécution (UE) n° 2019/1139, JO L 180 du 4.7.2019, p. 12
-[^18]: Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne, www.publicationsfederales.admin.ch, aux conditions fixées par l’ordonnance du 19 nov. 2014 sur les émoluments relatifs aux publications (OEmol-Publ; RS 172.041.11). Jusqu’à la publication de la version allemande, les épreuves des textes en langue allemande peuvent être obtenues auprès de la division Pharmacopée de l’Institut suisse des produits thérapeutiques (Swissmedic).
-[^19]: Règlement (UE) 2017/2158 de la Commission du 20 novembre 2017 établissant des mesures d'atténuation et des teneurs de référence pour la réduction de la présence d'acrylamide dans les denrées alimentaires, version du JO L 304 du 21.11.2017, p. 24
+[^12]: Introduite par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 847).
+[^13]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2317).
+[^14]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2317).
+[^15]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2317).
+[^16]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2317).
+[^17]: Introduit par le ch. I de l’O de l’OSAV du 12 mars 2018 (RO 2018 1539). Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2317).
+[^18]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 847).
+[^19]: RS 817.021.23
+[^20]: RS 817.021.23
+[^21]: RS 817.021.23
+[^22]: RS 817.021.23
+[^23]: Règlement (CE) n° 2074/2005 de la Commission du 5 décembre 2005 établissant les mesures d’application relatives à certains produits régis par le règlement (CE) n° 853/2004 du Parlement européen et du Conseil et à l’organisation des contrôles officiels prévus par les règlements (CE) n° 854/2004 du Parlement européen et du Conseil et (CE) n° 882/2004 du Parlement européen et du Conseil, portant dérogation au règlement (CE) n° 852/2004 du Parlement européen et du Conseil et modifiant les règlements (CE) n° 853/2004 et (CE) n° 854/2004, JO L 338 du 22.12.2005, p. 27; modifié en dernier lieu par le règlement d’exécution (UE) n° 2019/1139, JO L 180 du 4.7.2019, p. 12
+[^24]: Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne, www.publicationsfederales.admin.ch, aux conditions fixées par l’ordonnance du 19 nov. 2014 sur les émoluments relatifs aux publications (OEmol-Publ; RS 172.041.11). Jusqu’à la publication de la version allemande, les épreuves des textes en langue allemande peuvent être obtenues auprès de la division Pharmacopée de l’Institut suisse des produits thérapeutiques (Swissmedic).
+[^25]: Règlement (UE) 2017/2158 de la Commission du 20 novembre 2017 établissant des mesures d’atténuation et des teneurs de référence pour la réduction de la présence d’acrylamide dans les denrées alimentaires, version du JO L 304 du 21.11.2017, p. 24
