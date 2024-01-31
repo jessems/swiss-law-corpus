@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordonnance du 19 mai 2010 réglant la mise sur le marché de produits fabriqués selon des prescriptions techniques étrangères et la surveillance du marché de ceux-ci (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)"
 short: "OPPEtr"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-350-20230701-fr-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2010-350-20240201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>réglant la mise sur le marché de produits fabriqués selon des p
 
 (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)
 
-du 19 mai 2010 (État le 1<sup>er</sup> juillet 2023)
+du 19 mai 2010 (État le 1<sup>er</sup> février 2024)
 
 Le Conseil fédéral suisse,
 
@@ -94,14 +94,15 @@ Font exception au principe fixé à l’art. 16*a*, al. 1, LETC:
   - 7.[^35] …
   - 8.[^36] Les fourrures et les produits de la pelleterie soumis aux dispositions de l’ordonnance du 7 décembre 2012 sur la déclaration des fourrures et des produits de la pelleterie[^37] qui ne respectent pas les art. 2*a* à 7 de ladite ordonnance,
   - 9.[^38] les compteurs d’électricité autres que les compteurs d’énergie active, pour lesquels le Département fédéral de justice et police a édicté des prescriptions selon l’art. 33 de l’ordonnance du 15 février 2006 sur les instruments de mesure[^39], notamment les compteurs pour la mesure de l’énergie réactive, la mesure de la puissance ou l’établissement de la courbe de charge,
-  - 10.[^40] les granulés et les briquettes de bois à l’état naturel dans la mesure où ils ne remplissent pas les exigences au sens de l’annexe 5, ch. 32 OPair.
+  - 10.[^40] les granulés et les briquettes de bois à l’état naturel dans la mesure où ils ne remplissent pas les exigences au sens de l’annexe 5, ch. 32 OPair,
+  - 11.[^41] les cosmétiques qui ne remplissent pas les exigences définies à l’art. 6, al. 1, de l’ordonnance du DFI du 16 décembre 2016 sur les cosmétiques[^42].
 
 ###### Art. 3 Vérification des exceptions énumérées à l’art. 2
 
 Les exceptions énumérées à l’art. 2 sont vérifiées:
 
 - a. par le département compétent pour la prescription technique suisse pertinente, lorsque l’Union européenne (UE) édicte de nouvelles prescriptions harmonisées dans les domaines mentionnés à l’art. 2 ou qu’elle modifie celles en place;
-- b. par le Conseil fédéral, tous les cinq ans, sur proposition du Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^41].
+- b. par le Conseil fédéral, tous les cinq ans, sur proposition du Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^43].
 
 # Section 3 Denrées alimentaires
 
@@ -129,7 +130,7 @@ La demande contient:
 
 <sup>3</sup> Est réputée preuve au sens de l’al. 2, let. e, une déclaration de l’auteur de la demande selon laquelle la denrée alimentaire est conforme aux prescriptions techniques déterminantes en vertu de l’art. 16*a*, al. 1, let. a, LETC; les actes législatifs correspondants et leurs références officielles doivent être indiqués.
 
-<sup>4</sup> La demande doit être rédigée dans une des langues officielles de la Confédération. Les données et les documents peuvent être rédigés en anglais et envoyés sur support électronique plutôt que sur support papier. L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^42] peut exiger que les prescriptions techniques déterminantes soient traduites dans une des langues officielles de la Confédération ou en anglais.
+<sup>4</sup> La demande doit être rédigée dans une des langues officielles de la Confédération. Les données et les documents peuvent être rédigés en anglais et envoyés sur support électronique plutôt que sur support papier. L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^44] peut exiger que les prescriptions techniques déterminantes soient traduites dans une des langues officielles de la Confédération ou en anglais.
 
 ###### Art. 5 Vérification de la demande
 
@@ -149,10 +150,10 @@ La demande contient:
 
 Sont réservées:
 
-- a. les dispositions concernant la mise en avant de la provenance suisse selon la loi du 28 août 1992 sur la protection des marques[^43];
-- b. les dispositions concernant la protection des appellations d’origine et des indications géographiques des produits agricoles et des produits agricoles transformés de l’ordonnance du 28 mai 1997 sur les AOP et les IGP[^44].
+- a. les dispositions concernant la mise en avant de la provenance suisse selon la loi du 28 août 1992 sur la protection des marques[^45];
+- b. les dispositions concernant la protection des appellations d’origine et des indications géographiques des produits agricoles et des produits agricoles transformés de l’ordonnance du 28 mai 1997 sur les AOP et les IGP[^46].
 
-###### Art. 6a[^45] Information sur le produit pour les denrées alimentaires fabriquées en Suisse selon des prescriptions techniques étrangères et mises sur le marché suisse
+###### Art. 6a[^47] Information sur le produit pour les denrées alimentaires fabriquées en Suisse selon des prescriptions techniques étrangères et mises sur le marché suisse
 
 Si une denrée alimentaire est fabriquée en Suisse selon des prescriptions techniques étrangères et mise sur le marché suisse, l’information à fournir en vertu de l’art. 16*e*, al. 1, let. b, LETC doit être complétée comme suit:
 
@@ -169,7 +170,7 @@ Si une denrée alimentaire est fabriquée en Suisse selon des prescriptions tech
 
 <sup>4</sup> Le rejet d’une demande est établi sous la forme d’une décision individuelle; le SECO en est informé.
 
-<sup>5</sup> Au surplus, la procédure d’autorisation est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^46].
+<sup>5</sup> Au surplus, la procédure d’autorisation est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^48].
 
 ###### Art. 8 Contenu des décisions de portée générale
 
@@ -205,13 +206,13 @@ La décision de portée générale s’applique aux denrées alimentaires simila
 
 <sup>2</sup> Si les prescriptions techniques faisant l’objet d’une décision de portée générale sur des denrées alimentaires sont modifiées de telle sorte que des intérêts publics visés à l’art. 4, al. 4, let. a à e, LETC sont menacés, l’OSAV révoque la décision de portée générale.
 
-###### Art. 10a[^47] Autorisations exclues pour certains produits agricoles
+###### Art. 10a[^49] Autorisations exclues pour certains produits agricoles
 
 Aucune autorisation prévue à l’art. 16*c* LETC n’est délivrée aux producteurs en Suisse pour les produits agricoles suivants:
 
-- a. les produits agricoles et les denrées alimentaires qui en sont issues désignés conformément à l’ordonnance du 25 mai 2011 sur les dénominations «montagne» et «alpage»[^48];
-- b.[^49] le vin soumis à l’ordonnance du DFI du 16 décembre 2016 sur les boissons[^50];
-- c. les produits et les denrées alimentaires désignés conformément à l’ordonnance du 22 septembre 1997 sur l’agriculture biologique[^51].
+- a. les produits agricoles et les denrées alimentaires qui en sont issues désignés conformément à l’ordonnance du 25 mai 2011 sur les dénominations «montagne» et «alpage»[^50];
+- b.[^51] le vin soumis à l’ordonnance du DFI du 16 décembre 2016 sur les boissons[^52];
+- c. les produits et les denrées alimentaires désignés conformément à l’ordonnance du 22 septembre 1997 sur l’agriculture biologique[^53].
 
 ###### Art. 11 Émolument
 
@@ -289,19 +290,21 @@ La modification du droit en vigueur est réglée en annexe.
 
 <sup>1</sup> Les allégations de santé relatives aux denrées alimentaires mises sur le marché conformément à l’art. 16*a*, al. 1, LETC sont régies par les prescriptions de la législation sur les denrées alimentaires jusqu’au 31 décembre 2010.
 
-<sup>1bis</sup> La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2011.[^52]
+<sup>1bis</sup> La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2011.[^54]
 
-<sup>1ter</sup> La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2012.[^53]
+<sup>1ter</sup> La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2012.[^55]
 
-<sup>1quater</sup> La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2013.[^54]
+<sup>1quater</sup> La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2013.[^56]
 
-<sup>1quinquies</sup> La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2015.[^55]
+<sup>1quinquies</sup> La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2015.[^57]
 
-<sup>1sexies</sup> La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2017.[^56]
+<sup>1sexies</sup> La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2017.[^58]
 
-<sup>2</sup> Jusqu’au 30 juin 2011, les exigences relatives à l’efficacité énergétique des moteurs électriques standard alimentés par le secteur d’une puissance nominale oscillant entre 0,75 kW et 375 kW sont celles fixées aux art. 7, 10 et 11 ainsi qu’à l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie[^57].
+<sup>2</sup> Jusqu’au 30 juin 2011, les exigences relatives à l’efficacité énergétique des moteurs électriques standard alimentés par le secteur d’une puissance nominale oscillant entre 0,75 kW et 375 kW sont celles fixées aux art. 7, 10 et 11 ainsi qu’à l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie[^59].
 
-<sup>3</sup> Après l’entrée en vigueur de l’art. 6*a*, les denrées alimentaires qui ont été étiquetées selon le droit en vigueur peuvent encore être distribuées au consommateur jusqu’à l’épuisement des stocks.[^58]
+<sup>3</sup> Après l’entrée en vigueur de l’art. 6*a*, les denrées alimentaires qui ont été étiquetées selon le droit en vigueur peuvent encore être distribuées au consommateur jusqu’à l’épuisement des stocks.[^60]
+
+<sup>4</sup> Les cosmétiques qui ne respectent pas les exigences de l’art. 6, al. 1, de l’ordonnance du DFI du 16 décembre 2016 sur les cosmétiques[^61] peuvent encore être importés, fabriqués et étiquetés selon l’ancien droit jusqu’au 31 décembre 2025 et remis au consommateur jusqu’à épuisement des stocks.[^62]
 
 ###### Art. 20 Entrée en vigueur
 
@@ -315,7 +318,9 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^59]
+Les ordonnances mentionnées ci-après sont modifiées comme suit:
+
+…[^63]
 
 [^1]: RS 946.51
 [^2]: RS 814.81
@@ -344,7 +349,7 @@ Annexe
 [^25]: RS 742.141.1
 [^26]: RS 742.141.11
 [^27]: RS 734.0
-[^28]: [RO 1995 1024, 1997 1008 annexe ch. 5 1016 annexe 5, 1998 54 annexe ch. 6, 2000 741 art. 10 ch. 1 762 ch. II 5, 2009 6243 annexe 3 ch. 6. RO 2011 6233 annexe 2 ch. I]
+[^28]: [RO 1995 1024; 1997 1008 annexe ch. 5, 1016 annexe 5; 1998 54 annexe ch. 6; 2000 741 art. 10 ch. 1, 762 ch. II 5; 2009 6243 annexe 3 ch. 6. RO 2011 6233 annexe 2 ch. I]
 [^29]: Abrogé par le ch. III de l’O du 11 avr. 2018, avec effet au 1er janv. 2022 (RO 2018 1687).
 [^30]: RS 941.31
 [^31]: Nouvelle teneur selon le ch. III de l’O du 24 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 280).
@@ -357,22 +362,26 @@ Annexe
 [^38]: Introduit par le ch. I de l’O du 26 août 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3121).
 [^39]: RS 941.210
 [^40]: Introduit par le ch. III de l’O du 14 oct. 2015, en vigueur depuis le 16 nov. 2015 (RO 2015 4171).
-[^41]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^42]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^43]: RS 232.11
-[^44]: RS 910.12
-[^45]: Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2701).
-[^46]: RS 172.021
-[^47]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5821).
-[^48]: RS 910.19
-[^49]: Nouvelle teneur selon le ch. I de l’O du 12 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2631).
-[^50]: RS 817.022.12
-[^51]: RS 910.18
-[^52]: Introduit par le ch. III de l’O du 13 oct. 2010, en vigueur depuis le 1er nov. 2010 (RO 2010 4611).
-[^53]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5821).
-[^54]: Introduit par le ch. II de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6809).
-[^55]: Introduit par le ch. III de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3669).
-[^56]: Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er janv. 2016 (RO 2016 2701).
-[^57]: RS 730.01
-[^58]: Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4421).
-[^59]: Les mod. peuvent être consultées au RO 2010 2631.
+[^41]: Introduit par le ch. II de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 9).
+[^42]: RS 817.023.31
+[^43]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^44]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^45]: RS 232.11
+[^46]: RS 910.12
+[^47]: Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2701).
+[^48]: RS 172.021
+[^49]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5821).
+[^50]: RS 910.19
+[^51]: Nouvelle teneur selon le ch. I de l’O du 12 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2631).
+[^52]: RS 817.022.12
+[^53]: RS 910.18
+[^54]: Introduit par le ch. III de l’O du 13 oct. 2010, en vigueur depuis le 1er nov. 2010 (RO 2010 4611).
+[^55]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5821).
+[^56]: Introduit par le ch. II de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6809).
+[^57]: Introduit par le ch. III de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3669).
+[^58]: Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er janv. 2016 (RO 2016 2701).
+[^59]: RS 730.01
+[^60]: Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4421).
+[^61]: RS 817.023.31
+[^62]: Introduit par le ch. II de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 9).
+[^63]: Les mod. peuvent être consultées au RO 2010 2631.
