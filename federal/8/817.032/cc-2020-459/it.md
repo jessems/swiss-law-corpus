@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/459"
 title: "Ordinanza del 27 maggio 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d'uso (OPCNP)"
 short: "OPCNP"
 lang: "it"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2020-459-20220601-it-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2020-459-20240201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul piano di controllo nazionale pluriennale della filiera agroalim
 
 (OPCNP)
 
-del 27 maggio 2020 (Stato 1° giugno 2022)
+del 27 maggio 202 (Stato 1° febbraio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -320,9 +320,10 @@ Allegato 1
 | 1.1 | Azienda annuale |  |
 | 1.1.1 | Azienda annuale, a produzione vegetale, che conta oltre cinque ettari di superficie coltiva aperta oppure oltre 50 are di colture speciali (controllo della produzione vegetale) | 8 |
 | 1.1.2 | Azienda annuale, a produzione animale, che conta oltre tre unità di bestiame grosso (controllo della produzione animale) | 4 |
-| 1.2 | Acquacoltura con una produzione superiore a 500 kg l’anno | 4 |
+| 1.2 | Azienda detentrice di animali acquatici con una produzione annuale di oltre 500 kg | 4 |
 | 1.3 | Apicoltura con più di 40 arnie | 8 |
 | 1.4 | Azienda d’estivazione | 8 |
+| 1.5 | Azienda detentrice di insetti | 4 |
 
 ## Elenco 2<br>Aziende con un ambito di attività a monte o direttamente a valle della produzione primaria
 
@@ -337,8 +338,8 @@ Allegato 1
 | 2.7 | Stazione di monta e di inseminazione per gli ungulati diversi dai cavalli | 0,5 |
 | 2.8 | Centro di raccolta di prodotti agricoli sfusi | 8 |
 | 2.9 | Centro di raccolta del latte | 4 |
-| 2.10 | Macello, tranne macello per pollame, e azienda con un’esigua capacità produttiva di cui all’articolo 3 lettera m dell’ordinanza del 16 dicembre 2016[^25] concernente la macellazione e il controllo delle carni (OMCC) | 1 |
-| 2.11 | Macello per pollame; gestione di macelli in cui il pollame è abbattuto, preparato e imballato | 1 |
+| 2.10 | Grande azienda di cui all’articolo 3 lettera l dell’ordinanza del 16 dicembre 2016[^25] concernente la macellazione e il controllo delle carni (OMCC) | 1 |
+| 2.11 | Azienda con un’esigua capacità produttiva di cui<br>all’articolo 3 lettera m OMCC | 2 |
 | 2.12 | Azienda che trasforma sottoprodotti di origine animale di cui all’articolo 5 dell’ordinanza del 25 maggio 2011[^26] concernente i sottoprodotti di origine animale (OSOAn) | 1 |
 | 2.13 | Impianto di trasformazione che tratta sottoprodotti di origine animale di cui all’articolo 6 OSOAn | 1 |
 | 2.14 | Centro di raccolta di sottoprodotti di origine animale; stoccaggio intermedio | 2 |
@@ -354,9 +355,10 @@ Allegato 1
 | A101 | Azienda di fabbricazione di latticini | 2 |
 | A102 | Azienda di stagionatura di formaggi | 2 |
 | A103 | Azienda di confezionamento di prodotti caseari | 2 |
-| A104 | Macello, tranne macello per pollame, e aziende di esigua capacità produttiva di cui al’articolo 3 lettera m OMCC | vedi elenco 2 |
-| A105 | Macello per pollame; gestione di macelli in cui il pollame è abbattuto, preparato e imballato | vedi elenco 2 |
-| A106 | Stabilimento di sezionamento | 1 |
+| A104 | Grande azienda di cui all’articolo 3 lettera l OMCC | vedi elenco 2 |
+| A105 | Azienda con esigua capacità produttiva di cui all’articolo 3 lettera m OMCC | vedi elenco 2 |
+| A106 | Stabilimento di sezionamento la cui capacità di sezionamento corrisponde alla capacità di macellazione di un’azienda con esigua capacità produttiva di cui all’articolo 3 lettera m OMCC | 2 |
+| A106a | Restanti stabilimenti di sezionamento | 1 |
 | A107 | Azienda di fabbricazione di carne macinata | 1 |
 | A108 | Azienda di lavorazione di intestini e trippe | 2 |
 | A109 | Azienda di produzione di carne separata meccanicamente | 1 |
@@ -520,7 +522,7 @@ Le ordinanze qui appresso sono modificate come segue:
 [^21]: RS 916.408
 [^22]: Nuovo testo giusta l’all. 4 n. II 4 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
 [^23]: RS 910.15
-[^24]: [RU 2017 339, 2018 4171 all. 2 n. 2 4209 all. 8 n. 5]
+[^24]: [RU 2017 339; 2018 4171 all. 2 n. 2; 4209 all. 8 n. 5]
 [^25]: RS 817.190
 [^26]: RS 916.441.22
 [^27]: RS 817.02
