@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/180"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Lebensmittel für Personen mit besonderem Ernährungsbedarf (VLBE)"
 short: "VLBE"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2017-180-20230701-de-xml-3.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2017-180-20240201-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über Lebensmittel für Personen<br>mit besonderem Ernähr
 
 (VLBE)
 
-vom 16. Dezember 2016 (Stand am 1. Juli 2023)
+vom 16. Dezember 2016 (Stand am 1. Februar 2024)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -94,11 +94,11 @@ Für Säuglingsanfangsnahrung gelten folgende Anforderungen:
   Sie wird hergestellt aus:
   - 1. Proteinquellen nach Anhang 2 Ziffer 2; und
   - 2. anderen Zutaten, deren Eignung für die besondere Ernährung von Säuglingen von der Geburt an durch anerkannte wissenschaftliche Erkenntnisse nachgewiesen ist.
-- b. Die Zusammensetzung muss die Anforderungen nach Anhang 2 erfüllen.
+- b.[^7] Die Zusammensetzung muss die Anforderungen nach den Anhängen 2 und 3*a* erfüllen.
 - c. Säuglingsanfangsnahrung muss nach Zugabe von Trinkwasser genussfertig sein.
 - d.
   Bei der Herstellung dürfen nur die Stoffe und Verbindungen nach Anhang 1 zugesetzt werden. Für diese gelten:
-  - 1. falls sie auch als Zusatzstoffe verwendet werden können: die Reinheitskriterien nach Anhang 4 der Zusatzstoffverordnung vom 25. November 2013[^7] (ZuV);
+  - 1. falls sie auch als Zusatzstoffe verwendet werden können: die Reinheitskriterien nach Anhang 4 der Zusatzstoffverordnung vom 25. November 2013[^8] (ZuV);
   - 2. falls sie nicht auch als Zusatzstoffe verwendet werden oder die Reinheitskriterien nach Anhang 4 ZuV nicht anwendbar sind: die anerkannten Reinheitskriterien von internationalen Stellen.
 
 ###### Art. 7 Kennzeichnung: Allgemeines
@@ -143,7 +143,7 @@ Nicht zulässig sind:
 
 <sup>1</sup>
 
-In Abweichung der Bestimmungen nach dem 11. Abschnitt LIV[^8]:
+In Abweichung der Bestimmungen nach dem 11. Abschnitt LIV[^9]:
 
 - a. muss die Nährwertdeklaration je 100 ml der gebrauchsfertigen Zubereitung angegeben werden; zusätzlich können die Angaben pro 100 g gemacht werden;
 - b. darf der Salzgehalt nicht angegeben werden;
@@ -200,11 +200,11 @@ Für Folgenahrung gelten folgende Anforderungen:
   Sie wird hergestellt aus:
   - 1. den Proteinquellen nach Anhang 3 Ziffer 2; und
   - 2. anderen Zutaten, deren Eignung für die besondere Ernährung von über sechs Monate alten Säuglingen und Kleinkindern durch anerkannte wissenschaftliche Erkenntnisse nachgewiesen ist.
-- b. Die Zusammensetzung muss die Anforderungen nach Anhang 3 erfüllen.
+- b.[^10] Die Zusammensetzung muss die Anforderungen nach den Anhängen 3 und 3*a*erfüllen.
 - c. Sie muss nach Zugabe von Trinkwasser genussfertig sein.
 - d.
   Der Folgenahrung dürfen nur Stoffe und Verbindungen nach Anhang 1 zugegeben werden. Für diese gelten:
-  - 1. falls sie auch als Zusatzstoffe verwendet werden können: die Reinheitskriterien nach Anhang 4 ZuV[^9];
+  - 1. falls sie auch als Zusatzstoffe verwendet werden können: die Reinheitskriterien nach Anhang 4 ZuV[^11];
   - 2. falls sie nicht auch als Zusatzstoffe verwendet werden oder die Reinheitskriterien nach Anhang 4 ZuV nicht anwendbar sind: die anerkannten Reinheitskriterien von internationalen Stellen.
 
 ###### Art. 14 Kennzeichnung: Allgemeines
@@ -257,7 +257,7 @@ Nicht zulässig sind:
 
 <sup>1</sup>
 
-In Abweichung der Bestimmungen nach 11. Abschnitt LIV[^10]:
+In Abweichung der Bestimmungen nach 11. Abschnitt LIV[^12]:
 
 - a. muss die Nährwertdeklaration je 100 ml der gebrauchsfertigen Zubereitung angegeben werden; zusätzlich können die Angaben pro 100 g gemacht werden;
 - b. darf der Salzgehalt nicht angegeben werden;
@@ -340,7 +340,7 @@ Zusätzlich zu den Angaben nach Artikel 4 muss das Etikett folgende Angaben und 
 - c. die durchschnittliche Menge der einzelnen Mineralstoffe und Vitamine, für die in den Anhängen 5 und 6 spezifische Gehalte festgelegt sind, je 100 g oder 100 ml des im Handel erhältlichen Produkts und gegebenenfalls je Portion des Produkts;
 - d. falls erforderlich eine Anleitung zur richtigen Zubereitung mit einem Hinweis auf die Wichtigkeit ihrer Befolgung.
 
-###### Art. 21[^11] Kennzeichnung: Nährwertdeklaration
+###### Art. 21[^13] Kennzeichnung: Nährwertdeklaration
 
 <sup>1</sup> Die Nährwertkennzeichnung kann den durchschnittlichen Gehalt der Stoffe nach Anhang 1 je 100 g oder 100 ml des im Handel erhältlichen Produkts und gegebenenfalls je Portion des Produkts enthalten, falls eine solche Angabe nicht unter die Bestimmungen von Artikel 20 Buchstabe c fällt.
 
@@ -358,7 +358,7 @@ Zusätzlich zu den Angaben nach Artikel 4 muss das Etikett folgende Angaben und 
 
 <sup>4</sup> In verkaufsfertigen oder nach Anweisung der Herstellerin oder des Herstellers hergestellten Produkten dürfen Rückstände von Pflanzenschutzmitteln nicht in einer Menge enthalten sein, die 0,01 mg/kg je Wirkstoff übersteigt.
 
-## 5. Abschnitt:[^12] Anforderungen an Säuglingsanfangsnahrung und Folgenahrung bezüglich der Informationen zur Ernährung von Säuglingen und Kleinkindern
+## 5. Abschnitt:[^14] Anforderungen an Säuglingsanfangsnahrung und Folgenahrung bezüglich der Informationen zur Ernährung von Säuglingen und Kleinkindern
 
 ###### Art. 22a
 
@@ -453,7 +453,7 @@ Weiter können folgende Angaben angebracht werden:
 
 <sup>1</sup>
 
-Zusätzlich zu den Angaben nach dem 11. Abschnitt LIV[^13] sind in der Nährwertdeklaration folgende Angaben zu machen:
+Zusätzlich zu den Angaben nach dem 11. Abschnitt LIV[^15] sind in der Nährwertdeklaration folgende Angaben zu machen:
 
 - a. die Menge aller in Anhang 9 aufgeführten Vitamine und Mineralstoffe, die das Erzeugnis enthält;
 - b. die Mengen an Bestandteilen von Proteinen, Kohlenhydraten und Fetten oder sonstigen Nährstoffen und deren Bestandteilen, sofern die Information zur zweckentsprechenden Verwendung des Erzeugnisses erforderlich ist;
@@ -473,7 +473,7 @@ Zusätzlich zu den Angaben nach dem 11. Abschnitt LIV[^13] sind in der Nährwert
 Für Lebensmittel für besondere medizinische Zwecke, die für die Ernährungsanforderungen von Säuglingen entwickelt wurden, gelten in Bezug auf die Kennzeichnung zusätzlich zu den Artikeln 28 und 29 die folgenden Anforderungen:
 
 - a. Zulässig sind Zeichnungen zur leichteren Identifizierung des Erzeugnisses und als Illustration der Zubereitung.
-- b.[^14] Nicht zulässig sind Bilder von Säuglingen, andere Bilder oder ein Wortlaut, die den Gebrauch dieser Nahrung idealisieren könnten.
+- b.[^16] Nicht zulässig sind Bilder von Säuglingen, andere Bilder oder ein Wortlaut, die den Gebrauch dieser Nahrung idealisieren könnten.
 - c. Die Kennzeichnung muss gewährleisten, dass die hier beschriebenen Erzeugnisse eindeutig von Säuglingsanfangsnahrungen und von Folgenahrungen unterschieden werden können und jede Verwechslungsgefahr ausgeschlossen ist, insbesondere durch Text, Bilder und verwendete Farben.
 
 ###### Art. 31 Werbung für Lebensmittel für besondere medizinische Zwecke, die für die Ernährungsanforderungen von Säuglingen entwickelt wurden
@@ -484,9 +484,9 @@ Für Lebensmittel für besondere medizinische Zwecke, die für die Ernährungsan
 
 <sup>3</sup> Herstellerinnen,Hersteller, Vertreiberinnen und Vertreiber dürfen diese Lebensmittel der Bevölkerung, namentlich Schwangeren, Müttern und deren Familienmitgliedern, nicht als kostenlose oder verbilligte Erzeugnisse, Proben oder Muster oder andere Werbegeschenke abgeben.
 
-# 4. Kapitel:[^15] Lebensmittel für gewichtskontrollierende Ernährung[^16]
+# 4. Kapitel:[^17] Lebensmittel für gewichtskontrollierende Ernährung[^18]
 
-## 1. Abschnitt: Tagesration für gewichtskontrollierende Ernährung[^17]
+## 1. Abschnitt: Tagesration für gewichtskontrollierende Ernährung[^19]
 
 ###### Art. 32 Begriff
 
@@ -510,7 +510,7 @@ Aufgehoben
 
 <sup>2</sup>
 
-Zusätzlich zu den obligatorischen Angaben nach Artikel 3 Absatz 1 LIV[^18] sind anzugeben:
+Zusätzlich zu den obligatorischen Angaben nach Artikel 3 Absatz 1 LIV[^20] sind anzugeben:
 
 - a. ein Hinweis, dass das Erzeugnis ausschliesslich für gesunde übergewichtige oder fettleibige Erwachsene bestimmt ist, die ihr Gewicht verringern möchten;
 - b. ein Hinweis, dass das Erzeugnis von Schwangeren oder Stillenden, von Jugendlichen oder von Personen mit Gesundheitsbeschwerden nicht ohne den Rat einer Gesundheitsfachperson verzehrt werden sollte;
@@ -525,7 +525,7 @@ Zusätzlich zu den obligatorischen Angaben nach Artikel 3 Absatz 1 LIV[^18] sind
 
 ###### Art. 35a Kennzeichnung: Nährwertdeklaration
 
-<sup>1</sup> Neben den Angaben nach Artikel 22 Absatz 1 LIV[^19] muss die obligatorische Nährwertdeklaration bei Tagesrationen für gewichtskontrollierende Ernährung die Menge aller in Anhang 10 aufgeführten Mineralstoffe und Vitamine, die das Erzeugnis enthält, ausweisen.
+<sup>1</sup> Neben den Angaben nach Artikel 22 Absatz 1 LIV[^21] muss die obligatorische Nährwertdeklaration bei Tagesrationen für gewichtskontrollierende Ernährung die Menge aller in Anhang 10 aufgeführten Mineralstoffe und Vitamine, die das Erzeugnis enthält, ausweisen.
 
 <sup>2</sup> Ausserdem muss die obligatorische Nährwertdeklaration bei Tagesrationen für gewichtskontrollierende Ernährung die Menge des enthaltenen Cholins und, soweit zugesetzt, der Ballaststoffe ausweisen.
 
@@ -563,7 +563,7 @@ Zusätzlich zu den Angaben nach Artikel 23 Absatz 1 LIV kann der Inhalt der obli
 
 <sup>2</sup> Abweichend von Absatz 1 darf bei Tagesrationen für gewichtskontrollierende Ernährung die nährwertbezogene Angabe «Zusatz von Ballaststoffen» verwendet werden, sofern der Ballaststoffgehalt des Erzeugnisses nicht weniger als 10 g beträgt.
 
-## 2. Abschnitt:[^20] Mahlzeitersatz für gewichtskontrollierende Ernährung
+## 2. Abschnitt:[^22] Mahlzeitersatz für gewichtskontrollierende Ernährung
 
 ###### Art. 35c Begriff
 
@@ -599,7 +599,7 @@ Lebensmittel für Sportlerinnen und Sportler dürfen enthalten:
 - a. die Vitamine, die Mineralstoffe und die sonstigen Stoffe nach Anhang 11 nach den dort festgelegten Anforderungen in den Verbindungen nach Anhang 12;
 - b.
   Stoffe, die:
-  - 1. nach der Verordnung des EDI vom 16. Dezember 2016[^21] über neuartige Lebensmittel zulässig sind und deren Anwendungsbedingungen die Verwendung in Lebensmitteln für Sportlerinnen und Sportler zulassen,
+  - 1. nach der Verordnung des EDI vom 16. Dezember 2016[^23] über neuartige Lebensmittel zulässig sind und deren Anwendungsbedingungen die Verwendung in Lebensmitteln für Sportlerinnen und Sportler zulassen,
   - 2. vom BLV als neuartige Lebensmittel bewilligt wurden und deren Anwendungsbedingungen die Verwendung in Lebensmitteln für Sportlerinnen und Sportler zulassen;
 - c. weitere Lebensmittel; die Buchstaben a und b bleiben vorbehalten.
 
@@ -621,7 +621,7 @@ Das BLV kann auf begründeten Antrag hin:
 
 ###### Art. 40 Kennzeichnung
 
-<sup>1</sup> Die Sachbezeichnung richtet sich nach Artikel 6 LIV[^22].
+<sup>1</sup> Die Sachbezeichnung richtet sich nach Artikel 6 LIV[^24].
 
 <sup>2</sup> Die Kennzeichnung der Zusätze richtet sich nach Anhang 11, die Bezeichnung der Vitamine, Mineralstoffe und sonstigen Stoffe nach Anhang 12.
 
@@ -629,12 +629,27 @@ Das BLV kann auf begründeten Antrag hin:
 
 Auf den Zusatz lebender Bakterienkulturen muss im Verzeichnis der Zutaten und in der Sachbezeichnung wie folgt hingewiesen werden:
 
-- a. unter der spezifischen wissenschaftlichen Nomenklatur nach den Vorgaben des International Committee on Systematics of Prokaryotes[^23]; oder
+- a. unter der spezifischen wissenschaftlichen Nomenklatur nach den Vorgaben des International Committee on Systematics of Prokaryotes[^25]; oder
 - b. mit der Angabe «mit Milchsäurebakterien».
 
 <sup>4</sup> Die Kennzeichnung muss sich auf den Gehalt an Vitaminen, Mineralstoffen und sonstigen Stoffen zum Zeitpunkt der Abgabe an die Konsumentinnen und Konsumenten beziehen.
 
-<sup>5</sup> Getränke mit einer Osmolarität von 260–300 mosmol pro Liter können als isoton, Getränke mit einer Osmolarität von 260 mosmol pro Liter oder weniger als hypoton bezeichnet werden.[^24]
+<sup>5</sup>
+
+Für die Kategorie b der Lebensmittel für Sportlerinnen und Sportler nach Artikel 37 ist zusätzlich zu den obligatorischen Angaben nach Artikel 3 Absatz 1 LIV anzugeben:
+
+- a. die empfohlene tägliche Verzehrsmenge in Portionen des Erzeugnisses;
+- b. ein Warnhinweis, die angegebene empfohlene Tagesdosis nicht zu überschreiten;
+- c. ein Hinweis, dass die Produkte ausserhalb der Reichweite von kleinen Kindern zu lagern sind.[^26]
+
+<sup>6</sup> Abweichend von Artikel 21 Absatz 1 LIV ist die Nährwertdeklaration für Lebensmittel nach Artikel 37 Buchstabe b nicht obligatorisch.[^27]
+
+<sup>7</sup>
+
+Erfolgt für Lebensmittel gemäss Artikel 37 Buchstabe b ein Hinweis auf ein Vitamin, einen Mineralstoff oder einen sonstigen Stoff, so müssen pro empfohlener täglicher Verzehrsmenge enthalten sein:
+
+- a. bei Vitaminen und Mineralstoffen: mindestens 15 Prozent der Referenzmenge für die Zufuhr nach Anhang 10 Teil A LIV;
+- b. bei sonstigen Stoffen: mindestens 15 Prozent der Höchstmenge nach Anhang 11; in Ausnahmefällen kann dieser Prozentsatz niedriger sein, wenn auf der Grundlage allgemein anerkannter wissenschaftlicher Daten und Informationen nachgewiesen werden kann, dass der Stoff in einer Menge vorhanden ist, mit der eine ernährungsbezogene oder physiologische Wirkung erzielt werden kann.[^28]
 
 # 6. Kapitel: Nachführen der Anhänge
 
@@ -648,7 +663,7 @@ Auf den Zusatz lebender Bakterienkulturen muss im Verzeichnis der Zutaten und in
 
 ###### Art. 42 Aufhebung eines anderen Erlasses
 
-Die Verordnung des EDI vom 23. November 2005[^25] über Speziallebensmittel wird aufgehoben.
+Die Verordnung des EDI vom 23. November 2005[^29] über Speziallebensmittel wird aufgehoben.
 
 ###### Art. 43 Übergangsbestimmungen
 
@@ -656,11 +671,15 @@ Die Verordnung des EDI vom 23. November 2005[^25] über Speziallebensmittel wird
 
 <sup>2</sup> Der Hinweis nach Artikel 8 Absatz 4 Buchstabe d darf nur für Säuglingsanfangsnahrung verwendet werden, die vor dem 22. Februar 2025 in Verkehr gebracht wird.
 
+###### Art. 43a[^30] Übergangsbestimmung zur Änderung vom 8. Dezember 2023
+
+Lebensmittel für Personen mit besonderem Ernährungsbedarf, die der Änderung vom 8. Dezember 2023 dieser Verordnung nicht entsprechen, dürfen noch bis zum 31. Januar 2025 nach bisherigem Recht hergestellt, eingeführt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände nach bisherigem Recht an Konsumentinnen und Konsumenten abgegeben werden.
+
 ###### Art. 44 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 
-# Übergangsbestimmung zur Änderung vom 27. Mai 2020[^26]
+# Übergangsbestimmung zur Änderung vom 27. Mai 2020[^31]
 
 Lebensmittel für Personen mit besonderem Ernährungsbedarf, die der Änderung vom 27. Mai 2020 dieser Verordnung nicht entsprechen, dürfen noch bis zum 30. Juni 2022 nach bisherigem Recht hergestellt, eingeführt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände nach bisherigem Recht an Konsumentinnen und Konsumenten abgegeben werden.
 
@@ -676,8 +695,10 @@ Anhang 1
 | Vitamine |  |  |  |  |  |  |
 | Biotin | D-Biotin | x | x | x | x | x |
 | Folat | Calcium-L-methylfolat |  |  | x | x | x |
-|  | Folsäure oder Pteroylmonoglutaminsäure | x | x | x | x | x |
+| Folsäure | Folsäure oder Pteroylmonoglutaminsäure | x | x | x | x | x |
+|  | Calcium-L-methylfolat | x | x | x | x | x |
 | Niacin | Nicotinamid | x | x | x | x | x |
+|  | Nicotinamid-Ribosidchlorid |  |  | x | x | x |
 |  | Nicotinsäure | x | x | x | x | x |
 | Pantothensäure | Calcium-D-pantothenat | x | x | x | x | x |
 |  | Dexpanthenol | x | x | x | x | x |
@@ -708,7 +729,7 @@ Anhang 1
 |  | D-α-Tocopherylsäuresuccinat |  |  | x | x | x |
 |  | DL-α-Tocopherol | x | x | x | x | x |
 |  | DL-α-Tocopherylacetat | x | x | x | x | x |
-| Vitamin K | Menachinon<sup>[^27]</sup> |  |  | x | x | x |
+| Vitamin K | Menachinon<sup>[^32]</sup> |  |  | x | x | x |
 |  | Phyllochinon oder Phytomenadion | x | x | x | x | x |
 | Mineralstoffe |  |  |  |  |  |  |
 | Bor | Borsäure |  |  | x | x | x |
@@ -802,7 +823,7 @@ Anhang 1
 | Selen | Natriumhydrogenselenit |  |  | x | x | x |
 |  | Natriumselenat | x |  | x | x | x |
 |  | Natriumselenit | x |  | x | x | x |
-|  | Selenangereicherte Hefe[^28] |  |  | x | x | x |
+|  | Selenangereicherte Hefe[^33] |  |  | x | x | x |
 | Zink | Zinkacetat | x | x | x | x | x |
 |  | Zinkbisglycinat |  |  | x | x | x |
 |  | Zinkcarbonat |  |  | x | x | x |
@@ -813,7 +834,7 @@ Anhang 1
 |  | Zinkoxid | x | x | x | x | x |
 |  | Zinksulfat | x | x | x | x | x |
 | Aminosäuren |  |  |  |  |  |  |
-| Aminosäuren<sup>[^29]</sup> | Cystin<sup>[^30]</sup> | x und sein Hydrochlorid | x und sein Hydrochlorid | x | x | x |
+| Aminosäuren<sup>[^34]</sup> | Cystin<sup>[^35]</sup> | x und sein Hydrochlorid | x und sein Hydrochlorid | x | x | x |
 |  | Glycin |  |  | x |  |  |
 |  | L-Alanin |  | – | x | x | x |
 |  | L-Arginin | x und sein Hydrochlorid | x und sein Hydrochlorid | x | x | x |
@@ -888,24 +909,9 @@ Anhang 2
 | 0,43 g/100 kJ | 0,6 g/100 kJ |
 | (1,8 g/100 kcal) | (2,5 g/100 kcal) |
 
-- Bei gleichem Energiewert muss Säuglingsanfangsnahrung auf der Basis von Kuhmilch- oder Ziegenmilchproteinen jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge enthalten wie das Referenzprotein (Muttermilch nach Ziff. 26). Bei dieser Berechnung können jedoch der Methionin- und Cysteingehalt zusammengerechnet werden, sofern das Verhältnis von Methionin zu Cystein nicht grösser als 2 ist. Der Phenylalanin- und Tyrosingehalt können zusammengerechnet werden, sofern das Verhältnis von Tyrosin zu Phenylalanin nicht grösser als 2 ist. Das Verhältnis von Methionin zu Cystein und von Tyrosin zu Phenylalanin darf grösser als 2 sein, vorausgesetzt, die Eignung des Erzeugnisses für die besonderen Ernährungsbedürfnisse von Säuglingen wurde durch geeignete Studien nachgewiesen, welche auf der Grundlage der anerkannten Empfehlungen von Fachkreisen zur Planung und Durchführung solcher Studien durchgeführt wurden.
+- Bei gleichem Energiewert muss Säuglingsanfangsnahrung auf der Basis von Kuhmilch- oder Ziegenmilchproteinen jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge enthalten wie das Referenzprotein (Muttermilch nach Anhang 3*a* Buchstabe A). Bei dieser Berechnung können jedoch der Methionin- und der Cysteingehalt zusammengerechnet werden, sofern das Verhältnis von Methionin zu Cystein nicht grösser als 2 ist. Der Tyrosin- und der Phenylalaningehalt können ebenso zusammengerechnet werden, sofern das Verhältnis von Tyrosin zu Pheylalanin nicht grösser als 2 ist. Das Verhältnis von Methionin zu Cystein und von Tyrosin zu Phenylalanin darf grösser als 2 sein, vorausgesetzt, die Eignung des Erzeugnisses für die besonderen Ernährungsbedürfnisse von Säuglingen wurde durch eine systematische Auswertung der verfügbaren allgemein anerkannten wissenschaftlichen Daten in Bezug auf die erwarteten Vorteile und die Sicherheitserwägungen sowie erforderlichenfalls durch entsprechende Studien nachgewiesen, die auf der Grundlage von in Fachkreisen allgemein anerkannten Empfehlungen für die Konzeption und die Durchführung solcher Studien durchgeführt wurden.
 - Der L-Carnitingehalt muss mindestens 0,3 mg/100 kJ (1,2 mg/100 kcal) betragen.
-- 2.3 Anfangsnahrung auf der Basis von Proteinhydrolysaten
-
-| Mindestens | Höchstens |
-|---|---|
-| 0,44 g/100 kJ | 0,67 g/100 kJ |
-| (1,86 g/100 kcal) | (2,8 g/100 kcal) |
-
-- Die Proteinhydrolysate bestehen aus folgenden Quellen:
--
-  Entmineralisiertem Süssmolkenprotein aus Milch nach enzymatischer Ausfällung von Kasein unter Verwendung von Chymosin, bestehend aus:
-  - a) 63% Kasein-Glykomakropeptid-freiem Molkenprotein-Isolat mit einem Protein-Mindestgehalt von 95 Prozent der Trockenmasse und einer Protein-Denaturierung von weniger als 70 Prozent sowie einem Asche-Höchstgehalt von 3 Prozent; und
-  - b) 37% Süssmolkenproteinkonzentrat mit einem Protein-Mindestgehalt von 87 Prozent der Trockenmasse und Protein-Denaturierung von weniger als 70 Prozent sowie einem Asche-Höchstgehalt von 3,5 Prozent.
-- [tab] Die Proteinquellen müssen folgendermassen verarbeitet werden: Zweistufiges Hydrolyseverfahren unter Verwendung einer Trypsin-Zubereitung mit einem Wärmebehandlungsschritt (3 bis 10 Minuten bei 80 bis 100 °C) zwischen den beiden Hydrolyseschritten.
-- Bei gleichem Energiewert muss Säuglingsanfangsnahrung auf der Basis von Proteinhydrolysaten jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge enthalten wie das Referenzprotein (Muttermilch nach Ziff. 2.6). Bei dieser Berechnung können jedoch der Methionin- und Cysteingehalt zusammengerechnet werden, sofern das Verhältnis von Methionin zu Cystein nicht grösser als 2 ist. Der Phenylalanin- und Tyrosingehalt können zusammengerechnet werden, sofern das Verhältnis von Tyrosin zu Phenylalanin nicht grösser als 2 ist. Das Verhältnis von Methionin zu Cystein und Tyrosin zu Phenylalanin darf grösser als 2 sein vorausgesetzt, die Eignung des Erzeugnisses für die besonderen Ernährungsbedürfnisse von Säuglingen wurde durch geeignete Studien nachgewiesen, die auf der Grundlage der anerkannten Empfehlungen von Fachkreisen zur Planung und zur Durchführung solcher Studien durchgeführt wurden.
-- Der L-Carnitingehalt muss mindestens 0,3 mg/100 kJ (1,2 mg/100 kcal) betragen.
-- 2.4 Anfangsnahrungen aus Sojaproteinisolaten pur oder in einer Mischung mit Kuhmilch- oder Ziegenmilchproteinen
+- 2.3 Anfangsnahrungen aus Sojaproteinisolaten pur oder in einer Mischung mit Kuhmilch- oder Ziegenmilchproteinen
 
 | Mindestens | Höchstens |
 |---|---|
@@ -913,24 +919,62 @@ Anhang 2
 | (2,25 g/100 kcal) | (2,8 g/100 kcal) |
 
 - Bei der Herstellung dieser Anfangsnahrung sind nur Proteinisolate aus Soja zu verwenden.
-- Bei gleichem Energiewert muss Säuglingsanfangsnahrung aus Sojaproteinisolaten pur oder in einer Mischung mit Kuhmilch- oder Ziegenmilchproteinen jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge wie das Referenzprotein enthalten (Muttermilch nach Ziff. 2.6). Bei dieser Berechnung können jedoch der Methionin- und Cysteingehalt zusammengerechnet werden, sofern das Verhältnis von Methionin zu Cystein nicht grösser als 2 ist. Der Phenylalanin- und Tyrosingehalt können zusammengerechnet werden, sofern das Verhältnis von Tyrosin zu Phenylalanin nicht grösser als 2 ist. Das Verhältnis von Methionin zu Cystein und von Tyrosin zu Phenylalanin darf grösser als 2 sein vorausgesetzt, die Eignung des Erzeugnisses für die besonderen Ernährungsbedürfnisse von Säuglingen wurde durch geeignete Studien nachgewiesen, die auf der Grundlage der anerkannten Empfehlungen von Fachkreisen zur Planung und Durchführung solcher Studien durchgeführt wurden.
-- Der L-Carnitin-Gehalt muss mindestens 0,3 mg/100 kJ (1,2 mg/100 kcal) betragen.
-- 2.5 In allen Fällen ist der Zusatz von Aminosäuren nur zur Verbesserung des Nährwertes der Proteine in den hierfür notwendigen Mengen gestattet.
-- 2.6 Für die essenziellen und halbessenziellen Aminosäuren in Muttermilch gelten folgende Werte:
+- Bei gleichem Energiewert muss Säuglingsanfangsnahrung aus Sojaprotein-isolaten pur oder in einer Mischung mit Kuhmilch- oder Ziegenmilchproteinen jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge wie das Referenzprotein enthalten (Muttermilch nach Anhang 3*a*Buchstabe A). Bei dieser Berechnung können jedoch der Methionin- und der Cysteingehalt zusammengerechnet werden, sofern das Verhältnis von Methionin zu Cystein nicht grösser als 2 ist. Der Tyrosin- und der Phenylalaningehalt können ebenso zusammengerechnet werden, sofern das Verhältnis von Tyrosin zu Phenylalanin nicht grösser als 2 ist. Das Verhältnis Methionin zu Cystein und von Tyrosin zu Phenylalanin darf grösser als 2 sein, vorausgesetzt, die Eignung des Erzeugnisses für die besonderen Ernährungsbedürfnisse von Säuglingen wurde durch eine systematische Auswertung der verfügbaren allgemein anerkannten wissenschaftlichen Daten in Bezug auf die erwarteten Vorteile und die Sicherheitserwägungen sowie erforderlichenfalls durch entsprechende Studien nachgewiesen, die auf der Grundlage von in Fachkreisen allgemein anerkannten Empfehlungen für Konzeption und Durchführung solcher Studien durchgeführt wurden.
+- Der L-Carnitingehalt muss mindestens 0,3 mg/100 kJ (1,2 mg/100 kcal) betragen.
+- 2.4 Anfangsnahrung auf der Basis von Proteinhydrolysaten
+- Anfangsnahrung auf der Basis von Proteinhydrolysaten muss die Proteinanforderungen nach Ziffer 2.4.1, 2.4.2 oder 2.4.3 erfüllen.
+- 2.4.1 Proteinanforderungen Gruppe A
+- 2.4.1.1 Proteingehalt
 
-| Aminosäuren | Anfangsnahrungen mg/100 kJ | nach den Ziffern 2.2+2.4 mg/100 kcal | Anfangsnahrungen mg/100 kJ | nach der Ziffer 2.3 mg/100 kcal |
-|---|---|---|---|---|
-| Arginin Cystein | – 9 | – 38 | 16 6 | 69 24 |
-| Histidin | 10 | 40 | 11 | 45 |
-| Isoleucin | 22 | 90 | 17 | 72 |
-| Leucin | 40 | 166 | 37 | 156 |
-| Lysin | 27 | 113 | 29 | 122 |
-| Methionin | 5 | 23 | 7 | 29 |
-| Phenylalanin | 20 | 83 | 15 | 62 |
-| Threonin | 18 | 77 | 19 | 80 |
-| Tryptophan | 8 | 32 | 7 | 30 |
-| Tyrosin | 18 | 76 | 14 | 59 |
-| Valin | 21 | 88 | 19 | 80 |
+| Mindestens | Höchstens |
+|---|---|
+| 0,44 g/100 kJ | 0,67 g/100 kJ |
+| (1,86 g/100 kcal) | (2,8 g/100 kcal) |
+
+- 2.4.1.2 Proteinquelle
+-
+  Entmineralisiertes Süssmolkenprotein aus Kuhmilch nach enzymatischer Ausfällung von Kasein unter Verwendung von Chymosin, bestehend aus:
+  - a. 63 Prozent Kasein-Glykomakropeptid-freiem Molkenprotein-Isolat mit einem Protein-Mindestgehalt von 95 Prozent Trockenmasse und einer Protein-Denaturierung von weniger als 70 Prozent sowie einem Asche-Höchstgehalt von 3 Prozent; und
+  - b. 37 Prozent Süssmolkenproteinkonzentrat mit einem Protein-Mindestgehalt von 87 Prozent Trockenmasse und Protein-Denaturierung von weniger als 70 Prozent sowie einem Asche-Höchstgehalt von 3,5 Prozent.
+- 2.4.1.3 Proteinverarbeitung
+- Zweistufiges Hydrolyseverfahren unter Verwendung einer Trypsin-Zubereitung mit einem Wärmebehandlungsschritt (3–10 Minuten bei 80–100 °C) zwischen den beiden Hydrolyseschritten.
+- 2.4.1.4 Essenzielle und halbessenzielle Aminosäuren und L-Carnitin
+- Bei gleichem Brennwert muss Anfangsnahrung, die aus Proteinhydrolysaten hergestellt wird, jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verwertbaren Menge enthalten wie das Referenzprotein nach Anhang 3*a* Buchstabe B. Bei dieser Berechnung können jedoch der Methionin- und der Cysteingehalt zusammengerechnet werden, sofern das Verhältnis von Methionin zu Cystein nicht grösser als 2 ist; der Phenylalanin- und der Tyrosingehalt können ebenso zusammengerechnet werden, sofern das Verhältnis von Tyrosin zu Phenylalanin nicht grösser als 2 ist. Das Verhältnis von Methionin zu Cystein und von Tyrosin zu Phenylalanin darf grösser als 2 sein, vorausgesetzt, die Eignung des Erzeugnisses für die besonderen Ernährungsbedürfnisse von Säuglingen wurde durch eine systematische Auswertung der verfügbaren allgemein anerkannten wissenschaftlichen Daten in Bezug auf die erwarteten Vorteile und die Sicherheitserwägungen sowie erforderlichenfalls durch entsprechende Studien nachgewiesen, die auf der Grundlage von in Fachkreisen allgemein anerkannten Empfehlungen für Konzeption und Durchführung solcher Studien durchgeführt wurden.
+- Der L-Carnitingehalt muss mindestens 0,3 mg/100 kJ (1,2 mg/100 kcal) betragen.
+- 2.4.2 Proteinanforderungen Gruppe B
+- 2.4.2.1 Proteingehalt
+
+| Mindestens | Höchstens |
+|---|---|
+| 0,55 g/100 kJ | 0,67 g/100 kJ |
+| (2,3 g/100 kcal) | (2,8 g/100 kcal) |
+
+- 2.4.2.2 Proteinquelle
+-
+  Molkenprotein aus Kuhmilch, bestehend aus:
+  - a. 77 Prozent Sauermolke aus Molkenproteinkonzentrat mit einem Proteingehalt von 35 bis 80 Prozent;
+  - b. 23 Prozent Süssmolke aus entmineralisierter Süssmolke mit einem Proteingehalt von mindestens 12,5 Prozent.
+- 2.4.2.3 Proteinverarbeitung
+- Das Ausgangsmaterial wird hydriert und erhitzt. Nach dem Wärmebehandlungsschritt wird die Hydrolyse bei einem pH-Wert von 7,5 bis 8,5 und einer Temperatur von 55 bis 70 °C unter Verwendung einer Enzymmischung aus Serinendopeptidase und einem Protease/Peptidase-Komplex durchgeführt. Die Lebensmittelenzyme werden während des Herstellungsprozesses in einem Wärmebehandlungsschritt (2–10 Sekunden bei 120–150 °C) inaktiviert.
+- 2.4.2.4 Essenzielle und halbessenzielle Aminosäuren und L-Carnitin
+- Bei gleichem Energiewert muss Anfangsnahrung, die aus Proteinhydrolysaten hergestellt wird, jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge enthalten wie das Referenzprotein nach Anhang 3*a* Buchstabe A. Bei dieser Berechnung können jedoch der Methionin- und der Cysteingehalt zusammengerechnet werden, sofern das Verhältnis von Methionin zu Cystein nicht grösser als 2 ist; der Phenylalanin- und der Tyrosingehalt können ebenso zusammengerechnet werden, sofern das Verhältnis von Tyrosin zu Phenylalanin nicht grösser als 2 ist. Das Verhältnis von Methionin zu Cystein und von Tyrosin zu Phenylalanin darf grösser als 2 sein, vorausgesetzt, die Eignung des Erzeugnisses für die besonderen Ernährungsbedürfnisse von Säuglingen wurde durch eine systematische Auswertung der verfügbaren allgemein anerkannten wissenschaftlichen Daten in Bezug auf die erwarteten Vorteile und die Sicherheitserwägungen sowie erforderlichenfalls durch entsprechende Studien nachgewiesen, die auf der Grundlage von in Fachkreisen allgemein anerkannten Empfehlungen für Konzeption und Durchführung solcher Studien durchgeführt wurden.
+- Der L-Carnitingehalt muss mindestens 0,3 mg/100 kJ (1,2 mg/100 kcal) betragen.
+- 2.4.3 Proteinanforderungen Gruppe C
+- 2.4.3.1 Proteingehalt
+
+| Mindestens | Höchstens |
+|---|---|
+| 0,45 g/100 kJ | 0,67 g/100 kJ |
+| (1,9 g/100 kcal) | (2,8 g/100 kcal) |
+
+- 2.4.3.2 Proteinquelle
+- Molkenprotein aus Kuhmilch, bestehend aus 100 Prozent Süssmolkenproteinkonzentrat mit einem Protein-Mindestgehalt von 80 Prozent.
+- 2.4.3.3 Proteinverarbeitung
+- Das Ausgangsmaterial wird hydriert und erhitzt. Vor der Hydrolyse wird der pH-Wert bei einer Temperatur von 50 bis 65 °C auf 6,57,5 eingestellt. Die Hydrolyse wird mit einer Enzymmischung aus einer Serinendopeptidase und einer Metalloprotease durchgeführt. Die Lebensmittelenzyme werden während des Herstellungsprozesses in einem Wärmebehandlungsschritt (2–10 Sekunden bei 120–140 °C) inaktiviert.
+- 2.4.3.4 Essenzielle und halbessenzielle Aminosäuren und L-Carnitine
+- Bei gleichem Energiewert muss Anfangsnahrung, die aus Proteinhydrolysaten hergestellt wird, jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge enthalten wie das Referenzprotein gemäss Anhang 3*a* Buchstabe A. Bei dieser Berechnung können jedoch der Methionin- und der Cysteingehalt zusammengerechnet werden, sofern das Verhältnis von Methionin zu Cystein nicht grösser als 2 ist; der Phenylalanin- und der Tyrosingehalt können zusammengerechnet werden, sofern das Verhältnis von Tyrosin zu Phenylalanin nicht grösser als 2 ist. Das Verhältnis von Methionin zu Cystein und von Tyrosin zu Phenylalanin darf grösser als 2 sein, vorausgesetzt, die Eignung des Erzeugnisses für die besonderen Ernährungsbedürfnisse von Säuglingen wurde durch eine systematische Auswertung der verfügbaren allgemein anerkannten wissenschaftlichen Daten in Bezug auf die erwarteten Vorteile und die Sicherheitserwägungen sowie erforderlichenfalls durch entsprechende Studien nachgewiesen, die auf der Grundlage on in Fachkreisen allgemein anerkannten Empfehlungen für Konzeption und Durchführung solcher Studien durchgeführt wurden.
+- Der L-Carnitingehalt muss mindestens 0,3 mg/100 kJ (1,2 mg/100 kcal) betragen.
+- 2.5 In allen Fällen ist der Zusatz von Aminosäuren nur zur Verbesserung des Nährwertes der Proteine in den hierfür notwendigen Mengen gestattet.
 
 ## 3 Taurin
 
@@ -977,8 +1021,8 @@ Wird der Anfangsnahrung Taurin zugesetzt, so darf der Gehalt nicht über 2,9 mg/
 
 - 5.5
   Weitere langkettige (20 und 22 Kohlenstoffatome) mehrfach ungesättigte Fettsäuren können hinzugefügt werden. In diesem Fall darf ihr Anteil am gesamten Fettgehalt höchstens betragen:
-  - 561 bei langkettigen, mehrfach ungesättigten Fettsäuren: 2 %
-  - 562 bei Arachidonsäure (20:4 n-6): 1 %
+  - 561 bei langkettigen, mehrfach ungesättigten Fettsäuren: 2 Prozent
+  - 562 bei Arachidonsäure (20:4 n-6): 1 Prozent
 - Der Gehalt an Eicosapentaensäure (20:5 n-3) darf nicht höher als der Gehalt an Docosahexaensäure (22:6 n-3) sein.
 - 5.6 Der Gehalt an Trans-Fettsäuren darf nicht über 3 Prozent des gesamten Fettgehalts liegen.
 - 5.7 Der Erucasäure-Gehalt darf nicht über 0,4 Prozent des gesamten Fettgehalts liegen.
@@ -1037,7 +1081,7 @@ Wird der Anfangsnahrung Taurin zugesetzt, so darf der Gehalt nicht über 2,9 mg/
 
 ## 9 Frukto-Oligosaccharide und Galakto-Oligosaccharide
 
-- Frukto-Oligosaccharide und Galakto-Oligosaccharide dürfen Säuglingsanfangsnahrung zugesetzt werden. In diesem Fall darf ihr Anteil 0,8 g/100 ml in einer Kombination aus 90 % Oligogalactosyl-Laktose und 10 % Oligofructosyl-Saccharose mit hohem Molekulargewicht nicht übersteigen.
+- Frukto-Oligosaccharide und Galakto-Oligosaccharide dürfen Säuglingsanfangsnahrung zugesetzt werden. In diesem Fall darf ihr Anteil 0,8 g/100 ml in einer Kombination aus 90 Prozent Oligogalactosyl-Laktose und 10 Prozent Oligofructosyl-Saccharose mit hohem Molekulargewicht nicht übersteigen.
 - Andere Kombinationen und Höchstgehalte von Frukto-Oligosacchariden und Galakto-Oligosacchariden können nach Artikel 6 Buchstabe a Ziffer 2 verwendet werden.
 
 ## 10 Mineralstoffe
@@ -1058,7 +1102,7 @@ Wird der Anfangsnahrung Taurin zugesetzt, so darf der Gehalt nicht über 2,9 mg/
 | Mangan (µg) | 0,24 | 24 | 1 | 100 |
 | Molybdän (µg) | – | 3,3 | – | 14 |
 | Natrium (mg) | 6 | 14,3 | 25 | 60 |
-| Phosphor (mg)[^31] | 6 | 21,5 | 25 | 90 |
+| Phosphor (mg)[^36] | 6 | 21,5 | 25 | 90 |
 | Selen (µg) | 0,72 | 2 | 3 | 8,6 |
 | Zink (mg) | 0,12 | 0,24 | 0,5 | 1 |
 
@@ -1070,9 +1114,9 @@ Wird der Anfangsnahrung Taurin zugesetzt, so darf der Gehalt nicht über 2,9 mg/
 |---|---|---|---|---|
 |  | Mindestens | Höchstens | Mindestens | Höchstens |
 | Eisen (mg) | 0,11 | 0,48 | 0,45 | 2 |
-| Phosphor (mg)[^32] Zink (mg) | 7,2 0,18 | 24 0,3 | 30 0,75 | 100 1,25 |
+| Phosphor (mg)[^37] Zink (mg) | 7,2 0,18 | 24 0,3 | 30 0,75 | 100 1,25 |
 
-Das molare Verhältnis zwischen Kalzium und verwertbarem Phosphor beträgt mindestens 1,0 und höchstens 2,0. Die Menge des verwertbaren Phosphors in Anfangsnahrungen aus Sojaproteinhydrolysaten beträgt 70 Prozent des Gesamtphosphorgehaltes.
+- Das molare Verhältnis zwischen Kalzium und verwertbarem Phosphor beträgt mindestens 1,0 und höchstens 2,0. Die Menge des verwertbaren Phosphors in Anfangsnahrungen aus Sojaproteinhydrolysaten beträgt 70 Prozent des Gesamtphosphorgehaltes.
 
 ## 11 Vitamine
 
@@ -1080,24 +1124,24 @@ Das molare Verhältnis zwischen Kalzium und verwertbarem Phosphor beträgt minde
 |---|---|---|---|---|
 |  | Mindestens | Höchstens | Mindestens | Höchstens |
 | Biotin (µg) | 0,24 | 1,8 | 1 | 7,5 |
-| Folat (µg-DFE)[^33] | 3,6 | 11,4 | 15 | 47,6 |
-| Niacin (mg)[^34] | 0,10 | 0,36 | 0,4 | 1,5 |
+| Folat (µg-DFE)[^38] | 3,6 | 11,4 | 15 | 47,6 |
+| Niacin (mg)[^39] | 0,10 | 0,36 | 0,4 | 1,5 |
 | Pantothensäure (mg) | 0,10 | 0,48 | 0,4 | 2 |
-| Vitamin A (µg-RE)[^35] | 16,7 | 27,2 | 70 | 114 |
+| Vitamin A (µg-RE)[^40] | 16,7 | 27,2 | 70 | 114 |
 | Vitamin B<sub>1</sub> (Thiamin) (µg) | 9,60 | 72 | 40 | 300 |
 | Vitamin B<sub>2</sub> (Riboflavin) (µg) | 14,30 | 95,6 | 60 | 400 |
 | Vitamin B<sub>6</sub> (µg) | 4,8 | 41,8 | 20 | 175 |
 | Vitamin B<sub>12</sub> (µg) | 0,02 | 0,12 | 0,1 | 0,5 |
 | Vitamin C (mg) | 0,96 | 7,2 | 4 | 30 |
-| Vitamin D (µg)[^36] | 0,48 | 0,6 | 2 | 2,5 |
-| Vitamin E (mg-á-TE)[^37] | 0,14 | 1,2 | 0,6 | 5 |
+| Vitamin D (µg)[^41] | 0,48 | 0,6 | 2 | 2,5 |
+| Vitamin E (mg-á-TE)[^42] | 0,14 | 1,2 | 0,6 | 5 |
 | Vitamin K (µg) | 0,24 | 6 | 1 | 25 |
 
 ## 12 Nukleotide
 
 - Folgende Nukleotide können verwendet werden:
 
-| Nukleotide | Höchstwert<sup>[^38]</sup> | Höchstwert<sup>[^39]</sup> |
+| Nukleotide | Höchstwert<sup>[^43]</sup> | Höchstwert<sup>[^44]</sup> |
 |---|---|---|
 |  | (mg/100 kJ) | (mg/100 kcal) |
 | Adenosin-5’monophosphat | 0,36 | 1,50 |
@@ -1123,39 +1167,77 @@ Anhang 3
 
 ## 2 Proteine
 
+- 2.1 Definitionen
 - Proteingehalt = Stickstoffgehalt × 6,25.
-- 2.1 Folgenahrung aus Kuhmilch- oder Ziegenmilchproteinen
+- 2.2 Folgenahrung aus Kuh- oder Ziegenmilchproteinen
 
 | Mindestens | Höchstens |
 |---|---|
 | 0,38 g/100 kJ | 0,6 g/100 kJ |
 | (1,6 g/100 kcal) | (2,5 g/100 kcal) |
 
-- Bei gleichem Energiewert muss die Folgenahrung aus Kuhmilch- oder Ziegenmilchproteinen jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge wie das Referenzprotein enthalten (Muttermilch nach Anhang 2 Ziff. 2.6). Bei dieser Berechnung können jedoch der Methionin- und Cysteingehalt sowie der Phenylalanin- und Tyrosingehalt zusammengerechnet werden.
-- 2.2 Folgenahrung auf der Basis von Proteinhydrolysaten
-
-| Mindestens | Höchstens |
-|---|---|
-| 0,44 g/100 kJ | 0,67 g/100 kJ |
-| (1,86 g/100 kcal) | (2,8 g/100 kcal) |
-
-- Die Proteinhydrolysate bestehen aus folgenden Quellen:
--
-  Entmineralisiertem Süssmolkenprotein aus Milch nach enzymatischer Ausfällung von Kasein unter Verwendung von Chymosin, bestehend aus:
-  - a) 63 % Kasein-Glykomakropeptid-freiem Molkenprotein-Isolat mit einem Protein-Mindestgehalt von 95 Prozent der Trockenmasse und einer Protein-Denaturierung von weniger als 70 Prozent sowie einem Asche-Höchstgehalt von 3 Prozent und
-  - b) 37 % Süssmolkenproteinkonzentrat mit einem Protein-Mindestgehalt von 87 Prozent der Trockenmasse und Protein-Denaturierung von weniger als 70 Prozent sowie einem Asche-Höchstgehalt von 3,5 Prozent.
-- Die Proteinquellen müssen folgendermassen verarbeitet werden: Zweistufiges Hydrolyseverfahren unter Verwendung einer Trypsin-Zubereitung mit einem Wärmebehandlungsschritt (3 bis 10 Minuten bei 80 bis 100 °C) zwischen den beiden Hydrolyseschritten.
-- Bei gleichem Energiewert muss Folgenahrung auf der Basis von Proteinhydrolysaten jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge wie das Referenzprotein enthalten (Muttermilch nach Anhang 2 Ziffer 2.6). Bei dieser Berechnung können jedoch der Methionin- und Cysteingehalt sowie der Phenylalanin- und Tyrosingehalt zusammengerechnet werden.
-- 2.3 Folgenahrungen aus Sojaproteinisolaten pur oder in einer Mischung mit Kuhmilch- oder Ziegenmilchproteinen
+- Bei gleichem Energiewert muss die Folgenahrung aus Kuhmilch- oder Ziegenmilchproteinen jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge wie das Referenzprotein enthalten (Muttermilch nach Anhang 3*a* Buchstabe A). Bei dieser Berechnung können jedoch der Methionin- und der Cysteingehalt sowie der Phenylalanin- und der Tyrosingehalt zusammengerechnet werden.
+- 2.3 Folgenahrung aus Sojaproteinisolaten pur oder in einer Mischung mit Kuhmilch- oder Ziegenmilchproteinen
 
 | Mindestens | Höchstens |
 |---|---|
 | 0,54 g/100 kJ | 0,67 g/100 kJ |
 | (2,25 g/100 kcal) | (2,8 g/100 kcal) |
 
-- Bei der Herstellung dieser Folgenahrung sind nur Proteinisolate aus Soja zu verwenden.
-- Bei gleichem Energiewert muss Folgenahrung aus Sojaproteinisolaten pur oder in einer Mischung mit Kuhmilch- oder Ziegenmilchproteinen jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge wie das Referenzprotein enthalten (Muttermilch nach Anhang 2 Ziffer 2.6). Bei dieser Berechnung können jedoch der Methionin- und Cysteingehalt sowie der Phenylalanin- und Tyrosingehalt zusammengerechnet werden.
-- 2.4 In allen Fällen ist der Zusatz von Aminosäuren nur zur Verbesserung des Nährwertes der Proteine in den hierfür notwendigen Mengen gestattet.
+- Bei der Herstellung dieser Folgenahrung sind nur Sojaproteinisolate zu verwenden.
+- Bei gleichem Energiewert muss Folgenahrung aus Sojaproteinisolaten pur oder in einer Mischung mit Kuhmilch- oder Ziegenmilchproteinen jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge wie das Referenzprotein enthalten (Muttermilch nach Anhang 3*a* Buchstabe A). Bei dieser Berechnung können jedoch der Methionin- und der Cysteingehalt sowie der Phenylalanin- und der Tyrosingehalt zusammengerechnet werden.
+- 2.4 Folgenahrung auf der Basis von Proteinhydrolysaten
+- Folgenahrung auf der Basis von Proteinhydrolysaten muss die Proteinanforderungen nach Ziffer 2.4.1, 2.4.2 oder 2.4.3 erfüllen.
+- 2.4.1 Proteinanforderungen Gruppe A
+- 2.4.1.1 Proteingehalt
+
+| Mindestens | Höchstens |
+|---|---|
+| 0,44 g/100 kJ | 0,67 g/100 kJ |
+| (1,86 g/100 kcal) | (2,8 g/100 kcal) |
+
+- 2.4.1.2 Proteinquelle
+-
+  Entmineralisierts Süssmolkenprotein aus Kuhmilch nach enzymatischer Ausfällung von Kasein unter Verwendung von Chymosin, bestehend aus:
+  - a. 63 Prozent Kasein-Glykomakropeptid-freiem Molkenprotein-Isolat mit einem Protein-Mindestgehalt von 95 Prozent Trockenmasse und einer Protein-Denaturierung von weniger als 70 Prozent sowie einem Asche-Höchstgehalt von 3 Prozent; und
+  - b. 37 Prozent Süssmolkenproteinkonzentrat mit einem Protein-Mindestgehalt von 87 Prozent Trockenmasse und Protein-Denaturierung von weniger als 70 Prozent sowie einem Asche-Höchstgehalt von 3,5 Prozent.
+- 2.4.1.3 Proteinverarbeitung
+- Zweistufiges Hydrolyseverfahren unter Verwendung einer Trypsin-Zubereitung mit einem Wärmebehandlungsschritt (3–10 Minuten bei 80–100 °C) zwischen den beiden Hydrolyseschritten.
+- 2.4.1.4 Essenzielle und halbessenzielle Aminosäuren und L-Carnitin
+- Bei gleichem Energiewert muss Folgenahrung auf der Basis von Proteinhydrolysaten jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge enthalten wie das Referenzprotein nach Anhang *3a* Buchstabe B. Bei dieser Berechnung können jedoch der Methionin- und der Cysteingehalt sowie der Phenylalanin- und der Tyrosingehalt zusammengerechnet werden.
+- 2.4.2 Proteinanforderungen Gruppe B
+- 2.4.2.1 Proteingehalt
+
+| Mindestens | Höchstens |
+|---|---|
+| 0,55 g/100 kJ | 0,67 g/100 kJ |
+| (2,3 g/100 kcal) | (2,8 g/100 kcal) |
+
+- 2.4.2.2 Proteinquelle
+-
+  Molkenprotein aus Kuhmilch, bestehend aus:
+  - a. 77 Prozent Sauermolke aus Molkenproteinkonzentrat mit einem Proteingehalt von 35 bis 80 Prozent;
+  - b. 23 Prozent Süssmolke aus entmineralisierter Süssmolke mit einem Proteingehalt von mindestens 12,5 Prozent.
+- 2.4.2.3 Proteinverarbeitung
+- Das Ausgangsmaterial wird hydriert und erhitzt. Nach dem Wärmebehandlungsschritt wird die Hydrolyse bei einem pH-Wert von 7,5 bis 8,5 und einer Temperatur von 55 bis 70 °C unter Verwendung einer Enzymmischung aus Serinendopeptidase und einem Protease/Peptidase-Komplex durchgeführt. Die Lebensmittelenzyme werden während des Herstellungsprozesses in einem Wärmebehandlungsschritt (2–10 Sekunden bei 120–150 °C) inaktiviert.
+- 2.4.2.4 Essenzielle und halbessenzielle Aminosäuren
+- Bei gleichem Energiewert muss Folgenahrung auf der Basis von Proteinhydrolysaten jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge enthalten wie das Referenzprotein nach Anhang *3a* Buchstabe A. Bei dieser Berechnung können jedoch der Methionin- und der Cysteingehalt sowie der Phenylalanin- und der Tyrosingehalt zusammengerechnet werden.
+- Der L-Carnitingehalt muss mindestens 0,3 mg/100 kJ (1,2 mg/100 kcal) betragen.
+- 2.4.3 Proteinanforderungen Gruppe C
+- 2.4.3.1 Proteingehalt
+
+| Mindestens | Höchstens |
+|---|---|
+| 0,45 g/100 kJ | 0,67 g/100 kJ |
+| (1,9 g/100 kcal) | (2,8 g/100 kcal) |
+
+- 2.4.3.2 Proteinquelle
+- Molkenprotein aus Kuhmilch, bestehend aus 100 Prozent Süssmolkenproteinkonzentrat mit einem Protein-Mindestgehalt von 80 Prozent.
+- 2.4.3.3 Proteinverarbeitung
+- Das Ausgangsmaterial wird hydriert und erhitzt. Vor der Hydrolyse wird der pH-Wert bei einer Temperatur von 50 bis 65 °C auf 6,5–7,5 eingestellt. Die Hydrolyse wird mit einer Enzymmischung aus einer Serinendopeptidase und einer Metalloprotease durchgeführt. Die Lebensmittelenzyme werden während des Herstellungsprozesses in einem Wärmebehandlungsschritt (2–10 Sekunden bei 110–140 °C) inaktiviert.
+- 2.4.3.4 Essenzielle und halbessenzielle Aminosäuren
+- Bei gleichem Energiewert muss Folgenahrung auf der Basis von Proteinhydrolysaten jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge enthalten wie das Referenzprotein nach Anhang *3a* Buchstabe A. Bei dieser Berechnung können jedoch der Methionin- und der Cysteingehalt sowie der Phenylalanin- und der Tyrosingehalt zusammengerechnet werden.
+- 2.5 In allen Fällen ist der Zusatz von Aminosäuren nur zur Verbesserung des Nährwertes der Proteine in den hierfür notwendigen Mengen gestattet.
 
 ## 3 Taurin
 
@@ -1197,8 +1279,8 @@ Anhang 3
 
 - 4.7
   Weitere langkettige (20 und 22 Kohlenstoffatome) mehrfach ungesättigte Fettsäuren können zugesetzt werden. In diesem Fall darf ihr Anteil an dem gesamten Fettgehalt höchstens betragen:
-  - 481 bei langkettigen, mehrfach ungesättigten Fettsäuren: 2 %
-  - 482 bei Arachidonsäure (20:4 n-6): 1 %
+  - 481 bei langkettigen, mehrfach ungesättigten Fettsäuren: 2 Prozent
+  - 482 bei Arachidonsäure (20:4 n-6): 1 Prozent
 - Der Gehalt an Eicosapentaensäure (20:5 n-3) darf nicht höher als der Gehalt an Docosahexaensäure (22:6 n-3) sein.
 
 ## 5 Phospholipide
@@ -1260,11 +1342,11 @@ Anhang 3
 | Mangan (µg) | 0,24 | 24 | 1 | 100 |
 | Molybdän (µg) | – | 3,3 | – | 14 |
 | Natrium (mg) | 6 | 14,3 | 25 | 60 |
-| Phosphor (mg)[^40] | 6 | 21,5 | 25 | 90 |
+| Phosphor (mg)[^45] | 6 | 21,5 | 25 | 90 |
 | Selen (µg) | 0,72 | 2 | 3 | 8,6 |
 | Zink (mg) | 0,12 | 0,24 | 0,5 | 1 |
 
-- Das molare Verhältnis zwischen Kalzium und verwertbarem Phosphor in Folgenahrung beträgt mindestens 1,0 und höchstens 2,0. Die Menge des verwertbaren Phosphors in Folgenahrungen aus Kuhmilch- oder Ziegenmilchproteinen oder aus Proteinhydrolysaten beträgt 80 Prozent des Gesamtphosphorgehalts.
+- Das molare Verhältnis zwischen Kalzium und verwertbarem Phosphor in <br> Folgenahrung beträgt mindestens 1,0 und höchstens 2,0. Die Menge des verwertbaren Phosphors in Folgenahrungen aus Kuhmilch- oder Ziegenmilchproteinen oder aus Proteinhydrolysaten beträgt 80 Prozent des Gesamtphosphorgehalts.
 - 8.2 Folgenahrung aus Sojaproteinisolaten pur oder in einer Mischung mit Kuhmilch- oder Ziegenmilchproteinen
 - Es gelten alle Anforderungen nach Ziffer 8.1. Ausgenommen sind Eisen, Phosphor und Zink; für sie gelten folgende Anforderungen:
 
@@ -1272,7 +1354,7 @@ Anhang 3
 |---|---|---|---|---|
 |  | Mindestens | Höchstens | Mindestens | Höchstens |
 | Eisen (mg) | 0,22 | 0,6 | 0,9 | 2,5 |
-| Phosphor (mg)[^41] Zink (mg) | 7,2 0,18 | 24 0,3 | 30 0,75 | 100 1,25 |
+| Phosphor (mg)[^46] Zink (mg) | 7,2 0,18 | 24 0,3 | 30 0,75 | 100 1,25 |
 
 - Das molare Verhältnis zwischen Kalzium und verwertbarem Phosphor beträgt mindestens 1,0 und höchstens 2,0. Die Menge des verwertbaren Phosphors in Anfangsnahrungen aus Sojaproteinhydrolysaten beträgt 70 Prozent des Gesamtphosphorgehaltes.
 
@@ -1282,24 +1364,24 @@ Anhang 3
 |---|---|---|---|---|
 |  | Mindestens | Höchstens | Mindestens | Höchstens |
 | Biotin (µg) | 0,24 | 1,8 | 1 | 7,5 |
-| Folat (µg-DFE)[^42] | 3,6 | 11,4 | 15 | 47,6 |
-| Niacin (mg)[^43] | 0,1 | 0,36 | 0,4 | 1,5 |
+| Folat (µg-DFE)[^47] | 3,6 | 11,4 | 15 | 47,6 |
+| Niacin (mg)[^48] | 0,1 | 0,36 | 0,4 | 1,5 |
 | Pantothensäure (mg) | 0,1 | 0,48 | 0,4 | 2 |
-| Vitamin A (µg-RE)[^44] | 16,7 | 27,2 | 70 | 114 |
+| Vitamin A (µg-RE)[^49] | 16,7 | 27,2 | 70 | 114 |
 | Vitamin B<sub>1</sub> (Thiamin) (µg) | 9,6 | 72 | 40 | 300 |
 | Vitamin B<sub>2</sub> (Riboflavin) (µg) | 14,3 | 95,6 | 60 | 400 |
 | Vitamin B<sub>6</sub> (µg) | 4,8 | 41,8 | 20 | 175 |
 | Vitamin B<sub>12</sub> (µg) | 0,02 | 0,12 | 0,1 | 0,5 |
 | Vitamin C (mg) | 0,96 | 7,2 | 4 | 30 |
-| Vitamin D (µg)[^45] | 0,48 | 0,72 | 2 | 3 |
-| Vitamin E (mg-α-TE)[^46] | 0,14 | 1,2 | 0,6 | 5 |
+| Vitamin D (µg)[^50] | 0,48 | 0,72 | 2 | 3 |
+| Vitamin E (mg-α-TE)[^51] | 0,14 | 1,2 | 0,6 | 5 |
 | Vitamin K (µg) | 0,24 | 6 | 1 | 25 |
 
 ## 10 Nukleotide
 
 - Folgende Nukleotide können verwendet werden:
 
-| Nukleotide | Höchstwert<sup>[^47]</sup> | Höchstwert<sup>[^48]</sup> |
+| Nukleotide | Höchstwert<sup>[^52]</sup> | Höchstwert<sup>[^53]</sup> |
 |---|---|---|
 |  | (mg/100 kJ) | (mg/100 kcal) |
 | Adenosin-5’monophosphat | 0,36 | 1,50 |
@@ -1307,6 +1389,52 @@ Anhang 3
 | Guanosin-5’monophosphat | 0,12 | 0,50 |
 | Inosin-5’monophosphat | 0,24 | 1,00 |
 | Uridin-5’monophosphat | 0,42 | 1,75 |
+
+Anhang 3a
+
+(Art. 6 Bst. b und 13 Bst. b)
+
+# Essenzielle und halbessenzielle Aminosäuren in der Muttermilch
+
+Für die Anhänge 2 Ziffer 2 und 3 Ziffer 2 dient Muttermilch unter den in den Buchstaben A und B dieses Anhangs festgelegten Bedingungen als Referenzprotein.
+
+- A. Säuglingsanfangsnahrung und Folgenahrung auf der Basis von Kuhmilch- oder Ziegenmilchproteinen oder auf der Basis von Sojaproteinisolaten, allein oder gemischt mit Kuhmilch- oder Ziegenmilchproteinen, sowie Säuglingsanfangsnahrung und Folgenahrung auf der Basis von Proteinhydrolysaten
+- Für die Anhänge 2 Ziffern 2.2, 2.3, 2.4.2 und 2.4.3 und 3 Ziffern 2.2, 2.3, 2.4.2 und 2.4.3 gelten für die essenziellen und halbessenziellen Aminosäuren in der Muttermilch, in Milligramm pro 100 kJ oder 100 kcal, die folgenden Werte:
+
+| Aminosäuren | Säuglingsanfangsnahrung und Folgenahrung |  |
+|---|---|---|
+|  | mg/100 kJ[^54] | mg/100 kcal |
+| Arginin | – | – |
+| Cystein | 9 | 38 |
+| Histidin | 10 | 40 |
+| Isoleucin | 22 | 90 |
+| Leucin | 40 | 166 |
+| Lysin | 27 | 113 |
+| Methionin | 5 | 23 |
+| Phenylalanin | 20 | 83 |
+| Threonin | 18 | 77 |
+| Tryptophan | 8 | 32 |
+| Tyrosin | 18 | 76 |
+| Valin | 21 | 88 |
+
+- B. Säuglingsanfangsnahrung und Folgenahrung auf der Basis von Proteinhydrolysaten
+- Für die Anhänge 2 Ziffer 2.4.1 und 3 Ziffer 2.4.1 gelten für die essenziellen und halbessenziellen Aminosäuren in der Muttermilch, in Milligramm pro 100 kJ oder 100 kcal, die folgenden Werte:
+
+| Aminosäuren | Säuglingsanfangsnahrung und Folgenahrung |  |
+|---|---|---|
+|  | mg/100 kJ[^55] | mg/100 kcal |
+| Arginin | 16 | 69 |
+| Cystein | 6 | 24 |
+| Histidin | 11 | 45 |
+| Isoleucin | 17 | 72 |
+| Leucin | 37 | 156 |
+| Lysin | 29 | 122 |
+| Methionin | 7 | 29 |
+| Phenylalanin | 15 | 62 |
+| Threonin | 19 | 80 |
+| Tryptophan | 7 | 30 |
+| Tyrosin | 14 | 59 |
+| Valin | 19 | 80 |
 
 Anhang 4
 
@@ -1320,7 +1448,7 @@ Anhang 4
 | Biotin | (µg) | 10 | – |
 | Chlorid | (mg) | 500 | – |
 | Eisen | (mg) | 8 | 6 |
-| Folat | (µg-DFE)[^49] | 125 | 100 |
+| Folat | (µg-DFE)[^56] | 125 | 100 |
 | Jod | (µg) | 80 | 70 |
 | Kalium | (mg) | 1000 | – |
 | Kalzium | (mg) | 550 | 400 |
@@ -1332,14 +1460,14 @@ Anhang 4
 | Pantothensäure | (mg) | 3 | – |
 | Phosphor | (mg) | 550 | – |
 | Selen | (µg) | 20 | 10 |
-| Vitamin A | (µg-RE)[^50] | 400 | 400 |
+| Vitamin A | (µg-RE)[^57] | 400 | 400 |
 | Vitamin B<sub>1</sub> (Thiamin) | (mg) | 0,5 | 0,5 |
 | Vitamin B<sub>2</sub> (Riboflavin) | (mg) | 0,7 | 0,8 |
 | Vitamin B<sub>6</sub> | (mg) | 0,7 | 0,7 |
 | Vitamin B<sub>12</sub> | (µg) | 0,8 | 0,7 |
 | Vitamin C | (mg) | 45 | 25 |
 | Vitamin D | (µg) | 7 | 10 |
-| Vitamin E | (mg-α-TE)[^51] | 5 | – |
+| Vitamin E | (mg-α-TE)[^58] | 5 | – |
 | Vitamin K | (µg) | 12 | – |
 | Zink | (mg) | 5 | 4 |
 
@@ -1409,8 +1537,8 @@ Anhang 5
 | Vitamine | je 100 kJ | je 100 kcal |  |  |
 |---|---|---|---|---|
 |  | min. | max. | min. | max. |
-| Vitamin A (µg RE)[^52] | 14 | 43 | 60 | 180 |
-| Vitamin D (µg)[^53] | 0,25 | 0,75 | 1 | 3 |
+| Vitamin A (µg RE)[^59] | 14 | 43 | 60 | 180 |
+| Vitamin D (µg)[^60] | 0,25 | 0,75 | 1 | 3 |
 
 - 6.3 Die Höchstwerte gelten auch, wenn Vitamin A oder Vitamin D anderer Getreidebeikost zugesetzt wird.
 
@@ -1471,7 +1599,7 @@ Anhang 6
 - 5.1 Vitamin C
 - Bei Fruchtsaft, Fruchtnektar oder Gemüsesaft muss der Gehalt an Vitamin C des Fertigprodukts mindestens 6 mg/100 kJ (25 mg/100 kcal) oder 25 mg/ 100 g betragen.
 - 5.2 Vitamin A
-- Bei Gemüsesaft muss der Gehalt an Vitamin A des Fertigprodukts mindestens 25 µg RE/100 kJ (100 µg RE/100 kcal)[^54] betragen. Anderer Beikost darf Vitamin A nicht zugesetzt werden.
+- Bei Gemüsesaft muss der Gehalt an Vitamin A des Fertigprodukts mindestens 25 µg RE/100 kJ (100 µg RE/100 kcal)[^61] betragen. Anderer Beikost darf Vitamin A nicht zugesetzt werden.
 - 5.3 Vitamin D
 - Vitamin D darf Beikost nicht zugesetzt werden.
 
@@ -1490,51 +1618,43 @@ Anhang 7
 | Folsäure (µg) | 50 |
 | Jod (µg) | 35 |
 | Kalium (mg) | 160 |
-| Kalzium (mg) | 80/180[^55]/100[^56] |
+| Kalzium (mg) | 80/180[^62]/100[^63] |
 | Kupfer (µg) | 40 |
 | Magnesium (mg) | 40 |
 | Mangan (mg) | 0,6 |
 | Niacin (mg NE) | 4,5 |
 | Pantothensäure (mg) | 1,5 |
-| Vitamin A (µg RE) | 180[^57] |
-| Vitamin B<sub>1</sub> (Thiamin) (mg) | 0,25/0,5[^58] |
+| Vitamin A (µg RE) | 180[^64] |
+| Vitamin B<sub>1</sub> (Thiamin) (mg) | 0,25/0,5[^65] |
 | Vitamin B<sub>2</sub> (Riboflavin) (mg) | 0,4 |
 | Vitamin B<sub>6</sub> (mg) | 0,35 |
 | Vitamin B<sub>12</sub> (µg) | 0,35 |
-| Vitamin C (mg) | 12,5/25[^59]/125[^60] |
-| Vitamin D (µg) | 3[^61] |
+| Vitamin C (mg) | 12,5/25[^66]/125[^67] |
+| Vitamin D (µg) | 3[^68] |
 | Vitamin E (mg α-TE) | 3 |
 | Zink (mg) | 2 |
 
 Anhang 8
 
-(Art. 22 Abs. 1–3 und 26)
+(Art. 22 Abs. 1–3)
 
-# Ausführungen bezüglich Pflanzenschutzmittel in Säuglingsanfangsnahrung, Folgenahrung, Getreidebeikost, anderer Beikost für Säuglinge und Kleinkinder und Lebensmittel für besondere Ernährungszwecke, die für die Ernährungsanforderungen von Säuglingen und Kleinkindern entwickelt wurden
+# Bestimmungen bezüglich Pflanzenschutzmittel in Säuglingsanfangsnahrung, Folgenahrung, Getreidebeikost, anderer Beikost für Säuglinge und Kleinkinder und Lebensmittel für besondere Ernährungszwecke, die für die Ernährungsanforderungen von Säuglingen und Kleinkindern entwickelt wurden
 
 ## Liste A: Verbotene Pflanzenschutzmittel
 
-- – Disulfoton (Summe von Disulfoton, Disulfoton-Sulfoxid und Disulfon, ausgedrückt in Disulfoton)
-- – Fensulfothion (Summe von Fensulfothion, dessen Sauerstoff Analogon und deren Sulfonen, ausgedrückt als Fensulfothion)
-- – Fentin, ausgedrückt als Triphenylzinn-Kation
-- – Haloxyfop (Summe von Haloxyfop, dessen Salzen und Estern einschliesslich Konjugaten, ausgedrückt als Haloxyfop)
-- – Heptachlor und *trans*-Heptachlorepoxid, ausgedrückt als Heptachlor
-- – Hexachlorbenzen
-- – Nitrofen
-- – Omethoat
-- – Terbufos (Summe von Terbufos, dessen Sulfoxid und dessen Sulfon, ausgedrückt als Terbufos)
-- – Aldrin und Dieldrin, ausgedrückt als Dieldrin
-- – Endrin
+| Chemische Bezeichnung der Ausgangsverbindung des Stoffes[^69] |
+|---|
+| – Aldrin– Dieldrin– Disulfoton– Endrin– Fensulfothion– Fentin– Haloxyfop– Heptachlor– Hexachlorbenzen– Nitrofen– Omethoat– Terbufos |
 
-## Liste B[^62]: Höchstgehalte
+## Liste B: Rückstandshöchstgehalte
 
-| Chemische Bezeichnung | Rückstandshöchstgehalt (mg/kg) |
+| Chemische Bezeichnung der Ausgangsverbindung des Stoffes[^70] | Rückstandshöchstgehalt (mg/kg) |
 |---|---|
 | Cadusafos | 0,006 |
-| Demeton-S-methyl/Demeton-S-methylsulfon/Oxydemeton-methyl (einzeln oder kombiniert, ausgedrückt als Demeton-S-methyl) | 0,006 |
+| Demeton-S-methyl Demeton-S-methylsulfon Oxydemethon-methyl | 0,006 |
 | Ethoprophos | 0,008 |
-| Fipronil (Summe von Fipronil und Fipronil-desulfinyl, ausgedrückt als Fipronil) | 0,004 |
-| Propineb/Propylen-thioharnstoff (Summe von Propineb und Propylen-thioharnstoff) | 0,006 |
+| Fipronil | 0,004 |
+| Propineb | 0,006 |
 
 Anhang 9
 
@@ -1547,7 +1667,7 @@ Anhang 9
 Die Spezifikationen beziehen sich auf das gebrauchsfertige Erzeugnis, sei es als solches im Handel oder nach den Anweisungen der Herstellerin oder des Herstellers zubereitet.
 
 - 1.1 Erzeugnisse nach Artikel 24 Absatz 1 Buchstabe a, die eigens für Säuglinge bestimmt sind, enthalten Vitamine und Mineralstoffe nach den Tabellen 2.1 und 2.2.
-- Die Erzeugnisse für Frühgeborene müssen Vitamine, Mineralstoffe und andere essenzielle Mikronährstoffe gemäss den Empfehlungen der Ernährungskommission der European Society for Paediatric Gastroenterology, Hepatology, and Nutrition[^63] enthalten.
+- Die Erzeugnisse für Frühgeborene müssen Vitamine, Mineralstoffe und andere essenzielle Mikronährstoffe gemäss den Empfehlungen der Ernährungskommission der European Society for Paediatric Gastroenterology, Hepatology, and Nutrition[^71] enthalten.
 - 1.2 Erzeugnisse nach Artikel 24 Absatz 1 Buchstabe b, die eigens für Säuglinge bestimmt sind, enthalten Vitamine und Mineralstoffe nach den Tabellen unter den Ziffern 2.1 und 2.2; vorbehalten bleiben Änderungen hinsichtlich eines oder mehrerer dieser Stoffe, sofern sie aufgrund der Zweckbestimmung des Erzeugnisses erforderlich sind.
 - 1.3 Vitamine und Mineralstoffe dürfen in Erzeugnissen nach Artikel 24 Absatz 1 Buchstabe c, die eigens für Säuglinge bestimmt sind, nicht in höheren als den in den Tabellen unter den Ziffern 2.1 und 2.2 angegebenen Höchstmengen enthalten sein; vorbehalten bleiben Änderungen hinsichtlich eines oder mehrerer dieser Stoffe, sofern sie aufgrund der Zweckbestimmung des Erzeugnisses erforderlich sind.
 - 1.4 Sofern dies nicht den aus der Zweckbestimmung resultierenden Erfordernissen zuwiderläuft, sind Lebensmittel für besondere medizinische Zwecke, die eigens für Säuglinge bestimmt sind, mit den Vorschriften über andere Stoffe konform, die für Säuglingsanfangsnahrung oder Folgenahrung gelten.
@@ -1563,17 +1683,17 @@ Die Spezifikationen beziehen sich auf das gebrauchsfertige Erzeugnis, sei es als
 |---|---|---|---|---|---|
 |  | Minimum | Maximum |  | Minimum | Maximum |
 | Biotin (µg) | 0,24 | 4,8 |  | 1 | 20 |
-| Folat (µg-DFE)[^64] | 3,6 | 11,4 |  | 15 | 47,6 |
-| Niacin (mg)[^65] | 0,1 | 0,72 |  | 0,4 | 3 |
+| Folat (µg-DFE)[^72] | 3,6 | 11,4 |  | 15 | 47,6 |
+| Niacin (mg)[^73] | 0,1 | 0,72 |  | 0,4 | 3 |
 | Pantothensäure (mg) | 0,1 | 0,48 |  | 0,4 | 2 |
-| Vitamin A (µg-RE)[^66] | 16,7 | 43 |  | 70 | 180 |
+| Vitamin A (µg-RE)[^74] | 16,7 | 43 |  | 70 | 180 |
 | Vitamin B<sub>1</sub> (Thiamin) (µg) | 9,6 | 72 |  | 40 | 300 |
 | Vitamin B<sub>2</sub> (Riboflavin) (µg) | 14,3 | 107 |  | 60 | 450 |
 | Vitamin B<sub>6</sub> (µg) | 4,8 | 72 |  | 20 | 300 |
 | Vitamin B<sub>12</sub> (µg) | 0,02 | 0,12 |  | 0,1 | 0,5 |
 | Vitamin C (mg) | 0,96 | 7,2 |  | 4 | 30 |
-| Vitamin D (µg)[^67] | 0,48 | 0,72 |  | 2 | 3 |
-| Vitamin E <br>(mg α-TE)[^68] | 0,14 | 1,2 |  | 0,6 | 5 |
+| Vitamin D (µg)[^75] | 0,48 | 0,72 |  | 2 | 3 |
+| Vitamin E <br>(mg α-TE)[^76] | 0,14 | 1,2 |  | 0,6 | 5 |
 | Vitamin K (µg) | 0,24 | 6 |  | 1 | 25 |
 
 ### 2.2 Mineralstoffe
@@ -1587,13 +1707,13 @@ Die Spezifikationen beziehen sich auf das gebrauchsfertige Erzeugnis, sei es als
 | Fluorid (µg) | – | 47,8 |  | – | 200 |
 | Jod (µg) | 3,6 | 8,4 |  | 15 | 35 |
 | Kalium (mg) | 19,1 | 38,2 |  | 80 | 160 |
-| Kalzium (mg)[^69] | 12 | 60 |  | 50 | 250 |
+| Kalzium (mg)[^77] | 12 | 60 |  | 50 | 250 |
 | Kupfer (µg) | 14,3 | 29 |  | 60 | 120 |
 | Magnesium (mg) | 1,2 | 3,6 |  | 5 | 15 |
 | Mangan (µg) | 0,24 | 24 |  | 1 | 100 |
 | Molybdän (µg) | – | 3,3 |  | – | 14 |
 | Natrium (mg) | 6 | 14,3 |  | 25 | 60 |
-| Phosphor (mg)[^70] | 6 | 24 |  | 25 | 100 |
+| Phosphor (mg)[^78] | 6 | 24 |  | 25 | 100 |
 | Selen (µg) | 0,72 | 2 |  | 3 | 8,6 |
 | Zink (mg) | 0,12 | 0,6 |  | 0,5 | 2,4 |
 
@@ -1605,17 +1725,17 @@ Die Spezifikationen beziehen sich auf das gebrauchsfertige Erzeugnis, sei es als
 |---|---|---|---|---|---|
 |  | Minimum | Maximum |  | Minimum | Maximum |
 | Biotin (µg) | 0,18 | 1,8 |  | 0,75 | 7,5 |
-| Folat (µg-DFE)[^71] | 2,5 | 12,5 |  | 10 | 50 |
-| Niacin (mg NE)[^72] | 0,22 | 0,75 |  | 0,9 | 3 |
+| Folat (µg-DFE)[^79] | 2,5 | 12,5 |  | 10 | 50 |
+| Niacin (mg NE)[^80] | 0,22 | 0,75 |  | 0,9 | 3 |
 | Pantothensäure (mg) | 0,035 | 0,35 |  | 0,15 | 1,5 |
-| Vitamin A (µg RE)[^73] | 8,4 | 43 |  | 35 | 180 |
+| Vitamin A (µg RE)[^81] | 8,4 | 43 |  | 35 | 180 |
 | Vitamin B<sub>1</sub> (Thiamin) (mg) | 0,015 | 0,12 |  | 0,06 | 0,5 |
 | Vitamin B<sub>2</sub><br>(Riboflavin) (mg) | 0,02 | 0,12 |  | 0,08 | 0,5 |
 | Vitamin B<sub>6</sub> (mg) | 0,02 | 0,12 |  | 0,08 | 0,5 |
 | Vitamin B<sub>12</sub> (µg) | 0,017 | 0,17 |  | 0,07 | 0,7 |
 | Vitamin C (mg) | 0,54 | 5,25 |  | 2,25 | 22 |
-| Vitamin D (µg)[^74] | 0,12 | 0,65/0,75[^75] |  | 0,5 | 2,5/3[^76] |
-| Vitamin E (mg α-TE)[^77] | 0,5/g mehrfach ungesättigte Fettsäuren, ausgedrückt als Linolsäure, keinesfalls jedoch weniger als 0,1 mg pro 100 verwertbare kJ | 0,75 |  | 0,5/g mehrfach ungesättigte Fettsäuren, ausgedrückt als Linolsäure, keinesfalls jedoch weniger als 0,5 mg pro 100 verwertbare kcal | 3 |
+| Vitamin D (µg)[^82] | 0,12 | 0,65/0,75[^83] |  | 0,5 | 2,5/3[^84] |
+| Vitamin E (mg α-TE)[^85] | 0,5/g mehrfach ungesättigte Fettsäuren, ausgedrückt als Linolsäure, keinesfalls jedoch weniger als 0,1 mg pro 100 verwertbare kJ | 0,75 |  | 0,5/g mehrfach ungesättigte Fettsäuren, ausgedrückt als Linolsäure, keinesfalls jedoch weniger als 0,5 mg pro 100 verwertbare kcal | 3 |
 | Vitamin K (µg) | 0,85 | 5 |  | 3,5 | 20 |
 
 ### 3.2 Mineralstoffe
@@ -1629,7 +1749,7 @@ Die Spezifikationen beziehen sich auf das gebrauchsfertige Erzeugnis, sei es als
 | Fluorid (mg) | – | 0,05 |  | – | 0,2 |
 | Jod (µg) | 1,55 | 8,4 |  | 6,5 | 35 |
 | Kalium (mg) | 19 | 70 |  | 80 | 295 |
-| Kalzium (mg) | 8,4/12[^78] | 42/60[^79] |  | 35/50[^80] | 175/250[^81] |
+| Kalzium (mg) | 8,4/12[^86] | 42/60[^87] |  | 35/50[^88] | 175/250[^89] |
 | Kupfer (µg) | 15 | 125 |  | 60 | 500 |
 | Magnesium (mg) | 1,8 | 6 |  | 7,5 | 25 |
 | Mangan (mg) | 0,012 | 0,12 |  | 0,05 | 0,5 |
@@ -1656,7 +1776,7 @@ Der Energiewert einer Tagesration für gewichtskontrollierende Ernährung darf p
 - 2.1 Das in Tagesrationen für gewichtskontrollierende Ernährung enthaltene Protein darf pro Tagesration nicht weniger als 75 g betragen und 105 g nicht übersteigen.
 - 2.2 Für die Zwecke von Ziffer 2.1 ist «Protein» definiert als Protein, dessen um die Proteinverdaulichkeit berichtigter Aminosäureindex im Vergleich mit dem Referenzprotein gemäss untenstehender Tabelle bei 1,0 liegt:
 
-| Anforderungsschema für Aminosäuren[^82] | g/100 g Protein |
+| Anforderungsschema für Aminosäuren[^90] | g/100 g Protein |
 |---|---|
 | Cystein + Methionin | 2,2 |
 | Histidin | 1,5 |
@@ -1676,10 +1796,9 @@ Das in Tagesrationen für gewichtskontrollierende Ernährung enthaltene Cholin d
 
 ## 4 Fette
 
-- 4.1 **Linolsäure**
-- [tab] Die in Tagesrationen für gewichtskontrollierende Ernährung enthaltene Linolsäure darf pro Tagesration nicht weniger als 11 g betragen.
-- 4.2 **Alpha-Linolensäure**
-- [tab] Die in Tagesrationen für gewichtskontrollierende Ernährung enthaltene Alpha-Linolensäure darf pro Tagesration nicht weniger als 1,4 g betragen.
+- 4.1 …
+- 4.2 **α-Linolensäure**
+- Die in Tagesrationen für gewichtskontrollierende Ernährung enthaltene Alpha-Linolensäure darf pro Tagesration nicht weniger als 0,8 g betragen.
 
 ## 5 Kohlenhydrate
 
@@ -1687,24 +1806,24 @@ Die in Tagesrationen für gewichtskontrollierende Ernährung enthaltenen Kohlenh
 
 ## 6 Vitamine und Mineralstoffe
 
-Tagesrationen für gewichtskontrollierende Ernährung müssen pro Tagesration mindestens die in der Tabelle unten aufgeführten Mengen an Vitaminen und Mineralstoffen liefern.
+Tagesrationen für die gewichtskontrollierende Ernährung müssen pro Tagesration mindestens die in der Tabelle unten aufgeführten Mengen an Vitaminen und spezifischen Mineralstoffen liefern.
 
-Tagesrationen für gewichtskontrollierende Ernährung dürfen pro Tagesration nicht mehr als 250 mg Magnesium enthalten.
+Tagesrationen für gewichtskontrollierende Ernährung dürfen pro Tagesration nicht mehr als 350 mg Magnesium enthalten.
 
 | Stoff | Einheit | Menge |
 |---|---|---|
 | Biotin | (µg) | 40 |
-| Folat | µg-EFA[^83]) | 330 |
-| Niacin | (mg-EN[^84]) | 17 |
+| Folat | µg-EFA[^91]) | 330 |
+| Niacin | (mg-EN[^92]) | 17 |
 | Pantothensäure | (mg) | 5 |
-| Vitamin A | (µg-ER[^85]) | 700 |
+| Vitamin A | (µg-ER[^93]) | 700 |
 | Vitamin B<sub>1</sub> (Thiamin) | (mg) | 0,8 |
 | Vitamin B<sub>2</sub> (Riboflavin) | (mg) | 1,6 |
 | Vitamin B<sub>6</sub> | (mg) | 1,6 |
 | Vitamin B<sub>12</sub> | (µg) | 3 |
 | Vitamin C | (mg) | 110 |
 | Vitamin D | (µg) | 10 |
-| Vitamin E | (mg[^86]) | 10 |
+| Vitamin E | (mg[^94]) | 10 |
 | Vitamin K | (µg) | 70 |
 | Chlorid | (mg) | 830 |
 | Eisen | (mg) | 9 |
@@ -1733,7 +1852,7 @@ Der Energiewert eines Mahlzeitersatzes für gewichtskontrollierende Ernährung d
 ## 2 Proteine
 
 - 2.1 Der Energiewert eines Mahlzeitersatzes für gewichtskontrollierende Ernährung muss zu mindestens 25 und darf zu höchstens 50 Prozent auf Proteine entfallen.
-- 2.2 Der chemische Proteinindex muss dem Aminosäurenindex entsprechen, den die Weltgesundheitsorganisation<sup>[^87]</sup> festgelegt hat:
+- 2.2 Der chemische Proteinindex muss dem Aminosäurenindex entsprechen, den die Weltgesundheitsorganisation<sup>[^95]</sup> festgelegt hat:
 
 | Anforderungsschema für Aminosäuren | g/100 g Protein |
 |---|---|
@@ -1758,7 +1877,7 @@ Der Energiewert eines Mahlzeitersatzes für gewichtskontrollierende Ernährung d
 
 ## 4 Vitamine und Mineralstoffe
 
-Ein Mahlzeitersatz für gewichtskontrollierende Ernährung muss je Mahlzeit mindestens 30 Prozent der Nährstoffbezugswerte für Vitamine und Mineralstoffe nach Anhang 10 LIV[^88] enthalten. Diese Vorschrift gilt nicht für Fluorid, Chrom, Chlorid und Molybdän. Die Natriummenge in einem Lebensmittel muss je Mahlzeit mindestens 172,5 mg betragen. Die Kaliummenge in einem Mahlzeitersatz muss je Mahlzeit mindestens 500 mg betragen.
+Ein Mahlzeitersatz für gewichtskontrollierende Ernährung muss je Mahlzeit mindestens 30 Prozent der Nährstoffbezugswerte für Vitamine und Mineralstoffe nach Anhang 10 LIV[^96] enthalten. Diese Vorschrift gilt nicht für Fluorid, Chrom, Chlorid und Molybdän. Die Natriummenge in einem Lebensmittel muss je Mahlzeit mindestens 172,5 mg betragen. Die Kaliummenge in einem Mahlzeitersatz muss je Mahlzeit mindestens 500 mg betragen.
 
 Anhang 11
 
@@ -1766,7 +1885,7 @@ Anhang 11
 
 # Vitamine, Mineralstoffe und sonstige Stoffe in den für Erwachsene zulässigen Höchstmengen
 
-Es gelten die spezifischen Reinheitskriterien, die im Anhang 4 der ZuV[^89] für Zusatzstoffe festgelegt sind. Für Stoffe, für die keine Reinheitskriterien festgelegt wurden, gelten die allgemein anerkannten Reinheitskriterien, die von internationalen Gremien, wie der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (FAO), der Weltgesundheitsorganisation (WHO) oder internationalen Pharmakopöen empfohlen werden.
+Es gelten die spezifischen Reinheitskriterien, die im Anhang 4 der ZuV[^97] für Zusatzstoffe festgelegt sind. Für Stoffe, für die keine Reinheitskriterien festgelegt wurden, gelten die allgemein anerkannten Reinheitskriterien, die von internationalen Gremien, wie der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (FAO), der Weltgesundheitsorganisation (WHO) oder internationalen Pharmakopöen empfohlen werden.
 
 | Vitamine, Mineralstoffe und sonstige Stoffe | für Erwachsene zulässige Höchstmengen pro empfohlener täglicher Verzehrsmenge | Warnhinweise *(kursiv),*Hinweis auf spezifische Zielgruppe, Verwendungsbedingungen |
 |---|---|---|
@@ -1779,7 +1898,7 @@ Es gelten die spezifischen Reinheitskriterien, die im Anhang 4 der ZuV[^89] für
 | Pantothensäure | keine |  |
 | Riboflavin (Vitamin B<sub>2</sub><sub>)</sub> | keine |  |
 | Thiamin (Vitamin B<sub>1</sub><sub>)</sub> | keine |  |
-| Vitamin A | 1360 µg[^90] (entspricht 8,2 mg <br>β-Carotin) | Nur als β-Carotin |
+| Vitamin A | 1360 µg[^98] (entspricht 8,2 mg <br>β-Carotin) | Nur als β-Carotin |
 | Vitamin B<sub>6</sub> | 15 mg |  |
 | Vitamin B<sub>12</sub> | keine |  |
 | Vitamin C | 750 mg |  |
@@ -1814,8 +1933,8 @@ Es gelten die spezifischen Reinheitskriterien, die im Anhang 4 der ZuV[^89] für
 | L-Glutaminsäure | 10 g |  |
 | Glycin | 5 g |  |
 | L-Histidin | 600 mg |  |
-| L-Isoleucin | 1200 mg |  |
-| L-Leucin | 2400 mg |  |
+| L-Isoleucin | 2200 mg |  |
+| L-Leucin | 4000 mg |  |
 | L-Lysin | 1800 mg |  |
 | L-Methionin + L-Cystein<br>(Summe) | 900 mg |  |
 | L-Ornithin | 2000 mg |  |
@@ -1825,7 +1944,7 @@ Es gelten die spezifischen Reinheitskriterien, die im Anhang 4 der ZuV[^89] für
 | L-Tryptophan | 240 mg |  |
 | L-Tyrosin | 1200 mg |  |
 | L-Serin | 40 mg |  |
-| L-Valin | 1600 mg |  |
+| L-Valin | 2000 mg |  |
 | 2.2 Sonstige Stoffe, ohne Aminosäuren |  |  |
 | β-Alanin | 3,2 g | *«Nicht länger als 8–10 Wochen einnehmen»* – Abgabe nur als Tabletten, die mit geeigneten Mitteln (Zusatzstoffen) als «slow-release»-Tabletten formuliert werden.– Einnahme muss mindestens auf 2 Dosen pro Tag verteilt werden, vorzugsweise zu einer Mahlzeit |
 | Betain | 1500 mg |  |
@@ -1846,7 +1965,7 @@ Es gelten die spezifischen Reinheitskriterien, die im Anhang 4 der ZuV[^89] für
 | Hesperidin | 430 mg | *«Personen, die Medikamente einnehmen, sollten vor der Einnahme ihre Ärztin oder ihren Arzt konsultieren.»* |
 | Inositol | 1000 mg |  |
 | Isoflavone | 50 mg (bezogen auf das Aglycon) |  |
-| Katechine, Epigallocatechingallat (EGCG) | 90 mg (berechnet als EGCG) | *«Nicht auf nüchternen Magen, nicht bei strikter, kalorienarmer Ernährung und nicht gleichzeitig mit anderen Produkten auf Basis von Grüntee einnehmen.»* |
+| Katechine, Epigallocatechingallat (EGCG) | 300 mg (berechnet als EGCG) | *«Darf nicht eingenommen werden, wenn Sie am selben Tag andere Produkte einnehmen, die Grüntee enthalten».* *«Darf nicht von schwangeren oder stillenden Frauen und von Kindern unter 18 Jahren verzehrt werden».* *«Darf nicht auf nüchternen Magen eingenommen werden».* |
 | konjugierte Linolsäure (CLA) | 3 g | *«Für Diabetikerinnen und Diabetiker, Jugendliche, schwangere und stillende Frauen nicht geeignet.»* |
 | Kreatin | 3 g |  |
 | Lactulose | 10 g |  |
@@ -1888,13 +2007,13 @@ D-α-Tocopherylacetat
 
 D-α-Tocopherylsäuresuccinat
 
-Gemischte Tocopherole[^91]
+Gemischte Tocopherole[^99]
 
-Tocotrienol-Tocopherol[^92]
+Tocotrienol-Tocopherol[^100]
 
 ### 1.4 Vitamin K
 
-Menachinon[^93]
+Menachinon[^101]
 
 Phyllochinon oder Phytomenadion
 
@@ -1964,7 +2083,7 @@ D-Biotin
 
 ### 1.13 Vitamin C
 
-Calcium-L-ascorbat (kann bis zu 2 % Threonat enthalten)
+Calcium-L-ascorbat (kann bis zu 2 Prozent Threonat enthalten)
 
 Kalium-L-ascorbat
 
@@ -2252,7 +2371,7 @@ Natriumselenat
 
 Natriumselenit
 
-Selenhefe[^94]
+Selenhefe[^102]
 
 Selenige Säure
 
@@ -2408,7 +2527,7 @@ Kreatinpyruvat
 
 Lactulose
 
-Laktase FCC[^95]
+Laktase FCC[^103]
 
 Linolsäure aus Speiseölen
 
@@ -2446,7 +2565,7 @@ Anhang 13
 - 3.3
   Species und Stamm müssen mit molekularbiologischen Methoden charakterisiert sein. Dies bedeutet:
   - a. Species: DNA-DNA Hybridisierung oder 16SrRNA Sequenzanalyse;
-  - b. Stamm: International akzeptierte molekular-biologische Methode wie molekulabiologisches Fingerprintverfahren PFGE[^96] oder RAPD[^97].
+  - b. Stamm: International akzeptierte molekular-biologische Methode wie molekulabiologisches Fingerprintverfahren PFGE[^104] oder RAPD[^105].
 
 Anhang 14
 
@@ -2460,20 +2579,20 @@ Anhang 14
 
 | a. Kohlenhydrate | mehrere unterschiedlich resorbierbare Zuckerarten oder Stärkeabbauprodukte |
 |---|---|
-| b. Energiequelle | mindestens 80 % von Kohlenhydraten |
+| b. Energiequelle | mindestens 80 Prozent von Kohlenhydraten |
 | c. Energiegehalt | mindestens 300 kJ (70 kcal) pro 100 ml oder 1400 kJ (335 kcal) pro 100 g Trockenmasse (bezogen auf genussfertiges Produkt) |
 
 ### 1.2 Energiereiche Erzeugnisse
 
 | a. Energiegehalt | mindestens 1400 kJ (335 kcal) pro 100 g Trockenmasse |
 |---|---|
-| b. Energiequelle | mindestens 50 % aus Kohlenhydraten, und höchstens 30 % aus Fett |
+| b. Energiequelle | mindestens 50 Prozent aus Kohlenhydraten, und höchstens 30 Prozent aus Fett |
 
 ### 1.3 Sportgetränke
 
 | a. Energiegehalt | mindestens 100 kJ (25 kcal) pro 100 ml |
 |---|---|
-| b. Energiequelle | mindestens 90 % aus Kohlenhydraten, höchstens 1 % aus Fett und höchstens 5 % aus Protein |
+| b. Energiequelle | mindestens 90 Prozent aus Kohlenhydraten, höchstens 1 Prozent aus Fett und höchstens 5 Prozent aus Protein |
 
 ### 1.4 Recovery-Getränke
 
@@ -2483,7 +2602,7 @@ Anhang 14
 
 ## 2 Anforderungen an Protein- und Aminosäurepräparate
 
-| a. Kollagenes Eiweiss | Darf höchstens 20 % des Proteinanteiles betragen. |
+| a. Kollagenes Eiweiss | Darf höchstens 20 Prozent des Proteinanteiles betragen. |
 |---|---|
 | b. Proteinzufuhr | Darf einschliesslich des mit der üblichen Ernährung aufgenommenen Eiweisses 2 g/kg Körpergewicht pro Tag nicht überschreiten. |
 
@@ -2493,94 +2612,102 @@ Anhang 14
 [^4]: SR 817.022.32
 [^5]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2245).
 [^6]: SR 817.022.16
-[^7]: SR 817.022.31
-[^8]: SR 817.022.16
-[^9]: SR 817.022.31
-[^10]: SR 817.022.16
-[^11]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2245).
-[^12]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2245).
-[^13]: SR 817.022.16
-[^14]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2245).
-[^15]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2245).
-[^16]: Fassung gemäss Ziff. I der V des EDI vom 9. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 290).
-[^17]: Eingefügt durch Ziff. I der V des EDI vom 9. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 290).
-[^18]: SR 817.022.16
-[^19]: SR 817.022.16
-[^20]: Eingefügt durch Ziff. I der V des EDI vom 9. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 290).
-[^21]: SR 817.022.2
-[^22]: SR 817.022.16
-[^23]: www.the-icsp.org
-[^24]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2245).
-[^25]: [AS 2005 5953; 2006 4919; 2007 1065; 2008 961, 6035; 2009 1997; 2010 973, 4615; 2011 6253; 2013 4919; 2014 405]
-[^26]: AS 2020 2245
-[^27]: Menachinon kommt in erster Linie als Menachinon-7 und in geringerem Masse als Menachinon-6 vor.
-[^28]: In Gegenwart von Natriumselenit als Selenquelle in Kultur gewonnene Selen-Hefen, die in handelsüblicher getrockneter Form nicht mehr als 2,5 mg Se/g enthalten. Die in der Hefe vorherrschende organische Selenart ist Selenmethionin (zwischen 60 und 85 % des insgesamt im Produkt enthaltenen Selenextrakts). Der Gehalt an anderen organischen Selenverbindungen einschliesslich Selenocystein darf 10 % des gesamten Selenextrakts nicht überschreiten. Der Gehalt an anorganischem Selen darf üblicherweise 1 % des gesamten Selenextrakts nicht überschreiten.
-[^29]: Für Aminosäuren, die Säuglingsanfangsnahrung und Folgenahrung, Getreidebeikost und anderer Beikost zugesetzt werden, dürfen nur die ausdrücklich genannten Hydrochloride verwendet werden. Für Aminosäuren, die Lebensmitteln für besondere medizinische Zwecke und für Tagesrationen für gewichtskontrollierende Ernährung zugesetzt werden, dürfen gegebenenfalls auch die Natrium-, Kalium-, Calcium- und Magnesiumsalze sowie ihre Hydrochloride verwendet werden.
-[^30]: Im Falle der Verwendung in Säuglingsanfangsnahrung und Folgenahrung, Getreidebeikost und anderer Beikost darf Cystin nur in Form von L-Cystin zugesetzt werden.
-[^31]: Gesamtphosphorgehalt
-[^32]: Gesamtphosphorgehalt
-[^33]: Diätetisches Folat-Äquivalent; 1 µg DFE = 1 µg Nahrungsfolat = 0,6 µg synthetische Folsäure aus Nahrung.
-[^34]: Vorgebildetes Niacin.
-[^35]: Vorgebildetes Vitamin A; RE = Retinoläquivalent, all-trans.
-[^36]: In Form von Cholecalciferol oder Ergocalciferol, wobei davon 10 µg = 400 IE Vitamin D.
-[^37]: á-TE = d-á-Tocopheroläquivalent.
-[^38]: Die Gesamtkonzentration an Nukleotiden darf 1,2 mg/100 kJ nicht überschreiten.
-[^39]: Die Gesamtkonzentration an Nukleotiden darf 5 mg/100 kcal nicht überschreiten.
-[^40]: Gesamtphosphorgehalt
-[^41]: Gesamtphosphorgehalt
-[^42]: Diätetisches Folat-Äquivalent: 1 µg DFE = 1 µg Nahrungsfolat = 0,6 µg synthetische Folsäure aus Nahrung.
-[^43]: Vorgebildetes Niacin.
-[^44]: Vorgebildetes Vitamin A; RE = Retinoläquivalent, all-trans.
-[^45]: In Form von Cholecalciferol oder Ergocalciferol, wobei davon 10 µg = 400 IE Vitamin D.
-[^46]: α-TE = d-α-Tocopheroläquivalent.
-[^47]: Die Gesamtkonzentration an Nukleotiden darf 1,2 mg/100 kJ nicht überschreiten.
-[^48]: Die Gesamtkonzentration an Nukleotiden darf 5 mg/100 kcal nicht überschreiten.
-[^49]: Diätetisches Folat-Äquivalent: 1 µg DFE = 1 µg Nahrungsfolat = 0,6 µg synthetische Folsäure aus Nahrung.
-[^50]: Vorgebildetes Vitamin A; RE = Retinoläquivalent, all-trans.
+[^7]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 846).
+[^8]: SR 817.022.31
+[^9]: SR 817.022.16
+[^10]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 846).
+[^11]: SR 817.022.31
+[^12]: SR 817.022.16
+[^13]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2245).
+[^14]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2245).
+[^15]: SR 817.022.16
+[^16]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2245).
+[^17]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2245).
+[^18]: Fassung gemäss Ziff. I der V des EDI vom 9. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 290).
+[^19]: Eingefügt durch Ziff. I der V des EDI vom 9. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 290).
+[^20]: SR 817.022.16
+[^21]: SR 817.022.16
+[^22]: Eingefügt durch Ziff. I der V des EDI vom 9. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 290).
+[^23]: SR 817.022.2
+[^24]: SR 817.022.16
+[^25]: www.the-icsp.org
+[^26]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 846).
+[^27]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 846).
+[^28]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 846).
+[^29]: [AS 2005 5953; 2006 4919; 2007 1065; 2008 961, 6035; 2009 1997; 2010 973, 4615; 2011 6253; 2013 4919; 2014 405]
+[^30]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 846).
+[^31]: AS 2020 2245
+[^32]: Menachinon kommt in erster Linie als Menachinon-7 und in geringerem Masse als Menachinon-6 vor.
+[^33]: In Gegenwart von Natriumselenit als Selenquelle in Kultur gewonnene Selen-Hefen, die in handelsüblicher getrockneter Form nicht mehr als 2,5 mg Se/g enthalten. Die in der Hefe vorherrschende organische Selenart ist Selenmethionin (zwischen 60 und 85 Prozent des insgesamt im Produkt enthaltenen Selenextrakts). Der Gehalt an anderen organischen Selenverbindungen einschliesslich Selenocystein darf 10 Prozent des gesamten Selenextrakts nicht überschreiten. Der Gehalt an anorganischem Selen darf üblicherweise 1 Prozent des gesamten Selenextrakts nicht überschreiten.
+[^34]: Für Aminosäuren, die Säuglingsanfangsnahrung und Folgenahrung, Getreidebeikost und anderer Beikost zugesetzt werden, dürfen nur die ausdrücklich genannten Hydrochloride verwendet werden. Für Aminosäuren, die Lebensmitteln für besondere medizinische Zwecke und für Tagesrationen für gewichtskontrollierende Ernährung zugesetzt werden, dürfen gegebenenfalls auch die Natrium-, Kalium-, Calcium- und Magnesiumsalze sowie ihre Hydrochloride verwendet werden.
+[^35]: Im Falle der Verwendung in Säuglingsanfangsnahrung und Folgenahrung, Getreidebeikost und anderer Beikost darf Cystin nur in Form von L-Cystin zugesetzt werden.
+[^36]: Gesamtphosphorgehalt
+[^37]: Gesamtphosphorgehalt
+[^38]: Diätetisches Folat-Äquivalent; 1 µg DFE = 1 µg Nahrungsfolat = 0,6 µg synthetische Folsäure aus Nahrung.
+[^39]: Vorgebildetes Niacin.
+[^40]: Vorgebildetes Vitamin A; RE = Retinoläquivalent, all-trans.
+[^41]: In Form von Cholecalciferol oder Ergocalciferol, wobei davon 10 µg = 400 IE Vitamin D.
+[^42]: á-TE = d-á-Tocopheroläquivalent.
+[^43]: Die Gesamtkonzentration an Nukleotiden darf 1,2 mg/100 kJ nicht überschreiten.
+[^44]: Die Gesamtkonzentration an Nukleotiden darf 5 mg/100 kcal nicht überschreiten.
+[^45]: Gesamtphosphorgehalt
+[^46]: Gesamtphosphorgehalt
+[^47]: Diätetisches Folat-Äquivalent: 1 µg DFE = 1 µg Nahrungsfolat = 0,6 µg synthetische Folsäure aus Nahrung.
+[^48]: Vorgebildetes Niacin.
+[^49]: Vorgebildetes Vitamin A; RE = Retinoläquivalent, all-trans.
+[^50]: In Form von Cholecalciferol oder Ergocalciferol, wobei davon 10 µg = 400 IE Vitamin D.
 [^51]: α-TE = d-α-Tocopheroläquivalent.
-[^52]: RE = Retinoläquivalent, all-trans.
-[^53]: In Form von Cholecalciferol oder Ergocalciferol, davon 10 µg = 400 IE Vitamin D.
-[^54]: RE = Retinoläquivalent, all-trans.
-[^55]: Dieser Höchstwert gilt für die in Artikel 19 Absatz 1 Buchstaben a und b genannten Erzeugnisse.
-[^56]: Dieser Höchstwert gilt für die in Artikel 19 Absatz 1 Buchstabe d genannten Erzeugnisse.
-[^57]: Im Einklang mit den Bestimmungen der Anhänge 5 und 6.
-[^58]: Dieser Höchstwert gilt für verarbeitete Lebensmittel auf Getreidebasis.
-[^59]: Dieser Höchstwert gilt für mit Eisen angereicherte Erzeugnisse.
-[^60]: Dieser Höchstwert gilt für Gerichte auf Fruchtbasis, Fruchtsäfte, Fruchtnektare und Gemüsesäfte.
-[^61]: Im Einklang mit den Bestimmungen der Anhänge 5 und 6.
-[^62]: Die in der Liste B genannten Werte gelten für verbrauchsfertig angebotene oder nach den Anweisungen der Herstellerin oder des Herstellers rekonstituierte Erzeugnisse.
-[^63]: Enteral nutrient supply for preterm infants A comment of the ESPGHAN Committee on Nutrition, ESPGHAN Committee on Nutrition and invited expert guests: C. Agostoni; Buonocore G, Carnielli VP M. De Curtis, Darmaun D, T. Decsi; M. Domellöf, N.D. Embleton, C. Fusch, Genzel-Boroviczeny O, O. Goulet;Kalhan S.C. S. Kolacek; B. Koletzko, A. Lapillonne, W. Mihatsch, L. Moreno; Neu J, Poindexter B, J. Puntis, Putet G, J.Rigo, Riskin A, Salle B, Sauer P, R. Shamir; H. Szajewska; Thureen P, D. Turck, J.B. van Goudoever, Ziegler E (2010).
-[^64]: Diätetisches Folat-Äquivalent; 1 µg DFE = 1 µg Nahrungsfolat = 0,6 µg synthetische Folsäure aus Nahrung.
-[^65]: Vorgebildetes Niacin.
-[^66]: Vorgebildetes Vitamin A; RE = Retinoläquivalent, all-trans.
-[^67]: In Form von Cholecalciferol oder Ergocalciferol, wobei wovon 10 µg = 400 IE Vitamin D.
-[^68]: α-TE = d-α-Tocopheroläquivalent.
-[^69]: Das molare Verhältnis zwischen Kalzium und verwertbarem Phosphor beträgt mindestens 1,0 und höchstens 2,0.
-[^70]: Gesamtphosphorgehalt.
-[^71]: Diätetisches Folat-Äquivalent; 1 µg DFE = 1 µg Nahrungsfolat = 0,6 µg synthetische Folsäure aus Nahrung.
-[^72]: NE = Niacinäquivalent.
-[^73]: RE = Retinoläquivalent, all-trans.
-[^74]: In Form von Cholecalciferol oder Ergocalciferol, wobei davon 10 µg = 400 IE Vitamin D.
-[^75]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind.
-[^76]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind.
-[^77]: α-TE = d-α-Tocopheroläquivalent.
-[^78]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind
-[^79]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind
-[^80]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind
-[^81]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind
-[^82]: Joint FAO/WHO/UNU Expert Consultation on Protein and Amino Acid Requirements in Human Nutrition (‎2002: Geneva, Switzerland)‎, Food and Agriculture Organization of the United Nations, World Health Organization & United Nations University. (‎2007)‎. Protein and amino acid requirements in human nutrition: report of a joint FAO/WHO/UNU expert consultation. Geneva: World Health Organization. (WHO Technical Report Series, 935, 284 pp); das Dokument ist in Englisch unter folgender Adresse verfügbar: https://apps.who.int/iris/handle/10665/43411?locale-attribute=fr&.
-[^83]: Diätetische Folat-Äquivalente: 1 μg DFE = 1 μg Nahrungsfolat = 0,6 μg Folsäure aus Tagesration für eine gewichtskontrollierende Ernährung.
-[^84]: Niacin-Äquivalente.
-[^85]: Retinol-Äquivalente.
-[^86]: Vitamin-E-Aktivität von RRR-α-Tocopherol.
-[^87]: Weltgesundheitsorganisation. Energy and protein requirements (Brennwert- und Proteinanforderungen). Bericht einer gemeinsamen FAO/WHO/UNU-Tagung. Genf: Weltgesundheitsorganisation, 1985 (WHO Technical Report Series: 724).
-[^88]: SR 817.022.16
-[^89]: SR 817.022.31
-[^90]: Retinol-Äquivalente, Umrechnungsfaktor: β-Carotin = 6 × Retinol-Äquivalente
-[^91]: α-Tocopherol < 20 %, β-Tocopherol < 10 %, γ-Tocopherol 50–70 %, und δ-Tocopherol 10–30 %.
-[^92]: Typische Mengen einzelner Tocopherole und Tocotrienole sind: – 115 mg/g α-Tocopherol (101 mg/g Mindestgehalt); – 5 mg/g β-Tocopherol (< 1 mg/g Mindestgehalt); – 45 mg/g γ-Tocopherol (25 mg/g Mindestgehalt); – 12 mg/g δ-Tocopherol (3 mg/g Mindestgehalt); – 67 mg/g α-Tocotrienol (30 mg/g Mindestgehalt); – < 1 mg/g β-Tocotrienol (< 1 mg/g Mindestgehalt); – 82 mg/g γ-Tocotrienol (45 mg/g Mindestgehalt); – 5 mg/g δ-Tocotrienol (1 mg/g Mindestgehalt).
-[^93]: Menachinon kommt in erster Linie als Menachinon-7 und in geringerem Masse als Menachinon-6 vor.
-[^94]: In Gegenwart von Natriumselenit als Selenquelle in Kultur gewonnene Arten Selenhefe, die in handelsüblicher getrockneter Form nicht mehr als 2,5 mg Se/g enthalten. Die in der Hefe vorherrschende organische Selenart ist Selenmethionin (zwischen 60 und 85 % des im Produkt enthaltenen Selens). Der Gehalt an anderen organischen Selenverbindungen einschliesslich Selenocystein darf 10 % des gesamten Selenextraktes nicht überschreiten. Der Gehalt an anorganischem Selen darf üblicherweise 1 % des gesamten Selenextraktes nicht überschreiten.
-[^95]: FCC = Food Chemicals Codex
-[^96]: PFGE = Pulsed-Field-Gelelektrophorese
-[^97]: RAPD = Random Amplification of Polymorphic DNA
+[^52]: Die Gesamtkonzentration an Nukleotiden darf 1,2 mg/100 kJ nicht überschreiten.
+[^53]: Die Gesamtkonzentration an Nukleotiden darf 5 mg/100 kcal nicht überschreiten.
+[^54]: 1 kJ = 0,239 kcal.
+[^55]: 1 kJ = 0,239 kcal.
+[^56]: Diätetisches Folat-Äquivalent: 1 µg DFE = 1 µg Nahrungsfolat = 0,6 µg synthetische Folsäure aus Nahrung.
+[^57]: Vorgebildetes Vitamin A; RE = Retinoläquivalent, all-trans.
+[^58]: α-TE = d-α-Tocopheroläquivalent.
+[^59]: RE = Retinoläquivalent, all-trans.
+[^60]: In Form von Cholecalciferol oder Ergocalciferol, davon 10 µg = 400 IE Vitamin D.
+[^61]: RE = Retinoläquivalent, all-trans.
+[^62]: Dieser Höchstwert gilt für die in Artikel 19 Absatz 1 Buchstaben a und b genannten Erzeugnisse.
+[^63]: Dieser Höchstwert gilt für die in Artikel 19 Absatz 1 Buchstabe d genannten Erzeugnisse.
+[^64]: Im Einklang mit den Bestimmungen der Anhänge 5 und 6.
+[^65]: Dieser Höchstwert gilt für verarbeitete Lebensmittel auf Getreidebasis.
+[^66]: Dieser Höchstwert gilt für mit Eisen angereicherte Erzeugnisse.
+[^67]: Dieser Höchstwert gilt für Gerichte auf Fruchtbasis, Fruchtsäfte, Fruchtnektare und Gemüsesäfte.
+[^68]: Im Einklang mit den Bestimmungen der Anhänge 5 und 6.
+[^69]: Die Rückstandsdefinition (in Klammern nach der Ausgangsverbindung des Stoffes angegeben) gilt gemäss der Definition in den relevanten Anhängen II, III, IV oder V der Verordnung (EG) Nr. 396/2005 des Europäischen Parlaments und Rates vom 23. Februar 2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der Richtlinie 91/414/EWG des Rates, ABl. L 70 vom 16.3.2005, S. 1; zuletzt geändert durch Verordnung (EU) 2021/590, ABl. L 125 vom 13.4.2021, S. 15.
+[^70]: Die Rückstandsdefinition (in Klammern nach der Ausgangsverbindung des Stoffes angegeben) gilt gemäss der Definition in den relevanten Anhängen II, III, IV oder V der Verordnung (EG) Nr. 396/2005 des Europäischen Parlaments und Rates vom 23. Februar 2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der Richtlinie 91/414/EWG des Rates, ABl. L 70 vom 16.3.2005, S. 1; zuletzt geändert durch Verordnung (EU) 2021/590, ABl. L 125 vom 13.4.2021, S. 15.
+[^71]: Enteral nutrient supply for preterm infants A comment of the ESPGHAN Committee on Nutrition, ESPGHAN Committee on Nutrition and invited expert guests: C. Agostoni; Buonocore G, Carnielli VP M. De Curtis, Darmaun D, T. Decsi; M. Domellöf, N.D. Embleton, C. Fusch, Genzel-Boroviczeny O, O. Goulet;Kalhan S.C. S. Kolacek; B. Koletzko, A. Lapillonne, W. Mihatsch, L. Moreno; Neu J, Poindexter B, J. Puntis, Putet G, J.Rigo, Riskin A, Salle B, Sauer P, R. Shamir; H. Szajewska; Thureen P, D. Turck, J.B. van Goudoever, Ziegler E (2010).
+[^72]: Diätetisches Folat-Äquivalent; 1 µg DFE = 1 µg Nahrungsfolat = 0,6 µg synthetische Folsäure aus Nahrung.
+[^73]: Vorgebildetes Niacin.
+[^74]: Vorgebildetes Vitamin A; RE = Retinoläquivalent, all-trans.
+[^75]: In Form von Cholecalciferol oder Ergocalciferol, wobei wovon 10 µg = 400 IE Vitamin D.
+[^76]: α-TE = d-α-Tocopheroläquivalent.
+[^77]: Das molare Verhältnis zwischen Kalzium und verwertbarem Phosphor beträgt mindestens 1,0 und höchstens 2,0.
+[^78]: Gesamtphosphorgehalt.
+[^79]: Diätetisches Folat-Äquivalent; 1 µg DFE = 1 µg Nahrungsfolat = 0,6 µg synthetische Folsäure aus Nahrung.
+[^80]: NE = Niacinäquivalent.
+[^81]: RE = Retinoläquivalent, all-trans.
+[^82]: In Form von Cholecalciferol oder Ergocalciferol, wobei davon 10 µg = 400 IE Vitamin D.
+[^83]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind.
+[^84]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind.
+[^85]: α-TE = d-α-Tocopheroläquivalent.
+[^86]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind
+[^87]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind
+[^88]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind
+[^89]: Für Erzeugnisse, die für Kinder von 1 bis 10 Jahren bestimmt sind
+[^90]: Joint FAO/WHO/UNU Expert Consultation on Protein and Amino Acid Requirements in Human Nutrition (‎2002: Geneva, Switzerland)‎, Food and Agriculture Organization of the United Nations, World Health Organization & United Nations University. (‎2007)‎. Protein and amino acid requirements in human nutrition: report of a joint FAO/WHO/UNU expert consultation. Geneva: World Health Organization. (WHO Technical Report Series, 935, 284 pp); das Dokument ist in Englisch unter folgender Adresse verfügbar: https://apps.who.int/iris/handle/10665/43411?locale-attribute=fr& .
+[^91]: Diätetische Folat-Äquivalente: 1 μg DFE = 1 μg Nahrungsfolat = 0,6 μg Folsäure aus Tagesration für eine gewichtskontrollierende Ernährung.
+[^92]: Niacin-Äquivalente.
+[^93]: Retinol-Äquivalente.
+[^94]: Vitamin-E-Aktivität von RRR-α-Tocopherol.
+[^95]: Weltgesundheitsorganisation. Energy and protein requirements (Brennwert- und Proteinanforderungen). Bericht einer gemeinsamen FAO/WHO/UNU-Tagung. Genf: Weltgesundheitsorganisation, 1985 (WHO Technical Report Series: 724).
+[^96]: SR 817.022.16
+[^97]: SR 817.022.31
+[^98]: Retinol-Äquivalente, Umrechnungsfaktor: β-Carotin = 6 × Retinol-Äquivalente
+[^99]: α-Tocopherol < 20 Prozent, β-Tocopherol < 10 Prozent, γ-Tocopherol 50–70 Prozent, und δ-Tocopherol 10–30 Prozent.
+[^100]: Typische Mengen einzelner Tocopherole und Tocotrienole sind: – 115 mg/g α-Tocopherol (101 mg/g Mindestgehalt); – 5 mg/g β-Tocopherol (< 1 mg/g Mindestgehalt); – 45 mg/g γ-Tocopherol (25 mg/g Mindestgehalt); – 12 mg/g δ-Tocopherol (3 mg/g Mindestgehalt); – 67 mg/g α-Tocotrienol (30 mg/g Mindestgehalt); – < 1 mg/g β-Tocotrienol (< 1 mg/g Mindestgehalt); – 82 mg/g γ-Tocotrienol (45 mg/g Mindestgehalt); – 5 mg/g δ-Tocotrienol (1 mg/g Mindestgehalt).
+[^101]: Menachinon kommt in erster Linie als Menachinon-7 und in geringerem Masse als Menachinon-6 vor.
+[^102]: In Gegenwart von Natriumselenit als Selenquelle in Kultur gewonnene Arten Selenhefe, die in handelsüblicher getrockneter Form nicht mehr als 2,5 mg Se/g enthalten. Die in der Hefe vorherrschende organische Selenart ist Selenmethionin (zwischen 60 und 85 Prozent des im Produkt enthaltenen Selens). Der Gehalt an anderen organischen Selenverbindungen einschliesslich Selenocystein darf 10 Prozent des gesamten Selenextraktes nicht überschreiten. Der Gehalt an anorganischem Selen darf üblicherweise 1 Prozent des gesamten Selenextraktes nicht überschreiten.
+[^103]: FCC = Food Chemicals Codex
+[^104]: PFGE = Pulsed-Field-Gelelektrophorese
+[^105]: RAPD = Random Amplification of Polymorphic DNA
