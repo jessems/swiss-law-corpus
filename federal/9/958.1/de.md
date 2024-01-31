@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/853"
 title: "Bundesgesetz vom 19. Juni 2015 über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturgesetz, FinfraG)"
 short: "FinfraG"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2015-853-20240101-de-xml-6.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2015-853-20240201-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Finanzmarktinfrastrukturen und <br>das Marktverhalten 
 
 (Finanzmarktinfrastrukturgesetz, FinfraG)
 
-vom 19. Juni 2015 (Stand am 1. Januar 2024)
+vom 19. Juni 2015 (Stand am 1. Februar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1874,6 +1874,12 @@ Mit Busse bis zu 10 Millionen Franken wird bestraft, wer vorsätzlich:
 
 Mit Busse bis zu 10 Millionen Franken wird bestraft, wer vorsätzlich einer rechtskräftig festgestellten Pflicht zur Unterbreitung eines Angebots (Art. 135) keine Folge leistet.
 
+###### Art. 152a[^71] Pflichtverletzungen durch den Anbieter
+
+<sup>1</sup> Mit Busse bis zu 500 000 Franken wird bestraft, wer im Prospekt oder der Voranmeldung vorsätzlich unwahre oder unvollständige Angaben macht (Art. 127 und 131 Bst. a).
+
+<sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft.
+
 ###### Art. 153 Pflichtverletzungen durch die Zielgesellschaft
 
 <sup>1</sup>
@@ -1891,21 +1897,21 @@ Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
 
 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer als Organ oder Mitglied eines Leitungs- oder Aufsichtsorgans eines Emittenten oder einer den Emittenten beherrschenden oder von ihm beherrschten Gesellschaft oder als eine Person, die aufgrund ihrer Beteiligung oder aufgrund ihrer Tätigkeit bestimmungsgemäss Zugang zu Insiderinformationen hat, sich oder einem anderen einen Vermögensvorteil verschafft, indem er eine Insiderinformation:
 
-- a.[^71] dazu ausnützt, Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, zu erwerben, zu veräussern oder daraus abgeleitete Derivate einzusetzen;
+- a.[^72] dazu ausnützt, Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, zu erwerben, zu veräussern oder daraus abgeleitete Derivate einzusetzen;
 - b. einem anderen mitteilt;
-- c.[^72] dazu ausnützt, einem anderen eine Empfehlung zum Erwerb oder zur Veräusserung von Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, oder zum Einsatz von daraus abgeleiteten Derivaten abzugeben.
+- c.[^73] dazu ausnützt, einem anderen eine Empfehlung zum Erwerb oder zur Veräusserung von Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, oder zum Einsatz von daraus abgeleiteten Derivaten abzugeben.
 
 <sup>2</sup> Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer durch eine Handlung nach Absatz 1 einen Vermögensvorteil von mehr als einer Million Franken erzielt.
 
-<sup>3</sup> Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer sich oder einem anderen einen Vermögensvorteil verschafft, indem er eine Insiderinformation oder eine darauf beruhende Empfehlung, die ihm von einer Person nach Absatz 1 mitgeteilt oder abgegeben wurde oder die er sich durch ein Verbrechen oder Vergehen verschafft hat, dazu ausnützt, Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, zu erwerben oder zu veräussern oder daraus abgeleitete Derivate einzusetzen.[^73]
+<sup>3</sup> Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer sich oder einem anderen einen Vermögensvorteil verschafft, indem er eine Insiderinformation oder eine darauf beruhende Empfehlung, die ihm von einer Person nach Absatz 1 mitgeteilt oder abgegeben wurde oder die er sich durch ein Verbrechen oder Vergehen verschafft hat, dazu ausnützt, Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, zu erwerben oder zu veräussern oder daraus abgeleitete Derivate einzusetzen.[^74]
 
-<sup>4</sup> Mit Busse wird bestraft, wer nicht zu den Personen nach den Absätzen 1–3 gehört und sich oder einem anderen einen Vermögensvorteil verschafft, indem er eine Insiderinformation oder eine darauf beruhende Empfehlung dazu ausnützt, Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, zu erwerben, zu veräussern oder daraus abgeleitete Derivate einzusetzen.[^74]
+<sup>4</sup> Mit Busse wird bestraft, wer nicht zu den Personen nach den Absätzen 1–3 gehört und sich oder einem anderen einen Vermögensvorteil verschafft, indem er eine Insiderinformation oder eine darauf beruhende Empfehlung dazu ausnützt, Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, zu erwerben, zu veräussern oder daraus abgeleitete Derivate einzusetzen.[^75]
 
 ###### Art. 155 Kursmanipulation
 
 <sup>1</sup>
 
-Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer in der Absicht, den Kurs von Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, erheblich zu beeinflussen, um daraus für sich oder für einen anderen einen Vermögensvorteil zu erzielen:[^75]
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer in der Absicht, den Kurs von Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, erheblich zu beeinflussen, um daraus für sich oder für einen anderen einen Vermögensvorteil zu erzielen:[^76]
 
 - a. wider besseren Wissens falsche oder irreführende Informationen verbreitet;
 - b. Käufe und Verkäufe von solchen Effekten tätigt, die beidseitig direkt oder indirekt auf Rechnung derselben Person oder zu diesem Zweck verbundener Personen erfolgen.
@@ -1962,9 +1968,9 @@ Der Bundesrat bestimmt, welche Derivatgeschäfte, die bei Inkrafttreten dieses G
 
 <sup>2</sup> Absatz 1 gilt auch für Beteiligungen, die am 1. Mai 2013 erstmals von den Bestimmungen über die öffentlichen Kaufangebote erfasst wurden.
 
-###### Art. 163a[^76] Übergangsbestimmung zur Änderung vom 17. März 2023
+###### Art. 163a[^77] Übergangsbestimmung zur Änderung vom 17. März 2023
 
-Ausländische Handelsplätze, die bei Inkrafttreten der Änderung vom 17. März 2023 über eine Anerkennung der FINMA nach der Verordnung vom 30. November 2018[^77] über die Anerkennung ausländischer Handelsplätze für den Handel mit Beteiligungspapieren von Gesellschaften mit Sitz in der Schweiz verfügen, bedürfen keiner neuen Anerkennung nach Artikel 41*a*.
+Ausländische Handelsplätze, die bei Inkrafttreten der Änderung vom 17. März 2023 über eine Anerkennung der FINMA nach der Verordnung vom 30. November 2018[^78] über die Anerkennung ausländischer Handelsplätze für den Handel mit Beteiligungspapieren von Gesellschaften mit Sitz in der Schweiz verfügen, bedürfen keiner neuen Anerkennung nach Artikel 41*a*.
 
 ### 4. Abschnitt: Referendum und Inkrafttreten
 
@@ -1976,7 +1982,7 @@ Ausländische Handelsplätze, die bei Inkrafttreten der Änderung vom 17. März 
 
 <sup>3</sup> Die Artikel 112–115 (Pflicht, über einen Handelsplatz oder ein organisiertes Handelssystem zu handeln), setzt er erst in Kraft, wenn dies nach der internationalen Entwicklung angezeigt ist.
 
-Inkrafttreten: 1. Januar 2016[^78] <br>Art. 112–115: 1. August 2017[^79]
+Inkrafttreten: 1. Januar 2016[^79] <br>Art. 112–115: 1. August 2017[^80]
 
 Anhang
 
@@ -1986,7 +1992,7 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^80]
+…[^81]
 
 [^1]: SR 101
 [^2]: BBl 2014 7483
@@ -2058,13 +2064,14 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^68]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
 [^69]: SR 956.1
 [^70]: Fassung gemäss Anhang Ziff. II 18 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^71]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^71]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 33; BBl 2022 3127; 2023 723).
 [^72]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
 [^73]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
 [^74]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
 [^75]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^76]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Anerkennung ausländischer Handelsplätze für den Handel mit Beteiligungspapieren von Gesellschaften mit Sitz in der Schweiz), in Kraft vom 1. Jan. 2024 bis zum 31. Dez. 2028 (AS 2023 731; BBl 2022 1673).
-[^77]: SR 958.2
-[^78]: BRB vom 25. Nov. 2015
-[^79]: V vom 5. Juli 2017 (AS 2017 3713).
-[^80]: Die Änderungen können unter AS 2015 5339 konsultiert werden.
+[^76]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^77]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Anerkennung ausländischer Handelsplätze für den Handel mit Beteiligungspapieren von Gesellschaften mit Sitz in der Schweiz), in Kraft vom 1. Jan. 2024 bis zum 31. Dez. 2028 (AS 2023 731; BBl 2022 1673).
+[^78]: SR 958.2
+[^79]: BRB vom 25. Nov. 2015
+[^80]: V vom 5. Juli 2017 (AS 2017 3713).
+[^81]: Die Änderungen können unter AS 2015 5339 konsultiert werden.

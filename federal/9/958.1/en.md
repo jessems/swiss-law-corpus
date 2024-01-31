@@ -5,20 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/853"
 title: "Federal Act of 19 June 2015 on Financial Market Infrastructures and Market Conduct in Securities and Derivatives Trading (Financial Market Infrastructure Act, FinMIA)"
 short: "FinMIA"
 lang: "en"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2015-853-20240101-en-xml-5.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20240201/en/xml/fedlex-data-admin-ch-eli-cc-2015-853-20240201-en-xml-4.xml"
 format: "akn"
 ---
 
 958.1
 
-English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
+English is not an official language of the Swiss Confederation. This translation is provided for information purposes only, has no legal force and may not be relied on in legal proceedings.
 
 Federal Act <br>on Financial Market Infrastructures and Market Conduct in Securities and Derivatives Trading
 
 (Financial Market Infrastructure Act, FinMIA)
 
-of 19 June 2015 (Status as of 1 January 2024)
+of 19 June 2015 (Status as of 1 February 2024)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -495,7 +495,7 @@ A foreign trading venue is deemed recognised if FINMA finds that:
 
 <sup>4</sup> FINMA may refuse recognition if the state in which the foreign trading venue has its registered office does not grant Swiss trading venues actual access to its markets or does not offer them the same competitive opportunities as those granted to domestic trading venues. Any deviating international commitments are reserved.
 
-### Section 1a.[^34] Recognition of Foreign Trading Venues for the Trading of Equity Securities of Companies with Registered Office in Switzerland
+### Section 1a .[^34]<br>Recognition of Foreign Trading Venues for the Trading of Equity Securities of Companies with Registered Office in Switzerland
 
 ###### Art. 41a Duty to obtain recognition
 
@@ -1868,11 +1868,17 @@ A fine not exceeding CHF 10 million shall be imposed on any person who wilfully:
 - a. violates the notification duty cited in Article 120 or 121;
 - b. as the owner of a qualified participation in a target company, fails to disclose the acquisition or sale of equity securities of that company (Art. 134).
 
-<sup>2</sup> A fine not exceeding CHF 100,000 shall be imposed on persons who commit the foregoing acts through negligence.
+<sup>2</sup> A fine not exceeding CHF 100,000 shall be imposed on any person who commit the foregoing acts through negligence.
 
 ###### Art. 152 Breach of the duty to make an offer
 
 A fine not exceeding CHF 10 million shall be imposed on any person who wilfully fails to comply with a legally binding duty to make an offer (Art. 135).
+
+###### Art. 152a[^71] Breach of duty by the offeror
+
+<sup>1</sup> A fine not exceeding CHF 500,000 shall be imposed on any person who wilfully provides untrue or incomplete information in the prospectus or announcement of the offer (Art. 127 and 131 let. a).
+
+<sup>2</sup> A fine not exceeding CHF 150,000 shall be imposed on any person who commits the foregoing act through negligence.
 
 ###### Art. 153 Breach of duties by the target company
 
@@ -1883,7 +1889,7 @@ A fine not exceeding CHF 500,000 shall be imposed on any person who wilfully:
 - a. fails to submit the mandatory report to the holders of equity security setting out his or her position in relation to the offer or fails to publish such a report (Art. 132 para. 1);
 - b. includes untrue or incomplete information in such report (Art. 132 para. 1).
 
-<sup>2</sup> A fine not exceeding CHF 150,000 shall be imposed on persons who commit the foregoing acts through negligence.
+<sup>2</sup> A fine not exceeding CHF 150,000 shall be imposed on any person who commits the foregoing act through negligence.
 
 ###### Art. 154 Exploitation of insider information
 
@@ -1891,21 +1897,21 @@ A fine not exceeding CHF 500,000 shall be imposed on any person who wilfully:
 
 A custodial sentence not exceeding three years or a monetary penalty shall be imposed on any person who as a body or a member of a managing or supervisory body of an issuer or of a company controlling or controlled by them, or as a person who due to their holding or activity has legitimate access to insider information, if they gain a pecuniary advantage for themselves or for another with insider information by:
 
-- a.[^71] exploiting it to acquire or dispose of securities admitted to trading on a trading venue or DLT trading facility which has its registered office in Switzerland or to use derivatives of such securities;
+- a.[^72] exploiting it to acquire or dispose of securities admitted to trading on a trading venue or DLT trading facility which has its registered office in Switzerland or to use derivatives of such securities;
 - b. disclosing it to another;
-- c.[^72] exploiting it to recommend that another acquire or dispose of securities admitted to trading on a trading venue or DLT trading facility which has its registered office in Switzerland or to use derivatives of such securities.
+- c.[^73] exploiting it to recommend that another acquire or dispose of securities admitted to trading on a trading venue or DLT trading facility which has its registered office in Switzerland or to use derivatives of such securities.
 
 <sup>2</sup> Any person who through an act set out in paragraph 1 gains a pecuniary advantage exceeding one million francs shall be liable to a custodial sentence not exceeding five years or a monetary penalty.
 
-<sup>3</sup> Any person who gains a pecuniary advantage for themselves or for another by exploiting insider information or a recommendation based on insider information disclosed or given to them by a person referred to in paragraph 1 or acquired through a felony or misdemeanour in order to acquire or dispose of securities admitted to trading on a trading venue or DLT trading facility which has its registered office in Switzerland or in order to use derivatives of such securities shall be liable to a custodial sentence not exceeding one year or to a monetary penalty.[^73]
+<sup>3</sup> Any person who gains a pecuniary advantage for themselves or for another by exploiting insider information or a recommendation based on insider information disclosed or given to them by a person referred to in paragraph 1 or acquired through a felony or misdemeanour in order to acquire or dispose of securities admitted to trading on a trading venue or DLT trading facility which has its registered office in Switzerland or in order to use derivatives of such securities shall be liable to a custodial sentence not exceeding one year or to a monetary penalty.[^74]
 
-<sup>4</sup> Any person who is not a person referred to in paragraphs 1 to 3 and yet who gains a pecuniary advantage for themselves or for another by exploiting insider information or a recommendation based on insider information in order to acquire or dispose of securities admitted to trading on a trading venue or DLT trading facility which has its registered office in Switzerland or to use derivatives of such securities shall be liable to a fine.[^74]
+<sup>4</sup> Any person who is not a person referred to in paragraphs 1 to 3 and yet who gains a pecuniary advantage for themselves or for another by exploiting insider information or a recommendation based on insider information in order to acquire or dispose of securities admitted to trading on a trading venue or DLT trading facility which has its registered office in Switzerland or to use derivatives of such securities shall be liable to a fine.[^75]
 
 ###### Art. 155 Price manipulation
 
 <sup>1</sup>
 
-A custodial sentence not exceeding three years or a monetary penalty shall be imposed on any person who, with the intention of gaining a pecuniary advantage for themselves or for another, substantially influences the price of securities admitted to trading on a trading venue or DLT trading facility which has its registered office in Switzerland in that they:[^75]
+A custodial sentence not exceeding three years or a monetary penalty shall be imposed on any person who, with the intention of gaining a pecuniary advantage for themselves or for another, substantially influences the price of securities admitted to trading on a trading venue or DLT trading facility which has its registered office in Switzerland in that they:[^76]
 
 - a. disseminate false or misleading information against their better knowledge;
 - b. effect acquisitions and sales of such securities directly or indirectly for the benefit of the same person or persons connected for this purpose.
@@ -1962,9 +1968,9 @@ The Federal Council shall determine which derivatives transactions still outstan
 
 <sup>2</sup> Paragraph 1 also applies to holdings which were covered by the provisions on public takeover offers for the first time on 1 May 2013.
 
-###### Art. 163a[^76] Transitional provision to the amendment of 17 March 2023
+###### Art. 163a[^77] Transitional provision to the amendment of 17 March 2023
 
-Foreign trading venues that have been recognised by FINMA in accordance with the Ordinance of 30 November 2018[^77] on the Recognition of Foreign Trading Venues for the Trading of Equity Securities of Companies with Registered Office in Switzerland when the amendment of 17 March 2023 comes into force do not require new recognition under Article 41*a*.
+Foreign trading venues that have been recognised by FINMA in accordance with the Ordinance of 30 November 2018[^78] on the Recognition of Foreign Trading Venues for the Trading of Equity Securities of Companies with Registered Office in Switzerland when the amendment of 17 March 2023 comes into force do not require new recognition under Article 41*a*.
 
 ### Section 4 Referendum and Commencement
 
@@ -1976,7 +1982,7 @@ Foreign trading venues that have been recognised by FINMA in accordance with the
 
 <sup>3</sup> It shall bring Articles 112 to 115 (duty to trade via a trading venue or organised trading facility) into force only if and when international developments so require.
 
-Commencement date: 1 January 2016[^78]<br>Art. 112–115: 1 August 2017[^79]
+Commencement date: 1 January 2016[^79]<br>Art. 112–115: 1 August 2017[^80]
 
 Annex
 
@@ -1986,7 +1992,7 @@ Annex
 
 The legislative instruments below are amended as follows:
 
-...[^80]
+...[^81]
 
 [^1]: AS 2015 5339 SR 101
 [^2]: BBl 2014 7483
@@ -2058,13 +2064,14 @@ The legislative instruments below are amended as follows:
 [^68]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
 [^69]: SR 956.1
 [^70]: Amended by Annex No II 18 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^71]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^71]: Inserted by No I of the FA of 29 Sept. 2023, in force since 1 Feb. 2024 (AS 2024 33; BBl 2022 3127; 2023 723).
 [^72]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
 [^73]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
 [^74]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
 [^75]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^76]: Inserted by No I of the FA of 17 March 2023 (Recognition of Foreign Trading Venues for the Trading of Equity Securities of Companies with Registered Office in Switzerland), in force from 1 Jan. 2024 to 31 Dec. 2028 (AS 2023 731; BBl 2022 1673).
-[^77]: SR 958.2
-[^78]: FCD of 25 Nov. 2015.
-[^79]: O of 5 July 2017 (AS 2017 3713).
-[^80]: The amendments may be consulted under AS 2015 5339.
+[^76]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^77]: Inserted by No I of the FA of 17 March 2023 (Recognition of Foreign Trading Venues for the Trading of Equity Securities of Companies with Registered Office in Switzerland), in force from 1 Jan. 2024 to 31 Dec. 2028 (AS 2023 731; BBl 2022 1673).
+[^78]: SR 958.2
+[^79]: FCD of 25 Nov. 2015.
+[^80]: O of 5 July 2017 (AS 2017 3713).
+[^81]: The amendments may be consulted under AS 2015 5339.
