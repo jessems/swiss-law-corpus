@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "413.254"
 title: "Ordonnance concernant le programme horaire des enseignants du Centre jurassien d'enseignement et de formation"
 lang: "fr"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215517/fr"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/250540/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9245"
 format: "pdf"
 ---
@@ -131,24 +131,8 @@ d'enseignement à plein temps, au sens de l'article 5, alinéa 4, est réduite d
 43 heures.7)
 b) dès 60 ans
 
-Art. 7a6) 1 En lieu et place de l'allégement prévu à l'article 7 et dès le début
-de l'année scolaire qui suit celle au cours de laquelle l'enseignant atteint l'âge
-de 60 ans, l'horaire hebdomadaire complet, au sens de l'article 5, alinéas 2 et
-3, est réduit :
-a) de 1.25 période, si l'enseignant est au bénéfice d'un taux d'activité compris
-entre 1 et 89 %;
-b) de 2 périodes, si l'enseignant est au bénéfice d'un taux d'activité compris
-entre 90 et 100 %.
-2 A l'école des métiers techniques rattachée à la division technique, au sein
+Art. 7a9)
 
-des ateliers de formation pratique rattachés à la division artisanale ainsi que
-dans les classes et les ateliers en charge de l'Agenda intégration suisse
-rattachés à l'unité de formation continue, la durée annuelle globale
-d'enseignement à plein temps, au sens de l'article 5, alinéa 4, est réduite7) :
-a) de 54 heures, si l'enseignant est au bénéfice d'un taux d'activité compris
-entre 1 et 89 %;
-b) de 86 heures, si l'enseignant est au bénéfice d'un taux d'activité compris
-entre 90 et 100 %.
 c) Disposition
 transitoire
 
@@ -170,15 +154,11 @@ Ordonnance concernant le programme horaire des enseignants de
 la scolarité obligatoire
 Article premier
 …4)
-
-3
-
-413.254
-
 Article 5, lettre c
 Abrogée
 Article 8, alinéa 2
 Abrogé.
+
 Clause
 abrogatoire
 
@@ -191,6 +171,10 @@ l'Ecole des métiers de la santé et du social de la République et Canton du
 Jura;
 3. l'arrêté du 17 mars 1992 définissant le statut du maître de pratique en
 école de métiers et d’arts appliqués.
+
+3
+
+413.254
 
 Entrée en
 vigueur
@@ -213,6 +197,7 @@ Le chancelier : Jean-Christophe Kübler
 7)
 
 8)
+9)
 
 RSJU 173.11
 RSJU 412.11
@@ -225,5 +210,9 @@ Nouvelle teneur selon le ch. I de l'ordonnance du 18 janvier 2022 concernant le
 programme horaire des enseignants du Centre jurassien d'enseignement et de formation,
 en vigueur depuis le 1er mars 2022
 Introduit par le ch. I de l'ordonnance du 22 mars 2022, en vigueur depuis le 1 er mai 2022
+Abrogé par l'article 5, alinéa 2, de l'ordonnance du 9 janvier 2024, réglant de manière
+provisoire l'allégement pour raison d'âge du personnel de la scolarité obligatoire et des
+enseignants du Centre jurassien d'enseignement et de formation, en vigueur depuis le
+1er février 2024 jusqu'au 31 juillet 2026 (RSJU 410.252.11)
 
 4
