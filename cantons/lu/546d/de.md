@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "546d"
 title: "Verordnung über die Zuteilung der Studienplätze im Masterstudiengang Joint Medical Master der Universitäten Luzern und Zürich"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224110/de"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/235099/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32224"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Zuteilung der Studienplätze im
 Masterstudiengang Joint Medical Master der
 Universitäten Luzern und Zürich
-vom 21. Januar 2020 (Stand 1. Januar 2023)
+vom 21. Januar 2020 (Stand 1. Februar 2024)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 22 Absatz 1 des Gesetzes über die universitäre Hochschulbildung (Universitätsgesetz) vom 17. Januar 20001,
@@ -123,7 +123,7 @@ Verwaltungsrechtspflege (VRG)3 vom 3. Juli 1972 beim Bildungs- und Kulturdeparte
 3
 
 Befristung
-Die Verordnung ist bis zum 31. Januar 2024 befristet. *
+Die Verordnung ist bis zum 31. Dezember 2025 befristet. *
 
 SRL Nr. 40
 
@@ -135,22 +135,27 @@ Nr. 546d
 Element
 Erlass
 § 8 Abs. 1
+§ 8 Abs. 1
 
 Beschlussdatum
 21.01.2020
 13.12.2022
+05.12.2023
 
 Inkrafttreten
 01.02.2020
 01.01.2023
+01.02.2024
 
 Änderung
 Erstfassung
+geändert
 geändert
 
 Fundstelle G
 G 2020-006
 G 2022-082
+G 2023-094
 
 Nr. 546d
 
@@ -160,19 +165,24 @@ Nr. 546d
 Beschlussdatum
 21.01.2020
 13.12.2022
+05.12.2023
 
 Inkrafttreten
 01.02.2020
 01.01.2023
+01.02.2024
 
 Element
 Erlass
+§ 8 Abs. 1
 § 8 Abs. 1
 
 Änderung
 Erstfassung
 geändert
+geändert
 
 Fundstelle G
 G 2020-006
 G 2022-082
+G 2023-094
