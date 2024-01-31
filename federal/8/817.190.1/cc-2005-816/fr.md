@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/816"
 title: "Ordonnance du DFI du 23 novembre 2005 concernant l'hygiène lors de l'abattage d'animaux (OHyAb)"
 short: "OHyAb"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2005-816-20200701-fr-xml-3.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2005-816-20240201-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,27 +16,31 @@ Ordonnance du DFI<br>concernant l’hygiène lors de l’abattage d’animaux
 
 (OHyAb)
 
-du 23 novembre 2005 (Etat le 1<sup>er</sup> juillet 2020)
+du 23 novembre 2005 (État le 1<sup>er</sup> février 2024)
 
-Le Département fédéral de l’intérieur (DFI)*[^1]*,
+Le Département fédéral de l’intérieur (DFI)[^1],
 
-vu les art. 4, al. 4, 16, al. 5, 27, al. 4, 30, al. 2, 31, al. 7, 34, al. 1, 38, al. 3, et 40 de l’ordonnance du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes (OAbCV)[^2],<br>vu l’art. 303 de l’ordonnance du 27 juin 1995 sur les épizooties[^3],[^4]
+vu les art. 4, al. 4, 16, al. 5, 27, al. 4, 30, al. 2, 30*a*, al. 2, 31, al. 7, 34, al. 1, 38, al. 3, et 40 de l’ordonnance du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes (OAbCV)[^2],<br>vu l’art. 303 de l’ordonnance du 27 juin 1995 sur les épizooties (OFE)[^3],[^4]
 
 arrête:
 
-# Section 1 Exigences applicables aux abattoirs et aux établissements de traitement du gibier[^5]
+# Section 1 Exigences applicables aux abattoirs, aux établissements de traitement du gibier et aux exploitations qui pratiquent des abattages occasionnels[^5]
 
 ###### Art. 1 …[^6]
 
-Les abattoirs et établissements de traitement du gibier[^7] doivent satisfaire aux exigences fixées à l’annexe 1.
+<sup>1</sup> Les abattoirs et établissements de traitement du gibier[^7] doivent satisfaire aux exigences fixées à l’annexe 1.
 
-###### Art. 2[^8]
+<sup>2</sup> Les exploitations qui pratiquent des abattages occasionnels doivent satisfaire aux exigences fixées à l’annexe 2.[^8]
 
-# Section 2 Règles d’hygiène dans les abattoirs et établissements de traitement du gibier
+###### Art. 2[^9]
+
+# Section 2 Règles d’hygiène dans les abattoirs, les établissements de traitement du gibier et les exploitations qui pratiquent des abattages occasionnels[^10]
 
 ###### Art. 3
 
-Les règles d’hygiène à respecter dans les abattoirs et établissements de traitement du gibier sont fixées à l’annexe 3.
+<sup>1</sup> Les règles d’hygiène à respecter dans les abattoirs et établissements de traitement du gibier sont fixées à l’annexe 3.
+
+<sup>2</sup> Les règles d’hygiène à respecter dans les locaux d’abattage et de réfrigération des exploitations qui pratiquent des abattages occasionnels sont fixées à l’annexe 3*a*.[^11]
 
 # Section 3 Exécution du contrôle des animaux avant l’abattage
 
@@ -52,11 +56,11 @@ Le contrôle des animaux avant l’abattage est réglementé à l’annexe 4.
 
 <sup>2</sup> Les organes doivent être présentés avec les ganglions lymphatiques correspondants lorsque ceux-ci sont soumis au contrôle.
 
-<sup>3</sup> Pour des spécialités gastronomiques, le vétérinaire officiel[^9] peut autoriser de cas en cas des dérogations au mode de présentation.
+<sup>3</sup> Pour des spécialités gastronomiques, le vétérinaire officiel[^12] peut autoriser de cas en cas des dérogations au mode de présentation.
 
-###### Art. 6 Contrôle
+###### Art. 6 Contrôle des viandes[^13]
 
-<sup>1</sup> Le vétérinaire officiel contrôle la carcasse et les parties de celle-ci conformément aux instructions de l’annexe 6.
+<sup>1</sup> Le contrôle de la carcasse et des parties de l’animal est soumis aux instructions de l’annexe 6.[^14]
 
 <sup>2</sup>
 
@@ -65,15 +69,15 @@ Au besoin, il élargit le contrôle, notamment:
 - a. en prélevant des échantillons pour des analyses de laboratoire;
 - b. en incisant d’autres parties de la carcasse et leurs ganglions lymphatiques.
 
-<sup>2bis</sup> Si les conditions de salubrité et de congélation fixées à l’annexe 7, ch. 1.3.2, sont remplies, les porcs domestiques ne sont pas soumis au prélèvement d’échantillons destiné à l’analyse de détection des trichinelles.[^10]
+<sup>2bis</sup> Si les conditions de salubrité et de congélation fixées à l’annexe 7, ch. 1.3.2, sont remplies, les porcs domestiques ne sont pas soumis au prélèvement d’échantillons destiné à l’analyse de détection des trichinelles.[^15]
 
 <sup>3</sup> Quand la présente ordonnance ne prescrit pas de procédure, le vétérinaire officiel applique les méthodes de contrôle scientifiquement reconnues et éprouvées, notamment celles qui sont arrêtées au niveau international.
 
 <sup>4</sup> Au cours du contrôle, des précautions doivent être prises pour éviter les contaminations.
 
-<sup>5</sup> Lorsque plusieurs vétérinaires officiels participent au contrôle de la carcasse et des parties d’un animal, tous les résultats s’écartant de l’état normal doivent être communiqués à la personne qui effectue l’évaluation finale.
+<sup>5</sup> Lorsque plusieurs organes d’exécution participent au contrôle de la carcasse et des parties de l’animal, tous les résultats s’écartant de l’état normal doivent être communiqués à la personne qui effectue l’évaluation finale.[^16]
 
-<sup>6</sup> Pour des spécialités gastronomiques, le vétérinaire officiel peut autoriser au cas par cas des dérogations aux procédures de contrôle.[^11]
+<sup>6</sup> Pour des spécialités gastronomiques, le vétérinaire officiel peut autoriser au cas par cas des dérogations aux procédures de contrôle.[^17]
 
 ###### Art. 7 Décision
 
@@ -84,7 +88,7 @@ Au besoin, il élargit le contrôle, notamment:
 Il peut:
 
 - a. ordonner que les carcasses ou les parties de carcasses impropres à la consommation soient dénaturées ou marquées de manière particulière;
-- b.[^12] assortir de charges l’utilisation de la viande provenant d’animaux accidentés qui ont été abattus en dehors d’un abattoir ou d’un établissement de traitement du gibier.
+- b.[^18] assortir de charges l’utilisation de la viande provenant d’animaux accidentés qui ont été abattus en dehors d’un abattoir ou d’un établissement de traitement du gibier.
 
 ###### Art. 8 Estampillage de la viande
 
@@ -93,7 +97,7 @@ Il peut:
 La salubrité est déclarée:
 
 - a. au moyen d’une estampille de salubrité apposée
-  - 1.[^13] sur chaque quartier ou chacun des six morceaux issus d’animaux des espèces équine et bovine; cette disposition n’est pas applicable à la viande d’animaux de l’espèce bovine âgés de moins de 6 semaines,
+  - 1.[^19] sur chaque quartier ou chacun des six morceaux issus d’animaux des espèces équine et bovine; cette disposition ne s’applique pas aux animaux de l’espèce bovine âgés de moins de huit mois présentés en demi-carcasses,
   - 2. sur chaque demi-carcasse issue d’autre bétail de boucherie; pour les agneaux, les cabris et les porcelets entiers, une estampille de salubrité suffit,
   - 3. sur chaque carcasse de gibier, à l’exception des lièvres et du gibier plumes;
 - b. au moyen d’un certificat de salubrité dont le modèle figure à l’annexe 8 pour ce qui concerne la viande de volailles domestiques, de lapins domestiques, d’oiseaux coureurs, de lièvres et de gibier à plumes.
@@ -102,17 +106,17 @@ La salubrité est déclarée:
 
 <sup>3</sup> L’estampille de salubrité peut être apposée à l’encre ou par le feu. La forme de l’estampille et le libellé du texte sont fixés à l’annexe 9.
 
-<sup>4</sup> Seules des couleurs indélébiles, bien visibles et admises par l’ordonnance du 23 novembre 2005 sur les additifs[^14] peuvent être utilisées pour les estampillages de salubrité et pour tous les marquages non officiels.
+<sup>4</sup> Seules des couleurs indélébiles, bien visibles et admises par l’ordonnance du 23 novembre 2005 sur les additifs[^20] peuvent être utilisées pour les estampillages de salubrité et pour tous les marquages non officiels.
 
 # Section 5 Organisation et technique
 
 ###### Art. 9 Temps disponible pour le contrôle des viandes
 
-<sup>1</sup> Dans les abattoirs et les établissements de traitement du gibier où le travail s’effectue à la chaîne, l’établissement doit régler la cadence de telle sorte que, pour chaque carcasse et les parties qui en sont issues, le laps de temps disponible pour le contrôle des viandes soit au minimum de:[^15]
+<sup>1</sup> Dans les abattoirs et les établissements de traitement du gibier où le travail s’effectue à la chaîne, l’établissement doit régler la cadence de telle sorte que, pour chaque carcasse et les parties qui en sont issues, le laps de temps disponible pour le contrôle des viandes soit au minimum de:[^21]
 
-| a. pour les animaux de l’espèce bovine âgés de plus de six semaines: | 4 minutes; |
+| a.[^22] pour les animaux de l’espèce bovine âgés de plus de huit mois: | 4 minutes; |
 |---|---|
-| b. pour les animaux de l’espèce bovine âgés de moins de six semaines: | 2 minutes; |
+| b.[^23] pour les animaux de l’espèce bovine âgés de moins de huit mois: | 2 minutes; |
 | c. pour les animaux des espèces ovine et caprine: | 1 minute; |
 | d. pour les animaux de l’espèce porcine (sans prélèvement d’échantillons pour l’examen de recherche des trichinelles): | 1 minute; |
 | e. pour les animaux de l’espèce équine (sans prélèvement d’échantillons pour l’examen de recherche des trichinelles): | 4 minutes; |
@@ -121,23 +125,35 @@ La salubrité est déclarée:
 | h. pour d’autre gibier (sans prélèvement d’échantillons pour l’examen de recherche des trichinelles): | 2 minutes; |
 | [tab]i.pour la volaille domestique et les lapins domestiques: | 2,5 sec. |
 
-<sup>2</sup> Les laps de temps visés à l’al. 1 sont valables pour le contrôle des carcasses et des parties sans contestations majeures et dans des conditions d’exploitation et d’effectifs favorables.
+<sup>2</sup>
 
-###### Art. 10 Analyse microbiologique des viandes
+Les laps de temps visés à l’al. 1 sont valables pour le contrôle de la carcasse et des parties de l’animal:
 
-<sup>1</sup>
+- a. s’il n’y a pas de contestation majeure;
+- b. s’il n’y a pas de signes laissant supposer un risque pour la santé humaine ou animale ou une atteinte au bien-être de l’animal de son vivant conformément à l’art. 30*a*, al. 1, OAbCV, et
+- c. si des conditions favorables d’exploitation et de personnel sont réunies.[^24]
 
-Une analyse microbiologique doit être ordonnée lorsque des lésions pathologiques ou des souillures de la carcasse ou des parties de celle-ci rendent incertaine la décision quant à la salubrité, notamment:
+###### Art. 10[^25] Analyse microbiologique des viandes
 
-- a. lors de perturbations de l’état général;
-- b. lors de lésions inflammatoires ou de nécroses;
-- c.[^16] lorsque les animaux, exception faite du gibier sauvage, ont été éviscérés plus de 45 minutes après l’étourdissement et la mise à mort ou ne l’ont pas été dans les règles de l’art;
-- d. lorsque la saignée est douteuse;
-- e. en cas de suspicion d’infections spécifiques par des micro-organismes pathogènes pour l’homme, telles que les salmonelles p.ex.
+<sup>1</sup> L’analyse microbiologique des viandes comprend une analyse bactériologique de morceaux de muscles et de parties d’organes ainsi qu’un test biologique de détection des substances inhibitrices.
 
-<sup>2</sup> L’analyse microbiologique n’est pas requise si la carcasse doit être éliminée comme sous-produit animal pour l’un des motifs de contestation prévus à l’annexe 7.
+<sup>2</sup> Une analyse microbiologique des viandes doit être envisagée lorsque des altérations pathologiques de la carcasse ou des parties de l’animal rendent incertaine la décision quant à la salubrité.
 
-<sup>3</sup> Le résultat de l’analyse microbiologique des viandes doit être considéré comme l’un des éléments de l’annexe 7 qui doivent être pris en considération pour décider de l’utilisation de la carcasse. Le résultat favorable de l’analyse microbiologique ne suffit pas à lui seul pour déclarer sans autres une carcasse propre à la consommation.
+<sup>3</sup>
+
+La salubrité est incertaine, notamment:
+
+- a.
+  en cas d’altérations anatomopathologiques qui:
+  - 1. constituent un foyer actif de dissémination bactérienne, comme l’endocardite valvulaire thrombotique,
+  - 2. peuvent être un signe aigu de dissémination bactérienne, comme la pneumonie thromboembolique aiguë, ou
+  - 3. constituent une porte d’entrée avec des signes de dissémination, comme l’ulcère des onglons avec complications;
+- b. en cas de suspicion d’infections par des micro-organismes pathogènes pour l’homme, comme les salmonelles;
+- c. lorsque la saignée est douteuse.
+
+<sup>4</sup> L’analyse microbiologique n’est pas requise si la carcasse doit être éliminée comme sous-produit animal pour l’un des motifs de contestation prévus à l’annexe 7.
+
+<sup>5</sup> Le résultat de l’analyse microbiologique des viandes doit être considéré comme l’un des éléments de l’annexe 7 qui doivent être pris en considération pour décider de l’utilisation de la carcasse. Le résultat favorable de l’analyse microbiologique ne suffit pas à lui seul pour déclarer sans autres une carcasse propre à la consommation.
 
 ###### Art. 11 Formulaires
 
@@ -147,7 +163,7 @@ Les formulaires suivants doivent être utilisés:
 - b. contestation lors du contrôle des animaux avant l’abattage et lors du contrôle des viandes selon le modèle figurant à l’annexe 11;
 - c. rapport d’inspection selon le modèle figurant à l’annexe 12;
 - d. certificat sanitaire délivré à l’issue du contrôle des animaux avant l’abattage, lorsque ce contrôle est effectué dans le troupeau de provenance selon le modèle figurant à l’annexe 13;
-- e.[^17] déclaration attestant l’examen du gibier sauvage selon le modèle figurant à l’annexe 14.
+- e.[^26] déclaration attestant l’examen du gibier sauvage selon le modèle figurant à l’annexe 14.
 
 # Section 6 Dispositions finales
 
@@ -155,11 +171,19 @@ Les formulaires suivants doivent être utilisés:
 
 <sup>1</sup> En dérogation à l’art. 9, al. 1, let. a et b, et aux annexes 5, ch. 1 et 2, et 6, ch. 1 et 2, la limite d’âge des animaux de l’espèce bovine est fixée à 6 mois jusqu’au 31 décembre 2006.
 
-<sup>2</sup> Jusqu’au 31 décembre 2006, on pourra utiliser, à la place de l’estampille de salubrité (annexe 9), l’estampille du contrôle des viandes selon le modèle figurant à l’annexe 5 de l’ordonnance du 3 mars 1995 sur le contrôle des viandes[^18].
+<sup>2</sup> Jusqu’au 31 décembre 2006, on pourra utiliser, à la place de l’estampille de salubrité (annexe 9), l’estampille du contrôle des viandes selon le modèle figurant à l’annexe 5 de l’ordonnance du 3 mars 1995 sur le contrôle des viandes[^27].
+
+###### Art. 12a[^28] Dispositions transitoires de la modification du 8 décembre 2023
+
+Les délais transitoires suivants s’appliquent:
+
+- a. pour les aménagements structurels nécessaires dans les exploitations qui pratiquent des abattages occasionnels selon l’art. 1, al. 2, et l’annexe 2: 5 ans à compter de l’entrée en vigueur de la présente ordonnance;
+- b. pour les adaptations nécessaires des règles d’hygiène dans les exploitations qui pratiquent des abattages occasionnels selon l’art. 3, al. 2, et l’annexe 3*a*: 1 an à compter de l’entrée en vigueur de la présente ordonnance;
+- c. pour les adaptations organisationnelles et opérationnelles nécessaires du contrôle des viandes selon l’art. 6, al. 1, et l’annexe 6: 5 ans à compter de l’entrée en vigueur de la présente ordonnance.
 
 ###### Art. 13 Abrogation du droit en vigueur
 
-L’ordonnance du 3 mars 1995 sur le contrôle des viandes[^19] est abrogée.
+L’ordonnance du 3 mars 1995 sur le contrôle des viandes[^29] est abrogée.
 
 ###### Art. 14 Entrée en vigueur
 
@@ -219,7 +243,7 @@ Les locaux doivent être éclairés, soit par la lumière du jour, soit par de l
 
 Les locaux doivent disposer d’une ventilation adéquate. Au besoin, ils seront équipés d’un système d’évacuation des buées.
 
-### 1.5 Agrégats de réfrigération
+### 1.5 Locaux de réfrigération et de congélation
 
 Les locaux de réfrigération et de surgélation doivent également être équipés:
 
@@ -235,7 +259,7 @@ Les locaux de réfrigération et de surgélation doivent également être équip
 - a.
   de robinets:
   - 1. qui ne peuvent être actionnés ni à la main ni avec le bras,
-  - 2. qui dispensent de l’eau courante froide et chaude ou de l’eau prémélangée à la température appropriée;
+  - 2. qui dispensent de l’eau courante froide et de l’eau courante chaude ou de l’eau déjà tempérée;
 - b. de distributeurs de savon et de désinfectant;
 - c. d’un système hygiénique de séchage des mains; les essuie-mains jetables doivent être placés dans un distributeur; les essuie-mains utilisés doivent être jetés dans un récipient adéquat.
 
@@ -264,15 +288,15 @@ Près des postes de travail doivent se trouver des dispositifs appropriés au ne
 - a. de récipients étanches en matière résistant à la corrosion, faciles à nettoyer, ou
 - b. d’un local spécial pour les grandes quantités ou l’entreposage.
 
-<sup>4</sup> Les récipients et les locaux destinés à recevoir des sous-produits animaux doivent pouvoir être fermés à clé afin d’empêcher les personnes non autorisées d’y accéder. Ces sous-produits doivent être réfrigérés s’ils ne sont pas évacués chaque jour. Leur identification est régie par l’annexe 4, ch. 11, de l’ordonnance du 25 mai 2011 concernant l’élimination des sous-produits animaux[^20] [^21].
+<sup>4</sup> Les récipients et les locaux destinés à recevoir des sous-produits animaux doivent pouvoir être fermés à clé afin d’empêcher les personnes non autorisées d’y accéder. Ils doivent être réfrigérés si les sous-produits animaux ne sont pas évacués chaque jour. L’identification des récipients est régie par l’annexe 4, ch. 11, de l’ordonnance du 25 mai 2011 concernant les sous-produits animaux (OSPA)[^30].
 
-<sup>5</sup> Un emplacement clos se trouvant dans l’enceinte de l’abattoir ou de l’établissement de traitement du gibier sert à entreposer les déchets du métabolisme (fumier, contenu de la panse, de l’estomac, des intestins) lorsque ceux-ci ne sont pas évacués chaque jour. Cet emplacement doit être aménagé de sorte que les carcasses et les abats ne subissent pas d’effets dommageables. Il doit être drainé et protégé contre les oiseaux et les animaux indésirables.
+<sup>5</sup> Un emplacement clos se trouvant dans l’enceinte de l’abattoir ou de l’établissement de traitement du gibier sert à entreposer les déchets du métabolisme (urine, contenu de la panse, de l’estomac et des intestins) et le fumier lorsque ceux-ci ne sont pas évacués chaque jour. Cet emplacement doit être aménagé de sorte que les carcasses et les abats ne subissent pas d’effets dommageables. Il doit être muni d’une bouche d’évacuation au sol et protégé contre les oiseaux et les nuisibles.
 
 ### 1.10 Eaux résiduaires
 
 <sup>1</sup> Pour séparer les matières solides des eaux résiduaires, les abattoirs et établissements de traitement du gibier doivent disposer soit d’un équipement permettant une pré-épuration des eaux résiduaires (système de flottation ou de filtrage) soit de bouches d’évacuation des eaux au sol munies de grilles dont les ouvertures ne dépassent pas 1 cm<sup>2</sup>.
 
-<sup>2</sup> Les matières solides doivent être éliminées conformément à l’ordonnance du 25 mai 2011 concernant l’élimination des sous-produits animaux[^22].
+<sup>2</sup> Les matières solides doivent être éliminées conformément à l’OSPA.
 
 ## 2 Exigences générales applicables aux grands établissements
 
@@ -280,7 +304,7 @@ Près des postes de travail doivent se trouver des dispositifs appropriés au ne
 
 <sup>1</sup> Par des aménagements, tels que des murs, des clôtures ou des portails, l’établissement doit pouvoir empêcher que des personnes non autorisées n’aient accès à l’enceinte de l’abattoir.
 
-<sup>2</sup> Deux installations de nettoyage et de désinfection devront se trouver dans l’enceinte ou dans un lieu à proximité facilement accessible:
+<sup>2</sup> Deux installations de nettoyage et de désinfection doivent se trouver dans l’enceinte ou dans un lieu à proximité facilement accessible:
 
 - a. l’une, pour les véhicules destinés au transport d’animaux;
 - b. l’autre, pour les véhicules destinés au transport de viandes.
@@ -292,12 +316,13 @@ Près des postes de travail doivent se trouver des dispositifs appropriés au ne
 
 ### 2.2 Infrastructure de base
 
-<sup>1</sup> Dans un grand établissement, des locaux distincts sont exigés pour:
+<sup>1</sup> Dans un grand établissement, des locaux séparés sont exigés pour:
 
 - a. l’hébergement des animaux (local d’attente et local de stabulation);
-- b. l’abattage, avec deux locaux séparés pour
+- b.
+  l’abattage, avec des zones séparées pour:
   - 1. l’étourdissement et la saignée,
-  - 2. l’éviscération et la poursuite de l’habillage;
+  - 2. l’éviscération et les autres opérations d’abattage;
 - c. le traitement des abats;
 - d. le conditionnement et l’emballage des abats pour autant que ces opérations soient prévues;
 - e. l’entreposage des viandes (local de réfrigération et de surgélation);
@@ -342,9 +367,12 @@ Près des postes de travail doivent se trouver des dispositifs appropriés au ne
 
 <sup>2</sup> Les locaux mentionnés à l’al. 1, let. b, c et d, peuvent être situés à l’extérieur de l’abattoir ou de l’établissement de traitement du gibier.
 
-<sup>3</sup> La surface au sol du local d’abattage doit être de 25 m<sup>2</sup> au moins lors de toute nouvelle construction. La distance entre les murs doit être de 3,5 m au moins. Cette règle n’est pas applicable aux locaux servant exclusivement à l’abattage de volailles et de lapins ou au traitement du gibier sauvage ou d’élevage mis à mort.
+<sup>3</sup> La surface au sol du local d’abattage doit être de 25 m<sup>2</sup> au moins pour toute nouvelle construction. La distance entre les murs doit être de 3,5 m au moins. Ces règles ne sont pas applicables:
 
-## 4 Exigences particulières applicables aux abattoirs de bétail de boucherie et de gibier d’élevage[^23]
+- a. aux locaux servant exclusivement à l’abattage de volaille domestique et de lapins domestiques ou au traitement du gibier sauvage ou d’élevage tiré à la chasse ou au pré;
+- b. aux abattoirs mobiles.
+
+## 4 Exigences particulières applicables aux abattoirs de bétail de boucherie et de gibier d’élevage
 
 ### 4.1 Grands établissements
 
@@ -356,7 +384,7 @@ Les rampes, les locaux d’attente, les locaux de stabulation et les couloirs d�
 - b. de murs lisses dont le revêtement est résistant, imperméable, facile à nettoyer et à désinfecter;
 - c. de sols rainurés pour les déchets du métabolisme dans les locaux de stabulation;
 - d. d’installations facilitant le contrôle des animaux avant l’abattage et l’identification des animaux et/ou des groupes d’animaux;
-- e. d’une évacuation séparée des eaux résiduaires qui ne mette pas en danger la sécurité des denrées alimentaires.
+- e. d’une évacuation séparée des eaux résiduaires afin que celles-ci ne compromettent pas la sécurité des denrées alimentaires.
 
 #### 4.1.2 Locaux supplémentaires
 
@@ -416,14 +444,14 @@ Les installations suivantes sont requises:
 
 ## 5 Exigences particulières applicables aux abattoirs de volaille domestique et d’oiseaux coureurs
 
-<sup>1</sup> Dans les grands abattoirs de volaille, les activités suivantes doivent être effectuées dans un local qui leur est destiné:
+<sup>1</sup> Pour l’abattage de volaille domestique ou d’oiseaux coureurs dans les grands établissements, les activités suivantes doivent être effectuées dans un local qui leur est destiné:
 
 - a. sortir les animaux de leurs contenants de transport, effectuer le contrôle avant l’abattage et les préparer à l’étourdissement;
 - b. les étourdir, les saigner et les déplumer ou les dépouiller;
-- c. les éviscérer et poursuivre l’habillage, y compris l’ajout de condiments aux carcasses entières de volaille;
+- c. l’éviscération et les autres opérations d’abattage, y compris l’ajout de condiments aux carcasses entières;
 - d. expédier les viandes.
 
-<sup>2</sup> Dans les grands abattoirs, les personnes s’occupant de la volaille vivante ou de la plumaison doivent avoir un vestiaire et des toilettes distincts de ceux des autres employés.
+<sup>2</sup> Dans les grands abattoirs, les personnes s’occupant de la volaille domestique vivante ou d’oiseaux coureurs vivants ou de la plumaison doivent avoir un vestiaire et des toilettes séparés de ceux des autres employés.
 
 <sup>3</sup> Les personnes s’occupant de la volaille vivante ou de la plumaison doivent avoir un vestiaire et des toilettes distincts de ceux des autres employés. Les carcasses doivent être conduites par des ouvertures réduites permettant leur passage d’un local à l’autre et leur arrivée dans le local d’abattage. Les autres passages entre ces locaux doivent être dotés de portes à fermeture automatique.
 
@@ -439,7 +467,56 @@ Les installations suivantes sont requises:
 
 Annexe 2
 
-(art. 2)
+(art. 1, al. 2, et 12*a*, let. b)
+
+# Exigences applicables aux locaux des exploitations qui pratiquent des abattages occasionnels
+
+## 1 Équipement des locaux
+
+Les locaux et les installations doivent être faciles à nettoyer et à désinfecter. Les bouches d’évacuation doivent permettre d’éviter les odeurs.
+
+## 2 Eau
+
+L’approvisionnement en eau potable froide et en eau potable chaude doit être garanti dans tous les locaux où s’effectue le traitement des carcasses et des abats.
+
+## 3 Éclairage
+
+Les locaux doivent être éclairés, soit par la lumière du jour, soit par de la lumière artificielle.
+
+## 4 Ventilation
+
+Les locaux doivent être bien ventilés.
+
+## 5 Installations de réfrigération et de congélation
+
+Des installations de réfrigération et, le cas échéant, de congélation doivent être disponibles; elles doivent avoir une capacité suffisante et être équipées d’un système de contrôle de la température.
+
+## 6 Dispositif de nettoyage des mains
+
+- 6.1 Un dispositif de nettoyage des mains doit être installé à proximité de chaque poste de travail.
+- 6.2 Ce dispositif doit être pourvu:
+- 6.2.1 de robinetteries qui dispensent de l’eau courante froide et de l’eau courante chaude ou de l’eau déjà tempérée;
+- 6.2.2 de distributeurs de savon et de désinfectant;
+- 6.2.3 d’un système hygiénique de séchage des mains; les essuie-mains jetables doivent être placés dans un distributeur.
+
+## 7 Nettoyage et désinfection des outils
+
+Des dispositifs adaptés au nettoyage des outils qui sont entrés en contact avec les carcasses et les abats, et, pour la désinfection, de l’eau à une température d’au moins 82° C ou un autre système ayant un effet équivalent doivent se trouver près des postes de travail.
+
+## 8 Installations et outils
+
+- 8.1 Les installations et les outils doivent être pourvus de surfaces lisses, faciles à nettoyer et à désinfecter là où ils entrent en contact avec les carcasses et les abats.
+- 8.2 Les installations et les outils doivent être utilisés de façon à ce que les carcasses et les abats n’entrent en contact ni avec le sol, ni avec les murs, ni avec les portes ou les éléments de construction.
+
+## 9 Élimination des sous-produits animaux
+
+- 9.1 Les récipients utilisés pour collecter les sous-produits animaux doivent être hermétiques, refermables, dans une matière résistant à la corrosion et faciles à nettoyer. Les récipients doivent être identifiés conformément à l’annexe 4, ch. 11, OSPA[^31].
+- 9.2 Les sous-produits animaux doivent être éliminés dans un centre de collecte rapidement après l’abattage.
+
+## 10 Eaux résiduaires
+
+- 10.1 Pour séparer les matières solides des eaux résiduaires, le sol doit être équipé de bouches d’évacuation munies de grilles dont les ouvertures ne dépassent pas 1 cm<sup>2</sup>.
+- 10.2 Les matières solides doivent être éliminées conformément à l’OSPA.
 
 Annexe 3
 
@@ -502,7 +579,7 @@ Annexe 3
 
 Lors de l’abattage, il faut enlever de la carcasse les parties qui:
 
-- a. ne sont pas admises comme denrées alimentaires;
+- a. ne sont pas admises comme denrée alimentaire;
 - b. sont à présenter séparément au contrôle des viandes;
 
 ### 2.3 Règles d’hygiène
@@ -511,14 +588,14 @@ Lors de l’abattage, il faut enlever de la carcasse les parties qui:
 
 <sup>2</sup> Les carcasses, à l’exception de celles de porcs, doivent être dépouillées. Si les porcs ne sont pas dépouillés, ils doivent être épilés. Le vétérinaire officiel peut permettre des dérogations dans des cas particuliers pour des spécialités gastronomiques.
 
-<sup>3</sup> Lors du dépouillement, la viande ne doit entrer en contact
+<sup>3</sup> Lors du dépouillement, la viande ne doit entrer en contact:
 
 - a. ni avec la partie externe de la peau;
 - b. ni avec les mains et les appareils qui ont traité la partie externe de la peau.
 
 <sup>4</sup> Lors du dépouillement, les mamelles en lactation ne doivent pas être incisées; la carcasse ne doit pas être souillée par du lait ou du colostrum.
 
-<sup>5</sup> Des mesures doivent être prises pour éviter le déversement du tractus digestif pendant l’éviscération et pour assurer que l’éviscération soit terminée aussi vite que possible après l’étourdissement.
+<sup>5</sup> Des mesures doivent être prises pour éviter le déversement du tractus digestif pendant l’éviscération et pour assurer que l’éviscération soit terminée aussi vite que possible, au maximum dans les 90 minutes après l’étourdissement et la saignée.
 
 <sup>6</sup> S’ils sont destinés à une transformation ultérieure en tant que denrées alimentaires:
 
@@ -566,23 +643,23 @@ Lors de l’abattage, il faut enlever de la carcasse les parties qui:
 
 <sup>2</sup> La réfrigération doit commencer dans un délai raisonnable suivant la mise à mort et atteindre dans toute la viande une température ne dépassant pas 7 °C, 4 °C dans le cas des lièvres et du gibier à plumes. Tout amoncellement est interdit pendant le transport vers l’établissement de traitement. Si les conditions climatiques le permettent, la réfrigération active n’est pas nécessaire.
 
-<sup>3</sup> Lorsqu’un examen de recherche des trichinelles est prescrit, la tête (à l’exception des défenses) et le diaphragme doivent accompagner le corps et être présentés au vétérinaire officiel.
+<sup>3</sup> Lorsqu’un examen de recherche des trichinelles est prescrit, la tête (à l’exception des défenses) et le diaphragme doivent accompagner la carcasse et être présentés au vétérinaire officiel.
 
 #### 3.2.2 Contrôle du gibier sauvage
 
-<sup>1</sup> Le corps et les viscères éventuellement retirés doivent être examinés dès que possible après la mise à mort. L’attention doit porter sur les caractéristiques anormales observées avant la mise à mort, trouvées lors de l’examen ou faisant suspecter une contamination de l’environnement.
+<sup>1</sup> La carcasse et les viscères éventuellement retirés doivent être examinés dès que possible après la mise à mort. L’attention doit porter sur les caractéristiques anormales observées avant la mise à mort, trouvées lors de l’examen ou faisant suspecter une contamination de l’environnement.
 
 <sup>2</sup> Un certificat (annexe 14) doit être délivré à l’issue de l’examen.
 
 <sup>3</sup> Le gibier sauvage doit être transporté à l’établissement de traitement du gibier comme suit:
 
-- a. Si aucune caractéristique anormale n’a été constatée lors de l’examen visé à l’al. 1, la tête et les viscères ne doivent pas accompagner le corps, sauf si cela est prescrit pour l’examen de recherche des trichinelles.
+- a. Si aucune caractéristique anormale n’a été constatée lors de l’examen visé à l’al. 1, la tête et les viscères ne doivent pas accompagner la carcasse, sauf si cela est prescrit pour l’examen de recherche des trichinelles.
 - b. Si l’examen visé à l’al. 1 révèle des caractéristiques anormales, la tête, à l’exception des défenses, et les viscères, à l’exception de l’estomac et des intestins, doivent accompagner le corps.
 - c. Si l’examen visé à l’al. 1 n’a pas pu être effectué, la tête à l’exception des défenses, des bois ou des cornes, ainsi que les viscères, à l’exception de l’estomac et des intestins, doivent accompagner le corps.
 
 ### 3.3 Poissons
 
-<sup>1</sup> Les surfaces, l’équipement et le matériel avec lesquels les poissons entrent en contact doivent être faits d’un matériau approprié résistant à la corrosion, lisse et facile à nettoyer. Leur revêtement doit être solide et non toxique.
+<sup>1</sup> Les surfaces, l’équipement et le matériel avec lesquels les poissons entrent en contact doivent être faits dans une matière appropriée, résistant à la corrosion, lisse et facile à nettoyer.
 
 <sup>2</sup> Dès que possible après leur sortie de l’eau, les poissons doivent être placés à l’abri de toute contamination et être protégés contre les effets du soleil ou de toute autre source de chaleur. Lorsqu’ils sont lavés, l’eau doit être propre.
 
@@ -592,7 +669,7 @@ Lors de l’abattage, il faut enlever de la carcasse les parties qui:
 
 <sup>5</sup> Les poissons doivent être étêtés et/ou éviscérés dès que possible après la capture et de manière hygiénique. Après quoi, ils doivent être lavés immédiatement et abondamment à l’eau propre. Dans ce cas, les viscères et les parties pouvant constituer un danger pour la santé de l’être humain doivent être retirés au plus vite et être conservés à l’écart des produits destinés à la consommation humaine.
 
-<sup>6</sup> Quiconque remet des poissons doit les examiner ou les faire examiner visuellement quant à la présence de parasites. Les poissons atteints d’un parasitisme sous-cutané ou musculaire marqué ou de parasites transmissibles à l’homme ne peuvent être remis pour être utilisés comme denrées alimentaires.
+<sup>6</sup> Quiconque remet des poissons doit les examiner ou les faire examiner visuellement quant à la présence de parasites. Les poissons atteints d’un parasitisme sous-cutané ou musculaire marqué ou de parasites transmissibles à l’homme ne peuvent être remis pour être utilisés comme denrée alimentaire.
 
 ### 3.4 Autres animaux
 
@@ -600,11 +677,31 @@ Lors de l’abattage, il faut enlever de la carcasse les parties qui:
 
 <sup>2</sup> Après la mise à mort, l’hépatopancréas des escargots doit être enlevé et ne doit pas être remis en tant que denrée alimentaire.
 
-<sup>3</sup> Immédiatement après leur préparation, les cuisses de grenouille doivent être abondamment lavées à l’eau potable courante puis réfrigérées sans délai à une température approchant celle de la glace fondante, congelées ou transformées.
+<sup>3</sup> Immédiatement après leur préparation, les cuisses de grenouille doivent être abondamment lavées à l’eau potable courante, puis réfrigérées sans délai à la température de la glace fondante (0 à 2° C) et maintenues à cette température, congelées ou transformées.
 
 <sup>4</sup> Les crustacés, les mollusques, les échinodermes et les tuniciers vivants remis directement au consommateur doivent être maintenus à une température qui n’affecte pas les caractéristiques de viabilité et de sécurité des aliments.
 
 <sup>5</sup> Pour le reste, les crustacés, mollusques, échinodermes et tuniciers sont soumis aux réglementations du ch. 3.3.
+
+Annexe 3a
+
+(art. 3, al. 2, et 12*a*, let. a)
+
+# Règles d’hygiène à respecter dans les locaux des exploitations qui pratiquent des abattages occasionnels
+
+- 1 Les personnes occupées aux opérations d’abattage ou qui sont en présence de carcasses et d’abats non emballés doivent veiller à l’hygiène et à la propreté. Elles doivent porter des vêtements de travail et de protection adaptés, clairs et propres.
+- 2 Elles doivent se laver les mains:
+- 2.1 au début et à chaque reprise du travail;
+- 2.2 chaque fois qu’elles ont les mains souillées;
+- 2.3 après avoir touché des animaux malades, les carcasses ou les parties de ces animaux.
+- 3 Il est interdit de manger, de boire et de fumer dans les secteurs réservés au travail.
+- 4 Les carcasses ne doivent pas entrer en contact avec les sols ni avec les murs.
+- 5 Les outils doivent être conservés dans un endroit propre.
+- 6 Les locaux et les outils doivent être nettoyés et, le cas échéant, désinfectés après l’abattage voire pendant l’abattage en cas de besoin.
+- 7 Lors du dépouillement des lapins domestiques, il faut veiller à ce que le pelage et la peau détachés n’entrent pas en contact avec la carcasse dépouillée.
+- 8 Lors de l’éviscération, il faut veiller à ce que le contenu du tractus digestif ne contamine pas la carcasse. Les souillures visibles doivent être retirées à l’aide d’un couteau et les poils ou plumes détachés à l’aide d’un papier sec.
+- 9 Lors du processus de réfrigération, les carcasses ne doivent pas se toucher et une ventilation adéquate doit être assurée pour éviter la formation de condensation sur la viande.
+- 10 Les carcasses doivent être transportées dans des récipients propres, faciles à nettoyer et à désinfecter et protégés contre les salissures.
 
 Annexe 4
 
@@ -614,7 +711,7 @@ Annexe 4
 
 ## 1 Exécution
 
-<sup>1</sup> Lors du contrôle des animaux avant l’abattage, il faut vérifier:
+<sup>1</sup> Lors du contrôle des animaux avant l’abattage, il faut vétifier:
 
 - a. si le document d’accompagnement ou la déclaration sanitaire a été remis et s’il concorde avec l’identification de l’animal;
 - b. si le document d’accompagnement ou la déclaration sanitaire laisse suspecter des caractéristiques contestables chez l’animal;
@@ -633,7 +730,7 @@ Annexe 4
 
 ## 2 Mesures résultant du contrôle des animaux avant l’abattage
 
-<sup>1</sup> Suivant le résultat du contrôle des animaux avant l’abattage, le vétérinaire officiel peut ordonner qu’un animal:
+<sup>1</sup> Suivant le résultat du contrôle des animaux avant l’abattage, on ordonne qu’un animal:
 
 - a. soit signalé en vue d’un examen plus approfondi lors du contrôle des viandes;
 - b. soit préventivement isolé;
@@ -641,10 +738,10 @@ Annexe 4
 - d. soit immédiatement abattu;
 - e. ne soit abattu qu’après un temps de repos indiqué;
 - f. ne soit provisoirement pas abattu pour raison d’épizootie ou de suspicion d’épizootie;
-- g. soit tué et que le cadavre soit éliminé comme un sous-produit animal, ou
+- g. soit tué et que la carcasse soit éliminée comme un sous-produit animal, ou
 - h. soit nettoyé avant l’abattage.
 
-<sup>2</sup> Les chevaux peuvent être abattus même en l’absence d’une déclaration sanitaire. Cette dernière doit toutefois être présentée après coup au vétérinaire officiel. Dans le cas contraire, la carcasse et les abats doivent être déclarés impropres à la consommation. Ces exigences s’appliquent également en cas d’abattage des chevaux en dehors de l’abattoir.
+<sup>2</sup> Les animaux de l’espèce équine peuvent être abattus même en l’absence d’une déclaration sanitaire. Cette dernière doit toutefois être présentée après coup aux organes d’exécution officiels. Dans le cas contraire, la carcasse et les abats doivent être déclarés impropres à la consommation.
 
 Annexe 5
 
@@ -706,7 +803,7 @@ Annexe 5
 ## 3 Animaux des espèces ovine et caprine, gibier d’élevage, autre bétail de boucherie (non cités aux ch. 1, 2, 4 et 5)
 
 - **3.1** **La carcasse doit être présentée comme suit:**
-- 3.1.1 la carcasse: sans la tête ou avec la tête lorsque les animaux sont âgés de moins de 12 mois (si la tête reste à la carcasse: sans les yeux, les paupières, les conduits auditifs externes), dépouillée, éviscérée, avec ou sans les reins dégagés de leur capsule et de leur enveloppe graisseuse, les membres sectionnés au-dessus du canon (*os metacarpale*et *os metatars**a**le*), avec ou sans la queue; non fendue ou en demi-carcasses;
+- 3.1.1 la carcasse: sans la tête ou avec la tête lorsque les animaux sont âgés de moins de 12 mois (si la tête reste à la carcasse: sans les yeux, les paupières, les conduits auditifs externes), dépouillée, éviscérée, avec ou sans les reins dégagés de leur capsule et de leur enveloppe graisseuse, les membres sectionnés au-dessus du canon (*os metacarpale*et *os metatarsale*), avec ou sans la queue; non fendue ou en demi-carcasses;
 - 3.1.2 la tête: si elle est séparée de la carcasse, dépouillée ou non; avec les yeux si les animaux sont âgés de plus de 12 mois;
 - 3.1.3 le cas échéant la queue;
 - 3.1.4 la trachée et l’œsophage, le poumon non soufflé, le cœur non ouvert et le diaphragme;
@@ -731,7 +828,7 @@ Annexe 5
 ## 4 Animaux de l’espèce porcine
 
 - **4.1** **La carcasse doit être présentée comme suit:**
-- 4.1.1 la carcasse: avec ou sans la tête, éviscérée, avec ou sans les reins dégagés de leur capsule et de leur enveloppe graisseuse, épilée ou sans la couenne, sans les onglons, avec la queue; en demi-carcasses, quartiers ou en six morceaux; les truies: sans les mamelles; les truies et les verrats adultes: les membres sectionnés au-dessus du canon (*os metacarpale*et *os met**a**tar**sale*);
+- 4.1.1 la carcasse: avec ou sans la tête, éviscérée, avec ou sans les reins dégagés de leur capsule et de leur enveloppe graisseuse, épilée ou sans la couenne, sans les onglons, avec la queue; en demi-carcasses, quartiers ou en six morceaux; les truies: sans les mamelles; les truies et les verrats adultes: les membres sectionnés au-dessus du canon (*os metacarpale*et *os metatar**sale*);
 - 4.1.2 la tête: séparée ou non de la carcasse, sans les yeux, les paupières, les conduits auditifs externes;
 - 4.1.3 la trachée et l’œsophage, le poumon, le péricarde non ouvert et le diaphragme;
 - 4.1.4 le foie;
@@ -798,170 +895,241 @@ Annexe 5
 
 Annexe 6
 
-(art. 6, al. 1, et 12, al. 1)
+(art. 6, al. 1, 12, al. 1, et 12*a*, let. c)
 
-# Instructions pour le contrôle des viandes
+# Instructions pour le contrôle des viandes et le contrôle des viandes élargi
 
-|  | Parties anatomiques |  | à effectuer |
-|---|---|---|---|
-| 1 | Animaux de l’espèce bovine âgés de plus de huit mois |  |  |
-| 1.1 | tête, museau |  | examen visuel |
-|  | gorge (muqueuse de la bouche et de l’arrière-bouche) |  | examen visuel |
-|  | ganglions lymphatiques sous-maxillaires, rétropharyngiens et parotidiens *(Lnn. retropharynge**a**les, mandibulares et parotidei)* |  | examen visuel, incision |
-|  | masséters externes *(M. masseter)* |  | examen visuel, deux larges incisions parallèles à la mandibule |
-|  | masséters internes*(M. pterygoideus lat. et med.)* |  | examen visuel, une large incision |
-|  | langue |  | dégagement, examen visuel, palpation |
-|  | anneau lymphatique pharyngien, amygdales |  | examen visuel, ablation Si la tête des animaux d’un poids mort égal ou inférieur à 150 kg n’est pas dépouillée, mais est destinée à l’échaudage et à l’épilage, elle doit faire l’objet d’un examen visuel attentif. Des examens plus approfondis ne sont pas nécessaires si l’examen de la carcasse et des autres parties n’a révélé aucune altération pathologique ni présence de cysticerques. |
-| 1.2 | poumons |  | examen visuel, palpation, si les poumons sont destinés à être utilisés comme denrées alimentaires: la trachée et les principales ramifications bronchiques doivent être ouvertes longitudinalement et les poumons incisés en leur tiers terminal perpendiculairement à leur grand axe |
-|  | ganglions bronchiques*(Lnn. bifurcationis, Lnn. eparteri**a**les)* |  | examen visuel, incision |
-|  | ganglions médiastinaux*(Lnn. mediastinales)* |  | examen visuel, incision |
-|  | trachée |  | examen visuel, si les poumons sont destinés à être utilisés comme denrées alimentaires: ouverture longitudinale |
-|  | œsophage |  | examen visuel |
-| 1.3 | péricarde |  | ouverture, examen visuel |
-|  | cœur et sang |  | examen visuel, larges incisions longitudinales du cœur, ouverture des deux ventricules |
-| 1.4 | diaphragme |  | examen visuel |
-| 1.5 | foie |  | examen visuel, palpation, incision de la surface gastrique du foie *(Facies visceralis)*et de la base du lobe de Spigel *(Processus caud**a**tus)*, vider les canaux biliaires visibles; pour les animaux d’un poids mort égal ou inférieur à 150 kg, les incisions du foie ne sont pas nécessaires. |
-|  | ganglions rétrohépatiques*(Lnn. portales)* |  | examen visuel, incision |
-| 1.6 | estomac et intestin |  | examen visuel |
-|  | mésentère ganglions lymphatiques stomacaux et mésentériques *(Lnn. gastrici, Lnn. mesenterici craniales et ca**u**dales)* |  | examen visuel examen visuel, palpation et si nécessaire incision |
-| 1.7 | rate |  | examen visuel |
-| 1.8 | reins |  | examen visuel |
-| 1.9 | plèvre |  | examen visuel |
-|  | péritoine |  | examen visuel |
-| 1.10 | organes génitaux (excepté le pénis, s’il a déjà été évacué) |  | examen visuel |
-| 1.11 | mamelle et sécrétions |  |  |
-|  | chez la vache: |  | si la mamelle est destinée à être utilisée comme denrée alimentaire: examen visuel, chaque moitié de la mamelle est ouverte par une longue et profonde incision jusqu’aux sinus lactifères |
-|  | ganglions mammaires*(Lnn. supramammarii)*chez la vache: |  | si la mamelle est destinée à être utilisée comme denrée alimentaire: examen visuel, incision |
-| 1.12 | tissu musculaire, adipeux et conjonctif |  | examen visuel |
-| 1.13 | os, articulations, gaines tendineuses |  | examen visuel |
-|  | surface de fente de la colonne vertébrale |  | examen visuel |
-| 1.14 | surface de fente de la colonne vertébrale |  | examen visuel |
-| 1.15 | pieds |  | si les pieds sont destinés à être utilisés comme denrées alimentaires: examen visuel |
-| 2 | Animaux de l’espèce bovine âgés de moins de huit mois |  |  |
-| 2.1 | tête |  | examen visuel |
-|  | gorge (muqueuse de la bouche et de l’arrière-bouche) |  | examen visuel |
-|  | ganglions lymphatiques rétropharyngiens *(Lnn. retropharyngeales)* |  | examen visuel, incision |
-|  | langue |  | examen visuel, palpation |
-|  | anneau lymphatique pharyngien, amygdales |  | examen visuel, ablation Si la tête n’est pas dépouillée, mais est destinée à l’échaudage et à l’épilage, elle doit faire l’objet d’un examen visuel attentif. Des examens plus approfondis ne sont pas nécessaires si l’examen de la carcasse et des autres parties n’a révélé aucune altération pathologique. |
-| 2.2 | poumons |  | examen visuel, palpation si les poumons sont destinés à être utilisés comme denrées alimentaires: la trachée et les principales ramifications bronchiques doivent être ouvertes longitudinalement et les poumons incisés en leur tiers terminal perpendiculairement à leur grand axe |
-|  | ganglions bronchiques *(Lnn. bifurcationis, Lnn. eparteri**a**les)* |  | examen visuel, incision |
-|  | ganglions médiastinaux*(Lnn. mediastinales)* |  | examen visuel, incision |
-|  | trachée |  | examen visuel si les poumons sont destinés à être utilisés comme denrées alimentaires: ouverture longitudinale |
-|  | œsophage |  | examen visuel |
-| 2.3 | péricarde |  | ouverture, examen visuel |
-|  | cœur et sang |  | examen visuel, incisions longitudinales du cœur, ouverture des deux ventricules |
-| 2.4 | diaphragme |  | examen visuel |
-| 2.5 | foie |  | examen visuel, palpation, incision si nécessaire |
-|  | ganglions rétrohépatiques *(Lnn. portales)* |  | examen visuel, incision |
-| 2.6 | estomac et intestin |  | examen visuel |
-|  | mésentère |  | examen visuel |
-|  | ganglions lymphatiques stomacaux et mésentériques *(Lnn. gastrici, Lnn. mesenterici craniales et ca**u**dales)* |  | examen visuel, palpation et si nécessaire incision |
-| 2.7 | rate |  | examen visuel, palpation si nécessaire |
-| 2.8 | reins |  | examen visuel, si nécessaire incision des reins et de leurs ganglions lymphatiques*(Lnn. renales)* |
-| 2.9 | plèvre |  | examen visuel |
-|  | péritoine |  | examen visuel |
-| 2.10 | région ombilicale |  | examen visuel, palpation, incision en cas de doute |
-| 2.11 | tissu musculaire, adipeux et conjonctif |  | examen visuel |
-| 2.12 | os, articulations, gaines tendineuses |  | examen visuel |
-| 2.13 | articulations du tarse |  | examen visuel, incision en cas de suspicion |
-| 2.14 | surface de fente de la colonne vertébrale |  | examen visuel |
-| 2.15 | pieds |  | si les pieds sont destinés à être utilisés comme denrées alimentaires: examen visuel |
-| 3 | Animaux des espèces ovine et caprine, gibier d’élevage, autre bétail de boucherie (non cités aux ch. 1, 2, 4 et 5) |  |  |
-| 3.1 | tête |  | examen visuel (sauf si la tête – y compris la langue et le cerveau – est exclue de l’utilisation comme denrée alimentaire) |
-| 3.2 | poumons |  | examen visuel, palpation, incision |
-|  | ganglions bronchiques*(Lnn. bifurcationis, Lnn. eparteri**a**les)* |  | examen visuel |
-|  | trachée |  | examen visuel |
-|  | œsophage |  | examen visuel |
-| 3.3 | péricarde |  | examen visuel, incision en cas de doute |
-|  | cœur et sang |  | examen visuel, incision du cœur en cas de doute |
-| 3.4 | diaphragme |  | examen visuel |
-| 3.5 | foie |  | examen visuel, palpation, incision de la surface gastrique du foie *(L**o**bus principalis)*pour examiner les canaux biliaires |
-|  | ganglions rétrohépatiques*(Lnn. portales)* |  | examen visuel, palpation |
-| 3.6 | estomac et intestin |  | examen visuel |
-|  | mésentère ganglions lymphatiques stomacaux et mésentériques*(Lnn. gastrici, Lnn. mesenterici craniales et caudales)* |  | examen visuel |
-| 3.7 | rate |  | examen visuel |
-| 3.8 | reins |  | examen visuel |
-| 3.9 | plèvre |  | examen visuel |
-|  | péritoine |  | examen visuel |
-| 3.10 | organes génitaux (excepté le pénis, s’il a déjà été évacué) |  | examen visuel |
-| 3.11 | mamelle et ganglions lymphatiques de celle-ci chez les femelles adultes |  | si la mamelle est destinée à être utilisée comme denrée alimentaire: examen visuel |
-| 3.12 | région ombilicale chez les jeunes animaux |  | examen visuel, palpation |
-| 3.13 | tissu musculaire, adipeux et conjonctif |  | examen visuel |
-| 3.14 | os, articulations, gaines tendineuses |  | examen visuel |
-|  | surface de fente de la colonne vertébrale |  | examen visuel |
-| 4 | Animaux de l’espèce porcine |  |  |
-| 4.1 | tête |  | examen visuel |
-|  | gorge |  | examen visuel |
-|  | ganglions lymphatiques sous-maxillaires *(Lnn. mandibulares)* |  | incision, examen visuel |
-| 4.2 | poumons |  | examen visuel, palpation, si les poumons sont destinés à être utilisés comme denrées alimentaires: la trachée et les principales ramifications bronchiques doivent être ouvertes longitudinalement et les poumons incisés en leur tiers terminal perpendiculairement à leur grand axe |
-|  | ganglions bronchiques *(Lnn. bifurcationis et eparteriales)* |  | examen visuel, palpation |
-|  | ganglions médiastinaux*(Lnn. mediastinales)* |  | examen visuel, palpation |
-|  | trachée |  | examen visuel |
-|  | œsophage |  | examen visuel |
-| 4.3 | péricarde |  | ouverture, examen visuel |
-|  | cœur et sang |  | examen visuel, incisions longitudinales du cœur, ouverture des deux ventricules |
-| 4.4 | diaphragme |  | examen visuel |
-| 4.5 | foie |  | examen visuel, palpation |
-|  | ganglions rétrohépatiques et pancréatiques*(Lnn. portales)* |  | examen visuel, palpation |
-| 4.6 | estomac et intestin |  | examen visuel |
-|  | mésentère |  | examen visuel |
-|  | ganglions lymphatiques stomacaux et mésentériques *(Lnn. gastrici, Lnn. mesenterici craniales et ca**u**dales)* |  | examen visuel, palpation |
-| 4.7 | rate |  | examen visuel |
-| 4.8 | reins |  | examen visuel |
-| 4.9 | plèvre |  | examen visuel |
-|  | péritoine |  | examen visuel |
-| 4.10 | organes génitaux (excepté le pénis, s’il a déjà été évacué) |  | examen visuel |
-| 4.11 | mamelle et ganglions lymphatiques de celle-ci*(Lnn. supramammarii)* |  | examen visuel; chez la truie, si les mamelles sont destinées à être utilisées comme denrées alimentaires: examen visuel et incision des ganglions lymphatiques |
-| 4.12 | région ombilicale chez les porcelets |  | examen visuel, palpation |
-| 4.13 | tissu musculaire, adipeux et conjonctif |  | examen visuel |
-| 4.14 | musculature |  | prélèvement d’échantillons pour l’examen de recherche des trichinelles |
-| 4.15 | os, articulations, gaines tendineuses |  | examen visuel |
-|  | surface de fente de la colonne vertébrale |  | examen visuel |
-| 4.16 | couenne |  | examen visuel |
-| 5 | Animaux de l’espèce équine |  |  |
-| 5.1 | tête |  | examen visuel |
-|  | gorge (muqueuse de la bouche et de l’arrière-bouche) le cas échéant: larynx |  | examen visuel |
-|  | muqueuse des cavités nasales, des sinus et de leurs ramifications |  | év. examen visuel après avoir ôté la cloison nasale |
-|  | langue |  | dégagement, examen visuel, palpation |
-|  | ganglions lymphatiques sous-maxillaires, rétropharyngiens et parotidiens *(Lnn. mandibulares, retropharyngeales et parotidei)* |  | examen visuel, palpation |
-|  | amygdales |  | ablation |
-| 5.2 | poumons |  | examen visuel, palpation, si les poumons sont destinés à être utilisés comme denrées alimentaires: la trachée et les principales ramifications bronchiques doivent être ouvertes longitudinalement et les poumons incisés en leur tiers terminal perpendiculairement à leur grand axe |
-|  | ganglions bronchiques *(Lnn. bifurcationis, Lnn. bronchiales)* |  | examen visuel, palpation |
-|  | trachée |  | examen visuel |
-|  | œsophage |  | examen visuel |
-| 5.3 | péricarde |  | ouverture, examen visuel |
-|  | cœur et sang |  | examen visuel, incisions longitudinales du cœur, ouverture des deux ventricules |
-| 5.4 | diaphragme |  | examen visuel |
-| 5.5 | foie |  | examen visuel, palpation |
-|  | ganglions rétrohépatiques et pancréatiques *(Lnn. portales)* |  | examen visuel |
-| 5.6 | estomac et intestin |  | examen visuel |
-|  | mésentère |  | examen visuel |
-|  | ganglions lymphatiques stomacaux et mésentériques*(Lnn. gastrici, Lnn. mesenterici craniales et caudales)* |  | examen visuel |
-| 5.7 | rate |  | examen visuel |
-| 5.8 | reins |  | examen visuel |
-| 5.9 | plèvre |  | examen visuel |
-|  | péritoine |  | examen visuel |
-| 5.10 | organes génitaux (excepté le pénis, s’il a déjà été évacué) |  | examen visuel |
-| 5.11 | mamelle et ganglions de celle-ci *(Lnn. supramammarii)* |  | examen visuel |
-| 5.12 | région ombilicale chez les poulains |  | examen visuel, palpation |
-| 5.13 | tissu musculaire, adipeux et conjonctif |  | examen visuel |
-| 5.14 | musculature |  | prélèvement d’échantillons pour l’examen de recherche des trichinelles |
-| 5.15 | os, articulations, gaines tendineuses |  | examen visuel |
-|  | surface de fente de la colonne vertébrale |  | examen visuel |
-| 5.16 | chevaux à robe grise ou blanche contrôles supplémentaires pour le dépistage de la mélanose et des mélanomata: |  |  |
-|  | reins (doivent être dégagés) |  | incision au travers de l’organe tout entier |
-|  | muscles de l’épaule |  | examen visuel, au-dessous du cartilage scapulaire, l’attache d’une épaule étant distendue |
-|  | ganglions lymphatiques des épaules *(Lnn. subrhomboidei)* |  | examen visuel |
-| 6 | Volaille domestique/lapins domestiques |  |  |
-| 6.1 | Toutes les carcasses et les parties de celles-ci |  | examen visuel |
-| 6.2 | viscères et cavités corporelles d’un échantillon représentatif d’animaux |  | contrôle quotidien par un vétérinaire officiel |
-| 6.3 | échantillon aléatoire, dans chaque lot d’une même origine, de parties d’animaux ou d’animaux entiers déclarés impropres à la consommation lors du contrôle des viandes |  | examen approfondi par un vétérinaire officiel |
-| 6.4 |  |  | S’il existe des raisons de suspecter que la viande des animaux en question pourrait être impropre à la consommation, le vétérinaire officiel effectue les examens complémentaires nécessaires. |
-| 7 | Gibier sauvage |  |  |
-|  | Le contrôle doit prendre en considération la déclaration du chasseur visée à l’annexe 14, ch. 1 et 2, et, en outre, en cas de présentation incomplète, les indications fournies par la personne formée visées à l’annexe 14, ch. 3. Les lièvres et le gibier à plumes font l’objet d’un contrôle par sondage, tant qu’il n’y a pas de suspicion particulière. |  |  |
-| 7.1 | carcasse, cavité et, si nécessaire, organes |  | examen visuel pour le dépistage des anomalies visées à l’annexe 7, ch. 3.1 ainsi que d’autres anomalies organoleptiques; en cas de présomptions sérieuses, une analyse de recherche de substances étrangères est ordonnée et tout le gibier de la même origine est mis sous séquestre jusqu’à l’obtention des résultats |
-| 7.2 | organes |  | examen visuel et, si nécessaire, palpation |
-| 7.3 | musculature |  | prélèvement d’échantillons pour l’examen de recherche de trichinelles chez les animaux des espèces équine, porcine, les ours et les ragondins |
+|  | Parties anatomiques | à effectuer |
+|---|---|---|
+| 1 | Animaux de l’espèce bovine âgés de plus de huit mois |  |
+| 1.1 | Contrôle des viandes |  |
+| 1.1.1 | tête, museau | examen visuel |
+|  | gorge | examen visuel |
+|  | ganglions lymphatiques rétropharyngiens (*Lnn. retropharyngeales*), ganglions lymphatiques sous-maxillaires et parotidiens (*Lnn. mandibulares et parotidei*) | examen visuel, incision |
+|  | masséters externes (*M. masseter*) | examen visuel, deux larges incisions parallèles à la mandibule |
+|  | masséters internes (*M. pterygoideus*) | examen visuel, une large incision |
+|  | bouche et gosier langue | examen visuel dégagement, examen visuel |
+| 1.1.2 | poumons | examen visuel, palpation |
+|  | ganglions lymphatiques bronchiques (*Lnn. bifurcationes*, *Lnn. eparteriales*) | examen visuel |
+|  | ganglions lymphatiques médiastinaux (*Lnn. mediastinales*) | examen visuel |
+|  | trachée | examen visuel |
+|  | œsophage | examen visuel |
+| 1.1.3 | péricarde | ouverture, examen visuel |
+|  | cœur | examen visuel, larges incisions longitudinales, ouverture des deux ventricules et sectionnement de la cloison interventriculaire |
+| 1.1.4 | diaphragme | examen visuel |
+| 1.1.5 | foie | examen visuel, palpation, incision de l’empreinte gastrique du foie (*Facies visceralis*) et de la base du lobe de Spigel (*Processus caudatus*) pour l’examen des canaux biliaires |
+|  | ganglions lymphatiques rétrohépatiques (*Lnn. portales*) | examen visuel |
+| 1.1.6 | estomac et intestin | examen visuel |
+|  | mésentère | examen visuel |
+|  | ganglions lymphatiques de la région gastrique et ganglions lymphatiques mésentériques (*Lnn. gastrici*, *Lnn. mesenterici craniales**et caudales*) | examen visuel |
+| 1.1.7 | rate | examen visuel |
+| 1.1.8 | reins | examen visuel |
+| 1.1.9 | plèvre | examen visuel |
+|  | péritoine | examen visuel |
+| 1.1.10 | organes génitaux | examen visuel (excepté le pénis, s’il a déjà été retiré) |
+| 1.1.11 | mamelle chez les vaches destinée à être utilisée comme denrée alimentaire | examen visuel |
+|  | ganglions lymphatiques supramammaires (*Lnn. supramammarii*) chez les vaches | examen visuel |
+| 1.1.12 | tissu musculaire, adipeux et conjonctif | examen visuel |
+| 1.1.13 | os, articulations, gaines tendineuses | examen visuel |
+| 1.1.14 | surface de fente de la colonne vertébrale | examen visuel |
+| 1.1.15 | pieds destinés à être utilisés comme denrée alimentaire | examen visuel |
+| 1.2 | Contrôle des viandes élargi |  |
+| 1.2.1 | langue | palpation |
+| 1.2.2 | poumons destinés à être utilisés comme denrée alimentaire | incision transversale en leur tiers postérieur à travers les principales ramifications bronchiques |
+|  | ganglions lymphatiques bronchiques (*Lnn. bifurcationes, Lnn. eparteriales*) | incision |
+|  | ganglions lymphatiques médiastinaux (*Lnn. mediastinales*) | incision |
+|  | trachée | ouverture par incision longitudinale de la trachée et des principales ramifications bronchiques |
+| 1.2.3 | ganglions lymphatiques de la région gastrique et ganglions lymphatiques mésentériques (*Lnn. gastrici,**Lnn. mesenterici craniales**et caudales*) | incision |
+| 1.2.4 | rate | palpation |
+| 1.2.5 | reins | incision |
+| 1.2.6 | mamelle chez les vaches | palpation, incision, chaque moitié de la mamelle est ouverte par une longue et profonde incision jusqu’aux sinus lactifères |
+|  | ganglions lymphatiques supramammaires (*Lnn. supramammarii*) chez les vaches lorsque la mamelle est destinée à être utilisée comme denrée alimentaire | incision |
+| 1.2.7 | articulations | palpation, ouverture si nécessaire et examen du liquide synovial |
+| 2 | Animaux de l’espèce bovine âgés de moins de huit mois |  |
+| 2.1 | Contrôle des viandes |  |
+| 2.1.1 | tête | examen visuel |
+|  | gorge | examen visuel |
+|  | ganglions lymphatiques rétropharyngiens (*Lnn. retropharyngeales*) | examen visuel |
+|  | bouche et gosier | examen visuel |
+| 2.1.2 | poumons | examen visuel, palpation |
+|  | ganglions lymphatiques bronchiques (*Lnn. bifurcationes*, *Lnn. eparteriales*) | examen visuel |
+|  | ganglions lymphatiques médiastinaux <br>(*Lnn. mediastinales*) | examen visuel |
+|  | trachée | examen visuel |
+|  | œsophage | examen visuel |
+| 2.1.3 | péricarde | ouverture, examen visuel |
+|  | cœur | examen visuel |
+| 2.1.4 | diaphragme | examen visuel |
+| 2.1.5 | foie | examen visuel |
+|  | ganglions lymphatiques rétrohépatiques (*Lnn. portales*) | examen visuel |
+| 2.1.6 | estomac et intestin | examen visuel |
+|  | mésentère | examen visuel |
+|  | ganglions lymphatiques de la région gastrique et ganglions lymphatiques mésentériques (*Lnn. gastrici,**Lnn. mesenterici craniales**et caudales*) | examen visuel |
+| 2.1.7 | rate | examen visuel |
+| 2.1.8 | reins | examen visuel |
+| 2.1.9 | plèvre | examen visuel |
+|  | péritoine | examen visuel |
+| 2.1.10 | région ombilicale | examen visuel |
+| 2.1.11 | tissu musculaire, adipeux et conjonctif | examen visuel |
+| 2.1.12 | os, articulations, gaines tendineuses | examen visuel |
+| 2.1.13 | surface de fente de la colonne vertébrale | examen visuel |
+| 2.1.14 | pieds destinés à être utilisés comme denrée alimentaire | examen visuel |
+| 2.2 | Contrôle des viandes élargi |  |
+| 2.2.1 | ganglions lymphatiques rétropharyngiens (*Lnn. retropharyngeales*) | incision |
+|  | masséters internes (*M. pterygoideus*) | examen visuel, large incision |
+|  | langue | examen visuel, palpation |
+| 2.2.2 | poumons destinés à être utilisés comme denrée alimentaire | incision transversale en leur tiers postérieur à travers les principales ramifications bronchiques |
+|  | ganglions lymphatiques médiastinaux (*Lnn. mediastinales*) | incision |
+|  | trachée | ouverture par incision longitudinale de la trachée et des principales ramifications bronchiques |
+| 2.2.3 | cœur | incisions longitudinales, ouverture des deux ventricules et sectionnement de la cloison interventriculaire |
+| 2.2.4 | foie | palpation, incision |
+|  | ganglions lymphatiques de la région gastrique et ganglions lymphatiques mésentériques (*Lnn. gastrici,**Lnn. mesenterici craniales**et caudales*) | incision |
+| 2.2.5 | rate | palpation |
+| 2.2.6 | reins | incision |
+| 2.2.7 | région ombilicale | palpation, incision si nécessaire |
+| 2.2.8 | articulations | palpation, ouverture si nécessaire et examen du liquide synovial |
+| 3 | Animaux de l’espèce porcine |  |
+| 3.1 | Contrôle des viandes |  |
+| 3.1.1 | tête | examen visuel |
+|  | gorge | examen visuel |
+|  | bouche, gosier et langue | examen visuel |
+| 3.1.2 | poumons | examen visuel |
+|  | trachée | examen visuel |
+|  | œsophage | examen visuel |
+| 3.1.3 | péricarde | ouverture, examen visuel |
+|  | cœur | examen visuel, incisions longitudinales, ouverture des deux ventricules et sectionnement de la cloison interventriculaire |
+| 3.1.4 | diaphragme | examen visuel |
+| 3.1.5 | foie | examen visuel |
+|  | ganglions lymphatiques rétrohépatiques (*Lnn. portales*) | examen visuel |
+| 3.1.6 | estomac et intestin | examen visuel |
+|  | mésentère | examen visuel |
+|  | ganglions lymphatiques de la région gastrique et ganglions lymphatiques mésentériques (*Lnn. gastrici,**Lnn. mesenterici craniales**et caudales*) | examen visuel |
+| 3.1.7 | rate | examen visuel |
+| 3.1.8 | reins | examen visuel |
+| 3.1.9 | plèvre | examen visuel |
+|  | péritoine | examen visuel |
+| 3.1.10 | organes génitaux | examen visuel (excepté le pénis, s’il a déjà été retiré) |
+| 3.1.11 | mamelle et ganglions lymphatiques supramammaires (*Lnn. supramammarii*) chez les truies si la mamelle est destinée à être utilisée comme denrée alimentaire | examen visuel examen visuel et incision des ganglions lymphatiques |
+| 3.1.12 | région ombilicale chez les porcelets | examen visuel |
+| 3.1.13 | tissu musculaire, adipeux et conjonctif | examen visuel |
+| 3.1.14 | musculature | pour autant qu’il soit prévu, prélèvement d’échantillons pour l’examen de recherche des trichinelles |
+| 3.1.15 | os, articulations, gaines tendineuses | examen visuel |
+|  | surface de fente de la colonne vertébrale | examen visuel |
+| 3.1.16 | couenne | examen visuel |
+| 3.2 | Contrôle des viandes élargi |  |
+| 3.2.1 | ganglions lymphatiques sous-maxillaires (*Lnn. mandibulares*) | examen visuel, incision |
+| 3.2.2 | poumons destinés à être utilisés comme denrée alimentaire | palpation, incision transversale en leur tiers postérieur à travers les principales ramifications bronchiques |
+|  | ganglions lymphatiques bronchiques (*Lnn. bifurcationes et eparteriales*) | examen visuel |
+|  | ganglions lymphatiques médiastinaux (*Lnn. mediastinales*) | examen visuel |
+|  | trachée | ouverture par incision longitudinale de la trachée et des principales ramifications bronchiques |
+| 3.2.3 | foie | palpation |
+| 3.2.4 | rate | palpation |
+| 3.2.5 | reins | incision |
+| 3.2.6 | région ombilicale chez les porcelets | palpation, incision si nécessaire |
+| 3.2.7 | articulations | palpation, ouverture si nécessaire et examen du liquide synovial |
+| 4 | Animaux de l’espèce équine |  |
+| 4.1 | Contrôle des viandes |  |
+| 4.1.1 | tête | examen visuel |
+|  | gorge | examen visuel |
+|  | bouche, gosier et langue | examen visuel |
+| 4.1.2 | poumons | examen visuel |
+|  | ganglions lymphatiques bronchiques (*Lnn. bifurcationes, Lnn. bronchiales*) | examen visuel |
+|  | ganglions lymphatiques médiastinaux (*Lnn. mediastinales*) | examen visuel |
+|  | trachée | examen visuel |
+|  | œsophage | examen visuel |
+| 4.1.3 | péricarde | ouverture, examen visuel |
+|  | cœur | examen visuel |
+| 4.1.4 | diaphragme | examen visuel |
+| 4.1.5 | foie | examen visuel |
+|  | ganglions lymphatiques rétrohépatiques (*Lnn. portales*) | examen visuel |
+| 4.1.6 | estomac et intestin | examen visuel |
+|  | mésentère | examen visuel |
+|  | ganglions lymphatiques de la région gastrique et ganglions lymphatiques mésentériques (*Lnn. gastrici,**Lnn. mesenterici craniales**et caudales*) | examen visuel |
+| 4.1.7 | rate | examen visuel |
+| 4.1.8 | reins | examen visuel |
+| 4.1.9 | plèvre | examen visuel |
+|  | péritoine | examen visuel |
+| 4.1.10 | organes génitaux | examen visuel (excepté le pénis, s’il a déjà été retiré) |
+| 4.1.11 | mamelle et ganglions lymphatiques supramammaires (*Lnn. supramammarii*) | examen visuel |
+| 4.1.12 | région ombilicale chez les poulains | examen visuel |
+| 4.1.13 | tissu musculaire, adipeux et conjonctif | examen visuel |
+| 4.1.14 | musculature | pour autant qu’il soit prévu, prélèvement d’échantillons pour l’examen de recherche des trichinelles |
+| 4.1.15 | os, articulations, gaines tendineuses | examen visuel |
+|  | surface de fente de la colonne vertébrale | examen visuel |
+| 4.1.16 | chevaux à robe grise ou blanche: contrôles supplémentaires pour le dépistage de la mélanose et des mélanomes |  |
+|  | muscles des épaules | examen visuel, au-dessous du cartilage scapulaire, après avoir relâché l’attache d’une épaule |
+|  | ganglions lymphatiques des épaules (*Lnn. subrhomboidei*) | examen visuel |
+| 4.2 | Contrôle des viandes élargi |  |
+| 4.2.1 | ganglions lymphatiques rétropharyngiens, sous-maxillaires et parotidiens (*Lnn. retropharyngeales**, mandibulares et parotidei*) | examen visuel, incision |
+| 4.2.2 | poumons destinés à être utilisés comme denrée alimentaire | palpation, incision transversale en leur tiers postérieur à travers les principales ramifications bronchiques |
+|  | ganglions lymphatiques bronchiques (*Lnn. bifurcationes*, *Lnn. bronchiales*) et ganglions lymphatiques médiastinaux (*Lnn. mediastinales*) | incision |
+|  | trachée, si les poumons sont destinés à être utilisés comme denrée alimentaire | ouverture de la trachée et des principales ramifications bronchiques par incision longitudinale |
+| 4.2.3 | cœur | incisions longitudinales, ouverture des deux ventricules et sectionnement de la cloison interventriculaire |
+| 4.2.4 | foie | palpation, incision |
+|  | ganglions lymphatiques rétrohépatiques (*Lnn. portales*) | incision |
+|  | ganglions lymphatiques de la région gastrique et ganglions lymphatiques mésentériques (*Lnn. gastrici*, *Lnn. mesenterici craniales**et caudales*) | incision |
+| 4.2.5 | rate | palpation |
+| 4.2.6 | reins des animaux à robe grise ou blanche | incision au travers de l’organe tout entier |
+| 4.2.7 | région ombilicale chez les poulains | palpation, incision si nécessaire |
+| 4.2.8 | articulations | palpation, ouverture si nécessaire et examen du liquide synovial |
+| 5 | Animaux des espèces ovine et caprine, autre bétail de boucherie et gibier d’élevage |  |
+| 5.1 | Contrôle des viandes |  |
+| 5.1.1 | tête destinée à être utilisée comme denrée alimentaire | examen visuel |
+|  | gorge, bouche et langue | examen visuel |
+|  | ganglions lymphatiques parotidiens (*Lnn. parotidei*) et ganglions lymphatiques rétropharyngiens (*Lnn. retropharyngeales*) | examen visuel |
+| 5.1.2 | poumons | examen visuel, palpation |
+|  | ganglions lymphatiques bronchiques (*Lnn. bifurcationes*, *Lnn. eparteriales*) | examen visuel |
+|  | ganglions lymphatiques médiastinaux (*Lnn. mediastinales*) | examen visuel |
+|  | trachée | examen visuel |
+|  | œsophage | examen visuel |
+| 5.1.3 | péricarde | ouverture, examen visuel |
+|  | cœur | examen visuel |
+| 5.1.4 | diaphragme | examen visuel |
+| 5.1.5 | foie | examen visuel, palpation, incision de l’empreinte gastrique du foie *Lobus principalis*) pour l’examen des canaux biliaires |
+|  | ganglions lymphatiques rétrohépatiques (*Lnn. portales*) | examen visuel |
+| 5.1.6 | estomac et intestin | examen visuel |
+|  | mésentère | examen visuel |
+|  | ganglions lymphatiques de la région gastrique et ganglions lymphatiques mésentériques (*Lnn. gastrici,**Lnn. mesenterici craniales**et caudales*) | examen visuel |
+| 5.1.7 | rate | examen visuel |
+| 5.1.8 | reins | examen visuel |
+| 5.1.9 | plèvre | examen visuel |
+|  | péritoine | examen visuel |
+| 5.1.10 | organes génitaux | examen visuel (excepté le pénis, s’il a déjà été retiré) |
+| 5.1.11 | mamelle destinée à être utilisée comme denrée alimentaire et ganglions lymphatiques mammaires chez les femelles adultes | examen visuel |
+| 5.1.12 | région ombilicale chez les jeunes animaux | examen visuel |
+| 5.1.13 | tissu musculaire, adipeux et conjonctif | examen visuel |
+| 5.1.14 | os, articulations, gaines tendineuses | examen visuel |
+|  | surface de fente de la colonne vertébrale | examen visuel |
+| 5.2 | Contrôle des viandes élargi |  |
+| 5.2.1 | langue | palpation |
+| 5.2.2 | poumons destinés à être utilisés comme denrée alimentaire | incision |
+|  | ganglions lymphatiques bronchiques (*Lnn. bifurcationes, Lnn. eparteriales*) | incision |
+|  | ganglions lymphatiques médiastinaux (*Lnn. mediastinales*) | incision |
+|  | trachée | ouverture par incision longitudinale de la trachée et des principales ramifications bronchiques |
+|  | œsophage | incision |
+| 5.2.3 | cœur | incision |
+| 5.2.4 | rate | palpation |
+| 5.2.5 | reins | incision |
+| 5.2.6 | région ombilicale chez les jeunes animaux | palpation, incision si nécessaire |
+| 5.2.7 | articulations | palpation, ouverture si nécessaire et examen du liquide synovial |
+| 6 | Volaille domestique et lapins domestiques |  |
+| 6.1 | Contrôle des viandes |  |
+| 6.1.1 | carcasse, viscères et cavités corporelles | contrôle, par examen visuel et si nécessaire, palpation ou incision, d’un échantillon représentatif d’animaux d’un troupeau de même provenance |
+| 6.2 | Contrôle des viandes élargi |  |
+| 6.2.1 | s’il existe des raisons de suspecter que la viande des animaux pourrait être impropre à la consommation | examens complémentaires nécessaires par palpation ou incision |
+| 6.2.2 | animaux entiers ou parties d’animaux déclarés impropres à la consommation lors du contrôle des viandes | contrôle approfondi, par palpation et incision, d’un échantillon d’animaux d’un troupeau de même provenance |
+| 7 | Oiseaux coureurs |  |
+| 7.1 | Contrôle des viandes |  |
+| 7.1.1 | carcasse | examen visuel, palpation ou incision si nécessaire |
+| 7.1.2 | viscères et cavités corporelles | examen visuel, palpation ou incision si nécessaire |
+| 7.2 | Contrôle des viandes élargi |  |
+| 7.2.1 | s’il existe des raisons de suspecter que l’animal entier ou des parties de celui‑ci pourraient être impropres à la consommation | contrôle approfondi spécifique, palpation ou incision si nécessaire |
+| 7.2.2 | animaux entiers ou parties d’animaux déclarés impropres à la consommation lors du contrôle des viandes | contrôle approfondi de l’animal ou des parties de celui-ci, palpation ou incision si nécessaire |
+| 8 | Gibier sauvage |  |
+|  | Le contrôle doit prendre en considération la déclaration du chasseur visée à l’annexe 14, ch. 1 et 2, et, en outre, en cas de présentation incomplète, les indications fournies par la personne formée visées à l’annexe 14, ch. 3. Les lièvres et le gibier à plumes font l’objet d’un contrôle par sondage, tant qu’il n’y a pas de suspicion particulière. |  |
+| 8.1 | carcasse, cavités corporelles | examen visuel pour le dépistage des anomalies visées à l’annexe 7, ch. 3.1 ainsi que d’autres anomalies organoleptiques; en cas de suspicion fondée quant à la salubrité, une analyse de recherche de substances étrangères est ordonnée |
+| 8.2 | organes | examen visuel, palpation et incision si nécessaire |
+| 8.3 | musculature | examen visuel, palpation et incision si nécessaire; pour autant qu’il soit prévu, prélèvement d’échantillons pour l’examen de recherche des trichinelles |
+| 8.4 | tête et colonne vertébrale | examen visuel, fente dans la longueur si nécessaire |
 
 Annexe 7
 
@@ -973,90 +1141,75 @@ Annexe 7
 
 ### 1.1 Carcasse entière impropre à la consommation
 
-La carcasse et les parties de celle-ci, y compris le sang, sont à éliminer comme sous-produits animaux lors des constats suivants:
-
-- 1.1.1
-  épizooties hautement contagieuses (constat clinique ou anatomopathologique):
-  - a. fièvre aphteuse;
-  - b. stomatite vésiculeuse;
-  - c. maladie vésiculeuse du porc;
-  - d. peste bovine;
-  - e. peste des petits ruminants;
-  - f. péripneumonie contagieuse bovine;
-  - g. dermatitis nodularis;
-  - h. fièvre de la Vallée du Rift;
-  - i. …
-  - j. clavelée et variole caprine;
-  - k. peste équine;
-  - l. peste porcine africaine;
-  - m. peste porcine classique;
-- 1.1.2 autres maladies infectieuses (constat clinique ou anatomopathologique):
-  - a. rage;
-  - b. atteintes encéphalomyélitiques équines visées au titre 3, chap. 4, section 9*a*, de l’ordonnance du 27 juin 1995 sur les épizooties[^24];
-  - c. morve;
-  - d. fièvre charbonneuse;
-  - e. charbon symptomatique;
-  - f. brucelloses *(Brucella abortus, Brucella melitensis, Brucella suis)*[seulement lors de la mise en évidence de l’agent infectieux];
-  - g. tuberculose (*Mycobacterium bovis, Mycobacterium caprae*et*Mycobacterium tuberculosis*);
-  - h. salmonellose, pour autant que l’agent infectieux ait été mis en évidence dans la musculature ou dans les organes destinés à être utilisés comme denrées alimentaires (à l’exception de l’intestin);
-  - i. encéphalopathie spongiforme transmissible;
-  - j. tremblante;
-  - k. actinobacillose ou actinomycose généralisées;
-  - l. lymphadénite généralisée;
-  - m. tétanos;
-  - n. rouget cutané du porc;
-  - o. botulisme;
-  - p. listériose;
+- La carcasse et les parties de celle-ci, y compris le sang, sont à éliminer comme sous-produits animaux lors des constats suivants:
+- 1.1.1 épizooties hautement contagieuses (constat clinique ou anatomopathologique) au sens de l’art. 2 de l’OFE;
+- 1.1.2
+  autres maladies infectieuses (constat clinique ou anatomopathologique):
+  - a. rage,
+  - b. atteintes encéphalomyélitiques équines visées au titre 3, chap. 4, section 9*a*, de l’ordonnance du 27 juin 1995 sur les épizooties[^32],
+  - c. morve,
+  - d. fièvre charbonneuse,
+  - e. charbon symptomatique,
+  - f. brucelloses *(Brucella abortus, Brucella melitensis, Brucella suis)*[seulement lors de la mise en évidence de l’agent infectieux],
+  - g. tuberculose (*Mycobacterium bovis, Mycobacterium caprae*et*Mycobacterium tuberculosis*),
+  - h. salmonellose, pour autant que l’agent infectieux ait été mis en évidence dans la musculature ou dans les organes destinés à être utilisés comme denrée alimentaire (à l’exception de l’intestin),
+  - i. encéphalopathie spongiforme transmissible,
+  - j. tremblante,
+  - k. actinobacillose ou actinomycose généralisées,
+  - l. lymphadénite généralisée,
+  - m. tétanos,
+  - n. rouget cutané du porc,
+  - o. botulisme,
+  - p. listériose,
   - q. paratuberculose;
 - 1.1.3
   maladies parasitaires:
-  - a. infestation généralisée par des sarcosporidies;
-  - b. infestation généralisée par des cysticerques vivants ou morts dans la musculature;
-  - c. infestation par des trichinelles (lors de détection par méthode directe ou par sérologie).
+  - a. infestation généralisée par des sarcosporidies,
+  - b. infestation généralisée par des cysticerques vivants ou morts dans la musculature,
+  - c. infestation par des trichinelles (lors de détection par méthode directe ou par sérologie);
 - 1.1.4
   autres maladies:
-  - a. symptômes cliniques ou anatomopathologiques de pyohémie, septicémie, toxémie, bactériémie ou virémie;
-  - b. tumeurs;
-  - c. abcès sur plusieurs parties anatomiques;
-  - d. blessures graves sur plusieurs parties anatomiques;
-  - e. amaigrissement prononcé (infiltrations aqueuses des tissus conjonctifs et adipeux ainsi que de la moelle osseuse et de la musculature);
+  - a. symptômes cliniques ou anatomopathologiques de pyohémie, septicémie, toxémie, bactériémie ou virémie,
+  - b. tumeurs sur plusieurs parties anatomiques,
+  - c. abcès sur plusieurs parties anatomiques,
+  - d. blessures graves sur plusieurs parties anatomiques,
+  - e. état d’émaciation prononcé (dégénérescence aqueuse des tissus adipeux ainsi que de la moelle osseuse et de la musculature);
 - 1.1.5
   lésions aiguës avec perturbation de l’état général à cause de pathologies inflammatoires, notamment à cause d’inflammations touchant:
-  - a. les poumons;
-  - b. le cœur et le péricarde;
-  - c. le péritoine ou la plèvre;
-  - d. l’estomac;
-  - e. les intestins;
-  - f. les reins;
-  - g. l’utérus;
-  - h. la mamelle;
-  - i. le nombril;
-  - j. plus d’une articulation;
-  - k. les gaines synoviales;
-  - l. le tissu conjonctif (phlegmons).
+  - a. les poumons,
+  - b. le cœur et le péricarde,
+  - c. le péritoine ou la plèvre,
+  - d. l’estomac,
+  - e. les intestins,
+  - f. les reins,
+  - g. l’utérus,
+  - h. la mamelle,
+  - i. le nombril,
+  - j. plus d’une articulation,
+  - k. les gaines synoviales,
+  - l. le tissu conjonctif (phlegmons);
 - 1.1.6
   non-conformités liées à la mise à mort ou à l’abattage:
-  - a. animaux péris;
-  - b. animaux abattus à l’agonie;
-  - c. animaux mort-nés ou à naître;
-  - d. animaux qui n’ont pas été soumis au contrôle des animaux avant l’abattage;
-  - e. animaux dont certaines parties de la carcasse n’ont pas été soumises au contrôle des viandes;
-  - f. animaux abattus avant l’âge de sept jours;
-  - g. carcasses contenant du matériel à risque spécifié d’encéphalopathies spongiformes transmissibles (lorsque ce matériel n’a pas été enlevé malgré les injonctions du vétérinaire officiel vétérinaire; la colonne vertébrale fait exception);
-  - h. animaux qui n’ont pas été saignés ou insuffisamment saignés;
+  - a. animaux péris,
+  - b. animaux abattus à l’agonie,
+  - c. animaux mort-nés ou à naître,
+  - d. animaux qui n’ont pas été soumis au contrôle des animaux avant l’abattage,
+  - e. animaux dont certaines parties de la carcasse n’ont pas été soumises au contrôle des viandes,
+  - f. animaux abattus avant l’âge de sept jours,
+  - g. carcasses contenant du matériel à risque spécifié d’encéphalopathies spongiformes transmissibles (lorsque ce matériel n’a pas été enlevé malgré les injonctions du vétérinaire officiel vétérinaire; la colonne vertébrale fait exception),
+  - h. animaux qui n’ont pas été saignés ou insuffisamment saignés,
   - i. carcasses fortement souillées notamment par des matières fécales, ayant subi un échaudage excessif ou contenant des corps étrangers;
 - 1.1.7 viandes présentant de nettes anomalies de couleur, d’odeur, notamment une odeur sexuelle prononcée, de consistance, de saveur ou d’apparence (altérations pathophysiologiques);
 - 1.1.8
   substances étrangères et traitements:
-  - a. dépassement d’une valeur limite;
-  - b. intoxication aiguë;
-  - c. mise en évidence d’une substance interdite;
+  - a. dépassement d’une valeur limite,
+  - b. intoxication aiguë,
+  - c. mise en évidence d’une substance interdite,
   - d. carcasses ou parties de celles-ci ayant subi un traitement physique ou de substances décontaminantes interdit.
 
 ### 1.2 Parties de la carcasse impropres à la consommation
 
-Lorsqu’il n’y a pas de contestation selon le ch. 1.1 et lors des constats ci-dessous ne mettant en cause que certaines parties, seules ces parties sont à éliminer comme sous-produits animaux:
-
+- Lorsqu’il n’y a pas de contestation selon le ch. 1.1 et lors des constats ci-dessous ne mettant en cause que certaines parties, seules ces parties sont à éliminer comme sous-produits animaux:
 - 1.2.1 mamelle et organes internes, lors de rickettsiose;
 - 1.2.2 testicules, lors de *Brucella ovis*;
 - 1.2.3 mamelles, tractus génital et sang lorsque les animaux ont présenté une réaction positive ou douteuse au test de dépistage de la brucellose, même si aucune lésion de ce type n’est constatée;
@@ -1064,29 +1217,29 @@ Lorsqu’il n’y a pas de contestation selon le ch. 1.1 et lors des constats ci
 - 1.2.5 parties anatomiques ou organes avec des lésions pathologiques;
 - 1.2.6
   organes avec des lésions d’origine parasitaire:
-  - a. échinocoques et autres cysticerques;
-  - b. douves;
-  - c. vers pulmonaires;
-  - d. ectoparasites;
+  - a. échinocoques et autres cysticerques,
+  - b. douves,
+  - c. vers pulmonaires,
+  - d. ectoparasites,
   - e. ascarides;
 - 1.2.7
   parties anatomiques ou organes avec les lésions suivantes:
-  - a. blessures récentes, fractures;
-  - b. infiltrations séreuses;
-  - c. lymphadénite localisée;
-  - d. lésions purulentes localisées et abcès;
-  - e. tumeurs;
-  - f. adhérences du tissu conjonctif;
-  - g. altérations prononcées de la couenne;
-  - h. souillures localisées ou corps étrangers;
-  - i. sang contaminé par le contenu de l’estomac ou d’autres substances, sang qui peut présenter un risque pour la santé en raison de l’état de santé de l’animal de boucherie;
-  - j. altérations répugnantes;
-  - k. dépassement d’une valeur limite dans un organe déterminé.
+  - a. blessures récentes, fractures,
+  - b. infiltrations séreuses,
+  - c. lymphadénite localisée,
+  - d. lésions purulentes localisées et abcès,
+  - e. tumeurs,
+  - f. adhérences du tissu conjonctif,
+  - g. altérations prononcées de la couenne,
+  - h. souillures localisées ou corps étrangers,
+  - i. sang contaminé par le contenu de l’estomac ou d’autres substances, sang qui peut présenter un risque pour la santé en raison de l’état de santé de l’animal de boucherie,
+  - j. altérations répugnantes,
+  - k. dépassement d’une valeur limite dans un organe déterminé;
 - 1.2.8 morceau de viande où la puce électronique a été implantée, si l’on ne réussit pas à l’enlever.
 
 ### 1.3 Traitement obligatoire de la carcasse avant son utilisation comme denrée alimentaire
 
-- 1.3.1 Carcasses atteintes de cysticerques (*Cyticercus bovis* et *Cyticercus ce**l**lulosae*; vivants ou morts), sous réserve du ch. 1.1.3, let. b:
+- 1.3.1 Carcasses atteintes de cysticerques (*Cyticercus bovis* et *Cyticercus cellulosae*; vivants ou morts), sous réserve du ch. 1.1.3, let. b:
 - Elles doivent être entreposées pendant un jour à la température de 0 à 2 °C, puis pendant 5 jours à la température de –20 °C.
 - 1.3.2 Traitement par congélation selon la méthode de congélation 1
   - a. Les viandes introduites à l’état congelé doivent être conservées dans cet état.
@@ -1097,110 +1250,103 @@ Lorsqu’il n’y a pas de contestation selon le ch. 1.1 et lors des constats ci
   - f. La température dans la chambre frigorifique ne doit pas être supérieure à –25 °C. Elle doit être mesurée à l’aide d’appareils thermoélectriques étalonnés et constamment enregistrée. Elle ne doit pas être mesurée directement dans le courant d’air froid. Les instruments doivent être conservés sous clé. Les graphiques des températures doivent porter l’indication des numéros de données du registre de l’inspection des viandes à l’introduction ainsi que de la date et de l’heure du début et de la fin de la congélation et être conservés un an.
   - g. Les pièces de viande dont le diamètre ou l’épaisseur ne dépasse pas 25 cm doivent être congelées pendant au moins 240 heures consécutives et celles dont le diamètre ou l’épaisseur est compris entre 25 cm et 50 cm pendant au moins 480 heures consécutives. Les pièces de viande dont le diamètre ou l’épaisseur est supérieur à ces dimensions ne doivent pas être soumises à ce procédé de congélation. La durée de congélation se calcule à partir du moment où la température mentionnée à la let. f est atteinte dans la chambre de congélation.
 - 1.3.3 Traitement par congélation selon la méthode de congélation 2
-
-Les dispositions générales des let. a à e du ch. 1.3.2 (méthode 1) sont observées et les combinaisons de temps et de température suivantes appliquées:
-
-- a.
-  Les pièces de viande d’un diamètre ou d’une épaisseur ne dépassant pas 15 cm doivent être congelées selon l’une des combinaisons de temps et de température suivantes:
-  - – 20 jours à –15 °C;
-  - – 10 jours à –23 °C;
-  - – 6 jours à –29 °C.
-- b.
-  Les pièces de viande dont le diamètre ou l’épaisseur est compris entre 15 et 50 cm doivent être congelées selon l’une des combinaisons de temps et de température suivantes:
-  - – 30 jours à –15 °C;
-  - – 20 jours à –25 °C;
-  - – 12 jours à –29 °C.
-
-La température dans la chambre frigorifique ne peut pas être supérieure au niveau de la température d’inactivation des larves de trichinelles choisie. Elle doit être mesurée à l’aide d’appareils thermoélectriques étalonnés et constamment enregistrée. Elle ne doit pas être mesurée directement dans le courant d’air froid. Les instruments doivent être conservés sous clé. Les graphiques des températures doivent porter l’indication des numéros de données du registre de l’inspection des viandes à l’introduction ainsi que de la date et de l’heure du début et de la fin de la congélation et être conservés un an.
-
-S’il utilise des tunnels de congélation et qu’il ne suit pas scrupuleusement les procédures décrites aux ch. 1.3.2. et 1.3.3, l’exploitant de l’établissement du secteur alimentaire doit être capable de prouver à l’autorité compétente que la méthode de remplacement utilisée est efficace pour tuer les parasites du genre *Trichinella* dans la viande de porc.
-
+-
+  Les dispositions générales des let. a à e du ch. 1.3.2 (méthode 1) sont observées et les couples température-temps suivants appliqués:
+  - a.
+    Les pièces de viande d’un diamètre ou d’une épaisseur ne dépassant pas 15 cm doivent être congelées selon l’un des couples température-temps suivants:
+    - – 20 jours à –15° C au maximum;
+    - – 10 jours à –23° C au maximum;
+    - – 6 jours à –29° C au maximum.
+  - b.
+    Les pièces de viande dont le diamètre ou l’épaisseur est compris entre 15 et 50 cm doivent être congelées selon l’un des couples température-temps suivants:
+    - – 30 jours à –15° C au maximum;
+    - – 20 jours à –25° C au maximum;
+    - – 12 jours à –29° C au maximum.
+  - La température dans le local de congélation ne peut pas être supérieure au niveau de la température d’inactivation des larves de *Trichinella* choisie. Elle doit être mesurée à l’aide d’appareils thermoélectriques étalonnés et constamment enregistrée. Elle ne doit pas être mesurée directement dans le courant d’air froid. Les instruments doivent être conservés sous clé. Les graphiques des températures doivent porter l’indication des numéros de données du registre de contrôle des viandes à l’introduction ainsi que de la date et de l’heure du début et de la fin de la congélation et être conservés un an.
+  - S’il utilise des tunnels de congélation et qu’il ne suit pas scrupuleusement les procédures décrites aux ch. 1.3.2 et 1.3.3, l’exploitant de l’établissement du secteur alimentaire doit être capable de prouver à l’autorité compétente que la méthode de remplacement utilisée garantit la mort des parasites du genre *Trichinella* dans la viande de porc.
 - 1.3.4 Traitement par congélation selon la méthode de congélation 3
+- Le traitement consiste en une congélation contrôlée ou lyophilisation commerciale de la viande conformément aux couples température-temps précisés, la température étant contrôlée au cœur de chaque morceau de viande.
+  - a.
+    Les dispositions générales des let. a à e du ch. 3.1.2 (méthode 1) sont observées et les couples température-temps suivants appliqués:
+    - – 106 heures à –18° C au maximum;
+    - – 82 heures à –21° C au maximum;
+    - – 63 heures à –23,5° C au maximum;
+    - – 48 heures à –26° C au maximum;
+    - – 35 heures à –29° C au maximum;
+    - – 22 heures à –32° C au minimum;
+    - – 8 heures à –35° C au maximum;
+    - – 0,5 heure à –37° C au maximum.
+  - b. La température doit être mesurée au moyen d’appareils thermoélectriques étalonnés et constamment enregistrée. La sonde du thermomètre est placée au centre d’un morceau de viande d’une dimension qui n’est pas inférieure à celle du morceau de viande le plus épais à congeler. Ce morceau de viande doit être placé à l’endroit le moins favorable de la chambre frigorifique, ni à proximité immédiate de l’équipement de refroidissement, ni directement dans le courant d’air froid. Les instruments doivent être conservés sous clé. Les graphiques des températures doivent porter l’indication des numéros de données du registre de l’inspection des viandes à l’introduction ainsi que de la date et de l’heure du début et de la fin de la congélation et être conservés un an.
 
-Le traitement consiste en une congélation ou lyophilisation commerciale de la viande conformément aux combinaisons de temps et de température précisées, la température étant contrôlée au cœur de chaque morceau de viande.
-
-- a.
-  Les dispositions générales des let. a à e du ch. 3.1.2 (méthode 1) sont observées et les combinaisons de temps et de température suivantes appliquées:
-  - – 106 heures à –18 °C;
-  - – 82 heures à –21 °C;
-  - – 63 heures à –23,5 °C;
-  - – 48 heures à –26 °C;
-  - – 35 heures à –29 °C;
-  - – 22 heures à –32 °C;
-  - – 8 heures à –35 °C;
-  - – ½ heure à –37 °C.
-- b. La température doit être mesurée au moyen d’appareils thermoélectriques étalonnés et constamment enregistrée. La sonde du thermomètre est placée au centre d’un morceau de viande d’une dimension qui n’est pas inférieure à celle du morceau de viande le plus épais à congeler. Ce morceau de viande doit être placé à l’endroit le moins favorable de la chambre frigorifique, ni à proximité immédiate de l’équipement de refroidissement, ni directement dans le courant d’air froid. Les instruments doivent être conservés sous clé. Les graphiques des températures doivent porter l’indication des numéros de données du registre de l’inspection des viandes à l’introduction ainsi que de la date et de l’heure du début et de la fin de la congélation et être conservés un an.
-
-## 2 Lapins domestiques, volaille domestique et oiseaux coureurs
+## 2 Volaille domestique, lapins domestiques et oiseaux coureurs
 
 ### 2.1 Carcasse entière impropre à la consommation
 
-La carcasse et les parties de celle-ci, y compris le sang, sont à éliminer comme sous-produits animaux lors des constats suivants:
-
+- La carcasse et les parties de celle-ci, y compris le sang, sont à éliminer comme sous-produits animaux lors des constats suivants:
 - 2.1.1
   épizooties:
-  - a. myxomatose;
-  - b. peste aviaire classique;
-  - c. maladie de Newcastle;
+  - a. myxomatose,
+  - b. peste aviaire classique,
+  - c. maladie de Newcastle,
   - d. salmonellose;
 - 2.1.2 maladies infectieuses généralisées et lésions chroniques causées par des micro-organismes (y compris les champignons) qui peuvent causer des maladies chez l’homme;
 - 2.1.3 parasitisme sous-cutané ou musculaire marqué et parasitisme systémique;
 - 2.1.4
   autres maladies généralisées:
-  - a. tumeurs multiples;
-  - b. lésions importantes;
-  - c. épanchements de sang multiples;
-  - d. ascite;
+  - a. tumeurs multiples,
+  - b. lésions importantes,
+  - c. épanchements de sang multiples,
+  - d. ascite,
   - e. cachexie;
 - 2.1.5 viandes présentant de nettes anomalies de couleur, d’odeur, de consistance, de saveur ou d’apparence;
 - 2.1.6
   non-conformités liées à la mise à mort ou à l’abattage:
-  - a. animaux péris;
-  - b. animaux qui n’ont pas été soumis au contrôle des animaux avant l’abattage;
-  - c. animaux dont certaines parties de la carcasse n’ont pas été soumises au contrôle des viandes;
-  - d. animaux qui n’ont pas été saignés ou insuffisamment saignés;
+  - a. animaux péris,
+  - b. animaux qui n’ont pas été soumis au contrôle des animaux avant l’abattage,
+  - c. animaux dont certaines parties de la carcasse n’ont pas été soumises au contrôle des viandes,
+  - d. animaux qui n’ont pas été saignés ou insuffisamment saignés,
   - e. carcasses souillées ou ayant subi un échaudage excessif;
 - 2.1.7
   substances étrangères et traitements:
-  - a. dépassement d’une valeur limite;
-  - b. intoxication aiguë;
-  - c. détection d’une substance interdite;
+  - a. dépassement d’une valeur limite,
+  - b. intoxication aiguë,
+  - c. détection d’une substance interdite,
   - d. carcasses ou parties de celles-ci ayant subi un traitement physique interdit.
 
 ### 2.2 Parties de la carcasse impropres à la consommation
 
-Lorsqu’il n’y a pas de contestations selon le ch. 2.1 et lorsque des lésions ou des contaminations sont constatées sur certaines parties seulement sans que l’utilisation du reste de la viande soit mise en cause, seules ces parties sont à éliminer comme sous-produits animaux.
+- Lorsqu’il n’y a pas de contestations selon le ch. 2.1 et lorsque des lésions ou des contaminations sont constatées sur certaines parties seulement sans que l’utilisation du reste de la viande soit mise en cause, seules ces parties sont à éliminer comme sous-produits animaux.
 
 ## 3 Gibier sauvage
 
 ### 3.1 Carcasse entière impropre à la consommation
 
-La carcasse et les parties de celle-ci, y compris le sang, sont à éliminer comme sous-produits animaux lorsque l’on constate:
-
+- La carcasse et les parties de celle-ci, y compris le sang, sont à éliminer comme sous-produits animaux lorsque l’on constate:
 - 3.1.1 la présence généralisée de tumeurs ou d’abcès dans différents organes internes ou muscles;
-- 3.1.2 la présence d’arthrite, d’orchite, une altération pathologique du foie ou de la rate, une inflammation des intestins ou de la région ombilicale;
+- 3.1.2 la présence d’altérations aiguës de plus d’une articulation (polyarthrite);
 - 3.1.3 la présence de corps étrangers ne résultant pas de l’activité de chasse dans les cavités corporelles, en particulier à l’intérieur de l’estomac et des intestins ou dans l’urine, lorsque la couleur de la plèvre ou du péritoine présente une altération;
 - 3.1.4 parasitisme sous-cutané ou musculaire marqué et parasitisme systémique;
 - 3.1.4*a* l’infestation par des trichinelles (lors de détection par méthode directe ou par sérologie);
 - 3.1.5 la formation d’une importante quantité de gaz dans le tractus gastro-intestinal avec altération de la couleur des organes internes;
-- 3.1.6 la présence de fortes anomalies de couleur, de consistance ou d’odeur dans la musculature ou les organes;
+- 3.1.6 la présence de fortes anomalies de couleur, de consistance, d’odeur ou d’aspect dans la musculature ou les organes;
 - 3.1.7 la présence de vieilles fractures ouvertes;
-- 3.1.8 un état d’émaciation ou un œdème généralisé ou localisé;
+- 3.1.8 un état d’émaciation prononcé (cachexie) ou un œdème généralisé;
 - 3.1.9 des adhérences récentes d’organes sur la plèvre ou le péritoine;
 - 3.1.10 d’autres altérations importantes évidentes, telles que la putréfaction;
-- 3.1.11 des signes indiquant que l’animal a péri indépendamment de la chasse.
+- 3.1.11 des signes indiquant que l’animal a péri indépendamment de la chasse;
+- 3.1.12 la présence d’altérations pathologiques marquées, d’ampleur systémique, de la musculature ou des organes.
 
 ### 3.2 Parties de la carcasse impropres à la consommation
 
-Lorsqu’il n’y a pas de contestation selon le ch. 3.1 et lorsque des lésions ou des contaminations sont constatées sur certaines parties seulement sans que l’utilisation du reste de la viande soit mise en cause, seules ces parties sont à éliminer comme sous-produits animaux.
+- Lorsqu’il n’y a pas de contestation selon le ch. 3.1 et lorsque des lésions ou des contaminations sont constatées sur certaines parties seulement sans que l’utilisation du reste de la viande soit mise en cause, seules ces parties sont à éliminer comme sous-produits animaux.
 
 Annexe 8
 
-(art. 8, al. 1, let. b)
+(art. 8, al. 1, let. d)
 
 # Certificat de salubrité
 
-Vétérinaire officiel
+Organe d’exécution officiel
 
 Abattoir
 
@@ -1212,10 +1358,13 @@ Nombre de carcasses
 
 Poids
 
-Le vétérinaire officiel soussigné atteste que les carcasses désignées ci-dessus sont propres à la consommation.
+L’organe d’exécution officiel atteste par sa signature que les carcasses désignées ci‑dessus sont propres à la consommation.
 
-| Établi le | à | Signature |
-|---|---|---|
+Établi à
+
+le
+
+Signature
 
 Estampille de salubrité
 
@@ -1242,7 +1391,7 @@ L’estampille de salubrité doit se présenter comme suit:
   - a. Hauteur des lettres: au moins 0,8 cm
   - b. Hauteur des chiffres: au moins 1 cm
 
-Pour la viande issue des porcs qui n’ont pas été soumis à un examen à l’égard des trichinelles et qui proviennent d’établissements au sens de l’art. 31, al. 4, de l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et le contrôle des viandes[^25], l’estampille de salubrité est ovale, a une largeur de 4,5 cm et une hauteur de 2,7 cm et contient le numéro d’agrément de l’établissement. L’utilisation des estampilles du contrôle des viandes au sens de l’annexe 5 de l’ordonnance du 3 mars 1995 sur le contrôle des viandes[^26] reste admise.
+Pour la viande issue des porcs qui n’ont pas été soumis à un examen à l’égard des trichinelles et qui proviennent d’établissements au sens de l’art. 31, al. 4, de l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et le contrôle des viandes[^33], l’estampille de salubrité est ovale, a une largeur de 4,5 cm et une hauteur de 2,7 cm et contient le numéro d’agrément de l’établissement. L’utilisation des estampilles du contrôle des viandes au sens de l’annexe 5 de l’ordonnance du 3 mars 1995 sur le contrôle des viandes[^34] reste admise.
 
 Annexe 10
 
@@ -1272,7 +1421,7 @@ Recto
 | Carcasse/parties mises sous séquestre |  |  |
 | Lieu, date, heure: |  |  |
 | L’échantillon a été prélevé en présence du soussigné qui confirme l’exactitude du rapport de prélèvement: Pour l’établissement: |  |  |
-| Vétérinaire officiel: |  |  |
+| Organe d’exécution officiel: |  |  |
 | Remarques et indications supplémentaires: voir au verso |  |  |
 
 | Voies de droit: voir au verso | * Analyse microbiologique des viandes |
@@ -1303,7 +1452,7 @@ Recto
 |  | Traitement | ◻ | ◻ |
 |  | Élimination comme sous-produits animaux | <br>◻ | <br>◻ |
 | **Motifs** (voir au verso) | Autre | ◻ | ◻ |
-| Accusé de réception: Pour l’établissement: Lieu, date, heure: | Vétérinaire officiel: Lieu, date, heure: |  |  |
+| Accusé de réception: Pour l’établissement: Lieu, date, heure: | Organe d’exécution officiel: Lieu, date, heure: |  |  |
 | Annonce à l’autorité cantonale | Oui | Non |  |
 | Autres remarques et indications voir au verso | Oui | Non |  |
 
@@ -1315,41 +1464,47 @@ Annexe 12
 
 (art. 11, let. c)
 
+Recto
+
 Canton:
 
 Rapport d’inspection
 
 Commune:
 
-| Abattoir | Vétérinaire officiel |  |  |  |  |  |  |
+| Abattoir | Vétérinaire officiel |
+|---|---|
+| Numéro de contrôle (N° BDTA): | Nom: |
+| Établissement: | Prénom: |
+| Adresse: | Adresse: |
+| NPA/Lieu: | NPA/Lieu: |
+| Tél.: | Tél.: |
+
+|  |  |  | Révisions |  |  |  |
+|---|---|---|---|---|---|---|
+| Autorisation d’exploiter |  |  | Révisions |  |  |  |
+
+|  | Bovin | Mouton | Chèvre | Porc | Animal de l’espèce équine | Volaille domestique | Autre |
 |---|---|---|---|---|---|---|---|
-| Numéro de contrôle (N° BDTA): | Nom: |  |  |  |  |  |  |
-| Établissement: | Prénom: |  |  |  |  |  |  |
-| Adresse: | Adresse: |  |  |  |  |  |  |
-| NPA/Lieu: | NPA/Lieu: |  |  |  |  |  |  |
-| Tél.: | Tél.: |  |  |  |  |  |  |
-|  |  |  | Révisions |  |  |  |  |
-| Autorisation d’exploiter |  |  | Révisions |  |  |  |  |
-|  | bovin | mouton | chèvre | porc | cheval | volaille | autres |
 | Étourdissement* |  |  |  |  |  |  |  |
 | Cadence** |  |  |  |  |  |  |  |
 | * P = pistolet à tige perforante | D = dioxyde de carbone |  |  |  |  |  |  |
-| E = électrique (manuel) | R = électrique (restrainer) |  |  |  |  |  |  |
-| ** Nbre d’animaux par heure |  |  |  |  |  |  |  |
+| E = électrique (manuel) | R = électrique (*restrainer*) |  |  |  |  |  |  |
+| ** Nombre d’animaux par heure |  |  |  |  |  |  |  |
 
-| Évaluation lors de l’inspection | en ordre |  | remarques |  |  |
+| Évaluation lors de l’inspection | En ordre |  | Remarques |  |  |
 |---|---|---|---|---|---|
 | Personnel | Oui | Non |  |  |  |
 | Enceinte, clôture | Oui | Non |  |  |  |
-| Nettoyage et désinfection | véhicules de transport des animaux | Oui | Non |  |  |
-|  | véhicules de transport des viandes | Oui | Non |  |  |
-| Rampes pour animaux/locaux de stabulation | Oui | Non |  |  |  |
+| Nettoyage et désinfection | Véhicules de transport des animaux | Oui | Non |  |  |
+|  | Véhicules de transport des viandes | Oui | Non |  |  |
+| Rampes pour animaux / locaux de stabulation | Oui | Non |  |  |  |
 | Local d’abattage | Oui | Non |  |  |  |
 | Cadences d’abattage | Oui | Non |  |  |  |
 | Installations pour l’étourdissement | Oui | Non |  |  |  |
-| Vidange de l’estomac/des intestins | Oui | Non |  |  |  |
+| Vidange de l’estomac / des intestins | Oui | Non |  |  |  |
 | Traitement des abats | Oui | Non |  |  |  |
-| Locaux de réfrigération et de surgélation | Oui | Non |  |  |  |
+| Locaux de réfrigération et de congélation | Oui | Non |  |  |  |
 | Expédition | Oui | Non |  |  |  |
 | Locaux du personnel | Oui | Non |  |  |  |
 | Entrepôts de matériel | Oui | Non |  |  |  |
@@ -1434,13 +1589,15 @@ Le soussigné atteste:
 
 ## 3 Déclaration relative à l’examen effectué après la mise à mort
 
-- [tab] Nom et adresse de la personne formée
-- [tab] Le soussigné confirme:
-- A. [F0A3] que le corps de l’animal et les viscères ne présentent aucune caractéristique indiquant que la viande pourrait comporter un risque sanitaire;
+Nom et adresse de la personne formée
+
+Le soussigné confirme:
+
+- A. ◻ que la carcasse et les viscères ne présentent aucune caractéristique indiquant que la viande pourrait comporter un risque sanitaire;
 
 ou
 
-- B. [F0A3] que le corps de l’animal, présentant les anomalies suivantes, doit faire l’objet d’un contrôle des viandes officiel avant d’être remis, le cas échéant, comme denrée alimentaire.
+- B. ◻ que la carcasse, présentant les anomalies suivantes, doit faire l’objet d’un contrôle des viandes officiel avant d’être remis, le cas échéant, comme denrée alimentaire.
 
 | Émis à | le | Signature |
 |---|---|---|
@@ -1448,26 +1605,34 @@ ou
 [^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 [^2]: RS 817.190
 [^3]: RS 916.401
-[^4]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1637).
-[^5]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1637).
+[^4]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 1).
+[^5]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 1).
 [^6]: Abrogé par le ch. I de l’O du DFI du 16 déc. 2016, avec effet au 1er mai 2017 (RO 2017 1637).
 [^7]: Nouvelle expression selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1637). Il a été tenu compte de cette mod. aux disp. mentionnées dans ce RO.
-[^8]: Abrogé par le ch. II 3 de l’O du 16 mai 2007, avec effet au 1er juil. 2007 (RO 2007 2711).
-[^9]: Nouvelle expression selon l’annexe 2 ch. 3 de l’O du 24 janv. 2007 (Formation dans le Service vétérinaire public), en vigueur depuis le 1er avril 2007 (RO 2007 561). Il a été tenu compte de cette mod. dans tout le texte.
-[^10]: Introduit par le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1637).
-[^11]: Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4811).
-[^12]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1637).
-[^13]: Nouvelle teneur selon le ch. I de l’O du DFI du 29 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5173).
-[^14]: [RO 2005 6191. RO 2007 2977 art. 7]. Voir actuellement l’O du 22 juin 2007 (RS 817.022.31).
-[^15]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1637).
-[^16]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1637).
-[^17]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1637).
-[^18]: [RO 1995 1703]
-[^19]: [RO 1995 1703]
-[^20]: RS 916.441.22
-[^21]: Le renvoi a été adapté en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^22]: Le renvoi a été adapté en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^23]: Nouvelle expression selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1637). Il a été tenu compte de cette mod. dans tout le texte.
-[^24]: RS 916.401
-[^25]: RS 817.190
-[^26]: [RO 1995 1703]
+[^8]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 1).
+[^9]: Abrogé par le ch. II 3 de l’O du 16 mai 2007, avec effet au 1er juil. 2007 (RO 2007 2711).
+[^10]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 1).
+[^11]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 1).
+[^12]: Nouvelle expression selon l’annexe 2 ch. 3 de l’O du 24 janv. 2007 (Formation dans le Service vétérinaire public), en vigueur depuis le 1er avril 2007 (RO 2007 561). Il a été tenu compte de cette mod. dans tout le texte.
+[^13]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 1).
+[^14]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 1).
+[^15]: Introduit par le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1637).
+[^16]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 1).
+[^17]: Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4811).
+[^18]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1637).
+[^19]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 1).
+[^20]: [RO 2005 6191. RO 2007 2977 art. 7]. Voir actuellement l’O du 25 nov. 2013 (RS 817.022.31).
+[^21]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1637).
+[^22]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 1).
+[^23]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 1).
+[^24]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 1).
+[^25]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 1).
+[^26]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1637).
+[^27]: [RO 1995 1703]
+[^28]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 1).
+[^29]: [RO 1995 1703]
+[^30]: RS 916.441.22
+[^31]: RS 916.441.22
+[^32]: RS 916.401
+[^33]: RS 817.190
+[^34]: [RO 1995 1703]
