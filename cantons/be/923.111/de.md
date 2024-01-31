@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "923.111"
 title: "Verordnung über die Fischerei"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/202028/de"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/253663/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19545"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Fischerei (FiV)
-vom 20.09.1995 (Stand 01.01.2020)
+vom 20.09.1995 (Stand 01.02.2024)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 32, Artikel 67 Absatz 3 sowie Artikel 68 des Fischereigesetzes vom 21. Juni 1995 (FiG)1),
@@ -23,8 +23,7 @@ auf Antrag der Volkswirtschaftsdirektion, *
 beschliesst:
 
 1 Patentgewässer
-Art. 1
-Stehende Gewässer
+Art. 1 Stehende Gewässer
 1
 Folgende Seen sind Patentgewässer:
 1. Brienzersee,
@@ -71,8 +70,7 @@ Folgender weiterer Gewässerabschnitt ist ein Patentgewässer: *
 
 Zihlkanal.
 
-Art. 2 *
-Fliessgewässer
+Art. 2 * Fliessgewässer
 1
 Folgende Fliessgewässer und Gewässerabschnitte mit gemischtem Fischbestand sind Patentgewässer:
 1.
@@ -122,8 +120,7 @@ an abwärts,
 23. Urbach,
 24. Zulg (ohne Kleine Zulg), vom Steinbrücklein auf Geissegg im Innereriz an
 abwärts.
-Art. 3
-Grenzgewässer
+Art. 3 Grenzgewässer
 1
 Die Berechtigung, in Grenzgewässern zu fischen, richtet sich nach den interkantonalen Vereinbarungen.
 2
@@ -132,8 +129,7 @@ Die Wirtschafts-, Energie- und Umweltdirektion ist zum Abschluss von Verträgen 
 3
 
 Der Inhalt der Verträge wird im Anhang der Direktionsverordnung über die Fischerei (FiDV) wiedergegeben.
-Art. 4
-Übrige Gewässer
+Art. 4 Übrige Gewässer
 1
 Die Zuflüsse der in den Artikeln 1 bis 3 genannten Gewässer sowie die durch
 diese Gewässer gespeisten Kanäle und die übrigen im Kanton gelegenen
@@ -170,8 +166,7 @@ Personen, die eine Ausbildung auf der Sekundarstufe II (namentlich Berufslehre o
 Fachhochschule oder Universität) absolvieren. *
 
 3 Patentbezug
-Art. 6
-Bezug von Angelfischerpatenten und Fischfangstatistiken *
+Art. 6 Bezug von Angelfischerpatenten und Fischfangstatistiken *
 1
 Angelfischerpatente können bezogen werden *
 a
@@ -193,25 +188,18 @@ zu machen. *
 
 Pro Angelfischerpatent darf nur eine einzige Fischfangstatistik bezogen und
 geführt werden. *
-Art. 7 *
-Tages- und Wochenkarten
+Art. 7 * Tages- und Wochenkarten
 1
 Während der Zeit vom 16. bis 31. März sind Tages- und Wochenkarten nur in
 den in Artikel 1 genannten Gewässern gültig.
-Art. 8 *
-Bezugsberechtigung für Angelfischerpatente zum Grundtarif
+Art. 8 * Bezugsberechtigung für Angelfischerpatente zum Grundtarif
 1
 Ein Angelfischerpatent zum Grundtarif gemäss Artikel 38 Absatz 1 Buchstaben a bis c FiG können nur Personen beziehen, die
-a
-b
-c
+a * in einer Berner Einwohnergemeinde niedergelassen sind,
+b * als Ausländerinnen und Ausländer in einer Berner Einwohnergemeinde
+angemeldet sind,
+c * zum Zwecke eines Studiums in einer Berner Gemeinde als Wochenaufenthalterinnen und Wochenaufenthalter angemeldet sind,
 d
-
-einen gültigen Niederlassungsausweis einer Berner Einwohnergemeinde
-haben,
-als Ausländerinnen und Ausländer in einer Berner Einwohnergemeinde
-angemeldet und im Besitze eines Ausweises B, C oder L sind,
-zum Zwecke eines Studiums in einer Berner Gemeinde als Wochenaufenthalterinnen oder Wochenaufenthalter angemeldet sind,
 in einem Kanton oder einer anderen Gebietskörperschaft niedergelassen
 sind, mit denen der Kanton Bern hinsichtlich Angelfischerpatentgebühren
 ein Gegenrechtsabkommen abgeschlossen hat, sofern sie die im Gegenrechtsabkommen vereinbarten Bedingungen erfüllen.
@@ -220,15 +208,13 @@ ein Gegenrechtsabkommen abgeschlossen hat, sofern sie die im Gegenrechtsabkommen
 
 923.111
 
-Art. 9
-Rückerstattung
+Art. 9 Rückerstattung
 1
 Die Verhinderung in der Ausübung der Fischerei gibt keinen Anspruch auf
 Rückerstattung der bezahlten Gebühren.
 
 3a Hegearbeit und Hegebeitrag *
-Art. 9a *
-Hegearbeit
+Art. 9a * Hegearbeit
 1
 Als Hegearbeit gemäss Artikel 43a Absatz 1 FiG gelten freiwillige Arbeiten an
 Regalgewässern. Darunter fallen insbesondere
@@ -249,8 +235,7 @@ f
 Informations- und Kommunikationsarbeiten zu fisch- und gewässerbezogenen Themen.
 2
 Die Hegearbeit ist persönlich zu leisten.
-Art. 9b *
-Hegebeitrag
+Art. 9b * Hegebeitrag
 1
 Der jährliche Hegebeitrag gemäss Artikel 43a Absatz 3 FiG beträgt 50 Franken.
 2
@@ -280,8 +265,7 @@ FiG ist.
 6
 
 4 Schutz vor Beeinträchtigungen
-Art. 10
-Eingriffe während der Schonzeit
+Art. 10 Eingriffe während der Schonzeit
 1
 Während den in der FiDV festgelegten Schonzeiten sind technische Eingriffe
 in Gewässer grundsätzlich verboten.
@@ -299,28 +283,27 @@ unverhältnismässigen Mehraufwand verbunden wäre und
 c
 wenn mittels Auflagen sichergestellt werden kann, dass keine übermässige Beeinträchtigung erfolgt.
 3
-Notarbeiten im Sinne von Artikel 7 der Wasserbauverordnung vom 15. November 19891) bedürfen keiner Ausnahmebewilligung. *
-Art. 11
-Örtliche und zeitliche Beschränkung der Wassersportaktivitäten *
+Notarbeiten im Sinne von Artikel 7 der Wasserbauverordnung vom 15. November 19892) bedürfen keiner Ausnahmebewilligung. *
+Art. 11 Örtliche und zeitliche Beschränkung der Wassersportaktivitäten *
 1
 Wassersportaktivitäten sind überall erlaubt mit Ausnahme der im Anhang 2 aufgeführten Gewässer und Gewässerabschnitte. *
 2
 
 Wassersportaktivitäten sind in der Zeit vom 16. April bis 30. September jeweils von 09.00 Uhr (frühestes Einwassern) bis 19.00 Uhr (spätestes Auswassern) erlaubt. Canyoning ist bis am 31. Oktober erlaubt. Vorbehalten bleiben
 abweichende jahreszeitliche Bestimmungen gemäss Anhang 2. *
-Art. 11a * Schwimmsport und Schifffahrt
+Art. 11a *
+Schwimmsport und Schifffahrt
 1
 Der Schwimmsport unterliegt keinen Beschränkungen.
 2
 
 Für die Ausübung von Wassersportaktivitäten, die der Schifffahrtsgesetzgebung unterstehen, gelten ausschliesslich deren Bestimmungen.
 Art. 11b *
-
 Beschränkung der Wassersportaktivitäten zur Abwehr von unmittelbaren Gefahren
 1
 Sind Gewässer oder Gewässerabschnitte unmittelbar gefährdet, kann das Fischereiinspektorat die nötigen Massnahmen zur Beschränkung der Wassersportaktivitäten mittels Allgemeinverfügung anordnen und im amtlichen Publikationsorgan veröffentlichen.
 
-1)
+2)
 
 BSG 751.111.1
 
@@ -328,16 +311,14 @@ BSG 751.111.1
 
 923.111
 
-Art. 12
-Fremde Arten, Rassen und Varietäten
+Art. 12 Fremde Arten, Rassen und Varietäten
 1
 Gesuche um Bewilligungen für das Einführen und Einsetzen von landes- und
 standortfremden Arten, Rassen und Varietäten von Fischen und Krebsen sind
 beim Fischereiinspektorat einzureichen.
 
 5 Beschränkungen und Beiträge
-Art. 13
-Zeitliche Beschränkungen der Ausübung der Fischerei
+Art. 13 Zeitliche Beschränkungen der Ausübung der Fischerei
 1
 Die Ausübung der Angelfischerei ist während der Dauer der Sommerzeit von
 24.00 Uhr bis 05.00 Uhr und während der Dauer der Winterzeit von 20.00 Uhr
@@ -346,17 +327,13 @@ bis 06.00 Uhr untersagt.
 
 Vorbehalten bleiben *
 
-a*
-b
-
-abweichende Fangvorschriften der Wirtschafts-, Energie- und Umweltdirektion für Gewässer mit bedeutenden Beständen an nachtaktiven Arten
+a * abweichende Fangvorschriften der Wirtschafts-, Energie- und Umweltdirektion für Gewässer mit bedeutenden Beständen an nachtaktiven Arten
 von Fischen und Krebsen,
+b
 Sonderbewilligungen des Fischereiinspektorats.
-
-Art. 14
-Beiträge
+Art. 14 Beiträge
 1
-Gesuche um Ausrichtung von Beiträgen gemäss Artikel 46 und 47 FiG 1) sind
+Gesuche um Ausrichtung von Beiträgen gemäss Artikel 46 und 47 FiG 3) sind
 beim Fischereiinspektorat einzureichen.
 2
 
@@ -364,17 +341,15 @@ Die Höhe der Leistungen oder der Provisionen an vertraglich beigezogene
 Dritte sind im Vertrag festzulegen. *
 
 6 Ausführungs-, Übergangs- und Schlussbestimmungen
-Art. 15
-Zuständigkeit der Wirtschafts-, Energie- und Umweltdirektion *
+Art. 15 Zuständigkeit der Wirtschafts-, Energie- und Umweltdirektion *
 1
 Die Wirtschafts-, Energie- und Umweltdirektion ist zum Erlass der Ausführungsbestimmungen gemäss Artikel 68 Absatz 2 Buchstaben e bis u FiG berechtigt. *
-Art. 16
-Änderung eines Erlasses
+Art. 16 Änderung eines Erlasses
 1
-Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung2) wird wie folgt geändert:
+Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung4) wird wie folgt geändert:
 
-1)
-2)
+3)
+4)
 
 BSG 923.11
 BSG 154.21
@@ -383,8 +358,7 @@ BSG 154.21
 
 8
 
-Art. 17
-Aufhebung von Erlassen
+Art. 17 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
@@ -404,8 +378,7 @@ Verordnung vom 17. Mai 1977 über den Fang von Köderfischen und
 Fischnährtieren,
 Fischereiordnung vom 22. Juni 1988.
 
-Art. 18
-Inkrafttreten
+Art. 18 Inkrafttreten
 1
 Diese Verordnung tritt zusammen mit dem Fischereigesetz in Kraft.
 
@@ -662,6 +635,9 @@ Beschluss
 16.10.2019
 16.10.2019
 16.10.2019
+06.12.2023
+06.12.2023
+06.12.2023
 
 10
 Inkrafttreten
@@ -674,6 +650,9 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.02.2024
+01.02.2024
+01.02.2024
 
 Element
 Art. 15
@@ -685,6 +664,9 @@ Art. A1-2
 Art. A1-3
 Art. A1-4
 Anhang 2
+Art. 8 Abs. 1, a
+Art. 8 Abs. 1, b
+Art. 8 Abs. 1, c
 
 Änderung
 Titel geändert
@@ -696,6 +678,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 19-081
@@ -707,6 +692,9 @@ BAG-Fundstelle
 19-081
 19-081
 19-081
+24-009
+24-009
+24-009
 
 11
 
@@ -734,6 +722,9 @@ Art. 6 Abs. 4
 Art. 6 Abs. 5
 Art. 7
 Art. 8
+Art. 8 Abs. 1, a
+Art. 8 Abs. 1, b
+Art. 8 Abs. 1, c
 Titel 3a
 Art. 9a
 Art. 9b
@@ -753,9 +744,6 @@ Titel T1
 Art. T1-1
 Titel A1
 Titel A1
-Art. A1-0
-Art. A1-0
-Art. A1-1
 
 Beschluss
 20.09.1995
@@ -778,6 +766,9 @@ Beschluss
 26.08.2009
 26.08.2009
 26.08.2009
+06.12.2023
+06.12.2023
+06.12.2023
 16.10.2019
 16.10.2019
 16.10.2019
@@ -797,9 +788,6 @@ Beschluss
 26.08.2009
 30.01.2002
 16.10.2019
-30.01.2002
-16.10.2019
-30.01.2002
 
 Inkrafttreten
 01.01.1996
@@ -822,6 +810,9 @@ Inkrafttreten
 01.11.2009
 01.11.2009
 01.11.2009
+01.02.2024
+01.02.2024
+01.02.2024
 01.01.2020
 01.01.2020
 01.01.2020
@@ -841,9 +832,6 @@ Inkrafttreten
 01.11.2009
 01.04.2002
 01.01.2020
-01.04.2002
-01.01.2020
-01.04.2002
 
 Änderung
 Erstfassung
@@ -866,6 +854,9 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -885,9 +876,6 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
-eingefügt
-aufgehoben
-eingefügt
 
 BAG-Fundstelle
 95-63
@@ -910,6 +898,9 @@ BAG-Fundstelle
 09-93
 09-93
 09-93
+24-009
+24-009
+24-009
 19-081
 19-081
 19-081
@@ -929,12 +920,12 @@ BAG-Fundstelle
 09-93
 02-12
 19-081
-02-12
-19-081
-02-12
 
 923.111
 Element
+Art. A1-0
+Art. A1-0
+Art. A1-1
 Art. A1-1
 Art. A1-2
 Art. A1-2
@@ -947,6 +938,9 @@ Anhang 2
 
 12
 Beschluss
+30.01.2002
+16.10.2019
+30.01.2002
 16.10.2019
 30.01.2002
 16.10.2019
@@ -958,6 +952,9 @@ Beschluss
 16.10.2019
 
 Inkrafttreten
+01.04.2002
+01.01.2020
+01.04.2002
 01.01.2020
 01.04.2002
 01.01.2020
@@ -969,6 +966,9 @@ Inkrafttreten
 01.01.2020
 
 Änderung
+eingefügt
+aufgehoben
+eingefügt
 aufgehoben
 eingefügt
 aufgehoben
@@ -980,6 +980,9 @@ geändert
 eingefügt
 
 BAG-Fundstelle
+02-12
+19-081
+02-12
 19-081
 02-12
 19-081
