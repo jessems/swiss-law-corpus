@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "214.320"
 title: "Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/222916/de"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/240344/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3736"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Amtliche Vermessung: Verordnung
 
 Verordnung über die amtliche Vermessung
 (VOAV)
-Vom 7. August 2012 (Stand 1. September 2020)
+Vom 7. August 2012 (Stand 1. Februar 2024)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Bundesgesetz über Geoinformation (GeoIG) vom 5. Oktober 2007 1), die Verordnung über Geoinformation (GeoIV) vom 21. Mai 2008 2), die Verordnung über die geografischen Namen (GeoNV) vom 21. Mai 2008 3), die Verordnung über die amtliche Vermessung (VAV) vom 18.
 November 1992 4), die Technische Verordnung des VBS über die amtliche Vermessung (TVAV) vom
@@ -24,7 +24,7 @@ Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 9. Dez
 das Geoinformationsgesetz (KGeoIG) vom 16. November 2011 8), die Verordnung über die Inanspruchnahme der Allmend (Allmendverordnung) vom 4. August 2009 9), das Bau- und Planungsgesetz
 (BPG) vom 17. November 1999 10), die Bau- und Planungsverordnung (BPV) vom 19. Dezember
 2000 11) und Art. 660a und 660b des Schweizerische Zivilgesetzbuches (ZGB) vom 10. Dezember
-1907 12), 13)
+1907 12), *
 beschliesst:
 
 A. Allgemeine Bestimmungen
@@ -36,7 +36,7 @@ Anwendbares Recht
 Die amtliche Vermessung wird nach den Vorschriften des Bundes über die amtliche Vermessung und
 den ergänzenden kantonalen Erlassen geführt.
 2
-Für die Regelung der Organisation der amtlichen Vermessung gelten unter Vorbehalt der Vorschriften der Bundesgesetzgebung die allgemeinen Bestimmungen des kantonalen Geoinformationsgesetzes
+Für die Regelung der Organisation der amtlichen Vermessung gelten unter Vorbehalt der Vorschrif ten der Bundesgesetzgebung die allgemeinen Bestimmungen des kantonalen Geoinformationsgesetzes
 (KGeoIG) und der kantonalen Geoinformationsverordnung (KGeoIV).
 1
 
@@ -53,6 +53,9 @@ Planung und Umsetzung (Art. 31 GeoIG und Art. 3 VAV)
 
 Das Grundbuch- und Vermessungsamt plant die Umsetzung aufgrund der langfristigen Vorgaben des
 Bundes und der kantonalen Anforderungen.
+2
+Das Bau- und Verkehrsdepartement schliesst mit dem Bund mehrjährige Programmvereinbarungen
+ab.
 1
 
 1)
@@ -67,7 +70,6 @@ Bundes und der kantonalen Anforderungen.
 10)
 11)
 12)
-13)
 
 SR 510.62.
 SR 510.620.
@@ -81,7 +83,6 @@ SG 724.140.
 SG 730.100.
 SG 730.110.
 SR 210.
-Ingress in der Fassung von Ziff. II des RRB vom 13. 8. 2013 (wirksam seit 1. 11. 2013).
 
 1
 
@@ -89,12 +90,9 @@ Amtliche Vermessung: Verordnung
 
 214.320
 
-Das Bau- und Verkehrsdepartement schliesst mit dem Bund mehrjährige Programmvereinbarungen
-ab.
-3
 Die jährlich durchzuführenden Arbeiten werden mit einer Leistungsvereinbarung zwischen dem
 Bund und dem Grundbuch- und Vermessungsamt geregelt.
-2
+3
 
 § 4
 
@@ -109,7 +107,7 @@ Kanton obliegen (Kantonsvermessung) und nicht in eine andere Zuständigkeit fall
 
 Abgeltungen durch den Bund (Art. 48 Abs. 2 VAV)
 
-Die Entschädigungen für die Arbeiten, die der Kanton selber ausführt, richten sich nach den gelten den Honoraransätzen im amtlichen Vermessungswesen (vgl. § 52 V EGzZGB) unter Vorbehalt der
+Die Entschädigungen für die Arbeiten, die der Kanton selber ausführt, richten sich nach den geltenden Honoraransätzen im amtlichen Vermessungswesen (vgl. § 52 V EGzZGB) unter Vorbehalt der
 Genehmigung des Bundes.
 1
 
@@ -134,7 +132,7 @@ in der Regel vorher anzuzeigen.
 Vor der Errichtung von Vermessungsfixpunkten auf Privatgrundstüken hat sich das Grundbuch- und
 Vermessungsamt mit den Grundeigentümerinnen und Grundeigentümern über den Standort zu verständigen. Kommt eine Einigung innert zehn Tagen nicht zustande, so ist das Bau- und Verkehrsdepartement zu benachrichtigen.
 3
-Massgebend für das Verfahren bei Errichtung von Vermessungsfixpunkten auf Allmend ist die Ver ordnung über die Inanspruchnahme der Allmend (Allmendverordnung) vom 4. August 2009.
+Massgebend für das Verfahren bei Errichtung von Vermessungsfixpunkten auf Allmend ist die Verordnung über die Inanspruchnahme der Allmend (Allmendverordnung) vom 4. August 2009.
 1
 
 II. Kantonale Mehranforderungen und Ergänzungen (Art. 7 Abs. 3 und Art. 10 VAV)
@@ -143,18 +141,16 @@ II. Kantonale Mehranforderungen und Ergänzungen (Art. 7 Abs. 3 und Art. 10 VAV)
 
 Kantonale Ergänzungen der amtlichen Vermessung
 
-Der kantonale Objektkatalog ergänzt jenen des Bundes wie folgt: 14)
+Der kantonale Objektkatalog ergänzt jenen des Bundes wie folgt: *
 a)
 Informationsebene Servitute (Dienstbarkeitsgrenzen),
-b) 15)
+b) *
 …
-16)
-c)
+c) *
 …
-d) 17)
+d) *
 …
-18)
-e)
+e) *
 …
 f)
 Leitungskataster,
@@ -163,46 +159,34 @@ g)
 h)
 weitere Themen und Objekte können aufgenommen werden.
 
-14)
-15)
-16)
-17)
-18)
-
-Fassung vom 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
-Aufgehoben am 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
-Aufgehoben am 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
-Aufgehoben am 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
-Aufgehoben am 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
+Zusätzlich zu den Informationsebenen nach Bundesrecht werden im Plan für das Grundbuch folgende
+Themen dargestellt: *
+a) *
+Servitute (Dienstbarkeitsgrenzen),
+b) *
+statische Waldgrenzen,
+c) *
+Strassen- und Weglinien,
+d) *
+Baulinien,
+2
 
 2
 
 Amtliche Vermessung: Verordnung
 
+e) *
+
 214.320
 
-Zusätzlich zu den Informationsebenen nach Bundesrecht werden im Plan für das Grundbuch folgende
-Themen dargestellt: 19)
-a) 20)
-Servitute (Dienstbarkeitsgrenzen),
-21)
-b)
-statische Waldgrenzen,
-c) 22)
-Strassen- und Weglinien,
-23)
-d)
-Baulinien,
-e) 24)
 Bäume im öffentlichen Raum.
-2
 
 Das Grundbuch- und Vermessungsamt legt im Rahmen der Vorschriften die Datenbeschreibung und
-die Objektdefinitionen sowie den Detaillierungsgrad fest und sorgt für die Kompatibilität mit kantonalen Informationssystemen. 25)
+die Objektdefinitionen sowie den Detaillierungsgrad fest und sorgt für die Kompatibilität mit kantonalen Informationssystemen. *
 4
 Das Grundbuch- und Vermessungsamt kann Strassen- und Luftaufnahmen zur Dokumentation und
 Vermessung von Objekten im öffentlichen Interesse erfassen. Das Grundbuch- und Vermessungsamt
-kann die Luftaufnahmen der Öffentlichkeit zur Verfügung stellen sowie die Strassenaufnahmen anderen öffentlichen Organen für die Erfüllung ihrer gesetzlichen Aufgabe in anonymisierter Form bereitstellen. 26)
+kann die Luftaufnahmen der Öffentlichkeit zur Verfügung stellen sowie die Strassenaufnahmen anderen öffentlichen Organen für die Erfüllung ihrer gesetzlichen Aufgabe in anonymisierter Form bereitstellen. *
 3
 
 § 9
@@ -254,38 +238,15 @@ Verlegung von Kantons- und Gemeindegrenzen
 Den zuständigen Behörden ist eine Verlegung der Kantons- und Gemeindegrenzen in der Regel dann
 zu beantragen, wenn damit die Durchschneidung von Grundstücken beseitigt oder vermindert und
 gleichzeitig ein unveränderlicher und einfacher Grenzverlauf gesichert wird.
-1
-
-19)
-20)
-21)
-22)
-23)
-24)
-25)
-26)
-
-Fassung vom 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
-Eingefügt am 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
-Eingefügt am 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
-Eingefügt am 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
-Eingefügt am 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
-Eingefügt am 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
-Fassung vom 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
-Eingefügt am 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
-
-3
-
-Amtliche Vermessung: Verordnung
-
-214.320
-
-Die Grenzverlegungspläne sind gemäss den Weisungen der zuständigen Vermessungsbehörden darzustellen.
 2
+Die Grenzverlegungspläne sind gemäss den Weisungen der zuständigen Vermessungsbehörden darzustellen.
+1
 
 IV. Anbringen von Grenzzeichen
 § 15
 1
+
+Lage der Grenzzeichen (Art. 12 VAV und § 20 KGeoIG)
 
 Zu vermarken sind:
 a)
@@ -294,15 +255,19 @@ b)
 die Grenzen der öffentlichen Strassen, Plätze und Wege (Allmendgrenzen);
 c)
 die Kantons- und Gemeindegrenzen;
+3
+
+Amtliche Vermessung: Verordnung
+
 d)
-die Dienstbarkeitsgrenzen, sofern die Vermarkung vereinbart ist oder von den Beteiligten
-verlangt wird.
 
 § 16
 1
 
-Lage der Grenzzeichen (Art. 12 VAV und § 20 KGeoIG)
+214.320
 
+die Dienstbarkeitsgrenzen, sofern die Vermarkung vereinbart ist oder von den Beteiligten
+verlangt wird.
 Material der Grenzzeichen (Art. 12 VAV)
 
 Verwendung finden vom Grundbuch- und Vermessungsamt zugelassene Grenzzeichen.
@@ -356,13 +321,7 @@ Anteilsmässige Kostenpflicht
 Bei Grundstücken, die durch gemeinsame Grenzpunkte definiert sind, werden die Vermarkungskosten den beteiligten Grundeigentümerinnen und Grundeigentümern anteilsmässig belastet.
 1
 
-4
-
-Amtliche Vermessung: Verordnung
-
 § 21
-
-214.320
 
 Kostenübernahme bei Staatsliegenschaften und Allmend
 
@@ -374,6 +333,12 @@ Die anteilmässigen Vermarkungskosten für alle Grenzpunkte der Gemeindeallmend 
 den zuständigen Stellen in Rechnung gestellt.
 1
 
+4
+
+Amtliche Vermessung: Verordnung
+
+214.320
+
 C. Erneuerung
 VI. Allgemeine Bestimmungen
 § 22
@@ -383,12 +348,11 @@ Aufgaben des Grundbuch- und Vermessungsamtes
 Dem Grundbuch- und Vermessungsamt obliegt die Durchführung von Erneuerungsarbeiten sowie die
 Erstellung dafür notwendiger Vorprojekte.
 2
-Bei der Vergabe von Aufträgen ist das Gesetz über öffentliche Beschaffungen (Beschaffungsgesetz)
-vom 20. Mai 1999 anzuwenden.
+Bei der Vergabe von Aufträgen ist die Gesetzgebung über das öffentliche Beschaffungswesen anzu wenden. *
 1
 
 VII. Flächenmasse
-§ 23 27)
+§ 23 *
 
 …
 
@@ -428,16 +392,6 @@ der Verifikationsbericht,
 d)
 das Verzeichnis der erledigten Einsprachen und der hängigen Beschwerden.
 
-27)
-
-§ 23 aufgehoben durch Ziff. II des RRB vom 13. 8. 2013 (wirksam seit 1. 11. 2013).
-
-5
-
-Amtliche Vermessung: Verordnung
-
-214.320
-
 X. Gebiete mit dauernden Bodenverschiebungen
 § 26
 
@@ -448,17 +402,24 @@ Der Regierungsrat stellt durch Verfügung diejenigen Grundstücke fest, die in e
 2
 Gestützt auf die Verfügungen sowie auf Anmeldung des Bau- und Verkehrsdepartements erhalten die
 betroffenen Grundstücke im Grundbuch die Anmerkung «Gebiet mit dauernden Bodenverschiebungen».
-3
+1
+
+5
+
+Amtliche Vermessung: Verordnung
+
+214.320
+
 Werden Grenzen infolge von Bodenverschiebungen unzweckmässig, so kann jede betroffene Grundeigentümerschaft oder das Gemeinwesen verlangen, dass sie neu festgesetzt werden. Das Grundbuchund Vermessungsamt führt die notwendigen Neuvermessungsarbeiten und das Umlegungs- oder
 Grenzbereinigungsverfahren durch.
-1
+3
 
 D. Nachführung
 § 27
 
 Auftrag des Grundbuch- und Vermessungsamts (Art. 22 bis 24 VAV)
 
-Die laufende sowie die periodische Nachführung der Bestandteile der amtlichen Vermessung und ih rer kantonalen Ergänzungen obliegen dem Grundbuch- und Vermessungsamt.
+Die laufende sowie die periodische Nachführung der Bestandteile der amtlichen Vermessung und ihrer kantonalen Ergänzungen obliegen dem Grundbuch- und Vermessungsamt.
 1
 
 § 28
@@ -476,7 +437,7 @@ Vermessungsamt von allen Änderungen Kenntnis zu geben, die eine örtliche Aufna
 z.B. die Erstellung von Neu- und Umbauten oder der Abbruch von Gebäuden.
 4
 Meldepflichtig bei Veränderungen sind:
-a) 28)
+a) *
 die Gemeinden und kantonalen Behörden gemäss ihren Zuständigkeiten über Bau- und
 Strassenlinien, Hausnummern sowie den öffentlichen Raum betreffend Bauten, Einrichtungen und Bäume,
 b)
@@ -499,41 +460,35 @@ Betriebe sowie Private, welche Leitungen im öffentlichen Raum bauen oder betrei
 1
 
 § 29
-1
 
 Fristen für die Nachführung (Art. 23 und 24 VAV)
+
+1
 
 Für die laufende Nachführung gelten grundsätzlich folgende Fristen:
 a)
 Informationsebenen «Liegenschaften» und «Servitute»: innert Wochenfrist seit der Eintragungsmeldung durch das Grundbuch,
+b)
+bewilligungspflichtige bauliche Veränderungen sowie weitere bauliche Veränderungen,
+die eine Nachführung des Datenbestandes der amtlichen Vermessung erfordern: innert eines Jahres seit der Meldung der Fertigstellung,
+c)
+Leitungen: innert Wochenfrist nach der Feldvermessung,
+d)
+alle übrigen Datenebenen: innert Monatsfrist seit der Meldung durch die zuständigen Behörden.
+e)
+Projektierte Mutationen der Informationsebene «Liegenschaften» und «Servitute»:
+Grundbuchanmeldung innert drei Jahren nach Ablieferung der Mutationsakten. Unterbleibt die fristgerechte Anmeldung beim Grundbuch, erfolgt die Löschung der projektierten Mutation von Amtes wegen.
 
-28)
+2
 
-Fassung vom 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
-
+Die periodische Nachführung erfolgt mindestens alle 12 Jahre.
 6
 
 Amtliche Vermessung: Verordnung
 
-b)
-c)
-d)
-e)
-
-2
+§ 30
 
 214.320
-
-bewilligungspflichtige bauliche Veränderungen sowie weitere bauliche Veränderungen,
-die eine Nachführung des Datenbestandes der amtlichen Vermessung erfordern: innert eines Jahres seit der Meldung der Fertigstellung,
-Leitungen: innert Wochenfrist nach der Feldvermessung,
-alle übrigen Datenebenen: innert Monatsfrist seit der Meldung durch die zuständigen Behörden.
-Projektierte Mutationen der Informationsebene «Liegenschaften» und «Servitute»:
-Grundbuchanmeldung innert drei Jahren nach Ablieferung der Mutationsakten. Unterbleibt die fristgerechte Anmeldung beim Grundbuch, erfolgt die Löschung der projektierten Mutation von Amtes wegen.
-
-Die periodische Nachführung erfolgt mindestens alle 12 Jahre.
-
-§ 30
 
 Nachführung und Grundbuch (Art. 25 VAV)
 
@@ -543,7 +498,7 @@ Es stellt die Übereinstimmung zwischen der amtlichen Vermessung, den kantonalen
 und dem Grundbuch sicher.
 3
 Die Allmendparzellen können vom Grundbuch- und Vermessungsamt von Amtes wegen auf einen
-einfachen Grenzverlauf angepasst werden. 29)
+einfachen Grenzverlauf angepasst werden. *
 1
 
 E. Unterhalt (Art. 31 Abs. 1 VAV)
@@ -553,7 +508,7 @@ Bestand der Vermessung und Strafbestimmungen
 
 Die Grundeigentümerinnen und Grundeigentümer haben die Grenzzeichen und Vermessungsfixpunkte vor Schaden zu bewahren und dem Grundbuch- und Vermessungsamt von allfälligen Beschädigungen Mitteilung zu machen.
 2
-Grenzverrückung sowie Beseitigung von Vermessungszeichen und staatlichen Grenzzeichen sind gemäss Art. 256 und Art. 257 des Strafgesetzbuches vom 21. Dezember 1937 strafbar. 30)
+Grenzverrückung sowie Beseitigung von Vermessungszeichen und staatlichen Grenzzeichen sind gemäss Art. 256 und Art. 257 des Strafgesetzbuches vom 21. Dezember 1937 strafbar. *
 1
 
 § 32
@@ -572,7 +527,7 @@ Es regelt das Verfahren, wenn durch Erneuerung von Hoheitsgrenzen Änderungen an
 
 Grenzzeichen (§ 52 VO EG ZGB)
 
-Die Grundeigentümerinnen und Grundeigentümer tragen die Kosten des Unterhalts für die Grenzzei chen ihrer Grundstücke.
+Die Grundeigentümerinnen und Grundeigentümer tragen die Kosten des Unterhalts für die Grenzzeichen ihrer Grundstücke.
 1
 
 § 34
@@ -583,19 +538,7 @@ Durch Bauarbeiten beschädigte oder zerstörte Vermessungszeichen und Grenzzeich
 das Grundbuch- und Vermessungsamt zu Lasten der Bauherrschaft rekonstruiert.
 1
 
-29)
-30)
-
-Eingefügt am 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
-Fassung vom 5. Mai 2020, in Kraft seit 1. Juli 2020 (KB 09.05.2020)
-
-7
-
-Amtliche Vermessung: Verordnung
-
 § 35
-
-214.320
 
 Daten, Akten und Verzeichnisse (Art. 85 und 87 TVAV)
 
@@ -616,6 +559,12 @@ a)
 sämtlicher technischer Dokumente, die nicht der Nachführung unterliegen,
 b)
 der abgelösten Bestandteile der amtlichen Vermessung in Absprache mit dem Staatsarchiv.
+
+7
+
+Amtliche Vermessung: Verordnung
+
+214.320
 
 F. Kantonale Nomenklaturkommission
 § 37
@@ -663,6 +612,440 @@ Schlussbestimmung
 Diese Verordnung ist zu publizieren. Sie wird am 1. September 2012 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung über die amtliche Vermessung (VOAV) vom 16. Dezember 2003 aufgehoben.
 
 8
+
+214.320
+
+Amtliche Vermessung: Verordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+07.08.2012
+
+01.09.2012
+
+Erlass
+
+Erstfassung
+
+KB 11.08.2012
+
+13.08.2013
+
+01.11.2013
+
+Ingress
+
+geändert
+
+-
+
+13.08.2013
+
+01.11.2013
+
+§ 23
+
+aufgehoben
+
+-
+
+22.05.2018
+
+01.01.2019
+
+§ 8 Abs. 1
+
+geändert
+
+KB 26.05.2018
+
+22.05.2018
+
+01.01.2019
+
+§ 8 Abs. 1, lit. b)
+
+aufgehoben
+
+KB 26.05.2018
+
+22.05.2018
+
+01.01.2019
+
+§ 8 Abs. 1, lit. c)
+
+aufgehoben
+
+KB 26.05.2018
+
+22.05.2018
+
+01.01.2019
+
+§ 8 Abs. 1, lit. e)
+
+aufgehoben
+
+KB 26.05.2018
+
+22.05.2018
+
+01.01.2019
+
+§ 8 Abs. 2
+
+geändert
+
+KB 26.05.2018
+
+22.05.2018
+
+01.01.2019
+
+§ 8 Abs. 2, lit. a)
+
+eingefügt
+
+KB 26.05.2018
+
+22.05.2018
+
+01.01.2019
+
+§ 8 Abs. 2, lit. b)
+
+eingefügt
+
+KB 26.05.2018
+
+22.05.2018
+
+01.01.2019
+
+§ 8 Abs. 2, lit. c)
+
+eingefügt
+
+KB 26.05.2018
+
+22.05.2018
+
+01.01.2019
+
+§ 8 Abs. 2, lit. d)
+
+eingefügt
+
+KB 26.05.2018
+
+22.05.2018
+
+01.01.2019
+
+§ 8 Abs. 2, lit. e)
+
+eingefügt
+
+KB 26.05.2018
+
+22.05.2018
+
+01.01.2019
+
+§ 8 Abs. 3
+
+geändert
+
+KB 26.05.2018
+
+22.05.2018
+
+01.01.2019
+
+§ 8 Abs. 4
+
+eingefügt
+
+KB 26.05.2018
+
+05.05.2020
+
+01.07.2020
+
+§ 31 Abs. 2
+
+geändert
+
+KB 09.05.2020
+
+25.08.2020
+
+01.09.2020
+
+§ 8 Abs. 1, lit. d)
+
+aufgehoben
+
+KB 29.08.2020
+
+25.08.2020
+
+01.09.2020
+
+§ 28 Abs. 4, lit. a)
+
+geändert
+
+KB 29.08.2020
+
+25.08.2020
+
+01.09.2020
+
+§ 30 Abs. 3
+
+eingefügt
+
+KB 29.08.2020
+
+12.12.2023
+
+01.02.2024
+
+§ 22 Abs. 2
+
+geändert
+
+KB 24.01.2024
+
+9
+
+214.320
+
+Amtliche Vermessung: Verordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+07.08.2012
+
+01.09.2012
+
+Erstfassung
+
+KB 11.08.2012
+
+Ingress
+
+13.08.2013
+
+01.11.2013
+
+geändert
+
+-
+
+§ 8 Abs. 1
+
+22.05.2018
+
+01.01.2019
+
+geändert
+
+KB 26.05.2018
+
+§ 8 Abs. 1, lit. b)
+
+22.05.2018
+
+01.01.2019
+
+aufgehoben
+
+KB 26.05.2018
+
+§ 8 Abs. 1, lit. c)
+
+22.05.2018
+
+01.01.2019
+
+aufgehoben
+
+KB 26.05.2018
+
+§ 8 Abs. 1, lit. d)
+
+25.08.2020
+
+01.09.2020
+
+aufgehoben
+
+KB 29.08.2020
+
+§ 8 Abs. 1, lit. e)
+
+22.05.2018
+
+01.01.2019
+
+aufgehoben
+
+KB 26.05.2018
+
+§ 8 Abs. 2
+
+22.05.2018
+
+01.01.2019
+
+geändert
+
+KB 26.05.2018
+
+§ 8 Abs. 2, lit. a)
+
+22.05.2018
+
+01.01.2019
+
+eingefügt
+
+KB 26.05.2018
+
+§ 8 Abs. 2, lit. b)
+
+22.05.2018
+
+01.01.2019
+
+eingefügt
+
+KB 26.05.2018
+
+§ 8 Abs. 2, lit. c)
+
+22.05.2018
+
+01.01.2019
+
+eingefügt
+
+KB 26.05.2018
+
+§ 8 Abs. 2, lit. d)
+
+22.05.2018
+
+01.01.2019
+
+eingefügt
+
+KB 26.05.2018
+
+§ 8 Abs. 2, lit. e)
+
+22.05.2018
+
+01.01.2019
+
+eingefügt
+
+KB 26.05.2018
+
+§ 8 Abs. 3
+
+22.05.2018
+
+01.01.2019
+
+geändert
+
+KB 26.05.2018
+
+§ 8 Abs. 4
+
+22.05.2018
+
+01.01.2019
+
+eingefügt
+
+KB 26.05.2018
+
+§ 22 Abs. 2
+
+12.12.2023
+
+01.02.2024
+
+geändert
+
+KB 24.01.2024
+
+§ 23
+
+13.08.2013
+
+01.11.2013
+
+aufgehoben
+
+-
+
+§ 28 Abs. 4, lit. a)
+
+25.08.2020
+
+01.09.2020
+
+geändert
+
+KB 29.08.2020
+
+§ 30 Abs. 3
+
+25.08.2020
+
+01.09.2020
+
+eingefügt
+
+KB 29.08.2020
+
+§ 31 Abs. 2
+
+05.05.2020
+
+01.07.2020
+
+geändert
+
+KB 09.05.2020
+
+10
 
 Anhang 214.320
 
