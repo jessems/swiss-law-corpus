@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.3"
 title: "Direktionsverordnung über die Berechtigungen der Sicherheitsdirektion für die zentralen Personendatensammlungen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224142/de"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/242834/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33854"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Berechtigungen der Sicherheitsdirektion für die zentralen
 Personendatensammlungen (PDS DV SID)
-vom 07.02.2022 (Stand 01.01.2023)
+vom 07.02.2022 (Stand 01.02.2024)
 
 Die Sicherheitsdirektion des Kantons Bern,
 gestützt auf Artikel 8 des Gesetzes vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)1), Artikel
@@ -41,10 +41,12 @@ a
 b
 c
 
+1)
+
 Unterstellte Organisationseinheiten,
 Beaufsichtigte selbstständige Trägerinnen und Träger öffentlicher Aufgaben,
 Beauftragte, die im Auftrag der Behörde Personendaten bearbeiten (Art.
-16 des Datenschutzgesetzes vom 19. Februar 1986 [KDSG] 4)).
+16 des Datenschutzgesetzes vom 19. Februar 1986 [KDSG]4)).
 
 BSG 152.05
 BSG 152.051
@@ -54,18 +56,17 @@ BSG 152.052
 BSG 152.04
 * Änderungstabellen am Schluss des Erlasses
 22-006
-1)
 2)
 
 152.053.3
 
 2
 
+2
+
 Die berechtigten Einheiten, Funktionen und Systeme sowie die Funktionen,
 die einen Antrag zur Errichtung eines Benutzerkontos stellen dürfen, werden
 pro zentrale Personendatensammlung in den nachfolgend genannten Anhängen aufgeführt:
-2
-
 a
 b
 
@@ -92,14 +93,17 @@ Beschluss
 07.02.2022
 25.04.2022
 22.11.2022
+18.12.2023
 
 Inkrafttreten
 01.03.2022
 01.05.2022
 01.01.2023
+01.02.2024
 
 Element
 Erlass
+Anhang 1
 Anhang 1
 Anhang 1
 
@@ -107,11 +111,13 @@ Anhang 1
 Erstfassung
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 22-006
 22-039
 22-112
+24-003
 
 152.053.3
 
@@ -122,19 +128,23 @@ Element
 Erlass
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschluss
 07.02.2022
 25.04.2022
 22.11.2022
+18.12.2023
 
 Inkrafttreten
 01.03.2022
 01.05.2022
 01.01.2023
+01.02.2024
 
 Änderung
 Erstfassung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -142,6 +152,7 @@ BAG-Fundstelle
 22-006
 22-039
 22-112
+24-003
 
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
 GERES V1
@@ -219,7 +230,7 @@ Basisprofil
 Anhang 1 zu Artikel 2 Absatz 2 Buchstabe a
 152.053.3-A1
 
-(Stand 01.01.2023)
+(Stand 01.02.2024)
 
 Berechtigungsregeln der SID für die GERES-Plattform
 
@@ -516,19 +527,51 @@ Vollzugsformen entscheiden zu können. Nachtragen
 fehlender Angaben im Gina aufgrund der Daten im GERES.
 2.1.3 Leitung und Sachbearbeiter/in Geschäftskontrolle
 (GK)
-Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Adressen abklären bei Urteilen (inklusive Ersatzfreiheitsstrafen) zwecks Triage. Bei unbekanntem Aufenthalt schreibt die GK Klienten zur Verhaftung aus. Die RIPOL-Ausschreibung der Kantonspolizei verlangt u.a. Angaben zu Zivilstand, Heimatort/Staatsangehörigkeit und Elternnamen (zwecks eindeutiger Identifikation).
+Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Adressen abklären bei Urteilen (inklusive Ersatzfreiheitsstrafen) zwecks Triage. Bei unbekanntem Aufenthalt schreibt die GK Klienten zur Verhaftung aus. Die RIPOL-Ausschreibung der Kantonspolizei verlangt u.a. Angaben zu Zivilstand, Heimatort/Staatsangehörigkeit und Elternnamen (zwecks eindeutiger Identifikation) sowie Überprüfung durch die GK
+bei Angaben zur Familiensituation.
 2.1.4 Leitung und FV BVD 1-3
 Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Offizielles Melderegister mit aktueller Adresse, um Aufgebote/Verfügungen zuzustellen
-und bei Überstellungsgesuchen. Es werden Ausschreibungen im RIPOL veranlasst (Ziff. 2.1.3.) Die übrigen
-Informationen werden benötigt zwecks Definition von
-flankierenden Massnahmen im Rahmen von Vollzugsöffnungen und bedingter Entlassungen (bspw. bei bestehenden Kindesschutzmassnahmen erhöhter Kontrollbedarf oder keine Rückkehr in Familienwohnung).
+und bei Überstellungsgesuchen. Es werden Ausschreibungen im RIPOL veranlasst (Ziff. 2.1.3.) Bei Prüfungen
+von allfälligen Vollzugsöffnungen oder bedingten Entlassungen werden Informationen zu bestehenden Kindesschutz- oder Erwachsenenmassnahmen benötigt
+zwecks Definition von allfälligen notwendigen flankierenden Massnahmen (bspw. bei bestehenden Kindesschutzmassnahmen erhöhter Kontrollbedarf oder keine
+Rückkehr in Familienwohnung).
 2.1.5 FV Bewährungshilfe (BwH) BVD 1-3
-Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Aktuelle Adresse abklären, Auskunft Sozialdienste einholen.
+Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Aktuelle Adresse abklären, Auskunft Sozialdienste einholen. Direkte Überprüfung von
+Angaben bei Standortgesprächen, die häufig ausserhalb von Bürozeiten stattfinden.
 2.1.6 Lernende/r BVD 1-3
-Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Aktuelle Adresse abklären, Auskunft Sozialdienste einholen. Lernende werden während ihrer Ausbildungszeit in der VKK (Ziff. 2.1.1.) eingesetzt und benötigen die entsprechenden Zugriffsrechte.
-B. Justizvollzugsanstalten (JVA)
+Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Im Rahmen der Ausbildung erledigen Lernende grundsätzlich die gleichen Aufgaben wie
+die Bewährungshilfe und Fallverantwortlichen (vgl.
+oben).
+2.1.6a BVD 5
+Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Überprüfung der angeordneten Ersatzmassnahmen sowie Angaben bei Standortgesprächen, die häufig ausserhalb von Bürozeiten stattfinden.
 
-2.1.7 JVA St. Johannsen: Bereichsleiter/in Ressourcen
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
 
 X
 
@@ -608,21 +651,7 @@ Aktiv
 
 Alle
 
-Max
-
-Kt.
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Aktiv
-
-Alle
+X
 
 Max
 
@@ -640,6 +669,10 @@ Aktiv
 
 Alle
 
+X
+
+X
+
 Max
 
 Kt.
@@ -652,13 +685,39 @@ Alle
 
 Alle
 
+Aktiv
+
+Alle
+
+X
+
+X
+
+Max
+
+Kt.
+
 Alle
 
 Alle
+
+Alle
+
+Alle
+
+Aktiv
+
+Alle
+
+X
+
+X
 
 5
 
 152.053.3-A1
+B. Justizvollzugsanstalten (JVA)
+2.1.7 JVA St. Johannsen: Bereichsleiter/in Ressourcen
 Zweck: Kontrolle der aktuellen Datensätze im Gina. Eingabe und/oder Anpassung der aktuellen Datensätze
 (AHV-Nummer aus GERES) im Gina. Wohnsitzklärung
 (schweizerische und ausländische Staatsangehörige)
@@ -689,6 +748,34 @@ als subsidiäre Kostenträger für persönliche Auslagen
 gemäss Justizvollzugsgesetzgebung.
 Eingabe und/oder Anpassung der aktuellen Datensätze
 (AHV-Nummer aus GERES) im Gina.
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Max
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
 
 X
 
@@ -1042,6 +1129,8 @@ Alle
 
 Alle
 
+X
+
 Max
 
 Kt.
@@ -1057,6 +1146,8 @@ Alle
 Alle
 
 Alle
+
+X
 
 5 J.
 
@@ -1127,8 +1218,6 @@ Zweck: Dateneinsicht zur Erfüllung von Aufgaben im
 Bereich des Migrationsrechts inkl. Asyl
 3.1.4 Mitarbeiterinnen und Mitarbeiter Führungsunterstützung und Services (FUS)
 Zweck: Sicherstellen des Rechnungslaufs
-
-X
 
 X
 
@@ -1740,11 +1829,13 @@ Datum Version
 01.03.2022
 01.05.2022
 01.01.2023
+01.02.2024
 
 Datum Stellungnahme
 06.02.2022
 07.04.2022
 22.11.2022
+05.12.2023
 
 1
 
