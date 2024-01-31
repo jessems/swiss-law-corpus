@@ -4,8 +4,8 @@ sr: "817.022.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/220"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Getränke"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/220/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2017-220-20200701-de-xml-3.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/220/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2017-220-20240201-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des EDI<br>über Getränke
 
-vom 16. Dezember 2016 (Stand am 1. Juli 2020)
+vom 16. Dezember 2016 (Stand am 1. Februar 2024)
 
 Das Eidgenössische Departement des Innern (EDI)
 
@@ -34,7 +34,7 @@ Diese Verordnung umschreibt folgende Lebensmittel, legt die Anforderungen an sie
 - c. Gemüsesaft;
 - d. Fruchtnektar;
 - e. aromatisierte Getränke, Sirup, coffeinhaltige Getränke;
-- f. Kaffee, Kaffee-Ersatzmittel, Tee, entkoffeinierter Tee, Mate, Kräuter- und Früchtetee;
+- f. Kaffee, Kaffee-Ersatzmittel, Tee, entcoffeinierter[^2] Tee, Mate, Kräuter- und Früchtetee;
 - g.
   alkoholische Getränke, einschliesslich ihrer Entsprechungen ohne oder mit geringem Alkoholgehalt:
   - 1. Bier, alkoholfreies Bier,
@@ -47,7 +47,7 @@ Diese Verordnung umschreibt folgende Lebensmittel, legt die Anforderungen an sie
   - 8. Honigwein (Met),
   - 9. Spirituosen.
 
-<sup>2</sup> Sie gilt nicht für Trinkwasser, das in der Verordnung des EDI vom 16. Dezember 2016[^2] über Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen (TBDV) geregelt ist.
+<sup>2</sup> Sie gilt nicht für Trinkwasser, das in der Verordnung des EDI vom 16. Dezember 2016[^3] über Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen (TBDV) geregelt ist.
 
 ###### Art. 2 Ethylalkoholgehalt und Zugabe von Kohlendioxid
 
@@ -63,7 +63,7 @@ Bei Erzeugnissen, die mehr als 2 g Kohlendioxid pro Liter enthalten, muss in der
 
 ## 1. Kapitel: Natürliches Mineralwasser
 
-###### Art. 4[^3] Geltungsbereich
+###### Art. 4[^4] Geltungsbereich
 
 Die Bestimmungen dieses Kapitels gelten für natürliches Mineralwasser:
 
@@ -72,11 +72,11 @@ Die Bestimmungen dieses Kapitels gelten für natürliches Mineralwasser:
 
 ###### Art. 5 Begriffe
 
-<sup>1</sup> Natürliches Mineralwasser ist mikrobiologisch einwandfreies Wasser, das seinen Ursprung in einer unterirdischen Schicht oder Lagerstätte hat. Es wird aus einer oder mehreren Quellen gewonnen, die über eine oder mehrere natürliche oder künstliche Austrittsstellen erschlossen sind.[^4]
+<sup>1</sup> Natürliches Mineralwasser ist mikrobiologisch einwandfreies Wasser, das seinen Ursprung in einer unterirdischen Schicht oder Lagerstätte hat. Es wird aus einer oder mehreren Quellen gewonnen, die über eine oder mehrere natürliche oder künstliche Austrittsstellen erschlossen sind.[^5]
 
 <sup>2</sup> Eine Quelle entspricht einem spezifischen, hydrogeologisch charakterisierbaren Grundwasservorkommen.
 
-<sup>3</sup> Stammt ein natürliches Mineralwasser aus mehreren Quellen, so muss seine physikalisch-chemische Zusammensetzung konstant bleiben.[^5]
+<sup>3</sup> Stammt ein natürliches Mineralwasser aus mehreren Quellen, so muss seine physikalisch-chemische Zusammensetzung konstant bleiben.[^6]
 
 ###### Art. 6 Anforderungen
 
@@ -98,7 +98,7 @@ Natürliches Mineralwasser muss sich auszeichnen durch seine besondere geologisc
 
 <sup>2</sup> Fassungen, Rohrleitungen und Reservoirs müssen aus einem für natürliches Mineralwasser geeigneten Material bestehen und so beschaffen sein, dass jede chemische, physikalisch-chemische und mikrobiologische Veränderung des Wassers verhindert wird.
 
-<sup>3</sup> Natürliches Mineralwasser darf von der Quelle zum Abfüllort ausschliesslich in Rohrleitungen geführt werden. Der Transport in Tankwagen ist nur gestattet für die Verwendung von natürlichem Mineralwasser als Zutat in einem Lebensmittel.[^6]
+<sup>3</sup> Natürliches Mineralwasser darf von der Quelle zum Abfüllort ausschliesslich in Rohrleitungen geführt werden. Der Transport in Tankwagen ist nur gestattet für die Verwendung von natürlichem Mineralwasser als Zutat in einem Lebensmittel.[^7]
 
 ###### Art. 8 Zulässige Behandlungen und Reinheitsanforderungen
 
@@ -151,7 +151,7 @@ Je nach Zusammensetzung kann die Sachbezeichnung durch folgende Angaben ergänzt
 - m. «mit viel Kohlensäure», wenn der Gehalt an Kohlendioxid mehr als 6500 mg/l beträgt;
 - n. «mit wenig Kohlensäure», wenn der Gehalt an Kohlendioxid nicht mehr als 4000 mg/l beträgt;
 - o. «kann abführend wirken», wenn mehr als 2000 mg/l Sulfate vorhanden sind;
-- p.[^7]
+- p.[^8]
   «geeignet für die Zubereitung von Säuglingsnahrung», wenn folgende Höchstwerte eingehalten werden:
   - Sulfat 240 mg/l
   - Natrium 20 mg/l
@@ -164,17 +164,17 @@ Je nach Zusammensetzung kann die Sachbezeichnung durch folgende Angaben ergänzt
 
 ###### Art. 10 Zusätzliche Kennzeichnung
 
-<sup>1</sup> Auf den Behältnissen sind zusätzlich zu den Angaben nach Artikel 3 der Verordnung des EDI vom 16. Dezember 2016[^8] betreffend die Information über Lebensmittel (LIV) der Ort des Quellaustritts und der Name der Quelle anzugeben. Stammt das Mineralwasser aus mehreren unterirdischen Schichten oder Lagerstätten, so sind auf den Behältnissen die Orte aller Quellaustritte und die Namen der Quellen anzugeben.[^9]
+<sup>1</sup> Auf den Behältnissen sind zusätzlich zu den Angaben nach Artikel 3 der Verordnung des EDI vom 16. Dezember 2016[^9] betreffend die Information über Lebensmittel (LIV) der Ort des Quellaustritts und der Name der Quelle anzugeben. Stammt das Mineralwasser aus mehreren unterirdischen Schichten oder Lagerstätten, so sind auf den Behältnissen die Orte aller Quellaustritte und die Namen der Quellen anzugeben.[^10]
 
-<sup>2</sup> Das Verzeichnis der Zutaten ist durch die Angabe der Menge der charakteristischen Bestandteile des natürlichen Mineralwassers zu ersetzen.[^10]
+<sup>2</sup> Das Verzeichnis der Zutaten ist durch die Angabe der Menge der charakteristischen Bestandteile des natürlichen Mineralwassers zu ersetzen.[^11]
 
-<sup>3</sup> Natürliches Mineralwasser nach Artikel 5 Absatz 1 darf nicht unter mehreren Handelsbezeichnungen in den Handel gebracht werden.[^11]
+<sup>3</sup> Natürliches Mineralwasser nach Artikel 5 Absatz 1 darf nicht unter mehreren Handelsbezeichnungen in den Handel gebracht werden.[^12]
 
 <sup>4</sup> Enthalten Etiketten oder Aufschriften auf den Verkaufsbehältnissen von Mineralwasser einen Fantasienamen (Handelsbezeichnung), so muss der Ort oder der Name der Quelle in Buchstaben angegeben werden, die mindestens eineinhalbmal so hoch und breit sind wie der grösste Buchstabe, der für die Angabe des Fantasienamens benutzt wird. Dies gilt auch für die Werbung.
 
 <sup>5</sup> Die Kennzeichnung von Wasser, das einer Behandlung mit ozonangereicherter Luft gemäss Artikel 8 Absatz 2 Buchstabe a unterzogen wurde, umfasst in der Nähe der Analyseangaben den Hinweis: «dieses Wasser wurde einem zugelassenen Oxidationsverfahren mit ozonangereicherter Luft unterzogen» oder «ozonbehandeltes Wasser».
 
-<sup>6</sup> Die Kennzeichnung von Wasser, das einer Behandlung zur teilweisen Eisen- oder Manganentfernung gemäss Artikel 8 Absatz 2 Buchstabe a unterzogen wurde, umfasst in Nähe der Analyseangaben den Hinweis: «teilweise enteisent» beziehungsweise «teilweise entmangant» oder «enteisent» beziehungsweise «entmangant». Der Hinweis «teilweise enteisent» oder «enteisent» ist nicht obligatorisch, wenn das Eisen durch Filtration oder Dekantation ausgefällt wurde.[^12]
+<sup>6</sup> Die Kennzeichnung von Wasser, das einer Behandlung zur teilweisen Eisen- oder Manganentfernung gemäss Artikel 8 Absatz 2 Buchstabe a unterzogen wurde, umfasst in Nähe der Analyseangaben den Hinweis: «teilweise enteisent» beziehungsweise «teilweise entmangant» oder «enteisent» beziehungsweise «entmangant». Der Hinweis «teilweise enteisent» oder «enteisent» ist nicht obligatorisch, wenn das Eisen durch Filtration oder Dekantation ausgefällt wurde.[^13]
 
 <sup>7</sup> Die Kennzeichnung von Wasser, das einer Behandlung zur teilweisen Fluoridentfernung gemäss Artikel 8 Absatz 2 Buchstabe d unterzogen wurde, umfasst in der Nähe der Analyseangaben den Hinweis: «dieses Wasser wurde einem zugelassenen Adsorptionsverfahren unterzogen» oder «teilweise entfluoridiert» oder «entfluoridiert».
 
@@ -192,7 +192,7 @@ Quellwasser ist Wasser unterirdischer Herkunft, das unter Wahrung seines ursprü
 
 ###### Art. 13 Anforderungen
 
-<sup>1</sup> Quellwasser muss bei der Abgabe an Konsumentinnen und Konsumenten die für Trinkwasser geltenden physikalisch-chemischen Anforderungen gemäss den Anhängen 2 und 3 TBDV[^13] erfüllen. Es muss zudem den mikrobiologischen Eigenschaften von natürlichem Mineralwasser gemäss Anhang 2 entsprechen.
+<sup>1</sup> Quellwasser muss bei der Abgabe an Konsumentinnen und Konsumenten die für Trinkwasser geltenden physikalisch-chemischen Anforderungen gemäss den Anhängen 2 und 3 TBDV[^14] erfüllen. Es muss zudem den mikrobiologischen Eigenschaften von natürlichem Mineralwasser gemäss Anhang 2 entsprechen.
 
 <sup>2</sup> Für die Fassung, die Abfüllung und die zulässigen Behandlungen gelten die Anforderungen nach den Artikeln 7 und 8 für natürliches Mineralwasser.
 
@@ -287,7 +287,7 @@ Für konzentrierten, getrockneten und verdünnten Fruchtsaft, der für die unmit
 
 ###### Art. 20 Zusätzliche Kennzeichnung
 
-Bei verdünntem Fruchtsaft ist zusätzlich zu den Angaben nach Artikel 3 LIV[^14] der Mindestgehalt an Fruchtsaft, Fruchtmark oder einem Gemisch dieser Bestandteile in der Nähe der Sachbezeichnung anzugeben.
+Bei verdünntem Fruchtsaft ist zusätzlich zu den Angaben nach Artikel 3 LIV[^15] der Mindestgehalt an Fruchtsaft, Fruchtmark oder einem Gemisch dieser Bestandteile in der Nähe der Sachbezeichnung anzugeben.
 
 ## 2. Kapitel: Gemüsesaft
 
@@ -351,7 +351,7 @@ Für konzentrierten Gemüsesaft und verdünnten Gemüsesaft, die für die unmitt
 
 <sup>1</sup>
 
-Zusätzlich zu den Angaben nach Artikel 3 LIV[^15] ist anzugeben:
+Zusätzlich zu den Angaben nach Artikel 3 LIV[^16] ist anzugeben:
 
 - a.
   bei Gemüsesaftkonzentrat: wie viele Teile Wasser dem Konzentrat zugemischt werden müssen, um die ursprüngliche Dichte des betreffenden Gemüsesafts zu erhalten; bei Tomatensaftkonzentraten kann diese Angabe durch die Nennung des Mindestgehalts der aus der Tomate stammenden Trockenmasse in Massenprozent oder durch folgende Bezeichnungen ersetzt werden:
@@ -410,7 +410,7 @@ Aromatisierte Getränke sind küchen- oder genussfertige Getränke, einschliessl
 
 <sup>1</sup> Die Sachbezeichnung «aromatisiertes Getränk» kann durch eine andere übliche oder beschreibende Bezeichnung wie «Limonade», «Erfrischungsgetränk», «Tafelgetränk» oder «Getränk mit …» ersetzt werden, die es den Konsumentinnen und Konsumenten ermöglicht, die tatsächliche Art des Lebensmittels zu erkennen und es von Lebensmitteln zu unterscheiden, mit denen es verwechselt werden könnte.
 
-<sup>2</sup> Bei fruchtsafthaltigen Getränken kann die Sachbezeichnung mit einem Hinweis darauf ergänzt werden, dass das Getränk Fruchtsaft enthält, z. B. «Fruchtsaftgetränk» oder «Tafelgetränk mit Fruchtsaft», wenn der Fruchtsaftanteil im Enderzeugnis mindestens 10 Massenprozent und bei Getränken, die ausschliesslich mit Zitronensaft hergestellt werden, mindestens 6 Massenprozent beträgt. Bei Limonaden ist ein Fruchtsaftanteil von mindestens 4 Massenprozent im Enderzeugnis ausreichend.[^16]
+<sup>2</sup> Bei fruchtsafthaltigen Getränken kann die Sachbezeichnung mit einem Hinweis darauf ergänzt werden, dass das Getränk Fruchtsaft enthält, z. B. «Fruchtsaftgetränk» oder «Tafelgetränk mit Fruchtsaft», wenn der Fruchtsaftanteil im Enderzeugnis mindestens 10 Massenprozent und bei Getränken, die ausschliesslich mit Zitronensaft hergestellt werden, mindestens 6 Massenprozent beträgt. Bei Limonaden ist ein Fruchtsaftanteil von mindestens 4 Massenprozent im Enderzeugnis ausreichend.[^17]
 
 <sup>3</sup> Bei Soja- und Mandelerzeugnissen und bei Getreidedrink kann die Sachbezeichnung mit dem Hinweis «x-Drink», «Getreidedrink aus x» oder «Getränk auf x‑Basis» ergänzt werden, wobei x für die Getreideart, für Soja oder Mandel steht.
 
@@ -420,10 +420,10 @@ Aromatisierte Getränke sind küchen- oder genussfertige Getränke, einschliessl
 
 <sup>1</sup>
 
-Zusätzlich zu den Angaben nach Artikel 3 LIV[^17] ist anzugeben:
+Zusätzlich zu den Angaben nach Artikel 3 LIV[^18] ist anzugeben:
 
 - a. bei Getränken, die üblicherweise coffeinhaltig sind, deren Coffeingehalt jedoch weniger als 1 mg/l beträgt: der Hinweis, dass das Getränk kein Coffein enthält (z. B. «coffeinfrei»); der Hinweis ist in der Nähe der Sachbezeichnung anzubringen;
-- b.[^18] …
+- b.[^19] …
 
 <sup>2</sup> Wird zur Herstellung des Erzeugnisses natürliches Mineralwasser verwendet, so darf in der Sachbezeichnung der Ursprung des betreffenden Mineralwassers erwähnt werden. Die Angabe der detaillierten Mineralwasseranalyse ist verboten.
 
@@ -464,7 +464,12 @@ Coffeinhaltige Getränke sind aromatisierte Getränke mit Coffein oder mit coffe
 
 ###### Art. 38 Anforderungen
 
-<sup>1</sup> Der Coffeingehalt darf 160 mg/Tagesration nach Anhang 7 der Verordnung des EDI vom 16. Dezember 2016[^19] über den Zusatz von Vitaminen, Mineralstoffen und sonstigen Stoffen in Lebensmitteln (VZVM) nicht überschreiten.
+<sup>1</sup>
+
+Der Coffeingehalt darf 160 mg/Tagesration nicht überschreiten, wobei unter Tagesration zu verstehen ist:
+
+- a. Tagesration, die in der Kennzeichnung angegeben wird;
+- b. falls in der Kennzeichnung die Angabe einer Tagesration fehlt: 500 g Getränk beziehungsweise 100 g Energyshot nach Anhang 7 der Verordnung des EDI vom 16. Dezember 2016[^20] über den Zusatz von Vitaminen, Mineralstoffen und sonstigen Stoffen in Lebensmitteln (VZVM).[^21]
 
 <sup>2</sup> Coffeinhaltige Getränke mit einem Coffeingehalt von mehr als 150 mg/l dürfen in Abweichung von Anhang 1 VZVM die Höchstmengen nach Anhang 7 nicht überschreiten. Massgebend für die Höchstmengen ist der Gehalt zum Zeitpunkt der Abgabe an die Konsumentinnen und Konsumenten.
 
@@ -472,18 +477,18 @@ Coffeinhaltige Getränke sind aromatisierte Getränke mit Coffein oder mit coffe
 
 <sup>1</sup>
 
-Zusätzlich zu den Angaben nach Artikel 3 LIV[^20] sind anzugeben:
+Zusätzlich zu den Angaben nach Artikel 3 LIV[^22] sind anzugeben:
 
-- a.[^21] bei Erzeugnissen mit einem Coffeingehalt von über 30 mg/l und höchstens 150 mg/l: zumindest der Hinweis «coffeinhaltig»; mit Ausnahme von Getränken, die auf Kaffee, Tee oder auf Kaffee- oder Tee-Extrakt basieren und die in der Sachbezeichnung einen Hinweis auf «Kaffee» oder «Tee» enthalten;
-- b.[^22] bei Erzeugnissen mit einem Coffeingehalt von über 150 mg/l: die Angaben nach Anhang 2 Teil B Ziffer 4 LIV;
+- a.[^23] bei Erzeugnissen mit einem Coffeingehalt von über 30 mg/l und höchstens 150 mg/l: zumindest der Hinweis «coffeinhaltig»; mit Ausnahme von Getränken, die auf Kaffee, Tee oder auf Kaffee- oder Tee-Extrakt basieren und die in der Sachbezeichnung einen Hinweis auf «Kaffee» oder «Tee» enthalten;
+- b.[^24] bei Erzeugnissen mit einem Coffeingehalt von über 150 mg/l: die Angaben nach Anhang 2 Teil B Ziffer 4 LIV;
 - c.
   bei Getränken mit einem Coffeingehalt von über 150 mg/l:
-  - 1. ein Hinweis, dass das Getränk wegen des erhöhten Koffeingehalts nur in begrenzten Mengen konsumiert werden sollte,
+  - 1.[^25] ein Hinweis, dass das Getränk wegen des erhöhten Coffeingehalts nur in begrenzten Mengen konsumiert werden sollte,
   - 2. der Gehalt an Taurin und Glucuronolacton in mg/100 ml oder deren prozentualer Anteil.
 
-<sup>2</sup> Die Sachbezeichnung von Getränken mit einem Coffeingehalt von über 150 mg/l kann «koffeinhaltiges Erfrischungsgetränk», «Energydrink» oder «Energy Drink» oder bei Getränken in Portionen von weniger als 100 ml «Energyshot» oder «Energy-Shot» lauten.
+<sup>2</sup> Die Sachbezeichnung von Getränken mit einem Coffeingehalt von über 150 mg/l kann «coffeinhaltiges Erfrischungsgetränk», «Energydrink» oder «Energy Drink» oder bei Getränken in Portionen von weniger als 100 ml «Energyshot» oder «Energy-Shot» lauten.[^26]
 
-# 5. Titel: Kaffee, Kaffee-Ersatzmittel, Tee, entkoffeinierter Tee, Mate, Kräuter- und Früchtetee
+# 5. Titel: Kaffee, Kaffee-Ersatzmittel, Tee, entcoffeinierter Tee, Mate, Kräuter- und Früchtetee
 
 ## 1. Kapitel: Kaffee und Kaffee-Ersatzmittel
 
@@ -511,11 +516,11 @@ Röstkaffee ist gerösteter Rohkaffee.
 
 <sup>2</sup> Röstkaffee muss, bezogen auf die Trockenmasse, mindestens 22 Massenprozent wasserlöslichen Extrakt ergeben.
 
-### 3. Abschnitt: Entkoffeinierter Kaffee
+### 3. Abschnitt: Entcoffeinierter Kaffee
 
 ###### Art. 44 Begriff
 
-Entkoffeinierter Kaffee (coffeinfreier Kaffee) ist Roh- oder Röstkaffee, der nach der Röstung einen Coffeingehalt von höchstens 0,1 Massenprozent, bezogen auf die Trockensubstanz, aufweist.
+Entcoffeinierter Kaffee (coffeinfreier Kaffee) ist Roh- oder Röstkaffee, der nach der Röstung einen Coffeingehalt von höchstens 0,1 Massenprozent, bezogen auf die Trockensubstanz, aufweist.
 
 ###### Art. 45 Anforderungen
 
@@ -525,10 +530,10 @@ Entkoffeinierter Kaffee (coffeinfreier Kaffee) ist Roh- oder Röstkaffee, der na
 
 Der Wassergehalt darf nicht höher sein als:
 
-- a. 13 Massenprozent bei entkoffeiniertem Rohkaffee;
-- b. 5 Massenprozent bei entkoffeiniertem Röstkaffee.
+- a. 13 Massenprozent bei entcoffeiniertem Rohkaffee;
+- b. 5 Massenprozent bei entcoffeiniertem Röstkaffee.
 
-<sup>3</sup> Entkoffeinierter Kaffee muss, bezogen auf die Trockenmasse, mindestens 22 Massenprozent wasserlöslichen Extrakt ergeben.
+<sup>3</sup> Entcoffeinierter Kaffee muss, bezogen auf die Trockenmasse, mindestens 22 Massenprozent wasserlöslichen Extrakt ergeben.
 
 ### 4. Abschnitt: Behandelter Kaffee
 
@@ -540,7 +545,7 @@ Behandelter Kaffee muss sich von Kaffee nach den Artikeln 40–43 analytisch ode
 
 <sup>1</sup> Die Bestimmungen der Artikel 40–43 gelten sinngemäss.
 
-<sup>2</sup> Für entkoffeinierten behandelten Kaffee gelten die Artikel 44 und 45 sinngemäss.
+<sup>2</sup> Für entcoffeinierten behandelten Kaffee gelten die Artikel 44 und 45 sinngemäss.
 
 ### 5. Abschnitt: Kaffee-Extrakt
 
@@ -566,7 +571,7 @@ Der Gehalt an aus Kaffee stammender Trockenmasse muss betragen:
 
 <sup>5</sup> Flüssiger Kaffee-Extrakt darf gebrannte oder ungebrannte Zuckerarten bis zu höchstens 12 Massenprozent enthalten.
 
-<sup>6</sup> Entkoffeinierter Kaffee-Extrakt darf, auf die Trockensubstanz bezogen, höchstens 0,3 Massenprozent Coffein enthalten.
+<sup>6</sup> Entcoffeinierter Kaffee-Extrakt darf, auf die Trockensubstanz bezogen, höchstens 0,3 Massenprozent Coffein enthalten.
 
 <sup>7</sup> Für Extrakte aus behandeltem Kaffee gelten die Artikel 46 und 47 sinngemäss.
 
@@ -629,7 +634,7 @@ Die Sachbezeichnung kann durch die Angabe «konzentriert» ergänzt werden:
 
 <sup>1</sup>
 
-Bei Extrakten aus Kaffee und Zichorien sind zusätzlich zu den Angaben nach Artikel 3 LIV[^23] anzugeben:
+Bei Extrakten aus Kaffee und Zichorien sind zusätzlich zu den Angaben nach Artikel 3 LIV[^27] anzugeben:
 
 - a. der Hinweis «entcoffeiniert» oder «coffeinfrei» bei den entsprechenden Extrakten;
 - b. der Mindestgehalt an aus Kaffee oder Kaffee-Ersatzmitteln stammender Trockenmasse in Massenprozent des fertigen Erzeugnisses bei flüssigem und pastenförmigem Extrakt;
@@ -638,17 +643,17 @@ Bei Extrakten aus Kaffee und Zichorien sind zusätzlich zu den Angaben nach Arti
 
 <sup>2</sup> Bei Mischungen von Kaffee mit Kaffee-Ersatzmitteln sowie bei Mischungen von Extrakten aus Kaffee und Kaffee-Ersatzmitteln muss der Gehalt an Kaffee in der Ausgangsmischung auf der Packung und in Werbetexten in Massenprozent angegeben werden.
 
-## 2. Kapitel: Tee, entkoffeinierter Tee, Mate, Kräuter- und Früchtetee
+## 2. Kapitel: Tee, entcoffeinierter Tee, Mate, Kräuter- und Früchtetee
 
 ###### Art. 58 Begriffe
 
 <sup>1</sup> Tee (grüner, schwarzer und weisser Tee sowie Oolong) sind die nach dem üblichen Verfahren zubereiteten Blattknospen und jungen Blätter des Teestrauches (*Camellia sinensis*L.).
 
-<sup>2</sup> Entkoffeinierter Tee oder coffeinfreier Tee ist Tee mit einem Coffeingehalt von höchstens 0,1 Massenprozent.
+<sup>2</sup> Entcoffeinierter Tee oder coffeinfreier Tee ist Tee mit einem Coffeingehalt von höchstens 0,1 Massenprozent.
 
-<sup>3</sup> Mate (Yerba, Paraguaytee) sind die coffeinhaltigen, schwach gerösteten und grob zerkleinerten Blätter von *Ilex paraguariensis.*[^24]
+<sup>3</sup> Mate (Yerba, Paraguaytee) sind die coffeinhaltigen, schwach gerösteten und grob zerkleinerten Blätter von *Ilex paraguariensis.*[^28]
 
-<sup>4</sup> Kräuter- und Früchtetee sind Pflanzenteile oder deren Extrakte, die zusammen mit Wasser angebrüht ein aromatisches Getränk ergeben, das der Erfrischung oder dem Trinkgenuss dient.
+<sup>4</sup> Kräuter- und Früchtetee sind Pflanzenteile oder deren Extrakte, die zusammen mit Wasser ein aromatisches Getränk ergeben, das der Erfrischung oder dem Trinkgenuss dient.[^29]
 
 ###### Art. 59 Anforderungen
 
@@ -665,7 +670,7 @@ Der Wassergehalt darf nicht höher sein als:
 
 <sup>4</sup> Zur Herstellung von Kräutertee sind neben Gemüse und Küchenkräutern sowie Gewürzen nur Kräuter zugelassen, die nicht giftig sind und keine vorwiegende pharmakologische Wirkung aufweisen.
 
-<sup>5</sup> Zur Herstellung von Früchtetee sind nur die Früchte zulässig, die in Artikel 21 der Verordnung des EDI vom 16. Dezember 2016[^25] über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz aufgeführt sind. Anstelle der Vollfrucht dürfen auch Fruchtbestandteile (z. B. die Fruchtschale) verwendet werden.
+<sup>5</sup> Zur Herstellung von Früchtetee sind nur die Früchte zulässig, die in Artikel 21 der Verordnung des EDI vom 16. Dezember 2016[^30] über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz aufgeführt sind. Anstelle der Vollfrucht dürfen auch Fruchtbestandteile (z. B. die Fruchtschale) verwendet werden.
 
 ###### Art. 60 Sachbezeichnung
 
@@ -681,17 +686,17 @@ Bei aromatisiertem Schwarz-, Kräuter- oder Früchtetee lautet die Sachbezeichnu
 
 <sup>2</sup> Die Definitionen der Alkoholgehalte richten sich für alle Erzeugnisse, die von dieser Verordnung erfasst werden, nach Anhang 8.
 
-<sup>3</sup> Für die Begriffe im Zusammenhang mit Weinbauerzeugnissen, die in der schweizerischen Lebensmittelgesetzgebung nicht definiert sind, ist Anhang II Teil IV Nummern 4–12 der Verordnung (EG) Nr. 1308/2013[^26] massgebend.
+<sup>3</sup> Für die Begriffe im Zusammenhang mit Weinbauerzeugnissen, die in der schweizerischen Lebensmittelgesetzgebung nicht definiert sind, ist Anhang II Teil IV Nummern 4–12 der Verordnung (EG) Nr. 1308/2013[^31] massgebend.
 
 <sup>4</sup> Für die anderen Kategorien von Weinbauerzeugnissen, die in der schweizerischen Lebensmittelgesetzgebung nicht definiert sind, ist Anhang VII Teil II der Verordnung (EG) Nr. 1308/2013 massgebend.
 
-<sup>5</sup> Die Bestimmungen der Kapitel 3 und 5 gelten für alle Weine, Schaumweine, Perlweine, Traubenmoste und Likörweine. Schweizer Weine müssen zudem die Anforderungen der Artikel 27a–27e und 48*b* der Weinverordnung vom 14. November 2007[^27] erfüllen.[^28]
+<sup>5</sup> Die Bestimmungen der Kapitel 3 und 5 gelten für alle Weine, Schaumweine, Perlweine, Traubenmoste und Likörweine. Schweizer Weine müssen zudem die Anforderungen der Artikel 27a–27e und 48*b* der Weinverordnung vom 14. November 2007[^32] erfüllen.[^33]
 
-###### Art. 62[^29]
+###### Art. 62[^34]
 
-###### Art. 62a[^30] Koordination des Vollzugs
+###### Art. 62a[^35] Koordination des Vollzugs
 
-In Betrieben, die der Weinhandelskontrolle (Art. 33 Abs. 1 der Weinverordnung vom 14. November 2007[^31]) unterliegen, vollziehen die Vollzugsbehörden nach der Lebensmittelgesetzgebung die Artikel 69–76 und 84–86 nach der Lebensmittelgesetzgebung.
+In Betrieben, die der Weinhandelskontrolle (Art. 33 Abs. 1 der Weinverordnung vom 14. November 2007[^36]) unterliegen, vollziehen die Vollzugsbehörden nach der Lebensmittelgesetzgebung die Artikel 69–76 und 84–86 nach der Lebensmittelgesetzgebung.
 
 ## 2. Kapitel: Bier, alkoholfreies Bier
 
@@ -699,11 +704,11 @@ In Betrieben, die der Weinhandelskontrolle (Art. 33 Abs. 1 der Weinverordnung vo
 
 ###### Art. 63 Begriff
 
-<sup>1</sup> Bier ist ein alkoholisches, kohlensäurehaltiges Getränk aus Wasser, gemälztem oder nicht gemälztem Getreide, Hefe und Hopfen, das durch alkoholische Gärung gewonnen wird. Es können auch weitere Zutaten verwendet werden.[^32]
+<sup>1</sup> Bier ist ein alkoholisches, kohlensäurehaltiges Getränk aus Wasser, gemälztem oder nicht gemälztem Getreide, Hefe und Hopfen, das durch alkoholische Gärung gewonnen wird. Es können auch weitere Zutaten verwendet werden.[^37]
 
 <sup>2</sup> Der Begriff «Hopfen» umfasst auch die Hopfenextrakte.
 
-###### Art. 64[^33]
+###### Art. 64[^38]
 
 ###### Art. 65 Sachbezeichnung
 
@@ -716,15 +721,15 @@ Entsprechend dem Stammwürzegehalt können auch folgende Sachbezeichnungen verwe
 - a. «Leichtbier» unter 10,0 Massenprozent;
 - b. «Lagerbier» ab 10,0 Massenprozent;
 - c. «Spezialbier» ab 11,5 Massenprozent;
-- d. «Starkbier» ab 14,0 Massenprozent.[^34]
+- d. «Starkbier» ab 14,0 Massenprozent.[^39]
 
-<sup>3</sup> …[^35]
+<sup>3</sup> …[^40]
 
 <sup>4</sup> Bier mit einem Kohlenhydratgehalt von höchstens 7,5 g/l und einem Alkoholgehalt von höchstens 4,5 Volumenprozent darf als «kohlenhydratarmes Bier» bezeichnet werden.
 
 ###### Art. 66 Zusätzliche Kennzeichnung
 
-<sup>1</sup> …[^36]
+<sup>1</sup> …[^41]
 
 <sup>2</sup> Die Bezeichnung «…-bier» mit vorangestelltem Namen der Art des verarbeiteten pflanzlichen Stoffs ist Bier vorbehalten, das durch Gärung oder Einmaischen von Früchten, Gemüse oder Pflanzen oder durch Zugabe von Frucht- oder Gemüsesaft, Frucht- oder Gemüsesaftkonzentrat oder pflanzlichen Extrakten aromatisiert wurde. Die aromatisierenden Ausgangsstoffe dürfen im Enderzeugnis höchstens 10 Volumenprozent betragen.
 
@@ -750,11 +755,11 @@ Bier ohne Alkohol, entalkoholisiertes Bier oder alkoholfreies Bier ist Bier, dem
 
 <sup>1</sup> Wein ist das Getränk, das durch vollständige oder teilweise alkoholische Gärung der frischen oder eingemaischten Weintrauben oder des Traubenmostes gewonnen wird.
 
-<sup>2</sup> und <sup>3</sup> …[^37]
+<sup>2</sup> und <sup>3</sup> …[^42]
 
 <sup>4</sup> Wein muss nach den allfälligen in Anhang 9 aufgeführten Anreicherungsprozessen einen vorhandenen Alkoholgehalt von mindestens 8,5 Volumenprozent und einen Gesamtalkoholgehalt von höchstens 15 Volumenprozent aufweisen.
 
-<sup>5</sup> …[^38]
+<sup>5</sup> …[^43]
 
 <sup>6</sup> Ausländischer Wein, der eine Ursprungsbezeichnung (GUB/AOP, KUB/AOC usw.) oder eine gemäss einer ausländischen Gesetzgebung geschützte andere Angabe trägt, muss bezüglich der Mindest- und der Höchstwerte des vorhandenen Alkoholgehalts und des Gesamtalkoholgehalts dieser ausländischen Gesetzgebung entsprechen.
 
@@ -788,7 +793,7 @@ Perlwein ist das Erzeugnis, das:
 
 Die Erzeugnisse dieses Kapitels dürfen nur mit den önologischen Verfahren hergestellt oder behandelt werden, die in Anhang 9 aufgeführt sind; vorbehalten bleiben die Artikel 73 und 74.
 
-###### Art. 73[^39] Verschnitt und Assemblage von ausländischen Weinen
+###### Art. 73[^44] Verschnitt und Assemblage von ausländischen Weinen
 
 Ausländischer Wein, der eine Ursprungsbezeichnung (GUB/AOP, KUB/AOC usw.) oder eine gemäss einer ausländischen Gesetzgebung geschützte andere geographische Angabe trägt, muss bei der Abgabe bezüglich Verschnitt und Assemblage dieser ausländischen Gesetzgebung entsprechen.
 
@@ -815,7 +820,7 @@ Die Etikette muss folgende Angaben enthalten:
 - a. die Sachbezeichnung des Erzeugnisses im Sinne von Artikel 76;
 - b. den Namen oder die Firma und die Adresse entweder der produzierenden, abfüllenden, importierenden oder verkaufenden Person, der Weinkellerei, der Händlerin oder des Händlers; die in einer eidgenössischen oder kantonalen Gesetzgebung festgelegten Weinbegriffe dürfen in der Firmenbezeichnung nur aufgeführt werden, wenn sie die Anforderungen dieser Gesetzgebung erfüllen;
 - c. das Produktionsland, sofern es nicht aus der Sachbezeichnung oder dem Namen, der Firma oder der Adresse der Produzentin oder des Produzenten hervorgeht;
-- d. die Informationen nach Artikel 3 Absatz 1 Buchstaben l, m und o LIV[^40];
+- d. die Informationen nach Artikel 3 Absatz 1 Buchstaben l, m und o LIV[^45];
 - e. die Informationen nach Artikel 10 LIV, wenn die entsprechenden Zutaten im Enderzeugnis nachweisbar sind; die in Anhang 10 aufgeführten Piktogramme können diese Informationen ersetzen;
 - f. «mit ionisierenden Strahlen behandelt» oder «bestrahlt» bei entsprechender Behandlung des Erzeugnisses.
 
@@ -847,9 +852,9 @@ Bei den übrigen Weinen darf entsprechend dem Restzuckergehalt pro Liter einer d
 
 <sup>7</sup> Bei Angabe des Jahrgangs muss der Wein zu mindestens 85 Prozent aus Trauben des angegebenen Jahrgangs stammen.
 
-###### Art. 76[^41] Sachbezeichnung
+###### Art. 76[^46] Sachbezeichnung
 
-<sup>1</sup> Die Sachbezeichnung von Wein entspricht den Definitionen in den Artikeln 69–71 dieser Verordnung und 27*a*–27*e* der Weinverordnung vom 14. November 2007[^42].
+<sup>1</sup> Die Sachbezeichnung von Wein entspricht den Definitionen in den Artikeln 69–71 dieser Verordnung und 27*a*–27*e* der Weinverordnung vom 14. November 2007[^47].
 
 <sup>2</sup> Ausländischer Wein, der eine Ursprungsbezeichnung (GUB/AOP, KUB/AOC usw.) oder eine gemäss einer ausländischen Gesetzgebung geschützte andere Angabe trägt, muss bei der Abgabe bezüglich Sachbezeichnung dieser ausländischen Gesetzgebung entsprechen.
 
@@ -883,7 +888,7 @@ Alkoholfreier Wein oder alkoholfreier Schaumwein ist Wein, dem der Alkohol auf p
 
 <sup>1</sup> Die Sachbezeichnung lautet «alkoholfreier (Schaum)Wein» oder «Wein ohne Alkohol» oder «entalkoholisierter (Schaum)Wein».
 
-<sup>2</sup> Angaben über Ursprung, Traubensorten oder Jahrgang sind nicht zulässig.
+<sup>2</sup> …[^48]
 
 <sup>3</sup> Die Zugabe von Aromen, die über die Menge der flüchtigen Bestandteile hinausgeht, ist zu deklarieren.
 
@@ -1246,23 +1251,23 @@ Süssung ist das Verfahren, bei dem bei der Herstellung von Spirituosen eines od
 
 - a. Halbweisszucker, Weisszucker, raffinierter Weisszucker, Dextrose, Fructose, Glucosesirup, Flüssigzucker, flüssiger Invertzucker, Sirup von Invertzucker;
 - b. rektifiziertes Traubenmostkonzentrat, konzentrierter Traubenmost und frischer Traubenmost;
-- c. caramelisierter Zucker (Caramel), der ausschliesslich durch kontrolliertes Erhitzen von Saccharose ohne Zusatz von Basen, Mineralsäuren oder anderen chemischen Zusatzstoffen gewonnen wird;
+- c.[^49] karamelisierter Zucker (Caramelzucker), der ausschliesslich durch kontrolliertes Erhitzen von Saccharose ohne Zusatz von Basen, Mineralsäuren oder anderen chemischen Zusatzstoffen gewonnen wird;
 - d. Honig;
 - e. Johannisbrotsirup;
 - f. andere natürliche Zuckerstoffe, die eine ähnliche Wirkung wie die vorstehend genannten Erzeugnisse haben.
 
-<sup>2</sup> Die Süssung der verschiedenen Spirituosen ist in Anhang 16 geregelt.[^43]
+<sup>2</sup> Die Süssung der verschiedenen Spirituosen ist in Anhang 16 geregelt.[^50]
 
-###### Art. 120[^44] Aromatisierung
+###### Art. 120[^51] Aromatisierung
 
-Spirituosen nach den Artikeln 122–136, 140–142 und 147 dürfen nicht aromatisiert werden.
+Spirituosen nach den Artikeln 122–136, 140–142, 144 Absatz 4 und 147 dürfen nicht aromatisiert werden.
 
-###### Art. 121[^45] Färbung
+###### Art. 121[^52] Färbung
 
 Für die Färbung von Spirituosen gelten folgende Einschränkungen:
 
-- a. Spirituosen nach den Artikeln 130–136 sowie 139 und 140 dürfen nicht gefärbt werden.
-- b. Spirituosen nach den Artikeln 122–129 dürfen nur durch Zusatz von Caramel gefärbt werden.
+- a. Spirituosen nach den Artikeln 130–136 sowie 139, 140 und 144 Absatz 4 dürfen nicht gefärbt werden.
+- b. Spirituosen nach den Artikeln 122–129 dürfen nur durch Zusatz von Zuckerkulör gefärbt werden.
 
 ### 2. Abschnitt: Spezifische Spirituosenkategorien
 
@@ -1434,19 +1439,21 @@ Enzian ist eine Spirituose, die aus Destillat von vergorenen Enzianwurzeln mit o
 
 <sup>2</sup> Es können andere natürliche Aromastoffe, Aromaextrakte oder Duftstoffpflanzen zugesetzt werden. Die sensorischen Eigenschaften der Wacholderbeeren müssen jedoch wahrnehmbar bleiben.
 
-###### Art. 144 Gin
+###### Art. 144[^53] Gin
 
-<sup>1</sup> Gin ist eine Spirituose mit Wacholderbeeren, die durch Aromatisieren von Ethylalkohol landwirtschaftlichen Ursprungs, der die entsprechenden sensorischen Eigenschaften aufweist, mit Wacholderbeeren (*Juniperus**communis* L.) und mit anderen natürlichen Aromastoffen oder mit Aromaextrakten gewonnen wird. Der Wacholderbeerengeschmack muss vorherrschend bleiben.
+<sup>1</sup> Gin ist eine Spirituose mit Wacholderbeeren, die durch Aromatisieren von Ethylalkohol landwirtschaftlichen Ursprungs, der die entsprechenden sensorischen Eigenschaften aufweist, mit Wacholderbeeren (*Juniperus communis* L.) und mit anderen natürlichen Aromastoffen oder mit Aromaextrakten gewonnen wird. Das Wacholderbeerenaroma muss vorherrschend bleiben.
 
-<sup>2</sup> Destillierter Gin (z. B. «London Gin») ist eine Spirituose mit Wachholderbeeren, die ausschliesslich durch erneute Destillation von Ethylalkohol landwirtschaftlichen Ursprungs von angemessener Qualität mit den gewünschten sensorischen Eigenschaften unter Zusatz von Wacholderbeeren und anderen natürlichen pflanzlichen Stoffen hergestellt wird.
+<sup>2</sup> Destillierter Gin ist eine Spirituose mit Wachholderbeeren, die ausschliesslich durch erneute Destillation von Ethylalkohol landwirtschaftlichen Ursprungs mit den gewünschten sensorischen Eigenschaften unter Zusatz von Wacholderbeeren und anderen natürlichen pflanzlichen Stoffen hergestellt wird.
 
 <sup>3</sup>
 
 Destillierter Gin muss folgenden Mindestanforderungen genügen:
 
 - a. Das Ausgangsprodukt der erneuten Destillation muss einen ursprünglichen Alkoholgehalt von mindestens 96 Volumenprozent aufweisen.
-- b. Bei der erneuten Destillation muss der Wacholderbeerengeschmack vorherrschend bleiben.
+- b. Bei der erneuten Destillation muss das Wacholderbeerenaroma vorherrschend bleiben.
 - c. Zur Aromatisierung können zusätzlich natürliche Aromastoffe oder Aromaextrakte verwendet werden.
+
+<sup>4</sup> «London Gin» ist ein destillierter Gin, der ausschliesslich aus Ethylalkohol landwirtschaftlichen Ursprungs hergestellt wird. Sein Aroma wird ausschliesslich durch die Destillation von Ethylalkohol unter Zusatz aller verwendeten natürlichen pflanzlichen Stoffe erzeugt. Das gewonnene Destillat muss einen Mindestalkoholgehalt von 70 Volumenprozent aufweisen.
 
 ###### Art. 145 Spirituosen mit Anis
 
@@ -1465,7 +1472,7 @@ Spirituosen mit Anis sind Spirituosen, die durch Aromatisieren von Ethylalkohol 
 
 <sup>1</sup> Pastis ist eine Spirituose mit Anis, die ausserdem natürliche Extrakte aus Süssholz (*Glycyrrhiza* ssp.) und damit auch sogenannte «Chalkone» als Farbstoffe sowie Glycyrrhizinsäure enthält; der Mindestgehalt an Glycyrrhizinsäure beträgt 0,05 g/l und der Höchstgehalt 0,5 g/l.
 
-<sup>2</sup> Pastis weist einen Gehalt an Anethol von mindestens 1,5 g/l und höchstens 2 g/l auf.[^46]
+<sup>2</sup> Pastis weist einen Gehalt an Anethol von mindestens 1,5 g/l und höchstens 2 g/l auf.[^54]
 
 ###### Art. 147 Absinth
 
@@ -1492,23 +1499,25 @@ Spirituosen mit bitterem Geschmack oder Bitter sind Spirituosen mit vorherrschen
 
 <sup>1</sup> Likör ist eine Spirituose, die durch die Aromatisierung von Ethylalkohol landwirtschaftlichen Ursprungs, eines Destillats landwirtschaftlichen Ursprungs, einer oder mehrerer Spirituosen oder einer Mischung davon unter Zusatz von süssenden Erzeugnissen und Erzeugnissen landwirtschaftlichen Ursprungs oder Lebensmitteln wie Rahm, Milch oder anderen Milcherzeugnissen, Obst, Wein oder aromatisiertem Wein gewonnen wird.
 
-<sup>2</sup> …[^47]
+<sup>2</sup> …[^55]
 
-###### Art. 151[^48] [Name der verwendeten Frucht oder des verwendeten Ausgangsstoffs]-crème
+###### Art. 151[^56] [Name der verwendeten Frucht oder des verwendeten Ausgangsstoffs]-crème
 
 Spirituosen mit der Sachbezeichnung «-crème» mit vorangestelltem Namen der verwendeten Frucht oder des verwendeten Ausgangsstoffs, mit Ausnahme von Milcherzeugnissen, sind Liköre.
 
-###### Art. 152[^49]
+###### Art. 152[^57]
 
-###### Art. 153[^50] Nocino
+###### Art. 153[^58] Nocino
 
-Nocino ist ein Likör, dessen Aroma hauptsächlich durch Destillation oder Einmaischen ganzer grüner Walnüsse (*Juglans regia* L.) oder die Kombination beider Verfahren zustande kommt.
+Nocino ist ein Likör, dessen Aroma hauptsächlich durch Einmaischen oder Destillation ganzer grüner Walnüsse (*Juglans regia* L.) oder die Kombination beider Verfahren zustande kommt.
 
 ###### Art. 154 Eierlikör oder Advocaat/Avocat/Advokat
 
 <sup>1</sup> Eierlikör (Advocaat, Avocat, Advokat) ist eine aromatisierte oder nicht aromatisierte Spirituose, die aus Ethylalkohol landwirtschaftlichen Ursprungs, Destillat, Brand oder einer Kombination dieser Erzeugnisse gewonnen wird und als Bestandteile Eigelb, Eiweiss sowie Zucker oder Honig enthält.
 
-<sup>2</sup> Das Enderzeugnis muss mindestens 140 g/l reines Eigelb enthalten.[^51]
+<sup>2</sup> Das Enderzeugnis muss mindestens 140 g/l reines Eigelb enthalten.[^59]
+
+<sup>3</sup> Bei der Herstellung dürfen Milch und Milcherzeugnisse verwendet werden.[^60]
 
 ###### Art. 155 Likör mit Eizusatz
 
@@ -1566,9 +1575,11 @@ Bei folgenden Obstbränden darf die Bezeichnung «…brand» durch die Angabe de
 
 <sup>1</sup> Bei der Angabe eines Alters ist der jüngste verwendete alkoholische Bestandteil massgebend. Untersagt sind die Bezeichnung «alt» für Destillationsprodukte, deren jüngster alkoholischer Bestandteil weniger als ein Jahr alt ist, sowie sich widersprechende oder sonst irreführende Altersangaben.
 
-<sup>2</sup> Werden geografische Angaben gemacht, so muss die Produktionsphase, in der die Spirituose ihren endgültigen Charakter erhalten hat, im genannten geografischen Gebiet stattgefunden haben. Die Bestimmungen der GUB/GGA-Verordnung vom 28. Mai 1997[^52] bleiben vorbehalten. Die Angabe des Produktionslandes richtet sich nach Artikel 15 LIV[^53].
+<sup>2</sup> Werden geografische Angaben gemacht, so muss die Produktionsphase, in der die Spirituose ihren endgültigen Charakter erhalten hat, im genannten geografischen Gebiet stattgefunden haben. Die Bestimmungen der GUB/GGA-Verordnung vom 28. Mai 1997[^61] bleiben vorbehalten. Die Angabe des Produktionslandes richtet sich nach Artikel 15 LIV[^62].
 
 <sup>3</sup> Enthält die Bezeichnung, Aufmachung oder Kennzeichnung einer Spirituose eine Angabe zum Ausgangsstoff, der zur Herstellung des Ethylalkohols landwirtschaftlichen Ursprungs verwendet wurde, so ist jeder verwendete Alkohol landwirtschaftlichen Ursprungs in absteigender Reihenfolge der verwendeten Mengen aufzuführen.
+
+<sup>4</sup> Gin, destillierter Gin und London Gin dürfen den Hinweis «dry» enthalten, wenn der Gehalt der Spirituose an zugesetzten süssenden Erzeugnissen nicht mehr als 0,1 g pro Liter des Fertigerzeugnisses, ausgedrückt als Invertzucker, beträgt.[^63]
 
 # 7. Titel: Aktualisierung der Anhänge
 
@@ -1584,13 +1595,13 @@ Bei folgenden Obstbränden darf die Bezeichnung «…brand» durch die Angabe de
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Verordnung des EDI vom 23. November 2005[^54] über Trink-, Quell- und Mineralwasser;
-- 2. Verordnung des EDI vom 29. November 2013[^55] über alkoholische Getränke;
-- 3. Verordnung des EDI vom 23. November 2005[^56] über alkoholfreie Getränke (insbesondere Tee, Kräutertee, Kaffee, Säfte, Sirup, Limonaden).
+- 1. Verordnung des EDI vom 23. November 2005[^64] über Trink-, Quell- und Mineralwasser;
+- 2. Verordnung des EDI vom 29. November 2013[^65] über alkoholische Getränke;
+- 3. Verordnung des EDI vom 23. November 2005[^66] über alkoholfreie Getränke (insbesondere Tee, Kräutertee, Kaffee, Säfte, Sirup, Limonaden).
 
-###### Art. 161a[^57] Übergangsbestimmung zur Änderung vom 27. Mai 2020
+###### Art. 161a[^67] Übergangsbestimmung zur Änderung vom 8. Dezember 2023
 
-Lebensmittel, die in den Geltungsbereich dieser Verordnung fallen und die der Änderung vom 27. Mai 2020 dieser Verordnung nicht entsprechen, dürfen noch bis zum 30. Juni 2021 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+Lebensmittel, die der Änderung vom 8. Dezember 2023 nicht entsprechen, dürfen noch bis zum 31. Januar 2025 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
 ###### Art. 162 Inkrafttreten
 
@@ -1707,7 +1718,7 @@ Für die Lebensmittel nach Artikel 16 Absätze 1–4 und 6 sowie Artikel 25 sind
 - 6. Bentonite;
 - 7. Kieselsol;
 - 8. Kohle;
-- 9. chemisch inerte Filterstoffe und Fällungsmittel wie Perlit, Kieselgur, Zellulose, unlösliches Polyamid, Polyvinylpolypyrolidon oder Polystyren, die mit der Verordnung (EU) Nr. 1935/2004[^58] im Einklang stehen;
+- 9. chemisch inerte Filterstoffe und Fällungsmittel wie Perlit, Kieselgur, Zellulose, unlösliches Polyamid, Polyvinylpolypyrolidon oder Polystyren, die mit der Verordnung (EU) Nr. 1935/2004[^68] im Einklang stehen;
 - 10. chemisch inerte Adsorptionsstoffe, die mit der Verordnung (EG) Nr. 1935/2004 in Einklang stehen und dazu verwendet werden, den Limonoid- und Naringingehalt des Zitrussafts zu verringern, ohne hierdurch den Gehalt an limonoiden Glucosiden, Säure, Zucker (einschliesslich der Oligosaccharide) oder Mineralien erheblich zu vermindern.
 - 11. für Fruchtsäfte: Proteine pflanzlichen Ursprungs aus Erbsen.
 
@@ -1765,11 +1776,11 @@ Anhang 5
 | *Ribes rubrum*L. | Rote Johannisbeeren | 25 |
 | *Ribes uva-crispa*L. | Stachelbeeren | 30 |
 | *Rosa canina* L. | Hagebutten | 40 |
-| *Rubus fruticosus*L.agg., syn*.**Rubus sect. Rubus* | Brombeeren | 40 |
+| *Rubus fruticosus*L.agg., syn*. Rubus sect. Rubus* | Brombeeren | 40 |
 | *Rubus idaeus*L. | Himbeeren | 40 |
 | *Sambucus nigra*L. | Holunderbeeren | 50 |
 | *Solanum quitoense*Lam. | Quitoorangen | 25 |
-| *Sorbus aucupa**ria*L., syn. *Pyrus aucuparia* (L.) Gaertn. | Ebereschen | 30 |
+| *Sorbus aucuparia*L., syn. *Pyrus aucuparia* (L.) Gaertn. | Ebereschen | 30 |
 | *Vaccinium angustifolium*Aiton, *Vaccinium corymbosum*L. *Vaccinium myrtillus*L. | Heidelbeeren | 40 |
 | *Vaccinium macrocarpon* Ait. *Vaccinium oxycoccos* L. *Vaccinium vitis-idaea* L. | Cranberries und Preiselbeeren | 25 |
 |  | Andere Früchte dieser Kategorie | 25 |
@@ -1799,7 +1810,7 @@ Anhang 5
 |---|---|---|
 | *Ananas comosus*(L.) Merr. | Ananas | 50 |
 | *Malus domestica*Borkh. | Äpfel | 50 |
-| *Prunus per**sica*(L.) Batsch var. *persica* | Pfirsiche | 50 |
+| *Prunus persica*(L.) Batsch var. *persica* | Pfirsiche | 50 |
 | *Pyrus communis*L. | Birnen | 50 |
 |  | Zitrusfrüchte, ausser Zitronen und Limetten | 50 |
 |  | Andere Früchte dieser Kategorie | 50 |
@@ -1818,7 +1829,7 @@ Anhang 6
 
 ## 2 Spezifikationen
 
-**Anforderungen an lebende Bakteri****enkulturen zur Verwendung in aromatisierten Getränken**
+**Anforderungen an lebende Bakterienkulturen zur Verwendung in aromatisierten Getränken**
 
 - 1 Lebende Bakterienkulturen, die in aromatisierten Getränken verwendet werden, müssen für Lebensmittelzwecke geeignet und gesundheitlich unbedenklich sein.
 - 2 Es können lebende Zellen von Stämmen einer oder verschiedener Bakterienarten (Species) eingesetzt werden.
@@ -1858,21 +1869,19 @@ Anhang 8
 - 3. Gesamtalkoholgehalt (in Volumenprozent): die Summe des vorhandenen und des potenziellen Alkoholgehalts.
 - 4. Natürlicher Alkoholgehalt (in Volumenprozent): der Gesamtalkoholgehalt des Erzeugnisses vor jeglicher Anreicherung.
 - [tab]
-- [tab]
 
 Anhang 9
 
 (Art. 69 Abs. 4, 72, 74 Abs. 1 und 2, 75 Abs. 5 sowie 86 Abs. 1)
 
-# Zulässige önologische Verfahren und Behandlungen sowie ihre Grenzen und Bedingungen[^59]
+# Zulässige önologische Verfahren und Behandlungen sowie ihre Grenzen und Bedingungen[^69]
 
-Die zulässigen önologischen Verfahren und Behandlungen entsprechen jenen nach den Anhängen I, II A und III A der delegierten Verordnung (EU) 2019/934[^60]. Sofern nicht ausdrücklich anders angegeben, kann das beschriebene Verfahren oder die beschriebene Behandlung zur Anwendung kommen bei Wein (1), Jungwein (2), Likörwein (3) Schaumwein (4), Qualitätsschaumwein (5), aromatischem Qualitätsschaumwein (6), Schaumwein mit zugesetzter Kohlensäure (7), Perlwein (8), Perlwein mit zugesetzter Kohlensäure (9), Traubenmost (10), teilweise gegorenem Traubenmost (11), teilweise gegorenem Traubenmost aus eingetrockneten Trauben (12), konzentriertem Traubenmost (13), rektifiziertem Traubenmostkonzentrat (14), Wein aus eingetrockneten Trauben (15), Wein aus überreifen Trauben (16) sowie bei frischen Weintrauben und in unverarbeiteter Form zum unmittelbaren menschlichen Verbrauch bestimmtem teilweise vergorenem Traubenmost.
+Die zulässigen önologischen Verfahren und Behandlungen entsprechen jenen nach den Anhängen I, II A und III A der delegierten Verordnung (EU) 2019/934[^70]. Sofern nicht ausdrücklich anders angegeben, kann das beschriebene Verfahren oder die beschriebene Behandlung zur Anwendung kommen bei Wein (1), Jungwein (2), Likörwein (3) Schaumwein (4), Qualitätsschaumwein (5), aromatischem Qualitätsschaumwein (6), Schaumwein mit zugesetzter Kohlensäure (7), Perlwein (8), Perlwein mit zugesetzter Kohlensäure (9), Traubenmost (10), teilweise gegorenem Traubenmost (11), teilweise gegorenem Traubenmost aus eingetrockneten Trauben (12), konzentriertem Traubenmost (13), rektifiziertem Traubenmostkonzentrat (14), Wein aus eingetrockneten Trauben (15), Wein aus überreifen Trauben (16) sowie bei frischen Weintrauben und in unverarbeiteter Form zum unmittelbaren menschlichen Verbrauch bestimmtem teilweise vergorenem Traubenmost.
 
-Die Schweiz zählt zur Zone CI gemäss Anlage I der Verordnung (EU) Nr. 1308/2013[^61].
+Die Schweiz zählt zur Zone CI gemäss Anlage I der Verordnung (EU) Nr. 1308/2013[^71].
 
 Die übrigen gemäss der europäischen Gesetzgebung zulässigen önologischen Verfahren und Behandlungen sind unter Beachtung der Bedingungen für die Verwendung ebenfalls anerkannt.
 
-- [tab]
 - [tab]
 
 Anhang 10
@@ -1893,7 +1902,7 @@ Anhang 11
 
 Ergänzend zur Sachbezeichnung «aromatisiertes weinhaltiges Getränk» kann eine der folgenden Bezeichnungen verwendet werden:
 
-- a. *Sangria**:* für ein aromatisiertes weinhaltiges Getränk mit einem Alkoholgehalt von weniger als 12 Volumenprozent, das mit natürlichen Zitrusfruchtaromen oder -extrakten aromatisiert wurde und das Säfte von Zitrusfrüchten, Kohlendioxid oder Gewürze enthalten und gesüsst worden sein kann; der Bezeichnung «*Sangria*» muss stets der Hinweis «hergestellt in …», gefolgt vom Namen des Produktionslandes, beigefügt werden, ausser wenn das Getränk in Spanien oder Portugal hergestellt wurde;
+- a. *Sangria:* für ein aromatisiertes weinhaltiges Getränk mit einem Alkoholgehalt von weniger als 12 Volumenprozent, das mit natürlichen Zitrusfruchtaromen oder -extrakten aromatisiert wurde und das Säfte von Zitrusfrüchten, Kohlendioxid oder Gewürze enthalten und gesüsst worden sein kann; der Bezeichnung «*Sangria*» muss stets der Hinweis «hergestellt in …», gefolgt vom Namen des Produktionslandes, beigefügt werden, ausser wenn das Getränk in Spanien oder Portugal hergestellt wurde;
 - b. *Clarea:* für ein aromatisiertes weinhaltiges Getränk aus Weisswein, das mit natürlichen Zitrusfruchtaromen oder -extrakten aromatisiert wurde und das Säfte von Zitrusfrüchten, Kohlendioxid oder Gewürze enthalten und gesüsst worden sein kann; der Bezeichnung «*Clarea*» muss stets der Hinweis «hergestellt in …», gefolgt vom Namen des Produktionslandes, beigefügt werden, ausser wenn das Getränk in Spanien hergestellt wurde;
 - c. *Zurra:* für ein aromatisiertes weinhaltiges Getränk, das durch Zusatz von Branntwein oder Weinbrand hergestellt wurde, einen Alkoholgehalt von mindestens 9 und weniger als 14 Volumenprozent aufweist und Fruchtstücke enthalten kann;
 - d. *Bitter soda:* für ein aromatisiertes weinhaltiges Getränk, das mindestens 50 Prozent Bitter vino enthält, einen Alkoholgehalt von mindestens 8 und weniger als 10,5 Volumenprozent aufweist und Kohlendioxid enthält;
@@ -1946,7 +1955,7 @@ Anhang 14
 - Methanol 0,3
 - Abdampfrückstand 0,015
 - Flüchtige Stickstoffbasen, ausgedrückt als Stickstoff 0,001
-- Furfural nicht nachweisbar
+- Furfural 0,005
 
 Anhang 15
 
@@ -1955,8 +1964,9 @@ Anhang 15
 # Mindestalkoholgehalt von Spirituosen
 
 - a. Pastis de Marseille, Absinth 45,0 %
-- b. Whisky, Kartoffelbrand, Pastis, Mistrà[^62] 40,0 %
+- b. Whisky, Kartoffelbrand, Pastis, Mistrà[^72] 40,0 %
 - c. Hefebrand (Brand aus Trub, Drusenbrand), Bierbrand, Sambuca 38,0 %
+- c<sup>bis</sup>. Topinambur 38,0 %
 - d. Branntwein, Tresterbrand, Trester, Marc, Obstbrand, Kastanienbrand, Brand aus Apfel- oder Birnenwein, Brand aus Obsttrester, Obstdrusenbrand, durch Einmaischen und Destillation gewonnener …‑brand, Gin, destillierter Gin, London Gin, Enzian, Rum, Kräuterbrand, Wodka, Aquavit, Korinthenbrand oder Raisin Brandy, Geist 37,5 %
 - e. Weinbrand, Brandy 36,0 %
 - f. Getreidespirituose, Getreidebrand, Anis, destillierter Anis, Honigbrand 35,0 %
@@ -1996,64 +2006,74 @@ Anhang 16
 - g. Crème de cassis 400
 
 [^1]: SR 817.02
-[^2]: SR 817.022.11
-[^3]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
+[^2]: Ausdruck gemäss durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^3]: SR 817.022.11
 [^4]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^5]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^6]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^7]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^8]: SR 817.022.16
-[^9]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
+[^5]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
+[^6]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
+[^7]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
+[^8]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
+[^9]: SR 817.022.16
 [^10]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
 [^11]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
 [^12]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^13]: SR 817.022.11
-[^14]: SR 817.022.16
+[^13]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
+[^14]: SR 817.022.11
 [^15]: SR 817.022.16
-[^16]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^17]: SR 817.022.16
-[^18]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
-[^19]: SR 817.022.32
-[^20]: SR 817.022.16
-[^21]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^22]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^23]: SR 817.022.16
+[^16]: SR 817.022.16
+[^17]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
+[^18]: SR 817.022.16
+[^19]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
+[^20]: SR 817.022.32
+[^21]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
+[^22]: SR 817.022.16
+[^23]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
 [^24]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^25]: SR 817.022.17
-[^26]: Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007; ABl. L 347 vom 20.12.2013, S. 671, zuletzt geändert durch die Verordnung (EU) Nr. 2016/791 ABl. L 135 vom 24.5.2016, S. 1.
-[^27]: SR 916.140
-[^28]: Eingefügt durch Ziff. I der V des EDI vom 3. Jan. 2019, in Kraft seit 1. Febr. 2019 (AS 2019 331).
-[^29]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
-[^30]: Eingefügt durch Ziff. I der V des EDI vom 3. Jan. 2019, in Kraft seit 1. Febr. 2019 (AS 2019 331).
-[^31]: SR 916.140
-[^32]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^33]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
-[^34]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^35]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
-[^36]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
-[^37]: Aufgehoben durch Ziff. I der V des EDI vom 3. Jan. 2019, mit Wirkung seit 1. Febr. 2019 (AS 2019 331).
-[^38]: Aufgehoben durch Ziff. I der V des EDI vom 3. Jan. 2019, mit Wirkung seit 1. Febr. 2019 (AS 2019 331).
-[^39]: Fassung gemäss Ziff. I der V des EDI vom 3. Jan. 2019, in Kraft seit 1. Febr. 2019 (AS 2019 331).
-[^40]: SR 817.022.16
-[^41]: Fassung gemäss Ziff. I der V des EDI vom 3. Jan. 2019, in Kraft seit 1. Febr. 2019 (AS 2019 331).
-[^42]: SR 916.140
-[^43]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^44]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^45]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^46]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^47]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
-[^48]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^49]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
-[^50]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^51]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^52]: SR 910.12
-[^53]: SR 817.022.16
-[^54]: [AS 2005 5929, 2013 4915]
-[^55]: [AS 2013 4977]
-[^56]: [AS 2005 6135, 2006 4975, 2008 1021, 2009 2023, 2013 5017]
-[^57]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^58]: Verordnung (EG) Nr. 1935/2004 des Europäischen Parlaments und des Rates vom 27. Oktober 2004 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen, und zur Aufhebung der Richtlinien 80/590/EWG und 89/109/EWG, ABl. L 338 vom 13.11.2004, S. 4; zuletzt geändert durch die Verordnung (EU) Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
-[^59]: In der AS nicht veröffentlicht. Diese Liste kann beim BLV, Schwarzenburgstrasse 155, 3003 Bern oder unter folgender Internetadresse eingesehen werden: www.blv.admin.ch > Lebensmittel- und-Ernährung > Rechts- und Vollzugsgrundlagen > Gesetzgebung.
-[^60]: Delegierte Verordnung (EU) 2019/934 der Kommission vom 12. März 2019 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates hinsichtlich der Anbauflächen, auf denen der Alkoholgehalt der Weine erhöht werden darf, der zugelassenen önologischen Verfahren und der Einschränkungen für die Erzeugung und Haltbarmachung von Weinbauerzeugnissen, des Mindestalkoholgehalts von Nebenerzeugnissen und deren Beseitigung sowie der Veröffentlichung von OIV-Dossiers; ABl. L 149 vom 7.6.2019, S. 1.
-[^61]: Siehe Fussnote zu Art. 61 Abs. 3.
-[^62]: Der Alkoholgehalt von Mistrà muss mindestens 40,0 Volumenprozent und darf höchstens 47,0 Volumenprozent betragen.
+[^25]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
+[^26]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
+[^27]: SR 817.022.16
+[^28]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
+[^29]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
+[^30]: SR 817.022.17
+[^31]: Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007; ABl. L 347 vom 20.12.2013, S. 671, zuletzt geändert durch die Verordnung (EU) Nr. 2016/791 ABl. L 135 vom 24.5.2016, S. 1.
+[^32]: SR 916.140
+[^33]: Eingefügt durch Ziff. I der V des EDI vom 3. Jan. 2019, in Kraft seit 1. Febr. 2019 (AS 2019 331).
+[^34]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
+[^35]: Eingefügt durch Ziff. I der V des EDI vom 3. Jan. 2019, in Kraft seit 1. Febr. 2019 (AS 2019 331).
+[^36]: SR 916.140
+[^37]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
+[^38]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
+[^39]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
+[^40]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
+[^41]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
+[^42]: Aufgehoben durch Ziff. I der V des EDI vom 3. Jan. 2019, mit Wirkung seit 1. Febr. 2019 (AS 2019 331).
+[^43]: Aufgehoben durch Ziff. I der V des EDI vom 3. Jan. 2019, mit Wirkung seit 1. Febr. 2019 (AS 2019 331).
+[^44]: Fassung gemäss Ziff. I der V des EDI vom 3. Jan. 2019, in Kraft seit 1. Febr. 2019 (AS 2019 331).
+[^45]: SR 817.022.16
+[^46]: Fassung gemäss Ziff. I der V des EDI vom 3. Jan. 2019, in Kraft seit 1. Febr. 2019 (AS 2019 331).
+[^47]: SR 916.140
+[^48]: Aufgehoben durch Ziff. I der V des EDI vom 8. Dez. 2023, mit Wirkung seit 1. Febr. 2024 (AS 2024 6).
+[^49]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
+[^50]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
+[^51]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
+[^52]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
+[^53]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
+[^54]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
+[^55]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
+[^56]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
+[^57]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
+[^58]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
+[^59]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
+[^60]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
+[^61]: SR 910.12
+[^62]: SR 817.022.16
+[^63]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
+[^64]: [AS 2005 5929; 2013 4915]
+[^65]: [AS 2013 4977]
+[^66]: [AS 2005 6135; 2006 4975; 2008 1021; 2009 2023; 2013 5017]
+[^67]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020 (AS 2020 2299). Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
+[^68]: Verordnung (EG) Nr. 1935/2004 des Europäischen Parlaments und des Rates vom 27. Oktober 2004 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen, und zur Aufhebung der Richtlinien 80/590/EWG und 89/109/EWG, ABl. L 338 vom 13.11.2004, S. 4; zuletzt geändert durch die Verordnung (EU) Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
+[^69]: In der AS nicht veröffentlicht. Diese Liste kann beim BLV, Schwarzenburgstrasse 155, 3003 Bern oder unter folgender Internetadresse eingesehen werden: www.blv.admin.ch > Lebensmittel- und-Ernährung > Rechts- und Vollzugsgrundlagen > Gesetzgebung.
+[^70]: Delegierte Verordnung (EU) 2019/934 der Kommission vom 12. März 2019 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates hinsichtlich der Anbauflächen, auf denen der Alkoholgehalt der Weine erhöht werden darf, der zugelassenen önologischen Verfahren und der Einschränkungen für die Erzeugung und Haltbarmachung von Weinbauerzeugnissen, des Mindestalkoholgehalts von Nebenerzeugnissen und deren Beseitigung sowie der Veröffentlichung von OIV-Dossiers; ABl. L 149 vom 7.6.2019, S. 1.
+[^71]: Siehe Fussnote zu Art. 61 Abs. 3.
+[^72]: Der Alkoholgehalt von Mistrà muss mindestens 40,0 Volumenprozent und darf höchstens 47,0 Volumenprozent betragen.
