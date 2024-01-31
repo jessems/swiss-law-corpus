@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/152"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires d'origine animale (ODAlAn)"
 short: "ODAlAn"
 lang: "fr"
-version: "2022-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20220315/fr/xml/fedlex-data-admin-ch-eli-cc-2017-152-20220315-fr-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-152-20240201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI <br>sur les denrées alimentaires d’origine animale
 
 (ODAlAn)
 
-du 16 décembre 2016 (Etat le 15 mars 2022)
+du 16 décembre 2016 (État le 1<sup>er</sup> février 2024)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -67,7 +67,7 @@ Seules sont admises pour la production de denrées alimentaires les espèces ani
 - j. les crustacés;
 - k. les mollusques;
 - l. les poissons, à l’exception des poissons venimeux appartenant aux familles des poissons-ballons *(Tetraodontidae)*, des poissons-lunes *(Molidae)*, des poissons porcs-épics *(Diodontidae)* et des compères *(Canthigasteridae)*;
-- m. les grenouilles*(Rana*spp.*).*
+- m.[^2] les grenouilles.
 
 # Chapitre 2 Exigences relatives aux denrées alimentaires d’origine animale congelées
 
@@ -75,7 +75,7 @@ Seules sont admises pour la production de denrées alimentaires les espèces ani
 
 <sup>1</sup>
 
-Dans le cas des denrées alimentaires d’origine animale congelées, jusqu’au stade auquel une denrée alimentaire est étiquetée conformément à l’ordonnance du DFI du 16 décembre 2016 concernant l’information sur les denrées alimentaires (OIDAl)[^2], la personne responsable d’un établissement fournisseur du secteur alimentaire doit s’assurer que les informations suivantes sont mises à la disposition de l’établissement du secteur alimentaire auquel la denrée alimentaire est livrée et, sur demande, de l’autorité compétente:
+Dans le cas des denrées alimentaires d’origine animale congelées, jusqu’au stade auquel une denrée alimentaire est étiquetée conformément à l’ordonnance du DFI du 16 décembre 2016 concernant l’information sur les denrées alimentaires (OIDAl)[^3], la personne responsable d’un établissement fournisseur du secteur alimentaire doit s’assurer que les informations suivantes sont mises à la disposition de l’établissement du secteur alimentaire auquel la denrée alimentaire est livrée et, sur demande, de l’autorité compétente:
 
 - a. la date d’abattage dans le cas des carcasses entières, des demi-carcasses et des quartiers de carcasses;
 - b. la date de mise à mort dans le cas du gibier sauvage;
@@ -93,7 +93,7 @@ Dans le cas des denrées alimentaires d’origine animale congelées, jusqu’au
 
 ###### Art. 4
 
-<sup>1</sup> Par *viande*, on entend toutes les parties comestibles des animaux appartenant aux espèces énumérées à l’art. 2, let. a à f.[^3]
+<sup>1</sup> Par *viande*, on entend toutes les parties comestibles des animaux appartenant aux espèces énumérées à l’art. 2, let. a à f.[^4]
 
 <sup>2</sup> Par *viande* *fraîche*, on entend la viande n’ayant subi aucun traitement de conservation autre que la réfrigération, la congélation ou la surgélation, y compris les viandes conditionnées sous vide ou emballées sous atmosphère contrôlée.
 
@@ -174,7 +174,7 @@ Les estomacs, les vessies et les boyaux ne peuvent être utilisés que:
 
 ###### Art. 8
 
-<sup>1</sup> La viande séparée mécaniquement doit être exclusivement obtenue à partir de viande fraîche selon l’art. 4, al. 2.[^4]
+<sup>1</sup> La viande séparée mécaniquement doit être exclusivement obtenue à partir de viande fraîche selon l’art. 4, al. 2.[^5]
 
 <sup>2</sup>
 
@@ -184,7 +184,7 @@ Sont exclues les parties suivantes:
 - b. l’os des espèces bovine, ovine et caprine;
 - c. les pattes, la peau du cou et la tête des volailles.
 
-<sup>3</sup> Les art. 179*d*, al. 5, et 180*c*, al. 5, de l’ordonnance du 27 juin 1995 sur les épizooties (OFE)[^5] sont réservés.
+<sup>3</sup> Les art. 179*d*, al. 5, et 180*c*, al. 5, de l’ordonnance du 27 juin 1995 sur les épizooties (OFE)[^6] sont réservés.
 
 <sup>4</sup>
 
@@ -210,9 +210,9 @@ La dénomination spécifique de la viande, des préparations de viande et des pr
 
 <sup>2</sup> Si un produit ne peut être classé dans l’un des groupes de produits mentionnés à l’al. 1, let. b, on indique à défaut la technologie de fabrication ou la nature du traitement.
 
-<sup>3</sup> Dans la dénomination spécifique des préparations de viande et des produits à base de viande, on indique les ingrédients non carnés qui ne sont pas usuels.
+<sup>3</sup> ...[^7]
 
-<sup>4</sup> À la place de la dénomination spécifique visée à l’al. 1, on admet les dénominations suivantes pour les produits à base de viande et les préparations de viande cités ci-après: boudin, boudin à la crème, viande des Grisons, cervelas, fromage d’Italie (paysan ou deli), saucisse à rôtir de veau, gendarme, saucisse au foie, saucisse de Lyon, mortadelle, lard cru, jambon cru, salami (*Milano*, *Nostrano*, *Varzi*), jambon (paysan, de derrière cuit, cuit à l’os, modèle), schüblig, saucisse à rôtir de porc, viande séchée du Tessin, viande séchée du Valais, saucisse de Vienne.[^6]
+<sup>4</sup> À la place de la dénomination spécifique visée à l’al. 1, on admet les dénominations suivantes pour les produits à base de viande et les préparations de viande cités ci-après: boudin, boudin à la crème, viande des Grisons, cervelas, fromage d’Italie (paysan ou deli), saucisse à rôtir de veau, gendarme, saucisse au foie, saucisse de Lyon, mortadelle, lard cru, jambon cru, salami (*Milano*, *Nostrano*, *Varzi*), jambon (paysan, de derrière cuit, cuit à l’os, modèle), schüblig, saucisse à rôtir de porc, viande séchée du Tessin, viande séchée du Valais, saucisse de Vienne.[^8]
 
 <sup>5</sup> La mention de l’espèce animale n’est pas nécessaire dans le cas des produits à base de viande et des préparations de viande composés exclusivement de viande de bœuf ou de porc ainsi que dans le cas des dénominations usuelles visées à l’al. 4. Si la dénomination spécifique mentionne l’une de ces deux espèces d’animaux, la part de viande de l’espèce mentionnée doit être supérieure à 50 % de la masse de la viande incorporée dans le produit.
 
@@ -247,7 +247,7 @@ Les emballages et les conditionnements des denrées alimentaires ci-après doive
 - c. la viande de volaille ou de cheval hachée;
 - d. les préparations de viande contenant de la viande séparée mécaniquement.
 
-<sup>5</sup> Les emballages et les conditionnements qui contiennent de la viande, des préparations de viande ou des produits à base de viande et qui ne sont pas destinés à être remis au consommateur doivent être datés conformément à l’art. 13 OIDAl[^7]. La date de durabilité minimale ou la date limite de consommation peuvent être remplacées par la date de conditionnement pour la viande.
+<sup>5</sup> Les emballages et les conditionnements qui contiennent de la viande, des préparations de viande ou des produits à base de viande et qui ne sont pas destinés à être remis au consommateur doivent être datés conformément à l’art. 13 OIDAl[^9]. La date de durabilité minimale ou la date limite de consommation peuvent être remplacées par la date de conditionnement pour la viande.
 
 <sup>6</sup> S’agissant de viande et de produits à base de viande, le fumage, l’assaisonnement, la marinade et l’enrobage avec de la chapelure ne sont pas considérés comme un traitement suffisant ou une transformation suffisante au sens de l’art. 15, al. 3, OIDAl.
 
@@ -258,7 +258,7 @@ Les emballages et les conditionnements de viande hachée doivent porter en plus 
 - a. «pourcentage de matières grasses inférieur à ... %»;
 - b. «rapport tissu conjonctif sur protéines de viande inférieur à ... %».
 
-<sup>8</sup> Des mesures appropriées doivent permettre de garantir que la viande de porcs domestiques au sens de l’art. 31, al. 2, let. b, de l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et le contrôle des viandes[^8], n’ayant pas subi d’examen de recherche des trichines, ainsi que les préparations de viande ou les produits à base de viande qui en sont issus sont uniquement destinés au marché suisse. Lors de la remise au consommateur, leurs emballages et conditionnements doivent être munis d’une marque de forme carrée sur laquelle figure la mention «seulement CH». Les produits à base de viande disponibles à la vente en libre-service doivent être marqués de la sorte.
+<sup>8</sup> Des mesures appropriées doivent permettre de garantir que la viande de porcs domestiques au sens de l’art. 31, al. 2, let. b, de l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et le contrôle des viandes[^10], n’ayant pas subi d’examen de recherche des trichines, ainsi que les préparations de viande ou les produits à base de viande qui en sont issus sont uniquement destinés au marché suisse. Lors de la remise au consommateur, leurs emballages et conditionnements doivent être munis d’une marque de forme carrée sur laquelle figure la mention «seulement CH». Les produits à base de viande disponibles à la vente en libre-service doivent être marqués de la sorte.
 
 <sup>9</sup>
 
@@ -267,7 +267,7 @@ Une mention relative à l’hygiène ou une référence claire à celle-ci doit 
 - a. les règles d’hygiène que les consommateurs doivent respecter lors de la préparation de la viande de volaille fraîche destinée aux ménages;
 - b. que les produits doivent être cuits complètement avant d’être consommés.
 
-<sup>10</sup> ...[^9]
+<sup>10</sup> ...[^11]
 
 # Chapitre 4 Produits transformés à base de viande
 
@@ -277,13 +277,13 @@ Une mention relative à l’hygiène ou une référence claire à celle-ci doit 
 
 <sup>2</sup> Le *collagène* est un produit à base de protéines dérivé des os, des peaux, des pelages et des tendons d’animaux.
 
-###### Art. 12[^10] Exigences
+###### Art. 12[^12] Exigences
 
 <sup>1</sup>
 
 La gélatine et le collagène destinés à être utilisés dans des denrées alimentaires ne peuvent être produits qu’à partir des matières premières suivantes:
 
-- a. os, qui ne sont pas considérés comme du matériel à risque spécifié selon l’art. 179*d*, al. 1, OFE[^11];
+- a. os, qui ne sont pas considérés comme du matériel à risque spécifié selon l’art. 179*d*, al. 1, OFE[^13];
 - b. peaux et pelages de ruminants de rente;
 - c. peaux de porc;
 - d. peaux de volaille;
@@ -331,7 +331,7 @@ Les centres de collecte et tanneries peuvent fournir de la matière première sa
 
 - a. ils doivent disposer de sols durs et de parois lisses qui soient faciles à nettoyer et à désinfecter, et, le cas échéant, ils doivent disposer d’installations de réfrigération;
 - b. ils doivent être maintenus dans un état de propreté et d’entretien adéquat, de manière à éviter toute contamination des matières premières;
-- d. si des matières premières non conformes aux critères des al. 1 à 8 sont stockées ou transformées dans ces locaux, elles doivent être maintenues séparées, pendant toute la période de réception, stockage, transformation et expédition, des matières premières conformes aux critères des al. 1 à 8.
+- c. si des matières premières non conformes aux critères des al. 1 à 8 sont stockées ou transformées dans ces locaux, elles doivent être maintenues séparées, pendant toute la période de réception, stockage, transformation et expédition, des matières premières conformes aux critères des al. 1 à 8.
 
 <sup>10</sup> La gélatine alimentaire doit présenter une teneur en protéines égale ou supérieure à 84 % masse.
 
@@ -354,14 +354,14 @@ Les produits d’origine animale très transformés sont:
 - c. la glucosamine;
 - d. la présure;
 - e. l’ichtyocolle;
-- f. les acides aminés autorisés en tant qu’additifs alimentaires selon l’ordonnance du DFI du 25 novembre 2013 sur les additifs (OAdd)[^12].
+- f. les acides aminés autorisés en tant qu’additifs alimentaires selon l’ordonnance du DFI du 25 novembre 2013 sur les additifs (OAdd)[^14].
 
 <sup>2</sup>
 
 Les matières premières destinées à la fabrication de produits d’origine animale très transformés doivent provenir:
 
 - a. d’animaux, y compris leurs plumes, ayant été abattus dans un abattoir autorisé et soumis à un contrôle avant l’abattage, et dont les carcasses ont été déclarées propres à la consommation à l’issue du contrôle des viandes, ou
-- b. de produits de la pêche conformes aux exigences du chap. 5, section 6, de l’ordonnance du DFI du 16 décembre 2016 sur l’hygiène (OHyg)[^13].
+- b. de produits de la pêche conformes aux exigences du chap. 5, section 6, de l’ordonnance du DFI du 16 décembre 2016 sur l’hygiène (OHyg)[^15].
 
 <sup>3</sup> Le cheveu humain ne peut pas être utilisé pour la production d’acides aminés.
 
@@ -413,31 +413,27 @@ Par *produits de la pêche*, on entend:
 
 <sup>4</sup> Par *produit transformé de la pêche*, on entend tout produit résultant du traitement de produits de la pêche ou de la transformation de produits ainsi traités.
 
-###### Art. 18 Dénomination spécifique
-
-<sup>1</sup>
+###### Art. 18[^16] Dénomination spécifique
 
 La dénomination spécifique des produits de la pêche doit comprendre:
 
-- a. la mention de l’espèce animale, en donnant son nom commun et son nom scientifique;
+- a. la mention de l’espèce animale, en donnant son nom commun et son nom scientifique pour les produits visés à l’annexe I, let. a à c, du règlement (UE) n° 1379/2013[^17];
 - b. la dénomination «produit de la pêche» ou une dénomination conforme à l’usage professionnel.
-
-<sup>2</sup> Dans la dénomination spécifique des produits de la pêche, on doit indiquer en sus les ingrédients autres que le poisson qui ne sont pas usuels.
 
 ###### Art. 19 Indications complémentaires et emballage
 
 <sup>1</sup>
 
-L’étiquetage des produits définis à l’annexe I, lettres a à c du règlement (UE) n° 1379/2013[^14] doit comporter les indications suivantes en plus des indications requises prévues à l’art. 3 OIDAl[^15]:[^16]
+L’étiquetage des produits définis à l’annexe I, let. a à c, du règlement (UE) n° 1379/2013[^18] doit comporter les indications suivantes en plus des mentions obligatoires visées à l’art. 3 OIDAl[^19]:[^20]
 
 - a. la méthode de production, notamment par les intitulés suivants: «... pêché ...» ou «... pêché en eaux douces ...» ou «... élevé ...»;
-- b.[^17] la catégorie d’engins de pêche utilisés pour la capture en mer ou en eau douce, selon l’annexe 3.
+- b.[^21] la catégorie d’engins de pêche utilisés pour la capture en mer ou en eau douce, selon l’annexe 3.
 
 <sup>2</sup> L’al. 1 ne s’applique pas aux petites quantités de produits de la pêche remis soit par des pêcheurs, soit par des producteurs d’aquacultures pour consommation directe.
 
 <sup>3</sup> La dénomination spécifique et les informations sur la méthode de production et la catégorie d’engin de pêche utilisé pour la capture doivent être données à chaque étape de la chaîne alimentaire.
 
-<sup>4</sup> Les produits de la pêche traités conformément à l’art. 42 OHyg[^18] doivent être accompagnés, lors de leur mise sur le marché, d’une attestation du fabricant indiquant le type de traitement auquel ils ont été soumis. La remise directe au consommateur fait exception.
+<sup>4</sup> Les produits de la pêche traités conformément à l’art. 42 OHyg[^22] doivent être accompagnés, lors de leur mise sur le marché, d’une attestation du fabricant indiquant le type de traitement auquel ils ont été soumis. La remise directe au consommateur fait exception.
 
 <sup>5</sup>
 
@@ -454,13 +450,13 @@ Les produits de la pêche frais, préparés, surgelés ou transformés issus de 
 - b. signaler la présence possible dans les produits de substances susceptibles de causer des troubles gastro-intestinaux;
 - c. mentionner le nom scientifique en sus de la dénomination spécifique.
 
-<sup>7</sup> ...[^19]
+<sup>7</sup> ...[^23]
 
 ###### Art. 20 Restrictions
 
 <sup>1</sup> Les produits de la pêche contenant des biotoxines telles que la ciguatoxine ou les toxines paralysantes des muscles ne doivent pas être mis sur le marché.
 
-<sup>2</sup> Font exception les produits de la pêche dérivés de mollusques bivalves, d’échinodermes, de tuniciers et de gastéropodes marins, qui ont été produits conformément à l’annexe III, section VII du règlement (CE) n° 853/2004[^20] et qui satisfont aux exigences de l’annexe III, section VII, chap. V, ch. 2, du règlement (CE) n° 853/2004.
+<sup>2</sup> Font exception les produits de la pêche dérivés de mollusques bivalves, d’échinodermes, de tuniciers et de gastéropodes marins, qui ont été produits conformément à l’annexe III, section VII du règlement (CE) n° 853/2004[^24] et qui satisfont aux exigences de l’annexe III, section VII, chap. V, ch. 2, du règlement (CE) n° 853/2004.
 
 <sup>3</sup>
 
@@ -476,14 +472,24 @@ Les produits de la pêche non transformés appartenant aux catégories d’espè
 
 Sont admis comme des denrées alimentaires les gastéropodes terrestres des espèces suivantes:
 
-- a. *Helix pomatia Linné;*
-- b*.* *Helix aspersa Müller;*
-- c*.* *Helix lucorum;*
-- d. famille des achatinidés.
+- a. *Helix pomatia Linné*;
+- b*.* *Helix aspersa Müller*;
+- c*.* *Helix lucorum*;
+- d.[^25] famille des achatinidés *(Achatinidae)*;
+- e.[^26] famille des hélicidés *(Helicidae)*;
+- f.[^27] famille des hygromidés *(Hygromiidae)*;
+- g.[^28] famille des sphincterochilidés *(Sphincterochilidae)*.
+
+###### Art. 21a[^29] Genres de grenouilles admis
+
+Sont admises comme des denrées alimentaires les grenouilles des genres suivants:
+
+- a. genres *Rana* et *Pelophylax* de la famille des *Ranidae*;
+- b. genres Fejervarya, Limmonectes et Hoplobatrachus de la famille des Dicroglossidae.
 
 ###### Art. 22 Cuisses de grenouille
 
-<sup>1</sup> Par *cuisses de grenouille*, on entend les parties postérieures du corps des espèces *Rana* (famille des *Ranidae*).
+<sup>1</sup> Par *cuisses de grenouille*, on entend les parties postérieures du corps des grenouilles appartenant aux genres visés à l’art. 21*a*.[^30]
 
 <sup>2</sup> Elles doivent être sectionnées transversalement en arrière des membres antérieurs, éviscérées et dépouillées.
 
@@ -522,7 +528,7 @@ Les matières premières utilisées lors de la préparation d’huiles de poisso
 - a. être issues de produits de la pêche qui ont été jugés propres à la consommation;
 - b. provenir d’établissements, y compris de navires, annoncés conformément à l’art. 20 ODAlOUs ou autorisés en vertu de l’art. 21 ODAlOUs;
 - c. être transportées et entreposées dans des conditions hygiéniques;
-- d. être réfrigérées dès que possible et maintenues aux températures fixées à l’art. 44 OHyg[^21].
+- d. être réfrigérées dès que possible et maintenues aux températures fixées à l’art. 44 OHyg[^31].
 
 <sup>2</sup>
 
@@ -591,11 +597,11 @@ Les graisses d’origine animale et les cretons doivent provenir de matières pr
 
 ###### Art. 32
 
-<sup>1</sup> Le *lait* est le produit de la sécrétion mammaire normale d’un ou plusieurs animaux classés parmi les mammifères selon l’art. 2, let. a, et il est obtenu par une ou plusieurs traites.[^22]
+<sup>1</sup> Le *lait* est le produit de la sécrétion mammaire normale d’un ou plusieurs animaux classés parmi les mammifères selon l’art. 2, let. a, et il est obtenu par une ou plusieurs traites.[^32]
 
 <sup>2</sup> Le *lait cru* est un lait qui n’a pas été chauffé à plus de 40 °C ni soumis à un traitement d’effet équivalent.
 
-<sup>3</sup> Le lait est réputé prêt à la consommation s’il a été soumis à un traitement au sens de l’art. 49 OHyg[^23]. Le lait au sens de l’art. 53, al. 2, OHyg fait exception.
+<sup>3</sup> Le lait est réputé prêt à la consommation s’il a été soumis à un traitement au sens de l’art. 49 OHyg[^33]. Le lait au sens de l’art. 53, al. 2, OHyg fait exception.
 
 ## Section 2 Exigences
 
@@ -603,7 +609,7 @@ Les graisses d’origine animale et les cretons doivent provenir de matières pr
 
 <sup>1</sup>
 
-La teneur en matière grasse du lait de vache et du lait de bufflonne prêt à la consommation doit répondre aux exigences suivantes:[^24]
+La teneur en matière grasse du lait de vache et du lait de bufflonne prêt à la consommation doit répondre aux exigences suivantes:[^34]
 
 - a.
   le lait entier doit avoir une teneur en matière grasse de 35 g au minimum par kilogramme (g/kg); la teneur en matière grasse ne doit pas être modifiée par:
@@ -651,7 +657,7 @@ Le lait entier de vache doit:
 
 ###### Art. 37 Indications complémentaires pour le lait prêt à la consommation
 
-Pour le lait prêt à la consommation, les indications requises à l’art. 3 OIDAl[^25] doivent être complétées par les mentions suivantes:
+Pour le lait prêt à la consommation, les mentions obligatoires visées[^35] à l’art. 3 OIDAl[^36] doivent être complétées par les mentions suivantes:
 
 - a. tous les types de traitement destinés à prolonger la durée de conservation et à augmenter la sécurité hygiénique et microbiologique; les abréviations du type «Past», «Pasteurisation haute», «UHT» ou «stérilisé» sont admises; en cas d’utilisation supplémentaire de procédés de filtration ou de séparation, les termes «filtré» ou «séparé» doivent être indiqués;
 - b. la teneur en matière grasse en «grammes par kilogramme» ou en pour-cent («%»); dans le cas du lait entier au sens de l’art. 33, al. 1, let. a, l’indication de la teneur minimale en matière grasse est admise; l’indication doit être mentionnée à proximité de la dénomination spécifique;
@@ -664,7 +670,7 @@ Pour le lait prêt à la consommation, les indications requises à l’art. 3 OI
 
 <sup>1</sup>
 
-Lorsque le lait cru est remis préemballé, les indications requises à l’art. 3 OIDAl[^26] doivent être complétées par les mentions suivantes:
+Lorsque le lait cru est remis préemballé, les mentions obligatoires visées à l’art. 3 OIDAl[^37] doivent être complétées par les mentions suivantes:
 
 - a. l’indication de la température de stockage;
 - b. l’indication qu’il s’agit de lait cru qui doit être porté à une température supérieure ou égale à 70 °C avant d’être consommé;
@@ -678,7 +684,7 @@ Lorsque le lait cru est remis préemballé, les indications requises à l’art.
 
 ###### Art. 39 Définition
 
-<sup>1</sup> Les*produits laitiers*sont des produits obtenus par transformation du lait ou par transformation ultérieure de produits laitiers et qui peuvent contenir des ingrédients et des additifs spécifiques selon les processus de transformation et les produits.
+<sup>1</sup> Les *produits laitiers* sont des produits obtenus par transformation du lait ou par transformation ultérieure de produits laitiers et qui peuvent contenir des ingrédients spécifiques selon les processus de transformation et les produits.[^38]
 
 <sup>2</sup> Les dispositions propres à chaque produit sont réservées.
 
@@ -690,12 +696,12 @@ Les produits laitiers peuvent contenir au maximum 300 g d’ingrédients non lac
 
 <sup>1</sup>
 
-Pour les produits laitiers, les indications requises à l’art. 3 OIDAl[^27] doivent être complétées par les mentions suivantes:
+Pour les produits laitiers, les mentions obligatoires visées à l’art. 3 OIDAl[^39] doivent être complétées par les mentions suivantes:
 
-- a.[^28] la teneur en matière grasse en «grammes par kilogramme», en «grammes par 100 grammes» ou en pour-cent («%») de la partie lactique;
+- a.[^40] la teneur en matière grasse en «grammes par kilogramme», en «grammes par 100 grammes» ou en pour-cent («%») de la partie lactique;
 - b. la nature du traitement par la chaleur.
 
-<sup>2</sup> Il y a lieu d’indiquer l’espèce animale lorsque les produits laitiers sont obtenus à partir de lait provenant d’autres mammifères que des vaches. Lorsque des laits provenant de mammifères d’espèces différentes sont utilisés pour la production de produits laitiers, il y a lieu d’indiquer les espèces animales concernées et les proportions du mélange en pour-cent selon la composition.[^29]
+<sup>2</sup> Il y a lieu d’indiquer l’espèce animale lorsque les produits laitiers sont obtenus à partir de lait provenant d’autres mammifères que des vaches. Lorsque des laits provenant de mammifères d’espèces différentes sont utilisés pour la production de produits laitiers, il y a lieu d’indiquer les espèces animales concernées et les proportions du mélange en pour-cent selon la composition.[^41]
 
 <sup>3</sup> Les règles d’étiquetage propres à chaque produit sont réservées.
 
@@ -770,34 +776,29 @@ Le kéfir est obtenu par fermentation de lait. À la fermentation lactique s’a
 
 <sup>3</sup> Le *fromage affiné* est un fromage réputé prêt à la consommation uniquement après avoir été affiné durant un temps déterminé et dans des conditions définies; sont notamment réputés tels les fromages à croûte fleurie, lavée ou sèche ou affinés sans croûte.
 
-<sup>4</sup> Outre les auxiliaires technologiques, seuls les composants du lait peuvent être ajoutés lors de la fabrication du fromage affiné.
+<sup>4</sup> ...[^42]
 
-###### Art. 51 Auxiliaires technologiques et procédés
+###### Art. 51[^43] Fabrication et traitement du fromage
 
 <sup>1</sup>
 
-Sont admis pour la fabrication du fromage:
+Outre les composants visés à l’art. 50, al. 1, et les autres composants du lait, seuls peuvent être utilisés lors de la fabrication du fromage:
 
-- a. les cultures inoffensives de bactéries lactiques et de bactéries aromatisantes, y compris les cultures spéciales, les levures et les moisissures;
-- b. les auxiliaires technologiques selon l’art. 24 ODAlOUs et le sel comestible.
+- a. les cultures de bactéries lactiques et de bactéries aromatisantes, y compris les cultures spéciales, les levures et les moisissures;
+- b. les auxiliaires technologiques et le sel comestible ainsi que le sel comestible iodé;
+- c. les épices, les fines herbes et les champignons comestibles, ainsi que les préparations aromatisantes correspondantes.
 
 <sup>2</sup>
 
-Sont admis pour conférer une certaine sapidité:
+Peuvent être utilisés pour le traitement du fromage, en plus des substances énumérées à l’al. 1:
 
-- a. le traitement de la surface du fromage avec des spiritueux au sens des art. 122 à 149 de l’ordonnance du DFI du 16 décembre 2016 sur les boissons[^30], ainsi qu’avec du vin, du cidre ou du vinaigre;
-- b. le fumage;
-- c. l’adjonction d’épices, d’extraits d’épices et d’autres ingrédients conférant une certaine sapidité, tels que drêches de brasserie, marc de raisin, marc de fruits.
-
-<sup>3</sup>
-
-Sont admis pour les soins des fromages:
-
-- a. le frottage à l’aide d’une solution de frottage, avec addition éventuelle de sel, de petit-lait entier, de yogourt nature, de moût, de vin ou d’une décoction d’herbes;
-- b. le lavage à l’eau, à l’eau salée, au lactosérum ou au petit-lait;
+- a. l’eau;
+- b. le petit-lait au sens de l’art. 79 et le yogourt;
 - c. les huiles végétales;
-- d. le petit-lait écrémé acidifié et le petit-lait acidifié ou recuite;
-- e. le traitement mécanique à l’aide de brosses ou de chiffons.
+- d. les spiritueux au sens des art. 122 à 149 de l’ordonnance du DFI du 16 décembre 2016 sur les boissons[^44], ainsi que le vin, le cidre, le moût, la bière ou le vinaigre;
+- e. les drêches de brasserie, marc de raisin, marc de fruits.
+
+<sup>3</sup> Est également admis pour conférer une certaine sapidité le procédé du fumage.
 
 ###### Art. 52 Catégories selon la teneur en matière grasse et la consistance
 
@@ -814,30 +815,30 @@ Sont admis pour les soins des fromages:
 
 <sup>2</sup> Pour le fromage affiné, on distingue, selon la teneur en eau du fromage dégraissé (tefd), les catégories de consistance suivantes:
 
-| a. à pâte extra-dure | jusqu’à 500 g/kg; |
+| a. pâte extra-dure | jusqu’à 500 g/kg; |
 |---|---|
-| b. à pâte dure | de plus de 500 et jusqu’à 540 g/kg; |
-| c. à pâte mi-dure | de plus de 540 et jusqu’à 650 g/kg; |
-| d. à pâte molle | plus de 650 g/kg. |
+| b. pâte dure | de plus de 480 et jusqu’à 540 g/kg; |
+| c. pâte mi-dure | de plus de 510 et jusqu’à 650 g/kg; |
+| d. pâte molle | plus de 630 g/kg.[^45] |
 
 <sup>3</sup> Pour le fromage non affiné ou fromage frais, la tefd ne doit pas dépasser 880 g/kg. Pour le caillé de fromage frais, elle doit être supérieure à 880 g/kg, mais ne pas dépasser 890 g/kg.
 
 ###### Art. 53 Étiquetage
 
-<sup>1</sup> En lieu et place de la dénomination spécifique, les fromages peuvent porter une dénomination de fromage. Sont considérées comme telles les dénominations protégées selon l’ordonnance du 28 mai 1997 sur les AOP et les IGP[^31] ou selon un traité international contraignant pour la Suisse.
+<sup>1</sup> En lieu et place de la dénomination spécifique, les fromages peuvent porter une dénomination de fromage. Sont considérées comme telles les dénominations protégées selon l’ordonnance du 28 mai 1997 sur les AOP et les IGP[^46] ou selon un traité international contraignant pour la Suisse.
 
 <sup>2</sup>
 
-Les indications requises à l’art. 3 OIDAl[^32] doivent être complétées par les informations suivantes:
+Les mentions obligatoires visées à l’art. 3 OIDAl[^47] doivent être complétées par les informations suivantes:[^48]
 
-- a. les ingrédients ou les procédés ayant servi à conférer une certaine sapidité: épices, herbes aromatiques, fumage, spiritueux ou autres ingrédients;
+- a.[^49] l’utilisation d’ingrédients visés à l’art. 51, al. 1, let. c, et des substances visées à l’art. 51, al. 2, let. d et e, ainsi que le fumage;
 - b. en cas d’utilisation de babeurre: le pourcentage de babeurre en pour-cent masse;
 - c. pour le fromage affiné: la catégorie de consistance selon l’art. 52, al. 2;
 - d. l’indication «au lait cru» si du lait utilisé pour la fabrication du fromage répond à la définition du lait cru au sens de l’art. 32, al. 2, et si le processus de fabrication ne comporte pas de traitement par la chaleur ni de traitement physique ou chimique.
 
 <sup>3</sup> L’indication «à base de lait thermisé» peut être utilisée si le lait utilisé pour la fabrication du fromage a été chauffé pendant au moins 15 secondes à une température supérieure à 40 °C et inférieure à 72 °C et s’il présente une réaction positive au test de la phosphatase.
 
-<sup>4</sup> L’indication «pasteurisé» ou «à base de lait pasteurisé» peut être utilisée si, à un moment donné du processus de fabrication, le lait ou la masse mise en œuvre pour la fabrication du fromage a subi un traitement par la chaleur au sens de l’art. 49, al. 1, let. a, OHyg[^33].
+<sup>4</sup> L’indication «pasteurisé» ou «à base de lait pasteurisé» peut être utilisée si, à un moment donné du processus de fabrication, le lait ou la masse mise en œuvre pour la fabrication du fromage a subi un traitement par la chaleur au sens de l’art. 49, al. 1, let. a, OHyg[^50].
 
 <sup>5</sup> Si la totalité du lait utilisé pour la fabrication du fromage est du lait cru au sens de l’art. 32, al. 2, il est possible de le mentionner de manière appropriée, par dérogation à l’al. 2, let. d.
 
@@ -854,7 +855,7 @@ Si du fromage de chèvre ou de brebis n’a pas été obtenu exclusivement à pa
 
 Les substances admises pour l’estampillage des fromages sont les suivantes:
 
-- a. les additifs admis pour la coloration des denrées alimentaires conformément à l’OAdd[^34];
+- a. les additifs admis pour la coloration des denrées alimentaires conformément à l’OAdd[^51];
 - b. le bleu d’outremer (n° CI 77007);
 - c. le violet de méthyle B (n° CI 42535).
 
@@ -943,14 +944,14 @@ L’extrait sec doit être:
 
 - a. pour la fonte de fromage à pâte extra-dure ou à pâte dure: égal ou supérieur à 500 g/kg;
 - b. pour la fonte de fromage à pâte mi-dure: égal ou supérieur à 450 g/kg;
-- b. pour la fonte de fromage à pâte molle: égal ou supérieur à 350 g/kg;
+- c. pour la fonte de fromage à pâte molle: égal ou supérieur à 350 g/kg;
 
 <sup>5</sup>
 
 La composition doit satisfaire aux exigences suivantes:
 
-- a. si la dénomination spécifique comprend une dénomination protégée selon l’ordonnance du 28 mai 1997 sur les AOP et les IGP[^35] ou selon un traité international contraignant pour la Suisse, seul le fromage en question peut être utilisé pour la fonte;
-- b. si la dénomination spécifique comprend une indication de provenance selon la loi du 28 août 1992 sur la protection des marques[^36], le mélange utilisé pour la fonte doit contenir au moins 750 g/kg de la variété citée. Le reste du fromage doit être comparable à la variété citée;
+- a. si la dénomination spécifique comprend une dénomination protégée selon l’ordonnance du 28 mai 1997 sur les AOP et les IGP[^52] ou selon un traité international contraignant pour la Suisse, seul le fromage en question peut être utilisé pour la fonte;
+- b. si la dénomination spécifique comprend une indication de provenance selon la loi du 28 août 1992 sur la protection des marques[^53], le mélange utilisé pour la fonte doit contenir au moins 750 g/kg de la variété citée. Le reste du fromage doit être comparable à la variété citée;
 - c. pour toute autre dénomination de fromage, le mélange utilisé pour la fonte doit contenir plus de 500 g/kg du fromage en question.
 
 ###### Art. 63 Préparations à base de fromage fondu
@@ -1052,7 +1053,7 @@ Les catégories de teneurs en matière grasse de la crème sont les suivantes:
 
 <sup>2</sup>
 
-Lorsque la crème crue est remise préemballée, les indications requises à l’art. 3 OIDAl[^37] doivent être complétées par les mentions suivantes:
+Lorsque la crème crue est remise préemballée, les mentions obligatoires visées à l’art. 3 OIDAl[^54] doivent être complétées par les mentions suivantes:
 
 - a. l’indication de la température de stockage;
 - b. l’indication qu’il s’agit de crème crue et qu’elle n’est pas prête à la consommation;
@@ -1120,7 +1121,7 @@ Les dénominations spécifiques suivantes doivent être utilisées:
 
 <sup>2</sup> La dénomination spécifique des matières grasses laitières à tartiner doit être complétée par l’indication en pour-cent de la teneur en matière grasse.
 
-<sup>3</sup> Les dénominations spécifiques du beurre et des matières grasses laitières à tartiner doivent être complétées par l’indication «non pasteurisé(e)» si ces produits ont été fabriqués à partir de matières premières ou d’ingrédients non soumis à un traitement par la chaleur.
+<sup>3</sup> Les dénominations spécifiques du beurre et des matières grasses laitières à tartiner doivent être complétées par l’indication «non pasteurisé(e)» si ces produits ont été fabriqués à partir de matières premières ou d’ingrédients qui n’ont pas été soumis à un traitement par la chaleur au sens de l’art. 26, al. 2 et 3, OHyg[^55].[^56]
 
 <sup>4</sup> Le beurre visé à l’art. 73, al. 1, let. a, peut aussi être dénommé «beurre de crème de lait», «beurre de crème douce» ou «beurre acidifié» s’il est obtenu à partir des matières premières correspondantes. La dénomination «beurre de crème de petit-lait» peut être employée si le beurre est obtenu à partir d’un mélange de crème de lait et de crème de petit-lait.
 
@@ -1132,7 +1133,7 @@ Les dénominations spécifiques suivantes doivent être utilisées:
 
 ###### Art. 76 Indications complémentaires
 
-<sup>1</sup> En dérogation à l’art. 41, al. 1, let. a, il faut indiquer la teneur en matière grasse lactique en «grammes par kilogramme», en «grammes par 100 grammes» ou en pour-cent («%») en lieu et place de la teneur en matière grasse de la partie lactique. Il faut également ajouter la mention «Conserver à l’abri de la lumière».[^38]
+<sup>1</sup> En dérogation à l’art. 41, al. 1, let. a, il faut indiquer la teneur en matière grasse lactique en «grammes par kilogramme», en «grammes par 100 grammes» ou en pour-cent («%») en lieu et place de la teneur en matière grasse de la partie lactique. Il faut également ajouter la mention «Conserver à l’abri de la lumière».[^57]
 
 <sup>2</sup> En cas d’adjonction de sel au beurre, au beurre trois-quarts gras, au beurre demi-gras et aux matières grasses laitières à tartiner, la teneur en sel doit être indiquée en pour-cent dans la liste des ingrédients.
 
@@ -1253,7 +1254,7 @@ Dans le cas des produits destinés à être remis au consommateur, on mentionner
 
 ###### Art. 88 Définitions
 
-<sup>1</sup> Les *œufs* sont les cellules germinales non incubées et non cuites, protégées par une coquille intacte, de la poule domestique (*Gallus domesticus*) ou d’une autre espèce aviaire. Ils sont propres à la consommation humaine directe ou à la fabrication d’ovoproduits.[^39]
+<sup>1</sup> Les *œufs* sont les cellules germinales non incubées et non cuites, protégées par une coquille intacte, de la poule domestique (*Gallus domesticus*) ou d’une autre espèce aviaire. Ils sont propres à la consommation humaine directe ou à la fabrication d’ovoproduits.[^58]
 
 <sup>2</sup>
 
@@ -1314,24 +1315,24 @@ Lors du contrôle visuel d’un lot d’œufs destinés à être remis au consom
 
 <sup>1</sup>
 
-Si les œufs sont remis préemballés, les indications requises à l’art. 3 OIDAl[^40] doivent être complétées par:
+Si les œufs sont remis préemballés, les mentions obligatoires visées à l’art. 3 OIDAl[^59] doivent être complétées par:
 
 - a. une mention de la température de conservation, si le produit est remis au consommateur à l’état réfrigéré;
 - b. le nombre d’œufs et le poids net ou le nombre d’œufs et le poids minimum par œuf en grammes.
 
 <sup>2</sup> Si la date de ponte est indiquée, elle doit être aisément reconnaissable.
 
-<sup>3</sup> Le pays de production peut être indiqué en abrégé. Seul est admis le code ISO 2 de la nomenclature des pays pour les statistiques du commerce extérieur figurant dans le tarif d’usage<sup>[^41]</sup>, dans sa version du 1<sup>er</sup> janvier 2015.
+<sup>3</sup> Le pays de production peut être indiqué en abrégé. Seul est admis le code ISO 2 de la nomenclature des pays pour les statistiques du commerce extérieur figurant dans le tarif d’usage<sup>[^60]</sup>, dans sa version du 1<sup>er</sup> janvier 2015.
 
 <sup>4</sup> La date de durabilité minimale selon l’art. 13, al. 1, OIDAl doit être fixée à 28 jours au maximum après la ponte.
 
 ###### Art. 93 Ovoproduits
 
-Les indications requises à l’art. 3 OIDAl[^42] doivent être complétées par les informations suivantes:
+Les mentions obligatoires visées à l’art. 3 OIDAl[^61] doivent être complétées par les informations suivantes:[^62]
 
 - a. pour les ovoproduits qui ne sont pas destinés à la vente au détail, mais à être utilisés comme ingrédients dans la fabrication d’un autre produit: par la température à laquelle les ovoproduits doivent être conservés et la durée de leur conservation à cette température;
 - b. lorsque d’autres denrées alimentaires sont ajoutées aux ovoproduits: par la teneur en œuf, en pour-cent masse, rapportée au produit fini;
-- c. pour les œufs liquides selon l’art 57, al. 7, OHyg[^43]: en sus de l’indication requise à la let. b, par la mention «œufs liquides non pasteurisés – à traiter sur le lieu de destination» et par la date et l’heure auxquelles les œufs ont été cassés.
+- c.[^63] pour les œufs liquides selon l’art 57, al. 7, OHyg[^64]: en sus de l’indication requise à la let. a, par la mention «œufs liquides non pasteurisés – à traiter sur le lieu de destination» et par la date et l’heure auxquelles les œufs ont été cassés.
 
 ###### Art. 94 Œufs ne provenant pas de poules
 
@@ -1387,7 +1388,7 @@ Les dénominations spécifiques mentionnées ci-après peuvent être utilisées 
 
 <sup>2</sup> Le miel en rayons et le miel avec morceaux de rayons doivent être désignés comme tels.
 
-<sup>3</sup> Le miel présentant un goût ou une odeur étrangers, qui a commencé à fermenter ou à être effervescent, ou qui a été chauffé excessivement, doit être désigné comme «miel de pâtisserie» ou «miel industriel». Il convient d’ajouter à la dénomination spécifique la mention «destiné exclusivement à la cuisson».
+<sup>3</sup> Le miel présentant un goût ou une odeur étrangers, qui a commencé à fermenter ou à être effervescent, ou qui a été chauffé excessivement, doit être désigné comme «miel de pâtisserie» ou «miel industriel». La mention «destiné exclusivement à la cuisson» doit être associée à la dénomination spécifique.[^65]
 
 <sup>4</sup> Pour le miel de pâtisserie non destiné à la vente au consommateur, la dénomination spécifique complète selon l’al. 3 doit être indiquée sur les conteneurs réservés au transport, les emballages et dans les documents commerciaux.
 
@@ -1396,7 +1397,7 @@ Les dénominations spécifiques mentionnées ci-après peuvent être utilisées 
 La dénomination spécifique, excepté pour le miel de pâtisserie et le miel industriel, peut être complétée:
 
 - a. par l’indication de l’origine florale ou végétale, si le miel provient principalement de l’origine indiquée et s’il en possède les caractéristiques organoleptiques, physico-chimiques et microscopiques;
-- b. par un nom régional, territorial ou topographique, si le miel provient de l’origine indiquée; les dispositions de l’ordonnance du 28 mai 1997 sur les AOP et les IGP<sup>[^44]</sup> sont réservées.
+- b. par un nom régional, territorial ou topographique, si le miel provient de l’origine indiquée; les dispositions de l’ordonnance du 28 mai 1997 sur les AOP et les IGP<sup>[^66]</sup> sont réservées.
 
 ## Section 2 Gelée royale
 
@@ -1440,11 +1441,15 @@ La teneur en eau du pollen de fleurs déshydraté ne doit pas excéder 8 % masse
 
 ###### Art. 105 Abrogation du droit en vigueur
 
-L’ordonnance du DFI du 23 novembre 2005 sur les denrées alimentaires d’origine animale<sup>[^45]</sup> est abrogée.
+L’ordonnance du DFI du 23 novembre 2005 sur les denrées alimentaires d’origine animale<sup>[^67]</sup> est abrogée.
 
-###### Art. 105a[^46] Disposition transitoire de la modification du 27 mai 2020
+###### Art. 105a[^68] Disposition transitoire de la modification du 27 mai 2020
 
 Les denrées alimentaires non conformes à la modification du 27 mai 2020 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 30 juin 2021 et remises au consommateur jusqu’à épuisement des stocks.
+
+###### Art. 105b[^69] Disposition transitoire de la modification du 8 décembre 2023
+
+Les denrées alimentaires non conformes à la modification du 8 décembre 2023 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 31 janvier 2025 et remises au consommateur jusqu’à épuisement des stocks.
 
 ###### Art. 106 Entrée en vigueur
 
@@ -1456,7 +1461,7 @@ Annexe 1
 
 # Exigences applicables à la composition de la viande hachée
 
-|  | Tissus adipeux<br>(%) | Rapport protéines de tissu conjonctif[^47] sur protéines de viande[^48] (%) |
+|  | Tissus adipeux<br>(%) | Rapport protéines de tissu conjonctif[^70] sur protéines de viande[^71] (%) |
 |---|---|---|
 | viandes hachées maigres | ≤ 7 | ≤ 12 |
 | pur bœuf haché | ≤ 20 | ≤ 15 |
@@ -1467,9 +1472,9 @@ Annexe 2
 
 (art. 10, al. 1, let. a)
 
-# Teneurs maximales en tissus adipeux et en tissus conjonctifs pour les ingrédients désignés par le terme «viande(s) de ...X[^49]»
+# Teneurs maximales en tissus adipeux et en tissus conjonctifs pour les ingrédients désignés par le terme «viande(s) de ...X[^72]»
 
-| Espèces | Tissus adipeux<br>(%) | Tissus conjonctifs[^50] (%) |
+| Espèces | Tissus adipeux<br>(%) | Tissus conjonctifs[^73] (%) |
 |---|---|---|
 | Mammifères, sauf lapins et porcins, et mélanges d’espèces avec prédominance de mammifères | 25 | 25 |
 | Porcs | 30 | 25 |
@@ -1506,9 +1511,9 @@ Annexe 4
 |  | Ruminants | Porcins | Autres graisses animales |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|
 |  | Suif comestible |  | Suif à raffiner | Graisses comestibles |  | Saindoux et autres graisses de porc à raffiner | Graisses comestibles (mélanges de graisses comestibles) | Graisses à raffiner |
-|  | Premier jus[^51] | Autres |  | Saindoux | Autres |  |  |  |
-| ffa[^52] (m/m acide oléique en %) max. | 0,75 | 1,25 | 3,0 | 0,75 | 1,25 | 2,0 | 1,25 | 3,0 |
-| Peroxyde[^53] max. | 4<br>meq[^54]/ kg | 4<br>meq/kg | 6<br>meq/kg | 4<br>meq/kg | 4<br>meq/kg | 6<br>meq/kg | 4<br>meq/kg | 10<br>meq/kg |
+|  | Premier jus[^74] | Autres |  | Saindoux | Autres |  |  |  |
+| ffa[^75] (m/m acide oléique en %) max. | 0,75 | 1,25 | 3,0 | 0,75 | 1,25 | 2,0 | 1,25 | 3,0 |
+| Peroxyde[^76] max. | 4<br>meq[^77]/ kg | 4<br>meq/kg | 6<br>meq/kg | 4<br>meq/kg | 4<br>meq/kg | 6<br>meq/kg | 4<br>meq/kg | 10<br>meq/kg |
 | Impuretés insolubles totales | max. 0,15 % |  |  | max. 0,5 % |  |  | max. 0,5 % |  |
 | Odeur, goût, couleur | Normal |  |  | Normal |  |  | Normal |  |
 
@@ -1545,7 +1550,7 @@ Annexe 6
 
 Les colorants suivants peuvent être utilisés pour colorer les coquilles d’œufs:
 
-- 1.1 les colorants autorisés comme additifs alimentaires par le DFI en vertu de l’OAdd[^55];
+- 1.1 les colorants autorisés comme additifs alimentaires par le DFI en vertu de l’OAdd[^78];
 - 1.2 le vert brillant (n° CI 42040);
 - 1.3 le bleu victorien (n° CI 44045);
 - 1.4 la rhodamine B (n° CI 45170);
@@ -1601,7 +1606,7 @@ Le miel consiste essentiellement en différents sucres mais surtout en fructose 
 | a) en général | pas plus de 0,1 g/100 g |
 | b) miel pressé | pas plus de 0,5 g/100 g |
 | 3.4 Conductivité électrique: | [tab] |
-| a) miels en général et mélanges de ces miels | pas plus de 0,8 mS[^56]/cm |
+| a) miels en général et mélanges de ces miels | pas plus de 0,8 mS[^79]/cm |
 | b) miel de miellat et miel de châtaignier et mélanges de ces miels | pas moins de 0,8 mS/cm |
 | Les exigences fixées aux let. a et b ne s’appliquent pas aux miels suivants ainsi qu’aux mélanges de ces miels:miels d’arbousier (*Arbutus unedo*), de bruyère cendrée (*Erica*), d’eucalyptus, de tilleul (*Tilia* spp.), de bruyère commune (*Calluna vulgaris*), de manuka ou *jelly bush* (*leptospermum*), de théier (*Melaleuca* spp.). |  |
 | 3.5. Teneur en acides libres: | [tab] |
@@ -1615,58 +1620,81 @@ Le miel consiste essentiellement en différents sucres mais surtout en fructose 
 | b) miels ayant une faible teneur naturelle en enzymes, comme les miels d’agrumes, et une teneur en HMF non supérieure à 15 mg/kg | pas moins de 3 |
 
 [^1]: RS 817.02
-[^2]: RS 817.022.16
-[^3]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2281).
+[^2]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 825).
+[^3]: RS 817.022.16
 [^4]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2281).
-[^5]: RS 916.401
-[^6]: Erratum du 26 fév. 2019 (RO 2019 761).
-[^7]: RS 817.022.16
-[^8]: [RO 2005 5493, 2006 4807 4809, 2007 561 annexe 2 ch. 2 2711 II 1, 2008 5169, 2011 2699 annexe 8 ch. II 2 5453 annexe 2 ch. II 2 5803 annexe 2 ch. II 4, 2013 3041 I 8, 2014 1691 annexe 3 ch. II 6 5201 annexe ch. II 3. RO 2017 411 art. 62 al. 1]. Voir aujourd'hui: O du 16 déc. 2016 (RS 817.190).
-[^9]: Abrogé par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2281).
-[^10]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2281).
-[^11]: RS 916.401
-[^12]: RS 817.022.31
-[^13]: RS 817.024.1
-[^14]: Règlement (UE) n° 1379/2013 du Parlement européen et du Conseil du 11 décembre 2013 portant organisation commune des marchés dans le secteur des produits de la pêche et de l’aquaculture, modifiant les règlements (CE) n° 1184/2006 et, (CE) n° 1224/2009 du Conseil et abrogeant le règlement (CE) n° 104/2000 du Conseil, JO L 354 du 28.12.2013, p. 1; modifié en dernier lieu par le règlement (UE) n° 2015/812, JO L 133 du 29.5.2015, p. 1.
-[^15]: RS 817.022.16
-[^16]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2281).
-[^17]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2281).
-[^18]: RS 817.024.1
-[^19]: Abrogé par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2281).
-[^20]: Règlement (CE) no 853/2004 du Parlement européen et du Conseil du 29 avril 2004 fixant des règles spécifiques d’hygiène applicables aux denrées alimentaires d’origine animale, JO L 139 du 30.04.2004, p. 55, modifié en dernier lieu par le règlement (UE) 2016/355, JO L 67 du 12. 3.2016, p. 22.
-[^21]: RS 817.024.1
-[^22]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2281).
-[^23]: RS 817.024.1
-[^24]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2281).
-[^25]: RS 817.022.16
-[^26]: RS 817.022.16
-[^27]: RS 817.022.16
-[^28]: Erratum du 5 fév. 2019, ne concerne que le texte italien (RO 2019 519).
-[^29]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2281).
-[^30]: RS 817.022.12
-[^31]: RS 910.12
-[^32]: RS 817.022.16
+[^5]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2281).
+[^6]: RS 916.401
+[^7]: Abrogé par le ch. I de l’O du DFI du 8 déc. 2023, avec effet au 1er fév. 2024 (RO 2023 825).
+[^8]: Erratum du 26 fév. 2019 (RO 2019 761).
+[^9]: RS 817.022.16
+[^10]: [RO 2005 5493, 2006 4807 4809, 2007 561 annexe 2 ch. 2 2711 II 1, 2008 5169, 2011 2699 annexe 8 ch. II 2 5453 annexe 2 ch. II 2 5803 annexe 2 ch. II 4, 2013 3041 I 8, 2014 1691 annexe 3 ch. II 6 5201 annexe ch. II 3. RO 2017 411 art. 62 al. 1]. Voir aujourd'hui: O du 16 déc. 2016 (RS 817.190).
+[^11]: Abrogé par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2281).
+[^12]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2281).
+[^13]: RS 916.401
+[^14]: RS 817.022.31
+[^15]: RS 817.024.1
+[^16]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 825).
+[^17]: Règlement (UE) n° 1379/2013 du Parlement européen et du Conseil du 11 décembre 2013 portant organisation commune des marchés dans le secteur des produits de la pêche et de l’aquaculture, modifiant les règlements (CE) no 1184/2006 et, (CE) n° 1224/2009 du Conseil et abrogeant le règlement (CE) no 104/2000 du Conseil, JO L 354 du 28.12.2013, p. 1; modifié en dernier lieu par le règlement (UE) 2020/560, JO L 130 du 23.4.2020, p. 11
+[^18]: Cf. note de bas de page relative à l’art. 18, let. a.
+[^19]: RS 817.022.16
+[^20]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 825).
+[^21]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2281).
+[^22]: RS 817.024.1
+[^23]: Abrogé par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2281).
+[^24]: Règlement (CE) no 853/2004 du Parlement européen et du Conseil du 29 avril 2004 fixant des règles spécifiques d’hygiène applicables aux denrées alimentaires d’origine animale, JO L 139 du 30.04.2004, p. 55, modifié en dernier lieu par le règlement (UE) 2016/355, JO L 67 du 12. 3.2016, p. 22.
+[^25]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 825).
+[^26]: Introduite par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 825).
+[^27]: Introduite par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 825).
+[^28]: Introduite par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 825).
+[^29]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 825).
+[^30]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 825).
+[^31]: RS 817.024.1
+[^32]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2281).
 [^33]: RS 817.024.1
-[^34]: RS 817.022.31
-[^35]: RS 910.12
-[^36]: RS 232.11
+[^34]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2281).
+[^35]: Nouvelle expression selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 825). Il a été tenu compte de cette mod. dans tout le texte.
+[^36]: RS 817.022.16
 [^37]: RS 817.022.16
-[^38]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2281).
-[^39]: Erratum du 26 fév. 2019 (RO 2019 761).
-[^40]: RS 817.022.16
-[^41]: Le tarif d’usage peut être consulté ou commandé à la Direction générale des douanes, Monbijoustrasse 40, 3003 Berne.
-[^42]: RS 817.022.16
-[^43]: RS 817.024.1
-[^44]: RS 910.12
-[^45]: [RO 2005 6043, 2006 4949, 2008 1009 6037, 2009 2019, 2010 4637, 2013 4969]
-[^46]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2281).
-[^47]: La teneur en collagène ou en protéines de tissu conjonctif équivaut à 8 fois la teneur en hydroxyproline.
-[^48]: La teneur en protéines de viande équivaut à 6,25 fois la teneur en azote total.
-[^49]: X = espèce animale
-[^50]: La teneur en tissus conjonctifs est le rapport entre la teneur en collagène et la teneur en protéines de viande. La teneur en collagène ou en protéines de tissu conjonctif équivaut à 8 fois la teneur en hydroxyproline.
-[^51]: Graisses animales comestibles obtenues par la fonte à basse température de graisses fraîches du cœur, de la crépine et des reins des bovins et de graisses provenant des ateliers de découpe.
-[^52]: ffa = acides gras libres
-[^53]: Indice de peroxyde (meq O2/kg)
-[^54]: meq = milli-équivalents
-[^55]: RS 817.022.31
-[^56]: mS = millisiemens
+[^38]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 825).
+[^39]: RS 817.022.16
+[^40]: Erratum du 5 fév. 2019, ne concerne que le texte italien (RO 2019 519).
+[^41]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2281).
+[^42]: Abrogé par le ch. I de l’O du DFI du 8 déc. 2023, avec effet au 1er fév. 2024 (RO 2023 825).
+[^43]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 825).
+[^44]: RS 817.022.12
+[^45]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 825).
+[^46]: RS 910.12
+[^47]: RS 817.022.16
+[^48]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 825).
+[^49]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 825).
+[^50]: RS 817.024.1
+[^51]: RS 817.022.31
+[^52]: RS 910.12
+[^53]: RS 232.11
+[^54]: RS 817.022.16
+[^55]: RS 817.024.1
+[^56]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 825).
+[^57]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2281).
+[^58]: Erratum du 26 fév. 2019 (RO 2019 761).
+[^59]: RS 817.022.16
+[^60]: Le tarif d’usage peut être consulté ou commandé à la Direction générale des douanes, Monbijoustrasse 40, 3003 Berne.
+[^61]: RS 817.022.16
+[^62]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 825).
+[^63]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 825).
+[^64]: RS 817.024.1
+[^65]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 825).
+[^66]: RS 910.12
+[^67]: [RO 2005 6043; 2006 4949; 2008 1009, 6037; 2009 2019; 2010 4637; 2013 4969]
+[^68]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2281).
+[^69]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 825).
+[^70]: La teneur en collagène ou en protéines de tissu conjonctif équivaut à 8 fois la teneur en hydroxyproline.
+[^71]: La teneur en protéines de viande équivaut à 6,25 fois la teneur en azote total.
+[^72]: X = espèce animale
+[^73]: La teneur en tissus conjonctifs est le rapport entre la teneur en collagène et la teneur en protéines de viande. La teneur en collagène ou en protéines de tissu conjonctif équivaut à 8 fois la teneur en hydroxyproline.
+[^74]: Graisses animales comestibles obtenues par la fonte à basse température de graisses fraîches du cœur, de la crépine et des reins des bovins et de graisses provenant des ateliers de découpe.
+[^75]: ffa = acides gras libres
+[^76]: Indice de peroxyde (meq O2/kg)
+[^77]: meq = milli-équivalents
+[^78]: RS 817.022.31
+[^79]: mS = millisiemens
