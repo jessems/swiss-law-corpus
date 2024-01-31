@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.04"
 title: "Datenschutzgesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224166/de"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/253334/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22859"
 format: "pdf"
 ---
@@ -14,35 +14,33 @@ format: "pdf"
 152.04
 
 Datenschutzgesetz * (KDSG)
-vom 19.02.1986 (Stand 01.01.2023)
+vom 19.02.1986 (Stand 01.02.2024)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
 beschliesst:
 
 1 Allgemeine Bestimmungen
-Art. 1
-Zweck
+Art. 1 Zweck
 1
 Dieses Gesetz dient dem Schutz von Personen vor missbräuchlicher Datenbearbeitung durch Behörden.
-Art. 2
-Begriffe
+Art. 2 Begriffe
 1
 Personendaten sind Angaben über eine bestimmte oder bestimmbare natürliche oder juristische Person.
 2
 
 Als Datensammlung gilt jeder Bestand von Personendaten, der so aufgebaut
 ist, dass die Daten nach den betroffenen Personen erschliessbar sind.
-Als Register im Sinne von Artikel 18 gilt ein Verzeichnis der Datensammlungen. *
 3
 
+Als Register im Sinne von Artikel 18 gilt ein Verzeichnis der Datensammlungen. *
 4
 
 Das Bearbeiten von Personendaten umfasst jeden Umgang mit Personendaten, wie das Beschaffen, Aufbewahren, Verändern, Verknüpfen, Bekanntgeben
 oder Vernichten.
-Bekanntgeben ist jedes Zugänglichmachen von Personendaten, wie das Einsichtgewähren, Auskunftgeben, Weitergeben oder Veröffentlichen.
 5
 
+Bekanntgeben ist jedes Zugänglichmachen von Personendaten, wie das Einsichtgewähren, Auskunftgeben, Weitergeben oder Veröffentlichen.
 6
 
 Behörden im Sinne dieses Gesetzes sind *
@@ -62,8 +60,7 @@ a * die kantonale Aufsichtsstelle gemäss Artikel 32,
 
 b * die von Gemeinden, gemeinderechtlichen Körperschaften sowie von den
 Landeskirchen und ihrer regionalen Einheiten bezeichneten Stellen gemäss Artikel 33 Absatz 1.
-Art. 3
-Besonders schützenswerte Personendaten
+Art. 3 Besonders schützenswerte Personendaten
 1
 Besonders schützenswerte Personendaten sind Angaben über
 a
@@ -79,8 +76,7 @@ b
 c
 d
 
-Art. 4
-Geltungsbereich
+Art. 4 Geltungsbereich
 1
 Dieses Gesetz gilt für jedes Bearbeiten von Personendaten durch Behörden.
 2
@@ -100,35 +96,32 @@ Arbeitsmittel zu verfügen;
 auf hängige Verfahren der Zivil- oder Strafrechtspflege, auf hängige Verfahren der Verwaltungsrechtspflege mit Ausnahme der Verwaltungsverfahren sowie auf Ermittlungen einer parlamentarischen Untersuchungskommission.
 
 2 Bearbeiten von Personendaten
-Art. 5
-
-Zulässigkeit
+Art. 5 Zulässigkeit
 a allgemein
 1
 Personendaten dürfen nur bearbeitet werden, wenn das Gesetz ausdrücklich
 dazu ermächtigt oder wenn das Bearbeiten der Erfüllung einer gesetzlichen
 Aufgabe dient.
 2
+3
 
 Der Zweck des Bearbeitens muss bestimmt sein.
 
 Die Personendaten und die Art des Bearbeitens müssen für die Aufgabenerfüllung geeignet und notwendig sein.
-3
 
 3
 
 152.04
 
+4
+
 Personendaten dürfen nicht für einen Zweck bearbeitet werden, der nach
 Treu und Glauben mit dem Zweck unvereinbar ist, für den sie ursprünglich beschafft oder der Behörde bekanntgegeben worden sind. Vorbehalten bleiben
 die Artikel 10, 12 und 15.
-4
-
 5
 
 Das Amtsgeheimnis oder besondere Geheimhaltungspflichten bleiben vorbehalten.
-Art. 6
-b besonders schützenswerte Personendaten
+Art. 6 b besonders schützenswerte Personendaten
 1
 Besonders schützenswerte Personendaten dürfen nur bearbeitet werden,
 wenn zusätzlich
@@ -140,33 +133,30 @@ die Zulässigkeit sich aus einer gesetzlichen Grundlage klar ergibt, oder
 die Erfüllung einer gesetzlichen Aufgabe es zwingend erfordert, oder
 die betroffene Person ausdrücklich zugestimmt hat.
 
-Art. 7
-Richtigkeit
+Art. 7 Richtigkeit
 1
 Personendaten müssen richtig und, soweit es der Zweck des Bearbeitens
 verlangt, auch vollständig sein.
-Art. 8
-Verantwortung
+Art. 8 Verantwortung
 1
 Für den Datenschutz ist jene Behörde verantwortlich, die die Personendaten
 zur Erfüllung ihrer gesetzlichen Aufgaben bearbeitet oder bearbeiten lässt.
+2
+
 Bearbeiten mehrere Behörden Personendaten einer Datensammlung, so ist
 eine zu bezeichnen, die für den Datenschutz insgesamt sorgt. Jede Behörde
 bleibt für ihren Bereich verantwortlich.
-2
-
-Art. 9
-Beschaffen
+Art. 9 Beschaffen
 1
 Personendaten sind in der Regel bei der betroffenen und nicht bei einer anderen privaten Person zu beschaffen.
 2
 
 Die verwaltungsinterne Datenbeschaffung ist zulässig, wenn dieses Gesetz
 nicht entgegensteht.
-Besteht keine gesetzliche Auskunftspflicht, muss auf die Freiwilligkeit der
-Auskunft hingewiesen werden.
 3
 
+Besteht keine gesetzliche Auskunftspflicht, muss auf die Freiwilligkeit der
+Auskunft hingewiesen werden.
 4
 
 Die gesetzliche Grundlage und der Zweck der Bearbeitung müssen den befragten Personen angegeben werden, wenn
@@ -181,9 +171,7 @@ werden.
 
 4
 
-Art. 10
-
-Bekanntgabe
+Art. 10 Bekanntgabe
 a an Behörden
 1
 Personendaten werden einer anderen Behörde bekanntgegeben, wenn
@@ -198,9 +186,7 @@ c
 trotz Unvereinbarkeit der Zwecke die betroffene Person ausdrücklich zugestimmt hat oder es in ihrem Interesse liegt.
 2
 Die Einwohnerkontrolle gewährt zu amtlichen Zwecken Einsicht in das Register der Niedergelassenen und Aufenthalter und erteilt Auskunft.
-Art. 11
-
-b an private Personen
+Art. 11 b an private Personen
 1. im allgemeinen
 1
 Personendaten werden privaten Personen bekanntgegeben, wenn
@@ -218,15 +204,14 @@ und in der Reihenfolge bekanntgegeben werden, wie sie veröffentlicht sind.
 
 Der Regierungsrat regelt die Bekanntgabe von Personendaten für Adressbücher und ähnliche Nachschlagewerke von allgemeinem Interesse oder mit
 langer Tradition.
-Art. 12
-2. durch die Einwohnerkontrolle
+Art. 12 2. durch die Einwohnerkontrolle
 1
-Die Einwohnerkontrolle gibt einer privaten Person auf Gesuch Namen, Vornamen, Beruf, Geschlecht, Adresse, Zivilstand, Heimatort, Datum des Zu- und
-Wegzuges sowie Jahrgang einer Einzelperson bekannt, wenn der Gesuchsteller ein schützenswertes Interesse glaubhaft macht.
-Das Gemeindereglement kann unter den gleichen Voraussetzungen zudem
-die Bekanntgabe von Titel und Sprache einer Einzelperson gestatten. *
+Die Einwohnerkontrolle gibt einer privaten Person auf Gesuch Namen, Vornamen, Geschlecht, Adresse, Zivilstand, Heimatort, Datum des Zu- und Wegzuges sowie Jahrgang einer Einzelperson bekannt, wenn der Gesuchsteller ein
+schützenswertes Interesse glaubhaft macht. *
 2
 
+Das Gemeindereglement kann unter den gleichen Voraussetzungen zudem
+die Bekanntgabe von Titel und Sprache einer Einzelperson gestatten. *
 3
 
 Das Gemeindereglement kann die systematisch geordnete Bekanntgabe der
@@ -237,8 +222,7 @@ Zwecken gestatten.
 
 152.04
 
-Art. 13
-3. Recht auf Sperrung
+Art. 13 3. Recht auf Sperrung
 1
 Jede betroffene Person kann die Bekanntgabe ihrer Daten sperren lassen,
 wenn sie ein schützenswertes Interesse nachweist.
@@ -256,22 +240,22 @@ die betroffene Person rechtsmissbräuchlich handelt.
 Die betroffene Person kann Daten im Sinne von Artikel 12 Absatz 2 und die
 systematisch geordnete Bekanntgabe der Daten gemäss Artikel 12 Absatz 3
 ohne Nachweis eines schützenswerten Interesses sperren lassen.
-Art. 14
-c gemeinsame Bestimmung
+Art. 14 c gemeinsame Bestimmung
 1
 Die Bekanntgabe von Personendaten kann aus überwiegenden öffentlichen
 oder besonders schützenswerten privaten Interessen verweigert, eingeschränkt oder mit Auflagen verbunden werden.
 2
 
 Stehen Personendaten unter dem Schutz besonderer Geheimhaltungsvorschriften, so dürfen sie nur bekanntgegeben werden, wenn der Empfänger einer entsprechenden Geheimhaltungspflicht untersteht.
-Art. 14a * d ins Ausland
+Art. 14a *
+d ins Ausland
 1
 Personendaten dürfen nicht ins Ausland bekannt gegeben werden, wenn dadurch die Persönlichkeit der betroffenen Personen schwerwiegend gefährdet
 würde, namentlich weil eine Gesetzgebung fehlt, die einen angemessenen
 Schutz gewährleistet.
-Trotz fehlender Gesetzgebung, die einen angemessenen Schutz gewährleistet, können Personendaten ins Ausland bekannt gegeben werden, wenn
 2
 
+Trotz fehlender Gesetzgebung, die einen angemessenen Schutz gewährleistet, können Personendaten ins Ausland bekannt gegeben werden, wenn
 a
 b
 c
@@ -298,8 +282,7 @@ einheitlichen Leitung unterstehen, stattfindet, sofern die Beteiligten Datenschu
 gewährleisten.
 3
 Die Aufsichtsstelle muss vor der Bekanntgabe der Personendaten ins Ausland rechtzeitig über die Garantien nach Absatz 2 Buchstabe a informiert werden.
-Art. 15
-Bearbeiten für Forschung, Praxisbildung, Statistik oder Planung *
+Art. 15 Bearbeiten für Forschung, Praxisbildung, Statistik oder Planung *
 1
 Eine verantwortliche Behörde kann Personendaten zu einem nicht personenbezogenen Zweck, namentlich für Forschung, Praxisbildung, Statistik oder Planung, bearbeiten, wenn sie *
 a
@@ -320,15 +303,14 @@ die in Absatz 1 aufgestellten Anforderungen erfüllt,
 die Personendaten nicht an Dritte weitergibt und
 für die Datensicherung sorgt.
 
-Art. 16
-Bearbeiten im Auftrag
+Art. 16 Bearbeiten im Auftrag
 1
 Wer Personendaten im Auftrag einer Behörde bearbeitet, untersteht dem Gesetz wie der Auftraggeber. Zur Bekanntgabe von Personendaten an Dritte bedarf er der ausdrücklichen Zustimmung des Auftraggebers.
-Art. 17
-Datensicherung
+Art. 17 Datensicherung
 1
 Wer Personendaten bearbeitet, sorgt für ihre Sicherung.
-Art. 17a * Vorabkontrolle
+Art. 17a *
+Vorabkontrolle
 1
 Beabsichtigt eine Behörde, Personendaten einer grösseren Anzahl von Personen elektronisch zu bearbeiten, unterbreitet sie die beabsichtigte Datenbearbeitung vor deren Beginn der Aufsichtsstelle zur Stellungnahme, wenn
 a
@@ -357,8 +339,7 @@ Rahmen der Vorabkontrolle eine Empfehlung im Sinn von Artikel 35 Absatz 3
 ab.
 
 3 Datensammlungen
-Art. 18
-Register
+Art. 18 Register
 1
 Die Aufsichtsstelle veröffentlicht im Internet ein Register der im Kanton, in der
 Gemeinde oder in einer anderen gemeinderechtlichen Körperschaft sowie in
@@ -404,17 +385,16 @@ b * von der Veröffentlichung des Registers im Internet absehen.
 
 8
 
-Art. 19
-Vernichtung und Archivierung
+Art. 19 Vernichtung und Archivierung
 1
 Nicht mehr benötigte Daten sind zu vernichten.
 2
 
 Die verantwortliche Behörde legt für jede Datensammlung fest, wann die Personendaten zu vernichten sind.
-Personendaten dürfen über diesen Zeitpunkt hinaus nur aufbewahrt werden,
-soweit sie
 3
 
+Personendaten dürfen über diesen Zeitpunkt hinaus nur aufbewahrt werden,
+soweit sie
 a
 b
 
@@ -424,13 +404,10 @@ für die wissenschaftliche Forschung von Bedeutung sind.
 Vorbehalten bleiben besondere Aufbewahrungsvorschriften sowie die Vorschriften über die öffentlichen Archive.
 
 4 Rechte der betroffenen Person
-Art. 20
-Einsicht in das Register
+Art. 20 Einsicht in das Register
 1
 Jede Person kann in das Register der Datensammlungen Einsicht nehmen.
-Art. 21
-
-Auskunft
+Art. 21 Auskunft
 a Grundsatz
 1
 Jede Person kann von der verantwortlichen Behörde Auskunft verlangen, welche Daten über sie in einer Datensammlung bearbeitet werden. Sie hat sich
@@ -442,12 +419,11 @@ Auf dieses Recht kann nicht zum voraus verzichtet werden.
 3
 
 Die Auskunft wird in allgemeinverständlicher Form und auf Verlangen schriftlich erteilt.
-Die betroffene Person erhält auf Verlangen Einsicht in ihre Daten, wenn nicht
-wichtige und überwiegende öffentliche Interessen oder besonders schützenswerte Interessen Dritter entgegenstehen.
 4
 
-Art. 22
-b Einschränkungen
+Die betroffene Person erhält auf Verlangen Einsicht in ihre Daten, wenn nicht
+wichtige und überwiegende öffentliche Interessen oder besonders schützenswerte Interessen Dritter entgegenstehen.
+Art. 22 b Einschränkungen
 1
 Die Auskunft kann soweit verweigert oder aufgeschoben werden, als ein Gesetz dies verlangt oder besonders schützenswerte Interessen Dritter es erfordern.
 2
@@ -460,20 +436,18 @@ werden.
 
 152.04
 
-Art. 23
-Berichtigung
+Art. 23 Berichtigung
 1
 Jede Person hat Anspruch darauf, dass unrichtige oder nicht notwendige Personendaten über sie berichtigt oder vernichtet werden.
 2
 
 Bestreitet die verantwortliche Behörde die Unrichtigkeit, so hat sie die Richtigkeit der Personendaten zu beweisen. Die betroffene Person hat im Rahmen
 des Zumutbaren bei der Abklärung mitzuwirken.
-Kann weder die Richtigkeit noch die Unrichtigkeit von Personendaten, insbesondere von solchen, die eine Wertung menschlichen Verhaltens enthalten,
-bewiesen werden, so kann die betroffene Person verlangen, dass eine angemessene Gegendarstellung aufgenommen wird.
 3
 
-Art. 24
-Andere Ansprüche
+Kann weder die Richtigkeit noch die Unrichtigkeit von Personendaten, insbesondere von solchen, die eine Wertung menschlichen Verhaltens enthalten,
+bewiesen werden, so kann die betroffene Person verlangen, dass eine angemessene Gegendarstellung aufgenommen wird.
+Art. 24 Andere Ansprüche
 1
 Jede Person hat Anspruch darauf, dass Personendaten, die widerrechtlich
 bearbeitet worden sind, vernichtet oder sonst die Folgen der Widerrechtlichkeit
@@ -482,8 +456,7 @@ beseitigt werden.
 
 Weist die betroffene Person ein schützenswertes Interesse nach, so ist der
 Entscheid den von ihr bezeichneten Behörden und Dritten bekanntzugeben.
-Art. 25
-Haftung
+Art. 25 Haftung
 1
 Für den Schaden, den ihre Behörden, Organe, Angestellten und Beauftragten
 durch widerrechtliches Bearbeiten von Personendaten den betroffenen Personen zufügen, haften *
@@ -504,37 +477,26 @@ Ersatzpflichtigen der Rückgriff zu.
 10
 
 5 Verfahren und Rechtsschutz
-Art. 26 *
-Anwendbare Bestimmungen
+Art. 26 * Anwendbare Bestimmungen
 1
 Soweit dieses Gesetz nicht anderes bestimmt, gelten für das Verfahren und
 den Rechtsschutz die Bestimmungen der für das betreffende Rechtsgebiet anwendbaren Verfahrensordnung.
-Art. 27 *
-
-…
-
-Art. 28
-Anfechtungsobjekte
+Art. 27 * …
+Art. 28 Anfechtungsobjekte
 1
 Anfechtbar sind Verfügungen der verantwortlichen Behörde, insbesondere
 Bescheide über Gesuche nach Artikel 21–24 sowie deren Verweigern und Verzögern.
-Art. 29
-Behördenbeschwerde
+Art. 29 Behördenbeschwerde
 1
 Zur Beschwerde befugt sind auch Behörden, deren Begehren abgelehnt werden.
-Art. 30 *
-
-…
-
-Art. 31 *
-Gebühren
+Art. 30 * …
+Art. 31 * Gebühren
 1
 Für die Einsichtnahme und für Auskünfte nach den Artikeln 20 und 21 werden
 keine Gebühren erhoben.
 
 6 Aufsicht
-Art. 32 *
-a Kanton
+Art. 32 * a Kanton
 1
 Der Grosse Rat wählt auf Antrag des Regierungsrates eine Beauftragte oder
 einen Beauftragten für Datenschutz als Leiterin oder Leiter der kantonalen Aufsichtsstelle. Er achtet darauf, dass die oder der Beauftragte für Datenschutz
@@ -543,9 +505,10 @@ beide Amtssprachen beherrscht.1)
 
 Die Amtsdauer der oder des Beauftragten beträgt vier Jahre.
 
+3
+
 Die kantonale Aufsichtsstelle ist administrativ der Direktion für Inneres und
 Justiz zugeordnet. *
-3
 
 1)
 
@@ -555,9 +518,8 @@ Von der Redaktionskommission nach der Schlussabstimmung bereinigter Text
 
 152.04
 
-Art. 33
-
-b Gemeinden und andere gemeinderechtliche Körperschaften sowie Landeskirchen und ihre regionalen Einheiten *
+Art. 33 b Gemeinden und andere gemeinderechtliche Körperschaften sowie
+Landeskirchen und ihre regionalen Einheiten *
 1
 Gemeinden und andere gemeinderechtliche Körperschaften sowie die
 Landeskirchen und ihre regionalen Einheiten bezeichnen für ihren Bereich eine
@@ -566,38 +528,41 @@ eigene Aufsichtsstelle. *
 
 Die kantonale Aufsichtsstelle übt die Oberaufsicht aus.
 
-Art. 33a * Unabhängigkeit
+Art. 33a *
+Unabhängigkeit
 1
 Die Aufsichtsstelle erfüllt die Aufgaben nach diesem Gesetz selbständig und
 unabhängig. Sie ist nur der Verfassung und dem Gesetz verpflichtet.
+2
+
 Für die Haushaltführung, die Ausgaben und Ausgabenbewilligungen sowie
 die Steuerung von Finanzen und Leistungen der kantonalen Aufsichtsstelle gilt
 die Finanzhaushaltsgesetzgebung, soweit dieses Gesetz keine besonderen
 Vorschriften enthält. *
-2
-
 3
 
 Die kantonale Aufsichtsstelle legt jährlich ihre Leistungsziele fest und leitet
 daraus ihren Bedarf an Ressourcen ab. Sie erstellt den Aufgaben- und Finanzplan und den Voranschlag für ihren Bereich und legt die Produkte und Produktgruppen fest. Der Regierungsrat übernimmt diese unverändert in den Aufgaben- und Finanzplan und Voranschlag des Kantons. Er kann sie zuhanden des
 Grossen Rates kommentieren.
-Die kantonale Aufsichtsstelle entscheidet im Rahmen der mit dem Voranschlag bewilligten Mittel über die Anstellung von Personal. Sie bewilligt die laufenden Betriebsausgaben im Rahmen des Voranschlags abschliessend. Für Investitionen gelten die ordentlichen Ausgabenbefugnisse.
 4
 
+Die kantonale Aufsichtsstelle entscheidet im Rahmen der mit dem Voranschlag bewilligten Mittel über die Anstellung von Personal. Sie bewilligt die laufenden Betriebsausgaben im Rahmen des Voranschlags abschliessend. Für Investitionen gelten die ordentlichen Ausgabenbefugnisse.
 5
 
 Die Aufsichtsstellen der Gemeinden und der anderen gemeinderechtlichen
 Körperschaften sowie der Landeskirchen und ihrer regionalen Einheiten müssen über hinreichende eigene Ausgabenbefugnisse verfügen, die nicht durch
 Anordnungen anderer Behörden eingeschränkt werden dürfen. *
-Art. 33b * Besondere Rechnung der kantonalen Aufsichtsstelle
+Art. 33b *
+Besondere Rechnung der kantonalen Aufsichtsstelle
 1
 Die kantonale Aufsichtsstelle für Datenschutz führt eine Besondere Rechnung
-gemäss Artikel 55 des Finanzhaushaltsgesetzes vom 15. Juni 2022 (FHG) 1). *
-In Abweichung von Artikel 55 Absatz 2 FHG regelt der Grosse Rat die Art und
-Weise der Rechnungsführung durch Dekret. *
+gemäss Artikel 55 des Finanzhaushaltsgesetzes vom 15. Juni 2022 (FHG)2). *
 2
 
-1)
+In Abweichung von Artikel 55 Absatz 2 FHG regelt der Grosse Rat die Art und
+Weise der Rechnungsführung durch Dekret. *
+
+2)
 
 BSG 620.0
 
@@ -605,8 +570,7 @@ BSG 620.0
 
 12
 
-Art. 34 *
-Aufgaben
+Art. 34 * Aufgaben
 1
 Die Aufsichtsstelle
 a
@@ -640,15 +604,14 @@ sorgt für den sachdienlichen Informationsaustausch.
 2
 Sofern Rechte nach Abschnitt IV dieses Gesetzes gemäss besonderer Gesetzgebung eingeschränkt werden dürfen, orientiert die Aufsichtsstelle die
 Betroffenen über die aufgrund von Eingaben nach Absatz 1 Buchstabe d erfolgte Überprüfung, auch wenn die Betroffenen dies nicht verlangen.
-Art. 35
-Arbeitsweise und Verfahren *
+Art. 35 Arbeitsweise und Verfahren *
 1
 Die verantwortlichen Behörden sind verpflichtet, die Aufsichtsstelle bei der Erfüllung ihrer Aufgaben zu unterstützen.
+2
+
 Die Aufsichtsstelle kann bei Behörden, ungeachtet allfälliger Geheimhaltungspflichten, schriftliche oder mündliche Auskünfte einholen. Sie kann Einsicht in
 alle Unterlagen von bestimmten Bearbeitungen nehmen, Besichtigungen
 durchführen und sich Bearbeitungen vorführen lassen.
-2
-
 3
 
 Sie empfiehlt in Form eines mit einer Begründung versehenen Antrags die
@@ -658,40 +621,38 @@ Beseitigung von Verstössen und Mängeln. *
 
 152.04
 
-Wenn die verantwortliche Behörde dem Antrag der Aufsichtsstelle gemäss
-Absatz 3 nicht oder nur zum Teil stattgeben will, erlässt sie innert 30 Tagen
-eine entsprechende Verfügung oder einen entsprechenden Beschluss. *
 4
 
+Wenn die verantwortliche Behörde dem Antrag der Aufsichtsstelle gemäss
+Absatz 3 nicht oder nur zum Teil stattgeben will, erlässt sie innert 30 Tagen eine entsprechende Verfügung oder einen entsprechenden Beschluss. *
 5
 
 Die Aufsichtsstelle kann die Verfügung oder den Beschluss nach Absatz 4 anfechten. Verfahren und Zuständigkeit richten sich nach Artikel 26. *
-Werden schutzwürdige Interessen einer betroffenen Person offensichtlich gefährdet oder verletzt, fordert die Aufsichtsstelle die verantwortliche oder deren
-vorgesetzte Behörde auf, die erforderlichen Massnahmen unverzüglich zu ergreifen.
 6
 
-Art. 36
-Verschwiegenheitspflicht
+Werden schutzwürdige Interessen einer betroffenen Person offensichtlich gefährdet oder verletzt, fordert die Aufsichtsstelle die verantwortliche oder deren
+vorgesetzte Behörde auf, die erforderlichen Massnahmen unverzüglich zu ergreifen.
+Art. 36 Verschwiegenheitspflicht
 1
 Die Aufsichtsstelle ist hinsichtlich der Personendaten zur gleichen Verschwiegenheit verpflichtet wie die Behörde, die sie bearbeitet.
 2
 
 Im übrigen ist sie zur Verschwiegenheit verpflichtet, wenn die Natur der Angelegenheit oder besondere Vorschriften die Geheimhaltung erfordern.
-Art. 36a * Zusammenarbeit mit andern Körperschaften
+Art. 36a *
+Zusammenarbeit mit andern Körperschaften
 1
 Die kantonale Aufsichtsstelle kann zur Erfüllung ihrer Aufgaben gemäss Artikel 34 mit Datenschutzaufsichtsorganen anderer öffentlich-rechtlicher Körperschaften zusammenarbeiten.
-Art und Umfang der Zusammenarbeit werden in einer schriftlichen Vereinbarung umschrieben. Der oder die Beauftragte für Datenschutz ist für deren Unterzeichnung zuständig.
 2
 
+Art und Umfang der Zusammenarbeit werden in einer schriftlichen Vereinbarung umschrieben. Der oder die Beauftragte für Datenschutz ist für deren Unterzeichnung zuständig.
 3
 
 Datenschutzaufsichtsorgane anderer öffentlich-rechtlicher Körperschaften
 können im Kanton Bern Aufgaben der Datenschutzaufsicht wahrnehmen, soweit dies vereinbart ist.
-Die kantonale Aufsichtsstelle kann in andern öffentlich-rechtlichen Körperschaften Aufgaben der Datenschutzaufsicht wahrnehmen, soweit dies vereinbart ist.
 4
 
-Art. 37
-Rechenschaftspflicht
+Die kantonale Aufsichtsstelle kann in andern öffentlich-rechtlichen Körperschaften Aufgaben der Datenschutzaufsicht wahrnehmen, soweit dies vereinbart ist.
+Art. 37 Rechenschaftspflicht
 1
 Die kantonale Aufsichtsstelle erstattet dem Grossen Rat und dem Regierungsrat jährlich einen Bericht über ihre Tätigkeit. Sie weist in diesem Bericht
 insbesondere auch auf erkannte Mängel und wünschbare Änderungen hin. *
@@ -705,14 +666,14 @@ bzw. des Staatsschreibers.
 
 14
 
+3
+
 Die Gemeinden und anderen gemeinderechtlichen Körperschaften sowie die
 Landeskirchen und ihre regionalen Einheiten regeln die Berichterstattung ihrer
 Aufsichtsstellen. *
-3
 
 7 Schlussbestimmungen
-Art. 38 *
-Ausführungsbestimmungen
+Art. 38 * Ausführungsbestimmungen
 1
 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen
 Bestimmungen. Er kann
@@ -725,15 +686,14 @@ der Gegenstand der Regelung stark technischen Charakter hat oder rasch
 wechselnden Verhältnissen unterworfen oder von untergeordneter Bedeutung ist;
 die zuständige Stelle der Finanzdirektion zum Erlass von Verwaltungsverordnungen ermächtigen.
 
-Art. 39
-Inkrafttreten
+Art. 39 Inkrafttreten
 1
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft 1) tritt. Er kann einzelne Bestimmungen, insbesondere die Vorschriften über die Aufsicht, vorzeitig
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft 3) tritt. Er kann einzelne Bestimmungen, insbesondere die Vorschriften über die Aufsicht, vorzeitig
 in Kraft setzen.
 
 Bern, 19. Februar 1986
 
-1)
+3)
 
 1. 1. 1988
 
@@ -978,6 +938,7 @@ Beschluss
 15.06.2022
 15.06.2022
 15.06.2022
+05.09.2023
 
 16
 Inkrafttreten
@@ -991,6 +952,7 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.02.2024
 
 Element
 Art. 25 Abs. 1, c
@@ -1003,11 +965,13 @@ Art. 32 Abs. 3
 Art. 33a Abs. 2
 Art. 33b Abs. 1
 Art. 33b Abs. 2
+Art. 12 Abs. 1
 
 Änderung
 eingefügt
 eingefügt
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1027,6 +991,7 @@ BAG-Fundstelle
 22-098
 22-098
 22-098
+24-008
 
 17
 
@@ -1046,6 +1011,7 @@ Art. 2 Abs. 7
 Art. 2 Abs. 7, a
 Art. 2 Abs. 7, b
 Art. 4 Abs. 2, c
+Art. 12 Abs. 1
 Art. 12 Abs. 2
 Art. 14a
 Art. 15
@@ -1075,7 +1041,6 @@ Art. 33a
 Art. 33a Abs. 2
 Art. 33a Abs. 5
 Art. 33b
-Art. 33b Abs. 1
 
 Beschluss
 19.02.1986
@@ -1090,6 +1055,7 @@ Beschluss
 21.03.2018
 21.03.2018
 31.03.2008
+05.09.2023
 25.11.2015
 31.03.2008
 31.03.2009
@@ -1119,7 +1085,6 @@ Beschluss
 15.06.2022
 21.03.2018
 11.06.2009
-15.06.2022
 
 Inkrafttreten
 01.01.1988
@@ -1134,6 +1099,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.12.2008
+01.02.2024
 01.06.2016
 01.12.2008
 01.01.2010
@@ -1163,7 +1129,6 @@ Inkrafttreten
 01.01.2023
 01.01.2020
 01.04.2011
-01.01.2023
 
 Änderung
 Erstfassung
@@ -1179,6 +1144,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
 Titel geändert
 geändert
@@ -1207,7 +1173,6 @@ eingefügt
 geändert
 geändert
 eingefügt
-geändert
 
 BAG-Fundstelle
 1986 d 108 | f 112
@@ -1222,6 +1187,7 @@ BAG-Fundstelle
 18-062
 18-062
 08-102
+24-008
 16-035
 08-102
 09-146
@@ -1251,10 +1217,10 @@ BAG-Fundstelle
 22-098
 18-062
 09-147
-22-098
 
 152.04
 Element
+Art. 33b Abs. 1
 Art. 33b Abs. 2
 Art. 34
 Art. 35
@@ -1269,6 +1235,7 @@ Art. 38
 18
 Beschluss
 15.06.2022
+15.06.2022
 31.03.2008
 31.03.2008
 31.03.2008
@@ -1280,6 +1247,7 @@ Beschluss
 31.03.2008
 
 Inkrafttreten
+01.01.2023
 01.01.2023
 01.12.2008
 01.12.2008
@@ -1294,6 +1262,7 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -1304,6 +1273,7 @@ geändert
 geändert
 
 BAG-Fundstelle
+22-098
 22-098
 08-102
 08-102
