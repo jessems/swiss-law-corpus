@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.3"
 title: "Direktionsverordnung über die Berechtigungen der Sicherheitsdirektion für die zentralen Personendatensammlungen"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224142/fr"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/242834/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33854"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance de Direction
 sur les droits d'accès aux fichiers centralisés de données personnelles
 délivrés par la Direction de la sécurité (FDP OD DSE)
-du 07.02.2022 (état au 01.01.2023)
+du 07.02.2022 (état au 01.02.2024)
 
 La Direction de la sécurité du canton de Berne,
 vu l'article 8 de la loi du 10 mars 2020 sur les fichiers centralisés de données
@@ -42,11 +42,13 @@ a
 b
 c
 
+1)
+
 unités administratives qui lui sont subordonnées;
 organisations indépendantes chargées de tâches publiques et placées
 sous sa surveillance;
 organisations qu'elle mandate pour traiter des données personnelles (art.
-16 de la loi du 19 février 1986 sur la protection des données [LCPD] 4)).
+16 de la loi du 19 février 1986 sur la protection des données [LCPD]4)).
 
 RSB 152.05
 RSB 152.051
@@ -56,16 +58,15 @@ RSB 152.052
 RSB 152.04
 * Tableaux des modifications à la fin du document
 22-006
-1)
 2)
 
 152.053.3
 
 2
 
-Les unités, fonctions et systèmes ayant un droit d'accès, ainsi que les fonctions autorisées à demander la création d'un compte d'utilisateur sont répertoriés, par fichier centralisé de données personnelles, dans les annexes ci-après:
 2
 
+Les unités, fonctions et systèmes ayant un droit d'accès, ainsi que les fonctions autorisées à demander la création d'un compte d'utilisateur sont répertoriés, par fichier centralisé de données personnelles, dans les annexes ci-après:
 a
 b
 
@@ -77,7 +78,7 @@ d'accès sont créés conformément aux annexes 1 et 2.
 Art. 3
 Entrée en vigueur
 1
-La présente ordonnance de Direction entre en vigueur le 1 er mars 2022.
+La présente ordonnance de Direction entre en vigueur le 1er mars 2022.
 
 Berne, le 7 février 2022
 
@@ -92,11 +93,13 @@ Décision
 07.02.2022
 25.04.2022
 22.11.2022
+18.12.2023
 
 Entrée en vigueur
 01.03.2022
 01.05.2022
 01.01.2023
+01.02.2024
 
 Elément
 
@@ -107,14 +110,17 @@ Référence ROB
 Texte législatif
 Annexe 1
 Annexe 1
+Annexe 1
 
 première version
+Contenu modifié
 Contenu modifié
 Contenu modifié
 
 22-006
 22-039
 22-112
+24-003
 
 152.053.3
 
@@ -128,15 +134,18 @@ Décision
 Texte législatif
 Annexe 1
 Annexe 1
+Annexe 1
 
 07.02.2022
 25.04.2022
 22.11.2022
+18.12.2023
 
 Entrée en vigueur
 01.03.2022
 01.05.2022
 01.01.2023
+01.02.2024
 
 Modification
 
@@ -145,10 +154,12 @@ Référence ROB
 première version
 Contenu modifié
 Contenu modifié
+Contenu modifié
 
 22-006
 22-039
 22-112
+24-003
 
 Profils et fonctionnalités GERES
 selon les annexes 1 et 2
@@ -232,7 +243,7 @@ Profil de base
 Annexe 1 à l'article 2, alinéa 2, lettre a
 152.053.3-A1
 
-(état au 01.01.2023)
+(état au 01.02.2024)
 
 Réglementation de la DSE des droits d'accès à la plateforme GERES
 
@@ -559,43 +570,33 @@ lieu de séjour est inconnu, en vue de leur arrestation;
 pour les signalements au RIPOL, la POCA a besoin
 notamment d'informations sur l'état civil, le lieu
 d'origine, la nationalité et le nom des parents (afin de
-garantir une identification univoque).
+garantir une identification univoque); le contrôle de
+gestion doit pouvoir vérifier des indications sur la
+situation familiale
 2.1.4 SPESP 1-3: cheffe ou chef et responsable de
 dossier
 But: accomplir les tâches prévues par la LEJ et l'OEJ;
 registre officiel comprenant les adresses actuelles pour
 la notification des décisions/convocations et les demandes de transfèrement; annoncer des signalements au
-RIPOL (ch. 2.1.3); définir des mesures
-d'accompagnement dans le cadre d'allégements et de
-libérations conditionnelles (p. ex. contrôle accru ou
-interdiction de retourner dans le logement familial si des
-mesures de protection de l'enfant ont été prises), ce qui
-nécessite des informations supplémentaires
+RIPOL (ch. 2.1.3); si un allégement dans l'exécution ou
+une libération conditionnelle sont envisagés, l'examen
+nécessite des informations sur des mesures de
+protection de l'enfant et de l'adulte en vigueur afin, si
+nécessaire, de définir des mesures d'accompagnement
+(p. ex. contrôle accru ou interdiction de retourner dans
+le logement familial si des mesures de protection de
+l'enfant ont été prises)
 2.1.5 SPESP 1-3: responsable de dossier de probation
 But: accomplir les tâches prévues par la LEJ et l'OEJ;
 rechercher les adresses actuelles; demander des
-renseignements aux services sociaux
+renseignements aux services sociaux; vérifier
+directement des indications fournies lors d'entretiens de
+suivi qui ont souvent lieu en dehors des heures de
+bureau
 2.1.6 SPESP 1-3: personne en formation
 But: accomplir les tâches prévues par la LEJ et l'OEJ;
-rechercher les adresses actuelles; demander des
-renseignements aux services sociaux; les personnes en
-formation travaillent dans le contrôle des frais
-d'exécution (ch. 2.1.1) et doivent donc disposer des
-droits d'accès correspondants
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
+les personnes en formation accomplissent
+généralement les mêmes tâches que les responsables
 
 X
 
@@ -647,21 +648,7 @@ Active
 
 Tous
 
-Max.
-
-Ct.
-
-Tous
-
-Tous
-
-Toutes
-
-Toutes
-
-Active
-
-Tous
+X
 
 Max.
 
@@ -678,8 +665,120 @@ Toutes
 Active
 
 Tous
+
+X
+
+Max.
+
+Ct.
+
+Tous
+
+Tous
+
+Toutes
+
+Toutes
+
+Active
+
+Tous
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
 
 5
+
+152.053.3-A1
+de dossier de probation et les responsables de dossier
+(voir plus haut)
+2.1.6a SPESP 5
+But: accomplir les tâches prévues par la LEJ et l'OEJ;
+contrôler le respect des mesures de substitution
+ordonnées et vérifier des indications fournies lors
+d'entretiens de suivi qui ont souvent lieu en dehors des
+heures de bureau.
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Max.
+
+Ct.
+
+Tous
+
+Tous
+
+Toutes
+
+Toutes
+
+Active
+
+Tous
+
+6
 
 152.053.3-A1
 B. Établissements pénitentiaires (EP)
@@ -897,7 +996,7 @@ Tous
 
 Tous
 
-6
+7
 
 152.053.3-A1
 (ressortissants suisses et étrangers) en vue de la prise
@@ -1091,6 +1190,8 @@ Tous
 
 Tous
 
+X
+
 Max.
 
 Ct.
@@ -1106,6 +1207,8 @@ Toutes
 Tous
 
 Tous
+
+X
 
 5
 ans
@@ -1194,7 +1297,7 @@ Profil standard 2: lieu d'origine / nationalité
 
 Profil standard 1: numéro AVS
 
-7
+8
 
 3 Office de la population (OPOP)
 3.1 Demande de droits pour le personnel: cheffes et chefs de service et suppléance
@@ -1211,8 +1314,6 @@ liées au droit des migrations, y compris l'asile
 3.1.4 Personnel de la section Soutien à la direction et
 services
 But: garantir la facturation
-
-X
 
 X
 
@@ -1388,11 +1489,9 @@ Profil standard 2: lieu d'origine / nationalité
 
 Profil standard 1: numéro AVS
 
-8
-
 9
 
-152.053.3-A1
+10
 But: garantir l'intégrité des données et assurer la qualité; rechercher des adresses, effectuer des mutations à
 la suite de décès, vérifier le statut de séjour de personnes étrangères en vue de l'admission de véhicules à la
 circulation routière
@@ -1430,6 +1529,8 @@ paiements retournés)
 Service à la clientèle / Finances: collaboratrices
 spécialisées et collaborateurs spécialisés (gestion des
 débiteurs, facturation, exonération de la taxe sur la circulation routière)
+
+152.053.3-A1
 
 X
 
@@ -1530,7 +1631,7 @@ X
 
 X
 
-10
+11
 
 152.053.3-A1
 
@@ -1662,7 +1763,7 @@ Profil standard 1: numéro AVS
 
 Profil de base
 
-11
+12
 152.053.3-A1
 
 Profils et fonctionnalités GERES
@@ -1756,7 +1857,7 @@ Profil standard 1: numéro AVS
 
 Profil de base
 
-12
+13
 152.053.3-A1
 
 Profils et fonctionnalités GERES
@@ -1832,10 +1933,10 @@ Profil standard 1: numéro AVS
 
 Profil de base
 
-13
+14
 152.053.3-A1
 
-14
+15
 
 152.053.3-A1
 
@@ -1844,11 +1945,13 @@ Date de la version
 01.03.2022
 01.05.2022
 01.01.2023
+01.02.2024
 
 Date de l'avis
 06.02.2022
 07.04.2022
 22.11.2022
+05.12.2023
 
 1
 
