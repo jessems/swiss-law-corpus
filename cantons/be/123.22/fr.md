@@ -3,552 +3,225 @@ jurisdiction: "BE"
 number: "123.22"
 title: "Einführungsverordnung zum eidgenössischen Ausweisgesetz"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211441/fr"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/253353/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23609"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance portant introduction de la loi fédérale sur les documents d'identité (OiLDI)
 
-123.22
-
-Ordonnance
-portant introduction de la loi fédérale sur les documents d'identité (OiLDI)
-du 23.12.2009 (état au 01.01.2022)
+du 23.12.2009 (état au 01.02.2024)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 4, alinéa 1, 5, alinéa 1 et 12, alinéa 3 de la loi fédérale du 22 juin
-2001 sur les documents d’identité des ressortissants suisses (loi sur les documents d’identité, LDI)1), l’article 124, alinéa 2 de la loi fédérale du 16 décembre
-2005 sur les étrangers (LEtr) 2) et l’article 9, alinéa 2 de l’ordonnance du 20 septembre 2002 sur les documents d’identité des ressortissants suisses (ordonnance sur les documents d’identité, OLDI)3),
+
+vu les articles 4, alinéa 1, 5, alinéa 1 et 12, alinéa 3 de la loi fédérale du 22 juin 2001 sur les documents d’identité des ressortissants suisses (loi sur les documents d’identité, LDI)[^1], l’article 124, alinéa 2 de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)[^2] et l’article 9, alinéa 2 de l’ordonnance du 20 septembre 2002 sur les documents d’identité des ressortissants suisses (ordonnance sur les documents d’identité, OLDI)[^3],
+
 sur proposition de la Direction de la police et des affaires militaires,
+
 arrête:
 
-1 Organisation
-Art. 1
-Compétence
-1
-Le Service des documents d’identité (SDI) de l’Office de la population
-(OPOP) remplit en tant qu’autorité d’établissement les tâches concernant les
-documents d’identité des ressortissants suisses domiciliés dans le canton de
-Berne. *
-2
-
-L’OPOP peut déléguer certaines tâches à un autre de ses services. *
-
-Art. 2
-Centres de documents d’identité
-1
-Le SDI gère les centres de documents d'identité mentionnés à l'annexe 1. *
-2
-
-Le centre principal est sis à Berne. Il fait office de service responsable à
-l’égard des autorités fédérales pour l’établissement de documents d’identité au
-sens de l’article 4, alinéa 1 LDI.
-
-1)
-
-RS 143.1
-RS 142.20
-3)
-RS 143.11
-* Tableaux des modifications à la fin du document
-10-11
-2)
-
-123.22
-
-2
-
-Art. 3
-Tâches spéciales
-1
-Le SDI gère un service destiné à l’établissement de passeports provisoires au
-centre principal à Berne. Cette tâche peut également être assumée pour des
-ressortissants domiciliés dans un autre canton, si un contrat le prévoit. *
-2
-
-Le SDI saisit les données biométriques pour les documents de voyage au
-sens de l’article 59 LEtr pour les personnes étrangères domiciliées dans le
-canton de Berne. *
-3
-
-Après l’entrée en vigueur des dispositions fédérales y relatives, le SDI saisit
-également les données biométriques pour les documents d’identité de la population étrangère du canton de Berne établis par des autorités suisses. *
-Art. 4
-Langues officielles
-1
-Les langues officielles des centres de documents d’identité sont
-a
-b
-c
-
-le français dans la région administrative du Jura bernois,
-l’allemand et le français dans la région administrative du Seeland,
-l’allemand dans les autres régions administratives.
-
-2 Procédures de demande et d’établissement
-Art. 5
-Rendez-vous
-1
-La demande de documents d’identité se fait uniquement après prise de rendez-vous par téléphone ou sur internet, et toujours en se présentant en personne au centre de documents d’identité. L’alinéa 3 est réservé.
-2
-
-Il est également obligatoire de prendre un rendez-vous pour la saisie de données biométriques prévue à l’article 3, alinéas 2 et 3.
-3
-
-La demande d’un passeport provisoire ne nécessite pas de rendez-vous. Si la
-demande est déposée durant les heures d’ouverture officielles et que les documents sont complets, le passeport provisoire est établi le jour même.
-Art. 6
-Lieu de la démarche préalable
-1
-Les personnes requérantes domiciliées dans le canton de Berne peuvent se
-présenter dans un centre de documents d’identité du canton de Berne de leur
-choix pour demander un document d’identité ordinaire ou y faire saisir des données biométriques (art. 3, al. 2 et 3).
-2
-
-Les passeports provisoires peuvent uniquement être demandés et établis au
-siège du Service des passeports provisoires, au centre principal à Berne.
-
-3
-
-123.22
-
-Art. 7
-Dérogation à l’obligation de se présenter en personne
-1
-Le SDI peut dispenser la personne requérante de l’obligation de se présenter
-personnellement, conformément à l’article 12, alinéa 4 OLDI. *
-2
-
-Si la personne requérante est dispensée de l’obligation de se présenter personnellement, les données personnelles ainsi que les données biométriques
-sont saisies par un collaborateur ou une collaboratrice de l’autorité d’établissement au lieu de domicile ou de séjour du citoyen ou de la citoyenne, au moyen
-d’une station de saisie mobile.
-3
-
-Cette possibilité n’existe qu’à l’intérieur du canton de Berne.
-
-Art. 8
-Enregistrement de l’image du visage
-1
-Seul le SDI procède à l’enregistrement de l’image du visage en tant que photographie pour établir l’ensemble des documents. Les photographies sous
-forme digitale ou papier amenées par les personnes requérantes ne sont pas
-admises. *
-Art. 9
-Données personnelles
-1
-Conformément à l’article 10, alinéa1 OLDI, les données personnelles du registre informatisé de l’état civil (Infostar) servent de base pour l’établissement
-de documents d’identité destinés aux ressortissants suisses. A titre complémentaire, l'Office de la population peut avoir recours aux données du registre
-du contrôle des habitants conformément à l’ordonnance du 20 janvier 2021 sur
-la plate-forme des systèmes des registres communaux (O GERES) 1). *
-Art. 10
-Documents requis
-1
-L’OPOP peut notamment exiger des personnes requérantes ou de leurs représentants légaux les documents supplémentaires suivants: *
-a
-b
-c
-d
-e
-f
-
-1)
-
-certificat d’établissement,
-documents d’identité destinés à vérifier l’identité (passeport suisse ou
-carte d’identité suisse; livret pour étrangers; passeport d’un autre Etat),
-décision en matière de droit de garde,
-certificat de famille,
-acte de naissance,
-certificat individuel d’état civil.
-
-RSB 152.051
-
-123.22
-
-4
-
-Art. 11
-Carte d’identité
-1
-Les demandes de carte d’identité se font exclusivement dans un centre de
-documents d’identité, du choix de la personne requérante.
-2
-
-La procédure de demande et d’établissement correspond à celle prévue pour
-les passeports, à l’exception de la saisie et de l’enregistrement des empreintes
-digitales.
-
-3 Perte de documents d’identité
-Art. 12
-1
-L’annonce de perte de documents d’identité est régie par l’article 23 OLDI.
-Toute perte peut également être annoncée au SDI. *
-2
-
-Seule la Police cantonale bernoise (POCA) est compétente pour l’inscription
-au système de recherches informatisées de police RIPOL (recherche d’objets).
-
-4 Emoluments et encaissement
-Art. 13
-
-Emoluments
-1. En général
-1
-S’agissant de l’établissement de documents d’identité et d’autres prestations,
-les émoluments ainsi que les suppléments facultatifs ou obligatoires sont perçus conformément à l’article 47 OLDI.
-Art. 14
-2. En cas d’annonce de perte
-1
-S’agissant de l’établissement d’avis de perte de documents d’identité, les
-émoluments de la POCA sont régis par l’annexe 5C, chiffre 5.1.2 de l’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale
-(ordonnance sur les émoluments; OEmo)1). *
-2
+# 1 Organisation
 
-L’émolument est partagé entre l’OPOP et la POCA à raison de 50 pour cent à
-chacune des deux entités. *
-Art. 15 *
-3. Autres cas
-1
-S’agissant de l’établissement d’une copie d’un document d’identité et de l’apposition d’un certificat de conformité sur une copie, les émoluments sont perçus conformément à l’article 23 et à l’annexe 5A, chiffre 3.2.1 OEmo. *
+###### Art. 1 Compétence
 
-1)
+<sup>1</sup> Le Service des documents d’identité (SDI) de l’Office de la population (OPOP) remplit en tant qu’autorité d’établissement les tâches concernant les documents d’identité des ressortissants suisses domiciliés dans le canton de Berne. \*
 
-RSB 154.21
+<sup>2</sup> L’OPOP peut déléguer certaines tâches à un autre de ses services. \*
 
-5
+###### Art. 2 Centres de documents d’identité
 
-123.22
+<sup>1</sup> Le SDI gère les centres de documents d'identité mentionnés à l'annexe 1. \*
 
-Art. 16
+<sup>2</sup> Le centre principal est sis à Berne. Il fait office de service responsable à l’égard des autorités fédérales pour l’établissement de documents d’identité au sens de l’article 4, alinéa 1 LDI.
 
-Encaissement
-1. Principe
-1
-Tous les émoluments et débours doivent être versés sur place lors du dépôt
-de la demande.
-2
+###### Art. 3 Tâches spéciales
 
-Le SDI décide des moyens de paiement admis. *
+<sup>1</sup> Le SDI gère un service destiné à l’établissement de passeports provisoires au centre principal à Berne. Cette tâche peut également être assumée pour des ressortissants domiciliés dans un autre canton, si un contrat le prévoit. \*
 
-Art. 17
-2. Exception
-1
-Si des émoluments ou des suppléments surviennent en vertu de l’article 8 indépendamment de la démarche préalable dans un centre de documents
-d’identité ou de la saisie au moyen de la station mobile, leur montant peut être
-facturé.
+<sup>2</sup> Le SDI saisit les données biométriques pour les documents de voyage au sens de l’article 59 LEtr pour les personnes étrangères domiciliées dans le canton de Berne. \*
 
-5 Heures d’ouverture des centres de documents d’identité
-Art. 18
-1
-Le SDI fixe les heures d’ouverture des centres de documents d’identité. *
-2
+<sup>3</sup> Après l’entrée en vigueur des dispositions fédérales y relatives, le SDI saisit également les données biométriques pour les documents d’identité de la population étrangère du canton de Berne établis par des autorités suisses. \*
 
-Il peut prévoir des heures d’ouverture du lundi au samedi.
+###### Art. 4 Langues officielles
 
-6 Dispositions finales
-Art. 19
-Abrogation d’un acte législatif
-1
-L’ordonnance du 23 octobre 2002 portant introduction de l’ordonnance fédérale sur les documents d’identité des ressortissants suisses (ordonnance cantonale sur les documents d’identité, OCDI (RSB 123.21) est abrogée.
-Art. 20
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er mars 2010.
+<sup>1</sup> Les langues officielles des centres de documents d’identité sont
 
-A1 Annexe 1: Siège des centres de documents d'identité dans le
-canton de Berne (art. 2, al. 1)
-Art. A1-1
-1
-Siège des centres de documents d'identité dans le canton de Berne (art. 2, al.
-1)
-No
+- a le français dans la région administrative du Jura bernois,
+- b l’allemand et le français dans la région administrative du Seeland,
+- c l’allemand dans les autres régions administratives.
 
-Siège officiel
+# 2 Procédures de demande et d’établissement
 
-Région administrative
+###### Art. 5 Rendez-vous
 
-1.
+<sup>1</sup> La demande de documents d’identité se fait uniquement après prise de rendez-vous par téléphone ou sur internet, et toujours en se présentant en personne au centre de documents d’identité. L’alinéa 3 est réservé.
 
-Berne
+<sup>2</sup> Il est également obligatoire de prendre un rendez-vous pour la saisie de données biométriques prévue à l’article 3, alinéas 2 et 3.
 
-Berne-Mittelland
+<sup>3</sup> La demande d’un passeport provisoire ne nécessite pas de rendez-vous. Si la demande est déposée durant les heures d’ouverture officielles et que les documents sont complets, le passeport provisoire est établi le jour même.
 
-2.
+###### Art. 6 Lieu de la démarche préalable
 
-Biel/Bienne
+<sup>1</sup> Les personnes requérantes domiciliées dans le canton de Berne peuvent se présenter dans un centre de documents d’identité du canton de Berne de leur choix pour demander un document d’identité ordinaire ou y faire saisir des données biométriques (art. 3, al. 2 et 3).
 
-Seeland
+<sup>2</sup> Les passeports provisoires peuvent uniquement être demandés et établis au siège du Service des passeports provisoires, au centre principal à Berne.
 
-123.22
+###### Art. 7 Dérogation à l’obligation de se présenter en personne
 
-6
+<sup>1</sup> Le SDI peut dispenser la personne requérante de l’obligation de se présenter personnellement, conformément à l’article 12, alinéa 4 OLDI. \*
 
-No
+<sup>2</sup> Si la personne requérante est dispensée de l’obligation de se présenter personnellement, les données personnelles ainsi que les données biométriques sont saisies par un collaborateur ou une collaboratrice de l’autorité d’établissement au lieu de domicile ou de séjour du citoyen ou de la citoyenne, au moyen d’une station de saisie mobile.
 
-Siège officiel
+<sup>3</sup> Cette possibilité n’existe qu’à l’intérieur du canton de Berne.
 
-Région administrative
+###### Art. 8 Enregistrement de l’image du visage
 
-3.
+<sup>1</sup> Seul le SDI procède à l’enregistrement de l’image du visage en tant que photographie pour établir l’ensemble des documents. Les photographies sous forme digitale ou papier amenées par les personnes requérantes ne sont pas admises. \*
 
-Courtelary
+###### Art. 9 Données personnelles
 
-Jura bernois
+<sup>1</sup> Conformément à l’article 10, alinéa1 OLDI, les données personnelles du registre informatisé de l’état civil (Infostar) servent de base pour l’établissement de documents d’identité destinés aux ressortissants suisses. A titre complémentaire, l'Office de la population peut avoir recours aux données du registre du contrôle des habitants conformément à l’ordonnance du 20 janvier 2021 sur la plate-forme des systèmes des registres communaux (O GERES)[^4]. \*
 
-4.
+###### Art. 10 Documents requis
 
-Interlaken
+<sup>1</sup> L’OPOP peut notamment exiger des personnes requérantes ou de leurs représentants légaux les documents supplémentaires suivants: \*
 
-Oberland
+- a \* attestation de domicile,
+- b documents d’identité destinés à vérifier l’identité (passeport suisse ou carte d’identité suisse; livret pour étrangers; passeport d’un autre Etat),
+- c décision en matière de droit de garde,
+- d certificat de famille,
+- e acte de naissance,
+- f certificat individuel d’état civil.
 
-5.
+###### Art. 11 Carte d’identité
 
-Langenthal
+<sup>1</sup> Les demandes de carte d’identité se font exclusivement dans un centre de documents d’identité, du choix de la personne requérante.
 
-Emmental – Haute-Argovie
+<sup>2</sup> La procédure de demande et d’établissement correspond à celle prévue pour les passeports, à l’exception de la saisie et de l’enregistrement des empreintes digitales.
 
-6.
+# 3 Perte de documents d’identité
 
-Langnau
+###### Art. 12
 
-Emmental – Haute-Argovie
+<sup>1</sup> L’annonce de perte de documents d’identité est régie par l’article 23 OLDI. Toute perte peut également être annoncée au SDI. \*
 
-7.
+<sup>2</sup> Seule la Police cantonale bernoise (POCA) est compétente pour l’inscription au système de recherches informatisées de police RIPOL (recherche d’objets).
 
-Thoune
+# 4 Emoluments et encaissement
 
-Oberland
+###### Art. 13 Emoluments 1. En général
 
-Berne, le 23 décembre 2009
+<sup>1</sup> S’agissant de l’établissement de documents d’identité et d’autres prestations, les émoluments ainsi que les suppléments facultatifs ou obligatoires sont perçus conformément à l’article 47 OLDI.
 
-Au nom du Conseil-exécutif,
-le président: Käser
-le chancelier: Nuspliger
+###### Art. 14 2. En cas d’annonce de perte
 
-7
+<sup>1</sup> S’agissant de l’établissement d’avis de perte de documents d’identité, les émoluments de la POCA sont régis par l’annexe 5C, chiffre 5.1.2 de l’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale (ordonnance sur les émoluments; OEmo)[^5]. \*
 
-123.22
+<sup>2</sup> L’émolument est partagé entre l’OPOP et la POCA à raison de 50 pour cent à chacune des deux entités. \*
+
+###### Art. 15 \* 3. Autres cas
+
+<sup>1</sup> S’agissant de l’établissement d’une copie d’un document d’identité et de l’apposition d’un certificat de conformité sur une copie, les émoluments sont perçus conformément à l’article 23 et à l’annexe 5A, chiffre 3.2.1 OEmo. \*
+
+###### Art. 16 Encaissement 1. Principe
+
+<sup>1</sup> Tous les émoluments et débours doivent être versés sur place lors du dépôt de la demande.
+
+<sup>2</sup> Le SDI décide des moyens de paiement admis. \*
+
+###### Art. 17 2. Exception
+
+<sup>1</sup> Si des émoluments ou des suppléments surviennent en vertu de l’article 8 indépendamment de la démarche préalable dans un centre de documents d’identité ou de la saisie au moyen de la station mobile, leur montant peut être facturé.
+
+# 5 Heures d’ouverture des centres de documents d’identité
+
+###### Art. 18
+
+<sup>1</sup> Le SDI fixe les heures d’ouverture des centres de documents d’identité. \*
+
+<sup>2</sup> Il peut prévoir des heures d’ouverture du lundi au samedi.
+
+# 6 Dispositions finales
+
+###### Art. 19 Abrogation d’un acte législatif
+
+<sup>1</sup> L’ordonnance du 23 octobre 2002 portant introduction de l’ordonnance fédérale sur les documents d’identité des ressortissants suisses (ordonnance cantonale sur les documents d’identité, OCDI (RSB 123.21) est abrogée.
+
+###### Art. 20 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1er mars 2010.
+
+# A1 Annexe 1: Siège des centres de documents d'identité dans le canton de Berne (art. 2, al. 1)
+
+###### Art. A1-1
+
+<sup>1</sup> Siège des centres de documents d'identité dans le canton de Berne (art. 2, al. 1)
+
+| No |  | Siège officiel |  | Région administrative |  |
+|---|---|---|---|---|---|
+| 1. |  | Berne |  | Berne-Mittelland |  |
+| 2. |  | Biel/Bienne |  | Seeland |  |
+| 3. |  | Courtelary |  | Jura bernois |  |
+| 4. |  | Interlaken |  | Oberland |  |
+| 5. |  | Langenthal |  | Emmental – Haute-Argovie |  |
+| 6. |  | Langnau |  | Emmental – Haute-Argovie |  |
+| 7. |  | Thoune |  | Oberland |  |
+
+Berne, le 23 décembre 2009 Au nom du Conseil-exécutif, le président: Käser le chancelier: Nuspliger
 
 Tableau des modifications par date de décision
-Décision
-23.12.2009
-23.05.2012
-20.01.2021
-24.02.2021
-24.02.2021
-24.02.2021
-24.02.2021
-24.02.2021
-24.02.2021
-24.02.2021
-24.02.2021
-24.02.2021
-24.02.2021
-24.02.2021
-24.02.2021
-24.02.2021
-24.02.2021
-01.12.2021
-01.12.2021
 
-Entrée en vigueur
-01.03.2010
-01.08.2012
-01.03.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.01.2022
-01.01.2022
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Art. 15
-Art. 9 al. 1
-Art. 1 al. 1
-Art. 1 al. 2
-Art. 2 al. 1
-Art. 3 al. 1
-Art. 3 al. 2
-Art. 3 al. 3
-Art. 7 al. 1
-Art. 8 al. 1
-Art. 10 al. 1
-Art. 12 al. 1
-Art. 14 al. 1
-Art. 14 al. 2
-Art. 16 al. 2
-Art. 18 al. 1
-Art. 14 al. 1
-Art. 15 al. 1
-
-première version
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-10-11
-12-45
-21-006
-21-020
-21-020
-21-020
-21-020
-21-020
-21-020
-21-020
-21-020
-21-020
-21-020
-21-020
-21-020
-21-020
-21-020
-21-127
-21-127
-
-123.22
-
-8
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 23.12.2009 | 01.03.2010 | Texte législatif | première version | 10-11 |
+| 23.05.2012 | 01.08.2012 | Art. 15 | modifié | 12-45 |
+| 20.01.2021 | 01.03.2021 | Art. 9 al. 1 | modifié | 21-006 |
+| 24.02.2021 | 01.04.2021 | Art. 1 al. 1 | modifié | 21-020 |
+| 24.02.2021 | 01.04.2021 | Art. 1 al. 2 | modifié | 21-020 |
+| 24.02.2021 | 01.04.2021 | Art. 2 al. 1 | modifié | 21-020 |
+| 24.02.2021 | 01.04.2021 | Art. 3 al. 1 | modifié | 21-020 |
+| 24.02.2021 | 01.04.2021 | Art. 3 al. 2 | modifié | 21-020 |
+| 24.02.2021 | 01.04.2021 | Art. 3 al. 3 | modifié | 21-020 |
+| 24.02.2021 | 01.04.2021 | Art. 7 al. 1 | modifié | 21-020 |
+| 24.02.2021 | 01.04.2021 | Art. 8 al. 1 | modifié | 21-020 |
+| 24.02.2021 | 01.04.2021 | Art. 10 al. 1 | modifié | 21-020 |
+| 24.02.2021 | 01.04.2021 | Art. 12 al. 1 | modifié | 21-020 |
+| 24.02.2021 | 01.04.2021 | Art. 14 al. 1 | modifié | 21-020 |
+| 24.02.2021 | 01.04.2021 | Art. 14 al. 2 | modifié | 21-020 |
+| 24.02.2021 | 01.04.2021 | Art. 16 al. 2 | modifié | 21-020 |
+| 24.02.2021 | 01.04.2021 | Art. 18 al. 1 | modifié | 21-020 |
+| 01.12.2021 | 01.01.2022 | Art. 14 al. 1 | modifié | 21-127 |
+| 01.12.2021 | 01.01.2022 | Art. 15 al. 1 | modifié | 21-127 |
+| 06.12.2023 | 01.02.2024 | Art. 10 al. 1, a | modifié | 24-009 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 23.12.2009 | 01.03.2010 | première version | 10-11 |
+| Art. 1 al. 1 | 24.02.2021 | 01.04.2021 | modifié | 21-020 |
+| Art. 1 al. 2 | 24.02.2021 | 01.04.2021 | modifié | 21-020 |
+| Art. 2 al. 1 | 24.02.2021 | 01.04.2021 | modifié | 21-020 |
+| Art. 3 al. 1 | 24.02.2021 | 01.04.2021 | modifié | 21-020 |
+| Art. 3 al. 2 | 24.02.2021 | 01.04.2021 | modifié | 21-020 |
+| Art. 3 al. 3 | 24.02.2021 | 01.04.2021 | modifié | 21-020 |
+| Art. 7 al. 1 | 24.02.2021 | 01.04.2021 | modifié | 21-020 |
+| Art. 8 al. 1 | 24.02.2021 | 01.04.2021 | modifié | 21-020 |
+| Art. 9 al. 1 | 20.01.2021 | 01.03.2021 | modifié | 21-006 |
+| Art. 10 al. 1 | 24.02.2021 | 01.04.2021 | modifié | 21-020 |
+| Art. 10 al. 1, a | 06.12.2023 | 01.02.2024 | modifié | 24-009 |
+| Art. 12 al. 1 | 24.02.2021 | 01.04.2021 | modifié | 21-020 |
+| Art. 14 al. 1 | 24.02.2021 | 01.04.2021 | modifié | 21-020 |
+| Art. 14 al. 1 | 01.12.2021 | 01.01.2022 | modifié | 21-127 |
+| Art. 14 al. 2 | 24.02.2021 | 01.04.2021 | modifié | 21-020 |
+| Art. 15 | 23.05.2012 | 01.08.2012 | modifié | 12-45 |
+| Art. 15 al. 1 | 01.12.2021 | 01.01.2022 | modifié | 21-127 |
+| Art. 16 al. 2 | 24.02.2021 | 01.04.2021 | modifié | 21-020 |
+| Art. 18 al. 1 | 24.02.2021 | 01.04.2021 | modifié | 21-020 |
 
-Texte législatif
-Art. 1 al. 1
-Art. 1 al. 2
-Art. 2 al. 1
-Art. 3 al. 1
-Art. 3 al. 2
-Art. 3 al. 3
-Art. 7 al. 1
-Art. 8 al. 1
-Art. 9 al. 1
-Art. 10 al. 1
-Art. 12 al. 1
-Art. 14 al. 1
-Art. 14 al. 1
-Art. 14 al. 2
-Art. 15
-Art. 15 al. 1
-Art. 16 al. 2
-Art. 18 al. 1
-
-23.12.2009
-24.02.2021
-24.02.2021
-24.02.2021
-24.02.2021
-24.02.2021
-24.02.2021
-24.02.2021
-24.02.2021
-20.01.2021
-24.02.2021
-24.02.2021
-24.02.2021
-01.12.2021
-24.02.2021
-23.05.2012
-01.12.2021
-24.02.2021
-24.02.2021
-
-Entrée en vigueur
-01.03.2010
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.03.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.01.2022
-01.04.2021
-01.08.2012
-01.01.2022
-01.04.2021
-01.04.2021
-
-Modification
-
-Référence ROB
-
-première version
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-10-11
-21-020
-21-020
-21-020
-21-020
-21-020
-21-020
-21-020
-21-020
-21-006
-21-020
-21-020
-21-020
-21-127
-21-020
-12-45
-21-127
-21-020
-21-020
+[^1]: RS 143.1
+[^2]: RS 142.20
+[^3]: RS 143.11
+[^4]: RSB 152.051
+[^5]: RSB 154.21
