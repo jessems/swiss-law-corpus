@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "151.1"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrates"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/151.1/versions/818/show_as_json"
+version: "2024-02-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/151.1/versions/1252/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13284"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und die Geschäftsführung des Landrates \*
 
 (Landratsgesetz, LRG)
 
-vom 04.02.1998 (Stand 01.01.2017)
+vom 04.02.1998 (Stand 01.02.2024)
 
 Der Landrat von Nidwalden,
 
@@ -35,9 +35,13 @@ beschliesst:
 
 <sup>2</sup> Das Landratsbüro und die Kommissionen des abtretenden Landrates sowie die vom abtretenden Landrat gewählten Behörden bleiben bis zur konstituierenden Sitzung des neu gewählten Landrates im Amt.
 
-###### Art. 3 Beschlussfähigkeit
+###### Art. 3 Sitzungen, Beschlussfähigkeit \*
 
-<sup>1</sup> Der Landrat und seine Kommissionen sind beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend sind.
+<sup>1</sup> Der Landrat und seine Kommissionen versammeln sich physisch zu ihren Sitzungen. \*
+
+<sup>2</sup> Sie sind beschlussfähig, wenn mindestens die Hälfte ihrer Mitglieder anwesend sind. \*
+
+<sup>3</sup> Das Geschäftsreglement gemäss Art. 60 kann für Kommissionen gemäss Art. 18 Abs. 1 Ziff. 1 – 9 und Abs. 3 sowie Art. 24 Ausnahmen von der physischen Versammlung vorsehen. Es regelt die Voraussetzungen und das Verfahren. \*
 
 ###### Art. 4 Offenlegung von Interessenbindungen
 
@@ -586,6 +590,10 @@ A 1998, 197, 699
 | 27.05.2015 | 01.01.2016 | Erlasstitel | geändert | A 2015, 881, 1338 |
 | 27.05.2015 | 01.01.2016 | Art. 43 Abs. 2 | geändert | A 2015, 881, 1338 |
 | 29.06.2016 | 01.01.2017 | Art. 23 | totalrevidiert | A 2016 1180, 1604 |
+| 27.09.2023 | 01.02.2024 | Art. 3 | Titel geändert | 2024-001 |
+| 27.09.2023 | 01.02.2024 | Art. 3 Abs. 1 | geändert | 2024-001 |
+| 27.09.2023 | 01.02.2024 | Art. 3 Abs. 2 | eingefügt | 2024-001 |
+| 27.09.2023 | 01.02.2024 | Art. 3 Abs. 3 | eingefügt | 2024-001 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -593,6 +601,10 @@ A 1998, 197, 699
 |---|---|---|---|---|
 | Erlass | 04.02.1998 | 01.07.1998 | Erstfassung | A 1998, 197, 699 |
 | Erlasstitel | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
+| Art. 3 | 27.09.2023 | 01.02.2024 | Titel geändert | 2024-001 |
+| Art. 3 Abs. 1 | 27.09.2023 | 01.02.2024 | geändert | 2024-001 |
+| Art. 3 Abs. 2 | 27.09.2023 | 01.02.2024 | eingefügt | 2024-001 |
+| Art. 3 Abs. 3 | 27.09.2023 | 01.02.2024 | eingefügt | 2024-001 |
 | Art. 14 Abs. 2, 4. | 22.10.2003 | 01.07.2004 | geändert | A 2003, 1461, A 2004, 56 |
 | Art. 14 Abs. 2, 11. | 22.10.2003 | 01.07.2004 | geändert | A 2003, 1461, A 2004, 56 |
 | Art. 14 Abs. 2, 11a. | 22.10.2003 | 01.07.2004 | eingefügt | A 2003, 1461, A 2004, 56 |
