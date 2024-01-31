@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Verordnung vom 19. Mai 2010 über das Inverkehrbringen von nach ausländischen technischen Vorschriften hergestellten Produkten und über deren Überwachung auf dem Markt (Verordnung über das Inverkehrbringen von Produkten nach ausländischen Vorschriften, VIPaV)"
 short: "VIPaV"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2010-350-20230701-de-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2010-350-20240201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über das Inverkehrbringen von nach ausländischen technischen Vo
 
 (Verordnung über das Inverkehrbringen von Produkten <br>nach ausländischen Vorschriften, VIPaV)
 
-vom 19. Mai 2010 (Stand am 1. Juli 2023)
+vom 19. Mai 2010 (Stand am 1. Februar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -94,14 +94,15 @@ Vom Grundsatz nach Artikel 16*a* Absatz 1 THG ausgenommen sind:
   - 7.[^35] …
   - 8.[^36] der Pelzdeklarationsverordnung vom 7. Dezember 2012[^37] unterstellte Pelze und Pelzprodukte, welche die Vorschriften zur Deklaration nach den Artikeln 2*a*–7 der genannten Verordnung nicht erfüllen,
   - 9.[^38] andere Elektrizitätszähler als Wirkenergiezähler, für die das Eidgenössische Justiz- und Polizeidepartement gestützt auf Artikel 33 der Messmittelverordnung vom 15. Februar 2006[^39] Bestimmungen erlassen hat, insbesondere Elektrizitätszähler für die Blindenergiemessung, die Leistungsmessung oder die Lastgangbildung,
-  - 10.[^40] naturbelassene Holzpellets und -briketts, sofern sie die Anforderungen nach Anhang 5 Ziffer 32 LRV nicht erfüllen.
+  - 10.[^40] naturbelassene Holzpellets und -briketts, sofern sie die Anforderungen nach Anhang 5 Ziffer 32 LRV nicht erfüllen,
+  - 11.[^41] kosmetische Mittel, welche die Anforderungen nach Artikel 6 Absatz 1 der Verordnung des EDI vom 16. Dezember 2016[^42] über kosmetische Mittel nicht erfüllen.
 
 ###### Art. 3 Überprüfung der Ausnahmen gemäss Artikel 2
 
 Die Ausnahmen in Artikel 2 werden überprüft:
 
 - a. von demjenigen Departement, in dessen Zuständigkeit die entsprechende schweizerische technische Vorschrift fällt, wenn die Europäische Union (EU) in den in Artikel 2 genannten Bereichen neue harmonisierte Vorschriften erlässt oder bestehende harmonisierte Vorschriften ändert;
-- b. vom Bundesrat auf Antrag des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)[^41] alle fünf Jahre.
+- b. vom Bundesrat auf Antrag des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)[^43] alle fünf Jahre.
 
 # 3. Abschnitt: Lebensmittel
 
@@ -129,7 +130,7 @@ Das Gesuch muss enthalten:
 
 <sup>3</sup> Als Nachweis nach Absatz 2 Buchstabe e gilt eine Erklärung der Gesuchstellerin oder des Gesuchstellers, dass das Lebensmittel den massgebenden technischen Vorschriften nach Artikel 16*a* Absatz 1 Buchstabe a THG entspricht; die entsprechenden Rechtserlasse sind mit der amtlichen Fundstelle anzugeben.
 
-<sup>4</sup> Das Gesuch muss in einer Amtssprache des Bundes abgefasst sein. Die Daten und Unterlagen können auf Englisch abgefasst und statt auf Papier auf einem elektronischen Datenträger eingereicht werden. Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)[^42] kann von den massgebenden technischen Vorschriften eine Übersetzung in eine Amtssprache des Bundes oder in Englisch verlangen.
+<sup>4</sup> Das Gesuch muss in einer Amtssprache des Bundes abgefasst sein. Die Daten und Unterlagen können auf Englisch abgefasst und statt auf Papier auf einem elektronischen Datenträger eingereicht werden. Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)[^44] kann von den massgebenden technischen Vorschriften eine Übersetzung in eine Amtssprache des Bundes oder in Englisch verlangen.
 
 ###### Art. 5 Prüfung auf Vollständigkeit
 
@@ -149,10 +150,10 @@ Das Gesuch muss enthalten:
 
 Vorbehalten bleiben:
 
-- a. die herkunftsrechtlichen Bestimmungen über die Auslobung der schweizerischen Herkunft nach dem Markenschutzgesetz vom 28. August 1992[^43];
-- b. die Bestimmungen zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse nach der GUB/GGA-Verordnung vom 28. Mai 1997[^44].
+- a. die herkunftsrechtlichen Bestimmungen über die Auslobung der schweizerischen Herkunft nach dem Markenschutzgesetz vom 28. August 1992[^45];
+- b. die Bestimmungen zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse nach der GUB/GGA-Verordnung vom 28. Mai 1997[^46].
 
-###### Art. 6a[^45] Produktinformation für in der Schweiz nach ausländischen technischen Vorschriften hergestellte und in Verkehr gebrachte Lebensmittel
+###### Art. 6a[^47] Produktinformation für in der Schweiz nach ausländischen technischen Vorschriften hergestellte und in Verkehr gebrachte Lebensmittel
 
 Wird ein Lebensmittel in der Schweiz nach ausländischen technischen Vorschriften hergestellt und in Verkehr gebracht, so muss die Angabe nach Artikel 16*e* Absatz 1 Buchstabe b THG mit folgender Information ergänzt werden:
 
@@ -169,7 +170,7 @@ Wird ein Lebensmittel in der Schweiz nach ausländischen technischen Vorschrifte
 
 <sup>4</sup> Die Abweisung eines Gesuchs erfolgt als Einzelverfügung; sie wird dem SECO mitgeteilt.
 
-<sup>5</sup> Im Übrigen richtet sich das Bewilligungsverfahren nach dem Bundesgesetz vom 20. Dezember 1968[^46] über das Verwaltungsverfahren.
+<sup>5</sup> Im Übrigen richtet sich das Bewilligungsverfahren nach dem Bundesgesetz vom 20. Dezember 1968[^48] über das Verwaltungsverfahren.
 
 ###### Art. 8 Inhalt von Allgemeinverfügungen
 
@@ -205,13 +206,13 @@ Die Allgemeinverfügung gilt für gleichartige Lebensmittel:
 
 <sup>2</sup> Werden die einer Allgemeinverfügungen über Lebensmittel zugrunde liegenden technischen Vorschriften in einer Weise geändert, dass öffentliche Interessen nach Artikel 4 Absatz 4 Buchstaben a–e THG gefährdet sind, so widerruft das BLV die Allgemeinverfügung.
 
-###### Art. 10a[^47] Ausschluss von Bewilligungen für bestimmte landwirtschaftliche Erzeugnisse
+###### Art. 10a[^49] Ausschluss von Bewilligungen für bestimmte landwirtschaftliche Erzeugnisse
 
 Herstellern in der Schweiz wird für die folgenden landwirtschaftlichen Erzeugnisse keine Bewilligung nach Artikel 16*c* THG erteilt:
 
-- a. landwirtschaftliche Erzeugnisse und daraus hergestellte Lebensmittel, die nach der Berg- und Alp-Verordnung vom 25. Mai 2011[^48] gekennzeichnet werden;
-- b.[^49] Wein, der unter die Verordnung des EDI vom 16. Dezember 2016[^50] über Getränke fällt;
-- c. Erzeugnisse und Lebensmittel, die nach der Bio-Verordnung vom 22. September 1997[^51] gekennzeichnet werden.
+- a. landwirtschaftliche Erzeugnisse und daraus hergestellte Lebensmittel, die nach der Berg- und Alp-Verordnung vom 25. Mai 2011[^50] gekennzeichnet werden;
+- b.[^51] Wein, der unter die Verordnung des EDI vom 16. Dezember 2016[^52] über Getränke fällt;
+- c. Erzeugnisse und Lebensmittel, die nach der Bio-Verordnung vom 22. September 1997[^53] gekennzeichnet werden.
 
 ###### Art. 11 Gebühren
 
@@ -289,19 +290,21 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 <sup>1</sup> Gesundheitsbezogene Angaben für nach Artikel 16*a* Absatz 1 THG in Verkehr gebrachte Lebensmittel richten sich bis zum 31. Dezember 2010 nach den Anforderungen der Lebensmittelgesetzgebung.
 
-<sup>1bis</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.[^52]
+<sup>1bis</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.[^54]
 
-<sup>1ter</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2012 verlängert.[^53]
+<sup>1ter</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2012 verlängert.[^55]
 
-<sup>1quater</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2013 verlängert.[^54]
+<sup>1quater</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2013 verlängert.[^56]
 
-<sup>1quinquies</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2015 verlängert.[^55]
+<sup>1quinquies</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2015 verlängert.[^57]
 
-<sup>1sexies</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2017 verlängert.[^56]
+<sup>1sexies</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2017 verlängert.[^58]
 
-<sup>2</sup> Energieeffizienzvorschriften für netzbetriebene, elektrische Normmotoren im Leistungsbereich von 0,75 bis 375 kW richten sich bis zum 30. Juni 2011 nach den Artikeln 7, 10 und 11 sowie Anhang 2.10 der Energieverordnung vom 7. Dezember 1998[^57].
+<sup>2</sup> Energieeffizienzvorschriften für netzbetriebene, elektrische Normmotoren im Leistungsbereich von 0,75 bis 375 kW richten sich bis zum 30. Juni 2011 nach den Artikeln 7, 10 und 11 sowie Anhang 2.10 der Energieverordnung vom 7. Dezember 1998[^59].
 
-<sup>3</sup> Nach dem Inkrafttreten von Artikel 6*a* dürfen Lebensmittel, die nach bisherigem Recht gekennzeichnet sind, noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.[^58]
+<sup>3</sup> Nach dem Inkrafttreten von Artikel 6*a* dürfen Lebensmittel, die nach bisherigem Recht gekennzeichnet sind, noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.[^60]
+
+<sup>4</sup> Kosmetische Mittel, welche die Anforderungen nach Artikel 6 Absatz 1 der Verordnung des EDI vom 16. Dezember 2016[^61] über kosmetische Mittel nicht erfüllen, dürfen noch bis zum 31. Dezember 2025 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.[^62]
 
 ###### Art. 20 Inkrafttreten
 
@@ -317,7 +320,7 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^59]
+…[^63]
 
 [^1]: SR 946.51
 [^2]: SR 814.81
@@ -359,22 +362,26 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^38]: Eingefügt durch Ziff. I der V vom 26. Aug. 2015, in Kraft seit 1. Okt. 2015 (AS 2014 3121).
 [^39]: SR 941.210
 [^40]: Eingefügt durch Ziff. III der V vom 14. Okt. 2015, in Kraft seit 16. Nov. 2015 (AS 2015 4171).
-[^41]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^42]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^43]: SR 232.11
-[^44]: SR 910.12
-[^45]: Eingefügt durch Ziff. I der V vom 29. Juni 2016, in Kraft seit 1. Jan. 2017 (AS 2016 2701).
-[^46]: SR 172.021
-[^47]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5821).
-[^48]: SR 910.19
-[^49]: Fassung gemäss Ziff. I der V vom 12. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2631).
-[^50]: SR 817.022.12
-[^51]: SR 910.18
-[^52]: Eingefügt durch Ziff. III der V vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010 (AS 2010 4611).
-[^53]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5821).
-[^54]: Eingefügt durch Ziff. II der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6809).
-[^55]: Eingefügt durch Ziff. III der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3669).
-[^56]: Eingefügt durch Ziff. I der V vom 29. Juni 2016, in Kraft seit 1. Jan. 2016 (AS 2016 2701).
-[^57]: SR 730.01
-[^58]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4421).
-[^59]: Die Änd. können unter AS 2010 2631 konsultiert werden.
+[^41]: Eingefügt durch Ziff. II der V vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 9).
+[^42]: SR 817.023.31
+[^43]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^44]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^45]: SR 232.11
+[^46]: SR 910.12
+[^47]: Eingefügt durch Ziff. I der V vom 29. Juni 2016, in Kraft seit 1. Jan. 2017 (AS 2016 2701).
+[^48]: SR 172.021
+[^49]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5821).
+[^50]: SR 910.19
+[^51]: Fassung gemäss Ziff. I der V vom 12. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2631).
+[^52]: SR 817.022.12
+[^53]: SR 910.18
+[^54]: Eingefügt durch Ziff. III der V vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010 (AS 2010 4611).
+[^55]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5821).
+[^56]: Eingefügt durch Ziff. II der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6809).
+[^57]: Eingefügt durch Ziff. III der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3669).
+[^58]: Eingefügt durch Ziff. I der V vom 29. Juni 2016, in Kraft seit 1. Jan. 2016 (AS 2016 2701).
+[^59]: SR 730.01
+[^60]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4421).
+[^61]: SR 817.023.31
+[^62]: Eingefügt durch Ziff. II der V vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 9).
+[^63]: Die Änd. können unter AS 2010 2631 konsultiert werden.
