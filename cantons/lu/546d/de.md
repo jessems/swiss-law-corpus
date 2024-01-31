@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "546d"
 title: "Verordnung über die Zuteilung der Studienplätze im Masterstudiengang Joint Medical Master der Universitäten Luzern und Zürich"
 lang: "de"
-version: "2023-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/546d/versions/4010/show_as_json"
+version: "2024-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/546d/versions/4173/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32224"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Zuteilung der Studienplätze im Masterstudiengang Joint Medical Master der Universitäten Luzern und Zürich
 
-vom 21.01.2020 (Stand 01.01.2023)
+vom 21.01.2020 (Stand 01.02.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -67,7 +67,7 @@ beschliesst:
 
 ###### § 8 Befristung
 
-<sup>1</sup> Die Verordnung ist bis zum 31. Januar 2024 befristet. \*
+<sup>1</sup> Die Verordnung ist bis zum 31. Dezember 2025 befristet. \*
 
 G 2020-006
 
@@ -77,6 +77,7 @@ G 2020-006
 |---|---|---|---|---|
 | Erlass | 21.01.2020 | 01.02.2020 | Erstfassung | G 2020-006 |
 | § 8 Abs. 1 | 13.12.2022 | 01.01.2023 | geändert | G 2022-082 |
+| § 8 Abs. 1 | 05.12.2023 | 01.02.2024 | geändert | G 2023-094 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -84,6 +85,7 @@ G 2020-006
 |---|---|---|---|---|
 | 21.01.2020 | 01.02.2020 | Erlass | Erstfassung | G 2020-006 |
 | 13.12.2022 | 01.01.2023 | § 8 Abs. 1 | geändert | G 2022-082 |
+| 05.12.2023 | 01.02.2024 | § 8 Abs. 1 | geändert | G 2023-094 |
 
 [^1]: SRL Nr. 539
 [^2]: Empfehlung des Hochschulrats zur Zulassung ausländischer Studienanwärterinnen und -anwärter zum Medizinstudium in der Schweiz.
