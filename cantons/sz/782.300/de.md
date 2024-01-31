@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "782.300"
 title: "Gesetz über die Motorfahrzeugabgaben"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188167/de"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/245248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17517"
 format: "pdf-layout"
 ---
@@ -187,9 +187,9 @@ Die jährlichen Steuern für Kollektivschilder betragen für:
 
 # V. Verwendung des Ertrages
 
-###### § 17 Nettoertrag
+###### § 17[^13] Nettoertrag
 
-Der Nettoertrag aus den Steuern und Gebühren nach diesem Gesetz wird für den Bau und Unterhalt der Strassen verwendet.
+Der Nettoertrag aus den Steuern und Gebühren nach diesem Gesetz wird für den Bau und Unterhalt der Strassen sowie der Velowege des Alltagsverkehrs verwendet.
 
 # VI. Zuständigkeit und Rechtsschutz
 
@@ -207,18 +207,18 @@ Gegen Verfügungen nach diesem Gesetz kann gemäss den Bestimmungen der Verwaltu
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a) Gesetz über die Ermächtigung zur Festsetzung der Motorfahrzeugabgaben vom 28. Oktober 1958[^13];
-- b) Verordnung über die Motorfahrzeugabgaben vom 30. November 1972[^14].
+- a) Gesetz über die Ermächtigung zur Festsetzung der Motorfahrzeugabgaben vom 28. Oktober 1958[^14];
+- b) Verordnung über die Motorfahrzeugabgaben vom 30. November 1972[^15].
 
-###### § 21[^15] Referendum, Publikation, Inkrafttreten
+###### § 21[^16] Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^16] und wird mit dem Vollzug beauftragt.
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^17] und wird mit dem Vollzug beauftragt.
 
-[^1]: GS 23-13 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 17. April 2019 (GS 25-50).
+[^1]: GS 23-13 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 17. April 2019 (GS 25-50) und vom 25. Oktober 2023 (KVWG, GS 27-20b).
 [^2]: Angenommen in der Volksabstimmung vom 27. November 2011 mit 25 700 Ja gegen 17 009 Nein (Abl 2011 2503).
 [^3]: Fassung vom 17. April 2019.
 [^4]: Abs. 2 in der Fassung vom 17. April 2019.
@@ -230,7 +230,8 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 [^10]: Abs. 2 in der Fassung vom 17. April 2019.
 [^11]: Neu eingefügt am 17. April 2019.
 [^12]: SRSZ 172.200.
-[^13]: GS 14-165; SRSZ 172.100.
-[^14]: GS 18-227; SRSZ 782.310.
-[^15]: Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
-[^16]: 1. Januar 2012 (Abl 2011 2738); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 17. April 2019 am 1. Januar 2020 (Abl 2019 2020) in Kraft getreten.
+[^13]: Fassung vom 25. Oktober 2023.
+[^14]: GS 14-165; SRSZ 172.100.
+[^15]: GS 18-227; SRSZ 782.310.
+[^16]: Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^17]: 1. Januar 2012 (Abl 2011 2738); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 17. April 2019 am 1. Januar 2020 (Abl 2019 2020) und vom 25. Oktober 2023 am 1. Februar 2024 (Abl 2024 163) in Kraft getreten.
