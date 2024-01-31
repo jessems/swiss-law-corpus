@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/459"
 title: "Verordnung vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (MNKPV)"
 short: "MNKPV"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2020-459-20220601-de-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2020-459-20240201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den mehrjährigen nationalen Kontrollplan <br>für die Lebe
 
 (MNKPV)
 
-vom 27. Mai 2020 (Stand am 1. Juni 2022)
+vom 27. Mai 2020 (Stand am 1. Februar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -320,9 +320,10 @@ Anhang 1
 | 1.1 | Ganzjahresbetrieb |  |
 | 1.1.1 | Ganzjahresbetrieb mit pflanzlicher Produktion mit einer <br>offenen Ackerfläche von über 5 Hektaren oder mit über 50 Aren an Spezialkulturen (Kontrolle der pflanzlichen Produktion) | <br><br><br>8 |
 | 1.1.2 | Ganzjahresbetrieb mit tierischer Produktion mit über drei Grossvieheinheiten (Kontrolle der tierischen Produktion) | <br>4 |
-| 1.2 | Fischhaltung mit einer jährlichen Produktion von mehr als 500 kg | <br>4 |
+| 1.2 | Wassertierhaltung mit einer jährlichen Produktion von mehr als 500 kg | 4 |
 | 1.3 | Bienenhaltung mit mehr als 40 Bienenstöcken | 8 |
 | 1.4 | Sömmerungsbetrieb | 8 |
+| 1.5 | Insektenhaltung | 4 |
 
 ## Liste 2<br>Betriebe mit einem Tätigkeitsbereich, der der Primärproduktion <br>vor- oder direkt nachgelagert ist
 
@@ -337,9 +338,9 @@ Anhang 1
 | 2.7 | Besamungs- und Deckstation für andere Huftiere als Pferde | 0.5 |
 | 2.8 | Sammelstelle für lose Agrarerzeugnisse | 8 |
 | 2.9 | Milchsammelstelle | 4 |
-| 2.10 | Schlachtbetrieb, ausser Geflügelschlachtbetrieb, und Betrieb mit geringer Kapazität nach Artikel 3 Buchstabe m der Verordnung vom 16. Dezember 2016[^25] über das Schlachten und die Fleischkontrolle (VSFK) | 1 |
-| 2.11 | Geflügelschlachtbetrieb; Schlachtbetrieb, in dem Geflügel geschlachtet, zugerichtet und verpackt wird | 1 |
-| 2.12 | Betrieb, der tierische Nebenprodukte nach Artikel 5 der Verordnung vom 25. Mai 2011[^26] über tierische Nebenprodukte (VTNP)verarbeitet | 1 |
+| 2.10 | Grossbetrieb nach Artikel 3 Buchstabe l der Verordnung vom 16. Dezember 2016[^25] über das Schlachten und die Fleischkontrolle (VSFK) | 1 |
+| 2.11 | Betrieb mit geringer Kapazität nach Artikel 3 Buchstabe m VSFK | 2 |
+| 2.12 | Betrieb, der tierische Nebenprodukte nach Artikel 5 der <br>Verordnung vom 25. Mai 2011[^26] über tierische Nebenprodukte (VTNP)verarbeitet | 1 |
 | 2.13 | Verarbeitungsbetrieb im Bereich tierische Nebenprodukte nach Artikel 6 VTNP | 1 |
 | 2.14 | Sammelstelle von tierischen Nebenprodukten; Zwischenlagerung | 2 |
 | 2.15 | Detailhandelsbetrieb oder tierärztliche Privatapotheke, der <br>oder die Arzneimittel für Nutztiere führt | 5 |
@@ -354,9 +355,10 @@ Anhang 1
 | A101 | Herstellbetrieb von Milchprodukten | 2 |
 | A102 | Käsereifungsbetrieb | 2 |
 | A103 | Abpackbetrieb für Käseprodukte | 2 |
-| A104 | Schlachtbetrieb, ausser Geflügelschlachtbetrieb, und <br>Betrieb mit geringer Kapazität nach Artikel 3 Buchstabe m VSFK | vgl. Liste 2 |
-| A105 | Geflügelschlachtbetrieb; Schlachtbetrieb, in dem <br>Geflügel geschlachtet, zugerichtet und verpackt wird | vgl. Liste 2 |
-| A106 | Zerlegebetrieb | 1 |
+| A104 | Grossbetrieb nach Artikel 3 Buchstabe l VSFK | vgl. Liste 2 |
+| A105 | Betrieb mit geringer Kapazität nach Artikel 3 Buchstabe m VSFK | vgl. Liste 2 |
+| A106 | Zerlegebetrieb, dessen Zerlegekapazität der Schlachtkapazität eines Betriebs mit geringer Kapazität nach Artikel 3 Buchstabe m VSFK entspricht | 2 |
+| A106a | Übrige Zerlegebetriebe | 1 |
 | A107 | Herstellbetrieb von Hackfleisch | 1 |
 | A108 | Herstellbetrieb von Därmen, Kutteln | 2 |
 | A109 | Herstellbetrieb von Separatorenfleisch | 1 |

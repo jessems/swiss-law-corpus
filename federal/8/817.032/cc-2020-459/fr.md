@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/459"
 title: "Ordonnance du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels (OPCNP)"
 short: "OPCNP"
 lang: "fr"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2020-459-20220601-fr-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2020-459-20240201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le plan de contrôle national pluriannuel de la chaîne agroal
 
 (OPCNP)
 
-du 27 mai 2020 (Etat le 1<sup>er</sup> juin 2022)
+du 27 mai 2020 (État le 1<sup>er</sup> février 2024)
 
 Le Conseil fédéral suisse,
 
@@ -320,9 +320,10 @@ Annexe 1
 | 1.1 | Exploitation à l’année |  |
 | 1.1.1 | Exploitation à l’année, avec production végétale, comptant plus de 5 hectares de terres ouvertes ou plus de 50 ares de cultures spéciales (contrôle de la production végétale) | 8 |
 | 1.1.2 | Exploitation à l’année, avec production animale, comptant plus de trois unités de gros bétail (contrôle de la production animale) | 4 |
-| 1.2 | Élevage de poissons produisant plus de 500 kg par an | 4 |
+| 1.2 | Élevage d’animaux aquatiques produisant plus de 500 kg par an | 4 |
 | 1.3 | Élevage d’abeilles de plus de 40 ruches | 8 |
 | 1.4 | Exploitation d’estivage | 8 |
+| 1.5 | Élevage d’insectes | 4 |
 
 ## Liste 2<br>Entreprises dont le champ d’activités se situe immédiatement en amont ou immédiatement en aval de la production primaire
 
@@ -337,8 +338,8 @@ Annexe 1
 | 2.7 | Station d’insémination et de monte pour les ongulés autres que les chevaux | 0,5 |
 | 2.8 | Centre de collecte de produits agricoles en vrac | 8 |
 | 2.9 | Centre de collecte de lait | 4 |
-| 2.10 | Abattoir, sauf abattoir à volailles, et établissement de faible capacité au sens de l’art. 3, let. m, de l’ordonnance du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes (OAbCV)[^25] | 1 |
-| 2.11 | Abattoir à volailles; abattoirs où les volailles sont abattues, habillées et emballées | 1 |
+| 2.10 | Grand établissement au sens de l’art. 3, let. l, de l’ordonnance du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes (OAbCV)[^25] | 1 |
+| 2.11 | Établissement de faible capacité au sens de l’art. 3, let. m, OAbCV | 2 |
 | 2.12 | Entreprise traitant des sous-produits animaux au sens de l’art. 5 de l’ordonnance du 25 mai 2011 concernant les sous-produits animaux (OSPA)[^26] | 1 |
 | 2.13 | Entreprise de transformation traitant des sous-produits animaux au sens de l’art. 6 OSPA | 1 |
 | 2.14 | Centre de collecte de sous-produits animaux; stockage intermédiaire | 2 |
@@ -354,9 +355,10 @@ Annexe 1
 | A101 | Entreprise fabriquant des produits laitiers | 2 |
 | A102 | Entreprise d’affinage de fromages | 2 |
 | A103 | Entreprise de conditionnement de produits fromagers | 2 |
-| A104 | Abattoir, sauf abattoir à volailles, et établissement de faible capacité au sens de l’art. 3, let. m, OAbCV | voir liste 2 |
-| A105 | Abattoir à volailles; abattoir où les volailles sont abattues, habillées et emballées | voir liste 2 |
-| A106 | Établissement de découpe | 1 |
+| A104 | Grand établissement au sens de l’art. 3, let. l, OAbCV | voir liste 2 |
+| A105 | Établissement de faible capacité au sens de l’art. 3, let. m, OAbCV | voir liste 2 |
+| A106 | Établissement de découpe dont les capacités de découpe correspondent aux capacités d’abattage d’un établissement de faible capacité au sens de l’art. 3, let. m, OAbCV | 2 |
+| A106a | Autre établissement de découpe | 1 |
 | A107 | Entreprise fabriquant de la viande hachée | 1 |
 | A108 | Entreprise de boyauderie et triperie | 2 |
 | A109 | Entreprise de production de viande séparée mécaniquement | 1 |
@@ -495,7 +497,7 @@ Annexe 4
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^34]
+…[^34]
 
 [^1]: RS 455
 [^2]: RS 812.21
@@ -520,7 +522,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^21]: RS 916.408
 [^22]: Nouvelle teneur selon l’annexe 4 ch. II 4 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
 [^23]: RS 910.15
-[^24]: [RO 2017 339, 2018 4171 annexe 2 ch. 2 4209 annexe 8 ch. 5]
+[^24]: [RO 2017 339; 2018 4171 annexe 2 ch. 2, 4209 annexe 8 ch. 5]
 [^25]: RS 817.190
 [^26]: RS 916.441.22
 [^27]: RS 817.02
