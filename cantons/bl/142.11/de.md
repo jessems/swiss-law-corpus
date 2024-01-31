@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2023-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/142.11/versions/3636/show_as_json"
+version: "2024-02-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/142.11/versions/3878/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dienstordnung<br>der Finanz- und Kirchendirektion
 
 (Do FKD)
 
-Vom 10.05.2022 (Stand 01.07.2023)
+Vom 10.05.2022 (Stand 01.02.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -45,7 +45,8 @@ beschliesst:
 - j. Medienpolitik;
 - k. Beteiligungen;
 - l. \* Registerwesen;
-- m. \* Digitale Transformation.
+- m. \* Digitale Transformation;
+- n. \* Datenmanagement.
 
 ###### § 3 Gliederung
 
@@ -95,7 +96,7 @@ beschliesst:
 
 # 2 Organisation der Dienststellen
 
-## 2.1 Generalsekretariat
+## 2.1 Generalsekretariat (GS FKD) \*
 
 ###### § 8 Organisation
 
@@ -119,13 +120,13 @@ beschliesst:
 - g. \* Kompetenzzentrum für Kommunikation und Medienpolitik;
 - h. \* Digitale Transformation und Organisationsentwicklung in der Direktion.
 
-## 2.2 Fachstelle Gleichstellung für Frauen und Männer
+## 2.2 Fachstelle Gleichstellung für Frauen und Männer (GfFM) \*
 
 ###### § 10 Organisation
 
 <sup>1</sup> Die Fachstelle Gleichstellung für Frauen und Männer ist dem Generalsekretariat administrativ unterstellt.
 
-<sup>2</sup> Die Fachstelle tritt unter dem Namen «Gleichstellung für Frauen und Männer Kanton Basel-Landschaft», abgekürzt «Gleichstellung BL» oder «GfFM BL», auf.
+<sup>2</sup> Die Fachstelle tritt unter dem Namen «Gleichstellung für Frauen und Männer Kanton Basel-Landschaft», abgekürzt «Gleichstellung BL» oder «GfFM», auf. \*
 
 ###### § 11 Aufgaben
 
@@ -136,7 +137,7 @@ beschliesst:
 - c. Entwicklung von Programmen und Massnahmen zur Förderung der Gleichstellung durch Dritte;
 - d. Koordination und Monitoring.
 
-## 2.3 Finanzverwaltung
+## 2.3 Finanzverwaltung (FIV) \*
 
 ###### § 12 Organisation
 
@@ -145,10 +146,10 @@ beschliesst:
 - a. Regierungscontrolling;
 - b. Finanz- und Volkswirtschaft;
 - c. Finanzen und Tresorerie;
-- d. Stabsaufgaben;
-- e. Versicherungsmanagement.
+- d. Versicherungsmanagement;
+- e. Stabsstellen.
 
-<sup>2</sup> Die Finanzverwaltung übt die Funktionen der Koordinationsstelle Beteiligungen aus.
+<sup>2</sup> … \*
 
 ###### § 13 Aufgaben
 
@@ -157,10 +158,12 @@ beschliesst:
 - a. übergeordnete Planung und Steuerung des Staatshaushalts zur Sicherstellung des Finanzhaushaltsgleichgewichts;
 - b. Umsetzung und Weiterentwicklung des Finanzrechts;
 - c. Organisation des Rechnungswesens und fachliche Führung im Bereich Rechnungslegung;
-- d. Steuerung der Prämienverbilligungen und Übernahme von Verlustscheinen aus der obligatorischen Krankenversicherung;
-- e. fachliche Führung bzw. Koordination in den Bereichen Risikomanagement und Internes Kontrollsystem (IKS), Beteiligungsmanagement, Versicherungen sowie Gesetzgebung Motorfahrzeugsteuer.
+- d. \* Steuerung von Sozialversicherungen;
+- e. \* fachliche Führung bzw. Koordination in den Bereichen Beteiligungscontrolling, Risikomanagement und Internes Kontrollsystem (IKS), Versicherungen, Gesetzgebung Motorfahrzeugsteuer, Härtefallhilfe BL sowie Nationaler Finanzausgleich;
+- f. \* Führung der Tresorerie;
+- g. \* Betrieb und Weiterentwicklung der direktionsübergreifenden Finanzfachapplikationen.
 
-## 2.4 Steuerverwaltung
+## 2.4 Steuerverwaltung (STV) \*
 
 ###### § 14 Organisation
 
@@ -176,18 +179,18 @@ beschliesst:
 - c. Gemeinden und Einsprachen (inkl. Nach- und Strafsteuern);
 - d. Juristische Personen;
 - e. Revisorat;
-- f. Logistik und Projekte:
+- f. \* Services und Projekte:
   -  Kanzlei,
   -  Registratur,
   -  Stammdatenbewirtschaftung,
-  -  Fachbereich NEST;
+  -  Informatik;
 - g. Spezialsteuern;
 - h. Steuerbezug:
   -  Service Center,
   -  Inkasso,
   -  Buchhaltung,
   -  Verlustscheinbewirtschaftung,
-  -  Erlasswesen;
+  -  Erlasswesen (administrative Unterstellung);
 - i. Quellensteuer.
 
 <sup>2</sup> Der Geschäftsleitung sind ein Stab der Geschäftsleitung und der Rechtsdienst als Stabsstellen unterstellt.
@@ -207,23 +210,27 @@ beschliesst:
 - i. Betreuen und Unterstützen der Gemeindesteuerämter;
 - j. Ausbau und Weiterentwicklung der Dienstleistungen mit Fokus auf Digitalisierung des Angebots und der Prozesse.
 
-## 2.5 Personalamt
+## 2.5 Personalamt (PA) \*
 
 ###### § 16 Organisation
 
 <sup>1</sup> Das Personalamt ist wie folgt gegliedert:
 
-- a. Dienstleistungszentrum:
-  -  HR-Administration,
+- a. Leitung Personalamt und Personalorganisation;
+- b. Dienstleistungszentrum:
+  -  Leitung Dienstleistungszentrum,
   -  Lohn- und Sozialversicherungen,
   -  HR-Support,
   -  Zentrale Dienste;
-- b. Kompetenzzentrum:
-  -  Fachbereich Honorierung,
-  -  Fachbereich Personalrecht,
-  -  Fachbereich Personalentwicklung.
+- c. Kompetenzzentrum:
+  -  Leitung Kompetenzzentrum,
+  -  Fachbereich Personalhonorierung,
+  -  Fachbereich Personalentwicklung,
+  -  Fachbereich Personalrecht.
 
-<sup>2</sup> Der Leitung des Personalamts sind die Stabstellen Controlling sowie Kommunikation und Projekte unterstellt.
+<sup>2</sup> Der Leitung des Personalamts sind die Stabsstellen Assistenz, Personalcontrolling, Kommunikation und Projekte sowie Digitale Transformation HR unterstellt. \*
+
+<sup>3</sup> Der Leitung des Kompetenzzentrums sind die Stabsstellen Assistenz sowie Personalentwicklung Digitale Transformation unterstellt. \*
 
 ###### § 17 Aufgaben
 
@@ -236,31 +243,48 @@ beschliesst:
 - e. Beratung der kantonalen Verwaltung, der Gemeinden und der öffentlich-rechtlichen Institutionen;
 - f. Durchführung der administrativen HR-Prozesse und des Lohnlaufs.
 
+<sup>2</sup> Der Leitung des Personalamts obliegt die starke Fachführung gemäss Verordnung über die Personalorganisation des Kantons Basel-Landschaft (Personalorganisationsverordnung) vom 21. Juni 2022[^7]. \*
+
 ## 2.6 Amt für Daten und Statistik (AfDS) \*
 
 ###### § 18 Organisation
 
-<sup>1</sup> Das Amt für Daten und Statistik ist wie folgt gegliedert: \*
+<sup>1</sup> Das Amt für Daten und Statistik ist wie folgt gegliedert:
 
-- a. Stabsaufgaben;
-- b. Statistik;
-- c. Aufsicht über die Gemeindefinanzen und Finanzausgleich;
-- d. \* Fachstelle Register;
-- e. \* Fach- und Koordinationsstelle Open Government Data (OGD).
+- a. Stabsaufgaben:
+  -  Kompetenzteam Datenmanagement,
+  -  Softwareentwicklung/Data Engineering;
+- b. Fachstelle Register (Stammdaten):
+  -  Kantonales Personenregister arbo,
+  -  Kantonales Gebäude- und Wohnungsregister (kGWR);
+- c. Fach- und Koordinationsstelle Open Government Data (OGD);
+- d. Abteilung Statistik:
+  -  Data Science,
+  -  Fachbereich Demografie,
+  -  Fachbereich Raum und Umwelt,
+  -  Fachbereich Boden,
+  -  Fachbereich Wirtschaft,
+  -  Fachbereich Bau- und Wohnungswesen,
+  -  Fachbereich Soziales,
+  -  Fachbereich Gesundheit,
+  -  Fachbereich Bildung,
+  -  Fachbereich Finanzen;
+- e. Abteilung Gemeindefinanzen.
 
 ###### § 19 Aufgaben
 
-<sup>1</sup> Das Amt für Daten und Statistik hat folgende Aufgaben: \*
+<sup>1</sup> Das Amt für Daten und Statistik hat folgende Aufgaben:
 
-- a. Vollzug der kantonalen Statistikaufgaben;
-- b. Vollzug von Bundesstatistiken;
-- c. Aufsicht über die Gemeindefinanzen, insbesondere über die Budgets und die Jahresrechnungen;
-- d. Berechnung und Durchführung des Finanzausgleichs unter den Gemeinden;
-- e. Vollzug des Ausgleichsfonds;
-- f. \* Aufgaben der Fachstelle Register gemäss Anmeldungs- und Registergesetz (ARG) vom 19. Juni 2008[^7] sowie dazugehörigen Verordnungen;
-- g. \* fachliche Beratung der kantonalen Dienststellen und Behörden bei der Aufbereitung und Publikation ihrer Behördendaten als Open Government Data (OGD).
+- a. Unterstützung der öffentlichen Verwaltung, Gerichte und Besonderen Behörden beim Aufbau und der Umsetzung eines professionellen, umfassenden Datenmanagements;
+- b. Aufgaben der Fachstelle Register (Stammdaten) gemäss Anmeldungs- und Registergesetz (ARG) vom 19. Juni 2008[^8];
+- c. fachliche Beratung der kantonalen Dienststellen und Behörden bei der Aufbereitung und Publikation ihrer Behördendaten als Open Government Data (OGD);
+- d. Vollzug der kantonalen Statistikaufgaben gemäss Statistikgesetz vom 21. Februar 2008[^9];
+- e. Vollzug von Bundesstatistiken gemäss Bundesstatistikgesetz (BStatG) vom 9. Oktober 1992[^10];
+- f. Aufsicht über die Gemeindefinanzen, insbesondere über die Budgets und die Jahresrechnungen gemäss Gemeindegesetz (GemG) vom 28. Mai 1970[^11];
+- g. Berechnung und Durchführung des Finanzausgleichs unter den Gemeinden inkl. Härtebeiträge gemäss Finanzausgleichsgesetz (FAG) vom 25. Juni 2009[^12];
+- h. Überwachung und Weiterentwicklung Ergänzungsleistungen in der EL-Kommission gemäss Ergänzungsleistungsgesetz (ELG) vom 15. Februar 1973[^13].
 
-## 2.7 Kantonales Sozialamt
+## 2.7 Kantonales Sozialamt (KSA) \*
 
 ###### § 20 Organisation
 
@@ -269,7 +293,9 @@ beschliesst:
 - a. Sozialhilfe und Asyl;
 - b. Unterhaltsbeiträge und Inkasso;
 - c. Projekte;
-- d. Stabsstelle.
+- d. \* Stabsstelle;
+- e. \* Assessmentcenter;
+- f. \* Zentrum Integrationsförderung.
 
 ###### § 21 Aufgaben
 
@@ -278,22 +304,24 @@ beschliesst:
 - a. Erarbeitung der Grundsätze für die Sozialhilfepolitik;
 - b. Aufsicht über die kommunalen Sozialhilfebehörden;
 - c. \* Vollzug der kantonalen Aufgaben in den Bereichen Sozialhilfe, Mietzinsbeiträge, Bevorschussung und Vollstreckung für Unterhaltsbeiträge und Asyl- und Flüchtlingswesen.
+- d. \* Bereitstellung von präventiven, der Sozialhilfe vorgelagerten Angeboten;
+- e. \* Bearbeitung von übergreifenden Fragen im Querschnittsbereich der Armutspolitik.
 
-## 2.8 Zentrale Informatik
+## 2.8 Zentrale Informatik (ZI) \*
 
 ###### § 22 Organisation
 
 <sup>1</sup> Die Zentrale Informatik ist wie folgt gegliedert:
 
-- a. Leitung;
-- b. IT Management Services;
-- c. Digitale Transformation;
-- d. IT-Arbeitsplatz;
-- e. IT-Infrastruktur.
+- a. Geschäftsleitung;
+- b. Business Solutions;
+- c. Workplace Solutions;
+- d. Platform Services;
+- e. Management Services.
 
 ###### § 23 Aufgaben
 
-<sup>1</sup> Die Aufgaben der Zentralen Informatik sind in der Verordnung über die Informatik (Informatikverordnung) vom 24. Januar 2017[^8], in der Verordnung zum Gesetz über die elektronische Geschäftsabwicklung und Kommunikation (E-Government-Verordnung, Vo E-GovG) vom 14. Dezember 2021[^9], in der Verordnung über die Informationssicherheit (VIS) vom 11. März 2008[^10] sowie in der Verordnung zum Projekt- und Projektportfolio-Management (VPPM) vom 24. Januar 2017[^11] geregelt.
+<sup>1</sup> Die Aufgaben der Zentralen Informatik sind in der Verordnung über die Informatik (Informatikverordnung) vom 24. Januar 2017[^14], in der Verordnung zum Gesetz über die elektronische Geschäftsabwicklung und Kommunikation (E-Government-Verordnung, Vo E-GovG) vom 14. Dezember 2021[^15] sowie in der Verordnung über die Informationssicherheit (VIS) vom 11. März 2008[^16] geregelt. \*
 
 ## 2.9 Dienststelle Digitale Transformation (DiDiT) \*
 
@@ -306,16 +334,7 @@ beschliesst:
 
 ###### § 25 \* Aufgaben
 
-<sup>1</sup> Die Dienststelle Digitale Transformation hat insbesondere folgende Aufgaben:
-
-- a. Führung und Koordination der übergeordneten Prozesse und Weiterentwicklung der Organisation im Bereich der digitalen Transformation;
-- b. Strategiecontrolling;
-- c. Entwicklung und Vermittlung der Projektführungsmethodik BL;
-- d. Erarbeitung von Leistungsvereinbarungen mit Dienststellen zum Führen von digitalen Basisplattformen und Erbringen von Infrastruktur-Dienstleistungen, deren Bewirtschaftung und Überwachung;
-- e. Unterstützung der Direktionen, der Landeskanzlei und der Gerichte bei Vorhaben der digitalen Transformation;
-- f. Koordination und Sicherstellung der Vertretung in fachlichen Gremien und Konferenzen mit Themenbezug Digitalisierung sowie in Verbundprojekten;
-- g. Aufgaben in Steuerungsgremien für digitale Transformation;
-- h. Sicherstellung des direktions- und behördenübergreifenden Informations- und Erfahrungsaustauschs.
+<sup>1</sup> Die Aufgaben der Dienststelle Digitale Transformation sind in der Verordnung Digitale Transformation (VoDiT) vom 23. Januar 2024[^17] und in der Verordnung zum Projekt- und Projektportfolio-Management (VPPM) vom 24. Januar 2017[^18] geregelt.
 
 GS 2022.051
 
@@ -324,10 +343,6 @@ GS 2022.051
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 10.05.2022 | 01.06.2022 | Erlass | Erstfassung | GS 2022.051 |
-| 13.12.2022 | 01.01.2023 | § 18 Abs. 1, Bst. d. | geändert | GS 2022.102 |
-| 13.12.2022 | 01.01.2023 | § 18 Abs. 1, Bst. e. | eingefügt | GS 2022.102 |
-| 13.12.2022 | 01.01.2023 | § 19 Abs. 1, Bst. f. | geändert | GS 2022.102 |
-| 13.12.2022 | 01.01.2023 | § 19 Abs. 1, Bst. g. | eingefügt | GS 2022.102 |
 | 30.05.2023 | 01.07.2023 | § 21 Abs. 1, Bst. c. | geändert | GS 2023.038 |
 | 27.06.2023 | 01.07.2023 | § 2 Abs. 1, Bst. l. | geändert | GS 2023.049 |
 | 27.06.2023 | 01.07.2023 | § 2 Abs. 1, Bst. m. | eingefügt | GS 2023.049 |
@@ -335,13 +350,43 @@ GS 2022.051
 | 27.06.2023 | 01.07.2023 | § 8 Abs. 1, Bst. d. | eingefügt | GS 2023.049 |
 | 27.06.2023 | 01.07.2023 | § 9 Abs. 1, Bst. g. | geändert | GS 2023.049 |
 | 27.06.2023 | 01.07.2023 | § 9 Abs. 1, Bst. h. | eingefügt | GS 2023.049 |
-| 27.06.2023 | 01.07.2023 | § 16 Abs. 1, Bst. b., 3. | geändert | GS 2023.049 |
 | 27.06.2023 | 01.07.2023 | Titel 2.6 | geändert | GS 2023.049 |
-| 27.06.2023 | 01.07.2023 | § 18 Abs. 1 | geändert | GS 2023.049 |
-| 27.06.2023 | 01.07.2023 | § 19 Abs. 1 | geändert | GS 2023.049 |
 | 27.06.2023 | 01.07.2023 | Titel 2.9 | eingefügt | GS 2023.049 |
 | 27.06.2023 | 01.07.2023 | § 24 | eingefügt | GS 2023.049 |
 | 27.06.2023 | 01.07.2023 | § 25 | eingefügt | GS 2023.049 |
+| 23.01.2024 | 01.02.2024 | § 2 Abs. 1, Bst. m. | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 2 Abs. 1, Bst. n. | eingefügt | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | Titel 2.1 | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | Titel 2.2 | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 10 Abs. 2 | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | Titel 2.3 | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 12 Abs. 1 | totalrevidiert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 12 Abs. 2 | aufgehoben | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 13 Abs. 1, Bst. d. | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 13 Abs. 1, Bst. e. | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 13 Abs. 1, Bst. f. | eingefügt | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 13 Abs. 1, Bst. g. | eingefügt | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | Titel 2.4 | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 14 Abs. 1, Bst. f. | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 14 Abs. 1, Bst. f., 4. | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 14 Abs. 1, Bst. h., 5. | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | Titel 2.5 | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 16 Abs. 1 | totalrevidiert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 16 Abs. 2 | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 16 Abs. 3 | eingefügt | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 17 Abs. 2 | eingefügt | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 18 Abs. 1 | totalrevidiert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 19 Abs. 1 | totalrevidiert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | Titel 2.7 | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 20 Abs. 1, Bst. d. | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 20 Abs. 1, Bst. e. | eingefügt | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 20 Abs. 1, Bst. f. | eingefügt | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 21 Abs. 1, Bst. d. | eingefügt | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 21 Abs. 1, Bst. e. | eingefügt | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | Titel 2.8 | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 22 Abs. 1 | totalrevidiert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 23 Abs. 1 | geändert | GS 2024.006 |
+| 23.01.2024 | 01.02.2024 | § 25 Abs. 1 | totalrevidiert | GS 2024.006 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -350,22 +395,48 @@ GS 2022.051
 | Erlass | 10.05.2022 | 01.06.2022 | Erstfassung | GS 2022.051 |
 | § 2 Abs. 1, Bst. l. | 27.06.2023 | 01.07.2023 | geändert | GS 2023.049 |
 | § 2 Abs. 1, Bst. m. | 27.06.2023 | 01.07.2023 | eingefügt | GS 2023.049 |
+| § 2 Abs. 1, Bst. m. | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| § 2 Abs. 1, Bst. n. | 23.01.2024 | 01.02.2024 | eingefügt | GS 2024.006 |
+| Titel 2.1 | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
 | § 8 Abs. 1, Bst. c. | 27.06.2023 | 01.07.2023 | geändert | GS 2023.049 |
 | § 8 Abs. 1, Bst. d. | 27.06.2023 | 01.07.2023 | eingefügt | GS 2023.049 |
 | § 9 Abs. 1, Bst. g. | 27.06.2023 | 01.07.2023 | geändert | GS 2023.049 |
 | § 9 Abs. 1, Bst. h. | 27.06.2023 | 01.07.2023 | eingefügt | GS 2023.049 |
-| § 16 Abs. 1, Bst. b., 3. | 27.06.2023 | 01.07.2023 | geändert | GS 2023.049 |
+| Titel 2.2 | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| § 10 Abs. 2 | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| Titel 2.3 | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| § 12 Abs. 1 | 23.01.2024 | 01.02.2024 | totalrevidiert | GS 2024.006 |
+| § 12 Abs. 2 | 23.01.2024 | 01.02.2024 | aufgehoben | GS 2024.006 |
+| § 13 Abs. 1, Bst. d. | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| § 13 Abs. 1, Bst. e. | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| § 13 Abs. 1, Bst. f. | 23.01.2024 | 01.02.2024 | eingefügt | GS 2024.006 |
+| § 13 Abs. 1, Bst. g. | 23.01.2024 | 01.02.2024 | eingefügt | GS 2024.006 |
+| Titel 2.4 | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| § 14 Abs. 1, Bst. f. | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| § 14 Abs. 1, Bst. f., 4. | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| § 14 Abs. 1, Bst. h., 5. | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| Titel 2.5 | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| § 16 Abs. 1 | 23.01.2024 | 01.02.2024 | totalrevidiert | GS 2024.006 |
+| § 16 Abs. 2 | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| § 16 Abs. 3 | 23.01.2024 | 01.02.2024 | eingefügt | GS 2024.006 |
+| § 17 Abs. 2 | 23.01.2024 | 01.02.2024 | eingefügt | GS 2024.006 |
 | Titel 2.6 | 27.06.2023 | 01.07.2023 | geändert | GS 2023.049 |
-| § 18 Abs. 1 | 27.06.2023 | 01.07.2023 | geändert | GS 2023.049 |
-| § 18 Abs. 1, Bst. d. | 13.12.2022 | 01.01.2023 | geändert | GS 2022.102 |
-| § 18 Abs. 1, Bst. e. | 13.12.2022 | 01.01.2023 | eingefügt | GS 2022.102 |
-| § 19 Abs. 1 | 27.06.2023 | 01.07.2023 | geändert | GS 2023.049 |
-| § 19 Abs. 1, Bst. f. | 13.12.2022 | 01.01.2023 | geändert | GS 2022.102 |
-| § 19 Abs. 1, Bst. g. | 13.12.2022 | 01.01.2023 | eingefügt | GS 2022.102 |
+| § 18 Abs. 1 | 23.01.2024 | 01.02.2024 | totalrevidiert | GS 2024.006 |
+| § 19 Abs. 1 | 23.01.2024 | 01.02.2024 | totalrevidiert | GS 2024.006 |
+| Titel 2.7 | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| § 20 Abs. 1, Bst. d. | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| § 20 Abs. 1, Bst. e. | 23.01.2024 | 01.02.2024 | eingefügt | GS 2024.006 |
+| § 20 Abs. 1, Bst. f. | 23.01.2024 | 01.02.2024 | eingefügt | GS 2024.006 |
 | § 21 Abs. 1, Bst. c. | 30.05.2023 | 01.07.2023 | geändert | GS 2023.038 |
+| § 21 Abs. 1, Bst. d. | 23.01.2024 | 01.02.2024 | eingefügt | GS 2024.006 |
+| § 21 Abs. 1, Bst. e. | 23.01.2024 | 01.02.2024 | eingefügt | GS 2024.006 |
+| Titel 2.8 | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| § 22 Abs. 1 | 23.01.2024 | 01.02.2024 | totalrevidiert | GS 2024.006 |
+| § 23 Abs. 1 | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
 | Titel 2.9 | 27.06.2023 | 01.07.2023 | eingefügt | GS 2023.049 |
 | § 24 | 27.06.2023 | 01.07.2023 | eingefügt | GS 2023.049 |
 | § 25 | 27.06.2023 | 01.07.2023 | eingefügt | GS 2023.049 |
+| § 25 Abs. 1 | 23.01.2024 | 01.02.2024 | totalrevidiert | GS 2024.006 |
 
 [^1]: SGS 100
 [^2]: SGS 140
@@ -373,8 +444,15 @@ GS 2022.051
 [^4]: SGS 310
 [^5]: SGS 142.111
 [^6]: SGS 150.11
-[^7]: SGS 111
-[^8]: SGS 140.51
-[^9]: SGS 164.11
-[^10]: SGS 162.51
-[^11]: SGS 140.15
+[^7]: SGS 150.12
+[^8]: SGS 111
+[^9]: SGS 107
+[^10]: SR 431.01
+[^11]: SGS 180
+[^12]: SGS 185
+[^13]: SGS 833
+[^14]: SGS 140.51
+[^15]: SGS 164.11
+[^16]: SGS 162.51
+[^17]: SGS140.50
+[^18]: SGS140.15
