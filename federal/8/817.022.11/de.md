@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/153"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen (TBDV)"
 short: "TBDV"
 lang: "de"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2017-153-20210801-de-xml-3.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2017-153-20240201-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über Trinkwasser sowie Wasser in öffentlich <br>zugängl
 
 (TBDV)
 
-vom 16. Dezember 2016 (Stand am 1. August 2021)
+vom 16. Dezember 2016 (Stand am 1. Februar 2024)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -47,10 +47,10 @@ In diesem Abschnitt bedeuten:
 - a. *Trinkwasser:* Wasser im Naturzustand oder nach der Aufbereitung, das zum Trinken, zum Kochen, zur Zubereitung von Lebensmitteln oder zur Reinigung von Bedarfsgegenständen nach Artikel 5 Buchstabe a des Lebensmittelgesetzes vom 20. Juni 2014[^2] vorgesehen, bereitgestellt oder verwendet wird;
 - b. *Warmwasser:* Trinkwasser, dessen Temperatur durch Wärmezufuhr erhöht worden ist;
 - c. *Wasserversorger**:* Anbieterin oder Anbieter, die oder der Zwischen- oder Endabnehmerinnen und ‑abnehmer mit Trinkwasser versorgt;
-- d. *Wasserversorgungsanlage:* Anlage zum Fassen, Aufbereiten, Speichern und Verteilen von Trinkwasser;
+- d.[^3] *Wasserversorgungsanlage:* Anlage zum Fassen, Aufbereiten, Speichern und Verteilen von Trinkwasser sowie Hausinstallationen;
 - e. *Fassung:* bauliche Einrichtung, mit der ein Wasservorkommen zur Trinkwassernutzung erschlossen wird;
 - f. *Verteilnetz:*Leitungen bis zur Schnittstelle mit den Hausinstallationen, bestehend aus Transport-, Zubringer-, Haupt- und Versorgungsleitungen zum Transportieren und Verteilen von Trinkwasser;
-- g. *Hausinstallation:* Leitungen bis zur Schnittstelle mit dem Verteilnetz, bestehend aus hausinternen Trinkwasserleitungen mit den dazugehörenden Armaturen und den Hauszuleitungen.
+- g.[^4] *Hausinstallation**:* Leitungen bis zur Schnittstelle mit dem Verteilnetz, bestehend aus den hausinternen Trinkwasserleitungen mit den dazugehörenden Armaturen und Anlagen zum Aufbereiten und zum Speichern von Trinkwasser sowie den Hauszuleitungen.
 
 ###### Art. 3 Anforderungen an Trinkwasser
 
@@ -58,23 +58,31 @@ In diesem Abschnitt bedeuten:
 
 <sup>2</sup> Trinkwasser muss die Mindestanforderungen nach den Anhängen 1–3 erfüllen.
 
-<sup>3</sup> Die Betreiberin oder der Betreiber einer Trinkwasserversorgungsanlage führt zudem unter Berücksichtigung der Anforderungen des Gewässerschutzgesetzes vom 24. Januar 1991[^3] im Rahmen der gesamtbetrieblichen Gefahrenanalyse periodisch eine Analyse der Gefahren für Wasserressourcen durch.
+<sup>3</sup> Die Betreiberin oder der Betreiber einer Wasserversorgungsanlage führt zudem unter Berücksichtigung der Anforderungen des Gewässerschutzgesetzes vom 24. Januar 1991[^5] im Rahmen der gesamtbetrieblichen Gefahrenanalyse periodisch eine Analyse der Gefahren für Wasserressourcen durch. Von dieser Bestimmung ausgenommen sind Inhaberinnen und Inhaber sowie Betreiberinnen und Betreiber von Hausinstallationen.[^6]
 
-###### Art. 4 Anforderungen an Wasserversorgungsanlagen
+###### Art. 4[^7] Anforderungen an Wasserversorgungsanlagen
 
 <sup>1</sup> Wer eine Wasserversorgungsanlage bauen oder baulich verändern will, muss dies der kantonalen Vollzugsbehörde vorgängig melden. Von dieser Bestimmung ausgenommen sind Inhaberinnen und Inhaber sowie Betreiberinnen und Betreiber von Hausinstallationen.
 
 <sup>2</sup> Beim Bau oder Umbau sowie beim Betrieb der Wasserversorgungsanlage müssen die anerkannten Regeln der Technik eingehalten werden.
 
-<sup>3</sup> Die Betreiberin oder der Betreiber ist verpflichtet, die Anlage durch entsprechend ausgebildete Personen regelmässig überwachen und warten zu lassen.
+<sup>3</sup> Die Betreiberin oder der Betreiber ist verpflichtet, die Wasserversorgungsanlage durch entsprechend ausgebildete Personen regelmässig überwachen und warten zu lassen.
 
-<sup>4</sup> Für die Aufbereitung von Trinkwasser und den Schutz von Trinkwasseranlagen dürfen ausschliesslich Stoffe und Verfahren nach Anhang 4 verwendet werden.[^4]
+<sup>4</sup>
 
-<sup>5</sup> Für den Bau oder Umbau sowie beim Betrieb der Trinkwasserversorgungsanlage sind Trinkwasserkontaktmaterialien zu verwenden, deren Eignung zum Fassen, Aufbereiten, Transportieren und Speichern von Trinkwasser nach anerkannten Prüf- und Bewertungsverfahren ermittelt wurde.[^5]
+Für die Aufbereitung von Trinkwasser und den Schutz von Wasserversorgungsanlagen gilt:
 
-###### Art. 5 Information der Zwischen- oder Endabnehmerinnen und -abnehmer
+- a. Es dürfen ausschliesslich Verfahren und Stoffe nach Anhang 4 verwendet werden.
+- b. Bei den Verfahren sind die anerkannten Regeln der Technik einzuhalten. Die Stoffe müssen hinsichtlich der Reinheit für den Einsatz im Trinkwasserbereich geeignet sein.
+- c. Zur Desinfektion verwendete Biozidprodukte müssen gemäss der Biozidprodukteverordnung vom 18. Mai 2005[^8] für die Desinfektion von Trinkwasser oder von Wasserversorgungsanlagen zugelassen sein.
 
-Wer über eine Wasserversorgungsanlage Trinkwasser abgibt, hat die Zwischen- oder Endabnehmerinnen und -abnehmer mindestens einmal jährlich umfassend über die Qualität des Trinkwassers zu informieren.
+<sup>4bis</sup> Für die Desinfektion von Wasserversorgungsanlagen gilt Absatz 4 Buchstaben b und c.
+
+<sup>5</sup> Für den Bau oder Umbau sowie beim Betrieb der Wasserversorgungsanlage sind Trinkwasserkontaktmaterialien zu verwenden, deren Eignung zum Fassen, Aufbereiten, Transportieren und Speichern von Trinkwasser nach anerkannten Prüf- und Bewertungsverfahren ermittelt wurde.
+
+###### Art. 5[^9] Information der Zwischen- oder Endabnehmerinnen und -abnehmer
+
+Wer über eine Wasserversorgungsanlage Trinkwasser abgibt, hat die Zwischen- oder Endabnehmerinnen und -abnehmer mindestens einmal jährlich umfassend über die Qualität des Trinkwassers zu informieren. Von dieser Bestimmung ausgenommen sind Inhaberinnen und Inhaber sowie Betreiberinnen und Betreiber von Hausinstallationen.
 
 ###### Art. 6 Einschränkung bei der Kennzeichnung von abgefülltem Trinkwasser
 
@@ -87,12 +95,12 @@ Wer Trinkwasser an Konsumentinnen oder Konsumenten abgibt, darf auf dem Behältn
 In diesem Abschnitt bedeuten:
 
 - a. *Wasser:* Wasser in öffentlich zugänglichen Schwimmbädern, einschliesslich Sprudelbädern, Thermalbädern, Mineralbädern, Solebädern, Wellnessbädern, Therapiebädern, Kinderplanschbecken oder ähnlichen Einrichtungen, Wasser in öffentlich zugänglichen Wasserbecken mit biologischer Aufbereitung des Badewassers sowie Duschwasser in öffentlich zugänglichen Anlagen;
-- b. *Bad:*Badanlage, einschliesslich Thermalbad, Mineralbad, Dampfbad und Badanlage mit biologischer Wasseraufbereitung;
+- b. *Bad:*Badeanlage, einschliesslich Thermalbad, Mineralbad, Dampfbad und Badeanlage mit biologischer Wasseraufbereitung;
 - c. *Thermalbad:* Bad mit Wasser aus einem Grundwasservorkommen, dessen Temperatur bei Austritt über 20 °C liegt und das aus einer Quelle oder einer Tiefbohrung stammt;
 - d. *Mineralbad:* Bad mit Einrichtungen, die Wasser aus einem natürlicherweise stark mineralisierten Grundwasservorkommen nutzen, das aus einer Quelle oder einer Tiefbohrung stammt;
 - e. *Dampfbad:* Warmluftraum mit hoher Luftfeuchtigkeit, dessen Temperatur im Allgemeinen zwischen 40°C und 50°C liegt;
-- f. *Badanlage:* Bad mit künstlichem Becken, dessen Wasser gefiltert, desinfiziert, erneuert und rezykliert wird, sowie sämtliche Wasseraufbereitungsanlagen, die für den Betrieb erforderlich sind;
-- g. *Badanlage mit biologischer Wasseraufbereitung:* Bad mit natürlichem oder künstlichem Becken, dessen Wasser durch die vorhandene Mikroflora, rezykliert und erneuert, nicht aber desinfiziert wird, sowie sämtliche Wasseraufbereitungsanlagen, die für den Betrieb erforderlich sind;
+- f. *Badeanlage:* Bad mit künstlichem Becken, dessen Wasser gefiltert, desinfiziert, erneuert und rezykliert wird, sowie sämtliche Wasseraufbereitungsanlagen, die für den Betrieb erforderlich sind;
+- g.[^10] *Badeanlage mit biologischer Wasseraufbereitung:* Badeanlagen mit künstlichem Becken, dessen Wasser mit mechanischen und biologischen Verfahren aufbereitet und rezykliert wird, jedoch ohne Zugabe von Konservierungs- oder Desinfektionsmitteln und ohne kontinuierlichen Wasseraustausch, sowie die Wasseraufbereitungsanlagen, die für den Betrieb erforderlich sind;
 - h. *Öffentlich zugängliche Anlage oder öffentlich zugängliches Bad*: Anlage <br> oder Bad, die oder das für die Allgemeinheit oder einer berechtigten Personenkreis geöffnet und nicht zur Nutzung in einem familiären Rahmen bestimmt ist;
 - i. *Wassera**ufbereitungsanlage:* Anlage zur Aufbereitung von Wasser in öffentlich zugänglichen Bädern, einschliesslich der dazu benötigten Räume, Apparaturen, Verfahren und Substanzen, chemischen Zubereitungen und Biozidprodukte zur Sicherstellung einer zweckmässigen und anforderungsgerechten Wasserqualität. Bei Wasserbecken mit biologischer Aufbereitung des Badewassers gelten auch die verwendeten Organismen als Teil der Aufbereitung.
 
@@ -100,13 +108,15 @@ In diesem Abschnitt bedeuten:
 
 Wer ein öffentlich zugängliches Bad bauen oder baulich verändern will, muss dies der kantonalen Vollzugsbehörde vorgängig melden
 
-###### Art. 9 Mikrobiologische Anforderungen
+###### Art. 9 Mikrobiologische und organoleptische Anforderungen[^11]
 
-Für den Kontakt mit dem menschlichen Körper bestimmtes Wasser hat den mikrobiologischen Anforderungen nach Anhang 5 zu genügen.
+<sup>1</sup> Für den Kontakt mit dem menschlichen Körper bestimmtes Wasser hat den mikrobiologischen Anforderungen nach Anhang 5 zu genügen.
+
+<sup>2</sup> Wasser in öffentlich zugänglichen Duschanlagen hat den in Artikel 3 Absatz 1 festgelegten organoleptischen Anforderungen an Trinkwasser zu genügen.[^12]
 
 ###### Art. 10 Zulässige Desinfektionsmittel
 
-<sup>1</sup> …[^6]
+<sup>1</sup> Zur Desinfektion von Badewasser dürfen ausschliesslich Wirkstoffe und Verfahren nach Anhang 5*a* verwendet werden. Es dürfen ausschliesslich nach der Biozidprodukteverordnung vom 18. Mai 2005[^13] zugelassene Biozidprodukte verwendet werden.[^14]
 
 <sup>2</sup> Für Wasser in Duschanlagen gelten die Anforderungen an Desinfektionsmittel für Trinkwasser nach Artikel 4 Absatz 4.
 
@@ -124,9 +134,9 @@ Wasseraufbereitungs- und Duschanlagen müssen nach den anerkannten Regeln der Te
 
 ###### Art. 14 Anforderungen an das Personal in öffentlich zugänglichen Bädern
 
-<sup>1</sup> In jedem öffentlich zugänglichen Bad muss mindestens eine Person verfügbar sein, die über eine Fachbewilligung nach der Verordnung des EDI vom 28. Juni 2005[^7] über die Fachbewilligung für die Desinfektion des Badewassers in Gemeinschaftsbädern verfügt; ausgenommen sind Badanlagen mit biologischer Wasseraufbereitung.
+<sup>1</sup> In jedem öffentlich zugänglichen Bad muss mindestens eine Person verfügbar sein, die über eine Fachbewilligung nach der Verordnung des EDI vom 28. Juni 2005[^15] über die Fachbewilligung für die Desinfektion des Badewassers in Gemeinschaftsbädern verfügt; ausgenommen sind Badeanlagen mit biologischer Wasseraufbereitung.
 
-<sup>2</sup> und <sup>3</sup> …[^8]
+<sup>2</sup> und <sup>3</sup> …[^16]
 
 # 4. Abschnitt: Nachführen der Anhänge
 
@@ -154,27 +164,25 @@ Anhang 1
 
 # Mikrobiologische Anforderungen an Trinkwasser
 
-| Ziffer | Produkt | Parameter | Höchstwerte<br>KBE<sup>[^9]</sup> | Analytische Referenzmethode | Bemerkungen |
+| Ziffer | Produkt | Parameter | Höchstwerte<br>KBE* | Analytische <br>Referenzmethode** | Bemerkungen |
 |---|---|---|---|---|---|
 | 1 | Trinkwasser |  |  |  |  |
-| 1.1 | an der Fassung, unbehandelt | Aerobe, mesophile Keime | 100/ml | EN/ISO 6222 | Bebrütungstemperatur: 30 °C Bebrütungszeit: 72 Stunden |
-|  |  | *Escherichia coli* | nn[^10]/100 ml | EN/ISO 9308-1 |  |
-|  |  | Enterokokken | nn/100 ml | EN/ISO 7899-2 |  |
-| 1.2 | nach der Behandlung | Aerobe, mesophile Keime | 20/ml | EN/ISO 6222 | Bebrütungstemperatur: 30 °C Bebrütungszeit: 72 Stunden gilt unmittelbar nach der Aufbereitung oder Behandlung des Wassers |
-|  |  | *Escherichia coli* | nn/100 ml | EN/ISO 9308-1 |  |
-|  |  | Enterokokken | nn/100 ml | EN/ISO 7899-2 |  |
-| 1.3 | im Verteilnetz, behandelt oder unbehandelt | Aerobe, mesophile Keime | 300/ml | EN/ISO 6222 | Bebrütungstemperatur: 30 °C Bebrütungszeit: 72 Stunden |
-|  |  | *Escherichia coli* | nn/100 ml | EN/ISO 9308-1 |  |
-|  |  | Enterokokken | nn/100 ml | EN/ISO 7899-2 |  |
-| 1.4 | im Verteilnetz und in der Hausinstallation | Escherichia coli Enterokokken | nn/100 ml nn/100 ml | EN/ISO 9308-1 EN/ISO 7899-2 |  |
-| 2 | Trinkwasser (behandelt oder unbehandelt), abgefüllt in Behältnisse oder ab Wasserspendern (Gallonen oder im Verteilnetz) |  |  |  |  |
-|  |  | Escherichia coli | nn/100 ml | EN/ISO 9308-1 |  |
-|  |  | Enterokokken | nn/100 ml | EN/ISO 7899-2 |  |
-|  |  | Pseudomonas aeruginosa | nn/100 ml | EN/ISO 16266 |  |
+| 1.1 | an der Fassung, nicht aufbereitet | Aerobe, mesophile Keime Escherichia coli Enterokokken | 100/ml nn[^17]/100 ml nn/100 ml | EN ISO 6222 EN ISO 9308-1 EN ISO 7899-2 | Bebrütungstemperatur: 30 °C Bebrütungszeit: 72 Stunden |
+| 1.2 | nach der Aufbereitung | Escherichia coli Enterokokken | nn/100 ml nn/100 ml | EN ISO 9308-1 EN ISO 7899-2 |  |
+| 1.3 | im Verteilnetz, aufbereitet oder nicht aufbereitet | Aerobe, mesophile Keime Escherichia coli Enterokokken | 300/ml nn/100 ml nn/100 ml | EN ISO 6222 EN ISO 9308-1 EN ISO 7899-2 | Bebrütungstemperatur: 30 °C Bebrütungszeit: 72 Stunden |
+| 1.4 | in der Hausinstallation | Escherichia coli Enterokokken | nn/100 ml nn/100 ml | EN ISO 9308-1 EN ISO 7899-2 |  |
+| 2 | Trinkwasser, das in Behältnisse abgefüllt als Lebensmittel an Konsumentinnen und Konsumenten abgegeben wird, oder Trinkwasser ab Wasserspendern (Gallonensysteme oder an der Hausinstallation) |  |  |  |  |
+|  |  | Escherichia coli | nn/100 ml | EN ISO 9308-1 |  |
+|  |  | Enterokokken | nn/100 ml | EN ISO 7899-2 |  |
+|  |  | Pseudomonas aeruginosa | nn/100 ml | EN ISO 16266 |  |
 | 3 | Eis als Zusatz zu Speisen oder Getränken |  |  |  |  |
-|  |  | *Escherichia coli* | nn/100 ml | EN/ISO 9308-1 |  |
-|  |  | Enterokokken | nn/100 ml | EN/ISO 7899-2 |  |
-|  |  | Pseudomonas aeruginosa | nn/100 ml | EN/ISO 16266 |  |
+|  |  | *Escherichia coli* | nn/100 ml | EN ISO 9308-1 |  |
+|  |  | Enterokokken | nn/100 ml | EN ISO 7899-2 |  |
+|  |  | *Pseudomonas aeruginosa* | nn/100 ml | EN ISO 16266 |  |
+
+* KBE: kolonienbildende Einheiten
+
+** Analytische Referenzmethoden: Andere Untersuchungsmethoden sind zulässig, wenn sie anhand der Referenzmethode nach international anerkannten Protokollen validiert sind und zu gleichen Beurteilungen führen wie die Referenzmethoden.
 
 Anhang 2
 
@@ -192,7 +200,8 @@ Anhang 2
 | Arsen | 10 | µg/l |  |
 | Benzen (Benzol) | 1 | µg/l | Siehe ebenfalls BTEX. |
 | Benzo[a]pyren | 0,01 | µg/l |  |
-| Blei | 10 | µg/l | Proben ab Hausinstallationen sind nach einem Vorlauf von 500 ml zu entnehmen. |
+| Bisphenol A | 2,5 | µg/l |  |
+| Blei | 10 | µg/l | Bei Untersuchungen ab Hausinstallationen werden Proben von einem Liter ohne Vorlauf entnommen. |
 | Bor | 1 | mg/l |  |
 | Bromat | 10 | µg/l | Aus Trinkwasseraufbereitung stammend, ohne Beeinträchtigung der Desinfektion. |
 | BTEX | 3 | µg/l | Summe von Benzen, Methylbenzen, Ethylbenzen und Dimethylbenzen. |
@@ -207,20 +216,20 @@ Anhang 2
 | Chrom(VI) | 20 | µg/l |  |
 | Cyanid | 50 | µg/l | Gesamtes Cyanid, alle Formen, berechnet als Cyanid. |
 | Dichlorethan, 1,2- | 3 | µg/l | Siehe auch «Halogenkohlenwasserstoffe, flüchtige». |
-| Dichlormethan | 20 | µg/l | Siehe auch «Halogenkohlenwasserstoffe, flüchtige». |
+| Dichlormethan | 20 | µg/l |  |
 | Dioxan, 1,4- | 6 | µg/l |  |
 | Eisen | 0,2 | mg/l | Total |
 | Ethylendiamintetraacetat (EDTA) | 0,2 | mg/l |  |
 | ETBE + MTBE | 5 | µg/l | Summe von 2-Methoxy-2-methylpropan und 2-Ethoxy-2-methylpropan. Gilt im Verteilnetz (ausgenommen Hausinstallationen). |
 | Fluorid | 1,5 | mg/l |  |
-| Halogenkohlenwasserstoffe, flüchtige: Summe aller halogenierten Substanzen mit einem Grundgerüst von 1–3 C-Atomen und keinen weiteren funktionellen Gruppen | 10 | µg/l | Aus Umweltkontamination stammend, ohne Trihalomethane THM. |
+| Halogenkohlenwasserstoffe, flüchtige: Summe aller halogenierten Substanzen mit einem Grundgerüst von 1–3 C-Atomen und keinen weiteren funktionellen Gruppen | 10 | µg/l | Aus Umweltkontamination stammend, ohne Dichlormethan und Trihalomethane. |
 | Kohlenwasserstoffe, polycyclische, aromatische | 0,1 | µg/l | Summe von Benzo[b]fluoranthen, Benzo[k]fluoranthen, Benzo[ghi]perylen, Indeno[1,2,3-cd]pyren. |
 | Kohlenwasserstoff-Index C<sub>10</sub>–C<sub>40</sub> | 20 | µg/l | Bestimmung mit einer Methode analog zur Methode ISO 9377-2, jedoch mit tieferer Bestimmungsgrenze. |
-| Kupfer | 1 | mg/l | Proben ab Hausinstallationen sind nach einem Vorlauf von 500 ml zu entnehmen. |
+| Kupfer | 1 | mg/l | Bei Untersuchungen ab Hausinstallationen werden Proben von einem Liter ohne Vorlauf entnommen. |
 | Quecksilber | 1 | µg/l |  |
 | Mangan | 50 | µg/l |  |
 | Natrium | 200 | mg/l |  |
-| Nickel | 20 | µg/l | Proben ab Hausinstallationen sind nach einem Vorlauf von 500 ml zu entnehmen. |
+| Nickel | 20 | µg/l | Bei Untersuchungen ab Hausinstallationen werden Proben von einem Liter ohne Vorlauf entnommen. |
 | Nitrilotriessigsäure (NTA) | 0,2 | mg/l |  |
 | Nitrat | 40 | mg/l |  |
 | Nitrit | 0,1 | mg/l |  |
@@ -231,14 +240,12 @@ Anhang 2
 | Perfluoroctansulfonat (PFOS) | 0,3 | µg/l |  |
 | Perfluorhexansulfonat (PFHxS) | 0,3 | µg/l |  |
 | Perfluoroctansäure (PFOA) | 0,5 | µg/l |  |
-| Pestizide | 0,1 | µg/l | Als «Pestizide» gelten die in Artikel 2 Absatz 1 Buchstabe a der Verordnung des EDI vom 16. Dezember 2016[^11] über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlicher und tierischer Herkunft (VPRH) definierten Wirkstoffe sowie die für das Trinkwasser relevanten Metaboliten. Der Höchstwert gilt für jedes einzelne Pestizid. Für Aldrin, Dieldrin, Heptachlor und Heptachlorepoxid gilt ein Höchstwert von 0,030 µg/l. |
+| Pestizide | 0,1 | µg/l | Als «Pestizide» gelten die in Artikel 2 Absatz 1 Buchstabe a der Verordnung des EDI vom 16. Dezember 2016[^18] über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlicher und tierischer Herkunft (VPRH) definierten Wirkstoffe sowie die für das Trinkwasser relevanten Metaboliten. Der Höchstwert gilt für jedes einzelne Pestizid. Für Aldrin, Dieldrin, Heptachlor und Heptachlorepoxid gilt ein Höchstwert von 0,030 µg/l. |
 | Pestizide (Total) | 0,5 | µg/l | Als «Pestizide» gelten die in Artikel 2 Absatz 1 Buchstabe a VPRH definierten Wirkstoffe sowie die für das Trinkwasser relevanten Metaboliten. Der Begriff «Pestizide (Total)» bezeichnet die Gesamtheit aller im Rahmen des Kontrollverfahrens ermittelten und quantifizierten Pestizide. |
 | Phosphat | 1 | mg/l | Nur in warmem Trinkwasser; berechnet als Phosphor. |
 | Selen | 10 | µg/l |  |
 | Silber | 0,1 | mg/l |  |
-| Silikat | 5 | mg/l | Berechnet als Silizium. |
-| Silikat | 10 | mg/l | Zugesetzt, während höchstens 3 Monaten zur Schutzschichtbildung; berechnet als Silizium. |
-| Stoffe gemäss Anhang 2 der Bedarfsgegenständeverordnung des EDI vom 16. Dezember 2016[^12] | LMS/20 | mg/l | Die Migrationsgrenzwerte (SMLs) dieser Stoffe dürfen die Werte in Anhang 2 der Bedarfsgegenständeverordnung des EDI geteilt durch 20 <br>(SML<sub>Wasser</sub>=SML<sub>Lebensmittel</sub>/20) nicht übersteigen, jedoch keinesfalls den Wert von 0.5 mg/l ausgedrückt als gesamter organischer Kohlenstoff (s. Anhang 3, Gesamter organischer Kohlenstoff). Dieser Wert (0.5 mg/l) kommt auch bei Stoffen zur Anwendung, für die in Anhang 2 der Bedarfsgegenständeverordnung keine spezifischen Migrationsgrenzwerte vorgesehen sind. |
+| Stoffe gemäss den Anhängen 2, 9 und 13 der Bedarfsgegenständeverordnung vom 16. Dezember 2016[^19] | SML/20 | mg/l | Die Konzentrationen von Stoffen für die Herstellung von Bedarfsgegenständen aus Kunststoff und Silikon sowie von Stoffen aus Lacken und Beschichtungen dürfen die spezifischen Migrationsgrenzwerte (SML) in den Anhängen 2, 9 und 13 der Bedarfsgegenständeverordnung geteilt durch 20 (SML<sub>Wasser</sub>=SML/20) nicht übersteigen, jedoch keinesfalls den Wert von 0,5 mg/l ausgedrückt als gesamter organischer Kohlenstoff (s. Anhang 3, gesamter organischer Kohlenstoff). Dieser Wert (0,5 mg/l) kommt auch bei Stoffen zur Anwendung, für die in den Anhängen 2, 9 und 13 der Bedarfsgegenständeverordnung keine spezifischen Migrationsgrenzwerte vorgesehen sind. |
 | Tetra- und Trichlorethylen | 10 | µg/l | Total Konzentrationen der spezifizierten Parameter. |
 | Tetrachlormethan | 2 | µg/l |  |
 | Trihalomethane (Total) THM | 50 | µg/l | Total von Chloroform, Bromoform, Dibromchlormethan und Bromdichlormethan. Eine Untersuchung des Trinkwassers im Verteilnetz ist nicht erforderlich, wenn die THM-Konzentration nach abgeschlossener Aufbereitung maximal 10 µg/l beträgt. |
@@ -259,32 +266,32 @@ Anhang 3
 | 2 Radioaktivität |  |  | Die Überwachung von Radon, Tritium oder der Gesamtdosis (RD) ist nicht notwendig, wenn mittels eines anderen repräsentativen Überwachungsprogramms oder anderer verlässlicher Untersuchungen gezeigt werden kann, dass die Werte von Radon, Tritium oder die RD nicht überschritten werden. |
 | Radon | ≤ 100 | Bq/l |  |
 | Tritium | ≤ 100 | Bq/l | Erhöhte Tritiumwerte können auf das Vorhandensein anderer künstlicher Radionuklide hindeuten. Liegt die Tritiumkonzentration über dem für sie festgelegten Parameterwert, so ist eine Analyse im Hinblick auf das Vorhandensein anderer künstlicher Radionuklide erforderlich. |
-| Richtwert Gesamtdosis (RD) nach Art. 1*a* der Kontaminantenverordnung vom 16. Dez. 2016[^13] | ≤ 0,1 | mSv/Jahr | Effektive Folgedosis (für die Aufnahme während eines Jahres) durch alle im Trinkwasser nachgewiesenen künstlichen und natürlichen Radionuklide unter Ausschluss von Tritium, Kalium-40, Radon und kurzlebigen Zerfallsprodukten von Radon. |
+| Richtwert Gesamtdosis (RD) nach Art. 1*a* der Kontaminantenverordnung vom 16. Dez. 2016[^20] | ≤ 0,1 | mSv/Jahr | Effektive Folgedosis (für die Aufnahme während eines Jahres) durch alle im Trinkwasser nachgewiesenen künstlichen und natürlichen Radionuklide unter Ausschluss von Tritium, Kalium-40, Radon und kurzlebigen Zerfallsprodukten von Radon. |
 
 Anhang 4
 
 (Art. 4 Abs. 4)
 
-# Liste der anerkannten Verfahren und Mittel zur Aufbereitung von Trinkwasser und zum Schutz von Trinkwasseranlagen
+# Liste der anerkannten Verfahren und Stoffe zur Aufbereitung von Trinkwasser und zum Schutz von Wasserversorgungsanlagen
 
-## 1 Liste der Verfahren zur Aufbereitung von Trinkwasser
+## 1 Liste der Verfahren zur Aufbereitung von Trinkwasser bezüglich physikalisch-chemischer Eigenschaften
 
 | Verfahren | Umschreibung und Zweck | Anwendung/Beispiele und Bemerkungen |
 |---|---|---|
-| Filtration | Teilweise oder vollständige Abtrennung von ungelösten Partikeln aller Art durch mechanische und elektro-physikalische Siebwirkung; bei der Membran-filtration können auch ungelöste Stoffe entfernt werden. | Filtration über körnige Materialien: Schnellfiltration (Einschicht-, Zweischicht- oder Mehrschichtfilter), Langsamsandfiltration; Bodenpassage; in Kombination mit Flockung: Flockungsfiltration; Anschwemmfiltration; Membranfiltration: Mikrofiltration, Ultrafiltration, Nanofiltration, Umkehrosmose; Aktivkohlefiltration; |
+| Filtration | Teilweise Abtrennung von ungelösten Partikeln aller Art durch mechanische und elektro-physikalische Siebwirkung; bei der Membranfiltration können auch gelöste Stoffe entfernt <br>werden | Filtration über körnige Materialien: Schnellfiltration (Einschicht‑, Zweischicht- oder Mehrschichtfilter), Langsamsandfiltration; Bodenpassage; in Kombination mit Flockung: Flockungsfiltration; Anschwemmfiltration; Membranfiltration: Mikrofiltration, Ultrafiltration, Nanofiltration, Umkehrosmose; Aktivkohlefiltration; |
 |  | Entsäuerung durch Filtration über alkalische Filtermedien |  |
 |  | Abbau von Stoffen durch Mikroorganismen | Verwendung des Filters als Träger von biologischen Gemeinschaften |
 | Flockung und Fällung | Entladung von Partikeln, so dass sie zu filtrierbaren oder sedimentierbaren Flocken koagulieren, bzw. Massnahmen, die echt und kolloidal gelöste Bestandteile in eine unlösliche sedimentierbare oder filtrierbare Form überführen. | Sedimentationsflockung; Flockungsfiltration; Entcarbonisierung; Enteisenung, Entmanganung; Arsenentfernung |
 | Sedimentation | Entfernung von Partikeln unter Einwirkung der Gravitationskraft | Sedimentation; Sedimentationsflockung |
 | Gasaustausch/Belüftung | Entfernung unerwünschter Gase und/oder Eintrag von Sauerstoff | Entsäuerung; Enteisenung; Entmanganung; Strippen zur Entfernung flüchtiger organischer Verbindungen; Austreiben von Geruchs- und Geschmacksstoffen; Nitrifikation |
 | Oxidation | Veränderung anorganischer und/oder organischer Stoffe, so dass diese leichter entfernbar oder besser biologisch abbaubar sind | Enteisenung, Entmanganung; Arsenentfernung; Ozonung; AOP-Prozesse; Entfärbung; Zerstörung von Geruchs- und Geschmacksstoffen |
-| Adsorption | Entfernung gelösten Stoffen aus dem Wasser durch Sorption an Feststoffe | Entfernung (unpolarer) organischer Substanzen durch Granulierte Aktivkohle (GAK) oder Pulveraktivkohle (PAK); Ozon-Entfernung; Arsenentfernung; Entfluoridierung |
+| Adsorption | Entfernung gelöster Stoffe aus <br>dem Wasser durch Sorption an Feststoffe | Entfernung (unpolarer) organischer Substanzen durch Granulierte Aktivkohle (GAK) oder Pulveraktivkohle (PAK); Arsenentfernung; Entfluoridierung |
 | Biologische Verfahren | Abbau von Stoffen durch Mikroorganismen (meist auf Träger-material) | Biolog. Aktivkohlefiltration; Langsamsandfiltration; Nitrifikation und Denitrifikation |
 | Mischen | Verdünnen zur Reduktion der Stoffkonzentrationen durch Mischen von zwei oder mehreren Wässern |  |
 | Zudosierung von Stoffen | Zugabe von Säure oder Lauge zur Änderung des pH-Werts | pH-Wert-Korrektur |
 | Ionenaustausch | Entfernung resp. Austausch von Anionen oder Kationen | Teilenthärtung, Entcarbonisierung; Nitratentfernung; Uran-entfernung; Entfluordierung; Arsenentfernung |
 
-## 2 Liste der Verfahren zur Desinfektion von Trinkwasser
+## 2 Liste der Verfahren zur Aufbereitung von Trinkwasser bezüglich Mikroorganismen
 
 | Verfahren | Umschreibung und Zweck | Anwendung/Beispiele und Bemerkungen |
 |---|---|---|
@@ -293,9 +300,12 @@ Anhang 4
 |  |  | Vakuum-Chlorgasdosieranlage; Chlorung mit Javelwasser (Dosierung von Natriumhypo-chlorit-Lösung). Die Kombination mit Chlordioxid ist zulässig; Dosierung von Calciumhypo-chlorit-Lösung |
 | Ozonung | Primärdesinfektion | Erzeugung von Ozon im elektrischen Feld aus Luft oder Sauerstoff vor Ort |
 | UV-Bestrahlung | Primärdesinfektion | Reaktor mit einem oder mehreren Niederdruck- oder Mitteldruckstrahlern |
-| Silberung | Hemmung der Verkeimung in einzelnen Geräten in der Haus-installation im Kaltwasserbereich; Hemmung der Verkeimung in Tanks oder Behältnissen | Gesilberte Ionenaustauscher-harze in Enthärtungsanlagen in Gebäuden; Silbernitrat-Tabletten für Notwasser |
+| Silberung | Hemmung der Verkeimung in einzelnen Geräten der Hausinstallation im Kaltwasserbereich; | Gesilberte Ionenaustauscher-harze in Enthärtungsanlagen in Gebäuden; |
+|  | Hemmung der Verkeimung in Hausinstallationen im Warmwasserbereich; | Verminderung von Legionellenbefall in Gebäuden mit Risikopersonen; |
+|  | Hemmung der Verkeimung in Tanks oder Behältnissen, ohne Verteilnetz, Notwasservorsorge | Silber-Tabletten für Notwasservorsorge |
+| Ultrafiltration | Abtrennung von <br>Mikroorganismen | Filtration durch eine Membran, die durch ihre Porengrösse die Abtrennung von Mikroorganismen sicherstellt. |
 
-## 3 Liste der Verfahren zum Schutz von Trinkwasseranlagen
+## 3 Liste der Verfahren zum Schutz von Wasserversorgungsanlagen
 
 | Verfahren | Umschreibung und Zweck | Anwendung/Beispiele und Bemerkungen |
 |---|---|---|
@@ -305,7 +315,7 @@ Anhang 4
 |  | Eine unedle Elektrode verhindert eine anodische Reaktion an den eisenhaltigen Werkstoffen; Korrosionsschutz |  |
 |  | Die eisenhaltigen Werkstoffe werden als Kathode geschaltet, um eine Oxidation zu vermeiden. Verwendung einer Opferkathode. Die entstehende Natronlauge löst die Kathode langsam auf. |  |
 
-## 4 Liste der Stoffe zur Aufbereitung von Trinkwasser
+## 4 Liste der Stoffe zur Aufbereitung von Trinkwasser bezüglich physikalisch-chemischer Eigenschaften
 
 | Stoff | Verwendungszweck | CAS-Nr. |
 |---|---|---|
@@ -317,7 +327,7 @@ Anhang 4
 | Aluminiumhydroxidchloridsulfatsilikat | Flockung, Fällung |  |
 | Aluminiumoxid | Fluorid-Entfernung | 1344-28-1 |
 | Aluminiumoxid, aktiviert, granuliert | Adsorption, Ionenaustausch, Entfernung von Partikeln Fluorid oder Arsen | 1344-28-1 |
-| Aluminiumsilikat, aktivierte, granuliert | Adsorption, Ionenaustausch, Entfernung von Fluorid | 1335-30-4 |
+| Aluminiumsilikat, aktivierte, <br>granuliert | Adsorption, Ionenaustausch, Entfernung von Fluorid | 1335-30-4 |
 | Aluminiumsilikat, expandiert (Blähton) | Filtration, Entfernung von Partikeln | 1335-30-4 |
 | Aluminiumsilikate, natürlich, nicht expandiert | Entfernung von Partikeln |  |
 | Aluminiumsulfat | Flockung, Fällung | 10043-01-3 |
@@ -342,21 +352,23 @@ Anhang 4
 | Eisenumlagertes aktiviertes <br>Aluminiumoxid | Adsorption, Filtration, Entfernung von Arsen |  |
 | Essigsäure | Nitratentfernung | 64-19-7 |
 | Ethanol | Nitratentfernung | 64-17-5 |
+| Glasperlen und -granulat | Filtration, Entfernung von Partikeln, Sedimentation, Enteisenung und Entmanganung, Schnellentcarbonisierung | 65997-17-3 |
 | Granat | Filtration, Entfernung von Partikeln, Schnellentcarbonisierung |  |
 | Helium | Leckagesuche im Rohrleitungssystem | 7440-59-7 |
 | Kaliumpermanganat | Oxidation, Entmanganung | 7722-64-7 |
-| Kaliumperoxomonosulfat (Kaliummonopersulfat) | Oxidation, Herstellung von Chlordioxid | 70693-62-8 |
+| Kaliumperoxomonosulfat <br>(Kaliummonopersulfat) | Oxidation, Herstellung von Chlordioxid | 70693-62-8 |
 | Kalk manganbeschichtet | Entmanganung | – |
+| Keramik (Oxidkeramik) | Filtration | – |
 | Kieselgur | Filtration | 61790-53-2 |
 | Kohlendioxid | Härtekorrektur, pH-Korrektur | 124-38-9 |
-| Kohleprodukte, thermisch behandelt | Filtration | – |
+| Kohleprodukte, thermisch <br>behandelt | Filtration | – |
 | Magnesiumcarbonat | Härtekorrektur, pH-Korrektur | 546-93-0 |
 | Magnesiumcarbonathydroxid | Härtekorrektur, pH-Korrektur | 39409-82-0 |
 | Magnesiumchlorid | Härtekorrektur | 7786-30-3 |
 | Magnesiumhydroxid | Härtekorrektur, pH-Korrektur | 1309-42-8 |
 | Magnesiumoxid | Härtekorrektur, pH-Korrektur | 1309-48-4 |
 | Mangandioxid | Entmanganung | 1313-13-9 |
-| Mangandioxid, beschichteter Kalkstein | Enteisenung und Entmanganung und Entfernung von Schwefelwasserstoff |  |
+| Mangandioxid, beschichteter <br>Kalkstein | Enteisenung und Entmanganung und Entfernung von Schwefelwasserstoff |  |
 | Mangangrünsand (Manganzeolith, Eisensand, Grünsand) | Enteisenung und Entmanganung und Entfernung von Schwefelwasserstoff |  |
 | Manganzeolith (Glauconit) | Entmanganung | 90387-66-9 |
 | Modifiziertes tertiär-Amin-acryl‑Copolymer | Entfernung von Uran |  |
@@ -401,7 +413,7 @@ Anhang 4
 | Wasserstoff | Nitratentfernung | 1333-74-0 |
 | Wasserstoffperoxid | Oxidation | 7722-84-1 |
 
-## 5 Liste der Stoffe zur Desinfektion von Trinkwasser
+## 5 Liste der Stoffe zur Aufbereitung von Trinkwasser bezüglich Mikroorganismen
 
 | Stoff | Verwendungszweck | CAS-Nr. |
 |---|---|---|
@@ -412,10 +424,9 @@ Anhang 4
 | Natriumdichloroisocyanuratdihydrat | Nur für Notwasservorsorge | 51580-86-0 |
 | Natriumhypochlorit | Desinfektion | 7681-52-9 |
 | Ozon | Desinfektion, Oxidation | 10028-15-6 |
-| Silber | Hemmung der Verkeimung in Geräten der Hausinstallation im Kaltwasserbereich oder in Tanks oder Behältnissen | 7440-22-4 |
-| Silbernitrat | Hemmung der Verkeimung in Geräten der Hausinstallation im Kaltwasserbereich oder in Tanks oder Behältnissen | 7761-88-8 |
+| Silber und Silber-Opferanoden (kolloidal) | Hemmung der Verkeimung in einzelnen Geräten der Hausinstallation im Kaltwasserbereich oder in Tanks oder Behältnissen, ohne Verteilnetz, Notwasservorsorge; Hemmung der Verkeimung in Hausinstallationen im Warmwasserbereich zur Verminderung von Legionellenbefall in Gebäuden mit Risikopersonen | 7440-22-4 |
 
-## 6 Liste der besonderen Stoffe zum Schutz von Trinkwasseranlagen
+## 6 Liste der Stoffe zum Schutz von Wasserversorgungsanlagen
 
 | Stoff | Verwendungszweck | CAS-Nr. |
 |---|---|---|
@@ -449,11 +460,6 @@ Anhang 4
 | Natriumtripolyphosphat | Kalkschutz (nur Warmwasser) | 13573-18-7 |
 | Natriumtrisilikat | Korrosionsschutz | 1344-09-8 |
 | Phosphorsäure | Korrosionsschutz (nur Warmwasser) | 7664-38-2 |
-| Silber und Silber-Opferanoden (kolloidal) | Notwasservorsorge, Verhütung von mikrobiologischen Verunreinigungen, Keimschutz für einzelne Apparate, ohne ganzes Leitungssystem | 7440-22-4 |
-| Silber, Silberchlorid | Konservierung des gespeicherten Wassers in Wasserversorgungsanlagen, nur bei nicht‑systematischem Gebrauch im Ausnahmefall | 7440-22-4 |
-| Silbercarbonat | Notwasservorsorge, Verhütung von mikrobiologischen Verunreinigungen, Keimschutz für einzelne Apparate, ohne ganzes Leitungssystem | 534-16-7 |
-| Silbernitrat | Notwasservorsorge, Verhütung von mikrobiologischen Verunreinigungen, Keimschutz für einzelne Apparate, ohne ganzes Leitungssystem | 7761-88-8 |
-| Silbersulfat | Notwasservorsorge, Verhütung von mikrobiologischen Verunreinigungen, Keimschutz für einzelne Apparate. ohne ganzes Leitungssystem | 10294-26-5 |
 | Styren-Divinylbenzen-Copolymer mit Sulfonsäuregruppen | Enthärtung | 69011-20-7 |
 | Tetrakaliumdiphosphat | Korrosionsschutz (nur Warmwasser) | 7320-34-5 |
 | Tetranatriumdiphosphat | Korrosionsschutz (nur Warmwasser) | 7722-88-5 |
@@ -466,17 +472,43 @@ Anhang 5
 
 # Mikrobiologische Anforderungen an Wasser in öffentlich zugänglichen Bädern und Duschanlagen
 
-| Ziffer | Kategorie | Untersuchungskriterien | Höchstwerte | Analytische Referenzmethode |
+| Ziffer | Kategorie | Untersuchungskriterien | Höchstwerte<br>KBE* | Analytische Referenzmethode** |
 |---|---|---|---|---|
-| 1 | Wasser in Bädern | Aerobe, mesophile Keime | 1000 KBE/ml | EN/ISO 6222 Bebrütungstemperatur: 30°C Bebrütungszeit: 72 Stunden |
-|  |  | *Escherichia coli (E. coli)* | nn/100 ml | EN/ISO 9308-1 |
-|  |  | *Pseudomonas aeruginosa* | nn/100 ml | EN/ISO 16266 |
-| 2 | Wasser in Badanlagen mit biologischer Wasseraufbereitung | Enterokokken | 50 KBE/100 ml | EN/ISO 7899-2 |
-|  |  | *Escherichia coli (E. co**li)* | 100 KBE/100 ml | EN/ISO 9308-1 |
-|  |  | *Pseudomonas aeruginosa* | 10 KBE/100 ml | EN/ISO 16266 |
-| 3 | Wasser in Sprudelbädern oder über 23 °C warmen Becken mit einem der Aerosolbildung förderlichen Wasserkreislauf | Legionella spp. | 100 KBE/l | EN/ISO 11731 |
-| 4 | Dampfbad: Wasserherstellung mit Aerosolbildung | Legionella spp. | 100 KBE/l | EN/ISO 11731 |
-| 5 | Wasser in Duschanlagen | Legionella spp. | 1000 KBE/l | EN/ISO 11731 |
+| 1 | Wasser in Bädern | Aerobe, mesophile Keime | 1000/ml | EN ISO 6222 Bebrütungstemperatur: 30 °C Bebrütungszeit: 72 Stunden |
+|  |  | *Escherichia coli* | nn[^21]/100 ml | EN ISO 9308-1 |
+|  |  | *Pseudomonas aeruginosa* | nn/100 ml | EN ISO 16266 |
+| 2 | Wasser in Badeanlagen mit biologischer Wasseraufbereitung | Enterokokken | 50/100 ml | EN ISO 7899-2 |
+|  |  | *Escherichia coli* | 100/100 ml | EN ISO 9308-1 |
+|  |  | *Pseudomonas aeruginosa* | 10/100 ml | EN ISO 16266 |
+| 3 | Wasser in Sprudelbädern oder über 23 °C warmen Becken mit einem der Aerosolbildung förderlichen Wasserkreislauf | Aerobe, mesophile Keime | 1000/ml | EN ISO 6222 Bebrütungstemperatur: 30 °C Bebrütungszeit: 72 Stunden |
+|  |  | *Escherichia coli* | nn/100 ml | EN ISO 9308-1 |
+|  |  | *Pseudomonas aeruginosa* | nn/100 ml | EN ISO 16266 |
+|  |  | *Legionella* spp. | 100/l | EN ISO 11731 |
+| 4 | Dampfbad: Wasserherstellung mit Aerosolbildung | Aerobe, mesophile Keime | 1000/ml | EN ISO 6222 Bebrütungstemperatur: 30 °C Bebrütungszeit: 72 Stunden |
+|  |  | *Escherichia coli* | nn/100 ml | EN ISO 9308-1 |
+|  |  | *Pseudomonas aeruginosa* | nn/100 ml | EN ISO 16266 |
+|  |  | *Legionella* spp. | 100/l | EN ISO 11731 |
+| 5 | Wasser in Duschanlagen | *Escherichia coli* | nn/100 ml | EN ISO 9308-1 |
+|  |  | Enterokokken | nn/100 ml | EN ISO 7899-2 |
+|  |  | *Legionella* spp. | 1000/l | EN ISO 11731 |
+
+* KBE: kolonienbildende Einheiten
+
+** Analytische Referenzmethoden: Andere Untersuchungsmethoden sind zulässig, wenn sie anhand der Referenzmethode nach international anerkannten Protokollen validiert sind und zu gleichen Beurteilungen führen wie die Referenzmethoden.
+
+Anhang 5a
+
+(Art. 10 Abs. 1)
+
+# Liste der Wirkstoffe und Verfahren zur Desinfektion von Badewasser
+
+| Wirkstoff | Verfahren | CAS-Nr. |
+|---|---|---|
+| Aktivchlor | Aus Natriumchlorid durch Elektrolyse erzeugt |  |
+| Aktivchlor | Aus Chlor freigesetzt | 7782-50-5 |
+| Aktivchlor | Aus Natriumhypochlorit freigesetzt | 7681-52-9 |
+| Aktivchlor | Aus Calciumhypochlorit freigesetzt | 7778-54-3 |
+| Ozon | Aus Sauerstoff erzeugt; zur Oxidation, kann in Kombination mit einem der oben aufgeführten Desinfektionsverfahren eingesetzt werden | 10028-15-6 |
 
 Anhang 6
 
@@ -486,18 +518,18 @@ Anhang 6
 
 | Ziffer | Kategorie | Untersuchungskriterien | Mindestwerte | Höchstwerte |
 |---|---|---|---|---|
-| 1 | Wasser in öffentlich zugänglichen Bädern |  |  |  |
+| 1 | Wasserbecken ohne biologische Wasseraufbereitung |  |  |  |
 |  |  | Trübung |  | 0,5 NTU |
 | 2 | Desinfektion auf Chlorbasis |  |  |  |
-|  | Alle Bäder | pH | 6,8 | 7,6 |
-|  | Schwimmer- und Nichtschwimmerbecken | Freies Chlor | 0,2 mg/l | 0,8 mg/l |
+|  | Alle Wasserbecken | pH (in situ) | 6,8 | 7,6 |
+|  | Schwimmer- und <br>Nichtschwimmerbecken | Freies Chlor | 0,2 mg/l | 0,8 mg/l |
 |  | Sprudelbecken | Freies Chlor | 0,7 mg/l | 1,5 mg/l |
 | 3 | Desinfektion auf Brombasis |  |  |  |
-|  | Alle Bäder | pH | 6.8 | 7,2 |
+|  | Alle Wasserbecken | pH (in situ) | 6,8 | 7,2 |
 |  | Schwimmer- und Nichtschwimmerbecken | Freies Brom | 0,5 mg/l | 1,4 mg/l |
 |  | Sprudelbecken | Freies Brom | 1,2 mg/l | 2,2 mg/l |
 | 4 | Wasserbecken mit biologischer Wasseraufbereitung |  |  |  |
-|  |  | pH | 6,0 | 9,0 |
+|  |  | pH (in situ) | 6,0 | 9,0 |
 |  |  | Sichtweite/Durchsichtigkeit | > 2,0 m, bei sämtlichen Böden |  |
 | 5 | Wasser in Duschanlagen |  |  |  |
 |  | Es gelten die Desinfektionsmittel nach Anhang 4 Ziffer 5 und die entsprechenden Höchstwerte nach Anhang 2. |  |  |  |
@@ -511,7 +543,7 @@ Anhang 7
 | Ziffer | Kategorie | Untersuchungskriterien | Höchstwerte |
 |---|---|---|---|
 | 1 | Wasser in öffentlich zugänglichen Bädern |  |  |
-|  | Alle Bäder | Bromat | 0,2 mg/l [^14] |
+|  | Alle Bäder | Bromat | 0,2 mg/l [^22] |
 |  | Alle Bäder | Chlorat | 10 mg/l |
 |  | Alle Bäder | Ozon | 0,02 mg/l |
 |  | Freibäder | Harnstoff | 3 mg/l |
@@ -528,15 +560,23 @@ Anhang 7
 
 [^1]: SR 817.02
 [^2]: SR 817.0
-[^3]: SR 814.20
-[^4]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2287).
-[^5]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2287).
-[^6]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2287).
-[^7]: SR 814.812.31
-[^8]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2287).
-[^9]: KBE: kolonienbildende Einheiten
-[^10]: nn: nicht nachweisbar
-[^11]: SR 817.021.23
-[^12]: SR 817.023.21
-[^13]: SR 817.022.15
-[^14]: Aus Badewasseraufbereitung stammend, ohne Beeinträchtigung der Desinfektion.
+[^3]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 843).
+[^4]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 843).
+[^5]: SR 814.20
+[^6]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 843).
+[^7]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 843).
+[^8]: SR 813.12
+[^9]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 843).
+[^10]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 843).
+[^11]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 843).
+[^12]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 843).
+[^13]: SR 813.12
+[^14]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 843).
+[^15]: SR 814.812.31
+[^16]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2287).
+[^17]: nn: nicht nachweisbar
+[^18]: SR 817.021.23
+[^19]: SR 817.023.21
+[^20]: SR 817.022.15
+[^21]: nn: nicht nachweisbar
+[^22]: Aus Badewasseraufbereitung stammend, ohne Beeinträchtigung der Desinfektion.
