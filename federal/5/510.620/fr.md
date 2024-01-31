@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordonnance du 21 mai 2008 sur la géoinformation (OGéo)"
 short: "OGéo"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-389-20240101-fr-xml-5.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2008-389-20240201-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la géoinformation
 
 (OGéo)
 
-du 21 mai 2008 (État le 1<sup>er</sup> janvier 2024)
+du 21 mai 2008 (État le 1<sup>er</sup> février 2024)
 
 Le Conseil fédéral suisse,
 
@@ -248,7 +248,9 @@ Dans des cas particuliers ou pour certaines parties du jeu de données dans le c
 
 <sup>1</sup> Aucun accès n’est garanti aux géodonnées de base de niveau B.
 
-<sup>2</sup> Dans des cas particuliers ou, dans le cas général, pour la totalité du jeu de données ou certaines de ses parties, l’accès est accordé si
+<sup>2</sup>
+
+Dans des cas particuliers ou, dans le cas général, pour la totalité du jeu de données ou certaines de ses parties, l’accès est accordé si:
 
 - a. aucun intérêt lié au maintien du secret ne s’y oppose ou
 - b. les intérêts liés au maintien du secret peuvent être sauvegardés par des mesures juridiques, organisationnelles ou techniques.
@@ -644,7 +646,7 @@ Annexe 1
 | Plan du registre foncier (extrait de la mensuration officielle) | RS *510.62* art. 29 ss RS *211.432.2* art. 7 | Cantons [OFRF et D+M] | X |  | A | X | 51 |
 | Points fixes (PFP1, PFA1) (mensuration nationale ) | RS *510.62* art. 22 ss. RS 5*10.626* art. 2 | swisstopo | X |  | A | X | 53 |
 | Inventaire des biens culturels d’importance nationale | RS *520.31* art. 2 | OFPP |  |  | A |  | 65 |
-| Inventaire de l’approvisionnement en eau potable en temps de crise | RS *531.32*art. 8 RS *814.20* art. 58 | Cantons [OFEV] |  |  | B |  | 66 |
+| Inventaire de l’approvisionnement en eau potable lors d’une pénurie grave | RS *531.32**<br>*art. 4, al. 1 et 2 RS *814.20* <br>art. 58, al. 2[^31] | Cantons [OFEV] |  |  | B |  | 66 |
 | Réseaux de voies cyclables | RS *700* art. 3, al. 3, let. c et 6, al. 3 RS *172.217.1*art. 10, al. 3, let. a | Cantons [OFROU] |  |  | A | X | 67 |
 | Surfaces d’assolement | RS *700* art. 6, al. 2, let. a RS *700.1*art. 26 ss. RS *700.1*art. 28, al. 2 | Cantons [ARE] |  |  | A | X | 68 |
 | Plans directeurs des cantons | RS *700* art. 6 ss. RS *700.1* art. 4 ss. | Cantons [ARE] |  |  | A |  | 69 |
@@ -670,7 +672,7 @@ Annexe 1
 | Lieux des accidents de la circulation routière | RS 741.57 | OFROU |  |  | B |  | 95 |
 | Zones réservées des installations ferroviaires | RS *742.101*art. 18*n* | OFT |  | X | A | X | 96 |
 | Alignements des installations ferroviaires | RS *742.101*art. 18*q* | OFT |  | X | A | X | 97 |
-| Réseau ferré et arrêts des transports publics | RS *510.625* art. 28 RS *742.120*[^31] *<br>*art. 4 RS *745.1* art. 13 al. 2 | OFT |  |  | A | X | 98 |
+| Réseau ferré et arrêts des transports publics | RS *510.625* art. 28 RS *742.120*[^32] *<br>*art. 4 RS *745.1* art. 13 al. 2 | OFT |  |  | A | X | 98 |
 | Installations à câbles à concession fédérale | RS *743.011* art. 10 | OFT |  |  | A | X | 99 |
 | Restrictions pour la navigation intérieure | RS *747.201* art. 3 | Cantons [OFT] |  |  | A | X | 100 |
 | Plan sectoriel des transports Partie infrastructure des voies navigables | RS *747.219.1* art. 5 RS *700.1* art. 14 ss | OFT [ARE] |  |  | A | X | 101 |
@@ -742,7 +744,7 @@ Annexe 1
 | Convention pour la protection du patrimoine mondial culturel et naturel (UNESCO sites culturels) | RS 0.451.41 | OFC |  |  | A | X | 179 |
 | Atlas statistique de la Suisse | RS *510.62* art. 22 ss. RS *510.626* art. 23 | OFS |  |  | A |  | 180 |
 | Répertoire officiel des localités avec le code postal et le périmètre | RS *510.625* art. 24 | swisstopo |  |  | A | X | 181 |
-| Banque de données du radon | RS *814.501* art. 162[^32] | Cantons [OFSP] |  |  | B |  | 182 |
+| Banque de données du radon | RS *814.501* art. 162[^33] | Cantons [OFSP] |  |  | B |  | 182 |
 | Sécurité de l’approvisionnement en électricité: Zones de desserte | RS *734.7* art. 5, al. 1 | Cantons [ElCom] |  |  | A | X | 183 |
 | Itinéraires cantonaux pour convois exceptionnels | RS *741.11* art. 78 ss. | Cantons [OFROU] |  |  | A | X | 184 |
 | Défrichement et compensation du défrichement | RS *921.0* art. 5, 7 RS*921.01* art. 7, 8 | Cantons [OFEV] |  |  | A |  | 185 |
@@ -753,8 +755,8 @@ Annexe 1
 | Espace réservé aux eaux | RS *814.20* art. 36*a* RS *814.201* art. 41*a,* 41*b* | Cantons [OFEV] |  | X | A | X | 190 |
 | Planification de la revitalisation des eaux | RS *814.20* art. 38*a* RS *814.201* art. 41*d* | Cantons [OFEV] |  |  | A | X | 191 |
 | Planification et rapport de l’assainissement des centrales hydroélectriques | RS *814.20* art. 83*b* RS *814.201* art. 41*f*, 42*b* RS *923.01* art. 9*b* | Cantons [OFEV] |  |  | A |  | 192 |
-| Barrages sous surveillance de la Confédération | RS *721.101*art. 2, 3 al. 2, 22, 24 RS *721.101.1*art. 29[^33] | OFEN |  |  | A | X | 193 |
-| Barrages sous surveillance des cantons | RS *721.101*art. 2, 23, 24[^34] | Cantons [OFEN] |  |  | A | X | 194 |
+| Barrages sous surveillance de la Confédération | RS *721.101*art. 2, 3 al. 2, 22, 24 RS *721.101.1*art. 29[^34] | OFEN |  |  | A | X | 193 |
+| Barrages sous surveillance des cantons | RS *721.101*art. 2, 23, 24[^35] | Cantons [OFEN] |  |  | A | X | 194 |
 | Zones de tranquillité pour la faune sauvage (y compris réseau d’itinéraires) | RS *922.01* art. 4<sup>ter</sup> | Cantons [OFEV] |  |  | A | X | 195 |
 | Répertoire officiel des rues | RS *510.625* art. 26*a* | swisstopo | X |  | A | X | 196 |
 | Répertoire officiel des adresses de bâtiments | RS *510.625* art. 26*c* | swisstopo | X |  | A | X | 197 |
@@ -790,6 +792,7 @@ Annexe 1
 | Infrastructures agricoles | RS *913.1**,* <br>art. 59 | Cantons [OFAG] |  |  | A | X | 227 |
 | Mensuration officielle | RS 211.432.2<br>art. 6 | Cantons [D+M] | X |  | A | X | 228 |
 | Projets de grandes installations photovoltaïques visées à l’art. 71*a* LEne | RS *730.01**<br>*art. 9*h* | OFEN |  |  | A | X | 229 |
+| Projets concernant des installations éoliennes visées à l’art. 71*c* LEne | RS *730.01* art. 9*k* | OFEN |  |  | A | X | 230 |
 
 Annexe 2
 
@@ -799,7 +802,7 @@ Annexe 2
 
 Les ordonnances suivantes sont modifiées comme suit:
 
-…[^35]
+…[^36]
 
 [^1]: RS 510.62
 [^2]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
@@ -831,8 +834,9 @@ Les ordonnances suivantes sont modifiées comme suit:
 [^28]: RS 510.622.4
 [^29]: Introduit par l’annexe ch. 2 de l’O du 2 sept. 2009 sur le cadastre des restrictions de droit public à la propriété foncière, en vigueur depuis le 1er oct. 2009 (RO 2009 4723).
 [^30]: Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6189).
-[^31]: [RO 1999 689, 2009 5981, art. 26, let. c].
-[^32]: Le renvoi a été adapté au 1er janv. 2018 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^33]: Les renvois ont été adaptés en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^31]: Les renvois ont été adaptés au 1er janv. 2024 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^32]: [RO 1999 689, 2009 5981, art. 26, let. c].
+[^33]: Le renvoi a été adapté au 1er janv. 2018 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^34]: Les renvois ont été adaptés en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^35]: Les mod. peuvent être consultées au RO 2008 2809.
+[^35]: Les renvois ont été adaptés en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^36]: Les mod. peuvent être consultées au RO 2008 2809.
