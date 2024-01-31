@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/694"
 title: "Ordonnance de l’OSAV du 8 novembre 2021 sur la protection des animaux lors de leur abattage (OPAnAb)"
 short: "OPAnAb"
 lang: "fr"
-version: "2022-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/694/20220207/fr/xml/fedlex-data-admin-ch-eli-cc-2021-694-20220207-fr-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/694/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2021-694-20240201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance de l’OSAV<br>sur la protection des animaux lors de leur abattage
 
 (OPAnAb)
 
-du 8 novembre 2021 (Etat le 7 février 2022)
+du 8 novembre 2021 (État le 1<sup>er</sup> février 2024)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -36,7 +36,7 @@ Elle s’applique, dans les abattoirs et en dehors de ceux-ci, à l’abattage:
 - a. du bétail de boucherie au sens de l’art. 3, let. b, de l’ordonnance du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes (OAbCV)[^2];
 - b. de la volaille domestique au sens de l’art. 3, let. c, OAbCV;
 - c. des lapins domestiques;
-- d. des oiseaux coureurs;
+- d.[^3] des oiseaux coureurs visés à l’art. 3, let. d, OAbCV;
 - e. du gibier d’élevage au sens de l’art. 3, let. e, OAbCV;
 - f. des poissons et des décapodes marcheurs dans les exploitations aquacoles, les entreprises commerciales et les établissements de restauration.
 
@@ -289,7 +289,7 @@ Les établissements doivent documenter la vérification de l’efficacité de l�
 
 ###### Art. 29 Abrogation d’un autre acte
 
-L’ordonnance de l’OSAV du 12 août 2010 sur la protection des animaux lors de leur abattage[^3] est abrogée.
+L’ordonnance de l’OSAV du 12 août 2010 sur la protection des animaux lors de leur abattage[^4] est abrogée.
 
 ###### Art. 30 Dispositions transitoires
 
@@ -462,7 +462,7 @@ Annexe 3
 
 ## 2 Étourdissement de la volaille domestique par un coup sur la tête
 
-- 2.1 Dans les grands établissements au sens de l’art. 3, let. l, OAbCV[^4], l’étourdissement de la volaille domestique par un coup sur la tête est admis uniquement comme méthode de substitution au cas où une autre méthode autorisée fait défaut et pour étourdir à nouveau un animal.
+- 2.1 Dans les grands établissements au sens de l’art. 3, let. l, OAbCV[^5], l’étourdissement de la volaille domestique par un coup sur la tête est admis uniquement comme méthode de substitution au cas où une autre méthode autorisée fait défaut et pour étourdir à nouveau un animal.
 - 2.2 L’étourdissement par un coup sur la tête n’est admis que pour les animaux dont le poids vif ne dépasse pas 5 kg.
 - 2.3 Une même personne n’est pas autorisée à étourdir plus de 70 animaux par jour au moyen d’un coup sur la tête.
 - 2.4 L’étourdissement doit être effectué d’un coup suffisamment puissant et sur l’arrière de la tête au moyen d’un objet dur, non tranchant et lourd. Le coup doit provoquer des lésions graves au cerveau.
@@ -864,7 +864,7 @@ Les installations d’étourdissement des poules et des dindes au gaz doivent r�
 - 2.5 Pour fixer le mélange et la concentration de gaz ainsi que la durée d’exposition adaptés, il faut pouvoir établir que, dans le cadre d’une exploitation normale, l’étourdissement a été efficace pour 1000 animaux au moins.
 - 2.6
   Pour fixer l’intervalle entre l’étourdissement et la saignée, il faut établir l’efficacité de l’étourdissement:
-  - a. pour au moins 10 000 animaux dans les grands établissements au sens de l’art. 3, let. l, OAbCV[^5];
+  - a. pour au moins 10 000 animaux dans les grands établissements au sens de l’art. 3, let. l, OAbCV[^6];
   - b. pour au moins 1000 animaux dans les abattoirs de faible capacité au sens de l’art. 3, let. m, OAbCV.
 - 2.7 Seule une personne qualifiée peut modifier des réglages techniques; ces modifications doivent être documentées.
 
@@ -905,6 +905,7 @@ Les installations d’étourdissement des poules et des dindes au gaz doivent r�
 
 [^1]: RS 455.1
 [^2]: RS 817.190
-[^3]: [RO 2010 4245, 4957; 2011 4489; 2018 637 ch. II]
-[^4]: RS 817.190
+[^3]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 824).
+[^4]: [RO 2010 4245, 4957; 2011 4489; 2018 637 ch. II]
 [^5]: RS 817.190
+[^6]: RS 817.190

@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/694"
 title: "Ordinanza dell’USAV dell'8 novembre 2021 concernente la protezione degli animali nella macellazione (OPAnMac)"
 short: "OPAnMac"
 lang: "it"
-version: "2022-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/694/20220207/it/xml/fedlex-data-admin-ch-eli-cc-2021-694-20220207-it-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/694/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2021-694-20240201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza dell’USAV<br>concernente la protezione degli animali nella macellazi
 
 (OPAnMac)
 
-dell’8 novembre 2021 (Stato 7 febbraio 2022)
+dell’8 novembre 2021 (Stato 1° febbraio 2024)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -36,7 +36,7 @@ Si applica all’interno e all’esterno dei macelli per la macellazione di:
 - a. bestiame da macello di cui all’articolo 3 lettera b dell’ordinanza del 16 dicembre 2016[^2] concernente la macellazione e il controllo delle carni (OMCC);
 - b. volatili da cortile di cui all’articolo 3 lettera c OMCC;
 - c. conigli domestici;
-- d. ratiti;
+- d.[^3] ratiti di cui all’articolo 3 lettera d OMCC;
 - e. selvaggina d’allevamento di cui all’articolo 3 lettera e OMCC;
 - f. pesci e decapodi in aziende d’acquacoltura, aziende commerciali e di ristorazione.
 
@@ -289,7 +289,7 @@ Le aziende devono documentare la verifica dell’efficacia dello stordimento di 
 
 ###### Art. 29 Abrogazione di un altro atto normativo
 
-L’ordinanza dell’USAV del 12 agosto 2010<sup>[^3]</sup> concernente la protezione degli animali nella macellazione è abrogata.
+L’ordinanza dell’USAV del 12 agosto 2010<sup>[^4]</sup> concernente la protezione degli animali nella macellazione è abrogata.
 
 ###### Art. 30 Disposizioni transitorie
 
@@ -462,7 +462,7 @@ Allegato 3
 
 ## 2 Stordimento dei volatili da cortile con un colpo alla testa
 
-- 2.1 Lo stordimento dei volatili da cortile con un colpo alla testa è ammesso nelle grandi aziende di cui all’articolo 3 lettera l OMCC<sup>[^4]</sup> solo come procedura sostitutiva in caso di assenza di altri metodi autorizzati e per la ripetizione dello stordimento.
+- 2.1 Lo stordimento dei volatili da cortile con un colpo alla testa è ammesso nelle grandi aziende di cui all’articolo 3 lettera l OMCC<sup>[^5]</sup> solo come procedura sostitutiva in caso di assenza di altri metodi autorizzati e per la ripetizione dello stordimento.
 - 2.2 Lo stordimento con un colpo alla testa può essere eseguito sono su animali con un peso vivo di 5 kg al massimo.
 - 2.3 Una persona può stordire con un colpo alla testa al massimo 70 animali al giorno.
 - 2.4 Lo stordimento deve essere eseguito assestando un colpo sufficientemente forte e preciso alla nuca con un oggetto duro, non affilato e abbastanza pesante. Deve provocare un grave danno al cervello.
@@ -724,10 +724,11 @@ Allegato 6
   - b. numero o peso totale degli animali per ciclo di stordimento;
   - c. destinazione d’uso dell’impianto, determinando se lo stesso serve soltanto per lo stordimento oppure anche per l’uccisione degli animali; e
   - d. requisiti minimi per la qualità dell’acqua, il livello dell’acqua nelle vasche di stordimento, la frequenza del cambio d’acqua e l’aggiunta di sale.
-- 2.2 Al momento dell’impostazione devono essere presenti:
-- a. il responsabile dell’azienda;
-- b. un esperto o un rappresentante del fabbricante dell’impianto di stordimento; e
-- c. un rappresentante dell’autorità cantonale di esecuzione.
+- 2.2
+  Al momento dell’impostazione devono essere presenti:
+  - a. il responsabile dell’azienda;
+  - b. un esperto o un rappresentante del fabbricante dell’impianto di stordimento; e
+  - c. un rappresentante dell’autorità cantonale di esecuzione.
 - 2.3 I risultati dei test devono essere documentati e conservati per tre anni.
 
 ## 3 Sintomi principali per verificare l’efficacia dell’elettronarcosi
@@ -775,9 +776,10 @@ Allegato 7
 
 ## 2 Apparecchi di misura e registrazioni
 
-- 2.1 La cella in cui i suini sono esposti al CO<sub>2</sub> deve essere munita di sensori che permettano di misurare la concentrazione e la temperatura del gas nei seguenti punti chiaramente segnalati:
-- a. nel punto in cui la testa dell’animale viene immersa nel CO<sub>2</sub> con una concentrazione almeno dell’84 per cento sul volume;
-- b. nel punto in cui la testa dell’animale esce dal CO<sub>2</sub> con una concentrazione almeno dell’84 per cento sul volume.
+- 2.1
+  La cella in cui i suini sono esposti al CO<sub>2</sub> deve essere munita di sensori che permettano di misurare la concentrazione e la temperatura del gas nei seguenti punti chiaramente segnalati:
+  - a. nel punto in cui la testa dell’animale viene immersa nel CO<sub>2</sub> con una concentrazione almeno dell’84 per cento sul volume;
+  - b. nel punto in cui la testa dell’animale esce dal CO<sub>2</sub> con una concentrazione almeno dell’84 per cento sul volume.
 - 2.2 L’impianto di stordimento deve disporre di un dispositivo che permetta di registrare il tempo di esposizione degli animali al CO<sub>2</sub> nella concentrazione minima prevista.
 - 2.3 La concentrazione di CO<sub>2</sub>, la durata di esposizione degli animali in almeno l’84 per cento sul volume di CO<sub>2</sub> e la temperatura del gas devono essere registrate continuamente; nel caso di divergenze è necessario documentare le misure per porvi rimedio.
 - 2.4 Gli apparecchi di misura menzionati ai numeri 2.1–2.3 devono poter essere consultati in qualsiasi momento ed emettere un segnale d’avvertimento ottico e acustico se la durata minima di esposizione o la concentrazione minima di CO<sub>2</sub> scende al di sotto dei valori fissati oppure le prescrizioni relative alla temperatura non vengono rispettate. Il segnale di avvertimento che indica la diminuzione della concentrazione minima al di sotto dei valori previsti deve scattare se la concentrazione minima di gas diminuisce per più di 60 secondi del 2 per cento o più rispetto ai valori fissati.
@@ -865,7 +867,7 @@ Gli impianti di stordimento con gas di polli e tacchini devono soddisfare i requ
 - 2.5 Per stabilire la miscela e concentrazione di gas adatte e la durata di esposizione al gas è necessario provare che, in condizioni normali di esercizio, è possibile uno stordimento efficace di almeno 1000 animali.
 - 2.6
   Per stabilire l’intervallo di tempo tra stordimento e dissanguamento è necessario provare che è possibile uno stordimento efficace:
-  - a. di almeno 10 000 animali nelle grandi aziende secondo l’articolo 3 lettera l OMCC<sup>[^5]</sup>;
+  - a. di almeno 10 000 animali nelle grandi aziende secondo l’articolo 3 lettera l OMCC<sup>[^6]</sup>;
   - b. di almeno 1000 animali in macelli con un’esigua capacità produttiva secondo l’articolo 3 lettera m OMCC.
 - 2.7 Soltanto la persona qualificata allo scopo può apportare eventuali modifiche ai parametri tecnici dell’impianto; tali modifiche devono essere documentate.
 
@@ -906,6 +908,7 @@ Gli impianti di stordimento con gas di polli e tacchini devono soddisfare i requ
 
 [^1]: RS 455.1
 [^2]: RS 817.190
-[^3]: [RU 2010 4245, 4957; 2011 4489; 2018 637 n. II]
-[^4]: RS 817.190
+[^3]: Nuovo testo giusta il n. I dell’O dell’USAV dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 824).
+[^4]: [RU 2010 4245, 4957; 2011 4489; 2018 637 n. II]
 [^5]: RS 817.190
+[^6]: RS 817.190
