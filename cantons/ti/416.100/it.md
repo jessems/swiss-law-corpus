@@ -3,29 +3,25 @@ jurisdiction: "TI"
 number: "416.100"
 title: "Legge sull’orientamento scolastico e professionale e sulla formazione professionale e continua"
 lang: "it"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206704/it"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/235107/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21581"
 format: "pdf"
 ---
 
 416.100
-
 Legge
 sull’orientamento scolastico e professionale e sulla formazione
 professionale e continua
 (Lorform)
-(del 4 febbraio 1998)
+del 4 febbraio 1998 (stato 1° febbraio 2024)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
--
-
 visto il messaggio 21 marzo 1997 no. 4625/3 del Consiglio di Stato;
 visto il rapporto 19 gennaio 1998 no. 4625/3 R della Commissione speciale scolastica,
 decreta:
 Capitolo primo
 Disposizioni generali
-
 Campo e autorità d’applicazione
 1Questa legge si applica:
 Art. 11
@@ -63,18 +59,18 @@ f) la stipulazione di accordi transfrontalieri.
 d’importanza cantonale (in seguito OML).
 3Ove queste non esistono, il Cantone ne promuove la costituzione.
 Documentazione e sussidi didattici
-
-1
-2
-
-Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-1
-
-416.100
 1Il Cantone promuove la traduzione della documentazione sulla formazione
 Art. 43
 professionale prodotta nelle altre lingue.
+Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+3 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+1
+2
+
+1
+
+416.100
 2Promuove o predispone con propri servizi la traduzione o l’elaborazione, nonché la stampa, di
 sussidi didattici per la formazione professionale di base e continua.
 
@@ -117,12 +113,13 @@ a) la retribuzione secondo le norme emanate dalle OML o secondo le condizioni de
 b) prestazioni per la perdita di guadagno in caso di malattia analoghe a quelle degli altri lavoratori
 dell’azienda occupati nella stessa professione;
 c) il pagamento del premio assicurativo contro gli infortuni non professionali;
-d) le vacanze, di regola, nei periodi d’interruzione dell’insegnamento scolastico;
+d) le vacanze, di regola, nei periodi d’interruzione dell’insegnamento scolastico.
 2Le contestazioni di natura civile derivanti dal contratto di tirocinio sono di competenza del giudice
 civile, ritenuto che gli organi cantonali di vigilanza sul tirocinio si prestano, a richiesta di parte o
 d’ufficio, per una composizione bonale.
 Rete di aziende di tirocinio
-Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+Art. 1111 Il Cantone promuove la costituzione di reti di aziende di tirocinio mediante la
+regolamentazione, la consulenza iniziale e l’accompagnamento.
 Art. modificato dalla L 24.2.2021; in vigore dal 1.6.2021 - BU 2021, 146; precedente modifica: BU 2006,
 554.
 5 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
@@ -131,14 +128,13 @@ Art. modificato dalla L 24.2.2021; in vigore dal 1.6.2021 - BU 2021, 146; preced
 8 Titolo modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 9 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 10 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-3
+11 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 4
 
 2
 
 416.100
-Art. 1111 Il Cantone promuove la costituzione di reti di aziende di tirocinio mediante la
-regolamentazione, la consulenza iniziale e l’accompagnamento.
+
 Ordinanze in materia di formazione professionale di base
 Art. 1212 1Il Cantone consegna gratuitamente la relativa ordinanza a ogni apprendista all’inizio
 della formazione e ne predispone la presentazione e la regolare consultazione.
@@ -165,7 +161,7 @@ Formazione continua
 Art. 1617 1La formazione continua ha lo scopo di suscitare e dinamicamente soddisfare interessi
 culturali, civici e politici, sia che tali interessi pertengano a una professione specifica, e in questo
 caso con il debito riconoscimento, sia che rispondano ad altre esigenze.
-2ll Cantone organizza, tramite un servizio di formazione per adulti, attività di formazione continua,
+2Il Cantone organizza, tramite un servizio di formazione per adulti, attività di formazione continua,
 rispettando le esigenze di coordinamento e di collaborazione con le attività di formazione
 professionale.
 3L’organizzazione tiene conto dell’effettiva domanda del pubblico e dei bisogni regionali.
@@ -181,22 +177,21 @@ f) ricerca, progettazione e sperimentazione;
 g) formazione dei formatori.
 2Il Cantone organizza, a complemento dell’offerta privata, attività di aggiornamento, di
 perfezionamento e di riqualificazione, tramite le proprie scuole o in collaborazione con terzi.
+Formazione continua postuniversitaria
 
 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-13 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 14 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 15 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 16 Titolo modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 17 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 18 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-11
 12
+13
 
 3
 
 416.100
-Formazione continua postuniversitaria
 Art. 1819 1Il Cantone promuove, nella misura e nei settori in cui non vi provvedono strutture
 universitarie o professionali, ma in collaborazione con esse, corsi postuniversitari per:
 a) promuovere l’aggiornamento nelle singole professioni;
@@ -236,7 +231,7 @@ a) i principi a cui attenersi, segnatamente:
 3. la certificazione di moduli o di altre unità d’insegnamento,
 4. l’alternativa tra esami e altri sistemi di qualificazione;
 b) la procedura;
-c) il dipartimento o i servizi competenti a esercitare le funzioni di riconoscimento, coordinamento
+c) il Dipartimento o i servizi competenti a esercitare le funzioni di riconoscimento, coordinamento
 e vigilanza.
 2A chi offre pubblicamente la possibilità di conseguire un titolo di studio, l’autorità cantonale chiede
 almeno di rendere noti i criteri essenziali di qualità e le aspettative di riconoscimento del titolo.
@@ -246,6 +241,7 @@ materia di concorrenza sleale e di protezione dei consumatori.
 4Le decisioni del Consiglio di Stato in materia di riconoscimento di titoli o di abilitazioni possono
 essere impugnate davanti al Tribunale amministrativo cantonale, in quanto negano o limitano
 un’abilitazione.
+5Restano riservati il diritto federale e gli accordi intercantonali.
 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 21 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
@@ -257,7 +253,6 @@ Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 4
 
 416.100
-5Restano riservati il diritto federale e gli accordi intercantonali.
 
 Esecuzione delle procedure di qualificazione
 Art. 2324 Il Cantone può incaricare OML che ne fanno domanda di eseguire le procedure di
@@ -300,6 +295,7 @@ professioni e sull’evoluzione del mondo del lavoro, in base a un contatto assi
 quest’ultimo;
 b) la consulenza individuale;
 c) la collaborazione nel collocamento a tirocinio;
+d) corsi collettivi di bilancio.
 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 26 Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
@@ -315,9 +311,9 @@ Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 5
 
 416.100
-d) corsi collettivi di bilancio.
 2Sono escluse le attività di selezione scolastica e professionale.
 3L’orientamento è facoltativo e gratuito, riservati:
+
 a) le disposizioni per i beneficiari di prestazioni assicurative in caso di disoccupazione;
 b) lo svolgimento di prestazioni di servizio per altri enti;
 c) l’offerta non di base per adulti attivi professionalmente.
@@ -365,6 +361,7 @@ c) …37
 3Il sussidio, sia sulle spese di gestione sia su quelle d’investimento:
 a) è subordinato al rispetto dei criteri di qualità fissati dal Cantone o da esso riconosciuti;
 b) si applica, di regola, sulle spese riconosciute computabili dalla Confederazione;
+c) è almeno pari, laddove esiste, al contributo federale;
 Art. modificato dalla L 24.1.2017; in vigore dal 1.4.2017 - BU 2017, 39; precedente modifica: BU 2006,
 554.
 34 Titolo introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
@@ -376,10 +373,8 @@ Art. modificato dalla L 24.1.2017; in vigore dal 1.4.2017 - BU 2017, 39; precede
 6
 
 416.100
-c)
 d)
 
-è almeno pari, laddove esiste, al contributo federale;
 raggiunge al massimo l’aliquota del 50%, riservati gli oneri per il personale che possono essere
 rimborsati integralmente;
 e) è commisurato all’importanza delle attività, alle potenzialità del promotore e alle disponibilità a
@@ -405,12 +400,11 @@ b) le disposizioni degli accordi intercantonali;
 c) contratti di prestazione stipulati con gli enti beneficiari.
 3Nel caso di attività prevalentemente finanziate dal Cantone, quest’ultimo può decidere di non
 procedere ad alcun riversamento.
-4Il 10% del montante annuo dei contributi forfetari della Confederazione è versato in un fondo per il
-finanziamento degli investimenti effettuati dal Cantone o da terzi.
+4…40
 Riduzione, rifiuto e restituzione di sussidi
-Art. 3540 Nel quadro dei compiti di vigilanza il Cantone può rifiutare, ridurre o farsi restituire sussidi.
+Art. 3541 Nel quadro dei compiti di vigilanza il Cantone può rifiutare, ridurre o farsi restituire sussidi.
 Fondo cantonale per la formazione professionale
-Art. 3641 1Per promuovere, organizzare e gestire la formazione professionale di base, superiore
+Art. 3642 1Per promuovere, organizzare e gestire la formazione professionale di base, superiore
 e continua il Consiglio di Stato, d’intesa con le organizzazioni del mondo del lavoro di importanza
 cantonale (OML) può istituire un Fondo cantonale generale e dichiararne obbligatoria la
 partecipazione di tutte le aziende astrette al pagamento di contributi in base alla legislazione
@@ -430,8 +424,9 @@ Alimentazione del fondo
 
 Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-40 Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-41 Art. modificato dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246; precedente modifica: BU 2006,
+40 Cpv. abrogato dalla L 6.11.2023; in vigore dal 1.2.2024 - BU 2024, 11.
+41 Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+42 Art. modificato dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246; precedente modifica: BU 2006,
 554.
 38
 39
@@ -439,7 +434,7 @@ Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 7
 
 416.100
-Art. 36a42 1Il Fondo cantonale generale è alimentato dalle aziende mediante un contributo calcolato
+Art. 36a43 1Il Fondo cantonale generale è alimentato dalle aziende mediante un contributo calcolato
 in ragione di un’aliquota sui salari soggetti all’imposizione AVS, variante da un minimo di 0.9 per
 mille a un massimo di 2.9 per mille.
 2Il contributo è riscosso dalle casse di compensazione AVS/AI/IPG (in seguito casse) presso le
@@ -448,7 +443,7 @@ aziende a esse affiliate, a esclusivo carico dei datori di lavoro, e riversato a
 sull’assicurazione per la vecchiaia e per i superstiti.
 4Per i compiti svolti a norma della presente legge le casse sono pagate con un’adeguata indennità.
 Esenzione
-Art. 36b43 1Richiamato l’art. 60 cpv. 6 della legge federale sulla formazione professionale del 13
+Art. 36b44 1Richiamato l’art. 60 cpv. 6 della legge federale sulla formazione professionale del 13
 dicembre 2002, le aziende che partecipano già alla formazione professionale per il tramite di
 contributi versati a un’associazione, che alimentano un fondo a favore della formazione
 professionale, che finanziano un fondo paritetico cantonale o che possono fornire la prova della
@@ -458,23 +453,23 @@ i Fondi o le aziende stesse offrano prestazioni almeno analoghe a quelle del Fon
 2L’esonero parziale o totale al pagamento del contributo deve essere richiesto dalle organizzazioni
 del mondo del lavoro della professione o del settore professionale.
 Partecipazione del Cantone
-Art. 36c44 Il Cantone partecipa con il suo contributo, secondo i criteri dell’art. 32, alle misure al
+Art. 36c45 Il Cantone partecipa con il suo contributo, secondo i criteri dell’art. 32, alle misure al
 beneficio del finanziamento del fondo.
 Gestione del fondo
-Art. 36d45 1Gli averi del fondo sono gestiti in un conto di bilancio del Cantone.
+Art. 36d46 1Gli averi del fondo sono gestiti in un conto di bilancio del Cantone.
 2La gestione del fondo è affidata a una commissione tripartita, nominata dal Consiglio di Stato, di
 rappresentanti delle OML imprenditoriali e sindacali e del Cantone, con il compito, con la
 maggioranza qualificata di 7/9 dei membri, di:
 a) definire annualmente l’aliquota sulla massa salariale;
 b) stabilire le misure al beneficio del finanziamento del fondo;
-c) decidere le esenzioni parziali o totali dal pagamento e il loro grado.46
+c) decidere le esenzioni parziali o totali dal pagamento e il loro grado.47
 Risarcimento di danni
-Art. 36e47 Danni causati dai datori di lavoro, che violano intenzionalmente o per negligenza le
+Art. 36e48 Danni causati dai datori di lavoro, che violano intenzionalmente o per negligenza le
 prescrizioni sul fondo, sono risarciti da essi al fondo per il tramite della rispettiva cassa, applicando
 per analogia le disposizioni in materia della legislazione federale sull’assicurazione per la vecchiaia
 e per i superstiti.
 Regolamento d’applicazione
-Art. 36f48 Il Consiglio di Stato emana il regolamento sul fondo che disciplina segnatamente:
+Art. 36f49 Il Consiglio di Stato emana il regolamento sul fondo che disciplina segnatamente:
 a) l’assoggettamento delle aziende, ai sensi della legislazione sull’AVS, o la loro esenzione
 parziale o totale;
 b) le modalità di richiesta di finanziamento di misure da parte del fondo;
@@ -489,25 +484,25 @@ fondo, nell’ordine, riservata l’azione penale nei casi gravi:
 g) l’entrata in vigore e la durata.
 Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
 Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
-44 Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
 45 Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
-46 Cpv. modificato dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 67.
-47 Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
+46 Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
+47 Cpv. modificato dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 67.
 48 Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
-42
+49 Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
 43
+44
 
 8
 
 416.100
 
 Capitale iniziale
-Art. 36g49 Al fondo è attribuita una dotazione di cassa iniziale di 6’000'000.-- di franchi versata dal
+Art. 36g50 Al fondo è attribuita una dotazione di cassa iniziale di 6’000'000.-- di franchi versata dal
 Cantone nel relativo conto di bilancio.
-Capitolo ottavo50
+Capitolo ottavo51
 Commissione cantonale per la formazione professionale
 Commissione cantonale per la formazione professionale
-Art. 3751 1Il Consiglio di Stato nomina ogni quattro anni una commissione cantonale per la
+Art. 3752 1Il Consiglio di Stato nomina ogni quattro anni una commissione cantonale per la
 formazione professionale, comprendente in particolare rappresentanti delle OML, padronali e
 sindacali, e delle scuole professionali (docenti, apprendisti o studenti), con il compito, per tutto
 quanto riguarda il campo d’applicazione della legge, di:
@@ -516,10 +511,10 @@ b) pronunciarsi a titolo consultivo sulle questioni di carattere generale;
 c) proporre misure di adeguamento e di riforma del sistema.
 2La Commissione è organo consultivo del Consiglio di Stato anche in materia di orientamento
 scolastico e professionale.
-Capitolo nono52
+Capitolo nono53
 Rimedi giuridici
 Autorità di ricorso
-Art. 3853 1Per i rimedi di diritto si applicano per analogia le disposizioni della legge della scuola
+Art. 3854 1Per i rimedi di diritto si applicano per analogia le disposizioni della legge della scuola
 del 1° febbraio 1990.
 2Contro le valutazioni degli esami finali di tirocinio o in materia di conseguimento di titoli o di
 abilitazioni cantonali è dato reclamo all’autorità che ha emesso la decisione; la decisione su reclamo
@@ -527,39 +522,25 @@ abilitazioni cantonali è dato reclamo all’autorità che ha emesso la decision
 con ricorso al Tribunale cantonale amministrativo.
 3Nelle procedure di reclamo e di ricorso in materia di valutazioni scolastiche e esami non vi sono
 ferie. Il ricorso non ha effetto sospensivo.
-Capitolo decimo54
+Capitolo decimo55
 Disposizioni finali
 Norme finali
-Art. 3955 1Trascorso il termine per l’esercizio del diritto di referendum, la presente legge,
+Art. 3956 1Trascorso il termine per l’esercizio del diritto di referendum, la presente legge,
 unitamente al suo allegato di modifica e di abrogazione di altre leggi, è pubblicata nel Bollettino
 ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore.56
+2Il Consiglio di Stato fissa la data dell’entrata in vigore.57
 Pubblicata nel BU 1998, 327.
-La denominazione dei titoli è stata modificata in capitoli dalla L 17.10.2006; in vigore dal 1.1.2007 BU 2006, 554.
-Norma transitoria: BU 2015, 35 (17 dicembre 2014)57
+
 Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
 Capitolo introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-51 Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-52 Capitolo introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-53 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 245; precedenti modifiche: BU 2006,
+52 Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+53 Capitolo introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+54 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 245; precedenti modifiche: BU 2006,
 554; BU 2009, 27; BU 2013, 474.
-54 Capitolo introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-55 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-56 Entrata in vigore: 1° settembre 1998 - BU 1998, 333.
-57 Norma transitoria introdotta dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 35.
-49
+55 Capitolo introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+56 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+57 Entrata in vigore: 1° settembre 1998 - BU 1998, 333.
 50
+51
 
 9
-
-416.100
-Il fondo cantonale per la formazione professionale versa per l’anno 2015 un contributo straordinario
-al Cantone Ticino pari a 1’600’000.– franchi.
-Norma transitoria: BU 2016, 448 (20 settembre 2016)58
-L’applicazione dell’art. 34 cpv. 4 è sospesa per gli anni 2017, 2018 e 2019.
-
-58
-
-10
-
-Norma transitoria introdotta dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 448.
