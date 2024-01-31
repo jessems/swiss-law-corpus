@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.284"
 title: "Personalreglement der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2021-02-01"
-source: "https://www.lexfind.ch/tolv/213248/de"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/237923/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18035"
 format: "pdf"
 ---
@@ -13,10 +13,9 @@ format: "pdf"
 
 Personalreglement der Thurgauisch-Schaffhauserischen
 Maturitätsschule für Erwachsene
-vom 4. Dezember 2013 (Stand 1. Februar 2021)
+vom 4. Dezember 2013 (Stand 1. Februar 2024)
 
-Erlassen von der Aufsichtskommission der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene gestützt auf § 6 Abs. 2 lit. a der Vereinbarung über die
-Thurgauisch-Schaffhauserische Maturitätsschule für Erwachsene1). *
+Erlassen von der Aufsichtskommission der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene. *
 § 1
 Geltungsbereich
 1 Dieses Reglement legt die Anstellungsbedingungen für die öffentlich-rechtlich
@@ -41,14 +40,15 @@ sinngemäss.
 sinngemäss: *
 1. * § 1 und § 8 - § 11 der Verordnung des Grossen Rates über die Besoldung der
 Lehrpersonen sowie
-2. * die Bestimmungen der Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Berufsfach- und Mittelschulen (RSV BM) 2),
+2. * die Bestimmungen der Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Berufsfach- und Mittelschulen (RSV BM) 1),
 ausser § 31 bis § 32, § 34, § 37 bis § 40, § 43 bis § 48, § 52 sowie § 55 bis
 § 63.
-
+§ 2bis *
+Schulleitung
+1 Die Schulleitung besteht aus dem Rektor oder der Rektorin, einem Prorektor oder
+einer Prorektorin und einem Leiter oder einer Leiterin Administration.
 1)
-2)
 
-RB 413.28
 RB 413.141
 
 * Änderungstabelle am Schluss des Erlasses
@@ -56,15 +56,8 @@ RB 413.141
 1
 
 413.284
-§ 2bis *
 
 Personalreglement Maturitätsschule für Erwachsene TG/SH
-
-Schulleitung
-
-Die Schulleitung besteht aus dem Rektor oder der Rektorin, einem Prorektor oder
-einer Prorektorin und einem Leiter oder einer Leiterin Administration.
-1
 
 § 3
 Anstellung und Personalführung *
@@ -96,18 +89,16 @@ Anstellung für mindestens eine Kursdauer. Ohne Unterbruch können Lehrpersonen 
 befristet angestellt werden.
 2. * Die übrigen Mitarbeiter und Mitarbeiterinnen können bis zu zwei Jahre befristet angestellt werden. Eine Befristung ist insbesondere bei zeitlich eingrenzbaren Projekten, zur Überbrückung von ausserordentlichem Arbeitsanfall oder
 längerer Absenzen infolge Krankheit oder Unfall vorzusehen.
+2bis Die Weiterführung oder Nichtweiterführung von befristeten Anstellungen wird
+der Lehrperson nach Vorliegen der definitiven Klassenzahlen und Fächerführung
+schriftlich bis zum 30. Juni für das Herbstsemester beziehungsweise bis zum 31. Dezember für das Frühlingssemester mitgeteilt, bei Passerellenkursen bis 30. Juni. *
+3 … *
 
 2
 
 Personalreglement Maturitätsschule für Erwachsene TG/SH
 
 413.284
-
-Die Weiterführung oder Nichtweiterführung von befristeten Anstellungen wird
-der Lehrperson nach Vorliegen der definitiven Klassenzahlen und Fächerführung
-schriftlich bis zum 30. Juni für das Herbstsemester beziehungsweise bis zum 31. Dezember für das Frühlingssemester mitgeteilt, bei Passerellenkursen bis 30. Juni. *
-3 … *
-2bis
 
 § 6
 Pensum und Beschäftigungsgrad
@@ -142,6 +133,9 @@ Qualifikation und Besoldungsanpassung Lehrpersonen
 1 Die Qualifikation der Lehrpersonen erfolgt durch regelmässige Standortbestimmungen gemäss § 49ff. RSV BM.
 2 Besoldungserhöhungen setzen in der Beurteilung der Leistungen der Lehrperson
 das Qualifikationsprädikat «gut» voraus.
+3 Wurde das Qualifikationsprädikat «ungenügend» erteilt, erfolgt keine Besoldungserhöhung. Fällt die Qualifikation bei einer nächsten Standortbestimmung mit dem
+Prädikat «gut» aus, erfolgt der Lohnaufstieg auf der Basis der zuletzt bezogenen Besoldung.
+4 Die lohnwirksame Qualifikation gilt bis zur nächsten Standortbestimmung.
 
 1)
 
@@ -153,11 +147,6 @@ RB 177.22
 
 Personalreglement Maturitätsschule für Erwachsene TG/SH
 
-Wurde das Qualifikationsprädikat «ungenügend» erteilt, erfolgt keine Besoldungserhöhung. Fällt die Qualifikation bei einer nächsten Standortbestimmung mit dem
-Prädikat «gut» aus, erfolgt der Lohnaufstieg auf der Basis der zuletzt bezogenen Besoldung.
-4 Die lohnwirksame Qualifikation gilt bis zur nächsten Standortbestimmung.
-3
-
 § 7b *
 Anhörungsverfahren
 1 Bei einer ungenügenden Beurteilung kann die Lehrperson innert zehn Tagen nach
@@ -167,6 +156,10 @@ der Aufsichtskommission verlangen und ein schriftlich begründetes Begehren einr
 Der Ausschuss kann die Lehrperson, Mitglieder der Schulleitung sowie ausnahmsweise aussenstehende Fachpersonen anhören.
 3 Der Ausschuss der Aufsichtskommission erlässt eine schriftliche Empfehlung zu
 Handen des Rektors oder der Rektorin. Die Empfehlung wird der Lehrperson mitgeteilt.
+§ 7c *
+Spezielle Leistungen
+1 Die Aufsichtskommission kann die Ausrichtung von speziellen Leistungen für das
+Personal festlegen. Es gibt keinen Rechtsanspruch auf Bezug dieser speziellen Leistungen.
 § 8
 Rechtsschutz
 1 Gegen personalrechtliche Entscheide des Rektors oder der Rektorin steht der Rekurs bei der Aufsichtskommission offen.
@@ -185,6 +178,7 @@ Personalreglement Maturitätsschule für Erwachsene TG/SH
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Ingress
 Ingress
 Ingress
 § 2 Abs. 2
@@ -207,12 +201,14 @@ Ingress
 § 6 Abs. 2
 § 7a
 § 7b
+§ 7c
 §9
 
 Beschluss
 04.12.2013
 24.05.2019
 25.11.2020
+20.11.2023
 24.05.2019
 25.11.2020
 24.05.2019
@@ -233,12 +229,14 @@ Beschluss
 24.05.2019
 25.11.2020
 25.11.2020
+20.11.2023
 24.05.2019
 
 Inkrafttreten
 01.02.2014
 01.08.2019
 01.02.2021
+01.02.2024
 01.08.2019
 01.02.2021
 01.08.2019
@@ -259,10 +257,12 @@ Inkrafttreten
 01.08.2019
 01.02.2021
 01.02.2021
+01.02.2024
 01.08.2019
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -285,12 +285,14 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+eingefügt
 aufgehoben
 
 Amtsblatt
 4/2014
 29/2019
 5/2021
+10/2024
 29/2019
 5/2021
 29/2019
@@ -311,6 +313,7 @@ Amtsblatt
 29/2019
 5/2021
 5/2021
+10/2024
 29/2019
 
 5
