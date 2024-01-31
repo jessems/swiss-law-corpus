@@ -4,8 +4,8 @@ sr: "916.402"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/803"
 title: "Ordonnance du 16 novembre 2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire public"
 lang: "fr"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/803/20120601/fr/xml/fedlex-data-admin-ch-eli-cc-2011-803-20120601-fr-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/803/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2011-803-20240201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire public
 
-du 16 novembre 2011 (Etat le 1<sup>er</sup> juin 2012)
+du 16 novembre 2011 (État le 1<sup>er</sup> février 2024)
 
 Le Conseil fédéral suisse,
 
@@ -36,11 +36,11 @@ La présente ordonnance fixe les exigences de la formation de base, de la format
 
 ###### Art. 2 Principes
 
-<sup>1</sup> Quiconque exerce l’une des fonctions visées à l’art. 1 doit être titulaire du certificat de capacité requis. Les personnes visées à l’art. 1, let. b à f, doivent avoir obtenu leur certificat de capacité au plus tard trois ans après leur entrée en fonction.
+<sup>1</sup> Quiconque exerce l’une des fonctions visées à l’art. 1 doit être titulaire du diplôme fédéral[^4] requis. Les personnes visées à l’art. 1, let. b à f, doivent avoir obtenu leur diplôme fédéral au plus tard trois ans après leur entrée en fonction.
 
-<sup>2</sup> Les vétérinaires cantonaux doivent être au moins titulaires du certificat de capacité de vétérinaire officiel.
+<sup>2</sup> Les vétérinaires cantonaux doivent être au moins titulaires du diplôme fédéral de vétérinaire officiel.
 
-<sup>3</sup> Le certificat de capacité est délivré à quiconque a suivi la formation qualifiante correspondante et réussi l’examen.
+<sup>3</sup> Le diplôme fédéral est délivré à quiconque a suivi la formation qualifiante correspondante et réussi l’examen.
 
 <sup>4</sup> Quiconque exerce l’une des fonctions visées à l’art. 1 a l’interdiction d’exercer d’autres activités susceptibles de conduire à un conflit d’intérêts.
 
@@ -54,7 +54,7 @@ La présente ordonnance fixe les exigences de la formation de base, de la format
 
 <sup>3</sup> Les experts officiels exercent les tâches du secteur vétérinaire public qui ne doivent pas nécessairement être accomplies par des vétérinaires officiels.
 
-<sup>4</sup> Les assistants officiels affectés au contrôle des animaux avant l’abattage et au contrôle des viandes exercent les tâches du secteur vétérinaire public pour lesquelles ils sont habilités par l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et le contrôle des viandes[^4]. Ils sont placés sous la direction d’un vétérinaire officiel.
+<sup>4</sup> Les assistants officiels affectés au contrôle des animaux avant l’abattage et au contrôle des viandes exercent les tâches du secteur vétérinaire public pour lesquelles ils sont habilités par l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et le contrôle des viandes[^5]. Ils sont placés sous la direction d’un vétérinaire officiel.
 
 <sup>5</sup> Les assistants officiels affectés à d’autres tâches exercent au sein du secteur vétérinaire public des tâches qui ne sont réservées ni aux vétérinaires officiels, ni aux experts officiels, ni aux assistants officiels affectés au contrôle des animaux avant l’abattage et au contrôle des viandes. Ils sont placés sous la direction d’un vétérinaire officiel.
 
@@ -66,7 +66,7 @@ La présente ordonnance fixe les exigences de la formation de base, de la format
 
 ###### Art. 5 Délégation de tâches à des vétérinaires non officiels
 
-Le vétérinaire cantonal peut confier à des vétérinaires non officiels le contrôle des animaux avant l’abattage et le contrôle des viandes dans les établissements de faible capacité au sens de l’art. 3, let. l, de l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et le contrôle des viandes[^5], de même que d’autres tâches, à titre exceptionnel et dans des cas justifiés, à condition que ces vétérinaires aient les qualifications suffisantes pour les effectuer.
+Le vétérinaire cantonal peut confier à des vétérinaires non officiels le contrôle des animaux avant l’abattage et le contrôle des viandes dans les établissements de faible capacité au sens de l’art. 3, let. l, de l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et le contrôle des viandes[^6], de même que d’autres tâches, à titre exceptionnel et dans des cas justifiés, à condition que ces vétérinaires aient les qualifications suffisantes pour les effectuer.
 
 # Section 2 Formation de base, formation qualifiante et formation continue
 
@@ -77,9 +77,15 @@ Le vétérinaire cantonal peut confier à des vétérinaires non officiels le co
 Quiconque veut exercer l’une des fonctions visées à l’art. 1, let. a à c, doit être titulaire:
 
 - a. du diplôme fédéral de médecine vétérinaire; ou
-- b. d’un diplôme étranger de médecine vétérinaire reconnu conformément à l’art. 15 de la loi fédérale du 23 juin 2006 sur les professions médicales universitaires[^6].
+- b. d’un diplôme étranger de médecine vétérinaire reconnu conformément à l’art. 15 de la loi fédérale du 23 juin 2006 sur les professions médicales universitaires[^7].
 
-<sup>2</sup> Quiconque veut exercer la fonction d’expert officiel doit avoir obtenu un diplôme dans une profession médicale visée par la loi sur les professions médicales ou avoir achevé des études au niveau master dans une université ou dans une haute école spécialisée reconnues par la Commission d’examens du secteur vétérinaire public (commission d’examens; art. 15).
+<sup>2</sup>
+
+Quiconque veut exercer la fonction d’expert officiel doit avoir obtenu:
+
+- a. un diplôme dans une profession médicale visée par la loi sur les professions médicales;
+- b. un diplôme délivré par une université ou une haute école spécialisée à l’issue d’un cycle bachelor au moins et reconnu par la Commission d’examens du secteur vétérinaire public (commission d’examens), ou
+- c. un diplôme d’assistant officiel et justifier de 5 ans d’expérience professionnelle (à temps plein ou partiel) dans le domaine d’exécution concerné.[^8]
 
 <sup>3</sup> Quiconque veut exercer la fonction d’assistant officiel affecté au contrôle des animaux avant l’abattage et au contrôle des viandes doit avoir achevé une formation professionnelle de base dans le secteur agricole ou alimentaire. La commission d’examens peut reconnaître d’autres formations professionnelles de base.
 
@@ -127,12 +133,12 @@ La réception des épreuves est assurée par la commission d’examens ou par le
 
 Les prestations sont notées comme suit:
 
-- [tab] 6 = très bien
-- [tab] 5 = bien
-- [tab] 4 = suffisant
-- [tab] 3 = insuffisant
-- [tab] 2 = faible
-- [tab] 1 = très faible
+- 6 = très bien
+- 5 = bien
+- 4 = suffisant
+- 3 = insuffisant
+- 2 = faible
+- 1 = très faible
 
 <sup>3</sup> Les demi-notes sont admises.
 
@@ -156,7 +162,7 @@ Un candidat qui échoue à une épreuve peut repasser celle-ci deux fois.
 
 <sup>1</sup> Le Conseil fédéral institue une commission d’examens.
 
-<sup>2</sup> La commission d’examens se compose de quinze membres au plus. L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^7], les vétérinaires cantonaux et les vétérinaires officiels doivent être représentés par une personne au moins.
+<sup>2</sup> La commission d’examens se compose de quinze membres au plus. L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^9], les vétérinaires cantonaux et les vétérinaires officiels doivent être représentés par une personne au moins.
 
 <sup>3</sup> L’OSAV assure la présidence et le secrétariat.
 
@@ -182,7 +188,7 @@ La commission d’examens a les tâches suivantes:
 
 ###### Art. 17 Indemnités
 
-<sup>1</sup> Les indemnités des membres de la commission d’examens sont régies par l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^8].
+<sup>1</sup> Les indemnités des membres de la commission d’examens sont régies par l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^10].
 
 <sup>2</sup> Les indemnités des experts sont fixées, par analogie, selon le type d’indemnisation S3 visé à l’annexe 2, ch. 1.1, de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration.
 
@@ -190,11 +196,43 @@ La commission d’examens a les tâches suivantes:
 
 ###### Art. 18
 
-<sup>1</sup> Les émoluments d’examens et les émoluments de la formation qualifiante sont fixés à l’art. 24*a* de l’ordonnance du 30 octobre 1985 sur les émoluments de l’OSAV[^9].
+<sup>1</sup> Les émoluments d’examens et les émoluments de la formation qualifiante sont fixés à l’art. 24*a* de l’ordonnance du 30 octobre 1985 sur les émoluments de l’OSAV[^11].
 
 <sup>2</sup> L’éventuel découvert du coût des formations qualifiantes et des formations continues est supporté par moitié par la Confédération et les cantons.
 
 <sup>3</sup> La participation financière de chaque canton est calculée à parts égales en fonction de sa population et de ses unités de gros bétail.
+
+# Section 5a[^12] Données personnelles
+
+###### Art. 18a Enregistrement et traitement des données personnelles
+
+<sup>1</sup> Les données personnelles collectées dans le contexte de la formation des personnes chargées des contrôles officiels sont enregistrées sur la plateforme d’apprentissage de l’OSAV.
+
+<sup>2</sup> L’OSAV peut traiter les données personnelles visées à l’annexe 3.
+
+###### Art. 18b Droits des personnes concernées
+
+<sup>1</sup> Les droits des personnes dont les données sont traitées par l’OSAV, notamment les droits d’accès, de rectification et de destruction, sont régis par la loi fédérale du 25 septembre 2020 sur la protection des données[^13].
+
+<sup>2</sup> Si la personne concernée veut faire valoir ses droits, elle doit justifier de son identité et adresser une demande écrite à l’OSAV.
+
+###### Art. 18c Échange de données
+
+L’OSAV peut échanger les données suivantes:
+
+- a. avec les commissions d’examens: les données visées à l’annexe 3;
+- b. avec les autorités d’exécution du canton dans lequel la personne est employée: les notes d’examen et les évaluations;
+- c. avec les participants aux programmes de formation visés à l’art. 62 de l’ordonnance du 27 mai 2020 sur l’exécution de la législation sur les denrées alimentaires[^14] et les intervenants: les données personnelles non sensibles.
+
+###### Art. 18d Conservation et destruction
+
+<sup>1</sup> Les données ne sont conservées que le temps requis pour atteindre le but de leur traitement.
+
+<sup>2</sup> Elles sont effacées dès que les conditions préalables au but de leur traitement ne sont plus réunies. Les données interdépendantes enregistrées dans un système d’information sont effacées en bloc dès que les conditions préalables au but du traitement de toutes les données concernées ne sont plus réunies.
+
+<sup>3</sup> Les données qui ne sont plus nécessaires sont proposées aux Archives fédérales avec les documents qui s’y rattachent. Les données et les documents que les Archives fédérales jugent sans valeur archivistique sont détruits.
+
+<sup>4</sup> L’archivage des données est régi par les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage[^15].
 
 # Section 6 Dispositions finales
 
@@ -204,9 +242,9 @@ L’abrogation et la modification du droit en vigueur sont réglées à l’anne
 
 ###### Art. 20 Dispositions transitoires
 
-<sup>1</sup> Les certificats de capacité délivrés conformément à l’ordonnance du 24 janvier 2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public[^10] restent valables.
+<sup>1</sup> Les certificats de capacité délivrés conformément à l’ordonnance du 24 janvier 2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public[^16] restent valables.
 
-<sup>2</sup> Pour les personnes qui ont commencé leur formation qualifiante avant l’entrée en vigueur de la présente ordonnance, l’art. 6 de l’ordonnance du 24 janvier 2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public s'applique.
+<sup>2</sup> Pour les personnes qui ont commencé leur formation qualifiante avant l’entrée en vigueur de la présente ordonnance, l’art. 6 de l’ordonnance du 24 janvier 2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public s’applique.
 
 <sup>3</sup> Les personnes qui, au moment de l’entrée en vigueur de la présente ordonnance, sont à trois ans au plus de l’âge ordinaire de la retraite AVS ne doivent pas suivre de formation qualifiante.
 
@@ -214,7 +252,7 @@ L’abrogation et la modification du droit en vigueur sont réglées à l’anne
 
 <sup>5</sup> Les personnes qui, au moment de l’entrée en vigueur de la présente ordonnance, exercent l’une des fonctions visées à l’art. 1, let. b à f, doivent passer l’examen sanctionnant leur formation qualifiante au plus tard trois ans après l’entrée en vigueur de la présente ordonnance.
 
-<sup>6</sup> L’OSAV et les vétérinaires cantonaux peuvent accorder la reconnaissance aux personnes visées à l’art. 20, al. 4, de l’ordonnance du 24 janvier 2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public jusqu'au 31 mars 2012.
+<sup>6</sup> L’OSAV et les vétérinaires cantonaux peuvent accorder la reconnaissance aux personnes visées à l’art. 20, al. 4, de l’ordonnance du 24 janvier 2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public jusqu’au 31 mars 2012.
 
 ###### Art. 21 Entrée en vigueur
 
@@ -230,7 +268,7 @@ Annexe 1
 
 ### 1.1 Formation qualifiante
 
-<sup>1</sup> Quiconque souhaite obtenir le certificat de capacité de vétérinaire officiel doit justifier d’une formation qualifiante pratique d’au moins 80 jours ouvrables. Le candidat doit:
+<sup>1</sup> Quiconque souhaite obtenir le diplôme fédéral de vétérinaire officiel doit justifier d’une formation qualifiante pratique d’au moins 80 jours ouvrables. Le candidat doit:
 
 - a. avoir effectué des travaux administratifs et des contrôles pendant au moins 10 jours ouvrables dans un ou plusieurs services vétérinaires cantonaux;
 - b. avoir vérifié dans des unités d’élevage, des abattoirs et d’autres établissements si les législations pertinentes pour le secteur vétérinaire public y sont appliquées; et
@@ -264,7 +302,7 @@ L’examen est sanctionné par six notes et comprend:
 
 <sup>2</sup> Le candidat joint les documents suivants à l’inscription visée à l’al. 1:
 
-- a. l’attestation de fin d'études;
+- a. l’attestation de fin d’études;
 - b. les pièces justificatives de sa formation qualifiante théorique ou, le cas échéant, la dispense de la commission d’examens.
 
 <sup>3</sup> La commission d’examens décide de l’admission d’un candidat aux épreuves visées au ch. 1.2, let. a à c et f.
@@ -279,9 +317,9 @@ L’examen est sanctionné par six notes et comprend:
 
 ### 2.1 Formation qualifiante
 
-Quiconque souhaite obtenir le certificat de capacité de vétérinaire officiel dirigeant doit:
+Quiconque souhaite obtenir le diplôme fédéral de vétérinaire officiel dirigeant doit:
 
-- a. être titulaire du certificat de capacité de vétérinaire officiel;
+- a. être titulaire du diplôme fédéral de vétérinaire officiel;
 - b. avoir exercé pendant au moins deux ans la fonction de vétérinaire officiel;
 - c. pouvoir justifier d’une formation qualifiante pratique d’au moins 25 jours ouvrables durant laquelle il a eu un aperçu de l’activité administrative de l’OSAV ou de celle d’un ou de plusieurs offices cantonaux;
 - d. justifier d’une formation qualifiante théorique en conduite du personnel, gestion d’entreprise et gestion des crises; et
@@ -301,7 +339,7 @@ L’examen est sanctionné par trois notes et comprend:
 
 <sup>2</sup> Le candidat joint les documents suivants à son inscription:
 
-- a. l’attestation de fin d'études et les certificats de capacité visés par la présente ordonnance qu’il a déjà obtenus;
+- a. l’attestation de fin d’études et les certificats de capacité visés par la présente ordonnance qu’il a déjà obtenus;
 - b. les pièces justificatives de sa formation qualifiante pratique et théorique ou, le cas échéant, la dispense de la commission d’examens.
 
 <sup>3</sup> La commission d’examens décide de l’admission du candidat à l’examen.
@@ -310,7 +348,7 @@ L’examen est sanctionné par trois notes et comprend:
 
 ### 3.1 Formation qualifiante
 
-<sup>1</sup> Quiconque souhaite obtenir le certificat de capacité d’expert officiel doit justifier d’une formation qualifiante pratique. Cette formation d’une durée minimale de 30 jours ouvrables porte sur l’activité administrative et l’activité de contrôle et fournit des connaissances sur la manière d’effectuer les tâches d’exécution dans le domaine spécifique.
+<sup>1</sup> Quiconque souhaite obtenir le diplôme fédéral d’expert officiel doit justifier d’une formation qualifiante pratique. Cette formation d’une durée minimale de 30 jours ouvrables porte sur l’activité administrative et l’activité de contrôle et fournit des connaissances sur la manière d’effectuer les tâches d’exécution dans le domaine spécifique.
 
 <sup>2</sup> La personne concernée doit justifier en outre d’une formation qualifiante théorique fournissant, dans le domaine spécifique et pour les types d’établissements concernés, des connaissances de la législation sur les épizooties, les denrées alimentaires, la protection des animaux et les produits thérapeutiques, y compris les procédures administrative et pénale, et des connaissances techniques approfondies.
 
@@ -330,7 +368,7 @@ L’examen est sanctionné par trois notes et comprend:
 
 <sup>2</sup> Le candidat joint à l’inscription visée à l’al. 1 les documents suivants:
 
-- a. l’attestation de fin d'études;
+- a. l’attestation de fin d’études;
 - b. les pièces justificatives de sa formation qualifiante théorique ou, le cas échéant, la dispense de la commission d’examens.
 
 <sup>3</sup> La commission d’examens décide de l’admission du candidat aux épreuves visées au ch. 3.2, let. a et b.
@@ -347,7 +385,7 @@ L’examen est sanctionné par trois notes et comprend:
 
 #### 4.1.1 Formation qualifiante
 
-<sup>1</sup> Quiconque souhaite obtenir le certificat de capacité d’assistant officiel affecté au contrôle des animaux avant l’abattage et au contrôle des viande**s** doit justifier d’une formation qualifiante théorique et pratique de 20 jours ouvrables et d’une phase d’approfondissement des connaissances de 80 jours ouvrables concernant:
+<sup>1</sup> Quiconque souhaite obtenir le diplôme fédéral d’assistant officiel affecté au contrôle des animaux avant l’abattage et au contrôle des viande**s** doit justifier d’une formation qualifiante théorique et pratique de 20 jours ouvrables et d’une phase d’approfondissement des connaissances de 80 jours ouvrables concernant:
 
 - a. les points essentiels de la législation sur les denrées alimentaires, les épizooties et la protection des animaux, dans la mesure où ils sont pertinents pour le contrôle des animaux avant l’abattage et le contrôle des viandes;
 - b. l’anatomie et les altérations pathologiques dans la mesure où ces matières sont pertinentes pour le contrôle des animaux avant l’abattage et le contrôle des viandes;
@@ -356,7 +394,7 @@ L’examen est sanctionné par trois notes et comprend:
 
 <sup>2</sup> Les volets pratique et théorique de la formation qualifiante sont placés sous la direction d’un vétérinaire officiel.
 
-<sup>3</sup> Durant les 80 jours d’approfondissement des connaissances, les personnes en formation peuvent exercer, sous la surveillance d’un vétérinaire officiel, les activités mentionnées à l’art. 57 de l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et le contrôle des viandes[^11].
+<sup>3</sup> Durant les 80 jours d’approfondissement des connaissances, les personnes en formation peuvent exercer, sous la surveillance d’un vétérinaire officiel, les activités mentionnées à l’art. 57 de l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et le contrôle des viandes[^17].
 
 #### 4.1.2 Formation qualifiante spécifique de l’entreprise
 
@@ -385,7 +423,7 @@ L’examen est sanctionné par trois notes et comprend:
 
 #### 4.2.1 Formation qualifiante
 
-<sup>1</sup> Quiconque souhaite obtenir le certificat de capacité d’assistant officiel affecté à d’autres tâches doit justifier d’une formation qualifiante d’au moins 30 jours ouvrables.
+<sup>1</sup> Quiconque souhaite obtenir le diplôme fédéral d’assistant officiel affecté à d’autres tâches doit justifier d’une formation qualifiante d’au moins 30 jours ouvrables.
 
 <sup>2</sup> La formation qualifiante visée à l’al. 1 comporte:
 
@@ -407,7 +445,7 @@ L’examen est sanctionné par trois notes et comprend:
 
 <sup>2</sup> Le candidat joint les documents suivants à son inscription:
 
-- a. l’attestation de fin d'études ou l'attestation de fin de sa formation professionnelle de base;
+- a. l’attestation de fin d’études ou l’attestation de fin de sa formation professionnelle de base;
 - b. les pièces justificatives de sa formation qualifiante pratique et théorique ou, le cas échéant, la dispense de la commission d’examens.
 
 <sup>3</sup> La commission d’examens décide de l’admission du candidat à l’examen.
@@ -420,24 +458,66 @@ I
 
 # Abrogation du droit en vigueur
 
-L’ordonnance du 24 janvier 2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public[^12] est abrogée.
+L’ordonnance du 24 janvier 2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public[^18] est abrogée.
 
 II
 
 # Modification du droit en vigueur
 
-...[^13]
+…[^19]
+
+Annexe 3
+
+(art. 18*a* et 18*c*, let. a)
+
+# Données personnelles traitées dans le cadre de la présente ordonnance
+
+## Liste des données
+
+| Désignation | Les données avec * peuvent être échangées avec les intervenants et les participants | Les données avec ** sont effacées après obtention du diplôme | Droits d’accès |
+|---|---|---|---|
+| Nom | * |  | OSAV |
+| Prénom | * |  | OSAV |
+| Genre |  |  | OSAV |
+| Date de naissance |  |  | OSAV |
+| Lieu d’origine |  |  | OSAV |
+| Numéro AVS |  |  | OSAV |
+| Adresse professionnelle | * |  | OSAV |
+| Adresse de facturation |  |  | OSAV |
+| Adresse privée |  |  | OSAV |
+| Numéro de téléphone professionnel | * |  | OSAV |
+| Numéro de téléphone privé |  |  | OSAV |
+| Adresse e-mail | * |  | OSAV |
+| Employeur | * |  | OSAV |
+| Curriculum vitæ |  | ** | OSAV |
+| Diplômes précédents |  | ** | OSAV |
+| Reconnaissances du diplôme |  |  | OSAV |
+| Formation la plus élevée achevée | * |  | OSAV |
+| Langue |  |  | OSAV |
+| Procès-verbaux des épreuves |  |  | OSAV |
+| Notes et évaluations |  |  | OSAV |
+| Recours |  |  | OSAV |
+| Décisions de l’OSAV et de la commission d’examens |  |  | OSAV |
+| Décisions de l’OSAV conformément aux art. 83 et 92 de l’ordonnance du 27 mai 2020 sur l’exécution de la législation sur les denrées alimentaires[^20] |  |  | OSAV |
+| Dispenses |  |  | OSAV |
 
 [^1]: RS 916.40
 [^2]: RS 817.0
 [^3]: RS 455
-[^4]: RS 817.190
+[^4]: Nouvelle expression selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 8). Il a été tenu compte de cette mod. dans tout le texte.
 [^5]: RS 817.190
-[^6]: RS 811.11
-[^7]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^8]: RS 172.010.1
-[^9]: RS 916.472
-[^10]: [RO 2007 561]
-[^11]: RS 817.190
-[^12]: [RO 2007 561]
-[^13]: Les mod. peuvent être consultées au RO 2011 5803.
+[^6]: RS 817.190
+[^7]: RS 811.11
+[^8]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 8).
+[^9]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^10]: RS 172.010.1
+[^11]: RS 916.472
+[^12]: Introduite par le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 8).
+[^13]: RS 235.1
+[^14]: RS 817.042
+[^15]: RS 152.1
+[^16]: [RO 2007 561]
+[^17]: RS 817.190
+[^18]: [RO 2007 561]
+[^19]: Les mod. peuvent être consultées au RO 2011 5803.
+[^20]: RS 817.042
