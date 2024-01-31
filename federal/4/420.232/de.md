@@ -4,8 +4,8 @@ sr: "420.232"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/735"
 title: "Verordnung vom 20. September 2017 der Schweizerischen Agentur für Innovationsförderung über ihr Personal (Personalverordnung Innosuisse)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/735/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2017-735-20180101-de-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/735/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2017-735-20240201-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>der Schweizerischen Agentur für Innovationsförderung über ihr P
 
 (Personalverordnung Innosuisse)
 
-vom 20. September 2017 (Stand am 1. Januar 2018)
+vom 20. September 2017 (Stand am 1. Februar 2024)
 
 vom Bundesrat genehmigt am 15. November 2017
 
@@ -37,14 +37,17 @@ verordnet:
 
 ###### Art. 2 Zuständigkeit
 
-<sup>1</sup>
+<sup>1</sup> Für die Begründung, Änderung und Beendigung der Arbeitsverhältnisse der Direktorin oder des Direktors, der weiteren Mitglieder der Geschäftsleitung sowie des übrigen Personals der Innosuisse richten sich die Zuständigkeiten nach den Artikeln 7 Absatz 1 Buchstaben h und i und 8 Absatz 2 Buchstabe h SAFIG.[^8]
 
-Soweit das SAFIG und diese Verordnung nichts anderes vorsehen, sind für sämtliche Arbeitgeberentscheide zuständig:
+<sup>1bis</sup>
 
-- a. für die Arbeitsverhältnisse mit der Direktorin oder dem Direktor, der stellvertretenden Direktorin oder dem stellvertretenden Direktor und den übrigen Mitgliedern der Geschäftsleitung: die Präsidentin oder der Präsident des Verwaltungsrats;
-- b. für die Arbeitsverhältnisse mit dem übrigen Personal: die Geschäftsleitung; diese kann die Zuständigkeit an die Direktorin oder den Direktor delegieren.
+Soweit das SAFIG und diese Verordnung nichts anderes vorsehen, sind für sämtliche weiteren Arbeitgeberentscheide zuständig:
 
-<sup>2</sup> Erlässt die Geschäftsleitung generelle schriftliche Weisungen, so bedürfen diese der Genehmigung durch den Verwaltungsrat.
+- a. für die Arbeitsverhältnisse mit der Direktorin oder dem Direktor: die Präsidentin oder der Präsident des Verwaltungsrats;
+- b. für die Arbeitsverhältnisse mit der stellvertretenden Direktorin oder dem stellvertretenden Direktor und den übrigen Mitgliedern der Geschäftsleitung: die Präsidentin oder der Präsident des Verwaltungsrats gemeinsam mit der Direktorin oder dem Direktor;
+- c. für die Arbeitsverhältnisse mit dem übrigen Personal: die Direktorin oder der Direktor gemeinsam mit der Leiterin oder dem Leiter des Personaldienstes und in Abstimmung mit der Leiterin oder dem Leiter der betroffenen Abteilung.[^9]
+
+<sup>2</sup> …[^10]
 
 <sup>3</sup> Im Übrigen ist die Geschäftsleitung für personalrechtliche Fragen zuständig, soweit diese Verordnung nicht ausdrücklich den Verwaltungsrat als zuständig erklärt.
 
@@ -54,7 +57,7 @@ Die Geschäftsleitung berichtet dem Verwaltungsrat regelmässig, mindestens jedo
 
 ###### Art. 4 Bearbeitung von Personendaten
 
-<sup>1</sup> Die Innosuisse kann zum Zweck der Personalbewirtschaftung Personendaten, einschliesslich besonders schützenswerte Personendaten und Persönlichkeitsprofile von Bewerberinnen und Bewerbern sowie Angestellten und ehemaligen Angestellten, bearbeiten.
+<sup>1</sup> Die Innosuisse kann zum Zweck der Personalbewirtschaftung Personendaten, einschliesslich besonders schützenswerte Personendaten von Bewerberinnen und Bewerbern sowie Angestellten und ehemaligen Angestellten, bearbeiten.[^11]
 
 <sup>2</sup> Der Personaldienst trägt die Verantwortung für die Bearbeitung der Personendaten.
 
@@ -62,19 +65,32 @@ Die Geschäftsleitung berichtet dem Verwaltungsrat regelmässig, mindestens jedo
 
 <sup>4</sup> Die zuständigen Mitarbeiterinnen und Mitarbeiter des Personaldienstes können Daten Dritten weitergeben, wenn eine rechtliche Grundlage dafür besteht.
 
-<sup>5</sup> Für die Bearbeitung der Personendaten von Bewerberinnen und Bewerbern, Angestellten und ehemaligen Angestellten der Innosuisse sind die Bestimmungen der BPDV[^8], mit Ausnahme des 2. Kapitels 2. Abschnitt, des 3. Kapitels 2. Abschnitt sowie des 4., 5. und 6. Kapitels sinngemäss anwendbar.[^9]
+<sup>4bis</sup> Die Innosuisse betreibt soweit notwendig eigene Informationssysteme für die Rekrutierung von Angestellten, für die Personaldossiers, für das Personaldatenmanagement und für das Personalcontrolling.[^12]
+
+<sup>5</sup> Für die Bearbeitung der Personendaten von Bewerberinnen und Bewerbern sowie von Angestellten und ehemaligen Angestellten der Innosuisse sind die Bestimmungen der Verordnung vom 22. November 2017[^13] über den Schutz von Personendaten des Bundespersonals (BPDV), mit Ausnahme von Artikel 34 Absätze 3 und 4, Artikel 35, Artikel 40 Absatz 3 und den Kapiteln 6 und 7 BPDV sowie vorbehältlich der Absätze 6 und 7, sinngemäss anwendbar.[^14]
+
+<sup>6</sup>
+
+Für die Verantwortlichkeiten, Zuständigkeiten und Bearbeitungsrechte für die Informationssysteme von Innosuisse gemäss Absatz 4<sup>bis</sup> gilt in Abweichung von der BPDV:
+
+- a. Die Innosuisse ist verantwortlich für die Informationssysteme gemäss Absatz 4<sup>bis</sup>. Sie erteilt auf Antrag des Personaldienstes die Zugriffsrechte.
+- b. Aufgaben der Departemente, des Eidgenössischen Personalamts (EPA) sowie der Verwaltungseinheiten nimmt die Innosuisse wahr.
+- c. Aufgaben der Personaldienste und Fachdienstleistungszentren Personal nimmt der Personaldienst der Innosuisse wahr.
+- d. Das EPA-Competence Center Human Resources, die Fachbereiche des EPA, die Fachdienstleistungszentren Personal sowie das Bundesamt für Informatik und Telekommunikation (BIT) haben keine Bearbeitungsrechte für die Informationssysteme der Innosuisse für das Personaldatenmanagement und für das Personalcontrolling; anstelle des BIT hat der Informatikdienst der Innosuisse die entsprechenden Rechte für den Buchungskreis von Innosuisse.[^15]
+
+<sup>7</sup> In Abweichung von Artikel 34 Absatz 1 und Artikel 42*a* BPDV werden aus den Informationssystemen von Innosuisse gemäss Absatz 4<sup>bis</sup> keine besonders schützenswerte Personendaten an andere Informationssysteme bekanntgegeben.[^16]
 
 # 2. Abschnitt: Stellenausschreibung und Übertritt aus der Bundesverwaltung
 
 ###### Art. 5 Stellenausschreibung
 
-<sup>1</sup> Offene Stellen werden mindestens auf der Internetsite[^10] der Innosuisse öffentlich ausgeschrieben.
+<sup>1</sup> Offene Stellen werden mindestens auf der Internetsite[^17] der Innosuisse öffentlich ausgeschrieben.
 
-<sup>2</sup> Auf eine öffentliche Ausschreibung kann verzichtet werden, wenn die Voraussetzungen von Artikel 22 Absatz 2 BPV[^11] erfüllt sind, oder bei einer Jobrotation.
+<sup>2</sup> Auf eine öffentliche Ausschreibung kann verzichtet werden, wenn die Voraussetzungen von Artikel 22 Absatz 2 BPV[^18] erfüllt sind, oder bei einer Jobrotation.
 
 ###### Art. 6 Übertritte aus der Bundesverwaltung
 
-<sup>1</sup> Wechseln Angestellte der Bundesverwaltung gemäss Artikel 1 Absatz 1 BPV[^12] unterbruchslos zur Innosuisse, so finden die Schutzbestimmungen von Artikel 336*c* des Obligationenrechts[^13] während der vereinbarten Probezeit keine Anwendung.
+<sup>1</sup> Wechseln Angestellte der Bundesverwaltung gemäss Artikel 1 Absatz 1 BPV[^19] unterbruchslos zur Innosuisse, so finden die Schutzbestimmungen von Artikel 336*c* des Obligationenrechts[^20] während der vereinbarten Probezeit keine Anwendung.
 
 <sup>2</sup> Für die Berechnung der Dienstjahre werden die in der Bundesverwaltung geleisteten Dienstjahre nicht mitgezählt.
 
@@ -82,50 +98,50 @@ Die Geschäftsleitung berichtet dem Verwaltungsrat regelmässig, mindestens jedo
 
 ###### Art. 7 Lohnklasse der Direktorin oder des Direktors
 
-Die Funktion der Direktorin oder des Direktors wird der Lohnklasse 33 gemäss Artikel 36 BPV[^14] zugewiesen.
+Die Funktion der Direktorin oder des Direktors wird der Lohnklasse 33 gemäss Artikel 36 BPV[^21] zugewiesen.
 
-###### Art. 8 Funktionsbewertung
+###### Art. 8 Funktionsbewertung (Festsetzung der Lohnklasse)[^22]
 
 <sup>1</sup>
 
 Zuständig für die Funktionsbewertungen sind:
 
-- a. für Funktionen der Geschäftsleitung: der Verwaltungsrat;
-- b. für die übrigen Funktionen: die Geschäftsleitung.
+- a. für Funktionen der Geschäftsleitung: der Verwaltungsrat, auf Antrag der Direktorin oder des Direktors;
+- b. für die übrigen Funktionen: die Geschäftsleitung.[^23]
 
 <sup>2</sup> Die Bewertung hat vergleichbaren Funktionen der Bundesverwaltung zu entsprechen.
 
-<sup>3</sup> Die Geschäftsleitung berichtet dem Verwaltungsrat periodisch über die Einhaltung dieser Vorgabe. Der Verwaltungsrat kann der Geschäftsleitung diesbezüglich Weisungen erteilen.
+<sup>3</sup> …[^24]
 
 ###### Art. 9 Nebenleistungen für Mitglieder der Geschäftsleitung
 
-Nebenleistungen nach den Artikeln 5 und 9 Absatz 2 der Kaderlohnverordnung vom 19. Dezember 2003[^15] an die Mitglieder der Geschäftsleitung dürfen maximal zehn Prozent des fixen Lohnes ausmachen. Ausgenommen sind pauschale Leistungsprämien nach Artikel 5 der Kaderlohnverordnung.
+Nebenleistungen nach den Artikeln 5 und 9 Absatz 2 der Kaderlohnverordnung vom 19. Dezember 2003[^25] an die Mitglieder der Geschäftsleitung dürfen maximal zehn Prozent des fixen Lohnes ausmachen. Ausgenommen sind pauschale Leistungsprämien nach Artikel 5 der Kaderlohnverordnung.
 
 ###### Art. 10 Lohnfestsetzung
 
 <sup>1</sup> Der Verwaltungsrat setzt den Anfangslohn der Direktorin oder des Direktors fest; diese Festsetzung bedarf der Genehmigung durch den Bundesrat.
 
-<sup>2</sup> Der Verwaltungsrat setzt den Anfangslohn der übrigen Geschäftsleitungsmitglieder auf Antrag der Direktorin oder des Direktors fest.
+<sup>2</sup> Die Präsidentin oder der Präsident des Verwaltungsrats setzt den Anfangslohn der übrigen Geschäftsleitungsmitglieder gemeinsam mit der Direktorin oder dem Direktor fest.[^26]
 
-<sup>3</sup> Die Geschäftsleitung setzt die Anfangslöhne des Personals fest.
+<sup>3</sup> Die Direktorin oder der Direktor setzt die Anfangslöhne des übrigen Personals gemeinsam mit der Leiterin oder dem Leiter des Personaldienstes und in Abstimmung mit der Leiterin oder dem Leiter der betroffenen Abteilung fest.[^27]
 
 <sup>4</sup> Der Verwaltungsrat sorgt für eine einheitliche, auf sachlichen Kriterien beruhende Lohnpolitik.
 
-###### Art. 11 Teuerungsausgleich
+###### Art. 11[^28] Teuerungsausgleich
 
-Der Verwaltungsrat beschliesst jährlich über die allfällige Ausrichtung eines Teuerungsausgleichs.
+Der Verwaltungsrat entscheidet jährlich über die allfällige Ausrichtung eines Teuerungsausgleichs. Der vom Bundesrat für das Bundespersonal beschlossene Teuerungsausgleich bildet dabei die Obergrenze.
 
 ###### Art. 12 Spesen
 
-<sup>1</sup> Die Angestellten der Geschäftsstelle von Innosuisse haben Anspruch auf Ersatz der Spesen für Verpflegung, Übernachtung und Transport nach den Bestimmungen der BPV[^16].
+<sup>1</sup> Die Angestellten der Geschäftsstelle von Innosuisse haben Anspruch auf Ersatz der Spesen für Verpflegung, Übernachtung und Transport nach den Bestimmungen der BPV[^29].
 
-<sup>2</sup> Die Berechnung der Entschädigungshöhe richtet sich nach der VBPV[^17].
+<sup>2</sup> Die Berechnung der Entschädigungshöhe richtet sich nach der VBPV[^30].
 
-<sup>3</sup> Firmeneigene Kreditkarten kommen nicht zum Einsatz.
+<sup>3</sup> …[^31]
 
 ###### Art. 13 Beteiligung am Einkauf in die PUBLICA
 
-Über Beteiligungen am Einkauf in die PUBLICA gemäss Artikel 88*c* BPV[^18] entscheidet auf Antrag der Geschäftsleitung der Verwaltungsrat.
+Über Beteiligungen am Einkauf in die PUBLICA gemäss Artikel 88*c* BPV[^32] entscheidet auf Antrag der Geschäftsleitung der Verwaltungsrat.
 
 ###### Art. 14 Vergünstigungen
 
@@ -135,7 +151,7 @@ Der Verwaltungsrat beschliesst jährlich über die allfällige Ausrichtung eines
 
 ###### Art. 15 Weiterbeschäftigung an anderer Stelle
 
-<sup>1</sup> Bei Umstrukturierungen und Reorganisationen der Innosuisse kommt Artikel 104*d* BPV[^19] nicht zur Anwendung.
+<sup>1</sup> Bei Umstrukturierungen und Reorganisationen der Innosuisse kommt Artikel 104*d* BPV[^33] nicht zur Anwendung.
 
 <sup>2</sup> Kann eine von einer Umstrukturierung oder Reorganisation betroffene angestellte Person auf einer anderen Stelle ausserhalb der Innosuisse weiterbeschäftigt werden, so vereinbart die Geschäftsleitung mit dem neuen Arbeitgeber, wie lange diese Person auf der Lohnliste der Innosuisse bleibt und bis wann der neue Arbeitgeber entscheiden muss, ob er der Person einen Arbeitsvertrag unterbreitet. Die Vereinbarung bedarf der Genehmigung durch den Verwaltungsrat.
 
@@ -147,7 +163,7 @@ Der Verwaltungsrat beschliesst jährlich über die allfällige Ausrichtung eines
 
 <sup>3</sup> Der Verwaltungsrat stellt die Finanzierung sicher.
 
-<sup>4</sup> Kommt mit den Sozialpartnern keine Einigung zustande, so gelten die Bestimmungen über Umstrukturierungen und Reorganisationen gemäss BPV[^20]; vorbehalten bleibt Artikel 15 Absatz 1.
+<sup>4</sup> Kommt mit den Sozialpartnern keine Einigung zustande, so gelten die Bestimmungen über Umstrukturierungen und Reorganisationen gemäss BPV[^34]; vorbehalten bleibt Artikel 15 Absatz 1.
 
 # 5. Abschnitt: Schlussbestimmungen
 
@@ -166,16 +182,30 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 [^5]: SR 172.220.111.3
 [^6]: SR 172.220.111.31
 [^7]: SR 172.220.111.4
-[^8]: SR 172.220.111.4
-[^9]: Eingefügt durch Ziff. I der V des Verwaltungsrats der Innosuisse vom 20. Sept. 2017, vom BR genehmigt am 22. Nov. 2017 und in Kraft seit 1. Jan. 2018 (AS 2017 6641).
-[^10]: www.innosuisse.ch
-[^11]: SR 172.220.111.3
-[^12]: SR 172.220.111.3
-[^13]: SR 220
-[^14]: SR 172.220.111.3
-[^15]: SR 172.220.12
-[^16]: SR 172.220.111.3
-[^17]: SR 172.220.111.31
+[^8]: Fassung gemäss Ziff. I der V des Verwaltungsrats der Innosuisse vom 22. Aug. 2023, vom BR genehmigt am 15. Dez. 2023 und in Kraft seit 1. Febr. 2024 (AS 2024 5).
+[^9]: Eingefügt durch Ziff. I der V des Verwaltungsrats der Innosuisse vom 22. Aug. 2023, vom BR genehmigt am 15. Dez. 2023 und in Kraft seit 1. Febr. 2024 (AS 2024 5).
+[^10]: Aufgehoben durch Ziff. I der V des Verwaltungsrats der Innosuisse vom 22. Aug. 2023, vom BR genehmigt am 15. Dez. 2023 und mit Wirkung seit 1. Febr. 2024 (AS 2024 5).
+[^11]: Fassung gemäss Ziff. I der V des Verwaltungsrats der Innosuisse vom 22. Aug. 2023, vom BR genehmigt am 15. Dez. 2023 und in Kraft seit 1. Febr. 2024 (AS 2024 5).
+[^12]: Eingefügt durch Ziff. I der V des Verwaltungsrats der Innosuisse vom 22. Aug. 2023, vom BR genehmigt am 15. Dez. 2023 und in Kraft seit 1. Febr. 2024 (AS 2024 5).
+[^13]: SR 172.220.111.4
+[^14]: Eingefügt durch Ziff. I der V des Verwaltungsrats der Innosuisse vom 20. Sept. 2017, vom BR genehmigt am 22. Nov. 2017 (AS 2017 6641). Fassung gemäss Ziff. I der V des Verwaltungsrats der Innosuisse vom 22. Aug. 2023, vom BR genehmigt am 15. Dez. 2023 und in Kraft seit 1. Febr. 2024 (AS 2024 5).
+[^15]: Eingefügt durch Ziff. I der V des Verwaltungsrats der Innosuisse vom 22. Aug. 2023, vom BR genehmigt am 15. Dez. 2023 und in Kraft seit 1. Febr. 2024 (AS 2024 5).
+[^16]: Eingefügt durch Ziff. I der V des Verwaltungsrats der Innosuisse vom 22. Aug. 2023, vom BR genehmigt am 15. Dez. 2023 und in Kraft seit 1. Febr. 2024 (AS 2024 5).
+[^17]: www.innosuisse.ch
 [^18]: SR 172.220.111.3
 [^19]: SR 172.220.111.3
-[^20]: SR 172.220.111.3
+[^20]: SR 220
+[^21]: SR 172.220.111.3
+[^22]: Fassung gemäss Ziff. I der V des Verwaltungsrats der Innosuisse vom 22. Aug. 2023, vom BR genehmigt am 15. Dez. 2023 und in Kraft seit 1. Febr. 2024 (AS 2024 5).
+[^23]: Fassung gemäss Ziff. I der V des Verwaltungsrats der Innosuisse vom 22. Aug. 2023, vom BR genehmigt am 15. Dez. 2023 und in Kraft seit 1. Febr. 2024 (AS 2024 5).
+[^24]: Aufgehoben durch Ziff. I der V des Verwaltungsrats der Innosuisse vom 22. Aug. 2023, vom BR genehmigt am 15. Dez. 2023 und mit Wirkung seit 1. Febr. 2024 (AS 2024 5).
+[^25]: SR 172.220.12
+[^26]: Fassung gemäss Ziff. I der V des Verwaltungsrats der Innosuisse vom 22. Aug. 2023, vom BR genehmigt am 15. Dez. 2023 und in Kraft seit 1. Febr. 2024 (AS 2024 5).
+[^27]: Fassung gemäss Ziff. I der V des Verwaltungsrats der Innosuisse vom 22. Aug. 2023, vom BR genehmigt am 15. Dez. 2023 und in Kraft seit 1. Febr. 2024 (AS 2024 5).
+[^28]: Fassung gemäss Ziff. I der V des Verwaltungsrats der Innosuisse vom 22. Aug. 2023, vom BR genehmigt am 15. Dez. 2023 und in Kraft seit 1. Febr. 2024 (AS 2024 5).
+[^29]: SR 172.220.111.3
+[^30]: SR 172.220.111.31
+[^31]: Aufgehoben durch Ziff. I der V des Verwaltungsrats der Innosuisse vom 22. Aug. 2023, vom BR genehmigt am 15. Dez. 2023 und mit Wirkung seit 1. Febr. 2024 (AS 2024 5).
+[^32]: SR 172.220.111.3
+[^33]: SR 172.220.111.3
+[^34]: SR 172.220.111.3
