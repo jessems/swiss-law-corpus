@@ -3,867 +3,402 @@ jurisdiction: "BE"
 number: "141.113"
 title: "Verordnung über das Stimmregister"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200137/de"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/253355/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22949"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung über das Stimmregister \*
 
-141.113
-
-Verordnung
-über das Stimmregister
-vom 10.12.1980 (Stand 01.03.2021)
+vom 10.12.1980 (Stand 01.02.2024)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 168 des Gesetzes vom 5. Juni 2012 über die politischen
-Rechte (PRG)1),
-auf Antrag der Justiz-, Gemeinde- und Kirchendirektion, *
+
+gestützt auf Artikel 168 des Gesetzes vom 5. Juni 2012 über die politischen Rechte (PRG)[^1],
+
+auf Antrag der Justiz-, Gemeinde- und Kirchendirektion, \*
+
 beschliesst:
-Art. 1
-Stimmregister
-1
-In jeder Einwohner- und gemischten Gemeinde wird unter der Aufsicht des
-Gemeinderates ein Verzeichnis der Stimmberechtigten geführt, die in der
-Gemeinde ihren politischen Wohnsitz haben.
-2
-
-Das Verzeichnis der Personen, die in Angelegenheiten einer Unterabteilung
-stimmberechtigt sind, wird gestützt auf das Stimmregister der Gesamtgemeinde geführt. Das Stimmregister der Unterabteilung kann mit dem der Gesamtgemeinde vereinigt werden. *
-Art. 2 *
-Zuständigkeit
-1
-Der Gemeinderat bestimmt die stimmregisterführende Stelle.
-Art. 3
-Inhalt
-1
-In das Stimmregister einzutragen sind alle in der Gemeinde wohnhaften, in
-eidgenössischen, kantonalen und Gemeindeangelegenheiten Stimmberechtigten (Art. 4 Bundesgesetz über die politischen Rechte 2); Art. 55 Verfassung des
-Kantons Bern3); Art. 4 bis 6 Gesetz über die politischen Rechte 4); Art. 13
-Gemeindegesetz vom 16. März 19985). *
-
-1)
-
-BSG 141.1
-SR 161.1
-3)
-BSG 101.1
-4)
-BSG 141.1
-5)
-BSG 170.11
-* Änderungstabellen am Schluss des Erlasses
-1980 d 332 | f 334
-2)
-
-141.113
-
-2
-
-2
-
-Die in eidgenössischen und kantonalen Angelegenheiten stimmberechtigten
-Auslandschweizerinnen und Auslandschweizer sind gesondert auszuweisen
-(Bundesgesetz über die politischen Rechte der Auslandschweizer1)). *
-Art. 4 *
-Stimmregisterführung
-1
-Das Register ist so zu führen, dass die erforderlichen Informationen jederzeit
-zur Verfügung stehen.
-2
-
-Sofern die Einhaltung der Bestimmungen dieser Verordnung gewährleistet ist,
-kann das Stimmregister mit dem Einwohnerregister zusammengelegt werden.
-Art. 5 *
-
-…
-
-Art. 6
-Grundlage der Stimmabgabe
-1
-Das Stimmregister bildet die einzige Grundlage der Stimmabgabe.
-2
-
-Das Stimmrecht kann nur von den im Stimmregister eingetragenen Personen
-ausgeübt werden.
-Art. 7
-Öffentlichkeit
-1
-Das Stimmregister ist öffentlich. *
-Art. 8 *
-Änderungen
-1
-Änderungen im Stimmregister sind von Amtes wegen vorzunehmen, sobald
-die benötigten Angaben vorliegen.
-2&3
-
-... *
-
-Art. 9
-Anmerkungen
-1
-Amtsunfähigkeit nach Artikel 51 des Schweizerischen Strafgesetzbuches 2)
-und deren Dauer werden im Stimmregister angemerkt. *
-2
-
-Fällt die Amtsunfähigkeit dahin, wird die Anmerkung gelöscht.
-
-Art. 10 *
-1
-…*
-2
-
-Auskunftspflicht *
-
-Die stimmregisterführenden Stellen sind gegenseitig zur Auskunftserteilung
-verpflichtet.
-
-1)
-2)
-
-SR 161.5
-SR 311.0
-
-3
-
-141.113
-
-3
-
-Neu angemeldeten Stimmberechtigten übergibt die Zuzugsgemeinde den
-Stimmrechtsausweis nur, wenn sichergestellt ist, dass diese einen solchen
-nicht schon von ihrer Wegzugsgemeinde erhalten haben. Bei Unklarheiten klärt
-dies die stimmregisterführende Stelle der Zuzugsgemeinde mit jener der Wegzugsgemeinde ab.
-Art. 11 *
-Einzutragende Personen
-1
-Personen die am Abstimmungs- oder Wahltag das Stimmrechtsalter erreicht
-und ihren politischen Wohnsitz in der Gemeinde haben, sind im Stimmregister
-einzutragen:
-1. * als in eidgenössischen und kantonalen Angelegenheiten stimmberechtigt:
-alle Schweizerbürgerinnen und Schweizerbürger, die nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder
-durch eine vorsorgebeauftragte Person vertreten werden und im Kanton
-Bern ihren politischen Wohnsitz haben, sowie Auslandschweizerinnen und
-Auslandschweizer, welche die Gemeinde als ihre Stimmgemeinde bezeichnet haben;
-2. als in Gemeindeangelegenheiten stimmberechtigt: alle seit drei Monaten
-in der Gemeinde wohnhaften Schweizerbürgerinnen und Schweizerbürger, die in kantonalen Angelegenheiten stimmberechtigt sind.
-2
-…*
-Art. 11a *
-
-…
-
-Art. 12
-Politischer Wohnsitz
-1
-Der politische Wohnsitz befindet sich in der Gemeinde, in welcher der Stimmberechtigte wohnt und angemeldet ist.
-2
-
-Wer in einer Gemeinde statt des Heimatscheines einen andern Ausweis (Heimatausweis, Interimsschein usw.) hinterlegt, erwirbt hier politischen Wohnsitz
-nur, wenn er schriftlich nachweist, dass er am Ort, wo der Heimatschein liegt,
-nicht im Stimmregister eingetragen ist.
-3
-
-…*
-
-4
-
-Die Vorschriften über die politischen Rechte der Auslandschweizer bleiben
-vorbehalten.1)
-
-1)
-
-Entspricht dem bisherigen Absatz 3
-
-141.113
-
-4
-
-Art. 13 *
-Beginn der Einwohnungsfrist
-1
-Die Frist von drei Monaten für die Erlangung des Stimmrechts in Gemeindeangelegenheiten beginnt mit der ordnungsgemässen Anmeldung bei der
-Einwohnerkontrolle zu laufen.
-Art. 14
-Inhalt der Eintragung
-1
-Im Stimmregister sind von allen Stimmberechtigten einzutragen: *
-amtlicher Name und Vornamen;1)
-das Geburtsdatum;
-Heimatgemeinde und Heimatkanton;
-Wohnort und genaue Adresse;
-der frühere Wohnort;
-die Daten des Beginns des Stimmrechts in eidgenössischen, kantonalen
-und Gemeindeangelegenheiten;
-g * die ZPV-Nummer der Zentralen Personenverwaltung der Kantonsverwaltung;
-h * die umfassende Beistandschaft, die Einsetzung der oder des Vorsorgebeauftragten und das Datum derer Anordnung;
-i
-bei Streichungen das Datum und der Grund der Streichung, bei Anmerkungen auch deren Dauer.2)
-2
-Der Gemeinderat kann ausserdem die Angabe des Berufes vorschreiben. *
-a*
-b
-c
-d
-e
-f
-
-Art. 15 *
-Rechte der Stimmberechtigten
-1
-Stimmberechtigte können unter Angabe der Gründe
-a
-b
-
-ihre Eintragung in das Stimmregister verlangen;
-gegen ihre Streichung im Stimmregister oder die Anmerkung ihrer Amtsunfähigkeit Beschwerde erheben;
-c
-in Angelegenheiten, in denen sie selber stimmberechtigt sind, verlangen,
-dass die Eintragung Dritter im Stimmregister gelöscht und die Amtsunfähigkeit Dritter im Stimmregister angemerkt wird.
-2
-Bis zum fünften Tag vor einer Abstimmung oder Wahl haben die Stimmberechtigten das Recht, die Berichtigung des Stimmregisters zu verlangen (Art.
-18).
-
-1)
-2)
-
-Fassung vom 23. 10. 2002
-Entspricht dem bisherigen Buchstaben h
-
-5
-
-141.113
-
-Art. 16
-Verfahren
-1
-Begehren nach Artikel 15 können Stimmberechtigte selber oder durch eine
-bevollmächtigte Vertretung stellen.1) *
-2
-
-Die stimmregisterführende Stelle gibt von eingegangenen Begehren den davon betroffenen Dritten Kenntnis. Sie setzt ihnen eine Frist von zehn Tagen zur
-Einreichung einer schriftlichen Vernehmlassung. *
-3
-
-Vor einer Abstimmung oder Wahl kann die Vernehmlassungsfrist angemessen
-abgekürzt werden. Sie beträgt jedoch mindestens drei Tage.
-Art. 17 *
-Entscheid
-1
-Die stimmregisterführende Stelle entscheidet über das Begehren und gibt den
-Betroffenen davon Kenntnis.
-Art. 18
-Abschluss des Stimmregisters
-1
-Vor einer Abstimmung oder Wahl ist das Stimmregister rechtzeitig abzuschliessen (Art. 15 Abs. 2).
-2
-
-Eintragungen sind vorzunehmen, wenn feststeht, dass die Teilnahmevoraussetzungen am Abstimmungs- oder Wahltag erfüllt sein werden.
-3
-
-Im Register zu streichen sind Personen, die das Stimmrecht seit der letzten
-Bereinigung verloren haben.
-4
-
-Neue Amtsunfähigkeiten sind anzumerken, abgelaufene zu löschen.
-
-5
-
-Die stimmregisterführende Stelle hält die genaue Zahl der Stimmberechtigten
-in einem Schriftstück fest. Diese Schriftstücke sind fortlaufend abzulegen. *
-Art. 19 *
-
-…
-
-Art. 20 *
-Orientierung des Stimmausschusses und der Stimmberechtigten
-1
-Die stimmregisterführende Stelle teilt dem Abstimmungs- bzw. Wahlausschuss die genaue Zahl der Stimmberechtigten mit.
-2
-
-Der Gemeindeerlass kann festlegen, dass bei Gemeindeversammlungen im
-Versammlungsraum in das Stimmregister Einsicht genommen werden kann
-oder vorgängig Stimmausweise zuzustellen sind.
-
-1)
-
-Fassung vom 23. 10. 2002
-
-141.113
-
-6
-
-Art. 21
-Beschwerderecht
-1
-Wird durch eine Eintragung in das Stimmregister oder durch Unterlassung,
-Ablehnung oder Streichung eines Eintrages im Stimmregister *
-a*
-
-das Stimmrecht in eidgenössischen oder kantonalen Angelegenheiten
-verletzt, so kann gemäss Artikel 86 ff. des GPR1) Stimmrechtsbeschwerde
-geführt werden;
-b * nur das Stimmrecht in Gemeindeangelegenheiten verletzt, so kann Beschwerde gemäss Artikel 60 ff. des Gesetzes vom 23. Mai 1989 über die
-Verwaltungsrechtspflege (VRPG2)) geführt werden;
-c * gleichzeitig sowohl das Stimmrecht in eidgenössischen oder kantonalen
-Angelegenheiten und das Stimmrecht in Gemeindeangelegenheiten verletzt, so kann gemäss Artikel 86 ff. des GPR3) Stimmrechtsbeschwerde
-geführt werden.
-2
-Der Entscheid soll nach Möglichkeit so rasch ergehen, dass er für die Abstimmung oder Wahl noch wirksam werden kann.
-3
-
-Die zuständige Behörde trifft die nötigen Anordnungen zur Behebung von
-Mängeln, die das Verfahren ergeben hat.
-Art. 22
-Burgerschaften in gemischten Gemeinden
-1
-In sinngemässer Anwendung dieser Verordnung erstellen die gemischten
-Gemeinden ein Register ihrer in burgerlichen Angelegenheiten Stimmberechtigten (Art. 121 Gemeindegesetz4)). *
-Art. 23
-Burgergemeinden und burgerliche Korporationen
-1
-Für Anlage und Führung der Stimmregister von Burgergemeinden und burgerlichen Korporationen gelten die Vorschriften dieser Verordnung sinngemäss.
-Art. 24
-Kirchgemeinden
-1
-Auf die Stimmregister der Kirchgemeinden ist diese Verordnung sinngemäss
-anwendbar, soweit die Verordnung vom 8. Mai 1996 über die Pfarrwahlen 5)
-nicht etwas anderes bestimmt. *
-
-1)
-2)
-3)
-4)
-5)
-
-Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
-BSG 155.21
-Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
-BSG 170.11
-Aufgehoben, jetzt V vom 19. 10. 2011 über das Arbeitsverhältnis der Inhaberinnen und Inhaber
-von Pfarr- und Hilfspfarrstellen, BSG 414.311
-
-7
-
-141.113
-
-Art. 25
-Inkrafttreten
-1
-Diese Verordnung tritt auf den 1. Januar 1981 in Kraft. Sie ersetzt diejenige
-vom 30. Oktober 1918.
-
-T1 Übergangsbestimmungen der Änderung vom 30.06.2010 *
-Art. T1-1 *
-1
-Die Berechtigung des Amtes für Migration und Personenstand zum Zugriff auf
-die Merkmale gemäss Ziffern 1.6.1 bis 1.6.10 des Anhangs 1 zur RegV gilt erst
-ab dem 1. Januar 2011.
-2
-
-Die Gemeinden setzen Artikel 14 Buchstabe h der Verordnung über das
-Stimmregister bis spätestens am 30. November 2011 um.
-
-Bern, 10. Dezember 1980
-
-Im Namen des Regierungsrates
-Der Präsident: Favre
-Der Staatsschreiber: Josi
+
+###### Art. 1 Stimmregister \*
+
+<sup>1</sup> In jeder Einwohner- und gemischten Gemeinde wird unter der Aufsicht des Gemeinderates ein Verzeichnis der Stimmberechtigten geführt, die in der Gemeinde ihren politischen Wohnsitz haben.
+
+<sup>2</sup> Das Verzeichnis der Personen, die in Angelegenheiten einer Unterabteilung stimmberechtigt sind, wird gestützt auf das Stimmregister der Gesamtgemeinde geführt. Das Stimmregister der Unterabteilung kann mit dem der Gesamtgemeinde vereinigt werden. \*
+
+###### Art. 2 \* Zuständigkeit
+
+<sup>1</sup> Der Gemeinderat bestimmt die stimmregisterführende Stelle. \*
+
+###### Art. 3 Inhalt
+
+<sup>1</sup> In das Stimmregister einzutragen sind alle in der Gemeinde wohnhaften, in eidgenössischen, kantonalen und Gemeindeangelegenheiten Stimmberechtigten (Art. 4 Bundesgesetz über die politischen Rechte[^2]; Art. 55 Verfassung des Kantons Bern[^3]; Art. 4 bis 6 Gesetz über die politischen Rechte[^4]; Art. 13 Gemeindegesetz vom 16. März 1998[^5]. \*
+
+<sup>2</sup> Die in eidgenössischen und kantonalen Angelegenheiten stimmberechtigten Auslandschweizerinnen und Auslandschweizer sind gesondert auszuweisen (Bundesgesetz über die politischen Rechte der Auslandschweizer[^6]). \*
+
+###### Art. 4 \* Stimmregisterführung
+
+<sup>1</sup> Das Register ist so zu führen, dass die erforderlichen Informationen jederzeit zur Verfügung stehen.
+
+<sup>2</sup> Sofern die Einhaltung der Bestimmungen dieser Verordnung gewährleistet ist, kann das Stimmregister mit dem Einwohnerregister zusammengelegt werden. \*
+
+###### Art. 5 \*…
+
+###### Art. 6 Grundlage der Stimmabgabe
+
+<sup>1</sup> Das Stimmregister bildet die einzige Grundlage der Stimmabgabe. \*
+
+<sup>2</sup> Das Stimmrecht kann nur von den im Stimmregister eingetragenen Personen ausgeübt werden. \*
+
+###### Art. 7 Öffentlichkeit
+
+<sup>1</sup> Das Stimmregister ist öffentlich. \*
+
+###### Art. 8 \* Änderungen
+
+<sup>1</sup> Änderungen im Stimmregister sind von Amtes wegen vorzunehmen, sobald die benötigten Angaben vorliegen.
+
+<sup>2 & 3</sup> ... \*
+
+###### Art. 9 Anmerkungen
+
+<sup>1</sup> Amtsunfähigkeit nach Artikel 51 des Schweizerischen Strafgesetzbuches[^7] und deren Dauer werden im Stimmregister angemerkt. \*
+
+<sup>2</sup> Fällt die Amtsunfähigkeit dahin, wird die Anmerkung gelöscht.
+
+###### Art. 10 \* Auskunftspflicht \*
+
+<sup>1</sup> … \*
+
+<sup>2</sup> Die stimmregisterführenden Stellen sind gegenseitig zur Auskunftserteilung verpflichtet. \*
+
+<sup>3</sup> Neu angemeldeten Stimmberechtigten übergibt die Zuzugsgemeinde den Stimmrechtsausweis nur, wenn sichergestellt ist, dass diese einen solchen nicht schon von ihrer Wegzugsgemeinde erhalten haben. Bei Unklarheiten klärt dies die stimmregisterführende Stelle der Zuzugsgemeinde mit jener der Wegzugsgemeinde ab. \*
+
+###### Art. 11 \* Einzutragende Personen
+
+<sup>1</sup> Personen die am Abstimmungs- oder Wahltag das Stimmrechtsalter erreicht und ihren politischen Wohnsitz in der Gemeinde haben, sind im Stimmregister einzutragen: \*
+
+- 1. \* als in eidgenössischen und kantonalen Angelegenheiten stimmberechtigt: alle Schweizerbürgerinnen und Schweizerbürger, die nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden und im Kanton Bern ihren politischen Wohnsitz haben, sowie Auslandschweizerinnen und Auslandschweizer, welche die Gemeinde als ihre Stimmgemeinde bezeichnet haben;
+- 2. \* als in Gemeindeangelegenheiten stimmberechtigt: alle seit drei Monaten in der Gemeinde wohnhaften Schweizerbürgerinnen und Schweizerbürger, die in kantonalen Angelegenheiten stimmberechtigt sind.
+
+<sup>2</sup> … \*
+
+###### Art. 11a \*…
+
+###### Art. 12 Politischer Wohnsitz
+
+<sup>1</sup> Der politische Wohnsitz befindet sich in der Gemeinde, in welcher der Stimmberechtigte wohnt und angemeldet ist. \*
+
+<sup>2</sup> Wer sich in einer Gemeinde zum Aufenthalt anmeldet, erwirbt hier politischen Wohnsitz nur, wenn er schriftlich nachweist, dass er am Ort seiner Niederlassung nicht im Stimmregister eingetragen ist. \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> Die Vorschriften über die politischen Rechte der Auslandschweizer bleiben vorbehalten.[^8]
+
+###### Art. 13 \* Beginn der Einwohnungsfrist
+
+<sup>1</sup> Die Frist von drei Monaten für die Erlangung des Stimmrechts in Gemeindeangelegenheiten beginnt mit der ordnungsgemässen Anmeldung bei der Einwohnerkontrolle zu laufen. \*
+
+###### Art. 14 Inhalt der Eintragung
+
+<sup>1</sup> Im Stimmregister sind von allen Stimmberechtigten einzutragen: \*
+
+- a \* amtlicher Name und Vornamen;[^9]
+- b das Geburtsdatum;
+- c \* Heimatgemeinde und Heimatkanton;
+- d \* Wohnort und genaue Adresse;
+- e der frühere Wohnort;
+- f \* die Daten des Beginns des Stimmrechts in eidgenössischen, kantonalen und Gemeindeangelegenheiten;
+- g \* die ZPV-Nummer der Zentralen Personenverwaltung der Kantonsverwaltung;
+- h \* die umfassende Beistandschaft, die Einsetzung der oder des Vorsorgebeauftragten und das Datum derer Anordnung;
+- i bei Streichungen das Datum und der Grund der Streichung, bei Anmerkungen auch deren Dauer.[^10]
+
+<sup>2</sup> … \*
+
+###### Art. 15 \* Rechte der Stimmberechtigten
+
+<sup>1</sup> Stimmberechtigte können unter Angabe der Gründe
+
+- a \* ihre Eintragung in das Stimmregister verlangen;
+- b \* gegen ihre Streichung im Stimmregister oder die Anmerkung ihrer Amtsunfähigkeit Beschwerde erheben;
+- c \* in Angelegenheiten, in denen sie selber stimmberechtigt sind, verlangen, dass die Eintragung Dritter im Stimmregister gelöscht und die Amtsunfähigkeit Dritter im Stimmregister angemerkt wird.
+
+<sup>2</sup> Bis zum fünften Tag vor einer Abstimmung oder Wahl haben die Stimmberechtigten das Recht, die Berichtigung des Stimmregisters zu verlangen (Art. 18). \*
+
+###### Art. 16 Verfahren
+
+<sup>1</sup> Begehren nach Artikel 15 können Stimmberechtigte selber oder durch eine bevollmächtigte Vertretung stellen.[^11] \*
+
+<sup>2</sup> Die stimmregisterführende Stelle gibt von eingegangenen Begehren den davon betroffenen Dritten Kenntnis. Sie setzt ihnen eine Frist von zehn Tagen zur Einreichung einer schriftlichen Vernehmlassung. \*
+
+<sup>3</sup> Vor einer Abstimmung oder Wahl kann die Vernehmlassungsfrist angemessen abgekürzt werden. Sie beträgt jedoch mindestens drei Tage.
+
+###### Art. 17 \* Entscheid
+
+<sup>1</sup> Die stimmregisterführende Stelle entscheidet über das Begehren und gibt den Betroffenen davon Kenntnis. \*
+
+###### Art. 18 Abschluss des Stimmregisters
+
+<sup>1</sup> Vor einer Abstimmung oder Wahl ist das Stimmregister rechtzeitig abzuschliessen (Art. 15 Abs. 2). \*
+
+<sup>2</sup> Eintragungen sind vorzunehmen, wenn feststeht, dass die Teilnahmevoraussetzungen am Abstimmungs- oder Wahltag erfüllt sein werden. \*
+
+<sup>3</sup> Im Register zu streichen sind Personen, die das Stimmrecht seit der letzten Bereinigung verloren haben.
+
+<sup>4</sup> Neue Amtsunfähigkeiten sind anzumerken, abgelaufene zu löschen. \*
+
+<sup>5</sup> Die stimmregisterführende Stelle hält die genaue Zahl der Stimmberechtigten in einem Dokument fest. Das Dokument ist zusammen mit dem jeweiligen Abstimmungs- oder Wahlmaterial aufzubewahren. \*
+
+###### Art. 19 \*…
+
+###### Art. 20 \* Orientierung des Stimmausschusses und der Stimmberechtigten
+
+<sup>1</sup> Die stimmregisterführende Stelle teilt dem Abstimmungs- bzw. Wahlausschuss die genaue Zahl der Stimmberechtigten mit. \*
+
+<sup>2</sup> Der Gemeindeerlass kann festlegen, dass bei Gemeindeversammlungen im Versammlungsraum in das Stimmregister Einsicht genommen werden kann oder vorgängig Stimmausweise zuzustellen sind. \*
+
+###### Art. 21 Beschwerderecht
+
+<sup>1</sup> Wird durch eine Eintragung in das Stimmregister oder durch Unterlassung, Ablehnung oder Streichung eines Eintrags im Stimmregister \*
+
+- a \* das Stimmrecht in eidgenössischen oder kantonalen Angelegenheiten verletzt, so richtet sich die Rechtspflege nach den Artikeln 161 ff. PRG.
+- b \* nur das Stimmrecht in Gemeindeangelegenheiten verletzt, so kann Beschwerde gemäss den Artikeln 60 ff. des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)[^12] geführt werden,
+- c \* gleichzeitig sowohl das Stimmrecht in eidgenössischen oder kantonalen Angelegenheiten und das Stimmrecht in Gemeindeangelegenheiten verletzt, so richtet sich die Rechtspflege nach den Artikeln 161 ff. PRG.
+
+<sup>2</sup> Der Entscheid soll nach Möglichkeit so rasch ergehen, dass er für die Abstimmung oder Wahl noch wirksam werden kann.
+
+<sup>3</sup> Die zuständige Behörde trifft die nötigen Anordnungen zur Behebung von Mängeln, die das Verfahren ergeben hat.
+
+###### Art. 22 Burgerschaften in gemischten Gemeinden
+
+<sup>1</sup> In sinngemässer Anwendung dieser Verordnung erstellen die gemischten Gemeinden ein Register ihrer in burgerlichen Angelegenheiten Stimmberechtigten (Art. 121 Gemeindegesetz[^13]). \*
+
+###### Art. 23 Burgergemeinden und burgerliche Korporationen
+
+<sup>1</sup> Für Anlage und Führung der Stimmregister von Burgergemeinden und burgerlichen Korporationen gelten die Vorschriften dieser Verordnung sinngemäss. \*
+
+###### Art. 24 Kirchgemeinden \*
+
+<sup>1</sup> Auf die Stimmregister der Kirchgemeinden ist diese Verordnung sinngemäss anwendbar, soweit die Verordnung vom 8. Mai 1996 über die Pfarrwahlen[^14] nicht etwas anderes bestimmt. \*
+
+###### Art. 25 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 1981 in Kraft. Sie ersetzt diejenige vom 30. Oktober 1918.
+
+# T1 Übergangsbestimmungen der Änderung vom 30.06.2010 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Die Berechtigung des Amtes für Migration und Personenstand zum Zugriff auf die Merkmale gemäss Ziffern 1.6.1 bis 1.6.10 des Anhangs 1 zur RegV gilt erst ab dem 1. Januar 2011.
+
+<sup>2</sup> Die Gemeinden setzen Artikel 14 Buchstabe h der Verordnung über das Stimmregister bis spätestens am 30. November 2011 um.
+
+Bern, 10. Dezember 1980 Im Namen des Regierungsrates Der Präsident: Favre Der Staatsschreiber: Josi
 
 Vom Bundesrat genehmigt am 20. März 1981
 
-141.113
-
-8
-
 Änderungstabelle - nach Beschluss
-Beschluss
-10.12.1980
-21.09.1994
-21.09.1994
-26.10.1994
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2003
-12.03.2008
-12.03.2008
-12.03.2008
-29.10.2008
-30.06.2010
-30.06.2010
-30.06.2010
-24.10.2012
-24.10.2012
-04.09.2013
-04.09.2013
 
-Inkrafttreten
-01.01.1981
-01.01.1995
-01.01.1995
-01.01.1995
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.06.2008
-01.06.2008
-01.06.2008
-01.01.2009
-01.09.2010
-01.09.2010
-01.09.2010
-01.01.2013
-01.01.2013
-01.01.2014
-01.01.2014
-
-Element
-Erlass
-Art. 21 Abs. 1
-Art. 21 Abs. 1, a
-Art. 7 Abs. 1
-Art. 1 Abs. 2
-Art. 2
-Art. 3 Abs. 2
-Art. 4
-Art. 4 Abs. 3 & 4
-Art. 5
-Art. 8
-Art. 9 Abs. 1
-Art. 10
-Art. 11
-Art. 11a
-Art. 13
-Art. 14 Abs. 1
-Art. 14 Abs. 1, a
-Art. 14 Abs. 2
-Art. 15
-Art. 16 Abs. 1
-Art. 16 Abs. 2
-Art. 17
-Art. 17 Abs. 2
-Art. 18 Abs. 5
-Art. 19
-Art. 20
-Art. 21 Abs. 1, c
-Art. 22 Abs. 1
-Art. 24 Abs. 1
-Art. 8 Abs. 2 & 3
-Art. 10
-Art. 10 Abs. 1
-Art. 14 Abs. 1, g
-Art. 21 Abs. 1, b
-Art. 14 Abs. 1, h
-Titel T1
-Art. T1-1
-Art. 11 Abs. 1, 1.
-Art. 12 Abs. 3
-Ingress
-Art. 3 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-
-BAG-Fundstelle
-1980 d 332 | f 334
-94-94
-94-94
-94-126
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-08-40
-08-40
-08-40
-08-122
-10-60
-10-60
-10-60
-12-97
-12-97
-13-71
-13-71
-
-9
-Beschluss
-16.03.2016
-20.01.2021
-
-141.113
-Inkrafttreten
-01.05.2016
-01.03.2021
-
-Element
-Art. 11 Abs. 2
-Art. 14 Abs. 1, h
-
-Änderung
-aufgehoben
-geändert
-
-BAG-Fundstelle
-16-026
-21-006
-
-141.113
-
-10
+| Beschluss |  | Inkrafttreten |  | Element |  | Änderung |  | BAG-Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 10.12.1980 |  | 01.01.1981 |  | Erlass |  | Erstfassung |  | 1980 d 332 \| f 334 |  |
+| 21.09.1994 |  | 01.01.1995 |  | Art. 21 Abs. 1 |  | geändert |  | 94-94 |  |
+| 21.09.1994 |  | 01.01.1995 |  | Art. 21 Abs. 1, a |  | geändert |  | 94-94 |  |
+| 26.10.1994 |  | 01.01.1995 |  | Art. 7 Abs. 1 |  | geändert |  | 94-126 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 1 Abs. 2 |  | geändert |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 2 |  | geändert |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 3 Abs. 2 |  | geändert |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 4 |  | geändert |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 4 Abs. 3 & 4 |  | aufgehoben |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 5 |  | aufgehoben |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 8 |  | geändert |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 9 Abs. 1 |  | geändert |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 10 |  | geändert |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 11 |  | geändert |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 11a |  | aufgehoben |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 13 |  | geändert |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 14 Abs. 1 |  | geändert |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 14 Abs. 1, a |  | geändert |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 14 Abs. 2 |  | geändert |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 15 |  | geändert |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 16 Abs. 1 |  | geändert |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 16 Abs. 2 |  | geändert |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 17 |  | geändert |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 17 Abs. 2 |  | aufgehoben |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 18 Abs. 5 |  | eingefügt |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 19 |  | aufgehoben |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 20 |  | geändert |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 21 Abs. 1, c |  | geändert |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 22 Abs. 1 |  | geändert |  | 02-80 |  |
+| 23.10.2002 |  | 01.01.2003 |  | Art. 24 Abs. 1 |  | geändert |  | 02-80 |  |
+| 23.10.2003 |  | 01.01.2003 |  | Art. 8 Abs. 2 & 3 |  | aufgehoben |  | 02-80 |  |
+| 12.03.2008 |  | 01.06.2008 |  | Art. 10 |  | Titel geändert |  | 08-40 |  |
+| 12.03.2008 |  | 01.06.2008 |  | Art. 10 Abs. 1 |  | aufgehoben |  | 08-40 |  |
+| 12.03.2008 |  | 01.06.2008 |  | Art. 14 Abs. 1, g |  | geändert |  | 08-40 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 21 Abs. 1, b |  | geändert |  | 08-122 |  |
+| 30.06.2010 |  | 01.09.2010 |  | Art. 14 Abs. 1, h |  | geändert |  | 10-60 |  |
+| 30.06.2010 |  | 01.09.2010 |  | Titel T1 |  | eingefügt |  | 10-60 |  |
+| 30.06.2010 |  | 01.09.2010 |  | Art. T1-1 |  | eingefügt |  | 10-60 |  |
+| 24.10.2012 |  | 01.01.2013 |  | Art. 11 Abs. 1, 1. |  | geändert |  | 12-97 |  |
+| 24.10.2012 |  | 01.01.2013 |  | Art. 12 Abs. 3 |  | aufgehoben |  | 12-97 |  |
+| 04.09.2013 |  | 01.01.2014 |  | Ingress |  | geändert |  | 13-71 |  |
+| 04.09.2013 |  | 01.01.2014 |  | Art. 3 Abs. 1 |  | geändert |  | 13-71 |  |
+| 16.03.2016 |  | 01.05.2016 |  | Art. 11 Abs. 2 |  | aufgehoben |  | 16-026 |  |
+| 20.01.2021 |  | 01.03.2021 |  | Art. 14 Abs. 1, h |  | geändert |  | 21-006 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Erlasstitel |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 1 |  | Titel geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 1 Abs. 2 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 2 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 3 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 3 Abs. 2 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 4 Abs. 2 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 6 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 6 Abs. 2 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 7 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 9 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 10 Abs. 2 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 10 Abs. 3 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 11 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 11 Abs. 1, 1. |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 11 Abs. 1, 2. |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 12 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 12 Abs. 2 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 13 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 14 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 14 Abs. 1, a |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 14 Abs. 1, c |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 14 Abs. 1, d |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 14 Abs. 1, f |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 14 Abs. 1, h |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 14 Abs. 2 |  | aufgehoben |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 15 Abs. 1, a |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 15 Abs. 1, b |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 15 Abs. 1, c |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 15 Abs. 2 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 16 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 16 Abs. 2 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 17 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 18 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 18 Abs. 2 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 18 Abs. 4 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 18 Abs. 5 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 20 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 20 Abs. 2 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 21 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 21 Abs. 1, a |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 21 Abs. 1, b |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 21 Abs. 1, c |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 23 Abs. 1 |  | geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 24 |  | Titel geändert |  | 24-009 |  |
+| 06.12.2023 |  | 01.02.2024 |  | Art. 24 Abs. 1 |  | geändert |  | 24-009 |  |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Ingress
-Art. 1 Abs. 2
-Art. 2
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-Art. 4
-Art. 4 Abs. 3 & 4
-Art. 5
-Art. 7 Abs. 1
-Art. 8
-Art. 8 Abs. 2 & 3
-Art. 9 Abs. 1
-Art. 10
-Art. 10
-Art. 10 Abs. 1
-Art. 11
-Art. 11 Abs. 1, 1.
-Art. 11 Abs. 2
-Art. 11a
-Art. 12 Abs. 3
-Art. 13
-Art. 14 Abs. 1
-Art. 14 Abs. 1, a
-Art. 14 Abs. 1, g
-Art. 14 Abs. 1, h
-Art. 14 Abs. 1, h
-Art. 14 Abs. 2
-Art. 15
-Art. 16 Abs. 1
-Art. 16 Abs. 2
-Art. 17
-Art. 17 Abs. 2
-Art. 18 Abs. 5
-Art. 19
-Art. 20
-Art. 21 Abs. 1
-Art. 21 Abs. 1, a
-Art. 21 Abs. 1, b
-Art. 21 Abs. 1, c
-Art. 22 Abs. 1
-Art. 24 Abs. 1
 
-Beschluss
-10.12.1980
-04.09.2013
-23.10.2002
-23.10.2002
-04.09.2013
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-26.10.1994
-23.10.2002
-23.10.2003
-23.10.2002
-23.10.2002
-12.03.2008
-12.03.2008
-23.10.2002
-24.10.2012
-16.03.2016
-23.10.2002
-24.10.2012
-23.10.2002
-23.10.2002
-23.10.2002
-12.03.2008
-30.06.2010
-20.01.2021
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-23.10.2002
-21.09.1994
-21.09.1994
-29.10.2008
-23.10.2002
-23.10.2002
-23.10.2002
+| Element |  | Beschluss |  | Inkrafttreten |  | Änderung |  | BAG-Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Erlass |  | 10.12.1980 |  | 01.01.1981 |  | Erstfassung |  | 1980 d 332 \| f 334 |  |
+| Erlasstitel |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Ingress |  | 04.09.2013 |  | 01.01.2014 |  | geändert |  | 13-71 |  |
+| Art. 1 |  | 06.12.2023 |  | 01.02.2024 |  | Titel geändert |  | 24-009 |  |
+| Art. 1 Abs. 2 |  | 23.10.2002 |  | 01.01.2003 |  | geändert |  | 02-80 |  |
+| Art. 1 Abs. 2 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 2 |  | 23.10.2002 |  | 01.01.2003 |  | geändert |  | 02-80 |  |
+| Art. 2 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 3 Abs. 1 |  | 04.09.2013 |  | 01.01.2014 |  | geändert |  | 13-71 |  |
+| Art. 3 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 3 Abs. 2 |  | 23.10.2002 |  | 01.01.2003 |  | geändert |  | 02-80 |  |
+| Art. 3 Abs. 2 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 4 |  | 23.10.2002 |  | 01.01.2003 |  | geändert |  | 02-80 |  |
+| Art. 4 Abs. 2 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 4 Abs. 3 & 4 |  | 23.10.2002 |  | 01.01.2003 |  | aufgehoben |  | 02-80 |  |
+| Art. 5 |  | 23.10.2002 |  | 01.01.2003 |  | aufgehoben |  | 02-80 |  |
+| Art. 6 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 6 Abs. 2 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 7 Abs. 1 |  | 26.10.1994 |  | 01.01.1995 |  | geändert |  | 94-126 |  |
+| Art. 7 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 8 |  | 23.10.2002 |  | 01.01.2003 |  | geändert |  | 02-80 |  |
+| Art. 8 Abs. 2 & 3 |  | 23.10.2003 |  | 01.01.2003 |  | aufgehoben |  | 02-80 |  |
+| Art. 9 Abs. 1 |  | 23.10.2002 |  | 01.01.2003 |  | geändert |  | 02-80 |  |
+| Art. 9 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 10 |  | 23.10.2002 |  | 01.01.2003 |  | geändert |  | 02-80 |  |
+| Art. 10 |  | 12.03.2008 |  | 01.06.2008 |  | Titel geändert |  | 08-40 |  |
+| Art. 10 Abs. 1 |  | 12.03.2008 |  | 01.06.2008 |  | aufgehoben |  | 08-40 |  |
+| Art. 10 Abs. 2 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 10 Abs. 3 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 11 |  | 23.10.2002 |  | 01.01.2003 |  | geändert |  | 02-80 |  |
+| Art. 11 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 11 Abs. 1, 1. |  | 24.10.2012 |  | 01.01.2013 |  | geändert |  | 12-97 |  |
+| Art. 11 Abs. 1, 1. |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 11 Abs. 1, 2. |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 11 Abs. 2 |  | 16.03.2016 |  | 01.05.2016 |  | aufgehoben |  | 16-026 |  |
+| Art. 11a |  | 23.10.2002 |  | 01.01.2003 |  | aufgehoben |  | 02-80 |  |
+| Art. 12 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 12 Abs. 2 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 12 Abs. 3 |  | 24.10.2012 |  | 01.01.2013 |  | aufgehoben |  | 12-97 |  |
+| Art. 13 |  | 23.10.2002 |  | 01.01.2003 |  | geändert |  | 02-80 |  |
+| Art. 13 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 14 Abs. 1 |  | 23.10.2002 |  | 01.01.2003 |  | geändert |  | 02-80 |  |
+| Art. 14 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 14 Abs. 1, a |  | 23.10.2002 |  | 01.01.2003 |  | geändert |  | 02-80 |  |
+| Art. 14 Abs. 1, a |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 14 Abs. 1, c |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 14 Abs. 1, d |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 14 Abs. 1, f |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 14 Abs. 1, g |  | 12.03.2008 |  | 01.06.2008 |  | geändert |  | 08-40 |  |
+| Art. 14 Abs. 1, h |  | 30.06.2010 |  | 01.09.2010 |  | geändert |  | 10-60 |  |
+| Art. 14 Abs. 1, h |  | 20.01.2021 |  | 01.03.2021 |  | geändert |  | 21-006 |  |
+| Art. 14 Abs. 1, h |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 14 Abs. 2 |  | 23.10.2002 |  | 01.01.2003 |  | geändert |  | 02-80 |  |
+| Art. 14 Abs. 2 |  | 06.12.2023 |  | 01.02.2024 |  | aufgehoben |  | 24-009 |  |
+| Art. 15 |  | 23.10.2002 |  | 01.01.2003 |  | geändert |  | 02-80 |  |
+| Art. 15 Abs. 1, a |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 15 Abs. 1, b |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 15 Abs. 1, c |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 15 Abs. 2 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 16 Abs. 1 |  | 23.10.2002 |  | 01.01.2003 |  | geändert |  | 02-80 |  |
+| Art. 16 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 16 Abs. 2 |  | 23.10.2002 |  | 01.01.2003 |  | geändert |  | 02-80 |  |
+| Art. 16 Abs. 2 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 17 |  | 23.10.2002 |  | 01.01.2003 |  | geändert |  | 02-80 |  |
+| Art. 17 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 17 Abs. 2 |  | 23.10.2002 |  | 01.01.2003 |  | aufgehoben |  | 02-80 |  |
+| Art. 18 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 18 Abs. 2 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 18 Abs. 4 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 18 Abs. 5 |  | 23.10.2002 |  | 01.01.2003 |  | eingefügt |  | 02-80 |  |
+| Art. 18 Abs. 5 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 19 |  | 23.10.2002 |  | 01.01.2003 |  | aufgehoben |  | 02-80 |  |
+| Art. 20 |  | 23.10.2002 |  | 01.01.2003 |  | geändert |  | 02-80 |  |
+| Art. 20 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 20 Abs. 2 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 21 Abs. 1 |  | 21.09.1994 |  | 01.01.1995 |  | geändert |  | 94-94 |  |
+| Art. 21 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 21 Abs. 1, a |  | 21.09.1994 |  | 01.01.1995 |  | geändert |  | 94-94 |  |
+| Art. 21 Abs. 1, a |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 21 Abs. 1, b |  | 29.10.2008 |  | 01.01.2009 |  | geändert |  | 08-122 |  |
+| Art. 21 Abs. 1, b |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 21 Abs. 1, c |  | 23.10.2002 |  | 01.01.2003 |  | geändert |  | 02-80 |  |
+| Art. 21 Abs. 1, c |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 22 Abs. 1 |  | 23.10.2002 |  | 01.01.2003 |  | geändert |  | 02-80 |  |
+| Art. 23 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Art. 24 |  | 06.12.2023 |  | 01.02.2024 |  | Titel geändert |  | 24-009 |  |
+| Art. 24 Abs. 1 |  | 23.10.2002 |  | 01.01.2003 |  | geändert |  | 02-80 |  |
+| Art. 24 Abs. 1 |  | 06.12.2023 |  | 01.02.2024 |  | geändert |  | 24-009 |  |
+| Titel T1 |  | 30.06.2010 |  | 01.09.2010 |  | eingefügt |  | 10-60 |  |
+| Art. T1-1 |  | 30.06.2010 |  | 01.09.2010 |  | eingefügt |  | 10-60 |  |
 
-Inkrafttreten
-01.01.1981
-01.01.2014
-01.01.2003
-01.01.2003
-01.01.2014
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.1995
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.06.2008
-01.06.2008
-01.01.2003
-01.01.2013
-01.05.2016
-01.01.2003
-01.01.2013
-01.01.2003
-01.01.2003
-01.01.2003
-01.06.2008
-01.09.2010
-01.03.2021
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.1995
-01.01.1995
-01.01.2009
-01.01.2003
-01.01.2003
-01.01.2003
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-Titel geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-1980 d 332 | f 334
-13-71
-02-80
-02-80
-13-71
-02-80
-02-80
-02-80
-02-80
-94-126
-02-80
-02-80
-02-80
-02-80
-08-40
-08-40
-02-80
-12-97
-16-026
-02-80
-12-97
-02-80
-02-80
-02-80
-08-40
-10-60
-21-006
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-02-80
-94-94
-94-94
-08-122
-02-80
-02-80
-02-80
-
-11
-Element
-Titel T1
-Art. T1-1
-
-141.113
-Beschluss
-30.06.2010
-30.06.2010
-
-Inkrafttreten
-01.09.2010
-01.09.2010
-
-Änderung
-eingefügt
-eingefügt
-
-BAG-Fundstelle
-10-60
-10-60
+[^1]: BSG 141.1
+[^2]: SR 161.1
+[^3]: BSG 101.1
+[^4]: BSG 141.1
+[^5]: BSG 170.11
+[^6]: SR 161.5
+[^7]: SR 311.0
+[^8]: Entspricht dem bisherigen Absatz 3
+[^9]: Fassung vom 23. 10. 2002
+[^10]: Entspricht dem bisherigen Buchstaben h
+[^11]: Fassung vom 23. 10. 2002
+[^12]: BSG 155.21
+[^13]: BSG 170.11
+[^14]: Aufgehoben, jetzt V vom 19. 10. 2011 über das Arbeitsverhältnis der Inhaberinnen und Inhaber von Pfarr- und Hilfspfarrstellen, BSG 414.311
