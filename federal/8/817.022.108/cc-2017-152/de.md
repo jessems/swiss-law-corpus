@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/152"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Lebensmittel tierischer Herkunft (VLtH)"
 short: "VLtH"
 lang: "de"
-version: "2022-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20220315/de/xml/fedlex-data-admin-ch-eli-cc-2017-152-20220315-de-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2017-152-20240201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über Lebensmittel tierischer Herkunft
 
 (VLtH)
 
-vom 16. Dezember 2016 (Stand am 15. März 2022)
+vom 16. Dezember 2016 (Stand am 1. Februar 2024)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -55,7 +55,7 @@ Zur Lebensmittelgewinnung sind ausschliesslich folgende Tierarten zulässig:
 - b. Hauskaninchen;
 - c.
   Wild: in freier Wildbahn lebende oder in Gehegen gehaltene Landsäugetiere und Vögel; für die Lebensmittelgewinnung nicht zulässig sind:
-  - 1. Fleischfresser *(Carnivora)*mit Ausnahme von Bären,
+  - 1.[^2] Raubtiere *(Carnivora)*mit Ausnahme von Bären,
   - 2. Affen und Halbaffen *(Primates)*,
   - 3. Nagetiere *(Rodentia)* mit Ausnahme von Murmeltieren und Nutria;
 - d. Hausgeflügel: Hühner, Truthühner, Perlhühner, Gänse, Enten, Tauben und Zuchtwachteln;
@@ -67,7 +67,7 @@ Zur Lebensmittelgewinnung sind ausschliesslich folgende Tierarten zulässig:
 - j. Krebstiere;
 - k. Weichtiere;
 - l. Fische, ausser giftige Fische aus den Familien Kugelfische *(Tetraodontidae),* Mondfische *(Molidae),* Igelfische *(Diodontidae),* Spitzkopf-Kugelfische *(Canthigasteridae)*;
-- m. Frösche (*Rana* spp.).
+- m.[^3] Frösche.
 
 # 2. Kapitel: Anforderungen an gefrorene Lebensmittel tierischer Herkunft
 
@@ -75,7 +75,7 @@ Zur Lebensmittelgewinnung sind ausschliesslich folgende Tierarten zulässig:
 
 <sup>1</sup>
 
-Für gefrorene Lebensmittel tierischer Herkunft muss die verantwortliche Person eines zuliefernden Lebensmittelbetriebs bis zu der Stufe, auf der die Kennzeichnung des Lebensmittels nach den Vorgaben der Verordnung des EDI vom 16. Dezember 2016[^2] betreffend die Information über Lebensmittel (LIV) erfolgt, dafür sorgen, dass dem Lebensmittelbetrieb, dem das Lebensmittel geliefert wird, sowie auf Verlangen der zuständigen Behörde folgende Informationen zur Verfügung gestellt werden:
+Für gefrorene Lebensmittel tierischer Herkunft muss die verantwortliche Person eines zuliefernden Lebensmittelbetriebs bis zu der Stufe, auf der die Kennzeichnung des Lebensmittels nach den Vorgaben der Verordnung des EDI vom 16. Dezember 2016[^4] betreffend die Information über Lebensmittel (LIV) erfolgt, dafür sorgen, dass dem Lebensmittelbetrieb, dem das Lebensmittel geliefert wird, sowie auf Verlangen der zuständigen Behörde folgende Informationen zur Verfügung gestellt werden:
 
 - a. das Datum der Schlachtung im Fall von Schlachttierkörpern, -hälften und ‑vierteln;
 - b. das Datum der Erlegung im Fall von Wildtierkörpern;
@@ -93,13 +93,13 @@ Für gefrorene Lebensmittel tierischer Herkunft muss die verantwortliche Person 
 
 ###### Art. 4
 
-<sup>1</sup> Als *Fleisch* gelten alle geniessbaren Teile von Tieren der in Artikel 2 Buchstaben a–f genannten Arten.[^3]
+<sup>1</sup> Als *Fleisch* gelten alle geniessbaren Teile von Tieren der in Artikel 2 Buchstaben a–f genannten Arten.[^5]
 
 <sup>2</sup> *Frisches Fleisch* ist Fleisch, das zur Haltbarmachung ausschliesslich gekühlt, gefroren oder schnellgefroren wurde, einschliesslich vakuumverpackten und in kontrollierter Atmosphäre umhüllten Fleisches.
 
 <sup>3</sup> *Hackfleisch* ist entbeintes Fleisch, das durch Hacken zerkleinert wurde und weniger als 1 Prozent Salz enthält.
 
-<sup>4</sup> *Separatorenfleisch* ist ein Erzeugnis, das durch Ablösung des Fleisches, das an fleischtragenden Knochen nach dem Entbeinen oder an Geflügelschlachttierkörpern haftet, auf mechanische Weise so gewonnen wird, dass die Struktur der Muskelfasern sich auflöst oder verändert wird.[^4]
+<sup>4</sup> *Separatorenfleisch* ist ein Erzeugnis, das durch Ablösung des Fleisches, das an fleischtragenden Knochen nach dem Entbeinen oder an Geflügelschlachttierkörpern haftet, auf mechanische Weise so gewonnen wird, dass die Struktur der Muskelfasern sich auflöst oder verändert wird.[^6]
 
 <sup>5</sup> Als *Fleischzubereitung* gilt frisches Fleisch, einschliesslich zerkleinerten Fleisches, dem Lebensmittel, Würzstoffe oder Zusatzstoffe zugegeben wurden oder das einem Bearbeitungsverfahren unterzogen wurde, das nicht ausreicht, die innere Muskelfaserstruktur des Fleisches zu verändern und so die Merkmale von frischem Fleisch zu beseitigen. Hackfleisch gilt als Fleischzubereitung, wenn es 1 Prozent oder mehr Salz enthält.
 
@@ -174,7 +174,7 @@ Mägen, Blasen und Därme dürfen nur verwendet werden, wenn sie:
 
 ###### Art. 8
 
-<sup>1</sup> Separatorenfleisch darf nur aus frischem Fleisch nach Artikel 4 Absatz 2 gewonnen werden.[^5]
+<sup>1</sup> Separatorenfleisch darf nur aus frischem Fleisch nach Artikel 4 Absatz 2 gewonnen werden.[^7]
 
 <sup>2</sup>
 
@@ -184,7 +184,7 @@ Nicht verwendet werden dürfen:
 - b. Knochen von Rindern, Schafen und Ziegen;
 - c. Ständer, Halshaut und Kopf von Geflügel.
 
-<sup>3</sup> Die Artikel 179*d* Absatz 5 und 180*c* Absatz 5 der Tierseuchenverordnung vom 27. Juni 1995[^6] (TSV) bleiben vorbehalten.
+<sup>3</sup> Die Artikel 179*d* Absatz 5 und 180*c* Absatz 5 der Tierseuchenverordnung vom 27. Juni 1995[^8] (TSV) bleiben vorbehalten.
 
 <sup>4</sup>
 
@@ -210,9 +210,9 @@ Die Sachbezeichnung für Fleisch, Fleischzubereitungen und Fleischerzeugnisse se
 
 <sup>2</sup> Kann das Produkt keiner der in Absatz 1 Buchstabe b genannten Produktegruppen zugeordnet werden, so muss stattdessen die Herstellungstechnologie oder die Art der Behandlung angegeben werden.
 
-<sup>3</sup> In der Sachbezeichnung von Fleischzubereitungen und Fleischerzeugnissen müssen fleischfremde, nicht übliche Zutaten angegeben werden.
+<sup>3</sup> …[^9]
 
-<sup>4</sup> Anstelle einer Sachbezeichnung nach Absatz 1 darf bei den folgenden Fleischerzeugnissen und Fleischzubereitungen die nachstehende Bezeichnung verwendet werden: (Rahm-)Blutwurst, Bündnerfleisch, Cervelas, (Bauern-, Deli-)Fleischkäse, Kalbsbratwurst, Landjäger, Leberwurst, Lyoner, Mortadella, Rohessspeck, Rohschinken, Salami (Milano, Nostrano, Varzi), (Bauern-, Hinter-, Koch-, Model-)Schinken, Schüblig, Schweinsbratwurst, Tessiner Trockenfleisch, Walliser Trockenfleisch, Wienerli.[^7]
+<sup>4</sup> Anstelle einer Sachbezeichnung nach Absatz 1 darf bei den folgenden Fleischerzeugnissen und Fleischzubereitungen die nachstehende Bezeichnung verwendet werden: (Rahm-)Blutwurst, Bündnerfleisch, Cervelas, (Bauern-, Deli-)Fleischkäse, Kalbsbratwurst, Landjäger, Leberwurst, Lyoner, Mortadella, Rohessspeck, Rohschinken, Salami (Milano, Nostrano, Varzi), (Bauern-, Hinter-, Koch-, Model-)Schinken, Schüblig, Schweinsbratwurst, Tessiner Trockenfleisch, Walliser Trockenfleisch, Wienerli.[^10]
 
 <sup>5</sup> Ein Hinweis auf die Tierarten ist nicht erforderlich bei Fleischerzeugnissen und Fleischzubereitungen, die ausschliesslich aus Fleisch von Tieren der Rinder- oder der Schweinegattung zusammengesetzt sind, sowie bei der Verwendung einer allgemein üblichen Bezeichnung nach Absatz 4. Wird in der Sachbezeichnung auf eine der beiden Tierarten hingewiesen, so muss deren Fleischanteil mehr als 50 Massenprozent des im Fleischerzeugnis verarbeiteten Fleisches betragen.
 
@@ -226,7 +226,7 @@ Die Zutaten aus Fleisch in Fleischzubereitungen und -erzeugnissen müssen im Ver
 - b. Innereien (Organe): «(Tierart)-(Angabe des Organs)»;
 - c. Fettgewebe: «(Tierart)-Fett»;
 - d. Speck, Schwarte, Blut und Plasma können ohne Angabe der Tierarten deklariert werden;
-- e.[^8] Separatorenfleisch: «(Tierart)-Separatorenfleisch» oder «Mechanisch separiertes Fleisch von (Tierart)»;
+- e.[^11] Separatorenfleisch: «(Tierart)-Separatorenfleisch», «Mechanisch separiertes (Tierart)-Fleisch» oder «Mechanisch getrenntes (Tierart)-Fleisch»;
 - f. Haut: «(Tierart)-Haut».
 
 <sup>2</sup> Bearbeitete Mägen, Blasen und Därme müssen mit einem Hinweis auf die Tierart, von denen diese Verarbeitungserzeugnisse stammen, deklariert werden.
@@ -247,7 +247,7 @@ Bei den folgenden Lebensmitteln ist auf der Verpackung und der Umhüllung darauf
 - c. Hackfleisch von Geflügel oder Pferden;
 - d. Fleischzubereitungen mit Separatorenfleisch.
 
-<sup>5</sup> Bei Fleisch, Fleischzubereitungen und Fleischerzeugnissen, die nicht für die Abgabe an Konsumentinnen und Konsumenten bestimmt sind, muss die Verpackung und die Umhüllung nach Artikel 13 LIV[^9] datiert werden. Anstelle des Mindesthaltbarkeitsdatums oder des Verbrauchsdatums kann bei Fleisch das Abpackdatum angegeben werden.
+<sup>5</sup> Bei Fleisch, Fleischzubereitungen und Fleischerzeugnissen, die nicht für die Abgabe an Konsumentinnen und Konsumenten bestimmt sind, muss die Verpackung und die Umhüllung nach Artikel 13 LIV[^12] datiert werden. Anstelle des Mindesthaltbarkeitsdatums oder des Verbrauchsdatums kann bei Fleisch das Abpackdatum angegeben werden.
 
 <sup>6</sup> Das Räuchern, Würzen, Marinieren oder Panieren von Fleisch und Fleischerzeugnissen gilt nicht als genügende Bearbeitung oder Verarbeitung nach Artikel 15 Absatz 3 LIV.
 
@@ -258,7 +258,7 @@ Bei Hackfleisch sind auf der Verpackung und der Umhüllung nach Anhang 1 zusätz
 - a. «Fettgehalt weniger als … %»;
 - b. «Verhältnis zwischen Bindegewebe- und Fleischeiweiss weniger als … %».
 
-<sup>8</sup> Bei Fleisch von Hausschweinen nach Artikel 31 Absatz 2 Buchstabe b der Verordnung vom 23. November 2005[^10] über das Schlachten und die Fleischkontrolle, das keiner Trichinellenuntersuchung unterzogen wurde, sowie daraus hergestellten Fleischzubereitungen und Fleischerzeugnissen muss mit geeigneten Massnahmen sichergestellt werden, dass sie nur für den nationalen Markt bestimmt sind. Sie müssen bei der Abgabe an die Konsumentinnen und Konsumenten auf der Verpackung oder der Umhüllung mit einem quadratischen Kennzeichen, das die Angabe «nur CH» enthält, versehen sein. Bei Fleischerzeugnissen, die offen zur Selbstbedienung angeboten werden, ist das Kennzeichen schriftlich anzubringen.
+<sup>8</sup> Bei Fleisch von Hausschweinen nach Artikel 31 Absatz 2 Buchstabe b der Verordnung vom 23. November 2005[^13] über das Schlachten und die Fleischkontrolle, das keiner Trichinellenuntersuchung unterzogen wurde, sowie daraus hergestellten Fleischzubereitungen und Fleischerzeugnissen muss mit geeigneten Massnahmen sichergestellt werden, dass sie nur für den nationalen Markt bestimmt sind. Sie müssen bei der Abgabe an die Konsumentinnen und Konsumenten auf der Verpackung oder der Umhüllung mit einem quadratischen Kennzeichen, das die Angabe «nur CH» enthält, versehen sein. Bei Fleischerzeugnissen, die offen zur Selbstbedienung angeboten werden, ist das Kennzeichen schriftlich anzubringen.
 
 <sup>9</sup>
 
@@ -267,7 +267,7 @@ Auf der Verpackung oder der Umhüllung von frischem Geflügelfleisch und von Gef
 - a. wie Konsumentinnen und Konsumenten mit frischem Geflügelfleisch im Privathaushalt hygienisch umgehen sollen;
 - b. dass die Erzeugnisse vor dem Verzehr vollständig durcherhitzt werden müssen.
 
-<sup>10</sup> …[^11]
+<sup>10</sup> …[^14]
 
 # 4. Kapitel: Fleischprodukte
 
@@ -277,13 +277,13 @@ Auf der Verpackung oder der Umhüllung von frischem Geflügelfleisch und von Gef
 
 <sup>2</sup> *Kollagen* ist ein Erzeugnis auf Eiweissbasis aus tierischen Knochen, Fellen, Häuten und Sehnen.
 
-###### Art. 12[^12] Anforderungen
+###### Art. 12[^15] Anforderungen
 
 <sup>1</sup>
 
 Gelatine und Kollagen, die in Lebensmitteln verwendet werden sollen, dürfen nur aus folgenden Rohstoffen hergestellt werden:
 
-- a. Knochen, die nicht als spezifiziertes Risikomaterial nach Artikel 179*d* Absatz 1 TSV[^13] gelten;
+- a. Knochen, die nicht als spezifiziertes Risikomaterial nach Artikel 179*d* Absatz 1 TSV[^16] gelten;
 - b. Häuten und Fellen von als Nutztieren gehaltenen Wiederkäuern;
 - c. Schweinehäuten;
 - d. Geflügelhäuten;
@@ -354,14 +354,14 @@ Hochverarbeitete Erzeugnisse tierischer Herkunft sind:
 - c. Glucosamin;
 - d. Lab;
 - e. Hausenblase;
-- f. Aminosäuren, die als Lebensmittelzusatzstoffe nach der Zusatzstoffverordnung des EDI vom 25. November 2013[^14] (ZuV) zugelassen sind.
+- f. Aminosäuren, die als Lebensmittelzusatzstoffe nach der Zusatzstoffverordnung des EDI vom 25. November 2013[^17] (ZuV) zugelassen sind.
 
 <sup>2</sup>
 
 Die Rohstoffe für die Herstellung hochverarbeiteter Erzeugnisse tierischer Herkunft müssen stammen:
 
 - a. von Tieren, einschliesslich deren Federn, die in einem bewilligten Schlachtbetrieb geschlachtet und der Schlachttieruntersuchung unterzogen wurden und deren Schlachttierkörper nach der Fleischuntersuchung für genusstauglich befunden wurden; oder
-- b. von Fischereierzeugnissen, die den Anforderungen von Kapitel 5 Abschnitt 6 der Hygieneverordnung des EDI vom 16. Dezember 2016[^15] (HyV) entsprechen.
+- b. von Fischereierzeugnissen, die den Anforderungen von Kapitel 5 Abschnitt 6 der Hygieneverordnung des EDI vom 16. Dezember 2016[^18] (HyV) entsprechen.
 
 <sup>3</sup> Menschliches Haar darf nicht für die Herstellung von Aminosäuren verwendet werden.
 
@@ -413,31 +413,27 @@ Bei lebenden Muscheln, lebenden Stachelhäutern, lebenden Manteltieren und leben
 
 <sup>4</sup> *Verarbeitete Fischereierzeugnisse* sind Erzeugnisse, die durch die Verarbeitung von Fischereierzeugnissen oder die Weiterverarbeitung solcher verarbeiteter Erzeugnisse gewonnen werden.
 
-###### Art. 18 Sachbezeichnung
-
-<sup>1</sup>
+###### Art. 18[^19] Sachbezeichnung
 
 Die Sachbezeichnung für Fischereierzeugnisse setzt sich zusammen aus:
 
-- a. einem Hinweis auf die Tierart unter Angabe der gemeinen und der wissenschaftlichen Bezeichnung;
+- a. einem Hinweis auf die Tierart unter Angabe der gemeinen und der wissenschaftlichen Bezeichnung bei Erzeugnissen nach Anhang I Buchstaben a–c der Verordnung (EU) Nr. 1379/2013[^20];
 - b. der Bezeichnung «Fischereierzeugnis» oder einer branchenüblichen Bezeichnung.
-
-<sup>2</sup> In der Sachbezeichnung von Fischereierzeugnissen müssen fischfremde, nicht übliche Zutaten zusätzlich angegeben werden.
 
 ###### Art. 19 Übrige Kennzeichnung und Verpackung
 
 <sup>1</sup>
 
-Die Etikettierung von Erzeugnissen nach Anhang I Buchstaben a−c der Verordnung (EU) Nr. 1379/2013[^16] muss zusätzlich zu den Angaben nach Artikel 3 LIV[^17] folgende Angaben enthalten:[^18]
+Die Etikettierung von Erzeugnissen nach Anhang I Buchstaben a−c der Verordnung (EU) Nr. 1379/2013[^21] muss zusätzlich zu den obligatorischen Angaben nach Artikel 3 LIV[^22] folgende Angaben enthalten:[^23]
 
 - a. die Produktionsmethode, insbesondere mit folgenden Worten «gefangen in …», «aus Binnenfischerei» oder «in Aquakultur gewonnen»;
-- b.[^19] die Kategorie des für den Fang von Erzeugnissen aus der Meeres- und der Binnenfischerei eingesetzten Gerätes nach Anhang 3.
+- b.[^24] die Kategorie des für den Fang von Erzeugnissen aus der Meeres- und der Binnenfischerei eingesetzten Gerätes nach Anhang 3.
 
 <sup>2</sup> Absatz 1 gilt nicht für kleine Mengen von Fischereierzeugnissen, die von Fischerinnen und Fischern oder Aquakulturerzeugerinnen und -erzeugern unmittelbar zum Konsum abgegeben werden.
 
 <sup>3</sup> Die Sachbezeichnung und die Angaben über die Produktionsmethode und die Kategorie des für den Fang eingesetzten Geräts müssen auf jeder Stufe der Lebensmittelkette vorliegen.
 
-<sup>4</sup> Fischereierzeugnissen, die nach Artikel 42 HyV[^20] behandelt wurden, muss beim Inverkehrbringen eine Bescheinigung der Herstellerin oder des Herstellers beigelegt werden, aus der hervorgeht, welcher Art von Behandlung sie unterzogen wurden. Davon ausgenommen ist die direkte Abgabe an Konsumentinnen und Konsumenten.
+<sup>4</sup> Fischereierzeugnissen, die nach Artikel 42 HyV[^25] behandelt wurden, muss beim Inverkehrbringen eine Bescheinigung der Herstellerin oder des Herstellers beigelegt werden, aus der hervorgeht, welcher Art von Behandlung sie unterzogen wurden. Davon ausgenommen ist die direkte Abgabe an Konsumentinnen und Konsumenten.
 
 <sup>5</sup>
 
@@ -454,13 +450,13 @@ Frische, zubereitete, tiefgefrorene oder verarbeitete Fischereierzeugnisse der F
 - b. ein Hinweis, dass die Erzeugnisse möglicherweise Stoffe enthalten, die Magen-Darm-Störungen hervorrufen können;
 - c. neben der Sachbezeichnung der wissenschaftliche Name.
 
-<sup>7</sup> …[^21]
+<sup>7</sup> …[^26]
 
 ###### Art. 20 Einschränkungen
 
 <sup>1</sup> Fischereierzeugnisse, die Biotoxine wie Ciguatoxin oder Muskellähmungen bewirkende Toxine enthalten, dürfen nicht in Verkehr gebracht werden.
 
-<sup>2</sup> Ausgenommen sind Fischereierzeugnisse aus Muscheln, Stachelhäutern, Manteltieren und Meeresschnecken, die nach Anhang III Abschnitt VII der Verordnung (EG) Nr. 853/2004[^22] hergestellt worden sind und die Anforderungen nach Anhang III Abschnitt VII Kapitel V Ziffer 2 der Verordnung (EG) Nr. 853/2004 erfüllen.
+<sup>2</sup> Ausgenommen sind Fischereierzeugnisse aus Muscheln, Stachelhäutern, Manteltieren und Meeresschnecken, die nach Anhang III Abschnitt VII der Verordnung (EG) Nr. 853/2004[^27] hergestellt worden sind und die Anforderungen nach Anhang III Abschnitt VII Kapitel V Ziffer 2 der Verordnung (EG) Nr. 853/2004 erfüllen.
 
 <sup>3</sup>
 
@@ -479,11 +475,21 @@ Als Lebensmittel zulässig sind Landlungenschnecken der folgenden Arten:
 - a. *Helix pomatia Linné*;
 - b. *Helix aspersa Muller*;
 - c. *Helix lucorum*;
-- d. Familie der Achatschnecken.
+- d.[^28] Familie der Achatschnecken (*Achatinidae*);
+- e.[^29] Familie der Schnirkelschnecken (*Helicidae*);
+- f.[^30] Familie der Laubschnecken (*Hygromiidae*);
+- g.[^31] Familie der Steppenschnecken (*Sphincterochilidae*).
+
+###### Art. 21a[^32] Zulässige Froschgattungen
+
+Als Lebensmittel zulässig sind Frösche der folgenden Gattungen:
+
+- a. Gattung der *Rana* und *Pelophylax* aus der Familie der *Ranidae*;
+- b. Gattung der *Fejervarya*, *Limmonectes* und *Hoplobatrachus* aus der Familie der *Dicroglossidae*.
 
 ###### Art. 22 Froschschenkel
 
-<sup>1</sup> *Froschschenkel* sind die hinteren Körperteile von Fröschen der Art *Rana* (Familie der *Ranidae*).
+<sup>1</sup> *Froschschenkel* sind die hinteren Körperteile von Fröschen der Gattungen nach Artikel 21*a*.[^33]
 
 <sup>2</sup> Sie müssen im Querschnitt hinter den Vordergliedmassen abgetrennt, ausgeweidet und enthäutet sein.
 
@@ -522,7 +528,7 @@ Rohstoffe, die zur Zubereitung von Fischölen für den menschlichen Verzehr verw
 - a. aus genusstauglichen Fischereierzeugnissen stammen;
 - b. von Betrieben, einschliesslich Fischereifahrzeugen, stammen, die nach Artikel 20 LGV gemeldet oder nach Artikel 21 LGV bewilligt sind;
 - c. hygienisch einwandfrei befördert und gelagert werden;
-- d. so schnell wie möglich gekühlt und bei Temperaturen nach Artikel 44 HyV[^23] gelagert werden.
+- d. so schnell wie möglich gekühlt und bei Temperaturen nach Artikel 44 HyV[^34] gelagert werden.
 
 <sup>2</sup>
 
@@ -534,7 +540,7 @@ Von der Kühlung kann abgesehen werden, wenn:
 
 <sup>3</sup> Beim Verfahren zur Herstellung von rohem Fischöl muss gewährleistet sein, dass sämtliche zur Verwendung bestimmte Rohstoffe einer Behandlung unterzogen werden, die je nach Rohstoff die Schritte Erwärmen, Pressen, Trennen, Zentrifugieren, Verarbeiten, Raffinieren und Reinigen umfasst, bevor das Endprodukt in den Verkehr gebracht wird.
 
-4 Entsprechen alle Rohstoffe und Herstellungsverfahren den Anforderungen an Fischöl für den menschlichen Verzehr, so können im selben Betrieb sowohl Fischöl für den menschlichen als auch solches, das nicht für den menschlichen Verzehr bestimmt ist, hergestellt und gelagert werden.
+<sup>4</sup> Entsprechen alle Rohstoffe und Herstellungsverfahren den Anforderungen an Fischöl für den menschlichen Verzehr, so können im selben Betrieb sowohl Fischöl für den menschlichen als auch solches, das nicht für den menschlichen Verzehr bestimmt ist, hergestellt und gelagert werden.
 
 ###### Art. 28 Sachbezeichnung
 
@@ -591,11 +597,11 @@ Die Rohstoffe für Fette tierischer Herkunft und Grieben müssen:
 
 ###### Art. 32
 
-<sup>1</sup> *Milch* ist das durch ein- oder mehrmaliges Melken gewonnene Erzeugnis der normalen Eutersekretion eines oder mehrerer Tiere der Säugetierarten nach Artikel 2 Buchstabe a.[^24]
+<sup>1</sup> *Milch* ist das durch ein- oder mehrmaliges Melken gewonnene Erzeugnis der normalen Eutersekretion eines oder mehrerer Tiere der Säugetierarten nach Artikel 2 Buchstabe a.[^35]
 
 <sup>2</sup> *Rohmilch* ist Milch, die nicht über 40 °C erwärmt und keiner weiteren Behandlung mit ähnlicher Wirkung unterzogen wurde.
 
-<sup>3</sup> Milch gilt als genussfertig, wenn sie einer Behandlung nach Artikel 49 HyV[^25] unterzogen worden ist. Davon ausgenommen ist Milch nach Artikel 53 Absatz 2 HyV.
+<sup>3</sup> Milch gilt als genussfertig, wenn sie einer Behandlung nach Artikel 49 HyV[^36] unterzogen worden ist. Davon ausgenommen ist Milch nach Artikel 53 Absatz 2 HyV.
 
 ## 2. Abschnitt: Anforderungen
 
@@ -603,7 +609,7 @@ Die Rohstoffe für Fette tierischer Herkunft und Grieben müssen:
 
 <sup>1</sup>
 
-Bezüglich des Fettgehalts genussfertiger Kuh- und Büffelmilch gilt:[^26]
+Bezüglich des Fettgehalts genussfertiger Kuh- und Büffelmilch gilt:[^37]
 
 - a.
   Vollmilch muss einen Fettgehalt von mindestens 35 g pro Kilogramm (g/kg) aufweisen. Der Fettgehalt darf nicht verändert werden durch:
@@ -651,7 +657,7 @@ Kuh-Vollmilch muss:
 
 ###### Art. 37 Zusätzliche Kennzeichnung für genussfertige Milch
 
-Bei genussfertiger Milch sind zusätzlich zu den Angaben nach Artikel 3 LIV[^27] anzugeben:
+Bei genussfertiger Milch sind zusätzlich zu den obligatorischen Angaben[^38] nach Artikel 3 LIV[^39] anzugeben:
 
 - a. alle Arten der Behandlung zur Verlängerung der Haltbarkeit und zur Erhöhung der hygienisch-mikrobiologischen Sicherheit; Abkürzungen wie «Past», «Hochpast», «UHT» oder «Steril» sind zulässig; bei einer zusätzlichen Anwendung von Filtrations- oder Separationsbehandlungen sind die Angaben wie «filtriert» oder «separiert» anzubringen;
 - b. der Fettgehalt als «Gramm pro Kilogramm» oder als Prozentangabe («%»); bei Vollmilch nach Artikel 33 Absatz 1 Buchstabe a ist die Angabe des Mindestfettgehaltes zulässig; die Angabe ist in der Nähe der Sachbezeichnung anzubringen;
@@ -664,7 +670,7 @@ Bei genussfertiger Milch sind zusätzlich zu den Angaben nach Artikel 3 LIV[^27]
 
 <sup>1</sup>
 
-Wird Rohmilch vorverpackt abgegeben, so sind zusätzlich zu den Angaben nach Artikel 3 LIV[^28] anzugeben:
+Wird Rohmilch vorverpackt abgegeben, so sind zusätzlich zu den obligatorischen Angaben nach Artikel 3 LIV[^40] anzugeben:
 
 - a. ein Hinweis auf die Lagertemperatur;
 - b. ein Hinweis, dass es sich um Rohmilch handelt, die vor dem Konsum auf mindestens 70 °C erhitzt werden muss;
@@ -678,7 +684,7 @@ Wird Rohmilch vorverpackt abgegeben, so sind zusätzlich zu den Angaben nach Art
 
 ###### Art. 39 Begriff
 
-<sup>1</sup> *Milchprodukte* sind Erzeugnisse, die bei der Verarbeitung von Milch oder der weiteren Verarbeitung von Milchprodukten entstehen und prozess- und produktspezifische Zutaten und Zusatzstoffe enthalten können.
+<sup>1</sup> *Milchprodukte* sind Erzeugnisse, die bei der Verarbeitung von Milch oder der weiteren Verarbeitung von Milchprodukten entstehen und prozess- und produktspezifische Zutaten enthalten können.[^41]
 
 <sup>2</sup> Die produktspezifischen Bestimmungen bleiben vorbehalten.
 
@@ -690,16 +696,16 @@ Milchprodukte dürfen höchstens 300 g milchfremde Zutaten pro Kilogramm enthalt
 
 <sup>1</sup>
 
-Für Milchprodukte sind zusätzlich zu den Angaben nach Artikel 3 LIV[^29] anzugeben:
+Für Milchprodukte sind zusätzlich zu den obligatorischen Angaben nach Artikel 3 LIV[^42] anzugeben:
 
-- a.[^30] der Fettgehalt im Milchanteil als «Gramm pro Kilogramm», «Gramm pro 100 Gramm» oder als Prozentangabe («%»);
+- a.[^43] der Fettgehalt im Milchanteil als «Gramm pro Kilogramm», «Gramm pro 100 Gramm» oder als Prozentangabe («%»);
 - b. die Art der Hitzebehandlung.
 
-<sup>2</sup> Für Milchprodukte aus Milch von anderen Säugetierarten als Kühen ist die Tierart anzugeben. Wird für die Herstellung von Milchprodukten Milch verschiedener Säugetierarten verwendet, so müssen die Tierarten und das Mischungsverhältnis gemäss Rezeptur in Prozent angegeben werden.[^31]
+<sup>2</sup> Für Milchprodukte aus Milch von anderen Säugetierarten als Kühen ist die Tierart anzugeben. Wird für die Herstellung von Milchprodukten Milch verschiedener Säugetierarten verwendet, so müssen die Tierarten und das Mischungsverhältnis gemäss Rezeptur in Prozent angegeben werden.[^44]
 
 <sup>3</sup> Produktspezifische Kennzeichnungsvorschriften bleiben vorbehalten.
 
-<sup>4</sup> Bei Erzeugnissen, deren grösste bedruckbare Einzelfläche weniger als 10 cm<sup>2</sup> beträgt und die in Mehrfachpackungen enthalten sind, sind die Angaben nach den Absätzen 1 und 2 sowie nach Artikel 3 LIV auf der Mehrfachpackung anzubringen.
+<sup>4</sup> Bei Erzeugnissen, deren grösste bedruckbare Einzelfläche weniger als 10 cm<sup>2</sup> beträgt und die in Mehrfachpackungen enthalten sind, sind die obligatorischen Angaben nach den Absätzen 1 und 2 sowie nach Artikel 3 LIV auf der Mehrfachpackung anzubringen.
 
 <sup>5</sup> Milchprodukte, die mit Rohmilch nach Artikel 32 Absatz 2 hergestellt wurden und bei denen der Herstellungsprozess keinerlei Hitzebehandlung oder physikalische oder chemische Behandlung umfasst, sind als «mit Rohmilch hergestellt» zu kennzeichnen.
 
@@ -770,34 +776,29 @@ Bezüglich des Milchfettgehaltes gilt für:
 
 <sup>3</sup> *Gereifter Käse* ist Käse, der erst genussfertig ist, wenn er während einer bestimmten Zeit und unter definierten Bedingungen gereift worden ist; dazu gehören namentlich Käse mit schimmelgereifter, geschmierter oder trockener Rinde oder auch rindenlos gereifter Käse.
 
-<sup>4</sup> Bei der Herstellung von gereiftem Käse dürfen nebst den Verarbeitungshilfsstoffen lediglich Milchbestandteile zugegeben werden.
+<sup>4</sup> …[^45]
 
-###### Art. 51 Verarbeitungshilfsstoffe und Verfahren
+###### Art. 51[^46] Herstellung und Behandlung von Käse
 
 <sup>1</sup>
 
-In der Käseherstellung sind erlaubt:
+Bei der Herstellung von Käse dürfen neben den Bestandteilen nach Artikel 50 Absatz 1 sowie zusätzlichen Milchbestandteilen lediglich verwendet werden:
 
-- a. Kulturen von gesundheitlich unbedenklichen Milchsäure und Aroma bildenden Bakterien, einschliesslich Spezialkulturen, Hefen und Schimmelpilzen;
-- b. die Verwendung von Verarbeitungshilfsstoffen nach Artikel 24 LGV und von Speisesalz.
+- a. Kulturen von Milchsäure und Aroma bildenden Bakterien, einschliesslich Spezialkulturen, Hefen und Schimmelpilze;
+- b. Verarbeitungshilfsstoffe und Speisesalz sowie iodiertes Speisesalz;
+- c. Gewürze, Küchenkräuter und Speisepilze sowie die ihnen jeweils entsprechenden Aromaextrakte.
 
 <sup>2</sup>
 
-Zur Geschmacksgebung sind erlaubt:
+Für die Behandlung von Käse dürfen zusätzlich zu den in Absatz 1 genannten Stoffen verwendet werden:
 
-- a. die Behandlung der Käseoberfläche mit Spirituosen nach den Artikeln <br> 122–149 der Verordnung des EDI vom 16. Dezember 2016[^32] über Getränke, sowie mit Wein, Obstwein und Essig;
-- b. das Räuchern;
-- c. die Zugabe von Gewürzen und daraus hergestellten Extrakten sowie von anderen zur Geschmacksgebung geeigneten Zutaten wie z. B. Trester von Bier, Wein oder Most.
-
-<sup>3</sup>
-
-Bei der Pflege von Käse sind erlaubt:
-
-- a. das Schmieren mit Schmierewasser, allenfalls unter Zugabe von Salz, Fettsirte, Joghurt, Most, Wein oder Kräutersud;
-- b. das Waschen mit Wasser, Salzwasser, Molke oder Milchserum;
+- a. Wasser;
+- b. Molke nach Artikel 79 und Joghurt
 - c. pflanzliche Öle;
-- d. gesäuerte Magersirte beziehungsweise gesäuerte Sirte oder Sauer;
-- e. die mechanische Behandlung mit Bürsten oder Lappen.
+- d. Spirituosen nach den Artikeln 122–149 der Verordnung des EDI vom 16. Dezember 2016[^47] über Getränke, sowie Wein, Obstwein, Most, Bier oder Essig;
+- e. Trester von Bier, Wein oder Most.
+
+<sup>3</sup> Zur Geschmacksgebung von Käse ist zusätzlich das Verfahren des Räucherns zulässig.
 
 ###### Art. 52 Fettgehalts- und Festigkeitsstufen
 
@@ -816,28 +817,28 @@ Bei der Pflege von Käse sind erlaubt:
 
 | a. extra-hart | bis 500 g/kg; |
 |---|---|
-| b. hart | mehr als 500 und bis 540 g/kg; |
-| c. halbhart | mehr als 540 und bis 650 g/kg; |
-| d. weich | mehr als 650 g/kg. |
+| b. hart | mehr als 480 und bis 540 g/kg; |
+| c. halbhart | mehr als 510 und bis 650 g/kg; |
+| d. weich | mehr als 630 g/kg.[^48] |
 
 <sup>3</sup> Bei ungereiftem Käse oder Frischkäse darf der wff-Wert höchstens 880 g/kg betragen. Bei der Frischkäsegallerte muss der wff-Wert mehr als 880 und darf höchstens 890 g/kg betragen.
 
 ###### Art. 53 Kennzeichnung
 
-<sup>1</sup> Käse darf anstelle einer Sachbezeichnung eine Käsebezeichnung tragen. Als solche gelten Bezeichnungen, die nach der GUB/GGA-Verordnung vom 28. Mai 1997[^33] oder nach einem für die Schweiz bindenden völkerrechtlichen Vertrag geschützt sind.
+<sup>1</sup> Käse darf anstelle einer Sachbezeichnung eine Käsebezeichnung tragen. Als solche gelten Bezeichnungen, die nach der GUB/GGA-Verordnung vom 28. Mai 1997[^49] oder nach einem für die Schweiz bindenden völkerrechtlichen Vertrag geschützt sind.
 
 <sup>2</sup>
 
-Zusätzlich zu den Angaben nach Artikel 3 LIV[^34] sind anzugeben:
+Zusätzlich zu den obligatorischen Angaben nach Artikel 3 LIV[^50] sind anzugeben:[^51]
 
-- a. die Geschmacksgebung durch Gewürze, Kräuter, die Behandlung mit Rauch, Spirituosen oder andere Zutaten;
+- a.[^52] die Verwendung von Zutaten nach Artikel 51 Absatz 1 Buchstabe c und von Stoffen nach Artikel 51 Absatz 2 Buchstaben d und e sowie das Räuchern;
 - b. bei Verwendung von Buttermilch: deren Anteil in Massenprozenten;
 - c. bei gereiftem Käse: die Festigkeitsstufe nach Artikel 52 Absatz 2;
 - d. die Bezeichnung «mit Rohmilch hergestellt», sofern ein Teil der bei der Herstellung verwendeten Milch dem Begriff von Rohmilch nach Artikel 32 Absatz 2 entspricht und der Herstellungsprozess keinerlei Hitzebehandlung oder physikalische oder chemische Behandlung umfasst.
 
 <sup>3</sup> Die Bezeichnung «aus thermisierter Milch» kann verwendet werden, wenn die für die Käseherstellung verwendete Milch während mindestens 15 Sekunden auf eine Temperatur von über 40 °C und weniger als 72 °C erwärmt wurde und die Milch einen positiven Phosphatasetest aufweist.
 
-<sup>4</sup> Die Bezeichnung «pasteurisiert» oder «aus pasteurisierter Milch» kann verwendet werden, wenn die Milch oder die Käsemasse zu einem Zeitpunkt des Herstellungsprozesses eine der Pasteurisation nach Artikel 49 Absatz 1 Buchstabe a HyV[^35] entsprechende Hitzebehandlung erfahren hat.
+<sup>4</sup> Die Bezeichnung «pasteurisiert» oder «aus pasteurisierter Milch» kann verwendet werden, wenn die Milch oder die Käsemasse zu einem Zeitpunkt des Herstellungsprozesses eine der Pasteurisation nach Artikel 49 Absatz 1 Buchstabe a HyV[^53] entsprechende Hitzebehandlung erfahren hat.
 
 <sup>5</sup> Ist die gesamte für die Käsefabrikation verwendete Milchmenge Rohmilch nach Artikel 32 Absatz 2, so kann in Abweichung von Absatz 2 Buchstabe d in geeigneter Weise darauf hingewiesen werden.
 
@@ -854,7 +855,7 @@ Wird Käse aus Ziegen- oder Schafmilch nicht ausschliesslich aus Ziegen- oder Sc
 
 Zum Stempeln von Käserinde dürfen verwendet werden:
 
-- a. die nach der ZuV[^36] zum Färben von Lebensmitteln zugelassenen Zusatzstoffe;
+- a. die nach der ZuV[^54] zum Färben von Lebensmitteln zugelassenen Zusatzstoffe;
 - b. Ultramarin (CI-Nr. 77007);
 - c. Methylviolett B (CI-Nr. 42535).
 
@@ -949,8 +950,8 @@ Die Trockenmasse muss betragen:
 
 Für die Zusammensetzung gelten folgende Anforderungen:
 
-- a. Wird zusammen mit der Sachbezeichnung eine Bezeichnung verwendet, die nach der GUB/GGA-Verordnung vom 28. Mai 1997[^37] oder nach einem für die Schweiz bindenden völkerrechtlichen Vertrag geschützt ist, so darf ausschliesslich der genannte Käse eingeschmolzen sein.
-- b. Wird zusammen mit der Sachbezeichnung eine Herkunftsangabe nach dem Markenschutzgesetz vom 28. August 1992[^38] verwendet, so muss die Schmelzmischung mindestens 750 g/kg des genannten Käses enthalten. Der übrige Käse muss dem genannten Käse ähnlich sein.
+- a. Wird zusammen mit der Sachbezeichnung eine Bezeichnung verwendet, die nach der GUB/GGA-Verordnung vom 28. Mai 1997[^55] oder nach einem für die Schweiz bindenden völkerrechtlichen Vertrag geschützt ist, so darf ausschliesslich der genannte Käse eingeschmolzen sein.
+- b. Wird zusammen mit der Sachbezeichnung eine Herkunftsangabe nach dem Markenschutzgesetz vom 28. August 1992[^56] verwendet, so muss die Schmelzmischung mindestens 750 g/kg des genannten Käses enthalten. Der übrige Käse muss dem genannten Käse ähnlich sein.
 - c. Wird eine andere Käsebezeichnung verwendet, so muss die Schmelzmischung zu mehr als 500 g/kg aus dem betreffenden Käse bestehen.
 
 ###### Art. 63 Schmelzkäsezubereitungen
@@ -1052,7 +1053,7 @@ Für Rahm gelten folgende Fettgehaltsstufen:
 
 <sup>2</sup>
 
-Wird Rohrahm vorverpackt abgegeben, so sind zusätzlich zu den Angaben nach Artikel 3 LIV[^39] anzubringen:
+Wird Rohrahm vorverpackt abgegeben, so sind zusätzlich zu den obligatorischen Angaben nach Artikel 3 LIV[^57] anzubringen:
 
 - a. ein Hinweis auf die Lagertemperatur;
 - b. ein Hinweis, dass es sich um Rohrahm handelt und dieser nicht als genussfertig gilt;
@@ -1120,7 +1121,7 @@ Es sind die folgenden Sachbezeichnungen zu verwenden:
 
 <sup>2</sup> Bei Milchstreichfetten ist die Sachbezeichnung mit der Angabe des Fettgehaltes in Prozenten zu ergänzen.
 
-<sup>3</sup> Werden Butter oder Milchstreichfette aus nicht wärmebehandelten Rohstoffen oder Zutaten hergestellt, so ist die Sachbezeichnung mit dem Hinweise «unpasteurisiert» zu ergänzen.
+<sup>3</sup> Werden Butter oder Milchstreichfette aus Rohstoffen oder Zutaten hergestellt, die keiner Hitzebehandlung nach Artikel 26 Absätze 2 und 3 HyV[^58] unterzogen wurden, so ist die Sachbezeichnung mit dem Hinweis «unpasteurisiert» zu ergänzen.[^59]
 
 <sup>4</sup> Butter nach Artikel 73 Absatz 1 Buchstabe a kann auch als «Milchrahmbutter», «Süssrahmbutter» oder «gesäuerte Butter» bezeichnet werden, wenn sie aus den entsprechenden Ausgangsprodukten hergestellt ist. Die Bezeichnung «Sirtenrahmbutter» darf verwendet werden, wenn die Butter aus einem Gemisch von Milch- und Sirtenrahm hergestellt worden ist.
 
@@ -1132,7 +1133,7 @@ Es sind die folgenden Sachbezeichnungen zu verwenden:
 
 ###### Art. 76 Übrige Kennzeichnungen
 
-<sup>1</sup> In Abweichung von Artikel 41 Absatz 1 Buchstabe a ist anstelle des Fettgehalts im Milchanteil der Milchfettgehalt in «Gramm pro Kilogramm», «Gramm pro 100 Gramm» oder als Prozentangabe («%») anzugeben. Zusätzlich ist der Hinweis «vor Licht geschützt aufbewahren» anzubringen.[^40]
+<sup>1</sup> In Abweichung von Artikel 41 Absatz 1 Buchstabe a ist anstelle des Fettgehalts im Milchanteil der Milchfettgehalt in «Gramm pro Kilogramm», «Gramm pro 100 Gramm» oder als Prozentangabe («%») anzugeben. Zusätzlich ist der Hinweis «vor Licht geschützt aufbewahren» anzubringen.[^60]
 
 <sup>2</sup> Bei gesalzener Butter, Dreiviertelfettbutter und Halbfettbutter sowie bei gesalzenen Milchstreichfetten ist im Verzeichnis der Zutaten der Salzgehalt in Prozenten anzugeben.
 
@@ -1315,24 +1316,24 @@ Bei der Sichtkontrolle einer Partie von Eiern, die für die Abgabe an Konsumenti
 
 <sup>1</sup>
 
-Werden die Eier vorverpackt abgegeben, so sind die Angaben nach Artikel 3 LIV[^41] zu ergänzen mit:
+Werden die Eier vorverpackt abgegeben, so sind die obligatorischen Angaben nach Artikel 3 LIV[^61] zu ergänzen mit:
 
 - a. einem Hinweis auf die Lagertemperatur, falls das Produkt gekühlt abgegeben wird;
 - b. der Eierstückzahl und dem Nettogewicht oder der Eierstückzahl und dem Mindestgewicht pro Ei in Gramm.
 
 <sup>2</sup> Wird das Legedatum angegeben, so muss es deutlich als solches erkennbar sein.
 
-<sup>3</sup> Die Angabe des Produktionslandes kann abgekürzt werden. Als Abkürzung ist ausschliesslich der ISO 2-Code nach dem Länderverzeichnis für die Aussenhandelsstatistik im Gebrauchstarif[^42] in der Fassung vom 1. Januar 2015 zugelassen.
+<sup>3</sup> Die Angabe des Produktionslandes kann abgekürzt werden. Als Abkürzung ist ausschliesslich der ISO 2-Code nach dem Länderverzeichnis für die Aussenhandelsstatistik im Gebrauchstarif[^62] in der Fassung vom 1. Januar 2015 zugelassen.
 
 <sup>4</sup> Das Mindesthaltbarkeitsdatum nach Artikel 13 Absatz 1 LIV ist auf höchstens 28 Tage nach dem Legen festzusetzen.
 
 ###### Art. 93 Eiprodukte
 
-Zusätzlich zu den Angaben nach Artikel 3 LIV[^43] sind anzugeben:
+Zusätzlich zu den obligatorischen Angaben nach Artikel 3 LIV[^63] sind anzugeben:[^64]
 
 - a. bei Eiprodukten, die nicht für den Einzelhandel, sondern als Zutaten für die Herstellung eines anderen Erzeugnisses bestimmt sind: bei welcher Temperatur die Eiprodukte aufbewahrt werden müssen und für wie lange die Haltbarkeit des Erzeugnisses bei Einhaltung dieser Temperatur gewährleistet werden kann;
 - b. bei Eiprodukten, denen andere Lebensmittel zugesetzt werden: der Eigehalt in Massenprozenten bezogen auf das Endprodukt;
-- c. bei Flüssigei nach Artikel 57 Absatz 7 HyV[^44]: zusätzlich zur Angabe nach Buchstabe b «nichtpasteurisiertes Flüssigei – am Bestimmungsort zu behandeln» sowie das Datum und die Uhrzeit des Aufschlagens.
+- c.[^65] bei Flüssigei nach Artikel 57 Absatz 7 HyV[^66]: zusätzlich zur Angabe nach Buchstabe a «nichtpasteurisiertes Flüssigei – am Bestimmungsort zu behandeln» sowie das Datum und die Uhrzeit des Aufschlagens.
 
 ###### Art. 94 Eier, die nicht von Hühnern stammen
 
@@ -1397,7 +1398,7 @@ Anstelle der Sachbezeichnung «Honig» dürfen folgende Sachbezeichnungen verwen
 Die Sachbezeichnung kann, ausser bei Backhonig und Industriehonig, ergänzt werden durch:
 
 - a. die Angabe der Herkunft aus bestimmten Blüten oder Pflanzen, wenn der Honig überwiegend aus diesen stammt und wenn er deren sensorische, physikalisch-chemische und mikroskopische Merkmale aufweist;
-- b. einen regionalen, territorialen oder topografischen Namen, wenn der Honig aus der angegebenen Gegend stammt; die Bestimmungen der GUB/GGA-Verordnung vom 28. Mai 1997[^45] bleiben vorbehalten.
+- b. einen regionalen, territorialen oder topografischen Namen, wenn der Honig aus der angegebenen Gegend stammt; die Bestimmungen der GUB/GGA-Verordnung vom 28. Mai 1997[^67] bleiben vorbehalten.
 
 ## 2. Abschnitt: Gelée royale
 
@@ -1441,11 +1442,15 @@ Getrocknete Blütenpollen dürfen höchstens 8 Massenprozent Wasser enthalten.
 
 ###### Art. 105 Aufhebung eines anderen Erlasses
 
-Die Verordnung des EDI vom 23. November 2005[^46] über Lebensmittel tierischer Herkunft wird aufgehoben.
+Die Verordnung des EDI vom 23. November 2005[^68] über Lebensmittel tierischer Herkunft wird aufgehoben.
 
-###### Art. 105a[^47] Übergangsbestimmung zur Änderung vom 27. Mai 2020
+###### Art. 105a[^69] Übergangsbestimmung zur Änderung vom 27. Mai 2020
 
 Lebensmittel, die der Änderung vom 27. Mai 2020 nicht entsprechen, dürfen noch bis zum 30. Juni 2021 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
+###### Art. 105b[^70] Übergangsbestimmung zur Änderung vom 8. Dezember 2023
+
+Lebensmittel, die der Änderung vom 8. Dezember 2023 nicht entsprechen, dürfen noch bis zum 31. Januar 2025 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
 ###### Art. 106 Inkrafttreten
 
@@ -1457,7 +1462,7 @@ Anhang 1
 
 # Anforderungen an die Zusammensetzung von Hackfleisch
 
-|  | Fett <br>(%) | Verhältnis zwischen Bindegewebeeiweiss[^48] und Fleischeiweiss[^49] (%) |
+|  | Fett <br>(%) | Verhältnis zwischen Bindegewebeeiweiss[^71] und Fleischeiweiss[^72] (%) |
 |---|---|---|
 | mageres Hackfleisch | ≤ 7 | ≤12 |
 | reines Rinderhackfleisch | ≤ 20 | ≤15 |
@@ -1468,9 +1473,9 @@ Anhang 2
 
 (Art. 10 Abs. 1 Bst. a)
 
-# Höchstwerte der Fett- und Bindegewebeanteile für Zutaten, die mit dem Begriff «X[^50]-fleisch» bezeichnet werden
+# Höchstwerte der Fett- und Bindegewebeanteile für Zutaten, die mit dem Begriff «X[^73]-fleisch» bezeichnet werden
 
-| Spezies | Fett <br>(%) | Bindegewebe[^51] <br>(%) |
+| Spezies | Fett <br>(%) | Bindegewebe[^74] <br>(%) |
 |---|---|---|
 | Säugetiere, ausgenommen Kaninchen und Schweine, und Mischungen von Spezies, bei denen Säugetiere überwiegen | 25 | 25 |
 | Schweine | 30 | 25 |
@@ -1507,9 +1512,9 @@ Anhang 4
 |  | Wiederkäuerfett | Schweinefett | Andere tierische Fette |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|
 |  | Speisetalg |  | Talg zum Verfeinern | Speisefett |  | Schmalz und anderes Schweinefett zum Verfeinern | Speisefette (Speisefettmischungen) | Fette zum Verfeinern |
-|  | Feintalg (Premier jus)[^52] | anderer |  | Schmalz | anderes |  |  |  |
-| ffa[^53] (m/m Ölsäure in %) max. | 0,75 | 1,25 | 3,0 | 0,75 | 1,25 | 2,0 | 1,25 | 3,0 |
-| POZ[^54] max. | 4<br>meq[^55]/ kg | 4<br>meq/kg | 6<br>meq/kg | 4<br>meq/kg | 4<br>meq/kg | 6<br>meq/kg | 4<br>meq/kg | 10<br>meq/kg |
+|  | Feintalg (Premier jus)[^75] | anderer |  | Schmalz | anderes |  |  |  |
+| ffa[^76] (m/m Ölsäure in %) max. | 0,75 | 1,25 | 3,0 | 0,75 | 1,25 | 2,0 | 1,25 | 3,0 |
+| POZ[^77] max. | 4<br>meq[^78]/ kg | 4<br>meq/kg | 6<br>meq/kg | 4<br>meq/kg | 4<br>meq/kg | 6<br>meq/kg | 4<br>meq/kg | 10<br>meq/kg |
 | unlösliche Unreinheiten insgesamt | max. 0,15 % |  |  | max. 0,5 % |  |  | max. 0,5 % |  |
 | Geruch, Geschmack, Farbe | Normal |  |  | Normal |  |  | Normal |  |
 
@@ -1546,7 +1551,7 @@ Anhang 6
 
 Zum Färben von Eierschalen dürfen verwendet werden:
 
-- 1.1 die vom EDI in der ZuV[^56] als Lebensmittel-Zusatzstoffe zugelassenen Farbstoffe;
+- 1.1 die vom EDI in der ZuV[^79] als Lebensmittel-Zusatzstoffe zugelassenen Farbstoffe;
 - 1.2 Brillantgrün (CI-Nr. 42040);
 - 1.3 Viktoriablau (CI-Nr. 44045);
 - 1.4 Rhodamin B (CI-Nr. 45170);
@@ -1602,7 +1607,7 @@ Honig besteht im Wesentlichen aus verschiedenen Zuckerarten, insbesondere aus Fr
 |  | a) Im Allgemeinen | höchstens 0,1 g/100 g |
 |  | b) Presshonig | höchstens 0,5 g/100 g |
 | 3.4 | Elektrische Leitfähigkeit |  |
-|  | a) Honigarten im Allgemeinen und Mischungen dieser Honigarten | höchstens 0,8 mS[^57]/cm |
+|  | a) Honigarten im Allgemeinen und Mischungen dieser Honigarten | höchstens 0,8 mS[^80]/cm |
 |  | b) Honigtauhonig und Kastanienhonig und Mischungen dieser Honigarten | mindestens 0,8 mS/cm |
 |  | Den unter den Buchstaben a und b festgelegten Anforderungen müssen die nachfolgend genannten Honigarten sowie Mischungen mit diesen Honigarten nicht entsprechen: |  |
 |  | Honige von Erdbeerbaum *(Arbutus unedo)*, Glockenheide *(Erica)*, Eukalyptus, Linden (*Tilia*spp.), Heidekraut *(Calluna vulgaris)*, *Leptospermum*, Teebaum (*Melaleuca*spp.). |  |
@@ -1617,59 +1622,82 @@ Honig besteht im Wesentlichen aus verschiedenen Zuckerarten, insbesondere aus Fr
 |  | b) Honigarten mit einem geringen natürlichen Enzymgehalt, wie Zitrushonig, und einem HMF-Gehalt von höchstens 15 mg/kg | mindestens 3 |
 
 [^1]: SR 817.02
-[^2]: SR 817.022.16
-[^3]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
-[^4]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
+[^2]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825).
+[^3]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825).
+[^4]: SR 817.022.16
 [^5]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
-[^6]: SR 916.401
-[^7]: Die Berichtigung vom 26. Febr. 2019 betrifft nur den französischen Text (AS 2019 761).
-[^8]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
-[^9]: SR 817.022.16
-[^10]: [AS 2005 5493, 2006 4807 4809, 2007 561 Anhang 2 Ziff. 2 2711 Ziff. II 1, 2008 5169, 2011 2699 Anhang 8 Ziff. II 2 5453 Anhang 2 Ziff. II 2, 2013 3041 Ziff. I 8, 2014 1691 Anhang 3 Ziff. II 6 5201 Anhang Ziff. II 3. AS 2017 411 Art. 62 Abs. 1]. Siehe heute: V vom 16. Dez. 2016 (SR 817.190).
-[^11]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2281).
-[^12]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
-[^13]: SR 916.401
-[^14]: SR 817.022.31
-[^15]: SR 817.024.1
-[^16]: Verordnung (EU) Nr. 1379/2013 des Europäischen Parlaments und des Rates vom 11. Dezember 2013 über die gemeinsame Marktorganisation für Erzeugnisse der Fischerei und der Aquakultur, zur Änderung der Verordnungen (EG) Nr. 1184/2006 und (EG) Nr. 1224/2009 des Rates und zur Aufhebung der Verordnung (EG) Nr. 104/2000 des Rates, ABl. L 354 vom 28.12.2013, S. 1; zuletzt geändert durch Verordnung (EU) 2015/812, ABl. L 133 vom 29.5.2015, S. 1.
-[^17]: SR 817.022.16
-[^18]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
-[^19]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
-[^20]: SR 817.024.1
-[^21]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2281).
-[^22]: Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischer Herkunft; ABl. L 139 vom 30.4.2004, S. 55, zuletzt geändert durch Verordnung (EU) Nr. 2016/355, ABl. L 67 vom 12.3.2016, S. 22.
-[^23]: SR 817.024.1
+[^6]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
+[^7]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
+[^8]: SR 916.401
+[^9]: Aufgehoben durch Ziff. I der V des EDI vom 8. Dez. 2023, mit Wirkung seit 1. Febr. 2024 (AS 2023 825).
+[^10]: Die Berichtigung vom 26. Febr. 2019 betrifft nur den französischen Text (AS 2019 761).
+[^11]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825).
+[^12]: SR 817.022.16
+[^13]: [AS 2005 5493; 2006 4807, 4809; 2007 561 Anhang 2 Ziff. 2, 2711 Ziff. II 1; 2008 5169; 2011 2699 Anhang 8 Ziff. II 2, 5453 Anhang 2 Ziff. II 2; 2013 3041 Ziff. I 8; 2014 1691 Anhang 3 Ziff. II 6, 5201 Anhang Ziff. II 3. AS 2017 411 Art. 62 Abs. 1]. Siehe heute: V vom 16. Dez. 2016 (SR 817.190).
+[^14]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2281).
+[^15]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
+[^16]: SR 916.401
+[^17]: SR 817.022.31
+[^18]: SR 817.024.1
+[^19]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825).
+[^20]: Verordnung (EU) Nr. 1379/2013 des Europäischen Parlaments und des Rates vom 11. Dezember 2013 über die gemeinsame Marktorganisation für Erzeugnisse der Fischerei und der Aquakultur, zur Änderung der Verordnungen (EG) Nr. 1184/2006 und (EG) Nr. 1224/2009 des Rates und zur Aufhebung der Verordnung (EG) Nr. 104/2000 des Rates, ABl. L 354 vom 28.12.2013, S. 1; zuletzt geändert durch Verordnung (EU) 2020/560, ABl. L 130 vom 23.4.2020, S. 11.
+[^21]: Siehe Fussnote zu Art. 18 Bst. a.
+[^22]: SR 817.022.16
+[^23]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825).
 [^24]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
 [^25]: SR 817.024.1
-[^26]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
-[^27]: SR 817.022.16
-[^28]: SR 817.022.16
-[^29]: SR 817.022.16
-[^30]: Die Berichtigung vom 5. Febr. 2019 betrifft nur den italienischen Text (AS 2019 519).
-[^31]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
-[^32]: SR 817.022.12
-[^33]: SR 910.12
-[^34]: SR 817.022.16
-[^35]: SR 817.024.1
-[^36]: SR 817.022.31
-[^37]: SR 910.12
-[^38]: SR 232.11
+[^26]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2281).
+[^27]: Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischer Herkunft; ABl. L 139 vom 30.4.2004, S. 55, zuletzt geändert durch Verordnung (EU) Nr. 2016/355, ABl. L 67 vom 12.3.2016, S. 22.
+[^28]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825).
+[^29]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825).
+[^30]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825).
+[^31]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825).
+[^32]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825).
+[^33]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825).
+[^34]: SR 817.024.1
+[^35]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
+[^36]: SR 817.024.1
+[^37]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
+[^38]: Ausdruck gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^39]: SR 817.022.16
-[^40]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
-[^41]: SR 817.022.16
-[^42]: Der Gebrauchstarif kann bei der Oberzolldirektion, Monbijoustrasse 40, 3003 Bern eingesehen und bezogen werden.
-[^43]: SR 817.022.16
-[^44]: SR 817.024.1
-[^45]: SR 910.12
-[^46]: [AS 2005 6043; 2006 4949; 2008 1009, 6037; 2009 2019; 2010 4637; 2013 4969]
-[^47]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
-[^48]: Als Kollagengehalt beziehungsweise Bindegewebeeiweissgehalt gilt der mit dem Faktor 8 vervielfältigte Gehalt an Hydroxyprolin.
-[^49]: Als Fleischeiweiss gilt der mit dem Faktor 6,25 vervielfältigte Gehalt an Gesamtstickstoff.
-[^50]: X = Tierart
-[^51]: Der Bindegewebeanteil wird berechnet aufgrund des Verhältnisses zwischen Kollagengehalt und Fleischeiweissgehalt. Als Kollagengehalt beziehungsweise Bindegewebeeiweissgehalt gilt der mit dem Faktor 8 vervielfältigte Gehalt an Hydroxyprolin.
-[^52]: Tierisches Speisefett, das durch Ausschmelzen bei niedriger Temperatur von frischem Herz-, Netz- und Nierenfett von Rindern und von in Zerlegungsbetrieben anfallenden Fetten gewonnen wird.
-[^53]: ffa = freie Fettsäuren
-[^54]: Peroxidzahl in meq O2/kg
-[^55]: meq = Milliäquivalent
-[^56]: SR 817.022.31
-[^57]: mS = Millisiemens
+[^40]: SR 817.022.16
+[^41]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825).
+[^42]: SR 817.022.16
+[^43]: Die Berichtigung vom 5. Febr. 2019 betrifft nur den italienischen Text (AS 2019 519).
+[^44]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
+[^45]: Aufgehoben durch Ziff. I der V des EDI vom 8. Dez. 2023, mit Wirkung seit 1. Febr. 2024 (AS 2023 825).
+[^46]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825).
+[^47]: SR 817.022.12
+[^48]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825).
+[^49]: SR 910.12
+[^50]: SR 817.022.16
+[^51]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825).
+[^52]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825).
+[^53]: SR 817.024.1
+[^54]: SR 817.022.31
+[^55]: SR 910.12
+[^56]: SR 232.11
+[^57]: SR 817.022.16
+[^58]: SR 817.024.1
+[^59]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825).
+[^60]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
+[^61]: SR 817.022.16
+[^62]: Der Gebrauchstarif kann bei der Oberzolldirektion, Monbijoustrasse 40, 3003 Bern eingesehen und bezogen werden.
+[^63]: SR 817.022.16
+[^64]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825).
+[^65]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825).
+[^66]: SR 817.024.1
+[^67]: SR 910.12
+[^68]: [AS 2005 6043; 2006 4949; 2008 1009, 6037; 2009 2019; 2010 4637; 2013 4969]
+[^69]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
+[^70]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 825).
+[^71]: Als Kollagengehalt beziehungsweise Bindegewebeeiweissgehalt gilt der mit dem Faktor 8 vervielfältigte Gehalt an Hydroxyprolin.
+[^72]: Als Fleischeiweiss gilt der mit dem Faktor 6,25 vervielfältigte Gehalt an Gesamtstickstoff.
+[^73]: X = Tierart
+[^74]: Der Bindegewebeanteil wird berechnet aufgrund des Verhältnisses zwischen Kollagengehalt und Fleischeiweissgehalt. Als Kollagengehalt beziehungsweise Bindegewebeeiweissgehalt gilt der mit dem Faktor 8 vervielfältigte Gehalt an Hydroxyprolin.
+[^75]: Tierisches Speisefett, das durch Ausschmelzen bei niedriger Temperatur von frischem Herz-, Netz- und Nierenfett von Rindern und von in Zerlegungsbetrieben anfallenden Fetten gewonnen wird.
+[^76]: ffa = freie Fettsäuren
+[^77]: Peroxidzahl in meq O2/kg
+[^78]: meq = Milliäquivalent
+[^79]: SR 817.022.31
+[^80]: mS = Millisiemens
