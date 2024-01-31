@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "437.11"
 title: "Kantonales Sportförderungsgesetz"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219849/fr"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/253702/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20953"
 format: "pdf"
 ---
@@ -15,17 +15,16 @@ format: "pdf"
 
 Loi
 cantonale sur l'encouragement du sport (LCESp)
-du 07.12.2021 (état au 01.08.2022)
+du 07.12.2021 (état au 01.02.2024)
 
 Le Grand Conseil du canton de Berne,
-vu l'article 49 de la Constitution cantonale 1) et les articles 7, 9, alinéa 1, 12, alinéa 1 et 13, alinéa 2 de la loi fédérale du 17 juin 2011 sur l'encouragement du
-sport et de l'activité physique (loi sur l'encouragement du sport, LESp) 2),
+vu l'article 49 de la Constitution cantonale1) et les articles 7, 9, alinéa 1, 12, alinéa 1 et 13, alinéa 2 de la loi fédérale du 17 juin 2011 sur l'encouragement du
+sport et de l'activité physique (loi sur l'encouragement du sport, LESp)2),
 sur proposition du Conseil-exécutif,
 arrête:
 
 1 Dispositions générales
-Art. 1
-Objet
+Art. 1 Objet
 1
 La présente loi
 a
@@ -35,8 +34,7 @@ définit les tâches et les compétences en matière d'encouragement du
 sport et de l'activité physique;
 règle l'exécution de la LESp.
 
-Art. 2
-Buts
+Art. 2 Buts
 1
 La présente loi poursuit les buts suivants, en vue d'accroître les capacités
 physiques de la population, de promouvoir la santé, d'encourager le développement global de l'individu et de renforcer la cohésion sociale:
@@ -68,8 +66,7 @@ RS 415.0
 
 2
 
-Art. 3
-Moyens
+Art. 3 Moyens
 1
 Pour atteindre les buts visés à l'article 2, le canton
 a
@@ -77,15 +74,14 @@ b
 
 soutient et réalise des programmes et des projets;
 prend des mesures, notamment dans les domaines du sport populaire, du
-sport de compétition, de l'éthique, de la sécurité dans le sport et de la re cherche.
+sport de compétition, de l'éthique, de la sécurité dans le sport et de la recherche.
 2
 Il veille ce faisant à préserver la nature et l'environnement et encourage l'écocompatibilité du sport.
 3
 
 Il promeut l'égalité des femmes et des hommes dans le sport.
 
-Art. 4
-Collaboration
+Art. 4 Collaboration
 1
 Le canton collabore
 a
@@ -96,8 +92,7 @@ avec des fédérations sportives, des clubs sportifs et d'autres personnes
 privées.
 2
 Il peut apporter son soutien à des projets sans but lucratif réalisés par des organismes publics ou privés dans le but d'encourager le sport et l'activité physique.
-Art. 5
-Stratégie sportive cantonale
+Art. 5 Stratégie sportive cantonale
 1
 Le Conseil-exécutif arrête une stratégie sportive cantonale.
 2
@@ -108,8 +103,7 @@ Il soumet la stratégie au Grand Conseil afin qu'il en prenne connaissance.
 
 Il revoit la stratégie périodiquement et l'adapte si nécessaire.
 
-Art. 6
-Autres stratégies et plans cantonaux
+Art. 6 Autres stratégies et plans cantonaux
 1
 Lorsqu'elles élaborent d'autres stratégies et plans cantonaux touchant à l'encouragement du sport et de l'activité physique, les Directions et la Chancellerie
 d'État impliquent, selon des modalités appropriées, le service compétent de la
@@ -126,8 +120,7 @@ jour.
 437.11
 
 2 Sport populaire
-Art. 7
-Programmes et projets
+Art. 7 Programmes et projets
 1
 Le canton lance, soutient et coordonne des programmes et des projets visant
 à encourager une pratique régulière, axée sur la santé, du sport et de l'activité
@@ -141,11 +134,10 @@ Il peut notamment subventionner des programmes et des projets.
 
 Le Conseil-exécutif règle les détails par voie d'ordonnance.
 
-Art. 8
-Jeunesse et sport
+Art. 8 Jeunesse et sport
 1
 La mise en œuvre du programme Jeunesse et sport (J+S) pour les enfants
-et les jeunes dans le canton est régie par la législation fédérale sur l'encoura gement du sport; elle incombe au service compétent de la Direction de la sécurité.
+et les jeunes dans le canton est régie par la législation fédérale sur l'encouragement du sport; elle incombe au service compétent de la Direction de la sécurité.
 2
 
 Le service compétent de la Direction de la sécurité veille à la formation de
@@ -158,8 +150,7 @@ la législation sur les finances, allouer des subventions à la formation des
 cadres et à des cours du programme J+S, en particulier dans le domaine
 du sport scolaire facultatif, pour autant que les coûts ne soient pas pris en
 charge par la Confédération.
-Art. 9
-Coordination régionale du sport
+Art. 9 Coordination régionale du sport
 1
 Le canton encourage la coordination régionale du sport.
 2
@@ -175,8 +166,7 @@ mise sur pied et l'exploitation de réseaux locaux et régionaux d'activité phy
 
 4
 
-Art. 10
-Sport et intégration
+Art. 10 Sport et intégration
 1
 Les services compétents de la Direction de la sécurité, de la Direction de la
 santé, des affaires sociales et de l'intégration et de la Direction de l'instruction
@@ -185,9 +175,8 @@ soutenir, financièrement et par des prestations, des projets à but non lucrati
 d'organismes privés, afin d'intégrer en particulier des personnes ayant un handicap physique, psychique ou cognitif.
 2
 
-Au surplus, les dispositions de la loi du 9 mars 2021 sur les programmes d'action sociale (LPASoc)1) s'appliquent.
-Art. 11
-Fédérations, clubs et sport non organisé
+Au surplus, les dispositions de la loi du 9 mars 2021 sur les programmes d'action sociale (LPASoc)3) s'appliquent.
+Art. 11 Fédérations, clubs et sport non organisé
 1
 Le canton veille, dans le cadre de ses compétences, à ce que les fédérations
 sportives et les clubs sportifs bénéficient d'un environnement favorable pour
@@ -216,8 +205,14 @@ encourager le bénévolat, en particulier au sein des fédérations et des
 clubs, par des mesures adéquates.
 3
 Le Conseil-exécutif règle les détails par voie d'ordonnance.
-
-1)
+Art. 12 Mobilité
+1
+Le canton peut
+a* …
+b
+conseiller les communes dans la mise en œuvre de mesures sur des
+routes communales ou privées;
+3)
 
 RSB 860.2
 
@@ -225,30 +220,31 @@ RSB 860.2
 
 437.11
 
-Art. 12
-Mobilité
-1
-Le canton peut
-a
-
-encourager la coexistence des pratiques de la marche à pied, de la randonnée, du cyclisme et de l'équitation avec d'autres activités sportives et
-utilisations sur les voies prévues dans des plans pour la mobilité douce et
-avec des activités qui ne sont pas pratiquées sur des voies;
-b
-conseiller les communes dans la mise en œuvre de mesures sur des
-routes communales ou privées;
 c
+
 allouer des subventions à des communes en vue d'encourager l'activité
 physique à vélo ou au moyen d'engins assimilés à des véhicules;
 d
 soutenir les communes pour que les trajets scolaires soient davantage effectués à pied ou à vélo.
+1a
+Il peut encourager la coexistence des pratiques de la marche à pied, de la
+randonnée, du cyclisme et de l’équitation avec d’autres activités sportives et
+utilisations sur les voies prévues dans des plans pour la mobilité douce et avec
+des activités qui ne sont pas pratiquées sur des voies. *
+1b
+
+Il soutient les communes et les régions d’aménagement ou les conférences
+régionales en matière d’information aux utilisatrices et utilisateurs concernant
+les voies cyclables au sens de l’article 45, alinéa 2 de la loi du 4 juin 2008 sur
+les routes (LR)4), qui sont aussi prévues pour la pratique de la marche à pied
+ou de la randonnée. *
 2
+
 Il analyse l'effet des mesures et communique les résultats sous une forme
 adéquate.
 
 3 Sport de compétition
-Art. 13
-Encouragement des athlètes et des entraîneurs et entraîneuses
+Art. 13 Encouragement des athlètes et des entraîneurs et entraîneuses
 1
 Le canton peut soutenir des offres qui permettent de concilier la pratique du
 sport de compétition avec les formations de base et les formations continues et
@@ -262,37 +258,40 @@ la relève dans le sport de compétition.
 Il fixe les conditions générales applicables à l'encouragement du sport de
 compétition, en suivant l'association faîtière des fédérations sportives suisses
 et d'autres fédérations sportives nationales.
-Art. 14
-Manifestations sportives
+Art. 14 Manifestations sportives
 1
 Le canton peut
 a
+b
+
+4)
 
 soutenir des manifestations ou congrès sportifs qui ont lieu dans le canton
 et revêtent une importance régionale, cantonale, nationale ou internationale;
-b
 récompenser des performances sportives exceptionnelles ou des réussites sportives particulières en décernant des prix ou d'une autre manière;
-c
-conseiller les organisateurs et organisatrices de manifestations ou de
-congrès sportifs.
-2
-Le Conseil-exécutif règle les détails par voie d'ordonnance.
+
+RSB 732.11
 
 437.11
 
 6
 
+c
+
+conseiller les organisateurs et organisatrices de manifestations ou de
+congrès sportifs.
+2
+Le Conseil-exécutif règle les détails par voie d'ordonnance.
+
 4 Formation et sport
-Art. 15
-Éducation physique obligatoire
+Art. 15 Éducation physique obligatoire
 1
 L'éducation physique obligatoire fait partie intégrante du mandat éducatif global; elle est régie par la législation cantonale sur l'école et par le droit fédéral.
 2
 
 Elle relève de la compétence de la Direction de l'instruction publique et de la
 culture.
-Art. 16
-École en mouvement
+Art. 16 École en mouvement
 1
 Le canton encourage les possibilités de sport et d'activité physique au quotidien dans le cadre de l'enseignement scolaire.
 2
@@ -303,13 +302,11 @@ forme dite de l'«école en mouvement», qu'il peut distinguer par un label.
 
 Il encourage l'activité physique sur le chemin de l'école et au quotidien.
 
-Art. 17
-Sport scolaire facultatif
+Art. 17 Sport scolaire facultatif
 1
 Le canton peut allouer des subventions au sport scolaire facultatif et mettre
 du matériel à disposition.
-Art. 18
-Conciliation du sport et de la formation
+Art. 18 Conciliation du sport et de la formation
 1
 Les mesures visant à permettre de mieux concilier la pratique du sport avec
 les formations dans les écoles, tous degrés de formation confondus, sont régies par la législation sur la formation.
@@ -320,8 +317,7 @@ conciliation du sport et de la formation; ce faisant, il tient compte aussi bien
 degré de formation que des exigences liées aux disciplines sportives considérées.
 
 5 Planification des installations sportives
-Art. 19
-Base de données des installations sportives
+Art. 19 Base de données des installations sportives
 1
 Les installations sportives sont des bâtiments, infrastructures ou surfaces
 destinés à la pratique du sport.
@@ -329,26 +325,25 @@ destinés à la pratique du sport.
 
 Le canton tient une base de données des installations sportives.
 
+7
+
+437.11
+
 3
 
 Les communes et les régions fournissent les données nécessaires au sujet
 de leurs installations sportives, en particulier
 a
-
-les rapports de propriété et de possession,
-
-7
 b
 c
 d
 
-437.11
+les rapports de propriété et de possession,
 l'emplacement,
 les dimensions,
 l'affectation et les possibilités d'utilisation.
 
-Art. 20
-Conception cantonale des installations sportives
+Art. 20 Conception cantonale des installations sportives
 1
 Le canton élabore une conception des installations sportives d'importance
 cantonale (CISIC) afin de planifier et de coordonner les installations sportives
@@ -357,8 +352,7 @@ d'importance cantonale.
 
 La CISIC est édictée par le Conseil-exécutif et actualisée en continu.
 
-Art. 21
-Plan directeur régional des installations sportives
+Art. 21 Plan directeur régional des installations sportives
 1
 Les conférences régionales ou les régions d'aménagement élaborent et
 édictent un plan directeur régional des installations sportives dans le cadre
@@ -376,15 +370,14 @@ indique le temps et les moyens requis pour atteindre les objectifs.
 3
 Le Conseil-exécutif arrête la forme du plan et les exigences minimales en
 termes de contenu par voie d'ordonnance.
-Art. 22
-Prestations du canton
+Art. 22 Prestations du canton
 1
 Le canton alloue des subventions à l'élaboration des plans directeurs régionaux des installations sportives.
 2
 
-Il peut en outre
-
 a
+
+Il peut en outre
 
 allouer des subventions à la construction, à la transformation, à l'agrandissement ou à la rénovation d'installations sportives ou de leurs annexes,
 pour autant qu'elles figurent dans un plan directeur régional;
@@ -393,17 +386,15 @@ dispenser des conseils en matière de construction et d'exploitation d'installat
 3
 Le Conseil-exécutif arrête le montant des subventions par voie d'ordonnance.
 
-6 Autres dispositions
-Art. 23
-Forme de la subvention
-1
-En règle générale, le canton alloue les subventions en vertu de la présente loi
-par voie de décision.
-
 437.11
 
 8
 
+6 Autres dispositions
+Art. 23 Forme de la subvention
+1
+En règle générale, le canton alloue les subventions en vertu de la présente loi
+par voie de décision.
 2
 
 Il peut aussi allouer des subventions ou d'autres prestations par contrat de
@@ -412,8 +403,7 @@ droit public.
 
 Si un litige naît d'un contrat visé à l'alinéa 2, le service compétent rend une
 décision susceptible de recours.
-Art. 24
-Traitement des données
+Art. 24 Traitement des données
 1
 Les services compétents en matière sportive du canton et des communes
 sont habilités à traiter des données personnelles, dans la mesure où cela est
@@ -425,10 +415,9 @@ de protection relatives à la santé, dans la mesure où cela est impérativemen
 nécessaire à l'accomplissement de leurs tâches légales.
 3
 
-Ils sont habilités, dans le cadre fixé par les alinéas 1 et 2, à traiter des don nées figurant dans des fichiers centralisés de données personnelles selon la loi
-du 10 mars 2020 sur les fichiers centralisés de données personnelles (LFDP)1).
-Art. 25
-Information
+Ils sont habilités, dans le cadre fixé par les alinéas 1 et 2, à traiter des données figurant dans des fichiers centralisés de données personnelles selon la loi
+du 10 mars 2020 sur les fichiers centralisés de données personnelles (LFDP)5).
+Art. 25 Information
 1
 Le canton informe le public des mesures prises sur la base de la présente loi.
 2
@@ -446,29 +435,29 @@ noms et photographies de membres du personnel, avec leur accord.
 3
 Au surplus, les dispositions des législations sur l'information et sur la protection des données s'appliquent.
 
+5)
+
+RSB 152.05
+
+9
+
+437.11
+
 7 Exécution
 Art. 26
 1
 Le Conseil-exécutif édicte les dispositions nécessaires à l'exécution de la présente loi, en particulier en ce qui concerne
 a
 b
-1)
-
-le sport scolaire facultatif;
-Jeunesse et sport (J+S) et le sport des adultes, notamment
-1. la formation des moniteurs et monitrices;
-RSB 152.05
-
-9
-
-437.11
-2.
 
 c
 d
 e
 
-l'indemnisation des organes et des responsables de cours, dans la
+le sport scolaire facultatif;
+Jeunesse et sport (J+S) et le sport des adultes, notamment
+1. la formation des moniteurs et monitrices;
+2. l'indemnisation des organes et des responsables de cours, dans la
 mesure où elle n'est pas déjà réglée par la Confédération, et l'octroi
 de congés aux enseignants et enseignantes qui prennent part à un
 cours de formation des moniteurs et monitrices;
@@ -479,19 +468,17 @@ la construction d'installations sportives;
 les compétences.
 
 8 Dispositions finales
-Art. 27
-Abrogation d'un acte législatif
+Art. 27 Abrogation d'un acte législatif
 1
 La loi du 11 février 1985 sur l'encouragement de la gymnastique et des
-sports1) est abrogée.
-Art. 28
-Entrée en vigueur
+sports6) est abrogée.
+Art. 28 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 
 Berne, le 7 décembre 2021
 
-1)
+6)
 
 RSB 437.11
 
@@ -519,9 +506,15 @@ entrée en vigueur le 1er août 2022
 Tableau des modifications par date de décision
 Décision
 07.12.2021
+07.06.2023
+07.06.2023
+07.06.2023
 
 Entrée en vigueur
 01.08.2022
+01.02.2024
+01.02.2024
+01.02.2024
 
 Elément
 
@@ -530,10 +523,19 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 12 al. 1, a
+Art. 12 al. 1a
+Art. 12 al. 1b
 
 première version
+abrogé
+introduit
+introduit
 
 22-055
+24-001
+24-001
+24-001
 
 437.11
 
@@ -545,16 +547,31 @@ Elément
 Décision
 
 Texte législatif
+Art. 12 al. 1, a
+Art. 12 al. 1a
+Art. 12 al. 1b
 
 07.12.2021
+07.06.2023
+07.06.2023
+07.06.2023
 
 Entrée en vigueur
 01.08.2022
+01.02.2024
+01.02.2024
+01.02.2024
 
 Modification
 
 Référence ROB
 
 première version
+abrogé
+introduit
+introduit
 
 22-055
+24-001
+24-001
+24-001
