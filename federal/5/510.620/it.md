@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2008-389-20240101-it-xml-5.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2008-389-20240201-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla geoinformazione
 
 (OGI)
 
-del 21 maggio 2008 (Stato 1° gennaio 2024)
+del 21 maggio 2008 (Stato 1° febbraio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -458,7 +458,7 @@ Sono riscossi emolumenti per:
 
 <sup>5</sup> I costi di approntamento e i costi di trasporto possono essere fatturati in aggiunta agli emolumenti di cui ai capoversi 3 e 4.
 
-**Art. 44***a*[^17] Costi di approntamento
+###### Art. 44a[^17] Costi di approntamento
 
 <sup>1</sup> Per indennizzare costi di approntamento al di fuori dell’accesso secondo l’articolo 28*a* è riscosso un emolumento conformemente alle tariffe degli emolumenti del Dipartimento.
 
@@ -467,8 +467,7 @@ Sono riscossi emolumenti per:
 Per l’approntamento sono inoltre riscossi i seguenti emolumenti:
 
 - a. supporto di dati: prezzo di fabbricazione per unità;
-
-b. imballaggio e spedizione: 0–25 franchi per unità di spedizione.
+- b. imballaggio e spedizione: 0–25 franchi per unità di spedizione.
 
 ###### Art. 45[^18] Imposta sul valore aggiunto
 
@@ -492,14 +491,14 @@ Sono riscossi emolumenti forfettari per:
 - b.[^22] l’utilizzazione di servizi e prestazioni particolari;
 - c. software;
 - d. rapporti e studi;
-- [tab] e. e f.[^23] ...
+- [tab] e. e f.[^23] …
 - g. modifiche di autorizzazioni e licenze;
 - h. la procedura per l’autorizzazione a posteriori (art. 27);
 - i. la decisione di distruzione o di confisca (art. 33).
 
 <sup>2</sup> Oltre all’emolumento forfettario possono essere riscossi i costi di approntamento e i costi di trasporto. [^24]
 
-<sup>3</sup> ... [^25]
+<sup>3</sup> … [^25]
 
 ###### Art. 46a[^26] Tariffe degli emolumenti
 
@@ -596,7 +595,7 @@ Allegato 1
 
 # Catalogo dei geodati di base del diritto federale
 
-| Denominazione | Base giuridica | Servizio competente (RS *510.62* art. 8 cpv. 1) [servizio specializzato della Confederazione] | Geodati di riferimento | Catasto delle restrizioni di diritto pubblico della proprietà | Livello di autorizzazione all'accesso | Servizio di telecaricamento | Identificatore |
+| Denominazione | Base giuridica | Servizio competente (RS *510.62* art. 8 cpv. 1) [servizio specializzato della Confederazione] | Geodati di riferimento | Catasto delle restrizioni di diritto pubblico della proprietà | Livello di autorizzazione all’accesso | Servizio di telecaricamento | Identificatore |
 |---|---|---|---|---|---|---|---|
 | Convenzione per la protezione del patrimonio mondiale culturale e naturale (patrimonio universale UNESCO, siti naturali) | RS *0.451.41* | UFAM |  |  | A | X | 1 |
 | Convenzione sulle zone umide d’importanza internazionale segnatamente come habitat degli uccelli acquatici e palustri (Convenzione di Ramsar) | RS *0.451.45* | UFAM |  |  | A | X | 2 |
@@ -648,7 +647,7 @@ Allegato 1
 | Piano per il registro fondiario <br>(estratto misurazione ufficiale) | RS *510.62* <br>art. 29 segg. RS *211.432.2* <br>art. 7 | Cantoni [UFRF e D+M] | X |  | A | X | 51 |
 | Punti fissi PFP1, PFA1 (misurazione nazionale) | RS *510.62* art. 22 segg. RS *510.626* art. 2 | swisstopo | X |  | A | X | 53 |
 | Inventario della protezione dei beni culturali con oggetti d’importanza nazionale | RS *520.31* art. 2 | UFPP |  |  | A |  | 65 |
-| Inventario dell’approvvigionamento con acqua potabile in situazioni di emergenza | RS *531.32* art. 8 RS *814.20*art. 58 | Cantoni [UFAM] |  |  | B |  | 66 |
+| Inventario dell’approvvigionamento con acqua potabile in situazioni di grave penuria | RS *531.32**<br>*art. 4 cpv. 1 e 2 RS *814.20*art. 58 cpv. 2[^32] | Cantoni [UFAM] |  |  | B |  | 66 |
 | Rete delle piste ciclabili | RS *700* art. 3 cpv. 3 lett. c, art. 6 cpv. 3 RS *172.217.1* art. 10 cpv. 3 lett. a | Cantoni [USTRA] |  |  | A | X | 67 |
 | Superfici per l’avvicendamento delle colture | RS *700* art. 6 cpv. 2 lett. a RS *700.1* art. 26 segg. RS *700.1* art. 28 cpv. 2 | Cantoni [ARE] |  |  | A | X | 68 |
 | Piani direttori cantonali | RS *700* art. 6 segg. RS *700.1* art. 4 segg. | Cantoni [ARE] |  |  | A |  | 69 |
@@ -674,7 +673,7 @@ Allegato 1
 | Ubicazioni degli incidenti stradali | RS *741.57* | USTRA |  |  | B |  | 95 |
 | Zone riservate per gli impianti ferroviari | RS *742.101* art. 18*n* | UFT |  | X | A | X | 96 |
 | Allineamenti per gli impianti ferroviari | RS *742.101* art. 18*q* | UFT |  | X | A | X | 97 |
-| Rete ferroviaria e stazioni per i trasporti pubblici | RS *510.625* art. 28 RS *742.120*[^32] art.4 RS *745.1* art. 13 cpv. 2 | UFT |  |  | A | X | 98 |
+| Rete ferroviaria e stazioni per i trasporti pubblici | RS *510.625* art. 28 RS *742.120*[^33] art.4 RS *745.1* art. 13 cpv. 2 | UFT |  |  | A | X | 98 |
 | Impianti di trasporto a fune soggetti a concessione federale | RS *743.011* art. 10 | UFT |  |  | A | X | 99 |
 | Limitazioni per la navigazione interna | RS *747.201* art. 3 | Cantoni [UFT] |  |  | A | X | 100 |
 | Piano settoriale dei trasporti, parte Infrastruttura Navigazione | RS *747.219.1* art. 5 RS *700.1*art. 14 segg. | UFT [ARE] |  |  | A | X | 101 |
@@ -713,7 +712,7 @@ Allegato 1
 | Approvvigionamento in acqua potabile (rilevamenti di interesse nazionale) | RS *814.20* art. 57 | UFAM |  |  | A | X | 137 |
 | Approvvigionamento in acqua potabile (ulteriori rilevamenti) | RS *814.20* art. 58 | Cantoni [UFAM] |  |  | B |  | 138 |
 | Falde freatiche | RS *814.20* art. 58 | Cantoni [UFAM] |  |  | A | X | 139 |
-| Inventario dei prelievi d’acqua esistenti | RS *721.80* art. 29*a* RS *814.20* art. 82 RS *814**.201* art. 36, 40 | Cantoni [UFAM] |  |  | A |  | 140 |
+| Inventario dei prelievi d’acqua esistenti | RS *721.80* art. 29*a* RS *814.20* art. 82 RS *814.201* art. 36, 40 | Cantoni [UFAM] |  |  | A |  | 140 |
 | Affioramenti, captazioni e impianti di ravvenamento della falda freatica | RS *814.20*art. 58 RS *814.201* art. 30 | Cantoni [UFAM] |  |  | A | X | 141 |
 | Catasto dei rumori – strade nazionali | RS *814.41* art. 37, 45 RS *814.01* art. 44 | USTRA [UFAM] |  |  | A |  | 142 |
 | Catasto dei rumori –aerodromi militari | RS *814.41* art. 37, 45 RS *814.01* art. 44 | DDPS [UFAM] |  |  | A |  | 143 |
@@ -746,7 +745,7 @@ Allegato 1
 | Convenzione per la protezione del patrimonio mondiale culturale e naturale (patrimonio universale UNESCO, siti culturali) | RS *0.451.41* | UFC |  |  | A | X | 179 |
 | Atlante statistico della Svizzera | RS *510.62*art. 22 segg. RS *510.626* art. 23 | UST |  |  | A |  | 180 |
 | Elenco ufficiale delle località con il numero postale d’avviamento e il perimetro | RS *510.625* art. 24 | swisstopo |  |  | A | X | 181 |
-| Banca dati sul radon | RS *814.501* art. 162[^33] | Cantoni [UFSP] |  |  | B |  | 182 |
+| Banca dati sul radon | RS *814.501* art. 162[^34] | Cantoni [UFSP] |  |  | B |  | 182 |
 | Sicurezza dell’approvvigionamento elettrico: comprensori di rete | RS *734.7* art. 5 cpv. 1 | Cantoni [ElCom] |  |  | A | X | 183 |
 | Itinerari cantonali dei trasporti speciali | RS *741.11* art. 78 segg. | Cantoni [USTRA] |  |  | A | X | 184 |
 | Dissodamenti e rimboschimento compensativo | RS *921.0* art. 5, 7 RS *921.01* art. 7, 8 | Cantoni [UFAM] |  |  | A |  | 185 |
@@ -757,8 +756,8 @@ Allegato 1
 | Spazio riservato alle acque | RS *814.20* art. 36*a* RS *814.201* art. 41*a*, 41*b* | Cantoni [UFAM] |  | X | A | X | 190 |
 | Pianificazione delle rivitalizzazioni delle acque | RS *814.20* art. 38*a* RS *814.201* art. 41*d* | Cantoni [UFAM] |  |  | A | X | 191 |
 | Pianificazione del risanamento nell’ambito della forza idrica e relativi rapporti | RS *814.20* art. 83*b* RS *814.201* art. 41*f*, 42*b* RS *923.01*art. 9*b* | Cantoni [UFAM] |  |  | A |  | 192 |
-| Impianti di accumulazione sottoposti a vigilanza federale | RS *721.101* art. 2, 3 al. 2, 22, 24 RS *721.101.1* art. 29[^34] | UFE |  |  | A | X | 193 |
-| Impianti di accumulazione sottoposti a vigilanza cantonale | RS *721.101*art. 2, 23, 24[^35] | Cantoni [UFE] |  |  | A | X | 194 |
+| Impianti di accumulazione sottoposti a vigilanza federale | RS *721.101* art. 2, 3 al. 2, 22, 24 RS *721.101.1* art. 29[^35] | UFE |  |  | A | X | 193 |
+| Impianti di accumulazione sottoposti a vigilanza cantonale | RS *721.101*art. 2, 23, 24[^36] | Cantoni [UFE] |  |  | A | X | 194 |
 | Zone di tranquillità per la selvaggina (compresa la rete di percorsi) | RS *922.01* art. 4<sup>ter</sup> | Cantoni [UFAM] |  |  | A | X | 195 |
 | Elenco ufficiale delle vie | RS *510.625* art. 26*a* | swisstopo | X |  | A | X | 196 |
 | Elenco ufficiale degli indirizzi degli edifici | RS *510.625* art. 26*c* | swisstopo | X |  | A | X | 197 |
@@ -794,6 +793,7 @@ Allegato 1
 | Infrastrutture agricole | RS *913.1*art. 59 | Cantoni <br>[UFAG] |  |  | A | X | 227 |
 | Misurazione ufficiale | RS *211.432.2* <br>art. 6 | Cantoni [D+M] | X |  | A | X | 228 |
 | Progetti di grandi impianti fotovoltaici di cui all’articolo 71*a* LEne | RS *730.01* art. 9*h* | UFE |  |  | A | X | 229 |
+| Progetti di impianti eolici di cui all’articolo 71*c* LEne | RS *730.01* art. 9*k* | UFE |  |  | A | X | 230 |
 
 Allegato 2
 
@@ -803,7 +803,7 @@ Allegato 2
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^36]
+…[^37]
 
 [^1]: RS 510.62
 [^2]: Nuovo testo giusta l’all. n. 3 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
@@ -836,8 +836,9 @@ Le seguenti ordinanze sono modificate come segue:
 [^29]: RS 510.622.4
 [^30]: Introdotto dall’all. n. 2 dell’O del 2 set. 2009 sul Catasto delle restrizioni di diritto pubblico della proprietà, in vigore dal 1° ott. 2009 (RU 2009 4723).
 [^31]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-[^32]: [RU 1999 689, 2009 5981 art. 26 lett. c].
-[^33]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1°gen. 2018.
-[^34]: I rimandi sono stati adeguati in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).
+[^32]: I rimandi sono stati adeguati in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2024.
+[^33]: [RU 1999 689, 2009 5981 art. 26 lett. c].
+[^34]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2018.
 [^35]: I rimandi sono stati adeguati in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^36]: Le mod. possono essere consultate alla RU 2008 2809.
+[^36]: I rimandi sono stati adeguati in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).
+[^37]: Le mod. possono essere consultate alla RU 2008 2809.

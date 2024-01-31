@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)"
 short: "GeoIV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2008-389-20240101-de-xml-5.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2008-389-20240201-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Geoinformation
 
 (Geoinformationsverordnung, GeoIV)
 
-vom 21. Mai 2008 (Stand am 1. Januar 2024)
+vom 21. Mai 2008 (Stand am 1. Februar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -647,7 +647,7 @@ Anhang 1
 | Plan für das Grundbuch (Auszug amtliche Vermessung) | SR *510.62* <br>Art. 29 ff. SR *211.432.2* <br>Art. 7 | Kantone [EGBA und V+D] | X |  | A | X | 51 |
 | Fixpunkte LFP1, HFP1 <br>(Landesvermessung) | SR *510.62* <br>Art. 22 ff. SR *510.626*<br>Art. 2 | swisstopo | X |  | A | X | 53 |
 | Kulturgüterschutzinventar mit Objekten von nationaler Bedeutung | SR *520.31* Art. 2 | BABS |  |  | A |  | 65 |
-| Inventar Trinkwasserversorgung in Notlagen | SR *531.32*Art. 8 SR *814.20* Art. 58 | Kantone [BAFU] |  |  | B |  | 66 |
+| Inventar Trinkwasserversorgung in schweren <br>Mangellagen | SR *531.32**<br>*Art. 4 Abs. 1 und 2 SR *814.20* <br>Art. 58 Abs. 2[^31] | Kantone [BAFU] |  |  | B |  | 66 |
 | Velowegnetze | SR *700* Art. 3 Abs. 3 Bst. c, <br>Art. 6 Abs. 3 SR *172.217.1* <br>Art. 10 Abs. 3 Bst. a | Kantone <br>[ASTRA] |  |  | A | X | 67 |
 | Fruchtfolgeflächen | SR *700*Art. 6 Abs. 2 Bst. a SR *700.1* Art. 26 ff. SR *700.1* Art. 28 Abs. 2 | Kantone [ARE] |  |  | A | X | 68 |
 | Richtpläne der Kantone | SR *700* Art. 6 ff. SR *700.1* <br>Art. 4 ff. | Kantone <br>[ARE] |  |  | A |  | 69 |
@@ -673,7 +673,7 @@ Anhang 1
 | Strassenverkehrsunfallorte | SR *741.57* | ASTRA |  |  | B |  | 95 |
 | Projektierungszonen Eisenbahnanlagen | SR *742.101* Art. 18*n* | BAV |  | X | A | X | 96 |
 | Baulinien Eisenbahnanlagen | SR *742.101*Art. 18*q* | BAV |  | X | A | X | 97 |
-| Schienennetz und Haltestellen des öffentlichen Verkehrs | SR *510.625* <br>Art. 28 SR *742.120*[^31]<br>Art. 4 SR *745.1* Art. 13 Abs. 2 | BAV |  |  | A | X | 98 |
+| Schienennetz und Haltestellen des öffentlichen Verkehrs | SR *510.625* <br>Art. 28 SR *742.120*[^32]<br>Art. 4 SR *745.1* Art. 13 Abs. 2 | BAV |  |  | A | X | 98 |
 | Seilbahnen mit Bundeskonzession | SR *743.011*, <br>Art. 10 | BAV |  |  | A | X | 99 |
 | Einschränkungen für die Binnenschifffahrt | SR *747.201* Art. 3 | Kantone <br>[BAV] |  |  | A | X | 100 |
 | Sachplan Verkehr, Teil Infrastruktur Schifffahrt | SR *747.219.1* Art. 5 SR *700.1* Art. 14 ff. | BAV [ARE] |  |  | A | X | 101 |
@@ -745,7 +745,7 @@ Anhang 1
 | Übereinkommen zum Schutz des Kultur- und Naturgutes der Welt (UNESCO-Welterbe Kulturstätten) | SR *0.451.41* | BAK |  |  | A | X | 179 |
 | Statistischer Atlas der Schweiz | SR *510.62* <br>Art. 22 ff. SR *510.626* <br>Art. 23 | BFS |  |  | A |  | 180 |
 | Amtliches Ortschaftenverzeichnis mit Postleitzahl und Perimeter | SR *510.625* <br>Art. 24 | swisstopo |  |  | A | X | 181 |
-| Radondatenbank | SR *814.501* <br>Art. 162[^32] | Kantone<br>[BAG] |  |  | B |  | 182 |
+| Radondatenbank | SR *814.501* <br>Art. 162[^33] | Kantone<br>[BAG] |  |  | B |  | 182 |
 | Stromversorgungssicherheit: Netzgebiete | SR *734.7* <br>Art. 5 Abs. 1 | Kantone <br>[ElCom] |  |  | A | X | 183 |
 | Kantonale Ausnahmetransportrouten | SR *741.11* Art. 78 ff. | Kantone [ASTRA] |  |  | A | X | 184 |
 | Rodungen und Rodungsersatz | SR *921.0* <br>Art. 5, 7 SR *921.01* <br>Art. 7, 8 | Kantone <br>[BAFU] |  |  | A |  | 185 |
@@ -756,8 +756,8 @@ Anhang 1
 | Gewässerraum | SR *814.20* Art. 36*a* SR *814.201* Art. 41*a*, 41*b* | Kantone [BAFU] |  | X | A | X | 190 |
 | Planung der Revitalisierungen von Gewässern | SR *814.20* <br>Art. 38*a* SR *814.201* <br>Art. 41*d* | Kantone <br>[BAFU] |  |  | A | X | 191 |
 | Planung und Berichterstattung der Sanierung Wasserkraft | SR *814.20* <br>Art. 83*b* SR *814.201* <br>Art. 41*f*, 42*b* SR *923.01* Art. 9*b* | Kantone <br>[BAFU] |  |  | A |  | 192 |
-| Stauanlagen unter Bundesaufsicht | SR *721.101*<br>Art. 2, 3 Abs. 2, 22, 24 SR *721.101.1*<br>Art. 29[^33] | BFE |  |  | A | X | 193 |
-| Stauanlagen unter <br>kantonaler Aufsicht | SR *721.101*<br>Art. 2, 23, 24[^34] | Kantone <br>[BFE] |  |  | A | X | 194 |
+| Stauanlagen unter Bundesaufsicht | SR *721.101*<br>Art. 2, 3 Abs. 2, 22, 24 SR *721.101.1*<br>Art. 29[^34] | BFE |  |  | A | X | 193 |
+| Stauanlagen unter <br>kantonaler Aufsicht | SR *721.101*<br>Art. 2, 23, 24[^35] | Kantone <br>[BFE] |  |  | A | X | 194 |
 | Ruhezonen für Wildtiere (inkl. Routennetz) | SR *922.01* Art. 4<sup>ter</sup> | Kantone [BAFU] |  |  | A | X | 195 |
 | Amtliches Verzeichnis der Strassen | SR *510.625* Art. 26*a* | swisstopo | X |  | A | X | 196 |
 | Amtliches Verzeichnis der Gebäudeadressen | SR *510.625* Art. 26*c* | swisstopo | X |  | A | X | 197 |
@@ -793,6 +793,7 @@ Anhang 1
 | Landwirtschaftliche Infrastrukturanlagen | SR *913.1* <br>Art. 59 | Kantone <br>[BLW] |  |  | A | X | 227 |
 | Amtliche Vermessung | SR *211.432.2* Art. 6 | Kantone [V+D] | X |  | A | X | 228 |
 | Projekte für Photovoltaik-Grossanlagen nach Art. 71*a* EnG | SR *730.01* Art. 9*h* | BFE |  |  | A | X | 229 |
+| Projekte für Windenergieanlagen nach Artikel 71*c* EnG | SR *730.01* Art. 9*k* | BFE |  |  | A | X | 230 |
 
 Anhang 2
 
@@ -802,7 +803,7 @@ Anhang 2
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^35]
+…[^36]
 
 [^1]: SR 510.62
 [^2]: Fassung gemäss Anhang Ziff. 3 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
@@ -834,8 +835,9 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^28]: SR 510.622.4
 [^29]: Eingefügt durch Anhang Ziff. 2 der V vom 2. Sept. 2009 über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen, in Kraft seit 1. Okt. 2009 (AS 2009 4723).
 [^30]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
-[^31]: [AS 1999 689; 2009 5981 Art. 26 Bst. c].
-[^32]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2018 angepasst.
-[^33]: Die Verweise wurden in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^31]: Die Verweise wurden in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2024 angepasst.
+[^32]: [AS 1999 689; 2009 5981 Art. 26 Bst. c].
+[^33]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2018 angepasst.
 [^34]: Die Verweise wurden in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
-[^35]: Die Änderungen können unter AS 2008 2809 konsultiert werden.
+[^35]: Die Verweise wurden in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^36]: Die Änderungen können unter AS 2008 2809 konsultiert werden.
