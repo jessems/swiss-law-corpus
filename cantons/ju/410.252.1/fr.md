@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.252.1"
 title: "Ordonnance concernant le programme horaire du personnel de la scolarité obligatoire"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219952/fr"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/250542/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9331"
 format: "pdf"
 ---
@@ -152,18 +152,8 @@ d'enseignement à plein temps, au sens de l'article 5, est réduit d'une leçon.
 
 b) dès 60 ans
 
-Art. 10a9) 1 En lieu et place de l'allégement prévu à l'article 10 et dès le
-début de l'année scolaire qui suit celle au cours de laquelle l'enseignant
-atteint l'âge de 60 ans, le programme hebdomadaire d'enseignement à plein
-temps, au sens de l'article 5, est réduit :
-a) de 1.25 leçon, si l'enseignant est au bénéfice d'un taux d'activité compris
-entre 1 et 89 %;
-b) de 2 leçons, si l'enseignant est au bénéfice d'un taux d'activité compris
-entre 90 et 100 %.
-2
+Art. 10a17)
 
-Le tableau figurant en annexe détermine le taux d'occupation de
-l'enseignant.11)
 c) disposition
 transitoire
 
@@ -171,15 +161,15 @@ Art. 10b9) Le solde du crédit annuel exprimé en leçons existant au moment
 de l'entrée en vigueur des articles 10 et 10a est reporté dans le décompte
 des fluctuations au sens de l'article 6.
 
-3
-
-410.252.1
-
 Clause
 abrogatoire
 
 Art. 11 L'ordonnance du 6 décembre 1978 fixant le nombre des leçons
 obligatoires des enseignants est abrogée.
+
+3
+
+410.252.1
 
 Entrée en
 vigueur
@@ -192,111 +182,13 @@ REPUBLIQUE ET CANTON DU JURA
 La présidente : Elisabeth Baume-Schneider
 Le chancelier : Sigismond Jacquod
 
-4
-
-410.252.1
-
-Annexe11)
-Taux d'occupation de l'enseignant au sens de l'article 10a
-Nombre total de leçons
-dispensées par semaine
-1
-1/26.75
-2
-2/26.75
-3
-3/26.75
-4
-4/26.75
-5
-5/26.75
-6
-6/26.75
-7
-7/26.75
-8
-8/26.75
-9
-9/26.75
-10
-10/26.75
-11
-11/26.75
-12
-12/26.75
-13
-13/26.75
-14
-14/26.75
-15
-15/26.75
-16
-16/26.75
-17
-17/26.75
-18
-18/26.75
-19
-19/26.75
-20
-20/26.75
-21
-21/26.75
-22
-22/26.75
-23
-23/26.75
-24
-24/26.75
-25
-25/26
-26
-26/26
-
 1)
-2)
-3)
-
-Taux d'occupation
-en %
-3.74
-7.48
-11.21
-14.95
-18.69
-22.43
-26.17
-29.91
-33.64
-37.38
-41.12
-44.86
-48.60
-52.34
-56.07
-59.81
-63.55
-67.29
-71.03
-74.77
-78.50
-82.24
-85.98
-89.72
-96.15
-100.00
 
 RSJU 173.11
 …
-Nouvelle teneur selon le ch. I de l'ordonnance du 31 mars 2009, en vigueur depuis le
+3) Nouvelle teneur selon le ch. I de l'ordonnance du 31 mars 2009, en vigueur depuis le
 1er août 2009
-
-5
-
-410.252.1
-4)
-
-Nouvelle teneur selon le ch. I de l'ordonnance du 7 février 2012, en vigueur depuis le
+4) Nouvelle teneur selon le ch. I de l'ordonnance du 7 février 2012, en vigueur depuis le
 1er août 2012
 5) Nouvelle teneur du titre selon l'article 8 de l'ordonnance du 11 novembre 2014 concernant
 le programme horaire des enseignants du Centre jurassien d'enseignement et de
@@ -323,5 +215,10 @@ le 1er août 2022
 15) Nouvelle teneur selon le ch. I de l'ordonnance du 21 juin 2022, en vigueur depuis le
 1er août 2022
 16) Introduit par le ch. I de l'ordonnance du 21 juin 2022, en vigueur depuis le 1 er août 2022
+17) Abrogé par l'article 5, alinéa 1, de l'ordonnance du 9 janvier 2024, réglant de manière
+provisoire l'allégement pour raison d'âge du personnel de la scolarité obligatoire et des
+enseignants du Centre jurassien d'enseignement et de formation, en vigueur depuis le
+1er février 2024 jusqu'au 31 juillet 2026 (RSJU 410.252.11)
+2)
 
-6
+4
