@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "151.1"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrates"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/229216/de"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/235102/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13284"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz
 über die Organisation und die Geschäftsführung des
 Landrates *
 (Landratsgesetz, LRG)
-vom 4. Februar 1998 (Stand 1. Januar 2017)
+vom 4. Februar 1998 (Stand 1. Februar 2024)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 der Kantonsverfassung,
@@ -45,9 +45,9 @@ konstituierenden Sitzung des neu gewählten Landrates im Amt.
 
 Art. 3
 
-Beschlussfähigkeit
+Sitzungen, Beschlussfähigkeit *
 
-Der Landrat und seine Kommissionen sind beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend sind.
+Der Landrat und seine Kommissionen versammeln sich physisch zu ihren Sitzungen. *
 1
 
 NG 111
@@ -64,6 +64,15 @@ NG 132.1/132.11
 1
 
 151.1
+Sie sind beschlussfähig, wenn mindestens die Hälfte ihrer Mitglieder
+anwesend sind. *
+2
+
+Das Geschäftsreglement gemäss Art. 60 kann für Kommissionen gemäss Art. 18 Abs. 1 Ziff. 1 – 9 und Abs. 3 sowie Art. 24 Ausnahmen von
+der physischen Versammlung vorsehen. Es regelt die Voraussetzungen
+und das Verfahren. *
+3
+
 Art. 4
 
 Offenlegung von Interessenbindungen
@@ -111,10 +120,6 @@ bei der Genehmigung von Gesetzen oder von allgemeinverbindlichen
 Landratsbeschlüssen.
 1
 
-Ratsmitglieder, deren persönliche Interessen von einem Geschäft gemäss Abs. 1 unmittelbar betroffen sind, weisen auf ihre Interessenbindung hin, wenn sie sich zum Geschäft äussern. Sie können Anträge
-stellen und an der Abstimmung teilnehmen.
-2
-
 5)
 
 2
@@ -122,6 +127,10 @@ stellen und an der Abstimmung teilnehmen.
 NG 161.1
 
 151.1
+Ratsmitglieder, deren persönliche Interessen von einem Geschäft gemäss Abs. 1 unmittelbar betroffen sind, weisen auf ihre Interessenbindung hin, wenn sie sich zum Geschäft äussern. Sie können Anträge
+stellen und an der Abstimmung teilnehmen.
+2
+
 Art. 7
 
 3. übrige Geschäfte
@@ -169,14 +178,14 @@ Gesuche um Aufhebung der Immunität sind beim Landratsbüro einzureichen. Dieses
 seinem Antrag.
 3
 
+3
+
+151.1
 Das Landratsbüro tritt auf offensichtlich unbegründete Gesuche ohne
 Weiterungen oder nach Beizug der Akten und einer schriftlichen Stellungnahme der betroffenen Person nicht ein; widersetzt sich ein Mitglied
 des Landratsbüros dem Beschluss, entscheidet der Landrat.
 4
 
-3
-
-151.1
 Art. 10
 1
 
@@ -223,12 +232,6 @@ Kantonsverfassung8), der Spezialgesetzgebung sowie nach den folgenden Vorschrift
 Dem Landrat obliegen insbesondere:
 1.
 Wahl des Landratsbüros;
-2.
-Wahl des Landammanns und der Landesstatthalterin oder des
-Landesstatthalters;
-3.
-Wahl der Gerichtspräsidentinnen und Gerichtspräsidenten;
-4. * Wahl von weiteren Behörden sowie Mitarbeiterinnen und Mitarbeitern nach Massgabe der Gesetzgebung;
 2
 
 NG 161.1
@@ -241,8 +244,14 @@ NG 111
 4
 
 151.1
-5.
+2.
 
+Wahl des Landammanns und der Landesstatthalterin oder des
+Landesstatthalters;
+3.
+Wahl der Gerichtspräsidentinnen und Gerichtspräsidenten;
+4. * Wahl von weiteren Behörden sowie Mitarbeiterinnen und Mitarbeitern nach Massgabe der Gesetzgebung;
+5.
 Erlass von Gesetzen und von Einführungsgesetzen zu bundesrechtlichen Vorschriften;
 6.
 Genehmigung von interkantonalen Verträgen;
@@ -281,42 +290,36 @@ formelle Vorberatung der Landratsgeschäfte;
 Aufstellung der Tagesordnung für die Sitzungen des Landrates;
 3.
 Ausarbeitung der Wahlvorschläge für die vom Landrat vorzunehmenden Wahlen;
-3a. * Zuweisung von Vorlagen an parlamentarische Kommissionen und
-Koordination der Arbeiten der parlamentarischen Kommissionen;
-4. * Vorbereitung der Wahlen von Mitarbeiterinnen und Mitarbeitern
-gemäss den Bestimmungen der Personalgesetzgebung10);
 1
 
 9)
-10)
 
 NG 111
-NG 165
 
 5
 
 151.1
+3a. * Zuweisung von Vorlagen an parlamentarische Kommissionen und
+Koordination der Arbeiten der parlamentarischen Kommissionen;
+4. * Vorbereitung der Wahlen von Mitarbeiterinnen und Mitarbeitern
+gemäss den Bestimmungen der Personalgesetzgebung10);
 5.
-6.
-7.
-8.
-9.
-10.
-11.
-
 Ausarbeitung des Abschnittes «Landrat» des Staatsvoranschlages sowie Bewilligung und Überwachung der diesbezüglichen
 Ausgaben;
+6.
 Ausarbeitung der Begründungen für Abstimmungsvorlagen des
 Landrates;
+7.
 Entscheid über die Rückweisung von Vorlagen und parlamentarischen Vorstössen aus formellen Gründen;
+8.
 Vorberatung von Vorstössen und Vorlagen, die den Landrat
 betreffen;
+9.
 Vernehmlassung zu Beschwerden gegen landrätliche Erlasse und
 Beschlüsse zuhanden der zuständigen Gerichte;
-Vorbereitung und Antragstellung bei Disziplinarverfahren;
-Erfüllung der weitern ihm durch die Gesetzgebung übertragenen
+10. Vorbereitung und Antragstellung bei Disziplinarverfahren;
+11. Erfüllung der weitern ihm durch die Gesetzgebung übertragenen
 Aufgaben.
-
 Wahlvorschläge im Sinne von Abs. 1 Ziffer 3 können dem Landratsbüro einreichen:
 1.
 die Fraktionen für die Wahlen in die ständigen Kommissionen;
@@ -345,13 +348,17 @@ Landratspräsidium
 Die Landratspräsidentin oder der Landratspräsident vertritt den Landrat nach aussen.
 1
 
+10)
+
+6
+
+NG 165
+
+151.1
 Sie beziehungsweise er leitet die Sitzungen des Landrates und des
 Landratsbüros.
 2
 
-6
-
-151.1
 2.3 Ständige Kommissionen und Verwaltungsbehörden
 Art. 18 *
 
@@ -405,6 +412,9 @@ Mitarbeiterinnen und Mitarbeiter der von der Aufsichtskommission
 beaufsichtigten selbstständigen kantonalen Anstalten.
 1
 
+7
+
+151.1
 Der Justizkommission können nicht angehören:
 1.
 im kantonalen Anwaltsregister eingetragene Rechtsanwältinnen
@@ -415,9 +425,6 @@ Mitarbeiterinnen und Mitarbeiter der Gerichte;
 Mitarbeiterinnen und Mitarbeiter der Strafverfolgungsorgane.
 2
 
-7
-
-151.1
 Der Finanzkommission können Mitarbeiterinnen und Mitarbeiter der
 kantonalen Verwaltung nicht angehören.
 3
@@ -460,9 +467,6 @@ selbstständigen Anstalten mit Ausnahme der Nidwaldner Kantonalbank;
 die Erfüllung der Aufträge, die der Landrat dem Regierungsrat erteilt hat.
 1
 
-Sie kann über den Inhalt und die Gestaltung der Rechenschaftsberichte verbindliche Weisungen erteilen.
-2
-
 11)
 12)
 
@@ -472,6 +476,9 @@ NG 511.1
 NG 165.1
 
 151.1
+Sie kann über den Inhalt und die Gestaltung der Rechenschaftsberichte verbindliche Weisungen erteilen.
+2
+
 Art. 23 *
 
 Justizkommission
@@ -1479,7 +1486,60 @@ totalrevidiert
 
 A 2016 1180, 1604
 
+27.09.2023
+
+01.02.2024
+
+Art. 3
+
+Titel geändert
+
+2024-001
+
+27.09.2023
+
+01.02.2024
+
+Art. 3 Abs. 1
+
+geändert
+
+2024-001
+
 21
+
+151.1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+27.09.2023
+
+01.02.2024
+
+Art. 3 Abs. 2
+
+eingefügt
+
+2024-001
+
+27.09.2023
+
+01.02.2024
+
+Art. 3 Abs. 3
+
+eingefügt
+
+2024-001
+
+22
 
 151.1
 Änderungstabelle - Nach Artikel
@@ -1512,6 +1572,46 @@ Erlasstitel
 geändert
 
 A 2015, 881, 1338
+
+Art. 3
+
+27.09.2023
+
+01.02.2024
+
+Titel geändert
+
+2024-001
+
+Art. 3 Abs. 1
+
+27.09.2023
+
+01.02.2024
+
+geändert
+
+2024-001
+
+Art. 3 Abs. 2
+
+27.09.2023
+
+01.02.2024
+
+eingefügt
+
+2024-001
+
+Art. 3 Abs. 3
+
+27.09.2023
+
+01.02.2024
+
+eingefügt
+
+2024-001
 
 Art. 14 Abs. 2, 4.
 
@@ -1803,6 +1903,19 @@ totalrevidiert
 
 A 2003, 1461, A 2004, 56
 
+23
+
+151.1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Art. 53 Abs. 7
 
 22.10.2003
@@ -1823,4 +1936,4 @@ eingefügt
 
 A 2012, 525, 996
 
-22
+24
