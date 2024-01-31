@@ -4,8 +4,8 @@ sr: "916.402"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/803"
 title: "Verordnung vom 16. November 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen"
 lang: "de"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/803/20120601/de/xml/fedlex-data-admin-ch-eli-cc-2011-803-20120601-de-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/803/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2011-803-20240201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über die Aus-, Weiter- und Fortbildung der <br>Personen im öffentlichen Veterinärwesen
 
-vom 16. November 2011 (Stand am 1. Juni 2012)
+vom 16. November 2011 (Stand am 1. Februar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -36,11 +36,11 @@ Diese Verordnung regelt die Anforderungen an die Aus-, Weiter- und Fortbildung f
 
 ###### Art. 2 Grundsätze
 
-<sup>1</sup> Wer eine Funktion nach Artikel 1 wahrnimmt, muss über das dafür erforderliche Fähigkeitszeugnis verfügen. Personen nach Artikel 1 Buchstaben b–f müssen spätestens drei Jahre nach Aufnahme der Funktion über das Fähigkeitszeugnis verfügen.
+<sup>1</sup> Wer eine Funktion nach Artikel 1 wahrnimmt, muss über das dafür erforderliche eidgenössische Diplom[^4] verfügen. Personen nach Artikel 1 Buchstaben b–f müssen spätestens drei Jahre nach Aufnahme der Funktion über das eidgenössische Diplom verfügen.
 
-<sup>2</sup> Kantonstierärztinnen und Kantonstierärzte müssen mindestens über das Fähigkeitszeugnis als amtliche Tierärztin oder amtlicher Tierarzt verfügen.
+<sup>2</sup> Kantonstierärztinnen und Kantonstierärzte müssen mindestens über das eidgenössische Diplom als amtliche Tierärztin oder amtlicher Tierarzt verfügen.
 
-<sup>3</sup> Das Fähigkeitszeugnis wird nach erfolgreich absolvierter Weiterbildung und bestandener Prüfung erteilt.
+<sup>3</sup> Das eidgenössische Diplom wird nach erfolgreich absolvierter Weiterbildung und bestandener Prüfung erteilt.
 
 <sup>4</sup> Wer eine Funktion nach Artikel 1 übernimmt, darf keine anderen Tätigkeiten ausüben, die zu einem Interessenkonflikt führen können.
 
@@ -54,7 +54,7 @@ Diese Verordnung regelt die Anforderungen an die Aus-, Weiter- und Fortbildung f
 
 <sup>3</sup> Die amtlichen Fachexpertinnen und Fachexperten üben Aufgaben im öffentlichen Veterinärwesen aus, die nicht zwingend von amtlichen Tierärztinnen und Tierärzten ausgeübt werden müssen.
 
-<sup>4</sup> Die amtlichen Fachassistentinnen und Fachassistenten Schlachttier- und Fleischuntersuchung üben Aufgaben im öffentlichen Veterinärwesen im Bereich Schlachttier- und Fleischuntersuchung nach der Verordnung vom 23. November 2005[^4] über das Schlachten und die Fleischkontrolle aus. Sie stehen unter der Aufsicht einer amtlichen Tierärztin oder eines amtlichen Tierarztes.
+<sup>4</sup> Die amtlichen Fachassistentinnen und Fachassistenten Schlachttier- und Fleischuntersuchung üben Aufgaben im öffentlichen Veterinärwesen im Bereich Schlachttier- und Fleischuntersuchung nach der Verordnung vom 23. November 2005[^5] über das Schlachten und die Fleischkontrolle aus. Sie stehen unter der Aufsicht einer amtlichen Tierärztin oder eines amtlichen Tierarztes.
 
 <sup>5</sup> Die amtlichen Fachassistentinnen und Fachassistenten für weitere Aufgaben üben Aufgaben im öffentlichen Veterinärwesen aus, die weder amtlichen Tierärztinnen und Tierärzten noch amtlichen Fachexpertinnen und Fachexperten oder amtlichen Fachassistentinnen und Fachassistenten Schlachttier- und Fleischuntersuchung vorbehalten sind. Sie stehen unter der Aufsicht einer amtlichen Tierärztin oder eines amtlichen Tierarztes.
 
@@ -64,9 +64,9 @@ Diese Verordnung regelt die Anforderungen an die Aus-, Weiter- und Fortbildung f
 
 <sup>2</sup> Wer eine Person nach Artikel 1 Buchstabe b oder d vertritt, muss ausreichende Qualifikationen für die Erfüllung der Aufgabe aufweisen.
 
-###### Art. 5 Übertragung von Aufgaben auf nichtamtliche Tierärztinnen<br>und Tierärzte
+###### Art. 5 Übertragung von Aufgaben auf nichtamtliche Tierärztinnen <br>und Tierärzte
 
-Die Kantonstierärztin oder der Kantonstierarzt kann nichtamtliche Tierärztinnen und Tierärzte mit der Schlachttier- und Fleischuntersuchung in Betrieben mit geringer Kapazität nach Artikel 3 Buchstabe l der Verordnung vom 23. November 2005[^5] über das Schlachten und die Fleischkontrolle sowie in begründeten Fällen ausnahmsweise mit anderen Aufgaben betrauen, wenn diese Tierärztinnen und Tierärzte ausreichende Qualifikationen für die Erfüllung der Aufgabe aufweisen.
+Die Kantonstierärztin oder der Kantonstierarzt kann nichtamtliche Tierärztinnen und Tierärzte mit der Schlachttier- und Fleischuntersuchung in Betrieben mit geringer Kapazität nach Artikel 3 Buchstabe l der Verordnung vom 23. November 2005[^6] über das Schlachten und die Fleischkontrolle sowie in begründeten Fällen ausnahmsweise mit anderen Aufgaben betrauen, wenn diese Tierärztinnen und Tierärzte ausreichende Qualifikationen für die Erfüllung der Aufgabe aufweisen.
 
 # 2. Abschnitt: Ausbildung, Weiterbildung, Fortbildung
 
@@ -77,9 +77,15 @@ Die Kantonstierärztin oder der Kantonstierarzt kann nichtamtliche Tierärztinne
 Wer eine Funktion nach Artikel 1 Buchstaben a–c übernehmen will, muss verfügen über:
 
 - a. ein eidgenössisches Diplom in Veterinärmedizin; oder
-- b. ein anerkanntes ausländisches Diplom in Veterinärmedizin nach Artikel 15 des Medizinalberufegesetzes vom 23. Juni 2006[^6].
+- b. ein anerkanntes ausländisches Diplom in Veterinärmedizin nach Artikel 15 des Medizinalberufegesetzes vom 23. Juni 2006[^7].
 
-<sup>2</sup> Wer die Funktion als amtliche Fachexpertin oder amtlicher Fachexperte übernehmen will, muss über ein Diplom in einem Medizinalberuf nach dem Medizinalberufegesetz verfügen oder ein Hochschul- oder Fachhochschulstudium auf Masterstufe abgeschlossen haben, das von der Prüfungskommission für das Veterinärwesen (Prüfungskommission) (Art. 15) anerkannt ist.
+<sup>2</sup>
+
+Wer die Funktion als amtliche Fachexpertin oder amtlicher Fachexperte übernehmen will, muss verfügen über:
+
+- a. ein Diplom in einem Medizinalberuf nach dem Medizinalberufegesetz;
+- b. ein Diplom einer Hoch- oder Fachhochschule mindestens auf Bachelorstufe, das von der Prüfungskommission für das Veterinärwesen (Prüfungskommission) anerkannt ist; oder
+- c. ein Diplom als amtliche Fachassistentin oder amtlicher Fachassistent mit 5 Jahren Arbeitserfahrung (Voll- oder Teilzeit) nach Abschluss, im betreffenden Vollzugsbereich.[^8]
 
 <sup>3</sup> Wer die Funktion als amtliche Fachassistentin oder amtlicher Fachassistent Schlachttier- und Fleischuntersuchung übernehmen will, muss eine berufliche Grundbildung im Landwirtschafts- oder Lebensmittelsektor abgeschlossen haben. Die Prüfungskommission kann weitere berufliche Grundbildungen anerkennen.
 
@@ -127,12 +133,12 @@ Die Einzelfachprüfungen werden von der Prüfungskommission oder von Expertinnen
 
 Die Leistungen werden wie folgt bewertet:
 
-- [tab] 6 = sehr gut
-- [tab] 5 = gut
-- [tab] 4 = genügend
-- [tab] 3 = ungenügend
-- [tab] 2 = schlecht
-- [tab] 1 = sehr schlecht.
+- 6 = sehr gut
+- 5 = gut
+- 4 = genügend
+- 3 = ungenügend
+- 2 = schlecht
+- 1 = sehr schlecht.
 
 <sup>3</sup> Halbe Noten sind zulässig.
 
@@ -156,7 +162,7 @@ Eine nicht bestandene Einzelfachprüfung kann zweimal wiederholt werden.
 
 <sup>1</sup> Der Bundesrat setzt eine Prüfungskommission ein.
 
-<sup>2</sup> Die Prüfungskommission setzt sich aus maximal 15 Mitgliedern zusammen. Mit mindestens einer Person vertreten sind das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)[^7], die Kantonstierärztinnen und Kantonstierärzte sowie die amtlichen Tierärztinnen und Tierärzte.
+<sup>2</sup> Die Prüfungskommission setzt sich aus maximal 15 Mitgliedern zusammen. Mit mindestens einer Person vertreten sind das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)[^9], die Kantonstierärztinnen und Kantonstierärzte sowie die amtlichen Tierärztinnen und Tierärzte.
 
 <sup>3</sup> Das BLV stellt den Vorsitz und besorgt das Sekretariat.
 
@@ -175,14 +181,14 @@ Die Prüfungskommission hat folgende Aufgaben:
 - e. Sie anerkennt ausländische Weiterbildungen.
 - f. Sie erteilt Dispense nach Artikel 7 Absatz 2.
 - g. Sie entscheidet im Rahmen ihrer Zuständigkeiten nach Anhang 1 über die Zulassung zu den Einzelfachprüfungen.
-- h. Sie stellt Fähigkeitszeugnisse aus.
+- h. Sie stellt eidgenössische Diplome aus.
 - i. Sie erstellt zuhanden des BLV und der Kantone einen Jahresbericht.
 
 <sup>2</sup> Sie kann Weiter- und Fortbildungsveranstaltungen durchführen.
 
 ###### Art. 17 Entschädigungen
 
-<sup>1</sup> Die Entschädigung der Mitglieder der Prüfungskommission richtet sich nach der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^8].
+<sup>1</sup> Die Entschädigung der Mitglieder der Prüfungskommission richtet sich nach der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^10].
 
 <sup>2</sup> Die Entschädigung der Expertinnen und Experten richtet sich analog nach der Entschädigungskategorie G3 nach Anhang 2 Ziffer 1.1 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998.
 
@@ -190,11 +196,43 @@ Die Prüfungskommission hat folgende Aufgaben:
 
 ###### Art. 18
 
-<sup>1</sup> Die Prüfungsgebühren und die Gebühr für die Weiterbildung richten sich nach Artikel 24*a* der Gebührenverordnung BLV vom 30. Oktober 1985[^9].
+<sup>1</sup> Die Prüfungsgebühren und die Gebühr für die Weiterbildung richten sich nach Artikel 24*a* der Gebührenverordnung BLV vom 30. Oktober 1985[^11].
 
 <sup>2</sup> Ungedeckte Kosten der Weiter- und Fortbildung werden von Bund und Kantonen je zur Hälfte getragen.
 
 <sup>3</sup> Der Kostenanteil der einzelnen Kantone bemisst sich zu gleichen Teilen nach der Zahl der Bevölkerung und nach der Zahl der Grossvieheinheiten.
+
+# 5a. Abschnitt:[^12] Personendaten
+
+###### Art. 18a Speicherung und Bearbeitung von Personendaten
+
+<sup>1</sup> Personendaten im Zusammenhang mit der Ausbildung der mit der amtlichen Kontrolle betrauten Personen werden in der Lernplattform des BLV gespeichert.
+
+<sup>2</sup> Das BLV darf Personendaten nach Anhang 3 bearbeiten.
+
+###### Art. 18b Rechte der betroffenen Personen
+
+<sup>1</sup> Die Rechte der Personen, von denen das BLV Daten bearbeitet, insbesondere das Auskunfts-, das Berichtigungs- und das Vernichtungsrecht, richten sich nach dem Datenschutzgesetz vom 25. September 2020[^13].
+
+<sup>2</sup> Will eine betroffene Person ihre Rechte geltend machen, so muss sie sich über ihre Identität ausweisen und ein schriftliches Gesuch beim BLV einreichen.
+
+###### Art. 18c Datenaustausch
+
+Das BLV darf folgende Daten austauschen:
+
+- a. mit den Prüfungskommissionen: die Daten nach Anhang 3;
+- b. mit den kantonalen Vollzugsbehörden des Kantons, in dem die Person angestellt ist: die Prüfungsnoten und die Bewertungen;
+- c. mit den Referierenden und den Teilnehmenden der Bildungsprogramme nach Artikel 62 der Verordnung vom 27. Mai 2020[^14] über den Vollzug der Lebensmittelgesetzgebung: die nicht besonders schützenswerten Personendaten.
+
+###### Art. 18d Aufbewahrung und Vernichtung
+
+<sup>1</sup> Die Daten werden nur so lange aufbewahrt, wie es der Bearbeitungszweck erfordert.
+
+<sup>2</sup> Sie werden gelöscht, sobald der Bearbeitungszweck nicht mehr gegeben ist; Daten, die in einem Informationssystem zwingend miteinander verknüpft sind, werden als Block gelöscht, sobald der Bearbeitungszweck für alle diese Daten nicht mehr gegeben ist.
+
+<sup>3</sup> Nicht mehr benötigte Daten werden mit den dazugehörigen Unterlagen dem Bundesarchiv zur Archivierung angeboten. Daten und Unterlagen, die das Bundesarchiv als nicht archivwürdig beurteilt, werden vernichtet.
+
+<sup>4</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^15].
 
 # 6. Abschnitt: Schlussbestimmungen
 
@@ -204,7 +242,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden in Anhang 2 geregelt.
 
 ###### Art. 20 Übergangsbestimmungen
 
-<sup>1</sup> Fähigkeitszeugnisse, die nach der Verordnung vom 24. Januar 2007[^10] über die Aus‑, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst ausgestellt wurden, bleiben gültig.
+<sup>1</sup> Eidgenössische Diplome, die nach der Verordnung vom 24. Januar 2007[^16] über die Aus‑, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst ausgestellt wurden, bleiben gültig.
 
 <sup>2</sup> Für Personen, die vor dem Inkrafttreten der vorliegenden Verordnung mit der Weiterbildung begonnen haben, gilt Artikel 6 der Verordnung vom 24. Januar 2007 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst.
 
@@ -230,7 +268,7 @@ Anhang 1
 
 ### 1.1 Weiterbildung
 
-<sup>1</sup> Wer das Fähigkeitszeugnis als amtliche Tierärztin oder als amtlicher Tierarzt erwerben will, muss eine praktische Weiterbildung von mindestens 80 Arbeitstagen vorweisen. Sie oder er muss:
+<sup>1</sup> Wer das eidgenössische Diplom als amtliche Tierärztin oder als amtlicher Tierarzt erwerben will, muss eine praktische Weiterbildung von mindestens 80 Arbeitstagen vorweisen. Sie oder er muss:
 
 - a. mindestens 10 Arbeitstage Verwaltungs- und Kontrolltätigkeit in einem oder mehreren kantonalen Veterinärdiensten absolviert haben;
 - b. in Tierhaltungen, Schlachtanlagen und weiteren Betrieben überprüft haben, ob die für das öffentliche Veterinärwesen relevanten Vorschriften eingehalten werden; und
@@ -279,9 +317,9 @@ Die Prüfung wird mit sechs Noten bewertet und umfasst:
 
 ### 2.1 Weiterbildung
 
-Wer das Fähigkeitszeugnis als leitende amtliche Tierärztin oder als leitender amtlicher Tierarzt erwerben will, muss:
+Wer das eidgenössische Diplom als leitende amtliche Tierärztin oder als leitender amtlicher Tierarzt erwerben will, muss:
 
-- a. das Fähigkeitszeugnis als amtliche Tierärztin oder amtlicher Tierarzt besitzen;
+- a. das eidgenössische Diplom als amtliche Tierärztin oder amtlicher Tierarzt besitzen;
 - b. mindestens zwei Jahre die Funktion einer amtlichen Tierärztin oder eines amtlichen Tierarztes ausgeübt haben;
 - c. eine praktische Weiterbildung von mindestens 25 Arbeitstagen vorweisen, die Einblick in die Verwaltungstätigkeit des BLV oder von kantonalen Stellen ermöglicht hat;
 - d. eine theoretische Weiterbildung über Personal- und Betriebsführung und Krisenmanagement vorweisen; und
@@ -301,7 +339,7 @@ Die Prüfung wird mit drei Noten bewertet und umfasst:
 
 <sup>2</sup> Der Prüfungsanmeldung sind beizulegen:
 
-- a. der Ausweis über den Studienabschluss sowie bereits erlangte Fähigkeitszeugnisse nach dieser Verordnung;
+- a. der Ausweis über den Studienabschluss sowie bereits erlangte eidgenössische Diplome nach dieser Verordnung;
 - b. die Belege über die praktische und die theoretische Weiterbildung oder ein Dispens der Prüfungskommission.
 
 <sup>3</sup> Die Prüfungskommission entscheidet über die Zulassung zur Prüfung.
@@ -310,7 +348,7 @@ Die Prüfung wird mit drei Noten bewertet und umfasst:
 
 ### 3.1 Weiterbildung
 
-<sup>1</sup> Wer das Fähigkeitszeugnis als amtliche Fachexpertin oder als amtlicher Fachexperte erwerben will, muss eine praktische Weiterbildung vorweisen. Diese umfasst mindestens 30 Arbeitstage Verwaltungs- und Kontrolltätigkeit und vermittelt Kenntnisse über das Vorgehen bei Vollzugsaufgaben im Fachbereich.
+<sup>1</sup> Wer das eidgenössische Diplom als amtliche Fachexpertin oder als amtlicher Fachexperte erwerben will, muss eine praktische Weiterbildung vorweisen. Diese umfasst mindestens 30 Arbeitstage Verwaltungs- und Kontrolltätigkeit und vermittelt Kenntnisse über das Vorgehen bei Vollzugsaufgaben im Fachbereich.
 
 <sup>2</sup> Sie oder er muss zudem eine theoretische Weiterbildung vorweisen, die Kenntnisse über die Tierseuchen-, Lebensmittel-, Tierschutz- und Heilmittelgesetzgebung einschliesslich des Verwaltungs- und Strafverfahrens im Fachbereich und in den massgebenden Betriebsarten sowie vertiefte Fachkenntnisse vermittelt.
 
@@ -347,7 +385,7 @@ Die Prüfung wird mit drei Noten bewertet und umfasst:
 
 #### 4.1.1 Weiterbildung
 
-<sup>1</sup> Wer das Fähigkeitszeugnis als amtliche Fachassistentin oder amtlicher Fachassistent Schlachttier- und Fleischuntersuchung erwerben will, muss eine praktische und theoretische Weiterbildung von 20 Arbeitstagen und eine Vertiefungsphase von 80 Arbeitstagen vorweisen über:
+<sup>1</sup> Wer das eidgenössische Diplom als amtliche Fachassistentin oder amtlicher Fachassistent Schlachttier- und Fleischuntersuchung erwerben will, muss eine praktische und theoretische Weiterbildung von 20 Arbeitstagen und eine Vertiefungsphase von 80 Arbeitstagen vorweisen über:
 
 - a. die Grundzüge der Lebensmittel-, Tierseuchen- und Tierschutzgesetzgebung, soweit sie für die Schlachttier- und Fleischuntersuchung von Belang sind;
 - b. die Anatomie und die krankhaften Veränderungen, soweit sie für die Schlachttier- und Fleischuntersuchung von Belang sind;
@@ -356,7 +394,7 @@ Die Prüfung wird mit drei Noten bewertet und umfasst:
 
 <sup>2</sup> Die praktische und theoretische Weiterbildung wird von einer amtlichen Tierärztin oder einem amtlichen Tierarzt geleitet.
 
-<sup>3</sup> Während der 80-tägigen Vertiefungsphase können die sich weiterbildenden Personen unter Aufsicht einer amtlichen Tierärztin oder eines amtlichen Tierarztes Aufgaben nach Artikel 57 der Verordnung vom 23. November 2005[^11] über das Schlachten und die Fleischkontrolle wahrnehmen.
+<sup>3</sup> Während der 80-tägigen Vertiefungsphase können die sich weiterbildenden Personen unter Aufsicht einer amtlichen Tierärztin oder eines amtlichen Tierarztes Aufgaben nach Artikel 57 der Verordnung vom 23. November 2005[^17] über das Schlachten und die Fleischkontrolle wahrnehmen.
 
 #### 4.1.2 Betriebsspezifische Weiterbildung
 
@@ -385,7 +423,7 @@ Die Prüfung wird mit drei Noten bewertet und umfasst:
 
 #### 4.2.1 Weiterbildung
 
-<sup>1</sup> Wer das Fähigkeitszeugnis als amtliche Fachassistentin oder amtlicher Fachassistent für weitere Aufgaben erwerben will, muss eine Weiterbildung von mindestens 30 Arbeitstagen vorweisen.
+<sup>1</sup> Wer das eidgenössische Diplom als amtliche Fachassistentin oder amtlicher Fachassistent für weitere Aufgaben erwerben will, muss eine Weiterbildung von mindestens 30 Arbeitstagen vorweisen.
 
 <sup>2</sup> Die Weiterbildung nach Absatz 1 umfasst:
 
@@ -420,24 +458,66 @@ I
 
 # Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. Januar 2007[^12] über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst wird aufgehoben.
+Die Verordnung vom 24. Januar 2007[^18] über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst wird aufgehoben.
 
 II
 
 # Änderung bisherigen Rechts
 
-…[^13]
+…[^19]
+
+Anhang 3
+
+(Art. 18*a* und 18*c* Bst. a)
+
+# Personendaten, die im Rahmen dieser Verordnung bearbeitet werden
+
+## Liste der Daten
+
+| Bezeichnung | Daten mit * dürfen mit den Referierenden und den Teilnehmenden ausgetauscht werden | Daten mit ** werden nach Diplomausstellung gelöscht | Zugriffrechte |
+|---|---|---|---|
+| Name | * |  | BLV |
+| Vorname | * |  | BLV |
+| Geschlecht |  |  | BLV |
+| Geburtsdatum |  |  | BLV |
+| Heimatort |  |  | BLV |
+| AHV-Nummer |  |  | BLV |
+| Arbeitsadresse | * |  | BLV |
+| Rechnungsadresse |  |  | BLV |
+| Privatadresse |  |  | BLV |
+| geschäftliche Telefonnummer | * |  | BLV |
+| private Telefonnummer |  |  | BLV |
+| E-Mail-Adresse | * |  | BLV |
+| Arbeitsgeber | * |  | BLV |
+| Lebenslauf |  | ** | BLV |
+| Bisherige Diplome |  | ** | BLV |
+| Diplom-Anerkennungen |  |  | BLV |
+| höchste abgeschlossene Ausbildung | * |  | BLV |
+| Sprache |  |  | BLV |
+| Prüfungsprotokolle |  |  | BLV |
+| Noten und Bewertungen |  |  | BLV |
+| Rekurse |  |  | BLV |
+| Entscheide des BLV und der PK |  |  | BLV |
+| Verfügungen des BLV gemäss Artikel 83 und 92 der Verordnung vom 27. Mai 2020[^20] über den Vollzug der Lebensmittelgesetzgebung |  |  | BLV |
+| Dispensationen |  |  | BLV |
 
 [^1]: SR 916.40
 [^2]: SR 817.0
 [^3]: SR 455
-[^4]: SR 817.190
+[^4]: Ausdruck gemäss durch Ziff. I der V vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 8). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^5]: SR 817.190
-[^6]: SR 811.11
-[^7]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^8]: SR 172.010.1
-[^9]: SR 916.472
-[^10]: [AS 2007 561]
-[^11]: SR 817.190
-[^12]: [AS 2007 561]
-[^13]: Die Änderungen können unter AS 2011 5803 konsultiert werden.
+[^6]: SR 817.190
+[^7]: SR 811.11
+[^8]: Fassung gemäss Ziff. I der V vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 8).
+[^9]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^10]: SR 172.010.1
+[^11]: SR 916.472
+[^12]: Eingefügt durch Ziff. I der V vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 8).
+[^13]: SR 235.1
+[^14]: SR 817.042
+[^15]: SR 152.1
+[^16]: [AS 2007 561]
+[^17]: SR 817.190
+[^18]: [AS 2007 561]
+[^19]: Die Änderungen können unter AS 2011 5803 konsultiert werden.
+[^20]: SR 817.042

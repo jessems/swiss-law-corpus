@@ -4,8 +4,8 @@ sr: "916.402"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/803"
 title: "Ordinanza del 16 novembre 2011 concernente la formazione, il perfezionamento e l'aggiornamento delle persone impiegate nel settore veterinario pubblico"
 lang: "it"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/803/20120601/it/xml/fedlex-data-admin-ch-eli-cc-2011-803-20120601-it-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/803/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2011-803-20240201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>concernente la formazione, il perfezionamento<br>e l’aggiornamento delle persone impiegate<br>nel settore veterinario pubblico
 
-del 16 novembre 2011 (Stato 1° giugno 2012) (Stato 1° giugno 2012)
+del 16 novembre 2011 (Stato 1° febbraio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -36,11 +36,11 @@ La presente ordinanza disciplina le esigenze previste per la formazione, il perf
 
 ###### Art. 2 Principi
 
-<sup>1</sup> Chiunque svolge una funzione di cui all’articolo 1 deve essere titolare dell’attestato di capacità richiesto. Le persone di cui all’articolo 1 lettere b–f devono disporre dell’attestato di capacità richiesto al più tardi tre anni dopo aver assunto tale funzione.
+<sup>1</sup> Chiunque svolge una funzione di cui all’articolo 1 deve essere titolare del diploma federale[^4] di capacità richiesto. Le persone di cui all’articolo 1 lettere b–f devono disporre del diploma federale richiesto al più tardi tre anni dopo aver assunto tale funzione.
 
-<sup>2</sup> I veterinari cantonali devono almeno essere titolari dell’attestato di capacità di veterinario ufficiale.
+<sup>2</sup> I veterinari cantonali devono almeno essere titolari del diploma federale di veterinario ufficiale.
 
-<sup>3</sup> L’attestato di capacità è rilasciato a chi ha seguito con successo il perfezionamento e ha superato l’esame.
+<sup>3</sup> Il diploma federale è rilasciato a chi ha seguito con successo il perfezionamento e ha superato l’esame.
 
 <sup>4</sup> Chiunque svolge una funzione di cui all’articolo 1 non può esercitare altre attività che possono comportare un conflitto di interessi.
 
@@ -54,7 +54,7 @@ La presente ordinanza disciplina le esigenze previste per la formazione, il perf
 
 <sup>3</sup> Gli esperti ufficiali svolgono compiti nell’ambito del settore veterinario pubblico che non devono necessariamente essere eseguiti dai veterinari ufficiali.
 
-<sup>4</sup> Gli assistenti specializzati ufficiali addetti al controllo degli animali da macello e al controllo delle carni svolgono, nell’ambito del settore veterinario pubblico, compiti concernenti il controllo degli animali da macello e il controllo delle carni secondo l’ordinanza del 23 novembre 2005[^4] concernente la macellazione e il controllo delle carni. Essi sono posti sotto la sorveglianza di un veterinario ufficiale.
+<sup>4</sup> Gli assistenti specializzati ufficiali addetti al controllo degli animali da macello e al controllo delle carni svolgono, nell’ambito del settore veterinario pubblico, compiti concernenti il controllo degli animali da macello e il controllo delle carni secondo l’ordinanza del 23 novembre 2005[^5] concernente la macellazione e il controllo delle carni. Essi sono posti sotto la sorveglianza di un veterinario ufficiale.
 
 <sup>5</sup> Gli assistenti specializzati ufficiali incaricati di altri compiti svolgono compiti, nell’ambito del settore veterinario pubblico, che non sono riservati né ai veterinari ufficiali né agli esperti ufficiali o agli assistenti specializzati ufficiali addetti al controllo degli animali da macello e al controllo delle carni. Essi sono posti sotto la sorveglianza di un veterinario ufficiale.
 
@@ -66,7 +66,7 @@ La presente ordinanza disciplina le esigenze previste per la formazione, il perf
 
 ###### Art. 5 Trasferimento di compiti a veterinari non ufficiali
 
-Il veterinario cantonale può affidare a veterinari non ufficiali il controllo degli animali da macello e il controllo delle carni da svolgere nelle aziende con un’esigua capacità produttiva secondo l’articolo 3 lettera l dell’ordinanza del 23 novembre 2005[^5] concernente la macellazione e il controllo delle carni nonché, in casi motivati, affidare loro eccezionalmente altri compiti, se tali veterinari dispongono delle qualifiche sufficienti per svolgerli.
+Il veterinario cantonale può affidare a veterinari non ufficiali il controllo degli animali da macello e il controllo delle carni da svolgere nelle aziende con un’esigua capacità produttiva secondo l’articolo 3 lettera l dell’ordinanza del 23 novembre 2005[^6] concernente la macellazione e il controllo delle carni nonché, in casi motivati, affidare loro eccezionalmente altri compiti, se tali veterinari dispongono delle qualifiche sufficienti per svolgerli.
 
 # Sezione 2: Formazione, perfezionamento, aggiornamento
 
@@ -77,9 +77,15 @@ Il veterinario cantonale può affidare a veterinari non ufficiali il controllo d
 Chiunque intende assumere una funzione di cui all’articolo 1 lettere a–c deve disporre di:
 
 - a. un diploma federale in medicina veterinaria; oppure
-- b. un diploma estero riconosciuto in medicina veterinaria conformemente all’articolo 15 della legge del 23 giugno 2006[^6] sulle professioni mediche.
+- b. un diploma estero riconosciuto in medicina veterinaria conformemente all’articolo 15 della legge del 23 giugno 2006[^7] sulle professioni mediche.
 
-<sup>2</sup> Chiunque intende assumere la funzione di esperto ufficiale deve disporre di un diploma in una professione medica secondo la legge sulle professioni mediche oppure avere concluso uno studio universitario o di scuola universitaria professionale a livello di master, riconosciuto dalla commissione d’esame del settore veterinario pubblico (commissione d’esame; art. 15).
+<sup>2</sup>
+
+Chiunque intende assumere la funzione di esperto ufficiale deve disporre di:
+
+- a. un diploma in una professione medica secondo la legge sulle professioni mediche;
+- b. un diploma di uno studio universitario o di scuola universitaria professionale almeno a livello di bachelor, riconosciuto dalla commissione d’esame del settore veterinario pubblico (commissione d’esame); oppure
+- c. un diploma di assistente specializzato ufficiale con ulteriori cinque anni di esperienza professionale (tempo pieno o parziale) nel settore esecutivo pertinente.[^8]
 
 <sup>3</sup> Chiunque intende assumere la funzione di assistente specializzato ufficiale addetto al controllo degli animali da macello e al controllo delle carni deve avere concluso una formazione professionale di base nel settore agroalimentare. La commissione d’esame può riconoscere altre formazioni professionali di base.
 
@@ -156,7 +162,7 @@ Una prova d’esame non superata può essere ripetuta due volte.
 
 <sup>1</sup> Il Consiglio federale istituisce una commissione d’esame.
 
-<sup>2</sup> La commissione d’esame è composta al massimo di 15 membri. L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)[^7], i veterinari cantonali e i veterinari ufficiali devono essere rappresentati almeno da una persona.
+<sup>2</sup> La commissione d’esame è composta al massimo di 15 membri. L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)[^9], i veterinari cantonali e i veterinari ufficiali devono essere rappresentati almeno da una persona.
 
 <sup>3</sup> L’USAV assume la presidenza e si occupa del segretariato.
 
@@ -182,7 +188,7 @@ La commissione d’esame ha i seguenti compiti:
 
 ###### Art. 17 Indennità
 
-<sup>1</sup> I membri della commissione d’esame sono indennizzati conformemente all’ordinanza del 25 novembre 1998[^8] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>1</sup> I membri della commissione d’esame sono indennizzati conformemente all’ordinanza del 25 novembre 1998[^10] sull’organizzazione del Governo e dell’Amministrazione.
 
 <sup>2</sup> Gli esperti sono indennizzati, per analogia, secondo la categoria di indennizzo S3 di cui al numero 1.1 dell’allegato 2 dell’ordinanza del 25 novembre 1998 sull’organizzazione del Governo e dell’Amministrazione.
 
@@ -190,11 +196,43 @@ La commissione d’esame ha i seguenti compiti:
 
 ###### Art. 18
 
-<sup>1</sup> Le tasse d’esame e le tasse per il perfezionamento sono fissate nell’articolo 24*a* dell’ordinanza del 30 ottobre 1985[^9] sulle tasse dell’USAV.
+<sup>1</sup> Le tasse d’esame e le tasse per il perfezionamento sono fissate nell’articolo 24*a* dell’ordinanza del 30 ottobre 1985[^11] sulle tasse dell’USAV.
 
 <sup>2</sup> I costi scoperti del perfezionamento e dell’aggiornamento sono assunti in parti uguali dalla Confederazione e dai Cantoni.
 
 <sup>3</sup> La partecipazione finanziaria di ogni Cantone è calcolata in parti uguali in funzione della popolazione e del numero delle unità di bestiame grosso.
+
+# Sezione 5a:[^12] Dati personali
+
+###### Art. 18a Registrazione e trattamento di dati personali
+
+<sup>1</sup> I dati personali in relazione alla formazione delle persone incaricate dei controlli ufficiali sono registrati nella piattaforma didattica dellʼUSAV.
+
+<sup>2</sup> LʼUSAV può trattare i dati personali di cui allʼallegato 3.
+
+###### Art. 18b Diritti delle persone interessate
+
+<sup>1</sup> I diritti delle persone di cui l’USAV tratta i dati, in particolare il diritto d’accesso, il diritto di rettifica e il diritto di distruzione, sono retti dalla legge federale del 25 settembre 2020[^13] sulla protezione dei dati.
+
+<sup>2</sup> Se una persona intende far valere i propri diritti, deve comprovare la propria identità e presentare una domanda scritta all’USAV.
+
+###### Art. 18c Scambio di dati
+
+LʼUSAV può scambiare i dati seguenti:
+
+- a. con le commissioni dʼesame: i dati di cui allʼallegato 3;
+- b. con le autorità di esecuzione del Cantone nel quale la persona è impiegata: le note di esame e le valutazioni;
+- c. con i relatori e i partecipanti dei programmi di formazione di cui all’articolo 62 dell’ordinanza del 27 maggio 2020[^14] sull’esecuzione della legislazione delle derrate alimentari: i dati personali che non sono degni di particolare protezione.
+
+###### Art. 18d Conservazione e distruzione
+
+<sup>1</sup> I dati sono conservati solo per il tempo necessario allo scopo del trattamento.
+
+<sup>2</sup> Essi sono cancellati non appena lo scopo del trattamento non sussiste più; i dati che sono obbligatoriamente collegati in un sistema d’informazione sono cancellati in blocco non appena lo scopo del loro trattamento non sussiste più.
+
+<sup>3</sup> I dati che non sono più necessari sono offerti insieme ai relativi documenti all’Archivio federale per l’archiviazione. I dati e i documenti designati dall’Archivio federale come non aventi valore archivistico sono distrutti.
+
+<sup>4</sup> L’archiviazione dei dati è retta dalle prescrizioni della legge del 26 giugno 1998[^15] sull’archiviazione.
 
 # Sezione 6: Disposizioni finali
 
@@ -204,7 +242,7 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 ###### Art. 20 Disposizioni transitorie
 
-<sup>1</sup> Gli attestati di capacità che sono stati rilasciati secondo l’ordinanza del 24 gennaio 2007[^10] concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico rimangono validi.
+<sup>1</sup> Gli attestati di capacità che sono stati rilasciati secondo l’ordinanza del 24 gennaio 2007[^16] concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico rimangono validi.
 
 <sup>2</sup> Alle persone che hanno iniziato il perfezionamento prima dell’entrata in vigore della presente ordinanza è applicabile l’articolo 6 dell’ordinanza del 24 gennaio 2007 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico.
 
@@ -230,7 +268,7 @@ Allegato 1
 
 ### 1.1 Perfezionamento
 
-<sup>1</sup> Chiunque intende ottenere l’attestato di capacità di veterinario ufficiale deve aver frequentato un corso di perfezionamento pratico di almeno 80 giorni lavorativi. In particolare deve:
+<sup>1</sup> Chiunque intende ottenere il diploma federale di veterinario ufficiale deve aver frequentato un corso di perfezionamento pratico di almeno 80 giorni lavorativi. In particolare deve:
 
 - a. avere svolto almeno 10 giorni lavorativi di attività amministrativa e di controllo in uno o in diversi servizi veterinari cantonali;
 - b. avere verificato in allevamenti di animali, in macelli e in altre aziende se le prescrizioni rilevanti per il settore veterinario pubblico sono rispettate; e
@@ -279,9 +317,9 @@ L’esame viene valutato assegnando sei note e comprende:
 
 ### 2.1 Perfezionamento
 
-Chiunque intende ottenere l’attestato di capacità di veterinario ufficiale dirigente deve:
+Chiunque intende ottenere il diploma federale di veterinario ufficiale dirigente deve:
 
-- a. essere titolare dell’attestato di capacità di veterinario ufficiale;
+- a. essere titolare del diploma federale di veterinario ufficiale;
 - b. avere svolto per almeno due anni la funzione di veterinario ufficiale;
 - c. avere svolto un perfezionamento pratico di almeno 25 giorni lavorativi che gli ha consentito di farsi un’idea dell’attività amministrativa dell’USAV oppure di uno o diversi servizi cantonali;
 - d. avere svolto un perfezionamento teorico sulla gestione del personale, sulla gestione aziendale e sulla gestione delle situazioni di crisi; e
@@ -310,7 +348,7 @@ L’esame viene valutato assegnando tre note e comprende:
 
 ### 3.1 Perfezionamento
 
-<sup>1</sup> Chiunque intende ottenere l’attestato di capacità di esperto ufficiale deve avere svolto un perfezionamento pratico. Il perfezionamento comprende almeno 30 giorni lavorativi di attività amministrativa e di controllo e fornisce le conoscenze sulla procedura relativa ai compiti esecutivi nel rispettivo settore specifico.
+<sup>1</sup> Chiunque intende ottenere il diploma federale di esperto ufficiale deve avere svolto un perfezionamento pratico. Il perfezionamento comprende almeno 30 giorni lavorativi di attività amministrativa e di controllo e fornisce le conoscenze sulla procedura relativa ai compiti esecutivi nel rispettivo settore specifico.
 
 <sup>2</sup> Deve avere inoltre frequentato un perfezionamento teorico nel quale vengono impartite, nel rispettivo settore specifico e per i principali tipi di aziende in questione, nozioni inerenti alla legislazione sulle epizoozie, sulle derrate alimentari, sulla protezione degli animali e in materia di agenti terapeutici, comprese la procedura amministrativa e penale, nonché conoscenze tecniche approfondite.
 
@@ -347,7 +385,7 @@ L’esame viene valutato assegnando tre note e comprende:
 
 #### 4.1.1 Perfezionamento
 
-<sup>1</sup> Chiunque intende ottenere l’attestato di capacità di assistente specializzato ufficiale addetto al controllo degli animali da macello e al controllo delle carni deve avere svolto un perfezionamento pratico e teorico di 20 giorni lavorativi nonché una fase di approfondimento delle conoscenze acquisite di 80 giorni lavorativi concernente:
+<sup>1</sup> Chiunque intende ottenere il diploma federale di assistente specializzato ufficiale addetto al controllo degli animali da macello e al controllo delle carni deve avere svolto un perfezionamento pratico e teorico di 20 giorni lavorativi nonché una fase di approfondimento delle conoscenze acquisite di 80 giorni lavorativi concernente:
 
 - a. gli elementi fondamentali della legislazione in materia di derrate alimentari, epizoozie e protezione degli animali, per quanto siano importanti per il controllo degli animali da macello e il controllo delle carni;
 - b. l’anatomia e le alterazioni patologiche, per quanto siano importanti per il controllo degli animali da macello e il controllo delle carni;
@@ -356,7 +394,7 @@ L’esame viene valutato assegnando tre note e comprende:
 
 <sup>2</sup> Il perfezionamento pratico e teorico sono posti sotto la direzione di un veterinario ufficiale.
 
-<sup>3</sup> Durante gli 80 giorni di approfondimento delle conoscenze acquisite, le persone in fase di perfezionamento possono svolgere, sotto la sorveglianza di un veterinario ufficiale, le attività previste nell’articolo 57 dell’ordinanza del 23 novembre 2005[^11] concernente la macellazione e il controllo delle carni.
+<sup>3</sup> Durante gli 80 giorni di approfondimento delle conoscenze acquisite, le persone in fase di perfezionamento possono svolgere, sotto la sorveglianza di un veterinario ufficiale, le attività previste nell’articolo 57 dell’ordinanza del 23 novembre 2005[^17] concernente la macellazione e il controllo delle carni.
 
 #### 4.1.2 Perfezionamento specifico dell’azienda
 
@@ -385,7 +423,7 @@ L’esame viene valutato assegnando tre note e comprende:
 
 #### 4.2.1 Perfezionamento
 
-<sup>1</sup> Chiunque intende ottenere l’attestato di capacità di assistente specializzato ufficiale incaricato di altri compiti deve avere svolto un perfezionamento di almeno 30 giorni lavorativi:
+<sup>1</sup> Chiunque intende ottenere il diploma federale di assistente specializzato ufficiale incaricato di altri compiti deve avere svolto un perfezionamento di almeno 30 giorni lavorativi:
 
 <sup>2</sup> Il perfezionamento di cui al capoverso 1 comprende:
 
@@ -420,7 +458,7 @@ I
 
 # Abrogazione del diritto vigente
 
-L’ordinanza del 24 gennaio 2007[^12] concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico è abrogata.
+L’ordinanza del 24 gennaio 2007[^18] concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico è abrogata.
 
 II
 
@@ -428,18 +466,60 @@ II
 
 Le seguenti ordinanze sono modificate come segue:
 
-…[^13]
+…[^19]
+
+Allegato 3
+
+(art. 18*a* e 18*c* lett. a)
+
+# Dati personali trattati nell’ambito della presente ordinanza
+
+## Elenco dei dati
+
+| Denominazione | I dati con un * possono essere scambiati con i relatori e i partecipanti | I dati con ** saranno cancellati dopo il rilascio del diploma | Diritti di accesso |
+|---|---|---|---|
+| Cognome | * |  | USAV |
+| Nome | * |  | USAV |
+| Genere |  |  | USAV |
+| Data di nascita |  |  | USAV |
+| Luogo di origine |  |  | USAV |
+| Numero AVS |  |  | USAV |
+| Indirizzo professionale | * |  | USAV |
+| Indirizzo di fatturazione |  |  | USAV |
+| Indirizzo privato |  |  | USAV |
+| Numero di telefono professionale | * |  | USAV |
+| Numero di telefono privato |  |  | USAV |
+| Indirizzo e-mail | * |  | USAV |
+| Datore di lavoro | * |  | USAV |
+| Curriculum vitae |  | ** | USAV |
+| Diplomi precedenti |  | ** | USAV |
+| Riconoscimenti di diplomi |  |  | USAV |
+| Formazione più elevata conclusa | * |  | USAV |
+| Lingua |  |  | USAV |
+| Verbali d’esame |  |  | USAV |
+| Note e valutazioni |  |  | USAV |
+| Ricorsi |  |  | USAV |
+| Decisioni dell’USAV e della CE |  |  | USAV |
+| Decisioni dell’USAV conformemente agli articoli 83 e 92 dell’ordinanza del 27 maggio 2020[^20] sull’esecuzione della legislazione sulle derrate alimentari |  |  | USAV |
+| Dispense |  |  | USAV |
 
 [^1]: RS 916.40
 [^2]: RS 817.0
 [^3]: RS 455
-[^4]: RS 817.190
+[^4]: Nuova espressione giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 8). Di detta mod. é tenuto conto in tutto il presente testo.
 [^5]: RS 817.190
-[^6]: RS 811.11
-[^7]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
-[^8]: RS 172.010.1
-[^9]: RS 916.472
-[^10]: [RU 2007 561]
-[^11]: RS 817.190
-[^12]: [RU 2007 561]
-[^13]: Le mod. possono essere consultate alla RU2011 5803.
+[^6]: RS 817.190
+[^7]: RS 811.11
+[^8]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 8).
+[^9]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
+[^10]: RS 172.010.1
+[^11]: RS 916.472
+[^12]: Introdotta dal n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 8).
+[^13]: RS 235.1
+[^14]: RS 817.042
+[^15]: RS 152.1
+[^16]: [RU 2007 561]
+[^17]: RS 817.190
+[^18]: [RU 2007 561]
+[^19]: Le mod. possono essere consultate alla RU2011 5803.
+[^20]: RS 817.042
