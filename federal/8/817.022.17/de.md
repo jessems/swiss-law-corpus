@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/181"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz (VLpH)"
 short: "VLpH"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2017-181-20200701-de-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2017-181-20240201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über Lebensmittel pflanzlicher Herkunft, <br>Pilze und Sp
 
 (VLpH)
 
-vom 16. Dezember 2016 (Stand am 1. Juli 2020)
+vom 16. Dezember 2016 (Stand am 1. Februar 2024)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -76,11 +76,9 @@ Diese Verordnung umschreibt folgende Lebensmittel, legt die Anforderungen an sie
 
 <sup>2</sup> Sie gilt auch für Lebensmittel nach Artikel 1, die Bestandteile tierischer Lebensmittel enthalten.
 
-###### Art. 3 Pflanzen, die nicht als Lebensmittel verwendet werden dürfen
+###### Art. 3[^2] Pflanzen, die nicht zur Herstellung von Lebensmitteln verwendet werden dürfen
 
-<sup>1</sup> Pflanzen, Pflanzenteile oder daraus hergestellte Zubereitungen nach Anhang 1 dürfen nicht als Lebensmittel verwendet und dürfen Lebensmitteln nicht zugesetzt werden.
-
-<sup>2</sup> Die Verwendung von Aromen von Pflanzen, Pflanzenteilen oder Zubereitungen nach Absatz 1 richtet sich nach der Aromenverordnung des EDI vom 16. Dezember 2016[^2].
+Pflanzen und Pflanzenteile sowie daraus hergestellte Zubereitungen und Stoffe nach Anhang 1 dürfen weder als Lebensmittel verwendet noch Lebensmitteln zugesetzt werden.
 
 # 2. Kapitel: Ölsaaten
 
@@ -199,7 +197,7 @@ An Konsumentinnen und Konsumenten dürfen nur abgegeben werden:
 
 ###### Art. 12 Übrige Kennzeichnung
 
-- [tab] <sup>1</sup> Die folgenden Öle müssen zusätzlich zur Sachbezeichnung deutlich erkennbar, jedoch nicht in unmittelbarer Nähe, die folgenden Angaben tragen:
+<sup>1</sup> Die folgenden Öle müssen zusätzlich zur Sachbezeichnung deutlich erkennbar, jedoch nicht in unmittelbarer Nähe, die folgenden Angaben tragen:
 
 | a. natives Olivenöl extra: | «erste Güteklasse, direkt aus Oliven ausschliesslich mit mechanischen Verfahren gewonnen»; |
 |---|---|
@@ -213,9 +211,9 @@ An Konsumentinnen und Konsumenten dürfen nur abgegeben werden:
 
 <sup>4</sup> Natives Olivenöl extra und natives Olivenöl können mit einem Erntejahr gekennzeichnet werden. Diese Angabe ist nur zulässig, wenn 100 Prozent des Inhalts der Verpackung aus dem betreffenden Erntejahr stammt.
 
-<sup>5</sup> Auf organoleptische Eigenschaften betreffend Geschmack oder Geruch darf nur bei nativem Olivenöl extra und nativem Olivenöl hingewiesen werden. Die Begriffe nach Anhang XII Ziffer 3.3 der Verordnung (EWG) Nr. 2568/91[^6] dürfen nur zur Kennzeichnung verwendet werden, wenn sie auf den Ergebnissen einer in Anhang XII der Verordnung (EWG) Nr. 2568/91 vorgesehenen organoleptischen Prüfung basieren.
+<sup>5</sup> Auf organoleptische Eigenschaften betreffend den Geschmack oder den Geruch darf nur bei nativem Olivenöl extra und nativem Olivenöl hingewiesen werden. Die Begriffe nach Anhang II der delegierten Verordnung (EU) Nr. 2022/2104[^6] dürfen nur zur Kennzeichnung verwendet werden, wenn sie auf den Ergebnissen einer in Anhang I der Durchführungsverordnung (EU) Nr. 2022/2105[^7] vorgesehenen organoleptischen Prüfung oder einem äquivalenten, validierten Verfahren, das zur vorgegebenen Prüfung identische Resultate liefert, basieren.[^8]
 
-<sup>6</sup> Die Angabe des Säuregehalts oder des Säurehöchstgehalts bei Olivenöl, nativem Olivenöl, nativem Olivenöl extra und Oliventresteröl ist nur zulässig, wenn zusätzlich die Werte der Peroxidzahl, des Wachsgehalts und der Absorption im Ultraviolettbereich, die nach der Verordnung (EWG) Nr. 2568/91 bestimmt wurden, in gleicher Schriftgrösse und im gleichen Sichtfeld angeführt werden.
+<sup>6</sup> Die Angabe des Säuregehalts oder des Säurehöchstgehalts bei Olivenöl, nativem Olivenöl, nativem Olivenöl extra und Oliventresteröl ist nur zulässig, wenn zusätzlich die Werte der Peroxidzahl, des Wachsgehalts und der Absorption im Ultraviolettbereich, die nach Anhang I der Durchführungsverordnung (EU) Nr. 2022/2105 oder einem äquivalenten, validierten Verfahren, das zu den vorgegebenen Methoden identische Resultate liefert, bestimmt wurden, in gleicher Schriftgrösse und im gleichen Sichtfeld angeführt werden.[^9]
 
 <sup>7</sup> Bei Mischungen nach Artikel 11 Absatz 2 darf durch Bilder oder grafische Darstellungen in der Etikettierung auf den Olivenölgehalt nur dann hingewiesen werden, wenn dieser mehr als 50 Prozent beträgt.
 
@@ -262,7 +260,7 @@ Der Fettgehalt muss betragen:
 
 ###### Art. 16 Übrige Kennzeichnung
 
-<sup>1</sup> Zusätzlich zu den Angaben nach Artikel 3 LIV[^7] ist der Fettgehalt in Prozenten anzugeben.[^8]
+<sup>1</sup> Zusätzlich zu den Angaben nach Artikel 3 LIV[^10] ist der Fettgehalt in Prozenten anzugeben.[^11]
 
 <sup>2</sup> Auf die Zugabe eines bestimmten Fettes oder Öles, wie Sonnenblumenöl, darf nur hingewiesen werden, wenn dieses weder gehärtet noch umgeestert ist.
 
@@ -325,7 +323,7 @@ Es werden folgende Obstarten unterschieden:
 
 <sup>2</sup> Fruchtmark oder Fruchtpüree bezeichnet den geniessbaren Teil der ganzen, erforderlichenfalls geschälten oder entkernten Frucht, der durch Passieren oder ein ähnliches Verfahren zu Mark verarbeitet ist.
 
-<sup>3</sup> Konzentriertes Fruchtmark ist das aus Fruchtmark und durch physikalisches Abtrennen eines bestimmten Anteils des natürlichen Wassergehalts gewonnene Erzeugnis. Ihm können Restaurationsaromen hinzugefügt werden. Die Restaurationsarmomen müssen mit geeigneten physikalischen Verfahren nach Anhang 3 der Verordnung des EDI vom 16. Dezember 2016[^9] über Getränke erzeugt und von derselben Fruchtart gewonnen sein.
+<sup>3</sup> Konzentriertes Fruchtmark ist das aus Fruchtmark und durch physikalisches Abtrennen eines bestimmten Anteils des natürlichen Wassergehalts gewonnene Erzeugnis. Ihm können Restaurationsaromen hinzugefügt werden. Die Restaurationsarmomen müssen mit geeigneten physikalischen Verfahren nach Anhang 3 der Verordnung des EDI vom 16. Dezember 2016[^12] über Getränke erzeugt und von derselben Fruchtart gewonnen sein.
 
 <sup>4</sup> Als wässriger Auszug einer Frucht gilt der gesamte in Wasser lösliche Teil der Frucht, ausser den technisch unvermeidbaren Verlusten.
 
@@ -385,7 +383,7 @@ Obst- und Gemüsekonserven sind Konserven aus Obst oder Gemüse, deren Haltbarke
 Als Lebensmittel geeignete einzellige Mikroalgen sind:
 
 - a. die Chlorella-Algenarten *Chlorella vulgaris* und *Chlorella pyrenoidosa* einschliesslich der Algenarten mit synonymen Bezeichnungen;
-- b. die Spirulina-Algenarten (Arthospira) *Spirulina platensis* oder *Spirulina pacifica* und *Sp**i**rulina maxima*;
+- b. die Spirulina-Algenarten (Arthospira) *Spirulina platensis* oder *Spirulina pacifica* und *Spirulina maxima*;
 - c. die Alge *Aphanizomenon flos-aquae*.
 
 <sup>2</sup> Die Alge *Aphanizomenon flos-aquae*darf höchstens 2 Mikrogramm Microcystine pro Tagesration für Erwachsene enthalten, berechnet als Microcystin-LR (µg/l) in der Trockenmasse.
@@ -402,7 +400,7 @@ Auf Packungen und Etiketten von Mikroalgen ist die Algenart anzugeben. Gibt es k
 
 <sup>2</sup> Verarbeitete Speisepilze sind Lebensmittel aus frischen oder haltbar gemachten Speisepilzen, die zu Granulat, Pulver, Pasten, Garniermassen, Extrakten oder Konzentraten verarbeitet worden sind und als solche oder in küchenfertigen Lebensmitteln an Konsumentinnen und Konsumenten abgegeben werden.
 
-###### Art. 31[^10] Anforderungen
+###### Art. 31[^13] Anforderungen
 
 Speisepilze, die nur unter spezifischen Anforderungen in Verkehr gebracht werden dürfen, und die entsprechenden Anforderungen sind in Anhang 4 aufgeführt.
 
@@ -460,7 +458,7 @@ Für Speisepilzkonserven, die an Konsumentinnen und Konsumenten abgegeben werden
 
 <sup>6</sup> Pilzkonzentrate sind Auszüge von Speisepilzen, die durch Eindicken bis zu einem zähflüssigen Zustand, auch unter Verwendung von Speisesalz, haltbar gemacht werden.
 
-<sup>7</sup> «Jus de truffes» ist der flüssige Extrakt, der durch das erstmalige Sterilisieren von ganzen Trüffeln oder von Trüffelteilen der *Tuber*-Arten entsteht.[^11]
+<sup>7</sup> «Jus de truffes» ist der flüssige Extrakt, der durch das erstmalige Sterilisieren von ganzen Trüffeln oder von Trüffelteilen der *Tuber*-Arten entsteht.[^14]
 
 <sup>8</sup> Der Zusatz von Speisesalz bis höchstens 5 Massenprozenten, von Gewürzen oder von Branntwein ist erlaubt.
 
@@ -479,7 +477,7 @@ Für den gewerbsmässigen Handel mit Speisepilzen gelten die Fehlertoleranzen na
 
 <sup>1</sup> Auf Gebinden und Packungen von Speisepilzen ist die Pilzart anzugeben. Gibt es keine amtssprachliche Bezeichnung für die Pilzart oder ist sie nicht eindeutig, so muss die lateinische Bezeichnung angegeben werden.
 
-<sup>2</sup> Als «Steinpilz» dürfen die fünf Arten *Boletus aereus*, *Boletus aestivalis* (*Boletus reticul**a**tus*), *Boletus edulis, Boletus mamorensis* und *Boletus pinophilus* bezeichnet werden. Wird als Sachbezeichnung eine dieser Arten angegeben, so darf nur diese Art vorhanden sein.
+<sup>2</sup> Als «Steinpilz» dürfen die fünf Arten *Boletus aereus*, *Boletus aestivalis* (*Boletus reticulatus*), *Boletus edulis, Boletus mamorensis* und *Boletus pinophilus* bezeichnet werden. Wird als Sachbezeichnung eine dieser Arten angegeben, so darf nur diese Art vorhanden sein.
 
 <sup>3</sup> Bei vorverpackten Speisepilzen, die als ganze Hüte allein abgegeben werden, lautet die Sachbezeichnung «X-Hüte» (X = Pilzart).
 
@@ -489,20 +487,20 @@ Für den gewerbsmässigen Handel mit Speisepilzen gelten die Fehlertoleranzen na
 
 <sup>1</sup>
 
-Zusätzlich zu den Angaben nach Artikel 3 LIV[^12] sind anzugeben:
+Zusätzlich zu den Angaben nach Artikel 3 LIV[^15] sind anzugeben:
 
 - a. bei Produkten aus getrockneten Pilzen: ein Hinweis wie «aus getrockneten Pilzen hergestellt»;
 - b. bei kultivierten frischen Speisepilzen: die Bezeichnung «Kulturpilz» oder «kultivierter Speisepilz»;
-- c.[^13] bei frischen Speisepilzen nach Anhang 4: die spezifischen Anforderungen in Bezug auf die Zubereitung.
+- c.[^16] bei frischen Speisepilzen nach Anhang 4: die spezifischen Anforderungen in Bezug auf die Zubereitung.
 
 <sup>2</sup>
 
 Getrüffelte Lebensmittel sind wie folgt zu kennzeichnen:
 
 - a. «getrüffelt», «truffé» oder «mit Trüffeln», wenn der Anteil an Trüffeln mindestens 3 Massenprozent, bezogen auf das Endprodukt, beträgt;
-- b.[^14] «getrüffelt zu X %», «truffé à X %» oder «mit X % Trüffeln», wenn der Anteil an Trüffeln weniger als 3 Massenprozent, bezogen auf das Endprodukt, beträgt.
+- b.[^17] «getrüffelt zu X %», «truffé à X %» oder «mit X % Trüffeln», wenn der Anteil an Trüffeln weniger als 3 Massenprozent, bezogen auf das Endprodukt, beträgt.
 
-<sup>3</sup> ...[^15]
+<sup>3</sup> …[^18]
 
 ## 3. Abschnitt: Konfitüre, Gelée, Marmelade, Maronencrème, Brotaufstrich und Milchkonfitüre
 
@@ -625,7 +623,7 @@ Obst, einschliesslich Tomaten, die geniessbaren Teile von Rhabarberstängeln, Ka
 
 <sup>1</sup>
 
-Zusätzlich zu den Angaben nach Artikel 3 LIV[^16] sind bei den Erzeugnissen nach den Artikeln 39, 41 und 43 anzugeben:
+Zusätzlich zu den Angaben nach Artikel 3 LIV[^19] sind bei den Erzeugnissen nach den Artikeln 39, 41 und 43 anzugeben:
 
 - a. ein Hinweis wie «hergestellt aus ... g Früchten je 100 g Fertigprodukt» im selben Sichtfeld wie die Sachbezeichnung, nach Abzug des Gewichtes des für die Zubereitung der wässrigen Auszüge verwendeten Wassers;
 - b. die Angabe «Gesamtzuckergehalt: ... g je 100 g» im selben Sichtfeld wie die Sachbezeichnung, sofern diese Angabe nicht bereits in einer Nährwertkennzeichnung vorhanden ist; die angegebene Zahl stellt den bei 20 °C ermittelten Refraktometerwert des Fertigproduktes dar; bei der refraktometrischen Bestimmung ist eine Abweichung von ±3 Massenprozent zulässig.
@@ -644,7 +642,7 @@ Kakaobohnen und -kerne und daraus hergestellte Erzeugnisse, Schokolade, Schokola
 
 ###### Art. 51 Anforderungen
 
-<sup>1</sup> Die Erzeugnisse nach Artikel 50 müssen den Anforderungen nach Anhang 6 entsprechen. Zusätzlich zu den Zuckerarten nach Anhang 9 sind auch die Mono- und Disaccharide nach der Verordnung des EDI vom 16. Dezember 2016[^17] über neuartige Lebensmittel zulässig.
+<sup>1</sup> Die Erzeugnisse nach Artikel 50 müssen den Anforderungen nach Anhang 6 entsprechen. Zusätzlich zu den Zuckerarten nach Anhang 9 sind auch die Mono- und Disaccharide nach der Verordnung des EDI vom 16. Dezember 2016[^20] über neuartige Lebensmittel zulässig.
 
 <sup>2</sup> Den Schokoladen nach Anhang 6 Ziffern 6–9, 11 und 12 dürfen neben Kakaobutter die pflanzlichen Fette nach Anhang 7 zugesetzt werden. Der Zusatz darf höchstens 5 Massenprozent nach Abzug des Anteils der weiteren Zutaten nach Absatz 3 betragen. Der vorgeschriebene Mindestgehalt für Kakaobutter und für die Gesamtkakaotrockenmasse darf dabei nicht herabgesetzt werden.
 
@@ -691,7 +689,7 @@ Ein Hinweis in der Sachbezeichnung auf Zutaten nach Artikel 51 Absatz 3 ist unte
 
 <sup>1</sup>
 
-Zusätzlich zu den Angaben nach Artikel 3 LIV[^18] ist anzugeben:
+Zusätzlich zu den Angaben nach Artikel 3 LIV[^21] ist anzugeben:
 
 - a. bei den Erzeugnissen nach Anhang 6 Ziffern 5.3 und 5.4, 6–8, 11 und 12: der Mindestgehalt an Kakaotrockenmasse in Massenprozent als «Kakao: ... % mindestens»;
 - b. bei fettarmem oder bei magerem Kakaopulver sowie bei fettarmem, gezuckerten oder bei magerem, gezuckertem Kakaopulver: der Gehalt an Kakaobutter.
@@ -909,7 +907,7 @@ Brot mit Spezialmehl muss entsprechend bezeichnet werden, wie Roggenbrot, Dinkel
 - a.
   Wird es nach einer Getreideart benannt, so muss deren Anteil an der Gesamtgetreidemenge betragen:
   - 1. bei Weizen-, Dinkel- und Roggenmehl: mehr als 50 Massenprozent;
-  - 2. bei Mais, Reis, Gerste, Hafer, Sorghum, Hirse und Triticale: mehr als 25 Massenprozent.
+  - 2.[^22] bei Mais, Reis, Gerste, Hafer, Sorghum, Hirse, Buchweizen und Triticale: mehr als 25 Massenprozent.
 - b. Wird es als «Milchbrot» bezeichnet, so muss zu dessen Herstellung mindestens so viel Milch wie Wasser oder die entsprechende Menge Vollmilchpulver verwendet worden sein.
 - c. Wird es als «Magermilchbrot» bezeichnet, so muss zu dessen Herstellung mindestens so viel Magermilch wie Wasser oder die entsprechende Menge Magermilchpulver verwendet worden sein.
 - d. Weisst das Erzeugnis in der Trockenmasse einen Butterfettgehalt von mindestens 70 g/kg auf, so darf in der Sachbezeichnung auf einen Buttergehalt hingewiesen werden wie «Butterzopf». Die Zugabe von Speisefetten, Speiseölen, Margarinen und Minarinen ist in diesem Fall nicht erlaubt.
@@ -1049,7 +1047,7 @@ Speisesalz und Speisesalz mit besonderen Zusätzen müssen die Anforderungen nac
 
 ###### Art. 94 Küchenkräuter und Gewürze
 
-<sup>1</sup> Küchenkräuter sind frische oder getrocknete aromaintensive Pflanzen und Pflanzenteile, wie Blüten, Blätter, oder junge Triebe, die Lebensmitteln zum Zwecke der Geschmacksbeeinflussung zugegeben werden.[^19]
+<sup>1</sup> Küchenkräuter sind frische oder getrocknete aromaintensive Pflanzen und Pflanzenteile, wie Blüten, Blätter, oder junge Triebe, die Lebensmitteln zum Zwecke der Geschmacksbeeinflussung zugegeben werden.[^23]
 
 <sup>2</sup> Gewürze sind getrocknete, kräftig riechende oder schmeckende Pflanzenteile, wie Wurzeln, Wurzelstöcke, Zwiebeln, Rinden, Blätter, Kräuter, Blüten, Früchte, Samen oder Teile davon, die Lebensmitteln zum Zwecke der Geschmacksbeeinflussung zugegeben werden.
 
@@ -1101,7 +1099,7 @@ Bei Würze sind Angaben und Abbildungen, die auf Fleisch hinweisen, verboten.
 
 <sup>1</sup> Streuwürze ist ein festes, mischfähiges, auf Basis von Speisesalz hergestelltes Erzeugnis.
 
-<sup>2</sup> Ihr können weitere Zutaten, wie Hefe, Gemüse, Pilze und Gewürze, sowie zur Erzielung einer besseren Rieselfähigkeit Zutaten wie Stärke oder Fett, zugegeben werden.[^20]
+<sup>2</sup> Ihr können weitere Zutaten, wie Hefe, Gemüse, Pilze und Gewürze, sowie zur Erzielung einer besseren Rieselfähigkeit Zutaten wie Stärke oder Fett, zugegeben werden.[^24]
 
 ###### Art. 103 Würzmischung
 
@@ -1122,7 +1120,7 @@ Gärungsessigarten sind:
 - c. Alkoholessig oder Essig aus reinem Alkohol: Gärungsessig aus Alkohol, der aus pflanzlichem Material gewonnen wird;
 - d. Molkenessig: Gärungsessig aus Molke;
 - e. Milchserumessig: Gärungsessig aus Milchserum oder Ultrafiltrat (Permeat);
-- f. weitere Arten von Gärungsessig, wie Malz-, Bier- oder Honigessig: Gärungsessig, der aus kohlenhydrathaltigen Lebensmitteln durch alkoholische Gärung und Essigsäuregärung hergestellt wird.
+- f.[^25] weitere Arten von Gärungsessig, wie Reiswein-, Malz-, Bier- oder Honigessig: Gärungsessig, der aus kohlenhydrathaltigen Lebensmitteln durch alkoholische Gärung und Essigsäuregärung hergestellt wird.
 
 <sup>3</sup>
 
@@ -1153,7 +1151,7 @@ Für Gärungsessig gelten folgende Anforderungen:
 
 Für die einzelnen Gärungsessigarten, ihre Rohstoffe und ihre Zutaten gelten zusätzlich folgende Anforderungen:
 
-- a. Wein und Obstwein zur Essigherstellung müssen, ausgenommen der Essigstichigkeit und der Trübung, den Anforderungen von Titel 6 Kapitel 3 und 7 der Verordnung des EDI vom 16. Dezember 2016[^21] über Getränke genügen.
+- a. Wein und Obstwein zur Essigherstellung müssen, ausgenommen der Essigstichigkeit und der Trübung, den Anforderungen von Titel 6 Kapitel 3 und 7 der Verordnung des EDI vom 16. Dezember 2016[^26] über Getränke genügen.
 - b. Weinessig muss, bezogen auf den als Essigsäure berechneten Gesamtsäuregehalt, mindestens 14 Massenprozent zuckerfreien Extrakt enthalten. Der Aschegehalt wird in gleicher Weise berechnet und muss mindestens 1,4 Massenprozent betragen.
 - c. Essigwein muss einen als Essigsäure berechneten Gesamtsäuregehalt von 30–45 g pro Liter und einen Alkoholgehalt von 3–6 Volumenprozent aufweisen.
 - d. Molken- und Milchserumessig müssen als Säure hauptsächlich Essigsäure und Milchsäure enthalten. Die Essigsäure muss mengenmässig überwiegen. Der Laktoserestgehalt darf 5 g pro Liter nicht überschreiten.
@@ -1184,7 +1182,7 @@ Für «Aceto Balsamico» gelten folgende Anforderungen:
 
 <sup>2</sup>
 
-Zusätzlich zu den Angaben nach Artikel 3 LIV[^22] sind anzugeben:
+Zusätzlich zu den Angaben nach Artikel 3 LIV[^27] sind anzugeben:
 
 - a. der als Essigsäure berechnete Säuregehalt in Massenprozent oder in Gramm pro Liter;
 - b. bei Essigwein: der Alkoholgehalt in Volumenprozent.
@@ -1290,7 +1288,7 @@ Andere Produkte aus Pflanzenproteinen sind Erzeugnisse, die aus Getreideproteine
 
 ###### Art. 122 Sachbezeichnung von anderen Produkten aus Pflanzenproteinen
 
-Die Sachbezeichnung richtet sich nach Artikel 6 LIV[^23].
+Die Sachbezeichnung richtet sich nach Artikel 6 LIV[^28].
 
 # 11. Kapitel: Nachführen der Anhänge
 
@@ -1306,16 +1304,20 @@ Die Sachbezeichnung richtet sich nach Artikel 6 LIV[^23].
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. die Verordnung des EDI vom 23. November 2005[^24] über Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse;
-- 2. die Verordnung des EDI vom 23. November 2005[^25] über Suppen, Gewürze und Essig;
-- 3. die Verordnung des EDI vom 23. November 2005[^26] über Speiseöl, Speisefett und daraus hergestellte Erzeugnisse;
-- 4. die Verordnung des EDI vom 23. November 2005[^27] über Speisepilze und Hefe;
-- 5. die Verordnung des EDI vom 23. November 2005[^28] über Obst, Gemüse, Konfitüre und konfitüreähnliche Produkte;
-- 6. die Verordnung des EDI vom 23. November 2005[^29] über Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse.
+- 1. die Verordnung des EDI vom 23. November 2005[^29] über Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse;
+- 2. die Verordnung des EDI vom 23. November 2005[^30] über Suppen, Gewürze und Essig;
+- 3. die Verordnung des EDI vom 23. November 2005[^31] über Speiseöl, Speisefett und daraus hergestellte Erzeugnisse;
+- 4. die Verordnung des EDI vom 23. November 2005[^32] über Speisepilze und Hefe;
+- 5. die Verordnung des EDI vom 23. November 2005[^33] über Obst, Gemüse, Konfitüre und konfitüreähnliche Produkte;
+- 6. die Verordnung des EDI vom 23. November 2005[^34] über Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse.
 
-###### Art. 124a[^30] Übergangsbestimmung zur Änderung vom 27. Mai 2020
+###### Art. 124a[^35] Übergangsbestimmung zur Änderung vom 27. Mai 2020
 
 Lebensmittel, die der Änderung vom 27. Mai 2020 nicht entsprechen, dürfen noch bis zum 30. Juni 2021 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
+###### Art. 124b[^36] Übergangsbestimmung zur Änderung vom 8. Dezember 2023
+
+Lebensmittel, die der Änderung vom 8. Dezember 2023 nicht entsprechen, dürfen noch bis zum 31. Januar 2025 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
 ###### Art. 125 Inkrafttreten
 
@@ -1325,142 +1327,297 @@ Anhang 1
 
 (Art. 3)
 
-# Liste der Pflanzen, Pflanzenteile und daraus hergestellter Zubereitungen, deren Verwendung in Lebensmitteln nicht zulässig ist
+# Pflanzen und Pflanzenteile sowie daraus hergestellte Zubereitungen und Stoffe, deren Verwendung in Lebensmitteln nicht zulässig ist
+
+## Teil A: Pflanzen, Pflanzenteile und daraus hergestellte Zubereitungen, deren Verwendung in Lebensmitteln nicht zulässig ist
 
 | Wissenschaftliche, botanische Bezeichnung | Deutsche Bezeichnung | Pflanzenteile | Bemerkungen |
 |---|---|---|---|
-| Aconitum napellus L. | Eisenhut, blauer | Alle Pflanzenteile |  |
+| Abrus precatorius L. | Paternoster-Erbse | Blatt, Samen |  |
+| Aconitum napellus L. | Blauer Eisenhut | Alle Pflanzenteile |  |
 | Acorus calamus L. | Kalmus | Wurzelstock | Tetraploide Form |
-| Adonis vernalis L. | Adonisröschen | Kraut |  |
-| Alkanna tuberculata (FORSSK.) MEIKLE | Färberkraut | Wurzel |  |
-| Aloe barbadensis MILL. | Aloe vera | Blattsaft (Exsudat) | Ausgenommen Gel aus Blattparenchym |
-| Aloe ferox MILL. | Kap-Aloe | Blattsaft (Exsudat) | Ausgenommen Gel aus Blattparenchym |
+| Actaea spicata L. | Schwarzfrüchtiges Christophskraut | Alle Pflanzenteile |  |
+| Adenium spp |  | Alle Pflanzenteile |  |
+| Adonis vernalis L. | Frühlings-Adonisröschen | Kraut |  |
+| Aethusa cynapium L. | Hundspetersilie | Alle Pflanzenteile |  |
+| Agapanthus spp. | Blaulilien, Liebesblumen, Schmucklilien diverse Arten | Wurzelstock, Zwiebeln |  |
+| Agrostemma githago L. | Korn-Rade | Alle Pflanzenteile |  |
+| Aleurites spp. |  | Alle Pflanzenteile |  |
+| Alkanna tinctoria (L.) Tausch | Schminkwurz-Alkanna, Schminkwurz | Wurzel |  |
+| Amaryllis spp. | Amaryllis | Alle Pflanzenteile |  |
+| Anacyclus pyrethrum (L.) Lag. | Deutscher Bertram, Ringblume, Kreisblume, Zwergmargerite | Wurzel |  |
+| Anadenanthera spp. |  | Samen |  |
+| Anagallis arvensis L. | Gauchheil | Kraut |  |
+| Anamirta cocculus (L.) Wight & Arn. | Indische Scheinmyrte | Frucht |  |
+| Anchusa spp. | Ochsenzunge | Kraut |  |
+| Andromeda spp. | Gränke, Rosmarinheide | Blatt, Blüte |  |
 | Anemone spp. | Windröschen-Arten | Alle Pflanzenteile |  |
-| Aquilegia vulgaris L. | Akelei, gemeine | Alle Pflanzenteile |  |
-| Arctostaphylos uva-ursi (L.) SPRENGEL | Bärentraube | Blatt |  |
-| Areca catechu L. | Betel | Frucht |  |
-| Argyreia nervosa (BURM. f.) BOJ. | Holzrose, hawaiianische | Samen |  |
-| Aristolochia spp. | Aristolochia-Arten | Alle Pflanzenteile |  |
+| Angostura trifoliata (Willd.) T.S.Elias | Angosturabaum | Alle Pflanzenteile |  |
+| Antiaris toxicaria Lesch. | Upasbaum | Alle Pflanzenteile |  |
+| Aquilegia vulgaris L. | Gewöhnliche Akelei | Alle Pflanzenteile |  |
+| Arctostaphylos uva-ursi (L.) Spreng. | Bärentraube | Blatt |  |
+| Areca catechu L. | Betel-Palme | Frucht |  |
+| Argyreia nervosa (Burm. f.) Bojer | Hawaiianische Holzrose | Samen |  |
+| Arisaema spp. | Feuerkolben | Wurzelstock |  |
+| Aristolochia spp. | Osterluzei, Pfeifenwinde verschiedene Arten | Alle Pflanzenteile |  |
+| Arnica chamissonis Less. | Chamisso-Arnika | Blüte |  |
 | Arnica montana L. | Arnika | Blüte |  |
-| Artemisia cina O.C. BERG | Wurmsamen | Blüte, Samen |  |
+| Artemisia cina Berg ex Poljakov | Wurmsamen | Blüte, Frucht |  |
+| Artemisia maritima L. | Strand-Beifuss | Alle Pflanzenteile |  |
 | Arum spp. | Aronstab-Arten | Alle Pflanzenteile |  |
+| Asarum canadense L. | Kanadische Haselwurz | Wurzelstock |  |
 | Asarum europaeum L. | Haselwurz | Alle Pflanzenteile |  |
-| Aspidosperma quebrachoblanco SCHLECHT. | Quebrachobaum | Rinde, Holz |  |
+| Aspidosperma quebracho-blanco Schltdl. | Quebrachobaum | Rinde, Holz |  |
+| Atractylis gummifera (L.) Less. | Mastixdistel | Alle Pflanzenteile |  |
 | Atropa belladonna L. | Tollkirsche | Alle Pflanzenteile |  |
-| Azadirachta indica A.Juss. | Niembaum | Blätter, Samen |  |
-| Banisteriopsis caapi (SPRUCE ex GRISEB.) MORTON | Banisteriopsis caapi | Rinde, Holz |  |
+| Aucuba japonica Thunb. | Japanische Aucube, Fleckenlorbeer | Frucht |  |
+| Azadirachta indica A.Juss. | Niembaum | Blatt, Samen |  |
+| Baccharis coridifolia DC. |  | Alle Pflanzenteile |  |
+| Banisteriopsis caapi (Spruce ex Griseb.) Morton | Caapi | Rinde, Holz |  |
+| Baptisia spp. | Färberhülse | Wurzel |  |
+| Berberis vulgaris L. | Gewöhnliche Berberitze, Sauerdorn | Rinde |  |
+| Berberis vulgaris L. | Gewöhnliche Berberitze, Sauerdorn | Wurzel, Wurzelrinde |  |
+| Brachyglottis spp. |  | Alle Pflanzenteile |  |
 | Brugmansia spp. | Engelstrompete-Arten | Alle Pflanzenteile |  |
+| Brunfelsia spp. | Brunfelsie | Frucht, Wurzel |  |
 | Bryonia spp. | Zaunrübe | Alle Pflanzenteile |  |
-| Buxus sempervirens L. | Buchsbaum, immergrüner | Alle Pflanzenteile |  |
-| Cassia senna L. | Senna | Blatt, Frucht |  |
-| Catharanthus roseus (L.) G. DON | Madagaskar-Immergrün | Alle Pflanzenteile |  |
-| Caulophyllum thalictroides (L.) MICHX. | Hahnenfuss, blau | Alle Pflanzenteile |  |
-| Cephaelis ipecacuanha (BROT.) A. RICH. | Brechwurzel | Wurzel |  |
+| Buxus sempervirens L. | Buchsbaum | Alle Pflanzenteile |  |
+| Caladium bicolor (Ait.) Vent. | Kaladie, Elefantenohr, Engelsflügel | Alle Pflanzenteile |  |
+| Calea ternifolia Kunth | Traumkraut | Oberirdische Teile |  |
+| Calla palustris L. | Sumpf-Schlangenwurz, Schweinsohr, Sumpfkalla | Alle Pflanzenteile |  |
+| Caltha palustris L. | Sumpf-Dotterblume | Alle Pflanzenteile |  |
+| Caragana arborescens Lam. | Gewöhnlicher Erbsenstrauch | Alle Pflanzenteile |  |
+| Carapichea ipecacuanha (Brot.) L.Andersson | Brechwurzel | Alle Pflanzenteile |  |
+| Caryota spp. | Fischschwanzpalme | Saft |  |
+| Cascabela thevetia (L.) Lippold | Schellenbaum | Alle Pflanzenteile |  |
+| Catharanthus roseus (L.) G. Don | Madagaskar-Immergrün | Alle Pflanzenteile |  |
+| Caulophyllum thalictroides (L.) Michx. | Wiesenrautenähnliche Indianer-Blaubeere | Alle Pflanzenteile |  |
+| Cestrum spp. | Hammerstrauch | Blatt, Frucht |  |
+| Chamaedaphne calyculata (L.) Moench | Torfgränke | Alle Pflanzenteile |  |
+| Chamaelirium luteum (L.) A. Gray | Falsche Einkornwurzel | Wurzel |  |
 | Chelidonium majus L. | Schöllkraut | Kraut |  |
-| Chenopodium ambrosioides L. var. Anthelminticum A. GRAY | Epazote | Alle Pflanzenteile |  |
-| Chondodendron tomentosum RUIZ et PAV. | Knorpelbaum, behaarter | Alle Pflanzenteile |  |
-| Cicuta virosa L. | Wasserschierling | Alle Pflanzenteile |  |
-| Cimicifuga racemosa (L.) NUTT. | Traubensilberkerze | Wurzelstock |  |
-| Citrullus colocynthis (L.) SCHRAD. | Koloquinte | Alle Pflanzenteile |  |
+| Chondrodendron tomentosum Ruiz & Pav. | Behaarter Knorpelbaum | Alle Pflanzenteile |  |
+| Cicuta virosa L. | Gift-Wasserschierling | Alle Pflanzenteile |  |
+| Cimicifuga racemosa (L.) Nutt. | Traubensilberkerze | Wurzelstock |  |
+| Citrullus colocynthis (L.) Schrad. | Koloquinte | Alle Pflanzenteile |  |
+| Clivia miniata (Lindl.) Bosse | Zimmer-Clivie | Alle Pflanzenteile |  |
+| Clusia rosea Jacq. | Rosafarbener Balsamapfel | Klebriger Saft, Frucht |  |
 | Colchicum autumnale L. | Herbstzeitlose | Alle Pflanzenteile |  |
-| Colutea arborescens L. | Blasenstrauch, gelber | Alle Pflanzenteile |  |
+| Colutea arborescens L. | Gewöhnlicher Blasenstrauch | Alle Pflanzenteile |  |
 | Conium spp. | Schierling | Alle Pflanzenteile |  |
 | Convallaria majalis L. | Maiglöckchen | Alle Pflanzenteile |  |
-| Convolvulus scammonia L. | Skammonium | Alle Pflanzenteile |  |
+| Convolvulus arvensis L. | Acker-Winde | Kraut, Wurzel |  |
+| Convolvulus pseudoscammonia C. Koch | Skammonium | Alle Pflanzenteile |  |
+| Coriaria myrtifolia L. | Europäischer Gerberstrauch | Frucht, Spross, Wurzel |  |
+| Coriaria ruscifolia subsp. microphylla (Poir.) J.E.Skog | Tutupflanze | Alle Pflanzenteile |  |
+| Corydalis spp. | Lerchensporne | Alle Pflanzenteile |  |
+| Cotoneaster Medik. spp. | Zwergmispel | Alle Pflanzenteile |  |
+| Crinum spp. | Hakenlilie | Zwiebel |  |
+| Crotalaria spp. | Klapperhülse | Alle Pflanzenteile |  |
 | Croton spp. | Kroton-Arten | Alle Pflanzenteile |  |
+| Cryptostegia spp. | Indischer Gummiwein | Alle Pflanzenteile |  |
+| Cycas spp. | Palmfarn | Samen, Blatt, Stängel |  |
 | Cyclamen spp. | Alpenveilchen-Arten | Wurzelknolle |  |
-| Cynoglossum officinale L. | Hundszunge | Kraut |  |
-| Cytisus scoparius (L.) LINK | Besenginster | Alle Pflanzenteile |  |
+| Cynoglossum officinale L. | Echte Hundszunge | Kraut |  |
+| Cypripedium calceolus L. | Frauenschuh | Wurzel |  |
+| Cytisus scoparius (L.) Link | Gewöhnlicher Besenginster | Alle Pflanzenteile |  |
+| Dalechampia scandens L. | Eselswolfsmilch | Alle Pflanzenteile |  |
 | Daphne spp. | Seidelbast-Arten | Alle Pflanzenteile |  |
 | Datura spp. | Stechapfel | Alle Pflanzenteile |  |
-| Delphinium elatum L. | Rittersporn, hoher | Alle Pflanzenteile |  |
+| Delphinium elatum L. | Hoher Rittersporn | Alle Pflanzenteile |  |
 | Delphinium staphisagria L. | Stephanskraut | Alle Pflanzenteile |  |
+| Derris spp. |  | Wurzel |  |
+| Dictamnus albus L. | Gewöhnlicher Diptam | Oberirdische Teile, Wurzel |  |
+| Dieffenbachia spp. | Dieffenbachia | Alle Pflanzenteile |  |
 | Digitalis spp. | Fingerhut-Arten | Alle Pflanzenteile |  |
-| Dryopteris filix-mas (L.) SCHOTT | Wurmfarn | Alle Pflanzenteile |  |
-| Ecballium elaterium (L.) A. RICH | Spritzgurke | Alle Pflanzenteile |  |
-| Echinopsis peruviana (BRITTON et ROSE) H.FRIEDRICH et G.D.ROWLEY | Stangenkaktus, peruanischer | Alle Pflanzenteile |  |
+| Dioscorea communis (L.) Caddick & Wilkin | Gemeine Schmerwurz | Alle Pflanzenteile |  |
+| Dirca palustris L. | Sumpf-Lederholz | Alle Pflanzenteile |  |
+| Drimia maritima (L.) Stearn | Meerzwiebel | Zwiebel |  |
+| Dryopteris filix-mas (L.) Schott | Gewöhnlicher Wurmfarn | Alle Pflanzenteile |  |
+| Duboisia spp. |  | Blatt |  |
+| Dysphania ambrosioides (L.) Mosyakin & Clemants | Duft-Drüsengänsefuss, <br>Mexikanischer Tee | Samen |  |
+| Dysphania chilensis (Schrad.) Mosyakin & Clemants | Epazote | Alle Pflanzenteile |  |
+| Ecballium elaterium (L.) A. Rich. | Spritzgurke | Alle Pflanzenteile |  |
+| Echinopsis peruviana (Britton & Rose) Friedrich & G.D.Rowley | Peruanischer Stangenkaktus | Alle Pflanzenteile |  |
+| Echium spp. | Natternkopf | Alle Pflanzenteile |  |
 | Ephedra spp. | Meerträubel, Ephedra | Alle Pflanzenteile |  |
-| Erysimum cheiri (L.) CRANTZ | Goldlack | Alle Pflanzenteile |  |
-| Euphorbia spp. | Euphorbia-Arten | Alle Pflanzenteile |  |
+| Eranthis hyemalis (L.) Salisb. | Winterling | Alle Pflanzenteile |  |
+| Erysimum cheiri (L.) Crantz | Goldlack | Alle Pflanzenteile |  |
+| Erythrina spp. | Korallenbaum | Alle Pflanzenteile |  |
+| Euonymus atropurpureus Jacq. | Pfaffenhütchen | Alle Pflanzenteile |  |
+| Euonymus europaeus L. | Europäisches Pfaffenhütchen | Rinde, Wurzel |  |
+| Euphorbia spp. | Wolfsmilch-Arten | Alle Pflanzenteile |  |
+| Excoecaria agallocha L. | Adlerholz | Alle Pflanzenteile |  |
+| Ficaria verna Huds. | Scharbockskraut | Alle Pflanzenteile |  |
+| Fritillaria imperialis L. | Kaiserkrone | Zwiebel |  |
+| Frangula alnus Mill. | Echter Faulbaum | Frucht, Rinde |  |
+| Frangula purshiana Cooper | Cascararinde | Rinde |  |
 | Galanthus spp. | Schneeglöckchen | Alle Pflanzenteile |  |
-| Galega officinalis L | Geissraute | Alle Pflanzenteile |  |
-| Gelsemium sempervirens (L.) JAUME ST.-HIL. | Gelsemium | Wurzelstock |  |
+| Galega officinalis L | Echte Geissraute | Alle Pflanzenteile |  |
+| Garcinia hanburyi Hook. f. | Gummigutti | Harz |  |
+| Geissospermum spp. |  | Rinde |  |
+| Gelsemium sempervirens (L.) J.St.-Hil. | Gelsemium | Wurzelstock |  |
 | Genista tinctoria L. | Färberginster | Blüte |  |
-| Gloriosa superba L. und Gloriosa rothschildiana O’BRIEN. und Gloriosa simplex L. | Hakenlilie | Alle Pflanzenteile |  |
+| Globularia alypum L. | Kugelblume | Blatt |  |
+| Gloriosa superba L. | Hakenlilie | Alle Pflanzenteile |  |
 | Gratiola officinalis L. | Gottesgnadenkraut | Alle Pflanzenteile |  |
 | Griffonia simplicifolia Baill. | Griffonia | Samen |  |
-| Gymnema silvestre (WILLD.) R. BR. | Gymnema | Blatt |  |
+| Gymnema silvestre (Retz.) R.Br. ex Sm. | Gymnema | Blatt |  |
+| Hagenia abyssinica (Bruce) J.F.Gmel. | Kosobaum, Kussobaum | Blüte |  |
+| Hedera helix L. | Gewöhnlicher Efeu | Blatt |  |
+| Heimia spp. | Heimien | Alle Pflanzenteile |  |
+| Heliotropium arborescens L. | Garten-Heliotrop, Strauchige Sonnenwende | Alle Pflanzenteile |  |
 | Helleborus spp. | Nieswurz-Arten | Alle Pflanzenteile |  |
+| Hepatica nobilis Mill. | Leberblümchen | Kraut |  |
 | Heracleum mantegazzianum Sommier et Levier | Riesen-Bärenklau | Alle Pflanzenteile |  |
-| Hoodia goordonii (MASS.) SWEET | Hoodia | Alle Pflanzenteile |  |
+| Hippomane mancinella L. | Manchinellbaum | Alle Pflanzenteile |  |
+| Hoodia goordonii (Masson) Sweet ex Decne. | Hoodia | Alle Pflanzenteile |  |
+| Homalomena spp. |  | Oberirdische Teile |  |
+| Hura crepitans L. | Sandbüchsenbaum | Alle Pflanzenteile |  |
+| Hyacinthus orientalis L. | Garten-Hyazinthe | Alle Pflanzenteile |  |
+| Hydrastis canadensis L. | Kanadische Orangenwurzel | Wurzelstock |  |
 | Hyoscyamus spp. | Bilsenkraut-Arten | Alle Pflanzenteile |  |
 | Hypericum perforatum L. | Johanniskraut | Kraut, Blüte | Nur als Aroma in alkoholischen Getränken |
-| Ilex aquifolium L. | Stechpalme | Frucht, Blatt |  |
-| Ipomoea purga (WENDER.) HAYNE | Jalape, echte | Alle Pflanzenteile |  |
-| Ipomoea violacea L. | Prunkwinde, himmelblaue | Samen |  |
+| Iberis amara L. | Bittere Schleifenblume | Alle Pflanzenteile |  |
+| Ilex aquifolium L. | Europäische Stechpalme | Frucht, Blatt |  |
+| Illicium anisatum L. | Japanischer Sternanis | Frucht, Samen |  |
+| Ipomoea purga (Wender.) Hayne | Echte Jalape | Alle Pflanzenteile |  |
+| Ipomoea violacea L. | Himmelblaue Prunkwinde | Samen |  |
+| Jatropha curcas L. | Purgiernuss | Alle Pflanzenteile |  |
+| Juglans nigra L. | Schwarze Walnuss | Blatt, Rinde |  |
 | Juniperus sabina L. | Sadebaum | Alle Pflanzenteile |  |
-| Laburnum anagyroides MEDICUS | Goldregen, gemeiner | Alle Pflanzenteile |  |
-| Lactuca virosa L. | Giftlattich | Alle Pflanzenteile |  |
-| Ledum palustre L. | Porst | Kraut |  |
-| Leucojum vernum L. | Märzenbecher | Alle Pflanzenteile |  |
-| Ligustrum vulgare L. | Liguster | Alle Pflanzenteile |  |
+| Kalmia latifolia L. | Berglorbeer, Breitblättrige Lorbeerrose | Blatt, Nektar |  |
+| Laburnum anagyroides Medik. | Gewöhnlicher Goldregen | Alle Pflanzenteile |  |
+| Lactuca virosa Habl. | Giftlattich | Alle Pflanzenteile |  |
+| Lamprocapnos spectabilis (L.) Fukuhara | Zweifarbige Herzblume, Tränendes Herz | Alle Pflanzenteile |  |
+| Larrea tridentata (Sessé & Moc. ex DC.) Coville | Kreosotbusch | Oberirdische Teile |  |
+| Ledum palustre L. | Sumpf-Porst | Kraut |  |
+| Leucojum vernum L. | Märzbecher | Alle Pflanzenteile |  |
+| Ligustrum vulgare L. | Gewöhnlicher Liguster | Alle Pflanzenteile |  |
+| Lithospermum spp. | Steinsamen | Alle Pflanzenteile |  |
 | Lobelia spp. | Lobelie-Arten | Alle Pflanzenteile |  |
-| Lycopodium clavatum L. | Bärlapp | Kraut |  |
-| Lycopus europaeus L. und Lycopus virginicus L. | Wolfstrapp | Kraut |  |
+| Lonchocarpus spp. | Timboholz | Rinde, Samen |  |
+| Lonicera caprifolium L. | Echtes Geissblatt | Blüte, Frucht |  |
+| Lycopodium clavatum L. | Keulen-Bärlapp | Kraut |  |
+| Lycopus europaeus L. | Ufer-Wolfstrapp | Kraut |  |
+| Lycopus virginicus L. | Virginischer Wolfstrapp | Kraut |  |
+| Lycoris spp. | Spinnenlilien | Zwiebel |  |
+| Maianthemum bifolium (L.) F.W. Schmidt | Zweiblättrige Schattenblume | Alle Pflanzenteile |  |
+| Mallotus philippensis (Lam.) Müll. Arg. | Kamala | Frucht |  |
 | Mandragora officinarum L. | Alraune | Wurzel |  |
-| Mitragyna speciosa Korth. | Kratombaum | Blatt |  |
+| Menispermum canadense L. | Kanadischer Mondsame | Alle Pflanzenteile |  |
+| Mercurialis annua L. | Einjähriges Bingelkraut | Alle Pflanzenteile |  |
+| Mercurialis perennis L. | Ausdauerndes Bingelkraut, Wald-Bingelkraut | Kraut |  |
+| Mesembryanthemum spp. | Mittagsblume | Alle Pflanzenteile |  |
+| Mimosa spp. | Mimose | Rinde |  |
+| Mitragyna speciosa (Korth.) Havil. | Kratombaum | Blatt |  |
 | Mucuna pruriens (L.) DC. | Juckbohne | Alle Pflanzenteile |  |
-| Narcissus spp. | Osterglocke, Narzisse | Alle Pflanzenteile |  |
-| Nerium oleander L. | Oleander | Alle Pflanzenteile |  |
+| Myoporum laetum G. Forst. | Ngaio-Baum | Blatt, Frucht |  |
+| Narcissus spp. | Narzisse | Alle Pflanzenteile |  |
+| Nerium oleander L. | Gewöhnlicher Oleander | Alle Pflanzenteile |  |
+| Nymphaea alba L. | Weisse Seerose | Wurzel |  |
+| Nymphaea odorata Aiton | Wohlriechende Seerose | Alle Pflanzenteile |  |
+| Ochrosia spp. |  | Alle Pflanzenteile |  |
+| Ornithogalum spp. | Milchstern | Alle Pflanzenteile |  |
 | Papaver somniferum L. | Schlafmohn | Alle Pflanzenteile | Ausgenommen Samen |
-| Pausinystalia yohimbe (K.SCHUM.) PIERRE ex BEILLE | Yohimbe | Alle Pflanzenteile |  |
+| Paris quadrifolia L. | Einbeere | Alle Pflanzenteile |  |
+| Parthenocissus quinquefolia (L.) Planch. | Selbstkletternde Jungfernrebe | Frucht |  |
+| Pausinystalia johimbe (K.Schum.) Pierre ex Beille | Yohimbe | Alle Pflanzenteile |  |
 | Peganum harmala L. | Steppenraute | Alle Pflanzenteile |  |
 | Petasites spp. | Pestwurz-Arten | Alle Pflanzenteile |  |
-| Physostigma venenosum BALFOUR | Calabarbohne | Samen |  |
-| Phytolacca americana L. | Kermesbeere, amerikanische | Frucht |  |
-| Pilocarpus jaborandi HOLMES | Jaborandi | Blatt |  |
-| Piper methysticum G. FORST. | Kava-Kava | Wurzelstock |  |
-| Podophyllum peltatum L. | Maiapfel | Wurzel, Harz |  |
-| Polygonatum multiflorum (L.) ALL. | Weisswurz, vielblütiger, Salomonssiegel | Alle Pflanzenteile |  |
-| Psychotria viridis RUIZ et PAV. | Psychotria viridis | Alle Pflanzenteile |  |
-| Pteridium aquilinum (L.) KUHN | Adlerfarn, gemeiner | Alle Pflanzenteile |  |
-| Pulsatilla pratensis (L.) MILL. | Küchenschelle, nickende | Alle Pflanzenteile |  |
-| Pulsatilla vulgaris MILL. | Küchenschelle, gemeine | Alle Pflanzenteile |  |
-| Rauvolfia serpentina (L.) BENTH. ex KURZ | Schlangenwurzel | Wurzel |  |
-| Rhamnus catharticus L. | Kreuzdorn, echter | Frucht, Rinde |  |
-| Rhamnus frangula L. | Faulbaum | Frucht, Rinde |  |
-| Rhamnus purshiana DC. | Cascararinde | Rinde |  |
-| Rheum officinale BAILLON und Rheum palmatum L. | Rhabarber | Wurzel | Nur als Aroma in alkoholischen Getränken |
-| Rhus toxicodendron L. | Giftsumach | Alle Pflanzenteile |  |
+| Peumus boldus Molina | Boldo | Blatt |  |
+| Philodendron spp. | Philodendron | Oberirdische Teile |  |
+| Physostigma venenosum Balf. | Calabarbohne | Samen |  |
+| Phytolacca americana L. | Amerikanische Kermesbeere | Frucht |  |
+| Pieris japonica (Thunb.) D. Don ex G. Don | Japanische Lavendelheide | Blatt, Blüte, Holz, Nektar |  |
+| Pilocarpus jaborandi Holmes | Jaborandi | Blatt |  |
+| Pinellia ternata (Thunb.) Makino ex Breitenbach | Dreizählige Pinellie | Wurzel |  |
+| Piper methysticum G.Forst. | Kava-Kava | Wurzelstock |  |
+| Piscidia piscipula (L.) Sarg. | Piscidia | Wurzelrinde |  |
+| Podophyllum peltatum L. | Nordamerikanischer Maiapfel, Gewöhnlicher Maiapfel, Entenfuss | Wurzel, Harz |  |
+| Polygonatum multiflorum (L.) All. | Vielblütiger Weisswurz | Alle Pflanzenteile |  |
+| Psoralea spp. | Drüsenklee, Harzklee | Samen |  |
+| Psychotria viridis Ruiz et Pav. | Psychotria viridis | Alle Pflanzenteile |  |
+| Pteridium aquilinum (L.) Kuhn | Adlerfarn | Alle Pflanzenteile |  |
+| Pulsatilla pratensis (L.) Mill. | Wiesen-Küchenschelle, Wiesen‑Kuhschelle | Alle Pflanzenteile |  |
+| Pulsatilla vulgaris Mill. | Gewöhnliche Küchenschelle, Gewöhnliche Kuhschelle | Alle Pflanzenteile |  |
+| Ranunculus spp. | Hahnenfuss, Wasserhahnenfuss | Alle Pflanzenteile |  |
+| Rauvolfia serpentina (L.) Benth. ex Kurz | Schlangenwurzel | Wurzel |  |
+| Rhamnus cathartica L. | Purgier-Kreuzdorn | Frucht, Rinde |  |
+| Rheum officinale Baill. | Medizinal-Rhabarber | Wurzel | Nur als Aroma in alkoholischen Getränken |
+| Rheum palmatum L. | Zier-Rhabarber | Wurzel | Nur als Aroma in alkoholischen Getränken |
+| Rhodomyrtus spp. | Rosenmyrte | Oberirdische Teile |  |
+| Rhynchosia spp. |  | Samen |  |
 | Ricinus communis L. | Rizinus | Samen |  |
 | Rubia tinctorum L. | Krapp | Wurzel |  |
+| Sanguinaria canadensis L. | Kanadische Blutwurzel | Blatt, Wurzel |  |
+| Sansevieria spp. | Bogenhanf | Alle Pflanzenteile |  |
 | Sassafras spp. | Sassafras | Alle Pflanzenteile |  |
-| Schoenocaulon officinale (SCHLECHTEND. et CHAM.) A. GRAY | Sabadill | Samen |  |
+| Schefflera spp. | Schefflera, Strahlenaralie, Lackblatt | Blatt, Saft |  |
+| Schoenocaulon officinale (Schlechtend. et Cham.) A. Gray | Sabadill | Samen |  |
+| Scindapsus spp. | Efeutute | Alle Pflanzenteile |  |
 | Scopolia spp. | Tollkraut-Arten | Alle Pflanzenteile |  |
+| Scrophularia spp. | Braunwurz | Alle Pflanzenteile |  |
+| Securigera varia (L.) Lassen | Bunte Beilwicke | Alle Pflanzenteile |  |
 | Senecio spp. | Kreuzkraut-Arten | Alle Pflanzenteile |  |
+| Senna alexandrina Mill. | Senna | Blatt, Hülse |  |
+| Sesbania spp. | Sesbanie | Oberirdische Teile |  |
 | Sida cordifolia L. | Sandmalve | Alle Pflanzenteile |  |
-| Solanum dulcamara L. | Nachtschatten, bittersüsser | Stängel |  |
-| Solanum nigrum L. emend. MILL. | Nachtschatten, schwarzer | Alle Pflanzenteile |  |
+| Simarouba amara Aubl. | Bitterholzbaum, Quassiaholzbaum | Rinde |  |
+| Solandra spp. | Goldkelch | Oberirdische Teile |  |
+| Solanum dulcamara L. | Bittersüsser Nachtschatten | Stängel |  |
+| Solanum nigrum L. | Schwarzer Nachtschatten | Alle Pflanzenteile |  |
+| Solenostemma argel (Delile) Hayne |  | Alle Pflanzenteile |  |
 | Spartium junceum L. | Binsenginster, Pfriemenginster | Alle Pflanzenteile |  |
+| Spathiphyllum spp. | Blattfahne, Scheidenblatt | Alle Pflanzenteile |  |
+| Spigelia anthelmia L. | Wurmkraut | Alle Pflanzenteile |  |
+| Spigelia marilandica L. | Amerikanischer Nelkenwurz | Alle Pflanzenteile |  |
+| Sprekelia spp. | Jakobslilien | Zwiebel |  |
+| Stephanotis spp. | Kranzschlinge | Alle Pflanzenteile |  |
+| Sternbergia spp. | Sternbergie, Goldkrokus, Gewitterblume | Zwiebel |  |
 | Strophantus spp. | Strophantus-Arten | Alle Pflanzenteile |  |
-| Strychnos ignatii BERG. | Ignatiusbohne | Samen |  |
+| Strychnos ignatii P.J. Bergius | Ignatiusbohne | Samen |  |
 | Strychnos nux vomica L. | Brechnuss | Samen |  |
-| Tabernanthe iboga BAILL. | Iboga | Wurzel |  |
-| Tamus communis L. | Schmerwurz | Alle Pflanzenteile |  |
+| Symphoricarpos albus (L.) S.F.Blake | Weisse Schneebeere, Knallerbse | Frucht |  |
+| Tabernanthe iboga Baill. | Iboga | Wurzel |  |
+| Tanacetum cinerariifolium (Trevir.) Sch. Bip | Weisses Pyrethrum, Damatiner <br>Insektenblume | Blüte |  |
 | Tanacetum vulgare L. | Rainfarn | Blüte, Kraut |  |
-| Taxus spp. | Eibe | Alle Pflanzenteile | Ausgenommen Samenmantel |
-| Teucrium chamaedrys L. | Edelgamander | Alle Pflanzenteile |  |
-| Thevetia peruviana (PERS.) K. SCHUM. | Schellenbaum | Alle Pflanzenteile |  |
+| Taxus spp. | Eibe | Alle Pflanzenteile | Ausgenommen Samenmantel (roter Arillus der Frucht) |
+| Tephrosia spp. | Aschenwicke, Giftbaum | Blatt |  |
+| Tetraclinis articulata (Vahl.) Mast. | Sandarakbaum | Harz |  |
+| Teucrium chamaedrys L. | Edelgamander | Alle Pflanzenteile | Nur als Aroma in alkoholischen Getränken |
+| Teucrium polium L. | Polei-Gamander, Marienkraut | Kraut |  |
 | Thuja spp. | Thuja-Arten | Alle Pflanzenteile |  |
-| Urginea maritima (L.) BAKER | Meerzwiebel | Zwiebel |  |
-| Veratrum album L. | Germer, weisser | Wurzelstock |  |
-| Viburnum lantana L. | Schneeball, wolliger | Alle Pflanzenteile |  |
-| Viburnum opulus L. | Schneeball, gemeiner | Alle Pflanzenteile |  |
-| Vinca minor L. | Immergrün, kleines | Kraut |  |
+| Toxicodendron pubescens Mill. | Giftsumach | Alle Pflanzenteile |  |
+| Trichodesma incanum (Bunge) A. DC. |  | Alle Pflanzenteile |  |
+| Trollius europaeus L. | Trollblume, Kugelranunkel | Alle Pflanzenteile |  |
+| Tulipa spp. | Tulpe | Alle Pflanzenteile |  |
+| Turbina corymbosa (L.) Raf. | Schlangenpflanze | Samen, Blatt, Wurzel |  |
+| Tylophora asthmatica (L. f.) Wight & Arn. |  | Blatt |  |
+| Valeriana edulis subsp. procera (Kunth) F.G. Mey. | Mexikanischer Baldrian | Wurzel |  |
+| Veratrum album L. | Weisser Germer | Wurzelstock |  |
+| Viburnum lantana L. | Wolliger Schneeball | Alle Pflanzenteile |  |
+| Viburnum opulus L. | Gewöhnlicher Schneeball | Alle Pflanzenteile |  |
+| Viburnum prunifolium L. | Amerikanischer Schneeballbaum | Rinde |  |
+| Vinca minor L. | Kleines Immergrün | Kraut |  |
+| Vincetoxicum hirundinaria Medik. | Weisse Schwalbenwurz | Alle Pflanzenteile |  |
 | Viscum album L. | Mistel | Frucht, Kraut |  |
-| Voacanga africana STAPF. und Voacanga thuarsii Roem-Schu | Voacanga | Alle Pflanzenteile |  |
+| Voacanga africana Stapf. ex Scott-Elliot | Voacanga | Alle Pflanzenteile |  |
+| Voacanga thuarsii Roem-Schu | Voacanga | Alle Pflanzenteile |  |
+| Wikstroemia spp. | Seidelbastgewächse | Alle Pflanzenteile |  |
 | Wisteria spp. | Blauregen-Arten | Alle Pflanzenteile |  |
-| Xysmalobium undulatum (L.) R. BR. | Uzara | Wurzel |  |
+| Xysmalobium undulatum (L.) W.T.Aiton | Uzara | Wurzel |  |
+| Zigadenus spp. | Jochlilie | Zwiebel |  |
+
+## Teil B: Pflanzliche Stoffe und Zubereitungen mit diesen Stoffen, deren Verwendung in Lebensmitteln nicht zulässig ist
+
+Aloe-Emodin und alle Zubereitungen, in denen dieser Stoff enthalten ist.
+
+Danthron und alle Zubereitungen, in denen dieser Stoff enthalten ist.
+
+Emodin und alle Zubereitungen, in denen dieser Stoff enthalten ist.
+
+Zubereitungen aus Blättern von Aloe-Arten, die Hydroxyanthracen-Derivate enthalten.
 
 Anhang 2
 
@@ -1468,7 +1625,7 @@ Anhang 2
 
 # Anforderungen an Olivenöle und Oliventresteröle
 
-Für Olivenöl und Oliventresteröl gelten die Anforderungen nach Anhang I der Verordnung (EWG) Nr. 2568/91[^31]. Es gelten die Probenahme- und Analysemethoden nach den Anhängen I*a* und II–XX derselben Verordnung.
+Für Olivenöl und Oliventresteröl gelten die Anforderungen nach Anhang I der delegierten Verordnung (EU) Nr. 2022/2104[^37]. Es gelten die Probenahme- und Analysemethoden nach den Anhängen I, II und IV der Durchführungsverordnung (EU) Nr. 2022/2105[^38] oder äquivalenten, validierten Verfahren, die zu den vorgegebenen Methoden identische Resultate liefern.
 
 Anhang 3
 
@@ -1556,7 +1713,7 @@ Anhang 4
 | Boletus | [tab] |  |  |
 | *Boletus erythropus*Pers. | *Neoboletus erythropus (Pers.) C. Hahn* | [tab]Flockenstieliger Hexenröhrling | Mindestens 20 Minuten kochen. |
 | Chlorophyllum | [tab] | [tab] |  |
-| *Chlorophyllum rhacodes (Vittad.) Vellinga* | *Macrolepiota rachodes (Vittad.) Singer* *Macrolepiota rhacodes (Vittad.) Singer* | [tab]Safran-Riesenschirmling | Mindestens 20 Minuten kochen/braten. Nur den Hut zubereiten, nicht den Stiel. |
+| *Chlorophyllum**olivieri**(Barla) Vellinga* | *Chlorophyllum rhacodes (Vittad.) Vellinga* *Macrolepiota rachodes (Vittad.) Singer* *Macrolepiota rhacodes (Vittad.) Singer* | [tab]Safran-Riesenschirmling | Mindestens 20 Minuten kochen/braten. Nur den Hut zubereiten, nicht den Stiel. |
 | Kuehneromyces | [tab] | [tab] |  |
 | *Kuehneromyces mutabilis (Schaeff.) Singer & A.H. Sm.* | *Pholiota mutabilis (Schaeff.) P. Kumm.* | [tab]Gemeines Stockschwämmchen | Nur aus Zucht (Verwechslungsgefahr mit *Galerina marginata*). |
 | Lentinula | [tab] |  |  |
@@ -1603,13 +1760,13 @@ Anmerkung: Alle Angaben gelten als Höchstwerte in Massenprozent im Prüflos.
 
 Anhang 6
 
-(Art. 50, 51 Abs. 1–4, 52 Abs. 1, 53 Abs. 1 ,3 und 4, 54 Abs. 1 Bst. a und 2 Bst. a–c sowie 4)
+(Art. 50, 51 Abs. 1–4, 52 Abs. 1, 53 Abs. 1, 3 und 4, 54 Abs. 1 Bst. a und 2 Bst. a–c sowie 4)
 
 # Kakaobohnen und -kerne, Schokolade und Erzeugnisse daraus
 
 ## 1. Kakaobohnen
 
-Kakaobohnen sind fermentierte und getrocknete Samen des Kakaobaumes (*Th**e**obroma cacao L*.)
+Kakaobohnen sind fermentierte und getrocknete Samen des Kakaobaumes (*Theobroma cacao L*.)
 
 ## 2. Kakaokerne
 
@@ -1703,6 +1860,14 @@ Wird die Bezeichnung Schokolade mit dem Ausdruck «-kuvertüre» oder «‑couve
 - a. Milch und/oder aus verdampfter Milch stammende Milchtrockenmasse in einem solchen Verhältnis, dass das Enderzeugnis nicht mehr als 5 % Milchtrockenmasse enthält;
 - b. Mandeln, Haselnüsse und andere Nüsse, ganz oder in Stücken, wenn das Gewicht dieser Zusätze, einschliesslich der gemahlenen Haselnüsse, 60 % des Gesamtgewichts des Erzeugnisses nicht übersteigt.
 
+### 6.5 Schokolade mit Qualitätsmerkmal
+
+Wird die Sachbezeichnung Schokolade mit einem Qualitätsmerkmal ergänzt, so muss das Erzeugnis folgende Merkmale aufweisen:
+
+| a. Gesamtkakaotrockenmasse | mindestens 43 Massenprozent (bezogen auf den Schokoladeanteil) |
+|---|---|
+| b. davon Kakaobutter | mindestens 26 Massenprozent (bezogen auf den Schokoladeanteil) |
+
 ## 7. Erzeugnisse auf der Basis von Milchschokolade
 
 ### 7.1 Milchschokolade
@@ -1762,6 +1927,15 @@ Milchfett mindestens 10 Massenprozent
 Wird in der Bezeichnung «Milchschokolade» das Wort «Milch-» durch das Wort «Magermilch» ersetzt, so muss das Erzeugnis aus Milchschokolade folgende Merkmale aufweisen (Berechnung nach Art. 52):
 
 Milchfett höchstens 1 Massenprozent
+
+### 7.8 Milchschokolade mit Qualitätsmerkmal
+
+Wird die Sachbezeichnung «Milchschokolade» mit einem Qualitätsmerkmal ergänzt, so muss das Erzeugnis folgende Merkmale aufweisen:
+
+| a. Gesamtkakaotrockenmasse | mindestens 30 Massenprozent |
+|---|---|
+| b. Milchtrockenmasse | mindestens 18 Massenprozent aus teilweise oder vollständig getrockneter Vollmilch, teil- oder vollentrahmter Milch, Rahm, teilweise oder vollständig getrocknetem Rahm, Butter oder Milchfett |
+| c. davon Milchfett | mindestens 4,5 Massenprozent |
 
 ## 8. Haushaltsmilchschokolade
 
@@ -1861,7 +2035,7 @@ Anhang 7
 # In Schokoladen zulässige pflanzliche Fette ausser Kakaobutter
 
 - 1. Die pflanzlichen Fette sind einzeln oder als Mischungen Kakaobutteräquivalente und entsprechen folgenden Kriterien:
-- 1.1 Es sind nicht-laurinsäurehaltige pflanzliche Fette, die reich an symmetrischen, einfach ungesättigten Triglyceriden vom Typ POP, POSt und StOSt[^32] sind.
+- 1.1 Es sind nicht-laurinsäurehaltige pflanzliche Fette, die reich an symmetrischen, einfach ungesättigten Triglyceriden vom Typ POP, POSt und StOSt[^39] sind.
 - 1.2 Sie sind mit Kakaobutter in jedem Verhältnis mischbar und mit deren physikalischen Eigenschaften kompatibel (Schmelzpunkt und Kristallisierungstemperatur, Schmelzgeschwindigkeit, Notwendigkeit einer Temperierung).
 - 1.3 Sie werden nur durch die Verfahren der Raffination oder Fraktionierung gewonnen; eine enzymatische Veränderung der Triglyceridstruktur ist ausgeschlossen.
 - 2. In Übereinstimmung mit den Kriterien nach Ziffer 1 können die folgenden pflanzlichen Fette, gewonnen aus den nachstehend aufgeführten Pflanzen, verwendet werden:
@@ -2101,34 +2275,41 @@ Bei der Herstellung von Tofu dürfen zur Koagulierung folgende Mittel verwendet 
 - 6. Kulturen von gesundheitlich unbedenklichen Milchsäurebakterien
 
 [^1]: SR 817.02
-[^2]: SR 817.022.41
+[^2]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 821).
 [^3]: Fassung gemäss Ziff. I der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1247).
 [^4]: SR 817.022.16
 [^5]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2353).
-[^6]: Siehe Fussnote zu Art. 10 Abs. 2.
-[^7]: SR 817.022.16
-[^8]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2353).
-[^9]: SR 817.022.12
-[^10]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2353).
+[^6]: Delegierte Verordnung (EU) 2022/2104 der Kommission vom 29. Juli 2022 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates hinsichtlich der Vermarktungsnormen für Olivenöl und zur Aufhebung der Verordnung (EWG) Nr. 2568/91 der Kommission und der Durchführungsverordnung (EU) Nr. 29/2012 der Kommission; Fassung gemäss ABl. L 284 vom 4.11.2022, S. 1.
+[^7]: Durchführungsverordnung (EU) 2022/2105 der Kommission vom 29. Juli 2022 mit Vorschriften für die Konformitätskontrolle der Vermarktungsnormen für Olivenöl und Methoden zur Analyse der Merkmale von Olivenöl; Fassung gemäss ABl. L 284 vom 4.11.2022, S. 23
+[^8]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 821).
+[^9]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 821).
+[^10]: SR 817.022.16
 [^11]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2353).
-[^12]: SR 817.022.16
-[^13]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2353).
+[^12]: SR 817.022.12
+[^13]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2353).
 [^14]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2353).
-[^15]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2353).
-[^16]: SR 817.022.16
-[^17]: SR 817.022.2
-[^18]: SR 817.022.16
-[^19]: Fassung gemäss Ziff. I der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1247).
-[^20]: Fassung gemäss Ziff. I der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1247).
-[^21]: SR 817.022.12
-[^22]: SR 817.022.16
-[^23]: SR 817.022.16
-[^24]: [AS 2005 5909, 2006 4913, 2009 1977 2565, 2010 885]
-[^25]: [AS 2005 5941, 2006 4917, 2009 1995]
-[^26]: [AS 2005 6009, 2006 4941, 2008 993, 2009 1023, 2013 4943, 2015 1053 3403]
-[^27]: [AS 2005 6017, 2008 995]
-[^28]: [AS 2005 6033, 2006 4945, 2008 1007, 2010 4631, 2012 5427]
-[^29]: [AS 2005 6087, 2006 4965, 2010 4639, 2013 4975]
-[^30]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2353).
-[^31]: Verordnung (EWG) Nr. 2568/91 der Kommission vom 11. Juli 1991 über die Merkmale von Olivenölen und Oliventresterölen sowie die Verfahren zu ihrer Bestimmung, ABl. L 248 vom 5.9.1991, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2019/1604, ABl. L 250 vom 30.9.2019, S. 14.
-[^32]: P (Palmitinsäure); O (Oelsäure), St (Stearinsäure)
+[^15]: SR 817.022.16
+[^16]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2353).
+[^17]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2353).
+[^18]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2353).
+[^19]: SR 817.022.16
+[^20]: SR 817.022.2
+[^21]: SR 817.022.16
+[^22]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 821).
+[^23]: Fassung gemäss Ziff. I der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1247).
+[^24]: Fassung gemäss Ziff. I der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1247).
+[^25]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 821).
+[^26]: SR 817.022.12
+[^27]: SR 817.022.16
+[^28]: SR 817.022.16
+[^29]: [AS 2005 5909, 2006 4913, 2009 1977 2565, 2010 885]
+[^30]: [AS 2005 5941, 2006 4917, 2009 1995]
+[^31]: [AS 2005 6009, 2006 4941, 2008 993, 2009 1023, 2013 4943, 2015 1053 3403]
+[^32]: [AS 2005 6017, 2008 995]
+[^33]: [AS 2005 6033, 2006 4945, 2008 1007, 2010 4631, 2012 5427]
+[^34]: [AS 2005 6087, 2006 4965, 2010 4639, 2013 4975]
+[^35]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2353).
+[^36]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 821).
+[^37]: Siehe Fussnote zu Art. 12 Abs. 5
+[^38]: Siehe Fussnote zu Art. 12 Abs. 5
+[^39]: P (Palmitinsäure); O (Oelsäure), St (Stearinsäure)

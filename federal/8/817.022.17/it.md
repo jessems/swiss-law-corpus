@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/181"
 title: "Ordinanza del DFI del 16 dicembre 2016 sulle derrate alimentari di origine vegetale, i funghi e il sale commestibile (ODOV)"
 short: "ODOV"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2017-181-20200701-it-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2017-181-20240201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sulle derrate alimentari di origine vegetale, <br>i funghi 
 
 (ODOV)
 
-del 16 dicembre 2016 (Stato 1° luglio 2020) (Stato 1° luglio 2020)
+del 16 dicembre 2016 (Stato 1° febbraio 2024)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -76,11 +76,9 @@ La presente ordinanza definisce le seguenti derrate alimentari, ne stabilisce i 
 
 <sup>2</sup> Si applica anche alle derrate alimentari di cui all’articolo 1, che contengono componenti di derrate alimentari di origine animale.
 
-###### Art. 3 Piante che non possono essere utilizzate come derrate alimentari
+###### Art. 3[^2] Piante che non possono essere utilizzate per la fabbricazione di derrate alimentari
 
-<sup>1</sup> Le piante, le parti di piante o i preparati da esse ottenuti secondo l’allegato 1 non possono essere utilizzate come derrate alimentari e non possono essere aggiunte alle derrate alimentari.[^2]
-
-<sup>2</sup> L’utilizzo di aromi di piante, parti di piante o preparati di cui al capoverso 1 è disciplinato dall’ordinanza del DFI del 16 dicembre 2016[^3] sugli aromi.
+Le piante e le parti di piante nonché i preparati e le sostanze da esse ottenuti secondo l’allegato 1 non possono essere utilizzati come derrate alimentari né possono essere aggiunti alle derrate alimentari.
 
 # Capitolo 2: Semi oleosi
 
@@ -163,7 +161,7 @@ Nella presente ordinanza s’intende per:
 
 <sup>1</sup> Per produrre e ottenere olio d’oliva vergine sono autorizzati soltanto processi meccanici o altri processi fisici, in condizioni che non causano alterazioni dell’olio. Per la pulizia e la separazione sono ammessi il lavaggio, la decantazione, la centrifugazione e la filtrazione. Non si considera vergine l’olio d’oliva ottenuto mediante solvente o con coadiuvanti ad azione chimica o biochimica o con processi di riesterificazione e qualsiasi miscela con oli di altra natura.
 
-<sup>2</sup> Per l’olio d’oliva e l’olio di sansa d’oliva valgono i requisiti previsti dall’articolo 6 capoverso 3 e dall’allegato 2 della presente ordinanza.[^4]
+<sup>2</sup> Per l’olio d’oliva e l’olio di sansa d’oliva valgono i requisiti previsti dall’articolo 6 capoverso 3 e dall’allegato 2 della presente ordinanza.[^3]
 
 <sup>3</sup>
 
@@ -207,15 +205,15 @@ Possono essere consegnati ai consumatori solamente:
 | c. olio d’oliva composto da oli d’oliva raffinati e da oli d’oliva vergini: | «contenente esclusivamente oli d’oliva sottoposti a un processo di raffinazione e oli ottenuti direttamente dalle olive»; |
 | d. olio di sansa d’oliva: | «contenente esclusivamente oli derivati dalla lavorazione del prodotto ottenuto dopo l’estrazione dell’olio d’oliva e oli ottenuti direttamente dalle olive»; oppure «contenente esclusivamente oli provenienti dal trattamento della sansa d’oliva e oli ottenuti direttamente dalle olive». |
 
-<sup>2</sup> Il Paese di produzione può essere indicato con «miscela di olio d’oliva di Paesi diversi», purché si tratti di una miscela di oli d’oliva di Paesi diversi. Il Paese di provenienza delle olive deve essere sempre indicato, in deroga all’articolo 16 capoverso 1 dell’ordinanza del DFI del 16 dicembre 2016[^5] concernente le informazioni sulle derrate alimentari (OID), se il Paese non coincide con il Paese di produzione dell’olio di oliva.[^6]
+<sup>2</sup> Il Paese di produzione può essere indicato con «miscela di olio d’oliva di Paesi diversi», purché si tratti di una miscela di oli d’oliva di Paesi diversi. Il Paese di provenienza delle olive deve essere sempre indicato, in deroga all’articolo 16 capoverso 1 dell’ordinanza del DFI del 16 dicembre 2016[^4] concernente le informazioni sulle derrate alimentari (OID), se il Paese non coincide con il Paese di produzione dell’olio di oliva.[^5]
 
 <sup>3</sup> Le indicazioni di cui ai capoversi 1 lettere a e b e 2 devono figurare integralmente in un corpo di testo omogeneo nello stesso campo visivo principale, collocato sull’imballaggio o su un’etichetta ad esso apposta.
 
 <sup>4</sup> L’olio d’oliva extra vergine e l’olio di oliva vergine possono essere caratterizzati con la menzione dell’anno di raccolta. L’indicazione dell’anno di raccolta può figurare soltanto quando il 100 per cento del contenuto dell’imballaggio proviene da tale raccolta.
 
-<sup>5</sup> Le indicazioni delle caratteristiche organolettiche relative al sapore o all’odore possono figurare unicamente per gli oli d’oliva extra vergini e per gli oli d’oliva vergini. I termini di cui all’allegato XII punto 3.3 del regolamento (CEE) n. 2568/91[^7] possono essere utilizzati per la caratterizzazione unicamente se sono fondati sui risultati di una valutazione organolettica prevista all’allegato XII del regolamento (CEE) n. 2568/91.
+<sup>5</sup> Le indicazioni delle caratteristiche organolettiche relative al sapore o all’odore possono figurare unicamente per gli oli d’oliva extra vergini e per gli oli d’oliva vergini. I termini di cui all’allegato II del regolamento delegato (UE) 2022/2104[^6] possono essere utilizzati per la caratterizzazione unicamente se sono fondati sui risultati di una valutazione organolettica prevista all’allegato I del regolamento di esecuzione (UE) 2022/2105[^7] o di un procedimento convalidato equivalente che fornisce risultati identici a quelli ottenuti mediante la valutazione prescritta.[^8]
 
-<sup>6</sup> Per l’olio d’oliva, l’olio d’oliva vergine, l’olio d’oliva extra vergine e l’olio di sansa d’oliva l’indicazione dell’acidità o dell’acidità massima può figurare unicamente se accompagnata dalla menzione, in caratteri delle stesse dimensioni e nello stesso campo visivo, dell’indice dei perossidi, del tenore in cere e dell’assorbimento nell’ultravioletto, determinati a norma del regolamento (CEE) n. 2568/91.
+<sup>6</sup> Per l’olio d’oliva, l’olio d’oliva vergine, l’olio d’oliva extra vergine e l’olio di sansa d’oliva l’indicazione dell’acidità o dell’acidità massima può figurare unicamente se accompagnata dalla menzione, in caratteri delle stesse dimensioni e nello stesso campo visivo, dell’indice dei perossidi, del tenore in cere e dell’assorbimento nell’ultravioletto, determinati a norma dell’allegato I del regolamento di esecuzione (UE) 2022/2105 o di un procedimento convalidato equivalente che fornisce risultati identici a quelli ottenuti mediante i metodi prescritti.[^9]
 
 <sup>7</sup> Nelle miscele di cui all’articolo 11 capoverso 2 il tenore di olio d’oliva può essere indicato nell’etichetta attraverso immagini o simboli grafici unicamente se esso è superiore al 50 per cento.
 
@@ -262,7 +260,7 @@ Il tenore di grasso deve essere:
 
 ###### Art. 16 Ulteriore caratterizzazione
 
-<sup>1</sup> Oltre alle indicazioni secondo l’articolo 3 OID[^8] deve figurare il tenore di grasso in per cento.[^9]
+<sup>1</sup> Oltre alle indicazioni secondo l’articolo 3 OID[^10] deve figurare il tenore di grasso in per cento.[^11]
 
 <sup>2</sup> L’aggiunta di un determinato grasso o olio come l’olio di girasole può essere menzionata soltanto se questo non è idrogenato né interesterificato.
 
@@ -325,7 +323,7 @@ Si distinguono i seguenti tipi di frutta:
 
 <sup>2</sup> La purea di frutta è la parte commestibile del frutto intero, se necessario sbucciato o privato dei semi, ridotto in purea mediante passaverdura o con un procedimento simile.
 
-<sup>3</sup> La purea di frutta concentrata è il prodotto ottenuto dalla purea di frutta e mediante l’eliminazione fisica di una determinata percentuale dell’acqua naturale. Alla purea di frutta concentrata possono essere restituiti aromi. Gli aromi da restituire ai succhi devono essere ottenuti esclusivamente da frutti della stessa specie mediante processi fisici adeguati secondo l’allegato 3 dell’ordinanza del DFI del 16 dicembre 2016[^10] sulle bevande.
+<sup>3</sup> La purea di frutta concentrata è il prodotto ottenuto dalla purea di frutta e mediante l’eliminazione fisica di una determinata percentuale dell’acqua naturale. Alla purea di frutta concentrata possono essere restituiti aromi. Gli aromi da restituire ai succhi devono essere ottenuti esclusivamente da frutti della stessa specie mediante processi fisici adeguati secondo l’allegato 3 dell’ordinanza del DFI del 16 dicembre 2016[^12] sulle bevande.
 
 <sup>4</sup> Per estratti acquosi di un frutto s’intende l’intera parte del frutto solubile in acqua, eccettuate le perdite tecnicamente inevitabili.
 
@@ -402,7 +400,7 @@ Sugli imballaggi e sulle etichette di microalghe deve esserne indicata la specie
 
 <sup>2</sup> I funghi commestibili trasformati sono alimenti ottenuti da funghi commestibili freschi o resi conservabili, che sono stati elaborati in forma di granulati, polveri, paste, masse per guarnire, estratti o concentrati e che sono consegnati ai consumatori come tali o come derrate alimentari pronte per la cottura.
 
-###### Art. 31[^11] Requisiti
+###### Art. 31[^13] Requisiti
 
 I funghi commestibili che possono essere immessi sul mercato solo se soddisfano determinati requisiti e i relativi requisiti sono riportati nell’allegato 4.
 
@@ -460,7 +458,7 @@ I seguenti requisiti valgono per le conserve di funghi commestibili, pronte per 
 
 <sup>6</sup> Per concentrati di funghi s’intendono estratti di funghi commestibili concentrati fino a consistenza viscosa, con eventuale aggiunta di sale commestibile come conservante.
 
-<sup>7</sup> Il «succo di tartufi» è un estratto liquido che viene ottenuto alla prima sterilizzazione dei tartufi interi oppure di parti di tartufi delle specie *Tuber*.[^12]
+<sup>7</sup> Il «succo di tartufi» è un estratto liquido che viene ottenuto alla prima sterilizzazione dei tartufi interi oppure di parti di tartufi delle specie *Tuber*.[^14]
 
 <sup>8</sup> È permessa un’aggiunta di sale commestibile non superiore al 5 per cento in massa, di spezie o di acquavite.
 
@@ -489,20 +487,20 @@ Per il commercio professionale con funghi commestibili valgono le tolleranze di 
 
 <sup>1</sup>
 
-Oltre alle indicazioni di cui all’articolo 3 OID[^13] devono figurare:
+Oltre alle indicazioni di cui all’articolo 3 OID[^15] devono figurare:
 
 - a. per i prodotti preparati con funghi commestibili secchi, l’indicazione «preparato con funghi secchi»;
 - b. per i funghi commestibili freschi coltivati, la denominazione «fungo coltivato» o «fungo commestibile coltivato»;
-- c.[^14] per i funghi commestibili freschi di cui allʼallegato 4, i requisiti specifici in riferimento alla preparazione.
+- c.[^16] per i funghi commestibili freschi di cui allʼallegato 4, i requisiti specifici in riferimento alla preparazione.
 
 <sup>2</sup>
 
 Le derrate alimentari tartufate devono essere caratterizzate come segue:
 
 - a. «trifolato», «tartufato» oppure «con tartufi», se la quota di tartufi è di almeno il 3 per cento in massa, riferita al prodotto finito;
-- b.[^15] «trifolato al X %», «tartufato al X %» oppure «con X % di tartufi», se la quota di tartufi è inferiore al 3 per cento in massa, riferita al prodotto finito.
+- b.[^17] «trifolato al X %», «tartufato al X %» oppure «con X % di tartufi», se la quota di tartufi è inferiore al 3 per cento in massa, riferita al prodotto finito.
 
-<sup>3</sup> ...[^16]
+<sup>3</sup> …[^18]
 
 ## Sezione 3: Confettura, gelatina, marmellata, crema di marroni, prodotto da spalmare sul pane e confettura di latte
 
@@ -625,7 +623,7 @@ La frutta, inclusi i pomodori, le parti commestibili dei gambi di rabarbaro, le 
 
 <sup>1</sup>
 
-Per i prodotti di cui agli articoli 39, 41 e 43, oltre alle indicazioni secondo l’articolo 3 OID[^17] devono figurare:
+Per i prodotti di cui agli articoli 39, 41 e 43, oltre alle indicazioni secondo l’articolo 3 OID[^19] devono figurare:
 
 - a. l’indicazione «fabbricato con … g di frutti per 100 g di prodotto finito» nello stesso campo visivo della denominazione specifica, dopo deduzione del peso dell’acqua usata per la preparazione degli estratti acquosi;
 - b. l’indicazione «tenore totale di zucchero: … g per 100 g» nello stesso campo visivo della denominazione specifica, se questo dato non è già presente in una caratterizzazione del valore nutritivo; il numero indicato rappresenta il valore rifrattometrico del prodotto finito, misurato a 20 °C; nella determinazione rifrattometrica è ammessa una differenza di ±3 per cento in massa.
@@ -644,7 +642,7 @@ Le fave di cacao, i semi di cacao e i prodotti da essi ottenuti, il cioccolato, 
 
 ###### Art. 51 Requisiti
 
-<sup>1</sup> I prodotti di cui all’articolo 50 devono soddisfare i requisiti di cui all’allegato 6. Oltre alle sorte di zuccheri di cui all’allegato 9, sono ammessi anche i monosaccaridi e i disaccaridi secondo l’ordinanza del DFI del 16 dicembre 2016[^18] sui nuovi tipi di derrate alimentari.
+<sup>1</sup> I prodotti di cui all’articolo 50 devono soddisfare i requisiti di cui all’allegato 6. Oltre alle sorte di zuccheri di cui all’allegato 9, sono ammessi anche i monosaccaridi e i disaccaridi secondo l’ordinanza del DFI del 16 dicembre 2016[^20] sui nuovi tipi di derrate alimentari.
 
 <sup>2</sup> Ai cioccolati di cui all’allegato 6 numeri 6–9, 11 e 12 possono essere aggiunti, oltre al burro di cacao, i grassi vegetali di cui all’allegato 7. L’aggiunta può raggiungere al massimo il 5 per cento in massa, da cui vanno dedotti gli altri ingredienti di cui al capoverso 3. Il tenore minimo prescritto di burro di cacao e di sostanza secca totale di cacao non deve tuttavia essere ridotto.
 
@@ -691,7 +689,7 @@ Un’indicazione nella denominazione specifica sugli ingredienti di cui all’ar
 
 <sup>1</sup>
 
-Oltre alle indicazioni secondo l’articolo 3 OID[^19] devono figurare:
+Oltre alle indicazioni secondo l’articolo 3 OID[^21] devono figurare:
 
 - a. per i prodotti di cui all’allegato 6 numeri 5.3, 5.4, 6–8, 11 e 12: il tenore minimo di sostanza secca di cacao in per cento di massa mediante l’indicazione «Cacao: … % almeno»;
 - b. per il cacao in polvere povero di grasso o magro, zuccherato povero di grasso o zuccherato magro: il tenore di burro di cacao.
@@ -819,7 +817,7 @@ La farina normale deve presentare i seguenti tenori, riferiti alla sostanza secc
 - b. farina semibianca 0,64–0,90 per cento in massa;
 - c. farina bigia 0,91–1,69 per cento in massa;
 
-<sup>3</sup> Per migliorare l’idoneità alla cottura al forno, alla farina normale possono essere incorporati, fino a complessivamente il 5 per cento in massa, farro, segale, farine di rigonfiamento, glutine o glutine di frumento, germi di frumento, farina di malto enzimaticamente attivo come pure acerola in polvere o altre derrate alimentari adeguate che abbiano un elevato tenore naturale di acido ascorbico.
+<sup>3</sup> Per migliorare l*’*idoneità alla cottura al forno, alla farina normale possono essere aggiunti, fino a complessivamente il 5 per cento in massa, farro, segale, farine di rigonfiamento, glutine o glutine di frumento, germi di frumento, farina di malto enzimaticamente attivo come pure acerola in polvere o altre derrate alimentari adeguate che abbiano un elevato tenore naturale di acido ascorbico.[^22]
 
 <sup>4</sup> L’acerola in polvere può contenere ingredienti che fungono da supporto quali amido o maltodestrina fino al 70 per cento in massa.
 
@@ -909,7 +907,7 @@ Il pane con farina speciale deve essere designato in modo corrispondente, ad ese
 - a.
   se il pane con farina speciale è denominato secondo un genere di cereale, la quota dello stesso sulla quantità totale di cereali dev’essere:
   - 1. superiore al 50 per cento in massa nel caso di farina di frumento, di farro e di segale,
-  - 2. superiore al 25 per cento in massa nel caso di mais, riso, orzo, avena, sorgo, miglio e triticale;
+  - 2.[^23] superiore al 25 per cento in massa nel caso di mais, riso, orzo, avena, sorgo, miglio, grano saraceno e triticale;
 - b. se il pane con farina speciale viene designato come «pane al latte», per la sua fabbricazione dev’essere stato impiegato almeno tanto latte quanta acqua o la corrispondente quantità di polvere di latte intero;
 - c. se il pane con farina speciale viene designato come «pane al latte magro», per la sua fabbricazione dev’essere stato impiegato almeno tanto latte magro quanta acqua o la corrispondente quantità di polvere di latte magro;
 - d. nella denominazione specifica si può accennare a un contenuto di burro (p. es. «treccia al burro»), se il prodotto presenta un contenuto di grasso di burro nella sostanza secca di almeno 70 g/kg. L’aggiunta di grassi commestibili, oli commestibili, margarina e minarina è in questo caso vietata.
@@ -1049,7 +1047,7 @@ Il sale commestibile e il sale commestibile con speciali aggiunte devono soddisf
 
 ###### Art. 94 Erbe aromatiche e spezie
 
-<sup>1</sup> Le erbe aromatiche sono piante o parti (come fiori, foglie o germogli) di piante fresche o essiccate dall’aroma intenso, che si aggiungono alle derrate alimentari per influenzarne il sapore.[^20]
+<sup>1</sup> Le erbe aromatiche sono piante o parti (come fiori, foglie o germogli) di piante fresche o essiccate dall’aroma intenso, che si aggiungono alle derrate alimentari per influenzarne il sapore.[^24]
 
 <sup>2</sup> Le spezie sono parti di piante (come radici, rizomi, bulbi, cortecce, foglie, erbe, fiori, frutti, semi o loro parti), essiccate, di odore o di sapore pronunciato, che si aggiungono alle derrate alimentari per influenzarne il sapore.
 
@@ -1101,7 +1099,7 @@ Per il condimento sono vietate indicazioni e illustrazioni facenti riferimento a
 
 <sup>1</sup> Il condimento in polvere è un prodotto solido e miscelabile a base di sale commestibile.
 
-<sup>2</sup> Al condimento in polvere si possono aggiungere altri ingredienti quali lievito, verdura, funghi o spezie nonché, per migliorarne la scorrevolezza, ingredienti come amido o grasso.[^21]
+<sup>2</sup> Al condimento in polvere si possono aggiungere altri ingredienti quali lievito, verdura, funghi o spezie nonché, per migliorarne la scorrevolezza, ingredienti come amido o grasso.[^25]
 
 ###### Art. 103 Mescolanza di condimenti
 
@@ -1122,7 +1120,7 @@ Sono specie di aceto di fermentazione:
 - c. l’aceto di alcool o aceto da puro alcool: aceto di fermentazione ottenuto da alcool derivato da sostanze vegetali;
 - d. l’aceto di latticello: aceto di fermentazione ottenuto da latticello;
 - e. l’aceto di siero di latte: aceto di fermentazione ottenuto da siero di latte e da ultrafiltrato (permeato);
-- f. altre specie di aceto di fermentazione come aceto di malto, di birra o di miele: aceti di fermentazione ottenuti per fermentazione alcolica e acetica di derrate alimentari contenenti carboidrati.
+- f.[^26] altre specie di aceto di fermentazione come aceto di vino di riso, di malto, di birra o di miele: aceti di fermentazione ottenuti per fermentazione alcolica e acetica di derrate alimentari contenenti carboidrati.
 
 <sup>3</sup>
 
@@ -1153,7 +1151,7 @@ L’aceto di fermentazione deve soddisfare i requisiti seguenti:
 
 Le diverse specie di aceto, le loro materie prime e i loro ingredienti devono inoltre soddisfare i requisiti seguenti:
 
-- a. il vino e il sidro destinati alla fabbricazione di aceto devono soddisfare i requisiti del titolo sesto capitoli 3 e 7 dell’ordinanza del DFI del 16 dicembre 2016[^22] sulle bevande, fatta eccezione per l’acetosità e la torbidezza.
+- a. il vino e il sidro destinati alla fabbricazione di aceto devono soddisfare i requisiti del titolo sesto capitoli 3 e 7 dell’ordinanza del DFI del 16 dicembre 2016[^27] sulle bevande, fatta eccezione per l’acetosità e la torbidezza.
 - b. l’aceto di vino deve contenere almeno 14 per cento in massa di estratto senza zucchero, riferito all’acidità totale (calcolata come acido acetico). Il tenore di ceneri, calcolato nello stesso modo, dev’essere di almeno 1,4 per cento in massa;
 - c. l’aceto vinoso deve avere un’acidità totale, calcolata come acido acetico, da 30 a 45 g/l e un tenore alcolico da 3 a 6 per cento in volume;
 - d. l’aceto di latticello o di siero di latte devono contenere, come acido, principalmente acido acetico e acido lattico. La quantità di acido acetico deve essere predominante. Il tenore residuo di lattosio non dev’essere superiore a 5 g/l;
@@ -1184,7 +1182,7 @@ Per l’«aceto balsamico» valgono i seguenti requisiti:
 
 <sup>2</sup>
 
-Oltre alle indicazioni di cui all’articolo 3 OID[^23] devono figurare:
+Oltre alle indicazioni di cui all’articolo 3 OID[^28] devono figurare:
 
 - a. il tenore di acido, calcolato come acido acetico, in per cento in massa o in grammi per litro;
 - b. per l’aceto vinoso, il tenore alcolico in per cento in volume.
@@ -1290,7 +1288,7 @@ Gli altri prodotti a base di proteine vegetali sono prodotti ottenuti da protein
 
 ###### Art. 122 Denominazione specifica degli altri prodotti a base di proteine vegetali
 
-La denominazione specifica si basa sull’articolo 6 OID[^24].
+La denominazione specifica si basa sull’articolo 6 OID[^29].
 
 # Capitolo 11: Adeguamento degli allegati
 
@@ -1306,16 +1304,20 @@ La denominazione specifica si basa sull’articolo 6 OID[^24].
 
 Sono abrogate:
 
-- 1. l’ordinanza del DFI del 23 novembre 2005[^25] sulle sorte di zuccheri, le derrate alimentari dolci e i prodotti di cacao;
-- 2. l’ordinanza del DFI del 23 novembre 2005[^26] sulle minestre, le spezie e l’aceto;
-- 3. l’ordinanza del DFI del 23 novembre 2005[^27] concernente l’olio e il grasso commestibili nonché i prodotti da essi ottenuti;
-- 4. l’ordinanza del DFI del 23 novembre 2005[^28] concernente i funghi commestibili e il lievito;
-- 5. l’ordinanza del DFI del 23 novembre 2005[^29] sulla frutta, la verdura, le confetture e i prodotti simili alle confetture;
-- 6. l’ordinanza del DFI del 23 novembre 2005[^30] concernente i cereali, le leguminose, le proteine vegetali e i loro derivati.
+- 1. l’ordinanza del DFI del 23 novembre 2005[^30] sulle sorte di zuccheri, le derrate alimentari dolci e i prodotti di cacao;
+- 2. l’ordinanza del DFI del 23 novembre 2005[^31] sulle minestre, le spezie e l’aceto;
+- 3. l’ordinanza del DFI del 23 novembre 2005[^32] concernente l’olio e il grasso commestibili nonché i prodotti da essi ottenuti;
+- 4. l’ordinanza del DFI del 23 novembre 2005[^33] concernente i funghi commestibili e il lievito;
+- 5. l’ordinanza del DFI del 23 novembre 2005[^34] sulla frutta, la verdura, le confetture e i prodotti simili alle confetture;
+- 6. l’ordinanza del DFI del 23 novembre 2005[^35] concernente i cereali, le leguminose, le proteine vegetali e i loro derivati.
 
-###### Art. 124a[^31] Disposizione transitoria della modifica del 27 maggio 2020
+###### Art. 124a[^36] Disposizione transitoria della modifica del 27 maggio 2020
 
 Le derrate alimentari non conformi alla modifica del 27 maggio 2020 possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 30 giugno 2021 e consegnate ai consumatori fino a esaurimento delle scorte.
+
+###### Art. 124b[^37] Disposizione transitoria della modifica dell’8 dicembre 2023
+
+Le derrate alimentari non conformi alla modifica dell’8 dicembre 2023 possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 31 gennaio 2025 e consegnate ai consumatori fino a esaurimento delle scorte.
 
 ###### Art. 125 Entrata in vigore
 
@@ -1325,150 +1327,305 @@ Allegato 1
 
 (art. 3)
 
-# Elenco delle piante, delle parti di piante e dei prodotti preparati a base di essi che non sono ammessi nelle derrate alimentari
+# Piante e parti di piante nonché preparati e sostanze da esse ottenuti il cui utilizzo non è ammesso nelle derrate alimentari
 
-| Denominazione scientifica, botanica | Denominazione italiana | Parti di piante | Osservazioni: |
+## Parte A: Piante, parti di piante e preparati da esse ottenuti il cui utilizzo non è ammesso nelle derrate alimentari
+
+| Denominazione scientifica, botanica | Denominazione italiana | Parti di piante | Osservazioni |
 |---|---|---|---|
+| Abrus precatorius L. | Abro, Paternostri di san Domenico, Fagiolo indiano | Foglia, Semi |  |
 | Aconitum napellus L. | Aconito napello | Tutte le parti |  |
 | Acorus calamus L. | Calamo aromatico | Rizoma | Varietà tetraploide |
-| Adonis vernalis L. | Adonite gialla | Erba |  |
-| Alkanna tuberculata (FORSSK.) MEIKLE | Alcanetta | Radice |  |
-| Aloe barbadensis MILL. | Aloe vera, Aloe comune, Aloés de Barbados | Succo di foglia (Essudato) | Escluso gel del parenchima fogliare |
-| Aloe ferox MILL. | Aloe ferox | Succo di foglia (Essudato) | Escluso gel del parenchima fogliare |
+| Actaea spicata L. | Actea | Tutte le parti |  |
+| Adenium spp |  | Tutte le parti |  |
+| Adonis vernalis L. | Adonide gialla | Erba |  |
+| Aethusa cynapium L. | Cicuta aglina | Tutte le parti |  |
+| Agapanthus spp. | Agapanthus, Agapanto | Rizoma, Bulbo |  |
+| Agrostemma githago L. | Gittaione comune | Tutte le parti |  |
+| Aleurites spp. |  | Tutte le parti |  |
+| Alkanna tinctoria (L.) Tausch | Alcanna | Radice |  |
+| Amaryllis spp. | Amaryllis | Tutte le parti |  |
+| Anacyclus pyrethrum (L.) Lag. | Pilatro, Piretro, Salivaria | Radice |  |
+| Anadenanthera spp. |  | Semi |  |
+| Anagallis arvensis L. | Centonchio dei campi, Bellichina, Mordigallina | Erba |  |
+| Anamirta cocculus (L.) Wight & Arn. | Coccola di Levante | Frutto |  |
+| Anchusa spp. | Buglossa | Erba |  |
+| Andromeda spp. | Andromeda | Foglia, Fiore |  |
 | Anemone spp. | Anemone | Tutte le parti |  |
+| Angostura trifoliata (Willd.) T.S.Elias | Angostura | Tutte le parti |  |
+| Antiaris toxicaria Lesch. | Upas | Tutte le parti |  |
 | Aquilegia vulgaris L. | Aquilegia comune | Tutte le parti |  |
-| Arctostaphylos uva-ursi (L.) SPRENGEL | Uva ursina | Foglia |  |
+| Arctostaphylos uva-ursi (L.) Spreng. | Uva ursina | Foglia |  |
 | Areca catechu L. | Palma di Betel | Frutto |  |
-| Argyreia nervosa (BURM. f.) BOJ. | Argyreia nervosa | Semi |  |
+| Argyreia nervosa (Burm. f.) Bojer | Argyreia nervosa | Semi |  |
+| Arisaema spp. |  | Rizoma |  |
 | Aristolochia spp. | Aristolochia | Tutte le parti |  |
+| Arnica chamissonis Less. |  | Fiore |  |
 | Arnica montana L. | Arnica | Fiore |  |
-| Artemisia cina O.C. BERG | Semenzina | Fiore, Semi |  |
+| Artemisia cina Berg ex Poljakov | Semenzina | Fiore, Frutto |  |
+| Artemisia maritima L. | Artemisia marittima, Assenzio marittimo | Tutte le parti |  |
 | Arum spp. | Aro | Tutte le parti |  |
+| Asarum canadense L. | Asaro | Rizoma |  |
 | Asarum europaeum L. | Baccaro comune | Tutte le parti |  |
-| Aspidosperma quebrachoblanco SCHLECHT. | Quebracho comune | Corteccia, Legno |  |
+| Aspidosperma quebracho-blanco Schltdl. | Quebracho comune | Corteccia, Legno |  |
+| Atractylis gummifera (L.) Less. | Masticogna laticifera | Tutte le parti |  |
 | Atropa belladonna L. | Belladonna | Tutte le parti |  |
-| Azadirachta indica A.Juss. | Neem | Foglie, semi |  |
-| Banisteriopsis caapi (SPRUCE ex GRISEB.) MORTON | Banisteriopsis caapi | Corteccia, Legno |  |
+| Aucuba japonica Thunb. | Aucuba giapponese | Frutto |  |
+| Azadirachta indica A.Juss. | Neem | Foglia, Semi |  |
+| Baccharis coridifolia DC. |  | Tutte le parti |  |
+| Banisteriopsis caapi (Spruce ex Griseb.) Morton | Banisteriopsis caapi | Corteccia, Legno |  |
+| Baptisia spp. | Baptisia | Radice |  |
+| Berberis vulgaris L. | Crespino comune | Corteccia |  |
+| Berberis vulgaris L. | Crespino comune | Radice, Corteccia della radice |  |
+| Brachyglottis spp. |  | Tutte le parti |  |
 | Brugmansia spp. | Brugmansia | Tutte le parti |  |
+| Brunfelsia spp. | Brunfelsia | Frutto, Radice |  |
 | Bryonia spp. | Brionia | Tutte le parti |  |
 | Buxus sempervirens L. | Bosso comune, Bossolo | Tutte le parti |  |
-| Cassia senna L. | Senna | Foglia, Frutto |  |
-| Catharanthus roseus (L.) G. DON | Pervinche del Madagascar | Tutte le parti |  |
-| Caulophyllum thalictroides (L.) MICHX. | Caulofillo | Tutte le parti |  |
-| Cephaelis ipecacuanha (BROT.) A. RICH. | Ipecacuana | Radice |  |
+| Caladium bicolor (Ait.) Vent. | Caladio, Orecchio di elefante, Ali dʼangelo | Tutte le parti |  |
+| Calea ternifolia Kunth | Erba dei sogni | Parti aeree |  |
+| Calla palustris L. | Calla palustre | Tutte le parti |  |
+| Caltha palustris L. | Calta palustre, Farfarugine | Tutte le parti |  |
+| Caragana arborescens Lam. |  | Tutte le parti |  |
+| Carapichea ipecacuanha (Brot.) L.Andersson | Ipecacuana | Tutte le parti |  |
+| Caryota spp. | Cariota | Succo |  |
+| Cascabela thevetia (L.) Lippold | Oleandro giallo del Perù | Tutte le parti |  |
+| Catharanthus roseus (L.) G. Don | Pervinca del Madagascar | Tutte le parti |  |
+| Caulophyllum thalictroides (L.) Michx. | Caulofillo | Tutte le parti |  |
+| Cestrum spp. | Cestro | Foglia, Frutto |  |
+| Chamaedaphne calyculata (L.) Moench | Cassandra | Tutte le parti |  |
+| Chamaelirium luteum (L.) A. Gray | Elonia | Radice |  |
 | Chelidonium majus L. | Celidonia, Erba da porri | Erba |  |
-| Chenopodium ambrosioides L. var. Anthelminticum A. GRAY | Chenopodio | Tutte le parti |  |
-| Chondodendron tomentosum RUIZ et PAV. | Chondodendron tomentosum | Tutte le parti |  |
+| Chondrodendron tomentosum Ruiz & Pav. | Chondodendron tomentosum | Tutte le parti |  |
 | Cicuta virosa L. | Cicuta acquatica | Tutte le parti |  |
-| Cimicifuga racemosa (L.) NUTT. | Cimicifuga racemosa | Rizoma |  |
-| Citrullus colocynthis (L.) SCHRAD. | Coloquintide | Tutte le parti |  |
+| Cimicifuga racemosa (L.) Nutt. | Cimicifuga racemosa | Rizoma |  |
+| Citrullus colocynthis (L.) Schrad. | Coloquintide | Tutte le parti |  |
+| Clivia miniata (Lindl.) Bosse | Clivia | Tutte le parti |  |
+| Clusia rosea Jacq. | Clusia rosea | Succo, Frutto |  |
 | Colchicum autumnale L. | Colchico d’autunno | Tutte le parti |  |
 | Colutea arborescens L. | Vesicaria | Tutte le parti |  |
 | Conium spp. | Cicuta | Tutte le parti |  |
 | Convallaria majalis L. | Mughetto | Tutte le parti |  |
-| Convolvulus scammonia L. | Convolvulus scammonia | Tutte le parti |  |
+| Convolvulus arvensis L. | Vilucchio comune | Erba, Radice |  |
+| Convolvulus pseudoscammonia C. Koch | Convolvulus scammonia | Tutte le parti |  |
+| Coriaria myrtifolia L. | Coriaria con foglie di mirto, Sommacco provenzale | Frutto, Germoglio Radice |  |
+| Coriaria ruscifolia subsp. microphylla (Poir.) J.E.Skog |  | Tutte le parti |  |
+| Corydalis spp. | Colombina | Tutte le parti |  |
+| Cotoneaster Medik. spp. | Cotognastro | Tutte le parti |  |
+| Crinum spp. | Crinum | Bulbo |  |
+| Crotalaria spp. | Crotalaria | Tutte le parti |  |
 | Croton spp. | Crotone | Tutte le parti |  |
+| Cryptostegia spp. |  | Tutte le parti |  |
+| Cycas spp. | Cycas | Semi, Foglia, Stelo |  |
 | Cyclamen spp. | Ciclamino | Bulbo-Tubero |  |
 | Cynoglossum officinale L. | Lingua di cane vellutina | Erba |  |
-| Cytisus scoparius (L.) LINK | Citiso scopario | Tutte le parti |  |
+| Cypripedium calceolus L. | Pianelle della Madonna | Radice |  |
+| Cytisus scoparius (L.) Link | Citiso scopario | Tutte le parti |  |
+| Dalechampia scandens L. |  | Tutte le parti |  |
 | Daphne spp. | Dafne | Tutte le parti |  |
 | Datura spp. | Stramonio | Tutte le parti |  |
 | Delphinium elatum L. | Speronella elevata | Tutte le parti |  |
 | Delphinium staphisagria L. | Stafisagria | Tutte le parti |  |
+| Derris spp. | Derris | Radice |  |
+| Dictamnus albus L. | Dittamo, Frassinella | Parti aeree, Radice |  |
+| Dieffenbachia spp. | Dieffenbachia | Tutte le parti |  |
 | Digitalis spp. | Digitale | Tutte le parti |  |
-| Dryopteris filix-mas (L.) SCHOTT | Felce maschio | Tutte le parti |  |
-| Ecballium elaterium (L.) A. RICH | Cocomero asinino | Tutte le parti |  |
-| Echinopsis peruviana (BRITTON et ROSE) H.FRIEDRICH et G.D.ROWLEY | Echinopsis peruviana | Tutte le parti |  |
+| Dioscorea communis (L.) Caddick & Wilkin | Tamaro | Tutte le parti |  |
+| Dirca palustris L. | Cuoio orientale | Tutte le parti |  |
+| Drimia maritima (L.) Stearn | Cifaglia, Cipolla marina, Scilla | Bulbo |  |
+| Dryopteris filix-mas (L.) Schott | Felce maschio | Tutte le parti |  |
+| Duboisia spp. |  | Foglia |  |
+| Dysphania ambrosioides (L.) Mosyakin & Clemants | Farinello aromatico, Tè del Messico | Semi |  |
+| Dysphania chilensis (Schrad.) Mosyakin & Clemants | Chenopodio | Tutte le parti |  |
+| Ecballium elaterium (L.) A. Rich. | Cocomero asinino | Tutte le parti |  |
+| Echinopsis peruviana (Britton & Rose) Friedrich & G.D.Rowley | Echinopsis peruviana | Tutte le parti |  |
+| Echium spp. | Viperina | Tutte le parti |  |
 | Ephedra spp. | Uva marina, Efedra | Tutte le parti |  |
-| Erysimum cheiri (L.) CRANTZ | Violacciocca gialla | Tutte le parti |  |
+| Eranthis hyemalis (L.) Salisb. | Piè di gallo | Tutte le parti |  |
+| Erysimum cheiri (L.) Crantz | Violacciocca gialla | Tutte le parti |  |
+| Erythrina spp. | Eritrina | Tutte le parti |  |
+| Euonymus atropurpureus Jacq. | Evonimo | Tutte le parti |  |
+| Euonymus europaeus L. | Berretto da prete, Corallini | Corteccia, Radice |  |
 | Euphorbia spp. | Euforbia | Tutte le parti |  |
+| Excoecaria agallocha L. | Geor | Tutte le parti |  |
+| Ficaria verna Huds. | Ranuncolo favagello | Tutte le parti |  |
+| Frangula alnus Mill. | Alno nero, Frangula | Frutto, Corteccia |  |
+| Frangula purshiana Cooper | Cascara sagrada | Corteccia |  |
+| Fritillaria imperialis L. | Corona imperiale | Bulbo |  |
 | Galanthus spp. | Bucaneve | Tutte le parti |  |
 | Galega officinalis L | Galega | Tutte le parti |  |
-| Gelsemium sempervirens (L.) JAUME ST.-HIL. | Gelsemio | Rizoma |  |
+| Garcinia hanburyi Hook. f. |  | Resina |  |
+| Geissospermum spp. |  | Corteccia |  |
+| Gelsemium sempervirens (L.) J.St.-Hil. | Gelsemio | Rizoma |  |
 | Genista tinctoria L. | Ginestra minore | Fiore |  |
-| Gloriosa superba L. e Gloriosa rothschildiana O’BRIEN. e Gloriosa simplex L. | Giglio glorioso, Giglio fiammeggiante, Giglio rampicante | Tutte le parti |  |
+| Globularia alypum L. | Vedovelle cespugliose | Foglia |  |
+| Gloriosa superba L. | Giglio glorioso, Giglio fiammeggiante, Giglio rampicante | Tutte le parti |  |
 | Gratiola officinalis L. | Graziella | Tutte le parti |  |
 | Griffonia simplicifolia Baill. | Griffonia simplicifolia | Semi |  |
-| Gymnema silvestre (WILLD.) R. BR. | Gymnema | Foglia |  |
+| Gymnema silvestre (Retz.) R.Br. ex Sm. | Gymnema | Foglia |  |
+| Hagenia abyssinica (Bruce) J.F.Gmel. | Cusso | Fiore |  |
+| Hedera helix L. | Edera | Foglia |  |
+| Heimia spp. |  | Tutte le parti |  |
+| Heliotropium arborescens L. | Eliotropio | Tutte le parti |  |
 | Helleborus spp. | Elleboro | Tutte le parti |  |
+| Hepatica nobilis Mill. | Erba trinità | Erba |  |
 | Heracleum mantegazzianum Sommier et Levier | Panace di Mantegazzi | Tutte le parti |  |
-| Hoodia goordonii (MASS.) SWEET | Hoodia | Tutte le parti |  |
+| Hippomane mancinella L. | Mancinella | Tutte le parti |  |
+| Hoodia goordonii (Masson) Sweet ex Decne. | Hoodia | Tutte le parti |  |
+| Homalomena spp. |  | Parti aeree |  |
+| Hura crepitans L. | Hura crepitans | Tutte le parti |  |
+| Hyacinthus orientalis L. | Giacinto | Tutte le parti |  |
+| Hydrastis canadensis L. | Idraste | Rizoma |  |
 | Hyoscyamus spp. | Giusquiamo | Tutte le parti |  |
 | Hypericum perforatum L. | Erba di San Giovanni comune | Erba, Fiore | Solo come aroma in bevande alcoliche |
+| Iberis amara L. | Iberide bianca | Tutte le parti |  |
 | Ilex aquifolium L. | Agrifoglio | Frutto, Foglia |  |
-| Ipomoea purga (WENDER.) HAYNE | Gialappa | Tutte le parti |  |
+| Illicium anisatum L. | Anice stellato giapponese | Frutto, Semi |  |
+| Ipomoea purga (Wender.) Hayne | Gialappa | Tutte le parti |  |
 | Ipomoea violacea L. | Ipomea violacea | Semi |  |
+| Jatropha curcas L. | Fagiola d’India, Fava purgatrice, Ricino maggiore | Tutte le parti |  |
+| Juglans nigra L. | Noce nero, Noce nero americano | Foglia, Corteccia |  |
 | Juniperus sabina L. | Ginepro sabino | Tutte le parti |  |
-| Laburnum anagyroides MEDICUS | Maggiociondolo comune | Tutte le parti |  |
-| Lactuca virosa L. | Lattuga velenosa | Tutte le parti |  |
+| Kalmia latifolia L. | Calmia a foglie larghe, alloro di montagna | Foglia, Nettare |  |
+| Laburnum anagyroides Medik. | Maggiociondolo comune | Tutte le parti |  |
+| Lactuca virosa Habl. | Lattuga velenosa | Tutte le parti |  |
+| Lamprocapnos spectabilis (L.) Fukuhara |  | Tutte le parti |  |
+| Larrea tridentata (Sessé & Moc. ex DC.) Coville | Cespuglio di creosoto | Parti aeree |  |
 | Ledum palustre L. | Ledum palustre | Erba |  |
 | Leucojum vernum L. | Campanellino | Tutte le parti |  |
 | Ligustrum vulgare L. | Ligustro comune | Tutte le parti |  |
+| Lithospermum spp. | Litospermo | Tutte le parti |  |
 | Lobelia spp. | Lobelia | Tutte le parti |  |
+| Lonchocarpus spp. | Lonchocarpus | Corteccia, Semi |  |
+| Lonicera caprifolium L. | Caprifoglio comune | Fiore, Frutto |  |
 | Lycopodium clavatum L. | Licopodio clavato | Erba |  |
-| Lycopus europaeus L. e Lycopus virginicus L. | Erba sega comune | Erba |  |
+| Lycopus europaeus L. | Erba sega comune | Erba |  |
+| Lycopus virginicus L. | Licopo della Virginia | Erba |  |
+| Lycoris spp. | Lycoris | Bulbo |  |
+| Maianthemum bifolium (L.) F.W. Schmidt | Gramigna di parnasso | Tutte le parti |  |
+| Mallotus philippensis (Lam.) Müll. Arg. | Camala | Frutto |  |
 | Mandragora officinarum L. | Mandragora officinarum | Radice |  |
-| Mitragyna speciosa Korth. | Kratom | Foglia |  |
+| Menispermum canadense L. | Menispermum canadense | Tutte le parti |  |
+| Mercurialis annua L. | Mercorella comune | Tutte le parti |  |
+| Mercurialis perennis L. | Mercorella bastarda | Erba |  |
+| Mesembryanthemum spp. | Mesembriantemo | Tutte le parti |  |
+| Mimosa spp. | Mimosa | Corteccia |  |
+| Mitragyna speciosa (Korth.) Havil. | Kratom | Foglia |  |
 | Mucuna pruriens (L.) DC. | Mucuna pruriens | Tutte le parti |  |
+| Myoporum laetum G. Forst. | Albero ngaio | Foglia, Frutto |  |
 | Narcissus spp. | Trombone, Narciso | Tutte le parti |  |
 | Nerium oleander L. | Oleandro | Tutte le parti |  |
+| Nymphaea alba L. | Ninfea comune, Ninfea bianca | Radice |  |
+| Nymphaea odorata Aiton |  | Tutte le parti |  |
+| Ochrosia spp. |  | Tutte le parti |  |
+| Ornithogalum spp. | Latte di gallina | Tutte le parti |  |
 | Papaver somniferum L. | Papavero domestico | Tutte le parti | Esclusi i semi |
-| Pausinystalia yohimbe (K.SCHUM.) PIERRE ex BEILLE | Yohimbe, Johimbe | Tutte le parti |  |
+| Paris quadrifolia L. | Uva di volpe, Erba crociola | Tutte le parti |  |
+| Parthenocissus quinquefolia (L.) Planch. | Vite del Canadà a cinque foglie | Frutto |  |
+| Pausinystalia johimbe (K.Schum.) Pierre ex Beille | Yohimbe, Johimbe | Tutte le parti |  |
 | Peganum harmala L. | Harmala, Ruta siriana, Pegano | Tutte le parti |  |
 | Petasites spp. | Farfaraccio | Tutte le parti |  |
-| Physostigma venenosum BALFOUR | Fava del Calabar | Semi |  |
+| Peumus boldus Molina | Boldo | Foglia |  |
+| Philodendron spp. | Filodendro | Parti aeree |  |
+| Physostigma venenosum Balf. | Fava del Calabar | Semi |  |
 | Phytolacca americana L. | Cremesina uva turca | Frutto |  |
-| Pilocarpus jaborandi HOLMES | Iaborandi | Foglia |  |
-| Piper methysticum G. FORST. | Kava-kava | Rizoma |  |
+| Pieris japonica (Thunb.) D. Don ex G. Don | Andromeda giapponese | Foglia, Fiore, Legno, Nettare |  |
+| Pilocarpus jaborandi Holmes | Iaborandi | Foglia |  |
+| Pinellia ternata (Thunb.) Makino ex Breitenbach | Pinellia ternata | Radice |  |
+| Piper methysticum G.Forst. | Kava-kava | Rizoma |  |
+| Piscidia piscipula (L.) Sarg. | Piscidia | Corteccia della radice |  |
 | Podophyllum peltatum L. | Podophyllum peltatum | Radice, Resina |  |
-| Polygonatum multiflorum (L.) ALL. | Sigillo di Salomone maggiore | Tutte le parti |  |
-| Psychotria viridis RUIZ et PAV. | Psychotria viridis | Tutte le parti |  |
-| Pteridium aquilinum (L.) KUHN | Felce aquilina | Tutte le parti |  |
-| Pulsatilla pratensis (L.) MILL. | Pulsatilla pratensis | Tutte le parti |  |
-| Pulsatilla vulgaris MILL. | Pulsatilla comune | Tutte le parti |  |
-| Rauvolfia serpentina (L.) BENTH. Ex KURZ | Segno serpentino | Radice |  |
-| Rhamnus catharticus L. | Spinocervino | Frutto, Corteccia |  |
-| Rhamnus frangula L. | Alno nero, Frangula | Frutto, Corteccia |  |
-| Rhamnus purshiana DC. | Cascara Sagrada | Corteccia |  |
-| Rheum officinale BAILLON e Rheum palmatum L. | Rabarbaro | Radice | Solo come aroma in bevande alcoliche |
-| Rhus toxicodendron L. | Sommacco velenoso, Edera velenosa | Tutte le parti |  |
+| Polygonatum multiflorum (L.) All. | Sigillo di Salomone maggiore | Tutte le parti |  |
+| Psoralea spp. | Psoralea | Semi |  |
+| Psychotria viridis Ruiz et Pav. | Psychotria viridis | Tutte le parti |  |
+| Pteridium aquilinum (L.) Kuhn | Felce aquilina | Tutte le parti |  |
+| Pulsatilla pratensis (L.) Mill. | Pulsatilla pratensis | Tutte le parti |  |
+| Pulsatilla vulgaris Mill. | Pulsatilla comune | Tutte le parti |  |
+| Ranunculus spp. | Ranuncolo | Tutte le parti |  |
+| Rauvolfia serpentina (L.) Benth. ex Kurz | Segno serpentino | Radice |  |
+| Rhamnus cathartica L. | Spinocervino | Frutto, Corteccia |  |
+| Rheum officinale Baill. | Rabarbaro officinale | Radice | Solo come aroma in bevande alcoliche |
+| Rheum palmatum L. | Rabarbaro palmato | Radice | Solo come aroma in bevande alcoliche |
+| Rhodomyrtus spp. | Rhodomyrtus | Parti aeree |  |
+| Rhynchosia spp. |  | Semi |  |
 | Ricinus communis L. | Ricino | Semi |  |
 | Rubia tinctorum L. | Robbia domestica | Radice |  |
+| Sanguinaria canadensis L. | Sanguinaria | Foglia, Radice |  |
+| Sansevieria spp. | Sansevieria | Tutte le parti |  |
 | Sassafras spp. | Sassafrasso | Tutte le parti |  |
-| Schoenocaulon officinale (SCHLECHTEND. et CHAM.) A. GRAY | Sabadiglia | Semi |  |
+| Schefflera spp. | Schefflera | Foglia, Succo |  |
+| Schoenocaulon officinale (Schlechtend. et Cham.) A. Gray | Sabadiglia | Semi |  |
+| Scindapsus spp. | Potos, Pothos | Tutte le parti |  |
 | Scopolia spp. | Scopolia | Tutte le parti |  |
+| Scrophularia spp. | Scrofularia | Tutte le parti |  |
+| Securigera varia (L.) Lassen | Cornetta ginestrina, Coronilla variata | Tutte le parti |  |
 | Senecio spp. | Senecione | Tutte le parti |  |
+| Senna alexandrina Mill. | Senna | Foglia, Baccello |  |
+| Sesbania spp. |  | Parti aeree |  |
 | Sida cordifolia L. | Sida cordifolia | Tutte le parti |  |
+| Simarouba amara Aubl. | Legno di Quassio, Quassia del Surinam | Corteccia |  |
+| Solandra spp. | Solandra | Parti aeree |  |
 | Solanum dulcamara L. | Morella rampicante | Stelo |  |
-| Solanum nigrum L. emend. MILL. | Morella comune | Tutte le parti |  |
+| Solanum nigrum L. | Morella comune | Tutte le parti |  |
+| Solenostemma argel (Delile) Hayne |  | Tutte le parti |  |
 | Spartium junceum L. | Ginestra comune | Tutte le parti |  |
+| Spathiphyllum spp. | Spatifillo | Tutte le parti |  |
+| Spigelia anthelmia L. | Spigelia, Erba da bachi | Tutte le parti |  |
+| Spigelia marilandica L. |  | Tutte le parti |  |
+| Sprekelia spp. | Sprekelia | Bulbo |  |
+| Stephanotis spp. | Gelsomino del Madagascar, Stephanotis | Tutte le parti |  |
+| Sternbergia spp. | Sternbergia, Zafferanastro | Bulbo |  |
 | Strophantus spp. | Strophantus | Tutte le parti |  |
-| Strychnos ignatii BERG. | Fagiolo di sant’Ignazio | Semi |  |
+| Strychnos ignatii P.J. Bergius | Fagiolo di sant’Ignazio | Semi |  |
 | Strychnos nux vomica L. | Noce vomica | Semi |  |
-| Tabernanthe iboga BAILL. | Iboga | Radice |  |
-| Tamus communis L. | Tamaro | Tutte le parti |  |
+| Symphoricarpos albus (L.) S.F.Blake | Lacrime d’Italia | Frutto |  |
+| Tabernanthe iboga Baill. | Iboga | Radice |  |
+| Tanacetum cinerariifolium (Trevir.) Sch. Bip | Piretro della Dalmazia | Fiore |  |
 | Tanacetum vulgare L. | Erba amara selvatica | Fiore, Erba |  |
-| Taxus spp. | Tasso | Tutte le parti | Escluso l’arillo |
-| Teucrium chamaedrys L. | Camedrio comune | Tutte le parti |  |
-| Thevetia peruviana (PERS.) K. SCHUM. | Oleandro giallo del Perù | Tutte le parti |  |
+| Taxus spp. | Tasso | Tutte le parti | Escluso l’arillo (arillo rosso del frutto) |
+| Tephrosia spp. | Tephrosia | Foglia |  |
+| Tetraclinis articulata (Vahl.) Mast. | Ginepro articolato, Sandaracca | Resina |  |
+| Teucrium chamaedrys L. | Camedrio comune | Tutte le parti | Solo come aroma in bevande alcoliche |
+| Teucrium polium L. | Camedrio polio | Erba |  |
 | Thuja spp. | Tuia | Tutte le parti |  |
-| Urginea maritima (L.) BAKER | Cifaglia, Cipolla marina, Scilla | Bulbo |  |
+| Toxicodendron pubescens Mill. | Sommacco velenoso, Edera velenosa | Tutte le parti |  |
+| Trichodesma incanum (Bunge) A. DC. |  | Tutte le parti |  |
+| Trollius europaeus L. | Luparia, Botton d’oro, Vulparia | Tutte le parti |  |
+| Tulipa spp. | Tulipano | Tutte le parti |  |
+| Turbina corymbosa (L.) Raf. |  | Semi, Foglia, Radice |  |
+| Tylophora asthmatica (L. f.) Wight & Arn. |  | Foglia |  |
+| Valeriana edulis subsp. procera (Kunth) F.G. Mey. |  | Radice |  |
 | Veratrum album L. | Veratro bianco | Rizoma |  |
 | Viburnum lantana L. | Viburno lantana | Tutte le parti |  |
 | Viburnum opulus L. | Oppio | Tutte le parti |  |
+| Viburnum prunifolium L. | Viburno americano | Corteccia |  |
 | Vinca minor L. | Pervinca minore | Erba |  |
+| Vincetoxicum hirundinaria Medik. | Vincetossico comune | Tutte le parti |  |
 | Viscum album L. | Vischio comune | Frutto, Erba |  |
-| Voacanga africana STAPF. und Voacanga thuarsii Roem-Schu | Voacanga | Tutte le parti |  |
+| Voacanga africana Stapf. ex Scott-Elliot | Voacanga | Tutte le parti |  |
+| Voacanga thuarsii Roem-Schu | Voacanga | Tutte le parti |  |
+| Wikstroemia spp. | Wikstroemia | Tutte le parti |  |
 | Wisteria spp. | Glicine | Tutte le parti |  |
-| Xysmalobium undulatum (L.) R. BR. | Xysmalobium undulatum | Radice |  |
+| Xysmalobium undulatum (L.) W.T.Aiton | Xysmalobium undulatum | Radice |  |
+| Zigadenus spp. | Zigadenus | Bulbo |  |
+
+## Parte B: Sostanze vegetali e preparati contenenti queste sostanze il cui utilizzo non è ammesso nelle derrate alimentari
+
+Aloe-emodina e tutti i preparati in cui è presente tale sostanza.
+
+Dantrone e tutti i preparati in cui è presente tale sostanza.
+
+Emodina e tutti i preparati in cui è presente tale sostanza.
+
+Preparati a base di foglie di specie di Aloe contenenti derivati dell’idrossiantracene.
 
 Allegato 2
 
 (art. 9 lett. d e 10 cpv. 2)
 
-# Requisiti per gli oli d’oliva e gli oli di sansa di oliva
+# Requisiti per gli oli d’oliva e gli oli di sansa d’oliva
 
-Per l’olio d’oliva e l’olio di sansa di oliva valgono i requisiti previsti dall’allegato 1 del regolamento (CEE) n. 2568/91[^32]. Si applicano i metodi di campionamento e di analisi secondo le disposizioni degli allegati I*a* e II–XX dello stesso regolamento.
+Per l’olio d’oliva e l’olio di sansa d’oliva valgono i requisiti previsti dall’allegato I del regolamento delegato (UE) 2022/2104[^38]. Si applicano i metodi di campionamento e di analisi secondo le disposizioni degli allegati I, II e IV del regolamento di esecuzione (UE) 2022/2105[^39] o secondo procedimenti convalidati equivalenti che forniscono risultati identici a quelli ottenuti mediante i metodi prescritti.
 
 Allegato 3
 
@@ -1548,7 +1705,7 @@ Allegato 4
 | [tab]*Amanita rubescens*Pers. |  | [tab]Amanita rubescens | Cuocere per almeno 20 minuti. |
 | Armillaria |  | Armillaria |  |
 | *Armillaria borealis*Marxm. & Korhonen | [tab] | [tab]Armillaria borealis | Solo esemplari giovani: Cuocere separatamente in acqua per 5 minuti, quindi gettare l’acqua di cottura e continuare la cottura. Può essere essiccato senza precottura e utilizzato successivamente come di consueto (cuocere per almeno 20 minuti). |
-| *Armillaria cepistipes Velen.*[as*'cepaestipes'],*České Houby | [tab] | [tab]Armillaria cepistipes |  |
+| *Armillaria cepistipes Velen.*[as*’cepaestipes’],*České Houby | [tab] | [tab]Armillaria cepistipes |  |
 | *Armillaria gallica*Marxm. & Romagn. | *Armillaria bulbosa*sensu auct. brit*.* | [tab]Armillaria gallica |  |
 | *Armillaria mellea*(Vahl) P. Kumm. agg. | [tab] | [tab]Armillaria mellea |  |
 | *Armillaria ostoyae*(Romagn.) Herink | *Armillaria obscura*sensu auct. | [tab]Armillaria ostoyae |  |
@@ -1556,7 +1713,7 @@ Allegato 4
 | Boletus | [tab] |  |  |
 | *Boletus erythropus*Pers. | *Neoboletus erythropus*(Pers.) C. Hahn | [tab]Boletus erythropus | Cuocere per almeno 20 minuti. |
 | Chlorophyllum | [tab] | [tab] |  |
-| *Chlorophyllum rhacodes*(Vittad.) Vellinga | *Macrolepiota rachodes*(Vittad.) Singer *Macrolepiota rhacodes*(Vittad.) Singer | [tab]Chlorophyllum rhacodes | Cuocere/soffriggere per almeno 20 minuti. Cucinare solo il cappello, non il gambo. |
+| *Chlorophyllum olivieri* (Barla) Vellinga | *Chlorophyllum rhacodes* (Vittad.) Vellinga *Macrolepiota**rachodes* (Vittad.) Singer*Macrolepiota rhacodes* (Vittad.) Singer | Chlorophyllum rhacodes | Cuocere/soffriggere per almeno 20 minuti. Cucinare solo il cappello, non il gambo. |
 | Kuehneromyces | [tab] | [tab] |  |
 | *Kuehneromyces mutabilis*(Schaeff.) Singer & A.H. Sm. | *Pholiota mutabilis*(Schaeff.) P. Kumm. | [tab]Kuehneromyces mutabilis | Solo da coltivazione (pericolo di confusione con *Galerina marginata*). |
 | Lentinula | [tab] |  |  |
@@ -1703,6 +1860,14 @@ Se la denominazione cioccolato viene completata con l’indicazione «di copertu
 - a. latte o sostanza secca di latte ottenuta per evaporazione, in proporzione tale che il prodotto finito non contenga più del 5 per cento di sostanza secca di latte;
 - b. mandorle, nocciole e altre noci, intere o in pezzi, se il peso di tali ingredienti, compreso quello delle nocciole macinate, non supera il 60 per cento del peso totale del prodotto.
 
+### 6.5 Cioccolato con criterio di qualità
+
+Se la denominazione specifica cioccolato viene completata con un criterio di qualità, il prodotto deve rispondere alle caratteristiche seguenti:
+
+| a. Sostanza secca di cacao totale | almeno 43 per cento in massa (riferita alla parte di cioccolato) |
+|---|---|
+| b. di cui burro di cacao | almeno 26 per cento in massa (riferita alla parte di cioccolato) |
+
 ## 7. Prodotti a base di cioccolato al latte
 
 ### 7.1 Cioccolato al latte
@@ -1762,6 +1927,15 @@ Grasso di latte almeno 10 per cento in massa
 Se nella denominazione «cioccolato al latte» la parola «latte» viene sostituita da «latte magro», il prodotto fabbricato con cioccolato al latte deve rispondere alle caratteristiche seguenti (calcolo secondo l’art. 52):
 
 Grasso di latte al massimo 1 per cento in massa
+
+### 7.8 Cioccolato al latte con criterio di qualità
+
+Se la denominazione specifica «cioccolato al latte» viene completata con un criterio di qualità, il prodotto deve rispondere alle caratteristiche seguenti:
+
+| a. Sostanza secca di cacao totale | almeno 30 per cento in massa |
+|---|---|
+| b. Sostanza secca di latte | almeno 18 per cento in massa di latte intero parzialmente o completamente disidratato, latte parzialmente o completamente scremato o panna, oppure di panna, burro o grasso di latte parzialmente o completamente disidratati |
+| c. di cui grasso di latte | almeno 4,5 per cento in massa |
 
 ## 8. Cioccolato al latte per uso domestico
 
@@ -1831,7 +2005,7 @@ Prodotto di cioccolato che risponde alle caratteristiche seguenti:
 
 Prodotto di cioccolato bianco che risponde alle caratteristiche seguenti:
 
-- Tenore di grasso almeno 31 per cento in massa
+Tenore di grasso almeno 31 per cento in massa
 
 ## 16. Articoli di confetteria al cioccolato
 
@@ -1861,7 +2035,7 @@ Allegato 7
 # Grassi vegetali diversi dal burro di cacao ammessi nei cioccolati
 
 - 1. I grassi vegetali sono, singolarmente o miscelati, equivalenti al burro di cacao e rispondono ai seguenti criteri:
-- 1.1 sono grassi vegetali non contenenti acido laurico, ricchi di trigliceridi monoinsaturi simmetrici di tipo POP, POSt e StOSt[^33];
+- 1.1 sono grassi vegetali non contenenti acido laurico, ricchi di trigliceridi monoinsaturi simmetrici di tipo POP, POSt e StOSt[^40];
 - 1.2 sono miscelabili in qualunque proporzione con il burro di cacao e compatibili con le sue proprietà fisiche (punto di fusione e temperatura di cristallizzazione, velocità di fusione, necessità di trattamento di tempra);
 - 1.3 sono ottenuti esclusivamente mediante procedimento di raffinazione e/o frazionamento; è esclusa la modificazione enzimatica della struttura del trigliceride.
 - 2. A norma dei criteri di cui al numero 1 possono essere utilizzati i seguenti grassi vegetali, ricavati dalle seguenti piante:
@@ -1912,17 +2086,19 @@ Allegato 9
 
 Saccarosio purificato e cristallizzato, di qualità ineccepibile e usuale nel commercio, rispondente alle caratteristiche seguenti:
 
-- a. Polarizzazione min. 99,7 °Z
-- b. Tenore di zucchero invertito max. 0,04 per cento in massa
-- c. Perdita all’essiccazione max. 0,06 per cento in massa
+| a. Polarizzazione | min. 99,7 °Z |
+|---|---|
+| b. Tenore di zucchero invertito | max. 0,04 per cento in massa |
+| c. Perdita all’essiccazione | max. 0,06 per cento in massa |
 
 ## 2. Zucchero di fabbrica
 
 Saccarosio purificato e cristallizzato, di qualità ineccepibile e usuale nel commercio, rispondente alle caratteristiche seguenti:
 
-- a. Polarizzazione min. 99,5 °Z
-- b. Tenore di zucchero invertito max. 0,1 per cento in massa
-- c. Perdita all’essiccazione max. 0,1 per cento in massa
+| a. Polarizzazione | min. 99,5 °Z |
+|---|---|
+| b. Tenore di zucchero invertito | max. 0,1 per cento in massa |
+| c. Perdita all’essiccazione | max. 0,1 per cento in massa |
 
 ## 3. Zucchero greggio
 
@@ -2025,8 +2201,9 @@ Allegato 10
 
 ## 1. Dolcificante alla frutta
 
-- a. Sostanza secca min. 70 per cento in massa
-- b. Ceneri max. 0,18 per cento in massa
+| a. Sostanza secca | min. 70 per cento in massa |
+|---|---|
+| b. Ceneri | max. 0,18 per cento in massa |
 
 ## 2. Sorte di zuccheri in tavolette
 
@@ -2098,35 +2275,42 @@ Possono essere usati come sostanze coagulanti per la produzione di tofu:
 - 6. colture di batteri acidolattici ineccepibili dal punto di vista della salute
 
 [^1]: RS 817.02
-[^2]: Nuovo testo giusta il n. I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1247).
-[^3]: RS 817.022.41
-[^4]: Nuovo testo giusta il n. I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1247).
-[^5]: RS 817.022.16
-[^6]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
-[^7]: Vedi nota a piè di pagina relativa all’art. 10 cpv. 2.
-[^8]: RS 817.022.16
-[^9]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
-[^10]: RS 817.022.12
+[^2]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
+[^3]: Nuovo testo giusta il n. I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1247).
+[^4]: RS 817.022.16
+[^5]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
+[^6]: Regolamento delegato (UE) 2022/2104 della Commissione, del 29 luglio 2022, che integra il regolamento (UE) n. 1308/2013 del Parlamento europeo e del Consiglio per quanto riguarda le norme di commercializzazione dell’olio di oliva e che abroga il regolamento (CEE) n. 2568/91 della Commissione e il regolamento di esecuzione (UE) n. 29/2012 della Commissione, versione della GU L 284 del 4.11.2022, pag. 1.
+[^7]: Regolamento di esecuzione (UE) 2022/2105 della Commissione, del 29 luglio 2022, che stabilisce norme relative ai controlli di conformità delle norme di commercializzazione dell’olio di oliva e ai metodi di analisi delle caratteristiche dell’olio di oliva, versione della GU L 284 del 4.11.2022, pag. 23.
+[^8]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
+[^9]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
+[^10]: RS 817.022.16
 [^11]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
-[^12]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
-[^13]: RS 817.022.16
-[^14]: Introdotta dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
-[^15]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
-[^16]: Abrogato dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2353).
-[^17]: RS 817.022.16
-[^18]: RS 817.022.2
+[^12]: RS 817.022.12
+[^13]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
+[^14]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
+[^15]: RS 817.022.16
+[^16]: Introdotta dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
+[^17]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
+[^18]: Abrogato dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2353).
 [^19]: RS 817.022.16
-[^20]: Nuovo testo giusta il n. I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1247).
-[^21]: Nuovo testo giusta il n. I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1247).
-[^22]: RS 817.022.12
-[^23]: RS 817.022.16
-[^24]: RS 817.022.16
-[^25]: [RU 2005 5909, 2006 4913, 2009 1977, 2010 885]
-[^26]: [RU 2005 5941, 2006 4917, 2009 1995]
-[^27]: [RU 2005 6009, 2006 4941, 2008 993, 2009 1023, 2013 4943, 2015 1053 3403]
-[^28]: [RU 2005 6017, 2008 995]
-[^29]: [RU 2005 6033, 2006 4945, 2008 1007, 2010 4631, 2012 5427]
-[^30]: [RU 2005 6087, 2006 4965, 2010 4639, 2013 4975]
-[^31]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
-[^32]: Regolamento (CEE) n. 2568/91 della Commissione, dellʼ11 luglio 1991, relativo alle caratteristiche degli oli dʼoliva e degli oli di sansa dʼoliva nonché ai metodi ad essi attinenti, GU L 248 del 5.9.1991, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) n. 2019/1604, GU L 250 del 30.9.2019, pag. 14.
-[^33]: P (acido palmitico); O (acido oleico) St (acido stearico)
+[^20]: RS 817.022.2
+[^21]: RS 817.022.16
+[^22]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
+[^23]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
+[^24]: Nuovo testo giusta il n. I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1247).
+[^25]: Nuovo testo giusta il n. I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1247).
+[^26]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
+[^27]: RS 817.022.12
+[^28]: RS 817.022.16
+[^29]: RS 817.022.16
+[^30]: [RU 2005 5909, 2006 4913, 2009 1977, 2010 885]
+[^31]: [RU 2005 5941, 2006 4917, 2009 1995]
+[^32]: [RU 2005 6009, 2006 4941, 2008 993, 2009 1023, 2013 4943, 2015 1053 3403]
+[^33]: [RU 2005 6017, 2008 995]
+[^34]: [RU 2005 6033, 2006 4945, 2008 1007, 2010 4631, 2012 5427]
+[^35]: [RU 2005 6087, 2006 4965, 2010 4639, 2013 4975]
+[^36]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
+[^37]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
+[^38]: Cfr. nota a piè di pagina relativa all’art. 12 cpv. 5.
+[^39]: Cfr. nota a piè di pagina relativa all’art. 12 cpv. 5.
+[^40]: P (acido palmitico); O (acido oleico) St (acido stearico)
