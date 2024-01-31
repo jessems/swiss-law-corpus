@@ -1,296 +1,174 @@
 ---
 jurisdiction: "UR"
 number: "40.3156"
-title: "REGLEMENT über die Hege"
+title: "Reglement über die Hege"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/234380/de"
+version: "2024-02-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/40.3156/versions/917/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18142"
-format: "pdf"
+format: "lexwork"
 ---
 
 40.3156
-REGLEMENT
-über die Hege
+
+Reglement<br>über die Hege
+
 (Hegereglement)
-(vom 27. Januar 19981; Stand am 1. August 2016)
+
+Vom 27.01.1998 (Stand 01.02.2024)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 26 Absatz 2, Artikel 27, Artikel 28 Absatz 3 und Artikel 30
-der Verordnung zum Bundesgesetz über wildlebende Säugetiere und Vögel
-vom 14. Dezember 1988 (Jagdverordnung)2,
+
+gestützt auf Artikel 26 Absatz 2, Artikel 27, Artikel 28 Absatz 3 und Artikel 30 der Verordnung zum Bundesgesetz über wildlebende Säugetiere und Vögel vom 14. Dezember 1988 (Jagdverordnung, RB 40.3111),
+
 beschliesst:
-1. Kapitel:
 
-ZWECK UND GELTUNGSBEREICH
+# 1 Zweck und Geltungsbereich
 
-Artikel 1
-1 Dieses Reglement bezweckt, die Lebensgrundlage wildlebender Säuge-
+###### Artikel 1
 
-tiere und Vögel zu erhalten und zu verbessern.
+<sup>1</sup> Dieses Reglement bezweckt, die Lebensgrundlage wildlebender Säugetiere und Vögel zu erhalten und zu verbessern.
 
-2 Es ordnet die Hegemassnahmen, die Hegetätigkeit und die Verwendung
+<sup>2</sup> Es ordnet die Hegemassnahmen, die Hegetätigkeit und die Verwendung der Hegemittel.
 
-der Hegemittel.
-2. Kapitel:
+# 2 Hegemassnahmen
 
-HEGEMASSNAHMEN
+###### Artikel 2 Schutz der Artenvielfalt
 
-Artikel 2
+<sup>1</sup> Die Artenvielfalt der einheimischen und ziehenden wildlebenden Säugetiere und Vögel sind zu erhalten und bedrohte Tierarten zu schützen.
 
-Schutz der Artenvielfalt
+<sup>2</sup> Die Hege der Artenvielfalt beabsichtigt namentlich:
 
-1 Die Artenvielfalt der einheimischen und ziehenden wildlebenden Säuge-
+- a) das natürliche Futterangebot durch den Anbau geeigneter und standortgerechter Pflanzen- und Holzarten zu verbessern
+- b) \* Rettungsaktionen für wildlebende Säugetiere und Vögel in ausserordentlichen Notsituationen durchzuführen
+- c) Störungen und Risiken für wildlebende Säugetiere und Vögel abzuwehren
+- d) verkehrsgefährdete Wildwechsel zu sichern
+- e) Wildkrankheiten zu bekämpfen
+- f) \* Ablenk- und Notzeitfütterungen in ausserordentlichen Notsituationen durchzuführen
 
-tiere und Vögel sind zu erhalten und bedrohte Tierarten zu schützen.
-2 Die Hege der Artenvielfalt beabsichtigt namentlich:
+###### Artikel 3 Schutz der Lebensräume
 
-a) das natürliche Futterangebot durch den Anbau geeigneter und standortgerechter Pflanzen- und Holzarten zu verbessern;
-b) Rettungsaktionen für wildlebende Säugetiere und Vögel in ausserordentlichen Notsituationen durchzuführen;3
+<sup>1</sup> Die Lebensräume der einheimischen und ziehenden wildlebenden Säugetiere und Vögel sind zu erhalten.
 
-AB vom 6. Februar 1998
-RB 40.3111
-Fassung gemäss RRB vom 10. Mai 2016, in Kraft gesetzt auf den 1. August 2016 (AB
-vom 20. Mai 2016).
-1
-2
-3
+<sup>2</sup> Die Hege der Lebensräume beabsichtigt namentlich:
 
-1
+- a) artgerechte Lebensräume zu schaffen und zu bewahren
+- b) Feldgehölzer und Hecken neu zu bepflanzen und zu pflegen
+- c) Wald- und Waldränder naturnah zu pflegen
+- d) brachliegende Wiesen, insbesondere Waldwiesen, zu bewirtschaften
+- e) Wildruhezonen zu markieren und zu warten
+- f) \* das Erlassen von örtlich und zeitlich begrenzten Betretungsverboten von Einstandsgebieten, Weggeboten, Leinenpflicht für Hunde und weiterer zweckmässiger Massnahmen zum Schutz des Wildes vor Störungen in ausserordentlichen Notsituationen
 
-40.3156
-c) Störungen und Risiken für wildlebende Säugetiere und Vögel abzuwehren;
-d) verkehrsgefährdete Wildwechsel zu sichern;
-e) Wildkrankheiten zu bekämpfen;
-f) Ablenk- und Notzeitfütterungen in ausserordentlichen Notsituationen
-durchzuführen.4
-Artikel 3
+###### Artikel 4 Weitere Hegemassnahmen
 
-Schutz der Lebensräume
+<sup>1</sup> Als weitere Hege gelten Massnahmen, die dazu dienen:
 
-1 Die Lebensräume der einheimischen und ziehenden wildlebenden Säuge-
+- a) die von wildlebenden Tieren verursachten Schäden an Wald und an landwirtschaftlichen Kulturen auf ein tragbares Mass zu begrenzen
+- b) die Bevölkerung und die Jägerschaft über die Lebensweise der wildlebenden Tiere, ihre Bedürfnisse und ihren Schutz ausreichend zu informieren (Trophäenschau)
+- c) hegewillige Helferinnen und Helfer aus- und weiterzubilden
+- d) wildlebende Säugetiere und Vögel zu Zwecken der Wissenschaft, der Jagdplanung oder der Erhaltung der Artenvielfalt zu markieren und zu untersuchen
 
-tiere und Vögel sind zu erhalten.
+# 3 Vollzug
 
-2 Die Hege der Lebensräume beabsichtigt namentlich:
+## 3.1 Organisation
 
-a) artgerechte Lebensräume zu schaffen und zu bewahren;
-b) Feldgehölzer und Hecken neu zu bepflanzen und zu pflegen;
-c) Wald- und Waldränder naturnah zu pflegen;
-d) brachliegende Wiesen, insbesondere Waldwiesen, zu bewirtschaften;
-e) Wildruhezonen zu markieren und zu warten.
-f) das Erlassen von örtlich und zeitlich begrenzten Betretungsverboten von
-Einstandsgebieten, Weggeboten, Leinenpflicht für Hunde und weiterer
-zweckmässiger Massnahmen zum Schutz des Wildes vor Störungen in
-ausserordentlichen Notsituationen.5
-Artikel 4
+###### Artikel 5 Hegekommission
 
-Weitere Hegemassnahmen
+<sup>1</sup> Die beiden Jägervereine bestellen aus ihren Reihen die Hegekommission. Die Kommission konstituiert sich selbst.
 
-Als weitere Hege gelten Massnahmen, die dazu dienen:
-a) die von wildlebenden Tieren verursachten Schäden an Wald und an
-landwirtschaftlichen Kulturen auf ein tragbares Mass zu begrenzen;
-b) die Bevölkerung und die Jägerschaft über die Lebensweise der wildlebenden Tiere, ihre Bedürfnisse und ihren Schutz ausreichend zu
-informieren (Trophäenschau);
-c) hegewillige Helferinnen und Helfer aus- und weiterzubilden;
-d) wildlebende Säugetiere und Vögel zu Zwecken der Wissenschaft, der
-Jagdplanung oder der Erhaltung der Artenvielfalt zu markieren und zu
-untersuchen.
+<sup>2</sup> Die Hegekommission organisiert die Hegetätigkeit und legt jährlich einen Rechenschaftsbericht zuhanden des zuständigen Amtes[^1] ab.
 
-Fassung gemäss RRB vom 10. Mai 2016, in Kraft gesetzt auf den 1. August 2016 (AB
-vom 20. Mai 2016).
-5
-Eingefügt durch RRB vom 10. Mai 2016, in Kraft gesetzt auf den 1. August 2016 (AB
-vom 20. Mai 2016).
-4
+<sup>3</sup> Sie berät die Jägerschaft, die Öffentlichkeit und die Behörden in Sachen Hege.
 
-2
+###### Artikel 6 Beteiligung an der Hegetätigkeit
 
-40.3156
-3. Kapitel:
+<sup>1</sup> Jägerinnen und Jäger, Wildhüterinnen und Wildhüter, Jagdaufseherinnen und Jagdaufseher, Jägerkandidatinnen und Jägerkandidaten sowie freiwillige Helferinnen und Helfer nehmen an der Hegetätigkeit teil. Die Teilnahme erfolgt grundsätzlich unentgeltlich.
 
-VOLLZUG
+<sup>2</sup> Die Teilnahme der Jägerinnen und Jäger sowie Dritter erfolgt grundsätzlich freiwillig. Für ausserordentliche Ereignisse können aktive Jägerinnen und Jäger aufgeboten werden.
 
-1. Abschnitt:
+<sup>3</sup> Die Teilnahme von Wildhüterinnen und Wildhütern sowie Jagdaufseherinnen und Jagdaufsehern erfolgt nach Absprache mit dem zuständigen Amt[^2].
 
-Organisation
+## 3.2 Verfahren
 
-Artikel 5
+###### Artikel 7 Hegekonzept
 
-Hegekommission
+<sup>1</sup> Das zuständige Amt[^3] erarbeitet zusammen mit der Hegekommission ein Hegekonzept. Das Konzept bezweckt, die Hegemassnahmen zu ordnen.
 
-1 Die beiden Jägervereine bestellen aus ihren Reihen die Hegekommission.
+<sup>2</sup> Das Hegekonzept berücksichtigt insbesondere:
 
-Die Kommission konstituiert sich selbst.
+- a) den Schutz der Artenvielfalt
+- b) den Schutz der Lebensräume
+- c) die Interessen der Land- und Forstwirtschaft
+- d) die Interessen des Natur- und Landschaftsschutzes
+- e) die für die bestehenden Lebensraumverhältnisse tragbaren Wilddichten
 
-2 Die Hegekommission organisiert die Hegetätigkeit und legt jährlich einen
+<sup>3</sup> Das Hegekonzept ist der zuständigen Direktion[^4] zur Genehmigung vorzulegen.
 
-Rechenschaftsbericht zuhanden des zuständigen Amtes 6 ab.
+###### Artikel 8 Jahresprogramm
 
-3 Sie berät die Jägerschaft, die Öffentlichkeit und die Behörden in Sachen
+<sup>1</sup> Die Hegekommission erarbeitet gestützt auf das Hegekonzept ein Jahresprogramm. Das Jahresprogramm bezeichnet und beschreibt die Hegetätigkeit.
 
-Hege.
+<sup>2</sup> Das zuständige Amt[^5] genehmigt das Jahresprogramm und überwacht die Hegetätigkeit.
 
-Artikel 6
+###### Artikel 9 \*
 
-Beteiligung an der Hegetätigkeit
+<sup>1</sup> Dem Wild wird nur in ausserordentlichen Notsituationen zusätzliches Futter in Form von geschlagenem Prossholz und Zuführen von Heu angeboten. Dies bedarf der Bewilligung des zuständigen Amts.
 
-1 Jägerinnen und Jäger, Wildhüterinnen und Wildhüter, Jagdaufseherinnen
+<sup>2</sup> Futterstellen und Salzlecken dürfen nur mit Zustimmung des Grundeigentümers und des zuständigen Amts angelegt und betrieben werden.
 
-und Jagdaufseher, Jägerkandidatinnen und Jägerkandidaten sowie freiwillige Helferinnen und Helfer nehmen an der Hegetätigkeit teil. Die Teilnahme
-erfolgt grundsätzlich unentgeltlich.
-2 Die Teilnahme der Jägerinnen und Jäger sowie Dritter erfolgt grundsätz-
+<sup>3</sup> Auf Anweisung des zuständigen Amts sind bezüglich Verträglichkeit mit dem Wildschutz, land- und forstwirtschaftlichen Interessen sowie den Belangen des Natur- und Heimatschutzes ungeeignete Futterstellen und Salzlecken zu entfernen. Die Kosten dafür gehen zulasten des Erstellers.
 
-lich freiwillig. Für ausserordentliche Ereignisse können aktive Jägerinnen
-und Jäger aufgeboten werden.
+## 3.3 Finanzielle Bestimmungen
 
-3 Die Teilnahme von Wildhüterinnen und Wildhütern sowie Jagdaufsehe-
+###### Artikel 10 Kosten
 
-rinnen und Jagdaufsehern erfolgt nach Absprache mit dem zuständigen
-Amt7.
-2. Abschnitt:
+<sup>1</sup> Der Kanton übernimmt – im Rahmen der auf dem Budgetweg bewilligten Kredite – die Kosten für die Hegemassnahmen, sofern sie den Grundsätzen dieses Reglements entsprechen.
 
-Verfahren
+<sup>2</sup> Als Kosten der Hegemassnahmen gelten in der Regel Futter-, Material-, Transport-, Werkzeug-, Maschinen-, Hegeleuteverpflegungs- sowie Arbeitskosten von unabdingbar benötigten externen Spezialarbeitern. \*
 
-Artikel 7
+###### Artikel 11 Einreichen der Gesuche
 
-Hegekonzept
+<sup>1</sup> Gesuche um Kostengutsprache sind dem zuständigen Amt[^6] mit den erforderlichen Unterlagen und Belegen einzureichen.
 
-1 Das zuständige Amt8 erarbeitet zusammen mit der Hegekommission ein
+# 4 Schlussbestimmungen
 
-Hegekonzept. Das Konzept bezweckt, die Hegemassnahmen zu ordnen.
-2 Das Hegekonzept berücksichtigt insbesondere:
+###### Artikel 12 Strafbarkeit
 
-a) den Schutz der Artenvielfalt;
-b) den Schutz der Lebensräume;
-c) die Interessen der Land- und Forstwirtschaft;
-d) die Interessen des Natur- und Landschaftsschutzes;
-Amt für Forst und Jagd; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-Amt für Forst und Jagd; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-8
-Amt für Forst und Jagd; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-6
-7
+<sup>1</sup> Die Strafbarkeit von Widerhandlungen gegen dieses Reglement richtet sich nach Artikel 44 der Jagdverordnung (RB 40.3111). \*
 
-3
+###### Artikel 13 Inkraftsetzung
 
-40.3156
-e) die für die bestehenden Lebensraumverhältnisse tragbaren Wilddichten.
-3 Das Hegekonzept ist der zuständigen Direktion 9 zur Genehmigung vorzu-
+<sup>1</sup> Dieses Reglement tritt rückwirkend auf den 1. Januar 1998 in Kraft. Bis zum Vorliegen des ersten genehmigten Jahresprogrammes werden Beiträge an Hegemassnahmen des Jägervereins Uri nach bisheriger Praxis ausgerichtet.
 
-legen.
-
-Artikel 8
-
-Jahresprogramm
-
-1 Die Hegekommission erarbeitet gestützt auf das Hegekonzept ein Jahres-
-
-programm. Das Jahresprogramm bezeichnet und beschreibt die Hegetätigkeit.
-
-2 Das zuständige Amt10 genehmigt das Jahresprogramm und überwacht die
-
-Hegetätigkeit.
-Artikel 911
-
-1 Dem Wild wird nur in ausserordentlichen Notsituationen zusätzliches
-
-Futter in Form von geschlagenem Prossholz und Zuführen von Heu angeboten. Dies bedarf der Bewilligung des zuständigen Amts.
-2 Futterstellen und Salzlecken dürfen nur mit Zustimmung des Grundeigen-
-
-tümers und des zuständigen Amts angelegt und betrieben werden.
-
-3 Auf Anweisung des zuständigen Amts sind bezüglich Verträglichkeit mit
-
-dem Wildschutz, land- und forstwirtschaftlichen Interessen sowie den
-Belangen des Natur- und Heimatschutzes ungeeignete Futterstellen und
-Salzlecken zu entfernen. Die Kosten dafür gehen zulasten des Erstellers.
-3. Abschnitt:
-
-Finanzielle Bestimmungen
-
-Artikel 10
-
-Kosten
-
-1 Der Kanton übernimmt – im Rahmen der auf dem Budgetweg bewilligten
-
-Kredite – die Kosten für die Hegemassnahmen, sofern sie den Grundsätzen
-dieses Reglements entsprechen.
-2 Als Kosten der Hegemassnahmen gelten in der Regel einzig Futter-,
-
-Material-, Transport-, Werkzeug- und Maschinenkosten.
-
-Polizeidirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-Amt für Forst und Jagd; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-Fassung gemäss RRB vom 10. Mai 2016, in Kraft gesetzt auf den 1. August 2016 (AB
-vom 20. Mai 2016).
-9
-
-10
-11
-
-4
-
-40.3156
-Artikel 11
-
-Einreichen der Gesuche
-
-Gesuche um Kostengutsprache sind dem zuständigen Amt 12 mit den erforderlichen Unterlagen und Belegen einzureichen.
-4. Kapitel:
-
-SCHLUSSBESTIMMUNGEN
-
-Artikel 12
-
-Strafbarkeit
-
-Die Strafbarkeit von Widerhandlungen gegen dieses Reglement richtet sich
-nach Artikel 44 Absatz 2 Buchstabe k der Jagdverordnung13.14
-Artikel 13
-
-Inkraftsetzung
-
-Dieses Reglement tritt rückwirkend auf den 1. Januar 1998 in Kraft. Bis zum
-Vorliegen des ersten genehmigten Jahresprogrammes werden Beiträge an
-Hegemassnahmen des Jägervereins Uri nach bisheriger Praxis ausgerichtet.
-
-Im Namen des Regierungsrates
-Der Landammann: Dr. Hansruedi Stadler
-Der Kanzleidirektor: Dr. Peter Huber
-
-Amt für Forst und Jagd; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-RB 40.3111
-Fassung gemäss RRB vom 10. Mai 2016, in Kraft gesetzt auf den 1. August 2016 (AB
-vom 20. Mai 2016).
-12
-13
-14
-
-5
-
-40.3156
-Änderungen
-Datum Erlass /
-Änderung
-27. Januar 1998
-3. August 2016
-
-6
-
-Amtsblatt des Kantons
-Uri
 AB 06.02.1998
-AB 20.05.2016, Seite 813
 
-Geänderte Artikel
-Art. 2 Abs. 2 Bst. b f,
-Art. 3 Abs. 2 Bst. f (neu),
-Art. 9,
-Art. 12
+# Änderungstabelle - Nach Beschluss
 
-Inkrafttreten /
-Stand ab
-1. Januar 1998
-1. August 2016
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 27.01.1998 | 01.01.1998 | Erlass | Erstfassung | AB 06.02.1998 |
+| 10.05.2016 | 01.08.2016 | Artikel 2 Abs. 2, b) | geändert | AB 20.05.2016 |
+| 10.05.2016 | 01.08.2016 | Artikel 2 Abs. 2, f) | geändert | AB 20.05.2016 |
+| 10.05.2016 | 01.08.2016 | Artikel 3 Abs. 2, f) | eingefügt | AB 20.05.2016 |
+| 10.05.2016 | 01.08.2016 | Artikel 9 | totalrevidiert | AB 20.05.2016 |
+| 08.02.2024 | 01.02.2024 | Artikel 10 Abs. 2 | geändert | AB 02.02.2024 |
+| 08.02.2024 | 01.02.2024 | Artikel 12 Abs. 1 | geändert | AB 02.02.2024 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.01.1998 | 01.01.1998 | Erstfassung | AB 06.02.1998 |
+| Artikel 2 Abs. 2, b) | 10.05.2016 | 01.08.2016 | geändert | AB 20.05.2016 |
+| Artikel 2 Abs. 2, f) | 10.05.2016 | 01.08.2016 | geändert | AB 20.05.2016 |
+| Artikel 3 Abs. 2, f) | 10.05.2016 | 01.08.2016 | eingefügt | AB 20.05.2016 |
+| Artikel 9 | 10.05.2016 | 01.08.2016 | totalrevidiert | AB 20.05.2016 |
+| Artikel 10 Abs. 2 | 08.02.2024 | 01.02.2024 | geändert | AB 02.02.2024 |
+| Artikel 12 Abs. 1 | 08.02.2024 | 01.02.2024 | geändert | AB 02.02.2024 |
+
+[^1]: Amt für Forst und Jagd; siehe Organisationsreglement (RB 2.3322).
+[^2]: Amt für Forst und Jagd; siehe Organisationsreglement (RB 2.3322).
+[^3]: Amt für Forst und Jagd; siehe Organisationsreglement (RB 2.3322).
+[^4]: Polizeidirektion; siehe Organisationsreglement (RB 2.3322).
+[^5]: Amt für Forst und Jagd; siehe Organisationsreglement (RB 2.3322).
+[^6]: Amt für Forst und Jagd; siehe Organisationsreglement (RB 2.3322).
