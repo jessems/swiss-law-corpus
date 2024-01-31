@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.20"
 title: "Einführungsgesetz zum Ausländer- und Integrationsgesetz sowie zum Asylgesetz"
 lang: "de"
-version: "2022-11-01"
-source: "https://www.lexfind.ch/tolv/222611/de"
+version: "2024-02-01"
+source: "https://www.lexfind.ch/tolv/253350/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23586"
 format: "pdf"
 ---
@@ -15,21 +15,20 @@ format: "pdf"
 
 Einführungsgesetz zum Ausländer- und Integrationsgesetz sowie zum
 Asylgesetz (EG AIG und AsylG)
-vom 09.12.2019 (Stand 01.11.2022)
+vom 09.12.2019 (Stand 01.02.2024)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 12 der Bundesverfassung (BV) 1), Artikel 29 Absatz 1
 und 2 der Kantonsverfassung (KV)2), gestützt auf die Artikel 86 Absatz 1, 98
 Absatz 3 und 124 Absatz 2 des Bundesgesetzes vom 16. Dezember 2005 über
-die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG)3) sowie die Artikel 46 Absatz 1 und 1 bis, 80a bis 82 des
+die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG)3) sowie die Artikel 46 Absatz 1 und 1bis, 80a bis 82 des
 Asylgesetzes vom 26. Juni 1998 (AsylG)4) und Artikel 88 Absatz 1 der Verordnung des Bundesrates vom 24. Oktober 2007 über Zulassung, Aufenthalt und
 Erwerbstätigkeit (VZAE)5),
 auf Antrag des Regierungsrates,
 beschliesst:
 
 1 Allgemeine Bestimmungen
-Art. 1
-Gegenstand
+Art. 1 Gegenstand
 1
 Dieses Gesetz regelt den Vollzug des AIG und des AsylG auf kantonaler Ebene.
 2
@@ -37,12 +36,12 @@ Dieses Gesetz regelt den Vollzug des AIG und des AsylG auf kantonaler Ebene.
 Für die Gewährung der Sozialhilfe im Asyl- und Flüchtlingsbereich gelten die
 Bestimmungen des Gesetzes vom 3. Dezember 2019 über die Sozialhilfe im
 Asyl- und Flüchtlingsbereich (SAFG)6).
-Art. 2
-Zweck
+Art. 2 Zweck
 1
 Dieses Gesetz bezweckt
 a
 b
+1)
 
 den effizienten Vollzug des AIG,
 die Gewährleistung der verfassungsmässigen Nothilfe für bedürftige Personen gemäss Artikel 6 Absatz 1,
@@ -58,7 +57,6 @@ SR 142.201
 BSG 861.1
 * Änderungstabellen am Schluss des Erlasses
 20-055
-1)
 2)
 3)
 
@@ -74,29 +72,26 @@ die Förderung der freiwilligen Ausreise von Personen ohne Aufenthaltsund Bleibe
 den Erlass von Regelungen betreffend die Bewilligungen zur Erwerbstätigkeit sowie von Härtefällen gemäss den Möglichkeiten des Kantons.
 
 2 Aufgaben und Zuständigkeiten beim Vollzug des AIG
-Art. 3
-Aufgaben des Kantons
+Art. 3 Aufgaben des Kantons
 1
 Die zuständige Stelle der Sicherheitsdirektion vollzieht das AIG, soweit dieses
 oder ein anderes Gesetz keine abweichenden Zuständigkeiten vorsieht.
-Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion trifft die
-arbeitsmarktlichen Vorentscheide. Der Regierungsrat kann ihr weitere in diesem Zusammenhang stehende Aufgaben übertragen.
 2
 
+Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion trifft die
+arbeitsmarktlichen Vorentscheide. Der Regierungsrat kann ihr weitere in diesem Zusammenhang stehende Aufgaben übertragen.
 3
 
 Der Regierungsrat bezeichnet die für den Vollzug des AIG zuständigen Stellen der Sicherheitsdirektion und der Wirtschafts-, Energie- und Umweltdirektion
 durch Verordnung.
-Art. 4
-Aufgaben der Gemeinden
+Art. 4 Aufgaben der Gemeinden
 1
 Die Gemeinden unterstützen die kantonalen Behörden beim Vollzug des AIG.
 2
 
 Der Regierungsrat bezeichnet die einzelnen Aufgaben durch Verordnung.
 
-Art. 5
-Aufsicht
+Art. 5 Aufsicht
 1
 Die zuständige Stelle der Sicherheitsdirektion übt die fachliche Aufsicht über
 die Gemeinden aus.
@@ -104,14 +99,19 @@ die Gemeinden aus.
 
 Sie sorgt für eine möglichst einheitliche Rechtsanwendung und kann Weisungen erlassen.
 
+2a Meldungen von Kollektivhaushalten *
+Art. 5a *
+1
+Die Regelungen zu den Meldungen von Kollektivhaushalten gemäss den Bestimmungen der Gesetzgebung über Niederlassung und Aufenthalt der
+Schweizerinnen und Schweizer gelten auch bezogen auf ausländische Personen.
+
 3
 
 122.20
 
 3 Nothilfe für Personen im Asylbereich
 3.1 Grundsätze
-Art. 6
-Berechtigte Personen
+Art. 6 Berechtigte Personen
 1
 Die folgenden Personen sind von der Sozialhilfe ausgeschlossen und haben
 auf Ersuchen hin Anspruch auf Nothilfe, wenn sie bedürftig sind:
@@ -130,8 +130,7 @@ für seinen Lebensunterhalt nicht hinreichend oder nicht rechtzeitig aus
 eigenen Mitteln aufkommen kann und
 Hilfe von Dritten nicht oder nicht rechtzeitig erhalten kann.
 
-Art. 7
-Pflichten
+Art. 7 Pflichten
 1
 Personen gemäss Artikel 6 Absatz 1 haben
 a
@@ -156,29 +155,26 @@ Art. 8
 1
 Der Regierungsrat bezeichnet die für die Gewährung der Nothilfe zuständige
 Stelle der Sicherheitsdirektion durch Verordnung.
+2
+
 Er legt die Voraussetzungen für den Zugang zur Nothilfe und das Verfahren
 zur Gewährung der Nothilfe durch Verordnung fest.
-2
 
 122.20
 
 4
 
-Art. 9
-
-Antrag auf Härtefallbewilligung oder Verlängerung der Ausreisefrist
+Art. 9 Antrag auf Härtefallbewilligung oder Verlängerung der Ausreisefrist
 1
 Die zuständige Stelle der Sicherheitsdirektion beantragt der zuständigen Stelle des Bundes in Anwendung von Artikel 14 Absatz 2 und Artikel 45 Absatz 2 bis
 AsylG, dass Personen, die nach mehrjährigem Asylverfahren einen rechtskräftigen Wegweisungsentscheid erhalten, ein bestehendes Lehrverhältnis abschliessen können. Die Voraussetzungen des Bundesrechts sind dabei zu berücksichtigen.
 
 3.2.2 Aufgabenübertragung
-Art. 10
-Umfang und Leistungserbringerin
+Art. 10 Umfang und Leistungserbringerin
 1
 Die zuständige Stelle der Sicherheitsdirektion kann die Gewährung der Nothilfe durch Leistungsverträge ganz oder teilweise an geeignete öffentliche oder
 private Trägerschaften übertragen.
-Art. 11
-Voraussetzungen
+Art. 11 Voraussetzungen
 1
 Die Aufgabenübertragung gemäss Artikel 10 Absatz 1 setzt voraus, dass
 a
@@ -189,42 +185,39 @@ b
 die Betriebsführung sichergestellt ist.
 2
 Der Regierungsrat kann weitere Anforderungen und Bedingungen für den Abschluss eines Leistungsvertrags durch Verordnung festlegen.
-Art. 12
-Zuweisungen und Verfahren
+Art. 12 Zuweisungen und Verfahren
 1
 Die zuständige Stelle der Sicherheitsdirektion weist den Trägerschaften Personen gemäss Artikel 6 Absatz 1 zu.
-Die Trägerschaften können im Rahmen der ihnen übertragenen Kompetenzen Verfügungen erlassen.
 2
 
+Die Trägerschaften können im Rahmen der ihnen übertragenen Kompetenzen Verfügungen erlassen.
 3
 
 Über Beschwerden entscheidet die Sicherheitsdirektion.
 
-Im Übrigen gelten die Bestimmungen des Gesetzes vom 23. Mai 1989 über
-die Verwaltungsrechtspflege (VRPG)1).
 4
 
-Art. 13
-Aufsicht
+Im Übrigen gelten die Bestimmungen des Gesetzes vom 23. Mai 1989 über
+die Verwaltungsrechtspflege (VRPG)7).
+Art. 13 Aufsicht
 1
 Die Trägerschaften unterstehen der Aufsicht der zuständigen Stelle der Sicherheitsdirektion.
-1)
+2
 
+7)
+
+Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 BSG 155.21
 
 5
-2
 
 122.20
-Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 
-Art. 14
-Prüfung und Kontrolle
+Art. 14 Prüfung und Kontrolle
 1
 Die zuständige Stelle der Sicherheitsdirektion überprüft periodisch, ob
 die Trägerschaften die gesetzlichen Voraussetzungen erfüllen und ihre Leistungen effizient und in guter Qualität erbringen.
-Art. 15
-Pflichten
+Art. 15 Pflichten
 1
 Soweit dies für die Wahrnehmung der Aufsicht erforderlich ist und ohne dass
 sie von allfälligen besonderen Geheimhaltungspflichten entbunden werden
@@ -246,8 +239,7 @@ jede Unterstützung zu gewähren, die für die Wahrnehmung der Aufsicht
 erforderlich ist.
 
 3.3 Umfang
-Art. 16
-Inhalt und Grenzen
+Art. 16 Inhalt und Grenzen
 1
 Die Nothilfeleistungen beschränken sich grundsätzlich auf das verfassungsrechtliche Minimum.
 2
@@ -255,28 +247,26 @@ Die Nothilfeleistungen beschränken sich grundsätzlich auf das verfassungsrecht
 Sie werden in der Regel in Form von Sachleistungen ausgerichtet und beinhalten
 a
 b
-c
-d
-
-1)
 
 die Unterbringung in einer Kollektivunterkunft,
 die Bereitstellung von Nahrung und Abgabe von Hygieneartikeln im Umfang der tiefsten Stufe, welche die Gesetzgebung über die Sozialhilfe im
 Asyl- und Flüchtlingsbereich vorsieht,
+c
 die Leistungen aus der obligatorischen Krankenversicherung gemäss
-Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG) 1),
+Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)8),
+d
 Kleidungsstücke und andere Sachmittel bei dringendem und nachgewiesenem Bedarf.
+3
+Leistungen werden nicht rückwirkend ausgerichtet.
+8)
+
 SR 832.10
 
 122.20
-3
 
 6
 
-Leistungen werden nicht rückwirkend ausgerichtet.
-
-Art. 17
-Besondere Bedürfnisse
+Art. 17 Besondere Bedürfnisse
 1
 Bei unbegleiteten Minderjährigen und bei anderen besonders verletzlichen
 Personen werden die Nothilfeleistungen individuell aufgrund der besonderen
@@ -285,46 +275,46 @@ Betreuung.
 2
 
 Bei unbegleiteten Minderjährigen ist den besonderen Bedürfnissen und Anforderungen an das Kindswohl Rechnung zu tragen.
-Art. 18
-Kostengünstige Lösungen
+Art. 18 Kostengünstige Lösungen
 1
 Bei der Gewährung der Nothilfe gemäss Artikel 16 und der Leistungen gemäss Artikel 17 sind kostengünstige Lösungen zu wählen.
 
 3.4 Unterbringung im Allgemeinen *
-Art. 19
-Normale Lage
+Art. 19 Normale Lage
 1
 Die zuständige Stelle der Sicherheitsdirektion sorgt in Zusammenarbeit mit
 der Gesundheits-, Sozial- und Intergrationsdirektion sowie den Trägerschaften für eine ausreichende Anzahl an geeigneten temporären und dauerhaften
 Unterkünften für Personen in Nothilfe und schafft angemessene Reserven.
-Sie orientiert sich dabei an den Prognosen der Bundesbehörden zur Entwicklung der Asylgesuche.
 2
 
+Sie orientiert sich dabei an den Prognosen der Bundesbehörden zur Entwicklung der Asylgesuche.
 3
 
 Die Gemeinden sowie die Regierungsstatthalterinnen und Regierungsstatthalter werden frühzeitig in die Suche nach Unterkünften einbezogen und wirken
 aktiv mit.
-Der Regierungsrat kann den Regierungsstatthalterinnen und Regierungsstatthaltern Aufgaben gemäss Absatz 1 und die Koordination gemäss Artikel 23 Absatz 1 übertragen.
 4
 
-Art. 20
-Angespannte Lage
+Der Regierungsrat kann den Regierungsstatthalterinnen und Regierungsstatthaltern Aufgaben gemäss Absatz 1 und die Koordination gemäss Artikel 23 Absatz 1 übertragen.
+Art. 20 Angespannte Lage
 1
 Die Massnahmen in angespannten Lagen richten sich nach Artikel 30 SAFG.
 2
 
 Der Regierungsrat berücksichtigt dabei den Platzbedarf im Nothilfebereich.
 
+Art. 21 Notlage
+1
+In Notlagen kommen die Bestimmungen des Kantonalen Bevölkerungsschutz- und Zivilschutzgesetzes vom 19. März 2014 (KBZG)9) zur Anwendung.
+
+9)
+
+BSG 521.1
+
 7
 
 122.20
 
-Art. 21
-Notlage
-1
-In Notlagen kommen die Bestimmungen des Kantonalen Bevölkerungsschutz- und Zivilschutzgesetzes vom 19. März 2014 (KBZG) 1) zur Anwendung.
-Art. 22
-Anforderungen
+Art. 22 Anforderungen
 1
 Die Nothilfeunterkünfte müssen durch ihre Lage, Grösse und Beschaffenheit
 a
@@ -335,13 +325,13 @@ b
 betriebswirtschaftlich möglichst sinnvolle Einheiten bilden.
 2
 Der Regierungsrat regelt das Nähere durch Verordnung und kann weitere Kriterien für die Unterbringung von Personen gemäss Artikel 6 Absatz 1 festlegen.
-Art. 23
-Information und Koordination
+Art. 23 Information und Koordination
 1
 Die zuständige Stelle der Sicherheitsdirektion stellt den Gemeinden die notwendigen Informationen bereit und koordiniert die Zusammenarbeit.
 
 3.4a Freiwillige Unterbringung bei Privaten *
-Art. 23a * Voraussetzungen
+Art. 23a *
+Voraussetzungen
 1
 Privat untergebracht werden können volljährige Einzelpersonen oder Familien
 gemäss Artikel 6 Absatz 1,
@@ -360,30 +350,27 @@ Die Frist von zwei Jahren gemäss Absatz 1 Buchstabe b kann verkürzt werden, we
 Private können Personen gemäss Absatz 1 mit Einverständnis der zuständigen Stelle der Sicherheitsdirektion freiwillig und ohne Entschädigung im gleichen Haushalt oder an gleicher Wohnadresse unterbringen, wenn
 a
 b
-
-1)
+c
 
 sie über ausreichend Wohnraum verfügen,
 sie einen guten strafrechtlichen und finanziellen Leumund geniessen,
-
-BSG 521.1
-
-122.20
-
-8
-
-c
-
 die Möglichkeit einer Kontaktnahme mit der Person gemäss Absatz 1
 durch die zuständige Stelle der Sicherheitsdirektion jederzeit gewährleistet ist,
 d
 der Wegweisungsvollzug dadurch nicht erschwert wird.
 4
 Pro Haushalt oder Wohnadresse kann nur eine Einzelperson oder eine Familieneinheit untergebracht werden.
-Art. 23b * Kein Anspruch
+
+122.20
+
+8
+
+Art. 23b *
+Kein Anspruch
 1
 Es besteht kein Anspruch auf eine Unterbringung bei Privaten.
-Art. 23c * Haftungsausschluss und Vereinbarung
+Art. 23c *
+Haftungsausschluss und Vereinbarung
 1
 Der Kanton haftet weder für Schäden, die durch die privat untergebrachten
 Personen verursacht werden, noch für solche, die diese infolge der privaten
@@ -402,7 +389,8 @@ auf eine Dauer von maximal sechs Monaten befristet ist und um jeweils
 sechs Monate verlängert werden kann,
 von ihnen fristlos aufgelöst werden kann.
 
-Art. 23d * Rechte und Pflichten
+Art. 23d *
+Rechte und Pflichten
 1
 Privat untergebrachte Personen
 a
@@ -415,58 +403,61 @@ beachten die ihnen durch Gesetz und Verordnung auferlegten Pflichten.
 2
 Die zuständige Stelle der Sicherheitsdirektion legt die Form und die Periodizität der Bargeldauszahlung individuell fest. In der Regel erfolgt die Auszahlung
 monatlich.
-Art. 23e * Folgen bei Pflichtverletzungen
+Art. 23e *
+Folgen bei Pflichtverletzungen
 1
 Erfüllen die privat untergebrachten Personen oder die Privaten die Voraussetzungen für eine private Unterbringung oder ihre Pflichten ganz oder teilweise
 nicht oder nicht mehr, kann die zuständige Stelle der Sicherheitsdirektion die
 Vereinbarung fristlos auflösen.
 
+3.5 Kosten
+Art. 24 Entschädigung
+1
+Der Kanton richtet den Standortgemeinden eine angemessene Entschädigung für die Nutzung von kommunalen Einrichtungen bei der Unterbringung
+von Personen gemäss Artikel 6 Absatz 1 aus.
+
 9
 
 122.20
 
-3.5 Kosten
-Art. 24
-Entschädigung
-1
-Der Kanton richtet den Standortgemeinden eine angemessene Entschädigung für die Nutzung von kommunalen Einrichtungen bei der Unterbringung
-von Personen gemäss Artikel 6 Absatz 1 aus.
-Art. 25
-Kostenersatz an Dritte
+Art. 25 Kostenersatz an Dritte
 1
 Wer Personen gemäss Artikel 6 Absatz 1 ohne Auftrag des Kantons unterstützt oder medizinisch versorgt, hat keinen Anspruch auf Ersatz der Kosten.
 2
 
 Leistungen für medizinische Notfälle können der zuständigen Stelle der Sicherheitsdirektion in Rechnung gestellt werden.
-Art. 26
-Finanzierung
+Art. 26 Finanzierung
 1
 Die mit dem Vollzug dieses Gesetzes anfallenden Nothilfekosten gemäss Artikel 16 und 17 werden dem Lastenausgleich Sozialhilfe zugeführt, soweit sie
 nicht durch Beiträge des Bundes gedeckt sind.
+2
+
 Der Regierungsrat bewilligt die Ausgaben für Nothilfeleistungen gemäss Artikel 16 und für die Sicherheit bei Unterbringungen gemäss Artikel 16 Absatz 2
 Buchstabe a abschliessend. Die zuständige Kommission des Grossen Rates
 ist periodisch in geeigneter Weise zu informieren.
-2
-
 3
 
 Für die Ausgaben und Leistungen gemäss Artikel 17 gelten die Bestimmungen gemäss Artikel 42 und 43 SAFG sinngemäss.
-Art. 27
-Rückerstattung
+Art. 27 Rückerstattung
 1
 Die Rückerstattung von bezogenen Nothilfeleistungen richtet sich nach den
 Bestimmungen des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe
-(Sozialhilfegesetz, SHG)1).
+(Sozialhilfegesetz, SHG)10).
 
 4 Förderung der freiwilligen Ausreise und Rückkehrhilfe
 Art. 28
 1
 Die zuständige Stelle der Sicherheitsdirektion fördert die freiwillige Ausreise
 von rechtskräftig weggewiesenen Personen mit abgelaufener Ausreisefrist.
-Sie kann für ausreisewillige Personen besondere Leistungsangebote zur Vorbereitung und Erleichterung der Rückkehr in die Heimat bereitstellen.
 2
 
-1)
+Sie kann für ausreisewillige Personen besondere Leistungsangebote zur Vorbereitung und Erleichterung der Rückkehr in die Heimat bereitstellen.
+3
+
+Sie kann die Aufgaben gemäss Absatz 1 und 2 durch Leistungsverträge ganz
+oder teilweise an geeignete Trägerschaften übertragen. Die Bestimmungen gemäss Artikel 10 bis 15 gelten sinngemäss.
+
+10)
 
 BSG 860.1
 
@@ -474,13 +465,8 @@ BSG 860.1
 
 10
 
-Sie kann die Aufgaben gemäss Absatz 1 und 2 durch Leistungsverträge ganz
-oder teilweise an geeignete Trägerschaften übertragen. Die Bestimmungen gemäss Artikel 10 bis 15 gelten sinngemäss.
-3
-
 5 Anordnung der Ausschaffung und von Zwangsmassnahmen
-Art. 29
-Zuständigkeit
+Art. 29 Zuständigkeit
 1
 Die Anordnung der Ausschaffung, der Durchsuchung und der in Artikel 73 bis
 81 AIG aufgeführten Zwangsmassnahmen obliegt der zuständigen Stelle der
@@ -490,27 +476,25 @@ Sicherheitsdirektion gemäss Artikel 3 Absatz 1.
 Soweit der Regierungsrat die Verfügungskompetenz in ausländerrechtlichen
 Angelegenheiten gemäss Artikel 43 Absatz 1 an Gemeinden überträgt, kann
 auch die Zuständigkeit für die Anordnung der Ausschaffung und von Zwangsmassnahmen übertragen werden.
-Art. 30
-Verfahren
+Art. 30 Verfahren
 1
 Zwangsmassnahmen sind schriftlich anzuordnen und zu begründen.
+2
+
 Ausländische Personen, die aufgrund einer Zwangsmassnahme inhaftiert
 werden, sind in einer ihnen verständlichen Sprache über die Gründe der Haft
 und über die ihnen zustehenden Rechte zu unterrichten.
-2
-
 3
 
 Eltern mit Kindern und Jugendlichen unter 15 Jahren werden nicht inhaftiert.
 
-Art. 31
-Rechtsschutz
+Art. 31 Rechtsschutz
 1
 Zuständige richterliche Behörde gemäss Artikel 70 und 73 bis 81 AIG ist das
 kantonale Zwangsmassnahmengericht.
-Die Entscheide des kantonalen Zwangsmassnahmengerichts können mit Beschwerde beim Verwaltungsgericht angefochten werden.
 2
 
+Die Entscheide des kantonalen Zwangsmassnahmengerichts können mit Beschwerde beim Verwaltungsgericht angefochten werden.
 3
 
 Das Verfahren vor dem Verwaltungsgericht richtet sich unter Vorbehalt der
@@ -523,21 +507,19 @@ Die Beschwerde hat keine aufschiebende Wirkung.
 
 6 Vollzug freiheitsentziehender Zwangsmassnahmen des
 Ausländerrechts
-Art. 32
-Vollzug
+Art. 32 Vollzug
 1
 Die zuständige Stelle der Sicherheitsdirektion vollzieht die freiheitsentziehenden Zwangsmassnahmen des Ausländerrechts in geeigneten Räumlichkeiten.
+2
+
+Die Bestimmungen der Justizvollzugsgesetzgebung finden Anwendung, soweit dies mit dem Zweck des Freiheitsentzugs vereinbar ist und nachfolgend
+keine besonderen Regelungen getroffen werden.
 
 11
 
 122.20
 
-Die Bestimmungen der Justizvollzugsgesetzgebung finden Anwendung, soweit dies mit dem Zweck des Freiheitsentzugs vereinbar ist und nachfolgend
-keine besonderen Regelungen getroffen werden.
-2
-
-Art. 33
-Rechte der Eingewiesenen
+Art. 33 Rechte der Eingewiesenen
 1
 Die Eingewiesenen haben Anspruch auf täglich mindestens eine Stunde Aufenthalt im Freien.
 2
@@ -556,15 +538,13 @@ eine angemessene Arbeit angeboten.
 
 Den Bedürfnissen von Personen gemäss Artikel 17 Absatz 1 und Familien mit
 Kindern ist bei der Ausgestaltung des Vollzugs Rechnung zu tragen.
-Art. 34
-Sicherheit und Ordnung
+Art. 34 Sicherheit und Ordnung
 1
 Die Bestimmungen der Justizvollzugsgesetzgebung zu Sicherheit und Ordnung sind anwendbar, soweit dies mit dem Zweck des Freiheitsentzugs vereinbar ist.
-Die Artikel 28, 30 und 40 des Gesetzes vom 23. Januar 2018 über den Justizvollzug (Justizvollzugsgesetz, JVG)1) sind nicht anwendbar.
 2
 
-Art. 35
-Rechtsschutz
+Die Artikel 28, 30 und 40 des Gesetzes vom 23. Januar 2018 über den Justizvollzug (Justizvollzugsgesetz, JVG)11) sind nicht anwendbar.
+Art. 35 Rechtsschutz
 1
 Gegen Verfügungen der Leitung der Vollzugseinrichtung können die Eingewiesenen Beschwerde bei der Sicherheitsdirektion führen.
 2
@@ -574,12 +554,11 @@ Entscheide der Sicherheitsdirektion können mit Beschwerde beim Verwaltungsgeric
 
 Die Beschwerde hat keine aufschiebende Wirkung.
 
-Art. 36
-Ausführungsbestimmungen
+Art. 36 Ausführungsbestimmungen
 1
 Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 
-1)
+11)
 
 BSG 341.1
 
@@ -588,15 +567,13 @@ BSG 341.1
 12
 
 7 Datenschutz
-Art. 37
-Bearbeitung von Personendaten
+Art. 37 Bearbeitung von Personendaten
 1
 Die für den Vollzug der Aufgaben gemäss diesem Gesetz zuständigen Stellen
 des Kantons und der Gemeinden sowie die mit Aufgaben gemäss diesem Gesetz beauftragten Trägerschaften können Personendaten, einschliesslich besonders schützenswerter Daten, von Ausländerinnen und Ausländern sowie
 von an Verfahren gemäss diesem Gesetz beteiligten Dritten bearbeiten oder
 bearbeiten lassen, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist.
-Art. 38
-Datenbekanntgabe
+Art. 38 Datenbekanntgabe
 1
 Die für den Vollzug dieses Gesetzes zuständigen Stellen des Kantons und
 der Gemeinden sowie die mit Aufgaben gemäss diesem Gesetz beauftragten
@@ -608,19 +585,17 @@ Aufgabe erforderlich sind.
 
 Im Übrigen richtet sich die Bekanntgabe von Personendaten durch die für den
 Vollzug dieses Gesetzes zuständigen Behörden nach den ausländer- und asylrechtlichen Bestimmungen des Bundesrechts und der kantonalen Datenschutzgesetzgebung.
-Art. 39
-Schweigepflicht, Mitteilungen an Dritte und Auskunftspflichten
+Art. 39 Schweigepflicht, Mitteilungen an Dritte und Auskunftspflichten
 1
 Die Bestimmungen des SHG über die Schweigepflicht, Mitteilungen an Behörden und Private sowie Auskunftspflichten gelten beim Vollzug der Nothilfe gemäss diesem Gesetz sinngemäss.
-Art. 40
-Datenbearbeitungssysteme
+Art. 40 Datenbearbeitungssysteme
 1
 Personendaten über die Gewährung der Nothilfe und der Rückkehrhilfe werden im Datenbearbeitungssystem gemäss Artikel 48 SAFG bearbeitet.
+2
+
 Für den Betrieb, die elektronischen Zugriffsrechte, die Verantwortlichkeiten
 und den Datenschutz sind die Bestimmungen des SAFG sowie diejenigen zur
 Informationssicherheit und zum Datenschutz anwendbar.
-2
-
 3
 
 Für die Datenbearbeitungssysteme zum Vollzug des AIG und AsylG gelten im
@@ -647,14 +622,13 @@ Ausführungsbestimmungen.
 
 10 Übergangsbestimmungen
 10.1 Vollzug des AIG
-Art. 43
-Verfügungskompetenz
+Art. 43 Verfügungskompetenz
 1
 Der Regierungsrat kann durch Verordnung vorsehen, dass Gemeinden, denen die Verfügungskompetenz zum Vollzug des AIG vor Inkrafttreten dieses
 Gesetzes durch Verordnung ganz oder teilweise übertragen wurde, diese Kompetenz weiterhin ausüben können, wenn sie über die erforderlichen Ressourcen und das erforderliche Fachwissen verfügen.
-Es besteht kein Rechtsanspruch auf eine Aufgabenübertragung gemäss Absatz 1. Eine allfällige Übertragung wird vom Kanton nicht entschädigt.
 2
 
+Es besteht kein Rechtsanspruch auf eine Aufgabenübertragung gemäss Absatz 1. Eine allfällige Übertragung wird vom Kanton nicht entschädigt.
 3
 
 Gegen Verfügungen der Gemeinden kann bei der Sicherheitsdirektion Beschwerde geführt werden. Im Übrigen richtet sich das Beschwerdeverfahren
@@ -664,44 +638,41 @@ nach den Bestimmungen des VRPG.
 
 14
 
-Art. 44
-Weitere Befugnisse
+Art. 44 Weitere Befugnisse
 1
 Mit der Kompetenzübertragung gemäss Artikel 43 Absatz 1 können die
 Gemeinden, die am 31. Dezember 2007 über ein kommunales Polizeikorps
-verfügt haben, zum Vollzug des AIG und in Koordination mit der Kantonspolizei Einvernahmen gemäss Artikel 142 Absatz 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) 1) unter Beachtung der strafprozessualen Vorgaben durchführen und zu diesem Zweck polizeiliche Vorladungen gemäss Artikel 206 StPO erlassen.
+verfügt haben, zum Vollzug des AIG und in Koordination mit der Kantonspolizei Einvernahmen gemäss Artikel 142 Absatz 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO)12) unter Beachtung der strafprozessualen Vorgaben durchführen und zu diesem Zweck
+polizeiliche Vorladungen gemäss Artikel 206 StPO erlassen.
 2
 
 Die Mitarbeiterinnen und Mitarbeiter der Gemeinden, die Massnahmen gemäss Absatz 1 vollziehen, müssen über eine polizeiliche oder eine dieser
 gleichwertige Ausbildung verfügen. Sie sind der zuständigen Stelle der Sicherheitsdirektion zu melden.
-Art. 45
-Aufsicht
+Art. 45 Aufsicht
 1
 Die Aufsicht richtet sich nach Artikel 5.
 
 10.2 Gewährung der Nothilfe
-Art. 46
-Überprüfung besonderer Unterbringungen
+Art. 46 Überprüfung besonderer Unterbringungen
 1
 Die zuständige Stelle der Sicherheitsdirektion überprüft innert sechs Monaten
 nach Inkrafttreten dieses Gesetzes die Situation von Personen gemäss Artikel
 6 Absatz 1, die Nothilfeleistungen beziehen, die erheblich über den Leistungsumfang gemäss Artikel 16 Absatz 1 und 2 hinausgehen, namentlich weil sie in
 individuellen Unterkünften oder spezialisierten Einrichtungen untergebracht
 sind.
-Bis zum Abschluss der Überprüfung können die Personen gemäss Artikel 6
-Absatz 1 in der besonderen Unterbringung verbleiben.
 2
 
+Bis zum Abschluss der Überprüfung können die Personen gemäss Artikel 6
+Absatz 1 in der besonderen Unterbringung verbleiben.
 3
 
 Beschwerden gegen Umplatzierungen haben keine aufschiebende Wirkung.
 
-Art. 47
-Leistungsverträge
+Art. 47 Leistungsverträge
 1
 Nach bisherigem Recht geschlossene Leistungsverträge behalten nach Inkrafttreten dieses Gesetzes ihre Gültigkeit bis zur vertraglich vereinbarten Beendigung.
 
-1)
+12)
 
 SR 312.0
 
@@ -709,35 +680,32 @@ SR 312.0
 
 122.20
 
-Art. 48
-Ausgleich der Lastenverschiebung
+Art. 48 Ausgleich der Lastenverschiebung
 1
 Die Lastenverschiebung zwischen dem Kanton und den Gemeinden von einer
 Million Franken pro Jahr als Folge der Regelung in Artikel 26 Absatz 1 wird ab
 dem Zeitpunkt des Inkrafttretens dieses Gesetzes dem Lastenausgleich gemäss Artikel 29b des Gesetzes vom 27. November 2000 über den Finanz- und
-Lastenausgleich (FILAG)1) angerechnet.
+Lastenausgleich (FILAG)13) angerechnet.
 
 11 Schlussbestimmungen
-Art. 49
-Änderung von Erlassen
+Art. 49 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 a
+
+Gesetz vom 11. Juni 2009 über die Organisation der Gerichtsbehörden
+und der Staatsanwaltschaft (GSOG)14),
+Volksschulgesetz vom 19. März 1992 (VSG)15),
+Gesetz vom 27. November 2000 über den Finanz- und Lastenausgleich
+(FILAG)16).
+
 b
 c
 
-Gesetz vom 11. Juni 2009 über die Organisation der Gerichtsbehörden
-und der Staatsanwaltschaft (GSOG)2),
-Volksschulgesetz vom 19. März 1992 (VSG)3),
-Gesetz vom 27. November 2000 über den Finanz- und Lastenausgleich
-(FILAG)4).
-
-Art. 50
-Aufhebung eines Erlasses
+Art. 50 Aufhebung eines Erlasses
 1
 Das Einführungsgesetz vom 20. Januar 2009 zum Ausländer- und zum Asylgesetz (EG AuG und AsylG; BSG 122.20) wird aufgehoben.
-Art. 51
-Inkrafttreten
+Art. 51 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 2
@@ -748,15 +716,15 @@ Bern, 9. Dezember 2019
 
 RRB Nr. 592 vom 20. Mai 2020:
 Inkraftsetzung auf den 1. Juli 2020
-1)
-2)
-3)
-4)
+13)
 
 BSG 631.1
 BSG 161.1
+15)
 BSG 432.210
+16)
 BSG 631.1
+14)
 
 Im Namen des Grossen Rates
 Der Präsident: Zaugg-Graf
@@ -776,6 +744,8 @@ Beschluss
 09.03.2022
 09.03.2022
 09.03.2022
+05.09.2023
+05.09.2023
 
 Inkrafttreten
 01.07.2020
@@ -786,6 +756,8 @@ Inkrafttreten
 01.11.2022
 01.11.2022
 01.11.2022
+01.02.2024
+01.02.2024
 
 Element
 Erlass
@@ -796,10 +768,14 @@ Art. 23b
 Art. 23c
 Art. 23d
 Art. 23e
+Titel 2a
+Art. 5a
 
 Änderung
 Erstfassung
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -816,6 +792,8 @@ BAG-Fundstelle
 22-070
 22-070
 22-070
+24-008
+24-008
 
 17
 
@@ -824,6 +802,8 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Titel 2a
+Art. 5a
 Titel 3.4
 Titel 3.4a
 Art. 23a
@@ -834,6 +814,8 @@ Art. 23e
 
 Beschluss
 09.12.2019
+05.09.2023
+05.09.2023
 09.03.2022
 09.03.2022
 09.03.2022
@@ -844,6 +826,8 @@ Beschluss
 
 Inkrafttreten
 01.07.2020
+01.02.2024
+01.02.2024
 01.11.2022
 01.11.2022
 01.11.2022
@@ -854,6 +838,8 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -864,6 +850,8 @@ eingefügt
 
 BAG-Fundstelle
 20-055
+24-008
+24-008
 22-070
 22-070
 22-070
