@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/824"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente l'igiene nella produzione lattiera (OIgPL)"
 short: "OIgPL"
 lang: "it"
-version: "2020-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20201208/it/xml/fedlex-data-admin-ch-eli-cc-2005-824-20201208-it-xml-2.xml"
+version: "2024-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2005-824-20240201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Ordinanza del DFI<br>concernente l’igiene nella produzione lattiera
 
 (OIgPL)
 
-del 23 novembre 2005 (Stato 8 dicembre 2020) (Stato 8 dicembre 2020)
+del 23 novembre 2005 (Stato 1° febbraio 2024)
 
-Il Dipartimento federale dell’interno (DFI)*[^1]*,
+Il Dipartimento federale dell’interno (DFI)[^1],
 
 visto l’articolo 2 dell’ordinanza del 20 ottobre 2010[^2] sul controllo del latte;<br>visto l’articolo 7 capoverso 1 dell’ordinanza del 23 novembre 2005[^3] concernente la produzione primaria;[^4]
 
@@ -136,7 +136,7 @@ Se il latte non soddisfa le esigenze di cui all’articolo 8, i laboratori di pr
 
 <sup>3</sup> Il latte di animali che presentano segni clinici di una malattia delle mammelle può essere utilizzato quale derrata alimentare unicamente secondo le istruzioni di un veterinario.
 
-<sup>4</sup> Il colostro ai sensi dell’articolo 66*a* dell’ordinanza del DFI del 23 novembre 2005[^15] sulle derrate alimentari di origine animale, munto nei cinque giorni dopo il parto, può essere commercializzato. Il colostro deve essere separato dal resto del latte e consegnato con la relativa designazione. È vietato mescolare il colostro con il latte. Le esigenze d’igiene per la produzione lattiera valgono analogamente per il colostro.[^16]
+<sup>4</sup> ...[^15] Il colostro deve essere separato dal resto del latte e consegnato con la relativa designazione. È vietato mescolare il colostro con il latte. Le esigenze d’igiene per la produzione lattiera valgono analogamente per il colostro.[^16]
 
 # Sezione 5: Produzione del latte
 
@@ -174,13 +174,13 @@ Se il latte non soddisfa le esigenze di cui all’articolo 8, i laboratori di pr
 
 <sup>3</sup> Se la fornitura ha luogo una volta al giorno, il latte deve essere raffreddato immediatamente dopo la mungitura in modo da raggiungere, entro due ore, una temperatura uguale o inferiore a 8 °C e immagazzinato a detta temperatura.
 
-<sup>4</sup> Se la fornitura avviene ogni due giorni, il latte deve essere raffreddato ad una temperatura uguale o inferiore a 6 °C e immagazzinato a tale temperatura.
+<sup>4</sup> Se la fornitura non avviene ogni giorno, il latte deve essere raffreddato a una temperatura uguale o inferiore a 6 °C e immagazzinato a tale temperatura.[^18]
 
 <sup>5</sup> Il produttore deve verificare regolarmente il tempo di raffreddamento e la temperatura d’immagazzinamento. Durante il raffreddamento e l’immagazzinamento non deve verificarsi alcuna alterazione della materia grassa che possa pregiudicare la qualità del latte.
 
-<sup>6</sup> La prima mungitura può essere immagazzinata per 48 ore al massimo prima del trasporto verso l’azienda di trasformazione.
+<sup>6</sup> Nel caso del latte vaccino, la prima mungitura può essere immagazzinata per due giorni civili al massimo prima del trasporto verso l’azienda di trasformazione.[^19]
 
-<sup>7</sup> L’addetto alla trasformazione del latte può fissare temperature di raffreddamento diverse per la fabbricazione di formaggi. La temperatura d’immagazzinamento non può però oltrepassare i 18 °C. Non appena la temperatura di immagazzinamento oltrepassa gli 8 °C la trasformazione deve effettuarsi al più tardi 24 ore dopo l’ultima mungitura. La sicurezza alimentare deve essere garantita in ogni momento.[^18]
+<sup>7</sup> L’addetto alla trasformazione del latte può fissare temperature di raffreddamento diverse per la fabbricazione di formaggi. La temperatura d’immagazzinamento non può però oltrepassare i 18 °C. Non appena la temperatura di immagazzinamento oltrepassa gli 8 °C la trasformazione deve effettuarsi al più tardi 24 ore dopo l’ultima mungitura.[^20]
 
 ###### Art. 15 Trasporto del latte
 
@@ -204,7 +204,7 @@ Le superfici dei materiali che entrano in contatto con il latte devono essere:
 
 <sup>2</sup> Dopo l’impiego, le superfici devono essere pulite e, se necessario, disinfettate.
 
-<sup>3</sup> Dopo ogni viaggio, o ogni serie di viaggi se il lasso di tempo tra lo scarico e il carico successivo è estremamente contenuto, ma ad ogni modo almeno una volta al giorno, i contenitori e i bidoni usati per il trasporto del latte crudo devono essere puliti e disinfettati prima di una loro riutilizzazione. Non è necessario pulire i recipienti e i bidoni ogni giorno se la fornitura del latte avviene ogni due giorni.
+<sup>3</sup> Dopo ogni viaggio, i contenitori e i bidoni usati per il trasporto del latte crudo devono essere puliti e disinfettati. Se viene fornito latte più volte al giorno e il lasso di tempo tra lo scarico e il carico successivo è estremamente contenuto, è sufficiente una pulizia e una disinfezione giornaliera dopo diversi viaggi.[^21]
 
 ###### Art. 17 Locali per la pulizia
 
@@ -231,7 +231,7 @@ L’acqua usata per pulire e per risciacquare deve essere di qualità analoga al
 
 <sup>2</sup> Gli accessori utilizzati per pulire le attrezzature per il latte non possono essere destinati ad altri scopi.
 
-###### Art. 21[^19] Manutenzione
+###### Art. 21[^22] Manutenzione
 
 I produttori devono provvedere al funzionamento ineccepibile dell’impianto per la mungitura. La manutenzione dell’impianto di mungitura deve essere svolta da un esperto almeno una volta all’anno, e, se si tratta di un’azienda di estivazione, almeno una volta ogni due anni, conformemente a norme internazionalmente riconosciute. Le schede relative alla manutenzione vanno conservate per tre anni.
 
@@ -273,7 +273,7 @@ Se il latte è immagazzinato in una cisterna chiusa, essa va collocata in un luo
 
 ###### Art. 26 Diritto previdente: abrogazione
 
-L’ordinanza del DFE del 13 aprile 1999[^20] sull’assicurazione della qualità nella produzione lattiera è abrogata.
+L’ordinanza del DFE del 13 aprile 1999[^23] sull’assicurazione della qualità nella produzione lattiera è abrogata.
 
 ###### Art. 27 Entrata in vigore
 
@@ -299,8 +299,7 @@ Al bestiame da latte e agli animali tenuti nelle stalle del bestiame da latte è
 - – semi di crocifere ad eccezione della colza,
 - – semi di ortaggi ad eccezione di piselli proteici, favette e fave di soia,
 - – cascami di ortaggi ad eccezione degli ortaggi di cui al numero 2,
-- – porro, cipolla, aglio e altre *allioideae*,
-- – alimenti che non soddisfano i requisiti dell’ordinanza del 10 giugno 1999[^21] sul libro dei prodotti destinati all’alimentazione degli animali,
+- – alimenti che non soddisfano i requisiti dell’ordinanza del 10 giugno 1999[^24] sul libro dei prodotti destinati all’alimentazione degli animali,
 - – alimenti composti non destinati al bestiame da latte.
 
 ## 2 Alimenti per animali ammessi in quantità limitate
@@ -320,7 +319,7 @@ La somministrazione di siero e di altri sottoprodotti liquidi del latte deve sod
 - – I prodotti devono essere somministrati all’esterno della stalla e dell’area di mungitura.
 - – L’area riservata al foraggiamento deve essere stabile, facile da pulire e provvista di un deflusso nella fossa del liquame. Le aziende d’estivazione possono essere dotate di un deflusso per infiltrazione a condizione che siano rispettate le prescrizioni sulla protezione delle acque; la zona di infiltrazione non deve essere accessibile agli animali.
 - – Gli abbeveratoi e i recipienti per l’immagazzinamento devono essere di acciaio al cromo-nickel o di materia plastica.
-- – Il siero e altri sottoprodotti liquidi del latte devono essere sottoposti a un trattamento termico prima di essere somministrati conformemente alle prescrizioni dell’allegato 5 numero 31*a* dell’ordinanza del 25 maggio 2011[^22] concernente l’eliminazione dei sottoprodotti di origine animale.
+- – Il siero e altri sottoprodotti liquidi del latte devono essere sottoposti a un trattamento termico prima di essere somministrati conformemente alle prescrizioni dell’allegato 5 numero 31*a* dell’ordinanza del 25 maggio 2011[^25] concernente l’eliminazione dei sottoprodotti di origine animale.
 - – I recipienti per il trasporto del latte possono essere utilizzati per il ritiro ma non per l’immagazzinamento di siero e di altri sottoprodotti liquidi del latte. Subito dopo il trasporto vanno puliti e disinfettati.
 - – I recipienti per l’immagazzinamento e il trasporto devono essere puliti e disinfettati, dopo lo svuotamento, almeno una volta alla settimana.
 - – È proibito alimentare gli animali mediante abbeveratoi automatici.
@@ -405,11 +404,14 @@ Per il foraggiamento con insilati ad animali che non siano animali in lattazione
 [^12]: Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2008, in vigore dal 1° mar. 2008 (RU 2008 567).
 [^13]: Introdotto dal n. I dell’O del DFI del 20 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5025).
 [^14]: Abrogata dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2545).
-[^15]: [RU 2005 6043, 2006 4949 n. II, 2008 1009 n. II e III 6037 n. II e III, 2009 2019 n. II, 2010 4637, 2013 4969 n. II. RU 2017 973 art. 105]. Vedi ora l’O del 16 dic. 2016 (RS 817.022.108).
+[^15]: Per. abrogato dal n. I dell’O del DFI dell’8 dic. 2023, con effetto dal 1° feb. 2024 (RU 2023 832).
 [^16]: Introdotto dal n. I dell’O del DFI del 13 feb. 2008, in vigore dal 1° mar. 2008 (RU 2008 567).
 [^17]: Nuovo testo giusta il n. I dell’O del DFI del 12 mag. 2017, in vigore dal 1° giu. 2017 (RU 2017 3213).
-[^18]: Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2008, in vigore dal 1° mar. 2008 (RU 2008 567).
-[^19]: Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2008, in vigore dal 1° mar. 2008 (RU 2008 567).
-[^20]: [RU 1999 1930, 2000 2707, 2003 343, 2004 4093]
-[^21]: [RU 1999 2084, 2002 4313, 2003 5467, 2005 981 6655, 2006 5213 n. II 5217 all. n. 7, 2007 4477 V n. 21, 2008 3663 n. II III, 2009 2853 n. II, 2010 381 2511. RU 2011 5699 art. 22]. Vedi ora: l’O del DEFR del 26 ott. 2011, in vigore dal 1° gen. 2012(RS 916.307.1).
-[^22]: RS 916.441.22
+[^18]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 832).
+[^19]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 832).
+[^20]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 832).
+[^21]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 832).
+[^22]: Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2008, in vigore dal 1° mar. 2008 (RU 2008 567).
+[^23]: [RU 1999 1930, 2000 2707, 2003 343, 2004 4093]
+[^24]: [RU 1999 2084, 2002 4313, 2003 5467, 2005 981 6655, 2006 5213 n. II 5217 all. n. 7, 2007 4477 V n. 21, 2008 3663 n. II III, 2009 2853 n. II, 2010 381 2511. RU 2011 5699 art. 22]. Vedi ora: l’O del DEFR del 26 ott. 2011, in vigore dal 1° gen. 2012(RS 916.307.1).
+[^25]: RS 916.441.22
