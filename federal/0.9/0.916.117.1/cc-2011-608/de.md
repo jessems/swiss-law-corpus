@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Internationales Kaffee-Übereinkommen von 2007 vom 28. September 2007 (mit Anlagen und Resolution)"
 lang: "de"
-version: "2022-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20220517/de/xml/fedlex-data-admin-ch-eli-cc-2011-608-20220517-de-xml-3.xml"
+version: "2024-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20240202/de/xml/fedlex-data-admin-ch-eli-cc-2011-608-20240202-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 11. September 2009
 
 Für die Schweiz in Kraft getreten am 2. Februar 2011
 
-(Stand am 17. Mai 2022)
+(Stand am 2. Februar 2024)
 
 *Präambel*
 
@@ -657,7 +657,7 @@ Geltungsbereich am 17. Mai 2022
 | Vereinigtes Königreich | 31. Dezember | 2020 B | 31. Dezember | 2020 |
 | Vietnam | 28. August | 2008 | 2. Februar | 2011 |
 | Zentralafrikanische Republik | 24. August | 2010 | 2. Februar | 2011 |
-| * Vorbehalte und Erklärungen:Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationale Kaffee-Organisation (ICO): www.ico.org > Français > À notre sujet > Accord de 2007 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge 3003 Bern, bezogen werden.<sup>a</sup> Vorläufige Anwendung des Übereinkommens seit dem 6. November 2009. |  |  |  |  |
+| * Vorbehalte und Erklärungen:Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationale Kaffee-Organisation (ICO): www.ico.org > Français eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge 3003 Bern, bezogen werden.<sup>a</sup> Vorläufige Anwendung des Übereinkommens seit dem 6. November 2009. |  |  |  |  |
 
 [^1]: AS 2011 4419
 [^2]: [AS 1965 558]
@@ -666,5 +666,5 @@ Geltungsbereich am 17. Mai 2022
 [^5]: [AS 1984 107]
 [^6]: [AS 1996 116]
 [^7]: [AS 2005 2647]
-[^8]: Mittels Resolution Nr. 473 vom 10. Sept. 2021 wurde beschlossen, die Geltungsdauer des Übereink. erneut zu verlängern bis zum 1. Febr. 2024 (AS 2022 324; 2020 6601).
+[^8]: Mittels Resolution Nr. 480 vom 28. Sept. 2023 wurde beschlossen, die Geltungsdauer des Übereink. erneut zu verlängern bis zum 1. Febr. 2026 (AS 2024 21; 2022 324; 2020 6601).
 [^9]: SR 0.111
