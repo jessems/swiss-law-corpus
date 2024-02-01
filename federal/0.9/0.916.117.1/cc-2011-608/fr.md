@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Accord international de 2007 sur le café du 28 septembre 2007 (avec annexe et résolution)"
 lang: "fr"
-version: "2022-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20220517/fr/xml/fedlex-data-admin-ch-eli-cc-2011-608-20220517-fr-xml-3.xml"
+version: "2024-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20240202/fr/xml/fedlex-data-admin-ch-eli-cc-2011-608-20240202-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 11 septembre 2009
 
 Entré en vigueur pour la Suisse le 2 février 2011
 
-(Etat le 17 mai 2022)
+(État le 2 février 2024)
 
 *Préambule*
 
@@ -645,7 +645,7 @@ Champ d’application le 17 mai 2022
 | Yémen | 14 juillet | 2010 | 2 février | 2011 |
 | Zambie | 3 août | 2011 | 3 août | 2011 |
 | Zimbabwe | 24 mai | 2012 | 24 mai | 2012 |
-| * Réserves et déclarations:Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Café (OIC): www.ico.org > Français > À notre sujet > Accord de 2007, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Application provisoire de l’accord dès le 6 novembre 2009. |  |  |  |  |
+| * Réserves et déclarations:Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Café (OIC): www.ico.org > Français, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Application provisoire de l’accord dès le 6 novembre 2009. |  |  |  |  |
 
 [^1]: RO 2011 4419
 [^2]: [RO 1965 562]
@@ -654,5 +654,5 @@ Champ d’application le 17 mai 2022
 [^5]: [RO 1984 107]
 [^6]: [RO 1996 116]
 [^7]: [RO 2005 2647]
-[^8]: Prorogé à nouveau jusqu’au 1er fév. 2024 par la résolution no 473 du 10 sept. 2021 (RO 2022 324; 2020 6601).
+[^8]: Prorogé à nouveau jusqu’au 1er fév. 2026 par la résolution no 480 du 28 sept. 2023 (RO 2024 21; 2022 324; 2020 6601).
 [^9]: RS 0.111
