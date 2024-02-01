@@ -4,14 +4,14 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Accordo internazionale del 2007 sul caffè del 28 settembre 2007 (con all. e Risoluzione)"
 lang: "it"
-version: "2022-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20220517/it/xml/fedlex-data-admin-ch-eli-cc-2011-608-20220517-it-xml-3.xml"
+version: "2024-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20240202/it/xml/fedlex-data-admin-ch-eli-cc-2011-608-20240202-it-xml-4.xml"
 format: "akn"
 ---
 
 0.916.117.1
 
-RU **2011** 4421; FF **2009** 535
+<sup></sup>RU **2011** 4421; FF **2009** 535
 
 Traduzione
 
@@ -19,7 +19,7 @@ Accordo internazionale del 2007<br>sul caffè
 
 Concluso a Londra il 28 settembre 2007<br>Approvato dall’Assemblea federale il 10 marzo 2009[^1]<br>Strumento di ratifica depositato dalla Svizzera l’11 settembre 2009<br>Entrato in vigore per la Svizzera il 2 febbraio 2011
 
-(Stato 17 maggio 2022)
+(Stato 2 febbraio 2024)
 
 *Preambolo*
 
@@ -639,7 +639,7 @@ Campo d’applicazione il 17 maggio 2022
 | Yemen | 14 luglio | 2010 | 2 febbraio | 2011 |
 | Zambia | 3 agosto | 2011 | 3 agosto | 2011 |
 | Zimbabwe | 24 maggio | 2012 | 24 maggio | 2012 |
-| * Riserve e dichiarazioni. <br>Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’ Organizzazione internazionale del Caffè: www.ico.org > Français > À notre sujet > Accord de 2007, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 <br>Berna.<sup>a</sup>Applicazione provvisoria dell’Acc. dal 6 nov. 2009. |  |  |  |  |
+| * Riserve e dichiarazioni. <br>Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’ Organizzazione internazionale del Caffè: www.ico.org > Français > À notre sujet > Accord de 2007, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 <br>Berna.<sup>a</sup> Applicazione provvisoria dell’Acc. dal 6 nov. 2009. |  |  |  |  |
 
 [^1]: RU 2011 4419
 [^2]: [RU 1965 556]
@@ -648,5 +648,5 @@ Campo d’applicazione il 17 maggio 2022
 [^5]: [RU 1984 107]
 [^6]: [RU 1996 116]
 [^7]: [RU 2005 2647]
-[^8]: Validità prorogato nuovamente fino al 1° feb. 2024 dalla risoluzione no 473 del 10 set. 2021 (RU 2022 324; 2020 6601).
+[^8]: Validità prorogata nuovamente fino al 1° feb. 2026 dalla risoluzione n. 480 del 28 set. 2023 (RU 2024 21; 2022 324; 2020 6601).
 [^9]: RS 0.111
