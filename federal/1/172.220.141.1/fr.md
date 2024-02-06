@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/190"
 title: "Règlement de prévoyance du 15 juin 2007 pour les personnes employées et les bénéficiaires de rentes de la Caisse de prévoyance de la Confédération (RPEC)"
 short: "RPEC"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/190/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-190-20240101-fr-xml-4.xml"
+version: "2024-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/190/20240207/fr/xml/fedlex-data-admin-ch-eli-cc-2012-190-20240207-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Règlement de prévoyance<br>pour les personnes employées et les bénéficiaire
 
 (RPEC)
 
-du 15 juin 2007 (État le 1<sup>er</sup> janvier 2024)
+du 15 juin 2007 (État le 7 février 2024)
 
 L’organe paritaire de la caisse de prévoyance de la Confédération (OPC),
 
@@ -1310,7 +1310,7 @@ Les dispositions pertinentes du CC, du CPC, de la LPP, de la LFLP et leurs dispo
 
 <sup>2</sup> La réduction des rentes de vieillesse suite à la perception d’une rente transitoire soumise à l’ancien droit est régie par l’ancien droit (annexe 6).
 
-<sup>3</sup> Les rentes octroyées en cas de résiliation administrative des rapports de service au sens de l’art. 32 des statuts de la CFA et de l’art. 43 des statuts de la CFP sont converties, à l’âge de référence, en rentes de vieillesse de même montant.
+<sup>3</sup> Les rentes octroyées en cas de résiliation administrative des rapports de service au sens de l’art. 32 des statuts de la CFA et de l’art. 43 des statuts de la CFP sont converties, à l’âge ordinaire de l’AVS, en rentes de vieillesse de même montant.
 
 <sup>4</sup>
 
@@ -1323,7 +1323,7 @@ Pour les rentes ayant pris naissance sous l’ancien droit qui ont été transf�
 - e.
   au calcul de surindemnisation (art. 77):
   - 1. au décès de la personne bénéficiaire d’une rente,
-  - 2. lorsque la personne bénéficiaire d’une rente atteint l’âge de référence, ou
+  - 2. lorsque la personne bénéficiaire d’une rente atteint l’âge ordinaire de l’AVS, ou
   - 3. lors d’un nouveau calcul du droit aux prestations de l’AM, de l’AA ou d’une autre assurance sociale.
 
 ###### Art. 104[^224] Supplément fixe, rente transitoire et rente de substitution AI selon l’ancien droit
@@ -1332,15 +1332,15 @@ Pour les rentes ayant pris naissance sous l’ancien droit qui ont été transf�
 
 Le droit au supplément fixe et à la rente transitoire ayant pris naissance sous l’ancien droit s’éteint:
 
-- a. au décès de la personne bénéficiaire d’une rente, mais au plus tard lorsque celle-ci atteint l’âge de référence;
-- b. lorsque le conjoint ou la conjointe d’une personne bénéficiaire d’une rente décède, mais au plus tard lorsqu’il ou elle atteint l’âge de référence, ou en cas de divorce, pour autant que la personne bénéficiaire d’une rente perçoive un supplément au sens de l’art. 29, al. 1, let. b, ch. 3, des statuts de la CFA ou de l’art. 40, al. 1, let. b, ch. 3, des statuts de la CFP, ou
+- a. au décès de la personne bénéficiaire d’une rente, mais au plus tard lorsque celle-ci atteint l’âge ordinaire de l’AVS;
+- b. lorsque le conjoint ou la conjointe d’une personne bénéficiaire d’une rente décède, mais au plus tard lorsqu’il ou elle atteint l’âge ordinaire de l’AVS, ou en cas de divorce, pour autant que la personne bénéficiaire d’une rente perçoive un supplément au sens de l’art. 29, al. 1, let. b, ch. 3, des statuts de la CFA ou de l’art. 40, al. 1, let. b, ch. 3, des statuts de la CFP, ou
 - c. lorsqu’un droit à une rente AI est octroyé pour la première fois, lorsque le droit à une rente AI est modifié, ou lorsque le service médical constate que le taux d’invalidité professionnelle a diminué ou augmenté, avec effet après l’entrée en vigueur du présent règlement.
 
 <sup>2</sup> Si le droit au supplément fixe s’éteint selon l’al. 1, let. c, la personne bénéficiaire d’une rente d’invalidité ayant pris naissance avant le 1<sup>er</sup> juin 2003 a droit à une rente de substitution AI, calculée selon le présent règlement, en fonction du taux d’invalidité professionnelle encore existant. Il en va de même lorsque la personne n’avait pas droit à un supplément fixe et que le droit à une rente AI est diminué pour la première fois, avec effet après l’entrée en vigueur du présent règlement.
 
 <sup>3</sup> En cas de diminution du taux d’invalidité professionnelle suite à une décision de l’AI ou du service médical avec effet après l’entrée en vigueur du présent règlement, le montant de la rente de substitution AI ayant pris naissance sous l’ancien droit est réduit proportionnellement à la diminution du taux d’invalidité professionnelle.
 
-<sup>4</sup> Le droit à la rente de substitution AI ayant pris naissance sous l’ancien droit s’éteint au décès de la personne bénéficiaire d’une rente, mais au plus tard lorsque celle-ci atteint l’âge de référence.
+<sup>4</sup> Le droit à la rente de substitution AI ayant pris naissance sous l’ancien droit s’éteint au décès de la personne bénéficiaire d’une rente, mais au plus tard lorsque celle-ci atteint l’âge ordinaire de l’AVS.
 
 ###### Art. 105[^225] Rentes d’invalidité transférées
 
@@ -1380,23 +1380,23 @@ Si la réinsertion d’une personne bénéficiaire d’une rente d’invalidité
 
 ###### Art. 108b[^236] Dispositions transitoires relatives à la modification du 21 juin 2011
 
-<sup>1</sup> La réduction à vie dès l’âge de référence[^237], consécutive à la rente transitoire perçue, des rentes de vieillesse ayant pris naissance entre le 1<sup>er</sup> juillet 2008 et l’entrée en vigueur de la modification du 21 juin 2011 est régie par analogie par l’art. 103, al. 2.
+<sup>1</sup> La réduction à vie dès l’âge AVS, consécutive à la rente transitoire perçue, des rentes de vieillesse ayant pris naissance entre le 1<sup>er</sup> juillet 2008 et l’entrée en vigueur de la modification du 21 juin 2011 est régie par analogie par l’art. 103, al. 2.
 
-<sup>2</sup> La réduction des prestations pour survivants nées après l’entrée en vigueur de la modification du 21 juin 2011, en cas de décès avant l’âge de référence de la personne bénéficiaire d’une rente de vieillesse ayant pris naissance entre le 1<sup>er</sup> juillet 2008 et l’entrée en vigueur de cette modification, est régie par analogie par l’art. 103, al. 4, let. b.
+<sup>2</sup> La réduction des prestations pour survivants nées après l’entrée en vigueur de la modification du 21 juin 2011, en cas de décès avant l’âge AVS de la personne bénéficiaire d’une rente de vieillesse ayant pris naissance entre le 1<sup>er</sup> juillet 2008 et l’entrée en vigueur de cette modification, est régie par analogie par l’art. 103, al. 4, let. b.
 
-###### Art. 108c[^238] Dispositions transitoires relatives à la modification du 15 octobre 2013
+###### Art. 108c[^237] Dispositions transitoires relatives à la modification du 15 octobre 2013
 
-<sup>1</sup> La réduction à vie dès l’âge de référence, consécutive à la rente transitoire perçue, des rentes de vieillesse ayant pris naissance entre le 1<sup>er</sup> juillet 2012 et l’entrée en vigueur de la modification du 15 octobre 2013 est régie par analogie par l’art. 103, al. 2.
+<sup>1</sup> La réduction à vie dès l’âge AVS, consécutive à la rente transitoire perçue, des rentes de vieillesse ayant pris naissance entre le 1<sup>er</sup> juillet 2012 et l’entrée en vigueur de la modification du 15 octobre 2013 est régie par analogie par l’art. 103, al. 2.
 
-<sup>2</sup> La réduction des prestations pour survivants nées après l’entrée en vigueur de la modification du 15 octobre 2013, en cas de décès avant l’âge de référence de la personne bénéficiaire d’une rente de vieillesse ayant pris naissance entre le 1<sup>er</sup> juillet 2012 et l’entrée en vigueur de cette modification, est régie par analogie par l’art. 103, al. 4, let. b.
+<sup>2</sup> La réduction des prestations pour survivants nées après l’entrée en vigueur de la modification du 15 octobre 2013, en cas de décès avant l’âge AVS de la personne bénéficiaire d’une rente de vieillesse ayant pris naissance entre le 1<sup>er</sup> juillet 2012 et l’entrée en vigueur de cette modification, est régie par analogie par l’art. 103, al. 4, let. b.
 
-###### Art. 108d[^239] Dispositions transitoires relatives à la modification du 25 novembre 2015
+###### Art. 108d[^238] Dispositions transitoires relatives à la modification du 25 novembre 2015
 
 <sup>1</sup> Les personnes assurées au 31 décembre 2016 dans le plan pour cadres 2 sont transférées au 1<sup>er</sup> janvier 2017 dans le plan pour cadres (anciennement: plan pour cadres 1).
 
 <sup>2</sup> Les dispositions relatives au plan pour cadres 2 selon l’ancien droit sont applicables jusqu’au 31 décembre 2017 aux personnes assurées qui ont été transférées au 1<sup>er</sup> juillet 2008 dans le système de la primauté des cotisations et dans le plan pour cadres 2 et qui atteindront l’âge de 60 ans au plus tard le 31 décembre 2016.
 
-###### Art. 108e[^240] Dispositions transitoires relatives à la modification du 6 septembre 2016
+###### Art. 108e[^239] Dispositions transitoires relatives à la modification du 6 septembre 2016
 
 <sup>1</sup> Le conjoint divorcé ou la conjointe divorcée qui, avant l’entrée en vigueur de la modification du 6 septembre 2016, a bénéficié, à la suite du divorce, d’une rente ou d’une indemnité en capital en lieu et place d’une rente viagère a droit aux prestations de survivants selon l’ancien droit.
 
@@ -1404,9 +1404,9 @@ Si la réinsertion d’une personne bénéficiaire d’une rente d’invalidité
 
 <sup>3</sup> Les parts de prestations de sortie transférées, à la suite d’un divorce, en faveur du conjoint créancier ou de la conjointe créancière après l’entrée en vigueur de la modification du 6 septembre 2016, entraînent une réduction actuarielle du droit à la garantie selon l’art. 108.
 
-<sup>4</sup> Pour les rentes ayant pris naissance avant le 1<sup>er</sup> juillet 2008 et transférées à hauteur du même montant selon l’art. 103, al. 1, l’art. 100, al. 3 à 5, s’applique à la réduction de la prestation de sortie et des prestations à la suite d’un divorce. La réduction de ces rentes est calculée à l’aide des bases techniques en vigueur à la date où le jugement de divorce a acquis force de chose jugée.[^241]
+<sup>4</sup> Pour les rentes ayant pris naissance avant le 1<sup>er</sup> juillet 2008 et transférées à hauteur du même montant selon l’art. 103, al. 1, l’art. 100, al. 3 à 5, s’applique à la réduction de la prestation de sortie et des prestations à la suite d’un divorce. La réduction de ces rentes est calculée à l’aide des bases techniques en vigueur à la date où le jugement de divorce a acquis force de chose jugée.[^240]
 
-###### Art. 108f[^242] Disposition transitoire relative à la modification du 15 février 2018: garantie nominale des acquis pour la rente de vieillesse de la génération transitoire
+###### Art. 108f[^241] Disposition transitoire relative à la modification du 15 février 2018: garantie nominale des acquis pour la rente de vieillesse de la génération transitoire
 
 <sup>1</sup> Les personnes assurées âgées d’au moins 60 ans au 31 décembre 2018 ont droit, au moment de leur départ à la retraite, à une garantie nominale des acquis à concurrence de la rente de vieillesse qu’elles auraient obtenue si leur départ à la retraite était intervenu au 31 décembre 2018, en application des paramètres techniques en vigueur à cette date.
 
@@ -1418,7 +1418,7 @@ Le droit s’éteint si, à compter du 1<sup>er</sup> janvier 2019, la personne 
 - b. prend une retraite partielle, ou
 - c. sort de la caisse de prévoyance de la Confédération.
 
-###### Art. 108g[^243] Disposition transitoire relative à la modification du 15 février 2018: revalorisation de la rente de vieillesse, d’invalidité ou de survivants de la génération transitoire
+###### Art. 108g[^242] Disposition transitoire relative à la modification du 15 février 2018: revalorisation de la rente de vieillesse, d’invalidité ou de survivants de la génération transitoire
 
 <sup>1</sup> Les avoirs de vieillesse et avoirs d’épargne spéciaux des personnes assurées âgées d’au moins 60 ans au 31 décembre 2018 et affiliées à la caisse de prévoyance de la Confédération de manière ininterrompue entre le 1<sup>er</sup> janvier 2018 et le 31 décembre 2018, sont revalorisés.
 
@@ -1472,7 +1472,7 @@ Si le droit à une rente d’invalidité ou d’invalidité professionnelle a pr
 
 <sup>8</sup> Si une personne assurée décède après le 31 décembre 2018, la revalorisation effectuée pour calculer la rente de survivants porte sur l’avoir de vieillesse disponible au 31 décembre 2018. Si la rente de viduité ou la rente de partenaire est perçue entièrement ou partiellement sous forme d’indemnité unique en capital, la revalorisation est réduite en proportion.
 
-###### Art. 108h[^244] Disposition transitoire relative à la modification du 15 février 2018: versement unique de la caisse de prévoyance de la Confédération
+###### Art. 108h[^243] Disposition transitoire relative à la modification du 15 février 2018: versement unique de la caisse de prévoyance de la Confédération
 
 <sup>1</sup> La caisse de prévoyance de la Confédération augmente, par le biais d’un versement unique, les avoirs de vieillesse et éventuels avoirs d’épargne spéciaux des personnes assurées âgées, au 31 décembre 2018, de 45 ans ou plus mais de moins de 60 ans, et affiliées à la caisse de prévoyance de la Confédération de manière interrompue entre le 1<sup>er</sup> janvier 2018 et le 31 décembre 2018. Ce versement unique est acquis par échéances mensuelles partielles d’égal montant, échelonnées sur trois ans.
 
@@ -1493,30 +1493,30 @@ Si le droit à une rente d’invalidité ou d’invalidité professionnelle a pr
 - a. le droit aux prestations d’invalidité s’éteint à l’âge de 65 ans;
 - b. le droit aux prestations d’invalidité professionnelle prend fin une fois l’âge AVS atteint.
 
-###### Art. 108i[^245] Disposition transitoire relative à la modification du 15 février 2018: réduction des rentes de vieillesse et de survivants résultant de la perception d’une rente transitoire
+###### Art. 108i[^244] Disposition transitoire relative à la modification du 15 février 2018: réduction des rentes de vieillesse et de survivants résultant de la perception d’une rente transitoire
 
 <sup>1</sup> La réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge AVS, aux rentes de vieillesse ayant pris naissance entre le 1<sup>er</sup> janvier 2015 et le 31 décembre 2018 est régie par analogie par l’art. 103, al. 2.
 
 <sup>2</sup> En cas de décès avant l’âge AVS d’une personne bénéficiaire d’une rente de vieillesse ayant pris naissance entre le 1<sup>er</sup> janvier 2015 et le 31 décembre 2018, la réduction des rentes de survivants nées après l’entrée en vigueur de la modification du 15 février 2018 est régie par analogie par l’art. 103, al. 4, let. b.
 
-###### Art. 108j[^246] Dispositions transitoires relatives à la modification du 21 mars 2019
+###### Art. 108j[^245] Dispositions transitoires relatives à la modification du 21 mars 2019
 
-<sup>1</sup> Pour les personnes qui entrent au plus tard le 30 avril 2019 dans les catégories particulières de personnel visées à l’art. 2, let. a, ch. 1 et 2, et b, ch. 1, 2 et 4, ORCPP et qui ont atteint l’âge de 50 ans ou achevé leur 23<sup>e</sup> année de service avant le 1<sup>er</sup> janvier 2020, les cotisations d’épargne, le paiement de cotisations d’épargne volontaires et le rachat sont régis par l’annexe 6*a*, dans sa version du 15 février 2018[^247]. Pour les personnes qui appartiennent aux catégories de personnel visées à l’art. 2, let. a, ch. 1 et 2, ORCPP, l’assujettissement au nouveau droit en vertu de l’art. 9*a*, al. 3, ORCPP est réservé.
+<sup>1</sup> Pour les personnes qui entrent au plus tard le 30 avril 2019 dans les catégories particulières de personnel visées à l’art. 2, let. a, ch. 1 et 2, et b, ch. 1, 2 et 4, ORCPP et qui ont atteint l’âge de 50 ans ou achevé leur 23<sup>e</sup> année de service avant le 1<sup>er</sup> janvier 2020, les cotisations d’épargne, le paiement de cotisations d’épargne volontaires et le rachat sont régis par l’annexe 6*a*, dans sa version du 15 février 2018[^246]. Pour les personnes qui appartiennent aux catégories de personnel visées à l’art. 2, let. a, ch. 1 et 2, ORCPP, l’assujettissement au nouveau droit en vertu de l’art. 9*a*, al. 3, ORCPP est réservé.
 
 <sup>2</sup> Pour les personnes qui entrent dans ces catégories de personnel au plus tard le 30 avril 2019 et qui n’ont pas atteint l’âge de 50 ans ni achevé leur 23<sup>e</sup> année de service avant le 1<sup>er</sup> janvier 2020, les cotisations d’épargne, le paiement de cotisations d’épargne volontaires et le rachat sont régis jusqu’au 31 décembre 2019 par l’annexe 6*a*, dans sa version du 15 février 2018.
 
-###### Art. 108k[^248] Disposition transitoire relative à la modification du 30 septembre 2019
+###### Art. 108k[^247] Disposition transitoire relative à la modification du 30 septembre 2019
 
 Les réserves pour raisons de santé existantes deviendront caduques à l’entrée en vigueur de la modification du 30 septembre 2019.
 
-###### Art. 108l[^249] Disposition transitoire relative à la modification des 17 et 26 novembre 2020
+###### Art. 108l[^248] Disposition transitoire relative à la modification des 17 et 26 novembre 2020
 
 Les personnes assurées qui ont atteint l’âge de 62 ans avant le 1<sup>er</sup> décembre 2020 et qui, le 1<sup>er</sup> janvier 2021, n’ont pas encore remboursé les avances qu’elles ont reçues au titre de l’encouragement à la propriété du logement:
 
 - a. ne peuvent plus rembourser les avances; les obligations visées à l’art. 93, al. 1, sont supprimées;
 - b. peuvent effectuer des rachats dans la mesure où, ajoutés aux avances, ils ne dépassent pas les prestations maximales fixées par le présent règlement.
 
-###### Art. 108m[^250] Disposition transitoire relative à la modification du 7 août 2023: système de rentes linéaire
+###### Art. 108m[^249] Disposition transitoire relative à la modification du 7 août 2023: système de rentes linéaire
 
 <sup>1</sup> Pour les personnes nées en 1966 ou antérieurement dont le droit a pris naissance avant le 1<sup>er</sup> janvier 2022, le droit à une rente d’invalidité est régi par les dispositions réglementaires en vigueur jusqu’au 31 décembre 2023.
 
@@ -1524,7 +1524,7 @@ Les personnes assurées qui ont atteint l’âge de 62 ans avant le 1<sup>er</su
 
 Pour les personnes nées en 1967 ou ultérieurement dont le droit a pris naissance avant le 1<sup>er</sup> janvier 2022, le droit à une rente d’invalidité est régi par les dispositions réglementaires en vigueur jusqu’au 31 décembre 2023, sous réserve de l’al. 4 et de l’art. 52*b*, al. 1 et 2, et aux conditions suivantes:
 
-- a. le taux d’invalidité au sens de la LAI[^251] subit une modification de moins de 5 points de pourcentage (art. 17, al. 1, let. a, LPGA[^252]);
+- a. le taux d’invalidité au sens de la LAI[^250] subit une modification de moins de 5 points de pourcentage (art. 17, al. 1, let. a, LPGA[^251]);
 - b.
   le taux d’invalidité au sens de la LAI subit une modification d’au moins 5 points de pourcentage et entraîne, lors du calcul selon le nouveau droit:
   - 1. une réduction de l’étendue de la rente d’invalidité s’il a subi une augmentation,
@@ -1534,7 +1534,7 @@ Pour les personnes nées en 1967 ou ultérieurement dont le droit a pris naissan
 
 <sup>4</sup> Pour les personnes nées en 1992 ou ultérieurement dont le droit a pris naissance avant le 1<sup>er</sup> janvier 2024, l’étendue de la rente d’invalidité est régie jusqu’au 31 décembre 2031 au plus tard par les dispositions réglementaires en vigueur jusqu’au 31 décembre 2023. Si l’étendue de la rente d’invalidité est réduite du fait de l’application de ces nouvelles dispositions, l’étendue précédente est maintenue jusqu’à ce que le taux d’invalidité au sens de la LAI subisse une modification d’au moins 5 points de pourcentage (art. 17, al. 1, let. a, LPGA); l’art. 52*b*, al. 1 et 2, est réservé.
 
-###### Art. 108n[^253] Disposition transitoire relative à la modification du 7 août 2023: âge de référence pour les personnes de la génération transitoire
+###### Art. 108n[^252] Disposition transitoire relative à la modification du 7 août 2023: âge de référence pour les personnes de la génération transitoire
 
 <sup>1</sup>
 
@@ -1556,7 +1556,7 @@ Pour les femmes de la génération transitoire, l’âge de référence suivant 
 
 <sup>2</sup> Toute modification du règlement de prévoyance constitue une modification du contrat d’affiliation. Pour être valable, le consentement des partenaires au contrat d’affiliation et de l’organe paritaire est nécessaire.
 
-# Annexes[^254]
+# Annexes[^253]
 
 Annexe 1 Intérêts
 
@@ -1571,16 +1571,16 @@ Annexe 4 Rente transitoire
 
 Annexe 5 Rente transitoire
 
-- I. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge de référence, de la rente mensuelle de vieillesse
+- I. Réduction de la rente mensuelle de vieillesse résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge de référence
 - II. Réduction des rentes de survivants
 
 Annexe 6 Rente transitoire
 
-I. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge de référence, de la rente mensuelle de vieil lesse née entre le 1<sup>er</sup> juillet 2008 et le 30 juin 2012
+I. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge AVS, de la rente mensuelle de vieil lesse née entre le 1<sup>er</sup> juillet 2008 et le 30 juin 2012
 
-II. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge de référence, de la rente mensuelle de vieil lesse née entre le 1<sup>er</sup> juillet 2012 et le 31 décembre 2014
+II. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge AVS, de la rente mensuelle de vieil lesse née entre le 1<sup>er</sup> juillet 2012 et le 31 décembre 2014
 
-- III. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge de référence, de la rente mensuelle de vieil lesse née entre le 1<sup>er</sup> janvier 2015 et le 31 décembre 2018
+III. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge AVS, de la rente mensuelle de vieil lesse née entre le 1<sup>er</sup> janvier 2015 et le 31 décembre 2018
 
 Annexe 6*a* Plans de prévoyance destinés aux personnes appartenant à des catégories particulières de personnel
 
@@ -1592,7 +1592,7 @@ Annexe 1
 
 # Intérêts
 
-|  |  | état au 1<sup>er</sup> janvier 2017[^255] |
+|  |  | état au 1<sup>er</sup> janvier 2017[^254] |
 |---|---|---|
 | 1. Art. 36*b* | Rémunération de l’avoir de vieillesse durant l’année en cours | *à définir* |
 | 2. Art. 36*b* | Rémunération pour le calcul de la prestation de sortie durant l’année en cours | 1,00 % |
@@ -1764,7 +1764,7 @@ La réduction est déterminée au mois près.
 
 1. Les montants figurant dans les tableaux 1 et 2 correspondent à la réduction de la rente par millier de francs de rente transitoire perçue, si la personne bénéficiaire d’une rente transitoire la finance elle-même en totalité.
 
-2. Si, conformément aux dispositions de l’OPers[^256] relatives au droit du travail, une participation de l’employeur au financement est prévue, les montants figurant dans les tableaux 1 et 2 doivent être pondérés en fonction du pourcentage financé par la personne assurée.
+2. Si, conformément aux dispositions de l’OPers[^255] relatives au droit du travail, une participation de l’employeur au financement est prévue, les montants figurant dans les tableaux 1 et 2 doivent être pondérés en fonction du pourcentage financé par la personne assurée.
 
 **Exemple 1:**
 
@@ -1838,7 +1838,7 @@ La réduction est déterminée au mois près.
 
 1. Les montants figurant dans les tableaux 1 et 2 correspondent à la réduction de la rente par millier de francs de rente transitoire perçue, si la personne bénéficiaire d’une rente transitoire la finance elle-même en totalité.
 
-2. Si, conformément aux dispositions de l’OPers[^257] relatives au droit du travail, une participation de l’employeur au financement est prévue, les montants figurant dans les tableaux 1 et 2 doivent être pondérés en fonction du pourcentage financé par la personne assurée.
+2. Si, conformément aux dispositions de l’OPers[^256] relatives au droit du travail, une participation de l’employeur au financement est prévue, les montants figurant dans les tableaux 1 et 2 doivent être pondérés en fonction du pourcentage financé par la personne assurée.
 
 **Exemple 1:**
 
@@ -1888,11 +1888,11 @@ Calcul/réduction de la rente de viduité ou de partenaire:
 
 Annexe 6
 
-(art. 103, al. 2, 108*b*, al. 1, 108*c*, al. 1, et 108i, al. 1)
+(art. 103, al. 2, 108*b*, al. 1, 108*c*, al. 1, et 108*i*, al. 1)
 
 # Rente transitoire
 
-## I. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge de référence, de la rente mensuelle de vieillesse née entre le 1<sup>er</sup>juillet 2008 et le 30 juin 2012<br>(art. 108b, al. 1)
+## I. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge AVS, de la rente mensuelle de vieillesse née entre le 1<sup>er</sup>juillet 2008 et le 30 juin 2012<br>(art. 108b, al. 1)
 
 Tableau 1: âge AVS 65
 
@@ -1953,7 +1953,7 @@ Montant selon tableaux 1 ou 2 × part du salarié × (RT mensuelle/1000) = rédu
 - a. âge AVS 65:<br> 368,20 × 0,5 × 2,21 = **406,85 francs**
 - b. âge AVS 64: <br> 280,30 × 0,5 × 2,21 = **309,75 francs**
 
-## II. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge de référence, de la rente mensuelle de vieillesse née entre le 1<sup>er</sup> juillet 2012 et le 31 décembre 2014 <br>(art. 108c, al. 1)
+## II. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge AVS, de la rente mensuelle de vieillesse née entre le 1<sup>er</sup> juillet 2012 et le 31 décembre 2014 <br>(art. 108c, al. 1)
 
 Tableau 1: âge AVS 65
 
@@ -2014,7 +2014,7 @@ Montant selon tableaux 1 ou 2 × part du salarié × (RT mensuelle/1000) = rédu
 - a. âge AVS 65:<br> 338,25 × 0,5 × 2,32 = **392,35 francs**
 - b. âge AVS 64: <br> 271,95 × 0,5 × 2,32 = **315,45 francs**
 
-## III. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge de référence, de la rente mensuelle de vieillesse née entre le 1<sup>er</sup> janvier 2015 et le 31 décembre 2018 <br>(art. 108i, al. 1)
+## III. Réduction résultant de la perception d’une rente transitoire et applicable à vie, dès l’âge AVS, de la rente mensuelle de vieillesse née entre le 1<sup>er</sup> janvier 2015 et le 31 décembre 2018 <br>(art. 108i, al. 1)
 
 Tableau 1: âge AVS 65
 
@@ -2495,7 +2495,7 @@ Annexe 7
 [^142]: Nouvelle teneur selon le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
 [^143]: RS 831.20
 [^144]: RS 830.1
-[^145]: Nouvelle expression selon le ch. I al. 2 de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774). Il n’a été tenu compte de cette mod. que dans les disp.mentionnées dans le RO.
+[^145]: Nouvelle expression selon le ch. I al. 2 de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774). Erratum du 7 fév. 2024 (RO 2024 59). Il n’a été tenu compte de cette mod. que dans les disp.mentionnées dans le RO.
 [^146]: Nouvelle teneur selon le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
 [^147]: Nouvelle teneur de la phrase selon la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
 [^148]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
@@ -2587,24 +2587,23 @@ Annexe 7
 [^234]: Introduit par la D de l’OPC du 8 sept. 2010, approuvée par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (FF 2010 8281).
 [^235]: Nouvelle teneur selon le ch. I de la D de l’OPC du 26 juin 2012, approuvée par le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 979).
 [^236]: Introduit par le ch. I de la D de l’OPC du 21 juin 2011, approuvée par le CF le 19 oct. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2069).
-[^237]: Nouvelle expression selon le ch. I al. 3 de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774). Il n’a été tenu compte de cette mod. que dans les disp.mentionnées dans le RO.
-[^238]: Introduit par le ch. I de la D de l’OPC du 15 oct. 2013, approuvée par le CF le 20 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2947).
-[^239]: Introduit par le ch. I de la D de l’OPC du 25 nov. 2015, approuvée par le CF le 3 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 1789).
-[^240]: Introduit par le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
-[^241]: Nouvelle teneur selon le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er mai 2018 (RO 2018 2431).
+[^237]: Introduit par le ch. I de la D de l’OPC du 15 oct. 2013, approuvée par le CF le 20 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2947).
+[^238]: Introduit par le ch. I de la D de l’OPC du 25 nov. 2015, approuvée par le CF le 3 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 1789).
+[^239]: Introduit par le ch. I de la D de l’OPC du 6 sept. 2016, approuvée par le CF le 10 mai 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 3279).
+[^240]: Nouvelle teneur selon le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er mai 2018 (RO 2018 2431).
+[^241]: Introduit par le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
 [^242]: Introduit par le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
 [^243]: Introduit par le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
 [^244]: Introduit par le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
-[^245]: Introduit par le ch. I de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
-[^246]: Introduit par le ch. I de la D de l’OPC du 21 mars 2019, approuvée par le CF le 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1241).
-[^247]: RO 2018 2431
-[^248]: Introduit par le ch. I de la D de l’OPC des 21 mars, 7 mai et 30 sept. 2019, approuvée par le CF le 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3447).
-[^249]: Introduit par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
-[^250]: Introduit par le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
-[^251]: RS 831.20
-[^252]: RS 830.1
-[^253]: Introduit par le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
-[^254]: Nouvelle teneur selon le ch. II de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
-[^255]: Les taux d’intérêts actuels peuvent être consultés sur le site Internet de PUBLICA.
+[^245]: Introduit par le ch. I de la D de l’OPC du 21 mars 2019, approuvée par le CF le 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1241).
+[^246]: RO 2018 2431
+[^247]: Introduit par le ch. I de la D de l’OPC des 21 mars, 7 mai et 30 sept. 2019, approuvée par le CF le 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3447).
+[^248]: Introduit par le ch. I de la D de l’OPC des 17 et 26 nov. 2020, approuvée par le CF le 4 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5903).
+[^249]: Introduit par le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^250]: RS 831.20
+[^251]: RS 830.1
+[^252]: Introduit par le ch. I de la D de l’OPC des 7 août et 27 nov. 2023, approuvée par le CF le 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 774).
+[^253]: Nouvelle teneur selon le ch. II de la D de l’OPC du 15 fév. 2018, approuvée par le CF le 25 avr. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2431).
+[^254]: Les taux d’intérêts actuels peuvent être consultés sur le site Internet de PUBLICA.
+[^255]: RS 172.220.111.3
 [^256]: RS 172.220.111.3
-[^257]: RS 172.220.111.3

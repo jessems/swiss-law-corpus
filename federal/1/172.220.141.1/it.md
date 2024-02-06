@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/190"
 title: "Regolamento di previdenza del 15 giugno 2007 per gli impiegati e i beneficiari di rendite della Cassa di previdenza della Confederazione (RPIC)"
 short: "RPIC"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/190/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2012-190-20240101-it-xml-4.xml"
+version: "2024-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/190/20240207/it/xml/fedlex-data-admin-ch-eli-cc-2012-190-20240207-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regolamento di previdenza<br>per gli impiegati e i beneficiari di rendite della<
 
 (RPIC)
 
-del 15 giugno 2007 (Stato 1° gennaio 2024)
+del 15 giugno 2007 (Stato 7 febbraio 2024)
 
 L’organo paritetico della Cassa di previdenza della Confederazione (OPC),
 
@@ -1311,7 +1311,7 @@ Le pertinenti disposizioni del CC, del CPC, della LPP, della LFLP e le relative 
 
 <sup>2</sup> La riduzione delle rendite di vecchiaia consecutive all’ottenimento di una rendita transitoria secondo il diritto previgente è retta dal diritto previgente (all. 6).
 
-<sup>3</sup> Le rendite assegnate in seguito a scioglimento amministrativo del rapporto di servizio ai sensi dell’articolo 32 degli Statuti della CFA e dell’articolo 43 degli Statuti della CPC sono convertite in rendite di vecchiaia di uguale entità al raggiungimento dell’età di riferimento[^210].
+<sup>3</sup> Le rendite assegnate in seguito a scioglimento amministrativo del rapporto di servizio ai sensi dell’articolo 32 degli Statuti della CFA e dell’articolo 43 degli Statuti della CPC sono convertite in rendite di vecchiaia di uguale entità al raggiungimento dell’età ordinaria AVS.
 
 <sup>4</sup>
 
@@ -1324,16 +1324,16 @@ Il presente regolamento si applica alle rendite fondate sul diritto previgente e
 - e.
   il calcolo del sovraindennizzo (art. 77):
   - 1. in caso di decesso del beneficiario della rendita,
-  - 2. al raggiungimento dell’età di riferimento da parte del beneficiario della rendita, oppure
+  - 2. al raggiungimento dell’età ordinaria AVS da parte del beneficiario della rendita, oppure
   - 3. in caso di nuovo calcolo del diritto alle prestazioni da parte dell’assicurazione militare, dell’assicurazione contro gli infortuni o di un’altra assicurazione sociale.
 
-###### Art. 104[^211] Supplemento fisso, rendita transitoria e rendita AI di sostituzione secondo il diritto previgente
+###### Art. 104[^210] Supplemento fisso, rendita transitoria e rendita AI di sostituzione secondo il diritto previgente
 
 <sup>1</sup>
 
 Il diritto al supplemento fisso e alla rendita transitoria fondato sul diritto previgente si estingue:
 
-- a. quando il beneficiario della rendita decede, ma al più tardi quando raggiunge l’età di riferimento;
+- a. quando il beneficiario della rendita decede, ma al più tardi quando raggiunge l’età ordinaria AVS;
 - b. quando il coniuge del beneficiario della rendita decede, ma al più tardi quando raggiunge l’età di riferimento oppure in caso di divorzio, sempreché il beneficiario della rendita percepisca un supplemento ai sensi dell’articolo 29 capoverso 1 lettera b numero 3 degli Statuti della CFA o ai sensi dell’articolo 40 capoverso 1 lettera b numero 3 degli Statuti della CPC; oppure
 - c. quando, con effetto a contare dall’entrata in vigore del presente regolamento, è assegnata per la prima volta una rendita AI, il diritto a una rendita AI è modificato oppure il grado di invalidità professionale è aumentato o ridotto in base alle constatazioni del servizio medico.
 
@@ -1341,9 +1341,9 @@ Il diritto al supplemento fisso e alla rendita transitoria fondato sul diritto p
 
 <sup>3</sup> Se il grado di invalidità professionale è ridotto in seguito a una decisione dell’AI o del servizio medico, con effetto a contare dall’entrata in vigore del presente regolamento, l’entità della rendita AI di sostituzione fondata sul diritto previgente è ridotta in maniera corrispondente alla riduzione del grado di invalidità professionale.
 
-<sup>4</sup> Il diritto alla rendita AI di sostituzione fondato sul diritto previgente si estingue quando il beneficiario della rendita decede, ma al più tardi quando raggiunge l’età di riferimento.
+<sup>4</sup> Il diritto alla rendita AI di sostituzione fondato sul diritto previgente si estingue quando il beneficiario della rendita decede, ma al più tardi quando raggiunge l’età ordinaria AVS.
 
-###### Art. 105[^212] Trasferimento di rendite di invalidità
+###### Art. 105[^211] Trasferimento di rendite di invalidità
 
 <sup>1</sup> Le rendite di invalidità insorte prima del 1° giugno 2003 e le rendite di invalidità professionale di PUBLICA insorte prima dell’entrata in vigore del presente regolamento sono trasferite a rendite di invalidità professionale di pari importo.
 
@@ -1351,53 +1351,53 @@ Il diritto al supplemento fisso e alla rendita transitoria fondato sul diritto p
 
 <sup>3</sup> Il presente regolamento si applica alle esigenze (art. 62 e 51) e all’entità (art. 62 e 56) del diritto alla rendita nel caso delle rendite di invalidità e di invalidità professionale ai sensi dei capoversi 1 e 2. Esso si applica parimenti all’inizio (art. 62 e 52) e al calcolo (art. 63 e 57) del diritto alle prestazioni in seguito ad aumento del grado di invalidità o di invalidità professionale, sempreché tale aumento abbia effetto dopo l’entrata in vigore del presente regolamento.
 
-<sup>4</sup> L’articolo 62 capoverso 6 si applica alla fine del diritto nel caso delle rendite di invalidità professionale ai sensi del capoverso 1; è fatto salvo il caso della persona avente diritto a una rendita di vecchiaia AVS. L’articolo 52*a* capoverso 1 lettere a e b si applica alla fine del diritto nel caso delle rendite di invalidità ai sensi del capoverso 2.[^213]
+<sup>4</sup> L’articolo 62 capoverso 6 si applica alla fine del diritto nel caso delle rendite di invalidità professionale ai sensi del capoverso 1; è fatto salvo il caso della persona avente diritto a una rendita di vecchiaia AVS. L’articolo 52*a* capoverso 1 lettere a e b si applica alla fine del diritto nel caso delle rendite di invalidità ai sensi del capoverso 2.[^212]
 
 <sup>5</sup> Se il diritto a una rendita di invalidità o di invalidità professionale ai sensi dei capoversi 1 e 2 è ridotto in seguito a una decisione dell’AI o del servizio medico con effetto a contare dall’entrata in vigore del presente regolamento, l’entità della rendita è ridotta in maniera corrispondente alla riduzione del diritto alla rendita. L’entità delle rendite di invalidità insorta prima del 1° giugno 2003 rimane immutata se, con effetto a contare dall’entrata in vigore del presente regolamento, è assegnata per la prima volta una rendita AI o viene modificato per la prima volta il diritto a una rendita AI.
 
-###### Art. 106[^214] Reinserimento di beneficiari di rendite di invalidità trasferite[^215]
+###### Art. 106[^213] Reinserimento di beneficiari di rendite di invalidità trasferite[^214]
 
-Se il beneficiario di una rendita di invalidità il cui diritto è nato prima del 1° giugno 2003 oppure di una rendita di invalidità professionale di PUBLICA o di una rendita di invalidità di PUBLICA (art. 105 cpv. 1 o 2) il cui diritto è nato prima del 1° luglio 2008 è reinserito con effetto a partire dall’entrata in vigore del presente regolamento, una prestazione di uscita secondo l’articolo 46 OCPC 1 o l’articolo 27 capoverso 3 OCPC 2 viene calcolata per il giorno precedente l’entrata in vigore del presente regolamento.[^216] Per il calcolo della prestazione di uscita (art. 54 cpv. 4) questo importo è preso in considerazione nell’avere di vecchiaia accumulato dall’entrata in vigore del presente regolamento secondo l’articolo 54 capoverso 2.
+Se il beneficiario di una rendita di invalidità il cui diritto è nato prima del 1° giugno 2003 oppure di una rendita di invalidità professionale di PUBLICA o di una rendita di invalidità di PUBLICA (art. 105 cpv. 1 o 2) il cui diritto è nato prima del 1° luglio 2008 è reinserito con effetto a partire dall’entrata in vigore del presente regolamento, una prestazione di uscita secondo l’articolo 46 OCPC 1 o l’articolo 27 capoverso 3 OCPC 2 viene calcolata per il giorno precedente l’entrata in vigore del presente regolamento.[^215] Per il calcolo della prestazione di uscita (art. 54 cpv. 4) questo importo è preso in considerazione nell’avere di vecchiaia accumulato dall’entrata in vigore del presente regolamento secondo l’articolo 54 capoverso 2.
 
-###### Art. 107[^217]
+###### Art. 107[^216]
 
 ###### Art. 108 Garanzia secondo l’articolo 25 della legge su PUBLICA
 
 <sup>1</sup> La garanzia presuppone che entro la nascita del diritto alla rendita i contributi regolamentari di risparmio del datore di lavoro e dell’impiegato siano stati versati per intero e corrispondentemente al grado di occupazione il giorno precedente l’entrata in vigore del presente regolamento.
 
-<sup>2</sup> ...[^218]
+<sup>2</sup> ...[^217]
 
 <sup>3</sup> I riscatti, i rimborsi di prelievi anticipati per la promozione della proprietà d’abitazioni o i conferimenti in seguito a divorzio effettuati dopo l’entrata in vigore del presente regolamento non influenzano il diritto alla garanzia.
 
 <sup>4</sup> I prelievi anticipati per la promozione della proprietà d'abitazioni, i ricavi provenienti dalla realizzazione di pegni sugli averi di previdenza e i pagamenti in seguito a divorzio, ottenuti dopo l’entrata in vigore del presente regolamento, determinano una riduzione attuariale del diritto alla garanzia.
 
-<sup>5</sup> 5 In caso di riduzione dell’avere di vecchiaia della persona assicurata per i motivi di cui al capoverso 4 e di restituzione o di riacquisto integrali prima del pensionamento, il diritto iniziale alla garanzia è ripristinato. Nel caso contrario è effettuata una riduzione attuariale del diritto originale alla garanzia in misura pari alla mancata restituzione o al mancato riacquisto.[^219]
+<sup>5</sup> 5 In caso di riduzione dell’avere di vecchiaia della persona assicurata per i motivi di cui al capoverso 4 e di restituzione o di riacquisto integrali prima del pensionamento, il diritto iniziale alla garanzia è ripristinato. Nel caso contrario è effettuata una riduzione attuariale del diritto originale alla garanzia in misura pari alla mancata restituzione o al mancato riacquisto.[^218]
 
-###### Art. 108a[^220] Disposizioni transitorie relative alla modifica dell’8 settembre 2010
+###### Art. 108a[^219] Disposizioni transitorie relative alla modifica dell’8 settembre 2010
 
 <sup>1</sup> Per gli assicurati che al momento della riduzione del grado di occupazione hanno mantenuto la protezione previdenziale secondo il diritto previgente, dopo l’entrata in vigore della presente modifica si applicano le disposizioni concernenti il mantenimento della previdenza di cui all’articolo 18*c* (art. 29*a* e art. 85 cpv. 5).
 
-<sup>2</sup> La rimunerazione applicabile al calcolo della prestazione di uscita (art. 36*b*cpv. 4 lett. b) nel 2011 è retta dal tasso di interesse stabilito alla fine del 2010.[^221]
+<sup>2</sup> La rimunerazione applicabile al calcolo della prestazione di uscita (art. 36*b*cpv. 4 lett. b) nel 2011 è retta dal tasso di interesse stabilito alla fine del 2010.[^220]
 
-###### Art. 108b[^222] Disposizioni transitorie relative alla modifica del 21 giugno 2011
+###### Art. 108b[^221] Disposizioni transitorie relative alla modifica del 21 giugno 2011
 
-<sup>1</sup> La riduzione a vita a partire dal raggiungimento dell’età di riferimento delle rendite di vecchiaia insorte tra il 1° luglio 2008 e l’entrata in vigore della modifica del 21 giugno 2011, dovuta all’ottenimento di una rendita transitoria, è retta per analogia dall’articolo 103 capoverso 2.
+<sup>1</sup> La riduzione a vita a partire dal raggiungimento dell’età AVS delle rendite di vecchiaia insorte tra il 1° luglio 2008 e l’entrata in vigore della modifica del 21 giugno 2011, dovuta all’ottenimento di una rendita transitoria, è retta per analogia dall’articolo 103 capoverso 2.
 
-<sup>2</sup> La riduzione delle rendite per superstiti insorte dopo l’entrata in vigore della modifica del 21 giugno 2011 è retta dall’articolo 103 capoverso 4 lettera b, se la persona che beneficia di una rendita di vecchiaia insorta tra il 1° luglio 2008 e l’entrata in vigore della presente modifica decede prima del raggiungimento dell’età di riferimento.
+<sup>2</sup> La riduzione delle rendite per superstiti insorte dopo l’entrata in vigore della modifica del 21 giugno 2011 è retta dall’articolo 103 capoverso 4 lettera b, se la persona che beneficia di una rendita di vecchiaia insorta tra il 1° luglio 2008 e l’entrata in vigore della presente modifica decede prima del raggiungimento dell’età AVS.
 
-###### Art. 108c[^223] Disposizioni transitorie della modifica del 15 ottobre 2013
+###### Art. 108c[^222] Disposizioni transitorie della modifica del 15 ottobre 2013
 
-<sup>1</sup> La riduzione a vita a partire dal raggiungimento dell’età di riferimento delle rendite di vecchiaia insorte tra il 1° luglio 2012 e l’entrata in vigore della modifica del 15 ottobre 2013, dovuta all’ottenimento di una rendita transitoria, è retta per analogia dall’articolo 103 capoverso 2.
+<sup>1</sup> La riduzione a vita a partire raggiungimento dell’età AVS delle rendite di vecchiaia insorte tra il 1° luglio 2012 e l’entrata in vigore della modifica del 15 ottobre 2013, dovuta all’ottenimento di una rendita transitoria, è retta per analogia dall’articolo 103 capoverso 2.
 
-<sup>2</sup> La riduzione delle rendite per superstiti insorte dopo l’entrata in vigore della modifica del 15 ottobre 2013 è retta dall’articolo 103 capoverso 4 lettera b, se la persona che beneficia di una rendita di vecchiaia insorta tra il 1° luglio 2012 e l’entrata in vigore della presente modifica decede prima del raggiungimento dell’età di riferimento.
+<sup>2</sup> La riduzione delle rendite per superstiti insorte dopo l’entrata in vigore della modifica del 15 ottobre 2013 è retta dall’articolo 103 capoverso 4 lettera b, se la persona che beneficia di una rendita di vecchiaia insorta tra il 1° luglio 2012 e l’entrata in vigore della presente modifica decede prima del raggiungimento dell’età AVS.
 
-###### Art. 108d[^224] Disposizione transitoria della modifica del 25 novembre 2015
+###### Art. 108d[^223] Disposizione transitoria della modifica del 25 novembre 2015
 
 <sup>1</sup> Il 1° gennaio 2017 le persone che in data 31 dicembre 2016 sono assicurate nel piano per i quadri 2 vengono trasferite nel piano per i quadri (precedentemente piano per i quadri 1).
 
 <sup>2</sup> Le persone che il 1° luglio 2008 sono passate al primato dei contributi e sono state trasferite nel piano per i quadri 2 e che entro il 31 dicembre 2016 compiono il 60° anno di età sono soggette alle disposizioni del piano per i quadri 2 ancora fino al 31 dicembre 2017 conformemente al diritto previgente.
 
-###### Art. 108e[^225] Disposizioni transitorie della modifica del 6 settembre 2016
+###### Art. 108e[^224] Disposizioni transitorie della modifica del 6 settembre 2016
 
 <sup>1</sup> I coniugi divorziati a cui è stata assegnata prima dell’entrata in vigore della modifica del 6 settembre 2016 una rendita o una liquidazione in capitale invece di una rendita vitalizia in seguito a divorzio hanno diritto a una rendita per superstiti secondo il diritto previgente.
 
@@ -1405,9 +1405,9 @@ Se il beneficiario di una rendita di invalidità il cui diritto è nato prima de
 
 <sup>3</sup> In seguito a divorzio, la quota della prestazione di uscita trasferita dopo l’entrata in vigore della presente modifica a favore del coniuge avente diritto determina una riduzione attuariale del diritto alla garanzia ai sensi dell’articolo 108.
 
-<sup>4</sup> Per le rendite insorte prima del 1° luglio 2008 e trasferite per lo stesso importo ai sensi dell’articolo 103 capoverso 1, alla riduzione della prestazione di uscita e delle prestazioni in seguito a divorzio si applica l’articolo 100 capoversi 3–5. La riduzione di tali rendite si calcola in funzione delle basi tecniche vigenti al momento del passaggio in giudicato della sentenza di divorzio.[^226]
+<sup>4</sup> Per le rendite insorte prima del 1° luglio 2008 e trasferite per lo stesso importo ai sensi dell’articolo 103 capoverso 1, alla riduzione della prestazione di uscita e delle prestazioni in seguito a divorzio si applica l’articolo 100 capoversi 3–5. La riduzione di tali rendite si calcola in funzione delle basi tecniche vigenti al momento del passaggio in giudicato della sentenza di divorzio.[^225]
 
-###### Art. 108f[^227] Disposizioni transitorie della modifica del 15 febbraio 2018: garanzia nominale dei diritti acquisiti sulla rendita di vecchiaia per la generazione di transizione
+###### Art. 108f[^226] Disposizioni transitorie della modifica del 15 febbraio 2018: garanzia nominale dei diritti acquisiti sulla rendita di vecchiaia per la generazione di transizione
 
 <sup>1</sup> Gli assicurati che in data 31 dicembre 2018 hanno almeno 60 anni hanno diritto in caso di pensionamento a una garanzia nominale dei diritti acquisiti corrispondente alla rendita di vecchiaia alla quale avrebbero avuto diritto se fossero andati in pensione il 31 dicembre 2018 applicando i parametri tecnici vigenti in quel momento.
 
@@ -1419,7 +1419,7 @@ Il diritto si estingue, se a partire dal 1° gennaio 2019:
 - b. ha luogo un pensionamento parziale; oppure
 - c. la persona assicurata esce dalla Cassa di previdenza della Confederazione.
 
-###### Art. 108g[^228] Disposizioni transitorie della modifica del 15 febbraio 2018: rivalutazione della rendita di vecchiaia, di invalidità o per superstiti per la generazione di transizione
+###### Art. 108g[^227] Disposizioni transitorie della modifica del 15 febbraio 2018: rivalutazione della rendita di vecchiaia, di invalidità o per superstiti per la generazione di transizione
 
 <sup>1</sup> Gli averi di vecchiaia e gli averi di risparmio speciali delle persone che il 31 dicembre 2018 hanno almeno 60 anni e che tra il 1° gennaio 2018 e il 31 dicembre 2018 sono assicurate ininterrottamente nella Cassa di previdenza della Confederazione vengono rivalutati.
 
@@ -1474,7 +1474,7 @@ Se il diritto a una rendita di invalidità o di invalidità professionale nasce 
 
 <sup>8</sup> Se una persona assicurata decede dopo il 31 dicembre 2018, la rivalutazione viene effettuata sull’avere di vecchiaia disponibile in data 31 dicembre 2018 per il calcolo della rendita per superstiti. Se la rendita per coniugi o la rendita per conviventi è percepita interamente o parzialmente sotto forma di liquidazione unica in capitale, la rivalutazione è ridotta proporzionalmente.
 
-###### Art. 108h[^229] Disposizioni transitorie della modifica del 15 febbraio 2018: versamento unico della Cassa di previdenza della Confederazione
+###### Art. 108h[^228] Disposizioni transitorie della modifica del 15 febbraio 2018: versamento unico della Cassa di previdenza della Confederazione
 
 <sup>1</sup> La Cassa di previdenza della Confederazione aumenta mediante un versamento unico gli averi di vecchiaia e gli averi di risparmio speciali delle persone che il 31 dicembre 2018 hanno compiuto il 45° anno di età, ma non ancora il 60° e che tra il 1° gennaio 2018 e il 31 dicembre 2018 erano assicurate ininterrottamente nella Cassa di previdenza della Confederazione. Tale incremento è acquisito gradualmente sull’arco di tre anni in importi equi parziali mensili.
 
@@ -1495,30 +1495,30 @@ Se è nato un diritto alla rendita di invalidità o di invalidità professionale
 - a. si estingui il diritto a prestazioni di invalidità al compimento del 65° anno di età;
 - b. si estingui il diritto a prestazioni di invalidità professionale al raggiungimento dell’età AVS.
 
-###### Art. 108i[^230] Disposizioni transitorie della modifica del 15 febbraio 2018: riduzione delle rendite di vecchiaia e per superstiti dovuta all’ottenimento di una rendita transitoria
+###### Art. 108i[^229] Disposizioni transitorie della modifica del 15 febbraio 2018: riduzione delle rendite di vecchiaia e per superstiti dovuta all’ottenimento di una rendita transitoria
 
-<sup>1</sup> La riduzione a vita a partire dal raggiungimento dell’età di riferimento delle rendite di vecchiaia insorte tra il 1° gennaio 2015 e il 31 dicembre 2018, dovuta all’ottenimento di una rendita transitoria, è retta per analogia dall’articolo 103 capoverso 2.
+<sup>1</sup> La riduzione a vita a partire dal raggiungimento dell’età AVS delle rendite di vecchiaia insorte tra il 1° gennaio 2015 e il 31 dicembre 2018, dovuta all’ottenimento di una rendita transitoria, è retta per analogia dall’articolo 103 capoverso 2.
 
-<sup>2</sup> La riduzione delle rendite per superstiti insorte dopo l’entrata in vigore della modifica del 15 febbraio 2018 è retta per analogia dall’articolo 103 capoverso 4 lettera b, se la persona che beneficia di una rendita di vecchiaia insorta tra il 1° gennaio 2015 e il 31 dicembre 2018 decede prima del raggiungimento dell’età di riferimento.
+<sup>2</sup> La riduzione delle rendite per superstiti insorte dopo l’entrata in vigore della modifica del 15 febbraio 2018 è retta per analogia dall’articolo 103 capoverso 4 lettera b, se la persona che beneficia di una rendita di vecchiaia insorta tra il 1° gennaio 2015 e il 31 dicembre 2018 decede prima del raggiungimento dell’età AVS.
 
-###### Art. 108j[^231] Disposizioni transitorie della modifica del 21 marzo 2019
+###### Art. 108j[^230] Disposizioni transitorie della modifica del 21 marzo 2019
 
-<sup>1</sup> Per le persone appartenenti al più tardi dal 30 aprile 2019 a particolari categorie di personale ai sensi dell’articolo 2 lettera a numeri 1 e 2 nonché lettera b numeri 1, 2 e 4 OPPCPers e che hanno compiuto il 50° anno di età o prestato 23 anni di servizio prima del 1° gennaio 2020, i contributi di risparmio, il versamento dei contributi volontari di risparmio e il riscatto sono retti dall’allegato 6*a* nella versione del 15 febbraio 2018[^232]. Per le persone appartenenti a particolari categorie di personale ai sensi dell’articolo 2 lettera a numeri 1 e 2 OPPCPers è fatto salvo l’assoggettamento al nuovo diritto secondo l’articolo 9*a* capoverso 3 OPPCPers.
+<sup>1</sup> Per le persone appartenenti al più tardi dal 30 aprile 2019 a particolari categorie di personale ai sensi dell’articolo 2 lettera a numeri 1 e 2 nonché lettera b numeri 1, 2 e 4 OPPCPers e che hanno compiuto il 50° anno di età o prestato 23 anni di servizio prima del 1° gennaio 2020, i contributi di risparmio, il versamento dei contributi volontari di risparmio e il riscatto sono retti dall’allegato 6*a* nella versione del 15 febbraio 2018[^231]. Per le persone appartenenti a particolari categorie di personale ai sensi dell’articolo 2 lettera a numeri 1 e 2 OPPCPers è fatto salvo l’assoggettamento al nuovo diritto secondo l’articolo 9*a* capoverso 3 OPPCPers.
 
 <sup>2</sup> Per le persone appartenenti al più tardi dal 30 aprile 2019 alle suddette particolari categorie di personale e che non hanno né compiuto il 50° anno di età né prestato 23 anni di servizio prima del 1° gennaio 2020, fino al 31 dicembre 2019 i contributi di risparmio, il versamento dei contributi volontari di risparmio e il riscatto sono retti dall’allegato 6*a* nella versione del 15 febbraio 2018.
 
-###### Art. 108k[^233] Disposizione transitoria della modifica del 30 settembre 2019
+###### Art. 108k[^232] Disposizione transitoria della modifica del 30 settembre 2019
 
 Con l’entrata in vigore della modifica del 30 settembre 2019 le riserve relative allo stato di salute esistenti decadono.
 
-###### Art. 108l[^234] Disposizione transitoria della modifica del 17 e del 26 novembre 2020
+###### Art. 108l[^233] Disposizione transitoria della modifica del 17 e del 26 novembre 2020
 
 Gli assicurati che hanno compiuto il 62° anno di età prima del 1° dicembre 2020 e che il 1° gennaio 2021 non hanno ancora rimborsato i prelievi anticipati per la promozione della proprietà d’abitazioni:
 
 - a. non possono più rimborsare i prelievi anticipati; gli obblighi secondo l’articolo 93 capoverso 1 decadono;
 - b. possono effettuare riscatti se questi ultimi, unitamente ai prelievi anticipati, non superano le prestazioni massime ai sensi del presente regolamento.
 
-###### Art. 108m[^235] Disposizione transitoria della modifica del 7 agosto 2023: Sistema di rendite lineare
+###### Art. 108m[^234] Disposizione transitoria della modifica del 7 agosto 2023: Sistema di rendite lineare
 
 <sup>1</sup> Per le persone nate nel 1966 o anteriormente, il cui diritto a una rendita di invalidità è sorto prima del 1° gennaio 2022, il diritto alle prestazioni è disciplinato dalle disposizioni regolamentari in vigore fino al 31 dicembre 2023.
 
@@ -1526,7 +1526,7 @@ Gli assicurati che hanno compiuto il 62° anno di età prima del 1° dicembre 20
 
 Per le persone nate nel 1967 o successivamente, il cui diritto a una rendita di invalidità è sorto prima del 1° gennaio 2022, fatto salvo il capoverso 4 e l’articolo 52*b* capoversi 1 e 2, il diritto alle prestazioni è disciplinato secondo le disposizioni regolamentari in vigore fino al 31 dicembre 2023 se sono soddisfatte le seguenti condizioni:
 
-- a. il grado d’invalidità ai sensi della LAI[^236] subisce una modificazione inferiore ai cinque punti percentuali (art. 17 cpv. 1 lett. a LPGA[^237]);
+- a. il grado d’invalidità ai sensi della LAI[^235] subisce una modificazione inferiore ai cinque punti percentuali (art. 17 cpv. 1 lett. a LPGA[^236]);
 - b.
   il grado d’invalidità ai sensi della LAI subisce una modificazione di almeno cinque punti percentuali che, in base al calcolo secondo il nuovo diritto, porta:
   - 1. in caso di un aumento, a una riduzione dell’entità della rendita di invalidità,
@@ -1536,7 +1536,7 @@ Per le persone nate nel 1967 o successivamente, il cui diritto a una rendita di 
 
 <sup>4</sup> L’entità della rendita di invalidità di persone nate nel 1992 o successivamente, il cui diritto a una rendita di invalidità è sorto prima del 1° gennaio 2024, è disciplinata dalle disposizioni regolamentari vigenti fino al 31 dicembre 2023 al più tardi fino al 31 dicembre 2031. Se in base al calcolo secondo il nuovo diritto l’entità della rendita di invalidità diminuisce, l’entità finora statuita rimane invariata fino a che il grado d’invalidità ai sensi della LAI non subisce una modificazione di almeno cinque punti percentuali (art. 17 cpv. 1 lett. a LPGA); è fatto salvo l’articolo 52*b* capoversi 1 e 2.
 
-###### Art. 108n[^238] Disposizione transitoria della modifica del 7 agosto 2023: Età di riferimento della generazione di transizione
+###### Art. 108n[^237] Disposizione transitoria della modifica del 7 agosto 2023: Età di riferimento della generazione di transizione
 
 <sup>1</sup>
 
@@ -1557,7 +1557,7 @@ Per le donne della generazione di transizione, l’età di riferimento per stabi
 
 <sup>2</sup> Le modifiche del regolamento di previdenza costituiscono una modifica del contratto di affiliazione. La loro validità è subordinata al consenso della parte contraente al contratto di affiliazione e dell’organo paritetico.
 
-# Allegati[^239]
+# Allegati[^238]
 
 Allegato 1 Interessi
 
@@ -1573,7 +1573,7 @@ II. Riscatto della riduzione della rendita mensile di vecchiaia in caso di riduz
 
 Allegato 5 Rendita transitoria
 
-I. Riduzione a vita della rendita mensile di vecchiaia a partire dal raggiungimento dell’età di riferimento a causa dell’ottenimento di una rendita transitoria
+I. Riduzione a vita della rendita mensile di vecchiaia a partire dal raggiungimento dell’età di riferimento in caso di ottenimento della rendita transitoria
 
 II. Riduzione della rendita per superstiti
 
@@ -1595,7 +1595,7 @@ Allegato 1
 
 # Interessi
 
-|  |  | Stato <br>1° gennaio 2017<sup>[^240]</sup> |
+|  |  | Stato <br>1° gennaio 2017<sup>[^239]</sup> |
 |---|---|---|
 | 1. Art. 36*b* | Rimunerazione dell’avere di vecchiaia nell’anno in corso | *da definire* |
 | 2. Art. 36*b* | Rimunerazione applicabile al calcolo della prestazione di uscita nell’anno in corso | 1,00 % |
@@ -1767,7 +1767,7 @@ La riduzione è stabilita considerando gli anni e i mesi compiuti.
 
 1. Gli importi che figurano nelle tabelle 1 e 2 corrispondono alla riduzione della rendita per 1000 franchi di rendita transitoria percepita, se la persona beneficiaria della rendita transitoria la finanzia personalmente per intero.
 
-2. Se è prevista una partecipazione del datore di lavoro al finanziamento conformemente alle disposizioni dell’OPers[^241], gli importi nelle tabelle 1 e 2 devono essere ponderati in funzione della quota percentuale dell’assicurato al finanziamento.
+2. Se è prevista una partecipazione del datore di lavoro al finanziamento conformemente alle disposizioni dell’OPers[^240], gli importi nelle tabelle 1 e 2 devono essere ponderati in funzione della quota percentuale dell’assicurato al finanziamento.
 
 **Esempio 1:**
 
@@ -1841,7 +1841,7 @@ La riduzione è stabilita considerando gli anni e i mesi compiuti.
 
 1. Gli importi che figurano nelle tabelle 1 e 2 corrispondono alla riduzione per 1000 franchi di rendita transitoria percepita, se la persona beneficiaria di tale rendita transitoria la finanzia personalmente per intero.
 
-2. Se è prevista una partecipazione del datore di lavoro al finanziamento conformemente alle disposizioni dell’OPers[^242], gli importi nelle tabelle 1 e 2 devono essere ponderati in funzione della quota percentuale dell’assicurato al finanziamento.
+2. Se è prevista una partecipazione del datore di lavoro al finanziamento conformemente alle disposizioni dell’OPers[^241], gli importi nelle tabelle 1 e 2 devono essere ponderati in funzione della quota percentuale dell’assicurato al finanziamento.
 
 **Esempio 1:**
 
@@ -1895,7 +1895,7 @@ Allegato 6
 
 # Rendita transitoria
 
-## I. Riduzione a vita della rendita mensile di vecchiaia insorta tra il 1° luglio 2008 e il 30 giugno 2012 a partire dal raggiungimento dell’età di riferimento a causa dell’ottenimento di una rendita transitoria (art. 108b cpv. 1)
+## I. Riduzione a vita della rendita mensile di vecchiaia insorta tra il 1° luglio 2008 e il 30 giugno 2012 a partire dal raggiungimento dell’età AVS a causa dell’ottenimento di una rendita transitoria (art. 108b cpv. 1)
 
 Tabella 1: età AVS 65
 
@@ -1956,7 +1956,7 @@ Importo secondo le tabelle 1 o 2 × quota del lavoratore × (RT al mese/1000) = 
 - a. età AVS 65:<br> 368.20 × 0.5 × 2.21 = **fr. 406.85**
 - b. età AVS 64: <br> 280.30 × 0.5 × 2.21 = **fr. 309.75**
 
-## II. Riduzione a vita della rendita mensile di vecchiaia insorta tra il 1° luglio 2012 e il 31 dicembre 2014 a partire dal raggiungimento dell’età di riferimento a causa dell’ottenimento di una rendita transitoria (art. 108c cpv. 1)
+## II. Riduzione a vita della rendita mensile di vecchiaia insorta tra il 1° luglio 2012 e il 31 dicembre 2014 a partire dal raggiungimento dell’età AVS a causa dell’ottenimento di una rendita transitoria (art. 108c cpv. 1)
 
 Tabella 1: età AVS 65
 
@@ -2017,7 +2017,7 @@ Importo secondo le tabelle 1 o 2 × quota del lavoratore × (RT al mese/1000) = 
 - a. età AVS 65:<br> 338.25 × 0.5 × 2.32 = **fr. 392.35**
 - b. età AVS 64: <br> 271.95 × 0.5 × 2.32 = **fr. 315.45**
 
-## III. Riduzione a vita della rendita mensile di vecchiaia insorta tra il 1° gennaio 2015 e il 31 dicembre 2018 a partire dal raggiungimento dell’età di riferimento a causa dell’ottenimento di una rendita transitoria (art. 108i cpv. 1)
+## III. Riduzione a vita della rendita mensile di vecchiaia insorta tra il 1° gennaio 2015 e il 31 dicembre 2018 a partire dal raggiungimento dell’età AVS a causa dell’ottenimento di una rendita transitoria (art. 108i cpv. 1)
 
 Tabella 1: età AVS 65
 
@@ -2494,7 +2494,7 @@ Allegato 7
 [^138]: Nuovo testo giusta il n. I della Dec. dell’OPC del 7 ago. e 27 nov. 2023, approvata dal CF il 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 774).
 [^139]: RS 831.20
 [^140]: RS 830.1
-[^141]: Nuova espressione giusta il n. I cpv. 2 della Dec. dell’OPC del 7 ago. e 27 nov. 2023, approvata dal CF il 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 774). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^141]: Nuova espressione giusta il n. I cpv. 2 della Dec. dell’OPC del 7 ago. e 27 nov. 2023, approvata dal CF il 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 774). Correzione del 7 feb. 2024 (RU 2024 59). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 [^142]: Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
 [^143]: Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in vigore dal 1° gen. 2011 (FF 2010 8025).
 [^144]: Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
@@ -2508,7 +2508,7 @@ Allegato 7
 [^152]: Nuovo testo giusta il n. I della Dec. dell’OPC del 7 ago. e 27 nov. 2023, approvata dal CF il 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 774).
 [^153]: Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in vigore dal 1° feb. 2009 (FF 2009 2287).
 [^154]: Introdotto dal n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-[^155]: Nuova espressione giusta il n. I cpv. 3 della Dec. dell’OPC del 7 ago. e 27 nov. 2023, approvata dal CF il 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 774). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^155]: Nuova espressione giusta il n. I cpv. 3 della Dec. dell’OPC del 7 ago. e 27 nov. 2023, approvata dal CF il 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 774). Correzione del 7 feb. 2024 (RU 2024 59). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 [^156]: Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in vigore dal 1° feb. 2009 (FF 2009 2287).
 [^157]: Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in vigore dal 1° feb. 2009 (FF 2009 2287).
 [^158]: Abrogati dal n. I della Dec. dell’OPC del 17 e 26 nov. 2020, approvata dal CF il 4 dic. 2020, con effetto dal 1° gen. 2021 (RU 2020 5903).
@@ -2563,36 +2563,35 @@ Allegato 7
 [^207]: Nuovo testo giusta il n. I della Dec. dell’OPC del 7 ago. e 27 nov. 2023, approvata dal CF il 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 774).
 [^208]: Abrogato dal n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag. 2017, con effetto dal 1° gen. 2017 (RU 2017 3279).
 [^209]: Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in vigore dal 1° feb. 2009 (FF 2009 2287).
-[^210]: Nuova espr. giusta il n. I della Dec. dell’OPC del 7 ago. e 27 nov. 2023, approvata dal CF il 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 774). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^210]: Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in vigore dal 1° feb. 2009 (FF 2009 2287).
 [^211]: Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in vigore dal 1° feb. 2009 (FF 2009 2287).
-[^212]: Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in vigore dal 1° feb. 2009 (FF 2009 2287).
-[^213]: Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-[^214]: Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in vigore dal 1° feb. 2009 (FF 2009 2287).
+[^212]: Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
+[^213]: Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in vigore dal 1° feb. 2009 (FF 2009 2287).
+[^214]: Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in vigore dal 1° gen. 2011 (FF 2010 8025).
 [^215]: Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in vigore dal 1° gen. 2011 (FF 2010 8025).
-[^216]: Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in vigore dal 1° gen. 2011 (FF 2010 8025).
+[^216]: Abrogato dal n. I della Dec. dell’OPC del 19 giu. e dell’8 ott. 2018, approvata dal CF il 30 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4749).
 [^217]: Abrogato dal n. I della Dec. dell’OPC del 19 giu. e dell’8 ott. 2018, approvata dal CF il 30 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4749).
-[^218]: Abrogato dal n. I della Dec. dell’OPC del 19 giu. e dell’8 ott. 2018, approvata dal CF il 30 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4749).
-[^219]: Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
-[^220]: Introdotto dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in vigore dal 1° gen. 2011 (FF 2010 8025).
-[^221]: Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-[^222]: Introdotto dal n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2069).
-[^223]: Introdotto dal n. I della Dec. dell’OPC del 15 ott. 2013, approvata dal CF il 20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2947).
-[^224]: Introdotto dal n. I della Dec. dell’OPC del 25 nov. 2015, approvata dal CF il 3 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 1789).
-[^225]: Introdotto dal n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
-[^226]: Nuovo testo giusta il n. I della Dec. dell’OPC del 15 feb. 2018, approvata dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2431).
+[^218]: Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
+[^219]: Introdotto dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in vigore dal 1° gen. 2011 (FF 2010 8025).
+[^220]: Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
+[^221]: Introdotto dal n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2069).
+[^222]: Introdotto dal n. I della Dec. dell’OPC del 15 ott. 2013, approvata dal CF il 20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2947).
+[^223]: Introdotto dal n. I della Dec. dell’OPC del 25 nov. 2015, approvata dal CF il 3 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 1789).
+[^224]: Introdotto dal n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
+[^225]: Nuovo testo giusta il n. I della Dec. dell’OPC del 15 feb. 2018, approvata dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2431).
+[^226]: Introdotto dal n. I della Dec. dell’OPC del 15 feb. 2018, approvata dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2431).
 [^227]: Introdotto dal n. I della Dec. dell’OPC del 15 feb. 2018, approvata dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2431).
 [^228]: Introdotto dal n. I della Dec. dell’OPC del 15 feb. 2018, approvata dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2431).
 [^229]: Introdotto dal n. I della Dec. dell’OPC del 15 feb. 2018, approvata dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2431).
-[^230]: Introdotto dal n. I della Dec. dell’OPC del 15 feb. 2018, approvata dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2431).
-[^231]: Introdotto dal n. I della Dec. dell’OPC del 21 mar. 2019, approvata dal CF il 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1241).
-[^232]: RU 2018 2431
-[^233]: Introdotto dal n. I della Dec. dell’OPC del 21 mar., 7 mag. e 30 set. 2019, approvata dal CF il 30 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3447).
-[^234]: Introdotto dal n. I della Dec. dell’OPC del 17 e 26 nov. 2020, approvata dal CF il 4 dic. 2020, in vigore dal 1° gen. 2021 (RU 2020 5903).
-[^235]: Introdotto dal n. I della Dec. dell’OPC del 7 ago. e 27 nov. 2023, approvata dal CF il 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 774).
-[^236]: RS 831.20
-[^237]: RS 830.1
-[^238]: Introdotto dal n. I della Dec. dell’OPC del 7 ago. e 27 nov. 2023, approvata dal CF il 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 774).
-[^239]: Nuovo testo giusta il n. II della Dec. dell’OPC del 15 feb. 2018, approvata dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2431).
-[^240]: Gli interessi attuali sono disponibili sul sito di PUBLICA.
+[^230]: Introdotto dal n. I della Dec. dell’OPC del 21 mar. 2019, approvata dal CF il 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1241).
+[^231]: RU 2018 2431
+[^232]: Introdotto dal n. I della Dec. dell’OPC del 21 mar., 7 mag. e 30 set. 2019, approvata dal CF il 30 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3447).
+[^233]: Introdotto dal n. I della Dec. dell’OPC del 17 e 26 nov. 2020, approvata dal CF il 4 dic. 2020, in vigore dal 1° gen. 2021 (RU 2020 5903).
+[^234]: Introdotto dal n. I della Dec. dell’OPC del 7 ago. e 27 nov. 2023, approvata dal CF il 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 774).
+[^235]: RS 831.20
+[^236]: RS 830.1
+[^237]: Introdotto dal n. I della Dec. dell’OPC del 7 ago. e 27 nov. 2023, approvata dal CF il 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 774).
+[^238]: Nuovo testo giusta il n. II della Dec. dell’OPC del 15 feb. 2018, approvata dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2431).
+[^239]: Gli interessi attuali sono disponibili sul sito di PUBLICA.
+[^240]: RS 172.220.111.3
 [^241]: RS 172.220.111.3
-[^242]: RS 172.220.111.3
