@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.150"
 title: "Spezielle Bauvorschriften und Bebauungspläne"
 lang: "de"
-version: "2023-07-13"
-source: "https://www.lexfind.ch/tolv/231624/de"
+version: "2024-02-08"
+source: "https://www.lexfind.ch/tolv/235248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3877"
 format: "pdf"
 ---
@@ -1129,6 +1129,8 @@ Nr.
 
 240
 
+241
+
 Seite
 GRB betreffend Zonenplan- und Wohnanteilplanänderungen sowie Festsetzung eines Bebauungsplans im Gebiet Riehenstrasse, Peter Rot-Strasse. Vom 24. Juni 2020
 
@@ -1164,6 +1166,13 @@ Strassenlinien im Bereich St. Jakobs-Strasse, Güberbahnhof Wolf (Areal Wolf).
 Vom 15. März 2023
 
 257
+
+GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans, Änderung
+Lärmempfindlichkeitsstufenplan, Änderung Wohnanteilplan sowie neue Bau- und
+Strassenlinien und neue Baugrenzen im Bereich Innerer Egliseeweg, Riehenstrasse,
+Säckingerstrasse, Laufenburgerstrasse (Areal Zur Eiche). Vom 6. Dezember 2024
+
+261
 
 XII
 
@@ -10374,9 +10383,9 @@ Basel
 Lysbüchelstrasse / Elsässerstrasse / Gleisanlage (Areal VoltaNord)
 RRB vom 11. Januar 2022
 
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf die §§ 101, 105 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 19991) und ergänzend zum Grossratsbeschluss betreffend Festsetzung eines Bebauungsplans im Bereich Lysbüchelstrasse, Elsässerstrasse, Gleisanlage vom 16. Mai
-2018, beschliesst:
-
+Der Regierungsrat des Kantons Basel-Stadt, gestützt auf die §§ 101, 105 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) und ergänzend zum Grossratsbeschluss betreffend
+Festsetzung eines Bebauungsplans im Bereich Lysbüchelstrasse, Elsässerstrasse, Gleisanlage vom
+16. Mai 2018, beschliesst:
 I. Festsetzung eines Bebauungsplans
 1. Ergänzend zum Bebauungsplan Nr. 13’941 des Planungsamts vom 28. Oktober 2016 wird der Bebauungsplan Nr. 14’299 von Städtebau & Architektur vom 16. Juni 2021 verbindlich erklärt.
 2. Ergänzend zu den Bebauungsplanvorschriften des Grossratsbeschlusses betreffend Festsetzung eines
@@ -10445,6 +10454,7 @@ Nutzungstransfers zwischen den Baufeldern und Unterbaufeldern sind zulässig, so
 die Gesamtkonzeption nicht beeinträchtigt wird. In den Neubauten auf Baufeld 5 sind Nichtwohnnutzungen im Erdgeschoss unabhängig vom Mindestwohnanteil zulässig. Innerhalb des
 Areals gehen die Maximalhöhen den Lichteinfallswinkeln vor. Angerechnet werden Fenster mit
 einem Lichteinfallswinkel von höchstens 60°.
+
 1)
 
 SG 730.100
@@ -11612,3 +11622,58 @@ fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 
 In Kraft seit 11. 5. 2023 (KB 6. 5. 2023).
 
 260
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+241
+Innerer Egliseeweg, Riehenstrasse, Säckingerstrasse, Laufenburgerstrasse (Areal zur Eiche)
+Vom 6. Dezember 2023
+
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101, 105 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 334), nach Einsichtnahme in den Ratschlag des Regierungsrates
+Nr. 23.0506.01 vom 28. Juni 2023 und nach dem mündlichen Antrag der Bau- und Planungskommission
+vom 6. Dezember 2023, beschliesst:
+I. Zonenänderung
+Der Zonenänderungsplan Nr. 14'400 von Städtebau & Architektur vom 7. November 2022 wird verbindlich erklärt.
+II. Festsetzung eines Bebauungsplans
+1.
+2.
+
+Der Bebauungsplan Nr. 14’397 von Städtebau & Architektur vom 07. November 2022 wird
+verbindlich erklärt.
+Der Bebauungsplan beinhaltet folgende Vorschriften:
+a. Bei guter städtebaulicher, architektonischer und freiraumplanerischer Gesamtwirkung und
+unter Beachtung des bestehenden Siedlungscharakters kann die Bewilligungsbehörde über
+den bestehenden Baukubus gemäss Stadt- und Dorfbild Schonzone hinausgehende bauliche Massnahmen zulassen.
+b. Dabei sind Baukörper bis maximal 4 Vollgeschosse und ein Dachgeschoss, sowie Wand
+höhen bis 12 m und Gebäudehöhen bis 17 m zulässig. Die maximal zulässige bauliche Ausnutzung bestimmt sich nur aus der Ausnutzungsziffer und darf den Wert von 1.1 nicht überschreiten.
+c. Zum Nachweis der guten Gesamtwirkung kann die zuständige Stelle ein qualitätssicherndes Varianzverfahren verlangen.
+d. Die Zielwerte des SIA-Effizienzpfads Energie sind einzuhalten. Strengere kantonale Vorgaben gehen diesen Zielwerten vor.
+
+III. Änderung Lärmempfindlichkeitsstufenplan
+Der Plan Neue Lärmempfindlichkeitsstufen Nr. 14’404 von Städtebau & Architektur vom 7. November 2022 wird verbindlich erklärt.
+IV. Änderung Wohnanteilplan
+Der Plan Neuer Wohnanteil Nr. 14’402 von Städtebau & Architektur vom 7. November 2022 wird verbindlich erklärt.
+V. Bau- und Strassenlinien, Baugrenzen
+Der Linienplan Nr. 14’398 von Städtebau & Architektur vom 7. November 2022 wird verbindlich erklärt.
+334)
+
+SG 730.100
+
+261
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+VI. Publikation
+Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum und tritt am fünften Tag nach der
+Publikation des unbenutzten Ablaufs der Referendumsfrist oder im Falle einer Volksabstimmung am
+fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 335)
+
+335)
+
+In Kraft seit 8. 2. 2024 (KB 3. 2. 2024).
+
+262
