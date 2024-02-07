@@ -4,8 +4,8 @@ sr: "0.741.619.621"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/48"
 title: "Abkommen vom 3. April 2002 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Usbekistan über den grenzüberschreitenden Personen- und Güterverkehr auf der Strasse (mit Prot.)"
 lang: "de"
-version: "2002-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/48/20020815/de/xml/fedlex-data-admin-ch-eli-cc-2004-48-20020815-de-xml-2.xml"
+version: "2024-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/48/20240208/de/xml/fedlex-data-admin-ch-eli-cc-2004-48-20240208-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 AS **2004** 619
 
-Übersetzung*[^1]*
+Übersetzung
 
 Abkommen<br>zwischen dem Schweizerischen Bundesrat und der <br>Regierung der Republik Usbekistan über den grenzüberschreitenden Personen- und Güterverkehr auf der Strasse
 
 Abgeschlossen am 3. April 2002<br>In Kraft getreten durch Notenaustausch am 15. August 2002
 
-(Stand am 27. Januar 2004)
+(Stand am 8. Februar 2024)
 
 Der Schweizerische Bundesrat<br>und<br>die Regierung der Republik Usbekistan
 
@@ -62,26 +62,15 @@ Gelegentliche Personenbeförderungen, die unter den nachfolgenden Voraussetzunge
 
 <sup>2</sup> Regelmässige Personenbeförderungen, die gemäss einem Fahrplan und zwischen einem festgelegten Ausgangs- und Endpunkt ausgeführt werden, unterliegen der Genehmigungspflicht gemäss der Gesetzgebung der Vertragsparteien. Die Genehmigungen werden unter Wahrung der Gegenseitigkeit erteilt.
 
-###### Art. 4 Güterbeförderungen
+###### Art. 4[^1] Güterbeförderungen
 
-Unter der Voraussetzung einer Bewilligung ist jeder Unternehmer einer Vertragspartei berechtigt, vorübergehend ein leeres oder beladenes Fahrzeug in das Staatsgebiet der anderen Vertragspartei einzuführen, um Güter zu befördern:
+Jeder Unternehmer einer Vertragspartei ist berechtigt, ohne eine Genehmigung vorübergehend ein leeres oder beladenes Fahrzeug in das Staatsgebiet der anderen Vertragspartei einzuführen, um Güter zu befördern:
 
 - a. zwischen einem Ort im Staatsgebiet der einen Vertragspartei und einem Ort im Staatsgebiet der anderen Vertragspartei; oder
 - b. vom Staatsgebiet der anderen Vertragspartei in einen Drittstaat oder von einem Drittstaat ins Staatsgebiet der anderen Vertragspartei; oder
 - c. im Transit durch das Staatsgebiet der anderen Vertragspartei.
 
-###### Art. 5 Ausnahmen von der Genehmigungspflicht
-
-Von der Genehmigung befreit sind:
-
-- a. Güterbeförderungen mit Kraftfahrzeugen, deren Nutzlast 3,5 Tonnen nicht übersteigt;
-- b. die Beförderung von Umzugsmobiliar mit Fahrzeugen, die besonders hierfür eingerichtet sind;
-- c. die Beförderung von Material, Zubehör und Tieren zu oder von Theater‑, Musik‑, Film‑, Sport‑, Zirkus‑, Messe- oder Jahrmarktsverantstaltungen sowie die Beförderung von Materialien für Radiosendungen, Film- oder Fernsehaufnahmen, die vorübergehend eingeführt werden;
-- d. die Beförderung von beschädigten Fahrzeugen, die Leerfahrten eines Fahrzeuges, das für die Güterbeförderung eingerichtet ist, als Ersatzfahrzeug für ein auf dem Gebiet der anderen Vertragspartei in Panne geratenes Fahrzeug sowie die Fortsetzung der Beförderung mit dem Ersatzfahrzeug; für diese Beförderungen werden Beweise benötigt, welche die Durchführung der Beförderung rechtfertigen;
-- e. die Beförderung von Leichen;
-- f. die erste Beförderung eines Fahrzeuges, das im Staatsgebiet der einen Vertragspartei erworben wurde;
-- g. die Beförderung von Postsendungen;
-- h. die Beförderung von notwendigen Gütern für die humanitäre Hilfe.
+###### Art. 5[^2]
 
 ###### Art. 6 Anwendung des nationalen Rechts
 
@@ -134,7 +123,7 @@ Alle Unstimmigkeiten betreffend die Auslegung oder die Anwendung dieses Abkommen
 
 ###### Art. 14 Anwendung auf das Fürstentum Liechtenstein
 
-Dem Wunsch des Fürstentums Liechtenstein entsprechend, erstreckt sich das Abkommen auch auf das Fürstentum Liechtenstein, solange dieses durch einen Zollanschlussvertrag mit der Schweiz verbunden ist[^2].
+Dem Wunsch des Fürstentums Liechtenstein entsprechend, erstreckt sich das Abkommen auch auf das Fürstentum Liechtenstein, solange dieses durch einen Zollanschlussvertrag mit der Schweiz verbunden ist[^3].
 
 ###### Art. 15 Inkrafttreten und Geltungsdauer
 
@@ -150,5 +139,8 @@ Geschehen zu Taschkent, am 3. April 2002, in zwei Originalen in französischer u
 |---|---|
 | Wilhelm Meier | Abdulaziz Kamilov |
 
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: SR 0.631.112.514
+Protokoll
+
+[^1]: Fassung gemäss Art. 1 des Prot. vom 23. Juni 2023, in Kraft seit 8. Febr. 2024 (AS 2024 83).
+[^2]: Aufgehoben durch Art. 2 des Prot. vom 23. Juni 2023, mit Wirkung seit 8. Febr. 2024 (AS 2024 83).
+[^3]: SR 0.631.112.514

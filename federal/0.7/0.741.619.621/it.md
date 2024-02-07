@@ -4,8 +4,8 @@ sr: "0.741.619.621"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/48"
 title: "Accordo del 3 aprile 2002 tra il Consiglio federale svizzero e il Governo della Repubblica di Uzbekistan relativo ai trasporti internazionali su strada di persone e merci (con prot.)"
 lang: "it"
-version: "2002-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/48/20020815/it/xml/fedlex-data-admin-ch-eli-cc-2004-48-20020815-it-xml-2.xml"
+version: "2024-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/48/20240208/it/xml/fedlex-data-admin-ch-eli-cc-2004-48-20240208-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 RU **2004** 619
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo<br>tra il Consiglio federale svizzero<br>e il Governo della Repubblica di Uzbekistan relativo<br>ai trasporti internazionali su strada di persone e merci
 
 Concluso il 3 aprile 2002<br>Entrato in vigore mediante scambio di note il 15 agosto 2002
 
-(Stato 27 gennaio 2004)
+(Stato 8 febbraio 2024)
 
 Il Consiglio federale svizzero<br>e<br>il Governo della Repubblica di Uzbekistan
 
@@ -67,24 +67,13 @@ I trasporti occasionali di persone che adempiono le seguenti condizioni sono ese
 
 ###### Art. 4 Trasporti di merci
 
-Ogni trasportatore di una Parte contraente in possesso di un’autorizzazione rilasciata dalle autorità competenti delle Parti contraenti è autorizzato a importare temporaneamente un veicolo vuoto o carico sul territorio dell’altra Parte contraente, per trasportare merci:
+Ogni trasportatore di una Parte contraente è autorizzato a importare temporaneamente senza autorizzazione un veicolo vuoto o carico sul territorio dello Stato dell’altra Parte contraente, per trasportare merci:
 
-- a) tra un luogo del territorio di una Parte contraente e un luogo del territorio dell’altra Parte contraente; o
-- b) dal territorio dell’altra Parte contraente verso uno Stato terzo o da uno Stato terzo verso il territorio dell’altra Parte contraente; in tal caso è rilasciata un’autorizzazione speciale; o
-- a) in transito attraverso il territorio dell’altra Parte contraente.
+- a. tra un luogo del territorio di una Parte contraente e un luogo del territorio dell’altra Parte contraente; o
+- b. dal territorio dell’altra Parte contraente verso uno Stato terzo o da uno Stato terzo verso il territorio dell’altra Parte contraente; o
+- c. in transito attraverso il territorio dell’altra Parte contraente.[^1]
 
-###### Art. 5 Eccezioni all’obbligo dell’autorizzazione
-
-Sono esentati dall’obbligo dell’autorizzazione:
-
-- a) i trasporti di merci mediante veicoli automobili il cui carico utile non supera 3,5 tonnellate;
-- b) i trasporti di mobili in trasloco effettuati con veicoli speciali adibiti a tale scopo;
-- c) i trasporti di materiale, di accessori e di animali destinati a manifestazioni teatrali, musicali, cinematografiche, sportive, di circhi, di fiere o di sagre o in provenienza dagli stessi, nonché quelli destinati a registrazioni radiofoniche e riprese cinematografiche o televisive e importati a titolo temporaneo;
-- d) i trasporti di veicoli danneggiati, il viaggio a vuoto di un veicolo idoneo al trasporto di merci e destinato a sostituire un veicolo non più utilizzabile sul territorio dell’altra Parte contraente nonché il proseguimento del trasporto da parte del veicolo sostitutivo. Per questi trasporti devono essere esibite le prove che giustificano la loro esecuzione;
-- e) i trasporti funebri;
-- f) il primo trasporto di un veicolo acquistato nel territorio di una delle Parti contraenti;
-- g) i trasporti postali;
-- h) i trasporti di articoli necessari per l’aiuto umanitario.
+###### Art. 5[^2]
 
 ###### Art. 6 Applicazione del diritto nazionale
 
@@ -137,7 +126,7 @@ Le Parti contraenti regolano tutte le controversie in relazione all’interpreta
 
 ###### Art. 14 Applicazione al Principato del Liechtenstein
 
-Conformemente al desiderio del Governo del Principato del Liechtenstein, il presente Accordo si estende parimenti al Principato fintantoché esso resterà legato alla Confederazione Svizzera da un trattato di unione doganale[^2].
+Conformemente al desiderio del Governo del Principato del Liechtenstein, il presente Accordo si estende parimenti al Principato fintantoché esso resterà legato alla Confederazione Svizzera da un trattato di unione doganale[^3].
 
 ###### Art. 15 Entrata in vigore e durata di validità
 
@@ -149,9 +138,12 @@ Conformemente al desiderio del Governo del Principato del Liechtenstein, il pres
 
 Fatto a Taškent, il 3 aprile 2002, in due esemplari originali, nelle lingue francese e uzbeca, i due testi facenti parimenti fede.
 
-| Per il<br>Consiglio federale svizzero: | Per il<br>Governo della Repubblica di Uzbekistan: |
+| Per il<br>Consiglio federale svizzero: Wilhelm Meier | Per il<br>Governo della Repubblica di Uzbekistan: Abdulaziz Kamilov |
 |---|---|
-| Wilhelm Meier | Abdulaziz Kamilov |
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: RS 0.631.112.514
+**Protocollo**[^4]
+
+[^1]: Nuovo testo giusta l’art. 1 del Prot. del 23 giu. 2023, in vigore dall’8 feb. 2024 (RU 2024 83).
+[^2]: Abrogato dall’art. 2 del Prot. del 23 giu. 2023, con effetto dall’8 feb. 2024 (RU 2024 83).
+[^3]: RS 0.631.112.514
+[^4]: Aggiornato dall’art. 3 del Prot. del 23 giu. 2023, in vigore dall’8 feb. 2024 (RU 2024 83). Non pubblicato nella RU (RU 2004 619; 2024 83).
