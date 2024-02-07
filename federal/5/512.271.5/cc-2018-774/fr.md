@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/774"
 title: "Ordonnance du DDPS du 21 novembre 2018 sur l'Institut de médecine aéronautique (OIMA)"
 short: "OIMA"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/774/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-774-20190101-fr-xml-2.xml"
+version: "2024-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/774/20240208/fr/xml/fedlex-data-admin-ch-eli-cc-2018-774-20240208-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 Ordonnance du DDPS <br>sur l’Institut de médecine aéronautique
 
-(OIMA)
+(OIMA)[^1]
 
-du 21 novembre 2018 (Etat le 1<sup>er</sup> janvier 2019)
+du 21 novembre 2018 (État le 8 février 2024)
 
 Le Département fédéral de la défense, de la protection de la population et des sports (DDPS),<br>en accord avec le Département de l’environnement, des transports, de l’énergie et de la communication,
 
-vu l’art. 20 de l’ordonnance du 19 novembre 2003 sur le service de vol militaire (OSV)[^1],<br>vu l’art. 25, al. 3, de l’ordonnance du 14 novembre 1973 sur l’aviation (OSAv)[^2],
+vu l’art. 20 de l’ordonnance du 19 novembre 2003 sur le service de vol militaire (OSV)[^2],<br>vu l’art. 25, al. 3, de l’ordonnance du 14 novembre 1973 sur l’aviation (OSAv)[^3],
 
 arrête:
 
@@ -110,12 +110,13 @@ L’IMA peut recourir à des experts.
 
 ###### Art. 13 Abrogation d’un autre acte
 
-L’ordonnance du DDPS du 15 novembre 2001 sur l’Institut de médecine aéronautique[^3] est abrogée.
+L’ordonnance du DDPS du 15 novembre 2001 sur l’Institut de médecine aéronautique[^4] est abrogée.
 
 ###### Art. 14 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2019.
 
-[^1]: RS 512.271
-[^2]: RS 748.01
-[^3]: [RO 2001 2748]
+[^1]: Erratum du 8 fév. 2024, ne concerne que le texte italien (RO 2024 61).
+[^2]: RS 512.271
+[^3]: RS 748.01
+[^4]: [RO 2001 2748]

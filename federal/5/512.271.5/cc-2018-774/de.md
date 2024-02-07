@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/774"
 title: "Verordnung des VBS vom 21. November 2018 über das Fliegerärztliche Institut (VFAI)"
 short: "VFAI"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/774/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2018-774-20190101-de-xml-2.xml"
+version: "2024-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/774/20240208/de/xml/fedlex-data-admin-ch-eli-cc-2018-774-20240208-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 Verordnung des VBS<br>über das Fliegerärztliche Institut
 
-(VFAI)
+(VFAI)[^1]
 
-vom 21. November 2018 (Stand am 1. Januar 2019)
+vom 21. November 2018 (Stand am 8. Februar 2024)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz <br>und Sport (VBS), <br>im Einvernehmen mit dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation,
 
-gestützt auf Artikel 20 der Militärflugdienstverordnung vom 19. November 2003[^1] (MFV), <br>sowie Artikel 25 Absatz 3 der Luftfahrtverordnung vom 14. November 1973[^2] (LFV),
+gestützt auf Artikel 20 der Militärflugdienstverordnung vom 19. November 2003[^2] (MFV), <br>sowie Artikel 25 Absatz 3 der Luftfahrtverordnung vom 14. November 1973[^3] (LFV),
 
 verordnet:
 
@@ -110,12 +110,13 @@ Das FAI kann Fachpersonen beiziehen.
 
 ###### Art. 13 Aufhebung bisherigen Rechts
 
-Die Verordnung des VBS vom 15. November 2001[^3] über das Fliegerärztliche Institut wird aufgehoben.
+Die Verordnung des VBS vom 15. November 2001[^4] über das Fliegerärztliche Institut wird aufgehoben.
 
 ###### Art. 14 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 
-[^1]: SR 512.271
-[^2]: SR 748.01
-[^3]: [AS 2001 2748]
+[^1]: Die Berichtigung vom 8. Febr. 2024 betrifft nur den italienischen Text (AS 2024 61).
+[^2]: SR 512.271
+[^3]: SR 748.01
+[^4]: [AS 2001 2748]
