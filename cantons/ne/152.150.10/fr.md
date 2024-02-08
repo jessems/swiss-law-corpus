@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.150.10"
 title: "Arrêté d'exécution de la loi du 10 novembre 1920 concernant les émoluments"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213413/fr"
+version: "2024-02-09"
+source: "https://www.lexfind.ch/tolv/238363/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10118"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté d'exécution
 de la loi du 10 novembre 1920 concernant les émoluments
 
 Etat au
-1er janvier 2022
+9 février 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 arrête:
@@ -144,8 +144,7 @@ application de l'article 3 de la loi d'introduction de la loi fédérale sur le 
 foncier rural (LILDFR), du 4 octobre 199312), sont soumises aux émoluments
 suivants:
 a) autorisation exceptionnelle à l'interdiction de partage matériel
-d'une entreprise agricole
-.................................................................................................
+d'une entreprise agricole ........................................................
 
 6)
 
@@ -158,7 +157,7 @@ et A du 2 mai 2018 (FO 2018 N° 18) avec effet au 1 er juillet 2018
 9) Teneur selon A du 13 décembre 2006 (FO 2006 N° 96) et A du 2 mai 2018 (FO 2018 N° 18)
 avec effet au 1er juillet 2018
 10) RSN 224.3
-11) Teneur selon A du 13 décembre 1993 (FO 1993 N o 98), A du 13 décembre 2006 (FO 2006 N°
+11) Teneur selon A du 13 décembre 1993 (FO 1993 No 98), A du 13 décembre 2006 (FO 2006 N°
 96) et A du 2 mai 2018 (FO 2018 N° 18) avec effet au 1er juillet 2018
 12) RSN 215.111
 7)
@@ -287,19 +286,19 @@ Fr.
 
 f) autorisation de fermage
 
-..............................
+.............................
 
 100.–
 
 g) attestation de charge maximale
 
-..............................
+.............................
 
 100.–
 
 h) décision de durée réduite de fermage
 
-..............................
+.............................
 
 150.–
 
@@ -528,9 +527,12 @@ L'office du recouvrement peut percevoir les émoluments par avance.
 
 Les émoluments liés au recouvrement sont assimilés à un titre exécutoire au
 sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et faillite.
-Art. 220)
-Art. 2a à 2c21)
-Art. 322) 1Le Conseil d'Etat, les départements, la chancellerie d'Etat et les
+Art. 1i20) Le traitement de la demande annuelle d’accès d’une école privée
+reconnue aux moyens d’enseignement romands (MER) sous forme numérique
+est soumis à un émolument de 150 francs.
+Art. 221)
+Art. 2a à 2c22)
+Art. 323) 1Le Conseil d'Etat, les départements, la chancellerie d'Etat et les
 unités administratives qui en dépendent perçoivent, pour les diverses
 déclarations, autorisations, attestations et copies certifiées conformes qu'ils sont
 appelés à délivrer et qui ne sont pas prévues par le présent arrêté ou par
@@ -546,29 +548,29 @@ d'autres dispositions légales ou réglementaires.
 L'émolument peut dépasser ces montants lorsque l'intervention de
 l'administration se heurte à des difficultés considérables ou nécessite un travail
 particulièrement important.
-Art. 3a23) Lorsqu'un émolument comprend un minimum et un maximum, il est
+Art. 3a24) Lorsqu'un émolument comprend un minimum et un maximum, il est
 fixé dans chaque cas selon les instructions émises par le département
 compétent.
-Art. 3b à 3g24)
-Art. 425)
-
+Art. 3b à 3g25)
 20)
 
+Introduit par A du 7 février 2024 (FO 2024 N° 6) avec effet au 9 février 2024
 Abrogé par A du 18 décembre 2013 (RSN 561.11; FO 2013 N° 51), avec effet au 1er janvier
 2014
-21) Abrogés par A du 4 juillet 1983 (RLN IX 322)
-22) Teneur selon A du 11 décembre 1989 (RLN XIV 381), A du 8 septembre 2004 (FO 2004 N°
+22) Abrogés par A du 4 juillet 1983 (RLN IX 322)
+23) Teneur selon A du 11 décembre 1989 (RLN XIV 381), A du 8 septembre 2004 (FO 2004 N°
 71) et A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO,
 soit le 5 mai 2018
-23) Introduit par A du 30 décembre 1977 (RLN VI 824)
-24) Abrogés par A du 18 décembre 2013 (RSN 561.11; FO 2013 N° 51), avec effet au 1er janvier
+24) Introduit par A du 30 décembre 1977 (RLN VI 824)
+25) Abrogés par A du 18 décembre 2013 (RSN 561.11; FO 2013 N° 51), avec effet au 1er janvier
 2014
-25) Abrogé par A du 13 décembre 1993 (FO 1993 N o 98)
+21)
 
 6
 
 152.150.10
-Art. 4a26)
+Art. 426)
+Art. 4a27)
 Art. 5 Sont abrogées toutes dispositions contraires au présent arrêté,
 notamment:
 1. le tableau annexé au règlement d’exécution, du 17 mai 1901, de la loi sur
@@ -594,15 +596,16 @@ concernant les émoluments de chancellerie, de préfecture et de
 départements.
 Art. 6 Le présent arrêté entrera en vigueur le 15 janvier 1921.
 
-Disposition transitoire à la modification du 11 avril 198427)
+Disposition transitoire à la modification du 11 avril 198428)
 Le présent arrêté entre en vigueur:
 – dans les cas des articles 1 et 3, le 1er janvier 1984;
 – dans le cas de l'article 2, le 1er mai 1984.
 
 26)
-27)
 
+Abrogé par A du 13 décembre 1993 (FO 1993 No 98)
 Abrogé par A du 4 mars 1985 (RLN XI 15)
-RLN X 158
+28) RLN X 158
+27)
 
 7
