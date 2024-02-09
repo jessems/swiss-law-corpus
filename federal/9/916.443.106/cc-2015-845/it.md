@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2023-12-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20231230/it/xml/fedlex-data-admin-ch-eli-cc-2015-845-20231230-it-xml-2.xml"
+version: "2024-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20240210/it/xml/fedlex-data-admin-ch-eli-cc-2015-845-20240210-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente l’importazione, il transito e l’esportazion
 
 (OITE-PT-DFI)
 
-del 18 novembre 2015 (Stato 30 dicembre 2023)
+del 18 novembre 2015 (Stato 10 febbraio 2024)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -130,9 +130,7 @@ Allegato 1
 | [tab]39. a 42. … |  |
 | 43. Decisione 2007/453/CE | Decisione 2007/453/CE della Commissione, del 29 giugno 2007, che fissa la qualifica sanitaria con riguardo alla BSE di uno Stato membro, di un paese terzo o di una delle loro regioni sulla base del loro rischio di BSE, GU L 172 del 30.6.2007, pag. 84; modificata da ultimo dalla decisione di esecuzione (UE) 2021/1321, GU L 286 del 10.8.2021, pag. 17. |
 | 44. Decisione 2007/642/CE | Decisione 2007/642/CE della Commissione, del 4 ottobre 2007, relativa a misure d’emergenza che si applicano ai prodotti della pesca importati dall’Albania e destinati al consumo umano, versione della GU L 260 del 5.10.2007, pag. 21. |
-| [tab]45. a 47. … |  |
-| 48. Decisione 2008/698/CE | Decisione 2008/698/CE della Commissione, dell’8 agosto 2008, relativa all’ammissione temporanea e alle importazioni nella Comunità di cavalli registrati in provenienza dal Sudafrica, versione della GU L 235 del 2.9.2008, pag. 16. |
-| [tab]49. e 50. … |  |
+| [tab]45. a 50. … |  |
 | 51. Decisione 2008/946/CE | Decisione 2008/946/CE della Commissione, del 12 dicembre 2008, recante modalità di applicazione della direttiva 2006/88/CE del Consiglio per quanto riguarda le prescrizioni in materia di quarantena degli animali d’acquacoltura, versione della GU L 337 del 16.12.2008, pag. 94. |
 | 52. … |  |
 | 53. Regolamento (CE) n. 1252/2008 | Regolamento (CE) n. 1252/2008 della Commissione, del 12 dicembre 2008, che deroga al regolamento (CE) n. 1251/2008 e sospende le importazioni dalla Malaysia nella Comunità delle partite di alcuni animali d’acquacoltura, versione della GU L 337 del 16.12.2008, pag. 76. |
@@ -163,11 +161,11 @@ Allegato 1
 | 100. Regolamento di esecuzione <br>(UE) 2020/2236 | Regolamento di esecuzione (UE) 2020/2236 della Commissione, del 16 dicembre 2020, recante modalità di applicazione dei regolamenti (UE) 2016/429 e (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda i modelli di certificati sanitari per l’ingresso nell’Unione e i movimenti all’interno dell’Unione di partite di animali acquatici e di determinati prodotti di origine animale ottenuti da animali acquatici nonché la certificazione ufficiale relativa a tali certificati e che abroga il regolamento (CE) n. 1251/2008, GU L 442 del 30.12.2020, pag. 410; modificato da ultimo dal regolamento di esecuzione (UE) 2023/516, GU L 71 del 9.3.2023, pag. 27. |
 | 101. … |  |
 | 102. Regolamento di esecuzione (UE) 2021/403 | Regolamento di esecuzione (UE) 2021/403 della Commissione, del 24 marzo 2021, recante modalità di applicazione dei regolamenti (UE) 2016/429 e (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda i modelli di certificati sanitari e i modelli di certificati sanitari/ufficiali per l’ingresso nell’Unione e i movimenti tra Stati membri di partite di determinate categorie di animali terrestri e del relativo materiale germinale nonché la certificazione ufficiale relativa a tali certificati e che abroga la decisione 2010/470/UE, GU L 113 del 31.3.2021, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2023/308, GU L 40 del 10.2.2023, pag. 1. |
-| 103. Regolamento di esecuzione (UE) 2021/404 | Regolamento di esecuzione (UE) 2021/404 della Commissione, del 24 marzo 2021, che stabilisce gli elenchi di paesi terzi, territori o loro zone da cui è autorizzato l’ingresso nell’Unione di animali, materiale germinale e prodotti di origine animale conformemente al regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio, GU L 114 del 31.3.2021, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2023/2886, GU L del 22.12.2023. |
-| 104. Regolamento di esecuzione (UE) 2021/405 | Regolamento di esecuzione (UE) 2021/405 della Commissione, del 24 marzo 2021, che istituisce gli elenchi dei paesi terzi o loro regioni da cui è autorizzato l’ingresso nell’Unione di determinati animali e merci destinati al consumo umano in conformità al regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio, GU L 114 del 31.3.2021, pag. 118; modificato da ultimo dal regolamento di esecuzione (UE) 2023/514, GU L 71 del 9.3.2023, pag. 11. |
+| 103. Regolamento di esecuzione (UE) 2021/404 | Regolamento di esecuzione (UE) 2021/404 della Commissione, del 24 marzo 2021, che stabilisce gli elenchi di paesi terzi, territori o loro zone da cui è autorizzato l’ingresso nell’Unione di animali, materiale germinale e prodotti di origine animale conformemente al regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio, GU L 114 del 31.3.2021, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2024/452, GU L, 2024/452, 2.2.2024. |
+| 104. Regolamento di esecuzione (UE) 2021/405 | Regolamento di esecuzione (UE) 2021/405 della Commissione, del 24 marzo 2021, che istituisce gli elenchi dei paesi terzi o loro regioni da cui è autorizzato l’ingresso nell’Unione di determinati animali e merci destinati al consumo umano in conformità al regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio, GU L 114 del 31.3.2021, pag. 118; modificato da ultimo dal regolamento di esecuzione (UE) 2024/334, GU L, 2024/334, 22.1.2024. |
 | 105. … |  |
 | 106. Regolamento di<br>esecuzione (UE)<br>2021/1938 | Decisione di esecuzione (UE) 2021/1938 della Commissione del 9 novembre 2021 che stabilisce il modello di documento di identificazione per i movimenti a carattere non commerciale di uccelli da compagnia verso uno Stato membro da un territorio o un paese terzo e che abroga la decisione 2007/25/CE, versione della GU L 396 del 10.11.2021, pag. 47. |
-| 107. Regolamento<br>di esecuzione<br>(UE) 2022/478 | Regolamento di esecuzione (UE) 2022/478 della Commissione, del 24 marzo 2022, relativo al mantenimento di misure di protezione sulle importazioni di molluschi bivalvi originari della Turchia destinati al consumo umano, versione della GU L 98 del 25.3.2022, pag. 54. |
+| 107. Regolamento<br>di esecuzione<br>(UE) 2022/478 | Regolamento di esecuzione (UE) 2022/478 della Commissione, del 24 marzo 2022, relativo al mantenimento di misure di protezione sulle importazioni di molluschi bivalvi originari della Turchia destinati al consumo umano, GU L 98 del 25.3.2022, pag. 54; modificato dal regolamento di esecuzione (UE) 2024/360; GU L, 2024/360, 25.1.2024. |
 | 108. Decisione<br>di esecuzione<br>(UE) 2022/575 | Decisione di esecuzione (UE) 2022/575 della Commissione, del 6 aprile 2022, relativa a misure di emergenza volte a impedire l’introduzione nell’Unione dell’afta epizootica tramite partite di fieno e paglia provenienti da paesi terzi o territori e che abroga il regolamento di esecuzione (UE) 2020/2208, versione della GU L 109 dell’8.4.2022, pag. 69. |
 | 109. Regolamento delegato (UE) 2022/2292 | Regolamento delegato (UE) 2022/2292 della Commissione, del 6 settembre 2022, che integra il regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda le prescrizioni per l’ingresso nell’Unione di partite di animali destinati alla produzione di alimenti e di determinate merci destinate al consumo umano, GU L 304 del 24.11.2022, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2023/2652, GU L del 28.11.2023 |
 
