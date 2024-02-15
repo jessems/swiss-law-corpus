@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.55"
 title: "Verordnung über die Gebühren für die Nachführungsarbeiten in der amtlichen Vermessung"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/229707/de"
+version: "2024-02-16"
+source: "https://www.lexfind.ch/tolv/248546/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2892"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Gebühren für die Nachführungsarbeiten in der
 amtlichen Vermessung
-Vom 25. November 1997 (Stand 1. April 2023)
+Vom 25. November 1997 (Stand 16. Februar 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 174 des Gesetzes vom 16. November 20061) über die Einführung des Zivilgesetzbuches (EG ZGB), *
 beschliesst:
@@ -56,8 +56,6 @@ GS 32.947
 
 211.55
 
-d. *
-
 bei Parzellierungsgesuchen (§ 42 Abs. 1 RBV3)):
 1. * Bewilligung: CHF 50.–
 2. * Keine Bewilligung: CHF 100.–
@@ -84,6 +82,8 @@ Vermessung:
 Zuschlag von 5% auf den Gesamtbetrag des Auftrages.
 4
 Für die Abgabe der digitalen Daten und analoge Produkte gilt die Gebührenverordnung vom 12. Januar 20105) für Geobasisdaten und Geodienste. *
+d. *
+
 § 3*
 Gebühren für Arbeiten nach Zeitaufwand
 1
@@ -121,13 +121,13 @@ Die Gebühren für das Material (§ 2 Abs. 2) werden vom Regierungsrat periodisc
 Die übrigen Gebühren betragen ein teuerungsbedingtes Vielfaches der Preistarife der HO33, die auf der Preisbasis von 1992 beruhen. Das Vielfache wird
 durch den Anwendungsfaktor bestimmt, der von der Kommission Preisbasis
 IGS und KGK periodisch gemäss der Preisentwicklung angepasst wird. Der
-Anwendungsfaktor beträgt 1,23. *
+Anwendungsfaktor beträgt 1,25. *
 3
 Die Mehrwertsteuer ist in den Gebühren nicht eingerechnet.
 § 5
 Schlussbestimmungen
 1
-Die Verordnung vom 5. Dezember 1978 6) über die Gebühren für Nachführungsarbeiten in der Parzellarvermessung wird aufgehoben.
+Die Verordnung vom 5. Dezember 19786) über die Gebühren für Nachführungsarbeiten in der Parzellarvermessung wird aufgehoben.
 2
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
@@ -246,7 +246,7 @@ GS 2015.004
 
 01.01.2015
 
-§ 2 Abs. 3, lit. a.
+§ 2 Abs. 3, Bst. a.
 
 eingefügt
 
@@ -256,7 +256,7 @@ GS 2015.004
 
 01.01.2015
 
-§ 2 Abs. 3, lit. b.
+§ 2 Abs. 3, Bst. b.
 
 eingefügt
 
@@ -316,7 +316,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 2 Abs. 1, lit. a.
+§ 2 Abs. 1, Bst. a.
 
 geändert
 
@@ -326,7 +326,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 2 Abs. 1, lit. a., 1.
+§ 2 Abs. 1, Bst. a., 1.
 
 aufgehoben
 
@@ -336,7 +336,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 2 Abs. 1, lit. b.
+§ 2 Abs. 1, Bst. b.
 
 geändert
 
@@ -346,7 +346,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 2 Abs. 1, lit. b., 1.
+§ 2 Abs. 1, Bst. b., 1.
 
 geändert
 
@@ -356,7 +356,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 2 Abs. 1, lit. b., 2.
+§ 2 Abs. 1, Bst. b., 2.
 
 geändert
 
@@ -366,7 +366,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 2 Abs. 1, lit. c.
+§ 2 Abs. 1, Bst. c.
 
 geändert
 
@@ -376,7 +376,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 2 Abs. 1, lit. c., 1.
+§ 2 Abs. 1, Bst. c., 1.
 
 geändert
 
@@ -386,7 +386,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 2 Abs. 1, lit. d.
+§ 2 Abs. 1, Bst. d.
 
 geändert
 
@@ -396,7 +396,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 2 Abs. 1, lit. d., 1.
+§ 2 Abs. 1, Bst. d., 1.
 
 geändert
 
@@ -406,7 +406,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 2 Abs. 1, lit. d., 2.
+§ 2 Abs. 1, Bst. d., 2.
 
 eingefügt
 
@@ -416,7 +416,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 2 Abs. 1, lit. d., 3.
+§ 2 Abs. 1, Bst. d., 3.
 
 eingefügt
 
@@ -426,7 +426,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 2 Abs. 1, lit. e.
+§ 2 Abs. 1, Bst. e.
 
 geändert
 
@@ -436,7 +436,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 2 Abs. 1, lit. e., 1.
+§ 2 Abs. 1, Bst. e., 1.
 
 geändert
 
@@ -446,7 +446,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 2 Abs. 1, lit. e., 2.
+§ 2 Abs. 1, Bst. e., 2.
 
 geändert
 
@@ -456,7 +456,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 2 Abs. 1, lit. f.
+§ 2 Abs. 1, Bst. f.
 
 geändert
 
@@ -466,7 +466,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 2 Abs. 1, lit. f., 1.
+§ 2 Abs. 1, Bst. f., 1.
 
 geändert
 
@@ -476,7 +476,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 2 Abs. 1, lit. f., 2.
+§ 2 Abs. 1, Bst. f., 2.
 
 geändert
 
@@ -486,7 +486,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 2 Abs. 1, lit. f., 3.
+§ 2 Abs. 1, Bst. f., 3.
 
 geändert
 
@@ -516,7 +516,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 3 Abs. 1, lit. a.
+§ 3 Abs. 1, Bst. a.
 
 geändert
 
@@ -526,7 +526,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 3 Abs. 1, lit. b.
+§ 3 Abs. 1, Bst. b.
 
 geändert
 
@@ -553,7 +553,7 @@ Publiziert mit
 
 01.02.2022
 
-§ 3 Abs. 1, lit. c.
+§ 3 Abs. 1, Bst. c.
 
 geändert
 
@@ -563,7 +563,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 3 Abs. 1, lit. d.
+§ 3 Abs. 1, Bst. d.
 
 geändert
 
@@ -573,7 +573,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 3 Abs. 1, lit. e.
+§ 3 Abs. 1, Bst. e.
 
 aufgehoben
 
@@ -583,7 +583,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 3 Abs. 1, lit. f.
+§ 3 Abs. 1, Bst. f.
 
 aufgehoben
 
@@ -593,7 +593,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 3 Abs. 1, lit. g.
+§ 3 Abs. 1, Bst. g.
 
 aufgehoben
 
@@ -603,7 +603,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 3 Abs. 1, lit. h.
+§ 3 Abs. 1, Bst. h.
 
 aufgehoben
 
@@ -613,7 +613,7 @@ GS 2022.012
 
 01.02.2022
 
-§ 3 Abs. 1, lit. i.
+§ 3 Abs. 1, Bst. i.
 
 aufgehoben
 
@@ -688,6 +688,16 @@ Anhang 1
 Inhalt geändert
 
 GS 2023.027
+
+06.02.2024
+
+16.02.2024
+
+§ 4 Abs. 2
+
+geändert
+
+GS 2024.010
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -788,7 +798,7 @@ geändert
 
 GS 2022.012
 
-§ 2 Abs. 1, lit. a.
+§ 2 Abs. 1, Bst. a.
 
 18.01.2022
 
@@ -798,7 +808,7 @@ geändert
 
 GS 2022.012
 
-§ 2 Abs. 1, lit. a., 1.
+§ 2 Abs. 1, Bst. a., 1.
 
 18.01.2022
 
@@ -808,7 +818,7 @@ aufgehoben
 
 GS 2022.012
 
-§ 2 Abs. 1, lit. b.
+§ 2 Abs. 1, Bst. b.
 
 18.01.2022
 
@@ -818,7 +828,7 @@ geändert
 
 GS 2022.012
 
-§ 2 Abs. 1, lit. b., 1.
+§ 2 Abs. 1, Bst. b., 1.
 
 18.01.2022
 
@@ -828,7 +838,7 @@ geändert
 
 GS 2022.012
 
-§ 2 Abs. 1, lit. b., 2.
+§ 2 Abs. 1, Bst. b., 2.
 
 18.01.2022
 
@@ -838,7 +848,7 @@ geändert
 
 GS 2022.012
 
-§ 2 Abs. 1, lit. c.
+§ 2 Abs. 1, Bst. c.
 
 18.01.2022
 
@@ -848,7 +858,7 @@ geändert
 
 GS 2022.012
 
-§ 2 Abs. 1, lit. c., 1.
+§ 2 Abs. 1, Bst. c., 1.
 
 18.01.2022
 
@@ -858,7 +868,7 @@ geändert
 
 GS 2022.012
 
-§ 2 Abs. 1, lit. d.
+§ 2 Abs. 1, Bst. d.
 
 18.01.2022
 
@@ -868,7 +878,7 @@ geändert
 
 GS 2022.012
 
-§ 2 Abs. 1, lit. d., 1.
+§ 2 Abs. 1, Bst. d., 1.
 
 18.01.2022
 
@@ -878,7 +888,7 @@ geändert
 
 GS 2022.012
 
-§ 2 Abs. 1, lit. d., 2.
+§ 2 Abs. 1, Bst. d., 2.
 
 18.01.2022
 
@@ -888,7 +898,7 @@ eingefügt
 
 GS 2022.012
 
-§ 2 Abs. 1, lit. d., 3.
+§ 2 Abs. 1, Bst. d., 3.
 
 18.01.2022
 
@@ -898,7 +908,7 @@ eingefügt
 
 GS 2022.012
 
-§ 2 Abs. 1, lit. e.
+§ 2 Abs. 1, Bst. e.
 
 18.01.2022
 
@@ -908,7 +918,7 @@ geändert
 
 GS 2022.012
 
-§ 2 Abs. 1, lit. e., 1.
+§ 2 Abs. 1, Bst. e., 1.
 
 18.01.2022
 
@@ -918,7 +928,7 @@ geändert
 
 GS 2022.012
 
-§ 2 Abs. 1, lit. e., 2.
+§ 2 Abs. 1, Bst. e., 2.
 
 18.01.2022
 
@@ -928,7 +938,7 @@ geändert
 
 GS 2022.012
 
-§ 2 Abs. 1, lit. f.
+§ 2 Abs. 1, Bst. f.
 
 18.01.2022
 
@@ -938,7 +948,7 @@ geändert
 
 GS 2022.012
 
-§ 2 Abs. 1, lit. f., 1.
+§ 2 Abs. 1, Bst. f., 1.
 
 18.01.2022
 
@@ -948,7 +958,7 @@ geändert
 
 GS 2022.012
 
-§ 2 Abs. 1, lit. f., 2.
+§ 2 Abs. 1, Bst. f., 2.
 
 18.01.2022
 
@@ -958,7 +968,7 @@ geändert
 
 GS 2022.012
 
-§ 2 Abs. 1, lit. f., 3.
+§ 2 Abs. 1, Bst. f., 3.
 
 18.01.2022
 
@@ -1008,7 +1018,7 @@ geändert
 
 GS 2022.012
 
-§ 2 Abs. 3, lit. a.
+§ 2 Abs. 3, Bst. a.
 
 27.01.2015
 
@@ -1018,7 +1028,7 @@ eingefügt
 
 GS 2015.004
 
-§ 2 Abs. 3, lit. b.
+§ 2 Abs. 3, Bst. b.
 
 27.01.2015
 
@@ -1068,7 +1078,7 @@ geändert
 
 GS 2022.012
 
-§ 3 Abs. 1, lit. a.
+§ 3 Abs. 1, Bst. a.
 
 18.01.2022
 
@@ -1078,7 +1088,7 @@ geändert
 
 GS 2022.012
 
-§ 3 Abs. 1, lit. b.
+§ 3 Abs. 1, Bst. b.
 
 18.01.2022
 
@@ -1105,7 +1115,7 @@ Wirkung
 
 Publiziert mit
 
-§ 3 Abs. 1, lit. c.
+§ 3 Abs. 1, Bst. c.
 
 18.01.2022
 
@@ -1115,7 +1125,7 @@ geändert
 
 GS 2022.012
 
-§ 3 Abs. 1, lit. d.
+§ 3 Abs. 1, Bst. d.
 
 18.01.2022
 
@@ -1125,7 +1135,7 @@ geändert
 
 GS 2022.012
 
-§ 3 Abs. 1, lit. e.
+§ 3 Abs. 1, Bst. e.
 
 18.01.2022
 
@@ -1135,7 +1145,7 @@ aufgehoben
 
 GS 2022.012
 
-§ 3 Abs. 1, lit. f.
+§ 3 Abs. 1, Bst. f.
 
 18.01.2022
 
@@ -1145,7 +1155,7 @@ aufgehoben
 
 GS 2022.012
 
-§ 3 Abs. 1, lit. g.
+§ 3 Abs. 1, Bst. g.
 
 18.01.2022
 
@@ -1155,7 +1165,7 @@ aufgehoben
 
 GS 2022.012
 
-§ 3 Abs. 1, lit. h.
+§ 3 Abs. 1, Bst. h.
 
 18.01.2022
 
@@ -1165,7 +1175,7 @@ aufgehoben
 
 GS 2022.012
 
-§ 3 Abs. 1, lit. i.
+§ 3 Abs. 1, Bst. i.
 
 18.01.2022
 
@@ -1214,6 +1224,16 @@ GS 36.941
 geändert
 
 GS 2022.012
+
+§ 4 Abs. 2
+
+06.02.2024
+
+16.02.2024
+
+geändert
+
+GS 2024.010
 
 Anhang 1
 
