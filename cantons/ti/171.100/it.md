@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "171.100"
 title: "Legge sul Gran Consiglio e sui rapporti con il Consiglio di Stato"
 lang: "it"
-version: "2022-06-17"
-source: "https://www.lexfind.ch/tolv/219197/it"
+version: "2024-02-16"
+source: "https://www.lexfind.ch/tolv/235748/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20102"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Legge
 sul Gran Consiglio e sui rapporti con il Consiglio di Stato
 (LGC)
-(del 24 febbraio 2015)
+del 24 febbraio 2015 (stato 16 febbraio 2024)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 visti gli art. 51 a 64 della Costituzione cantonale;
@@ -214,18 +214,20 @@ costituzionalità e vigilando sul loro coordinamento, i disegni di legge non ass
 Commissioni;
 c) provvede alla redazione di disegni di legge, su incarico del Gran Consiglio.
 Commissione giustizia e diritti
-Art. 2311 La Commissione giustizia e diritti esamina e preavvisa:
-a) le questioni inerenti all’alta vigilanza sulle autorità giudiziarie, curando altresì le relazioni con il
-Consiglio della magistratura;
-b) l’elezione dei magistrati, secondo quanto disposto dalla legge sull’organizzazione giudiziaria,
-istituendo a tal fine un’apposita sottocommissione, composta di un membro per gruppo, alla
-quale potrà delegare l’esercizio di determinate competenze;
-c) gli oggetti riguardanti l’organizzazione giudiziaria, nonché la procedura civile, penale e
-amministrativa;
-d) le petizioni indirizzate al Gran Consiglio relative a oggetti non assegnati ad altre Commissioni;
-e) le domande di naturalizzazione;
-f) le domande di grazia;
-g) i ricorsi interposti al Gran Consiglio non assegnati ad altre Commissioni.
+Art. 2311 La Commissione giustizia e diritti:
+a) esamina le questioni inerenti all’alta vigilanza sulle autorità giudiziarie, curando altresì le
+relazioni con il Consiglio della magistratura;
+b) formula le proposte di elezione dei magistrati, secondo quanto disposto dalla legge
+sull’organizzazione giudiziaria, istituendo a tal fine un’apposita sottocommissione, composta di
+un membro per gruppo, alla quale potrà delegare l’esercizio di determinate competenze;
+c) esamina gli oggetti riguardanti l’organizzazione giudiziaria, nonché la procedura civile, penale
+e amministrativa;
+d) esamina e formula le proposte di decisione sull’entrata in materia e sull’esame delle petizioni
+indirizzate al Gran Consiglio relative a oggetti non assegnati ad altre Commissioni;
+e) esamina e preavvisa le domande di naturalizzazione;
+f) esamina e preavvisa le domande di grazia;
+g) esamina il contenuto e formula le proposte di decisione sui ricorsi interposti al Gran Consiglio
+non assegnati ad altre Commissioni.
 Commissione gestione e finanze
 Art. 2412 1La Commissione gestione e finanze esamina e preavvisa:
 a) il rapporto sugli indirizzi di sviluppo socio-economico, di politica finanziaria e di organizzazione
@@ -249,11 +251,10 @@ Art. 24a13 1Per l’esame di oggetti afferenti a determinati ambiti o materie, i
 istituire, tramite regolamento, Commissioni tematiche.
 2Il regolamento contiene l’elenco delle Commissioni tematiche e ne definisce il numero di membri e
 le competenze.
-Commissioni speciali
-
 Art. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
 Art. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-11 Art. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+11 Art. modificato dalla L 13.12.2023; in vigore dal 16.2.2024 - BU 2024, 35; precedente modifica: BU
+2018, 195.
 12 Art. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
 13 Art. introdotto dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
 9
@@ -263,13 +264,13 @@ Art. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
 4
 
 171.100
+Commissioni speciali
 1Il Gran Consiglio può designare, per l’esame di specifici oggetti, Commissioni speciali,
 Art. 25
 stabilendone composizione e mandato.14
 2Una Commissione speciale può essere incaricata di esaminare più oggetti connessi.
 3Evaso l’oggetto per l’esame del quale la Commissione speciale è stata costituita, la stessa è
 automaticamente sciolta.
-
 Commissioni di controllo
 1Il Gran Consiglio designa le Commissioni di controllo previste dalla presente e da altre
 Art. 26
@@ -317,9 +318,7 @@ Art. 30
 Gran Consiglio entro 1 mese dalla sua designazione.
 2La seduta costitutiva è aperta dal più anziano dei commissari presenti.
 Ufficio presidenziale delle Commissioni
-1La Commissione nomina ogni anno un Presidente e due vicepresidenti e fissa il
-Art. 31
-programma dei propri lavori.
+
 Cpv. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
 Cpv. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
 16 Cpv. introdotto dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
@@ -331,13 +330,15 @@ Cpv. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
 5
 
 171.100
+1La Commissione nomina ogni anno un Presidente e due vicepresidenti e fissa il
+Art. 31
+programma dei propri lavori.
 2Nelle Commissioni generali l’avvicendamento delle presidenze avviene, di regola, come per la
-
 presidenza del Gran Consiglio.19
 3Ogni Commissione è convocata e diretta dal suo Presidente, che fissa l’ordine del giorno.
 4In caso d’impedimento del Presidente e dei vicepresidenti, la seduta è diretta dal deputato più
-
 anziano presente.
+
 Compiti delle Commissioni
 Art. 3220 1Le Commissioni preparano la discussione su tutti gli oggetti di loro competenza,
 presentando i relativi rapporti. L’esame commissionale considera ogni oggetto nel suo complesso,
@@ -383,7 +384,6 @@ Art. 37
 presentazione del loro rapporto.
 2I presidenti delle Commissioni devono comunicare per iscritto all’Ufficio presidenziale i motivi di
 eventuali ritardi.24
-
 Cpv. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
 Art. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
 21 Art. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
