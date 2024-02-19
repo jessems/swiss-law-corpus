@@ -1,178 +1,112 @@
 ---
 jurisdiction: "SG"
 number: "752.515"
-title: "Vereinbarung zwischen den Kantonen St.Gallen und Thurgau über den Anschluss des Abwassers aus den Ortsgemeinden Rickenbach, Wilen und Busswil (Kanton Thurgau) an das Kanalnetz und die zentrale Kläranlage der politischen Gemeinde Wil (St.Gallen)"
+title: "Interkantonale Vereinbarung über den Abwasserverband Thurau"
 lang: "de"
-version: "1970-06-15"
-source: "https://www.lexfind.ch/tolv/185377/de"
+version: "2024-02-20"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/752.515/versions/3590/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15111"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung des Kantons St.Gallen
-
 752.515
 
-Vereinbarung
-zwischen den Kantonen St.Gallen und Thurgau über den
-Anschluss des Abwassers aus den Ortsgemeinden Rickenbach,
-Wilen und Busswil (Kanton Thurgau) an das Kanalnetz und die
-zentrale Kläranlage der politischen Gemeinde Wil (St.Gallen)
-vom 15. Juni 1970 (Stand 15. Juni 1970)
+Interkantonale Vereinbarung<br>über den Abwasserverband Thurau
 
-Die Regierungen der Kantone St.Gallen und Thurgau,
-gestützt auf Art. 65 der Verfassung des Kantons St.Gallen vom 16. November
-18901 und auf §§ 9 und 10 des thurgauischen Einführungsgesetzes vom 23. April
-1959 zum Bundesgesetz vom 16. März 1955 über den Schutz der Gewässer gegen
-Verunreinigung,
-vereinbaren:2
-Art. 1
-Die politische Gemeinde Wil und die Ortsgemeinden Rickenbach, Wilen und
-Busswil werden ermächtigt, die auf ihren Gebieten anfallenden Abwasser in der
-Weise gemeinsam zu sammeln, zu reinigen und abzuleiten, dass die Abwasser der
-Ortsgemeinden Rickenbach, Wilen und Busswil mit angemessener finanzieller Beteiligung dieser Gemeinden dem Kanalisationssystem und der zentralen Kläranlage der politischen Gemeinde Wil zugeleitet werden.
-1
+vom 20.02.2024 (Stand 20.02.2024)
 
-Die an der gemeinsamen Abwasserbeseitigung beteiligten Gemeinden regeln ihre
-gegenseitigen Rechte und Pflichten betreffend Bau, Betrieb und Unterhalt sowie
-betreffend die Beteiligung an den Bau- und Betriebskosten durch Vertrag. Der
-Vertrag bedarf der Genehmigung durch die zuständigen Behörden 3 der Kantone
-St.Gallen und Thurgau.
-2
+Die Regierung des Kantons St.Gallen und der Regierungsrat des Kantons Thurgau
 
-Art. 2
-Auf den Bau, Bestand, Unterhalt und Betrieb der eine technische Einheit bildenden Anlage findet, unter Vorbehalt abweichender vertraglicher Vereinbarung, das
-Recht am Ort der gelegenen Sache Anwendung.
-1
+erlassen
 
-1
-2
-3
+in Ausführung von Art. 137 Abs. 2 des st.gallischen Gemeindegesetzes vom 21. April 2009[^1] und Art. 55 des st.gallischen Vollzugsgesetzes zur eidgenössischen Gewässerschutzgesetzgebung vom 11. April 1996[^2] sowie § 43 Abs. 2 der Verfassung des Kantons Thurgau vom 16. März 1987[^3] und § 2 Abs. 2 des thurgauischen Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 5. März 1997[^4]
 
-sGS 111.1.
-nGS 7, 117. In Vollzug ab 15. Juni 1970.
-Im Kanton St.Gallen das Baudepartement; Art. 25 lit. dbis GeschR, sGS 141.3.
+als Vereinbarung:[^5]
 
-nGS 7, 117
+###### Art. 1 Gründung Zweckverband
 
-752.515
-Die Vorschriften des Bundesrechtes, insbesondere des Bundesgesetzes über den
-Schutz der Gewässer gegen Verunreinigung 4, und der Gesetzgebung der örtlich
-zuständigen Kantone bleiben vorbehalten.
-2
+<sup>1</sup> Die st.gallischen politischen Gemeinden Jonschwil, Oberuzwil, Uzwil, Wil, Zuzwil, Kirchberg, Niederhelfenschwil sowie die thurgauischen politischen Gemeinden Rickenbach, Sirnach, Wilen und Wuppenau werden ermächtigt, sich für Planung, Bau, Betrieb und Unterhalt einer zentralen Abwasserreinigungsanlage, einer Kanalisation und von Sonderbauwerken zu einem Zweckverband (nachfolgend Verband) zusammenzuschliessen.
 
-Art. 3
-Anstände zwischen den Vertragsgemeinden und Privaten oder Körperschaften
-des öffentlichen Rechts werden von den zuständigen kantonalen Behörden und
-Gerichten5 entschieden.
-1
+<sup>2</sup> Die beteiligten Gemeinden legen Zweck und Organisation des Verbands sowie Rechte und Pflichten der Verbandsgemeinden unter sich und gegenüber dem Verband in einer Zweckverbandsvereinbarung fest. Diese bedarf zur Rechtsgültigkeit der Genehmigung durch die zuständigen Behörden[^6] der Vereinbarungskantone.
 
-Art. 4
-Öffentlich-rechtliche Anstände zwischen den thurgauischen Vertragsgemeinden
-und der politischen Gemeinde Wil aus der Anwendung des Vertrages oder beim
-Bau, Unterhalt und Betrieb der gemeinsam benutzten Anlagen werden, sofern eine
-Vermittlung der Baudepartemente der Kantone St.Gallen und Thurgau erfolglos
-verlaufen ist, durch ein Schiedsgericht entschieden.
-1
+###### Art. 2 Beitritt weiterer politischer Gemeinden
 
-Art. 5
-Verlangt eine Vertragsgemeinde einen Schiedsspruch, so ernennt jeder Vertragskanton binnen einer Frist von 30 Tagen je einen Schiedsrichter. Die Schiedsrichter
-ernennen binnen einer weiteren Frist von 15 Tagen einen weiteren Schiedsrichter
-als Obmann. Können sie sich auf den Obmann nicht einigen, so ist dessen Wahl
-durch den Präsidenten des Schweizerischen Bundesgerichts zu treffen.
-1
+<sup>1</sup> Dem Verband können weitere politische Gemeinden der Kantone St.Gallen und Thurgau beitreten.
 
-Das Schiedsgericht legt die Verfahrensgrundsätze fest. Fehlen solche, so finden
-die Bestimmungen der Zivilprozessordnung des Kantons St.Gallen 6 sinngemäss
-Anwendung.
-2
+<sup>2</sup> Die zuständigen Behörden[^7] können durch übereinstimmende Beschlüsse den Verband verpflichten, weitere Gemeinden aufzunehmen.
 
-Art. 6
-Die Entscheide des Schiedsgerichts sind, unter Vorbehalt allfälliger eidgenössischer Rechtsmittel, endgültig. Sie sind den Regierungen der Vertragskantone mitzuteilen.
-1
+###### Art. 3 Rechtsnatur und Sitz
 
-Die Vertragskantone sind verpflichtet, den vom Schiedsgericht oder den zuständigen Behörden des anderen Vertragskantons gefällten Entscheiden Nachachtung
-zu verschaffen.
-2
+<sup>1</sup> Der Verband ist eine öffentlich-rechtliche Körperschaft mit eigener Rechtspersönlichkeit.
 
-4
-5
-6
+<sup>2</sup> Sein Sitz ist in Uzwil.
 
-2
+###### Art. 4 Anwendbares Recht
 
-BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
-Im Kanton St.Gallen siehe namentlich VRP, sGS 951.1, nGS 22–56 (sGS 961.2).
-nGS 22–56 (sGS 961.2).
+<sup>1</sup> Für die Verantwortlichkeit der Verbandsorgane und, soweit nichts anderes vereinbart wird, für die Besorgung der Verbandsangelegenheiten sind die einschlägigen gesetzlichen Vorschriften des Kantons St.Gallen massgebend.
 
-752.515
-Entscheide, die eine Geldforderung betreffen, sind im Sinne von Art. 80 Abs. 2
-des Bundesgesetzes über Schuldbetreibung und Konkurs 7 vollstreckbaren gerichtlichen Urteilen gleichgestellt.
-3
+<sup>2</sup> Für Bau, Bestand und Betrieb der verbandseigenen Anlagen findet das Recht der gelegenen Sache Anwendung, soweit die Zweckverbandsvereinbarung keine anderslautenden Vorschriften enthält.
 
-Art. 7
-Zivilrechtliche Streitigkeiten zwischen den thurgauischen Vertragsgemeinden
-und der politischen Gemeinde Wil sowie Anstände, bei welchen einer Vertragsgemeinde lediglich die Rechtsstellung eines Privaten zukommt, fallen in die Zuständigkeit der ordentlichen Gerichts- und Verwaltungsbehörden. 8
-1
+<sup>3</sup> Die Vorschriften des Bundesrechts, insbesondere der eidgenössischen Gewässerschutzgesetzgebung, und die den Verbandsgemeinden aufgrund der Gesetzgebung ihres Kantons obliegenden besonderen Pflichten bleiben vorbehalten.
 
-Art. 8
-Zivil- und öffentlich-rechtliche Streitigkeiten und Anstände zwischen den Ortsgemeinden Rickenbach und Wilen aus dem zwischen diesen Gemeinden abgeschlossenen Vertrag über den Anschluss von Abwasser aus der Ortsgemeinde Rickenbach an das Kanalnetz der Ortsgemeinde Wilen sind nicht Gegenstand dieser
-Vereinbarung.
-1
+###### Art. 5 Aufsicht
 
-Art. 9
-Anstände zwischen den Vertragskantonen über die Beseitigung bestehender
-Missstände sowie über die Anwendung und Auslegung dieser Vereinbarung sind
-gemäss Art. 113 Ziff. 2 der Bundesverfassung 9 dem Schweizerischen Bundesgericht
-zu unterbreiten.
-1
+<sup>1</sup> Die Aufsicht über den Verband wird von den zuständigen Behörden des Kantons St.Gallen im Einvernehmen mit den zuständigen Behörden des Kantons Thurgau ausgeübt. Vorbehalten bleibt die Aufsicht der Vereinbarungskantone über ihre Gemeinden.
 
-Art. 10
-Die Anpassung dieser Vereinbarung an die zukünftige Gesetzgebung des Bundes
-und der Vertragskantone bleibt vorbehalten. Die Vertragskantone setzen sich darüber ins Einvernehmen.
-1
+###### Art. 6 Streitigkeiten innerhalb des Verbands a) Grundsatz
 
-Art. 11
-Diese Vereinbarung wird in sechs Exemplaren ausgefertigt und unterzeichnet.
-Sie tritt mit ihrer Unterzeichnung in Kraft und trägt das Datum, an dem der zweit unterzeichnende Kanton Thurgau seine Unterschrift erteilt.
-1
+<sup>1</sup> Die Verbandsgemeinden und der Verband legen Streitigkeiten möglichst durch Verhandlung oder Vermittlung bei.
 
-7
-8
-9
+<sup>2</sup> Können sie sich nicht einigen, entscheidet ein Schiedsgericht über Streitigkeiten zwischen den Verbandsgemeinden oder zwischen dem Verband und seinen Mitgliedern.
 
-BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
-Im Kanton St.Gallen siehe namentlich VRP, sGS 951.1, nGS 22–56 (sGS 961.2).
-Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai 1874, SR 101.
+###### Art. 7 b) Schiedsgerichtsverfahren
 
-3
+<sup>1</sup> Die Regierungen der Vereinbarungskantone bestimmen innert 30 Tagen nach Anrufung des Schiedsgerichtes je eine Schiedsrichterin oder einen Schiedsrichter. Die Schiedspersonen bezeichnen gemeinsam innert 30 Tagen als drittes Mitglied des Schiedsgerichtes eine Präsidentin oder einen Präsidenten.
 
-752.515
+<sup>2</sup> Können sich die beiden Schiedspersonen nicht über ein Präsidium einigen, wird dieses von der Präsidentin oder dem Präsidenten des Kantonsgerichtes des Kantons St.Gallen bestimmt.
 
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
+<sup>3</sup> Das Schiedsgericht hat seinen Sitz in Uzwil.
 
-Änderungstyp
-Grunderlass
+<sup>4</sup> Im Übrigen bestimmt sich das Verfahren nach den Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^8].
 
-nGS-Fundstelle
-7, 117
+###### Art. 8 Streitigkeiten zwischen dem Verband und Dritten
 
-Erlassdatum Vollzugsbeginn
-15.06.1970
-15.06.1970
+<sup>1</sup> Öffentlich-rechtliche Streitigkeiten zwischen dem Verband und Dritten werden von den zuständigen Gerichts- und Verwaltungsbehörden des Kantons St.Gallen entschieden.
 
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-15.06.1970
-15.06.1970
-Erlass
+###### Art. 9 Zivilrechtliche Streitigkeiten
 
-4
+<sup>1</sup> Zivilrechtliche Streitigkeiten sowie Anstände, bei denen einer Verbandsgemeinde oder dem Verband die Rechtsstellung eines Privaten zukommt, werden von den ordentlichen Gerichts- und Verwaltungsbehörden entschieden.
 
-Änderungstyp
-Grunderlass
+###### Art. 10 Vollstreckung
 
-nGS-Fundstelle
-7, 117
+<sup>1</sup> Die Regierungen der Vereinbarungskantone verpflichten sich, die Entscheide des Schiedsgerichtes oder der zuständigen Gerichts- und Verwaltungsbehörden des anderen Vereinbarungskantons zu beachten und zu vollstrecken.
+
+###### Art. 11 Streitbeilegung
+
+<sup>1</sup> Bei Streitigkeiten zwischen den Vereinbarungskantonen, die sich aus dieser Vereinbarung ergeben, bemühen sich die Regierungen um eine Beilegung durch Verhandlung oder Vermittlung.
+
+<sup>2</sup> Kann die Streitigkeit nicht beigelegt werden, entscheidet auf Klage hin das Bundesgericht gemäss Art. 120 Abs. 1 Bst. b des Bundesgerichtsgesetzes vom 17. Juni 2005[^9].
+
+nGS 2024-002
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2024-002 | 20.02.2024 | 20.02.2024 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 20.02.2024 | 20.02.2024 | Erlass | Grunderlass | 2024-002 |
+
+[^1]: sGS 151.2; abgekürzt GG.
+[^2]: sGS 752.2.
+[^3]: RB 101.
+[^4]: RB 814.20.
+[^5]: In Vollzug ab 20. Februar 2024.
+[^6]: Im Kanton St.Gallen das Bau- und Umweltdepartement (Art. 4 Abs. 1 Bst. b GG SG); im Kanton Thurgau der Regierungsrat (§ 39 Abs. 2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch [RB 210.1] und § 46 Abs. 2 des Gesetzes über die Gemeinden [RB 131.1; abgekürzt GemG]).
+[^7]: Im Kanton St.Gallen die Regierung (Art. 138 Abs. 1 GG SG); im Kanton Thurgau der Regierungsrat (§ 38 Abs. 1 GemG).
+[^8]: SR 272.
+[^9]: SR 173.110.
