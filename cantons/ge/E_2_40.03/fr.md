@@ -1,282 +1,252 @@
 ---
 jurisdiction: "GE"
 number: "E 2 40.03"
-title: "Règlement concernant les indemnités allouées à divers magistrats du pouvoir judiciaire, aux membres du Tribunal arbitral et aux membres du conseil supérieur de la magistrature"
+title: "Règlement concernant les indemnités allouées à divers magistrates et magistrats du pouvoir judiciaire, aux membres du Tribunal arbitral et aux membres du conseil supérieur de la magistrature"
 lang: "fr"
-version: "2022-12-14"
-source: "https://www.lexfind.ch/tolv/223518/fr"
+version: "2024-02-21"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_e2_40p03.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31055"
-format: "pdf"
+format: "portal-html"
 ---
 
-rsGE E 2 40.03: Règlement concernant les indemnités allouées à divers magistrats du pouvoir ...
+**Dernières modifications au 21 février 2024**
 
-Source SILGENEVE PUBLIC
-
-Dernières modifications au 14 décembre 2022
-
-Règlement concernant les
-indemnités allouées à divers
-magistrats du pouvoir judiciaire,
-aux membres du Tribunal arbitral
-et aux membres du conseil
-supérieur de la magistrature
-(RIPJ)
-
-E 2 40.03
-
-(3)
+Règlement concernant les indemnités allouées à divers magistrates et magistrats du pouvoir judiciaire, aux membres du Tribunal arbitral et aux membres du conseil supérieur de la magistrature[^1]<br>(RIPJ)
 
 du 25 avril 2012
-(Entrée en vigueur : 1er juillet 2012)
+
+(Entrée en vigueur : 1<sup>er</sup> juillet 2012)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
+
 vu les articles 15 et suivants de la loi sur l'organisation judiciaire, du 26 septembre 2010;
-vu l'article 5 de la loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire, du 26 novembre
-1919;
+
+vu l'article 4 de la loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire, du 29 novembre 2013;[^1]
+
 vu l'article 18 de la loi sur le Tribunal des prud'hommes, du 11 février 2010;
+
 vu les articles 39 et suivants de la loi d'application de la loi fédérale sur l’assurance-maladie, du 29 mai 1997,
+
 arrête :
-Art. 1
-Tribunal civil
-1 Il est alloué aux juges suppléants du Tribunal civil :
-a) pour les audiences, délibérations comprises :
-1° pour la première heure : 300 francs,
-2° par heure supplémentaire : 50 francs;
-b) pour l'étude des dossiers, la préparation des débats et la rédaction des décisions : 150 francs par heure.
-2 Il est alloué aux juges assesseurs de la commission de conciliation en matière de baux et loyers et du Tribunal
-des baux et loyers, pour les audiences, délibérations comprises :
-a) pour la première heure : 190 francs;
-b) par heure supplémentaire : 30 francs.
-3 Il est alloué aux juges assesseurs du Tribunal des baux et loyers, en cas d'étude des dossiers : une indemnité
-forfaitaire de 150 francs par audience.
-Art. 2
-Tribunal pénal
-1 Il est alloué aux juges suppléants du Tribunal pénal :
-a) pour leur activité au Tribunal des mesures de contrainte (étude de dossiers, audiences, rédaction) :
-200 francs par heure;
-b) pour l'étude de dossiers, la préparation des débats et la rédaction de décisions des autres sections du
-Tribunal pénal : 150 francs par heure;
-c) pour les audiences du Tribunal de police et du Tribunal d'application des peines et des mesures,
-délibérations comprises :
-1° pour la première heure : 300 francs,
-2° par heure supplémentaire : 50 francs;
-d) pour les audiences du Tribunal correctionnel ou du Tribunal criminel, délibérations comprises : 100 francs
-par heure.
-2 Il est alloué aux juges assesseurs du Tribunal criminel :
-a) pour l'étude des dossiers et la préparation des débats : 75 francs par heure;
-b) pour l'audience : 100 francs par heure.
-Art. 3
-Tribunal de protection de l’adulte et de l’enfant (2)
-Il est alloué aux juges suppléants du Tribunal de protection de l’adulte et de l’enfant (2) :
-Source SILGENEVE PUBLIC, 1
 
-rsGE E 2 40.03: Règlement concernant les indemnités allouées à divers magistrats du pouvoir ...
-a) pour les audiences, délibération comprise :
-1° pour la première heure : 300 francs,
-2° par heure supplémentaire : 50 francs;
-b) pour l'étude des dossiers, la préparation des débats et la rédaction des décisions : 150 francs par heure.
-Art. 4
-Tribunal des prud'hommes
-1 Les présidents et vice-présidents de groupe perçoivent une indemnité forfaitaire fixée à 2 000 francs par
-année, pour leur activité de gestion de leur groupe.(4)
-2 Le président des juges conciliateurs et des juges conciliateurs-assesseurs et son suppléant perçoivent une
-indemnité forfaitaire, respectivement fixée à 1 500 francs et 500 francs par année, pour leur activité de gestion
-du groupe.(4)
-3 Il est alloué aux présidents de tribunal :
-a) pour les audiences, délibération comprise :
-1° pour la première heure : 300 francs,
-2° par heure supplémentaire : 50 francs;
-b) pour l'étude du dossier de la cause, la préparation des débats et la rédaction de décisions : 150 francs par
-heure.(4)
-4 Il est alloué aux juges assesseurs du Tribunal des prud'hommes :
-a) pour les audiences :
-1° pour la première heure : 190 francs,
-2° par heure supplémentaire : 30 francs;
-b) en cas d'étude de dossiers : 60 francs par heure.(3)
-5 Il est alloué aux juges conciliateurs du Tribunal des prud'hommes, pour les audiences, l'étude des dossiers et
-la rédaction de décisions : 150 francs par heure.(3)
-6 Il est alloué aux juges conciliateurs-assesseurs du Tribunal des prud'hommes, pour les audiences et, cas
-échéant, pour l'étude des dossiers : 80 francs par heure.(3)
-Art. 5
-Tribunal des mineurs
-1 Il est alloué aux juges suppléants du Tribunal des mineurs :
-a) pour les audiences, délibération comprise :
-1° pour la première heure : 300 francs,
-2° par heure supplémentaire : 50 francs;
-b) pour l'étude des dossiers, la préparation des débats et la rédaction des décisions : 150 francs par heure;
-c) pour le service de piquet, à défaut d'audience : 100 francs par jour et 50 francs par nuit.
-2 Il est alloué aux juges assesseurs du Tribunal des mineurs :
-a) pour les audiences :
-1° pour la première heure : 200 francs,
-2° par heure supplémentaire : 50 francs;
-b) en cas d'étude de dossiers : 60 francs par heure.
-Art. 6
-Tribunal administratif de première instance
-1 Il est alloué aux juges suppléants du Tribunal administratif de première instance :
-a) pour les audiences :
-1° pour la première heure : 300 francs,
-2° par heure supplémentaire : 50 francs;
-b) pour l'étude des dossiers, la préparation des débats et la rédaction des décisions : 150 francs par heure.
-2 Il est alloué aux juges assesseurs du Tribunal administratif de première instance :
-a) pour les audiences :
-1° pour la première heure : 190 francs,
-2° par heure supplémentaire : 30 francs;
-b) en cas d'étude de dossiers : une indemnité forfaitaire de 150 francs.
-Art. 7
-Cour de justice
-1 Il est alloué aux juges suppléants de la Cour de justice :
-a) pour les audiences et les séances de délibération :
-1° pour la première heure : 315 francs,
-2° par heure supplémentaire : 55 francs;
-b) pour l'étude du dossier de la cause, la préparation des débats et la rédaction des décisions : 160 francs
-par heure.
-2 Il est alloué aux juges assesseurs de la Cour de justice :
-a) pour les audiences et les séances de délibération :
-Source SILGENEVE PUBLIC, 2
+###### Art. 1 Tribunal civil
 
-rsGE E 2 40.03: Règlement concernant les indemnités allouées à divers magistrats du pouvoir ...
-1° pour la première heure : 200 francs,
-2° par heure supplémentaire : 30 francs;
-b) en cas d'étude du dossier de la cause lorsqu'ils ne sont pas chargés de la rédaction des décisions :
-60 francs par heure;
-c) pour l'étude du dossier de la cause et la rédaction des décisions lorsque celle-ci leur est confiée : 160 francs
-par heure.
-Art. 8
-Tribunal arbitral
-1 Il est alloué au président du Tribunal arbitral et à ses suppléants :
-a) pour l’étude du dossier de la cause, la préparation des débats, les audiences et les séances de
-délibération : 125 francs par heure;
-b) pour la rédaction des décisions : 195 francs par heure.
-2 Il est alloué aux arbitres pour les audiences et l'étude des dossiers : 100 francs par heure.
-Art. 9
-Conseil supérieur de la magistrature
-1 Il est alloué au président du conseil supérieur de la magistrature et au membre du conseil qui préside une
-sous-commission d'instruction :
-a) pour les audiences et les séances : 125 francs par heure;
-b) pour l'étude des dossiers, la préparation des débats et la rédaction des décisions : 100 francs par heure.
-2 Il est alloué aux membres du Conseil supérieur de la magistrature, pour les audiences, les séances et l'étude
-des dossiers : 100 francs par heure.
-Art. 10
-Cour d'appel du pouvoir judiciaire
-1 Il est alloué aux juges de la Cour d'appel du pouvoir judiciaire, ainsi qu'à leurs suppléants :
-a) pour les audiences :
-1° pour la première heure : 320 francs,
-2° par heure supplémentaire : 60 francs;
-b) pour l'étude du dossier de la cause, la préparation des débats et la rédaction des décisions : 200 francs
-par heure.
-Art. 10A(1) Tribunal de protection de l'adulte et de l'enfant
-Les indemnités allouées aux juges assesseurs et aux juges suppléants du Tribunal de protection de l'adulte et
-de l'enfant sont définies dans un règlement spécifique.
-Art. 10B(5) Ministère public
-1 Il est alloué aux procureurs extraordinaires du Ministère public :
-a) pour les audiences :
-1° pour la première heure : 300 francs,
-2° par heure supplémentaire : 50 francs;
-b) pour l'étude des dossiers, la préparation des débats et la rédaction des décisions : 150 francs par heure.
-2 Les frais de déplacement, de repas et d'hébergement induits par l'activité de procureur extraordinaire sont pris
-en charge selon les modalités suivantes :
-a) les frais de déplacement sont remboursés à concurrence du prix effectif d’un billet CFF en 1 re classe.
-L'usage du véhicule privé ou d'un taxi n'est indemnisé ou pris en charge qu'à la condition que le
-déplacement en transports publics soit impossible en raison d'une desserte insuffisante;
-b) les repas sont pris en charge à concurrence de 35 francs;
-c) les frais d'hébergement sont remboursés à concurrence de 200 francs par nuitée y compris le petitdéjeuner.
-Art. 11
-Tarif horaire
+<sup>1</sup> Il est alloué aux juges suppléantes ou juges suppléants du Tribunal civil :[^1]
+
+- a) pour les audiences, délibérations comprises :
+  - 1° pour la première heure : 300 francs,
+  - 2° par heure supplémentaire : 50 francs;
+- b) pour l'étude des dossiers, la préparation des débats et la rédaction des décisions : 150 francs par heure.
+
+<sup>2</sup> Il est alloué aux juges assesseures ou juges assesseurs de la commission de conciliation en matière de baux et loyers et du Tribunal des baux et loyers, pour les audiences, délibérations comprises :[^1]
+
+- a) pour la première heure : 190 francs;
+- b) par heure supplémentaire : 30 francs.
+
+<sup>3</sup> Il est alloué aux juges assesseures ou juges assesseurs du Tribunal des baux et loyers, en cas d'étude des dossiers : une indemnité forfaitaire de 150 francs par audience.[^1]
+
+###### Art. 2 Tribunal pénal
+
+<sup>1</sup> Il est alloué aux juges suppléantes ou juges suppléants du Tribunal pénal :[^1]
+
+- a) pour leur activité au Tribunal des mesures de contrainte (étude de dossiers, audiences, rédaction) : 200 francs par heure;
+- b) pour l'étude de dossiers, la préparation des débats et la rédaction de décisions des autres sections du Tribunal pénal : 150 francs par heure;
+- c) pour les audiences du Tribunal de police et du Tribunal d'application des peines et des mesures, délibérations comprises :
+  - 1° pour la première heure : 300 francs,
+  - 2° par heure supplémentaire : 50 francs;
+- d) pour les audiences du Tribunal correctionnel ou du Tribunal criminel, délibérations comprises : 100 francs par heure.
+
+<sup>2</sup> Il est alloué aux juges assesseures ou juges assesseurs du Tribunal criminel :[^1]
+
+- a) pour l'étude des dossiers et la préparation des débats : 75 francs par heure;
+- b) pour l'audience : 100 francs par heure.
+
+###### Art. 3 Tribunal de protection de l’adulte et de l’enfant[^2]
+
+Il est alloué aux juges suppléantes ou juges suppléants du Tribunal de protection de l’adulte et de l’enfant :[^1]
+
+- a) pour les audiences, délibération comprise :
+  - 1° pour la première heure : 300 francs,
+  - 2° par heure supplémentaire : 50 francs;
+- b) pour l'étude des dossiers, la préparation des débats et la rédaction des décisions : 150 francs par heure.
+
+###### Art. 4 Tribunal des prud'hommes
+
+<sup>1</sup> Les présidentes ou présidents et vice-présidentes ou vice-présidents de groupe perçoivent une indemnité forfaitaire fixée à 2 000 francs par année, pour leur activité de gestion de leur groupe.[^1]
+
+<sup>2</sup> La présidente ou le président des juges conciliatrices ou juges conciliateurs et des juges conciliatrices-assesseures ou juges conciliateurs-assesseurs, ainsi que sa suppléante ou son suppléant, perçoivent une indemnité forfaitaire, respectivement fixée à 1 500 francs et 500 francs par année, pour leur activité de gestion du groupe.[^1]
+
+<sup>3</sup> Il est alloué aux présidentes ou présidents de tribunal :[^1]
+
+- a) pour les audiences, délibération comprise :
+  - 1° pour la première heure : 300 francs,
+  - 2° par heure supplémentaire : 50 francs;
+- b) pour l'étude du dossier de la cause, la préparation des débats et la rédaction de décisions : 150 francs par heure.[^3]
+
+<sup>4</sup> Il est alloué aux juges assesseures ou juges assesseurs du Tribunal des prud'hommes :[^1]
+
+- a) pour les audiences :
+  - 1° pour la première heure : 190 francs,
+  - 2° par heure supplémentaire : 30 francs;
+- b) en cas d'étude de dossiers : 60 francs par heure.[^4]
+
+<sup>5</sup> Il est alloué aux juges conciliatrices ou juges conciliateurs du Tribunal des prud'hommes, pour les audiences, l'étude des dossiers et la rédaction de décisions : 150 francs par heure.[^1]
+
+<sup>6</sup> Il est alloué aux juges conciliatrices-assesseures ou juges conciliateurs-assesseurs du Tribunal des prud'hommes, pour les audiences et, cas échéant, pour l'étude des dossiers : 80 francs par heure.[^1]
+
+###### Art. 5 Tribunal des mineurs
+
+<sup>1</sup> Il est alloué aux juges suppléantes ou juges suppléants du Tribunal des mineurs :[^1]
+
+- a) pour les audiences, délibération comprise :
+  - 1° pour la première heure : 300 francs,
+  - 2° par heure supplémentaire : 50 francs;
+- b) pour l'étude des dossiers, la préparation des débats et la rédaction des décisions : 150 francs par heure;
+- c) pour le service de piquet, à défaut d'audience : 100 francs par jour et 50 francs par nuit.
+
+<sup>2</sup> Il est alloué aux juges assesseures ou juges assesseurs du Tribunal des mineurs :[^1]
+
+- a) pour les audiences :
+  - 1° pour la première heure : 200 francs,
+  - 2° par heure supplémentaire : 50 francs;
+- b) en cas d'étude de dossiers : 60 francs par heure.
+
+###### Art. 6 Tribunal administratif de première instance
+
+<sup>1</sup> Il est alloué aux juges suppléantes ou juges suppléants du Tribunal administratif de première instance :[^1]
+
+- a) pour les audiences :
+  - 1° pour la première heure : 300 francs,
+  - 2° par heure supplémentaire : 50 francs;
+- b) pour l'étude des dossiers, la préparation des débats et la rédaction des décisions : 150 francs par heure.
+
+<sup>2</sup> Il est alloué aux juges assesseures ou juges assesseurs du Tribunal administratif de première instance :[^1]
+
+- a) pour les audiences :
+  - 1° pour la première heure : 190 francs,
+  - 2° par heure supplémentaire : 30 francs;
+- b) en cas d'étude de dossiers : une indemnité forfaitaire de 150 francs.
+
+###### Art. 7 Cour de justice
+
+<sup>1</sup> Il est alloué aux juges suppléantes ou juges suppléants de la Cour de justice :[^1]
+
+- a) pour les audiences et les séances de délibération :
+  - 1° pour la première heure : 315 francs,
+  - 2° par heure supplémentaire : 55 francs;
+- b) pour l'étude du dossier de la cause, la préparation des débats et la rédaction des décisions : 160 francs par heure.
+
+<sup>2</sup> Il est alloué aux juges assesseures ou juges assesseurs de la Cour de justice :[^1]
+
+- a) pour les audiences et les séances de délibération :
+  - 1° pour la première heure : 200 francs,
+  - 2° par heure supplémentaire : 30 francs;
+- b) en cas d'étude du dossier de la cause lorsqu'elles ou ils ne sont pas chargés de la rédaction des décisions : 75 francs par heure;[^1]
+- c) pour l'étude du dossier de la cause et la rédaction des décisions lorsque celle-ci leur est confiée : 160 francs par heure.
+
+<sup>3</sup> En dérogation à l'alinéa 2, lettre a, il est alloué aux juges assesseures ou juges assesseurs de la chambre pénale d'appel et de révision, pour l'audience : 100 francs par heure.[^1]
+
+###### Art. 8 Tribunal arbitral
+
+<sup>1</sup> Il est alloué à la présidente ou au président du Tribunal arbitral et à ses suppléantes ou suppléants :[^1]
+
+- a) pour l’étude du dossier de la cause, la préparation des débats, les audiences et les séances de délibération : 125 francs par heure;
+- b) pour la rédaction des décisions : 195 francs par heure.
+
+<sup>2</sup> Il est alloué aux arbitres pour les audiences et l'étude des dossiers : 100 francs par heure.
+
+###### Art. 9 Conseil supérieur de la magistrature
+
+<sup>1</sup> Il est alloué à la présidente ou au président du conseil supérieur de la magistrature et au membre du conseil qui préside une sous-commission d'instruction :[^1]
+
+- a) pour les audiences et les séances : 125 francs par heure;
+- b) pour l'étude des dossiers, la préparation des débats et la rédaction des décisions : 100 francs par heure.
+
+<sup>2</sup> Il est alloué aux membres du conseil supérieur de la magistrature, pour les audiences, les séances et l'étude des dossiers : 100 francs par heure.
+
+###### Art. 10 Cour d'appel du pouvoir judiciaire
+
+Il est alloué aux juges de la Cour d'appel du pouvoir judiciaire, ainsi qu'à leurs suppléantes ou suppléants :[^1]
+
+- a) pour les audiences :
+  - 1° pour la première heure : 320 francs,
+  - 2° par heure supplémentaire : 60 francs;
+- b) pour l'étude du dossier de la cause, la préparation des débats et la rédaction des décisions : 200 francs par heure.
+
+###### Art. 10A[^1] Tribunal de protection de l'adulte et de l'enfant
+
+Les indemnités allouées aux juges assesseures ou juges assesseurs et aux juges suppléantes ou juges suppléants du Tribunal de protection de l'adulte et de l'enfant sont définies dans un règlement spécifique.
+
+###### Art. 10B[^5] Ministère public
+
+<sup>1</sup> Il est alloué aux procureures extraordinaires ou procureurs extraordinaires du Ministère public :[^1]
+
+- a) pour les audiences d'instruction :
+  - 1° pour la première heure : 300 francs,
+  - 2° par heure supplémentaire : 50 francs;[^1]
+- b) pour les audiences des tribunaux : 150 francs par heure;[^1]
+- c) pour l'étude des dossiers, la préparation des débats et la rédaction des décisions : 150 francs par heure.[^1]
+
+<sup>2</sup> Les frais de déplacement, de repas et d'hébergement induits par l'activité de procureure extraordinaire ou procureur extraordinaire sont pris en charge selon les modalités suivantes :[^1]
+
+- a) les frais de déplacement sont remboursés à concurrence du prix effectif d’un billet CFF en 1<sup>re</sup> classe. L'usage du véhicule privé ou d'un taxi n'est indemnisé ou pris en charge qu'à la condition que le déplacement en transports publics soit impossible en raison d'une desserte insuffisante;
+- b) les repas sont pris en charge à concurrence de 35 francs;
+- c) les frais d'hébergement sont remboursés à concurrence de 200 francs par nuitée y compris le petit-déjeuner.
+
+###### Art. 11 Tarif horaire
+
 Les tarifs horaires prévus par le présent règlement sont appliqués comme suit :
-a) la première heure d'audience est indemnisée même si elle est incomplète;
-b) les heures d'audience suivantes, les heures d'étude de dossiers ou de préparation des débats et les heures
-de rédaction sont indemnisées pro rata temporis.
-Art. 12
-Etat de frais
-1 Le juge ou le président transmet son état de frais au greffe de la juridiction concernée, dans la forme et le
-délai fixés par la juridiction et les services financiers du pouvoir judiciaire. (3)
-2 L'état de frais établi par le juge ou le président est vérifié et visé par le greffier de juridiction et le président ou
-le vice-président de la juridiction ou de la composition.(3)
-Source SILGENEVE PUBLIC, 3
 
-rsGE E 2 40.03: Règlement concernant les indemnités allouées à divers magistrats du pouvoir ...
-3 Sur décision du président ou du vice-président de la juridiction ou de la composition, les indemnités prévues
+- a) la première heure d'audience est indemnisée même si elle est incomplète;
+- b) les heures d'audience suivantes, les heures d'étude de dossiers ou de préparation des débats et les heures de rédaction sont indemnisées pro rata temporis.
 
-aux articles 1 à 10 et 10B peuvent être réduites en fonction de l'activité effective du juge ou du président
-concerné.(5)
-4 Sur requête du juge ou du président concerné, le président ou le vice-président de la juridiction ou de la
-composition peut augmenter les indemnités prévues aux articles 1 à 10. (3)
-5 En cas de contestation et sur demande du juge ou du président concerné, le président de la juridiction rend
-une décision motivée de réduction de l'état de frais. Ladite décision peut faire l'objet d'un recours à la
-commission de gestion du pouvoir judiciaire.(3)
-6 Les alinéas 1 à 5 sont applicables par analogie aux procureurs extraordinaires du Ministère public, qui
-transmettent leur état de frais au président du conseil supérieur de la magistrature. (5)
-7 La présente disposition n'est pas applicable au conseil supérieur de la magistrature et à la Cour d'appel du
-pouvoir judiciaire.(5)
-Art. 13
-Directives des juridictions
-1 Les juridictions peuvent adopter des directives d'application du présent règlement, qu'elles soumettent pour
-validation à la commission de gestion du pouvoir judiciaire.
-2 La présente disposition n'est pas applicable au conseil supérieur de la magistrature et à la Cour d'appel du
-pouvoir judiciaire.
-Art. 14
-Clause abrogatoire
-Le règlement concernant les indemnités allouées à divers magistrats du pouvoir judiciaire, du 8 novembre 2000,
-est abrogé.
-Art. 15
-Entrée en vigueur
-Le présent règlement entre en vigueur le 1er juillet 2012.
-Art. 16
-Dispositions transitoires
-1 L'activité déployée par les présidents, juges et conciliateurs jusqu'au 30 juin 2012 est rémunérée sur la base
-du règlement concernant les indemnités allouées à divers magistrats du pouvoir judiciaire, du 8 novembre 2000.
-2 L'activité déployée par les membres du Tribunal arbitral et du conseil supérieur de la magistrature jusqu'au 30
-juin 2012 est indemnisée sur la base de l'extrait de procès-verbal du Conseil d'Etat du 26 mai 2010.
-3 L'activité déployée à compter du 1er juillet 2012 par les présidents, juges, conciliateurs et par les membres du
-Tribunal arbitral et du conseil supérieur de la magistrature, y compris dans des procédures déjà pendantes à
-cette date, est indemnisée sur la base du présent règlement.
+###### Art. 12 Etat de frais
 
-RSG
+<sup>1</sup> La ou le juge ou la présidente ou le président transmet son état de frais au greffe de la juridiction concernée, dans la forme et le délai fixés par la juridiction et les services financiers du pouvoir judiciaire.[^1]
 
-Intitulé
+<sup>2</sup> L'état de frais établi par la ou le juge ou par la présidente ou le président est vérifié et visé par la greffière ou le greffier de juridiction et la présidente ou le président, ou la vice-présidente ou le vice-président, de la juridiction ou de la composition.[^1]
 
-E 2 40.03 R concernant les indemnités
-allouées à divers magistrats du
-pouvoir judiciaire, aux membres
-du Tribunal arbitral et aux
-membres du conseil supérieur
-de la magistrature
-Modifications :
-1. n. : 10A
-2. n.t. : rectification selon 7C/1, B 2 05
-(3 (note), 3 phr. 1)
-3. n. : (d. : 4/2-5 >> 4/3-6) 4/2;
-n.t. : intitulé du règlement, 4/5, 4/6, 12/1,
-12/2, 12/3, 12/4, 12/5
-4. n.t. : 4/1, 4/2, 4/3
-5. n. : 10B, (d. : 12/6 >> 12/7) 12/6;
-n.t. : 12/3
+<sup>3</sup> Sur décision de la présidente ou du président, ou de la vice-présidente ou du vice-président, de la juridiction ou de la composition, les indemnités prévues aux articles 1 à 10 et 10B peuvent être réduites en fonction de l'activité effective de la ou du juge ou de la présidente ou du président concerné.[^1]
 
-Date
-d'adoption
+<sup>4</sup> Sur requête de la ou du juge ou de la présidente ou du président concerné, la présidente ou le président, ou la vice-présidente ou le vice-président, de la juridiction ou de la composition peut augmenter les indemnités prévues aux articles 1 à 10.[^1]
 
-Entrée en
-vigueur
+<sup>5</sup> En cas de contestation et sur demande de la ou du juge ou de la présidente ou du président concerné, la présidente ou le président de la juridiction rend une décision motivée de réduction de l'état de frais. Ladite décision peut faire l'objet d'un recours à la commission de gestion du pouvoir judiciaire.[^1]
 
-25.04.2012
+<sup>6</sup> Les alinéas 1 à 5 sont applicables par analogie aux procureures extraordinaires ou procureurs extraordinaires du Ministère public, qui transmettent leur état de frais à la présidente ou au président du conseil supérieur de la magistrature.[^1]
 
-01.07.2012
+<sup>7</sup> La présente disposition n'est pas applicable au conseil supérieur de la magistrature et à la Cour d'appel du pouvoir judiciaire.[^5]
 
-31.10.2012
-11.11.2013
+###### Art. 13 Directives des juridictions
 
-01.01.2013
-11.11.2013
+<sup>1</sup> Les juridictions peuvent adopter des directives d'application du présent règlement, qu'elles soumettent pour validation à la commission de gestion du pouvoir judiciaire.
 
-29.08.2018
+<sup>2</sup> La présente disposition n'est pas applicable au conseil supérieur de la magistrature et à la Cour d'appel du pouvoir judiciaire.
 
-05.09.2018
+###### Art. 14 Clause abrogatoire
 
-06.07.2022
-07.12.2022
+Le règlement concernant les indemnités allouées à divers magistrats du pouvoir judiciaire, du 8 novembre 2000, est abrogé.
 
-13.07.2022
-14.12.2022
+###### Art. 15 Entrée en vigueur
 
-Source SILGENEVE PUBLIC, 4
+Le présent règlement entre en vigueur le 1<sup>er</sup> juillet 2012.
+
+###### Art. 16 Dispositions transitoires
+
+<sup>1</sup> L'activité déployée par les présidents, juges et conciliateurs jusqu'au 30 juin 2012 est rémunérée sur la base du règlement concernant les indemnités allouées à divers magistrats du pouvoir judiciaire, du 8 novembre 2000.
+
+<sup>2</sup> L'activité déployée par les membres du Tribunal arbitral et du conseil supérieur de la magistrature jusqu'au 30 juin 2012 est indemnisée sur la base de l'extrait de procès-verbal du Conseil d'Etat du 26 mai 2010.
+
+<sup>3</sup> L'activité déployée à compter du 1<sup>er</sup> juillet 2012 par les présidents, juges, conciliateurs et par les membres du Tribunal arbitral et du conseil supérieur de la magistrature, y compris dans des procédures déjà pendantes à cette date, est indemnisée sur la base du présent règlement.
+
+# Tableau des modifications
+
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| E 2 40.03 R concernant les indemnités allouées à divers magistrates et magistrats du pouvoir judiciaire, aux membres du Tribunal arbitral et aux membres du conseil supérieur de la magistrature | 25.04.2012 | 01.07.2012 |
+
+[^1]: *n.* : 7/3, (*d.* : 10B/1b >> 10B/1c) 10B/1b; *n.t.* : intitulé du règlement, 2°cons., 1/1 phr. 1, 1/2 phr. 1, 1/3, 2/1 phr. 1, 2/2 phr. 1, 3 phr. 1, 4/1, 4/2, 4/3 phr. 1, 4/4 phr. 1, 4/5, 4/6, 5/1 phr. 1, 5/2 phr. 1, 6/1 phr. 1, 6/2 phr. 1, 7/1 phr. 1, 7/2 phr. 1, 7/2b, 8/1 phr. 1, 9/1 phr. 1, 10 phr. 1, 10A, 10B/1 phr. 1, 10B/1a, 10B/2 phr. 1, 12/1, 12/2, 12/3, 12/4, 12/5, 12/6 (adopté 14.02.2024, en vigueur 21.02.2024)
+[^2]: *n.t.* : rectification selon 7C/1, B 2 05 (3 (note), 3 phr. 1) (adopté 11.11.2013, en vigueur 11.11.2013)
+[^3]: *n.t.* : 4/1, 4/2, 4/3 (adopté 06.07.2022, en vigueur 13.07.2022)
+[^4]: *n.* : (*d.* : 4/2-5 >> 4/3-6) 4/2; *n.t.* : intitulé du règlement, 4/5, 4/6, 12/1, 12/2, 12/3, 12/4, 12/5 (adopté 29.08.2018, en vigueur 05.09.2018)
+[^5]: *n.* : 10B, (*d.* : 12/6 >> 12/7) 12/6; *n.t.* : 12/3 (adopté 07.12.2022, en vigueur 14.12.2022)
+[^6]: *n.* : 10A (adopté 31.10.2012, en vigueur 01.01.2013)
