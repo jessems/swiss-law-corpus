@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/410"
 title: "Accordo del 23 dicembre 2020 tra la Confederazione Svizzera e la Repubblica Italiana relativo all’imposizione dei lavoratori frontalieri"
 lang: "it"
-version: "2023-07-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/410/20230717/it/xml/fedlex-data-admin-ch-eli-cc-2023-410-20230717-it-xml-2.xml"
+version: "2024-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/410/20240221/it/xml/fedlex-data-admin-ch-eli-cc-2023-410-20240221-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Accordo <br>tra la Confederazione Svizzera e la Repubblica Italiana relativo all
 
 Concluso il 23 dicembre 2020<br>Approvato dall’Assemblea federale il 18 marzo 2022[^1]<br>Entrato in vigore mediante scambio di note il 17 luglio 2023
 
-(Stato 17 luglio 2023)
+(Stato 21 febbraio 2024)
 
 Il Consiglio federale svizzero<br>ed<br>il Governo della Repubblica Italiana,
 
@@ -28,7 +28,7 @@ tenendo conto dei costi sostenuti dalle aree di frontiera per infrastrutture e s
 
 considerando l’importante contributo che i lavoratori frontalieri forniscono, a vari livelli, all’economia delle aree di frontiera in cui lavorano;
 
-considerando che entrambi gli Stati contraenti applicano un sistema di imposizione mondiale dei loro residenti e che, pertanto, l’imposizione finale avviene nello Stato di residenza;
+considerando che entrambi gli Stati contraenti applicano un sistema di imposizione mondiale dei loro residenti e che, pertanto, l’imposizione finale avviene nello Stato di residenza,
 
 hanno convenuto quanto segue:
 
@@ -48,7 +48,7 @@ Ai fini del presente Accordo:
   l’espressione «lavoratore frontaliere» designa un residente di uno Stato contraente che:
   - i) è fiscalmente residente in un Comune il cui territorio si trova, totalmente o parzialmente, nella zona di 20 km dal confine con l’altro Stato contraente,
   - ii) svolge un’attività di lavoro dipendente nell’area di frontiera dell’altro Stato contraente per un datore di lavoro residente, una stabile organizzazione o una base fissa di detto altro Stato, e
-  - iii) ritorna, in linea di principio, quotidianamente al proprio domicilio principale nello Stato di residenza ai sensi del punto i.;
+  - iii) ritorna, in linea di principio, quotidianamente al proprio domicilio principale nello Stato di residenza ai sensi del punto i,
 - le autorità competenti degli Stati contraenti stabiliscono con procedura di amichevole composizione le modalità di applicazione dei punti i. e iii. della presente lettera;
 - c)
   l’espressione «autorità competente» designa:
@@ -125,7 +125,7 @@ Il presente Accordo entra in vigore alla data di ricezione dell’ultima delle n
 
 ###### Art. 9 Regime transitorio
 
-<sup>1.</sup> Nonostante il paragrafo 1 dell’articolo 3, i salari, gli stipendi e le altre remunerazioni analoghe ricevute dai lavoratori frontalieri residenti in Italia che alla data di entrata in vigore svolgono oppure che tra il 31 dicembre 2018 e la data dell’entrata in vigore hanno svolto un’attività di lavoro dipendente nell’area di frontiera in Svizzera per un datore di lavoro ivi residente, una stabile organizzazione o una base fissa svizzere, restano imponibili soltanto in Svizzera.
+<sup>1.</sup> Nonostante il paragrafo 1 dell’articolo 3, i salari, gli stipendi e le altre remunerazioni analoghe ricevute dai lavoratori frontalieri residenti in Italia che alla data di entrata in vigore svolgono oppure che tra il 31 dicembre 2018 e la data dell’entrata in vigore hanno svolto un’attività di lavoro dipendente nell’area di frontiera in Svizzera per un datore di lavoro ivi residente, una stabile organizzazione o una base fissa svizzere, restano imponibili soltanto in Svizzera.[^13]
 
 <sup>2.</sup> Ognuno dei Cantoni dei Grigioni, del Ticino e del Vallese verserà ogni anno a beneficio dei comuni italiani di confine, per gli anni fiscali di riferimento sino all’anno fiscale che termina il 31 dicembre 2033, una parte del gettito fiscale proveniente dalla imposizione – a livello federale, cantonale e comunale – dei salari, degli stipendi e delle altre remunerazioni analoghe ricevute dai lavoratori frontalieri ai sensi del paragrafo 1 del presente articolo.
 
@@ -139,7 +139,7 @@ Il presente Accordo entra in vigore alla data di ricezione dell’ultima delle n
 
 <sup>7.</sup> L’articolo 7 non si applica ai lavoratori frontalieri ai sensi del paragrafo 1 del presente articolo.
 
-<sup>8.</sup> Qualora l’autorità competente di uno degli Stati contraenti venga a conoscenza di uno o più casi di abuso evidente e manifesto delle disposizioni del paragrafo 1 del presente articolo, tale autorità può sottoporre il caso o i casi all’autorità competente dell’altro Stato contraente, in base alle disposizioni previste all’articolo 6 paragrafo 1 dell’Accordo e all’articolo 26 della Convenzione contro le doppie imposizioni del 1976[^13] e successive modifiche, al fine di definire il corretto trattamento fiscale ai fini dell’Accordo.
+<sup>8.</sup> Qualora l’autorità competente di uno degli Stati contraenti venga a conoscenza di uno o più casi di abuso evidente e manifesto delle disposizioni del paragrafo 1 del presente articolo, tale autorità può sottoporre il caso o i casi all’autorità competente dell’altro Stato contraente, in base alle disposizioni previste all’articolo 6 paragrafo 1 dell’Accordo e all’articolo 26 della Convenzione contro le doppie imposizioni del 1976[^14] e successive modifiche, al fine di definire il corretto trattamento fiscale ai fini dell’Accordo.
 
 ###### Art. 10 Clausola di riesame
 
@@ -160,7 +160,7 @@ All’atto della firma dell’Accordo concluso in data odierna tra la Confederaz
 
 2. Con riferimento al punto iii. della lettera b) dell’articolo 2, resta inteso che, a meno che le autorità competenti decidano diversamente, ad un lavoratore frontaliere che soddisfa le condizioni dei punti i. e ii. della lettera b) dell’articolo 2, è consentito, in linea di principio, di non rientrare quotidianamente al proprio domicilio nello Stato di residenza, per motivi professionali, per un massimo di 45 giorni in un anno civile. I giorni di ferie e di malattia non sono conteggiati in questo limite.
 
-3. In relazione ad un potenziale ulteriore sviluppo del telelavoro, gli Stati contraenti si consulteranno periodicamente per verificare se si rendono necessarie modifiche o integrazioni al precedente punto 2 del presente Protocollo aggiuntivo. Resta salva la facoltà degli Stati contraenti di concordare, con procedura di amichevole composizione di cui all’articolo 26, paragrafo 3, della Convenzione contro le doppie imposizioni del 1976[^14], dell’interpretazione o dell’applicazione del presente Accordo in relazione al telelavoro, ivi incluso in situazioni eccezionali.
+3. In relazione ad un potenziale ulteriore sviluppo del telelavoro, gli Stati contraenti si consulteranno periodicamente per verificare se si rendono necessarie modifiche o integrazioni al precedente punto 2 del presente Protocollo aggiuntivo. Resta salva la facoltà degli Stati contraenti di concordare, con procedura di amichevole composizione di cui all’articolo 26, paragrafo 3, della Convenzione contro le doppie imposizioni del 1976[^15], dell’interpretazione o dell’applicazione del presente Accordo in relazione al telelavoro, ivi incluso in situazioni eccezionali.
 
 4. Con riferimento al paragrafo 1 dell’articolo 3, resta inteso che l’espressione «imposta sui redditi delle persone fisiche» designa le imposte ordinarie nazionali e locali alle quali sono assoggettati i lavoratori non residenti: in Svizzera, le imposte federali, cantonali e comunali (con moltiplicatore medio di un determinato Cantone) sulle persone fisiche; in Italia, l’imposta sul reddito delle persone fisiche, così come le addizionali regionali e comunali.
 
@@ -174,9 +174,9 @@ A seconda dei punti all’agenda dell’incontro della commissione mista, le due
 
 8. In caso di controversia sulla sussistenza delle condizioni per l’applicazione del regime transitorio d’imposizione di cui all’articolo 9, la questione potrà essere risolta, su richiesta del contribuente, nel contesto della procedura di amichevole composizione di cui all’articolo 6 paragrafo 3.
 
-9. Con riferimento al paragrafo 2 dell’articolo 7, resta inteso che l’espressione «lavoratori frontalieri che svolgono un’attività di lavoro dipendente» deve essere interpretata con riferimento alla definizione di cui all’articolo 7 dell’Allegato I dell’Accordo sulla libera circolazione delle persone[^15]. In particolare, con riferimento al paragrafo 2 dell’articolo 7 dell’Allegato I dell’Accordo sulla libera circolazione delle persone, resta inteso che, per quanto concerne la Svizzera, tali disposizioni si applicano a lavoratori dipendenti che detengono un permesso per frontalieri (attualmente definito permesso «G» per persone provenienti da Paesi UE/AELS) che soddisfano le condizioni previste nel paragrafo 2 dell’articolo 7 del presente Accordo.
+9. Con riferimento al paragrafo 2 dell’articolo 7, resta inteso che l’espressione «lavoratori frontalieri che svolgono un’attività di lavoro dipendente» deve essere interpretata con riferimento alla definizione di cui all’articolo 7 dell’Allegato I dell’Accordo sulla libera circolazione delle persone[^16]. In particolare, con riferimento al paragrafo 2 dell’articolo 7 dell’Allegato I dell’Accordo sulla libera circolazione delle persone, resta inteso che, per quanto concerne la Svizzera, tali disposizioni si applicano a lavoratori dipendenti che detengono un permesso per frontalieri (attualmente definito permesso «G» per persone provenienti da Paesi UE/AELS) che soddisfano le condizioni previste nel paragrafo 2 dell’articolo 7 del presente Accordo.
 
-10. Con riferimento al paragrafo 3 dell’articolo 8, resta inteso che la Svizzera verserà all’Italia la compensazione finanziaria relativa all’ultimo anno nel quale le disposizioni dell’Accordo sui lavoratori frontalieri del 1974[^16] erano in vigore.
+10. Con riferimento al paragrafo 3 dell’articolo 8, resta inteso che la Svizzera verserà all’Italia la compensazione finanziaria relativa all’ultimo anno nel quale le disposizioni dell’Accordo sui lavoratori frontalieri del 1974[^17] erano in vigore.
 
 11. Con riferimento all’articolo 9, paragrafo 1, resta inteso che:
 
@@ -202,13 +202,13 @@ Onorevole Segretaria di Stato,
 
 mi onoro di dichiararLe ricevuta la lettera della S.V. in data odierna del seguente tenore:
 
-«ho l’onore di riferirmi all’Accordo tra la Confederazione Svizzera e la Repubblica Italiana relativo all’imposizione dei lavoratori frontalieri (di seguito: Accordo) con Protocollo aggiuntivo, firmati in data odierna, nonché al Protocollo di modifica[^17] alla Convenzione tra la Confederazione Svizzera e la Repubblica Italiana per evitare le doppie imposizioni e per regolare talune altre questioni in materia di imposte sul reddito e sul patrimonio, firmata a Roma il 9 marzo 1976, firmato anch’esso in data odierna. Con riferimento all’Accordo, resta inteso che in base alle disposizioni del medesimo con particolare riferimento all’articolo 6 paragrafo 1, nonché alle relative norme attuative dell’Accordo ove previste dai rispettivi ordinamenti interni:
+«ho l’onore di riferirmi all’Accordo tra la Confederazione Svizzera e la Repubblica Italiana relativo all’imposizione dei lavoratori frontalieri (di seguito: Accordo) con Protocollo aggiuntivo, firmati in data odierna, nonché al Protocollo di modifica[^18] alla Convenzione tra la Confederazione Svizzera e la Repubblica Italiana per evitare le doppie imposizioni e per regolare talune altre questioni in materia di imposte sul reddito e sul patrimonio, firmata a Roma il 9 marzo 1976, firmato anch’esso in data odierna. Con riferimento all’Accordo, resta inteso che in base alle disposizioni del medesimo con particolare riferimento all’articolo 6 paragrafo 1, nonché alle relative norme attuative dell’Accordo ove previste dai rispettivi ordinamenti interni:
 
 - 1. una persona residente in uno Stato contraente rientra nel campo d’applicazione dell’Accordo ed è considerato lavoratore frontaliere ai sensi dell’Accordo se, e solo se, riunisce le condizioni previste all’articolo 2 lettera b) dell’Accordo stesso;
 - 2. giusta l’articolo 3 paragrafo 3 dell’Accordo, il solo metodo d’imposizione dei lavoratori frontalieri ai sensi dell’articolo 2 lettera b), è quello dell’imposizione alla fonte;
 - 3.
   sulla scorta dell’articolo 3 paragrafo 3 dell’Accordo:
-  - a) le disposizioni previste all’articolo 99*a* della Legge federale sull’imposta federale diretta[^18], ossia la cosiddetta «imposizione ordinaria ulteriore su richiesta», che saranno introdotte con l’entrata in vigore della Legge federale sulla revisione dell’imposizione alla fonte del reddito da attività lucrativa[^19], e
+  - a) le disposizioni previste all’articolo 99*a* della Legge federale sull’imposta federale diretta[^19], ossia la cosiddetta «imposizione ordinaria ulteriore su richiesta», che saranno introdotte con l’entrata in vigore della Legge federale sulla revisione dell’imposizione alla fonte del reddito da attività lucrativa[^20], e
   - b) le disposizioni della normativa interna italiana laddove incompatibili con l’Accordo,
 - non saranno applicabili ai lavoratori frontalieri ai sensi dell’articolo 2 lettera b) dell’Accordo;
 - 4. i lavoratori frontalieri ai sensi dell’articolo 2 lettera b) dell’Accordo potranno, in linea di principio, far valere le detrazioni, le deduzioni, gli oneri normalmente deducibili o simili agevolazioni nello Stato contraente di residenza secondo le disposizioni vigenti in detto Stato contraente.
@@ -232,10 +232,11 @@ Voglia gradire, Onorevole Segretaria di Stato, l’espressione della mia più al
 [^10]: RS 0.672.945.41
 [^11]: RS 0.672.945.41
 [^12]: [RU 1979 457]
-[^13]: RS 0.672.945.41
+[^13]: La correzione del 21 feb. 2024 concerne soltanto i testi tedesco e francese (RU 2024 78).
 [^14]: RS 0.672.945.41
-[^15]: RS 0.142.112.681
-[^16]: RU 1979 457
-[^17]: RU 2023 411
-[^18]: RS 642.11
-[^19]: RU 2018 1813
+[^15]: RS 0.672.945.41
+[^16]: RS 0.142.112.681
+[^17]: RU 1979 457
+[^18]: RU 2023 411
+[^19]: RS 642.11
+[^20]: RU 2018 1813

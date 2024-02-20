@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/410"
 title: "Abkommen vom 23. Dezember 2020 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Besteuerung der Grenzgängerinnen und Grenzgänger"
 lang: "de"
-version: "2023-07-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/410/20230717/de/xml/fedlex-data-admin-ch-eli-cc-2023-410-20230717-de-xml-2.xml"
+version: "2024-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/410/20240221/de/xml/fedlex-data-admin-ch-eli-cc-2023-410-20240221-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Abkommen<br>zwischen der Schweizerischen Eidgenossenschaft und der Italienischen
 
 Abgeschlossen am 23. Dezember 2020 <br>Von der Bundesversammlung genehmigt am 18. März 2022[^1] <br>In Kraft getreten durch Notenaustausch am 17. Juli 2023
 
-(Stand am 17. Juli 2023)
+(Stand am 21. Februar 2024)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung der Italienischen Republik,
 
@@ -125,7 +125,7 @@ Das vorliegende Abkommen tritt am Tag des Eingangs der letzten der Notifikatione
 
 ###### Art. 9 Übergangsregelung
 
-<sup>1.</sup> Ungeachtet des Artikels 3 Absatz 1 sind Löhne, Gehälter und ähnliche Vergütungen, die in Italien ansässige Grenzgängerinnen und Grenzgänger erhalten, die im Zeitpunkt des Inkrafttretens oder zwischen dem 31. Dezember 2018 und dem Zeitpunkt des Inkrafttretens im Grenzgebiet in der Schweiz für einen dort ansässigen Arbeitgeber, eine schweizerische Betriebsstätte oder eine schweizerische feste Einrichtung beschäftigt waren, nur in der Schweiz steuerbar.
+<sup>1.</sup> Ungeachtet des Artikels 3 Absatz 1 bleiben Löhne, Gehälter und ähnliche Vergütungen, die in Italien ansässige Grenzgängerinnen und Grenzgänger erhalten, die im Zeitpunkt des Inkrafttretens oder zwischen dem 31. Dezember 2018 und dem Zeitpunkt des Inkrafttretens im Grenzgebiet in der Schweiz für einen dort ansässigen Arbeitgeber, eine schweizerische Betriebsstätte oder eine schweizerische feste Einrichtung beschäftigt waren, nur in der Schweiz steuerbar.[^13]
 
 <sup>2.</sup> Jeder der Kantone Graubünden, Tessin und Wallis wird jedes Jahr, bis zum Steuerjahr, das am 31. Dezember 2033 endet, zugunsten der italienischen Grenzgemeinden einen Teil des Steuerbetrags überweisen, den die Besteuerung – durch Bund, Kanton und Gemeinde – der Gehälter, Löhne und ähnlichen Vergütungen abwirft, die von den Grenzgängerinnen und Grenzgängern im Sinne von Absatz 1 dieses Artikels bezogen werden.
 
@@ -139,7 +139,7 @@ Das vorliegende Abkommen tritt am Tag des Eingangs der letzten der Notifikatione
 
 <sup>7.</sup> Artikel 7 gilt nicht für Grenzgängerinnen und Grenzgänger im Sinne von Absatz 1 dieses Artikels.
 
-<sup>8.</sup> Erhält die zuständige Behörde eines Vertragsstaats Kenntnis von einem oder mehreren Fällen eines offensichtlichen und offenkundigen Missbrauchs der Bestimmungen des Absatzes 1 dieses Artikels, so kann diese Behörde den Fall oder die Fälle gemäss Artikel 6 Absatz 1 des Abkommens und Artikel 26 des Doppelbesteuerungsabkommens von 1976[^13] in seiner geänderten Fassung der zuständigen Behörde des anderen Vertragsstaats unterbreiten, um die angemessene steuerliche Behandlung für die Zwecke des Abkommens zu bestimmen.
+<sup>8.</sup> Erhält die zuständige Behörde eines Vertragsstaats Kenntnis von einem oder mehreren Fällen eines offensichtlichen und offenkundigen Missbrauchs der Bestimmungen des Absatzes 1 dieses Artikels, so kann diese Behörde den Fall oder die Fälle gemäss Artikel 6 Absatz 1 des Abkommens und Artikel 26 des Doppelbesteuerungsabkommens von 1976[^14] in seiner geänderten Fassung der zuständigen Behörde des anderen Vertragsstaats unterbreiten, um die angemessene steuerliche Behandlung für die Zwecke des Abkommens zu bestimmen.
 
 ###### Art. 10 Überprüfungsklausel
 
@@ -160,7 +160,7 @@ Bei der Unterzeichnung des heute zwischen der Schweizerischen Eidgenossenschaft 
 
 2. Hinsichtlich Artikel 2 Buchstabe b Ziffer iii besteht Einvernehmen darüber, dass es einer Grenzgängerin oder einem Grenzgänger, die oder der die Voraussetzungen nach Artikel 2 Buchstabe b Ziffern i und ii erfüllt, grundsätzlich gestattet ist, an höchstens 45 Tagen pro Kalenderjahr aus beruflichen Gründen nicht an ihr oder sein Hauptsteuerdomizil im Ansässigkeitsstaat zurückzukehren, sofern die zuständigen Behörden nichts anderes beschliessen. Ferien- und Krankheitstage fallen nicht unter diese Begrenzung.
 
-3. Im Zusammenhang mit der möglichen Weiterentwicklung der Telearbeit konsultieren die Vertragsstaaten einander regelmässig, um festzustellen, ob Änderungen oder Ergänzungen des Absatzes 2 dieses Zusatzprotokolls erforderlich sind. Dies berührt nicht das Recht der Vertragsstaaten, im Rahmen des Verständigungsverfahrens nach Artikel 26 Absatz 3 des Doppelbesteuerungsabkommens von 1976[^14] eine Vereinbarung über die Auslegung oder Anwendung dieses Abkommens in Bezug auf die Telearbeit zu treffen, auch in Ausnahmesituationen.
+3. Im Zusammenhang mit der möglichen Weiterentwicklung der Telearbeit konsultieren die Vertragsstaaten einander regelmässig, um festzustellen, ob Änderungen oder Ergänzungen des Absatzes 2 dieses Zusatzprotokolls erforderlich sind. Dies berührt nicht das Recht der Vertragsstaaten, im Rahmen des Verständigungsverfahrens nach Artikel 26 Absatz 3 des Doppelbesteuerungsabkommens von 1976[^15] eine Vereinbarung über die Auslegung oder Anwendung dieses Abkommens in Bezug auf die Telearbeit zu treffen, auch in Ausnahmesituationen.
 
 4. Hinsichtlich Artikel 3 Absatz 1 besteht Einvernehmen darüber, dass der Ausdruck «Steuern auf dem Einkommen der natürlichen Personen» die ordentlichen nationalen und lokalen Steuern bezeichnet, denen die Grenzgängerinnen und Grenzgänger unterworfen sind: in Italien die Steuer auf dem Einkommen der natürlichen Personen sowie zusätzliche regionale und kommunale Steuern; in der Schweiz die Bundes-, Kantons- und Gemeindesteuern (nach dem durchschnittlichen Gemeindesteuerfuss eines bestimmten Kantons errechnet) für natürliche Personen.
 
@@ -174,9 +174,9 @@ Je nach den Traktanden für die Zusammenkunft der gemischten Kommission können 
 
 8. Im Streitfall darüber, ob die Voraussetzungen für die Anwendung der Übergangsregelung für die Besteuerung nach Artikel 9 erfüllt sind, kann die Angelegenheit auf Antrag der steuerpflichtigen Person im Rahmen des Verständigungsverfahrens nach Artikel 6 Absatz 3 geklärt werden.
 
-9. Hinsichtlich Artikel 7 Absatz 2 besteht Einvernehmen darüber, dass der Ausdruck «Grenzgängerinnen und Grenzgänger, die eine unselbstständige Erwerbstätigkeit ausüben» in Bezug auf die Begriffsbestimmung in Anhang I Artikel 7 des Freizügigkeitsabkommens[^15] auszulegen ist. Hinsichtlich Anhang I Artikel 7 Absatz 2 des Freizügigkeitsabkommens besteht insbesondere Einvernehmen darüber, dass diese Bestimmungen für die Schweiz auf unselbstständig erwerbstätige Personen mit einer Grenzgängerbewilligung (gegenwärtig als Bewilligung «G» für Personen aus EU/EFTA-Staaten definiert) anwendbar sind, welche die Voraussetzungen nach Artikel 7 Absatz 2 des vorliegenden Abkommens erfüllen.
+9. Hinsichtlich Artikel 7 Absatz 2 besteht Einvernehmen darüber, dass der Ausdruck «Grenzgängerinnen und Grenzgänger, die eine unselbstständige Erwerbstätigkeit ausüben» in Bezug auf die Begriffsbestimmung in Anhang I Artikel 7 des Freizügigkeitsabkommens[^16] auszulegen ist. Hinsichtlich Anhang I Artikel 7 Absatz 2 des Freizügigkeitsabkommens besteht insbesondere Einvernehmen darüber, dass diese Bestimmungen für die Schweiz auf unselbstständig erwerbstätige Personen mit einer Grenzgängerbewilligung (gegenwärtig als Bewilligung «G» für Personen aus EU/EFTA-Staaten definiert) anwendbar sind, welche die Voraussetzungen nach Artikel 7 Absatz 2 des vorliegenden Abkommens erfüllen.
 
-10. Hinsichtlich Artikel 8 Absatz 3 besteht Einvernehmen darüber, dass die Schweiz Italien den finanziellen Ausgleich für das letzte Jahr zahlen wird, in welchem die Bestimmungen der Grenzgängervereinbarung von 1974[^16] in Kraft waren.
+10. Hinsichtlich Artikel 8 Absatz 3 besteht Einvernehmen darüber, dass die Schweiz Italien den finanziellen Ausgleich für das letzte Jahr zahlen wird, in welchem die Bestimmungen der Grenzgängervereinbarung von 1974[^17] in Kraft waren.
 
 11. Hinsichtlich Artikel 9 Absatz 1 besteht Einvernehmen darüber, dass:
 
@@ -202,12 +202,12 @@ Sehr verehrte Frau Staatssekretärin
 
 Ich beehre mich, den Empfang Ihres heutigen Briefes folgenden Inhalts zu bestätigen:
 
-«Ich beehre mich, Bezug zu nehmen auf das heute unterzeichnete Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Besteuerung von Grenzgängerinnen und Grenzgängern (nachfolgend: Abkommen) einschliesslich des Zusatzprotokolls, sowie auf das ebenfalls heute unterzeichnete Änderungsprotokoll zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik zur Vermeidung der Doppelbesteuerung und zur Regelung einiger anderer Fragen auf dem Gebiete der Steuern vom Einkommen und vom Vermögen[^17], unterzeichnet in Rom am 9. März 1976. Hinsichtlich des Abkommens besteht Einigkeit darüber, dass gestützt auf dessen Bestimmungen, namentlich auf Artikel 6 Absatz 1, sowie auf dessen Ausführungsbestimmungen, sofern das nationale Recht solche vorsieht:
+«Ich beehre mich, Bezug zu nehmen auf das heute unterzeichnete Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Besteuerung von Grenzgängerinnen und Grenzgängern (nachfolgend: Abkommen) einschliesslich des Zusatzprotokolls, sowie auf das ebenfalls heute unterzeichnete Änderungsprotokoll zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik zur Vermeidung der Doppelbesteuerung und zur Regelung einiger anderer Fragen auf dem Gebiete der Steuern vom Einkommen und vom Vermögen[^18], unterzeichnet in Rom am 9. März 1976. Hinsichtlich des Abkommens besteht Einigkeit darüber, dass gestützt auf dessen Bestimmungen, namentlich auf Artikel 6 Absatz 1, sowie auf dessen Ausführungsbestimmungen, sofern das nationale Recht solche vorsieht:
 
 - 1. eine in einem Vertragsstaat ansässige Person in den Geltungsbereich des Abkommens fällt und als Grenzgängerin bzw. Grenzgänger im Sinne des Abkommens gilt, wenn sie – aber nur dann – die Bedingungen nach Artikel 2 Buchstabe b) des Abkommens erfüllt;
 - 2. die Quellenbesteuerung nach Artikel 3 Absatz 3 des Abkommens ist die einzige Besteuerungsart für die Grenzgängerinnen und Grenzgänger gemäss Artikel 2 Buchstabe b;
 - 3. nach Massgabe von Artikel 3 Absatz 3 des Abkommens werden
-  - a) die Bestimmungen von Artikel 99*a* des Bundesgesetzes über die direkte Bundessteuer[^18], d. h. die sogenannte «nachträglich ordentliche Veranlagung auf Antrag», die mit dem Inkrafttreten des Bundesgesetzes über die Revision der Quellenbesteuerung des Erwerbseinkommens[^19], eingeführt werden, und
+  - a) die Bestimmungen von Artikel 99*a* des Bundesgesetzes über die direkte Bundessteuer[^19], d. h. die sogenannte «nachträglich ordentliche Veranlagung auf Antrag», die mit dem Inkrafttreten des Bundesgesetzes über die Revision der Quellenbesteuerung des Erwerbseinkommens[^20], eingeführt werden, und
   - b) die mit dem Abkommen unvereinbaren Bestimmungen der innerstaatlichen italienischen Regelung
 - auf die Grenzgängerinnen und Grenzgänger nach Artikel 2 Buchstabe b) des Abkommens nicht anwendbar sein;
 - 4. die Grenzgängerinnen und Grenzgänger nach Artikel 2 Buchstabe b) des Abkommens grundsätzlich die Vergünstigungen, die Abzüge, die normalerweise abzugsfähigen Ausgaben oder die ähnlichen Erleichterungen im Vertragsstaat ihrer Ansässigkeit gemäss den geltenden Bestimmungen im besagten Vertragsstaat geltend machen können.
@@ -231,10 +231,11 @@ Genehmigen Sie, Frau Staatssekretärin, die Versicherung meiner ausgezeichneten 
 [^10]: SR 0.672.945.41
 [^11]: SR 0.672.945.41
 [^12]: [AS 1979 457]
-[^13]: SR 0.672.945.41
+[^13]: Berichtigung vom 21. Febr. 2024 (AS 2024 78).
 [^14]: SR 0.672.945.41
-[^15]: SR 0.142.112.681
-[^16]: AS 1979 457
-[^17]: AS 2023 411
-[^18]: SR 642.11
-[^19]: AS 2018 1813
+[^15]: SR 0.672.945.41
+[^16]: SR 0.142.112.681
+[^17]: AS 1979 457
+[^18]: AS 2023 411
+[^19]: SR 642.11
+[^20]: AS 2018 1813
