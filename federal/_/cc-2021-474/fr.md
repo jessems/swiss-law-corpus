@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/474"
 title: "Ordonnance de l’OSAV du 6 août 2021 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d’importation, de transit et d’exportation avec les États membres de l’Union européenne, l’Islande et la Norvège"
 lang: "fr"
-version: "2023-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20231115/fr/xml/fedlex-data-admin-ch-eli-cc-2021-474-20231115-fr-xml-2.xml"
+version: "2024-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20240221/fr/xml/fedlex-data-admin-ch-eli-cc-2021-474-20240221-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV<br>instituant des mesures contre la propagation de la peste porcine africaine par les échanges d’importation, de transit et d’exportation avec les États membres de l’Union européenne, l’Islande et la Norvège
 
-du 6 août 2021 (État le 15 novembre 2023)
+du 6 août 2021 (État le 21 février 2024)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -46,8 +46,8 @@ Elle règle l’importation en provenance des États membres de l’Union europ�
 
 Il est interdit d’importer les animaux et produits animaux visés à l’art. 1, al. 2, en provenance des zones ci-après des États membres concernés:
 
-- a. zones infectées et zones réglementées dans le règlement d’exécution (UE) 2023/594[^4];
-- b. zones infectées et zones réglementées définies sur la base du règlement délégué (UE) 2020/687[^5].[^6]
+- a.[^4] zones infectées et zones réglementées dans le règlement d’exécution (UE) 2023/594[^5];
+- b. zones infectées et zones réglementées définies sur la base du règlement délégué (UE) 2020/687[^6].[^7]
 
 <sup>2</sup> Il est interdit d’importer des sangliers vivants en provenance de l’entier du territoire des États membres de l’UE, de Norvège et d’Islande.
 
@@ -55,23 +55,23 @@ Il est interdit d’importer les animaux et produits animaux visés à l’art. 
 
 Les États membres concernés sont définis dans l’annexe. L’annexe contient par ailleurs les renvois aux actes législatifs de l’UE dans lesquels sont définies les zones réglementées, visées à l’art. 2, al. 1, let. a et b.
 
-###### Art. 4[^7] Importation en provenance des zones réglementées dans le règlement d’exécution (UE) 2023/594
+###### Art. 4[^8] Importation en provenance des zones réglementées dans le règlement d’exécution (UE) 2023/594
 
-En dérogation à l’art. 2, al. 1, let. a, l’importation d’animaux et de produits animaux en provenance des zones réglementées dans le règlement d’exécution (UE) 2023/594[^8] est admise aux conditions suivantes:
+En dérogation à l’art. 2, al. 1, let. a, l’importation d’animaux et de produits animaux en provenance des zones réglementées dans le règlement d’exécution (UE) 2023/594[^9] est admise aux conditions suivantes:
 
 - a. les conditions prévues dans le règlement d’exécution (UE) 2023/594 applicables à l’exportation à destination des États membres qui ne sont pas touchés par la peste porcine africaine sont remplies;
 - b. l’autorité compétente de l’État membre concerné a autorisé l’exportation.
 
-###### Art. 5[^9] Importation en provenance de zones infectées selon le règlement délégué (UE) 2020/687
+###### Art. 5[^10] Importation en provenance de zones infectées selon le règlement délégué (UE) 2020/687
 
-En dérogation à l’art. 2, al. 1, let. b, l’importation de produits animaux en provenance des zones infectées situées hors des zones réglementées dans le règlement d’exécution (UE) 2023/594[^10] est admise si ces produits peuvent quitter la zone infectée à des fins d’échanges intra-communautaires selon:
+En dérogation à l’art. 2, al. 1, let. b, l’importation de produits animaux en provenance des zones infectées situées hors des zones réglementées dans le règlement d’exécution (UE) 2023/594[^11] est admise si ces produits peuvent quitter la zone infectée à des fins d’échanges intra-communautaires selon:
 
-- a. le règlement délégué (UE) 2020/687[^11], et
+- a. le règlement délégué (UE) 2020/687[^12], et
 - b. les actes législatifs de l’UE visés à l’annexe, ch. 2.1.
 
-###### Art. 6[^12] Importation en provenance de zones réglementées selon le règlement délégué (UE) 2020/687
+###### Art. 6[^13] Importation en provenance de zones réglementées selon le règlement délégué (UE) 2020/687
 
-En dérogation à l’art. 2, al. 1, let. b, l’importation de produits animaux en provenance de zones réglementées situées hors des zones réglementées dans le règlement d’exécution (UE) 2023/594[^13] est admise si le règlement délégué (UE) 2020/687[^14] prévoit que ces produits peuvent quitter la zone réglementée à des fins d’échanges intra-communautaires.
+En dérogation à l’art. 2, al. 1, let. b, l’importation de produits animaux en provenance de zones réglementées situées hors des zones réglementées dans le règlement d’exécution (UE) 2023/594[^14] est admise si le règlement délégué (UE) 2020/687[^15] prévoit que ces produits peuvent quitter la zone réglementée à des fins d’échanges intra-communautaires.
 
 ###### Art. 7 Transit et exportation de sangliers vivant dans la nature
 
@@ -81,7 +81,7 @@ En dérogation à l’art. 2, al. 1, let. b, l’importation de produits animaux
 
 ###### Art. 8 Abrogation d’un autre acte
 
-L’ordonnance de l’OSAV du 18 décembre 2017 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d’importation, de transit et d’exportation avec les États membres de l’Union européenne, l’Islande et la Norvège[^15] est abrogée.
+L’ordonnance de l’OSAV du 18 décembre 2017 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d’importation, de transit et d’exportation avec les États membres de l’Union européenne, l’Islande et la Norvège[^16] est abrogée.
 
 ###### Art. 9 Entrée en vigueur
 
@@ -99,7 +99,7 @@ Les États membres de l’UE et les zones réglementées et les zones infectées
 
 | Acte de l’UE | Titre et date de publication de l’acte et dates de publication des actes modificateurs |
 |---|---|
-| Règlement d’exécution (UE) 2023/594 | Règlement d’exécution (UE) 2023/594 de la Commission du 16 mars 2023 établissant des mesures spéciales de lutte contre la peste porcine africaine et abrogeant le règlement d’exécution (UE) 2021/605, JO L 79 du 17.3.2023, p. 65; modifié en dernier lieu par le règlement d’exécution (UE) 2023/2469, JO L du 3.11.2023 |
+| Règlement d’exécution (UE) 2023/594 | Règlement d’exécution (UE) 2023/594 de la Commission du 16 mars 2023 établissant des mesures spéciales de lutte contre la peste porcine africaine et abrogeant le règlement d’exécution (UE) 2021/605, JO L 79 du 17.3.2023, p. 65; modifié en dernier lieu par le règlement d’exécution (UE) 2024/483, JO L, 2024/483, 6.2.2024 |
 
 ### 1.1 Zones réglementées figurant à l’annexe I du règlement d’exécution (UE) 2023/594
 
@@ -129,6 +129,8 @@ Lettonie
 
 Pologne
 
+Suède
+
 Slovaquie
 
 Tchéquie
@@ -145,6 +147,8 @@ Croatie
 
 Estonie
 
+Grèce
+
 Hongrie
 
 Italie
@@ -154,6 +158,8 @@ Lettonie
 Lituanie
 
 Pologne
+
+Suède
 
 Slovaquie
 
@@ -165,9 +171,7 @@ Des zones réglementées III ont été délimitées dans les États membres de l
 
 Allemagne
 
-Bulgarie
-
-Estonie
+Croatie
 
 Grèce
 
@@ -190,27 +194,19 @@ L’annexe II du règlement d’exécution (UE) 2023/594 classe certaines zones 
 
 ### États membres comprenant des zones infectées
 
-Des zones infectées ont été délimitées dans les États membres de l’UE suivants:
+Des zones infectées ont été délimitées dans l’État membre de l’UE suivant:
 
 Croatie
-
-Italie
-
-Suède
 
 ### États membres comprenant des zones réglementées
 
-Des zones réglementées ont été délimitées dans les États membres de l’UE suivants:
-
-Croatie
-
-Italie
+Aucune zone réglementée selon l’annexe II du règlement d’exécution (UE) 2023/594 n’a été délimitée dans les États membres de l’UE.
 
 ## 2 Zones infectées et zones réglementées selon le règlement délégué (UE) 2020/687
 
 ### 2.1 Zones infectées
 
-Aucune zone infectée selon le règlement délégué (UE) 2020/687[^16] n’a été délimitée dans les États membres de l’UE hors des zones mentionnées au ch. 1.
+Aucune zone infectée selon le règlement délégué (UE) 2020/687[^17] n’a été délimitée dans les États membres de l’UE hors des zones mentionnées au ch. 1.
 
 ### 2.2 Zones réglementées
 
@@ -219,16 +215,17 @@ Aucune zone réglementée selon le règlement délégué (UE) 2020/687 n’a ét
 [^1]: RS 916.40
 [^2]: RS 916.443.11
 [^3]: RS 817.190
-[^4]: Règlement d’exécution (UE) 2023/594 de la Commission du 16 mars 2023 établissant des mesures spéciales de lutte contre la peste porcine africaine et abrogeant le règlement d’exécution (UE) 2021/605, JO L 79 du 17.3.2023, p. 65; modifié en dernier lieu par le règlement d’exécution (UE) 2023/2469, JO L du 3.11.2023.
-[^5]: Règlement délégué (UE) 2020/687 de la Commission du 17 décembre 2019 complétant le règlement (UE) 2016/429 du Parlement européen et du Conseil en ce qui concerne les règles relatives à la prévention de certaines maladies répertoriées et à la lutte contre celles‑ci, JO L 174 du 3.6.2020, p. 64; modifié en dernier lieu par le règlement délégué (UE) 2023/751, JO L 100 du 13.4.2023, p. 7.
-[^6]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 10 nov. 2023, en vigueur depuis le 15 nov. 2023 (RO 2023 644).
-[^7]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 1er mai 2023, en vigueur depuis le 3 mai 2023 (RO 2023 212).
-[^8]: Voir note de bas de page relative à l’art. 2, al. 1, let. a.
-[^9]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 16 juin 2023, en vigueur depuis le 20 juin 2023 (RO 2023 298).
-[^10]: Cf. note de bas de page relative à l’art. 2, al. 1, let. a.
-[^11]: Cf. note de bas de page relative à l’art. 2, al. 1, let. b.
-[^12]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 1er mai 2023, en vigueur depuis le 3 mai 2023 (RO 2023 212).
-[^13]: Voir note de bas de page relative à l’art. 2, al. 1, let. a.
-[^14]: Voir note de bas de page relative à l’art. 2, al. 1, let. b.
-[^15]: [RO 2017 7647; 2018 2327, 3455, 3901; 2020 6405 ch. II; 2021 200]
-[^16]: Cf. note de bas de page relative à l’art. 2, al. 1, let. b.
+[^4]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 16 fév. 2024, en vigueur depuis le 21 fév. 2024 (RO 2024 77).
+[^5]: Règlement d’exécution (UE) 2023/594 de la Commission du 16 mars 2023 établissant des mesures spéciales de lutte contre la peste porcine africaine et abrogeant le règlement d’exécution (UE) 2021/605, JO L 79 du 17.3.2023, p. 65; modifié en dernier lieu par le règlement d’exécution (UE) 2024/483, JO L, 2024/483, 6.2.2024.
+[^6]: Règlement délégué (UE) 2020/687 de la Commission du 17 décembre 2019 complétant le règlement (UE) 2016/429 du Parlement européen et du Conseil en ce qui concerne les règles relatives à la prévention de certaines maladies répertoriées et à la lutte contre celles‑ci, JO L 174 du 3.6.2020, p. 64; modifié en dernier lieu par le règlement délégué (UE) 2023/751, JO L 100 du 13.4.2023, p. 7.
+[^7]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 10 nov. 2023, en vigueur depuis le 15 nov. 2023 (RO 2023 644).
+[^8]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 1er mai 2023, en vigueur depuis le 3 mai 2023 (RO 2023 212).
+[^9]: Voir note de bas de page relative à l’art. 2, al. 1, let. a.
+[^10]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 16 juin 2023, en vigueur depuis le 20 juin 2023 (RO 2023 298).
+[^11]: Cf. note de bas de page relative à l’art. 2, al. 1, let. a.
+[^12]: Cf. note de bas de page relative à l’art. 2, al. 1, let. b.
+[^13]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 1er mai 2023, en vigueur depuis le 3 mai 2023 (RO 2023 212).
+[^14]: Voir note de bas de page relative à l’art. 2, al. 1, let. a.
+[^15]: Voir note de bas de page relative à l’art. 2, al. 1, let. b.
+[^16]: [RO 2017 7647; 2018 2327, 3455, 3901; 2020 6405 ch. II; 2021 200]
+[^17]: Cf. note de bas de page relative à l’art. 2, al. 1, let. b
