@@ -4,8 +4,8 @@ sr: "0.672.923.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/299"
 title: "Abkommen vom 5. Mai 1997 zwischen der Schweiz und Kanada zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (mit Auslegungsprotokoll und Briefwechsel)"
 lang: "de"
-version: "2013-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/299/20131031/de/xml/fedlex-data-admin-ch-eli-cc-2002-299-20131031-de-xml-2.xml"
+version: "2024-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/299/20240221/de/xml/fedlex-data-admin-ch-eli-cc-2002-299-20240221-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Abkommen <br>zwischen der Schweiz und Kanada <br>zur Vermeidung der Doppelbesteu
 
 Abgeschlossen am 5. Mai 1997 <br>Von der Bundesversammlung genehmigt am 19. Dezember 1997[^1] <br>Ratifikationsurkunden ausgetauscht am 21. April 1998 <br>In Kraft getreten am 21. April 1998
 
-(Stand am 31. Oktober 2013)
+(Stand am 21. Februar 2024)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung von Kanada,
 
@@ -37,7 +37,9 @@ Dieses Abkommen gilt für Personen, die in einem Vertragsstaat oder in beiden Ve
 
 <sup>2.</sup> Als Steuern vom Einkommen und vom Vermögen gelten alle Steuern, die vom Gesamteinkommen, vom Gesamtvermögen oder von Teilen des Einkommens oder des Vermögens erhoben werden, einschliesslich der Steuern vom Gewinn aus der Veräusserung beweglichen oder unbeweglichen Vermögens sowie der Steuern vom Vermögenszuwachs.
 
-<sup>3.</sup> Zu den bestehenden Steuern, für die das Abkommen gilt, gehören insbesondere
+<sup>3.</sup>
+
+Zu den bestehenden Steuern, für die das Abkommen gilt, gehören insbesondere:
 
 - a) in Kanada: <br> die von der kanadischen Regierung auf Grund des Einkommenssteuergesetzes erhobenen Steuern,
 - (im Folgenden als «kanadische Steuer» bezeichnet);
@@ -168,21 +170,25 @@ Ungeachtet der vorstehenden Bestimmungen dieses Artikels gelten nicht als Betrie
 
 <sup>3.</sup> Die Absätze 1 und 2 gelten auch für die in diesen Absätzen genannten Gewinne eines Unternehmens eines Vertragsstaates aus der Beteiligung an einem Pool, einer Betriebsgemeinschaft oder einer internationalen Betriebsstelle.
 
-<sup>4.</sup> In diesem Artikel,
+<sup>4.</sup>
+
+In diesem Artikel:
 
 - a) umfasst der Ausdruck «Gewinne» Zinsen auf Mitteln, die unmittelbar aus dem Betrieb von Schiffen oder Luftfahrzeugen im internationalen Verkehr stammen, sofern diese Zinsen Nebeneinkünfte darstellen;
 - b)
   umfasst der Ausdruck «Betrieb von Schiffen oder Luftfahrzeugen im internationalen Verkehr» durch eine Person:
-  - (i) die Vercharterung oder Vermietung von Schiffen oder Luftfahrzeugen und
-  - (ii) die Vermietung von Containern und ähnlichen Ausrüstungen
+  - (i) die Vercharterung oder Vermietung von Schiffen oder Luftfahrzeugen, und
+  - (ii) die Vermietung von Containern und ähnlichen Ausrüstungen,
 - durch diese Person, sofern diese Vercharterung oder Vermietung eine Nebentätigkeit zum Betrieb von Schiffen oder Luftfahrzeugen im internationalen Verkehr durch diese Person darstellt.
 
 ###### Art. 9 Verbundene Unternehmen
 
-<sup>1.</sup> Wenn
+<sup>1.</sup>
 
-- a) ein Unternehmen eines Vertragsstaats unmittelbar oder mittelbar an der Geschäftsleitung, der Kontrolle oder dem Kapital eines Unternehmens des anderen Vertragsstaats beteiligt ist oder
-- b) dieselben Personen unmittelbar oder mittelbar an der Geschäftsleitung, der Kontrolle oder dem Kapital eines Unternehmens eines Vertragsstaats und eines Unternehmens des anderen Vertragsstaats beteiligt sind
+Wenn:
+
+- a) ein Unternehmen eines Vertragsstaats unmittelbar oder mittelbar an der Geschäftsleitung, der Kontrolle oder dem Kapital eines Unternehmens des anderen Vertragsstaats beteiligt ist; oder
+- b) dieselben Personen unmittelbar oder mittelbar an der Geschäftsleitung, der Kontrolle oder dem Kapital eines Unternehmens eines Vertragsstaats und eines Unternehmens des anderen Vertragsstaats beteiligt sind,
 
 und in diesen Fällen die beiden Unternehmen in ihren kaufmännischen oder finanziellen Beziehungen an vereinbarte oder auferlegte Bedingungen gebunden sind, die von denen abweichen, die unabhängige Unternehmen miteinander vereinbaren würden, so dürfen die Gewinne, die eines der Unternehmen ohne diese Bedingungen erzielt hätte, wegen dieser Bedingungen aber nicht erzielt hat, den Gewinnen dieses Unternehmens zugerechnet und entsprechend besteuert werden.
 
@@ -198,7 +204,7 @@ und in diesen Fällen die beiden Unternehmen in ihren kaufmännischen oder finan
 
 Diese Dividenden können jedoch auch in dem Vertragsstaat, in dem die die Dividenden zahlende Gesellschaft ansässig ist, nach dem Recht dieses Staates besteuert werden; die Steuer darf aber, wenn der Empfänger der Dividenden der Nutzungsberechtigte ist, nicht übersteigen:
 
-- a) 5 vom Hundert des Bruttobetrags der Dividenden, wenn der Nutzungsberechtigte eine Gesellschaft ist, die über mindestens 10 vom Hundert der Stimmrechte und des Kapitals der die Dividenden zahlenden Gesellschaft verfügt;
+- a)[^8] 5 vom Hundert des Bruttobetrags der Dividenden, wenn der Nutzungsberechtigte eine Gesellschaft ist, die unmittelbar oder mittelbar über mindestens 10 vom Hundert der Stimmrechte und des Kapitals der die Dividenden zahlenden Gesellschaft verfügt;
 - b) 15 vom Hundert des Bruttobetrags der Dividenden in allen anderen Fällen.
 
 Dieser Absatz berührt nicht die Besteuerung der Gesellschaft in Bezug auf die Gewinne, aus denen die Dividenden gezahlt werden.
@@ -231,8 +237,8 @@ Ungeachtet aller sonstigen Bestimmungen dieses Abkommens kann Kanada die den in 
 - b) aller Steuern, die in Kanada auf diesen Gewinnen erhoben werden, ausgenommen die in diesem Absatz erwähnte zusätzliche Steuer;
 - c) der in Kanada reinvestierten Gewinne, wobei Einverständnis darüber besteht, dass dieser Abzugsbetrag nach den gegenwärtig geltenden Bestimmungen des kanadischen Rechts über die Ermittlung des Abzugs für Anlagen in kanadischen Vermögenswerten und nach späteren Änderungen dieser Bestimmungen, die den allgemeinen Grundsatz dieser Bestimmung nicht beeinträchtigen sollen, berechnet wird; und
 - d) fünfhunderttausend kanadischer Dollars (Can$ 500 000) abzüglich aller Beträge, die
-  - (i) von der Gesellschaft oder
-  - (ii) von einer mit ihr verbundenen Person auf Grund einer gleichen oder ähnlichen Geschäftstätigkeit wie diejenige der Gesellschaft
+  - (i) von der Gesellschaft, oder
+  - (ii) von einer mit ihr verbundenen Person auf Grund einer gleichen oder ähnlichen Geschäftstätigkeit wie diejenige der Gesellschaft;
 - nach diesem Buchstaben d) abgezogen worden sind; im Sinne dieses Buchstabens d) gilt eine Gesellschaft als mit einer anderen Gesellschaft verbunden, wenn eine Gesellschaft die andere unmittelbar oder mittelbar beherrscht oder wenn beide Gesellschaften unmittelbar oder mittelbar von derselben Person oder denselben Personen beherrscht werden, oder wenn die Preisgestaltung zwischen den beiden Gesellschaften nicht den Gesetzen des freien Marktes folgt.
 
 Die Bestimmungen dieses Absatzes sind auch anzuwenden auf Einkünfte, die eine Gesellschaft, die mit Grundstücken handelt, aus der Veräusserung von in Kanada gelegenem unbeweglichem Vermögen erzielt, selbst wenn sie in Kanada keine Betriebsstätte hat, soweit diese Einkünfte nach Artikel 6 oder nach Artikel 13 Absatz 1 in Kanada besteuert werden können.
@@ -245,17 +251,17 @@ Die Bestimmungen dieses Absatzes sind auch anzuwenden auf Einkünfte, die eine G
 
 <sup>2.</sup> Diese Zinsen können jedoch auch in dem Vertragsstaat, aus dem sie stammen, nach dem Recht dieses Staates besteuert werden; die Steuer darf aber, wenn der Empfänger der Zinsen der Nutzungsberechtigte ist, 10 vom Hundert des Bruttobetrags der Zinsen nicht übersteigen.
 
-3.[^8] Ungeachtet von Absatz 2:
+3.[^9] Ungeachtet von Absatz 2:
 
 - a) können Zinsen, die aus der Schweiz stammen und an eine in Kanada ansässige Person gezahlt werden, nur in Kanada besteuert werden, wenn sie für ein von der ‹Export Development Canada› gewährtes, garantiertes oder versichertes Darlehen oder für einen von dieser Stelle genehmigten, garantierten oder versicherten Kredit gezahlt werden;
 - b) können Zinsen, die aus Kanada stammen und an eine in der Schweiz ansässige Person gezahlt werden, nur in der Schweiz besteuert werden, wenn sie für ein von der Schweizerischen Exportrisikoversicherung gewährtes, garantiertes oder versichertes Darlehen oder für einen von dieser Stelle genehmigten, garantierten oder versicherten Kredit gezahlt werden;
 - c) sind Zinsen, die aus einem Vertragsstaat stammen und an eine im anderen Vertragsstaat ansässige Person gezahlt werden, von der Besteuerung im erstgenannten Staat ausgenommen, wenn der Nutzungsberechtigte der Zinsen im anderen Vertragsstaat ansässig und nicht mit dem Schuldner der Zinsen verbunden ist.
 
-4.[^9] Im Sinne dieses Artikels gilt eine Person als mit einer anderen Person verbunden, wenn eine dieser Personen unmittelbar oder mittelbar an der Verwaltung oder Überwachung der anderen Person beteiligt ist oder wenn eine dritte Person unmittelbar oder mittelbar an der Verwaltung oder Überwachung dieser beiden Personen beteiligt ist.
+4.[^10] Im Sinne dieses Artikels gilt eine Person als mit einer anderen Person verbunden, wenn eine dieser Personen unmittelbar oder mittelbar an der Verwaltung oder Überwachung der anderen Person beteiligt ist oder wenn eine dritte Person unmittelbar oder mittelbar an der Verwaltung oder Überwachung dieser beiden Personen beteiligt ist.
 
 <sup>5.</sup> Der in diesem Artikel verwendete Ausdruck «Zinsen» bedeutet Einkünfte aus Forderungen jeder Art, auch wenn die Forderungen durch Pfandrechte an Grundstücken gesichert sind, und insbesondere Einkünfte aus öffentlichen Anleihen und aus Obligationen einschliesslich der damit verbundenen Aufgelder und der Gewinne aus Losanleihen, sowie andere Einkünfte, die nach dem Recht des Staates, aus dem sie stammen, Einkünften aus Darlehen gleichgestellt sind; er umfasst jedoch nicht die in den Artikeln 8 oder 10 behandelten Einkünfte.
 
-6.[^10] Die Absätze 1, 2 und 3 sind nicht anzuwenden, wenn der in einem Vertragsstaat ansässige Nutzungsberechtigte im anderen Vertragsstaat, aus dem die Zinsen stammen, eine gewerbliche Tätigkeit durch eine dort gelegene Betriebsstätte oder eine selbständige Arbeit durch eine dort gelegene feste Einrichtung ausübt und die Forderung, für die die Zinsen gezahlt werden, tatsächlich zu dieser Betriebsstätte oder festen Einrichtung gehört. In diesem Fall ist Artikel 7 beziehungsweise Artikel 14 anzuwenden.
+6.[^11] Die Absätze 1, 2 und 3 sind nicht anzuwenden, wenn der in einem Vertragsstaat ansässige Nutzungsberechtigte im anderen Vertragsstaat, aus dem die Zinsen stammen, eine gewerbliche Tätigkeit durch eine dort gelegene Betriebsstätte oder eine selbständige Arbeit durch eine dort gelegene feste Einrichtung ausübt und die Forderung, für die die Zinsen gezahlt werden, tatsächlich zu dieser Betriebsstätte oder festen Einrichtung gehört. In diesem Fall ist Artikel 7 beziehungsweise Artikel 14 anzuwenden.
 
 <sup>7.</sup> Zinsen gelten dann als aus einem Vertragsstaat stammend, wenn der Schuldner dieser Staat selbst, eine seiner politischen Unterabteilungen oder lokalen Körperschaften oder eine in diesem Staat ansässige Person ist. Hat aber der Schuldner der Zinsen, ohne Rücksicht darauf, ob er in einem Vertragsstaat ansässig ist oder nicht, in einem Vertragsstaat eine Betriebsstätte oder eine feste Einrichtung und ist die Schuld, für die die Zinsen gezahlt werden, für Zwecke der Betriebsstätte oder der festen Einrichtung eingegangen worden und trägt die Betriebsstätte oder die feste Einrichtung die Zinsen, so gelten die Zinsen als aus dem Staat stammend, in dem die Betriebsstätte oder die feste Einrichtung liegt.
 
@@ -272,8 +278,8 @@ Die Bestimmungen dieses Absatzes sind auch anzuwenden auf Einkünfte, die eine G
 Ungeachtet des Absatzes 2 können:
 
 - a) Lizenzgebühren für Urheberrechte und andere ähnliche Vergütungen für die Herstellung oder Wiedergabe literarischer, dramatischer, musikalischer oder anderer künstlerischer Werke (ausgenommen jedoch Lizenzgebühren für kinematographische Filme oder für Filme, Bildaufzeichnungen oder andere Wiedergabemittel für das Fernsehen);
-- b) Lizenzgebühren für die Benutzung oder für das Recht auf Benutzung von Computersoftware; und,
-- c)[^11] Lizenzgebühren für die Benutzung oder das Recht auf Benutzung von Patenten oder für die Mitteilung gewerblicher, kaufmännischer oder wissenschaftlicher Erfahrung (ausgenommen der Mitteilung auf Grund eines Miet- oder Franchisingvertrages),
+- b) Lizenzgebühren für die Benutzung oder für das Recht auf Benutzung von Computersoftware; und
+- c)[^12] Lizenzgebühren für die Benutzung oder das Recht auf Benutzung von Patenten oder für die Mitteilung gewerblicher, kaufmännischer oder wissenschaftlicher Erfahrung (ausgenommen der Mitteilung auf Grund eines Miet- oder Franchisingvertrages),
 
 die aus einem Vertragsstaat stammen und an eine im anderen Vertragsstaat ansässige Person gezahlt werden, die nutzungsberechtigter Empfänger der Lizenzgebühren ist, nur in diesem anderen Staat besteuert werden.
 
@@ -313,12 +319,12 @@ bezieht, können in diesem anderen Staat besteuert werden. Im Sinne dieses Absat
 
 <sup>6.</sup> Gewinne aus der Veräusserung des in den Absätzen 1, 2, 3 und 4 nicht genannten Vermögens können nur in dem Vertragsstaat besteuert werden, in dem der Veräusserer ansässig ist.
 
-7.[^12] Absatz 6 berührt nicht das Recht Kanadas, die von einer in der Schweiz ansässigen natürlichen Person aus der Veräusserung von Vermögen anderer Art als nach Absatz 8 erzielten Gewinne nach seinen Rechtsvorschriften zu besteuern, wenn der Veräusserer:
+7.[^13] Absatz 6 berührt nicht das Recht Kanadas, die von einer in der Schweiz ansässigen natürlichen Person aus der Veräusserung von Vermögen anderer Art als nach Absatz 8 erzielten Gewinne nach seinen Rechtsvorschriften zu besteuern, wenn der Veräusserer:
 
 - a) die kanadische Staatsangehörigkeit besitzt oder vor der Veräusserung des Vermögens während mindestens fünfzehn Jahren in Kanada ansässig gewesen ist; und
 - b) im Laufe von fünf dieser Veräusserung unmittelbar vorangehenden Jahren zu irgendeinem Zeitpunkt in Kanada ansässig gewesen ist.
 
-8.[^13] Wird eine natürliche Person, die ihren Wohnsitz in einem Vertragsstaat aufgibt und unmittelbar darauf im anderen Vertragsstaat ansässig wird, für Zwecke der Besteuerung im erstgenannten Staat so behandelt, als habe sie Vermögen veräussert (nachstehend als ‹angenommene Veräusserung› bezeichnet), und wird sie in diesem Staat entsprechend besteuert, so kann diese Person verlangen, dass sie für Zwecke der Besteuerung im anderen Staat so behandelt wird, als habe sie, unmittelbar bevor sie dort ansässig wurde, dieses Vermögen zum Verkehrswert im Zeitpunkt der angenommenen Veräusserung oder zu einem von ihr im Zeitpunkt der tatsächlichen Veräusserung als Erlös aus einer angenommenen Veräusserung im erstgenannten Staat bezeichneten Betrag – je nachdem, welcher Betrag niedriger ist – veräussert und zurückgekauft. Diese Bestimmung findet jedoch weder Anwendung auf Vermögen, wenn ein unmittelbar bevor die Person im anderen Staat ansässig wurde erzielter Veräusserungsgewinn in diesem anderen Staat besteuert werden kann, noch auf unbewegliches Vermögen, das in einem dritten Staat liegt.
+8.[^14] Wird eine natürliche Person, die ihren Wohnsitz in einem Vertragsstaat aufgibt und unmittelbar darauf im anderen Vertragsstaat ansässig wird, für Zwecke der Besteuerung im erstgenannten Staat so behandelt, als habe sie Vermögen veräussert (nachstehend als ‹angenommene Veräusserung› bezeichnet), und wird sie in diesem Staat entsprechend besteuert, so kann diese Person verlangen, dass sie für Zwecke der Besteuerung im anderen Staat so behandelt wird, als habe sie, unmittelbar bevor sie dort ansässig wurde, dieses Vermögen zum Verkehrswert im Zeitpunkt der angenommenen Veräusserung oder zu einem von ihr im Zeitpunkt der tatsächlichen Veräusserung als Erlös aus einer angenommenen Veräusserung im erstgenannten Staat bezeichneten Betrag – je nachdem, welcher Betrag niedriger ist – veräussert und zurückgekauft. Diese Bestimmung findet jedoch weder Anwendung auf Vermögen, wenn ein unmittelbar bevor die Person im anderen Staat ansässig wurde erzielter Veräusserungsgewinn in diesem anderen Staat besteuert werden kann, noch auf unbewegliches Vermögen, das in einem dritten Staat liegt.
 
 ###### Art. 14 Selbständige Arbeit
 
@@ -334,8 +340,8 @@ bezieht, können in diesem anderen Staat besteuert werden. Im Sinne dieses Absat
 
 Ungeachtet des Absatzes 1 können Vergütungen, die eine in einem Vertragsstaat ansässige Person für eine im anderen Vertragsstaat ausgeübte unselbständige Arbeit bezieht, nur im erstgenannten Staat besteuert werden, wenn:
 
-- a) der Empfänger sich im anderen Staat insgesamt nicht länger als 183 Tage während des betreffenden Steuerjahres aufhält, und
-- b) die Vergütungen von einem Arbeitgeber oder für einen Arbeitgeber gezahlt werden, der nicht im anderen Staat ansässig ist, und
+- a) der Empfänger sich im anderen Staat insgesamt nicht länger als 183 Tage während des betreffenden Steuerjahres aufhält; und
+- b) die Vergütungen von einem Arbeitgeber oder für einen Arbeitgeber gezahlt werden, der nicht im anderen Staat ansässig ist; und
 - c) die Vergütungen nicht von einer Betriebsstätte oder einer festen Einrichtung getragen werden, die der Arbeitgeber im anderen Staat hat.
 
 <sup>3.</sup> Ungeachtet der vorstehenden Bestimmungen dieses Artikels können Vergütungen für unselbständige Arbeit, die an Bord eines Schiffes oder Luftfahrzeuges ausgeübt wird, das ein Unternehmen eines Vertragsstaates im internationalen Verkehr betreibt, in diesem Staat besteuert werden.
@@ -354,7 +360,7 @@ Aufsichtsrats- oder Verwaltungsratsvergütungen und ähnliche Zahlungen, die ein
 
 ###### Art. 18 Ruhegehälter und Renten
 
-1.[^14] Ruhegehälter und Renten, die aus einem Vertragsstaat stammen und an eine im anderen Vertragsstaat ansässige Person gezahlt werden, einschliesslich der Zahlungen aufgrund der Sozialversicherungsgesetzgebung eines Vertragsstaats, können in dem Staat, aus dem sie stammen, nach dem Recht dieses Staates besteuert werden. Die Steuer auf wiederkehrenden Ruhegehalts- oder Rentenzahlungen (mit Ausnahme der Pauschalzahlungen anlässlich der Abtretung, der Annullierung, des Rückkaufs, des Verkaufs oder einer anderen Form der Veräusserung einer Rente sowie der Zahlungen aufgrund eines Rentenvertrags, dessen Kosten ganz oder teilweise bei der Berechnung des Einkommens der Person, die den Vertrag erworben hat, abgezogen werden konnten) darf aber 15 vom Hundert des Bruttobetrags der Zahlung nicht übersteigen.
+1.[^15] Ruhegehälter und Renten, die aus einem Vertragsstaat stammen und an eine im anderen Vertragsstaat ansässige Person gezahlt werden, einschliesslich der Zahlungen aufgrund der Sozialversicherungsgesetzgebung eines Vertragsstaats, können in dem Staat, aus dem sie stammen, nach dem Recht dieses Staates besteuert werden. Die Steuer auf wiederkehrenden Ruhegehalts- oder Rentenzahlungen (mit Ausnahme der Pauschalzahlungen anlässlich der Abtretung, der Annullierung, des Rückkaufs, des Verkaufs oder einer anderen Form der Veräusserung einer Rente sowie der Zahlungen aufgrund eines Rentenvertrags, dessen Kosten ganz oder teilweise bei der Berechnung des Einkommens der Person, die den Vertrag erworben hat, abgezogen werden konnten) darf aber 15 vom Hundert des Bruttobetrags der Zahlung nicht übersteigen.
 
 <sup>2.</sup>
 
@@ -388,7 +394,7 @@ Zahlungen, die ein Student, Praktikant oder Lehrling, der sich in einem Vertrags
 
 ###### Art. 22 Vermeidung der Doppelbesteuerung
 
-1.[^15] In Kanada wird die Doppelbesteuerung wie folgt vermieden:
+1.[^16] In Kanada wird die Doppelbesteuerung wie folgt vermieden:
 
 - a) Nach Massgabe der gegenwärtig geltenden kanadischen Gesetzgebung über die Anrechnung der in einem Land ausserhalb Kanadas gezahlten Steuer auf die in Kanada zu zahlende Steuer und der späteren Änderungen dieser Gesetzgebung – die die allgemeinen Grundsätze dieser Bestimmung nicht beeinträchtigen sollen – und sofern das kanadische Recht nicht eine weitergehende Anrechnung oder Entlastung vorsieht, wird die auf aus der Schweiz stammenden Gewinnen oder Einkünften in der Schweiz zu zahlende Steuer auf die für die gleichen Gewinne oder Einkünfte zu zahlende kanadische Steuer angerechnet.
 - b) Erzielt eine in der Schweiz ansässige Person Gewinne, mit denen sich Artikel 13 Absatz 7 befasst und die in Kanada besteuert werden können, so rechnet Kanada nach Massgabe der gegenwärtig geltenden kanadischen Gesetzgebung über die Anrechnung der in einem Land ausserhalb Kanadas gezahlten Steuer auf die in Kanada zu zahlende Steuer und der späteren Änderungen dieser Gesetzgebung – die die allgemeinen Grundsätze dieser Bestimmung nicht beeinträchtigen sollen – die von dieser Person auf diesen Gewinnen in der Schweiz zu zahlende Steuer der für die gleichen Gewinne zu zahlenden kanadischen Steuer an.
@@ -425,31 +431,31 @@ In der Schweiz wird die Doppelbesteuerung wie folgt vermieden:
 
 ###### Art. 24 Verständigungsverfahren
 
-1.[^16] Ist eine Person der Auffassung, dass Massnahmen eines Vertragsstaats oder beider Vertragsstaaten für sie zu einer Besteuerung führen oder führen werden, die diesem Abkommen nicht entspricht, so kann sie unbeschadet der nach dem innerstaatlichen Recht dieser Staaten vorgesehenen Rechtsmittel der zuständigen Behörde des Vertragsstaates, in dem sie ansässig ist, einen schriftlich begründeten Antrag auf Überprüfung dieser Besteuerung einreichen. Um zugelassen zu werden, muss dieser Antrag innerhalb von drei Jahren ab der ersten Mitteilung der Massnahme, die zu einer dem Abkommen nicht entsprechenden Besteuerung führt, unterbreitet werden.
+1.[^17] Ist eine Person der Auffassung, dass Massnahmen eines Vertragsstaats oder beider Vertragsstaaten für sie zu einer Besteuerung führen oder führen werden, die diesem Abkommen nicht entspricht, so kann sie unbeschadet der nach dem innerstaatlichen Recht dieser Staaten vorgesehenen Rechtsmittel der zuständigen Behörde des Vertragsstaates, in dem sie ansässig ist, einen schriftlich begründeten Antrag auf Überprüfung dieser Besteuerung einreichen. Um zugelassen zu werden, muss dieser Antrag innerhalb von drei Jahren ab der ersten Mitteilung der Massnahme, die zu einer dem Abkommen nicht entsprechenden Besteuerung führt, unterbreitet werden.
 
-2.[^17] Hält die in Absatz 1 genannte zuständige Behörde die Einwendung für begründet und ist sie selbst nicht in der Lage, eine befriedigende Lösung herbeizuführen, so wird sie sich bemühen, den Fall durch Verständigung mit der zuständigen Behörde des anderen Vertragsstaats so zu regeln, dass eine dem Abkommen nicht entsprechende Besteuerung vermieden wird. Die Verständigungsregelung ist ungeachtet der Fristen des innerstaatlichen Rechts der Vertragsstaaten durchzuführen.
+2.[^18] Hält die in Absatz 1 genannte zuständige Behörde die Einwendung für begründet und ist sie selbst nicht in der Lage, eine befriedigende Lösung herbeizuführen, so wird sie sich bemühen, den Fall durch Verständigung mit der zuständigen Behörde des anderen Vertragsstaats so zu regeln, dass eine dem Abkommen nicht entsprechende Besteuerung vermieden wird. Die Verständigungsregelung ist ungeachtet der Fristen des innerstaatlichen Rechts der Vertragsstaaten durchzuführen.
 
-3.[^18] Ein Vertragsstaat soll die Steuerbemessungsgrundlage einer in einem der beiden Vertragsstaaten ansässigen Person nicht durch Einbezug von Einkünften erhöhen, die bereits im anderen Vertragsstaat besteuert worden sind, wenn die in seinem internen Recht vorgesehenen Fristen abgelaufen sind und keinesfalls wenn seit dem Ende der Steuerperiode, in der die betreffenden Einkünfte erzielt worden sind, mehr als sechs Jahre verflossen sind. Dieser Absatz ist in Fällen von Betrug oder vorsätzlicher Unterlassung nicht anzuwenden.
+3.[^19] Ein Vertragsstaat soll die Steuerbemessungsgrundlage einer in einem der beiden Vertragsstaaten ansässigen Person nicht durch Einbezug von Einkünften erhöhen, die bereits im anderen Vertragsstaat besteuert worden sind, wenn die in seinem internen Recht vorgesehenen Fristen abgelaufen sind und keinesfalls wenn seit dem Ende der Steuerperiode, in der die betreffenden Einkünfte erzielt worden sind, mehr als sechs Jahre verflossen sind. Dieser Absatz ist in Fällen von Betrug oder vorsätzlicher Unterlassung nicht anzuwenden.
 
 <sup>4.</sup>
 
-Die zuständigen Behörden der Vertragsstaaten werden sich bemühen, Schwierigkeiten oder Zweifel, die bei der Auslegung oder Anwendung des Abkommens entstehen, in gegenseitigem Einvernehmen zu beseitigen. Insbesondere können sich die zuständigen Behörden der Vertragsstaaten konsultieren, um eine Einigung herbeizuführen:
+Die zuständigen Behörden der Vertragsstaaten werden sich bemühen, Schwierigkeiten oder Zweifel, die bei der Auslegung oder Anwendung des Abkommens entstehen, in gegenseitigem Einvernehmen zu beseitigen. Insbesondere können sich die <br>zuständigen Behörden der Vertragsstaaten konsultieren, um eine Einigung herbeizuführen:
 
 - a) über die übereinstimmende Zurechnung von Gewinnen an eine in einem Vertragsstaat ansässige Person und an ihre im anderen Vertragsstaat gelegene Betriebsstätte;
 - b) über die übereinstimmende Zurechnung von Einkünften an eine in einem Vertragsstaat ansässige Person und an eine verbundene Person im Sinne des Artikels 9.
 
 <sup>5.</sup> Die zuständigen Behörden der Vertragsstaaten können gemeinsam darüber beraten, wie eine Doppelbesteuerung in Fällen, die in dem Abkommen nicht behandelt sind, vermieden werden kann.
 
-6.[^19] Wenn:
+6.[^20] Wenn:
 
 - a) eine Person der zuständigen Behörde eines Vertragsstaats nach Absatz 1 einen Fall auf der Grundlage unterbreitet hat, dass die Massnahmen eines Vertragsstaats oder beider Vertragsstaaten für sie zu einer Besteuerung geführt haben, die diesem Abkommen nicht entspricht; und
 - b) die zuständigen Behörden nicht in der Lage sind, eine einvernehmliche Lösung im Sinne des Absatzes 2 innerhalb von drei Jahren ab dem Zeitpunkt, an dem die beiden zuständigen Behörden die für die Vornahme einer materiellen Beurteilung im Rahmen eines Verständigungsverfahrens erforderlichen Informationen erhalten haben, oder ab einem anderen unter den zuständigen Behörden vereinbarten Zeitpunkt herbeizuführen;
 
 so sind alle ungelösten Streitpunkte dieses Falles einem Schiedsverfahren zuzuleiten. Das Schiedsverfahren ist nach den Regeln und Verfahrensbestimmungen durchzuführen, welche die Vertragsstaaten in einem auf diplomatischem Weg ausgetauschten Notenwechsel vereinbaren. Diese ungelösten Streitpunkte dürfen jedoch dann nicht einem Schiedsverfahren zugeleitet werden, wenn in dieser Angelegenheit bereits eine Entscheidung durch ein Gericht oder ein Verwaltungsgericht eines der beiden Staaten ergangen ist. Sofern nicht eine Person, deren Besteuerung vom Schiedsspruch unmittelbar betroffen ist, den Schiedsspruch ablehnt, ist dieser für beide Vertragsstaaten bindend und gilt als Verständigungslösung im Sinne dieses Artikels.
 
-7.[^20] Absatz 6 findet Anwendung auf die ungelösten Rechtsfragen, die unter die Artikel 5, 7 und 9 sowie unter weitere, zu einem späteren Zeitpunkt unter den zuständigen Behörden vereinbarte Bestimmungen fallen.
+7.[^21] Absatz 6 findet Anwendung auf die ungelösten Rechtsfragen, die unter die Artikel 5, 7 und 9 sowie unter weitere, zu einem späteren Zeitpunkt unter den zuständigen Behörden vereinbarte Bestimmungen fallen.
 
-###### Art. 25[^21] Informationsaustausch
+###### Art. 25[^22] Informationsaustausch
 
 <sup>1.</sup> Die zuständigen Behörden der Vertragsstaaten tauschen die Informationen aus, die zur Durchführung dieses Abkommens oder zur Anwendung oder Durchsetzung des innerstaatlichen Rechts betreffend die unter das Abkommen fallenden Steuern voraussichtlich erheblich sind, soweit die diesem Recht entsprechende Besteuerung nicht dem Abkommen widerspricht. Der Informationsaustausch ist durch Artikel 1 nicht eingeschränkt.
 
@@ -495,7 +501,7 @@ Die von einer natürlichen Person oder für eine natürliche Person, die in eine
 - a) diese natürliche Person, unmittelbar bevor sie im erstgenannten Staat ansässig wurde oder dort vorübergehend Aufenthalt nahm, regelmässig Beiträge an diese Pensionskasse entrichtete; und
 - b) die zuständige Behörde des erstgenannten Staates anerkennt, dass diese Pensionskasse einer in diesem Staat steuerlich anerkannten Pensionskasse entspricht.
 
-<sup>5.</sup> Im Sinne von Artikel XXII Absatz 3 (Konsultationen) des Allgemeinen Abkommens über den Handel mit Dienstleistungen[^22] besteht Einigkeit zwischen den Vertragsstaaten, dass, ungeachtet jener Bestimmung, eine Meinungsverschiedenheit über die Frage, ob eine Massnahme unter den Anwendungsbereich dieses Abkommens fällt, nur mit Zustimmung beider Vertragsstaaten im Sinne jener Bestimmung vor den Rat für den Handel mit Dienstleistungen gebracht werden kann. Zweifel über die Auslegung dieses Absatzes sind in Anwendung von Artikel 24 Absatz 4, oder, wenn eine Einigung nicht zustande kommt, auf Grund eines anderen von den beiden Vertragsstaaten vereinbarten Verfahrens zu beseitigen.
+<sup>5.</sup> Im Sinne von Artikel XXII Absatz 3 (Konsultationen) des Allgemeinen Abkommens über den Handel mit Dienstleistungen[^23] besteht Einigkeit zwischen den Vertragsstaaten, dass, ungeachtet jener Bestimmung, eine Meinungsverschiedenheit über die Frage, ob eine Massnahme unter den Anwendungsbereich dieses Abkommens fällt, nur mit Zustimmung beider Vertragsstaaten im Sinne jener Bestimmung vor den Rat für den Handel mit Dienstleistungen gebracht werden kann. Zweifel über die Auslegung dieses Absatzes sind in Anwendung von Artikel 24 Absatz 4, oder, wenn eine Einigung nicht zustande kommt, auf Grund eines anderen von den beiden Vertragsstaaten vereinbarten Verfahrens zu beseitigen.
 
 ###### Art. 28 Inkrafttreten
 
@@ -508,7 +514,7 @@ Das Abkommen tritt mit dem Austausch der Ratifikationsurkunden in Kraft, und sei
 - a) in Bezug auf die an der Quelle erhobene Steuer auf die Beträge, die am oder nach dem 1. Januar des Jahres, in dem das Abkommen in Kraft getreten ist, an nicht ansässige Personen gezahlt oder gutgeschrieben werden; und
 - b) in Bezug auf die übrigen Steuern auf die Steuerjahre, die am oder nach dem 1. Januar des Jahres, in dem das Abkommen in Kraft getreten ist, beginnen.
 
-<sup>3.</sup> Die Bestimmungen des am 20. August 1976[^23] in Bern unterzeichneten Abkommens zwischen Kanada und der Schweiz zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen finden nicht mehr Anwendung auf Steuern, auf die dieses Abkommen nach Absatz 2 anzuwenden ist.
+<sup>3.</sup> Die Bestimmungen des am 20. August 1976[^24] in Bern unterzeichneten Abkommens zwischen Kanada und der Schweiz zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen finden nicht mehr Anwendung auf Steuern, auf die dieses Abkommen nach Absatz 2 anzuwenden ist.
 
 ###### Art. 29 Kündigung
 
@@ -548,7 +554,7 @@ Absatz 3 Buchstabe c ist nicht anzuwenden, wenn der für eine Schuldverpflichtun
 - d) Obwohl Artikel 25 des Abkommens die für den Informationsaustausch möglichen Verfahrensweisen nicht einschränkt, sind die Vertragsstaaten nicht verpflichtet, Informationen auf automatischer oder spontaner Basis auszutauschen.
 - e) Es besteht Einvernehmen darüber, dass im Falle des Austauschs von Informationen die im ersuchten Staat geltenden Bestimmungen des Verwaltungsverfahrensrechts über die Rechte der Steuerpflichtigen vorbehalten bleiben, bevor die Informationen an den ersuchenden Staat übermittelt werden. Es besteht im Weiteren Einvernehmen darüber, dass diese Bestimmung dazu dient, der steuerpflichtigen Person ein ordnungsgemässes Verfahren zu gewähren, und nicht bezweckt, den wirksamen Informationsaustausch zu verhindern oder übermässig zu verzögern.
 
-# Briefwechsel <br>zwischen dem Schweizerischen Bundesrat und der Regierung von <br>Kanada zur Änderung des Abkommens zwischen dem Schweizerischen Bundesrat und der Regierung von Kanada zur Vermeidung der <br>Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen, unterzeichnet am 5. Mai 1997 in Bern<sup>[^24]</sup>
+# Briefwechsel <br>zwischen dem Schweizerischen Bundesrat und der Regierung von <br>Kanada zur Änderung des Abkommens zwischen dem Schweizerischen Bundesrat und der Regierung von Kanada zur Vermeidung der <br>Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen, unterzeichnet am 5. Mai 1997 in Bern<sup>[^25]</sup>
 
 In Kraft getreten am 16. Dezember 2011
 
@@ -573,7 +579,7 @@ Genehmigen Sie, Ihre Exzellenz, die Versicherung meiner ausgezeichneten Hochacht
 |  | Hans-Rudolf Merz<br>Bundesrat |
 |---|---|
 
-# Artikel XIII des Protokolls vom 22. Oktober 2010<sup>[^25]</sup>
+# Artikel XIII des Protokolls vom 22. Oktober 2010<sup>[^26]</sup>
 
 1. Die Vertragsstaaten notifizieren einander schriftlich auf diplomatischem Weg, dass die innerstaatlichen gesetzlichen Erfordernisse für das Inkrafttreten dieses Protokolls erfüllt sind. Dieses Protokoll tritt am Datum der späteren dieser Notifikationen in Kraft und seine Bestimmungen finden Anwendung:
 
@@ -585,7 +591,7 @@ Genehmigen Sie, Ihre Exzellenz, die Versicherung meiner ausgezeichneten Hochacht
 - a) Artikel X Absatz 2 dieses Protokolls Anwendung auf Verfahren, die am Datum des Inkrafttretens dieses Protokolls bei den zuständigen Behörden hängig sind oder die nach diesem Datum hängig werden;
 - b) Artikel X Absatz 4 dieses Protokolls ab dem Datum Anwendung, das in dem in dieser Bestimmung genannten diplomatischen Notenwechsel festgelegt wird.
 
-# Briefwechsel <br>vom 28. Juni/23. Juli 2012 <br>zwischen dem Schweizerischen Bundesrat und der Regierung von <br>Kanada betreffend das am 22. Oktober 2010 in Bern unterzeichnete Protokoll zur Änderung des am 5. Mai 1997 in Bern unterzeichneten Abkommens zwischen dem Schweizerischen Bundesrat und der <br>Regierung von Kanada zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen<sup>[^26]</sup>
+# Briefwechsel <br>vom 28. Juni/23. Juli 2012 <br>zwischen dem Schweizerischen Bundesrat und der Regierung von <br>Kanada betreffend das am 22. Oktober 2010 in Bern unterzeichnete Protokoll zur Änderung des am 5. Mai 1997 in Bern unterzeichneten Abkommens zwischen dem Schweizerischen Bundesrat und der <br>Regierung von Kanada zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen<sup>[^27]</sup>
 
 In Kraft getreten durch Notenaustausch am 31. Oktober 2013
 
@@ -599,7 +605,7 @@ Exzellenz,
 Ich habe die Ehre, den Empfang Ihres Briefes vom 28. Juni 2012 in englischer und französischer Sprache mit folgendem Inhalt zu bestätigen:
 
 - «Herr Minister,
-- Ich habe die Ehre, mich auf das am 22. Oktober 2010[^27] in Bern unterzeichnete Protokoll zur Änderung des am 5. Mai 1997 in Bern unterzeichneten Abkommens zwischen dem Schweizerischen Bundesrat und der Regierung von Kanada zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (hiernach als «Änderungsprotokoll» bezeichnet) zu beziehen, und schlage Ihnen namens des Schweizerischen Bundesrats die folgende Präzisierung betreffend seine Auslegung vor:
+- Ich habe die Ehre, mich auf das am 22. Oktober 2010[^28] in Bern unterzeichnete Protokoll zur Änderung des am 5. Mai 1997 in Bern unterzeichneten Abkommens zwischen dem Schweizerischen Bundesrat und der Regierung von Kanada zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (hiernach als «Änderungsprotokoll» bezeichnet) zu beziehen, und schlage Ihnen namens des Schweizerischen Bundesrats die folgende Präzisierung betreffend seine Auslegung vor:
 - Absatz 2 Buchstabe b des Auslegungsprotokolls, das durch Artikel XII des Änderungsprotokolls in das am 5. Mai 1997 in Bern unterzeichnete Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung von Kanada zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (hiernach als «Abkommen» bezeichnet) aufgenommen worden ist, führt die Angaben auf, die die zuständige Behörde des ersuchenden Staates der zuständigen Behörde des ersuchten Staates bei einem Amtshilfegesuch nach Artikel 25 des Abkommens machen muss. Absatz 2 Buchstabe b Unterabsatz (i) des Auslegungsprotokolls verpflichtet den ersuchenden Staat, den Namen und, sofern bekannt, weitere Angaben wie die Adresse, die Kontonummer oder das Geburtsdatum zu liefern, um die in eine Überprüfung oder Untersuchung einbezogene(n) Person(en) zu identifizieren. Absatz 2 Buchstabe b Unterabsatz (v) des Auslegungsprotokolls verlangt, dass der ersuchende Staat den Namen und, sofern bekannt, die Adresse des mutmasslichen Inhabers der verlangten Informationen liefern muss. Absatz 2 Buchstabe c des Auslegungsprotokolls stellt klar, dass während diese wichtige verfahrenstechnische Anforderungen sind, die «fishing expeditions» vermeiden sollen, die Anforderungen so auszulegen sind, dass sie einen wirksamen Informationsaustausch nicht behindern.
 -
   Ungeachtet von Absatz 2 Buchstabe b Unterabsätze (i) und (v) des Auslegungsprotokolls zum Abkommen entspricht demzufolge ein ersuchter Staat einem Amtshilfegesuch, wenn der ersuchende Staat zusätzlich zur Lieferung der gemäss Buchstabe b Unterabsätze (ii)–(iv) des oben erwähnten Absatzes verlangten Angaben:
@@ -624,23 +630,24 @@ Ich benütze diese Gelegenheit, um Ihnen, Herr Botschafter, die Versicherung mei
 [^5]: Der Begriff wurde in Anwendung von Art. 12 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) formlos berichtigt.
 [^6]: Bereinigt gemäss Art. III des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
 [^7]: Bereinigt gemäss Art. IV des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
-[^8]: Fassung gemäss Art. V Ziff. 1 des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
+[^8]: Berichtigung vom 21. Febr. 2024 (AS 2024 79).
 [^9]: Fassung gemäss Art. V Ziff. 1 des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
-[^10]: Bereinigt gemäss Art. V Ziff. 2 des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
-[^11]: Bereinigt gemäss Art. VI des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
-[^12]: Bereinigt gemäss Art. VII Ziff. 1 des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
-[^13]: Eingefügt durch Art. VII Ziff. 2 des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
-[^14]: Fassung gemäss Art. VIII des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
-[^15]: Bereinigt gemäss Art. IX des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
-[^16]: Bereinigt gemäss Art. X Ziff. 1 des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
-[^17]: Bereinigt gemäss Art. X Ziff. 2 des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
-[^18]: Bereinigt gemäss Art. X Ziff. 3 des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
-[^19]: Eingefügt durch Art. X Ziff. 4 des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
+[^10]: Fassung gemäss Art. V Ziff. 1 des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
+[^11]: Bereinigt gemäss Art. V Ziff. 2 des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
+[^12]: Bereinigt gemäss Art. VI des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
+[^13]: Bereinigt gemäss Art. VII Ziff. 1 des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
+[^14]: Eingefügt durch Art. VII Ziff. 2 des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
+[^15]: Fassung gemäss Art. VIII des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
+[^16]: Bereinigt gemäss Art. IX des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
+[^17]: Bereinigt gemäss Art. X Ziff. 1 des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
+[^18]: Bereinigt gemäss Art. X Ziff. 2 des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
+[^19]: Bereinigt gemäss Art. X Ziff. 3 des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
 [^20]: Eingefügt durch Art. X Ziff. 4 des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
-[^21]: Fassung gemäss Art. XI des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
-[^22]: SR 0.632.20
-[^23]: [AS 1977 1526]
-[^24]: AS 2012 417 415; BBl 2011 139
+[^21]: Eingefügt durch Art. X Ziff. 4 des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
+[^22]: Fassung gemäss Art. XI des Prot. vom 22. Okt. 2010, von der BVers genehmigt am 17. Juni 2011 und in Kraft seit 16. Dez. 2011 (AS 2012 417 415; BBl 2011 139).
+[^23]: SR 0.632.20
+[^24]: [AS 1977 1526]
 [^25]: AS 2012 417 415; BBl 2011 139
-[^26]: AS 2013 4067
-[^27]: AS 2012 417
+[^26]: AS 2012 417 415; BBl 2011 139
+[^27]: AS 2013 4067
+[^28]: AS 2012 417
