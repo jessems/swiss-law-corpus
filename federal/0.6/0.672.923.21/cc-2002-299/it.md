@@ -4,8 +4,8 @@ sr: "0.672.923.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/299"
 title: "Convenzione del 5 maggio 1997 tra la Confederazione Svizzera e il Canada per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (con Prot. e Scambi di lettere)"
 lang: "it"
-version: "2013-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/299/20131031/it/xml/fedlex-data-admin-ch-eli-cc-2002-299-20131031-it-xml-2.xml"
+version: "2024-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/299/20240221/it/xml/fedlex-data-admin-ch-eli-cc-2002-299-20240221-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 RU **2002** 2014: FF **1997** III 1453
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione <br>tra la Confederazione Svizzera e il Canada <br>per evitare le doppie imposizioni in materia di imposte <br>sul reddito e sul patrimonio
 
-Conclusa il 5 maggio 1997 <br>Approvata dall’Assemblea federale il 19 dicembre 1997[^2] <br>Ratificata con strumenti scambiati il 21 aprile 1998 <br>Entrata in vigore il 21 aprile 1998
+Conclusa il 5 maggio 1997 <br>Approvata dall’Assemblea federale il 19 dicembre 1997[^1] <br>Ratificata con strumenti scambiati il 21 aprile 1998 <br>Entrata in vigore il 21 aprile 1998
 
-(Stato 31 ottobre 2013)
+(Stato 21 febbraio 2024)
 
 Il Consiglio federale svizzero <br>e <br>il Governo del Canada,
 
@@ -43,7 +43,7 @@ Le imposte attuali cui si applica la Convenzione sono in particolare:
 
 - a) per quanto concerne il Canada: le imposte prelevate dal Governo del Canada in base alla legge concernente l’imposta sul reddito (loi de l’impôt sur le revenu) (qui di seguito indicate quali «imposta canadese»);
 - b) per quanto concerne la Svizzera: le imposte federali, cantonali e comunali
-  - (i) sul reddito (reddito complessivo, reddito del lavoro, reddito del patrimonio, utili industriali e commerciali, utili di capitale e altri redditi); e
+  - (i) sul reddito (reddito complessivo, reddito del lavoro, reddito del patrimonio, utili industriali e commerciali, utili di capitale e altri redditi), e
   - (ii) sul patrimonio (patrimonio complessivo, patrimonio mobiliare ed immobiliare, patrimonio industriale e commerciale, capitale e riserve ed altri elementi del patrimonio),
   - [tab] (qui di seguito indicate quali «imposta svizzera»).
 
@@ -57,8 +57,8 @@ Ai fini della presente Convenzione, a meno che il contesto non richieda una dive
 
 - a) (i)
   il termine «Canada», usato in senso geografico, designa il territorio del Canada compresi:
-- (A) le zone situate fuori delle acque territoriali canadesi che, in accordo con il diritto internazionale e secondo il diritto canadese, appartengono alle zone sulle quali il Canada può esercitare i suoi diritti per quanto concerne il fondo e il sottosuolo marini nonché le loro risorse naturali; e
-- (B) i mari e lo spazio aereo sovrastante le zone menzionate nella lettera (A) in relazione ad attività concernenti l’esplorazione e l’estrazione di risorse naturali in esse contenute;
+- (A) le zone situate fuori delle acque territoriali canadesi che, in accordo con il diritto internazionale e secondo il diritto canadese, appartengono alle zone sulle quali il Canada può esercitare i suoi diritti per quanto concerne il fondo e il sottosuolo marini nonché le loro risorse naturali, e
+- (B) i mari e lo spazio aereo sovrastante le zone menzionate nella lettera (A) in relazione ad attività concernenti l’esplorazione e l’estrazione di risorse naturali in esse contenute,
 
   - (ii) il termine «Svizzera» designa la Confederazione Svizzera;
 - b) le espressioni «uno Stato contraente» e «l’altro Stato contraente» designano, a seconda dal contesto, il Canada o la Svizzera;
@@ -67,19 +67,19 @@ Ai fini della presente Convenzione, a meno che il contesto non richieda una dive
 - e) le espressioni «impresa di uno Stato contraente» e «impresa dell’altro Stato contraente» designano rispettivamente un’impresa esercitata da un residente di uno Stato contraente e un’impresa esercitata da un residente dell’altro Stato contraente;
 - f)
   l’espressione «autorità competente» designa:
-  - (i) per quanto concerne il Canada, il «Ministre du Revenu national» o il suo rappresentante autorizzato;
+  - (i) per quanto concerne il Canada, il «Ministre du Revenu national» o il suo rappresentante autorizzato,
   - (ii) per quanto concerne la Svizzera, il direttore dell’Amministrazione federale delle contribuzioni o il suo rappresentante autorizzato;
 - g) il termine «imposta» designa, a seconda del contesto, l’imposta canadese o l’imposta svizzera;
 - h)
   il termine «cittadini» designa:
-  - (i) tutte le persone fisiche che hanno la cittadinanza di uno Stato contraente;
+  - (i) tutte le persone fisiche che hanno la cittadinanza di uno Stato contraente,
   - (ii) tutte le persone giuridiche, le società di persone e associazioni di persone costituite conformemente alla legislazione in vigore in uno Stato contraente.
 
-2.[^3] Per l’applicazione della Convenzione da parte di uno Stato contraente, a meno che il contesto non richieda una diversa interpretazione, le espressioni non diversamente definite hanno il significato che ad esse è attribuito nel momento in cui la Convenzione è applicata conformemente alla legislazione di detto Stato relativa alle imposte oggetto della Convenzione, ritenuto che il senso attribuito a queste espressioni dalla legislazione fiscale applicabile in questo Stato prevale sul senso loro attribuito da un’altra legislazione di detto Stato.
+2.[^2] Per l’applicazione della Convenzione da parte di uno Stato contraente, a meno che il contesto non richieda una diversa interpretazione, le espressioni non diversamente definite hanno il significato che ad esse è attribuito nel momento in cui la Convenzione è applicata conformemente alla legislazione di detto Stato relativa alle imposte oggetto della Convenzione, ritenuto che il senso attribuito a queste espressioni dalla legislazione fiscale applicabile in questo Stato prevale sul senso loro attribuito da un’altra legislazione di detto Stato.
 
 ###### Art. 4 Residenza
 
-1.[^4] Ai fini della presente Convenzione, l’espressione «residente di uno Stato contraente» designa ogni persona che, in virtù della legislazione di detto Stato, è assoggettata ad imposta nello stesso Stato a motivo del suo domicilio, della sua residenza, della sede della sua direzione o di ogni altro criterio di natura analoga e, per quanto concerne la Svizzera, essa comprende una società di persone costituita o organizzata secondo il diritto svizzero. Tuttavia questa espressione non comprende le persone assoggettate ad imposta in questo Stato solo per i redditi da fonti situate in questo Stato o il patrimonio ivi situato.
+1.[^3] Ai fini della presente Convenzione, l’espressione «residente di uno Stato contraente» designa ogni persona che, in virtù della legislazione di detto Stato, è assoggettata ad imposta nello stesso Stato a motivo del suo domicilio, della sua residenza, della sede della sua direzione o di ogni altro criterio di natura analoga e, per quanto concerne la Svizzera, essa comprende una società di persone costituita o organizzata secondo il diritto svizzero. Tuttavia questa espressione non comprende le persone assoggettate ad imposta in questo Stato solo per i redditi da fonti situate in questo Stato o il patrimonio ivi situato.
 
 <sup>2.</sup>
 
@@ -174,8 +174,8 @@ Nonostante le precedenti disposizioni del presente articolo non si considera che
 - a) il termine «utili» comprende gli interessi sulle somme provenienti direttamente dall’esercizio, in traffico internazionale, di navi o di aeromobili, a condizione che detti interessi costituiscano redditi accessori del citato esercizio;
 - b)
   il termine «esercizio, in traffico internazionale, di navi o di aeromobili» da parte di una persona comprende:
-  - (i) il noleggio o la locazione di navi o di aeromobili e
-  - (ii) la locazione di contenitori ed equipaggiamenti analoghi
+  - (i) il noleggio o la locazione di navi o di aeromobili, e
+  - (ii) la locazione di contenitori ed equipaggiamenti analoghi,
 - da parte di questa persona, a condizione che detto noleggio o detta locazione costituisca un’attività accessoria dell’esercizio, in traffico internazionale, di navi o di aeromobili da parte di questa persona.
 
 ###### Art. 9 Imprese associate
@@ -184,16 +184,16 @@ Nonostante le precedenti disposizioni del presente articolo non si considera che
 
 Allorché:
 
-- a) un’impresa di uno Stato contraente partecipa, direttamente o indirettamente, alla direzione, al controllo o al capitale di un’impresa dell’altro Stato contraente o
+- a) un’impresa di uno Stato contraente partecipa, direttamente o indirettamente, alla direzione, al controllo o al capitale di un’impresa dell’altro Stato contraente; o
 - b) le medesime persone partecipano, direttamente o indirettamente, alla direzione, al controllo o al capitale di un’impresa di uno Stato contraente e di un’impresa dell’altro Stato contraente
 
 e, nell’uno e nell’altro caso, le due imprese, nelle loro relazioni commerciali o finanziarie, sono vincolate da condizioni accettate o imposte, diverse da quelle che sarebbero state convenute tra imprese indipendenti, gli utili che in mancanza di tali condizioni sarebbero stati realizzati da una delle imprese, ma che a causa di dette condizioni non lo sono stati, possono essere inclusi negli utili di questa impresa e tassati in conseguenza.
 
 <sup>2.</sup> Quando uno Stato contraente include negli utili di un’impresa di questo Stato – e tassa in conseguenza – utili sui quali un’impresa dell’altro Stato contraente è stata tassata in questo altro Stato e gli utili così inclusi sono utili che sarebbero stati conseguiti dall’impresa del primo Stato se le condizioni convenute tra le due imprese fossero state quelle che sarebbero state fissate tra imprese indipendenti, le autorità competenti degli Stati contraenti possono consultarsi in vista di raggiungere un accordo sugli adeguamenti da portare agli utili nei due Stati contraenti.
 
-3.[^5] Uno Stato contraente non rettificherà gli utili di un’impresa nei casi previsti dal paragrafo 1 dopo lo spirare dei termini previsti dalla sua legislazione nazionale e, in ogni caso, non dopo lo spirare di sei anni a partire dalla fine dell’anno in cui gli utili oggetto di tale rettifica sarebbero stati conseguiti da un’impresa di questo Stato. Il presente paragrafo non è applicabile in caso di frode od omissione volontaria.
+3.[^4] Uno Stato contraente non rettificherà gli utili di un’impresa nei casi previsti dal paragrafo 1 dopo lo spirare dei termini previsti dalla sua legislazione nazionale e, in ogni caso, non dopo lo spirare di sei anni a partire dalla fine dell’anno in cui gli utili oggetto di tale rettifica sarebbero stati conseguiti da un’impresa di questo Stato. Il presente paragrafo non è applicabile in caso di frode od omissione volontaria.
 
-###### Art. 10[^6] Dividendi
+###### Art. 10[^5] Dividendi
 
 <sup>1.</sup> I dividendi pagati da una società residente di uno Stato contraente ad un residente dell’altro Stato contraente sono imponibili in detto altro Stato.
 
@@ -201,7 +201,7 @@ e, nell’uno e nell’altro caso, le due imprese, nelle loro relazioni commerci
 
 Tuttavia, tali dividendi possono essere tassati anche nello Stato contraente di cui la società che paga i dividendi è residente ed in conformità alla legislazione di detto Stato, ma, se la persona che riceve i dividendi ne è il beneficiario effettivo, l’imposta così applicata non può eccedere:
 
-- a) il 5 per cento dell’ammontare lordo dei dividendi, se il beneficiario effettivo è una società che detiene direttamente o indirettamente almeno il 10 per cento dei diritti di voto e del capitale della società che paga i dividendi;
+- a)[^6] il 5 per cento dell’ammontare lordo dei dividendi, se il beneficiario effettivo è una società che detiene direttamente o indirettamente almeno il 10 per cento dei diritti di voto e del capitale della società che paga i dividendi;
 - b) il 15 per cento dell’ammontare lordo dei dividendi, in tutti gli altri casi.
 
 Le disposizioni del presente paragrafo non pregiudicano l’imposizione della società per gli utili con i quali sono pagati i dividendi.
@@ -235,8 +235,8 @@ Nessuna disposizione della presente Convenzione può essere interpretata nel sen
 - c) gli utili reinvestiti in Canada, purché l’ammontare di questa deduzione sia stabilito conformemente alle disposizioni della legislazione canadese attualmente in vigore concernente il calcolo della deduzione per investimenti in beni situati in Canada e di ogni altra ulteriore modificazione di tali disposizioni che non ne intaccherebbe il principio generale; e
 - d)
   cinquecentomila dollari canadesi ($ 500 000), meno tutti gli ammontari dedotti secondo la presente lettera d):
-  - (i) dalla società o
-  - (ii) da una persona ad essa associata in virtù d’una attività commerciale identica o analoga a quella esercitata dalla società;
+  - (i) dalla società, o
+  - (ii) da una persona ad essa associata in virtù d’una attività commerciale identica o analoga a quella esercitata dalla società,
 - ai sensi della presente lettera d) una società è considerata associata ad un’altra società se l’una controlla direttamente o indirettamente l’altra o se le due società sono direttamente o indirettamente controllate dalla stessa persona o dalle stesse persone o se la strutturazione dei prezzi tra le due società non segue la legge del libero mercato.
 
 Le disposizioni del presente paragrafo sono applicabili anche ai redditi che una società esercitante un’attività nel campo dei beni immobili realizza dall’alienazione di beni immobili situati in Canada, anche in assenza di una stabile organizzazione in Canada, ma unicamente nella misura in cui questi redditi sono imponibili in Canada in virtù delle disposizioni dell’articolo 6 e del paragrafo 1 dell’articolo 13.
@@ -299,8 +299,8 @@ provenienti da uno Stato contraente e pagati ad un residente dell’altro Stato 
 
 Gli utili che un’impresa residente di uno Stato contraente ritrae dall’alienazione:
 
-- a) di navi o di aeromobili impiegati dall’impresa principalmente nel traffico internazionale o
-- b) di beni mobili (compresi contenitori e relativi equipaggiamenti) utilizzati dall’impresa principalmente in relazione con l’esercizio di dette navi o di detti aeromobili nel traffico internazionale
+- a) di navi o di aeromobili impiegati dall’impresa principalmente nel traffico internazionale; o
+- b) di beni mobili (compresi contenitori e relativi equipaggiamenti) utilizzati dall’impresa principalmente in relazione con l’esercizio di dette navi o di detti aeromobili nel traffico internazionale,
 
 sono imponibili soltanto in questo Stato.
 
@@ -308,8 +308,8 @@ sono imponibili soltanto in questo Stato.
 
 Gli utili che un residente di uno Stato contraente ritrae dall’alienazione:
 
-- a) di azioni (escluse le azioni quotate ad una borsa riconosciuta dell’altro Stato contraente) che fanno parte di una importante partecipazione al capitale di una società residente di questo altro Stato e il cui valore proviene principalmente da beni immobili situati in questo altro Stato o
-- b) di una importante partecipazione ad una società di persone o ad un trust costituito in virtù della legislazione dell’altro Stato contraente ed il cui valore proviene principalmente da beni immobili situati in questo altro Stato
+- a) di azioni (escluse le azioni quotate ad una borsa riconosciuta dell’altro Stato contraente) che fanno parte di una importante partecipazione al capitale di una società residente di questo altro Stato e il cui valore proviene principalmente da beni immobili situati in questo altro Stato; o
+- b) di una importante partecipazione ad una società di persone o ad un trust costituito in virtù della legislazione dell’altro Stato contraente ed il cui valore proviene principalmente da beni immobili situati in questo altro Stato,
 
 sono imponibili in questo altro Stato. Ai sensi del presente paragrafo l’espressione «beni immobili» comprende le azioni di una società conformemente alla lettera a) o una partecipazione ad una società di persone o ad un trust conformemente alla lettera b) ma non comprende altri beni, ad eccezione dei beni locativi nei quali la società, la società di persone o il trust esercita la sua attività.
 
@@ -319,7 +319,7 @@ sono imponibili in questo altro Stato. Ai sensi del presente paragrafo l’espre
 
 7.[^11] Le disposizioni del paragrafo 6 non pregiudicano il diritto del Canada di assoggettare ad imposta, conformemente alla sua legislazione, gli utili che una persona fisica residente di Svizzera ritrae dall’alienazione di un bene, tranne gli utili ai quali si applicano le disposizioni del paragrafo 8, se l’alienante:
 
-- a) possiede la cittadinanza canadese o è stato residente del Canada per almeno quindici anni prima dell’alienazione del bene e
+- a) possiede la cittadinanza canadese o è stato residente del Canada per almeno quindici anni prima dell’alienazione del bene; e
 - b) è stato residente del Canada in un momento qualunque nel corso dei cinque anni immediatamente precedenti all’alienazione del bene.
 
 8.[^12] Se una persona fisica, che immediatamente dopo aver cessato di essere un residente di uno Stato contraente, diventa un residente dell’altro Stato contraente, è considerata, ai fini dell’imposizione nel primo Stato, come avente alienato un bene (questa operazione è designata come «alienazione considerata» nel presente paragrafo) e tassata in questo Stato a causa di questa alienazione, tale persona può scegliere, ai fini dell’imposizione nell’altro Stato contraente, di essere considerata come avente alienato e riacquistato il bene immediatamente prima di diventare residente di questo Stato per un ammontare uguale o al prezzo di mercato che esso aveva al momento dell’alienazione considerata oppure, se inferiore, all’ammontare che tale persona sceglie, al momento dell’alienazione reale del bene, quale prodotto relativo all’alienazione considerata nel primo Stato. Tuttavia la presente disposizione non si applica né ai beni che producono, immediatamente prima che la persona fisica diventa un residente di questo altro Stato, utili imponibili in questo altro Stato, né a beni immobili situati in uno Stato terzo.
@@ -338,8 +338,8 @@ sono imponibili in questo altro Stato. Ai sensi del presente paragrafo l’espre
 
 Nonostante le disposizioni del paragrafo 1, le rimunerazioni che un residente di uno Stato contraente riceve in corrispettivo di un’attività dipendente svolta nell’altro Stato contraente sono imponibili soltanto nel primo Stato se:
 
-- a) il beneficiario soggiorna nell’altro Stato per un periodo o periodi che non oltrepassano in totale i 183 giorni nel corso dell’anno fiscale considerato, e
-- b) le rimunerazioni sono pagate da, o per conto di, un datore di lavoro che non è residente dell’altro Stato, e
+- a) il beneficiario soggiorna nell’altro Stato per un periodo o periodi che non oltrepassano in totale i 183 giorni nel corso dell’anno fiscale considerato; e
+- b) le rimunerazioni sono pagate da, o per conto di, un datore di lavoro che non è residente dell’altro Stato; e
 - c) l’onere delle rimunerazioni non è sostenuto da una stabile organizzazione o da una base fissa che il datore di lavoro ha nell’altro Stato.
 
 <sup>3.</sup> Nonostante le disposizioni precedenti del presente articolo, le rimunerazioni ricevute da un’impresa di uno Stato contraente per un’attività dipendente svolta a bordo di navi o aeromobili esercitati nel traffico internazionale, sono imponibili in detto altro Stato.
@@ -407,8 +407,8 @@ Per quanto concerne la Svizzera, la doppia imposizione sarà evitata nel modo se
   qualora un residente di Svizzera riceva dividendi, interessi o canoni che secondo le disposizioni degli articoli 10, 11 e 12 sono imponibili in Canada, la Svizzera accorda, su domanda del residente, uno sgravio che può avere le seguenti forme:
   - (i) computo dell’imposta pagata in Canada, giusta le disposizioni degli articoli 10, 11 e 12, sull’imposta svizzera sui redditi di suddetto residente; la somma così computata non può, tuttavia, eccedere la frazione dell’imposta svizzera, calcolata prima del computo, corrispondente ai redditi imponibili in Canada; o
   - (ii) riduzione forfettaria dell’imposta svizzera; o
-  - (iii) esenzione parziale dall’imposta svizzera dei dividendi, degli interessi o dei canoni di cui si tratta, pari almeno all’imposta prelevata in Canada sull’ammontare lordo dei dividendi, degli interessi o dei canoni.
-- La Svizzera determina il tipo di sgravio applicabile e regola la procedura conformemente alle prescrizioni svizzere sull’applicazione delle convenzioni internazionali stipulate dalla Confederazione Svizzera per evitare le doppie imposizioni;
+  - (iii) esenzione parziale dall’imposta svizzera dei dividendi, degli interessi o dei canoni di cui si tratta, pari almeno all’imposta prelevata in Canada sull’ammontare lordo dei dividendi, degli interessi o dei canoni,
+- la Svizzera determina il tipo di sgravio applicabile e regola la procedura conformemente alle prescrizioni svizzere sull’applicazione delle convenzioni internazionali stipulate dalla Confederazione Svizzera per evitare le doppie imposizioni;
 - c) le disposizioni della lettera a) non limitano il diritto della Svizzera di imporre gli utili menzionati nel paragrafo 7 dell’articolo 13;
 - d) qualora un residente di Svizzera riceva pensioni o rendite che, conformemente alle disposizioni del paragrafo 1 dell’articolo 18 sono imponibili in Canada, la Svizzera accorda, su domanda del residente, uno sgravio pari ad un terzo dell’ammontare netto delle pensioni o delle rendite.
 
@@ -445,7 +445,7 @@ Le autorità competenti degli Stati contraenti faranno del loro meglio per risol
 
 6.[^18] Se:
 
-- a) una persona ha sottoposto, ai sensi del paragrafo 1, un caso all’autorità competente di uno Stato contraente adducendo che le misure adottate da uno o da entrambi gli Stati contraenti hanno comportato per lei un’imposizione non conforme alla presente Convenzione, e
+- a) una persona ha sottoposto, ai sensi del paragrafo 1, un caso all’autorità competente di uno Stato contraente adducendo che le misure adottate da uno o da entrambi gli Stati contraenti hanno comportato per lei un’imposizione non conforme alla presente Convenzione; e
 - b) le autorità competenti non sono in grado di risolvere il caso in via di amichevole composizione ai sensi del paragrafo 2 entro tre anni dalla presentazione del caso all’autorità competente dell’altro Stato contraente,
 
 le controversie irrisolte di questo caso devono essere sottoposte a un arbitrato se la persona lo richiede. L’arbitrato è condotto secondo le regole e le procedure che gli Stati contraenti hanno convenuto tramite uno scambio di note diplomatiche. Queste controversie irrisolte non possono tuttavia essere sottoposte a una procedura d’arbitrato se una decisione giurisdizionale è già stata emessa da uno dei due Stati. A meno che una persona direttamente interessata da questo caso rifiuti l’accordo amichevole, il lodo è vincolante per entrambi gli Stati contraenti e costituisce una soluzione in via di amichevole composizione secondo il presente articolo.
@@ -508,7 +508,7 @@ I contributi per i servizi prestati durante un anno, pagati per lo stesso anno, 
 
 La presente Convenzione entrerà in vigore alla data dello scambio degli strumenti di ratifica e le sue disposizioni si applicheranno:
 
-- a) con riferimento alle imposte trattenute alla fonte, agli ammontari pagati o accreditati a non residenti il, o dopo il, 1° gennaio dell’anno nel corso del quale la Convenzione è entrata in vigore e
+- a) con riferimento alle imposte trattenute alla fonte, agli ammontari pagati o accreditati a non residenti il, o dopo il, 1° gennaio dell’anno nel corso del quale la Convenzione è entrata in vigore; e
 - b) con riferimento alle altre imposte, agli anni fiscali che iniziano il, o dopo il, 1° gennaio dell’anno nel corso del quale la Convenzione è entrata in vigore.
 
 <sup>3.</sup> Le disposizioni della Convenzione tra il Canada e la Svizzera per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio firmata a Berna il 20 agosto 1976[^22] cesseranno di avere effetto per le imposte alle quali la presente Convenzione si applica conformemente alle disposizioni del paragrafo 2.
@@ -524,9 +524,8 @@ La presente Convenzione rimarrà in vigore per una durata illimitata ma potrà e
 
 Fatto a Berna, il 5 maggio 1997, in due esemplari in lingua francese e inglese, ciascun testo facente egualmente fede.
 
-| Per il <br>Consiglio federale svizzero: | Per il <br>Governo del Canada: |
+| Per il <br>Consiglio federale svizzero: Kaspar Villiger | Per il <br>Governo del Canada: Réjean Frenette |
 |---|---|
-| Kaspar Villiger | Réjean Frenette |
 
 Protocollo relativo all’interpretazione
 
@@ -591,7 +590,7 @@ Voglia gradire, Sua Eccellenza, l’espressione della mia alta stima.
 - a) il paragrafo 2 dell’articolo X del presente Protocollo si applica nei confronti degli affari oggetto di un esame da parte delle autorità competenti alla data dell’entrata in vigore del presente Protocollo e nei confronti degli affari il cui esame comincia dopo tale data;
 - b) il paragrafo 4 dell’articolo X del presente Protocollo ha effetto alla data precisata nello scambio di note diplomatiche menzionate in questo paragrafo.
 
-Scambio di lettere del 28 giugno/23 luglio 2012**[^25]**
+Scambio di lettere del 28 giugno/23 luglio 2012[^25]
 
 tra il Consiglio federale svizzero e il Governo del Canada relativo al Protocollo fatto a Berna il 22 ottobre 2010 che modifica la Convenzione tra la Confederazione Svizzera e il Canada per evitare le doppie <br>imposizioni in materia di imposte sul reddito e sul patrimonio, <br>conclusa a Berna il 5 maggio 1997
 
@@ -623,12 +622,12 @@ Voglia gradire, Eccellenza, l’espressione della mia alta stima.
 |  | John Baird |
 |---|---|
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: RU 2002 2013
-[^3]: Nuovo testo giusta l’art. I del Prot. del 22 ott. 2010, approvato dall’AF il 17 giu. 2011 ed in vigore dal 16 dic. 2011 (RU 2012 417 415; FF 2011 137).
-[^4]: Aggiornato dall’art. II del Prot. del 22 ott. 2010, approvato dall’AF il 17 giu. 2011 ed in vigore dal 16 dic. 2011 (RU 2012 417 415; FF 2011 137).
-[^5]: Aggiornato dall’art. III del Prot. del 22 ott. 2010, approvato dall’AF il 17 giu. 2011 ed in vigore dal 16 dic. 2011 (RU 2012 417 415; FF 2011 137).
-[^6]: Aggiornato dall’art. IV del Prot. del 22 ott. 2010, approvato dall’AF il 17 giu. 2011 ed in vigore dal 16 dic. 2011 (RU 2012 417 415; FF 2011 137).
+[^1]: RU 2002 2013
+[^2]: Nuovo testo giusta l’art. I del Prot. del 22 ott. 2010, approvato dall’AF il 17 giu. 2011 ed in vigore dal 16 dic. 2011 (RU 2012 417 415; FF 2011 137).
+[^3]: Aggiornato dall’art. II del Prot. del 22 ott. 2010, approvato dall’AF il 17 giu. 2011 ed in vigore dal 16 dic. 2011 (RU 2012 417 415; FF 2011 137).
+[^4]: Aggiornato dall’art. III del Prot. del 22 ott. 2010, approvato dall’AF il 17 giu. 2011 ed in vigore dal 16 dic. 2011 (RU 2012 417 415; FF 2011 137).
+[^5]: Aggiornato dall’art. IV del Prot. del 22 ott. 2010, approvato dall’AF il 17 giu. 2011 ed in vigore dal 16 dic. 2011 (RU 2012 417 415; FF 2011 137).
+[^6]: La correzione del 21 feb. 2024 concerne soltanto il testo tedesco (RU 2024 79).
 [^7]: Nuovo testo giusta l’art. V del Prot. del 22 ott. 2010, approvato dall’AF il 17 giu. 2011 ed in vigore dal 16 dic. 2011 (RU 2012 417 415; FF 2011 137).
 [^8]: Nuovo testo giusta l’art. V del Prot. del 22 ott. 2010, approvato dall’AF il 17 giu. 2011 ed in vigore dal 16 dic. 2011 (RU 2012 417 415; FF 2011 137).
 [^9]: Aggiornato dall’art. V del Prot. del 22 ott. 2010, approvato dall’AF il 17 giu. 2011 ed in vigore dal 16 dic. 2011 (RU 2012 417 415; FF 2011 137).
