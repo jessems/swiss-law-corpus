@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/410"
 title: "Accord du 23 décembre 2020 entre la Confédération suisse et la République italienne relatif à l’imposition des travailleurs frontaliers"
 lang: "fr"
-version: "2023-07-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/410/20230717/fr/xml/fedlex-data-admin-ch-eli-cc-2023-410-20230717-fr-xml-2.xml"
+version: "2024-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/410/20240221/fr/xml/fedlex-data-admin-ch-eli-cc-2023-410-20240221-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Accord<br>entre la Confédération suisse et la République italienne relatif à
 
 Conclu le 23 décembre 2020<br>Approuvé par l’Assemblée fédérale le 18 mars 2022[^1]<br>Entré en vigueur par échange de notes le 17 juillet 2023
 
-(État le 17 juillet 2023)
+(État le 21 février 2024)
 
 Le Conseil fédéral suisse<br>et<br>le Gouvernement de la République italienne,
 
@@ -125,7 +125,7 @@ Le présent Accord entre en vigueur à la date de réception de la dernière des
 
 ###### Art. 9 Régime transitoire
 
-<sup>1.</sup> Nonobstant l’art. 3, par. 1, les salaires, traitements et autres rémunérations similaires reçus par les travailleurs frontaliers résidents d’Italie qui, à la date de l’entrée en vigueur, exercent, ou ont exercé entre le 31 décembre 2018 et la date de l’entrée en vigueur, une activité lucrative dépendante dans la région frontalière en Suisse pour un employeur résident, un établissement stable ou une base fixe suisse, ne sont imposables qu’en Suisse.
+<sup>1.</sup> Nonobstant l’art. 3, par. 1, les salaires, traitements et autres rémunérations similaires reçus par les travailleurs frontaliers résidents d’Italie qui, à la date de l’entrée en vigueur, exercent, ou ont exercé entre le 31 décembre 2018 et la date de l’entrée en vigueur, une activité lucrative dépendante dans la région frontalière en Suisse pour un employeur résident, un établissement stable ou une base fixe suisse, ne restent imposables qu’en Suisse.[^13]
 
 <sup>2.</sup> Chacun des cantons des Grisons, du Tessin et du Valais verse chaque année en faveur des communes italiennes sises à la frontière, pour les années fiscales de référence jusqu’à l’année fiscale se terminant le 31 décembre 2033, une partie des recettes fiscales provenant de l’imposition - aux niveaux fédéral, cantonal et communal - des salaires, traitements et autres rémunérations similaires perçus par les travailleurs frontaliers au sens du par. 1 du présent article.
 
@@ -139,7 +139,7 @@ Le présent Accord entre en vigueur à la date de réception de la dernière des
 
 <sup>7.</sup> L’art. 7 ne s’applique pas aux travailleurs frontaliers au sens du par. 1 du présent article.
 
-<sup>8.</sup> Lorsque l’autorité compétente de l’un des États contractants a connaissance d’un ou de plusieurs cas d’abus manifeste et évident des dispositions du par. 1 du présent article, elle peut soumettre le cas, ou les cas, à l’autorité compétente de l’autre État contractant, conformément aux dispositions du par. 1 de l’art. 6 de l’Accord et à l’art. 26 de la Convention de 1976 contre la double imposition[^13] ultérieurement modifiée, en vue de déterminer le traitement fiscal approprié aux fins de l’Accord.
+<sup>8.</sup> Lorsque l’autorité compétente de l’un des États contractants a connaissance d’un ou de plusieurs cas d’abus manifeste et évident des dispositions du par. 1 du présent article, elle peut soumettre le cas, ou les cas, à l’autorité compétente de l’autre État contractant, conformément aux dispositions du par. 1 de l’art. 6 de l’Accord et à l’art. 26 de la Convention de 1976 contre la double imposition[^14] ultérieurement modifiée, en vue de déterminer le traitement fiscal approprié aux fins de l’Accord.
 
 ###### Art. 10 Clause de réexamen
 
@@ -160,7 +160,7 @@ Lors de la signature de l’Accord relatif à l’imposition des travailleurs fr
 
 2. En relation avec le point iii. de la let. b de l’art. 2, il est entendu que, sous réserve d’une décision contraire des autorités compétentes, un travailleur frontalier remplissant les conditions prévues par les points i. et ii. de la let. b de l’art. 2, a en principe le droit de ne pas retourner quotidiennement à son domicile dans son État de résidence, pour des raisons professionnelles, pendant 45 jours au plus par année civile. Les jours de vacances ou de maladie ne sont pas comptés dans cette limite.
 
-3. En ce qui concerne le développement potentiel ultérieur du télétravail, les États contractants se consulteront périodiquement afin de déterminer si des modifications ou des ajouts au par. 2 du présent protocole additionnel sont nécessaires. La phrase précédente ne porte pas atteinte au droit des États contractants de convenir, selon la procédure amiable prévue au par. 3 de l’art. 26 de la Convention de 1976 contre la double imposition[^14], de l’interprétation ou de l’application du présent Accord en ce qui concerne le télétravail, y compris dans des situations exceptionnelles.
+3. En ce qui concerne le développement potentiel ultérieur du télétravail, les États contractants se consulteront périodiquement afin de déterminer si des modifications ou des ajouts au par. 2 du présent protocole additionnel sont nécessaires. La phrase précédente ne porte pas atteinte au droit des États contractants de convenir, selon la procédure amiable prévue au par. 3 de l’art. 26 de la Convention de 1976 contre la double imposition[^15], de l’interprétation ou de l’application du présent Accord en ce qui concerne le télétravail, y compris dans des situations exceptionnelles.
 
 4. En relation avec le par. 1 de l’art. 3, il est entendu que l’expression «impôt sur le revenu des personnes physiques» désigne les impôts ordinaires nationaux et locaux auxquels les travailleurs non-résidents sont assujettis: en Italie, l’*imposta sul reddito delle persone fisiche* ainsi que les *addizionali regionali e comunali* et, en Suisse, les impôts fédéraux, cantonaux et communaux (à raison du multiplicateur moyen du canton concerné) sur les personnes physiques.
 
@@ -174,9 +174,9 @@ Les deux autorités compétentes au sens de la let. c de l’art. 2 peuvent déc
 
 8. En cas de contestation sur le respect des conditions d’application du régime transitoire d’imposition prévues à l’art. 9, la question pourra, à la demande du contribuable, être résolue dans le cadre de la procédure amiable prévue à l’art. 6, par. 3.
 
-9. En relation avec le par. 2 de l’art. 7, il est entendu que l’expression «travailleurs frontaliers exerçant une activité lucrative dépendante» doit être interprétée à la lumière de la définition figurant à l’art. 7 de l’annexe I de l’Accord sur la libre circulation des personnes[^15]. En particulier, en relation avec le par. 2 de l’art. 7 de l’annexe I de l’Accord sur la libre circulation des personnes, il est entendu qu’en ce qui concerne la Suisse, ces dispositions s’appliquent aux travailleurs salariés détenteurs d’un permis pour frontalier (actuellement: livret «G» pour les personnes provenant de pays de l’UE / AELE) qui remplissent les conditions prévues au par. 2 de l’art. 7 du présent Accord.
+9. En relation avec le par. 2 de l’art. 7, il est entendu que l’expression «travailleurs frontaliers exerçant une activité lucrative dépendante» doit être interprétée à la lumière de la définition figurant à l’art. 7 de l’annexe I de l’Accord sur la libre circulation des personnes[^16]. En particulier, en relation avec le par. 2 de l’art. 7 de l’annexe I de l’Accord sur la libre circulation des personnes, il est entendu qu’en ce qui concerne la Suisse, ces dispositions s’appliquent aux travailleurs salariés détenteurs d’un permis pour frontalier (actuellement: livret «G» pour les personnes provenant de pays de l’UE / AELE) qui remplissent les conditions prévues au par. 2 de l’art. 7 du présent Accord.
 
-10. En relation avec le par. 3 de l’art. 8, il est entendu que la Suisse versera à l’Italie la compensation financière relative à la dernière année durant laquelle les dispositions de l’Accord de 1974 sur les travailleurs frontaliers[^16] auront été en vigueur.
+10. En relation avec le par. 3 de l’art. 8, il est entendu que la Suisse versera à l’Italie la compensation financière relative à la dernière année durant laquelle les dispositions de l’Accord de 1974 sur les travailleurs frontaliers[^17] auront été en vigueur.
 
 11. En ce qui concerne l’art. 9, par. 1, il est entendu que:
 
@@ -202,13 +202,13 @@ Madame la Secrétaire d’État,
 
 J’ai l’honneur d’accuser réception de votre lettre de ce jour ainsi conçue:
 
-«J’ai l’honneur de me référer à l’Accord entre la Confédération suisse et la République italienne relatif à l’imposition des travailleurs frontaliers (ci-après «Accord») y compris le protocole additionnel, signés ce jour, ainsi qu’au protocole modifiant la Convention signée à Rome le 9 mars 1976 entre la Confédération suisse et la République italienne en vue d’éviter les doubles impositions et de régler certaines autres questions en matière d’impôts sur le revenu et sur la fortune[^17], qui a également été signé ce jour. Eu égard à l’Accord, il est entendu, sur la base des dispositions qu’il contient et en particulier de l’art. 6, par. 1, et de ses dispositions d’exécution, si le droit national en prévoit, que:
+«J’ai l’honneur de me référer à l’Accord entre la Confédération suisse et la République italienne relatif à l’imposition des travailleurs frontaliers (ci-après «Accord») y compris le protocole additionnel, signés ce jour, ainsi qu’au protocole modifiant la Convention signée à Rome le 9 mars 1976 entre la Confédération suisse et la République italienne en vue d’éviter les doubles impositions et de régler certaines autres questions en matière d’impôts sur le revenu et sur la fortune[^18], qui a également été signé ce jour. Eu égard à l’Accord, il est entendu, sur la base des dispositions qu’il contient et en particulier de l’art. 6, par. 1, et de ses dispositions d’exécution, si le droit national en prévoit, que:
 
 - 1. une personne qui réside dans un État contractant entre dans le champ d’application de l’Accord et est réputée travailleur frontalier au sens de l’Accord si – et seulement si – elle remplit les conditions visées à l’art. 2, let. b), de l’Accord;
 - 2. l’imposition à la source est la seule méthode d’imposition des travailleurs frontaliers au sens de l’art. 2, let. b), conformément à l’art. l’art. 3, par. 3, de l’Accord;
 - 3.
   conformément à l’art. 3, par. 3, de l’Accord:
-  - a) les dispositions de l’art. 99*a* de la loi fédérale sur l’impôt fédéral direct[^18], c’est-à-dire les dispositions relatives à la «taxation ordinaire ultérieure sur demande», qui seront introduites avec l’entrée en vigueur de la loi fédérale sur la révision de l’imposition à la source du revenu de l’activité lucrative[^19], et
+  - a) les dispositions de l’art. 99*a* de la loi fédérale sur l’impôt fédéral direct[^19], c’est-à-dire les dispositions relatives à la «taxation ordinaire ultérieure sur demande», qui seront introduites avec l’entrée en vigueur de la loi fédérale sur la révision de l’imposition à la source du revenu de l’activité lucrative[^20], et
   - b) les dispositions de la législation nationale italienne incompatibles avec l’Accord,
 - ne seront pas applicables aux travailleurs frontaliers au sens de l’art. 2, let. b), de l’Accord;
 - 4. les travailleurs frontaliers visés à l’art. 2, let. b), de l’Accord pourront en principe faire valoir les abattements, les déductions, les dépenses qui sont normalement déductibles ou les facilités analogues dans l’État contractant où ils résident conformément aux dispositions en vigueur dudit État contractant.
@@ -232,10 +232,11 @@ Veuillez agréer, Madame la Secrétaire d’État, l’assurance de ma très hau
 [^10]: RS 0.672.945.41
 [^11]: RS 0.672.945.41
 [^12]: RO 1979 457
-[^13]: RS 0.672.945.41
+[^13]: Erratum du 21 fév. 2024 (RO 2024 78).
 [^14]: RS 0.672.945.41
-[^15]: RS 0.142.112.681
-[^16]: RO 1979 457
-[^17]: RO 2023 411
-[^18]: RS 642.11
-[^19]: RO 2018 1813
+[^15]: RS 0.672.945.41
+[^16]: RS 0.142.112.681
+[^17]: RO 1979 457
+[^18]: RO 2023 411
+[^19]: RS 642.11
+[^20]: RO 2018 1813
