@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 05.12"
 title: "Règlement sur les produits thérapeutiques"
 lang: "fr"
-version: "2020-09-16"
-source: "https://www.lexfind.ch/tolv/218816/fr"
+version: "2024-02-21"
+source: "https://www.lexfind.ch/tolv/235802/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31730"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 4 05.12: Règlement sur les produits thérapeutiques (RPTh)
 
 Source SILGENEVE PUBLIC
 
-Refonte
+Dernières modifications au 21 février 2024
 
 Règlement sur les produits
 thérapeutiques
@@ -147,8 +147,7 @@ Art. 11
 Vaccination en pharmacie
 1 Toute pharmacie désirant effectuer des vaccinations doit être au bénéfice d'une autorisation cantonale.
 2 La vaccination en pharmacie n'est pas soumise à ordonnance médicale.
-3 Seules les personnes âgées de plus de 16 ans ne présentant pas de facteurs de risques peuvent être
-vaccinées en pharmacie.
+3 Seules les personnes âgées de plus de 16 ans peuvent être vaccinées en pharmacie. (1)
 4 Une directive établie par le médecin cantonal et le pharmacien cantonal précise les modalités concernant le
 déroulement de la vaccination, notamment le type de vaccin admis.
 Art. 12
@@ -202,10 +201,10 @@ Examen et validation des ordonnances
 institutions de santé, du 9 septembre 2020, est tenu de valider toute ordonnance. La validation doit se faire en
 tenant compte des autres prescriptions figurant dans le dossier du patient. Par validation, on entend
 notamment :
+a) l'identification du patient;
 Source SILGENEVE PUBLIC, 3
 
 rsGE K 4 05.12: Règlement sur les produits thérapeutiques (RPTh)
-a) l'identification du patient;
 b) la vérification de l'authenticité et de la validité de l'ordonnance;
 c) la vérification du dosage, des limitations éventuelles d'emploi et des contre-indications;
 d) le contrôle des interactions;
@@ -446,7 +445,8 @@ Intitulé
 
 K 4 05.12 R sur les produits
 thérapeutiques
-Modification : néant
+Modification :
+1. n.t. : 11/3
 
 Date
 d'adoption
@@ -457,5 +457,9 @@ vigueur
 09.09.2020
 
 16.09.2020
+
+14.02.2024
+
+21.02.2024
 
 Source SILGENEVE PUBLIC, 7
