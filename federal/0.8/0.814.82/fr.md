@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convention de Minamata du 10 octobre 2013 sur le mercure"
 lang: "fr"
-version: "2023-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20230928/fr/xml/fedlex-data-admin-ch-eli-cc-2017-467-20230928-fr-xml-2.xml"
+version: "2024-02-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20240222/fr/xml/fedlex-data-admin-ch-eli-cc-2017-467-20240222-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 25 mai 2016[^2]
 
 Entrée en vigueur pour la Suisse le 16 août 2017
 
-(État le 28 septembre 2023)
+(État le 22 février 2024)
 
 Les Parties à la présente Convention,
 
@@ -984,7 +984,7 @@ En cas de désaccord au sujet de la compétence de la commission de conciliation
 
 Les frais de la commission de conciliation sont supportés par les parties au différend à parts égales, à moins qu’elles n’en conviennent autrement. La commission tient un relevé de tous ses frais et en fournit un état final aux parties.
 
-Champ d’application le 27 juin 2023
+Champ d’application le 22 février 2024
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -992,11 +992,11 @@ Champ d’application le 27 juin 2023
 | Afrique du Sud | 29 avril | 2019 | 28 juillet | 2019 |
 | Albanie | 26 mai | 2020 | 24 août | 2020 |
 | Algérie | 30 novembre | 2022 A | 28 février | 2023 |
-| Allemagne<sup>*</sup> | 15 septembre | 2017 | 14 décembre | 2017 |
+| Allemagne* | 15 septembre | 2017 | 14 décembre | 2017 |
 | Antigua-et-Barbuda | 23 septembre | 2016 A | 16 août | 2017 |
 | Arabie Saoudite | 27 février | 2019 A | 28 mai | 2019 |
-| Argentine<sup>*</sup> | 25 septembre | 2017 | 24 décembre | 2017 |
-| Arménie<sup>*</sup> | 13 décembre | 2017 | 13 mars | 2018 |
+| Argentine* | 25 septembre | 2017 | 24 décembre | 2017 |
+| Arménie* | 13 décembre | 2017 | 13 mars | 2018 |
 | Australie | 7 décembre | 2021 | 7 mars | 2022 |
 | Autriche* | 12 juin | 2017 | 10 septembre | 2017 |
 | Bahamas | 12 février | 2020 A | 12 mai | 2020 |
@@ -1016,8 +1016,8 @@ Champ d’application le 27 juin 2023
 | Canada* | 7 avril | 2017 | 16 août | 2017 |
 | Chili | 27 août | 2018 | 25 novembre | 2018 |
 | Chine | 31 août | 2016 | 16 août | 2017 |
-| [tab]Hong Kong | 31 août | 2016 | 16 août | 2017 |
-| [tab]Macao | 31 août | 2016 | 16 août | 2017 |
+| Hong Kong | 31 août | 2016 | 16 août | 2017 |
+| Macao | 31 août | 2016 | 16 août | 2017 |
 | Chypre | 25 février | 2020 | 25 mai | 2020 |
 | Colombie | 26 août | 2019 | 24 novembre | 2019 |
 | Comores | 23 juillet | 2019 | 21 octobre | 2019 |
@@ -1026,7 +1026,7 @@ Champ d’application le 27 juin 2023
 | Costa Rica | 19 janvier | 2017 | 16 août | 2017 |
 | Côte d’Ivoire | 1<sup>er</sup> octobre | 2019 | 30 décembre | 2019 |
 | Croatie | 25 septembre | 2017 | 24 décembre | 2017 |
-| Cuba<sup>*</sup> | 30 janvier | 2018 A | 30 avril | 2018 |
+| Cuba* | 30 janvier | 2018 A | 30 avril | 2018 |
 | Danemark | 18 mai | 2017 | 16 août | 2017 |
 | Groenland | 10 février | 2021 | 10 février | 2021 |
 | Djibouti | 23 septembre | 2014 | 16 août | 2017 |
@@ -1042,6 +1042,7 @@ Champ d’application le 27 juin 2023
 | France | 15 juin | 2017 | 13 septembre | 2017 |
 | Gabon | 24 septembre | 2014 | 16 août | 2017 |
 | Gambie | 7 novembre | 2016 | 16 août | 2017 |
+| Géorgie* | 17 juillet | 2023 | 15 octobre | 2023 |
 | Ghana | 23 mars | 2017 | 16 août | 2017 |
 | Grèce | 10 juin | 2020 | 8 septembre | 2020 |
 | Guinée | 21 octobre | 2014 | 16 août | 2017 |
@@ -1058,9 +1059,10 @@ Champ d’application le 27 juin 2023
 | Irlande | 18 mars | 2019 | 16 juin | 2019 |
 | Islande | 3 mai | 2018 A | 1<sup>er</sup> août | 2018 |
 | Italie | 5 janvier | 2021 | 5 avril | 2021 |
-| Jamaïque<sup>*</sup> | 19 juillet | 2017 | 17 octobre | 2017 |
+| Jamaïque* | 19 juillet | 2017 | 17 octobre | 2017 |
 | Japon | 2 février | 2016 | 16 août | 2017 |
 | Jordanie | 12 novembre | 2015 | 16 août | 2017 |
+| Kenya | 22 septembre | 2023 | 21 décembre | 2023 |
 | Kiribati | 28 juillet | 2017 A | 26 octobre | 2017 |
 | Koweït | 3 décembre | 2015 | 16 août | 2017 |
 | Laos | 21 septembre | 2017 A | 20 décembre | 2017 |
@@ -1072,17 +1074,18 @@ Champ d’application le 27 juin 2023
 | Luxembourg | 21 septembre | 2017 | 20 décembre | 2017 |
 | Macédoine du Nord | 12 mars | 2020 | 10 juin | 2020 |
 | Madagascar | 13 mai | 2015 | 16 août | 2017 |
-| Malawi<sup>*</sup> | 23 juin | 2023 | 21 septembre | 2023 |
+| Malawi* | 23 juin | 2023 | 21 septembre | 2023 |
 | Mali | 27 mai | 2016 | 16 août | 2017 |
 | Malte | 18 mai | 2017 | 16 août | 2017 |
-| Maurice<sup>*</sup> | 21 septembre | 2017 | 20 décembre | 2017 |
+| Maurice* | 21 septembre | 2017 | 20 décembre | 2017 |
 | Mauritanie | 18 août | 2015 | 16 août | 2017 |
 | Mexique | 29 septembre | 2015 | 16 août | 2017 |
 | Moldova* | 20 juin | 2017 | 18 septembre | 2017 |
 | Monaco | 24 septembre | 2014 | 16 août | 2017 |
 | Mongolie | 28 septembre | 2015 | 16 août | 2017 |
 | Monténégro | 10 juin | 2019 | 8 septembre | 2019 |
-| Namibie<sup>*</sup> | 6 septembre | 2017 A | 5 décembre | 2017 |
+| Mozambique | 19 février | 2024 | 19 mai | 2024 |
+| Namibie* | 6 septembre | 2017 A | 5 décembre | 2017 |
 | Nicaragua | 29 octobre | 2014 | 16 août | 2017 |
 | Niger | 9 juin | 2017 | 7 septembre | 2017 |
 | Nigéria | 1<sup>er</sup> février | 2018 | 2 mai | 2018 |
@@ -1107,6 +1110,7 @@ Champ d’application le 27 juin 2023
 | Rwanda | 29 juin | 2017 A | 27 septembre | 2017 |
 | Sainte-Lucie | 23 janvier | 2019 A | 23 avril | 2019 |
 | Saint-Kitts-et-Nevis | 24 mai | 2017 A | 22 août | 2017 |
+| Saint-Vincent-et-les Grenadines | 18 août | 2023 A | 16 novembre | 2023 |
 | Samoa | 24 septembre | 2015 | 16 août | 2017 |
 | Sao Tomé-et-Principe | 30 août | 2018 A | 28 novembre | 2018 |
 | Sénégal | 3 mars | 2016 | 16 août | 2017 |
@@ -1127,13 +1131,14 @@ Champ d’application le 27 juin 2023
 | Tonga | 22 octobre | 2018 A | 20 janvier | 2019 |
 | Turquie* | 4 octobre | 2022 | 2 janvier | 2023 |
 | Tuvalu | 7 juin | 2019 A | 5 septembre | 2019 |
+| Ukraine* | 18 août | 2023 | 16 novembre | 2023 |
 | Union européenne* | 18 mai | 2017 | 16 août | 2017 |
 | Uruguay | 24 septembre | 2014 | 16 août | 2017 |
 | Vanuatu | 16 octobre | 2018 A | 14 janvier | 2019 |
 | Vietnam | 23 juin | 2017 | 21 septembre | 2017 |
 | Zambie | 11 mars | 2016 | 16 août | 2017 |
 | Zimbabwe | 19 août | 2021 | 17 novembre | 2021 |
-| * Réserves et déclarationsLes textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarationsLes textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 2017 3915
 [^2]: Erratum du 5 nov. 2019 (RO 2019 3439).

@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convenzione di Minamata del 10 ottobre 2013 sul mercurio"
 lang: "it"
-version: "2023-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20230928/it/xml/fedlex-data-admin-ch-eli-cc-2017-467-20230928-it-xml-2.xml"
+version: "2024-02-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20240222/it/xml/fedlex-data-admin-ch-eli-cc-2017-467-20240222-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>di Minamata sul mercurio
 
 Conclusa il 10 ottobre 2013<br>Approvata dall’Assemblea federale il 18 dicembre 2015[^1]<br>Strumento di ratifica depositato dalla Svizzera il 25 maggio 2016[^2]<br>Entrata in vigore per la Svizzera il 16 agosto 2017
 
-(Stato 28 settembre 2023)
+(Stato 22 febbraio 2024)
 
 Le parti della presente convenzione,
 
@@ -978,9 +978,9 @@ In caso di disaccordo sulla competenza della commissione di conciliazione, è qu
 
 Se non altrimenti concordato, le spese della commissione di conciliazione sono a carico in ugual misura delle parti della disputa. La commissione tiene un registro delle proprie spese e fornisce alle parti un rendiconto conclusivo.
 
-Campo d’applicazione il 27 giugno 2023
+Campo d’applicazione il 22 febbraio 2024
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 2 maggio | 2017 A | 16 agosto | 2017 |
 | Albania | 26 maggio | 2020 | 24 agosto | 2020 |
@@ -991,7 +991,7 @@ Campo d’applicazione il 27 giugno 2023
 | Armenia<sup>*</sup> | 13 dicembre | 2017 | 13 marzo | 2018 |
 | Australia | 7 dicembre | 2021 | 7 marzo | 2022 |
 | Austria* | 12 giugno | 2017 | 10 settembre | 2017 |
-| Bahama | 12 febbraio | 2020 A | 12 maggio | 2020 |
+| Bahamas | 12 febbraio | 2020 A | 12 maggio | 2020 |
 | Bahrein | 6 luglio | 2021 A | 4 ottobre | 2021 |
 | Bangladesh | 18 aprile | 2023 | 17 luglio | 2023 |
 | Belgio | 26 febbraio | 2018 | 27 maggio | 2018 |
@@ -1022,7 +1022,6 @@ Campo d’applicazione il 27 giugno 2023
 | Croazia | 25 settembre | 2017 | 24 dicembre | 2017 |
 | Cuba<sup>*</sup> | 30 gennaio | 2018 A | 30 aprile | 2018 |
 | Danimarca | 18 maggio | 2017 | 16 agosto | 2017 |
-| Groenlandia | 10 febbraio | 2021 | 10 febbraio | 2021 |
 | Dominicana, Repubblica | 20 marzo | 2018 | 18 giugno | 2018 |
 | Ecuador | 29 luglio | 2016 | 16 agosto | 2017 |
 | El Salvador | 20 giugno | 2017 A | 18 settembre | 2017 |
@@ -1035,6 +1034,7 @@ Campo d’applicazione il 27 giugno 2023
 | Francia | 15 giugno | 2017 | 13 settembre | 2017 |
 | Gabon | 24 settembre | 2014 | 16 agosto | 2017 |
 | Gambia | 7 novembre | 2016 | 16 agosto | 2017 |
+| Georgia<sup>*</sup> | 17 luglio | 2023 | 15 ottobre | 2023 |
 | Germania<sup>*</sup> | 15 settembre | 2017 | 14 dicembre | 2017 |
 | Ghana | 23 marzo | 2017 | 16 agosto | 2017 |
 | Giamaica<sup>*</sup> | 19 luglio | 2017 | 17 ottobre | 2017 |
@@ -1042,6 +1042,7 @@ Campo d’applicazione il 27 giugno 2023
 | Gibuti | 23 settembre | 2014 | 16 agosto | 2017 |
 | Giordania | 12 novembre | 2015 | 16 agosto | 2017 |
 | Grecia | 10 giugno | 2020 | 8 settembre | 2020 |
+| Groenlandia | 10 febbraio | 2021 | 10 febbraio | 2021 |
 | Guinea | 21 ottobre | 2014 | 16 agosto | 2017 |
 | Guinea Equatoriale | 24 dicembre | 2019 A | 23 marzo | 2020 |
 | Guinea-Bissau | 22 ottobre | 2018 | 20 gennaio | 2019 |
@@ -1054,6 +1055,7 @@ Campo d’applicazione il 27 giugno 2023
 | Irlanda | 18 marzo | 2019 | 16 giugno | 2019 |
 | Islanda | 3 maggio | 2018 A | 1° agosto | 2018 |
 | Italia | 5 gennaio | 2021 | 5 aprile | 2021 |
+| Kenya | 22 settembre | 2023 | 21 dicembre | 2023 |
 | Kiribati | 28 luglio | 2017 A | 26 ottobre | 2017 |
 | Kuwait | 3 dicembre | 2015 | 16 agosto | 2017 |
 | Laos | 21 settembre | 2017 A | 20 dicembre | 2017 |
@@ -1076,6 +1078,7 @@ Campo d’applicazione il 27 giugno 2023
 | Monaco | 24 settembre | 2014 | 16 agosto | 2017 |
 | Mongolia | 28 settembre | 2015 | 16 agosto | 2017 |
 | Montenegro | 10 giugno | 2019 | 8 settembre | 2019 |
+| Mozambico | 19 febbraio | 2024 | 19 maggio | 2024 |
 | Namibia<sup>*</sup> | 6 settembre | 2017 A | 5 dicembre | 2017 |
 | Nicaragua | 29 ottobre | 2014 | 16 agosto | 2017 |
 | Niger | 9 giugno | 2017 | 7 settembre | 2017 |
@@ -1097,6 +1100,7 @@ Campo d’applicazione il 27 giugno 2023
 | Romania | 18 maggio | 2017 | 16 agosto | 2017 |
 | Ruanda | 29 giugno | 2017 A | 27 settembre | 2017 |
 | Saint Kitts e Nevis | 24 maggio | 2017 A | 22 agosto | 2017 |
+| Saint Vincent e Grenadine | 18 agosto | 2023 A | 16 novembre | 2023 |
 | Samoa | 24 settembre | 2015 | 16 agosto | 2017 |
 | Santa Lucia | 23 gennaio | 2019 A | 23 aprile | 2019 |
 | São Tomé e Príncipe | 30 agosto | 2018 A | 28 novembre | 2018 |
@@ -1120,6 +1124,7 @@ Campo d’applicazione il 27 giugno 2023
 | Tonga | 22 ottobre | 2018 A | 20 gennaio | 2019 |
 | Turchia* | 4 ottobre | 2022 | 2 gennaio | 2023 |
 | Tuvalu | 7 giugno | 2019 A | 5 settembre | 2019 |
+| Ucraina<sup>*</sup> | 18 agosto | 2023 | 16 novembre | 2023 |
 | Ungheria | 18 maggio | 2017 | 16 agosto | 2017 |
 | Unione europea* | 18 maggio | 2017 | 16 agosto | 2017 |
 | Uruguay | 24 settembre | 2014 | 16 agosto | 2017 |
@@ -1127,7 +1132,7 @@ Campo d’applicazione il 27 giugno 2023
 | Vietnam | 23 giugno | 2017 | 21 settembre | 2017 |
 | Zambia | 11 marzo | 2016 | 16 agosto | 2017 |
 | Zimbabwe | 19 agosto | 2021 | 17 novembre | 2021 |
-| * Riserve e dichiarazioniLe riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
 
 [^1]: RU 2017 3915
 [^2]: Correzione del 5 nov. 2019 (RU 2019 3439).
