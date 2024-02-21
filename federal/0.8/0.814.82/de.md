@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Übereinkommen von Minamata vom 10. Oktober 2013 über Quecksilber"
 lang: "de"
-version: "2023-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20230928/de/xml/fedlex-data-admin-ch-eli-cc-2017-467-20230928-de-xml-2.xml"
+version: "2024-02-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20240222/de/xml/fedlex-data-admin-ch-eli-cc-2017-467-20240222-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 25. Mai 2016[^2]
 
 In Kraft getreten für die Schweiz am 16. August 2017
 
-(Stand am 28. September 2023)
+(Stand am 22. Februar 2024)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -984,7 +984,7 @@ Bei Uneinigkeit darüber, ob die Vergleichskommission für die Prüfung einer ih
 
 Die Kosten der Vergleichskommission werden von den Streitparteien zu gleichen Teilen getragen, wenn sie nichts anderes vereinbaren. Die Kommission führt über alle ihre Kosten Buch und legt den Parteien eine Schlussabrechnung vor.
 
-Geltungsbereich am 27. Juni 2023
+Geltungsbereich am 22. Februar 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1029,6 +1029,7 @@ Geltungsbereich am 27. Juni 2023
 | Frankreich | 15. Juni | 2017 | 13. September | 2017 |
 | Gabun | 24. September | 2014 | 16. August | 2017 |
 | Gambia | 7. November | 2016 | 16. August | 2017 |
+| Georgien* | 17. Juli | 2023 | 15. Oktober | 2023 |
 | Ghana | 23. März | 2017 | 16. August | 2017 |
 | Griechenland | 10. Juni | 2020 | 8. September | 2020 |
 | Guinea | 21. Oktober | 2014 | 16. August | 2017 |
@@ -1049,6 +1050,7 @@ Geltungsbereich am 27. Juni 2023
 | Kamerun | 10. März | 2021 | 8. Juni | 2021 |
 | Kanada* | 7. April | 2017 | 16. August | 2017 |
 | Katar | 4. November | 2020 B | 2. Februar | 2021 |
+| Kenia | 22. September | 2023 | 21. Dezember | 2023 |
 | Kiribati | 28. Juli | 2017 B | 26. Oktober | 2017 |
 | Kolumbien | 26. August | 2019 | 24. November | 2019 |
 | Komoren | 23. Juli | 2019 | 21. Oktober | 2019 |
@@ -1065,7 +1067,7 @@ Geltungsbereich am 27. Juni 2023
 | Litauen | 15. Januar | 2018 | 15. April | 2018 |
 | Luxemburg | 21. September | 2017 | 20. Dezember | 2017 |
 | Madagaskar | 13. Mai | 2015 | 16. August | 2017 |
-| Malawi<sup>*</sup> | 23. Juni | 2023 | 21. September | 2023 |
+| Malawi* | 23. Juni | 2023 | 21. September | 2023 |
 | Mali | 27. Mai | 2016 | 16. August | 2017 |
 | Malta | 18. Mai | 2017 | 16. August | 2017 |
 | Marshallinseln | 29. Januar | 2019 B | 29. April | 2019 |
@@ -1076,6 +1078,7 @@ Geltungsbereich am 27. Juni 2023
 | Monaco | 24. September | 2014 | 16. August | 2017 |
 | Mongolei | 28. September | 2015 | 16. August | 2017 |
 | Montenegro | 10. Juni | 2019 | 8. September | 2019 |
+| Mosambik | 19. Februar | 2024 | 19. Mai | 2024 |
 | Namibia<sup>*</sup> | 6. September | 2017 B | 5. Dezember | 2017 |
 | Nicaragua | 29. Oktober | 2014 | 16. August | 2017 |
 | Niederlande* <sup>a</sup> | 18. Mai | 2017 | 16. August | 2017 |
@@ -1113,6 +1116,7 @@ Geltungsbereich am 27. Juni 2023
 | Sri Lanka | 19. Juni | 2017 | 17. September | 2017 |
 | St. Kitts und Nevis | 24. Mai | 2017 B | 22. August | 2017 |
 | St. Lucia | 23. Januar | 2019 B | 23. April | 2019 |
+| St. Vincent und die Grenadinen | 18. August | 2023 B | 16. November | 2023 |
 | Südafrika | 29. April | 2019 | 28. Juli | 2019 |
 | Suriname | 2. August | 2018 B | 31. Oktober | 2018 |
 | Syrien | 26. Juli | 2017 | 24. Oktober | 2017 |
@@ -1124,6 +1128,7 @@ Geltungsbereich am 27. Juni 2023
 | Tschechische Republik* | 19. Juni | 2017 | 17. September | 2017 |
 | Türkei* | 4. Oktober | 2022 | 2. Januar | 2023 |
 | Tuvalu | 7. Juni | 2019 B | 5. September | 2019 |
+| Ukraine* | 18. August | 2023 | 16. November | 2023 |
 | Ungarn | 18. Mai | 2017 | 16. August | 2017 |
 | Uruguay | 24. September | 2014 | 16. August | 2017 |
 | Vanuatu | 16. Oktober | 2018 B | 14. Januar | 2019 |
