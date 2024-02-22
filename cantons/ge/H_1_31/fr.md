@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 31"
 title: "Loi sur les taxis et les voitures de transport avec chauffeur"
 lang: "fr"
-version: "2022-11-01"
-source: "https://www.lexfind.ch/tolv/222664/fr"
+version: "2024-02-23"
+source: "https://www.lexfind.ch/tolv/238957/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32030"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVT
 
 Source SILGENEVE PUBLIC
 
-Refonte
+Dernières modifications au 23 février 2024
 
 Loi sur les taxis et les voitures de
 transport avec chauffeur
@@ -209,9 +209,7 @@ L’autorisation est délivrée à une personne physique ou morale lorsque la re
 a) a son domicile, respectivement son siège en Suisse;
 b) est inscrite au registre du commerce;
 c) est titulaire de la carte professionnelle de chauffeur de taxi, respectivement de VTC selon la catégorie des
-services qu’elle propose, et en réalise toujours les conditions de délivrance. Lorsque la requérante est une
-personne morale, le titulaire de la carte professionnelle doit être une personne ayant le pouvoir d’engager
-et de représenter valablement l’entreprise;
+services qu’elle propose, et en réalise toujours les conditions de délivrance;(1)
 d) est affiliée auprès d’une caisse de compensation ou dispose d’une attestation d’annonce délivrée par une
 caisse de compensation, a déclaré l’ensemble de son personnel et est à jour avec le paiement des
 cotisations sociales qui lui incombent;
@@ -242,11 +240,11 @@ activité.
 Conditions de délivrance
 2
 L’autorisation est délivrée à une personne physique ou morale lorsque la requérante :
+a) a son domicile, respectivement son siège en Suisse;
+b) est inscrite au registre du commerce;
 Source SILGENEVE PUBLIC, 3
 
 rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
-a) a son domicile, respectivement son siège en Suisse;
-b) est inscrite au registre du commerce;
 c) est ressortissante suisse ou au bénéfice d’une autorisation lui permettant de travailler en Suisse comme
 indépendante. Lorsque la requérante est une personne morale, les conditions visées à l’article 7, alinéa 3,
 lettre b, de la présente loi doivent être réalisées par la ou les personnes ayant le pouvoir d’engager et de
@@ -323,11 +321,11 @@ plus remplie.
 Caducité
 9
 Le département constate la caducité de l’autorisation lorsque :
+a) son titulaire y renonce par écrit;
+b) son titulaire ne dépose pas une requête en renouvellement 3 mois avant son échéance;
 Source SILGENEVE PUBLIC, 4
 
 rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
-a) son titulaire y renonce par écrit;
-b) son titulaire ne dépose pas une requête en renouvellement 3 mois avant son échéance;
 c) son titulaire a atteint l’âge de 75 ans révolus;
 d) son titulaire n’en fait pas un usage effectif, en tant que chauffeur, respectivement en tant qu’entreprise
 pendant 6 mois consécutifs. Est réservé le cas d’incapacité totale de travail provisoire du chauffeur titulaire
@@ -400,9 +398,6 @@ Lors du détachement, ils doivent être en mesure d’établir en tout temps avo
 4
 Le Conseil d’Etat peut prévoir un système électronique permettant de s’assurer du respect des procédures
 visées à l’alinéa 2.
-Source SILGENEVE PUBLIC, 5
-
-rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 
 Chapitre III
 
@@ -411,6 +406,9 @@ Exercice des professions
 Section 1
 
 Dispositions communes
+Source SILGENEVE PUBLIC, 5
+
+rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 
 Art. 18
 Obligations relatives aux voitures
@@ -486,14 +484,14 @@ Le Conseil d’Etat définit les modalités techniques pour l’aménagement des
 Il peut, pour des motifs de police liés à l’ordre public, restreindre provisoirement le droit d’utiliser les voies
 réservées aux transports en commun visées à l’alinéa 1, lettre b, ou interdire définitivement l’accès des taxis à
 certains tronçons.
-Source SILGENEVE PUBLIC, 6
-
-rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 Art. 21
 Obligations relatives aux voitures
 1
 Tout taxi en service doit être muni en permanence d’un équipement composé :
 a) d’un compteur horokilométrique ou d’un dispositif alternatif reconnu pour calculer le prix des courses;
+Source SILGENEVE PUBLIC, 6
+
+rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 b) d’une enseigne lumineuse « Taxi » fixée sur le toit de la voiture et comportant des témoins lumineux
 permettant d’indiquer si le taxi est libre ou occupé, respectivement si le tarif I ou II est appliqué;
 c) d’un logo officiel distinctif sur chaque côté de la voiture, l’enseigne « Taxi » étant réservée à cette seule
@@ -552,8 +550,7 @@ Prix des courses
 Les prix des courses des VTC sont fixés librement et par entente entre le client et le chauffeur ou entre le
 client et l’entreprise de transport. L’accord sur le prix maximal doit intervenir avant la course et ne peut être
 modifié unilatéralement.
-2
-Le Conseil d’Etat peut fixer des prix maximum si des abus sont constatés.
+2 (1)
 
 Section 4
 
@@ -571,14 +568,13 @@ dispositions d’exécution ou qui utilisent des véhicules ne répondant pas au
 Toute entreprise doit s’assurer que les taxis utilisés, respectivement les VTC utilisées ou mises à disposition
 dans le cadre de son activité répondent aux exigences prévues par le droit fédéral applicable ainsi que par la
 présente loi et ses dispositions d’exécution.
-Source SILGENEVE PUBLIC, 7
-
-rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 3
-
 L’entreprise offrant des services de transport doit en outre s’assurer que les chauffeurs qu’elle emploie
 respectent, dans le cadre de leur activité, le droit fédéral applicable ainsi que la présente loi et ses dispositions
 d’exécution.
+Source SILGENEVE PUBLIC, 7
+
+rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 Art. 28
 Obligations vis-à-vis du personnel
 1
@@ -656,14 +652,13 @@ Prescriptions autonomes
 1
 L’Aéroport international de Genève a la compétence de réglementer l’accès des taxis et des VTC à son
 périmètre.
-Source SILGENEVE PUBLIC, 8
-
-rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 2
-
 Pour les services de taxis, le règlement de l’Aéroport international de Genève peut :
 a) définir une zone de son périmètre exclusivement réservée aux taxis (zone réservée), et fixer une taxe
 d’accès à cette zone, servant à son aménagement, sa gestion et sa surveillance;
+Source SILGENEVE PUBLIC, 8
+
+rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 b) prendre toutes mesures opérationnelles pour réguler l’accès à la zone réservée et garantir une prise en
 charge fluide des clients;
 c) limiter, pour des motifs de sécurité et d’ordre public, le nombre de voitures présentes simultanément dans
@@ -738,14 +733,13 @@ de la présente loi.
 3
 Le Conseil d’Etat fixe le montant de la taxe et détermine les modalités de sa perception ainsi que de la gestion
 de son produit.
-Source SILGENEVE PUBLIC, 9
-
-rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 4
-
 Le Conseil d’Etat prévoit une réduction de la taxe lorsque le détenteur a installé dans son taxi un dispositif de
 prise en charge de personnes en situation de handicap, homologué par l’autorité cantonale compétente au
 moyen de la mention correspondante sur le permis de circulation.
+Source SILGENEVE PUBLIC, 9
+
+rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 
 Chapitre VII
 
@@ -823,18 +817,17 @@ d’exécution, jusqu’au rétablissement d’une situation conforme au droit.
 En cas de récidive ou si la contrevenante ne rétablit pas la situation dans un délai de 6 mois, le département
 prononce le retrait de l’autorisation d’exploiter. Pour les entreprises de transport, l’article 13, alinéa 10, et l’article
 14, alinéa 3, de la présente loi sont applicables pour le surplus.
-
-Source SILGENEVE PUBLIC, 10
-
-rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 5
-
 En cas de retrait de l’autorisation, une nouvelle requête en délivrance de l’autorisation visée aux articles 10 et
 11 de la présente loi ne peut être déposée qu’après un délai d’une année à compter de la date d’entrée en force
 de la décision.
 Suspension et retrait de l’autorisation d’usage accru du domaine public ou de la carte
 professionnelle
+Source SILGENEVE PUBLIC, 10
+
+rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 6
+
 Le département peut, sans préjudice de la mesure visée à l’alinéa 2, prononcer :
 a) la suspension de l’autorisation pour une durée de 1 à 5 mois;
 b) le retrait de l’autorisation;
@@ -901,17 +894,17 @@ L’entreprise de transport annoncée sous l’égide de la loi sur les taxis et
 chauffeur, du 13 octobre 2016, doit requérir, dans un délai d’une année à compter de l’entrée en vigueur de la
 présente loi, l’autorisation visée à son article 10 pour pouvoir poursuivre son activité.
 Entreprises de diffusion de courses
-
-Source SILGENEVE PUBLIC, 11
-
-rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 5
-
 L’entreprise de diffusion de courses annoncée sous l’égide de la loi sur les taxis et les voitures de transport
 avec chauffeur, du 13 octobre 2016, doit requérir, dans un délai de 6 mois à compter de l’entrée en vigueur de
 la présente loi, l’autorisation visée à son article 11 pour pouvoir poursuivre son activité.
 Autorisations d’usage accru du domaine public et immatriculations de taxis et de VTC
+
+Source SILGENEVE PUBLIC, 11
+
+rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 6
+
 Les autorisations d’usage accru du domaine public délivrées en application de la loi sur les taxis et les voitures
 de transport avec chauffeur, du 13 octobre 2016, demeurent valables après l’entrée en vigueur de la présente
 loi.
@@ -953,7 +946,9 @@ Intitulé
 
 L sur les taxis et les voitures de
 transport avec chauffeur
-Modification : néant
+Modifications :
+1. a. : 10/2c phr. 2, 26/2
+(Arrêt TF 2C_79/2023)
 
 Date
 d'adoption
@@ -964,5 +959,9 @@ vigueur
 28.01.2022
 
 01.11.2022
+
+23.02.2024
+
+23.02.2024
 
 Source SILGENEVE PUBLIC, 12
