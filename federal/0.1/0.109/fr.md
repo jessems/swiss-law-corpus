@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Convention du 13 décembre 2006 relative aux droits des personnes handicapées"
 lang: "fr"
-version: "2022-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20221004/fr/xml/fedlex-data-admin-ch-eli-cc-2014-245-20221004-fr-xml-7.xml"
+version: "2024-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20240223/fr/xml/fedlex-data-admin-ch-eli-cc-2014-245-20240223-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 15 avril 2014
 
 Entrée en vigueur pour la Suisse le 15 mai 2014
 
-(État le 4 octobre 2022)
+(État le 23 février 2024)
 
 Les États Parties à la présente Convention,
 
@@ -603,9 +603,9 @@ Les textes anglais, arabe, chinois, espagnol, français et russe de la présente
 
 (Suivent les signatures)
 
-Champ d’application le 4 octobre 2022
+Champ d’application le 23 février 2024
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 18 septembre | 2012 A | 18 octobre | 2012 |
 | Afrique du Sud | 30 novembre | 2007 | 3 mai | 2008 |
@@ -638,6 +638,7 @@ Champ d’application le 4 octobre 2022
 | Burkina Faso | 23 juillet | 2009 | 22 août | 2009 |
 | Burundi | 22 mai | 2014 | 21 juin | 2014 |
 | Cambodge | 20 décembre | 2012 | 19 janvier | 2013 |
+| Cameroun | 28 septembre | 2023 | 28 octobre | 2023 |
 | Canada* | 11 mars | 2010 | 10 avril | 2010 |
 | Cap-Vert | 10 octobre | 2011 | 9 novembre | 2011 |
 | Chili | 29 juillet | 2008 | 28 août | 2008 |
@@ -685,6 +686,7 @@ Champ d’application le 4 octobre 2022
 | Hongrie** | 20 juillet | 2007 | 3 mai | 2008 |
 | Îles Cook | 8 mai | 2009 A | 7 juin | 2009 |
 | Îles Marshall | 17 mars | 2015 A | 16 avril | 2015 |
+| Îles Salomon | 22 juin | 2023 | 22 juillet | 2023 |
 | Inde | 1<sup>er</sup> octobre | 2007 | 3 mai | 2008 |
 | Indonésie | 30 novembre | 2011 | 30 décembre | 2011 |
 | Iran* | 23 octobre | 2009 A | 22 novembre | 2009 |
@@ -706,6 +708,7 @@ Champ d’application le 4 octobre 2022
 | Lettonie** | 1<sup>er</sup> mars | 2010 | 31 mars | 2010 |
 | Libéria | 26 juillet | 2012 | 25 août | 2012 |
 | Libye* | 13 février | 2018 | 15 mars | 2018 |
+| Liechtenstein* | 18 décembre | 2023 | 17 janvier | 2024 |
 | Lituanie* | 18 août | 2010 | 17 septembre | 2010 |
 | Luxembourg | 26 septembre | 2011 | 26 octobre | 2011 |
 | Macédoine du Nord | 29 décembre | 2011 | 28 janvier | 2012 |
@@ -771,6 +774,7 @@ Champ d’application le 4 octobre 2022
 | Slovénie | 24 avril | 2008 | 24 mai | 2008 |
 | Somalie | 6 août | 2019 | 5 septembre | 2019 |
 | Soudan | 24 avril | 2009 | 24 mai | 2009 |
+| Soudan du Sud | 5 février | 2024 A | 6 mars | 2024 |
 | Sri Lanka | 8 février | 2016 | 9 mars | 2016 |
 | Suède** | 15 décembre | 2008 | 14 janvier | 2009 |
 | Suisse** | 15 avril | 2014 A | 15 mai | 2014 |
@@ -779,6 +783,7 @@ Champ d’application le 4 octobre 2022
 | Tanzanie | 10 novembre | 2009 | 10 décembre | 2009 |
 | Tchad | 20 juin | 2019 | 20 juillet | 2020 |
 | Thaïlande | 29 juillet | 2008 | 28 août | 2008 |
+| Timor-Leste | 17 janvier | 2023 A | 16 février | 2023 |
 | Togo | 1<sup>er</sup> mars | 2011 | 31 mars | 2011 |
 | Trinité-et-Tobago | 25 juin | 2015 | 25 juillet | 2015 |
 | Tunisie | 2 avril | 2008 | 3 mai | 2008 |
@@ -794,7 +799,7 @@ Champ d’application le 4 octobre 2022
 | Yémen | 26 mars | 2009 | 25 avril | 2009 |
 | Zambie | 1<sup>er</sup> février | 2010 | 3 mars | 2010 |
 | Zimbabwe | 23 septembre | 2013 A | 23 octobre | 2013 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas aux Tokélaou. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas aux Tokélaou. |  |  |  |  |
 
 [^1]: RO 2014 1117
 [^2]: RS 0.120
