@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Convenzione del 13 dicembre 2006 sui diritti delle persone con disabilità"
 lang: "it"
-version: "2022-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20221004/it/xml/fedlex-data-admin-ch-eli-cc-2014-245-20221004-it-xml-7.xml"
+version: "2024-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20240223/it/xml/fedlex-data-admin-ch-eli-cc-2014-245-20240223-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione <br>sui diritti delle persone con disabilità
 
-Conclusa a New York il 13 dicembre 2006
+Conclusa a New York il 13 dicembre 2006<br>Approvata dall’Assemblea federale il 13 dicembre 2013[^1]<br>Strumento di adesione depositato dalla Svizzera il 15 aprile 2014<br>Entrata in vigore per la Svizzera il 15 maggio 2014
 
-Approvata dall’Assemblea federale il 13 dicembre 2013[^1]
-
-Strumento di adesione depositato dalla Svizzera il 15 aprile 2014
-
-Entrata in vigore per la Svizzera il 15 maggio 2014
-
-(Stato 4 ottobre 2022)
+(Stato 23 febbraio 2024)
 
 Gli Stati parte di questa Convenzione,
 
@@ -603,9 +597,9 @@ I testi in arabo, cinese, francese, inglese, russo e spagnolo della presente Con
 
 (Seguono le firme)
 
-Campo d’applicazione il 4 ottobre 2022
+Campo d’applicazione il 23 febbraio 2024
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 18 settembre | 2012 A | 18 ottobre | 2012 |
 | Albania | 11 febbraio | 2013 | 13 marzo | 2013 |
@@ -636,6 +630,7 @@ Campo d’applicazione il 4 ottobre 2022
 | Burkina Faso | 23 luglio | 2009 | 22 agosto | 2009 |
 | Burundi | 22 maggio | 2014 | 21 giugno | 2014 |
 | Cambogia | 20 dicembre | 2012 | 19 gennaio | 2013 |
+| Camerun | 28 settembre | 2023 | 28 ottobre | 2023 |
 | Canada* | 11 marzo | 2010 | 10 aprile | 2010 |
 | Capo Verde | 10 ottobre | 2011 | 9 novembre | 2011 |
 | Ceca, Repubblica** | 28 settembre | 2009 | 28 ottobre | 2009 |
@@ -650,7 +645,6 @@ Campo d’applicazione il 4 ottobre 2022
 | Comore | 16 giugno | 2016 | 16 luglio | 2016 |
 | Congo (Brazzaville) | 2 settembre | 2014 | 2 ottobre | 2014 |
 | Congo (Kinshasa) | 30 settembre | 2015 A | 30 ottobre | 2015 |
-| Cook, Isole | 8 maggio | 2009 A | 7 giugno | 2009 |
 | Corea del Nord | 6 dicembre | 2016 | 5 gennaio | 2017 |
 | Corea del Sud <sup>a</sup> | 11 dicembre | 2008 | 10 gennaio | 2009 |
 | Costa d’Avorio | 10 gennaio | 2014 | 9 febbraio | 2014 |
@@ -684,8 +678,8 @@ Campo d’applicazione il 4 ottobre 2022
 | Grenada | 27 agosto | 2014 | 26 settembre | 2014 |
 | Guatemala | 7 aprile | 2009 | 7 maggio | 2009 |
 | Guinea | 8 febbraio | 2008 | 3 maggio | 2008 |
-| Guinea-Bissau | 24 settembre | 2014 | 24 ottobre | 2014 |
 | Guinea equatoriale | 25 marzo | 2022 A | 24 aprile | 2022 |
+| Guinea-Bissau | 24 settembre | 2014 | 24 ottobre | 2014 |
 | Guyana | 10 settembre | 2014 | 10 ottobre | 2014 |
 | Haiti | 23 luglio | 2009 A | 22 agosto | 2009 |
 | Honduras | 14 aprile | 2008 | 14 maggio | 2008 |
@@ -707,6 +701,7 @@ Campo d’applicazione il 4 ottobre 2022
 | Lettonia** | 1° marzo | 2010 | 31 marzo | 2010 |
 | Liberia | 26 luglio | 2012 | 25 agosto | 2012 |
 | Libia* | 13 febbraio | 2018 | 15 marzo | 2018 |
+| Liechtenstein<sup>*</sup> | 18 dicembre | 2023 | 17 gennaio | 2024 |
 | Lituania* | 18 agosto | 2010 | 17 settembre | 2010 |
 | Lussemburgo | 26 settembre | 2011 | 26 ottobre | 2011 |
 | Macedonia del Nord | 29 dicembre | 2011 | 28 gennaio | 2012 |
@@ -736,6 +731,7 @@ Campo d’applicazione il 4 ottobre 2022
 | Nigeria | 24 settembre | 2010 | 24 ottobre | 2010 |
 | Norvegia* ** | 3 giugno | 2013 | 3 luglio | 2013 |
 | Nuova Zelanda <sup>a</sup> | 25 settembre | 2008 | 25 ottobre | 2008 |
+| Cook, Isole | 8 maggio | 2009 A | 7 giugno | 2009 |
 | Oman | 6 gennaio | 2009 | 5 febbraio | 2009 |
 | Paesi Bassi* ** | 14 giugno | 2016 | 14 luglio | 2016 |
 | Pakistan | 5 luglio | 2011 | 4 agosto | 2011 |
@@ -754,6 +750,7 @@ Campo d’applicazione il 4 ottobre 2022
 | Russia | 25 settembre | 2012 | 25 ottobre | 2012 |
 | Saint Kitts e Nevis | 17 ottobre | 2019 | 16 novembre | 2019 |
 | Saint Vincent e Grenadine | 29 ottobre | 2010 A | 28 novembre | 2010 |
+| Salomone, Isole | 22 giugno | 2023 | 22 luglio | 2023 |
 | Samoa | 2 dicembre | 2016 | 1° gennaio | 2017 |
 | San Marino | 22 febbraio | 2008 | 3 maggio | 2008 |
 | Santa Lucia | 11 giugno | 2020 | 11 luglio | 2020 |
@@ -771,11 +768,13 @@ Campo d’applicazione il 4 ottobre 2022
 | Sri Lanka | 8 febbraio | 2016 | 9 marzo | 2016 |
 | Sudafrica | 30 novembre | 2007 | 3 maggio | 2008 |
 | Sudan | 24 aprile | 2009 | 24 maggio | 2009 |
+| Sudan del Sud | 5 febbraio | 2024 A | 6 marzo | 2024 |
 | Suriname* | 29 marzo | 2017 | 28 aprile | 2017 |
 | Svezia** | 15 dicembre | 2008 | 14 gennaio | 2009 |
 | Svizzera** | 15 aprile | 2014 A | 15 maggio | 2014 |
 | Tanzania | 10 novembre | 2009 | 10 dicembre | 2009 |
 | Thailandia | 29 luglio | 2008 | 28 agosto | 2008 |
+| Timor Est | 17 gennaio | 2023 A | 16 febbraio | 2023 |
 | Togo | 1° marzo | 2011 | 31 marzo | 2011 |
 | Trinidad e Tobago | 25 giugno | 2015 | 25 luglio | 2015 |
 | Tunisia | 2 aprile | 2008 | 3 maggio | 2008 |
@@ -794,7 +793,7 @@ Campo d’applicazione il 4 ottobre 2022
 | Yemen | 26 marzo | 2009 | 25 aprile | 2009 |
 | Zambia | 1° febbraio | 2010 | 3 marzo | 2010 |
 | Zimbabwe | 23 settembre | 2013 A | 23 ottobre | 2013 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obboezioni, non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
 
 [^1]: RU 2014 1117
 [^2]: RS 0.120
