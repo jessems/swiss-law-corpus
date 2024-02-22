@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 15. Oktober 2016"
 lang: "de"
-version: "2023-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20230223/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20230223-de-xml-5.xml"
+version: "2024-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20240223/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20240223-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 7. November 2018
 
 In Kraft getreten für die Schweiz am 1. Januar 2019
 
-(Stand am 23. Februar 2023)
+(Stand am 23. Februar 2024)
 
 Übersetzung
 
@@ -318,21 +318,24 @@ Jede Vertragspartei kann jederzeit vor Inkrafttreten dieser Änderung für sie e
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 23. Februar 2023
+Geltungsbereich am 23. Februar 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten <br> |  |
 |---|---|---|---|---|
-| Albanien | 18. Januar | 2019 | 18. April | 2019 |
+| Albanien* | 18. Januar | 2019 | 18. April | 2019 |
 | Andorra | 23. Januar | 2019 | 23. April | 2019 |
 | Angola | 16. November | 2020 | 14. Februar | 2021 |
 | Argentinien | 22. November | 2019 | 20. Februar | 2020 |
 | Armenien | 2. Mai | 2019 | 31. Juli | 2019 |
+| Ägypten | 22. August | 2023 | 20. November | 2023 |
 | Äthiopien | 5. Juli | 2019 | 3. Oktober | 2019 |
 | Australien | 27. Oktober | 2017 | 1. Januar | 2019 |
+| Bahamas | 30. Mai | 2023 | 28. August | 2023 |
 | Bangladesch | 8. Juni | 2020 | 6. September | 2020 |
 | Barbados | 19. April | 2018 | 1. Januar | 2019 |
 | Belarus | 3. November | 2022 | 1. Februar | 2023 |
 | Belgien | 4. Juni | 2018 | 1. Januar | 2019 |
+| Belize | 3. Oktober | 2023 | 1. Januar | 2024 |
 | Benin | 19. März | 2018 | 1. Januar | 2019 |
 | Bhutan | 27. September | 2019 | 26. Dezember | 2019 |
 | Bolivien | 9. Oktober | 2020 | 7. Januar | 2021 |
@@ -345,11 +348,10 @@ Geltungsbereich am 23. Februar 2023
 | Chile | 19. September | 2017 | 1. Januar | 2019 |
 | China* | 17. Juni | 2021 | 15. September | 2021 |
 | Macau | 17. Juni | 2021 | 15. September | 2021 |
-| Cook-Inseln | 22. August | 2019 | 20. November | 2019 |
 | Costa Rica | 23. Mai | 2018 | 1. Januar | 2019 |
 | Côte d’Ivoire | 29. November | 2017 | 1. Januar | 2019 |
 | Dänemark <sup>a</sup> | 6. Dezember | 2018 | 1. Januar | 2019 |
-| Deutschland | 14. November | 2017 | 1. Januar | 2019 |
+| Deutschland** | 14. November | 2017 | 1. Januar | 2019 |
 | Dominikanische Republik | 14. April | 2021 | 13. Juli | 2021 |
 | Ecuador | 22. Januar | 2018 | 1. Januar | 2019 |
 | El Salvador | 13. September | 2021 | 12. Dezember | 2021 |
@@ -362,9 +364,11 @@ Geltungsbereich am 23. Februar 2023
 | Frankreich | 29. März | 2018 | 1. Januar | 2019 |
 | Gabun | 28. Februar | 2018 | 1. Januar | 2019 |
 | Gambia | 5. Mai | 2021 | 3. August | 2021 |
+| Georgien | 11. Juli | 2023 | 9. Oktober | 2023 |
 | Ghana | 2. August | 2019 | 31. Oktober | 2019 |
 | Grenada | 29. Mai | 2018 | 1. Januar | 2019 |
 | Griechenland* | 5. Oktober | 2018 | 1. Januar | 2019 |
+| Guatemala | 11. Januar | 2024 | 10. April | 2024 |
 | Guinea-Bissau | 22. Oktober | 2018 | 1. Januar | 2019 |
 | Heiliger Stuhl* | 17. Juni | 2020 B | 15. September | 2020 |
 | Honduras | 28. Januar | 2019 | 28. April | 2019 |
@@ -379,6 +383,7 @@ Geltungsbereich am 23. Februar 2023
 | Kamerun | 24. August | 2021 | 22. November | 2021 |
 | Kanada | 3. November | 2017 | 1. Januar | 2019 |
 | Kap Verde | 28. Oktober | 2020 | 26. Januar | 2021 |
+| Kenia | 22. September | 2023 | 21. Dezember | 2023 |
 | Kirgisistan | 8. September | 2020 | 7. Dezember | 2020 |
 | Kiribati | 26. Oktober | 2018 | 1. Januar | 2019 |
 | Kolumbien | 25. Februar | 2021 | 26. Mai | 2021 |
@@ -405,17 +410,19 @@ Geltungsbereich am 23. Februar 2023
 | Mauritius | 1. Oktober | 2019 | 30. Dezember | 2019 |
 | Mexiko | 25. September | 2018 | 1. Januar | 2019 |
 | Mikronesien | 12. Mai | 2017 | 1. Januar | 2019 |
+| Moldau | 22. September | 2023 | 21. Dezember | 2023 |
 | Mongolei | 27. Juli | 2022 | 25. Oktober | 2022 |
 | Montenegro | 23. April | 2019 | 22. Juli | 2019 |
 | Mosambik | 16. Januar | 2020 | 15. April | 2020 |
 | Namibia | 16. Mai | 2019 | 14. August | 2019 |
 | Nauru | 3. November | 2022 | 1. Februar | 2023 |
 | Neuseeland <sup>b</sup> | 3. Oktober | 2019 | 1. Januar | 2020 |
+| Cook-Inseln | 22. August | 2019 | 20. November | 2019 |
+| Niue | 24. April | 2018 | 1. Januar | 2019 |
 | Nicaragua | 30. September | 2020 | 29. Dezember | 2020 |
 | Niederlande | 8. Februar | 2018 | 1. Januar | 2019 |
 | Niger | 29. August | 2018 | 1. Januar | 2019 |
 | Nigeria | 20. Dezember | 2018 | 1. Januar | 2019 |
-| Niue | 24. April | 2018 | 1. Januar | 2019 |
 | Nordmazedonien | 12. März | 2020 | 10. Juni | 2020 |
 | Norwegen | 6. September | 2017 | 1. Januar | 2019 |
 | Österreich | 27. September | 2018 | 1. Januar | 2019 |
@@ -444,6 +451,7 @@ Geltungsbereich am 23. Februar 2023
 | Singapur | 1. Juni | 2022 | 30. August | 2022 |
 | Slowakei | 16. November | 2017 | 1. Januar | 2019 |
 | Slowenien | 7. Dezember | 2018 | 1. Januar | 2019 |
+| Spanien | 9. Juni | 2023 | 7. September | 2023 |
 | Sri Lanka | 28. September | 2018 | 1. Januar | 2019 |
 | St. Lucia | 2. November | 2021 | 31. Januar | 2022 |
 | St. Vincent und die Grenadinen | 7. November | 2022 | 5. Februar | 3023 |
@@ -471,7 +479,7 @@ Geltungsbereich am 23. Februar 2023
 | Vereinigte Staaten | 31. Oktober | 2022 | 29. Januar | 2023 |
 | Vietnam | 27. September | 2019 | 26. Dezember | 2019 |
 | Zypern** | 22. Juli | 2019 | 20. Oktober | 2019 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Organisation <br>der Vereinten Nationen (UNO): http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Die Änderung des Montrealer Protokolls gilt nicht für Grönland.<sup>b</sup> Die Änderung des Montrealer Protokolls gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Organisation <br>der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Die Änderung des Montrealer Protokolls gilt nicht für Grönland.<sup>b</sup> Die Änderung des Montrealer Protokolls gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: SR 0.814.021
 [^2]: SR 0.814.021.4

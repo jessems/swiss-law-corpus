@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 15 ottobre 2016"
 lang: "it"
-version: "2023-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20230223/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20230223-it-xml-5.xml"
+version: "2024-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20240223/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20240223-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Emendamento al Protocollo di Montreal<br>sulle sostanze che impoveriscono lo str
 
 Adottato dalla 28<sup>a</sup> riunione delle Parti a Kigali il 15 ottobre 2016<br>Ratificato con strumento depositato dalla Svizzera il 7 novembre 2018<br>Entrato in vigore per la Svizzera il 1° gennaio 2019
 
-(Stato 23 febbraio 2023)
+(Stato 23 febbraio 2024)
 
 Traduzione
 
@@ -316,11 +316,11 @@ Ogni Parte può, in qualsiasi momento prima che il presente emendamento entri in
 
 (Seguono le firme)
 
-Campo d’applicazione il 23 febbraio 2023
+Campo d’applicazione il 23 febbraio 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
-| Albania | 18 gennaio | 2019 | 18 aprile | 2019 |
+| Albania* | 18 gennaio | 2019 | 18 aprile | 2019 |
 | Andorra | 23 gennaio | 2019 | 23 aprile | 2019 |
 | Angola | 16 novembre | 2020 | 14 febbraio | 2021 |
 | Argentina | 22 novembre | 2019 | 20 febbraio | 2020 |
@@ -329,7 +329,9 @@ Campo d’applicazione il 23 febbraio 2023
 | Austria | 27 settembre | 2018 | 1° gennaio | 2019 |
 | Bangladesh | 8 giugno | 2020 | 6 settembre | 2020 |
 | Barbados | 19 aprile | 2018 | 1° gennaio | 2019 |
+| Bahamas | 30 maggio | 2023 | 28 agosto | 2023 |
 | Belgio | 4 giugno | 2018 | 1° gennaio | 2019 |
+| Belize | 3 ottobre | 2023 | 1° gennaio | 2024 |
 | Benin | 19 marzo | 2018 | 1° gennaio | 2019 |
 | Bhutan | 27 settembre | 2019 | 26 dicembre | 2019 |
 | Bielorussia | 3 novembre | 2022 | 1° febbraio | 2023 |
@@ -353,7 +355,6 @@ Campo d’applicazione il 23 febbraio 2023
 | Colombia | 25 febbraio | 2021 | 26 maggio | 2021 |
 | Comore | 16 novembre | 2017 | 1° gennaio | 2019 |
 | Congo (Brazzaville) | 16 giugno | 2022 | 14 settembre | 2022 |
-| Cook, Isole | 22 agosto | 2019 | 20 novembre | 2019 |
 | Corea (Nord) | 21 settembre | 2017 | 1° gennaio | 2019 |
 | Corea (Sud) | 19 gennaio | 2023 | 19 aprile | 2023 |
 | Costa Rica | 23 maggio | 2018 | 1° gennaio | 2019 |
@@ -362,6 +363,7 @@ Campo d’applicazione il 23 febbraio 2023
 | Cuba | 20 giugno | 2019 | 18 settembre | 2019 |
 | Danimarca <sup>a</sup> | 6 dicembre | 2018 | 1° gennaio | 2019 |
 | Ecuador | 22 gennaio | 2018 | 1° gennaio | 2019 |
+| Egitto | 22 agosto | 2023 | 20 novembre | 2023 |
 | El Salvador | 13 settembre | 2021 | 12 dicembre | 2021 |
 | Eritrea | 7 febbraio | 2023 | 8 maggio | 2023 |
 | Estonia | 27 settembre | 2018 | 1° gennaio | 2019 |
@@ -373,12 +375,14 @@ Campo d’applicazione il 23 febbraio 2023
 | Francia | 29 marzo | 2018 | 1° gennaio | 2019 |
 | Gabon | 28 febbraio | 2018 | 1° gennaio | 2019 |
 | Gambia | 5 maggio | 2021 | 3 agosto | 2021 |
-| Germania | 14 novembre | 2017 | 1° gennaio | 2019 |
+| Georgia | 11 luglio | 2023 | 9 ottobre | 2023 |
+| Germania** | 14 novembre | 2017 | 1° gennaio | 2019 |
 | Ghana | 2 agosto | 2019 | 31 ottobre | 2019 |
 | Giappone | 18 dicembre | 2018 | 1° gennaio | 2019 |
 | Giordania | 16 ottobre | 2019 | 14 gennaio | 2020 |
 | Grecia* | 5 ottobre | 2018 | 1° gennaio | 2019 |
 | Grenada | 29 maggio | 2018 | 1° gennaio | 2019 |
+| Guatemala | 11 gennaio | 2024 | 10 aprile | 2024 |
 | Guinea-Bissau | 22 ottobre | 2018 | 1° gennaio | 2019 |
 | Honduras | 28 gennaio | 2019 | 28 aprile | 2019 |
 | India | 27 settembre | 2021 | 26 dicembre | 2021 |
@@ -388,6 +392,7 @@ Campo d’applicazione il 23 febbraio 2023
 | Isole Marshall | 15 maggio | 2017 | 1° gennaio | 2019 |
 | Isole Salomone | 23 maggio | 2022 | 21 agosto | 2022 |
 | Italia | 25 maggio | 2022 | 23 agosto | 2022 |
+| Kenya | 22 settembre | 2023 | 21 dicembre | 2023 |
 | Kirghizistan | 8 settembre | 2020 | 7 dicembre | 2020 |
 | Kiribati | 26 ottobre | 2018 | 1° gennaio | 2019 |
 | Laos | 16 novembre | 2017 | 1° gennaio | 2019 |
@@ -407,6 +412,7 @@ Campo d’applicazione il 23 febbraio 2023
 | Maurizio | 1° ottobre | 2019 | 30 dicembre | 2019 |
 | Messico | 25 settembre | 2018 | 1° gennaio | 2019 |
 | Micronesia | 12 maggio | 2017 | 1° gennaio | 2019 |
+| Moldova | 22 settembre | 2023 | 21 dicembre | 2023 |
 | Mongolia | 27 luglio | 2022 | 25 ottobre | 2022 |
 | Montenegro | 23 aprile | 2019 | 22 luglio | 2019 |
 | Mozambico | 16 gennaio | 2020 | 15 aprile | 2020 |
@@ -415,9 +421,10 @@ Campo d’applicazione il 23 febbraio 2023
 | Nicaragua | 30 settembre | 2020 | 29 dicembre | 2020 |
 | Niger | 29 agosto | 2018 | 1° gennaio | 2019 |
 | Nigeria | 20 dicembre | 2018 | 1° gennaio | 2019 |
-| Niue | 24 aprile | 2018 | 1° gennaio | 2019 |
 | Norvegia | 6 settembre | 2017 | 1° gennaio | 2019 |
 | Nuova Zelanda <sup>b</sup> | 3 ottobre | 2019 | 1° gennaio | 2020 |
+| Cook, Isole | 22 agosto | 2019 | 20 novembre | 2019 |
+| Niue | 24 aprile | 2018 | 1° gennaio | 2019 |
 | Paesi Bassi | 8 febbraio | 2018 | 1° gennaio | 2019 |
 | Palau | 29 agosto | 2017 | 1° gennaio | 2019 |
 | Panama | 28 settembre | 2018 | 1° gennaio | 2019 |
@@ -446,6 +453,7 @@ Campo d’applicazione il 23 febbraio 2023
 | Siria | 5 aprile | 2021 | 4 luglio | 2021 |
 | Slovacchia | 16 novembre | 2017 | 1° gennaio | 2019 |
 | Slovenia | 7 dicembre | 2018 | 1° gennaio | 2019 |
+| Spagna | 9 giugno | 2023 | 7 settembre | 2023 |
 | Sri Lanka | 28 settembre | 2018 | 1° gennaio | 2019 |
 | Stati Uniti | 31 ottobre | 2022 | 29 gennaio | 2023 |
 | Sudafrica | 1° agosto | 2019 | 30 ottobre | 2019 |
@@ -469,7 +477,7 @@ Campo d’applicazione il 23 febbraio 2023
 | Vietnam | 27 settembre | 2019 | 26 dicembre | 2019 |
 | Zambia | 15 marzo | 2021 | 13 giugno | 2021 |
 | Zimbabwe | 18 ottobre | 2022 | 16 gennaio | 2023 |
-| * Riserve e dichiarazioni.** Obiezioni.Le Riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi in francese ed in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org/ o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.<sup>a</sup> L’Emendamento al Prot. di Montreal non si applica alla Groenlandia.<sup>b</sup> L’Emendamento al Prot. di Montreal non si applica a Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le Riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi in francese ed in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.<sup>a</sup> L’Emendamento al Prot. di Montreal non si applica alla Groenlandia.<sup>b</sup> L’Emendamento al Prot. di Montreal non si applica a Tokelau. |  |  |  |  |
 
 [^1]: RS 0.814.021
 [^2]: RS 0.814.021.4

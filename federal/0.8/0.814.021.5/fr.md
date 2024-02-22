@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 15 octobre 2016"
 lang: "fr"
-version: "2023-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20230223/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20230223-fr-xml-5.xml"
+version: "2024-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20240223/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20240223-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Instrument de ratification déposé par la Suisse le 7 novembre 2018
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> janvier 2019
 
-(État le 23 février 2023)
+(État le 23 février 2024)
 
 Texte original
 
@@ -319,23 +319,25 @@ Toute Partie peut, à tout moment avant l’entrée en vigueur du présent Amend
 
 (Suivent les signatures)
 
-Champ d’application le 23 février 2023
+Champ d’application le 23 février 2024
 
 | états parties | Ratification <br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 1<sup>er</sup> août | 2019 | 30 octobre | 2019 |
-| Albanie | 18 janvier | 2019 | 18 avril | 2019 |
-| Allemagne | 14 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
+| Albanie* | 18 janvier | 2019 | 18 avril | 2019 |
+| Allemagne** | 14 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Andorre | 23 janvier | 2019 | 23 avril | 2019 |
 | Angola | 16 novembre | 2020 | 14 février | 2021 |
 | Argentine | 22 novembre | 2019 | 20 février | 2020 |
 | Arménie | 2 mai | 2019 | 31 juillet | 2019 |
 | Australie | 27 octobre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Autriche | 27 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Bahamas | 30 mai | 2023 | 28 août | 2023 |
 | Bangladesh | 8 juin | 2020 | 6 septembre | 2020 |
 | Barbade | 19 avril | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Bélarus | 3 novembre | 2022 | 1<sup>er</sup> février | 2023 |
 | Belgique | 4 juin | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Belize | 3 octobre | 2023 | 1<sup>er</sup> janvier | 2024 |
 | Bénin | 19 mars | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Bhoutan | 27 septembre | 2019 | 26 décembre | 2019 |
 | Bolivie | 9 octobre | 2020 | 7 janvier | 2021 |
@@ -363,9 +365,11 @@ Champ d’application le 23 février 2023
 | Croatie | 6 décembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Cuba | 20 juin | 2019 | 18 septembre | 2019 |
 | Danemark <sup>a</sup> | 6 décembre | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Égypte | 22 août | 2023 | 20 novembre | 2023 |
 | El Salvador | 13 septembre | 2021 | 12 décembre | 2021 |
 | équateur | 22 janvier | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Érythrée | 7 février | 2023 | 8 mai | 2023 |
+| Espagne | 9 juin | 2023 | 7 septembre | 2023 |
 | Estonie | 27 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Eswatini | 24 novembre | 2020 | 22 février | 2021 |
 | États-Unis | 31 octobre | 2022 | 29 janvier | 2023 |
@@ -375,13 +379,14 @@ Champ d’application le 23 février 2023
 | France | 29 mars | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Gabon | 28 février | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Gambie | 5 mai | 2021 | 3 août | 2021 |
+| Géorgie | 11 juillet | 2023 | 9 octobre | 2023 |
 | Ghana | 2 août | 2019 | 31 octobre | 2019 |
 | Grèce* | 5 octobre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Grenade | 29 mai | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Guatemala | 11 janvier | 2024 | 10 avril | 2024 |
 | Guinée-Bissau | 22 octobre | 2018 | 1<sup>er</sup> janvier | 2019 |
-| Hongrie | 14 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Honduras | 28 janvier | 2019 | 28 avril | 2019 |
-| Îles Cook | 22 août | 2019 | 20 novembre | 2019 |
+| Hongrie | 14 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Îles Marshall | 15 mai | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Îles Salomon | 23 mai | 2022 | 21 août | 2022 |
 | Inde | 27 septembre | 2021 | 26 décembre | 2021 |
@@ -391,6 +396,7 @@ Champ d’application le 23 février 2023
 | Italie | 25 mai | 2022 | 23 août | 2022 |
 | Japon | 18 décembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Jordanie | 16 octobre | 2019 | 14 janvier | 2020 |
+| Kenya | 22 septembre | 2023 | 21 décembre | 2023 |
 | Kirghizistan | 8 septembre | 2020 | 7 décembre | 2020 |
 | Kiribati | 26 octobre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Laos | 16 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
@@ -410,6 +416,7 @@ Champ d’application le 23 février 2023
 | Maurice | 1<sup>er</sup> octobre | 2019 | 30 décembre | 2019 |
 | Mexique | 25 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Micronésie | 12 mai | 2017 | 1<sup>er</sup> janvier | 2019 |
+| Moldova | 22 septembre | 2023 | 21 décembre | 2023 |
 | Mongolie | 27 juillet | 2022 | 25 octobre | 2022 |
 | Monténégro | 23 avril | 2019 | 22 juillet | 2019 |
 | Mozambique | 16 janvier | 2020 | 15 avril | 2020 |
@@ -418,9 +425,10 @@ Champ d’application le 23 février 2023
 | Nicaragua | 30 septembre | 2020 | 29 décembre | 2020 |
 | Niger | 29 août | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Nigéria | 20 décembre | 2018 | 1<sup>er</sup> janvier | 2019 |
-| Nioué | 24 avril | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Norvège | 6 septembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Nouvelle-Zélande <sup>b</sup> | 3 octobre | 2019 | 1<sup>er</sup> janvier | 2020 |
+| Îles Cook | 22 août | 2019 | 20 novembre | 2019 |
+| Nioué | 24 avril | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Ouganda | 21 juin | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Palaos | 29 août | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Panama | 28 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
@@ -438,11 +446,11 @@ Champ d’application le 23 février 2023
 | Île de Man | 25 février | 2021 | 25 février | 2021 |
 | Russie | 3 octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
 | Rwanda | 23 mai | 2017 | 1<sup>er</sup> janvier | 2019 |
-| Samoa | 23 mars | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Saint-Marin | 20 octobre | 2020 | 18 janvier | 2021 |
 | Saint-Siège* | 17 juin | 2020 A | 15 septembre | 2020 |
 | Saint-Vincent-et-les Grenadines | 7 novembre | 2022 | 5 février | 3023 |
 | Sainte-Lucie | 2 novembre | 2021 | 31 janvier | 2022 |
+| Samoa | 23 mars | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Sao Tomé-et-Principe | 4 octobre | 2019 | 2 janvier | 2020 |
 | Sénégal | 31 août | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Serbie | 8 octobre | 2021 | 6 janvier | 2022 |
@@ -452,8 +460,8 @@ Champ d’application le 23 février 2023
 | Slovaquie | 16 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Slovénie | 7 décembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Sri Lanka | 28 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
-| Suisse | 7 novembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Suède | 17 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
+| Suisse | 7 novembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Syrie | 5 avril | 2021 | 4 juillet | 2021 |
 | Tadjikistan | 29 juin | 2022 | 27 septembre | 2022 |
 | Tanzanie | 25 mars | 2022 | 23 juin | 2022 |
@@ -472,7 +480,7 @@ Champ d’application le 23 février 2023
 | Vietnam | 27 septembre | 2019 | 26 décembre | 2019 |
 | Zambie | 15 mars | 2021 | 13 juin | 2021 |
 | Zimbabwe | 18 octobre | 2022 | 16 janvier | 2023 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’Amendement au Protocole de Montréal ne s’applique pas au Groenland.<sup>b</sup> L’Amendement au Protocole de Montréal ne s’applique pas aux Tokélaou. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): https://treaties.un.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’Amendement au Protocole de Montréal ne s’applique pas au Groenland.<sup>b</sup> L’Amendement au Protocole de Montréal ne s’applique pas aux Tokélaou. |  |  |  |  |
 
 [^1]: RS 0.814.021
 [^2]: RS 0.814.021.4
