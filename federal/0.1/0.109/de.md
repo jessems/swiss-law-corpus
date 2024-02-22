@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Übereinkommen vom 13. Dezember 2006 über die Rechte von Menschen mit Behinderungen"
 lang: "de"
-version: "2022-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20221004/de/xml/fedlex-data-admin-ch-eli-cc-2014-245-20221004-de-xml-7.xml"
+version: "2024-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20240223/de/xml/fedlex-data-admin-ch-eli-cc-2014-245-20240223-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Beitrittsurkunde von der Schweiz hinterlegt am 15. April 2014
 
 In Kraft getreten für die Schweiz am 15. Mai 2014
 
-(Stand am 4. Oktober 2022)
+(Stand am 23. Februar 2024)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -603,7 +603,7 @@ Der arabische, der chinesische, der englische, der französische, der russische 
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 4. Oktober 2022
+Geltungsbereich am 23. Februar 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -640,7 +640,6 @@ Geltungsbereich am 4. Oktober 2022
 | China | 1. August | 2008 | 31. August | 2008 |
 | Hongkong* | 1. August | 2008 | 31. August | 2008 |
 | Macau | 1. August | 2008 | 31. August | 2008 |
-| Cook-Inseln | 8. Mai | 2009 B | 7. Juni | 2009 |
 | Costa Rica | 1. Oktober | 2008 | 31. Oktober | 2008 |
 | Côte d’Ivoire | 10. Januar | 2014 | 9. Februar | 2014 |
 | Dänemark | 24. Juli | 2009 | 23. August | 2009 |
@@ -681,6 +680,7 @@ Geltungsbereich am 4. Oktober 2022
 | Jemen | 26. März | 2009 | 25. April | 2009 |
 | Jordanien | 31. März | 2008 | 3. Mai | 2008 |
 | Kambodscha | 20. Dezember | 2012 | 19. Januar | 2013 |
+| Kamerun | 28. September | 2023 | 28. Oktober | 2023 |
 | Kanada* | 11. März | 2010 | 10. April | 2010 |
 | Kap Verde | 10. Oktober | 2011 | 9. November | 2011 |
 | Kasachstan | 21. April | 2015 | 21. Mai | 2015 |
@@ -702,6 +702,7 @@ Geltungsbereich am 4. Oktober 2022
 | Lettland** | 1. März | 2010 | 31. März | 2010 |
 | Liberia | 26. Juli | 2012 | 25. August | 2012 |
 | Libyen* | 13. Februar | 2018 | 15. März | 2018 |
+| Liechtenstein<sup>*</sup> | 18. Dezember | 2023 | 17. Januar | 2024 |
 | Litauen* | 18. August | 2010 | 17. September | 2010 |
 | Luxemburg | 26. September | 2011 | 26. Oktober | 2011 |
 | Madagaskar | 12. Juni | 2015 | 12. Juli | 2015 |
@@ -726,6 +727,7 @@ Geltungsbereich am 4. Oktober 2022
 | Nauru | 27. Juni | 2012 B | 27. Juli | 2012 |
 | Nepal | 7. Mai | 2010 | 6. Juni | 2010 |
 | Neuseeland <sup>a</sup> | 25. September | 2008 | 25. Oktober | 2008 |
+| Cook-Inseln | 8. Mai | 2009 B | 7. Juni | 2009 |
 | Nicaragua | 7. Dezember | 2007 | 3. Mai | 2008 |
 | Niederlande* ** | 14. Juni | 2016 | 14. Juli | 2016 |
 | Niger | 24. Juni | 2008 | 24. Juli | 2008 |
@@ -747,6 +749,7 @@ Geltungsbereich am 4. Oktober 2022
 | Ruanda | 15. Dezember | 2008 B | 14. Januar | 2009 |
 | Rumänien** | 31. Januar | 2011 | 2. März | 2011 |
 | Russland | 25. September | 2012 | 25. Oktober | 2012 |
+| Salomoninseln | 22. Juni | 2023 | 22. Juli | 2023 |
 | Sambia | 1. Februar | 2010 | 3. März | 2010 |
 | Samoa | 2. Dezember | 2016 | 1. Januar | 2017 |
 | San Marino | 22. Februar | 2008 | 3. Mai | 2008 |
@@ -769,11 +772,13 @@ Geltungsbereich am 4. Oktober 2022
 | St. Lucia | 11. Juni | 2020 | 11. Juli | 2020 |
 | St. Vincent und die Grenadinen | 29. Oktober | 2010 B | 28. November | 2010 |
 | Sudan | 24. April | 2009 | 24. Mai | 2009 |
+| Südsudan | 5. Februar | 2024 B | 6. März | 2024 |
 | Suriname* | 29. März | 2017 | 28. April | 2017 |
 | Syrien* | 10. Juli | 2009 | 9. August | 2009 |
 | Südafrika | 30. November | 2007 | 3. Mai | 2008 |
 | Tansania | 10. November | 2009 | 10. Dezember | 2009 |
 | Thailand | 29. Juli | 2008 | 28. August | 2008 |
+| Timor-Leste | 17. Januar | 2023 B | 16. Februar | 2023 |
 | Togo | 1. März | 2011 | 31. März | 2011 |
 | Trinidad und Tobago | 25. Juni | 2015 | 25. Juli | 2015 |
 | Tschad | 20. Juni | 2019 | 20. Juli | 2019 |
