@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.27"
 title: "Règlement relatif à la renaturation des cours d’eau et des rives"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/218857/fr"
+version: "2024-02-27"
+source: "https://www.lexfind.ch/tolv/235908/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31670"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 2 05.27: Règlement relatif à la renaturation des cours d’eau et des r
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 4 septembre 2018
+Dernières modifications au 27 février 2024
 
 Règlement relatif à la
 renaturation des cours d’eau et
@@ -36,8 +36,8 @@ financement du programme de renaturation.
 Art. 2
 But
 1 Ce fonds assure :
-a) les charges de fonctionnement de la section renaturation du service du lac, de la renaturation des cours
-d’eau et de la pêche (ci-après : service);(7)
+a) les charges de fonctionnement de la section renaturation du service de l'aménagement des eaux et de la
+pêche(9) (ci-après : service);(7)
 b) les frais des prestations (imputations internes) des services autres que celui cité sous letttre a qui
 contribuent à la réalisation du programme de renaturation;
 c) les frais relatifs aux études générales, préalables et particulières;
@@ -106,6 +106,8 @@ Modifications :
 2/1a)
 7. n.t. : 2/1a
 8. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+9. n.t. : rectification selon 7C/1, B 2 05
+(2/1a)
 
 Date
 d'adoption
@@ -133,8 +135,10 @@ vigueur
 
 25.11.2015
 04.09.2018
+27.02.2024
 
 17.05.2016
 04.09.2018
+27.02.2024
 
 Source SILGENEVE PUBLIC, 2
