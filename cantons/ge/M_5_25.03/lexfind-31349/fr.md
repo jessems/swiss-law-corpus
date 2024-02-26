@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 25.03"
 title: "Règlement sur l'organisation des offices cantonaux chargés de l’agriculture, de la nature et de l’eau"
 lang: "fr"
-version: "2022-09-14"
-source: "https://www.lexfind.ch/tolv/221347/fr"
+version: "2024-02-27"
+source: "https://www.lexfind.ch/tolv/235873/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31349"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE M 5 25.03: Règlement sur l'organisation des offices cantonaux chargés de 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 14 septembre 2022
+Dernières modifications au 27 février 2024
 
 Règlement sur l'organisation des
 offices cantonaux chargés de
@@ -228,27 +228,27 @@ L’office cantonal de l’agriculture et de la nature(2) peut autoriser, par or
 les interventions.
 Art. 14
 Indemnités
-1 Les collaborateurs du service du paysage et des forêts, du service de la biodiversité et du service du lac, de
-la renaturation des cours d'eau et de la pêche exerçant des fonctions manuelles bénéficient d’une indemnité
-pour inconvénients de service selon le système prévu par le règlement fixant le statut des membres du
-personnel exerçant des fonctions manuelles, du 21 juin 1976.
+1 Les collaborateurs du service du paysage et des forêts, du service de la biodiversité, du service de
+l'aménagement des eaux et de la pêche(5) et du service du domaine public lacustre et de la capitainerie(5) exerçant
+des fonctions manuelles bénéficient d’une indemnité pour inconvénients de service selon le système prévu par
+le règlement fixant le statut des membres du personnel exerçant des fonctions manuelles, du 21 juin 1976.
 2 Pour compenser les horaires irréguliers, notamment ceux effectués de nuit, les week-ends et jours fériés, les
 gardes de l’environnement et les gardes-ports bénéficient d’une indemnité pour inconvénients de service
 calculée selon le système prévu par le règlement fixant le statut des membres du personnel exerçant des
 fonctions manuelles, du 21 juin 1976.
 3 Le personnel portant une arme de défense personnelle ainsi que le personnel titulaire du titre d'instructeur de
 tir perçoit une indemnité forfaitaire mensuelle de 113 francs (valeur au 1er janvier 2013).(a)
-4 Les collaborateurs du service du paysage et des forêts, du service de la biodiversité, du service du lac, de la
-renaturation des cours d'eau et de la pêche ainsi que les gardes de l'environnement et les gardes-ports mettant
+4 Les collaborateurs du service du paysage et des forêts, du service de la biodiversité, du service de
+l'aménagement des eaux et de la pêche(5) ainsi que les gardes de l'environnement et les gardes-ports mettant
 à disposition des locaux privés pour des véhicules professionnels, ou devant entretenir des vêtements de travail
 et uniformes, reçoivent une indemnité forfaitaire mensuelle de 113 francs (valeur au 1er janvier 2013).(a)
-5 L’office cantonal de l’agriculture et de la nature(2) fixe l’indemnité à laquelle ont droit les gardes de
+5 L’office cantonal de l’agriculture et de la nature (2) fixe l’indemnité à laquelle ont droit les gardes de
 l'environnement autorisés à utiliser un chien ou d’autres animaux pour les besoins du service.
 6 Les indemnités mentionnées aux alinéas 3 et 4 sont indexées au coût de la vie. Leur versement est suspendu
 dès le deuxième mois d'absence pour cause de maladie ou d’accident.
 Art. 15
 Permis de pêche
-Le département peut réglementer l'exercice de la pêche pour le personnel de l’office cantonal de l’eau(2).
+Le département peut réglementer l'exercice de la pêche pour le personnel de l’office cantonal de l’eau (2).
 
 Chapitre V
 
@@ -308,11 +308,15 @@ chap. III, 10 phr. 1, 11 phr. 1, 12/1, 13,
 14/5, 15)
 3. n.t. : 6/a, 8/a
 4. n. : 8/h
+5. n.t. : rectification selon 7C/1, B 2 05
+(14/1, 14/4)
 
 18.09.2019
 07.09.2022
+27.02.2024
 
 01.10.2019
 14.09.2022
+27.02.2024
 
 Source SILGENEVE PUBLIC, 5
