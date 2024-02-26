@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03"
 title: "Loi sur la santé"
 lang: "fr"
-version: "2023-11-04"
-source: "https://www.lexfind.ch/tolv/232743/fr"
+version: "2024-02-27"
+source: "https://www.lexfind.ch/tolv/235902/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31738"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 1 03: Loi sur la santé (LS)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 4 novembre 2023
+Dernières modifications au 27 février 2024
 
 Loi sur la santé
 (LS)
@@ -114,8 +114,8 @@ contrôles nécessaires.
 3 Il exerce en outre toutes les tâches et compétences qui lui sont attribuées par la présente loi ainsi que toutes
 celles qui ne relèvent pas d’un autre organe de l’Etat conformément aux législations fédérale et cantonale en
 la matière.
-4 Le département dispose à cet effet de la direction générale de la santé, comprenant le médecin, le
-pharmacien, le chimiste et le vétérinaire cantonal.(23)
+4 Le département dispose à cet effet de l’office cantonal de la santé (38), comprenant le médecin, le pharmacien,
+le chimiste et le vétérinaire cantonal.(23)
 5 Il collabore avec les départements dont les tâches et les activités peuvent avoir une influence sur la santé.
 Art. 7
 Délégation de tâches d’exécution
@@ -130,10 +130,10 @@ fournies et leur caractère efficace, adéquat et économique.
 4 Le département peut révoquer le mandat lorsque l’organisme mandaté ne remplit pas ses obligations. En cas
 de dol ou de négligence grave, il peut exiger le remboursement de tout ou partie des montants versés.
 Art. 8
-Direction générale de la santé
-1 La direction générale de la santé accomplit toutes les tâches de planification et de gestion du domaine de la
+Office cantonal de la santé(38)
+1 L’office cantonal de la santé(38) accomplit toutes les tâches de planification et de gestion du domaine de la
 santé qui ne sont pas attribuées à une autre autorité.
-2 Elle conseille le département dans tous ces domaines.
+2 Il conseille le département dans tous ces domaines.
 Source SILGENEVE PUBLIC, 2
 
 rsGE K 1 03: Loi sur la santé (LS)
@@ -165,8 +165,8 @@ Autorité supérieure de levée du secret professionnel
 1 Il est institué une commission chargée de statuer sur les demandes de levée du secret professionnel (ciaprès : la commission du secret professionnel) conformément à l’article 321 chiffre 2 du code pénal suisse, du
 21 décembre 1937.
 2 Elle est composée de 3 membres dont un médecin du Centre universitaire romand de médecine légale, qui
-assume la présidence, un représentant de la direction générale de la santé et un représentant d’organisations
-se vouant statutairement à la défense des droits des patients.(12)
+assume la présidence, un représentant de l’office cantonal de la santé (38) et un représentant d’organisations se
+vouant statutairement à la défense des droits des patients.(12)
 3 Les membres sont nommés par le Conseil d’Etat. Il est procédé à la désignation d’un suppléant pour chacun
 d’eux.
 4 En cas de requête en levée du secret professionnel présentant un caractère d’extrême urgence, le président
@@ -186,9 +186,8 @@ nécessaires à l’accomplissement de sa tâche et fixe ses règles de fonction
 5 Les membres de la commission, y compris le personnel auxiliaire, sont soumis au secret professionnel au
 sens de l’article 321 du code pénal suisse, du 21 décembre 1937.
 6 La commission est composée de 5 membres soit un médecin du Centre universitaire romand de médecine
-légale, qui assume la présidence, un représentant de la direction générale de la santé, un spécialiste de
-bioéthique, un avocat et un représentant d’organisations se vouant statutairement à la défense des droits des
-patients.
+légale, qui assume la présidence, un représentant de l’office cantonal de la santé(38), un spécialiste de bioéthique,
+un avocat et un représentant d’organisations se vouant statutairement à la défense des droits des patients.
 7 La commission peut être saisie par toute personne qui, connaissant l’existence d’un projet d’assistance au
 suicide, aurait des raisons sérieuses de penser que la personne suicidante est sous influence ou incapable de
 discernement et n’est donc pas libre d’exprimer ses doutes, cas échéant de changer son projet de suicide.
@@ -198,7 +197,6 @@ en passant outre un secret de fonction ou un secret professionnel n’est pas pu
 Source SILGENEVE PUBLIC, 3
 
 rsGE K 1 03: Loi sur la santé (LS)
-
 Art. 13
 Communes
 1 Les communes veillent, dans le cadre de leurs compétences, au maintien de l’hygiène générale conformément
@@ -266,12 +264,12 @@ Promotion de la santé des enfants et adolescents
 les structures d’accueil de la petite enfance, dans les écoles publiques et privées, dans les foyers et dans les
 institutions pour enfants et adolescents, en collaboration avec les communes, les institutions de santé et les
 associations.
+2 Il fixe en particulier les tâches, les compétences et l’organisation des services de santé scolaire et des autres
+professionnels et institutions de santé responsables de la santé scolaire.
 Source SILGENEVE PUBLIC, 4
 
 rsGE K 1 03: Loi sur la santé (LS)
-2 Il fixe en particulier les tâches, les compétences et l’organisation des services de santé scolaire et des autres
 
-professionnels et institutions de santé responsables de la santé scolaire.
 Art. 19
 Promotion de la santé au travail
 1 L’Etat encourage les mesures de promotion de la santé au travail, d’hygiène, de médecine et de sécurité liées
@@ -324,14 +322,12 @@ Promotion de la dignité en fin de vie
 professionnels de la santé.
 2 Il encourage l’élaboration de directives anticipées notamment dans les institutions de santé, en particulier dans
 les établissements médico-sociaux.
-Art. 25(15)
-
-Information sexuelle et planning familial
+Art. 25(15) Information sexuelle et planning familial
+L’Etat soutient l’information et les actions de promotion de la santé sexuelle, ainsi que les mesures de planning
+familial.
 Source SILGENEVE PUBLIC, 5
 
 rsGE K 1 03: Loi sur la santé (LS)
-L’Etat soutient l’information et les actions de promotion de la santé sexuelle, ainsi que les mesures de planning
-familial.
 Art. 26
 Prévention des accidents
 1 L’Etat encourage les actions de prévention des accidents, comportant des mesures passives agissant sur
@@ -394,14 +390,13 @@ Art. 28(23) Principe
 1 En tenant compte, notamment, de l’évolution démographique, la planification sanitaire cantonale a pour but
 de déterminer les besoins en santé et de définir les moyens de les satisfaire de la façon la plus efficiente
 possible.
-Source SILGENEVE PUBLIC, 6
-
-rsGE K 1 03: Loi sur la santé (LS)
 2 La planification sanitaire comprend le plan cantonal de promotion de la santé et de prévention ainsi que la
-
 planification des soins.
 3 Le Conseil d’Etat procède tous les 4 ans à l’évaluation et à la mise à jour de la planification sanitaire. Sur cette
 base, il présente au Grand Conseil un rapport de planification des soins et un rapport des activités de promotion
+Source SILGENEVE PUBLIC, 6
+
+rsGE K 1 03: Loi sur la santé (LS)
 de la santé et de prévention. Le Grand Conseil se prononce sur ces deux rapports dans les 6 mois sous forme
 de résolution.
 4 La réalisation, l’exécution et le financement de la planification sanitaire sont fixés dans des dispositions légales
@@ -437,7 +432,7 @@ cantonale.
 2 Les professionnels et les institutions de santé sont tenus de fournir les données et statistiques nécessaires à
 l’élaboration et à l’évaluation de la planification sanitaire cantonale, pour autant que ces informations ne soient
 pas déjà disponibles auprès d’autres organismes publics.
-3 En cas de non-respect de l’obligation prévue à l’alinéa 2, la direction générale de la santé peut prononcer une
+3 En cas de non-respect de l’obligation prévue à l’alinéa 2, l’office cantonal de la santé(38) peut prononcer une
 amende n’excédant pas 5 000 francs.
 Art. 32
 Rapport sur la santé de la population
@@ -460,13 +455,14 @@ Chapitre IVA
 Régulation des équipements médico-techniques lourds
 
 Art. 33A(24) Principes
+1 La régulation de l’offre d’équipements médico-techniques lourds vise à garantir des prestations de qualité,
+adaptées aux besoins de la population et contribuant équitablement à la maîtrise des coûts de la santé.
+
 Source SILGENEVE PUBLIC, 7
 
 rsGE K 1 03: Loi sur la santé (LS)
-1 La régulation de l’offre d’équipements médico-techniques lourds vise à garantir des prestations de qualité,
-
-adaptées aux besoins de la population et contribuant équitablement à la maîtrise des coûts de la santé.
 2 L’acquisition, la mise en service et l’utilisation de tout équipement médico-technique lourd, dans le domaine
+
 hospitalier ou ambulatoire public et privé, sont soumises à autorisation préalable du Conseil d’Etat, sur préavis
 d’une commission cantonale d’évaluation, laquelle est composée de 6 membres nommés par le Conseil d’Etat :
 a) 1 représentant du département;
@@ -527,15 +523,14 @@ du code civil suisse, du 10 décembre 1907, relatives au placement à des fins d
 3 Les institutions tiennent à disposition des patients une liste des organismes et individus admis à accompagner
 les patients.
 Art. 39
-
 Accompagnement des patients en fin de vie
+1 Les patients en fin de vie ont droit aux soins, au soulagement et au réconfort appropriés. Leurs proches doivent
+bénéficier d’une assistance et des conseils nécessaires.
 Source SILGENEVE PUBLIC, 8
 
 rsGE K 1 03: Loi sur la santé (LS)
-1 Les patients en fin de vie ont droit aux soins, au soulagement et au réconfort appropriés. Leurs proches doivent
-
-bénéficier d’une assistance et des conseils nécessaires.
 2 Les patients en fin de vie bénéficient d’un accompagnement adéquat et peuvent se faire entourer de leurs
+
 proches sans restriction horaire.
 Art. 39A(19) Assistance au suicide en EMPP et EMS
 1 Les établissements médicaux privés et publics (EMPP) et les établissements médico-sociaux (EMS) ne peuvent
@@ -594,12 +589,14 @@ de prestations, pour autant que les soins requis entrent dans la mission de cett
 3 Les personnes détenues et nécessitant des soins en milieu hospitalier sont admises selon leur état de santé
 dans le service de médecine pénitentiaire ou le service médical spécialisé des Hôpitaux universitaires de
 Genève.
+Art. 45
+
+Droit d'être informé
 Source SILGENEVE PUBLIC, 9
 
 rsGE K 1 03: Loi sur la santé (LS)
-Art. 45
-Droit d'être informé
 1 Le patient a le droit d’être informé de manière claire et appropriée sur :
+
 a) son état de santé;
 b) les traitements et interventions possibles, leurs bienfaits et leurs risques éventuels;
 c) les moyens de prévention des maladies et de conservation de la santé.
@@ -653,12 +650,14 @@ celles d'un tiers.(11)
 3 Le médecin responsable d’une institution de santé peut déléguer cette prérogative à un autre professionnel
 de la santé compétent.
 4 La mise en cellule d'isolement à caractère carcéral est interdite.
+Art. 51
+
+Mesures de contrainte – Modalités et protection des patients
 Source SILGENEVE PUBLIC, 10
 
 rsGE K 1 03: Loi sur la santé (LS)
-Art. 51
-Mesures de contrainte – Modalités et protection des patients
 1 La surveillance du patient est renforcée pendant toute la durée de la mesure de contrainte, dont le maintien
+
 fait l’objet d’évaluations régulières et fréquentes. Un protocole comprenant le but et le type de chaque mesure
 utilisée, ainsi que le nom de la personne responsable et le résultat des évaluations est inséré dans le dossier
 du patient.
@@ -734,16 +733,16 @@ Sort du dossier en cas de cessation d'activité
 dossier ou le transmet au professionnel de la santé qu’ils ont désigné. Sans réponse du patient dans un délai
 de 3 mois, le professionnel de la santé remet les dossiers à son successeur, pour archivage et moyennant le
 respect des règles sur le secret professionnel. A défaut, il les archive avec soin ou les remet à ses frais à
-l’association de son groupe professionnel pour une durée de 10 ans. Il informe la direction générale de la santé
+l’association de son groupe professionnel pour une durée de 10 ans. Il informe l’office cantonal de la santé (38)
 sur le sort des dossiers.(13)
 2 Les dossiers des professionnels de la santé exerçant en institution privée sont archivés par cette dernière
 sous la responsabilité du médecin responsable de l’institution.(13)
 3 En cas d’incapacité durable ou de décès du professionnel de la santé, ses dossiers sont placés sous la
-responsabilité de la direction générale de la santé qui peut habiliter, avec leur accord, l’association de son
-groupe professionnel ou un tiers. Les frais sont à la charge du professionnel de la santé ou de sa succession. (13)
+responsabilité de l’office cantonal de la santé(38) qui peut habiliter, avec leur accord, l’association de son groupe
+professionnel ou un tiers. Les frais sont à la charge du professionnel de la santé ou de sa succession. (13)
 4 Les dépositaires sont tenus au respect de la protection des données. En particulier, ils ne peuvent ni consulter,
 ni utiliser, ni communiquer les données contenues dans les dossiers placés sous leur responsabilité. (13)
-5 L’article 57 relatif à la conservation du dossier leur est applicable.(13)
+5 L’article 57 relatif à la conservation du dossier leur est applicable. (13)
 
 Section 4
 
@@ -976,7 +975,7 @@ d’un autre professionnel de la santé ou de tout tiers.
 possède la formation et les compétences pour fournir ces soins. Le Conseil d'Etat établit la liste des professions
 admises en tant qu'auxiliaires de soins en concertation avec les associations professionnelles et les partenaires
 sociaux de la branche.
-4 La direction générale de la santé valide la procédure de délégation mise en place au sein des institutions.
+4 L’office cantonal de la santé(38) valide la procédure de délégation mise en place au sein des institutions.
 Source SILGENEVE PUBLIC, 15
 
 rsGE K 1 03: Loi sur la santé (LS)
@@ -984,8 +983,8 @@ rsGE K 1 03: Loi sur la santé (LS)
 
 est tenu de s’adjoindre le concours d’un autre professionnel habilité à fournir ces soins ou d’adresser le patient
 à un professionnel compétent.
-6 Dans certaines situations, le département peut autoriser des pratiques infirmières avancées. La direction
-générale de la santé valide les formations dispensées en matière de pratiques infirmières avancées.
+6 Dans certaines situations, le département peut autoriser des pratiques infirmières avancées. L’office cantonal
+de la santé(38) valide les formations dispensées en matière de pratiques infirmières avancées.
 Art. 86(28) Secret professionnel
 1 Les professionnels de la santé et leurs auxiliaires sont tenus au secret professionnel, au sens de l'article 321
 du code pénal suisse, du 21 décembre 1937.
@@ -1096,7 +1095,7 @@ e) d’utiliser des appareils de radiologie, le droit fédéral sur les disposit
 f) de se prévaloir de formations sanctionnées par la législation fédérale ou cantonale, si elles ne sont pas
 titulaires des titres requis.
 3 Les personnes exerçant une pratique complémentaire sont autorisées à faire paraître les annonces
-nécessaires à leur fonctionnement, dans les limites définies par voie réglementaire par le Conseil d’Etat.(28)
+nécessaires à leur fonctionnement, dans les limites définies par voie réglementaire par le Conseil d’Etat. (28)
 4 Les dispositions concernant les droits des patients et les obligations des professionnels de la santé sont
 applicables par analogie.
 5 Le Conseil d’Etat peut en outre soumettre à conditions ou interdire des pratiques complémentaires lorsqu’un
@@ -1202,14 +1201,14 @@ formule magistrale, officinale ou d’après une formule propre à l’établiss
 fabrication s’ils sont inadaptés ou s’ils présentent un danger pour la santé.
 Art. 113 Prescription de médicaments
 1 Seuls les médecins, les dentistes, les chiropraticiens et les vétérinaires peuvent prescrire des médicaments,
-dans les limites de leurs compétences et compte tenu de la législation en la matière. (21) Le département peut
+dans les limites de leurs compétences et compte tenu de la législation en la matière.(21) Le département peut
 également établir une liste de médicaments pouvant être prescrits par les personnes exerçant la profession de
 sage-femme et à quelles conditions.(4)
 2 Les ordonnances médicales sont exécutées sous la responsabilité d’un pharmacien dans une officine.
 3 Les professionnels de la santé sont tenus de contribuer à la lutte contre l’usage inadéquat et dangereux des
 produits thérapeutiques.
 4 La délivrance par un prescripteur de plusieurs ordonnances médicales à un même patient pour un même
-médicament, dans le but d’éluder les règles de la présente loi, est interdite.(37)
+médicament, dans le but d’éluder les règles de la présente loi, est interdite. (37)
 Art. 113A(37) Fausses ordonnances médicales
 1 Le pharmacien qui identifie une fausse ordonnance médicale en informe le pharmacien cantonal et, dans la
 mesure du possible, la lui remet.
@@ -1275,10 +1274,10 @@ Chapitre X
 Police sanitaire
 
 Art. 121(23) Lutte contre les maladies transmissibles – Principes
-1 La direction générale de la santé, soit pour elle le médecin cantonal, le vétérinaire cantonal ou le chimiste
-cantonal, exécute les tâches de lutte contre les maladies transmissibles et les zoonoses prévues par la loi
-fédérale sur les épidémies et la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014(27).
-2 Elle a notamment les attributions suivantes :
+1 L’office cantonal de la santé(38), soit pour lui le médecin cantonal, le vétérinaire cantonal ou le chimiste cantonal,
+exécute les tâches de lutte contre les maladies transmissibles et les zoonoses prévues par la loi fédérale sur
+les épidémies et la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014(27).
+2 Il a notamment les attributions suivantes :
 Source SILGENEVE PUBLIC, 20
 
 rsGE K 1 03: Loi sur la santé (LS)
@@ -1301,7 +1300,7 @@ apparition.(31)
 mesures en leur pouvoir pour prévenir la transmission des maladies transmissibles, notamment par des
 enquêtes d’entourage.(31)
 6 Le vétérinaire cantonal exécute les tâches de lutte contre les zoonoses et annonce au médecin cantonal et
-au chimiste cantonal les risques de zoonoses, selon la législation fédérale.(31)
+au chimiste cantonal les risques de zoonoses, selon la législation fédérale. (31)
 Art. 122(23) Lutte contre les maladies transmissibles – Déclaration obligatoire
 1 Les professionnels de la santé, ainsi que les institutions de santé et les autorités compétentes, soumis par la
 loi fédérale sur les épidémies à l’obligation de déclarer les maladies transmissibles doivent, dans les délais,
@@ -1351,7 +1350,7 @@ est possible avec des masques lavables, un nombre suffisant leur en est fourni e
 Art. 122B(34) Base de données en cas de maladie présentant un risque sanitaire pour la population
 1 Si le canton engage une campagne de vaccination contre une maladie contagieuse présentant un risque
 sanitaire pour la population, ou déclare une vaccination obligatoire au sens de l’article 22 de la loi fédérale sur
-les épidémies, la direction générale de la santé est habilitée à constituer un fichier et à traiter les données
+les épidémies, l’office cantonal de la santé(38) est habilité à constituer un fichier et à traiter les données
 administratives et vaccinales des personnes vaccinées, dans la mesure nécessaire à la mise en œuvre des
 exigences du droit fédéral en matière de lutte contre les épidémies.
 2 Les données personnelles sensibles, au sens de l’article 35, alinéa 2, de la loi sur l’information du public,
@@ -1762,6 +1761,9 @@ phr. 1, 127/1d, 128A/1, 134/1d, 134/1f
 35. n. : 20A, 48A
 36. n.t. : 14/2
 37. n. : 113/4, 113A
+38. n.t. : rectification selon 7C/1, B 2 05 (6/4,
+8 (note), 8/1, 12/2, 12A/6, 31/3, 58/1,
+58/3, 85/4, 85/6, 121/1, 122B/1)
 
 14.03.2014
 
@@ -1821,10 +1823,16 @@ phr. 1, 127/1d, 128A/1, 134/1d, 134/1f
 23.03.2023
 23.03.2023
 01.09.2023
+27.02.2024
 
 29.04.2023
 01.07.2023
 01.07.2023
 04.11.2023
+27.02.2024
 
 Source SILGENEVE PUBLIC, 27
+
+rsGE K 1 03: Loi sur la santé (LS)
+
+Source SILGENEVE PUBLIC, 28
