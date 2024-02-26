@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 49.01"
 title: "Règlement d'exécution de la loi sur la prostitution"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/231817/fr"
+version: "2024-02-27"
+source: "https://www.lexfind.ch/tolv/235896/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31853"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 2 49.01: Règlement d'exécution de la loi sur la prostitution (RProst)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 27 février 2024
 
 Règlement d'exécution de la loi
 sur la prostitution
@@ -69,8 +69,8 @@ c) recevoir de la police cantonale les annonces des personnes responsables de sa
 d'escorte.
 Art. 4
 Département chargé de la santé(14)
-1 Le département chargé de la santé, soit pour lui la direction générale de la santé ainsi que la médecin
-cantonale ou le médecin cantonal, est compétent pour :(14)
+1 Le département chargé de la santé, soit pour lui l’office cantonal de la santé (16) ainsi que la médecin cantonale
+ou le médecin cantonal, est compétent pour :(14)
 Source SILGENEVE PUBLIC, 1
 
 rsGE I 2 49.01: Règlement d'exécution de la loi sur la prostitution (RProst)
@@ -139,7 +139,7 @@ a) une copie d'une pièce d'identité;
 b) une copie de l'autorisation de séjour ou du permis d'établissement pour les ressortissants des Etats
 membres de l'Union européenne ou de l'Association européenne de libre-échange, et une copie du permis
 d'établissement pour les ressortissants d'autres Etats étrangers;
-c) un certificat de capacité civile délivré par le Tribunal de protection de l'adulte et de l'enfant; (4)
+c) un certificat de capacité civile délivré par le Tribunal de protection de l'adulte et de l'enfant;(4)
 d) un extrait du casier judiciaire central ainsi qu'une attestation de l'office cantonal des poursuites (13) et de
 l'office cantonal des faillites(13) datant de moins de 3 mois;
 
@@ -152,11 +152,11 @@ autre prestation, conformément à l'article 12, lettre a, de la loi;(5)
 f) la liste des personnes qui exercent la prostitution, avec leur identité complète.
 3 La brigade de lutte contre la traite des êtres humains et la prostitution illicite contrôle les pièces produites et
 procède à une enquête afin de s'assurer que la personne responsable d'un salon répond aux conditions prévues
-à l'article 10, lettres c et e, de la loi. Elle sollicite le préavis du département du territoire (11), confirmant que les
+à l'article 10, lettres c et e, de la loi. Elle sollicite le préavis du département du territoire(11), confirmant que les
 locaux utilisés peuvent être affectés à une activité commerciale ou qu'une dérogation a été accordée. (9)
 4 Si la personne qui a effectué l'annonce remplit toutes les conditions personnelles et si le département du
 territoire(11) délivre le préavis prévu à l'alinéa 3, la brigade de lutte contre la traite des êtres humains et la
-prostitution illicite procède à son inscription au registre des personnes responsables d'un salon.(9)
+prostitution illicite procède à son inscription au registre des personnes responsables d'un salon. (9)
 Art. 10
 
 Communications et informations à l'autorité, aux personnes exerçant la prostitution et à
@@ -177,9 +177,9 @@ Contrôles
 1 La police cantonale peut en tout temps et au besoin par la contrainte procéder à des contrôles à l'intérieur des
 salons ou de leurs locaux annexes, et notamment contrôler l'identité des responsables et des personnes qui s'y
 trouvent.
-2 Les services chargés de l'hygiène, et notamment la direction générale de la santé ainsi que la médecin
-cantonale ou le médecin cantonal, peuvent également procéder à des contrôles dans le cadre de leurs
-attributions respectives.(14)
+2 Les services chargés de l'hygiène, et notamment l’office cantonal de la santé (16) ainsi que la médecin cantonale
+ou le médecin cantonal, peuvent également procéder à des contrôles dans le cadre de leurs attributions
+respectives.(14)
 
 Chapitre V
 
@@ -209,7 +209,7 @@ confirmant que les locaux utilisés peuvent être affectés à une activité com
 accordée.(9)
 4 Si la personne qui a effectué l'annonce remplit toutes les conditions personnelles et si le département du
 territoire(11) délivre le préavis prévu à l'alinéa 3, la brigade de lutte contre la traite des êtres humains et la
-prostitution illicite procède à son inscription au registre des personnes responsables d'une agence d'escorte. (9)
+prostitution illicite procède à son inscription au registre des personnes responsables d'une agence d'escorte.(9)
 Source SILGENEVE PUBLIC, 3
 
 rsGE I 2 49.01: Règlement d'exécution de la loi sur la prostitution (RProst)
@@ -222,7 +222,7 @@ brigade de lutte contre la traite des êtres humains et la prostitution illicite
 exerçant la prostitution par son intermédiaire et toute modification des conditions personnelles intervenue
 depuis l'annonce initiale.(8)
 2 Elle est également tenue d'alerter immédiatement et par écrit la brigade de lutte contre la traite des êtres
-humains et la prostitution illicite si elle constate des infractions dans le cadre des obligations qui lui incombent.(8)
+humains et la prostitution illicite si elle constate des infractions dans le cadre des obligations qui lui incombent. (8)
 3 Elle doit également tenir à disposition de l'autorité une copie des quittances délivrées conformément à l'article
 19, lettre a, de la loi.(5)
 4 La personne responsable d'une agence d'escorte est tenue de remettre aux personnes qui exercent la
@@ -233,8 +233,8 @@ Art. 14
 Contrôles
 1 La police cantonale peut en tout temps et au besoin par la contrainte procéder à des contrôles à l'intérieur des
 agences d'escorte, et notamment contrôler l'identité des responsables et des personnes qui s'y trouvent.
-2 Les services chargés de l'hygiène, et notamment la direction générale de la santé ainsi que le médecin
-cantonal, peuvent également procéder à des contrôles dans le cadre de leurs attributions respectives.
+2 Les services chargés de l'hygiène, et notamment l’office cantonal de la santé (16) ainsi que le médecin cantonal,
+peuvent également procéder à des contrôles dans le cadre de leurs attributions respectives.
 
 Chapitre VI
 
@@ -247,7 +247,7 @@ associations dont le but est de venir en aide aux personnes qui exercent la pros
 2 Il organise une ou deux fois par année une réunion pluridisciplinaire sur la prostitution, à laquelle sont associés
 le secrétariat général du département, la brigade de lutte contre la traite des êtres humains et la prostitution
 illicite, l’office cantonal de la population et des migrations, l’office cantonal de l’inspection et des relations du
-travail, la direction générale de la santé, la médecin cantonale ou le médecin cantonal, l’office de l’action, de
+travail, l’office cantonal de la santé(16), la médecin cantonale ou le médecin cantonal, l’office de l’action, de
 l’insertion et de l’intégration sociales, ainsi que les associations visées à l’alinéa 1. (14)
 3 Si nécessaire, il peut faire appel à d'autres services, voire à des personnes extérieures, pour l'étude de
 questions particulières.
@@ -334,6 +334,8 @@ n.t. : 9/3, 9/4, 10 (note), 12/3, 12/4,
 11/2, 15/2
 15. n.t. : rectification selon 7C/1, B 2 05
 (3 (note), 3 phr. 1)
+16. n.t. : rectification selon 7C/1, B 2 05 (4/1
+phr. 1, 11/2, 14/2, 15/2)
 
 15.05.2014
 
@@ -368,5 +370,9 @@ n.t. : 9/3, 9/4, 10 (note), 12/3, 12/4,
 29.08.2023
 
 29.08.2023
+
+27.02.2024
+
+27.02.2024
 
 Source SILGENEVE PUBLIC, 5
