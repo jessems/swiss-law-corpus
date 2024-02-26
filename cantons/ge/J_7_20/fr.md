@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2023-12-14"
-source: "https://www.lexfind.ch/tolv/233120/fr"
+version: "2024-02-27"
+source: "https://www.lexfind.ch/tolv/235866/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30983"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 7 20: Loi sur la gestion des établissements pour personnes âgées (LGEP
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 14 décembre 2023
+Dernières modifications au 27 février 2024
 
 Loi sur la gestion des
 établissements pour personnes
@@ -92,7 +92,7 @@ publics autonomes, avant de statuer ou de soumettre au Conseil d’Etat les poin
 de ce dernier.(11)
 Art. 5A(11) Commission consultative
 1 Le département institue une commission consultative en matière d’établissements médico-sociaux (ci-après :
-la commission) sous la présidence de la direction générale de la santé.
+la commission) sous la présidence de l’office cantonal de la santé (12).
 2 Le département détermine par voie réglementaire la composition et les tâches de la commission. Celle-ci
 mène notamment une réflexion continue au sujet de l’évolution du secteur médico-social, de la planification des
 besoins, de la définition des standards de construction et d’équipement, de la qualification des unités de soins
@@ -305,7 +305,7 @@ qu’elle ou il a signé, auprès de l’office cantonal de l’inspection et de
 à respecter les usages de sa profession en vigueur à Genève, notamment en ce qui concerne la couverture
 du personnel en matière de retraite, de perte de gain en cas de maladie, d’assurance-accidents et
 d’allocations familiales;
-c) qu’elle ou qu’il présente des garanties quant à sa capacité économique et financière. (11)
+c) qu’elle ou qu’il présente des garanties quant à sa capacité économique et financière.(11)
 4 Dans le cas d’une externalisation ou d’une sous-traitance des prestations visées à l’alinéa 2, l’établissement
 garantit qu’il n’a pas d’intérêt économique avec le fournisseur de prestations.
 Art. 28
@@ -344,7 +344,7 @@ b) les standards de construction et de transformation définis par le départeme
 Art. 31
 Investissement
 1 La ou le propriétaire des immeubles destinés à héberger un établissement finance son investissement par le
-biais de loyers facturés à l’exploitante ou à l’exploitant ou par les charges immobilières.(11)
+biais de loyers facturés à l’exploitante ou à l’exploitant ou par les charges immobilières. (11)
 2 L'Etat peut encourager l'investissement immobilier en vue de la construction et de la transformation
 d'établissement selon les modalités prévues par la loi générale sur le logement et la protection des locataires
 du 4 décembre 1977, appliquées par analogie.
@@ -500,7 +500,7 @@ Modifications du 18 mars 2016 – Affiliation à la CPEG
 8 L'abrogation de l'article 17, alinéa 3, de la présente loi n'a pas d'incidence pour les établissements qui, au
 moment de l'entrée en vigueur de cette modification, sont affiliés à la Caisse de prévoyance de l'Etat de Genève
 en raison de leur affiliation antérieure à l'une des caisses de prévoyance ayant fusionné en application de
-l'article 60 de la loi instituant la Caisse de prévoyance de l'Etat de Genève, du 14 septembre 2012. (4)
+l'article 60 de la loi instituant la Caisse de prévoyance de l'Etat de Genève, du 14 septembre 2012.(4)
 Sous-traitance
 9 Les établissements et résidences ont un délai de 2 ans à compter de l’entrée en vigueur de la modification de
 l’article 27, du 25 février 2022, pour s’y conformer.(10)
@@ -533,6 +533,8 @@ n.t. : 1, 2, 3/1, chap. II, 4, 8/b, 8/c, 9/3,
 19, 22, 23 (note), 23/1, 23/2, 24, 25, 26,
 27/3, 28/1, 29/1, 31/1, 33/3, 34/2c,
 35C/4, 36/3, 37/3b, 37/3c
+12. n.t. : rectification selon 7C/1, B 2 05
+(5A/1)
 
 Date
 d'adoption
@@ -569,5 +571,9 @@ vigueur
 31.08.2021
 30.04.2022
 14.12.2023
+
+27.02.2024
+
+27.02.2024
 
 Source SILGENEVE PUBLIC, 8
