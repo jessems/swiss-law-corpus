@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 50.02"
 title: "Règlement d'application de la loi fédérale sur la protection des animaux"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/231847/fr"
+version: "2024-02-27"
+source: "https://www.lexfind.ch/tolv/235878/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31474"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE M 3 50.02: Règlement d'application de la loi fédérale sur la protection 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 27 février 2024
 
 Règlement d'application de la loi
 fédérale sur la protection des
@@ -59,16 +59,16 @@ et du présent règlement.
 Art. 2
 Autorités d'exécution
 Les autorités d'exécution compétentes au sein des autorités compétentes sont les suivantes :
-a) la direction générale de la santé;
+a) l’office cantonal de la santé(12);
 b) le service de la consommation et des affaires vétérinaires, soit pour lui le vétérinaire cantonal;
 c) l’office cantonal de l'agriculture et de la nature(7).
 Art. 3
 
-Compétences de la direction générale de la santé et du service de la consommation et des
+Compétences de l’office cantonal de la santé(12) et du service de la consommation et des
 affaires vétérinaires
 1 Le vétérinaire cantonal dirige les affaires vétérinaires du service de la consommation et des affaires
 vétérinaires, service cantonal spécialisé en matière de protection des animaux au sens de la législation fédérale.
-2 La direction générale de la santé est chargée de l'exécution de la législation sur la protection des animaux en
+2 L’office cantonal de la santé(12) est chargé de l'exécution de la législation sur la protection des animaux en
 matière d'expérimentation animale et d'animaux génétiquement modifiés ainsi que des autorisations ou refus
 qui en découlent, sous réserve des dispositions fédérales et cantonales.
 Source SILGENEVE PUBLIC, 1
@@ -79,8 +79,8 @@ rsGE M 3 50.02: Règlement d'application de la loi fédérale sur la protection 
 de la législation sur la protection des animaux, de l'octroi ou du refus des autorisations qui en découlent et de
 leur révocation, sous réserve des dispositions fédérales et cantonales, notamment sur la faune et sur
 l'agriculture.
-4 Le service de la consommation et des affaires vétérinaires et la direction générale de la santé encouragent
-toute mesure d'information et de formation dans le domaine de la protection des animaux.
+4 Le service de la consommation et des affaires vétérinaires et l’office cantonal de la santé(12) encouragent toute
+mesure d'information et de formation dans le domaine de la protection des animaux.
 Art. 4
 Collaboration avec les autres cantons
 Le Conseil d'Etat peut conclure des conventions avec les gouvernements des autres cantons dans certains
@@ -134,8 +134,8 @@ l'ordonnance fédérale sur la formation de base.
 prévues par le règlement sur les commissions officielles, du 10 mars 2010.
 Art. 6
 Commission cantonale pour les expériences sur les animaux
-1 Il est créé une commission cantonale pour les expériences sur les animaux indépendante de la direction
-générale de la santé.
+1 Il est créé une commission cantonale pour les expériences sur les animaux indépendante de l’office cantonal
+de la santé(12).
 Composition
 2 Le Conseil d'Etat désigne 7 membres :
 Source SILGENEVE PUBLIC, 2
@@ -153,21 +153,21 @@ vétérinaires(5). Ils doivent également suivre 4 jours de formation continue p
 à l'ordonnance fédérale.
 Compétences
 4 La commission cantonale pour les expériences sur les animaux est compétente pour :
-a) donner un préavis à la direction générale de la santé sur les demandes pour expériences sur les animaux
+a) donner un préavis à l’office cantonal de la santé(12) sur les demandes pour expériences sur les animaux
 leur causant des contraintes;
 b) effectuer des contrôles dans les établissements détenant des animaux d'expérience;
 c) effectuer des contrôles dans le cadre des expériences autorisées.
 5 Lorsque sa décision va à l'encontre du préavis de la commission cantonale pour les expériences sur les
-animaux, la direction générale de la santé doit l'en informer en lui faisant part de ses motifs.
+animaux, l’office cantonal de la santé(12) doit l'en informer en lui faisant part de ses motifs.
 Organisation et fonctionnement
 6 La commission cantonale pour les expériences sur les animaux désigne son président et soumet l'organisation
-de son fonctionnement à l'approbation de la direction générale de la santé. Le secrétariat peut être assuré par
-la direction générale de la santé.
+de son fonctionnement à l'approbation de l’office cantonal de la santé(12). Le secrétariat peut être assuré par
+l’office cantonal de la santé(12).
 7 Lors de chaque intervention, les membres de la commission cantonale pour les expériences sur les animaux
 se légitiment auprès de l'établissement.
 8 La commission cantonale pour les expériences sur les animaux établit pour chaque contrôle un rapport qu'elle
-transmet sans retard à la direction générale de la santé. Cette dernière communique à l'établissement concerné
-les constats pouvant entraîner des mesures administratives ou pénales.
+transmet sans retard à l’office cantonal de la santé (12). Ce dernier communique à l'établissement concerné les
+constats pouvant entraîner des mesures administratives ou pénales.
 9 La commission cantonale pour les expériences sur les animaux rédige chaque année son rapport d'activité
 qu'elle transmet au Conseil d'Etat.
 10 Les membres de la commission cantonale pour les expériences sur les animaux sont rémunérés selon les
@@ -188,7 +188,7 @@ requérant. L'expertise est à la charge de ce dernier.
 Art. 8
 Contrôle de la détention et des unités d'élevage dans l'agriculture
 1 Le service de la consommation et des affaires vétérinaires, en collaboration avec l’office cantonal de
-l'agriculture et de la nature(7), contrôle la détention et les soins donnés aux unités d'élevage dans l'agriculture. (4)
+l'agriculture et de la nature(7), contrôle la détention et les soins donnés aux unités d'élevage dans l'agriculture.(4)
 2 Il s'assure que la législation fédérale sur la protection des animaux est respectée.
 3 La mission de coordination prévue par l'article 4 de l'ordonnance fédérale sur la coordination des inspections
 dans les exploitations agricoles, du 14 novembre 2007, est assurée par l’office cantonal de l'agriculture et de la
@@ -309,6 +309,8 @@ Modifications :
 9. n.t. : rectification selon 7C/1, B 2 05 (1)
 10. n.t. : rectification selon 7C/1, B 2 05 (12)
 11. n.t. : rectification selon 7C/1, B 2 05 (1)
+12. n.t. : rectification selon 7C/1, B 2 05 (2/a,
+3 (note), 3/2, 3/4, 6/1, 6/4a, 6/5, 6/6, 6/8)
 
 Date
 d'adoption
@@ -344,10 +346,12 @@ vigueur
 31.08.2021
 28.02.2023
 29.08.2023
+27.02.2024
 
 14.05.2019
 31.08.2021
 28.02.2023
 29.08.2023
+27.02.2024
 
 Source SILGENEVE PUBLIC, 5
