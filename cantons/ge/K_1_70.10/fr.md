@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/231834/fr"
+version: "2024-02-27"
+source: "https://www.lexfind.ch/tolv/235871/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 1 70.10: Règlement sur la protection contre le bruit et les vibrations (
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 27 février 2024
 
 Règlement sur la protection
 contre le bruit et les vibrations
@@ -110,8 +110,8 @@ bruit des routes.
 2 Cette commission est chargée :
 a) d'élaborer un plan de mesures d'assainissement du bruit routier;
 b) d'assurer le suivi, la mise à jour et la publication du plan de mesures d'assainissement du bruit routier; (12)
-c) d'assister la direction générale du génie civil dans la coordination et l'exécution des projets
-d'assainissement des routes cantonales et communales;(12)
+c) d'assister l’office cantonal du génie civil(29) dans la coordination et l'exécution des projets d'assainissement
+des routes cantonales et communales;(12)
 d) de fournir aux détenteurs des installations des instructions et informations nécessaires pour l'élaboration
 des projets d'assainissement;
 e) de se prononcer sur la compatibilité des projets d'assainissement qui lui sont soumis avec le plan de
@@ -120,16 +120,16 @@ f) de rendre régulièrement compte au Conseil d'Etat du suivi de ses activités
 3 Elle est composée de représentants des services et collectivités publics suivants, nommés par le Conseil
 d'Etat :
 a) le service spécialisé(12);
-b) la direction générale du génie civil(17);
+b) l’office cantonal du génie civil(29);
 c) l'office de l’urbanisme;(10)
 d) l'office des autorisations de construire;(18)
 e) l’office du patrimoine et des sites(18);
-f) la direction générale des transports;(18)
+f) l’office cantonal des transports(29);
 g) les Transports publics genevois;(18)
 h) la police cantonale(28);
 i) la Ville de Genève.(18)
 4 La commission est présidée par un représentant du service spécialisé. Selon les projets, un représentant de
-la direction générale de la santé ainsi qu'un ou plusieurs représentants de la commune concernée sont associés
+l’office cantonal de la santé(29) ainsi qu'un ou plusieurs représentants de la commune concernée sont associés
 aux travaux de la commission. Pour le surplus, la commission s’organise librement. (12)
 5 Les membres de la commission émettent des préavis sectoriels portant sur la conformité du projet au plan
 d'assainissement du bruit routier. Ces préavis sont retranscrits dans un préavis de synthèse, conformément à
@@ -159,16 +159,16 @@ d) le service de la police du feu;(24)
 e) la police cantonale(28);
 f) le service de l'inspection du travail;(24)
 g) le service de police du commerce et de lutte contre le travail au noir; (24)
-h) la Ville de Genève, avec les services de la police municipale et de l'espace public; (24)
+h) la Ville de Genève, avec les services de la police municipale et de l'espace public;(24)
 i) l'Association des communes genevoises.(24)
 4 La commission est présidée par un représentant du service spécialisé. Pour le surplus, la commission
 s’organise librement.(12)
 Art. 8
 Information au public
 1 Le service de l'information et de la communication élabore et exécute un plan de communication relatif aux
-mesures de réduction des nuisances sonores, à leur exécution et au bilan de leur mise en œuvre.(3)
+mesures de réduction des nuisances sonores, à leur exécution et au bilan de leur mise en œuvre. (3)
 2 Le service spécialisé est chargé de la publication et de la mise à jour des cadastres des immissions sonores
-qui relèvent de sa compétence, notamment par le biais du système d'information du territoire à Genève(27).
+qui relèvent de sa compétence, notamment par le biais du système d'information du territoire à Genève (27).
 
 Chapitre III
 
@@ -191,7 +191,7 @@ Bâtiments et installations fixes
 Art. 10
 Constructions et transformations des bâtiments dans les zones exposées au bruit
 1 L'office des autorisations de construire prend toutes les décisions nécessaires à l'application des mesures de
-protection contre le bruit dans le cadre d'une demande en autorisation de construire.(18)
+protection contre le bruit dans le cadre d'une demande en autorisation de construire. (18)
 2 Il statue sur les dérogations prévues à l'article 31, alinéa 2, OPB.
 3 Il effectue les contrôles et fait procéder aux expertises nécessaires à l'application de l'article 35 OPB,
 lesquelles peuvent être confiées au service spécialisé(12). Les frais de contrôle sont mis à la charge de celui qui
@@ -212,27 +212,27 @@ bruit des installations et des équipements.
 Art. 12
 Protection contre le bruit produit par des installations de tir civiles et militaires
 1 L'office des autorisations de construire prend toutes les décisions nécessaires à l'exécution de l'OPB lorsqu'il
-s'agit de nuisances sonores et de vibrations produites par des installations de tir civiles. (18)
+s'agit de nuisances sonores et de vibrations produites par des installations de tir civiles.(18)
 2 Le département chargé des affaires militaires est compétent pour l'exécution de l'OPB lorsqu'il s'agit de
-nuisances sonores et de vibrations produites par des installations de tir militaires. (12)
+nuisances sonores et de vibrations produites par des installations de tir militaires.(12)
 Art. 13(18) Protection contre le bruit des installations sportives ou de loisirs en plein air
 L’office des autorisations de construire est l'autorité compétente pour l'exécution de l'OPB quand il s'agit de
 nuisances sonores et de vibrations produites par des installations sportives et de loisirs en plein air.
 Art. 14
 Protection contre le bruit des routes
-1 La direction générale du génie civil(17) prend les décisions nécessaires à l'exécution de l'OPB(12) lorsqu'il s'agit
-de nuisances sonores et de vibrations produites par le trafic routier. La direction générale des transports(17) est
-consultée à chaque fois que cela est nécessaire.
-2 La direction générale du génie civil assure la coordination de l'assainissement des routes cantonales et
-communales ainsi que la gestion des subventions fédérales. Elle élabore les plans pluriannuels
-d'assainissement et les communique à la Confédération selon le calendrier fixé par l'OPB. (12)
+1 L’office cantonal du génie civil(29) prend les décisions nécessaires à l'exécution de l'OPB(12) lorsqu'il s'agit de
+nuisances sonores et de vibrations produites par le trafic routier. L’office cantonal des transports(29) est consulté
+à chaque fois que cela est nécessaire.
+2 L’office cantonal du génie civil(29) assure la coordination de l'assainissement des routes cantonales et
+communales ainsi que la gestion des subventions fédérales. Il élabore les plans pluriannuels d'assainissement
+et les communique à la Confédération selon le calendrier fixé par l'OPB. (12)
 3 L'élaboration et la réalisation des projets d'assainissement incombent au détenteur de l'installation routière.
-4 Le service spécialisé contrôle, sur mandat de la direction générale du génie civil, l'efficacité des mesures après
+4 Le service spécialisé contrôle, sur mandat de l’office cantonal du génie civil (29), l'efficacité des mesures après
 exécution de l'assainissement du bruit routier.(12)
 Art. 14A(24) Protection contre le bruit émis par les chemins de fer
-La direction générale du génie civil est l'autorité compétente pour appliquer les prescriptions concernant
-l'isolation acoustique des bâtiments au sens de l'article 13, alinéa 2, de la loi fédérale sur la réduction du bruit
-émis par les chemins de fer, du 24 mars 2000.
+L’office cantonal du génie civil(29) est l'autorité compétente pour appliquer les prescriptions concernant l'isolation
+acoustique des bâtiments au sens de l'article 13, alinéa 2, de la loi fédérale sur la réduction du bruit émis par
+les chemins de fer, du 24 mars 2000.
 Art. 15(15) Protection contre le bruit produit par les activités des entreprises
 1 Le service spécialisé est compétent pour l'exécution de l'OPB lorsqu'il s'agit de nuisances sonores et de
 vibrations produites par les activités des entreprises, à l'exception des manifestations sportives et de loisirs en
@@ -269,7 +269,7 @@ rsGE K 1 70.10: Règlement sur la protection contre le bruit et les vibrations (
 3 Les contrôles d'exposition du public aux nuisances sonores, au sens de l'ordonnance son et laser, dans les
 
 établissements publics définis à l'article 3, alinéa 2, sont effectués par la police cantonale(28), qui fait procéder
-aux expertises nécessaires. Ces expertises peuvent être confiées au service spécialisé. (21)
+aux expertises nécessaires. Ces expertises peuvent être confiées au service spécialisé.(21)
 
 Chapitre V
 
@@ -295,9 +295,9 @@ Art. 17
 
 Protection du public contre le bruit lors de manifestations sportives ou de loisirs en plein
 air(12)
-1 Le département de la sécurité et de l’économie(17) est l'autorité compétente pour l'exécution de l'ordonnance
-son et laser, lors de manifestations sportives et de loisirs en plein air.
-2 En cas de nécessité, il requiert le préavis du service spécialisé(12).
+1 Le département chargé de la sécurité(29) est l'autorité compétente pour l'exécution de l'ordonnance son et laser,
+lors de manifestations sportives et de loisirs en plein air.
+2 En cas de nécessité, il requiert le préavis du service spécialisé (12).
 3 Les contrôles d'exposition du public aux nuisances sonores, lors de manifestations en plein air, sont effectués
 par les services de gendarmerie(22). Ceux-ci peuvent faire appel au service spécialisé(12) afin que celui-ci procède
 à des contrôles ou des expertises.
@@ -330,12 +330,12 @@ découlant de la législation fédérale sur la protection contre le bruit et le
 2 Le Conseil d'Etat arrête le tarif des émoluments par voie de règlement séparé.
 Art. 21(12) Voies de recours
 1 Les articles 25 et 26 de la loi cantonale sont applicables aux recours contre les décisions prises par les
-services du département chargé de l'environnement.
+services du département du territoire chargés de l’environnement (29).
 2 L'article 132 de la loi sur l'organisation judiciaire, du 26 septembre 2010, et la loi sur la procédure
-administrative, du 12 septembre 1985, sont applicables aux recours contre les décisions prises par les services
-du département de l’aménagement, du logement et de l’énergie (17) et par la direction générale du génie civil du
-département de l'environnement, des transports et de l’agriculture (17). Le recours préalable auprès du Tribunal
-administratif de première instance demeure réservé, lorsque celui-ci est prévu par une loi cantonale.
+administrative, du 12 septembre 1985, sont applicables aux recours contre les décisions prises par les autres
+services du département du territoire(29) et par l’office cantonal du génie civil du département de la santé et des
+mobilités(29). Le recours préalable auprès du Tribunal administratif de première instance demeure réservé,
+lorsque celui-ci est prévu par une loi cantonale.
 Source SILGENEVE PUBLIC, 5
 
 rsGE K 1 70.10: Règlement sur la protection contre le bruit et les vibrations (RPBV)
@@ -484,6 +484,9 @@ n.t. : 7/3 phr. 1, 7/3d, 7/3f
 27. n.t. : rectification selon 7C/1, B 2 05 (8/2)
 28. n.t. : rectification selon 7C/1, B 2 05
 (6/3h, 7/3e, 15A/3)
+29. n.t. : rectification selon 7C/1, B 2 05
+(6/2c, 6/3b, 6/3f, 6/4, 14/1, 14/2, 14/4,
+14A, 17/1, 21/1, 21/2)
 
 04.12.2013
 
@@ -524,5 +527,9 @@ n.t. : 7/3 phr. 1, 7/3d, 7/3f
 22.12.2021
 15.11.2022
 29.08.2023
+
+27.02.2024
+
+27.02.2024
 
 Source SILGENEVE PUBLIC, 7
