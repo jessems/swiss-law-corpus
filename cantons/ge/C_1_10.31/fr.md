@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.31"
 title: "Règlement de l'enseignement secondaire II et tertiaire B"
 lang: "fr"
-version: "2021-06-30"
-source: "https://www.lexfind.ch/tolv/218282/fr"
+version: "2024-02-27"
+source: "https://www.lexfind.ch/tolv/235893/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32006"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 30 juin 2021
+Dernières modifications au 27 février 2024
 
 Règlement de l'enseignement
 secondaire II et tertiaire B
@@ -351,12 +351,11 @@ aux parents, sauf stipulation écrite des élèves concernés.
 pour l'orientation, la formation professionnelle et continue, l'employeur et le commissaire d'apprentissage ou
 d'autres personnes prévues par la loi.
 
-Parcours scolaire de l'élève – Dispositions générales communes aux
-degrés secondaire II et tertiaire B
-
 Titre II
 Chapitre I
 
+Parcours scolaire de l'élève – Dispositions générales communes aux
+degrés secondaire II et tertiaire B
 Admission et lieu de scolarisation
 
 (7)
@@ -369,7 +368,7 @@ voire de l'étranger, notamment en leur facilitant le changement de filières.
 Art. 19(7) Admission dans l'enseignement secondaire II
 Les conditions d'admission dans une filière de l'enseignement secondaire II sont régies par le règlement relatif
 à l'admission dans l'enseignement secondaire II, du 14 avril 2021.
-[Art. 19A, 20, 21, 22, 22A, 22B, 22C, 22D, 22E, 22F, 22G, 22H](7)
+[Art. 19A, 20, 21, 22, 22A, 22B, 22C, 22D, 22E, 22F, 22G, 22H] (7)
 Art. 23(2)
 [Art. 24, 25](7)
 Art. 26(7) Admission au degré tertiaire B
@@ -490,7 +489,7 @@ Art. 31
 Redoublement d’une année(4)
 1 L'octroi d'un redoublement n'est pas un droit.
 2 La direction d’un établissement, sur proposition de la conférence des maîtres de la classe ou du groupe ou,
-dans des cas exceptionnels, de sa propre initiative, peut autoriser un élève non promu à redoubler l’année. (4)
+dans des cas exceptionnels, de sa propre initiative, peut autoriser un élève non promu à redoubler l’année.(4)
 3 Dans les voies de formation générale, cette mesure ne peut être accordée qu'une seule fois par filière.
 4 Un élève ayant bénéficié d’un redoublement ne peut prétendre ni à un triplement de l’année ni à un
 redoublement de l’année immédiatement supérieure.
@@ -498,7 +497,7 @@ redoublement de l’année immédiatement supérieure.
 6 Dans les voies de formation professionnelle duale, le redoublement d'une année est conditionné à la
 prolongation du contrat d'apprentissage par l'employeur.(4)
 7 La direction générale de l'enseignement secondaire II peut accorder un redoublement supplémentaire pour
-de justes motifs, tels que des problèmes de santé ou un accident. (4)
+de justes motifs, tels que des problèmes de santé ou un accident.(4)
 8 Est réservée l’application de l’article 37, alinéa 1. (4)
 
 Chapitre IV
@@ -555,6 +554,8 @@ Formations professionnelles
 4 Dans les formations professionnelles, l'apprenti peut se présenter en qualité de candidat libre.
 5 Si l'apprenti choisit de répéter son année, les notes égales ou supérieures à 4,0 obtenues préalablement sont
 acquises.
+Art. 38
+
 Tentative supplémentaire d’obtention du titre
 Formations générales
 1 Sauf disposition contraire des règlements ad hoc propres à chaque filière, la direction générale de
@@ -566,7 +567,6 @@ Formations professionnelles
 3 Sauf prescription fédérale contraire, l'apprenti peut se présenter une troisième fois aux examens finaux.
 4 L'apprenti répétant une seconde fois son année terminale conserve les notes égales ou supérieures à 4,0
 obtenues préalablement.
-Art. 38
 
 Chapitre VI
 
@@ -862,10 +862,10 @@ tertiaire B sans l’autorisation du département.
 Art. 62
 Conditions de l’autorisation
 L’autorisation de créer un prix de concours pour les élèves est soumise aux conditions suivantes :
-a) le département exige le dépôt, au département des finances et des ressources humaines (5), d’une somme
-dont l’intérêt doit suffire à assurer la distribution périodique du prix. Toutefois, s’il s’agit d’une association
-régulièrement constituée, le département peut autoriser la distribution du prix si l’association s’engage, par
-écrit, à verser le montant du prix pendant une période d’au moins 10 ans;
+a) le département exige le dépôt, au département des finances, des ressources humaines et des affaires
+extérieures(10), d’une somme dont l’intérêt doit suffire à assurer la distribution périodique du prix. Toutefois,
+s’il s’agit d’une association régulièrement constituée, le département peut autoriser la distribution du prix
+si l’association s’engage, par écrit, à verser le montant du prix pendant une période d’au moins 10 ans;
 b) le département établit, en accord avec les donateurs, le règlement du prix.
 Art. 63
 
@@ -978,6 +978,8 @@ a. : 19A, 20, 21, 22, 22A, 22B, 22C, 22D,
 22E, 22F, 22G, 22H, 24, 25, 33, 34
 8. n.t. : 15
 9. n. : 5A
+10. n.t. : rectification selon 7C/1, B 2 05
+(62/a)
 
 Date
 d'adoption
@@ -1013,8 +1015,10 @@ vigueur
 
 09.06.2021
 23.06.2021
+27.02.2024
 
 16.06.2021
 30.06.2021
+27.02.2024
 
 Source SILGENEVE PUBLIC, 15
