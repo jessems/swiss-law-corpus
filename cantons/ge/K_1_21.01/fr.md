@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 21.01"
 title: "Règlement d'application de la loi sur les transports sanitaires urgents et l'aide sanitaire associée"
 lang: "fr"
-version: "2023-10-25"
-source: "https://www.lexfind.ch/tolv/232646/fr"
+version: "2024-02-27"
+source: "https://www.lexfind.ch/tolv/235912/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31589"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 1 21.01: Règlement d'application de la loi sur les transports sanitaires
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 25 octobre 2023
+Dernières modifications au 27 février 2024
 
 Règlement d'application de la loi
 sur les transports sanitaires
@@ -36,9 +36,9 @@ Chapitre I
 Compétences et responsabilités
 
 Art. 1
-Direction générale de la santé
-1 Les transports sanitaires urgents et l’aide sanitaire associée sont placés sous l'autorité de la direction générale
-de la santé, soit pour elle le service du médecin cantonal.
+Office cantonal de la santé(2)
+1 Les transports sanitaires urgents et l’aide sanitaire associée sont placés sous l'autorité de l’office cantonal de
+la santé(2), soit pour lui le service du médecin cantonal.
 2 A cette fin, le service du médecin cantonal :
 a) préavise toute demande d'autorisation de pratiquer une profession de la santé ou d'exploiter un service
 public ou privé dans le domaine des transports sanitaires urgents et de l’aide sanitaire associée;
@@ -74,7 +74,7 @@ divers acteurs des transports sanitaires urgents et de l'aide sanitaire associé
 Source SILGENEVE PUBLIC, 1
 
 rsGE K 1 21.01: Règlement d'application de la loi sur les transports sanitaires urgents et l'aide ...
-a) d'une collaboratrice ou d’un collaborateur de la direction générale de la santé, qui la préside;
+a) d'une collaboratrice ou d’un collaborateur de l’office cantonal de la santé (2), qui la préside;
 b) d'une représentante ou d’un représentant de la faculté de médecine chargé de la médecine d'urgence;
 c) d'une représentante ou d’un représentant de l'Ecole supérieure de soins ambulanciers de Genève;
 d) de la ou du médecin responsable de la CASU;
@@ -92,7 +92,7 @@ l) d'une représentante ou d’un représentant du personnel ambulancier;
 m) d'une représentante ou d’un représentant du réseau des urgences genevois (RUG). (1)
 3 La commission consultative se réunit au moins quatre fois par année, en présence de la ou du médecin
 cantonal.(1)
-4 Le secrétariat de la commission consultative est assuré par la direction générale de la santé.
+4 Le secrétariat de la commission consultative est assuré par l’office cantonal de la santé(2).
 5 La commission consultative peut fonctionner sous forme de sous-commission ou de groupe de travail pour
 préparer des préavis.
 6 La commission consultative peut solliciter des collaborations extérieures, privées ou publiques, et entendre
@@ -105,11 +105,10 @@ CASU et organisation/régulation des moyens d’intervention
 
 Art. 3
 Conventions de collaboration
-1 La direction générale de la santé, soit pour elle le service du médecin cantonal, délègue aux Hôpitaux
-universitaires de Genève les tâches d'organisation et de fonctionnement de la CASU par le biais d'une
-convention.
-2 En fonction des conditions-cadre définies par la direction générale de la santé, soit pour elle le service du
-médecin cantonal, les Hôpitaux universitaires de Genève, soit pour eux la CASU, concluent une convention de
+1 L’office cantonal de la santé(2), soit pour lui le service du médecin cantonal, délègue aux Hôpitaux universitaires
+de Genève les tâches d'organisation et de fonctionnement de la CASU par le biais d'une convention.
+2 En fonction des conditions-cadre définies par l’office cantonal de la santé (2), soit pour lui le service du médecin
+cantonal, les Hôpitaux universitaires de Genève, soit pour eux la CASU, concluent une convention de
 collaboration opérationnelle avec chaque prestataire des transports sanitaires urgents et de l'aide sanitaire
 associée.
 3 La relation entre la CASU et la centrale d’engagement et de traitement des alarmes (CETA) du groupement
@@ -117,8 +116,8 @@ SIS est réglée par une convention de collaboration entre les Hôpitaux univers
 SIS.
 4 La convention énoncée à l'alinéa 1 est signée par le conseiller d'Etat chargé du département chargé de la
 santé et par le directeur général des Hôpitaux universitaires de Genève.
-5 Les conventions énoncées aux alinéas 2 et 3 sont soumises à l'approbation de la direction générale de la
-santé, soit pour elle le service du médecin cantonal.
+5 Les conventions énoncées aux alinéas 2 et 3 sont soumises à l'approbation de l’office cantonal de la santé (2),
+soit pour lui le service du médecin cantonal.
 6 Les membres de la commission consultative peuvent consulter les conventions énoncées aux alinéas 1, 2 et
 3.
 Art. 4
@@ -137,12 +136,14 @@ planifiée ou imprévue, le cas échéant sur site;
 g) à documenter les interventions par le biais d'une fiche d'intervention pré-hospitalière électronique;
 h) à analyser les statistiques disponibles et les projections en vue de préparer les planifications énoncées
 aux articles 9 et suivants. A cette fin, la CASU transmet des rapports réguliers à la commission consultative.
+Art. 5
+
+Organisation et régulation des moyens d'intervention
 Source SILGENEVE PUBLIC, 2
 
 rsGE K 1 21.01: Règlement d'application de la loi sur les transports sanitaires urgents et l'aide ...
-Art. 5
-Organisation et régulation des moyens d'intervention
 1 La CASU définit, en concertation avec l'ensemble des partenaires des transports sanitaires urgents et de l’aide
+
 sanitaire associée, les modalités de mise à disposition des moyens d'intervention tout en les organisant
 conformément aux articles 6 et 7 de la loi.
 2 Un groupe comprenant l'ensemble des services partenaires des transports sanitaires urgents et de l'aide
@@ -207,10 +208,10 @@ a) disposer d'une certification de qualité basée sur les directives profession
 pour les nouveaux services, l'acquérir dans les 2 ans suivant leur création;
 b) se conformer à la législation fédérale en matière de circulation routière, et en particulier à l'aide-mémoire
 concernant l'utilisation des feux bleus et des avertisseurs à 2 sons alternés;
+c) être reliés à un système indiquant leur localisation et leur disponibilité en temps réel, fourni par la CASU;
 Source SILGENEVE PUBLIC, 3
 
 rsGE K 1 21.01: Règlement d'application de la loi sur les transports sanitaires urgents et l'aide ...
-c) être reliés à un système indiquant leur localisation et leur disponibilité en temps réel, fourni par la CASU;
 d) faire figurer visiblement sur leurs véhicules le numéro 144 de la CASU, le numéro de l'indicatif radio, la
 fonction du véhicule, la raison sociale du propriétaire du véhicule et, le cas échéant, le signe distinctif de
 la certification de l'interassociation de sauvetage du service concerné, à l'exception de toute autre
@@ -289,6 +290,8 @@ transports sanitaires urgents et
 l'aide sanitaire associée
 Modifications :
 1. n.t. : 2/2, 2/3, 2/6
+2. n.t. : rectification selon 7C/1, B 2 05
+(1 (note), 1/1, 2/2a, 2/4, 3/1, 3/2, 3/5)
 
 Date
 d'adoption
@@ -301,7 +304,9 @@ vigueur
 17.03.2021
 
 18.10.2023
+27.02.2024
 
 25.10.2023
+27.02.2024
 
 Source SILGENEVE PUBLIC, 5
