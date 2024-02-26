@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05.06"
 title: "Règlement sur les institutions de santé"
 lang: "fr"
-version: "2021-03-17"
-source: "https://www.lexfind.ch/tolv/220689/fr"
+version: "2024-02-27"
+source: "https://www.lexfind.ch/tolv/235904/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31735"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 2 05.06: Règlement sur les institutions de santé (RISanté)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 17 mars 2021
+Dernières modifications au 27 février 2024
 
 Règlement sur les institutions de
 santé
@@ -92,8 +92,8 @@ d) les documents spécifiques requis pour chacune des institutions concernées.
 le présent règlement y déroge expressément.
 Art. 5
 Autorisation d'exploitation
-1 L’autorisation d’exploitation est délivrée contre émolument par le département, soit pour lui la direction
-générale de la santé.
+1 L’autorisation d’exploitation est délivrée contre émolument par le département, soit pour lui l’office cantonal
+de la santé(2).
 2 La conformité des locaux et des installations aux législations fédérales et cantonales, relatives au travail, à la
 sécurité et à la salubrité des constructions, ainsi qu’à la lutte contre l’incendie, est réservée.
 Art. 6
@@ -206,8 +206,8 @@ Contenu autorisé
 autorisations.
 2 Les informations diffusées, qui peuvent porter sur les prestations offertes ou les heures d’ouverture, doivent
 être objectives.
-3 Après consultation des associations concernées, la direction générale de la santé peut régler par directives
-les aspects propres à certaines institutions de santé.
+3 Après consultation des associations concernées, l’office cantonal de la santé(2) peut régler par directives les
+aspects propres à certaines institutions de santé.
 Art. 17
 
 Publicité interdite
@@ -538,7 +538,7 @@ d’une autorisation de pratiquer dans le canton de Genève;
 b) dispose du personnel nécessaire à l’exercice de son activité, ayant reçu une formation professionnelle
 adéquate;
 c) dispose du nombre d'ambulances d’urgence convenues par la convention de collaboration prévue à la
-lettre e, équipées et autorisées à intervenir en tant que telles, conformément à l'article 51;(1)
+lettre e, équipées et autorisées à intervenir en tant que telles, conformément à l'article 51; (1)
 d) dispose des locaux et équipements nécessaires à l'exercice de son activité, notamment les moyens de
 transmission adéquats;
 e) est au bénéfice d’une convention de collaboration avec la centrale cantonale d’appels sanitaires urgents
@@ -622,13 +622,13 @@ catégorie de véhicule : type A, B ou C, correspondant aux normes SN EN 1789 et
 l’interassociation de sauvetage.
 6 La catégorie de véhicule attribuée à chaque ambulance doit être prédéfinie et ne peut être modifiée sans
 approbation du médecin cantonal.
-7 Hors intervention, les ambulances et leur contenu doivent demeurer dans un lieu couvert de type garage. (1)
+7 Hors intervention, les ambulances et leur contenu doivent demeurer dans un lieu couvert de type garage.(1)
 Art. 52
 Autres véhicules de sauvetage ou du service mobile d’urgence et de réanimation
 1 Est considéré comme service mobile d’urgence et de réanimation tout véhicule ou moyen adéquat de transport
-du médecin urgentiste des services ou des entreprises reconnus par la direction générale de la santé, destiné
-au sauvetage, à assurer les secours médicalisés et la réanimation ainsi que le maintien des fonctions vitales
-des personnes malades ou accidentées, des parturientes et les soins néonataux en situation d’urgence.
+du médecin urgentiste des services ou des entreprises reconnus par l’office cantonal de la santé (2), destiné au
+sauvetage, à assurer les secours médicalisés et la réanimation ainsi que le maintien des fonctions vitales des
+personnes malades ou accidentées, des parturientes et les soins néonataux en situation d’urgence.
 2 L’équipement des services mobile d’urgence et de réanimation doit permettre l’application des soins d’urgence
 médicalisés selon les listes en vigueur.
 3 Le matériel embarqué dans les services mobile d’urgence et de réanimation doit répondre aux directives du
@@ -674,7 +674,7 @@ lettre f, du règlement d’application de la loi sur les transports sanitaires 
 10 mars 2021.(1)
 Art. 56
 Médicaments
-1 La direction générale de la santé établit la liste des médicaments soumis à ordonnance médicale pouvant être
+1 L’office cantonal de la santé(2) établit la liste des médicaments soumis à ordonnance médicale pouvant être
 utilisés par les ambulanciers.
 2 Les services et entreprises d'ambulances et de sauvetage peuvent acquérir les médicaments dont ils ont
 besoin auprès d'un commerce de gros.
@@ -1156,6 +1156,8 @@ Intitulé
 K 2 05.06 R sur les institutions de santé
 Modifications :
 1. n. : 51/7; n.t. : 45/3, 46/1c, 46/1e, 55/2
+2. n.t. : rectification selon 7C/1, B 2 05 (5/1,
+16/3, 52/1, 56/1)
 
 Date
 d'adoption
@@ -1168,7 +1170,9 @@ vigueur
 16.09.2020
 
 10.03.2021
+27.02.2024
 
 17.03.2021
+27.02.2024
 
 Source SILGENEVE PUBLIC, 17
