@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.08"
 title: "Règlement sur la protection de l'air"
 lang: "fr"
-version: "2022-04-20"
-source: "https://www.lexfind.ch/tolv/218787/fr"
+version: "2024-02-27"
+source: "https://www.lexfind.ch/tolv/235869/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31202"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 20 avril 2022
+Dernières modifications au 27 février 2024
 
 Règlement sur la protection de
 l'air
@@ -84,7 +84,7 @@ environnementales stratégiques, d'autorisations de construire, d'autorisations 
 énergétiques;(5)
 b) la prise de décisions administratives en matière de limitation des émissions des installations stationnaires; (5)
 c) l'ensemble des mesures et des démarches préventives mises en œuvre dans le cadre de différentes
-politiques sectorielles pour limiter les émissions de polluants de l'air; (5)
+politiques sectorielles pour limiter les émissions de polluants de l'air;(5)
 d) le contrôle préventif du respect des valeurs limites des émissions fixées dans l'ordonnance fédérale, en
 particulier le contrôle des émissions des installations stationnaires; (5)
 e) les mesures d'assainissement de l'air, visant la réduction des immissions excessives et décidées dans le
@@ -129,17 +129,16 @@ protection de l'air.
 Art. 6
 Comité de pilotage de la politique de protection de l'air
 1 Le comité de pilotage de la politique de protection de l'air (ci-après : comité de pilotage) est composé des
-directeurs généraux ou directrices générales de l’office cantonal de l'environnement (10), de l’office cantonal de
-l'énergie, de l’office cantonal des transports (10), de l'office de l'urbanisme, de la direction générale de la santé et
-de la direction générale du développement économique, de la recherche et de l’innovation (10). Il est présidé par
-le directeur général de l’office cantonal de l'environnement (10). Le service de l’air, du bruit et des rayonnements
-non ionisants en assure le secrétariat.(5)
+directeurs généraux ou directrices générales de l’office cantonal de l'environnement(10), de l’office cantonal de
+l'énergie, de l’office cantonal des transports(10), de l'office de l'urbanisme, de l’office cantonal de la santé(15) et de
+la direction générale du développement économique, de la recherche et de l’innovation (10). Il est présidé par le
+directeur général de l’office cantonal de l'environnement(10). Le service de l’air, du bruit et des rayonnements non
+ionisants en assure le secrétariat.(5)
 2 Le comité de pilotage élabore la stratégie globale de protection de l'air ainsi que le plan de mesures OPair
 avec le soutien du service de l’air, du bruit et des rayonnements non ionisants (3). Dans ce cadre, le comité de
 pilotage sollicite les préavis nécessaires des départements et des services de l'administration cantonale, des
 établissements de droit public chargés par la suite d'exécuter les mesures ainsi que des communes ou des
 associations concernées.
-
 Source SILGENEVE PUBLIC, 2
 
 rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
@@ -413,7 +412,7 @@ méthodes de calcul.
 Art. 20
 Surveillance de certaines installations
 1 Le service de l'air, du bruit et des rayonnements non ionisants peut exiger du détenteur de l'installation dont
-les émissions sont importantes qu'il surveille à l'aide de mesures les immissions dans le territoire touché. (5)
+les émissions sont importantes qu'il surveille à l'aide de mesures les immissions dans le territoire touché.(5)
 Source SILGENEVE PUBLIC, 6
 
 rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
@@ -480,7 +479,9 @@ bordereau par les départements respectifs des autorités compétentes.
 2 Ce bordereau peut être frappé d'un recours, conformément aux dispositions du présent règlement.
 3 La créance des départements est productive d'intérêts au taux de 5% l'an à partir de la notification du
 bordereau.
-Art. 28(11) Poursuites
+Art. 28(11)
+
+Poursuites
 Source SILGENEVE PUBLIC, 7
 
 rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
@@ -599,9 +600,12 @@ Source SILGENEVE PUBLIC, 8
 
 rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
 14. n.t. : 10/2
+15. n.t. : rectification selon 7C/1, B 2 05 (6/1)
 
 13.04.2022
+27.02.2024
 
 20.04.2022
+27.02.2024
 
 Source SILGENEVE PUBLIC, 9
