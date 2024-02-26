@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 02.01"
 title: "Règlement sur les professions de la santé"
 lang: "fr"
-version: "2021-06-02"
-source: "https://www.lexfind.ch/tolv/218806/fr"
+version: "2024-02-27"
+source: "https://www.lexfind.ch/tolv/235905/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31734"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 2 juin 2021
+Dernières modifications au 27 février 2024
 
 Règlement sur les professions de
 la santé
@@ -24,7 +24,7 @@ K 3 02.01
 du 30 mai 2018
 (Entrée en vigueur : 6 juin 2018)
 
-Le CONSEIL D’ÉTAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur la santé, du 7 avril 2006 (ci-après : la loi),
 arrête :
 
@@ -70,7 +70,7 @@ c) les autres professionnels de la santé :
 2 Les cabinets individuels ou de groupe n’ont pas besoin d’être au bénéfice d’une autorisation d'exploitation.
 Par cabinet de groupe, on entend un groupement de cabinets individuels utilisant des locaux en commun et/ou
 partageant du personnel. Chacun des cabinets individuels doit disposer de son propre numéro d’identification
-des entreprises dans le registre des entreprises et des établissements de la Confédération. (2)
+des entreprises dans le registre des entreprises et des établissements de la Confédération.(2)
 Art. 2
 
 Autorités compétentes
@@ -79,12 +79,12 @@ Source SILGENEVE PUBLIC, 1
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
 1 Les demandes d’autorisation de pratiquer l’une des professions de la santé visées à l’article 1 sont adressées
 
-à la direction générale de la santé. Celle-ci les adresse pour préavis :
+à l’office cantonal de la santé(4). Celui-ci les adresse pour préavis :
 a) au pharmacien cantonal pour les professions de pharmacien, de droguiste, d'opticien et d'optométriste;
 b) au médecin cantonal pour les autres professions de la santé.
 2 Sur préavis du médecin cantonal ou du pharmacien cantonal, le département chargé de la santé (ci-après :
-département), soit pour lui la direction générale de la santé, délivre l’autorisation de pratiquer, sous la forme
-d’un arrêté, dans les limites des compétences attestées par les diplômes produits.
+département), soit pour lui l’office cantonal de la santé (4), délivre l’autorisation de pratiquer, sous la forme d’un
+arrêté, dans les limites des compétences attestées par les diplômes produits.
 Art. 3
 Demande d’autorisation
 1 A l'appui de sa demande, l'intéressé doit produire :
@@ -148,14 +148,14 @@ rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
 – infirmier;
 – sage-femme.
 2 Les modalités d’organisation et d’application des services de garde sont soumises, pour approbation, par les
-associations professionnelles concernées, à la direction générale de la santé.
+associations professionnelles concernées, à l’office cantonal de la santé (4).
 3 Seuls peuvent se prévaloir de la tenue de cette garde les professionnels de la santé inclus dans le plan de
 garde arrêté par les associations professionnelles concernées.
 Art. 7
 Formation continue
 1 En application de l’article 86 de la loi, tout professionnel de la santé doit suivre une formation continue en
 concertation avec son association professionnelle.
-2 Au besoin, la direction générale de la santé peut émettre des directives pour en préciser les modalités.
+2 Au besoin, l’office cantonal de la santé (4) peut émettre des directives pour en préciser les modalités.
 Art. 8
 Règles de bonnes pratiques
 1 Tout professionnel de la santé doit appliquer les règles de bonnes pratiques en vigueur.
@@ -189,7 +189,7 @@ de leur autorisation. Ils doivent annoncer les faits, visés à l’article 3, p
 qui les concerne, en particulier les changements d'état civil et d'adresse.
 2 L’engagement ou le départ de tout professionnel de la santé doit être annoncé par écrit et sans délai par son
 employeur à l’autorité compétente.
-3 Pour les cas de remplacement prévus à l’article 92 de la loi, la direction générale de la santé peut établir les
+3 Pour les cas de remplacement prévus à l’article 92 de la loi, l’office cantonal de la santé (4) peut établir les
 directives nécessaires.
 
 Chapitre III
@@ -215,8 +215,8 @@ rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
 heures d’ouverture, doivent être objectives.
 3 Les professionnels de la santé peuvent faire état de leur parcours professionnel au sein des centres de
 formation reconnus de leur profession et des institutions autorisées par les autorités.
-4 Après consultation des associations concernées, la direction générale de la santé peut régler par directives
-les aspects propres à certaines professions de la santé.
+4 Après consultation des associations concernées, l’office cantonal de la santé (4) peut régler par directives les
+aspects propres à certaines professions de la santé.
 Art. 15
 Publicité interdite
 Tout autre contenu et toute publicité mensongère, trompeuse ou qui encourage une surconsommation
@@ -828,7 +828,7 @@ f) de prescrire les analyses et examens paracliniques nécessaires à la surveil
 de l'accouchement physiologique et du nouveau-né sain, conformément aux dispositions de l'ordonnance
 fédérale sur l'assurance-maladie, du 27 juin 1995;
 g) d’utiliser les produits thérapeutiques nécessaires à l’exercice de leur profession selon une liste approuvée
-par la direction générale de la santé;
+par l’office cantonal de la santé(4);
 h) de pratiquer des sutures du périnée sous leur propre responsabilité si elles sont en mesure de prouver
 avoir effectué 15 sutures (5 sur instruction et 10 de manière indépendante) conformément aux
 recommandations de la Conférence des directeurs cantonaux des affaires sanitaires, du 9 juillet 2002;
@@ -968,8 +968,8 @@ Art. 81A(3) Liste des auxiliaires de soins
 – techniciennes ou techniciens en salle d'opération;
 – auxiliaires de santé Croix-Rouge.
 2 Les situations particulières de professions non référencées à l’alinéa 1 qui correspondraient aux termes de
-l’article 81B, alinéa 1, lettres a et b, peuvent faire l’objet d’une demande de dérogation à la direction générale
-de la santé.
+l’article 81B, alinéa 1, lettres a et b, peuvent faire l’objet d’une demande de dérogation à l’office cantonal de la
+santé(4).
 Art. 81B(3) Délégation des actes de soins
 1 Il appartient aux associations professionnelles reconnues ou aux employeuses ou employeurs de préciser
 dans des règles de bonnes pratiques :
@@ -979,12 +979,12 @@ c) les formations dont doivent impérativement disposer les auxiliaires de soins
 peuvent être délégués;
 d) d'éventuels modules de formations continues complémentaires nécessaires à la réalisation et à la
 poursuite de ces actes de soins.
-2 Avant d'être soumise à la direction générale de la santé pour approbation, la procédure de délégation doit
-faire l'objet d'un concept écrit et validé par l’institution de santé, ainsi que par la professionnelle ou le
-professionnel de la santé responsable du domaine d’activité concerné ou de l’entité requérante.
-3 Selon les cas, pour assurer la cohérence des pratiques dans un secteur d’activité, la direction générale de la
-santé peut exiger la validation d’un concept par une association faîtière professionnelle ou toute autre autorité
-qu’elle juge utile.
+2 Avant d'être soumise à l’office cantonal de la santé (4) pour approbation, la procédure de délégation doit faire
+l'objet d'un concept écrit et validé par l’institution de santé, ainsi que par la professionnelle ou le professionnel
+de la santé responsable du domaine d’activité concerné ou de l’entité requérante.
+3 Selon les cas, pour assurer la cohérence des pratiques dans un secteur d’activité, l’office cantonal de la santé (4)
+peut exiger la validation d’un concept par une association faîtière professionnelle ou toute autre autorité qu’il
+juge utile.
 4 La personne qui délègue un acte de soins est responsable du choix de l'auxiliaire de soins à qui elle délègue,
 qui ne peut accepter que les actes de soins délégués pour lesquels elle ou il a été formé.
 Source SILGENEVE PUBLIC, 14
@@ -1046,6 +1046,9 @@ Modifications :
 2. n. : 1/2
 3. n. : (d. : titre V >> titre VI) titre V, 81A,
 81B, 81C, 84/7
+4. n.t. : rectification selon 7C/1, B 2 05 (2/1
+phr. 1, 2/2, 6/2, 7/2, 12/3, 14/4, 72/1g,
+81A/2, 81B/2, 81B/3)
 
 Date
 d'adoption
@@ -1064,5 +1067,9 @@ vigueur
 19.12.2018
 16.09.2020
 02.06.2021
+
+27.02.2024
+
+27.02.2024
 
 Source SILGENEVE PUBLIC, 15
