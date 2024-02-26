@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "K 1 04.01"
 title: "Règlement d’application de la loi sur l’organisation du réseau de soins en vue du maintien à domicile"
 lang: "fr"
-version: "2021-03-27"
-source: "https://www.lexfind.ch/tolv/218758/fr"
+version: "2024-02-27"
+source: "https://www.lexfind.ch/tolv/235890/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33417"
 format: "pdf"
 ---
 
-rsGE K 1 04.01: Règlement d’application de la loi sur l’organisation du réseau de ...
+rsGE K 1 04.01: Règlement d’application de la loi sur l’organisation du réseau de soins en vue du ...
 
 Source SILGENEVE PUBLIC
 
-Nouveau règlement
+Dernières modifications au 27 février 2024
 
 Règlement d’application de la loi
 sur l’organisation du réseau de
@@ -74,10 +74,10 @@ m) PLATEFORME des associations d’aînés de Genève;
 n) Association Pro Senectute Genève;
 o) Association Alzheimer Genève;
 p) office de l’action, de l’insertion et de l’intégration sociales;
-q) département, soit pour lui la direction générale de la santé (ci-après : la direction générale).
+q) département, soit pour lui l’office cantonal de la santé (ci-après : l’office cantonal(1)).
 Source SILGENEVE PUBLIC, 1
 
-rsGE K 1 04.01: Règlement d’application de la loi sur l’organisation du réseau de ...
+rsGE K 1 04.01: Règlement d’application de la loi sur l’organisation du réseau de soins en vue du ...
 Art. 3
 Tâches
 La commission de coordination est principalement chargée :
@@ -100,7 +100,7 @@ k) de promouvoir le colloque biennal du réseau de soins et toute autre forme d�
 d’information.
 Art. 4
 Fonctionnement
-1 La commission de coordination est présidée par la direction générale.
+1 La commission de coordination est présidée par l’office cantonal (1).
 2 Elle se réunit aussi souvent que nécessaire, mais au minimum quatre fois par an.
 3 La présence de la majorité des membres est nécessaire pour valider les délibérations. A défaut, une nouvelle
 séance est convoquée et la commission de coordination peut alors délibérer valablement, quel que soit le
@@ -126,7 +126,7 @@ e) coûts et mode de financement.
 2 Pour établir le plan de formation, il peut être fait appel à des organismes de formation externes reconnus, sur
 la base de conventions de collaboration visant à assurer des cours appropriés et de qualité.
 3 Les partenaires et les membres du réseau de soins s'engagent à délivrer des statistiques et des indicateurs à
-la direction générale, selon les modalités convenues avec celle-ci.
+l’office cantonal(1), selon les modalités convenues avec celui-ci.
 4 Les partenaires et les membres du réseau de soins s'engagent à répondre au questionnaire annuel
 concernant la relève des professionnels de la santé.
 
@@ -145,11 +145,11 @@ et la coordination de la prise en charge à domicile.
 Art. 7
 Membres
 1 Pour devenir membre du réseau de soins, les conditions prévues à l’article 9 de la loi doivent être remplies.
-2 Une requête écrite doit être adressée à la direction générale.
-3 La direction générale tient à jour la liste des membres. Cette liste est publique.
+2 Une requête écrite doit être adressée à l’office cantonal (1).
+3 L’office cantonal(1) tient à jour la liste des membres. Cette liste est publique.
 Source SILGENEVE PUBLIC, 2
 
-rsGE K 1 04.01: Règlement d’application de la loi sur l’organisation du réseau de ...
+rsGE K 1 04.01: Règlement d’application de la loi sur l’organisation du réseau de soins en vue du ...
 
 Art. 8
 Communes
@@ -225,7 +225,7 @@ dans la planification sanitaire du canton de Genève et que l’exploitant déli
 l’article 12, alinéa 2, du présent règlement.
 Source SILGENEVE PUBLIC, 3
 
-rsGE K 1 04.01: Règlement d’application de la loi sur l’organisation du réseau de ...
+rsGE K 1 04.01: Règlement d’application de la loi sur l’organisation du réseau de soins en vue du ...
 4 Les montants des tarifs journaliers et des transports sont fixés par un arrêté du Conseil d'Etat, sur proposition
 
 de l’Association genevoise des foyers pour personnes âgées.
@@ -239,7 +239,7 @@ b) des difficultés liées au vieillissement, assorties ou non de problèmes de 
 l'isolement;
 c) la nécessité d'une mesure de répit pour le proche aidant.
 2 Des dérogations portant sur l'âge sont accordées d'entente entre le foyer et le médecin traitant. Ces
-dérogations doivent être portées à la connaissance de la direction générale.
+dérogations doivent être portées à la connaissance de l’office cantonal (1).
 3 L'admission en foyer est conditionnée à la signature d'un contrat d'accueil entre le bénéficiaire ou son
 représentant légal et le foyer.
 4 Le contrat d'accueil définit au moins les prestations, leurs fréquences, la durée du séjour et le coût.
@@ -260,7 +260,7 @@ de dépendance.
 3 Le médecin traitant du bénéficiaire demeure le responsable médical durant le séjour.
 4 Si la prise en charge en unité d'accueil temporaire de répit est faite dans un établissement médico-social, le
 médecin traitant collabore avec le médecin-répondant de l'établissement médico-social.
-5 La direction générale règle par directive la prise en charge en unité d'accueil temporaire de répit faite dans un
+5 L’office cantonal(1) règle par directive la prise en charge en unité d'accueil temporaire de répit faite dans un
 établissement médico-social.
 6 Si, au terme d'un séjour en unité d'accueil temporaire de répit, une institutionnalisation en établissement
 médico-social est requise, le bénéficiaire doit être inscrit dans l'outil applicatif validé par le département.
@@ -292,8 +292,8 @@ temporaire médicalisées ou toute autre institution de santé.
 3 La durée de séjour est au minimum de 5 jours et au maximum de 45 jours par année.
 Source SILGENEVE PUBLIC, 4
 
-rsGE K 1 04.01: Règlement d’application de la loi sur l’organisation du réseau de ...
-4 Des dérogations portant sur l'âge et la durée de séjour peuvent être accordées par la direction générale.
+rsGE K 1 04.01: Règlement d’application de la loi sur l’organisation du réseau de soins en vue du ...
+4 Des dérogations portant sur l'âge et la durée de séjour peuvent être accordées par l’office cantonal (1).
 5 L'admission en unité d’accueil temporaire de répit est conditionnée à la signature d'un contrat d'accueil entre
 
 le bénéficiaire ou son représentant légal et l'unité d'accueil temporaire de répit.
@@ -362,7 +362,7 @@ j) un appui à la rédaction de directives anticipées et à la désignation d'u
 la gratuité sont déterminés par l'exploitant.
 Source SILGENEVE PUBLIC, 5
 
-rsGE K 1 04.01: Règlement d’application de la loi sur l’organisation du réseau de ...
+rsGE K 1 04.01: Règlement d’application de la loi sur l’organisation du réseau de soins en vue du ...
 Art. 21
 Critères d'attribution des logements
 1 Un logement en immeuble avec encadrement pour personnes âgées est attribué à une personne ou à un
@@ -372,10 +372,10 @@ consécutifs durant les 5 années précédant une demande d'attribution.
 3 Est aussi déterminant le résultat d'une évaluation bio-psycho-sociale standardisée des besoins requis. A profil
 égal, priorité est donnée à la personne qui a été domiciliée le plus longtemps dans le canton.
 4 L'outil d'évaluation standardisée des besoins requis est celui visé à l'article 9, lettre l, de la loi.
-5 Seule la direction générale, sur dossier préavisé et documenté de l'exploitant, peut accorder une dérogation
-au critère d'âge AVS pour l'attribution d'un logement.
-6 Seule la direction générale, sur dossier préavisé et documenté de l'exploitant, peut accorder une dérogation
-au critère de domiciliation pour l'attribution d'un logement.
+5 Seul l’office cantonal(1), sur dossier préavisé et documenté de l'exploitant, peut accorder une dérogation au
+critère d'âge AVS pour l'attribution d'un logement.
+6 Seul l’office cantonal(1), sur dossier préavisé et documenté de l'exploitant, peut accorder une dérogation au
+critère de domiciliation pour l'attribution d'un logement.
 7 Pour les appartements soumis à la loi générale sur le logement et la protection des locataires, du 4 décembre
 1977, les conditions d'accès doivent être respectées, sous réserve de dérogations accordées par le service
 chargé de l'application de cette loi.
@@ -384,18 +384,18 @@ Cadre de référence pour le propriétaire
 1 Tout immeuble avec encadrement pour personnes âgées doit s'inscrire dans les besoins exprimés dans la
 planification sanitaire du canton de Genève et respecter le cadre de référence des contraintes et directives
 architecturales, techniques et opérationnelles.
-2 La direction générale s’assure de la conformité avec le cadre de référence et veille à ce que le projet
-opérationnel permette à l’exploitant de délivrer les prestations visées à l’article 20.
+2 L’office cantonal(1) s’assure de la conformité avec le cadre de référence et veille à ce que le projet opérationnel
+permette à l’exploitant de délivrer les prestations visées à l’article 20.
 3 Si un projet inclut d'autres structures intermédiaires, les règles et exigences de construction sont cumulatives.
 Art. 23
 Obligations du propriétaire
 1 Le propriétaire est la personne physique ou morale qui possède les droits de propriété ou les droits réels sur
 le bien-fonds immobilier.
 2 Le propriétaire s'engage à respecter les critères d'attribution des logements visés à l'article 21.
-3 Le propriétaire fournit à la direction générale, à des fins de contrôle, le montant des loyers des logements de
+3 Le propriétaire fournit à l’office cantonal(1), à des fins de contrôle, le montant des loyers des logements de
 l'immeuble avec encadrement pour personnes âgées et s'engage à une transparence sur les variations de
 loyers à chaque changement de locataire.
-4 Le propriétaire fournit, selon la fréquence et les modalités déterminées par la direction générale, toutes
+4 Le propriétaire fournit, selon la fréquence et les modalités déterminées par l’office cantonal(1), toutes
 statistiques, informations et indicateurs.
 5 Le propriétaire prend à sa charge l’installation, la maintenance, la mise à jour et/ou le remplacement du
 système de sécurité des locataires, d'entente avec l'exploitant en fonction des besoins. Il soutient l’exploitant
@@ -412,7 +412,7 @@ Obligations de l'exploitant
 lettres c à j.
 2 L'exploitant peut déléguer les prestations visées à l'article 20, alinéa 1, lettres f, g et h. Dans tous les cas, il lui
 incombe de garantir la qualité de toutes les prestations, qu'il les délivre lui-même ou qu'il les délègue à un ou
-plusieurs autres fournisseurs. La direction générale est informée des prestations déléguées.
+plusieurs autres fournisseurs. L’office cantonal(1) est informé des prestations déléguées.
 3 En cas de délégation, l'exploitant s'assure :
 a) que la couverture du personnel du prestataire en matière d'assurances sociales est garantie conformément
 à la législation en vigueur et que le prestataire est à jour avec le paiement de ses cotisations;
@@ -424,7 +424,7 @@ c) que le prestataire présente des garanties quant à sa capacité économique 
 d) qu’il n'a pas d'intérêt économique avec le prestataire.
 Source SILGENEVE PUBLIC, 6
 
-rsGE K 1 04.01: Règlement d’application de la loi sur l’organisation du réseau de ...
+rsGE K 1 04.01: Règlement d’application de la loi sur l’organisation du réseau de soins en vue du ...
 4 L'exploitant ne peut être tenu pour responsable de la qualité des prestations que le propriétaire déléguerait ou
 
 sous-traiterait à des tiers.
@@ -432,8 +432,8 @@ sous-traiterait à des tiers.
 est transmis au propriétaire. L'exploitant s'engage au respect de la confidentialité des informations qu'il récolte
 sur les locataires.
 6 L'exploitant garantit au locataire le libre choix du prestataire de soins à domicile.
-7 L'exploitant fournit, selon la fréquence et les modalités déterminées par la direction générale, toutes
-statistiques, informations, indicateurs et listes d'attente.
+7 L'exploitant fournit, selon la fréquence et les modalités déterminées par l’office cantonal (1), toutes statistiques,
+informations, indicateurs et listes d'attente.
 Art. 25
 Exploitation
 1 Le département décide de l'ouverture ou de la création d’un immeuble avec encadrement pour personnes
@@ -454,8 +454,8 @@ Art. 26
 Relations contractuelles entre locataire, propriétaire, exploitant et fournisseur
 Relations entre propriétaire et exploitant
 1 Une convention-type de collaboration entre le propriétaire et l’exploitant précise le rôle des parties pour ce qui
-touche à l'exploitation du bâtiment et sa mission. Une copie est adressée pour approbation à la direction
-générale avant sa mise en application.
+touche à l'exploitation du bâtiment et sa mission. Une copie est adressée pour approbation à l’office cantonal (1)
+avant sa mise en application.
 Relations entre propriétaire et locataire
 2 La relation entre le propriétaire et le locataire est un contrat de bail à loyer soumis aux dispositions du droit du
 bail. Les logements à loyer libre sont régis par le code des obligations.
@@ -472,16 +472,16 @@ b) communiquer à l'exploitant le nom de son médecin traitant;
 c) accepter l'évaluation de ses besoins requis selon l'article 24, alinéa 5, du présent règlement.
 Relations entre exploitant et fournisseur
 6 Une convention-type de collaboration entre l’exploitant et le fournisseur précise le rôle des parties pour ce qui
-a trait à la fourniture des prestations déléguées ou sous-traitées. Une copie est adressée à la direction générale
+a trait à la fourniture des prestations déléguées ou sous-traitées. Une copie est adressée à l’office cantonal(1)
 pour information.
 Relations entre propriétaire et fournisseur
 7 Une convention-type de collaboration entre le propriétaire et le fournisseur précise le rôle des parties pour ce
-qui a trait à la fourniture des prestations déléguées ou sous-traitées. Une copie est adressée à la direction
-générale pour information.
+qui a trait à la fourniture des prestations déléguées ou sous-traitées. Une copie est adressée à l’office cantonal(1)
+pour information.
 Révisions des conventions
 8 Les conventions-types de collaboration mentionnées aux alinéas 1 à 7 du présent article sont mises à jour à
 intervalles réguliers ou dès qu’un élément essentiel de leur contenu change, avec transmission d'une copie à
-la direction générale pour approbation avant sa mise en application s'agissant de la convention-type entre
+l’office cantonal(1) pour approbation avant sa mise en application s'agissant de la convention-type entre
 propriétaire et exploitant.
 
 Section 6
@@ -489,7 +489,7 @@ Section 6
 Maisons de vacances
 Source SILGENEVE PUBLIC, 7
 
-rsGE K 1 04.01: Règlement d’application de la loi sur l’organisation du réseau de ...
+rsGE K 1 04.01: Règlement d’application de la loi sur l’organisation du réseau de soins en vue du ...
 Art. 27
 Prestations
 1 Les maisons de vacances proposent des séjours adaptés à des personnes en âge AVS, accompagnées ou
@@ -512,8 +512,8 @@ l'isolement; ou
 c) la nécessité d'une mesure de répit pour le proche aidant.
 2 Des dérogations portant sur l'âge peuvent être accordées d'entente entre la maison de vacances, le
 bénéficiaire et son médecin traitant.
-3 Sur dossier préavisé et documenté de l'exploitant, le département, soit pour lui la direction générale, peut
-déroger au critère de domiciliation.
+3 Sur dossier préavisé et documenté de l'exploitant, le département, soit pour lui l’office cantonal (1), peut déroger
+au critère de domiciliation.
 4 Les bénéficiaires sont hébergés sur la base d'un contrat d'accueil signé entre le bénéficiaire ou son
 représentant légal et la maison de vacances.
 
@@ -523,11 +523,11 @@ Soutien aux proches aidants
 
 Art. 29
 Commission consultative pour le soutien des proches aidants actifs à domicile
-1 La direction générale met en place une commission consultative pour le soutien des proches aidants actifs à
+1 L’office cantonal(1) met en place une commission consultative pour le soutien des proches aidants actifs à
 domicile (ci-après : la commission consultative), conformément à l’article 19 de la loi.
-2 La commission consultative est présidée par le service du réseau de soins de la direction générale. Elle est
-constituée de représentants de partenaires et de membres du réseau de soins, de milieux associatifs et des
-communes.
+2 La commission consultative est présidée par le service de la santé numérique et du réseau de soins (1) de
+l’office cantonal(1). Elle est constituée de représentants de partenaires et de membres du réseau de soins, de
+milieux associatifs et des communes.
 Art. 30
 Missions de la commission consultative
 1 La commission consultative a pour missions principales :
@@ -559,7 +559,7 @@ Le règlement d'application de la loi sur le réseau de soins et le maintien à 
 abrogé.
 Source SILGENEVE PUBLIC, 8
 
-rsGE K 1 04.01: Règlement d’application de la loi sur l’organisation du réseau de ...
+rsGE K 1 04.01: Règlement d’application de la loi sur l’organisation du réseau de soins en vue du ...
 
 Art. 32
 Entrée en vigueur
@@ -579,7 +579,11 @@ K 1 04.01 R d’application de la loi sur
 l’organisation du réseau de
 soins en vue du maintien à
 domicile
-Modification : néant
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (2/q,
+4/1, 5/3, 7/2, 7/3, 14/2, 15/5, 17/4, 21/5,
+21/6, 22/2, 23/3, 23/4, 24/2, 24/7, 26/1,
+26/6, 26/7, 26/8, 28/3, 29/1, 29/2)
 
 Date
 d'adoption
@@ -590,5 +594,9 @@ vigueur
 10.03.2021
 
 27.03.2021
+
+27.02.2024
+
+27.02.2024
 
 Source SILGENEVE PUBLIC, 9
