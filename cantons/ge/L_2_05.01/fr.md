@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.01"
 title: "Règlement d’exécution de la loi sur les eaux"
 lang: "fr"
-version: "2019-12-21"
-source: "https://www.lexfind.ch/tolv/218854/fr"
+version: "2024-02-27"
+source: "https://www.lexfind.ch/tolv/235875/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31377"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 2 05.01: Règlement d’exécution de la loi sur les eaux (REaux-GE)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 21 décembre 2019
+Dernières modifications au 27 février 2024
 
 Règlement d’exécution de la loi
 sur les eaux
@@ -39,7 +39,8 @@ des législations fédérales et cantonales sur les eaux.(6)
 2 Lorsque l'exécution des travaux pour des réseaux publics implique une occupation du domaine public au sens
 de l'article 56 de la loi sur les routes, du 28 avril 1967, la compétence des autorités cantonales et communales
 sur leur domaine public respectif est réservée.(6)
-Art. 2(6) Tâches
+Art. 2(6)
+Tâches
 Le département a notamment pour tâches :
 a) d'établir les schémas de protection, d’aménagement et de gestion des eaux et d’entreprendre les
 différentes planifications sectorielles;
@@ -51,7 +52,8 @@ eaux pluviales à la parcelle (infiltration, rétention), ou concernant le stock
 d'hydrocarbures et d'autres liquides assimilés;
 d) de veiller au respect des zones et périmètres de protection des eaux;
 e) d'assurer la protection des cours d'eau et de leurs rives par des mesures d'entretien et d'aménagement.
-Art. 3(6) Autorisation
+Art. 3(6)
+Autorisation
 Une autorisation particulière du département, indépendamment d'une procédure d'octroi d'une autorisation de
 construire relevant de la loi sur les constructions et les installations diverses, du 14 avril 1988, est notamment
 nécessaire dans les cas suivants :
@@ -64,9 +66,11 @@ gestion ou de protection des eaux ou d’une installation d'entreposage, de tran
 de liquides pouvant polluer les eaux;
 f) le dépôt provisoire ou permanent de matières solides dans les eaux ou dans leur voisinage immédiat;
 g) les travaux d'aménagement, de protection et d'entretien important des cours d'eau et de leurs rives.
-Art. 4(6) Requête
+Art. 4(6)
+Requête
 1 Les requêtes tendant à l'obtention des autorisations prévues à l'article 3 doivent être présentées au
 département en 2 exemplaires et comprendre au moins :
+
 Source SILGENEVE PUBLIC, 1
 
 rsGE L 2 05.01: Règlement d’exécution de la loi sur les eaux (REaux-GE)
@@ -149,7 +153,7 @@ l'espace minimal pour tous les cours d'eau du canton quel que soit leur statut f
 3 La perte de terrain peut être indemnisée par le département sur demande écrite du propriétaire concerné :
 a) lorsque des travaux de stabilisation ou de protection sont refusés pour maintenir les fonctions écologiques
 du cours d'eau;
-b) en cas d'enlèvement d'ouvrages de protection dans le cadre de la renaturation d'un cours d'eau. (6)
+b) en cas d'enlèvement d'ouvrages de protection dans le cadre de la renaturation d'un cours d'eau.(6)
 
 Section 2
 
@@ -162,7 +166,7 @@ ou faible, et est caractérisé par son intensité et par la probabilité d'occu
 2 Dans les zones de danger élevé ou moyen, les objets tels que clôtures, dépôts ou autres installations dont les
 caractéristiques sont propres à modifier le bon écoulement des crues est interdit.
 3 Le département fixe les objectifs et les recommandations de protection des personnes et des biens contre les
-dangers dus aux crues en fonction de leur importance et de leur vulnérabilité. (6)
+dangers dus aux crues en fonction de leur importance et de leur vulnérabilité.(6)
 Art. 10(6) Surfaces inondables
 La réduction des surfaces inondables ne peut être admise que si les fonctions de laminage et d'écrêtage sont
 préservées de manière à assurer la sécurité des personnes et des biens, et ce conformément aux objectifs
@@ -195,7 +199,7 @@ cours d'eau pour leurs études préliminaires et les diverses phases de leur pro
 ou d'entretien des cours d'eau et des rives dont l’objectif principal est l’amélioration de l’état du cours d’eau et
 de ses rives.(6)
 2 Le dossier de demande d'indemnités doit être adressé au département et présenter de façon détaillée le projet
-et son objectif d’amélioration de l'état du cours d'eau et de ses rives. (6)
+et son objectif d’amélioration de l'état du cours d'eau et de ses rives.(6)
 3 Le dossier doit contenir les éléments suivants :
 a) un diagnostic de l'état du cours d'eau et de son environnement;
 b) les objectifs du projet;
@@ -214,7 +218,7 @@ sur la protection des eaux, du 24 janvier 1991 (ci-après : la loi fédérale).
 Art. 15
 Zones de protection des eaux souterraines
 1 Le département veille à ce que les zones de protection nécessaires prévues par l’article 20 de la loi fédérale
-soient établies autour des captages d’eaux souterraines et figurent sur la carte de protection des eaux.(6)
+soient établies autour des captages d’eaux souterraines et figurent sur la carte de protection des eaux. (6)
 2 Le Conseil d’Etat approuve, par voie d'arrêté, pour chaque zone de protection, un plan au 1:2500 précisant
 les limites de la zone de captage (zone S1), de la zone de protection rapprochée (zone S2) et de la zone de
 protection éloignée (zone S3), ainsi que les restrictions apportées à l’utilisation des biens-fonds situés à
@@ -313,7 +317,7 @@ Art. 24
 Obligations et conditions de raccordement
 1 Lors de la réalisation ou de la transformation du réseau public existant, les propriétaires sont tenus d'adapter
 le système d'évacuation des eaux de leur bien-fonds conformément aux exigences du département, aux normes
-des associations professionnelles et à l'état de la technique.(6)
+des associations professionnelles et à l'état de la technique. (6)
 2 Le département peut imposer aux propriétaires des mesures de gestion des eaux pluviales à la parcelle, telles
 que l'infiltration si les conditions locales le permettent, ou la rétention. Lorsque de telles mesures ne sont pas
 envisageables, les raccordements se font en système séparatif dans la mesure où cela n'implique pas des
@@ -354,7 +358,7 @@ Art. 27
 Installations collectives privées d'intérêt local
 1 Sont réputées installations collectives privées d'intérêt local les installations qui desservent plusieurs
 habitations et recouvrent un secteur territorial important. Avec l’accord de la commune concernée, le
-département décide du statut d'installation collective privée d'intérêt local.(6)
+département décide du statut d'installation collective privée d'intérêt local. (6)
 2 Les études relatives à la réalisation d'installations collectives privées d’intérêt local sont totalement prises en
 charge par la commune concernée.
 3 Lorsque les installations collectives privées, situées en zone 5 de construction au sens de la loi d'application
@@ -370,7 +374,7 @@ des propriétaires concernés à concurrence de 75% de la totalité des coûts d
 proportionnellement aux surfaces brutes de plancher, telles qu'elles résultent du tableau de répartition des droits
 à bâtir afférent au plan localisé de quartier considéré.(6)
 5 Par analogie au financement des équipements publics, la part supportée par la commune est financée en
-vertu de l'article 84, alinéa 2, de la loi sur les eaux, du 5 juillet 1961. (12)
+vertu de l'article 84, alinéa 2, de la loi sur les eaux, du 5 juillet 1961.(12)
 6 Les nouvelles installations ainsi que toute modification sont reportées au cadastre des installations dans un
 délai de 6 mois à compter de la réception des travaux.
 Art. 28(6) Utilisation d'installations collectives privées par des tiers
@@ -496,7 +500,7 @@ préservant les moyens de preuves et en faisant procéder aux analyses nécessai
 pollution;
 d) de transmettre, le cas échéant, les éléments déterminants recueillis à l'instance pénale compétente;
 e) de conseiller les autres services d’intervention et de secours sur le plan technique durant leurs opérations;
-f) d'assurer le suivi de l’exécution des mesures ordonnées par le département; (6)
+f) d'assurer le suivi de l’exécution des mesures ordonnées par le département;(6)
 g) de collaborer de façon coordonnée avec les différents services pouvant être impliqués dans les opérations
 de police de protection des eaux.
 Art. 42
@@ -511,9 +515,14 @@ Art. 44
 Frais
 1 Les frais d'intervention des autorités et les frais de remise en état sont à la charge du perturbateur par
 comportement et, subsidiairement, à la charge du perturbateur par situation.
-2 Le département détermine, par voie de décision, la clé de répartition entre les différents perturbateurs.(6)
+2 Le département détermine, par voie de décision, la clé de répartition entre les différents perturbateurs. (6)
 
-Chapitre VIII(3) Commission consultative pour la gestion du Rhône et de l’Arve
+Chapitre VIII
+
+(3)
+
+Commission consultative pour la gestion du Rhône et de l’Arve
+
 Art. 45(3) Compétences
 Il est institué une commission consultative pour la gestion du Rhône et de l’Arve, dont les compétences sont
 les suivantes :
@@ -527,9 +536,9 @@ a) 4 représentants des collectivités publiques riveraines;
 b) 4 représentants des utilisateurs économiques du Rhône et de l’Arve;
 c) 4 représentants des milieux de la pêche et de protection de la nature.
 d) 1 à 2 représentants des exploitants bénéficiaires des concessions des barrages;
-e) le chef du service de l’écologie de l’eau;
-f) 1 représentant du service du lac, de la renaturation des cours d'eau et de la pêche; (9)
-g) 1 représentant du service de la biodiversité de l’office cantonal de l'agriculture et de la nature (11).
+e) le chef du service de la surveillance et de la protection des eaux et des milieux aquatiques (13);
+f) 1 représentant du service de l'aménagement des eaux et de la pêche(13);
+g) 1 représentant du service de la biodiversité de l’office cantonal de l'agriculture et de la nature(11).
 Art. 47(3) Organisation et fonctionnement
 1 La commission se réunit aussi souvent que nécessaire, mais au minimum une fois par an. Elle est présidée
 par un représentant de l’administration cantonale.
@@ -547,7 +556,9 @@ rsGE L 2 05.01: Règlement d’exécution de la loi sur les eaux (REaux-GE)
 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les
 commissions officielles, du 10 mars 2010.
 
-Chapitre IX(3)
+Chapitre IX
+
+(3)
 
 Dispositions finales et transitoires
 
@@ -567,33 +578,38 @@ RSG
 
 Intitulé
 
-L 2 05.01 R d’exécution de la loi sur les eaux
+L 2 05.01 R d’exécution de la loi sur les
+eaux
 Modifications :
 1. n.t. : 7/6
 2. n.t. : 27/4
-3. n. : (d. : chap. VIII >> chap. IX) chap. VIII, (d. :
-45 >> 50) 45, (d. : 46 >> 51) 46, 47, 48, 49
+3. n. : (d. : chap. VIII >> chap. IX)
+chap. VIII, (d. : 45 >> 50) 45, (d. : 46 >>
+51) 46, 47, 48, 49
 4. n. : (d. : 1/2 >> 1/3) 1/2;
-n.t. : 1/1, 2, 3, 4, 8/2, 8/3, 9/3, 10, 12/2, 12/3,
-13/1, 13/2, 14, 15/1, 15/3, 15/5, 17/2, 19/1,
-19/2, 20/3, 21/2, 22/2, 23/1, 23/3, 24/1, 24/2,
-25/3, 25/4, 26/1, 26/3, 27/1, 27/3, 27/4, 28,
-30/2, 31/1, 33, 37, 38, 40, 41/1, 41/2f, 44/2
+n.t. : 1/1, 2, 3, 4, 8/2, 8/3, 9/3, 10, 12/2,
+12/3, 13/1, 13/2, 14, 15/1, 15/3, 15/5,
+17/2, 19/1, 19/2, 20/3, 21/2, 22/2, 23/1,
+23/3, 24/1, 24/2, 25/3, 25/4, 26/1, 26/3,
+27/1, 27/3, 27/4, 28, 30/2, 31/1, 33, 37,
+38, 40, 41/1, 41/2f, 44/2
 5. n.t. : rectification selon 7C/1, B 2 05 (18)
-6. n.t. : 1/1, 2, 3, 4, 8/2, 8/3, 9/3, 10, 12/2, 12/3,
-13/1, 13/2, 14, 15/1, 15/3, 15/5, 17/2, 19/1,
-19/2, 20/3, 21/2, 22/2, 23/1, 23/3, 24/1, 24/2,
-25/3, 25/4, 26/1, 26/3, 27/1, 27/3, 27/4, 28,
-30/2, 31/1, 33, 37, 38, 40 phr. 1, 41/1, 41/2f,
-44/2;
+6. n.t. : 1/1, 2, 3, 4, 8/2, 8/3, 9/3, 10, 12/2,
+12/3, 13/1, 13/2, 14, 15/1, 15/3, 15/5,
+17/2, 19/1, 19/2, 20/3, 21/2, 22/2, 23/1,
+23/3, 24/1, 24/2, 25/3, 25/4, 26/1, 26/3,
+27/1, 27/3, 27/4, 28, 30/2, 31/1, 33, 37,
+38, 40 phr. 1, 41/1, 41/2f, 44/2;
 a. : 1/2 (d. : 1/3 >> 1/2)
 7. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 8. n. : 5/4; n.t. : 5/2
 9. n. : 46/g; n.t. : 46/f
 10. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-11. n.t. : rectification selon 7C/1, B 2 05 (46/g,
-47/2)
+11. n.t. : rectification selon 7C/1, B 2 05
+(46/g, 47/2)
 12. n.t. : 23/1, 27/5; a. : 20/3, 23/3
+13. n.t. : rectification selon 7C/1, B 2 05
+(46/e, 46/f)
 
 Date
 d'adoption
@@ -636,7 +652,9 @@ vigueur
 18.02.2019
 
 18.12.2019
+27.02.2024
 
 21.12.2019
+27.02.2024
 
 Source SILGENEVE PUBLIC, 9
