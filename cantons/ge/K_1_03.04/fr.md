@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "K 1 03.04"
 title: "Règlement fixant les émoluments perçus par le département chargé de la santé"
 lang: "fr"
-version: "2021-06-02"
-source: "https://www.lexfind.ch/tolv/218755/fr"
+version: "2024-02-27"
+source: "https://www.lexfind.ch/tolv/235903/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31737"
 format: "pdf"
 ---
 
-rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé ...
+rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé de la santé(21) ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 2 juin 2021
+Dernières modifications au 27 février 2024
 
 Règlement fixant les émoluments
 perçus par le département chargé
@@ -36,8 +36,8 @@ Chapitre I
 Autorités compétentes et montants des émoluments
 
 Art. 1
-Direction générale de la santé
-Le département chargé de la santé(21), soit pour lui la direction générale de la santé, est autorisé à percevoir les
+Office cantonal de la santé(28)
+Le département chargé de la santé(21), soit pour lui l’office cantonal de la santé(28), est autorisé à percevoir les
 émoluments suivants :
 a) autorisation de pratiquer une profession de la
 santé :
@@ -82,7 +82,7 @@ la procréation médicalement assistée (ciaprès : le règlement)
 400 fr.
 Source SILGENEVE PUBLIC, 1
 
-rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé ...
+rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé de la santé(21) ...
 
 d)
 e)
@@ -93,7 +93,6 @@ g)
 
 h)
 i)
-
 j)
 k)
 l)
@@ -172,7 +171,6 @@ d’un équipement médico-technique lourd
 200 fr.
 100 à
 1 500 fr.
-
 1 500 fr.
 5 000 fr.
 
@@ -181,12 +179,10 @@ d’un équipement médico-technique lourd
 250 fr.
 
 10 fr.
-
 150 fr.
 400 fr.(27)
 25 fr.(5)
 30 fr.
-
 2 fr.
 1 fr.
 30 fr.
@@ -198,11 +194,10 @@ d’un équipement médico-technique lourd
 
 250 fr.
 150 fr.(14)
-
 1 800 fr.(25)
 Source SILGENEVE PUBLIC, 2
 
-rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé ...
+rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé de la santé(21) ...
 
 Art. 2(24) Service du pharmacien cantonal
 Le département chargé de la santé, soit pour lui le service du pharmacien cantonal, est autorisé à percevoir les
@@ -291,7 +286,7 @@ rapport
 250 fr.
 Source SILGENEVE PUBLIC, 3
 
-rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé ...
+rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé de la santé(21) ...
 i) inspections diverses et inspections effectuées en
 raison d’une infraction à la législation :
 par heure d'inspection et par inspecteur
@@ -308,7 +303,6 @@ page
 
 250 fr.
 30 fr.
-
 2 fr.
 1 fr.
 30 fr.
@@ -372,7 +366,7 @@ soumises aux émoluments prévus à la lettre
 a(10)
 Source SILGENEVE PUBLIC, 4
 
-rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé ...
+rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé de la santé(21) ...
 e) analyses et expertises effectuées à la demande
 de tiers :
 1° les prestations, qui font l'objet d'un devis,
@@ -445,7 +439,6 @@ carte)
 300 fr.
 100 fr. à
 1 000 fr.
-
 200 fr. à
 500 fr.
 
@@ -453,14 +446,13 @@ carte)
 
 30 fr. à
 90 fr.
-
 25 fr.
 
 350 fr.
 100 fr.
 Source SILGENEVE PUBLIC, 5
 
-rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé ...
+rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé de la santé(21) ...
 une pharmacie vétérinaire, un inspecteur des
 ruchers ou un commerce zoologique
 15° fourrière cantonale :
@@ -471,7 +463,7 @@ mesure, levée de corps, etc.)
 20 fr.
 – taxe de transport
 50 fr.
-les frais vétérinaires, s’il y a lieu, sont facturés à part(18)
+les frais vétérinaires, s’il y a lieu, sont facturés à part (18)
 g) le temps consacré, y compris le temps nécessaire
 au déplacement, à toutes prestations,
 interventions et contrôles spéciaux, non effectués
@@ -543,7 +535,7 @@ Le département chargé de la santé, soit pour lui la commission cantonale d'é
 à percevoir les émoluments suivants :
 Source SILGENEVE PUBLIC, 6
 
-rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé ...
+rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé de la santé(21) ...
 a) examen des protocoles sans financement
 externe :
 1° procédures ordinaires
@@ -575,13 +567,11 @@ par heure d’inspection sur site
 500 à 1 300 fr.
 100 à 500 fr.
 200 fr. par heure
-
 1 200 à 3 500 fr.
 800 à 2 200 fr.
 150 à 600 fr.
 800 à 4 000 fr.
 200 fr. par heure
-
 6 000 fr.
 4 000 fr.
 400 à 800 fr.
@@ -661,7 +651,7 @@ vigueur
 18.02.2010
 Source SILGENEVE PUBLIC, 7
 
-rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé ...
+rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé de la santé(21) ...
 7. n.t. : rectification selon 7C/1, B 2 05
 (intitulé du règlement, 1 phr. 1, 2/1 phr. 1,
 3/1 phr. 1, 4)
@@ -696,6 +686,8 @@ a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
 25. n. : 1/o
 26. n. : 1/b 3°, 2/b 5°
 27. n.t. : 1/j
+28. n.t. : rectification selon 7C/1, B 2 05
+(1 (note), 1 phr. 1)
 
 18.05.2010
 
@@ -745,6 +737,7 @@ a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
 15.01.2020
 02.09.2020
 26.05.2021
+27.02.2024
 
 02.10.2019
 23.10.2019
@@ -752,5 +745,6 @@ a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
 18.01.2020
 09.09.2020
 02.06.2021
+27.02.2024
 
 Source SILGENEVE PUBLIC, 8
