@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 01.01"
 title: "Règlement d'application de la loi sur l'enfance et la jeunesse"
 lang: "fr"
-version: "2023-12-23"
-source: "https://www.lexfind.ch/tolv/234563/fr"
+version: "2024-02-27"
+source: "https://www.lexfind.ch/tolv/235889/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33491"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 23 décembre 2023
+Dernières modifications au 27 février 2024
 
 Règlement d'application de la loi
 sur l'enfance et la jeunesse
@@ -211,13 +211,12 @@ consommations à risque, les faits de violences envers soi et envers les autres,
 les premiers secours et la prévention de maladies transmissibles. Au degré secondaire II, le service de santé
 de l'enfance et de la jeunesse intervient spécialement en matière de santé sexuelle et affective, ainsi que de
 comportements et consommations à risque.
-2 Par ailleurs, le service de santé de l'enfance et de la jeunesse, sur délégation de la direction générale de la
-santé :
+2 Par ailleurs, le service de santé de l'enfance et de la jeunesse, sur délégation de l’office cantonal de la santé (4) :
+a) organise dans les établissements scolaires publics des campagnes de vaccination contre l'hépatite B et
+les papillomavirus humains;
 Source SILGENEVE PUBLIC, 3
 
 rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
-a) organise dans les établissements scolaires publics des campagnes de vaccination contre l'hépatite B et
-les papillomavirus humains;
 b) prévient et organise la prise en charge initiale de problèmes de santé en lien avec les risques épidémiques.
 Art. 14
 Interventions individuelles
@@ -251,7 +250,7 @@ notamment sur le repérage de situations de maltraitance, la santé dentaire, le
 l'alimentation et l'allaitement ainsi que le mouvement;
 c) apportant son soutien lors de repérage d'enfants en danger dans leur développement par les structures
 d'accueil préscolaire.
-2 Sur délégation de la direction générale de la santé, le service de santé de l'enfance et de la jeunesse transmet
+2 Sur délégation de l’office cantonal de la santé (4), le service de santé de l'enfance et de la jeunesse transmet
 aux structures d'accueil préscolaire les prescriptions sanitaires nécessaires à la prise en charge des enfants
 accueillis, notamment dans le domaine de la prévention et de la gestion des épidémies.
 
@@ -275,11 +274,14 @@ revenu pour
 1 enfant*
 Rabais du
 service
+dentaire
+scolaire
 
 0à
 50 001 à 65 001 à 80 001 à
 + de
 50 000 fr. 65 000 fr. 80 000 fr. 95 000 fr. 95 000 fr.
+
 80%
 
 60%
@@ -292,8 +294,7 @@ service
 Source SILGENEVE PUBLIC, 4
 
 rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
-dentaire
-scolaire
+
 * dès le 2e enfant à charge, ajouter 7 500 francs par enfant au revenu pour déterminer la limite du revenu familial.
 3 La limite de revenu est identique pour un couple marié ou une famille monoparentale.
 4 Par enfant supplémentaire, on entend enfant à charge selon l'administration fiscale cantonale, ou enfant
@@ -357,31 +358,24 @@ de
 6
 revenu
 Limite du
+revenu
 0 à
 57 001 à 69 001 à 84 001 à 95 001 à 150 001 à
-revenu
-57 000 fr. 69 000 fr. 84 000 fr. 95 000 fr. 150 000 fr. 180 000 fr.
 familial
+57 000 fr. 69 000 fr. 84 000 fr. 95 000 fr. 150 000 fr. 180 000 fr.
+pour
+1 enfant*
+Rabais
+100%
+80%
+60%
+40%
+20%
+0%
 
 Source SILGENEVE PUBLIC, 5
 
 rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
-pour
-1 enfant*
-Rabais
-
-100%
-
-80%
-
-60%
-
-40%
-
-20%
-
-0%
-
 * dès le 2e enfant à charge, ajouter 7 500 francs par enfant au revenu pour déterminer la limite du revenu familial.
 5 Les limites de revenus sont exprimées en francs, calculées en application de la loi sur le revenu déterminant
 
@@ -442,14 +436,16 @@ Protection
 Section 1
 
 Service de protection des mineurs
-Source SILGENEVE PUBLIC, 6
 
-rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
 Art. 29
 Principe
 1 Le service de protection des mineurs est l'autorité compétente pour la protection des mineurs.
 2 Il peut intervenir avec ou sans mandat du pouvoir judiciaire.
+Source SILGENEVE PUBLIC, 6
+
+rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
 3 Il peut déléguer une partie de sa mission à tout organisme public ou privé par le biais d'un contrat ou d'un
+
 mandat. Ces organismes interviennent sous le contrôle et la direction du service à qui ils rendent des rapports
 de manière régulière en tant que de besoin.
 Art. 30
@@ -469,7 +465,7 @@ le cercle familial ou, à défaut, dans une famille d'accueil avec hébergement 
 l'article 59 qui offre toutes les garanties d'une prise en charge complète et adaptée à son bon développement.
 Le service de protection des mineurs contrôle de façon permanente si la séparation entre l'enfant et ses parents
 est toujours nécessaire. Pour ce faire, les objectifs du placement de l'enfant sont fixés d'entente entre le service
-de protection des mineurs, le lieu d'accueil et les parents et vérifiés régulièrement. (3)
+de protection des mineurs, le lieu d'accueil et les parents et vérifiés régulièrement.(3)
 6 Certains enfants âgés de 12 à 18 ans présentant un ou des troubles psychiques sévères et nécessitant des
 soins spécialisés intensifs en vue d'une réinsertion progressive dans la vie sociale et scolaire peuvent être
 orientés vers une institution de protection à visée thérapeutique.(3)
@@ -504,14 +500,13 @@ l’enfant la ratification des mesures prises.
 4 La directrice ou le directeur reste compétent pour toute autre mesure à prendre en ce domaine jusqu’à la
 décision du Tribunal de protection de l’adulte et de l’enfant.
 Art. 34
-
 Protection internationale de l'enfant
-Source SILGENEVE PUBLIC, 7
-
-rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
 Le service de protection des mineurs est l'autorité compétente au sens de l'article 2, alinéa 1, de la loi fédérale
 sur l’enlèvement international d’enfants et les Conventions de La Haye sur la protection des enfants et des
 adultes, du 21 décembre 2007.
+Source SILGENEVE PUBLIC, 7
+
+rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
 Art. 35
 Maltraitance
 En application de l'article 26 de la loi, afin de garantir la coordination des partenaires et de créer des références
@@ -579,13 +574,13 @@ de la personne qui souhaite accueillir un enfant et des autres personnes vivant 
 conditions de logement offrent toute garantie que l'enfant placé bénéficie de soins adéquats, d'une prise en
 charge respectant ses besoins fondamentaux et favorisant son développement et que le bien-être des autres
 enfants vivant dans la famille est sauvegardé.
+2 Ces critères sont réglés par voie de directive.
+Art. 41
+
+Délivrance de l'autorisation
 Source SILGENEVE PUBLIC, 8
 
 rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
-2 Ces critères sont réglés par voie de directive.
-
-Art. 41
-Délivrance de l'autorisation
 En cas d'évaluation positive, le service délivre une autorisation qui peut être limitée dans le temps et/ou assortie
 de charges et de conditions.
 Art. 42
@@ -644,17 +639,16 @@ du Tribunal de protection de l'adulte et de l'enfant.
 consentement libre et éclairé dans le respect des conditions légales requises par son pays d'origine, en sus
 des exigences légales suisses.
 Art. 50
-
 Evaluation
+1 Le service procède à l'évaluation des conditions légales requises, par une enquête psycho-sociale au sens
+de l'article 268a du code civil suisse, du 10 décembre 1907. Il peut, si nécessaire, faire appel à une, un ou des
+experts pour se déterminer.
 
 Source SILGENEVE PUBLIC, 9
 
 rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
-1 Le service procède à l'évaluation des conditions légales requises, par une enquête psycho-sociale au sens
-
-de l'article 268a du code civil suisse, du 10 décembre 1907. Il peut, si nécessaire, faire appel à une, un ou des
-experts pour se déterminer.
 2 Il évalue également si les requérantes ou les requérants sont suffisamment préparés pour l'adoption de l'enfant
+
 proposé en lien avec ses caractéristiques personnelles, son état de santé et son origine.
 3 Il vérifie que les requérantes ou les requérants ont participé à des ateliers de préparation dûment accrédités.
 Art. 51
@@ -714,12 +708,13 @@ Art. 59
 Définition
 Au sens du présent règlement, on entend par institution tout lieu collectif hébergeant des mineures et des
 mineurs, soit les institutions d'éducation spécialisée, les résidences accueillant des mineures et des mineurs
-Source SILGENEVE PUBLIC, 10
-
-rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
 sans projet éducatif spécifique, les organismes proposant des séjours de rupture ou de remise à niveau de
 mineures et de mineurs déscolarisés, les internats scolaires ou de formation, les résidences pour majeures et
 majeurs accueillant également des mineures et des mineurs.
+Source SILGENEVE PUBLIC, 10
+
+rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
+
 Art. 60
 Demande d'autorisation
 La demande d'autorisation d'exploiter une institution soumise à l'article 13 de l'ordonnance fédérale sur le
@@ -781,12 +776,11 @@ de donner des conseils ou d'intervenir, le service met la personne responsable d
 prendre sans délai les mesures nécessaires pour remédier aux manques constatés.
 3 Le service peut soumettre l'institution à une surveillance spéciale et arrêter à cet effet des prescriptions
 particulières.
+4 Si ces mesures n'ont pas d'effet ou apparaissent d'emblée insuffisantes, le service retire l'autorisation pour
+une durée déterminée ou indéterminée.
 Source SILGENEVE PUBLIC, 11
 
 rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
-4 Si ces mesures n'ont pas d'effet ou apparaissent d'emblée insuffisantes, le service retire l'autorisation pour
-
-une durée déterminée ou indéterminée.
 Art. 68
 Sanctions
 En cas de manquement aux obligations découlant de la loi ou des prescriptions du service, le service peut
@@ -848,14 +842,12 @@ Procédure
 des prestations déléguées et de la surveillance.
 3 Les directives d'exécution sont élaborées par le département.
 Art. 76
-
 Examen et décision
+1 Le montant de la subvention d’exploitation est déterminé sur la base des éléments suivants :
+a) le budget;
 Source SILGENEVE PUBLIC, 12
 
 rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
-1 Le montant de la subvention d’exploitation est déterminé sur la base des éléments suivants :
-
-a) le budget;
 b) les comptes révisés;
 c) le rapport d'activité;
 d) le projet institutionnel;
@@ -915,12 +907,11 @@ Art. 81
 Réduction et restitution d'une subvention d’investissement
 1 Lorsque l’objectif visé par l’octroi d’une subvention d’investissement est modifié, le département peut
 demander la rétrocession de tout ou partie de la subvention d’investissement versée.
+2 En outre, la subvention d’investissement prévue doit être réduite, notamment lorsqu’une institution :
+a) ne respecte pas ses engagements;
 Source SILGENEVE PUBLIC, 13
 
 rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
-2 En outre, la subvention d’investissement prévue doit être réduite, notamment lorsqu’une institution :
-
-a) ne respecte pas ses engagements;
 b) cesse de remplir les charges fixées et ne se conforme pas aux conditions mises à l’octroi des subventions
 d’investissement;
 c) s’est vu attribuer une subvention d’investissement dont le montant excède ses besoins;
@@ -986,6 +977,9 @@ l'enfance et la jeunesse
 Modifications :
 1. n.t. : 70/2
 2. a. : 4/2 (d. : 4/3-6 >> 4/2-5)
+3. n. : 7/e, (d. : 30/6 >> 30/8) 30/6, 30/7;
+n.t. : 7/d, 25, 30 (note), 30/5;
+a. : 9/3
 
 Date
 d'adoption
@@ -999,18 +993,20 @@ vigueur
 
 29.06.2022
 28.06.2023
+20.12.2023
 
 06.07.2022
 05.07.2023
+23.12.2023
+
 Source SILGENEVE PUBLIC, 14
 
 rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
-3. n. : 7/e, (d. : 30/6 >> 30/8) 30/6, 30/7;
-n.t. : 7/d, 25, 30 (note), 30/5;
-a. : 9/3
+4. n.t. : rectification selon 7C/1, B 2 05
+(13/2 phr. 1, 17/2)
 
-20.12.2023
+27.02.2024
 
-23.12.2023
+27.02.2024
 
 Source SILGENEVE PUBLIC, 15
