@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 05.12"
 title: "Règlement sur les produits thérapeutiques"
 lang: "fr"
-version: "2024-02-21"
-source: "https://www.lexfind.ch/tolv/235802/fr"
+version: "2024-02-27"
+source: "https://www.lexfind.ch/tolv/235907/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31730"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 4 05.12: Règlement sur les produits thérapeutiques (RPTh)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 21 février 2024
+Dernières modifications au 27 février 2024
 
 Règlement sur les produits
 thérapeutiques
@@ -279,7 +279,7 @@ Administration de médicaments
 1 Les sages-femmes, les hygiénistes dentaires, les chiropraticiens et les ambulanciers autorisés à pratiquer
 peuvent administrer certains médicaments soumis à ordonnance, dans le cadre de leur activité, et selon les
 dispositions de l’article 52 de l'ordonnance fédérale sur les médicaments, du 21 septembre 2018.
-2 La direction générale de la santé précise, par voie de directive, les médicaments pouvant être utilisés par les
+2 L’office cantonal de la santé(2) précise, par voie de directive, les médicaments pouvant être utilisés par les
 différentes catégories professionnelles.
 
 Chapitre IV
@@ -445,8 +445,10 @@ Intitulé
 
 K 4 05.12 R sur les produits
 thérapeutiques
-Modification :
+Modifications :
 1. n.t. : 11/3
+2. n.t. : rectification selon 7C/1, B 2 05
+(24/2)
 
 Date
 d'adoption
@@ -459,7 +461,9 @@ vigueur
 16.09.2020
 
 14.02.2024
+27.02.2024
 
 21.02.2024
+27.02.2024
 
 Source SILGENEVE PUBLIC, 7
