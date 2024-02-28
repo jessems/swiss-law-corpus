@@ -4,28 +4,22 @@ sr: "0.103.29"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/234"
 title: "Accord du 27 février 1995 instituant l'Institut international pour la démocratie et l'assistance électorale (International IDEA)"
 lang: "fr"
-version: "2019-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/234/20191112/fr/xml/fedlex-data-admin-ch-eli-cc-2006-234-20191112-fr-xml-2.xml"
+version: "2024-02-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/234/20240229/fr/xml/fedlex-data-admin-ch-eli-cc-2006-234-20240229-fr-xml-4.xml"
 format: "akn"
 ---
 
 0.103.29
 
-RO **2006** 1363; FF **2004** 3477
+<sup></sup>RO **2006** 1363; FF **2004** 3477
 
 Traduction
 
 Accord <br>instituant l’Institut international pour la démocratie et l’assistance électorale (International IDEA)
 
-Conclu le 27 février 1995
+Conclu le 27 février 1995<br>Approuvé par l’Assemblée fédérale le 18 mars 2005[^1]<br>Instrument d’adhésion suisse déposé le 27 mars 2006<br>Entré en vigueur pour la Suisse le 26 avril 2006
 
-Approuvé par l’Assemblée fédérale le 18 mars 2005[^1]
-
-Instrument d’adhésion suisse déposé le 27 mars 2006
-
-Entré en vigueur pour la Suisse le 26 avril 2006
-
-(Etat le 12 novembre 2019)
+(État le 29 février 2024)
 
 Les Parties signataires,
 
@@ -244,26 +238,28 @@ Fait à Stockholm, le 27 février 1995.
 
 *(Suivent les signatures)*
 
-Champ d’application le 12 novembre 2019
+Champ d’application le 29 février 2024
 
 | États parties |  |
 |---|---|
-| Afrique du Sud | Ghana |
-| Allemagne | Luxembourg |
-| Australie | Maurice |
-| Barbade | Mexique |
-| Belgique | Mongolie |
-| Bénin | Namibie |
-| Botswana | Norvège |
-| Brésil | Panama |
-| Canada | Pays-Bas |
-| Cap-Vert | Pérou |
-| Chili | Philippines |
-| Costa Rica | Portugal |
-| Danemark | République dominicaine |
-| Espagne | Suède |
+| Afrique du Sud | Indonésie |
+| Allemagne | Ghana |
+| Australie | Luxembourg |
+| Barbade | Maurice |
+| Belgique | Mexique |
+| Bénin | Mongolie |
+| Botswana | Namibie |
+| Brésil | Norvège |
+| Canada | Panama |
+| Cap-Vert | Pays-Bas |
+| Chili | Pérou |
+| Costa Rica | Philippines |
+| Danemark <sup>a</sup> | Portugal |
+| Espagne | République dominicaine |
+| Estonie | Suède |
 | Finlande | Suisse |
+| France | Tunisie |
 | Inde | Uruguay |
-| Indonésie |  |
+| <sup>a</sup> Le Danemark n’est plus membre de l’IDEA depuis 2014. |  |
 
 [^1]: RO 2006 1361
