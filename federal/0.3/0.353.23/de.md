@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Internationales Übereinkommen vom 13. April 2005 zur Bekämpfung nuklearterroristischer Handlungen"
 lang: "de"
-version: "2020-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20200910/de/xml/fedlex-data-admin-ch-eli-cc-2009-90-20200910-de-xml-2.xml"
+version: "2024-02-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20240229/de/xml/fedlex-data-admin-ch-eli-cc-2009-90-20240229-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 AS **2009** 493; BBl **2008** 1153
 
-Übersetzung*[^1]*
+Übersetzung[^1]
 
 Internationales Übereinkommen <br>zur Bekämpfung nuklearterroristischer Handlungen
 
 Abgeschlossen in New York am 13. April 2005[^2] <br>Von der Bundesversammlung genehmigt am 13. Juni 2008[^3] <br>Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008 <br>In Kraft getreten für die Schweiz am 14. November 2008
 
-(Stand am 10. September 2020)
+(Stand am 29. Februar 2024)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -342,11 +342,12 @@ Die Urschrift dieses Übereinkommens, dessen arabischer, chinesischer, englische
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 10. September 2020
+Geltungsbereich am 29. Februar 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 25. März | 2013 | 24. April | 2013 |
+| Albanien | 21. August | 2023 | 20. September | 2023 |
 | Algerien* | 3. März | 2011 B | 2. April | 2011 |
 | Antigua und Barbuda | 1. Dezember | 2009 B | 31. Dezember | 2009 |
 | Argentinien* | 8. April | 2016 | 8. Mai | 2016 |
@@ -359,6 +360,7 @@ Geltungsbereich am 10. September 2020
 | Belgien* | 2. Oktober | 2009 | 1. November | 2009 |
 | Benin | 2. November | 2017 | 2. Dezember | 2017 |
 | Bosnien und Herzegowina | 29. Juni | 2017 | 29. Juli | 2017 |
+| Botsuana | 12. Juli | 2021 B | 11. August | 2021 |
 | Brasilien | 25. September | 2009 | 25. Oktober | 2009 |
 | Burundi | 24. September | 2008 | 24. Oktober | 2008 |
 | Chile | 27. September | 2010 | 27. Oktober | 2010 |
@@ -367,7 +369,7 @@ Geltungsbereich am 10. September 2020
 | Costa Rica* | 21. Februar | 2013 | 23. März | 2013 |
 | Côte d’Ivoire | 12. März | 2012 B | 11. April | 2012 |
 | Dänemark <sup>a</sup> | 20. März | 2007 | 7. Juli | 2007 |
-| Groenland | 15. Juli | 2016 | 15. Juli | 2016 |
+| Grönland | 15. Juli | 2016 | 15. Juli | 2016 |
 | Deutschland | 8. Februar | 2008 | 9. März | 2008 |
 | Dominikanische Republik | 11. Juni | 2008 B | 11. Juli | 2008 |
 | Dschibuti | 25. April | 2014 | 25. Mai | 2014 |
@@ -394,6 +396,7 @@ Geltungsbereich am 10. September 2020
 | Kirgisistan | 2. Oktober | 2007 | 1. November | 2007 |
 | Kiribati | 26. September | 2008 | 26. Oktober | 2008 |
 | Komoren | 12. März | 2007 B | 7. Juli | 2007 |
+| Kongo (Brazzaville) | 14. November | 2023 B | 14. Dezember | 2023 |
 | Kongo (Kinshasa) | 23. September | 2010 B | 23. Oktober | 2010 |
 | Korea (Süd-) | 29. Mai | 2014 | 28. Juni | 2014 |
 | Kroatien | 30. Mai | 2007 | 7. Juli | 2007 |
@@ -425,8 +428,10 @@ Geltungsbereich am 10. September 2020
 | Nigeria | 25. September | 2012 B | 25. Oktober | 2012 |
 | Nordmazedonien | 19. März | 2007 | 7. Juli | 2007 |
 | Norwegen | 20. Februar | 2014 | 22. März | 2014 |
+| Oman* | 21. Oktober | 2022 B | 20. November | 2022 |
 | Österreich | 14. September | 2006 | 7. Juli | 2007 |
 | Palästina | 29. Dezember | 2017 B | 28. Januar | 2018 |
+| Palau | 19. Januar | 2024 | 18. Februar | 2024 |
 | Panama | 21. Juni | 2007 | 21. Juli | 2007 |
 | Paraguay | 29. Januar | 2009 | 28. Februar | 2009 |
 | Peru | 29. Mai | 2009 | 28. Juni | 2009 |
@@ -441,6 +446,7 @@ Geltungsbereich am 10. September 2020
 | Schweden | 18. August | 2014 | 17. September | 2014 |
 | Schweiz | 15. Oktober | 2008 | 14. November | 2008 |
 | Serbien | 26. September | 2006 | 7. Juli | 2007 |
+| Simbabwe | 28. September | 2023 B | 28. Oktober | 2023 |
 | Singapur* | 2. August | 2017 | 1. September | 2017 |
 | Slowakei | 23. März | 2006 | 7. Juli | 2007 |
 | Slowenien | 17. Dezember | 2009 | 16. Januar | 2010 |
@@ -450,6 +456,7 @@ Geltungsbereich am 10. September 2020
 | St. Lucia* | 12. November | 2012 B | 12. Dezember | 2012 |
 | St. Vincent und die Grenadinen* | 8. Juli | 2010 B | 7. August | 2010 |
 | Südafrika | 9. Mai | 2007 | 7. Juli | 2007 |
+| Tadschikistan* | 29. Juni | 2022 | 29. Juli | 2022 |
 | Thailand<sup>*</sup> | 2. Mai | 2019 | 1. Juni | 2019 |
 | Tschechische Republik<sup>**</sup> | 25. Juli | 2006 | 7. Juli | 2007 |
 | Tunesien | 28. September | 2010 B | 28. Oktober | 2010 |
@@ -465,8 +472,7 @@ Geltungsbereich am 10. September 2020
 | Vietnam* | 23. September | 2016 B | 23. Oktober | 2016 |
 | Zentralafrikanische Republik | 19. Februar | 2008 B | 20. März | 2008 |
 | Zypern | 28. Januar | 2008 | 27. Februar | 2008 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die * im oben erwähnten Geltungsbereich umfassen nicht die Erklärungen aller Vertragsparteien (siehe Art. 7 Abs. 4) zur Bezeichnung der zuständigen Behörden und Verbindungsstellen, die für die Übermittlung und den Empfang der in Artikel 7 genannten Informationen verantwortlich sind. <br>Die * im oben erwähnten Geltungsbereich umfassen auch nicht die Erklärungen aller Vertragsparteien (siehe Art. 9 Abs. 3), die in Übereinstimmung mit Artikel 9 Absatz 2 zur Begründung der Gerichtsbarkeit eines Staates nach innerstaatlichem Recht abgegeben wurden. |  |  |  |  |
-| Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Übereinkommen ist nicht für die Färöer Inseln.<sup>b</sup> Das Übereinkommen gilt nicht für Tokelau.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.Die * im oben erwähnten Geltungsbereich umfassen nicht die Erklärungen aller Vertragsparteien (siehe Art. 7 Abs. 4) zur Bezeichnung der zuständigen Behörden und Verbindungsstellen, die für die Übermittlung und den Empfang der in Artikel 7 genannten Informationen verantwortlich sind.Die * im oben erwähnten Geltungsbereich umfassen auch nicht die Erklärungen aller Vertragsparteien (siehe Art. 9 Abs. 3), die in Übereinstimmung mit Artikel 9 Absatz 2 zur Begründung der Gerichtsbarkeit eines Staates nach innerstaatlichem Recht abgegeben wurden.<sup>a</sup> Das Übereinkommen gilt nicht für die Färöer Inseln.<sup>b</sup> Das Übereinkommen gilt nicht für Tokelau.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Erklärungen der Schweiz
 

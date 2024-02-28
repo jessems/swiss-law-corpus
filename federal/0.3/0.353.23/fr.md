@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Convention internationale du 13 avril 2005 pour la répression des actes de terrorisme nucléaire"
 lang: "fr"
-version: "2020-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20200910/fr/xml/fedlex-data-admin-ch-eli-cc-2009-90-20200910-fr-xml-2.xml"
+version: "2024-02-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20240229/fr/xml/fedlex-data-admin-ch-eli-cc-2009-90-20240229-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 15 octobre 2008
 
 Entrée en vigueur pour la Suisse le 14 novembre 2008
 
-(Etat le 10 septembre 2020)
+(État le 29 février 2024)
 
 Les États parties à la présente Convention,
 
@@ -349,12 +349,13 @@ L’original de la présente Convention, dont les textes anglais, arabe, chinois
 
 (Suivent les signatures)
 
-Champ d’application le 10 septembre 2020
+Champ d’application le 29 février 2024
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 25 mars | 2013 | 24 avril | 2013 |
 | Afrique du Sud | 9 mai | 2007 | 7 juillet | 2007 |
+| Albanie | 21 août | 2023 | 20 septembre | 2023 |
 | Algérie* | 3 mars | 2011 A | 2 avril | 2011 |
 | Allemagne | 8 février | 2008 | 9 mars | 2008 |
 | Antigua-et-Barbuda | 1<sup>er</sup> décembre | 2009 A | 31 décembre | 2009 |
@@ -370,6 +371,7 @@ Champ d’application le 10 septembre 2020
 | Belgique* | 2 octobre | 2009 | 1<sup>er</sup> novembre | 2009 |
 | Bénin | 2 novembre | 2017 | 2 décembre | 2017 |
 | Bosnie et Herzégovine | 29 juin | 2017 | 29 juillet | 2017 |
+| Botswana | 12 juillet | 2021 A | 11 août | 2021 |
 | Brésil | 25 septembre | 2009 | 25 octobre | 2009 |
 | Burundi | 24 septembre | 2008 | 24 octobre | 2008 |
 | Canada<sup>*</sup> | 21 novembre | 2013 | 21 décembre | 2013 |
@@ -378,6 +380,7 @@ Champ d’application le 10 septembre 2020
 | [tab] Macao | 8 novembre | 2010 | 8 décembre | 2010 |
 | Chypre | 28 janvier | 2008 | 27 février | 2008 |
 | Comores | 12 mars | 2007 A | 7 juillet | 2007 |
+| Congo (Brazzaville) | 14 novembre | 2023 A | 14 décembre | 2023 |
 | Congo (Kinshasa) | 23 septembre | 2010 A | 23 octobre | 2010 |
 | Corée (Sud) | 29 mai | 2014 | 28 juin | 2014 |
 | Costa Rica* | 21 février | 2013 | 23 mars | 2013 |
@@ -386,7 +389,6 @@ Champ d’application le 10 septembre 2020
 | Cuba* | 17 juin | 2009 A | 17 juillet | 2009 |
 | Danemark <sup>a</sup> | 20 mars | 2007 | 7 juillet | 2007 |
 | Groenland | 15 juillet | 2016 | 15 juillet | 2016 |
-| Guatemala | 26 septembre | 2018 | 26 octobre | 2018 |
 | Djibouti | 25 avril | 2014 | 25 mai | 2014 |
 | El Salvador* | 27 novembre | 2006 | 7 juillet | 2007 |
 | Émirats arabes unis* | 10 janvier | 2008 A | 9 février | 2008 |
@@ -397,6 +399,7 @@ Champ d’application le 10 septembre 2020
 | France | 11 septembre | 2013 | 11 octobre | 2013 |
 | Gabon | 1<sup>er</sup> octobre | 2007 | 31 octobre | 2007 |
 | Géorgie* | 23 avril | 2010 A | 23 mai | 2010 |
+| Guatemala | 26 septembre | 2018 | 26 octobre | 2018 |
 | Guinée-Bissau | 6 août | 2008 A | 5 septembre | 2008 |
 | Hongrie | 12 avril | 2007 | 7 juillet | 2007 |
 | Îles Salomon | 24 septembre | 2009 A | 24 octobre | 2009 |
@@ -404,8 +407,8 @@ Champ d’application le 10 septembre 2020
 | Indonésie* | 30 septembre | 2014 A | 30 octobre | 2014 |
 | Iraq | 13 mai | 2013 A | 12 juin | 2013 |
 | Italie | 21 octobre | 2016 | 20 novembre | 2016 |
-| Japon | 3 août | 2007 | 2 septembre | 2007 |
 | Jamaïque* | 27 décembre | 2013 | 26 janvier | 2014 |
+| Japon | 3 août | 2007 | 2 septembre | 2007 |
 | Jordanie | 29 janvier | 2016 | 28 février | 2016 |
 | Kazakhstan | 31 juillet | 2008 | 30 août | 2008 |
 | Kenya | 13 avril | 2006 | 7 juillet | 2007 |
@@ -437,7 +440,9 @@ Champ d’application le 10 septembre 2020
 | Nigéria | 25 septembre | 2012 A | 25 octobre | 2012 |
 | Norvège | 20 février | 2014 | 22 mars | 2014 |
 | Nouvelle-Zélande <sup>b</sup> | 18 mars | 2016 | 17 avril | 2016 |
+| Oman* | 21 octobre | 2022 A | 20 novembre | 2022 |
 | Ouzbékistan* | 29 avril | 2008 A | 29 mai | 2008 |
+| Palaos | 19 janvier | 2024 | 18 février | 2024 |
 | Palestine | 29 décembre | 2017 A | 28 janvier | 2018 |
 | Panama | 21 juin | 2007 | 21 juillet | 2007 |
 | Paraguay | 29 janvier | 2009 | 28 février | 2009 |
@@ -463,6 +468,7 @@ Champ d’application le 10 septembre 2020
 | Sri Lanka | 27 septembre | 2007 | 27 octobre | 2007 |
 | Suède | 18 août | 2014 | 17 septembre | 2014 |
 | Suisse | 15 octobre | 2008 | 14 novembre | 2008 |
+| Tadjikistan* | 29 juin | 2022 | 29 juillet | 2022 |
 | Thaïlande* | 2 mai | 2019 | 1<sup>er</sup> juin | 2019 |
 | Tunisie | 28 septembre | 2010 A | 28 octobre | 2010 |
 | Turkménistan | 28 mars | 2008 A | 27 avril | 2008 |
@@ -472,7 +478,8 @@ Champ d’application le 10 septembre 2020
 | Vietnam* | 23 septembre | 2016 A | 23 octobre | 2016 |
 | Yémen* | 13 octobre | 2014 A | 12 novembre | 2014 |
 | Zambie | 7 avril | 2017 A | 7 mai | 2017 |
-| * Réserves et déclarations.** Objections.(Les * du champ d’application ci-dessus ne comprennent pas les déclarations de tous les États parties (voir art. 7, par. 4) concernant le nom de leurs organes et centres de liaison compétents chargés de communiquer et de recevoir les informations visées dans l’art. 7. Les * du champ d’application ci-dessus ne comprennent pas non plus les déclarations de tous les États parties (voir art. 9, par. 3) concernant la compétence que chaque État partie a établie en vertu de sa législation nationale conformément à l’art. 9, par. 2.Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>La Convention ne s’applique pas aux Îles Féroé.<sup>b</sup>La Convention ne s’applique pas aux Tokélaou.<sup>c</sup>Pour le Royaume en Europe. |  |  |  |  |
+| Zimbabwe | 28 septembre | 2023 A | 28 octobre | 2023 |
+| * Réserves et déclarations.** Objections.<br>Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): https://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.Les * du champ d’application ci-dessus ne comprennent pas les déclarations de tous les États parties (voir art. 7, par. 4) concernant le nom de leurs organes et centres de liaison compétents chargés de communiquer et de recevoir les informations visées dans l’art. 7.Les * du champ d’application ci-dessus ne comprennent pas non plus les déclarations de tous les États parties (voir art. 9, par. 3) concernant la compétence que chaque État partie a établie en vertu de sa législation nationale conformément à l’art. 9, par. 2.<sup>a</sup> La Convention ne s’applique pas aux Îles Féroé.<sup>b</sup> La Convention ne s’applique pas aux Tokélaou.<sup>c</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 Déclarations de la Suisse
 
