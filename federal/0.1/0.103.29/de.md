@@ -4,8 +4,8 @@ sr: "0.103.29"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/234"
 title: "Übereinkommen vom 27. Februar 1995 zur Gründung des Internationalen Instituts für Demokratie und Wahlhilfe (International IDEA)"
 lang: "de"
-version: "2019-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/234/20191112/de/xml/fedlex-data-admin-ch-eli-cc-2006-234-20191112-de-xml-2.xml"
+version: "2024-02-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/234/20240229/de/xml/fedlex-data-admin-ch-eli-cc-2006-234-20240229-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Beitrittsurkunde hinterlegt am 27. März 2006
 
 Für die Schweiz in Kraft getreten am 26. April 2006
 
-(Stand am 12. November 2019)
+(Stand am 29. Februar 2024)
 
 Die Unterzeichnerparteien,
 
@@ -55,7 +55,9 @@ sind wie folgt übereingekommen:
 
 <sup>2.</sup> Das Institut hat seinen Sitz in Stockholm, sofern der Rat nicht beschliesst, es an einen anderen Ort zu verlegen. Das Institut kann Büros an anderen Orten einrichten, wenn dies zur Unterstützung seines Programms notwendig ist.
 
-<sup>3.</sup> International IDEA besitzt volle Rechtspersönlichkeit und hat die für die Wahrnehmung seiner Aufgaben und Erreichung seiner Ziele notwendigen Fähigkeiten; unter anderem hat es die Fähigkeit;
+<sup>3.</sup>
+
+International IDEA besitzt volle Rechtspersönlichkeit und hat die für die Wahrnehmung seiner Aufgaben und Erreichung seiner Ziele notwendigen Fähigkeiten; unter anderem hat es die Fähigkeit:
 
 - a) unbewegliches und bewegliches Vermögen zu erwerben und zu veräussern;
 - b) Verträge und sonstige Vereinbarungen zu schliessen;
@@ -242,27 +244,29 @@ Geschehen zu Stockholm am 27. Februar 1995 in englischer Sprache.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 12. November 2019
+Geltungsbereich am 29. Februar 2024
 
 | Vertragsstaaten |  |
 |---|---|
-| Australien | Luxemburg |
-| Barbados | Mauritius |
-| Belgien | Mexiko |
-| Benin | Mongolei |
-| Botsuana | Namibia |
-| Brasilien | Niederlande |
-| Chile | Norwegen |
-| Costa Rica | Panama |
-| Dänemark | Peru |
-| Deutschland | Philippinen |
-| Dominikanische Republik | Portugal |
+| Australien | Kap Verde |
+| Barbados | Luxemburg |
+| Belgien | Mauritius |
+| Benin | Mexiko |
+| Botsuana | Mongolei |
+| Brasilien | Namibia |
+| Chile | Niederlande |
+| Costa Rica | Norwegen |
+| Dänemark <sup>a</sup> | Panama |
+| Deutschland | Peru |
+| Dominikanische Republik | Philippinen |
+| Estland | Portugal |
 | Finnland | Schweden |
-| Ghana | Schweiz |
-| Indien | Spanien |
-| Indonesien | Südafrika |
+| Frankreich | Schweiz |
+| Ghana | Spanien |
+| Indien | Südafrika |
+| Indonesien | Tunesien |
 | Kanada | Uruguay |
-| Kap Verde |  |
+| <sup>a</sup> Dänemark ist seit 2014 nicht mehr Mitglied der IDEA. |  |
 
 [^1]: AS 2006 1361
 [^2]: Im Englischen International Institute for Democracy and Electoral Assistance
