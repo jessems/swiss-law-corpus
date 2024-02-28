@@ -4,28 +4,22 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Convenzione internazionale del 13 aprile 2005 per la repressione degli atti di terrorismo nucleare"
 lang: "it"
-version: "2020-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20200910/it/xml/fedlex-data-admin-ch-eli-cc-2009-90-20200910-it-xml-2.xml"
+version: "2024-02-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20240229/it/xml/fedlex-data-admin-ch-eli-cc-2009-90-20240229-it-xml-2.xml"
 format: "akn"
 ---
 
 0.353.23
 
-RU **2009** 493; FF **2008** 985
+<sup></sup> RU **2009** 493; FF **2008** 985
 
 Traduzione
 
 Convenzione internazionale <br>per la repressione degli atti di terrorismo nucleare
 
-Conclusa a New York il 13 aprile 2005[^1]
+Conclusa a New York il 13 aprile 2005[^1]<br>Approvata dall’Assemblea federale il 13 giugno 2008[^2]<br>Strumenti di ratificazione depositati dalla Svizzera il 15 ottobre 2008<br>Entrata in vigore per la Svizzera il 14 novembre 2008
 
-Approvata dall’Assemblea federale il 13 giugno 2008[^2]
-
-Strumenti di ratificazione depositati dalla Svizzera il 15 ottobre 2008
-
-Entrata in vigore per la Svizzera il 14 novembre 2008
-
-(Stato 10 settembre 2020)
+(Stato 29 febbraio 2024)
 
 Gli Stati Parte alla presente Convenzione,
 
@@ -349,11 +343,12 @@ L’originale della presente Convenzione, i cui testi in lingua araba, cinese, f
 
 (Seguono le firme)
 
-Campo d’applicazione il 10 settembre 2020
+Campo d’applicazione il 29 febbraio 2024
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 25 marzo | 2013 | 24 aprile | 2013 |
+| Albania | 21 agosto | 2023 | 20 settembre | 2023 |
 | Algeria<sup>*</sup> | 3 marzo | 2011 A | 2 aprile | 2011 |
 | Antigua e Barbuda | 1° dicembre | 2009 A | 31 dicembre | 2009 |
 | Arabia Saudita<sup>*</sup> | 7 dicembre | 2007 | 6 gennaio | 2008 |
@@ -368,6 +363,7 @@ Campo d’applicazione il 10 settembre 2020
 | Belgio<sup>*</sup> | 2 ottobre | 2009 | 1° novembre | 2009 |
 | Benin | 2 novembre | 2017 | 2 dicembre | 2017 |
 | Bosnia ed Erzegovina | 29 giugno | 2017 | 29 luglio | 2017 |
+| Botswana | 12 luglio | 2021 A | 11 agosto | 2021 |
 | Brasile | 25 settembre | 2009 | 25 ottobre | 2009 |
 | Burundi | 24 settembre | 2008 | 24 ottobre | 2008 |
 | Canada<sup>*</sup> | 21 novembre | 2013 | 21 dicembre | 2013 |
@@ -377,6 +373,7 @@ Campo d’applicazione il 10 settembre 2020
 | Macao | 8 novembre | 2010 | 8 dicembre | 2010 |
 | Cipro | 28 gennaio | 2008 | 27 febbraio | 2008 |
 | Comore | 12 marzo | 2007 A | 7 luglio | 2007 |
+| Congo (Brazzaville) | 14 novembre | 2023 A | 14 dicembre | 2023 |
 | Congo (Kinshasa) | 23 settembre | 2010 A | 23 ottobre | 2010 |
 | Corea del Sud | 29 maggio | 2014 | 28 giugno | 2014 |
 | Costa d’Avorio | 12 marzo | 2012 A | 11 aprile | 2012 |
@@ -434,7 +431,9 @@ Campo d’applicazione il 10 settembre 2020
 | Nigeria | 25 settembre | 2012 A | 25 ottobre | 2012 |
 | Norvegia | 20 febbraio | 2014 | 22 marzo | 2014 |
 | Nuova Zelanda <sup>b</sup> | 18 marzo | 2016 | 17 aprile | 2016 |
+| Oman<sup>*</sup> | 21 ottobre | 2022 A | 20 novembre | 2022 |
 | Paesi Bassi<sup>**</sup> <sup>c</sup> | 30 giugno | 2010 | 30 luglio | 2010 |
+| Palau | 19 gennaio | 2024 | 18 febbraio | 2024 |
 | Palestina | 29 dicembre | 2017 A | 28 gennaio | 2018 |
 | Panama | 21 giugno | 2007 | 21 luglio | 2007 |
 | Paraguay | 29 gennaio | 2009 | 28 febbraio | 2009 |
@@ -452,7 +451,7 @@ Campo d’applicazione il 10 settembre 2020
 | San Marino | 16 dicembre | 2014 A | 15 gennaio | 2015 |
 | Santa Lucia<sup>*</sup> | 12 novembre | 2012 A | 12 dicembre | 2012 |
 | Serbia | 26 settembre | 2006 | 7 luglio | 2007 |
-| Singapore* | 2 agosto | 2017 | 1° settembre | 2017 |
+| Singapore<sup>*</sup> | 2 agosto | 2017 | 1° settembre | 2017 |
 | Slovacchia | 23 marzo | 2006 | 7 luglio | 2007 |
 | Slovenia | 17 dicembre | 2009 | 16 gennaio | 2010 |
 | Spagna | 22 febbraio | 2007 | 7 luglio | 2007 |
@@ -461,7 +460,8 @@ Campo d’applicazione il 10 settembre 2020
 | Sudafrica | 9 maggio | 2007 | 7 luglio | 2007 |
 | Svezia | 18 agosto | 2014 | 17 settembre | 2014 |
 | Svizzera | 15 ottobre | 2008 | 14 novembre | 2008 |
-| Thailandia* | 2 maggio | 2019 | 1° giugno | 2019 |
+| Tagikistan<sup>*</sup> | 29 giugno | 2022 | 29 luglio | 2022 |
+| Thailandia<sup>*</sup> | 2 maggio | 2019 | 1° giugno | 2019 |
 | Tunisia | 28 settembre | 2010 A | 28 ottobre | 2010 |
 | Turchia<sup>*</sup> | 24 settembre | 2012 | 24 ottobre | 2012 |
 | Turkmenistan | 28 marzo | 2008 A | 27 aprile | 2008 |
@@ -472,10 +472,8 @@ Campo d’applicazione il 10 settembre 2020
 | Vietnam<sup>*</sup> | 23 settembre | 2016 A | 23 ottobre | 2016 |
 | Yemen<sup>*</sup> | 13 ottobre | 2014 A | 12 novembre | 2014 |
 | Zambia | 7 aprile | 2017 A | 7 maggio | 2017 |
-| * Riserve e dichiarazioni.* * Obiezioni,Gli * del campo di applicazione non comprendono le dichiarazioni di tutti gli Stati parte (v. art. 7 par. 4) concernenti il nome dei loro organi e i centri di collegamento competenti incaricati di comunicare e ricevere le informazioni di cui all’articolo 7.Gli * del campo di applicazione non comprendono nemmeno le dichiarazioni di tutti gli Stati parte (v. art. 9 par. 3) concernenti la competenza che ogni Stato parte ha stabilito sulla base della sua legislazione nazionale, conformemente all’articolo 9 paragrafo 2.Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> La Conv. non si applica alle Isole Färöer. |  |  |  |  |
-| <sup>b</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
-| <sup>c</sup> Per il Regno in Europa. |  |  |  |  |
+| Zimbabwe | 28 settembre | 2023 A | 28 ottobre | 2023 |
+| * Riserve e dichiarazioni.** Obiezioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.Gli * non si riferiscono alle dichiarazioni (v. art. 7 par. 4) con cui gli Stati parte designano le autorità e gli organismi di collegamento incaricati di comunicare e ricevere le informazioni di cui all’articolo 7.Gli * non si riferiscono alle dichiarazioni (v. art. 9 par. 3) con cui gli Stati parte stabiliscono la loro competenza in virtù della loro legislazione nazionale conformemente all’articolo 9 paragrafo 2.<sup>a</sup> La Conv. non si applica alle Isole Färöer.<sup>b</sup> La Conv. non si applica a Tokelau.<sup>c</sup> Per il Regno in Europa.[tab] |  |  |  |  |
 
 Dichiarazioni della Svizzera
 
