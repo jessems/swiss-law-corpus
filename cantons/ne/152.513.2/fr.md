@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.2"
 title: "Arrêté concernant les obligations horaires liées à la fonction de chef de laboratoire, de chef de bureau de construction ou de bureau de calcul à la division supérieure de l'Ecole d'ingénieurs du canton de Neuchâtel ETS"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208632/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238498/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10247"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ ou de bureau de calcul à la division supérieure de l'Ecole
 d'ingénieurs du canton de Neuchâtel ETS
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le statut général du personnel relevant du budget de l'Etat,
@@ -120,7 +120,7 @@ Teneur selon A du 14 novembre 1984 (RLN X 401)
 152.513.2
 technique supérieure titulaires d'un diplôme d'ingénieur-technicien ETS, du 6
 février 1976.
-Art. 94) Le Département de la formation, de la digitalisation et des sports est
+Art. 94) Le Département de la formation, des finances et de la digitalisation est
 chargé de l'application du présent arrêté, qui sera publié dans la Feuille officielle
 et inséré au Recueil de la législation neuchâteloise.
 
@@ -129,7 +129,7 @@ et inséré au Recueil de la législation neuchâteloise.
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 3
