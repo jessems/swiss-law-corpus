@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.023"
 title: "Règlement concernant la détermination de l'estimation cadastrale des immeubles (bâtiment et terrains affectés à l'économie rurale)"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/225915/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238611/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10712"
 format: "pdf"
 ---
@@ -20,12 +20,12 @@ de l'estimation cadastrale des immeubles
 (bâtiment et terrains affectés à l'économie rurale) (REIAgr)
 
 Etat au
-1er août 2013
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
-sur la proposition du conseiller d'Etat, chef du Département des finances et
-des affaires sociales,
+sur la proposition du conseiller d'Etat, chef du Département des finances et des
+affaires sociales,
 arrête:
 
 TITRE PREMIER
@@ -124,8 +124,8 @@ moyens
 élevés
 %
 
-Serres, locaux de préparation de lavage
-et d'emballages ..................................
+Serres, locaux de préparation de
+lavage et d'emballages ......................
 
 6
 
@@ -173,8 +173,8 @@ Habitations .........................................
 
 2
 
-Les taux de capitalisation de la valeur locative pour les bâtiments ou les
-parties de bâtiments louées sont identiques.
+Les taux de capitalisation de la valeur locative pour les bâtiments ou les parties
+de bâtiments louées sont identiques.
 
 CHAPITRE 3
 Bâtiments pour la garde du bétail bovin laitier
@@ -194,141 +194,175 @@ Critères
 A. Déchargement:
 
 – Pont-roulant ou souffleur
-distribution automatique ...........................
+distribution automatique
+................................................................
 – Souffleur à répartition
-manuelle ou monte-charge ......................
-– Pont de grange, manuel ..........................
-
-9
-6
-3
+manuelle ou monte-charge
+................................................................
+– Pont de grange, manuel
+................................................................
 
 B. Séchoir en grange:
 
-– Existant ...................................................
-– Inexistant .................................................
-
-6
-1
-
 C. Silo:
-
-–
-–
-–
-–
-
-9
-6
-6
-1
-
-D. Affouragement:
-
-– Fourragère centrale avec accès
-mécanique ...............................................
-– Fourragère centrale sans accès
-mécanique ...............................................
-– Pas de fourragère ....................................
-
-E. Type d'étable:
 
 2
 
 Points
 
-4 à 6m3/PGB ............................................
-2 à 4m3/PGB ............................................
-Aucun, zone d'interdiction ........................
-Aucun, zone d'ensilage ............................
+9
 
-– Moderne, stalle courte,
-
-10
-7
+6
 3
 
+– Existant
+................................................................
+– Inexistant
+................................................................
+
+6
+
+– 4 à 6m3/PGB
+................................................................
+– 2 à 4m3/PGB
+................................................................
+– Aucun, zone d'interdiction
+................................................................
+
+9
+
+1
+
+6
+6
+
 631.023
+– Aucun, zone d'ensilage
+................................................................
+D. Affouragement:
+
+E. Type d'étable:
+
+F. Déjections:
+
+G. Traite:
+
+H. Fosse à purin:
+
+I. Autre critères:
 
 Calcul de la valeur
 locative totale
 
-attaches collier, stabulation à logettes .....
+– Fourragère centrale avec accès
+mécanique
+................................................................
+– Fourragère centrale sans accès
+mécanique
+................................................................
+– Pas de fourragère
+................................................................
+– Moderne, stalle courte,
+attaches collier, stabulation à logettes
+................................................................
 – Pratique, stalle moyenne,
 attaches pivotantes, stabulation sur litière
+................................................................
 – Ancien, stalle longue,
-astrale ou râtelier .....................................
+astrale ou râtelier
+................................................................
+
+1
+
+10
+
+7
+3
 
 16
 
-F. Déjections:
-
-– Grilles ou racleur .....................................
-– Evacuateur mécanique ............................
-– Evacuateur manuel ..................................
+13
 
 6
-4
-2
 
-G. Traite:
+– Grilles ou racleur
+................................................................
+– Evacuateur mécanique
+................................................................
+– Evacuateur manuel
+................................................................
 
-– Traite directe, salle de traite .....................
+6
+
+– Traite directe, salle de traite
+................................................................
 – Traite mécanique, en pots,
-chambre à lait ..........................................
-– Traite mécanique en pots ........................
+chambre à lait
+................................................................
+– Traite mécanique en pots
+................................................................
 
 6
 
-H. Fosse à purin:
-
-– Plus de 6 m3/PGB ....................................
-– 3 à 6 m3/PGB ...........................................
-– moins de 3 m3/PGB .................................
+– Plus de 6 m3/PGB
+................................................................
+– 3 à 6 m3/PGB
+................................................................
+– moins de 3 m3/PGB
+................................................................
 
 9
-6
-2
 
-I. Autre critères:
-
-– Ecurie et rural très moderne ....................
-– Ecurie et rural moderne ...........................
-– Ecurie et rural moyen ...............................
+– Ecurie et rural très moderne
+................................................................
+– Ecurie et rural moderne
+................................................................
+– Ecurie et rural moyen
+................................................................
 
 11
-7
-5
-
-13
-6
 
 4
 2
+
+4
+2
+
+6
+2
+
+7
+5
 
 Art. 8 1La valeur locative unitaire est déterminée en fonction du tableau ciaprès:
 Conditions de trafic
 
-Places gros bétail (PGB)
-
 Très bonnes ...........................
-Bonnes ...................................
-Ferme isolée, à plus de
-5 km d'un village ....................
+
+Places gros bétail (PGB)
 
 0 à 20
 Fr.
 2,70
-2,20
 
 20 à 30
 Fr.
 3,20
-2,70
 
 plus de 30
 Fr.
 3,70
+3
+
+631.023
+Bonnes ..................................
+Ferme isolée, à plus de
+5 km d'un village ....................
+
+2,20
+
+2,70
+
 3,20
 
 1,90
@@ -351,8 +385,8 @@ Bâtiments agricoles utilisés temporairement (loges de pâturages,
 exploitations d'estivage)
 Principe
 
-Art. 9 La valeur locative totale est déterminée en multipliant le nombre de
-jours d'utilisation par la valeur locative journalière définie par le tableau ciaprès:
+Art. 9 La valeur locative totale est déterminée en multipliant le nombre de jours
+d'utilisation par la valeur locative journalière définie par le tableau ci-après:
 Conditions
 de trafic
 
@@ -374,8 +408,7 @@ Fr.
 
 Etable moyenne
 PGB
-0 à 20
-plus de 20
+0 à 20 plus de 20
 Fr.
 Fr.
 –,26
@@ -397,16 +430,13 @@ Fr.
 –,26
 –,34
 
-3
-
-631.023
 CHAPITRE 5
 Autres bâtiments
 Principe
 
 Art. 10 La valeur locative totale est déterminée en multipliant la surface
-intérieure totale par la valeur locative au m2 définie selon les conditions de
-trafic et par type d'immeuble.
+intérieure totale par la valeur locative au m2 définie selon les conditions de trafic
+et par type d'immeuble.
 
 Conditions de
 trafic
@@ -438,6 +468,11 @@ l'engraissement est le suivant:
 Conditions
 de trafic
 
+Très bonnes
+Bonnes
+Mauvaises
+4
+
 Etables à stabulation
 Litières profondes
 Fr./m2
@@ -462,9 +497,7 @@ Fr./m2
 35.–
 30.–
 
-Très bonnes
-Bonnes
-Mauvaises
+631.023
 2
 
 Le barème pour la valeur locative au m2 des étables à veaux est le suivant:
@@ -513,8 +546,6 @@ Très bonnes
 Bonnes
 Mauvaises
 
-4
-
 Type de porcheries
 Simple
 (boîtons)
@@ -548,12 +579,16 @@ Fr./m2
 60.–
 50.–
 
-631.023
 4
 
 Le barème pour les poulaillers (halles modernes) est le suivant:
 
 Conditions de trafic
+
+Très bonnes
+Bonnes
+Mauvaises
+
 Halle
 d'engraissement
 Fr./m2
@@ -579,15 +614,16 @@ Fr./m2
 24.–
 20.–
 
-Très bonnes
-Bonnes
-Mauvaises
 5
 
 Le barème pour les hangars et remises est le suivant:
 
 Conditions
 de trafic
+
+Très bonnes
+Bonnes
+Mauvaises
 
 Type de hangars et remises
 simple, ouvert
@@ -615,15 +651,15 @@ Fr./m2
 7.–
 5.–
 
-Très bonnes
-Bonnes
-Mauvaises
 6
 
 Le barème pour les garages est le suivant:
 
 Conditions
 de trafic
+
+Très bonnes
+Bonnes
 
 Types de garages
 Voiture
@@ -639,19 +675,24 @@ Fr./m2
 
 20.–
 15.–
-12.–
 
 16.–
 14.–
-12.–
 
 20.–
 15.–
+
+5
+
+631.023
+Mauvaises
+
 12.–
 
-Très bonnes
-Bonnes
-Mauvaises
+12.–
+
+12.–
+
 7
 
 Le barème pour les locaux de conditionnement et de vinification (pressoir,
@@ -666,8 +707,9 @@ d'utilisation
 du volume
 Fr./m2
 
-Peu pratique
-ou mauvais
+Peu
+pratique ou
+mauvais
 degré
 d'utilisation
 du volume
@@ -703,10 +745,6 @@ thermovinification
 
 14.–
 
-Installation de
-chauffage fixe
-Non chauffable
-
 23.–
 
 32.–
@@ -714,6 +752,10 @@ Non chauffable
 41.–
 
 50.–
+
+Installation de
+chauffage fixe
+Non chauffable
 
 10.–
 8.–
@@ -730,9 +772,6 @@ Non chauffable
 43.–
 40.–
 
-5
-
-631.023
 8
 
 Le barème pour les cuves en maçonnerie avec revêtement synthétique est le
@@ -824,6 +863,8 @@ peu pratique
 Fr./m2
 11.–
 
+6
+
 Pratique
 Fr./m2
 20.–
@@ -832,6 +873,7 @@ très pratique
 Fr./m2
 28.–
 
+631.023
 CHAPITRE 6
 Valeur locative totale de l'habitation servant au logement de
 l'exploitant, de sa famille et de son personnel
@@ -844,7 +886,8 @@ Aménagement
 
 Art. 14 Les logements se répartissent dans les catégories suivantes:
 
-6
+Valeur locative
+annuelle par pièce
 
 1. Très simple
 
@@ -860,21 +903,17 @@ simple.
 
 3. Bon
 
-Bonne isolation, chauffage central, cuisine combinée,
-bain ou douche.
+Bonne isolation, chauffage central, cuisine
+combinée, bain ou douche.
 
-631.023
 4. Confortable
-
-Valeur locative
-annuelle par pièce
 
 Bonne isolation, chauffage central général, eau
 chaude générale, cuisine agencée, bain ou douche,
 pièces spacieuses.
 
-Art. 15 1La valeur locative annuelle des pièces est déterminée selon le
-barème suivant:
+Art. 15 1La valeur locative annuelle des pièces est déterminée selon le barème
+suivant:
 Aménagements
 
 Chambre
@@ -937,21 +976,19 @@ A. Emplacement de l'habitation:
 + 30%
 
 B. Importance de la commune de situation:
-–
-–
-–
-–
-–
-
-Commune jusqu'à 1200 habitants ............................................
-Commune de 1201 à 2400 habitants ........................................
-Commune de 2401 à 3600 habitants ........................................
-Commune de 3601 à 4800 habitants ........................................
-Commune de plus de 4800 habitants .......................................
+– Commune jusqu'à 1200 habitants ............................................
+– Commune de 1201 à 2400 habitants ........................................
+– Commune de 2401 à 3600 habitants ........................................
 
 – 5%
 0%
 + 5%
+7
+
+631.023
+– Commune de 3601 à 4800 habitants ........................................
+– Commune de plus de 4800 habitants .......................................
+
 + 10%
 + 15%
 
@@ -962,16 +999,13 @@ C. Eloignement de l'habitation par rapport au centre de la localité:
 
 Art. 17 La valeur locative des logements ou parties d'habitation loués à des
 tiers correspond au rendement brut défini à l'article 9 du règlement concernant
-la détermination de l'estimation cadastrale des immeubles (bâtiments et
-terrains non agricoles).
+la détermination de l'estimation cadastrale des immeubles (bâtiments et terrains
+non agricoles).
 Art. 18 L'estimation cadastrale de bâtiments ou parties de bâtiments affectés
 à un but étranger à l'économie rurale est fixée conformément au règlement
 concernant la détermination de l'estimation cadastrale des immeubles
 (bâtiments et terrains non agricoles).
 
-7
-
-631.023
 TITRE II
 Terrains
 Principe
@@ -991,11 +1025,34 @@ maraîchère et horticole, l'estimation cadastrale se détermine sur la base du
 barème suivant:
 Type de sols
 
-– Sols sans équipement particulier (plein champ) ........................
-– Sols moyennement aménagés .................................................
-– Sols bien aménagés .................................................................
+– Sols
+sans
+équipement
+particulier
+(plein
+champ)
+...............................................................................................
+– Sols
+moyennement
+aménagés
+...............................................................................................
+– Sols
+bien
+aménagés
+...............................................................................................
 Terrains situés en
 zone viticole
+
+– Vignes très bien situées, inférieures à 550 m d'altitude,
+exposition sud-est à sud-ouest
+...............................................................................................
+– Autres vignes, inférieures à 550 m d'altitude,
+exposition est, ouest et nord
+...............................................................................................
+– Autres vignes, supérieures à 550 m d'altitude
+...............................................................................................
+
+8
 
 0,70
 1,10
@@ -1013,22 +1070,15 @@ Fr.
 Valeur au m2
 Fr.
 
-– Vignes très bien situées, inférieures à 550 m d'altitude,
-exposition sud-est à sud-ouest .................................................
-
 4.–
 
-– Autres vignes, inférieures à 550 m d'altitude,
-exposition est, ouest et nord .....................................................
-
 3,50
-
-– Autres vignes, supérieures à 550 m d'altitude ..........................
-
 2,50
 
 Art. 22 1L'estimation cadastrale est fixée conformément à la carte figurant en
 annexe du présent règlement.
+
+631.023
 2
 
 Les valeurs au mètre carré peuvent être réduites ou au contraire augmentées
@@ -1058,18 +1108,15 @@ Estimation, champ
 d'application
 
 Art. 25
-2
 
 1
 
 Chaque article du cadastre fait l'objet d'une estimation cadastrale.
 
+2
+
 Lorsque plusieurs bâtiments figurent sur un article du cadastre, chacun d'eux
 peut faire toutefois l'objet d'une estimation cadastrale distincte.
-
-8
-
-631.023
 Transformation
 complète ou
 partielle
@@ -1100,17 +1147,19 @@ Le présent règlement entrera en vigueur le 1er janvier 2001.
 
 2
 
-Le Département des finances et de la santé est chargé de veiller à l'exécution
-du présent règlement qui sera publié dans la Feuille officielle et inséré au
-Recueil de la législation neuchâteloise.
+Le Département de la formation, des finances et de la digitalisation est chargé
+de veiller à l'exécution du présent règlement qui sera publié dans la Feuille
+officielle et inséré au Recueil de la législation neuchâteloise.
 
 2)
 3)
 
 FO 1994 N° 47
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 9
 
@@ -1153,28 +1202,17 @@ Jura.
 
 0,50
 
-L'endroit de Lignières et d'Enges. Le milieu du
-Val-de-Ruz. Rochefort et la Béroche. Fonds du
-Val-de-Travers.
+L'endroit de Lignières et d'Enges. Le milieu
+du Val-de-Ruz. Rochefort et la Béroche.
+Fonds du Val-de-Travers.
 
 0,50
 
 0,45
 
-L'envers de Lignières et d'Enges (Lordel). Les
-bords du Val-de-Ruz (Côtière, Pâquier, Les
-Hauts-Geneveys). Brot-Dessous, Noiraigue et
-les bords du Val-de- Travers. Le Valanvron,
-Les Bulles et Les Dazenets (Les Planchettes).
-
 0,40
 
 0,35
-
-Vallée de la Brévine, de La Sagne et des
-Ponts, Le Cerneux-Péquignot, Les Bayards,
-Les Verrières, La Côte-aux-Fées et tout ce qui
-n'est pas compris dans les régions I à IV.
 
 0,30
 
@@ -1183,6 +1221,17 @@ n'est pas compris dans les régions I à IV.
 0,25
 
 0,20
+
+L'envers de Lignières et d'Enges (Lordel). Les
+bords du Val-de-Ruz (Côtière, Pâquier, Les
+Hauts-Geneveys). Brot-Dessous, Noiraigue et
+les bords du Val-de- Travers. Le Valanvron,
+Les Bulles et Les Dazenets (Les
+Planchettes).
+Vallée de la Brévine, de La Sagne et des
+Ponts, Le Cerneux-Péquignot, Les Bayards,
+Les Verrières, La Côte-aux-Fées et tout ce
+qui n'est pas compris dans les régions I à IV.
 
 Pâturages de
 montagne
