@@ -3,103 +3,74 @@ jurisdiction: "NE"
 number: "416.633.3"
 title: "Loi sur la Haute école pédagogique (HEP-BEJUNE)"
 lang: "fr"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/226107/fr"
+version: "2024-03-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/416.633.3.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11361"
-format: "pdf"
+format: "portal-html"
 ---
 
-416.633.3
-21
-juin
-2000
+21 juin 2000
 
-Loi
-sur la Haute école pédagogique (HEP-BEJUNE)
+Loi sur la Haute école pédagogique (HEP-BEJUNE)
 
-Etat au
-1er septembre 2021
+[^1]
+
+Etat au 1<sup>er</sup> mars 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu le concordat intercantonal créant une Haute école pédagogique commune
-aux cantons de Berne, du Jura et de Neuchâtel;
-vu l'arrêté approuvant le concordat créant une Haute école pédagogique
-commune aux cantons de Berne, du Jura et de Neuchâtel, du 3 mai 2000;
-vu le décret portant adhésion du canton de Neuchâtel au concordat intercantonal
-créant une Haute école pédagogique commune aux cantons de Berne, du Jura
-et de Neuchâtel1);
+
+vu le concordat intercantonal créant une Haute école pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel;
+
+vu l'arrêté approuvant le concordat créant une Haute école pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel, du 3 mai 2000;
+
+vu le décret portant adhésion du canton de Neuchâtel au concordat intercantonal créant une Haute école pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel[^2];
+
 sur la proposition du Conseil d'Etat, du 3 mai 2000,
+
 décrète:
 
-Missions de la
-HEP
+###### Article premier Missions de la HEP
 
-Article premier 1Conformément au concordat intercantonal créant une Haute
-école pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel
-(HEP-BEJUNE), les missions de la HEP sont:
-a) la formation initiale du personnel enseignant des écoles enfantines,
-primaires, secondaires des niveaux 1 et 2;
-b) la formation continue dudit personnel enseignant.
-2
+<sup>1</sup> Conformément au concordat intercantonal créant une Haute école pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel (HEP-BEJUNE), les missions de la HEP sont:
 
-La Haute école pédagogique conduit des travaux de recherche. Elle met en
-outre à disposition du personnel enseignant des ressources documentaires et
-multimédias.
-Site neuchâtelois
+- a) la formation initiale du personnel enseignant des écoles enfantines, primaires, secondaires des niveaux 1 et 2;
+- b) la formation continue dudit personnel enseignant.
 
-Art. 2 Le site neuchâtelois de la Haute école pédagogique a son siège à La
-Chaux-de-Fonds.
+<sup>2</sup> La Haute école pédagogique conduit des travaux de recherche. Elle met en outre à disposition du personnel enseignant des ressources documentaires et multimédias.
 
-Collaboration des
-écoles
-neuchâteloises
+###### Art. 2 Site neuchâtelois
 
-Art. 32) 1Les écoles publiques neuchâteloises doivent fournir à la Haute école
-pédagogique un nombre suffisant de formateurs en établissement.
-2
+Le site neuchâtelois de la Haute école pédagogique a son siège à La Chaux-de-Fonds.
 
-Le Département de la formation, de la digitalisation et des sports veille à
-l'application de cette disposition.
-Dispositions
-transitoires
+###### Art. 3[^3] Collaboration des écoles neuchâteloises
 
-Art. 4 Les étudiantes et étudiants qui ont commencé leurs études dans le
-canton avant l'entrée en vigueur du concordat peuvent les achever selon les
-dispositions de l'ancien droit.
+<sup>1</sup> Les écoles publiques neuchâteloises doivent fournir à la Haute école pédagogique un nombre suffisant de formateurs en établissement.
 
-Abrogation
+<sup>2</sup> Le Département de la formation, des finances et de la digitalisation veille à l'application de cette disposition.
 
-FO 2000 No 49
-1) RSN 416.633.2
-2) La désignation du département a été adaptée en application de l'article 40a de la L portant
-modification de la L sur l'organisation du Conseil d'État et de l'administration cantonale, du 29
-juin 2021 (FO 2021 N° 27), avec effet au 1er septembre 2021.
+###### Art. 4 Dispositions transitoires
 
-1
+Les étudiantes et étudiants qui ont commencé leurs études dans le canton avant l'entrée en vigueur du concordat peuvent les achever selon les dispositions de l'ancien droit.
 
-416.633.3
-Art. 5 La présente loi abroge la loi sur la formation du personnel enseignant,
-du 18 décembre 19853), à l'exception de l'article 25, alinéas 1 et 2.
-Référendum
+###### Art. 5 Abrogation
 
-Art. 6 La présente loi est soumise au référendum facultatif.
+La présente loi abroge la loi sur la formation du personnel enseignant, du 18 décembre 1985[^4], à l'exception de l'article 25, alinéas 1 et 2.
 
-Promulgation et
-entrée en vigueur
+###### Art. 6 Référendum
 
-Art. 7 1Le Conseil d'Etat pourvoit s'il y a lieu à la promulgation et à l'exécution
-de la présente loi.
-2
+La présente loi est soumise au référendum facultatif.
 
-Il fixe la date de son entrée en vigueur.
+###### Art. 7 Promulgation et entrée en vigueur
+
+<sup>1</sup> Le Conseil d'Etat pourvoit s'il y a lieu à la promulgation et à l'exécution de la présente loi.
+
+<sup>2</sup> Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat, le 31 août 2000.
-L'entrée en vigueur est fixée au jour de la publication dans le Recueil officiel des
-lois fédérales du concordat intercantonal créant une Haute école pédagogique
-commune aux cantons de Berne, du Jura et de Neuchâtel (HEP-BEJUNE).
 
-3)
+L'entrée en vigueur est fixée au jour de la publication dans le Recueil officiel des lois fédérales du concordat intercantonal créant une Haute école pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel (HEP-BEJUNE).
 
-2
-
-RLN XI 330
+[^1]: FO 2000 No 49
+[^2]: RSN 416.633.2
+[^3]: La désignation du département a été adaptée en application de l'article 40a de la L portant modification de la L sur l'organisation du Conseil d'état et de l'administration cantonale (LCE), du 22 mars 1983.
+[^4]: RLN XI 330
