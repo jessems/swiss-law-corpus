@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "417.110.0"
 title: "Règlement concernant le Prix du mérite sportif neuchâtelois"
 lang: "fr"
-version: "2021-09-22"
-source: "https://www.lexfind.ch/tolv/210246/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/247446/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11985"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 concernant le Prix du mérite sportif neuchâtelois
 
 Etat au
-22 septembre 2021
+1er mars 2024
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'éducation physique et les sports, du 27 février 19731);
@@ -43,17 +43,14 @@ du mérite sportif
 
 Art. 2
 
-1
-
-Pour bénéficier du Prix du mérite sportif,
+1Pour bénéficier du Prix du mérite sportif,
 
 – les personnes doivent être domiciliées dans le canton de Neuchâtel lors de
 l'année en cours ou être liées sportivement au canton de Neuchâtel si elles
 sont domiciliées hors canton et pratiquer un sport reconnu par Swiss Olympic;
 – les sociétés sportives doivent avoir leur siège dans le canton de Neuchâtel.
-2
+2Le Prix du mérite sportif est décerné, sauf exception, pour des performances et
 
-Le Prix du mérite sportif est décerné, sauf exception, pour des performances et
 des prestations qui se sont inscrites entre le 11 octobre de l'année précédente
 et le 10 octobre de l'année d'attribution.
 Catégories
@@ -94,7 +91,7 @@ résultats, une action ou par l'originalité d'un projet sportif.
 Organes
 compétents
 
-Art. 43) Le Département de la formation, de la digitalisation et des sports4)
+Art. 43) Le Département de la formation, des finances et de la digitalisation4)
 (ci- après: le département), sur proposition de la commission du Prix du mérite
 sportif et en collaboration avec Arcinfo, RTN, Canal Alpha et l'Association
 neuchâteloise de la presse sportive, décerne en principe chaque année un ou
@@ -109,9 +106,7 @@ d’Etat, est composée de la manière suivante:
 – de représentant-e-s de Arcinfo, de RTN, de Canal Alpha et de l'Association
 neuchâteloise de la presse sportive;
 – de personnes particulièrement compétentes dans le domaine du sport.
-2
-
-Elle est présidée par la cheffe ou le chef du département.
+2Elle est présidée par la cheffe ou le chef du département.
 
 Choix des
 candidat-e-s
@@ -132,47 +127,38 @@ Teneur selon A du 22 septembre 2021 (FO 2021 N° 38) avec effet immédiat
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 Teneur selon A du 22 septembre 2021 (FO 2021 N° 38) avec effet immédiat
 Teneur selon A du 1er novembre 2017 (FO 2017 N° 44) avec effet immédiat et A du 22
 septembre 2021 (FO 2021 N° 38) avec effet immédiat
 
 417.110.0
-2
+2Les sportifs des catégories "Sportif de l'année", "Espoir de l'année" et "Equipe
 
-Les sportifs des catégories "Sportif de l'année", "Espoir de l'année" et "Equipe
 de l'année" font l'objet d'un vote pondéré dont deux tiers des suffrages sont
 attribués par le public et un tiers par le choix de la commission.
-3
+3Le ou la lauréat-e du Prix «Dirigeant, entraîneur ou arbitre» est désigné-e par
 
-Le ou la lauréat-e du Prix «Dirigeant, entraîneur ou arbitre» est désigné-e par
 la commission.
-4
+4Le ou la lauréat-e du Prix «Presse sportive neuchâteloise» est désigné-e par
 
-Le ou la lauréat-e du Prix «Presse sportive neuchâteloise» est désigné-e par
 l’Association neuchâteloise de la presse sportive.
-5
+5Le ou la lauréat-e du Prix «Spécial» est désigné-e par les Panathlon-clubs des
 
-Le ou la lauréat-e du Prix «Spécial» est désigné-e par les Panathlon-clubs des
 Montagnes neuchâteloises et du Littoral.
 Prix
 
 Art. 7
 
-1
-
-Le Prix du mérite sportif comprend:
+1Le Prix du mérite sportif comprend:
 
 – un diplôme;
 – un prix pour chacune des catégories mentionnées à l'article 3.
-2
+2Le prix de chaque catégorie est fixé par le service.
+3Le
 
-Le prix de chaque catégorie est fixé par le service.
-
-3
-
-Le service se réserve le droit de récompenser les 2e et 3e des catégories
+service se réserve le droit de récompenser les 2e et 3e des catégories
 "Sportif de l'année" et "Espoir de l'année".
 Remise du Prix du
 mérite sportif
@@ -195,15 +181,12 @@ juin 20107), est abrogé.
 
 Entrée en vigueur
 
-Art. 11
+Art. 12
 
-1
+1Le présent règlement entre en vigueur immédiatement.
 
-Le présent règlement entre en vigueur immédiatement.
+2Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
 7)
