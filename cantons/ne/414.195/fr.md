@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.195"
 title: "Arrêté concernant la formation professionnelle initiale de forestier-bûcheron/forestière-bûcheronne avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/222563/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238577/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11627"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ forestier-bûcheron/forestière-bûcheronne avec certificat
 fédéral de capacité (CFC)
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
@@ -29,16 +29,16 @@ vu l'ordonnance sur la formation professionnelle initiale de forestièrebûchero
 1er décembre 20063);
 vu la loi cantonale sur la formation professionnelle, du 22 février 20054);
 vu la loi cantonale sur les forêts, du 6 février 19965);
-sur la proposition de la conseillère d'Etat, cheffe du Département de
-l'éducation, de la culture et des sports,
+sur la proposition de la conseillère d'Etat, cheffe du Département de l'éducation,
+de la culture et des sports,
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
 territoire,
 arrête:
 Autorité
 
-Article premier6) Le Département de la formation, de la digitalisation et des
-sports (ci-après: le département) est l'autorité chargée de la formation de la
-profession de forestier-bûcheron/forestière-bûcheronne avec CFC.
+Article premier6) Le Département de la formation, des finances et de la
+digitalisation (ci-après: le département) est l'autorité chargée de la formation de
+la profession de forestier-bûcheron/forestière-bûcheronne avec CFC.
 
 Partage de
 compétences
@@ -53,18 +53,18 @@ d'entreprises
 
 Art. 38) Le service de la faune, des forêts et de la nature assume les visites
 d'entreprises destinées à s'assurer que les conditions pour former des
+apprenants sont réalisées. Il décide, d'entente avec le service des formations
 FO 2007 No 61
 1) RS 411.10
 2) RS 921.0
 3) RS 412.101.220.36
 4) RSN 414.10
 5) RSN 921.1
-6) Teneur selon A du 18 février 2008 (FO 2008 N° 14). Dans tout le texte la désignation du
+6) Teneur selon A du 18 février 2008 (FO 2008 N° 14). Dans tout le texte, la désignation du
 département a été adaptée en application de l'article 12 de l'A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N°
-31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31)
+et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
+de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er mars 2024
 7) Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 27 septembre 2010 (FO 2010
 N° 39) avec effet rétroactif au 1er janvier 2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec
 effet rétroactif au 1er août 2011
@@ -75,7 +75,6 @@ effet rétroactif au 1er août 2011
 1
 
 414.195
-apprenants sont réalisées. Il décide, d'entente avec le service des formations
 postobligatoires et de l'orientation, de la capacité d'une entreprise à former des
 apprenants.
 Contrat de
@@ -95,8 +94,7 @@ aux apprenants.
 Cours
 interentreprises
 
-Art. 6 Les apprenants sont tenus de suivre les cours interentreprises
-suivants:
+Art. 6 Les apprenants sont tenus de suivre les cours interentreprises suivants:
 1re année
 
 Récolte des bois I
@@ -126,24 +124,27 @@ collège d'experts.
 
 Examen médical
 
-Art. 8 Les frais de l'examen médical obligatoire sont supportés par
-l'apprenant-e, ses représentants légaux ou son employeur.
+Art. 8 Les frais de l'examen médical obligatoire sont supportés par l'apprenante, ses représentants légaux ou son employeur.
 
 Frais des cours
 interentreprises
 
 Art. 9 Le financement du solde des frais des cours interentreprises est
 supporté, après déduction des subventions de la Confédération et du fonds
-cantonal pour la formation et le perfectionnement professionnels, en totalité
-par l'Etat de Neuchâtel.
+cantonal pour la formation et le perfectionnement professionnels, en totalité par
+l'Etat de Neuchâtel.
 
 Recours
 
-Art. 1012) Les décisions rendues en application du présent arrêté peuvent
-faire l'objet d'un recours au département, puis auprès du Tribunal cantonal,
-conformément à la loi sur la procédure et la juridiction administratives, du 27
-juin 197913).
+Art. 1012) Les décisions rendues en application du présent arrêté peuvent faire
+l'objet d'un recours au département, puis auprès du Tribunal cantonal,
+conformément à la loi sur la procédure et la juridiction administratives, du 27 juin
+197913).
 
+Abrogation
+
+Art. 11 L'arrêté concernant l'apprentissage et l'examen de fin d'apprentissage
+de forestier-bûcheron, du 19 février 199714), ainsi que l'arrêté portant
 9)
 
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 27 septembre 2010 (FO 2010
@@ -153,23 +154,19 @@ effet rétroactif au 1er août 2011
 11) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
-12) Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
-N°51) avec effet au 1er janvier 2011
+12) Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010 N°51)
+avec effet au 1er janvier 2011
 13) RSN 152.130
+14) FO 1997 N° 16
 
 2
 
 414.195
-Abrogation
-
-Art. 11 L'arrêté concernant l'apprentissage et l'examen de fin d'apprentissage
-de forestier-bûcheron, du 19 février 199714), ainsi que l'arrêté portant
 modification de l'arrêté concernant l'apprentissage et l'examen de fin
 d'apprentissage de forestier-bûcheron, du 19 février 200715), sont abrogés.
-
 Entrée en vigueur
 
-Art. 12 1Le Département de la formation, de la digitalisation et des sports et le
+Art. 12 1Le Département de formation, des finances et de la digitalisation et le
 Département du développement territorial et de l'environnement sont chargés
 de l'exécution du présent arrêté qui entre en vigueur immédiatement.
 2
@@ -177,10 +174,8 @@ de l'exécution du présent arrêté qui entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-14)
 15)
 
-FO 1997 N° 16
 FO 2007 N° 15
 
 3
