@@ -3,166 +3,115 @@ jurisdiction: "SH"
 number: "410.305"
 title: "Verordnung über den schulischen Sozialdienst des Kantons Schaffhausen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/74804/de"
+version: "2024-03-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/410.305/versions/1542/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14846"
-format: "pdf"
+format: "lexwork"
 ---
 
 410.305
 
-Verordnung
-über den schulischen Sozialdienst des
-Kantons Schaffhausen
-vom 30. Juni 2015
+Verordnung über den schulischen Sozialdienst des Kantons Schaffhausen
+
+Vom 30.06.2015 (Stand 01.03.2024)
 
 Der Regierungsrat des Kantons Schaffhausen,
+
 gestützt auf Art. 12 Abs. 3 des Schulgesetzes vom 27. April 1981,
-verordnet:
 
-I.
+beschliesst:
 
-Allgemeine Bestimmungen
+# 1 Allgemeine Bestimmungen
 
-§1
-1
-Der kantonale schulische Sozialdienst gehört der Dienststelle Organisation
-Sport, Familie und Jugend des Erziehungsdepartements an. 2)
-2 Die interne Organisation und Aufgabenzuweisung sowie die internen Abläufe sind im Organigramm des kantonalen schulischen Sozialdienstes festgehalten. Dieses wird vom Erziehungsdepartement
-genehmigt.
+###### § 1 Organisation
 
-§2
-1 Der kantonale schulische Sozialdienst erbringt seine Leistungen
-Finanzierung
-grundsätzlich unentgeltlich.
-2
-Werden von einzelnen oder mehreren Mitarbeitenden des kantonalen schulischen Sozialdienstes Aufgaben, die nicht zwingend
-vom kantonalen schulischen Sozialdienst wahrzunehmen sind,
-übernommen (insbesondere die Mandatsführung bei Kindesschutzmassnahmen), ist die erbrachte Leistung dem kantonalen
-schulischen Sozialdienst abzugelten.
+<sup>1</sup> Der kantonale schulische Sozialdienst gehört der Dienststelle Familie und Jugend des Erziehungsdepartements an. \*
 
-Amtsblatt 2015, S. 957
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Die interne Organisation und Aufgabenzuweisung sowie die internen Abläufe sind im Organigramm des kantonalen schulischen Sozialdienstes festgehalten. Dieses wird vom Erziehungsdepartement genehmigt.
 
-1/2018
+###### § 2 Finanzierung
 
-1
+<sup>1</sup> Der kantonale schulische Sozialdienst erbringt seine Leistungen grundsätzlich unentgeltlich.
 
-410.305
+<sup>2</sup> Werden von einzelnen oder mehreren Mitarbeitenden des kantonalen schulischen Sozialdienstes Aufgaben, die nicht zwingend vom kantonalen schulischen Sozialdienst wahrzunehmen sind, übernommen (insbesondere die Mandatsführung bei Kindesschutzmassnahmen), ist die erbrachte Leistung dem kantonalen schulischen Sozialdienst abzugelten.
 
-V über den schulischen Sozialdienst des Kantons SH
+# 2 Aufgaben
 
-II.
+###### § 3 Zusammenarbeit und Vermittlung
 
-Aufgaben
+<sup>1</sup> Der kantonale schulische Sozialdienst arbeitet mit den zuständigen Behörden, öffentlichen und privaten Institutionen sowie weiteren Fachstellen respektive Fachpersonen, insbesondere der Abteilung Schulische Abklärung und Beratung des Erziehungsdepartements und dem kantonalen Kinder- und Jugendpsychiatrischen Dienst zusammen.
 
-§3
-Zusammenarbeit und Vermittlung
+<sup>2</sup> Er koordiniert seine Arbeit mit diesen und vermittelt sie bei Bedarf an die Ratsuchenden.
 
-1 Der kantonale schulische Sozialdienst arbeitet mit den zuständigen Behörden, öffentlichen und privaten Institutionen sowie weiteren Fachstellen respektive Fachpersonen, insbesondere der Abteilung Schulische Abklärung und Beratung des Erziehungsdepartements und dem kantonalen Kinder- und Jugendpsychiatrischen
-Dienst zusammen.
-2 Er koordiniert seine Arbeit mit diesen und vermittelt sie bei Bedarf
-an die Ratsuchenden.
-3 Er bietet insbesondere die Dienstleistungen gemäss den §§ 4 - 8
-an.
+<sup>3</sup> Er bietet insbesondere die Dienstleistungen gemäss den §§ 4-8 an.
 
-§4
-Begleitung bei
-Abklärung und
-Umsetzung von
-Sonderschulmassnahmen in
-speziellen Fällen
+###### § 4 Begleitung bei Abklärung und Umsetzung von Sonderschulmassnahmen in speziellen Fällen
 
-Bei der Abklärung und Umsetzung von durch die zuständige Stelle angeordneten Sonderschulmassnahmen steht der kantonale
-schulische Sozialdienst in folgenden Situationen beratend, vermittelnd und ausführend zur Verfügung:
-a) Ausserkantonale Platzierungen;
-b) Fälle mit hohem Bedarf an Begleitung.
-2 Insbesondere kommen ihm dabei folgende Aufgaben zu:
-a) Beratung, Vorbereitung, Betreuung und Begleitung der Erziehungsberechtigten und des Schülers bzw. der Schülerin;
-b) Beratung und Vorbereitung aller Beteiligten auf die Rückkehr
-ins Elternhaus bzw. in die Regelklasse oder auf den Einstieg in
-eine Berufsausbildung nach Beendigung der Sonderschulung.
-1
+<sup>1</sup> Bei der Abklärung und Umsetzung von durch die zuständige Stelle angeordneten Sonderschulmassnahmen steht der kantonale schulische Sozialdienst in folgenden Situationen beratend, vermittelnd und ausführend zur Verfügung:
 
-§5
-Führung einer
-Anlauf- und Koordinationsstelle
-Jugendhilfe
+- a) Ausserkantonale Platzierungen
+- b) Fälle mit hohem Bedarf an Begleitung
 
-1 Zur Unterstützung und Sicherstellung einer einfachen, fallbezogenen Zusammenarbeit und Vernetzung der gesamten Jugendhilfe im
-Kanton Schaffhausen führt der kantonale schulische Sozialdienst
-eine Anlauf- und Koordinationsstelle Jugendhilfe.
-2 Näheres regelt die Verordnung über die Zusammenarbeit in der
-Jugendpolitik und Jugendhilfe vom 4. Dezember 2007.
+<sup>2</sup> Insbesondere kommen ihm dabei folgende Aufgaben zu:
 
-§6
-Führung einer
-Vermittlungsund Koordinationsstelle Frühe
-Förderung
+- a) Beratung, Vorbereitung, Betreuung und Begleitung der Erziehungsberechtigten und des Schülers bzw. der Schülerin
+- b) Beratung und Vorbereitung aller Beteiligten auf die Rückkehr ins Elternhaus bzw. in die Regelklasse oder auf den Einstieg in eine Berufsausbildung nach Beendigung der Sonderschulung
 
-2
+###### § 5 Führung einer Anlauf- und Koordinationsstelle Jugendhilfe
 
-1 Der kantonale schulische Sozialdienst führt eine Vermittlungsund Koordinationsstelle für die Frühe Förderung gemäss den kantonalen Leitlinien.
-2 Sie entwickelt und begleitet bei Bedarf familienunterstützende und
--ergänzende Angebote und Projekte.
+<sup>1</sup> Zur Unterstützung und Sicherstellung einer einfachen, fallbezogenen Zusammenarbeit und Vernetzung der gesamten Jugendhilfe im Kanton Schaffhausen führt der kantonale schulische Sozialdienst eine Anlauf- und Koordinationsstelle Jugendhilfe.
 
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Näheres regelt die Verordnung über die Zusammenarbeit in der Jugendpolitik und Jugendhilfe vom 4. Dezember 2007.
 
-V über den schulischen Sozialdienst des Kantons SH
+###### § 6 Führung einer Vermittlungs- und Koordinationsstelle Frühe Förderung
 
-410.305
+<sup>1</sup> Der kantonale schulische Sozialdienst führt eine Vermittlungs- und Koordinationsstelle für die Frühe Förderung gemäss den kantonalen Leitlinien.
 
-3 Sie bietet ein niederschwelliges Beratungsangebot für Kinder, Jugendliche und ihre Bezugspersonen an.
+<sup>2</sup> Sie entwickelt und begleitet bei Bedarf familienunterstützende und ‑ergänzende Angebote und Projekte.
 
-§7
-Als Jugend- und Familienberatungsstelle des Kantons berät und Jugend- und
-unterstützt der kantonale schulische Sozialdienst Schulen, Erzie- Familienberatung
-hungsberechtigte, Kinder und Jugendliche bei:
-a) allgemeinen Erziehungs- und Schulfragen;
-b) familiären Problemen mit Auswirkungen auf schulpflichtige Kinder und Jugendliche;
-c) der Suche nach geeigneten familienergänzenden Betreuungsmöglichkeiten;
-d) finanziellen Fragestellungen.
-§8
-1 Der kantonale schulische Sozialdienst steht den zuständigen BeBeratung und
-hörden bei Fragestellungen in der Umsetzung von Kindesschutz- Mandatsführung
-bei Kindesmassnahmen beratend zur Verfügung.
-schutzmass2 Mitarbeitende des kantonalen schulischen Sozialdienstes können
-nahmen
-im Sinne einer zentralen Stelle und in Ergänzung zu den Berufsbeiständen auf entsprechenden Beschluss der Kindes- und Erwachsenenschutzbehörde hin im Rahmen ihrer Ressourcen die
-Mandatsführung bei Kindesschutzmassnahmen in besonders
-schweren Fällen übernehmen.
-3
-Die Entschädigung der Mitarbeitenden des kantonalen schulischen Sozialdienstes für die Mandatsführung richtet sich nach Art.
-58 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 27. Juni 1911 und der Verordnung über die Entschädigung und den Spesenersatz der Beistände (Beistandsentschädigungsverordnung) vom 4. Dezember 2012.
-4 Es besteht keine Verpflichtung des kantonalen schulischen Sozialdienstes, die Mandatsführung bei Kindesschutzmassnahmen zu
-übernehmen.
+<sup>3</sup> Sie bietet ein niederschwelliges Beratungsangebot für Kinder, Jugendliche und ihre Bezugspersonen an.
 
-III.
+###### § 7 Jugend- und Familienberatung
 
-Schlussbestimmung
+<sup>1</sup> Als Jugend- und Familienberatungsstelle des Kantons berät und unterstützt der kantonale schulische Sozialdienst Schulen, Erziehungsberechtigte, Kinder und Jugendliche bei:
 
-§9
-Diese Verordnung tritt am 1. August 2015 in Kraft.
-Inkrafttreten
-Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
-1
-2
+- a) allgemeinen Erziehungs- und Schulfragen
+- b) familiären Problemen mit Auswirkungen auf schulpflichtige Kinder und Jugendliche
+- c) der Suche nach geeigneten familienergänzenden Betreuungsmöglichkeiten
+- d) finanziellen Fragestellungen
 
-Schaffhauser Rechtsbuch 1997
+###### § 8 Beratung und Mandatsführung bei Kindesschutzmassnahmen
 
-1/2018
+<sup>1</sup> Der kantonale schulische Sozialdienst steht den zuständigen Behörden bei Fragestellungen in der Umsetzung von Kindesschutzmassnahmen beratend zur Verfügung.
 
-3
+<sup>2</sup> Mitarbeitende des kantonalen schulischen Sozialdienstes können im Sinne einer zentralen Stelle und in Ergänzung zu den Berufsbeiständen auf entsprechenden Beschluss der Kindes- und Erwachsenenschutzbehörde hin im Rahmen ihrer Ressourcen die Mandatsführung bei Kindesschutzmassnahmen in besonders schweren Fällen übernehmen.
 
-410.305
+<sup>3</sup> Die Entschädigung der Mitarbeitenden des kantonalen schulischen Sozialdienstes für die Mandatsführung richtet sich nach Art. 58 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 27. Juni 1911 und der Verordnung über die Entschädigung und den Spesenersatz der Beistände (Beistandsentschädigungsverordnung) vom 4. Dezember 2012.
 
-V über den schulischen Sozialdienst des Kantons SH
+<sup>4</sup> Es besteht keine Verpflichtung des kantonalen schulischen Sozialdienstes, die Mandatsführung bei Kindesschutzmassnahmen zu übernehmen.
 
-Fussnoten:
-1) Amtsblatt 2015, S. 957.
-2) Fassung gemäss RRB vom 14. November 2017, in Kraft getreten am
-1. Januar 2018 (Amtsblatt 2017, S. 1816).
+# 3 Schlussbestimmung
 
-4
+###### § 9 Inkrafttreten
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Diese Verordnung tritt am 1. August 2015 in Kraft.
+
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^1] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 2015, S. 957
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 30.06.2015 | 01.08.2015 | Erlass | Erstfassung | Abl. 2015, S. 957 |
+| 13.02.2024 | 01.03.2024 | § 1 Abs. 1 | geändert | Abl. 16.02.2024, S. 11 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.06.2015 | 01.08.2015 | Erstfassung | Abl. 2015, S. 957 |
+| § 1 Abs. 1 | 13.02.2024 | 01.03.2024 | geändert | Abl. 16.02.2024, S. 11 |
+
+[^1]: Amtsblatt 2015, S. 957.
