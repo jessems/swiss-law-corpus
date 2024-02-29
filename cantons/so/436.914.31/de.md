@@ -1,99 +1,238 @@
 ---
 jurisdiction: "SO"
 number: "436.914.31"
-title: "Gebührenordnung Schloss Waldegg"
+title: "Gebührenordnung für Schloss Waldegg"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/75250/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/237917/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14965"
 format: "pdf"
 ---
 
 436.914.31
-Gebührenordnung Schloss Waldegg
-(Anhang zur Betriebsordnung Schloss Waldegg)
+Gebührenordnung für Schloss Waldegg
+vom 16. Januar 2024
 
-Schloss Waldegg in Feldbrunnen-St. Niklaus ist im Besitze des Kantons
-Solothurn und wird als Museum, Kultur- und Begegnungszentrum geführt.
-Der Betrieb von Schloss Waldegg ist Teil des Globalbudgets des kantonalen
-Amtes für Kultur und Sport. Zu den Leistungen auf Schloss Waldegg gehören auch kommerzielle Angebote wie Apéroanlässe und Seminarien. Für
-die damit verbundene Nutzung der Waldeggscheune und der diversen
-Räume im Schlossgebäude werden Gebühren erhoben. Seit Juni 2005 können auch die Orangerie und der Orangeriegarten für öffentliche und private Anlässe genutzt werden.
-- In den Gebühren sind elektrische Energie, Wasser und Heizung inbegriffen. Der über den Normalgebrauch hinausgehende Bedarf wird separat
-verrechnet.
-- Bei personellen Leistungen wird im Minimum eine Stunde verrechnet.
-Angebrochene Stunden werden voll verrechnet.
-- Sind für eine Leistung keine Gebührensätze definiert, werden sie ähnlichen Positionen zugeordnet.
+Die Waldeggkommission, gestützt auf Artikel 14 Ziffer 1 der Statuten der
+Stiftung Schloss Waldegg vom 11. Dezember 19631)
+beschliesst:
 
-Eintrittsgebühren Museum:
-a) während den regulären Öffnungszeiten:
+Eintrittsgebühren Museum
+In Franken
 Erwachsene
-Inhaber/innen Carte jeunes,
-Schüler/innen und Studenten/innen, AHV, Militär
-Gruppen ab 10 Mitgliedern je Mitglied
-Familien (ein oder zwei Elternteile mit ihren Kindern)
-b) ausserhalb der regulären Öffnungszeiten:
-pro Person (sofern bewilligt)
-c) Schulklassen in Begleitung der Lehrkräfte sind von der
-Eintrittsgebühr befreit.
-d) Für den ausschliesslichen Besuch der Cafeteria und des
-Gartens werden keine Eintrittsgebühren erhoben.
-e) Der Konservator kann in besonderen Fällen eine von der
-obigen Gebührenfestlegung abweichende Regelung treffen.
 
-Franken
-6.00
-4.00
-10.00
-10.00
+10.-
+
+IV oder in Ausbildung, Gruppen ab 10 Personen je Person
+
+7.-
+
+Kinder bis 7 Jahre
+
+Gratis
+
+Familien (1-2 Erwachsene max. 5 Kindern bis 16 Jahren)
+
+18.-
+
+Ausserhalb der regulären Öffnungszeiten (sofern bewilligt)
+
+15.-
+
+Für den ausschliesslichen Besuch der Cafeteria und des Gartens werden
+keine Eintrittsgebühren erhoben.
+
+Vermittlungsangebote
+In Franken
+Kindergeburtstag
+
+250.- (pauschal)
+
+Interaktiver Rundgang für Schulklassen (während und
+ausserhalb der Öffnungszeiten)
+
+80.- (pauschal)
+
+Schlossführung, 60 Min., max. 20 Personen
+
+1)
+
+Während der Öffnungszeiten
+
+150.- zzgl. Eintritte (7.- pro
+Person)
+
+Ausserhalb der Öffnungszeiten
+
+150.- zzgl. Eintritte (15.- pro
+Person)
+
+BGS 436.914.1.
 
 1
 
 436.914.31
-Raum-/Saalmiete (ohne Personalkosten):
-- Gartensaal für Apéroanlässe, pro Tag
-- Theatersaal für Seminarien und Bankette, pro Tag
-- Scheune für Seminarien, Apéroanlässe und Bankette, pro Tag
-- Schlosshof für diverse Outdooranlässe, pro Tag
-- Barockgarten für Apéroanlässe, pro Tag
-- Orangerie für Seminarien, Apéroanlässe und Bankette,
-pro Tag
+Schlossführung mit Garten, 75 Min., max. 20 Personen
+Während der Öffnungszeiten
 
-Franken
-400.00
-700.00
-500.00
-500.00
-700.00
-500.00
+175.- zzgl. Eintritte (7.- pro
+Person)
 
-Personalkosten:
-Franken
-- Hausdienste: Museumsaufsichten, Auf- und Abbauten, Reinigung, Gästebetreuung, pro Stunde
-(Abrechnung nach Aufwand)
-- Technische Dienste für Beratungen mit Konzeptarbeiten und
-Bedienung der technischen Anlagen, pro Stunde
-(Abrechnung nach Aufwand)
-- Führerinnen und Führer ohne Garten, pro Führung
-mit Garten, pro Führung
-- Hochzeitsfotos im Barockgarten, Theatersaal und Galerie
-ausserhalb der Museumsöffnungszeiten, pro Stunde
+Ausserhalb der Öffnungszeiten
 
-50.00
-80.00
-100.00
-120.00
-100.00
+175.- zzgl. Eintritte (15.- pro
+Person)
 
-Schlussbestimmungen:
-- Mit dem schriftlichen Abschluss einer Miete gilt diese Benutzungs- und
-Gebührenordnung als genehmigt.
-- Mit dem Vollzug dieser Ordnung wird die Betriebsleitung Schloss Waldegg beauftragt.
-- Bei allfälligen Streitigkeiten aus den Mietverträgen gilt der Gerichtsstand Solothurn.
-- Der Leiter Schloss Waldegg ist befugt, in besonderen Fällen Gebühren
-teilweise oder ganz zu erlassen.
-Vom Regierungsrat am 21. November 2006 genehmigt (RRB Nr.
-2006/2094).
-Inkrafttreten am 1. Januar 2007.
+Vermietungen
+In Franken
+Pauschalen
+Ziviltrauungen, Gartensaal, max. 60 Personen, 45 Min.
+
+350.-
+
+Trauung auf dem Aussichtspunkt (nur in Kombination
+mit Apéro oder Festessen)
+
+400.-
+
+Fotoshooting, für jede angebrochene Stunde
+
+150.-
+
+Benutzung der Orangerie für Apéro in Kombination
+mit Buchung eines Festessens in der Scheune
+
+600.-
+
+Theatersaal für Anlass (ohne Konsumation, z.B. Seminar, Vortrag, Konzert) zzgl. Personalkosten
+
+800.-
+
+Gartensaal / Scheune / Barockgarten für Apéro im Anschluss an Seminar, zzgl. Personalkosten
+
+500.-
+
+Private Anlässe, Ansätze pro Person
+Festessen in der Scheune
+30 bis 45 Personen
+
+32.- pro Person
+
+46 bis 65 Personen
+
+26.- pro Person
+
+66 bis 90 Personen
+
+23.- pro Person
+
+91 bis 110 Personen
+
+21.- pro Person
+
+Festessen in der Orangerie
 
 2
+
+20 bis 30 Personen
+
+32.- pro Person
+
+31 bis 50 Personen
+
+26.- pro Person
+
+51 bis 65 Personen
+
+23.- pro Person
+
+436.914.31
+Apéro im Orangeriegarten
+20 bis 30 Personen
+
+32.- pro Person
+
+31 bis 50 Personen
+
+26.- pro Person
+
+51 bis 65 Personen
+
+24.- pro Person
+
+66 bis 100 Personen
+
+21.- pro Person
+
+Apéro im Barockgarten
+30 bis 45 Personen
+
+32.- pro Person
+
+46 bis 65 Personen
+
+24.- pro Person
+
+66 bis 90 Personen
+
+21.- pro Person
+
+91 bis 120 Personen
+
+19.- pro Person
+
+121 bis 180 Personen
+
+17.- pro Person
+
+Firmenessen im barocken Theatersaal
+30 bis 45 Personen
+
+39.- pro Person
+
+46 bis 65 Personen
+
+35.- pro Person
+
+Ganztägige Seminare mit Benutzung Theatersaal, Gartensaal und Scheune
+20 bis 40 Personen
+
+70.- pro Person
+
+41 bis 60 Personen
+
+65.- pro Person
+
+61 bis 90 Personen
+
+60.- pro Person
+
+In den Gebühren sind elektrische Energie, Wasser und Heizung inbegriffen.
+Der über den Normalgebrauch hinausgehende Bedarf wird separat verrechnet.
+
+Personalkosten
+In Franken
+Hausdienste: Museumsaufsichten, Auf- und Abbauten,
+Reinigung, Gästebetreuung, pro Stunde (Abrechnung
+nach Aufwand)
+
+50.-
+
+Bei personellen Leistungen wird im Minimum eine Stunde verrechnet. Angebrochene Stunden werden voll verrechnet.
+
+3
+
+436.914.31
+Annullierung
+In Franken
+Annullierung nach definitiv bestätigter Reservation
+
+500.-
+
+Sind für eine Leistung keine Gebührensätze definiert, werden sie ähnlichen
+Positionen zugeordnet. Die Leitung von Schloss Waldegg ist befugt, in besonderen Fällen Gebühren teilweise oder ganz zu erlassen.
+Vom Regierungsrat am 5. März 2024 genehmigt (RRB Nr. 2024/355).
+Inkrafftreten am 1. März 2024.
+Publiziert im Amtsblatt vom 8. März 2024.
+
+4
