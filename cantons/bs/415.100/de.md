@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "415.100"
 title: "Gesetz betreffend Förder- und Hilfeleistungen für Kinder und Jugendliche"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/415.100/versions/3254/show_as_json"
+version: "2024-03-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/415.100/versions/6645/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3282"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend Förder- und Hilfeleistungen für Kinder und Jugendliche
 
 (Kinder- und Jugendgesetz, KJG)
 
-Vom 10. Dezember 2014 (Stand 1. Januar 2015)
+Vom 10. Dezember 2014 (Stand 1. März 2024)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -96,6 +96,18 @@ beschliesst:
 
 <sup>2</sup> Die Leistungen können beschränkt werden. Das zuständige Departement beziehungsweise die zuständige Stelle der Gemeinden bestimmen die Einzelheiten der Leistungen, insbesondere den Umfang und den Zugang.
 
+###### § 9a \* Frühe Deutschförderung
+
+<sup>1</sup> Kanton und Gemeinden sorgen für ein ausreichendes Angebot von früher Deutschförderung fremdsprachiger Kinder im Vorschulbereich. Sie fördern hierzu insbesondere die Deutschförderung in Spielgruppen und Kindertagesstätten.
+
+<sup>2</sup> Kinder mit Förderbedarf in Deutsch sind verpflichtet, vor der Einschulung während eines Schuljahres an drei Halbtagen pro Woche ein geeignetes Förderangebot zu besuchen. Der Besuch einer Spielgruppe mit Deutschförderung ist in diesem Umfang unentgeltlich.
+
+<sup>3</sup> Das zuständige Departement oder die zuständige Stelle der Gemeinden sorgt unter Mitwirkung der Erziehungsberechtigten für die Abklärung des Förderbedarfs.
+
+<sup>4</sup> Die Erziehungsberechtigten sorgen bei festgestelltem Förderbedarf dafür, dass ihr Kind das Förderangebot regelmässig besucht. Der Besuch eines Angebots kann vom zuständigen Departement oder von der zuständigen Stelle der Gemeinden angeordnet werden.
+
+<sup>5</sup> Bei wiederholter Verletzung ihrer Pflichten können die Erziehungsberechtigten vom zuständigen Departement oder von der zuständigen Stelle der Gemeinden mit einer Busse bis Fr. 1'000 belegt werden.
+
 ###### § 10 Ergänzende Hilfen zur Erziehung, Abklärungen und Gutachten
 
 <sup>1</sup> Der Kanton gewährleistet ein ausreichendes Angebot von Hilfen zur Erziehung. Er sorgt für Abklärungen und Gutachten.
@@ -149,9 +161,9 @@ beschliesst:
 
 <sup>1</sup> Das zuständige Departement beziehungsweise die zuständige Stelle der Gemeinden stellen die Leistungen in Zusammenarbeit mit den anderen Departementen, den Stellen der Gemeinden und den Leistungserbringern sicher. Sie nutzen die Möglichkeit einer regionalen Zusammenarbeit.
 
-###### § 17 Kinder- und Jugendkommission
+###### § 17 Kinder- und Jugendkommission[^3]
 
-<sup>1</sup> Der Regierungsrat wählt eine Fachkommission zum Zweck der Beratung und der Förderung der Zusammenarbeit. Die Kinder- und Jugendkommission setzt sich zusammen aus Vertreterinnen und Vertretern der Gemeinden, der Leistungserbringer sowie der zuständigen kantonalen Fachstellen.
+<sup>1</sup> Der Regierungsrat wählt eine Fachkommission zum Zweck der Beratung und der Förderung der Zusammenarbeit. Die Kinder- und Jugendkommission[^4] setzt sich zusammen aus Vertreterinnen und Vertretern der Gemeinden, der Leistungserbringer sowie der zuständigen kantonalen Fachstellen.
 
 ###### § 18 Vollzug
 
@@ -200,12 +212,16 @@ KB 13.12.2014
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 10.12.2014 | 01.01.2015 | Erlass | Erstfassung | KB 13.12.2014 |
+| 13.12.2023 | 01.03.2024 | § 9a | eingefügt | KB 16.12.2023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.12.2014 | 01.01.2015 | Erstfassung | KB 13.12.2014 |
+| § 9a | 13.12.2023 | 01.03.2024 | eingefügt | KB 16.12.2023 |
 
 [^1]: SR 0.107.
 [^2]: SG 111.100.
+[^3]: Umbenennung von «Kinder- und Jugendkommission» in «Kinder-, Jugend- und Familienkommission» per 1. Juli 2025.
+[^4]: Umbenennung von «Kinder- und Jugendkommission» in «Kinder-, Jugend- und Familienkommission» per 1. Juli 2025.
