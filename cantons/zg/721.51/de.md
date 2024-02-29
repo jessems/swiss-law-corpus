@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "721.51"
 title: "Submissionsgesetz"
 lang: "de"
-version: "2005-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/721.51/versions/789/show_as_json"
+version: "2024-03-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/721.51/versions/2539/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20632"
 format: "lexwork"
 ---
@@ -15,78 +15,65 @@ Submissionsgesetz
 
 (SubG)
 
-Vom 2. Juni 2005 (Stand 1. Oktober 2005)
+Vom 30. November 2023 (Stand 1. März 2024)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Bst. b und i der Kantonsverfassung[^1],
+gestützt auf § 41 Abs. 1 Bst. b und i der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^1],
 
 beschliesst:
 
 ###### § 1 Beitritt zur revidierten Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen
 
-<sup>1</sup> Der Kanton Zug tritt der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. März 2001 bei[^2].
+<sup>1</sup> Der Kanton Zug tritt der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019 (IVöB)[^2] bei.
 
-###### § 2 Zuständigkeit des Regierungsrates
+###### § 2 Zuschlagskriterien
 
-<sup>1</sup> Der Regierungsrat erlässt im Rahmen einer Submissionsverordnung Ausführungsbestimmungen zur IVöB und zu diesem Gesetz.
+<sup>1</sup> Zusätzlich zu den in Art. 29 Abs. 1 IVöB genannten Zuschlagskriterien können, unter Beachtung der internationalen Verpflichtungen der Schweiz, die Kriterien «Verlässlichkeit des Preises» und «Unterschiedliche Preisniveaus in den Ländern, in welchen die Leistung erbracht wird» berücksichtigt werden.
 
-###### § 3 Lehr- und/oder Praktikumsstellen
+###### § 3 Ausbildung von Lernenden
 
-<sup>1</sup> Bei der Auswahl im freihändigen Verfahren und im Einladungsverfahren gemäss Anhang der IVöB sind nach Möglichkeit Anbietende zu berücksichtigen, die Lehr- und/oder Praktikumsstellen in einem für die Branche und die Betriebsgrösse angemessenen Umfang bieten.
+<sup>1</sup> Die Vergabestelle wendet bei den Vergaben ausserhalb des Staatsvertragsbereichs das Zuschlagskriterium der Ausbildung von Lernenden in der beruflichen Grundbildung in der Regel an.
 
-###### § 4 Haftung der Auftraggeberinnen und Auftraggeber
+###### § 4 Vollzug
 
-<sup>1</sup> Auftraggeberinnen und Auftraggeber haften für den Schaden, den sie durch eine Verfügung verursacht haben, deren Rechtswidrigkeit vom Verwaltungsgericht festgestellt worden ist.
+<sup>1</sup> Der Auftraggeber ist die für den Vollzug der Art. 28 Abs. 1 und Art. 45 Abs. 1 bis 3 IVöB zuständige Stelle.
 
-<sup>2</sup> Die Haftung nach Abs. 1 beschränkt sich auf die Kosten, die der Anbieterin oder dem Anbieter für die Vorbereitung der Angebote und für die Führung des Beschwerdeverfahrens erwachsen sind.
+<sup>2</sup> Der Auftraggeber meldet einen rechtskräftigen Ausschluss nach Art. 45 Abs. 1 und 3 IVöB gleichzeitig dem kantonalen Amt für Wirtschaft und Arbeit. Dieses führt eine nicht öffentliche Liste der gemeldeten Ausschlüsse.
 
-###### § 5 Sanktionen gegen fehlbare Anbieterinnen und Anbieter
+###### § 5 Entzug oder Rückforderung finanzieller Beiträge
 
-<sup>1</sup> Bei schwerwiegenden Widerhandlungen gegen die Arbeitsschutzbestimmungen und Arbeitsbedingungen oder gegen den Grundsatz der Gleichbehandlung von Frau und Mann schreiten die Auftraggeberinnen und Auftraggeber durch Verwarnung, Entzug des erteilten Auftrags, Auferlegung einer Konventionalstrafe oder durch einen Ausschluss von künftigen Vergaben für die Dauer von bis zu fünf Jahren gegen fehlbare Anbieterinnen und Anbieter ein.
+<sup>1</sup> Zuständig für den Entzug oder die Rückforderung der finanziellen Beiträge gemäss Art. 45 Abs. 5 IVöB ist jene Behörde, welche die Beiträge gesprochen hat.
 
-###### § 6 Rechtsschutz
+###### § 6 Zuständigkeiten des Regierungsrats
 
-<sup>1</sup> Das Verwaltungsgericht beurteilt:
+<sup>1</sup> Der Regierungsrat ist die kantonale Aufsichtsbehörde gemäss Art. 62 Abs. 1 und 2 IVöB. Er ist auch die zuständige Instanz für die Anordnung von Sanktionen gegenüber Auftraggebern gemäss Art. 45 Abs. 4 IVöB.
 
-- a) Beschwerden gegen Verfügungen von Auftraggeberinnen und Auftraggebern gemäss Art. 15 IVöB;
-- b) Beschwerden gegen Sanktionen im Sinne von § 5 dieses Gesetzes. Die Beschwerdefrist beträgt 10 Tage.
+<sup>2</sup> Der Regierungsrat wird ermächtigt, Änderungen der Vereinbarung, soweit sie von untergeordneter Bedeutung sind, zu ratifizieren.
 
-<sup>2</sup> Klagen betreffend Ersatz des durch die Einräumung der aufschiebenden Wirkung verursachten Schadens gemäss Art. 17 IVöB sind nach den Bestimmungen der Zivilprozessordnung[^3] geltend zu machen.
+<sup>3</sup> Im Übrigen sorgt der Regierungsrat für den einheitlichen Vollzug der Vereinbarung und kann zu diesem Zweck Ausführungsbestimmungen zur IVöB und zu diesem Gesetz erlassen.
 
-<sup>3</sup> Der Rechtsschutz nach Abs. 1 Bst. a entfällt, wenn der Auftragswert unterhalb den Schwellenwerten für das Einladungsverfahren liegt.
+###### § 7 Statistik
 
-###### § 7 Übergangsrecht
+<sup>1</sup> Die Baudirektion ist für die Erstellung der Statistik gemäss Art. 50 IVöB zuständig.
 
-<sup>1</sup> Alle Aufträge, die im Zeitpunkt des Inkrafttretens dieses Gesetzes bereits ausgeschrieben oder den Anbieterinnen und Anbietern zur Offertstellung zugestellt worden sind, werden nach bisherigem Recht behandelt.
+###### § 8 Rechtsschutz
 
-###### § 8 Aufhebung bisherigen Rechts
+<sup>1</sup> Die Beschwerde gegen Verfügungen der Auftraggeber ist ab dem für das Einladungsverfahren massgebenden Auftragswert zulässig.
 
-<sup>1</sup> Das Gesetz über das öffentliche Beschaffungswesen (Submissionsgesetz) vom 27. Juni 1996[^4] wird aufgehoben.
-
-###### § 9 Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung[^5].
-
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten[^6].
-
-GS 28, 461
+GS 2024/013
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| 02.06.2005 | 01.10.2005 | Erlass | Erstfassung | GS 28, 461 |
+| 30.11.2023 | 01.03.2024 | Erlass | Erstfassung | GS 2024/013 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 02.06.2005 | 01.10.2005 | Erstfassung | GS 28, 461 |
+| Erlass | 30.11.2023 | 01.03.2024 | Erstfassung | GS 2024/013 |
 
 [^1]: BGS 111.1
 [^2]: BGS 721.52
-[^3]: SR 272
-[^4]: GS 25, 357
-[^5]: BGS 111.1
-[^6]: Inkrafttreten am 1. Okt. 2005
