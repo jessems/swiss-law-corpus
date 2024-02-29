@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/460"
 title: "Verordnung vom 27. Mai 2020 über den Vollzug der Lebensmittelgesetzgebung (LMVV)"
 short: "LMVV"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2020-460-20240201-de-xml-2.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20240301/de/xml/fedlex-data-admin-ch-eli-cc-2020-460-20240301-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Vollzug der Lebensmittelgesetzgebung
 
 (LMVV)
 
-vom 27. Mai 2020 (Stand am 1. Februar 2024)
+vom 27. Mai 2020 (Stand am 1. März 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -1225,7 +1225,7 @@ Die kantonalen Vollzugsbehörden bearbeiten Personendaten, die:
 
 ###### Art. 97 Form der Bearbeitung
 
-<sup>1</sup> und <sup>2</sup> ...[^48]
+<sup>1</sup> und <sup>2</sup> …[^48]
 
 <sup>3</sup> Daten über verwaltungs- und strafrechtliche Verfolgungen oder Sanktionen werden vertraulich behandelt; vorbehalten sind Fälle, in denen eine gesetzliche Grundlage ihre Bekanntgabe fordert.[^49]
 
@@ -1767,7 +1767,7 @@ Anhang 10
 [^61]: Eingefügt durch Ziff. I der V des BLV vom 26. Sept. 2022, in Kraft seit 15. Okt. 2022 (AS 2022 565).
 [^62]: Eingefügt durch Ziff. I der V des BLV vom 8. Febr. 2023, in Kraft seit 1. März 2023 (AS 2023 63).
 [^63]: Eingefügt durch Ziff. I der V des BLV vom 7. Juli. 2023, in Kraft seit 1. Aug. 2023 (AS 2023 380).
-[^64]: Durchführungsverordnung (EU) 2019/1793 vom 22. Oktober 2019 über die vorübergehende Verstärkung der amtlichen Kontrollen und über Sofortmassnahmen beim Eingang bestimmter Waren aus bestimmten Drittländern in die Union zur Durchführung der Verordnungen (EU) 2017/625 und (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EG) Nr. 669/2009, (EU) Nr. 884/2014, (EU) 2015/175, (EU) 2017/186 und (EU) 2018/1660 der Kommission, ABl. L 277 vom 29.10.2019, S. 89; zuletzt geändert durch die Durchführungsverordnung (EU) 2023/1110, ABl. L 147 vom 7.6.2023, S. 111.
+[^64]: Durchführungsverordnung (EU) 2019/1793 vom 22. Oktober 2019 über die vorübergehende Verstärkung der amtlichen Kontrollen und über Sofortmassnahmen beim Eingang bestimmter Waren aus bestimmten Drittländern in die Union zur Durchführung der Verordnungen (EU) 2017/625 und (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EG) Nr. 669/2009, (EU) Nr. 884/2014, (EU) 2015/175, (EU) 2017/186 und (EU) 2018/1660 der Kommission, ABl. L 277 vom 29.10.2019, S. 89; zuletzt geändert durch Durchführungsverordnung (EU) 2024/286, ABl. L, 2024/286, 17.1.2024.
 [^65]: Siehe Fussnote zu Anhang 2.
 [^66]: SR 817.02
 [^67]: Verordnung (EG) Nr. 1882/2006 der Kommission vom 19. Dezember 2006 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Nitratgehalts von bestimmten Lebensmitteln, Fassung gemäss ABl. L 364 vom 20.12.2006, S. 25.
@@ -1779,5 +1779,5 @@ Anhang 10
 [^73]: Richtlinie 2002/63/EG der Kommission vom 11. Juli 2002 zur Festlegung gemeinschaftlicher Probenahmemethoden zur amtlichen Kontrolle von Pestizidrückständen in und auf Erzeugnissen pflanzlichen und tierischen Ursprungs und zur Aufhebung der Richtlinie 79/700/EWG; Fassung gemäss ABl. L 187 vom 16.7.2002, S. 30.
 [^74]: Verordnung (EU) 2017/644 der Kommission vom 5. April 2017 zur Festlegung der Probenahmeverfahren und Analysemethoden für die Kontrolle der Gehalte an Dioxinen, dioxinähnlichen PCB und nicht dioxinähnlichen PCB in bestimmten Lebensmitteln sowie zur Aufhebung der Verordnung (EU) Nr. 589/2014; Fassung gemäss ABl. L 92 vom 6.4.2017, S. 9.
 [^75]: Durchführungsverordnung (EU) 2022/1428 der Kommission vom 24. August 2022 zur Festlegung der Probenahmeverfahren und Analysemethoden für die Kontrolle auf Perfluoralkylsubstanzen in bestimmten Lebensmitteln; Fassung gemäss ABl. L 221 vom 26.8.2022, S. 66.
-[^76]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch».
+[^76]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^77]: SR 817.032
