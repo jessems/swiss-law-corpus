@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "110.1"
 title: "Gesetz über die kantonale Statistik"
 lang: "de"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/110.1/versions/7928/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/110.1/versions/8130/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5981"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die kantonale Statistik
 
 (StatG)
 
-vom 07.02.2006 (Fassung in Kraft getreten am 01.01.2024)
+vom 07.02.2006 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -219,6 +219,18 @@ beschliesst:
 
 <sup>4</sup> Diese Stellen haben schriftlich zu bestätigen, dass sie die kantonalen Bestimmungen des Datenschutzes und des Statistikgeheimnisses respektieren.
 
+###### Art. 17a Verknüpfung von Daten – Grundsätze
+
+<sup>1</sup> Zur Erfüllung seiner statistischen Aufgaben kann das Amt Daten miteinander verknüpfen, wenn diese unverzüglich nach ihrer Verknüpfung anonymisiert oder, falls es für Längsschnittvergleiche erforderlich ist, pseudonymisiert werden.
+
+<sup>2</sup> Werden besonders schützenswerte Daten verknüpft oder lässt die Verknüpfung Rückschlüsse auf wesentliche Aspekte der Persönlichkeit zu, so ist der gesamte Datensatz nach Abschluss der statistischen Auswertungsarbeiten zu löschen. Die Löschung wird der Eigentümerschaft der Daten mitgeteilt.
+
+<sup>3</sup> Der Staatsrat regelt die Einzelheiten auf dem Verordnungsweg.
+
+###### Art. 17b Verknüpfung von Daten – Verwendung der entsprechenden Identifikatoren
+
+<sup>1</sup> Um die Datenverknüpfung zu ermöglichen, müssen die Dienststellen des Staats und der Gemeinden dem Amt die entsprechenden Identifikatoren des Bundes übermitteln, soweit sie diese Identifikatoren gemäss geltendem Gesetz selber verwenden.
+
 ###### Art. 18 Datensicherheit und Datenaufbewahrung
 
 <sup>1</sup> Zu statistischen Zwecken gesammelte Personendaten sind durch geeignete technische und organisatorische Massnahmen gegen jede missbräuchliche Bearbeitung zu schützen.
@@ -297,6 +309,8 @@ beschliesst:
 | 12.10.2023 | Art. 5 Abs. 1 | geändert | 01.01.2024 | 2023_087 |
 | 12.10.2023 | Art. 16 Abs. 2 | geändert | 01.01.2024 | 2023_087 |
 | 12.10.2023 | Art. 16 Abs. 3 | geändert | 01.01.2024 | 2023_087 |
+| 21.12.2023 | Art. 17a | eingefügt | 01.03.2024 | 2024_003 |
+| 21.12.2023 | Art. 17b | eingefügt | 01.03.2024 | 2024_003 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -306,8 +320,10 @@ beschliesst:
 | Art. 5 Abs. 1 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 16 Abs. 2 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 16 Abs. 3 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 17a | eingefügt | 21.12.2023 | 01.03.2024 | 2024_003 |
+| Art. 17b | eingefügt | 21.12.2023 | 01.03.2024 | 2024_003 |
 | Art. 26 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 
-[^1]: Heute: Amt für Statistik.
+[^1]: Heute: Amt für Statistik und Daten.
 [^2]: Heute: Volkswirtschafts- und Berufsbildungsdirektion.
 [^3]: Datum des Inkrafttretens: 1. Mai 2006 (StRB 04.04.2006).
