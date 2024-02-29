@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.002"
 title: "Arrêté sur l'organisation de la réforme de l'Etat"
 lang: "fr"
-version: "2013-11-27"
-source: "https://www.lexfind.ch/tolv/226003/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238485/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11949"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté
 sur l'organisation de la réforme de l'Etat
 
 Etat au
-27 novembre 2013
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les finances, du 21 octobre 19801);
@@ -54,7 +54,7 @@ c) examine les dossiers qui lui sont soumis;
 d) décide de la suite qu'il entend leur donner.
 Organes
 
-Art. 3 Le Conseil d'Etat s'appuie sur::
+Art. 3 Le Conseil d'Etat s'appuie sur:
 a) la chancellerie;
 b) les départements et leurs services;
 c) les services centraux de l'Etat;
@@ -74,8 +74,8 @@ FO 2006 No 19
 152.100.002
 Départements
 
-Art. 4 1Les chef-fe-s de département organisent avec leurs chef-fe-s de
-service les réformes liées aux tâches qui leur sont confiées.
+Art. 4 1Les chef-fe-s de département organisent avec leurs chef-fe-s de service
+les réformes liées aux tâches qui leur sont confiées.
 2
 
 Ils associent les services centraux définis à l'article 6 à chaque projet de
@@ -100,8 +100,8 @@ Elle conduit la politique de communication externe du Conseil d'Etat.
 
 3
 
-Elle appuie les départements dans la conduite de la politique de
-communication interne.
+Elle appuie les départements dans la conduite de la politique de communication
+interne.
 Services centraux
 
 Art. 68) 1Les services centraux sur lesquels s'appuie en particulier le Conseil
@@ -120,15 +120,14 @@ pas liés au programme de législature et au plan financier, sont
 systématiquement accompagnés des préavis des services centraux.
 3
 
-Dans les préavis qu'ils sont appelés à donner, les services centraux
-apprécient uniquement les incidences des projets dans leurs domaines de
-compétences.
+Dans les préavis qu'ils sont appelés à donner, les services centraux apprécient
+uniquement les incidences des projets dans leurs domaines de compétences.
 Autres services et
 offices concernés
 
-Art. 7 1Le service des communes est associé par les départements aux
-projets qui ont une incidence financière sur les relations entre l'Etat et les
-communes et les préavise à l'attention du Conseil d'Etat.
+Art. 7 1Le service des communes est associé par les départements aux projets
+qui ont une incidence financière sur les relations entre l'Etat et les communes et
+les préavise à l'attention du Conseil d'Etat.
 L’office d’organisation ainsi que l’office de la politique familiale et de l’égalité
 peuvent être appelés à intervenir, selon les dispositions qui les régissent.
 2
@@ -144,8 +143,9 @@ la préparation des dossiers et le suivi des décisions mentionnées à l'articl
 Elle a notamment pour tâches d'assurer:
 
 a) la traduction des décisions politiques du Conseil d'Etat en objectifs
-opérationnels à l'attention des départements et de leurs services. A cette
-fin, elle collabore étroitement avec la chancellerie et les services centraux;
+opérationnels à l'attention des départements et de leurs services. A cette fin,
+elle collabore étroitement avec la chancellerie et les services centraux;
+
 8)
 
 2
@@ -161,8 +161,8 @@ expériences;
 d) la coordination de la communication interne et externe.
 3
 
-Elle soutient les services centraux dans la définition des lignes directrices
-mises en œuvre au sein de l'administration cantonale.
+Elle soutient les services centraux dans la définition des lignes directrices mises
+en œuvre au sein de l'administration cantonale.
 4
 
 Avec la chancellerie et les services centraux, elle définit la procédure de
@@ -191,7 +191,7 @@ Les secrétaires généraux-ales veillent à ce que tel soit le cas.
 
 Application
 
-Art. 119) Le Département des finances et de la santé est chargé de
+Art. 119) Le Département de la santé, des régions et des sports est chargé de
 l'application du présent arrêté.
 
 Entrée en vigueur
@@ -211,7 +211,9 @@ neuchâteloise.
 9)
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 3
