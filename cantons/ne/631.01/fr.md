@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.01"
 title: "Règlement général d'application de la loi sur les contributions directes"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/225825/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238604/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10225"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement général d'application
 de la loi sur les contributions directes (RELCdir)
 
 Etat au
-1er janvier 2020
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -178,13 +178,13 @@ supérieure
 1.000.001.–
 1.500.001.–
 
-%
 à
 à
 à
 à
 à
 
+%
 500.000.–
 1.000.000.–
 1.500.000.–
@@ -315,7 +315,7 @@ des finances, du 24 août 199214).
 12)
 
 Teneur selon A du 26 avril 2004 (FO 2004 N° 34) avec effet au 1 er janvier 2004
-Teneur selon A du 26 avril 2004 (FO 2004 N° 34) avec effet au 1 er janvier 2004
+Teneur selon A du 26 avril 2004 (FO 2004 N° 34) avec effet au 1er janvier 2004
 14) RS 642.116.1
 13)
 
@@ -822,10 +822,10 @@ la base de
 données SIPP
 a) compétences
 
-Art. 36a28) 1Le Département des finances et de la santé (ci-après: le
-département) est compétent pour établir à quelles conditions la consultation par
-informatique de données fiscales peut être autorisée, au sens de l’article 176,
-alinéa 5 LCdir.
+Art. 36a28) 1Le Département de la formation, des finances et de la digitalisation
+(ci-après: le département) est compétent pour établir à quelles conditions la
+consultation par informatique de données fiscales peut être autorisée, au sens
+de l’article 176, alinéa 5 LCdir.
 Le service des contributions exploite, pour l’accomplissement des tâches qui lui
 incombent en vertu de la loi, un système d’information SIPP (Système intégré
 des personnes physiques).
@@ -843,26 +843,25 @@ assume notamment la gestion technique des droits de consultation par
 informatique.
 b) conditions
 
-Art. 36b30) La consultation par informatique du SIPP est accordée aux autorités
-cantonales et communales définies à l’article 2, alinéa 2 LCPD, si:
-
 26)
 
 Teneur selon A du 19 novembre 2008 (FO 2008 N° 53)
 Teneur selon A du 19 novembre 2008 (FO 2008 N° 53), A du 2 mai 2018 (FO 2018 N° 18)
 avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018 (art. 18 avec effet au
 1er janvier 2019)
-28) Introduit par A du 19 novembre 2008 (FO 2008 N° 53). Dans tout le texte, la désignation du
-département a été adaptée en application de l'article 12 de l'A fixant les attributions et
-l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
-31), avec effet au 1er août 2013.
+28) Introduit par A du 19 novembre 2008 (FO 2008 N° 53). La désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant
+modification de l’A fixant les attributions et l'organisation des départements et de la
+chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er mars 2024
 29) RSN 150.30
-30) Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
 27)
 
 10
 
 631.01
+Art. 36b30) La consultation par informatique du SIPP est accordée aux autorités
+cantonales et communales définies à l’article 2, alinéa 2 LCPD, si:
 a) il existe une base légale autorisant cet accès ou si cet accès est nécessaire
 à l'accomplissement des tâches qui incombent à ces autorités en vertu de la
 loi et
@@ -914,21 +913,22 @@ en particulier si la consultation n’est plus nécessaire à l’accomplissemen
 sa tâche légale ou si le niveau de consultation doit être restreint;
 d) n’accorder un droit de consultation par informatique du SIPP qu’aux
 collaborateurs dont la fonction nécessite un tel accès;
-e) communiquer sans délai au service du traitement de l’information toutes les
-mutations des collaborateurs qui ont une incidence sur les droits de
-consultation, tels le changement de poste ou le départ des intéressés;
 
-31)
+30)
 
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
+32) Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
 33) Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
 34) Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
-32)
+31)
 
 11
 
 631.01
+e) communiquer sans délai au service du traitement de l’information toutes les
+mutations des collaborateurs qui ont une incidence sur les droits de
+consultation, tels le changement de poste ou le départ des intéressés;
 f) instruire de manière suffisante ses collaborateurs de leurs obligations en
 matière de secret et veiller au respect de ses instructions;
 g) faire respecter les règles et chartes édictées par le service du traitement de
@@ -988,16 +988,10 @@ a) pour une prolongation de délai entre le 30 avril et le 30 juin
 b) pour une prolongation de délai au-delà du 30 juin
 ................................................................................................
 
+35)
+
 25 francs
 40 francs
-
-2
-
-La date du dépôt de la déclaration d'impôt est déterminante pour fixer
-l'émolument.
-b) demande
-collective
-35)
 
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
@@ -1011,6 +1005,13 @@ effet rétroactif au 1er janvier 2003 et A du 2 mai 2018 (2018 (art. 18 avec eff
 12
 
 631.01
+2
+
+La date du dépôt de la déclaration d'impôt est déterminante pour fixer
+l'émolument.
+b) demande
+collective
+
 Art. 38a39) 1L'octroi de prolongations de délai pour le dépôt de déclarations
 d'impôt requises par un mandataire est soumis aux conditions et émoluments
 suivants:
@@ -1081,14 +1082,7 @@ c) pour les personnes morales:
 30 septembre
 75% des déclarations d'impôt des contribuables représentés
 ............................
-3
 
-La date du dépôt de la déclaration d'impôt est déterminante pour fixer
-l'émolument.
-4
-
-Les déclarations d'impôt qui n'ont pas été déposées le 15 novembre pour les
-personnes morales, respectivement le 15 décembre pour les personnes
 39)
 
 Introduit selon A du 13 février 2002 (FO 2002 N° 14), modifié par A du 5 mars 2003 (FO 2003
@@ -1098,6 +1092,14 @@ A du 2 mai 2018 2018 (art. 18 avec effet au 1 er janvier 2019)
 13
 
 631.01
+3
+
+La date du dépôt de la déclaration d'impôt est déterminante pour fixer
+l'émolument.
+4
+
+Les déclarations d'impôt qui n'ont pas été déposées le 15 novembre pour les
+personnes morales, respectivement le 15 décembre pour les personnes
 physiques, font en outre l'objet d'un rappel adressé au contribuable,
 conformément à l'article 37 du présent règlement.
 Documents
@@ -1131,9 +1133,11 @@ c) Classes de traitement 10 à 16
 125 francs/heure
 190 francs/heure
 
-Hypothèque légale Art. 41a42) La consignation selon l’article 247, alinéa 2 LCdir nécessitant
-et consignation
+La consignation selon l’article 247, alinéa 2 LCdir nécessitant
 l’assentiment de l’autorité fiscale est soumise à un émolument de 100 francs.
+
+Hypothèque légale Art. 41a42)
+et consignation
 
 CHAPITRE 12
 Autorités compétentes
@@ -1150,15 +1154,6 @@ b) pour autoriser la consultation de données fiscales par informatique.
 Autorités
 subordonnées
 
-Art. 4343) Le service des contributions est chargé des procédures de taxation
-et de perception des impôts; il comprend les entités mentionnées dans le
-règlement d'organisation du département.
-
-Communes
-
-Art. 44 L'attribution aux communes de la tâche de percevoir les impôts directs
-prélevés par le canton fait l'objet d'un règlement spécial.
-
 40)
 
 Teneur selon A du 20 décembre 2006 (FO 2006 N° 98) et A du 2 mai 2018 (FO 2018 N° 18)
@@ -1166,12 +1161,18 @@ avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018
 41) Teneur selon A du 20 décembre 2006 (FO 2006 N° 98) et A du 2 mai 2018 (FO 2018 N° 18)
 avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018
 42) Introduit par A du 20 décembre 2006 (FO 2006 N° 98)
-43) Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 27 novembre 2013 (FO 2013
-N° 48) avec effet immédiat
 
 14
 
 631.01
+Art. 4343) Le service des contributions est chargé des procédures de taxation
+et de perception des impôts; il comprend les entités mentionnées dans le
+règlement d'organisation du département.
+Communes
+
+Art. 44 L'attribution aux communes de la tâche de percevoir les impôts directs
+prélevés par le canton fait l'objet d'un règlement spécial.
+
 CHAPITRE 13
 Dispositions finales
 Dispositions
@@ -1236,6 +1237,16 @@ Le département est chargé de veiller à l'exécution du présent règlement qu
 sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+43)
+
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 27 novembre 2013 (FO 2013
+N° 48) avec effet immédiat
+44) RLN III 612
+45) RLN III 398
+
+15
+
+631.01
 Disposition transitoire relative à la modification du 11 mai 201646)
 1
 
@@ -1246,14 +1257,12 @@ encore applicable jusqu'au 31 décembre 2020.
 
 Pour les personnes soumises à l'imposition modifiée d'après la dépense le
 1er janvier 2016, l'article 17, alinéa 6 LCdir s'applique dès la période fiscale 2016.
-44)
 
-RLN III 612
-RLN III 398
-46) FO 2016 N° 19
-45)
+46)
 
-15
+16
+
+FO 2016 N° 19
 
 631.01
 TABLE DES MATIERES
@@ -1329,7 +1338,6 @@ b) exception
 ....................................................................................................
 c) détermination des investissements
 ....................................................................................................
-16
 
 12
 
@@ -1340,6 +1348,8 @@ c) détermination des investissements
 16
 17
 18
+
+17
 
 631.01
 d) taux de déduction
@@ -1422,13 +1432,13 @@ b) conditions
 c) niveaux de consultation
 ....................................................................................................
 
+18
+
 36
 
 36a
 36b
 36c
-
-17
 
 631.01
 d) demande de consultation
@@ -1499,10 +1509,10 @@ Abrogations
 Entrée en vigueur et exécution
 ........................................................................................................
 
-18
-
 45
 46
 47
 48
 49
+
+19
