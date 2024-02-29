@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "755"
 title: "Strassengesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/237122/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236425/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11304"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 755
 Strassengesetz
 (StrG)
-vom 21. März 1995 (Stand 1. Januar 2020)
+vom 21. März 1995 (Stand 1. März 2024)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 12. April 19941,
@@ -1289,6 +1289,10 @@ Unterlagen.
 
 Nr. 755
 
+1bis
+
+Vor der öffentlichen Auflage ist den von einem Landerwerb betroffenen Grundeigentümerschaften frühzeitig ein Entwurf des Landerwerbsvertrags zu unterbreiten. Der Regierungsrat kann in der Verordnung Ausnahmen vorsehen für den Erwerb von geringfügigen Flächen oder wenn die frühzeitige Aushändigung des Entwurfes aufgrund besonderer Umstände zu erheblichen Verzögerungen in der weiteren Projektplanung führen
+würde. *
 2
 
 Das Projekt ist während 20 Tagen öffentlich aufzulegen. In der Bekanntmachung ist
@@ -1334,6 +1338,10 @@ die notwendigen, inhaltlich aufeinander abgestimmten Auflagen und Bedingungen.
 3
 Mit seinem Entscheid erteilt der Regierungsrat dem Staat das Enteignungsrecht.
 
+Nr. 755
+
+23
+
 4.2.3 Übrige Strassen *
 § 71a *
 
@@ -1341,10 +1349,6 @@ Bewilligungsverfahren
 Strassenprojekte, die der Regierungsrat zu genehmigen hat, sind vor der öffentlichen
 Auflage dem zuständigen Departement zur Vorprüfung einzureichen.
 1
-
-Nr. 755
-
-23
 
 2
 
@@ -2539,6 +2543,7 @@ Titel 4.2.1
 § 67 Abs. 3
 Titel 4.2.2
 § 69
+§ 69 Abs. 1bis
 § 70
 § 71
 Titel 4.2.3
@@ -2605,6 +2610,7 @@ Beschlussdatum
 19.03.2007
 19.01.2004
 19.01.2004
+04.12.2023
 19.03.2007
 19.01.2004
 19.01.2004
@@ -2670,6 +2676,7 @@ Inkrafttreten
 01.01.2008
 01.04.2004
 01.04.2004
+01.03.2024
 01.01.2008
 01.04.2004
 01.04.2004
@@ -2735,6 +2742,7 @@ Titel geändert
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -2800,6 +2808,7 @@ G 2004 107
 G 2007 108
 G 2004 107
 G 2004 107
+G 2024-002
 G 2007 108
 G 2004 107
 G 2004 107
@@ -3234,6 +3243,7 @@ Beschlussdatum
 18.02.2019
 18.02.2019
 18.02.2019
+04.12.2023
 
 41
 Inkrafttreten
@@ -3300,6 +3310,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.03.2024
 
 Element
 § 55 Abs. 4
@@ -3365,6 +3376,7 @@ Element
 § 83a Abs. 1, d.
 § 83a Abs. 2
 § 83a Abs. 3
+§ 69 Abs. 1bis
 
 Änderung
 geändert
@@ -3430,6 +3442,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+eingefügt
 
 Fundstelle G
 G 2007 108
@@ -3495,3 +3508,8 @@ G 2019-017
 G 2019-017
 G 2019-017
 G 2019-017
+G 2024-002
+
+42
+
+Nr. 755
