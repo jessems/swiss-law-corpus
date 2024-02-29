@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "400.10"
 title: "Règlement général sur l'accueil des enfants"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208734/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238512/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10098"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 général sur l'accueil des enfants (REGAE)
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’article 316 du code civil suisse (CC), du 10 décembre 19071);
@@ -44,9 +44,9 @@ Autorités
 compétentes:
 1. Département
 
-Art. 27) Le Département de la formation, de la digitalisation et des sports exerce
-la surveillance générale en matière de protection d'enfants pris en charge hors
-du milieu familial.
+Art. 27) Le Département de la de la formation, des finances et de la
+digitalisation (DFFD) exerce la surveillance générale en matière de protection
+d'enfants pris en charge hors du milieu familial.
 
 2. Service
 
@@ -63,11 +63,11 @@ FO 2011 No 49
 5) RSN 400.1
 6) Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 er janvier 2014
 7) Teneur selon A provisoire du 28 mai 2013 (FO 2013 N° 22) avec effet immédiat et A provisoire
-du 17 juin 2013 (FO 2013 N° 25) avec effet immédiat. La désignation du département a été
-adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant
-modification de l’A fixant les attributions et l'organisation des départements et de la
-chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet immédiat.
+du 17 juin 2013 (FO 2013 N° 25) avec effet immédiat. Dans tout le texte, la désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31)
+et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
+de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er mars 2024
 8) Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 er janvier 2014
 
 1
@@ -127,7 +127,7 @@ chrétiennes de jeunes gens, organisations de vacances et de camps,
 9)
 
 Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 er août 2015
-Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 er janvier 2014
+Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2014
 11) Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
 10)
 
@@ -276,7 +276,7 @@ le temps.
 
 4
 
-Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 er août 2015
+Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1er août 2015
 
 400.10
 Sous-section 2: Exigences spécifiques aux institutions de prise en charge
@@ -347,7 +347,7 @@ Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 er août 2015
 17) Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 er août 2015
 18) Introduit par A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 er août 2015
 19) Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 er août 2015
-20) Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1er août 2015
+20) Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 er août 2015
 21) Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 er août 2015
 15)
 
@@ -595,7 +595,7 @@ avril 2015 (FO 2015 N° 17) avec effet au 1er août 2015 et A du 16 décembre 20
 N° 50) avec effet au 1er janvier 2016
 26) Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 er août 2015 et A du 16
 décembre 2015 (FO 2015 N° 51) avec effet au 1er janvier 2016
-27) Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1er août 2015
+27) Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 er août 2015
 
 8
 
