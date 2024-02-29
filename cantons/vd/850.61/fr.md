@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.61"
 title: "LOI sur les mesures d'aide et d'intégration pour personnes handicapées"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/236236/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238380/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24160"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2024 (Actuelle)
-Document généré le : 27.02.2024
+Entrée en vigueur dès le 01.03.2024 (Actuelle)
+Document généré le : 12.03.2024
 
 LOI
 850.61
@@ -1864,6 +1864,40 @@ substitué pour le paiement de la contribution personnelle et/ou des frais annex
 
 d'intégration des personnes handicapées (BLV 850.61.1)
 
+Art. 48a
+
+Avances d'aides 14
+
+1 Lorsqu'une aide individuelle est accordée à une personne propriétaire de biens immobiliers ou
+
+d'autres valeurs dont on ne peut exiger la réalisation immédiate, cette aide est considérée comme une
+avance. Cette avance peut également couvrir les frais annexes au placement.
+2 Pour que l'avance soit accordée, son remboursement doit être garanti par un gage immobilier,
+
+respectivement un gage mobilier. La constitution, de même que la radiation du gage, incombent à la
+personne qui sollicite l'aide individuelle, sur demande de la direction en charge de l'octroi des
+prestations au sens de la présente loi.
+3 Le remboursement de l'avance est exigé à la suite de la réalisation du bien immobilier, respectivement
+
+du bien mobilier, ou d'une autre opération donnant accès à des liquidités, mais au plus tard au décès du
+bénéficiaire.
+7
+14
+
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+Modifié par la loi du 12.12.2023 entrée en vigueur le 01.03.2024
+
+25
+
+4 Une obligation de remboursement incombe également aux héritiers du bénéficiaire de l'avance, pour
+
+autant qu'ils tirent profit de la succession.
+
+5 La direction en charge de l'octroi des prestations au sens de la présente loi réclame, par voie de
+
+décision, le remboursement des avances octroyées.
+6 Le règlement fixe les modalités.
+
 Art. 49
 
 Héritiers
@@ -1883,13 +1917,6 @@ Subrogation
 informe sans délai le département. Si ces prestations d'assurance sont octroyées rétroactivement, le
 bénéficiaire est tenu de restituer les montants reçus en vertu de la loi.
 2 L'Etat est subrogé dans les droits du bénéficiaire à concurrence des montants versés par lui.
-
-7
-
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-25
-
 3 L'Etat est subrogé aux droits des bénéficiaires créanciers de contributions au titre de la dette
 
 alimentaire.
@@ -1926,6 +1953,14 @@ l'entreprise.
 3 La subvention ne peut dépasser l'excédent de charges de l'établissement socio-éducatif.
 4 Le département peut contribuer à la rétribution financière des personnes occupées.
 
+1
+7
+
+Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+26
+
 Art. 53
 
 Section IV
@@ -1952,14 +1987,6 @@ Maintenance, réfection ou mise en conformité 7
 1 Les travaux de maintenance sont les interventions simples et régulières qui garantissent les
 
 performances requises pour l'utilisation des infrastructures.
-
-1
-7
-
-Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-26
 
 2 Les travaux de réfection sont les interventions visant à remetttre tout ou partie des infrastructures
 
@@ -1996,6 +2023,11 @@ la subvention calculée sur la base du tarif horaire de l'établissement socio-�
 [G] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
 
 d'intégration des personnes handicapées (BLV 850.61.1)
+7
+
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+27
 
 Titre IV
 Art. 54
@@ -2008,12 +2040,6 @@ Participation des communes
 loi, s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique
 sociale [K] .
 [K] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
-
-7
-
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-27
 
 Titre V
 Art. 55
@@ -2067,6 +2093,12 @@ celles-ci, est passible d'une amende de CHF 500.– à CHF 200'000.–.
 
 [L] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 
+4
+
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
+
+28
+
 Art. 55b
 
 Fausse déclaration, contraventions 4
@@ -2080,12 +2112,6 @@ amende de CHF 500.– à CHF 200'000.–.
 3 La poursuite a lieu conformément à la loi sur les contraventions [L] .
 
 [L] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-
-4
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
-
-28
 
 Art. 55c
 
@@ -2122,6 +2148,10 @@ Autres mesures 4, 7
 
 fait contraire à la présente loi, ou menaçant la sécurité des bénéficiaires de la loi et le respect de leurs
 droits fondamentaux. Il peut notamment décider :
+
+4
+7
+
 a.
 
 du retrait temporaire ou définitif de la reconnaissance ou de l'autorisation d'exploiter ou de la
@@ -2135,6 +2165,11 @@ qu'ils y étaient tenus ;
 c.
 
 la fermeture d'un établissement socio-éducatif non soumis à reconnaissance ou autorisation.
+
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+29
 
 2 En cas d'urgence, le département peut retirer provisoirement le droit de diriger un établissement au
 
@@ -2150,16 +2185,6 @@ Réclamation 3
 
 de la décision du département portant sur le montant de l'aide ou la nature de la prestation.
 2…
-
-4
-7
-3
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-
-29
 
 Art. 58a
 
@@ -2202,6 +2227,16 @@ département.
 
 [O] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+11 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.01.2019
+2
+Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
+3
+7
+
+30
+
 Titre VI
 Art. 60
 
@@ -2211,20 +2246,6 @@ Dispositions transitoires 4, 7
 1 Les directeurs d'établissement socio-éducatif en fonction disposent d'un délai de trois mois, dès
 
 l'entrée en vigueur de la présente loi, pour solliciter une autorisation de diriger.
-
-7
-11
-2
-3
-4
-
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.01.2019
-Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
-
-30
 
 Art. 60a
 
@@ -2247,8 +2268,10 @@ Entrée en vigueur
 l'article 84, alinéa 1, lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date de son
 entrée en vigueur.
 
+4
 7
 
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
 Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
 
 31
