@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.11"
 title: "Arrêté sur le fonctionnement de la commission cantonale de la responsabilité des collectivités publiques (CORESP) et la rémunération de ses membres"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/235030/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238479/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33639"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ responsabilité des collectivités publiques (CORESP) et la
 rémunération de ses membres
 
 État au
-1er janvier 2024
+1er mars 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur la responsabilité des collectivités publiques et de leurs agents (Loi
@@ -101,8 +101,9 @@ consacré aux audiences, à la rédaction du procès-verbal ou autres travaux
 administratifs.
 Bordereau
 
-Art. 5 À la fin de chaque trimestre, un bordereau récapitulatif est adressé au
-secrétariat général du département des finances et de la santé, pour paiement.
+Art. 54) À la fin de chaque trimestre, un bordereau récapitulatif est adressé au
+secrétariat général du Département de la formation, des finances et de la
+digitalisation, pour paiement.
 
 Rapport annuel
 
@@ -115,14 +116,23 @@ Entrée en vigueur
 validité et
 publication
 
+Art. 7
+
+Le présent arrêté entre en vigueur le 1er octobre 2021.
+
 2
 
-Art. 7
+Il sera publié dans la Feuille officielle et au Recueil systématique de la
+législation neuchâteloise.
+
+4)
+
 2
 
 1
 
-Le présent arrêté entre en vigueur le 1er octobre 2021.
-
-Il sera publié dans la Feuille officielle et au Recueil systématique de la
-législation neuchâteloise.
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
