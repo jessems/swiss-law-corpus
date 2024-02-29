@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "786.12"
 title: "Verordnung über unbemannte Luftfahrzeuge mit einem Gewicht von weniger als 30 kg"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/786.12/versions/7365/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/786.12/versions/7976/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33761"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les aéronefs sans occupants d'un poids inférieur à 30 kg
 
 (OAero)
 
-du 14.12.2021 (version entrée en vigueur le 01.02.2022)
+du 14.12.2021 (version entrée en vigueur le 01.03.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -142,7 +142,7 @@ Arrête:
 
 - a) le Service de la sécurité alimentaire et des affaires vétérinaires (SAAV);
 - b) le Service archéologique de l'Etat de Fribourg (SAEF);
-- c) le Service du cadastre et de la géomatique (SCG);
+- c) le Service de la géoinformation (SGéo);
 - d) le Service des forêts et de la nature (SFN);
 - e) le Service des ponts et chaussées (SPC).
 
@@ -221,6 +221,7 @@ Arrête:
 | 18.03.2022 | Art. 5 al. 1 | modifié | 01.02.2022 | 2022_032 |
 | 18.03.2022 | Art. 5 al. 4 | modifié | 01.02.2022 | 2022_032 |
 | 18.03.2022 | Art. 5 al. 5 | modifié | 01.02.2022 | 2022_032 |
+| 20.02.2024 | Art. A1-1 al. 1, c) | modifié | 01.03.2024 | 2024_016 |
 
 # Tableau des modifications – Par article
 
@@ -233,3 +234,4 @@ Arrête:
 | Art. 5 al. 1 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 5 al. 4 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 5 al. 5 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
+| Art. A1-1 al. 1, c) | modifié | 20.02.2024 | 01.03.2024 | 2024_016 |
