@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.52"
 title: "Arrêté désignant les entités sur lesquelles l’activité du CCF peut s’exercer, au sens de l’article 12 LCCF"
 lang: "fr"
-version: "2018-01-31"
-source: "https://www.lexfind.ch/tolv/226141/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238601/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12491"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ désignant les entités sur lesquelles l’activité du CCF peut
 s’exercer, au sens de l’article 12 LCCF
 
 État au
-31 janvier 2018
+1er mars 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur le contrôle des finances (LCCF), du 3 octobre 20061) ;
@@ -75,33 +75,40 @@ FO 2017 No 26
 1
 
 601.52
-– Arrêté désignant les entités soumises au contrôle du CCF au sens de
-l’article 12 LCCF, du 20 décembre 2006 ;
+– Arrêté désignant les entités soumises au contrôle du CCF au sens de l’article
+12 LCCF, du 20 décembre 2006 ;
 – Arrêté autorisant le CCF à fonctionner comme organe de révision de la
 Commission LoRo-Sport NE, du 23 novembre 2016 ;
-– Arrêté désignant l’organe de révision du SCAN pour les années 2017 et
-2018, du 23 janvier 2017 ;
-– Arrêté autorisant le CCF à fonctionner comme organe de révision de
-Latitude 21, du 12 novembre 2008 ;
+– Arrêté désignant l’organe de révision du SCAN pour les années 2017 et 2018,
+du 23 janvier 2017 ;
+– Arrêté autorisant le CCF à fonctionner comme organe de révision de Latitude
+21, du 12 novembre 2008 ;
 – Arrêté autorisant le CCF à fonctionner comme organe de révision du Centre
 neuchâtelois d’intégration professionnelle (CNIP), du 8 avril 2011.
 Entrée en vigueur
 et publication
 
 Art. 5
-2017.
 
 1
 
-Le présent arrêté entre en vigueur avec effet rétroactif au 1er avril
+Le présent arrêté entre en vigueur avec effet rétroactif au 1er avril 2017.
 
 2
 
-Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
-Recueil de la législation neuchâteloise.
+Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au Recueil
+de la législation neuchâteloise.
 Exécution
 
+Art. 65) Le Département de la formation, des finances et de la digitalisation est
+chargé de l'exécution du présent arrêté.
+
+5)
+
 2
 
-Art. 6 Le Département des finances et de la santé est chargé de l'exécution
-du présent arrêté.
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
