@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/763"
 title: "Ordinance of 6 November 2019 on Financial Institutions (Financial Institutions Ordinance, FinIO)"
 short: "FinIO"
 lang: "en"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/763/20230123/en/xml/fedlex-data-admin-ch-eli-cc-2019-763-20230123-en-xml-2.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/763/20240301/en/xml/fedlex-data-admin-ch-eli-cc-2019-763-20240301-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Financial Institutions
 
 (Financial Institutions Ordinance, FinIO)
 
-of 6 November 2019 (Status as of 23 January 2023)
+of 6 November 2019 (Status as of 1 March 2024)
 
 The Swiss Federal Council,
 
@@ -522,6 +522,10 @@ FINMA shall grant a portfolio manager in accordance with Article 24 paragraph 2 
 - b. the conditions of authorisation in accordance with Article 24 paragraph 1 FinIA are satisfied; and
 - c. Swiss or applicable foreign law provides that the management of collective assets may only be delegated to a supervised manager of collective assets.
 
+###### Art. 36a[^19] Additional authorisation (Art. 6 FinIA)
+
+Managers of collective assets also wishing to act as trustees require additional authorisation for this.
+
 ###### Art. 37 Organisation (Art. 9 FinIA)
 
 <sup>1</sup> Two authorised signatories must sign jointly.
@@ -635,7 +639,7 @@ Fixed costs in accordance with paragraph 1 are:
 
 <sup>5</sup> The portion of personnel expenses which is exclusively dependent on the business result or in relation to which no legal entitlement exists is to be deducted from personnel expenses.
 
-<sup>6</sup> Where there are legitimate grounds for so doing, FINMA may ease requirements.
+<sup>6</sup> Where there are legitimate grounds for so doing, FINMA may ease requirements or impose stricter requirements.[^20]
 
 ###### Art. 45 Qualifying capital (Art. 29 FinIA)
 
@@ -646,7 +650,7 @@ Legal entities may count the following as qualifying capital:
 - a. the paid-up share and participation capital in the case of a company limited by shares and a partnership limited by shares, and the nominal capital in the case of a limited liability company;
 - b. the general statutory and other reserves;
 - c. retained earnings;
-- d. the net profit for the current financial year after deduction of the estimated share in the profit distribution, provided an audit review or an audit pursuant to the CO[^19] of the interim or annual accounts confirms the assurances stipulated;
+- d. the net profit for the current financial year after deduction of the estimated share in the profit distribution, provided an audit review or an audit pursuant to the CO[^21] of the interim or annual accounts confirms the assurances stipulated;
 - e. hidden reserves, provided they are assigned to a separate account and designated as own capital and their qualifiability as such is confirmed on the basis of the audit in accordance with Article 63 FinIA.
 
 <sup>2</sup>
@@ -681,11 +685,11 @@ The following shall be deducted when calculating the level of capital adequacy:
 
 ###### Art. 47 Accounting and annual report (Art. 9, 28 and 29 FinIA)
 
-<sup>1</sup> Managers of collective assets are subject to the accounting regulations of the CO[^20]. Where managers of collective assets are subject to specific, more stringent accounting standards, such regulations take precedence.
+<sup>1</sup> Managers of collective assets are subject to the accounting regulations of the CO[^22]. Where managers of collective assets are subject to specific, more stringent accounting standards, such regulations take precedence.
 
-<sup>2</sup> The manager of collective assets shall submit to FINMA the annual report and the full report for the body responsible for governance, supervision and control within 30 days of receiving approval from the body responsible for management. The manager of collective assets shall append to the annual report a list of the prescribed and available capital as at the balance sheet date.
+<sup>2</sup> The manager of collective assets shall submit to FINMA the annual report, the summary audit company report to the general meeting or members’ general meeting and the full audit company report for the body responsible for governance, supervision and control within six months days of the end of the financial year. The manager of collective assets shall append to the annual report a list of the prescribed and available capital as at the balance sheet date.[^23]
 
-<sup>3</sup> Paragraph 2 does not apply to managers of collective assets which are granted an exemption in accordance with Article 37 paragraph 5.
+<sup>3</sup> The duty to prepare a full audit company report does not apply to managers of collective assets that are granted an exemption in accordance with Article 37 paragraphs 4 and 5 from the duty to appoint a special body responsible for governance, supervision and control.[^24]
 
 ###### Art. 48 Internal documentation (Art. 9 FinIA)
 
@@ -704,13 +708,17 @@ The independent management of investment funds in its own name and for the accou
 - c. determination of the issue and redemption prices as well as distributions of profit;
 - d. assertion of all rights pertaining to the investment fund.
 
-<sup>2</sup> Institutions which engage solely in administration activities for externally managed SICAVs pursuant to CISA[^21] manage investment funds independently and as fund management companies require authorisation in accordance with Article 5 paragraph 1 in conjunction with Article 32 FinIA.
+<sup>2</sup> Institutions which engage solely in administration activities for externally managed SICAVs pursuant to CISA[^25] manage investment funds independently and as fund management companies require authorisation in accordance with Article 5 paragraph 1 in conjunction with Article 32 FinIA.
+
+###### Art. 49a[^26] Additional authorisation (Art. 6 FinIA)
+
+Fund management companies also wishing to act as trustees require additional authorisation for this.
 
 ###### Art. 50 Head office in Switzerland (Art. 33 para. 1 FinIA)
 
 The head office of the fund management company is deemed to be in Switzerland if the following conditions are met:
 
-- a. The non-transferable and inalienable duties of the board of directors in accordance with Article 716*a* CO[^22] are performed in Switzerland.
+- a. The non-transferable and inalienable duties of the board of directors in accordance with Article 716*a* CO[^27] are performed in Switzerland.
 - b.
   For each of the investment funds managed by the fund management company, in minimum the following tasks are performed in Switzerland:
   - 1. decisions on the issue of units;
@@ -751,7 +759,7 @@ The head office of the fund management company is deemed to be in Switzerland if
 
 <sup>2</sup> Simultaneous membership of the body responsible for management of the fund management company and that of the custodian bank is not permitted.
 
-<sup>3</sup> The majority of the members of the body responsible for governance, supervision and control of the fund management company must be independent of the persons at the custodian bank who are tasked with the duties in accordance with Article 73 CISA[^23]. Persons at the custodian bank at management level tasked with duties in accordance with Article 73 CISA are not deemed to be independent.
+<sup>3</sup> The majority of the members of the body responsible for governance, supervision and control of the fund management company must be independent of the persons at the custodian bank who are tasked with the duties in accordance with Article 73 CISA[^28]. Persons at the custodian bank at management level tasked with duties in accordance with Article 73 CISA are not deemed to be independent.
 
 <sup>4</sup> None of the authorised signatories of the fund management company may at the same time be responsible at the custodian bank for duties in accordance with Article 73 CISA.
 
@@ -821,7 +829,7 @@ They will be calculated as follows in percentages of the total assets of the col
 - d. ¼% for that portion of the total assets exceeding CHF 150 million, but not exceeding CHF 250 million;
 - e. ⅛% for that portion of the total assets exceeding CHF 250 million.
 
-<sup>3</sup> Where the fund management company renders further services in accordance with Article 34 FinIA, the operational risks arising from such transactions are calculated using the basic indicator approach as defined in Article 92 of the Capital Adequacy Ordinance of 1 June 2012[^24] (CAO).
+<sup>3</sup> Where the fund management company renders further services in accordance with Article 34 FinIA, the operational risks arising from such transactions are calculated using the basic indicator approach as defined in Article 92 of the Capital Adequacy Ordinance of 1 June 2012[^29] (CAO).
 
 <sup>4</sup> If the fund management company is entrusted with the administration and portfolio management of the assets of a SICAV, its total assets must be included in the calculation of capital in accordance with paragraph 2.
 
@@ -861,11 +869,11 @@ The following shall be deducted when calculating the level of capital adequacy:
 - e. own shares held by the fund management company at its own risk;
 - g. the carrying amount of participations.
 
-###### Art. 62 Accounting and annual report (Art. 9, 33, 36 und 37 FinIA)
+###### Art. 62 Accounting and annual report (Art. 9, 33, 36 and 37 FinIA)
 
-<sup>1</sup> Fund management companies are subject to the accounting regulations of the CO[^25]. Where fund management companies are subject to specific, more stringent accounting standards, such regulations take precedence.
+<sup>1</sup> Fund management companies are subject to the accounting regulations of the CO[^30]. Where fund management companies are subject to specific, more stringent accounting standards, such regulations take precedence.
 
-<sup>2</sup> The fund management company shall submit to FINMA the annual report and the full report for the body responsible for governance, supervision and control within 30 days of receiving approval from the body responsible for management. The fund management company shall append to the annual report a list of the prescribed and available capital as at the balance sheet date.
+<sup>2</sup> The fund management company shall submit to FINMA the annual report, the summary audit company report to the general meeting and the full audit company report for the body responsible for governance, supervision and control within six months of the end of the financial year. The fund management company shall append to the annual report a list of the prescribed and available capital as at the balance sheet date.[^31]
 
 ###### Art. 63 Internal documentation (Art. 9 and 33 FinIA)
 
@@ -873,7 +881,7 @@ Internal documentation of the fund management companies must allow the audit fir
 
 ###### Art. 64 Change of fund management company (Art. 39 FinIA)
 
-Article 27 CISA[^26] und Article 41 of the Collective Investment Schemes Ordinance of 22 November 2006[^27] apply by analogy to a change of fund management company.
+Article 27 CISA[^32] and Article 41 of the Collective Investment Schemes Ordinance of 22 November 2006[^33] apply by analogy to a change of fund management company.
 
 ## Section 4 Securities Firms
 
@@ -895,7 +903,7 @@ The following are not deemed to be clients within the meaning of Article 41 lett
 
 <sup>5</sup> Any party admitted as a direct participant of a trading venue is deemed to be operating as a member of a trading venue within the meaning of Article 41 letter b item 2 FinIA.
 
-<sup>6</sup> A securities firm shall publicly quote prices within the meaning of Article 41 letter c FinIA if the prices according to Article 3 letters g and h FinSA[^28] are part of an offer to the public. Offers to schemes and persons in accordance with paragraphs 2 and 3 are not deemed public.
+<sup>6</sup> A securities firm shall publicly quote prices within the meaning of Article 41 letter c FinIA if the prices according to Article 3 letters g and h FinSA[^34] are part of an offer to the public. Offers to schemes and persons in accordance with paragraphs 2 and 3 are not deemed public.
 
 <sup>7</sup> Fund management companies are not deemed to be securities firms.
 
@@ -973,9 +981,9 @@ Fixed costs are deemed to be:
 
 <sup>3</sup> The portion of personnel expenses which is exclusively dependent on the business result or in relation to which no legal entitlement exists is to be deducted from personnel expenses.
 
-<sup>4</sup> Securities firms which themselves hold accounts in accordance with Article 44 paragraph 1 letter a FinIA must comply with the provisions of the CAO[^29].
+<sup>4</sup> Securities firms which themselves hold accounts in accordance with Article 44 paragraph 1 letter a FinIA must comply with the provisions of the CAO[^35].
 
-###### Art. 70a[^30] Eligible capital (Art. 46 FinIA)
+###### Art. 70a[^36] Eligible capital (Art. 46 FinIA)
 
 <sup>1</sup>
 
@@ -989,7 +997,7 @@ Securities firms may include the following as capital in accordance with Article
 
 <sup>2</sup> The capital under paragraph 1 letters a to c can be included in full.
 
-<sup>3</sup> 70% of the quarterly profits may be included after deducting the estimated profit distribution, subject to the existence of a complete income statement in accordance with FINMA's implementing provisions based on Article 42 of the Banking Ordinance of 30 April 2014[^31] or of a complete income statement in accordance with an international standard recognised by FINMA, even if the income statement has not been audited. Where justified, FINMA can require an attestation.
+<sup>3</sup> 70% of the quarterly profits may be included after deducting the estimated profit distribution, subject to the existence of a complete income statement in accordance with FINMA's implementing provisions based on Article 42 of the Banking Ordinance of 30 April 2014[^37] or of a complete income statement in accordance with an international standard recognised by FINMA, even if the income statement has not been audited. Where justified, FINMA can require an attestation.
 
 <sup>4</sup>
 
@@ -1006,11 +1014,11 @@ The following must be deducted in full from the eligible capital under paragraph
 
 <sup>1</sup> Securities firms which themselves do not hold accounts in accordance with Article 44 paragraph 1 letter a FinIA must invest their resources such that sufficient liquidity is guaranteed at all times.
 
-<sup>2</sup> Securities firms which themselves hold accounts in accordance with Article 44 paragraph 1 letter a FinIA must comply with the provisions of the Liquidity Ordinance of 30 November 2012[^32].
+<sup>2</sup> Securities firms which themselves hold accounts in accordance with Article 44 paragraph 1 letter a FinIA must comply with the provisions of the Liquidity Ordinance of 30 November 2012[^38].
 
 ###### Art. 72 Accounting (Art. 45–48 FinIA)
 
-The provisions on accounting contained in the Banking Ordinance of 30 April 2014[^33] apply by analogy.
+The provisions on accounting contained in the Banking Ordinance of 30 April 2014[^39] apply by analogy.
 
 ###### Art. 73 Internal documentation (Art. 9 FinIA)
 
@@ -1020,7 +1028,7 @@ Internal documentation of the securities firms must allow the audit firm and FIN
 
 <sup>1</sup> The securities firm must keep a record of all orders received by it and all transactions in securities executed by it.
 
-<sup>2</sup> The record-keeping duty also applies to orders and transactions in derivatives whose underlying instruments are securities admitted to trading on a trading venue or DLT trading facility[^34].
+<sup>2</sup> The record-keeping duty also applies to orders and transactions in derivatives whose underlying instruments are securities admitted to trading on a trading venue or DLT trading facility[^40].
 
 <sup>3</sup> It applies not only to transactions for own account, but also to transactions executed on behalf of clients.
 
@@ -1046,7 +1054,7 @@ The securities firm shall report all transactions it executes involving securiti
 The following transactions executed abroad do not have to be reported:
 
 - a.
-  transactions in securities admitted to trading on a trading venue or DLT trading facility in Switzerland and in derivatives with such securities as their underlying instruments, provided the information in question is communicated to the trading venue or DLT trading facility on the basis of an agreement in accordance with Article 32 paragraph 3 FinMIA[^35] or within the framework of an exchange of information between FINMA and the competent foreign supervisory authority if:
+  transactions in securities admitted to trading on a trading venue or DLT trading facility in Switzerland and in derivatives with such securities as their underlying instruments, provided the information in question is communicated to the trading venue or DLT trading facility on the basis of an agreement in accordance with Article 32 paragraph 3 FinMIA[^41] or within the framework of an exchange of information between FINMA and the competent foreign supervisory authority if:
   - 1. said transactions are executed by the branch of a Swiss securities firm or by a foreign admitted participant, and
   - 2. the branch or the foreign participant is authorised to trade by the relevant foreign supervisory authority and is required to report in the corresponding state or in its state of domicile;
 - b. transactions in foreign securities admitted to trading on a trading venue or DLT trading facility in Switzerland and in derivatives with such securities as their underlying instruments, which transactions are executed on a recognised foreign trading venue or DLT trading facility.
@@ -1065,7 +1073,7 @@ A foreign financial institution is any company organised in accordance with fore
 - b. in the company name, in the description of its business purpose or in commercial documents uses terms in accordance with Article 13 paragraph 2 FinIA or a term of similar meaning; or
 - c. operates a financial institution within the meaning of Article 2 paragraph 1 FinIA.
 
-<sup>2</sup> If the foreign financial institution is effectively managed from Switzerland or if it executes its transactions exclusively or predominantly in or from Switzerland, it must be organised in accordance with Swiss legislation and be subject to the provisions governing domestic financial institutions.[^36]
+<sup>2</sup> If the foreign financial institution is effectively managed from Switzerland or if it executes its transactions exclusively or predominantly in or from Switzerland, it must be organised in accordance with Swiss legislation and be subject to the provisions governing domestic financial institutions.[^42]
 
 ###### Art. 77 Duty to obtain authorisation and authorisation conditions (Art. 52 para. 1 and 53 FinIA)
 
@@ -1084,7 +1092,7 @@ The foreign financial institution must have:
 
 The branch must:
 
-- a. comply with the standards of the FinSA[^37] if it provides financial services in accordance with Article 3 letter c FinSA;
+- a. comply with the standards of the FinSA[^43] if it provides financial services in accordance with Article 3 letter c FinSA;
 - b. comply with the conditions in accordance with Article 20 FinIA in the case of foreign financial institutions which manage assets or act as a trustee (Article 52 paragraph 1 letter a FinIA);
 - c.
   be subject to supervision:
@@ -1149,18 +1157,22 @@ The audit firm shall send its audit report:
 
 The foreign financial institution shall obtain the approval of FINMA before closing a branch.
 
-## Section 6[^38] Representations (Art. 58 para. 1 and 2 and 59 FinIA)
+## Section 6[^44] Representations (Art. 58 para. 1 and 2 and 59 FinIA)
 
 ###### Art. 82
 
 <sup>1</sup>
 
-The representative office of a foreign financial institution that provides financial services in accordance with Article 3 letter c of the FinSA[^39] must:
+The representation of a foreign financial institution that provides financial services in accordance with Article 3 letter c of the FinSA[^45] must:
 
 - a. comply with the provisions of the FinSA;
 - b. enter its client advisers in a register of advisers in accordance with Article 28 of the FinSA if they do not exclusively provide their services in Switzerland to professional or institutional clients in accordance with Article 4 of the FinSA.
 
-<sup>2</sup> The prohibition on establishing a representative office of a foreign fund management company in accordance with Article 58 paragraph 2 of the FinIA[^40] applies exclusively to the office's activities in relation to the administration and management of investment funds.
+<sup>2</sup> The prohibition on establishing a representation of a foreign fund management company in accordance with Article 58 paragraph 2 of the FinIA[^46] applies exclusively to the representation's activities in relation to the administration and management of investment funds.
+
+<sup>3</sup> If a foreign financial institution establishes two or more representations in Switzerland, it must obtain authorisation for each representation.[^47]
+
+<sup>4</sup> The foreign financial institution must obtain approval from FINMA before closing a representation.[^48]
 
 # Chapter 3 Supervision
 
@@ -1179,17 +1191,19 @@ The representative office of a foreign financial institution that provides finan
 The supervisory organisation shall verify on an ongoing basis whether the entities under its supervision specifically:
 
 - a. satisfy the requirements of the FinIA;
-- b. observe the duties pursuant to the Anti-Money Laundering Act of 10 October 1997[^41] (AMLA);
-- c. observe the duties pursuant to the FinSA[^42] if they provide financial services in accordance with Article 3 letter c FinSA;
-- d. observe the duties pursuant to the CISA[^43] if they perform activities falling under the CISA.
+- b. observe the duties pursuant to the Anti-Money Laundering Act of 10 October 1997[^49] (AMLA);
+- c. observe the duties pursuant to the FinSA[^50] if they provide financial services in accordance with Article 3 letter c FinSA;
+- d. observe the duties pursuant to the CISA[^51] if they perform activities falling under the CISA.
 
 <sup>2</sup> FINMA shall provide the supervisory organisations with guidelines for auditing and supervision. In particular, it shall set down for the supervisory organisations a system of risk assessment as well as minimum requirements to be met by the supervision concept. It shall consult with the supervisory organisations beforehand.
 
-<sup>3</sup> Audit actions and their findings shall be recorded in audit reports. Audit reports shall be published in an official language. Exemptions through audit firms in accordance with Article 43*k* FINMASA[^44] require the consent of the supervisory organisation.
+<sup>3</sup> Audit actions and their findings shall be recorded in audit reports. Audit reports shall be published in an official language. Exemptions through audit firms in accordance with Article 43*k* FINMASA[^52] require the consent of the supervisory organisation.
 
 <sup>4</sup> If the supervisory organisation supervises a financial institution whose activity requires a higher authorisation level on exceeding thresholds, the supervisory organisation will monitor compliance with these thresholds and notify FINMA and the financial if they are exceeded.
 
 <sup>5</sup> The issuance of rulings is reserved to FINMA. FINMA shall intervene in the ongoing supervision by the supervisory organisation if this is necessary to enforce the financial market acts in accordance with Article 1 paragraph 1 FINMASA.
+
+<sup>6</sup> If managers of collective assets or fund management companies act as trustees, FINMA shall exercise day-to-day supervision over their activities. The same audit firm shall be appointed auditor as for activities as a manager of collective assets or fund management company under Article 63 paragraph 1 FinIA.[^53]
 
 ###### Art. 85 Coordination of supervisory activities (Art. 5 and 62 FinIA)
 
@@ -1199,7 +1213,7 @@ With respect to the supervision of portfolio managers and trustees, FINMA and th
 
 Where the supervisory organisation does not itself conduct the audit of supervised entities, it will ensure that:
 
-- a. the appointed audit firm is correctly mandated and authorised in accordance with Article 43*k* FINMASA[^45];
+- a. the appointed audit firm is correctly mandated and authorised in accordance with Article 43*k* FINMASA[^54];
 - b. the appointed audit firm implements the guidelines provided by FINMA;
 - c. the areas audited and the corresponding depths of audit of risk assessments are commensurate with its supervision concept; and
 - d. it is informed immediately of any irregularities.
@@ -1223,9 +1237,9 @@ Where the supervisory organisation does not itself conduct the audit of supervis
 The audit firm shall verify whether the entities under its supervision specifically:
 
 - a. satisfy the requirements of the FinIA;
-- b. observe the duties pursuant to the AMLA[^46];
-- c. observe the duties pursuant to the FinSA[^47] if it provides financial services in accordance with Article 3 letter c FinSA;
-- d. observe the duties pursuant to the CISA[^48] if they perform activities falling under the CISA.
+- b. observe the duties pursuant to the AMLA[^55];
+- c. observe the duties pursuant to the FinSA[^56] if it provides financial services in accordance with Article 3 letter c FinSA;
+- d. observe the duties pursuant to the CISA[^57] if they perform activities falling under the CISA.
 
 <sup>2</sup> Supervised entities for which the audit firm submits an annual risk analysis are exempted from the duty to report on their business activity's compliance in accordance with Article 63 paragraph 3 FinIA.
 
@@ -1237,7 +1251,7 @@ The audit firms of supervised entities which cooperate in accordance with Articl
 
 ###### Art. 90
 
-Article 24 BankA[^49] applies by analogy to fund management companies and securities firms.
+Article 24 BankA[^58] applies by analogy to fund management companies and securities firms.
 
 # Chapter 4 Final Provisions
 
@@ -1249,7 +1263,7 @@ The repeal and amendment of other legislative instruments are set out in the Ann
 
 <sup>1</sup>
 
-Portfolio managers and trustees which until entry into force of the FinIA were supervised by FINMA as financial intermediaries directly subordinated to it pursuant to the AMLA[^50] are no longer required to be affiliated to a self-regulatory organisation in accordance with Article 24 AMLA if, within one year of entry into force of the FinIA, they:
+Portfolio managers and trustees which until entry into force of the FinIA were supervised by FINMA as financial intermediaries directly subordinated to it pursuant to the AMLA[^59] are no longer required to be affiliated to a self-regulatory organisation in accordance with Article 24 AMLA if, within one year of entry into force of the FinIA, they:
 
 - a. receive confirmation from a supervisory organisation that they are subject to supervision in accordance with Article 7 paragraph 2 FinIA; and
 - b. submit an authorisation application to FINMA.
@@ -1265,7 +1279,7 @@ They shall submit a report on their business activity's compliance with the prov
 
 <sup>1</sup> Article 5 paragraph 2 FinIA is not applicable to financial institutions which on entry into force of the FinIA are already entered in the commercial register.
 
-<sup>2</sup> Financial institutions which provide services in accordance with the FinSA[^51] must be affiliated to the ombudsman's office within six months of the Federal Department of Finance recognising or establishing for them an ombudsman's office in accordance with Article 84 FinSA. The period is deemed met on submission of the application.
+<sup>2</sup> Financial institutions which provide services in accordance with the FinSA[^60] must be affiliated to the ombudsman's office within six months of the Federal Department of Finance recognising or establishing for them an ombudsman's office in accordance with Article 84 FinSA. The period is deemed met on submission of the application.
 
 <sup>3</sup> Financial institutions that have their registered office abroad and by reason of a branch or representation in Switzerland already hold authorisation are not required to submit a new application for authorisation. They must satisfy the legal requirements within one year of entry into force.
 
@@ -1273,7 +1287,7 @@ They shall submit a report on their business activity's compliance with the prov
 
 <sup>5</sup> Article 77 paragraph 3 is not applicable to branches which on entry into force of the FinIA are already entered in the commercial register.
 
-<sup>6</sup> Exemptions granted by FINMA based on Article 18 paragraph 3 CISA[^52] in the version of 28 September 2012[^53] to managers of collective investment schemes remain valid under Article 7 of the present Ordinance.
+<sup>6</sup> Exemptions granted by FINMA based on Article 18 paragraph 3 CISA[^61] in the version of 28 September 2012[^62] to managers of collective investment schemes remain valid under Article 7 of the present Ordinance.
 
 ###### Art. 94 Commencement
 
@@ -1287,13 +1301,13 @@ Annex
 
 I
 
-The Stock Exchange Ordinance of 2 December 1996[^54] is repealed.
+The Stock Exchange Ordinance of 2 December 1996[^63] is repealed.
 
 II
 
 The legislative instruments below are amended as follows:
 
-…[^55]
+…[^64]
 
 [^1]: SR 954.1
 [^2]: SR 210
@@ -1313,40 +1327,49 @@ The legislative instruments below are amended as follows:
 [^16]: Amended by No I 7 of the O of 18 June 2021 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 400).
 [^17]: SR 220
 [^18]: SR 220
-[^19]: SR 220
-[^20]: SR 220
-[^21]: SR 951.31
+[^19]: Inserted by Annex No 8 of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
+[^20]: Amended by Annex No 8 of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
+[^21]: SR 220
 [^22]: SR 220
-[^23]: SR 951.31
-[^24]: SR 952.03
-[^25]: SR 220
-[^26]: SR 951.31
-[^27]: SR 951.311
-[^28]: SR 950.1
+[^23]: Amended by Annex No 8 of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
+[^24]: Amended by Annex No 8 of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
+[^25]: SR 951.31
+[^26]: Inserted by Annex No 8 of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
+[^27]: SR 220
+[^28]: SR 951.31
 [^29]: SR 952.03
-[^30]: Inserted by No I 7 of the O of 18 June 2021 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 400).
-[^31]: SR 952.02
-[^32]: SR 952.06
-[^33]: SR. 952.02
-[^34]: Term in accordance with No I 7 of the O of 18 June 2021 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 400). This amendment has been taken into account only in the provisions mentioned in the AS.
-[^35]: SR 958.1
-[^36]: The correction of 26 Aug. 2022 concerns the French text only (AS 2022 470).
-[^37]: SR 950.1
-[^38]: Amended by No I 7 of the O of 18 June 2021 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 400).
-[^39]: SR 950.1
-[^40]: SR 954.1
-[^41]: SR 955.0
-[^42]: SR 950.1
-[^43]: SR 951.31
-[^44]: SR 956.1
-[^45]: SR 956.1
-[^46]: SR 955.0
-[^47]: SR 950.1
-[^48]: SR 951.31
-[^49]: SR 952.0
-[^50]: SR 955.0
-[^51]: SR 950.1
-[^52]: SR 951.31
-[^53]: AS 2013 585
-[^54]: [AS 1997 85, 2044 Art. 2; 2004 2781; 2005 4849 No III; 2006 4307 Annex 7 No 2; 2008 5363 Annex No 9; 2012 5441 Annex 6 No 3; 2013 1111; 2014 1269 Annex 2 No 6, 2321 Annex 4 No 2, 4295 Annex No 4; 2015 5413 Annex 1 No 12; 2017 3715 No III]
-[^55]: The amendments may be consulted under AS 2019 4633.
+[^30]: SR 220
+[^31]: Amended by Annex No 8 of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
+[^32]: SR 951.31
+[^33]: SR 951.311
+[^34]: SR 950.1
+[^35]: SR 952.03
+[^36]: Inserted by No I 7 of the O of 18 June 2021 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 400).
+[^37]: SR 952.02
+[^38]: SR 952.06
+[^39]: SR. 952.02
+[^40]: Term in accordance with No I 7 of the O of 18 June 2021 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 400). This amendment has been taken into account only in the provisions mentioned in the AS.
+[^41]: SR 958.1
+[^42]: The correction of 26 Aug. 2022 concerns the French text only (AS 2022 470).
+[^43]: SR 950.1
+[^44]: Amended by No I 7 of the O of 18 June 2021 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 400).
+[^45]: SR 950.1
+[^46]: SR 954.1
+[^47]: Inserted by Annex No 8 of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
+[^48]: Inserted by Annex No 8 of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
+[^49]: SR 955.0
+[^50]: SR 950.1
+[^51]: SR 951.31
+[^52]: SR 956.1
+[^53]: Inserted by Annex No 8 of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
+[^54]: SR 956.1
+[^55]: SR 955.0
+[^56]: SR 950.1
+[^57]: SR 951.31
+[^58]: SR 952.0
+[^59]: SR 955.0
+[^60]: SR 950.1
+[^61]: SR 951.31
+[^62]: AS 2013 585
+[^63]: [AS 1997 85, 2044 Art. 2; 2004 2781; 2005 4849 No III; 2006 4307 Annex 7 No 2; 2008 5363 Annex No 9; 2012 5441 Annex 6 No 3; 2013 1111; 2014 1269 Annex 2 No 6, 2321 Annex 4 No 2, 4295 Annex No 4; 2015 5413 Annex 1 No 12; 2017 3715 No III]
+[^64]: The amendments may be consulted under AS 2019 4633.
