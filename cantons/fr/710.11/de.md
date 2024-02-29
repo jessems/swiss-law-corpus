@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233382/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/251661/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.11
 Ausführungsreglement zum Raumplanungs- und Baugesetz
 (RPBR)
-vom 01.12.2009 (Fassung in Kraft getreten am 01.01.2024)
+vom 01.12.2009 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Raumplanungs- und Baugesetz vom 2. Dezember 2008
@@ -99,7 +99,10 @@ sie die Akten mit ihrem Gutachten und den kommunalen Verfügungen der
 Direktion zu.
 2
 
-1.2 Befähigung (Art. 8 RPBG)
+1.2
+
+Befähigung (Art. 8 RPBG)
+
 Art. 5
 Raumplanung
 1
@@ -140,12 +143,15 @@ Die im Sinne von Absatz 1 und 2 befugten Personen teilen dem Amt die erforderlic
 3
 
 2
-2.1
 
 Raumplanung
-Kantonalplanung (Art. 12 ff. RPBG)
 
-2.1.1 Kantonaler Richtplan (Art. 13 ff. RPBG)
+2.1
+2.1.1
+
+Kantonalplanung (Art. 12 ff. RPBG)
+Kantonaler Richtplan (Art. 13 ff. RPBG)
+
 Art. 8
 Grundlagen (Art. 16 RPBG)
 1
@@ -259,7 +265,10 @@ der dem Grossen Rat zur Information vorgelegt wird.
 Wenn die Ausarbeitung eines neuen Projektblatts über ein Vorhaben gemäss
 Absatz 1 eine Änderung der Ziele oder Grundsätze laut dem kantonalen
 Richtplan erfordert, folgt diese dem ordentlichen Verfahren nach den Artikeln 10–14.
-2.1.2 Kantonale Nutzungspläne (Art. 20 ff. RPBG)
+2.1.2
+
+Kantonale Nutzungspläne (Art. 20 ff. RPBG)
+
 Art. 15
 Verfahren (Art. 21 RPBG)
 1
@@ -335,7 +344,8 @@ Art. 20
 Katastergrundlagenplan
 1
 Die notwendigen Katastergrundlagenpläne zur Ausarbeitung von Orts- und
-Detailbebauungsplänen werden von patentierten Geometerinnen und Geometern erstellt und nachgeführt.
+Detailbebauungsplänen werden ausgehend von den Geodaten der amtlichen
+Vermessung erstellt und nachgeführt.
 Art. 21
 Erläuternder Bericht (Art. 39 Abs. 2 RPBG)
 1
@@ -411,7 +421,7 @@ Gemeindereglement (Art. 60 RPBG) – Allgemein
 Die Vorschriften des Gemeindereglements bestimmen namentlich:
 a) für jede Zone den Charakter sowie den Zonenzweck;
 b) die Ziele, die mit den im Rahmen des Zonennutzungsplans obligatorisch erklärten Detailbebauungsplänen erreicht werden sollen;
-c) die Möglichkeiten, die Einschränkungen und Bauerverbote wie auch die
+c) die Möglichkeiten, die Einschränkungen und Bauverbote wie auch die
 anderen Einschränkungen des Eigentumsrechts;
 d) die Bodennutzungsdichte;
 e) die Bauweise und die Ausmasse der Bauten;
@@ -603,7 +613,10 @@ anfechtbar sind, bei dieser Behörde Beschwerde geführt werden kann.
 
 Raumplanungs- und Baugesetz – R
 
-2.4 Baulandumlegung und Grenzbereinigung (Art. 105 ff. RPBG)
+2.4
+
+Baulandumlegung und Grenzänderung (Art. 105 ff. RPBG)
+
 Art. 37
 Vorbereitungsarbeiten (Art. 106 und 107 RPBG)
 1
@@ -687,6 +700,7 @@ aufheben oder ändern, soweit dies für die Umlegung oder Erschliessung erforder
 5
 Die Kommission prüft die Einsprachen, die sich aus den öffentlichen Auflagen nach Artikel 109 RPBG ergeben haben, und hört vor dem Entscheid die
 Einsprechenden an.
+
 15
 
 710.11
@@ -699,8 +713,8 @@ Verwirklicht die Genossenschaft die Erschliessungen, so können die Statuten die
 Art. 42
 Organisation der Genossenschaft – Fachpersonen
 1
-Die Generalversammlung bezeichnet eine patentierte Geometerin oder einen
-patentierten Geometer und so weit nötig eine Ingenieurin oder einen Ingenieur und eine Planerin oder einen Planer als Fachpersonen.
+Die Generalversammlung bezeichnet eine patentierte Ingenieur-Geometerin
+oder einen patentierten Ingenieur-Geometer und soweit nötig eine Ingenieurin oder einen Ingenieur und eine Planerin oder einen Planer als Fachpersonen.
 2
 Den Fachpersonen kommt in der Schätzungskommission nur eine beratende
 Stimme zu.
@@ -732,7 +746,6 @@ Die Landabtretung für öffentliche Anlagen und Bauwerke, die nicht überwiegend
 eine Entschädigung. Vorbehalten bleibt der Fall, wo das öffentliche Gemeinwesen Eigentümer des Landes innerhalb des Umlegungsperimeters ist.
 2
 Das für die Erschliessungsanlagen vorbehaltene Land wird der Eigentümerschaft zugeteilt, wenn es nicht sofort vom öffentlichen Gemeinwesen übernommen wird.
-
 16
 
 710.11
@@ -1044,8 +1057,14 @@ notwendigen Entlastungen vor.
 2
 Bei Veräusserung eines gemeinschaftlichen Eigentums und bei teilweiser
 Bezahlung der Abgabe beantragt die KSTV beim Grundbuchamt die Herabsetzung des Hypothekarkapitals.
-3 Bauten
-3.1 Bauvorschriften (Art. 119 ff. RPBG)
+3
+
+Bauten
+
+3.1
+
+Bauvorschriften (Art. 119 ff. RPBG)
+
 3.1.1
 
 Allgemeines (Art. 119 und 120 RPBG)
@@ -1076,18 +1095,15 @@ Art. 53
 Änderung der Grenzen und Teilung einer Parzelle
 1
 Bei der Erstellung eines Änderungs- oder Teilungsverbals für eine Parzelle
-in der Bauzone vergewissert sich der patentierte Geometer oder die patentierte Geometerin, dass die Zonen- und Bauvorschriften eingehalten werden.
-Dazu hört sie oder er vorgängig die Gemeinde an.
+in der Bauzone vergewissert sich die patentierte Ingenieur-Geometerin oder
+der patentierte Ingenieur-Geometer, dass die Zonen- und Bauvorschriften
+eingehalten werden. Dazu hört sie oder er vorgängig die Gemeinde an.
 2
 Wenn eine Übertragung der Ausnützung gleichzeitig mit einer Änderung
-oder Teilung der Parzelle geplant wird, erstellen die betroffenen Eigentümer
-dazu eine Vereinbarung. Die patentierte Geometerin oder der patentierte
-Geometer unterbreitet diese Vereinbarung mit dem Verbalplan der Gemeinde
-zur Begutachtung. Bei einem günstigen Gutachten der Gemeinde erstellt die
-Geometerin oder der Geometer das Verbal und stellt den Antrag für eine Eintragung der Vereinbarung in das Grundbuch. Sie oder er legt dem Verbal die
-Vereinbarung, den Verbalplan und das Gemeindegutachten in drei Exemplaren bei. Sobald das Grundbuchamt die Eintragung vorgenommen hat, übermittelt die Geometerin oder der Geometer ein Exemplar der Vereinbarung
-mit dem Verbalplan und dem Gemeindegutachten an das Oberamt und ein
-weiteres Exemplar an das BRPA.
+oder Teilung der Parzelle geplant wird, erstellen die betroffenen Eigentümerinnen oder Eigentümer dazu eine Vereinbarung. Die patentierte IngenieurGeometerin oder der patentierte Ingenieur-Geometer unterbreitet diese Vereinbarung mit dem Verbalplan der Gemeinde zur Begutachtung. Bei einem
+günstigen Gutachten der Gemeinde erstellt die patentierte Ingenieur-Geometerin oder der patentierte Ingenieur-Geometer das Verbal und meldet die Vereinbarung zur Eintragung im Grundbuch an. Sie oder er legt dem Verbal die
+Vereinbarung, den Verbalplan und das Gemeindegutachten in drei Exemplaren bei. Sobald das Grundbuchamt die Eintragung vorgenommen hat, übermittelt die patentierte Ingenieur-Geometerin oder der patentierte IngenieurGeometer ein Exemplar der Vereinbarung mit dem Verbalplan und dem
+Gemeindegutachten an das Oberamt und ein weiteres Exemplar an das BRPA.
 3.1.2
 
 Bauweise und Wohnhausarten (Art.124 RPBG)
@@ -1328,7 +1344,10 @@ Gemeinschaftsräume
 Mehrfamilienhäuser nach Artikel 57 müssen über Gemeinschaftsräume, wie
 Waschküchen, Trockenräume, Keller, Ablageräume (für Fahrräder, Kinderwagen…), verfügen, die im Verhältnis zur Grösse dieser Mehrfamilienhäuser
 stehen.
-3.1.5 Zugang für Menschen mit Behinderungen (Art. 129 RPBG)
+3.1.5
+
+Zugang für Menschen mit Behinderungen (Art. 129 RPBG)
+
 Art. 74
 1
 Werke, für die Artikel 129 RPBG gilt, müssen entsprechend den anwendbaren technischen Normen für ein behindertengerechtes Bauen konzipiert werden.
@@ -1398,8 +1417,7 @@ Ziffern – Geschossflächenziffer (Ziff. 8.2 Anhang IVHB)
 In Wohnzonen mit offener Bauweise darf die Geschossflächenziffer gemäss
 Gemeindereglement nicht unter 0,6 sein.
 2
-In Arbeitszonen, für die keine Baumassenziffer gilt (Ziff. 8.3 Anhang
-IVHB), darf die Geschossflächenziffer nicht unter 0,75 sein.
+In Arbeitszonen, für die keine Baumassenziffer gilt (Ziff. 8.3 Anhang IVHB), darf die Geschossflächenziffer nicht unter 0,75 sein.
 3
 In Zonen mit offener Bauweise kann das Gemeindereglement auf die Festlegung der Geschossflächenziffer verzichten, sofern die anderen Vorschriften
 genügen.
@@ -1483,7 +1501,10 @@ gewährt.
 
 Raumplanungs- und Baugesetz – R
 
-3.2 Baubewilligung
+3.2
+
+Baubewilligung
+
 3.2.1
 
 Bewilligungspflicht und Befreiung von der Bewilligung, anwendbares
@@ -1610,6 +1631,7 @@ verändern;
 b) kleinere Nebenanlagen wie Parabolantennen, nicht überdachte Gartenterrassen, private Gartenkamine, private Kinderspielplätze und
 Schwimmbäder mit saisonalem Charakter, die bei Saisonende wieder
 abgebaut werden;
+
 35
 
 710.11
@@ -1692,6 +1714,7 @@ Sämtliche Bestandteile des Gesuchs müssen elektronisch erfasst und mit
 Hilfe der Anwendung für das Baubewilligungsverfahren eingereicht werden.
 3
 Das Gesuch muss ebenfalls in Papierform eingereicht werden. Die Direktion legt in einer Richtlinie die Anzahl der in Papierform einzureichenden Dossiers fest.
+
 37
 
 710.11
@@ -1828,6 +1851,7 @@ Entscheide
 Die zuständige Baubewilligungsbehörde entscheidet unverzüglich über das
 Gesuch und behält die Entschädigung Dritter und die zivilrechtlichen Streitigkeiten dem Gericht vor. Sie befindet in einem gesonderten Entscheid über
 die unerledigten Einsprachen.
+
 40
 
 710.11
@@ -2023,7 +2047,10 @@ Im Falle einer Änderung des Reglements ist dieses der Direktion zur Validierung
 2
 3
 
-3.4 Baupolizei (Art. 165 und 166 RPBG)
+3.4
+
+Baupolizei (Art. 165 und 166 RPBG)
+
 Art. 110 Arbeitsausführung
 1
 Die Arbeiten können nicht begonnen werden, bevor die Baubewilligung erteilt worden ist. Die Artikel 144 und 150 Abs. 3 RPBG bleiben vorbehalten.
@@ -2044,10 +2071,11 @@ Die Gemeindebehörde und die Organe nach Artikel 165 RPBG können die
 Mitarbeit eines qualifizierten Dritten in Anspruch nehmen.
 5
 Für Bauten an der Grundstücksgrenze oder Bauten, bei denen der gesetzliche oder reglementarische Abstand genau eingehalten oder unterschritten
-wird, muss das Schnürgerüst von einer offiziellen Geometerin oder einem offiziellen Geometer kontrolliert werden.
+wird, muss das Schnürgerüst von einer patentierten Ingenieur-Geometerin
+oder einem patentierten Ingenieur-Geometer kontrolliert werden
 6
 Die Vertreterinnen und Vertreter der Gemeinde- oder Kantonsbehörde sind
-jederzeit zum Betreten der Baustelle berechtigt; auf Verlangen muss die Bauherrschaft den Kontrollen beiwohnen oder sich vertreten lassen.
+jederzeit zum Betreten der Baustelle berechtigt; auf Verlangen muss die Bau herrschaft den Kontrollen beiwohnen oder sich vertreten lassen.
 7
 Nach Abschluss der Bauarbeiten hat die Bauherrschaft das Gelände innert
 nützlicher Frist instand zu stellen.
@@ -2062,11 +2090,11 @@ Art. 111 Wiederherstellung der Marksteine und Fixpunkte
 1
 Besteht aufgrund der Wiederherstellung der Marksteine und Fixpunkte die
 Gefahr, dass die Aushändigung des Übereinstimmungsnachweises verzögert
-wird, so muss die Gemeinde von der Eigentümerin oder vom Eigentümer
-eine Erklärung verlangen, wonach die oder der mit der Kontrolle des Schnürgerüstes beauftragte Geometerin oder Geometer diese Arbeiten ausführen
-wird.
+wird, so muss die Gemeinde von der Eigentümerin oder vom Eigentümer eine Erklärung verlangen, wonach die oder der mit der Kontrolle des Schnürgerüstes beauftragte patentierte Ingenieur-Geometerin oder Ingenieur-Geometer
+diese Arbeiten ausführen wird.
 2
-Die Gemeinde wird von der Geometerin oder vom Geometer über die Beendigung der Arbeiten benachrichtigt.
+Die Gemeinde wird von der patentierten Ingenieur-Geometerin oder vom
+patentierten Ingenieur-Geometer über die Beendigung der Arbeiten benachrichtigt.
 Art. 112 Mitteilung des Übereinstimmungsnachweises (Art. 166 RPBG)
 1
 Der Übereinstimmungsnachweis muss der Gemeinde, dem BRPA, der
@@ -2075,7 +2103,10 @@ dem Amt für Kulturgüterschutz übergeben werden.
 2
 Für Bauten nach Artikel 168 RPBG muss der Nachweis vor Erteilung der
 Bezugsbewilligung übergeben werden.
-4 Schlussbestimmungen
+4
+
+Schlussbestimmungen
+
 Art. 113 Eintragung im REG
 1
 Personen, die noch nicht in den Registern A oder B des REG eingetragen
@@ -2712,6 +2743,14 @@ Beschluss
 12.12.2023
 12.12.2023
 12.12.2023
+20.02.2024
+20.02.2024
+20.02.2024
+20.02.2024
+20.02.2024
+20.02.2024
+20.02.2024
+20.02.2024
 
 Berührtes Element
 Art. 87 Abs. 2, b)
@@ -2723,6 +2762,14 @@ Art. 87 Abs. 2, g)
 Art. 87 Abs. 3
 Art. 89 Abs. 4
 Art. 113a
+Art. 20 Abs. 1
+Abschnitt 2.4
+Art. 42 Abs. 1
+Art. 53 Abs. 1
+Art. 53 Abs. 2
+Art. 110 Abs. 5
+Art. 111 Abs. 1
+Art. 111 Abs. 2
 
 Änderungstyp
 eingefügt
@@ -2734,6 +2781,14 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 01.01.2024
@@ -2745,6 +2800,14 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
 
 Quelle (ASF seit 2002)
 2023_119
@@ -2756,6 +2819,14 @@ Quelle (ASF seit 2002)
 2023_119
 2023_119
 2023_119
+2024_017
+2024_017
+2024_017
+2024_017
+2024_017
+2024_017
+2024_017
+2024_017
 
 Inkrafttreten
 01.01.2010
@@ -2764,12 +2835,15 @@ Inkrafttreten
 01.07.2014
 01.01.2018
 01.01.2019
+01.03.2024
 01.01.2023
 01.01.2023
 01.01.2018
 01.01.2018
 01.01.2024
 01.01.2018
+01.03.2024
+01.03.2024
 01.01.2018
 01.01.2024
 01.01.2024
@@ -2783,17 +2857,6 @@ Inkrafttreten
 01.01.2024
 01.01.2018
 01.01.2024
-01.01.2024
-01.01.2018
-01.01.2024
-01.01.2024
-01.01.2018
-01.01.2019
-01.01.2024
-01.01.2019
-01.01.2018
-01.01.2018
-01.01.2018
 
 Quelle (ASF seit 2002)
 2009_133
@@ -2802,12 +2865,15 @@ Quelle (ASF seit 2002)
 2014_052
 2017_114
 2018_113
+2024_017
 2022_147
 2022_147
 2017_114
 2017_114
 2023_119
 2017_114
+2024_017
+2024_017
 2017_114
 2023_119
 2023_119
@@ -2821,17 +2887,6 @@ Quelle (ASF seit 2002)
 2023_119
 2017_114
 2023_119
-2023_119
-2017_114
-2023_119
-2023_119
-2017_114
-2018_113
-2023_119
-2018_113
-2017_114
-2017_114
-2017_114
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -2841,12 +2896,15 @@ Art. 2
 Art. 3
 Art. 6
 Art. 14a
+Art. 20 Abs. 1
 Art. 24 Abs. 2, a)
 Art. 24 Abs. 2, a)bis
 Art. 25
 Art. 27a
 Art. 30a
 Art. 36
+Abschnitt 2.4
+Art. 42 Abs. 1
 Abschnitt 2.5
 Abschnitt 2.5
 Art. 51bis
@@ -2860,6 +2918,73 @@ Art. 51b
 Art. 51bbis
 Art. 51c
 Art. 51c
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+eingefügt
+eingefügt
+Titel geändert
+
+Beschluss
+01.12.2009
+18.03.2022
+10.12.2014
+27.05.2014
+11.12.2017
+04.12.2018
+20.02.2024
+20.12.2022
+20.12.2022
+11.12.2017
+11.12.2017
+12.12.2023
+11.12.2017
+20.02.2024
+20.02.2024
+11.12.2017
+12.12.2023
+12.12.2023
+12.12.2023
+11.12.2017
+12.12.2023
+12.12.2023
+04.12.2018
+11.12.2017
+12.12.2023
+12.12.2023
+11.12.2017
+12.12.2023
+
+51
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+Berührtes Element
 Art. 51c Abs. 3
 Art. 51d
 Art. 51d
@@ -2871,94 +2996,13 @@ Art. 51e Abs. 1, a)
 Art. 51f
 Art. 51g
 Art. 51h
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-
-Beschluss
-01.12.2009
-18.03.2022
-10.12.2014
-27.05.2014
-11.12.2017
-04.12.2018
-20.12.2022
-20.12.2022
-11.12.2017
-11.12.2017
-12.12.2023
-11.12.2017
-11.12.2017
-12.12.2023
-12.12.2023
-12.12.2023
-11.12.2017
-12.12.2023
-12.12.2023
-04.12.2018
-11.12.2017
-12.12.2023
-12.12.2023
-11.12.2017
-12.12.2023
-12.12.2023
-11.12.2017
-12.12.2023
-12.12.2023
-11.12.2017
-04.12.2018
-12.12.2023
-04.12.2018
-11.12.2017
-11.12.2017
-11.12.2017
-
-51
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-Berührtes Element
 Art. 51i
 Art. 51j
 Art. 51k
 Art. 51l
 Art. 53
+Art. 53 Abs. 1
+Art. 53 Abs. 2
 Art. 56
 Art. 59
 Art. 59 Abs. 1
@@ -2993,80 +3037,80 @@ Art. 85
 Art. 85 Abs. 1, a)
 Art. 85 Abs. 1, b)
 Art. 85 Abs. 1, b1)
-Art. 85 Abs. 1, d)
-Art. 85 Abs. 1, d)
-Art. 85 Abs. 1, d1)
-Art. 85 Abs. 1, e)
-Art. 85 Abs. 1, f1)
-Art. 85 Abs. 1, j)
-Art. 86 Abs. 1, d)
-Art. 87
-Art. 87
-Art. 87
-Art. 87 Abs. 1, a)
-Art. 87 Abs. 1, b)
-Art. 87 Abs. 1, b1)
 
 Änderungstyp
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
 Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
 
 Beschluss
 12.12.2023
+11.12.2017
+12.12.2023
+12.12.2023
+11.12.2017
+04.12.2018
+12.12.2023
+04.12.2018
+11.12.2017
+11.12.2017
+11.12.2017
+12.12.2023
 12.12.2023
 12.12.2023
 12.12.2023
 11.12.2017
+20.02.2024
+20.02.2024
 11.12.2017
 11.12.2017
 20.12.2022
@@ -3101,28 +3145,28 @@ Beschluss
 12.12.2023
 12.12.2023
 12.12.2023
-05.11.2019
-12.12.2023
-12.12.2023
-12.12.2023
-12.12.2023
-12.12.2023
-20.12.2022
-10.12.2014
-27.06.2017
-12.12.2022
-12.12.2023
-12.12.2023
-12.12.2023
 
 52
 
 Inkrafttreten
 01.01.2024
+01.01.2018
+01.01.2024
+01.01.2024
+01.01.2018
+01.01.2019
+01.01.2024
+01.01.2019
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2024
 01.01.2024
 01.01.2024
 01.01.2024
 01.01.2018
+01.03.2024
+01.03.2024
 01.01.2018
 01.01.2018
 01.01.2023
@@ -3154,29 +3198,29 @@ Inkrafttreten
 01.01.2015
 01.09.2017
 01.01.2018
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2020
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2023
-01.01.2015
-01.09.2017
-01.01.2023
 01.01.2024
 01.01.2024
 01.01.2024
 
 Quelle (ASF seit 2002)
 2023_119
+2017_114
+2023_119
+2023_119
+2017_114
+2018_113
+2023_119
+2018_113
+2017_114
+2017_114
+2017_114
+2023_119
 2023_119
 2023_119
 2023_119
 2017_114
+2024_017
+2024_017
 2017_114
 2017_114
 2022_147
@@ -3211,24 +3255,24 @@ Quelle (ASF seit 2002)
 2023_119
 2023_119
 2023_119
-2019_095
-2023_119
-2023_119
-2023_119
-2023_119
-2023_119
-2022_147
-2014_100
-2017_060
-2022_129
-2023_119
-2023_119
-2023_119
 
 710.11
 
 Raumplanungs- und Baugesetz – R
 Berührtes Element
+Art. 85 Abs. 1, d)
+Art. 85 Abs. 1, d)
+Art. 85 Abs. 1, d1)
+Art. 85 Abs. 1, e)
+Art. 85 Abs. 1, f1)
+Art. 85 Abs. 1, j)
+Art. 86 Abs. 1, d)
+Art. 87
+Art. 87
+Art. 87
+Art. 87 Abs. 1, a)
+Art. 87 Abs. 1, b)
+Art. 87 Abs. 1, b1)
 Art. 87 Abs. 1, c1)
 Art. 87 Abs. 1, d)
 Art. 87 Abs. 1, e1)
@@ -3251,9 +3295,25 @@ Art. 89a
 Art. 94
 Art. 95
 Art. 98
+Art. 110 Abs. 5
+Art. 111 Abs. 1
+Art. 111 Abs. 2
 Art. 113a
 
 Änderungstyp
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
 eingefügt
 aufgehoben
 eingefügt
@@ -3276,9 +3336,25 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 
 Beschluss
+05.11.2019
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+20.12.2022
+10.12.2014
+27.06.2017
+12.12.2022
+12.12.2023
+12.12.2023
+12.12.2023
 12.12.2023
 12.12.2023
 12.12.2023
@@ -3301,11 +3377,27 @@ Beschluss
 10.12.2014
 27.05.2014
 19.06.2017
+20.02.2024
+20.02.2024
+20.02.2024
 12.12.2023
 
 53
 
 Inkrafttreten
+01.01.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2023
+01.01.2015
+01.09.2017
+01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2024
 01.01.2024
 01.01.2024
@@ -3328,9 +3420,25 @@ Inkrafttreten
 01.01.2015
 01.07.2014
 01.07.2017
+01.03.2024
+01.03.2024
+01.03.2024
 01.01.2024
 
 Quelle (ASF seit 2002)
+2019_095
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2022_147
+2014_100
+2017_060
+2022_129
+2023_119
+2023_119
+2023_119
 2023_119
 2023_119
 2023_119
@@ -3353,6 +3461,9 @@ Quelle (ASF seit 2002)
 2014_100
 2014_052
 2017_054
+2024_017
+2024_017
+2024_017
 2023_119
 
 710.11
