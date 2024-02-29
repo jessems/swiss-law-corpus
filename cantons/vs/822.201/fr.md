@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.201"
 title: "Reglement über die Ladenöffnung"
 lang: "fr"
-version: "2022-06-03"
-source: "https://lex.vs.ch/api/fr/texts_of_law/822.201/versions/3037/show_as_json"
+version: "2024-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/822.201/versions/3294/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18739"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Règlement<br>concernant l'ouverture des magasins \*
 
-du 23.10.2002 (état 03.06.2022)
+(RLOM)
+
+du 23.10.2002 (état 01.03.2024)
 
 Le Conseil d'Etat du Canton du Valais
 
@@ -122,7 +124,10 @@ ordonne:
 
 - a) \* Ayent: Anzère;
 - b) \* Evolène;
-- c) \* Hérémence: Les Masses;
+- c) \* Hérémence:
+  -  Les Masses,
+  -  Euseigne,
+  -  Grande-Dixence;
 - d) \* Mont-Noble;
 - e) \* Vex;
 - f) \* …
@@ -224,6 +229,11 @@ RCV BO/Abl. 19/2002
 | 25.05.2022 | 03.06.2022 | Préambule | modifié | RO/AGS 2022-040 |
 | 25.05.2022 | 03.06.2022 | Art. A1-1 al. 9, e) | modifié | RO/AGS 2022-040 |
 | 25.05.2022 | 03.06.2022 | Art. A1-1 al. 9, h) | introduit | RO/AGS 2022-040 |
+| 21.02.2024 | 01.03.2024 | Titre de l'acte législatif | modifié | RO/AGS 2024-023 |
+| 21.02.2024 | 01.03.2024 | Art. A1-1 al. 9, c) | modifié | RO/AGS 2024-023 |
+| 21.02.2024 | 01.03.2024 | Art. A1-1 al. 9, c), 1. | introduit | RO/AGS 2024-023 |
+| 21.02.2024 | 01.03.2024 | Art. A1-1 al. 9, c), 2. | introduit | RO/AGS 2024-023 |
+| 21.02.2024 | 01.03.2024 | Art. A1-1 al. 9, c), 3. | introduit | RO/AGS 2024-023 |
 
 # Tableau des modifications par disposition
 
@@ -231,6 +241,7 @@ RCV BO/Abl. 19/2002
 |---|---|---|---|---|
 | Acte législatif | 23.10.2002 | 01.11.2002 | première version | BO/Abl. 19/2002 |
 | Titre de l'acte législatif | 25.05.2022 | 03.06.2022 | modifié | RO/AGS 2022-040 |
+| Titre de l'acte législatif | 21.02.2024 | 01.03.2024 | modifié | RO/AGS 2024-023 |
 | Préambule | 25.05.2022 | 03.06.2022 | modifié | RO/AGS 2022-040 |
 | Art. A1-1 al. 2, d) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
 | Art. A1-1 al. 2, e) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
@@ -258,6 +269,10 @@ RCV BO/Abl. 19/2002
 | Art. A1-1 al. 9, a) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
 | Art. A1-1 al. 9, b) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
 | Art. A1-1 al. 9, c) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 9, c) | 21.02.2024 | 01.03.2024 | modifié | RO/AGS 2024-023 |
+| Art. A1-1 al. 9, c), 1. | 21.02.2024 | 01.03.2024 | introduit | RO/AGS 2024-023 |
+| Art. A1-1 al. 9, c), 2. | 21.02.2024 | 01.03.2024 | introduit | RO/AGS 2024-023 |
+| Art. A1-1 al. 9, c), 3. | 21.02.2024 | 01.03.2024 | introduit | RO/AGS 2024-023 |
 | Art. A1-1 al. 9, d) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
 | Art. A1-1 al. 9, e) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
 | Art. A1-1 al. 9, e) | 25.05.2022 | 03.06.2022 | modifié | RO/AGS 2022-040 |
