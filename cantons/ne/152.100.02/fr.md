@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.02"
 title: "Règlement d’organisation du Département de l’emploi et de la cohésion sociale"
 lang: "fr"
-version: "2021-07-05"
-source: "https://www.lexfind.ch/tolv/207732/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238367/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12243"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Règlement
 d’organisation du Département de l’emploi et de la
 cohésion sociale (RO-DECS)
 
+État au
+1er mars 2024
+
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'État et de l'administration cantonale
 (LCE), du 22 mars 19831) ;
@@ -30,15 +33,16 @@ arrête :
 Section 1 : Dispositions générales
 Tâches
 
-Article premier Le Département de l’emploi et de la cohésion sociale (DECS ;
+Article premier3) Le Département de l’emploi et de la cohésion sociale (DECS ;
 ci-après : le département) assume les tâches dévolues à l’État dans les
 domaines de l’emploi et de la lutte contre le chômage, de l’intégration
-professionnelle, de l’inclusion et de l’accompagnement des personnes vivant
-avec un handicap, des migrations, de l’intégration des étrangères et des
-étrangers, de la prévention du racisme, de la protection des travailleuses et des
-travailleurs, des assurances sociales fédérales AVS, AI et APG, des allocations
-familiales, ainsi qu'en matière d'action sociale, d'assurance-maladie, de lutte
-contre la violence domestique et de politique familiale et d'égalité.
+professionnelle et de l’insertion sociale, de l’inclusion et de l’accompagnement
+des personnes vivant avec un handicap, des migrations, de la cohésion
+multiculturelle, de la prévention du racisme et des autres formes de
+discriminations, de la protection des travailleuses et des travailleurs, des
+assurances sociales fédérales AVS, AI et APG, des allocations familiales, ainsi
+qu'en matière d'action sociale, d'assurance-maladie, de lutte contre la violence
+domestique et de politique familiale et d'égalité.
 
 Organisation
 
@@ -65,18 +69,20 @@ a) Centre neuchâtelois d'intégration professionnelle (CNIP) ;
 b) Caisse cantonale neuchâteloise d'assurance-chômage (CCNAC) ;
 c) Caisse cantonale neuchâteloise de compensation (CCNC) ;
 d) Office de l'assurance-invalidité (OAI).
+
+FO 2021 No 27
+1) RSN 152.100
+2) RSN 152.100.0
+3) Teneur selon A du 6 mars 2024 (FO 2024 N° 10) avec effet au 1 er mars 2024
+
+1
+
+152.100.02
 Rencontre des
 services
 
 Art. 3 1La cheffe ou le chef du département rencontre régulièrement les cheffe-s des services et des autres entités, sous forme de réunion générale ou
 individuelle.
-FO 2021 No 27
-1) RSN 152.100
-2) RSN 152.100.0
-
-1
-
-152.100.02
 2
 
 La ou le secrétaire général participe à ces réunions et assure la liaison entre la
@@ -110,7 +116,7 @@ c) la coordination des activités internes au département ;
 d) la coordination interdépartementale ;
 e) la planification, la direction et la coordination de la gestion financière en
 application de la loi sur les finances de l'État et des communes (LFinEC), du
-24 juin 20143) ;
+24 juin 20144) ;
 f) les tâches incombant au département en matière de ressources humaines ;
 g) la communication et l'information interne et externe en collaboration avec la
 chancellerie d'État ;
@@ -141,17 +147,17 @@ Dans ce but, et dans le respect des législations fédérales et cantonales, le
 service de l'emploi a notamment comme champ d’activité :
 a) l'élaboration, la mise en œuvre et l'évaluation de la politique de l'emploi et de
 sa stratégie ;
-b) le développement de relations étroites avec les employeurs, pour répondre à
-leurs besoins de compétences à court, moyen et long terme, en leur
-fournissant des conseils et en traitant efficacement leurs demandes ;
 
-3)
+4)
 
 2
 
 RSN 601
 
 152.100.02
+b) le développement de relations étroites avec les employeurs, pour répondre à
+leurs besoins de compétences à court, moyen et long terme, en leur
+fournissant des conseils et en traitant efficacement leurs demandes ;
 c) le concours à la préservation de l'emploi et au maintien de l'employabilité ;
 d) la mise en place d’actions permettant une intégration professionnelle
 réussie ;
@@ -205,12 +211,11 @@ Il a notamment comme champs d’activité :
 
 2
 
-a) la coordination de l'action sociale dans le canton ;
-b) la prévention des causes d'indigence et d'exclusion sociale ;
-
 3
 
 152.100.02
+a) la coordination de l'action sociale dans le canton ;
+b) la prévention des causes d'indigence et d'exclusion sociale ;
 c) la favorisation de l'autonomie et l'intégration sociale et professionnelle des
 personnes dans le besoin ;
 d) le conseil et la surveillance des autorités d'aide sociale.
@@ -251,7 +256,7 @@ les tâches et l'organisation interne des services.
 Abrogation
 
 Art. 13 Le règlement d’organisation du Département de l’économie et de
-l’action sociale (RO-DEAS), du 13 novembre 20134), est abrogé.
+l’action sociale (RO-DEAS), du 13 novembre 20135), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -264,7 +269,7 @@ Art. 14
 
 neuchâteloise.
 
-4)
+5)
 
 4
 
