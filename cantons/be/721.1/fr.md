@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "fr"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/236289/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236392/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les constructions (OC)
-du 06.03.1985 (état au 01.04.2023)
+du 06.03.1985 (état au 01.03.2024)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 144 de la loi du 9 juin 1985 sur les constructions (LC)1), 54 du
@@ -358,8 +358,7 @@ Art. 11d * Desserte par les transports publics
 1
 En cas de classement de terres cultivables en zone d’habitation, zone mixte
 ou zone centrale, les exigences en matière de desserte par les transports publics sont les suivantes:
-Surface du terrain classé en
-zone à bâtir
+Surface du terrain *
 
 Niveau de qualité de la desserte (NQTP)
 
@@ -386,48 +385,68 @@ au moins NQTP D
 En cas de classement de terres cultivables en zone d’activités ou en zone à
 bâtir d’un autre type, les exigences en matière de desserte par les transports
 publics sont les suivantes:
-Surface classée
+Surface du terrain et volume
+du trafic *
 
-Niveau de qualité de la desserte (NQTP)
+Niveau de qualité de la desserte (NQTP) *
 
 a
 
-zone d’activités jusqu’à 0,5 ha
+jusqu’à 0,5 ha *
 
 aucune exigence minimale
 
 b
 
-autre zone à bâtir peu fréquen- aucune exigence minimale
-tée
+de 0,5 à 1,0 ha sans volume
+important de trafic *
+
+au moins NQTP F *
 
 c
 
-zone d’activités de plus de 0,5
-ha
+de 0,5 à 1,0 ha avec volume
+important de trafic *
 
-au moins NQTP D
+au moins NQTP E *
 
 d
 
-autre zone à bâtir fréquentée
+plus que 1,0 ha sans volume
+important de trafic *
 
-au moins NQTP F
-
-3
-
-Les niveaux de qualité de la desserte (NQTP) sont décrits dans le plan directeur cantonal.
+au moins NQTP E *
 
 721.1
 
-8
+e*
 
+8
+Surface du terrain et volume
+du trafic *
+
+Niveau de qualité de la desserte (NQTP) *
+
+plus que 1,0 ha avec volume
+important de trafic
+
+au moins NQTP D
+
+2a
+
+En cas de classement de terres cultivables en zone d’activités, des dérogations aux exigences formulées à l’alinéa 2 sont possibles *
+a
+b
+
+pour l’agrandissement mesuré d’une entreprise existante ou
+pour un projet causant des perturbations dont l’emplacement, imposé par
+sa destination, est hors du rayon desservi par les transports publics.
+3
+Les niveaux de qualité de la desserte (NQTP) sont décrits dans le plan directeur cantonal.
 4
 
 Dans les communes du type d’espace «régions de collines et de montagne»,
-des dérogations aux exigences formulées aux alinéas 1 et 2 sont possibles. Au
-surplus, des exceptions ne sont admises que lorsque le classement dans le
-rayon desservi par les transports publics existant est exclu de par la loi.
+des dérogations aux exigences formulées aux alinéas 1 et 2 sont possibles. *
 Art. 11e * Utilisation provisoire de terres cultivables
 1
 Si des terres cultivables sont utilisées provisoirement, il convient de garantir
@@ -446,17 +465,21 @@ Sont notamment considérés comme des objectifs que le canton également
 estime importants au sens de l’article 30, alinéa 1bis, lettre a de l’ordonnance fédérale sur l’aménagement du territoire (OAT)1):
 a
 b
-c
-
-d
-
-e
 
 1)
 
 la mise en œuvre de projets désignés dans les plans sectoriels de la
 Confédération et du canton ou dans le plan directeur cantonal,
 la réalisation de projets d’infrastructure publics importants, au niveau régional au moins,
+
+RS 700.1
+
+9
+
+721.1
+
+c
+
 l’urbanisation dans les pôles d’urbanisation prioritaires, en particulier dans
 les pôles de développement cantonaux (PDE) et dans les secteurs prioritaires pour l’extension du milieu bâti désignés comme des éléments de
 coordination réglée dans une conception régionale des transports et de
@@ -469,11 +492,9 @@ la réalisation de projets ayant fait l’objet d’une coordination dans un pla
 directeur régional et qui revêtent de l’importance pour l’économie ou la
 politique régionales.
 
-RS 700.1
+d
 
-9
-
-721.1
+e
 
 Art. 11g * Compensation en cas d’utilisation de surfaces d’assolement
 1
@@ -506,6 +527,14 @@ Si le projet de construction devait altérer le paysage ou le milieu bâti envir
 
 Les prescriptions plus sévères de la commune, au sujet notamment des
 zones à protéger, sont réservées.
+1)
+
+RSB 721.0
+
+721.1
+
+10
+
 Art. 13 *
 
 Inventaires au sens de l'article 10d LC
@@ -517,18 +546,9 @@ dressés par les communes.
 2
 
 Le recensement archéologique est effectué par le service spécialisé du canton.
-
-1)
-
-RSB 721.0
-
-721.1
-
-10
-
 3
 
-Les inventaires désignent les objets pour lesquels l'inventaire a valeur d'inventaire cantonal (art. 22, al. 3 DPC1)). Il s'agit notamment: *
+Les inventaires désignent les objets pour lesquels l'inventaire a valeur d'inventaire cantonal (art. 22, al. 3 DPC2)). Il s'agit notamment: *
 a
 
 des monuments historiques déclarés «dignes de protection» dans le recensement architectural;
@@ -539,7 +559,7 @@ c
 des objets inventoriés dans le recensement archéologique.
 4
 Les inventaires visés dans la loi du 15 septembre 1992 sur la protection de la
-nature2) sont régis par les dispositions de ladite loi.
+nature3) sont régis par les dispositions de ladite loi.
 Art. 13a * 2 Publication
 1
 Les projets d'inventaires sont publiés par le service cantonal spécialisé et par
@@ -559,6 +579,16 @@ Les décisions visées au 2e alinéa doivent être publiées.
 
 Les communes et les personnes qui ont demandé que l'inventaire soit complété sont autorisées à adresser un recours à la Direction compétente en la
 matière. Le recours ne pourra invoquer que le caractère incomplet de l'inventaire. *
+2)
+3)
+
+RSB 725.1
+RSB 426.11
+
+11
+
+721.1
+
 Art. 13b * 3 Entrée en vigueur; droit à la consultation
 1
 Les inventaires entrent en vigueur au plus tôt au moment où ils sont publiés
@@ -568,17 +598,6 @@ selon l'article 13a, 3 e alinéa. *
 Ils sont publics et quiconque peut les consulter auprès de la commune, de la
 préfecture, du service cantonal spécialisé concerné ou de l'Office des affaires
 communales et de l'organisation du territoire.
-
-1)
-2)
-
-RSB 725.1
-RSB 426.11
-
-11
-
-721.1
-
 Art. 13c * 4 Effet
 1
 Les inventaires servent de base de planification dans le cadre de la procédure relative au plan d'affectation.
@@ -605,6 +624,11 @@ Le cas échéant, il conviendra d’édicter une zone réservée (art. 62 ss LC)
 
 Si des plans et prescriptions communaux qui incluent le contenu d’inventaires
 au sens de l’article 10d, alinéa 1 LC sont abrogés, les derniers inventaires établis ou approuvés par l’office cantonal spécialisé compétent (art. 13a) sont valables jusqu’à l’entrée en vigueur d’inventaires mis à jour.
+
+721.1
+
+12
+
 Art. 13e * Autres inventaires *
 1
 Les autres inventaires ou listes fédérales, cantonales et communales qui
@@ -614,19 +638,14 @@ sont également publics. Toute personne peut les consulter auprès du service
 compétent du canton ainsi qu'auprès des communes, lorsqu'il s'agit d'inventaires cantonaux ou communaux. *
 2
 
+Les inventaires de la Confédération sont notamment
+
 a
 b
 
-Les inventaires de la Confédération sont notamment
 l'inventaire fédéral des sites construits à protéger en Suisse (ISOS);
 l'inventaire fédéral des paysages, sites et monuments naturels d'importance nationale (IFP);
-
-721.1
-
-12
-
 c
-
 la liste des bâtiments qui sont placés sous la protection de la Confédération;
 d
 l'inventaire des voies de communication historiques de la Suisse (IVS).
@@ -658,17 +677,6 @@ cantonal spécialisé compétent (art. 22, 3e al. DPC). *
 Les communes peuvent prescrire que toute demande de permis de construire
 relative à un objet figurant dans un inventaire communal ou relative à une zone
 à protéger soit soumise à un service spécialisé. *
-4
-
-Dans le domaine des fouilles archéologiques, tout projet de construction qui
-entraîne des modifications du sol doit être soumis pour préavis au Service archéologique cantonal.
-Art. 15
-Modifications durables du paysage *
-1
-Les modifications durables du paysage, telles que l'aménagement ou l'aplanissement d'élévations, l'aménagement de plans d'eau, l'enlèvement de la
-couche végétale pour l'aménagement ou l'élargissement de pistes de ski, le
-maintien à ciel ouvert de carrières et de fosses, doivent être autorisées uniquement si elles n'altèrent pas durablement la nature et le paysage.
-
 1)
 2)
 
@@ -679,6 +687,16 @@ RSB 725.1
 
 721.1
 
+4
+
+Dans le domaine des fouilles archéologiques, tout projet de construction qui
+entraîne des modifications du sol doit être soumis pour préavis au Service archéologique cantonal.
+Art. 15
+Modifications durables du paysage *
+1
+Les modifications durables du paysage, telles que l'aménagement ou l'aplanissement d'élévations, l'aménagement de plans d'eau, l'enlèvement de la
+couche végétale pour l'aménagement ou l'élargissement de pistes de ski, le
+maintien à ciel ouvert de carrières et de fosses, doivent être autorisées uniquement si elles n'altèrent pas durablement la nature et le paysage.
 2
 
 Avant de rendre sa décision, l'autorité chargée de l'octroi du permis de
@@ -707,6 +725,17 @@ leur souveraineté, pour autant que les plans sectoriels cantonaux de la navigat
 
 Les eaux et les rives fermes sur lesquelles peuvent être autorisées des installations (art. 11, al. 4 LC) sont assimilées à des zones au sens de l'article 18
 de la loi fédérale du 22 juin 1979 sur l'aménagement du territoire (LAT)2). *
+
+1)
+2)
+
+RS 702.1
+RS 700
+
+721.1
+
+14
+
 Art. 17
 
 Antennes extérieures et autres
@@ -722,17 +751,7 @@ Un bâtiment ou un groupe de bâtiments formant un ensemble ne doit pas être
 télévision.
 3
 
-1)
-2)
-
 …*
-
-RS 702.1
-RS 700
-
-721.1
-
-14
 
 Art. 18
 2 Antennes collectives réceptrices de radio et télévision *
@@ -765,6 +784,11 @@ L'installation d'antennes extérieures permettant de recevoir des programmes
 supplémentaires peut être autorisée à titre exceptionnel, si la réception desdits
 programmes présente un intérêt qui prime la nécessité de protéger le paysage
 et les sites.
+
+15
+
+721.1
+
 Art. 18b * Directives *
 1
 L'Office des affaires communales et de l'organisation du territoire et l'Office de
@@ -780,11 +804,6 @@ Prescriptions déterminantes
 Les demandes de permis de construire pour des bâtiments et installations de
 nature particulière au sens des articles 19 et 20 de la loi sur les constructions
 doivent être examinées sur la base du plan de quartier édicté à leur effet.
-
-15
-
-721.1
-
 2
 
 Les dispositions du présent chapitre doivent être prises en considération dans
@@ -818,6 +837,11 @@ remplies.
 Ils doivent, sur demande de l'autorité communale, présenter le projet de plan
 de quartier et, si nécessaire, mettre celui-ci au point sur la base du rapport
 d'examen préalable présenté par l'Office des affaires communales et de l'organisation du territoire. *
+
+721.1
+
+16
+
 3
 
 Si le plan de quartier proposé n'est pas susceptible d'approbation, le conseil
@@ -832,15 +856,6 @@ Conditions générales
 Les bâtiments et installations de nature particulière doivent être compatibles
 avec les principes de l'aménagement local, notamment les plans d'affectation,
 d'équipement technique et de circulation.
-
-1)
-
-Abrogée par L du 16.3.1998 sur les communes; RSB 170.11
-
-721.1
-
-16
-
 2
 
 Ils ne doivent porter préjudice à aucun intérêt public prépondérant ni à un intérêt privé important qui ne puisse être complètement indemnisé par la compensation des charges (art. 30 et 31 LC).
@@ -869,7 +884,15 @@ maison-tour est visible. *
 Un plan d’aménagement des abords ou une autre documentation comparable doit attester que l’architecture de la maison-tour et l’agencement des espaces extérieurs ont fait l’objet d’un soin particulier. *
 2
 
+1)
+
 …*
+
+Abrogée par L du 16.3.1998 sur les communes; RSB 170.11
+
+17
+
+721.1
 
 3
 
@@ -887,11 +910,7 @@ Maisons en terrasses
 Sont réputés maisons en terrasses les bâtiments construits en gradins sur
 des terrains pentus et comportant, vus depuis le bas de la pente, plus de deux
 bâtiments en gradins. *
-
-17
 2
-
-721.1
 
 Le règlement de quartier doit au moins réglementer
 
@@ -913,10 +932,9 @@ mêmes dimensions;
 f
 le degré de l'affectation.
 Art. 24 *
+Art. 25
 
 …
-
-Art. 25
 
 Locaux destinés au commerce de détail
 1. Planification *
@@ -924,7 +942,11 @@ Locaux destinés au commerce de détail
 Les emplacements des locaux destinés au commerce de détail doivent être
 conformes aux principes applicables au milieu bâti qui sont fixés dans les plans
 directeurs et les plans d'affectation de la commune-siège, des communes voisines ainsi que de la région d’aménagement ou de la conférence régionale. *
+
+721.1
 2
+
+18
 
 Ils doivent être définis de telle sorte que *
 
@@ -948,11 +970,6 @@ moyen de transport public. *
 Cette exigence est réputée satisfaite lorsqu’une halte d'un moyen de transport
 public, desservie à intervalles brefs, est située à une distance n'excédant pas
 300 m (longueur du chemin) et que les piétons peuvent y accéder sans danger. *
-
-721.1
-
-18
-
 Art. 27
 3. Trafic des véhicules à moteur privés *
 1
@@ -982,6 +999,11 @@ installations techniques de circulation nécessité par l'existence du local
 destiné au commerce de détail.
 2
 Les prestations au sens des articles 142 ss de la loi sur les constructions, ainsi que la perception de contributions auprès des propriétaires fonciers, d'émoluments et de taxes de remplacement conformément aux dispositions applicables en la matière, sont réservées. *
+
+19
+
+721.1
+
 3
 
 Les communes peuvent conclure des conventions différentes à propos de
@@ -999,11 +1021,6 @@ requièrent une base dans un plan d'affectation.
 
 Les communes indiquent dans des plans d’affectation de quelle manière les
 principes de l'aménagement ainsi que les exigences de la législation sur la protection de l'environnement et des autres actes législatifs applicables sont respectés lors de l'enneigement technique de domaines skiables d'un seul tenant. *
-
-19
-
-721.1
-
 Art. 29b * Paysage
 1
 Les terrains modifiés pour la construction d'une installation doivent être rendus à l'agriculture conformément aux conditions locales en l'espace de
@@ -1035,6 +1052,10 @@ Art. 29d * Moment de l'enneigement technique
 1
 L’enneigement technique est admis du 15 octobre au 15 mars compris. *
 
+721.1
+
+20
+
 5 Extraction de matériaux et modifications de terrain *
 Art. 30
 
@@ -1060,10 +1081,6 @@ Art. 33
 
 Garantie concernant le rétablissement d’un état naturel *
 
-721.1
-
-20
-
 3
 
 Avant le début des opérations d'extraction de matériaux, le requérant doit
@@ -1087,6 +1104,11 @@ commination d'exécution par substitution.
 3
 
 La Direction des travaux publics et des transports exerce au nom du Conseilexécutif la haute surveillance de l'exploitation des lieux d'extraction de matériaux. Les compétences d'autres autorités de surveillance, notamment des organes de la police des constructions, de l'industrie, des forêts, de la construction des routes et des constructions hydrauliques, sont réservées. *
+
+21
+
+721.1
+
 Art. 34a *
 
 Modifications de terrain en dehors de la zone à bâtir, dossier de
@@ -1098,10 +1120,6 @@ En cas de modification de terrain en dehors de la zone à bâtir, les répercuss
 Si une modification de terrain est effectuée en dehors de la zone à bâtir sur
 une surface de 2000 m² ou plus et qu’elle a une incidence considérable sur les
 fonctions du sol, une conception de la protection du sol doit être remise. Celleci doit inclure un suivi pédologique.
-
-21
-
-721.1
 
 5a Lieux de décharge illicites *
 Art. 35
@@ -1131,6 +1149,11 @@ Par places collectrices des entreprises de démolition d'automobiles, on entend 
 réception, à l'entreposage et à la mise en valeur à titre professionnel de véhicules hors d'usage de toute sorte, de pièces détachées de véhicules, de
 pneus, de machines, de gros engins et autres (désignés par le terme unique de
 «vieux matériaux»).
+
+721.1
+
+22
+
 2
 
 Les véhicules sont réputés hors d'usage lorsqu'ils ont été définitivement mis
@@ -1145,10 +1168,6 @@ commerce automobiles.
 Art. 37 *
 
 …
-
-721.1
-
-22
 
 Art. 38
 
@@ -1184,6 +1203,10 @@ appropriée;
 qui ne disposent pas d'une route d'accès se prêtant au trafic des poids
 lourds, ni d'un raccordement à une voie de chemin de fer industrielle.
 
+23
+
+721.1
+
 Art. 40
 3 Prescriptions relatives aux installations
 1
@@ -1198,15 +1221,6 @@ de carrosserie, etc.) doivent être situés sur un sol imperméable, équipé de
 
 Si les impératifs de la protection des eaux le commandent, les parties du terrain destinées à l'entreposage temporaire des vieux matériaux doivent être recouvertes d'un revêtement imperméable et pourvues de séparateurs d'huile et
 d'essence.
-
-1)
-
-RSB 732.11
-
-23
-
-721.1
-
 Art. 41
 4 Prescriptions d'exploitation
 1
@@ -1237,6 +1251,14 @@ les constructions et par les dispositions ci-après.
 
 Les communes peuvent édicter des prescriptions plus sévères et adopter une
 réglementation différente pour les réduits.
+1)
+
+RSB 732.11
+
+721.1
+
+24
+
 Art. 43
 Définitions
 1
@@ -1255,11 +1277,6 @@ appartements familiaux, on entend les appartements de trois pièces au moins.
 
 Les ensembles d'habitation regroupent des maisons comptant un, deux ou
 plusieurs appartements familiaux, à raison de plus de 20 appartements familiaux au total.
-
-721.1
-
-24
-
 Art. 44
 
 Aires de loisirs, places de jeu pour enfants
@@ -1291,6 +1308,11 @@ Pour la surface des aires de loisirs, il faut prévoir 5 pour cent de la surface
 utile principale et surface de construction de tous les appartements, mais au
 minimum 20m² par maison locative, ou bien l'ajouter à la surface au sens du
 premier alinéa. *
+
+25
+
+721.1
+
 3
 
 L'autorité chargée de l'octroi du permis de construire peut – s'il reste établi
@@ -1308,11 +1330,6 @@ Surfaces de jeu suffisamment grandes
 Des surfaces de jeu suffisamment grandes au sens de l'article 15, 2 e alinéa
 de la loi sur les constructions doivent être à la disposition des adolescents et
 des adultes pour les jeux de ballon et pour ceux qui se pratiquent sur l'herbe.
-
-25
-
-721.1
-
 2
 
 Elles doivent être autant que possible planes, et présenter avec de bonnes
@@ -1345,6 +1362,11 @@ Réduits
 Des réduits doivent être mis en nombre suffisant à la disposition des habitants d’immeubles à plusieurs logements (réduits, parties de grenier ou de
 cave que l'on peut fermer à clé). La surface totale doit être d'au moins 5 m²
 pour les appartements d'une ou deux pièces, de 7 m² au moins pour les appartements plus grands. *
+
+721.1
+
+26
+
 2
 
 En outre, des places de stationnement particulières, abritées des intempéries
@@ -1361,11 +1383,6 @@ Pour empêcher une désaffectation, l'autorité de police des constructions ou
 l'autorité chargée de l'octroi du permis de construire peuvent exiger que le
 maître de l'ouvrage garantisse le maintien durable des surfaces réservées pour
 une affectation au sens du premier alinéa en constituant une servitude en faveur de la commune.
-
-721.1
-
-26
-
 3
 
 L'autorité de police des constructions peut autoriser temporairement une
@@ -1394,6 +1411,11 @@ Le nombre de places de stationnement est limité par une fourchette à l'intéri
 2
 
 La fourchette tient notamment compte des places de stationnement des véhicules à moteur du personnel, des visiteurs et des handicapés.
+
+27
+
+721.1
+
 3
 
 Les places destinées aux véhicules suivants ne sont pas comprises dans la
@@ -1417,13 +1439,7 @@ c
 pour un logement, de une à quatre places de stationnement,
 pour deux logements, de une à cinq places de stationnement,
 pour trois logements, de deux à sept places de stationnement.
-
-27
-
-721.1
-
 2
-
 A partir de quatre logements, la fourchette est de 0,5 à 2 places de stationnement par logement. *
 3
 
@@ -1434,15 +1450,15 @@ Art. 52 *
 1
 La fourchette se calcule selon les formules suivantes pour les autres affectations:
 a
+b
+c
 
 Villes et agglomérations
 1. Maximum: (0,6 x SP/n) + 5
 2. * Minimum: (0,45 x SP/n) - 3
-b
 Autres zones
 1. Maximum: (0,8 x SP/n) + 5
 2. * Minimum: (0.6 x SP/n) - 3
-c
 Valeurs n
 1. Restaurants: n = 15
 2. Achats, loisirs, culture: n = 20
@@ -1450,8 +1466,14 @@ Valeurs n
 4. Industrie, artisanat, tertiaire: n = 50
 5. Hôpitaux, foyers: n = 100
 6. Ecoles: n = 120
+
+721.1
 2
+
+28
+
 Font partie des villes et des agglomérations:
+
 a
 
 l'agglomération de Berne: Berne (sans Oberbottigen), Bolligen (sans
@@ -1470,13 +1492,7 @@ additionnées et le nombre de places de stationnement sera calculé à partir de
 b
 Si le nombre de places de stationnement calculé pour un projet est inférieur à un, il en sera néanmoins aménagé au moins une pour les autres
 affectations.
-
-721.1
-
-28
-
 4
-
 Si une affectation n'est pas réglée par le 1 er alinéa, la fourchette sera fixée selon le nombre probable de postes de travail ou de visiteurs ou à l'aide d'une
 autre base de calcul appropriée. Les normes de l’Association suisse des professionnels de la route et des transports (VSS) peuvent être utilisées à titre de
 référence complémentaire. *
@@ -1502,6 +1518,11 @@ il convient d'aménager au moins ce minimum de places de stationnement.
 4
 Des places supplémentaires aux besoins de base sont autorisées si le
 nombre prévisible de trajets permet de conclure que les prescriptions de la législation sur la protection de l'environnement seront respectées.
+
+29
+
+721.1
+
 Art. 54 *
 5 Circonstances particulières *
 1
@@ -1523,11 +1544,6 @@ circulation
 Il peut être dérogé à la limite inférieure de la fourchette prévue à l’article 51
 pour les ensembles d’habitation comptant au moins dix logements destinés à
 des personnes ne possédant que très peu ou pas de véhicules à moteur.
-
-29
-
-721.1
-
 2
 
 Un besoin réduit en places de stationnement doit être établi par le maître
@@ -1552,6 +1568,11 @@ de remplacement pour chaque place de stationnement occupée, conformément à l�
 
 Le retour au respect du concept de mobilité suite à la renonciation au véhicule ou au changement de locataire ou de propriétaire ne donne aucun droit au
 remboursement de la taxe de remplacement déjà acquittée.
+
+721.1
+
+30
+
 Art. 54c * Cycles et cyclomoteurs
 1
 Le nombre suivant de places de stationnement sera, au minimum, aménagé
@@ -1571,11 +1592,6 @@ Ecoles: par 100 m² de SP 10
 Les places de stationnement doivent être disposées de façon à pouvoir être
 atteintes par un chemin d’accès court et sûr. La moitié d’entre elles au moins
 sont couvertes.
-
-721.1
-
-30
-
 3
 
 Il y a circonstances particulières justifiant une dérogation au nombre prévu
@@ -1604,6 +1620,11 @@ Le nombre des places de stationnement pour voitures de tourisme et pour
 deux-roues que le maître de l'ouvrage est autorisé à ne pas aménager doit figurer dans le dispositif de la décision portant octroi du permis de construire. Il
 constitue la base fondant la perception d'une éventuelle taxe de remplacement
 (art. 56).
+
+31
+
+721.1
+
 Art. 56
 Taxe de remplacement; affectation liée *
 1
@@ -1614,20 +1635,14 @@ peut être perçue et quelle doit être l'affectation de son produit.
 Si l'affectation n'est pas déterminée, le produit de la taxe de remplacement
 peut être utilisé pour
 a
-b
 
 la construction, l'exploitation et l'entretien de places de stationnement publiques, de parkings couverts et d'installations de parking de dissuasion
 (park and ride);
+b
 le financement de mesures destinées à décharger du trafic privé les
 centre-ville et les quartiers périphériques notamment, ou à promouvoir les
 transports publics.
-
-31
-
-721.1
-
 3
-
 L'organe de la commune compétent en matière financière décide de cas en
 cas de l'affectation du produit de la taxe.
 Art. 56a *
@@ -1657,16 +1672,6 @@ Lors de la construction de nouveaux bâtiments de la catégorie «Autres affecta
 prévoir des bornes de recharge prêtes à fonctionner conformément au niveau
 d'équipement D pour au moins 20 pour cent des places de stationnement, mais
 pour au minimum une place de stationnement. Pour les autres places de stationnement, il faut prévoir le niveau d’équipement A.
-
-9 Sécurité
-Art. 57
-Généralités
-1
-Les règles de l'art reconnues doivent être observées lors de la construction
-des bâtiments et installations. Ni les travaux de construction, ni la présence ou
-l'exploitation de bâtiments et d'installations ne doivent constituer un danger
-pour les personnes et les choses.
-
 1)
 2)
 
@@ -1677,6 +1682,14 @@ SN 292 2060
 
 32
 
+9 Sécurité
+Art. 57
+Généralités
+1
+Les règles de l'art reconnues doivent être observées lors de la construction
+des bâtiments et installations. Ni les travaux de construction, ni la présence ou
+l'exploitation de bâtiments et d'installations ne doivent constituer un danger
+pour les personnes et les choses.
 2
 
 Les dispositions de la présente ordonnance, les prescriptions de la législation
@@ -1716,7 +1729,11 @@ aux combles exceptés, doivent avoir 120 cm de largeur utile au moins. *
 
 L'obligation d'installer des ascenseurs est régie par l'article 22, 3 e et 4e alinéas
 de la loi sur les constructions.
+
+33
 4
+
+721.1
 
 Des écarts peuvent être autorisés pour protéger les bâtiments historiques.
 
@@ -1724,11 +1741,6 @@ Art. 60
 Eclairage
 1
 Tous les locaux accessibles doivent pouvoir être équipés d'un éclairage artificiel suffisant.
-
-33
-
-721.1
-
 2
 
 Les maisons-tours et les autres bâtiments présentant des dangers d'exploitation particuliers (art. 61) doivent être pourvus d'un générateur de courant électrique de secours indépendant du réseau et s'enclenchant automatiquement en
@@ -1758,15 +1770,15 @@ quartiers de vieille ville, de centres de village et d'autres parties du milieu 
 3
 
 Les communes peuvent imposer des exigences plus sévères dans leurs prescriptions.
-4
-
-Les prescriptions relatives à la police de la santé contenues dans la législation spéciale et les compétences des autorités chargées de les exécuter sont
-réservées.
 
 721.1
 
 34
 
+4
+
+Les prescriptions relatives à la police de la santé contenues dans la législation spéciale et les compétences des autorités chargées de les exécuter sont
+réservées.
 Art. 63
 Définitions
 1
@@ -1810,15 +1822,15 @@ Art. 65
 Les locaux d'habitation et de travail doivent être pourvus d'une installation de
 chauffage ou offrir la possibilité d'en aménager une. Ils doivent être isolés
 contre les déperditions de chaleur.
-2
-
-Les prescriptions de la législation sur l'énergie sont applicables pour le chauffage et l'isolation; celles de la législation sur la protection de l'environnement
-sont en outre applicables pour le chauffage.
 
 35
 
 721.1
 
+2
+
+Les prescriptions de la législation sur l'énergie sont applicables pour le chauffage et l'isolation; celles de la législation sur la protection de l'environnement
+sont en outre applicables pour le chauffage.
 Art. 66
 3 Protection contre l'humidité
 1
@@ -1866,15 +1878,15 @@ Les cuisines ne doivent pas être aménagées dans une pièce borgne. Les
 coins-cuisines doivent recevoir suffisamment de lumière naturelle du reste de
 la pièce et être équipés d'une bonne aération artificielle; leur surface au plancher doit être ajoutée à celle de la pièce voisine pour le calcul des dimensions
 requises des fenêtres.
-Art. 69
-Installations sanitaires
-1
-Tout bâtiment abritant des locaux d'habitation et de travail doit avoir l'eau potable.
 
 721.1
 
 36
 
+Art. 69
+Installations sanitaires
+1
+Tout bâtiment abritant des locaux d'habitation et de travail doit avoir l'eau potable.
 2
 
 Tout appartement et tout lieu de travail doit être équipé d’un local de toilettes
@@ -3989,8 +4001,8 @@ modifié
 modifié
 titre modifié
 modifié
-modifié
 titre modifié
+modifié
 titre modifié
 modifié
 titre modifié
@@ -4012,8 +4024,8 @@ introduit
 modifié
 modifié
 abrogé
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -5718,6 +5730,9 @@ introduit
 
 77
 Décision
+
+721.1
+
 22.09.2021
 22.09.2021
 22.09.2021
@@ -5746,8 +5761,8 @@ Décision
 01.03.2023
 01.03.2023
 01.03.2023
+24.01.2024
 
-721.1
 Entrée en vigueur
 01.03.2022
 01.03.2022
@@ -5777,6 +5792,19 @@ Entrée en vigueur
 01.04.2023
 01.04.2023
 01.04.2023
+01.03.2024
+
+24.01.2024
+
+01.03.2024
+
+24.01.2024
+
+01.03.2024
+
+24.01.2024
+
+01.03.2024
 
 Elément
 
@@ -5812,6 +5840,14 @@ Art. 122a al. 1
 Art. 122a al. 2
 Art. 122a al. 3
 Art. 122a al. 6
+Art. 11d al. 1, Tableau, "Surface
+du terrain"
+Art. 11d al. 2, Tableau, "a" / "Surface du terrain et
+volume du trafic"
+Art. 11d al. 2, Tableau, "Surface
+du terrain et volume du trafic"
+Art. 11d al. 2, Tableau, "Niveau de
+qualité de la desserte (NQTP)"
 
 modifié
 modifié
@@ -5841,6 +5877,7 @@ abrogé
 modifié
 modifié
 modifié
+renommé
 
 21-080
 21-080
@@ -5870,57 +5907,131 @@ modifié
 23-016
 23-016
 23-016
+24-007
+
+modifié
+
+24-007
+
+renommé
+
+24-007
+
+renommé
+
+24-007
 
 721.1
+Décision
 
 78
+
+24.01.2024
+
+Entrée en vigueur
+01.03.2024
+
+24.01.2024
+
+01.03.2024
+
+24.01.2024
+
+01.03.2024
+
+24.01.2024
+
+01.03.2024
+
+24.01.2024
+
+01.03.2024
+
+24.01.2024
+
+01.03.2024
+
+24.01.2024
+
+01.03.2024
+
+24.01.2024
+24.01.2024
+
+01.03.2024
+01.03.2024
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 11d al. 2, Tableau, "b" / "Surface du terrain et
+volume du trafic"
+Art. 11d al. 2, Tableau, "b" / "Niveau de qualité
+de la desserte
+(NQTP)"
+Art. 11d al. 2, Tableau, "c" / "Surface du terrain et
+volume du trafic"
+Art. 11d al. 2, Tableau, "c" / "Niveau de qualité
+de la desserte
+(NQTP)"
+Art. 11d al. 2, Tableau, "d" / "Surface du terrain et
+volume du trafic"
+Art. 11d al. 2, Tableau, "d" / "Niveau de qualité
+de la desserte
+(NQTP)"
+Art. 11d al. 2, Tableau, "e"
+Art. 11d al. 2a
+Art. 11d al. 4
+
+modifié
+
+24-007
+
+modifié
+
+24-007
+
+modifié
+
+24-007
+
+modifié
+
+24-007
+
+modifié
+
+24-007
+
+modifié
+
+24-007
+
+introduit
+
+24-007
+
+introduit
+modifié
+
+24-007
+24-007
+
+79
+
+721.1
 
 Tableau des modifications par disposition
 Elément
 
 Décision
 
-Texte législatif
-Préambule
-Préambule
-Préambule
-Préambule
-Préambule
-Art. 1
-Art. 3 al. 2, a
-Art. 3 al. 2, b
-Art. 3 al. 2, b
-Art. 6 al. 2
-Art. 6 al. 3
-Art. 10
-Art. 10 al. 1
-Art. 10 al. 2
-Art. 10 al. 3
-Art. 10 al. 3
-Art. 10 al. 3
-Titre 2a
-Art. 11a
-Art. 11a al. 2
-Art. 11b
-Art. 11c
-Art. 11d
-Art. 11e
-Art. 11f
-Art. 11g
-Titre 3
-Art. 12 al. 3
-Art. 13
-Art. 13
-Art. 13
-Art. 13
-Art. 13 al. 3
-Art. 13 al. 3, b
-Art. 13a
-Art. 13a
-Art. 13a al. 1
-Art. 13a al. 4
-Art. 13b
-Art. 13b al. 1
+Modification
+
+Référence ROB
 
 06.03.1985
 26.10.1994
@@ -5946,23 +6057,7 @@ Art. 13b al. 1
 08.02.2017
 08.02.2017
 08.02.2017
-08.02.2017
-08.02.2017
-08.02.2017
-25.10.2000
-25.10.2000
-26.10.1994
-26.10.1994
-25.10.2000
-25.10.2000
-08.02.2017
-08.02.2017
-26.10.1994
-25.10.2000
-24.06.2009
-29.10.2008
-26.10.1994
-25.10.2000
+24.01.2024
 
 Entrée en vigueur
 01.01.1986
@@ -5989,27 +6084,40 @@ Entrée en vigueur
 01.04.2017
 01.04.2017
 01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.01.2001
-01.01.2001
-01.01.1995
-01.01.1995
-01.01.2001
-01.01.2001
-01.04.2017
-01.04.2017
-01.01.1995
-01.01.2001
-01.09.2009
-01.01.2009
-01.01.1995
-01.01.2001
+01.03.2024
 
-Modification
-
-Référence ROB
+Texte législatif
+Préambule
+Préambule
+Préambule
+Préambule
+Préambule
+Art. 1
+Art. 3 al. 2, a
+Art. 3 al. 2, b
+Art. 3 al. 2, b
+Art. 6 al. 2
+Art. 6 al. 3
+Art. 10
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 10 al. 3
+Art. 10 al. 3
+Titre 2a
+Art. 11a
+Art. 11a al. 2
+Art. 11b
+Art. 11c
+Art. 11d
+Art. 11d al. 1, Tableau, "Surface
+du terrain"
+Art. 11d al. 2, Tableau, "a" / "Surface du terrain et
+volume du trafic"
+Art. 11d al. 2, Tableau, "Surface
+du terrain et volume du trafic"
+Art. 11d al. 2, Tableau, "Niveau de
+qualité de la desserte (NQTP)"
 
 première version
 modifié
@@ -6035,23 +6143,7 @@ modifié
 introduit
 introduit
 introduit
-introduit
-introduit
-introduit
-modifié
-abrogé
-modifié
-titre modifié
-modifié
-titre modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
+renommé
 
 1985 d 106 | f 112
 94-127
@@ -6077,6 +6169,191 @@ modifié
 17-006
 17-006
 17-006
+24-007
+
+24.01.2024
+
+01.03.2024
+
+modifié
+
+24-007
+
+24.01.2024
+
+01.03.2024
+
+renommé
+
+24-007
+
+24.01.2024
+
+01.03.2024
+
+renommé
+
+24-007
+
+721.1
+
+80
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+24.01.2024
+
+Entrée en vigueur
+01.03.2024
+
+Art. 11d al. 2, Tableau, "b" / "Surface du terrain et
+volume du trafic"
+Art. 11d al. 2, Tableau, "b" / "Niveau de qualité
+de la desserte
+(NQTP)"
+Art. 11d al. 2, Tableau, "c" / "Surface du terrain et
+volume du trafic"
+Art. 11d al. 2, Tableau, "c" / "Niveau de qualité
+de la desserte
+(NQTP)"
+Art. 11d al. 2, Tableau, "d" / "Surface du terrain et
+volume du trafic"
+Art. 11d al. 2, Tableau, "d" / "Niveau de qualité
+de la desserte
+(NQTP)"
+Art. 11d al. 2, Tableau, "e"
+Art. 11d al. 2a
+Art. 11d al. 4
+Art. 11e
+Art. 11f
+Art. 11g
+Titre 3
+Art. 12 al. 3
+Art. 13
+Art. 13
+Art. 13
+Art. 13
+Art. 13 al. 3
+Art. 13 al. 3, b
+Art. 13a
+Art. 13a
+Art. 13a al. 1
+Art. 13a al. 4
+
+modifié
+
+24-007
+
+24.01.2024
+
+01.03.2024
+
+modifié
+
+24-007
+
+24.01.2024
+
+01.03.2024
+
+modifié
+
+24-007
+
+24.01.2024
+
+01.03.2024
+
+modifié
+
+24-007
+
+24.01.2024
+
+01.03.2024
+
+modifié
+
+24-007
+
+24.01.2024
+
+01.03.2024
+
+modifié
+
+24-007
+
+24.01.2024
+
+01.03.2024
+
+introduit
+
+24-007
+
+24.01.2024
+24.01.2024
+08.02.2017
+08.02.2017
+08.02.2017
+25.10.2000
+25.10.2000
+26.10.1994
+26.10.1994
+25.10.2000
+25.10.2000
+08.02.2017
+08.02.2017
+26.10.1994
+25.10.2000
+24.06.2009
+29.10.2008
+
+01.03.2024
+01.03.2024
+01.04.2017
+01.04.2017
+01.04.2017
+01.01.2001
+01.01.2001
+01.01.1995
+01.01.1995
+01.01.2001
+01.01.2001
+01.04.2017
+01.04.2017
+01.01.1995
+01.01.2001
+01.09.2009
+01.01.2009
+
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+
+24-007
+24-007
 17-006
 17-006
 17-006
@@ -6092,10 +6369,8 @@ modifié
 00-113
 09-71
 08-122
-94-127
-00-113
 
-79
+81
 
 721.1
 
@@ -6103,6 +6378,8 @@ Elément
 
 Décision
 
+Art. 13b
+Art. 13b al. 1
 Art. 13b al. 1
 Art. 13c
 Art. 13c al. 2
@@ -6145,9 +6422,9 @@ Art. 18b
 Art. 18b al. 1
 Art. 18b al. 1
 Art. 18b al. 1
-Art. 20 al. 2
-Art. 21 al. 3
 
+26.10.1994
+25.10.2000
 09.12.2015
 26.10.1994
 25.10.2000
@@ -6190,10 +6467,10 @@ Art. 21 al. 3
 26.10.2005
 24.06.2009
 22.01.2020
-10.11.1993
-08.02.2017
 
 Entrée en vigueur
+01.01.1995
+01.01.2001
 01.02.2016
 01.01.1995
 01.01.2001
@@ -6236,13 +6513,13 @@ Entrée en vigueur
 01.01.2006
 01.09.2009
 01.03.2020
-01.01.1994
-01.04.2017
 
 Modification
 
 Référence ROB
 
+introduit
+modifié
 modifié
 introduit
 modifié
@@ -6285,9 +6562,9 @@ titre modifié
 modifié
 modifié
 modifié
-modifié
-introduit
 
+94-127
+00-113
 16-002
 94-127
 00-113
@@ -6330,17 +6607,17 @@ introduit
 05-129
 09-71
 20-012
-1993 d 682 | f 725
-17-006
 
 721.1
 
-80
+82
 
 Elément
 
 Décision
 
+Art. 20 al. 2
+Art. 21 al. 3
 Art. 21 al. 4
 Art. 22
 Art. 22 al. 1
@@ -6383,9 +6660,9 @@ Art. 29a al. 2
 Art. 29b
 Art. 29c
 Art. 29c al. 1
-Art. 29d
-Art. 29d al. 1
 
+10.11.1993
+08.02.2017
 08.02.2017
 08.02.2017
 08.02.2017
@@ -6428,10 +6705,10 @@ Art. 29d al. 1
 20.09.2000
 20.09.2000
 24.06.2009
-20.09.2000
-24.06.2009
 
 Entrée en vigueur
+01.01.1994
+01.04.2017
 01.04.2017
 01.04.2017
 01.04.2017
@@ -6474,13 +6751,13 @@ Entrée en vigueur
 01.12.2000
 01.12.2000
 01.09.2009
-01.12.2000
-01.09.2009
 
 Modification
 
 Référence ROB
 
+modifié
+introduit
 introduit
 titre modifié
 modifié
@@ -6521,11 +6798,11 @@ introduit
 modifié
 modifié
 introduit
-introduit
-modifié
 introduit
 modifié
 
+1993 d 682 | f 725
+17-006
 17-006
 17-006
 17-006
@@ -6568,10 +6845,8 @@ modifié
 00-82
 00-82
 09-71
-00-82
-09-71
 
-81
+83
 
 721.1
 
@@ -6579,6 +6854,8 @@ Elément
 
 Décision
 
+Art. 29d
+Art. 29d al. 1
 Titre 5
 Art. 30
 Art. 30 al. 1
@@ -6621,9 +6898,9 @@ Art. 49
 Art. 49 al. 2
 Art. 49 al. 2
 Art. 49 al. 2
-Art. 50
-Art. 50
 
+20.09.2000
+24.06.2009
 08.02.2017
 08.02.2017
 24.06.2009
@@ -6666,10 +6943,10 @@ Art. 50
 25.05.2011
 07.05.2014
 02.07.2014
-22.12.1999
-22.12.1999
 
 Entrée en vigueur
+01.12.2000
+01.09.2009
 01.04.2017
 01.04.2017
 01.09.2009
@@ -6712,13 +6989,13 @@ Entrée en vigueur
 01.08.2011
 01.08.2014
 01.08.2014
-01.03.2000
-01.03.2000
 
 Modification
 
 Référence ROB
 
+introduit
+modifié
 modifié
 titre modifié
 modifié
@@ -6761,9 +7038,9 @@ modifié
 modifié
 modifié
 modifié
-modifié
-titre modifié
 
+00-82
+09-71
 17-006
 17-006
 09-71
@@ -6806,17 +7083,17 @@ titre modifié
 11-55
 14-48
 14-65
-00-12
-00-12
 
 721.1
 
-82
+84
 
 Elément
 
 Décision
 
+Art. 50
+Art. 50
 Art. 51
 Art. 51
 Art. 51 al. 1
@@ -6859,9 +7136,9 @@ Art. 69 al. 2
 Art. 69 al. 3
 Art. 69 al. 3
 Art. 69 al. 4
-Art. 69a
-Art. 70 al. 1
 
+22.12.1999
+22.12.1999
 22.12.1999
 22.12.1999
 07.05.2014
@@ -6904,10 +7181,10 @@ Art. 70 al. 1
 09.04.2008
 14.09.2022
 09.04.2008
-09.04.2008
-22.01.2020
 
 Entrée en vigueur
+01.03.2000
+01.03.2000
 01.03.2000
 01.03.2000
 01.08.2014
@@ -6950,8 +7227,6 @@ Entrée en vigueur
 01.07.2008
 01.11.2022
 01.07.2008
-01.07.2008
-01.03.2020
 
 Modification
 
@@ -6960,6 +7235,14 @@ Référence ROB
 modifié
 titre modifié
 modifié
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 titre modifié
@@ -6969,12 +7252,6 @@ modifié
 modifié
 titre modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
 modifié
 introduit
 modifié
@@ -6999,9 +7276,9 @@ modifié
 modifié
 abrogé
 introduit
-introduit
-modifié
 
+00-12
+00-12
 00-12
 00-12
 14-48
@@ -7044,10 +7321,8 @@ modifié
 08-42
 22-081
 08-42
-08-42
-20-012
 
-83
+85
 
 721.1
 
@@ -7055,6 +7330,8 @@ Elément
 
 Décision
 
+Art. 69a
+Art. 70 al. 1
 Art. 70 al. 3
 Art. 70 al. 3
 Art. 72 al. 2, a
@@ -7097,9 +7374,9 @@ Art. 91e al. 3
 Art. 91f
 Art. 91f
 Art. 91f al. 1
-Art. 91f al. 2
-Art. 91f al. 3
 
+09.04.2008
+22.01.2020
 26.02.2003
 22.01.2020
 25.05.2011
@@ -7142,10 +7419,10 @@ Art. 91f al. 3
 24.06.2009
 09.12.2015
 09.12.2015
-09.12.2015
-09.12.2015
 
 Entrée en vigueur
+01.07.2008
+01.03.2020
 01.05.2003
 01.03.2020
 01.08.2011
@@ -7188,13 +7465,13 @@ Entrée en vigueur
 01.09.2009
 01.02.2016
 01.02.2016
-01.02.2016
-01.02.2016
 
 Modification
 
 Référence ROB
 
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -7236,10 +7513,10 @@ modifié
 abrogé
 introduit
 titre modifié
-modifié
-modifié
 modifié
 
+08-42
+20-012
 03-31
 20-012
 11-55
@@ -7282,17 +7559,17 @@ modifié
 09-71
 16-002
 16-002
-16-002
-16-002
 
 721.1
 
-84
+86
 
 Elément
 
 Décision
 
+Art. 91f al. 2
+Art. 91f al. 3
 Art. 91f al. 4
 Art. 92
 Art. 92 al. 2, b
@@ -7335,9 +7612,9 @@ Art. 103 al. 1, c
 Art. 103 al. 1, d
 Art. 104
 Art. 104
-Art. 104 al. 1
-Art. 105 al. 1
 
+09.12.2015
+09.12.2015
 09.12.2015
 25.05.2011
 24.06.2009
@@ -7380,10 +7657,10 @@ Art. 105 al. 1
 10.11.1993
 26.10.1994
 07.12.2011
-22.01.2020
-24.06.2009
 
 Entrée en vigueur
+01.02.2016
+01.02.2016
 01.02.2016
 01.08.2011
 01.09.2009
@@ -7426,13 +7703,13 @@ Entrée en vigueur
 01.01.1994
 01.01.1995
 01.03.2012
-01.03.2020
-01.09.2009
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -7475,9 +7752,9 @@ modifié
 modifié
 abrogé
 introduit
-modifié
-modifié
 
+16-002
+16-002
 16-002
 11-55
 09-71
@@ -7520,10 +7797,8 @@ modifié
 1993 d 682 | f 725
 94-127
 12-6
-20-012
-09-71
 
-85
+87
 
 721.1
 
@@ -7531,6 +7806,8 @@ Elément
 
 Décision
 
+Art. 104 al. 1
+Art. 105 al. 1
 Art. 105 al. 1, b
 Art. 105 al. 1, b
 Art. 105 al. 1, c
@@ -7573,9 +7850,9 @@ Art. 112 al. 2
 Art. 112 al. 2
 Art. 112 al. 2
 Art. 113 al. 1
-Art. 113 al. 1
-Art. 113 al. 1
 
+22.01.2020
+24.06.2009
 26.10.1994
 25.05.2005
 24.06.2009
@@ -7618,10 +7895,10 @@ Art. 113 al. 1
 08.02.2017
 22.09.2021
 10.11.1993
-25.05.2005
-24.10.2007
 
 Entrée en vigueur
+01.03.2020
+01.09.2009
 01.01.1995
 01.08.2005
 01.09.2009
@@ -7664,8 +7941,6 @@ Entrée en vigueur
 01.04.2017
 01.03.2022
 01.01.1994
-01.08.2005
-01.01.2008
 
 Modification
 
@@ -7676,30 +7951,6 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 abrogé
@@ -7709,13 +7960,39 @@ modifié
 modifié
 modifié
 introduit
+introduit
+introduit
+modifié
+introduit
 modifié
 modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 modifié
 modifié
 
+20-012
+09-71
 94-127
 05-59
 09-71
@@ -7758,17 +8035,17 @@ modifié
 17-006
 21-080
 1993 d 682 | f 725
-05-59
-07-119
 
 721.1
 
-86
+88
 
 Elément
 
 Décision
 
+Art. 113 al. 1
+Art. 113 al. 1
 Art. 113 al. 1
 Art. 113 al. 2
 Art. 113 al. 2
@@ -7811,9 +8088,9 @@ Art. 120 al. 1
 Art. 120 al. 1
 Art. 120 al. 1
 Art. 120 al. 2
-Art. 120 al. 3
-Art. 120 al. 4
 
+25.05.2005
+24.10.2007
 22.09.2021
 10.11.1993
 25.05.2005
@@ -7856,10 +8133,10 @@ Art. 120 al. 4
 14.10.2009
 22.09.2021
 22.09.2021
-22.09.2021
-10.11.1993
 
 Entrée en vigueur
+01.08.2005
+01.01.2008
 01.03.2022
 01.01.1994
 01.08.2005
@@ -7902,13 +8179,13 @@ Entrée en vigueur
 01.01.2010
 01.03.2022
 01.03.2022
-01.03.2022
-01.01.1994
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -7951,9 +8228,9 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
 
+05-59
+07-119
 21-080
 1993 d 682 | f 725
 05-59
@@ -7996,10 +8273,8 @@ modifié
 09-119
 21-080
 21-080
-21-080
-1993 d 682 | f 725
 
-87
+89
 
 721.1
 
@@ -8007,6 +8282,8 @@ Elément
 
 Décision
 
+Art. 120 al. 3
+Art. 120 al. 4
 Art. 120 al. 4
 Art. 120 al. 4
 Art. 120 al. 4
@@ -8049,9 +8326,9 @@ Art. 122a al. 1
 Art. 122a al. 1
 Art. 122a al. 2
 Art. 122a al. 3
-Art. 122a al. 5
-Art. 122a al. 6
 
+22.09.2021
+10.11.1993
 29.10.2008
 14.10.2009
 08.02.2017
@@ -8094,10 +8371,10 @@ Art. 122a al. 6
 01.03.2023
 01.03.2023
 01.03.2023
-08.02.2017
-01.03.2023
 
 Entrée en vigueur
+01.03.2022
+01.01.1994
 01.01.2009
 01.01.2010
 01.04.2017
@@ -8140,13 +8417,13 @@ Entrée en vigueur
 01.04.2023
 01.04.2023
 01.04.2023
-01.04.2017
-01.04.2023
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
 modifié
 modifié
 abrogé
@@ -8189,9 +8466,9 @@ introduit
 abrogé
 modifié
 modifié
-modifié
-modifié
 
+21-080
+1993 d 682 | f 725
 08-122
 09-119
 17-006
@@ -8234,17 +8511,17 @@ modifié
 23-016
 23-016
 23-016
-17-006
-23-016
 
 721.1
 
-88
+90
 
 Elément
 
 Décision
 
+Art. 122a al. 5
+Art. 122a al. 6
 Art. 122b
 Art. 122b al. 1
 Art. 122b al. 1
@@ -8274,6 +8551,8 @@ Titre T8
 Art. T8-1
 Art. T8-2
 
+08.02.2017
+01.03.2023
 26.10.1994
 25.05.2005
 24.06.2009
@@ -8304,6 +8583,8 @@ Art. T8-2
 22.09.2021
 
 Entrée en vigueur
+01.04.2017
+01.04.2023
 01.01.1995
 01.08.2005
 01.09.2009
@@ -8337,6 +8618,8 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -8366,6 +8649,8 @@ introduit
 introduit
 introduit
 
+17-006
+23-016
 94-127
 05-59
 09-71
