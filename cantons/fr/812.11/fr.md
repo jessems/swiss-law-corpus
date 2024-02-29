@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "812.11"
 title: "Gewässerreglement"
 lang: "fr"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.11/versions/7703/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.11/versions/7992/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5865"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur les eaux
 
 (RCEaux)
 
-du 21.06.2011 (version entrée en vigueur le 01.01.2023)
+du 21.06.2011 (version entrée en vigueur le 01.03.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -66,7 +66,7 @@ Arrête:
 
 <sup>4</sup> Il établit et tient à jour les secteurs de protection des eaux (art.15 LCEaux).
 
-<sup>4<sup>bis</sup></sup> Il délimite l'espace réservé aux eaux (espace minimal nécessaire aux cours d'eau, art. 25 LCEaux).
+<sup>4<sup>bis</sup></sup> Il délimite l'espace réservé aux eaux (art. 25 LCEaux).
 
 <sup>5</sup> Il est chargé de la police de la protection des eaux (art. 49 LEaux), en collaboration avec d'autres organes.
 
@@ -189,6 +189,10 @@ Arrête:
 <sup>1</sup> Le programme d'équipement (art. 42 LATeC) intègre les exigences du PGEE (art. 12 al. 2 LCEaux).
 
 <sup>2</sup> Lors de chaque modification du plan d'aménagement local ayant une incidence sur la protection des eaux, le PGEE doit être simultanément adapté.
+
+###### Art. 16a Mise en œuvre du plan général d'évacuation des eaux (PGEE) (art. 12 al. 1 LCEaux) – Contenu du PGEE et transmission
+
+<sup>1</sup> Le Service édicte des directives qui précisent les données et les documents que doit contenir le PGEE, ainsi que leur représentation, leur forme et leur mode de transmission.
 
 ###### Art. 17 Mise en œuvre du plan général d'évacuation des eaux (PGEE) – Equipement de base
 
@@ -484,7 +488,7 @@ Arrête:
 
 ###### Art. 56 Espace réservé aux eaux (art. 36a LEaux)
 
-<sup>1</sup> L'espace réservé aux eaux (espace minimal nécessaire aux cours d'eau selon art. 25 LCEaux) est garanti de manière différenciée selon l'affectation préexistante des surfaces concernées:
+<sup>1</sup> L'espace réservé aux eaux est garanti de manière différenciée selon l'affectation préexistante des surfaces concernées:
 
 - a) lorsque des terres adjacentes à l'espace réservé aux eaux sont nouvellement affectées à la zone à bâtir, l'espace réservé aux eaux est classé en zone protégée;
 - b) dans les autres cas, l'espace réservé aux eaux est garanti par une limite de construction, qui se superpose à la zone d'affectation préexistante (mesures particulières de protection selon art. 25 al. 4 LCEaux).
@@ -761,6 +765,10 @@ Arrête:
 | 20.12.2022 | Section 4.3 | abrogé | 01.01.2023 | 2022_147 |
 | 20.12.2022 | Art. 66 | abrogé | 01.01.2023 | 2022_147 |
 | 20.12.2022 | Art. 67 | abrogé | 01.01.2023 | 2022_147 |
+| 20.02.2024 | Art. 4 al. 4<sup>bis</sup> | modifié | 01.03.2024 | 2024_016 |
+| 20.02.2024 | Art. 16a | introduit | 01.03.2024 | 2024_016 |
+| 20.02.2024 | Art. 56 al. 1 | modifié | 01.03.2024 | 2024_016 |
+| 08.03.2024 | Art. 16a | titre modifié | 01.03.2024 | 2024_023 |
 
 # Tableau des modifications – Par article
 
@@ -771,11 +779,14 @@ Arrête:
 | Art. 2 al. 1 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 3 al. 2 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 4 | modifié | 12.09.2016 | 01.05.2016 | 2016_111 |
+| Art. 4 al. 4<sup>bis</sup> | modifié | 20.02.2024 | 01.03.2024 | 2024_016 |
 | Art. 5 | abrogé | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 10 al. 1, b) | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 11a | introduit | 15.12.2014 | 01.01.2015 | 2014_110 |
 | Art. 14 al. 2 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 14 al. 4 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 16a | introduit | 20.02.2024 | 01.03.2024 | 2024_016 |
+| Art. 16a | titre modifié | 08.03.2024 | 01.03.2024 | 2024_023 |
 | Art. 25 al. 1 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 26 al. 1 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 26 al. 2 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
@@ -815,6 +826,7 @@ Arrête:
 | Art. 50 al. 3 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 52 | modifié | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 55 | modifié | 12.09.2016 | 01.05.2016 | 2016_111 |
+| Art. 56 al. 1 | modifié | 20.02.2024 | 01.03.2024 | 2024_016 |
 | Art. 57 | modifié | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 58 al. 2 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 60 | modifié | 12.09.2016 | 01.05.2016 | 2016_111 |
