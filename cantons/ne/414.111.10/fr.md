@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.111.10"
 title: "Arrêté instituant une aide financière pour l’engagement d’apprenti-e-s en première année de formation professionnelle initiale pour l’année scolaire 2021-2022"
 lang: "fr"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208875/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238574/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33599"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ d’apprenti-e-s en première année de formation
 professionnelle initiale pour l’année scolaire 2021-2022
 
 État au
-1er septembre 2021
+1er mars 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu le décret portant approbation d'un crédit supplémentaire urgent d'un montant
@@ -78,13 +78,13 @@ FO 2021 No 33
 1
 
 414.111.10
-Art. 4 Le Département de la formation, de la digitalisation et des sports (ciaprès : le département), par le biais du service, est chargé de l’exécution du
+Art. 45) Le Département de la formation, des finances et de la digitalisation (ciaprès : le département), par le biais du service, est chargé de l’exécution du
 présent arrêté.
 Voies de droit
 
 Art. 5 Les décisions du service peuvent faire l'objet d'un recours auprès du
 département, puis au Tribunal cantonal conformément à la loi sur la procédure
-et la juridiction administratives, du 27 juin 19795).
+et la juridiction administratives, du 27 juin 19796).
 
 Entrée en vigueur
 et publication
@@ -102,6 +102,13 @@ la législation neuchâteloise.
 
 5)
 
+6)
+
 2
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 RSN 152.130
