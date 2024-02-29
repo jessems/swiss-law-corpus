@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.5.1"
 title: "Gesetz über das Grundbuch"
 lang: "de"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.5.1/versions/6373/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.5.1/versions/7949/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5730"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Grundbuch
 
 (GBG)
 
-vom 28.02.1986 (Fassung in Kraft getreten am 01.01.2016)
+vom 28.02.1986 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -217,11 +217,11 @@ beschliesst:
 
 ###### Art. 24 Anerkennungskommission
 
-<sup>1</sup> Die Anerkennungen werden von der Grundbuchverwalterin oder vom Grundbuchverwalter durchgeführt. Die beauftragte Geometerin oder der beauftragte Geometer und eine vom Gemeinderat delegierte Person sind ebenfalls anwesend.
+<sup>1</sup> Die Anerkennungen werden von der Grundbuchverwalterin oder vom Grundbuchverwalter durchgeführt. Die beauftragte Ingenieur-Geometerin oder der beauftragte Ingenieur-Geometer und eine vom Gemeinderat delegierte Person sind ebenfalls anwesend.
 
-<sup>2</sup> Ausnahmsweise und mit dem Einverständnis des Amtes, das für die amtliche Vermessung zuständig ist[^3], kann sich die Geometerin oder der Geometer vertreten lassen.
+<sup>2</sup> Ausnahmsweise und mit dem Einverständnis des Amtes, das für die Geoinformation zuständig ist[^3], kann sich die beauftragte Ingenieur-Geometerin oder der beauftragte Ingenieur-Geometer vertreten lassen.
 
-<sup>3</sup> In einfachen Fällen und wenn das eidgenössische Grundbuch ohne vorherige neue Ersterhebung eingeführt wird, kann die Grundbuchverwalterin oder der Grundbuchverwalter die Geometerin oder den Geometer sowie die von der Gemeinde delegierte Person von der Teilnahme an den Anerkennungssitzungen dispensieren.
+<sup>3</sup> In einfachen Fällen und wenn das eidgenössische Grundbuch ohne vorherige neue Ersterhebung eingeführt wird, kann die Grundbuchverwalterin oder der Grundbuchverwalter die beauftragte Ingenieur-Geometerin oder den beauftragten Ingenieur-Geometer und die von der Gemeinde delegierte Person von der Teilnahme an den Anerkennungssitzungen dispensieren.
 
 ###### Art. 25 Anerkennungssitzungen
 
@@ -249,7 +249,7 @@ beschliesst:
 
 - a) alle Blätter des Übergangskatasters Gegenstand des Anerkennungsverfahrens waren, und alle Betroffenen ordnungsgemäss vorgeladen wurden,
 - b) alle notwendigen Zustimmungen gemäss Artikel 20 eingeholt wurden, insbesondere die der Grundpfandgläubigerinnen und Grundpfandgläubiger und der Berechtigten von Personaldienstbarkeiten,
-- c) die Geometerin oder der Geometer auf den Vermessungsdokumenten alle Änderungen nachgeführt hat, die während den Anerkennungen vorgenommen wurden, und
+- c) die beauftragte Ingenieur-Geometerin oder der beauftragte Ingenieur-Geometer auf den Vermessungsdokumenten alle Änderungen nachgeführt hat, die während den Anerkennungen vorgenommen wurden, und
 - d) keine Fälle mehr hängig sind.
 
 <sup>2</sup> Die Schlussverfügung wird von den übrigen Mitgliedern der Anerkennungskommission gegengezeichnet.
@@ -348,7 +348,7 @@ beschliesst:
 - a) die Anwesenheit der Person, die die Gemeinde an den Anerkennungssitzungen vertritt; diese werden von der Gemeinde übernommen,
 - b) die Ausfertigung von Urkunden oder Plänen; diese werden von den Begünstigten übernommen,
 - c) die Nachführung und Neuausfertigung der Grundpfandtitel und Grundpfandverschreibungen; diese werden von den Grundpfandgläubigerinnen und Grundpfandgläubigern übernommen, und
-- d) die Anwesenheit der Geometerin oder des Geometers an den Anerkennungssitzungen für die Anlegung des eidgenössischen Grundbuches im Zusammenhang mit der neuen Ersterhebung; diese sind in der Kostenverteilung gemäss Gesetzgebung über die amtliche Vermessung inbegriffen.
+- d) die Anwesenheit der beauftragten Ingenieur-Geometerin oder des beauftragten Ingenieur-Geometers an den Anerkennungssitzungen für die Anlegung des eidgenössischen Grundbuches im Zusammenhang mit der neuen Ersterhebung; diese sind in der Kostenverteilung gemäss Gesetzgebung über die amtliche Vermessung inbegriffen.
 
 ## 2.2 Verfahren nach erfolgter Güterzusammenlegung
 
@@ -568,7 +568,7 @@ beschliesst:
 <sup>2</sup> Nicht veröffentlicht werden, nebst den Erwerbsgeschäften aus Erbschaften:
 
 - a) der Erwerb von nicht bebauten Liegenschaften von weniger als 50 m² bei Bauland und weniger als 1000 m² bei anderem Land;
-- b) der Erwerb von Liegenschaften, der von der Geometerin oder vom Geometer beziehungsweise von der Grundbuchverwalterin oder vom Grundbuchverwalter beurkundet wird;
+- b) der Erwerb von Liegenschaften, der von der amtlichen Ingenieur-Geometerin oder vom amtlichen Ingenieur-Geometer beziehungsweise von der Grundbuchverwalterin oder vom Grundbuchverwalter beurkundet wird;
 - c) der Erwerb von Miteigentumsanteilen oder Stockwerkeigentum von geringer Bedeutung, insbesondere wenn diese der Inhaberin oder dem Inhaber nur die Nutzung eines Parkplatzes, einer Garage, eines Kellers oder eines ähnlichen Lokals einräumen.
 
 ###### Art. 59b Veröffentlichungen – Verfahren
@@ -603,7 +603,7 @@ beschliesst:
 
 <sup>1</sup> Die Grundbuchverwalterin oder der Grundbuchverwalter kann in Ausnahmefällen beglaubigte Kopien von Beilagen zu Urkunden verlangen (Vollmachten, Ermächtigungen usw.).
 
-<sup>2</sup> Werden durch Urkunden Liegenschaften abgeändert, geteilt oder vereinigt oder wird ein selbständiges und dauerndes Baurecht auf einem Grundstück aufgenommen oder abgeändert, so ist der für das Amt bestimmten Ausfertigung ein Verbal beizulegen; dieses muss gemäss der Gesetzgebung über die amtliche Vermessung erstellt werden.
+<sup>2</sup> Werden durch Urkunden Liegenschaften abgeändert, geteilt oder vereinigt oder wird ein selbständiges und dauerndes Baurecht auf einem Grundstück aufgenommen oder abgeändert, so ist der für das Amt bestimmten Ausfertigung ein Grenzmutationsverbal beizulegen; dieses muss gemäss der Gesetzgebung über die amtliche Vermessung erstellt werden.
 
 <sup>3</sup> Begehren, Ermächtigungen und andere Erklärungen von Behörden sind mit Unterschriften und Amtsstempeln zu versehen.
 
@@ -632,7 +632,7 @@ beschliesst:
 <sup>1</sup> Die Beschwerde führende Person kann selbst Beschwerde einreichen oder sich vertreten lassen von:
 
 - a) einer Notarin oder einem Notar oder einer zur Ausübung des Anwaltsberufs im Kanton befugten Person, oder
-- b) einer amtlichen Geometerin oder einem amtlichen Geometer, wenn diese oder dieser eine für unzulässig erklärte oder abgewiesene Urkunde ausgefertigt hat.
+- b) einer amtlichen Ingenieur-Geometerin oder einem amtlichen Ingenieur-Geometer, wenn diese oder dieser eine für unzulässig erklärte oder abgewiesene Urkunde ausgefertigt hat.
 
 <sup>2</sup> Die beauftragte Person weist sich über ihre Befugnisse mit einer schriftlichen Vollmacht aus, die mit der Beschwerde einzureichen ist. Weist sie sich nicht durch Vollmacht aus, so setzt ihr das mit der Abklärung beauftragte Mitglied der Aufsichtsbehörde (die mit der Abklärung beauftragte Person) unter Androhung der Verwirkung eine kurze Frist, die Vollmacht nachzureichen.
 
@@ -1152,6 +1152,15 @@ BL/AGS 1986 f 83 / d 84
 | 17.03.2015 | Art. 43 | geändert | 01.01.2016 | 2015_029 |
 | 17.03.2015 | Art. 44 | geändert | 01.01.2016 | 2015_029 |
 | 17.03.2015 | Art. 45a | geändert | 01.01.2016 | 2015_029 |
+| 24.11.2023 | Art. 24 Abs. 1 | geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 24 Abs. 2 | geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 24 Abs. 3 | geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 27 Abs. 1, c) | geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 37 Abs. 1 | geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 37 Abs. 1, d) | geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 59a Abs. 2, b) | geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 64 Abs. 2 | geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 67 Abs. 1, b) | geändert | 01.03.2024 | 2023_113 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1207,10 +1216,14 @@ BL/AGS 1986 f 83 / d 84
 | Art. 24 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 24 | geändert | 07.10.2003 | 01.01.2004 | 2003_125 |
 | Art. 24 | geändert | 17.03.2015 | 01.01.2016 | 2015_029 |
+| Art. 24 Abs. 1 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 24 Abs. 2 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 24 Abs. 3 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 25 | geändert | 07.10.2003 | 01.01.2004 | 2003_125 |
 | Art. 26 | geändert | 07.10.2003 | 01.01.2004 | 2003_125 |
 | Art. 26 | geändert | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 27 | geändert | 07.10.2003 | 01.01.2004 | 2003_125 |
+| Art. 27 Abs. 1, c) | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 28 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 28 | geändert | 07.10.2003 | 01.01.2004 | 2003_125 |
 | Art. 29 | geändert | 07.10.2003 | 01.01.2004 | 2003_125 |
@@ -1227,6 +1240,8 @@ BL/AGS 1986 f 83 / d 84
 | Art. 36 | geändert | 07.10.2003 | 01.01.2004 | 2003_125 |
 | Art. 37 | geändert | 07.10.2003 | 01.01.2004 | 2003_125 |
 | Art. 37 | geändert | 17.03.2015 | 01.01.2016 | 2015_029 |
+| Art. 37 Abs. 1 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 37 Abs. 1, d) | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 38 | geändert | 07.10.2003 | 01.01.2004 | 2003_125 |
 | Art. 39 | geändert | 30.05.1990 | 01.01.1991 | BL/AGS 1990 f 241 / d 242 |
 | Art. 39 | geändert | 07.10.2003 | 01.01.2004 | 2003_125 |
@@ -1281,6 +1296,7 @@ BL/AGS 1986 f 83 / d 84
 | Art. 59 | geändert | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 59a | eingefügt | 28.09.1993 | 01.01.1994 | BL/AGS 1993 f 458 / d 462 |
 | Art. 59a | geändert | 07.10.2003 | 01.01.2004 | 2003_125 |
+| Art. 59a Abs. 2, b) | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 59b | eingefügt | 28.09.1993 | 01.01.1994 | BL/AGS 1993 f 458 / d 462 |
 | Art. 59b | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 59b | geändert | 07.10.2003 | 01.01.2004 | 2003_125 |
@@ -1295,6 +1311,7 @@ BL/AGS 1986 f 83 / d 84
 | Art. 64 | geändert | 15.11.1995 | 01.03.1996 | BL/AGS 1995 f 583 / d 582 |
 | Art. 64 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 64 | geändert | 07.10.2003 | 01.01.2004 | 2003_125 |
+| Art. 64 Abs. 2 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 65 | geändert | 07.10.2003 | 01.01.2004 | 2003_125 |
 | Art. 65 | geändert | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 66 | geändert | 28.09.1993 | 01.01.1994 | BL/AGS 1993 f 458 / d 462 |
@@ -1304,6 +1321,7 @@ BL/AGS 1986 f 83 / d 84
 | Art. 66a | eingefügt | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 67 | geändert | 12.12.2002 | 01.07.2003 | 2003_005 |
 | Art. 67 | geändert | 07.10.2003 | 01.01.2004 | 2003_125 |
+| Art. 67 Abs. 1, b) | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 68 | geändert | 07.10.2003 | 01.01.2004 | 2003_125 |
 | Art. 69 | geändert | 07.10.2003 | 01.01.2004 | 2003_125 |
 | Art. 70 | geändert | 07.10.2003 | 01.01.2004 | 2003_125 |
@@ -1360,7 +1378,7 @@ BL/AGS 1986 f 83 / d 84
 
 [^1]: Heute: Grundbuchämter der Bezirke.
 [^2]: Heute: Finanzdirektion.
-[^3]: Heute: Amt für Vermessung und Geomatik.
+[^3]: Heute: Amt für Geoinformation.
 [^4]: Heute: Kantonale Steuerverwaltung.
 [^5]: Heute: Kantonale Steuerverwaltung.
 [^6]: Datum des Inkrafttretens: 1. Januar 1987 (StRB 01.07.1986).

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.5.1"
 title: "Gesetz über das Grundbuch"
 lang: "fr"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.5.1/versions/6373/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.5.1/versions/7949/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5730"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur le registre foncier
 
 (LRF)
 
-du 28.02.1986 (version entrée en vigueur le 01.01.2016)
+du 28.02.1986 (version entrée en vigueur le 01.03.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -219,11 +219,11 @@ Décrète:
 
 ###### Art. 24 Commission de reconnaissance
 
-<sup>1</sup> Les reconnaissances sont effectuées par le conservateur ou la conservatrice, en présence du ou de la géomètre adjudicataire et de la personne déléguée par le conseil communal.
+<sup>1</sup> Les reconnaissances sont effectuées par le conservateur ou la conservatrice, en présence de l'ingénieur-e géomètre adjudicataire et de la personne déléguée par le conseil communal.
 
-<sup>2</sup> Exceptionnellement et avec l'accord du service spécialisé en matière de mensuration officielle[^3], le ou la géomètre peut se faire représenter.
+<sup>2</sup> Exceptionnellement et avec l'accord du service spécialisé en matière de géoinformation[^3], l'ingénieur-e géomètre adjudicataire peut se faire représenter.
 
-<sup>3</sup> Dans les cas simples ou lorsque le registre foncier fédéral est introduit sans premier relevé préalable, le conservateur ou la conservatrice dispense le ou la géomètre et la personne déléguée par la commune de participer aux séances.
+<sup>3</sup> Dans les cas simples ou lorsque le registre foncier fédéral est introduit sans premier relevé préalable, le conservateur ou la conservatrice dispense l'ingénieur-e géomètre adjudicataire et la personne déléguée par la commune de participer aux séances.
 
 ###### Art. 25 Séances de reconnaissances
 
@@ -251,7 +251,7 @@ Décrète:
 
 - a) toutes les fiches du cadastre transitoire ont été soumises à la procédure de reconnaissance, en particulier que toutes les personnes qui devaient être convoquées l'ont été régulièrement,
 - b) tous les consentements nécessaires au sens de l'article 20 ont été obtenus, notamment ceux des titulaires de droits de gage et de servitudes personnelles,
-- c) le ou la géomètre a opéré sur les documents cadastraux les modifications survenues lors des reconnaissances, et
+- c) l'ingénieur-e géomètre adjudicataire a opéré sur les documents cadastraux les modifications survenues lors des reconnaissances, et
 - d) il n'y a plus de cas en suspens.
 
 <sup>2</sup> La décision est contresignée par les autres membres de la commission de reconnaissance.
@@ -345,12 +345,12 @@ Décrète:
 
 ###### Art. 37 Frais
 
-<sup>1</sup> Les frais relatifs à l'établissement du registre foncier fédéral sont supportés par l'Etat, sous réserve
+<sup>1</sup> Les frais relatifs à l'établissement du registre foncier fédéral sont supportés par l'Etat, sous réserve:
 
 - a) des frais liés à la présence de la personne déléguée par la commune aux séances de reconnaissances, qui sont supportés par la commune,
 - b) des frais d'établissement d'actes ou de plans, qui sont supportés par les bénéficiaires,
 - c) des frais d'établissement des titres hypothécaires et de mise à jour des actes hypothécaires, qui sont supportés par les titulaires des droits de gage, et
-- d) lorsque le registre foncier fédéral est établi en relation avec l'exécution d'un premier relevé, des frais liés à la présence du ou de la géomètre aux séances de reconnaissances, qui sont inclus dans la répartition des frais prévue dans la législation sur la mensuration officielle.
+- d) lorsque le registre foncier fédéral est établi en relation avec l'exécution d'un premier relevé, des frais liés à la présence de l'ingénieur-e géomètre adjudicataire aux séances de reconnaissances, qui sont inclus dans la répartition des frais prévue dans la législation sur la mensuration officielle.
 
 ## 2.2 Procédure après remaniement parcellaire
 
@@ -570,7 +570,7 @@ Décrète:
 <sup>2</sup> Ne sont pas publiées, outre les acquisitions faites par voie de succession,
 
 - a) les acquisitions de biens-fonds non bâtis d'une surface inférieure à 50 m² pour les terrains à bâtir et à 1000 m² pour les autres terrains,
-- b) les acquisitions de biens-fonds opérées en vertu d'actes authentiques instrumentés par les géomètres ou les conservateurs ou conservatrices, et
+- b) les acquisitions de biens-fonds opérées en vertu d'actes authentiques instrumentés par les ingénieur‑e‑s géomètres officiels ou les conservateurs ou conservatrices, et
 - c) les acquisitions de parts de copropriété ou de propriété par étages d'importance minime, notamment lorsque ces parts ne confèrent à leur titulaire que l'utilisation d'une place de stationnement, d'un garage, d'une cave ou d'un local analogue.
 
 ###### Art. 59b Publication – Procédure
@@ -605,7 +605,7 @@ Décrète:
 
 <sup>1</sup> A titre exceptionnel, le conservateur ou la conservatrice peut exiger la production d'une copie vidimée des pièces annexées à la minute (procurations, autorisations, etc.).
 
-<sup>2</sup> Lorsque l'acte dont l'inscription est requise emporte modification, division ou réunion de biens-fonds, ou immatriculation ou modification d'un droit distinct et permanent de superficie sur un immeuble, le verbal établi conformément à la législation sur la mensuration officielle est joint à l'expédition destinée au Service.
+<sup>2</sup> Lorsque l'acte dont l'inscription est requise emporte modification, division ou réunion de biens-fonds, ou immatriculation ou modification d'un droit distinct et permanent de superficie sur un immeuble, le verbal de mutation foncière établi conformément à la législation sur la mensuration officielle est joint à l'expédition destinée au Service.
 
 <sup>3</sup> Les réquisitions, autorisations et autres déclarations faites par les autorités doivent être signées et munies des sceaux officiels.
 
@@ -634,7 +634,7 @@ Décrète:
 <sup>1</sup> La personne qui recourt peut agir personnellement ou se faire représenter par:
 
 - a) les notaires ou les personnes autorisées à exercer la profession d'avocat dans le canton, ou
-- b) les géomètres officiels qui ont instrumenté les actes dont les réquisitions d'inscription ont été rejetées ou déclarées irrecevables.
+- b) les ingénieur-e-s géomètres officiels qui ont instrumenté les actes dont les réquisitions d'inscription ont été rejetées ou déclarées irrecevables.
 
 <sup>2</sup> La personne mandataire justifie de ses pouvoirs par une procuration écrite, qui est jointe au recours; à défaut, le membre de l'Autorité de surveillance délégué à l'instruction de la cause (ci-après: la personne déléguée à l'instruction) lui fixe un bref délai pour produire une procuration, sous peine d'irrecevabilité.
 
@@ -1154,6 +1154,15 @@ BL/AGS 1986 f 83 / d 84
 | 17.03.2015 | Art. 43 | modifié | 01.01.2016 | 2015_029 |
 | 17.03.2015 | Art. 44 | modifié | 01.01.2016 | 2015_029 |
 | 17.03.2015 | Art. 45a | modifié | 01.01.2016 | 2015_029 |
+| 24.11.2023 | Art. 24 al. 1 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 24 al. 2 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 24 al. 3 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 27 al. 1, c) | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 37 al. 1 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 37 al. 1, d) | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 59a al. 2, b) | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 64 al. 2 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 67 al. 1, b) | modifié | 01.03.2024 | 2023_113 |
 
 # Tableau des modifications – Par article
 
@@ -1209,10 +1218,14 @@ BL/AGS 1986 f 83 / d 84
 | Art. 24 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 24 | modifié | 07.10.2003 | 01.01.2004 | 2003_125 |
 | Art. 24 | modifié | 17.03.2015 | 01.01.2016 | 2015_029 |
+| Art. 24 al. 1 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 24 al. 2 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 24 al. 3 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 25 | modifié | 07.10.2003 | 01.01.2004 | 2003_125 |
 | Art. 26 | modifié | 07.10.2003 | 01.01.2004 | 2003_125 |
 | Art. 26 | modifié | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 27 | modifié | 07.10.2003 | 01.01.2004 | 2003_125 |
+| Art. 27 al. 1, c) | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 28 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 28 | modifié | 07.10.2003 | 01.01.2004 | 2003_125 |
 | Art. 29 | modifié | 07.10.2003 | 01.01.2004 | 2003_125 |
@@ -1229,6 +1242,8 @@ BL/AGS 1986 f 83 / d 84
 | Art. 36 | modifié | 07.10.2003 | 01.01.2004 | 2003_125 |
 | Art. 37 | modifié | 07.10.2003 | 01.01.2004 | 2003_125 |
 | Art. 37 | modifié | 17.03.2015 | 01.01.2016 | 2015_029 |
+| Art. 37 al. 1 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 37 al. 1, d) | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 38 | modifié | 07.10.2003 | 01.01.2004 | 2003_125 |
 | Art. 39 | modifié | 30.05.1990 | 01.01.1991 | BL/AGS 1990 f 241 / d 242 |
 | Art. 39 | modifié | 07.10.2003 | 01.01.2004 | 2003_125 |
@@ -1283,6 +1298,7 @@ BL/AGS 1986 f 83 / d 84
 | Art. 59 | modifié | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 59a | introduit | 28.09.1993 | 01.01.1994 | BL/AGS 1993 f 458 / d 462 |
 | Art. 59a | modifié | 07.10.2003 | 01.01.2004 | 2003_125 |
+| Art. 59a al. 2, b) | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 59b | introduit | 28.09.1993 | 01.01.1994 | BL/AGS 1993 f 458 / d 462 |
 | Art. 59b | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 59b | modifié | 07.10.2003 | 01.01.2004 | 2003_125 |
@@ -1297,6 +1313,7 @@ BL/AGS 1986 f 83 / d 84
 | Art. 64 | modifié | 15.11.1995 | 01.03.1996 | BL/AGS 1995 f 583 / d 582 |
 | Art. 64 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 64 | modifié | 07.10.2003 | 01.01.2004 | 2003_125 |
+| Art. 64 al. 2 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 65 | modifié | 07.10.2003 | 01.01.2004 | 2003_125 |
 | Art. 65 | modifié | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 66 | modifié | 28.09.1993 | 01.01.1994 | BL/AGS 1993 f 458 / d 462 |
@@ -1306,6 +1323,7 @@ BL/AGS 1986 f 83 / d 84
 | Art. 66a | introduit | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 67 | modifié | 12.12.2002 | 01.07.2003 | 2003_005 |
 | Art. 67 | modifié | 07.10.2003 | 01.01.2004 | 2003_125 |
+| Art. 67 al. 1, b) | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 68 | modifié | 07.10.2003 | 01.01.2004 | 2003_125 |
 | Art. 69 | modifié | 07.10.2003 | 01.01.2004 | 2003_125 |
 | Art. 70 | modifié | 07.10.2003 | 01.01.2004 | 2003_125 |
@@ -1362,7 +1380,7 @@ BL/AGS 1986 f 83 / d 84
 
 [^1]: Actuellement: Registres fonciers de district.
 [^2]: Actuellement: Direction des finances.
-[^3]: Actuellement: Service du cadastre et de la géomatique.
+[^3]: Actuellement: Service de la géoinformation.
 [^4]: Actuellement: Service cantonal des contributions.
 [^5]: Actuellement: Service cantonal des contributions.
 [^6]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1987 (ACE 01.07.1986).
