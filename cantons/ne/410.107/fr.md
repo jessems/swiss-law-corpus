@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.107"
 title: "Arrêté relatif aux cours de langue et de culture d’origine (LCO) dans la scolarité obligatoire"
 lang: "fr"
-version: "2023-03-10"
-source: "https://www.lexfind.ch/tolv/232265/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238519/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12497"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ relatif aux cours de langue et de culture d’origine (LCO)
 dans la scolarité obligatoire
 
 État au
-10 mars 2023
+1er mars 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu l’article 4, alinéa 4 de l’accord intercantonal sur l’harmonisation de la scolarité
@@ -40,7 +40,8 @@ Objet
 
 Article premier3) Le présent arrêté a pour but de définir les cours de langue et
 de culture d'origine (ci-après : LCO) et leur reconnaissance par le Département
-de la formation, de la digitalisation et des sports (ci-après : le département).
+de la formation, des finances et de la digitalisation (DFFD) (ci-après : le
+département).
 
 Cours LCO
 
@@ -68,8 +69,8 @@ FO 2017 No 37
 3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 1
 
@@ -143,11 +144,6 @@ LCO
 
 Art. 7 1Les personnes dispensant les cours LCO (ci-après : enseignant-e-s
 LCO) doivent en principe être enseignant-e-s de formation.
-2
-
-Elles doivent disposer de connaissances suffisantes en français pour pouvoir
-communiquer avec les enseignant-e-s des écoles de la scolarité obligatoire et
-avoir une bonne connaissance du système scolaire neuchâtelois.
 
 4)
 5)
@@ -158,6 +154,12 @@ Teneur selon A du 8 mars 2023 (FO 2023 N° 10) avec effet au 10 mars 2023
 RSN 415.11
 
 410.107
+2
+
+Elles doivent disposer de connaissances suffisantes en français pour pouvoir
+communiquer avec les enseignant-e-s des écoles de la scolarité obligatoire et
+avoir une bonne connaissance du système scolaire neuchâtelois.
+
 CHAPITRE 3
 Reconnaissance par le département
 Reconnaissance
@@ -223,17 +225,13 @@ Ressources
 informatiques
 1. accès au RPN
 
+3
+
+410.107
 Art. 15a6) 1Les enseignant-e-s LCO en activité bénéficient d’un accès au
 Réseau pédagogique neuchâtelois (RPN) afin de pouvoir notamment :
 - accéder aux ressources informatiques des écoles utiles à l’enseignement des
 LCO ;
-6)
-
-Introduit par A du 8 mars 2023 (FO 2023 N° 10) avec effet au 10 mars 2023
-
-3
-
-410.107
 - accéder à distance au RPN ;
 - bénéficier d’un compte de messagerie RPN ;
 - accéder à la plateforme iClasse et plus particulièrement à la création de
@@ -289,25 +287,25 @@ général d’application de la loi sur le statut de la fonction publique dans
 l’enseignement (RSten), du 21 décembre 200512), ainsi que des autres règles,
 y compris déontologiques, qui encadrent l’utilisation des ressources
 informatiques mises à disposition par l’État.
+6)
+
+Introduit par A du 8 mars 2023 (FO 2023 N° 10) avec effet au 10 mars 2023
+Introduit par A du 8 mars 2023 (FO 2023 N° 10) avec effet au 10 mars 2023
+8) Introduit par A du 8 mars 2023 (FO 2023 N° 10) avec effet au 10 mars 2023
+9) Introduit par A du 8 mars 2023 (FO 2023 N° 10) avec effet au 10 mars 2023
+10) Introduit par A du 8 mars 2023 (FO 2023 N° 10) avec effet au 10 mars 2023
+11) RSN 150.30
+12) RSN 152.513
+7)
+
+4
+
+410.107
 2
 
 Le service vérifie que les données ainsi que les ressources informatiques mises
 à disposition par l’État sont traitées de manière conforme. L’article 61 RSten est
 applicable.
-
-7)
-
-Introduit par A du 8 mars 2023 (FO 2023 N° 10) avec effet au 10 mars 2023
-Introduit par A du 8 mars 2023 (FO 2023 N° 10) avec effet au 10 mars 2023
-9) Introduit par A du 8 mars 2023 (FO 2023 N° 10) avec effet au 10 mars 2023
-10) Introduit par A du 8 mars 2023 (FO 2023 N° 10) avec effet au 10 mars 2023
-11) RSN 150.30
-12) RSN 152.513
-8)
-
-4
-
-410.107
 En cas de non-respect de ces règles ainsi que de l’article 4, alinéa 3, le service
 peut fermer les accès à CLOEE et au RPN des enseignant-e-s et des
 organisateurs concerné-e-s. L’article 17 reste réservé.
