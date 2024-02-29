@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20240101-it-xml-3.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20240301/it/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20240301-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza dell’UFCOM<br>sui servizi di telecomunicazione e gli elementi d’indirizzo[^1]
 
-del 9 dicembre 1997 (Stato 1° gennaio 2024)
+del 9 dicembre 1997 (Stato 1° marzo 2024)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 
@@ -50,11 +50,11 @@ Allegato 1
 8. Prescrizioni tecniche e amministrative relative alla segnalazione di interferenze sulle reti (2<sup>a</sup> edizione)
 
 - 9. Prescrizioni tecniche e amministrative concernenti la pubblicazione delle informazioni relative alla qualità dei servizi di telecomunicazione (2<sup>a</sup> edizione)
-- 10. Prescrizioni tecniche e amministrative relative alla portabilità dei numeri tra fornitori di servizi di telecomunicazione (1<sup>a</sup> edizione)
+- 10. Prescrizioni tecniche e amministrative relative alla portabilità dei numeri tra fornitori di servizi di telecomunicazione (2<sup>a</sup> edizione)
 
 11. Prescrizioni tecniche e amministrative relative alla libera scelta del fornitore di collegamenti nazionali e internazionali (1<sup>a</sup> edizione)
 
-- 12. Prescrizioni tecniche e amministrative relative a manipolazioni non autorizzate di impianti di telecomunicazione commesse con trasmissione mediante telecomunicazione (1<sup>a</sup> edizione)
+- 12. Prescrizioni tecniche e amministrative relative a manipolazioni non autorizzate di impianti di telecomunicazione commesse con trasmissione mediante telecomunicazione (2<sup>a</sup> edizione)
 
 13. Prescrizioni tecniche e amministrative relative alla sicurezza delle reti e dei servizi esercitati dai concessionari di radiocomunicazione mobile (1<sup>a</sup> edizione)
 
@@ -65,7 +65,7 @@ Allegato 2
 # Piani nazionali di numerazione e prescrizioni tecniche e amministrative relative agli elementi d’indirizzo[^8]
 
 - 1. ...
-- 2. Prescrizioni tecniche e amministrative relative al piano di numerazione e alla ripartizione dei numeri E.164 (7<sup>a</sup> edizione)
+- 2. Prescrizioni tecniche e amministrative relative al piano di numerazione e alla ripartizione dei numeri E.164 (8<sup>a</sup> edizione)
 - 3. Prescrizioni tecniche e amministrative relative al piano di numerazione Telex F.69 (3<sup>a</sup> edizione)
 - 4. Prescrizioni tecniche e amministrative relative al piano di numerazione X.121 (2<sup>a</sup> edizione)
 - 5. ...
@@ -86,5 +86,5 @@ Allegato 2
 [^4]: RS 784.104
 [^5]: RS 784.104.2
 [^6]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 12 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 19).
-[^7]: Il contenuto delle prescrizioni tecniche e amministrative n. 1, 4, 7, 10 e 11 non è pubblicato nella RU. È ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne o consultabile all’indirizzo Internet: www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Telecomunicazione. Il contenuto delle prescrizioni tecniche e amministrative n. 8, 12 e 13 è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/740 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Il contenuto delle prescrizioni tecniche e amministrative n. 3 è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/39 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Il contenuto delle prescrizioni tecniche e amministrative n. 2 e 6 è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/163 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Il contenuto delle prescrizioni tecniche e amministrative n, 9 è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/385 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^8]: I piani di numerazione e le prescrizioni tecniche e amministrative non sono pubblicati nella RU. Sono ottenibili presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, Casella postale, 2501 Bienne o consultabili in Internet all’indirizzo www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Telecomunicazione.
+[^7]: Il contenuto delle prescrizioni tecniche e amministrative n. 1, 4, 7 e 11 non è pubblicato nella RU. È ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne o consultabile all’indirizzo Internet: www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Telecomunicazione Il contenuto delle rimanenti prescrizioni è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo www.fedlex.data.admin.ch > Raccolta ufficiale > Edizioni della RU > anno > riferimento > Informazioni generali > Portata della pubblicazione > Pubblicazione mediante rimando
+[^8]: Il contenuto delle prescrizioni tecniche e amministrative n. 3, 4, 7, 10, 12 a 15 non è pubblicato nella RU. È ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne o consultabile all’indirizzo Internet: www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Telecomunicazione Il contenuto delle prescrizioni n. 2 è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo www.fedlex.data.admin.ch > Raccolta ufficiale > Edizioni della RU > anno > riferimento > Informazioni generali > Portata della pubblicazione > Pubblicazione mediante rimando
