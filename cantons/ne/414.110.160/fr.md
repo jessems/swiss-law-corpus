@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.160"
 title: "Règlement de la filière de formation post-diplôme ES Formation à la direction d'institution de l'enfance"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/221273/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238568/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12310"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la filière de formation post-diplôme ES Formation à la
 direction d'institution de l'enfance
 
 Etat au
-1er août 2022
+1er mars 2024
 
 Le conseiller d'Etat chef du Département de l'éducation de la culture et des
 sports,
@@ -146,7 +146,7 @@ dûment justifiée.
 
 2
 
-Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
+Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1er août 2022
 Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
 Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
 
@@ -379,7 +379,7 @@ exigences du présent règlement.
 13)
 14)
 
-Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1er août 2022
+Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
 Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
 
 5
@@ -411,8 +411,8 @@ Voies de recours
 
 Art. 2716) 1Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours, en deux exemplaires, dans un délai de 30 jours, auprès
-du Département de la formation, de la digitalisation et des sports, puis auprès
-du Tribunal cantonal, Cour de droit public.
+du Département de la formation, des finances et de la digitalisation (DFFD), puis
+auprès du Tribunal cantonal, Cour de droit public.
 2
 
 Le recours doit être signé, indiquer la décision attaquée, les motifs, les
@@ -436,8 +436,8 @@ Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 17) RSN 152.130
 16)
 
