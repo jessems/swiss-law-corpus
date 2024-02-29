@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778"
 title: "Verordnung vom 13. November 1985 über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen (BVV 3)"
 short: "BVV 3"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20240101-de-xml-2.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20240301/de/xml/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20240301-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die steuerliche Abzugsberechtigung<br>für Beiträge an aner
 
 (BVV 3)
 
-vom 13. November 1985 (Stand am 1. Januar 2024)
+vom 13. November 1985 (Stand am 1. März 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -129,7 +129,7 @@ Der Vorsorgenehmer kann das Vorsorgeverhältnis auflösen, wenn er sein Vorsorge
 
 <sup>2</sup> Gelder, welche die Bankstiftung im eigenen Namen bei einer Bank anlegt, gelten als Spareinlagen jedes einzelnen Vorsorgenehmers im Sinne des Bankengesetzes vom 8. November 1934.
 
-<sup>3</sup> Für die Anlage der Gelder der gebundenen Vorsorgevereinbarung gelten beim Wertschriftensparen die Artikel 49–58 der Verordnung vom 18. April 1984[^30] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2) sinngemäss. Abweichend davon kann vollständig in ein kapitalerhaltendes Produkt oder eine Obligation guter Bonität investiert werden.
+<sup>3</sup> Für die Anlage der Gelder der gebundenen Vorsorgevereinbarung gelten beim Wert-schriftensparen die Artikel 49–58 der Verordnung vom 18. April 1984[^30] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2) sinngemäss. Abweichend davon kann vollständig in ein kapitalerhaltendes Produkt oder eine Obligation guter Bonität investiert werden. Unzulässig sind Anlagen in Limited Qualified Investor Funds sowie in ausländische kollektive Kapitalanlagen, die keiner ausländischen Aufsicht unterstehen.[^31]
 
 # 2. Abschnitt: Steuerliche Behandlung
 
@@ -146,11 +146,11 @@ Arbeitnehmer und Selbständigerwerbende können bei den direkten Steuern von Bun
 - a. jährlich bis 8 Prozent des oberen Grenzbetrages nach Artikel 8 Absatz 1 BVG, wenn sie einer Vorsorgeeinrichtung nach Artikel 80 BVG angehören;
 - b. jährlich bis 20 Prozent des Erwerbseinkommens, jedoch höchstens bis 40 Prozent des oberen Grenzbetrages nach Artikel 8 Absatz 1 BVG, wenn sie keiner Vorsorgeeinrichtung nach Artikel 80 BVG angehören.
 
-<sup>2</sup> Sind beide Ehegatten oder beide eingetragenen Partnerinnen oder Partner erwerbstätig und leisten sie Beiträge an eine anerkannte Vorsorgeform, so können beide diese Abzüge für sich beanspruchen.[^31]
+<sup>2</sup> Sind beide Ehegatten oder beide eingetragenen Partnerinnen oder Partner erwerbstätig und leisten sie Beiträge an eine anerkannte Vorsorgeform, so können beide diese Abzüge für sich beanspruchen.[^32]
 
-<sup>3</sup> Beiträge an anerkannte Vorsorgeformen können längstens bis fünf Jahre nach Erreichen des Referenzalters geleistet werden.[^32]
+<sup>3</sup> Beiträge an anerkannte Vorsorgeformen können längstens bis fünf Jahre nach Erreichen des Referenzalters geleistet werden.[^33]
 
-<sup>4</sup> Im Jahr, in dem die Erwerbstätigkeit beendet wird, kann der volle Beitrag geleistet werden.[^33]
+<sup>4</sup> Im Jahr, in dem die Erwerbstätigkeit beendet wird, kann der volle Beitrag geleistet werden.[^34]
 
 ###### Art. 8 Bescheinigungspflichten
 
@@ -164,11 +164,11 @@ Versicherungseinrichtungen und Bankstiftungen müssen den Vorsorgenehmern die er
 
 <sup>2</sup> Artikel 6 tritt rückwirkend auf den 1. Januar 1985 in Kraft.
 
-# Schlussbestimmung der Änd. vom 21. Februar 2001[^34]
+# Schlussbestimmung der Änd. vom 21. Februar 2001[^35]
 
-Den Vorsorgenehmerinnen der Jahrgänge 1944, 1945 und 1946 dürfen Altersleistungen frühestens sechs Jahre vor Erreichen des ordentlichen Rentenalters der AHV (Art. 21 Abs. 1 AHVG[^35]) ausgerichtet werden.
+Den Vorsorgenehmerinnen der Jahrgänge 1944, 1945 und 1946 dürfen Altersleistungen frühestens sechs Jahre vor Erreichen des ordentlichen Rentenalters der AHV (Art. 21 Abs. 1 AHVG[^36]) ausgerichtet werden.
 
-# Schlussbestimmung der Änderung vom 19. September 2008[^36]
+# Schlussbestimmung der Änderung vom 19. September 2008[^37]
 
 Die Anlage der Gelder der gebundenen Vorsorgevereinbarung ist bis zum 1. Januar 2011 an die Bestimmungen dieser Änderung anzupassen.
 
@@ -202,9 +202,10 @@ Die Anlage der Gelder der gebundenen Vorsorgevereinbarung ist bis zum 1. Januar 
 [^28]: Fassung gemäss Anhang Ziff. 2 der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4651).
 [^29]: SR 952.0
 [^30]: SR 831.441.1
-[^31]: Fassung gemäss Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
-[^32]: Eingefügt durch Ziff. I der V vom 21. Febr. 2001 (AS 2001 1068). Fassung gemäss Anhang Ziff. 8 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
-[^33]: Eingefügt durch Ziff. I der V vom 21. Febr. 2001 (AS 2001 1068). Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5177).
-[^34]: AS 2001 1068
-[^35]: SR 831.10
-[^36]: AS 2008 4651
+[^31]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
+[^32]: Fassung gemäss Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
+[^33]: Eingefügt durch Ziff. I der V vom 21. Febr. 2001 (AS 2001 1068). Fassung gemäss Anhang Ziff. 8 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
+[^34]: Eingefügt durch Ziff. I der V vom 21. Febr. 2001 (AS 2001 1068). Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5177).
+[^35]: AS 2001 1068
+[^36]: SR 831.10
+[^37]: AS 2008 4651

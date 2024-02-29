@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778"
 title: "Ordinanza del 13 novembre 1985 sulla legittimazione alle deduzioni fiscali per i contributi a forme di previdenza riconosciute (OPP 3)"
 short: "OPP 3"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20240101-it-xml-2.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20240301/it/xml/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20240301-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla legittimazione alle deduzioni fiscali<br>per i contributi a f
 
 (OPP 3)
 
-del 13 novembre 1985 (Stato 1° gennaio 2024)
+del 13 novembre 1985 (Stato 1° marzo 2024)
 
 Il Consiglio federale svizzero,
 
@@ -127,7 +127,7 @@ L’intestatario della previdenza può sciogliere il rapporto di previdenza, se:
 
 <sup>2</sup> I fondi investiti a proprio nome da una fondazione bancaria presso una banca sono considerati depositi a risparmio di ogni singolo intestatario della previdenza ai sensi della legge dell’8 novembre 1934 sulle banche.
 
-<sup>3</sup> Gli articoli 49–58 dell’ordinanza del 18 aprile 1984[^31] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità si applicano per analogia all’investimento dei fondi della convenzione di previdenza vincolata sotto forma di risparmio in titoli. In deroga alla presente disposizione, tutti i fondi possono essere investiti in prodotti con garanzia del capitale o in obbligazioni con debitori che presentano un’elevata solvibilità.
+<sup>3</sup> Gli articoli 49–58 dell’ordinanza del 18 aprile 1984[^31] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (OPP 2) si applicano per analogia all’investimento dei fondi della convenzione di previdenza vincolata sotto forma di risparmio in titoli. In deroga alla presente disposizione, tutti i fondi possono essere investiti in prodotti con garanzia del capitale o in obbligazioni con debitori che presentano un’elevata solvibilità. Non sono ammessi gli investimenti in fondi riservati a investitori qualificati (L-QIF) e in investimenti collettivi di capitale esteri che non sono assoggettati a una vigilanza estera.[^32]
 
 # Sezione 2: Trattamento fiscale
 
@@ -144,11 +144,11 @@ I salariati e gli indipendenti possono dedurre dal loro reddito, per quanto rigu
 - a. annualmente, fino all’8 per cento dell’importo limite superiore secondo l’articolo 8 capoverso 1 LPP, se sono affiliati a un istituto di previdenza ai sensi dell’articolo 80 LPP;
 - b. annualmente, fino al 20 per cento del reddito proveniente da un’attività lucrativa, ma al massimo fino al 40 per cento dell’importo limite superiore stabilito nell’articolo 8 capoverso 1 LPP, se non sono affiliati a un istituto di previdenza ai sensi dell’articolo 80 LPP.
 
-<sup>2</sup> I coniugi o i partner registrati possono pretendere queste deduzioni, ciascuno per conto proprio, se ambedue esercitano un’attività lucrativa e pagano i contributi a una forma riconosciuta di previdenza.[^32]
+<sup>2</sup> I coniugi o i partner registrati possono pretendere queste deduzioni, ciascuno per conto proprio, se ambedue esercitano un’attività lucrativa e pagano i contributi a una forma riconosciuta di previdenza.[^33]
 
-<sup>3</sup> I contributi a forme riconosciute di previdenza possono essere versati al più tardi fino a cinque anni dopo il raggiungimento dell’età di riferimento.[^33]
+<sup>3</sup> I contributi a forme riconosciute di previdenza possono essere versati al più tardi fino a cinque anni dopo il raggiungimento dell’età di riferimento.[^34]
 
-<sup>4</sup> Nell’anno in cui termina l’attività lucrativa può essere versato l’intero contributo.[^34]
+<sup>4</sup> Nell’anno in cui termina l’attività lucrativa può essere versato l’intero contributo.[^35]
 
 ###### Art. 8 Obbligo d’attestazione
 
@@ -162,11 +162,11 @@ Gli istituti d’assicurazione e le fondazioni bancarie devono rilasciare agli i
 
 <sup>2</sup> L’articolo 6 entra retroattivamente in vigore il 1° gennaio 1985.
 
-# Disposizione finale della modifica del 21 febbraio 2001[^35]
+# Disposizione finale della modifica del 21 febbraio 2001[^36]
 
-Alle beneficiarie delle classi d’età 1944, 1945 e 1946 possono essere versate prestazioni di vecchiaia al più presto sei anni prima del raggiungimento dell’età ordinaria della rendita AVS (art. 21 cpv. 1 LAVS[^36]).
+Alle beneficiarie delle classi d’età 1944, 1945 e 1946 possono essere versate prestazioni di vecchiaia al più presto sei anni prima del raggiungimento dell’età ordinaria della rendita AVS (art. 21 cpv. 1 LAVS[^37]).
 
-# Disposizione finale della modifica del 19 settembre 2008[^37]
+# Disposizione finale della modifica del 19 settembre 2008[^38]
 
 L’investimento dei fondi della convenzione di previdenza vincolata dev’essere adeguato alla presente modifica entro il 1° gennaio 2011.
 
@@ -201,9 +201,10 @@ L’investimento dei fondi della convenzione di previdenza vincolata dev’esser
 [^29]: Nuovo testo giusta l’all. n. 2 dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
 [^30]: RS 952.0
 [^31]: RS 831.441.1
-[^32]: Nuovo testo giusta il n. I 4 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-[^33]: Introdotto dal n. I dell’O del 21 feb. 2001 (RU 2001 1068). Nuovo testo giusta l’all. n. 8 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^34]: Introdotto dal n. I dell’O del 21 feb. 2001 (RU 2001 1068). Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5177).
-[^35]: RU 2001 1068
-[^36]: RS 831.10
-[^37]: RU 2008 4651
+[^32]: Nuovo testo giusta l’all. n. 6 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^33]: Nuovo testo giusta il n. I 4 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
+[^34]: Introdotto dal n. I dell’O del 21 feb. 2001 (RU 2001 1068). Nuovo testo giusta l’all. n. 8 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^35]: Introdotto dal n. I dell’O del 21 feb. 2001 (RU 2001 1068). Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5177).
+[^36]: RU 2001 1068
+[^37]: RS 831.10
+[^38]: RU 2008 4651
