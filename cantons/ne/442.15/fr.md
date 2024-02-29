@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "442.15"
 title: "Arrêté concernant le recensement cantonal annuel de la population"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/222560/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238594/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11926"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant le recensement cantonal annuel de la
 population
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'harmonisation des registres des habitants et d'autres
@@ -65,9 +65,9 @@ Le recensement cantonal de la population est constitué d'une extraction, en
 date du 31 décembre, des registres administratifs communaux.
 3
 
-Ces données sont utilisées pour le recensement cantonal de la population
-ainsi que pour le recensement fédéral de la population réalisé par l'Office
-fédéral de la statistique.
+Ces données sont utilisées pour le recensement cantonal de la population ainsi
+que pour le recensement fédéral de la population réalisé par l'Office fédéral de
+la statistique.
 4
 
 Ces données sont traitées de manière informatique et sécurisée.
@@ -86,10 +86,10 @@ Caractéristiques
 relevées
 
 Art. 3 Cette statistique fournit des renseignements, pour la population
-résidante permanente par commune, selon les caractères obligatoires
-suivants, mentionnés à l'article 6 de la LHR:
-a) le numéro d'assuré au sens de l'article 50c de la loi fédérale du 20
-décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)6);
+résidante permanente par commune, selon les caractères obligatoires suivants,
+mentionnés à l'article 6 de la LHR:
+a) le numéro d'assuré au sens de l'article 50c de la loi fédérale du 20 décembre
+1946 sur l'assurance-vieillesse et survivants (LAVS)6);
 b) le numéro attribué par l'Office fédéral de la statistique à la commune et le
 nom officiel de la commune;
 c) l'identificateur de bâtiment selon le Registre fédéral des bâtiments et des
@@ -129,8 +129,8 @@ b) les étrangers titulaires d'un permis d'établissement (livret C);
 c) les étrangers titulaires d'une autorisation de séjour annuelle (livret B);
 d) les étrangers titulaires d'une autorisation de séjour pour études (livret B "
 Etudiant");
-e) les étrangers bénéficiaires d'une admission provisoire dont la validité du
-livret est d'une année et plus (livret F);
+e) les étrangers bénéficiaires d'une admission provisoire dont la validité du livret
+est d'une année et plus (livret F);
 
 6)
 
@@ -143,8 +143,8 @@ f) les requérants d'asile arrivés en Suisse depuis une année au moins (livret
 N);
 g) les étrangers titulaires d'une autorisation de séjour de courte durée, si leur
 séjour est de 12 mois ou plus (Livret L);
-h) les diplomates et les fonctionnaires internationaux ainsi que les membres
-de leur famille, dès leur arrivée dans la commune.
+h) les diplomates et les fonctionnaires internationaux ainsi que les membres de
+leur famille, dès leur arrivée dans la commune.
 Population non
 prise en compte
 
@@ -153,8 +153,8 @@ commune, au sens de l'Office fédéral de la statistique et du présent relevé:
 a) les personnes, de nationalité suisse ou étrangère, qui ne sont qu'en "séjour"
 dans la commune, étant restées établies ailleurs en Suisse (personnes au
 bénéfice d'une déclaration de domicile);
-b) les étrangers bénéficiaires d'une admission provisoire dont la validité du
-livret est de moins d'une année (permis F);
+b) les étrangers bénéficiaires d'une admission provisoire dont la validité du livret
+est de moins d'une année (permis F);
 c) les requérants d'asile arrivés en Suisse depuis moins d'une année (livret N);
 d) les étrangers titulaires d'une autorisation de séjour de courte durée, si leur
 séjour est de moins d'une année (livret L);
@@ -175,17 +175,17 @@ officielle.
 2
 
 Les communes sont autorisées à communiquer les résultats avant
-l'homologation du Conseil d'Etat, pour autant qu'elles mentionnent qu'il s'agit
-de chiffres provisoires.
+l'homologation du Conseil d'Etat, pour autant qu'elles mentionnent qu'il s'agit de
+chiffres provisoires.
 Exécution
 
-Art. 77) Le Département des finances et de la santé est chargé de veiller à
-l'application du présent arrêté.
+Art. 77) Le Département de la santé, des régions et des sports est chargé de
+veiller à l'application du présent arrêté.
 
 Abrogation
 
-Art. 8 L'arrêté concernant le recensement cantonal annuel de la population,
-du 25 novembre 19928), est abrogé.
+Art. 8 L'arrêté concernant le recensement cantonal annuel de la population, du
+25 novembre 19928), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -205,11 +205,15 @@ neuchâteloise.
 
 8)
 
-La compétence du département a été adaptée en application de l'article 12 de l'A fixant les
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 RLN XVI 598
 
 3
+
+442.15
+
+4
