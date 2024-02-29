@@ -3,13 +3,15 @@ jurisdiction: "NE"
 number: "451.200.2"
 title: "Règlement des études et des examens du Conservatoire de musique neuchâtelois"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/225871/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238677/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12078"
 format: "pdf"
 ---
 
 451.200.2
+m
+
 19
 décembre
 2007
@@ -19,7 +21,7 @@ des études et des examens du Conservatoire de musique
 neuchâtelois1)
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Conservatoire de musique neuchâtelois, du 27 juin 20062);
@@ -27,8 +29,8 @@ vu le préavis de la commission du Conservatoire de musique neuchâtelois, du
 18 septembre 2007;
 considérant que les termes désignant des personnes s'appliquent
 indifféremment aux femmes et aux hommes;
-sur la proposition de la conseillère d'Etat, cheffe du Département de
-l'éducation, de la culture et des sports,
+sur la proposition de la conseillère d'Etat, cheffe du Département de l'éducation,
+de la culture et des sports,
 arrête:
 
 CHAPITRE PREMIER
@@ -72,12 +74,10 @@ semestres.
 
 1)
 
-Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet au début de l'année scolaire
-2012-2013
+Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet au début de l'année scolaire 20122013
 FO 2007 No 97
 2) RSN 451.20
-3) Teneur selon A du 27 juin 2011 (FO 2011 N° 26) avec effet au début de l'année scolaire
-2011-2012
+3) Teneur selon A du 27 juin 2011 (FO 2011 N° 26) avec effet au début de l'année scolaire 20112012
 
 1
 
@@ -91,8 +91,8 @@ dans les quinze jours dès le début des cours, moyennant le paiement des frais
 d'immatriculation.
 2
 
-Elles sont prises en considération par la direction dans l'ordre de leur dépôt
-en fonction des places disponibles et du budget de l'établissement.
+Elles sont prises en considération par la direction dans l'ordre de leur dépôt en
+fonction des places disponibles et du budget de l'établissement.
 En déposant son inscription, l'élève peut émettre un vœu relatif au professeur
 dont il désire suivre les cours. La direction en tient compte dans la mesure du
 possible et communique sa décision à l'élève oralement ou par écrit.
@@ -121,9 +121,8 @@ Art. 75) 1Lorsque l'inscription est acceptée, l’élève est tenu au paiement 
 l'écolage pour toute l’année scolaire.
 2
 
-S'il est empêché sans faute de sa part de suivre les cours pendant plus de
-trois semaines, la direction décide si et dans quelle mesure l'écolage peut être
-réduit.
+S'il est empêché sans faute de sa part de suivre les cours pendant plus de trois
+semaines, la direction décide si et dans quelle mesure l'écolage peut être réduit.
 Lorsque l'inscription est acceptée en cours d’année, la direction réduit
 équitablement le montant de l'écolage.
 3
@@ -131,8 +130,8 @@ Lorsque l'inscription est acceptée en cours d’année, la direction réduit
 L'inscription se renouvelle automatiquement d’année en année jusqu'à la fin
 des études de la section dans laquelle l'élève est inscrit. Si l'élève décide
 d'interrompre ses études avant l'obtention d'un titre final, il doit en aviser le
-secrétariat par écrit au plus tard le 15 juin. A défaut, il est tenu de payer
-l'écolage de l’année scolaire suivante.
+secrétariat par écrit au plus tard le 15 juin. A défaut, il est tenu de payer l'écolage
+de l’année scolaire suivante.
 4
 
 5
@@ -157,34 +156,32 @@ Dans la mesure du possible, le professeur empêché propose à l'élève de
 remplacer les leçons manquées. A défaut, la direction peut désigner un
 remplaçant que l'élève est tenu d'accepter.
 
+Assiduité
 4)
 
 5)
 
 2
 
-Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet au début de l'année scolaire
-2012-2013
+Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet au début de l'année scolaire 20122013
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
 
 451.200.2
-Assiduité
-
 Art. 9 1Les élèves sont tenus de suivre régulièrement les cours et les
-manifestations faisant partie du programme d'études pour lequel ils sont
-inscrits ou que la direction rend obligatoires.
+manifestations faisant partie du programme d'études pour lequel ils sont inscrits
+ou que la direction rend obligatoires.
 2
 
-Tout empêchement de l'élève ou du professeur doit être annoncé à l'autre
-partie ainsi qu'au secrétariat dans les meilleurs délais.
+Tout empêchement de l'élève ou du professeur doit être annoncé à l'autre partie
+ainsi qu'au secrétariat dans les meilleurs délais.
 Tarif
 
 Art. 106) 1Les frais d'immatriculation, d'inscription, d'écolage des cours et
 d'examens font l'objet d'un règlement séparé.
 2
 
-L'écolage est annuel; il est exigible en deux fois, au début de chaque
-semestre.
+L'écolage est annuel; il est exigible en deux fois, au début de chaque semestre.
+
 Le tarif AVS/AI, respectivement "chômeur", n’est applicable que sur remise
 d’une attestation authentifiée.
 3
@@ -192,8 +189,8 @@ d’une attestation authentifiée.
 Equivalences
 
 Art. 11 1Sous réserve d'accords intercantonaux ou internationaux, la direction
-décide quels sont les titres délivrés par d'autres établissements
-d'enseignement musical qu'elle juge équivalents.
+décide quels sont les titres délivrés par d'autres établissements d'enseignement
+musical qu'elle juge équivalents.
 2
 
 Elle peut subordonner la reconnaissance d'un titre à la réussite d'un examen
@@ -216,27 +213,31 @@ Un second échec est toujours définitif.
 
 5
 
-La direction peut refuser à l'élève de se présenter aux examens s'il a des
-dettes à l'égard de l'établissement (écolage, frais d'inscription aux examens,
-etc.) et s'il n'offre pas de garanties suffisantes à ce sujet. Dans ce cas, les
-alinéas précédents s'appliquent néanmoins.
+La direction peut refuser à l'élève de se présenter aux examens s'il a des dettes
+à l'égard de l'établissement (écolage, frais d'inscription aux examens, etc.) et s'il
+n'offre pas de garanties suffisantes à ce sujet. Dans ce cas, les alinéas
+précédents s'appliquent néanmoins.
 6
 
-La direction décide si et dans quel délai le programme des examens doit lui
-être soumis.
+La direction décide si et dans quel délai le programme des examens doit lui être
+soumis.
 7
 
-Le Département de la formation, de la digitalisation et des sports (ci-après: le
-département) peut déléguer un expert à n'importe quel examen, afin de
+Le Département de la formation, des finances et de la digitalisation (ci-après:
+le département) peut déléguer un expert à n'importe quel examen, afin de
 s'assurer que celui-ci se déroule conformément au règlement. Cet expert a une
-voix consultative, à moins qu'il ne fasse partie du jury à un autre titre
-également.
+voix consultative, à moins qu'il ne fasse partie du jury à un autre titre également.
 Présence de tiers
 aux leçons
 
 Art. 13 Les cours et les leçons ne sont pas publics; les parents et les tiers
 peuvent cependant y assister avec l'autorisation du professeur.
 
+Circonstances
+particulières
+
+Art. 14 Pour tenir équitablement compte de circonstances particulières, la
+direction peut déroger aux dispositions du présent règlement après avoir
 6)
 
 7)
@@ -245,18 +246,13 @@ Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et A du 27 juin 2011 (FO 2011 N°
 effet au début de l'année scolaire 2011-2012
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 3
 
 451.200.2
-Circonstances
-particulières
-
-Art. 14 Pour tenir équitablement compte de circonstances particulières, la
-direction peut déroger aux dispositions du présent règlement après avoir
 consulté le professeur concerné. En cas d'urgence, elle statue seule et informe
 la commission du Conservatoire de musique neuchâtelois et le professeur
 concerné de sa décision dans les meilleurs délais.
@@ -274,18 +270,37 @@ Art. 158)
 L'enseignement comprend huit degrés échelonnés ainsi:
 Leçons hebdomadaires instrumentales ou vocales
 
-a) degré préparatoire ..................................................................
+a) degré
+préparatoire
+.......................................................................
+b) degré élémentaire et
+moyen
+.......................................................................
+c) degrés
+secondaires
+.......................................................................
+d) degré
+terminal
+.......................................................................
+e) degré
+préprofessionnel
+.......................................................................
+f) degré
+supérieur
+.......................................................................
+
 30 minutes
-b) degré élémentaire et moyen ...................................................
+
 30 ou 45 minutes
-c) degrés secondaires ................................................................
+
 45 ou 60 minutes
-d) degré terminal ........................................................................
+
 60 minutes
-e) degré préprofessionnel ...........................................................
+
 90 minutes
-f) degré supérieur ......................................................................
+
 60 ou 90 minutes
+
 2
 
 En outre, le Conservatoire organise des classes d'initiation musicale pour les
@@ -314,31 +329,29 @@ administrativement dans un premier temps en degré élémentaire, sans être
 soumis alors à la limite d’âge citée à l’article 17, alinéa 1, lettre a, avant d’être
 évalués à la fin de la première année scolaire et classés de manière adéquate
 selon entente entre le professeur et la direction.
-3
-
-L'intégration à la formation "cursus +" n'est ouverte qu'aux élèves bénéficiant
-déjà au minimum d'une année de pratique instrumentale. L'admission a lieu
-lors des sessions habituelles d'examens, après évaluation par un jury formé du
-professeur d'instrument, du directeur ou de son remplaçant et d'un expert,
-interne ou externe au Conservatoire.
-4
-
-Un élève ne peut être admis en degré supérieur que s'il est porteur d'un
-certificat de fin d'études non professionnelles ou s'il a réussi un examen
-d'entrée dans une haute école de musique.
-
 8)
 
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et A du 27 juin 2011 (FO 2011 N° 26) avec
 effet au début de l'année scolaire 2011-2012
-9) Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet au début de l'année scolaire
-2012-2013
+9) Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet au début de l'année scolaire 20122013
 10) Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et teneur selon A du 4 avril 2012 (FO 2012
 N° 15) avec effet au début de l'année scolaire 2012-2013
 
 4
 
 451.200.2
+3
+
+L'intégration à la formation "cursus +" n'est ouverte qu'aux élèves bénéficiant
+déjà au minimum d'une année de pratique instrumentale. L'admission a lieu lors
+des sessions habituelles d'examens, après évaluation par un jury formé du
+professeur d'instrument, du directeur ou de son remplaçant et d'un expert,
+interne ou externe au Conservatoire.
+4
+
+Un élève ne peut être admis en degré supérieur que s'il est porteur d'un
+certificat de fin d'études non professionnelles ou s'il a réussi un examen d'entrée
+dans une haute école de musique.
 b) Limites d'âge
 
 Art. 1711)
@@ -372,8 +385,8 @@ n'y a pas d'échec possible.
 3
 
 La durée des études en degrés terminal et préprofessionnel est de trois ans.
-En cas d'échec, l'élève peut effectuer une quatrième année, un seul échec
-étant admis.
+En cas d'échec, l'élève peut effectuer une quatrième année, un seul échec étant
+admis.
 4
 
 La durée minimale des études en degré supérieur est de deux ans, la durée
@@ -386,31 +399,17 @@ préparatoire, supérieur et en filières de formation aux adultes ne sont pas
 comptées.
 Langage musical
 
-Art. 1913) 1En principe, dès son entrée en degré élémentaire et, au plus tard
-en deuxième année de ce degré, l’élève est tenu de suivre quatre années
+Art. 1913) 1En principe, dès son entrée en degré élémentaire et, au plus tard en
+deuxième année de ce degré, l’élève est tenu de suivre quatre années
 consécutives de cours de langage musical.
 2
 
-Par la suite, il effectue deux années jusqu'à la fin du degré secondaire II,
-selon les indications qu'il reçoit de son professeur d'instrument ou de la
-direction.
+Par la suite, il effectue deux années jusqu'à la fin du degré secondaire II, selon
+les indications qu'il reçoit de son professeur d'instrument ou de la direction.
 3
 
 Dans la formation "cursus +", la formation en langage musical s'effectue sans
 pause du degré élémentaire au degré secondaire 2.
-4
-
-La direction peut organiser à chaque changement de degré des contrôles de
-langage musical à l'intention des élèves qui ont été dispensés de suivre le
-cours.
-En degré terminal, l’élève suit encore un cours de deux ans.
-
-5
-6
-
-En degré préprofessionnel, le cursus complet de langage musical comprend 6
-semestres de solfège, 4 semestres d'harmonie ainsi qu’un cours de
-déchiffrage de 2 semestres.
 11)
 
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et A du 27 juin 2011 (FO 2011 N° 26) avec
@@ -424,11 +423,23 @@ N° 15) avec effet au début de l'année scolaire 2012-2013
 5
 
 451.200.2
+4
+
+La direction peut organiser à chaque changement de degré des contrôles de
+langage musical à l'intention des élèves qui ont été dispensés de suivre le cours.
+En degré terminal, l’élève suit encore un cours de deux ans.
+
+5
+6
+
+En degré préprofessionnel, le cursus complet de langage musical comprend 6
+semestres de solfège, 4 semestres d'harmonie ainsi qu’un cours de déchiffrage
+de 2 semestres.
 7
 
-Les élèves qui ont déjà suivi une formation en langage musical sont évalués
-en début d’année et classés de manière adéquate selon entente entre
-professeur et direction.
+Les élèves qui ont déjà suivi une formation en langage musical sont évalués en
+début d’année et classés de manière adéquate selon entente entre professeur
+et direction.
 Il n’y a pas de langage musical imposé en degré supérieur.
 
 8
@@ -436,9 +447,9 @@ Il n’y a pas de langage musical imposé en degré supérieur.
 Examens de
 passage
 
-Art. 2014) 1Le passage d'un degré à un autre se fait sur examen devant un
-jury composé du professeur d'instrument, du directeur ou de son remplaçant et
-d'un expert, interne ou externe au Conservatoire.
+Art. 2014) 1Le passage d'un degré à un autre se fait sur examen devant un jury
+composé du professeur d'instrument, du directeur ou de son remplaçant et d'un
+expert, interne ou externe au Conservatoire.
 2
 
 Chaque année de langage musical fait également l'objet d'une évaluation ou
@@ -464,9 +475,9 @@ Certificat d'études
 non
 professionnelles
 
-Art. 2115) 1Au plus tard à la fin de la troisième année en degré terminal,
-l’élève est soumis à un examen d'instrument devant un jury composé
-conformément à l'article 20, alinéa 3.
+Art. 2115) 1Au plus tard à la fin de la troisième année en degré terminal, l’élève
+est soumis à un examen d'instrument devant un jury composé conformément à
+l'article 20, alinéa 3.
 2
 
 Lorsque l'élève a réussi l'examen final de l'instrument et l'examen final de
@@ -475,22 +486,32 @@ langage musical, il reçoit un certificat d'études non professionnelles.
 
 Abrogé.
 
-Certificat supérieur Art. 2216) 1L'élève doit se présenter à l'examen intermédiaire au plus tard
+Certificat supérieur Art. 2216) 1L'élève doit se présenter à l'examen intermédiaire au plus tard deux
 d'études non
-deux ans après son entrée en degré supérieur. Celui-ci se déroule devant un
+ans après son entrée en degré supérieur. Celui-ci se déroule devant un jury
 professionnelles
 
-jury composé conformément à l'article 20, alinéa 3.
+composé conformément à l'article 20, alinéa 3.
 2
 
 Si l'élève échoue à l'examen intermédiaire, il peut se représenter l'année
 suivante. Dans ce cas, il doit réussir l'examen final au premier essai.
 Une année après la réussite de cet examen, l’élève se présente à un examen
 final qui se déroule devant un jury composé de deux experts étrangers au
-Conservatoire et du directeur ou de son remplaçant. Le professeur assiste
-avec voix consultative.
+Conservatoire et du directeur ou de son remplaçant. Le professeur assiste avec
+voix consultative.
 3
 
+14)
+
+Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et A du 27 juin 2011 (FO 2011 N° 26) avec
+effet au début de l'année scolaire 2011-2012
+15) Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
+16) Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
+
+6
+
+451.200.2
 4
 
 Lorsque l'élève a réussi l'examen final, il reçoit un certificat supérieur d'études
@@ -505,29 +526,19 @@ préprofessionnelles
 Art. 2317)
 examen.
 
-14)
-
 1
 
 A son entrée en degré préprofessionnel, l'élève est soumis à un
 
-Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et A du 27 juin 2011 (FO 2011 N° 26) avec
-effet au début de l'année scolaire 2011-2012
-15) Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
-16) Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
-
-6
-
-451.200.2
 2
 
 A la fin de chaque année en degré préprofessionnel, l'élève est soumis à un
 examen (deux intermédiaires et un final).
 3
 
-Le jury des examens préprofessionnels est composé de deux experts
-étrangers au Conservatoire et du directeur ou de son remplaçant. Le
-professeur assiste avec voix consultative.
+Le jury des examens préprofessionnels est composé de deux experts étrangers
+au Conservatoire et du directeur ou de son remplaçant. Le professeur assiste
+avec voix consultative.
 4
 
 Lorsque l'élève a réussi l'examen final, il reçoit un certificat d'études
@@ -548,9 +559,9 @@ préprofessionnelles sont notés sur une échelle de 1 à 6, note maximale, la
 moyenne étant 4.
 2
 
-Le certificat d'études non professionnelles et le certificat supérieur d'études
-non professionnelles peuvent faire l'objet des mentions "bien", "très bien" ou
-"avec distinction".
+Le certificat d'études non professionnelles et le certificat supérieur d'études non
+professionnelles peuvent faire l'objet des mentions "bien", "très bien" ou "avec
+distinction".
 3
 
 Le certificat d'études préprofessionnelles peut faire l'objet d'une mention "avec
@@ -562,26 +573,36 @@ Art. 2519) 1Le déroulement des examens de langage musical, intermédiaire et
 de passage est établi par voie de directive.
 2
 
-La durée et le programme de l'examen d'instrument pour l'obtention du
-certificat d'études non professionnelles sont fixés d'entente avec la direction.
-En outre, le candidat est soumis à un examen de langage musical, composé
-d'une épreuve écrite de 45 minutes et d'une épreuve orale de 10 minutes.
+La durée et le programme de l'examen d'instrument pour l'obtention du certificat
+d'études non professionnelles sont fixés d'entente avec la direction. En outre, le
+candidat est soumis à un examen de langage musical, composé d'une épreuve
+écrite de 45 minutes et d'une épreuve orale de 10 minutes.
 3
 
-L'examen pour l'obtention du certificat supérieur d'études non
-professionnelles dure environ 40 minutes. Le candidat exécute au moins
-quatre oeuvres de caractères et de styles différents, dont une est jouée par
-cœur.
+L'examen pour l'obtention du certificat supérieur d'études non professionnelles
+dure environ 40 minutes. Le candidat exécute au moins quatre oeuvres de
+caractères et de styles différents, dont une est jouée par cœur.
 4
 
 La durée de l'examen d'instrument pour l'obtention du certificat d'études
 préprofessionnelles dure environ 40 minutes. Le candidat exécute au moins
-quatre oeuvres de caractères et de styles différents, dont une au moins est
-jouée par cœur. De plus, le candidat est soumis à des examens de solfège et
+quatre oeuvres de caractères et de styles différents, dont une au moins est jouée
+par cœur. De plus, le candidat est soumis à des examens de solfège et
 d’harmonie préparatoire, chacun composé d'une épreuve écrite d’au moins 45
 minutes et d'une épreuve orale d’environ 10 minutes. Enfin, le candidat est
-également soumis à des examens de 2ème instrument, de musique de
-chambre et de lecture à vue.
+également soumis à des examens de 2ème instrument, de musique de chambre
+et de lecture à vue.
+17)
+
+Teneur selon A du 16 avril 2008 (FO 2008 N° 22) et A du 13 mai 2009 (FO 2009 N° 19)
+Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et teneur selon A du 4 avril 2012 (FO 2012
+N° 15) avec effet au début de l'année scolaire 2012-2013
+19) Teneur selon A du 16 avril 2008 (FO 2008 N° 22) et A du 13 mai 2009 (FO 2009 N° 19)
+18)
+
+7
+
+451.200.2
 Filière de
 formation aux
 adultes
@@ -597,19 +618,6 @@ d'une
 
 leçon
 
-17)
-
-Teneur selon A du 16 avril 2008 (FO 2008 N° 22) et A du 13 mai 2009 (FO 2009 N° 19)
-Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et teneur selon A du 4 avril 2012 (FO 2012
-N° 15) avec effet au début de l'année scolaire 2012-2013
-19) Teneur selon A du 16 avril 2008 (FO 2008 N° 22) et A du 13 mai 2009 (FO 2009 N° 19)
-20) Teneur selon A du 27 juin 2011 (FO 2011 N° 26) avec effet au début de l'année scolaire
-2011-2012
-18)
-
-7
-
-451.200.2
 2
 
 L'élève n'est pas tenu de se présenter aux auditions mais il peut, s'il le désire,
@@ -629,18 +637,18 @@ Pouvoir
 disciplinaire de la
 direction
 
-Art. 27 1La direction a le pouvoir de blâmer oralement ou par écrit l'élève qui
-a enfreint ses obligations.
+Art. 27 1La direction a le pouvoir de blâmer oralement ou par écrit l'élève qui a
+enfreint ses obligations.
 2
 
-Elle peut prononcer son exclusion lors d'infractions grave ou réitérées, et
-après un avertissement écrit; la mesure est communiquée par écrit à
-l'intéressé avec indication des voies de recours.
-Procédure et voies Art. 2821) Les décisions prises par la direction ou par un jury d'examen en
+Elle peut prononcer son exclusion lors d'infractions grave ou réitérées, et après
+un avertissement écrit; la mesure est communiquée par écrit à l'intéressé avec
+indication des voies de recours.
+Procédure et voies Art. 2821) Les décisions prises par la direction ou par un jury d'examen en vertu
 de recours
-vertu du présent règlement peuvent faire l'objet d'un recours au département,
+du présent règlement peuvent faire l'objet d'un recours au département, puis
 
-puis auprès du Tribunal cantonal, conformément à la loi sur la procédure et la
+auprès du Tribunal cantonal, conformément à la loi sur la procédure et la
 juridiction administratives (LPJA), du 27 juin 197922).
 Abrogation et
 entrée en vigueur
@@ -661,9 +669,10 @@ législation neuchâteloise.
 Il abroge le règlement des études et des examens du Conservatoire
 neuchâtelois, du 26 juin 200323).
 
-21)
+20)
 
-Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010 N°
+Teneur selon A du 27 juin 2011 (FO 2011 N° 26) avec effet au début de l'année scolaire 20112012
+21) Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010 N°
 51) avec effet au 1er janvier 2011
 22) RSN 152.130
 23) FO 2003 N° 50
