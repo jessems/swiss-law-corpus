@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.03"
 title: "Règlement concernant la perception de l'impôt cantonal direct, de l'impôt communal direct et de leurs contributions annexes"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/226147/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238605/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10943"
 format: "pdf"
 ---
@@ -19,12 +19,12 @@ concernant la perception de l'impôt cantonal direct, de
 l'impôt communal direct et de leurs contributions annexes
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
-sur la proposition du conseiller d'Etat, chef du Département des finances et
-des affaires sociales,
+sur la proposition du conseiller d'Etat, chef du Département des finances et des
+affaires sociales,
 arrête:
 
 CHAPITRE PREMIER
@@ -60,8 +60,8 @@ période fiscale ne sont pas perçus.
 
 CHAPITRE 2
 Terme général d'échéance
-Art. 42) 1Le terme général d'échéance de l'impôt sur le revenu et la fortune
-des personnes physiques ainsi que de l'impôt sur le bénéfice et le capital des
+Art. 42) 1Le terme général d'échéance de l'impôt sur le revenu et la fortune des
+personnes physiques ainsi que de l'impôt sur le bénéfice et le capital des
 personnes morales est fixé au 31 mars de l'année civile qui suit la période
 fiscale.
 
@@ -75,8 +75,8 @@ FO 2000 No 85
 2
 
 Pour les personnes morales dont l'exercice commercial ne coïncide pas avec
-l'année civile, le terme général d'échéance est fixé à 90 jours après la clôture
-de l'exercice commercial.
+l'année civile, le terme général d'échéance est fixé à 90 jours après la clôture de
+l'exercice commercial.
 
 CHAPITRE 3
 Personnes physiques
@@ -100,10 +100,10 @@ de trente jours à compter de l'expédition des bordereaux.
 Montant des
 tranches
 
-Art. 83) 1Le montant des tranches correspond au dixième du montant total
-des impôts dus, le cas échéant après déduction de 70% de l'impôt anticipé,
-selon la dernière décision de taxation ou au montant d'impôt probable pour la
-période fiscale en cours.
+Art. 83) 1Le montant des tranches correspond au dixième du montant total des
+impôts dus, le cas échéant après déduction de 70% de l'impôt anticipé, selon la
+dernière décision de taxation ou au montant d'impôt probable pour la période
+fiscale en cours.
 2
 
 Le calcul du montant des tranches tient compte de la situation personnelle et
@@ -122,10 +122,10 @@ inférieur à 30 francs.
 5
 
 Pour les contribuables qui n'étaient pas assujettis aux impôts dans le canton
-lors de la période fiscale précédente, l'office de perception détermine le
-montant des tranches sur la base du revenu présumé et de la fortune estimée,
-en collaboration avec le contribuable. A défaut d'indications suffisantes, l'office
-de perception procède d'office à une estimation du montant des tranches.
+lors de la période fiscale précédente, l'office de perception détermine le montant
+des tranches sur la base du revenu présumé et de la fortune estimée, en
+collaboration avec le contribuable. A défaut d'indications suffisantes, l'office de
+perception procède d'office à une estimation du montant des tranches.
 Adaptation des
 tranches
 
@@ -139,8 +139,7 @@ LCdir.
 Si l'évolution du niveau général des revenus le justifie, le Conseil d'Etat peut
 décider par voie d'arrêté d'augmenter ou de diminuer d'un pourcentage le
 montant des tranches de novembre et décembre de la période fiscale en cours
-pour les contribuables dont la taxation relative à la période fiscale précédente
-n'est pas encore entrée en force au moment de l'expédition de ces tranches.
+
 3)
 
 2
@@ -148,25 +147,25 @@ n'est pas encore entrée en force au moment de l'expédition de ces tranches.
 Teneur selon A du 13 décembre 2006 (FO 2006 N° 96)
 
 631.03
+pour les contribuables dont la taxation relative à la période fiscale précédente
+n'est pas encore entrée en force au moment de l'expédition de ces tranches.
 Suppression des
 tranches
 
-Art. 10 En cas de fin d'assujettissement à l'impôt direct cantonal et
-communal, le contribuable n'est plus soumis à la perception par tranches.
+Art. 10 En cas de fin d'assujettissement à l'impôt direct cantonal et communal,
+le contribuable n'est plus soumis à la perception par tranches.
 
 CHAPITRE 4
 Personnes morales
 Tranches
 
-Art. 11 Les impôts sur le bénéfice et le capital sont perçus en quatre
-tranches.
+Art. 11 Les impôts sur le bénéfice et le capital sont perçus en quatre tranches.
 
 Echéances
 
 Art. 12 Les échéances de chaque tranche sont fixées, en principe, au plus tôt
-les 30 avril, 30 juin, 30 septembre et 31 décembre, sous réserve de
-l'observation d'un délai minimal de trente jours à compter de l'expédition des
-bordereaux.
+les 30 avril, 30 juin, 30 septembre et 31 décembre, sous réserve de l'observation
+d'un délai minimal de trente jours à compter de l'expédition des bordereaux.
 
 Montant des
 tranches
@@ -180,33 +179,33 @@ Le calcul du montant des tranches tient compte des modifications législatives
 intervenues.
 3
 
-Aucun bordereau partiel constitutif d'une tranche n'est adressé au
-contribuable si son montant est inférieur à 100 francs.
+Aucun bordereau partiel constitutif d'une tranche n'est adressé au contribuable
+si son montant est inférieur à 100 francs.
 4
 
 Pour les contribuables qui n'étaient pas assujettis aux impôts directs dans le
-canton lors de la période fiscale précédente, le service des contributions
-évalue le montant des tranches d'impôt d'après le résultat présumé de
-l'exercice commercial déterminant pour la période fiscale en cours.
+canton lors de la période fiscale précédente, le service des contributions évalue
+le montant des tranches d'impôt d'après le résultat présumé de l'exercice
+commercial déterminant pour la période fiscale en cours.
 Imputation des
 tranches
 
 Art. 14 1Lorsque l'exercice commercial coïncide avec l'année civile, les
-tranches d'impôt sont portées en compte des impôts dus pour la période
-fiscale correspondante.
+tranches d'impôt sont portées en compte des impôts dus pour la période fiscale
+correspondante.
 2
 
-Lorsque l'exercice commercial ne coïncide pas avec l'année civile, les
-tranches d'impôt sont portées en compte des impôts dus pour la période
-fiscale correspondant à l'exercice commercial clos entre le 1er juillet et le 31
-décembre; pour la période fiscale correspondant à l'exercice commercial clos
-entre le 1er janvier et le 30 juin, les tranches d'impôt de l'année civile
-précédente sont portées en compte des impôts dus.
+Lorsque l'exercice commercial ne coïncide pas avec l'année civile, les tranches
+d'impôt sont portées en compte des impôts dus pour la période fiscale
+correspondant à l'exercice commercial clos entre le 1er juillet et le 31 décembre;
+pour la période fiscale correspondant à l'exercice commercial clos entre le 1er
+janvier et le 30 juin, les tranches d'impôt de l'année civile précédente sont
+portées en compte des impôts dus.
 Suppression des
 tranches
 
-Art. 15 En cas de fin d'assujettissement à l'impôt direct cantonal et
-communal, le contribuable n'est plus soumis à la perception par tranches.
+Art. 15 En cas de fin d'assujettissement à l'impôt direct cantonal et communal,
+le contribuable n'est plus soumis à la perception par tranches.
 
 CHAPITRE 5
 Perception des impôts directs cantonaux et communaux au moyen
@@ -282,24 +281,19 @@ avec le service des contributions pour qu'il effectue la taxation pour la pério
 fiscale en cours, cas échéant pour la période fiscale précédente.
 2
 
-Elle procède à l'encaissement des impôts directs fédéral, cantonal et
-communal dus jusqu'au jour du départ.
+Elle procède à l'encaissement des impôts directs fédéral, cantonal et communal
+dus jusqu'au jour du départ.
 3
 
-Au besoin, la commune prend préalablement contact avec l'office de
-perception compétent.
+Au besoin, la commune prend préalablement contact avec l'office de perception
+compétent.
 e) indemnités
 
 Art. 255) 1La commune dont la perception des impôts directs est effectuée par
-l'Etat au moyen du bordereau unique verse chaque année à l'Etat une
-indemnité de 20 francs par contribuable (personne physique ou morale), dont
-le nombre est déterminé par la statistique figurant dans le rapport annuel du
-Département des finances et de la santé6) (ci-après: le département).
-2
-
-Ce montant sera revu périodiquement en fonction de l'évolution des frais de
-gestion du bordereau unique et des modifications qui pourraient intervenir
-dans le système de perception.
+l'Etat au moyen du bordereau unique verse chaque année à l'Etat une indemnité
+de 20 francs par contribuable (personne physique ou morale), dont le nombre
+est déterminé par la statistique figurant dans le rapport annuel du Département
+de la formation, des finances et de la digitalisation6) (ci-après: le département).
 
 4)
 
@@ -311,14 +305,21 @@ dans le système de perception.
 
 Teneur selon A du 12 septembre 2001 (FO 2001 N° 69) et A du 2 mai 2018 (FO 2018 N° 18)
 avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018
-Teneur selon A du 26 novembre 2003 (FO 2003 N° 92), A du 20 février 2006 (FO 2006 N°
-15) avec effet rétroactif au 1er janvier 2006 et A du 2 mai 2018 (FO 2018 N° 18) avec effet au
+Teneur selon A du 26 novembre 2003 (FO 2003 N° 92), A du 20 février 2006 (FO 2006 N° 15)
+avec effet rétroactif au 1er janvier 2006 et A du 2 mai 2018 (FO 2018 N° 18) avec effet au
 lendemain de sa publication dans la FO, soit le 5 mai 2018.
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1er août 2013.
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 631.03
+2
+
+Ce montant sera revu périodiquement en fonction de l'évolution des frais de
+gestion du bordereau unique et des modifications qui pourraient intervenir dans
+le système de perception.
 1
 
 Perception du
@@ -371,14 +372,14 @@ avec le service des contributions pour qu'il effectue la taxation pour la pério
 fiscale en cours, cas échéant pour la période fiscale précédente.
 2
 
-Elle procède à l'encaissement des impôts directs fédéral, cantonal et
-communal dus jusqu'au jour du départ.
+Elle procède à l'encaissement des impôts directs fédéral, cantonal et communal
+dus jusqu'au jour du départ.
 f) couverture des
 frais
 
 Art. 317) 1Lorsque la commune est chargée de la perception du bordereau
-unique, le Conseil d'Etat arrête la répartition des frais entre l'Etat et la
-commune concernée.
+unique, le Conseil d'Etat arrête la répartition des frais entre l'Etat et la commune
+concernée.
 2
 
 Les frais mentionnés aux articles 20 et 32 sont exclus de cette répartition.
@@ -401,20 +402,18 @@ Dispositions finales
 Abrogations
 
 Art. 33 Sont abrogés:
-a) l'arrêté concernant la perception de l'impôt cantonal direct, de l'impôt
-communal direct et de leurs contributions annexes, du 26 novembre 19979);
 
 7)
 8)
-9)
 
 Teneur selon A du 26 novembre 2003 (FO 2003 N° 92)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-FO 1997 N° 92
 
 5
 
 631.03
+a) l'arrêté concernant la perception de l'impôt cantonal direct, de l'impôt
+communal direct et de leurs contributions annexes, du 26 novembre 19979);
 b) l'arrêté concernant l'échéance de l'impôt direct communal lorsque l'impôt
 direct cantonal est perçu en plusieurs tranches, du 17 décembre 198410);
 c) l'arrêté concernant la perception par l'Etat des impôts directs cantonaux et
@@ -422,8 +421,8 @@ communaux au moyen d'un bordereau unique, du 21 août 198511);
 d) l'arrêté concernant la perception par les communes des impôts directs
 cantonaux et communaux au moyen d'un bordereau unique, du 21 août
 198512);
-e) l'arrêté concernant la perception des impôts cantonal et communal directs
-et de leurs contributions annexes dus par les personnes morales, du 21
+e) l'arrêté concernant la perception des impôts cantonal et communal directs et
+de leurs contributions annexes dus par les personnes morales, du 21
 décembre 199413);
 f) les arrêtés concernant l'adhésion de communes au système de perception
 des impôts directs cantonaux et communaux au moyen d'un bordereau
@@ -448,10 +447,11 @@ Disposition transitoire à la modification du 20 février 200615)
 Cette modification (art. 25) est applicable à toutes les indemnités facturées aux
 communes après l'entrée en vigueur de l'arrêté.
 
-10)
+9)
 
+FO 1997 N° 92
 RLN X 448
-RLN XI 191
+11) RLN XI 191
 12) RLN XI 194
 13) FO 1994 N° 100
 14) RLN XI 308
@@ -471,6 +471,6 @@ FO 1998 N° 6
 FO 1998 N° 28
 FO 1999 N° 9
 15) Teneur selon A du 20 février 2006 (FO 2006 N° 15) avec effet rétroactif au 1er janvier 2006
-11)
+10)
 
 6
