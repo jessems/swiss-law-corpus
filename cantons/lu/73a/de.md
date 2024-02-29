@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 lang: "de"
-version: "2023-06-01"
-source: "https://www.lexfind.ch/tolv/237002/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/247984/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11355"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 73a
 Besoldungsverordnung
 für das Staatspersonal
 (BVO)
-vom 24. September 2002 (Stand 1. Juni 2023)
+vom 24. September 2002 (Stand 1. März 2024)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 25 Absätze 4 und 6, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 2 und
@@ -122,33 +122,36 @@ in den Anhängen zu dieser Verordnung geregelt sind, werden in sinngemässer Anw
 
 § 7*
 
-Lohnband
-Für jede Lohnklasse besteht ein Lohnband, welches sich aus den folgenden drei
-Lohnanteilen ergibt:
+Lohnanteile und Tendenzkurve *
+Der Lohn innerhalb einer Lohnklasse ergibt sich aus den folgenden drei Lohnanteilen: *
 a.
 Der Funktionsanteil berücksichtigt die Grundanforderungen der Funktion. Er entspricht dem Mindestlohn der Lohnklasse.
-b.
-Der Erfahrungsanteil berücksichtigt die nutzbare Erfahrung der Angestellten. Er
-beträgt maximal 22,5 Prozent des Funktionsanteils. Es bestehen 15 degressiv zunehmende Erfahrungsstufen. In der Regel erhöht sich die nutzbare Erfahrung jedes Jahr um eine Stufe. Die Erhöhung erfolgt auf denselben Zeitpunkt wie die generelle und die individuelle Lohnanpassung. Funktionsanteil und Erfahrungsanteil
-ergeben addiert den unteren Rand des Lohnbandes.
-c.
-Der Leistungsanteil berücksichtigt die Leistung der Angestellten und ist wie folgt
-definiert: Der untere Rand des Lohnbandes gemäss Unterabsatz b entspricht dem
-90-Prozent-Wert des Leistungsanteils, woraus sich der 100-Prozent-Wert als mittlerer Verlauf und der obere Rand des Lohnbandes bei 110 Prozent ergeben. Die
-Abweichung vom mittleren Verlauf beträgt höchstens +/–10 Prozent. Die Leistung der Angestellten wird gemäss den §§ 62 ff. der Personalverordnung4 beurteilt.
+b. * Der Erfahrungsanteil berücksichtigt die nutzbare Erfahrung der oder des Angestellten. Es bestehen 15 degressiv zunehmende Erfahrungsstufen. Eine Stufe stellt
+die durchschnittliche nutzbare Erfahrung eines Jahres dar. Für die Beurteilung des
+Erfahrungszuwachses der oder des Angestellten können die Erfahrungsstufen in
+halbe Stufen aufgeteilt werden. Massgebend dabei ist die Abweichung vom für
+die Funktion typischen durchschnittlichen Erfahrungszuwachs. Die Dienststelle
+Personal erlässt Weisungen dazu.
+c. * Der Leistungsanteil berücksichtigt die Leistung der oder des Angestellten. Die
+Leistung wird gemäss den §§ 62 ff. der Personalverordnung4 beurteilt.
+2
+Für jede Lohnklasse wird eine Tendenzkurve festgelegt, welche den Lohn bei guter
+Leistung und entsprechender Erfahrung aufzeigt. Sie verläuft degressiv zwischen 111
+Prozent des Minimalwertes der Lohnklasse bei Erfahrungsstufe 0 und 90 Prozent des
+Maximalwertes der Lohnklasse bei Erfahrungsstufe 15. *
 1
+
+3
+
+Die Tendenzkurve dient als Grundlage für die Festlegung und Entwicklung des Lohnes. Aus ihr lassen sich keine direkten Lohnansprüche ableiten. *
 
 § 7a *
 
 Lohnfestlegung
-Die zuständige Behörde legt den Lohn innerhalb des Lohnbandes fest. Die Höhe des
-Lohnes richtet sich grundsätzlich nach
+Die zuständige Behörde legt den Lohn innerhalb der zugewiesenen Lohnklasse fest.
+Die Höhe des Lohnes richtet sich grundsätzlich nach *
 a.
 der Lohnklasse, der die ausgeübte Funktion zugewiesen ist,
-b.
-der nutzbaren Erfahrung und der Leistung der oder des Angestellten,
-c.
-den bewilligten Mitteln.
 1
 
 2
@@ -167,6 +170,14 @@ SRL Nr. 52. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 73a
 
+b.
+c.
+
+der nutzbaren Erfahrung und der Leistung der oder des Angestellten,
+den bewilligten Mitteln.
+1bis
+Der Erfahrungszuwachs und die Leistung der oder des Angestellten werden jedes
+Jahr gemäss § 7 Absatz 1b und c beurteilt. *
 2
 
 Interne Quervergleiche und die Lage auf dem Arbeitsmarkt können ergänzend berücksichtigt werden.
@@ -181,7 +192,7 @@ Ausfertigung des Entscheides verlangen.
 
 Erstmalige Einreihung in das Lohnsystem
 Die zuständige Behörde legt den Lohn zu Beginn des Arbeitsverhältnisses aufgrund
-der Kriterien gemäss § 7a fest, wobei an die Stelle der gemessenen Leistung die Leistungserwartung tritt.
+der Kriterien gemäss § 7a fest, wobei an die Stelle der beurteilten Leistung die Leistungserwartung tritt. *
 1
 
 2
@@ -220,15 +231,15 @@ gewährt. Generelle und individuelle Lohnanpassungen treten mit Wirkung auf den
 1. März in Kraft.
 1
 
+Nr. 73a
+
+5
+
 § 11 *
 
 Strukturelle Lohnanpassungen
 Strukturelle Lohnanpassungen sind Lohnanpassungen, die der Regierungsrat für bestimmte Gruppen von Angestellten im Rahmen des geltenden Rechts anordnet.
 1
-
-Nr. 73a
-
-5
 
 2
 
@@ -239,9 +250,9 @@ mehr angemessen sind.
 § 12 *
 
 Individuelle Lohnanpassungen
-Die zuständige Behörde legt unter Berücksichtigung des Beurteilungswertes und der
-für die Lohnfestlegung massgebenden Kriterien nach den jährlichen Vorgaben des Regierungsrates die individuellen Lohnanpassungen fest und teilt diese den Angestellten
-mit.
+Die zuständige Behörde legt unter Berücksichtigung der erbrachten Leistung und des
+individuellen Erfahrungszuwachses nach den jährlichen Vorgaben des Regierungsrates
+die individuellen Lohnanpassungen fest und teilt diese den Angestellten mit. *
 1
 
 2
@@ -286,16 +297,16 @@ zu bewilligen.
 Anhang 5 zu dieser Verordnung regelt die Funktionszulagen, die unabhängig von der
 Person und vom eigentlichen Aufgabenbereich der Angestellten für die Ausübung besonderer Funktionen zugesprochen werden.
 
+6
+
+Nr. 73a
+
 § 13a *
 
 Arbeitsmarktzulage
 Den Angestellten kann eine Arbeitsmarktzulage zur Gewinnung oder Erhaltung von bis
 zu 10 Prozent des Lohnes zugesprochen werden.
 1
-
-6
-
-Nr. 73a
 
 2
 
@@ -340,10 +351,6 @@ wenn die oder der Angestellte das minimale jährliche Erwerbseinkommen gemäss A
 
 Für Angestellte mit im Ausland wohnhaften Kindern gilt die bundesrechtliche Lösung
 für die Ausrichtung von Familienzulagen sinngemäss.
-3
-
-Die besondere Sozialzulage wird anteilsmässig zum festgelegten Arbeitspensum ausgerichtet, wenn die Angestellten Teilzeitarbeit leisten oder wenn sie teilweise besoldet beurlaubt sind. Entspricht die Teilzeitarbeit mindestens einer hauptamtlichen Tätigkeit,
-kann die zuständige Behörde auf Antrag der oder des Angestellten in begründeten Ausnahmefällen die volle Zulage ausrichten. Ist die oder der Angestellte unbesoldet beurlaubt, wird keine Zulage ausgerichtet.
 
 5
 
@@ -353,6 +360,10 @@ Nr. 73a
 
 7
 
+3
+
+Die besondere Sozialzulage wird anteilsmässig zum festgelegten Arbeitspensum ausgerichtet, wenn die Angestellten Teilzeitarbeit leisten oder wenn sie teilweise besoldet beurlaubt sind. Entspricht die Teilzeitarbeit mindestens einer hauptamtlichen Tätigkeit,
+kann die zuständige Behörde auf Antrag der oder des Angestellten in begründeten Ausnahmefällen die volle Zulage ausrichten. Ist die oder der Angestellte unbesoldet beurlaubt, wird keine Zulage ausgerichtet.
 4
 
 Haben zwei Angestellte des Kantons für das gleiche oder die gleichen Kinder Anspruch auf die besondere Sozialzulage, werden ihre Ansprüche so weit gekürzt, als diese
@@ -406,17 +417,15 @@ Zeitgutschrift von 10 Minuten pro Nachtstunde gewährt.
 
 Die Vergütung für eine Stunde Sonntagsarbeit beträgt 8 Franken.
 
+8
 4
 
+Nr. 73a
 Vergütungen für Nacht- und Sonntagsstunden sind kumulierbar.
 
 5
 
 Zur Sicherstellung des Dienstbetriebs können Zeitgutschriften mit 16,667 Prozent Zuschlag auf die auf eine Stunde umgerechnete Besoldung vergütet werden.
-
-8
-
-Nr. 73a
 
 § 19
 
@@ -466,6 +475,10 @@ müssen. Die Spesen werden grundsätzlich aufgrund der tatsächlichen, abgerechn
 Auslagen vergütet.
 1
 
+Nr. 73a
+
+9
+
 2
 
 Die Departemente, die Staatskanzlei und die Gerichte können unabhängig von der Person der Stelleninhaberin oder des Stelleninhabers für eine berufliche Tätigkeit durch
@@ -474,11 +487,6 @@ Dienststelle Personal einzuholen.
 3
 
 Die zuständige Behörde kann einer oder einem Angestellten durch Entscheid Spesenersatz zusprechen.
-
-Nr. 73a
-
-9
-
 4
 
 Weitere Auslagen, die nicht in dieser Verordnung geregelt sind, werden nur in besonderen Fällen ersetzt. Die oberste Verwaltungsbehörde des Gemeinwesens regelt die Zuständigkeiten für den Erlass von diesbezüglichen Weisungen. Vor Erlass einer Weisung
@@ -538,16 +546,16 @@ Muss das Privatfahrzeug regelmässig für Dienstreisen mitgebracht werden, kann 
 zuständige Behörde in begründeten Fällen für die Kosten des Arbeitsweges und die
 Parkkosten eine pauschale Entschädigung zusprechen.
 
+10
+
+Nr. 73a
+
 § 25
 
 Ersatz der Kosten für auswärtige Verpflegung
 Auslagen für Mahlzeiten (Mittagessen, Abendessen) ausserhalb des Arbeits- oder
 Wohnortes werden mit je maximal 24 Franken ersetzt.
 1
-
-10
-
-Nr. 73a
 
 2
 
@@ -603,16 +611,17 @@ b.
 die Benützung von eigenen technischen Hilfsmitteln,
 c.
 die Erledigung von Sekretariatsarbeiten durch eigenes Personal.
-3
-Die Departemente, die Staatskanzlei und die Gerichte können stundenweise entlöhnte
-berufliche Tätigkeiten bezeichnen, für die eine pauschale Kanzleientschädigung von 60
-Franken pro Stunde ausgerichtet wird. Vorausgesetzt wird, dass für die Ausübung dieser
-Tätigkeiten kein Arbeitsraum zur Verfügung steht.
 
 Nr. 73a
 
 11
 
+3
+
+Die Departemente, die Staatskanzlei und die Gerichte können stundenweise entlöhnte
+berufliche Tätigkeiten bezeichnen, für die eine pauschale Kanzleientschädigung von 60
+Franken pro Stunde ausgerichtet wird. Vorausgesetzt wird, dass für die Ausübung dieser
+Tätigkeiten kein Arbeitsraum zur Verfügung steht.
 4
 
 Die den Angestellten auszurichtende Kanzleientschädigung darf nicht höher sein als
@@ -644,11 +653,6 @@ gemäss § 22 Absatz 1 des Personalgesetzes noch gedauert hätte.
 In Ausnahmefällen kann die oberste Verwaltungsbehörde des Gemeinwesens vor Erreichen des 51. Altersjahres eine Abfindung von bis zu 13 Monatslöhnen zusprechen. *
 1
 
-3
-
-Die Ausrichtung einer Abfindung ist ausgeschlossen, wenn der oder dem wegen dauernder Arbeitsunfähigkeit entlassenen Angestellten keine Entschädigung gemäss § 24
-der Personalverordnung ausgerichtet wird. *
-
 6
 
 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und
@@ -658,6 +662,11 @@ der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kra
 12
 
 Nr. 73a
+
+3
+
+Die Ausrichtung einer Abfindung ist ausgeschlossen, wenn der oder dem wegen dauernder Arbeitsunfähigkeit entlassenen Angestellten keine Entschädigung gemäss § 24
+der Personalverordnung ausgerichtet wird. *
 
 § 32a *
 
@@ -739,7 +748,7 @@ Schuldbetreibung und Konkurs vom 11. April 18897 unpfändbaren Betrag fest.
 Die Abtretung und die Verpfändung künftiger Besoldungsforderungen zur Sicherung
 anderer Verbindlichkeiten sind nichtig.
 
-8 Schlussbestimmungen
+8 Übergangs- und Schlussbestimmungen *
 § 39
 
 Festsetzung der Besoldung per 1. Januar 2003
@@ -766,13 +775,34 @@ K 1989 1398 und G 1990 97 und 220 (SRL Nr. 73a)
 
 14
 
+§ 40a *
+
+Nr. 73a
+
+Übergangsbestimmung zur Änderung vom (Tendenzkurve)
+Die Tendenzkurven der Lohnklassen 14 bis 18 betragen per 1. März 2024 mindestens
+111 Prozent des Minimalwerts der Lohnklasse und maximal
+a.
+87,1 Prozent des Maximalwertes der Lohnklasse bei Lohnklasse 14
+b.
+86,5 Prozent des Maximalwertes der Lohnklasse bei Lohnklasse 15
+c.
+86,0 Prozent des Maximalwertes der Lohnklasse bei Lohnklasse 16
+d.
+85,4 Prozent des Maximalwertes der Lohnklasse bei Lohnklasse 17
+e.
+84,9 Prozent des Maximalwertes der Lohnklasse bei Lohnklasse 18
+2
+Die Werte in Absatz 1a–e werden jährlich per 1. März in jeweils fünf gleichmässigen
+Schritten angehoben, bis sie 90 Prozent des Maximalwerts der jeweiligen Lohnklasse
+entsprechen. Die erste Anhebung erfolgt per 1. März 2024, die letzte per 1. März 2028.
+1
+
 § 41
 1
 
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 2003 in Kraft. Sie ist zu veröffentlichen.
-
-Nr. 73a
 
 Nr. 73a
 
@@ -790,12 +820,22 @@ Ingress
 § 6 Abs. 4
 § 6 Abs. 5bis
 §7
+§7
+§ 7 Abs. 1
+§ 7 Abs. 1, b.
+§ 7 Abs. 1, c.
+§ 7 Abs. 2
+§ 7 Abs. 3
 § 7a
+§ 7a Abs. 1
+§ 7a Abs. 1bis
 §8
+§ 8 Abs. 1
 §9
 § 10
 § 11
 § 12
+§ 12 Abs. 1
 § 12a
 § 13
 § 13a
@@ -817,6 +857,8 @@ Ingress
 § 34
 § 34 Abs. 1
 § 35 Abs. 2
+Titel 8
+§ 40a
 Anhang 1
 Anhang 2
 Anhang 2
@@ -828,14 +870,6 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
-Anhang 3
-Anhang 3
-Anhang 3
-Anhang 4
-Anhang 5
-Anhang 5
-Anhang 5
-Anhang 6
 
 Beschlussdatum
 24.09.2002
@@ -848,12 +882,22 @@ Beschlussdatum
 22.11.2011
 18.02.2014
 22.11.2011
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+22.11.2011
+12.12.2023
+12.12.2023
+22.11.2011
+12.12.2023
 22.11.2011
 22.11.2011
 22.11.2011
 22.11.2011
-22.11.2011
-22.11.2011
+12.12.2023
 22.11.2011
 31.03.2015
 31.03.2015
@@ -875,6 +919,8 @@ Beschlussdatum
 21.05.2013
 20.11.2018
 01.12.2006
+12.12.2023
+12.12.2023
 18.02.2014
 22.11.2011
 03.05.2022
@@ -886,14 +932,6 @@ Beschlussdatum
 30.04.2013
 15.12.2015
 11.06.2019
-05.01.2021
-03.05.2022
-28.03.2023
-22.11.2011
-22.11.2011
-07.04.2014
-15.12.2015
-22.11.2011
 
 Inkrafttreten
 01.01.2003
@@ -906,12 +944,22 @@ Inkrafttreten
 01.01.2012
 01.07.2014
 01.01.2012
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.01.2012
+01.03.2024
+01.03.2024
+01.01.2012
+01.03.2024
 01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
+01.03.2024
 01.01.2012
 01.07.2015
 01.07.2015
@@ -933,6 +981,8 @@ Inkrafttreten
 01.01.2014
 01.01.2019
 01.01.2007
+01.03.2024
+01.03.2024
 01.07.2014
 01.01.2012
 01.01.2023
@@ -944,14 +994,6 @@ Inkrafttreten
 01.06.2013
 01.01.2016
 01.07.2019
-01.01.2021
-01.01.2023
-01.06.2023
-01.01.2012
-01.01.2012
-01.07.2014
-01.01.2016
-01.01.2012
 
 Änderung
 Erstfassung
@@ -964,7 +1006,17 @@ aufgehoben
 geändert
 eingefügt
 geändert
+Titel geändert
+geändert
+geändert
+geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -991,6 +1043,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1002,14 +1056,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-aufgehoben
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-aufgehoben
 
 Fundstelle G
 G 2002 379
@@ -1022,12 +1068,22 @@ G 2011 319
 G 2011 319
 G 2014 81
 G 2011 319
+G 2023-099
+G 2023-099
+G 2023-099
+G 2023-099
+G 2023-099
+G 2023-099
+G 2011 319
+G 2023-099
+G 2023-099
+G 2011 319
+G 2023-099
 G 2011 319
 G 2011 319
 G 2011 319
 G 2011 319
-G 2011 319
-G 2011 319
+G 2023-099
 G 2011 319
 G 2015 116
 G 2015 116
@@ -1049,6 +1105,8 @@ G 2020-011
 G 2013 254
 G 2018-073
 G 2006 377
+G 2023-099
+G 2023-099
 G 2014 81
 G 2011 319
 G 2022-025
@@ -1060,18 +1118,67 @@ G 2013 164
 G 2013 187
 G 2015 367
 G 2019-020
+
+16
+Element
+Anhang 3
+Anhang 3
+Anhang 3
+Anhang 3
+Anhang 4
+Anhang 5
+Anhang 5
+Anhang 5
+Anhang 6
+
+Nr. 73a
+Beschlussdatum
+05.01.2021
+03.05.2022
+28.03.2023
+05.11.2024
+22.11.2011
+22.11.2011
+07.04.2014
+15.12.2015
+22.11.2011
+
+Inkrafttreten
+01.01.2021
+01.01.2023
+01.06.2023
+01.01.2024
+01.01.2012
+01.01.2012
+01.07.2014
+01.01.2016
+01.01.2012
+
+Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+
+Fundstelle G
 G 2021-005
 G 2022-025
 G 2023-031
+G 2024-071
 G 2011 319
 G 2011 319
 G 2014 181
 G 2015 367
 G 2011 319
 
-16
-
 Nr. 73a
+
+17
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1131,6 +1238,10 @@ Beschlussdatum
 03.05.2022
 03.05.2022
 28.03.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
 
 Inkrafttreten
 01.01.2003
@@ -1189,6 +1300,10 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.06.2023
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
 
 Element
 Erlass
@@ -1247,6 +1362,10 @@ Anhang 3
 Anhang 2
 Anhang 3
 Anhang 3
+§7
+§ 7 Abs. 1
+§ 7 Abs. 1, b.
+§ 7 Abs. 1, c.
 
 Änderung
 Erstfassung
@@ -1305,6 +1424,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Titel geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2002 379
@@ -1363,6 +1486,67 @@ G 2021-005
 G 2022-025
 G 2022-025
 G 2023-031
+G 2023-099
+G 2023-099
+G 2023-099
+G 2023-099
+
+18
+Beschlussdatum
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+05.11.2024
+
+Nr. 73a
+Inkrafttreten
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.01.2024
+
+Element
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 7a Abs. 1
+§ 7a Abs. 1bis
+§ 8 Abs. 1
+§ 12 Abs. 1
+Titel 8
+§ 40a
+Anhang 3
+
+Änderung
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+Inhalt geändert
+
+Fundstelle G
+G 2023-099
+G 2023-099
+G 2023-099
+G 2023-099
+G 2023-099
+G 2023-099
+G 2023-099
+G 2023-099
+G 2024-071
 
 Nr. 73a-A1
 
@@ -6095,7 +6279,7 @@ relevanten politischen Prozesse und Abläufe
 
 Nr. 73a-A3
 Anhang 3
-(Stand 01.06.2023)
+(Stand 01.09.2024)
 
 Entschädigungen für Kommissionsmitglieder
 und für Angestellte im Nebenamt gemäss § 5
@@ -6144,8 +6328,12 @@ Justiz- und Sicherheitsdepartement
 – Präsident oder Präsidentin des Einigungsamtes
 – Vizepräsident oder Vizepräsidentin und Mitglieder
 des Einigungsamtes
-– ...
-– ...
+– Stabschef oder Stabschefin des kantonalen Führungsstabes
+– Stellvertretung des Stabschefs oder der Stabschefin
+des kantonalen Führungsstabes
+– Leiterinnen und Leiter der Führungsgrundgebiete
+des kantonalen Führungsstabes
+– Übrige Angehörige des kantonalen Führungsstabes
 Gesundheits- und Sozialdepartement
 – Amtlicher Arzt oder amtliche Ärztin für die
 Erstellung des Jahresberichts und die Teilnahme an Sitzungen
@@ -6177,6 +6365,13 @@ beim Staat beschäftigt sind
 
 Fr. 84.–/Std.
 Fr. 63.–/Std.
+Fr. 105.–/Std.
+Fr.
+
+85.–/Std.
+
+Fr. 85.–/Std.
+Fr. 65.–/Std.
 
 Fr. 94.–/Std.
 Fr. 53.–/Std.
