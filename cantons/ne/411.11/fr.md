@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.11"
 title: "Règlement général des lycées cantonaux"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208723/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238548/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10602"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 général des lycées cantonaux
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret du Grand Conseil, du 9 avril 1997;
@@ -43,10 +43,11 @@ Article premier 1L'enseignement préparant à la maturité gymnasiale et aux
 études supérieures est dispensé dans trois lycées:
 Le Lycée Denis-de-Rougemont, formé du Gymnase cantonal de Neuchâtel et
 du Gymnase du Val-de-Travers, à Fleurier;
-Le Lycée Jean-Piaget, formé de l'Ecole supérieure de commerce et du
-Gymnase Numa-Droz, à Neuchâtel;
-Le Lycée Blaise-Cendrars, formé du Gymnase cantonal de La Chaux-deFonds et de la section maturité gymnasiale du Centre intercommunal de
-formation des Montagnes neuchâteloises.
+Le Lycée Jean-Piaget, formé de l'Ecole supérieure de commerce et du Gymnase
+Numa-Droz, à Neuchâtel;
+Le Lycée Blaise-Cendrars, formé du Gymnase cantonal de La Chaux-de-Fonds
+et de la section maturité gymnasiale du Centre intercommunal de formation des
+Montagnes neuchâteloises.
 2
 
 Conformément à l'article 5 de l'ordonnance fédérale de reconnaissance des
@@ -67,9 +68,9 @@ FO 1997 No 36
 Organisation
 
 Art. 2 1Chacune des écoles assure l'enseignement des disciplines
-fondamentales prévues par l'ORRM; elles se répartissent les options
-spécifiques et les options complémentaires en fonction des besoins et selon
-leurs possibilités.
+fondamentales prévues par l'ORRM; elles se répartissent les options spécifiques
+et les options complémentaires en fonction des besoins et selon leurs
+possibilités.
 2
 
 Les lycées proposent une offre suffisamment diversifiée d'options et entre eux
@@ -84,9 +85,8 @@ Art. 35)
 Dans les lycées, la durée des études est de trois ans.
 
 L’enseignement de la dernière année de scolarité obligatoire, et en particulier
-les objectifs poursuivis dans le niveau 2 des disciplines à niveaux, est
-coordonné avec le programme de maturité gymnasiale dispensé dans les
-lycées.
+les objectifs poursuivis dans le niveau 2 des disciplines à niveaux, est coordonné
+avec le programme de maturité gymnasiale dispensé dans les lycées.
 2
 
 Règlements
@@ -100,8 +100,8 @@ Chaque lycée est soumis à un règlement interne.
 
 3
 
-Les règlements internes sont édictés par le Département de la formation, de
-la digitalisation et des sports (ci-après: le département).
+Les règlements internes sont édictés par le Département de la formation, des
+finances et de la digitalisation (DFFD) (ci-après: le département).
 
 CHAPITRE 2
 Autorités de surveillance
@@ -116,8 +116,8 @@ lycées, conformément à la loi sur l'enseignement secondaire supérieur, artic
 7.
 2
 
-Il prend à l'égard des lycées toute mesure qui n'est pas expressément
-réservée au Conseil d'Etat par la loi, les règlements ou les conventions.
+Il prend à l'égard des lycées toute mesure qui n'est pas expressément réservée
+au Conseil d'Etat par la loi, les règlements ou les conventions.
 
 CHAPITRE 3
 Commissions des lycées7)
@@ -143,21 +143,21 @@ Organisation
 Teneur selon A du 3 juillet 2019 (FO 2019 N° 27) avec effet au 1et juillet 2019
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
 2010-2011
 
 411.11
-Art. 88) 1La commission cantonale est présidée par le conseiller d'Etat, chef
-du département.
+Art. 88) 1La commission cantonale est présidée par le conseiller d'Etat, chef du
+département.
 2
 
 Font en outre partie de la commission cantonale, avec voix consultative, un
 représentant du service des formations postobligatoires et de l'orientation (ciaprès: SFPO), un directeur de chacun des lycées, un représentant des écoles
-professionnelles et un représentant du corps enseignant par lycée. Ces
-derniers n'assistent pas aux débats concernant les préavis de nomination.
+professionnelles et un représentant du corps enseignant par lycée. Ces derniers
+n'assistent pas aux débats concernant les préavis de nomination.
 3
 
 Le procès-verbal des séances est tenu par le SFPO.
@@ -181,18 +181,18 @@ sont remis chaque année par les directions des lycées.
 3
 
 Elle donne son préavis en matière de structure et de plans de développement
-des écoles et des lycées, de création de nouveaux postes, de nominations et
-de ratification de nomination des directeurs, de plans d'études et programmes
+des écoles et des lycées, de création de nouveaux postes, de nominations et de
+ratification de nomination des directeurs, de plans d'études et programmes
 d'enseignement, de règlement des études.
 Commissions de
 lycée
 
-Art. 119) 1Au début de chaque période législative, le Conseil d'Etat institue
-une commission consultative par lycée, dites commission du Lycée Denis-deRougemont, commission du Lycée Jean-Piaget, commission du Lycée BlaiseCendrars et désignées ci-après commissions de lycée.
+Art. 119) 1Au début de chaque période législative, le Conseil d'Etat institue une
+commission consultative par lycée, dites commission du Lycée Denis-deRougemont, commission du Lycée Jean-Piaget, commission du Lycée BlaiseCendrars et désignées ci-après commissions de lycée.
 2
 
-Les commissions de lycée comprennent chacune cinq membres extérieurs
-aux lycées et représentatifs des régions et des milieux concernés.
+Les commissions de lycée comprennent chacune cinq membres extérieurs aux
+lycées et représentatifs des régions et des milieux concernés.
 3
 
 Les membres des commissions de lycée sont membres de la commission
@@ -203,19 +203,23 @@ Art. 1210) 1Les commissions de lycée élisent leur président et délibèrent e
 présence d'un représentant du SFPO.
 2
 
-Font en outre partie de chaque commission de lycée, avec voix consultative,
-le ou les directeurs de lycée, un représentant du corps enseignant et un
-représentant des élèves. Ces deux derniers n'assistent pas aux débats
-touchant les préavis de nomination ou les questions personnelles.
+Font en outre partie de chaque commission de lycée, avec voix consultative, le
+ou les directeurs de lycée, un représentant du corps enseignant et un
+représentant des élèves. Ces deux derniers n'assistent pas aux débats touchant
+les préavis de nomination ou les questions personnelles.
 3
 
-Le procès-verbal des séances est tenu par le secrétariat du directeur du
-lycée.
+Le procès-verbal des séances est tenu par le secrétariat du directeur du lycée.
 
+4
+
+Les commissions de lycée siègent séparément et tiennent séance chaque fois
+que les circonstances l'exigent, mais au moins une fois par an avant la réunion
+de la commission cantonale.
 8)
 
 Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
-2010-2011 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011
+2010-2011 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1er août 2011
 9) Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
 2010-2011
 10) Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
@@ -224,11 +228,6 @@ Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année
 3
 
 411.11
-4
-
-Les commissions de lycée siègent séparément et tiennent séance chaque fois
-que les circonstances l'exigent, mais au moins une fois par an avant la réunion
-de la commission cantonale.
 Compétences des
 commissions de
 lycée
@@ -254,9 +253,9 @@ Art. 14 La direction de chaque lycée est assurée par un directeur.
 Membres de la
 direction
 
-Art. 1512) 1Le directeur est assisté par un ou plusieurs membres de la
-direction selon un organigramme propre à chaque lycée, défini par une
-réglementation interne et approuvé par le Conseil d'Etat.
+Art. 1512) 1Le directeur est assisté par un ou plusieurs membres de la direction
+selon un organigramme propre à chaque lycée, défini par une réglementation
+interne et approuvé par le Conseil d'Etat.
 2
 
 Le directeur et les membres des directions de chaque lycée sont nommés par
@@ -282,21 +281,22 @@ particulières
 
 Art. 1713) Le directeur a également les attributions suivantes:
 a) il réunit en conseil du lycée ou en conférence de maîtres tout ou partie du
-corps enseignant du lycée ou de l'école pour discuter de l'enseignement
-ainsi que de la formation et de la promotion des élèves;
+corps enseignant du lycée ou de l'école pour discuter de l'enseignement ainsi
+que de la formation et de la promotion des élèves;
+b) il organise les sessions d'examens pour l'obtention des certificats de maturité;
+
 11)
 
 Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
 2010-2011
 12) Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-13) Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet dès la rentrée scolaire 20172018 pour le personnel enseignant des lycées et dès le 1er janvier 2018 pour le personnel
-enseignant des établissements de formation professionnelle
+13) Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet dès la rentrée scolaire 2017-2018
+pour le personnel enseignant des lycées et dès le 1er janvier 2018 pour le personnel enseignant
+des établissements de formation professionnelle
 
 4
 
 411.11
-b) il organise les sessions d'examens pour l'obtention des certificats de
-maturité;
 c) il veille au contrôle de la fréquentation des cours et au maintien de l'ordre et
 de la discipline;
 d) il dirige les services et assure la gestion des ressources humaines mises à
@@ -319,15 +319,8 @@ générale ou de
 l'administrateur
 général
 
-Art. 17b15) 1L'administratrice générale ou
-notamment les tâches et fonctions suivantes:
-
-l'administrateur
-
-général
-
-a
-
+Art. 17b15) 1L'administratrice générale ou l'administrateur général a notamment
+les tâches et fonctions suivantes:
 a) faire le lien, pour les tâches qui sont les siennes, entre les lycées, le SFPO,
 le département, les services centraux de l'Etat et autres autorités;
 b) prendre en charge la planification et la conduite de la gestion financière des
@@ -342,8 +335,8 @@ d'enseignement (matériel, locaux, traitement du personnel) communes aux
 trois lycées.
 2
 
-Le Conseil d'Etat nomme l'administratrice générale ou l'administrateur
-général.
+Le Conseil d'Etat nomme l'administratrice générale ou l'administrateur général.
+
 Comité de
 coordination
 administrative des
@@ -354,8 +347,8 @@ l'administrateur général des lycées se réunissent au sein du comité de
 coordination administrative des lycées.
 2
 
-Ce comité a pour but de coordonner les tâches administratives communes
-aux lycées.
+Ce comité a pour but de coordonner les tâches administratives communes aux
+lycées.
 Conseil du lycée
 
 Art. 18 1Dans chaque lycée, les maîtres nommés et les maîtres engagés
@@ -363,8 +356,12 @@ provisoirement forment le conseil du lycée. Les stagiaires et les remplaçants
 assistent aux séances avec voix consultative.
 2
 
-Le directeur préside le conseil du lycée dont il est le répondant. Chaque
-conseil élit son vice-président et son secrétaire.
+Le directeur préside le conseil du lycée dont il est le répondant. Chaque conseil
+élit son vice-président et son secrétaire.
+Bureau du conseil
+
+Art. 19 Dans chaque lycée existe un bureau du conseil chargé de préparer les
+séances du conseil. Il est composé des membres de la direction et de
 14)
 
 Introduit par A du 30 septembre 2013 (FO 2013 N° 40) avec effet à la rentrée scolaire 20132014
@@ -374,18 +371,13 @@ Introduit par A du 30 septembre 2013 (FO 2013 N° 40) avec effet à la rentrée 
 5
 
 411.11
-Bureau du conseil
-
-Art. 19 Dans chaque lycée existe un bureau du conseil chargé de préparer
-les séances du conseil. Il est composé des membres de la direction et de
-représentants du corps enseignant des écoles concernées; le règlement
-interne précise le nombre des membres, le mode de désignation et le
-fonctionnement de cet organe.
-
+représentants du corps enseignant des écoles concernées; le règlement interne
+précise le nombre des membres, le mode de désignation et le fonctionnement
+de cet organe.
 Organisation
 
-Art. 20 1Le conseil se réunit sur convocation de son président ou à la
-demande écrite des 10% de ses membres au moins.
+Art. 20 1Le conseil se réunit sur convocation de son président ou à la demande
+écrite des 10% de ses membres au moins.
 2
 
 Les convocations sont faites par écrit dix jours au moins avant la séance, les
@@ -409,8 +401,8 @@ Compétences
 Art. 22 Le conseil a droit de préconsultation et de proposition sur tout ce qui
 concerne l'organisation des études, notamment:
 a) sur les plans d'études et programmes d'enseignement;
-b) sur les questions qui lui sont soumises par le département, la commission
-du lycée ou la direction;
+b) sur les questions qui lui sont soumises par le département, la commission du
+lycée ou la direction;
 c) sur les propositions individuelles de ses membres admises à la discussion
 par lesdits conseils.
 
@@ -436,8 +428,8 @@ Corps enseignant
 
 Art. 2517) 1Le corps enseignant de chaque école se compose de maîtres
 nommés dans un lycée pour un poste complet ou partiel ainsi que de maîtres
-engagés selon les procédures de la loi sur le statut de la fonction publique et
-de ses règlements d'application.
+engagés selon les procédures de la loi sur le statut de la fonction publique et de
+ses règlements d'application.
 2
 
 Les membres du personnel enseignant de chaque lycée sont nommés par le
@@ -445,6 +437,8 @@ département sur préavis de la commission de lycée.
 3
 
 Les maîtres peuvent être chargés de mandats particuliers.
+
+Devoirs généraux
 
 17)
 
@@ -454,8 +448,6 @@ Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1 er ja
 du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
 
 411.11
-Devoirs généraux
-
 Art. 26 1L'enseignement doit être donné aussi objectivement que possible et
 dans le respect des institutions et de la personnalité de l'élève. Les élèves sont
 traités avec équité.
@@ -471,17 +463,16 @@ En accord avec le directeur, ils sont responsables du maintien de la discipline.
 Devoirs
 particuliers
 
-Art. 27 1Les maîtres se conforment au plan d'études-cadre et aux
-programmes d'enseignement.
+Art. 27 1Les maîtres se conforment au plan d'études-cadre et aux programmes
+d'enseignement.
 2
 
-Ils respectent l'horaire établi et appliquent les règlements scolaires et
-directives du lycée où ils exercent leurs fonctions.
+Ils respectent l'horaire établi et appliquent les règlements scolaires et directives
+du lycée où ils exercent leurs fonctions.
 3
 
-Ils ont l'obligation de participer aux manifestations et aux examens; ils
-assistent aux conférences auxquelles le département ou la direction les
-convoquent.
+Ils ont l'obligation de participer aux manifestations et aux examens; ils assistent
+aux conférences auxquelles le département ou la direction les convoquent.
 Maîtres de classes Art. 28
 
 Le directeur désigne des maîtres de classe dont les tâches sont
@@ -493,8 +484,8 @@ Admissions
 promotions
 examens
 
-Art. 29 Les conditions d'admission, de promotion ainsi que d'organisation et
-de sanction des examens sont fixées par le règlement des études.
+Art. 29 Les conditions d'admission, de promotion ainsi que d'organisation et de
+sanction des examens sont fixées par le règlement des études.
 
 Auditeurs
 
@@ -504,8 +495,8 @@ peuvent être admis en tout temps.
 Discipline
 
 Art. 31 Les élèves qui se rendent coupables d'une infraction au règlement
-interne dont ils relèvent ou, de façon générale, aux règles et directives
-établies, sont passibles de sanctions.
+interne dont ils relèvent ou, de façon générale, aux règles et directives établies,
+sont passibles de sanctions.
 Art. 32 1Le directeur est compétent pour prononcer les sanctions prévues par
 les règlements internes.
 2
@@ -513,8 +504,8 @@ les règlements internes.
 Le recours au département est réservé.
 
 Art. 33 1La commission de lycée est compétente pour prononcer, sur préavis
-du directeur, l'exclusion définitive du lycée. Elle statue après que l'intéressé
-(ou son représentant légal) a été entendu.
+du directeur, l'exclusion définitive du lycée. Elle statue après que l'intéressé (ou
+son représentant légal) a été entendu.
 2
 
 Le recours au département est réservé.
@@ -523,8 +514,8 @@ Parents et public
 en général
 
 Art. 34 Dans le cadre de l'organisation interne de chaque école, la direction
-s'efforce d'intéresser régulièrement les parents et le public en général aux
-divers aspects de la formation supérieure et de la vie du lycée.
+s'efforce d'intéresser régulièrement les parents et le public en général aux divers
+aspects de la formation supérieure et de la vie du lycée.
 
 7
 
@@ -543,8 +534,8 @@ un écolage annuel dont le montant et les catégories sont fixés par le Conseil
 d'Etat.
 3
 
-Le domicile des élèves et auditeurs est le lieu de résidence de leurs parents
-ou représentants légaux.
+Le domicile des élèves et auditeurs est le lieu de résidence de leurs parents ou
+représentants légaux.
 Frais divers
 
 Art. 36
@@ -560,8 +551,8 @@ annuellement en guise de participation financière des élèves à des
 manifestations culturelles, des frais de photocopie ou de matériel scolaire.
 3
 
-Des taxes sont également perçues pour les examens passés hors des
-sessions normales.
+Des taxes sont également perçues pour les examens passés hors des sessions
+normales.
 4
 
 Des émoluments peuvent être exigés pour l'établissement de documents
@@ -570,16 +561,16 @@ administratifs.
 CHAPITRE 8
 Dispositions particulières et finales
 Art. 37 Les membres des directions et les enseignants actuellement nommés
-ou engagés dans les écoles mentionnées à l'article premier seront confirmés
-ou reconduits dans leurs fonctions à la rentrée scolaire d'août 1999 au sein
-des trois lycées cantonaux, sous réserve de modification des structures de
-direction et dans les limites de la loi sur le statut de la fonction publique.
+ou engagés dans les écoles mentionnées à l'article premier seront confirmés ou
+reconduits dans leurs fonctions à la rentrée scolaire d'août 1999 au sein des
+trois lycées cantonaux, sous réserve de modification des structures de direction
+et dans les limites de la loi sur le statut de la fonction publique.
 Art. 38 1Le département est chargé de l'application du présent règlement qui
 entre en vigueur à la rentrée scolaire d'août 1999 et qui sera publié dans la
 Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 2
 
-Toutes les dispositions réglementaires antérieures et contraires concernant
-les gymnases cantonaux seront abrogées lors de son entrée en vigueur.
+Toutes les dispositions réglementaires antérieures et contraires concernant les
+gymnases cantonaux seront abrogées lors de son entrée en vigueur.
 
 8
