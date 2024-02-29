@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.201.00"
 title: "Règlement concernant le système de thésaurisation personnelle proposé au personnel enseignant du Conservatoire neuchâtelois"
 lang: "fr"
-version: "2021-08-23"
-source: "https://www.lexfind.ch/tolv/213159/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238678/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11226"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ proposé au personnel enseignant du Conservatoire
 neuchâtelois1)
 
 Etat au
-23 août 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Conservatoire neuchâtelois, du 27 juin 19952),
@@ -29,8 +29,7 @@ juillet 19963),
 vu l'arrêté relatif à la classification des fonctions et de l'indice horaire des
 membres de la direction et du personnel enseignant du Conservatoire
 neuchâtelois, du 3 juillet 19964),
-vu le préavis de la commission du Conservatoire neuchâtelois, du 27 mars
-2003;
+vu le préavis de la commission du Conservatoire neuchâtelois, du 27 mars 2003;
 sur la proposition du conseiller d'Etat, chef du Département de l'instruction
 publique et des affaires culturelles,
 arrête:
@@ -39,16 +38,16 @@ But
 
 Article premier5) Afin d'atténuer les effets salariaux découlant des variations
 du nombre d'élèves, le personnel enseignant du Conservatoire de musique
-neuchâtelois (ci-après: le Conservatoire) peut, de manière volontaire,
-demander le report de la rémunération d'un certain nombre de périodes
-enseignées afin de pouvoir en bénéficier ultérieurement lors d'une baisse
-passagère du taux d'activité.
+neuchâtelois (ci-après: le Conservatoire) peut, de manière volontaire, demander
+le report de la rémunération d'un certain nombre de périodes enseignées afin
+de pouvoir en bénéficier ultérieurement lors d'une baisse passagère du taux
+d'activité.
 
 Champ
 d'application
 
-Art. 26) Peut bénéficier du système de thésaurisation personnelle le
-personnel enseignant du Conservatoire de musique neuchâtelois (classes non
+Art. 26) Peut bénéficier du système de thésaurisation personnelle le personnel
+enseignant du Conservatoire de musique neuchâtelois (classes non
 professionnelles).
 
 Définition
@@ -102,8 +101,7 @@ Art. 710) Dans le but de rendre possible le maintien dans la durée d'un salaire
 correspondant à un poste complet, l’enseignant(e) peut être autorisé(e) à
 dispenser, par semestre, au maximum quatre périodes de plus que l’indice
 horaire correspondant au temps complet et à les thésauriser. L’activité
-rémunérée ne peut, par contre, pas dépasser le taux d’activité à temps
-complet.
+rémunérée ne peut, par contre, pas dépasser le taux d’activité à temps complet.
 
 Récupération
 a) rétribution
@@ -127,10 +125,10 @@ admis par
 semestre
 
 Art. 1111) 1L'enseignant(e) peut librement récupérer jusqu'à quatre périodes
-par semestre. Ce nombre peut être porté à dix périodes par semestre si son
-taux d'activité devait fortement diminuer, à condition toutefois que le taux
-d'activité rémunéré total, y compris les autres activités liées au Conservatoire,
-ne soit pas de ce fait supérieur à celui du semestre précédent.
+par semestre. Ce nombre peut être porté à dix périodes par semestre si son taux
+d'activité devait fortement diminuer, à condition toutefois que le taux d'activité
+rémunéré total, y compris les autres activités liées au Conservatoire, ne soit pas
+de ce fait supérieur à celui du semestre précédent.
 
 1
 
@@ -155,6 +153,8 @@ Art. 12 En cas de baisse volontaire du taux d'activité et si la réduction ne
 résulte pas d'une diminution du nombre d'élèves, le nombre de périodes
 récupérées est de quatre au maximum.
 
+f) commun accord
+
 8)
 
 Abrogé par A du 29 mars 2021 (FO 2021 N° 13) avec effet au 23 août 2021
@@ -167,12 +167,9 @@ et A du 29 mars 2021 (FO 2021 N° 13) avec effet au 23 août 2021
 2
 
 451.201.00
-D’un commun accord, la direction du Conservatoire et
+Art. 12a12) D’un commun accord, la direction du Conservatoire et
 l’enseignant(e) peuvent prévoir un nombre de périodes supérieur à celui prévu
 aux articles 11, alinéa 1 et 12.
-
-f) commun accord Art. 12a12)
-
 Gestion
 administrative
 
@@ -187,9 +184,9 @@ c) l'état de thésaurisation totale.
 L'enseignant(e) est tenu(e) de contrôler cette attestation et d'en confirmer
 l'exactitude au secrétariat du Conservatoire.
 Art. 13a14) Le taux d’activité effectif est pris en considération pour la
-détermination des droits dépendant du taux d’activité qui sont prévus aux
-articles 4a, 21 et 28 du règlement général d’application de la loi sur le statut de
-la fonction publique dans l’enseignement, du 21 décembre 200515).
+détermination des droits dépendant du taux d’activité qui sont prévus aux articles
+4a, 21 et 28 du règlement général d’application de la loi sur le statut de la
+fonction publique dans l’enseignement, du 21 décembre 200515).
 Retraite
 
 Art. 14 1Durant les trois années scolaires précédant son départ à la retraite,
@@ -207,8 +204,7 @@ thésaurisation avant son départ.
 2
 
 Si cela s'avère impossible pour des raisons d'organisation de l'enseignement,
-le solde des périodes thésaurisées est payé après la fin des rapports de
-service.
+le solde des périodes thésaurisées est payé après la fin des rapports de service.
 Décès
 
 Art. 16 En cas de décès d'un(e) enseignant(e), le montant correspondant à la
@@ -224,8 +220,8 @@ législation neuchâteloise.
 
 Exécution
 
-Art. 1816) Le Département de la formation, de la digitalisation et des sports est
-chargé de l'application du présent règlement.
+Art. 1816) Le Département de la formation, des finances et de la digitalisation
+est chargé de l'application du présent règlement.
 
 12)
 
@@ -235,9 +231,9 @@ Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) avec effet rétroactif au 2
 15) RSN 152.513
 16) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 13)
 
 3
