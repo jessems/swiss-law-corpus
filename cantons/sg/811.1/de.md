@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "811.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/811.1/versions/3594/show_as_json"
+version: "2024-03-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/811.1/versions/3595/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16389"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuergesetz
 
 (StG)
 
-vom 09.04.1998 (Stand 01.01.2024)
+vom 09.04.1998 (Stand 01.03.2024)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -752,7 +752,7 @@ c) ...
 - a) die Kapitalgesellschaften (Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften mit beschränkter Haftung) und die Genossenschaften;
 - b) die Vereine, die Stiftungen, die Korporationen des Privatrechts sowie die Körperschaften und die Anstalten des öffentlichen Rechts.
 
-<sup>2</sup> Die kollektiven Kapitalanlagen mit direktem Grundbesitz nach Art. 58 des eidgenössischen Kollektivanlagengesetzes vom 23. Juni 2006[^21] sind den juristischen Personen gleichgestellt. Die Investmentgesellschaften mit festem Kapital nach Art. 110 des eidgenössischen Kollektivanlagengesetzes vom 23. Juni 2006[^22] werden wie Kapitalgesellschaften besteuert.
+<sup>2</sup> Die kollektiven Kapitalanlagen mit direktem Grundbesitz nach Art. 58 oder Art. 118a des eidgenössischen Kollektivanlagengesetzes vom 23. Juni 2006[^21] sind den juristischen Personen gleichgestellt. Die Investmentgesellschaften mit festem Kapital nach Art. 110 des eidgenössischen Kollektivanlagengesetzes vom 23. Juni 2006[^22] werden wie Kapitalgesellschaften besteuert.\*
 
 <sup>3</sup> Ausländische juristische Personen sowie aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtige ausländische Handelsgesellschaften und andere ausländische Personengesamtheiten ohne juristische Persönlichkeit sind den inländischen juristischen Personen gleichgestellt, denen sie rechtlich oder tatsächlich am ähnlichsten sind.
 
@@ -2989,6 +2989,7 @@ nGS 33–116
 | Art. 68 | geändert | 41–85 | 24.09.2006 | *keine Angabe* |
 | Art. 69 | geändert | 35–63 | 26.05.2000 | *keine Angabe* |
 | Art. 70 | geändert | 43–159 | 28.09.2008 | *keine Angabe* |
+| Art. 70, Abs. 2 | geändert | 2023-054 | 08.08.2023 | 01.03.2024 |
 | Art. 72, Abs. 1, c) | geändert | 2018-073 | 14.08.2018 | 01.01.2019 |
 | Art. 72, Abs. 1, d) | eingefügt | 2018-073 | 14.08.2018 | 01.01.2019 |
 | Art. 73, Abs. 1 | geändert | 2019-042 | 24.04.2019 | 01.01.2020 |
@@ -3687,6 +3688,7 @@ nGS 33–116
 | 08.08.2023 | 01.01.2024 | Art. 40, Abs. 3, c) | eingefügt | 2023-054 |
 | 08.08.2023 | 01.01.2024 | Art. 40, Abs. 3, d) | eingefügt | 2023-054 |
 | 08.08.2023 | 01.01.2024 | Art. 40, Abs. 4 | eingefügt | 2023-054 |
+| 08.08.2023 | 01.03.2024 | Art. 70, Abs. 2 | geändert | 2023-054 |
 | 08.08.2023 | 01.01.2024 | Art. 84, Abs. 2, a) | geändert | 2023-054 |
 | 08.08.2023 | 01.01.2024 | Art. 84, Abs. 2, f) | geändert | 2023-054 |
 | 08.08.2023 | 01.01.2024 | Art. 84, Abs. 2, g) | eingefügt | 2023-054 |
