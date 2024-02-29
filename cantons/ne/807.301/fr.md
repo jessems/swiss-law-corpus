@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "807.301"
 title: "Règlement concernant la protection des patients hospitalisés en milieu psychiatrique"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/226213/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238621/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11328"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la protection des patients hospitalisés
 en milieu psychiatrique (RPP)
 
 Etat au
-1er août 2013
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi de santé, du 6 février 19951);
@@ -50,8 +50,8 @@ Il institue un contrôle des conditions de séjour en hôpital psychiatrique.
 Champ
 d'application
 
-Art. 2 1Le présent règlement s'applique aux personnes résidant ou de
-passage dans le canton, dont l'état de santé requiert des soins dans un hôpital
+Art. 2 1Le présent règlement s'applique aux personnes résidant ou de passage
+dans le canton, dont l'état de santé requiert des soins dans un hôpital
 psychiatrique.
 2
 
@@ -85,8 +85,8 @@ Le médecin cantonal ou son suppléant préside la commission.
 
 3
 
-Le Conseil d'Etat désigne un suppléant pour chaque membre de la
-commission.
+Le Conseil d'Etat désigne un suppléant pour chaque membre de la commission.
+
 Mission
 
 Art. 4 La commission a pour mission de veiller au respect des droits des
@@ -94,8 +94,8 @@ patients hospitalisés en psychiatrie.
 
 Compétences
 
-Art. 5 1La commission contrôle l'environnement institutionnel et son impact
-sur le droit des patients.
+Art. 5 1La commission contrôle l'environnement institutionnel et son impact sur
+le droit des patients.
 2
 
 Elle s'assure en particulier que l'institution satisfait aux exigences posées à
@@ -122,9 +122,8 @@ Quand elle le juge nécessaire, la commission peut faire appel à des experts.
 6
 
 Lorsqu'elle constate des irrégularités, la commission ordonne à l'institution d'y
-remédier dans les meilleurs délais. En cas de manquements graves ou
-répétés, elle transmet le dossier à l'autorité de surveillance prévue par l'article
-2 RASI.
+remédier dans les meilleurs délais. En cas de manquements graves ou répétés,
+elle transmet le dossier à l'autorité de surveillance prévue par l'article 2 RASI.
 Obligations des
 institutions
 psychiatriques
@@ -148,9 +147,9 @@ Fonctionnement;
 visite trimestrielle
 et inopinée
 
-Art. 7 1La commission effectue au moins quatre visites annuelles des
-hôpitaux psychiatriques et voue une attention toute particulière aux patients
-hospitalisés depuis plus de six mois.
+Art. 7 1La commission effectue au moins quatre visites annuelles des hôpitaux
+psychiatriques et voue une attention toute particulière aux patients hospitalisés
+depuis plus de six mois.
 2
 
 Lors de la visite, les médecins renseignent les commissaires. Le médecin
@@ -159,19 +158,18 @@ cantonal peut consulter le dossier médical.
 
 La commission peut procéder à d'autres visites annoncées ou inopinées.
 
+Auditions
+
 2
 
 807.301
-Auditions
-
 Art. 8 1Lors des visites, la commission procède aux auditions des patients qui
 le désirent en présence, le cas échéant, d’une tierce personne qu’ils auraient
 spécialement désignée pour les assister à cette occasion.
 2
 
 En dehors des visites annoncées, le président de la commission peut
-auditionner le patient qui en fait la demande. Il en rend compte à la
-commission.
+auditionner le patient qui en fait la demande. Il en rend compte à la commission.
 Secret de fonction
 
 Art. 9 Les membres de la commission sont tenus à un devoir général de
@@ -237,9 +235,9 @@ personnelle
 Saisine de la
 commission
 
-Art. 15 Le patient, son représentant légal, la personne qu'il a désignée pour
-le représenter ou l’un de ses proches peuvent en tout temps saisir la
-commission pour contester une mesure restreignant la liberté personnelle.
+Art. 15 Le patient, son représentant légal, la personne qu'il a désignée pour le
+représenter ou l’un de ses proches peuvent en tout temps saisir la commission
+pour contester une mesure restreignant la liberté personnelle.
 
 Procédure
 
@@ -251,17 +249,8 @@ Le patient peut être assisté par la personne de son choix.
 
 Décision
 
-Art. 174) 1La commission examine la
-personnelle et rend une décision rapide.
-
-mesure
-
-restreignant
-
-la
-
-liberté
-
+Art. 174) 1La commission examine la mesure restreignant la liberté personnelle
+et rend une décision rapide.
 2
 
 La décision est notifiée au patient et à l'institution.
@@ -269,16 +258,16 @@ La décision est notifiée au patient et à l'institution.
 3
 
 La décision rendue par la commission peut faire l'objet d'un recours auprès du
-Département des finances et de la santé. Le recours est ouvert au seul patient,
-à l'exclusion de l'institution.
+Département de la santé, des régions et des sports. Le recours est ouvert au
+seul patient, à l'exclusion de l'institution.
 
 CHAPITRE 4
 Admissions et sorties
 Section 1: Admissions
 Principe
 
-Art. 18 L'admission dans un hôpital psychiatrique au sens de l'article 100 de
-la loi de santé peut être demandée:
+Art. 18 L'admission dans un hôpital psychiatrique au sens de l'article 100 de la
+loi de santé peut être demandée:
 a) par le patient lui-même;
 b) par un médecin;
 c) par l'autorité tutélaire;
@@ -290,8 +279,8 @@ Art. 19 1Le médecin responsable de l'établissement peut refuser une
 admission s'il estime que celle-ci ne se justifie pas sur le plan médical.
 2
 
-Il prend toutefois au préalable l'avis du médecin traitant ou de celui qui a
-rédigé le certificat médical d'admission.
+Il prend toutefois au préalable l'avis du médecin traitant ou de celui qui a rédigé
+le certificat médical d'admission.
 Certificat médical
 d'admission
 
@@ -312,8 +301,10 @@ un certificat médical d'admission.
 4
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 807.301
 Section 2: Types d'admission
@@ -328,8 +319,8 @@ Admission
 volontaire
 
 Art. 22 La personne qui demande son admission est accueillie sans autre
-formalité sur présentation d'un certificat médical d'admission constatant que
-son état actuel justifie une hospitalisation en milieu psychiatrique.
+formalité sur présentation d'un certificat médical d'admission constatant que son
+état actuel justifie une hospitalisation en milieu psychiatrique.
 
 Admission non
 volontaire
@@ -338,8 +329,8 @@ Art. 23 1L'admission contre le gré du patient ne peut avoir lieu sans certifica
 médical.
 2
 
-Le médecin qui établit la demande d'admission doit annoncer le cas à
-l'autorité tutélaire du domicile du patient dans les 48 heures au plus tard.
+Le médecin qui établit la demande d'admission doit annoncer le cas à l'autorité
+tutélaire du domicile du patient dans les 48 heures au plus tard.
 3
 
 Le patient doit être informé par l'institution, sans délai et par écrit, de son droit
@@ -373,8 +364,8 @@ l'essai ou une sortie.
 Principe
 
 Art. 26 1Sous réserve des dispositions particulières prévues par les articles
-397a et suivants CC et 43 et 44 CP, le séjour cesse le jour même sur
-demande du patient.
+397a et suivants CC et 43 et 44 CP, le séjour cesse le jour même sur demande
+du patient.
 2
 
 Le médecin responsable de l'institution informe le médecin traitant ou celui
@@ -391,8 +382,8 @@ Art. 27 1Le médecin responsable refuse la sortie lorsqu'il estime que celle-ci
 n'est pas indiquée en raison de l'état de santé du patient.
 2
 
-Ce refus est motivé par écrit et transmis sans délai au patient ainsi qu'à
-l'autorité tutélaire.
+Ce refus est motivé par écrit et transmis sans délai au patient ainsi qu'à l'autorité
+tutélaire.
 Autorité tutélaire
 
 Art. 28 1Le patient peut en tout temps adresser à l'autorité tutélaire une
