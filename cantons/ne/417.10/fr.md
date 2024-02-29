@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "417.10"
 title: "Loi sur le sport"
 lang: "fr"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/226093/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238668/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11824"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur le sport (LSport)
 
 Etat au
-1er septembre 2021
+1er mars 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 5, alinéa 1 lettre p de la Constitution de la République et Canton de
@@ -126,8 +126,8 @@ d) de nommer les membres de la commission cantonale des sports;
 2
 
 La désignation du département a été adaptée en application de l'article 40a de la L portant
-modification de la L sur l'organisation du Conseil d'État et de l'administration cantonale, du 29
-juin 2021 (FO 2021 N° 27), avec effet au 1er septembre 2021.
+modification de la L sur l'organisation du Conseil d'État et de l'administration cantonale (LCE),
+du 22 mars 1983
 
 417.10
 e) de régler les compétences en matière d'enseignement de l'éducation
@@ -136,8 +136,8 @@ physique et sportive pour toutes les écoles publiques et privées (ci-après: l
 f) d'édicter les dispositions d'application dans un règlement d'exécution.
 3
 
-Il agit par l'intermédiaire du Département de la formation, de la digitalisation et
-des sports (ci-après: le département).
+Il agit par l'intermédiaire du Département de la formation, des finances et de la
+digitalisation (ci-après: le département).
 Département
 
 Art. 6 1Le département veille à l'application de la législation fédérale en matière
