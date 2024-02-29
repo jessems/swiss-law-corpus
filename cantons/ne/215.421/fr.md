@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.421"
 title: "Règlement d'exécution de la loi cantonale sur la mensuration officielle"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188081/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238508/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10208"
 format: "pdf"
 ---
@@ -18,11 +18,10 @@ Règlement d'exécution
 de la loi cantonale sur la mensuration officielle (RLCMO)
 
 Etat au
-1er janvier 2020
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi cantonale sur la mensuration officielle (LCMO), du 5 septembre
-19951);
+vu la loi cantonale sur la mensuration officielle (LCMO), du 5 septembre 19951);
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
 territoire,
 arrête:
@@ -67,8 +66,8 @@ Art. 34) 1Le département décide de l’utilisation du fonds des mensurations
 officielles dans le cadre fixé par l’article 10 LCMO.
 2
 
-Pour le surplus, le fonds est géré par le Département des finances et de la
-santé.
+Pour le surplus, le fonds est géré par le Département de la formation, des
+finances et de la digitalisation.
 3
 
 Le résumé de ses comptes est publié chaque année en annexe du compte
@@ -81,8 +80,10 @@ attributions et l'organisation des départements et de la chancellerie d'Etat, d
 (FO 2013 N° 31), avec effet au 1er août 2013.
 3) RSN 215.420
 4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 1
 
@@ -93,9 +94,9 @@ territoire
 
 Art. 4 La participation de l’Etat à la réalisation d’un système d’information du
 territoire neuchâtelois, ainsi que les attributions, l’organisation et le
-fonctionnement de ses organes, sont réglés par l’arrêté concernant la
-réalisation d’un Système d’information du territoire neuchâtelois (SITN), du 16
-octobre 1991.
+fonctionnement de ses organes, sont réglés par l’arrêté concernant la réalisation
+d’un Système d’information du territoire neuchâtelois (SITN), du 16 octobre
+1991.
 
 Données
 géoréférencées
@@ -104,8 +105,8 @@ a) Acquisition et
 mise à jour
 
 Art. 5 1Dans le cadre du système d’information du territoire neuchâtelois, le
-service conseille les différents partenaires, qui font appel à lui, pour
-l’acquisition et la mise à jour des données géoréférencées d’intérêt général.
+service conseille les différents partenaires, qui font appel à lui, pour l’acquisition
+et la mise à jour des données géoréférencées d’intérêt général.
 
 b) Dictionnaire
 
@@ -114,8 +115,8 @@ général en collaboration avec les services concernés.
 
 c) Diffusion
 
-Art. 7 Le service coordonne la diffusion des données géoréférencées
-d’intérêt général.
+Art. 7 Le service coordonne la diffusion des données géoréférencées d’intérêt
+général.
 
 Au sein de l’administration cantonale, le service coordonne l’acquisition et la
 mise à jour des données géoréférencées d’intérêt général.
@@ -151,9 +152,9 @@ des signes de démarcation.
 De manière générale, la révision des signes de démarcation consiste à
 rechercher les points limites par des méthodes simples (mesures de distances
 sur le plan, recherche à la chevillière, au jalon, à la pioche, etc.) ou au besoin
-par des méthodes mieux appropriées. Les points limites doivent être
-recherchés jusqu’à une profondeur d’environ 30 cm si l’état des lieux le
-permet. Les points limites non matérialisés sont marqués à la peinture.
+par des méthodes mieux appropriées. Les points limites doivent être recherchés
+jusqu’à une profondeur d’environ 30 cm si l’état des lieux le permet. Les points
+limites non matérialisés sont marqués à la peinture.
 3
 
 Dans les zones ne disposant que des plans techniques du remaniement
@@ -178,12 +179,11 @@ parcellaire
 
 Art. 115) 1Le service reconnaît la démarcation des immeubles sur la base des
 plans ou des croquis cotés établis par l'ingénieur-géomètre adjudicataire du
-syndicat d'améliorations foncières ou par l'office des améliorations
-structurelles.
+syndicat d'améliorations foncières ou par l'office des améliorations structurelles.
 2
 
-Les plans techniques du remaniement parcellaire doivent être remplacés le
-plus rapidement possible par la nouvelle mensuration officielle.
+Les plans techniques du remaniement parcellaire doivent être remplacés le plus
+rapidement possible par la nouvelle mensuration officielle.
 d) Exceptions à la
 révision de
 l'abornement et
@@ -191,8 +191,8 @@ l'abornement et
 signes de
 démarcation
 
-Art. 12 Outre les exceptions prévues par le droit fédéral, il peut être renoncé
-à la révision de l’abornement et à la pose de signes de démarcation:
+Art. 12 Outre les exceptions prévues par le droit fédéral, il peut être renoncé à
+la révision de l’abornement et à la pose de signes de démarcation:
 a) dans les régions nécessitant un remaniement parcellaire;
 b) aux endroits où les signes de démarcation risquent constamment d’être
 endommagés;
@@ -207,9 +207,8 @@ frais entre
 propriétaires
 intéressés
 
-Art. 13 1La répartition des frais entre les propriétaires intéressés, y compris
-les titulaires des domaines publics et ferroviaires, est fixée de la manière
-suivante:
+Art. 13 1La répartition des frais entre les propriétaires intéressés, y compris les
+titulaires des domaines publics et ferroviaires, est fixée de la manière suivante:
 a) 1/5 par parcelle;
 b) 1/5 proportionnellement à la surface de chaque parcelle;
 c) 3/5 proportionnellement au nombre de points limites délimitant chaque
@@ -218,17 +217,15 @@ parcelle.
 
 Les bâtiments sont, en raison de leur configuration plus ou moins compliquée,
 assimilés à un certain nombre de points limites, mais au minimum à 3 points.
-Le service remet gratuitement une copie des nouveaux plans à l’office
-du registre foncier concerné et à la commune.
-
-Remise des copies Art. 14
+Remise des copies Art. 14 Le service remet gratuitement une copie des nouveaux plans à l’office
 de plans
+du registre foncier concerné et à la commune.
 
 Section 3: Mise à jour
 Principe
 
-Art. 156) 1Tous les objets de la mensuration officielle sont mis à jour de
-manière permanente ou de manière périodique.
+Art. 156) 1Tous les objets de la mensuration officielle sont mis à jour de manière
+permanente ou de manière périodique.
 2
 
 Les prises de vues aériennes ou terrestres sont autorisées pour effectuer les
@@ -246,16 +243,16 @@ c) les constructions nouvelles ou modifiées.
 6)
 
 Teneur selon A du 8 avril 2020 (FO 2020 N° 15) avec effet rétroactif au 1 er janvier 2020.
-Teneur selon A du 8 juillet 2019 (RSN 751.01; FO 2019 N° 28) avec effet rétroactif au 1er
-juillet 2019
+Teneur selon A du 8 juillet 2019 (RSN 751.01; FO 2019 N° 28) avec effet rétroactif au 1 er juillet
+2019
 
 3
 
 215.421
 2
 
-La mise à jour permanente inclut, en principe, tous les objets qui lui sont liés
-ou qui se situent sur le même bien-fonds.
+La mise à jour permanente inclut, en principe, tous les objets qui lui sont liés ou
+qui se situent sur le même bien-fonds.
 Elle est effectuée à la demande des intéressés ou d’office.
 
 3
@@ -296,9 +293,9 @@ Ils sont disponibles uniquement auprès du service.
 Contrat de
 diffusion
 
-Art. 19 1En cas d’utilisation régulière des éléments de la mensuration
-officielle dans des domaines de gestion et pour des buts définis à l’avance, il
-est établi un contrat entre l’utilisateur et le département.
+Art. 19 1En cas d’utilisation régulière des éléments de la mensuration officielle
+dans des domaines de gestion et pour des buts définis à l’avance, il est établi
+un contrat entre l’utilisateur et le département.
 2
 
 Le contrat définit notamment les émoluments de diffusion en fonction du
@@ -321,18 +318,17 @@ cadastrale et de sa date d’émission, en indiquant clairement:
 « Etabli sur la base des données de la mensuration officielle du .... ».
 3
 
-La mise en circulation de fichiers informatiques comprenant des données de
-la mensuration officielle est autorisée pour l’utilisateur occasionnel, dans le
-cadre de son projet et pour l’utilisateur permanent, dans le cadre de ses
-activités.
+La mise en circulation de fichiers informatiques comprenant des données de la
+mensuration officielle est autorisée pour l’utilisateur occasionnel, dans le cadre
+de son projet et pour l’utilisateur permanent, dans le cadre de ses activités.
 Rediffusion des
 données de la
 mensuration
 officielle
 
 Art. 21 1La rediffusion des données de la mensuration officielle est interdite,
-sauf autorisation délivrée par le service, qui indiquera notamment le montant
-de l’émolument de diffusion à prélever.
+sauf autorisation délivrée par le service, qui indiquera notamment le montant de
+l’émolument de diffusion à prélever.
 2
 
 On entend, par rediffusion, la livraison de données de la mensuration officielle
@@ -341,8 +337,8 @@ occasionnel ou celle en relation avec les activités de l’utilisateur permanen
 Gestion par autrui
 
 Art. 22 1Les utilisateurs permanents peuvent mandater un bureau technique
-(ingénieur-géomètre ou autre) pour gérer leurs propres informations à partir
-des données de la mensuration officielle.
+(ingénieur-géomètre ou autre) pour gérer leurs propres informations à partir des
+données de la mensuration officielle.
 Le contrat entre l’utilisateur permanent et le service mentionne cette soustraitance et en fixe les conditions.
 2
 
@@ -351,8 +347,8 @@ Le contrat entre l’utilisateur permanent et le service mentionne cette soustra
 215.421
 3
 
-Les dispositions sur la rediffusion des données de la mensuration officielle
-sont applicables au bureau technique sous-traitant.
+Les dispositions sur la rediffusion des données de la mensuration officielle sont
+applicables au bureau technique sous-traitant.
 Utilisation
 commerciale
 
