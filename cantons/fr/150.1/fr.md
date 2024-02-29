@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233375/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236404/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "pdf"
 ---
 
 150.1
 Code de procédure et de juridiction administrative (CPJA)
-du 23.05.1991 (version entrée en vigueur le 01.01.2024)
+du 23.05.1991 (version entrée en vigueur le 01.03.2024)
 
 Le Grand Conseil du canton de Fribourg
 Vu les articles 52 al. 1 let. e et 65 de la Constitution cantonale;
@@ -1489,7 +1489,7 @@ Les commissions suivantes connaissent des recours dans les cas prévus par
 la loi:
 a) la Commission de recours de l'Université;
 b) la Commission de recours en matière d'améliorations foncières;
-c) la Commission de recours en matière de premier relevé.
+c) la Commission de recours en matière de premier relevé et de renouvellement.
 Art. 118 Epuisement des voies préalables
 1
 Le recours auprès d'une autorité supérieure n'est recevable qu'après épuisement des voies préalables de réclamation ou de recours.
@@ -1514,7 +1514,6 @@ concernent la compétence, la récusation, la langue de la procédure, l'effet s
 Dans les autres cas, les décisions incidentes ne sont susceptibles d'un recours séparé que si elles sont de nature à causer un préjudice irréparable à
 une partie ou si l'admission du recours peut conduire immédiatement à une
 décision finale qui permet d'éviter une procédure probatoire longue et coûteuse.
-
 31
 
 Code de procédure et de juridiction administrative (CPJA)
@@ -2332,6 +2331,7 @@ Elément touché
 09.09.2021
 12.10.2023
 12.10.2023
+24.11.2023
 
 Art. 114
 Art. 128
@@ -2375,6 +2375,7 @@ Art. 145b al. 3
 Art. 148 al. 3
 Art. 66a
 Art. A1-4a
+Art. 117 al. 1, c)
 
 Type de
 modification
@@ -2420,6 +2421,9 @@ modifié
 introduit
 introduit
 introduit
+modifié
+
+44
 
 Entrée en
 vigueur
@@ -2465,15 +2469,9 @@ vigueur
 01.01.2022
 01.01.2024
 01.01.2024
+01.03.2024
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.01.1992
-
-Source (ROF depuis 2002)
-
 2010_066
 2010_066
 2010_066
@@ -2516,24 +2514,15 @@ Source (ROF depuis 2002)
 2021_111
 2023_087
 2023_087
+2023_113
+
+Code de procédure et de juridiction administrative (CPJA)
+
+150.1
 
 Tableau des modifications – Par article
 Elément touché
 Acte
-
-Type de
-modification
-acte de base
-
-Adoption
-23.05.1991
-
-44
-
-BL/AGS 1991 f 242 / d 244
-
-Code de procédure et de juridiction administrative (CPJA)
-Elément touché
 Art. 3
 Art. 5
 Art. 5
@@ -2582,12 +2571,10 @@ Art. 102
 Art. 110a
 Art. 111
 Art. 111
-Art. 114
-Art. 114
-Art. 114
 
 Type de
 modification
+acte de base
 modifié
 modifié
 modifié
@@ -2634,13 +2621,11 @@ introduit
 modifié
 modifié
 introduit
-modifié
-modifié
-modifié
 modifié
 modifié
 
 Adoption
+23.05.1991
 08.01.2008
 09.10.2008
 15.06.2012
@@ -2689,14 +2674,12 @@ Adoption
 15.10.2020
 08.01.2008
 09.10.2008
-17.09.1998
-14.11.2002
-19.11.2004
 
 45
 
 Entrée en
 vigueur
+01.01.1992
 01.01.2008
 01.01.2009
 01.01.2013
@@ -2745,12 +2728,9 @@ vigueur
 01.01.2021
 01.01.2008
 01.01.2009
-01.01.1999
-01.01.2003
-01.06.2005
 
-150.1
 Source (ROF depuis 2002)
+BL/AGS 1991 f 242 / d 244
 2008_001
 2008_118
 2012_052
@@ -2799,17 +2779,18 @@ BL/AGS 1998 f 462 / d 469
 2020_139
 2008_001
 2008_118
-BL/AGS 1998 f 462 / d 469
-2002_120
-2004_141
 
 Code de procédure et de juridiction administrative (CPJA)
 Elément touché
 Art. 114
 Art. 114
+Art. 114
+Art. 114
+Art. 114
 Art. 115
 Art. 115
 Art. 117
+Art. 117 al. 1, c)
 Art. 120
 Art. 123
 Art. 128
@@ -2858,6 +2839,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -2888,11 +2873,15 @@ introduit
 introduit
 
 Adoption
+17.09.1998
+14.11.2002
+19.11.2004
 08.01.2008
 31.05.2010
 21.09.1995
 17.09.1998
 17.03.2015
+24.11.2023
 09.10.2008
 08.01.2008
 04.10.2006
@@ -2932,11 +2921,15 @@ Adoption
 
 Entrée en
 vigueur
+01.01.1999
+01.01.2003
+01.06.2005
 01.01.2008
 01.01.2011
 01.01.1996
 01.01.1999
 01.01.2016
+01.03.2024
 01.01.2009
 01.01.2008
 01.01.2007
@@ -2974,11 +2967,15 @@ vigueur
 
 150.1
 Source (ROF depuis 2002)
+BL/AGS 1998 f 462 / d 469
+2002_120
+2004_141
 2008_001
 2010_066
 BL/AGS 1995 f 436 / d 440
 BL/AGS 1998 f 462 / d 469
 2015_029
+2023_113
 2008_118
 2008_001
 2006_112

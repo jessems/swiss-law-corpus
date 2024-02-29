@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233375/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236404/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "pdf"
 ---
 
 150.1
 Gesetz über die Verwaltungsrechtspflege (VRG)
-vom 23.05.1991 (Fassung in Kraft getreten am 01.01.2024)
+vom 23.05.1991 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Artikel 52 Abs. 1 Bst. e und 65 der Staatsverfassung;
@@ -1518,7 +1518,7 @@ Art. 117 Rekurskommissionen
 Folgende Kommissionen beurteilen Beschwerden in den im Gesetz vorgesehenen Fällen:
 a) die Rekurskommission der Universität;
 b) die Rekurskommission für Bodenverbesserungen;
-c) die Rekurskommission für die Ersterhebung.
+c) die Rekurskommission für die Ersterhebung und Erneuerung.
 Art. 118 Ausschöpfung der vorgängigen Rechtsmittel
 1
 Die Beschwerde an eine obere Behörde ist erst zulässig, wenn die vorgängigen Rechtsmittel der Einsprache gegen einen Entscheid oder der Beschwerde
@@ -2360,6 +2360,7 @@ Beschluss
 09.09.2021
 12.10.2023
 12.10.2023
+24.11.2023
 
 Berührtes Element
 Art. 128
@@ -2403,6 +2404,7 @@ Art. 145b Abs. 3
 Art. 148 Abs. 3
 Art. 66a
 Art. A1-4a
+Art. 117 Abs. 1, c)
 
 Änderungstyp
 geändert
@@ -2446,6 +2448,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 Inkrafttreten
 01.01.2011
@@ -2489,6 +2492,7 @@ Inkrafttreten
 01.01.2022
 01.01.2024
 01.01.2024
+01.03.2024
 
 Quelle (ASF seit 2002)
 2010_066
@@ -2532,29 +2536,26 @@ Quelle (ASF seit 2002)
 2021_111
 2023_087
 2023_087
+2023_113
 
 Inkrafttreten
 01.01.1992
 01.01.2008
 01.01.2009
-01.01.2013
 
 Quelle (ASF seit 2002)
 BL/AGS 1991 f 242 / d 244
 2008_001
 2008_118
-2012_052
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 3
 Art. 5
-Art. 5
 
 Änderungstyp
 Grunderlass
-geändert
 geändert
 geändert
 
@@ -2562,7 +2563,6 @@ Beschluss
 23.05.1991
 08.01.2008
 09.10.2008
-15.06.2012
 
 47
 
@@ -2570,6 +2570,7 @@ Beschluss
 
 Gesetz über die Verwaltungsrechtspflege (VRG)
 Berührtes Element
+Art. 5
 Art. 7a
 Art. 7a
 Art. 8
@@ -2621,26 +2622,16 @@ Art. 114
 Art. 114
 Art. 114
 Art. 115
-Art. 115
 
 Änderungstyp
-eingefügt
-geändert
-geändert
-geändert
 geändert
 eingefügt
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2660,6 +2651,16 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2667,7 +2668,6 @@ eingefügt
 geändert
 geändert
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -2678,6 +2678,7 @@ geändert
 geändert
 
 Beschluss
+15.06.2012
 17.09.1998
 10.09.2015
 31.05.2010
@@ -2729,11 +2730,11 @@ Beschluss
 08.01.2008
 31.05.2010
 21.09.1995
-17.09.1998
 
 48
 
 Inkrafttreten
+01.01.2013
 01.01.1999
 01.07.2016
 01.01.2011
@@ -2785,9 +2786,9 @@ Inkrafttreten
 01.01.2008
 01.01.2011
 01.01.1996
-01.01.1999
 
 Quelle (ASF seit 2002)
+2012_052
 BL/AGS 1998 f 462 / d 469
 2015_090
 2010_066
@@ -2839,13 +2840,14 @@ BL/AGS 1998 f 462 / d 469
 2008_001
 2010_066
 BL/AGS 1995 f 436 / d 440
-BL/AGS 1998 f 462 / d 469
 
 150.1
 
 Gesetz über die Verwaltungsrechtspflege (VRG)
 Berührtes Element
+Art. 115
 Art. 117
+Art. 117 Abs. 1, c)
 Art. 120
 Art. 123
 Art. 128
@@ -2889,6 +2891,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2919,7 +2923,9 @@ eingefügt
 eingefügt
 
 Beschluss
+17.09.1998
 17.03.2015
+24.11.2023
 09.10.2008
 08.01.2008
 04.10.2006
@@ -2958,7 +2964,9 @@ Beschluss
 49
 
 Inkrafttreten
+01.01.1999
 01.01.2016
+01.03.2024
 01.01.2009
 01.01.2008
 01.01.2007
@@ -2995,7 +3003,9 @@ Inkrafttreten
 01.01.2017
 
 Quelle (ASF seit 2002)
+BL/AGS 1998 f 462 / d 469
 2015_029
+2023_113
 2008_118
 2008_001
 2006_112
