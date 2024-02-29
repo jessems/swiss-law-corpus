@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "fr"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.1.1/versions/7944/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.1.1/versions/8656/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les droits de mutation et les droits sur les gages immobiliers
 
 (LDMG)
 
-du 01.05.1996 (version entrée en vigueur le 01.01.2024)
+du 01.05.1996 (version entrée en vigueur le 01.03.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -76,7 +76,7 @@ Décrète:
 
 ###### Art. 6 Immeubles
 
-<sup>1</sup> Sont considérés comme immeubles au sens de la présente loi les immeubles définis par l'article 655 du code civil suisse.
+<sup>1</sup> Sont considérés comme immeubles au sens de la présente loi les immeubles définis par l'article 655 du code civil suisse[^1].
 
 ###### Art. 7 Sociétés immobilières
 
@@ -102,7 +102,7 @@ Décrète:
 - b) les transferts immobiliers aux corporations ecclésiastiques et aux personnes juridiques canoniques reconnues de droit public, dans la mesure où les immeubles sont directement et irrévocablement affectés à un but religieux, éducatif ou social;
 - c) les transferts immobiliers à des institutions privées, dans la mesure où les immeubles sont directement et irrévocablement affectés à un but d'utilité publique dans le domaine de l'instruction et de la santé publiques ou de l'aide et de la prévoyance sociales et aident ainsi les collectivités publiques du canton dans leurs tâches légalement prescrites;
 - d) les transferts immobiliers effectués à titre de dotation d'institutions de prévoyance professionnelle conformes à la législation spéciale, pour autant qu'ils portent sur des objets destinés à être affectés durablement et exclusivement à la prévoyance en faveur du personnel;
-- e) les transferts immobiliers en cas de restructuration au sens des articles 20 al. 1 et 103 al. 1 et 4 de la loi du 6 juin 2000 sur les impôts cantonaux directs; les droits de mutation sont prélevés en cas de réalisation des conditions d'un rappel d'impôt au sens des articles 20 al. 2 et 103 al. 3 et 5 de la loi du 6 juin 2000 sur les impôts cantonaux directs;
+- e) les transferts immobiliers en cas de restructuration au sens des articles 20 al. 1 et 103 al. 1 et 4 de la loi du 6 juin 2000 sur les impôts cantonaux directs[^2]; les droits de mutation sont prélevés en cas de réalisation des conditions d'un rappel d'impôt au sens des articles 20 al. 2 et 103 al. 3 et 5 de la loi du 6 juin 2000 sur les impôts cantonaux directs[^3];
 - e<sup>bis</sup>) les transferts immobiliers au sens de l'article 4 let. e dans une société immobilière dont les immeubles représentent le principal actif, dans la mesure où la société les affecte en tout ou en partie à l'exploitation de son commerce ou de son industrie;
 - f) les transferts immobiliers entre parents en ligne directe ou entre époux;
 - f1) les transferts immobiliers tenant lieu de partage entre ex-époux, lorsqu'ils portent sur le logement familial occupé par l'un ou l'autre des ex-époux;
@@ -111,7 +111,7 @@ Décrète:
 - i) la transformation d'une forme de propriété collective immobilière en une autre forme, sans que les personnes ni les parts changent;
 - j) la conversion d'un droit d'usufruit en un droit d'habitation équivalent ou inversement;
 - k) les transferts juridiques d'immeubles d'une société immobilière, si et dans la mesure où, pour les personnes physiques qui en détiennent directement ou indirectement les droits de participation, un nouveau prélèvement constituerait économiquement une double imposition en raison d'un prélèvement déjà opéré en application de l'article 4 let. e; sont par ailleurs exonérés les transferts juridiques d'immeubles d'une société immobilière à un détenteur de droits de participation revêtant la qualité de personne physique, en proportion de ses droits et en cas de liquidation totale de la société;
-- l) les transferts immobiliers déterminés par des opérations d'améliorations foncières et visés par le service, qui selon la législation sur les améliorations foncières, est compétent en la matière[^1] ainsi que les transferts de propriétés réalisés en vue d'une régularisation peu importante de limites dictées par des raisons cadastrales;
+- l) les transferts immobiliers déterminés par des opérations d'améliorations foncières et visés par le service qui, selon la législation sur les améliorations foncières, est compétent en la matière[^4] ainsi que les transferts de propriétés réalisés en vue d'une simplification ou d'une rectification de limites fondée sur l'article 28 de la loi du 24 novembre 2023 sur la géoinformation[^5];
 - m) les cas expressément prévus par d'autres dispositions légales.
 
 <sup>2</sup> Les partenaires enregistrés ont le même statut que les époux.
@@ -236,15 +236,15 @@ Dans tous les cas, une déduction ne peut être admise que pour la première par
 <sup>1</sup> Les autorités d'application sont:
 
 - a) le Conseil d'Etat;
-- b) la Direction dont relève l'impôt sur les mutations immobilières[^2] (ci-après: la Direction);
+- b) la Direction dont relève l'impôt sur les mutations immobilières[^6] (ci-après: la Direction);
 - c) les Registres fonciers;
-- d) le service chargé de l'encaissement[^3].
+- d) le service chargé de l'encaissement[^7].
 
-<sup>2</sup> Le Service chargé des impôts directs[^4] communique sur demande les éléments nécessaires à l'application de la présente loi. Ces données peuvent être rendues accessibles au moyen d'une procédure d'appel électronique.
+<sup>2</sup> Le Service chargé des impôts directs[^8] communique sur demande les éléments nécessaires à l'application de la présente loi. Ces données peuvent être rendues accessibles au moyen d'une procédure d'appel électronique.
 
-<sup>3</sup> Le Service chargé des impôts directs communique d'office au Registre foncier compétent les cas de transfert d'actions ou de parts sociales au sens de l'article 4 al. 1 let. e qui sont parvenus à sa connaissance ainsi que les cas de rappel d'impôt au sens des articles 20 al. 2 et 103 al. 3 et 5 de la loi du 6 juin 2000 sur les impôts cantonaux directs.
+<sup>3</sup> Le Service chargé des impôts directs communique d'office au Registre foncier compétent les cas de transfert d'actions ou de parts sociales au sens de l'article 4 al. 1 let. e qui sont parvenus à sa connaissance ainsi que les cas de rappel d'impôt au sens des articles 20 al. 2 et 103 al. 3 et 5 de la loi du 6 juin 2000 sur les impôts cantonaux directs[^9].
 
-<sup>4</sup> La Direction chargée de l'aménagement du territoire et des constructions[^5] communique d'office au Registre foncier compétent les autorisations d'exploitation de la substance d'un immeuble qu'elle délivre.
+<sup>4</sup> La Direction chargée de l'aménagement du territoire et des constructions[^10] communique d'office au Registre foncier compétent les autorisations d'exploitation de la substance d'un immeuble qu'elle délivre.
 
 ###### Art. 25 Attributions – Conseil d'Etat
 
@@ -286,7 +286,7 @@ Dans tous les cas, une déduction ne peut être admise que pour la première par
 
 <sup>2</sup> Pour les transferts immobiliers, ces pièces doivent comprendre ou être accompagnées d'une indication, écrite et revêtue de la signature des parties ou de leurs représentants à l'acte, chiffrant toutes les prestations convenues.
 
-<sup>3</sup> Les parties et leurs représentants à l'acte, l'officier public instrumentant et la commune concernée doivent fournir les indications complémentaires qui leur sont demandées; les articles 142, 149, 159, 160 et 162 de la loi du 6 juin 2000 sur les impôts cantonaux directs sont au surplus applicables.
+<sup>3</sup> Les parties et leurs représentants à l'acte, l'officier public instrumentant et la commune concernée doivent fournir les indications complémentaires qui leur sont demandées; les articles 142, 149, 159, 160 et 162 de la loi du 6 juin 2000 sur les impôts cantonaux directs[^11] sont au surplus applicables.
 
 <sup>4</sup> Si les prestations convenues ne sont pas chiffrées ou ne paraissent pas correspondre à la valeur vénale ou réelle, ou si des éléments suffisants font défaut, les Registres fonciers peuvent fixer les droits par appréciation sur la base des données dont ils disposent, au besoin après avoir soumis le cas à une commission d'estimation.
 
@@ -366,7 +366,7 @@ Dans tous les cas, une déduction ne peut être admise que pour la première par
 
 ###### Art. 41 Révision
 
-<sup>1</sup> Les décisions passées en force peuvent être révisées pour les motifs et selon la procédure prévus par les articles 188, 189 et 190 de la loi du 6 juin 2000 sur les impôts cantonaux directs applicables par analogie.
+<sup>1</sup> Les décisions passées en force peuvent être révisées pour les motifs et selon la procédure prévus par les articles 188, 189 et 190 de la loi du 6 juin 2000 sur les impôts cantonaux directs[^12] applicables par analogie.
 
 # 7 Perception
 
@@ -388,7 +388,7 @@ Dans tous les cas, une déduction ne peut être admise que pour la première par
 
 ###### Art. 44 Garanties
 
-<sup>1</sup> Le paiement des droits, des centimes additionnels et de l'intérêt moratoire est garanti par une hypothèque légale (art. 73 LACC).
+<sup>1</sup> Le paiement des droits, des centimes additionnels et de l'intérêt moratoire est garanti par une hypothèque légale (art. 73 LACC[^13]).
 
 ###### Art. 45 Sursis et acomptes
 
@@ -420,7 +420,7 @@ Dans tous les cas, une déduction ne peut être admise que pour la première par
 - b) lorsque les parties ont annulé l'opération soumise à prélèvement et que le débiteur apporte la preuve que les conditions d'une cause légale de nullité ou d'annulabilité sont réunies;
 - c) lorsque la décision en vertu de laquelle il a payé est annulée ou modifiée par suite de réclamation, de recours ou de révision;
 - d) lorsque, par erreur, il a payé ce qu'il ne devait pas ou plus qu'il ne devait;
-- e) lorsque les conditions posées par l'article 86 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite sont remplies.
+- e) lorsque les conditions posées par l'article 86 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^14] sont remplies.
 
 <sup>2</sup> La restitution n'a pas lieu lorsqu'il se révèle que l'opération ayant fondé le prélèvement comprend une soustraction commise intentionnellement.
 
@@ -496,7 +496,7 @@ Dans tous les cas, une déduction ne peut être admise que pour la première par
 
 <sup>1</sup> L'infraction visée à l'article 58 al. 1 est de la compétence du juge pénal ordinaire.
 
-<sup>2</sup> Les dispositions générales du code pénal suisse et la loi sur la justice sont applicables sous réserve des règles spéciales figurant aux articles 65 et 66.
+<sup>2</sup> Les dispositions générales du code pénal suisse[^15] et la loi sur la justice[^16] sont applicables sous réserve des règles spéciales figurant aux articles 65 et 66.
 
 # 9 Prescription et péremption
 
@@ -524,7 +524,7 @@ Dans tous les cas, une déduction ne peut être admise que pour la première par
 
 ###### Art. 64 Droits et centimes additionnels – Suspension et interruption de la prescription
 
-<sup>1</sup> L'article 151 al. 2 et 3 de la loi du 6 juin 2000 sur les impôts cantonaux directs est applicable par analogie à la suspension et à l'interruption de la prescription.
+<sup>1</sup> L'article 151 al. 2 et 3 de la loi du 6 juin 2000 sur les impôts cantonaux directs[^17] est applicable par analogie à la suspension et à l'interruption de la prescription.
 
 ###### Art. 65 Infractions – Droit de sanctionner
 
@@ -616,7 +616,7 @@ Dans tous les cas, une déduction ne peut être admise que pour la première par
 
 ###### Art. 78 Entrée en vigueur
 
-<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.[^6]
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.[^18]
 
 **Approbation**
 
@@ -699,6 +699,7 @@ BL/AGS 1996 f 185 / d 187
 | 06.09.2023 | Art. 53 al. 1, b) | introduit | 01.01.2024 | 2023_072 |
 | 06.09.2023 | Art. 53 al. 1, c) | introduit | 01.01.2024 | 2023_072 |
 | 06.09.2023 | Art. 67b | introduit | 01.01.2024 | 2023_072 |
+| 24.11.2023 | Art. 9 al. 1, l) | modifié | 01.03.2024 | 2023_113 |
 
 # Tableau des modifications – Par article
 
@@ -721,6 +722,7 @@ BL/AGS 1996 f 185 / d 187
 | Art. 9 al. 1, f1) | introduit | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 9 al. 1, l) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 9 al. 1, l) | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 9 al. 1, l) | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 11 | modifié | 08.10.2013 | 01.01.2014 | 2013_084 |
 | Art. 12 | modifié | 18.11.2004 | 01.01.2005 | 2004_140 |
 | Art. 12 | modifié | 08.10.2013 | 01.01.2014 | 2013_084 |
@@ -776,9 +778,21 @@ BL/AGS 1996 f 185 / d 187
 | Art. 67a | introduit | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 67b | introduit | 06.09.2023 | 01.01.2024 | 2023_072 |
 
-[^1]: Actuellement: Grangeneuve ou Service des forêts et de la nature.
-[^2]: Actuellement: Direction des finances.
-[^3]: Actuellement: Service financier cantonal.
-[^4]: Actuellement: Service cantonal des contributions.
-[^5]: Actuellement: Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement.
-[^6]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1997 (ACE 10.09.1996).
+[^1]: RS 210
+[^2]: RSF 631.1
+[^3]: RSF 631.1
+[^4]: Actuellement: Grangeneuve ou Service des forêts et de la nature.
+[^5]: RSF 214.7.1
+[^6]: Actuellement: Direction des finances.
+[^7]: Actuellement: Service financier cantonal.
+[^8]: Actuellement: Service cantonal des contributions.
+[^9]: RSF 631.1
+[^10]: Actuellement: Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement.
+[^11]: RSF 631.1
+[^12]: RSF 631.1
+[^13]: RSF 210.1
+[^14]: RS 281.1
+[^15]: RS 311.0
+[^16]: RSF 130.1
+[^17]: RSF 631.1
+[^18]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1997 (ACE 10.09.1996).
