@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.5.11"
 title: "Ausführungsreglement zum Gesetz über das Grundbuch"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220340/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236407/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5779"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 214.5.11
 Règlement d'exécution de la loi sur le registre foncier
 (RELRF)
-du 09.12.1986 (version entrée en vigueur le 01.02.2022)
+du 09.12.1986 (version entrée en vigueur le 01.03.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 28 février 1986 sur le registre foncier (LRF);
@@ -48,6 +48,7 @@ Art. 4
 Eligibilité (Art. 8 LRF)
 1
 Les conditions générales d'éligibilité des membres de l'Autorité de surveillance sont celles des articles 9, 10 et 15 et suivants de la loi sur la justice.
+
 1
 
 214.5.11
@@ -135,9 +136,10 @@ Attributions (Art. 10 LRF) – Transmission des instructions
 1
 Les instructions de l'Autorité de surveillance sont transmises à la Direction
 et, dans la mesure où elles ont un intérêt pour l'exercice de leur profession,
-a) aux notaires, avec l'approbation de la Direction de la sécurité, de la justice et du sport, par l'intermédiaire du président ou de la présidente de la
+a) aux notaires, avec l'approbation de la Direction de la sécurité, de la jus tice et du sport, par l'intermédiaire du président ou de la présidente de la
 Chambre des notaires, et
-b) aux géomètres, par l'intermédiaire du Service du cadastre et de la géomatique.
+b) aux ingénieur-e-s géomètres brevetés, par l'intermédiaire du Service de
+la géoinformation.
 Art. 17
 
 Attributions (Art. 10 LRF) – Etablissement des modèles et formules
@@ -163,7 +165,10 @@ c)
 
 à l'informatisation du registre foncier.
 
-2 Etablissement du registre foncier fédéral
+2
+
+Etablissement du registre foncier fédéral
+
 2.1
 
 Règles générales
@@ -171,7 +176,8 @@ Règles générales
 Art. 19
 Décision d'exécution (Art. 14 LRF) – Publication
 1
-Lorsqu'il dépose le cadastre transitoire au registre foncier, le Service du cadastre et de la géomatique avise la Direction.
+Lorsqu'il dépose le cadastre transitoire au registre foncier, le Service de la
+géoinformation avise la Direction.
 2
 La décision prise par le Conseil d'Etat en vue de l'établissement du registre
 foncier fédéral est publiée par le Registre foncier au début des travaux d'exécution.
@@ -258,7 +264,7 @@ Art. 25
 Art. 26
 Procès-verbal et lieu (Art. 24 LRF)
 1
-Le ou la géomètre tient un procès-verbal de la séance.
+L'ingénieur-e géomètre adjudicataire tient un procès-verbal de la séance.
 2
 La séance a lieu, en règle générale, au Registre foncier.
 
@@ -296,9 +302,9 @@ Art. 30
 Clôture de la procédure des reconnaissances (Art. 27 LRF) – Documents cadastraux
 1
 Lorsque les modifications survenues lors des séances de reconnaissances
-ont été opérées sur les documents cadastraux, le ou la géomètre établit, à l'in tention du conservateur ou de la conservatrice, une liste de ces modifications.
-Le conservateur ou la conservatrice transmet une copie de la liste au Service
-du cadastre et de la géomatique.
+ont été opérées sur les documents cadastraux, l'ingénieur-e géomètre adjudicataire établit, à l'intention du conservateur ou de la conservatrice, une liste
+de ces modifications. Le conservateur ou la conservatrice transmet une copie
+de la liste au Service de la géoinformation.
 Art. 31
 
 Clôture de la procédure des reconnaissances (Art. 27 LRF) –
@@ -310,6 +316,7 @@ encore produire des procurations ou d'autres pièces justificatives à les produ
 Outre les éléments prescrits par l'article 27 de la loi, la décision contient:
 a) la composition de la commission de reconnaissance,
 b) la date du dépôt du cadastre transitoire au registre foncier,
+
 6
 
 214.5.11
@@ -323,8 +330,7 @@ f)
 s'il y a lieu, d'autres observations.
 3
 Le conservateur ou la conservatrice transmet une copie de la décision de
-clôture de la procédure des reconnaissances au Service du cadastre et de la
-géomatique.
+clôture de la procédure des reconnaissances au Service de la géoinformation.
 2.3
 
 Mise à l'enquête du registre foncier fédéral
@@ -333,7 +339,8 @@ Art. 32
 Enquêtes partielles (Art. 28 LRF)
 1
 Exceptionnellement, le conservateur ou la conservatrice peut, avec l'accord
-du Service du cadastre et de la géomatique, procéder à des enquêtes partielles, par étapes, pour autant qu'il ne soit pas nécessaire d'établir des verbaux pour définir le périmètre objet de l'enquête partielle.
+du Service de la géoinformation, procéder à des enquêtes partielles, par
+étapes, pour autant qu'il ne soit pas nécessaire d'établir des verbaux pour définir le périmètre objet de l'enquête partielle.
 2
 L'entrée en vigueur se fait alors séparément pour chacune des étapes.
 Art. 33
@@ -378,7 +385,7 @@ Décision (Art. 35 LRF) – Publication
 1
 La décision de mise en vigueur du registre foncier fédéral et la mise en vigueur des documents cadastraux font l'objet d'une seule publication.
 2
-La décision de mise en vigueur du registre foncier fédéral est en outre communiquée à l'office fédéral chargé du droit du registre foncier et du droit foncier.
+La décision de mise en vigueur du registre foncier fédéral est en outre communiquée à l'office fédéral chargé du droit du registre foncier et du droit fon cier.
 Art. 38
 
 …
@@ -420,7 +427,10 @@ Si la clarté l'exige, le conservateur ou la conservatrice peut établir de nouv
 
 Registre foncier – R
 
-3 Tenue du registre foncier fédéral
+3
+
+Tenue du registre foncier fédéral
+
 3.1
 
 Documents du registre foncier
@@ -613,7 +623,7 @@ b) les banques, la Poste suisse, les caisses de pensions, les assurances et
 les institutions reconnues par la Confédération conformément à l'article
 76 al. 1 let. a de la loi fédérale du 4 octobre 1991 sur le droit foncier rural (LDFR), s'agissant des données dont elles ont besoin pour accomplir
 leurs tâches dans le domaine hypothécaire;
-c) des personnes déterminées, s'agissant des données concernant les immeubles qui leur appartiennent, ou concernant les immeubles sur lesquels elles ont des droits, dans la mesure où ces données sont néces saires à l'exercice de leur activité ou à la défense de leurs intérêts.
+c) des personnes déterminées, s'agissant des données concernant les immeubles qui leur appartiennent, ou concernant les immeubles sur lesquels elles ont des droits, dans la mesure où ces données sont nécessaires à l'exercice de leur activité ou à la défense de leurs intérêts.
 3
 En ce qui concerne l'accès indirect aux données, l'article 970 du code civil
 s'applique.
@@ -739,7 +749,7 @@ Art. 62
 Avis (Art. 57 LRF)
 1
 Le conservateur ou la conservatrice ne communique que les modifications
-relatives à la propriété, aux usufruits, aux droits d'habitation et aux droits distincts et permanents.
+relatives à la propriété, aux usufruits, aux droits d'habitation et aux droits dis tincts et permanents.
 2
 Ces opérations sont communiquées
 a) au Service cantonal des contributions,
@@ -752,7 +762,8 @@ Le contenu précis de ces avis est déterminé par l'Autorité de surveillance.
 4
 Les avis imposés par le droit fédéral sont réservés.
 5
-Le Service du cadastre et de la géomatique est informé, par voie informatique, de l'état de traitement des verbaux déposés au Registre foncier.
+Le Service de la géoinformation est informé, par voie informatique, de l'état
+de traitement des verbaux déposés au Registre foncier.
 Art. 63
 
 …
@@ -803,7 +814,7 @@ Art. 69
 Décision d'irrecevabilité ou de rejet
 1
 La nature et la date de la décision d'irrecevabilité ou de rejet sont consignées
-au journal; le conservateur ou la conservatrice fait en outre un renvoi au dossier des rejets.
+au journal; le conservateur ou la conservatrice fait en outre un renvoi au dos sier des rejets.
 2
 La décision est notifiée par écrit, avec accusé de réception.
 3.4
@@ -849,7 +860,10 @@ Si le recours est retiré, le président ou la présidente fixe un émolument de
 50 à 500 francs.
 2
 
-3.5 Emoluments
+3.5
+
+Emoluments
+
 Art. 72a
 1
 Pour chaque cas soumis au prélèvement de l'émolument proportionnel, le
@@ -941,7 +955,7 @@ Entrée en vigueur
 1
 Ce règlement entre en vigueur le 1er janvier 1987.
 2
-Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
+Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et im primé en livrets.
 
 18
 
@@ -1545,6 +1559,13 @@ Elément touché
 21.02.2017
 08.10.2018
 25.02.2022
+20.02.2024
+20.02.2024
+20.02.2024
+20.02.2024
+20.02.2024
+20.02.2024
+20.02.2024
 
 Art. 60
 Art. 61
@@ -1582,6 +1603,13 @@ Art. 72a
 Art. 57
 Art. 54h al. 4
 Art. 16 al. 1, a)
+Art. 16 al. 1, b)
+Art. 19 al. 1
+Art. 26 al. 1
+Art. 30 al. 1
+Art. 31 al. 3
+Art. 32 al. 1
+Art. 62 al. 5
 
 Type de
 modification
@@ -1621,6 +1649,15 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+22
 
 Entrée en
 vigueur
@@ -1660,21 +1697,15 @@ vigueur
 01.04.2017
 01.12.2018
 01.02.2022
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.01.1987
-01.01.2003
-01.01.2003
-01.01.2003
-01.04.2005
-01.04.2005
-01.01.2003
-
-Source (ROF depuis 2002)
-
 2005_018
 2005_018
 2005_018
@@ -1711,7 +1742,17 @@ Source (ROF depuis 2002)
 2017_018
 2018_088
 2022_024
+2024_017
+2024_017
+2024_017
+2024_017
+2024_017
+2024_017
+2024_017
 
+214.5.11
+
+Registre foncier – R
 Tableau des modifications – Par article
 Elément touché
 Acte
@@ -1721,40 +1762,6 @@ Art. 1
 Art. 1
 Art. 2
 Art. 3
-
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-Adoption
-09.12.1986
-14.11.2002
-14.11.2002
-03.12.2002
-22.02.2005
-22.02.2005
-14.11.2002
-
-22
-
-BL/AGS 1986 f 531 / d 547
-2002_120
-2002_120
-2002_132
-2005_018
-2005_018
-2002_120
-
-214.5.11
-
-Registre foncier – R
-Elément touché
 Art. 3
 Art. 4
 Art. 5
@@ -1775,11 +1782,13 @@ Art. 16
 Art. 16
 Art. 16
 Art. 16 al. 1, a)
+Art. 16 al. 1, b)
 Art. 17
 Art. 18
 Art. 18
 Art. 19
 Art. 19
+Art. 19 al. 1
 Art. 20
 Art. 21
 Art. 22
@@ -1789,40 +1798,16 @@ Art. 25
 Art. 25
 Art. 26
 Art. 26
+Art. 26 al. 1
 Art. 27
 Art. 28
 Art. 29
 Art. 30
 Art. 30
-Art. 31
-Art. 32
-Art. 32
-Art. 33
-Art. 34
-Art. 35
-Art. 36
-Art. 36
-Art. 37
-Art. 38
-Art. 39
-Art. 41
 
 Type de
 modification
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
+acte de base
 modifié
 modifié
 modifié
@@ -1838,9 +1823,11 @@ modifié
 abrogé
 modifié
 modifié
-modifié
-modifié
 abrogé
+abrogé
+abrogé
+abrogé
+modifié
 modifié
 modifié
 modifié
@@ -1857,11 +1844,27 @@ modifié
 modifié
 abrogé
 modifié
+modifié
+modifié
+modifié
 abrogé
-abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 
 Adoption
+09.12.1986
+14.11.2002
+14.11.2002
+03.12.2002
+22.02.2005
+22.02.2005
+14.11.2002
 22.02.2005
 30.11.2010
 22.02.2005
@@ -1882,11 +1885,13 @@ Adoption
 03.12.2002
 22.02.2005
 25.02.2022
+20.02.2024
 22.02.2005
 14.11.2002
 22.02.2005
 14.11.2002
 22.02.2005
+20.02.2024
 03.12.2002
 22.02.2005
 22.02.2005
@@ -1896,28 +1901,24 @@ Adoption
 22.02.2005
 14.11.2002
 22.02.2005
+20.02.2024
 22.02.2005
 22.02.2005
 22.02.2005
 14.11.2002
-22.02.2005
-22.02.2005
-14.11.2002
-22.02.2005
-22.02.2005
-22.02.2005
-22.02.2005
-22.02.2005
-20.08.2013
-22.02.2005
-22.02.2005
-22.02.2005
 22.02.2005
 
 23
 
 Entrée en
 vigueur
+01.01.1987
+01.01.2003
+01.01.2003
+01.01.2003
+01.04.2005
+01.04.2005
+01.01.2003
 01.04.2005
 01.01.2011
 01.04.2005
@@ -1938,18 +1939,13 @@ vigueur
 01.01.2003
 01.04.2005
 01.02.2022
+01.03.2024
 01.04.2005
 01.01.2003
 01.04.2005
 01.01.2003
 01.04.2005
-01.01.2003
-01.04.2005
-01.04.2005
-01.04.2005
-01.04.2005
-01.01.2003
-01.04.2005
+01.03.2024
 01.01.2003
 01.04.2005
 01.04.2005
@@ -1957,20 +1953,23 @@ vigueur
 01.04.2005
 01.01.2003
 01.04.2005
-01.04.2005
 01.01.2003
 01.04.2005
+01.03.2024
 01.04.2005
 01.04.2005
 01.04.2005
-01.04.2005
-01.10.2013
-01.04.2005
-01.04.2005
-01.04.2005
+01.01.2003
 01.04.2005
 
 Source (ROF depuis 2002)
+BL/AGS 1986 f 531 / d 547
+2002_120
+2002_120
+2002_132
+2005_018
+2005_018
+2002_120
 2005_018
 2010_153
 2005_018
@@ -1991,11 +1990,13 @@ BL/AGS 1991 f 753 / d 767
 2002_132
 2005_018
 2022_024
+2024_017
 2005_018
 2002_120
 2005_018
 2002_120
 2005_018
+2024_017
 2002_132
 2005_018
 2005_018
@@ -2005,28 +2006,32 @@ BL/AGS 1991 f 753 / d 767
 2005_018
 2002_120
 2005_018
+2024_017
 2005_018
 2005_018
 2005_018
 2002_120
-2005_018
-2005_018
-2002_120
-2005_018
-2005_018
-2005_018
-2005_018
-2005_018
-2013_051
-2005_018
-2005_018
-2005_018
 2005_018
 
 214.5.11
 
 Registre foncier – R
 Elément touché
+Art. 30 al. 1
+Art. 31
+Art. 31 al. 3
+Art. 32
+Art. 32
+Art. 32 al. 1
+Art. 33
+Art. 34
+Art. 35
+Art. 36
+Art. 36
+Art. 37
+Art. 38
+Art. 39
+Art. 41
 Art. 42
 Art. 43
 Art. 43
@@ -2063,6 +2068,227 @@ Art. 54g
 Art. 54g
 Art. 54h
 Art. 54h
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+abrogé
+introduit
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+
+Adoption
+20.02.2024
+22.02.2005
+20.02.2024
+14.11.2002
+22.02.2005
+20.02.2024
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+20.08.2013
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+20.08.2013
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+07.11.1995
+22.02.2005
+22.02.2005
+14.03.2000
+20.08.2013
+14.03.2000
+14.11.2002
+22.02.2005
+14.03.2000
+22.02.2005
+14.03.2000
+22.02.2005
+20.08.2013
+14.03.2000
+22.02.2005
+07.11.2006
+20.08.2013
+14.03.2000
+22.02.2005
+07.11.2006
+14.03.2000
+22.02.2005
+20.08.2013
+14.03.2000
+14.11.2002
+
+24
+
+Entrée en
+vigueur
+01.03.2024
+01.04.2005
+01.03.2024
+01.01.2003
+01.04.2005
+01.03.2024
+01.04.2005
+01.04.2005
+01.04.2005
+01.04.2005
+01.10.2013
+01.04.2005
+01.04.2005
+01.04.2005
+01.04.2005
+01.04.2005
+01.04.2005
+01.10.2013
+01.04.2005
+01.04.2005
+01.04.2005
+01.04.2005
+01.04.2005
+01.04.2005
+01.04.2005
+01.04.2005
+01.01.1996
+01.04.2005
+01.04.2005
+10.05.2000
+01.10.2013
+10.05.2000
+01.01.2003
+01.04.2005
+10.05.2000
+01.04.2005
+10.05.2000
+01.04.2005
+01.10.2013
+10.05.2000
+01.04.2005
+01.01.2007
+01.10.2013
+10.05.2000
+01.04.2005
+01.01.2007
+10.05.2000
+01.04.2005
+01.10.2013
+10.05.2000
+01.01.2003
+
+Source (ROF depuis 2002)
+2024_017
+2005_018
+2024_017
+2002_120
+2005_018
+2024_017
+2005_018
+2005_018
+2005_018
+2005_018
+2013_051
+2005_018
+2005_018
+2005_018
+2005_018
+2005_018
+2005_018
+2013_051
+2005_018
+2005_018
+2005_018
+2005_018
+2005_018
+2005_018
+2005_018
+2005_018
+BL/AGS 1995 f 557 / d 556
+2005_018
+2005_018
+BL/AGS 2000 f 85 / d 89
+2013_051
+BL/AGS 2000 f 85 / d 89
+2002_120
+2005_018
+BL/AGS 2000 f 85 / d 89
+2005_018
+BL/AGS 2000 f 85 / d 89
+2005_018
+2013_051
+BL/AGS 2000 f 85 / d 89
+2005_018
+2006_140
+2013_051
+BL/AGS 2000 f 85 / d 89
+2005_018
+2006_140
+BL/AGS 2000 f 85 / d 89
+2005_018
+2013_051
+BL/AGS 2000 f 85 / d 89
+2002_120
+
+214.5.11
+
+Registre foncier – R
+Elément touché
 Art. 54h
 Art. 54h
 Art. 54h al. 4
@@ -2078,230 +2304,10 @@ Art. 57
 Art. 58
 Art. 59
 Art. 60
-
-Type de
-modification
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-abrogé
-introduit
-modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-abrogé
-abrogé
-
-Adoption
-22.02.2005
-22.02.2005
-20.08.2013
-22.02.2005
-22.02.2005
-22.02.2005
-22.02.2005
-22.02.2005
-22.02.2005
-22.02.2005
-22.02.2005
-07.11.1995
-22.02.2005
-22.02.2005
-14.03.2000
-20.08.2013
-14.03.2000
-14.11.2002
-22.02.2005
-14.03.2000
-22.02.2005
-14.03.2000
-22.02.2005
-20.08.2013
-14.03.2000
-22.02.2005
-07.11.2006
-20.08.2013
-14.03.2000
-22.02.2005
-07.11.2006
-14.03.2000
-22.02.2005
-20.08.2013
-14.03.2000
-14.11.2002
-22.02.2005
-20.08.2013
-08.10.2018
-14.03.2000
-22.02.2005
-20.08.2013
-22.02.2005
-20.08.2013
-22.02.2005
-07.11.1995
-22.02.2005
-21.02.2017
-22.02.2005
-07.11.1995
-22.02.2005
-
-24
-
-Entrée en
-vigueur
-01.04.2005
-01.04.2005
-01.10.2013
-01.04.2005
-01.04.2005
-01.04.2005
-01.04.2005
-01.04.2005
-01.04.2005
-01.04.2005
-01.04.2005
-01.01.1996
-01.04.2005
-01.04.2005
-10.05.2000
-01.10.2013
-10.05.2000
-01.01.2003
-01.04.2005
-10.05.2000
-01.04.2005
-10.05.2000
-01.04.2005
-01.10.2013
-10.05.2000
-01.04.2005
-01.01.2007
-01.10.2013
-10.05.2000
-01.04.2005
-01.01.2007
-10.05.2000
-01.04.2005
-01.10.2013
-10.05.2000
-01.01.2003
-01.04.2005
-01.10.2013
-01.12.2018
-10.05.2000
-01.04.2005
-01.10.2013
-01.04.2005
-01.10.2013
-01.04.2005
-01.01.1996
-01.04.2005
-01.04.2017
-01.04.2005
-01.01.1996
-01.04.2005
-
-Source (ROF depuis 2002)
-2005_018
-2005_018
-2013_051
-2005_018
-2005_018
-2005_018
-2005_018
-2005_018
-2005_018
-2005_018
-2005_018
-BL/AGS 1995 f 557 / d 556
-2005_018
-2005_018
-BL/AGS 2000 f 85 / d 89
-2013_051
-BL/AGS 2000 f 85 / d 89
-2002_120
-2005_018
-BL/AGS 2000 f 85 / d 89
-2005_018
-BL/AGS 2000 f 85 / d 89
-2005_018
-2013_051
-BL/AGS 2000 f 85 / d 89
-2005_018
-2006_140
-2013_051
-BL/AGS 2000 f 85 / d 89
-2005_018
-2006_140
-BL/AGS 2000 f 85 / d 89
-2005_018
-2013_051
-BL/AGS 2000 f 85 / d 89
-2002_120
-2005_018
-2013_051
-2018_088
-BL/AGS 2000 f 85 / d 89
-2005_018
-2013_051
-2005_018
-2013_051
-2005_018
-BL/AGS 1995 f 557 / d 556
-2005_018
-2017_018
-2005_018
-BL/AGS 1995 f 557 / d 556
-2005_018
-
-214.5.11
-
-Registre foncier – R
-Elément touché
 Art. 61
 Art. 62
 Art. 62
+Art. 62 al. 5
 Art. 63
 Art. 63
 Art. 63
@@ -2332,6 +2338,22 @@ modification
 modifié
 modifié
 modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 abrogé
@@ -2359,8 +2381,24 @@ modifié
 
 Adoption
 22.02.2005
+20.08.2013
+08.10.2018
+14.03.2000
+22.02.2005
+20.08.2013
+22.02.2005
+20.08.2013
+22.02.2005
+07.11.1995
+22.02.2005
+21.02.2017
+22.02.2005
+07.11.1995
+22.02.2005
+22.02.2005
 14.11.2002
 22.02.2005
+20.02.2024
 07.11.1995
 14.11.2002
 22.02.2005
@@ -2391,8 +2429,24 @@ Adoption
 Entrée en
 vigueur
 01.04.2005
+01.10.2013
+01.12.2018
+10.05.2000
+01.04.2005
+01.10.2013
+01.04.2005
+01.10.2013
+01.04.2005
+01.01.1996
+01.04.2005
+01.04.2017
+01.04.2005
+01.01.1996
+01.04.2005
+01.04.2005
 01.01.2003
 01.04.2005
+01.03.2024
 01.01.1996
 01.01.2003
 01.04.2005
@@ -2420,8 +2474,24 @@ vigueur
 
 Source (ROF depuis 2002)
 2005_018
+2013_051
+2018_088
+BL/AGS 2000 f 85 / d 89
+2005_018
+2013_051
+2005_018
+2013_051
+2005_018
+BL/AGS 1995 f 557 / d 556
+2005_018
+2017_018
+2005_018
+BL/AGS 1995 f 557 / d 556
+2005_018
+2005_018
 2002_120
 2005_018
+2024_017
 BL/AGS 1995 f 557 / d 556
 2002_120
 2005_018

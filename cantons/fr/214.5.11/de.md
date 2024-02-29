@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.5.11"
 title: "Ausführungsreglement zum Gesetz über das Grundbuch"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220340/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236407/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5779"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 214.5.11
 Ausführungsreglement zum Gesetz über das Grundbuch
 (ARGBG)
-vom 09.12.1986 (Fassung in Kraft getreten am 01.02.2022)
+vom 09.12.1986 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 28. Februar 1986 über das Grundbuch (GBG);
@@ -49,6 +49,7 @@ Wählbarkeit (Art. 8 GBG)
 1
 Die allgemeinen Voraussetzungen für die Wählbarkeit der Mitglieder der
 Aufsichtsbehörde richten sich nach den Artikeln 9, 10 und 15 ff. des Justizgesetzes.
+
 1
 
 214.5.11
@@ -136,8 +137,8 @@ Aufgaben (Art. 10 GBG) – Zustellung von Weisungen
 Die Weisungen der Aufsichtsbehörde werden der Direktion zugestellt und,
 soweit sie für die Ausübung ihres Berufes von Bedeutung sind:
 a) mit Genehmigung der Sicherheits-, Justiz- und Sportdirektion den Notarinnen und Notaren über die Präsidentin oder den Präsidenten der Notariatskammer und
-b) den Geometerinnen und Geometern über das Amt für Vermessung und
-Geomatik.
+b) den patentierten Ingenieur-Geometerinnen und Ingenieur-Geometern
+über das Amt für Geoinformation.
 Art. 17
 
 Aufgaben (Art. 10 GBG) – Ausarbeitung von Mustern und Formularen
@@ -170,8 +171,7 @@ Art. 19
 
 Beschluss betreffend Ausführung (Art. 14 GBG) – Veröffentlichung
 1
-Hinterlegt das Amt für Vermessung und Geomatik beim Grundbuchamt den
-Übergangskataster, so teilt es dies der Direktion mit.
+Hinterlegt das Amt für Geoinformation beim Grundbuchamt den Übergangskataster, so teilt es dies der Direktion mit.
 2
 Der Beschluss des Staatsrats zur Anlegung des eidgenössischen Grundbuchs
 wird vom Grundbuchamt zu Beginn der Arbeiten veröffentlicht.
@@ -269,7 +269,7 @@ Art. 25
 Art. 26
 Protokoll und Sitzungsort (Art. 24 GBG)
 1
-Die Geometerin oder der Geometer führt das Sitzungsprotokoll.
+Die beauftragte Ingenieur-Geometerin oder der beauftragte Ingenieur-Geometer führt das Sitzungsprotokoll.
 2
 Die Sitzungen werden in der Regel auf dem Grundbuchamt durchgeführt.
 Art. 27
@@ -306,11 +306,8 @@ Art. 30
 
 Schluss des Anerkennungsverfahrens (Art. 27 GBG) – Vermessungsdokumente
 1
-Die Geometerin oder der Geometer erstellt für die Grundbuchverwalterin
-oder den Grundbuchverwalter eine Liste der vorgenommenen Änderungen,
-sobald die in den Anerkennungssitzungen vorgenommenen Änderungen
-nachgeführt sind. Die Grundbuchverwalterin oder der Grundbuchverwalter
-stellt dem Amt für Vermessung und Geomatik eine Kopie dieser Liste zu.
+Die beauftragte Ingenieur-Geometerin oder der beauftragte Ingenieur-Geometer erstellt für die Grundbuchverwalterin oder den Grundbuchverwalter eine Liste der vorgenommenen Änderungen, sobald die in den Anerkennungssitzungen vorgenommenen Änderungen nachgeführt sind. Die Grundbuchverwalterin oder der Grundbuchverwalter stellt dem Amt für Geoinformation
+eine Kopie dieser Liste zu.
 Art. 31
 
 Schluss des Anerkennungsverfahrens (Art. 27 GBG) – Inhalt der
@@ -331,7 +328,7 @@ f)
 wenn nötig andere Bemerkungen.
 3
 Die Grundbuchverwalterin oder der Grundbuchverwalter stellt dem Amt für
-Vermessung und Geomatik eine Kopie der Schlussverfügung des Anerkennungsverfahrens zu.
+Geoinformation eine Kopie der Schlussverfügung des Anerkennungsverfahrens zu.
 2.3
 
 Auflage des eidgenössischen Grundbuches
@@ -339,8 +336,9 @@ Auflage des eidgenössischen Grundbuches
 Art. 32
 Teilweise Auflagen (Art. 28 GBG)
 1
-Die Grundbuchverwalterin oder der Grundbuchverwalter kann in Ausnahmefällen und mit der Zustimmung des Amtes für Vermessung und Geomatik
-die Blätter eines neu vermessenen Gebietes etappenweise auflegen, wenn keine Verbale notwendig sind, die den Perimeter der Teilauflagen zuerst bestimmen müssen.
+Die Grundbuchverwalterin oder der Grundbuchverwalter kann in Ausnahmefällen und mit der Zustimmung des Amtes für Geoinformation die Blätter
+eines neu vermessenen Gebietes etappenweise auflegen, wenn keine Verbale
+notwendig sind, die den Perimeter der Teilauflagen zuerst bestimmen müssen.
 2
 Die Inkraftsetzung erfolgt etappenweise.
 
@@ -772,8 +770,7 @@ Der Inhalt dieser Anzeigen wird von der Aufsichtsbehörde festgelegt.
 4
 Die von der Bundesgesetzgebung vorgesehenen Anzeigen bleiben vorbehalten.
 5
-Das Amt für Vermessung und Geomatik wird auf elektronischem Weg über
-den Bearbeitungsstand der auf dem Grundbuchamt abgegebenen Verbale informiert.
+Das Amt für Geoinformation wird auf digitalem Weg über den Bearbeitungsstand der auf dem Grundbuchamt abgegebenen Verbale informiert.
 Art. 63
 
 …
@@ -816,6 +813,7 @@ c) Gebühren
 1
 Die Grundbuchverwalterin oder der Grundbuchverwalter, bei der oder dem
 die Anmeldung eingereicht wurde, fakturiert die verhältnismässigen Gebühren.
+
 16
 
 214.5.11
@@ -830,7 +828,10 @@ im Tagebuch eingetragen. Zudem verweist die Grundbuchverwalterin oder
 der Grundbuchverwalter auf den Ordner der abgewiesenen Anmeldungen.
 2
 Der Entscheid wird schriftlich mit einer Empfangsbestätigung eröffnet.
-3.4 Beschwerde an die Aufsichtsbehörde
+3.4
+
+Beschwerde an die Aufsichtsbehörde
+
 Art. 70
 
 Mitteilung an den betreffenden Grundbuchverwalter (Art. 69
@@ -896,7 +897,10 @@ Die Blätter tragen den Vermerk: kantonaler Kataster.
 Die Übertragung erfolgt ohne Änderung des Wortlauts.
 4
 …
-4.2 Schlussbestimmungen
+4.2
+
+Schlussbestimmungen
+
 Art. 73
 Änderung
 1
@@ -1559,6 +1563,13 @@ Beschluss
 21.02.2017
 08.10.2018
 25.02.2022
+20.02.2024
+20.02.2024
+20.02.2024
+20.02.2024
+20.02.2024
+20.02.2024
+20.02.2024
 
 Berührtes Element
 Art. 62
@@ -1595,6 +1606,13 @@ Art. 72a
 Art. 57
 Art. 54h Abs. 4
 Art. 16 Abs. 1, a)
+Art. 16 Abs. 1, b)
+Art. 19 Abs. 1
+Art. 26 Abs. 1
+Art. 30 Abs. 1
+Art. 31 Abs. 3
+Art. 32 Abs. 1
+Art. 62 Abs. 5
 
 Änderungstyp
 geändert
@@ -1620,6 +1638,13 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1667,6 +1692,13 @@ Inkrafttreten
 01.04.2017
 01.12.2018
 01.02.2022
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
 
 Quelle (ASF seit 2002)
 2005_018
@@ -1703,32 +1735,25 @@ Quelle (ASF seit 2002)
 2017_018
 2018_088
 2022_024
+2024_017
+2024_017
+2024_017
+2024_017
+2024_017
+2024_017
+2024_017
 
 Inkrafttreten
 01.01.1987
 01.01.2003
 01.01.2003
 01.01.2003
-01.04.2005
-01.04.2005
-01.01.2003
-01.04.2005
-01.01.2011
-01.04.2005
-01.04.2005
 
 Quelle (ASF seit 2002)
 BL/AGS 1986 f 531 / d 547
 2002_120
 2002_120
 2002_132
-2005_018
-2005_018
-2002_120
-2005_018
-2010_153
-2005_018
-2005_018
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -1736,23 +1761,9 @@ Erlass
 Abschnitt 1.1
 Art. 1
 Art. 1
-Art. 1
-Art. 2
-Art. 3
-Art. 3
-Art. 4
-Art. 5
-Art. 6
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1762,13 +1773,6 @@ Beschluss
 14.11.2002
 14.11.2002
 03.12.2002
-22.02.2005
-22.02.2005
-14.11.2002
-22.02.2005
-30.11.2010
-22.02.2005
-22.02.2005
 
 23
 
@@ -1776,6 +1780,13 @@ Beschluss
 
 Grundbuch – R
 Berührtes Element
+Art. 1
+Art. 2
+Art. 3
+Art. 3
+Art. 4
+Art. 5
+Art. 6
 Art. 7
 Art. 8
 Art. 8
@@ -1792,11 +1803,13 @@ Art. 16
 Art. 16
 Art. 16
 Art. 16 Abs. 1, a)
+Art. 16 Abs. 1, b)
 Art. 17
 Art. 18
 Art. 18
 Art. 19
 Art. 19
+Art. 19 Abs. 1
 Art. 20
 Art. 21
 Art. 22
@@ -1806,45 +1819,23 @@ Art. 25
 Art. 25
 Art. 26
 Art. 26
+Art. 26 Abs. 1
 Art. 27
 Art. 28
 Art. 29
 Art. 30
 Art. 30
+Art. 30 Abs. 1
 Art. 31
+Art. 31 Abs. 3
 Art. 32
 Art. 32
+Art. 32 Abs. 1
 Art. 33
-Art. 34
-Art. 35
-Art. 36
-Art. 36
-Art. 37
-Art. 38
-Art. 39
-Art. 41
-Art. 42
-Art. 43
-Art. 43
-Art. 44
-Art. 45
 
 Änderungstyp
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1855,9 +1846,11 @@ geändert
 aufgehoben
 geändert
 geändert
-geändert
-geändert
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1874,8 +1867,19 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+geändert
 aufgehoben
-aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1884,6 +1888,13 @@ geändert
 geändert
 
 Beschluss
+22.02.2005
+22.02.2005
+14.11.2002
+22.02.2005
+30.11.2010
+22.02.2005
+22.02.2005
 22.02.2005
 14.11.2002
 22.02.2005
@@ -1900,11 +1911,13 @@ Beschluss
 03.12.2002
 22.02.2005
 25.02.2022
+20.02.2024
 22.02.2005
 14.11.2002
 22.02.2005
 14.11.2002
 22.02.2005
+20.02.2024
 03.12.2002
 22.02.2005
 22.02.2005
@@ -1914,32 +1927,30 @@ Beschluss
 22.02.2005
 14.11.2002
 22.02.2005
+20.02.2024
 22.02.2005
 22.02.2005
 22.02.2005
 14.11.2002
 22.02.2005
+20.02.2024
 22.02.2005
+20.02.2024
 14.11.2002
 22.02.2005
-22.02.2005
-22.02.2005
-22.02.2005
-22.02.2005
-20.08.2013
-22.02.2005
-22.02.2005
-22.02.2005
-22.02.2005
-22.02.2005
-22.02.2005
-20.08.2013
-22.02.2005
+20.02.2024
 22.02.2005
 
 24
 
 Inkrafttreten
+01.04.2005
+01.04.2005
+01.01.2003
+01.04.2005
+01.01.2011
+01.04.2005
+01.04.2005
 01.04.2005
 01.01.2003
 01.04.2005
@@ -1956,18 +1967,13 @@ Inkrafttreten
 01.01.2003
 01.04.2005
 01.02.2022
+01.03.2024
 01.04.2005
 01.01.2003
 01.04.2005
 01.01.2003
 01.04.2005
-01.01.2003
-01.04.2005
-01.04.2005
-01.04.2005
-01.04.2005
-01.01.2003
-01.04.2005
+01.03.2024
 01.01.2003
 01.04.2005
 01.04.2005
@@ -1975,25 +1981,30 @@ Inkrafttreten
 01.04.2005
 01.01.2003
 01.04.2005
+01.01.2003
+01.04.2005
+01.03.2024
+01.04.2005
+01.04.2005
 01.04.2005
 01.01.2003
 01.04.2005
+01.03.2024
 01.04.2005
+01.03.2024
+01.01.2003
 01.04.2005
-01.04.2005
-01.04.2005
-01.10.2013
-01.04.2005
-01.04.2005
-01.04.2005
-01.04.2005
-01.04.2005
-01.04.2005
-01.10.2013
-01.04.2005
+01.03.2024
 01.04.2005
 
 Quelle (ASF seit 2002)
+2005_018
+2005_018
+2002_120
+2005_018
+2010_153
+2005_018
+2005_018
 2005_018
 2002_120
 2005_018
@@ -2010,11 +2021,13 @@ BL/AGS 1991 f 753 / d 767
 2002_132
 2005_018
 2022_024
+2024_017
 2005_018
 2002_120
 2005_018
 2002_120
 2005_018
+2024_017
 2002_132
 2005_018
 2005_018
@@ -2024,33 +2037,37 @@ BL/AGS 1991 f 753 / d 767
 2005_018
 2002_120
 2005_018
+2024_017
 2005_018
 2005_018
 2005_018
 2002_120
 2005_018
+2024_017
 2005_018
+2024_017
 2002_120
 2005_018
-2005_018
-2005_018
-2005_018
-2005_018
-2013_051
-2005_018
-2005_018
-2005_018
-2005_018
-2005_018
-2005_018
-2013_051
-2005_018
+2024_017
 2005_018
 
 214.5.11
 
 Grundbuch – R
 Berührtes Element
+Art. 34
+Art. 35
+Art. 36
+Art. 36
+Art. 37
+Art. 38
+Art. 39
+Art. 41
+Art. 42
+Art. 43
+Art. 43
+Art. 44
+Art. 45
 Art. 46
 Art. 47
 Art. 48
@@ -2090,23 +2107,23 @@ Art. 54i
 Art. 54i
 Art. 54j
 Art. 54j
-Art. 55
-Art. 56
-Art. 57
-Art. 57
-Art. 58
-Art. 59
-Art. 60
-Art. 61
-Art. 62
-Art. 62
-Art. 63
-Art. 63
-Art. 63
 
 Änderungstyp
 geändert
 geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2144,21 +2161,21 @@ geändert
 geändert
 eingefügt
 geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 
 Beschluss
+22.02.2005
+22.02.2005
+22.02.2005
+20.08.2013
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+20.08.2013
+22.02.2005
+22.02.2005
 22.02.2005
 22.02.2005
 22.02.2005
@@ -2198,23 +2215,23 @@ Beschluss
 20.08.2013
 22.02.2005
 20.08.2013
-22.02.2005
-07.11.1995
-22.02.2005
-21.02.2017
-22.02.2005
-07.11.1995
-22.02.2005
-22.02.2005
-14.11.2002
-22.02.2005
-07.11.1995
-14.11.2002
-22.02.2005
 
 25
 
 Inkrafttreten
+01.04.2005
+01.04.2005
+01.04.2005
+01.10.2013
+01.04.2005
+01.04.2005
+01.04.2005
+01.04.2005
+01.04.2005
+01.04.2005
+01.10.2013
+01.04.2005
+01.04.2005
 01.04.2005
 01.04.2005
 01.04.2005
@@ -2254,21 +2271,21 @@ Inkrafttreten
 01.10.2013
 01.04.2005
 01.10.2013
-01.04.2005
-01.01.1996
-01.04.2005
-01.04.2017
-01.04.2005
-01.01.1996
-01.04.2005
-01.04.2005
-01.01.2003
-01.04.2005
-01.01.1996
-01.01.2003
-01.04.2005
 
 Quelle (ASF seit 2002)
+2005_018
+2005_018
+2005_018
+2013_051
+2005_018
+2005_018
+2005_018
+2005_018
+2005_018
+2005_018
+2013_051
+2005_018
+2005_018
 2005_018
 2005_018
 2005_018
@@ -2308,24 +2325,25 @@ BL/AGS 2000 f 85 / d 89
 2013_051
 2005_018
 2013_051
-2005_018
-BL/AGS 1995 f 557 / d 556
-2005_018
-2017_018
-2005_018
-BL/AGS 1995 f 557 / d 556
-2005_018
-2005_018
-2002_120
-2005_018
-BL/AGS 1995 f 557 / d 556
-2002_120
-2005_018
 
 214.5.11
 
 Grundbuch – R
 Berührtes Element
+Art. 55
+Art. 56
+Art. 57
+Art. 57
+Art. 58
+Art. 59
+Art. 60
+Art. 61
+Art. 62
+Art. 62
+Art. 62 Abs. 5
+Art. 63
+Art. 63
+Art. 63
 Art. 64
 Art. 64
 Art. 65
@@ -2349,6 +2367,20 @@ Art. 72b
 Abschnitt 4.2
 
 Änderungstyp
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -2372,6 +2404,20 @@ geändert
 geändert
 
 Beschluss
+22.02.2005
+07.11.1995
+22.02.2005
+21.02.2017
+22.02.2005
+07.11.1995
+22.02.2005
+22.02.2005
+14.11.2002
+22.02.2005
+20.02.2024
+07.11.1995
+14.11.2002
+22.02.2005
 07.11.1995
 22.02.2005
 22.02.2005
@@ -2397,6 +2443,20 @@ Beschluss
 26
 
 Inkrafttreten
+01.04.2005
+01.01.1996
+01.04.2005
+01.04.2017
+01.04.2005
+01.01.1996
+01.04.2005
+01.04.2005
+01.01.2003
+01.04.2005
+01.03.2024
+01.01.1996
+01.01.2003
+01.04.2005
 01.01.1996
 01.04.2005
 01.04.2005
@@ -2420,6 +2480,20 @@ Inkrafttreten
 01.01.1992
 
 Quelle (ASF seit 2002)
+2005_018
+BL/AGS 1995 f 557 / d 556
+2005_018
+2017_018
+2005_018
+BL/AGS 1995 f 557 / d 556
+2005_018
+2005_018
+2002_120
+2005_018
+2024_017
+BL/AGS 1995 f 557 / d 556
+2002_120
+2005_018
 BL/AGS 1995 f 557 / d 556
 2005_018
 2005_018
