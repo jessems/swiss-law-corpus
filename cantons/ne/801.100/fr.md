@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "801.100"
 title: "Règlement concernant l'exercice des professions médicales universitaires et des autres professions de la santé"
 lang: "fr"
-version: "2022-07-04"
-source: "https://www.lexfind.ch/tolv/219712/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238659/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11905"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l'exercice des professions médicales
 universitaires et des autres professions de la santé1)
 
 Etat au
-4 juillet 2022
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 52 à 73 de la loi de santé, du 6 février 19952);
@@ -79,7 +79,7 @@ département a été adaptée en application de l'article 12 de l'A fixant les a
 801.100
 une activité relevant des professions médicales universitaires ou des autres
 professions de la santé doit être, sauf exception, au bénéfice d'une autorisation
-délivrée par le Département des finances et de la santé (ci-après: le
+délivrée par le Département de la santé, des régions et des sports (ci-après: le
 département).
 2
 
@@ -141,8 +141,8 @@ appréciée en fonction du programme et de la durée de la formation suivie.
 
 2
 
-l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
-31), avec effet au 1er août 2013.
+l'organisation des départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10),
+avec effet au 1er mars 2024
 Introduit par A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1 er avril 2009
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1 er avril 2009
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1er avril 2009
@@ -383,7 +383,7 @@ et les drogueries, ainsi que celles concernant les dispositifs médicaux.
 
 13)
 
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1er avril 2009
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1 er avril 2009
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1 er avril 2009
 15) Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1 er avril 2009
 16) Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1 er avril 2009
@@ -896,7 +896,7 @@ Conférence suisse des directrices et directeurs cantonaux de la santé.
 
 33)
 
-Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
+Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1er janvier 2012
 Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
 35) Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
 34)
@@ -1262,9 +1262,12 @@ Titre requis ...................................................................
 27
 
 Section 3: Chiropraticien
-Abrogés ........................................................................................... 28 et 29
+Abrogés ...........................................................................................
 
 18
+
+28 et
+29
 
 Section 4: Diététicien
 Activité autorisée .............................................................................
@@ -1346,14 +1349,14 @@ Titre requis ...................................................................
 49
 
 Section 12: Physiothérapeute ..........................................................
-Activité autorisée .............................................................................
 
-50
 50
 
 801.100
+Activité autorisée .............................................................................
 Titre requis .......................................................................................
 
+50
 51
 
 Section 13: Psychologue-psychothérapeute
