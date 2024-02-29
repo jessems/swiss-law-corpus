@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.122.12"
 title: "Règlement des cours de langue de vacances du Lycée Jean-Piaget"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208729/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238552/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12143"
 format: "pdf"
 ---
@@ -18,13 +18,12 @@ Règlement
 des cours de langue de vacances du Lycée Jean-Piaget
 
 Etat au
-25 mai 2021
+1er mars 2024
 
-La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
-des sports de la République et Canton de Neuchâtel,
+La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et des
+sports de la République et Canton de Neuchâtel,
 vu le règlement général des lycées cantonaux, du 13 mai 19971);
-vu le règlement interne du Lycée Jean-Piaget, à Neuchâtel, du 17 février
-19992);
+vu le règlement interne du Lycée Jean-Piaget, à Neuchâtel, du 17 février 19992);
 vu le préavis de la commission du Lycée Jean-Piaget, du 27 septembre 2007;
 sur la proposition du service de la formation professionnelle et des lycées,
 arrête:
@@ -55,8 +54,8 @@ Les dates de cours sont fixées chaque année par la direction de l'école.
 Cours de français
 
 Art. 3 1Deux cours de français ont lieu chaque année: le premier de quatre
-semaines au début des vacances scolaires, le second de trois semaines à la
-fin des vacances scolaires.
+semaines au début des vacances scolaires, le second de trois semaines à la fin
+des vacances scolaires.
 2
 
 Les leçons ont lieu chaque matin, du lundi au vendredi, à raison de quatre
@@ -73,6 +72,8 @@ périodes par matinée.
 
 Activités annexes
 
+Art. 5 1Des excursions, activités culturelles ou sportives sont organisées
+chaque après-midi.
 FO 2008 No 28
 1) RSN 411.11
 2) RSN 411.122
@@ -80,8 +81,6 @@ FO 2008 No 28
 1
 
 411.122.12
-Art. 5 1Des excursions, activités culturelles ou sportives sont organisées
-chaque après-midi.
 2
 
 Chaque élève est libre de s'y inscrire.
@@ -120,8 +119,8 @@ Art. 9 1La direction des cours de vacances est confiée à un-e enseignant-e
 membre du personnel enseignant du Lycée Jean-Piaget.
 2
 
-Le mandat peut porter au maximum sur quatre semaines ou être fractionné
-par semaine.
+Le mandat peut porter au maximum sur quatre semaines ou être fractionné par
+semaine.
 3
 
 Il est limité à la période des cours de vacances.
@@ -141,8 +140,8 @@ Art. 11 1Une indemnité de direction est versée à l'enseignant-e ayant assumé
 la direction du cours.
 2
 
-Cette indemnité est fixée à 2200 francs par semaine de direction assurée
-(base salaire 2006).
+Cette indemnité est fixée à 2200 francs par semaine de direction assurée (base
+salaire 2006).
 3
 
 Elle est indexée chaque année au même taux que l'indexation de la fonction
@@ -153,11 +152,10 @@ enseignants
 2
 
 Art. 12
-(2006):
 
 1
 
-Les enseignants sont rémunérés à l'heure selon le tarif suivant
+Les enseignants sont rémunérés à l'heure selon le tarif suivant (2006):
 
 411.122.12
 
@@ -189,8 +187,8 @@ III
 
 2
 
-Les rémunérations sont indexées au même taux que l'indexation de la
-fonction publique neuchâteloise.
+Les rémunérations sont indexées au même taux que l'indexation de la fonction
+publique neuchâteloise.
 3
 
 Les enseignants qui accompagnent une excursion ou animent une activité
@@ -214,12 +212,12 @@ Dispositions finales
 Recours
 
 Art. 153) 1Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours auprès du Département de la formation, de la
-digitalisation et des sports, dans un délai de 20 jours.
+faire l'objet d'un recours auprès du Département de la formation, des finances
+et de la digitalisation (DFFD), dans un délai de 20 jours.
 2
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19794), s'applique pour le surplus.
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19794),
+s'applique pour le surplus.
 Entrée en vigueur
 
 Art. 16
@@ -239,9 +237,9 @@ neuchâteloise.
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 RSN 152.130
 
 3
