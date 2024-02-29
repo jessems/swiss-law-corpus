@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/758"
 title: "Legge federale del 15 giugno 2018 sui servizi finanziari (Legge sui servizi finanziari, LSerFi)"
 short: "LSerFi"
 lang: "it"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/758/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2019-758-20210801-it-xml-7.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/758/20240301/it/xml/fedlex-data-admin-ch-eli-cc-2019-758-20240301-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sui servizi finanziari
 
 (Legge sui servizi finanziari, LSerFi)
 
-del 15 giugno 2018 (Stato 1° agosto 2021)
+del 15 giugno 2018 (Stato 1° marzo 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -104,10 +104,10 @@ I fornitori di servizi finanziari classificano le persone alle quali forniscono 
 Sono considerati clienti professionali:
 
 - a. gli intermediari finanziari secondo la legge dell’8 novembre 1934[^10] sulle banche (LBCR), la legge del 15 giugno 2018[^11] sugli istituti finanziari (LIsFi) e la LICol[^12];
-- b. le imprese di assicurazione secondo la LSA[^13];
+- b.[^13] gli istituti di assicurazione sottoposti a vigilanza;
 - c. i clienti esteri sottoposti a una vigilanza prudenziale come le persone di cui alle lettere a e b;
 - d. le banche centrali;
-- e. gli enti di diritto pubblico con tesoreria professionale;
+- e.[^14] gli enti, istituti e fondazioni di diritto pubblico con tesoreria professionale;
 - f. gli istituti di previdenza e gli istituti dediti alla previdenza professionale con tesoreria professionale;
 - g. le imprese con tesoreria professionale;
 - h. le grandi imprese;
@@ -313,7 +313,7 @@ I fornitori di servizi finanziari garantiscono l’esecuzione degli obblighi der
 
 <sup>1</sup> I fornitori di servizi finanziari si assicurano che i loro collaboratori dispongano delle capacità, delle conoscenze e dell’esperienza necessarie per la loro attività.
 
-<sup>2</sup> I fornitori di servizi finanziari che non sono assoggettati alla vigilanza secondo l’articolo 3 della legge del 22 giugno 2007[^14] sulla vigilanza dei mercati finanziari (LFINMA) si assicurano inoltre che per loro operino soltanto consulenti alla clientela iscritti nel registro dei consulenti (art. 29).
+<sup>2</sup> I fornitori di servizi finanziari che non sono assoggettati alla vigilanza secondo l’articolo 3 della legge del 22 giugno 2007[^15] sulla vigilanza dei mercati finanziari (LFINMA) si assicurano inoltre che per loro operino soltanto consulenti alla clientela iscritti nel registro dei consulenti (art. 29).
 
 ###### Art. 23 Ricorso a terzi
 
@@ -360,7 +360,7 @@ I fornitori di servizi finanziari possono accettare da terzi indennità in relaz
 
 ###### Art. 28 Obbligo di registrazione
 
-<sup>1</sup> I consulenti alla clientela che operano per fornitori svizzeri di servizi finanziari non assoggettati alla vigilanza secondo l’articolo 3 LFINMA[^15] nonché i consulenti alla clientela che operano per fornitori esteri di servizi finanziari possono esercitare la loro attività in Svizzera soltanto se iscritti in un registro dei consulenti.
+<sup>1</sup> I consulenti alla clientela che operano per fornitori svizzeri di servizi finanziari non assoggettati alla vigilanza secondo l’articolo 3 LFINMA[^16] nonché i consulenti alla clientela che operano per fornitori esteri di servizi finanziari possono esercitare la loro attività in Svizzera soltanto se iscritti in un registro dei consulenti.
 
 <sup>2</sup> Il Consiglio federale può esonerare dall’obbligo di registrazione i consulenti alla clientela dei fornitori esteri di servizi finanziari sottoposti a una vigilanza prudenziale, se forniscono i loro servizi in Svizzera esclusivamente a clienti professionali o istituzionali secondo l’articolo 4.
 
@@ -374,14 +374,14 @@ I consulenti alla clientela sono iscritti nel registro dei consulenti se fornisc
 
 - a. che soddisfano i requisiti di cui all’articolo 6;
 - b. che hanno stipulato un’assicurazione di responsabilità civile professionale o che forniscono garanzie finanziarie equivalenti; e
-- c.[^16] che sono affiliati, in qualità di fornitori di servizi finanziari, a un organo di mediazione (art. 74) o che vi è affiliato il fornitore di servizi finanziari per il quale operano, sempreché siano tenuti ad affiliarsi (art. 77).
+- c.[^17] che sono affiliati, in qualità di fornitori di servizi finanziari, a un organo di mediazione (art. 74) o che vi è affiliato il fornitore di servizi finanziari per il quale operano, sempreché siano tenuti ad affiliarsi (art. 77).
 
 <sup>2</sup>
 
 Non sono iscritti nel registro i consulenti alla clientela:
 
-- a. che sono oggetto di una condanna penale secondo gli articoli 89–92 della presente legge o secondo l’articolo 86 LSA[^17] o che sono iscritti nel casellario giudiziale per reati contro il patrimonio secondo gli articoli 137–172<sup>ter</sup> del Codice penale[^18]; o
-- b. nei confronti dei quali, per l’attività da iscrivere nel registro, è stato ordinato un divieto di esercizio dell’attività secondo l’articolo 33*a* LFINMA[^19] o un divieto di esercizio della professione secondo l’articolo 33 LFINMA.
+- a. che sono oggetto di una condanna penale secondo gli articoli 89–92 della presente legge o secondo l’articolo 86 LSA[^18] o che sono iscritti nel casellario giudiziale per reati contro il patrimonio secondo gli articoli 137–172<sup>ter</sup> del Codice penale[^19]; o
+- b. nei confronti dei quali, per l’attività da iscrivere nel registro, è stato ordinato un divieto di esercizio dell’attività secondo l’articolo 33*a* LFINMA[^20] o un divieto di esercizio della professione secondo l’articolo 33 LFINMA.
 
 <sup>3</sup> Se il consulente alla clientela opera come collaboratore di un fornitore di servizi finanziari, la condizione di cui al capoverso 1 lettera b può essere soddisfatta da quest’ultimo.
 
@@ -432,11 +432,11 @@ Le autorità di vigilanza competenti comunicano al servizio di registrazione se:
 
 <sup>1</sup> Per le sue decisioni e prestazioni il servizio di registrazione riscuote emolumenti a copertura dei costi.
 
-<sup>2</sup> Il Consiglio federale disciplina gli emolumenti. A tal fine si basa sull’articolo 46*a* della legge del 21 marzo 1997[^20] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>2</sup> Il Consiglio federale disciplina gli emolumenti. A tal fine si basa sull’articolo 46*a* della legge del 21 marzo 1997[^21] sull’organizzazione del Governo e dell’Amministrazione.
 
 ###### Art. 34 Procedura
 
-La procedura d’iscrizione nel registro è retta dalla legge federale del 20 dicembre 1968[^21] sulla procedura amministrativa.
+La procedura d’iscrizione nel registro è retta dalla legge federale del 20 dicembre 1968[^22] sulla procedura amministrativa.
 
 # Titolo terzo: Offerta di strumenti finanziari
 
@@ -446,9 +446,9 @@ La procedura d’iscrizione nel registro è retta dalla legge federale del 20 di
 
 ###### Art. 35 Obbligo di pubblicare un prospetto
 
-<sup>1</sup> Chi, in Svizzera, offre al pubblico l’acquisto di valori mobiliari o fa richiesta di ammissione al commercio di valori mobiliari presso una sede di negoziazione secondo l’articolo 26 lettera a LInFi[^22], deve pubblicare previamente un prospetto.[^23]
+<sup>1</sup> Chi, in Svizzera, offre al pubblico l’acquisto di valori mobiliari o fa richiesta di ammissione al commercio di valori mobiliari presso una sede di negoziazione secondo l’articolo 26 lettera a LInFi[^23], deve pubblicare previamente un prospetto.[^24]
 
-<sup>1bis</sup> Gli articoli 35–57 e 64–69 della presente legge si applicano per analogia all’ammissione al commercio di valori mobiliari TRD secondo l’articolo 2 lettera b<sup>bis</sup> LInFi presso un sistema di negoziazione TRD secondo l’articolo 73*a* LInFi.[^24]
+<sup>1bis</sup> Gli articoli 35–57 e 64–69 della presente legge si applicano per analogia all’ammissione al commercio di valori mobiliari TRD secondo l’articolo 2 lettera b<sup>bis</sup> LInFi presso un sistema di negoziazione TRD secondo l’articolo 73*a* LInFi.[^25]
 
 <sup>2</sup> Se non partecipa all’offerta pubblica, l’emittente dei valori mobiliari non è tenuto a collaborare alla redazione del prospetto.
 
@@ -582,7 +582,7 @@ Se consta di più documenti distinti, il prospetto può essere suddiviso nelle p
 
 ###### Art. 45 Prospetto di base
 
-<sup>1</sup> Il prospetto può essere redatto sotto forma di un prospetto di base, segnatamente nel caso di titoli di credito emessi nel quadro di un programma d’offerta oppure in modo continuo o ripetuto da banche ai sensi della LBCR[^25] o da società di intermediazione mobiliare ai sensi della LIsFi[^26].
+<sup>1</sup> Il prospetto può essere redatto sotto forma di un prospetto di base, segnatamente nel caso di titoli di credito emessi nel quadro di un programma d’offerta oppure in modo continuo o ripetuto da banche ai sensi della LBCR[^26] o da società di intermediazione mobiliare ai sensi della LIsFi[^27].
 
 <sup>2</sup> Il prospetto di base contiene tutte le indicazioni disponibili al momento della sua pubblicazione relative all’emittente, al garante e al prestatore di cauzioni come pure ai valori mobiliari, ma non le condizioni definitive.
 
@@ -633,7 +633,7 @@ Il Consiglio federale definisce le agevolazioni in maniera uniforme, tenendo con
 
 ###### Art. 48 Investimenti collettivi di capitale aperti
 
-<sup>1</sup> Per gli investimenti collettivi di capitale aperti di cui al titolo secondo della LICol[^27], la direzione del fondo (art. 32 LIsFi[^28]) e la società d’investimento a capitale variabile (SICAV) (art. 13 cpv. 2 lett. b LICol) redigono un prospetto.
+<sup>1</sup> Per gli investimenti collettivi di capitale aperti di cui al titolo secondo della LICol[^28], la direzione del fondo (art. 32 LIsFi[^29]) e la società d’investimento a capitale variabile (SICAV) (art. 13 cpv. 2 lett. b LICol) redigono un prospetto.
 
 <sup>2</sup> Il prospetto contiene il regolamento del fondo, salvo che agli interessati venga comunicato dove il regolamento può essere ottenuto prima della conclusione del contratto o prima della sottoscrizione.
 
@@ -643,15 +643,17 @@ Il Consiglio federale definisce le agevolazioni in maniera uniforme, tenendo con
 
 ###### Art. 49 Investimenti collettivi di capitale chiusi
 
-<sup>1</sup> La società in accomandita per investimenti collettivi di capitale secondo l’articolo 98 LICol[^29] redige un prospetto.
+<sup>1</sup> La società in accomandita per investimenti collettivi di capitale secondo l’articolo 98 LICol[^30] redige un prospetto.
 
 <sup>2</sup> Il prospetto contiene segnatamente le indicazioni figuranti nel contratto di società conformemente all’articolo 102 capoverso 1 lettera h LICol.
 
 <sup>3</sup> Al prospetto della società di investimento a capitale fisso secondo l’articolo 110 LICol si applica per analogia l’articolo 48.
 
-###### Art. 50 Eccezioni
+###### Art. 50[^31] Eccezioni
 
-La FINMA può esentare integralmente o parzialmente dalle disposizioni del presente capitolo gli investimenti collettivi di capitale ai sensi della LICol[^30], sempreché essi siano accessibili esclusivamente a investitori qualificati secondo l’articolo 10 capoversi 3 e 3<sup>ter</sup> LICol e l’obiettivo di protezione della legge non ne risulti pregiudicato.
+<sup>1</sup> Per un fondo riservato a investitori qualificati (L-QIF) non è necessario redigere un prospetto.
+
+<sup>2</sup> La FINMA può esentare integralmente o parzialmente dalle disposizioni del presente capitolo gli investimenti collettivi di capitale ai sensi della LICol[^32], sempreché questi siano accessibili esclusivamente a investitori qualificati secondo l’articolo 10 capoversi 3 e 3<sup>ter</sup> LICol e l’obiettivo di protezione della legge non ne risulti pregiudicato.
 
 ### Sezione 5: Verifica del prospetto
 
@@ -659,9 +661,9 @@ La FINMA può esentare integralmente o parzialmente dalle disposizioni del prese
 
 <sup>1</sup> Il prospetto deve essere sottoposto all’organo di verifica prima della sua pubblicazione. Quest’ultimo ne verifica la completezza, la coerenza e la comprensibilità.
 
-<sup>2</sup> Il Consiglio federale può designare valori mobiliari il cui prospetto deve essere sottoposto a verifica soltanto dopo la pubblicazione se una banca ai sensi della LBCR[^31] o una società di intermediazione mobiliare ai sensi della LIsFi[^32] conferma che al momento della pubblicazione sono disponibili le informazioni più importanti sull’emittente e sui valori mobiliari.
+<sup>2</sup> Il Consiglio federale può designare valori mobiliari il cui prospetto deve essere sottoposto a verifica soltanto dopo la pubblicazione se una banca ai sensi della LBCR[^33] o una società di intermediazione mobiliare ai sensi della LIsFi[^34] conferma che al momento della pubblicazione sono disponibili le informazioni più importanti sull’emittente e sui valori mobiliari.
 
-<sup>3</sup> I prospetti per investimenti collettivi di capitale non devono essere sottoposti a verifica. È fatto salvo l’obbligo di approvazione per i documenti di investimenti collettivi di capitale esteri di cui agli articoli 15 capoverso 1 lettera e e 120 LICol[^33].
+<sup>3</sup> I prospetti per investimenti collettivi di capitale non devono essere sottoposti a verifica. È fatto salvo l’obbligo di approvazione per i documenti di investimenti collettivi di capitale esteri di cui agli articoli 15 capoverso 1 lettera e e 120 LICol[^35].
 
 ###### Art. 52 Organo di verifica
 
@@ -677,7 +679,7 @@ La FINMA può esentare integralmente o parzialmente dalle disposizioni del prese
 
 ###### Art. 53 Procedura e termini
 
-<sup>1</sup> La procedura dell’organo di verifica è retta dalla legge federale del 20 dicembre 1968[^34] sulla procedura amministrativa.
+<sup>1</sup> La procedura dell’organo di verifica è retta dalla legge federale del 20 dicembre 1968[^36] sulla procedura amministrativa.
 
 <sup>2</sup> L’organo di verifica sottopone i prospetti a verifica non appena li riceve.
 
@@ -706,7 +708,7 @@ L’organo di verifica può approvare un prospetto redatto in virtù di norme gi
 
 <sup>1</sup> Dopo l’approvazione, i prospetti sono validi durante 12 mesi per offerte pubbliche o ammissioni al commercio presso una sede di negoziazione di valori mobiliari della medesima categoria e dello stesso emittente.
 
-<sup>2</sup> I prospetti relativi a titoli di credito emessi nell’ambito di un programma d’offerta da una banca ai sensi della LBCR[^35] o da una società di intermediazione mobiliare ai sensi della LIsFi[^36] sono validi fino a quando i titoli di credito non sono più emessi in modo continuo o ripetuto.
+<sup>2</sup> I prospetti relativi a titoli di credito emessi nell’ambito di un programma d’offerta da una banca ai sensi della LBCR[^37] o da una società di intermediazione mobiliare ai sensi della LIsFi[^38] sono validi fino a quando i titoli di credito non sono più emessi in modo continuo o ripetuto.
 
 ###### Art. 56 Supplementi
 
@@ -724,7 +726,7 @@ L’organo di verifica può approvare un prospetto redatto in virtù di norme gi
 
 <sup>1</sup> Per le sue decisioni e prestazioni l’organo di verifica riscuote emolumenti a copertura dei costi.
 
-<sup>2</sup> Il Consiglio federale disciplina gli emolumenti. A tal fine si basa sull’articolo 46*a* della legge del 21 marzo 1997[^37] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>2</sup> Il Consiglio federale disciplina gli emolumenti. A tal fine si basa sull’articolo 46*a* della legge del 21 marzo 1997[^39] sull’organizzazione del Governo e dell’Amministrazione.
 
 ## Capitolo 2: Foglio informativo di base per strumenti finanziari
 
@@ -858,9 +860,9 @@ Il prospetto può essere pubblicato:
 
 I prodotti strutturati possono essere offerti in Svizzera o a partire dalla Svizzera a clienti privati che non hanno una relazione durevole di gestione patrimoniale o di consulenza in investimenti soltanto se sono emessi, garantiti o assicurati in modo equivalente da:
 
-- a. una banca secondo la LBCR[^38];
-- b. un’assicurazione secondo la LSA<sup>[^39]</sup>;
-- c. una società di intermediazione mobiliare secondo la LIsFi[^40];
+- a. una banca secondo la LBCR[^40];
+- b. un’assicurazione secondo la LSA<sup>[^41]</sup>;
+- c. una società di intermediazione mobiliare secondo la LIsFi[^42];
 - d. un istituto estero sottoposto a una vigilanza prudenziale equivalente.
 
 <sup>2</sup>
@@ -869,7 +871,7 @@ L’emissione da parte di società veicolo di prodotti strutturati destinati a c
 
 - a.
   sono offerti da:
-  - 1. un intermediario finanziario secondo la LBCR, la LIsFi e la LICol[^41],
+  - 1. un intermediario finanziario secondo la LBCR, la LIsFi e la LICol[^43],
   - 2. un’impresa di assicurazione secondo la LSA,
   - 3. un istituto estero sottoposto a una vigilanza equivalente; e
 - b. sono assicurati in modo conforme ai requisiti di cui al capoverso 1.
@@ -880,7 +882,7 @@ L’emissione da parte di società veicolo di prodotti strutturati destinati a c
 
 <sup>1</sup>
 
-Le banche ai sensi della LBCR[^42] e le società di intermediazione mobiliare ai sensi della LIsFi[^43] possono costituire portafogli collettivi interni di natura contrattuale per la gestione collettiva del patrimonio della clientela esistente soltanto se soddisfano le seguenti condizioni:
+Le banche ai sensi della LBCR[^44] e le società di intermediazione mobiliare ai sensi della LIsFi[^45] possono costituire portafogli collettivi interni di natura contrattuale per la gestione collettiva del patrimonio della clientela esistente soltanto se soddisfano le seguenti condizioni:
 
 - a. fanno partecipare la clientela al portafoglio collettivo interno esclusivamente sulla base di una relazione durevole di gestione patrimoniale o di consulenza in investimenti;
 - b. non emettono relative quote;
@@ -947,13 +949,13 @@ Una domanda di mediazione può essere accolta in ogni momento se:
 
 <sup>1</sup> La presentazione di una domanda di mediazione presso un organo di mediazione non esclude la possibilità di adire il giudice civile né ostacola una siffatta azione.
 
-<sup>2</sup> Alla conclusione di una procedura dinanzi a un organo di mediazione, l’attore può rinunciare unilateralmente ad esperire la procedura di conciliazione secondo il Codice di procedura civile[^44].
+<sup>2</sup> Alla conclusione di una procedura dinanzi a un organo di mediazione, l’attore può rinunciare unilateralmente ad esperire la procedura di conciliazione secondo il Codice di procedura civile[^46].
 
 <sup>3</sup> L’organo di mediazione pone termine alla procedura non appena un’autorità di conciliazione, un’autorità giudiziaria, un tribunale arbitrale o un’autorità amministrativa è investita della causa.
 
 ## Capitolo 2: Obblighi del fornitore di servizi finanziari
 
-###### Art. 77[^45] Obbligo di affiliazione
+###### Art. 77[^47] Obbligo di affiliazione
 
 Al più tardi all’inizio della loro attività, i fornitori di servizi finanziari devono essere affiliati a un organo di mediazione; sono eccettuati da tale obbligo quelli che forniscono tali servizi unicamente a clienti professionali o istituzionali ai sensi dell’articolo 4 capoversi 3 e 4.
 
@@ -1069,7 +1071,7 @@ La FINMA, l’organismo di vigilanza, il servizio di registrazione, l’organo d
 
 ###### Art. 92 Eccezioni
 
-Gli articoli 89–91 non si applicano agli assoggettati alla vigilanza secondo l’articolo 3 LFINMA[^46] e alle persone che esercitano un’attività per loro conto.
+Gli articoli 89–91 non si applicano agli assoggettati alla vigilanza secondo l’articolo 3 LFINMA[^48] e alle persone che esercitano un’attività per loro conto.
 
 # Titolo ottavo: Disposizioni finali
 
@@ -1104,9 +1106,9 @@ Dopo due anni dall’entrata in vigore della presente legge, le disposizioni del
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-<sup>3</sup> La presente legge entra in vigore soltanto unitamente alla LIsFi[^47].
+<sup>3</sup> La presente legge entra in vigore soltanto unitamente alla LIsFi[^49].
 
-Data dell’entrata in vigore: 1° gennaio 2020[^48]
+Data dell’entrata in vigore: 1° gennaio 2020[^50]
 
 Allegato
 
@@ -1116,7 +1118,7 @@ Allegato
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^49]
+...[^51]
 
 [^1]: RS 101
 [^2]: FF 2015 7293
@@ -1130,40 +1132,42 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^10]: RS 952.0
 [^11]: RS 954.1
 [^12]: RS 951.31
-[^13]: RS 961.01
-[^14]: RS 956.1
+[^13]: Nuovo testo giusta l’all. n. 4 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^14]: Nuovo testo giusta l’all. n. 4 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
 [^15]: RS 956.1
-[^16]: Nuovo testo giusta il n. I 4 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^17]: RS 961.01
-[^18]: RS 311.0
-[^19]: RS 956.1
-[^20]: RS 172.010
-[^21]: RS 172.021
-[^22]: RS 958.1
-[^23]: Nuovo testo giusta il n. I 4 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
-[^24]: Introdotto dal n. I 4 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
-[^25]: RS 952.0
-[^26]: RS 954.1
-[^27]: RS 951.31
-[^28]: RS 954.1
-[^29]: RS 951.31
+[^16]: RS 956.1
+[^17]: Nuovo testo giusta il n. I 4 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^18]: RS 961.01
+[^19]: RS 311.0
+[^20]: RS 956.1
+[^21]: RS 172.010
+[^22]: RS 172.021
+[^23]: RS 958.1
+[^24]: Nuovo testo giusta il n. I 4 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^25]: Introdotto dal n. I 4 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^26]: RS 952.0
+[^27]: RS 954.1
+[^28]: RS 951.31
+[^29]: RS 954.1
 [^30]: RS 951.31
-[^31]: RS 952.0
-[^32]: RS 954.1
-[^33]: RS 951.31
-[^34]: RS 172.021
-[^35]: RS 952.0
-[^36]: RS 954.1
-[^37]: RS 172.010
-[^38]: RS 952.0
-[^39]: RS 961.01
-[^40]: RS 954.1
-[^41]: RS 951.31
-[^42]: RS 952.0
-[^43]: RS 954.1
-[^44]: RS 272
-[^45]: Nuovo testo giusta il n. I 4 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^46]: RS 956.1
-[^47]: RS 954.1
-[^48]: O del 6 nov. 2019 concernente l’entrata in vigore integrale della legge sugli istituti finanziari (RU 2019 4631).
-[^49]: Le mod. possono essere consultate alla RU 2019 4417.
+[^31]: Nuovo testo giusta l’all. n. 4 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^32]: RS 951.31
+[^33]: RS 952.0
+[^34]: RS 954.1
+[^35]: RS 951.31
+[^36]: RS 172.021
+[^37]: RS 952.0
+[^38]: RS 954.1
+[^39]: RS 172.010
+[^40]: RS 952.0
+[^41]: RS 961.01
+[^42]: RS 954.1
+[^43]: RS 951.31
+[^44]: RS 952.0
+[^45]: RS 954.1
+[^46]: RS 272
+[^47]: Nuovo testo giusta il n. I 4 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^48]: RS 956.1
+[^49]: RS 954.1
+[^50]: O del 6 nov. 2019 concernente l’entrata in vigore integrale della legge sugli istituti finanziari (RU 2019 4631).
+[^51]: Le mod. possono essere consultate alla RU 2019 4417.
