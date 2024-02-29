@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "843.11"
 title: "Décret concernant l'encouragement à la transformation et à la modernisation de logements anciens (deuxième action)"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/225884/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238649/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11892"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ et à la modernisation de logements anciens
 (deuxième action)
 
 Etat au
-1er août 2013
+1er mars 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat
@@ -37,14 +37,14 @@ Cette deuxième action a également pour but de maintenir les loyers à un
 montant raisonnable.
 Crédit
 
-Art. 2 1Pour cette deuxième action, qui fait suite à celle du décret du 23
-février 19761), l'Etat met à disposition un crédit de 180.000 francs par an,
-inscrit au budget.
+Art. 2 1Pour cette deuxième action, qui fait suite à celle du décret du 23 février
+19761), l'Etat met à disposition un crédit de 180.000 francs par an, inscrit au
+budget.
 2
 
-L'action débutera en 1977 et sera poursuivie jusqu'à épuisement du crédit
-mais seules les demandes d'aide présentées dans les cinq ans qui suivent
-l'entrée en vigueur du présent décret seront prises en considération.
+L'action débutera en 1977 et sera poursuivie jusqu'à épuisement du crédit mais
+seules les demandes d'aide présentées dans les cinq ans qui suivent l'entrée en
+vigueur du présent décret seront prises en considération.
 Participations
 
 Art. 3 1La participation de l'Etat correspond au tiers de l'intérêt du capital
@@ -65,13 +65,13 @@ Transformations
 
 Art. 4 1Les transformations doivent répondre aux critères d'hygiène et de
 confort d'aujourd'hui. En revanche, l'entretien des immeubles est exclu de
-l'action. Les travaux devront commencer dans le délai fixé par la commission
-et seront achevés dans un temps convenable.
+l'action. Les travaux devront commencer dans le délai fixé par la commission et
+seront achevés dans un temps convenable.
 2
 
 Une somme de 40.000 francs au maximum par logement est prise en
-considération dans le calcul de l'aide. Le Conseil d'Etat peut modifier ce
-montant si les circonstances l'exigent.
+considération dans le calcul de l'aide. Le Conseil d'Etat peut modifier ce montant
+si les circonstances l'exigent.
 3
 
 Lorsque les travaux de rénovation sont effectués dans des bâtiments qui font
@@ -82,9 +82,9 @@ RLN VI 755
 1
 
 843.11
-alinéa 3, de la loi sur les constructions du 12 février 19572), le coût maximum
-par logement pourra s'élever à 60.000 francs si l'augmentation du coût est due
-à cette protection.
+alinéa 3, de la loi sur les constructions du 12 février 19572), le coût maximum par
+logement pourra s'élever à 60.000 francs si l'augmentation du coût est due à
+cette protection.
 Maisons locatives
 
 Art. 5 En principe, seules les maisons locatives dont l'année de construction
@@ -95,18 +95,17 @@ sont louées à des tiers.
 Amortissements
 
 Art. 6 L'amortissement des capitaux investis s'étalera sur vingt-cinq ans au
-maximum. Il ne peut être reporté sur les loyers que pour la moitié, le solde
-étant à charge des propriétaires.
+maximum. Il ne peut être reporté sur les loyers que pour la moitié, le solde étant
+à charge des propriétaires.
 
 Loyers
 
 Art. 7 Les intérêts supportés par les pouvoirs publics ne peuvent influencer le
 montant des loyers des immeubles transformés. Les loyers seront fixés en
 tenant compte de la valeur objective du logement et de l'état d'entretien de la
-maison, lequel pourra être contrôlé. Les travaux de modernisation faits en
-plus-value de ceux subventionnés peuvent entrer dans le calcul des nouveaux
-loyers. Ceux-ci restent soumis à la surveillance de l'Etat pendant vingt-cinq
-ans. Ils ne peuvent être augmentés sans autorisation.
+maison, lequel pourra être contrôlé. Les travaux de modernisation faits en plusvalue de ceux subventionnés peuvent entrer dans le calcul des nouveaux loyers.
+Ceux-ci restent soumis à la surveillance de l'Etat pendant vingt-cinq ans. Ils ne
+peuvent être augmentés sans autorisation.
 
 Compétences
 
@@ -114,10 +113,11 @@ Art. 83) 1Le Conseil d'Etat édicte les règlements nécessaires à l'applicatio
 présent décret.
 2
 
-Le Département des finances et de la santé (ci-après: le département) exerce
-les attributions conférées par les règlements. Il statue sur les demandes d'aide.
-Il peut fonder une décision de refus en raison notamment de l'état antérieur
-d'entretien du bâtiment ou de la situation financière des propriétaires.
+Le Département de la santé, des régions et des sports (ci-après: le
+département) exerce les attributions conférées par les règlements. Il statue sur
+les demandes d'aide. Il peut fonder une décision de refus en raison notamment
+de l'état antérieur d'entretien du bâtiment ou de la situation financière des
+propriétaires.
 Commission
 consultative
 
@@ -138,8 +138,6 @@ Exécution
 Art. 11 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, après les
 formalités du référendum, à la promulgation et à l'exécution du présent décret.
 
-Décret promulgué par le Conseil d'Etat le 6 décembre 1977.
-
 2)
 3)
 
@@ -150,10 +148,17 @@ Décret promulgué par le Conseil d'Etat le 6 décembre 1977.
 2
 
 RLN II 638; actuellement L du 25 mars 1996 (RSN 720.0)
-La désignation du département a été adaptée en application de l'article 2 de la L portant
-modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
-25 juin 2013 (FO 2013 N° 27), avec effet au 1er août 2013.
-Teneur selon L du 27 juin 1979, avec effet au 1er juillet 1980 (RLN VII 356), L du 25 janvier
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
+Teneur selon L du 27 juin 1979, avec effet au 1 er juillet 1980 (RLN VII 356), L du 25 janvier
 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 2 novembre 2010 (FO 2010 N° 45)
 avec effet au 1er janvier 2011
 RSN 152.130
+
+152.510
+Décret promulgué par le Conseil d'Etat le 6 décembre 1977.
+
+3
