@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "812.11"
 title: "Gewässerreglement"
 lang: "de"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.11/versions/7703/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.11/versions/7992/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5865"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gewässerreglement
 
 (GewR)
 
-vom 21.06.2011 (Fassung in Kraft getreten am 01.01.2023)
+vom 21.06.2011 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -66,7 +66,7 @@ beschliesst:
 
 <sup>4</sup> Es unterteilt das kantonale Gebiet in Gewässerschutzbereiche und hält diese Unterteilung auf dem neuesten Stand (Art. 15 GewG).
 
-<sup>4<sup>bis</sup></sup> Es legt den Gewässerraum fest (minimaler Raumbedarf der Fliessgewässer nach Artikel 25 GewG).
+<sup>4<sup>bis</sup></sup> Es legt den Gewässerraum fest (Art. 25 GewG).
 
 <sup>5</sup> Es ist in Zusammenarbeit mit anderen Stellen für die Gewässerschutzpolizei (Art. 49 GSchG) zuständig.
 
@@ -189,6 +189,10 @@ beschliesst:
 <sup>1</sup> Das Erschliessungsprogramm (Art. 42 RPBG) integriert die Vorgaben des GEP (Art. 12 Abs. 2 GewG).
 
 <sup>2</sup> Bei Änderungen des Ortsplans, die Auswirkungen auf den Gewässerschutz haben, wird der GEP gleichzeitig angepasst.
+
+###### Art. 16a Umsetzung des generellen Entwässerungsplans (GEP) (Art. 12 Abs. 1 GewG) – Inhalt des GEP und Übermittlung
+
+<sup>1</sup> Das Amt erlässt Richtlinien zu den Daten und Dokumenten, die der GEP enthalten muss, sowie zu deren Darstellung, Form und Art der Übermittlung.
 
 ###### Art. 17 Umsetzung des generellen Entwässerungsplans (GEP) – Groberschliessung
 
@@ -484,7 +488,7 @@ beschliesst:
 
 ###### Art. 56 Gewässerraum (Art. 36a GSchG)
 
-<sup>1</sup> Der Gewässerraum (entspricht dem minimalen Raumbedarf von Fliessgewässern nach Art. 25 GewG) wird je nach der bestehenden Nutzung der betroffenen Grundstücke unterschiedlich geschützt:
+<sup>1</sup> Der Gewässerraum wird je nach der bestehenden Nutzung der betroffenen Grundstücke unterschiedlich geschützt:
 
 - a) Wurden die an den Gewässerraum angrenzenden Grundstücke neu als Bauzone ausgeschieden, so wird der Gewässerraum der Schutzzone zugeteilt.
 - b) Andernfalls wird der Gewässerraum über einen minimalen Bauabstand geschützt, der in die bestehende Zone hineinreicht (besondere Schutzmassnahmen nach Art. 25 Abs. 4 GewG).
@@ -761,6 +765,10 @@ beschliesst:
 | 20.12.2022 | Abschnitt 4.3 | aufgehoben | 01.01.2023 | 2022_147 |
 | 20.12.2022 | Art. 66 | aufgehoben | 01.01.2023 | 2022_147 |
 | 20.12.2022 | Art. 67 | aufgehoben | 01.01.2023 | 2022_147 |
+| 20.02.2024 | Art. 4 Abs. 4<sup>bis</sup> | geändert | 01.03.2024 | 2024_016 |
+| 20.02.2024 | Art. 16a | eingefügt | 01.03.2024 | 2024_016 |
+| 20.02.2024 | Art. 56 Abs. 1 | geändert | 01.03.2024 | 2024_016 |
+| 08.03.2024 | Art. 16a | Titel geändert | 01.03.2024 | 2024_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -771,11 +779,14 @@ beschliesst:
 | Art. 2 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 3 Abs. 2 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 4 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
+| Art. 4 Abs. 4<sup>bis</sup> | geändert | 20.02.2024 | 01.03.2024 | 2024_016 |
 | Art. 5 | aufgehoben | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 10 Abs. 1, b) | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 11a | eingefügt | 15.12.2014 | 01.01.2015 | 2014_110 |
 | Art. 14 Abs. 2 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 14 Abs. 4 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 16a | eingefügt | 20.02.2024 | 01.03.2024 | 2024_016 |
+| Art. 16a | Titel geändert | 08.03.2024 | 01.03.2024 | 2024_023 |
 | Art. 25 Abs. 1 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 26 Abs. 1 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 26 Abs. 2 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
@@ -815,6 +826,7 @@ beschliesst:
 | Art. 50 Abs. 3 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 52 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 55 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
+| Art. 56 Abs. 1 | geändert | 20.02.2024 | 01.03.2024 | 2024_016 |
 | Art. 57 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 58 Abs. 2 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 60 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
