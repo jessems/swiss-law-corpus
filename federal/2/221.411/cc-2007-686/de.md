@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/686"
 title: "Handelsregisterverordnung vom 17. Oktober 2007 (HRegV)"
 short: "HRegV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/686/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2007-686-20230901-de-xml-7.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/686/20240301/de/xml/fedlex-data-admin-ch-eli-cc-2007-686-20240301-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Handelsregisterverordnung
 
 (HRegV)
 
-vom 17. Oktober 2007 (Stand am 1. September 2023)
+vom 17. Oktober 2007 (Stand am 1. März 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -1542,12 +1542,12 @@ Bei Kommanditgesellschaften für kollektive Kapitalanlagen müssen ins Handelsre
 - e. das Datum des Gesellschaftsvertrags;
 - f. die Dauer der Gesellschaft;
 - g. der Zweck;
-- h. der Betrag der gesamten Kommanditsumme;
+- h.[^194] der Betrag der gesamten Kommanditsumme oder die Bandbreite der Kommanditsumme;
 - i. falls die Kommanditsumme ganz oder teilweise in Form einer Sacheinlage geleistet wird, deren Gegenstand und Wert;
 - j. die Firma, der Sitz und die Unternehmens-Identifikationsnummer der unbeschränkt haftenden Gesellschafterinnen und die für diese handelnden natürlichen Personen;
 - k. die zur Vertretung berechtigten Personen;
-- l.[^194] die Tatsache, dass die Prüfung nach KAG[^195] durchgeführt wird;
-- m.[^196] die zugelassene Prüfgesellschaft;
+- l.[^195] die Tatsache, dass die Prüfung nach KAG[^196] durchgeführt wird;
+- m.[^197] die zugelassene Prüfgesellschaft;
 
 ###### Art. 100 Auflösung und Löschung
 
@@ -1573,8 +1573,8 @@ Bei Investmentgesellschaften mit festem Kapital müssen ins Handelsregister eing
 - j. bei einer Beschränkung der Übertragbarkeit der Aktien: ein Verweis auf die nähere Umschreibung in den Statuten;
 - k. die Mitglieder des Verwaltungsrates;
 - l. die zur Vertretung berechtigten Personen;
-- m.[^197] die Tatsache, dass die Prüfung nach KAG durchgeführt wird;
-- n.[^198] die zugelassene Prüfgesellschaft;
+- m.[^198] die Tatsache, dass die Prüfung nach KAG durchgeführt wird;
+- n.[^199] die zugelassene Prüfgesellschaft;
 - o. das gesetzliche und die weiteren Publikationsorgane;
 - p. die in den Statuten vorgesehene Form der Mitteilungen des Verwaltungsrates an die Aktionärinnen und Aktionäre.
 
@@ -1586,15 +1586,15 @@ Bei Investmentgesellschaften mit festem Kapital müssen ins Handelsregister eing
 
 <sup>1</sup>
 
-Mit der Anmeldung zur Eintragung der Gründung einer Investmentgesellschaft mit variablem Kapital müssen dem Handelsregisteramt folgende Belege eingereicht werden:[^199]
+Mit der Anmeldung zur Eintragung der Gründung einer Investmentgesellschaft mit variablem Kapital müssen dem Handelsregisteramt folgende Belege eingereicht werden:[^200]
 
 - a. die öffentliche Urkunde über den Errichtungsakt;
 - b. die Statuten;
 - c. ein Nachweis, dass die Mitglieder des Verwaltungsrates ihre Wahl angenommen haben;
-- d.[^200] ein Nachweis, dass die gesetzlich vorgeschriebene Prüfgesellschaft ihre Wahl angenommen hat;
+- d.[^201] ein Nachweis, dass die gesetzlich vorgeschriebene Prüfgesellschaft ihre Wahl angenommen hat;
 - e. das Protokoll des Verwaltungsrates über seine Konstituierung, über die Regelung des Vorsitzes und über die Erteilung der Zeichnungsbefugnisse;
 - f. im Fall von Artikel 117 Absatz 3: die Erklärung der Domizilhalterin oder des Domizilhalters, dass sie oder er der Investmentgesellschaft ein Rechtsdomizil am Ort von deren Sitz gewährt;
-- g.[^201] ….
+- g.[^202] ….
 
 <sup>2</sup> Für Angaben, die bereits im Errichtungsakt festgehalten sind, ist kein zusätzlicher Beleg erforderlich.
 
@@ -1606,7 +1606,7 @@ Die öffentliche Urkunde über den Errichtungsakt muss folgende Angaben enthalte
 - b. die Erklärung der Gründerinnen und Gründer, eine Investmentgesellschaft mit variablem Kapital zu gründen;
 - c. die Bestätigung der Gründerinnen und Gründer, dass die Statuten festgelegt sind;
 - d. die Tatsache, dass die Mitglieder des Verwaltungsrates gewählt wurden, und die entsprechenden Personenangaben;
-- e.[^202] die Tatsache, dass die Prüfgesellschaft gewählt wurde, und die entsprechenden Personenangaben;
+- e.[^203] die Tatsache, dass die Prüfgesellschaft gewählt wurde, und die entsprechenden Personenangaben;
 - f. die Nennung aller Belege und die Bestätigung der Urkundsperson, dass die Belege ihr und den Gründerinnen und Gründern vorgelegen haben;
 - g. die Unterschriften der Gründerinnen und Gründer.
 
@@ -1626,11 +1626,11 @@ Bei Investmentgesellschaften mit variablem Kapital müssen ins Handelsregister e
 - j. im Fall verschiedener Kategorien von Anlegeraktien: die damit verbundenen Rechte mit einem Verweis auf die nähere Umschreibung in den Statuten;
 - k. die Mitglieder des Verwaltungsrates;
 - l. die zur Vertretung berechtigten Personen;
-- m.[^203] die Tatsache, dass die Prüfung nach KAG durchgeführt wird;
-- n.[^204] die zugelassene Prüfgesellschaft;
+- m.[^204] die Tatsache, dass die Prüfung nach KAG durchgeführt wird;
+- n.[^205] die zugelassene Prüfgesellschaft;
 - o. das gesetzliche sowie die weiteren Publikationsorgane;
-- p.[^205] die in den Statuten vorgesehene Form der Mitteilungen der Gesellschaft an ihre Aktionärinnen und Aktionäre;
-- q.[^206] ….
+- p.[^206] die in den Statuten vorgesehene Form der Mitteilungen der Gesellschaft an ihre Aktionärinnen und Aktionäre;
+- q.[^207] ….
 
 ###### Art. 105 Auflösung und Löschung
 
@@ -1652,7 +1652,7 @@ Mit der Anmeldung zur Eintragung eines Instituts des öffentlichen Rechts müsse
 
 <sup>2</sup> Für Angaben, die bereits in andern Unterlagen festgehalten sind, ist kein zusätzlicher Beleg erforderlich.
 
-<sup>3</sup> Wurde dem Institut des öffentlichen Rechts bereits eine Unternehmens-Identifikationsnummer zugewiesen, so ist sie in der Anmeldung anzugeben.[^207]
+<sup>3</sup> Wurde dem Institut des öffentlichen Rechts bereits eine Unternehmens-Identifikationsnummer zugewiesen, so ist sie in der Anmeldung anzugeben.[^208]
 
 ###### Art. 107 Inhalt des Eintrags
 
@@ -1759,21 +1759,21 @@ Bei Zweigniederlassungen von Rechtseinheiten mit Sitz im Ausland müssen ins Han
 
 # 4. Titel: Rechtsformübergreifende Bestimmungen für die Eintragung
 
-## 1. Kapitel: Unternehmens-Identifikationsnummer, Rechtsform-, Sitz-, Zweck- und Personenangaben sowie Hinweis auf die vorangehende Eintragung[^208]
+## 1. Kapitel: Unternehmens-Identifikationsnummer, Rechtsform-, Sitz-, Zweck- und Personenangaben sowie Hinweis auf die vorangehende Eintragung[^209]
 
 ###### Art. 116 Unternehmens-Identifikationsnummer
 
-<sup>1</sup> Hat eine Rechtseinheit keine Unternehmens-Identifikationsnummer, so wird ihr diese spätestens anlässlich der Eintragung in das Tagesregister zugeteilt.[^209]
+<sup>1</sup> Hat eine Rechtseinheit keine Unternehmens-Identifikationsnummer, so wird ihr diese spätestens anlässlich der Eintragung in das Tagesregister zugeteilt.[^210]
 
 <sup>2</sup> Die Unternehmens-Identifikationsnummer identifiziert eine Rechtseinheit dauerhaft. Sie ist unveränderlich.
 
 <sup>3</sup>
 
-Die Unternehmens-Identifikationsnummer einer gelöschten Rechtseinheit darf nicht neu vergeben werden. Diese Unternehmens-Identifikationsnummer wird wieder zugeteilt, wenn:[^210]
+Die Unternehmens-Identifikationsnummer einer gelöschten Rechtseinheit darf nicht neu vergeben werden. Diese Unternehmens-Identifikationsnummer wird wieder zugeteilt, wenn:[^211]
 
-- a.[^211] eine gelöschte Rechtseinheit auf Anordnung eines Gerichts wieder ins Handelsregister eingetragen wird;
+- a.[^212] eine gelöschte Rechtseinheit auf Anordnung eines Gerichts wieder ins Handelsregister eingetragen wird;
 - b. ein gelöschtes Einzelunternehmen auf Antrag der Inhaberin oder des Inhabers erneut zur Eintragung ins Handelsregister angemeldet wird;
-- c.[^212] ein gelöschtes Einzelunternehmen im Rahmen eines Verfahrens von Amtes wegen zur Eintragung ins Handelsregister verpflichtet wird.[^213]
+- c.[^213] ein gelöschtes Einzelunternehmen im Rahmen eines Verfahrens von Amtes wegen zur Eintragung ins Handelsregister verpflichtet wird.[^214]
 
 <sup>4</sup> Bei einer Absorptionsfusion behält die übernehmende Rechtseinheit ihre bisherige Unternehmens-Identifikationsnummer. Bei der Kombinationsfusion erhält die entstehende Rechtseinheit eine neue Unternehmens-Identifikationsnummer.
 
@@ -1781,15 +1781,15 @@ Die Unternehmens-Identifikationsnummer einer gelöschten Rechtseinheit darf nich
 
 <sup>6</sup> Bei der Fortführung des Geschäfts einer Kollektiv- oder Kommanditgesellschaft als Einzelunternehmen gemäss Artikel 579 OR bleibt die Unternehmens-Identifikationsnummer unverändert.
 
-###### Art. 116a[^214] Angabe der Rechtsform in der Firma
+###### Art. 116a[^215] Angabe der Rechtsform in der Firma
 
 <sup>1</sup> Die Rechtsform in der Firma einer Handelsgesellschaft oder Genossenschaft (Art. 950 OR) ist mit der zutreffenden Bezeichnung oder deren Abkürzung in einer Landessprache des Bundes anzugeben.
 
 <sup>2</sup> Die Bezeichnungen und Abkürzungen sind im Anhang 2 aufgeführt.
 
-<sup>3</sup> Für die Rechtsformen nach dem Kollektivanlagengesetz vom 23. Juni 2006[^215] gelten die darin festgelegten Bezeichnungen und Abkürzungen.
+<sup>3</sup> Für die Rechtsformen nach dem Kollektivanlagengesetz vom 23. Juni 2006[^216] gelten die darin festgelegten Bezeichnungen und Abkürzungen.
 
-###### Art. 117[^216] Sitz, Rechtsdomizil sowie weitere Adressen
+###### Art. 117[^217] Sitz, Rechtsdomizil sowie weitere Adressen
 
 <sup>1</sup> Als Sitz wird der Name der politischen Gemeinde eingetragen.
 
@@ -1805,9 +1805,9 @@ Die Unternehmens-Identifikationsnummer einer gelöschten Rechtseinheit darf nich
 
 <sup>1</sup> Die Rechtseinheiten müssen ihren Zweck so umschreiben, dass ihr Tätigkeitsfeld für Dritte klar ersichtlich ist.
 
-<sup>2</sup> Für die Eintragung übernimmt das Handelsregisteramt die Umschreibung des Zwecks der Rechtseinheit unverändert aus den Statuten oder der Stiftungsurkunde.[^217]
+<sup>2</sup> Für die Eintragung übernimmt das Handelsregisteramt die Umschreibung des Zwecks der Rechtseinheit unverändert aus den Statuten oder der Stiftungsurkunde.[^218]
 
-###### Art. 119[^218] Personenangaben
+###### Art. 119[^219] Personenangaben
 
 <sup>1</sup>
 
@@ -1847,17 +1847,17 @@ Werden Rechtseinheiten als Inhaberinnen einer Funktion bei einer anderen Rechtse
 
 ###### Art. 120 Leitungs- oder Verwaltungsorgane
 
-Einzelunternehmen, Handelsgesellschaften, juristische Personen sowie Institute des öffentlichen Rechts dürfen als solche nicht als Mitglied der Leitungs- oder Verwaltungsorgane oder als Zeichnungsberechtigte in das Handelsregister eingetragen werden. Vorbehalten bleibt Artikel 98 KAG[^219] sowie die Eintragung von Liquidatorinnen, Liquidatoren, Revisorinnen, Revisoren, Konkursverwalterinnen, Konkursverwaltern oder Sachwalterinnen und Sachwaltern.
+Einzelunternehmen, Handelsgesellschaften, juristische Personen sowie Institute des öffentlichen Rechts dürfen als solche nicht als Mitglied der Leitungs- oder Verwaltungsorgane oder als Zeichnungsberechtigte in das Handelsregister eingetragen werden. Vorbehalten bleibt Artikel 98 KAG[^220] sowie die Eintragung von Liquidatorinnen, Liquidatoren, Revisorinnen, Revisoren, Konkursverwalterinnen, Konkursverwaltern oder Sachwalterinnen und Sachwaltern.
 
 ###### Art. 121 Revisionsstelle
 
 Wo eine Revisionsstelle eingetragen werden muss, wird nicht eingetragen, ob es sich dabei um ein staatlich beaufsichtigtes Revisionsunternehmen, eine zugelassene Revisionsexpertin, einen zugelassenen Revisionsexperten, eine zugelassene Revisorin oder einen zugelassenen Revisor handelt.
 
-###### Art. 122[^220] Hinweis auf die vorangehende Eintragung
+###### Art. 122[^221] Hinweis auf die vorangehende Eintragung
 
 Jeder Eintrag im Tagesregister muss einen Hinweis auf die Veröffentlichung des vorangehenden Eintrags der betreffenden Rechtseinheit im Schweizerischen Handelsamtsblatt enthalten; anzugeben sind:
 
-- a.[^221] das Datum und die Nummer der Ausgabe;
+- a.[^222] das Datum und die Nummer der Ausgabe;
 - b. die Meldungsnummer der elektronischen Veröffentlichung.
 
 ## 2. Kapitel: Sitzverlegung
@@ -1872,13 +1872,13 @@ Jeder Eintrag im Tagesregister muss einen Hinweis auf die Veröffentlichung des 
 
 Mit der Anmeldung zur Eintragung der Sitzverlegung müssen dem Handelsregisteramt folgende Belege eingereicht werden:
 
-- a.[^222] …
+- a.[^223] …
 - b. falls bei juristischen Personen die Statuten geändert werden müssen: der Beschluss über die Änderung sowie ein beglaubigtes Exemplar der neuen Statuten;
 - c. die beglaubigten Unterschriften der anmeldenden Personen.
 
-<sup>3</sup> Das Handelsregisteramt am neuen Sitz ist für den Entscheid über die Eintragung der Sitzverlegung zuständig. Es informiert das Handelsregisteramt des bisherigen Sitzes über die Eintragung, die es vornehmen wird, und weist es an, den bisherigen Eintrag zu löschen.[^223]
+<sup>3</sup> Das Handelsregisteramt am neuen Sitz ist für den Entscheid über die Eintragung der Sitzverlegung zuständig. Es informiert das Handelsregisteramt des bisherigen Sitzes über die Eintragung, die es vornehmen wird, und weist es an, den bisherigen Eintrag zu löschen.[^224]
 
-<sup>4</sup> Das Handelsregisteramt am bisherigen Sitz übermittelt dem Handelsregisteramt am neuen Sitz im Hinblick auf die Eintragung der Sitzverlegung sämtliche im Hauptregister vorhandenen elektronischen Daten. Diese Daten werden ohne weitere Prüfung ins Hauptregister aufgenommen, aber weder ins Tagesregister eingetragen noch im Schweizerischen Handelsamtsblatt publiziert.[^224]
+<sup>4</sup> Das Handelsregisteramt am bisherigen Sitz übermittelt dem Handelsregisteramt am neuen Sitz im Hinblick auf die Eintragung der Sitzverlegung sämtliche im Hauptregister vorhandenen elektronischen Daten. Diese Daten werden ohne weitere Prüfung ins Hauptregister aufgenommen, aber weder ins Tagesregister eingetragen noch im Schweizerischen Handelsamtsblatt publiziert.[^225]
 
 <sup>5</sup>
 
@@ -1909,20 +1909,20 @@ Am bisherigen Sitz müssen folgende Angaben ins Handelsregister eingetragen werd
 
 <sup>1</sup> Das Handelsregisteramt des bisherigen Sitzes übermittelt dem Handelsregisteramt am neuen Sitz sämtliche Belege zu den Eintragungen, die am bisherigen Sitz vorgenommen wurden.
 
-<sup>2</sup> Erfolgt die Übermittlung elektronisch, so muss die Vertraulichkeit gewährleistet werden.[^225]
+<sup>2</sup> Erfolgt die Übermittlung elektronisch, so muss die Vertraulichkeit gewährleistet werden.[^226]
 
 ### 2. Abschnitt: Verlegung des Sitzes einer ausländischen Rechtseinheit in die Schweiz
 
 ###### Art. 126
 
-<sup>1</sup> Unterstellt sich eine ausländische Rechtseinheit gemäss den Vorschriften des Bundesgesetzes vom 18. Dezember 1987[^226] über das Internationale Privatrecht (IPRG) durch eine Sitzverlegung schweizerischem Recht, so gelten für die Eintragung in das Handelsregister die Bestimmungen über die Eintragung einer neu gegründeten Rechtseinheit.
+<sup>1</sup> Unterstellt sich eine ausländische Rechtseinheit gemäss den Vorschriften des Bundesgesetzes vom 18. Dezember 1987[^227] über das Internationale Privatrecht (IPRG) durch eine Sitzverlegung schweizerischem Recht, so gelten für die Eintragung in das Handelsregister die Bestimmungen über die Eintragung einer neu gegründeten Rechtseinheit.
 
 <sup>2</sup>
 
 Zusätzlich zu den für die Eintragung der Rechtseinheit erforderlichen Belegen müssen die Anmeldenden dem Handelsregisteramt die folgenden besonderen Belege einreichen:
 
 - a. einen Nachweis des rechtlichen Bestehens der Rechtseinheit im Ausland;
-- b.[^227] einen Nachweis über die Zulässigkeit der grenzüberschreitenden Sitzverlegung im ausländischen Recht oder eine Bewilligung des Eidgenössischen Justiz- und Polizeidepartementes gemäss Absatz 4;
+- b.[^228] einen Nachweis über die Zulässigkeit der grenzüberschreitenden Sitzverlegung im ausländischen Recht oder eine Bewilligung des Eidgenössischen Justiz- und Polizeidepartementes gemäss Absatz 4;
 - c. einen Nachweis, dass die Anpassung an eine schweizerische Rechtsform möglich ist;
 - d. einen Nachweis, dass die Rechtseinheit den Mittelpunkt ihrer Geschäftstätigkeit in die Schweiz verlegt hat;
 - e. im Falle einer Kapitalgesellschaft: den Bericht einer zugelassenen Revisionsexpertin oder eines zugelassenen Revisionsexperten, der belegt, dass das Kapital der Gesellschaft nach schweizerischem Recht gedeckt ist.
@@ -1943,12 +1943,12 @@ Zusätzlich zu den erforderlichen Angaben bei der Eintragung einer neu gegründe
 
 <sup>1</sup>
 
-Verlegt eine schweizerische Rechtseinheit gemäss den Vorschriften des IPRG[^228] ihren Sitz ins Ausland, so müssen die Anmeldenden dem Handelsregisteramt zusätzlich zu den für die Löschung der Rechtseinheit erforderlichen Belegen die folgenden Belege einreichen:[^229]
+Verlegt eine schweizerische Rechtseinheit gemäss den Vorschriften des IPRG[^229] ihren Sitz ins Ausland, so müssen die Anmeldenden dem Handelsregisteramt zusätzlich zu den für die Löschung der Rechtseinheit erforderlichen Belegen die folgenden Belege einreichen:[^230]
 
 - a. einen Nachweis, dass die Rechtseinheit im Ausland weiter besteht;
 - b. den Bericht einer zugelassenen Revisionsexpertin oder eines zugelassenen Revisionsexperten, welcher bestätigt, dass die Forderungen der Gläubigerinnen und Gläubiger im Sinne von Artikel 46 FusG sichergestellt oder erfüllt worden sind oder dass die Gläubigerinnen und Gläubiger mit der Löschung einverstanden sind;
-- c.[^230] den Beschluss des zuständigen Organs, mit dem sich die Rechtseinheit nach den Vorschriften des IPRG ausländischem Recht unterstellt;
-- d.[^231] gegebenenfalls die Bewilligung nach dem Bundesgesetz vom 16. Dezember 1983[^232] über den Erwerb von Grundstücken durch Personen im Ausland.
+- c.[^231] den Beschluss des zuständigen Organs, mit dem sich die Rechtseinheit nach den Vorschriften des IPRG ausländischem Recht unterstellt;
+- d.[^232] gegebenenfalls die Bewilligung nach dem Bundesgesetz vom 16. Dezember 1983[^233] über den Erwerb von Grundstücken durch Personen im Ausland.
 
 <sup>2</sup> Wird die Verlegung des Sitzes einer schweizerischen Rechtseinheit ins Ausland im Handelsregister angemeldet, so macht das Handelsregisteramt den Steuerbehörden des Bundes und des Kantons Mitteilung. Die Löschung darf erst vorgenommen werden, wenn diese Behörden zugestimmt haben.
 
@@ -1968,7 +1968,7 @@ Ins Handelsregister müssen eingetragen werden:
 
 ###### Art. 128 Zeitpunkt der Anmeldung
 
-Rechtseinheiten dürfen Fusionen, Spaltungen, Umwandlungen und Vermögensübertragungen erst zur Eintragung ins Handelsregister anmelden, wenn die von Gesetzes wegen erforderlichen Zustimmungen anderer Behörden vorliegen. Dies gilt insbesondere für den Fall, dass die Umstrukturierung die Anforderungen eines zu meldenden Zusammenschlusses gemäss Artikel 9 des Kartellgesetzes vom 6. Oktober 1995[^233] erfüllt oder einer Bewilligung durch die Aufsichtsbehörde gemäss den Artikeln 3 und 5 des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004[^234] bedarf.
+Rechtseinheiten dürfen Fusionen, Spaltungen, Umwandlungen und Vermögensübertragungen erst zur Eintragung ins Handelsregister anmelden, wenn die von Gesetzes wegen erforderlichen Zustimmungen anderer Behörden vorliegen. Dies gilt insbesondere für den Fall, dass die Umstrukturierung die Anforderungen eines zu meldenden Zusammenschlusses gemäss Artikel 9 des Kartellgesetzes vom 6. Oktober 1995[^234] erfüllt oder einer Bewilligung durch die Aufsichtsbehörde gemäss den Artikeln 3 und 5 des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004[^235] bedarf.
 
 ###### Art. 129 Zeitpunkt der Eintragung
 
@@ -1976,7 +1976,7 @@ Rechtseinheiten dürfen Fusionen, Spaltungen, Umwandlungen und Vermögensübertr
 
 <sup>2</sup> Befinden sich nicht alle Rechtseinheiten im selben Registerbezirk, so müssen die Handelsregisterämter ihre Eintragungen aufeinander abstimmen.
 
-<sup>3</sup> Diese Bestimmung gilt auch für die Eintragung einer Sacheinlage, die mittels einer Vermögensübertragung durchgeführt wird.[^235]
+<sup>3</sup> Diese Bestimmung gilt auch für die Eintragung einer Sacheinlage, die mittels einer Vermögensübertragung durchgeführt wird.[^236]
 
 ### 2. Abschnitt: Fusion von Rechtseinheiten
 
@@ -1984,7 +1984,7 @@ Rechtseinheiten dürfen Fusionen, Spaltungen, Umwandlungen und Vermögensübertr
 
 <sup>1</sup> Jede an der Fusion beteiligte Rechtseinheit muss die sie betreffenden Tatsachen selber zur Eintragung in das Handelsregister anmelden (Art. 21 Abs. 1 FusG), und zwar in einer der Amtssprachen des betroffenen Handelsregisteramts.
 
-<sup>2</sup> Befinden sich nicht alle an der Fusion beteiligten Rechtseinheiten im selben Registerbezirk, so ist das Handelsregisteramt am Ort der übernehmenden Rechtseinheit für den Entscheid über die Eintragung der Fusion zuständig. Es informiert die Handelsregisterämter am Sitz der übertragenden Rechtseinheiten über die Eintragung, die es vornehmen wird, und weist sie an, die bisherigen Einträge ohne weitere Prüfung zu löschen. Auf Verlangen übermittelt es ihnen Kopien der Anmeldung und der Belege.[^236]
+<sup>2</sup> Befinden sich nicht alle an der Fusion beteiligten Rechtseinheiten im selben Registerbezirk, so ist das Handelsregisteramt am Ort der übernehmenden Rechtseinheit für den Entscheid über die Eintragung der Fusion zuständig. Es informiert die Handelsregisterämter am Sitz der übertragenden Rechtseinheiten über die Eintragung, die es vornehmen wird, und weist sie an, die bisherigen Einträge ohne weitere Prüfung zu löschen. Auf Verlangen übermittelt es ihnen Kopien der Anmeldung und der Belege.[^237]
 
 <sup>3</sup> Sämtliche Belege und elektronische Daten zu den Eintragungen der übertragenden Rechtseinheiten sind nach deren Löschung an das Handelsregisteramt am Sitz der übernehmenden Rechtseinheit zu übermitteln und zu den Akten der übernehmenden Rechtseinheit zu nehmen.
 
@@ -1995,7 +1995,7 @@ Rechtseinheiten dürfen Fusionen, Spaltungen, Umwandlungen und Vermögensübertr
 Mit der Anmeldung zur Eintragung der Fusion müssen die beteiligten Rechtseinheiten die folgenden Belege einreichen:
 
 - a. den Fusionsvertrag (Art. 12 und 13 FusG);
-- b.[^237] die Fusionsbilanzen der übertragenden Rechtseinheiten, gegebenenfalls die Bilanzen der Zwischenabschlüsse (Art. 11 FusG);
+- b.[^238] die Fusionsbilanzen der übertragenden Rechtseinheiten, gegebenenfalls die Bilanzen der Zwischenabschlüsse (Art. 11 FusG);
 - c. die Fusionsbeschlüsse der beteiligten Rechtseinheiten, soweit erforderlich, öffentlich beurkundet (Art. 18 und 20 FusG);
 - d. die Prüfungsberichte der beteiligten Rechtseinheiten (Art. 15 FusG);
 - e. bei einer Absorptionsfusion: soweit erforderlich die Belege für eine Kapitalerhöhung (Art. 9 und 21 Abs. 2 FusG);
@@ -2014,7 +2014,7 @@ Mit der Anmeldung zur Eintragung der Fusion müssen die beteiligten Rechtseinhei
 Bei der übernehmenden Rechtseinheit müssen ins Handelsregister eingetragen werden:
 
 - a. die Firma oder der Name, der Sitz sowie die Unternehmens-Identifikationsnummer der an der Fusion beteiligten Rechtseinheiten;
-- b.[^238] das Datum des Fusionsvertrages und der Fusionsbilanzen der übertragenden Rechtseinheiten;
+- b.[^239] das Datum des Fusionsvertrages und der Fusionsbilanzen der übertragenden Rechtseinheiten;
 - c. der gesamte Wert der übertragenen Aktiven und Passiven;
 - d. gegebenenfalls die den Gesellschafterinnen und Gesellschaftern der übertragenden Gesellschaft zugesprochenen Anteils- oder Mitgliedschaftsrechte sowie eine allfällige Ausgleichszahlung (Art. 7 FusG);
 - e. gegebenenfalls die Abfindung (Art. 8 FusG);
@@ -2035,7 +2035,7 @@ Bei der übertragenden Rechtseinheit müssen ins Handelsregister eingetragen wer
 
 <sup>1</sup> Jede an der Spaltung beteiligte Gesellschaft muss die sie betreffenden Tatsachen selber zur Eintragung in das Handelsregister anmelden (Art. 51 Abs. 1 FusG), und zwar in einer der Amtssprachen des betroffenen Handelsregisteramts.
 
-<sup>2</sup> Befinden sich nicht alle an der Spaltung beteiligten Gesellschaften im selben Registerbezirk, so ist das Handelsregisteramt am Ort der übertragenden Gesellschaft für den Entscheid über die Eintragung der Spaltung zuständig. Es informiert die Handelsregisterämter am Sitz der übernehmenden Gesellschaften über die Eintragung, die es vornehmen wird, und weist sie an, die entsprechenden Eintragungen ohne weitere Prüfung vorzunehmen. Auf Verlangen übermittelt es ihnen Kopien der Anmeldung und der Belege.[^239]
+<sup>2</sup> Befinden sich nicht alle an der Spaltung beteiligten Gesellschaften im selben Registerbezirk, so ist das Handelsregisteramt am Ort der übertragenden Gesellschaft für den Entscheid über die Eintragung der Spaltung zuständig. Es informiert die Handelsregisterämter am Sitz der übernehmenden Gesellschaften über die Eintragung, die es vornehmen wird, und weist sie an, die entsprechenden Eintragungen ohne weitere Prüfung vorzunehmen. Auf Verlangen übermittelt es ihnen Kopien der Anmeldung und der Belege.[^240]
 
 ###### Art. 134 Belege
 
@@ -2089,7 +2089,7 @@ Im Falle einer Abspaltung müssen bei der übertragenden Gesellschaft ins Handel
 Mit der Anmeldung zur Eintragung der Umwandlung (Art. 66 FusG) müssen dem Handelsregisteramt folgende Belege eingereicht werden:
 
 - a. der Umwandlungsplan (Art. 59 und 60 FusG);
-- b.[^240] die Umwandlungsbilanz, gegebenenfalls die Bilanz des Zwischenabschlusses (Art. 58 FusG);
+- b.[^241] die Umwandlungsbilanz, gegebenenfalls die Bilanz des Zwischenabschlusses (Art. 58 FusG);
 - c. der öffentlich beurkundeten Umwandlungsbeschluss (Art. 64 und 65 FusG);
 - d. der Prüfungsbericht (Art. 62 FusG);
 - e. soweit nach den Umständen erforderlich: dieselben Belege wie bei der Neugründung der neuen Rechtsform (Art. 57 FusG).
@@ -2102,7 +2102,7 @@ Bei einer Umwandlung müssen ins Handelsregister eingetragen werden:
 
 - a. die Firma oder der Name sowie die Rechtsform vor und nach der Umwandlung;
 - b. bei juristischen Personen, das Datum der neuen Statuten;
-- c.[^241] das Datum des Umwandlungsplans und der Umwandlungsbilanz;
+- c.[^242] das Datum des Umwandlungsplans und der Umwandlungsbilanz;
 - d. der gesamte Wert der Aktiven und Passiven;
 - e. die den Gesellschafterinnen und Gesellschaftern zugesprochenen Anteils- oder Mitgliedschaftsrechte;
 - f. die weiteren Angaben, die für die neue Rechtsform notwendig sind.
@@ -2135,7 +2135,7 @@ Mit der Anmeldung zur Eintragung der Fusion (Art. 83 Abs. 3 FusG) muss die Aufsi
 
 - a. die Verfügung über die Genehmigung der Fusion (Art. 83 Abs. 3 FusG);
 - b. den Fusionsvertrag, soweit erforderlich, öffentlich beurkundet (Art. 79 FusG);
-- c.[^242] die Fusionsbilanzen der übertragenden Stiftungen, gegebenenfalls die Bilanzen der Zwischenabschlüsse (Art. 80 FusG);
+- c.[^243] die Fusionsbilanzen der übertragenden Stiftungen, gegebenenfalls die Bilanzen der Zwischenabschlüsse (Art. 80 FusG);
 - d. den Prüfungsbericht (Art. 81 FusG);
 - e. die Belege für die Errichtung einer Stiftung bei einer Kombinationsfusion.
 
@@ -2165,7 +2165,7 @@ Mit der Anmeldung zur Eintragung der Vermögensübertragung (Art. 87 Abs. 3 FusG
 Mit der Anmeldung zur Eintragung der Fusion (Art. 95 Abs. 4 FusG) muss die Aufsichtsbehörde der übertragenden Vorsorgeeinrichtung dem Handelsregisteramt am Sitz der übernehmenden Vorsorgeeinrichtung folgende Belege einreichen:
 
 - a. den Fusionsvertrag (Art. 90 FusG);
-- b.[^243] die Fusionsbilanzen der übertragenden Vorsorgeeinrichtungen, gegebenenfalls die Bilanzen der Zwischenabschlüsse (Art. 89 FusG);
+- b.[^244] die Fusionsbilanzen der übertragenden Vorsorgeeinrichtungen, gegebenenfalls die Bilanzen der Zwischenabschlüsse (Art. 89 FusG);
 - c. die Prüfungsberichte der beteiligten Vorsorgeeinrichtungen (Art. 92 FusG);
 - d. die Fusionsbeschlüsse der beteiligten Vorsorgeeinrichtungen (Art. 94 FusG);
 - e. die Verfügung der Aufsichtsbehörde über die Genehmigung der Fusion (Art. 95 Abs. 3 FusG);
@@ -2207,10 +2207,10 @@ Mit der Anmeldung zur Eintragung der Fusion, der Umwandlung und der Vermögensü
 
 <sup>1</sup>
 
-Mit der Anmeldung zur Eintragung einer Fusion vom Ausland in die Schweiz (Art. 163*a* IPRG[^244]) sind dem Handelsregisteramt zusätzlich zu den Belegen nach Artikel 131 einzureichen:
+Mit der Anmeldung zur Eintragung einer Fusion vom Ausland in die Schweiz (Art. 163*a* IPRG[^245]) sind dem Handelsregisteramt zusätzlich zu den Belegen nach Artikel 131 einzureichen:
 
 - a. der Nachweis über das rechtliche Bestehen der übertragenden Rechtseinheit im Ausland;
-- b.[^245] ein Nachweis über die Zulässigkeit der grenzüberschreitenden Fusion im ausländischen Recht;
+- b.[^246] ein Nachweis über die Zulässigkeit der grenzüberschreitenden Fusion im ausländischen Recht;
 - c. der Nachweis der Kompatibilität der fusionierenden Rechtseinheiten.
 
 <sup>2</sup>
@@ -2218,9 +2218,9 @@ Mit der Anmeldung zur Eintragung einer Fusion vom Ausland in die Schweiz (Art. 1
 Mit der Anmeldung zur Eintragung der Löschung der übertragenden Rechtseinheit bei einer Fusion von der Schweiz ins Ausland (Art. 163*b* IPRG) sind dem Handelsregisteramt zusätzlich zu den Belegen nach Artikel 131 einzureichen:
 
 - a. der Nachweis über das rechtliche Bestehen der übernehmenden Rechtseinheit im Ausland;
-- b.[^246] ein Nachweis über die Zulässigkeit der grenzüberschreitenden Fusion im ausländischen Recht;
+- b.[^247] ein Nachweis über die Zulässigkeit der grenzüberschreitenden Fusion im ausländischen Recht;
 - c. der Bericht, der Nachweis und die Bestätigung nach Artikel 164 IPRG;
-- d.[^247] die Zustimmung der Steuerbehörden des Bundes und des Kantons, wonach die Rechtseinheit im Handelsregister gelöscht werden darf.
+- d.[^248] die Zustimmung der Steuerbehörden des Bundes und des Kantons, wonach die Rechtseinheit im Handelsregister gelöscht werden darf.
 
 <sup>3</sup> Der Inhalt des Eintrags richtet sich nach Artikel 132. Zusätzlich muss im Eintrag darauf hingewiesen werden, dass es sich um eine grenzüberschreitende Fusion nach den Vorschriften des IPRG handelt.
 
@@ -2247,7 +2247,7 @@ Der Eintrag enthält:
 - a. die Personenangaben zur Vollmachtgeberin oder zum Vollmachtgebers;
 - b. die Personenangaben zur Prokuristin oder zum Prokuristen;
 - c. die Art der Zeichnungsberechtigung;
-- d.[^248] die Unternehmens-Identifikationsnummer der nichtkäufmännischen Prokura.
+- d.[^249] die Unternehmens-Identifikationsnummer der nichtkäufmännischen Prokura.
 
 <sup>3</sup>
 
@@ -2279,7 +2279,7 @@ Der Eintrag enthält:
 - b. das Datum ihrer Errichtung;
 - c. die Adresse der Gemeinderschaft;
 - d. die Personenangaben zum Haupt;
-- e.[^249] die Unternehmens-Identifikationsnummer der Gemeinderschaft.
+- e.[^250] die Unternehmens-Identifikationsnummer der Gemeinderschaft.
 
 <sup>4</sup> Für die Anmeldung zur Löschung ist das Haupt der Gemeinderschaft zuständig.
 
@@ -2293,13 +2293,13 @@ Der Eintrag enthält:
 
 ## 1. Kapitel: Fehlende oder unrichtige Eintragung
 
-###### Art. 152[^250] Inhalt der Aufforderungen des Handelsregisteramts
+###### Art. 152[^251] Inhalt der Aufforderungen des Handelsregisteramts
 
-<sup>1</sup> In den Fällen nach den Artikeln 934 Absatz 2, 934*a*Absätze 1 und 2, 938 Absatz 1 und 939 Absatz 1 OR fordert das Handelsregisteramt die Rechtseinheit auf, die erforderliche Anmeldung vorzunehmen oder zu belegen, dass keine Eintragung, Änderung oder Löschung erforderlich ist. Es setzt der Rechtseinheit dafür eine Frist.[^251]
+<sup>1</sup> In den Fällen nach den Artikeln 934 Absatz 2, 934*a*Absätze 1 und 2, 938 Absatz 1 und 939 Absatz 1 OR fordert das Handelsregisteramt die Rechtseinheit auf, die erforderliche Anmeldung vorzunehmen oder zu belegen, dass keine Eintragung, Änderung oder Löschung erforderlich ist. Es setzt der Rechtseinheit dafür eine Frist.[^252]
 
 <sup>2</sup> Die Aufforderung weist auf die massgebenden Vorschriften und die Rechtsfolgen für den Fall, dass ihr keine Folge geleistet wird, hin.
 
-###### Art. 152a[^252] Zustellungen der Aufforderungen des Handelsregisteramts
+###### Art. 152a[^253] Zustellungen der Aufforderungen des Handelsregisteramts
 
 <sup>1</sup>
 
@@ -2319,7 +2319,7 @@ Die Zustellung erfolgt durch Publikation im Schweizerischen Handelsamtsblatt, we
 
 <sup>4</sup> Die Zustellung gilt am Tag der Publikation als erfolgt.
 
-###### Art. 153[^253] Verfügung
+###### Art. 153[^254] Verfügung
 
 <sup>1</sup>
 
@@ -2334,11 +2334,11 @@ Leistet die Rechtseinheit der Aufforderung innert Frist keine Folge, so erlässt
 
 <sup>3</sup> Das Handelsregisteramt erlässt keine Verfügung, wenn es die Angelegenheit dem Gericht oder einer Aufsichtsbehörde (Art. 934 und 939 OR) überweist.
 
-###### Art. 153a–153c[^254]
+###### Art. 153a–153c[^255]
 
-###### Art. 154–156[^255]
+###### Art. 154–156[^256]
 
-###### Art. 157[^256] Ermittlung der Eintragungspflicht und von Änderungen <br>eingetragener Tatsachen
+###### Art. 157[^257] Ermittlung der Eintragungspflicht und von Änderungen <br>eingetragener Tatsachen
 
 <sup>1</sup>
 
@@ -2347,7 +2347,7 @@ Die Handelsregisterämter müssen periodisch ermitteln:
 - a. eintragungspflichtige Rechtseinheiten, die nicht eingetragen sind;
 - b. Einträge, die mit den Tatsachen nicht mehr übereinstimmen.
 
-<sup>2</sup> Zu diesem Zweck sind die Gerichte und Behörden des Bundes, der Kantone, der Bezirke und der Gemeinden verpflichtet, den Handelsregisterämtern über eintragungspflichtige Rechtseinheiten und Tatsachen, die eine Eintragungs-, Änderungs- oder Löschungspflicht begründen könnten, auf Anfrage schriftlich und kostenlos Auskunft zu erteilen. Sie müssen auch bei der Feststellung der Identität von natürlichen Personen nach den Artikeln 24*a* und 24*b* mitwirken.[^257]
+<sup>2</sup> Zu diesem Zweck sind die Gerichte und Behörden des Bundes, der Kantone, der Bezirke und der Gemeinden verpflichtet, den Handelsregisterämtern über eintragungspflichtige Rechtseinheiten und Tatsachen, die eine Eintragungs-, Änderungs- oder Löschungspflicht begründen könnten, auf Anfrage schriftlich und kostenlos Auskunft zu erteilen. Sie müssen auch bei der Feststellung der Identität von natürlichen Personen nach den Artikeln 24*a* und 24*b* mitwirken.[^258]
 
 <sup>3</sup> Mindestens alle drei Jahre haben die Handelsregisterämter die Gemeinde- oder Bezirksbehörden zu ersuchen, ihnen von neu gegründeten Gewerben oder von Änderungen eingetragener Tatsachen Kenntnis zu geben. Sie übermitteln dazu eine Liste der ihren Amtskreis betreffenden Einträge.
 
@@ -2369,13 +2369,13 @@ Im Zusammenhang mit Konkursverfahren meldet das Gericht oder die Behörde dem Ha
 - f. die Einsetzung einer ausseramtlichen Konkursverwaltung;
 - g. die Einstellung mangels Aktiven;
 - h. die Wiederaufnahme des Konkursverfahrens;
-- i. den Abschluss des Konkursverfahrens.[^258]
+- i. den Abschluss des Konkursverfahrens.[^259]
 
 <sup>2</sup> Das Handelsregisteramt muss die entsprechende Eintragung unverzüglich nach Eingang der Meldung des Gerichts oder der Behörde in das Handelsregister vornehmen.
 
 <sup>3</sup> Wird eine Stiftung infolge Konkurs aufgehoben, so darf die Löschung erst vorgenommen werden, wenn die Aufsichtsbehörde bestätigt, dass sie kein Interesse mehr daran hat, dass die Eintragung aufrechterhalten bleibt.
 
-###### Art. 159[^259] Inhalt des Eintrags des Konkurses
+###### Art. 159[^260] Inhalt des Eintrags des Konkurses
 
 Folgende Angaben müssen ins Handelsregister eingetragen werden:
 
@@ -2392,7 +2392,7 @@ Folgende Angaben müssen ins Handelsregister eingetragen werden:
 - c.
   bei Einsetzung einer ausseramtlichen Konkursverwaltung:
   - 1. die Tatsache, dass eine ausseramtliche Konkursverwaltung eingesetzt wurde,
-  - 2.[^260] das Datum des Beschlusses,
+  - 2.[^261] das Datum des Beschlusses,
   - 3. die Personenangaben zur ausseramtlichen Konkursverwaltung;
 - d.
   bei Einstellung des Konkursverfahrens mangels Aktiven:
@@ -2408,7 +2408,7 @@ Folgende Angaben müssen ins Handelsregister eingetragen werden:
   - 1. die Tatsache, dass das Konkursverfahren abgeschlossen wurde,
   - 2. das Datum der Schlussverfügung.
 
-###### Art. 159a[^261] Löschung von Amtes wegen bei Konkurs
+###### Art. 159a[^262] Löschung von Amtes wegen bei Konkurs
 
 <sup>1</sup>
 
@@ -2426,7 +2426,7 @@ Ins Handelsregister müssen eingetragen werden:
 
 ###### Art. 160 Nachlassstundung
 
-<sup>1</sup> Das Gericht meldet dem Handelsregisteramt die Bewilligung der definitiven oder der provisorischen Nachlassstundung und reicht ihm das Dispositiv seines Entscheides ein, soweit nicht Artikel 293*c* Absatz 2 SchKG[^262] den Verzicht auf die Mitteilung vorsieht.[^263]
+<sup>1</sup> Das Gericht meldet dem Handelsregisteramt die Bewilligung der definitiven oder der provisorischen Nachlassstundung und reicht ihm das Dispositiv seines Entscheides ein, soweit nicht Artikel 293*c* Absatz 2 SchKG[^263] den Verzicht auf die Mitteilung vorsieht.[^264]
 
 <sup>2</sup> Das Handelsregisteramt nimmt die Eintragung unverzüglich nach Eingang der Meldung vor.
 
@@ -2438,13 +2438,13 @@ Ins Handelsregister müssen eingetragen werden:
 - b. die Personenangaben zur Sachwalterin oder zum Sachwalter;
 - c. falls das Nachlassgericht angeordnet hat, dass gewisse Handlungen nur unter Mitwirkung der Sachwalterin oder des Sachwalters rechtsgültig vorgenommen werden können, oder die Sachwalterin oder der Sachwalter ermächtigt wird, die Geschäftsführung anstelle des Schuldners zu übernehmen: ein Hinweis darauf.
 
-<sup>4</sup> Wird die Nachlassstundung aufgehoben, so muss diese Tatsache ins Handelsregister eingetragen werden.[^264]
+<sup>4</sup> Wird die Nachlassstundung aufgehoben, so muss diese Tatsache ins Handelsregister eingetragen werden.[^265]
 
 ###### Art. 161 Nachlassvertrag mit Vermögensabtretung
 
 <sup>1</sup>
 
-Das Gericht meldet dem Handelsregisteramt die Bestätigung eines Nachlassvertrages mit Vermögensabtretung (Art. 308 SchKG[^265]) und reicht ihm folgende Belege ein:
+Das Gericht meldet dem Handelsregisteramt die Bestätigung eines Nachlassvertrages mit Vermögensabtretung (Art. 308 SchKG[^266]) und reicht ihm folgende Belege ein:
 
 - a. eine Kopie des Nachlassvertrags;
 - b. das Dispositiv des Entscheides<sup>2</sup> Das Handelsregisteramt nimmt die Eintragung unverzüglich nach Eingang der Meldung vor.
@@ -2462,7 +2462,7 @@ Ins Handelsregister müssen eingetragen werden:
 
 <sup>5</sup> Zusammen mit der Löschung muss der Löschungsgrund ins Handelsregister eingetragen werden.
 
-# 6. Titel:[^266] Wiedereintragung gelöschter Rechtseinheiten
+# 6. Titel:[^267] Wiedereintragung gelöschter Rechtseinheiten
 
 ###### Art. 162 und 163
 
@@ -2476,7 +2476,7 @@ Bei der Wiedereintragung einer gelöschten Rechtseinheit (Art. 935 OR) wird der 
 
 Aufgehoben
 
-# 7. Titel: Aktenaufbewahrung, Aktenherausgabe, Datenqualität[^267]
+# 7. Titel: Aktenaufbewahrung, Aktenherausgabe, Datenqualität[^268]
 
 ###### Art. 166 Aufbewahrung von Anmeldungen, Belegen und Korrespondenz
 
@@ -2490,9 +2490,9 @@ Aufgehoben
 
 <sup>5</sup> Schreibt das Gesetz oder die Verordnung vor, dass beim Handelsregisteramt Unterlagen zu hinterlegen sind, die nicht als Belege gelten, so sind sie mit der Unternehmens-Identifikationsnummer der betreffenden Rechtseinheit zu versehen und mit deren Belegen aufzubewahren.
 
-<sup>6</sup> Anmeldungen, Belege oder sonstige Dokumente in Papierform können zwecks Aufbewahrung vom Handelsregisteramt elektronisch eingelesen und nach der EÖBV[^268], insbesondere nach deren Artikel 13, beglaubigt werden. Gebundene Papierdokumente dürfen zertrennt werden, um sie elektronisch einzulesen. Die Originale auf Papier können vernichtet werden, sofern das kantonale Recht dies nicht ausschliesst.[^269]
+<sup>6</sup> Anmeldungen, Belege oder sonstige Dokumente in Papierform können zwecks Aufbewahrung vom Handelsregisteramt elektronisch eingelesen und nach der EÖBV[^269], insbesondere nach deren Artikel 13, beglaubigt werden. Gebundene Papierdokumente dürfen zertrennt werden, um sie elektronisch einzulesen. Die Originale auf Papier können vernichtet werden, sofern das kantonale Recht dies nicht ausschliesst.[^270]
 
-<sup>7</sup> Anmeldungen, Belege oder sonstige Dokumente, die in elektronischer Form vorliegen, dürfen nicht gelöscht werden. Sie müssen durch das Handelsregisteramt so aufbewahrt werden, dass die Daten nicht mehr verändert werden können.[^270]
+<sup>7</sup> Anmeldungen, Belege oder sonstige Dokumente, die in elektronischer Form vorliegen, dürfen nicht gelöscht werden. Sie müssen durch das Handelsregisteramt so aufbewahrt werden, dass die Daten nicht mehr verändert werden können.[^271]
 
 ###### Art. 167 Herausgabe von Akten in Papierform
 
@@ -2506,7 +2506,7 @@ Folgende Behörden können schriftlich verlangen, dass ihnen Originale von Akten
 - d. die kantonale Aufsichtsbehörde;
 - e. das EHRA;
 - f. die eidgenössischen Aufsichtsbehörden im Bereich der Banken- und Finanzmarktaufsicht;
-- g.[^271] die Eidgenössische Revisionsaufsichtsbehörde.
+- g.[^272] die Eidgenössische Revisionsaufsichtsbehörde.
 
 <sup>2</sup> Die Behörde bestätigt den Empfang. Sie gibt die Originale spätestens nach Abschluss des Verfahrens, für das sie benötigt werden, zurück.
 
@@ -2518,7 +2518,7 @@ Folgende Behörden können schriftlich verlangen, dass ihnen Originale von Akten
 
 Von Akten in elektronischer Form dürfen nur beglaubigte Kopien herausgegeben werden.
 
-###### Art. 169[^272] Datenqualität
+###### Art. 169[^273] Datenqualität
 
 <sup>1</sup>
 
@@ -2558,9 +2558,9 @@ Das EHRA kann zur Durchsetzung der neuen Bestimmungen zur Revisionsstelle:
 
 ###### Art. 171
 
-Alle Weisungen, Kreisschreiben und Mitteilungen des Eidgenössischen Justiz- und Polizeidepartements und des EHRA, die gestützt auf die Handelsregisterverordnung vom 7. Juni 1937[^273] erlassen wurden, werden aufgehoben. Davon ausgenommen sind:
+Alle Weisungen, Kreisschreiben und Mitteilungen des Eidgenössischen Justiz- und Polizeidepartements und des EHRA, die gestützt auf die Handelsregisterverordnung vom 7. Juni 1937[^274] erlassen wurden, werden aufgehoben. Davon ausgenommen sind:
 
-- [tab] a.–b.[^274] …
+- [tab] a.–b.[^275] …
 - c. die Richtlinien des EHRA vom 13. Januar 1998 für die kantonalen Handelsregisterämter über den Erwerb von Grundstücken durch Personen im Ausland;
 - d. die Mitteilung des EHRA vom 15. August 2001 an die kantonalen Handelsregisterbehörden betreffend Sacheinlage und Sachübernahme;
 - e. die Weisung des EHRA vom 12. Oktober 2007 an die kantonalen Handelsregisterbehörden betreffend die Eintragung von Finanzkontrollen der öffentlichen Hand im Handelsregister.
@@ -2583,19 +2583,19 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang 1 geregelt.
 
 ###### Art. 174 Verzicht auf eine eingeschränkte Revision
 
-Der Verzicht auf eine eingeschränkte Revision nach Artikel 62 darf erst ins Handelsregister eingetragen werden, wenn ein Mitglied des Verwaltungsrates schriftlich bestätigt, dass die Revisionsstelle die Jahresrechnung für das Geschäftsjahr, welches vor dem Inkrafttreten des neuen Rechts begonnen hat, geprüft hat (Art. 7 der UeB der Änderung des OR vom 16. Dez. 2005[^275], GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht).
+Der Verzicht auf eine eingeschränkte Revision nach Artikel 62 darf erst ins Handelsregister eingetragen werden, wenn ein Mitglied des Verwaltungsrates schriftlich bestätigt, dass die Revisionsstelle die Jahresrechnung für das Geschäftsjahr, welches vor dem Inkrafttreten des neuen Rechts begonnen hat, geprüft hat (Art. 7 der UeB der Änderung des OR vom 16. Dez. 2005[^276], GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht).
 
 ###### Art. 175 Elektronische Anmeldungen und Belege
 
 Die Handelsregisterämter müssen spätestens fünf Jahre nach Inkrafttreten dieserVerordnung Anmeldungen und Belege in elektronischer Form entgegennehmen können.
 
-###### Art. 175a[^276]
+###### Art. 175a[^277]
 
 Die Handelsregisterämter müssen spätestens ab dem 1. Januar 2013 die für die Identifikation der natürlichen Personen erforderlichen Angaben nach Artikel 24b erfassen.
 
 ###### Art. 176 Firmenrecht
 
-Ergänzt das kantonale Handelsregisteramt die Firma einer Aktiengesellschaft oder einer Genossenschaft gestützt auf Artikel 2 Absatz 4 der Übergangsbestimmungen der Änderung des Obligationenrechts vom 16. Dezember 2005[^277] von Amtes wegen, ohne dass die Rechtseinheit ihre Statuten entsprechend angepasst hat, so weist es jede weitere Anmeldung zur Eintragung einer Änderung der Statuten ab, solange diese in Bezug auf die Firma nicht angepasst wurden.
+Ergänzt das kantonale Handelsregisteramt die Firma einer Aktiengesellschaft oder einer Genossenschaft gestützt auf Artikel 2 Absatz 4 der Übergangsbestimmungen der Änderung des Obligationenrechts vom 16. Dezember 2005[^278] von Amtes wegen, ohne dass die Rechtseinheit ihre Statuten entsprechend angepasst hat, so weist es jede weitere Anmeldung zur Eintragung einer Änderung der Statuten ab, solange diese in Bezug auf die Firma nicht angepasst wurden.
 
 ###### Art. 177 Geschäftsbezeichnungen und Enseignes
 
@@ -2603,11 +2603,11 @@ Im Handelsregister eingetragene Geschäftbezeichnungen und Enseignes werden inne
 
 ###### Art. 178 Altrechtliches Firmenverzeichnis
 
-Das Firmenverzeichnis nach Artikel 14 der Handelsregisterverordnung in der Fassung vom 6. Mai 1970[^278] ist aufzubewahren.
+Das Firmenverzeichnis nach Artikel 14 der Handelsregisterverordnung in der Fassung vom 6. Mai 1970[^279] ist aufzubewahren.
 
 ###### Art. 179 Unterlagen über die besondere Befähigung der Revisorinnen <br>und Revisoren
 
-Im Handelsregister eingetragene Hinweise auf die Hinterlegung von Unterlagen über die besondere Befähigung der Revisorinnen und Revisoren nach Artikel 86*a* Absatz 2 der Handelsregisterverordnung in der Fassung vom 9. Juni 1992[^279] werden ein Jahr nach Inkrafttreten dieser Verordnung von Amtes wegen aus dem Hauptregister gestrichen. Eine Genehmigung durch das EHRA sowie eine Publikation im Schweizerischen Handelsamtsblatt sind nicht erforderlich. Die Unterlagen sind bis zum 1. Januar 2018 aufzubewahren.
+Im Handelsregister eingetragene Hinweise auf die Hinterlegung von Unterlagen über die besondere Befähigung der Revisorinnen und Revisoren nach Artikel 86*a* Absatz 2 der Handelsregisterverordnung in der Fassung vom 9. Juni 1992[^280] werden ein Jahr nach Inkrafttreten dieser Verordnung von Amtes wegen aus dem Hauptregister gestrichen. Eine Genehmigung durch das EHRA sowie eine Publikation im Schweizerischen Handelsamtsblatt sind nicht erforderlich. Die Unterlagen sind bis zum 1. Januar 2018 aufzubewahren.
 
 ###### Art. 180 Verfahren betreffend Eintragungen von Amtes wegen
 
@@ -2617,9 +2617,9 @@ Verfahren betreffend Eintragungen von Amtes wegen, die vor dem Inkrafttreten die
 
 Die Kantone haben ihr Rechtsmittelverfahren gegen Verfügungen des Handelsregisteramtes innert zwei Jahren nach dem Inkrafttreten dieser Verordnung an die Vorgaben von Artikel 165 anzupassen.
 
-###### Art. 181a[^280] Übergangsbestimmungen zur Änderung vom 11. November 2015, zu Art. 52 Abs. 2 ZGB in der Fassung vom 12. Dezember 2014
+###### Art. 181a[^281] Übergangsbestimmungen zur Änderung vom 11. November 2015, zu Art. 52 Abs. 2 ZGB in der Fassung vom 12. Dezember 2014
 
-<sup>1</sup> Kirchliche Stiftungen, die beim Inkrafttreten der Änderung von Artikel 52 Absatz 2 des Zivilgesetzbuches[^281] vom 12. Dezember 2014[^282] nicht im Handelsregister eingetragen sind, werden auch dann eingetragen, wenn weder eine Stiftungsurkunde noch ein beglaubigter Auszug aus einer Verfügung von Todes wegen verfügbar ist.
+<sup>1</sup> Kirchliche Stiftungen, die beim Inkrafttreten der Änderung von Artikel 52 Absatz 2 des Zivilgesetzbuches[^282] vom 12. Dezember 2014[^283] nicht im Handelsregister eingetragen sind, werden auch dann eingetragen, wenn weder eine Stiftungsurkunde noch ein beglaubigter Auszug aus einer Verfügung von Todes wegen verfügbar ist.
 
 <sup>2</sup>
 
@@ -2634,7 +2634,7 @@ In diesem Fall muss das oberste Stiftungsorgan in einem Protokoll oder Protokoll
 - g. Mitglieder des obersten Stiftungsorgans;
 - h. Die zur Vertretung berechtigten Personen.
 
-###### Art. 181b[^283] Übergangsbestimmung zur Änderung vom 31. August 2022
+###### Art. 181b[^284] Übergangsbestimmung zur Änderung vom 31. August 2022
 
 Auf vor dem Inkrafttreten der Änderung vom 31. August 2022 errichtete Vereine finden die Artikel 90*a* Absatz 4 und 92 Buchstabe j erst 18 Monate nach diesem Zeitpunkt Anwendung.
 
@@ -2652,13 +2652,13 @@ Anhang 1
 
 I.
 
-Die Handelsregisterverordnung vom 7. Juni 1937[^284] wird aufgehoben.
+Die Handelsregisterverordnung vom 7. Juni 1937[^285] wird aufgehoben.
 
 II.
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^285]
+…[^286]
 
 Anhang 2
 
@@ -2929,48 +2929,48 @@ Yen JPY
 [^191]: SR 831.40
 [^192]: Eingefügt durch Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
 [^193]: Aufgehoben durch Ziff. I der V vom 6. März 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 971).
-[^194]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
-[^195]: SR 951.31
-[^196]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
+[^194]: Fassung gemäss Anhang Ziff. 2 der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
+[^195]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
+[^196]: SR 951.31
 [^197]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
 [^198]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
-[^199]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 114).
-[^200]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
-[^201]: Eingefügt durch Ziff. I der V vom 6. März 2020 (AS 2020 971). Aufgehoben durch Ziff. I der V vom 2. Febr. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 114).
-[^202]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
+[^199]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
+[^200]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 114).
+[^201]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
+[^202]: Eingefügt durch Ziff. I der V vom 6. März 2020 (AS 2020 971). Aufgehoben durch Ziff. I der V vom 2. Febr. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 114).
 [^203]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
 [^204]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
-[^205]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 114).
-[^206]: Eingefügt durch Ziff. I der V vom 6. März 2020 (AS 2020 971). Aufgehoben durch Ziff. I der V vom 2. Febr. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 114).
-[^207]: Eingefügt durch Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
-[^208]: Fassung gemäss Ziff. I der V vom 18. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1663).
-[^209]: Fassung gemäss Anhang Ziff. 3 der V vom 26. Jan. 2011 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
-[^210]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^205]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
+[^206]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 114).
+[^207]: Eingefügt durch Ziff. I der V vom 6. März 2020 (AS 2020 971). Aufgehoben durch Ziff. I der V vom 2. Febr. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 114).
+[^208]: Eingefügt durch Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^209]: Fassung gemäss Ziff. I der V vom 18. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1663).
+[^210]: Fassung gemäss Anhang Ziff. 3 der V vom 26. Jan. 2011 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
 [^211]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
 [^212]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
-[^213]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
-[^214]: Eingefügt durch Ziff. I der V vom 18. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1663).
-[^215]: SR 951.31
-[^216]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^213]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^214]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
+[^215]: Eingefügt durch Ziff. I der V vom 18. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1663).
+[^216]: SR 951.31
 [^217]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
 [^218]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
-[^219]: SR 951.31
-[^220]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
-[^221]: Fassung gemäss Ziff. III der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7319).
-[^222]: Aufgehoben durch Ziff. I der V vom 6. März 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 971).
-[^223]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^219]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^220]: SR 951.31
+[^221]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
+[^222]: Fassung gemäss Ziff. III der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7319).
+[^223]: Aufgehoben durch Ziff. I der V vom 6. März 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 971).
 [^224]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
-[^225]: Eingefügt durch Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
-[^226]: SR 291
-[^227]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
-[^228]: SR 291
-[^229]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
-[^230]: Eingefügt durch Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
-[^231]: Eingefügt durch Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
-[^232]: SR 211.412.41
-[^233]: SR 251
-[^234]: SR 961.01
-[^235]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 114).
+[^225]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^226]: Eingefügt durch Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^227]: SR 291
+[^228]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
+[^229]: SR 291
+[^230]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^231]: Eingefügt durch Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
+[^232]: Eingefügt durch Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^233]: SR 211.412.41
+[^234]: SR 251
+[^235]: SR 961.01
 [^236]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 114).
 [^237]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 114).
 [^238]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 114).
@@ -2979,45 +2979,46 @@ Yen JPY
 [^241]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 114).
 [^242]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 114).
 [^243]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 114).
-[^244]: SR 291
-[^245]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
+[^244]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 114).
+[^245]: SR 291
 [^246]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
-[^247]: Eingefügt durch Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
-[^248]: Eingefügt durch Anhang Ziff. 3 der V vom 26. Jan. 2011 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
+[^247]: Fassung gemäss Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
+[^248]: Eingefügt durch Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
 [^249]: Eingefügt durch Anhang Ziff. 3 der V vom 26. Jan. 2011 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
-[^250]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
-[^251]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 114).
-[^252]: Eingefügt durch Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
-[^253]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
-[^254]: Eingefügt durch Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011 (AS 2011 4659). Aufgehoben durch Ziff. I der V vom 6. März 2020, mit Wirkung seit 1. Jan. 2021(AS 2020 971).
-[^255]: Aufgehoben durch Ziff. I der V vom 6. März 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 971).
-[^256]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
-[^257]: Fassung gemäss Anhang Ziff. 2 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^258]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^250]: Eingefügt durch Anhang Ziff. 3 der V vom 26. Jan. 2011 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
+[^251]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^252]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 114).
+[^253]: Eingefügt durch Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^254]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^255]: Eingefügt durch Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011 (AS 2011 4659). Aufgehoben durch Ziff. I der V vom 6. März 2020, mit Wirkung seit 1. Jan. 2021(AS 2020 971).
+[^256]: Aufgehoben durch Ziff. I der V vom 6. März 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 971).
+[^257]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^258]: Fassung gemäss Anhang Ziff. 2 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
 [^259]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
-[^260]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 114).
-[^261]: Eingefügt durch Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
-[^262]: SR 281.1
-[^263]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^260]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^261]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 114).
+[^262]: Eingefügt durch Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^263]: SR 281.1
 [^264]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
-[^265]: SR 281.1
-[^266]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^265]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^266]: SR 281.1
 [^267]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
-[^268]: SR 211.435.1
-[^269]: Eingefügt durch Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011 (AS 2011 4659). Fassung gemäss Anhang Ziff. II 4 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen, in Kraft seit 1. Febr. 2018 (AS 2018 89).
-[^270]: Eingefügt durch Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
-[^271]: Eingefügt durch Anhang Ziff. 2 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^272]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
-[^273]: [AS 53 577]
-[^274]: Aufgehoben durch Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4659).
-[^275]: AS 2007 4791
-[^276]: Eingefügt durch Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
-[^277]: AS 2007 4791
-[^278]: AS 1970 733
-[^279]: AS 1992 1213
-[^280]: Eingefügt durch Anhang 2 Ziff. II 2 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
-[^281]: SR 210
-[^282]: AS 2015 1389
-[^283]: Eingefügt durch Anhang Ziff. 2 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^284]: [AS 53 577; 1970 733; 1971 1839; 1982 558; 1989 2380; 1992 1213; 1996 2243 Ziff. I 36; 1997 2230; 2004 433 Anhang Ziff. 4, 2669, 4937 Anhang Ziff. II 1; 2005 4557; 2006 4705 Ziff. II 22, 5787 Anhang 3 Ziff. II 1]
-[^285]: Die Änderungen können unter AS 2007 4851 konsultiert werden.
+[^268]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^269]: SR 211.435.1
+[^270]: Eingefügt durch Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011 (AS 2011 4659). Fassung gemäss Anhang Ziff. II 4 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen, in Kraft seit 1. Febr. 2018 (AS 2018 89).
+[^271]: Eingefügt durch Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^272]: Eingefügt durch Anhang Ziff. 2 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^273]: Fassung gemäss Ziff. I der V vom 6. März 2020, in Kraft seit 1. Jan. 2021 (AS 2020 971).
+[^274]: [AS 53 577]
+[^275]: Aufgehoben durch Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4659).
+[^276]: AS 2007 4791
+[^277]: Eingefügt durch Anhang Ziff. 1 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
+[^278]: AS 2007 4791
+[^279]: AS 1970 733
+[^280]: AS 1992 1213
+[^281]: Eingefügt durch Anhang 2 Ziff. II 2 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
+[^282]: SR 210
+[^283]: AS 2015 1389
+[^284]: Eingefügt durch Anhang Ziff. 2 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^285]: [AS 53 577; 1970 733; 1971 1839; 1982 558; 1989 2380; 1992 1213; 1996 2243 Ziff. I 36; 1997 2230; 2004 433 Anhang Ziff. 4, 2669, 4937 Anhang Ziff. II 1; 2005 4557; 2006 4705 Ziff. II 22, 5787 Anhang 3 Ziff. II 1]
+[^286]: Die Änderungen können unter AS 2007 4851 konsultiert werden.
