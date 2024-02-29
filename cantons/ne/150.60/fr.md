@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.60"
 title: "Règlement d'exécution de la loi sur la statistique cantonale"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208757/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238480/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12458"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 d'exécution de la loi sur la statistique cantonale (RELStat)
 
 État au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur la statistique cantonale (LStat), du 25 janvier 20111) ;
@@ -30,8 +30,7 @@ CHAPITRE PREMIER
 Dispositions générales
 Organisation
 
-Article premier2) 1Le Département des finances et de la santé (ci-après : le
-département) est chargé de l'application de la loi.
+Article premier2) 1Le Département de la santé, des régions et des sports (ciaprès : le département) est chargé de l'application de la loi.
 2
 
 Le service de statistique (ci-après : le service) est l'organe d'exécution du
@@ -68,8 +67,8 @@ FO 2016 No 26
 2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 1
 
