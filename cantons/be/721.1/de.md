@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/236289/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236392/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 721.1
 
 Bauverordnung (BauV)
-vom 06.03.1985 (Stand 01.04.2023)
+vom 06.03.1985 (Stand 01.03.2024)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 144 des Baugesetzes vom 9. Juni 1985 (BauG 1)), Artikel 54
@@ -326,7 +326,7 @@ Bei Einzonungen von Kulturland für Wohn-, Misch- und Kernzonen gelten folgende 
 
 a
 
-Eingezonte Fläche
+Fläche *
 
 Erschliessungsgüteklasse
 (EGK)
@@ -338,7 +338,7 @@ mindestens EGK F
 7
 
 721.1
-Eingezonte Fläche
+Fläche *
 
 Erschliessungsgüteklasse
 (EGK)
@@ -358,46 +358,64 @@ mindestens EGK D
 2
 
 Bei Einzonungen von Kulturland für Arbeitszonen und übrige Bauzonen gelten folgende Anforderungen an die Erschliessung mit dem öffentlichen Verkehr:
-Eingezonte Fläche
-
-Erschliessungsgüteklassen
-(EGK)
-
+Fläche und Verkehrsaufkom- Erschliessungsgüteklasse
+men *
+(EGK) *
 a
 
-Arbeitszone bis 0,5 ha
+bis 0,5 ha *
 
 keine Mindestanforderungen
 
 b
 
-übrige Bauzonen ohne erhebli- keine Mindestanforderungen
-chen Publikumsverkehr
+grösser als 0,5 ha bis 1,0 ha
+ohne erhebliches Verkehrsaufkommen *
+
+mindestens EGK F *
 
 c
 
-Arbeitszone grösser als 0,5 ha
+grösser als 0,5 ha bis 1,0 ha
+mit erheblichem Verkehrsaufkommen *
 
-mindestens EGK D
+mindestens EGK E *
 
 d
 
-übrige Bauzonen mit erheblichem Publikumsverkehr
+grösser als 1,0 ha ohne erhebliches Verkehrsaufkommen *
 
-mindestens EGK F
+mindestens EGK E *
 
+e*
+
+grösser als 1,0 ha mit erheblichem Verkehrsaufkommen
+
+mindestens EGK D
+
+2a
+
+Von den Anforderungen nach Absatz 2 kann abgewichen werden bei Einzonungen von Kulturland für Arbeitszonen *
+a
+b
+
+für die massvolle Erweiterung eines bestehenden Betriebs oder
+für ein ausserhalb des Einzugsgebiets des öffentlichen Verkehrs
+standortgebundenes störendes Vorhaben.
 3
-
 Die Erschliessungsgüteklassen werden im kantonalen Richtplan umschrieben.
 4
 
-In Gemeinden des Raumtyps "Hügel- und Berggebiete" kann von den Anforderungen nach den Absätzen 1 und 2 abgewichen werden. Im Übrigen darf
-von den Anforderungen nur abgewichen werden, wenn die Einzonung innerhalb des bestehenden Einzugsbereichs des öffentlichen Verkehrs gesetzlich
-ausgeschlossen ist.
+In Gemeinden des Raumtyps "Hügel- und Berggebiete" kann von den Anforderungen nach den Absätzen 1 und 2 abgewichen werden. *
 Art. 11e * Vorübergehende Beanspruchung von Kulturland
 1
 Wird Kulturland vorübergehend beansprucht, ist vor der Ausführung sicherzustellen, dass nach der Beanspruchung eine fachgerechte Rückführung in
 gleichwertige Flächen (Rekultivierung) erfolgt.
+
+721.1
+
+8
+
 2
 
 Als vorübergehende Beanspruchung gelten bodenverändernde Nutzungen für
@@ -406,11 +424,6 @@ eine Dauer von höchstens fünf Jahren.
 
 Die Rekultivierung obliegt der Grundeigentümerin oder dem Grundeigentümer
 der beanspruchten Flächen.
-
-721.1
-
-8
-
 Art. 11f * Einzonung von Fruchtfolgeflächen
 1
 Als ein auch aus Sicht des Kantons wichtiges Ziel im Sinn von Artikel 30 Absatz 1bis Buchstabe a der eidgenössischen Raumplanungsverordnung (RPV)1)
@@ -3807,8 +3820,8 @@ geändert
 geändert
 Titel geändert
 geändert
-geändert
 Titel geändert
+geändert
 Titel geändert
 geändert
 Titel geändert
@@ -3830,8 +3843,8 @@ eingefügt
 geändert
 geändert
 aufgehoben
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -5558,6 +5571,9 @@ BAG-Fundstelle
 21-080
 
 721.1
+
+74
+
 Beschluss
 22.09.2021
 22.09.2021
@@ -5581,8 +5597,8 @@ Beschluss
 01.03.2023
 01.03.2023
 01.03.2023
+24.01.2024
 
-74
 Inkrafttreten
 01.03.2022
 01.03.2022
@@ -5606,6 +5622,27 @@ Inkrafttreten
 01.04.2023
 01.04.2023
 01.04.2023
+01.03.2024
+
+24.01.2024
+
+01.03.2024
+
+24.01.2024
+
+01.03.2024
+
+24.01.2024
+
+01.03.2024
+
+24.01.2024
+
+01.03.2024
+
+24.01.2024
+
+01.03.2024
 
 Element
 Art. 120 Abs. 1
@@ -5630,6 +5667,23 @@ Art. 122a Abs. 1
 Art. 122a Abs. 2
 Art. 122a Abs. 3
 Art. 122a Abs. 6
+Art. 11d Abs. 1,
+Tabelle, "Fläche"
+Art. 11d Abs. 2,
+Tabelle, "a" / "Fläche und Verkehrsaufkommen"
+Art. 11d Abs. 2,
+Tabelle, "Fläche
+und Verkehrsaufkommen"
+Art. 11d Abs. 2,
+Tabelle,
+"Erschliessungsgüteklasse
+(EGK)"
+Art. 11d Abs. 2,
+Tabelle, "b" / "Fläche und Verkehrsaufkommen"
+Art. 11d Abs. 2,
+Tabelle, "b" /
+"Erschliessungsgüteklasse
+(EGK)"
 
 Änderung
 geändert
@@ -5654,6 +5708,7 @@ aufgehoben
 geändert
 geändert
 geändert
+umbenannt
 
 BAG-Fundstelle
 21-080
@@ -5678,10 +5733,109 @@ BAG-Fundstelle
 23-016
 23-016
 23-016
+24-007
+
+geändert
+
+24-007
+
+umbenannt
+
+24-007
+
+umbenannt
+
+24-007
+
+geändert
+
+24-007
+
+geändert
+
+24-007
 
 75
 
 721.1
+
+Beschluss
+24.01.2024
+
+Inkrafttreten
+01.03.2024
+
+24.01.2024
+
+01.03.2024
+
+24.01.2024
+
+01.03.2024
+
+24.01.2024
+
+01.03.2024
+
+24.01.2024
+
+01.03.2024
+
+24.01.2024
+24.01.2024
+
+01.03.2024
+01.03.2024
+
+Element
+Art. 11d Abs. 2,
+Tabelle, "c" / "Fläche und Verkehrsaufkommen"
+Art. 11d Abs. 2,
+Tabelle, "c" /
+"Erschliessungsgüteklasse
+(EGK)"
+Art. 11d Abs. 2,
+Tabelle, "d" / "Fläche und Verkehrsaufkommen"
+Art. 11d Abs. 2,
+Tabelle, "d" /
+"Erschliessungsgüteklasse
+(EGK)"
+Art. 11d Abs. 2,
+Tabelle, "e"
+Art. 11d Abs. 2a
+Art. 11d Abs. 4
+
+Änderung
+geändert
+
+BAG-Fundstelle
+24-007
+
+geändert
+
+24-007
+
+geändert
+
+24-007
+
+geändert
+
+24-007
+
+eingefügt
+
+24-007
+
+eingefügt
+geändert
+
+24-007
+24-007
+
+721.1
+
+76
 
 Änderungstabelle - nach Artikel
 Element
@@ -5709,24 +5863,17 @@ Art. 11a Abs. 2
 Art. 11b
 Art. 11c
 Art. 11d
-Art. 11e
-Art. 11f
-Art. 11g
-Titel 3
-Art. 12 Abs. 3
-Art. 13
-Art. 13
-Art. 13
-Art. 13
-Art. 13 Abs. 3
-Art. 13 Abs. 3, b
-Art. 13a
-Art. 13a
-Art. 13a Abs. 1
-Art. 13a Abs. 4
-Art. 13b
-Art. 13b Abs. 1
-Art. 13b Abs. 1
+Art. 11d Abs. 1,
+Tabelle, "Fläche"
+Art. 11d Abs. 2,
+Tabelle, "a" / "Fläche und Verkehrsaufkommen"
+Art. 11d Abs. 2,
+Tabelle, "Fläche
+und Verkehrsaufkommen"
+Art. 11d Abs. 2,
+Tabelle,
+"Erschliessungsgüteklasse
+(EGK)"
 
 Beschluss
 06.03.1985
@@ -5753,24 +5900,7 @@ Beschluss
 08.02.2017
 08.02.2017
 08.02.2017
-08.02.2017
-08.02.2017
-08.02.2017
-25.10.2000
-25.10.2000
-26.10.1994
-26.10.1994
-25.10.2000
-25.10.2000
-08.02.2017
-08.02.2017
-26.10.1994
-25.10.2000
-24.06.2009
-29.10.2008
-26.10.1994
-25.10.2000
-09.12.2015
+24.01.2024
 
 Inkrafttreten
 01.01.1986
@@ -5797,24 +5927,7 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.01.2001
-01.01.2001
-01.01.1995
-01.01.1995
-01.01.2001
-01.01.2001
-01.04.2017
-01.04.2017
-01.01.1995
-01.01.2001
-01.09.2009
-01.01.2009
-01.01.1995
-01.01.2001
-01.02.2016
+01.03.2024
 
 Änderung
 Erstfassung
@@ -5841,24 +5954,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-Titel geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
+umbenannt
 
 BAG-Fundstelle
 1985 d 106 | f 112
@@ -5885,6 +5981,193 @@ BAG-Fundstelle
 17-006
 17-006
 17-006
+24-007
+
+24.01.2024
+
+01.03.2024
+
+geändert
+
+24-007
+
+24.01.2024
+
+01.03.2024
+
+umbenannt
+
+24-007
+
+24.01.2024
+
+01.03.2024
+
+umbenannt
+
+24-007
+
+77
+Element
+Art. 11d Abs. 2,
+Tabelle, "b" / "Fläche und Verkehrsaufkommen"
+Art. 11d Abs. 2,
+Tabelle, "b" /
+"Erschliessungsgüteklasse
+(EGK)"
+Art. 11d Abs. 2,
+Tabelle, "c" / "Fläche und Verkehrsaufkommen"
+Art. 11d Abs. 2,
+Tabelle, "c" /
+"Erschliessungsgüteklasse
+(EGK)"
+Art. 11d Abs. 2,
+Tabelle, "d" / "Fläche und Verkehrsaufkommen"
+Art. 11d Abs. 2,
+Tabelle, "d" /
+"Erschliessungsgüteklasse
+(EGK)"
+Art. 11d Abs. 2,
+Tabelle, "e"
+Art. 11d Abs. 2a
+Art. 11d Abs. 4
+Art. 11e
+Art. 11f
+Art. 11g
+Titel 3
+Art. 12 Abs. 3
+Art. 13
+Art. 13
+Art. 13
+Art. 13
+Art. 13 Abs. 3
+Art. 13 Abs. 3, b
+Art. 13a
+Art. 13a
+Art. 13a Abs. 1
+Art. 13a Abs. 4
+Art. 13b
+
+721.1
+Beschluss
+24.01.2024
+
+Inkrafttreten
+01.03.2024
+
+Änderung
+geändert
+
+BAG-Fundstelle
+24-007
+
+24.01.2024
+
+01.03.2024
+
+geändert
+
+24-007
+
+24.01.2024
+
+01.03.2024
+
+geändert
+
+24-007
+
+24.01.2024
+
+01.03.2024
+
+geändert
+
+24-007
+
+24.01.2024
+
+01.03.2024
+
+geändert
+
+24-007
+
+24.01.2024
+
+01.03.2024
+
+geändert
+
+24-007
+
+24.01.2024
+
+01.03.2024
+
+eingefügt
+
+24-007
+
+24.01.2024
+24.01.2024
+08.02.2017
+08.02.2017
+08.02.2017
+25.10.2000
+25.10.2000
+26.10.1994
+26.10.1994
+25.10.2000
+25.10.2000
+08.02.2017
+08.02.2017
+26.10.1994
+25.10.2000
+24.06.2009
+29.10.2008
+26.10.1994
+
+01.03.2024
+01.03.2024
+01.04.2017
+01.04.2017
+01.04.2017
+01.01.2001
+01.01.2001
+01.01.1995
+01.01.1995
+01.01.2001
+01.01.2001
+01.04.2017
+01.04.2017
+01.01.1995
+01.01.2001
+01.09.2009
+01.01.2009
+01.01.1995
+
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+
+24-007
+24-007
 17-006
 17-006
 17-006
@@ -5901,11 +6184,11 @@ BAG-Fundstelle
 09-71
 08-122
 94-127
-00-113
-16-002
 
 721.1
 Element
+Art. 13b Abs. 1
+Art. 13b Abs. 1
 Art. 13c
 Art. 13c Abs. 2
 Art. 13c Abs. 3
@@ -5949,11 +6232,11 @@ Art. 18b Abs. 1
 Art. 18b Abs. 1
 Art. 20 Abs. 2
 Art. 21 Abs. 3
-Art. 21 Abs. 4
-Art. 22
 
-76
+78
 Beschluss
+25.10.2000
+09.12.2015
 26.10.1994
 25.10.2000
 25.10.2000
@@ -5997,10 +6280,10 @@ Beschluss
 22.01.2020
 10.11.1993
 08.02.2017
-08.02.2017
-08.02.2017
 
 Inkrafttreten
+01.01.2001
+01.02.2016
 01.01.1995
 01.01.2001
 01.01.2001
@@ -6044,10 +6327,10 @@ Inkrafttreten
 01.03.2020
 01.01.1994
 01.04.2017
-01.04.2017
-01.04.2017
 
 Änderung
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -6091,10 +6374,10 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-Titel geändert
 
 BAG-Fundstelle
+00-113
+16-002
 94-127
 00-113
 00-113
@@ -6138,11 +6421,11 @@ BAG-Fundstelle
 20-012
 1993 d 682 | f 725
 17-006
-17-006
-17-006
 
-77
+79
 Element
+Art. 21 Abs. 4
+Art. 22
 Art. 22 Abs. 1
 Art. 22 Abs. 1a
 Art. 22 Abs. 1b
@@ -6186,11 +6469,11 @@ Art. 29c Abs. 1
 Art. 29d
 Art. 29d Abs. 1
 Titel 5
-Art. 30
-Art. 30 Abs. 1
 
 721.1
 Beschluss
+08.02.2017
+08.02.2017
 08.02.2017
 08.02.2017
 08.02.2017
@@ -6234,10 +6517,10 @@ Beschluss
 20.09.2000
 24.06.2009
 08.02.2017
-08.02.2017
-24.06.2009
 
 Inkrafttreten
+01.04.2017
+01.04.2017
 01.04.2017
 01.04.2017
 01.04.2017
@@ -6281,10 +6564,10 @@ Inkrafttreten
 01.12.2000
 01.09.2009
 01.04.2017
-01.04.2017
-01.09.2009
 
 Änderung
+eingefügt
+Titel geändert
 geändert
 eingefügt
 eingefügt
@@ -6327,11 +6610,11 @@ eingefügt
 geändert
 eingefügt
 geändert
-geändert
-Titel geändert
 geändert
 
 BAG-Fundstelle
+17-006
+17-006
 17-006
 17-006
 17-006
@@ -6375,11 +6658,11 @@ BAG-Fundstelle
 00-82
 09-71
 17-006
-17-006
-09-71
 
 721.1
 Element
+Art. 30
+Art. 30 Abs. 1
 Art. 30 Abs. 1
 Art. 30 Abs. 2
 Art. 30 Abs. 3
@@ -6423,11 +6706,11 @@ Art. 50
 Art. 50
 Art. 51
 Art. 51
-Art. 51 Abs. 1
-Art. 51 Abs. 2
 
-78
+80
 Beschluss
+08.02.2017
+24.06.2009
 08.02.2017
 08.02.2017
 08.02.2017
@@ -6471,10 +6754,10 @@ Beschluss
 22.12.1999
 22.12.1999
 22.12.1999
-07.05.2014
-07.05.2014
 
 Inkrafttreten
+01.04.2017
+01.09.2009
 01.04.2017
 01.04.2017
 01.04.2017
@@ -6518,10 +6801,10 @@ Inkrafttreten
 01.03.2000
 01.03.2000
 01.03.2000
-01.08.2014
-01.08.2014
 
 Änderung
+Titel geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -6565,10 +6848,10 @@ geändert
 Titel geändert
 geändert
 Titel geändert
-geändert
-geändert
 
 BAG-Fundstelle
+17-006
+09-71
 17-006
 17-006
 17-006
@@ -6612,11 +6895,11 @@ BAG-Fundstelle
 00-12
 00-12
 00-12
-14-48
-14-48
 
-79
+81
 Element
+Art. 51 Abs. 1
+Art. 51 Abs. 2
 Art. 52
 Art. 52
 Art. 52 Abs. 1, a,
@@ -6660,26 +6943,32 @@ Art. 69 Abs. 4
 Art. 69a
 Art. 70 Abs. 1
 Art. 70 Abs. 3
-Art. 70 Abs. 3
-Art. 72 Abs. 2, a
 
 721.1
 Beschluss
+07.05.2014
+07.05.2014
 22.12.1999
 22.12.1999
 25.05.2011
 
 Inkrafttreten
+01.08.2014
+01.08.2014
 01.03.2000
 01.03.2000
 01.08.2011
 
 Änderung
 geändert
+geändert
+geändert
 Titel geändert
 geändert
 
 BAG-Fundstelle
+14-48
+14-48
 00-12
 00-12
 11-55
@@ -6729,8 +7018,6 @@ geändert
 09.04.2008
 22.01.2020
 26.02.2003
-22.01.2020
-25.05.2011
 
 01.08.2011
 01.08.2011
@@ -6769,19 +7056,17 @@ geändert
 01.07.2008
 01.03.2020
 01.05.2003
-01.03.2020
-01.08.2011
 
 geändert
 geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -6807,8 +7092,6 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
-geändert
-geändert
 geändert
 geändert
 
@@ -6849,11 +7132,11 @@ geändert
 08-42
 20-012
 03-31
-20-012
-11-55
 
 721.1
 Element
+Art. 70 Abs. 3
+Art. 72 Abs. 2, a
 Art. 73 Abs. 2, a
 Art. 76 Abs. 3, c
 Titel 12
@@ -6897,11 +7180,11 @@ Art. 91f Abs. 2
 Art. 91f Abs. 3
 Art. 91f Abs. 4
 Art. 92
-Art. 92 Abs. 2, b
-Art. 93
 
-80
+82
 Beschluss
+22.01.2020
+25.05.2011
 24.06.2009
 24.06.2009
 08.02.2017
@@ -6945,10 +7228,10 @@ Beschluss
 09.12.2015
 09.12.2015
 25.05.2011
-24.06.2009
-24.06.2009
 
 Inkrafttreten
+01.03.2020
+01.08.2011
 01.09.2009
 01.09.2009
 01.04.2017
@@ -6992,13 +7275,13 @@ Inkrafttreten
 01.02.2016
 01.02.2016
 01.08.2011
-01.09.2009
-01.09.2009
 
 Änderung
 geändert
 geändert
 geändert
+geändert
+geändert
 Titel geändert
 geändert
 aufgehoben
@@ -7038,11 +7321,11 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
 geändert
 
 BAG-Fundstelle
+20-012
+11-55
 09-71
 09-71
 17-006
@@ -7086,11 +7369,11 @@ BAG-Fundstelle
 16-002
 16-002
 11-55
-09-71
-09-71
 
-81
+83
 Element
+Art. 92 Abs. 2, b
+Art. 93
 Art. 93
 Art. 94
 Art. 94
@@ -7134,11 +7417,11 @@ Art. 105 Abs. 1
 Art. 105 Abs. 1, b
 Art. 105 Abs. 1, b
 Art. 105 Abs. 1, c
-Art. 105 Abs. 4
-Art. 105 Abs. 5
 
 721.1
 Beschluss
+24.06.2009
+24.06.2009
 25.05.2011
 24.06.2009
 25.05.2011
@@ -7182,10 +7465,10 @@ Beschluss
 26.10.1994
 25.05.2005
 24.06.2009
-26.10.1994
-26.10.1994
 
 Inkrafttreten
+01.09.2009
+01.09.2009
 01.08.2011
 01.09.2009
 01.08.2011
@@ -7229,10 +7512,10 @@ Inkrafttreten
 01.01.1995
 01.08.2005
 01.09.2009
-01.01.1995
-01.01.1995
 
 Änderung
+geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -7276,10 +7559,10 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
 
 BAG-Fundstelle
+09-71
+09-71
 11-55
 09-71
 11-55
@@ -7323,11 +7606,11 @@ BAG-Fundstelle
 94-127
 05-59
 09-71
-94-127
-94-127
 
 721.1
 Element
+Art. 105 Abs. 4
+Art. 105 Abs. 5
 Art. 106
 Art. 108a
 Art. 108a Abs. 1
@@ -7371,11 +7654,11 @@ Art. 113 Abs. 1
 Art. 113 Abs. 2
 Art. 113 Abs. 2
 Art. 113 Abs. 2
-Art. 113 Abs. 2
-Art. 114
 
-82
+84
 Beschluss
+26.10.1994
+26.10.1994
 26.10.1994
 29.10.1997
 22.01.2020
@@ -7419,10 +7702,10 @@ Beschluss
 10.11.1993
 25.05.2005
 24.10.2007
-22.09.2021
-10.11.1993
 
 Inkrafttreten
+01.01.1995
+01.01.1995
 01.01.1995
 01.01.1998
 01.03.2020
@@ -7466,34 +7749,8 @@ Inkrafttreten
 01.01.1994
 01.08.2005
 01.01.2008
-01.03.2022
-01.01.1994
 
 Änderung
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 aufgehoben
@@ -7503,8 +7760,32 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -7517,6 +7798,8 @@ geändert
 geändert
 
 BAG-Fundstelle
+94-127
+94-127
 94-127
 97-96
 20-012
@@ -7560,11 +7843,11 @@ BAG-Fundstelle
 1993 d 682 | f 725
 05-59
 07-119
-21-080
-1993 d 682 | f 725
 
-83
+85
 Element
+Art. 113 Abs. 2
+Art. 114
 Art. 114
 Art. 115
 Art. 115 Abs. 1
@@ -7608,11 +7891,11 @@ Art. 120 Abs. 4
 Art. 120 Abs. 4
 Art. 120 Abs. 5
 Art. 120 Abs. 5
-Art. 120a
-Art. 120a
 
 721.1
 Beschluss
+22.09.2021
+10.11.1993
 25.05.2005
 24.10.2007
 25.05.2005
@@ -7656,10 +7939,10 @@ Beschluss
 08.02.2017
 08.02.2017
 22.01.2020
-24.06.2009
-22.01.2020
 
 Inkrafttreten
+01.03.2022
+01.01.1994
 01.08.2005
 01.01.2008
 01.08.2005
@@ -7703,10 +7986,10 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.03.2020
-01.09.2009
-01.03.2020
 
 Änderung
+geändert
+geändert
 aufgehoben
 Titel geändert
 geändert
@@ -7747,13 +8030,13 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-eingefügt
 aufgehoben
 eingefügt
 aufgehoben
 
 BAG-Fundstelle
+21-080
+1993 d 682 | f 725
 05-59
 07-119
 05-59
@@ -7797,11 +8080,11 @@ BAG-Fundstelle
 17-006
 17-006
 20-012
-09-71
-20-012
 
 721.1
 Element
+Art. 120a
+Art. 120a
 Art. 120a Abs. 1
 Art. 120a Abs. 2
 Art. 120a Abs. 3
@@ -7844,12 +8127,11 @@ Art. 122b Abs. 1
 Art. 122b Abs. 1
 Art. 122b Abs. 1,
 b
-Art. 122b Abs. 1,
-c
-Art. 122c
 
-84
+86
 Beschluss
+24.06.2009
+22.01.2020
 11.11.2015
 11.11.2015
 11.11.2015
@@ -7893,6 +8175,8 @@ Beschluss
 25.05.2005
 
 Inkrafttreten
+01.09.2009
+01.03.2020
 01.01.2016
 01.01.2016
 01.01.2016
@@ -7936,6 +8220,8 @@ Inkrafttreten
 01.08.2005
 
 Änderung
+eingefügt
+aufgehoben
 aufgehoben
 aufgehoben
 geändert
@@ -7979,6 +8265,8 @@ geändert
 geändert
 
 BAG-Fundstelle
+09-71
+20-012
 15-95
 15-95
 15-95
@@ -8021,24 +8309,11 @@ BAG-Fundstelle
 09-71
 05-59
 
-25.05.2005
-
-01.08.2005
-
-geändert
-
-05-59
-
-26.10.1994
-
-01.01.1995
-
-eingefügt
-
-94-127
-
-85
+87
 Element
+Art. 122b Abs. 1,
+c
+Art. 122c
 Art. 122c
 Art. 122c Abs. 2
 Titel T1
@@ -8064,30 +8339,42 @@ Art. T8-2
 
 721.1
 Beschluss
-29.10.2008
-29.10.2008
-26.10.1994
-26.10.1994
-26.10.1994
-22.12.1999
-22.12.1999
-20.09.2000
-20.09.2000
-25.10.2000
-25.10.2000
-25.10.2000
-25.10.2000
-09.04.2008
-09.04.2008
-24.06.2009
-24.06.2009
-08.02.2017
-08.02.2017
-22.09.2021
-22.09.2021
-22.09.2021
+25.05.2005
 
 Inkrafttreten
+01.08.2005
+
+Änderung
+geändert
+
+BAG-Fundstelle
+05-59
+
+26.10.1994
+29.10.2008
+29.10.2008
+26.10.1994
+26.10.1994
+26.10.1994
+22.12.1999
+22.12.1999
+20.09.2000
+20.09.2000
+25.10.2000
+25.10.2000
+25.10.2000
+25.10.2000
+09.04.2008
+09.04.2008
+24.06.2009
+24.06.2009
+08.02.2017
+08.02.2017
+22.09.2021
+22.09.2021
+22.09.2021
+
+01.01.1995
 01.01.2009
 01.01.2009
 01.01.1995
@@ -8111,7 +8398,7 @@ Inkrafttreten
 01.03.2022
 01.03.2022
 
-Änderung
+eingefügt
 Titel geändert
 geändert
 eingefügt
@@ -8135,7 +8422,7 @@ eingefügt
 eingefügt
 eingefügt
 
-BAG-Fundstelle
+94-127
 08-122
 08-122
 94-127
