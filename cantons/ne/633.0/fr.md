@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "633.0"
 title: "Loi instituant un impôt sur les successions et sur les donations entre vifs"
 lang: "fr"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/226152/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238612/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11114"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ instituant un impôt sur les successions et sur les
 donations entre vifs (LSucc)
 
 Etat au
-1er septembre 2021
+1er mars 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission fiscalité, du 15 janvier
@@ -768,9 +768,10 @@ des règles applicables à l'échéance du délai de recours calculé à partir 
 notification de la décision attaquable.
 2
 
-Les recours pendants devant le Département des finances et de la santé au
-moment de l'entrée en vigueur de la présente loi sont transmis d'office, en l'état
-et sans délai, à l'autorité fiscale afin qu'elle rende une décision sur réclamation.
+Les recours pendants devant le Département de la formation, des finances et
+de la digitalisation au moment de l'entrée en vigueur de la présente loi sont
+transmis d'office, en l'état et sans délai, à l'autorité fiscale afin qu'elle rende une
+décision sur réclamation.
 Abrogation du
 droit en vigueur
 
@@ -800,10 +801,13 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 
 Loi promulguée par le Conseil d'Etat le 2 décembre 2002.
 
-9) La désignation du département a été adaptée en application de l'article 40a de la L portant
+9) La désignation du département a été adaptée en application de l'article
 
-modification de la L sur l'organisation du Conseil d'État et de l'administration cantonale, du 29
-juin 2021 (FO 2021 N° 27), avec effet au 1er septembre 2021
+12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO
+2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 10) RLN I 288
 11) RLN I 398
 
