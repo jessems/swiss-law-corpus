@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.101.1"
 title: "Arrêté concernant le montant de la finance d'inscription perçue par l'Université de Neuchâtel"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/218958/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238588/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10239"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant le montant de la finance d'inscription perçue
 par l'Université de Neuchâtel
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 65, alinéa 6, de la loi sur l'Université, du 5 novembre 20021);
@@ -32,8 +32,8 @@ arrête:
 Définition
 
 Article premier La finance d'inscription à laquelle tout étudiant est astreint
-annuellement, conformément à l'article 26 du règlement général de
-l'Université, du 10 septembre 1997, comprend:
+annuellement, conformément à l'article 26 du règlement général de l'Université,
+du 10 septembre 1997, comprend:
 – une taxe fixe;
 – une taxe de cours et de laboratoires;
 – une taxe d'examens.
@@ -41,8 +41,8 @@ l'Université, du 10 septembre 1997, comprend:
 Taxe fixe
 
 Art. 2 1Les taxes fixes se montent à 120 francs. Le rectorat décide
-annuellement de leur affectation, notamment en faveur du sport, de l'aide
-sociale et de la culture.
+annuellement de leur affectation, notamment en faveur du sport, de l'aide sociale
+et de la culture.
 2
 
 Les taxes fixes sont dues par tous les étudiants réguliers et doctorants.
@@ -69,15 +69,15 @@ FO 2004 No 15
 2) RSN 416.101
 3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 1
 
 416.101.1
-sanctionnée par le Département de la formation, de la digitalisation et des
-sports.
+sanctionnée par le Département de la formation, des finances et de la
+digitalisation.
 Taxe d'auditeur
 
 Art. 4 Les étudiants auditeurs s'acquittent d'une taxe annuelle de 100 francs
@@ -94,12 +94,12 @@ dossiers
 d'admission
 
 Art. 5bis4) 1Un émolument de traitement de 100 francs est perçu pour le
-traitement des demandes d'admission des personnes titulaires d'un titre
-d'accès obtenu à l'étranger.
+traitement des demandes d'admission des personnes titulaires d'un titre d'accès
+obtenu à l'étranger.
 2
 
-L'émolument est déduit de la première taxe de cours et de laboratoires pour
-les personnes admises qui débutent effectivement leurs études à l'Université.
+L'émolument est déduit de la première taxe de cours et de laboratoires pour les
+personnes admises qui débutent effectivement leurs études à l'Université.
 Abrogation
 
 Art. 6 Le présent arrêté annule et remplace l'arrêté du Conseil d'Etat, du 16
