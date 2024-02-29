@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.11"
 title: "Reglement über den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2022-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.11/versions/7636/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.11/versions/7979/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4320"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über den Wald und den Schutz vor Naturereignissen
 
 (WSR)
 
-vom 11.12.2001 (Fassung in Kraft getreten am 01.12.2022)
+vom 11.12.2001 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -266,7 +266,7 @@ beschliesst:
 
 <sup>1</sup> Im Rahmen der Waldfeststellung zieht das Amt die Grenzen des Waldes und lässt sie auf einem Lageplan nachführen. Bei Abgrenzungen von Wald und Bauzone werden die Grenzen des Waldes während der öffentlichen Auflage vor Ort markiert.
 
-<sup>2</sup> Der Plan wird während dreissig Tagen öffentlich aufgelegt. Während der öffentlichen Auflage können die Waldgrenzen digital eingesehen werden.
+<sup>2</sup> Der Plan wird während dreissig Tagen öffentlich aufgelegt. Während der öffentlichen Auflage können die Waldgrenzen im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen eingesehen werden.
 
 <sup>3</sup> Nachdem der Entscheid über die Waldgrenzen in Kraft getreten ist, werden die Geodaten, die zur Erstellung des Plans dienten, im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen veröffentlicht.
 
@@ -449,7 +449,7 @@ beschliesst:
 - d) Verantwortung für die Pflege;
 - e) Finanzierung des Reservats.
 
-<sup>3</sup> Falls nötig werden Reservate als Anmerkung in das Grundbuch eingetragen.
+<sup>3</sup> Die Waldreservate werden im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen eingetragen.
 
 ###### Art. 41 Fällen von Bäumen im Wald (Art. 43 WSG) – Üblicher Eigenbedarf
 
@@ -1109,6 +1109,8 @@ Die Änderung vom 30.09.2008 betreffend den Artikel 33a ist am 20.02.2009 vom ei
 | 23.11.2021 | Art. 68b | aufgehoben | 01.01.2022 | 2021_148 |
 | 14.12.2021 | Art. 55 Abs. 1 | geändert | 01.01.2022 | 2021_186 |
 | 08.11.2022 | Art. 33 Abs. 1 | geändert | 01.12.2022 | 2022_113 |
+| 20.02.2024 | Art. 22 Abs. 2 | geändert | 01.03.2024 | 2024_016 |
+| 20.02.2024 | Art. 40 Abs. 3 | geändert | 01.03.2024 | 2024_016 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1201,6 +1203,7 @@ Die Änderung vom 30.09.2008 betreffend den Artikel 33a ist am 20.02.2009 vom ei
 | Art. 22 | Titel geändert | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 22 Abs. 1 | geändert | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 22 Abs. 2 | geändert | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. 22 Abs. 2 | geändert | 20.02.2024 | 01.03.2024 | 2024_016 |
 | Art. 22 Abs. 3 | geändert | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 22 Abs. 4 | geändert | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 22 Abs. 5 | eingefügt | 22.09.2020 | 01.10.2020 | 2020_114 |
@@ -1232,6 +1235,7 @@ Die Änderung vom 30.09.2008 betreffend den Artikel 33a ist am 20.02.2009 vom ei
 | Art. 35 | Titel geändert | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 36 Abs. 1 | aufgehoben | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 40 Abs. 3 | geändert | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. 40 Abs. 3 | geändert | 20.02.2024 | 01.03.2024 | 2024_016 |
 | Art. 43 Abs. 1 | geändert | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 47 | Titel geändert | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 47 Abs. 1 | geändert | 22.09.2020 | 01.10.2020 | 2020_114 |
