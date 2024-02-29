@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.322"
 title: "Règlement général des établissements cantonaux pour personnes âgées"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/226244/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238633/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10494"
 format: "pdf"
 ---
@@ -19,33 +19,32 @@ des établissements cantonaux
 pour personnes âgées
 
 Etat au
-1er août 2013
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret concernant la création d'une Fondation des établissements
 cantonaux pour personnes âgées, du 27 février 19731);
-vu l'arrêté concernant les statuts de la Fondation des établissements
-cantonaux pour personnes âgées, du 5 février 19922);
+vu l'arrêté concernant les statuts de la Fondation des établissements cantonaux
+pour personnes âgées, du 5 février 19922);
 vu la loi sur les établissements spécialisés pour personnes âgées, du 21 mars
 19723), et son règlement d'exécution du 28 mai 19744);
 sur la proposition du conseiller d'Etat, chef du département de l'Intérieur,
 arrête:
 
 I. Personnel
-Article premier5) Sous réserve de la ratification du Département des finances
-et de la santé (ci-après: le département), la commission chargée de
+Article premier5) Sous réserve de la ratification du Département de la santé,
+des régions et des sports (ci-après: le département), la commission chargée de
 l'administration de la Fondation des établissements cantonaux pour personnes
 âgées (ci-après: la fondation) fixe:
-– sur préavis du comité directeur de la fondation (ci-après: le comité), le
-nombre des employés nécessaires à la bonne marche de son
-administration et de chaque établissement pris en charge par la fondation;
+– sur préavis du comité directeur de la fondation (ci-après: le comité), le nombre
+des employés nécessaires à la bonne marche de son administration et de
+chaque établissement pris en charge par la fondation;
 – le traitement et le statut des employés susmentionnés, en se référant aux
 conditions générales de travail de l'Association neuchâteloise des
 établissements et maisons pour personnes âgées (ANEMPA).
 Art. 2 1Le secrétaire-comptable de la fondation et les directeurs ou directrices
-de chaque établissement sont engagés et licenciés par la commission, qui
-arrête leur traitement et leur statut, sous réserve de la ratification du
-département.
+de chaque établissement sont engagés et licenciés par la commission, qui arrête
+leur traitement et leur statut, sous réserve de la ratification du département.
 2
 
 Les employés supérieurs sont engagés et licenciés par le directeur ou la
@@ -60,9 +59,11 @@ RLN XVI 244
 2) RLN XVI 329; actuellement A du 11 mai 2001 (RSN 832.321)
 3) RSN 832.30
 4) RLN V 672; actuellement R du 21 août 2002 (RSN 832.301)
-5) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1er août 2013.
+5) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 1
 
@@ -74,16 +75,16 @@ congés hebdomadaires.
 
 II. Pensionnaires
 Art. 4 1Sauf cas exceptionnel, les établissements cantonaux pour personnes
-âgées sont destinés aux hommes âgés de plus de 65 ans et aux femmes
-âgées de plus de 62 ans.
+âgées sont destinés aux hommes âgés de plus de 65 ans et aux femmes âgées
+de plus de 62 ans.
 2
 
 La préférence est donnée aux personnes domiciliées dans le canton, puis aux
 ressortissants neuchâtelois domiciliés hors du canton.
 3
 
-A qualité égale, la préférence est donnée aux personnes de condition
-modeste qui n'ont pas de famille ou ne peuvent être convenablement logées et
+A qualité égale, la préférence est donnée aux personnes de condition modeste
+qui n'ont pas de famille ou ne peuvent être convenablement logées et
 entretenues par les personnes qui en ont l'obligation légale.
 Art. 5 1En principe, les établissements dépendant de la fondation sont mixtes.
 Suivant les besoins ou des circonstances particulières, la commission peut
@@ -92,8 +93,8 @@ femmes ou aux hommes.
 2
 
 Les personnes souffrant d'affections aiguës ou contagieuses et dont l'état de
-santé nécessite des soins spéciaux du ressort d'un hôpital, ne sont pas
-admises dans un établissement de la fondation.
+santé nécessite des soins spéciaux du ressort d'un hôpital, ne sont pas admises
+dans un établissement de la fondation.
 3
 
 Seuls les homes médicalisés de la fondation peuvent accueillir des personnes
@@ -104,8 +105,8 @@ Art. 6 La demande d'admission dans un établissement doit être adressée par
 accompagnée d'un certificat médical attestant que la personne inscrite ne
 souffre d'aucune maladie contagieuse et mentionnant notamment le résultat de
 l'examen radiologique des poumons.
-Art. 7 1Après enquête, le directeur ou la directrice sollicite le préavis du
-service de la santé publique, par son médecin cantonal, avant d'admettre le
+Art. 7 1Après enquête, le directeur ou la directrice sollicite le préavis du service
+de la santé publique, par son médecin cantonal, avant d'admettre le
 pensionnaire dans l'établissement.
 2
 
@@ -117,35 +118,36 @@ sur les établissements spécialisés pour personnes âgées (LESPA), du 21 mars
 1972 et de son règlement d'exécution (RE/LESPA), du 28 mai 1974, articles 12
 et 13. Les cas d'espèce sont examinés conformément à la décision du
 département, du 31 mai 1988, fixant les directives au service cantonal de la
-santé publique pour le traitement des dossiers de fiches de situation et le
-calcul de la réduction des prix de pension à accorder aux pensionnaires des
-homes et institutions dépendant du champ d'application de la LESPA.
+santé publique pour le traitement des dossiers de fiches de situation et le calcul
+de la réduction des prix de pension à accorder aux pensionnaires des homes et
+institutions dépendant du champ d'application de la LESPA.
+
+2
+
+832.322
 2
 
 Dans les établissements de la fondation, les prix de pension comprennent
 l'entretien complet, les soins médicaux courants, l'entretien de la garde-robe et
-2
-
-832.322
 les divers, à l'exclusion des frais extraordinaires, notamment ceux
 d'hospitalisation, de constitution d'une garde-robe, lunettes, dentiste, pédicure,
 coiffeur, etc. et, dans les homes simples de la fondation, des frais médicaux
-suivis qui restent à la charge du pensionnaire ou de la collectivité de droit
-public dont il ressort.
+suivis qui restent à la charge du pensionnaire ou de la collectivité de droit public
+dont il ressort.
 3
 
 Chaque pensionnaire doit disposer d'un montant minimum pour ses dépenses
-personnelles, fixé selon les critères appliqués par le service cantonal de la
-santé publique et ressortissant au régime des PC/AVS/AI. En cas de besoin, le
+personnelles, fixé selon les critères appliqués par le service cantonal de la santé
+publique et ressortissant au régime des PC/AVS/AI. En cas de besoin, le
 directeur ou la directrice facture ce minimum aux tiers garantissant le paiement
 de la pension.
 Art. 9 1Le prix de pension est dû même si le pensionnaire séjourne
 momentanément en dehors de l'établissement.
 2
 
-En cas de transfert dans un établissement hospitalier, il est dû un droit de
-garde du lit, dont le montant est fixé par la commission selon les normes
-prescrites par le département.
+En cas de transfert dans un établissement hospitalier, il est dû un droit de garde
+du lit, dont le montant est fixé par la commission selon les normes prescrites par
+le département.
 3
 
 Un établissement n'est pas tenu de réserver le lit d'un pensionnaire séjournant
@@ -177,8 +179,8 @@ par les pensionnaires. Cet inventaire est conservé dans le dossier de chacun
 des intéressés.
 2
 
-L'établissement n'est responsable que des valeurs déposées, contre
-quittance, entre les mains du directeur ou de la directrice.
+L'établissement n'est responsable que des valeurs déposées, contre quittance,
+entre les mains du directeur ou de la directrice.
 Art. 13 Le directeur ou la directrice peut allouer une modeste rétribution, en
 espèces ou en nature, aux pensionnaires qui rendent régulièrement des
 services en collaborant, dans la mesure de leurs forces et suivant leurs
@@ -205,11 +207,10 @@ Une décision analogue peut être prise lorsqu'un pensionnaire ne remplit plus
 les conditions prévues par les règlements en vigueur.
 
 III. Plaintes des pensionnaires et voies de recours
-Art. 17 Toute plainte d'un pensionnaire contre le directeur ou la directrice
-d'un établissement doit être adressée, par écrit, au comité qui statue après
-enquête.
-Art. 18 Sont réservées les voies de recours spéciales prévues, en cas de
-litige portant sur l'admission ou le renvoi d'un pensionnaire, par le règlement
+Art. 17 Toute plainte d'un pensionnaire contre le directeur ou la directrice d'un
+établissement doit être adressée, par écrit, au comité qui statue après enquête.
+Art. 18 Sont réservées les voies de recours spéciales prévues, en cas de litige
+portant sur l'admission ou le renvoi d'un pensionnaire, par le règlement
 d'exécution de la loi sur les établissements spécialisés pour personnes âgées,
 du 28 mai 1974.
 
