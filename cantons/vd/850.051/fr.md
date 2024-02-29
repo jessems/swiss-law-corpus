@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.051"
 title: "LOI sur l'action sociale vaudoise"
 lang: "fr"
-version: "2023-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a41f4977-437d-4ab5-b5db-077aed19c23f/html"
+version: "2024-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/850.051?id=8b71b9d3-03d0-4865-8475-19e60cc46a73"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21037"
 format: "portal-html"
 ---
@@ -136,7 +136,7 @@ décrète
 
 ###### Art. 11 Directives de financement[^17]
 
-<sup>1</sup> A défaut de contrat de prestations, le département émet des directives qui déterminent les modalités du subventionnement des frais de fonctionnement des autorités d'application.
+<sup>1</sup> A défaut de contrat de prestations, le département émet des directives qui déterminent les modalités du subventionnement des frais de fonctionnement et d'investissement des autorités d'application.
 
 ###### Art. 12 Informatique
 
@@ -478,6 +478,12 @@ décrète
 
 <sup>2</sup> …
 
+<sup>3</sup> Le délai de prescription de dix ans visé à l'alinéa 1 est interrompu :
+
+- a. à chaque compensation effectuée par prélèvement du forfait RI au sens de l'article 43a, alinéa 1 LASV ;
+- b. lorsque l'autorité prend une mesure tendant à fixer ou faire valoir sa créance et en informe le bénéficiaire ou une personne solidairement responsable avec lui ;
+- c. lorsqu'une poursuite pénale est introduite ensuite d'une prestation indûment perçue, notamment en cas d'escroquerie (article 146 CP) et d'obtention illicite de prestations (article 148a CP).
+
 ###### Art. 45 Sanctions[^45]
 
 <sup>1</sup> La violation par le bénéficiaire des obligations liées à l'octroi des prestations financières, intentionnelle ou par négligence, peut donner lieu à une réduction, voire à la suppression de l'aide.
@@ -726,7 +732,7 @@ décrète
 [^14]: Code civil suisse du 10 décembre 1907, RS 210
 [^15]: Historique: Modif. 1 du 24.01.2006 (Modification Al. 2; entrée en vigueur au 01.05.2006) / Modif. 11 du 29.05.2012 (Modification Al. 1 b; entrée en vigueur au 01.01.2013) / Modif. 12 du 07.06.2016 (Introduction Al. 1 d; entrée en vigueur au 01.01.2017)
 [^16]: Loi fédérale du 26.09.2014 sur les personnes et les institutions suisses à l'étranger (RS 195.1)
-[^17]: Historique: Modif. 16 du 12.12.2023 (Modification Al. 1; entrée en vigueur au 01.03.2024; Introduction Art. 44, Al. 3; entrée en vigueur au 01.03.2024)
+[^17]: Historique: Modif. 16 du 12.12.2023 (Modification Al. 1; entrée en vigueur au 01.03.2024)
 [^18]: Historique: Modif. 12 du 07.06.2016 (Abrogation Art. 15; entrée en vigueur au 01.01.2017)
 [^19]: Historique: Modif. 6 du 06.10.2009 (Modification Al. 2; entrée en vigueur au 01.01.2010) / Modif. 10 du 13.12.2011 (Modification Al. 2; entrée en vigueur au 01.01.2012)
 [^20]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
