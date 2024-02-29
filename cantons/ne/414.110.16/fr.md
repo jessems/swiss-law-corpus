@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.16"
 title: "Règlement concernant la filière menant au certificat d’école de culture générale et à la maturité spécialisée"
 lang: "fr"
-version: "2023-08-14"
-source: "https://www.lexfind.ch/tolv/232273/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238564/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10149"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Règlement
 concernant la filière menant au certificat d’école de
 culture générale et à la maturité spécialisée
 
-État en
-août 2023
+État au
+1er mars 2024
 
 La conseillère d'État, cheffe du Département de la formation, de la digitalisation
 et des sports de la République et Canton de Neuchâtel,
@@ -75,10 +75,10 @@ FO 2023 No 3
 Autorité de
 surveillance
 
-Art. 4 1Sous réserve des compétences du Conseil d'État, le Département de la
-formation, de la digitalisation et des sports (ci-après : le Département) exerce
-les attributions concernant le CECG et le certificat MS par l'intermédiaire du
-service des formations postobligatoires et de l'orientation (ci-après : le Service).
+Art. 42) 1Sous réserve des compétences du Conseil d'État, le Département de
+la formation, des finances et de la digitalisation (DFFD) (ci-après : le
+Département) exerce les attributions concernant le CECG et le certificat MS par
+l'intermédiaire du service des formations postobligatoires et de l'orientation (ciaprès : le Service).
 2
 
 Demeurent également réservées les compétences de la commission cantonale
@@ -135,6 +135,17 @@ Cette taxe est facturée à l'inscription ou en début d'année scolaire et n’
 remboursée en cas de renonciation à la formation.
 2
 
+2)
+
+2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
+
+414.110.16
 Déroulement
 général
 
@@ -144,13 +155,10 @@ plan d’études) et fait l'objet de directives du LJP pour le surplus.
 S’agissant de la formation en CECG, les élèves suivent un tronc commun les
 deux premières années puis lors de la 3ème année, elles ou ils choisissent un
 domaine professionnel ; l’admission est soumise à conditions. Seuls les
-2
-
-2
-
-414.110.16
 domaines arts et design ainsi que musique ont des cours spécifiques liés au
 domaine professionnel dès la 1ère année.
+2
+
 3
 
 Les élèves effectuent pendant les deux premières années de formation au
@@ -207,6 +215,10 @@ b) comptabiliser 26 points dans les 5 disciplines à niveaux du cycle 3.
 Sont admis-es comme élèves régulières ou réguliers les élèves promu-e-s en
 fin de 11ème, pendant l’année civile en cours ou précédente, et qui remplissent
 les exigences suivantes :
+
+3
+
+414.110.16
 a) avoir suivi l’anglais pendant toute la 11ème ;
 b) comptabiliser 26 points dans les 5 disciplines à niveaux du cycle 3 en fin de
 11ème.
@@ -215,9 +227,6 @@ si elles ne sont pas remplies, l’élève ne peut être admis-e en fin d’ann�
 réserve de l’article 14.
 3
 
-3
-
-414.110.16
 Pondération
 
 Inscription et
@@ -288,6 +297,9 @@ de prolonger le statut provisoire de 6 mois si les conditions de promotion ne so
 pas atteintes pour des raisons de maîtrise de la langue d’enseignement.
 2
 
+4
+
+414.110.16
 3
 
 Le statut provisoire implique que les conditions de promotion doivent être
@@ -295,10 +307,6 @@ atteintes à la fin du premier semestre pour pouvoir continuer le cursus. En cas
 de non-atteinte des conditions, l’élève doit en principe quitter l’école et ne peut
 pas se présenter dans une formation présentant des conditions d’accès au
 moins équivalentes.
-
-4
-
-414.110.16
 Les conditions d’accès pour les élèves issu-e-s d’une école privée suisse sont
 définies dans une directive du Département.
 4
@@ -368,6 +376,9 @@ notation
 
 Art. 22 1Toutes les disciplines qui figurent au plan d'études font l'objet d'une
 évaluation continue au moyen de notes.
+5
+
+414.110.16
 2
 
 L'échelle de notes s'étend de 1 à 6, 6 étant la note maximale. La note 4
@@ -375,12 +386,10 @@ correspond à une évaluation satisfaisant aux exigences juste suffisantes.
 Regroupements
 de disciplines
 
-5
-
-414.110.16
 Art. 23 Certaines disciplines font l’objet d’un regroupement pour chaque degré
 et chaque domaine professionnel. Les différents regroupements sont présentés
 dans l’annexe 2 du plan études.
+
 Calcul des
 moyennes
 
@@ -446,16 +455,16 @@ d’admission pour
 le domaine
 pédagogie
 
+6
+
 Art. 28 En sus des conditions de promotion et afin d’être admis-es en 3ème
 année dans le domaine professionnel pédagogie, les élèves doivent satisfaire
 aux conditions cumulatives suivantes en fin de 2ème année du CECG :
+
+414.110.16
 a) obtenir une moyenne de français égale ou supérieure à 4,5 ;
 b) obtenir une moyenne en mathématiques et en allemand égale ou supérieure
 à 4.0 ;
-
-6
-
-414.110.16
 c) avoir un minimum de 8 points en additionnant les moyennes des
 regroupements “biologie, chimie, physique" et "histoire, géographie, civisme
 et économie, droit et société " ;
@@ -521,12 +530,12 @@ Sauf circonstances exceptionnelles, la durée des études ne peut pas excéder
 cinq ans.
 Retrait
 
-Art. 34 Tout retrait pendant la formation est en principe considéré comme un
-échec de l'année en cours.
-
 7
 
 414.110.16
+Art. 34 Tout retrait pendant la formation est en principe considéré comme un
+échec de l'année en cours.
+
 Section 3 : Examens et conditions de réussite
 Admission aux
 examens
@@ -591,14 +600,15 @@ regroupement type B "philosophie, éthique, psychologie" ;
 regroupement type B "dessin, créativité, histoire de l'art, éducation
 musicale" ;
 - regroupement type B "expression, éducation physique et sportive".
-d) en sus pour le domaine professionnel travail social :
-- français ;
-- regroupement type B "mathématiques / comptabilité" ;
+
 8
 
 414.110.16
+d) en sus pour le domaine professionnel travail social :
 -
 
+français ;
+regroupement type B "mathématiques / comptabilité" ;
 regroupement type B "biologie / chimie / physique" ;
 regroupement type B "philosophie, éthique / sociologie" ;
 psychologie ;
@@ -652,8 +662,6 @@ domaines
 professionnels
 
 Domaine
-professionnel
-pédagogie
 
 Type d'examens
 écrit
@@ -684,26 +692,28 @@ x
 
 pédagogie
 
-x
-
-histoire, géographie,
-civisme
-
-x
-
 pratique
-
-ou
-psychologie
 
 x
 
 9
 
 414.110.16
+professionnel
+pédagogie
+
+histoire, géographie,
+civisme
+
+x
+
+ou
+psychologie
 Domaine
 professionnel
 santé
+
+x
 
 biologie,
 
@@ -765,8 +775,11 @@ civisme
 ou
 psychologie
 
+10
+
 x
 
+414.110.16
 instrument principal
 
 Domaine
@@ -792,9 +805,6 @@ Chaque note est exprimée au demi-point ou à l’entier.
 
 3
 
-10
-
-414.110.16
 Quand l'examen est composé d'un écrit et d'un oral ou d’une partie pratique, la
 note d'examen est la moyenne arithmétique non arrondie des deux examens.
 4
@@ -832,11 +842,13 @@ demi-point ou à l'entier.
 Dans les regroupements de type B, la note de regroupement correspond à la
 pondération des notes des disciplines après examens ; elle est calculée au
 prorata du nombre d’heures enseignées.
-Moyenne générale Art. 41 La moyenne générale est calculée sur l'ensemble des notes finales des
+Moyenne générale Art. 41
 finale
-disciplines ou des regroupements figurant sur le CECG conformément à l'article
 
+La moyenne générale est calculée sur l'ensemble des notes finales des
+disciplines ou des regroupements figurant sur le CECG conformément à l'article
 24, alinéa 4.
+
 Conditions de
 réussite
 
@@ -845,6 +857,9 @@ conditions cumulatives suivantes :
 a) une moyenne générale finale égale ou supérieure à 4,0 ;
 b) pas plus de trois moyennes de disciplines ou regroupements insuffisantes
 après les combinaisons prévues à l’article 24 alinéa 3 ;
+11
+
+414.110.16
 c) une somme des écarts entre les notes insuffisantes
 combinaisons et la note 4,0 inférieure ou égale à 2,0 ;
 
@@ -861,10 +876,6 @@ b) les données personnelles de la ou du titulaire ;
 c) la mention indiquant que le CECG est reconnu à l'échelon national ;
 d) l'indication du ou des domaine(s) professionnel(s) choisi(s) ;
 e) la validation et l'appréciation des disciplines de formation générale ;
-
-11
-
-414.110.16
 f) la validation et l'appréciation des disciplines en relation avec le domaine
 professionnel ;
 g) le sujet et l'évaluation du travail personnel ;
@@ -906,6 +917,10 @@ professionnel différent de celui de leur CECG, l’école peut exiger des élè
 résultats minimaux au CECG, des stages professionnels et/ou linguistiques ainsi
 que des compléments de formation pouvant également faire l'objet d'un examen.
 Les conditions sont fixées dans une directive du LJP.
+
+12
+
+414.110.16
 Contenus
 généraux
 
@@ -928,9 +943,6 @@ b) des cours théoriques et pratiques validés selon les critères définis par 
 directive du LJP ;
 c) des stages pratiques validés selon les critères définis par une directive du
 LJP ;
-12
-
-414.110.16
 d) un travail de maturité en lien avec le domaine santé, selon les critères définis
 dans une directive du LJP.
 3
@@ -980,10 +992,12 @@ Dispense
 
 Art. 49 Les élèves admis-es dans le domaine professionnel pédagogie et qui
 sont au bénéfice d'un certificat de langue de niveau B2 au moins peuvent être
+13
+
+414.110.16
 exempté-e-s de l'examen correspondant, sur décision de la direction. Les
 résultats attestés par le diplôme de langue sont convertis en note d’examen
 selon une directive du LJP.
-
 Fraude durant les
 examens
 
@@ -998,9 +1012,6 @@ si les conditions cumulatives suivantes sont remplies :
 a) le total des points de français, allemand, mathématiques, sciences
 expérimentales, sciences humaines et du travail de maturité est égal au
 moins à 24 ;
-13
-
-414.110.16
 b) le total des points des branches citées en a) et l'anglais est égal au moins à
 28 ;
 c) ne pas avoir plus de deux notes inferieures à 4.0 dans les branches citées en
@@ -1048,8 +1059,11 @@ maturité spécialisé a) les données personnelles de la ou du titulaire ;
 Indications figurant
 
 b) le nom de l’école et du canton siège de l’école ;
-c) le domaine professionnel choisi ;
 
+14
+
+414.110.16
+c) le domaine professionnel choisi ;
 d) la validation et l’appréciation des disciplines de formation générale ;
 e) la validation et l’appréciation des disciplines spécifiques au domaine
 professionnel ;
@@ -1060,9 +1074,7 @@ i) selon le domaine professionnel, la validation des stages pratiques et/ou des
 cours théoriques ou les résultats d'examen ;
 j) la signature de la direction du LJP et du Département, ainsi que le lieu et la
 date.
-14
 
-414.110.16
 CHAPITRE 5
 Dispositions finales
 Recours
@@ -1073,11 +1085,11 @@ digitalisation et des sports.
 2
 
 Le recours doit être adressé par écrit conformément à la loi sur la procédure et
-la juridiction administratives, du 27 juin 19792).
+la juridiction administratives, du 27 juin 19793).
 Abrogation
 
 Art. 55 Le présent règlement abroge le règlement de la filière de culture
-générale et maturité spécialisée, du 27 mai 20163).
+générale et maturité spécialisée, du 27 mai 20164).
 
 Disposition
 transitoire
@@ -1098,8 +1110,8 @@ Art. 57 1Le présent règlement entre en vigueur au début de l'année scolaire
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-2)
 3)
+4)
 
 RSN 152.130
 FO 2016 N° 22
