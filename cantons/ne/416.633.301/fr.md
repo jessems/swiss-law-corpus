@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.633.301"
 title: "Arrêté relatif à la reconnaissance des titres délivrés par la Haute école pédagogique BEJUNE"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/222555/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238665/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10435"
 format: "pdf"
 ---
@@ -19,12 +19,11 @@ relatif à la reconnaissance des titres délivrés par la Haute
 école pédagogique BEJUNE
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le concordat intercantonal créant une Haute école pédagogique commune
-aux cantons de Berne, du Jura et de Neuchâtel (HEP-BEJUNE), du 5 juin
-2000;
+aux cantons de Berne, du Jura et de Neuchâtel (HEP-BEJUNE), du 5 juin 2000;
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
 vu la loi sur la Haute école pédagogique (HEP-BEJUNE), du 21 juin 20002);
 sur la proposition du conseiller d'Etat, chef du Département de l'instruction
@@ -37,7 +36,7 @@ sont reconnus pour l'enseignement dans le canton de Neuchâtel.
 Art. 2 Les porteurs de tels titres sont autorisés à participer de plein droit aux
 procédures d'offre publique d'emploi relatives à des postes d'enseignement
 dans une école neuchâteloise.
-Art. 33) 1Le Département de la formation, de la digitalisation et des sports est
+Art. 33) 1Le Département de la formation, des finances et de la digitalisation est
 chargé de l'exécution du présent arrêté qui entre en vigueur immédiatement.
 2
 
@@ -49,8 +48,8 @@ FO 2003 No 24
 2) RSN 416.633.3
 3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 1
