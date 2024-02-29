@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "660.1"
 title: "Arrêté concernant la répartition de la dîme de l’alcool"
 lang: "fr"
-version: "2021-11-17"
-source: "https://www.lexfind.ch/tolv/213424/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238615/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33814"
 format: "pdf"
 ---
@@ -16,6 +16,9 @@ novembre
 
 Arrêté
 concernant la répartition de la dîme de l’alcool (ARDîme)
+
+État au
+1er mars 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu l'article 131, alinéa 3, de la Constitution fédérale, du 29 mai 18741) ;
@@ -104,19 +107,20 @@ partenaires actifs dans le domaine de l'addiction ou d’autres domaines,
 susceptibles d'apporter un éclairage utile sur les demandes.
 Décision
 
-Art. 7 1Le service rend les décisions en matière d’aide financière ne dépassant
-pas 100'000 francs.
+Art. 74) 1Le service rend les décisions en matière d’aide financière ne
+dépassant pas 100'000 francs.
 2
 
-Le Département des finances et de la santé (ci-après : le département) rend les
-décisions en matière d’aide financière dépassant le montant mentionné à l’alinéa
-précédent et lorsque le service entend s’écarter du préavis du groupe de travail.
+Le Département de la formation, des finances et de la digitalisation (ci-après :
+le département) rend les décisions en matière d’aide financière dépassant le
+montant mentionné à l’alinéa précédent et lorsque le service entend s’écarter du
+préavis du groupe de travail.
 Voies de droit
 
 Art. 8 Les décisions du service et du département sont susceptibles de recours
 conformément à la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 19794), et la loi sur l'organisation du Conseil d'État et de
-l'administration cantonale (LCE), du 22 mars 19835).
+du 27 juin 19795), et la loi sur l'organisation du Conseil d'État et de
+l'administration cantonale (LCE), du 22 mars 19836).
 
 Utilisation des
 aides financières
@@ -138,9 +142,16 @@ Il sera publié dans la Feuille officielle et inséré au Recueil systématique 
 législation neuchâteloise.
 
 4)
+
 5)
+6)
 
 2
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 RSN 152.130
 RSN 152.100
