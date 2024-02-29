@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "610.11"
 title: "LOI sur les finances"
 lang: "fr"
-version: "2014-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1cc2532e-5991-4887-b760-ca1154ebc43b/html"
+version: "2024-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/610.11?id=dd5e9f93-2be9-407c-85ec-e667ab4a151e"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19329"
 format: "portal-html"
 ---
@@ -138,7 +138,7 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat décide :
 
-- a. de l'acquisition et de l'aliénation d'éléments du patrimoine financier et administratif dont la valeur vénale est égale ou inférieure à un million de francs, sous réserve de l'article 10, lettre b ; lorsque cette valeur est inférieure ou égale à 200'000 francs, le Conseil d'Etat peut déléguer sa compétence à un chef de département ;
+- a. de l'acquisition et de l'aliénation d'éléments du patrimoine financier et administratif dont la valeur vénale est égale ou inférieure à un million de francs, sous réserve de l'article 10, lettre b ; lorsque cette valeur est inférieure ou égale à 200'000 francs, le Conseil d'Etat peut déléguer sa compétence à un département avec une faculté de sous-délégation ;
 - b. des dépassements du montant total du budget d'investissement dans les limites fixées à l'article 36, alinéa 5 ;
 - c. de l'enregistrement dans le compte de résultat extraordinaire des opérations portant sur un montant supérieur à 100'000 francs. Il en informe la Commission des finances lors de la présentation des comptes de l'Etat ;
 - d. de la création de financements spéciaux, fonds, dons et legs portés au bilan de l'Etat ;
