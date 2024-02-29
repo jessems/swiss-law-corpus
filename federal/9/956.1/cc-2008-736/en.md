@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/736"
 title: "Federal Act of 22 June 2007 on the Swiss Financial Market Supervisory Authority (Financial Market Supervision Act, FINMASA)"
 short: "FINMASA"
 lang: "en"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2008-736-20240101-en-xml-2.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20240301/en/xml/fedlex-data-admin-ch-eli-cc-2008-736-20240301-en-xml-6.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on the Swiss Financial Market Supervisory Authority
 
 (Financial Market Supervision Act, FINMASA)
 
-of 22 June 2007 (Status as of 1 January 2024)
+of 22 June 2007 (Status as of 1 March 2024)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -57,18 +57,18 @@ The Confederation shall create an authority for the supervision of the financial
 The following are subject to financial market supervision:
 
 - a. persons and entities that under the financial market acts require to be licensed recognised, or registered by the Financial Market Supervisory Authority; and
-- b. collective capital investments;
-- c.[^17] ...
+- b.[^17] collective capital investments under the Collective Investment Schemes Act of 23 June 2006[^18] that have been or must be licensed or approved;
+- c.[^19] ...
 
-###### Art. 4[^18] Objectives of financial market supervision
+###### Art. 4[^20] Objectives of financial market supervision
 
 In accordance with the financial market acts, financial market supervision has the objectives of protecting creditors, investors, and insured persons as well as ensuring the proper functioning of the financial market. It thus contributes to sustaining the reputation, competitiveness and sustainability of Switzerland’s financial centre.
 
-# Title 2 Financial Market Supervisory Authority[^19]
+# Title 2 Financial Market Supervisory Authority[^21]
 
-## Chapter 1 General Provisions[^20]
+## Chapter 1 General Provisions[^22]
 
-###### Art. 5[^21] Legal form, seat and name
+###### Art. 5[^23] Legal form, seat and name
 
 <sup>1</sup> The authority that supervises the financial market is a public law institution with its own legal personality and official seat in Bern.
 
@@ -93,18 +93,18 @@ FINMA exercises its regulatory powers by issuing:
 
 <sup>2</sup>
 
-It issues ordinances and circulars only to the extent required for the purposes of supervision, limiting itself as far as possible to the definition of principles. In doing so, it takes account of overriding federal law and in particular of:[^22]
+It issues ordinances and circulars only to the extent required for the purposes of supervision, limiting itself as far as possible to the definition of principles. In doing so, it takes account of overriding federal law and in particular of:[^24]
 
 - a. the costs that the supervised persons and entities incur due to regulation;
 - b. the effect that regulation has on competition, innovative ability and the international competitiveness of Switzerland’s financial centre;
-- c.[^23] the different sizes, complexities, structures, business activities and risks of the supervised persons and entities; and
+- c.[^25] the different sizes, complexities, structures, business activities and risks of the supervised persons and entities; and
 - d. the international minimum standards.
 
 <sup>3</sup> It supports self-regulation and may recognise and implement the same as a minimum standard within terms of its supervisory powers.
 
 <sup>4</sup> It provides for a transparent regulatory process and the appropriate participation of the parties concerned.
 
-<sup>5</sup> It issues guidelines on the implementation of these principles. In doing so, it acts in agreement with the Federal Department of Finance (FDF)[^24].
+<sup>5</sup> It issues guidelines on the implementation of these principles. In doing so, it acts in agreement with the Federal Department of Finance (FDF)[^26].
 
 ## Chapter 2 Organisation
 
@@ -137,7 +137,7 @@ The Board of Directors is the strategic management body of FINMA. It has the fol
 
 <sup>2</sup> It comprises seven to nine expert members, who are independent of the supervised persons and entities. The Board of Directors is appointed for a term of office of four years; each member may be reappointed twice.
 
-<sup>3</sup> The Federal Council appoints the Board of Directors. In doing so, it must ensure the appropriate representation of both genders. It appoints the Chair and the Vice-Chair. It determines the level of remuneration. Article 6*a* of the Federal Personnel Act of 24 March 2000[^25] applies by analogy.
+<sup>3</sup> The Federal Council appoints the Board of Directors. In doing so, it must ensure the appropriate representation of both genders. It appoints the Chair and the Vice-Chair. It determines the level of remuneration. Article 6*a* of the Federal Personnel Act of 24 March 2000[^27] applies by analogy.
 
 <sup>4</sup> The Chair may not carry out any other economic activity nor hold any federal or cantonal office unless this is in the interest of the fulfilment of the tasks of FINMA.
 
@@ -167,11 +167,11 @@ It has the following tasks in particular:
 
 The Federal Audit Office is the external auditor and provides the Board of Directors and the Federal Council with a report on the result of its audit*.*
 
-###### Art. 13[^26] Staff
+###### Art. 13[^28] Staff
 
 <sup>1</sup> The employment of FINMA staff is governed by public law.
 
-<sup>2</sup> Article 6*a* of the Federal Personnel Act of 24 March 2000[^27] applies by analogy.
+<sup>2</sup> Article 6*a* of the Federal Personnel Act of 24 March 2000[^29] applies by analogy.
 
 <sup>3</sup> The occupational pension scheme for the staff is governed by the legislation on the Federal Pension Fund.
 
@@ -184,14 +184,14 @@ The Board of Directors regulates in an ordinance:
 
 <sup>5</sup> The Board of Directors shall submit the ordinance to the Federal Council for approval.
 
-**Art. 13**a[^28] Data processing
+###### Art. 13a[^30] Data processing
 
 <sup>1</sup>
 
-FINMA shall process, in hard copy or in one or more information systems, the data on its employees and on job applicants necessary for performing the tasks in accordance with this Act. It may delegate the processing to a processor. The data processed relate in particular to:[^29]
+FINMA shall process, in hard copy or in one or more information systems, the data on its employees and on job applicants necessary for performing the tasks in accordance with this Act. It may delegate the processing to a processor. The data processed relate in particular to:[^31]
 
-- a.[^30] the application process;
-- a<sup>bis</sup>.[^31] creating, executing and terminating an employment relationship;
+- a.[^32] the application process;
+- a<sup>bis</sup>.[^33] creating, executing and terminating an employment relationship;
 - b. personnel and wage management;
 - c. personnel development;
 - d. performance appraisal;
@@ -199,7 +199,7 @@ FINMA shall process, in hard copy or in one or more information systems, the dat
 
 <sup>2</sup>
 
-It may process the following data pertaining to its employees necessary for performing the tasks set out in paragraph 1, including sensitive personal data:[^32]
+It may process the following data pertaining to its employees necessary for performing the tasks set out in paragraph 1, including sensitive personal data:[^34]
 
 - a. personal details;
 - b. state of health details with regard to working ability;
@@ -225,7 +225,7 @@ It shall issue implementing regulations with regard to:
 
 <sup>3</sup> The staff and the individual members of the management bodies of FINMA may not without authorisation from FINMA disclose in evidentiary hearings and in court proceedings as parties, witnesses or expert witnesses matters that have come to their knowledge in the course of their duties and that relate to their official tasks.
 
-<sup>4</sup> Official secrecy applies to all FINMA agents (audit agents, investigating agents, restructuring agents, liquidators, administrators in bankruptcy).[^33]
+<sup>4</sup> Official secrecy applies to all FINMA agents (audit agents, investigating agents, restructuring agents, liquidators, administrators in bankruptcy).[^35]
 
 ### Section 2 Funding and Financial Budget
 
@@ -235,15 +235,15 @@ It shall issue implementing regulations with regard to:
 
 <sup>2</sup>
 
-The supervision charge in accordance with paragraph 1 is assessed according to the following criteria:[^34]
+The supervision charge in accordance with paragraph 1 is assessed according to the following criteria:[^36]
 
-- a.[^35] ...
-- a<sup>bis</sup>.[^36] For supervised persons and entities under Article 1*a* of the Banking Act of 8 November 1934<sup>[^37]</sup>, Article 2 paragraph 1 letter e of the Financial Institutions Act of 15 June 2018[^38] and the Mortgage Bond Act of 25 June 1930[^39], on the basis of the balance sheet total and securities turnover; for supervised persons and entities under Article 2 paragraph 1 letters c and d of the Financial Institutions Act on the basis of the amount of assets managed, the gross earnings and the size of the undertaking; for supervised persons and entities under Article 1*b* of the Banking Act, on the basis of the balance sheet total and the gross earnings.
-- a<sup>ter</sup>.[^40] For supervised persons and entities under the Financial Market Infrastructure Act of 19 June 2015[^41], on the basis of the balance sheet total and securities turnover, or gross earnings if no securities are transacted.
-- b. For supervised persons and entities under the Collective Investment Schemes Act of 23 June 2006[^42], on the basis of the amount of assets managed, the gross earnings and the size of the undertaking.
-- c.[^43] For insurance institutions under the Insurance Supervision Act of 17 December 2004[^44] (IOA), on the basis of their share of the total premium income for all insurance institutions; for insurance groups and conglomerates under the IOA, on the basis of their share of the total number of legal entities with their own legal personality that belong to a group or conglomerate; for independent insurance agents under Article 41 paragraph 1 IOA, on the basis of their number and the size of the undertaking.
-- d.[^45] For self-regulatory organisations under the Anti-Money Laundering Act of 10 October 1997[^46] (AMLA), on the basis of the gross earnings and number of members;
-- e.[^47] For a supervisory organisation in accordance with Title 3, the share accounted for by its supervised persons and entities with regard to the total number of supervised persons and entities of all supervisory organisations is decisive; the supervision fee also covers the costs that FINMA incurs that are caused by supervised persons and entities and which are not covered by other charges.
+- a.[^37] ...
+- a<sup>bis</sup>.[^38] For supervised persons and entities under Article 1*a* of the Banking Act of 8 November 1934<sup>[^39]</sup>, Article 2 paragraph 1 letter e of the Financial Institutions Act of 15 June 2018[^40] and the Mortgage Bond Act of 25 June 1930[^41], on the basis of the balance sheet total and securities turnover; for supervised persons and entities under Article 2 paragraph 1 letters c and d of the Financial Institutions Act on the basis of the amount of assets managed, the gross earnings and the size of the undertaking; for supervised persons and entities under Article 1*b* of the Banking Act, on the basis of the balance sheet total and the gross earnings.
+- a<sup>ter</sup>.[^42] For supervised persons and entities under the Financial Market Infrastructure Act of 19 June 2015[^43], on the basis of the balance sheet total and securities turnover, or gross earnings if no securities are transacted.
+- b. For supervised persons and entities under the Collective Investment Schemes Act of 23 June 2006[^44], on the basis of the amount of assets managed, the gross earnings and the size of the undertaking.
+- c.[^45] For insurance institutions under the Insurance Supervision Act of 17 December 2004[^46] (IOA), on the basis of their share of the total premium income for all insurance institutions; for insurance groups and conglomerates under the IOA, on the basis of their share of the total number of legal entities with their own legal personality that belong to a group or conglomerate; for independent insurance agents under Article 41 paragraph 1 IOA, on the basis of their number and the size of the undertaking.
+- d.[^47] For self-regulatory organisations under the Anti-Money Laundering Act of 10 October 1997[^48] (AMLA), on the basis of the gross earnings and number of members;
+- e.[^49] For a supervisory organisation in accordance with Title 3, the share accounted for by its supervised persons and entities with regard to the total number of supervised persons and entities of all supervisory organisations is decisive; the supervision fee also covers the costs that FINMA incurs that are caused by supervised persons and entities and which are not covered by other charges.
 
 <sup>3</sup> The Federal Council may provide for the apportionment of the supervision fee into a fixed basic fee and a variable supplementary fee.
 
@@ -277,7 +277,7 @@ FINMA shall within a reasonable time form reserves for the exercise of its super
 
 ###### Art. 19 Liability
 
-<sup>1</sup> The liability of FINMA, its management bodies, its staff and FINMA agents is governed by the Government Liability Act of 14 March 1958[^48], subject to paragraph 2 below.[^49]
+<sup>1</sup> The liability of FINMA, its management bodies, its staff and FINMA agents is governed by the Government Liability Act of 14 March 1958[^50], subject to paragraph 2 below.[^51]
 
 <sup>2</sup>
 
@@ -330,7 +330,7 @@ It does not provide information on individual proceedings, unless there is a par
 
 <sup>4</sup> FINMA takes account of the personality rights of those concerned in all its information activities. Personal data may be published in electronic or printed form.
 
-###### Art. 23[^50] Data processing
+###### Art. 23[^52] Data processing
 
 <sup>1</sup> As part of its supervisory activity under this Act and the financial market acts, FINMA may process personal data or have personal data processed, including sensitive personal data.
 
@@ -345,11 +345,11 @@ It may do this in particular for the purpose of:
 - e. assessing the conduct of a person acting for a supervised person or entity or in the financial market; or
 - f. national and international administrative assistance and mutual legal assistance.
 
-<sup>3</sup> In the case of data processing for the purpose specified in paragraph 2 letter e, it is authorised to carry out profiling, including high-risk profiling as defined in the Data Protection Act of 25 September 2020[^51].
+<sup>3</sup> In the case of data processing for the purpose specified in paragraph 2 letter e, it is authorised to carry out profiling, including high-risk profiling as defined in the Data Protection Act of 25 September 2020[^53].
 
 <sup>4</sup> It shall regulate the details.
 
-###### Art. 23a[^52] Public directory
+###### Art. 23a[^54] Public directory
 
 Die FINMA shall maintain a directory of the supervised persons and entities. This directory is accessible to the public in electronic form.
 
@@ -357,24 +357,24 @@ Die FINMA shall maintain a directory of the supervised persons and entities. Thi
 
 ### Section 1 Audit
 
-###### Art. 24[^53] Principle
+###### Art. 24[^55] Principle
 
 <sup>1</sup>
 
 In accordance with the financial market acts (Art. 1 para. 1), FINMA carries out the audit either itself or arranges for it to be carried out:
 
-- a. by licensed audit companies appointed by the supervised persons and entities and der Federal Audit Oversight Authority under Article 9*a* des Auditor Oversight Act of 16 December 2005[^54]; or
+- a. by licensed audit companies appointed by the supervised persons and entities and der Federal Audit Oversight Authority under Article 9*a* des Auditor Oversight Act of 16 December 2005[^56]; or
 - b. audit agents in accordance with Article 24*a*.
 
 <sup>2</sup> The audit relates in particular to the risks that supervised persons and entities may pass on to creditors, investors, insured persons or to the proper function of the financial markets. Duplication of auditing work must be avoided as far as possible.
 
-<sup>3</sup> Article 730*b* paragraph 2 of the Code of Obligations[^55] applies by analogy to the preservation of confidentiality by audit companies.
+<sup>3</sup> Article 730*b* paragraph 2 of the Code of Obligations[^57] applies by analogy to the preservation of confidentiality by audit companies.
 
 <sup>4</sup> In relation to audits under paragraph 1 letter a, the Federal Council regulates the main aspects of the content and conduct of the audit and the form of the report. It may authorise FINMA to issue implementing provisions on technical matters.
 
 <sup>5</sup> The supervised persons and entities bear the costs of the audit.
 
-###### Art. 24a[^56] Audit agents
+###### Art. 24a[^58] Audit agents
 
 <sup>1</sup> FINMA may instruct an independent and suitably qualified person to conduct audits of supervised persons and entities.
 
@@ -382,17 +382,17 @@ In accordance with the financial market acts (Art. 1 para. 1), FINMA carries out
 
 <sup>3</sup> The supervised persons and entities bear the agent’s costs.
 
-###### Art. 25[^57] Duties of the audited supervised persons and entities
+###### Art. 25[^59] Duties of the audited supervised persons and entities
 
 <sup>1</sup> Where an audit company is appointed or if FINMA appoints an audit agent, the supervised persons and entities must provide them with all information and documents that are required to carry out their tasks.
 
 <sup>2</sup> The supervised person or entity must notify FINMA of its choice of audit company.
 
-###### Art. 26[^58]
+###### Art. 26[^60]
 
 ###### Art. 27 Reporting and measures
 
-<sup>1</sup> The audit company provides FINMA with a report on its audits. The audit company provides the supreme management body of the audited supervised person or entity with a copy of the report.[^59]
+<sup>1</sup> The audit company provides FINMA with a report on its audits. The audit company provides the supreme management body of the audited supervised person or entity with a copy of the report.[^61]
 
 <sup>2</sup> If it identifies violations of supervisory provisions or other irregularities, it shall give the audited supervised person or entity an appropriate period to restore compliance with the law. If the period is not complied with, it informs FINMA.
 
@@ -400,11 +400,11 @@ In accordance with the financial market acts (Art. 1 para. 1), FINMA carries out
 
 ###### Art. 28 Supervision of the audit companies
 
-<sup>1</sup> ...[^60]
+<sup>1</sup> ...[^62]
 
-<sup>2</sup> FINMA and the Federal Audit Oversight Authority provide each other with all the information and documents that each need to enforce the relevant legislation.[^61]
+<sup>2</sup> FINMA and the Federal Audit Oversight Authority provide each other with all the information and documents that each need to enforce the relevant legislation.[^63]
 
-###### Art. 28a[^62] Appointment and change of the audit company
+###### Art. 28a[^64] Appointment and change of the audit company
 
 <sup>1</sup> Two different audit companies must be instructed for the audit under the licensing procedure and the other audits.
 
@@ -418,7 +418,7 @@ In accordance with the financial market acts (Art. 1 para. 1), FINMA carries out
 
 <sup>1</sup> The supervised persons and entities, their audit companies and auditors as well as persons or companies that are qualified investors or that have a substantial participation in the supervised persons and entities must provide FINMA with all information and documents that it requires to carry out its tasks.
 
-<sup>2</sup> The supervised persons and entities and the audit companies that conduct audits of them must also immediately report to FINMA any incident that is of substantial importance to the supervision.[^63]
+<sup>2</sup> The supervised persons and entities and the audit companies that conduct audits of them must also immediately report to FINMA any incident that is of substantial importance to the supervision.[^65]
 
 ###### Art. 30 Notice of the opening of proceedings
 
@@ -428,13 +428,13 @@ Where there are indications of violations of supervisory provisions and if FINMA
 
 <sup>1</sup> Where a supervised person or entity violates the provisions of this Act or of a financial market act or if there are any other irregularities, FINMA shall ensure the restoration of compliance with the law.
 
-<sup>2</sup> Where the rights of clients appear to be jeopardised, FINMA may require the supervised persons or entities to provide collateral.[^64]
+<sup>2</sup> Where the rights of clients appear to be jeopardised, FINMA may require the supervised persons or entities to provide collateral.[^66]
 
-###### Art. 32 Declaratory ruling and substitute performance[^65]
+###### Art. 32 Declaratory ruling and substitute performance[^67]
 
 <sup>1</sup> Where the proceedings reveal that the supervised person or entity has seriously violated supervisory provisions, but there is no longer a need to order measures to restore compliance with the law, FINMA may issue a declaratory ruling.
 
-<sup>2</sup> If an enforceable ruling from FINMA is not observed within the set deadline after a prior warning, FINMA may perform the required act itself or have it performed at the expense of the defaulting party.[^66]
+<sup>2</sup> If an enforceable ruling from FINMA is not observed within the set deadline after a prior warning, FINMA may perform the required act itself or have it performed at the expense of the defaulting party.[^68]
 
 ###### Art. 33 Prohibition from practising a profession
 
@@ -442,7 +442,7 @@ Where there are indications of violations of supervisory provisions and if FINMA
 
 <sup>2</sup> The prohibition from practising a profession may be imposed for a period of up to five years.
 
-**Art. 33**a[^67] Prohibition from performing an activity
+###### Art. 33a[^69] Prohibition from performing an activity
 
 <sup>1</sup>
 
@@ -469,7 +469,7 @@ Where the following persons seriously violate the provisions of the financial ma
 
 <sup>4</sup> The right to confiscate prescribes after seven years.
 
-<sup>5</sup> Criminal law confiscation under Articles 70–72 of the Criminal Code[^68] takes precedence over confiscation under this provision.
+<sup>5</sup> Criminal law confiscation under Articles 70–72 of the Criminal Code[^70] takes precedence over confiscation under this provision.
 
 <sup>6</sup> The confiscated assets go to the Confederation unless they are paid to the parties suffering loss.
 
@@ -483,9 +483,9 @@ Where the following persons seriously violate the provisions of the financial ma
 
 <sup>4</sup> The costs of the investigating agent are borne by the supervised person or entity. It must if so instructed by FINMA make an advance payment to cover costs.
 
-###### Art. 37 Revocation of licence, withdrawal of recognition, cancellation of registration[^69]
+###### Art. 37 Revocation of licence, withdrawal of recognition, cancellation of registration[^71]
 
-<sup>1</sup> FINMA shall revoke the licence of a supervised person or entity, withdraw its recognition or cancel its registration if it no longer fulfils the requirements for its activity or seriously violates the supervisory provisions.[^70]
+<sup>1</sup> FINMA shall revoke the licence of a supervised person or entity, withdraw its recognition or cancel its registration if it no longer fulfils the requirements for its activity or seriously violates the supervisory provisions.[^72]
 
 <sup>2</sup> On revocation, withdrawal or cancellation, the supervised person or entity loses its right to carry out its activity. The other consequences of revocation, withdrawal or cancellation are governed by the applicable financial market acts.
 
@@ -495,19 +495,19 @@ Where the following persons seriously violate the provisions of the financial ma
 
 ###### Art. 38 Prosecution authorities
 
-<sup>1</sup> FINMA and the competent prosecution authority shall exchange the information that they require in the context of their collaboration and in order to fulfil their tasks. They shall use the information received exclusively to fulfil their respective tasks.[^71]
+<sup>1</sup> FINMA and the competent prosecution authority shall exchange the information that they require in the context of their collaboration and in order to fulfil their tasks. They shall use the information received exclusively to fulfil their respective tasks.[^73]
 
 <sup>2</sup> They coordinate their investigations, as far as is practicable and required.
 
 <sup>3</sup> Where FINMA obtains knowledge of common law felonies and misdemeanours or of offences against this Act or the financial market acts, it shall notify the competent prosecution authorities.
 
-###### Art. 39[^72] Other domestic authorities
+###### Art. 39[^74] Other domestic authorities
 
 <sup>1</sup> FINMA is authorised to provide other domestic supervisory authorities and the Swiss National Bank with non-public information that they need to fulfil their tasks.
 
-<sup>1bis</sup> FINMA and the supervisory authority under the Health Insurance Supervision Act of 26 September 2014[^73] shall coordinate their supervisory activities. They shall inform each other as soon as they become aware of events that are of significance to the other supervisory authority.[^74]
+<sup>1bis</sup> FINMA and the supervisory authority under the Health Insurance Supervision Act of 26 September 2014[^75] shall coordinate their supervisory activities. They shall inform each other as soon as they become aware of events that are of significance to the other supervisory authority.[^76]
 
-<sup>2</sup> FINMA may also exchange non-public information on certain financial market participants with the FDF where this helps maintain the stability of the financial system.[^75]
+<sup>2</sup> FINMA may also exchange non-public information on certain financial market participants with the FDF where this helps maintain the stability of the financial system.[^77]
 
 ###### Art. 40 Grounds for refusal
 
@@ -521,15 +521,15 @@ FINMA may refuse to disclose information that is not publicly accessible or to h
 
 At the request of any of the authorities concerned, the Federal Administrative Court rules on disputes relating to the cooperation between FINMA on the one hand and prosecution authorities or other domestic authorities on the other.
 
-**Art. 41**a[^76] Communication of judgments
+###### Art. 41a[^78] Communication of judgments
 
 <sup>1</sup> The cantonal civil courts and the Federal Supreme Court shall provide FINMA free of charge with a full copy of their judgment in relation to disputes between a supervised person or entity and creditors, investors or insured parties.
 
 <sup>2</sup> FINMA shall forward to the supervisory organisation the judgments concerning the supervisory organisation's supervised persons and entities.
 
-### Section 4 Cooperation with Foreign Bodies[^77]
+### Section 4 Cooperation with Foreign Bodies[^79]
 
-###### Art. 42[^78] Administrative assistance
+###### Art. 42[^80] Administrative assistance
 
 <sup>1</sup> In order to implement the financial market acts, FINMA may ask foreign financial market supervisory authorities to provide information.
 
@@ -546,9 +546,9 @@ It may transmit non-public information to foreign financial market supervisory a
 
 <sup>5</sup> FINMA may, in agreement with the Federal Office of Justice, authorise the forwarding of information to prosecution authorities for purposes other than those mentioned in paragraph 2 letter a, provided that mutual legal assistance in criminal matters is not excluded.
 
-###### Art. 42a[^79] Administrative assistance proceedings
+###### Art. 42a[^81] Administrative assistance proceedings
 
-<sup>1</sup> If FINMA does not yet have the information to be transmitted, it may request it from the information holders. The persons called on to provide information may refuse to answer questions by virtue of Article 16 of the Administrative Procedure Act of 20 December 1968<sup>[^80]</sup>.
+<sup>1</sup> If FINMA does not yet have the information to be transmitted, it may request it from the information holders. The persons called on to provide information may refuse to answer questions by virtue of Article 16 of the Administrative Procedure Act of 20 December 1968<sup>[^82]</sup>.
 
 <sup>2</sup> Subject to paragraphs 3 to 6, the Administrative Procedure Act applies to information regarding individual clients which is to be transmitted by FINMA.
 
@@ -560,7 +560,7 @@ It may transmit non-public information to foreign financial market supervisory a
 
 <sup>6</sup> The decision of FINMA on the transmission of information to the foreign financial market supervisory authority may be challenged by the client before the Federal Administrative Court within ten days. Article 22*a* of the Administrative Procedure Act does not apply. In the cases detailed in paragraph 4, the request may only cite a declaration of unlawfulness.
 
-###### Art. 42b[^81] Cooperation with international organisations and bodies
+###### Art. 42b[^83] Cooperation with international organisations and bodies
 
 <sup>1</sup> In order to fulfil its tasks in accordance with Article 6, FINMA may participate in multilateral initiatives of international organisations and bodies which give rise to the exchange of information.
 
@@ -575,7 +575,7 @@ When participating, FINMA may transmit non-public information to international o
 
 <sup>4</sup> FINMA shall agree the precise intended use and any forwarding of the information transmitted with the international organisations and bodies. Paragraph 3 remains reserved.
 
-###### Art. 42c[^82] Transmission of information by supervised parties
+###### Art. 42c[^84] Transmission of information by supervised parties
 
 <sup>1</sup>
 
@@ -594,14 +594,14 @@ Supervised parties may transmit non-public information to the foreign financial 
 
 ###### Art. 43 Cross-border audits
 
-<sup>1</sup> In order to implement the financial market acts, FINMA may itself carry out direct audits of supervised persons and entities abroad or have such audits carried out by audit agents.[^83]
+<sup>1</sup> In order to implement the financial market acts, FINMA may itself carry out direct audits of supervised persons and entities abroad or have such audits carried out by audit agents.[^85]
 
 <sup>2</sup>
 
 It may permit foreign financial market supervisory authorities to carry out direct audits of supervised parties provided:
 
 - a. these authorities are responsible for the supervision of the audited supervised party as part of home country supervision or are responsible for supervising the activity of the audited supervised party in their territory; and
-- b. the conditions for administrative assistance set out in Article 42 paragraph 2 are fulfilled.[^84]
+- b. the conditions for administrative assistance set out in Article 42 paragraph 2 are fulfilled.[^86]
 
 <sup>3</sup>
 
@@ -611,13 +611,13 @@ Information may be collected through cross-border direct audits only if it is re
 - b. records, limits and monitors in an appropriate manner the risks inherent in its business operations;
 - c. is managed by persons who guarantee proper business conduct;
 - d. fulfils the own funds and risk diversification regulations on a consolidated basis; and
-- e. properly complies with its reporting duties vis-à-vis the supervisory authorities.[^85]
+- e. properly complies with its reporting duties vis-à-vis the supervisory authorities.[^87]
 
-<sup>3bis</sup> If during direct audits in Switzerland foreign financial market supervisory authorities wish to consult information linked directly or indirectly to the asset management, securities trading or deposit business for individual clients, FINMA shall collect this information itself and transmit it to the requesting authorities. The same applies to information which directly or indirectly relates to individual investors in collective investment schemes. Article 42*a* applies.[^86]
+<sup>3bis</sup> If during direct audits in Switzerland foreign financial market supervisory authorities wish to consult information linked directly or indirectly to the asset management, securities trading or deposit business for individual clients, FINMA shall collect this information itself and transmit it to the requesting authorities. The same applies to information which directly or indirectly relates to individual investors in collective investment schemes. Article 42*a* applies.[^88]
 
-<sup>3ter</sup> FINMA may, for the purposes detailed in paragraph 3, allow the foreign financial market supervisory authority which is responsible for the consolidated supervision of the audited supervised party to consult a limited number of individual client dossiers. The dossiers must be selected randomly on the basis of predefined criteria.[^87]
+<sup>3ter</sup> FINMA may, for the purposes detailed in paragraph 3, allow the foreign financial market supervisory authority which is responsible for the consolidated supervision of the audited supervised party to consult a limited number of individual client dossiers. The dossiers must be selected randomly on the basis of predefined criteria.[^89]
 
-<sup>4</sup> FINMA may accompany the foreign authorities responsible for financial market supervision on their direct audits in Switzerland or arrange for them to be accompanied by an audit company or an audit agent. The supervised persons and entities concerned may request such accompaniment.[^88]
+<sup>4</sup> FINMA may accompany the foreign authorities responsible for financial market supervision on their direct audits in Switzerland or arrange for them to be accompanied by an audit company or an audit agent. The supervised persons and entities concerned may request such accompaniment.[^90]
 
 <sup>5</sup> Establishments organised under Swiss law must provide the foreign financial market supervisory authorities and FINMA with the information required to carry out the direct audits or the information that FINMA requires to provide the administrative assistance, and must permit the inspection of their books.
 
@@ -628,23 +628,23 @@ Establishments are defined as:
 - a. subsidiaries, branch offices and representative offices of supervised persons and entities or of foreign institutions; and
 - b. other companies, provided their activity is included by a financial market supervisory authority in the consolidated supervision.
 
-# Title 3[^89] Supervision of Portfolio Managers and Trustees[^90]
+# Title 3[^91] Supervision of Portfolio Managers and Trustees[^92]
 
 ## Chapter 1 General Provisions
 
 ###### Art. 43a Supervisory organisation
 
-<sup>1</sup> The ongoing supervision of portfolio managers and trustees under Article 17 of the Financial Institutions Act of 15 June 2018[^91] is performed by one or more supervisory organisations with their registered office in Switzerland.[^92]
+<sup>1</sup> The ongoing supervision of portfolio managers and trustees under Article 17 of the Financial Institutions Act of 15 June 2018[^93] is performed by one or more supervisory organisations with their registered office in Switzerland.[^94]
 
 <sup>2</sup> The supervisory organisation shall require authorisation from FINMA before commencing its supervisory activity and shall be supervised by FINMA.
 
-<sup>3</sup> The supervisory organisation may also supervise financial intermediaries under Article 2 paragraph 3 of the Anti-Money Laundering Act of 10 October 1997[^93] (AMLA) with regard to compliance with their duties under AMLA, provided they are recognised as a self-regulatory organisation in accordance with Article 24 AMLA.
+<sup>3</sup> The supervisory organisation may also supervise financial intermediaries under Article 2 paragraph 3 of the Anti-Money Laundering Act of 10 October 1997[^95] (AMLA) with regard to compliance with their duties under AMLA, provided they are recognised as a self-regulatory organisation in accordance with Article 24 AMLA.
 
 <sup>4</sup> If the supervisory organisation is also active in accordance with paragraph 3 as a self-regulatory organisation, it shall ensure that this is evident to others at all times.
 
 ###### Art. 43b Continuous supervision
 
-<sup>1</sup> The supervisory organisation shall continuously monitor whether portfolio managers and trustees in accordance with Article 17 of the Financial Institutions Act of 15 June 2018[^94] are in compliance with the financial market legislation to which they are subject.[^95]
+<sup>1</sup> The supervisory organisation shall continuously monitor whether portfolio managers and trustees in accordance with Article 17 of the Financial Institutions Act of 15 June 2018[^96] are in compliance with the financial market legislation to which they are subject.[^97]
 
 <sup>2</sup> Where the supervisory organisation detects violations of supervisory provisions or other irregularities, it shall give the audited supervised person or entity an appropriate period to restore compliance with the law. If the period is not complied with, it informs FINMA.
 
@@ -682,7 +682,7 @@ Establishments are defined as:
 
 <sup>4</sup> The members of the management board must be independent of the persons and entities supervised by the supervisory organisation.
 
-<sup>5</sup> The persons entrusted with supervision must be independent of the persons and entities they supervise. The tasks of a supervisory organisation under this Act and those of a self-regulatory organisation under AMLA[^96] may be managed by the same persons and carried out by the same staff.
+<sup>5</sup> The persons entrusted with supervision must be independent of the persons and entities they supervise. The tasks of a supervisory organisation under this Act and those of a self-regulatory organisation under AMLA[^98] may be managed by the same persons and carried out by the same staff.
 
 ###### Art. 43f Funding and reserves
 
@@ -736,7 +736,7 @@ Article 23 applies by analogy.
 
 The supervisory organisation may carry out the audit of its supervised persons and entities itself or arrange for it to be carried out by an audit company that:
 
-- a. is licensed as an auditor by the Federal Audit Oversight Authority in accordance with Article 6 of the Auditor Oversight Act of 16 December 2005[^97];
+- a. is licensed as an auditor by the Federal Audit Oversight Authority in accordance with Article 6 of the Auditor Oversight Act of 16 December 2005[^99];
 - b. is adequately organised for this audit; and
 - c. does not perform any other activity requiring authorisation under the financial market acts.
 
@@ -757,38 +757,39 @@ For audits conducted by an audit company in accordance with paragraph 1, a lead 
 
 <sup>2</sup> The supervised persons and entities and the audit companies that conduct audits of them must also immediately report to FINMA any incident that is of substantial importance to the supervision.
 
-# Title 4 Criminal Provisions[^98]
+# Title 4 Criminal Provisions[^100]
 
-###### Art. 44 Activity without authorisation, recognition, a licence, registration or affiliation with a self-regulatory organisation[^99]
+###### Art. 44 Activity without authorisation, recognition, a licence, registration or affiliation with a self-regulatory organisation[^101]
 
-<sup>1</sup> Any person who wilfully without authorisation, recognition, a licence, registration or affiliation with a self-regulatory organisation in accordance with Article 24 paragraph 1 of the AMLA[^100] carries out an activity that requires authorisation, recognition, a licence, registration or affiliation with a self-regulatory organisation under the financial market acts is liable to a custodial sentence of up to three years or to a monetary penalty.[^101]
-
-<sup>2</sup> Where the offender acts through negligence, he or she is liable to a fine of up to 250 000 francs.
-
-<sup>3</sup> ...[^102]
-
-###### Art. 45 Provision of false information
-
-<sup>1</sup> Any person who wilfully provides FINMA, an audit company, a supervisory organisation a self-regulatory organisation, or an agent with false information is liable to a custodial sentence of up to three years or to a monetary penalty.[^103]
+<sup>1</sup> Any person who wilfully without authorisation, recognition, a licence, registration or affiliation with a self-regulatory organisation in accordance with Article 24 paragraph 1 of the AMLA[^102] carries out an activity that requires authorisation, recognition, a licence, registration or affiliation with a self-regulatory organisation under the financial market acts is liable to a custodial sentence of up to three years or to a monetary penalty.[^103]
 
 <sup>2</sup> Where the offender acts through negligence, he or she is liable to a fine of up to 250 000 francs.
 
 <sup>3</sup> ...[^104]
 
-###### Art. 46 Violations of obligations by agents[^105]
+###### Art. 45 Provision of false information
 
-<sup>1</sup>
-
-Any person who as an agent wilfully and seriously violates the supervisory provisions by:[^106]
-
-- a.[^107] falsely stating essential information in the report or withholding essential information;
-- b. failing to make a mandatory report to FINMA; or
-- c. failing to make an order under Article 27 to the audited supervised person or entity,
-- [tab] is liable to a custodial sentence of up to three years or to a monetary penalty.
+<sup>1</sup> Any person who wilfully provides FINMA, an audit company, a supervisory organisation a self-regulatory organisation, or an agent with false information is liable to a custodial sentence of up to three years or to a monetary penalty.[^105]
 
 <sup>2</sup> Where the offender acts through negligence, he or she is liable to a fine of up to 250 000 francs.
 
-<sup>3</sup> ...[^108]
+<sup>3</sup> ...[^106]
+
+###### Art. 46 Violations of obligations by agents[^107]
+
+<sup>1</sup>
+
+Any person who as an agent wilfully and seriously violates the supervisory provisions by:[^108]
+
+- a.[^109] falsely stating essential information in the report or withholding essential information;
+- b. failing to make a mandatory report to FINMA; or
+- c. failing to make an order under Article 27 to the audited supervised person or entity,
+
+is liable to a custodial sentence of up to three years or to a monetary penalty.
+
+<sup>2</sup> Where the offender acts through negligence, he or she is liable to a fine of up to 250 000 francs.
+
+<sup>3</sup> ...[^110]
 
 ###### Art. 47 Audit of annual financial statements
 
@@ -796,28 +797,28 @@ Any person who as an agent wilfully and seriously violates the supervisory provi
 
 Any person who wilfully:
 
-- a.[^109] fails to have the annual financial statements required by the financial market acts audited by a licensed audit company or to have an audit carried out that has been ordered by FINMA or a supervisory organisation;
+- a.[^111] fails to have the annual financial statements required by the financial market acts audited by a licensed audit company or to have an audit carried out that is required under the financial market acts or that has been ordered by FINMA or a supervisory organisation;
 - b. fails to fulfil his or her obligations vis-à-vis the audit company or the agent,
 - [tab] is liable to a custodial sentence of up to three years or to a monetary penalty.
 
 <sup>2</sup> Where the offender acts through negligence, he or she is liable to a fine of up to 250 000 francs.
 
-<sup>3</sup> ...[^110]
+<sup>3</sup> ...[^112]
 
-###### Art. 48 Non-compliance with rulings[^111]
+###### Art. 48 Non-compliance with rulings[^113]
 
 Any person who wilfully fails to comply with a legally enforceable ruling issued by FINMA containing notice of the penalties under this Article or with a decision of the appeal courts is liable to a fine of up to 100 000 francs.
 
 ###### Art. 49 Offences in business operations
 
-The ascertainment of the criminally liable persons may be dispensed with and instead the business operation may be ordered to pay the fine (Art. 7 of the FA of 22 March 1974[^112] on Administrative Criminal Law) where:
+The ascertainment of the criminally liable persons may be dispensed with and instead the business operation may be ordered to pay the fine (Art. 7 of the FA of 22 March 1974[^114] on Administrative Criminal Law) where:
 
 - a. the ascertainment of the persons who are criminally liable under Article 6 of the Federal Act of 22 March 1974 on Administrative Criminal Law requires investigative measures that are disproportionate in comparison with the penalty incurred; and
 - b. a fine of a maximum of 50 000 francs is under consideration for the violations of the criminal provisions of this Act or the financial market acts.
 
 ###### Art. 50 Jurisdiction
 
-<sup>1</sup> For violations of the criminal provisions of this Act or the financial market acts, the Federal Act of 22 March 1974[^113] on Administrative Criminal Law applies, unless this Act or the financial market acts provides otherwise. The authority responsible for prosecution and judgement is the FDF.
+<sup>1</sup> For violations of the criminal provisions of this Act or the financial market acts, the Federal Act of 22 March 1974[^115] on Administrative Criminal Law applies, unless this Act or the financial market acts provides otherwise. The authority responsible for prosecution and judgement is the FDF.
 
 <sup>2</sup> Where proceedings before the courts are requested or if the FDF is of the view that the requirements for a custodial sentence or a custodial measure are met, the offence is subject to federal jurisdiction. In such a case, the FDF shall refer the files to the Office of the Attorney General of Switzerland for proceedings before the Federal Criminal Court. The referral is deemed to be the bringing of charges Articles 73–83 of the Federal Act of 22 March 1974 on Administrative Criminal Law apply by analogy.
 
@@ -833,11 +834,11 @@ The ascertainment of the criminally liable persons may be dispensed with and ins
 
 The prosecution of offences under this Act and under the financial market acts become time barred after seven years.
 
-# Title 5 Procedure and Right of Appeal[^114]
+# Title 5 Procedure and Right of Appeal[^116]
 
 ###### Art. 53 Administrative procedure
 
-The procedure is governed by the provisions of the Federal Act of 20 December 1968[^115] on Administrative Procedure.
+The procedure is governed by the provisions of the Federal Act of 20 December 1968[^117] on Administrative Procedure.
 
 ###### Art. 54 Right of appeal
 
@@ -845,13 +846,13 @@ The procedure is governed by the provisions of the Federal Act of 20 December 19
 
 <sup>2</sup> FINMA is entitled to appeal to the Federal Supreme Court.
 
-# Title 6 Final Provisions[^116]
+# Title 6 Final Provisions[^118]
 
-## Chapter 1 Implementation[^117]
+## Chapter 1 Implementation[^119]
 
-###### Art. 55[^118] Implementing provisions
+###### Art. 55[^120] Implementing provisions
 
-<sup>1</sup> <sup></sup>The Federal Council shall issue the implementing provisions. In doing so, it shall observe the principles of regulation in Article 7 paragraph 2 and base its regulation on the majority of the supervised persons or entities at the time. The foregoing is subject to more stringent requirements, in particular with regard to risks to the stability of the financial system.
+<sup>1<sup></sup></sup> The Federal Council shall issue the implementing provisions. In doing so, it shall observe the principles of regulation in Article 7 paragraph 2 and base its regulation on the majority of the supervised persons or entities at the time. The foregoing is subject to more stringent requirements, in particular with regard to risks to the stability of the financial system.
 
 <sup>2</sup> The Federal Council may authorise FINMA in matters of limited importance, and in particular in predominantly technical matters, to issue implementing provisions to this Act and to the financial market acts.
 
@@ -859,15 +860,15 @@ The procedure is governed by the provisions of the Federal Act of 20 December 19
 
 FINMA is responsible for the implementation of this Act and of the financial market acts.
 
-## Chapter 2 Amendment of Other Legislative Instruments[^119]
+## Chapter 2 Amendment of Other Legislative Instruments[^121]
 
 ###### Art. 57
 
 The amendment of current legislation is regulated in the Annex.
 
-## Chapter 3 Transitional Provisions[^120]
+## Chapter 3 Transitional Provisions[^122]
 
-###### Art. 58[^121] Transitional Provision to the Amendment of 15 June 2018
+###### Art. 58[^123] Transitional Provision to the Amendment of 15 June 2018
 
 Applications for authorisation under Article 43*c*paragraph 1 must be submitted no later than six months after the Amendment of 15 June 2018 comes into force. FINMA shall issue a decision on the application within six months of receipt.
 
@@ -892,7 +893,7 @@ FINMA is the responsible employer for persons in receipt of a pension:
 
 <sup>2</sup> Where any incapacity to work, the cause of which subsequently leads to invalidity, begins before the commencement of this Act and the related pension begins to be drawn after its commencement, FINMA is also the responsible employer.
 
-## Chapter 4 Referendum and Commencement[^122]
+## Chapter 4 Referendum and Commencement[^124]
 
 ###### Art. 61
 
@@ -900,7 +901,7 @@ FINMA is the responsible employer for persons in receipt of a pension:
 
 <sup>2</sup> The Federal Council determines the date on which this Act comes into force.
 
-Commencement Date:[^123]
+Commencement Date:[^125]
 
 Articles 4, 7, 8, 9 paragraph 1 letters a–e and g–j as well as paragraphs 2–5, Articles 10–14, 17–20, 21 paragraphs 3 and 4, 53–55, 58 paragraph 2 second sentence, 59 paragraphs 2–4; Annex Number 4 (Federal Administrative Court Act), Heading before Article 31 and <br>33 letter b: 1 February 2008
 
@@ -914,7 +915,7 @@ Annex
 
 The federal acts below are amended as follows:
 
-...[^124]
+...[^126]
 
 [^1]: SR 101
 [^2]: BBl 2006 2829
@@ -932,111 +933,113 @@ The federal acts below are amended as follows:
 [^14]: Inserted by Annex No 4 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
 [^15]: SR 950.1
 [^16]: Inserted by Art. 46 of the FA of 15 June 2012 on International Withholding Tax, in force since 20 Dec. 2012 (AS 2013 27; BBl 2012 4943).
-[^17]: Repealed by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), with effect from 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^18]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2019 (AS 2018 5247; BBl 2015 8901).
-[^19]: Inserted by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^20]: Inserted by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^21]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2019 (AS 2018 5247; BBl 2015 8901).
-[^22]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^23]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^24]: Name in accordance with Annex No 4 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901). This amendment has been made throughout the text.
-[^25]: SR 172.220.1
-[^26]: Amended by Annex No 4 of the FA of 14 Dec. 2012, in force since 1 July 2013 (AS 2013 1493; BBl 2011 6703).
+[^17]: Amended by Annex No 7 of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
+[^18]: SR 951.31
+[^19]: Repealed by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), with effect from 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^20]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2019 (AS 2018 5247; BBl 2015 8901).
+[^21]: Inserted by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^22]: Inserted by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^23]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2019 (AS 2018 5247; BBl 2015 8901).
+[^24]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^25]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^26]: Name in accordance with Annex No 4 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901). This amendment has been made throughout the text.
 [^27]: SR 172.220.1
-[^28]: Inserted by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^29]: Amended by Annex 1 No II 96 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^30]: Amended by Annex 1 No II 96 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^31]: Inserted by Annex 1 No II 96 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^28]: Amended by Annex No 4 of the FA of 14 Dec. 2012, in force since 1 July 2013 (AS 2013 1493; BBl 2011 6703).
+[^29]: SR 172.220.1
+[^30]: Inserted by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^31]: Amended by Annex 1 No II 96 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^32]: Amended by Annex 1 No II 96 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^33]: Amended by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^34]: Amended by Annex No 5 of the FA of 18 March 2022, in force since 1 Jan. 2024 (AS 2023 355; BBl 2020 8967).
-[^35]: Obsolete. See Art. 75 para. 5 of the Financial Institutions Act of 15 June 2018 (SR 954.1).
-[^36]: Inserted by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^37]: SR 952.0
-[^38]: SR 954.1
-[^39]: SR 211.423.4
-[^40]: Originally: Let. abis. Inserted by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^41]: SR 958.1
-[^42]: SR 951.31
-[^43]: Amended by Annex No 5 of the FA of 18 March 2022, in force since 1 Jan. 2024 (AS 2023 355; BBl 2020 8967).
-[^44]: SR 961.01
-[^45]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^46]: SR 955.0
+[^33]: Inserted by Annex 1 No II 96 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^34]: Amended by Annex 1 No II 96 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^35]: Amended by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^36]: Amended by Annex No 5 of the FA of 18 March 2022, in force since 1 Jan. 2024 (AS 2023 355; BBl 2020 8967).
+[^37]: Obsolete. See Art. 75 para. 5 of the Financial Institutions Act of 15 June 2018 (SR 954.1).
+[^38]: Inserted by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^39]: SR 952.0
+[^40]: SR 954.1
+[^41]: SR 211.423.4
+[^42]: Originally: Let. abis. Inserted by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^43]: SR 958.1
+[^44]: SR 951.31
+[^45]: Amended by Annex No 5 of the FA of 18 March 2022, in force since 1 Jan. 2024 (AS 2023 355; BBl 2020 8967).
+[^46]: SR 961.01
 [^47]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^48]: SR 170.32
-[^49]: Amended by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^50]: Amended by Annex 1 No II 96 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^51]: SR 235.1
-[^52]: Inserted by Annex 1 No II 96 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^53]: Amended by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^54]: SR 221.302
-[^55]: SR 220
-[^56]: Inserted by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^57]: Amended by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^58]: Repealed by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), with effect from 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^48]: SR 955.0
+[^49]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^50]: SR 170.32
+[^51]: Amended by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^52]: Amended by Annex 1 No II 96 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^53]: SR 235.1
+[^54]: Inserted by Annex 1 No II 96 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^55]: Amended by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^56]: SR 221.302
+[^57]: SR 220
+[^58]: Inserted by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
 [^59]: Amended by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
 [^60]: Repealed by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), with effect from 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
 [^61]: Amended by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^62]: Inserted by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^62]: Repealed by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), with effect from 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
 [^63]: Amended by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^64]: Inserted by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^65]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^64]: Inserted by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^65]: Amended by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
 [^66]: Inserted by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^67]: Inserted by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^68]: SR 311.0
-[^69]: Amended by Annex No 5 of the FA of 18 March 2022, in force since 1 Jan. 2024 (AS 2023 355; BBl 2020 8967).
-[^70]: Amended by Annex No 5 of the FA of 18 March 2022, in force since 1 Jan. 2024 (AS 2023 355; BBl 2020 8967).
-[^71]: Amended by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^72]: Amended by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^73]: SR 832.12
-[^74]: Inserted by Annex No 4 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^75]: Amended by Annex No 4 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^76]: Inserted by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^77]: Amended by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^78]: Amended by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^79]: Inserted by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^80]: SR 172.021
+[^67]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^68]: Inserted by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^69]: Inserted by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^70]: SR 311.0
+[^71]: Amended by Annex No 5 of the FA of 18 March 2022, in force since 1 Jan. 2024 (AS 2023 355; BBl 2020 8967).
+[^72]: Amended by Annex No 5 of the FA of 18 March 2022, in force since 1 Jan. 2024 (AS 2023 355; BBl 2020 8967).
+[^73]: Amended by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^74]: Amended by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^75]: SR 832.12
+[^76]: Inserted by Annex No 4 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^77]: Amended by Annex No 4 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^78]: Inserted by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^79]: Amended by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^80]: Amended by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 [^81]: Inserted by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^82]: Inserted by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^83]: Amended by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^84]: Amended by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^82]: SR 172.021
+[^83]: Inserted by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^84]: Inserted by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 [^85]: Amended by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^86]: Inserted by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^87]: Inserted by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^88]: Amended by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^89]: Inserted by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^90]: Amended by Annex 1 No 4 of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 656; BBl 2019 5451).
-[^91]: SR 954.1
+[^86]: Amended by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^87]: Amended by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^88]: Inserted by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^89]: Inserted by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^90]: Amended by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^91]: Inserted by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^92]: Amended by Annex 1 No 4 of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 656; BBl 2019 5451).
-[^93]: SR 955.0
-[^94]: SR 954.1
-[^95]: Amended by Annex 1 No 4 of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 656; BBl 2019 5451).
-[^96]: SR 955.0
-[^97]: SR 221.302
-[^98]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^99]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^100]: SR 955.0
+[^93]: SR 954.1
+[^94]: Amended by Annex 1 No 4 of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 656; BBl 2019 5451).
+[^95]: SR 955.0
+[^96]: SR 954.1
+[^97]: Amended by Annex 1 No 4 of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 656; BBl 2019 5451).
+[^98]: SR 955.0
+[^99]: SR 221.302
+[^100]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^101]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^102]: Repealed by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^102]: SR 955.0
 [^103]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^104]: Repealed by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^105]: Amended by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^106]: Amended by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^105]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^106]: Repealed by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 [^107]: Amended by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^108]: Repealed by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^109]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^108]: Amended by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^109]: Amended by Annex No 8 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
 [^110]: Repealed by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^111]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^112]: SR 313.0
-[^113]: SR 313.0
-[^114]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^115]: SR 172.021
+[^111]: Amended by Annex No 7 of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
+[^112]: Repealed by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^113]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^114]: SR 313.0
+[^115]: SR 313.0
 [^116]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^117]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^117]: SR 172.021
 [^118]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^119]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^120]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^121]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^122]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^123]: AS 2008 5205
-[^124]: The amendments may be consulted under AS 2008 5207.
+[^123]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^124]: Amended by Annex No II 16 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^125]: AS 2008 5205
+[^126]: The amendments may be consulted under AS 2008 5207.
