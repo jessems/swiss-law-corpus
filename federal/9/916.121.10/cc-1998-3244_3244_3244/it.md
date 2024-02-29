@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione e l'esportazione di verdura, frutta e prodotti della floricoltura (OIEVFF)"
 short: "OIEVFF"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20230101-it-xml-3.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20240301/it/xml/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20240301-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione e l’esportazione <br>di verdura, fru
 
 (OIEVFF)
 
-del 7 dicembre 1998 (Stato 1° gennaio 2023)
+del 7 dicembre 1998 (Stato 1° marzo 2024)
 
 Il Consiglio federale svizzero,
 
@@ -162,10 +162,10 @@ Le quote dei contingenti doganali n. 20 e 21 sono attribuite in funzione dell'or
 
 | Parte del contingente doganale | Periodo per l’importazione all’ADC |
 |---|---|
-| 20 000 piante | 2 febbraio – 31 dicembre |
-| 20 000 piante | 2 marzo – 31 dicembre |
-| 10 000 piante | 3 novembre – 31 dicembre |
-| 10 000 piante | 30 novembre – 31 dicembre.[^44] |
+| 20 000 piante | 3 febbraio – 31 dicembre |
+| 20 000 piante | 4 marzo – 31 dicembre |
+| 10 000 piante | 4 novembre – 31 dicembre |
+| 10 000 piante | 2 dicembre – 31 dicembre.[^44] |
 
 # Capitolo 3: Disposizioni d’esecuzione
 
@@ -316,7 +316,7 @@ Allegato 2
 [^41]: Abrogato dal n. I dell’O del 26 giu. 2002, con effetto dal 1° ott. 2002 (RU 2002 2509).
 [^42]: Introdotto dal n. I dell’O dell’ 8 mar. 2002 (RU 2002 936). Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° feb. 2010 (RU 2009 6361).
 [^43]: RS 632.421.0
-[^44]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5529).
+[^44]: Nuovo testo giusta il n. I dell’O dell’UFAG del 10 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 55).
 [^45]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3329).
 [^46]: Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 936).
 [^47]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 734).

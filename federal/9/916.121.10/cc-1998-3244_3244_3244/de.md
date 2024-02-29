@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Verordnung vom 7. Dezember 1998 über die Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen (VEAGOG)"
 short: "VEAGOG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20230101-de-xml-3.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20240301/de/xml/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20240301-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Ein- und Ausfuhr von Gemüse, <br>Obst und Gartenbauerz
 
 (VEAGOG)
 
-vom 7. Dezember 1998 (Stand am 1. Januar 2023)
+vom 7. Dezember 1998 (Stand am 1. März 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -162,10 +162,10 @@ Die Anteile an den Zollkontingenten Nummer 20 und 21 werden nach der Reihenfolge
 
 | Zollkontingentsteilmenge | Periode für die Einfuhr zum KZA |
 |---|---|
-| 20 000 Pflanzen | 2. Februar bis 31. Dezember |
-| 20 000 Pflanzen | 2. März bis 31. Dezember |
-| 10 000 Pflanzen | 3. November bis 31. Dezember |
-| 10 000 Pflanzen | 30. November bis 31. Dezember.[^44] |
+| 20 000 Pflanzen | 3. Februar bis 31. Dezember |
+| 20 000 Pflanzen | 4. März bis 31. Dezember |
+| 10 000 Pflanzen | 4. November bis 31. Dezember |
+| 10 000 Pflanzen | 2. Dezember bis 31. Dezember.[^44] |
 
 # 3. Kapitel: Vollzugsbestimmungen
 
@@ -316,7 +316,7 @@ Anhang 2
 [^41]: Aufgehoben durch Ziff. I der V vom 26. Juni 2002, mit Wirkung seit 1. Okt. 2002 (AS 2002 2509).
 [^42]: Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 936). Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Febr. 2010 (AS 2009 6361).
 [^43]: SR 632.421.0
-[^44]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5529).
+[^44]: Fassung gemäss Ziff. I der V des BLW vom 10. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 55).
 [^45]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3329).
 [^46]: Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002 936).
 [^47]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 734).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordonnance du 7 décembre 1998 sur l'importation et l'exportation de légumes, de fruits et de plantes horticoles (OIELFP)"
 short: "OIELFP"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20230101-fr-xml-3.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20240301/fr/xml/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20240301-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’importation et l’exportation de légumes, de fruits et d
 
 (OIELFP)
 
-du 7 décembre 1998 (État le 1<sup>er</sup> janvier 2023)
+du 7 décembre 1998 (État le 1<sup>er</sup> mars 2024)
 
 Le Conseil fédéral suisse,
 
@@ -162,10 +162,10 @@ Les parts des contingents tarifaires n<sup>os</sup> 20 et 21 sont attribuées da
 
 | Partie de contingent tarifaire | Période réservée à l’importation au TC |
 |---|---|
-| 20 000 plants | 2 février au 31 décembre |
-| 20 000 plants | 2 mars au 31 décembre |
-| 10 000 plants | 3 novembre au 31 décembre |
-| 10 000 plants | 30 novembre au 31 décembre [^46] |
+| 20 000 plants | 3 février au 31 décembre |
+| 20 000 plants | 4 mars au 31 décembre |
+| 10 000 plants | 4 novembre au 31 décembre |
+| 10 000 plants | 2 décembre au 31 décembre .[^46] |
 
 # Chapitre 3 Dispositions d’exécution
 
@@ -318,7 +318,7 @@ Annexe 2
 [^43]: Abrogé par le ch. I de l’O du 26 juin 2002, avec effet au 1er oct. 2002 (RO 2002 2509).
 [^44]: Introduit par le ch. I de l’O du 8 mars 2002 (RO 2002 936). Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er fév. 2010 (RO 2009 6361).
 [^45]: RS 632.421.0
-[^46]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5529).
+[^46]: Nouvelle teneur selon le ch. I de l’O de l’OFAG du 10 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 55).
 [^47]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3329).
 [^48]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002 (RO 2002 936).
 [^49]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 734).
