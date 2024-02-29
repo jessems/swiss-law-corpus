@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.3"
 title: "Arrêté concernant les obligations horaires liées à la fonction de maître titulaire de laboratoire ou de bureau de construction des écoles professionnelles et des écoles de métiers"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208647/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238499/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11036"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ construction des écoles professionnelles et des écoles de
 métiers
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la formation professionnelle, du 23 juin 19811);
@@ -100,7 +100,7 @@ l'exploitation des laboratoires et des bureaux de construction.
 Art. 65) Le nombre d'élèves maximum admis par laboratoire ou par bureau de
 construction ainsi que le nombre de degrés confié à un maître relèvent de la
 compétence des directions d'écoles, sous réserve de l'approbation du
-Département de la formation, de la digitalisation et des sports (ci-après: le
+Département de la formation, des finances et de la digitalisation (ci-après: le
 département).
 Art. 7 Les directions d'écoles prennent toute mesure utile afin que la présence
 des stagiaires n'entraîne qu'un minimum de perturbations de l'enseignement.
@@ -117,13 +117,13 @@ Teneur selon A du 25 janvier 2016 (FO 2016 N° 4) avec effet au 1er février 201
 Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
-avec effet immédiat
+l'organisation des départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10),
+avec effet au 1er mars 2024
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 152.513.3
 fédéral de capacité est indemnisé conformément à l'arrêté du Département de
-la formation, de la digitalisation et des sports concernant les frais de présence
+la formation, des finances et de la digitalisation concernant les frais de présence
 et de déplacement des membres de commissions d'examens ou d'experts, du
 15 décembre 1989.
 2
