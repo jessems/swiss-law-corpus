@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/763"
 title: "Ordinanza del 6 novembre 2019 sugli istituti finanziari (OIsFi)"
 short: "OIsFi"
 lang: "it"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/763/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2019-763-20230123-it-xml-4.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/763/20240301/it/xml/fedlex-data-admin-ch-eli-cc-2019-763-20240301-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli istituti finanziari
 
 (OIsFi)
 
-del 6 novembre 2019 (Stato 23 gennaio 2023)
+del 6 novembre 2019 (Stato 1° marzo 2024)
 
 Il Consiglio federale svizzero,
 
@@ -520,6 +520,10 @@ La FINMA rilascia a un gestore patrimoniale di cui all’articolo 24 capoverso 2
 - b. le condizioni di autorizzazione di cui all’articolo 24 capoverso 1 LIsFi sono adempiute; e
 - c. il diritto svizzero o il diritto estero applicabile prevede che la gestione di patrimoni collettivi possa essere delegata soltanto a un gestore di patrimoni collettivi sottoposto a vigilanza.
 
+###### Art. 36a[^19] Autorizzazione completiva (art. 6 LIsFi)
+
+I gestori di patrimoni collettivi che intendono operare anche come trustee necessitano di un’autorizzazione completiva.
+
 ###### Art. 37 Organizzazione (art. 9 LIsFi)
 
 <sup>1</sup> Le persone con diritto di firma devono firmare a due.
@@ -634,7 +638,7 @@ Si considerano costi fissi secondo il capoverso 1:
 
 <sup>5</sup> La quota di spese per il personale che dipende esclusivamente dal risultato dell’esercizio o sulla quale non esiste alcuna pretesa legale deve essere dedotta dalle spese per il personale.
 
-<sup>6</sup> In casi motivati, la FINMA può accordare agevolazioni.
+<sup>6</sup> In casi motivati, la FINMA può accordare agevolazioni od ordinare inasprimenti.[^20]
 
 ###### Art. 45 Fondi propri computabili (art. 29 LIsFi)
 
@@ -645,7 +649,7 @@ Le persone giuridiche possono computare nei fondi propri:
 - a. il capitale azionario e di partecipazione liberato nel caso della società anonima e della società in accomandita per azioni e il capitale sociale nel caso della società a garanzia limitata;
 - b. le riserve legali e le altre riserve;
 - c. il riporto dell’utile;
-- d. l’utile dell’esercizio corrente dopo deduzione della quota stimata di ripartizione degli utili, sempre che da un controllo sommario o da una revisione secondo il CO[^19] della chiusura intermedia o del conto annuale risultino le garanzie previste;
+- d. l’utile dell’esercizio corrente dopo deduzione della quota stimata di ripartizione degli utili, sempre che da un controllo sommario o da una revisione secondo il CO[^21] della chiusura intermedia o del conto annuale risultino le garanzie previste;
 - e. le riserve tacite, sempre che siano versate su un conto speciale e contraddistinte quali fondi propri e che la loro computabilità sia confermata nell’ambito della verifica secondo l’articolo 63 LIsFi.
 
 <sup>2</sup>
@@ -680,11 +684,11 @@ Nel calcolo dei fondi propri vanno dedotti:
 
 ###### Art. 47 Presentazione dei conti e rapporto di attività (art. 9, 28 e 29 LIsFi)
 
-<sup>1</sup> Ai gestori di patrimoni collettivi si applicano le disposizioni relative alla presentazione dei conti del CO[^20]. Se i gestori di patrimoni collettivi sottostanno a disposizioni più severe relative alla presentazione dei conti previste da leggi speciali, queste sono preminenti.
+<sup>1</sup> Ai gestori di patrimoni collettivi si applicano le disposizioni relative alla presentazione dei conti del CO[^22]. Se i gestori di patrimoni collettivi sottostanno a disposizioni più severe relative alla presentazione dei conti previste da leggi speciali, queste sono preminenti.
 
-<sup>2</sup> Il gestore di patrimoni collettivi consegna alla FINMA, entro 30 giorni dall’approvazione da parte dell’organo di gestione, il rapporto di attività e la relazione completa destinati all’organo di alta direzione, vigilanza e controllo. Allega al rapporto di attività un elenco dei fondi propri prescritti per il giorno di riferimento del bilancio e di quelli disponibili.
+<sup>2</sup> Il gestore di patrimoni collettivi consegna alla FINMA, entro sei mesi dalla chiusura dell’esercizio, il rapporto di attività, la relazione di revisione riassuntiva destinata all’assemblea generale o all’assemblea dei soci nonché la relazione di revisione completa destinata all’organo di alta direzione, vigilanza e controllo. Allega al rapporto di attività un elenco dei fondi propri prescritti per il giorno di riferimento del bilancio e di quelli disponibili.[^23]
 
-<sup>3</sup> Il capoverso 2 non si applica ai gestori di patrimoni collettivi cui è concessa un’eccezione in virtù dell’articolo 37 capoverso 5.
+<sup>3</sup> L’obbligo di redigere la relazione di revisione completa decade per i gestori di patrimoni collettivi che in virtù dell’articolo 37 capoversi 4 e 5 sono esonerati dall’obbligo di istituire un organo particolare di alta direzione, vigilanza e controllo.[^24]
 
 ###### Art. 48 Documentazione interna (art. 9 LIsFi)
 
@@ -703,13 +707,17 @@ La gestione autonoma del fondo di investimento in nome proprio e per conto degli
 - c. la determinazione dei prezzi di emissione e di riscatto, nonché delle distribuzioni di utili;
 - d. l’esercizio di tutti i diritti appartenenti al fondo di investimento.
 
-2 Gli istituti che si occupano esclusivamente dell’amministrazione per conto di una società di investimento a capitale variabile (SICAV) con gestione di terzi secondo la LICol[^21] effettuano autonomamente la gestione del fondo di investimento e sono sottoposti, in quanto direzioni dei fondi, all’obbligo di autorizzazione secondo l’articolo 5 capoverso 1 in combinato disposto con l’articolo 32 LIsFi.
+2 Gli istituti che si occupano esclusivamente dell’amministrazione per conto di una società di investimento a capitale variabile (SICAV) con gestione di terzi secondo la LICol[^25] effettuano autonomamente la gestione del fondo di investimento e sono sottoposti, in quanto direzioni dei fondi, all’obbligo di autorizzazione secondo l’articolo 5 capoverso 1 in combinato disposto con l’articolo 32 LIsFi.
+
+###### Art. 49a[^26] Autorizzazione completiva (art. 6 LIsFi)
+
+Le direzioni dei fondi che intendono operare anche come trustee necessitano di un’autorizzazione completiva.
 
 ###### Art. 50 Amministrazione principale in Svizzera (art. 33 cpv. 1 LIsFi)
 
 L’amministrazione principale della direzione del fondo è situata in Svizzera se sono adempiute le seguenti condizioni:
 
-- a. le attribuzioni inalienabili e irrevocabili del consiglio di amministrazione ai sensi dell’articolo 716*a* CO[^22] sono svolte in Svizzera;
+- a. le attribuzioni inalienabili e irrevocabili del consiglio di amministrazione ai sensi dell’articolo 716*a* CO[^27] sono svolte in Svizzera;
 - b.
   almeno le seguenti attribuzioni per ogni fondo di investimento gestito dalla direzione del fondo sono svolte in Svizzera:
   - 1. decisione circa l’emissione di quote,
@@ -750,7 +758,7 @@ L’amministrazione principale della direzione del fondo è situata in Svizzera 
 
 <sup>2</sup> Non è ammessa la qualità simultanea di membro dell’organo di gestione della direzione del fondo e della banca depositaria.
 
-<sup>3</sup> La maggioranza dei membri dell’organo di alta direzione, vigilanza e controllo della direzione del fondo deve essere indipendente dalle persone incaricate presso la banca depositaria dei compiti di cui all’articolo 73 LICol[^23]. Le persone della banca depositaria a livello di direzione, incaricate dei compiti di cui all’articolo 73 LICol, non sono considerate indipendenti.
+<sup>3</sup> La maggioranza dei membri dell’organo di alta direzione, vigilanza e controllo della direzione del fondo deve essere indipendente dalle persone incaricate presso la banca depositaria dei compiti di cui all’articolo 73 LICol[^28]. Le persone della banca depositaria a livello di direzione, incaricate dei compiti di cui all’articolo 73 LICol, non sono considerate indipendenti.
 
 <sup>4</sup> Nessuna persona con diritto di firma per conto della direzione del fondo può essere nello stesso tempo responsabile presso la banca depositaria dei compiti di cui all’articolo 73 LICol.
 
@@ -820,7 +828,7 @@ Essi sono calcolati in punti percentuali del patrimonio complessivo degli invest
 - d. ¼ per cento per la quota superiore a 150 milioni, ma inferiore a 250 milioni di franchi;
 - e. ⅛ per cento per la quota che supera 250 milioni di franchi.
 
-<sup>3</sup> Se la direzione del fondo fornisce le altre prestazioni di servizi di cui all’articolo 34 LIsFi i rischi operativi derivanti da queste attività sono calcolati secondo l’approccio dell’indicatore di base di cui all’articolo 92 dell’ordinanza del 1° giugno 2012[^24] sui fondi propri (OFoP).
+<sup>3</sup> Se la direzione del fondo fornisce le altre prestazioni di servizi di cui all’articolo 34 LIsFi i rischi operativi derivanti da queste attività sono calcolati secondo l’approccio dell’indicatore di base di cui all’articolo 92 dell’ordinanza del 1° giugno 2012[^29] sui fondi propri (OFoP).
 
 <sup>4</sup> Se la direzione del fondo è incaricata dell’amministrazione e della gestione del portafoglio di una SICAV, il suo patrimonio complessivo deve essere integrato nel calcolo dei fondi propri secondo il capoverso 2.
 
@@ -861,9 +869,9 @@ Nel calcolo dei fondi propri vanno dedotti:
 
 ###### Art. 62 Presentazione dei conti e rapporto di attività (art. 9, 33, 36 e 37 LIsFi)
 
-<sup>1</sup> Alle direzioni dei fondi si applicano le disposizioni relative alla presentazione dei conti del CO[^25]. Se le direzioni dei fondi sottostanno a disposizioni più severe relative alla presentazione dei conti previste da leggi speciali, queste sono preminenti.
+<sup>1</sup> Alle direzioni dei fondi si applicano le disposizioni relative alla presentazione dei conti del CO[^30]. Se le direzioni dei fondi sottostanno a disposizioni più severe relative alla presentazione dei conti previste da leggi speciali, queste sono preminenti.
 
-<sup>2</sup> Entro 30 giorni dall’approvazione da parte dell’organo di gestione, la direzione del fondo consegna alla FINMA il rapporto di attività e la relazione completa destinati all’organo di alta direzione, vigilanza e controllo. Allega al rapporto di attività un elenco dei fondi propri prescritti per il giorno di riferimento del bilancio e di quelli disponibili.
+<sup>2</sup> La direzione del fondo consegna alla FINMA, entro sei mesi dalla chiusura dell’esercizio, il rapporto di attività, la relazione di revisione riassuntiva destinata all’assemblea generale e la relazione di revisione completa destinata all’organo di alta direzione, vigilanza e controllo. Allega al rapporto di attività un elenco dei fondi propri prescritti per il giorno di riferimento del bilancio e di quelli disponibili.[^31]
 
 ###### Art. 63 Documentazione interna (art. 9 e 33 LIsFi)
 
@@ -871,7 +879,7 @@ La documentazione interna delle direzioni dei fondi deve consentire alla societ�
 
 ###### Art. 64 Cambiamento della direzione del fondo (art. 39 LIsFi)
 
-L’articolo 27 LICol[^26] e l’articolo 41 dell’ordinanza del 22 novembre 2006[^27] sugli investimenti collettivi (OICol) si applicano per analogia al cambiamento della direzione del fondo.
+L’articolo 27 LICol[^32] e l’articolo 41 dell’ordinanza del 22 novembre 2006[^33] sugli investimenti collettivi (OICol) si applicano per analogia al cambiamento della direzione del fondo.
 
 ## Sezione 4: Società di intermediazione mobiliare
 
@@ -893,7 +901,7 @@ Non sono considerati clienti ai sensi dell’articolo 41 lettera a LIsFi:
 
 <sup>5</sup> È attivo quale membro di una sede di negoziazione ai sensi dell’articolo 41 lettera b numero 2 LIsFi chiunque sia ammesso quale partecipante diretto a una sede di negoziazione.
 
-<sup>6</sup> Una società di intermediazione mobiliare fissa pubblicamente i corsi ai sensi dell’articolo 41 lettera c LIsFi se fanno parte di un’offerta rivolta al pubblico secondo l’articolo 3 lettere g e h LSerFi[^28]. Le offerte agli istituti e alle persone secondo i capoversi 2 e 3 non sono considerate pubbliche.
+<sup>6</sup> Una società di intermediazione mobiliare fissa pubblicamente i corsi ai sensi dell’articolo 41 lettera c LIsFi se fanno parte di un’offerta rivolta al pubblico secondo l’articolo 3 lettere g e h LSerFi[^34]. Le offerte agli istituti e alle persone secondo i capoversi 2 e 3 non sono considerate pubbliche.
 
 <sup>7</sup> Non sono considerate società di intermediazione mobiliare le direzioni dei fondi.
 
@@ -971,9 +979,9 @@ Si considerano costi fissi:
 
 <sup>3</sup> La quota di spese per il personale che dipende esclusivamente dal risultato dell’esercizio o sulla quale non esiste alcuna pretesa legale deve essere dedotta dalle spese per il personale.
 
-<sup>4</sup> Le società di intermediazione mobiliare che tengono personalmente conti di cui all’articolo 44 capoverso 1 lettera a LIsFi devono osservare le disposizioni dell’OFoP[^29].
+<sup>4</sup> Le società di intermediazione mobiliare che tengono personalmente conti di cui all’articolo 44 capoverso 1 lettera a LIsFi devono osservare le disposizioni dell’OFoP[^35].
 
-###### Art. 70a[^30] Fondi propri computabili (art. 46 LIsFi)
+###### Art. 70a[^36] Fondi propri computabili (art. 46 LIsFi)
 
 <sup>1</sup>
 
@@ -987,7 +995,7 @@ Le società di intermediazione mobiliare possono computare nei fondi propri seco
 
 <sup>2</sup> I fondi di cui al capoverso 1 lettere a–c sono computabili integralmente.
 
-<sup>3</sup> L’utile trimestrale, dopo deduzione della quota stimata di ripartizione degli utili, è computabile in ragione del 70 per cento, sempreché si sia in presenza di un conto economico completo ai sensi delle disposizioni di esecuzione della FINMA fondate sull’articolo 42 dell’ordinanza del 30 aprile 2014[^31] sulle banche o ai sensi di uno standard internazionale riconosciuto dalla FINMA, anche se il conto economico non è stato sottoposto a nessun controllo sommario. In casi motivati, la FINMA può esigere un attestato.
+<sup>3</sup> L’utile trimestrale, dopo deduzione della quota stimata di ripartizione degli utili, è computabile in ragione del 70 per cento, sempreché si sia in presenza di un conto economico completo ai sensi delle disposizioni di esecuzione della FINMA fondate sull’articolo 42 dell’ordinanza del 30 aprile 2014[^37] sulle banche o ai sensi di uno standard internazionale riconosciuto dalla FINMA, anche se il conto economico non è stato sottoposto a nessun controllo sommario. In casi motivati, la FINMA può esigere un attestato.
 
 <sup>4</sup>
 
@@ -1004,11 +1012,11 @@ Dai fondi propri computabili di cui al capoverso 1 lettere a–d vanno dedotti i
 
 <sup>1</sup> Le società di intermediazione mobiliare che non tengono personalmente conti di cui all’articolo 44 capoverso 1 lettera a LIsFi devono investire i propri fondi in modo da garantire in ogni momento una sufficiente liquidità.
 
-<sup>2</sup> Le società di intermediazione mobiliare che tengono personalmente conti di cui all’articolo 44 capoverso 1 lettera a LIsFi devono osservare le disposizioni dell’ordinanza del 30 novembre 2012[^32] sulla liquidità.
+<sup>2</sup> Le società di intermediazione mobiliare che tengono personalmente conti di cui all’articolo 44 capoverso 1 lettera a LIsFi devono osservare le disposizioni dell’ordinanza del 30 novembre 2012[^38] sulla liquidità.
 
 ###### Art. 72 Presentazione dei conti (art. 48 LIsFi)
 
-Le disposizioni relative alla presentazione dei conti dell’ordinanza del 30 aprile 2014[^33] sulle banche si applicano per analogia.
+Le disposizioni relative alla presentazione dei conti dell’ordinanza del 30 aprile 2014[^39] sulle banche si applicano per analogia.
 
 ###### Art. 73 Documentazione interna (art. 9 LIsFi)
 
@@ -1018,7 +1026,7 @@ La documentazione interna delle società di intermediazione mobiliare deve conse
 
 <sup>1</sup> La società di intermediazione mobiliare registra tutti i mandati ricevuti e tutte le operazioni in valori mobiliari da essa effettuate.
 
-<sup>2</sup> L’obbligo di registrazione si applica anche ai mandati e alle operazioni in derivati relativi a valori mobiliari ammessi al commercio presso una sede di negoziazione o sistema di negoziazione TRD[^34].
+<sup>2</sup> L’obbligo di registrazione si applica anche ai mandati e alle operazioni in derivati relativi a valori mobiliari ammessi al commercio presso una sede di negoziazione o sistema di negoziazione TRD[^40].
 
 <sup>3</sup> Esso si applica sia alle operazioni effettuate per proprio conto sia a quelle effettuate per conto di clienti.
 
@@ -1044,7 +1052,7 @@ La società di intermediazione mobiliare comunica tutte le operazioni da essa ef
 Non devono essere comunicate le seguenti operazioni effettuate all’estero:
 
 - a.
-  le operazioni in valori mobiliari ammessi al commercio presso una sede di negoziazione o sistema di negoziazione TRD in Svizzera e le operazioni in derivati relativi a tali valori, purché alla sede di negoziazione o sistema di negoziazione TRD siano regolarmente comunicati i fatti soggetti all’obbligo di comunicazione in virtù di un accordo ai sensi dell’articolo 32 capoverso 3 LInFi[^35] o nell’ambito di uno scambio di informazioni tra la FINMA e la competente autorità estera di vigilanza, se:
+  le operazioni in valori mobiliari ammessi al commercio presso una sede di negoziazione o sistema di negoziazione TRD in Svizzera e le operazioni in derivati relativi a tali valori, purché alla sede di negoziazione o sistema di negoziazione TRD siano regolarmente comunicati i fatti soggetti all’obbligo di comunicazione in virtù di un accordo ai sensi dell’articolo 32 capoverso 3 LInFi[^41] o nell’ambito di uno scambio di informazioni tra la FINMA e la competente autorità estera di vigilanza, se:
   - 1. le operazioni sono effettuate dalla succursale di una società di intermediazione mobiliare svizzera o da un partecipante estero ammesso, e
   - 2. la succursale o il partecipante estero sono ammessi al commercio dalla competente autorità estera di vigilanza e sono soggetti all’obbligo di comunicazione nello Stato interessato o nello Stato di origine;
 - b. le operazioni in valori mobiliari esteri ammessi al commercio presso sede di negoziazione o sistema di negoziazione TRD in Svizzera e le operazioni in derivati relativi a tali valori, effettuate presso una sede di negoziazione o sistema di negoziazione TRD estera riconosciuta.
@@ -1063,7 +1071,7 @@ Sono considerate istituti finanziari esteri tutte le imprese organizzate secondo
 - b. nella ragione sociale, nella descrizione dello scopo sociale o in documenti aziendali utilizzano espressioni di cui all’articolo 13 capoverso 2 LIsFi o un’espressione di significato analogo; o
 - c. operano quali istituti finanziari ai sensi dell’articolo 2 capoverso 1 LIsFi.
 
-<sup>2</sup> Se la sua direzione effettiva si trova in Svizzera o se i suoi affari si svolgono essenzialmente o prevalentemente in Svizzera o a partire dalla Svizzera, l’istituto finanziario deve essere organizzato secondo il diritto svizzero e sottostà alle disposizioni relative agli istituti finanziari svizzeri.[^36]
+<sup>2</sup> Se la sua direzione effettiva si trova in Svizzera o se i suoi affari si svolgono essenzialmente o prevalentemente in Svizzera o a partire dalla Svizzera, l’istituto finanziario deve essere organizzato secondo il diritto svizzero e sottostà alle disposizioni relative agli istituti finanziari svizzeri.[^42]
 
 ###### Art. 77 Obbligo e condizioni di autorizzazione (art. 52 cpv. 1 e 53 LIsFi)
 
@@ -1082,7 +1090,7 @@ L’istituto finanziario estero deve:
 
 La succursale deve:
 
-- a. osservare le disposizioni della LSerFi[^37], se fornisce servizi finanziari di cui all’articolo 3 lettera c LSerFi;
+- a. osservare le disposizioni della LSerFi[^43], se fornisce servizi finanziari di cui all’articolo 3 lettera c LSerFi;
 - b. adempiere le condizioni secondo l’articolo 20 LIsFi nel caso degli istituti finanziari esteri che gestiscono valori mobiliari o svolgono l’attività di trustee (art. 52 cpv. 1 lett. a LIsFi);
 - c.
   essere sottoposta a una vigilanza:
@@ -1147,18 +1155,22 @@ La società di audit trasmette il suo rapporto:
 
 Prima di procedere alla scioglimento di una succursale, l’istituto finanziario estero richiede l’approvazione della FINMA.
 
-# Sezione 6:[^38] Rappresentanze (art. 58 cpv. 1 e 2 nonché 59 LIsFi)
+# Sezione 6:[^44] Rappresentanze (art. 58 cpv. 1 e 2 nonché 59 LIsFi)
 
 ###### Art. 82
 
 <sup>1</sup>
 
-La rappresentanza di un istituto finanziario estero che fornisce servizi finanziari di cui all’articolo 3 lettera c LSerFi[^39] deve:
+La rappresentanza di un istituto finanziario estero che fornisce servizi finanziari di cui all’articolo 3 lettera c LSerFi[^45] deve:
 
 - a. osservare le disposizioni della LSerFi;
 - b. provvedere all’iscrizione dei suoi consulenti alla clientela in un registro dei consulenti ai sensi dell’articolo 28 LSerFi se questi non forniscono i propri servizi in Svizzera esclusivamente a clienti professionali o istituzionali secondo l’articolo 4 LSerFi.
 
-<sup>2</sup> Il divieto di costituire una rappresentanza di una direzione dei fondi estera conformemente all’articolo 58 capoverso 2 LIsFi[^40] è applicabile esclusivamente in caso di attività di rappresentanza riferite alla direzione e all’amministrazione di fondi d’investimento.
+<sup>2</sup> Il divieto di costituire una rappresentanza di una direzione dei fondi estera conformemente all’articolo 58 capoverso 2 LIsFi[^46] è applicabile esclusivamente in caso di attività di rappresentanza riferite alla direzione e all’amministrazione di fondi d’investimento.
+
+<sup>3</sup> Se costituisce più rappresentanze in Svizzera, l’istituto finanziario estero deve richiedere l’autorizzazione per ognuna di esse.[^47]
+
+<sup>4</sup> Prima di procedere allo scioglimento di una rappresentanza, l’istituto finanziario estero deve richiedere l’approvazione della FINMA.[^48]
 
 # Capitolo 3: Vigilanza
 
@@ -1177,17 +1189,19 @@ La rappresentanza di un istituto finanziario estero che fornisce servizi finanzi
 L’organismo di vigilanza verifica in modo continuato se gli assoggettati alla sua vigilanza, in particolare:
 
 - a. adempiono i requisiti definiti nella LIsFi;
-- b. adempiono gli obblighi secondo la legge del 10 ottobre 1997[^41] sul riciclaggio di denaro (LRD);
-- c. adempiono gli obblighi secondo la LSerFi[^42], se forniscono servizi finanziari secondo l’articolo 3 lettera c LSerFi;
-- d. adempiono gli obblighi secondo la LICol[^43], se svolgono attività ad essa sottoposte.
+- b. adempiono gli obblighi secondo la legge del 10 ottobre 1997[^49] sul riciclaggio di denaro (LRD);
+- c. adempiono gli obblighi secondo la LSerFi[^50], se forniscono servizi finanziari secondo l’articolo 3 lettera c LSerFi;
+- d. adempiono gli obblighi secondo la LICol[^51], se svolgono attività ad essa sottoposte.
 
 <sup>2</sup> La FINMA emana per gli organismi di vigilanza prescrizioni concernenti la verifica e la vigilanza. In particolare prescrive agli organismi di vigilanza un sistema di valutazione dei rischi e requisiti minimi per il piano di vigilanza. Essa li consulta previamente.
 
-<sup>3</sup> Le attività di verifica e i relativi risultati devono essere esposti in rapporti di audit. I rapporti di audit devono essere redatti in una lingua ufficiale. Eventuali eccezioni previste da società di audit secondo l’articolo 43*k* LFINMA[^44] necessitano dell’approvazione dell’organismo di vigilanza.
+<sup>3</sup> Le attività di verifica e i relativi risultati devono essere esposti in rapporti di audit. I rapporti di audit devono essere redatti in una lingua ufficiale. Eventuali eccezioni previste da società di audit secondo l’articolo 43*k* LFINMA[^52] necessitano dell’approvazione dell’organismo di vigilanza.
 
 <sup>4</sup> Se vigila su un istituto finanziario la cui attività necessita di un’autorizzazione più ampia in caso di superamento dei valori soglia, l’organismo di vigilanza controlla che questi valori vengano rispettati ed eventualmente notifica il loro superamento alla FINMA e all’istituto finanziario.
 
 <sup>5</sup> La facoltà di emanare decisioni è riservata alla FINMA. La FINMA subentra all’organismo di vigilanza nell’attività di vigilanza continua se ciò è necessario ai fini dell’esecuzione delle leggi sui mercati finanziari di cui all’articolo 1 capoverso 1 LFINMA.
+
+<sup>6</sup> Se i gestori di patrimoni collettivi o le direzioni dei fondi operano come trustee, la FINMA esercita la vigilanza continua su queste attività. Per la verifica deve essere incaricata la stessa società di audit che si occupa della verifica dell’attività di gestore di patrimoni collettivi o di direzione dei fondi secondo l’articolo 63 capoverso 1 LIsFi.[^53]
 
 ###### Art. 85 Coordinamento delle attività di vigilanza (art. 5 e 62 LIsFi)
 
@@ -1197,7 +1211,7 @@ Nel caso dei gestori patrimoniali e dei trustee la FINMA e gli organismi di vigi
 
 Se non effettua direttamente la verifica degli assoggettati, l’organismo di vigilanza si assicura che:
 
-- a. la società di audit a cui ricorre sia incaricata correttamente e abilitata secondo l’articolo 43*k* LFINMA[^45];
+- a. la società di audit a cui ricorre sia incaricata correttamente e abilitata secondo l’articolo 43*k* LFINMA[^54];
 - b. la società di audit a cui ricorre attui le prescrizioni della FINMA;
 - c. l’ambito e il grado di approfondimento della verifica corrispondano alla valutazione dei rischi contenuta nel suo piano di vigilanza; e
 - d. la società di audit a cui ricorre lo informi immediatamente riguardo a irregolarità.
@@ -1221,9 +1235,9 @@ Se non effettua direttamente la verifica degli assoggettati, l’organismo di vi
 La società di audit verifica se gli assoggettati alla vigilanza, in particolare:
 
 - a. adempiono i requisiti definiti nella LIsFi;
-- b. adempiono gli obblighi secondo la LRD[^46];
-- c. adempiono gli obblighi secondo la LSerFi[^47], se forniscono servizi finanziari secondo l’articolo 3 lettera c LSerFi;
-- d. adempiono gli obblighi secondo la LICol[^48], se svolgono attività ad essa sottoposte.
+- b. adempiono gli obblighi secondo la LRD[^55];
+- c. adempiono gli obblighi secondo la LSerFi[^56], se forniscono servizi finanziari secondo l’articolo 3 lettera c LSerFi;
+- d. adempiono gli obblighi secondo la LICol[^57], se svolgono attività ad essa sottoposte.
 
 <sup>2</sup> Gli assoggettati alla vigilanza per i quali la società di audit presenta annualmente un’analisi dei rischi sono esonerati dall’obbligo di presentare un rapporto sulla conformità della loro attività secondo l’articolo 63 capoverso 3 LIsFi.
 
@@ -1237,7 +1251,7 @@ Le società di audit di assoggettati alla vigilanza che cooperano ai sensi degli
 
 ###### Art. 90
 
-L’articolo 24 LBCR[^49] si applica per analogia alle direzioni dei fondi e alle società di intermediazione mobiliare.
+L’articolo 24 LBCR[^58] si applica per analogia alle direzioni dei fondi e alle società di intermediazione mobiliare.
 
 # Capitolo 4: Disposizioni finali
 
@@ -1249,7 +1263,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>1</sup>
 
-I gestori patrimoniali e i trustee che fino all’entrata in vigore della LIsFi sono stati assoggettati alla vigilanza della FINMA in qualità di intermediari finanziari direttamente sottoposti secondo la LRD[^50] non devono più affiliarsi a un organismo di autodisciplina conformemente all’articolo 24 LRD se entro un anno dall’entrata in vigore della LIsFi:
+I gestori patrimoniali e i trustee che fino all’entrata in vigore della LIsFi sono stati assoggettati alla vigilanza della FINMA in qualità di intermediari finanziari direttamente sottoposti secondo la LRD[^59] non devono più affiliarsi a un organismo di autodisciplina conformemente all’articolo 24 LRD se entro un anno dall’entrata in vigore della LIsFi:
 
 - a. ottengono da un organismo di vigilanza la conferma dell’assoggettamento secondo l’articolo 7 capoverso 2 LIsFi; e
 - b. presentano una richiesta di autorizzazione alla FINMA.
@@ -1265,7 +1279,7 @@ Presentano un rapporto sulla conformità della loro attività alle disposizioni 
 
 <sup>1</sup> L’articolo 5 capoverso 2 LIsFi non si applica agli istituti finanziari che, al momento dell’entrata in vigore della LIsFi, sono già iscritti nel registro di commercio.
 
-<sup>2</sup> Gli istituti finanziari che forniscono servizi finanziari secondo la LSerFi[^51] devono affiliarsi a un organo di mediazione al più tardi sei mesi dopo che il Dipartimento federale delle finanze ha riconosciuto o istituito per essi un organo di mediazione secondo l’articolo 84 LSerFi. Il termine è osservato con la presentazione della richiesta.
+<sup>2</sup> Gli istituti finanziari che forniscono servizi finanziari secondo la LSerFi[^60] devono affiliarsi a un organo di mediazione al più tardi sei mesi dopo che il Dipartimento federale delle finanze ha riconosciuto o istituito per essi un organo di mediazione secondo l’articolo 84 LSerFi. Il termine è osservato con la presentazione della richiesta.
 
 <sup>3</sup> Gli istituti finanziari con sede all’estero, che a causa di una succursale o di una rappresentanza in Svizzera dispongono già di un’autorizzazione, non devono presentare una nuova richiesta di autorizzazione. Devono adempiere i requisiti legali entro un anno dall’entrata in vigore.
 
@@ -1273,7 +1287,7 @@ Presentano un rapporto sulla conformità della loro attività alle disposizioni 
 
 <sup>5</sup> L’articolo 77 capoverso 3 non si applica alle succursali che, al momento dell’entrata in vigore della LIsFi, sono già iscritte nel registro di commercio.
 
-<sup>6</sup> Le esenzioni che la FINMA ha concesso in virtù dell’articolo 18 capoverso 3 LICol[^52] nella versione del 28 settembre 2012[^53] ai gestori patrimoniali di investimenti collettivi di capitale continuano a essere applicate nell’ambito dell’articolo 7 della presente ordinanza.
+<sup>6</sup> Le esenzioni che la FINMA ha concesso in virtù dell’articolo 18 capoverso 3 LICol[^61] nella versione del 28 settembre 2012[^62] ai gestori patrimoniali di investimenti collettivi di capitale continuano a essere applicate nell’ambito dell’articolo 7 della presente ordinanza.
 
 ###### Art. 94 Entrata in vigore
 
@@ -1287,13 +1301,13 @@ Allegato 1
 
 I
 
-L’ordinanza del 2 dicembre 1996[^54] sulle borse è abrogata.
+L’ordinanza del 2 dicembre 1996[^63] sulle borse è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^55]
+...[^64]
 
 [^1]: RS 954.1
 [^2]: RS 210
@@ -1313,40 +1327,49 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^16]: Nuovo testo giusta il n. I 7 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
 [^17]: RS 220
 [^18]: RS 220
-[^19]: RS 220
-[^20]: RS 220
-[^21]: RS 951.31
+[^19]: Introdotto dall’all. n. 8 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^20]: Nuovo testo giusta l’all. n. 8 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^21]: RS 220
 [^22]: RS 220
-[^23]: RS 951.31
-[^24]: RS 952.03
-[^25]: RS 220
-[^26]: RS 951.31
-[^27]: RS 951.311
-[^28]: RS 950.1
+[^23]: Nuovo testo giusta l’all. n. 8 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^24]: Nuovo testo giusta l’all. n. 8 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^25]: RS 951.31
+[^26]: Introdotto dall’all. n. 8 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^27]: RS 220
+[^28]: RS 951.31
 [^29]: RS 952.03
-[^30]: Introdotto dal n. I 7 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
-[^31]: RS 952.02
-[^32]: RS 952.06
-[^33]: RS 952.02
-[^34]: Nuova espr. giusta il n. I 7 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^35]: RS 958.1
-[^36]: La correzione del 26 ago. 2022 concerne soltanto il testo francese (RU 2022 470).
-[^37]: RS 950.1
-[^38]: Nuovo testo giusta il n. I 7 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
-[^39]: RS 950.1
-[^40]: RS 954.1
-[^41]: RS 955.0
-[^42]: RS 950.1
-[^43]: RS 951.31
-[^44]: RS 956.1
-[^45]: RS 956.1
-[^46]: RS 955.0
-[^47]: RS 950.1
-[^48]: RS 951.31
-[^49]: RS 952.0
-[^50]: RS 955.0
-[^51]: RS 950.1
-[^52]: RS 951.31
-[^53]: RU 2013 585
-[^54]: [RU 1997 85, 2044 art. 2; 2004 2781; 2005 4849 n. III; 2006 4307 all. 7 n. 2; 2008 5363 all. n. 9; 2012 5441 all. 6 n. 3; 2013 1111; 2014 1269 all. 2 n. 6, 2321 all. 4 n. 2, 4295 all. n. 4; 2015 5413 all. 1 n. 12; 2017 3715 n. III]
-[^55]: Le mod. possono essere consultate alla RU 2019 4633.
+[^30]: RS 220
+[^31]: Nuovo testo giusta l’all. n. 8 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^32]: RS 951.31
+[^33]: RS 951.311
+[^34]: RS 950.1
+[^35]: RS 952.03
+[^36]: Introdotto dal n. I 7 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^37]: RS 952.02
+[^38]: RS 952.06
+[^39]: RS 952.02
+[^40]: Nuova espr. giusta il n. I 7 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^41]: RS 958.1
+[^42]: La correzione del 26 ago. 2022 concerne soltanto il testo francese (RU 2022 470).
+[^43]: RS 950.1
+[^44]: Nuovo testo giusta il n. I 7 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^45]: RS 950.1
+[^46]: RS 954.1
+[^47]: Introdotto dall’all. n. 8 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^48]: Introdotto dall’all. n. 8 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^49]: RS 955.0
+[^50]: RS 950.1
+[^51]: RS 951.31
+[^52]: RS 956.1
+[^53]: Introdotto dall’all. n. 8 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^54]: RS 956.1
+[^55]: RS 955.0
+[^56]: RS 950.1
+[^57]: RS 951.31
+[^58]: RS 952.0
+[^59]: RS 955.0
+[^60]: RS 950.1
+[^61]: RS 951.31
+[^62]: RU 2013 585
+[^63]: [RU 1997 85, 2044 art. 2; 2004 2781; 2005 4849 n. III; 2006 4307 all. 7 n. 2; 2008 5363 all. n. 9; 2012 5441 all. 6 n. 3; 2013 1111; 2014 1269 all. 2 n. 6, 2321 all. 4 n. 2, 4295 all. n. 4; 2015 5413 all. 1 n. 12; 2017 3715 n. III]
+[^64]: Le mod. possono essere consultate alla RU 2019 4633.
