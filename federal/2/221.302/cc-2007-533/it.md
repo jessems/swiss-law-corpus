@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/533"
 title: "Legge federale del 16 dicembre 2005 sull'abilitazione e la sorveglianza dei revisori (Legge sui revisori, LSR)"
 short: "LSR"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/533/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2007-533-20230901-it-xml-7.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/533/20240301/it/xml/fedlex-data-admin-ch-eli-cc-2007-533-20240301-it-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale*<br>*sull’abilitazione e la sorveglianza dei revisori
 
 (Legge sui revisori, LSR)
 
-del 16 dicembre 2005 (Stato 1° settembre 2023)
+del 16 dicembre 2005 (Stato 1° marzo 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -41,12 +41,13 @@ Nella presente legge s’intende per:[^3]
 - a.[^4]
   *servizi di revisione:*
   - 1. verifiche e conferme che devono essere eseguite, secondo le disposizioni del diritto federale, da un revisore abilitato o da un perito revisore abilitato o da un’impresa di revisione sotto sorveglianza statale,
-  - 2. verifiche che, secondo l’articolo 24 capoverso 1 lettera a della legge del 22 giugno 2007[^5] sulla vigilanza dei mercati finanziari (LFINMA), sono eseguite da una società di audit abilitata;
+  - 2.[^5] verifiche che, secondo l’articolo 24 capoverso 1 lettera a della legge del 22 giugno 2007[^6] sulla vigilanza dei mercati finanziari (LFINMA) o l’articolo 118*i* della legge del 23 giugno 2006[^7] sugli investimenti collettivi (LICol), sono eseguite da una società di audit abilitata;
 - b. *imprese di revisione:* imprese individuali, società di persone o persone giuridiche iscritte nel registro di commercio che forniscono servizi di revisione;
-- c.[^6]
+- c.[^8]
   *società di interesse pubblico:*
-  - 1. società con azioni quotate in borsa ai sensi dell’articolo 727 capoverso 1 numero 1 del Codice delle obbligazioni (CO)[^7],
-  - 2. assoggettati alla vigilanza, ai sensi dell’articolo 3 LFINMA, che devono incaricare una società di audit abilitata conformemente all’articolo 9*a* della presente legge di eseguire una verifica di cui all’articolo 24 LFINMA.
+  - 1. società con azioni quotate in borsa ai sensi dell’articolo 727 capoverso 1 numero 1 del Codice delle obbligazioni (CO)[^9],
+  - 2. assoggettati alla vigilanza, ai sensi dell’articolo 3 LFINMA, che devono incaricare una società di audit abilitata conformemente all’articolo 9*a* della presente legge di eseguire una verifica di cui all’articolo 24 LFINMA,
+  - 3.[^10] investimenti collettivi di capitale di cui all’articolo 118*a* LICol per i quali una società di audit abilitata conformemente all’articolo 9*a* della presente legge deve essere incaricata di eseguire una verifica secondo l’articolo 118*i* LICol.
 
 # Sezione 2: Disposizioni generali sull’abilitazione a fornire servizi di revisione
 
@@ -98,7 +99,7 @@ Un’impresa di revisione è abilitata a esercitare la funzione di perito reviso
 
 <sup>2</sup> I servizi pubblici di controllo delle finanze sono abilitati a fungere da impresa di revisione se adempiono i requisiti di cui al capoverso 1. Non vengono però abilitati quale impresa di revisione sotto sorveglianza statale.
 
-# Sezione 3: Disposizioni particolari sull’abilitazione a fornire servizi di revisione per società di interesse pubblico[^8]
+# Sezione 3: Disposizioni particolari sull’abilitazione a fornire servizi di revisione per società di interesse pubblico[^11]
 
 ###### Art. 7 Principio
 
@@ -106,17 +107,17 @@ Un’impresa di revisione è abilitata a esercitare la funzione di perito reviso
 
 <sup>2</sup> Su domanda, le altre imprese di revisione che adempiono le condizioni legali sono parimenti abilitate a esercitare la funzione di impresa di revisione sotto sorveglianza statale.
 
-<sup>3</sup> L’abilitazione è di durata indeterminata.[^9]
+<sup>3</sup> L’abilitazione è di durata indeterminata.[^12]
 
 ###### Art. 8 Casi speciali nel contesto internazionale
 
 <sup>1</sup>
 
-Necessitano di un’abilitazione a esercitare la funzione di impresa di revisione sotto sorveglianza statale anche le imprese di revisione che forniscono servizi di revisione ai sensi dell’articolo 2 lettera a numero 1 o servizi secondo il diritto estero ad essi paragonabili per:[^10]
+Necessitano di un’abilitazione a esercitare la funzione di impresa di revisione sotto sorveglianza statale anche le imprese di revisione che forniscono servizi di revisione ai sensi dell’articolo 2 lettera a numero 1 o servizi secondo il diritto estero ad essi paragonabili per:[^13]
 
 - a. società secondo il diritto estero i cui titoli di partecipazione sono quotati in una borsa svizzera;
-- b.[^11] società secondo il diritto estero i cui prestiti in obbligazioni sono quotati in una borsa svizzera;
-- [tab] c. e d.[^12] …
+- b.[^14] società secondo il diritto estero i cui prestiti in obbligazioni sono quotati in una borsa svizzera;
+- c. e d.[^15] …
 
 <sup>2</sup> L’obbligo d’abilitazione viene a cadere se l’impresa di revisione sottostà a un’autorità estera di sorveglianza dei revisori riconosciuta dal Consiglio federale.
 
@@ -125,11 +126,11 @@ Necessitano di un’abilitazione a esercitare la funzione di impresa di revision
 L’obbligo d’abilitazione viene inoltre a cadere per le imprese di revisione che forniscono servizi di revisione per una società di cui al capoverso 1 lettera b se:
 
 - a. i prestiti in obbligazioni di tale società sono garantiti da una società che dispone di un’impresa di revisione che adempie le condizioni del capoverso 1 o 2; o
-- b. gli investitori sono esplicitamente resi attenti al fatto che l’impresa di revisione non sottostà alla sorveglianza statale.[^13]
+- b. gli investitori sono esplicitamente resi attenti al fatto che l’impresa di revisione non sottostà alla sorveglianza statale.[^16]
 
-<sup>4</sup> Le imprese di revisione per le quali l’obbligo d’abilitazione viene a cadere secondo il capoverso 2 devono annunciarsi presso l’autorità di sorveglianza. Il Consiglio federale disciplina tale obbligo.[^14]
+<sup>4</sup> Le imprese di revisione per le quali l’obbligo d’abilitazione viene a cadere secondo il capoverso 2 devono annunciarsi presso l’autorità di sorveglianza. Il Consiglio federale disciplina tale obbligo.[^17]
 
-<sup>5</sup> L’autorità di sorveglianza stabilisce in che modo va indicato che un’impresa di revisione non sottostà alla sorveglianza statale.[^15]
+<sup>5</sup> L’autorità di sorveglianza stabilisce in che modo va indicato che un’impresa di revisione non sottostà alla sorveglianza statale.[^18]
 
 ###### Art. 9 Condizioni
 
@@ -138,12 +139,12 @@ L’obbligo d’abilitazione viene inoltre a cadere per le imprese di revisione 
 Sono abilitate a fornire servizi di revisione per società di interesse pubblico le imprese di revisione che:
 
 - a. adempiono le condizioni per l’abilitazione a esercitare la funzione di perito revisore;
-- b. garantiscono il rispetto degli obblighi legali[^16];
+- b. garantiscono il rispetto degli obblighi legali[^19];
 - c. sono sufficientemente assicurate contro i rischi di responsabilità.
 
 <sup>2</sup> L’autorità di sorveglianza può concedere l’abilitazione in base a un’abilitazione estera, purché le condizioni secondo la presente legge siano adempiute.
 
-###### Art. 9a[^17] Condizioni per l’abilitazione a eseguire verifiche secondo le leggi sui mercati finanziari
+###### Art. 9a[^20] Condizioni per l’abilitazione a eseguire verifiche secondo le leggi sui mercati finanziari
 
 <sup>1</sup>
 
@@ -151,7 +152,7 @@ Un’impresa di revisione è abilitata quale società di audit per eseguire veri
 
 - a. è abilitata secondo l’articolo 9 capoverso 1;
 - b. è sufficientemente organizzata per eseguire tali verifiche; e
-- c. non esercita nessun’altra attività sottoposta all’obbligo di autorizzazione ai sensi delle leggi sui mercati finanziari (art. 1 cpv. 1 LFINMA[^18]).
+- c. non esercita nessun’altra attività sottoposta all’obbligo di autorizzazione ai sensi delle leggi sui mercati finanziari (art. 1 cpv. 1 LFINMA[^21]).
 
 <sup>2</sup>
 
@@ -162,13 +163,13 @@ Una persona è abilitata a esercitare la funzione di responsabile delle verifich
 
 <sup>3</sup> Per l’abilitazione di cui al capoverso 2 lettera a, in deroga all’articolo 4 capoverso 4 è possibile considerare anche l’esperienza professionale maturata nelle verifiche eseguite secondo l’articolo 24 capoverso 1 lettere a e b LFINMA.
 
-<sup>4</sup> ...[^19]
+<sup>4</sup> ...[^22]
 
-<sup>4bis</sup> Il Consiglio federale può prevedere condizioni agevolate per l’abilitazione di società di audit e di auditor responsabili a eseguire la verifica delle persone di cui all’articolo 1*b* della legge dell’8 novembre 1934[^20] sulle banche.[^21]
+<sup>4bis</sup> Il Consiglio federale può prevedere condizioni agevolate per l’abilitazione di società di audit e di auditor responsabili a eseguire la verifica delle persone di cui all’articolo 1*b* della legge dell’8 novembre 1934[^23] sulle banche.[^24]
 
-<sup>5</sup> ...[^22]
+<sup>5</sup> ...[^25]
 
-###### Art. 10[^23]
+###### Art. 10[^26]
 
 # Sezione 4: Obblighi delle imprese di revisione sotto sorveglianza statale
 
@@ -176,7 +177,7 @@ Una persona è abilitata a esercitare la funzione di responsabile delle verifich
 
 <sup>1</sup>
 
-Oltre ad adempiere le disposizioni legali generali concernenti l’indipendenza dell’ufficio di revisione (art. 728 CO[^24]), nel fornire servizi di revisione per società di interesse pubblico le imprese di revisione sotto sorveglianza statale devono rispettare i seguenti principi:
+Oltre ad adempiere le disposizioni legali generali concernenti l’indipendenza dell’ufficio di revisione (art. 728 CO[^27]), nel fornire servizi di revisione per società di interesse pubblico le imprese di revisione sotto sorveglianza statale devono rispettare i seguenti principi:
 
 - a. gli onorari annui risultanti da servizi di revisione e altri servizi forniti per una singola società e per le società poste con essa sotto una direzione unica (gruppo) non devono superare il 10 per cento della somma complessiva degli onorari percepiti;
 - b. se assumono con mansioni direttive una persona che in una società aveva funzioni decisionali o una posizione direttiva in relazione al rendiconto, esse non possono fornire servizi di revisione per tale società per la durata di due anni dal momento dell’assunzione di tale persona;
@@ -192,7 +193,7 @@ Oltre ad adempiere le disposizioni legali generali concernenti l’indipendenza 
 
 Le imprese di revisione sotto sorveglianza statale assicurano un’organizzazione adeguata ed emanano in particolare istruzioni scritte circa:
 
-- a.[^25] l’impiego, la formazione e la formazione continua, la valutazione, il diritto di firma e la deontologia dei collaboratori;
+- a.[^28] l’impiego, la formazione e la formazione continua, la valutazione, il diritto di firma e la deontologia dei collaboratori;
 - b. l’assunzione di nuovi mandati concernenti servizi di revisione e il proseguimento di quelli esistenti;
 - c. la sorveglianza delle misure volte ad assicurare l’indipendenza e la qualità.
 
@@ -205,9 +206,9 @@ Le imprese di revisione sotto sorveglianza statale assicurano per i singoli serv
 - c. il rispetto delle prescrizioni e degli standard determinanti per la verifica e l’indipendenza;
 - d. un controllo qualificato e indipendente dei risultati delle verifiche.
 
-###### Art. 13 Accesso ai locali[^26]
+###### Art. 13 Accesso ai locali[^29]
 
-<sup>1</sup> …[^27]
+<sup>1</sup> …[^30]
 
 <sup>2</sup> Le imprese di revisione sotto sorveglianza statale devono permettere all’autorità di sorveglianza di accedere ai loro locali in qualsiasi momento.
 
@@ -215,7 +216,7 @@ Le imprese di revisione sotto sorveglianza statale assicurano per i singoli serv
 
 <sup>1</sup> Le imprese di revisione sotto sorveglianza statale aggiornano al 30 giugno di ogni anno i documenti d’abilitazione e li presentano all’autorità di sorveglianza entro il 30 settembre. I documenti rimasti invariati non devono più essere presentati.
 
-<sup>2</sup> …[^28]
+<sup>2</sup> …[^31]
 
 # Sezione 5: Abilitazione e sorveglianza
 
@@ -228,15 +229,15 @@ L’autorità di sorveglianza decide, su domanda, in merito all’abilitazione d
 - a. revisori;
 - b. periti revisori;
 - c. imprese di revisione sotto sorveglianza statale;
-- d.[^29] società di audit e auditor responsabili a eseguire verifiche secondo le leggi sui mercati finanziari (art. 1 cpv. 1 LFINMA[^30]) conformemente all’articolo 9*a*.
+- d.[^32] società di audit e auditor responsabili a eseguire verifiche secondo le leggi sui mercati finanziari (art. 1 cpv. 1 LFINMA[^33]) conformemente all’articolo 9*a*.
 
-<sup>1bis</sup> Essa può limitare l’abilitazione a fornire certi tipi di servizi di revisione per determinate società di interesse pubblico.[^31]
+<sup>1bis</sup> Essa può limitare l’abilitazione a fornire certi tipi di servizi di revisione per determinate società di interesse pubblico.[^34]
 
 <sup>2</sup> L’autorità di sorveglianza tiene un registro delle persone fisiche e delle imprese di revisione abilitate. Il registro è pubblico ed è accessibile in Internet. Il Consiglio federale disciplina il contenuto del registro.
 
 <sup>3</sup> Le persone fisiche e imprese di revisione registrate devono comunicare all’autorità di sorveglianza qualsiasi cambiamento dei fatti iscritti a registro.
 
-###### Art. 15a[^32] Obblighi d’informazione e di notificazione
+###### Art. 15a[^35] Obblighi d’informazione e di notificazione
 
 <sup>1</sup>
 
@@ -250,24 +251,24 @@ Le persone e le imprese seguenti devono fornire all’autorità di sorveglianza 
 
 <sup>2</sup> Le persone e le imprese di cui al capoverso 1 lettere a e b devono notificare senza indugio all’autorità di sorveglianza, in forma scritta, i fatti importanti concernenti l’abilitazione o la sorveglianza.
 
-###### Art. 15b[^33] Trattamento di dati personali e di dati concernenti persone giuridiche
+###### Art. 15b[^36] Trattamento di dati personali e di dati concernenti persone giuridiche
 
-Per l’adempimento dei suoi compiti legali, l’autorità di sorveglianza può trattare dati personali e dati concernenti persone giuridiche, compresi dati personali degni di particolare protezione ai sensi della legge federale del 25 settembre 2020[^34] sulla protezione dei dati e dati concernenti persone giuridiche degni di particolare protezione ai sensi della legge del 21 marzo 1997[^35] sull’organizzazione del Governo e dell’Amministrazione.
+Per l’adempimento dei suoi compiti legali, l’autorità di sorveglianza può trattare dati personali e dati concernenti persone giuridiche, compresi dati personali degni di particolare protezione ai sensi della legge federale del 25 settembre 2020[^37] sulla protezione dei dati e dati concernenti persone giuridiche degni di particolare protezione ai sensi della legge del 21 marzo 1997[^38] sull’organizzazione del Governo e dell’Amministrazione.
 
 ###### Art. 16 Controllo delle imprese di revisione sotto sorveglianza statale
 
-<sup>1</sup> L’autorità di sorveglianza sottopone le imprese di revisione sotto sorveglianza statale a un controllo approfondito almeno ogni tre anni.[^36]
+<sup>1</sup> L’autorità di sorveglianza sottopone le imprese di revisione sotto sorveglianza statale a un controllo approfondito almeno ogni tre anni.[^39]
 
-<sup>1bis</sup> ...[^37]
+<sup>1bis</sup> ...[^40]
 
-<sup>1ter</sup> Quando sospetta vi siano infrazioni agli obblighi legali, l’autorità di sorveglianza procede a un controllo a prescindere dalla frequenza prevista al capoverso 1.[^38]
+<sup>1ter</sup> Quando sospetta vi siano infrazioni agli obblighi legali, l’autorità di sorveglianza procede a un controllo a prescindere dalla frequenza prevista al capoverso 1.[^41]
 
 <sup>2</sup>
 
 L’autorità di sorveglianza controlla:
 
 - a. la correttezza delle indicazioni fornite nei documenti d’abilitazione;
-- b.[^39] l’adempimento degli obblighi legali, degli standard determinanti per la verifica e la garanzia della qualità da essa riconosciuti, come pure il rispetto dei principi professionali, delle regole deontologiche e, se del caso, del regolamento di quotazione;
+- b.[^42] l’adempimento degli obblighi legali, degli standard determinanti per la verifica e la garanzia della qualità da essa riconosciuti, come pure il rispetto dei principi professionali, delle regole deontologiche e, se del caso, del regolamento di quotazione;
 - c. la qualità dei servizi di revisione forniti, procedendo per sondaggio;
 - d. il rispetto e l’attuazione delle istruzioni da essa impartite.
 
@@ -275,7 +276,7 @@ L’autorità di sorveglianza controlla:
 
 <sup>4</sup> Se constata infrazioni agli obblighi legali, l’autorità di sorveglianza ammonisce per scritto l’impresa di revisione sotto sorveglianza statale, le impartisce istruzioni per regolarizzare la situazione e le impone un termine massimo di 12 mesi per farlo. Per motivi gravi può prorogare il termine adeguatamente.
 
-###### Art. 16a[^40] Standard di verifica e di garanzia della qualità
+###### Art. 16a[^43] Standard di verifica e di garanzia della qualità
 
 <sup>1</sup> Nel fornire servizi di revisione ai sensi dell’articolo 2 lettera a numero 1, le imprese di revisione sotto sorveglianza statale devono attenersi agli standard determinanti per la verifica e la garanzia della qualità.
 
@@ -283,13 +284,13 @@ L’autorità di sorveglianza controlla:
 
 ###### Art. 17 Revoca dell’abilitazione
 
-<sup>1</sup> L’autorità di sorveglianza può revocare l’abilitazione a tempo determinato o indeterminato a una persona fisica abilitata o a un’impresa di revisione abilitata che non adempiono più le condizioni per l’abilitazione di cui agli articoli 4–6 o 9*a*. Se le condizioni per l’abilitazione possono essere ristabilite, la revoca è dapprima comminata. Se la revoca dell’abilitazione è sproporzionata, l’autorità di sorveglianza le ammonisce per scritto.[^41]
+<sup>1</sup> L’autorità di sorveglianza può revocare l’abilitazione a tempo determinato o indeterminato a una persona fisica abilitata o a un’impresa di revisione abilitata che non adempiono più le condizioni per l’abilitazione di cui agli articoli 4–6 o 9*a*. Se le condizioni per l’abilitazione possono essere ristabilite, la revoca è dapprima comminata. Se la revoca dell’abilitazione è sproporzionata, l’autorità di sorveglianza le ammonisce per scritto.[^44]
 
 <sup>2</sup> L’autorità di sorveglianza può revocare l’abilitazione a tempo determinato o indeterminato a un’impresa di revisione sotto sorveglianza statale che non adempie più le condizioni per l’abilitazione o viola gli obblighi legali ripetutamente o in modo grave. La revoca deve essere dapprima comminata, tranne in caso di gravi infrazioni alla legge.
 
 <sup>3</sup> L’autorità di sorveglianza informa le società interessate e la borsa in merito alla revoca dell’abilitazione.
 
-<sup>4</sup> Nel corso della durata della revoca a tempo determinato, la persona fisica o l’impresa di revisione in questione continuano a sottostare agli obblighi d’informazione e di notificazione di cui all’articolo 15*a*.[^42]
+<sup>4</sup> Nel corso della durata della revoca a tempo determinato, la persona fisica o l’impresa di revisione in questione continuano a sottostare agli obblighi d’informazione e di notificazione di cui all’articolo 15*a*.[^45]
 
 ###### Art. 18 Misure nei confronti di persone fisiche attive per conto di imprese di revisione sotto sorveglianza statale
 
@@ -319,9 +320,9 @@ L’autorità di sorveglianza ammonisce per scritto le persone fisiche attive pe
 
 # Sezione 6: Assistenza amministrativa e giudiziaria
 
-###### Art. 22 Autorità svizzere di sorveglianza[^43]
+###### Art. 22 Autorità svizzere di sorveglianza[^46]
 
-<sup>1</sup> L’autorità di sorveglianza e le altre autorità svizzere di sorveglianza si scambiano tutte le informazioni e i documenti di cui hanno bisogno per applicare la rispettiva legislazione.[^44] Esse coordinano le loro attività di sorveglianza per evitare doppioni.
+<sup>1</sup> L’autorità di sorveglianza e le altre autorità svizzere di sorveglianza si scambiano tutte le informazioni e i documenti di cui hanno bisogno per applicare la rispettiva legislazione.[^47] Esse coordinano le loro attività di sorveglianza per evitare doppioni.
 
 <sup>2</sup> L’autorità di sorveglianza e le autorità di sorveglianza istituite da una legge speciale si informano reciprocamente in merito a procedimenti pendenti e a decisioni potenzialmente pertinenti per l’attività di sorveglianza.
 
@@ -345,18 +346,18 @@ L’autorità di sorveglianza ammonisce per scritto le persone fisiche attive pe
 
 Le autorità penali notificano all’autorità di sorveglianza tutti i procedimenti in relazione a un servizio di revisione fornito da un’impresa di revisione sotto sorveglianza statale; esse le trasmettono le sentenze e i decreti d’abbandono. Sono notificati in particolare i procedimenti relativi alle seguenti disposizioni:
 
-- a. articoli 146, 152, 153, 161, 166, 251, 253–255 e 321 del Codice penale[^45];
-- b. articolo 47 della legge dell’8 novembre 1934[^46] sulle banche;
-- c.[^47] articolo 69 della legge del 15 giugno 2018[^48] sugli istituti finanziari;
-- d.[^49] articolo 147 della legge del 19 giugno 2015[^50] sull’infrastruttura finanziaria.
+- a. articoli 146, 152, 153, 161, 166, 251, 253–255 e 321 del Codice penale[^48];
+- b. articolo 47 della legge dell’8 novembre 1934[^49] sulle banche;
+- c.[^50] articolo 69 della legge del 15 giugno 2018[^51] sugli istituti finanziari;
+- d.[^52] articolo 147 della legge del 19 giugno 2015[^53] sull’infrastruttura finanziaria.
 
 ###### Art. 25 Tribunali civili
 
-I tribunali civili cantonali e il Tribunale federale notificano all’autorità di sorveglianza tutti i procedimenti relativi alla responsabilità per la revisione (art. 755 CO[^51]) in relazione a un servizio di revisione fornito da un’impresa di revisione sotto sorveglianza statale e le trasmettono le sentenze e altre decisioni che terminano un simile procedimento.
+I tribunali civili cantonali e il Tribunale federale notificano all’autorità di sorveglianza tutti i procedimenti relativi alla responsabilità per la revisione (art. 755 CO[^54]) in relazione a un servizio di revisione fornito da un’impresa di revisione sotto sorveglianza statale e le trasmettono le sentenze e altre decisioni che terminano un simile procedimento.
 
-###### Art. 25a[^52] Organismi di autodisciplina
+###### Art. 25a[^55] Organismi di autodisciplina
 
-Gli organismi di autodisciplina ai sensi della legge del 10 ottobre 1997[^53] sul riciclaggio di denaro notificano all’autorità di sorveglianza tutti i fatti e le trasmettono tutte le informazioni e i documenti in relazione a una società di audit o a un auditor responsabile di cui l’autorità ha bisogno per adempiere i suoi compiti.
+Gli organismi di autodisciplina ai sensi della legge del 10 ottobre 1997[^56] sul riciclaggio di denaro notificano all’autorità di sorveglianza tutti i fatti e le trasmettono tutte le informazioni e i documenti in relazione a una società di audit o a un auditor responsabile di cui l’autorità ha bisogno per adempiere i suoi compiti.
 
 ###### Art. 26 Cooperazione con le autorità estere preposte alla sorveglianza dei revisori
 
@@ -367,7 +368,7 @@ Gli organismi di autodisciplina ai sensi della legge del 10 ottobre 1997[^53] su
 L’autorità di sorveglianza può trasmettere alle autorità estere preposte alla sorveglianza dei revisori informazioni e documenti non accessibili al pubblico, a condizione che tali autorità:
 
 - a. utilizzino le informazioni e i documenti così ottenuti esclusivamente ai fini della sorveglianza diretta di persone e imprese che forniscono servizi di revisione;
-- b.[^54] siano vincolate al segreto d’ufficio o al segreto professionale, ferme restando le prescrizioni sulla pubblicità dei procedimenti e l’informazione del pubblico su simili procedimenti;
+- b.[^57] siano vincolate al segreto d’ufficio o al segreto professionale, ferme restando le prescrizioni sulla pubblicità dei procedimenti e l’informazione del pubblico su simili procedimenti;
 - c. inoltrino tali informazioni e documenti soltanto con la sua autorizzazione preventiva o in virtù di un’autorizzazione contenuta in un trattato internazionale e soltanto ad autorità e organi incaricati di compiti di sorveglianza nell’interesse pubblico e vincolati al segreto d’ufficio e al segreto professionale.
 
 <sup>3</sup> L’autorità di sorveglianza nega l’autorizzazione se le informazioni e i documenti sono destinati a essere inoltrati ad autorità penali o ad autorità e organi abilitati ad infliggere sanzioni di diritto amministrativo e il genere del reato escluderebbe l’assistenza giudiziaria in materia penale. Essa decide d’intesa con l’Ufficio federale di giustizia.
@@ -378,13 +379,13 @@ L’autorità di sorveglianza può trasmettere alle autorità estere preposte al
 
 <sup>1</sup> Ai fini dell’attuazione della presente legge, l’autorità di sorveglianza può chiedere alle autorità estere preposte alla sorveglianza dei revisori di eseguire atti di verifica all’estero. In virtù di un’autorizzazione contenuta in un trattato internazionale o con l’autorizzazione preventiva dell’autorità estera preposta alla sorveglianza dei revisori, essa può eseguire autonomamente atti di verifica all’estero.
 
-<sup>2</sup> Su loro richiesta, l’autorità di sorveglianza può eseguire atti di verifica in Svizzera per le autorità estere preposte alla sorveglianza dei revisori se lo Stato richiedente accorda la reciprocità. L’articolo 26 capoversi 2 e 3 si applica per analogia.[^55]
+<sup>2</sup> Su loro richiesta, l’autorità di sorveglianza può eseguire atti di verifica in Svizzera per le autorità estere preposte alla sorveglianza dei revisori se lo Stato richiedente accorda la reciprocità. L’articolo 26 capoversi 2 e 3 si applica per analogia.[^58]
 
 <sup>3</sup> In virtù di un’autorizzazione contenuta in un trattato internazionale o con l’autorizzazione preventiva dell’autorità di sorveglianza, le autorità estere preposte alla sorveglianza dei revisori possono eseguire autonomamente atti di verifica in Svizzera se lo Stato richiedente accorda la reciprocità. L’articolo 26 capoversi 2 e 3 si applica per analogia.
 
 <sup>4</sup> L’autorità di sorveglianza può accompagnare le autorità estere preposte alla sorveglianza dei revisori nel corso dei loro atti di verifica eseguiti in Svizzera. La persona o impresa interessata può esigere tale accompagnamento.
 
-<sup>4bis</sup> Ai fini degli atti di verifica compiuti per le autorità estere di sorveglianza (cpv. 2) e l’accompagnamento delle autorità estere di sorveglianza nel corso dei loro atti di verifica eseguiti in Svizzera (cpv. 4), l’autorità di sorveglianza dispone, nei confronti delle imprese di revisione e delle imprese verificate in questione, degli stessi poteri di cui dispone nei confronti delle imprese di revisione sotto sorveglianza statale e delle imprese da queste verificate.[^56]
+<sup>4bis</sup> Ai fini degli atti di verifica compiuti per le autorità estere di sorveglianza (cpv. 2) e l’accompagnamento delle autorità estere di sorveglianza nel corso dei loro atti di verifica eseguiti in Svizzera (cpv. 4), l’autorità di sorveglianza dispone, nei confronti delle imprese di revisione e delle imprese verificate in questione, degli stessi poteri di cui dispone nei confronti delle imprese di revisione sotto sorveglianza statale e delle imprese da queste verificate.[^59]
 
 <sup>5</sup> Il Consiglio federale è autorizzato, entro i limiti dei capoversi 2 e 3, a disciplinare in accordi internazionali la cooperazione con autorità estere preposte alla sorveglianza dei revisori.
 
@@ -394,23 +395,23 @@ L’autorità di sorveglianza può trasmettere alle autorità estere preposte al
 
 <sup>1</sup> La sorveglianza secondo la presente legge compete all’Autorità federale di sorveglianza dei revisori (autorità di sorveglianza).
 
-<sup>2</sup> L’autorità di sorveglianza è un istituto di diritto pubblico con personalità giuridica propria. Essa esercita la sorveglianza in modo indipendente (art. 38).[^57]
+<sup>2</sup> L’autorità di sorveglianza è un istituto di diritto pubblico con personalità giuridica propria. Essa esercita la sorveglianza in modo indipendente (art. 38).[^60]
 
 <sup>3</sup> L’autorità di sorveglianza gode di autonomia organizzativa e gestionale e tiene una contabilità propria.
 
-<sup>4</sup> L’autorità di sorveglianza è gestita secondo i principi dell’economia aziendale.[^58]
+<sup>4</sup> L’autorità di sorveglianza è gestita secondo i principi dell’economia aziendale.[^61]
 
-<sup>5</sup> L’autorità di sorveglianza è legittimata a interporre ricorso al Tribunale federale nell’ambito disciplinato dalla presente legge.[^59]
+<sup>5</sup> L’autorità di sorveglianza è legittimata a interporre ricorso al Tribunale federale nell’ambito disciplinato dalla presente legge.[^62]
 
 ###### Art. 29 Organi
 
 L’autorità di sorveglianza si compone degli organi seguenti:
 
 - a. consiglio d’amministrazione;
-- b.[^60] direzione;
+- b.[^63] direzione;
 - c. ufficio di revisione.
 
-###### Art. 30[^61] Consiglio d’amministrazione
+###### Art. 30[^64] Consiglio d’amministrazione
 
 <sup>1</sup> Il consiglio d’amministrazione è l’organo direttivo superiore. È composto al massimo di cinque membri esperti in materia, ma indipendenti dal ramo professionale della revisione.
 
@@ -422,9 +423,9 @@ L’autorità di sorveglianza si compone degli organi seguenti:
 
 <sup>5</sup> Il Consiglio federale può revocare uno o più membri del consiglio d’amministra-zione per motivi importanti.
 
-<sup>6</sup> Il Consiglio federale stabilisce le indennità dei membri del consiglio d’ammini-strazione. All’onorario dei membri del consiglio d’amministrazione e alle altre condizioni contrattuali convenute con essi si applica l’articolo 6*a* capoversi 1–4 della legge del 24 marzo 2000[^62] sul personale federale (LPers).
+<sup>6</sup> Il Consiglio federale stabilisce le indennità dei membri del consiglio d’ammini-strazione. All’onorario dei membri del consiglio d’amministrazione e alle altre condizioni contrattuali convenute con essi si applica l’articolo 6*a* capoversi 1–4 della legge del 24 marzo 2000[^65] sul personale federale (LPers).
 
-###### Art. 30a[^63] Compiti del consiglio d’amministrazione
+###### Art. 30a[^66] Compiti del consiglio d’amministrazione
 
 Il consiglio d’amministrazione ha i compiti seguenti:
 
@@ -442,7 +443,7 @@ Il consiglio d’amministrazione ha i compiti seguenti:
 - l. adotta il preventivo;
 - m. elabora e adotta per ogni esercizio un rapporto di gestione; sottopone per approvazione al Consiglio federale il rapporto di gestione riveduto; presenta al contempo al Consiglio federale una proposta di discarico e pubblica il rapporto di gestione una volta approvato.
 
-###### Art. 31[^64] Direzione
+###### Art. 31[^67] Direzione
 
 <sup>1</sup> La direzione è l’organo operativo. A suo capo è posto un direttore.
 
@@ -459,7 +460,7 @@ La direzione ha in particolare i compiti seguenti:
 - g. può partecipare a organizzazioni e organi internazionali che si occupano di questioni legate alla sorveglianza dei revisori;
 - h. adempie tutti i compiti che la presente legge non attribuisce a un altro organo.
 
-###### Art. 32[^65] Ufficio di revisione
+###### Art. 32[^68] Ufficio di revisione
 
 <sup>1</sup> Il Controllo federale delle finanze è l’ufficio di revisione esterno.
 
@@ -469,17 +470,17 @@ La direzione ha in particolare i compiti seguenti:
 
 <sup>1</sup> L’autorità di sorveglianza assume il suo personale secondo il diritto privato.
 
-<sup>2</sup> …[^66]
+<sup>2</sup> …[^69]
 
-<sup>3</sup> Allo stipendio del direttore, dei quadri dirigenti e del personale retribuito in modo analogo, nonché alle altre condizioni contrattuali convenute con essi, si applica per analogia l’articolo 6*a* capoversi 1–4 LPers[^67].[^68]
+<sup>3</sup> Allo stipendio del direttore, dei quadri dirigenti e del personale retribuito in modo analogo, nonché alle altre condizioni contrattuali convenute con essi, si applica per analogia l’articolo 6*a* capoversi 1–4 LPers[^70].[^71]
 
-###### Art. 33a[^69] Cassa pensioni
+###### Art. 33a[^72] Cassa pensioni
 
-<sup>1</sup> La direzione e il rimanente personale sono assicurati presso PUBLICA secondo gli articoli 32*a*–32*m* LPers[^70].
+<sup>1</sup> La direzione e il rimanente personale sono assicurati presso PUBLICA secondo gli articoli 32*a*–32*m* LPers[^73].
 
 <sup>2</sup> L’autorità di sorveglianza è un datore di lavoro ai sensi dell’articolo 32*b* capoverso 2 LPers.
 
-###### Art. 34[^71] Segreto d’ufficio
+###### Art. 34[^74] Segreto d’ufficio
 
 <sup>1</sup> Il personale e i membri degli organi dell’autorità di sorveglianza sono obbligati a serbare il segreto sugli affari ufficiali.
 
@@ -487,11 +488,11 @@ La direzione ha in particolare i compiti seguenti:
 
 <sup>3</sup> Senza l’accordo dell’autorità di sorveglianza, in caso di interrogatori e di procedimenti giudiziari gli impiegati e i membri degli organi dell’autorità di sorveglianza non possono esprimersi come parte, testimone o perito su accertamenti fatti nello svolgimento dei loro compiti e che si riferiscono ai loro compiti ufficiali.
 
-###### Art. 34a[^72] Obbligo di denuncia, diritto di segnalazione e protezione
+###### Art. 34a[^75] Obbligo di denuncia, diritto di segnalazione e protezione
 
 <sup>1</sup> Gli impiegati sono tenuti a denunciare ai loro superiori, al consiglio d’amministrazione, al Controllo federale delle finanze o alle autorità di perseguimento penale i crimini e i delitti perseguibili d’ufficio in relazione a fatti interni al servizio e che constatano o sono loro segnalati nell’esercizio della loro funzione.
 
-<sup>2</sup> L’obbligo di denuncia non si applica alle persone che secondo gli articoli 113 capoverso 1, 168 e 169 del Codice di procedura penale[^73] hanno la facoltà di non deporre o di non rispondere.
+<sup>2</sup> L’obbligo di denuncia non si applica alle persone che secondo gli articoli 113 capoverso 1, 168 e 169 del Codice di procedura penale[^76] hanno la facoltà di non deporre o di non rispondere.
 
 <sup>3</sup> Gli impiegati hanno il diritto di segnalare ai loro superiori, al consiglio d’amministrazione o al Controllo federale delle finanze altre irregolarità constatate o loro segnalate nell’esercizio della loro funzione.
 
@@ -499,7 +500,7 @@ La direzione ha in particolare i compiti seguenti:
 
 <sup>5</sup> L’obbligo di denuncia in caso di fatti esterni al servizio è disciplinato dall’articolo 24 capoverso 3.
 
-###### Art. 34b[^74] Rapporto di gestione
+###### Art. 34b[^77] Rapporto di gestione
 
 <sup>1</sup> Il rapporto di gestione comprende il rapporto d’attività (art. 19 cpv. 1), il conto annuale e la relazione di revisione.
 
@@ -509,7 +510,7 @@ La direzione ha in particolare i compiti seguenti:
 
 <sup>1</sup> Il preventivo e il conto annuale dell’autorità di sorveglianza sono allestiti indipendentemente dal preventivo e dal consuntivo della Confederazione.
 
-<sup>2</sup> Al rendiconto si applicano per analogia le disposizioni del CO[^75] sulla contabilità commerciale e sulla presentazione dei conti.[^76]
+<sup>2</sup> Al rendiconto si applicano per analogia le disposizioni del CO[^78] sulla contabilità commerciale e sulla presentazione dei conti.[^79]
 
 <sup>3</sup> Per adempiere la sua attività di sorveglianza, l’autorità di sorveglianza costituisce riserve che non devono superare il corrispondente di un budget annuo.
 
@@ -519,9 +520,9 @@ La direzione ha in particolare i compiti seguenti:
 
 <sup>2</sup> Per assicurarne l’insediamento e la solvibilità, la Confederazione concede all’autorità di sorveglianza mutui ai tassi di mercato.
 
-###### Art. 36a[^77] Responsabilità
+###### Art. 36a[^80] Responsabilità
 
-<sup>1</sup> Fatto salvo il capoverso 2, la responsabilità dell’autorità di sorveglianza, dei suoi organi, del suo personale e dei terzi cui essa fa capo è disciplinata dalle legge del 14 marzo 1958[^78] sulla responsabilità.
+<sup>1</sup> Fatto salvo il capoverso 2, la responsabilità dell’autorità di sorveglianza, dei suoi organi, del suo personale e dei terzi cui essa fa capo è disciplinata dalle legge del 14 marzo 1958[^81] sulla responsabilità.
 
 <sup>2</sup>
 
@@ -530,13 +531,13 @@ L’autorità di sorveglianza è responsabile soltanto se:
 - a. ha violato importanti doveri d’ufficio; e
 - b. i danni non sono riconducibili a violazioni di obblighi da parte di un revisore, di un perito revisore o di un’impresa di revisione.
 
-<sup>2bis</sup> La responsabilità delle società di audit incaricate conformemente all’articolo 24 capoverso 1 lettera a LFINMA[^79] sono rette dalle disposizioni del diritto della società anonima (art. 752–760 CO[^80]).[^81]
+<sup>2bis</sup> La responsabilità delle società di audit incaricate conformemente all’articolo 24 capoverso 1 lettera a LFINMA[^82] e all’articolo 118*i* LICol[^83] è retta dalle disposizioni del diritto della società anonima (art. 752–760 CO[^84]).[^85]
 
 ###### Art. 37 Esenzione fiscale
 
 L’autorità di sorveglianza fruisce dell’esenzione fiscale a livello federale, cantonale e comunale.
 
-###### Art. 38[^82] Indipendenza operativa e vigilanza
+###### Art. 38[^86] Indipendenza operativa e vigilanza
 
 <sup>1</sup> L’autorità di sorveglianza adempie i suoi compiti in modo indipendente.
 
@@ -562,35 +563,35 @@ L’autorità di sorveglianza sottostà alla vigilanza amministrativa del Consig
 
 È punito con la multa sino a 100 000 franchi chiunque viola:
 
-- a. i principi relativi all’indipendenza secondo l’articolo 11 della presente legge e l’articolo 728 CO[^83];
-- b.[^84] gli obblighi di notificazione secondo l’articolo 15*a* capoverso 2;
+- a. i principi relativi all’indipendenza secondo l’articolo 11 della presente legge e l’articolo 728 CO[^87];
+- b.[^88] gli obblighi di notificazione secondo l’articolo 15*a* capoverso 2;
 - c. l’obbligo di comunicazione secondo l’articolo 15 capoverso 3;
 - d. una disposizione esecutiva della presente legge la cui infrazione è dichiarata punibile dal Consiglio federale;
 - e. una decisione o una misura pronunciata dall’autorità di sorveglianza con la comminatoria della pena prevista nel presente articolo.
 
 <sup>2</sup> Se l’autore ha agito per negligenza, la pena è della multa sino a 50 000 franchi.
 
-<sup>3</sup> L’autorità di sorveglianza persegue e giudica tali infrazioni secondo le disposizioni della legge federale del 22 marzo 1974[^85] sul diritto penale amministrativo.
+<sup>3</sup> L’autorità di sorveglianza persegue e giudica tali infrazioni secondo le disposizioni della legge federale del 22 marzo 1974[^89] sul diritto penale amministrativo.
 
 <sup>4</sup> Il perseguimento delle contravvenzioni si prescrive in sette anni.
 
-###### Art. 39a[^86] Infrazioni commesse nell’azienda
+###### Art. 39a[^90] Infrazioni commesse nell’azienda
 
 Si può prescindere dalla determinazione delle persone punibili secondo l’articolo 39 e condannare in loro vece l’azienda al pagamento della multa, se:
 
-- a. la determinazione delle persone punibili ai sensi dell’articolo 6 della legge federale del 22 marzo 1974[^87] sul diritto penale amministrativo esige provvedimenti d’inchiesta sproporzionati rispetto all’entità della pena; e
+- a. la determinazione delle persone punibili ai sensi dell’articolo 6 della legge federale del 22 marzo 1974[^91] sul diritto penale amministrativo esige provvedimenti d’inchiesta sproporzionati rispetto all’entità della pena; e
 - b. per le infrazioni alle disposizioni della presente legge è prevista una multa massima di 20 000 franchi.
 
 ###### Art. 40 Delitti
 
 <sup>1</sup>
 
-È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque:[^88]
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque:[^92]
 
 - a. fornisce un servizio di revisione senza esservi abilitato o nonostante il divieto di esercitare l’attività;
-- a<sup>bis</sup>.[^89] fornisce indicazioni false in relazione a fatti essenziali o sottace fatti essenziali nella relazione di revisione, nel rapporto di verifica o nell’attestato di verifica;
-- b.[^90] non permette all’autorità di sorveglianza di accedere ai propri locali (art. 13 cpv. 2), non le fornisce le informazioni o i documenti richiesti (art. 15*a* cpv. 1) o le fornisce indicazioni contrarie alla verità o incomplete;
-- c. come impresa di revisione sotto sorveglianza statale viola gli obblighi di documentazione e di conservazione (art. 730*c* CO[^91]);
+- a<sup>bis</sup>.[^93] fornisce indicazioni false in relazione a fatti essenziali o sottace fatti essenziali nella relazione di revisione, nel rapporto di verifica o nell’attestato di verifica;
+- b.[^94] non permette all’autorità di sorveglianza di accedere ai propri locali (art. 13 cpv. 2), non le fornisce le informazioni o i documenti richiesti (art. 15*a* cpv. 1) o le fornisce indicazioni contrarie alla verità o incomplete;
+- c. come impresa di revisione sotto sorveglianza statale viola gli obblighi di documentazione e di conservazione (art. 730*c* CO[^95]);
 - d. rivela, quale terzo incaricato dall’autorità di sorveglianza (art. 20), nel corso o dopo la cessazione dell’attività, un segreto confidatogli o di cui ha avuto notizia in virtù di tale qualità; rimangono salve le disposizioni federali e cantonali concernenti l’obbligo di dare informazioni all’autorità e di testimoniare in giudizio.
 
 <sup>2</sup> Se l’autore ha agito per negligenza, la pena è della multa sino a 100 000 franchi.
@@ -615,19 +616,19 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 <sup>3</sup> Le persone fisiche e le imprese di revisione che entro quattro mesi dall’entrata in vigore della presente legge presentano all’autorità di sorveglianza una domanda di abilitazione a esercitare la funzione di revisore, perito revisore o impresa di revisione sotto sorveglianza statale possono fornire servizi di revisione ai sensi dell’articolo 2 lettera a fino a quando è pronunciata la decisione sull’abilitazione. L’autorità di sorveglianza conferma per scritto al richiedente che la domanda è stata presentata entro il termine prestabilito. Essa informa la borsa in merito alle domande presentate per ottenere l’abilitazione a esercitare la funzione di impresa di revisione sotto sorveglianza statale.
 
-<sup>4</sup> L’esperienza professionale acquisita fino a due anni dall’entrata in vigore della presente legge sotto la sorveglianza di persone che adempiono le condizioni definite nell’ordinanza del 15 giugno 1992[^92] sui requisiti professionali dei revisori particolarmente qualificati è considerata esperienza professionale ai sensi dell’articolo 4.
+<sup>4</sup> L’esperienza professionale acquisita fino a due anni dall’entrata in vigore della presente legge sotto la sorveglianza di persone che adempiono le condizioni definite nell’ordinanza del 15 giugno 1992[^96] sui requisiti professionali dei revisori particolarmente qualificati è considerata esperienza professionale ai sensi dell’articolo 4.
 
 <sup>5</sup> L’esperienza professionale acquisita fino a due anni dall’entrata in vigore della presente legge sotto la sorveglianza di persone che adempiono le condizioni in materia di formazione secondo l’articolo 4 capoverso 2 è considerata esperienza professionale ai sensi dell’articolo 5.
 
 <sup>6</sup> Nei casi di rigore, l’autorità di sorveglianza può riconoscere anche un’esperienza professionale non conforme alle condizioni legali, se è provato che i servizi di revisione sono forniti in maniera ineccepibile sulla scorta di un’esperienza pratica pluriennale.
 
-###### Art. 43a[^93] Disposizioni transitorie della modifica del 20 giugno 2014
+###### Art. 43a[^97] Disposizioni transitorie della modifica del 20 giugno 2014
 
 <sup>1</sup> I servizi di revisione la cui fornitura è soggetta, secondo il nuovo diritto, a un’abilitazione dell’autorità di sorveglianza possono continuare a essere forniti con l’abilitazione della FINMA secondo il diritto previgente per un periodo fino a un anno dall’entrata in vigore della modifica del 20 giugno 2014.
 
-<sup>2</sup> L’autorità di sorveglianza riprende tutti i procedimenti aperti dalla FINMA nei confronti di società di audit che eseguono verifiche ai sensi delle leggi sui mercati finanziari (art. 1 cpv. 1 LFINMA[^94]), nonché nei confronti di auditor responsabili di tali verifiche, e che all’entrata in vigore della modifica del 20 giugno 2014 non sono ancora stati oggetto di una decisione passata in giudicato.
+<sup>2</sup> L’autorità di sorveglianza riprende tutti i procedimenti aperti dalla FINMA nei confronti di società di audit che eseguono verifiche ai sensi delle leggi sui mercati finanziari (art. 1 cpv. 1 LFINMA[^98]), nonché nei confronti di auditor responsabili di tali verifiche, e che all’entrata in vigore della modifica del 20 giugno 2014 non sono ancora stati oggetto di una decisione passata in giudicato.
 
-###### Art. 43b[^95] Disposizioni transitorie della modifica del 30 settembre 2016
+###### Art. 43b[^99] Disposizioni transitorie della modifica del 30 settembre 2016
 
 Le imprese di revisione che forniscono servizi di revisione per le società di cui all’articolo 8 capoverso 1 lettera b i cui prestiti in obbligazioni sono quotati in una borsa svizzera all’entrata in vigore della modifica del 30 settembre 2016 devono entro sei mesi da detta entrata in vigore:
 
@@ -636,7 +637,7 @@ Le imprese di revisione che forniscono servizi di revisione per le società di c
 
 ###### Art. 44 Disposizione transitoria concernente la protezione giuridica
 
-Fino all’entrata in vigore della legge del 17 giugno 2005[^96] sul Tribunale amministrativo federale, la protezione giuridica è disciplinata come segue, a complemento delle disposizioni generali della procedura federale: la Commissione di ricorso DFE giudica i ricorsi contro le decisioni dell’autorità di sorveglianza.
+Fino all’entrata in vigore della legge del 17 giugno 2005[^100] sul Tribunale amministrativo federale, la protezione giuridica è disciplinata come segue, a complemento delle disposizioni generali della procedura federale: la Commissione di ricorso DFE giudica i ricorsi contro le decisioni dell’autorità di sorveglianza.
 
 ###### Art. 45 Referendum ed entrata in vigore
 
@@ -644,7 +645,7 @@ Fino all’entrata in vigore della legge del 17 giugno 2005[^96] sul Tribunale a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^97] 1° settembre 2007<br>Gli art. 28, 29, 30 cpv. 1, 2, 3 lett. a–c ed e nonché 4, 31, 32, 33 cpv. 1 e 3, 34, 35 cpv. 1 e 2, 36, 37 e 38 cpv. 1 sono entrati in vigore il 1° novembre 2006.<br>Art. 8 cpv. 1 lett. a e cpv. 2: 1° ottobre 2015[^98]<br>Art. 8 cpv. 1 lett. b, cpv. 3: 1° ottobre 2017[^99]<br>Art.. 8 cpv. 1 lett. c e d: prive d’oggetto[^100]
+Data dell’entrata in vigore:[^101] 1° settembre 2007<br>Gli art. 28, 29, 30 cpv. 1, 2, 3 lett. a–c ed e nonché 4, 31, 32, 33 cpv. 1 e 3, 34, 35 cpv. 1 e 2, 36, 37 e 38 cpv. 1 sono entrati in vigore il 1° novembre 2006.<br>Art. 8 cpv. 1 lett. a e cpv. 2: 1° ottobre 2015[^102]<br>Art. 8 cpv. 1 lett. b, cpv. 3: 1° ottobre 2017[^103]<br>Art.. 8 cpv. 1 lett. c e d: prive d’oggetto[^104]
 
 Allegato
 
@@ -652,106 +653,110 @@ Allegato
 
 # Modifica del diritto vigente
 
-... [^101]
+... [^105]
 
 [^1]: RS 101
 [^2]: FF 2004 3545
 [^3]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
 [^4]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^5]: RS 956.1
-[^6]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^7]: RS 220
-[^8]: Nuova espr. giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901). Di detta mod. é tenuto conto in tutto il presente testo.
-[^9]: Introdotto dall’all. n. II 3 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^10]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073, 2015 2437; FF 2013 5901).
-[^11]: Nuovo testo giusta n. I della LF del 30 set. 2016 (Campo d’applicazione extraterritoriale della sorveglianza dei revisori), in vigore dal 1° ott. 2017 (RU 2017 4859; FF 2015 4717).
-[^12]: Prive d’oggetto.
-[^13]: Nuovo testo giusta n. I della LF del 30 set. 2016 (Campo d’applicazione extraterritoriale della sorveglianza dei revisori), in vigore dal 1° ott. 2017 (RU 2017 4859; FF 2015 4717).
-[^14]: Introdotto dal n. I della LF del 30 set. 2016 (Campo d’applicazione extraterritoriale della sorveglianza dei revisori), in vigore dal 1° ott. 2017 (RU 2017 4859; FF 2015 4717).
-[^15]: Introdotto dal n. I della LF del 30 set. 2016 (Campo d’applicazione extraterritoriale della sorveglianza dei revisori), in vigore dal 1° ott. 2017 (RU 2017 4859; FF 2015 4717).
-[^16]: Nuova espr. giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901). Di detta mod. é tenuto conto in tutto il presente testo.
-[^17]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^18]: RS 956.1
-[^19]: Abrogato dall’all. n. II 3 della LF del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^20]: RS 952.0
-[^21]: Introdotto dall’all. n. II 3 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2019 (RU 2018 5247; FF 2015 7293).
+[^5]: Nuovo testo giusta l’all. n. 1 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^6]: RS 956.1
+[^7]: RS 951.31
+[^8]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^9]: RS 220
+[^10]: Introdotto dall’all. n. 1 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^11]: Nuova espr. giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901). Di detta mod. é tenuto conto in tutto il presente testo.
+[^12]: Introdotto dall’all. n. II 3 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^13]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073, 2015 2437; FF 2013 5901).
+[^14]: Nuovo testo giusta n. I della LF del 30 set. 2016 (Campo d’applicazione extraterritoriale della sorveglianza dei revisori), in vigore dal 1° ott. 2017 (RU 2017 4859; FF 2015 4717).
+[^15]: Prive d’oggetto.
+[^16]: Nuovo testo giusta n. I della LF del 30 set. 2016 (Campo d’applicazione extraterritoriale della sorveglianza dei revisori), in vigore dal 1° ott. 2017 (RU 2017 4859; FF 2015 4717).
+[^17]: Introdotto dal n. I della LF del 30 set. 2016 (Campo d’applicazione extraterritoriale della sorveglianza dei revisori), in vigore dal 1° ott. 2017 (RU 2017 4859; FF 2015 4717).
+[^18]: Introdotto dal n. I della LF del 30 set. 2016 (Campo d’applicazione extraterritoriale della sorveglianza dei revisori), in vigore dal 1° ott. 2017 (RU 2017 4859; FF 2015 4717).
+[^19]: Nuova espr. giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901). Di detta mod. é tenuto conto in tutto il presente testo.
+[^20]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^21]: RS 956.1
 [^22]: Abrogato dall’all. n. II 3 della LF del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^23]: Abrogato dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^24]: RS 220
-[^25]: Nuovo testo giusta l’all. n. 10 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^26]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^27]: Abrogato dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^28]: Abrogato dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^29]: Introdotta dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^30]: RS 956.1
-[^31]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^32]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^33]: Introdotto dall’all. 1 n. II 21 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^34]: RS 235.1
-[^35]: RS 172.010
-[^36]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^37]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit) (RU 2014 4073; FF 2013 5901). Abrogato dall’all. n. II 3 della LF del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^38]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit) (RU 2014 4073; FF 2013 5901). Nuovo testo giusta l’all. n. II 3 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^23]: RS 952.0
+[^24]: Introdotto dall’all. n. II 3 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2019 (RU 2018 5247; FF 2015 7293).
+[^25]: Abrogato dall’all. n. II 3 della LF del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^26]: Abrogato dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^27]: RS 220
+[^28]: Nuovo testo giusta l’all. n. 10 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^29]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^30]: Abrogato dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^31]: Abrogato dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^32]: Introdotta dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^33]: RS 956.1
+[^34]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^35]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^36]: Introdotto dall’all. 1 n. II 21 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^37]: RS 235.1
+[^38]: RS 172.010
 [^39]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^40]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^41]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^42]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^43]: Nuovo testo giusta l’all. n. 1 della L del 26 set. 2014 sulla vigilanza sull’assicurazione malattie, in vigore dal 1° gen. 2016 (RU 2015 5137; FF 2012 1623).
-[^44]: Nuovo testo giusta l’all. n. 1 della L del 26 set. 2014 sulla vigilanza sull’assicurazione malattie, in vigore dal 1° gen. 2016 (RU 2015 5137; FF 2012 1623).
-[^45]: RS 311.0
-[^46]: RS 952.0
-[^47]: Nuovo testo giusta l’all. n. II 3 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^48]: RS 954.1
-[^49]: Introdotta dall’all. n. 2 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^50]: RS 958.1
-[^51]: RS 220
-[^52]: Introdotto dall’all. n. II 3 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^53]: RS 955.0
-[^54]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^55]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^56]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^40]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit) (RU 2014 4073; FF 2013 5901). Abrogato dall’all. n. II 3 della LF del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^41]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit) (RU 2014 4073; FF 2013 5901). Nuovo testo giusta l’all. n. II 3 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^42]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^43]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^44]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^45]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^46]: Nuovo testo giusta l’all. n. 1 della L del 26 set. 2014 sulla vigilanza sull’assicurazione malattie, in vigore dal 1° gen. 2016 (RU 2015 5137; FF 2012 1623).
+[^47]: Nuovo testo giusta l’all. n. 1 della L del 26 set. 2014 sulla vigilanza sull’assicurazione malattie, in vigore dal 1° gen. 2016 (RU 2015 5137; FF 2012 1623).
+[^48]: RS 311.0
+[^49]: RS 952.0
+[^50]: Nuovo testo giusta l’all. n. II 3 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^51]: RS 954.1
+[^52]: Introdotta dall’all. n. 2 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^53]: RS 958.1
+[^54]: RS 220
+[^55]: Introdotto dall’all. n. II 3 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^56]: RS 955.0
 [^57]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^58]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^58]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
 [^59]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
 [^60]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^61]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^62]: RS 172.220.1
-[^63]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^61]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^62]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^63]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
 [^64]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^65]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^66]: Abrogato dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^67]: RS 172.220.1
+[^65]: RS 172.220.1
+[^66]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^67]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
 [^68]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^69]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^69]: Abrogato dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
 [^70]: RS 172.220.1
 [^71]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
 [^72]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^73]: RS 312.0
-[^74]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^75]: RS 220
-[^76]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^77]: Introdotto dall’all. n. 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
-[^78]: RS 170.32
-[^79]: RS 956.1
-[^80]: RS 220
-[^81]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^82]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^83]: RS 220
-[^84]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^85]: RS 313.0
-[^86]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^87]: RS 313.0
-[^88]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-[^89]: Introdotta dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^90]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^91]: RS 220
-[^92]: [RU 1992 1210]
-[^93]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^94]: RS 956.1
-[^95]: Introdotto dal n. I della LF del 30 set. 2016 (Campo d’applicazione extraterritoriale della sorveglianza dei revisori), in vigore dal 1° ott. 2017 (RU 2017 4859; FF 2015 4717).
-[^96]: RS 173.32 (in vigore dal 1° gen. 2007).
-[^97]: O del 22 ago. 2007 (RU 2007 3969).
-[^98]: O del 1° lug. 2015 (RU 2015 2437).
-[^99]: LF del 30 set. 2017 (RU 2017 4859; FF 2015 4717).
-[^100]: LF del 30 set. 2017 (RU 2017 4859; FF 2015 4717).
-[^101]: Le mod. possono essere consultate alla RU 2007 3971.
+[^73]: RS 172.220.1
+[^74]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^75]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^76]: RS 312.0
+[^77]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^78]: RS 220
+[^79]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^80]: Introdotto dall’all. n. 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
+[^81]: RS 170.32
+[^82]: RS 956.1
+[^83]: RS 951.31
+[^84]: RS 220
+[^85]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit) (RU 2014 4073; FF 2013 5901). Nuovo testo giusta l’all. n. 1 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^86]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^87]: RS 220
+[^88]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^89]: RS 313.0
+[^90]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^91]: RS 313.0
+[^92]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^93]: Introdotta dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^94]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^95]: RS 220
+[^96]: [RU 1992 1210]
+[^97]: Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^98]: RS 956.1
+[^99]: Introdotto dal n. I della LF del 30 set. 2016 (Campo d’applicazione extraterritoriale della sorveglianza dei revisori), in vigore dal 1° ott. 2017 (RU 2017 4859; FF 2015 4717).
+[^100]: RS 173.32 (in vigore dal 1° gen. 2007).
+[^101]: O del 22 ago. 2007 (RU 2007 3969).
+[^102]: O del 1° lug. 2015 (RU 2015 2437).
+[^103]: LF del 30 set. 2017 (RU 2017 4859; FF 2015 4717).
+[^104]: LF del 30 set. 2017 (RU 2017 4859; FF 2015 4717).
+[^105]: Le mod. possono essere consultate alla RU 2007 3971.
