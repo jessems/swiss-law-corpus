@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.80"
 title: "Règlement d'exécution de la loi sur les subventions"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225200/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238603/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10316"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de la loi sur les subventions (RELSub)
 
 Etat au
-1er janvier 2023
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les subventions, du 1er février 19991);
@@ -31,9 +31,9 @@ Organisation
 Département
 compétent
 
-Article premier2) 1Le Département des finances et de la santé (ci-après: le
-département) est chargé de l'application de la loi sur les subventions, du 1er
-février 1999.
+Article premier2) 1Le Département de la formation, des finances et de la
+digitalisation (ci-après: le département) est chargé de l'application de la loi sur
+les subventions, du 1er février 1999.
 2
 
 Il peut requérir la collaboration des autres départements.
@@ -80,8 +80,10 @@ périodiquement, mais au moins une fois par législature.
 FO 2003 No 12
 1) RSN 601.8
 2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 1
 
@@ -162,7 +164,7 @@ législation
 
 2
 
-Teneur selon R du 20 août 2014 (RSN 601.0; FO 2014 N° 35) avec effet au 1er janvier 2015
+Teneur selon R du 20 août 2014 (RSN 601.0; FO 2014 N° 35) avec effet au 1 er janvier 2015
 et R du 17 août 2022 (RSN 727.02; FO 2022 N° 33) avec effet au 1er janvier 2023
 RSN 601.0
 RSN 727.02
