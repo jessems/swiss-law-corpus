@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "651.112"
 title: "Reglement betreffend das Parkieren von Motorfahrzeugen auf kantonseigenen oder vom Kanton gemieteten Liegenschaften"
 lang: "de"
-version: "2023-06-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/651.112/versions/1136/show_as_json"
+version: "2024-03-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/651.112/versions/1259/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12518"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>betreffend das Parkieren von Motorfahrzeugen auf kantonseigenen ode
 
 (Parkplatzreglement)
 
-vom 21.07.1997 (Stand 01.06.2023)
+vom 21.07.1997 (Stand 01.03.2024)
 
 Der Regierungsrat von Nidwalden,
 
@@ -61,12 +61,10 @@ beschliesst:
 
 <sup>5</sup> Parkplätze D: \*
 
-- 1. \* Stansstaderstrasse 54, Stans (Kantonalbank, Staatsarchiv)
-
 <sup>6</sup> Parkplätze E: \*
 
 - 1. \* Rathausplatz 1 Ost und West, Stans
-- 2. Dorfplatz 2, Stans (Regierungsgebäude)
+- 2. \* …
 - 3. \* Engelbergstrasse 34, Stans
 - 4. \* Marktgasse 3, Stans (Zivilstandsamt)
 - 5. \* Marktgasse 4, Stans (Gericht)
@@ -130,10 +128,7 @@ beschliesst:
   -  6 Stunden:
   -  9 Stunden:
   -  12 bis 24 Stunden (maximal 24 Stunden):
-- 3. \* …
-- 4. \* die Parkplätze D:
-  -  90 Minuten:
-  -  jede weitere Stunde:
+- 3.–4. \* …
 - 5. \* die Parkplätze E:
   -  bis 30 Minuten:
   -  bis 60 Minuten:
@@ -142,7 +137,7 @@ beschliesst:
 
 <sup>2</sup> Das Parkieren auf den Parkplätzen A und E ist in der Zeit von 19.00 Uhr bis 08.00 Uhr (Montag bis Freitag) beziehungsweise ab 17.00 Uhr an Samstagen sowie an Sonn- und Feiertagen gebührenfrei. \*
 
-<sup>3</sup> Das Parkieren auf den Parkplätzen D ist in der Zeit von 19.00 Uhr bis 07.00 Uhr (Montag bis Samstag) beziehungsweise an Sonn- und Feiertagen gebührenfrei. \*
+<sup>3</sup> … \*
 
 <sup>4</sup> Die Gebühren betragen für die Parkplätze F: \*
 
@@ -259,6 +254,10 @@ A 1997, 1177
 | 09.05.2023 | 01.06.2023 | § 3 Abs. 8 | eingefügt | 2023-016 |
 | 09.05.2023 | 01.06.2023 | § 3a Abs. 2 | geändert | 2023-016 |
 | 09.05.2023 | 01.06.2023 | § 7 Abs. 5 | eingefügt | 2023-016 |
+| 20.02.2024 | 01.03.2024 | § 3 Abs. 5, 1. | aufgehoben | 2024-006 |
+| 20.02.2024 | 01.03.2024 | § 3 Abs. 6, 2. | aufgehoben | 2024-006 |
+| 20.02.2024 | 01.03.2024 | § 7 Abs. 1, 4. | aufgehoben | 2024-006 |
+| 20.02.2024 | 01.03.2024 | § 7 Abs. 3 | aufgehoben | 2024-006 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -286,8 +285,10 @@ A 1997, 1177
 | § 3 Abs. 4 | 18.10.2022 | 01.01.2023 | aufgehoben | 2022-028 |
 | § 3 Abs. 5 | 28.04.1998 | 01.05.1998 | geändert | A 1998, 749 |
 | § 3 Abs. 5, 1. | 18.10.2022 | 01.01.2023 | geändert | 2022-028 |
+| § 3 Abs. 5, 1. | 20.02.2024 | 01.03.2024 | aufgehoben | 2024-006 |
 | § 3 Abs. 6 | 23.03.1999 | 01.07.1999 | geändert | A 1999, 413 |
 | § 3 Abs. 6, 1. | 18.10.2022 | 01.01.2023 | geändert | 2022-028 |
+| § 3 Abs. 6, 2. | 20.02.2024 | 01.03.2024 | aufgehoben | 2024-006 |
 | § 3 Abs. 6, 3. | 22.12.2009 | 01.01.2010 | geändert | A 2010, 14 |
 | § 3 Abs. 6, 4. | 18.10.2022 | 01.01.2023 | eingefügt | 2022-028 |
 | § 3 Abs. 6, 5. | 18.10.2022 | 01.01.2023 | eingefügt | 2022-028 |
@@ -305,10 +306,12 @@ A 1997, 1177
 | § 7 Abs. 1, 3. | 18.10.2022 | 01.01.2023 | aufgehoben | 2022-028 |
 | § 7 Abs. 1, 4. | 28.04.1998 | 01.05.1998 | geändert | A 1998, 749 |
 | § 7 Abs. 1, 4. | 18.10.2022 | 01.01.2023 | geändert | 2022-028 |
+| § 7 Abs. 1, 4. | 20.02.2024 | 01.03.2024 | aufgehoben | 2024-006 |
 | § 7 Abs. 1, 5. | 22.12.2009 | 01.01.2010 | geändert | A 2010, 14 |
 | § 7 Abs. 1, 5. | 18.10.2022 | 01.01.2023 | geändert | 2022-028 |
 | § 7 Abs. 2 | 23.03.1999 | 01.07.1999 | geändert | A 1999, 413 |
 | § 7 Abs. 3 | 28.04.1998 | 01.05.1998 | geändert | A 1998, 749 |
+| § 7 Abs. 3 | 20.02.2024 | 01.03.2024 | aufgehoben | 2024-006 |
 | § 7 Abs. 4 | 18.10.2022 | 01.01.2023 | eingefügt | 2022-028 |
 | § 7 Abs. 5 | 09.05.2023 | 01.06.2023 | eingefügt | 2023-016 |
 | § 8 | 18.10.2022 | 01.01.2023 | Titel geändert | 2022-028 |
