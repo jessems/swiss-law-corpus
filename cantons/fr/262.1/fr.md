@@ -3,98 +3,76 @@ jurisdiction: "FR"
 number: "262.1"
 title: "Gesetz über die Beglaubigung von Unterschriften"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/220117/fr"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/262.1/versions/8480/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5761"
-format: "pdf"
+format: "lexwork"
 ---
 
 262.1
+
 Loi sur la légalisation des signatures
-du 17.11.2005 (version entrée en vigueur le 01.01.2006)
+
+du 17.11.2005 (version entrée en vigueur le 01.03.2024)
 
 Le Grand Conseil du canton de Fribourg
+
 Vu le message du Conseil d'Etat du 20 septembre 2005;
+
 Sur la proposition de cette autorité,
 
 Décrète:
-Art. 1
-1
-Les légalisations des signatures apposées sur les actes sous seing privé sont
-délivrées par les notaires, conformément à la loi sur le notariat.
-2
-Le Conseil d'Etat peut également habiliter les préfectures ainsi que les communes qui remplissent les conditions à légaliser ces signatures.
-Art. 2
-1
-Les légalisations des signatures apposées sur les autres actes sont régies par
-une ordonnance du Conseil d'Etat.
-Art. 3
-1
-Sont réservées les dispositions particulières:
-a) de la convention de La Haye du 5 octobre 1961 supprimant l'exigence
-de la légalisation des actes publics étrangers;
-b) de l'ordonnance fédérale sur l'état civil;
-c) de l'ordonnance fédérale sur le registre du commerce et de la législation
-cantonale applicable en la matière.
-Art. 4
-1
-La loi du 16 juin 1838 concernant les légalisations et la manière de constater
-l'existence des actes sous seing privé et d'en rendre la date certaine (RSF
-262.1) est abrogée.
 
-1
+###### Art. 1
 
-262.1
-Art. 5
-1
-La loi du 20 septembre 1967 sur le notariat (RSF 261.1) est modifiée
-comme il suit:
+<sup>1</sup> Les légalisations des signatures apposées sur les actes sous seing privé sont délivrées par les notaires, conformément à la loi sur le notariat[^1]. Demeure réservée la compétence des ingénieur-e-s géomètres officiels de légaliser certaines signatures aux conditions et dans les cas prévus par la loi sur la géoinformation[^2].
+
+<sup>2</sup> Le Conseil d'Etat peut également habiliter les préfectures ainsi que les communes qui remplissent les conditions à légaliser ces signatures.
+
+###### Art. 2
+
+<sup>1</sup> Les légalisations des signatures apposées sur les autres actes sont régies par une ordonnance du Conseil d'Etat.
+
+###### Art. 3
+
+<sup>1</sup> Sont réservées les dispositions particulières:
+
+- a) de la convention de La Haye du 5 octobre 1961 supprimant l'exigence de la légalisation des actes publics étrangers[^3];
+- b) de l'ordonnance fédérale sur l'état civil[^4];
+- c) de l'ordonnance fédérale sur le registre du commerce[^5] et de la législation cantonale applicable en la matière.
+
+###### Art. 4
+
+<sup>1</sup> La loi du 16 juin 1838 concernant les légalisations et la manière de constater l'existence des actes sous seing privé et d'en rendre la date certaine (RSF 262.1) est abrogée.
+
+###### Art. 5
+
+<sup>1</sup> La loi du 20 septembre 1967 sur le notariat (RSF 261.1) est modifiée comme il suit:
+
 ...
-Art. 6
-1
-La présente loi entre en vigueur le 1er janvier 2006.
 
-2
+###### Art. 6
 
-262.1
-Tableau des modifications – Par date d'adoption
-Adoption
-
-Elément touché
-
-17.11.2005
-
-Acte
-
-Type de
-modification
-acte de base
-
-Entrée en
-vigueur
-01.01.2006
-
-Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.01.2006
-
-Source (ROF depuis 2002)
+<sup>1</sup> La présente loi entre en vigueur le 1<sup>er</sup> janvier 2006.
 
 2005_120
 
-Tableau des modifications – Par article
-Elément touché
-Acte
+# Tableau des modifications – Par date d'adoption
 
-Type de
-modification
-acte de base
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 17.11.2005 | Acte | acte de base | 01.01.2006 | 2005_120 |
+| 24.11.2023 | Art. 1 al. 1 | modifié | 01.03.2024 | 2023_113 |
 
-Adoption
-17.11.2005
+# Tableau des modifications – Par article
 
-3
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 17.11.2005 | 01.01.2006 | 2005_120 |
+| Art. 1 al. 1 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
 
-2005_120
+[^1]: RSF 261.1
+[^2]: RSF 214.7.1
+[^3]: RS 0.172.030.4
+[^4]: RS 211.112.2
+[^5]: RS 221.411
