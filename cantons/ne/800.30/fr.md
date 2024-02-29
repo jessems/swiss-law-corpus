@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.30"
 title: "Arrêté instituant une commission cantonale d'éthique"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/226223/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238618/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12012"
 format: "pdf"
 ---
@@ -18,11 +18,10 @@ Arrêté
 instituant une commission cantonale d'éthique
 
 Etat au
-1er août 2013
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu l'article 17, alinéa 1, lettre a, et alinéa 2, de la loi de santé, du 6 février
-19951)
+vu l'article 17, alinéa 1, lettre a, et alinéa 2, de la loi de santé, du 6 février 19951)
 vu le préavis du Conseil de santé, du 24 juin 1999;
 sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
 de la santé et de la sécurité,
@@ -31,9 +30,9 @@ arrête:
 But et champ
 d'activité
 
-Article premier 1La commission cantonale d'éthique (ci-après: la
-commission) est l'organe cantonal de référence pour toute question relevant de
-l'éthique biomédicale.
+Article premier 1La commission cantonale d'éthique (ci-après: la commission)
+est l'organe cantonal de référence pour toute question relevant de l'éthique
+biomédicale.
 2
 
 A cet effet, elle:
@@ -41,8 +40,8 @@ A cet effet, elle:
 a) suit les développements de la science, de la médecine et de la santé
 publique, et réfléchit à leurs implications éthiques, en particulier pour la
 personne humaine;
-b) encourage et anime le débat public dans le canton sur les questions
-d'éthique en matière de santé;
+b) encourage et anime le débat public dans le canton sur les questions d'éthique
+en matière de santé;
 c) diffuse le résultat de ses travaux sous forme d'avis consultatifs ou de
 documents de réflexion.
 3
@@ -51,18 +50,18 @@ Elle collabore avec d'autres organismes publics ou privés oeuvrant dans le
 domaine de l'éthique biomédicale.
 4
 
-Les compétences particulières du Comité intercantonal d'éthique Jura
-Fribourg Neuchâtel sont réservées.
+Les compétences particulières du Comité intercantonal d'éthique Jura Fribourg
+Neuchâtel sont réservées.
 Composition
 
 Art. 22) 1La commission se compose de 9 à 13 membres nommés par le
 Conseil d'Etat pour une période de quatre ans, sur proposition du Département
-des finances et de la santé (ci-après: le département), et rééligibles une fois.
+de la santé, des régions et des sports (ci-après: le département), et rééligibles
+une fois.
 2
 
 Elle comprend au moins:
 
-–
 –
 –
 –
@@ -74,21 +73,23 @@ deux soignants;
 un éthicien;
 un juriste;
 un aumônier;
-deux représentants des associations de patients.
 
 FO 2000 No 13
 1) RSN 800.1
 2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 1
 
 800.30
+– deux représentants des associations de patients.
 Présidence
 
-Art. 3 La commission choisit son président parmi ses membres pour une
-durée de quatre ans au maximum.
+Art. 3 La commission choisit son président parmi ses membres pour une durée
+de quatre ans au maximum.
 
 Organisation
 
@@ -127,8 +128,8 @@ Art. 6 1La commission tient un procès-verbal de ses séances, et assure
 l'archivage de sa documentation.
 2
 
-Chaque année, elle présente son budget, ses comptes et son rapport
-d'activité au département.
+Chaque année, elle présente son budget, ses comptes et son rapport d'activité
+au département.
 3
 
 Elle lui communique la date de ses séances.
