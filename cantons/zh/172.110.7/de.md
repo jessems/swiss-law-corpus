@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.7"
 title: "Organisationsverordnung der Baudirektion"
 lang: "de"
-version: "2021-01-01"
-source: "https://zh.odat.ch/cc/172.110.7-111.html"
+version: "2024-03-01"
+source: "https://zh.odat.ch/cc/172.110.7-124.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23888"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -163,15 +163,17 @@ Die Verantwortung für die Budgetdeckung liegt bei der jeweiligen Verwaltungsein
 
 Ausgaben werden ab Fr. 50 000 mittels begründeter Verfügung bewilligt. Bis Fr. 50 000 genügt die Freigabe des Rechnungsbelegs durch die anweisungsberechtigte Person.
 
-###### § 16[^3] Entscheide im Vergabeverfahren
+###### § 16[^9] Entscheide im Vergabeverfahren
 
-Die für das Geschäft verantwortlichen Verwaltungseinheiten können in laufenden Vergabeverfahren unabhängig von der Vergabekompetenz über die Auswahl der Teilnehmerinnen und Teilnehmer im selektiven Verfahren, den Ausschluss von Anbietenden und den Abbruch des Verfahrens entscheiden. Sie erlassen die entsprechenden Verfügungen. Die Verwaltungseinheiten erlassen nach dem Vergabeentscheid die Zuschlagsverfügung.
+Die für das Geschäft verantwortlichen Verwaltungseinheiten führen Vergabeverfahren im Rahmen ihrer Kompetenzen gemäss Anhang I selbstständig. Sie erlassen die entsprechenden Verfügungen.
 
 ###### § 17 Verträge zur Umsetzung von Vergabeentscheiden
 
 <sup>1</sup> Die für das Geschäft zuständigen Verwaltungseinheiten schliessen die Verträge zur Umsetzung der Vergabeentscheide ab. Ab Fr. 50 000 muss ein schriftlicher Vertrag abgeschlossen werden.[^3]
 
 <sup>2</sup> Verträge sind mit Doppelunterschrift zu unterzeichnen. Ausgenommen davon sind öffentlich zu beurkundende Verträge.
+
+<sup>3</sup> Verträge können mit einer qualifizierten elektronischen Signatur gemäss dem Bundesgesetz über die elektronische Signatur vom 18. März 2016[^4] unterzeichnet werden. Die Baudirektion erlässt eine entsprechende Weisung.[^10]
 
 # 5. Abschnitt: Kommunikation und Medien
 
@@ -211,7 +213,7 @@ Die Direktion stellt den Mitarbeitenden Informationen von allgemeinem Interesse 
 
 Diese Verordnung tritt am 1. Oktober 2012 Kraft.
 
-# Anhang[^3]
+# Anhang[^9]
 
 # Übersicht Ausgabenkompetenzen
 
@@ -219,23 +221,26 @@ Diese Verordnung tritt am 1. Oktober 2012 Kraft.
 |---|---|---|---|---|
 | **Bereich** | **einmalig** | **wiederkehrend**<br>**jährlich** | **einmalig** | **wiederkehrend**<br>**jährlich** |
 | Neue oder gebundene Ausgaben | ≤500 000 | ≤100 000 | ≤1 Mio. | ≤200 000 |
-| Gebundene wiederkehrende Ausgaben<br>zulasten eines der im Anhang 1 FCV<sup>[^9]</sup> <br>aufgeführten Konten | – | ≤500 000 | – | >500 000<br>(nach oben<br>unbegrenzt) |
-| Gebundene Ausgaben, sofern sie<br>aufgrund einer der im Anhang 2<br>FCV<sup>[^9]</sup> aufgeführten Bestimmungen<br>bewilligt werden | ≤500 000 | ≤500 000 | >500 000<br>(nach oben<br>unbegrenzt) | >500 000<br>(nach oben<br>unbegrenzt) |
+| Gebundene wiederkehrende Ausgaben<br>zulasten eines der im Anhang 1 FCV<sup>[^11]</sup> <br>aufgeführten Konten | – | ≤500 000 | – | >500 000<br>(nach oben<br>unbegrenzt) |
+| Gebundene Ausgaben, sofern sie<br>aufgrund einer der im Anhang 2<br>FCV<sup>[^11]</sup> aufgeführten Bestimmungen<br>bewilligt werden | ≤500 000 | ≤500 000 | >1 Mio.<br>(nach oben<br>unbegrenzt) | >500 000<br>(nach oben<br>unbegrenzt) |
 | Miet-, Baurechts- und Pachtverträge<br>(nur IMA) | – | ≤200 000 | – | ≤200 000 |
-| Beitragszusicherungen von<br>Investitionsbeiträgen | ≤500 000 | – | ≤1 Mio. | – |
-| Vergabe von Aufträgen an Dritte | ≤500 000 | ≤100 000 | ≤1 Mio. | ≤200 000 |
-| Vergabe von Aufträgen<br>im Zusammenhang mit<br>Bauten des Kantons | ≤1,5 Mio. |  | ≤3 Mio. |  |
+| Beitragszusicherungen von<br>Investitionsbeiträgen | ≤500 000 |  | ≤1 Mio. |  |
+| Beitragszusicherungen für<br>kommunale Wasserbauprojekte | ≤1 Mio. |  | ≤1 Mio. |  |
+| Vergabe von Aufträgen an Dritte | ≤1 Mio. | ≤200 000 | ≤1 Mio. | ≤200 000 |
+| Vergabe von Aufträgen<br>im Zusammenhang mit<br>Bauten des Kantons | ≤4 Mio. |  | ≤4 Mio. |  |
 | Prozesse führen und Vergleiche<br>abschliessen bis zu einem<br>Streitwert von | ≤500 000 |  | ≤1 Mio. |  |
 | Übertragung nicht mehr<br>benötigter Vermögenswerte<br>des Verwaltungsvermögens<br>in das Finanzvermögen sowie<br>deren Veräusserung | ≤500 000 |  | ≤1 Mio. |  |
 | Übertragung nicht mehr benötigter<br>Immobilien des Verwaltungsvermögens in das Finanzvermögen<br>(nur IMA) | ≤1 Mio. |  | ≤1 Mio. |  |
-| Abschluss und Vollzug von dinglichen Rechtsgeschäften (nur IMA) | ≤1 Mio. |  | ≤1 Mio. |  |
+| Abschluss und Vollzug von dinglichen Rechten (nur IMA) | ≤1 Mio. |  | ≤1 Mio. |  |
 
 [^1]: OS 67, 307; Begründung siehe ABl 2012-08-03.
 [^2]: LS 172.11.
 [^3]: Fassung gemäss Vfg. vom 29. Oktober 2020 (OS 75, 558; ABl 2020-11-06). In Kraft seit 1. Januar 2021.
-[^4]: Obsolet.
+[^4]: SR 943.03.
 [^5]: LS 177.10 ff.
 [^6]: Eingefügt durch Vfg. vom 8. Dezember 2015 (OS 71, 63; ABl 2015-12-18). In Kraft seit 1. März 2016.
 [^7]: Fassung gemäss Vfg. vom 8. Dezember 2015 (OS 71, 63; ABl 2015-12-18). In Kraft seit 1. März 2016.
 [^8]: Eingefügt durch Vfg. vom 29. Oktober 2020 (OS 75, 558; ABl 2020-11-06). In Kraft seit 1. Januar 2021.
-[^9]: LS 611.2.
+[^9]: Fassung gemäss Vfg. vom 12. Januar 2024 (OS 79, 45; ABl 2024-01-26). In Kraft seit 1. März 2024.
+[^10]: Eingefügt durch Vfg. vom 12. Januar 2024 (OS 79, 45; ABl 2024-01-26). In Kraft seit 1. März 2024.
+[^11]: LS 611.2.
