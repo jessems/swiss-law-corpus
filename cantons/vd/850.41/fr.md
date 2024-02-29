@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.41"
 title: "LOI sur la protection des mineurs"
 lang: "fr"
-version: "2021-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f97e5ede-273f-40ca-b8d3-944a84191fbe/html"
+version: "2024-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/850.41?id=781fe426-5621-4eb9-945b-6fdabc74ba6b"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22756"
 format: "portal-html"
 ---
@@ -658,7 +658,7 @@ décrète
 
 <sup>1</sup> L'Etat garantit les emprunts et prêts liés aux investissements immobiliers reconnus pour des frais de construction, de transformation et d'aménagement des institutions socio-éducatives.
 
-<sup>2</sup> Le Grand Conseil détermine chaque année, par voie de décret, le montant maximum des garanties que le département peut octroyer, au nom de l'Etat, pour les emprunts contractés par les institutions socio-éducatives afin de financer leurs investissements, le total des engagements de l'Etat sous cette forme ne pouvant dépasser 116.3 millions de francs.
+<sup>2</sup> Le Grand Conseil détermine chaque année, par voie de décret, le montant maximum des garanties que le département peut octroyer, au nom de l'Etat, pour les emprunts contractés par les institutions socio-éducatives afin de financer leurs investissements, le total des engagements de l'Etat sous cette forme ne pouvant dépasser 197 millions de francs.
 
 <sup>3</sup> Le Conseil d'Etat décide, dans les limites fixées par le Grand Conseil, conformément à l'alinéa 2, de l'octroi de la garantie de l'Etat pour les emprunts contractés par les institutions socio-éducatives afin de financer leurs investissements.
 
