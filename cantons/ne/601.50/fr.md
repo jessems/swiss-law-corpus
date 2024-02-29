@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.50"
 title: "Règlement sur le contrôle des finances"
 lang: "fr"
-version: "2018-05-05"
-source: "https://www.lexfind.ch/tolv/226140/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238599/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10944"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 sur le contrôle des finances
 
 Etat au
-5 mai 2018
+1er mars 2024
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur le contrôle des finances (LCCF), du 3 octobre 20061);
@@ -35,9 +35,8 @@ a) les lignes de conduite de l'audit interne édictées par l'Association suisse
 d'audit interne (ASAI);
 b) les normes d'audit suisses ainsi que les autres directives de la Chambre
 Fiduciaire;
-c) les normes de contrôle et les autres directives de l'Organisation
-internationale des institutions supérieures de contrôle des finances
-publiques (INTOSAI).
+c) les normes de contrôle et les autres directives de l'Organisation internationale
+des institutions supérieures de contrôle des finances publiques (INTOSAI).
 
 Rapports avec le
 Conseil d'Etat
@@ -71,11 +70,12 @@ domaines de compétences, des méthodes et des mesures en matière
 d'organisation visant à protéger le patrimoine de l'Etat, à assurer une tenue
 exacte et fiable des livres comptables et à garantir le respect des normes
 légales.
+
 FO 2006 No 98
 1) RSN 601.3
-2) Teneur selon A du 6 décembre 2010 (FO 2010 N° 49) avec effet au 1 er janvier 2011 et A du
-2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le 5
-mai 2018
+2) Teneur selon A du 6 décembre 2010 (FO 2010 N° 49) avec effet au 1 er janvier 2011 et A du 2
+mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le 5 mai
+2018
 
 1
 
@@ -90,8 +90,8 @@ correct des procédures de travail.
 Le CCF contrôle la fiabilité du système de contrôle interne. Il peut émettre luimême des directives, ou participer à leur élaboration.
 Mandats spéciaux
 
-Art. 7 1Le Conseil d'Etat et les entités habilitées à confier des mandats au
-CCF lui en font la demande par écrit.
+Art. 7 1Le Conseil d'Etat et les entités habilitées à confier des mandats au CCF
+lui en font la demande par écrit.
 2
 
 Les départements qui souhaitent confier un mandat spécial au CCF en font la
@@ -108,9 +108,8 @@ spécial, il en informe l'entité concernée et le Conseil d'Etat par écrit; so
 est motivé.
 Secret
 
-Art. 8 Le CCF rappelle aux mandataires qu'il emploie leur obligation de
-garder le secret sur les faits dont ils ont connaissance dans le cadre de leur
-mandat.
+Art. 8 Le CCF rappelle aux mandataires qu'il emploie leur obligation de garder
+le secret sur les faits dont ils ont connaissance dans le cadre de leur mandat.
 
 Communication
 
@@ -144,8 +143,8 @@ Art. 11 1Un rapport de révision ne peut être rendu public en vertu de l'articl
 2
 
 Le CCF sollicite préalablement l'avis du Conseil d'Etat et informe le président
-de la commission de gestion et des finances du Grand Conseil, auquel une
-copie du rapport concerné est remise, de sa décision de publication.
+de la commission de gestion et des finances du Grand Conseil, auquel une copie
+du rapport concerné est remise, de sa décision de publication.
 3
 
 Les entités concernées par le rapport sont également informées de la
@@ -167,9 +166,9 @@ Art. 13 Le présent arrêté entre en vigueur le 1er janvier 2007.
 
 Exécution
 
-Art. 145) Le Département des finances et de la santé est chargé de
-l'exécution du présent règlement, qui sera publié dans la Feuille officielle et
-inséré au Recueil de la législation neuchâteloise.
+Art. 145) Le Département de la formation, des finances et de la digitalisation
+est chargé de l'exécution du présent règlement, qui sera publié dans la Feuille
+officielle et inséré au Recueil de la législation neuchâteloise.
 
 3)
 4)
@@ -178,7 +177,9 @@ inséré au Recueil de la législation neuchâteloise.
 FO 1993 N° 5
 FO 2003 N° 49
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 3
