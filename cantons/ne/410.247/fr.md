@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.247"
 title: "Arrêté concernant le programme Sports-Arts-Études dans la scolarité obligatoire"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208639/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238531/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11278"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant le programme Sports-Arts-Études dans la
 scolarité obligatoire
 
 État au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation scolaire (LOS), du 28 mars 19841) ;
@@ -37,8 +37,8 @@ Article premier4) 1Le présent arrêté définit les modalités d’organisation
 fonctionnement du programme Sports-Arts-Études de la scolarité obligatoire (ciaprès : programme SAE) et des centres régionaux de performance (ci-après :
 CRP).
 Pour son application, le service de l’enseignement obligatoire (ci-après : le
-service) est l'organe d'exécution du Département de la formation, de la
-digitalisation et des sports (ci-après : le département).
+service) est l'organe d'exécution du Département de la formation, des finances
+et de la digitalisation (DFFD) (ci-après : le département).
 2
 
 But du programme Art. 2
@@ -64,8 +64,8 @@ FO 2020 No 5
 4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 1
 
