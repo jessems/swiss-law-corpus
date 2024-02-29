@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "841.01"
 title: "Règlement d'exécution de la loi sur l'aide au logement"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/226247/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238634/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11594"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de la loi sur l'aide au logement (RAL)
 
 Etat au
-1er août 2013
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'aide au logement, du 17 décembre 19851), abrégée ci-après LAL;
@@ -28,11 +28,11 @@ Département
 compétent
 
 Article premier2) 1Le département compétent, au sens de l'article 31 LAL, est
-le Département des finances et de la santé (ci-après: le département).
+le Département de la santé, des régions et des sports (ci-après: le département).
 2
 
-Il exerce les attributions que lui confèrent la LAL et ses dispositions
-d'exécution et en assure l'application.
+Il exerce les attributions que lui confèrent la LAL et ses dispositions d'exécution
+et en assure l'application.
 Office du logement Art. 23)
 
 Le département assume ses tâches par l'office du logement.
@@ -44,15 +44,14 @@ Art. 34)
 Loyer modéré
 
 Art. 4 Le loyer est modéré, au sens de l'article 8 LAL, s'il ne dépasse pas le
-70% d'un loyer normal, calculé sur des bases économiques et non
-spéculatives.
+70% d'un loyer normal, calculé sur des bases économiques et non spéculatives.
 
 Loyer normal
 
 Art. 5 Le loyer normal est celui qui couvre:
-a) les intérêts d'une somme correspondant à l'investissement initial, calculés
-au taux d'intérêts pratiqué par la Banque cantonale neuchâteloise pour ses
-prêts hypothécaires en premier rang;
+a) les intérêts d'une somme correspondant à l'investissement initial, calculés au
+taux d'intérêts pratiqué par la Banque cantonale neuchâteloise pour ses prêts
+hypothécaires en premier rang;
 b) une majoration de 2% de cette somme pour les amortissements et les frais
 d'entretien et d'exploitation.
 
@@ -74,8 +73,9 @@ RLN XII 39
 1) RSN 841.0
 2) Teneur selon A du 31 janvier 1994 (FO 1994 N° 10). La désignation du département a été
 adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
-départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
-1er août 2013.
+départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant
+modification de l’A fixant les attributions et l'organisation des départements et de la
+chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er mars 2024
 3) Teneur selon A du 26 avril 2004 (FO 2004 N° 34)
 4) Abrogé par A du 31 janvier 1994 (FO 1994 N° 10)
 5) Teneur selon A du 29 mars 1989 (RLN XIV 161)
@@ -87,16 +87,16 @@ départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31),
 
 Les limites de coûts prises en considération lors de la présentation du dossier
 sont celles d'une qualité "suffisant" au sens de l'ordonnance en vigueur du
-Département fédéral de l'économie publique concernant le coût de
-construction des nouveaux logements.
+Département fédéral de l'économie publique concernant le coût de construction
+des nouveaux logements.
 3
 
 Les dispositions précitées sont appliquées avec la souplesse commandée par
 les particularités du projet.
 Fonds propres
 
-Art. 8 La part des fonds propres exigés, au sens de l'article 10 LAL, est de
-10% au moins de l'investissement initial.
+Art. 8 La part des fonds propres exigés, au sens de l'article 10 LAL, est de 10%
+au moins de l'investissement initial.
 
 Modification des
 loyers soumis à
@@ -141,12 +141,11 @@ les revenus de 45.001 à 50.000 francs.
 
 Pour les immeubles ayant bénéficié d'un taux d'abaissement de base fédéral
 fixé à 5,3%, le taux de la prise en charge d'intérêts est de:
-a) 1% du coût d'acquisition ou de revient déterminé par la loi cantonale pour
-les revenus de 0 à 40.000 francs;
+a) 1% du coût d'acquisition ou de revient déterminé par la loi cantonale pour les
+revenus de 0 à 40.000 francs;
 b) 0,6% du coût d'acquisition ou de revient déterminé par la loi cantonale pour
 les revenus de 40.001 à 45.000 francs;
-c) 0,4% du coût d'acquisition ou de revient déterminé par la loi cantonale pour
-les revenus de 45.001 à 50.000 francs.
+
 6)
 7)
 
@@ -154,10 +153,12 @@ les revenus de 45.001 à 50.000 francs.
 
 Teneur selon A du 31 janvier 1994 (FO 1994 N° 10)
 Teneur selon A du 31 janvier 1994 (FO 1994 N° 10), A du 24 avril 2002
-(FO 2002 N° 32), avec effet au 1er janvier 2003 et A du 26 avril 2004
+(FO 2002 N° 32), avec effet au 1 er janvier 2003 et A du 26 avril 2004
 (FO 2004 N°34)
 
 841.01
+c) 0,4% du coût d'acquisition ou de revient déterminé par la loi cantonale pour
+les revenus de 45.001 à 50.000 francs.
 6
 
 Si la fortune de personnes âgées, d'invalides ou de personnes exigeant des
@@ -178,9 +179,9 @@ occupants de l'appartement.
 Occupation
 raisonnable
 
-Art. 13 1Il y a occupation raisonnable du logement, au sens de l'article 20
-LAL, lorsque le nombre de personnes par logement est, au début du bail, au
-moins de:
+Art. 13 1Il y a occupation raisonnable du logement, au sens de l'article 20 LAL,
+lorsque le nombre de personnes par logement est, au début du bail, au moins
+de:
 –
 –
 –
@@ -197,18 +198,17 @@ Les éventuelles demi-pièces ne sont pas comptées.
 
 3
 
-Lorsque le nombre de personnes par logement tombe en dessous de 2 pour
-un appartement de 4 pièces et de 3 pour un appartement de 5 pièces, l'aide
-des pouvoirs publics est suspendue.
+Lorsque le nombre de personnes par logement tombe en dessous de 2 pour un
+appartement de 4 pièces et de 3 pour un appartement de 5 pièces, l'aide des
+pouvoirs publics est suspendue.
 4
 
 Par "personnes", on entend les époux, les enfants, les autres membres de la
 famille et tous autres occupants à demeure.
 Autres conditions
 
-Art. 14 La sous-location, la cession de bail à un tiers ainsi que l'utilisation à
-des fins commerciales d'une ou plusieurs pièces de l'appartement sont
-interdites.
+Art. 14 La sous-location, la cession de bail à un tiers ainsi que l'utilisation à des
+fins commerciales d'une ou plusieurs pièces de l'appartement sont interdites.
 
 Réduction
 proportionnelle de
@@ -233,8 +233,6 @@ conditions légales.
 
 En outre, il doit informer le département, dans un délai de deux mois, lors d'un
 changement notable de sa situation, notamment en cas d'augmentation ou de
-diminution de son revenu, de sa fortune ou du nombre de personnes occupant
-l'appartement.
 
 8)
 
@@ -246,6 +244,8 @@ Teneur selon A du 29 mars 1989 (RLN XIV 161)
 3
 
 841.01
+diminution de son revenu, de sa fortune ou du nombre de personnes occupant
+l'appartement.
 Sanctions
 
 Art. 17 1Si un locataire, bénéficiant d'un loyer modéré en raison de l'aide des
@@ -277,16 +277,14 @@ Les fonds propres nécessaires sont de 10% au moins du coût du projet.
 
 3
 
-Les charges résultant de la réalisation du projet ne doivent pas être
-supérieures à 40% du revenu du requérant, déterminé selon l'article 11.
-Conditions propres Art. 1911) 1Un projet répond aux normes de construction, au sens de l'article
+Les charges résultant de la réalisation du projet ne doivent pas être supérieures
+à 40% du revenu du requérant, déterminé selon l'article 11.
+Conditions propres Art. 1911) 1Un projet répond aux normes de construction, au sens de l'article 23
 au projet
-23 LAL, lorsqu'il respecte les dispositions légales, notamment en matière de
+LAL, lorsqu'il respecte les dispositions légales, notamment en matière de police
 (accession à la
-police des constructions, de protection de l'environnement et d'économies
+des constructions, de protection de l'environnement et d'économies d'énergie.
 propriété)
-
-d'énergie.
 2
 
 Sont également déterminantes les dispositions fédérales concernant
