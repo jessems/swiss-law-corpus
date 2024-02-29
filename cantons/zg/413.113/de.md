@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.113"
 title: "Ausführungsbestimmungen 3 zum Einführungsgesetz Berufsbildung (Prüfungs- und Promotionsreglement für die Berufsmaturität am Gewerblich-industriellen Bildungszentrum und am Kaufmännischen Bildungszentrum)"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/236641/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/243673/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20754"
 format: "pdf"
 ---
@@ -18,12 +18,12 @@ Berufsbildung (Prüfungs- und Promotionsreglement für die
 Berufsmaturität am Gewerblich-industriellen
 Bildungszentrum und am Kaufmännischen
 Bildungszentrum)
-Vom 21. November 2005 (Stand 1. Januar 2017)
+Vom 21. November 2005 (Stand 1. März 2024)
 
 Das Amt für Berufsbildung des Kantons Zug,
 gestützt auf § 2 Abs. 2 Bst. a des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung)
 vom 30. August 20011),
-verfügt:
+beschliesst:
 § 1
 Zuständigkeit
 1
@@ -72,6 +72,8 @@ Der Entscheid über das Bestehen der Berufsmatura wird auf Antrag der
 Leitung der Berufsmaturitätsschule von der Prüfungsnotenkonferenz gefällt.
 3
 Der Entscheid kann im Zirkularverfahren gefällt werden.
+4
+Die Prüfungsnotenkonferenz ist zuständig für die Bearbeitung von Einsprachen. *
 § 4
 Promotionskonferenz
 1
@@ -87,23 +89,23 @@ Promotion
 1
 Für die lehrbegleitenden Modelle und berufsbegleitenden Teilzeitmodelle
 gelten die Promotionsvorschriften gemäss Art. 17 der eidgenössischen
-Berufsmaturitätsverordnung1). *
+Berufsmaturitätsverordnung2). *
 2
 Beim einjährigen Vollzeitmodell für gelernte Berufsleute kann die Promotion vom ersten ins zweite Semester nur definitiv erfolgen. Wer nicht promoviert wird, muss die Schule verlassen.
-§ 6
-Zuständigkeit für die Abnahme der Prüfungen
-1
-Die mündlichen Prüfungen werden von Examinatorinnen/Examinatoren
-(Fachlehrpersonen) und Expertinnen/Experten abgenommen. Die schriftlichen Prüfungen werden von Examinatorinnen/Examinatoren abgenommen.
-1)
+
+2)
 
 2
 
 SR 412.103.1
 
 413.113
+§ 6
+Zuständigkeit für die Abnahme der Prüfungen
+1
+Die mündlichen Prüfungen werden von Examinatorinnen/Examinatoren
+(Fachlehrpersonen) und Expertinnen/Experten abgenommen. Die schriftlichen Prüfungen werden von Examinatorinnen/Examinatoren abgenommen.
 2
-
 Die Expertinnen/Experten sind in der Regel externe Fachleute. Bei der
 Auswahl sind die Dozentinnen/Dozenten der Fachhochschulen angemessen
 zu berücksichtigen.
@@ -133,30 +135,27 @@ Abwesenheit
 Kandidatinnen und Kandidaten, die wegen Krankheit, Unfall oder aus
 anderen wichtigen Gründen an den Prüfungen nicht teilnehmen können, haben dies unverzüglich der Leitung der Berufsmaturitätsschule oder der Prüfungsleitung zu melden. Bei Krankheit oder Unfall ist ein Arztzeugnis einzureichen.
 2
-Bei Fernbleiben ohne wichtigen Grund wird im entsprechenden Fach die
-Note 1 erteilt.
-§ 11
-Behinderung
-1
-Gesuche um Berücksichtigung einer Behinderung im Sinn von
-Art. 18 Abs. 1 des Bundesgesetzes über die Berufsbildung (Berufsbildungsgesetz; BBG)1) sind der Prüfungsleitung bei Ausbildungsbeginn unter Beilage eines Arztzeugnisses bzw. Gutachtens einzureichen. Eine nachträglich
-geltend gemachte Behinderung wird als Entschuldigungsgrund nicht anerkannt.
-1)
-
-SR 412.10
+Bei Fernbleiben ohne wichtigen Grund gilt die Prüfung im entsprechenden
+Fach als abgelegt und nicht bestanden. *
 
 3
 
 413.113
+§ 11
+Behinderung
+1
+Gesuche um Berücksichtigung einer Behinderung im Sinn von
+Art. 18 Abs. 1 des Bundesgesetzes über die Berufsbildung (Berufsbildungsgesetz; BBG)3) sind der Prüfungsleitung bei Ausbildungsbeginn unter Beilage eines Arztzeugnisses bzw. Gutachtens einzureichen. Eine nachträglich
+geltend gemachte Behinderung wird als Entschuldigungsgrund nicht anerkannt.
 § 12
 Widerhandlung gegen die Prüfungsordnung
 1
 Kandidatinnen und Kandidaten, welche gegen die Prüfungsordnung verstossen, aus eigenem Verschulden eine Prüfung bzw. einen Prüfungsteil
-nicht ablegen, nicht rechtzeitig oder nicht am vorgegebenen Prüfungsort erscheinen, wird im betreffenden Fach bzw. Prüfungsteil die Note 1 erteilt.
+nicht ablegen, nicht rechtzeitig oder nicht am vorgegebenen Prüfungsort erscheinen, gilt das betreffende Fach bzw. der betreffende Prüfungsteil als abgelegt und nicht bestanden. *
 2
 Bei leichtem Verschulden kann die Prüfungsleitung auf Gesuch der Kandidatin/ des Kandidaten eine Nachprüfung ansetzen. Die Kandidatin/der Kandidat trägt die Kosten der Nachprüfung bis maximal Fr. 500.– pro Fach.
 3
-§ 16 Abs. 2 und 3 der Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung (Regelung der Lehrabschlussprüfungen)2) gelten sinngemäss.
+§ 16 Abs. 2 und 3 der Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung (Regelung der Lehrabschlussprüfungen)4) gelten sinngemäss.
 § 13
 Weitere Bestimmungen
 1
@@ -167,17 +166,16 @@ zur Verfügung, aus welchen sie die massgebenden Bestimmungen des Bundes und Kan
 1
 Für die vor dem 1. August 2007 begonnenen Berufsmaturitäts-Lehrgänge
 gilt das bisherige Recht. *
-§ 15
-Inkrafttreten und Aufhebung bisherigen Rechts
-1
-Dieses Reglement tritt rückwirkend am 1. August 2005 in Kraft.
-2
-Mit dem Inkrafttreten dieses Reglements werden alle ihm vorangegangenen und widersprechenden Erlasse aufgehoben.
+§ 15 *
 
-2)
+3)
+4)
 
 4
 
+…
+
+SR 412.10
 BGS 413.112
 
 413.113
@@ -193,6 +191,10 @@ Beschluss
 22.10.2007
 22.11.2016
 22.11.2016
+15.02.2024
+15.02.2024
+15.02.2024
+15.02.2024
 
 Inkrafttreten
 01.08.2005
@@ -204,6 +206,10 @@ Inkrafttreten
 01.08.2007
 01.01.2017
 01.01.2017
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
 
 Element
 Erlass
@@ -215,6 +221,10 @@ Erlass
 § 14 Abs. 1
 § 5 Abs. 1
 § 9 Abs. 2
+§ 3 Abs. 4
+§ 10 Abs. 2
+§ 12 Abs. 1
+§ 15
 
 Änderung
 Erstfassung
@@ -226,6 +236,10 @@ totalrevidiert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 28, 539
@@ -237,6 +251,10 @@ GS 29, 367
 GS 29, 367
 GS 2016/051
 GS 2016/051
+GS 2024/010
+GS 2024/010
+GS 2024/010
+GS 2024/010
 
 5
 
@@ -247,12 +265,16 @@ Element
 Erlass
 § 1 Abs. 2, f)
 § 2 Abs. 1, e)
+§ 3 Abs. 4
 § 5 Abs. 1
 § 5 Abs. 1
 §8
 §9
 § 9 Abs. 2
+§ 10 Abs. 2
+§ 12 Abs. 1
 § 14 Abs. 1
+§ 15
 
 6
 
@@ -260,26 +282,35 @@ Beschluss
 21.11.2005
 22.10.2007
 22.10.2007
+15.02.2024
 22.10.2007
 22.11.2016
 22.10.2007
 22.10.2007
 22.11.2016
+15.02.2024
+15.02.2024
 22.10.2007
+15.02.2024
 
 Inkrafttreten
 01.08.2005
 01.08.2007
 01.08.2007
+01.03.2024
 01.08.2007
 01.01.2017
 01.08.2007
 01.08.2007
 01.01.2017
+01.03.2024
+01.03.2024
 01.08.2007
+01.03.2024
 
 Änderung
 Erstfassung
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -288,14 +319,21 @@ aufgehoben
 totalrevidiert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 28, 539
 GS 29, 367
 GS 29, 367
+GS 2024/010
 GS 29, 367
 GS 2016/051
 GS 29, 367
 GS 29, 367
 GS 2016/051
+GS 2024/010
+GS 2024/010
 GS 29, 367
+GS 2024/010
