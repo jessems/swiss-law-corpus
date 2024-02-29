@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "841.25"
 title: "Décret concernant l'encouragement de la construction de logements"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/226253/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238639/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10344"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l'encouragement
 de la construction de logements
 
 Etat au
-1er août 2013
+1er mars 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et d'une commission spéciale,
@@ -27,10 +27,9 @@ décrète:
 
 I. Construction de logements à loyer modeste
 A. Sixième action cantonale
-Article premier 1L'Etat continue de participer à la construction de logements
-à loyer modeste en mettant un montant de 10 millions de francs à la
-disposition des communes où le besoin de logements de cette nature se fait
-sentir.
+Article premier 1L'Etat continue de participer à la construction de logements à
+loyer modeste en mettant un montant de 10 millions de francs à la disposition
+des communes où le besoin de logements de cette nature se fait sentir.
 2
 
 La participation de l'Etat est couverte par la voie de crédits extraordinaires.
@@ -39,9 +38,9 @@ Art. 2 1Le Conseil d'Etat répartit les immeubles à construire selon les besoin
 des différentes communes qui souffrent d'une pénurie de logements.
 2
 
-Seules sont prises en considération les demandes des communes mettant à
-la disposition des constructeurs des terrains à un prix ne dépassant pas 4
-francs le m2.
+Seules sont prises en considération les demandes des communes mettant à la
+disposition des constructeurs des terrains à un prix ne dépassant pas 4 francs
+le m2.
 Art. 3 1Les travaux de construction sont confiés à forfait à la personne ou au
 groupement qui fera les offres les plus avantageuses lors d'un concours
 organisé par le Conseil d'Etat et ouvert à tous, sans acception de domicile.
@@ -50,9 +49,9 @@ organisé par le Conseil d'Etat et ouvert à tous, sans acception de domicile.
 Les conditions du concours sont fixées dans un cahier des charges établi par
 le Conseil d'Etat et prévoyant notamment:
 a) les normes de qualité auxquelles doivent répondre les futurs appartements;
-b) l'obligation de verser au personnel chargé de la construction un salaire et
-des prestations sociales équivalant, dans leur ensemble, aux conditions en
-usage dans le canton.
+b) l'obligation de verser au personnel chargé de la construction un salaire et des
+prestations sociales équivalant, dans leur ensemble, aux conditions en usage
+dans le canton.
 3
 
 Aucun dépassement du prix forfaitaire ne sera admis.
@@ -64,20 +63,19 @@ Art. 41)
 Le Conseil d'Etat fixe ensuite:
 
 a) le montant des loyers;
-
+b) le rendement des futurs immeubles, lequel correspond en principe au total
+représenté par l'intérêt des fonds investis, les charges courantes et les frais
+d'entretien évalués forfaitairement et par un amortissement du prêt de l'Etat.
 RLN IV 33
 1) Teneur selon D du 21 mars 1972
 
 1
 
 841.25
-b) le rendement des futurs immeubles, lequel correspond en principe au total
-représenté par l'intérêt des fonds investis, les charges courantes et les frais
-d'entretien évalués forfaitairement et par un amortissement du prêt de l'Etat.
 2
 
-Si le montant total des loyers ne permet pas d'atteindre le rendement ainsi
-fixé, l'Etat et la commune participent à la différence chacun par moitié, mais au
+Si le montant total des loyers ne permet pas d'atteindre le rendement ainsi fixé,
+l'Etat et la commune participent à la différence chacun par moitié, mais au
 maximum jusqu'à concurrence du 2% du coût de la construction, cela pendant
 vingt-cinq ans.
 3
@@ -86,14 +84,14 @@ Si le montant des loyers dépasse le rendement ainsi fixé, l'excédent est vers
 dans un fonds spécial de l'Etat destiné à financer de nouvelles actions propres
 à encourager la construction de logements.
 Art. 52) 1Les personnes s'intéressant en qualité de maître de l'ouvrage à la
-construction d'un ou de plusieurs bâtiments, aux conditions offertes à la fois
-par le gagnant du concours et par le Conseil d'Etat en vertu de l'article 4,
-adressent leur demande de prêt à la commune.
+construction d'un ou de plusieurs bâtiments, aux conditions offertes à la fois par
+le gagnant du concours et par le Conseil d'Etat en vertu de l'article 4, adressent
+leur demande de prêt à la commune.
 2
 
-Cette requête est transmise par la commune avec son préavis au
-Département des finances et de la santé (ci-après: le département), qui décide
-de l'aide de l'Etat.
+Cette requête est transmise par la commune avec son préavis au Département
+de la santé, des régions et des sports (ci-après: le département), qui décide de
+l'aide de l'Etat.
 3
 
 L'aide de l'Etat est subordonnée en outre aux conditions suivantes:
@@ -106,10 +104,10 @@ ne peut dépasser le 90% de la construction;
 c) après un délai de vingt-cinq ans, le maître de l'ouvrage est tenu de
 rembourser à la commune le montant du prêt non encore amorti et la
 commune est tenue de restituer à son tour ce montant à l'Etat;
-d) les travaux de construction sont confiés au gagnant du concours, lequel
-peut toutefois les faire exécuter sous sa propre responsabilité par des tiers;
-e) le revenu des locataires ne doit pas dépasser le montant arrêté par le
-Conseil d'Etat.
+d) les travaux de construction sont confiés au gagnant du concours, lequel peut
+toutefois les faire exécuter sous sa propre responsabilité par des tiers;
+e) le revenu des locataires ne doit pas dépasser le montant arrêté par le Conseil
+d'Etat.
 4
 
 Sous réserve des dispositions de l'article 7, les conditions énoncées à l'article
@@ -124,22 +122,23 @@ Si le locataire ne dispose pas d'un revenu dépassant un second plafond fixé
 par le Conseil d'Etat, le bail peut être reconduit moyennant paiement d'un
 supplément de loyer permettant de couvrir le sacrifice financier fait par l'Etat et
 par la commune.
-
-2)
-
-2
-
-Teneur selon D du 21 mars 1972. Dans tout le texte, la désignation du département a été
-adaptée en application de l'article 2 de la L portant modification de la loi sur l'organisation du
-Conseil d'Etat et de l'administration cantonale, du 25 juin 2013 (FO 2013 N° 27), avec effet
-au 1er août 2013.
-
-841.25
 3
 
 Si le revenu du locataire dépasse le second plafond fixé par le Conseil d'Etat,
 le bail est résilié dès qu'une personne remplissant les conditions d'admission
 désire occuper le logement.
+
+2)
+
+2
+
+Teneur selon D du 21 mars 1972. La désignation du département a été adaptée en application
+de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la
+chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A
+fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 6 mars
+2024 (FO 2024 N° 10), avec effet au 1er mars 2024
+
+841.25
 4
 
 Le produit du supplément de loyer est partagé par moitié entre l'Etat et la
@@ -153,13 +152,12 @@ Art. 7 1Les conditions énoncées dans le présent décret font l'objet de claus
 précises dans chacun des contrats de prêt conclu par une commune.
 2
 
-En cas d'inobservation d'une des conditions du prêt, ce dernier est dénoncé
-par la commune et son montant est restitué à l'Etat sans que, pour autant, le
-revenu des locataires et le loyer puissent dépasser les montants fixés par le
-Conseil d'Etat, cela pendant un délai de 25 ans à compter de la conclusion du
-contrat.
-Art. 83) 1Les travaux devront débuter dans le délai fixé par le département,
-qui pourra disposer des crédits au cas où ce délai ne serait pas respecté.
+En cas d'inobservation d'une des conditions du prêt, ce dernier est dénoncé par
+la commune et son montant est restitué à l'Etat sans que, pour autant, le revenu
+des locataires et le loyer puissent dépasser les montants fixés par le Conseil
+d'Etat, cela pendant un délai de 25 ans à compter de la conclusion du contrat.
+Art. 83) 1Les travaux devront débuter dans le délai fixé par le département, qui
+pourra disposer des crédits au cas où ce délai ne serait pas respecté.
 2
 
 Le Conseil d'Etat règle au surplus:
@@ -190,7 +188,16 @@ L'aide cantonale ne peut être allouée que pour une durée maximum de vingt
 ans.
 Art. 11 1L'aide cantonale est subordonnée à la condition que la Confédération
 et la commune fournissent chacune une prestation égale.
+2
 
+Les communes peuvent décider de fournir une aide complémentaire, dans le
+cadre de la loi fédérale du 19 mars 1965 et de ses dispositions d'exécution, sans
+que pour autant l'aide cantonale soit diminuée.
+3
+
+L'aide cantonale est refusée lorsque le projet présenté est d'un coût supérieur
+au coût de la construction dans la région ou lorsque sa réalisation risquerait de
+porter préjudice à un aménagement rationnel du territoire.
 3)
 4)
 
@@ -200,24 +207,14 @@ RS 842
 3
 
 841.25
+Art. 12 1Le Conseil d'Etat veille à ce que l'aide cantonale serve à satisfaire les
+besoins les plus urgents.
 2
 
-Les communes peuvent décider de fournir une aide complémentaire, dans le
-cadre de la loi fédérale du 19 mars 1965 et de ses dispositions d'exécution,
-sans que pour autant l'aide cantonale soit diminuée.
-3
-
-L'aide cantonale est refusée lorsque le projet présenté est d'un coût supérieur
-au coût de la construction dans la région ou lorsque sa réalisation risquerait de
-porter préjudice à un aménagement rationnel du territoire.
-Art. 12 1Le Conseil d'Etat veille à ce que l'aide cantonale serve à satisfaire
-les besoins les plus urgents.
-2
-
-Cette aide ne peut être accordée à une date postérieure au 31 décembre
-1970, ni entraîner pour l'Etat une dépense supérieure à 2 millions de francs.
-Art. 13 La loi fédérale du 19 mars 1965 et ses dispositions d'exécution sont
-au surplus applicables.
+Cette aide ne peut être accordée à une date postérieure au 31 décembre 1970,
+ni entraîner pour l'Etat une dépense supérieure à 2 millions de francs.
+Art. 13 La loi fédérale du 19 mars 1965 et ses dispositions d'exécution sont au
+surplus applicables.
 Art. 145) 1Les demandes d'aide sont présentées par le maître de l'ouvrage au
 Conseil communal.
 2
@@ -235,8 +232,8 @@ avec sa décision.
 
 Un double de la décision du département est communiqué au maître de
 l'ouvrage et à la commune.
-Art. 167) 1Le département est au surplus l'autorité compétente chargée de
-fixer les conditions de l'octroi et du retrait de l'aide cantonale.
+Art. 167) 1Le département est au surplus l'autorité compétente chargée de fixer
+les conditions de l'octroi et du retrait de l'aide cantonale.
 2
 
 Il vérifie notamment les décomptes de construction, approuve le montant des
@@ -250,14 +247,20 @@ Les décisions du département peuvent faire l'objet d'un recours au Tribunal
 cantonal, conformément à la LPJA.
 Art. 1810) 1Les communes contrôlent les travaux de construction, sous la
 surveillance du département.
+2
+
+Elles procèdent tous les deux ans à un contrôle de la situation personnelle, du
+revenu et de la fortune des occupants des immeubles mis au bénéfice de l'aide
+des pouvoirs publics et font rapport au département.
+
 5)
 
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 7) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-8) Teneur selon L du 27 juin 1979 avec effet a 1er juillet 1980 (RLN VII 356), L du 25 janvier
-2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 2 novembre 2010 (FO 2010 N° 45)
-avec effet au 1er janvier 2011
+8) Teneur selon L du 27 juin 1979 avec effet a 1 er juillet 1980 (RLN VII 356), L du 25 janvier 2005
+(FO 2005 N° 10) avec effet au 31 mai 2005 et L du 2 novembre 2010 (FO 2010 N° 45) avec
+effet au 1er janvier 2011
 9) RSN 152.130
 10) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 6)
@@ -265,19 +268,13 @@ avec effet au 1er janvier 2011
 4
 
 841.25
-2
-
-Elles procèdent tous les deux ans à un contrôle de la situation personnelle, du
-revenu et de la fortune des occupants des immeubles mis au bénéfice de l'aide
-des pouvoirs publics et font rapport au département.
-
 II. Fonds cantonal du logement
 Art. 19 à 2711)
 
 III. Dispositions modifiées des cinq décrets concernant l'aide à la
 construction de logements à loyer modeste
-Art. 28 L'article 7 du décret concernant l'aide à la construction de logements
-à loyer modeste, du 24 mai 195412), est abrogé et remplacé par la disposition
+Art. 28 L'article 7 du décret concernant l'aide à la construction de logements à
+loyer modeste, du 24 mai 195412), est abrogé et remplacé par la disposition
 suivante:
 Art. 713)
 Art. 29 Le décret concernant une troisième action d'aide à la construction de
@@ -290,8 +287,8 @@ Art. 8a17)
 
 IV. Dispositions finales
 Art. 30 Le présent décret sera soumis au vote du peuple.
-Art. 31 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, à la
-promulgation et à l'exécution du présent décret.
+Art. 31 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, à la promulgation
+et à l'exécution du présent décret.
 
 Décret promulgué par le Conseil d'Etat le 8 mai 1968.
 
