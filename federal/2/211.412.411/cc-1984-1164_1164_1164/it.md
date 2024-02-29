@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Ordinanza del 1<sup>o</sup> ottobre 1984 sull'acquisto di fondi da parte di persone all'estero (OAFE)"
 short: "OAFE"
 lang: "it"
-version: "2022-11-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20221109/it/xml/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20221109-it-xml-6.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20240301/it/xml/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20240301-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sull’acquisto di fondi da parte <br>di persone all’estero
 
 (OAFE)
 
-del 1° ottobre 1984 (Stato 9 novembre 2022)
+del 1° ottobre 1984 (Stato 1° marzo 2024)
 
 Il Consiglio federale svizzero,
 
@@ -240,7 +240,7 @@ L’ufficio del registro di commercio rinvia il richiedente all’autorità di p
 
 Prima di prendere una decisione, l’autorità di prima istanza chiede il parere:
 
-- a. dell'Autorità federale di sorveglianza sui mercati finanziari[^53], quando si tratti dell’obbligo dell’autorizzazione per l’acquisto di parti di fondi di investimento immobiliari i cui certificati di partecipazione non sono negoziati regolarmente sul mercato o di parti di un patrimonio analogo (art. 4 cpv. 1 lett. c LAFE);
+- a.[^53] dell’Autorità federale di vigilanza sui mercati finanziari, quando si tratti dell’obbligo di autorizzazione per l’acquisto di parti di un fondo di investimento immobiliare i cui certificati di partecipazione non sono negoziati regolarmente sul mercato o di parti di un patrimonio analogo (art. 4 cpv. 1 lett. c LAFE) che necessita di un’autorizzazione o un’approvazione di diritto in materia di mercati finanziari;
 - b. dell’Autorità di sorveglianza dei mercati finanziari[^54], quando si tratti dell’autorizzazione per acquisto di un fondo come investimento da parte di istituti d’assicurazione stranieri o preponderantemente in mano straniera (art. 8 cpv. 1 lett. b LAFE) o quando si tratti di revoca di oneri (art. 11 cpv. 4);
 - c. dell’autorità fiscale cantonale, che accerta se l’acquirente sia esente dall’imposta federale diretta per il fondo in questione, quando quest’ultimo sia utilizzato per la previdenza in favore del personale di stabilimenti d’impresa indigeni oppure per scopi d’utilità pubblica (art. 8 cpv. 1 lett. c LAFE);
 - d. dell’autorità cantonale competente, quando si tratti di un fondo che serve per la costruzione di abitazioni sociali o che è appena stato edificato con siffatte abitazioni (art. 9 cpv. 1 lett. a LAFE);
@@ -312,120 +312,119 @@ Allegato 2
 
 ## 1 Acquirente
 
-- 11 Nome o ditta, rappresentato da:
-- 12 Dimora abituale o sede (indirizzo esatto e Stato)
-- 13 Data di nascita (per le persone fisiche)
-- 14 Cittadinanza (per le persone fisiche)
-- 15 Se del caso, autorizzazione della polizia degli stranieri (per persone fisiche): tipo, data del rilascio, data dell’entrata in Svizzera per stabilirvisi
-- 16 Se del caso, professione (per le persone fisiche), scopo (per le ditte)
+| 11 | Nome o ditta, rappresentato da: |
+|---|---|
+| 12 | Dimora abituale o sede (indirizzo esatto e Stato) |
+| 13 | Data di nascita (per le persone fisiche) |
+| 14 | Cittadinanza (per le persone fisiche) |
+| 15 | Se del caso, autorizzazione della polizia degli stranieri (per persone fisiche): tipo, data del rilascio, data dell’entrata in Svizzera per stabilirvisi |
+| 16 | Se del caso, professione (per le persone fisiche), scopo (per le ditte) |
 
 ## 2 Alienante
 
-21 Nome o ditta
-
-22 Dimora abituale o sede (indirizzo esatto e Stato)
-
-23 Data di nascita (per persone fisiche, quando siano state autorizzate ad acquistare il fondo che alienano)
-
-24 Cittadinanza (per persone fisiche)
+| 21 | Nome o ditta |
+|---|---|
+| 22 | Dimora abituale o sede (indirizzo esatto e Stato) |
+| 23 | Data di nascita (per persone fisiche, quando siano state autorizzate ad acquistare il fondo che alienano) |
+| 24 | Cittadinanza (per persone fisiche) |
 
 ## 3 Fondi
 
-31 Cantone, Comune, luogo, numero del registro fondiario e della particella
-
-32 Tipo (scopo d’utilizzazione)
-
-33 Parte di comproprietà o numero dei proprietari in comune
-
-34 Superficie abitabile e superficie della particella in m2 (in caso di proprietà per piani: superficie della particella di base e superficie abitabile; in caso di partecipazione ad una persona giuridica o ad una società senza personalità giuridica ma con capacità patrimoniale: la superficie di ogni fondo appartenente alla società)
+| 31 | Cantone, Comune, luogo, numero del registro fondiario e della particella |
+|---|---|
+| 32 | Tipo (scopo d’utilizzazione) |
+| 33 | Parte di comproprietà o numero dei proprietari in comune |
+| 34 | Superficie abitabile e superficie della particella in m2 (in caso di proprietà per piani: superficie della particella di base e superficie abitabile; in caso di partecipazione ad una persona giuridica o ad una società senza personalità giuridica ma con capacità patrimoniale: la superficie di ogni fondo appartenente alla società) |
 
 ## 4 Negozio giuridico
 
-41 Forma e data
-
-42 Genere del diritto
-
-43 Prezzo in franchi
+| 41 | Forma e data |
+|---|---|
+| 42 | Genere del diritto |
+| 43 | Prezzo in franchi |
 
 ## 5 Obbligo dell’autorizzazione
 
-(art. 4 a 7 LAFE, art. 1 e 2 OAFE)
+|  | (art. 4 a 7 LAFE, art. 1 e 2 OAFE) |
+|---|---|
 
 ## 6 Motivi per la concessione o il diniego dell’autorizzazione
 
-(art. 8 a 13 LAFE, art. 3 a 14 OAFE)
+|  | (art. 8 a 13 LAFE, art. 3 a 14 OAFE) |
+|---|---|
 
 ## 7 Dispositivo della decisione, condizioni e oneri compresi
 
-(art. 14 LAFE, art. 11 OAFE)
+|  | (art. 14 LAFE, art. 11 OAFE) |
+|---|---|
 
 ## 8 Comunicazione con data, destinatario ed indicazione dei rimedi giuridici
 
 [^1]: RS 211.412.41
-[^2]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
-[^3]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^2]: Nuovo testo giusta la cifra I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^3]: Nuovo testo giusta la cifra I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
 [^4]: Nuovo testo giusta l’all. n. 3 dell’O del 21 apr. 2004, in vigore dal 1° lug. 2004 (RU 2004 2669).
 [^5]: RS 220
 [^6]: RS 221.301
-[^7]: Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
+[^7]: Nuovo testo giusta la cifra I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
 [^8]: RS 210
-[^9]: Nuovo testo giusta il n. I dell’O del 20 gen. 2021, in vigore dal 1° mar. 2021 (RU 2021 87).
+[^9]: Nuovo testo giusta la cifra I dell’O del 20 gen. 2021, in vigore dal 1° mar. 2021 (RU 2021 87).
 [^10]: RS 142.203
-[^11]: Nuovo testo giusta il n. I dell’O del 20 gen. (RU 2021 87). Correzione del 9 nov. 2022 (RU 2022 656).
+[^11]: Nuovo testo giusta la cifra I dell’O del 20 gen. (RU 2021 87). Correzione del 9 nov. 2022 (RU 2022 656).
 [^12]: RS 142.20
 [^13]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
-[^14]: Nuovo testo giusta il n. I 2 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5627).
-[^15]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^14]: Nuovo testo giusta la cifra I 2 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5627).
+[^15]: Nuovo testo giusta la cifra I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
 [^16]: RS 210
-[^17]: Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
+[^17]: Nuovo testo giusta la cifra I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
 [^18]: RS 142.20
-[^19]: Nuovo testo giusta il n. I 2 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5627).
+[^19]: Nuovo testo giusta la cifra I 2 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5627).
 [^20]: Nuovo testo giusta l’all. n. 5 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
 [^21]: RS 192.12
-[^22]: Abrogato dal n. I dell’O del 10 set. 1997, con effetto dal 1° ott. 1997 (RU 1997 2122).
+[^22]: Abrogato dalla cifra I dell’O del 10 set. 1997, con effetto dal 1° ott. 1997 (RU 1997 2122).
 [^23]: RS 210
-[^24]: Nuovo testo giusta il n. I dell’O del 20 gen. 2021, in vigore dal 1° mar. 2021 (RU 2021 87).
-[^25]: Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
-[^26]: Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
-[^27]: Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
-[^28]: Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
-[^29]: Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
-[^30]: Abrogato dal n. I dell’O del 10 set. 1997, con effetto dal 1° ott. 1997 (RU 1997 2122).
-[^31]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1635).
-[^32]: Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
+[^24]: Nuovo testo giusta la cifra I dell’O del 20 gen. 2021, in vigore dal 1° mar. 2021 (RU 2021 87).
+[^25]: Nuovo testo giusta la cifra I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
+[^26]: Introdotto dalla cifra I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
+[^27]: Introdotto dalla cifra I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
+[^28]: Introdotto dalla cifra I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
+[^29]: Introdotto dalla cifra I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
+[^30]: Abrogato dalla cifra I dell’O del 10 set. 1997, con effetto dal 1° ott. 1997 (RU 1997 2122).
+[^31]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1635).
+[^32]: Nuovo testo giusta la cifra I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
 [^33]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
-[^34]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
-[^35]: Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
-[^36]: Introdotto dal n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
-[^37]: Abrogati dal n. I dell’O del 10 set. 1997, con effetto dal 1° ott. 1997 (RU 1997 2122).
-[^38]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^34]: Nuovo testo giusta la cifra I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^35]: Nuovo testo giusta la cifra I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
+[^36]: Introdotto dalla cifra I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^37]: Abrogati dalla cifra I dell’O del 10 set. 1997, con effetto dal 1° ott. 1997 (RU 1997 2122).
+[^38]: Nuovo testo giusta la cifra I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
 [^39]: RS 192.12
 [^40]: RS 192.121
 [^41]: Nuovo testo giusta l’all. n. 5 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
-[^42]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^42]: Nuovo testo giusta la cifra I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
 [^43]: RS 210
-[^44]: Per. introdotto dal n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^44]: Per. introdotto dalla cifra I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
 [^45]: Ora: art. 686
 [^46]: RS 220
-[^47]: Introdotto dal n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
-[^48]: Nuovo testo giusta il n. I dell’O del 20 gen. 2021, in vigore dal 1° mar. 2021 (RU 2021 87).
-[^49]: Nuovo testo giusta il n. I dell’O del 20 gen. 2021, in vigore dal 1° mar. 2021 (RU 2021 87).
+[^47]: Introdotto dalla cifra I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^48]: Nuovo testo giusta la cifra I dell’O del 20 gen. 2021, in vigore dal 1° mar. 2021 (RU 2021 87).
+[^49]: Nuovo testo giusta la cifra I dell’O del 20 gen. 2021, in vigore dal 1° mar. 2021 (RU 2021 87).
 [^50]: RS 142.203
-[^51]: Introdotto dal n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
-[^52]: Introdotto dal n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
-[^53]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+[^51]: Introdotto dalla cifra I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
+[^52]: Introdotto dalla cifra I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^53]: Nuovo testo giusta l’all. n. 1 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
 [^54]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
-[^55]: Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
-[^56]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
-[^57]: Abrogata dal n. I dell’O del 23 nov. 1988, con effetto dal 1° gen. 1989 (RU 1988 1998).
-[^58]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^55]: Nuovo testo giusta la cifra I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
+[^56]: Nuovo testo giusta la cifra I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^57]: Abrogata dalla cifra I dell’O del 23 nov. 1988, con effetto dal 1° gen. 1989 (RU 1988 1998).
+[^58]: Nuovo testo giusta la cifra I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
 [^59]: [RU 1974 95, 998; 1976 607, 884, 1746]
 [^60]: [RU 1964 314]
-[^61]: [RU 1961 213, 1965 1240, 1970 1195, 1974 83, 1977 1689 n. II, 1982 1914]
+[^61]: [RU 1961 213, 1965 1240, 1970 1195, 1974 83, 1977 1689 cifra II, 1982 1914]
 [^62]: [RU 1972 1238]
 [^63]: [RU 1976 2389, 1979 806, 1980 1875, 1981 2070, 1982 2235, 1983 1614]
 [^64]: RU 1997 2086
 [^65]: RU 2002 701
 [^66]: RU 2002 685
 [^67]: FF 2020 6959
-[^68]: Nuovo testo giusta il n. I dell’O del 20 gen. 2021, in vigore dal 1° mar. 2021 (RU 2021 87).
+[^68]: Nuovo testo giusta la cifra I dell’O del 20 gen. 2021, in vigore dal 1° mar. 2021 (RU 2021 87).
