@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.11"
 title: "Reglement über den Wald und den Schutz vor Naturereignissen"
 lang: "fr"
-version: "2022-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.11/versions/7636/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.11/versions/7979/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4320"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur les forêts et la protection contre les catastrophes naturelles
 
 (RFCN)
 
-du 11.12.2001 (version entrée en vigueur le 01.12.2022)
+du 11.12.2001 (version entrée en vigueur le 01.03.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -266,7 +266,7 @@ Arrête:
 
 <sup>1</sup> Dans le cadre de la constatation de la nature forestière, le Service fixe les limites de la forêt et les fait reporter sur un plan. S'il s'agit d'une délimitation par rapport à la zone à bâtir, les limites de la forêt sont jalonnées sur le terrain, durant la mise à l'enquête.
 
-<sup>2</sup> Le plan est mis à l'enquête pendant trente jours. Pendant la durée de l'enquête, les limites de la forêt sont consultables sous forme numérique.
+<sup>2</sup> Le plan est mis à l'enquête pendant trente jours. Pendant la durée de l'enquête, les limites de la forêt peuvent être consultées dans le cadastre des restrictions de droit public à la propriété foncière.
 
 <sup>3</sup> Après que la décision sur les limites de la forêt soit entrée en force, les géodonnées qui ont servi à l'élaboration du plan sont publiées sur le cadastre des restrictions de droit public à la propriété foncière.
 
@@ -449,7 +449,7 @@ Arrête:
 - d) la responsabilité de l'entretien;
 - e) le financement de la réserve.
 
-<sup>3</sup> En cas de nécessité, les réserves font l'objet d'une mention au registre foncier.
+<sup>3</sup> Les réserves forestières sont inscrites au cadastre des restrictions de droit public à la propriété foncière.
 
 ###### Art. 41 Abattage d'arbres en forêt (art. 43 LFCN) – Propres besoins ordinaires
 
@@ -1109,6 +1109,8 @@ La modification du 30.09.2008 relative à l'article 33a a été approuvée par l
 | 23.11.2021 | Art. 68b | abrogé | 01.01.2022 | 2021_148 |
 | 14.12.2021 | Art. 55 al. 1 | modifié | 01.01.2022 | 2021_186 |
 | 08.11.2022 | Art. 33 al. 1 | modifié | 01.12.2022 | 2022_113 |
+| 20.02.2024 | Art. 22 al. 2 | modifié | 01.03.2024 | 2024_016 |
+| 20.02.2024 | Art. 40 al. 3 | modifié | 01.03.2024 | 2024_016 |
 
 # Tableau des modifications – Par article
 
@@ -1201,6 +1203,7 @@ La modification du 30.09.2008 relative à l'article 33a a été approuvée par l
 | Art. 22 | titre modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 22 al. 1 | modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 22 al. 2 | modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. 22 al. 2 | modifié | 20.02.2024 | 01.03.2024 | 2024_016 |
 | Art. 22 al. 3 | modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 22 al. 4 | modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 22 al. 5 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
@@ -1232,6 +1235,7 @@ La modification du 30.09.2008 relative à l'article 33a a été approuvée par l
 | Art. 35 | titre modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 36 al. 1 | abrogé | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 40 al. 3 | modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. 40 al. 3 | modifié | 20.02.2024 | 01.03.2024 | 2024_016 |
 | Art. 43 al. 1 | modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 47 | titre modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 47 al. 1 | modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
