@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "843.121"
 title: "Règlement d'exécution du décret concernant l'encouragement à la transformation et à la modernisation de logements anciens"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/226260/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238647/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11653"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ du décret concernant l'encouragement à la transformation
 et à la modernisation de logements anciens
 
 Etat au
-1er août 2013
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret concernant l'encouragement à la transformation et à la
@@ -27,14 +27,14 @@ modernisation de logements anciens, du 20 juin 19941);
 vu la loi sur l'aide au logement, du 17 décembre 19852);
 vu la loi fédérale encourageant la construction et l'accession à la propriété de
 logements, du 4 octobre 19743);
-sur la proposition du conseiller d'Etat, chef du Département des finances et
-des affaires sociales,
+sur la proposition du conseiller d'Etat, chef du Département des finances et des
+affaires sociales,
 arrête:
 
 Exécution
 
-Article premier4) 1Le département compétent au sens de l'article 15 du
-décret est le Département des finances et de la santé (ci-après: le
+Article premier4) 1Le département compétent au sens de l'article 15 du décret
+est le Département de la santé, des régions et des sports (ci-après: le
 département).
 2
 
@@ -64,29 +64,32 @@ années suivant la décision d'aide, sous réserve de délais plus longs accord�
 par l'autorité cantonale.
 c) priorités
 
-Art. 4 1sous réserve de l'article 14 du présent règlement, le département
-traite en principe les demandes d'aide dans leur ordre d'enregistrement.
-2
+Art. 4 1sous réserve de l'article 14 du présent règlement, le département traite
+en principe les demandes d'aide dans leur ordre d'enregistrement.
 
-Il peut toutefois accorder une priorité aux projets pouvant bénéficier des aides
-instaurées par la législation fédérale en matière d'abaissement de loyer.
 FO 1994 No 66
 1) RSN 843.12
 2) RSN 841.0
 3) RS 843
 4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 1
 
 843.121
+2
+
+Il peut toutefois accorder une priorité aux projets pouvant bénéficier des aides
+instaurées par la législation fédérale en matière d'abaissement de loyer.
 Exclusion des
 aides
 
-Art. 5 Aucune aide ne peut être versée au titre du présent décret si
-l'immeuble concerné bénéficie déjà d'une autre aide de l'Etat (action HLM,
-décrets de 1976 et 1977, etc.).
+Art. 5 Aucune aide ne peut être versée au titre du présent décret si l'immeuble
+concerné bénéficie déjà d'une autre aide de l'Etat (action HLM, décrets de 1976
+et 1977, etc.).
 
 Procédure
 a) demandes
@@ -111,19 +114,18 @@ Il peut requérir tout complément d'information qu'il juge utile, procéder à 
 visions locales et, si nécessaire, s'assurer la collaboration d'un expert.
 3
 
-Il requiert le préavis de la commune du lieu de situation de l'immeuble
-concerné par la rénovation.
+Il requiert le préavis de la commune du lieu de situation de l'immeuble concerné
+par la rénovation.
 c) transmissions
 
-Art. 8 1Si, au terme de son examen, l'OCL est amené à préaviser
-négativement le dossier, il le transmet immédiatement pour décision au
-département.
+Art. 8 1Si, au terme de son examen, l'OCL est amené à préaviser négativement
+le dossier, il le transmet immédiatement pour décision au département.
 2
 
-Dans l'hypothèse d'un préavis positif, l'OCL transmet le dossier à l'Office
-fédéral du logement chaque fois que le montant d'investissement est supérieur
-à 40.000 francs par logement. Il peut également transmettre des dossiers
-impliquant des travaux d'une valeur inférieure.
+Dans l'hypothèse d'un préavis positif, l'OCL transmet le dossier à l'Office fédéral
+du logement chaque fois que le montant d'investissement est supérieur à 40.000
+francs par logement. Il peut également transmettre des dossiers impliquant des
+travaux d'une valeur inférieure.
 3
 
 L'OCL transmet le dossier accompagné de son préavis positif et, le cas
@@ -131,9 +133,9 @@ L'OCL transmet le dossier accompagné de son préavis positif et, le cas
 Valeurs limites
 
 Art. 9 Le coût de revient admissible des logements rénovés ne peut en aucun
-cas excéder les limites de coûts fixées par le Département fédéral de
-l'économie publique pour la construction de nouveaux logements en fonction
-d'une qualité "suffisant".
+cas excéder les limites de coûts fixées par le Département fédéral de l'économie
+publique pour la construction de nouveaux logements en fonction d'une qualité
+"suffisant".
 
 Participation
 
@@ -147,9 +149,9 @@ Art. 11 1La part d'intérêts prise en charge par les pouvoirs publics est vers�
 par année au propriétaire de l'immeuble.
 2
 
-Elle est calculée au taux de l'intérêt hypothécaire en premier rang de la
-Banque cantonale neuchâteloise sur la base du montant des investissements
-admis, déduction faite de l'amortissement obligatoire.
+Elle est calculée au taux de l'intérêt hypothécaire en premier rang de la Banque
+cantonale neuchâteloise sur la base du montant des investissements admis,
+déduction faite de l'amortissement obligatoire.
 3
 
 L'OCL donne ensuite les instructions au service financier de l'Etat et à la
@@ -163,14 +165,14 @@ département.
 
 Le propriétaire adresse chaque année à l'OCL un relevé des revenus locatifs
 de l'immeuble.
-3
-
-Toute augmentation ultérieure des loyers doit faire l'objet d'une autorisation du
-département.
 
 2
 
 843.121
+3
+
+Toute augmentation ultérieure des loyers doit faire l'objet d'une autorisation du
+département.
 Abaissements de
 loyers
 
@@ -195,9 +197,9 @@ canton au détriment de projets d'égale qualité situés en d'autres points du
 canton.
 Entrée en vigueur
 
-Art. 15 Le présent règlement, qui sera publié dans la Feuille officielle et
-inséré au Recueil de la législation neuchâteloise, entre en vigueur le 1er
-septembre 1994.
+Art. 15 Le présent règlement, qui sera publié dans la Feuille officielle et inséré
+au Recueil de la législation neuchâteloise, entre en vigueur le 1er septembre
+1994.
 
 5)
 
