@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Ordonnance du 3 octobre 1994 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité (Ordonnance sur le libre passage, OLP)"
 short: "OLP"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20240101-fr-xml-2.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20240301/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20240301-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le libre passage dans la prévoyance <br>professionnelle vieil
 
 (Ordonnance sur le libre passage, OLP)
 
-du 3 octobre 1994 (État le 1<sup>er</sup> janvier 2024)
+du 3 octobre 1994 (État le 1<sup>er</sup> mars 2024)
 
 Le Conseil fédéral suisse,
 
@@ -192,17 +192,17 @@ Le capital de prévoyance et le droit aux prestations non exigibles ne peuvent �
 
 <sup>3</sup>
 
-Les titres doivent être déposés auprès d’une banque ou d’une maison de titres soumise à la surveillance de la FINMA. Les maisons de titres doivent être autorisées par la FINMA à accepter des dépôts. Sont autorisés les placements suivants:[^48]
+Les titres doivent être déposés auprès d’une banque ou d’une maison de titres soumise à la surveillance de la FINMA. Les maisons de titres doivent être autorisées par la FINMA à accepter des dépôts. Seuls les placements suivants sont autorisés en dérogation à l’art. 53 OPP 2:[^48]
 
 - a. obligations bénéficiant de la garantie directe ou indirecte de la Confédération ou des cantons, lettres de gage suisses, obligations de caisse et dépôts à échéance fixe de banques soumises à la surveillance de la FINMA, ces créances étant libellées en francs suisses; il est possible de renoncer à une limite par débiteur;
-- b. placements collectifs soumis à la surveillance de la FINMA, ou distribués en Suisse avec l’autorisation de celle-ci, ou lancés par une fondation de placement suisse;
-- c.[^49] placements opérés dans le cadre d’un mandat de gestion de fortune conclu par la fondation de libre passage avec une banque, une maison de titres, une direction de fonds ou un gestionnaire de fortune collective au sens de l’art. 24 de la loi fédérale du 15 juin 2018 sur les établissements financiers[^50] soumis à la surveillance de la FINMA; l’évaluation, l’achat et le rachat des parts du portefeuille, l’intérêt des assurés impliqués et la couverture des droits de participation doivent être clairement garantis en tout temps; le mandat de gestion de fortune doit mentionner explicitement que les art. 49 à 58 OPP 2 s’appliquent par analogie.
+- b.[^49] placements collectifs soumis à la surveillance de la FINMA, proposés en Suisse avec l’approbation de celle‑ci ou lancés par une fondation de placement suisse;
+- c.[^50] placements opérés dans le cadre d’un mandat de gestion de fortune conclu par la fondation de libre passage avec une banque, une maison de titres, une direction de fonds ou un gestionnaire de fortune collective au sens de l’art. 24 de la loi fédérale du 15 juin 2018 sur les établissements financiers[^51] soumis à la surveillance de la FINMA; l’évaluation, l’achat et le rachat des parts du portefeuille, l’intérêt des assurés impliqués et la couverture des droits de participation doivent être clairement garantis en tout temps; le mandat de gestion de fortune doit mentionner explicitement que les art. 49 à 58 OPP 2 s’appliquent par analogie.
 
-# Section 2a[^51] Centrale du 2<sup>e</sup> pilier
+# Section 2a[^52] Centrale du 2<sup>e</sup> pilier
 
-###### Art. 19a<sup>bis</sup>[^52] Registre des personnes annoncées[^53]
+###### Art. 19a<sup>bis</sup>[^53] Registre des personnes annoncées[^54]
 
-<sup>1</sup> La Centrale du 2<sup>e</sup> pilier tient un registre central (registre) dans lequel figure les personnes annoncées conformément à l’art. 24*a* LFLP.[^54]
+<sup>1</sup> La Centrale du 2<sup>e</sup> pilier tient un registre central (registre) dans lequel figure les personnes annoncées conformément à l’art. 24*a* LFLP.[^55]
 
 <sup>2</sup> Le fonds de garantie est responsable de la tenue et de la gestion du registre. Il veille en particulier à l’observation des dispositions sur la protection des données et à la sécurité des données.
 
@@ -213,7 +213,7 @@ Le registre doit contenir:
 - a. les nom, prénoms, date de naissance et numéro AVS des personnes assurées;
 - b. les noms des institutions de prévoyance ou des institutions qui gèrent des comptes ou des polices de libre passage pour les assurés en question.
 
-<sup>4</sup> Le registre mentionne si l’institution de prévoyance ou de libre passage est en mesure de contacter la personne annoncée.[^55]
+<sup>4</sup> Le registre mentionne si l’institution de prévoyance ou de libre passage est en mesure de contacter la personne annoncée.[^56]
 
 ###### Art. 19b Consultation du registre
 
@@ -221,17 +221,17 @@ Le registre peut être consulté par:
 
 - a. l’Office fédéral des assurances sociales (OFAS);
 - b. les autorités cantonales de surveillance;
-- c.[^56] la Commission de haute surveillance.
+- c.[^57] la Commission de haute surveillance.
 
-###### Art. 19c[^57] Avoirs de prévoyance oubliés et avoirs de prévoyance pour lesquels le contact a été rompu
+###### Art. 19c[^58] Avoirs de prévoyance oubliés et avoirs de prévoyance pour lesquels le contact a été rompu
 
-<sup>1</sup> Les avoirs de prévoyance oubliés au sens de l’art. 24*d*, al. 2, LFLP sont les avoirs des personnes qui ont atteint l’âge de référence et n’ont pas encore fait valoir leur droit aux prestations de vieillesse ni apporté la preuve qu’elles continuent à exercer une activité lucrative.[^58]
+<sup>1</sup> Les avoirs de prévoyance oubliés au sens de l’art. 24*d*, al. 2, LFLP sont les avoirs des personnes qui ont atteint l’âge de référence et n’ont pas encore fait valoir leur droit aux prestations de vieillesse ni apporté la preuve qu’elles continuent à exercer une activité lucrative.[^59]
 
 <sup>2</sup> Les avoirs de prévoyance pour lesquels le contact a été rompu sont les avoirs des personnes que l’institution de prévoyance ou de libre passage n’est plus en mesure de contacter.
 
 <sup>3</sup> Lors de l’annonce visée à l’art. 24*a* LFLP, l’institution de prévoyance ou de libre passage indique à la Centrale du 2<sup>e</sup> pilier les personnes dont elle gère un avoir de prévoyance pour lequel le contact a été rompu.
 
-###### Art. 19d[^59] Information des assurés et des bénéficiaires
+###### Art. 19d[^60] Information des assurés et des bénéficiaires
 
 <sup>1</sup> La Centrale du 2<sup>e</sup> pilier indique aux assurés qui le demandent quelles sont les institutions qui ont communiqué la gestion d’un avoir de prévoyance à leur nom au cours du mois de décembre de l’année précédente.
 
@@ -243,25 +243,25 @@ Le fonds de garantie fait état, dans son rapport annuel, des activités de la C
 
 ###### Art. 19f Financement
 
-<sup>1</sup> Le fonds de garantie couvre les coûts engendrés par la Centrale du 2<sup>e</sup> pilier au moyen des avoirs visés à l’art. 12*a* de l’ordonnance du 22 juin 1998 sur le «fonds de garantie LPP»[^60]; ces coûts sont comptabilisés séparément.[^61]
+<sup>1</sup> Le fonds de garantie couvre les coûts engendrés par la Centrale du 2<sup>e</sup> pilier au moyen des avoirs visés à l’art. 12*a* de l’ordonnance du 22 juin 1998 sur le «fonds de garantie LPP»[^61]; ces coûts sont comptabilisés séparément.[^62]
 
 <sup>2</sup> Le fonds de garantie peut, à la fin de l’année civile, prélever auprès des institutions qui gèrent des comptes ou des polices de libre passage une cotisation couvrant les coûts qui résultent pour lui de la transmission de cas.
 
-# Section 2b[^62] Divorce et dissolution judiciaire du partenariat enregistré
+# Section 2b[^63] Divorce et dissolution judiciaire du partenariat enregistré
 
 ###### Art. 19g Calcul de la prestation de sortie lorsque le cas de prévoyance vieillesse survient pendant la procédure de divorce (art. 22a, al. 4, LFLP)
 
 <sup>1</sup> Si le conjoint débiteur atteint l’âge de la retraite pendant la procédure de divorce, l’institution de prévoyance peut réduire la prestation de sortie à partager au sens de l’art. 123 CC ainsi que la rente de vieillesse. La réduction correspond au maximum au montant dont auraient été amputées les prestations jusqu’à l’entrée en force du jugement de divorce si leur calcul s’était basé sur l’avoir diminué de la part transférée de la prestation de sortie. Le montant équivalent à la réduction est partagé par moitié entre les deux conjoints.
 
-<sup>2</sup> Si le conjoint débiteur perçoit une rente d’invalidité et qu’il atteint l’âge de référence réglementaire pendant la procédure de divorce, l’institution de prévoyance peut réduire la prestation de sortie au sens de l’art. 124, al. 1, CC ainsi que la rente de vieillesse. La réduction correspond au maximum au montant dont auraient été amputées les prestations entre le moment où l’âge de référence réglementaire a été atteint et l’entrée en force du jugement de divorce si leur calcul s’était basé sur l’avoir diminué de la part transférée de la prestation de sortie. Le montant équivalent à la réduction est partagé par moitié entre les deux conjoints.[^63]
+<sup>2</sup> Si le conjoint débiteur perçoit une rente d’invalidité et qu’il atteint l’âge de référence réglementaire pendant la procédure de divorce, l’institution de prévoyance peut réduire la prestation de sortie au sens de l’art. 124, al. 1, CC ainsi que la rente de vieillesse. La réduction correspond au maximum au montant dont auraient été amputées les prestations entre le moment où l’âge de référence réglementaire a été atteint et l’entrée en force du jugement de divorce si leur calcul s’était basé sur l’avoir diminué de la part transférée de la prestation de sortie. Le montant équivalent à la réduction est partagé par moitié entre les deux conjoints.[^64]
 
 ###### Art. 19h Conversion de la part de rente attribuée au conjoint créancier en rente viagère (art. 124a, al. 3, ch. 1, CC)
 
-<sup>1</sup> L’institution de prévoyance du conjoint débiteur convertit la part de rente attribuée au conjoint créancier en rente viagère selon la formule indiquée dans l’annexe. L’Office fédéral des assurances sociales met gratuitement à disposition un outil électronique de conversion[^64].
+<sup>1</sup> L’institution de prévoyance du conjoint débiteur convertit la part de rente attribuée au conjoint créancier en rente viagère selon la formule indiquée dans l’annexe. L’Office fédéral des assurances sociales met gratuitement à disposition un outil électronique de conversion[^65].
 
 <sup>2</sup> La date déterminante pour la conversion est celle de l’entrée en force du jugement de divorce.
 
-###### Art. 19i[^65] Partage de la prévoyance en cas d’ajournement de la rente de vieillesse (art. 124a, al. 3, ch. 2, CC)
+###### Art. 19i[^66] Partage de la prévoyance en cas d’ajournement de la rente de vieillesse (art. 124a, al. 3, ch. 2, CC)
 
 Lorsqu’un conjoint a atteint l’âge de référence réglementaire au moment de l’introduction de la procédure de divorce et qu’il a ajourné la perception de sa prestation de vieillesse, la prestation de sortie à partager correspond à son avoir de prévoyance à ce moment-là.
 
@@ -289,44 +289,44 @@ En cas de divorce, l’institution de prévoyance ou de libre passage doit, sur 
 - f. le montant de la rente d’invalidité ou de vieillesse;
 - g. si une rente d’invalidité est réduite et, le cas échéant, l’ampleur de la réduction; si la réduction est due à un concours de prestations de l’assurance-accidents ou de l’assurance militaire et, le cas échéant, si la rente d’invalidité n’était pas réduite en l’absence de rentes pour enfant;
 - h. le montant de la prestation de sortie auquel le bénéficiaire d’une rente d’invalidité aurait droit en cas de suppression de cette rente;
-- i. le montant de l’adaptation de la rente d’invalidité visée à l’art. 24, al. 5, LPP[^66];
+- i. le montant de l’adaptation de la rente d’invalidité visée à l’art. 24, al. 5, LPP[^67];
 - j. les autres informations nécessaires à l’exécution du partage de la prévoyance.
 
 # Section 3 Dispositions finales
 
-###### Art. 20[^67]
+###### Art. 20[^68]
 
 ###### Art. 21 Abrogation du droit en vigueur
 
-L’ordonnance du 12 novembre 1986[^68] sur le maintien de la prévoyance et le libre passage est abrogée.
+L’ordonnance du 12 novembre 1986[^69] sur le maintien de la prévoyance et le libre passage est abrogée.
 
 ###### Art. 22 Modification du droit en vigueur
 
-…[^69]
+…[^70]
 
-###### Art. 23[^70]
+###### Art. 23[^71]
 
-###### Art. 23a[^71]
+###### Art. 23a[^72]
 
 ###### Art. 24 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1995.
 
-# Dispositions transitoires de la modification du 19 septembre 2008[^72]
+# Dispositions transitoires de la modification du 19 septembre 2008[^73]
 
-# Dispositions transitoires de la modification du 17 septembre 2010[^73]
+# Dispositions transitoires de la modification du 17 septembre 2010[^74]
 
-Le placement des fonds appartenant aux fondations de libre passage doit être adapté aux dispositions des modifications du 19 septembre 2008[^74] et du 17 septembre 2010 d’ici au 1<sup>er</sup> janvier 2012.
+Le placement des fonds appartenant aux fondations de libre passage doit être adapté aux dispositions des modifications du 19 septembre 2008[^75] et du 17 septembre 2010 d’ici au 1<sup>er</sup> janvier 2012.
 
-# Disposition transitoire de la modification du 10 juin 2016[^75]
+# Disposition transitoire de la modification du 10 juin 2016[^76]
 
 En 2017, les institutions de prévoyance et les institutions qui gèrent des comptes ou des polices de libre passage doivent remplir leur obligation d’annoncer visée à l’art. 24*a* LFLP pour le 31 mars.
 
-# Disposition transitoire de la modification du 26 août 2020[^76]
+# Disposition transitoire de la modification du 26 août 2020[^77]
 
 Pour la conversion de la part de rente en une rente viagère selon l’art. 19*h*, le taux d’intérêt technique est de 2 % jusqu’au 31 décembre 2020.
 
-# Disposition transitoire de la modification du 30 août 2023[^77]
+# Disposition transitoire de la modification du 30 août 2023[^78]
 
 Les personnes qui devraient percevoir leurs prestations de vieillesse au sens de l’art. 16, al. 1, pendant les années 2024 à 2029 parce qu’elles ont atteint ou dépassé l’âge de référence et qui n’exercent plus d’activité lucrative peuvent ajourner le versement de ces prestations jusqu’au 31 décembre 2029, mais au plus tard cinq ans après avoir atteint l’âge de référence.
 
@@ -347,7 +347,7 @@ Annexe
 - [Bild] correspond aux expectatives de rente du conjoint débiteur (en fonction de son sexe et de son âge) calculées selon la méthode collective sur la base de la rente viagère de conjoint due mensuellement;
 - [Bild] correspond au rapport entre le montant de la rente de conjoint réglementaire et celui de la rente de vieillesse en cours du conjoint débiteur.
 
-3. Les valeurs actuelles et expectatives de rentes sont calculées d’après les bases techniques LPP pertinentes au moment déterminant pour le calcul. Les tables de génération sans renforcement pour l’année civile considérée et la moyenne pondérée des taux d’intérêt techniques moyens indiquées dans le dernier rapport sur la situation financière des institutions de prévoyance publié par la Commission de haute surveillance de la prévoyance professionnelle[^78] sont appliquées.
+3. Les valeurs actuelles et expectatives de rentes sont calculées d’après les bases techniques LPP pertinentes au moment déterminant pour le calcul. Les tables de génération sans renforcement pour l’année civile considérée et la moyenne pondérée des taux d’intérêt techniques moyens indiquées dans le dernier rapport sur la situation financière des institutions de prévoyance publié par la Commission de haute surveillance de la prévoyance professionnelle[^79] sont appliquées.
 
 [^1]: RS 831.42
 [^2]: RS 210
@@ -396,34 +396,35 @@ Annexe
 [^45]: RS 831.441.1
 [^46]: Introduit par le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4431).
 [^47]: RS 831.441.1
-[^48]: Nouvelle teneur selon l’annexe 1 ch. II 6 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^49]: Nouvelle teneur selon l’annexe 1 ch. II 6 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^50]: RS 954.1
-[^51]: Introduite par le ch. I de l’O du 19 avril 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1773).
-[^52]: Anciennement art. 19a.
-[^53]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
+[^48]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^49]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^50]: Nouvelle teneur selon l’annexe 1 ch. II 6 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^51]: RS 954.1
+[^52]: Introduite par le ch. I de l’O du 19 avril 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1773).
+[^53]: Anciennement art. 19a.
 [^54]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
-[^55]: Introduit par l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
-[^56]: Introduite par l’annexe ch. 2 de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
-[^57]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
-[^58]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
-[^59]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
-[^60]: RS 831.432.1
-[^61]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
-[^62]: Introduite par l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
-[^63]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
-[^64]: L’outil électronique de conversion sera disponible à partir du 1er janvier 2017 sur le site www.bsv.admin.ch/olp19h-conversion.
-[^65]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
-[^66]: RS 831.40
-[^67]: Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^68]: [RO 1986 2008]
-[^69]: Les mod. peuvent être consultées au RO 1994 2399.
-[^70]: Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^71]: Introduit par le ch. I de l’O du 19 avril 1999 (RO 1999 1773). Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^72]: RO 2008 4651. Abrogées par le ch. I de l’O du 17 sept. 2010, avec effet au 1er janv. 2011 (RO 2010 4431).
-[^73]: RO 2010 4431
-[^74]: RO 2008 4651
-[^75]: RO 2016 2347
-[^76]: RO 2020 3755
-[^77]: RO 2023 506
-[^78]: Consultable sous: www.oak-bv.admin.ch > Thèmes > Recensement situation financière
+[^55]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
+[^56]: Introduit par l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
+[^57]: Introduite par l’annexe ch. 2 de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^58]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
+[^59]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^60]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
+[^61]: RS 831.432.1
+[^62]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
+[^63]: Introduite par l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
+[^64]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^65]: L’outil électronique de conversion sera disponible à partir du 1er janvier 2017 sur le site www.bsv.admin.ch/olp19h-conversion.
+[^66]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^67]: RS 831.40
+[^68]: Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^69]: [RO 1986 2008]
+[^70]: Les mod. peuvent être consultées au RO 1994 2399.
+[^71]: Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^72]: Introduit par le ch. I de l’O du 19 avril 1999 (RO 1999 1773). Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^73]: RO 2008 4651. Abrogées par le ch. I de l’O du 17 sept. 2010, avec effet au 1er janv. 2011 (RO 2010 4431).
+[^74]: RO 2010 4431
+[^75]: RO 2008 4651
+[^76]: RO 2016 2347
+[^77]: RO 2020 3755
+[^78]: RO 2023 506
+[^79]: Consultable sous: www.oak-bv.admin.ch > Thèmes > Recensement situation financière
