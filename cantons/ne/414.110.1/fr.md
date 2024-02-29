@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.1"
 title: "Règlement général des filières de maturité professionnelle"
 lang: "fr"
-version: "2023-08-14"
-source: "https://www.lexfind.ch/tolv/232272/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238558/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10888"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ juillet
 Règlement
 général des filières de maturité professionnelle
 
-Etat en
-août 2023
+Etat au
+1er mars 2024
 
 La conseillère d’État, cheffe du Département de la formation, de la digitalisation
 et des sports,
@@ -77,9 +77,9 @@ Autorité de
 surveillance
 
 Art. 47) 1Sous réserve des compétences du Conseil d'État, le Département de
-la formation, de la digitalisation et des sports (ci-après : le département) exerce
-les attributions concernant la maturité professionnelle par l'intermédiaire du
-service des formations postobligatoires et de l'orientation (ci-après : le service).
+la formation, des finances et de la digitalisation (DFFD) (ci-après : le
+département) exerce les attributions concernant la maturité professionnelle par
+l'intermédiaire du service des formations postobligatoires et de l'orientation (ciaprès : le service).
 2
 
 Demeurent également réservées les compétences du conseil cantonal de la
@@ -120,18 +120,17 @@ a) avoir suivi l’anglais;
 b) avoir suivi au moins 3 disciplines en niveau 2 parmi les 5 disciplines à niveaux
 du cycle 3;
 c) comptabiliser 29 points dans les 5 disciplines à niveaux du cycle 3.
-2
 
-Sont admis-es comme élèves régulier-ère-s, les élèves promu-e-s en fin de
-11e, pendant l’année civile en cours ou précédente, et qui remplissent les
-exigences suivantes:
-a) avoir suivi l'anglais pendant toute la 11e;
 7)
 
 Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016, A du 8 juillet
 2022 (FO 2022 N° 30) avec effet au 1er août 2022 et A du 6 juillet 2023 (FO 2023 N° 29) avec
-effet à la rentrée scolaire 2023-2024
-8) Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016, A du 8 juillet
+effet à la rentrée scolaire 2023-2024. La désignation du département a été adaptée en
+application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de
+la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A
+fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 6 mars
+2024 (FO 2024 N° 10), avec effet au 1er mars 2024
+8) Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1er août 2016, A du 8 juillet
 2022 (FO 2022 N° 30) avec effet au 1er août 2022 et A du 6 juillet 2023 (FO 2023 N° 29) avec
 effet à la rentrée scolaire 2023-2024
 9) Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1 er janvier 2021
@@ -142,6 +141,12 @@ effet à la rentrée scolaire 2023-2024
 2
 
 414.110.1
+2
+
+Sont admis-es comme élèves régulier-ère-s, les élèves promu-e-s en fin de
+11e, pendant l’année civile en cours ou précédente, et qui remplissent les
+exigences suivantes:
+a) avoir suivi l'anglais pendant toute la 11e;
 b) avoir suivi au moins 3 disciplines en niveau 2 pendant toute la 11e parmi les
 5 disciplines à niveaux du cycle 3;
 c) comptabiliser 29 points sur les 5 disciplines à niveaux en fin de 11e.
@@ -203,12 +208,6 @@ mode dual
 Art. 7a12) 1Peuvent s’inscrire les élèves qui remplissent, pendant l’année civile
 en cours ou précédente, les exigences suivantes à la fin du 1er semestre de 11e:
 a) avoir suivi l’anglais;
-b) comptabiliser 26 points dans les 5 disciplines à niveaux du cycle 3.
-2
-
-Sont admis-es comme élèves réguliers-ères les élèves promu-e-s en fin de 11e
-et au bénéfice d’un contrat d’apprentissage qui, pendant l’année civile en cours
-ou précédente, remplissent les exigences suivantes:
 
 11)
 
@@ -222,6 +221,12 @@ avec effet au 1er mars 2021
 3
 
 414.110.1
+b) comptabiliser 26 points dans les 5 disciplines à niveaux du cycle 3.
+2
+
+Sont admis-es comme élèves réguliers-ères les élèves promu-e-s en fin de 11e
+et au bénéfice d’un contrat d’apprentissage qui, pendant l’année civile en cours
+ou précédente, remplissent les exigences suivantes:
 a) avoir suivi l’anglais pendant toute la 11e;
 b) comptabiliser 26 points sur les 5 disciplines à niveaux du cycle 3 en fin de
 11e.
@@ -286,23 +291,19 @@ peuvent se voir admis dans l’autre orientation en fonction des effectifs.
 
 Cas particuliers
 
-Art. 1015) 1Les élèves d’autres cantons issu-e-s de l’école publique sont admises comme élèves réguliers-ères s’ils-elles remplissent les conditions
-d’admission de leur canton pour la filière visée. Les conditions particulières
-fixées dans les accords intercantonaux restent réservées.
-
 13)
 
 Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat, A du 24 juin 2019 (FO
 2020 N° 33) avec effet au 1er janvier 2021 et A du 6 juillet 2023 (FO 2023 N° 29) avec effet à
 la rentrée scolaire 2023-2024
 14) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-15) Teneur selon A du 21 mai 2021 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1 er mai 2021,
-A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1er août 2022 et A du 6 juillet 2023 (FO 2023
-N° 29) avec effet à la rentrée scolaire 2023-2024
 
 4
 
 414.110.1
+Art. 1015) 1Les élèves d’autres cantons issu-e-s de l’école publique sont admises comme élèves réguliers-ères s’ils-elles remplissent les conditions
+d’admission de leur canton pour la filière visée. Les conditions particulières
+fixées dans les accords intercantonaux restent réservées.
 Les élèves issu-e-s d’une école publique ou privée de l’étranger sont admis sur
 dossier par la direction du pôle sous un statut provisoire. La direction peut
 décider de prolonger le statut provisoire de 6 mois si les conditions ne sont pas
@@ -357,6 +358,23 @@ La direction du pôle peut appliquer des critères de sélection ou organiser un
 
 concours d'entrée si le nombre de candidat-e-s est supérieur à la capacité
 d’accueil.
+
+15)
+
+Teneur selon A du 21 mai 2021 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1er mai 2021,
+A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1er août 2022 et A du 6 juillet 2023 (FO 2023
+N° 29) avec effet à la rentrée scolaire 2023-2024
+16) Introduit par A du 4 mars 2021 (FO 2021 N° 10) avec effet au 1er mars 2021, modifié par A du
+21 mai 2021 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1 er mai 2021 et A du 6 juillet
+2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+17) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1er août 2022 et A du 6 juillet
+2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+18) Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 6 juillet 2023
+(FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+
+5
+
+414.110.1
 Auditrices,
 auditeurs
 
@@ -364,22 +382,6 @@ Art. 1319) 1Dans la mesure des places disponibles, la direction d’un pôle peu
 admettre des auditrices ou auditeurs domicilié-e-s dans le canton de Neuchâtel;
 elles ou ils doivent, en principe, s’acquitter d’une taxe définie conformément au
 droit en vigueur.
-
-16)
-
-Introduit par A du 4 mars 2021 (FO 2021 N° 10) avec effet au 1 er mars 2021, modifié par A du
-21 mai 2021 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1 er mai 2021 et A du 6 juillet
-2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-17) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022 et A du 6 juillet
-2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-18) Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 6 juillet 2023
-(FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-19) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022 et A du 6 juillet
-2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-
-5
-
-414.110.1
 2
 
 Les élèves d'un autre canton ou d'un autre pays qui participent à un échange
@@ -438,20 +440,11 @@ soumis-es au règlement interne du CPNE.
 
 Elles ou ils ont l'obligation de suivre tous les cours prévus à l'horaire.
 
-3
-
-En cas d'absences trop fréquentes ou de manque d'assiduité manifeste, des
-mesures disciplinaires peuvent être prises.
-4
-
-Pour les MP2, le semestre ne peut en principe être validé que si un pourcentage
-de cours minimal de 80% est suivi par l’élève.
-Stages en filière à
-plein temps
-
-20)
+19)
 
 Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022 et A du 6 juillet
+2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+20) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022 et A du 6 juillet
 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
 21) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022 et A du 6 juillet
 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
@@ -463,6 +456,17 @@ Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022 
 6
 
 414.110.1
+3
+
+En cas d'absences trop fréquentes ou de manque d'assiduité manifeste, des
+mesures disciplinaires peuvent être prises.
+4
+
+Pour les MP2, le semestre ne peut en principe être validé que si un pourcentage
+de cours minimal de 80% est suivi par l’élève.
+Stages en filière à
+plein temps
+
 Art. 18a25)
 
 1
@@ -535,16 +539,7 @@ Certaines branches peuvent être l’objet d’un regroupement de sous-branches
 pour le calcul de la moyenne.
 1bis
 
-1ter
-
-Les sous-branches qui composent ces regroupements sont évaluées
-individuellement et la moyenne de ces sous-branches correspond à la moyenne
-des notes arrondie au demi-point supérieur à partir de vingt-cinq centièmes ou
-à l'entier supérieur à partir de septante-cinq centièmes.
-1quater
-
-Dans ce cas, le calcul de la moyenne de la branche correspond à la
-moyenne des sous-branches qui composent ce regroupement arrondi au demi25)
+25)
 
 Introduit par A du 30 août 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018,
 modifié par A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022 et A du 6 juillet
@@ -555,7 +550,16 @@ modifié par A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022 
 7
 
 414.110.1
-point supérieur à partir de vingt-cinq centièmes ou à l'entier supérieur à partir de
+1ter
+
+Les sous-branches qui composent ces regroupements sont évaluées
+individuellement et la moyenne de ces sous-branches correspond à la moyenne
+des notes arrondie au demi-point supérieur à partir de vingt-cinq centièmes ou
+à l'entier supérieur à partir de septante-cinq centièmes.
+1quater
+
+Dans ce cas, le calcul de la moyenne de la branche correspond à la
+moyenne des sous-branches qui composent ce regroupement arrondi au demipoint supérieur à partir de vingt-cinq centièmes ou à l'entier supérieur à partir de
 septante-cinq centièmes.
 2
 
@@ -604,17 +608,11 @@ terme du premier, deuxième et troisième semestre.
 Décision
 
 Art. 24 Sur la base du bulletin semestriel, la direction décide:
-–
-–
-–
-–
-
-de la promotion;
-de la promotion conditionnelle dans le semestre suivant;
-de la non-promotion impliquant une répétition;
-de la non-promotion impliquant une exclusion de la filière.
-
+– de la promotion;
 28)
+29)
+
+8
 
 Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
 Teneur selon A du 30 août 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018,
@@ -622,14 +620,13 @@ A du 26 juin 2018 (FO 2018 N° 28) avec effet au 20 août 2018, A du 21 mai 2021
 N° 21) avec effet au 1er mai 2021 et A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée
 scolaire 2023-2024
 
+414.110.1
+– de la promotion conditionnelle dans le semestre suivant;
+– de la non-promotion impliquant une répétition;
+– de la non-promotion impliquant une exclusion de la filière.
 Promotion
 conditionnelle
 
-29)
-
-8
-
-414.110.1
 Art. 2530) 1La promotion conditionnelle ne peut intervenir qu'une seule fois
 durant le cursus de formation en MP1.
 2
@@ -685,14 +682,6 @@ CHAPITRE 5
 Procédures de qualification
 Organisation
 
-Art. 3134) 1Les dates d'examens et les examens qui ne sont pas imposés au
-niveau régional sont harmonisés et coordonnés par filière dans l'ensemble du
-canton.
-2
-
-Les enseignant-e-s qui dispensent l'enseignement, ou leurs représentant-e-s,
-préparent l'examen de maturité professionnelle, le font passer et l'évaluent. Les
-
 30)
 
 Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
@@ -702,12 +691,18 @@ et A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-
 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
 33) Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016 et A du 6 juillet
 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-34) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
 31)
 
 9
 
 414.110.1
+Art. 3134) 1Les dates d'examens et les examens qui ne sont pas imposés au
+niveau régional sont harmonisés et coordonnés par filière dans l'ensemble du
+canton.
+2
+
+Les enseignant-e-s qui dispensent l'enseignement, ou leurs représentant-e-s,
+préparent l'examen de maturité professionnelle, le font passer et l'évaluent. Les
 examens finaux écrits sont préparés en commun entre les responsables de
 branche.
 3
@@ -770,6 +765,20 @@ un expert ou une experte.
 
 En cas d'empêchement soudain d'un membre du jury, la direction de l'école
 peut temporairement le remplacer.
+
+34)
+
+Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+36) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+37) Teneur selon A du 11 janvier 2021 (FO 2021 N° 2) avec effet au 1 er janvier 2021
+38) Teneur selon A du 21 mai 2021 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1 er mai 2021
+et A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+35)
+
+10
+
+414.110.1
 Branches
 d'examen
 
@@ -779,20 +788,6 @@ de chaque filière.
 
 Restent réservées les conditions particulières relatives aux dispenses
 d'examen selon l'article 17.
-
-35)
-
-Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-37) Teneur selon A du 11 janvier 2021 (FO 2021 N° 2) avec effet au 1 er janvier 2021
-38) Teneur selon A du 21 mai 2021 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1 er mai 2021
-et A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-39) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
-36)
-
-10
-
-414.110.1
 Travail
 interdisciplinaire
 
@@ -850,6 +845,21 @@ a) remplir les conditions d'obtention du CFC;
 b) obtenir dans les branches de maturité professionnelle:
 – une note globale égale ou supérieure à 4.0;
 – pas plus de deux moyennes de branche inférieures à 4.0;
+39)
+
+Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1er août 2022
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016, A du 21 mai 2021
+(FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1 er mai 2021 et A du 6 juillet 2023 (FO 2023
+N° 29) avec effet à la rentrée scolaire 2023-2024
+41) Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016 et A du 6 juillet
+2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+42) Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1er août 2016 et A du 6 juillet
+2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+40)
+
+11
+
+414.110.1
 – une somme des écarts entre les notes insuffisantes et la note 4.0 inférieure
 ou égale à 2.0.
 2
@@ -860,19 +870,6 @@ ont été octroyées.
 
 La mention «acquis» est inscrite en regard de la branche dispensée.
 
-40)
-
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016, A du 21 mai 2021
-(FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1 er mai 2021 et A du 6 juillet 2023 (FO 2023
-N° 29) avec effet à la rentrée scolaire 2023-2024
-41) Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016 et A du 6 juillet
-2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-42) Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016 et A du 6 juillet
-2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-
-11
-
-414.110.1
 4
 
 Une décision d'échec est notifiée si les conditions de la lettre b ne sont pas
@@ -933,6 +930,19 @@ seconde fois à l'examen ne sont pas soumis à un écolage.
 
 Les élèves qui se présentent pour la 3e fois au CFC sont admis-es en tant que
 candidat-e-s libres, sans contrat de formation. Elles ou ils sont soumis-es à des
+
+43)
+
+Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+45) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022 et A du 6 juillet
+2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+46) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+44)
+
+12
+
+414.110.1
 émoluments si elles ou ils souhaitent suivre des cours, au sens du droit en
 vigueur.
 Frais de matériel
@@ -942,19 +952,6 @@ Art. 4647) 1Une taxe forfaitaire est perçue auprès des candidat-e-s domicilié
 
 Abrogé.
 
-43)
-
-Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-45) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022 et A du 6 juillet
-2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-46) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-47) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-44)
-
-12
-
-414.110.1
 TITRE II
 Dispositions particulières
 CHAPITRE PREMIER
@@ -1008,6 +1005,20 @@ anticipé en fin de 2ème année.
 
 Bulletin semestriel
 
+47)
+
+Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+49) Teneur selon A du 1er avril 2020 (FO 2020 N° 14) avec effet à la rentrée scolaire 2020-2021
+50) Abrogé par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+51) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+52) Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+53) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+48)
+
+13
+
+414.110.1
 Art. 51a54) 1Les notes des compétences opérationnelles du domaine de
 qualification «connaissances professionnelles et culture générale» exercées
 durant la formation ne sont pas prises en compte pour le calcul de la note
@@ -1018,20 +1029,7 @@ La note de la compétence opérationnelle «Utilisation des technologies
 numériques du monde du travail» figure dans le bulletin semestriel à titre
 indicatif. En cas d’insuffisance dans ce domaine, les parties contractantes et le
 service décident des mesures à prendre.
-48)
 
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-Teneur selon A du 1er avril 2020 (FO 2020 N° 14) avec effet à la rentrée scolaire 2020-2021
-50) Abrogé par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-51) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-52) Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-53) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-54) Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-49)
-
-13
-
-414.110.1
 Section II : MP 1 avec CFC d’employé-e de commerce modèle 3+1 en
 école à plein temps55)
 Déroulement de la
@@ -1071,13 +1069,8 @@ Cette dernière doit être égale ou supérieure à 4. Elle prend une valeur
 décisionnelle pour les élèves admis-es ou promu-e-s conditionnellement et pour
 celles ou ceux qui répètent l'année scolaire.
 Objectif et
-Art. 52b58
-modalités du stage
-
-1
-
-Une fois la formation scolaire terminée, un stage de longue durée
-en entreprise doit être effectué.
+Art. 52b58 1Une fois la formation scolaire terminée, un stage de longue durée
+modalités du stage en entreprise doit être effectué.
 2
 
 Le stage de longue durée a pour objectif de permettre d'acquérir les
@@ -1091,6 +1084,18 @@ définies par le pôle Commerce et Gestion. Elles peuvent combiner du présentie
 (jusqu’à ½ jour par semaine de cours) et de la préparation à distance.
 4
 
+54)
+
+Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+56) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+57) Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+58) Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+55)
+
+14
+
+414.110.1
 Lieu du stage
 
 Art. 52c59 1Le stage de longue durée se déroule dans une entreprise au
@@ -1104,18 +1109,6 @@ autorisation de former, voire à l'étranger, sous certaines conditions.
 
 Le service se prononce sur les cas particuliers.
 
-55)
-
-Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-57) Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-58) Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-59) Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-56)
-
-14
-
-414.110.1
 Contrat de stage
 
 Art. 52d60 1Le contrat de stage de longue durée est signé entre l'entreprise et
@@ -1182,6 +1175,20 @@ Finance et comptabilité
 
 écrit
 
+59)
+
+Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+61) Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+62) Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+63) Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+64) Abrogé par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+65) Teneur par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+60)
+
+15
+
+414.110.1
 Economie et droit
 
 écrit
@@ -1203,19 +1210,6 @@ Allemand ou Italien
 note d'examen (écrit et oral) et note
 d'école
 
-60)
-
-Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-62) Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-63) Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-64) Abrogé par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-65) Teneur par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-61)
-
-15
-
-414.110.1
 Anglais
 
 note d'examen (écrit et oral) et note
@@ -1274,6 +1268,18 @@ Un stage interrompu, sauf cas exceptionnel, est sanctionné par la note 1.0.
 
 Un stage insuffisant peut être répété une seule fois.
 
+66)
+
+Abrogé par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+Abrogé par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+68) Abrogé par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+69) Abrogé par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+70) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+67)
+
+16
+
+414.110.1
 Promotion pour le Art. 5971 1En complément de l'article 23, les conditions cumulatives de
 CFC d'assistante promotion dans le semestre subséquent de la formation CFC sont:
 socio-éducative et
@@ -1282,8 +1288,8 @@ d'assistant socio- – une moyenne semestrielle des notes de connaissances profe
 supérieure ou égale à 4.0;
 à plein temps avec
 stage)
-
 – une évaluation du stage accompli durant le semestre, s'il a lieu, supérieure
+
 ou égale à 4.0.
 2
 
@@ -1293,19 +1299,6 @@ Un stage interrompu, sauf cas exceptionnel, est sanctionné par la note 1.0.
 
 Un stage insuffisant peut être répété une seule fois.
 
-66)
-
-Abrogé par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-Abrogé par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-68) Abrogé par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-69) Abrogé par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-70) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-71) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-67)
-
-16
-
-414.110.1
 Examen de
 maturité
 professionnelle
@@ -1373,6 +1366,20 @@ maturité
 professionnelle
 
 Art. 6476 L'examen de maturité porte sur les branches suivantes:
+
+71)
+
+Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+73) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+74) Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+75) Abrogé par A du 30 août 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
+76) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+72)
+
+17
+
+414.110.1
 Branches
 
 Formes
@@ -1401,18 +1408,6 @@ Mathématiques (branche spécifique)
 
 écrit
 
-72)
-
-Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-74) Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-75) Abrogé par A du 30 août 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
-76) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-73)
-
-17
-
-414.110.1
 CHAPITRE 677)
 Maturité économie et services, type « services » (nouveau)
 Examen de
@@ -1472,6 +1467,19 @@ Recours
 Art. 6781) 1Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du Département de la formation, de la
 digitalisation et des sports.
+
+77)
+
+Introduit par A du 23 décembre 2020 (FO 2021 N° 2) avec effet au 1 er janvier 2021
+Introduit par A du 23 décembre 2020 (FO 2021 N° 2) avec effet au 1 er janvier 2021
+79) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+80) FO 1999 N° 37
+81) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+78)
+
+18
+
+414.110.1
 2
 
 Le recours doit être adressé par écrit conformément à la loi sur la procédure et
@@ -1487,22 +1495,6 @@ terminent leur formation au sein dudit Lycée.
 
 En cas de redoublement ou de répétition des procédures de qualification, les
 personnes en formation au sein du Lycée Jean-Piaget intègrent le CPNE.
-
-77)
-
-Introduit par A du 23 décembre 2020 (FO 2021 N° 2) avec effet au 1 er janvier 2021
-Introduit par A du 23 décembre 2020 (FO 2021 N° 2) avec effet au 1er janvier 2021
-79) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-80) FO 1999 N° 37
-81) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-82) RSN 152.130
-83) Introduit par A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022 et modifié par A
-du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-78)
-
-18
-
-414.110.1
 Disposition finale à Art. 68a84) Les anciens articles 53, alinéas 1 et 3 ainsi que 54a demeurent
 la modification du applicables pour les personnes qui ont commencé leur formation d’employé-e
 6 juillet 2023 (dès
@@ -1514,8 +1506,12 @@ commerce avec certificat fédéral de capacité (CFC), du 16 août 2021, dans le
 limites fixées par l’article 31, intitulé «dispositions transitoires et première
 application de dispositions particulières» de ladite ordonnance.
 
-84)
+82)
 
-Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+RSN 152.130
+Introduit par A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022 et modifié par A
+du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+84) Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+83)
 
 19
