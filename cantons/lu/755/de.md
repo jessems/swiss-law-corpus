@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "755"
 title: "Strassengesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/755/versions/3502/show_as_json"
+version: "2024-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/755/versions/4181/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11304"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Strassengesetz
 
 (StrG)
 
-vom 21.03.1995 (Stand 01.01.2020)
+vom 21.03.1995 (Stand 01.03.2024)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -642,6 +642,8 @@ Für die Entscheidseröffnung gilt in diesen Fällen sinngemäss § 196 Absatz 3
 
 <sup>1</sup> Das Kantonsstrassenprojekt ist durch die vom Regierungsrat in der Verordnung bezeichnete Instruktionsinstanz öffentlich bekannt zu machen und zusammen mit den Beilagen öffentlich aufzulegen. Ist das Projektbewilligungsverfahren (Leitverfahren gemäss § 192a des Planungs- und Baugesetzes) mit weiteren Verfahren zu koordinieren, sorgt die Instruktionsinstanz für eine gemeinsame öffentliche Auflage aller massgebenden Unterlagen.
 
+<sup>1<sup>bis</sup></sup> Vor der öffentlichen Auflage ist den von einem Landerwerb betroffenen Grundeigentümerschaften frühzeitig ein Entwurf des Landerwerbsvertrags zu unterbreiten. Der Regierungsrat kann in der Verordnung Ausnahmen vorsehen für den Erwerb von geringfügigen Flächen oder wenn die frühzeitige Aushändigung des Entwurfes aufgrund besonderer Umstände zu erheblichen Verzögerungen in der weiteren Projektplanung führen würde. \*
+
 <sup>2</sup> Das Projekt ist während 20 Tagen öffentlich aufzulegen. In der Bekanntmachung ist auf die Einsprachemöglichkeit während der Auflagefrist hinzuweisen.
 
 <sup>3</sup> Den Anstössern ist das Projekt mit eingeschriebenem Brief und dem Hinweis auf die Einsprachemöglichkeit während der Auflagefrist bekannt zu geben. Gleichzeitig ist den interessierten kantonalen Stellen Gelegenheit zu geben, zum Projekt innert der gesetzten Frist Stellung zu nehmen.
@@ -1155,6 +1157,7 @@ K 1995 949 | G 1995 207
 | § 67 Abs. 3 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | Titel 4.2.2 | 19.01.2004 | 01.04.2004 | eingefügt | G 2004 107 |
 | § 69 | 19.01.2004 | 01.04.2004 | geändert | G 2004 107 |
+| § 69 Abs. 1<sup>bis</sup> | 04.12.2023 | 01.03.2024 | eingefügt | G 2024-002 |
 | § 70 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 71 | 19.01.2004 | 01.04.2004 | geändert | G 2004 107 |
 | Titel 4.2.3 | 19.01.2004 | 01.04.2004 | eingefügt | G 2004 107 |
@@ -1336,6 +1339,7 @@ K 1995 949 | G 1995 207
 | 18.02.2019 | 01.01.2020 | § 83a Abs. 1, d. | aufgehoben | G 2019-017 |
 | 18.02.2019 | 01.01.2020 | § 83a Abs. 2 | aufgehoben | G 2019-017 |
 | 18.02.2019 | 01.01.2020 | § 83a Abs. 3 | geändert | G 2019-017 |
+| 04.12.2023 | 01.03.2024 | § 69 Abs. 1<sup>bis</sup> | eingefügt | G 2024-002 |
 
 [^1]: GR 1994 561
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 10, 45, 46, 83a und 105 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
