@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.111"
 title: "Loi sur le fonds pour la formation et le perfectionnement professionnels"
 lang: "fr"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/226071/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238570/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10964"
 format: "pdf"
 ---
@@ -19,11 +19,10 @@ sur le fonds pour la formation et le perfectionnement
 professionnels (LFFPP)1)
 
 Etat au
-1er septembre 2021
+1er mars 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
-20022);
+vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 20022);
 vu la loi sur la formation professionnelle (LFP), du 22 février 20053);
 sur la proposition du Conseil d'Etat, du 12 mai 1999,
 décrète:
@@ -32,8 +31,8 @@ I. BUT ET PRESTATIONS
 Constitution
 
 Article premier4) Il est constitué un fonds pour l'encouragement de la
-formation et du perfectionnement professionnels en entreprise ou en
-institution, doté de la personnalité juridique.
+formation et du perfectionnement professionnels en entreprise ou en institution,
+doté de la personnalité juridique.
 
 Objectifs du fonds
 
@@ -43,22 +42,10 @@ Art. 25)
 
 Le fonds vise à:
 
-a) revaloriser la
-professionnel;
-
-formation
-
-professionnelle
-
-et
-
-le
-
-perfectionnement
-
+a) revaloriser la formation professionnelle et le perfectionnement professionnel;
 b) promouvoir la formation continue;
-c) répartir la charge liée à la formation entre toutes les entreprises et
-institutions du canton;
+c) répartir la charge liée à la formation entre toutes les entreprises et institutions
+du canton;
 d) soutenir les formations pratiques;
 e) promouvoir et soutenir la formation en entreprise ou en institution;
 f) encourager les entreprises ou institutions qui forment des personnes en
@@ -74,6 +61,10 @@ dépasser celui de la formation professionnelle et des formations pratiques.
 
 Le fonds ne se substitue pas au régime ordinaire de la participation financière
 fédérale ou cantonale.
+4
+
+Le fonds ne se substitue pas aux actions financées par les fonds d'associations
+professionnelles et de travailleurs.
 
 1)
 
@@ -88,10 +79,6 @@ février 2013 (RSN 418.10; FO 2013 N° 10) avec effet au 15 avril 2013
 1
 
 414.111
-4
-
-Le fonds ne se substitue pas aux actions financées par les fonds
-d'associations professionnelles et de travailleurs.
 5
 
 Le fonds ne se substitue pas aux prestations de la loi sur les aides à la
@@ -103,16 +90,16 @@ Art. 36) Le fonds contribue notamment à financer les actions suivantes:
 a) abrogée;
 b) cours interentreprises et autres lieux de formation comparables donnés aux
 personnes neuchâteloises en formation professionnelle initiale;
-c) part de la durée supplémentaire des cours interentreprises et autres lieux
-de formation comparables;
+c) part de la durée supplémentaire des cours interentreprises et autres lieux de
+formation comparables;
 d) frais liés aux coordinateurs de formation ou à un réseau d'entreprises
 formatrices;
 e) frais de matériel pour les procédures de qualifications;
 f) abrogée;
-g) participation aux frais d'organisation des cours de préparation à la
-procédure de qualifications des personnes sans formation professionnelle
-(notamment article 32 de l'ordonnance fédérale sur la formation
-professionnelle, du 19 novembre 2003);
+g) participation aux frais d'organisation des cours de préparation à la procédure
+de qualifications des personnes sans formation professionnelle (notamment
+article 32 de l'ordonnance fédérale sur la formation professionnelle, du 19
+novembre 2003);
 h) participation aux cours pour formateur-trice-s;
 i) participation à la promotion de la formation professionnelle;
 j) abrogée;
@@ -126,8 +113,8 @@ II. RESSOURCES
 Ressources
 
 Art. 47) 1Les ressources du fonds sont constituées par une contribution
-annuelle à la charge des employeurs assujettis et un transfert de 800.000
-francs émanant du fonds pour l'encouragement des études et de la formation
+annuelle à la charge des employeurs assujettis et un transfert de 800.000 francs
+émanant du fonds pour l'encouragement des études et de la formation
 professionnelle.
 2
 
@@ -138,6 +125,13 @@ d'exécution sont applicables.
 
 Les collectivités publiques contribuent à titre d'employeurs assujettis.
 
+Obligation de
+renseigner de
+l'employeur
+
+Art. 5 L'employeur doit fournir tous les renseignements nécessaires
+notamment à l'assujettissement, à la fixation et à la perception de la contribution.
+
 6)
 
 7)
@@ -146,22 +140,14 @@ Les collectivités publiques contribuent à titre d'employeurs assujettis.
 
 2
 
-Teneur selon L du 22 février 2005 (FO 2005 N° 19) avec effet au 15 août 2005, L du 24
-février 2010 (FO 2010 N° 10) avec effet au 1er août 2010 et L du 4 novembre 2015 (FO 2015
-N° 46) avec effet au 1er janvier 2016
+Teneur selon L du 22 février 2005 (FO 2005 N° 19) avec effet au 15 août 2005, L du 24 février
+2010 (FO 2010 N° 10) avec effet au 1 er août 2010 et L du 4 novembre 2015 (FO 2015 N° 46)
+avec effet au 1er janvier 2016
 Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 er janvier
 2009
 RS 836.2
 
 414.111
-Obligation de
-renseigner de
-l'employeur
-
-Art. 5 L'employeur doit fournir tous les renseignements nécessaires
-notamment à l'assujettissement, à la fixation et à la perception de la
-contribution.
-
 Contributions des
 employeurs
 
@@ -192,8 +178,7 @@ Compétences
 
 Art. 8 Les caisses de compensation mentionnées à l'article précédent sont
 compétentes pour:
-a) constater et décider de l'assujettissement ou de l'exemption des
-employeurs;
+a) constater et décider de l'assujettissement ou de l'exemption des employeurs;
 b) prendre les décisions relatives à la contribution;
 c) adresser les sommations aux employeurs qui ne remplissent pas les
 obligations prescrites;
@@ -209,51 +194,40 @@ Art. 911) 1Les décisions des caisses peuvent faire l'objet d'un recours auprès
 du département désigné par le Conseil d'Etat, puis du Tribunal cantonal.
 2
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-197912), est applicable.
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 197912),
+est applicable.
 3
 
 Les décisions des caisses passées en force sont assimilées à un jugement
-exécutoire au sens de l'article 80, alinéa 2 de la loi fédérale sur la poursuite
-pour dettes et faillite, du 11 avril 188913).
+exécutoire au sens de l'article 80, alinéa 2 de la loi fédérale sur la poursuite pour
+dettes et faillite, du 11 avril 188913).
 
+III. SUBVENTIONNEMENT
+Bénéficiaires
+potentiels
+
+Art. 10 1Les associations, groupements d'entreprises, commissions paritaires,
+groupes d'intérêt constitués en vue d'actions spécifiques, ainsi que les
+collectivités publiques peuvent prioritairement demander l'intervention du fonds.
+2
+
+Le subventionnement direct d'actions individuelles d'entreprises est également
+possible.
 9)
 
 Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 er janvier
 2009 et L du 24 février 2010 (FO 2010 N° 10) avec effet au 1 er août 2010
 10) Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 er janvier
 2009
-11) Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 27 janvier 2010 (FO 2010 N°
-5) avec effet au 1er janvier 2011
+11) Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 27 janvier 2010 (FO 2010 N° 5)
+avec effet au 1er janvier 2011
 12) RSN 152.130
 13) RS 281.1
 
 3
 
 414.111
-III. SUBVENTIONNEMENT
-Bénéficiaires
-potentiels
-
-Art. 10 1Les associations, groupements d'entreprises, commissions
-paritaires, groupes d'intérêt constitués en vue d'actions spécifiques, ainsi que
-les collectivités publiques peuvent prioritairement demander l'intervention du
-fonds.
-2
-
-Le subventionnement
-également possible.
 Conditions d'octroi
-
-direct
-
-d'actions
-
-individuelles
-
-d'entreprises
-
-est
 
 Art. 11 14)1Les conditions-cadre de subventionnement sont fixées par le
 règlement du Conseil d'Etat.
@@ -263,8 +237,8 @@ Le Conseil de direction édicte sur cette base des directives détaillées de
 subventionnement. Il tient compte des disponibilités du fonds.
 3
 
-La loi sur les subventions est applicable à l'octroi du subventionnement et à
-sa surveillance.
+La loi sur les subventions est applicable à l'octroi du subventionnement et à sa
+surveillance.
 
 IV. ORGANISATION
 Organes
@@ -277,11 +251,10 @@ Conseil de
 direction
 
 Art. 13
-fonds.
 
 1
 
-Le Conseil de direction est l'organe de décision et de gestion du
+Le Conseil de direction est l'organe de décision et de gestion du fonds.
 
 2
 
@@ -295,36 +268,23 @@ Le règlement du Conseil d'Etat fixe la composition, les compétences et le
 fonctionnement de cet organe.
 Recours
 
-Art. 1415) Les décisions du Conseil de direction peuvent faire l'objet de
-recours au Département de la formation, de la digitalisation et des sports. La
+Art. 1415) Les décisions du Conseil de direction peuvent faire l'objet de recours
+au Département de la formation, des finances et de la digitalisation (DFFD). La
 loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979, est
 applicable.
 
 Administration
 
-Art. 15 1L'administration du fonds est assurée par un administrateur
-animateur, rémunéré par les ressources du fonds.
+Art. 15 1L'administration du fonds est assurée par un administrateur animateur,
+rémunéré par les ressources du fonds.
 2
 
-Il est engagé par le Conseil de direction et lui est subordonné
-fonctionnellement.
+Il est engagé par le Conseil de direction et lui est subordonné fonctionnellement.
+
 3
 
 Il est chargé de l'administration et de la promotion du fonds auprès des
 bénéficiaires potentiels.
-
-14)
-15)
-
-4
-
-Teneur selon L du 4 novembre 2015 (FO 2015 N° 46) avec effet au 1 er janvier 2016
-Teneur selon L du 4 novembre 2015 (FO 2015 N° 46) avec effet au 1er janvier 2016. La
-désignation du département a été adaptée en application de l'article 40a de la L portant
-modification de la L sur l'organisation du Conseil d'État et de l'administration cantonale, du
-29 juin 2021 (FO 2021 N° 27), avec effet au 1er septembre 2021.
-
-414.111
 Collaboration et
 accès aux
 données
@@ -333,19 +293,32 @@ Art. 15bis16) 1L’administration du Fonds est habilitée à traiter les donnée
 personnelles nécessaires à l’octroi, au suivi et au contrôle des aides.
 Elle peut récolter des données auprès des établissements d’enseignement
 public et des autres entités en charge de la formation et du perfectionnement
-professionnels. Le Conseil d'Etat définit les données traitées, les droits
-d'accès, ainsi que les conditions de consultation, d'utilisation et de stockage
-dans un règlement.
+professionnels. Le Conseil d'Etat définit les données traitées, les droits d'accès,
+ainsi que les conditions de consultation, d'utilisation et de stockage dans un
+règlement.
 2
 
+14)
+
+Teneur selon L du 4 novembre 2015 (FO 2015 N° 46) avec effet au 1 er janvier 2016
+Teneur selon L du 4 novembre 2015 (FO 2015 N° 46) avec effet au 1er janvier 2016. La
+désignation du département a été adaptée en application de l'article 40a de la L portant
+modification de la L sur l'organisation du Conseil d'État et de l'administration cantonale (LCE),
+du 22 mars 1983
+16) Introduit par L du 4 novembre 2015 (FO 2015 N° 46) avec effet au 1 er janvier 2016
+15)
+
+4
+
+414.111
 V. DISPOSITIONS FINALES
 Disposition pénale
 
 Art. 16 L'employeur qui contrevient à la présente loi ou à des dispositions
 d'exécution, notamment:
 a) celui qui élude ou tente d'éluder de payer ses contributions;
-b) celui qui fournit sciemment des renseignements faux ou incomplets ou
-refuse d'en fournir;
+b) celui qui fournit sciemment des renseignements faux ou incomplets ou refuse
+d'en fournir;
 est passible d'amende.
 
 Référendum
@@ -355,17 +328,13 @@ Art. 17 La présente loi est soumise au référendum facultatif.
 Promulgation et
 entrée en vigueur
 
-Art. 18 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
-l'exécution de la présente loi.
+Art. 18 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution
+de la présente loi.
 2
 
 Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 13 octobre 1999.
 L'entrée en vigueur est immédiate.
-
-16)
-
-Introduit par L du 4 novembre 2015 (FO 2015 N° 46) avec effet au 1 er janvier 2016
 
 5
