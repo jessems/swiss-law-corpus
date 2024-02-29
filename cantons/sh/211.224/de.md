@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "211.224"
 title: "Kantonale Pflegekinderverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192498/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/237456/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14223"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ vom 22. Mai 2018
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf die Verordnung über die Aufnahme von Pflegekindern
 (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977 und Art. 43
-des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 27 Juni 2011 (EG ZGB),
+des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 27. Juni 2011 (EG ZGB),
 verordnet:
 
 I.
@@ -47,19 +47,18 @@ nachtsüber aufzunehmen oder
 Amtsblatt 2018, S. 873
 Schaffhauser Rechtsbuch 1997
 
-1/2021
+1/2025
 
 1
 
 211.224
 
 Kantonale Pflegekinderverordnung
-
 -
 
 mehr als sechs Jugendliche ab Ende der Schulpflicht zur regelmässigen Betreuung tagsüber aufzunehmen.
-c) das Erziehungsdepartement bei Einrichtungen für regelmässige
-familien- und schulergänzende Betreuung von Kindern und Jugendlichen tagsüber vor und während der Schulpflicht. 3)
+c) die Dienststelle Familie und Jugend bei Einrichtungen für regelmässige familien- und schulergänzende Betreuung von Kindern
+und Jugendlichen tagsüber vor und während der Schulpflicht. 8)
 2
 Bewilligung und Aufsicht im Bereich sonderpädagogische Heime
 und Platzierungen richten sich nach der Sonderschulverordnung 1).
@@ -146,9 +145,8 @@ Sie ersetzt die Kantonale Pflegekinderverordnung vom 4. Dezember 2012.
 2
 
 Fussnoten:
+
 1) SHR 411.222.
-3) Eingefügt durch RRB vom 27. November 2018, in Kraft getreten am
-1. Januar 2019 (Amtsblatt 2018, S. 2015).
 4) Fassung gemäss RRB vom 27. November 2018, in Kraft getreten
 am 1. Januar 2019 (Amtsblatt 2018, S. 2015).
 5) Eingefügt durch RRB vom 8. Dezember 2020, in Kraft getreten am
@@ -157,10 +155,12 @@ am 1. Januar 2019 (Amtsblatt 2018, S. 2015).
 am 1. Januar 2021 (Amtsblatt 2020, S. 2155).
 7) Fassung gemäss RRB vom 8. Dezember 2020, in Kraft getreten am
 1. Januar 2021 (Amtsblatt 2020, S. 2155).
+8) Fassung gemäss RRB vom 13. Februar 2024, in Kraft getreten am
+1. März 2024 (Amtsblatt vom 16. Februar 2024, S. 11).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2021
+1/2025
 
 3
 
@@ -193,7 +193,6 @@ Schaffhauser Rechtsbuch 1997
 211.224
 
 Kantonale Pflegekinderverordnung
-
 Anhang 2 7)
 Für Betreuungseinrichtungen gemäss § 6 Abs. 3 gelten zusätzlich
 zu den Anforderungen gemäss Art. 13 ff. PAVO folgende Bestimmungen:
@@ -215,7 +214,8 @@ d) Hygienekonzept;
 e) Ernährungskonzept (sofern ein Mittagessen angeboten wird).
 2. Reine Mittagstische müssen kein pädagogisches Konzept einreichen.
 3. Die genauen Inhalte und Vorgaben zu den Konzepten werden
-von der Dienststelle Sport, Familie und Jugend in einem Reglement festgelegt.
+von der Dienststelle Familie und Jugend in einem Reglement
+festgelegt. 8)
 4. Sämtliche Mitarbeitende, die während der Betriebsöffnungszeit
 in der Betreuungseinrichtung anwesend sind, müssen einen
 Sonderprivatauszug vorlegen und über Strafverfahren mittels
@@ -231,14 +231,13 @@ welche über einen der nachfolgenden Ausbildungen verfügen:
 a) Fachfrau / Fachmann Betreuung mit Fachrichtung Kinderbetreuung;
 Schaffhauser Rechtsbuch 1997
 
-1/2021
+1/2025
 
 7
 
 211.224
 
 Kantonale Pflegekinderverordnung
-
 b) Kindererzieherin / Kindererzieher HF;
 c) Sozialpädagogin / Sozialpädagoge HF / FH;
 d) Lehrerin / Lehrer (alle Schulstufen; ab Sekundarstufe I nur im
@@ -322,8 +321,6 @@ Betreuungsschlüssel
 - Kleinkind
 -
 
--
-
 bis und mit 18 Monate
 ab 19 Monate bis zum Kindergarteneintritt
 Schulkind im 1. Zyklus
@@ -380,9 +377,7 @@ G.
 
 Aufsicht
 
-1. Die von der Dienststelle Sport, Familie und Jugend beauftragte
-Fachperson führt periodische Kontrollen durch und nimmt dabei
-insbesondere folgende Aufgaben wahr:
+1. Die von der Dienststelle Familie und Jugend beauftragte Fachperson führt periodische Kontrollen durch und nimmt dabei insbesondere folgende Aufgaben wahr: 8)
 a) Überprüfung der Bewilligungsvoraussetzungen;
 b) Überprüfung der Qualitätssicherung;
 c) Beratung und Befragung der Mitarbeitenden sowie der betreuten Kinder und Jugendlichen;
@@ -399,6 +394,6 @@ Fachperson unbeobachtet und frei zu äussern.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2021
+1/2025
 
 11
