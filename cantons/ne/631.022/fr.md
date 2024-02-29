@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.022"
 title: "Règlement concernant la détermination de l'estimation cadastrale des immeubles (bâtiments et terrains non agricoles)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/54223/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238610/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10192"
 format: "pdf"
 ---
@@ -15,16 +15,16 @@ novembre
 2000
 
 Règlement
-concernant la détermination de l'estimation cadastrale
-des immeubles (bâtiments et terrains non agricoles) (REI)
+concernant la détermination de l'estimation cadastrale des
+immeubles (bâtiments et terrains non agricoles) (REI)
 
 Etat au
-1er janvier 2018
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
-sur la proposition du conseiller d'Etat, chef du Département des finances et
-des affaires sociales,
+sur la proposition du conseiller d'Etat, chef du Département des finances et des
+affaires sociales,
 arrête:
 
 TITRE PREMIER
@@ -35,9 +35,9 @@ Article premier 1L'estimation cadastrale (EC) correspond à la moyenne entre
 la valeur intrinsèque et la valeur de rendement.
 2
 
-La valeur de rendement est prise en compte N fois lors du calcul de
-l'estimation cadastrale. N varie en fonction de l'écart entre la valeur de
-rendement et la valeur intrinsèque:
+La valeur de rendement est prise en compte N fois lors du calcul de l'estimation
+cadastrale. N varie en fonction de l'écart entre la valeur de rendement et la
+valeur intrinsèque:
 Ecart de 0 à 10%
 
 N=2
@@ -156,9 +156,10 @@ fourneaux, boiler ou chauffe-eau, W.-C. à l'intérieur;
 
 3. Moyen
 
-eau et électricité, isolation satisfaisante, chauffage central
-général, eau chaude générale, W.-C. et bains simples,
-cuisine non agencée ou agencement de cuisine simple;
+eau et électricité, isolation satisfaisante, chauffage
+central général, eau chaude générale, W.-C. et bains
+simples, cuisine non agencée ou agencement de cuisine
+simple;
 
 4. Bon
 
@@ -168,20 +169,20 @@ bains, agencement de cuisine bon;
 
 5. Soigné
 
-eau et électricité, isolation thermique et phonique parfaite,
-chauffage central général, eau chaude générale, W.-C. et
-bains séparés, douches, agencement de cuisine de
-qualité, cheminée de salon, agencements et revêtements
-de qualité, bonne disposition des locaux;
+eau et électricité, isolation thermique et phonique
+parfaite, chauffage central général, eau chaude générale,
+W.-C. et bains séparés, douches, agencement de cuisine
+de qualité, cheminée de salon, agencements et
+revêtements de qualité, bonne disposition des locaux;
 
 6. Très soigné
 
-eau et électricité, isolation thermique et phonique parfaite,
-chauffage central général, eau chaude générale, W.-C. et
-bains séparés, douches, agencement de cuisine de
-qualité, cheminée de salon, agencements et revêtements
-de grande qualité, matériaux de grande qualité, très bonne
-disposition des locaux.
+eau et électricité, isolation thermique et phonique
+parfaite, chauffage central général, eau chaude générale,
+W.-C. et bains séparés, douches, agencement de cuisine
+de qualité, cheminée de salon, agencements et
+revêtements de grande qualité, matériaux de grande
+qualité, très bonne disposition des locaux.
 
 Art. 6 Les bâtiments se répartissent dans les catégories suivantes:
 1. Mauvais
@@ -201,41 +202,41 @@ partiellement;
 4. Neuf ou très
 bon
 
-bâtiments construits ou entièrement rénovés au cours des
-cinq dernières années.
+bâtiments construits ou entièrement rénovés au cours
+des cinq dernières années.
 
 Art. 7 1La valeur au mètre cube des bâtiments se détermine selon le barème I
 annexé au présent règlement.
 2
 
 La valeur au mètre cube peut être réduite ou, au contraire, augmentée au
-maximum de 20% selon l'aménagement, les matériaux utilisés, l'état
-d'entretien et les conditions locales.
+maximum de 20% selon l'aménagement, les matériaux utilisés, l'état d'entretien
+et les conditions locales.
 3
 
 Si plus de 10% du cube effectif représente des combles ou surcombles
 inutilisables, le volume total est réduit dans la même proportion.
 Valeur du terrain
 
-Art. 82) 1Le terrain servant d'assise et de dégagement à un bâtiment est
-estimé de la manière suivante:
+Art. 82) 1Le terrain servant d'assise et de dégagement à un bâtiment est estimé
+de la manière suivante:
 Lieu
 Auvernier
 Bevaix
 Bôle
-Boudevilliers
 2)
 
 Valeur au m2
 Fr.
-300.110.110.85.-
+300.110.110.-
 
 Teneur selon A du 22 décembre 2008 (FO 2008 N° 58), A du 22 mai 2013 (FO 2013 N° 21)
-avec effet immédiat et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018
+avec effet immédiat et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1 er janvier 2018
 
 3
 
 631.022
+Boudevilliers
 Boudry
 Boveresse
 Brot-Dessous
@@ -279,19 +280,19 @@ Le Locle, centre-ville (place du 1er Août, place du 29février, rue Andrié, ru
 Le Locle, autres quartiers
 Le Pâquier
 Les Bayards
-Les Brenets
 4
 
-125.35.50.40.35.90.90.85.125.150.110.125.40.110.90.50.50.85.40.90.90.50.110.200.40.750.-
+85.125.35.50.40.35.90.90.85.125.150.110.125.40.110.90.50.50.85.40.90.90.50.110.200.40.750.-
 
 500.-
 
 300.-
 
-150.40.35.40.40.110.150.60.50.35.60.-
+150.40.35.40.40.110.150.60.50.35.-
 
 631.022
-Les Geneveys-sur-Coffrane
+Les Brenets
+60.Les Geneveys-sur-Coffrane
 90.Les Hauts-Geneveys
 90.Les Planchettes
 40.Les Ponts-de-Martel
@@ -332,16 +333,16 @@ Art. 9 1La valeur de rendement correspond à la capitalisation du rendement
 brut du bâtiment.
 2
 
-Le rendement brut comprend les loyers, fermages, autres redevances et
-toutes les charges versées au propriétaire par des tiers occupant le bâtiment
-en contrepartie de la valeur d'usage de ce dernier. Les montants versés en
-échange de la fourniture du chauffage et de l'eau chaude ne sont pas compris
-dans le rendement brut.
+Le rendement brut comprend les loyers, fermages, autres redevances et toutes
+les charges versées au propriétaire par des tiers occupant le bâtiment en
+contrepartie de la valeur d'usage de ce dernier. Les montants versés en échange
+de la fourniture du chauffage et de l'eau chaude ne sont pas compris dans le
+rendement brut.
 3
 
 Lorsque le bâtiment est occupé par une personne à laquelle le propriétaire fait
-des conditions de faveur, notamment en raison d'une aide des pouvoirs
-publics, des liens de parenté, d'amitié ou de rapport de service les unissant, le
+des conditions de faveur, notamment en raison d'une aide des pouvoirs publics,
+des liens de parenté, d'amitié ou de rapport de service les unissant, le
 rendement brut est adapté au prix du marché.
 
 5
@@ -349,96 +350,109 @@ rendement brut est adapté au prix du marché.
 631.022
 4
 
-Le rendement brut des locaux temporairement inoccupés est estimé sur la
-base des prix du marché.
+Le rendement brut des locaux temporairement inoccupés est estimé sur la base
+des prix du marché.
 Taux de
 capitalisation
 a) base
 
-Art. 10 Le taux de base pour la capitalisation du rendement brut d'un
-bâtiment correspond au taux hypothécaire de référence de la Banque
-cantonale neuchâteloise applicable lors de l'entrée en vigueur du présent
-règlement, soit 4,5%.
+Art. 10 Le taux de base pour la capitalisation du rendement brut d'un bâtiment
+correspond au taux hypothécaire de référence de la Banque cantonale
+neuchâteloise applicable lors de l'entrée en vigueur du présent règlement, soit
+4,5%.
 
 b) majoration
 
 Art. 11 1Le taux de base de 4,5% pour la capitalisation du rendement brut est
 majoré des pourcentages suivants selon le genre de bâtiments:
-Villas et maisons mitoyennes ............................................................
+Villas et maisons mitoyennes
+........................................................................................................
 
 + 2,0%
 
-Maisons comprenant deux ou trois appartements .............................
+Maisons comprenant deux ou trois appartements
+........................................................................................................
 
 + 3,0%
 
-Appartements en propriété par étage ................................................
+Appartements en propriété par étage
+........................................................................................................
 
 + 3,5%
 
-Maisons locatives ..............................................................................
+Maisons locatives
+........................................................................................................
 
 + 4,0%
 
-Magasins et grandes surfaces commerciales ....................................
+Magasins et grandes surfaces commerciales
+........................................................................................................
 
 + 4,5%
 
-Bureaux ............................................................................................
+Bureaux
+........................................................................................................
 
 + 4,5%
 
-Bâtiments industriels .........................................................................
+Bâtiments industriels
+........................................................................................................
 
 + 5,0%
 
-Salles de spectacle ou de réunion .....................................................
+Salles de spectacle ou de réunion
+........................................................................................................
 
 + 4,5%
 
-Hôtels, cafés, restaurants .................................................................
+Hôtels, cafés, restaurants
+........................................................................................................
 
 + 4,5%
 
 Bâtiments ruraux qui ne sont plus affectés à l'agriculture ou à la
-viticulture ...........................................................................................
+viticulture
+........................................................................................................
+Entrepôts
+........................................................................................................
 
 + 2,0%
-
-Entrepôts ..........................................................................................
-
 + 5,0%
 
-Bâtiments destinés à l'enseignement, hôpitaux, homes médicalisés . voir al. 2
+Bâtiments destinés à l'enseignement, hôpitaux, homes médicalisés voir al. 2
+........................................................................................................
 2
 
-La valeur de rendement des bâtiments destinés à l'enseignement, des
-hôpitaux, homes médicalisés et salles polyvalentes propriétés des collectivités
-publiques correspond aux 70% de la valeur intrinsèque.
+La valeur de rendement des bâtiments destinés à l'enseignement, des hôpitaux,
+homes médicalisés et salles polyvalentes propriétés des collectivités publiques
+correspond aux 70% de la valeur intrinsèque.
 3
 
-Le taux pour la capitalisation du rendement brut des garages correspond à
-celui pris en compte pour le bâtiment principal; pour les garages indépendants
-ou les garages collectifs isolés, le taux correspond à celui qui est applicable
-pour les immeubles locatifs.
+Le taux pour la capitalisation du rendement brut des garages correspond à celui
+pris en compte pour le bâtiment principal; pour les garages indépendants ou les
+garages collectifs isolés, le taux correspond à celui qui est applicable pour les
+immeubles locatifs.
 Rendement brut
 des bâtiments
 occupés par leur
 propriétaire
 a) principe
 
+6
+
 Art. 12 Le rendement brut d'un bâtiment ou d'une partie de bâtiment occupé
 par son propriétaire correspond aux prestations que ce dernier devrait verser à
 titre de loyer ou de fermage pour des locaux de même nature et se trouvant
-dans la même situation. Il doit correspondre pour le moins à la valeur
-déterminée selon les règles d'estimation prévues aux articles suivants.
 
+631.022
+dans la même situation. Il doit correspondre pour le moins à la valeur déterminée
+selon les règles d'estimation prévues aux articles suivants.
 b) maisons
 Art. 13 1Le rendement brut d'une maison familiale, d'une villa, d'une propriété
 familiales,
-par étage ou d'une maison de vacances est déterminé en fonction de la
+par étage ou d'une maison de vacances est déterminé en fonction de la surface
 villas,
-surface habitable, de l'aménagement et de l'état d'entretien du bâtiment.
+habitable, de l'aménagement et de l'état d'entretien du bâtiment.
 appartements
 en propriété par 2
 La salle de bains, la douche, les W.-C., la cave, le galetas, la buanderie et le
@@ -451,10 +465,6 @@ vacances
 
 Le rendement brut annuel au mètre carré des pièces habitables est déterminé
 selon les barèmes suivants:
-
-6
-
-631.022
 a) Maisons familiales, villas et maisons de vacances
 Etat d'entretien
 Aménagement
@@ -570,8 +580,7 @@ Fr.
 
 Les normes de rendement brut annuel au mètre carré peuvent être réduites
 jusqu'à 35% ou, au contraire, augmentées au maximum de 20% selon
-l'aménagement, les matériaux utilisés, l'état d'entretien et les conditions
-locales.
+l'aménagement, les matériaux utilisés, l'état d'entretien et les conditions locales.
 5
 
 Pour les maisons comprenant deux ou trois appartements et dont un
@@ -582,23 +591,21 @@ indépendants
 
 Art. 14 1Le rendement brut annuel d'un garage indépendant se détermine
 selon le barème suivant:
+
+7
+
+631.022
 Etat d'entretien
 Aménagement
 
-Place pour
+Place
+pour
 
 Mauvais
 
 Moyen
 
 Bon
-
-Neuf ou
-très bon
-Fr.
-
-Garage primitif ou
-couvert
 
 1 voiture
 2 voitures
@@ -615,9 +622,15 @@ Fr.
 575.–
 700.–
 
+Neuf ou
+très
+bon
+Fr.
 720.–
 960.–
 
+Garage primitif ou
+couvert
 Garage simple:
 isolation simple, pas de
 chauffage
@@ -659,28 +672,19 @@ bonne isolation
 Garage soigné:
 avec eau et électricité,
 chauffage, installations
-
 1 voiture
-
-865.–
-
-960.–
-
-1150.–
-
-1440.–
-
-7
-
-631.022
 annexes, bonne isolation 2 voitures
 
+865.–
 1150.–
 
+960.–
 1295.–
 
+1150.–
 1535.–
 
+1440.–
 1920.–
 
 2
@@ -729,9 +733,9 @@ jusqu'à 480 francs selon les conditions locales ou l'état d'entretien du bâti
 e) locaux
 professionnels
 
-Art. 16 1Le rendement brut des locaux utilisés pour l'exercice d'une
-profession se détermine en fonction de leur surface, de la qualité de leur
-aménagement et de la situation du bâtiment.
+Art. 16 1Le rendement brut des locaux utilisés pour l'exercice d'une profession
+se détermine en fonction de leur surface, de la qualité de leur aménagement et
+de la situation du bâtiment.
 2
 
 Lors de la détermination de la surface, l'emprise des murs et la superficie
@@ -740,8 +744,8 @@ d'ascenseur, chaufferie, système de climatisation, ne sont pas prises en
 considération.
 3
 
-En cas de données insuffisantes, la surface déterminante correspond aux
-90% de la surface totale du bâtiment (y compris les murs et les installations
+En cas de données insuffisantes, la surface déterminante correspond aux 90%
+de la surface totale du bâtiment (y compris les murs et les installations
 communes).
 4
 
@@ -749,13 +753,16 @@ Le rendement brut annuel par mètre carré de surface déterminante est fixé
 selon le barème II annexé au présent règlement, sous réserve d'une réduction
 éventuelle de 10% lorsque l'état d'entretien du bâtiment laisse à désirer.
 
+8
+
+631.022
 CHAPITRE 4
 Adaptation des estimations cadastrales
 Art. 17 Les estimations cadastrales des bâtiments sont adaptées lorsque
 l'augmentation ou la diminution des facteurs d'évaluation mentionnés à l'alinéa
 2 entraîne une variation d'au moins 10% des estimations cadastrales
-déterminées sur la base du présent règlement, lors de son entrée en vigueur
-ou lors d'une adaptation ultérieure.
+déterminées sur la base du présent règlement, lors de son entrée en vigueur ou
+lors d'une adaptation ultérieure.
 2
 
 La modification des facteurs d'évaluation concerne:
@@ -766,13 +773,8 @@ calculé par l'Office fédéral de la statistique;
 b) la valeur de rendement brut au mètre carré ajustée selon l'indice des prix à
 la consommation pour le loyer des logements sur l'ensemble du territoire
 suisse (base octobre 2000), calculé par l'Office fédéral de la statistique;
-c) le taux de capitalisation de base de 4,5% ajusté dès que le taux
-hypothécaire de référence de la Banque cantonale neuchâteloise s'est
-écarté d'un demi-point.
-
-8
-
-631.022
+c) le taux de capitalisation de base de 4,5% ajusté dès que le taux hypothécaire
+de référence de la Banque cantonale neuchâteloise s'est écarté d'un demipoint.
 3
 
 Si la Banque cantonale neuchâteloise introduit des taux d'intérêts
@@ -796,8 +798,8 @@ Art. 18 1L'estimation cadastrale d'un terrain non bâti affecté à un but étra
 les mille premiers mètres carrés de terrain.
 2
 
-Le solde du terrain disponible est évalué selon l'article 8 avec une réduction
-de 75%.
+Le solde du terrain disponible est évalué selon l'article 8 avec une réduction de
+75%.
 3
 
 Est réservée l'estimation d'un terrain situé dans une autre zone qu'agricole ou
@@ -819,6 +821,9 @@ Art. 20 Les terrains se répartissent selon les catégories suivantes:
 21. Terrains frappés d'interdiction
 22. Terrains en zone industrielle.
 
+9
+
+631.022
 TITRE III
 Exécution
 Estimation; champ
@@ -843,17 +848,15 @@ estimation cadastrale est fixée conformément au titre premier.
 Transformation
 partielle
 
-Art. 23 En cas de transformation partielle d'un bâtiment, ne dépassant pas
-les 20% de l'estimation cadastrale, la nouvelle estimation est égale à
-l'ancienne estimation à laquelle est ajoutée la plus-value apportée par les
-travaux entrepris et estimée selon les taux suivants:
+Art. 23 En cas de transformation partielle d'un bâtiment, ne dépassant pas les
+20% de l'estimation cadastrale, la nouvelle estimation est égale à l'ancienne
+estimation à laquelle est ajoutée la plus-value apportée par les travaux entrepris
+et estimée selon les taux suivants:
 a) 80% du coût des transformations, si le bâtiment figure dans les catégories 1
 à 4, 17 et 18 de l'article 4, alinéa 1;
 b) 70% du coût des transformations, si le bâtiment figure dans les catégories 5
 à 16 et 19 de l'article 4, alinéa 1.
-9
 
-631.022
 Arrondi
 
 Art. 24 Lors de la fixation de l'estimation cadastrale, les fractions inférieures à
@@ -892,9 +895,9 @@ Le présent règlement entrera en vigueur le 1er janvier 2001.
 
 2
 
-Le Département des finances et de la santé est chargé de veiller à l'exécution
-du présent règlement qui sera publié dans la Feuille officielle et inséré au
-Recueil de la législation neuchâteloise.
+Le Département de la formation, des finances et de la digitalisation est chargé
+de veiller à l'exécution du présent règlement qui sera publié dans la Feuille
+officielle et inséré au Recueil de la législation neuchâteloise.
 
 3)
 4)
@@ -903,8 +906,10 @@ Recueil de la législation neuchâteloise.
 
 RLN XVI 602
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 631.022
 BARÈME I
@@ -1755,6 +1760,13 @@ Très soigné
 Etat d'entretien
 Aménagement
 
+Primitif
+Simple
+Moyen
+Bon
+Soigné
+Très soigné
+
 Mauvais
 
 Moyen
@@ -1784,13 +1796,6 @@ Fr.
 230.–
 270.–
 340.–
-
-Primitif
-Simple
-Moyen
-Bon
-Soigné
-Très soigné
 
 Neuf ou très
 bon
@@ -1824,42 +1829,10 @@ Moyenne
 défavorable
 Fr.
 
-Fr.
-Cabinet médical,
-dentaire, vétérinaire,
-etc. 1)
-Bureau pour avocat,
-notaire, fiduciaire,
-gérant d'immeubles,
-architecte, etc. 1)
-Supermarché
-
-Simple
-Soigné
-
-Simple
-Soigné
-Sous-sol:
-entrepôt, vestiaire,
-peu ou pas de
-surface de vente
-Rez-de-chaussée:
-surface essentiellement affectée à la
-vente
-Etage ou sous-sol:
-affecté à la vente
-Etage:
-affecté à l'entreposage ou à
-l'administration
-
-1)
-
-Urbaine ou semi-urbaine
 Favorable
-Fr.
 
-50.– à 75.–65.–
-à 90.–
+50.– à 75.–
+65.– à 90.–
 
 90.–
 120.–
@@ -1900,6 +1873,38 @@ Fr.
 
 80.– à 120.–
 
+Fr.
+Cabinet médical,
+dentaire, vétérinaire, Simple
+etc. 1)
+Soigné
+Bureau pour avocat,
+notaire, fiduciaire,
+gérant d'immeubles,
+architecte, etc. 1)
+Supermarché
+
+Simple
+Soigné
+Sous-sol:
+entrepôt, vestiaire,
+peu ou pas de
+surface de vente
+Rez-de-chaussée:
+surface essentiellement affectée à la
+vente
+Etage ou sous-sol:
+affecté à la vente
+Etage:
+affecté à l'entreposage ou à
+l'administration
+
+1)
+
+Urbaine ou semi-urbaine
+
+Fr.
+
 Le rendement brut annuel des caves et des combles utilisées pour le dépôt
 des archives correspond à la moitié des normes indiquées.
 Situation
@@ -1917,8 +1922,9 @@ teinturerie
 Magasins de
 vêtements, de
 chaussures, de
-lingerie, de mercerie,
-de boutique
+lingerie, de
+mercerie, de
+boutique
 
 16
 
@@ -2043,15 +2049,6 @@ Activité
 
 Etage
 
-Ancien
-Fr.
-
-Moyen
-Fr.
-
-Neuf
-Fr.
-
 INDUSTRIE
 FINE
 (horlogerie,
@@ -2080,6 +2077,8 @@ d'extension
 
 50.–
 
+2. Niveaux de
+fabrication
 a) Ateliers avec
 importants
 développements,
@@ -2115,8 +2114,6 @@ b) Ateliers
 
 40.–
 
-2. Niveaux de fabrication
-
 INDUSTRIE
 1. Sous-sol ou rez-deMOYENNE
 chaussée
@@ -2130,7 +2127,21 @@ b) Entrepôts
 sans possibilité
 d'aménagement ou
 d'extension
-2. Niveaux de fabrication
+
+Ancien
+Fr.
+
+Moyen
+Fr.
+
+Neuf
+Fr.
+
+17
+
+631.022
+2. Niveaux de
+fabrication
 a) Ateliers avec
 importants
 développements,
@@ -2139,11 +2150,6 @@ accompagnés de
 salles de réception,
 bureaux laboratoires,
 etc.
-
-17
-
-631.022
-
 b) Ateliers
 INDUSTRIE
 LOURDE
