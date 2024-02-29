@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Verordnung vom 1. Oktober 1984 über den Erwerb von Grundstücken durch Personen im Ausland (BewV)"
 short: "BewV"
 lang: "de"
-version: "2022-11-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20221109/de/xml/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20221109-de-xml-6.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20240301/de/xml/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20240301-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Erwerb von Grundstücken <br>durch Personen im Ausland
 
 (BewV)
 
-vom 1. Oktober 1984 (Stand am 9. November 2022)
+vom 1. Oktober 1984 (Stand am 1. März 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -240,7 +240,7 @@ Das Handelsregisteramt verweist die anmeldende Person in der Regel nur dann an d
 
 Die Bewilligungsbehörde holt, bevor sie entscheidet, die Stellungnahme ein:
 
-- a. der Eidgenössischen Finanzmarktaufsicht[^51], wenn es sich um die Bewilligungspflicht für den Erwerb von Anteilen an einem Immobilienanlagefonds ohne regelmässigen Markt oder an einem ähnlichen Vermögen handelt (Art. 4 Abs. 1 Bst. c BewG);
+- a.[^51] der Eidgenössischen Finanzmarktaufsicht, wenn es sich um die Bewilligungspflicht für den Erwerb von Anteilen an einem Immobilienanlagefonds ohne regelmässigen Markt oder an einem ähnlichen Vermögen handelt (Art. 4 Abs. 1 Bst. c BewG), der oder das einer finanzmarktrechtlichen Bewilligung oder Genehmigung bedarf;
 - b. der Eidgenössischen Finanzmarktaufsicht[^52], wenn es sich um die Bewilligung für den Erwerb als Anlage ausländischer und ausländisch beherrschter Versicherungseinrichtungen (Art. 8 Abs. 1 Bst. b BewG) oder um den Widerruf von Auflagen (Art. 11 Abs. 4) handelt;
 - c. der kantonalen Steuerbehörde darüber, ob der Erwerber für das Grundstück von der direkten Bundessteuer befreit ist, wenn es sich um die Bewilligung für den Erwerb zur Personalvorsorge inländischer Betriebsstätten oder zu gemeinnützigen Zwecken handelt (Art. 8 Abs. 1 Bst. c BewG);
 - d. der zuständigen kantonalen Behörde, wenn das Grundstück dem sozialen Wohnungsbau dient oder sich darauf solche neu erstellten Wohnungen befinden (Art. 9 Abs. 1 Bst. a BewG);
@@ -410,17 +410,17 @@ Anhang 2
 [^48]: SR 142.203
 [^49]: Eingefügt durch Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1115).
 [^50]: Eingefügt durch Ziff. I der V vom 10. Sept. 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2122).
-[^51]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^51]: Fassung gemäss Anhang Ziff. 1 der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
 [^52]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
 [^53]: Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1115).
 [^54]: Fassung gemäss Ziff. I der V vom 10. Sept. 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2122).
 [^55]: Aufgehoben durch Ziff. I der V vom 23. Nov. 1988, mit Wirkung seit 1. Jan. 1989 (AS 1988 1998).
 [^56]: Fassung gemäss Ziff. I der V vom 10. Sept. 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2122).
-[^57]: [AS 1974 94 1010, 1976 607]
+[^57]: [AS 1974 94, 1010; 1976 607]
 [^58]: [AS 1964 322]
-[^59]: AS 1961 203, 1965 1239, 1970 1199, 1974 83, 1977 1689 Ziff. II, 1982 1914
+[^59]: AS 1961 203; 1965 1239; 1970 1199; 1974 83; 1977 1689 Ziff. II; 1982 1914
 [^60]: AS 1972 1062
-[^61]: AS 1976 2389, 1979 806, 1980 1875, 1981 2070, 1982 2235, 1983 1614
+[^61]: AS 1976 2389; 1979 806; 1980 1875; 1981 2070; 1982 2235; 1983 1614
 [^62]: AS 1997 2086
 [^63]: AS 2002 701
 [^64]: AS 2002 685

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Ordonnance du 1<sup>er</sup> octobre 1984 sur l'acquisition d'immeubles par des personnes à l'étranger (OAIE)"
 short: "OAIE"
 lang: "fr"
-version: "2022-11-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20221109/fr/xml/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20221109-fr-xml-6.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20240301/fr/xml/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20240301-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur l’acquisition d’immeubles <br>par des personnes à l’é
 
 (OAIE)
 
-du 1<sup>er</sup> octobre 1984 (État le 9 novembre 2022)
+du 1<sup>er</sup> octobre 1984 (État le 1<sup>er</sup> mars 2024)
 
 Le Conseil fédéral suisse,
 
@@ -137,7 +137,9 @@ Est considérée comme acquisition par une personne physique (art. 2, al. 2, let
 
 <sup>1</sup> Si une personne à l’étranger, son conjoint, son partenaire enregistré ou ses enfants de moins de 18 ans sont déjà propriétaires d’une résidence secondaire au sens de l’art. 9, al. 1, let. c, LFAIE, d’un logement de vacances ou d’un appartement dans un apparthôtel, elle ne peut acquérir un autre immeuble de ce genre qu’à la condition d’aliéner d’abord le premier (art. 12, let. d, LFAIE).[^31]
 
-<sup>2</sup> En règle générale, les autorisations doivent au moins être assorties des charges suivantes (art. 14 LFAIE) qui seront mentionnées au registre foncier;
+<sup>2</sup>
+
+En règle générale, les autorisations doivent au moins être assorties des charges suivantes (art. 14 LFAIE) qui seront mentionnées au registre foncier:
 
 - a. obligation d’affecter de manière durable l’immeuble au but pour lequel l’acquisition a été autorisée et de requérir le consentement de l’autorité de première instance pour toute modification de l’affectation;
 - b. lorsqu’il s’agit d’un terrain à bâtir, obligation d’entreprendre la construction dans un délai raisonnable et de requérir le consentement de l’autorité de première instance pour toute modification importante des plans;
@@ -238,11 +240,11 @@ L’office du registre du commerce, en règle générale, ne renvoie le requéra
 
 Avant de prendre une décision, l’autorité de première instance prend l’avis:
 
-- a. du secrétariat de la Commission fédérale des banques, lorsqu’il s’agit de l’assujettissement au régime de l’autorisation pour l’acquisition de parts d’un fonds de placement immobilier qui ne fait pas l’objet d’un marché régulier ou de parts d’un patrimoine analogue (art. 4, al. 1, let. c, LFAIE);
-- b. de l’Office fédéral des assurances privées, lorsqu’il s’agit de l’autorisation d’acquérir un immeuble devant servir de placement à une institution d’assurance étrangère ou sous domination étrangère (art. 8, al. 1, let. b, LFAIE), ou lorsqu’il s’agit de révocation des charges (art. 11, al. 4);
+- a.[^51] de l’Autorité fédérale de surveillance des marchés financiers, lorsqu’il s’agit de l’assujettissement au régime de l’autorisation pour l’acquisition de parts d’un fonds de placement immobilier qui ne fait pas l’objet d’un marché régulier ou de parts d’un patrimoine analogue (art. 4, al. 1, let. c, LFAIE) et qui requiert une autorisation ou une approbation relevant du droit des marchés financiers;
+- b. de l’Autorité fédérale de surveillance des marchés financiers[^52], lorsqu’il s’agit de l’autorisation d’acquérir un immeuble devant servir de placement à une institution d’assurance étrangère ou sous domination étrangère (art. 8, al. 1, let. b, LFAIE), ou lorsqu’il s’agit de révocation des charges (art. 11, al. 4);
 - c. de l’autorité fiscale cantonale, qui constate si l’acquéreur est exonéré de l’impôt fédéral direct pour l’immeuble en cause, lorsque celui-ci est prétendument affecté à un but de prévoyance en faveur du personnel d’établissements stables en Suisse ou à des buts d’intérêt public (art. 8, al. 1, let. c, LFAIE);
 - d. de l’autorité cantonale compétente, lorsqu’il s’agit d’un immeuble destiné à la construction de logements à caractère social ou comprenant de tels logements (art. 9, al. 1, let. a, LFAIE);
-- e.[^51] des autorités cantonale et fédérale compétentes lorsqu’il s’agit d’examiner s’il existe des intérêts justifiant l’acquisition d’une résidence secondaire au sens de l’art. 9, al. 1, let. c, LFAIE.
+- e.[^53] des autorités cantonale et fédérale compétentes lorsqu’il s’agit d’examiner s’il existe des intérêts justifiant l’acquisition d’une résidence secondaire au sens de l’art. 9, al. 1, let. c, LFAIE.
 
 <sup>2</sup> L’autorité de première instance peut prendre l’avis d’autres autorités fédérales ou cantonales pour établir un état de fait (art. 22, al. 1 et 24, al. 1, LFAIE).
 
@@ -252,9 +254,9 @@ Avant de prendre une décision, l’autorité de première instance prend l’av
 
 La statistique sur l’acquisition d’immeubles par des personnes à l’étranger (art. 24, al. 3, LFAIE) porte sur:
 
-- a.[^52] le nombre d’autorisations relatives à l’acquisition de logements de vacances et d’appartements dans des apparthôtels, le lieu de situation, le genre et la surface de l’immeuble, la nationalité de l’acquéreur et les transferts de propriété qui résultent des autorisations;
-- b. ...[^53]
-- c.[^54] les transferts à des Suisses de logements de vacances et d’appartements dans des apparthôtels en mains étrangères.
+- a.[^54] le nombre d’autorisations relatives à l’acquisition de logements de vacances et d’appartements dans des apparthôtels, le lieu de situation, le genre et la surface de l’immeuble, la nationalité de l’acquéreur et les transferts de propriété qui résultent des autorisations;
+- b. ...[^55]
+- c.[^56] les transferts à des Suisses de logements de vacances et d’appartements dans des apparthôtels en mains étrangères.
 
 <sup>2</sup> Le conservateur du registre foncier communique sans délai et gratuitement ces inscriptions à l’Office fédéral de la justice, au moyen des formules fournies par ledit office; les cantons peuvent prévoir que les communications sont transmises par les autorités de première instance ou par l’autorité habilitée à recourir.
 
@@ -272,10 +274,10 @@ La statistique sur l’acquisition d’immeubles par des personnes à l’étran
 
 Sont abrogées:
 
-- a. l’ordonnance du 21 décembre 1973 sur l’acquisition d’immeubles par des personnes domiciliées à l’étranger[^55];
-- b. l’ordonnance du 25 mars 1964 du Département militaire fédéral concernant l’acquisition par des personnes domiciliées à l’étranger d’immeubles sis à proximité d’ouvrages militaires importants[^56].
+- a. l’ordonnance du 21 décembre 1973 sur l’acquisition d’immeubles par des personnes domiciliées à l’étranger[^57];
+- b. l’ordonnance du 25 mars 1964 du Département militaire fédéral concernant l’acquisition par des personnes domiciliées à l’étranger d’immeubles sis à proximité d’ouvrages militaires importants[^58].
 
-<sup>2</sup> Les charges découlant d’autorisations délivrées conformément au droit antérieur (arrêté fédéral du 23 mars 1961 sur l’acquisition d’immeubles par des personnes domiciliées à l’étranger[^57], arrêté du Conseil fédéral du 26 juin 1972 interdisant le placement de fonds étrangers dans des immeubles en Suisse[^58] et ordonnance du 10 novembre 1976 sur l’acquisition d’immeubles dans des lieux à vocation touristique par des personnes domiciliées à l’étranger[^59]) demeurent en vigueur; sont réservés l’al. 2 des dispositions finales de la modification du 30 avril 1997[^60] ainsi que les dispositions finales des modifications du 8 octobre 1999[^61], du 14 décembre 2001[^62] et du 25 septembre 2020[^63] de la LFAIE.[^64]
+<sup>2</sup> Les charges découlant d’autorisations délivrées conformément au droit antérieur (arrêté fédéral du 23 mars 1961 sur l’acquisition d’immeubles par des personnes domiciliées à l’étranger[^59], arrêté du Conseil fédéral du 26 juin 1972 interdisant le placement de fonds étrangers dans des immeubles en Suisse[^60] et ordonnance du 10 novembre 1976 sur l’acquisition d’immeubles dans des lieux à vocation touristique par des personnes domiciliées à l’étranger[^61]) demeurent en vigueur; sont réservés l’al. 2 des dispositions finales de la modification du 30 avril 1997[^62] ainsi que les dispositions finales des modifications du 8 octobre 1999[^63], du 14 décembre 2001[^64] et du 25 septembre 2020[^65] de la LFAIE.[^66]
 
 ###### Art. 22 Entrée en vigueur
 
@@ -408,17 +410,19 @@ Annexe 2
 [^48]: RS 142.203
 [^49]: Introduit par le ch. I de l’O du 23 janv. 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1115).
 [^50]: Introduit par le ch. I de l’O du 10 sept. 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2122).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 23 janv. 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1115).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 10 sept. 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2122).
-[^53]: Abrogée par le ch. I de l’O du 23 nov. 1988, avec effet au 1er janv. 1989 (RO 1988 1998).
+[^51]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^52]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 23 janv. 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1115).
 [^54]: Nouvelle teneur selon le ch. I de l’O du 10 sept. 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2122).
-[^55]: [RO 1974 94 682, 1976 607]
-[^56]: [RO 1964 314]
-[^57]: RO 1961 209, 1965 1252, 1970 1195, 1974 83, 1977 1689 ch. II, 1982 1914
-[^58]: RO 1972 1074
-[^59]: RO 1976 2389, 1979 806, 1980 1875, 1981 2070, 1982 2235, 1983 1614
-[^60]: RO 1997 2086
-[^61]: RO 2002 701
-[^62]: RO 2002 685
-[^63]: FF 2020 7665
-[^64]: Nouvelle teneur selon le ch. I de l’O du 20 janv. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 87).
+[^55]: Abrogée par le ch. I de l’O du 23 nov. 1988, avec effet au 1er janv. 1989 (RO 1988 1998).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 10 sept. 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2122).
+[^57]: [RO 1974 94 682, 1976 607]
+[^58]: [RO 1964 314]
+[^59]: RO 1961 209, 1965 1252, 1970 1195, 1974 83, 1977 1689 ch. II, 1982 1914
+[^60]: RO 1972 1074
+[^61]: RO 1976 2389, 1979 806, 1980 1875, 1981 2070, 1982 2235, 1983 1614
+[^62]: RO 1997 2086
+[^63]: RO 2002 701
+[^64]: RO 2002 685
+[^65]: FF 2020 7665
+[^66]: Nouvelle teneur selon le ch. I de l’O du 20 janv. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 87).
