@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "807.10"
 title: "Règlement concernant l'application de la loi fédérale sur la lutte contre les maladies transmissibles de l'homme"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/226211/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238656/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10544"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l'application de la loi fédérale sur la lutte
 contre les maladies transmissibles de l'homme
 
 Etat au
-1er août 2013
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la lutte contre les maladies transmissibles de l'homme, du
@@ -33,34 +33,36 @@ CHAPITRE PREMIER
 Autorités d'application
 Article premier3) L'application de la législation fédérale sur la lutte contre les
 maladies transmissibles de l'homme s'effectue sous la direction et la
-surveillance du Département des finances et de la santé (ci-après: le
+surveillance du Département de la santé, des régions et des sports (ci-après: le
 département), par le service cantonal de la santé publique.
 Art. 24) Le service de la santé publique est l'autorité compétente pour:
 a) désigner les établissements et les installations qui doivent être à disposition
 pour l'isolement et le traitement;
 b) délivrer aux services communaux ou entreprises privées les autorisations
 pour procéder à des désinfections ou des désinfestations;
-c) enregistrer les demandes de reconnaissance présentées par les
-laboratoires d'analyses microbiologiques, virologiques et sérologiques sis
-dans le canton et donner son préavis à l'autorité fédérale;
+c) enregistrer les demandes de reconnaissance présentées par les laboratoires
+d'analyses microbiologiques, virologiques et sérologiques sis dans le canton
+et donner son préavis à l'autorité fédérale;
 d) transmettre à l’Office fédéral de la santé publique (ci-après: OFSP) les
 demandes de subventions qui lui parviennent;
 e) dénoncer les infractions à la législation fédérale et au présent règlement;
 f) requérir la collaboration de la Ligue cantonale contre la tuberculose et les
 maladies pulmonaires, notamment des dispensaires, pour les mesures à
 prendre en cas de tuberculose.
-Art. 35) Le médecin cantonal est habilité à:
 FO 2010 No
 1) RS 818.101
 2) Actuellement L du 6 février 1995 (RSN 800.1)
 3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 4) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
 807.10
+Art. 35) Le médecin cantonal est habilité à:
 a) diriger les mesures propres à lutter contre les maladies transmissibles;
 b) ordonner les mesures prévues aux articles 15 à 17 et 21 de la loi fédérale et
 édicter les directives y relatives;
@@ -78,13 +80,13 @@ CHAPITRE 2
 Lutte contre les maladies transmissibles
 Art. 4 S'il se révèle qu'un sujet-contact, un sujet-contact suspect ou un
 excréteur suspect n'est pas contagieux, le canton prend à sa charge les frais
-occasionnés par les mesures ordonnées conformément aux articles 15, 16 et
-17 de la loi fédérale.
+occasionnés par les mesures ordonnées conformément aux articles 15, 16 et 17
+de la loi fédérale.
 Art. 57) 1Les enfants, écoliers, apprentis, étudiants, enseignants et autres
 personnes atteintes d'une maladie transmissible et qui font partie d'écoles
-publiques ou privées, jardins d'enfants, crèches, garderies, maisons de jour
-pour enfants et autres institutions similaires, en seront éloignés si leur état
-général l'exige.
+publiques ou privées, jardins d'enfants, crèches, garderies, maisons de jour pour
+enfants et autres institutions similaires, en seront éloignés si leur état général
+l'exige.
 2
 
 L'éloignement est décidé par le médecin cantonal sur préavis du médecin
@@ -93,17 +95,10 @@ Art. 68)
 
 CHAPITRE 3
 Vaccinations
-Art. 7 Les dispositions d'application de l'article 23 de la loi fédérale sont
-régies par la loi cantonale sur les vaccinations et le règlement sur les
-vaccinations et les revaccinations.
+Art. 7 Les dispositions d'application de l'article 23 de la loi fédérale sont régies
+par la loi cantonale sur les vaccinations et le règlement sur les vaccinations et
+les revaccinations.
 
-CHAPITRE 4
-Désinfection et désinfestation
-Art. 8 1Les communes ont l'obligation d'assurer un service de désinfection et
-de désinfestation sur leur territoire.
-2
-A cet effet, elles utilisent leurs propres services ou font appel à une entreprise
-privée.
 5)
 6)
 7)
@@ -117,21 +112,33 @@ Teneur selon A du 19 décembre 1990 (RLN XV 379)
 Abrogé par A du 19 décembre 1990 (RLN XV 379)
 
 807.10
+CHAPITRE 4
+Désinfection et désinfestation
+Art. 8 1Les communes ont l'obligation d'assurer un service de désinfection et
+de désinfestation sur leur territoire.
+2
+
+A cet effet, elles utilisent leurs propres services ou font appel à une entreprise
+privée.
 3
 
 Plusieurs communes peuvent se grouper pour organiser un service régional.
 
-Art. 99) 1Les autorisations de procéder à des désinfections et des
+Art. 99) 1Les autorisations de procéder à des désinfections et
 désinfestations sont délivrées pour cinq ans.
+
+des
+
 2
+
 Seuls les services ou les entreprises disposant de désinfecteurs qualifiés
 peuvent être titulaires d'une autorisation; lorsque cette condition n'est plus
 remplie, l'autorisation sera retirée sans délai.
 3
+
 On entend par désinfecteur qualifié une personne qui, dans les cinq ans
-précédant la demande d'autorisation, a suivi avec succès un cours de
-formation ou de perfectionnement de l’OFSP ou obtenu une formation jugée
-équivalente.
+précédant la demande d'autorisation, a suivi avec succès un cours de formation
+ou de perfectionnement de l’OFSP ou obtenu une formation jugée équivalente.
 
 CHAPITRE 5
 Commissions locales de salubrité publique
@@ -145,19 +152,15 @@ Art. 11 Les infractions au présent règlement seront punies conformément aux
 dispositions de l'article 35 de la loi fédérale sur la lutte contre les maladies
 transmissibles de l'homme.
 Art. 12 Sont abrogés:
-a) le règlement sur la lutte contre les maladies transmissibles, du 26 mai
-195310);
+a) le règlement sur la lutte contre les maladies transmissibles, du 26 mai 195310);
 b) le règlement concernant l'exécution des prescriptions fédérales sur la lutte
 contre la tuberculose, du 20 décembre 194611);
 c) l'arrêté relatif à l'application des prescriptions fédérales concernant le
-paiement de subsides fédéraux pour combattre des maladies
-transmissibles, du 28 août 197412).
+paiement de subsides fédéraux pour combattre des maladies transmissibles,
+du 28 août 197412).
 Art. 13 Le présent règlement entrera en vigueur après avoir obtenu
 l'approbation du Conseil fédéral. Il fera l'objet d'un avis dans la Feuille officielle
 et sera inséré au Recueil de la législation neuchâteloise.
-Art. 1413) Le département est chargé de veiller à l'exécution du présent
-règlement.
-Règlement approuvé par le Conseil fédéral le 20 mars 1979.
 
 9)
 
@@ -165,7 +168,17 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 RLN II 486
 11) RLN II 112
 12) RLN II 129
-13) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 10)
 
 3
+
+807.10
+Art. 1413) Le département est chargé de veiller à l'exécution du présent
+règlement.
+Règlement approuvé par le Conseil fédéral le 20 mars 1979.
+
+13)
+
+4
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
