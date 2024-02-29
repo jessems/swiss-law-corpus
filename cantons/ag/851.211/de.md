@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.211"
 title: "Sozialhilfe- und Präventionsverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233164/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236390/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/49"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 851.211
 
 Sozialhilfe- und Präventionsverordnung (SPV)
-Vom 28. August 2002 (Stand 1. Januar 2024)
+Vom 28. August 2002 (Stand 1. März 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 10, 11 Abs. 2, 17 Abs. 2, 18 Abs. 1bis und 4, 19b Abs. 1, 19c Abs. 2,
@@ -136,6 +136,10 @@ zur Kostenübernahme bereits erbrachter Leistungen.
 5 Mit der Erteilung der Kostengutsprache kann die Sozialbehörde den Vorbehalt anbringen, dass Kosten nur in dem Umfang übernommen werden, als nicht die gesuchstellende Person oder Dritte dafür aufkommen. § 7 SPG bleibt vorbehalten. Zur Geltendmachung der Kostenübernahme hat die gesuchstellende Person oder ihre bevollmächtigte Vertretung in diesem Fall der Sozialbehörde den Nachweis zu erbringen,
 dass ihre eigenen Mittel beziehungsweise die Leistungen Dritter nicht ausreichen.
 § 10
+
+Bemessung; Ausnahmen und Präzisierungen zu den SKOS-Richtlinien
+(§ 10 SPG) *
+
 1…*
 2…*
 2bis … *
@@ -144,13 +148,6 @@ dass ihre eigenen Mittel beziehungsweise die Leistungen Dritter nicht ausreichen
 …*
 
 4…*
-
-4
-
-Bemessung; Ausnahmen und Präzisierungen zu den SKOS-Richtlinien
-(§ 10 SPG) *
-
-851.211
 5 Es gelten folgende Ausnahmen von den SKOS-Richtlinien: *
 
 a)
@@ -159,7 +156,11 @@ Die Finanzierung der Kosten von Urlaubs- oder Erholungsaufenthalten erfolgt
 in der Regel über Fonds und Stiftungen.
 b) * Die in den SKOS-Richtlinien vorgesehene automatische Teuerungsanpassung
 kommt nicht zur Anwendung.
+4
+
+851.211
 c)
+
 Sofern die Benützung eines Motorfahrzeuges nicht beruflich oder krankheitsbedingt zwingend erforderlich ist, werden die Betriebskosten in Abzug gebracht. Liegen solche Gründe vor, entfällt der Abzug. Ein durch Dritte zur Verfügung gestelltes Motorfahrzeug gilt als Naturalleistung, die ohne Vorliegen
 der erwähnten zwingenden Gründe als eigene Mittel angerechnet wird.
 d) * …
@@ -185,6 +186,13 @@ Personen in gleicher Wohn- und Lebensgemeinschaft; eheähnliche
 Beziehung
 1 Einer unterstützten Person, die in einer stabilen, eheähnlichen Beziehung lebt, werden die finanziellen Mittel der Partnerin oder des Partners ganz oder teilweise angerechnet, sofern nicht glaubhaft gemacht werden kann, dass die Beziehung keinen eheähnlichen Charakter aufweist. Beim Umfang der anzurechnenden finanziellen Mittel
 ist den konkreten Umständen, insbesondere bestehenden Verpflichtungen, angemessen Rechnung zu tragen.
+2 Eine stabile, eheähnliche Beziehung ist anzunehmen, wenn
+a) * seit mindestens 2 Jahren ein gemeinsamer Haushalt geführt wird, oder
+b)
+ein gemeinsames Kind oder gemeinsame Kinder da sind, oder
+c)
+auf Grund anderer konkreter Umstände eine enge und dauerhafte Beziehung
+anzunehmen ist, der in ihren Wirkungen eheähnlicher Charakter zukommt.
 
 1)
 
@@ -193,22 +201,13 @@ SR 831.30
 5
 
 851.211
-2 Eine stabile, eheähnliche Beziehung ist anzunehmen, wenn
-
-a) * seit mindestens 2 Jahren ein gemeinsamer Haushalt geführt wird, oder
-b)
-ein gemeinsames Kind oder gemeinsame Kinder da sind, oder
-c)
-auf Grund anderer konkreter Umstände eine enge und dauerhafte Beziehung
-anzunehmen ist, der in ihren Wirkungen eheähnlicher Charakter zukommt.
 § 13
 Entschädigung für die Haushaltsführung *
 1 Ist eine in Wohn- und Lebensgemeinschaft lebende unterstützte Person in der
 Lage, den Haushalt für eine oder mehrere Personen, die nicht unterstützt werden, zu
 führen, wird ihr ein Betrag als Haushaltsentschädigung – ungeachtet einer effektiven
 Auszahlung – als eigene Mittel angerechnet. *
-2
-Die Berechnung des Betrags für die Entschädigung für die Haushaltsführung richtet
+2 Die Berechnung des Betrags für die Entschädigung für die Haushaltsführung richtet
 sich nach den SKOS-Richtlinien. Bei der Bemessung der Entschädigung ist die finanzielle Leistungsfähigkeit der nicht unterstützten Person und die erwartete Arbeitsleistung zu berücksichtigen. *
 3 Übernimmt die unterstützte Person zusätzlich die Betreuung von einem oder mehreren Kindern der nicht unterstützten Person, ist der Betrag an die unterstützte Person
 im Rahmen der finanziellen Leistungsfähigkeit mindestens zu verdoppeln. *
@@ -229,6 +228,11 @@ die obligatorische Krankenpflegeversicherung.
 Der den Richtwert übersteigende Betrag kann mit laufenden Leistungen verrechnet
 werden.
 3 In begründeten Fällen kann vom Richtwert abgewichen werden.
+§ 15b * Wohnungsmietzins
+1 Die Gemeinden legen als Richtwert des in der Sozialhilfe maximal zu übernehmenden Wohnungsmietzinses Mietzinsrichtlinien fest. Diese berücksichtigen die Grösse
+des Haushalts und orientieren sich am ortsüblichen günstigen Mietzins.
+2 Die Richtlinien sind periodisch zu überprüfen.
+3 In begründeten Fällen kann vom Richtwert abgewichen werden.
 
 1)
 
@@ -237,11 +241,6 @@ werden.
 SAR 837.211
 
 851.211
-§ 15b * Wohnungsmietzins
-1 Die Gemeinden legen als Richtwert des in der Sozialhilfe maximal zu übernehmenden Wohnungsmietzinses Mietzinsrichtlinien fest. Diese berücksichtigen die Grösse
-des Haushalts und orientieren sich am ortsüblichen günstigen Mietzins.
-2 Die Richtlinien sind periodisch zu überprüfen.
-3 In begründeten Fällen kann vom Richtwert abgewichen werden.
 § 16
 Therapieeinrichtungen (§ 15 SPG); Kostengutspracheverfahren
 1 Das Gesuch um Kostengutsprache erfolgt schriftlich und muss sämtliche zur Beurteilung der Kostenübernahme des Aufenthalts in einer Therapieeinrichtung erforderlichen Angaben über die persönlichen und wirtschaftlichen Verhältnisse samt den
@@ -263,17 +262,19 @@ mehrere Bewilligungsvoraussetzungen gemäss § 15 Abs. 2 SPG nicht mehr erfüllt
 sind.
 3 Das Departement Gesundheit und Soziales führt eine Liste der anerkannten Therapieeinrichtungen und berät die zuständigen Behörden.
 4 Zuständig für die Anerkennung im Einzelfalls gemäss § 15 Abs. 4 SPG ist das Departement Gesundheit und Soziales.
-
-7
-
-851.211
 § 17a * Unterbringung, Unterstützung und Betreuung; Abweichungen von den Zuständigkeiten gemäss § 17a SPG
 1 Von der Zuständigkeit des Kantons gemäss § 17a Abs. 1 SPG kann im Einzelfall abgewichen werden, insbesondere
 a)
 zur Zusammenführung von Familienmitgliedern mit unterschiedlichem Aufenthaltsstatus,
 b)
 wenn der Aufenthalt in der Gemeinde aus schulischen Gründen angezeigt ist.
-2 Von der Zuständigkeit der Gemeinde gemäss § 17a Abs. 2 SPG kann im Einzelfall abgewichen werden, insbesondere
+
+7
+
+851.211
+2 Von der Zuständigkeit der Gemeinde gemäss § 17a Abs. 2 SPG kann im Einzel-
+
+fall abgewichen werden, insbesondere
 a)
 wenn der Bund dem Kanton Personen zuweist, die bereits ein Aufenthaltsrecht
 haben,
@@ -295,17 +296,18 @@ eingeräumt.
 4 In Ausnahmefällen, insbesondere zur Unterbringung von Familien oder auf ausdrücklichen Wunsch der Gemeinde, können Zuweisungen auch über der Aufnahmequote erfolgen. Die Gemeinde ist vorgängig anzuhören.
 § 17d * Kostenpauschale für Ersatzvornahmen
 1 Die Kostenpauschale für Ersatzvornahmen beträgt Fr. 90.– pro Person und Tag. *
+§ 17e * Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und vorläufig Aufgenommene (§ 17 SPG); Bemessung
+1 Für den tatsächlichen Anwesenheitstag in der Unterkunft beträgt der Ansatz für die
+Verpflegung:
+a) * für Erwachsene sowie Jugendliche ab vollendetem 16. Altersjahr Fr. 8.50
+b) * für Kinder bis zum vollendeten 16. Altersjahr Fr. 8.–
+c) * …
 
 8
 
 851.211
-§ 17e * Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und vorläufig Aufgenommene (§ 17 SPG); Bemessung
-1 Für den tatsächlichen Anwesenheitstag in der Unterkunft beträgt der Ansatz für die
-Verpflegung:
-a) * für Erwachsene sowie Jugendliche ab vollendetem 16. Altersjahr Fr. 8.–
-b) * für Kinder bis zum vollendeten 16. Altersjahr Fr. 7.50
-c) * …
 2 Erwachsene, Jugendliche und Kinder ab vollendetem 6. Altersjahr erhalten darüber
+
 hinaus ein Taschengeld von Fr. 1.– pro tatsächlichem Anwesenheitstag.
 3 Notwendige Bekleidung wird als Sachleistung gewährt oder es wird ein Kleidergeld
 von Fr. 60.– pro Quartal und Person ausgerichtet.
@@ -762,8 +764,8 @@ unter
 851.211
 1bis Bei der Berechnung der Grenzbeträge ist von folgenden Referenzbeträgen auszu-
 
-gehen (Indexstand September 2018 von 101,9 Punkten; Basis Dezember 2015 =
-100,0 Punkte): *
+gehen (Indexstand September 2018 von 101,9 Punkten; Basis Dezember 2015 = 100,0
+Punkte): *
 a)
 Beim nicht unterhaltsbeitragspflichtigen, alleinstehenden Elternteil:
 1.
@@ -2208,6 +2210,8 @@ Anhang 1
 18.10.2023
 18.10.2023
 18.10.2023
+24.01.2024
+24.01.2024
 
 01.01.2024
 01.01.2024
@@ -2234,6 +2238,8 @@ Anhang 1
 01.01.2024
 01.01.2024
 01.01.2024
+01.03.2024
+01.03.2024
 
 Ingress
 § 19f
@@ -2260,6 +2266,8 @@ Ingress
 § 41
 § 41a
 § 41c
+§ 17e Abs. 1, lit. a)
+§ 17e Abs. 1, lit. b)
 
 32
 
@@ -2317,6 +2325,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
 
 AGS Fundstelle
 2022/12-10
@@ -2372,6 +2382,8 @@ AGS Fundstelle
 2023/10-14
 2023/10-14
 2023/10-14
+2024/01-12
+2024/01-12
 
 851.211
 Änderungstabelle - Nach Paragraph
@@ -2432,14 +2444,14 @@ Ingress
 § 17d Abs. 1
 § 17e
 § 17e Abs. 1, lit. a)
+§ 17e Abs. 1, lit. a)
+§ 17e Abs. 1, lit. b)
 § 17e Abs. 1, lit. b)
 § 17e Abs. 1, lit. b)
 § 17e Abs. 1, lit. c)
 § 17f
 § 17f Abs. 2, lit. c)
 § 17f Abs. 2, lit. c)
-§ 17f Abs. 2, lit. c), 1.
-§ 17f Abs. 2, lit. c), 1.
 
 Beschluss
 07.05.2008
@@ -2498,12 +2510,12 @@ Beschluss
 16.01.2019
 04.11.2015
 08.11.2017
+24.01.2024
 08.11.2017
 16.02.2022
+24.01.2024
 16.02.2022
 04.11.2015
-08.11.2017
-12.05.2021
 08.11.2017
 12.05.2021
 
@@ -2564,12 +2576,12 @@ Inkrafttreten
 01.03.2019
 01.01.2016
 01.01.2018
+01.03.2024
 01.01.2018
 01.05.2022
+01.03.2024
 01.05.2022
 01.01.2016
-01.01.2018
-01.07.2021
 01.01.2018
 01.07.2021
 
@@ -2632,11 +2644,11 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 geändert
-geändert
-eingefügt
 geändert
 
 AGS Fundstelle
@@ -2696,12 +2708,12 @@ AGS Fundstelle
 2019/1-06
 2015/6-23
 2017/9-26
+2024/01-12
 2017/9-26
 2022/10-07
+2024/01-12
 2022/10-07
 2015/6-23
-2017/9-26
-2021/07-09
 2017/9-26
 2021/07-09
 
@@ -2709,6 +2721,8 @@ AGS Fundstelle
 
 851.211
 Element
+§ 17f Abs. 2, lit. c), 1.
+§ 17f Abs. 2, lit. c), 1.
 § 17f Abs. 2, lit. c), 2.
 § 17f Abs. 2, lit. c), 2.
 § 17f Abs. 2, lit. c), 3.
@@ -2774,12 +2788,12 @@ Element
 § 21 Abs. 1
 § 21 Abs. 1bis
 § 21 Abs. 1ter
-§ 21 Abs. 1quater
-§ 21 Abs. 3
 
 34
 
 Beschluss
+08.11.2017
+12.05.2021
 08.11.2017
 12.05.2021
 08.11.2017
@@ -2845,10 +2859,10 @@ Beschluss
 22.11.2006
 22.11.2006
 22.11.2006
-22.11.2006
-26.05.2004
 
 Inkrafttreten
+01.01.2018
+01.07.2021
 01.01.2018
 01.07.2021
 01.01.2018
@@ -2914,13 +2928,13 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2007
-01.07.2004
 
 Änderung
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -2983,10 +2997,10 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
-eingefügt
-aufgehoben
 
 AGS Fundstelle
+2017/9-26
+2021/07-09
 2017/9-26
 2021/07-09
 2017/9-26
@@ -3052,11 +3066,11 @@ AGS Fundstelle
 2006 S. 306
 2006 S. 306
 2006 S. 306
-2006 S. 306
-2004 S. 79
 
 851.211
 Element
+§ 21 Abs. 1quater
+§ 21 Abs. 3
 § 21 Abs. 4
 § 21a
 § 21b
@@ -3122,10 +3136,10 @@ Element
 § 30a Abs. 6
 § 30a Abs. 7
 § 31a
-§ 31a Abs. 1, lit. c)
-§ 32
 
 Beschluss
+22.11.2006
+26.05.2004
 26.05.2004
 22.11.2006
 26.05.2004
@@ -3191,10 +3205,10 @@ Beschluss
 22.06.2022
 18.10.2017
 25.05.2011
-16.11.2011
-21.06.2017
 
 Inkrafttreten
+01.01.2007
+01.07.2004
 01.07.2004
 01.01.2007
 01.07.2004
@@ -3260,10 +3274,10 @@ Inkrafttreten
 01.01.2023
 01.01.2018
 01.07.2011
-01.01.2012
-31.12.2017
 
 Änderung
+eingefügt
+aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
@@ -3329,10 +3343,10 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
-eingefügt
-Titel geändert
 
 AGS Fundstelle
+2006 S. 306
+2004 S. 79
 2004 S. 79
 2006 S. 306
 2004 S. 79
@@ -3398,13 +3412,13 @@ AGS Fundstelle
 2022/13-01
 2017/9-19
 2011/3-36
-2011/6-28
-2017/9-08
 
 35
 
 851.211
 Element
+§ 31a Abs. 1, lit. c)
+§ 32
 § 32 Abs. 1
 § 32 Abs. 1
 § 32 Abs. 1
@@ -3457,6 +3471,8 @@ Element
 Anhang 1
 
 Beschluss
+16.11.2011
+21.06.2017
 30.05.2012
 21.06.2017
 22.06.2022
@@ -3509,6 +3525,8 @@ Beschluss
 23.11.2016
 
 Inkrafttreten
+01.01.2012
+31.12.2017
 01.01.2013
 31.12.2017
 01.01.2023
@@ -3575,6 +3593,8 @@ Anhang 1
 36
 
 Änderung
+eingefügt
+Titel geändert
 geändert
 geändert
 geändert
@@ -3629,6 +3649,8 @@ Name und Inhalt geändert
 Name und Inhalt geändert
 
 AGS Fundstelle
+2011/6-28
+2017/9-08
 2012/6-07
 2017/9-08
 2022/13-01
