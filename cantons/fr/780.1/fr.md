@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "780.1"
 title: "Mobilitätsgesetz"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224285/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236402/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5988"
 format: "pdf"
 ---
 
 780.1
 Loi sur la mobilité (LMob)
-du 05.11.2021 (version entrée en vigueur le 01.01.2023)
+du 05.11.2021 (version entrée en vigueur le 01.03.2024)
 
 Le Grand Conseil du canton de Fribourg
 Vu la Constitution du canton de Fribourg du 16 mai 2004 (Cst.), notamment
@@ -1202,7 +1202,7 @@ pas été mis à l'enquête.
 Art. 88
 Zones réservées – Contenu
 1
-En vue d'assurer la libre disposition des terrains nécessaires à la construction d'une infrastructure de mobilité, la Direction, respectivement la commune sur préavis favorable de la Direction, peut établir des plans de zones réservées.
+En vue d'assurer la libre disposition des terrains nécessaires à la construction d'une infrastructure de mobilité, la Direction, respectivement la commune sur préavis favorable de la Direction, peut déterminer des zones réservées.
 2
 Dans les zones réservées, aucune construction nouvelle, aucune transformation augmentant la valeur des bâtiments ou des fonds ne peut être faite sans
 l'autorisation de la Direction, s'il s'agit d'une infrastructure de mobilité dont le
@@ -1215,13 +1215,12 @@ s'ils ne nuisent pas à la fixation des limites de construction.
 Art. 89
 Zones réservées – Procédure
 1
-La fixation des zones réservées est rendue publique par publication dans la
-Feuille officielle et dépôt des plans au secrétariat des communes concernées
-où ils peuvent être consultés durant trente jours. Les propriétaires fonciers
-concernés sont informés par courrier séparé.
+La fixation des zones réservées est publiée dans la Feuille officielle du canton de Fribourg par la Direction. Les zones réservées peuvent être consultées
+dans le cadastre des restrictions de droit public à la propriété foncière. Les
+propriétaires fonciers concernés sont informés par courrier séparé.
 2
-Quiconque est touché par les plans peut faire opposition auprès de l'autorité
-qui a édicté les plans pendant la durée de l'enquête publique.
+Quiconque est touché par les zones réservées peut faire opposition auprès de
+l'autorité qui a édicté les plans pendant la durée de l'enquête publique.
 3
 L'autorité en charge du projet rend une décision sur les oppositions après
 avoir tenté la conciliation avec les opposants.
@@ -1242,6 +1241,9 @@ Les zones réservées deviennent caduques dès la mise à l'enquête d'un plan
 d'infrastructure de mobilité et, au plus tard, cinq ans après leur publication.
 2
 La Direction peut prolonger ce délai de trois ans pour justes motifs.
+3
+Les zones réservées caduques sont retirées du cadastre des restrictions de
+droit public à la propriété foncière.
 4.1.1.3
 
 Etablissement
@@ -1269,6 +1271,13 @@ e) un chemin de mobilité douce emprunté par une voie cyclable communale pour a
 L'organisme touristique officiel du canton établit le plan d'infrastructure de
 mobilité pour un chemin de mobilité douce dédié aux loisirs, en collaboration
 avec l'Etat et la commune.
+
+25
+
+780.1
+
+Mobilité – L
+
 Art. 92
 
 Infrastructures dédiées au transport public faisant partie intégrante de la route
@@ -1276,19 +1285,12 @@ Infrastructures dédiées au transport public faisant partie intégrante de la r
 Le commanditaire de l'offre en transport public est compétent pour établir le
 plan d'infrastructure de mobilité pour une infrastructure dédiée au transport
 public faisant partie intégrante d'une route.
-25
-
-780.1
-
-Mobilité – L
-
+2
 Lorsque l'Etat co-commande les prestations avec la Confédération ou une
 autre collectivité publique, il est considéré comme le commanditaire.
 3
 Le plan d'infrastructure de mobilité pour la construction d'un arrêt de bus
 sur route communale est de la compétence de la commune.
-2
-
 Art. 93
 Autres infrastructures dédiées au transport public
 1
@@ -1318,7 +1320,6 @@ plans du projet et de réalisation doivent être coordonnés.
 La Direction peut notamment définir une procédure directrice qui englobe
 l'ensemble du projet ainsi qu'une autorité directrice chargée de gérer la procédure et le projet. S'il s'agit d'infrastructures de mobilité cantonales, c'est en
 principe l'Etat qui est en charge.
-
 26
 
 780.1
@@ -1496,7 +1497,8 @@ territoire et les constructions.
 Art. 108 Actes authentiques
 1
 Les actes authentiques nécessaires aux acquisitions de gré à gré peuvent être
-reçus par un ou une géomètre officiel-le dans la forme prévue par la législation sur la mensuration officielle aux deux conditions suivantes:
+reçus par un ou une ingénieur-e géomètre officiel-le dans la forme prévue par
+la législation sur la mensuration officielle aux deux conditions suivantes:
 a) ils ont trait à l'acquisition de terrains par une collectivité publique pour
 la construction ou le réaménagement d'infrastructures de mobilité; et
 
@@ -1523,8 +1525,7 @@ au registre foncier.
 2
 La mention est inscrite sur réquisition de la collectivité publique.
 3
-La mention est radiée d'office par le conservateur au moment du transfert de
-propriété déposé par le géomètre officiel.
+La mention est radiée d'office par le conservateur ou la conservatrice au moment du transfert de propriété déposé par l'ingénieur-e géomètre officiel-le.
 Art. 110 Expropriation
 1
 Par l'approbation du plan d'infrastructure de mobilité, les surfaces délimitées
@@ -2834,41 +2835,101 @@ Adoption
 Elément touché
 
 05.11.2021
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
 
 Acte
+Art. 88 al. 1
+Art. 89 al. 1
+Art. 89 al. 2
+Art. 90 al. 3
+Art. 108 al. 1
+Art. 109 al. 3
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
 
 Entrée en
 vigueur
 01.01.2023
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2023
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
 
 Source (ROF depuis 2002)
 
 2021_147
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 88 al. 1
+Art. 89 al. 1
+Art. 89 al. 2
+Art. 90 al. 3
+Art. 108 al. 1
+Art. 109 al. 3
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
 
 Adoption
 05.11.2021
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
 
 60
 
 2021_147
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
 
 Carte de synthèse
 
