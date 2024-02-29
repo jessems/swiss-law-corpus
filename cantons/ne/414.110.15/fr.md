@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15"
 title: "Règlement concernant la filière CFC de commerce modèle i (intégré) en école à plein temps"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208652/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238563/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11303"
 format: "pdf"
 ---
@@ -19,20 +19,19 @@ concernant la filière CFC de commerce modèle i (intégré)
 en école à plein temps
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports,
-vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
-20021);
+vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 20021);
 vu le règlement d'apprentissage et d'examen de fin d'apprentissage pour la
 formation Employé de commerce, formation élargie, du 24 janvier 2003;
-vu les directives concernant l'organisation de la formation professionnelle
-initiale et de la procédure de qualification au sein des écoles de commerce,
-68200, du 26 novembre 2009;
+vu les directives concernant l'organisation de la formation professionnelle initiale
+et de la procédure de qualification au sein des écoles de commerce, 68200, du
+26 novembre 2009;
 vu la loi cantonale sur la formation professionnelle (LFP), du 22 février 20052);
-vu le règlement d'application de la loi sur la formation professionnelle (RFP),
-du 16 août 20063);
+vu le règlement d'application de la loi sur la formation professionnelle (RFP), du
+16 août 20063);
 sur la proposition du service des formations postobligatoires,
 arrête:
 
@@ -45,8 +44,7 @@ modèle i, formation élargie.
 2
 
 Ce titre est complété par un certificat cantonal d'études commerciales délivré
-par l'école. Ce certificat mentionne les branches suivies et leur dotation
-horaire.
+par l'école. Ce certificat mentionne les branches suivies et leur dotation horaire.
 
 CHAPITRE PREMIER
 Admission
@@ -58,10 +56,10 @@ provenant:
 – de la section de maturité qui sont promus en fin d'année scolaire;
 – de la section moderne qui remplissent les conditions de promotion au terme
 du premier semestre de 11e année avec un total de 18 points au moins en
-français, allemand, anglais ou italien et mathématiques et sont promus en
-fin d'année scolaire;
-– de la section moderne qui ont réussi l'examen d'admission et sont promus
-en fin de 11e année;
+français, allemand, anglais ou italien et mathématiques et sont promus en fin
+d'année scolaire;
+– de la section moderne qui ont réussi l'examen d'admission et sont promus en
+fin de 11e année;
 
 1)
 2)
@@ -77,10 +75,10 @@ Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1er
 
 414.110.15
 – de la section préprofessionnelle qui ont réussi l'examen d'admission et sont
-promus en fin de 11e année avec un total de 20 points en français,
-allemand, anglais et mathématiques;
-– de la section préprofessionnelle qui ont réussi l'examen d'admission en
-filière maturité professionnelle et sont promus en fin de 11e année;
+promus en fin de 11e année avec un total de 20 points en français, allemand,
+anglais et mathématiques;
+– de la section préprofessionnelle qui ont réussi l'examen d'admission en filière
+maturité professionnelle et sont promus en fin de 11e année;
 – d'une classe de raccordement reconnue et qui sont promus en fin d'année
 scolaire.
 Examen
@@ -99,28 +97,28 @@ Admission
 conditionnelle
 
 Art. 46) 1Sont admis conditionnellement les élèves provenant de la section
-préprofessionnelle qui ont réussi l'examen d'admission, mais sont promus en
-fin de 11e année avec un total de moins de 20 points en français, allemand,
-anglais et mathématiques.
+préprofessionnelle qui ont réussi l'examen d'admission, mais sont promus en fin
+de 11e année avec un total de moins de 20 points en français, allemand, anglais
+et mathématiques.
 2
 
 En cas d'admission conditionnelle, les élèves doivent remplir les conditions de
-promotion au terme du premier semestre d'enseignement. Dans le cas
-contraire, l'admission régulière peut être refusée et l'élève doit quitter la filière.
+promotion au terme du premier semestre d'enseignement. Dans le cas contraire,
+l'admission régulière peut être refusée et l'élève doit quitter la filière.
 Autres
 provenances
 
-Art. 5 1Les élèves provenant d'une école officielle d'un autre canton sont
-admis en qualité d'élèves réguliers s'ils satisfont aux conditions d'entrée dans
-une filière identique du canton concerné. Demeurent réservés les accords
+Art. 5 1Les élèves provenant d'une école officielle d'un autre canton sont admis
+en qualité d'élèves réguliers s'ils satisfont aux conditions d'entrée dans une
+filière identique du canton concerné. Demeurent réservés les accords
 particuliers entre cantons.
 2
 
-La direction examine les dossiers des élèves ne remplissant pas les
-conditions énoncées ci-dessus, mais pour lesquels une équivalence de niveau
-scolaire peut être reconnue. Les élèves peuvent être astreints à un examen
-d'admission. Dans ce cas, l'admission est conditionnelle. L'article 4, alinéa 2,
-ci-dessus est applicable.
+La direction examine les dossiers des élèves ne remplissant pas les conditions
+énoncées ci-dessus, mais pour lesquels une équivalence de niveau scolaire
+peut être reconnue. Les élèves peuvent être astreints à un examen d'admission.
+Dans ce cas, l'admission est conditionnelle. L'article 4, alinéa 2, ci-dessus est
+applicable.
 3
 
 La direction peut admettre des candidats en 2e ou 3e année, sur présentation
@@ -136,12 +134,9 @@ Art. 7 1La direction peut dans certains cas (échanges scolaires, par exemple)
 admettre des élèves en qualité d'auditeurs.
 2
 
-Les auditeurs sont astreints aux mêmes obligations que les élèves réguliers.
-La direction peut en tout temps exclure la personne dont le comportement ou
-le travail ne donnerait pas satisfaction.
-3
-
-Les auditeurs doivent en principe s'acquitter d'une taxe.
+Les auditeurs sont astreints aux mêmes obligations que les élèves réguliers. La
+direction peut en tout temps exclure la personne dont le comportement ou le
+travail ne donnerait pas satisfaction.
 
 5)
 6)
@@ -152,11 +147,15 @@ Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1er
 Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1er août 2011
 
 414.110.15
+3
+
+Les auditeurs doivent en principe s'acquitter d'une taxe.
+
 Clause d'âge
 
-Art. 8 En règle générale, les élèves et auditeurs dont l'âge dépasse de plus
-de deux ans la norme reconnue pour un degré scolaire déterminé ne peuvent
-être admis. La direction étudie et juge chaque cas pour lui-même.
+Art. 8 En règle générale, les élèves et auditeurs dont l'âge dépasse de plus de
+deux ans la norme reconnue pour un degré scolaire déterminé ne peuvent être
+admis. La direction étudie et juge chaque cas pour lui-même.
 
 Passerelles
 
@@ -165,18 +164,18 @@ formation est possible.
 2
 
 Des passerelles entre les différentes formations sont possibles, pour autant
-qu'elles respectent les directives du Département de la formation, de la
-digitalisation et des sports8) (ci-après: le département) et du service des
+qu'elles respectent les directives du Département de la formation, des finances
+et de la digitalisation (DFFD)8) (ci-après: le département) et du service des
 formations postobligatoires et de l'orientation (ci-après: le service).
 3
 
-Tout passage doit recevoir l'aval de la direction et du service. La mise à
-niveau que le transfert implique est placée sous la responsabilité de la
-personne en formation.
+Tout passage doit recevoir l'aval de la direction et du service. La mise à niveau
+que le transfert implique est placée sous la responsabilité de la personne en
+formation.
 4
 
-Un passage dans le cadre de la formation professionnelle nécessite l'accord
-du service. Une admission au-delà du début de 2e année n'est pas possible.
+Un passage dans le cadre de la formation professionnelle nécessite l'accord du
+service. Une admission au-delà du début de 2e année n'est pas possible.
 
 CHAPITRE 2
 Droits et obligations des élèves
@@ -210,8 +209,8 @@ mesures disciplinaires peuvent être prises (avertissement, suspension,
 exclusion).
 3
 
-Les modalités de gestion des absences sont fixées dans des directives
-arrêtées par la direction de l'école.
+Les modalités de gestion des absences sont fixées dans des directives arrêtées
+par la direction de l'école.
 Dispenses
 
 Art. 12 1La direction peut dispenser de cours supplémentaires ne figurant pas
@@ -223,10 +222,7 @@ La direction peut dispenser de certains cours les élèves pouvant justifier de
 connaissances étendues dans une ou plusieurs branches figurant au plan
 d'études. Les élèves au bénéfice d'une telle dispense sont néanmoins astreints
 aux épreuves d'évaluation.
-3
 
-Le service, sur préavis de l'école, peut accorder une dispense d'enseignement
-et d'examen aux élèves ayant un titre reconnu ou un cursus scolaire attesté.
 7)
 
 8)
@@ -235,13 +231,17 @@ Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 e
 A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 er décembre 2013
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 3
 
 414.110.15
+3
+
+Le service, sur préavis de l'école, peut accorder une dispense d'enseignement
+et d'examen aux élèves ayant un titre reconnu ou un cursus scolaire attesté.
 4
 
 Les modalités d'obtention d'une dispense sont fixées dans des directives
@@ -309,8 +309,8 @@ Combinaisons de
 notes
 
 Art. 18 Quand la note semestrielle ou annuelle est la combinaison des
-moyennes semestrielles ou annuelles de plusieurs disciplines, la pondération
-de la moyenne des disciplines se fait au prorata du nombre de périodes
+moyennes semestrielles ou annuelles de plusieurs disciplines, la pondération de
+la moyenne des disciplines se fait au prorata du nombre de périodes
 enseignées.
 
 Moyenne générale Art. 19
@@ -319,14 +319,15 @@ Moyenne générale Art. 19
 
 La moyenne générale est la moyenne des notes des disciplines
 concernées.
-2
-
-Elle se calcule au centième et est arrondie au dixième supérieur à partir de
-cinq centièmes.
 
 4
 
 414.110.15
+2
+
+Elle se calcule au centième et est arrondie au dixième supérieur à partir de cinq
+centièmes.
+
 CHAPITRE 4
 Conditions de promotion
 Branches
@@ -380,13 +381,9 @@ circonstances indépendantes de sa volonté.
 2
 
 L'élève au bénéfice d'une promotion conditionnelle doit remplir les conditions
-de promotion à la fin du premier semestre. Si tel n'est pas le cas, il retourne
-dans une classe du degré inférieur ou quitte la formation.
-Pouvoir de
-décision
+de promotion à la fin du premier semestre. Si tel n'est pas le cas, il retourne dans
+une classe du degré inférieur ou quitte la formation.
 
-Art. 23 Sur préavis du conseil de classe, la direction décide de la promotion
-ou de la non-promotion en se référant au présent règlement.
 9)
 
 Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
@@ -394,12 +391,18 @@ Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
 5
 
 414.110.15
+Pouvoir de
+décision
+
+Art. 23 Sur préavis du conseil de classe, la direction décide de la promotion ou
+de la non-promotion en se référant au présent règlement.
+
 Répétition d'une
 classe
 
-Art. 24 1La répétition successive de la 1ère et de la 2e année n'est pas
-autorisée. En cas d'échec, la 3e année peut être répétée. Une année scolaire
-ne peut être répétée plus d'une fois.
+Art. 24 1La répétition successive de la 1ère et de la 2e année n'est pas autorisée.
+En cas d'échec, la 3e année peut être répétée. Une année scolaire ne peut être
+répétée plus d'une fois.
 2
 
 La répétition d'une classe peut être refusée lorsque l'échec est dû à des
@@ -410,9 +413,9 @@ chaque cas.
 
 L'année scolaire interrompue avant le 31 décembre n'est pas considérée
 comme un échec. Dans la mesure où cette interruption intervient après cette
-date, qu'elle est due à des circonstances indépendantes de la volonté de
-l'élève (maladie, accident, etc.) et qu'elle est attestée médicalement, la
-direction peut déroger à la règle ci-devant.
+date, qu'elle est due à des circonstances indépendantes de la volonté de l'élève
+(maladie, accident, etc.) et qu'elle est attestée médicalement, la direction peut
+déroger à la règle ci-devant.
 4
 
 Au cours du cursus, une seule interruption des études avant le 31 décembre
@@ -420,9 +423,8 @@ est possible.
 Promotion en cas
 de répétition
 
-Art. 25 1Un élève qui répète la 1ère ou la 2e année doit satisfaire aux
-conditions de promotion dès la fin du premier semestre de l'année de
-répétition.
+Art. 25 1Un élève qui répète la 1ère ou la 2e année doit satisfaire aux conditions
+de promotion dès la fin du premier semestre de l'année de répétition.
 2
 
 Si ces conditions ne sont pas remplies, l'élève doit quitter la filière.
@@ -435,7 +437,9 @@ en considération
 
 Art. 26 Pour le CFC de commerce sont pris en compte les résultats suivants:
 a) partie pratique intégrée:
-- branche 1
+-
+
+branche 1
 
 STA
 
@@ -443,7 +447,9 @@ STA
 2e et 3e année de
 formation
 
-- branche 2
+-
+
+branche 2
 
 UF
 
@@ -453,84 +459,110 @@ formation
 
 branche 3:
 
-situations
-et
-cas
-pratiques examen écrit
+situations et cas pratiques
+examen écrit
 
 branche 4:
 
-situations
-professionnelles
+situations professionnelles
 examen oral
 
-- branche 1
+b) partie scolaire:
+
+6
+
+-
+
+branche 1
 
 ICA
 
 note d'examen écrit et
 note d'école
 
-- branche 2
+-
+
+branche 2
 
 E&S1
 
 examen écrit
 
-- branche 3
+-
+
+branche 3
 
 E&S2
 
 examen écrit
 
-- branche 4
+-
+
+branche 4
 
 E&S3
 
 note d'école
 
-- branche 5
+-
+
+branche 5
 
 français
 
 examen écrit et oral et
 note d'école
 
-b) partie scolaire:
-
-6
-
 414.110.15
-- branche 6
+-
+
+branche 6
 
 allemand ou italien
 
 examen écrit et oral et
 note d'école
 
-- branche 7
+-
+
+branche 7
 
 anglais
 
 examen écrit et oral et
 note d'école
 
-- branche 8
+-
 
-unités d'enseignement note d'école
-et travail autonome
+branche 8
+
+unités d'enseignement et
+travail autonome
+
+note d'école
 
 c) branches du certificat cantonal d'études commerciales:
-- mathématiques
+
+Note d'école et
+d'examen
+
+-
+
+mathématiques
 
 examen écrit et note d'école
 
-- histoire et insti- examen oral et note d'école
-tutions politiques
-- géographie socio- note d'école
-économique
-Note d'école et
-d'examen
+-
+
+histoire et institutions politiques
+
+examen oral et note d'école
+
+-
+
+géographie socioéconomique
+
+note d'école
 
 Art. 27 1La note d'école correspond à la moyenne des moyennes annuelles
 des deux dernières années enseignées dans chaque branche.
@@ -559,8 +591,8 @@ Tout retrait avant ou pendant la session d'examens est considéré comme un
 
 En cas d'empêchement dû à la maladie ou à un accident de se présenter aux
 examens de la session ordinaire, le service peut autoriser les candidats à les
-passer lors d'une session spéciale. Un certificat médical est exigé. D'autres
-cas de force majeure peuvent être pris en considération.
+passer lors d'une session spéciale. Un certificat médical est exigé. D'autres cas
+de force majeure peuvent être pris en considération.
 4
 
 En règle générale, les élèves qui se présentent pour la 3e fois sont admis en
@@ -579,7 +611,9 @@ Note de CFC
 Art. 30 Dans chaque branche, la note finale du certificat est établie comme
 suit:
 a) partie pratique intégrée:
-- branche 1
+-
+
+branche 1
 
 STA
 
@@ -587,7 +621,9 @@ moyenne arrondie au dixième de
 l'évaluation de 2e et 3e année de
 formation
 
-- branche 2
+-
+
+branche 2
 
 UF
 
@@ -595,80 +631,96 @@ moyenne arrondie au dixième de
 l'évaluation de 2e et 3e année de
 formation
 
-- branche 3
+-
 
-situations et cas pratiques note
+branche 3
+
+situations et cas pratiques note d'examen
+
+-
+
+branche 4
+
+situations professionnelles note d'examen
+
 7
 
 414.110.15
-d'examen
-- branche 4
-
-situations professionnelles note
-d'examen
-
 b) partie scolaire:
 - branche 1
-ICA
 
 Notes du certificat
 cantonal d'études
 commerciales
 
-moyenne arrondie au dixième de la
-note d'examen et d'école
+ICA
 
-- branche 2
+moyenne arrondie au dixième de la note
+d'examen et d'école
+
+-
+
+branche 2
 
 E&S1
 
 note d'examen
 
-- branche 3
+-
+
+branche 3
 
 E&S2
 
 note d'examen
 
-- branche 4
+-
+
+branche 4
 
 E&S3
 
 note d'école
 
-- branche 5
+-
+
+branche 5
 
 français
 
-moyenne arrondie au dixième de la
-note d'examen et d'école
+moyenne arrondie au dixième de la note
+d'examen et d'école
 
-- branche 6
+-
 
-allemand ou
-italien
+branche 6
 
-moyenne arrondie au dixième de la
-note d'examen et d'école
+allemand ou italien
 
-- branche 7
+moyenne arrondie au dixième de la note
+d'examen et d'école
+
+-
+
+branche 7
 
 anglais
 
-moyenne arrondie au dixième de la
-note d'examen et d'école
+moyenne arrondie au dixième de la note
+d'examen et d'école
 
-- branche 8
+-
+
+branche 8
 
 unités
 d'enseignement et
-de travail
-autonome
+de travail autonome
 
 moyenne arrondie au dixième de la
-moyenne, comptée à double, arrondie
-au dixième de toutes les évaluations
-UE effectuées et de la note de travail
+moyenne, comptée à double, arrondie au
+dixième de toutes les évaluations UE
+effectuées et de la note de travail
 autonome arrondie au demi
 
 Art. 3110) Dans chaque branche la note finale du certificat est établie comme
@@ -716,29 +768,29 @@ b) pour la partie scolaire:
 4.0 doit être inférieure ou égale à 2.0;
 – ne pas avoir plus de deux moyennes de branche insuffisantes.
 
+Moyenne générale Art. 3411) La moyenne générale est calculée sur les trois branches du certificat
+du certificat
+cantonal d'études commerciales.
+d'études
+commerciales
+
 10)
+11)
 
 8
 
 Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1er décembre 2013
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 er décembre 2013
 
 414.110.15
-Moyenne générale Art. 3411) La moyenne générale est calculée
-du certificat
-certificat cantonal d'études commerciales.
-d'études
-commerciales
-
-sur les trois branches du
-
 Conditions de
 réussite du
 certificat cantonal
 d'études
 commerciales
 
-Art. 35 Pour obtenir le certificat cantonal d'études commerciales, les
-candidats doivent remplir les conditions cumulatives suivantes:
+Art. 35 Pour obtenir le certificat cantonal d'études commerciales, les candidats
+doivent remplir les conditions cumulatives suivantes:
 
 Répétition de
 l'examen CFC
@@ -759,16 +811,15 @@ Seules les branches du CFC insuffisantes doivent être répétées.
 3
 
 Pour les élèves répétant qui fréquentent durant deux semestres au moins
-l'école, seules les nouvelles notes d'école sont prises en compte. En cas de
-non-fréquentation scolaire, les notes acquises sont maintenues.
+l'école, seules les nouvelles notes d'école sont prises en compte. En cas de nonfréquentation scolaire, les notes acquises sont maintenues.
 4
 
 Si la note de branche "Unités d'enseignement et travail autonome" est
 insuffisante, la position insuffisante doit être répétée à l'école.
 5
 
-Si la partie pratique intégrée n'est pas suffisante, un examen de
-remplacement a lieu conformément aux directives.
+Si la partie pratique intégrée n'est pas suffisante, un examen de remplacement
+a lieu conformément aux directives.
 Articulation entre Art. 37 1L'élève qui réussit le certificat cantonal, mais n'obtient pas son CFC,
 le certificat
 doit répéter l'examen CFC selon l'article 36. Le certificat cantonal et le CFC lui
@@ -785,45 +836,45 @@ international de
 langue
 
 Art. 38 Les élèves qui sont titulaires d'un diplôme international de langue
-reconnu et obtenu avant ou durant la formation peuvent être dispensés de
-cours et/ou d'examen final s'ils respectent les directives du département.
+reconnu et obtenu avant ou durant la formation peuvent être dispensés de cours
+et/ou d'examen final s'ils respectent les directives du département.
 
 CHAPITRE 6
 Dispositions finales
 Recours
 
 Art. 39 Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours auprès du département, selon la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197912).
+faire l'objet d'un recours auprès du département, selon la loi sur la procédure et
+la juridiction administratives (LPJA), du 27 juin 197912).
 
 Abrogation
 
 Art. 40 Le présent règlement abroge:
-– le règlement des études, admission, promotion, examens, option diplôme
-de commerce (équivalent CFC) de l'Ecole du secteur tertiaire du Centre
+– le règlement des études, admission, promotion, examens, option diplôme de
+commerce (équivalent CFC) de l'Ecole du secteur tertiaire du Centre
 interrégional de formation des Montagnes neuchâteloises, du 16 janvier
 200613);
+– le règlement de la filière du diplôme de commerce, de la maturité
+professionnelle commerciale et de la classe de raccordement de l'Ecole
+supérieure de commerce du Lycée Jean-Piaget, du 2 juillet 201014).
 
-11)
+Entrée en vigueur
 
-Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 er décembre 2013
-RSN 152.130
-13) FO 2006 N° 6
 12)
+
+RSN 152.130
+FO 2006 N° 6
+14) FO 2010 N° 27
+13)
 
 9
 
 414.110.15
-– le règlement de la filière du diplôme de commerce, de la maturité
-professionnelle commerciale et de la classe de raccordement de l'Ecole
-supérieure de commerce du Lycée Jean-Piaget, du 2 juillet 201014).
-Entrée en vigueur
-
 Art. 4115) 1Le présent règlement entre en vigueur dès l'année scolaire 20112012. Il s'applique aux élèves qui entrent en 1ère année à ce moment-là.
 2
 
-Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
-Recueil systématique de la législation neuchâteloise.
+Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au Recueil
+systématique de la législation neuchâteloise.
 3
 
 Les élèves ayant débuté leur formation en août 2010 restent soumis à l'ancien
@@ -831,8 +882,8 @@ règlement.
 4
 
 A la rentrée 2011-2012 sont admis les élèves de la section préprofessionnelle
-qui ont réussi l'examen d'admission et sont promus en fin de 11e année avec
-un total de 15 points en français, mathématiques et allemand.
+qui ont réussi l'examen d'admission et sont promus en fin de 11e année avec un
+total de 15 points en français, mathématiques et allemand.
 
 CHAPITRE 716)
 Dispositions liées à la suppression de la filière
@@ -847,8 +898,8 @@ Dès la rentrée 2020-2021, la filière est supprimée.
 
 2
 
-Dès la rentrée scolaire 2015-2016, il n'y a plus d'admission possible dans
-cette filière.
+Dès la rentrée scolaire 2015-2016, il n'y a plus d'admission possible dans cette
+filière.
 Promotion en fin
 d'année scolaire
 2014-2015
@@ -880,26 +931,6 @@ et 2019-2020
 Art. 4520) 1En dérogation aux articles 20 et suivants ci-dessus, la troisième
 année de formation pourra être répétée, mais dans un cadre particulier défini
 par la direction d'école.
-
-14)
-
-FO 2010 N° 27
-Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1er août 2011
-16) Introduit par A du 1er juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire
-2015-2016
-17) Introduit par A du 1er juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire
-2015-2016
-18) Introduit par A du 1er juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire
-2015-2016
-19) Introduit par A du 1er juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire
-2015-2016
-20) Introduit par A du 1er juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire
-2015-2016
-15)
-
-10
-
-414.110.15
 2
 
 Un cursus sur mesure sera proposé avec une intégration dans les filières
@@ -910,5 +941,18 @@ Practime sera également mis sur pied.
 
 L'élève qui doit répéter son examen CFC pour la 3ème fois, n'est plus sous
 contrat de formation et doit s'acquitter des frais d'examen.
+15)
+
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1er août 2011
+Introduit par A du 1er juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire 20152016
+17) Introduit par A du 1er juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire 20152016
+18) Introduit par A du 1er juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire 20152016
+19) Introduit par A du 1er juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire 20152016
+20) Introduit par A du 1er juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire 20152016
+16)
+
+10
+
+414.110.15
 
 11
