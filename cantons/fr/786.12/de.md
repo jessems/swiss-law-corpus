@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "786.12"
 title: "Verordnung über unbemannte Luftfahrzeuge mit einem Gewicht von weniger als 30 kg"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/786.12/versions/7365/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/786.12/versions/7976/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33761"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über unbemannte Luftfahrzeuge mit einem Gewicht von weniger als 30 k
 
 (LfzV)
 
-vom 14.12.2021 (Fassung in Kraft getreten am 01.02.2022)
+vom 14.12.2021 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -142,7 +142,7 @@ beschliesst:
 
 - a) das Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW);
 - b) das Amt für Archäologie des Kantons Freiburg (AAFR);
-- c) das Amt für Vermessung und Geomatik (VGA);
+- c) das Amt für Geoinformation (GeoIA);
 - d) das Amt für Wald und Natur (WNA);
 - e) das Tiefbauamt (TBA).
 
@@ -221,6 +221,7 @@ beschliesst:
 | 18.03.2022 | Art. 5 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
 | 18.03.2022 | Art. 5 Abs. 4 | geändert | 01.02.2022 | 2022_032 |
 | 18.03.2022 | Art. 5 Abs. 5 | geändert | 01.02.2022 | 2022_032 |
+| 20.02.2024 | Art. A1-1 Abs. 1, c) | geändert | 01.03.2024 | 2024_016 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -233,3 +234,4 @@ beschliesst:
 | Art. 5 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 5 Abs. 4 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 5 Abs. 5 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
+| Art. A1-1 Abs. 1, c) | geändert | 20.02.2024 | 01.03.2024 | 2024_016 |
