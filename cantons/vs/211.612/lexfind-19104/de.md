@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.612"
 title: "Verordnung über die Führung des informatisierten Grundbuchs"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200071/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/244733/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19104"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Führung des informatisierten
 Grundbuchs
-vom 17.10.2012 (Stand 01.03.2021)
+vom 17.10.2012 (Stand 01.03.2024)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 942 Absätze 3 und 4, 949a bis 949d, 953 und 970
@@ -50,77 +50,115 @@ ein Register "übrige Berechtigte" mittels Informatik.
 1
 
 211.612
-2 Öffentlicher Zugang
-Art. 3
+2…*
+Art. 3 *
 
-Elektronische Auskunft und Einsichtnahme
+…
 
-Jede Person hat über das Internet Zugang zu den öffentlich zugänglichen
-Daten des Hauptbuchs im Umfang von Artikel 27 GBV.
-1
-
-Die Daten können nur grundstücksbezogen abgerufen werden und das
-Auskunftssystem ist vor Serienabfragen geschützt.
-2
-
-3 Erweiterter Zugang
+3 Elektronischer Zugang zu den Grundbuchdaten *
 Art. 4
 
-Zugriffsberechtigung
+Organisation *
 
-Der erweiterte Zugang kann den in Artikel 28 GBV genannten Personen
-und Behörden durch die Dienststelle der Grundbuchämter und der Geomatik erteilt werden.
+Die für das Grundbuchwesen zuständige Dienststelle (nachfolgend: Dienststelle) ist für die Einrichtung und Verwaltung der Systeme für den elektronischen Zugang zu den Grundbuchdaten zuständig. Sie kann ihre Aufgaben
+gemäss Artikel 949d ZGB delegieren. *
 1
 
-Der Anhang 1 legt den Rahmen fest, innerhalb welchem die Zugriffsberechtigung erteilt werden kann.
 2
+
+…*
+
+Art. 4a *
+
+Allgemeine Bestimmungen
+
+Der elektronische Zugang zu den Grundbuchdaten umfasst den öffentlichen Zugang gemäss Artikel 27 GBV (nachfolgenden Art. 5) und den erweiterten Zugang gemäss Artikel 28 GBV (nachfolgenden Art. 6).
+1
+
+Ein elektronischer Zugang zu den Grundbuchdaten darf nur bestimmten
+Benutzern und innerhalb des im Anhang 1 dieser Verordnung festgelegten
+Rahmens erteilt werden. Die Dienststelle definiert die Gruppenzugehörigkeit
+der Benutzer, die einen Zugang ersuchen, sowie deren Rollen und Rechte,
+die ihnen erteilt werden können, je nach Interesse und Begründung.
+2
+
+Die Dienststelle kann eine Zugriffsberechtigung verweigern, einschränken
+oder entziehen, insbesondere wenn:
+3
+
+a)
+
+b)
+
+c)
+
+2
+
+die Daten missbräuchlich abgerufen, verwendet oder bearbeitet werden; als missbräuchlich gilt insbesondere der unberechtigte Zugriff
+oder die unrechtmässige Bearbeitung von Daten, namentlich die Bearbeitung zu Zwecken der Kundengewinnung; in diesen Fällen wird die
+Zugriffsberechtigung gemäss Artikel 30 Absatz 4 GBV verweigert, eingeschränkt oder unverzüglich entzogen;
+ein Missbrauch festgestellt wurde und der Benutzer nicht nachgewiesen hat, dass ausreichende Massnahmen ergriffen wurden, um seinen
+Verpflichtungen künftig nachzukommen;
+das Interesse an der Zugriffsberechtigung nicht oder nicht mehr gerechtfertigt ist;
+
+211.612
+d)
+
+der Stand der Technik einen rechtskonformen Zugriff nicht oder nicht
+mehr ermöglicht.
+
+Entscheidungen der Dienststelle über die Verweigerung, die Einschränkung oder den Entzug einer Zugriffsberechtigung sind auf Antrag zu begründen und können angefochten werden. Die Dienststelle kann aus wichtigen
+Gründen die aufschiebende Wirkung ganz oder teilweise entziehen.
+4
 
 Art. 5
 
-Regelung der Einzelheiten
+Öffentlicher Zugang *
 
-Die zum erweiterten Zugang berechtigten Personen sind verpflichtet, mit
-der Dienststelle der Grundbuchämter und der Geomatik (nachfolgend:
-Dienststelle) eine Vereinbarung nach dem verbindlichen Muster des eidgenössischen Amtes für Grundbuch- und Bodenrecht abzuschliessen.
+Die Daten des elektronischen Hauptbuchs, die jede Person einsehen kann
+ohne ein Interesse glaubhaft machen zu müssen, nach Artikel 27 Absatz 1
+GBV, sind in Anhang 1 dieser Verordnung definiert. *
 1
 
-Diese Vereinbarung regelt namentlich die Art und Weise des Zugriffs, die
-Zugriffskontrolle, den Verwendungszweck der bezogenen Daten, den
-Schutz vor unbefugtem Zugang zu den Daten, die Einschränkungen hinsichtlich der Weitergabe von Daten an Dritte und die Folgen missbräuchlicher Bearbeitung der Daten.
+Der öffentliche Zugang wird den Benutzern elektronisch über ein Abrufsystem mit Benutzererkennung gewährt. *
 2
 
-Die Weitergabe der Daten an unberechtigte Dritte sowie die Benutzung
-des erweiterten Zugangs durch unberechtigte Dritte ist verboten.
+Der öffentliche Zugang findet nur grundstücksbezogen statt und das Auskunftssystem ist vor Serienabfragen geschützt (Art. 27 Abs. 2 GBV). *
 3
 
 Art. 6
 
-Verfahren
+Erweiterter Zugang *
 
-Der erweiterte Zugang wird den Berechtigten durch einen elektronischen
-Zugriff im Abrufverfahren gewährt.
+Der erweiterte Zugang kann den in Artikel 28 GBV genannten Personen
+und Behörden, und innerhalb des im Anhang 1 dieser Verordnung festgelegten Rahmens, erteilt werden. *
 1
 
+Der erweiterte Zugang wird den Benutzern elektronisch über ein Abrufsystem mit Benutzererkennung gewährt. *
 2
 
-211.612
-Die Zugriffe werden vom Auskunftssystem automatisch protokolliert und
-die Protokolle werden während zwei Jahren aufbewahrt.
-2
-
-Werden Daten missbräuchlich verwendet oder bearbeitet, entzieht die
-Dienststelle die Zugriffsberechtigung mittels beschwerdefähiger Verfügung
-unverzüglich.
+Die Benutzer sind verpflichtet, mit der Dienststelle eine Vereinbarung gemäss Artikel 29 GBV abzuschliessen. *
 3
+
+Die Weitergabe der Daten an unberechtigte Dritte sowie die Benutzung des
+erweiterten Zugangs durch unberechtigte Dritte ist verboten. *
+4
+
+Beim erweiterten elektronischen Zugang werden Zugriffe vom System automatisch protokolliert. Die Protokolle enthalten mindestens folgende Angaben: Identität und Funktion der Person oder Behörde, die auf das System
+zugreift, sowie Grundstücksnummer und Zugriffszeitpunkt. Sie werden während zwei Jahren aufbewahrt (Art. 30 Abs. 1 GBV). *
+5
 
 Art. 7
 
-Gebührenerhebung
+Gebühren *
 
-Für den erweiterten Zugang werden Gebühren in Form einer jährlichen
-Pauschalgebühr und einer Gebühr pro Abfrage gemäss Anhang 2 erhoben.
+Für elektronische Zugänge zu den Grundbuchdaten werden Gebühren
+nach Anhang 2 dieser Verordnung erhoben. *
 1
 
+3
+
+211.612
 3a Elektronischer Geschäftsverkehr *
 Art. 7a *
 
@@ -135,8 +173,7 @@ Art. 7b *
 Anwendungsbereich
 
 Der Geschäftsverkehr mit dem Grundbuchamt umfasst Eingaben an das
-Grundbuchamt und Zustellungen des Grundbuchamts an die beteiligten
-Parteien gemäss Artikel 38 GBV.
+Grundbuchamt und Zustellungen des Grundbuchamts an die beteiligten Parteien gemäss Artikel 38 GBV.
 1
 
 Insbesondere sind anwendbar: die Artikel 3 (Gleichwertigkeit der Formen),
@@ -155,17 +192,13 @@ Auskunftsrecht und Verfahren
 Nur die zugriffsberechtigten Personen mit erweitertem Zugang gemäss Artikel 4 der vorliegenden Verordnung können den elektronischen Geschäftsverkehr mit den Grundbuchämtern durchführen.
 1
 
-3
-
-211.612
-Die Benutzer sind verpflichtet, mit der Dienststelle eine Vereinbarung abzuschliessen, in der die Einzelheiten geregelt sind, insbesondere der Kreis
-der Begünstigten des Zugangsrechts und gegebenenfalls die gewährten
-Rechte oder Daten, die ihnen zugänglich gemacht werden.
+Die Benutzer sind verpflichtet, mit der Dienststelle eine Vereinbarung abzuschliessen, in der die Einzelheiten geregelt sind, insbesondere der Kreis der
+Begünstigten des Zugangsrechts und gegebenenfalls die gewährten Rechte
+oder Daten, die ihnen zugänglich gemacht werden.
 2
 
-Elektronische Eingaben an die Grundbuchämter können, gemäss Artikel
-40 Absatz 1 GBV, über die Zustellplattformen nach den Artikeln 2 und 4
-VeÜ-ZSSV oder über die Internetseiten des Bundes oder des Kantons erfolgen.
+Elektronische Eingaben an die Grundbuchämter können, gemäss Artikel 40
+Absatz 1 GBV, über die Zustellplattformen nach den Artikeln 2 und 4 VeÜZSSV oder über die Internetseiten des Bundes oder des Kantons erfolgen.
 3
 
 Art. 7d *
@@ -175,13 +208,15 @@ Anmeldungen
 Anmeldungen an das Grundbuchamt sind entweder vollständig in Papierform oder vollständig elektronisch einzureichen.
 1
 
+4
+
+211.612
 Eingaben gelten in dem Zeitpunkt als beim Grundbuchamt eingegangen,
-den die Quittung der Zustellplattform als Zeitpunkt des Eingangs angibt
-(Art. 43 GBV).
+den die Quittung der Zustellplattform als Zeitpunkt des Eingangs angibt (Art.
+43 GBV).
 2
 
-Zu einer elektronischen Anmeldung gehörende Papierschuldbriefe sind
-unter Angabe der elektronischen Referenznummer spätestens am Tag des
+Zu einer elektronischen Anmeldung gehörende Papierschuldbriefe sind unter Angabe der elektronischen Referenznummer spätestens am Tag des
 Eingangs der elektronischen Anmeldung zu versenden. Der Zeitpunkt des
 Eingangs des Papierschuldbriefes ist nicht massgebend.
 3
@@ -215,2265 +250,466 @@ Die vorliegende Verordnung tritt mit ihrer Veröffentlichung im Amtsblatt in
 Kraft.
 1
 
-4
-
-211.612
 T1 Übergangsbestimmung der Änderung vom 18.06.2014 *
 Art. T1-1 *
-Die besonderen Vereinbarungen gemäss Artikel 5, welche durch die verschiedenen Berechtigten vor Erlass der vorliegenden Änderung unterzeichnet worden, bleiben in Kraft. Die Bestimmungen dieser Vereinbarungen
-werden ausgedehnt und finden zwingend auf die Zugriffsberechtigungen
-Anwendung.
+Die besonderen Vereinbarungen gemäss Artikel 5, welche durch die verschiedenen Berechtigten vor Erlass der vorliegenden Änderung unterzeichnet worden, bleiben in Kraft. Die Bestimmungen dieser Vereinbarungen werden ausgedehnt und finden zwingend auf die Zugriffsberechtigungen Anwendung.
 1
 
-A1 Anhang 1 zu Artikel 4
+5
+
+211.612
+T2 Übergangsbestimmung der Änderung vom 07.02.2024 *
+Art. T2-1 *
+Die besonderen Vereinbarungen, welche durch die verschiedenen Benutzer vor jeder Änderung dieser Verordnung unterzeichnet worden sind, bleiben in Kraft. Die Bestimmungen dieser Vereinbarungen werden ausgedehnt
+oder angepasst und finden zwingend auf die Zugriffsberechtigung Anwendung.
+1
+
+A1 Anhang 1 – Rollen, Rechte und Nutzergruppen (Art. 4a Abs.
+2, Art. 5 Abs. 1 und Art. 6 Abs. 1) *
 Art. A1-1
 1
 
-Benutzer
+Rollen *
 
-1
+…*
+R0
 
-2
+Eigentum** *
 
-3
+R1 R2 R3 R4 R5 R6
 
-4
+X*** X
 
-5
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Belegnummer und Erwerbsart *
+
+X*
+
+X*
+
+X
+
+X
+
+X
+
+X
+
+Dienstbarkeiten *
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Grundlasten *
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Anmerkungen (öffentlich)**** *
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Pfandrechte *
+
+X
+
+X
+
+Vormerkungen *
+
+X
+
+X
+
+Dominierte Grundstücke *
+Plan GIS / ÖREB *
+
+X
+
+Anmerkungen (alle) *
+
+X
+
+Pendente Tagebucheinträge *
+
+X*
+
+X*
+
+X*
+
+X*
+
+Katasterwerte *
+
+X*
+
+X*
+
+X*
+
+X*
+
+Korrespondenzadresse *
+Grundstückbezogene Suche *
 
 6
 
-7
+X
 
-8
+X*
 
-9
+X*
 
-10
+X
 
-Notar
+X
 
-ja
+X
 
-ja
+X
 
-ja
+X
 
-ja
+X
 
-ja
+X
 
-ja
+X
 
-ja
+X
 
-ja
-
-ja *
-
-ja
-
-ja *
-
-ja
-
-ja *
-
-ja *
-
-ja *
-
-ja *
-
-nein
-
-nein
-
-nein
-
-Im
-nein
-Geometerregister
-eingetragene
-Ingenieur
--Geo
-meter
-
-5
+X
 
 211.612
-Benutzer
+R0
 
-1
+R1 R2 R3 R4 R5 R6
 
-2
-
+Personenbezogene Suche (Eigentümer
+oder Berechtigter) *
 3
 
-4
+X
 
-5
+X
 
-6
+X
 
-7
+* Je nach Interesse und Begründung.
 
-8
-
-9
-
-10
-
-Ge- nein
-neralsekretariat
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Fija
-nanz
-verwaltung*
-*
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-nein
-
-nein
-
-ja
-
-Steu- ja
-erverwaltung*
-**
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-nein
-
-ja
-
-ja
-
-Departement
-für
-Finanzen
-und
-Institutionen:
-
-6
-
-211.612
-Benutzer
-
+** Bezeichnung und Beschreibung des Grundstücks, Name und Identität des
+Eigentümers, Eigentumsart und Erwerbsdatum (Art. 26 Abs. 1 Bst. a GBV).
+*** Nur Bezeichnung und Beschreibung des Grundstücks, Name des Eigentümers und Eigentumsart (Art. 27 Abs. 1 GBV).
+**** Gemäss Artikel 26 Absatz 1 Buchstabe c GBV. *
+Art. A1-2 * Rechte
 1
 
-Dien nein
-ststelle
-für
-Personalmanagement
+Recht
 
+Beschreibung
+
+RE24*
+
+Suche nach Eigentümern beschränkt auf Grundstücke, die dem
+Benutzer gehören
+
+RE25*
+
+Suche nach Berechtigten beschränkt auf Grundstücke, an denen
+der Benutzer Rechte hat
+
+RE26
+
+Suche nach Eigentümern
+
+RE27
+
+Suche nach Berechtigten
+
+RE28a Anzeigen des Verlaufs
+RE28b Suche im Verlauf
+RE29** Belege
 2
 
-3
+* Nach dem Stand der Technik (vgl. Art. 4a Abs. 3 Bst. d)
 
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-ja
-
-nein
-
-nein
-
-nein
-
-ja
-
-nein
-
-nein
-
-nein
-
-Dien
-ststelle
-für
-innere
-und
-kommunale
-Ange
-legenheiten:
-1.
-nein
-Juristische
-Sektion
+** Das Recht RE29 kann nur unter den Voraussetzungen von Artikel 28 Absatz 2 GBV und je nach Interesse und Begründung erteilt werden.
+Art. A1-3 * Nutzergruppen
+1
 
 7
 
 211.612
-Benutzer
+Gruppe
 
-2
+Kanton
 
-3
+Schweiz
 
-4
+A
 
-5
+Personen, die befugt sind, öffentliche
+R6 mit RE26 bis
+Urkunden zu erstellen und ihre Hilfsper- RE29
+sonen
 
-6
+B
 
-7
+Im Geometerregister eingetragene Ingenieur-Geometer und ihre Hilfspersonen
 
-8
+R1 oder R2 (auf R0
+bestimmte Aufgaben beschränkt:
+R5*)
 
-9
+C
 
-10
+Kantonale Behörden
 
-2.
-nein
-Sektion
-Gem
-eindefinanzen
+R0 bis R6 mit
+RE24 bis RE29*
 
-nein
+D
 
-nein
+Kommunale Behörden
 
-nein
+R0 bis R6 mit
+R0
+RE24 bis RE29
+(begrenzt auf das
+Gebiet der betroffenen Gemeinde)*
 
-nein
+D1
 
-nein
+Registerhalter
 
-nein
+R1 oder R3 mit
+R0
+RE26 bis RE28b
+(begrenzt auf das
+Gebiet der betroffenen Gemeinde)
 
-nein
+E
 
-nein
+Im Anwaltsregister eingetragene Anwäl- R1
+te
 
-nein
+R0
 
-Senein
-kretariat
-für
-Gleic
-hstellung
-und
-Familie
+F
 
-nein
+Bundesbehörden
 
-nein
+R0 bis R6 mit
+RE24 bis RE29*
 
-nein
+idem
 
-nein
+G-L Banken, Schweizerische Gesellschaft
+für Hotelkredit, Pensionskassen, Versicherungen, Anerkannte Institutionen
+nach Artikel 76 Absatz 1 Buchstabe a
+BGBB
 
-nein
+R1, R2 oder R5*
 
-nein
+idem
 
-nein
+M1
 
-nein
+Bestimmte Eigentümer
 
-nein
+R0, R1 oder/bis
+R0
+R6 mit RE24 und
+RE29*/**
 
-Rech nein
-tsdiens
-t für
-Finanzen
-und
-Personal
+M2
 
-nein
+Inhaber von bestimmten Rechten
 
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Dien nein
-ststelle
-für
-Informatik
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
+R0, R1 oder/bis
+R6 mit RE25*/**
 
 8
 
-1
+R1*
+
+idem
+
+R0
 
 211.612
-Benutzer
+Gruppe
 
-1
+Kanton
 
-2
+Schweiz
 
-3
+N
 
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Ge- nein
-neralsekretariat
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Rech nein
-tsdiens
-t für
-Sicherheit
-und
-Justiz
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Departement
-für
-Bildung
-und
-Sicherheit:
-
-Kant
-onspolizei:
-
-9
-
-211.612
-Benutzer
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-1.
-ja
-Stab/
-Abteilung
-Wirts
-chaft
-sdelikte
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-nein
-
-ja
-
-ja
-
-nein
-
-ja
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Dien
-ststelle
-für
-zivile
-Sicherheit
-und
-Militär:
-1.
-nein
-Kant
-onales
-Amt
-für
-Zivilschut
-z/ZSBauten
-
-10
-
-211.612
-Benutzer
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Dien nein
-ststelle
-für
-Stras
-senverkehr
-und
-Schif
-ffahrt
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Straf nein
-anstalten
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Dien nein
-ststelle
-für
-Bevölkerung
-und
-Migration
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-11
-
-211.612
-Benutzer
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Ver- nein
-waltung
-sund
-Rech
-tsdiens
-t für
-Bildung
-sfragen
-und
-Sport
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Dien nein
-ststelle
-für
-tertiäre
-Bildung
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Dien nein
-ststelle
-für
-Unterichts
-wesen
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-12
-
-1
-
-211.612
-Benutzer
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Dien nein
-ststelle
-für
-Beruf
-sbildung
-**
-
-nein
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-nein
-
-nein
-
-nein
-
-Dien nein
-ststelle
-für
-Jugend
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Departement
-für
-Volks
-wirtschaf
-t,
-Ener
-gie
-und
-Rau
-mentwicklung:
-Ge- nein
-neralsekretariat
-
-13
-
-211.612
-Benutzer
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Ver- ja
-waltung
-sund
-Rech
-tsdiens
-t
-
-ja
-
-ja
-
-ja
-
-ja
-
-nein
-
-ja
-
-nein
-
-nein
-
-ja
-
-Dien nein
-ststelle
-für
-Wirts
-chaft
-sentwicklung
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Dien nein
-ststelle
-für
-Handel,
-Industrie
-und
-Arbei
-t
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Dien ja
-ststelle
-für
-Land
-wirtschaf
-t***
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-nein
-
-nein
-
-ja
-
-14
-
-211.612
-Benutzer
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Dien nein
-sstelle für
-Ener
-gie
-und
-Was
-serkraft
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Dien ja
-ststelle
-für
-Rau
-mentwicklung
-
-nein
-
-ja
-
-nein
-
-nein
-
-nein
-
-ja
-
-nein
-
-nein
-
-nein
-
-Dien ja
-ststelle
-für
-Grun
-dbuch
-ämter
-und
-der
-Geomatik
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-Kant nein
-onale
-Arbei
-tslosenkasse
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-15
-
-211.612
-Benutzer
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Ver- ja
-waltung
-sund
-Rech
-tsdiens
-t
-
-nein
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-nein
-
-nein
-
-ja
-
-Dien nein
-ststelle
-für
-Verkehr
-sfragen
-
-nein
-
-ja
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Departement
-für
-Verkehr,
-Bau
-und
-Umwelt
-Generalsekratriat
-
-16
-
-211.612
-Benutzer
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Dien ja
-ststelle
-für
-Stras
-senund
-Fluss
-bau*
-**
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-nein
-
-nein
-
-ja
-
-1.
-ja
-Immobilienverwaltung*
-*
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-nein
-
-nein
-
-nein
-
-2.
-nein
-Heimatschut
-z****
-
-nein
-
-ja
-
-nein
-
-nein
-
-nein
-
-ja
-
-nein
-
-nein
-
-nein
-
-Dien
-ststelle
-für
-Hoch
-bau,
-Denk
-malpflege
-und
-Arch
-äologie:
-
-17
-
-211.612
-Benutzer
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Dien nein
-ststelle
-für
-Umweltschut
-z
-
-nein
-
-ja
-
-nein
-
-nein
-
-nein
-
-ja
-
-nein
-
-nein
-
-nein
-
-Dien nein
-ststelle
-für
-Jagd
-, Fische
-rei
-und
-Wildtiere
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Dien nein
-ststelle
-für
-Wald
-und
-Land
-schaf
-t***
-
-nein
-
-ja
-
-ja
-
-nein
-
-nein
-
-ja
-
-nein
-
-nein
-
-nein
-
-18
-
-1
-
-211.612
-Benutzer
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-nein
-
-nein
-
-nein
-
-Departement
-für
-Gesund
-heit,
-Sozi
-ales
-und
-Kultur
-Ge- nein
-neralsekretariat
-Dien
-ststelle
-für
-Gesund
-heits
-wesen:
-1.
-ja
-Sektion
-Verwaltung
-und
-Finanzen**
-
-19
-
-211.612
-Benutzer
-
-1
-
-Dien nein
-ststelle
-für
-Verbraucherschut
-z
-und
-Veterinärwesen
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-nein
-
-ja
-
-ja
-
-Dien
-ststelle
-für
-Sozialwesen:
-1.
-ja
-Juristische
-Sektion
-
-20
-
-211.612
-Benutzer
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Me- nein
-dizinisch
-pädagogische
-s
-Zentr
-um
-La
-Castalie
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Dien nein
-ststelle
-für
-Arbei
-tnehmerschut
-z
-und
-Arbei
-tsverhältnisse
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Dien nein
-ststelle
-für
-Kultur
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-21
-
-211.612
-Benutzer
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Beja
-treibung
-sund
-Konk
-ursämter
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-nein
-
-ja
-
-ja
-
-1.
-ja
-Verwaltung
-sund
-Rech
-tsdiens
-t
-
-nein
-
-ja
-
-nein
-
-nein
-
-nein
-
-ja
-
-nein
-
-nein
-
-ja
-
-2. In- nein
-form
-ation
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Fija
-nanzinspekt
-orat**
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-nein
-
-nein
-
-ja
-
-Staat
-skanzl
-ei:
-
-22
-
-211.612
-Benutzer
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Par- nein
-lament
-sdiens
-t
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Justizbehörden
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Staat ja
-sanwaltschaf
-t*****
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-nein
-
-ja
-
-ja
-
-Gem nein
-eindebehörden*
-*****
-
-nein
-
-ja
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Re- ja
-gisterhalter***
-***
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-nein
-
-ja
-
-nein
-
-23
-
-211.612
-Benutzer
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Inja
-stitutionen
-(gemäss
-Art.
-28
-Abs.
-1
-Bst.
-b
-GBV
-)
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-nein
-
-nein
-
-nein
-
-Rech nein
-tsanwälte
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-Dritte ja
-zu
-Grun
-dstück
-en,
-die
-ihnen
-gehören
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-nein
-
-nein
-
-ja
-
-24
-
-211.612
-Benutzer
-
-1
-
-Dritte nein
-zu
-Grun
-dstück
-e an
-denen
-sie
-berechtigt
+Immobilienverwaltungen, die von Eigen- R0 oder R1*/**
+tümern oder Berechtigten als Hilfspersonen zum Zugang ermächtigt worden
 sind
 
+R0
+
+P0
+
+Öffentlicher Zugang (Art. 27 Abs. 1
+GBV)
+
+R0
+
 2
 
-3
+R0
 
-4
+* Je nach Interesse und Begründung.
 
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-1 = Erwerbsart; 2 = Pfandrechte; 3 = Dienstbarkeiten; 4 = Grundlasten; 5
-= Vormerkungen; 6 = Anmerkungen (alle); 7 = Anmerkungen i.S. v. 26 Abs.
-1 Bst. c GBV; 8 = Belege; 9 = Suche personenbezogen; 10 = Historik.
-2
-
+** Nach dem Stand der Technik (vgl. Art. 4a Abs. 3 Bst. d)
 3
 
 Beschränkungen:
 
-** Beschränkung auf die sich im Eigentum des Kantons befindlichen Grundstücke
-*** je nach Sektion Einschränkungen entsprechend amtlicher Tätigkeit
-**** Grundstücke im Privateigentum
-***** Beschränkung, wo Sachverhaltsabklärung von Amtes wegen
-****** Beschränkung auf die jeweilige Gemeinde
+A/B/C/D/D1/F: Beschränkter Zugang zu den Daten, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen (Art. 28 Abs. 1 Bst. a GBV).
+E: Beschränkter Zugang zu den Daten, die sie zur Ausübung des Berufs im
+Zusammenhang mit grundstücksbezogenen Geschäften benötigen (Art. 28
+Abs. 1 Bst. c GBV).
+G-L: Beschränkter Zugang zu den Daten, die sie zur Erfüllung ihrer Aufgaben im Hypothekargeschäft benötigen (Art. 28 Abs. 1 Bst. b GBV).
+M1: Beschränkter Zugang zu den Daten der Grundstücke, die ihnen gehören (Art. 28 Abs. 1 Bst. d Ziff. 1 GBV).
+M2: Beschränkter Zugang zu den Daten der Grundstücke, an denen ihnen
+Rechte zustehen, sofern sie die Daten zur Ausübung ihrer Geschäftstätigkeit
+oder zur Wahrnehmung ihrer Rechte benötigen (Art. 28 Abs. 1 Bst. d Ziff. 2
+GBV).
+N: Beschränkter Zugang zu den Daten, die für den Zugang als Hilfspersonen
+der in Artikel 28 Absatz 1 Buchstabe d GBV genannten Personen erforderlich sind (Art. 28 Abs. 1 Bst. e GBV).
+P0: Der öffentliche Zugang findet nur grundstücksbezogen statt und das
+Auskunftssystem ist vor Serienabfragen geschützt (Art. 27 Abs. 2 GBV).
 
-A2 Anhang 2 zu Artikel 7
+9
+
+211.612
+A2 Anhang 2 – Gebühren (Art. 7) *
 Art. A2-1
 
 Gebühren für den Zugang zu den informatisierten Grundbuchdaten
 
-Öffentlich zugängliche Daten des Hauptbuches: der Zugang zu den öffentlichen Daten gemäss Artikel 27 Absatz 1 GBV ist gebührenfrei.
+Der Zugang zu den öffentlichen Daten gemäss Artikel 27 Absatz 1 GBV
+(Art. 5 dieser Verordnung) ist gebührenfrei. *
 1
 
-25
-
-211.612
 2
 
 Erweiterter Zugang:
 
-a)
-
-b)
-
-26
-
-Urkundspersonen - Ingenieur-Geometer - Personen gemäss Artikel
-28 Absatz 1 Buchstabe b GBV:
+a) * alle Personen, vorbehaltlich der folgenden Buchstaben:
 1.
-einmalige Gebühr (Behandeln Gesuch,
-Vereinbarung, Aufschaltung Konto)
-Fr. 200
-2.
-die jährliche Pauschalgebühr beträgt (die
-jährliche Pauschalgebühr wird im Voraus
-erhoben)
-Fr. 50
+einmalige Gebühr (Behandeln Gesuch, Vereinbarung, Aufschaltung Konto)
+2. * jährliche Pauschalgebühr (die jährliche
+Pauschalgebühr wird im Voraus erhoben)
 3.
 zusätzlich je Abfrage pro Grundstück (die
 Erhebung der Gebühr für die zusätzliche
 Gebühr je Abfrage erfolgt ebenfalls einmal
 jährlich)
+b) * Bundesbehörden, kantonale und kommunale Behörden:
+1. * der Zugang zu den Daten ist gebührenfrei.
+
+10
+
+Fr. 200
+Fr. 50
+
 Fr. 1
-Kantonale und kommunale Behörden:
-1.
-der Zugang zu den informatiserten Grundbuchdaten erfolgt für
-die kommunalen und kantonalen Behörden gebührenfrei.
 
 211.612
 
 Änderungstabelle - Nach Beschluss
-Beschluss
+Beschluss Inkrafttreten Element
+
+Änderung
+
 17.10.2012
 18.06.2014
 18.06.2014
 18.06.2014
 18.06.2014
 
-Inkrafttreten
-01.02.2013
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-
-18.06.2014
-
-27.06.2014
-
-18.06.2014
-
-27.06.2014
-
-18.06.2014
-
-27.06.2014
-
-18.06.2014
-
-27.06.2014
-
-18.06.2014
-
-27.06.2014
-
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-
-Element
-Erlass
-Art. 8 Abs. 1
-Titel T1
-Art. T1-1
-Art. A1-1 Abs. 1,
-Tabelle, "Notar" /
-"9"
-Art. A1-1 Abs. 1,
-Tabelle, "Im
-Geometerregister
-eingetragene
-IngenieurGeometer" / "2"
-Art. A1-1 Abs. 1,
-Tabelle, "Im
-Geometerregister
-eingetragene
-IngenieurGeometer" / "4"
-Art. A1-1 Abs. 1,
-Tabelle, "Im
-Geometerregister
-eingetragene
-IngenieurGeometer" / "5"
-Art. A1-1 Abs. 1,
-Tabelle, "Im
-Geometerregister
-eingetragene
-IngenieurGeometer" / "6"
-Art. A1-1 Abs. 1,
-Tabelle, "Im
-Geometerregister
-eingetragene
-IngenieurGeometer" / "7"
-Ingress
-Titel 3a
-Art. 7a
-Art. 7b
-Art. 7c
-Art. 7d
-Art. 7e
-
-Änderung
 Erstfassung
 geändert
 eingefügt
 eingefügt
 geändert
 
-Quelle Publikation
+Quelle
+Publikation
 BO/Abl. 5/2013
 BO/Abl. 26/2014
 BO/Abl. 26/2014
@@ -2500,7 +736,275 @@ geändert
 
 BO/Abl. 26/2014
 
+01.02.2013
+27.06.2014
+27.06.2014
+27.06.2014
+27.06.2014
+
+23.12.2020 01.03.2021
+
+Erlass
+Art. 8 Abs. 1
+Titel T1
+Art. T1-1
+Art. A1-1 Abs. 1, Tabelle,
+"Notar" / "9"
+Art. A1-1 Abs. 1, Tabelle, "Im
+Geometerregister eingetragene
+Ingenieur-Geometer" / "2"
+Art. A1-1 Abs. 1, Tabelle, "Im
+Geometerregister eingetragene
+Ingenieur-Geometer" / "4"
+Art. A1-1 Abs. 1, Tabelle, "Im
+Geometerregister eingetragene
+Ingenieur-Geometer" / "5"
+Art. A1-1 Abs. 1, Tabelle, "Im
+Geometerregister eingetragene
+Ingenieur-Geometer" / "6"
+Art. A1-1 Abs. 1, Tabelle, "Im
+Geometerregister eingetragene
+Ingenieur-Geometer" / "7"
+Ingress
+
+23.12.2020 01.03.2021
+
+Titel 3a
+
+23.12.2020 01.03.2021
+
+Art. 7a
+
+23.12.2020 01.03.2021
+
+Art. 7b
+
+23.12.2020 01.03.2021
+
+Art. 7c
+
+23.12.2020 01.03.2021
+
+Art. 7d
+
+23.12.2020 01.03.2021
+
+Art. 7e
+
+07.02.2024 01.03.2024
+
+Titel 2
+
+07.02.2024 01.03.2024
+
+Art. 3
+
+07.02.2024 01.03.2024
+
+Titel 3
+
+07.02.2024 01.03.2024
+
+Art. 4
+
+07.02.2024 01.03.2024
+
+Art. 4 Abs. 1
+
+07.02.2024 01.03.2024
+
+Art. 4 Abs. 2
+
+07.02.2024 01.03.2024
+
+Art. 4a
+
+18.06.2014 27.06.2014
+18.06.2014 27.06.2014
+18.06.2014 27.06.2014
+18.06.2014 27.06.2014
+18.06.2014 27.06.2014
+
 geändert
+
+RO/AGS 2020134
+eingefügt
+RO/AGS 2020134
+eingefügt
+RO/AGS 2020134
+eingefügt
+RO/AGS 2020134
+eingefügt
+RO/AGS 2020134
+eingefügt
+RO/AGS 2020134
+eingefügt
+RO/AGS 2020134
+aufgehoben
+RO/AGS 2024019
+aufgehoben
+RO/AGS 2024019
+geändert
+RO/AGS 2024019
+Titel geändert RO/AGS 2024019
+geändert
+RO/AGS 2024019
+aufgehoben
+RO/AGS 2024019
+eingefügt
+RO/AGS 2024019
+
+11
+
+211.612
+Beschluss Inkrafttreten Element
+
+Änderung
+
+07.02.2024 01.03.2024
+
+Art. 5
+
+Titel geändert
+
+07.02.2024 01.03.2024
+
+Art. 5 Abs. 1
+
+geändert
+
+07.02.2024 01.03.2024
+
+Art. 5 Abs. 2
+
+geändert
+
+07.02.2024 01.03.2024
+
+Art. 5 Abs. 3
+
+geändert
+
+07.02.2024 01.03.2024
+
+Art. 6
+
+Titel geändert
+
+07.02.2024 01.03.2024
+
+Art. 6 Abs. 1
+
+geändert
+
+07.02.2024 01.03.2024
+
+Art. 6 Abs. 2
+
+geändert
+
+07.02.2024 01.03.2024
+
+Art. 6 Abs. 3
+
+geändert
+
+07.02.2024 01.03.2024
+
+Art. 6 Abs. 4
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+Art. 6 Abs. 5
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+Art. 7
+
+Titel geändert
+
+07.02.2024 01.03.2024
+
+Art. 7 Abs. 1
+
+geändert
+
+07.02.2024 01.03.2024
+
+Titel T2
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+Art. T2-1
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+Titel A1
+
+geändert
+
+07.02.2024 01.03.2024
+
+Art. A1-1
+
+Titel geändert
+
+07.02.2024 01.03.2024
+
+Art. A1-1 Abs. 1
+
+aufgehoben
+
+07.02.2024 01.03.2024
+
+Art. A1-1 Abs. 2
+
+geändert
+
+07.02.2024 01.03.2024
+
+Art. A1-1 Abs. 2, Tabelle,
+"Eigentum**"
+Art. A1-1 Abs. 2, Tabelle,
+"Dominierte Grundstücke"
+Art. A1-1 Abs. 2, Tabelle, "Plan
+GIS / ÖREB"
+Art. A1-1 Abs. 2, Tabelle,
+"Belegnummer und Erwerbsart"
+Art. A1-1 Abs. 2, Tabelle,
+"Dienstbarkeiten"
+Art. A1-1 Abs. 2, Tabelle,
+"Grundlasten"
+Art. A1-1 Abs. 2, Tabelle,
+"Anmerkungen (öffentlich)****"
+Art. A1-1 Abs. 2, Tabelle,
+"Anmerkungen (alle)"
+Art. A1-1 Abs. 2, Tabelle,
+"Pfandrechte"
+
+eingefügt
+
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+
+12
+
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2508,154 +1012,630 @@ eingefügt
 eingefügt
 eingefügt
 
-RO/AGS 2020-134
-RO/AGS 2020-134
-RO/AGS 2020-134
-RO/AGS 2020-134
-RO/AGS 2020-134
-RO/AGS 2020-134
-RO/AGS 2020-134
+Quelle
+Publikation
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
 
-27
+211.612
+Beschluss Inkrafttreten Element
+
+Änderung
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+Art. A1-1 Abs. 2, Tabelle,
+"Vormerkungen"
+Art. A1-1 Abs. 2, Tabelle,
+"Pendente Tagebucheinträge"
+Art. A1-1 Abs. 2, Tabelle,
+"Katasterwerte"
+Art. A1-1 Abs. 2, Tabelle,
+"Korrespondenzadresse"
+Art. A1-1 Abs. 2, Tabelle,
+"Grundstückbezogene Suche"
+Art. A1-1 Abs. 2, Tabelle,
+"Personenbezogene Suche
+(Eigentümer oder Berechtigter)"
+Art. A1-1 Abs. 3
+
+07.02.2024 01.03.2024
+
+Art. A1-2
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+Art. A1-3
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+Titel A2
+
+geändert
+
+07.02.2024 01.03.2024
+
+Art. A2-1 Abs. 1
+
+geändert
+
+07.02.2024 01.03.2024
+
+Art. A2-1 Abs. 2, a)
+
+geändert
+
+07.02.2024 01.03.2024
+
+Art. A2-1 Abs. 2, a), 2.
+
+geändert
+
+07.02.2024 01.03.2024
+
+Art. A2-1 Abs. 2, b)
+
+geändert
+
+07.02.2024 01.03.2024
+
+Art. A2-1 Abs. 2, b), 1.
+
+geändert
+
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+Quelle
+Publikation
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+
+13
 
 211.612
 
 Änderungstabelle - Nach Artikel
 Element
+
+Beschluss Inkrafttreten Änderung
+
 Erlass
 Ingress
+
+17.10.2012 01.02.2013
+23.12.2020 01.03.2021
+
+Erstfassung
+geändert
+
+Titel 2
+
+07.02.2024 01.03.2024
+
+aufgehoben
+
+Art. 3
+
+07.02.2024 01.03.2024
+
+aufgehoben
+
+Titel 3
+
+07.02.2024 01.03.2024
+
+geändert
+
+Art. 4
+
+07.02.2024 01.03.2024
+
+Titel geändert
+
+Art. 4 Abs. 1
+
+07.02.2024 01.03.2024
+
+geändert
+
+Art. 4 Abs. 2
+
+07.02.2024 01.03.2024
+
+aufgehoben
+
+Art. 4a
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+Art. 5
+
+07.02.2024 01.03.2024
+
+Titel geändert
+
+Art. 5 Abs. 1
+
+07.02.2024 01.03.2024
+
+geändert
+
+Art. 5 Abs. 2
+
+07.02.2024 01.03.2024
+
+geändert
+
+Art. 5 Abs. 3
+
+07.02.2024 01.03.2024
+
+geändert
+
+Art. 6
+
+07.02.2024 01.03.2024
+
+Titel geändert
+
+Art. 6 Abs. 1
+
+07.02.2024 01.03.2024
+
+geändert
+
+Art. 6 Abs. 2
+
+07.02.2024 01.03.2024
+
+geändert
+
+Art. 6 Abs. 3
+
+07.02.2024 01.03.2024
+
+geändert
+
+Art. 6 Abs. 4
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+Art. 6 Abs. 5
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+Art. 7
+
+07.02.2024 01.03.2024
+
+Titel geändert
+
+Art. 7 Abs. 1
+
+07.02.2024 01.03.2024
+
+geändert
+
 Titel 3a
+
+23.12.2020 01.03.2021
+
+eingefügt
+
 Art. 7a
+
+23.12.2020 01.03.2021
+
+eingefügt
+
 Art. 7b
+
+23.12.2020 01.03.2021
+
+eingefügt
+
 Art. 7c
+
+23.12.2020 01.03.2021
+
+eingefügt
+
+14
+
+Quelle
+Publikation
+BO/Abl. 5/2013
+RO/AGS 2020134
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2020134
+RO/AGS 2020134
+RO/AGS 2020134
+RO/AGS 2020134
+
+211.612
+Element
+
+Beschluss Inkrafttreten Änderung
+
 Art. 7d
+
+23.12.2020 01.03.2021
+
 Art. 7e
+
+23.12.2020 01.03.2021
+
 Art. 8 Abs. 1
 Titel T1
 Art. T1-1
-Art. A1-1 Abs. 1,
-Tabelle, "Notar" /
-"9"
-Art. A1-1 Abs. 1,
-Tabelle, "Im
-Geometerregister
-eingetragene
-IngenieurGeometer" / "2"
-Art. A1-1 Abs. 1,
-Tabelle, "Im
-Geometerregister
-eingetragene
-IngenieurGeometer" / "4"
-Art. A1-1 Abs. 1,
-Tabelle, "Im
-Geometerregister
-eingetragene
-IngenieurGeometer" / "5"
-Art. A1-1 Abs. 1,
-Tabelle, "Im
-Geometerregister
-eingetragene
-IngenieurGeometer" / "6"
-Art. A1-1 Abs. 1,
-Tabelle, "Im
-Geometerregister
-eingetragene
-IngenieurGeometer" / "7"
+Titel T2
 
-28
-
-Beschluss
-17.10.2012
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
 18.06.2014
 18.06.2014
 18.06.2014
-18.06.2014
+07.02.2024
 
-Inkrafttreten
-01.02.2013
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
+Art. T2-1
 
-Änderung
-Erstfassung
+07.02.2024 01.03.2024
+
+Titel A1
+
+07.02.2024 01.03.2024
+
+Art. A1-1
+
+07.02.2024 01.03.2024
+
+Art. A1-1 Abs. 1
+
+07.02.2024 01.03.2024
+
+Art. A1-1 Abs. 1, Tabelle,
+"Notar" / "9"
+Art. A1-1 Abs. 1, Tabelle, "Im
+Geometerregister eingetragene
+Ingenieur-Geometer" / "2"
+Art. A1-1 Abs. 1, Tabelle, "Im
+Geometerregister eingetragene
+Ingenieur-Geometer" / "4"
+Art. A1-1 Abs. 1, Tabelle, "Im
+Geometerregister eingetragene
+Ingenieur-Geometer" / "5"
+Art. A1-1 Abs. 1, Tabelle, "Im
+Geometerregister eingetragene
+Ingenieur-Geometer" / "6"
+Art. A1-1 Abs. 1, Tabelle, "Im
+Geometerregister eingetragene
+Ingenieur-Geometer" / "7"
+Art. A1-1 Abs. 2
+
+18.06.2014 27.06.2014
+
+Quelle
+Publikation
+eingefügt
+RO/AGS 2020134
+eingefügt
+RO/AGS 2020134
 geändert
+BO/Abl. 26/2014
 eingefügt
+BO/Abl. 26/2014
 eingefügt
+BO/Abl. 26/2014
 eingefügt
+RO/AGS 2024019
 eingefügt
-eingefügt
-eingefügt
+RO/AGS 2024019
 geändert
-eingefügt
-eingefügt
+RO/AGS 2024019
+Titel geändert RO/AGS 2024019
+aufgehoben
+RO/AGS 2024019
 geändert
-
-Quelle Publikation
-BO/Abl. 5/2013
-RO/AGS 2020-134
-RO/AGS 2020-134
-RO/AGS 2020-134
-RO/AGS 2020-134
-RO/AGS 2020-134
-RO/AGS 2020-134
-RO/AGS 2020-134
-BO/Abl. 26/2014
-BO/Abl. 26/2014
-BO/Abl. 26/2014
 BO/Abl. 26/2014
 
-18.06.2014
-
-27.06.2014
+18.06.2014 27.06.2014
 
 geändert
 
 BO/Abl. 26/2014
 
-18.06.2014
-
-27.06.2014
+18.06.2014 27.06.2014
 
 geändert
 
 BO/Abl. 26/2014
 
-18.06.2014
-
-27.06.2014
+18.06.2014 27.06.2014
 
 geändert
 
 BO/Abl. 26/2014
 
-18.06.2014
-
-27.06.2014
+18.06.2014 27.06.2014
 
 geändert
 
 BO/Abl. 26/2014
 
-18.06.2014
-
-27.06.2014
+18.06.2014 27.06.2014
 
 geändert
 
 BO/Abl. 26/2014
+
+07.02.2024 01.03.2024
+
+geändert
+
+Art. A1-1 Abs. 2, Tabelle,
+"Eigentum**"
+Art. A1-1 Abs. 2, Tabelle,
+"Dominierte Grundstücke"
+Art. A1-1 Abs. 2, Tabelle, "Plan
+GIS / ÖREB"
+Art. A1-1 Abs. 2, Tabelle,
+"Belegnummer und Erwerbsart"
+Art. A1-1 Abs. 2, Tabelle,
+"Dienstbarkeiten"
+Art. A1-1 Abs. 2, Tabelle,
+"Grundlasten"
+Art. A1-1 Abs. 2, Tabelle,
+"Anmerkungen (öffentlich)****"
+Art. A1-1 Abs. 2, Tabelle,
+"Anmerkungen (alle)"
+Art. A1-1 Abs. 2, Tabelle,
+"Pfandrechte"
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+
+27.06.2014
+27.06.2014
+27.06.2014
+01.03.2024
+
+15
+
+211.612
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Art. A1-1 Abs. 2, Tabelle,
+"Vormerkungen"
+Art. A1-1 Abs. 2, Tabelle,
+"Pendente Tagebucheinträge"
+Art. A1-1 Abs. 2, Tabelle,
+"Katasterwerte"
+Art. A1-1 Abs. 2, Tabelle,
+"Korrespondenzadresse"
+Art. A1-1 Abs. 2, Tabelle,
+"Grundstückbezogene Suche"
+Art. A1-1 Abs. 2, Tabelle,
+"Personenbezogene Suche
+(Eigentümer oder Berechtigter)"
+Art. A1-1 Abs. 3
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+07.02.2024 01.03.2024
+
+geändert
+
+Art. A1-2
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+Art. A1-3
+
+07.02.2024 01.03.2024
+
+eingefügt
+
+Titel A2
+
+07.02.2024 01.03.2024
+
+geändert
+
+Art. A2-1 Abs. 1
+
+07.02.2024 01.03.2024
+
+geändert
+
+Art. A2-1 Abs. 2, a)
+
+07.02.2024 01.03.2024
+
+geändert
+
+Art. A2-1 Abs. 2, a), 2.
+
+07.02.2024 01.03.2024
+
+geändert
+
+Art. A2-1 Abs. 2, b)
+
+07.02.2024 01.03.2024
+
+geändert
+
+Art. A2-1 Abs. 2, b), 1.
+
+07.02.2024 01.03.2024
+
+geändert
+
+16
+
+Quelle
+Publikation
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.612"
 title: "Verordnung über die Führung des informatisierten Grundbuchs"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200071/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/244733/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19104"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordonnance
 sur la tenue du registre foncier informatisé
-du 17.10.2012 (état 01.03.2021)
+du 17.10.2012 (état 01.03.2024)
 
 Le Conseil d'Etat du canton du Valais
 vu les articles 942 alinéas 3 et 4, 949a à 949d, 953 et 970 du Code civil
@@ -35,8 +35,8 @@ Principe
 
 Le registre foncier est tenu sur support informatique.
 
-Le registre foncier informatisé remplace le registre foncier sur papier au
-fur et à mesure de la saisie informatique des données du registre foncier.
+Le registre foncier informatisé remplace le registre foncier sur papier au fur
+et à mesure de la saisie informatique des données du registre foncier.
 2
 
 Art. 2
@@ -52,84 +52,129 @@ créanciers et un registre des "autres bénéficiaires" par voie informatique.
 1
 
 211.612
-2 Accès public
-Art. 3
+2…*
+Art. 3 *
 
-Renseignements électroniques et accès aux données
+…
 
-Toute personne a accès par Internet aux données du grand livre ouvertes
-au public conformément à l’article 27 ORF.
-1
-
-L’accès aux données n’a lieu qu’en relation avec un immeuble déterminé
-et le système d’informations est protégé contre les appels en série.
-2
-
-3 Accès étendu
+3 Accès en ligne aux données du registre foncier *
 Art. 4
 
-Titulaires du droit
+Organisation *
 
-L’accès étendu peut être donné par le service des registres fonciers et de
-la géomatique aux personnes et autorités prévues à l’article 28 ORF.
+Le service en charge du registre foncier (ci-après: le service) est compétent pour la mise en place et la gestion des systèmes d’accès en ligne aux
+données du registre foncier. Il peut déléguer ses tâches conformément à
+l’article 949d CC. *
 1
 
-L’annexe 1 fixe le cadre dans lequel l’accès étendu aux titulaires du droit
-peut être attribué.
 2
+
+…*
+
+Art. 4a *
+
+Dispositions générales
+
+L’accès en ligne aux données du registre foncier comprend l’accès public
+au sens de l’article 27 ORF (art. 5 ci-après) et l’accès étendu au sens de
+l’article 28 ORF (art. 6 ci-après).
+1
+
+Un accès en ligne aux données du registre foncier ne peut être attribué
+qu’aux utilisateurs prévus et dans le cadre fixé à l’annexe 1 de la présente
+ordonnance. Le service définit le groupe d’appartenance des utilisateurs qui
+requièrent un accès, ainsi que les rôles et droits qui peuvent leur être attribués, en fonction de leurs intérêt et justification.
+2
+
+Le service peut refuser, restreindre ou retirer un droit d’accès, notamment
+si:
+3
+
+a)
+
+b)
+
+c)
+d)
+
+2
+
+les données sont consultées, utilisées ou traitées abusivement; sont
+en particulier considérés comme abusifs l’accès non autorisé ou le traitement illicite des données, notamment le traitement à des fins de démarchage; dans ces cas, le droit d’accès est refusé, restreint ou retiré
+immédiatement, conformément à l’article 30 alinéa 4 ORF;
+un abus a été constaté et qu’aucune preuve n’a été apportée par l’utilisateur que des mesures suffisantes ont été prises pour respecter à
+l’avenir ses obligations;
+l’intérêt au droit d’accès n’est pas ou plus justifié;
+l’état de la technique ne permet pas ou plus un accès conforme au
+droit.
+
+211.612
+Les décisions du service en matière de refus, restriction ou retrait d’un droit
+d’accès sont motivées sur demande et susceptibles de recours. Le service
+peut, pour de justes motifs, retirer totalement ou partiellement l’effet suspensif.
+4
 
 Art. 5
 
-Règlement des détails
+Accès public *
 
-Les personnes ayant droit à l’accès étendu ont l’obligation de conclure
-avec le service des registres fonciers et de la géomatique (ci-après: le service) une convention conforme aux modèles obligatoires de l’Office fédéral
-chargé du droit du registre foncier et du droit foncier.
+Les données du grand livre en ligne que toute personne peut consulter
+sans être tenue de rendre vraisemblable un intérêt, selon l'article 27 alinéa 1
+ORF, sont définies à l'annexe 1 de la présente ordonnance. *
 1
 
-La convention règle notamment le type et le mode d’accès, le contrôle de
-l’appel de données, le but des données obtenues, la protection contre l’accès non autorisé aux données par des tiers, les restrictions s’agissant de
-leur remise à un tiers et les conséquences du traitement abusif des données.
+L’accès public est octroyé aux utilisateurs de manière électronique au
+moyen d’un système d’appel avec identifiant d’utilisateur. *
 2
 
-La transmission des données à des tiers non autorisés et l’utilisation de
-l’accès étendu par des tiers non autorisés sont interdites.
+L’accès public n’a lieu qu’en relation avec un immeuble déterminé et le
+système d’informations est protégé contre les appels en série (art. 27 al. 2
+ORF). *
 3
 
 Art. 6
 
-Procédure
+Accès étendu *
 
-L’accès étendu est donné à l’ayant droit au moyen d’un accès électronique dans la procédure d’appel.
+L’accès étendu peut être octroyé aux personnes et autorités prévues à l’article 28 ORF et dans le cadre fixé à l'annexe 1 de la présente ordonnance. *
 1
 
-Les accès doivent être enregistrés automatiquement par le système et
-conservés pendant deux ans.
+L’accès étendu est octroyé aux utilisateurs de manière électronique au
+moyen d’un système d’appel avec identifiant d’utilisateur. *
 2
 
-2
-
-211.612
-Si les données sont utilisées ou traitées abusivement, le droit d’accès est
-retiré immédiatement par décision du service susceptible de recours.
+Les utilisateurs ont l’obligation de conclure avec le service une convention
+conforme à l’article 29 ORF. *
 3
+
+La transmission des données à des tiers non autorisés et l’utilisation de
+l’accès étendu par des tiers non autorisés sont interdites. *
+4
+
+Le système enregistre automatiquement les consultations effectuées au
+moyen d’un accès étendu en ligne. Les fichiers journaux indiquent au moins
+l’identité et la fonction de la personne ou la désignation de l’autorité qui effectue la consultation, le numéro de l’immeuble, la date et l’heure de la
+consultation. Ils sont conservés pendant deux ans (art. 30 al. 1 ORF). *
+5
 
 Art. 7
 
-Emolument pour accès
+Emoluments *
 
-L’accès étendu entraîne la perception d’un émolument forfaitaire annuel et
-un émolument calculé selon le nombre d’appels, conformément à l’annexe
-2.
+Les accès en ligne aux données du registre foncier entraînent la perception
+d’émoluments conformément à l’annexe 2 de la présente ordonnance. *
 1
 
+3
+
+211.612
 3a Communications et transactions électroniques *
 Art. 7a *
 
 Organisation
 
-Le service est compétent pour la mise en place et la gestion des commu nications et des transactions électroniques avec les registres fonciers. Il
-peut déléguer ses tâches conformément à l’article 949d CC.
+Le service est compétent pour la mise en place et la gestion des communications et des transactions électroniques avec les registres fonciers. Il peut
+déléguer ses tâches conformément à l’article 949d CC.
 1
 
 Art. 7b *
@@ -141,17 +186,17 @@ les registres fonciers selon l’article 38 ORF.
 1
 
 Sont notamment applicables: les articles 3 (équivalence des formes), 32
-(établissement d’extraits), 39 à 45 (déroulement et automatisation) et 86
-alinéa 3 (légalisation des signatures) ORF, les directives et règlements du
-DFJP et les modèles de l’OFRF (art. 40 al. 2 et 41 ORF), ainsi que la législation sur l’établissement d’actes authentiques électroniques et la légalisation électronique. Les directives du service règlent les modalités.
+(établissement d’extraits), 39 à 45 (déroulement et automatisation) et 86 alinéa 3 (légalisation des signatures) ORF, les directives et règlements du DFJP et les modèles de l’OFRF (art. 40 al. 2 et 41 ORF), ainsi que la législation
+sur l’établissement d’actes authentiques électroniques et la légalisation électronique. Les directives du service règlent les modalités.
 2
 
 Art. 7c *
 
 Droit d’accès et procédure
 
-Seuls les titulaires d’un droit à un accès étendu, au sens de l’article 4 de
-la présente ordonnance, peuvent communiquer et conduire des transactions par voie électronique avec les registres fonciers.
+Seuls les titulaires d’un droit à un accès étendu, au sens de l’article 4 de la
+présente ordonnance, peuvent communiquer et conduire des transactions
+par voie électronique avec les registres fonciers.
 1
 
 Les utilisateurs ont l’obligation de conclure avec le service une convention
@@ -159,10 +204,9 @@ qui règle les détails, notamment le cercle des bénéficiaires du droit d’ac
 et, cas échéant, les droits octroyés ou données qui sont rendues accessibles à ces personnes.
 2
 
-3
-
-211.612
-Les requêtes électroniques peuvent être transmises aux registres fonciers, conformément à l'article 40 alinéa 1 ORF, par l'intermédiaire de plateformes de messagerie, au sens des articles 2 et 4 OCEl-PCPP, ou par l’intermédiaire des pages Internet de la Confédération ou du Canton.
+Les requêtes électroniques peuvent être transmises aux registres fonciers,
+conformément à l'article 40 alinéa 1 ORF, par l'intermédiaire de plateformes
+de messagerie, au sens des articles 2 et 4 OCEl-PCPP, ou par l’intermédiaire des pages Internet de la Confédération ou du Canton.
 3
 
 Art. 7d *
@@ -172,15 +216,17 @@ Réquisitions
 Les réquisitions peuvent être transmises au registre foncier soit exclusivement sur support papier, soit intégralement par voie électronique.
 1
 
+4
+
+211.612
 Les requêtes sont réputées être parvenues à l’office au moment indiqué
-dans la quittance de réception délivrée par la plateforme de messagerie
-(art. 43 ORF).
+dans la quittance de réception délivrée par la plateforme de messagerie (art.
+43 ORF).
 2
 
-Les cédules hypothécaires sur papier rattachées à une réquisition électronique doivent être adressées à l’office du registre foncier au plus tard le
-jour de réception de la requête électronique et être munies du numéro de
-référence électronique. Le moment de réception des cédules hypothécaires
-sur papier n’est pas déterminant.
+Les cédules hypothécaires sur papier rattachées à une réquisition électronique doivent être adressées à l’office du registre foncier au plus tard le jour
+de réception de la requête électronique et être munies du numéro de référence électronique. Le moment de réception des cédules hypothécaires sur
+papier n’est pas déterminant.
 3
 
 Art. 7e *
@@ -210,2487 +256,1457 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur dès sa publication dans le Bulletin officiel.
 1
 
-4
-
-211.612
 T1 Disposition transitoire de la modification du 18.06.2014 *
 Art. T1-1 *
 Les conventions particulières de l’article 5 signées par les différents titulaires du droit avant la présente modification restent valables. Les clauses
-de ces conventions sont étendues et s’appliquent obligatoirement au nouvel accès de données.
+de ces conventions sont étendues et s’appliquent obligatoirement au nouvel
+accès de données.
 1
 
-A1 Annexe 1 à l'article 4
+5
+
+211.612
+T2 Disposition transitoire de la modification du 07.02.2024 *
+Art. T2-1 *
+Les conventions particulières signées par les différents utilisateurs avant
+toute modification de la présente ordonnance restent valables. Les clauses
+de ces conventions sont étendues ou adaptées et s’appliquent obligatoirement au nouvel accès de données.
+1
+
+A1 Annexe 1 – Rôles, droits et groupes d'utilisateurs (art. 4a al.
+2, art. 5 al. 1 et art. 6 al. 1) *
 Art. A1-1
 1
 
-Utili- 1
-sateur
+Rôles *
 
-2
+…*
+R0
 
-3
+Propriété** *
 
-4
+R1 R2 R3 R4 R5 R6
 
-5
+X*** X
 
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+No. de PJ et mode d’acquisition *
+
+X*
+
+X*
+
+X
+
+X
+
+X
+
+X
+
+Servitudes *
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Charges foncières *
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Mentions (publiques)**** *
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Droits de gage *
+
+X
+
+X
+
+Annotations *
+
+X
+
+X
+
+Immeubles dépendants *
+Plan SIT / RDPPF *
+
+X
+
+Mentions (toutes) *
+
+X
+
+Inscription du journal en cours *
+
+X*
+
+X*
+
+X*
+
+X*
+
+Valeurs cadastrales *
+
+X*
+
+X*
+
+X*
+
+X*
+
+Adresses de correspondance *
+Recherche par immeuble déterminé *
+Recherche par personne (propriétaire ou
+titulaire de droits) *
 6
 
-7
+X
 
-8
+X*
 
-9
+X*
 
-10
+X
 
-Notaire
+X
 
-oui
+X
 
-oui
+X
 
-oui
+X
 
-oui
+X
 
-oui
+X
 
-oui
+X
 
-oui
+X
 
-oui
+X
 
-oui *
+X
 
-oui
+X
 
-Inge- non
-nieur
-sgéomètr
-es
-(inscrits
-au
-registr
-e
-des
-géomètr
-es)
-
-oui *
-
-oui
-
-oui *
-
-oui *
-
-oui *
-
-oui *
-
-non
-
-non
-
-non
-
-5
+X
 
 211.612
-Utili- 1
-sateur
-
-2
-
 3
 
-4
+* Selon intérêt et justification.
 
-5
+** Désignation et état descriptif de l’immeuble, nom et identité du propriétaire, forme de propriété et date d'acquisition (art. 26 al. 1 let. a ORF).
+*** Uniquement désignation et état descriptif de l’immeuble, nom du propriétaire et forme de propriété (art. 27 al. 1 ORF).
+**** Selon l’article 26 alinéa 1 lettre c ORF. *
+Art. A1-2 * Droits
+1
 
-6
+Droit
 
-7
+Description
 
-8
+D24*
 
-9
+Recherche par propriétaire limitée aux immeubles propriétés de
+l’utilisateur
 
-10
+D25*
 
-Etat- non
-major
+Recherche par titulaire de droits limitée aux immeubles sur lesquels
+l’utilisateur détient des droits
 
-non
+D26
 
-non
+Recherche par propriétaire
 
-non
+D27
 
-non
+Recherche par titulaire de droits
 
-non
-
-non
-
-non
-
-non
-
-non
-
-Adoui
-ministration
-cantonale
-des
-financ
-es**
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-non
-
-non
-
-oui
-
-Ser- oui
-vice
-cantonal
-des
-contr
-ibutions
-***
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-non
-
-oui
-
-oui
-
-Département
-des
-financ
-es et
-des
-institutions:
-
-6
-
-211.612
-Utili- 1
-sateur
-
+D28a Affichage de l’historique
+D28b Recherche dans l’historique
+D29** Pièces justificatives
 2
 
-3
+* Selon l'état de la technique (cf. art. 4a al. 3 let. d).
 
-4
+** Le droit D29 ne peut être octroyé que dans les conditions de l’articlle 28
+alinéa 2 ORF, selon intérêt et justification.
+Art. A1-3 * Groupes d'utilisateurs
+1
 
-5
+Groupe
 
-6
+Canton
 
-7
+A
 
-8
+Personnes habilitées à dresser des actes R6 avec D26 à
+authentiques et leurs auxiliaires
+D29
 
-9
+B
 
-10
+Ingénieurs géomètres inscrits au registre
+des géomètres et leurs auxiliaires
 
-Ser- non
-vice
-des
-ressour
-ces
-humain
-es
+Suisse
+R1*
 
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-1.
-non
-Section
-juridique
-
-non
-
-oui
-
-non
-
-non
-
-non
-
-oui
-
-non
-
-non
-
-non
-
-2.
-non
-Section
-des
-financ
-es
-communales
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Service
-des
-affaire
-s intérieur
-es et
-communales
-:
+R1 ou R2 (limité R0
+à des travaux
+spécifiques : R5*)
 
 7
 
 211.612
-Utili- 1
-sateur
+Groupe
+
+Canton
+
+Suisse
+
+C
+
+Autorités cantonales
+
+R0 à R6 avec
+D24 à D29*
+
+idem
+
+D
+
+Autorités communales
+
+R0 à R6 avec
+R0
+D24 à D29 (limité
+au territoire de la
+commune
+concernée)*
+
+D1
+
+Teneurs de registre
+
+R1 ou R3 avec
+R0
+D26 à D28b (limité au territoire de
+la commune
+concernée)
+
+E
+
+Avocats inscrits au registre des avocats
+
+R1
+
+R0
+
+F
+
+Autorités fédérales
+
+R0 à R6 avec
+D24 à D29*
+
+idem
+
+G-L Banques, Société suisse de crédit hôtelier, Caisses de pension, Assurances,
+Institutions reconnues selon l’article 76
+alinéa 1 lettre a LDFR
+
+R1, R2 ou R5*
+
+idem
+
+M1
+
+Propriétaires déterminés
+
+R0, R1 ou/à R6
+avec D24 et
+D29*/**
+
+R0
+
+M2
+
+Titulaires de droits déterminés
+
+R0, R1 ou/à R6
+avec D25*/**
+
+R0
+
+N
+
+Gérances immobilières habilitées à effec- R0 ou R1*/**
+tuer des consultations en tant qu’auxiliaires de propriétaires ou de titulaires de
+droits
+
+R0
+
+P0
+
+Accès public (art. 27 al. 1 ORF)
+
+R0
 
 2
 
-3
+R0
 
-4
+* Selon intérêt et justification.
 
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Senon
-crétariat
-à
-l'égalité et
-à la
-famille
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Ser- non
-vice
-juridique
-des
-financ
-es et
-du
-personnel
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Ser- non
-vice
-cantonal
-de
-l'informatique
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-8
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Etat- non
-major
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Ser- non
-vice
-juridique
-de la
-sécurité et
-de la
-justice
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Département
-de la
-formation
-et de
-la
-sécurité:
-
-Police
-cantonale:
-
-9
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-1.
-oui
-Etatmajor/S
-ection
-financière
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-non
-
-oui
-
-oui
-
-non
-
-oui
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Service
-de la
-sécurité civile
-et
-militaire:
-1.
-non
-Office
-cantonal
-de la
-protection
-civile/
-Cons
-tructions
-Pci
-
-10
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Ser- non
-vice
-de la
-circulation
-et de
-la
-navigation
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Eta- non
-blissement
-s pénitentiaire
-s
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Ser- non
-vice
-de la
-population
-et
-des
-migrations
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-11
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Ser- non
-vice
-administratif
-et juridique
-de la
-formation
-et du
-sport
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Ser- non
-vice
-de la
-formation
-tertiaire
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Ser- non
-vice
-de
-l'enseignement
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-12
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Ser- non
-vice
-de la
-formation
-professionnelle
-**
-
-non
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-non
-
-non
-
-non
-
-Ser- non
-vice
-cantonal
-de la
-jeuness
-e
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Département
-de
-l'économie,
-de
-l'éner
-gie
-et du
-territoire:
-Etat- non
-major
-
-13
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Ser- oui
-vice
-administratif
-et juridique
-
-oui
-
-oui
-
-oui
-
-oui
-
-non
-
-oui
-
-non
-
-non
-
-oui
-
-Ser- non
-vice
-du
-développement
-économiqu
-e
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Ser- non
-vice
-de
-l'industrie,
-du
-commerc
-e et
-du
-travail
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-14
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Ser- oui
-vice
-de
-l'agriculture*
-**
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-non
-
-non
-
-oui
-
-Ser- non
-vice
-de
-l'éner
-gie
-et
-des
-force
-s hydraulique
-s
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Ser- oui
-vice
-du
-développement
-territorial
-
-non
-
-oui
-
-non
-
-non
-
-non
-
-oui
-
-non
-
-non
-
-non
-
-15
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Ser- oui
-vice
-des
-registr
-e
-fonciers
-et de
-la
-géomatique
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-Cais
-se
-cantonale
-de
-chômag
-e
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-16
-
-non
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Etat- non
-major
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Ser- oui
-vice
-administratif
-et juridique
-
-non
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-non
-
-non
-
-oui
-
-Ser- non
-vice
-des
-trans
-ports
-
-non
-
-oui
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Département
-des
-trans
-ports
-, de
-l'équi
-pement
-et de
-l'environnement
-:
-
-17
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Ser- oui
-vice
-des
-route
-s et
-des
-cour
-s
-d'eau
-***
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-non
-
-non
-
-oui
-
-1.
-oui
-Gestion
-des
-immeu
-bles*
-*
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-non
-
-non
-
-non
-
-2.
-non
-Patrimoin
-e****
-
-non
-
-oui
-
-non
-
-non
-
-non
-
-oui
-
-non
-
-non
-
-non
-
-Service
-des
-bâtiment
-s,
-monument
-s et
-archéol
-ogie:
-
-18
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Ser- non
-vice
-de la
-protection
-de
-l'environnement
-
-non
-
-oui
-
-non
-
-non
-
-non
-
-oui
-
-non
-
-non
-
-non
-
-Ser- non
-vice
-de la
-chas
-se,
-de la
-pêch
-e et
-de la
-faun
-e
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Ser- non
-vice
-des
-forêts
-et du
-paysage
-***
-
-non
-
-oui
-
-oui
-
-non
-
-non
-
-oui
-
-non
-
-non
-
-non
-
-19
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-non
-
-non
-
-non
-
-Département
-de la
-santé,
-des
-affaire
-s sociale
-s et
-de la
-cultu
-re:
-Etat- non
-major
-Service
-de la
-santé
-publiqu
-e:
-1.
-oui
-Section
-gestion
-et financ
-es**
-
-20
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Ser- non
-vice
-de la
-cons
-ommation
-et affaire
-s vétérinaire
-s
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-1.
-oui
-Section
-juridique
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-non
-
-oui
-
-oui
-
-Cent non
-re
-médicoéducatif,
-La
-Castalie
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Service
-de
-l'action
-sociale:
-
-21
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Ser- non
-vice
-de
-protection
-des
-travaille
-urs
-et
-des
-relations
-du
-travail
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Ser- non
-vice
-de la
-cultu
-re
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Ofoui
-fices
-des
-poursuite
-s et
-faillit
-es
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-non
-
-oui
-
-oui
-
-Chan
-cellerie
-d'Eta
-t:
-
-22
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-1. Af- oui
-faire
-s juridique
-
-non
-
-oui
-
-non
-
-non
-
-non
-
-oui
-
-non
-
-non
-
-oui
-
-2. In- non
-formation
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Ins- oui
-pection
-cantonale
-des
-financ
-es**
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-non
-
-non
-
-oui
-
-Ser- non
-vice
-parlementaire
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Auto- non
-rités
-judiciaire
-s
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Mioui
-nistère
-public**
-***
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-non
-
-oui
-
-oui
-
-23
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Adnon
-ministrations
-communales
-******
-
-non
-
-oui
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Teoui
-neur
-s des
-cadastr
-es***
-***
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-non
-
-oui
-
-Insti- oui
-tutions
-(art.
-28
-al. 1
-let. b
-ORF
-)
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-non
-
-non
-
-non
-
-avocats
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-24
-
-non
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-Per- oui
-sonn
-es
-pour
-les
-immeu
-bles
-qui
-leur
-appartienn
-ent
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-non
-
-non
-
-oui
-
-Per- non
-sonn
-es
-pour
-les
-immeu
-bles
-sur
-lesquels
-elles
-ont
-des
-droit
-s
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-1 = mode d'acquisition; 2 = droits de gage; 3 = servitudes; 4 = charges
-foncières;5 = annotations; 6 = mentions (toutes); 7 = mentions (Art. 26. al.
-1 let. c ORF); 8 = pièces justificatives; 9 = recherche par personne; 10 =
-historique.
-2
-
+** Selon l'état de la technique (cf. art. 4a al. 3 let. d).
 3
 
 Limitations:
 
-** limitation aux immeubles propriété du canton
-*** d'après la section, restrictions en fonction des activités officielles
-25
+A/B/C/D/D1/F: Accès limité aux données nécessaires à l’accomplissement
+de leurs tâches légales (art. 28 al. 1 let. a ORF).
+8
 
 211.612
-**** immeubles de propriété privée
-***** limitation aux cas où l'établissement des faits s'effectue d'office
-****** limitation à la commune respective
+E: Accès limité aux données nécessaires à l’exercice de leur profession, en
+rapport avec les actes juridiques concernant des immeubles (art. 28 al. 1 let.
+c ORF).
+G-L: Accès limité aux données nécessaires à l’accomplissement de leurs
+tâches dans le domaine hypothécaire (art. 28 al. 1 let. b ORF).
+M1: Accès limité aux immeubles qui leur appartiennent (art. 28 al. 1 let. d ch.
+1 ORF).
+M2: Accès limité aux immeubles sur lesquels ils ont des droits, pour autant
+que ces données soient nécessaires à l’exercice de leur activité ou à la dé fense de leurs intérêts (art. 28 al. 1 let. d ch. 2 ORF).
+N: Accès limité aux données nécessaires aux consultations en tant qu’auxiliaires des personnes visées à l’article 28 alinéa 1 lettre d ORF (art. 28 al. 1
+let. e ORF).
+P0: L’accès public n’a lieu qu’en relation avec un immeuble déterminé et le
+système d’informations est protégé contre les appels en série (art. 27 al. 2
+ORF).
 
-A2 Annexe 2 à l'article 7
+A2 Annexe 2 – Emoluments (art. 7) *
 Art. A2-1
 
 Emoluments pour l’accès au registre foncier informatisé
 
-Données du grand livre ouvertes au public: l’accès aux donnés publiques
-selon l’article 27 alinéa 1 ORF est gratuit.
+L’accès aux donnés publiques selon l'article 27 alinéa 1 ORF (art. 5 de la
+présente ordonnance) est gratuit. *
 1
 
 2
 
 Accès étendu:
 
-a)
-
-b)
-
-26
-
-les personnes habilitées à dresser des actes authentiques - ingénieurs-géomètres - personnes selon l’article 28 alinéa 1 lettre b ORF:
+a) * toutes personnes, sous réserve des lettres suivantes:
 1.
-émolument unique (demande de traitement, convention, ouverture de compte)
-Fr. 200
-2.
-émolument forfaitaire annuel (l’émolument
+émolument unique (demande de traitement,
+convention, ouverture de compte)
+2. * émolument forfaitaire annuel (l’émolument
 forfaitaire annuel est prélevé à l’avance)
-Fr. 50
 3.
 en plus, par appel d’immeuble (le prélèvement de l’émolument par appel s’effectue
 aussi une fois par année)
+b) * autorités fédérales, cantonales et communales:
+1. * l’accès aux données est gratuit.
+
+Fr. 200
+Fr. 50
+
 Fr. 1
-autorités cantonales et communales:
-1.
-l’accès aux données informatisées du grand livre est gratuit
-pour les autorités cantonales et communales.
+
+9
 
 211.612
 
 Tableau des modifications par date de décision
-Décision
+Adoption
 
-Elément
+Entrée en vigueur Elément
+
+17.10.2012
+18.06.2014
+18.06.2014
+18.06.2014
+18.06.2014
+
+01.02.2013
+27.06.2014
+27.06.2014
+27.06.2014
+27.06.2014
 
 Modification
 
-Source publication
+Source
+publication
+première version BO/Abl. 5/2013
+modifié
+BO/Abl. 26/2014
+introduit
+BO/Abl. 26/2014
+introduit
+BO/Abl. 26/2014
+modifié
+BO/Abl. 26/2014
 
-17.10.2012
-
-Entrée en
-vigueur
-01.02.2013
+23.12.2020 01.03.2021
 
 Acte législatif
-
-BO/Abl. 5/2013
-
-18.06.2014
-18.06.2014
-18.06.2014
-18.06.2014
-
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-
-18.06.2014
-
-27.06.2014
-
-modifié
-
-BO/Abl. 26/2014
-
-18.06.2014
-
-27.06.2014
-
-modifié
-
-BO/Abl. 26/2014
-
-18.06.2014
-
-27.06.2014
-
-modifié
-
-BO/Abl. 26/2014
-
-18.06.2014
-
-27.06.2014
-
-modifié
-
-BO/Abl. 26/2014
-
-18.06.2014
-
-27.06.2014
-
-modifié
-
-BO/Abl. 26/2014
-
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-
 Art. 8 al. 1
 Titre T1
 Art. T1-1
 Art. A1-1 al. 1,
-Tableau, "Notaire" /
-"9"
+Tableau, "Notaire" / "9"
 Art. A1-1 al. 1,
-Tableau,
-"Ingenieursgéomètres (inscrits
-au registre des
+Tableau, "Ingenieursgéomètres (inscrits au
+registre des
 géomètres)" / "2"
 Art. A1-1 al. 1,
-Tableau,
-"Ingenieursgéomètres (inscrits
-au registre des
+Tableau, "Ingenieursgéomètres (inscrits au
+registre des
 géomètres)" / "4"
 Art. A1-1 al. 1,
-Tableau,
-"Ingenieursgéomètres (inscrits
-au registre des
+Tableau, "Ingenieursgéomètres (inscrits au
+registre des
 géomètres)" / "5"
 Art. A1-1 al. 1,
-Tableau,
-"Ingenieursgéomètres (inscrits
-au registre des
+Tableau, "Ingenieursgéomètres (inscrits au
+registre des
 géomètres)" / "6"
 Art. A1-1 al. 1,
-Tableau,
-"Ingenieursgéomètres (inscrits
-au registre des
+Tableau, "Ingenieursgéomètres (inscrits au
+registre des
 géomètres)" / "7"
 Préambule
+
+23.12.2020 01.03.2021
+
 Titre 3a
+
+introduit
+
+23.12.2020 01.03.2021
+
 Art. 7a
+
+introduit
+
+23.12.2020 01.03.2021
+
 Art. 7b
+
+introduit
+
+23.12.2020 01.03.2021
+
 Art. 7c
+
+introduit
+
+23.12.2020 01.03.2021
+
 Art. 7d
+
+introduit
+
+23.12.2020 01.03.2021
+
 Art. 7e
 
-première
-version
-modifié
 introduit
-introduit
-modifié
+
+07.02.2024 01.03.2024
+
+Titre 2
+
+abrogé
+
+07.02.2024 01.03.2024
+
+Art. 3
+
+abrogé
+
+18.06.2014 27.06.2014
+
+18.06.2014 27.06.2014
+
+18.06.2014 27.06.2014
+
+18.06.2014 27.06.2014
+
+18.06.2014 27.06.2014
+
+10
 
 modifié
+
+BO/Abl. 26/2014
+
+modifié
+
+BO/Abl. 26/2014
+
+modifié
+
+BO/Abl. 26/2014
+
+modifié
+
+BO/Abl. 26/2014
+
+modifié
+
+BO/Abl. 26/2014
+
+modifié
+
+RO/AGS 2020134
+RO/AGS 2020134
+RO/AGS 2020134
+RO/AGS 2020134
+RO/AGS 2020134
+RO/AGS 2020134
+RO/AGS 2020134
+RO/AGS 2024019
+RO/AGS 2024019
+
+211.612
+Adoption
+
+Entrée en vigueur Elément
+
+Modification
+
+07.02.2024 01.03.2024
+
+Titre 3
+
+modifié
+
+07.02.2024 01.03.2024
+
+Art. 4
+
+titre modifié
+
+07.02.2024 01.03.2024
+
+Art. 4 al. 1
+
+modifié
+
+07.02.2024 01.03.2024
+
+Art. 4 al. 2
+
+abrogé
+
+07.02.2024 01.03.2024
+
+Art. 4a
+
 introduit
+
+07.02.2024 01.03.2024
+
+Art. 5
+
+titre modifié
+
+07.02.2024 01.03.2024
+
+Art. 5 al. 1
+
+modifié
+
+07.02.2024 01.03.2024
+
+Art. 5 al. 2
+
+modifié
+
+07.02.2024 01.03.2024
+
+Art. 5 al. 3
+
+modifié
+
+07.02.2024 01.03.2024
+
+Art. 6
+
+titre modifié
+
+07.02.2024 01.03.2024
+
+Art. 6 al. 1
+
+modifié
+
+07.02.2024 01.03.2024
+
+Art. 6 al. 2
+
+modifié
+
+07.02.2024 01.03.2024
+
+Art. 6 al. 3
+
+modifié
+
+07.02.2024 01.03.2024
+
+Art. 6 al. 4
+
 introduit
+
+07.02.2024 01.03.2024
+
+Art. 6 al. 5
+
 introduit
+
+07.02.2024 01.03.2024
+
+Art. 7
+
+titre modifié
+
+07.02.2024 01.03.2024
+
+Art. 7 al. 1
+
+modifié
+
+07.02.2024 01.03.2024
+
+Titre T2
+
 introduit
+
+07.02.2024 01.03.2024
+
+Art. T2-1
+
+introduit
+
+07.02.2024 01.03.2024
+
+Titre A1
+
+modifié
+
+07.02.2024 01.03.2024
+
+Art. A1-1
+
+titre modifié
+
+07.02.2024 01.03.2024
+
+Art. A1-1 al. 1
+
+abrogé
+
+07.02.2024 01.03.2024
+
+Art. A1-1 al. 2
+
+modifié
+
+07.02.2024 01.03.2024
+
+Art. A1-1 al. 2,
+Tableau, "Propriété**"
+Art. A1-1 al. 2,
+Tableau, "Immeubles
+dépendants"
+Art. A1-1 al. 2,
+Tableau, "Plan SIT /
+RDPPF"
+
+introduit
+
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+
 introduit
 introduit
 
-RO/AGS 2020-134
-RO/AGS 2020-134
-RO/AGS 2020-134
-RO/AGS 2020-134
-RO/AGS 2020-134
-RO/AGS 2020-134
-RO/AGS 2020-134
+Source
+publication
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
 
-BO/Abl. 26/2014
-BO/Abl. 26/2014
-BO/Abl. 26/2014
-BO/Abl. 26/2014
+11
 
-27
+211.612
+Adoption
+
+Entrée en vigueur Elément
+
+07.02.2024 01.03.2024
+
+Modification
+introduit
+
+07.02.2024 01.03.2024
+
+Art. A1-1 al. 2,
+Tableau, "No. de PJ et
+mode d’acquisition"
+Art. A1-1 al. 2,
+Tableau, "Servitudes"
+Art. A1-1 al. 2,
+Tableau, "Charges
+foncières"
+Art. A1-1 al. 2,
+Tableau, "Mentions
+(publiques)****"
+Art. A1-1 al. 2,
+Tableau, "Mentions
+(toutes)"
+Art. A1-1 al. 2,
+Tableau, "Droits de
+gage"
+Art. A1-1 al. 2,
+Tableau, "Annotations"
+Art. A1-1 al. 2,
+Tableau, "Inscription
+du journal en cours"
+Art. A1-1 al. 2,
+Tableau, "Valeurs
+cadastrales"
+Art. A1-1 al. 2,
+Tableau, "Adresses de
+correspondance"
+Art. A1-1 al. 2,
+Tableau, "Recherche
+par immeuble
+déterminé"
+Art. A1-1 al. 2,
+Tableau, "Recherche
+par personne
+(propriétaire ou titulaire
+de droits)"
+Art. A1-1 al. 3
+
+07.02.2024 01.03.2024
+
+Art. A1-2
+
+introduit
+
+07.02.2024 01.03.2024
+
+Art. A1-3
+
+introduit
+
+07.02.2024 01.03.2024
+
+Titre A2
+
+modifié
+
+07.02.2024 01.03.2024
+
+Art. A2-1 al. 1
+
+modifié
+
+07.02.2024 01.03.2024
+
+Art. A2-1 al. 2, a)
+
+modifié
+
+07.02.2024 01.03.2024
+
+Art. A2-1 al. 2, a), 2.
+
+modifié
+
+07.02.2024 01.03.2024
+
+Art. A2-1 al. 2, b)
+
+modifié
+
+07.02.2024 01.03.2024
+
+Art. A2-1 al. 2, b), 1.
+
+modifié
+
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+07.02.2024 01.03.2024
+
+07.02.2024 01.03.2024
+
+12
+
+introduit
+introduit
+
+Source
+publication
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+
+introduit
+
+RO/AGS 2024019
+
+introduit
+
+RO/AGS 2024019
+
+introduit
+
+RO/AGS 2024019
+
+introduit
+
+RO/AGS 2024019
+RO/AGS 2024019
+
+introduit
+introduit
+
+RO/AGS 2024019
+
+introduit
+
+RO/AGS 2024019
+
+introduit
+
+RO/AGS 2024019
+
+introduit
+
+RO/AGS 2024019
+
+modifié
+
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
 
 211.612
 
 Tableau des modifications par disposition
 Elément
 
-Décision
+Adoption
 
 Acte législatif
-
-17.10.2012
+Préambule
 
 Entrée en
 vigueur
-01.02.2013
+17.10.2012 01.02.2013
+23.12.2020 01.03.2021
 
-Préambule
+Titre 2
+
+07.02.2024 01.03.2024
+
+Art. 3
+
+07.02.2024 01.03.2024
+
+Titre 3
+
+07.02.2024 01.03.2024
+
+Art. 4
+
+07.02.2024 01.03.2024
+
+Art. 4 al. 1
+
+07.02.2024 01.03.2024
+
+Art. 4 al. 2
+
+07.02.2024 01.03.2024
+
+Art. 4a
+
+07.02.2024 01.03.2024
+
+Art. 5
+
+07.02.2024 01.03.2024
+
+Art. 5 al. 1
+
+07.02.2024 01.03.2024
+
+Art. 5 al. 2
+
+07.02.2024 01.03.2024
+
+Art. 5 al. 3
+
+07.02.2024 01.03.2024
+
+Art. 6
+
+07.02.2024 01.03.2024
+
+Art. 6 al. 1
+
+07.02.2024 01.03.2024
+
+Art. 6 al. 2
+
+07.02.2024 01.03.2024
+
+Art. 6 al. 3
+
+07.02.2024 01.03.2024
+
+Art. 6 al. 4
+
+07.02.2024 01.03.2024
+
+Art. 6 al. 5
+
+07.02.2024 01.03.2024
+
+Art. 7
+
+07.02.2024 01.03.2024
+
+Art. 7 al. 1
+
+07.02.2024 01.03.2024
+
 Titre 3a
+
+23.12.2020 01.03.2021
+
 Art. 7a
+
+23.12.2020 01.03.2021
+
 Art. 7b
+
+23.12.2020 01.03.2021
+
 Art. 7c
-Art. 7d
-Art. 7e
-Art. 8 al. 1
-Titre T1
-Art. T1-1
-Art. A1-1 al. 1,
-Tableau, "Notaire" /
-"9"
-Art. A1-1 al. 1,
-Tableau,
-"Ingenieursgéomètres (inscrits
-au registre des
-géomètres)" / "2"
-Art. A1-1 al. 1,
-Tableau,
-"Ingenieursgéomètres (inscrits
-au registre des
-géomètres)" / "4"
-Art. A1-1 al. 1,
-Tableau,
-"Ingenieursgéomètres (inscrits
-au registre des
-géomètres)" / "5"
-Art. A1-1 al. 1,
-Tableau,
-"Ingenieursgéomètres (inscrits
-au registre des
-géomètres)" / "6"
-Art. A1-1 al. 1,
-Tableau,
-"Ingenieursgéomètres (inscrits
-au registre des
-géomètres)" / "7"
 
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-18.06.2014
-18.06.2014
-18.06.2014
-18.06.2014
-
-28
+23.12.2020 01.03.2021
 
 Modification
 
-Source publication
-BO/Abl. 5/2013
+Source
+publication
+première version BO/Abl. 5/2013
+modifié
+RO/AGS 2020134
+abrogé
+RO/AGS 2024019
+abrogé
+RO/AGS 2024019
+modifié
+RO/AGS 2024019
+titre modifié
+RO/AGS 2024019
+modifié
+RO/AGS 2024019
+abrogé
+RO/AGS 2024019
+introduit
+RO/AGS 2024019
+titre modifié
+RO/AGS 2024019
+modifié
+RO/AGS 2024019
+modifié
+RO/AGS 2024019
+modifié
+RO/AGS 2024019
+titre modifié
+RO/AGS 2024019
+modifié
+RO/AGS 2024019
+modifié
+RO/AGS 2024019
+modifié
+RO/AGS 2024019
+introduit
+RO/AGS 2024019
+introduit
+RO/AGS 2024019
+titre modifié
+RO/AGS 2024019
+modifié
+RO/AGS 2024019
+introduit
+RO/AGS 2020134
+introduit
+RO/AGS 2020134
+introduit
+RO/AGS 2020134
+introduit
+RO/AGS 2020134
 
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
+13
 
-première
-version
-modifié
+211.612
+Elément
+
+Modification
+
+Art. 7d
+
+Entrée en
+vigueur
+23.12.2020 01.03.2021
+
+Art. 7e
+
+23.12.2020 01.03.2021
+
 introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
+
+Art. 8 al. 1
+Titre T1
+Art. T1-1
+Titre T2
 
 18.06.2014
-
-27.06.2014
-
-modifié
-
-BO/Abl. 26/2014
-
 18.06.2014
-
-27.06.2014
-
-modifié
-
-BO/Abl. 26/2014
-
 18.06.2014
+07.02.2024
 
 27.06.2014
+27.06.2014
+27.06.2014
+01.03.2024
+
+modifié
+introduit
+introduit
+introduit
+
+Art. T2-1
+
+07.02.2024 01.03.2024
+
+introduit
+
+Titre A1
+
+07.02.2024 01.03.2024
+
+modifié
+
+Art. A1-1
+
+07.02.2024 01.03.2024
+
+titre modifié
+
+Art. A1-1 al. 1
+
+07.02.2024 01.03.2024
+
+abrogé
+
+Art. A1-1 al. 1, Tableau,
+"Notaire" / "9"
+Art. A1-1 al. 1, Tableau,
+"Ingenieurs-géomètres
+(inscrits au registre des
+géomètres)" / "2"
+Art. A1-1 al. 1, Tableau,
+"Ingenieurs-géomètres
+(inscrits au registre des
+géomètres)" / "4"
+Art. A1-1 al. 1, Tableau,
+"Ingenieurs-géomètres
+(inscrits au registre des
+géomètres)" / "5"
+Art. A1-1 al. 1, Tableau,
+"Ingenieurs-géomètres
+(inscrits au registre des
+géomètres)" / "6"
+Art. A1-1 al. 1, Tableau,
+"Ingenieurs-géomètres
+(inscrits au registre des
+géomètres)" / "7"
+Art. A1-1 al. 2
+
+18.06.2014 27.06.2014
+
+modifié
+
+Source
+publication
+RO/AGS 2020134
+RO/AGS 2020134
+BO/Abl. 26/2014
+BO/Abl. 26/2014
+BO/Abl. 26/2014
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+BO/Abl. 26/2014
+
+18.06.2014 27.06.2014
 
 modifié
 
 BO/Abl. 26/2014
 
-18.06.2014
-
-27.06.2014
+18.06.2014 27.06.2014
 
 modifié
 
 BO/Abl. 26/2014
 
-18.06.2014
-
-27.06.2014
+18.06.2014 27.06.2014
 
 modifié
 
 BO/Abl. 26/2014
 
-RO/AGS 2020-134
-RO/AGS 2020-134
-RO/AGS 2020-134
-RO/AGS 2020-134
-RO/AGS 2020-134
-RO/AGS 2020-134
-RO/AGS 2020-134
+18.06.2014 27.06.2014
+
+modifié
+
 BO/Abl. 26/2014
+
+18.06.2014 27.06.2014
+
+modifié
+
 BO/Abl. 26/2014
-BO/Abl. 26/2014
-BO/Abl. 26/2014
+
+07.02.2024 01.03.2024
+
+modifié
+
+Art. A1-1 al. 2, Tableau,
+"Propriété**"
+Art. A1-1 al. 2, Tableau,
+"Immeubles
+dépendants"
+Art. A1-1 al. 2, Tableau,
+"Plan SIT / RDPPF"
+Art. A1-1 al. 2, Tableau,
+"No. de PJ et mode
+d’acquisition"
+Art. A1-1 al. 2, Tableau,
+"Servitudes"
+Art. A1-1 al. 2, Tableau,
+"Charges foncières"
+
+07.02.2024 01.03.2024
+
+introduit
+
+07.02.2024 01.03.2024
+
+introduit
+
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+
+07.02.2024 01.03.2024
+
+introduit
+
+07.02.2024 01.03.2024
+
+introduit
+
+07.02.2024 01.03.2024
+
+introduit
+
+07.02.2024 01.03.2024
+
+introduit
+
+14
+
+Adoption
+
+introduit
+
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+
+211.612
+Elément
+Art. A1-1 al. 2, Tableau,
+"Mentions
+(publiques)****"
+Art. A1-1 al. 2, Tableau,
+"Mentions (toutes)"
+Art. A1-1 al. 2, Tableau,
+"Droits de gage"
+Art. A1-1 al. 2, Tableau,
+"Annotations"
+Art. A1-1 al. 2, Tableau,
+"Inscription du journal en
+cours"
+Art. A1-1 al. 2, Tableau,
+"Valeurs cadastrales"
+Art. A1-1 al. 2, Tableau,
+"Adresses de
+correspondance"
+Art. A1-1 al. 2, Tableau,
+"Recherche par
+immeuble déterminé"
+Art. A1-1 al. 2, Tableau,
+"Recherche par
+personne (propriétaire
+ou titulaire de droits)"
+Art. A1-1 al. 3
+
+Adoption
+
+Entrée en
+vigueur
+07.02.2024 01.03.2024
+
+Modification
+
+07.02.2024 01.03.2024
+
+introduit
+
+07.02.2024 01.03.2024
+
+introduit
+
+07.02.2024 01.03.2024
+
+introduit
+
+07.02.2024 01.03.2024
+
+introduit
+
+07.02.2024 01.03.2024
+
+introduit
+
+07.02.2024 01.03.2024
+
+introduit
+
+07.02.2024 01.03.2024
+
+introduit
+
+RO/AGS 2024019
+
+07.02.2024 01.03.2024
+
+introduit
+
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+
+introduit
+
+07.02.2024 01.03.2024
+
+modifié
+
+Art. A1-2
+
+07.02.2024 01.03.2024
+
+introduit
+
+Art. A1-3
+
+07.02.2024 01.03.2024
+
+introduit
+
+Titre A2
+
+07.02.2024 01.03.2024
+
+modifié
+
+Art. A2-1 al. 1
+
+07.02.2024 01.03.2024
+
+modifié
+
+Art. A2-1 al. 2, a)
+
+07.02.2024 01.03.2024
+
+modifié
+
+Art. A2-1 al. 2, a), 2.
+
+07.02.2024 01.03.2024
+
+modifié
+
+Art. A2-1 al. 2, b)
+
+07.02.2024 01.03.2024
+
+modifié
+
+Art. A2-1 al. 2, b), 1.
+
+07.02.2024 01.03.2024
+
+modifié
+
+Source
+publication
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+RO/AGS 2024019
+
+15
