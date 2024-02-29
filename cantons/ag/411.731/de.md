@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.731"
 title: "Verordnung über die Mittel der Schulräte der Bezirke und die Entschädigung deren Mitglieder"
 lang: "de"
-version: "2008-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.731/versions/1317/show_as_json"
+version: "2024-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.731/versions/3396/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1026"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Mittel der Schulräte der Bezirke und die Entschädigung deren Mitglieder
 
-Vom 26.11.2003 (Stand 01.07.2008)
+Vom 26.11.2003 (Stand 01.03.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -23,23 +23,29 @@ beschliesst:
 
 ###### § 1 Mittel für allgemeine Aufgaben
 
-<sup>1</sup> Zur Bestreitung der laufenden Ausgaben, die für die Erledigung der Aufgaben gemäss § 77 Abs. 1 und Abs. 2 des Schulgesetzes erforderlich sind, erhält der Schulrat jedes Bezirks jährlich einen Sockelbeitrag von Fr. 800.– zuzüglich einem Pauschalbetrag von Fr. 10.– pro Volksschulabteilung im jeweiligen Bezirk.
+<sup>1</sup> Zur Bestreitung der laufenden Ausgaben, die für die Erledigung allgemeiner Aufgaben und der Aufgabe gemäss § 77 Abs. 4 des Schulgesetzes erforderlich sind, erhält der Schulrat jedes Bezirks jährlich einen Sockelbeitrag von Fr. 1'000.– zuzüglich eines Pauschalbetrags von Fr. 15.– pro Volksschulabteilung im jeweiligen Bezirk. \*
 
-<sup>2</sup> Der Pauschalbetrag pro Volksschulabteilung wird reduziert, wenn die Reserven des Schulrats den Betrag gemäss Abs. 1 überschreiten.
+<sup>2</sup> Der Pauschalbetrag pro Volksschulabteilung wird reduziert, wenn die Reserven des Schulrats den Betrag gemäss Absatz 1 überschreiten. \*
 
-###### § 2 \* Mittel für Beschwerden
+###### § 1a \* Mittel für Orientierungs- und Weiterbildungsveranstaltungen
 
-<sup>1</sup> Für die Bearbeitung jeder Beschwerde gemäss § 77 Abs. 3 des Schulgesetzes richtet der Kanton dem Schulrat jedes Bezirks einen Pauschalbetrag von Fr. 800.– aus.
+<sup>1</sup> Zusätzlich zu den Mitteln gemäss § 1 Abs. 1 richtet der Kanton jedem Schulrat des Bezirks auf Gesuch hin für durchgeführte Orientierungs- und Weiterbildungsveranstaltungen einen Beitrag von insgesamt höchstens Fr. 1'000.– pro Jahr aus.
+
+<sup>2</sup> Gesuche um Beiträge an Orientierungs- und Weiterbildungsveranstaltungen sind spätestens 3 Monate nach deren Durchführung beim zuständigen Departement einzureichen und ausreichend zu dokumentieren.
+
+###### § 2 \* Mittel für Beschwerden und Beschwerdeentschädigung für die Mitglieder \*
+
+<sup>1</sup> Für die Bearbeitung jeder Beschwerde gemäss § 77 Abs. 3 des Schulgesetzes richtet der Kanton dem Schulrat des betreffenden Bezirks einen Pauschalbetrag von Fr. 1'500.– aus. \*
+
+<sup>2</sup> Der Pauschalbetrag wird zur Entschädigung derjenigen Mitglieder eingesetzt, die eine Beschwerde bearbeiten. \*
+
+<sup>3</sup> Teilen sich mehrere Mitglieder die Bearbeitung einer Beschwerde, wird der Pauschalbetrag nach Massgabe des Aufwands unter ihnen aufgeteilt. \*
 
 ###### § 3 Allgemeine Entschädigung für die Mitglieder
 
-<sup>1</sup> Für die Teilnahme an Sitzungen und die Anfertigung von Protokollen im Zusammenhang mit den allgemeinen Aufgaben gemäss § 77 Abs. 1 und Abs. 2 des Schulgesetzes erhalten die Mitglieder der Schulräte vom Kanton Entschädigungen und Ersatz ihrer Auslagen gemäss Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen.
+<sup>1</sup> Für die Teilnahme an Sitzungen und die Anfertigung von Protokollen im Zusammenhang mit ihrer Tätigkeit als Schulrätinnen und Schulräte erhalten alle Mitglieder vom Kanton Entschädigungen und den Ersatz ihrer Auslagen gemäss dem Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen. \*
 
-###### § 4 Beschwerdeentschädigung für die Mitglieder
-
-<sup>1</sup> Mitglieder der Schulräte, die Beschwerden bearbeiten, werden hiefür zusätzlich mit dem Pauschalbetrag gemäss § 2 entschädigt.
-
-<sup>2</sup> Teilen sich mehrere Mitglieder diese Aufgabe, wird der Pauschalbetrag nach Massgabe des Aufwands unter ihnen aufgeteilt.
+###### § 4 \* …
 
 ###### § 5 Abrechnung
 
@@ -51,7 +57,7 @@ beschliesst:
 
 ###### § 6 Inkasso und Mahnwesen
 
-<sup>1</sup> Der Kanton übernimmt das Inkasso und Mahnwesen für die vom Schulrat im Beschwerdeverfahren erhobenen Staats- und Kanzleigebühren.
+<sup>1</sup> Der Kanton übernimmt das Inkasso und das Mahnwesen für die vom Schulrat im Beschwerdeverfahren erhobenen Staats- und Kanzleigebühren sowie Auslagen. \*
 
 ###### § 7 Aufhebung bisherigen Rechts
 
@@ -81,13 +87,33 @@ Pfirter
 |---|---|---|---|---|
 | 26.11.2003 | 01.01.2004 | Erlass | Erstfassung | 2003 S. 368 |
 | 23.04.2008 | 01.07.2008 | § 2 | totalrevidiert | 2008S. 117 |
+| 20.12.2023 | 01.03.2024 | § 1 Abs. 1 | geändert | 2024/01-08 |
+| 20.12.2023 | 01.03.2024 | § 1 Abs. 2 | geändert | 2024/01-08 |
+| 20.12.2023 | 01.03.2024 | § 1a | eingefügt | 2024/01-08 |
+| 20.12.2023 | 01.03.2024 | § 2 | Titel geändert | 2024/01-08 |
+| 20.12.2023 | 01.03.2024 | § 2 Abs. 1 | geändert | 2024/01-08 |
+| 20.12.2023 | 01.03.2024 | § 2 Abs. 2 | eingefügt | 2024/01-08 |
+| 20.12.2023 | 01.03.2024 | § 2 Abs. 3 | eingefügt | 2024/01-08 |
+| 20.12.2023 | 01.03.2024 | § 3 Abs. 1 | geändert | 2024/01-08 |
+| 20.12.2023 | 01.03.2024 | § 4 | aufgehoben | 2024/01-08 |
+| 20.12.2023 | 01.03.2024 | § 6 Abs. 1 | geändert | 2024/01-08 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.11.2003 | 01.01.2004 | Erstfassung | 2003 S. 368 |
+| § 1 Abs. 1 | 20.12.2023 | 01.03.2024 | geändert | 2024/01-08 |
+| § 1 Abs. 2 | 20.12.2023 | 01.03.2024 | geändert | 2024/01-08 |
+| § 1a | 20.12.2023 | 01.03.2024 | eingefügt | 2024/01-08 |
 | § 2 | 23.04.2008 | 01.07.2008 | totalrevidiert | 2008S. 117 |
+| § 2 | 20.12.2023 | 01.03.2024 | Titel geändert | 2024/01-08 |
+| § 2 Abs. 1 | 20.12.2023 | 01.03.2024 | geändert | 2024/01-08 |
+| § 2 Abs. 2 | 20.12.2023 | 01.03.2024 | eingefügt | 2024/01-08 |
+| § 2 Abs. 3 | 20.12.2023 | 01.03.2024 | eingefügt | 2024/01-08 |
+| § 3 Abs. 1 | 20.12.2023 | 01.03.2024 | geändert | 2024/01-08 |
+| § 4 | 20.12.2023 | 01.03.2024 | aufgehoben | 2024/01-08 |
+| § 6 Abs. 1 | 20.12.2023 | 01.03.2024 | geändert | 2024/01-08 |
 
 [^1]: SAR 401.100
 [^2]: SAR 165.170
