@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.103"
 title: "Arrêté concernant la rémunération des chargés de cours et des chargés d'enseignement de l'Université"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/222539/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238590/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11089"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la rémunération des chargés de cours et des
 chargés d'enseignement de l'Université
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'Université, du 17 juin 19631);
@@ -34,11 +34,11 @@ Article premier4) Les chargés de cours nommés par le Conseil d'Etat pour
 assurer un enseignement régulier sont rétribués à raison de 10.800 francs à
 12.200 francs l'heure hebdomadaire annuelle.
 Art. 25) Les chargés d'enseignement nommés par le Département de la
-formation, de la digitalisation et des sports (ci-après: le département) pour un
+formation, des finances et de la digitalisation (ci-après: le département) pour un
 enseignement temporaire sont rétribués à raison de 9.000 francs l'heure
 hebdomadaire annuelle.
-Art. 3 Le département est chargé de l'application du présent arrêté. Il règle
-les cas spéciaux.
+Art. 3 Le département est chargé de l'application du présent arrêté. Il règle les
+cas spéciaux.
 Art. 4
 
 1
@@ -59,6 +59,6 @@ FO 1993 No 49
 adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
 départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant
 modification de l’A fixant les attributions et l'organisation des départements et de la
-chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet immédiat.
+chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er mars 2024
 
 1
