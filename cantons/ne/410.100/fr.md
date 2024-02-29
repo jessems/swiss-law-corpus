@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.100"
 title: "Règlement concernant les fonds spéciaux existant dans les lycées et les établissements de la formation professionnelle"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/221295/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238515/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12158"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les fonds spéciaux existant dans les lycées et
 les établissements de la formation professionnelle
 
 Etat au
-1er août 2022
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les finances, du 21 octobre 19801);
@@ -69,23 +69,22 @@ Fonds découlant
 d'activités extrascolaires et autres
 fonds
 
-Art. 45) 1Chaque lycée ou établissement de la formation professionnelle
-dispose dans le compte de résultats de l'Etat d'un seul et unique centre de profit
-pour gérer son propre fonds.
 FO 2008 No 39
 1) RSN 601
 2) RSN 410.131
 3) RSN 414.110
 4) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
-5) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 
 1
 
 410.100
+Art. 45) 1Chaque lycée ou établissement de la formation professionnelle
+dispose dans le compte de résultats de l'Etat d'un seul et unique centre de profit
+pour gérer son propre fonds.
 2
 
 La création d'un fonds est soumise à l'autorisation du Département de la
-formation, de la digitalisation et des sports (ci-après: le département).
+formation, des finances et de la digitalisation (ci-après: le département).
 3
 
 Les projets, mandats ou acquisitions sont gérés dans SAP de manière distincte
@@ -149,6 +148,23 @@ des fonds
 
 Art. 10 1Chaque direction de lycée ou d'établissement de la formation
 professionnelle est tenue de mettre en place des directives qui préciseront:
+
+5)
+
+6)
+7)
+
+2
+
+Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022. La désignation
+du département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31)
+et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
+de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er mars 2024
+Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
+Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
+
+410.100
 a) l'origine du fonds;
 b) la dénomination du fonds;
 c) les buts et objectifs;
@@ -156,16 +172,6 @@ d) les moyens à disposition;
 e) les différents projets constitutifs du fonds;
 f) les règles de gestion du fonds;
 g) les règles de suppression d'un projet ou d'un fonds;
-
-6)
-7)
-
-2
-
-Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
-Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
-
-410.100
 h) les dispositions de surveillance du fonds.
 2
 
@@ -219,7 +225,7 @@ RSN 601
 Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 er janvier 2010
 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011
 10) Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 er janvier 2010
-et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1er août 2011
+et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011
 9)
 
 3
