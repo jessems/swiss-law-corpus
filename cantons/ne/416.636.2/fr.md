@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.636.2"
 title: "Règlement des membres de la direction et du personnel d'enseignement et de recherche de la Haute école neuchâteloise (HEN)"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/225844/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238666/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11650"
 format: "pdf"
 ---
@@ -20,14 +20,14 @@ d'enseignement et de recherche de la Haute école
 neuchâteloise (HEN)
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les hautes écoles spécialisées, du 6 octobre 19951);
 vu le décret d'adhésion au concordat créant une Haute école spécialisée de
 Suisse occidentale, du 2 février 19982);
-vu le concordat créant une Haute école spécialisée de Suisse occidentale, du
-9 janvier 19973);
+vu le concordat créant une Haute école spécialisée de Suisse occidentale, du 9
+janvier 19973);
 vu la loi sur la Haute école neuchâteloise, du 24 mars 19984);
 vu le règlement d'exécution de la loi sur la Haute école neuchâteloise, du 13
 septembre 20005);
@@ -54,8 +54,8 @@ Art. 27) 1Chaque catégorie de collaborateur fait l'objet d'une description de
 fonction.
 2
 
-Les descriptions de fonction sont soumises à l'approbation du Département
-de la formation, de la digitalisation et des sports et des intéressés.
+Les descriptions de fonction sont soumises à l'approbation du Département de
+la formation, des finances et de la digitalisation et des intéressés.
 Notions
 
 Art. 38) Le personnel d'enseignement et de recherche comprend:
@@ -68,9 +68,10 @@ FO 2000 No 71
 6) RSN 152.510
 7) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
+8) Teneur selon D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
 
 1
 
@@ -86,11 +87,10 @@ c) les collaborateurs scientifiques.
 Renvoi à d'autres
 dispositions
 
-Art. 4 1Sous réserve des dispositions de la loi sur la HEN, du présent
-règlement et d'autres règlements d'application, la législation et la
-réglementation sur le statut de la fonction publique sont applicables aux
-membres de la direction et au personnel d'enseignement et de recherche de la
-HEN.
+Art. 4 1Sous réserve des dispositions de la loi sur la HEN, du présent règlement
+et d'autres règlements d'application, la législation et la réglementation sur le
+statut de la fonction publique sont applicables aux membres de la direction et au
+personnel d'enseignement et de recherche de la HEN.
 2
 
 Les conditions-cadres de la Haute école spécialisée de Suisse occidentale (ciaprès: HES-SO) prévalent.
@@ -133,25 +133,23 @@ Art. 9 1La charge annuelle globale d'un membre du corps professoral à plein
 temps s'élève entre 1800 et 2000 heures.
 2
 
-Une feuille de charges est établie chaque année pour chaque membre du
-corps professoral pour évaluer la proportion envisagée des différentes tâches
-et missions, à savoir:
+Une feuille de charges est établie chaque année pour chaque membre du corps
+professoral pour évaluer la proportion envisagée des différentes tâches et
+missions, à savoir:
 a) les tâches courantes d'enseignement;
 b) les tâches spéciales d'enseignement;
-
-8)
-
-Teneur selon D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-10) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
-11) RSN 152.511.10
+c) les tâches de recherche appliquée et développement et de transfert de
+technologie;
 9)
+
+Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
+Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+11) RSN 152.511.10
+10)
 
 2
 
 416.636.2
-c) les tâches de recherche appliquée et développement et de transfert de
-technologie;
 d) les missions particulières.
 3
 
@@ -168,8 +166,8 @@ Art. 10 1Le personnel a le devoir d'assurer de manière permanente son
 perfectionnement professionnel.
 2
 
-Les directions peuvent libérer leur personnel pour des mesures particulières
-de perfectionnement.
+Les directions peuvent libérer leur personnel pour des mesures particulières de
+perfectionnement.
 3
 
 Les activités y relatives sont identifiées dans la feuille de charges.
@@ -200,15 +198,15 @@ l'étranger
 Art. 13 La compétence de statuer pour chaque cas de déplacement à
 l'étranger, en vertu de l'article 26, alinéa 3, du règlement général d'application
 de la loi sur le statut de la fonction publique, du 15 janvier 1996, est attribuée:
-a) au chef du service des formations postobligatoires et de l’orientation pour
-les déplacements des membres de la direction;
+a) au chef du service des formations postobligatoires et de l’orientation pour les
+déplacements des membres de la direction;
 b) à la direction de l'école concernée pour le personnel.
 
 Corps
 intermédiaire
 
-Art. 14 L'activité des membres du corps intermédiaire est définie par une
-feuille de charges et un cahier des charges, voire une description de fonction.
+Art. 14 L'activité des membres du corps intermédiaire est définie par une feuille
+de charges et un cahier des charges, voire une description de fonction.
 
 Inventions,
 dessins et
@@ -216,30 +214,27 @@ modèles
 industriels
 
 Art. 15 1Les inventions, dessins ou modèles industriels, brevetables ou non,
-faits par un membre du personnel d'enseignement et de recherche dans le
-cadre de son activité professionnelle appartiennent à la HEN. Sont réservés
-les droits de tiers en cas de participation de l'école à des programmes
-communs de recherche et de développement avec d'autres écoles ou
-entreprises.
+faits par un membre du personnel d'enseignement et de recherche dans le cadre
+de son activité professionnelle appartiennent à la HEN. Sont réservés les droits
+de tiers en cas de participation de l'école à des programmes communs de
+recherche et de développement avec d'autres écoles ou entreprises.
 2
 
 Les recettes en relation avec ces inventions, dessins ou modèles industriels
 entrent dans les ressources de l'école concernée.
 3
 
-Si une invention, un dessin ou un modèle industriel est d'une réelle
-importance économique, son auteur a droit à une rétribution spéciale qui sera
-mesurée équitablement, en tenant compte notamment de la collaboration
-d'autres personnes et de l'usage qui a pu être fait des installations des écoles.
+Si une invention, un dessin ou un modèle industriel est d'une réelle importance
+économique, son auteur a droit à une rétribution spéciale qui sera mesurée
+équitablement, en tenant compte notamment de la collaboration d'autres
+personnes et de l'usage qui a pu être fait des installations des écoles.
+lV. Dispositions finales
+Abrogations
 
 3
 
 416.636.2
-lV. Dispositions finales
-Abrogations
-
 Art. 1612)
-
 Entrée en vigueur
 
 Art. 1713)
