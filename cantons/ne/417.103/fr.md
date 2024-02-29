@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "417.103"
 title: "Règlement relatif aux programmes Sports-Arts-Études, Sports-Arts-Apprentissage et Sport-Élite dans l’enseignement postobligatoire (sports-arts et formation)"
 lang: "fr"
-version: "2023-08-14"
-source: "https://www.lexfind.ch/tolv/232279/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238672/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12434"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Règlement
 relatif aux programmes Sports-Arts-Études, Sports-ArtsApprentissage et Sport-Élite dans l’enseignement
 postobligatoire (sports-arts et formation)
 
-État en
-août 2023
+État au
+1er mars 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur l'enseignement secondaire supérieur, du 19 décembre 19841) ;
@@ -120,8 +120,8 @@ Elle évalue la qualité des prestations des entités sportives ou artistiques q
 sont pas validées par un organisme spécialisé reconnu.
 Organisation
 
-Art. 5 1Les membres de la commission d'évaluation sont désignés par le
-Département de la formation, de la digitalisation et des sports (ci- après : le
+Art. 54) 1Les membres de la commission d'évaluation sont désignés par le
+Département de la formation, des finances et de la digitalisation (ci- après : le
 département) au début de chaque période administrative.
 2
 
@@ -145,15 +145,23 @@ attribué d’office à l’office des apprentissages ;
 b) d'un-e représentant-e de chacun des lycées cantonaux ;
 c) de deux représentant-e-s du CPNE ; un siège est attribué d’office à une
 direction de pôle ;
+4)
+
+2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
+
+417.103
 d) d’un-e représentant-e du service cantonal des sports ;
 e) d’un-e représentant-e du domaine culturel.
 2
 
 Pour les cas à traiter en rapport avec une discipline sportive ou dans certaines
 disciplines artistiques, la commission d’évaluation est composée également
-2
-
-417.103
 d’un-e médecin spécialiste en médecine interne ayant une expérience reconnue
 dans le domaine sportif.
 3
@@ -217,6 +225,10 @@ et du SE, notamment les conditions d'admission, les droits en matière
 d'aménagements horaires et de dispenses, ainsi que les obligations particulières
 des personnes en formation bénéficiaires, cas échéant de leurs représentants
 légaux.
+
+3
+
+417.103
 2
 
 Pour les programmes SAE et SE, les directions des établissements concernés
@@ -224,10 +236,6 @@ décident du retrait de tout ou partie de ces aménagements, en cas de résultat
 scolaires insuffisants ou en cas de violation des obligations prévues dans le
 présent règlement ou dans les conditions-cadres par la personne en formation
 bénéficiaire ou ses représentant-e-s.
-
-3
-
-417.103
 Pour le programme SAA, l’entreprise formatrice, en collaboration avec le
 service, définit les conditions de retrait de tout ou partie de ces aménagements.
 Une décision de retrait peut être prononcée, par le service, en cas de résultats
@@ -288,9 +296,13 @@ inscrites dans un CRP sont assurés par un-e membre de direction.
 Section 5: Personnes en formation
 Principe
 
+4
+
 Art. 14 1Les bénéficiaires d’un programme SAE, SAA ou SE suivent leur
 formation dans le canton de Neuchâtel. Pour le programme SAA, le contrat
 d’apprentissage doit relever de la compétence du canton de Neuchâtel.
+
+417.103
 2
 
 Lorsque leur niveau sportif ou artistique est attesté et que leur discipline l'exige,
@@ -298,10 +310,6 @@ les personnes au bénéfice d’un programme SAE, SAA et SE peuvent être
 autorisées, par le service, à suivre leur formation dans un autre canton,
 conformément aux conventions intercantonales en vigueur et sur préavis du ou
 des services cantonaux compétents, au sens de l’article 3.
-
-4
-
-417.103
 Durée de la
 formation
 
@@ -321,6 +329,7 @@ ou artistique
 
 son établissement. Elle perd les conditions-cadres dont elle bénéficiait. La
 direction fixe les conditions de réintégration dans le cursus normal.
+
 La personne au bénéfice d’un programme SAA, qui interrompt son activité
 sportive ou artistique, doit immédiatement en avertir l’entreprise formatrice et le
 coordinateur ou la coordinatrice cantonal-e. Elle perd les conditions-cadres dont
@@ -332,12 +341,12 @@ Recours
 
 Art. 18 Les décisions de la commission d'évaluation sont susceptibles de
 recours au département. La procédure est régie par la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19794).
+juridiction administratives (LPJA), du 27 juin 19795).
 
 Abrogation
 
 Art. 19 L’arrêté relatif aux programmes Sports-Arts-Études et Sport-Élite dans
-l'enseignement postobligatoire (SAE-PO), du 15 avril 20155), est abrogé.
+l'enseignement postobligatoire (SAE-PO), du 15 avril 20156), est abrogé.
 
 Entrée en vigueur
 
@@ -352,8 +361,8 @@ Le présent règlement entre en vigueur à la rentrée scolaire 2023- 2024
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
 5)
+6)
 
 RSN 152.130
 FO 2015 N° 15
