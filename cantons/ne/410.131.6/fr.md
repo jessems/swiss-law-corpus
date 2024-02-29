@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.131.6"
 title: "Règlement transitoire d'exécution de la loi fédérale concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT) en matière de formation scolaire spéciale"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208649/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238524/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12068"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ Confédération et les cantons (RPT) en matière de
 formation scolaire spéciale (REFOSCOS)
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’arrêté fédéral concernant la réforme de la péréquation financière et de la
@@ -54,6 +54,7 @@ matière de formation scolaire spéciale, dans la même mesure que sous l’anci
 droit.
 
 Conditions d’octroi
+
 FO 2007 No 97
 1) RS 151.3
 2) RSN 410.102; Introduit par A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1er septembre 2015
@@ -72,7 +73,7 @@ scolarisation des élèves.
 
 Sont réservées les mesures et prestations résultant du concept cantonal de
 pédagogie spécialisée telles que déterminées par le Département de la
-formation, de la digitalisation et des sports (ci-après: le département)
+formation, des finances et de la digitalisation (DFFD) (ci-après: le département)
 conformément aux dispositions transitoires.
 Définitions
 
@@ -137,8 +138,8 @@ juillet 2020 (FO 2020 N° 27) avec effet au 17 août 2020. La désignation du d�
 adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
 départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant
 modification de l’A fixant les attributions et l'organisation des départements et de la
-chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet immédiat
-Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1er septembre 2015
+chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er mars 2024
+Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 er septembre 2015
 
 410.131.6
 Pour les enfants domiciliés dans d’autres cantons scolarisés dans des
