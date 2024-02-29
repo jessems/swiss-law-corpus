@@ -1,19 +1,21 @@
 ---
 jurisdiction: "LU"
 number: "72"
-title: "Besoldungsordnung für die Mitglieder der obersten Verwaltungs- und Gerichtsbehörden und für den Staatsschreiber"
+title: "Besoldungsordnung für die Magistratspersonen und den Staatsschreiber oder die Staatsschreiberin"
 lang: "de"
-version: "2019-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/72/versions/3426/show_as_json"
+version: "2024-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/72/versions/4178/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11454"
 format: "lexwork"
 ---
 
 72
 
-Besoldungsordnung<br>für die Mitglieder der obersten Verwaltungs- und Gerichtsbehörden und für den Staatsschreiber \*
+Besoldungsordnung<br>für die Magistratspersonen und den Staatsschreiber oder die Staatsschreiberin \*
 
-vom 11.09.1989 (Stand 01.07.2019)
+(BOM)
+
+vom 11.09.1989 (Stand 01.03.2024)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -23,31 +25,53 @@ nach Einsicht in die Botschaft des Regierungsrates vom 6. Juni 1989[^2],
 
 beschliesst:
 
-###### § 1 Mitglieder des Regierungsrates
+###### § 1 Besoldung der Mitglieder des Regierungsrates \*
 
-<sup>1</sup> Jedes Mitglied des Regierungsrates bezieht eine jährliche Besoldung von 112 bis 120 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal[^3]. \*
+<sup>1</sup> Jedes Mitglied des Regierungsrates bezieht eine jährliche Besoldung von 110 bis 118 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal[^3]. \*
 
 <sup>2</sup> Der Regierungspräsident oder die Regierungspräsidentin[^4] erhält eine Zulage von 8 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
 
+###### § 1a \* Spesenersatz der Mitglieder des Regierungsrates
+
+<sup>1</sup> Jedes Mitglied des Regierungsrates hat Anspruch auf pauschalen Ersatz der Klein- und Repräsentationsspesen sowie der Reisespesen in der Höhe von 12 000 Franken pro Jahr.
+
+<sup>2</sup> Mit dem pauschalen Spesenersatz sind mit Ausnahme von Ausgaben bei Auslandreisen und bei Einladungen von Gruppen ab vier Personen sämtliche Auslagen abgegolten.
+
+<sup>3</sup> Bei Auslandreisen werden die Kosten für Verpflegung und Übernachtung sowie die Kosten für Bahnreisen ab der Grenze oder die Kosten für Flugreisen gegen Vorlage der Belege vergütet. Für Flüge in Europa werden in der Regel die Kosten für Economy Class und für Interkontinentalflüge die Kosten für Business Class vergütet.
+
+<sup>4</sup> Die Mitglieder des Regierungsrates können ein SBB-Generalabonnement der 1. Klasse beziehen. Sofern sie davon Gebrauch machen, reduziert sich der Anspruch gemäss Absatz 1 um zwei Drittel der Kosten des Generalabonnements.
+
+<sup>5</sup> Die Spesenpauschale wird in zwölf monatlichen Anteilen ausbezahlt.
+
 ###### § 2 \* …
 
-###### § 3 \* Staatsschreiber
+###### § 3 \* Besoldung des Staatsschreibers oder der Staatsschreiberin \*
 
-<sup>1</sup> Der Staatsschreiber bezieht eine jährliche Besoldung von 101 bis 109 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
+<sup>1</sup> Der Staatsschreiber oder die Staatsschreiberin bezieht eine jährliche Besoldung von 97 bis 105 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal. \*
 
-###### § 4 \* Mitglieder des Kantonsgerichtes
+###### § 3a \* Spesenersatz des Staatsschreibers oder der Staatsschreiberin
 
-<sup>1</sup> Jedes Mitglied des Kantonsgerichtes bezieht eine jährliche Besoldung von 99 bis 107 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal. Vorbehalten bleiben die besonderen Bestimmungen für die Fachrichter.
+<sup>1</sup> Der Staatsschreiber oder die Staatsschreiberin hat Anspruch auf pauschalen Ersatz der Klein- und Repräsentationsspesen sowie der Reisespesen in der Höhe von 6000 Franken pro Jahr.
 
-<sup>2</sup> Der Präsident des Kantonsgerichtes erhält eine Zulage von 7 Prozent, der Vizepräsident eine Zulage von 3 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
+<sup>2</sup> Im Übrigen richtet sich der Spesenersatz für den Staatsschreiber oder die Staatsschreiberin sinngemäss nach § 1a.
 
-<sup>3</sup> Die Abteilungspräsidenten erhalten eine Zulage von 2 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal. \*
+###### § 4 \* Besoldung der Mitglieder des Kantonsgerichtes \*
+
+<sup>1</sup> Jedes Mitglied des Kantonsgerichtes bezieht eine jährliche Besoldung von 93 bis 101 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal. Vorbehalten bleiben die besonderen Bestimmungen für die Fachrichterinnen und Fachrichter. \*
+
+<sup>2</sup> Der Präsident oder die Präsidentin des Kantonsgerichtes erhält eine Zulage von 7 Prozent, der Vizepräsident oder die Vizepräsidentin eine Zulage von 3 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal. \*
+
+<sup>3</sup> Die Abteilungspräsidentinnen und -präsidenten erhalten eine Zulage von 2 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal. \*
+
+###### § 4a \* Spesenersatz der Mitglieder des Kantonsgerichtes
+
+<sup>1</sup> Die Mitglieder des Kantonsgerichtes haben Anspruch auf Spesenersatz gemäss den §§ 22–30 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^5].
 
 ###### § 5 \* …
 
-###### § 5a \* Anteilmässiger Besoldungsanspruch
+###### § 5a \* Anteilmässiger Anspruch auf Besoldung und Spesen \*
 
-<sup>1</sup> Bei Teilzeitarbeit besteht ein anteilmässiger Besoldungsanspruch entsprechend dem Beschäftigungsgrad.
+<sup>1</sup> Bei Teilzeitarbeit besteht der Anspruch auf die Besoldung und den pauschalen Spesenersatz anteilmässig entsprechend dem Beschäftigungsgrad. \*
 
 ###### § 5b \* Besoldungsentwicklung
 
@@ -57,9 +81,9 @@ beschliesst:
 
 ###### § 5c \* Besoldungsanspruch bei Arbeitsunfähigkeit
 
-<sup>1</sup> Die Fortzahlung der Besoldung bei vorübergehender oder dauernder Arbeitsunfähigkeit richtet sich nach den §§ 23 und 24 der Verordnung zum Personalgesetz (Personalverordnung, PVO) vom 24. September 2002[^5].
+<sup>1</sup> Die Fortzahlung der Besoldung bei vorübergehender oder dauernder Arbeitsunfähigkeit richtet sich nach den §§ 23 und 24 der Verordnung zum Personalgesetz (Personalverordnung, PVO) vom 24. September 2002[^6].
 
-<sup>2</sup> Der Anspruch auf Fortzahlung der Besoldung oder die Entschädigung wird um die Höhe allfälliger Sonderleistungen des Kantons gemäss dem Grossratsbeschluss über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers (Magistratenpensionsordnung) vom 31. März 2003[^6] gekürzt. Taggeld- und Rentenleistungen von in- und ausländischen Sozialversicherern sind von den Anspruchsberechtigten geltend zu machen und fallen an den Kanton. Sie können mit der Besoldung verrechnet werden, sofern sie bereits ausbezahlt worden sind.
+<sup>2</sup> Der Anspruch auf Fortzahlung der Besoldung oder die Entschädigung wird um die Höhe allfälliger Sonderleistungen des Kantons gemäss dem Grossratsbeschluss über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers (Magistratenpensionsordnung) vom 31. März 2003[^7] gekürzt. Taggeld- und Rentenleistungen von in- und ausländischen Sozialversicherungen sind von den Anspruchsberechtigten geltend zu machen und fallen an den Kanton. Sie können mit der Besoldung verrechnet werden, sofern sie bereits ausbezahlt worden sind. \*
 
 ###### § 6 Sozialzulagen, Dienstaltersgeschenk und Leistungen im Todesfall \*
 
@@ -67,7 +91,7 @@ beschliesst:
 
 ###### § 7 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Besoldungsordnung für die obersten Verwaltungs- und Gerichtsbehörden vom 1. Juli 1974[^7] wird aufgehoben.
+<sup>1</sup> Die Besoldungsordnung für die obersten Verwaltungs- und Gerichtsbehörden vom 1. Juli 1974[^8] wird aufgehoben.
 
 ###### § 8 Inkrafttreten
 
@@ -81,16 +105,31 @@ K 1989 1734 | G 1989 318
 |---|---|---|---|---|
 | Erlass | 11.09.1989 | 01.01.1990 | Erstfassung | K 1989 1734 \| G 1989 318 |
 | Erlasstitel | 24.06.2002 | 01.01.2003 | geändert | G 2002 336 |
+| Erlasstitel | 11.09.2023 | 01.03.2024 | geändert | G 2023-109 |
+| § 1 | 11.09.2023 | 01.03.2024 | Titel geändert | G 2023-109 |
 | § 1 Abs. 1 | 24.06.2002 | 01.01.2003 | geändert | G 2002 336 |
+| § 1 Abs. 1 | 11.09.2023 | 01.03.2024 | geändert | G 2023-109 |
+| § 1a | 11.09.2023 | 01.03.2024 | eingefügt | G 2023-109 |
 | § 2 | 24.06.2002 | 01.01.2003 | aufgehoben | G 2002 336 |
 | § 3 | 24.06.2002 | 01.01.2003 | geändert | G 2002 336 |
+| § 3 | 11.09.2023 | 01.03.2024 | Titel geändert | G 2023-109 |
+| § 3 Abs. 1 | 11.09.2023 | 01.03.2024 | geändert | G 2023-109 |
+| § 3a | 11.09.2023 | 01.03.2024 | eingefügt | G 2023-109 |
 | § 4 | 14.05.2012 | 01.06.2013 | geändert | G 2012 205 |
+| § 4 | 11.09.2023 | 01.03.2024 | Titel geändert | G 2023-109 |
+| § 4 Abs. 1 | 11.09.2023 | 01.03.2024 | geändert | G 2023-109 |
+| § 4 Abs. 2 | 11.09.2023 | 01.03.2024 | geändert | G 2023-109 |
 | § 4 Abs. 3 | 04.11.2013 | 01.06.2013 | eingefügt | G 2013 585 |
+| § 4 Abs. 3 | 11.09.2023 | 01.03.2024 | geändert | G 2023-109 |
+| § 4a | 11.09.2023 | 01.03.2024 | eingefügt | G 2023-109 |
 | § 5 | 14.05.2012 | 01.06.2013 | aufgehoben | G 2012 205 |
 | § 5a | 25.06.1996 | 01.01.1997 | eingefügt | G 1996 191 |
+| § 5a | 11.09.2023 | 01.03.2024 | Titel geändert | G 2023-109 |
+| § 5a Abs. 1 | 11.09.2023 | 01.03.2024 | geändert | G 2023-109 |
 | § 5b | 24.06.2002 | 01.01.2003 | eingefügt | G 2002 336 |
 | § 5b Abs. 2 | 18.06.2019 | 01.07.2019 | geändert | G 2019-024 |
 | § 5c | 18.06.2019 | 01.07.2019 | eingefügt | G 2019-024 |
+| § 5c Abs. 2 | 11.09.2023 | 01.03.2024 | geändert | G 2023-109 |
 | § 6 | 18.06.2019 | 01.07.2019 | Titel geändert | G 2019-024 |
 | § 6 Abs. 1 | 18.06.2019 | 01.07.2019 | geändert | G 2019-024 |
 
@@ -112,11 +151,27 @@ K 1989 1734 | G 1989 318
 | 18.06.2019 | 01.07.2019 | § 5c | eingefügt | G 2019-024 |
 | 18.06.2019 | 01.07.2019 | § 6 | Titel geändert | G 2019-024 |
 | 18.06.2019 | 01.07.2019 | § 6 Abs. 1 | geändert | G 2019-024 |
+| 11.09.2023 | 01.03.2024 | Erlasstitel | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 | Titel geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1 Abs. 1 | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 1a | eingefügt | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 3 | Titel geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 3 Abs. 1 | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 3a | eingefügt | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 4 | Titel geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 4 Abs. 1 | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 4 Abs. 2 | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 4 Abs. 3 | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 4a | eingefügt | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 5a | Titel geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 5a Abs. 1 | geändert | G 2023-109 |
+| 11.09.2023 | 01.03.2024 | § 5c Abs. 2 | geändert | G 2023-109 |
 
 [^1]: SRL Nr. 50
 [^2]: GR 1989 738
 [^3]: SRL Nr. 73. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 [^4]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 252), wurde die Bezeichnung «Schultheiss» durch «Regierungspräsident oder Regierungspräsidentin» ersetzt.
-[^5]: SRL Nr. 52
-[^6]: SRL Nr. 130
-[^7]: G XVIII 468 (SRL Nr. 72)
+[^5]: SRL Nr. 73a
+[^6]: SRL Nr. 52
+[^7]: SRL Nr. 130
+[^8]: G XVIII 468 (SRL Nr. 72)
