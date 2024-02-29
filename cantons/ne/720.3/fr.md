@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "720.3"
 title: "Arrêté concernant l'intervention artistique pour les bâtiments édifiés ou rénovés par l'Etat"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/222527/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238616/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11387"
 format: "pdf"
 ---
@@ -19,29 +19,28 @@ concernant l'intervention artistique pour les bâtiments
 édifiés ou rénovés par l'Etat
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'encouragement des activités culturelles, du 25 juin 19911);
 vu le préavis de la Commission consultative de la culture, du 16 mars 2015;
 sur la proposition des conseillers d'Etat, chefs du Département des finances et
-de la santé ainsi que du Département de la justice, de la sécurité et de la
-culture,
+de la santé ainsi que du Département de la justice, de la sécurité et de la culture,
 arrête:
 
 But et champ
 d'application
 
-Article premier 1Lorsque l'Etat fait édifier ou rénover un bâtiment pour un
-coût supérieur à 500.000 francs, il réserve en général 0.5 à 1.5% du montant
-des travaux à l'intervention artistique. Le taux déterminant décroit à mesure
-que le coût de la construction s'élève.
+Article premier 1Lorsque l'Etat fait édifier ou rénover un bâtiment pour un coût
+supérieur à 500.000 francs, il réserve en général 0.5 à 1.5% du montant des
+travaux à l'intervention artistique. Le taux déterminant décroit à mesure que le
+coût de la construction s'élève.
 2
 
-Lorsque la construction ou la rénovation résulte d'un partenariat public-privé
-ou de toute autre collaboration avec un tiers ne relevant pas du budget de
-l'Etat, le montant assumé par l'Etat est seul pris en considération. La
-participation volontaire du partenaire est réservée.
+Lorsque la construction ou la rénovation résulte d'un partenariat public-privé ou
+de toute autre collaboration avec un tiers ne relevant pas du budget de l'Etat, le
+montant assumé par l'Etat est seul pris en considération. La participation
+volontaire du partenaire est réservée.
 3
 
 Les communes et les établissements de droit public sont invités à adopter des
@@ -67,8 +66,8 @@ c) non-utilisation
 Absence
 d'indexation
 
-Art. 4 Le montant destiné à l'intervention artistique figure en poste à part
-(CFC 9) dans le devis général des travaux et n'est pas indexé.
+Art. 4 Le montant destiné à l'intervention artistique figure en poste à part (CFC
+9) dans le devis général des travaux et n'est pas indexé.
 
 Sous-commission
 d'intervention
@@ -83,6 +82,7 @@ L'éventuel surplus reste dans la caisse générale de l'Etat.
 
 La sous-commission d'intervention artistique est chargée de veiller au respect
 du présent arrêté.
+
 FO 2015 No 27
 1) RSN 451.01
 
@@ -99,8 +99,8 @@ c) le-la chef-fe du service de la culture ou son adjoint-e;
 d) l'architecte mandaté-e pour le projet de construction ou de rénovation.
 4
 
-Le secrétariat de la sous-commission d'intervention artistique et celui du jury
-en cas de concours sont assurés par la commission de construction.
+Le secrétariat de la sous-commission d'intervention artistique et celui du jury en
+cas de concours sont assurés par la commission de construction.
 Marchés publics
 
 Art. 6 Lorsque, sur préavis de la sous-commission d'intervention artistique,
@@ -111,8 +111,7 @@ Concours
 
 Art. 7 1Pour chaque concours, le Conseil d'Etat désigne un jury. Ce dernier
 comprend notamment:
-a) un-e ou des représentant-e-s de la sous-commission d'intervention
-artistique;
+a) un-e ou des représentant-e-s de la sous-commission d'intervention artistique;
 b) une personne déléguée de la commission des arts plastiques;
 c) des artistes professionnel-le-s;
 d) des personnalités reconnues dans le domaine de l'art;
@@ -124,34 +123,35 @@ Les frais du concours sont prélevés sur le montant réservé à l'intervention
 artistique.
 3
 
-Pour leur activité, les membres du jury reçoivent les indemnités de présence
-et de déplacement prévues par l'arrêté concernant les indemnités de présence
-et de déplacement des membres des commissions administratives,
-consultatives, d'examens ou d'experts, du 26 décembre 19722).
+Pour leur activité, les membres du jury reçoivent les indemnités de présence et
+de déplacement prévues par l'arrêté concernant les indemnités de présence et
+de déplacement des membres des commissions administratives, consultatives,
+d'examens ou d'experts, du 26 décembre 19722).
 Nature des
 interventions
 artistiques
 
-Art. 8 Les interventions artistiques liées à un concours peuvent être
-attribuées à des plasticiens, sculpteurs, peintres, photographes, etc. et être
-destinées à l'intérieur ou à l'extérieur des bâtiments.
+Art. 8 Les interventions artistiques liées à un concours peuvent être attribuées
+à des plasticiens, sculpteurs, peintres, photographes, etc. et être destinées à
+l'intérieur ou à l'extérieur des bâtiments.
 
 Entretien des
 œuvres d'art
 
-Art. 9 1Le Département des finances et de la santé est responsable de
-l'entretien des œuvres d'art relevant du patrimoine immobilier.
-Le Département de l’économie, de la sécurité et de la culture3) est
-responsable de l'entretien des œuvres d'art relevant du patrimoine mobilier.
+Art. 93) 1Le Département de la formation, des finances et de la digitalisation est
+responsable de l'entretien des œuvres d'art relevant du patrimoine immobilier.
+Le Département de l’économie, de la sécurité et de la culture est responsable
+de l'entretien des œuvres d'art relevant du patrimoine mobilier.
 2
 
 Pérennité des
 œuvres d'art
 
 Art. 10 1Si les circonstances l'exigent, notamment lorsque le bâtiment qui a
-donné lieu à une intervention artistique est vendu, détruit ou transformé de
-telle manière que l'œuvre n'y trouve plus sa place, l'œuvre peut être déplacée
-ou détruite.
+donné lieu à une intervention artistique est vendu, détruit ou transformé de telle
+manière que l'œuvre n'y trouve plus sa place, l'œuvre peut être déplacée ou
+détruite.
+
 2)
 3)
 
@@ -161,8 +161,8 @@ RSN 152.72
 Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N°
-21), avec effet immédiat
+l'organisation des départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10),
+avec effet au 1er mars 2024
 
 720.3
 2
@@ -181,9 +181,9 @@ septembre 19785), est abrogé.
 Autorité
 compétente
 
-Art. 12 Le Département des finances et de la santé ainsi que le Département
-de l’économie, de la sécurité et de la culture sont chargés de l'application du
-présent arrêté.
+Art. 12 Le Département de la formation, des finances et de la digitalisation
+ainsi que le Département de l’économie, de la sécurité et de la culture sont
+chargés de l'application du présent arrêté.
 
 Entrée en vigueur
 et publication
