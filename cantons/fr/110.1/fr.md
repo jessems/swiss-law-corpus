@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "110.1"
 title: "Gesetz über die kantonale Statistik"
 lang: "fr"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/110.1/versions/7928/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/110.1/versions/8130/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5981"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la statistique cantonale
 
 (LStat)
 
-du 07.02.2006 (version entrée en vigueur le 01.01.2024)
+du 07.02.2006 (version entrée en vigueur le 01.03.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -219,6 +219,18 @@ Décrète:
 
 <sup>4</sup> Ces derniers doivent s'engager par écrit à respecter les dispositions cantonales en matière de secret statistique et de protection des données.
 
+###### Art. 17a Appariement de données – Principes
+
+<sup>1</sup> Pour exécuter ses tâches en matière de statistiques, le Service peut apparier des données à condition de les anonymiser immédiatement après leur appariement ou de les pseudonymiser si des comparaisons longitudinales l'imposent.
+
+<sup>2</sup> Si des données sensibles sont appariées ou si l'appariement de données permet d'estimer les caractéristiques essentielles de la personnalité, tout le jeu de données doit être effacé une fois les travaux statistiques d'exploitation terminés. La suppression sera communiquée aux propriétaires des données.
+
+<sup>3</sup> Le Conseil d'Etat règle les modalités par voie d'ordonnance.
+
+###### Art. 17b Appariement de données – Utilisation des identificateurs de référence
+
+<sup>1</sup> Afin de permettre l'appariement des données, les services étatiques ou communaux transmettent les identificateurs fédéraux de référence au Service dans la mesure où ils en font eux-mêmes usage conformément aux bases légales en vigueur.
+
 ###### Art. 18 Sécurité et conservation des données
 
 <sup>1</sup> Les données personnelles, détenues à des fins statistiques, sont protégées contre toute utilisation abusive par des mesures techniques et d'organisation adéquates.
@@ -297,6 +309,8 @@ Décrète:
 | 12.10.2023 | Art. 5 al. 1 | modifié | 01.01.2024 | 2023_087 |
 | 12.10.2023 | Art. 16 al. 2 | modifié | 01.01.2024 | 2023_087 |
 | 12.10.2023 | Art. 16 al. 3 | modifié | 01.01.2024 | 2023_087 |
+| 21.12.2023 | Art. 17a | introduit | 01.03.2024 | 2024_003 |
+| 21.12.2023 | Art. 17b | introduit | 01.03.2024 | 2024_003 |
 
 # Tableau des modifications – Par article
 
@@ -306,8 +320,10 @@ Décrète:
 | Art. 5 al. 1 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 16 al. 2 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 16 al. 3 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 17a | introduit | 21.12.2023 | 01.03.2024 | 2024_003 |
+| Art. 17b | introduit | 21.12.2023 | 01.03.2024 | 2024_003 |
 | Art. 26 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 
-[^1]: Actuellement: Service de la statistique.
+[^1]: Actuellement: Service de la statistique et de la donnée.
 [^2]: Actuellement: Direction de l'économie, de l'emploi et de la formation professionnelle.
 [^3]: Date d'entrée en vigueur: 1<sup>er</sup> mai 2006 (ACE 04.04.2006).
