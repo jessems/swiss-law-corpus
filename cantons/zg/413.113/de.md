@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.113"
 title: "Ausführungsbestimmungen 3 zum Einführungsgesetz Berufsbildung (Prüfungs- und Promotionsreglement für die Berufsmaturität am Gewerblich-industriellen Bildungszentrum und am Kaufmännischen Bildungszentrum)"
 lang: "de"
-version: "2017-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.113/versions/1586/show_as_json"
+version: "2024-03-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.113/versions/2534/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20754"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Ausführungsbestimmungen 3 zum Einführungsgesetz Berufsbildung (Prüfungs- und Promotionsreglement für die Berufsmaturität am Gewerblich-industriellen Bildungszentrum und am Kaufmännischen Bildungszentrum)
 
-Vom 21. November 2005 (Stand 1. Januar 2017)
+Vom 21. November 2005 (Stand 1. März 2024)
 
 Das Amt für Berufsbildung des Kantons Zug,
 
 gestützt auf § 2 Abs. 2 Bst. a des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^1],
 
-verfügt:
+beschliesst:
 
 ###### § 1 Zuständigkeit
 
@@ -51,6 +51,8 @@ verfügt:
 <sup>2</sup> Der Entscheid über das Bestehen der Berufsmatura wird auf Antrag der Leitung der Berufsmaturitätsschule von der Prüfungsnotenkonferenz gefällt.
 
 <sup>3</sup> Der Entscheid kann im Zirkularverfahren gefällt werden.
+
+<sup>4</sup> Die Prüfungsnotenkonferenz ist zuständig für die Bearbeitung von Einsprachen. \*
 
 ###### § 4 Promotionskonferenz
 
@@ -90,7 +92,7 @@ verfügt:
 
 <sup>1</sup> Kandidatinnen und Kandidaten, die wegen Krankheit, Unfall oder aus anderen wichtigen Gründen an den Prüfungen nicht teilnehmen können, haben dies unverzüglich der Leitung der Berufsmaturitätsschule oder der Prüfungsleitung zu melden. Bei Krankheit oder Unfall ist ein Arztzeugnis einzureichen.
 
-<sup>2</sup> Bei Fernbleiben ohne wichtigen Grund wird im entsprechenden Fach die Note 1 erteilt.
+<sup>2</sup> Bei Fernbleiben ohne wichtigen Grund gilt die Prüfung im entsprechenden Fach als abgelegt und nicht bestanden. \*
 
 ###### § 11 Behinderung
 
@@ -98,7 +100,7 @@ verfügt:
 
 ###### § 12 Widerhandlung gegen die Prüfungsordnung
 
-<sup>1</sup> Kandidatinnen und Kandidaten, welche gegen die Prüfungsordnung verstossen, aus eigenem Verschulden eine Prüfung bzw. einen Prüfungsteil nicht ablegen, nicht rechtzeitig oder nicht am vorgegebenen Prüfungsort erscheinen, wird im betreffenden Fach bzw. Prüfungsteil die Note 1 erteilt.
+<sup>1</sup> Kandidatinnen und Kandidaten, welche gegen die Prüfungsordnung verstossen, aus eigenem Verschulden eine Prüfung bzw. einen Prüfungsteil nicht ablegen, nicht rechtzeitig oder nicht am vorgegebenen Prüfungsort erscheinen, gilt das betreffende Fach bzw. der betreffende Prüfungsteil als abgelegt und nicht bestanden. \*
 
 <sup>2</sup> Bei leichtem Verschulden kann die Prüfungsleitung auf Gesuch der Kandidatin/ des Kandidaten eine Nachprüfung ansetzen. Die Kandidatin/der Kandidat trägt die Kosten der Nachprüfung bis maximal Fr. 500.– pro Fach.
 
@@ -112,11 +114,7 @@ verfügt:
 
 <sup>1</sup> Für die vor dem 1. August 2007 begonnenen Berufsmaturitäts-Lehrgänge gilt das bisherige Recht. \*
 
-###### § 15 Inkrafttreten und Aufhebung bisherigen Rechts
-
-<sup>1</sup> Dieses Reglement tritt rückwirkend am 1. August 2005 in Kraft.
-
-<sup>2</sup> Mit dem Inkrafttreten dieses Reglements werden alle ihm vorangegangenen und widersprechenden Erlasse aufgehoben.
+###### § 15 \* …
 
 GS 28, 539
 
@@ -133,6 +131,10 @@ GS 28, 539
 | 22.10.2007 | 01.08.2007 | § 14 Abs. 1 | geändert | GS 29, 367 |
 | 22.11.2016 | 01.01.2017 | § 5 Abs. 1 | geändert | GS 2016/051 |
 | 22.11.2016 | 01.01.2017 | § 9 Abs. 2 | geändert | GS 2016/051 |
+| 15.02.2024 | 01.03.2024 | § 3 Abs. 4 | eingefügt | GS 2024/010 |
+| 15.02.2024 | 01.03.2024 | § 10 Abs. 2 | geändert | GS 2024/010 |
+| 15.02.2024 | 01.03.2024 | § 12 Abs. 1 | geändert | GS 2024/010 |
+| 15.02.2024 | 01.03.2024 | § 15 | aufgehoben | GS 2024/010 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -141,12 +143,16 @@ GS 28, 539
 | Erlass | 21.11.2005 | 01.08.2005 | Erstfassung | GS 28, 539 |
 | § 1 Abs. 2, f) | 22.10.2007 | 01.08.2007 | eingefügt | GS 29, 367 |
 | § 2 Abs. 1, e) | 22.10.2007 | 01.08.2007 | eingefügt | GS 29, 367 |
+| § 3 Abs. 4 | 15.02.2024 | 01.03.2024 | eingefügt | GS 2024/010 |
 | § 5 Abs. 1 | 22.10.2007 | 01.08.2007 | geändert | GS 29, 367 |
 | § 5 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | GS 2016/051 |
 | § 8 | 22.10.2007 | 01.08.2007 | aufgehoben | GS 29, 367 |
 | § 9 | 22.10.2007 | 01.08.2007 | totalrevidiert | GS 29, 367 |
 | § 9 Abs. 2 | 22.11.2016 | 01.01.2017 | geändert | GS 2016/051 |
+| § 10 Abs. 2 | 15.02.2024 | 01.03.2024 | geändert | GS 2024/010 |
+| § 12 Abs. 1 | 15.02.2024 | 01.03.2024 | geändert | GS 2024/010 |
 | § 14 Abs. 1 | 22.10.2007 | 01.08.2007 | geändert | GS 29, 367 |
+| § 15 | 15.02.2024 | 01.03.2024 | aufgehoben | GS 2024/010 |
 
 [^1]: BGS 413.11
 [^2]: SR 412.103.1
