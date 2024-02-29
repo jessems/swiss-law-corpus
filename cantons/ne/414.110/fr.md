@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227024/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238557/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10091"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 d’application de la loi sur la formation professionnelle
 
 Etat au
-1er janvier 2023
+1er mars 2024
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 20021);
@@ -41,9 +41,9 @@ Autorités
 compétentes
 
 Art. 24) 1Sous réserve des compétences du Conseil d'Etat, le Département de
-la formation, de la digitalisation et des sports (ci-après: le département) est
-chargé de l'application des dispositions fédérales et cantonales en matière de
-formation professionnelle et continue.
+la formation, des finances et de la digitalisation (DFFD) (ci-après: le
+département) est chargé de l'application des dispositions fédérales et
+cantonales en matière de formation professionnelle et continue.
 2
 
 Le service des formations postobligatoires et de l'orientation (ci-après: le
@@ -66,7 +66,7 @@ et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 20
 du département a été adaptée en application de l'article 12 de l'A fixant les attributions et
 l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31)
 et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
-de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet immédiat.
+de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er mars 2024
 
 1
 
@@ -340,7 +340,7 @@ Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 13) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022 et A du 23 janvier
 2023 (FO 2023 N° 4) avec effet rétroactif au 1er janvier 2023
-14) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
+14) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 15) Introduit par A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et modifié par A
 du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
@@ -434,7 +434,7 @@ octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022
 avec effet rétroactif au 1er janvier 2021
 18) Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet à la rentrée scolaire 2014-2015 et
 A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
-19) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
+19) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 
 5
 
@@ -534,7 +534,7 @@ révocation
 
 Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
-22) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 22 juin
+22) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 21)
 
@@ -613,7 +613,7 @@ Procédure
 
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
-24) Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2021
+24) Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2021
 25) Teneur selon A du 20 février 2012 (FO 2012 N° 8) avec effet immédiat et A du 20 octobre 2021
 (FO 2021 N° 42) avec effet au 1er janvier 2022
 
@@ -1895,7 +1895,7 @@ les organes concernés;
 Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 73) Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet dès la rentrée scolaire 2017-2018
-pour le personnel enseignant des lycées et dès le 1er janvier 2018 pour le personnel enseignant
+pour le personnel enseignant des lycées et dès le 1 er janvier 2018 pour le personnel enseignant
 des établissements de formation professionnelle et A du 22 juin 2022 (FO 2022 N° 25) avec
 effet au 1er août 2022
 
