@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/822"
 title: "Legge federale del 23 giugno 2006 sugli investimenti collettivi di capitale (Legge sugli investimenti collettivi, LICol)"
 short: "LICol"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2006-822-20230101-it-xml-6.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20240301/it/xml/fedlex-data-admin-ch-eli-cc-2006-822-20240301-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sugli investimenti collettivi di capitale
 
 (Legge sugli investimenti collettivi, LICol)
 
-del 23 giugno 2006 (Stato 1° gennaio 2023)
+del 23 giugno 2006 (Stato 1° marzo 2024)
 
 L’Assemblea federale della Confederazione Svizzera;
 
@@ -79,13 +79,13 @@ Alla presente legge non sono sottoposte le società d’investimento svizzere ne
 
 <sup>3</sup> Il Consiglio federale può stabilire il numero minimo di investitori a seconda della forma giuridica e della cerchia dei destinatari. Può ammettere investimenti collettivi di capitale di un unico investitore qualificato (fondi a investitore unico) secondo l’articolo 10 capoverso 3 in combinato disposto con l’articolo 4 capoverso 3 lettere b, e e f della legge del 15 giugno 2018[^15] sui servizi finanziari (LSerFi).[^16] [^17]
 
-<sup>4</sup> Nel caso di un fondo a investitore unico, la direzione del fondo e la SICAV possono delegare le decisioni di investimento all’investitore in questione. La FINMA può dispensare quest’ultimo dall’obbligo di essere sottoposto a una vigilanza riconosciuta di cui all’articolo 31 capoverso 3 o 36 capoverso 3.[^18]
+<sup>4</sup> Nel caso di un fondo a investitore unico, la direzione del fondo e la società di investimento a capitale variabile (SICAV) possono delegare le decisioni di investimento all’investitore in questione. L’Autorità federale di vigilanza sui mercati finanziari (FINMA) può dispensare quest’ultimo dall’obbligo di autorizzazione di cui all’articolo 14 capoverso 1 della legge del 15 giugno 2018[^18] sugli istituti finanziari (LIsFi) o dall’obbligo di essere sottoposto a una vigilanza riconosciuta di cui all’articolo 36 capoverso 3 della presente legge.[^19]
 
-<sup>5</sup> Gli investimenti collettivi di capitale devono avere sede e amministrazione principale in Svizzera.[^19]
+<sup>5</sup> Gli investimenti collettivi di capitale devono avere sede e amministrazione principale in Svizzera.[^20]
 
 ###### Art. 8 Investimenti collettivi di capitale aperti
 
-<sup>1</sup> Gli investimenti collettivi di capitale aperti rivestono la forma del fondo contrattuale di investimento (art. 25 segg.) oppure quella della società di investimento a capitale variabile (SICAV, art. 36 segg.).
+<sup>1</sup> Gli investimenti collettivi di capitale aperti rivestono la forma del fondo contrattuale di investimento (art. 25 segg.) oppure quella della SICAV (art. 36 segg.)*.*[^21]
 
 <sup>2</sup> Nel caso degli investimenti collettivi di capitale aperti gli investitori vantano nei confronti del patrimonio collettivo un diritto immediato o mediato al rimborso delle loro quote al valore netto di inventario.
 
@@ -93,11 +93,11 @@ Alla presente legge non sono sottoposte le società d’investimento svizzere ne
 
 ###### Art. 9 Investimenti collettivi di capitale chiusi
 
-<sup>1</sup> Gli investimenti collettivi di capitale chiusi rivestono la forma della società in accomandita per investimenti collettivi di capitale (art. 98 segg.) o quella della società di investimento a capitale fisso (SICAF, art. 110 segg.).
+<sup>1</sup> Gli investimenti collettivi di capitale chiusi rivestono la forma della società in accomandita per investimenti collettivi di capitale (SAcCol, art. 98–109) o quella della società di investimento a capitale fisso (SICAF, art. 110–118). [^22]
 
 <sup>2</sup> Nel caso degli investimenti collettivi di capitale chiusi gli investitori non vantano nei confronti del patrimonio collettivo alcun diritto immediato o mediato al rimborso delle loro quote al valore netto di inventario.
 
-<sup>3</sup> La società in accomandita per investimenti collettivi di capitale si fonda su un contratto di società.
+<sup>3</sup> La SAcCol[^23] si fonda su un contratto di società.
 
 <sup>4</sup> La SICAF si fonda sullo statuto ed emana un regolamento di investimento.
 
@@ -107,20 +107,29 @@ Alla presente legge non sono sottoposte le società d’investimento svizzere ne
 
 <sup>2</sup> Gli investimenti collettivi di capitale sono accessibili a tutti gli investitori, eccetto che la presente legge, il regolamento del fondo o lo statuto ne limitino la cerchia a investitori qualificati.
 
-<sup>3</sup> Ai sensi della presente legge sono considerati investitori qualificati i clienti professionali di cui all’articolo 4 capoversi 3–5 o all’articolo 5 capoversi 1 e 4 LSerFi[^20].[^21]
+<sup>3</sup> Ai sensi della presente legge sono considerati investitori qualificati i clienti professionali di cui all’articolo 4 capoversi 3–5 o all’articolo 5 capoversi 1 e 4 LSerFi[^24].[^25]
 
-<sup>3bis</sup> ...[^22]
+<sup>3bis</sup> ...[^26]
 
-<sup>3ter</sup> Sono considerati investitori qualificati anche i clienti privati per i quali un intermediario finanziario di cui all’articolo 4 capoverso 3 lettera a LSerFi o un intermediario finanziario estero sottostante a una vigilanza prudenziale equivalente fornisce, nell’ambito di un rapporto durevole di gestione patrimoniale o di consulenza in investimenti, servizi di gestione patrimoniale o di consulenza in investimenti ai sensi dell’articolo 3 lettera c numeri 3 e 4 LSerFi, sempre che i suddetti clienti non abbiano dichiarato di non voler essere considerati tali. La dichiarazione deve essere fornita in forma scritta o in un’altra forma che ne consenta la prova per testo.[^23]
+<sup>3ter</sup>
 
-<sup>4</sup> ...[^24]
+Sono considerati investitori qualificati anche i clienti privati:
+
+- a.
+  per i quali una delle seguenti persone fornisce, nell’ambito di un rapporto durevole di gestione patrimoniale o di consulenza in investimenti, servizi di gestione patrimoniale o di consulenza in investimenti ai sensi dell’articolo 3 lettera c numeri 3 e 4 LSerFi:
+  - 1. un intermediario finanziario di cui all’articolo 4 capoverso 3 lettera a LSerFi,
+  - 2. un intermediario finanziario estero sottostante a una vigilanza prudenziale come quella dell’intermediario finanziario di cui al numero 1,
+  - 3. un’impresa di assicurazione ai sensi della legge del 17 dicembre 2004[^27] sulla sorveglianza degli assicuratori (LSA); e
+- b. che non hanno dichiarato, per scritto o in un’altra forma che consenta la prova per testo, di non voler essere considerati tali.[^28]
+
+<sup>4</sup> ...[^29]
 
 <sup>5</sup>
 
-La FINMA può esentare integralmente o parzialmente gli investimenti collettivi di capitale da determinate disposizioni delle leggi sui mercati finanziari ai sensi dell’articolo 1 capoverso 1 della legge del 22 giugno 2007[^25] sulla vigilanza dei mercati finanziari (LFINMA), sempreché essi siano accessibili esclusivamente a investitori qualificati e l’obiettivo di protezione della presente legge non ne risulti pregiudicato, segnatamente dalle disposizioni su:[^26]
+La FINMA può esentare integralmente o parzialmente gli investimenti collettivi di capitale da determinate disposizioni delle leggi sui mercati finanziari ai sensi dell’articolo 1 capoverso 1 della legge del 22 giugno 2007[^30] sulla vigilanza dei mercati finanziari (LFINMA), sempreché essi siano accessibili esclusivamente a investitori qualificati e l’obiettivo di protezione della presente legge non ne risulti pregiudicato, segnatamente dalle disposizioni su:[^31]
 
-- a.[^27] ...
-- b.[^28] ...
+- a.[^32] ...
+- b.[^33] ...
 - c. l’obbligo dell’allestimento del rapporto semestrale;
 - d. l’obbligo di concedere agli investitori il diritto di disdetta in qualsiasi momento;
 - e. l’obbligo di emissione e di rimborso delle quote in contanti;
@@ -134,7 +143,7 @@ Le quote sono crediti nei confronti della direzione del fondo sotto forma di par
 
 <sup>1</sup> La designazione dell’investimento collettivo di capitale non deve prestare a confusioni o inganni, in particolare in riferimento agli investimenti.
 
-<sup>2</sup> Le designazioni come «fondo di investimento», «fondo di collocamento», «società di investimento a capitale variabile», «SICAV», «società in accomandita per investimenti collettivi di capitale», «SAcCol», «società di investimento a capitale fisso» e «SICAF» possono essere utilizzate soltanto per designare gli investimenti collettivi di capitale corrispondenti, sottoposti alla presente legge.[^29]
+<sup>2</sup> Le designazioni come «fondo di investimento», «fondo di collocamento», «società di investimento a capitale variabile», «SICAV», «società in accomandita per investimenti collettivi di capitale», «SAcCol», «società di investimento a capitale fisso», «SICAF», «fondo riservato a investitori qualificati» e «L-QIF» possono essere utilizzate soltanto per designare gli investimenti collettivi di capitale corrispondenti, sottoposti alla presente legge.[^34]
 
 ## Capitolo 3: Autorizzazione e approvazione
 
@@ -142,25 +151,27 @@ Le quote sono crediti nei confronti della direzione del fondo sotto forma di par
 
 ###### Art. 13 Obbligo di autorizzazione
 
-<sup>1</sup> Chiunque costituisce, esercita o custodisce un investimento collettivo di capitale necessita di un’autorizzazione della FINMA.[^30]
+<sup>1</sup> Chiunque costituisce, esercita o custodisce un investimento collettivo di capitale necessita di un’autorizzazione della FINMA.[^35]
 
 <sup>2</sup>
 
 Devono chiedere l’autorizzazione:
 
-- a.[^31] ...
+- a.[^36] ...
 - b. la SICAV;
-- c. la società in accomandita per investimenti collettivi di capitale;
+- c. la SAcCol;
 - d. la SICAF;
-- e.[^32] la banca depositaria;
-- [tab] f. e g.[^33] ...
+- e.[^37] la banca depositaria;
+- f. e g.[^38] ...
 - h. il rappresentante di investimenti collettivi di capitale esteri.
 
-<sup>3</sup> Il Consiglio federale può esentare dall’obbligo dell’autorizzazione i rappresentanti già sottoposti a un’altra vigilanza statale equivalente.[^34]
+<sup>2bis</sup> Il fondo riservato a investitori qualificati (L-QIF) che riveste la forma giuridica della SICAV o della SAcCol non necessita di un’autorizzazione.[^39]
 
-<sup>4</sup> ...[^35]
+<sup>3</sup> Il Consiglio federale può esentare dall’obbligo dell’autorizzazione i rappresentanti già sottoposti a un’altra vigilanza statale equivalente.[^40]
 
-<sup>5</sup> Le persone di cui al capoverso 2 lettere b–d possono essere iscritte nel registro di commercio soltanto ad avvenuto rilascio dell’autorizzazione da parte della FINMA.[^36]
+<sup>4</sup> ...[^41]
+
+<sup>5</sup> Le persone di cui al capoverso 2 lettere b–d possono essere iscritte nel registro di commercio soltanto ad avvenuto rilascio dell’autorizzazione da parte della FINMA.[^42]
 
 ###### Art. 14 Condizioni di autorizzazione
 
@@ -168,18 +179,18 @@ Devono chiedere l’autorizzazione:
 
 L’autorizzazione è rilasciata se:
 
-- a.[^37] le persone secondo l’articolo 13 capoverso 2 e le persone responsabili dell’amministrazione e della gestione offrono la garanzia di un’attività ineccepibile;
-- a<sup>bis</sup>.[^38] le persone responsabili dell’amministrazione e della gestione godono di buona reputazione e dispongono delle qualifiche professionali necessarie alla funzione;
+- a.[^43] le persone secondo l’articolo 13 capoverso 2 e le persone responsabili dell’amministrazione e della gestione offrono la garanzia di un’attività ineccepibile;
+- a<sup>bis</sup>.[^44] le persone responsabili dell’amministrazione e della gestione godono di buona reputazione e dispongono delle qualifiche professionali necessarie alla funzione;
 - b. le persone che detengono una partecipazione qualificata godono di buona reputazione e il loro influsso non si ripercuote a scapito di una gestione sana e prudente;
 - c. l’esecuzione degli obblighi derivanti dalla presente legge è garantita da direttive interne e da un’adeguata organizzazione d’esercizio;
 - d. esistono sufficienti garanzie finanziarie;
 - e. sono adempite le condizioni supplementari di autorizzazione previste dalle corrispondenti disposizioni della presente legge.
 
-<sup>1bis</sup> Se le garanzie finanziarie concernono pretese in capitale, il Consiglio federale può prevedere pretese in capitale più elevate di quelle previste dal Codice delle obbligazioni[^39].[^40]
+<sup>1bis</sup> Se le garanzie finanziarie concernono pretese in capitale, il Consiglio federale può prevedere pretese in capitale più elevate di quelle previste dal Codice delle obbligazioni[^45].[^46]
 
-<sup>1ter</sup> Il Consiglio federale può prevedere condizioni di autorizzazione supplementari se ciò è conforme a standard internazionali riconosciuti.[^41]
+<sup>1ter</sup> Il Consiglio federale può prevedere condizioni di autorizzazione supplementari se ciò è conforme a standard internazionali riconosciuti.[^47]
 
-<sup>2</sup> ... [^42]
+<sup>2</sup> ... [^48]
 
 <sup>3</sup>
 
@@ -187,7 +198,7 @@ Si considerano persone che detengono una partecipazione qualificata, per quanto 
 
 - a. le persone fisiche o giuridiche;
 - b. le società in nome collettivo e le società in accomandita;
-- c. le persone unite da vincoli economici, quando raggiungono insieme tale percentuale minima.[^43]
+- c. le persone unite da vincoli economici, quando raggiungono insieme tale percentuale minima.[^49]
 
 ###### Art. 15 Obbligo di approvazione
 
@@ -197,10 +208,13 @@ I seguenti documenti necessitano dell’approvazione della FINMA:
 
 - a. il contratto di investimento collettivo del fondo di investimento (art. 25);
 - b. lo statuto e il regolamento di investimento della SICAV;
-- c. il contratto di società della società in accomandita per investimenti collettivi di capitale;
+- c. il contratto di società della SAcCol;
 - d. lo statuto e il regolamento di investimento della SICAF;
-- e.[^44] i documenti corrispondenti degli investimenti collettivi di capitale esteri che sono offerti a investitori non qualificati.
-- [tab] <sup>2</sup> Se il fondo di investimento o la SICAV sono strutturati come investimenti collettivi di capitale aperti multi-comparto (art. 92 segg.), ogni segmento e ogni categoria di azioni necessitano di un’apposita approvazione.
+- e.[^50] i documenti corrispondenti degli investimenti collettivi di capitale esteri che sono offerti a investitori non qualificati.
+
+<sup>2</sup> Se il fondo di investimento o la SICAV sono strutturati come investimenti collettivi di capitale aperti multi-comparto (art. 92 segg.), ogni segmento e ogni categoria di azioni necessitano di un’apposita approvazione.
+
+<sup>3</sup> I documenti di un L-QIF e la loro modifica non necessitano né dell’approvazione di cui al capoverso 1 né dell’approvazione di cui al capoverso 2.[^51]
 
 ###### Art. 16 Mutamento delle circostanze
 
@@ -212,49 +226,49 @@ Il Consiglio federale può prevedere una procedura semplificata di autorizzazion
 
 ### Sezione 2: ...
 
-###### Art. 18 a 18c[^45]
+###### Art. 18 a 18c[^52]
 
 ### Sezione 3: ...
 
-###### Art. 19[^46]
+###### Art. 19[^53]
 
-## Capitolo 4: Tutela degli interessi degli investitori[^47]
+## Capitolo 4: Tutela degli interessi degli investitori[^54]
 
 ###### Art. 20 Principi
 
 <sup>1</sup>
 
-Le persone che gestiscono, custodiscono o rappresentano investimenti collettivi di capitale e i loro mandatari hanno in particolare i seguenti obblighi:[^48]
+Le persone che gestiscono, custodiscono o rappresentano investimenti collettivi di capitale e i loro mandatari hanno in particolare i seguenti obblighi:[^55]
 
 - a. obbligo di fedeltà: operano in modo autonomo e tutelano esclusivamente gli interessi degli investitori;
-- b. obbligo di diligenza: adottano le misure organizzative indispensabili a un’attività ineccepibile;
-- c.[^49] obbligo di informazione: rendono conto degli investimenti collettivi che gestiscono, custodiscono e rappresentano e informano in merito a tutte le tasse e le spese che gravano direttamente o indirettamente sugli investitori nonché alle indennità da parte di terzi, in particolare provvigioni, ribassi o altri vantaggi patrimoniali.
+- b.[^56] obbligo di diligenza: adottano le misure organizzative indispensabili a un’attività irreprensibile;
+- c.[^57] obbligo di informazione: rendono conto degli investimenti collettivi che gestiscono, custodiscono e rappresentano e informano in merito a tutte le tasse e le spese che gravano direttamente o indirettamente sugli investitori nonché alle indennità da parte di terzi, in particolare provvigioni, ribassi o altri vantaggi patrimoniali.
 
-<sup>2</sup> ...[^50]
+<sup>2</sup> ...[^58]
 
-<sup>3</sup> Le persone che gestiscono, custodiscono o rappresentano investimenti collettivi di capitale e i loro mandatari adottano tutte le misure necessarie al fine di adempiere questi obblighi per l’insieme delle loro attività.[^51]
+<sup>3</sup> Le persone che gestiscono, custodiscono o rappresentano investimenti collettivi di capitale e i loro mandatari adottano tutte le misure necessarie al fine di adempiere questi obblighi per l’insieme delle loro attività.[^59]
 
 ###### Art. 21 Investimenti patrimoniali
 
-<sup>1</sup> Le persone che gestiscono, custodiscono o rappresentano investimenti collettivi di capitale e i loro mandatari perseguono una politica di investimento che corrisponde durevolmente al carattere di investimento dell’investimento collettivo di capitale stabilito nei documenti corrispondenti.[^52]
+<sup>1</sup> Le persone che gestiscono, custodiscono o rappresentano investimenti collettivi di capitale e i loro mandatari perseguono una politica di investimento che corrisponde durevolmente al carattere di investimento dell’investimento collettivo di capitale stabilito nei documenti corrispondenti.[^60]
 
-<sup>2</sup> Nel contesto dell’acquisto e dell’alienazione di beni e di diritti i titolari dell’autorizzazione e i loro mandatari possono ricevere per sé e per conto di terzi soltanto le retribuzioni previste dai documenti corrispondenti. Le indennità secondo l’articolo 26 LSerFi[^53] devono essere accreditate all’investimento collettivo di capitale.[^54]
+<sup>2</sup> Nel contesto dell’acquisto e dell’alienazione di beni e di diritti i titolari dell’autorizzazione e i loro mandatari possono ricevere per sé e per conto di terzi soltanto le retribuzioni previste dai documenti corrispondenti. Le indennità secondo l’articolo 26 LSerFi[^61] devono essere accreditate all’investimento collettivo di capitale.[^62]
 
 <sup>3</sup> I titolari dell’autorizzazione e i loro mandatari possono assumere investimenti per conto proprio e cedere propri investimenti soltanto al valore di mercato.
 
-###### Art. 22[^55]
+###### Art. 22[^63]
 
 ###### Art. 23 Esercizio dei diritti societari e di creditore
 
 <sup>1</sup> I diritti societari e di creditore connessi agli investimenti devono essere esercitati in modo autonomo ed esclusivamente nell’interesse degli investitori.
 
-<sup>2</sup> L’articolo 685*d* capoverso 2 del Codice delle obbligazioni[^56] non si applica ai fondi di investimento.
+<sup>2</sup> L’articolo 685*d* capoverso 2 del Codice delle obbligazioni[^64] non si applica ai fondi di investimento.
 
 <sup>3</sup> Se la direzione del fondo gestisce più fondi di investimento, l’ammontare della partecipazione è calcolato singolarmente per ogni fondo di investimento in funzione del limite percentuale massimo secondo l’articolo 685*d* capoverso 1 del Codice delle obbligazioni.
 
 <sup>4</sup> Il capoverso 3 si applica anche a ogni segmento di un investimento collettivo di capitale aperto multi-comparto ai sensi degli articoli 92 segg.
 
-###### Art. 24[^57]
+###### Art. 24[^65]
 
 # Titolo secondo: Investimenti collettivi di capitale aperti
 
@@ -283,7 +297,7 @@ Il fondo contrattuale di investimento (fondo di investimento) è basato su un co
 
 <sup>2</sup> Il contratto del fondo descrive i diritti e gli obblighi degli investitori, della direzione del fondo e della banca depositaria.
 
-<sup>3</sup> Il Consiglio federale stabilisce il contenuto minimo.[^58]
+<sup>3</sup> Il Consiglio federale stabilisce il contenuto minimo.[^66]
 
 ###### Art. 27 Modifica del contratto del fondo
 
@@ -291,19 +305,19 @@ Il fondo contrattuale di investimento (fondo di investimento) è basato su un co
 
 <sup>2</sup> Se modifica il contratto del fondo, la direzione del fondo pubblica previamente un compendio delle principali modifiche, con l’indicazione dei luoghi dove le modifiche testuali del regolamento possono essere ottenute gratuitamente.
 
-<sup>3</sup> Nelle pubblicazioni occorre indicare agli investitori la possibilità di fare valere le loro obiezioni alla FINMA entro 30 giorni dalla pubblicazione. La procedura è retta dalla legge federale del 20 dicembre 1968[^59]sulla procedura amministrativa. Gli investitori devono inoltre essere resi attenti al loro diritto di esigere il versamento in contanti delle loro quote, rispettando il termine contrattuale o regolamentare.[^60]
+<sup>3</sup> Nelle pubblicazioni occorre indicare agli investitori la possibilità di fare valere le loro obiezioni alla FINMA entro 30 giorni dalla pubblicazione. La procedura è retta dalla legge federale del 20 dicembre 1968[^67]sulla procedura amministrativa. Gli investitori devono inoltre essere resi attenti al loro diritto di esigere il versamento in contanti delle loro quote, rispettando il termine contrattuale o regolamentare.[^68]
 
 <sup>4</sup> La FINMA pubblica la sua decisione negli organi di pubblicazione.
 
 ### Sezione 3: ...
 
-###### Art. 28–35[^61]
+###### Art. 28–35[^69]
 
 ## Capitolo 2: Società di investimento a capitale variabile
 
 ### Sezione 1: Disposizioni generali
 
-###### Art. 36 Definizione e compiti[^62]
+###### Art. 36 Definizione e compiti[^70]
 
 <sup>1</sup>
 
@@ -316,21 +330,21 @@ La società di investimento a capitale variabile (SICAV) è una società:
 
 <sup>2</sup> La SICAV dispone di un patrimonio minimo. Il Consiglio federale ne stabilisce l’entità e il termine entro il quale esso deve essere accumulato.
 
-<sup>3</sup> La SICAV può delegare le decisioni di investimento soltanto a persone che dispongono dell’autorizzazione necessaria all’esercizio di tale attività. Gli articoli 14 e 35 della legge del 15 giugno 2018[^63] sugli istituti finanziari (LIsFi) si applicano per analogia.[^64]
+<sup>3</sup> La SICAV può delegare le decisioni di investimento soltanto a persone che dispongono dell’autorizzazione necessaria all’esercizio di tale attività Gli articoli 14 e 35 LIsFi[^71] si applicano per analogia.[^72] [^73]
 
 ###### Art. 37 Costituzione
 
-<sup>1</sup> La costituzione della SICAV è disciplinata dalle disposizioni del Codice delle obbligazioni[^65] relative alla costituzione della società anonima; ne sono escluse le disposizioni concernenti i conferimenti in natura, l’assunzione di beni e i vantaggi speciali.
+<sup>1</sup> La costituzione della SICAV è disciplinata dalle disposizioni del Codice delle obbligazioni[^74] relative alla costituzione della società anonima; ne sono escluse le disposizioni concernenti i conferimenti in natura, l’assunzione di beni e i vantaggi speciali.
 
-<sup>2</sup> Il Consiglio federale stabilisce l’ammontare del conferimento minimo all’atto della costituzione della SICAV.[^66]
+<sup>2</sup> Il Consiglio federale stabilisce l’ammontare del conferimento minimo all’atto della costituzione della SICAV.[^75]
 
-<sup>3</sup> ...[^67]
+<sup>3</sup> ...[^76]
 
 ###### Art. 38 Ditta
 
 <sup>1</sup> La ditta deve contenere la designazione della forma giuridica o la sua abbreviazione (SICAV).
 
-<sup>2</sup> Per il rimanente si applicano le disposizioni del Codice delle obbligazioni[^68] relative alla ditta della società anonima.
+<sup>2</sup> Per il rimanente si applicano le disposizioni del Codice delle obbligazioni[^77] relative alla ditta della società anonima.
 
 ###### Art. 39 Mezzi propri
 
@@ -354,7 +368,7 @@ La società di investimento a capitale variabile (SICAV) è una società:
 
 <sup>1</sup> Gli azionisti imprenditori forniscono il conferimento minimo necessario per la fondazione della SICAV.
 
-<sup>2</sup> Gli azionisti imprenditori decidono lo scioglimento della SICAV e dei suoi segmenti patrimoniali secondo l’articolo 96 capoversi 2 e 3.[^69]
+<sup>2</sup> Gli azionisti imprenditori decidono lo scioglimento della SICAV e dei suoi segmenti patrimoniali secondo l’articolo 96 capoversi 2 e 3.[^78]
 
 <sup>3</sup> Per il rimanente sono applicabili le disposizioni relative ai diritti degli azionisti (art. 46 segg.).
 
@@ -397,21 +411,23 @@ Ai fini della loro obbligatorietà vanno inserite nello statuto le disposizioni 
 
 La SICAV si dota di un regolamento di investimento. Il suo contenuto è disciplinato dalle disposizioni sul contratto del fondo, sempreché la presente legge e lo statuto non dispongano altrimenti.
 
-###### Art. 44a[^70] Banca depositaria
+###### Art. 44a[^79] Banca depositaria
 
 <sup>1</sup> La SICAV deve far capo a una banca depositaria ai sensi degli articoli 72–74.
 
-<sup>2</sup> In casi motivati la FINMA può autorizzare deroghe a questo obbligo, se
+<sup>2</sup>
+
+In casi motivati la FINMA può autorizzare deroghe a questo obbligo, se:
 
 - a. la SICAV è accessibile esclusivamente a investitori qualificati;
 - b. uno o più istituti sottostanti a una vigilanza equivalente effettuano le transazioni connesse all’esecuzione e sono specializzati in simili transazioni («*prime broker*»); e
 - c. è garantito che i *p**rime broker* o le competenti autorità di vigilanza estere dei *prime broker* forniscano alla FINMA tutte le informazioni e tutti i documenti necessari all’adempimento del suo compito.
 
-###### Art. 45[^71] Relazione con la legge sull’infrastruttura finanziaria
+###### Art. 45[^80] Relazione con la legge sull’infrastruttura finanziaria
 
-Le disposizioni sulle offerte pubbliche di acquisto (art. 125–141 della L del 19 giu. 2015[^72] sull’infrastruttura finanziaria) non si applicano alla SICAV.
+Le disposizioni sulle offerte pubbliche di acquisto (art. 125–141 della L del 19 giu. 2015[^81] sull’infrastruttura finanziaria) non si applicano alla SICAV.
 
-### Sezione 2: Diritti e obblighi degli azionisti[^73]
+### Sezione 2: Diritti e obblighi degli azionisti[^82]
 
 ###### Art. 46 Diritti societari
 
@@ -419,17 +435,17 @@ Le disposizioni sulle offerte pubbliche di acquisto (art. 125–141 della L del 
 
 <sup>2</sup> Gli azionisti possono rappresentare personalmente le loro azioni all’assemblea generale o farle rappresentare da un terzo. Sempreché lo statuto non preveda altrimenti, non è necessario che i terzi siano azionisti.
 
-<sup>3</sup> La SICAV tiene un registro delle azioni d’imprenditore nel quale sono iscritti i nomi e indirizzi. Essa tiene inoltre conformemente all’articolo 697*l* del Codice delle obbligazioni[^74] un elenco degli aventi economicamente diritto alle azioni degli azionisti imprenditori.[^75]
+<sup>3</sup> La SICAV tiene un registro delle azioni d’imprenditore nel quale sono iscritti i nomi e indirizzi. Essa tiene inoltre conformemente all’articolo 697*l* del Codice delle obbligazioni[^83] un elenco degli aventi economicamente diritto alle azioni degli azionisti imprenditori.[^84]
 
-<sup>4</sup> Lo statuto può prevedere che gli azionisti imprenditori e gli azionisti investitori abbiano entrambi diritto ad almeno un seggio nel consiglio di amministrazione sia nelle SICAV con gestione autonoma che in quelle con gestione di terzi.[^76]
+<sup>4</sup> Lo statuto può prevedere che gli azionisti imprenditori e gli azionisti investitori abbiano entrambi diritto ad almeno un seggio nel consiglio di amministrazione sia nelle SICAV con gestione autonoma che in quelle con gestione di terzi.[^85]
 
-###### Art. 46a[^77] Obbligo di annunciare degli azionisti imprenditori
+###### Art. 46a[^86] Obbligo di annunciare degli azionisti imprenditori
 
-<sup>1</sup> Gli azionisti imprenditori le cui azioni non sono quotate in borsa sottostanno all’obbligo di annunciare di cui all’articolo 697*j* del Codice delle obbligazioni[^78].
+<sup>1</sup> Gli azionisti imprenditori le cui azioni non sono quotate in borsa sottostanno all’obbligo di annunciare di cui all’articolo 697*j* del Codice delle obbligazioni[^87].
 
 <sup>2</sup> Le conseguenze dell’inosservanza dell’obbligo di annunciare sono rette dall’articolo 697*m* del Codice delle obbligazioni.
 
-###### Art. 47[^79] Diritti di voto
+###### Art. 47[^88] Diritti di voto
 
 <sup>1</sup> Ogni azione corrisponde a un diritto di voto.
 
@@ -437,7 +453,7 @@ Le disposizioni sulle offerte pubbliche di acquisto (art. 125–141 della L del 
 
 ###### Art. 48 Diritti di controllo
 
-Sempreché la presente legge non disponga altrimenti, i diritti di controllo sono retti dalle disposizioni del Codice delle obbligazioni[^80] sui diritti di controllo degli azionisti.
+Sempreché la presente legge non disponga altrimenti, i diritti di controllo sono retti dalle disposizioni del Codice delle obbligazioni[^89] sui diritti di controllo degli azionisti.
 
 ###### Art. 49 Altri diritti
 
@@ -451,7 +467,7 @@ Per il rimanente sono applicabili le disposizioni degli articoli 78 segg.
 
 <sup>2</sup> L’assemblea generale ha luogo ogni anno entro quattro mesi dalla chiusura dell’esercizio annuale.
 
-<sup>3</sup> Per quanto il Consiglio federale non preveda altrimenti, per il rimanente si applicano le disposizioni del Codice delle obbligazioni[^81] sull’assemblea generale della società anonima.[^82]
+<sup>3</sup> Per quanto il Consiglio federale non preveda altrimenti, per il rimanente si applicano le disposizioni del Codice delle obbligazioni[^90] sull’assemblea generale della società anonima.[^91]
 
 ###### Art. 51 Consiglio di amministrazione
 
@@ -461,11 +477,11 @@ Per il rimanente sono applicabili le disposizioni degli articoli 78 segg.
 
 <sup>3</sup> Le persone responsabili della SICAV e della banca depositaria devono essere reciprocamente indipendenti.
 
-<sup>4</sup> Il consiglio di amministrazione adempie gli obblighi connessi all’offerta di strumenti finanziari secondo il titolo terzo della LSerFi[^83].[^84]
+<sup>4</sup> Il consiglio di amministrazione adempie gli obblighi connessi all’offerta di strumenti finanziari secondo il titolo terzo della LSerFi[^92].[^93]
 
-<sup>5</sup> L’amministrazione della SICAV può essere delegata soltanto a una direzione del fondo ai sensi dell’articolo 32 LIsFi[^85] che dispone di un’autorizzazione.[^86]
+<sup>5</sup> L’amministrazione della SICAV può essere delegata soltanto a una direzione del fondo ai sensi dell’articolo 32 LIsFi[^94] che dispone di un’autorizzazione.[^95]
 
-<sup>6</sup> Per quanto il Consiglio federale non preveda altrimenti, per il rimanente si applicano le disposizioni del Codice delle obbligazioni[^87] sul consiglio di amministrazione della società anonima.[^88]
+<sup>6</sup> Per quanto il Consiglio federale non preveda altrimenti, per il rimanente si applicano le disposizioni del Codice delle obbligazioni[^96] sul consiglio di amministrazione della società anonima.[^97]
 
 ###### Art. 52 Società di audit
 
@@ -495,7 +511,8 @@ Nell’ambito di un’amministrazione efficiente la direzione del fondo e la SIC
 - b. operazioni pensionistiche;
 - c. assunzione di crediti, ma soltanto a titolo temporaneo e sino a concorrenza di una determinata percentuale;
 - d. costituzione in pegno o fornitura di garanzia, ma soltanto sino a concorrenza di una determinata percentuale.
-- [tab] <sup>2</sup> Il Consiglio federale può autorizzare altre tecniche di investimento come le vendite a scoperto e la concessione di crediti.
+
+<sup>2</sup> Il Consiglio federale può autorizzare altre tecniche di investimento come le vendite a scoperto e la concessione di crediti.
 
 <sup>3</sup> Esso stabilisce le percentuali. La FINMA disciplina i dettagli.
 
@@ -560,11 +577,11 @@ Gli investimenti devono essere ripartiti per oggetti, tipo di utilizzazione, et�
 
 <sup>3</sup> La SICAV non può assumere valori immobiliari dagli azionisti imprenditori, dai loro mandatari e da persone fisiche e giuridiche loro vicine, né cedere loro tali valori.
 
-<sup>4</sup> In singoli casi motivati la FINMA può concedere nell’interesse degli investitori deroghe al divieto di concludere negozi con persone vicine di cui ai capoversi 2 e 3. Il Consiglio federale stabilisce i criteri di deroga.[^89]
+<sup>4</sup> In singoli casi motivati la FINMA può concedere nell’interesse degli investitori deroghe al divieto di concludere negozi con persone vicine di cui ai capoversi 2 e 3. Il Consiglio federale stabilisce i criteri di deroga.[^98]
 
 ###### Art. 64 Periti incaricati delle stime
 
-<sup>1</sup> La direzione del fondo e la SICAV designano almeno due persone fisiche o una persona giuridica come periti incaricati delle stime. L’incarico necessita dell’approvazione della FINMA.[^90]
+<sup>1</sup> La direzione del fondo e la SICAV designano almeno due persone fisiche o una persona giuridica come periti incaricati delle stime. L’incarico necessita dell’approvazione della FINMA.[^99]
 
 <sup>2</sup>
 
@@ -572,11 +589,11 @@ L’approvazione è concessa se i periti incaricati delle stime:
 
 - a. dispongono delle qualifiche richieste;
 - b. sono indipendenti;
-- c.[^91] ...
+- c.[^100] ...
 
 <sup>3</sup> I periti incaricati delle stime devono effettuarle con la diligenza di un perito ordinario e qualificato.
 
-<sup>4</sup> La FINMA può fare dipendere l’approvazione dalla conclusione di un’assicurazione di responsabilità civile professionale o dalla prova dell’esistenza di garanzie finanziarie.[^92]
+<sup>4</sup> La FINMA può fare dipendere l’approvazione dalla conclusione di un’assicurazione di responsabilità civile professionale o dalla prova dell’esistenza di garanzie finanziarie.[^101]
 
 <sup>5</sup> Essa può stabilire ulteriori esigenze relative ai periti incaricati delle stime e definire i metodi di stima.
 
@@ -629,9 +646,9 @@ Per questi fondi possono in particolare essere effettuati investimenti che:
 
 <sup>2</sup> L’effetto leva è ammesso soltanto sino a concorrenza di una determinata percentuale del patrimonio netto del fondo. Il Consiglio federale stabilisce la percentuale. La FINMA disciplina i dettagli.
 
-<sup>3</sup> I rischi particolari connessi ai fondi per investimenti alternativi devono essere indicati nella designazione, nel prospetto e nel foglio informativo di base secondo il titolo terzo della LSerFi[^93] nonché nella pubblicità.[^94]
+<sup>3</sup> I rischi particolari connessi ai fondi per investimenti alternativi devono essere indicati nella designazione, nel prospetto e nel foglio informativo di base secondo il titolo terzo della LSerFi[^102] nonché nella pubblicità.[^103]
 
-<sup>4</sup> ...[^95]
+<sup>4</sup> ...[^104]
 
 <sup>5</sup> La FINMA può consentire che i servizi connessi all’esecuzione delle transazioni di un altro fondo per investimenti alternativi che effettua investimenti diretti siano forniti da un istituto sottoposto a vigilanza e specializzato in simili transazioni («*p**rime broker*»). Essa può stabilire i compiti di controllo che la direzione del fondo e la SICAV devono assumere.
 
@@ -641,17 +658,17 @@ Per questi fondi possono in particolare essere effettuati investimenti che:
 
 ###### Art. 72 Organizzazione
 
-<sup>1</sup> La banca depositaria deve essere una banca ai sensi della legge dell’8 novembre 1934[^96] sulle banche e deve disporre di un’organizzazione adeguata alla sua attività di banca depositaria di investimenti collettivi di capitale.[^97]
+<sup>1</sup> La banca depositaria deve essere una banca ai sensi della legge dell’8 novembre 1934[^105] sulle banche e deve disporre di un’organizzazione adeguata alla sua attività di banca depositaria di investimenti collettivi di capitale.[^106]
 
-<sup>2</sup> Oltre alle persone responsabili della gestione, anche le persone incaricate di svolgere i compiti della banca depositaria devono adempiere le esigenze di cui all’articolo 14 capoverso 1 lettera a.
+<sup>2</sup> Oltre alle persone responsabili della gestione, anche le persone incaricate di svolgere i compiti della banca depositaria devono adempiere le esigenze di cui all’articolo 14 capoverso 1 lettere a e a<sup>bis</sup>.[^107]
 
 ###### Art. 73 Compiti
 
 <sup>1</sup> La banca depositaria custodisce il patrimonio del fondo, provvede all’emissione e al riscatto delle quote e gestisce il traffico dei pagamenti.
 
-<sup>2</sup> La banca depositaria può trasferire la custodia del patrimonio del fondo a depositari terzi e centrali in Svizzera o all’estero, sempreché ciò sia nell’interesse di una custodia adeguata. Gli investitori devono essere informati sui rischi connessi al trasferimento nel prospetto e nel foglio informativo di base secondo il titolo terzo della LSerFi[^98].[^99]
+<sup>2</sup> La banca depositaria può trasferire la custodia del patrimonio del fondo a depositari terzi e centrali in Svizzera o all’estero, sempreché ciò sia nell’interesse di una custodia adeguata. Gli investitori devono essere informati sui rischi connessi al trasferimento nel prospetto e nel foglio informativo di base secondo il titolo terzo della LSerFi[^108].[^109]
 
-<sup>2bis</sup> Nel caso di strumenti finanziari, la custodia può essere trasferita secondo il capoverso 2 soltanto a depositari terzi e centrali sottoposti a vigilanza. È eccettuata la custodia imperativa in un luogo in cui il trasferimento a un depositario terzo o centrale non è possibile, in particolare in forza di norme giuridiche cogenti o a causa delle modalità del prodotto d’investimento. Nella documentazione relativa al prodotto, gli investitori vanno informati circa la custodia da parte di depositari terzi o centrali non sottoposti a vigilanza.[^100]
+<sup>2bis</sup> Nel caso di strumenti finanziari, la custodia può essere trasferita secondo il capoverso 2 soltanto a depositari terzi e centrali sottoposti a vigilanza. È eccettuata la custodia imperativa in un luogo in cui il trasferimento a un depositario terzo o centrale non è possibile, in particolare in forza di norme giuridiche cogenti o a causa delle modalità del prodotto d’investimento. Nella documentazione relativa al prodotto, gli investitori vanno informati circa la custodia da parte di depositari terzi o centrali non sottoposti a vigilanza.[^110]
 
 <sup>3</sup>
 
@@ -661,19 +678,19 @@ La banca depositaria provvede al rispetto della legge e del regolamento del fond
 - b. le decisioni di investimento sono conformi alla legge e al regolamento del fondo;
 - c. il risultato è utilizzato conformemente al regolamento del fondo.
 
-<sup>4</sup> Il Consiglio federale disciplina i requisiti per le attività della banca depositaria e può introdurre direttive per la protezione dei depositi in titoli.[^101]
+<sup>4</sup> Il Consiglio federale disciplina i requisiti per le attività della banca depositaria e può introdurre direttive per la protezione dei depositi in titoli.[^111]
 
 ###### Art. 74 Cambiamento di banca depositaria
 
-<sup>1</sup> Le disposizioni sul cambiamento di direzione del fondo (art. 39 LIsFi[^102]) si applicano per analogia al cambiamento di banca depositaria.[^103]
+<sup>1</sup> Le disposizioni sul cambiamento di direzione del fondo (art. 39 LIsFi[^112]) si applicano per analogia al cambiamento di banca depositaria.[^113]
 
-<sup>2</sup> Nel caso della SICAV, il cambiamento di banca depositaria necessita di un contratto in forma scritta o in un’altra forma che ne consenta la prova per testo e della previa approvazione della FINMA.[^104]
+<sup>2</sup> Nel caso della SICAV, il cambiamento di banca depositaria necessita di un contratto in forma scritta o in un’altra forma che ne consenta la prova per testo e della previa approvazione della FINMA.[^114]
 
 <sup>3</sup> La FINMA pubblica la sua decisione negli organi di pubblicazione.
 
 ### Sezione 2: ...
 
-###### Art. 75 a 77[^105]
+###### Art. 75 a 77[^115]
 
 ### Sezione 3: Statuto degli investitori
 
@@ -690,13 +707,19 @@ Mediante la conclusione del contratto o tramite la sottoscrizione e il versament
 
 <sup>3</sup> Il Consiglio federale disciplina i dettagli nel caso degli investimenti collettivi di capitale con diverse classi di quote.
 
-<sup>4</sup> La FINMA può autorizzare deroghe all’obbligo di versamento e pagamento.
+<sup>4</sup> La FINMA può autorizzare deroghe all’obbligo di versamento e pagamento in contanti.[^116]
 
 <sup>5</sup> Nel caso degli investimenti collettivi di capitale multi-comparto i diritti patrimoniali sono disciplinati dagli articoli 93 capoverso 2 e 94 capoverso 2.
 
+###### Art. 78a[^117] Liquidità
+
+<sup>1</sup> La direzione del fondo o la SICAV garantisce una liquidità dell’investimento collettivo di capitale adeguata agli investimenti, alla politica di investimento, alla ripartizione dei rischi, alla cerchia degli investitori e alla frequenza di riscatto.
+
+<sup>2</sup> Il Consiglio federale può precisare ulteriormente quest’obbligo.
+
 ###### Art. 79 Eccezioni al diritto di riscatto in qualsiasi momento
 
-<sup>1</sup> Il Consiglio federale può, a mente delle direttive di investimento (art. 54 segg., 59 segg. e 69 segg.), prevedere eccezioni al diritto di riscatto in qualsiasi momento nel caso di investimenti collettivi di capitale di più difficile valutazione o con accesso limitato al mercato.
+<sup>1</sup> Il Consiglio federale può, a mente delle prescrizioni di investimento (art. 54–57, <br>59–62, 69–71, 118*n* e 118*o*), prevedere eccezioni al diritto di riscatto in qualsiasi momento nel caso di investimenti collettivi di capitale di più difficile valutazione o con accesso limitato al mercato.[^118]
 
 <sup>2</sup> Esso può tuttavia sospendere il diritto di riscatto in qualsiasi momento al massimo per cinque anni.
 
@@ -731,7 +754,7 @@ Il Consiglio federale prescrive il riscatto coatto se:
 
 <sup>1</sup> La direzione fondo e la SICAV forniscono su richiesta agli investitori informazioni sulle basi di calcolo del valore netto di inventario per quota.
 
-<sup>2</sup> Se gli investitori fanno valere un interesse a indicazioni dettagliate su singole operazioni della direzione del fondo o della SICAV, come l’esercizio dei diritti societari o di creditore, o sulla gestione dei rischi, queste ultime forniscono loro in ogni momento le informazioni richieste.[^106]
+<sup>2</sup> Se gli investitori fanno valere un interesse a indicazioni dettagliate su singole operazioni della direzione del fondo o della SICAV, come l’esercizio dei diritti societari o di creditore, o sulla gestione dei rischi, queste ultime forniscono loro in ogni momento le informazioni richieste.[^119]
 
 <sup>3</sup> Gli investitori possono chiedere al giudice della sede della direzione del fondo o della SICAV che la società di audit o un altro perito esaminino i fatti che necessitano chiarimenti e presentino loro un rendiconto.
 
@@ -755,7 +778,7 @@ In caso di prelievo illecito di beni o di privazione di vantaggi patrimoniali a 
 
 ###### Art. 87 Obbligo di tenere una contabilità
 
-Per ogni investimento collettivo di capitale aperto è tenuta una contabilità separata. Sono applicabili gli articoli 662 segg. del Codice delle obbligazioni[^107] sempreché la presente legge o le disposizioni di esecuzione non dispongano altrimenti.
+Per ogni investimento collettivo di capitale aperto è tenuta una contabilità separata. Sono applicabili gli articoli 662 segg. del Codice delle obbligazioni[^120] sempreché la presente legge o le disposizioni di esecuzione non dispongano altrimenti.
 
 ###### Art. 88 Valutazione al valore venale
 
@@ -780,14 +803,14 @@ Un rapporto annuale è pubblicato per ogni investimento collettivo di capitale a
   - 1. modifiche del regolamento del fondo,
   - 2. questioni essenziali di interpretazione della legge e del regolamento del fondo,
   - 3. cambiamenti di direzione del fondo e di banca depositaria,
-  - 4.[^108] cambiamenti di persone responsabili della direzione del fondo, della SICAV o del gestore patrimoniale di investimenti collettivi di capitale,
+  - 4.[^121] cambiamenti di persone responsabili della direzione del fondo, della SICAV o del gestore di patrimoni collettivi[^122],
   - 5. contenzioso;
 - h. il risultato dell’investimento collettivo di capitale aperto (*performance*), eventualmente confrontato con investimenti similari (*benchmark*);
 - i. un rapporto succinto della società di audit sulle indicazioni che precedono e, nel caso dei fondi immobiliari, anche le indicazioni di cui all’articolo 90.
 
 <sup>2</sup> Il conto patrimoniale del fondo di investimento e il bilancio della SICAV devono essere allestiti in base ai valori venali.
 
-<sup>3</sup> Un rapporto semestrale deve essere pubblicato entro due mesi dalla fine della prima metà dell’esercizio. Esso contiene un conto patrimoniale non sottoposto a verifica[^109] o un bilancio non sottoposto a verifica e un conto economico, come pure le indicazioni di cui al capoverso 1 lettere b, c ed e.
+<sup>3</sup> Un rapporto semestrale deve essere pubblicato entro due mesi dalla fine della prima metà dell’esercizio. Esso contiene un conto patrimoniale non sottoposto a verifica[^123] o un bilancio non sottoposto a verifica e un conto economico, come pure le indicazioni di cui al capoverso 1 lettere b, c ed e.
 
 <sup>4</sup> I rapporti annuali e semestrali devono essere inoltrati alla FINMA al più tardi contemporaneamente alla loro pubblicazione.
 
@@ -823,11 +846,11 @@ Ogni segmento di un investimento collettivo di capitale aperto multi-comparto (*
 
 <sup>1</sup> Gli investitori partecipano soltanto al patrimonio e al reddito del segmento patrimoniale di cui detengono le azioni.
 
-<sup>2</sup> Ogni segmento patrimoniale secondo il capoverso 1 risponde soltanto dei propri impegni.[^110]
+<sup>2</sup> Ogni segmento patrimoniale secondo il capoverso 1 risponde soltanto dei propri impegni.[^124]
 
 ### Sezione 6: Ristrutturazione e scioglimento
 
-###### Art. 95[^111] Ristrutturazione
+###### Art. 95[^125] Ristrutturazione
 
 <sup>1</sup>
 
@@ -835,7 +858,7 @@ Sono ammesse le seguenti ristrutturazioni di investimenti collettivi di capitale
 
 - a. l’unione tramite trasferimento dei valori patrimoniali e degli impegni;
 - b. la trasformazione di un investimento collettivo di capitale in un’altra forma giuridica;
-- c. nel caso della SICAV, il trasferimento di patrimonio ai sensi degli articoli 69–77 della legge del 3 ottobre 2003[^112] sulla fusione.
+- c. nel caso della SICAV, il trasferimento di patrimonio ai sensi degli articoli 69–77 della legge del 3 ottobre 2003[^126] sulla fusione.
 
 <sup>2</sup> Una ristrutturazione ai sensi del capoverso 1 lettere b e c può essere iscritta nel registro di commercio soltanto successivamente alla sua approvazione da parte della FINMA conformemente all’articolo 15.
 
@@ -876,7 +899,7 @@ La SICAV è sciolta:
 
 <sup>2</sup> Gli investitori del fondo di investimento hanno diritto a una quota proporzionale del ricavo della liquidazione.
 
-<sup>3</sup> Gli azionisti investitori della SICAV hanno diritto a una quota proporzionale del risultato della liquidazione. Gli azionisti imprenditori sono collocati nel grado successivo. Per il rimanente sono applicabili gli articoli 737 segg. del Codice delle obbligazioni[^113].
+<sup>3</sup> Gli azionisti investitori della SICAV hanno diritto a una quota proporzionale del risultato della liquidazione. Gli azionisti imprenditori sono collocati nel grado successivo. Per il rimanente sono applicabili gli articoli 737 segg. del Codice delle obbligazioni[^127].
 
 # Titolo terzo: Investimenti collettivi di capitale chiusi
 
@@ -884,17 +907,17 @@ La SICAV è sciolta:
 
 ###### Art. 98 Definizione
 
-<sup>1</sup> La società in accomandita per investimenti collettivi di capitale è una società il cui scopo esclusivo è l’investimento collettivo di capitale. Un socio almeno è illimitatamente responsabile (accomandatario), mentre gli altri soci (accomandanti) rispondono soltanto sino a un determinato conferimento patrimoniale (capitale accomandato).
+<sup>1</sup> La società in accomandita per investimenti collettivi di capitale (SAcCol) è una società il cui scopo esclusivo è l’investimento collettivo di capitale.[^128] Un socio almeno è illimitatamente responsabile (accomandatario), mentre gli altri soci (accomandanti) rispondono soltanto sino a un determinato conferimento patrimoniale (capitale accomandato).
 
-<sup>2</sup> Gli accomandatari devono essere società anonime con sede in Svizzera. Se non dispone di un’autorizzazione quale gestore patrimoniale di investimenti collettivi di capitale, una società anonima può operare come accomandataria soltanto in un’unica società in accomandita per investimenti collettivi di capitale.[^114]
+<sup>2</sup> Gli accomandatari devono essere società anonime con sede in Svizzera. Se non dispone di un’autorizzazione quale gestore di patrimoni collettivi, una società anonima può operare come accomandataria soltanto in un’unica SAcCol.[^129]
 
-<sup>2bis</sup> Le condizioni di autorizzazione di cui all’articolo 14 si applicano per analogia agli accomandatari.[^115]
+<sup>2bis</sup> Le condizioni di autorizzazione di cui all’articolo 14 si applicano per analogia agli accomandatari.[^130]
 
-<sup>3</sup> Gli accomandanti devono essere investitori qualificati ai sensi dell’articolo 10 capoverso 3 o 3<sup>ter</sup>.[^116]
+<sup>3</sup> Gli accomandanti devono essere investitori qualificati ai sensi dell’articolo 10 capoverso 3 o 3<sup>ter</sup>.[^131]
 
 ###### Art. 99 Relazione con il Codice delle obbligazioni
 
-Sempreché la presente legge non preveda altrimenti, si applicano le disposizioni del Codice delle obbligazioni[^117] relative alla società in accomandita.
+Sempreché la presente legge non preveda altrimenti, si applicano le disposizioni del Codice delle obbligazioni[^132] relative alla società in accomandita.
 
 ###### Art. 100 Registro di commercio
 
@@ -902,7 +925,7 @@ Sempreché la presente legge non preveda altrimenti, si applicano le disposizion
 
 <sup>2</sup> La notificazione dei fatti da iscrivere o delle loro modifiche deve essere firmata da tutti gli accomandatari al registro di commercio, oppure essergli inoltrata per scritto, munita delle loro firme legalizzate.
 
-###### Art. 101[^118] Ditta
+###### Art. 101[^133] Ditta
 
 La ditta della società deve contenere la designazione della forma giuridica o la sua abbreviazione (SAcCol).
 
@@ -915,7 +938,7 @@ Il contratto di società deve contenere disposizioni relative:
 - a. alla ditta e alla sede;
 - b. allo scopo;
 - c. alla ditta e alla sede degli accomandatari;
-- d. all’importo del capitale accomandato complessivo:
+- d.[^134] all’importo del capitale accomandato complessivo o ai limiti del margine di variazione del capitale accomandato;
 - e. alla durata;
 - f. alle esigenze di ingresso e di uscita degli accomandanti;
 - g. alla tenuta del registro degli accomandanti;
@@ -923,9 +946,22 @@ Il contratto di società deve contenere disposizioni relative:
 - i. alla delega della gestione e della rappresentanza;
 - j. al ricorso a un ufficio di deposito e a un ufficio di pagamento.
 
-<sup>2</sup> Il contratto di società necessita della forma scritta.
+<sup>2</sup> Il contratto di società necessita, all’atto della costituzione, del consenso e della firma di tutti i soci.[^135]
 
-<sup>3</sup> ...[^119]
+<sup>3</sup> ...[^136]
+
+###### Art. 102a[^137] Modifica del contratto di società
+
+<sup>1</sup> La modifica del contratto di società necessita del consenso e della firma di tutti i soci.
+
+<sup>2</sup>
+
+Il contratto di società può essere modificato per decisione della maggioranza dei soci se:
+
+- a. il contratto stesso lo prevede; e
+- b. la decisione risulta da un atto pubblico.
+
+<sup>3</sup> Il contratto di società modificato per decisione della maggioranza dei soci necessita unicamente della firma degli accomandatari.
 
 ###### Art. 103 Investimenti
 
@@ -937,19 +973,19 @@ Il contratto di società deve contenere disposizioni relative:
 
 <sup>1</sup> Gli accomandanti sono autorizzati a effettuare, senza il consenso dell’accomandatario, altre operazioni per conto proprio e per conto di terzi e a partecipare ad altre imprese.
 
-<sup>2</sup> Sempreché il contratto di società non preveda altrimenti, gli accomandatari possono effettuare, senza il consenso degli accomandanti, altre operazioni per conto proprio e per conto di terzi e partecipare ad altre imprese, purché ciò sia reso pubblico e non pregiudichi gli interessi della società in accomandita per investimenti collettivi di capitale.
+<sup>2</sup> Sempreché il contratto di società non preveda altrimenti, gli accomandatari possono effettuare, senza il consenso degli accomandanti, altre operazioni per conto proprio e per conto di terzi e partecipare ad altre imprese, purché ciò sia reso pubblico e non pregiudichi gli interessi della SAcCol.
 
 ###### Art. 105 Ingresso e uscita degli accomandanti
 
 <sup>1</sup> Sempreché il contratto di società lo preveda, l’accomandatario può decidere in merito all’ingresso e all’uscita degli accomandanti.
 
-<sup>2</sup> Sono fatte salve le disposizioni del Codice delle obbligazioni[^120] relative all’esclusione dei soci della società in accomandita.
+<sup>2</sup> Sono fatte salve le disposizioni del Codice delle obbligazioni[^138] relative all’esclusione dei soci della società in accomandita.
 
 <sup>3</sup> Il Consiglio federale può prescrivere l’esclusione coatta. Essa è retta dall’articolo 82.
 
 ###### Art. 106 Consultazione e informazione
 
-<sup>1</sup> Gli accomandanti sono autorizzati a consultare in ogni momento i libri della società. I segreti d’affari delle società in cui investe la società in accomandita rimangono preservati.
+<sup>1</sup> Gli accomandanti sono autorizzati a consultare in ogni momento i libri della società. I segreti d’affari delle società in cui investe la SAcCol[^139] rimangono preservati.
 
 <sup>2</sup> Gli accomandanti hanno il diritto di essere informati almeno una volta per trimestre sull’andamento degli affari della società.
 
@@ -977,33 +1013,33 @@ La società è sciolta:
 
 <sup>1</sup>
 
-La società di investimento a capitale fisso (SICAF) è una società anonima ai sensi del Codice delle obbligazioni[^121] (art. 620 segg. CO):
+La società di investimento a capitale fisso (SICAF) è una società anonima ai sensi del Codice delle obbligazioni[^140] (art. 620 segg. CO):
 
 - a. il cui scopo esclusivo è l’investimento collettivo di capitali;
 - b. i cui azionisti non devono necessariamente essere qualificati ai sensi dell’articolo 10 capoverso 3; e
 - c. la quale non è quotata in una borsa svizzera.
 
-<sup>2</sup> Tra i mezzi propri e il patrimonio complessivo della SICAF deve sussistere un adeguato rapporto. Il Consiglio federale disciplina tale rapporto.[^122]
+<sup>2</sup> Tra i mezzi propri e il patrimonio complessivo della SICAF deve sussistere un adeguato rapporto. Il Consiglio federale disciplina tale rapporto.[^141]
 
 ###### Art. 111 Ditta
 
 <sup>1</sup> La ditta della società deve contenere la designazione della forma giuridica o la sua abbreviazione (SICAF).
 
-<sup>2</sup> Per il rimanente si applicano le disposizioni del Codice delle obbligazioni[^123] relative alla ditta della società anonima.
+<sup>2</sup> Per il rimanente si applicano le disposizioni del Codice delle obbligazioni[^142] relative alla ditta della società anonima.
 
 ###### Art. 112 Relazione con il Codice delle obbligazioni
 
-Sempreché la presente legge non preveda altrimenti, si applicano le disposizioni del Codice delle obbligazioni[^124] relative alla società anonima.
+Sempreché la presente legge non preveda altrimenti, si applicano le disposizioni del Codice delle obbligazioni[^143] relative alla società anonima.
 
 ###### Art. 113 Azioni
 
 <sup>1</sup> Le azioni sono interamente liberate.
 
-<sup>2</sup> È vietata l’emissione di azioni con diritto di voto privilegiato[^125], di buoni di partecipazione, di buoni di godimento e di azioni privilegiate.
+<sup>2</sup> È vietata l’emissione di azioni con diritto di voto privilegiato[^144], di buoni di partecipazione, di buoni di godimento e di azioni privilegiate.
 
 <sup>3</sup> Il Consiglio federale può prescrivere il riscatto coatto. Esso è retto dall’articolo 82.
 
-###### Art. 114[^126] Banca depositaria
+###### Art. 114[^145] Banca depositaria
 
 La SICAF deve far capo a una banca depositaria ai sensi degli articoli 72–74.
 
@@ -1015,7 +1051,7 @@ La SICAF deve far capo a una banca depositaria ai sensi degli articoli 72–74.
 
 <sup>3</sup> Le modifiche del regolamento di investimento sono decise dall’assemblea generale a maggioranza dei voti delle azioni rappresentate.
 
-###### Art. 116[^127]
+###### Art. 116[^146]
 
 ###### Art. 117 Rendiconto
 
@@ -1024,6 +1060,184 @@ Oltre alle disposizioni della legislazione sulle società anonime in materia di 
 ###### Art. 118 Società di audit
 
 La SICAF designa una società di audit (art. 126 segg.).
+
+# Titolo terzo a:[^147] Fondo riservato a investitori qualificati
+
+## Capitolo 1: Disposizioni generali
+
+###### Art. 118a Definizione e applicabilità della legge
+
+<sup>1</sup>
+
+Il fondo riservato a investitori qualificati (L-QIF) è un investimento collettivo di capitale:
+
+- a. accessibile esclusivamente a investitori qualificati;
+- b. accessibile, nel caso in cui i mezzi siano collocati direttamente in immobili, esclusivamente a investitori considerati clienti professionali secondo l’articolo 4 capoverso 3 lettere a–h LSerFi[^148];
+- c. amministrato conformemente alle disposizioni degli articoli 118*g*e 118*h*; e
+- d. che non dispone né di un’autorizzazione né di un’approvazione della FINMA e non è assoggettato alla vigilanza di questa.
+
+<sup>2</sup> Il L-QIF sottostà alla presente legge, sempreché questa non disponga altrimenti.
+
+###### Art. 118b Modifica dello stato di autorizzazione o di approvazione
+
+<sup>1</sup>
+
+Un investimento collettivo di capitale che dispone di un’autorizzazione o di un’approvazione della FINMA può rinunciarvi se:
+
+- a. adempie i requisiti di cui all’articolo 118*a* capoverso 1 lettere a–c; e
+- b. è garantito che gli interessi degli investitori siano tutelati.
+
+<sup>2</sup> Il Consiglio federale disciplina i dettagli. Stabilisce le misure atte a garantire che gli interessi degli investitori siano tutelati.
+
+###### Art. 118c Forma giuridica
+
+Il L-QIF può rivestire la forma giuridica del fondo contrattuale di investimento, della SICAV o della SAcCol.
+
+###### Art. 118d Prescrizioni di investimento e disposizioni sulla vigilanza non applicabili ai L-QIF
+
+Non si applicano ai L-QIF:
+
+- a. le prescrizioni di investimento di cui agli articoli 53–71 e 103;
+- b. le disposizioni che attribuiscono alla FINMA una competenza decisionale nel singolo caso o una competenza in materia di vigilanza (art. 7 cpv. 4 secondo periodo, 10 cpv. 5, 26 cpv. 1, 27, 39 cpv. 2, 44*a* cpv. 2, 47 cpv. 2, 74, 78 cpv. 4, 81 cpv. 2, 83 cpv. 3, 89 cpv. 4, 91, 95 cpv. 2, 96 cpv. 1 lett. c, 2 lett. c e 4, 109 lett. c, 126, 132–134, 136–139 e 144).
+
+###### Art. 118e Informazione degli investitori e designazione
+
+<sup>1</sup>
+
+Sulla prima pagina dei documenti di un L-QIF e nella pubblicità di questo si deve:
+
+- a. utilizzare la designazione «Fondo riservato a investitori qualificati», «Limited Qualified Investor Fund» o «L-QIF»;
+- b. specificare che il L-QIF non dispone né di un’autorizzazione né di un’approvazione della FINMA e non è assoggettato alla vigilanza di questa.
+
+<sup>2</sup> La ditta di un L-QIF che riveste la forma giuridica della SICAV o della SAcCol deve contenere la designazione «Fondo riservato a investitori qualificati», «Limited Qualified Investor Fund» o l’abbreviazione «L-QIF» e la designazione della relativa forma giuridica.
+
+<sup>3</sup> Un L-QIF non può essere designato «fondo in valori mobiliari», «fondo immobiliare», «altro fondo per investimenti tradizionali» o «altro fondo per investimenti alternativi».
+
+###### Art. 118f Obbligo di notifica e rilevamento di dati
+
+<sup>1</sup> L’istituto cui compete l’amministrazione secondo gli articoli 118*g* capoverso 1 e 118*h* capoverso 1, 2 o 4 notifica entro 14 giorni al Dipartimento federale delle finanze (DFF) l’assunzione dell’amministrazione di un L-QIF o la rinuncia alla stessa. Il Consiglio federale può definire le indicazioni che la notifica deve contenere.
+
+<sup>2</sup> Il DFF tiene un elenco pubblico di tutti i L-QIF e degli istituti cui compete l’amministrazione secondo gli articoli 118*g* capoverso 1 e 118*h*capoverso 1, 2 o 4.
+
+<sup>3</sup> A scopi statistici, il DFF può rilevare dati relativi all’attività commerciale del L-QIF presso quest’ultimo e presso gli istituti cui compete l’amministrazione secondo gli articoli 118*g* capoverso 1 e 118*h*capoverso 1, 2 o 4.
+
+<sup>4</sup> Il DFF può incaricare terzi del rilevamento di questi dati oppure obbligare le persone di cui al capoverso 3 a notificarglieli.
+
+<sup>5</sup> L’articolo 144 capoversi 2 e 3 si applica per analogia.
+
+###### Art. 118g Amministrazione di un L-QIF che riveste la forma giuridica del fondo contrattuale di investimento
+
+<sup>1</sup> Il L-QIF che riveste la forma giuridica del fondo contrattuale di investimento è amministrato da una direzione del fondo.
+
+<sup>2</sup>
+
+Alle condizioni di cui agli articoli 14 capoverso 1 e 35 LIsFi[^149], la direzione del fondo può delegare le decisioni di investimento a:
+
+- a. un gestore di patrimoni collettivi secondo l’articolo 2 capoverso 1 lettera c LIsFi;
+- b.
+  un gestore estero di patrimoni collettivi, se:
+  - 1. questi sottostà a una regolamentazione e a vigilanza adeguate nello Stato di sede, e
+  - 2. la FINMA e l’autorità di vigilanza estera competente nel caso specifico hanno concluso un accordo sulla collaborazione e lo scambio di informazioni, sempreché il diritto estero richieda la conclusione di un simile accordo.
+
+<sup>3</sup> Alle condizioni di cui agli articoli 14 capoverso 1 e 27 capoverso 1 LIsFi, il gestore di patrimoni collettivi può delegare le decisioni di investimento alle persone di cui al capoverso 2 della presente disposizione.
+
+<sup>4</sup> Nel contratto del fondo vanno designate le persone a cui sono delegate le decisioni di investimento.
+
+###### Art. 118h Amministrazione di un L-QIF che riveste la forma giuridica della SICAV o della SAcCol
+
+<sup>1</sup> Il L-QIF che riveste la forma giuridica della SICAV deve delegare sia l’amministrazione sia le decisioni di investimento alla medesima direzione del fondo.
+
+<sup>2</sup> Il L-QIF che riveste la forma giuridica della SAcCol deve delegare la gestione a un gestore di patrimoni collettivi.
+
+<sup>3</sup> La subdelega delle decisioni di investimento è retta dall’articolo 118*g* capoversi 2 e 3.
+
+<sup>4</sup> Il L-QIF che riveste la forma giuridica della SAcCol non è tenuto a delegare la gestione se i suoi accomandatari sono banche, imprese di assicurazione ai sensi della LSA[^150], società di intermediazione mobiliare, direzioni di un fondo o gestori di patrimoni collettivi.
+
+<sup>5</sup> Nello statuto o nel contratto di società vanno designate le persone a cui è delegata la gestione o l’amministrazione.
+
+###### Art. 118i Verifica, contabilità, valutazione e rendiconto
+
+<sup>1</sup> La verifica del L-QIF deve essere affidata a una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 della legge del 16 dicembre 2005[^151] sui revisori.
+
+<sup>2</sup> Il conto annuale ed eventualmente il conto di gruppo del L-QIF e di tutte le società immobiliari che gli appartengono devono essere sottoposti alla verifica di un’impresa di revisione sotto sorveglianza statale secondo i principi della revisione ordinaria del Codice delle obbligazioni[^152].
+
+<sup>3</sup> La verifica deve essere affidata alla medesima società che ha svolto l’audit per l’istituto cui compete l’amministrazione secondo l’articolo 118*g* capoverso 1 o 118*h*capoverso 1, 2 o 4.
+
+<sup>4</sup> Alla tutela del segreto da parte della società di audit si applica per analogia l’articolo 730*b* capoverso 2 del Codice delle obbligazioni.
+
+<sup>5</sup> I costi della verifica sono a carico del L-QIF.
+
+<sup>6</sup> Il Consiglio federale disciplina i dettagli della verifica. Può emanare ulteriori prescrizioni relative alla contabilità, alla valutazione, al rendiconto e all’obbligo di pubblicazione.
+
+## Capitolo 2: Statuto degli investitori nel caso di L-QIF che sono investimenti collettivi di capitale aperti
+
+###### Art. 118j Redazione e modifica del contratto del fondo
+
+<sup>1</sup> Nel caso di un L-QIF che riveste la forma giuridica del fondo contrattuale di investimento, la direzione del fondo redige il contratto del fondo e si procura l’accordo della banca depositaria.
+
+<sup>2</sup>
+
+Se intende modificare il contratto del fondo, la direzione del fondo si procura previamente l’accordo della banca depositaria e pubblica negli organi di pubblicazione del L-QIF:
+
+- a. un compendio delle principali modifiche;
+- b. l’indicazione dei luoghi dove le modifiche testuali del contratto possono essere ottenute gratuitamente; e
+- c. l’indicazione della data di entrata in vigore delle modifiche.
+
+<sup>3</sup> Si può omettere una pubblicazione secondo il capoverso 2 se tutti gli investitori vengono informati, per scritto o in un’altra forma che ne consenta la prova per testo, sul tenore delle modifiche e sulla data della loro entrata in vigore.
+
+<sup>4</sup>
+
+Le modifiche del contratto del fondo entrano in vigore al più presto:
+
+- a. nel caso di un fondo contrattuale di investimento con possibilità di riscatto in qualsiasi momento, 30 giorni dopo la pubblicazione secondo il capoverso 2 o l’informazione secondo il capoverso 3;
+- b. nel caso di un fondo contrattuale di investimento senza possibilità di riscatto in qualsiasi momento, il giorno successivo alla data in cui le quote possono essere riscattate nel rispetto dei termini di riscatto e delle scadenze contrattuali o regolamentari, se il contratto del fondo fosse disdetto il 30° giorno dopo la pubblicazione secondo il capoverso 2 o l’informazione secondo il capoverso 3.
+
+<sup>5</sup> Qualora il termine contrattuale o regolamentare di disdetta superi i 30 giorni, le modifiche possono entrare in vigore prima di quanto previsto al capoverso 4 se tutti gli investitori hanno dato il loro consenso per scritto o in un’altra forma che ne consenta la prova per testo, ma al più presto 30 giorni dopo la pubblicazione secondo il capoverso 2 o l’informazione secondo il capoverso 3.
+
+###### Art. 118k Cambiamento di banca depositaria
+
+<sup>1</sup> L’articolo 39*a* LIsFi[^153] si applica per analogia al cambiamento di banca depositaria nel caso di un L-QIF che riveste la forma giuridica del fondo contrattuale di investimento.
+
+<sup>2</sup> Il cambiamento di banca depositaria di un L-QIF che riveste la forma giuridica della SICAV necessita di un contratto in forma scritta o in un’altra forma che ne consenta la prova per testo. Il cambiamento deve essere pubblicato senza indugio negli organi di pubblicazione della SICAV.
+
+###### Art. 118l Deroghe all’obbligo di versamento e pagamento in contanti
+
+Nel caso di un L-QIF che riveste la forma giuridica del fondo contrattuale di investimento o della SICAV, sono consentite deroghe all’obbligo di versamento e pagamento in contanti di cui all’articolo 78 purché previste dai seguenti documenti:
+
+- a. il contratto del fondo, nel caso di un L-QIF che riveste la forma giuridica del fondo contrattuale di investimento;
+- b. il regolamento di investimento, nel caso di un L-QIF che riveste la forma giuridica della SICAV.
+
+###### Art. 118m Dilazione del rimborso in casi straordinari
+
+Nel caso di un L-QIF che riveste la forma giuridica del fondo contrattuale di investimento o della SICAV, in casi straordinari la direzione del fondo può, nell’interesse di tutti gli investitori, disporre una dilazione limitata nel tempo del rimborso delle quote.
+
+## Capitolo 3: Prescrizioni di investimento
+
+###### Art. 118n Investimenti e tecniche di investimento
+
+<sup>1</sup>
+
+Gli investimenti ammessi per il L-QIF sono disciplinati nei seguenti documenti:
+
+- a. nel contratto del fondo, nel caso di un L-QIF che riveste la forma giuridica del fondo contrattuale di investimento;
+- b. nel regolamento di investimento, nel caso di un L-QIF che riveste la forma giuridica della SICAV;
+- c. nel contratto di società, nel caso di un L-QIF che riveste la forma giuridica della SAcCol.
+
+<sup>2</sup> Se il L-QIF effettua investimenti alternativi, nella designazione, nei documenti di cui al capoverso 1 e nella pubblicità sono indicati i rischi particolari connessi a tali investimenti.
+
+<sup>3</sup> Il Consiglio federale disciplina le tecniche di investimento e le limitazioni di investimento.
+
+###### Art. 118o Ripartizione dei rischi
+
+La ripartizione dei rischi di un L-QIF è descritta nei documenti di cui all’articolo 118*n* capoverso 1.
+
+###### Art. 118p Prescrizioni speciali per investimenti immobiliari
+
+<sup>1</sup> Se un L-QIF effettua investimenti immobiliari, si applica per analogia l’articolo 63 capoversi 1–3.
+
+<sup>2</sup> Per il L-QIF sono designate almeno due persone fisiche indipendenti o una persona giuridica indipendente come periti incaricati delle stime degli investimenti immobiliari.
+
+<sup>3</sup> Il Consiglio federale disciplina le deroghe al capoverso 1 e le esigenze relative ai periti incaricati delle stime di cui al capoverso 2. Disciplina segnatamente le deroghe al divieto di assunzione e di cessione di cui all’articolo 63 capoversi 2 e 3.
 
 # Titolo quarto: Investimenti collettivi di capitale esteri
 
@@ -1042,29 +1256,29 @@ Si considerano investimenti collettivi di capitale aperti esteri:
 
 ###### Art. 120 Obbligo di approvazione
 
-<sup>1</sup> Gli investimenti collettivi di capitale esteri necessitano dell’approvazione della FINMA prima di essere offerti in Svizzera a investitori non qualificati. Il rappresentante sottopone alla FINMA i documenti soggetti all’obbligo di approvazione.[^128]
+<sup>1</sup> Gli investimenti collettivi di capitale esteri necessitano dell’approvazione della FINMA prima di essere offerti in Svizzera a investitori non qualificati. Il rappresentante sottopone alla FINMA i documenti soggetti all’obbligo di approvazione.[^154]
 
 <sup>2</sup>
 
-L’approvazione è concessa se:[^129]
+L’approvazione è concessa se:[^155]
 
-- a.[^130] l’investimento collettivo di capitale, la direzione del fondo o la società, il gestore patrimoniale dell’investimento collettivo di capitale e l’ente di custodia sono sottoposti a una vigilanza statale volta a proteggere gli investitori;
-- b.[^131] la direzione del fondo o la società nonché l’ente di custodia sottostanno a una normativa equivalente alle disposizioni della presente legge per quanto riguarda l’organizzazione, i diritti degli investitori e la politica di investimento;
+- a.[^156] l’investimento collettivo di capitale, la direzione del fondo o la società, il gestore di patrimoni collettivi e l’ente di custodia sono sottoposti a una vigilanza statale volta a proteggere gli investitori;
+- b.[^157] la direzione del fondo o la società nonché l’ente di custodia sottostanno a una normativa equivalente alle disposizioni della presente legge per quanto riguarda l’organizzazione, i diritti degli investitori e la politica di investimento;
 - c. la designazione dell’investimento collettivo di capitale non induce in inganno, né presta a confusione;
-- d.[^132] sono stati designati un rappresentante e un ufficio di pagamento per le quote offerte in Svizzera;
-- e.[^133] tra la FINMA e le autorità estere di vigilanza rilevanti per l’offerta esiste un accordo sulla collaborazione e lo scambio di informazioni.
+- d.[^158] sono stati designati un rappresentante e un ufficio di pagamento per le quote offerte in Svizzera;
+- e.[^159] tra la FINMA e le autorità estere di vigilanza rilevanti per l’offerta esiste un accordo sulla collaborazione e lo scambio di informazioni.
 
-<sup>2bis</sup> Il rappresentante e l’ufficio di pagamento possono concludere il loro mandato soltanto previa approvazione della FINMA.[^134]
+<sup>2bis</sup> Il rappresentante e l’ufficio di pagamento possono concludere il loro mandato soltanto previa approvazione della FINMA.[^160]
 
 <sup>3</sup> Il Consiglio federale può prevedere una procedura d’approvazione semplificata e accelerata per gli investimenti collettivi esteri, a condizione che siano già stati approvati da un’autorità estera di vigilanza e la reciprocità sia garantita.
 
-<sup>4</sup> Gli investimenti collettivi di capitale esteri offerti in Svizzera a investitori qualificati ai sensi dell’articolo 5 capoverso 1 della legge del 15 giugno 2018[^135] sui servizi finanziari (LSerFi) non necessitano di alcuna approvazione, ma devono in ogni momento adempiere i requisiti di cui al capoverso 2 lettere c e d del presente articolo.[^136]
+<sup>4</sup> Gli investimenti collettivi di capitale esteri offerti in Svizzera a investitori qualificati ai sensi dell’articolo 5 capoverso 1 della legge del 15 giugno 2018[^161] sui servizi finanziari (LSerFi) non necessitano di alcuna approvazione, ma devono in ogni momento adempiere i requisiti di cui al capoverso 2 lettere c e d del presente articolo.[^162]
 
-<sup>5</sup> I piani di partecipazione del personale sotto forma di investimenti collettivi di capitale esteri che vengono offerti esclusivamente ai collaboratori non necessitano di alcuna approvazione.[^137]
+<sup>5</sup> I piani di partecipazione del personale sotto forma di investimenti collettivi di capitale esteri che vengono offerti esclusivamente ai collaboratori non necessitano di alcuna approvazione.[^163]
 
 ###### Art. 121 Ufficio di pagamento
 
-<sup>1</sup> Come ufficio di pagamento va prevista una banca ai sensi della legge dell’8 novembre 1934[^138] sulle banche.
+<sup>1</sup> Come ufficio di pagamento va prevista una banca ai sensi della legge dell’8 novembre 1934[^164] sulle banche.
 
 <sup>2</sup> Gli investitori possono esigere l’emissione e il riscatto delle quote presso l’ufficio di pagamento.
 
@@ -1076,7 +1290,7 @@ Il Consiglio federale è autorizzato a concludere, sulla base del riconoscimento
 
 ###### Art. 123 Mandato
 
-<sup>1</sup> Gli investimenti collettivi di capitale esteri possono essere offerti in Svizzera a investitori non qualificati e a investitori qualificati ai sensi dell’articolo 5 capoverso 1 LSerFi[^139] soltanto se la direzione del fondo o la società ha incaricato previamente un rappresentante di assumere gli obblighi di cui all’articolo 124 della presente legge. È fatto salvo l’articolo 122 della presente legge.[^140]
+<sup>1</sup> Gli investimenti collettivi di capitale esteri possono essere offerti in Svizzera a investitori non qualificati e a investitori qualificati ai sensi dell’articolo 5 capoverso 1 LSerFi[^165] soltanto se la direzione del fondo o la società ha incaricato previamente un rappresentante di assumere gli obblighi di cui all’articolo 124 della presente legge. È fatto salvo l’articolo 122 della presente legge.[^166]
 
 <sup>2</sup> La direzione del fondo e la società si impegnano a fornire al rappresentante tutte le informazioni necessarie all’assunzione dei suoi compiti.
 
@@ -1086,9 +1300,9 @@ Il Consiglio federale è autorizzato a concludere, sulla base del riconoscimento
 
 <sup>2</sup> Il rappresentante adempie gli obblighi legali di comunicazione, di pubblicazione e di informazione e si attiene alle norme di comportamento di organizzazioni del settore che la FINMA ha dichiarato standard minimo. La sua identità deve essere menzionata in tutte le pubblicazioni.
 
-###### Art. 125 Luogo di esecuzione e foro[^141]
+###### Art. 125 Luogo di esecuzione e foro[^167]
 
-<sup>1</sup> Il luogo di esecuzione delle quote offerte in Svizzera di un investimento collettivo di capitale estero è alla sede del rappresentante.[^142]
+<sup>1</sup> Il luogo di esecuzione delle quote offerte in Svizzera di un investimento collettivo di capitale estero è alla sede del rappresentante.[^168]
 
 <sup>2</sup> Esso sussiste alla sede del rappresentante anche dopo la revoca dell’autorizzazione o lo scioglimento dell’investimento collettivo di capitale estero.
 
@@ -1097,7 +1311,7 @@ Il Consiglio federale è autorizzato a concludere, sulla base del riconoscimento
 Il foro è:
 
 - a. quello della sede del rappresentante; o
-- b. quello della sede o del domicilio dell’investitore.[^143]
+- b. quello della sede o del domicilio dell’investitore.[^169]
 
 # Titolo quinto: Verifica e vigilanza
 
@@ -1107,46 +1321,48 @@ Il foro è:
 
 <sup>1</sup>
 
-Le seguenti persone incaricano una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 della legge del 16 dicembre 2005[^144] sui revisori di effettuare una verifica conformemente all’articolo 24 LFINMA[^145]:[^146]
+Le seguenti persone incaricano una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 della legge del 16 dicembre 2005[^170] sui revisori di effettuare una verifica conformemente all’articolo 24 LFINMA[^171]:[^172]
 
-- a.[^147] la direzione del fondo per i fondi di investimento che amministra;
+- a.[^173] la direzione del fondo per i fondi di investimento che amministra;
 - b. la SICAV;
-- c. la società in accomandita per investimenti collettivi di capitale;
+- c. la SAcCol;
 - d. la SICAF;
-- e.[^148] ...
+- e.[^174] ...
 - f. il rappresentante di investimenti collettivi di capitale esteri.
 
-<sup>2</sup> ...[^149]
+<sup>2</sup> ...[^175]
 
-<sup>3</sup> La SICAV e la direzione del fondo da essa incaricata conformemente all’articolo 51 capoverso 5 devono essere sottoposte a verifica dalla medesima società di audit. La FINMA può consentire eccezioni.[^150]
+<sup>3</sup> La SICAV e la direzione del fondo da essa incaricata conformemente all’articolo 51 capoverso 5 devono essere sottoposte a verifica dalla medesima società di audit. La FINMA può consentire eccezioni.[^176]
 
-<sup>4</sup> ... [^151]
+<sup>4</sup> ... [^177]
 
-<sup>5</sup> Le persone menzionate al capoverso 1, i fondi d’investimento amministrati nonché tutte le società immobiliari appartenenti ai fondi immobiliari o alle società d’investi-mento immobiliare sottopongono il loro conto annuale ed eventualmente il loro conto di gruppo alla verifica di un’impresa di revisione sotto sorveglianza statale secondo i principi della revisione ordinaria del Codice delle obbligazioni[^152].[^153]
+<sup>5</sup> Le persone menzionate al capoverso 1, i fondi d’investimento amministrati nonché tutte le società immobiliari appartenenti ai fondi immobiliari o alle società d’investi-mento immobiliare sottopongono il loro conto annuale ed eventualmente il loro conto di gruppo alla verifica di un’impresa di revisione sotto sorveglianza statale secondo i principi della revisione ordinaria del Codice delle obbligazioni[^178].[^179]
 
-<sup>6</sup> Il Consiglio federale disciplina i dettagli. Può autorizzare la FINMA a emanare disposizioni d’esecuzione negli ambiti di portata ridotta, segnatamente negli ambiti prevalentemente tecnici.[^154]
+<sup>6</sup> Il Consiglio federale disciplina i dettagli. Può autorizzare la FINMA a emanare disposizioni d’esecuzione negli ambiti di portata ridotta, segnatamente negli ambiti prevalentemente tecnici.[^180]
 
-###### Art. 127 a 129[^155]
+###### Art. 127 a 129[^181]
 
-###### Art. 130[^156] Obblighi di informazione
+###### Art. 130[^182] Obblighi di informazione
 
 <sup>1</sup> I periti incaricati delle stime nonché le società immobiliari che fanno parte dell’investimento collettivo di capitale consentono alla società di audit di prendere visione dei libri contabili, dei giustificativi, nonché dei rapporti di stima; le forniscono inoltre tutte le informazioni necessarie all’adempimento del suo obbligo di verifica.
 
 <sup>2</sup> La società di audit della banca depositaria e la società di audit degli altri titolari dell’autorizzazione si prestano collaborazione reciproca.
 
-###### Art. 131[^157]
+###### Art. 131[^183]
 
 ## Capitolo 2: Vigilanza
 
-###### Art. 132[^158] Vigilanza
+###### Art. 132[^184] Vigilanza
 
 <sup>1</sup> La FINMA rilascia le autorizzazioni e le approvazioni necessarie ai sensi della presente legge e sorveglia l’osservanza delle disposizioni legali, contrattuali, statutarie e regolamentari.
 
 <sup>2</sup> Essa non controlla l’opportunità politico-commerciale delle decisioni prese dai titolari dell’autorizzazione.
 
-###### Art. 133[^159] Strumenti di vigilanza
+<sup>3</sup> I L-QIF non sono sottoposti alla vigilanza della FINMA.[^185]
 
-<sup>1</sup> In caso di violazione delle disposizioni contrattuali, statutarie e regolamentari sono applicabili per analogia gli strumenti di vigilanza di cui agli articoli 30–37 LFINMA[^160].[^161]
+###### Art. 133[^186] Strumenti di vigilanza
+
+<sup>1</sup> In caso di violazione delle disposizioni contrattuali, statutarie e regolamentari sono applicabili per analogia gli strumenti di vigilanza di cui agli articoli 30–37 LFINMA[^187].[^188]
 
 <sup>2</sup> L’articolo 37 LFINMA si applica per analogia anche all’approvazione secondo la presente legge.
 
@@ -1154,7 +1370,7 @@ Le seguenti persone incaricano una società di audit abilitata dall’Autorità 
 
 <sup>4</sup> Se una decisione esecutoria della FINMA rimane disattesa nonostante diffida, la FINMA può, a spese della parte inadempiente, eseguire essa stessa l’operazione ordinata.
 
-###### Art. 134[^162] Liquidazione
+###### Art. 134[^189] Liquidazione
 
 La FINMA può disporre la liquidazione di titolari dell’autorizzazione ai quali è stata revocata l’autorizzazione o di investimenti collettivi di capitale ai quali è stata revocata l’approvazione. Il Consiglio federale disciplina i dettagli.
 
@@ -1170,23 +1386,23 @@ La FINMA può disporre la liquidazione di titolari dell’autorizzazione ai qual
 
 <sup>2</sup> Essa può revocare i periti designati dai fondi immobiliari o dalle società immobiliari di investimento.
 
-###### Art. 137[^163] Dichiarazione di fallimento
+###### Art. 137[^190] Dichiarazione di fallimento
 
-<sup>1</sup> Ove vi sia il timore fondato che il titolare dell’autorizzazione di cui all’articolo 13 capoverso 2 lettere b–d sia eccessivamente indebitato o abbia seri problemi di liquidità e se non vi è alcuna prospettiva di risanamento o il risanamento è fallito, la FINMA revoca all’istituto finanziario l’autorizzazione, dichiara il fallimento e lo rende pubblico.[^164]
+<sup>1</sup> Ove vi sia il timore fondato che il titolare dell’autorizzazione di cui all’articolo 13 capoverso 2 lettere b–d sia eccessivamente indebitato o abbia seri problemi di liquidità e se non vi è alcuna prospettiva di risanamento o il risanamento è fallito, la FINMA revoca all’istituto finanziario l’autorizzazione, dichiara il fallimento e lo rende pubblico.[^191]
 
-<sup>2</sup> Le disposizioni relative alla procedura concordataria (art. 293–336 della legge federale dell’11 aprile 1889[^165] sulla esecuzione e sul fallimento, LEF) e all’avviso al giudice (art. 716*a* cpv. 1 n. 8, 725*a* cpv. 3, 725*b*cpv. 3 e 728*c* cpv. 3 del Codice delle obbligazioni[^166]) non si applicano al titolare dell’autorizzazione di cui al capoverso 1.[^167]
+<sup>2</sup> Le disposizioni relative alla procedura concordataria (art. 293–336 della legge federale dell’11 aprile 1889[^192] sulla esecuzione e sul fallimento, LEF) e all’avviso al giudice (art. 716*a* cpv. 1 n. 8, 725*a* cpv. 3, 725*b*cpv. 3 e 728*c* cpv. 3 del Codice delle obbligazioni[^193]) non si applicano al titolare dell’autorizzazione di cui al capoverso 1.[^194]
 
-<sup>3</sup> La FINMA nomina uno o più liquidatori del fallimento. Essi sottostanno alla sua vigilanza e su richiesta le fanno rapporto.[^168]
+<sup>3</sup> La FINMA nomina uno o più liquidatori del fallimento. Essi sottostanno alla sua vigilanza e su richiesta le fanno rapporto.[^195]
 
-###### Art. 138[^169] Effetti e svolgimento
+###### Art. 138[^196] Effetti e svolgimento
 
-<sup>1</sup> Il decreto di fallimento ha gli effetti di una dichiarazione di fallimento secondo gli articoli 197–220 LEF[^170].
+<sup>1</sup> Il decreto di fallimento ha gli effetti di una dichiarazione di fallimento secondo gli articoli 197–220 LEF[^197].
 
 <sup>2</sup> Fatti salvi gli articoli 138*a*–138*c*, il fallimento deve essere liquidato conformemente agli articoli 221–270 LEF.
 
 <sup>3</sup> La FINMA può prendere decisioni e disposizioni derogatorie.
 
-###### Art. 138a[^171] Assemblea dei creditori e comitato dei creditori
+###### Art. 138a[^198] Assemblea dei creditori e comitato dei creditori
 
 <sup>1</sup>
 
@@ -1199,47 +1415,47 @@ Il liquidatore del fallimento può proporre alla FINMA di:
 
 <sup>3</sup> La FINMA non è vincolata alle proposte del liquidatore del fallimento.
 
-###### Art. 138b[^172] Ripartizione e chiusura della procedura
+###### Art. 138b[^199] Ripartizione e chiusura della procedura
 
-<sup>1</sup> Se tutti gli attivi sono stati realizzati e tutti i processi inerenti alla determinazione dell’attivo e del passivo della massa sono stati liquidati, il liquidatore del fallimento compila lo stato di ripartizione definitivo e il conto finale e li sottopone per approvazione alla FINMA. I processi derivanti dalla cessione dei diritti ai sensi dell’articolo 260 LEF[^173] non sono considerati.[^174]
+<sup>1</sup> Se tutti gli attivi sono stati realizzati e tutti i processi inerenti alla determinazione dell’attivo e del passivo della massa sono stati liquidati, il liquidatore del fallimento compila lo stato di ripartizione definitivo e il conto finale e li sottopone per approvazione alla FINMA. I processi derivanti dalla cessione dei diritti ai sensi dell’articolo 260 LEF[^200] non sono considerati.[^201]
 
-<sup>2</sup> La decisione di approvazione, lo stato di ripartizione e il conto finale sono depositati per 30 giorni per consultazione. L’avviso del deposito è pubblicato nel Foglio ufficiale svizzero di commercio e nel sito Internet della FINMA; il deposito è notificato previamente a ciascun creditore con indicazione del suo riparto e, se del caso, ai proprietari.[^175]
+<sup>2</sup> La decisione di approvazione, lo stato di ripartizione e il conto finale sono depositati per 30 giorni per consultazione. L’avviso del deposito è pubblicato nel Foglio ufficiale svizzero di commercio e nel sito Internet della FINMA; il deposito è notificato previamente a ciascun creditore con indicazione del suo riparto e, se del caso, ai proprietari.[^202]
 
 <sup>3</sup> La FINMA prende le disposizioni necessarie per chiudere la procedura. Rende pubblica la chiusura.
 
-###### Art. 138c[^176] Procedure estere di insolvenza
+###### Art. 138c[^203] Procedure estere di insolvenza
 
-Gli articoli 37*f* e 37*g* della legge dell’8 novembre 1934[^177] sulle banche si applicano per analogia al riconoscimento dei decreti esteri di fallimento e delle misure estere di insolvenza nonché al coordinamento con la procedura estera di insolvenza.
+Gli articoli 37*f* e 37*g* della legge dell’8 novembre 1934[^204] sulle banche si applicano per analogia al riconoscimento dei decreti esteri di fallimento e delle misure estere di insolvenza nonché al coordinamento con la procedura estera di insolvenza.
 
-###### Art. 138d[^178] Ricorso
+###### Art. 138d[^205] Ricorso
 
-<sup>1</sup> Nella procedura di fallimento i creditori e i proprietari di un titolare dell’autorizzazione contemplato dall’articolo 137 capoverso 1 possono interporre ricorso soltanto contro gli atti di realizzazione e contro l’approvazione dello stato di ripartizione e del conto finale. È escluso il ricorso secondo l’articolo 17 LEF[^179].
+<sup>1</sup> Nella procedura di fallimento i creditori e i proprietari di un titolare dell’autorizzazione contemplato dall’articolo 137 capoverso 1 possono interporre ricorso soltanto contro gli atti di realizzazione e contro l’approvazione dello stato di ripartizione e del conto finale. È escluso il ricorso secondo l’articolo 17 LEF[^206].
 
 <sup>2</sup> Il termine per interporre ricorso contro l’approvazione dello stato di ripartizione e del conto finale decorre dal giorno successivo al loro deposito.
 
 <sup>3</sup> I ricorsi nella procedura di fallimento non hanno effetto sospensivo. Su domanda, il giudice dell’istruzione può accordare l’effetto sospensivo.
 
-###### Art. 139[^180] Obbligo di informazione
+###### Art. 139[^207] Obbligo di informazione
 
 <sup>1</sup> Le persone che esercitano una funzione nell’ambito della presente legge devono mettere a disposizione della FINMA tutte le informazioni e i documenti necessari all’adempimento del suo compito.
 
-<sup>2</sup> La FINMA può obbligare i titolari dell’autorizzazione a fornirle le informazioni necessarie all’adempimento del suo compito.[^181]
+<sup>2</sup> La FINMA può obbligare i titolari dell’autorizzazione a fornirle le informazioni necessarie all’adempimento del suo compito.[^208]
 
-###### Art. 140[^182]
+###### Art. 140[^209]
 
-###### Art. 141[^183]
+###### Art. 141[^210]
 
-###### Art. 142[^184]
+###### Art. 142[^211]
 
-###### Art. 143[^185]
+###### Art. 143[^212]
 
-###### Art. 144 Rilevamento e notifica di dati[^186]
+###### Art. 144 Rilevamento e notifica di dati[^213]
 
-<sup>1</sup> Per garantire la trasparenza del mercato degli investimenti collettivi di capitale o esercitare la sua attività di vigilanza, la FINMA è autorizzata a rilevare dati relativi all’attività commerciale dei titolari dell’autorizzazione e all’evoluzione degli investimenti collettivi di capitale da essi amministrati o rappresentati. Essa può incaricare terzi del rilevamento di questi dati oppure obbligare i titolari dell’autorizzazione a notificarglieli.[^187]
+<sup>1</sup> Per garantire la trasparenza del mercato degli investimenti collettivi di capitale o esercitare la sua attività di vigilanza, la FINMA è autorizzata a rilevare dati relativi all’attività commerciale dei titolari dell’autorizzazione e all’evoluzione degli investimenti collettivi di capitale da essi amministrati o rappresentati. Essa può incaricare terzi del rilevamento di questi dati oppure obbligare i titolari dell’autorizzazione a notificarglieli.[^214]
 
 <sup>2</sup> I terzi incaricati devono serbare il segreto sui dati rilevati.
 
-<sup>3</sup> Sono fatti salvi gli obblighi di fornire informazioni statistiche alla Banca nazionale svizzera sanciti dalla legge federale del 3 ottobre 2003<sup>[^188]</sup> sulla Banca nazionale e la competenza della FINMA e della Banca nazionale di scambiarsi dati.
+<sup>3</sup> Sono fatti salvi gli obblighi di fornire informazioni statistiche alla Banca nazionale svizzera sanciti dalla legge federale del 3 ottobre 2003<sup>[^215]</sup> sulla Banca nazionale e la competenza della FINMA e della Banca nazionale di scambiarsi dati.
 
 # Titolo sesto: Responsabilità e disposizioni penali
 
@@ -1249,25 +1465,25 @@ Gli articoli 37*f* e 37*g* della legge dell’8 novembre 1934[^177] sulle banche
 
 <sup>1</sup>
 
-Chiunque viola i suoi obblighi risponde del danno causato alla società, ai singoli investitori e ai creditori della società, sempreché non provi che nessuna colpa gli è imputabile. Possono essere rese responsabili tutte le persone che si occupano della costituzione, della gestione, dell’amministrazione patrimoniale, della verifica o della liquidazione appartenenti:[^189]
+Chiunque viola i suoi obblighi risponde del danno causato alla società, ai singoli investitori e ai creditori della società, sempreché non provi che nessuna colpa gli è imputabile. Possono essere rese responsabili tutte le persone che si occupano della costituzione, della gestione, dell’amministrazione patrimoniale, della verifica o della liquidazione appartenenti:[^216]
 
 - a. alla direzione del fondo;
 - b. alla SICAV;
-- c. alla società in accomandita per investimenti collettivi di capitale;
+- c. alla SAcCol;
 - d. alla SICAF;
 - e. alla banca depositaria;
-- f.[^190] al gestore di patrimoni collettivi;
+- f.[^217] al gestore di patrimoni collettivi;
 - g. al rappresentante di investimenti collettivi di capitale esteri;
 - h. alla società di audit;
 - i. al liquidatore.
 
-<sup>2</sup> La responsabilità ai sensi del capoverso 1 si applica anche ai periti incaricati delle stime e al rappresentante della comunità degli investitori.[^191]
+<sup>2</sup> La responsabilità ai sensi del capoverso 1 si applica anche ai periti incaricati delle stime e al rappresentante della comunità degli investitori.[^218]
 
-<sup>3</sup> Chiunque delega a un terzo l’esecuzione di un compito risponde del danno causato da costui, sempreché non provi di aver usato la diligenza richiesta dalle circostanze in materia di scelta, di istruzione e di sorveglianza. Il Consiglio federale può stabilire le esigenze relative alla sorveglianza. È fatto salvo l’articolo 68 capoverso 3 LIsFi[^192].[^193] [^194]
+<sup>3</sup> Chiunque delega a un terzo l’esecuzione di un compito risponde del danno causato da costui, sempreché non provi di aver usato la diligenza richiesta dalle circostanze in materia di scelta, di istruzione e di sorveglianza. Il Consiglio federale può stabilire le esigenze relative alla sorveglianza. È fatto salvo l’articolo 68 capoverso 3 LIsFi[^219].[^220] [^221]
 
-<sup>4</sup> La responsabilità degli organi della direzione del fondo, della SICAV e della SICAF è retta dalle disposizioni del Codice delle obbligazioni[^195] relative alla società anonima.
+<sup>4</sup> La responsabilità degli organi della direzione del fondo, della SICAV e della SICAF è retta dalle disposizioni del Codice delle obbligazioni[^222] relative alla società anonima.
 
-<sup>5</sup> La responsabilità della società in accomandita per investimenti collettivi di capitale è retta dalle disposizioni del Codice delle obbligazioni relative alla società in accomandita.
+<sup>5</sup> La responsabilità della SAcCol è retta dalle disposizioni del Codice delle obbligazioni relative alla società in accomandita.
 
 ###### Art. 146 Solidarietà e regresso
 
@@ -1277,7 +1493,7 @@ Chiunque viola i suoi obblighi risponde del danno causato alla società, ai sing
 
 <sup>3</sup> Il giudice disciplina il regresso sui responsabili tenendo conto di tutte le circostanze.
 
-###### Art. 147[^196] Prescrizione
+###### Art. 147[^223] Prescrizione
 
 <sup>1</sup> L’azione di risarcimento si prescrive in cinque anni a contare dal giorno in cui la parte lesa ha avuto conoscenza del danno e della persona tenuta al risarcimento, ma al più tardi in tre anni dopo il rimborso di una quota e in tutti i casi in dieci anni dal giorno in cui il fatto dannoso è stato commesso o è cessato.
 
@@ -1285,36 +1501,36 @@ Chiunque viola i suoi obblighi risponde del danno causato alla società, ai sing
 
 ## Capitolo 2: Disposizioni penali
 
-###### Art. 148 Crimini e delitti[^197]
+###### Art. 148 Crimini e delitti[^224]
 
 <sup>1</sup>
 
 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, intenzionalmente:
 
-- a.[^198] ...
+- a.[^225] ...
 - b. costituisce senza autorizzazione o senza approvazione un investimento collettivo di capitale;
-- c.[^199] ...
-- d.[^200] offre a investitori non qualificati investimenti collettivi di capitale svizzeri o esteri non approvati;
+- c.[^226] ...
+- d.[^227] offre a investitori non qualificati investimenti collettivi di capitale svizzeri o esteri non approvati;
 - e. non tiene una contabilità regolare o non conserva conformemente alle prescrizioni i libri, i giustificativi e i documenti;
-- f.[^201]
+- f.[^228]
   nel rapporto annuale o nel rapporto semestrale:
   - 1. fornisce indicazioni false o tace fatti importanti,
   - 2. non fornisce tutte le indicazioni prescritte;
-- g.[^202]
+- g.[^229]
   quanto al rapporto annuale o al rapporto semestrale:
   - 1. non li allestisce o non li allestisce in modo regolare,
   - 2. non li pubblica o non li pubblica entro il termine prescritto;
 - h. fornisce indicazioni false o rifiuta di fornire indicazioni alla società di audit, all’incaricato dell’inchiesta, all’amministratore, al liquidatore o alla FINMA;
-- i.[^203] ...
+- i.[^230] ...
 - j. in quanto perito incaricato delle stime, viola gravemente gli obblighi che gli incombono;
-- k.[^204] ...
-- l.[^205] ...
+- k.[^231] ...
+- l.[^232] ...
 
-<sup>1bis</sup> ...[^206]
+<sup>1bis</sup> ...[^233]
 
 <sup>2</sup> È punito con la multa sino a 250 000 franchi chi ha agito per negligenza.
 
-<sup>3</sup> ...[^207]
+<sup>3</sup> ...[^234]
 
 ###### Art. 149 Contravvenzioni
 
@@ -1324,26 +1540,28 @@ Chiunque viola i suoi obblighi risponde del danno causato alla società, ai sing
 
 - a. viola le disposizioni sulla protezione contro le confusioni e gli inganni (art. 12);
 - b. fornisce indicazioni non ammesse, false o fallaci nella pubblicità su un investimento collettivo di capitale;
-- c.[^208] ...
+- c.[^235] ...
 - d. non effettua le comunicazioni prescritte alla FINMA, alla Banca nazionale svizzera o agli investitori o vi inserisce false indicazioni;
-- e.[^209] ...
-- f.[^210] non tiene in modo corretto il registro delle azioni di cui all’articolo 46 capoverso 3.
+- e.[^236] ...
+- f.[^237] non tiene in modo corretto il registro delle azioni di cui all’articolo 46 capoverso 3;
+- g.[^238] viola le disposizioni sull’informazione degli investitori e sulla designazione di L-QIF (art. 118*e*);
+- h.[^239] viola l’obbligo di notifica di cui all’articolo 118*f* capoverso 1.
 
-<sup>2</sup> ...[^211]
+<sup>2</sup> ...[^240]
 
-<sup>3</sup> ...[^212]
+<sup>3</sup> ...[^241]
 
-<sup>4</sup> ...[^213]
+<sup>4</sup> ...[^242]
 
-###### Art. 150[^214]
+###### Art. 150[^243]
 
-###### Art. 151[^215]
+###### Art. 151[^244]
 
-# Titolo settimo: Disposizioni finali[^216]
+# Titolo settimo: Disposizioni finali[^245]
 
-## Capitolo 1: Esecuzione; abrogazione e modifica del diritto vigente[^217]
+## Capitolo 1: Esecuzione; abrogazione e modifica del diritto vigente[^246]
 
-###### Art. 152[^218] Esecuzione
+###### Art. 152[^247] Esecuzione
 
 <sup>1</sup> Il Consiglio federale emana le disposizioni di esecuzione.
 
@@ -1355,21 +1573,21 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 ## Capitolo 2: ...
 
-###### Art. 154 a 158[^219]
+###### Art. 154 a 158[^248]
 
 ## Capitolo 3: ...
 
-###### Art. 158a a 158e[^220]
+###### Art. 158a a 158e[^249]
 
-## Capitolo 4: Referendum ed entrata in vigore[^221]
+## Capitolo 4: Referendum ed entrata in vigore[^250]
 
-###### Art. 159 ...[^222]
+###### Art. 159 ...[^251]
 
 <sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2007[^223]
+Data dell’entrata in vigore: 1° gennaio 2007[^252]
 
 Allegato
 
@@ -1379,13 +1597,13 @@ Allegato
 
 I
 
-La legge federale del 18 marzo 1994[^224] sui fondi di investimento è abrogata.
+La legge federale del 18 marzo 1994[^253] sui fondi di investimento è abrogata.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^225]
+…[^254]
 
 [^1]: RS 101
 [^2]: FF 2005 5701
@@ -1404,211 +1622,240 @@ Le leggi federali qui appresso sono modificate come segue:
 [^15]: RS 950.1
 [^16]: Nuovo testo del per. giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
 [^17]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^18]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^19]: Introdotto dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^20]: RS 950.1
-[^21]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^22]: Introdotto dal n. I della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Abrogato dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^23]: Introdotto dal n. I della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^24]: Abrogato dall’all. n. 3 della L del sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^25]: RS 956.1
-[^26]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^27]: Abrogata dal n. I della LF del 28 set. 2012, con effetto dal 1° giu. 2013 (RU 2013 585; FF 2012 3229).
-[^28]: Abrogata dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^29]: Nuovo testo giusta il n. III della LF del 25 set. 2015 (Diritto delle ditte commerciali), in vigore dal 1° lug. 2016 (RU 2016 1507; FF 2014 8039).
-[^30]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^31]: Abrogata dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^32]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^33]: Abrogate dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^34]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^35]: Abrogato dal n. I della LF del 28 set. 2012, con effetto dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^36]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^18]: RS 954.1
+[^19]: Introdotto dal n. I della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^20]: Introdotto dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^21]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^22]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^23]: Nuova espressione giusta il n. I cpv. 1della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^24]: RS 950.1
+[^25]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^26]: Introdotto dal n. I della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Abrogato dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^27]: RS 961.01
+[^28]: Introdotto dal n. I della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^29]: Abrogato dall’all. n. 3 della L del sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^30]: RS 956.1
+[^31]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^32]: Abrogata dal n. I della LF del 28 set. 2012, con effetto dal 1° giu. 2013 (RU 2013 585; FF 2012 3229).
+[^33]: Abrogata dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^34]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^35]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^36]: Abrogata dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^37]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^38]: Introdotta dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^39]: RS 220
-[^40]: Introdotto dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^41]: Introdotto dal n. I della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^42]: Abrogato dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^43]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^44]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^45]: Abrogati dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^46]: Abrogato dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^47]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^48]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^49]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^50]: Abrogato dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^51]: Introdotto dal n. I della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^52]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^53]: RS 950.1
-[^54]: Nuovo testo del per. giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^55]: Abrogato dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^56]: RS 220
-[^57]: Abrogato dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^58]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^59]: RS 172.021
-[^60]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^61]: Abrogati dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^62]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^63]: RS 954.1
-[^64]: Introdotto dal n. I della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^65]: RS 220
+[^38]: Abrogate dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^39]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^40]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^41]: Abrogato dal n. I della LF del 28 set. 2012, con effetto dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^42]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^43]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^44]: Introdotta dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^45]: RS 220
+[^46]: Introdotto dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^47]: Introdotto dal n. I della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^48]: Abrogato dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^49]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^50]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^51]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^52]: Abrogati dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^53]: Abrogato dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^54]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^55]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^56]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^57]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^58]: Abrogato dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^59]: Introdotto dal n. I della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^60]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^61]: RS 950.1
+[^62]: Nuovo testo del per. giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^63]: Abrogato dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^64]: RS 220
+[^65]: Abrogato dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
 [^66]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^67]: Abrogato dal n. I della LF del 28 set. 2012, con effetto dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^68]: RS 220
-[^69]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^70]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^71]: Nuovo testo giusta l’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^72]: RS 958.1
-[^73]: Nuovo testo giusta il n. I 6 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
+[^67]: RS 172.021
+[^68]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^69]: Abrogati dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^70]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^71]: RS 954.1
+[^72]: Nuovo testo del secondo per. giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^73]: Introdotto dal n. I della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^74]: RS 220
-[^75]: Per. introdotto dal n. I 6 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
-[^76]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^77]: Introdotto dal n. I 6 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
-[^78]: RS 220
-[^79]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^80]: RS 220
-[^81]: RS 220
-[^82]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^83]: RS 950.1
-[^84]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^85]: RS 954.1
-[^86]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^75]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^76]: Abrogato dal n. I della LF del 28 set. 2012, con effetto dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^77]: RS 220
+[^78]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^79]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^80]: Nuovo testo giusta l’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^81]: RS 958.1
+[^82]: Nuovo testo giusta il n. I 6 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
+[^83]: RS 220
+[^84]: Per. introdotto dal n. I 6 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
+[^85]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^86]: Introdotto dal n. I 6 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
 [^87]: RS 220
 [^88]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^89]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^90]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^91]: Abrogata dal n. I della LF del 28 set. 2012, con effetto dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^92]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^93]: RS 950.1
-[^94]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^95]: Abrogato dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^96]: RS 952.0
-[^97]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^98]: RS 950.1
-[^99]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^100]: Introdotto dal n. I della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^101]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^102]: RS 954.1
-[^103]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^104]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^105]: Abrogati dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^89]: RS 220
+[^90]: RS 220
+[^91]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^92]: RS 950.1
+[^93]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^94]: RS 954.1
+[^95]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^96]: RS 220
+[^97]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^98]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^99]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^100]: Abrogata dal n. I della LF del 28 set. 2012, con effetto dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^101]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^102]: RS 950.1
+[^103]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^104]: Abrogato dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^105]: RS 952.0
 [^106]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^107]: RS 220. Ora: gli art. 957 segg. CO.
-[^108]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^109]: Nuova espressione giusta l’all.n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625). Di detta mod. è tenuto conto in tutto il presente testo.
-[^110]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^111]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^112]: RS 221.301
-[^113]: RS 220
+[^107]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^108]: RS 950.1
+[^109]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^110]: Introdotto dal n. I della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^111]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^112]: RS 954.1
+[^113]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^114]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^115]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^116]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^117]: RS 220
-[^118]: Nuovo testo giusta il n. III della LF del 25 set. 2015 (Diritto delle ditte commerciali), in vigore dal 1° lug. 2016 (RU 2016 1507; FF 2014 8039).
-[^119]: Abrogato dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^120]: RS 220
-[^121]: RS 220
-[^122]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^123]: RS 220
-[^124]: RS 220
-[^125]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-[^126]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^127]: Abrogato dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^128]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^115]: Abrogati dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^116]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^117]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^118]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^119]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^120]: RS 220. Ora: gli art. 957 segg. CO.
+[^121]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^122]: Nuova espressione giusta il n. I cpv. 3 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^123]: Nuova espressione giusta l’all.n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625). Di detta mod. è tenuto conto in tutto il presente testo.
+[^124]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^125]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^126]: RS 221.301
+[^127]: RS 220
+[^128]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
 [^129]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^130]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^131]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^132]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^133]: Introdotta dal della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^134]: Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^135]: RS 950.1
-[^136]: Introdotto dal della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^137]: Introdotto dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^138]: RS 952.0
-[^139]: RS 950.1
-[^140]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^141]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^142]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^143]: Introdotto dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^144]: RS 221.302
-[^145]: RS 956.1
-[^146]: Nuovo testo giusta l’all. n. 4 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^147]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^148]: Abrogata dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^149]: Abrogato dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^150]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^151]: Abrogato dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^130]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^131]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^132]: RS 220
+[^133]: Nuovo testo giusta il n. III della LF del 25 set. 2015 (Diritto delle ditte commerciali), in vigore dal 1° lug. 2016 (RU 2016 1507; FF 2014 8039).
+[^134]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^135]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^136]: Abrogato dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^137]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^138]: RS 220
+[^139]: Nuova espressione giusta il n. I cpv. 2 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^140]: RS 220
+[^141]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^142]: RS 220
+[^143]: RS 220
+[^144]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+[^145]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^146]: Abrogato dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^147]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^148]: RS 950.1
+[^149]: RS 954.1
+[^150]: RS 961.01
+[^151]: RS 221.302
 [^152]: RS 220
-[^153]: Introdotto dall’all. n. 4 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^154]: Introdotto dall’all. n. 4 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^155]: Abrogati dall’all. n. 4 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^156]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^157]: Abrogato dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^158]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^159]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^160]: RS 956.1
-[^161]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^162]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^163]: Nuovo testo giusta l’all. n. 3 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
-[^164]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^165]: RS 281.1
-[^166]: RS 220
-[^167]: Nuovo testo giusta l’all. n. 11 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
-[^168]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^169]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^170]: RS 281.1
-[^171]: Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^172]: Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^173]: RS 281.1
-[^174]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^175]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^176]: Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^177]: RS 952.0
-[^178]: Introdotto dall’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria (RU 2015 5339; FF 2014 6445). Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^179]: RS 281.1
-[^180]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^181]: Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^182]: Abrogato dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^183]: Abrogato dall’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^184]: Abrogato dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^185]: Abrogato dall’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^186]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^187]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^188]: RS 951.11
-[^189]: Nuovo testo della seconda frase giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^190]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^191]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^192]: RS 954.1
-[^193]: Nuovo testo del terzo per. giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^194]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^195]: RS 220
-[^196]: Nuovo testo giusta l’all. n. 28 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^197]: Nuovo testo giusta il n. I 1 della LF del 12 dic. 2014 sull’estensione della punibilità della violazione del segreto professionale, in vigore dal 1° lug. 2015 (RU 2015 1535; FF 2014 53475357).
-[^198]: Abrogata dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^199]: Abrogata dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^200]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2918 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^201]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2918 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^202]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2918 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^203]: Abrogata dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^204]: Abrogata dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^205]: Introdotta dal n. I 1 della LF del 12 dic. 2014 sull’estensione della punibilità della violazione del segreto professionale (RU 2015 1535; FF 2014 53475357). Abrogata dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^206]: Introdotto dal n. I 1 della LF del 12 dic. 2014 sull’estensione della punibilità della violazione del segreto professionale (RU 2015 1535; FF 2014 53475357). Abrogato dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^207]: Abrogato dall’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^208]: Abrogata dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^209]: Abrogata dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^210]: Introdotta dal n. I 6 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
-[^211]: Abrogato dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^153]: RS 954.1
+[^154]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^155]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^156]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^157]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^158]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^159]: Introdotta dal della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^160]: Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^161]: RS 950.1
+[^162]: Introdotto dal della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^163]: Introdotto dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^164]: RS 952.0
+[^165]: RS 950.1
+[^166]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^167]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^168]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^169]: Introdotto dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^170]: RS 221.302
+[^171]: RS 956.1
+[^172]: Nuovo testo giusta l’all. n. 4 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^173]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^174]: Abrogata dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^175]: Abrogato dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^176]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^177]: Abrogato dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^178]: RS 220
+[^179]: Introdotto dall’all. n. 4 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^180]: Introdotto dall’all. n. 4 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^181]: Abrogati dall’all. n. 4 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^182]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^183]: Abrogato dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^184]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^185]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^186]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^187]: RS 956.1
+[^188]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^189]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^190]: Nuovo testo giusta l’all. n. 3 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
+[^191]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^192]: RS 281.1
+[^193]: RS 220
+[^194]: Nuovo testo giusta l’all. n. 11 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
+[^195]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^196]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^197]: RS 281.1
+[^198]: Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^199]: Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^200]: RS 281.1
+[^201]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^202]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^203]: Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^204]: RS 952.0
+[^205]: Introdotto dall’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria (RU 2015 5339; FF 2014 6445). Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^206]: RS 281.1
+[^207]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^208]: Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^209]: Abrogato dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^210]: Abrogato dall’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^211]: Abrogato dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 [^212]: Abrogato dall’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^213]: Abrogato dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^214]: Abrogato dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^215]: Abrogato dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^216]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^217]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^213]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^214]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^215]: RS 951.11
+[^216]: Nuovo testo della seconda frase giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^217]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^218]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^219]: Abrogati dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^220]: Introdotti dal n. I della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Abrogati dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^221]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^222]: Abrogata dal n. I della LF del 28 set. 2012, con effetto dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^223]: DCF del 22 nov. 2006
-[^224]: [RU 1994 2523, 2000 2355 all. n. 27, 2004 1985 all. n. II 4]
-[^225]: Le mod. possono essere consultate alla RU 2006 5379.
+[^219]: RS 954.1
+[^220]: Nuovo testo del terzo per. giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^221]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^222]: RS 220
+[^223]: Nuovo testo giusta l’all. n. 28 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^224]: Nuovo testo giusta il n. I 1 della LF del 12 dic. 2014 sull’estensione della punibilità della violazione del segreto professionale, in vigore dal 1° lug. 2015 (RU 2015 1535; FF 2014 53475357).
+[^225]: Abrogata dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^226]: Abrogata dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^227]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2918 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^228]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2918 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^229]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2918 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^230]: Abrogata dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^231]: Abrogata dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^232]: Introdotta dal n. I 1 della LF del 12 dic. 2014 sull’estensione della punibilità della violazione del segreto professionale (RU 2015 1535; FF 2014 53475357). Abrogata dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^233]: Introdotto dal n. I 1 della LF del 12 dic. 2014 sull’estensione della punibilità della violazione del segreto professionale (RU 2015 1535; FF 2014 53475357). Abrogato dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^234]: Abrogato dall’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^235]: Abrogata dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^236]: Abrogata dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^237]: Introdotta dal n. I 6 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
+[^238]: Introdotta dal n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^239]: Introdotta dal n. I della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^240]: Abrogato dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^241]: Abrogato dall’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^242]: Abrogato dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^243]: Abrogato dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^244]: Abrogato dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^245]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^246]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^247]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^248]: Abrogati dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^249]: Introdotti dal n. I della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Abrogati dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^250]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^251]: Abrogata dal n. I della LF del 28 set. 2012, con effetto dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^252]: DCF del 22 nov. 2006
+[^253]: [RU 1994 2523, 2000 2355 all. n. 27, 2004 1985 all. n. II 4]
+[^254]: Le mod. possono essere consultate alla RU 2006 5379.
