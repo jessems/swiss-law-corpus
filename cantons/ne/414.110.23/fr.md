@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.23"
 title: "Règlement concernant les filières de formation initiale du pôle Technologies et Industrie"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/222535/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238567/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12224"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les filières de formation initiale du pôle
 Technologies et Industrie
 
 État au
-1er août 2022
+1er mars 2024
 
 La conseillère d’État, cheffe du Département de la formation, de la digitalisation
 et des sports,
@@ -496,21 +496,21 @@ CFC ou une AFP.
 Section 6 : Voies de recours
 Voies de recours
 
-Art. 32 1Les décisions rendues par la directrice ou le directeur du pôle en
+Art. 326) 1Les décisions rendues par la directrice ou le directeur du pôle en
 application du présent règlement peuvent faire l’objet d’un recours auprès de la
 directrice ou du directeur général-e du CPNE, sous réserve de l’alinéa 2. Les
 décisions ainsi rendues peuvent faire l’objet d’un recours auprès du
-Département de la formation, de la digitalisation et des sports.
+Département de la formation, des finances et de la digitalisation (DFFD).
 2
 
 Les décisions prises dans le cadre de la promotion ou des procédures de
 qualification peuvent faire l’objet d’un recours auprès du Département de la
-formation, de la digitalisation et des sports.
+formation, des finances et de la digitalisation (DFFD).
 3
 
 Le recours doit être adressé par écrit, dans les trente jours dès la
 communication de la décision, conformément à la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19796).
+juridiction administratives (LPJA), du 27 juin 19797).
 
 Section 7 : Dispositions transitoires et finales
 Disposition
@@ -535,30 +535,39 @@ c) pas plus de trois notes de branches inférieures à 4.0 ;
 d) aucune note de branches inférieure à 3.0.
 
 Abrogation
-
-Art. 34 Le présent règlement abroge le règlement des filières de formation
-initiale des écoles techniques, du 19 octobre 20177).
-
-Entrée en vigueur
 5)
 6)
+
 7)
 
 RS 412.101.61
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 RSN 152.130
-FO 2017 N° 49
 
 7
 
 414.110.23
+Art. 34 Le présent règlement abroge le règlement des filières de formation
+initiale des écoles techniques, du 19 octobre 20178).
+Entrée en vigueur
+
 Art. 35
-2
 
 1
 
 Le présent règlement entre en vigueur le 1er août 2022.
 
+2
+
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+8)
+
 8
+
+FO 2017 N° 49
