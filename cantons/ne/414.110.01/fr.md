@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.01"
 title: "Règlement général du Centre de formation professionnelle neuchâtelois"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/221254/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238559/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12036"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ général du Centre de formation professionnelle
 neuchâtelois (RG-CPNE)
 
 État au
-1er août 2022
+1er mars 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la formation professionnelle (LFP), du 22 février 20051) ;
@@ -140,17 +140,26 @@ rencontres et les échanges utiles au développement de la formation
 professionnelle.
 Délégation
 
-Art. 8 Le Département de la formation, de la digitalisation et des sports (ciaprès : Département) adopte le règlement interne du CPNE. Il peut prendre
-toute disposition utile qui n'est pas expressément réservée au Conseil d'État.
+Art. 86) Le Département de la formation, des finances et de la digitalisation
+(DFFD) (ci-après : Département) adopte le règlement interne du CPNE. Il peut
+prendre toute disposition utile qui n'est pas expressément réservée au Conseil
+d'État.
 
 CHAPITRE 2
-Organisation et compétences
-Section 1 : Direction générale et administration
-Sous-section 1 : La direction générale
+6)
 
 2
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
+
 414.110.01
+Organisation et compétences
+Section 1 : Direction générale et administration
+Sous-section 1 : La direction générale
 Direction générale
 
 Art. 9 1La direction générale élabore la politique générale de l’établissement et
@@ -214,19 +223,19 @@ conduite des domaines infrastructures, télécommunications (IT) et solutions, e
 garantit l’efficience des prestations.
 Il lui appartient d’apporter son concours à la direction générale du CPNE et à
 la direction des lycées cantonaux pour recenser les besoins internes, analyser
-le développement tant du matériel que du logiciel et pour établir des
-programmes annuels d’acquisition.
 2
 
+3
+
+414.110.01
+le développement tant du matériel que du logiciel et pour établir des
+programmes annuels d’acquisition.
 3
 
 Il veille à ce que les dispositions cantonales concernant l'informatique scolaire
 soient respectées.
 Service QES
 
-3
-
-414.110.01
 Art. 14 1Le service QES, sous la direction de sa ou son responsable, est en
 charge de la mise en œuvre du système intégré QES et veille au respect des
 exigences fédérales en matière de subventionnement de la formation
@@ -291,17 +300,17 @@ sont développées en fonction des besoins pédagogique.
 2
 
 Les responsables des médiathèques peuvent se voir confier des mandats
+
+4
+
+414.110.01
 relatifs aux prestations offertes dans l’établissement d'ordre culturel, d’éducation
 numérique ainsi qu’en lien avec les stages de mobilité.
 Échange et
 mobilité
 
-4
-
 Art. 19 1Dans le cadre de la stratégie des langues et de la mobilité, la
 promotion et l’implémentation des projets de mobilité et des échanges avec les
-
-414.110.01
 autres régions linguistiques en Suisse et à l’étranger est assuré par un-e
 coordinatrice ou coordinateur des échanges, dans le respect des principes
 définis par l’État.
@@ -362,14 +371,15 @@ pôle conformément à l’article 14 RSten.
 Il lui appartient de suivre l'évolution technologique, didactique et sociétale, et
 de tenir compte des besoins du marché du travail et du cadre légal de manière
 à adapter en permanence l'enseignement aux besoins du monde du travail.
+
+5
+
+414.110.01
 Dans leur domaine d’activités, elle ou il est l’interlocutrice ou interlocuteur des
 représentant-e-s du tissu socio-économique régional et des partenaires de
 formation.
 3
 
-5
-
-414.110.01
 4
 
 À la demande des autorités ou de la directrice ou du directeur général-e, elle
@@ -456,14 +466,14 @@ Offres
 Art. 27 1Les formations offertes par les pôles avec l’appui des entités sont
 notamment :
 a) les mesures préparatoires et mesures d’insertion ;
-b) la formation professionnelle initiale : la formation conduisant à l'obtention
-d'une attestation fédérale de formation professionnelle (AFP), d'un certificat
-fédéral de capacité (CFC) ou d'un certificat fédéral de maturité
-professionnelle (MP) ;
 
 6
 
 414.110.01
+b) la formation professionnelle initiale : la formation conduisant à l'obtention
+d'une attestation fédérale de formation professionnelle (AFP), d'un certificat
+fédéral de capacité (CFC) ou d'un certificat fédéral de maturité
+professionnelle (MP) ;
 c) la formation professionnelle supérieure ;
 d) la formation continue sanctionnée par un certificat ou une attestation.
 La formation conduisant à l’obtention d’une AFP ou d’un CFC peut se dérouler
@@ -531,6 +541,10 @@ formation proposée par le CPNE au sens de l’article 22 du présent règlement
 
 Sont également considérées comme des personnes en formation les
 personnes auditrices ou externes admises exceptionnellement.
+
+7
+
+414.110.01
 Droits et
 obligations
 
@@ -541,9 +555,6 @@ CPNE.
 
 Les personnes en formation se conforment au règlement interne du
 
-7
-
-414.110.01
 2
 
 L'admission, les conditions de promotion, l'organisation des procédures de
@@ -655,7 +666,7 @@ Fonds spéciaux
 
 Art. 44 Des fonds spéciaux peuvent être créés dans le respect du règlement
 concernant les fonds spéciaux existants dans les lycées et les établissements
-de la formation professionnelle, du 13 août 20086).
+de la formation professionnelle, du 13 août 20087).
 
 Prix scolaires
 
@@ -685,7 +696,7 @@ Art. 47 Les dépenses pour les supports de cours, les manuels, le matériel
 personnel, les équipements numériques personnels et éventuellement les
 matières premières, sont à la charge des personnes en formation.
 
-6)
+7)
 
 RSN 410.100
 
@@ -721,13 +732,13 @@ délai de 30 jours auprès du Département de la formation, de la digitalisation
 des sports, sous réserve de dispositions légales contraires.
 2
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19797),
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19798),
 s'applique pour le surplus.
 Abrogation et droit
 transitoire
 
 Art. 51 1Le règlement général des établissements de la formation
-professionnelle, du 5 juillet 20078), est abrogé.
+professionnelle, du 5 juillet 20079), est abrogé.
 2
 
 Les autorités compétentes selon le nouveau droit assurent la continuité des
@@ -746,8 +757,8 @@ Le présent règlement entre en vigueur le 1er août 2022.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-7)
 8)
+9)
 
 10
 
