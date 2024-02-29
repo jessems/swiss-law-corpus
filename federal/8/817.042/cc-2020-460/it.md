@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/460"
 title: "Ordinanza del 27 maggio 2020 sull'esecuzione della legislazione sulle derrate alimentari (OELDerr)"
 short: "OELDerr"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2020-460-20240201-it-xml-2.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20240301/it/xml/fedlex-data-admin-ch-eli-cc-2020-460-20240301-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’esecuzione della legislazione sulle derrate alimentari
 
 (OELDerr)
 
-del 27 maggio 2020 (Stato 1° febbraio 2024)
+del 27 maggio 2020 (Stato 1° marzo 2024)
 
 Il Consiglio federale svizzero,
 
@@ -1491,7 +1491,7 @@ Allegato 1
 
 Allegato 2
 
-(art. 37 cpv. 1, 38 cpv. 1 lett. b, 2 e 5)
+(art. 37 cpv. 1 e 38 cpv. 1 lett. b, 2 e 5)
 
 # Derrate alimentari non di origine animale provenienti da determinati Paesi che sono soggetti temporaneamente ai controlli ufficiali approfonditi secondo gli articoli 37−43
 
@@ -1765,7 +1765,7 @@ Allegato 10
 [^61]: Introdotto dal n. I dell’O dell’USAV del 26 set. 2022, in vigore dal 15 ott. 2022 (RU 2022 565).
 [^62]: Introdotto dal n. I dell’O dell’USAV dell’8 feb. 2023, in vigore dal 1° mar. 2023 (RU 2023 63).
 [^63]: Introdotto dal n. I dell’O dell’USAV del 7 lug. 2023, in vigore dal 1° ago. 2023 (RU 2023 380).
-[^64]: Regolamento di esecuzione (UE) 2019/1793 della Commissione, del 22 ottobre 2019, relativo all’incremento temporaneo dei controlli ufficiali e delle misure di emergenza che disciplinano l’ingresso nell’Unione di determinate merci provenienti da alcuni paesi terzi, e che attua i regolamenti (UE) 2017/625 e (CE) n. 178/2002 del Parlamento europeo e del Consiglio e abroga i regolamenti (CE) n. 669/2009, (UE) n. 884/2014, (UE) 2015/175, (UE) 2017/186 e (UE) 2018/1660 della Commissione, GU L 277 del 29.10.2019, pag. 89; modificato da ultimo dal regolamento di esecuzione (UE) 2023/1110, GU L 147 del 7.6.2023, pag. 111.
+[^64]: Regolamento di esecuzione (UE) 2019/1793 della Commissione, del 22 ottobre 2019, relativo all’incremento temporaneo dei controlli ufficiali e delle misure di emergenza che disciplinano l’ingresso nell’Unione di determinate merci provenienti da alcuni paesi terzi, e che attua i regolamenti (UE) 2017/625 e (CE) n. 178/2002 del Parlamento europeo e del Consiglio e abroga i regolamenti (CE) n. 669/2009, (UE) n. 884/2014, (UE) 2015/175, (UE) 2017/186 e (UE) 2018/1660 della Commissione, GU L 277 del 29.10.2019, pag. 89; modificato da ultimo dal regolamento di esecuzione (UE) 2024/286, GU L 2024/286, 17.1.2024.
 [^65]: Cfr. la nota a piè di pagina relativa all’allegato 2.
 [^66]: RS 817.02
 [^67]: Regolamento (CE) n. 1882/2006 della Commissione, del 19 dicembre 2006, che stabilisce metodi di campionamento ed analisi per il controllo ufficiale del tenore di nitrati in alcuni prodotti alimentari, versione della GU L 364 del 20.12.2006, pag. 25.
