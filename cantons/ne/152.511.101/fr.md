@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.101"
 title: "Arrêté fixant les conditions et les modalités de remplacement de personnel et de création de nouveaux postes au sein de l'Etat"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208761/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238491/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11950"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ personnel et de création de nouveaux postes au sein de
 l'Etat
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le programme de législature et le plan financier 2006-2009;
@@ -123,8 +123,8 @@ directives utiles à cet effet.
 Prescriptions
 particulières
 
-Art. 7 1Le Département de la formation, de la digitalisation et des sports
-(DFDS) est chargé de régler le remplacement du personnel enseignant des
+Art. 74) 1Le Département de la formation, des finances et de la digitalisation
+(DFFD) est chargé de régler le remplacement du personnel enseignant des
 écoles cantonales en s'inspirant du présent arrêté.
 Le Département de l’emploi et de la cohésion sociale (DECS) est chargé de
 régler le remplacement du personnel de l'Hôpital psychiatrique cantonal de
@@ -147,6 +147,8 @@ neuchâteloise.
 
 3)
 
+4)
+
 2
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
@@ -154,3 +156,8 @@ attributions et l'organisation des départements et de la chancellerie d'État, 
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
 départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
 immédiat.
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
