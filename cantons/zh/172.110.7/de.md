@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.7"
 title: "Organisationsverordnung der Baudirektion"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193125/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236479/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23888"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ A. Direktionsvorsteherin oder Direktionsvorsteher
 die oberste Verantwortung für die Führung, Steuerung und Aufgabenerfüllung der Direktion. Dazu stellt sie oder er insbesondere die Umsetzung der Legislaturziele des Regierungsrates in der Direktion sicher,
 legt die Legislaturziele und die ordentliche Aufgaben- und Finanzplanung der Direktion fest, genehmigt Planungen sowie Anträge der Verwaltungseinheiten und beaufsichtigt diese.
 
-1. 1. 21 - 111
+1. 4. 24 - 124
 
 1
 
@@ -119,7 +119,7 @@ und Leiter der
 erfüllung ihrer Verwaltungseinheit.
 Verwaltungseinheiten
 
-1. 1. 21 - 111
+1. 4. 24 - 124
 
 3
 
@@ -194,7 +194,7 @@ periodisch ein Kadertreffen zur Orientierung über aktuelle Ereignisse,
 Führungs- und Fachthemen und zur Koordination und Vernetzung
 durch.
 
-1. 1. 21 - 111
+1. 4. 24 - 124
 
 5
 
@@ -232,10 +232,8 @@ durch die anweisungsberechtigte Person.
 Entscheide
 im Vergabeverfahren
 
-§ 16.9 Die für das Geschäft verantwortlichen Verwaltungseinheiten können in laufenden Vergabeverfahren unabhängig von der Vergabekompetenz über die Auswahl der Teilnehmerinnen und Teilnehmer
-im selektiven Verfahren, den Ausschluss von Anbietenden und den
-Abbruch des Verfahrens entscheiden. Sie erlassen die entsprechenden
-Verfügungen. Die Verwaltungseinheiten erlassen nach dem Vergabeentscheid die Zuschlagsverfügung.
+§ 16.11 Die für das Geschäft verantwortlichen Verwaltungseinheiten führen Vergabeverfahren im Rahmen ihrer Kompetenzen gemäss
+Anhang I selbstständig. Sie erlassen die entsprechenden Verfügungen.
 
 Verträge zur
 Umsetzung
@@ -245,6 +243,10 @@ von Vergabeentscheiden
 schliessen die Verträge zur Umsetzung der Vergabeentscheide ab. Ab
 Fr. 50 000 muss ein schriftlicher Vertrag abgeschlossen werden.9
 2 Verträge sind mit Doppelunterschrift zu unterzeichnen. Ausgenommen davon sind öffentlich zu beurkundende Verträge.
+3 Verträge können mit einer qualifizierten elektronischen Signatur
+gemäss dem Bundesgesetz über die elektronische Signatur vom 18. März
+20165 unterzeichnet werden. Die Baudirektion erlässt eine entsprechende
+Weisung.10
 
 6
 
@@ -285,7 +287,7 @@ oder den Aufgabenbereich mehrere Verwaltungseinheiten der Direktion, ist es dem 
 Herausgabe von Regierungsratsbeschlüssen, die vor dem 1. Oktober
 2008 gefasst wurden.8
 
-1. 1. 21 - 111
+1. 4. 24 - 124
 
 7
 
@@ -304,7 +306,7 @@ OS 67, 307; Begründung siehe ABl 2012-08-03.
 LS 172.11.
 3 LS 177.10 ff.
 4 LS 611.2.
-5 Obsolet.
+5 SR 943.03.
 6 Eingefügt durch Vfg. vom 8. Dezember 2015 (OS 71, 63; ABl 2015-12-18). In
 Kraft seit 1. März 2016.
 7 Fassung gemäss Vfg. vom 8. Dezember 2015 (OS 71, 63; ABl 2015-12-18). In
@@ -313,6 +315,10 @@ Kraft seit 1. März 2016.
 Kraft seit 1. Januar 2021.
 9 Fassung gemäss Vfg. vom 29. Oktober 2020 (OS 75, 558; ABl 2020-11-06). In
 Kraft seit 1. Januar 2021.
+10 Eingefügt durch Vfg. vom 12. Januar 2024 (OS 79, 45; ABl 2024-01-26). In Kraft
+seit 1. März 2024.
+11 Fassung gemäss Vfg. vom 12. Januar 2024 (OS 79, 45; ABl 2024-01-26). In Kraft
+seit 1. März 2024.
 2
 
 8
@@ -321,7 +327,7 @@ Kraft seit 1. Januar 2021.
 
 BDOV
 
-Anhang9
+Anhang11
 Übersicht Ausgabenkompetenzen
 Leitungen der Ämter
 und des Generalsekretariats
@@ -361,6 +367,8 @@ aufgeführten Konten
 –
 
 >500 000
+(nach oben
+unbegrenzt)
 
 Gebundene Ausgaben, sofern sie
 aufgrund einer der im Anhang 2
@@ -369,62 +377,52 @@ bewilligt werden
 
 울500 000
 
+울500 000
+
+>1 Mio.
+(nach oben
+unbegrenzt)
+
+>500 000
+(nach oben
+unbegrenzt)
+
 Miet-, Baurechts- und Pachtverträge
 (nur IMA)
 
 –
 
+울200 000
+
+–
+
+울200 000
+
 Beitragszusicherungen von
 Investitionsbeiträgen
 
-wiederkehrend
-jährlich
-
-(nach oben
-unbegrenzt)
 울500 000
-
->500 000
-
->500 000
-
-(nach oben
-unbegrenzt)
-
-(nach oben
-unbegrenzt)
-
-울200 000
-
-–
-
-울200 000
-
-울500 000
-
-–
 
 울1 Mio.
 
-–
+Beitragszusicherungen für
+kommunale Wasserbauprojekte
+
+울1 Mio.
+
+울1 Mio.
 
 Vergabe von Aufträgen an Dritte
 
-울500 000
-
-울100 000
-
 울1 Mio.
-
-울200 000
 
 Vergabe von Aufträgen
 im Zusammenhang mit
 Bauten des Kantons
 
-울1,5 Mio.
+울4 Mio.
 
-울3 Mio.
+울4 Mio.
 
 Prozesse führen und Vergleiche
 abschliessen bis zu einem
@@ -452,12 +450,21 @@ Immobilien des Verwaltungsvermögens in das Finanzvermögen
 
 울1 Mio.
 
-Abschluss und Vollzug von dinglichen Rechtsgeschäften (nur IMA)
+Abschluss und Vollzug von dinglichen Rechten (nur IMA)
 
 울1 Mio.
 
 울1 Mio.
 
-1. 1. 21 - 111
+1. 4. 24 - 124
+
+울200 000
+
+wiederkehrend
+jährlich
+
+울1 Mio.
+
+울200 000
 
 9
