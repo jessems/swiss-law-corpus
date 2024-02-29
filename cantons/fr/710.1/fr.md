@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.1"
 title: "Raumplanungs- und Baugesetz"
 lang: "fr"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/234762/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/259682/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6073"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.1
 Loi sur l'aménagement du territoire et les constructions
 (LATeC)
-du 02.12.2008 (version entrée en vigueur le 01.10.2023)
+du 02.12.2008 (version entrée en vigueur le 01.03.2024)
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 22 juin 1979 sur l'aménagement du territoire;
@@ -180,10 +180,11 @@ a) cantonal;
 b) régional;
 c) local.
 2.2
+2.2.1
 
 Aménagement cantonal
+Tâches de l'aménagement cantonal
 
-2.2.1 Tâches de l'aménagement cantonal
 Art. 12
 1
 Les tâches de l'aménagement cantonal consistent à:
@@ -579,7 +580,7 @@ Le plan directeur communal fixe les objectifs de la commune au minimum
 en matière d'utilisation du sol, de ressources du sous-sol, de mobilité, de sites,
 paysages et géotopes et d'énergie.
 2
-En particulier, ce plan inclut les planifications communales au sens de la législation sur la mobilité.
+En particulier, ce plan inclut les planifications communales au sens de la lé gislation sur la mobilité.
 Art. 42
 Programme d'équipement
 1
@@ -593,7 +594,10 @@ l'état de l'équipement ainsi que des conceptions ou des plans relatifs à
 l'équipement;
 b) doit être coordonné avec le plan financier de la commune;
 c) tient compte du développement de la construction sur le territoire communal.
-2.4.2.3 Plan d'affectation des zones
+2.4.2.3
+
+Plan d'affectation des zones
+
 Art. 43
 Types d'affectation
 1
@@ -665,7 +669,7 @@ la commune pour les autres terrains en zone à bâtir.
 Les communes et l'Etat peuvent exercer de manière subsidiaire le droit
 d'emption attribué selon l'alinéa 3.
 5
-Si les terrains acquis par l'autorité sont transférés à des tiers, un droit de réméré est constitué en faveur de l'autorité avec obligation contractuelle de
+Si les terrains acquis par l'autorité sont transférés à des tiers, un droit de ré méré est constitué en faveur de l'autorité avec obligation contractuelle de
 construire dans un délai fixé.
 
 13
@@ -880,7 +884,10 @@ d) les biotopes des animaux et des plantes dignes d'être protégés.
 3
 Les activités, constructions et installations qui sont de nature à entraver la
 protection des surfaces et des objets protégés sont interdites.
-2.4.2.4 Réglementation communale
+2.4.2.4
+
+Réglementation communale
+
 Art. 60
 Réglementation afférente au plan d'affectation des zones
 1
@@ -903,7 +910,10 @@ la législation sur les communes.
 Sur cette même base, elles peuvent prélever une contribution équitable afin
 d'aménager des places de jeux pour les enfants et des places de stationnement
 pour les véhicules, lorsque le ou la propriétaire ne peut y procéder.
-2.4.2.5 Plans d'aménagement de détail
+2.4.2.5
+
+Plans d'aménagement de détail
+
 Art. 62
 Définition
 1
@@ -1146,7 +1156,10 @@ Les modifications du plan d'affectation des zones qui consistent uniquement
 en une ou plusieurs rocades à l'intérieur du territoire d'urbanisation sont dispensées de l'examen préalable. Est considérée comme une rocade la mise en
 zone et le dézonage simultanés de parties de zones à bâtir de même affectation, de surface équivalente et situées dans un même secteur géographique.
 Le Conseil d'Etat définit les critères auxquels doit répondre le secteur bénéficiant de la rocade.
-2.4.5.2 Plan directeur communal et programme d'équipement
+2.4.5.2
+
+Plan directeur communal et programme d'équipement
+
 Art. 78
 Procédure de consultation
 1
@@ -1203,10 +1216,13 @@ La procédure prévue aux articles 77 à 80 est applicable.
 
 Aménagement du territoire et constructions – L
 
+2.4.5.3
+
 710.1
 
-2.4.5.3 Plans d'affectation des zones, plans d'aménagement de détail et leur
+Plans d'affectation des zones, plans d'aménagement de détail et leur
 réglementation
+
 Art. 83
 Enquête publique et opposition
 1
@@ -1319,7 +1335,10 @@ par un changement notable des circonstances.
 4
 La procédure des articles 77 et 83 à 88 est applicable à l'abrogation d'un
 plan ou d'un règlement approuvé.
-2.4.6 Zones réservées et effets anticipés des plans
+2.4.6
+
+Zones réservées et effets anticipés des plans
+
 Art. 90
 Zones réservées
 1
@@ -1366,8 +1385,11 @@ détail.
 3
 La suspension de la procédure ne peut excéder deux ans. Si aucune mise à
 l'enquête publique n'a eu lieu jusqu'à l'échéance de ce délai, la procédure reprend son cours. La suspension de la procédure ne donne droit à aucune indemnité.
-2.5 Equipement, participation financière des propriétaires fonciers et
+2.5
+
+Equipement, participation financière des propriétaires fonciers et
 droit à l'équipement
+
 2.5.1
 2.5.1.1
 
@@ -1410,7 +1432,10 @@ Terrain équipé
 Un terrain est réputé équipé si son équipement est complet, adapté à la zone
 d'affectation concernée, de sorte que seul le raccordement des constructions
 et installations prévues reste encore à établir pour permettre leur utilisation.
-2.5.1.2 Construction et entretien
+2.5.1.2
+
+Construction et entretien
+
 Art. 96
 Equipement de base
 1
@@ -1510,19 +1535,17 @@ Art. 104 Droit à l'équipement
 Si la commune n'équipe pas les terrains en zone à bâtir dans les délais prévus par le programme d'équipement, les propriétaires peuvent faire valoir le
 droit à l'équipement auprès d'elle.
 2
-Le conseil communal statue sur la demande et notifie sa décision au requé rant ou à la requérante.
+Le conseil communal statue sur la demande et notifie sa décision au requérant ou à la requérante.
 3
 Si le droit à l'équipement est reconnu définitivement, le requérant ou la requérante peut équiper les terrains, selon le permis octroyé ou les plans approuvés par l'autorité compétente, ou faire l'avance des frais d'équipement. La
 part de la commune est exigible dès le moment où les installations d'équipement sont réalisées.
 2.6
 
-Remaniement de terrains à bâtir et régularisation de limites
+Remaniement de terrains à bâtir et modification de limites
 
 Art. 105 But
 1
-Le remaniement de terrains à bâtir et la régularisation de limites doivent
-permettre de faire correspondre le parcellaire existant au plan d'aménagement
-local, de sorte que les immeubles se prêtent à une utilisation rationnelle et
+Le remaniement de terrains à bâtir et la modification de limites doivent permettre de faire correspondre le parcellaire existant au plan d'aménagement local, de sorte que les immeubles se prêtent à une utilisation rationnelle et
 conforme au droit, du point de vue de leur situation, de leur forme et de leur
 grandeur.
 
@@ -1537,24 +1560,23 @@ de terrains à bâtir peut servir à la restructuration et à l'assainissement d
 quartier, à la réservation de terrains et droits nécessaires aux équipements de
 quartier et autres ouvrages d'intérêt général ainsi qu'à la réalisation des équipements.
 3
-Les transferts de propriété imposés par le remaniement ou la régularisation
+Les transferts de propriété imposés par le remaniement ou la modification
 de limites sont exonérés des droits de mutation.
 2
 
 Art. 106
 
-Groupement volontaire de parcelles et régularisation de limites
+Groupement volontaire de parcelles et modification de limites
 volontaire
 1
-Plusieurs propriétaires peuvent convenir par écrit de procéder à un groupement de parcelles ou à une régularisation de limites. Ils désignent un ou une
-géomètre breveté-e et, au besoin, la direction de l'entreprise et des experts ou
-expertes.
+Plusieurs propriétaires peuvent convenir par écrit de procéder à un groupement de parcelles ou à une modification de limites. Ils désignent un ou une
+ingénieur-e géomètre breveté-e et, au besoin, la direction de l'entreprise et
+des experts ou expertes.
 2
-Les géomètres ne peuvent recevoir des actes authentiques relatifs aux transferts de propriété dans les formes prévues par la législation sur la mensuration officielle que s'ils ont la qualité de géomètres officiels au sens de cette
-même législation.
+Les ingénieur-e-s géomètres officiels peuvent recevoir des actes authentiques relatifs aux transferts de propriété dans les formes prévues par la législation sur la mensuration officielle.
 3
-Avant de faire la réquisition d'inscription, le ou la géomètre soumet ces
-actes à l'approbation de la Direction.
+Avant de faire la réquisition d'inscription, l'ingénieur-e géomètre officiel-le
+soumet ces actes à l'approbation de la Direction.
 Art. 107 Procédure de remaniement – Ouverture
 1
 Le conseil communal engage la procédure de remaniement sur requête des
@@ -1571,20 +1593,18 @@ L'assemblée constitutive adopte les statuts du syndicat qui doivent être soumi
 5
 L'acquéreur-e d'immeubles compris dans le remaniement est subrogé-e dans
 les droits et obligations de l'ancien ou de l'ancienne propriétaire.
-
-32
-
-Aménagement du territoire et constructions – L
-
-710.1
-
 Art. 108 Procédure de remaniement – Principes
 1
 Le terrain nécessaire aux besoins généraux du remaniement, notamment
 pour les équipements et les constructions et installations publiques, est déduit
 sans compensation de la surface totale du périmètre de remaniement. Cette
 déduction se fait proportionnellement à l'avantage retiré par chaque parcelle.
-2
+32
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 Les surfaces restantes sont réparties entre les propriétaires proportionnellement à leur apport. Cette répartition tient compte de la surface et de la valeur
 des terrains et s'effectue de façon que les propriétaires reçoivent une pleine
 compensation réelle.
@@ -1592,6 +1612,8 @@ compensation réelle.
 Les frais occasionnés par l'exécution du remaniement, les compensations en
 espèces et les indemnisations sont répartis entre les propriétaires, proportionnellement aux avantages retirés. Ces frais sont garantis par une hypothèque
 légale (art. 73 LACC).
+2
+
 Art. 109 Procédure de remaniement – Nouvel état
 1
 Le plan de remaniement, comprenant le périmètre, l'ancien état et l'estimation des immeubles et des droits réels, la répartition des nouvelles parcelles,
@@ -1602,9 +1624,8 @@ prendre connaissance. Les propriétaires et les titulaires de droits réels supp
 personne intéressée peut formuler une opposition écrite et motivée à la commission de classification.
 2
 A l'issue de la procédure d'enquête relative au nouvel état des propriétés et
-des servitudes, le ou la géomètre breveté-e procède aux travaux de mensuration et à l'établissement des documents de mutation, qui forment le cadastre
-transitoire. Celui-ci est soumis à l'approbation du Conseil d'Etat, après avoir
-été mis à l'enquête publique.
+des servitudes, l'ingénieur-e géomètre breveté-e procède aux travaux de mensuration et à l'établissement des documents de mutation, qui forment le cadastre transitoire. Celui-ci est soumis à l'approbation du Conseil d'Etat, après
+avoir été mis à l'enquête publique.
 3
 Par cette approbation, le transfert des propriétés est opéré, et le nouvel état
 des servitudes et charges foncières entre en vigueur.
@@ -1614,6 +1635,13 @@ Si le syndicat ne peut se constituer ou s'il n'exécute pas ses tâches, le cons
 communal ordonne le remaniement, s'il est justifié par le besoin d'une utilisation rationnelle du sol.
 2
 Dans ce cas, le conseil communal exerce les attributions qui sont habituellement dévolues au comité du syndicat.
+Art. 111 Modification de limites imposée
+1
+A défaut d'entente sur une modification de limites demandée par un ou une
+propriétaire ou le conseil communal, celui-ci charge une commission de classification de trois membres ainsi qu'un ou une ingénieur-e géomètre breveté-e
+d'établir un plan des modifications qui est soumis aux propriétaires.
+2
+L'article 106 al. 2 et 3 est applicable.
 
 33
 
@@ -1621,13 +1649,6 @@ Aménagement du territoire et constructions – L
 
 710.1
 
-Art. 111 Régularisation de limites imposée
-1
-A défaut d'entente sur une régularisation de limites demandée par un ou une
-propriétaire ou le conseil communal, celui-ci charge une commission de classification de trois membres ainsi qu'un ou une géomètre breveté-e d'établir un
-plan des modifications qui est soumis aux propriétaires.
-2
-L'article 106 al. 2 et 3 est applicable.
 Art. 112 Recours
 1
 Les décisions de l'assemblée constitutive et de l'assemblée générale sont sujettes à recours au Tribunal cantonal.
@@ -1648,20 +1669,15 @@ e) l'emprise pour les équipements ainsi que les principes de répartition;
 f)
 le transfert du droit d'exproprier au syndicat de remembrement de terrains à bâtir.
 2.7
+2.7.1
 
 Compensation et expropriation
+Compensation
 
-2.7.1 Compensation
 Art. 113a Taxe sur la plus-value
 1
 La compensation des avantages majeurs résultant d'une mesure d'aménagement se fait par le biais d'une taxe sur la plus-value prélevée par le canton.
-
-34
-
-Aménagement du territoire et constructions – L
-
-710.1
-
+1a
 Les communes peuvent prélever une taxe sur la plus-value liée à des mesures d'aménagement sur la base de la taxation cantonale. Cette taxe se monte
 au maximum à un quart du prélèvement cantonal. La part dévolue à la commune est déduite de la part cantonale.
 2
@@ -1670,7 +1686,15 @@ bien-fonds qui résulte:
 a) du classement de celui-ci dans une zone d'affectation selon l'article 15
 de la loi fédérale du 22 juin 1979 sur l'aménagement du territoire;
 b) d'un changement d'affectation de la zone dans laquelle il est situé;
-c) de l'augmentation des possibilités de construire d'un bien-fonds situé en
+34
+
+Aménagement du territoire et constructions – L
+
+710.1
+
+c)
+
+de l'augmentation des possibilités de construire d'un bien-fonds situé en
 zone à bâtir, lorsque cette augmentation représente au minimum le 50%
 des surfaces de plancher du potentiel initial.
 3
@@ -1679,8 +1703,6 @@ toute modification notable de la destination de la zone et de la typologie des
 constructions qui y sont admises.
 4
 …
-1a
-
 Art. 113abis Information des propriétaires
 1
 Sur la base des informations figurant dans le préavis de synthèse d'examen
@@ -1696,13 +1718,7 @@ Art. 113b Montant de la contribution
 Le montant de la contribution s'élève à 20 % de la plus-value.
 2
 La plus-value correspond à la différence entre la valeur vénale d'un bienfonds avant et après l'entrée en force de la mesure d'aménagement.
-
-35
-
-Aménagement du territoire et constructions – L
-
-710.1
-
+2a
 En cas d'aliénation à titre onéreux, le prix convenu est en principe considéré comme étant représentatif de la valeur vénale. A défaut de prix ou si celuici ne correspond pas à la valeur vénale du bien-fonds, cette valeur se détermine sur la base d'une méthode comparative ou, en l'absence de prix comparatifs suffisamment fiables, sur la base de la méthode de la valeur résiduelle
 ou d'autres méthodes d'estimation officielles reconnues.
 2b
@@ -1712,7 +1728,11 @@ Lors du calcul de la taxe, le montant qui est utilisé dans un délai de 5 ans
 dès l'entrée en force de la mesure d'aménagement pour l'acquisition d'un bâtiment agricole de remplacement destiné à être exploité à titre personnel est déduit de l'avantage résultant du classement au sens de l'article 113a al. 2 let. a.
 4
 En cas d'impôt sur les gains immobiliers, le montant est déduit du gain imposable en tant que partie des impenses.
-2a
+35
+
+Aménagement du territoire et constructions – L
+
+710.1
 
 Art. 113c Affectation des recettes
 1
@@ -1737,17 +1757,10 @@ Les montants destinés aux affectations prévues à l'alinéa 2 sont versés dan
 la limite des disponibilités du Fonds de la plus-value.
 4
 Le Conseil d'Etat règle les principes de gestion du Fonds de la plus-value.
-36
-
-Aménagement du territoire et constructions – L
-
-710.1
-
+5
 L'affectation de la taxe communale doit servir des mesures d'aménagement
 du territoire. Cette affectation est déterminée par un règlement communal de
 portée générale.
-5
-
 Art. 113d Taxation
 1
 Le Service cantonal des contributions (ci-après le SCC) est l'autorité de
@@ -1758,7 +1771,13 @@ faire l'objet d'une réclamation motivée auprès du SCC dans un délai de 30
 jours dès la notification de la taxation.
 1a
 La décision sur réclamation peut faire l'objet d'un recours auprès du Tribunal cantonal dans un délai de 30 jours dès sa notification.
-1b
+
+36
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 Sur proposition du SCC, la Direction des finances peut mandater un expert
 ou une experte externe pour estimer la plus-value. Ce mandat est financé par
 le Fonds de la plus-value, conformément à l'article 113c al. 2.
@@ -1769,6 +1788,8 @@ Le droit de procéder à la taxation se prescrit par cinq ans à compter de l'en
 dans tous les cas, au plus tard dix ans à compter de ce même jour. Pour la
 suspension et l'interruption de la prescription, l'article 151 al. 2 et 3 de la loi
 du 6 juin 2000 sur les impôts cantonaux directs (LICD) s'applique par analogie.
+1b
+
 Art. 113dbis Collaboration d'autres autorités et de tiers et utilisation des
 données
 1
@@ -1779,13 +1800,7 @@ nécessaires à l'estimation de la plus-value.
 Les registres fonciers fournissent aux Directions et services concernés un
 accès aux mentions inscrites en application de l'article 113a bis al. 3. Ils lui annoncent en outre les transferts de propriété d'immeubles qui font l'objet d'une
 telle mention.
-
-37
-
-Aménagement du territoire et constructions – L
-
-710.1
-
+3
 Les Directions et services concernés peuvent en outre utiliser les données
 suivantes, dans la mesure où elles sont nécessaires au traitement des dossiers
 de taxation:
@@ -1796,15 +1811,18 @@ b) les données figurant dans les dossiers de permis de construire.
 4
 Le SCC peut transmettre à l'expert-e externe chargé-e de l'estimation toutes
 les informations en sa possession utiles à l'estimation.
-3
-
 Art. 113e Exigibilité
 1
 La contribution est exigible:
 a) dans les six mois qui suivent l'entrée en force du permis de construire
 octroyé au terme d'une procédure ordinaire pour la première construction sur le bien-fonds considéré, sauf s'il s'agit d'un permis pour l'équipement de détail ou
 b) en cas d'aliénation du bien-fonds au sens de l'article 42 LICD.
-2
+37
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 La taxe sur la plus-value due pour l'entier d'un bien-fonds est payable au
 prorata:
 a) des parcelles construites ou aliénées lorsque le bien-fonds considéré a
@@ -1817,6 +1835,8 @@ l'article 113ebis al. 2 let. c.
 …
 5
 …
+2
+
 Art. 113ebis Exigibilité différée
 1
 L'imposition est différée dans les cas prévus par l'article 43 al. 1 let a à c
@@ -1828,16 +1848,7 @@ al. 2 let. b et c, le paiement de la taxe est également reporté pour l'ensembl
 du montant dû:
 a) si le potentiel de construction encore à disposition n'est utilisé que de
 manière négligeable;
-
-38
-
-Aménagement du territoire et constructions – L
-
-710.1
-
-b)
-
-si le permis de construire est octroyé pour une construction ou une installation qui est nécessaire à une exploitation agricole et prévue sur un
+b) si le permis de construire est octroyé pour une construction ou une installation qui est nécessaire à une exploitation agricole et prévue sur un
 bien-fonds assujetti à la législation sur le droit foncier rural;
 c) en cas d'aliénation d'une part de propriété par étages.
 3
@@ -1855,8 +1866,16 @@ au moment de la mise à l'enquête publique de la mesure d'aménagement si il
 ou elle a obtenu un permis de construire en application de l'article 91 al. 2.
 3
 S'il y a plusieurs débiteurs, ils sont solidairement responsables du paiement.
+
+38
+
+Aménagement du territoire et constructions – L
+
+710.1
+
+Les héritiers répondent solidairement de la taxe due par le défunt ou la dé funte, jusqu'à concurrence de leur part héréditaire.
 4
-Les héritiers répondent solidairement de la taxe due par le défunt ou la défunte, jusqu'à concurrence de leur part héréditaire.
+
 Art. 113f Perception
 1
 Le SCC est l'autorité de perception de la taxe sur la plus-value, y compris la
@@ -1875,20 +1894,12 @@ ou de la débitrice.
 Si le paiement de la taxe dans le délai prescrit devait avoir des conséquences très dures pour le débiteur ou la débitrice, l'autorité de perception
 peut accorder sur demande motivée un sursis ou la possibilité d'effectuer un
 versement par acomptes. L'intérêt moratoire reste dû.
-
-39
-
-Aménagement du territoire et constructions – L
-
-710.1
-
+2
 Le droit de percevoir la taxe se prescrit par cinq ans à compter de son exigi bilité, mais, dans tous les cas, au plus tard dix ans à compter de ce même
 jour. Pour la suspension et l'interruption de la prescription, l'article 151 al. 2
 et 3 LICD s'applique par analogie.
 3
 …
-2
-
 Art. 113g Hypothèque légale
 1
 Le paiement de la taxe due est garanti par une hypothèque légale (art. 73
@@ -1902,7 +1913,13 @@ Art. 113h Exemption
 1
 L'Etat, les communes et les associations de communes sont exempts de la
 taxe sur la plus-value.
-2
+
+39
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 Les autres corporations de droit public et les établissements de droit public
 dotés de la personnalité juridique qui sont propriétaires de terrains faisant
 l'objet d'une des mesures d'aménagement prévues à l'article 113a al. 2 sont
@@ -1915,6 +1932,8 @@ d) …
 L'augmentation de valeur d'un bien-fonds consécutive à l'une des mesures
 d'aménagement définies à l'article 113a al. 2 est exempte de la taxe sur la
 plus-value si elle représente un montant total inférieur à 20'000 francs.
+2
+
 2.7.2
 
 Expropriation
@@ -1922,13 +1941,6 @@ Expropriation
 Art. 114 Disposition générale
 1
 L'expropriation est régie par la loi sur l'expropriation, sous réserve des dispositions spéciales de la présente loi.
-
-40
-
-Aménagement du territoire et constructions – L
-
-710.1
-
 Art. 115 Dispense de payer l'indemnité
 1
 Dans le cas de l'article 47 al. 2, la commune n'est tenue de payer l'indemnité
@@ -1950,15 +1962,23 @@ installations servant à l'approvisionnement en eau et en énergie et aux
 télécommunications;
 4.
 infrastructures de mobilité, parcs, places publiques et fontaines;
+40
+
+Aménagement du territoire et constructions – L
+
 5.
+6.
+7.
+8.
+
+710.1
+
 installations publiques culturelles, de sport et de détente, pistes de ski et
 installations de remontée mécanique;
-6.
 ports et ports de petite batellerie;
-7.
 objets naturels mis sous protection;
-8.
 infrastructures de collecte des déchets animaux.
+
 Art. 117 Bâtiments, équipements et espaces d'utilité publique
 1
 Si, à l'expiration d'un délai de quinze ans dès l'approbation d'un plan, la collectivité publique n'a pas acquis les terrains réservés pour des bâtiments,
@@ -1971,16 +1991,8 @@ En ce cas, de même lorsque la collectivité publique renonce formellement
 au projet, le ou la propriétaire peut réclamer une indemnité, conformément
 aux règles sur l'expropriation matérielle, si la restriction lui a causé un dommage dans l'intervalle. Cette prétention se prescrit par un an dès l'entrée en
 vigueur de la modification du plan.
-
-41
-
-Aménagement du territoire et constructions – L
-
-710.1
-
-En cas d'expropriation formelle, le ou la juge tient compte, pour fixer l'indemnité, de tout dommage que la restriction a causé à l'exproprié-e dans l'intervalle.
 3
-
+En cas d'expropriation formelle, le ou la juge tient compte, pour fixer l'indemnité, de tout dommage que la restriction a causé à l'exproprié-e dans l'intervalle.
 Art. 118 Installations sur terrain privé
 1
 Les autorités cantonales et communales ont la faculté d'établir sur des terrains privés ou d'apposer sur des bâtiments particuliers des installations telles
@@ -1995,8 +2007,15 @@ propriétaire, le préfet statue à la demande de l'autorité.
 3
 Une indemnité n'est due qu'en cas de restrictions importantes à la jouissance
 de l'immeuble. En cas de litige, le ou la juge de l'expropriation statue.
+
+41
+
+Aménagement du territoire et constructions – L
+
 3
 3.1
+
+710.1
 
 Constructions
 Règles de construction
@@ -2017,13 +2036,6 @@ Art. 120 Réglementation communale
 Sous réserve des prescriptions et des notions définies par le droit cantonal
 en matière de construction, les communes peuvent édicter des règles de
 construction dans leur règlement.
-
-42
-
-Aménagement du territoire et constructions – L
-
-710.1
-
 Art. 121 Dangers naturels – Nouvelles constructions et installations
 1
 Aucune construction ou installation ne peut être édifiée sur un terrain exposé à un danger élevé, à moins qu'elle ne soit imposée par sa destination et ne
@@ -2039,13 +2051,24 @@ Les constructions et installations existantes qui sont exposées à un danger
 élevé ne peuvent faire l'objet que de mesures d'entretien. Selon l'importance
 du risque, des travaux de transformation et des objets de minime importance
 peuvent être autorisés.
-Art. 123 Dangers naturels – Fardeau de la preuve et non-indemnisation
-1
+Art. 123
+
+Dangers naturels – Fardeau de la preuve et non-indemnisation
+
 En cas de contestation sur l'existence d'un danger, le fardeau de la preuve
 incombe à l'Etat jusqu'à l'approbation des mesures de planification transposant les cartes de danger dans le plan d'aménagement local.
-2
+1
+
+42
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 La non-constructibilité d'un terrain menacé par les dangers naturels ou les
 restrictions qui lui sont imposées ne donnent pas droit à indemnité.
+2
+
 Art. 124 Ordre des constructions
 1
 Dans l'ordre non contigu, les constructions et installations sont implantées
@@ -2061,12 +2084,6 @@ général de qualité soit atteint.
 Art. 126 Utilisation rationnelle et économe de l'énergie
 1
 Les constructions et installations doivent être conçues, exploitées et entretenues conformément aux prescriptions de la législation sur l'énergie.
-43
-
-Aménagement du territoire et constructions – L
-
-710.1
-
 Art. 127 Sécurité parasismique
 1
 Les nouvelles constructions et installations doivent respecter les normes des
@@ -2086,6 +2103,13 @@ par rapport à leur but, de sorte que les personnes, les animaux et les choses n
 soient pas mis en danger.
 2
 Les constructions et installations doivent satisfaire durablement aux exigences en matière de sécurité et de protection de la santé.
+
+43
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 Art. 129 Accès pour les personnes handicapées
 1
 En cas de construction ou de rénovation des bâtiments mentionnés ci-après,
@@ -2103,13 +2127,6 @@ trois niveaux habitables doivent être conçus conformément aux principes des
 logements sans barrière et adaptables.
 3
 Pour le surplus, les prescriptions de la loi fédérale sur l'élimination des inégalités frappant les personnes handicapées sont réservées.
-
-44
-
-Aménagement du territoire et constructions – L
-
-710.1
-
 Art. 130
 
 Indices bruts d'utilisation du sol, de masse, d'occupation du sol,
@@ -2135,8 +2152,14 @@ Art. 132 Règles sur les distances – A la limite
 Dans l'ordre non contigu, la distance minimale d'un bâtiment à la limite d'un
 fonds est au moins égale à la moitié de la hauteur totale du bâtiment, mais au
 minimum de 4 mètres.
-2
-La distance minimale d'un bâtiment à la limite d'un fonds situé en zone vinicole est fixée de telle sorte que l'implantation du bâtiment ne porte pas préju dice à la surface viticole.
+
+44
+
+Aménagement du territoire et constructions – L
+
+710.1
+
+La distance minimale d'un bâtiment à la limite d'un fonds situé en zone vinicole est fixée de telle sorte que l'implantation du bâtiment ne porte pas préjudice à la surface viticole.
 3
 Le Conseil d'Etat peut autoriser la construction à des distances inférieures
 ou en limite de propriété d'annexes, de petites constructions, de constructions
@@ -2144,6 +2167,8 @@ souterraines ou de constructions en sous-sol.
 4
 Le Conseil d'Etat fixe les cas dans lesquels la distance à la limite doit être
 augmentée.
+2
+
 Art. 133 Règles sur les distances – Convention dérogatoire
 1
 Les propriétaires peuvent convenir, par écrit, de déroger aux prescriptions
@@ -2151,19 +2176,11 @@ sur les distances par rapport aux limites de leurs fonds.
 Art. 134 Règles sur les distances – Règles particulières sur les distances
 1
 Les prescriptions sur les distances de la législation spéciale sont réservées.
-
-45
-
-Aménagement du territoire et constructions – L
-
-710.1
-
+2
 Les distances minimales à respecter entre les constructions et les installations de transport existantes ou prévues, les eaux publiques, les forêts, les limites de fonds et les points de vue peuvent également être réglées dans un
 plan d'affectation des zones ou un plan d'aménagement de détail au moyen
 d'alignements. Les alignements ont la priorité sur toutes les autres prescriptions sur les distances. Les alignements obligatoires prescrivent l'édification
 des constructions sur l'alignement.
-2
-
 3.2
 3.2.1
 
@@ -2178,11 +2195,19 @@ modification sensible à l'aspect du terrain, en chargeant les réseaux d'équip
 2
 L'obligation du permis s'étend également aux changements d'affectation de
 locaux, aux remblais et déblais, à la démolition de constructions et installations et à l'exploitation de matériaux.
-3
+
+45
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 Ne sont pas soumises à l'obligation de permis les constructions et installations concernant notamment les routes et les améliorations foncières approuvées conformément à la législation spéciale à la suite d'une procédure d'enquête et d'opposition. Pour le surplus, le règlement d'exécution définit les objets dispensés de l'obligation de permis.
 4
 Lorsqu'il s'agit de projets de grande envergure, la commune peut exiger du
 maître de l'ouvrage des justifications ou des garanties financières.
+3
+
 Art. 135a Demandes
 1
 La demande de permis de construire, de démolir ou d'implantation, ainsi que
@@ -2193,20 +2218,12 @@ Les autorités administratives ont l'obligation de traiter ces demandes au
 moyen de l'application pour la gestion de la procédure de permis de
 construire. Sur demande motivée, d'autres autorités ou organes intéressés
 peuvent être autorisés à utiliser l'application.
-
-46
-
-Aménagement du territoire et constructions – L
-
-710.1
-
+3
 Le Conseil d'Etat détermine les conditions auxquelles une autorité administrative effectue, exceptionnellement et contre émolument, la saisie et la numérisation de la demande de permis de construire en lieu et place du requérant ou de la requérante.
 4
 Le Conseil d'Etat peut exiger le dépôt de dossiers papier en nombre suffisant.
 5
 Les citoyens et citoyennes ont la possibilité d'accéder à distance aux dossiers électroniques d'enquête publique.
-3
-
 Art. 135b Application pour la gestion de la procédure de permis de
 construire
 1
@@ -2219,6 +2236,13 @@ Art. 136 Autorisation spéciale
 Les constructions et installations sises hors de la zone à bâtir sont soumises
 à une autorisation spéciale de la Direction, délivrée lors de la procédure de
 permis de construire.
+
+46
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 Art. 137 Demande préalable
 1
 Tout projet de construction peut faire l'objet d'une demande préalable ayant
@@ -2231,14 +2255,7 @@ Pour tout projet de construction qui a trait à un bien culturel protégé ou re
 éventuelle d'éléments à protéger ou de la nécessité de faire des fouilles archéologiques.
 2
 L'Etat prend en charge les frais des travaux qu'il ordonne.
-
-47
-
-Aménagement du territoire et constructions – L
-
 3.2.2
-
-710.1
 
 Permis de construire
 
@@ -2264,8 +2281,16 @@ par le dépôt d'un mémoire motivé auprès du secrétariat communal. L'article
 Lorsqu'un projet d'utilité publique au sens de l'article 116 est envisagé sur le
 bien-fonds d'autrui sans l'accord de ce dernier, le préfet se prononce, dans sa
 décision, sur l'utilité publique et l'intérêt public prépondérant de l'ouvrage.
-5
+
+47
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 Le Conseil d'Etat fixe, dans le règlement d'exécution, la procédure de permis de construire.
+5
+
 Art. 141 Recours
 1
 Les décisions du préfet statuant sur les demandes de permis et sur les oppositions sont sujettes à recours au Tribunal cantonal.
@@ -2277,16 +2302,9 @@ Les décisions du conseil communal portant sur des constructions ou installation
 4
 Ont qualité pour recourir les requérants, les opposants, la commune, lorsqu'elle intervient comme autorité de préavis, ainsi que les autorités qui y sont
 habilitées par la loi.
-48
-
-Aménagement du territoire et constructions – L
-
-710.1
-
+5
 Le recours n'a pas d'effet suspensif, mais celui-ci peut être ordonné d'office
 ou sur requête.
-5
-
 Art. 142 Sûretés
 1
 Lorsque l'effet suspensif est ordonné sur requête d'un recourant ou d'une recourante contre une décision préfectorale sur une demande de permis, celuilà ou celle-là peut être astreint-e à fournir des sûretés pour les frais de procédure et pour une éventuelle indemnité de partie.
@@ -2302,6 +2320,13 @@ Le recourant ou la recourante est tenu-e de réparer le préjudice causé par
 l'effet suspensif s'il ou si elle a agi par dol ou par négligence grave.
 2
 L'action en dommages-intérêts est intentée devant le ou la juge civil-e.
+
+48
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 Art. 144 Début anticipé des travaux
 1
 Exceptionnellement, l'autorité compétente pour délivrer le permis peut autoriser le début anticipé des travaux, aux conditions fixées dans le règlement
@@ -2319,13 +2344,6 @@ Un permis de construire peut être révoqué par l'autorité qui l'a accordé si
 intérêt public prépondérant le justifie.
 2
 Le droit à indemnisation est réservé.
-
-49
-
-Aménagement du territoire et constructions – L
-
-710.1
-
 Art. 147 Dérogations – Compétences
 1
 La compétence pour accorder des dérogations appartient à l'autorité compétente pour délivrer le permis de construire.
@@ -2349,7 +2367,14 @@ réaliser une construction ou une installation qui cause un préjudice important
 aux propriétaires voisins, ceux-ci peuvent lui réclamer une indemnité.
 2
 A défaut d'entente, l'indemnité est fixée par le ou la juge de l'expropriation.
+
+49
+
+Aménagement du territoire et constructions – L
+
 3.2.3
+
+710.1
 
 Permis de démolir
 
@@ -2371,13 +2396,7 @@ Lorsque la démolition d'une construction est préjudiciable à son environnemen
 projet de construction et de garanties financières pour sa réalisation.
 2
 L'article 172 est réservé.
-50
-
-Aménagement du territoire et constructions – L
-
 3.2.4
-
-710.1
 
 Permis d'implantation
 
@@ -2397,16 +2416,25 @@ permis de construire.
 3
 La demande de permis de construire ne peut pas faire l'objet d'opposition
 sur les points déjà réglés lors de l'octroi du permis d'implantation.
-3.3 Exploitation de matériaux
+
+50
+
+Aménagement du territoire et constructions – L
+
+3.3
+
+710.1
+
+Exploitation de matériaux
+
 Art. 154 Conditions préalables
 1
 La création d'une nouvelle zone d'exploitation de matériaux et de décharges
 ou la modification d'une telle zone est subordonnée au dépôt simultané d'un
 permis de construire.
+2
 L'ouverture ou l'extension d'une exploitation de matériaux doit être justifiée
 par un besoin tant de la région que de l'exploitant ou l'exploitante.
-2
-
 Art. 155 Autorisation d'exploitation – Principes
 1
 Sont soumis à une autorisation d'exploitation délivrée par la Direction lors
@@ -2417,22 +2445,14 @@ c) l'extension ou la modification du périmètre ou des profils d'une exploitati
 d) les décharges et les remblais de plus de 20'000 m³.
 2
 Les dispositions de la législation spéciale en matière de déchets sont réservées.
+3
 L'autorisation d'exploitation est en principe délivrée en même temps qu'est
 octroyé le permis de construire.
-3
-
-51
-
-Aménagement du territoire et constructions – L
-
-710.1
-
+4
 La durée de validité d'une autorisation est fixée en fonction des étapes d'exploitation définies dans le permis de construire.
 5
 Une autorisation ne peut être délivrée que si les conditions du permis sont
 respectées.
-4
-
 Art. 156 Autorisation d'exploitation – Adaptation et révocation
 1
 La Direction peut modifier l'autorisation d'exploitation en cas de changement notable des circonstances, notamment en vue d'adapter les conditions
@@ -2440,6 +2460,13 @@ d'exploitation au droit en vigueur.
 2
 La Direction peut révoquer l'autorisation d'exploitation en cas de non-respect des conditions du permis ou si un intérêt public prépondérant le justifie.
 L'article 146 al. 2 est applicable.
+
+51
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 Art. 157 Transfert du permis et de l'autorisation d'exploitation
 1
 En cas de changement d'exploitant, le nouvel exploitant ou la nouvelle exploitante requiert respectivement du préfet et de la Direction le transfert du
@@ -2464,13 +2491,6 @@ d'autorisation d'exploitation.
 2
 Elles sont libérées une fois que l'exploitant ou l'exploitante a exécuté ses
 obligations.
-
-52
-
-Aménagement du territoire et constructions – L
-
-710.1
-
 Art. 160 Garanties financières – Assurance-responsabilité civile
 1
 Les exploitants et exploitantes et le ou la propriétaire sont tenus de contracter une assurance suffisante pour couvrir les risques découlant de leur responsabilité civile.
@@ -2483,6 +2503,13 @@ La commune peut exiger le paiement d'une contribution aux frais d'entretien
 et de remise en état des routes communales provoqués par l'exploitation.
 2
 Elle peut également exiger des sûretés pour en garantir le paiement.
+
+52
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 Art. 162 Rapport annuel d'exploitation
 1
 L'état de l'exploitation fait l'objet d'un rapport annuel de la part de l'exploitant ou de l'exploitante à l'intention du Service.
@@ -2510,6 +2537,19 @@ le préfet.
 Les organes qui ont été appelés à donner un préavis ont aussi la faculté
 d'exercer cette surveillance; le cas échéant, ils requièrent l'intervention de la
 commune ou du préfet.
+3
+Le préfet s'assure de la bonne exécution par les communes de leurs tâches
+de contrôle. Au besoin, il demande la collaboration des services et organes de
+l'Etat concernés.
+Art. 166 Certificat de conformité
+1
+Le certificat de conformité, établi par le maître de l'ouvrage avec le
+concours d'une personne qualifiée au sens de l'article 8, atteste que l'ouvrage
+est conforme aux plans approuvés et aux conditions d'octroi du permis.
+2
+Ce certificat doit être accompagné d'une déclaration d'un ou d'une ingénieur-e géomètre breveté-e attestant que l'ouvrage est construit conformément
+au plan de situation et que l'abornement et les points fixes de mensuration ont
+été, le cas échéant, remis en état.
 
 53
 
@@ -2517,20 +2557,6 @@ Aménagement du territoire et constructions – L
 
 710.1
 
-Le préfet s'assure de la bonne exécution par les communes de leurs tâches
-de contrôle. Au besoin, il demande la collaboration des services et organes de
-l'Etat concernés.
-3
-
-Art. 166 Certificat de conformité
-1
-Le certificat de conformité, établi par le maître de l'ouvrage avec le
-concours d'une personne qualifiée au sens de l'article 8, atteste que l'ouvrage
-est conforme aux plans approuvés et aux conditions d'octroi du permis.
-2
-Ce certificat doit être accompagné d'une déclaration d'un ou d'une géomètre
-breveté-e attestant que l'ouvrage est construit conformément au plan de situation et que l'abornement et les points fixes de mensuration ont été, le cas
-échéant, remis en état.
 Art. 167 Travaux non conformes
 1
 Lorsque le ou la propriétaire exécute des travaux sans permis ou en violation des plans, des conditions du permis ou d'une mesure de protection, le
@@ -2559,16 +2585,8 @@ neuf, transformé ou rénové ne peuvent être occupés avant qu'un permis n'ait
 Le permis peut être délivré de façon provisoire si les travaux intérieurs et
 extérieurs sont suffisamment avancés pour sauvegarder la sécurité et la santé
 des habitants et si les équipements nécessaires sont réalisés.
-
-54
-
-Aménagement du territoire et constructions – L
-
-710.1
-
-La commune ou le préfet peut retirer le permis lorsque les locaux ne remplissent pas les conditions de sécurité et d'hygiène.
 3
-
+La commune ou le préfet peut retirer le permis lorsque les locaux ne remplissent pas les conditions de sécurité et d'hygiène.
 Art. 169 Obligation d'entretien
 1
 Les immeubles construits ou non construits doivent être entretenus par leurs
@@ -2576,6 +2594,13 @@ propriétaires afin d'assurer la sécurité et la salubrité publiques.
 2
 Les bâtiments mis sous protection doivent être entretenus de manière que la
 conservation des éléments à protéger soit assurée.
+
+54
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 Art. 170 Mesures de police
 1
 Si des raisons de sécurité, de salubrité ou de protection des biens culturels
@@ -2607,18 +2632,18 @@ Le montant des frais selon le décompte final peut faire l'objet d'un recours
 limité à l'arbitraire.
 4
 Les frais d'exécution par substitution sont garantis par une hypothèque légale (art. 73 LACC).
+Art. 172 Reconstruction pour raison d'urbanisme
+1
+Lorsqu'un bâtiment qui s'insère dans un ordre contigu est démoli ou détruit
+par un incendie ou par une autre cause, il doit être reconstruit si des raisons
+d'urbanisme l'exigent. La commune détermine dans sa réglementation les secteurs concernés et les conditions de reconstruction.
+
 55
 
 Aménagement du territoire et constructions – L
 
 710.1
 
-Art. 172 Reconstruction pour raison d'urbanisme
-1
-Lorsqu'un bâtiment qui s'insère dans un ordre contigu est démoli ou détruit
-par un incendie ou par une autre cause, il doit être reconstruit si des raisons
-d'urbanisme l'exigent. La commune détermine dans sa réglementation les secteurs concernés et les conditions de reconstruction.
-2
 Si le ou la propriétaire n'a pas déposé un projet de construction dans les
 deux ans dès la démolition ou la destruction, la commune peut, après lui
 avoir donné un dernier avis et si des raisons d'urbanisme l'imposent, engager
@@ -2628,6 +2653,8 @@ La commune peut, si des raisons d'urbanisme l'exigent, procéder de la
 même manière lorsqu'un ou une propriétaire n'a pas terminé une construction
 conformément aux plans approuvés, dans un délai de trois ans dès l'octroi du
 permis.
+2
+
 3.5
 
 Dispositions pénales
@@ -2653,22 +2680,22 @@ c) travaux illicites réalisés sur des bâtiments protégés ou recensés.
 La confiscation des valeurs patrimoniales résultant d'une infraction mentionnée aux alinéas 1 et 2 ou une créance compensatrice de l'Etat pour un
 montant équivalent peut être prononcée. Les dispositions du code pénal
 suisse sont applicables par analogie.
+4
+La peine est prononcée par le préfet conformément à la loi sur la justice.
+5
+Si l'infraction a été commise par une personne morale, une société en nom
+collectif ou en commandite, les sanctions pénales peuvent s'appliquer soit à la
+personne morale ou à la société, soit aux personnes qui ont agi ou auraient dû
+agir pour elle.
 56
 
 Aménagement du territoire et constructions – L
 
 710.1
 
-La peine est prononcée par le préfet conformément à la loi sur la justice.
-Si l'infraction a été commise par une personne morale, une société en nom
-collectif ou en commandite, les sanctions pénales peuvent s'appliquer soit à la
-personne morale ou à la société, soit aux personnes qui ont agi ou auraient dû
-agir pour elle.
-6
 L'action pénale se prescrit par cinq ans à partir du moment où l'infraction a
 été commise.
-4
-5
+6
 
 4
 4.1
@@ -2770,7 +2797,7 @@ sont les propriétaires des biens-fonds au moment de la mise à l'enquête publi
 vigueur de la modification du 15 décembre 2022 de la présente loi et qu'un
 acte d'aliénation a été conclu avant cette date.
 4
-Les articles 113b al. 2a, 113d al. 1 et 1a, 113dbis, 113e al. 1 et 2, 113ebis et
+Les articles 113b al. 2a, 113d al. 1 et 1a, 113d bis, 113e al. 1 et 2, 113ebis et
 113f sont également applicables aux biens-fonds ayant fait l'objet d'une mesure d'aménagement au sens de l'alinéa 1.
 4.2
 
@@ -3456,6 +3483,17 @@ Elément touché
 25.05.2023
 25.05.2023
 25.08.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
 
 Art. 113h al. 2, a)
 Art. 113h al. 2, b)
@@ -3465,6 +3503,17 @@ Art. 178d
 Art. 77 al. 2
 Art. 86 al. 1a
 Art. 113b al. 2b
+Section 2.6
+Art. 105 al. 1
+Art. 105 al. 3
+Art. 106
+Art. 106 al. 1
+Art. 106 al. 2
+Art. 106 al. 3
+Art. 109 al. 2
+Art. 111
+Art. 111 al. 1
+Art. 166 al. 2
 
 Type de
 modification
@@ -3475,6 +3524,17 @@ abrogé
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
 modifié
 
 Entrée en
@@ -3487,6 +3547,17 @@ vigueur
 01.10.2023
 01.10.2023
 01.10.2023
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
 
 Source (ROF depuis 2002)
 
@@ -3516,17 +3587,6 @@ vigueur
 01.01.2019
 01.01.2014
 01.01.2018
-01.01.2018
-01.01.2023
-01.01.2014
-01.01.2014
-01.10.2023
-01.01.2018
-01.10.2023
-01.01.2023
-01.01.2023
-01.01.2012
-01.01.2013
 
 Source (ROF depuis 2002)
 
@@ -3538,6 +3598,17 @@ Source (ROF depuis 2002)
 2023_045
 2023_045
 2023_115
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
 
 Tableau des modifications – Par article
 Elément touché
@@ -3565,17 +3636,6 @@ Art. 47
 Art. 47
 Art. 59
 Art. 63a
-Art. 64
-Art. 67 al. 5
-Art. 72
-Art. 75
-Art. 77 al. 2
-Art. 83
-Art. 86 al. 1a
-Art. 97 al. 1
-Art. 99 al. 1
-Art. 103
-Art. 103
 
 Type de
 modification
@@ -3603,17 +3663,6 @@ modifié
 titre modifié
 modifié
 introduit
-modifié
-introduit
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
 
 Adoption
 02.12.2008
@@ -3640,17 +3689,6 @@ Adoption
 21.06.2018
 12.09.2012
 15.03.2016
-15.03.2016
-05.11.2021
-12.09.2012
-12.09.2012
-25.05.2023
-15.03.2016
-25.05.2023
-05.11.2021
-05.11.2021
-08.09.2011
-10.02.2012
 
 64
 
@@ -3678,24 +3716,34 @@ Adoption
 2018_045
 2012_084
 2016_050
-2016_050
-2021_147
-2012_084
-2012_084
-2023_045
-2016_050
-2023_045
-2021_147
-2021_147
-2011_107
-2012_016
 
 710.1
 
 Aménagement du territoire et constructions – L
 Elément touché
+Art. 64
+Art. 67 al. 5
+Art. 72
+Art. 75
+Art. 77 al. 2
+Art. 83
+Art. 86 al. 1a
+Art. 97 al. 1
+Art. 99 al. 1
+Art. 103
+Art. 103
+Section 2.6
+Art. 105 al. 1
+Art. 105 al. 3
+Art. 106
+Art. 106 al. 1
+Art. 106 al. 2
+Art. 106 al. 3
 Art. 108
 Art. 108
+Art. 109 al. 2
+Art. 111
+Art. 111 al. 1
 Section 2.7
 Section 2.7.1
 Art. 113a
@@ -3724,31 +3772,31 @@ Art. 113d al. 2
 Art. 113dbis
 Art. 113e
 Art. 113e
-Art. 113e al. 1, a)
-Art. 113e al. 2
-Art. 113e al. 2, a)
-Art. 113e al. 2, b)
-Art. 113e al. 3
-Art. 113e al. 4
-Art. 113e al. 5
-Art. 113ebis
-Art. 113eter
-Art. 113f
-Art. 113f al. 1
-Art. 113f al. 1a
-Art. 113f al. 1b
-Art. 113f al. 1c
-Art. 113f al. 3
-Art. 113g
-Art. 113g al. 2
-Art. 113g al. 3
-Art. 113h
-Art. 113h al. 1
-Art. 113h al. 2
 
 Type de
 modification
 modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
 modifié
 modifié
 introduit
@@ -3777,32 +3825,32 @@ introduit
 abrogé
 introduit
 introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-abrogé
-abrogé
-abrogé
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-abrogé
-introduit
-modifié
-modifié
-introduit
-modifié
 modifié
 
 Adoption
+15.03.2016
+05.11.2021
+12.09.2012
+12.09.2012
+25.05.2023
+15.03.2016
+25.05.2023
+05.11.2021
+05.11.2021
 08.09.2011
 10.02.2012
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+08.09.2011
+10.02.2012
+24.11.2023
+24.11.2023
+24.11.2023
 15.03.2016
 15.03.2016
 15.03.2016
@@ -3831,34 +3879,34 @@ Adoption
 15.12.2022
 15.03.2016
 06.05.2016
-15.12.2022
-15.12.2022
-15.12.2022
-15.12.2022
-15.12.2022
-15.12.2022
-15.12.2022
-15.12.2022
-15.12.2022
-15.03.2016
-15.12.2022
-15.12.2022
-15.12.2022
-15.12.2022
-15.12.2022
-15.03.2016
-15.12.2022
-15.12.2022
-15.03.2016
-15.12.2022
-15.12.2022
 
 65
 
 Entrée en
 vigueur
+01.01.2018
+01.01.2023
+01.01.2014
+01.01.2014
+01.10.2023
+01.01.2018
+01.10.2023
+01.01.2023
+01.01.2023
 01.01.2012
 01.01.2013
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.01.2012
+01.01.2013
+01.03.2024
+01.03.2024
+01.03.2024
 01.01.2018
 01.01.2018
 01.01.2018
@@ -3887,31 +3935,31 @@ vigueur
 01.10.2023
 01.01.2018
 01.01.2018
-01.10.2023
-01.10.2023
-01.10.2023
-01.10.2023
-01.10.2023
-01.10.2023
-01.10.2023
-01.10.2023
-01.10.2023
-01.01.2018
-01.10.2023
-01.10.2023
-01.10.2023
-01.10.2023
-01.10.2023
-01.01.2018
-01.10.2023
-01.10.2023
-01.01.2018
-01.10.2023
-01.10.2023
 
 Source (ROF depuis 2002)
+2016_050
+2021_147
+2012_084
+2012_084
+2023_045
+2016_050
+2023_045
+2021_147
+2021_147
 2011_107
 2012_016
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2011_107
+2012_016
+2023_113
+2023_113
+2023_113
 2016_050
 2016_050
 2016_050
@@ -3940,32 +3988,32 @@ Source (ROF depuis 2002)
 2022_144
 2016_050
 2016_050a
-2022_144
-2022_144
-2022_144
-2022_144
-2022_144
-2022_144
-2022_144
-2022_144
-2022_144
-2016_050
-2022_144
-2022_144
-2022_144
-2022_144
-2022_144
-2016_050
-2022_144
-2022_144
-2016_050
-2022_144
-2022_144
 
 710.1
 
 Aménagement du territoire et constructions – L
 Elément touché
+Art. 113e al. 1, a)
+Art. 113e al. 2
+Art. 113e al. 2, a)
+Art. 113e al. 2, b)
+Art. 113e al. 3
+Art. 113e al. 4
+Art. 113e al. 5
+Art. 113ebis
+Art. 113eter
+Art. 113f
+Art. 113f al. 1
+Art. 113f al. 1a
+Art. 113f al. 1b
+Art. 113f al. 1c
+Art. 113f al. 3
+Art. 113g
+Art. 113g al. 2
+Art. 113g al. 3
+Art. 113h
+Art. 113h al. 1
+Art. 113h al. 2
 Art. 113h al. 2, a)
 Art. 113h al. 2, b)
 Art. 113h al. 2, c)
@@ -3980,6 +4028,7 @@ Art. 135b
 Art. 140
 Art. 142
 Art. 143
+Art. 166 al. 2
 Art. 171
 Art. 171
 Art. 173
@@ -3991,6 +4040,27 @@ Art. A1-1
 
 Type de
 modification
+modifié
+modifié
+introduit
+introduit
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+abrogé
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
 abrogé
 abrogé
 abrogé
@@ -4002,6 +4072,7 @@ modifié
 modifié
 introduit
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -4019,6 +4090,27 @@ Adoption
 15.12.2022
 15.12.2022
 15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.03.2016
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.03.2016
+15.12.2022
+15.12.2022
+15.03.2016
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
 15.03.2016
 18.12.2009
 05.11.2021
@@ -4029,6 +4121,7 @@ Adoption
 12.09.2012
 31.05.2010
 31.05.2010
+24.11.2023
 08.09.2011
 10.02.2012
 31.05.2010
@@ -4046,6 +4139,27 @@ vigueur
 01.10.2023
 01.10.2023
 01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.01.2018
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.01.2018
+01.10.2023
+01.10.2023
+01.01.2018
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
 01.01.2018
 01.01.2011
 01.01.2023
@@ -4056,6 +4170,7 @@ vigueur
 01.01.2014
 01.01.2011
 01.01.2011
+01.03.2024
 01.01.2012
 01.01.2013
 01.01.2011
@@ -4070,6 +4185,27 @@ Source (ROF depuis 2002)
 2022_144
 2022_144
 2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2016_050
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2016_050
+2022_144
+2022_144
+2016_050
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
 2016_050
 2010_004
 2021_147
@@ -4080,6 +4216,7 @@ Source (ROF depuis 2002)
 2012_084
 2010_066
 2010_066
+2023_113
 2011_107
 2012_016
 2010_066

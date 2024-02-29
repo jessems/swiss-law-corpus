@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "710.1"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/234762/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/259682/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6073"
 format: "pdf"
 ---
 
 710.1
 Raumplanungs- und Baugesetz (RPBG)
-vom 02.12.2008 (Fassung in Kraft getreten am 01.10.2023)
+vom 02.12.2008 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 22. Juni 1979 über die Raumplanung;
@@ -193,7 +193,10 @@ d) Sie sorgt für die interkantonale Koordination im Bereich der Raumplanung.
 
 Raumplanungs- und Baugesetz
 
-2.2.2 Kantonaler Richtplan
+2.2.2
+
+Kantonaler Richtplan
+
 Art. 13
 Definition
 1
@@ -265,7 +268,10 @@ Nachführung und Revision des kantonalen Richtplans
 Dem Grossen Rat wird alle 5 Jahre ein Bericht über den Stand der Kantonalplanung vorgelegt.
 2
 Der kantonale Richtplan wird alle 10 Jahre umfassend überprüft.
-2.2.3 Kantonale Nutzungspläne
+2.2.3
+
+Kantonale Nutzungspläne
+
 Art. 20
 Ziele
 1
@@ -333,6 +339,7 @@ Planungsregion
 Die Planungsregion ist ein Gebiet, das eine gewisse geografische,
 wirtschaftliche oder kulturelle Einheit darstellt. Sie vereinigt Gemeinden mit
 gemeinsamen Interessen und umfasst mindestens ein regionales oder kantonales Zentrum.
+
 7
 
 710.1
@@ -528,7 +535,10 @@ c) die Vorschriften zum Zonennutzungsplan;
 d) allfällige Detailbebauungspläne.
 2
 Ein mit dem Bundesrecht im Einklang stehender erläuternder Bericht begleitet den Zonennutzungsplan und seine Vorschriften.
-2.4.2.2 Richtplandossier
+2.4.2.2
+
+Richtplandossier
+
 Art. 40
 Definition und Inhalt
 1
@@ -592,7 +602,10 @@ Die Flächen ohne Nutzung umfassen die Grundstücke, die nicht einer Nutzung gem
 
 Raumplanungs- und Baugesetz
 
-2.4.2.3.1 Bau- und Spezialzonen
+2.4.2.3.1
+
+Bau- und Spezialzonen
+
 Art. 44
 
 ...
@@ -664,9 +677,7 @@ Art. 47
 Verzicht auf eine Auszonung
 1
 Die Grundeigentümerschaft kann innerhalb von 30 Tagen ab Rechtskraft
-des Entscheids zur Auszonung ihres Baugrundstücks in eine unbebaubare
-Zone beim Enteignungsgericht ein allfälliges Entschädigungsgesuch wegen
-materieller Enteignung einreichen.
+des Entscheids zur Auszonung ihres Baugrundstücks in eine unbebaubare Zone beim Enteignungsgericht ein allfälliges Entschädigungsgesuch wegen materieller Enteignung einreichen.
 2
 Wenn die Gemeinde gerichtlich verpflichtet wird, die Eigentümerschaft wegen materieller Enteignung zu entschädigen, so kann sie nach Anhören der
 betroffenen Eigentümerschaft die Auszonung widerrufen und die Wiedereinzonung in die vorherige Zone verfügen. Im Übrigen ist Artikel 115 anwendbar.
@@ -773,6 +784,7 @@ in den Ortschaften, schützen Aussichtspunkte und ihre charakteristische Erschei
 2
 Es sind nur Bauten und Anlagen zulässig, die mit dem Charakter der Zone
 vereinbar sind.
+
 16
 
 710.1
@@ -808,7 +820,10 @@ Das Gemeinwesen ist nicht verpflichtet, die Kosten für den Bau, den
 Betrieb und den Unterhalt von zusätzlichen Erschliessungsanlagen für derartige Perimeter zu tragen.
 3
 Der Staatsrat legt fest, nach welchen Kriterien solche Perimeter ausgeschieden werden können.
-2.4.2.3.3 Schutzzonen
+2.4.2.3.3
+
+Schutzzonen
+
 Art. 59
 1
 Schutzzonen werden ausgeschieden, um einem überwiegenden öffentlichen
@@ -818,6 +833,7 @@ Die Schutzzonen bezwecken namentlich den Schutz von:
 a) Bauten und Ortsbildern sowie von historischen oder archäologischen
 Stätten, die für die Gemeinschaft als Zeugen geistiger Tätigkeit, künstlerischen Schaffens und des gesellschaftlichen Lebens eine besondere
 Bedeutung aufweisen;
+
 17
 
 710.1
@@ -1085,7 +1101,7 @@ die Gemeinde sie dem Amt zur Prüfung.
 2
 Änderungen des Zonennutzungsplans, die lediglich aus ein- oder mehrmaligem Abtausch innerhalb des Siedlungsgebiets bestehen, sind von der Vorprüfung befreit. Als Abtausch gilt die gleichzeitige Ein- und Auszonung von
 Abschnitten der Bauzone mit gleicher Nutzung, gleichwertiger Fläche und
-Lage in einem gleichen geografischen Bereich. Der Staatsrat legt die Kriterien fest, die der Bereich erfüllen muss, in dem ein solcher Abtausch durchgeführt wird.
+Lage in einem gleichen geografischen Bereich. Der Staatsrat legt die Kriteri en fest, die der Bereich erfüllen muss, in dem ein solcher Abtausch durchgeführt wird.
 
 3)
 
@@ -1296,8 +1312,11 @@ einen Detailbebauungsplan zu erstellen beabsichtigt.
 Die Unterbrechung des Verfahrens darf nicht länger als 2 Jahre dauern. Hat
 bis zum Ablauf dieser Frist keine öffentliche Auflage stattgefunden, so wird
 das Verfahren wieder fortgesetzt. Die Unterbrechung des Verfahrens begründet keinen Entschädigungsanspruch.
-2.5 Erschliessung, finanzielle Beteiligung der Grundeigentümerschaft
+2.5
+
+Erschliessung, finanzielle Beteiligung der Grundeigentümerschaft
 und Erschliessungsanspruch
+
 2.5.1
 2.5.1.1
 
@@ -1339,7 +1358,10 @@ Erschlossenes Gebiet
 Land gilt als erschlossen, wenn die für die betreffende Nutzungszone erforderliche Erschliessung so weit realisiert ist, dass für die vorgesehenen Bauten
 und Anlagen lediglich noch die Anschlüsse erstellt werden müssen, um deren
 Benutzung zu ermöglichen.
-2.5.1.2 Bau und Unterhalt
+2.5.1.2
+
+Bau und Unterhalt
+
 Art. 96
 Groberschliessung
 1
@@ -1450,27 +1472,28 @@ Gemeinde ist fällig, sobald die Erschliessungsanlagen verwirklicht sind.
 
 Raumplanungs- und Baugesetz
 
-2.6 Baulandumlegung und Grenzbereinigung
+2.6
+
+Baulandumlegung und Grenzänderung
+
 Art. 105 Zweck
 1
-Mit der Baulandumlegung und der Grenzbereinigung soll die bestehende
-Parzellenordnung so auf den Ortsplan abgestimmt werden, dass sich die
-Grundstücke in Lage, Form und Grösse für eine recht- und zweckmässige
-bauliche Nutzung eignen.
+Mit der Baulandumlegung und der Grenzänderung soll die bestehende Parzellenordnung so auf den Ortsplan abgestimmt werden, dass sich die Grundstücke in Lage, Form und Grösse für eine recht- und zweckmässige bauliche
+Nutzung eignen.
 2
 Zusätzlich zur Bildung geeigneter Bauparzellen kann eine Baulandumlegung dazu dienen, ein Quartier neu zu gliedern und zu sanieren, Land und erforderliche Rechte für die Erschliessung von Quartieren und anderen im öffentlichen Interesse stehenden Bauwerken sicherzustellen und die Ausführung der Erschliessung zu gewährleisten.
 3
-Die für die Baulandumlegung oder Grenzbereinigung erforderlichen Grundstücksübertragungen sind von den Handänderungssteuern befreit.
-Art. 106 Freiwillige Parzellenumlegung und Grenzbereinigung
+Die für die Baulandumlegung oder Grenzänderung erforderlichen Grundstücksübertragungen sind von den Handänderungssteuern befreit.
+Art. 106 Freiwillige Parzellenumlegung und Grenzänderung
 1
-Mehrere Grundeigentümerinnen und -eigentümer können schriftlich vereinbaren, eine Parzellenumlegung oder eine Grenzbereinigung vorzunehmen.
-Sie bezeichnen eine patentierte Geometerin bzw. einen patentierten Geometer
-und, wenn nötig, die Unternehmensdirektion sowie Fachpersonen.
+Mehrere Grundeigentümerinnen und -eigentümer können schriftlich vereinbaren, eine Parzellenumlegung oder eine Grenzänderung vorzunehmen. Sie
+bezeichnen eine patentierte Ingenieur-Geometerin bzw. einen patentierten Ingenieur-Geometer und, wenn nötig, die Unternehmensdirektion sowie Fachpersonen.
 2
-Nur amtliche Geometerinnen und Geometer im Sinne des Gesetzes über die
-amtliche Vermessung können die öffentlichen Urkunden über die Eigentumsübertragung in den von dieser Gesetzgebung vorgesehenen Formen ausfertigen.
+Die amtlichen Ingenieur-Geometerinnen und Ingenieur-Geometer können
+die öffentlichen Urkunden über die Eigentumsübertragung in den Formen gemäss der Gesetzgebung über die amtliche Vermessung ausfertigen.
 3
-Die Geometerinnen oder Geometer unterbreiten diese Urkunden der Direktion zur Genehmigung, bevor sie sie zur Eintragung anmelden.
+Die amtlichen Ingenieur-Geometerinnen oder Ingenieur-Geometer unterbreiten diese Urkunden der Direktion zur Genehmigung, bevor sie sie zur
+Eintragung anmelden.
 Art. 107 Baulandumlegungsverfahren – Eröffnung
 1
 Der Gemeinderat leitet das Baulandumlegungsverfahren auf Antrag der
@@ -1516,9 +1539,9 @@ Der Landumlegungsplan, der den Perimeter, den alten Bestand und die
 Schätzung der Grundstücke und Sachenrechte, die Zuteilung der neuen Parzellen, den Barausgleich und die Entschädigungen, den alten und neuen Zustand der Dienstbarkeiten und Grundlasten sowie den Kostenverteiler umfasst, wird für die Betroffenen während 30 Tagen aufgelegt. Die Grundeigentümerschaft und die Inhaberinnen und Inhaber von gelöschten oder geänderten dinglichen Rechten werden davon in Kenntnis gesetzt. Während der Auflagefrist kann jede interessierte Person eine schriftliche und begründete Einsprache an die Schätzungskommission richten.
 2
 Am Ende des Auflageverfahrens über den neuen Besitzstand und die
-Dienstbarkeiten nimmt die patentierte Geometerin oder der patentierte Geometer die Vermessungsarbeiten vor und erstellt die Handänderungsakten, die
-den Übergangskataster bilden. Dieser muss nach der öffentlichen Auflage
-dem Staatsrat zur Genehmigung unterbreitet werden.
+Dienstbarkeiten nimmt die patentierte Ingenieur-Geometerin oder der patentierte Ingenieur-Geometer die Vermessungsarbeiten vor und erstellt die
+Handänderungsakten, die den Übergangskataster bilden. Dieser muss nach
+der öffentlichen Auflage dem Staatsrat zur Genehmigung unterbreitet werden.
 3
 Mit der Genehmigung erfolgt der Eigentumsübergang, und der neue Zustand der Dienstbarkeiten und Grundlasten tritt in Kraft.
 
@@ -1536,12 +1559,12 @@ durch das Bedürfnis nach einer zweckmässigen baulichen Nutzung des Bodens gere
 2
 In diesem Fall übt der Gemeinderat die Tätigkeiten aus, die gewöhnlich
 dem Vorstand einer Genossenschaft zufallen.
-Art. 111 Angeordnete Grenzbereinigung
+Art. 111 Angeordnete Grenzänderung
 1
-Kommt für eine Grenzbereinigung, die die Grundeigentümerschaft oder der
-Gemeinderat beantragt hat, keine Einigung zustande, so beauftragt der
-Gemeinderat eine Schätzungskommission von drei Mitgliedern und eine patentierte Geometerin oder einen patentierten Geometer mit der Ausarbeitung
-eines Grenzänderungsplans, der der Eigentümerschaft unterbreitet wird.
+Kommt für eine Grenzänderung, welche die Grundeigentümerschaft oder
+der Gemeinderat beantragt hat, keine Einigung zustande, so beauftragt der
+Gemeinderat eine Schätzungskommission von drei Mitgliedern und eine patentierte Ingenieur-Geometerin oder einen patentierten Ingenieur-Geometer
+mit der Ausarbeitung eines Grenzänderungsplans, welcher der Eigentümerschaft unterbreitet wird.
 2
 Artikel 106 Abs. 2 und 3 ist anwendbar.
 Art. 112 Beschwerde
@@ -1588,8 +1611,7 @@ Art. 113a Mehrwertabgabe
 Der Ausgleich der erheblichen Vorteile, die durch Planungsmassnahmen
 entstehen, erfolgt über eine Mehrwertabgabe, die vom Kanton erhoben wird.
 1a
-Die Gemeinden können auf der Grundlage der kantonalen Veranlagung
-eine Mehrwertabgabe im Zusammenhang mit Planungsmassnahmen erheben.
+Die Gemeinden können auf der Grundlage der kantonalen Veranlagung eine Mehrwertabgabe im Zusammenhang mit Planungsmassnahmen erheben.
 Diese Abgabe beträgt höchstens ein Viertel der kantonalen Abgabe. Der auf
 die Gemeinde entfallende Anteil wird vom kantonalen Anteil abgezogen.
 2
@@ -1656,6 +1678,7 @@ festgelegt werden (Art. 60 und 61 [142] des Gesetzes vom 23. Februar
 b) die regionalen Richtpläne oder deren Revision und die regionalen und
 kommunalen Studien zur Siedlungsrevitalisierung und –verdichtung;
 c) die in Agglomerationsprogrammen oder regionalen Richtplänen vorgesehenen Infrastrukturen, die eine gute Raumentwicklung oder die Förderung der sanften Mobilität zum Ziel haben;
+
 36
 
 710.1
@@ -1786,6 +1809,7 @@ Gemeinden werden keine Kosten und Gebühren für die zentrale Erhebung
 der Abgabe in Rechnung gestellt.
 1a
 Die Rechnung wird der Schuldnerin oder dem Schuldner mit einer dreissigtägigen Zahlungsfrist zugesandt. Nach Ablauf dieser Frist sind Verzugszinsen zum Satz, der gemäss Artikel 207 Abs. 3 DStG festgelegt wird, zu zahlen.
+
 39
 
 710.1
@@ -1910,8 +1934,12 @@ nach Möglichkeit berücksichtigt werden. Bei einem Einwand einer Eigentümerin 
 der Behörde.
 3
 Eine Entschädigung ist nur bei einer erheblichen Behinderung in der Benützung der Liegenschaft geschuldet. Im Streitfall entscheidet das Enteignungsgericht.
-3 Bauten
-3.1 Bauvorschriften
+3
+3.1
+
+Bauten
+Bauvorschriften
+
 Art. 119 Ausführungsbestimmungen
 1
 Der Staatsrat erlässt die Ausführungsbestimmungen zu den Bauvorschriften.
@@ -2066,9 +2094,10 @@ Die Abstandsvorschriften der Spezialgesetzgebung bleiben vorbehalten.
 2
 In einem Zonennutzungs- oder Detailbebauungsplan können die Mindestabstände, die von Bauten und Anlagen gegenüber vorhandenen oder projektierten Verkehrsanlagen, Gewässern, Wäldern, Grundstücksgrenzen und Aussichtspunkten eingehalten werden müssen, durch Baulinien geregelt werden.
 Baulinien gehen allen andern Grenz- und Abstandsvorschriften vor. Pflichtbaulinien schreiben vor, dass an die Baulinie gebaut werden muss.
-3.2 Bau-, Abbruch-, Standortbewilligung
+3.2
 3.2.1
 
+Bau-, Abbruch-, Standortbewilligung
 Allgemeine Bestimmungen
 
 Art. 135 Bewilligungspflicht
@@ -2155,8 +2184,9 @@ Art. 140 Verfahren
 Jedes Baubewilligungsgesuch, das im ordentlichen Verfahren behandelt
 wird, muss ab der Veröffentlichung im Amtsblatt während 14 Tagen öffentlich aufgelegt werden. In den Fällen, die im Ausführungsreglement vorgesehen sind, dauert die öffentliche Auflage 30 Tage.
 2
-Die dem vereinfachten Verfahren unterstellten Projekte können von der öffentlichen Auflage befreit werden; in diesem Fall benachrichtigt der Gemeinderat die interessierten Nachbarn mit eingeschriebenem Brief und setzt ihnen
-eine Frist von 14 Tagen zur Stellungnahme.
+Die dem vereinfachten Verfahren unterstellten Projekte können von der öffentlichen Auflage befreit werden; in diesem Fall benachrichtigt der
+Gemeinderat die interessierten Nachbarn mit eingeschriebenem Brief und
+setzt ihnen eine Frist von 14 Tagen zur Stellungnahme.
 3
 Während der Auflagefrist kann jede interessierte Person durch begründete
 Eingabe bei der Gemeindeschreiberei Einsprache erheben. Artikel 84 ist sinngemäss anwendbar.
@@ -2257,9 +2287,8 @@ Raumplanungs- und Baugesetz
 
 Art. 149 Abweichungen – Entschädigung Dritter
 1
-Wer von einer benachbarten Person, die mit einer Ausnahmebewilligung
-eine Baute oder Anlage erstellen will, einen erheblichen Nachteil erleidet,
-kann von dieser Person eine Entschädigung verlangen.
+Wer von einer benachbarten Person, die mit einer Ausnahmebewilligung eine Baute oder Anlage erstellen will, einen erheblichen Nachteil erleidet, kann
+von dieser Person eine Entschädigung verlangen.
 2
 Kann keine Einigung erzielt werden, so wird die Entschädigung vom Enteignungsgericht festgelegt.
 3.2.3
@@ -2395,7 +2424,9 @@ Raumplanungs- und Baugesetz
 
 Art. 161 Unterhaltskosten für Gemeindestrassen
 1
-Die Gemeinde kann für Unterhalts- und Instandstellungskosten an Gemeindestrassen, die durch den Materialabbau verursacht worden sind, einen Beitrag verlangen.
+Die Gemeinde kann für Unterhalts- und Instandstellungskosten an
+Gemeindestrassen, die durch den Materialabbau verursacht worden sind,
+einen Beitrag verlangen.
 2
 Zur Gewährleistung des Beitrags kann die Gemeinde Sicherheiten verlangen.
 Art. 162 Jährlicher Bericht über den Stand des Materialabbaus
@@ -2412,7 +2443,10 @@ Art. 164 Wiederinstandsetzung des Geländes
 Spätestens am Ende des Materialabbaus muss die Betreiberin oder der Betreiber oder, wenn diese Person nicht belangt werden kann, die Eigentümerschaft sämtliche Anlagen und Bauten der Materialabbaustelle innert Jahresfrist räumen.
 2
 Die Betreiberin oder der Betreiber kann die Kontrolle über die Instandsetzung frühestens ein Jahr nach der Wiederbewirtschaftung des Geländes verlangen.
-3.4 Baupolizei
+3.4
+
+Baupolizei
+
 Art. 165 Kontrolle der Arbeiten
 1
 Die Gemeindebehörde überwacht die Befolgung des Gesetzes, der Reglemente, der Pläne und der Bewilligungsbedingungen. Bei widerrechtlichen
@@ -2437,8 +2471,8 @@ Die Bauherrschaft muss unter Mitwirkung einer befähigten Person nach Artikel 8 
 Bauwerk den genehmigten Plänen und den Bedingungen der Baubewilligung
 entspricht.
 2
-Dieser Bescheinigung ist eine Erklärung einer amtlichen Geometerin bzw.
-eines amtlichen Geometers beizufügen, in der bestätigt wird, dass das Bauwerk gemäss Situationsplan erstellt und die Vermarkung sowie gegebenenfalls die Vermessungsfixpunkte wiederhergestellt worden sind.
+Dieser Bescheinigung ist eine Erklärung einer patentierten Ingenieur-Geometerin bzw. eines patentierten Ingenieur-Geometers beizufügen, in der bestätigt wird, dass das Bauwerk gemäss Situationsplan erstellt und die Vermarkung sowie gegebenenfalls die Vermessungsfixpunkte wiederhergestellt
+worden sind.
 Art. 167 Widerrechtliche Arbeiten
 1
 Führt die Eigentümerschaft ohne Bewilligung oder in Verletzung der Pläne,
@@ -2518,17 +2552,19 @@ Die Kosten für die Ersatzvornahme werden durch ein gesetzliches Grundpfandrecht
 
 Art. 172 Wiederaufbau aus Gründen der Siedlungsgestaltung
 1
-Wird ein Gebäude, das sich in die geschlossene Bauweise einfügt, durch
-eine Feuersbrunst oder auf andere Weise zerstört, so muss es wieder aufgebaut werden, wenn Gründe der Siedlungsgestaltung dies erfordern. Die
-Gemeinde legt in ihren Vorschriften die betreffenden Gemeindegebiete und
-die Bedingungen des Wiederaufbaus fest.
+Wird ein Gebäude, das sich in die geschlossene Bauweise einfügt, durch eine Feuersbrunst oder auf andere Weise zerstört, so muss es wieder aufgebaut
+werden, wenn Gründe der Siedlungsgestaltung dies erfordern. Die Gemeinde
+legt in ihren Vorschriften die betreffenden Gemeindegebiete und die Bedingungen des Wiederaufbaus fest.
 2
 Hat die Eigentümerschaft innert 2 Jahren seit dem Abbruch oder der Zerstörung kein Bauprojekt eingereicht, so kann die Gemeinde, nachdem sie sie ein
 letztes Mal aufgefordert hat, und wenn Gründe der Siedlungsgestaltung es erfordern, das Enteignungsverfahren einleiten.
 3
 Die Gemeinde kann auf gleiche Weise vorgehen, wenn Gründe der Siedlungsgestaltung es erfordern und die Eigentümerschaft nicht innert 3 Jahren
 nach Erteilung der Bewilligung einen den genehmigten Plänen entsprechenden Bau beendigt hat.
-3.5 Strafbestimmungen
+3.5
+
+Strafbestimmungen
+
 Art. 173
 1
 Mit einer Busse bis zu 50'000 Franken wird bestraft, wer:
@@ -2659,7 +2695,10 @@ und ein Veräusserungsgeschäft vor diesem Datum abgeschlossen wurde.
 4
 Die Artikel 113b Abs. 2a, 113d Abs. 1 und 1a, 113d bis, 113e Abs. 1 und 2,
 113ebis und 113f gelten auch für Grundstücke, die Gegenstand einer Planungsmassnahme im Sinne von Absatz 1 sind.
-4.2 Schlussbestimmungen
+4.2
+
+Schlussbestimmungen
+
 Art. 179
 
 Änderung bisherigen Rechts – Gesetz über den Schutz der Kulturgüter
@@ -3339,6 +3378,17 @@ Beschluss
 25.05.2023
 25.05.2023
 25.08.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
 
 Berührtes Element
 Art. 113h Abs. 2, c)
@@ -3347,6 +3397,17 @@ Art. 178d
 Art. 77 Abs. 2
 Art. 86 Abs. 1a
 Art. 113b Abs. 2b
+Abschnitt 2.6
+Art. 105 Abs. 1
+Art. 105 Abs. 3
+Art. 106
+Art. 106 Abs. 1
+Art. 106 Abs. 2
+Art. 106 Abs. 3
+Art. 109 Abs. 2
+Art. 111
+Art. 111 Abs. 1
+Art. 166 Abs. 2
 
 Änderungstyp
 aufgehoben
@@ -3354,6 +3415,17 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 geändert
 
 Inkrafttreten
@@ -3363,6 +3435,17 @@ Inkrafttreten
 01.10.2023
 01.10.2023
 01.10.2023
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
 
 Quelle (ASF seit 2002)
 2022_144
@@ -3371,6 +3454,17 @@ Quelle (ASF seit 2002)
 2023_045
 2023_045
 2023_115
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
 
 Inkrafttreten
 01.01.2010
@@ -3401,17 +3495,6 @@ Inkrafttreten
 01.01.2023
 01.01.2014
 01.01.2014
-01.10.2023
-01.01.2018
-01.10.2023
-01.01.2023
-01.01.2023
-01.01.2012
-01.01.2013
-01.01.2012
-01.01.2013
-01.01.2018
-01.01.2018
 
 Quelle (ASF seit 2002)
 2008_154
@@ -3442,17 +3525,6 @@ Quelle (ASF seit 2002)
 2021_147
 2012_084
 2012_084
-2023_045
-2016_050
-2023_045
-2021_147
-2021_147
-2011_107
-2012_016
-2011_107
-2012_016
-2016_050
-2016_050
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -3484,17 +3556,6 @@ Art. 64
 Art. 67 Abs. 5
 Art. 72
 Art. 75
-Art. 77 Abs. 2
-Art. 83
-Art. 86 Abs. 1a
-Art. 97 Abs. 1
-Art. 99 Abs. 1
-Art. 103
-Art. 103
-Art. 108
-Art. 108
-Abschnitt 2.7
-Abschnitt 2.7.1
 
 Änderungstyp
 Grunderlass
@@ -3525,17 +3586,6 @@ geändert
 eingefügt
 geändert
 geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 
 Beschluss
 02.12.2008
@@ -3566,17 +3616,6 @@ Beschluss
 05.11.2021
 12.09.2012
 12.09.2012
-25.05.2023
-15.03.2016
-25.05.2023
-05.11.2021
-05.11.2021
-08.09.2011
-10.02.2012
-08.09.2011
-10.02.2012
-15.03.2016
-15.03.2016
 
 65
 
@@ -3584,6 +3623,27 @@ Beschluss
 
 Raumplanungs- und Baugesetz
 Berührtes Element
+Art. 77 Abs. 2
+Art. 83
+Art. 86 Abs. 1a
+Art. 97 Abs. 1
+Art. 99 Abs. 1
+Art. 103
+Art. 103
+Abschnitt 2.6
+Art. 105 Abs. 1
+Art. 105 Abs. 3
+Art. 106
+Art. 106 Abs. 1
+Art. 106 Abs. 2
+Art. 106 Abs. 3
+Art. 108
+Art. 108
+Art. 109 Abs. 2
+Art. 111
+Art. 111 Abs. 1
+Abschnitt 2.7
+Abschnitt 2.7.1
 Art. 113a
 Art. 113a Abs. 1
 Art. 113a Abs. 1a
@@ -3615,33 +3675,33 @@ Art. 113e Abs. 2
 Art. 113e Abs. 2, a)
 Art. 113e Abs. 2, b)
 Art. 113e Abs. 3
-Art. 113e Abs. 4
-Art. 113e Abs. 5
-Art. 113ebis
-Art. 113eter
-Art. 113f
-Art. 113f Abs. 1
-Art. 113f Abs. 1a
-Art. 113f Abs. 1b
-Art. 113f Abs. 1c
-Art. 113f Abs. 3
-Art. 113g
-Art. 113g Abs. 2
-Art. 113g Abs. 3
-Art. 113h
-Art. 113h Abs. 1
-Art. 113h Abs. 2
-Art. 113h Abs. 2, a)
-Art. 113h Abs. 2, b)
-Art. 113h Abs. 2, c)
-Art. 113h Abs. 2, d)
-Abschnitt 2.7.2
 
 Änderungstyp
 eingefügt
 geändert
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -3669,29 +3729,29 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
 
 Beschluss
+25.05.2023
+15.03.2016
+25.05.2023
+05.11.2021
+05.11.2021
+08.09.2011
+10.02.2012
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+08.09.2011
+10.02.2012
+24.11.2023
+24.11.2023
+24.11.2023
+15.03.2016
+15.03.2016
 15.03.2016
 15.12.2022
 15.12.2022
@@ -3723,31 +3783,31 @@ Beschluss
 15.12.2022
 15.12.2022
 15.12.2022
-15.12.2022
-15.12.2022
-15.12.2022
-15.12.2022
-15.03.2016
-15.12.2022
-15.12.2022
-15.12.2022
-15.12.2022
-15.12.2022
-15.03.2016
-15.12.2022
-15.12.2022
-15.03.2016
-15.12.2022
-15.12.2022
-15.12.2022
-15.12.2022
-15.12.2022
-15.12.2022
-15.03.2016
 
 66
 
 Inkrafttreten
+01.10.2023
+01.01.2018
+01.10.2023
+01.01.2023
+01.01.2023
+01.01.2012
+01.01.2013
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.01.2012
+01.01.2013
+01.03.2024
+01.03.2024
+01.03.2024
+01.01.2018
+01.01.2018
 01.01.2018
 01.10.2023
 01.10.2023
@@ -3779,29 +3839,29 @@ Inkrafttreten
 01.10.2023
 01.10.2023
 01.10.2023
-01.10.2023
-01.10.2023
-01.10.2023
-01.10.2023
-01.01.2018
-01.10.2023
-01.10.2023
-01.10.2023
-01.10.2023
-01.10.2023
-01.01.2018
-01.10.2023
-01.10.2023
-01.01.2018
-01.10.2023
-01.10.2023
-01.10.2023
-01.10.2023
-01.10.2023
-01.10.2023
-01.01.2018
 
 Quelle (ASF seit 2002)
+2023_045
+2016_050
+2023_045
+2021_147
+2021_147
+2011_107
+2012_016
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2011_107
+2012_016
+2023_113
+2023_113
+2023_113
+2016_050
+2016_050
 2016_050
 2022_144
 2022_144
@@ -3833,32 +3893,32 @@ Quelle (ASF seit 2002)
 2022_144
 2022_144
 2022_144
-2022_144
-2022_144
-2022_144
-2022_144
-2016_050
-2022_144
-2022_144
-2022_144
-2022_144
-2022_144
-2016_050
-2022_144
-2022_144
-2016_050
-2022_144
-2022_144
-2022_144
-2022_144
-2022_144
-2022_144
-2016_050
 
 710.1
 
 Raumplanungs- und Baugesetz
 Berührtes Element
+Art. 113e Abs. 4
+Art. 113e Abs. 5
+Art. 113ebis
+Art. 113eter
+Art. 113f
+Art. 113f Abs. 1
+Art. 113f Abs. 1a
+Art. 113f Abs. 1b
+Art. 113f Abs. 1c
+Art. 113f Abs. 3
+Art. 113g
+Art. 113g Abs. 2
+Art. 113g Abs. 3
+Art. 113h
+Art. 113h Abs. 1
+Art. 113h Abs. 2
+Art. 113h Abs. 2, a)
+Art. 113h Abs. 2, b)
+Art. 113h Abs. 2, c)
+Art. 113h Abs. 2, d)
+Abschnitt 2.7.2
 Art. 116
 Art. 116 Abs. 1, 4.
 Art. 129
@@ -3868,6 +3928,7 @@ Art. 135b
 Art. 140
 Art. 142
 Art. 143
+Art. 166 Abs. 2
 Art. 171
 Art. 171
 Art. 173
@@ -3878,12 +3939,34 @@ Art. 178d
 Art. A1-1
 
 Änderungstyp
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
 geändert
 geändert
 geändert
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -3897,6 +3980,27 @@ eingefügt
 geändert
 
 Beschluss
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.03.2016
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.03.2016
+15.12.2022
+15.12.2022
+15.03.2016
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.03.2016
 18.12.2009
 05.11.2021
 09.09.2011
@@ -3906,6 +4010,7 @@ Beschluss
 12.09.2012
 31.05.2010
 31.05.2010
+24.11.2023
 08.09.2011
 10.02.2012
 31.05.2010
@@ -3918,6 +4023,27 @@ Beschluss
 67
 
 Inkrafttreten
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.01.2018
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.01.2018
+01.10.2023
+01.10.2023
+01.01.2018
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.01.2018
 01.01.2011
 01.01.2023
 01.01.2012
@@ -3927,6 +4053,7 @@ Inkrafttreten
 01.01.2014
 01.01.2011
 01.01.2011
+01.03.2024
 01.01.2012
 01.01.2013
 01.01.2011
@@ -3937,6 +4064,27 @@ Inkrafttreten
 01.07.2013
 
 Quelle (ASF seit 2002)
+2022_144
+2022_144
+2022_144
+2022_144
+2016_050
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2016_050
+2022_144
+2022_144
+2016_050
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2016_050
 2010_004
 2021_147
 2011_085
@@ -3946,6 +4094,7 @@ Quelle (ASF seit 2002)
 2012_084
 2010_066
 2010_066
+2023_113
 2011_107
 2012_016
 2010_066
