@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.128"
 title: "Règlement concernant la maturité spécialisée santé de l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/226069/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238556/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12306"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la maturité spécialisée santé de l'Ecole
 supérieure Numa-Droz du Lycée Jean-Piaget1)
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports de la République et Canton de Neuchâtel,
@@ -33,11 +33,11 @@ CHAPITRE PREMIER
 Dispositions générales
 Principe
 
-Article premier2) 1Le Département de la formation, de la digitalisation et des
-sports (ci-après: le département) délivre un certificat de maturité spécialisée
-santé (ci-après: MSSA) aux candidats qui ont suivi et réussi l'ensemble des
-cours théoriques et pratiques, les stages pratiques et le travail de maturité
-spécialisée.
+Article premier2) 1Le Département de la formation, des finances et de la
+digitalisation (DFFD) (ci-après: le département) délivre un certificat de maturité
+spécialisée santé (ci-après: MSSA) aux candidats qui ont suivi et réussi
+l'ensemble des cours théoriques et pratiques, les stages pratiques et le travail
+de maturité spécialisée.
 2
 
 La MSSA est une formation d'une année destinée aux étudiants certifiés d'une
@@ -45,9 +45,9 @@ La MSSA est une formation d'une année destinée aux étudiants certifiés d'une
 3
 
 Dans le canton de Neuchâtel, le certificat de culture générale est délivré par
-l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget. Il est régi par le
-règlement de la filière du certificat de culture générale de l'Ecole supérieure
-Numa-Droz du Lycée Jean-Piaget.
+l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget. Il est régi par le règlement
+de la filière du certificat de culture générale de l'Ecole supérieure Numa-Droz du
+Lycée Jean-Piaget.
 Définition
 
 Art. 2 La MSSA atteste les connaissances, les savoir-faire et l'aptitude
@@ -65,20 +65,20 @@ directive séparée;
 
 Teneur selon A du 21 novembre 2012 (FO 2012 N° 48) avec effet au 1 er janvier 2013
 FO 2011 No 32
-2) Teneur selon A du 21 novembre 2012 (FO 2012 N° 48) avec effet au 1er janvier 2013. La
+2) Teneur selon A du 21 novembre 2012 (FO 2012 N° 48) avec effet au 1 er janvier 2013. La
 désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 1
 
 411.128
 – des stages pratiques validés selon les critères définis par des directives
 séparées;
-– un travail de maturité (TMS) en lien avec le domaine santé, selon les
-critères définis dans une directive séparée.
+– un travail de maturité (TMS) en lien avec le domaine santé, selon les critères
+définis dans une directive séparée.
 
 CHAPITRE 2
 Organisation de la formation
@@ -99,10 +99,10 @@ suivantes:
 Durée de la
 formation
 
-Art. 6 La maturité spécialisée se déroule sur 32 semaines, dont 4 semaines
-de base théoriques et de préparation de stages, 10 semaines de cours
-pratiques, 14 semaines de stages pratiques et 4 semaines consacrées au
-travail de maturité spécialisée.
+Art. 6 La maturité spécialisée se déroule sur 32 semaines, dont 4 semaines de
+base théoriques et de préparation de stages, 10 semaines de cours pratiques,
+14 semaines de stages pratiques et 4 semaines consacrées au travail de
+maturité spécialisée.
 
 Déroulement de la
 formation
@@ -135,13 +135,13 @@ spécifiques
 Art. 9 1Les étudiants doivent effectuer un stage spécifique au domaine sociosanitaire.
 2
 
-D'une durée minimum de 8 semaines consécutives à plein temps, ce stage
-est organisé et encadré sur mandat de l'ECG.
+D'une durée minimum de 8 semaines consécutives à plein temps, ce stage est
+organisé et encadré sur mandat de l'ECG.
 Directives de
 stages
 
-Art. 10 Les modalités des stages pratiques sont précisées dans des
-directives séparées.
+Art. 10 Les modalités des stages pratiques sont précisées dans des directives
+séparées.
 
 3)
 4)
@@ -149,7 +149,7 @@ directives séparées.
 2
 
 Introduit par A du 21 novembre 2012 (FO 2012 N° 48) avec effet au 1 er janvier 2013
-Teneur selon A du 21 novembre 2012 (FO 2012 N° 48) avec effet au 1 er janvier 2013
+Teneur selon A du 21 novembre 2012 (FO 2012 N° 48) avec effet au 1er janvier 2013
 
 411.128
 Travail de maturité Art. 11
@@ -179,9 +179,8 @@ Les modalités sont précisées dans une directive séparée.
 
 Fraude ou plagiat
 
-Art. 12 Toute fraude, tentative de fraude ou plagiat est passible d'une
-sanction qui va de l'échec à la maturité à la perte de tout droit à la maturité
-spécialisée.
+Art. 12 Toute fraude, tentative de fraude ou plagiat est passible d'une sanction
+qui va de l'échec à la maturité à la perte de tout droit à la maturité spécialisée.
 
 CHAPITRE 3
 Obtention du certificat de maturité spécialisée
@@ -190,8 +189,8 @@ Obtention du titre
 Art. 13 La MSSA est obtenue si:
 – les cours théoriques et pratiques ont été réussis;
 – les stages pratiques ont été réussis et validés;
-– et si le travail de maturité, rédigé, rendu dans les délais et défendu, a
-obtenu au moins la mention "suffisant".
+– et si le travail de maturité, rédigé, rendu dans les délais et défendu, a obtenu
+au moins la mention "suffisant".
 
 Echec aux cours
 pratiques et
@@ -227,9 +226,9 @@ la validation des stages pratiques;
 la signature de la direction de l'école et du département, ainsi que le lieu et
 la date.
 
-Art. 16 1Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours, en deux exemplaires, dans un délai de 30 jours,
-auprès du département.
+Art. 16 1Les décisions prises en application du présent règlement peuvent faire
+l'objet d'un recours, en deux exemplaires, dans un délai de 30 jours, auprès du
+département.
 2
 
 Le recours doit être signé, indiquer la décision attaquée, les motifs, les
@@ -240,16 +239,15 @@ conclusions et les moyens de preuve éventuels.
 411.128
 3
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19795), s'applique pour le surplus.
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19795),
+s'applique pour le surplus.
 Entrée en vigueur
 
 Art. 17
-2012.
 
 1
 
-Le présent règlement entre en vigueur à la rentrée scolaire 2011-
+Le présent règlement entre en vigueur à la rentrée scolaire 2011-2012.
 
 2
 
