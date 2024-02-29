@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "331.11"
 title: "Justizvollzugsverordnung"
 lang: "de"
-version: "2020-12-05"
-source: "https://bgs.zg.ch/api/de/texts_of_law/331.11/versions/2169/show_as_json"
+version: "2024-03-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/331.11/versions/2540/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21647"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Justizvollzugsverordnung
 
 (JVV)
 
-Vom 20. März 2018 (Stand 5. Dezember 2020)
+Vom 20. März 2018 (Stand 1. März 2024)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Zuständigkeiten und Geltungsbereich
 
-<sup>1</sup> Das Amt für Justizvollzug mit den beiden Abteilungen Vollzugs- und Bewährungsdienst sowie Strafanstalt Zug betreibt die Strafanstalt Zug und vollzieht bei Erwachsenen:
+<sup>1</sup> Das Amt für Justizvollzug verfügt über zwei Abteilungen. Eine Abteilung betreibt die Strafanstalt Zug. Die andere Abteilung vollzieht als Vollzugs- und Bewährungsdienst bei Erwachsenen: \*
 
 - a) Strafen und Massnahmen, soweit diese nicht einer anderen Behörde übertragen worden sind;
 - b) die vollzugsrechtliche Sicherheitshaft;
@@ -35,13 +35,14 @@ beschliesst:
 - d) die Bewährungshilfe;
 - e) die Weisungen;
 - f) \* die soziale Betreuung;
-- g) \* die Lernprogramme.
+- g) \* die Lernprogramme;
+- h) \* die Tätigkeits-, Kontakt- und Rayonverbote nach Art. 67 ff. StGB[^9].
 
 <sup>2</sup> Das Amt für Justizvollzug führt den Fonds für Schutzaufsicht und Entlassenenfürsorge.
 
 <sup>3</sup> Das Amt für Migration vollzieht die strafrechtlichen Landesverweisungen.
 
-<sup>4</sup> Der Vollzugs- und Bewährungsdienst ist kantonale Koordinationsstelle gemäss Bundesgesetz zum Internationalen Übereinkommen zum Schutz aller Personen vor dem Verschwindenlassen vom 18. Dezember 2015[^9].
+<sup>4</sup> Der Vollzugs- und Bewährungsdienst ist kantonale Koordinationsstelle gemäss Bundesgesetz zum Internationalen Übereinkommen zum Schutz aller Personen vor dem Verschwindenlassen vom 18. Dezember 2015[^10].
 
 <sup>5</sup> Im Übrigen ist die Sicherheitsdirektion für den Straf- und Massnahmenvollzug gegenüber Erwachsenen zuständig. \*
 
@@ -55,7 +56,7 @@ beschliesst:
 
 <sup>1</sup> Die Inhaftierten der Strafanstalt werden soweit möglich und zumutbar an den ungedeckten Krankheitskosten beteiligt. Falls keine Beteiligung der Inhaftierten möglich ist und kein anderer gesetzlicher Kostenträger die Kosten übernimmt, stellt die Strafanstalt den verfahrensleitenden bzw. einweisenden Behörden ungedeckte Krankheitskosten von Inhaftierten in Rechnung.
 
-<sup>2</sup> Der Vollzugs- und Bewährungsdienst stellt den mit Ersatzmassnahmen belegten oder sich im vorzeitigen Vollzug befindenden Personen sowie den Verurteilten soweit möglich und zumutbar ungedeckte Krankheitskosten sowie Behandlungs- und Weisungskosten in Rechnung.
+<sup>2</sup> Der Vollzugs- und Bewährungsdienst stellt den Verurteilten soweit möglich und zumutbar Behandlungs- und Weisungskosten in Rechnung. \*
 
 ###### § 4 Versicherungen
 
@@ -79,16 +80,16 @@ beschliesst:
 
 <sup>3</sup> Fachpersonen oder Fachstellen, die mit der Begutachtung oder Behandlung einer verurteilten Person beauftragt sind,
 
-- a) erstatten den zuständigen Stellen im Amt für Justizvollzug auf begründete Anfrage hin Bericht, insbesondere über die angewendete Therapie, das Erreichen oder Nichterreichen von Therapiezielen, festgestellte Veränderungen oder die Notwendigkeit der Fortsetzung der Therapie;
+- a) \* erstatten den zuständigen Stellen im Amt für Justizvollzug auf Anfrage hin Bericht, insbesondere über die angewendete Therapie, das Erreichen oder Nichterreichen von Therapiezielen, festgestellte Veränderungen oder die Notwendigkeit der Fortsetzung der Therapie;
 - b) informieren die zuständigen Stellen im Amt für Justizvollzug unaufgefordert über aussergewöhnliche Vorkommnisse, welche die Fortführung der Therapie in Frage stellen;
 - c) dürfen in die Vollzugsakten Einsicht nehmen, soweit dies für ihre Aufgabenerfüllung erforderlich ist;
 - d) dürfen von den zuständigen Stellen im Amt für Justizvollzug Auskünfte verlangen, soweit dies für ihre Aufgabenerfüllung erforderlich ist.
 
-<sup>4</sup> Der Vollzugs- und Bewährungsdienst informiert die ViCLAS-Zentralstelle auf Anfrage hin über den Beginn und das Ende einer Freiheitsstrafe oder einer stationären Massnahme im Sinne der interkantonalen Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten vom 2. April 2009 (ViCLAS-Konkordat)[^10].
+<sup>4</sup> Der Vollzugs- und Bewährungsdienst informiert die ViCLAS-Zentralstelle auf Anfrage hin über den Beginn und das Ende einer Freiheitsstrafe oder einer stationären Massnahme im Sinne der interkantonalen Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten vom 2. April 2009 (ViCLAS-Konkordat)[^11].
 
 ###### § 6 Hungerstreik
 
-<sup>1</sup> Erfolgt ein Hungerstreik, ordnen die zuständigen Behörden keine Zwangsernährung an. Die Anordnung von medizinischen und pflegerischen Zwangsmassnahmen richtet sich nach dem Gesetz über das Gesundheitswesen im Kanton Zug (Gesundheitsgesetz; GesG)[^11].
+<sup>1</sup> Erfolgt ein Hungerstreik, ordnen die zuständigen Behörden keine Zwangsernährung an. Die Anordnung von medizinischen und pflegerischen Zwangsmassnahmen richtet sich nach dem Gesetz über das Gesundheitswesen im Kanton Zug (Gesundheitsgesetz; GesG)[^12].
 
 <sup>2</sup> Das Amt für Justizvollzug stellt sicher, dass die inhaftierte Person von einer Ärztin oder einem Arzt über die gesundheitlichen Konsequenzen ihres Hungerstreiks aufgeklärt wird. Der im Hungerstreik stehenden Person wird täglich Nahrung angeboten.
 
@@ -109,6 +110,10 @@ beschliesst:
 <sup>3</sup> Der Vollzugs- und Bewährungsdienst kann im Zusammenhang mit der Gewährung eines Aufschubs oder Unterbruchs des Sanktionenvollzugs Weisungen erlassen.
 
 <sup>4</sup> Beruft sich die verurteilte Person auf gesundheitliche Gründe, hat sie ein aktuelles und begründetes Zeugnis einer zur Berufsausübung zugelassenen Ärztin oder eines zur Berufsausübung zugelassenen Arztes einzureichen.
+
+###### § 8a \* Vollzug von Tätigkeits-, Kontakt- und Rayonverboten
+
+<sup>1</sup> Personen, denen ein Tätigkeits-, Kontakt- oder Rayonverbot nach Art. 67 ff. StGB[^13] auferlegt wurde, stellen dem Vollzugs- und Bewährungsdienst zur Überprüfung der Einhaltung des Verbots aufforderungsgemäss die erforderlichen Unterlagen und Informationen zur Verfügung.
 
 ###### § 9 Bewährungshilfe
 
@@ -138,10 +143,10 @@ beschliesst:
 
 <sup>1</sup> Die Strafanstalt führt folgende Abteilungen:
 
-- a) Eintritt und vorläufige Festnahmen
-- b) Untersuchungs- und Sicherheitshaft
-- c) Vollzug
-- d) Administrativhaft
+- a) \* Eintritt und vorläufige Festnahmen;
+- b) \* Untersuchungs- und Sicherheitshaft;
+- c) \* Vollzug;
+- d) \* Kleingruppe.
 
 ###### § 13 Leitung
 
@@ -214,7 +219,7 @@ beschliesst:
 
 ###### § 20 Kiosk, Hygieneartikel
 
-<sup>1</sup> Die Strafanstalt bietet Kioskwaren und Hygieneartikel des täglichen Gebrauchs zum Verkauf an.
+<sup>1</sup> Die Strafanstalt bietet Kioskwaren und Hygieneartikel des täglichen Gebrauchs zum Verkauf an. Die Bezüge können von der Anstaltsleitung limitiert werden. \*
 
 <sup>2</sup> Die Hygieneartikel des täglichen Gebrauchs werden mittellosen Inhaftierten kostenlos abgegeben.
 
@@ -264,19 +269,21 @@ beschliesst:
 
 <sup>1</sup> Der Sozialdienst steht den Inhaftierten zur Unterstützung und Hilfeleistung in persönlichen Angelegenheiten zur Verfügung.
 
-<sup>2</sup> Der Sozialdienst ist zuständig für das Urlaubswesen sowie die Erstellung der Vollzugspläne und der Führungsberichte.
+<sup>2</sup> Der Sozialdienst ist zuständig für das Urlaubswesen sowie die Erstellung der Vollzugspläne und der Vollzugsberichte. \*
 
 ###### § 28 Unterricht
 
-<sup>1</sup> Für die Inhaftierten der Abteilung Vollzug besteht ein internes Bildungsangebot.
+<sup>1</sup> Für die Inhaftierten der Abteilungen Vollzug sowie Untersuchungs- und Sicherheitshaft besteht ein internes Bildungsangebot. \*
 
 <sup>2</sup> Das Bildungsangebot wird über externe Leistungserbringer abgedeckt.
 
-###### § 29 Arbeitsentgelt
+###### § 29 Kontoführung \*
 
 <sup>1</sup> Das Arbeitsentgelt der Inhaftierten der Abteilung Vollzug wird anteilsmässig dem Frei- und den Sperrkonten gutgeschrieben. \*
 
 <sup>2</sup> Bei den Inhaftierten der anderen Abteilungen besteht einzig ein Freikonto.
+
+<sup>3</sup> Bei den Inhaftierten der Abteilung Kleingruppe, die bereits über Frei- und Sperrkonten verfügen, wird die bestehende Kontoaufteilung übernommen. \*
 
 ###### § 30 Bargeld, Überweisungen
 
@@ -290,7 +297,7 @@ beschliesst:
 
 ###### § 31 Gebühren, Rückforderungen
 
-<sup>1</sup> Für die Nutzung eines Fernsehgeräts wird eine Gebühr verrechnet.
+<sup>1</sup> Für die Nutzung eines Fernsehgeräts wird eine Gebühr verrechnet. Bei Inhaftierten, die kein Arbeitsentgelt erzielen, kann auf die Erhebung der Gebühr verzichtet werden. \*
 
 <sup>2</sup> Den Inhaftierten werden die Kosten der von ihnen verursachten Sachbeschädigungen sowie der positiven Drogen- und Alkoholtests auferlegt.
 
@@ -328,9 +335,9 @@ beschliesst:
 
 ###### § 36 Trennscheibe
 
-<sup>1</sup> Private Besuche von Inhaftierten in Untersuchungshaft werden hinter der Trennscheibe durchgeführt. Über Ausnahmen entscheidet die Anstaltsleitung in Absprache mit der einweisenden Behörde.
+<sup>1</sup> Die Verfahrensleitung kann anordnen, dass private Besuche von Inhaftierten in Untersuchungs- und Sicherheitshaft hinter einer Trennscheibe durchgeführt werden. \*
 
-<sup>2</sup> Die Anstaltsleitung kann im Einzelfall bei allen anderen Inhaftierten zur Gewährleistung von Ruhe, Ordnung und Sicherheit sowie im Rahmen der erhöhten Fürsorgepflicht Besuche hinter der Trennscheibe anordnen.
+<sup>2</sup> … \*
 
 ###### § 37 Besuchsverbot
 
@@ -345,6 +352,24 @@ beschliesst:
 <sup>1</sup> Bei akuter Gefährdung der körperlichen Unversehrtheit von Inhaftierten, Anstaltspersonal oder Besucherinnen und Besuchern sowie zur Verhinderung einer Flucht kann zur Abwendung dieser Gefahren verhältnismässiger körperlicher oder anderer unmittelbar wirksamer Zwang durch das Anstaltspersonal angewandt werden.
 
 <sup>2</sup> Die Anstaltsleitung ist umgehend über die erfolgte Anwendung von körperlichem oder anderem unmittelbar wirksamem Zwang zu informieren.
+
+###### § 38a \* Sicherheits- und Schutzmassnahmen
+
+<sup>1</sup> Zur Gewährleistung von Ruhe, Ordnung und Sicherheit kann die Anstaltsleitung insbesondere folgende Massnahmen verfügen:
+
+- a) Trennscheibe bei Besuchen;
+- b) Kontakt- und Rayonverbote innerhalb der Anstalt;
+- c) Versetzung auf die Abteilung Kleingruppe;
+- d) Versetzung in eine Zelle mit Videoüberwachung;
+- e) Zelleneinschluss bis maximal zehn Tage;
+- f) Arrest in der Sicherheitszelle bis maximal zehn Tage;
+- g) Versetzung in Einzelhaft.
+
+<sup>2</sup> Die Anordnung anderer geeigneter Sicherheits- und Schutzmassnahmen ist zulässig, soweit diese sich als verhältnismässig erweisen.
+
+<sup>3</sup> Es können mehrere Sicherheits- und Schutzmassnahmen gleichzeitig verfügt werden. Das Verfahren richtet sich nach § 42.
+
+<sup>4</sup> Die Erforderlichkeit der Aufrechterhaltung von Einzelhaft wird spätestens nach einem Monat überprüft.
 
 ###### § 39 Disziplinartatbestände
 
@@ -387,7 +412,7 @@ beschliesst:
 
 <sup>1</sup> Disziplinarsanktionen gemäss § 40 sind von der Anstaltsleitung nach Gewährung des rechtlichen Gehörs schriftlich und begründet zu verfügen.
 
-<sup>2</sup> Sicherungsmassnahmen können vom Personal ohne vorgängige Verfügung umgehend angeordnet und vollzogen werden, wenn sofortiges Handeln im Interesse eines ordnungsgemässen Betriebs notwendig ist. Die Anstaltsleitung verfügt nachträglich formell innerhalb von drei Arbeitstagen.
+<sup>2</sup> Sicherheits- und Schutzmassnahmen können vom Personal ohne vorgängige Verfügung umgehend angeordnet und vollzogen werden, wenn sofortiges Handeln im Interesse eines ordnungsgemässen Betriebs notwendig ist. Die Anstaltsleitung verfügt nachträglich formell innerhalb von drei Arbeitstagen. \*
 
 <sup>3</sup> Einer allfälligen Beschwerde wird die aufschiebende Wirkung entzogen.
 
@@ -439,6 +464,26 @@ GS 2018/011
 | 24.11.2020 | 05.12.2020 | § 34 | Titel geändert | GS 2020/079 |
 | 24.11.2020 | 05.12.2020 | § 34 Abs. 2 | geändert | GS 2020/079 |
 | 24.11.2020 | 05.12.2020 | § 35 Abs. 2 | geändert | GS 2020/079 |
+| 27.02.2024 | 01.03.2024 | § 1 Abs. 1 | geändert | GS 2024/015 |
+| 27.02.2024 | 01.03.2024 | § 1 Abs. 1, g) | geändert | GS 2024/015 |
+| 27.02.2024 | 01.03.2024 | § 1 Abs. 1, h) | eingefügt | GS 2024/015 |
+| 27.02.2024 | 01.03.2024 | § 3 Abs. 2 | geändert | GS 2024/015 |
+| 27.02.2024 | 01.03.2024 | § 5 Abs. 3, a) | geändert | GS 2024/015 |
+| 27.02.2024 | 01.03.2024 | § 8a | eingefügt | GS 2024/015 |
+| 27.02.2024 | 01.03.2024 | § 12 Abs. 1, a) | geändert | GS 2024/015 |
+| 27.02.2024 | 01.03.2024 | § 12 Abs. 1, b) | geändert | GS 2024/015 |
+| 27.02.2024 | 01.03.2024 | § 12 Abs. 1, c) | geändert | GS 2024/015 |
+| 27.02.2024 | 01.03.2024 | § 12 Abs. 1, d) | geändert | GS 2024/015 |
+| 27.02.2024 | 01.03.2024 | § 20 Abs. 1 | geändert | GS 2024/015 |
+| 27.02.2024 | 01.03.2024 | § 27 Abs. 2 | geändert | GS 2024/015 |
+| 27.02.2024 | 01.03.2024 | § 28 Abs. 1 | geändert | GS 2024/015 |
+| 27.02.2024 | 01.03.2024 | § 29 | Titel geändert | GS 2024/015 |
+| 27.02.2024 | 01.03.2024 | § 29 Abs. 3 | eingefügt | GS 2024/015 |
+| 27.02.2024 | 01.03.2024 | § 31 Abs. 1 | geändert | GS 2024/015 |
+| 27.02.2024 | 01.03.2024 | § 36 Abs. 1 | geändert | GS 2024/015 |
+| 27.02.2024 | 01.03.2024 | § 36 Abs. 2 | aufgehoben | GS 2024/015 |
+| 27.02.2024 | 01.03.2024 | § 38a | eingefügt | GS 2024/015 |
+| 27.02.2024 | 01.03.2024 | § 42 Abs. 2 | geändert | GS 2024/015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -446,18 +491,38 @@ GS 2018/011
 |---|---|---|---|---|
 | Erlass | 20.03.2018 | 24.03.2018 | Erstfassung | GS 2018/011 |
 | Ingress | 24.11.2020 | 05.12.2020 | geändert | GS 2020/079 |
+| § 1 Abs. 1 | 27.02.2024 | 01.03.2024 | geändert | GS 2024/015 |
 | § 1 Abs. 1, f) | 24.11.2020 | 05.12.2020 | geändert | GS 2020/079 |
 | § 1 Abs. 1, g) | 24.11.2020 | 05.12.2020 | eingefügt | GS 2020/079 |
+| § 1 Abs. 1, g) | 27.02.2024 | 01.03.2024 | geändert | GS 2024/015 |
+| § 1 Abs. 1, h) | 27.02.2024 | 01.03.2024 | eingefügt | GS 2024/015 |
 | § 1 Abs. 5 | 27.08.2019 | 31.08.2019 | eingefügt | GS 2019/047 |
+| § 3 Abs. 2 | 27.02.2024 | 01.03.2024 | geändert | GS 2024/015 |
+| § 5 Abs. 3, a) | 27.02.2024 | 01.03.2024 | geändert | GS 2024/015 |
+| § 8a | 27.02.2024 | 01.03.2024 | eingefügt | GS 2024/015 |
 | § 10 | 24.11.2020 | 05.12.2020 | Titel geändert | GS 2020/079 |
 | § 10 Abs. 1 | 24.11.2020 | 05.12.2020 | geändert | GS 2020/079 |
 | § 10 Abs. 2 | 24.11.2020 | 05.12.2020 | eingefügt | GS 2020/079 |
 | § 11 Abs. 1 | 24.11.2020 | 05.12.2020 | geändert | GS 2020/079 |
+| § 12 Abs. 1, a) | 27.02.2024 | 01.03.2024 | geändert | GS 2024/015 |
+| § 12 Abs. 1, b) | 27.02.2024 | 01.03.2024 | geändert | GS 2024/015 |
+| § 12 Abs. 1, c) | 27.02.2024 | 01.03.2024 | geändert | GS 2024/015 |
+| § 12 Abs. 1, d) | 27.02.2024 | 01.03.2024 | geändert | GS 2024/015 |
 | § 15 Abs. 1a | 24.11.2020 | 05.12.2020 | eingefügt | GS 2020/079 |
+| § 20 Abs. 1 | 27.02.2024 | 01.03.2024 | geändert | GS 2024/015 |
+| § 27 Abs. 2 | 27.02.2024 | 01.03.2024 | geändert | GS 2024/015 |
+| § 28 Abs. 1 | 27.02.2024 | 01.03.2024 | geändert | GS 2024/015 |
+| § 29 | 27.02.2024 | 01.03.2024 | Titel geändert | GS 2024/015 |
 | § 29 Abs. 1 | 24.11.2020 | 05.12.2020 | geändert | GS 2020/079 |
+| § 29 Abs. 3 | 27.02.2024 | 01.03.2024 | eingefügt | GS 2024/015 |
+| § 31 Abs. 1 | 27.02.2024 | 01.03.2024 | geändert | GS 2024/015 |
 | § 34 | 24.11.2020 | 05.12.2020 | Titel geändert | GS 2020/079 |
 | § 34 Abs. 2 | 24.11.2020 | 05.12.2020 | geändert | GS 2020/079 |
 | § 35 Abs. 2 | 24.11.2020 | 05.12.2020 | geändert | GS 2020/079 |
+| § 36 Abs. 1 | 27.02.2024 | 01.03.2024 | geändert | GS 2024/015 |
+| § 36 Abs. 2 | 27.02.2024 | 01.03.2024 | aufgehoben | GS 2024/015 |
+| § 38a | 27.02.2024 | 01.03.2024 | eingefügt | GS 2024/015 |
+| § 42 Abs. 2 | 27.02.2024 | 01.03.2024 | geändert | GS 2024/015 |
 
 [^1]: SR 101
 [^2]: SR 311.0
@@ -467,6 +532,8 @@ GS 2018/011
 [^6]: SR 322.1
 [^7]: BGS 161.1
 [^8]: BGS 332.33
-[^9]: SR 0.103.3
-[^10]: BGS 511.2
-[^11]: BGS 821.1
+[^9]: SR 311.0
+[^10]: SR 0.103.3
+[^11]: BGS 511.2
+[^12]: BGS 821.1
+[^13]: SR 311.0
