@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.1/versions/7924/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.1/versions/7947/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Verwaltungsrechtspflege
 
 (VRG)
 
-vom 23.05.1991 (Fassung in Kraft getreten am 01.01.2024)
+vom 23.05.1991 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -1013,7 +1013,7 @@ Die Weigerung ist zu begründen.
 
 - a) die Rekurskommission der Universität;
 - b) die Rekurskommission für Bodenverbesserungen;
-- c) die Rekurskommission für die Ersterhebung.
+- c) die Rekurskommission für die Ersterhebung und Erneuerung.
 
 ###### Art. 118 Ausschöpfung der vorgängigen Rechtsmittel
 
@@ -1442,6 +1442,7 @@ BL/AGS 1991 f 242 / d 244
 | 09.09.2021 | Art. 148 Abs. 3 | eingefügt | 01.01.2022 | 2021_111 |
 | 12.10.2023 | Art. 66a | eingefügt | 01.01.2024 | 2023_087 |
 | 12.10.2023 | Art. A1-4a | eingefügt | 01.01.2024 | 2023_087 |
+| 24.11.2023 | Art. 117 Abs. 1, c) | geändert | 01.03.2024 | 2023_113 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1504,6 +1505,7 @@ BL/AGS 1991 f 242 / d 244
 | Art. 115 | geändert | 21.09.1995 | 01.01.1996 | BL/AGS 1995 f 436 / d 440 |
 | Art. 115 | geändert | 17.09.1998 | 01.01.1999 | BL/AGS 1998 f 462 / d 469 |
 | Art. 117 | geändert | 17.03.2015 | 01.01.2016 | 2015_029 |
+| Art. 117 Abs. 1, c) | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 120 | geändert | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 123 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 128 | geändert | 04.10.2006 | 01.01.2007 | 2006_112 |
