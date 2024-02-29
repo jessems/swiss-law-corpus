@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.132.1"
 title: "Arrêté concernant les grilles horaires de la maturité gymnasiale"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/222531/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238526/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11929"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté
 concernant les grilles horaires de la maturité gymnasiale
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret du Grand Conseil, du 9 avril 1997;
@@ -54,10 +54,10 @@ FO 2008 No 21
 5) FO 1997 N° 36
 6) Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011
 7) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013 et de l’A portant modification de l’A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO
-2021 N° 21), avec effet immédiat
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 8) Teneur selon A du 17 octobre 2018 (FO 2018 N° 42) avec effet rétroactif au début de l’année
 scolaire 2018-2019
 
@@ -66,8 +66,8 @@ scolaire 2018-2019
 410.132.1
 2
 
-Le Département de la formation, de la digitalisation et des sports est chargé de
-l'application du présent arrêté.
+Le Département de la formation, des finances et de la digitalisation (DFFD) est
+chargé de l'application du présent arrêté.
 3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
