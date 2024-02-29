@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.192"
 title: "Règlement de la Cité des étudiants"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/226105/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238663/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11694"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 de la Cité des étudiants
 
 Etat au
-1er janvier 2023
+1er mars 2024
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l'article 74 de la loi sur l'Université (LU), du 5 novembre 20021);
@@ -172,7 +172,7 @@ la commission.
 2
 
 Les décisions de la commission peuvent faire l'objet d'un recours auprès du
-Département de la formation, de la digitalisation et des sports, puis au Tribunal
+Département de la formation, des finances et de la digitalisation, puis au Tribunal
 cantonal, conformément à la loi sur la procédure et la juridiction administratives
 (LPJA)8).
 Abrogation
@@ -200,8 +200,8 @@ Recueil systématique de la législation neuchâteloise.
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 RSN 152.130
 FO 2004 N° 36
 
