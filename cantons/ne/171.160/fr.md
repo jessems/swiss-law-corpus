@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "171.160"
 title: "Règlement d'application de la loi sur la péréquation financière intercommunale"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182368/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238505/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10318"
 format: "pdf"
 ---
@@ -19,20 +19,20 @@ de la loi sur la péréquation financière intercommunale
 (RALPFI)
 
 Etat au
-1er janvier 2020
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu les articles 25, 27 et 28 de la loi sur la péréquation financière
-intercommunale, du 2 février 20001);
-sur la proposition du conseiller d'Etat, chef du Département des finances et
-des affaires sociales,
+vu les articles 25, 27 et 28 de la loi sur la péréquation financière intercommunale,
+du 2 février 20001);
+sur la proposition du conseiller d'Etat, chef du Département des finances et des
+affaires sociales,
 arrête:
 
 Objet
 
 Article premier2) 1Le présent règlement fixe la procédure pour le décompte
-annuel de la péréquation financière intercommunale et les versements
-effectués par l'intermédiaire du fonds de péréquation.
+annuel de la péréquation financière intercommunale et les versements effectués
+par l'intermédiaire du fonds de péréquation.
 2
 
 Il détermine également les règles pour le calcul et le versement de la
@@ -67,36 +67,36 @@ Le Conseil d’Etat arrête le décompte annuel de l’année n au plus tard le 
 septembre de l’année n-1.
 5
 
+Bases du
+décompte
+
 FO 2000 No 97
 1) RSN 171.16
 2) Teneur selon A du 22 mars 2006 (FO 2006 N° 23)
 3) Teneur selon A du 22 mars 2006 (FO 2006 N° 23), A du 22 juin 2015 (FO 2015 N° 25) avec
-effet rétroactif au 1er janvier 2015 et A du 22 mai 2019 (FO 2019 N° 24) avec effet au 1 er
-janvier 2020
+effet rétroactif au 1er janvier 2015 et A du 22 mai 2019 (FO 2019 N° 24) avec effet au 1 er janvier
+2020
 
 1
 
 171.160
-Bases du
-décompte
-
 Art. 2a4) 1Le produit de l'impôt des personnes physiques harmonisé et de
 l'impôt à la source harmonisé se détermine selon l'article 6 de la loi.
 2
 
-Le coefficient de l'impôt communal pris en compte dans le calcul de l'indice
-des ressources fiscales harmonisées est celui de la période considérée. Il
-s'applique aussi bien au produit de l'impôt des personnes physiques et à celui
-de l'impôt à la source perçus au cours de l'année considérée relatifs à la
-période considérée qu'à ceux perçus au cours de l'année considérée relatifs
-aux périodes antérieures.
+Le coefficient de l'impôt communal pris en compte dans le calcul de l'indice des
+ressources fiscales harmonisées est celui de la période considérée. Il s'applique
+aussi bien au produit de l'impôt des personnes physiques et à celui de l'impôt à
+la source perçus au cours de l'année considérée relatifs à la période considérée
+qu'à ceux perçus au cours de l'année considérée relatifs aux périodes
+antérieures.
 3
 
 A titre exceptionnel, lorsqu'une modification importante du coefficient fiscal
 communal l'impose, le Conseil d'Etat peut déroger à la règle visée à l'alinéa
 précédent et décider que les ressources fiscales perçues au titre des périodes
-fiscales précédant la modification seront harmonisées sur la base du
-coefficient d'impôt en vigueur avant la modification.
+fiscales précédant la modification seront harmonisées sur la base du coefficient
+d'impôt en vigueur avant la modification.
 4
 
 L'indice de ressources fiscales harmonisées est déterminé exclusivement sur
@@ -105,16 +105,16 @@ communaux).
 Péréquation
 verticale
 
-Art. 35) 1Le montant réparti entre les communes bénéficiaires de la
-péréquation verticale correspond au montant permettant à chacune d'elles de
-disposer du revenu fiscal minimal fixé dans la loi, dans la limite des moyens
-affectés par la loi au fonds d'aide aux communes.
+Art. 35) 1Le montant réparti entre les communes bénéficiaires de la péréquation
+verticale correspond au montant permettant à chacune d'elles de disposer du
+revenu fiscal minimal fixé dans la loi, dans la limite des moyens affectés par la
+loi au fonds d'aide aux communes.
 2
 
-Le revenu fiscal minimal se détermine à partir de l'indice de ressources
-fiscales harmonisées établi selon les bases de calcul fixées dans la loi, après
-prise en considération des montants perçus au titre de la péréquation
-horizontale des ressources.
+Le revenu fiscal minimal se détermine à partir de l'indice de ressources fiscales
+harmonisées établi selon les bases de calcul fixées dans la loi, après prise en
+considération des montants perçus au titre de la péréquation horizontale des
+ressources.
 3
 
 Abrogé.
@@ -144,8 +144,6 @@ bénéficiaires leur sont communiqués en règle générale 30 jours avant
 l'échéance.
 Acompte
 
-Art. 57)
-
 4)
 
 5)
@@ -154,19 +152,21 @@ Art. 57)
 
 2
 
+Introduit par A du 22 juin 2015 (FO 2015 N° 25) avec effet rétroactif au 1 er janvier 2015 et
+modifié par A du 22 mai 2019 (FO 2019 N° 24) avec effet au 1 er janvier 2020
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23), A du 22 juin 2015 (FO 2015 N° 25 et FO
+2015 N° 26) avec effet rétroactif au 1er janvier 2015 et A du 22 mai 2019 (FO 2019 N° 24) avec
+effet au 1er janvier 2020
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) et A du 22 mai 2019 (FO 2019 N° 24) avec
+effet au 1er janvier 2020
+
+171.160
+Art. 57)
+
 1
 
 L'acompte correspond à 50% du montant du décompte annuel.
 
-Introduit par A du 22 juin 2015 (FO 2015 N° 25) avec effet rétroactif au 1 er janvier 2015 et
-modifié par A du 22 mai 2019 (FO 2019 N° 24) avec effet au 1 er janvier 2020
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23), A du 22 juin 2015 (FO 2015 N° 25 et FO
-2015 N° 26) avec effet rétroactif au 1er janvier 2015 et A du 22 mai 2019 (FO 2019 N° 24)
-avec effet au 1er janvier 2020
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) et A du 22 mai 2019 (FO 2019 N° 24)
-avec effet au 1er janvier 2020
-
-171.160
 2
 
 Abrogé.
@@ -181,8 +181,8 @@ Art. 79)
 Intérêt moratoire
 
 Art. 810) 1Un intérêt moratoire au taux de 5% est calculé sur tout montant
-impayé dû par les communes au fonds de péréquation, dès le lendemain de
-son échéance.
+impayé dû par les communes au fonds de péréquation, dès le lendemain de son
+échéance.
 2
 
 L'intérêt moratoire est ajouté à l'acompte ou au versement final suivant.
@@ -205,8 +205,8 @@ Le présent règlement entre en vigueur le 1er janvier 2001.
 
 2
 
-Le Département des finances et de la santé est chargé de son application.
-
+Le Département de la formation, des finances et de la digitalisation est chargé
+de son application.
 3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -214,16 +214,17 @@ neuchâteloise.
 
 7)
 
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) et A du 22 juin 2015 (FO 2015 N° 25)
-avec effet rétroactif au 1er janvier 2015
-8) Teneur selon A du 22 mars 2006 (FO 2006 N° 23) et A du 22 juin 2015 (FO 2015 N° 25)
-avec effet rétroactif au 1er janvier 2015
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) et A du 22 juin 2015 (FO 2015 N° 25) avec
+effet rétroactif au 1er janvier 2015
+8) Teneur selon A du 22 mars 2006 (FO 2006 N° 23) et A du 22 juin 2015 (FO 2015 N° 25) avec
+effet rétroactif au 1er janvier 2015
 9) Abrogé par A du 22 mai 2019 (FO 2019 N° 24) avec effet au 1 er janvier 2020
 10) Teneur selon A du 22 mars 2006 (FO 2006 N° 23)
 11) Introduit par A du 22 mars 2006 (FO 2006 N° 23)
-12) Introduit par A du 22 mars 2006 (FO 2006 N° 23). La désignation du département a été
-adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
-départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
-1er août 2013.
+12) Introduit par A du 22 mars 2006 (FO 2006 N° 23). La désignation du département a été adaptée
+en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et
+de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de
+l’A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 6
+mars 2024 (FO 2024 N° 10), avec effet au 1er mars 2024
 
 3
