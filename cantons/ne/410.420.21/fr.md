@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.420.21"
 title: "Arrêté fixant les indemnités de remplacement dans les écoles publiques"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/215611/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238533/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11677"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les indemnités de remplacement dans les écoles
 publiques
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19951);
@@ -30,8 +30,8 @@ arrête:
 
 Article premier3) Les remplaçants des membres du personnel des écoles
 publiques empêchés de remplir leurs fonctions sont rémunérés sur la base du
-barème arrêté par le Département de la formation, de la digitalisation et des
-sports (ci-après: le département).
+barème arrêté par le Département de la formation, des finances et de la
+digitalisation (DFFD) (ci-après: le département).
 Art. 2 La rémunération fixée comprend le droit aux vacances et le 13e salaire.
 Art. 34) Selon les cas, les organes de paiement des maîtres remplaçants sont
 les suivants:
@@ -69,10 +69,10 @@ RLN XV 86
 1) Teneur selon A du 26 juin 2017 (FO 2017 N° 26 avec effet au 1 er août 2017; RSN 152.510
 2) Abrogé par A du 26 juin 2017 (FO 2017 N° 26 avec effet au 1er août 2017
 3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013 et de l’A portant modification de l’A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO
-2021 N° 21), avec effet immédiat.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 4) Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1er août 2017
 5) Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1er août 2017
 
