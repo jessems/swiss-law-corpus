@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.11"
 title: "Ausführungsreglement zum Gesetz über die Bodenverbesserungen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.11/versions/7049/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.11/versions/7978/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5745"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement d'exécution de la loi sur les améliorations foncières
 
-du 11.08.1992 (version entrée en vigueur le 01.01.2022)
+du 11.08.1992 (version entrée en vigueur le 01.03.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -255,7 +255,7 @@ Arrête:
 
 <sup>2</sup> Lorsque la différence entre la surface du remaniement et celle du registre foncier dépasse les écarts habituels, la surface du remaniement fait l'objet d'une remarque à l'état descriptif du registre foncier.
 
-<sup>3</sup> Elle est soumise au visa du Service du cadastre et de la géomatique et de Grangeneuve.
+<sup>3</sup> Elle est soumise au visa du Service de la géoinformation et de Grangeneuve.
 
 ###### Art. 34 Ancien état (art. 91 LAF) – Enquête (art. 120 al. 1 let. b LAF)
 
@@ -379,7 +379,7 @@ Arrête:
 
 <sup>1</sup> En vue de l'établissement du cadastre transitoire, le géomètre consulte le conservateur du registre foncier lorsqu'il arrête le libellé des inscriptions, des annotations et des mentions.
 
-<sup>2</sup> Les plans et l'état descriptif du cadastre transitoire sont établis conformément aux directives élaborées en collaboration avec le Service du cadastre et de la géomatique et contrôlés par ce dernier.
+<sup>2</sup> Les plans et l'état descriptif du cadastre transitoire sont établis conformément aux directives élaborées en collaboration avec le Service de la géoinformation et contrôlés par ce dernier.
 
 ###### Art. 53 Publication (art. 118 LAF)
 
@@ -640,6 +640,8 @@ BL/AGS 1992 f 294 / d 294
 | 14.12.2021 | Art. 33 al. 3 | modifié | 01.01.2022 | 2021_186 |
 | 14.12.2021 | Art. 67 al. 1 | modifié | 01.01.2022 | 2021_186 |
 | 14.12.2021 | Art. 85a al. 1 | modifié | 01.01.2022 | 2021_186 |
+| 20.02.2024 | Art. 33 al. 3 | modifié | 01.03.2024 | 2024_016 |
+| 20.02.2024 | Art. 52 al. 2 | modifié | 01.03.2024 | 2024_016 |
 
 # Tableau des modifications – Par article
 
@@ -664,8 +666,10 @@ BL/AGS 1992 f 294 / d 294
 | Art. 33 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 33 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 33 al. 3 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 33 al. 3 | modifié | 20.02.2024 | 01.03.2024 | 2024_016 |
 | Art. 47 | modifié | 22.03.2005 | 01.04.2005 | 2005_036 |
 | Art. 52 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 52 al. 2 | modifié | 20.02.2024 | 01.03.2024 | 2024_016 |
 | Art. 54 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 67 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 67 al. 1 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |

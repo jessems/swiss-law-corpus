@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.11"
 title: "Ausführungsreglement zum Gesetz über die Bodenverbesserungen"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.11/versions/7049/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.11/versions/7978/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5745"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsreglement zum Gesetz über die Bodenverbesserungen
 
-vom 11.08.1992 (Fassung in Kraft getreten am 01.01.2022)
+vom 11.08.1992 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -255,7 +255,7 @@ beschliesst:
 
 <sup>2</sup> Überschreitet die Differenz zwischen der Fläche gemäss Güterzusammenlegung und der im Grundbuch eingetragenen Fläche die übliche Toleranzgrenze, so ist die Fläche gemäss Güterzusammenlegung in Form einer Bemerkung in der Liegenschaftsbeschreibung des Grundbuchs einzutragen.
 
-<sup>3</sup> Diese Eintragung untersteht der Genehmigung des Amtes für Vermessung und Geomatik und von Grangeneuve.
+<sup>3</sup> Diese Eintragung untersteht der Genehmigung des Amtes für Geoinformation und von Grangeneuve.
 
 ###### Art. 34 Alter Zustand (Art. 91 BVG) – Auflage (Art. 120 Abs. 1 Bst. b BVG)
 
@@ -379,7 +379,7 @@ beschliesst:
 
 <sup>1</sup> Im Hinblick auf die Erstellung des Übergangskatasters zieht der Geometer den Grundbuchverwalter bei, wenn er den Wortlaut der Eintragungen, der Vormerkungen und der Anmerkungen festsetzt.
 
-<sup>2</sup> Die Pläne und die Grundstückbeschreibung des Übergangskatasters werden gemäss den unter Mitwirkung des Amtes für Vermessung und Geomatik ausgearbeiteten Weisungen erstellt und von diesem Amt kontrolliert.
+<sup>2</sup> Die Pläne und die Grundstückbeschreibung des Übergangskatasters werden gemäss den unter Mitwirkung des Amtes für Geoinformation ausgearbeiteten Weisungen erstellt und von diesem Amt kontrolliert.
 
 ###### Art. 53 Veröffentlichung (Art. 118 BVG)
 
@@ -642,6 +642,8 @@ BL/AGS 1992 f 294 / d 294
 | 14.12.2021 | Art. 33 Abs. 3 | geändert | 01.01.2022 | 2021_186 |
 | 14.12.2021 | Art. 67 Abs. 1 | geändert | 01.01.2022 | 2021_186 |
 | 14.12.2021 | Art. 85a Abs. 1 | geändert | 01.01.2022 | 2021_186 |
+| 20.02.2024 | Art. 33 Abs. 3 | geändert | 01.03.2024 | 2024_016 |
+| 20.02.2024 | Art. 52 Abs. 2 | geändert | 01.03.2024 | 2024_016 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -666,8 +668,10 @@ BL/AGS 1992 f 294 / d 294
 | Art. 33 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 33 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 33 Abs. 3 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 33 Abs. 3 | geändert | 20.02.2024 | 01.03.2024 | 2024_016 |
 | Art. 47 | geändert | 22.03.2005 | 01.04.2005 | 2005_036 |
 | Art. 52 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 52 Abs. 2 | geändert | 20.02.2024 | 01.03.2024 | 2024_016 |
 | Art. 54 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 67 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 67 Abs. 1 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
