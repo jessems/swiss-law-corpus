@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.10"
 title: "Loi sur l'organisation scolaire"
 lang: "fr"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/226060/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238513/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10670"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur l'organisation scolaire (LOS)
 
 Etat au
-1er septembre 2021
+1er mars 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 27 de la Constitution fédérale1);
@@ -136,9 +136,9 @@ Art. 714) 1L'enseignement privé correspondant à la scolarité obligatoire doit
 équivalent à celui des écoles publiques.
 2
 
-Le Département de la formation, de la digitalisation et des sports peut admettre
-des dérogations, notamment pour les élèves de langue maternelle étrangère
-dont le séjour dans le canton est temporaire.
+Le Département de la formation, des finances et de la digitalisation (DFFD) peut
+admettre des dérogations, notamment pour les élèves de langue maternelle
+étrangère dont le séjour dans le canton est temporaire.
 Enseignement
 religieux
 
@@ -170,7 +170,7 @@ Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'ann�
 14) Teneur selon L du 30 janvier 1990 (RLN XV 15) et L du 25 janvier 2005 (FO 2005 N° 10) avec
 effet au 31 mai 2005. La désignation du département a été adaptée en application de l'article
 40a de la L portant modification de la L sur l'organisation du Conseil d'État et de l'administration
-cantonale, du 29 juin 2021 (FO 2021 N° 27), avec effet au 1er septembre 2021.
+cantonale (LCE), du 22 mars 1983
 15) Teneur selon L du 30 janvier 1990 (RLN XV 15), L du 25 janvier 2005 (FO 2005 N° 10) avec
 effet au 31 mai 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année
 scolaire 2011-2012
@@ -241,7 +241,7 @@ Abrogé par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'anné
 17) Teneur selon L du 30 janvier 1990 (RLN XV 15), L du 25 janvier 2005 (FO 2005 N° 10) avec
 effet au 31 mai 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année
 scolaire 2011-2012
-18) Teneur selon L du18 février 2014 (FO 2014 N° 11) avec effet au 1er août 2014
+18) Teneur selon L du18 février 2014 (FO 2014 N° 11) avec effet au 1 er août 2014
 19) Teneur selon L du 25 juin 2008 (FO 2008 N° 33) et L du 25 janvier 2011 (FO 2011 N° 5) avec
 effet au début de l'année scolaire 2011-2012
 20) Teneur selon L du 7 décembre 2004 (FO 2004 N° 96) et L du 25 janvier 2011 (FO 2011 N° 5)
@@ -326,7 +326,7 @@ scolaire 2017-2018
 26) Teneur selon L du 26 mars 1991 (RLN XV 454)
 27) Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
-28) Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er août 2014
+28) Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er août 2014
 
 4
 
@@ -412,7 +412,7 @@ Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'ann�
 2011-2012
 30) Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012 et L du 24 avril 2012 (FO 2012 N° 18) avec effet au 1er août 2012
-31) Abrogé par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire 20112012 et introduit par L du 24 avril 2012 (FO 2012 N° 18) avec effet au 1 er août 2012
+31) Abrogé par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire 20112012 et introduit par L du 24 avril 2012 (FO 2012 N° 18) avec effet au 1er août 2012
 32) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
 5
@@ -567,7 +567,7 @@ a) aux relations intercantonales en matière de coordination scolaire;
 
 Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
-37) Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+37) Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
 38) Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
 39) Teneur selon L du 21 juin 2000 (FO 2000 N° 49)
 40) Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
@@ -723,7 +723,7 @@ avec effet au 1er janvier 2016
 45) Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
 46) Teneur selon L du 1er février 1999 (FO 1999 N° 12)
 47) Abrogé par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1 er janvier 2016
-48) Abrogé par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1er janvier 2016
+48) Abrogé par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1 er janvier 2016
 49) Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
 50) Abrogé par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1 er janvier 2016
 
@@ -810,7 +810,7 @@ Le Conseil d'Etat arrête le montant maximal d'un tel remboursement.
 
 Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire 20112012
 52) RSN 150.30
-53) Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire 20112012 et modifié par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er août 2014
+53) Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire 20112012 et modifié par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er août 2014
 54) Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
 55) Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
@@ -872,7 +872,7 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 
 56)
 
-Introduit par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1 er janvier 2016
+Introduit par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1er janvier 2016
 Abrogé par L du 26 mars 1991 (RLN XV 454)
 58) Abrogé par L du 26 mars 1991 (RLN XV 454)
 59) Abrogé par L du 26 mars 1991 (RLN XV 454)
