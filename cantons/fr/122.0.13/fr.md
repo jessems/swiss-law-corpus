@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2022-12-01"
-source: "https://www.lexfind.ch/tolv/223409/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236398/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.13
 Ordonnance désignant les unités administratives des
 Directions du Conseil d'Etat et de la Chancellerie d'Etat
-du 09.07.2002 (version entrée en vigueur le 01.12.2022)
+du 09.07.2002 (version entrée en vigueur le 01.03.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 71 al. 1 let. b et c et 51 al. 3 de la loi du 16 octobre 2001 sur
@@ -177,7 +177,7 @@ d) …
 e) le Service du personnel et d'organisation (SPO);
 f)
 le Service de l'informatique et des télécommunications (SITel);
-g) le Service du cadastre et de la géomatique (SCG);
+g) le Service de la géoinformation (SGéo);
 h) les Registres fonciers (par district: RFSa, RFSi, RFGr, RFLac, RFGl,
 RFBr, RFVe).
 2
@@ -606,6 +606,7 @@ Annexe 1
 18.02.2022
 08.11.2022
 08.11.2022
+20.02.2024
 
 Art. 4 al. 2, c)
 Annexe 1
@@ -631,6 +632,7 @@ Art. 4 al. 1, a)
 Art. 7 al. 1, a)
 Art. 2 al. 1, c)
 Annexe 1
+Art. 6 al. 1, g)
 
 Type de
 modification
@@ -681,6 +683,7 @@ modifié
 modifié
 modifié
 contenu modifié
+modifié
 
 8
 
@@ -736,6 +739,7 @@ Source (ROF depuis 2002)
 01.02.2022
 01.12.2022
 01.12.2022
+01.03.2024
 
 2021_103
 2021_103
@@ -761,6 +765,7 @@ Source (ROF depuis 2002)
 2022_018
 2022_113
 2022_113
+2024_016
 
 2012_023
 2012_023
@@ -1058,6 +1063,7 @@ Art. 5
 Art. 5
 Art. 6
 Art. 6
+Art. 6 al. 1, g)
 Art. 7
 Art. 7
 Art. 7
@@ -1103,6 +1109,7 @@ Annexe 1
 
 Type de
 modification
+modifié
 modifié
 modifié
 modifié
@@ -1160,6 +1167,7 @@ Source (ROF depuis 2002)
 04.11.2014
 03.12.2002
 16.06.2015
+20.02.2024
 03.12.2002
 06.12.2011
 27.05.2014
@@ -1206,6 +1214,7 @@ vigueur
 01.01.2015
 01.01.2003
 01.01.2016
+01.03.2024
 01.01.2003
 01.01.2012
 01.07.2014
@@ -1267,6 +1276,7 @@ vigueur
 2014_080
 2002_131
 2015_054
+2024_016
 2002_131
 2011_135
 2014_052

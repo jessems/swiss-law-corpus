@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2022-12-01"
-source: "https://www.lexfind.ch/tolv/223409/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236398/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.13
 Verordnung zur Bezeichnung der Verwaltungseinheiten der
 Direktionen des Staatsrats und der Staatskanzlei
-vom 09.07.2002 (Fassung in Kraft getreten am 01.12.2022)
+vom 09.07.2002 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 71 Abs. 1 Bst. b und c und 51 Abs. 3 des Gesetzes
@@ -173,7 +173,7 @@ d) …
 e) das Amt für Personal und Organisation (POA);
 f)
 das Amt für Informatik und Telekommunikation (ITA);
-g) das Amt für Vermessung und Geomatik (VGA);
+g) das Amt für Geoinformation (GeoIA);
 h) die Grundbuchämter (nach Bezirk: GBSa, GBSense, GBGr, GBSee,
 GBGl, GBBr, GBVi).
 2
@@ -598,6 +598,7 @@ Anhang 1
 18.02.2022
 08.11.2022
 08.11.2022
+20.02.2024
 
 Art. 4 Abs. 2, c)
 Anhang 1
@@ -623,6 +624,7 @@ Art. 4 Abs. 1, a)
 Art. 7 Abs. 1, a)
 Art. 2 Abs. 1, c)
 Anhang 1
+Art. 6 Abs. 1, g)
 
 Änderungstyp
 Inhalt geändert
@@ -671,6 +673,7 @@ geändert
 geändert
 geändert
 Inhalt geändert
+geändert
 
 8
 
@@ -746,6 +749,7 @@ Quelle (ASF seit 2002)
 01.02.2022
 01.12.2022
 01.12.2022
+01.03.2024
 
 2021_103
 2021_103
@@ -771,6 +775,7 @@ Quelle (ASF seit 2002)
 2022_018
 2022_113
 2022_113
+2024_016
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
@@ -1047,6 +1052,7 @@ Art. 5
 Art. 5
 Art. 6
 Art. 6
+Art. 6 Abs. 1, g)
 Art. 7
 Art. 7
 Art. 7
@@ -1091,6 +1097,7 @@ Anhang 1
 Anhang 1
 
 Änderungstyp
+geändert
 geändert
 geändert
 geändert
@@ -1143,6 +1150,7 @@ Beschluss
 04.11.2014
 03.12.2002
 16.06.2015
+20.02.2024
 03.12.2002
 06.12.2011
 27.05.2014
@@ -1187,6 +1195,7 @@ Inkrafttreten
 01.01.2015
 01.01.2003
 01.01.2016
+01.03.2024
 01.01.2003
 01.01.2012
 01.07.2014
@@ -1231,6 +1240,7 @@ Quelle (ASF seit 2002)
 2014_080
 2002_131
 2015_054
+2024_016
 2002_131
 2011_135
 2014_052
