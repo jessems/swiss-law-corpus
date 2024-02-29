@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.60"
 title: "Arrêté concernant les relocalisations et l'aménagement des locaux des unités de l'administration cantonale"
 lang: "fr"
-version: "2013-08-14"
-source: "https://www.lexfind.ch/tolv/226142/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238602/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11173"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les relocalisations et l'aménagement
 des locaux des unités de l'administration cantonale
 
 Etat au
-14 août 2013
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -63,24 +63,26 @@ Art. 33) 1Il est créé une commission du logement de l'administration (ci-aprè
 la commission).
 2
 
-La commission est présidée par la cheffe ou le chef du Département des
-finances et de la santé.
-3
-
-Elle est composée:
-
+La commission est présidée par la cheffe ou le chef du Département de la
+formation, des finances et de la digitalisation.
 FO 2006 No 19
 1) RSN 151.10
 2) RSN 601
 3) Teneur selon A du 10 décembre 2007 (FO 2007 N° 94), A du 15 août 2012 (FO 2012 N° 33)
-avec effet rétroactif au 1er août 2012 et A du 14 août 2013 (FO 2013 N° 31) avec effet
-immédiat
+avec effet rétroactif au 1er août 2012 et A du 14 août 2013 (FO 2013 N° 31) avec effet immédiat.
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
 
 1
 
 601.60
-a) de la secrétaire générale ou du secrétaire général du Département des
-finances et de la santé;
+3
+
+Elle est composée:
+
+a) de la secrétaire générale ou du secrétaire général du Département de la
+formation, des finances et de la digitalisation;
 b) de la cheffe ou du chef du service des bâtiments de l'Etat;
 c) de la cheffe ou du chef du domaine immobilier du service des bâtiments de
 l'Etat;
@@ -89,25 +91,25 @@ e) de la responsable ou du responsable des télécommunications
 (administrateur système) du service informatique de l'Entité neuchâteloise;
 f) d'une des collaboratrices ou d'un des collaborateurs du service des achats,
 de la logistique et des imprimés;
-g) d'une des collaboratrices ou d'un des collaborateurs technique du service
-des bâtiments.
-Le service des bâtiments de l’Etat assume le secrétariat de la commission
-ainsi que la préparation et le suivi des décisions prises par la commission.
+g) d'une des collaboratrices ou d'un des collaborateurs technique du service des
+bâtiments.
+Le service des bâtiments de l’Etat assume le secrétariat de la commission ainsi
+que la préparation et le suivi des décisions prises par la commission.
 4
 
 Compétences
 
-Art. 4 1La commission assure la planification et la coordination d'ensemble
-des besoins de l'administration cantonale en matière de logement, au double
-plan technique et financier.
+Art. 4 1La commission assure la planification et la coordination d'ensemble des
+besoins de l'administration cantonale en matière de logement, au double plan
+technique et financier.
 2
 
 A cet effet, elle examine les demandes des entités énumérées à l'article 2, les
-répartit selon un ordre de priorités et décide des suites qu'elle entend leur
-donner en fonction des délais, des contraintes techniques et des moyens à
-disposition. Il est tenu compte également du financement de l'unité
-administrative demanderesse. La commission communique son préavis ou ses
-décisions aux secrétariats généraux des départements.
+répartit selon un ordre de priorités et décide des suites qu'elle entend leur donner
+en fonction des délais, des contraintes techniques et des moyens à disposition.
+Il est tenu compte également du financement de l'unité administrative
+demanderesse. La commission communique son préavis ou ses décisions aux
+secrétariats généraux des départements.
 3
 
 Les procédures de préparation, de traitement et de suivi des dossiers sont
@@ -128,17 +130,21 @@ au plus tard lors de l'établissement du budget.
 2
 
 La commission sollicite les secrétaires généraux-ales des départements et de
-la chancellerie pour l'établissement et l'actualisation de la planification
-générale, ainsi que la préparation des directives administratives et techniques
-en relation avec l'exécution du présent arrêté.
+la chancellerie pour l'établissement et l'actualisation de la planification générale,
+ainsi que la préparation des directives administratives et techniques en relation
+avec l'exécution du présent arrêté.
 3
 
 La commission rencontre régulièrement les secrétaires généraux-ales des
 départements et de la chancellerie.
 
+l'organisation des départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10),
+avec effet au 1er mars 2024
+
 2
 
 601.60
+
 CHAPITRE 4
 Financement et travaux
 Inscription
@@ -164,8 +170,8 @@ dans le compte de fonctionnement du service des bâtiments à la rubrique
 
 Travaux
 
-Art. 85) Les travaux sont exécutés sous la direction et la surveillance du
-service des bâtiments de l'Etat, avec l’appui du service informatique de l'Entité
+Art. 85) Les travaux sont exécutés sous la direction et la surveillance du service
+des bâtiments de l'Etat, avec l’appui du service informatique de l'Entité
 neuchâteloise et en collaboration avec le service concerné.
 
 Surfaces louées
@@ -178,23 +184,22 @@ Les locaux de l'Etat ne peuvent pas être loués à des tiers sans l'avis de la
 commission.
 3
 
-Les baux à loyer sont signés par la cheffe ou le chef du Département des
-finances et de la santé.
+Les baux à loyer sont signés par la cheffe ou le chef du Département de la
+formation, des finances et de la digitalisation.
 
 CHAPITRE 5
 Dispositions finales
 Abrogation
 
-Art. 10 Le présent arrêté abroge l'arrêté concernant les demandes de
-location et d'ameublement des services de l'administration cantonale, du
-28 juin 20007).
+Art. 10 Le présent arrêté abroge l'arrêté concernant les demandes de location
+et d'ameublement des services de l'administration cantonale, du 28 juin 20007).
 
 Exécution, entrée
 en vigueur et
 publication
 
-Art. 118) 1Le Département des finances et de la santé est chargé de
-l'application du présent arrêté.
+Art. 118) 1Le Département de la formation, des finances et de la digitalisation
+est chargé de l'application du présent arrêté.
 2
 
 Le présent arrêté entre immédiatement en vigueur.
@@ -213,12 +218,12 @@ neuchâteloise.
 8)
 
 Teneur selon A 14 août 2013 (FO 2013 N° 31) avec effet immédiat
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94) et A du 15 août 2012 (FO 2012 N°
-33) avec effet rétroactif au 1er août 2012
-Teneur selon A du 15 août 2012 (FO 2012 N° 33) avec effet rétroactif au 1er août 2012 et A
-14 août 2013 (FO 2013 N° 31) avec effet immédiat
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94) et A du 15 août 2012 (FO 2012 N° 33)
+avec effet rétroactif au 1er août 2012
+Teneur selon A du 15 août 2012 (FO 2012 N° 33) avec effet rétroactif au 1er août 2012 et A 14
+août 2013 (FO 2013 N° 31) avec effet immédiat
 FO 2000 N° 50
-Teneur selon A du 15 août 2012 (FO 2012 N° 33) avec effet rétroactif au 1er août 2012 et A
-14 août 2013 (FO 2013 N° 31) avec effet immédiat
+Teneur selon A du 15 août 2012 (FO 2012 N° 33) avec effet rétroactif au 1er août 2012 et A 14
+août 2013 (FO 2013 N° 31) avec effet immédiat
 
 3
