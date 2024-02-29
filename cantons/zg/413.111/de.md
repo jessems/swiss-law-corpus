@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.111"
 title: "Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung"
 lang: "de"
-version: "2022-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.111/versions/2282/show_as_json"
+version: "2024-03-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.111/versions/2532/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20190"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung
 
-Vom 5. Juni 2012 (Stand 1. Januar 2022)
+Vom 5. Juni 2012 (Stand 1. März 2024)
 
 Das Amt für Berufsbildung des Kantons Zug,
 
 gestützt auf § 2 Abs. 2 Bst. a–c des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen vom 30. August 2001[^1],
 
-verfügt:
+beschliesst:
 
 ###### § 1 Lehrbetriebsverbunde
 
@@ -58,6 +58,8 @@ verfügt:
 
 <sup>9</sup> Die Abrechnung erfolgt am Ende des Kalenderjahrs. Der Kanton kann per Ende des 1. Quartals eine Vorauszahlung von maximal 70 % des erwarteten Kantonsbeitrags leisten.
 
+<sup>10</sup> Das Amt für Berufsbildung übernimmt den Arbeitgeberbeitrag für Lernende ohne Lehrvertrag, welcher beim Besuch der überbetrieblichen Kurse anfällt. \*
+
 ###### § 3 Bildungsbewilligung
 
 <sup>1</sup> Die Bildungsbewilligung ist vor dem Abschluss von Lehrverträgen einzuholen.
@@ -82,6 +84,8 @@ verfügt:
 
 <sup>2</sup> Gesuche um Befreiung von Kursen für Berufsbildnerinnen und Berufsbildner sind dem Amt mit der Meldung der/des Berufsbildungsverantwortlichen einzureichen. Dem Gesuch sind die Unterlagen zum Nachweis einer gleichwertigen Ausbildung beizulegen.
 
+<sup>3</sup> Auf Gesuch hin kann sich das Amt für Berufsbildung an den Kosten eines anderweitig absolvierten Kurses (durchgeführt durch einen anderen Anbieter) beteiligen, sofern dieser denselben Qualitätsansprüchen genügt. \*
+
 ###### § 7 Aufnahmeverfahren an die Berufsmaturitätsschulen
 
 <sup>1</sup> Schülerinnen und Schüler der 3. Klasse der Sekundarschule der gemeindlichen und privaten Schulen aus dem Kanton Zug sowie aus dem Schulischen Brückenangebot des Kantons Zug, die den Zuweisungsentscheid zur Berufsmaturitätsschule gemäss § 27f des Reglements über die Promotion an den öffentlichen Schulen vom 5. Juni 1982[^2] vorweisen, können prüfungsfrei in die lehrbegleitenden Berufsmaturitätsschulen (BM 1) eintreten. Dabei gilt bei der Erfahrungsnote für den Eintritt in die Berufsmaturitätsschulen ein Orientierungswert von 5.0. \*
@@ -100,6 +104,8 @@ verfügt:
 
 <sup>7</sup> Für gelernte Berufsleute, die im Besitz eines eidgenössischen Fähigkeitszeugnisses sind, kommt das Aufnahmeverfahren an eine Berufsmaturitätsschule (BM 2) gemäss Abs. 3 und 4 in erwachsenengerechter Form sinngemäss zur Anwendung und ist in den Reglementen der Berufsmaturitätsschulen des Kantons Zug geregelt. \*
 
+<sup>7a</sup> Die Berufsmaturitätsschulen reichen dem Amt für Berufsbildung ihre Reglemente nach erfolgter Anpassung ein[^3]. \*
+
 <sup>8</sup> Die Anmeldung an eine Berufsmaturitätsschule (BM 2) für gelernte Berufsleute, die im Besitz eines eidgenössischen Fähigkeitszeugnisses sind, erfolgt direkt an die entsprechende Berufsmaturitätsschule. \*
 
 <sup>9</sup> Mit Bezug auf den Eintritt in eine Berufsmaturitätsschule für gelernte Berufsleute entscheidet das Amt über die Gleichwertigkeit von Berufsabschlüssen, die ausserhalb der SBFI-Normen erworben worden sind. \*
@@ -112,7 +118,7 @@ verfügt:
 
 ###### § 8 Kostenübernahme beim Berufsabschluss für Erwachsene und bei der höheren Berufsbildung \*
 
-<sup>1</sup> Der aktuelle Wohnsitzkanton übernimmt die Kosten einer Nachholbildung oder Validierung von Bildungsleistungen gemäss Art. 31 und Art. 32 der Berufsbildungsverordnung[^3].
+<sup>1</sup> Der aktuelle Wohnsitzkanton übernimmt die Kosten einer Nachholbildung oder Validierung von Bildungsleistungen gemäss Art. 31 und Art. 32 der Berufsbildungsverordnung[^4].
 
 <sup>2</sup> Für die Kostenübernahme besteht keine Alterslimite. \*
 
@@ -163,6 +169,9 @@ GS 31, 531
 | 28.11.2019 | 01.01.2020 | § 10 | aufgehoben | GS 2019/064 |
 | 28.11.2019 | 01.01.2020 | § 11 | aufgehoben | GS 2019/064 |
 | 04.11.2021 | 01.01.2022 | § 7a | eingefügt | GS 2021/064 |
+| 15.02.2024 | 01.03.2024 | § 2 Abs. 10 | eingefügt | GS 2024/008 |
+| 15.02.2024 | 01.03.2024 | § 6 Abs. 3 | eingefügt | GS 2024/008 |
+| 15.02.2024 | 01.03.2024 | § 7 Abs. 7a | eingefügt | GS 2024/008 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -170,8 +179,10 @@ GS 31, 531
 |---|---|---|---|---|
 | Erlass | 05.06.2012 | 01.07.2012 | Erstfassung | GS 31, 531 |
 | § 2 Abs. 3 | 28.05.2015 | 01.08.2016 | aufgehoben | GS 2015/022 |
+| § 2 Abs. 10 | 15.02.2024 | 01.03.2024 | eingefügt | GS 2024/008 |
 | § 3 Abs. 3 | 28.11.2019 | 01.01.2020 | eingefügt | GS 2019/064 |
 | § 4 Abs. 2 | 28.11.2019 | 01.01.2020 | eingefügt | GS 2019/064 |
+| § 6 Abs. 3 | 15.02.2024 | 01.03.2024 | eingefügt | GS 2024/008 |
 | § 7 Abs. 1 | 06.09.2013 | 01.08.2013 | geändert | GS 2013/055 |
 | § 7 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | GS 2016/050 |
 | § 7 Abs. 1 | 28.11.2019 | 01.01.2020 | geändert | GS 2019/064 |
@@ -181,6 +192,7 @@ GS 31, 531
 | § 7 Abs. 6 | 28.11.2019 | 01.01.2020 | geändert | GS 2019/064 |
 | § 7 Abs. 7 | 06.09.2013 | 01.08.2013 | geändert | GS 2013/055 |
 | § 7 Abs. 7 | 28.11.2019 | 01.01.2020 | geändert | GS 2019/064 |
+| § 7 Abs. 7a | 15.02.2024 | 01.03.2024 | eingefügt | GS 2024/008 |
 | § 7 Abs. 8 | 28.11.2019 | 01.01.2020 | geändert | GS 2019/064 |
 | § 7 Abs. 9 | 06.09.2013 | 01.08.2013 | geändert | GS 2013/055 |
 | § 7 Abs. 9 | 28.11.2019 | 01.01.2020 | geändert | GS 2019/064 |
@@ -196,4 +208,5 @@ GS 31, 531
 
 [^1]: BGS 413.11
 [^2]: BGS 412.113
-[^3]: SR 412.101
+[^3]: SR 412.103.1
+[^4]: SR 412.101
