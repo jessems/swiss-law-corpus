@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "110.1"
 title: "Gesetz über die kantonale Statistik"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233389/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/250171/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5981"
 format: "pdf"
 ---
 
 110.1
 Loi sur la statistique cantonale (LStat)
-du 07.02.2006 (version entrée en vigueur le 01.01.2024)
+du 07.02.2006 (version entrée en vigueur le 01.03.2024)
 
 Le Grand Conseil du canton de Fribourg
 Vu les articles 12 et 88 al. 1 de la Constitution du canton de Fribourg du 16
@@ -236,7 +236,7 @@ de ses partenaires.
 1)
 2)
 
-Actuellement: Service de la statistique.
+Actuellement: Service de la statistique et de la donnée.
 Actuellement: Direction de l'économie, de l'emploi et de la formation professionnelle.
 
 5
@@ -346,6 +346,21 @@ de recherche à des fins exclusivement statistiques.
 Ces derniers doivent s'engager par écrit à respecter les dispositions cantonales en matière de secret statistique et de protection des données.
 3
 
+Art. 17a Appariement de données – Principes
+1
+Pour exécuter ses tâches en matière de statistiques, le Service peut apparier
+des données à condition de les anonymiser immédiatement après leur appariement ou de les pseudonymiser si des comparaisons longitudinales l'imposent.
+2
+Si des données sensibles sont appariées ou si l'appariement de données permet d'estimer les caractéristiques essentielles de la personnalité, tout le jeu de
+données doit être effacé une fois les travaux statistiques d'exploitation terminés. La suppression sera communiquée aux propriétaires des données.
+3
+Le Conseil d'Etat règle les modalités par voie d'ordonnance.
+Art. 17b
+
+Appariement de données – Utilisation des identificateurs de référence
+1
+Afin de permettre l'appariement des données, les services étatiques ou communaux transmettent les identificateurs fédéraux de référence au Service
+dans la mesure où ils en font eux-mêmes usage conformément aux bases légales en vigueur.
 Art. 18
 Sécurité et conservation des données
 1
@@ -358,6 +373,13 @@ sorte qu'elles ne peuvent être consultées, modifiées ou détruites par des pe
 3
 Les listes de noms et d'adresses établies pour la collecte de données ou la
 coordination de relevés ainsi que les documents d'enquête contenant l'indication des noms de personnes interrogées ne peuvent être conservés; ils sont détruits dès qu'ils ne sont plus indispensables à la réalisation des travaux statistiques, sous réserve de l'article 14 de la présente loi.
+
+8
+
+110.1
+
+Statistique cantonale – L
+
 5
 
 Diffusion et prestations de services
@@ -380,13 +402,6 @@ statistique particulière; l'indépendance de la publication doit être assurée
 5
 Les instances concernées ne doivent tirer aucun avantage des informations
 dont elles ont connaissance par la consultation.
-
-8
-
-110.1
-
-Statistique cantonale – L
-
 Art. 20
 Autres prestations de services
 1
@@ -409,6 +424,13 @@ Emoluments
 1
 Le Conseil d'Etat fixe les émoluments des publications, des prestations et
 des autorisations en tenant compte des principes d'utilité publique et d'accessibilité de la statistique.
+
+9
+
+110.1
+
+Statistique cantonale – L
+
 6
 
 Recours
@@ -426,17 +448,10 @@ Violation de l'obligation de renseigner
 1
 La personne qui fournit intentionnellement des indications fausses ou trompeuses lors d'un relevé exécuté sur la base de la présente loi ou qui, malgré un
 rappel écrit, ne respecte pas l'obligation légale de renseigner ou le fait de manière insatisfaisante est passible d'une amende de 100 à 10'000 francs.
-
-9
-
-110.1
-
-Statistique cantonale – L
-
 Art. 25
 Violation du secret statistique
 1
-La personne qui a, intentionnellement ou par négligence, enfreint les dispositions de l'article 16 de la présente loi, en révélant des données dont la communication est interdite ou en les utilisant à des fins autres que statistiques,
+La personne qui a, intentionnellement ou par négligence, enfreint les dispositions de l'article 16 de la présente loi, en révélant des données dont la com munication est interdite ou en les utilisant à des fins autres que statistiques,
 sera punie d'une amende de 100 à 10'000 francs.
 2
 L'article 320 du code pénal suisse demeure réservé.
@@ -445,7 +460,10 @@ Poursuite et jugement
 1
 La poursuite et le jugement des infractions ont lieu conformément à la loi
 sur la justice.
-8 Entrée en vigueur
+8
+
+Entrée en vigueur
+
 Art. 27
 1
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. 3)
@@ -469,12 +487,16 @@ Elément touché
 12.10.2023
 12.10.2023
 12.10.2023
+21.12.2023
+21.12.2023
 
 Acte
 Art. 26
 Art. 5 al. 1
 Art. 16 al. 2
 Art. 16 al. 3
+Art. 17a
+Art. 17b
 
 Type de
 modification
@@ -483,6 +505,8 @@ modifié
 modifié
 modifié
 modifié
+introduit
+introduit
 
 Entrée en
 vigueur
@@ -491,6 +515,8 @@ vigueur
 01.01.2024
 01.01.2024
 01.01.2024
+01.03.2024
+01.03.2024
 
 Source (ROF depuis 2002)
 
@@ -500,6 +526,8 @@ vigueur
 01.01.2024
 01.01.2024
 01.01.2024
+01.03.2024
+01.03.2024
 01.01.2011
 
 Source (ROF depuis 2002)
@@ -509,6 +537,8 @@ Source (ROF depuis 2002)
 2023_087
 2023_087
 2023_087
+2024_003
+2024_003
 
 Tableau des modifications – Par article
 Elément touché
@@ -516,6 +546,8 @@ Acte
 Art. 5 al. 1
 Art. 16 al. 2
 Art. 16 al. 3
+Art. 17a
+Art. 17b
 Art. 26
 
 Type de
@@ -524,6 +556,8 @@ acte de base
 modifié
 modifié
 modifié
+introduit
+introduit
 modifié
 
 Adoption
@@ -531,6 +565,8 @@ Adoption
 12.10.2023
 12.10.2023
 12.10.2023
+21.12.2023
+21.12.2023
 31.05.2010
 
 11
@@ -539,4 +575,6 @@ Adoption
 2023_087
 2023_087
 2023_087
+2024_003
+2024_003
 2010_066

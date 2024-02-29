@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "110.1"
 title: "Gesetz über die kantonale Statistik"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233389/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/250171/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5981"
 format: "pdf"
 ---
 
 110.1
 Gesetz über die kantonale Statistik (StatG)
-vom 07.02.2006 (Fassung in Kraft getreten am 01.01.2024)
+vom 07.02.2006 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Artikel 12 und 88 Abs. 1 der Verfassung des Kantons Freiburg vom 16. Mai 2004;
@@ -117,7 +117,7 @@ Sind die von der kantonalen Statistik benötigten Daten über Dritte bei der
 Kantonsverwaltung nicht verfügbar, so werden sie bei den Gemeinden oder
 anderen juristischen Personen des öffentlichen Rechts erhoben, falls die Daten bei diesen verfügbar sind (Indirekterhebung).
 4
-Erweisen sich die in den Absätzen 1 und 2 vorgesehenen Quellen als ungenügend, so bemüht sich die zuständige Behörde, durch Regionalisierung der
+Erweisen sich die in den Absätzen 1 und 2 vorgesehenen Quellen als unge nügend, so bemüht sich die zuständige Behörde, durch Regionalisierung der
 Bundesstatistik zu repräsentativen Ergebnissen für den Kanton zu gelangen.
 5
 Als Direkterhebung gilt das Erheben neuer Daten an der Quelle durch Befragung von natürlichen und juristischen Personen allein zu den in diesem
@@ -226,7 +226,7 @@ Es berücksichtigt nach Möglichkeit die Informationsbedürfnisse seiner Partner
 1)
 2)
 
-Heute: Amt für Statistik.
+Heute: Amt für Statistik und Daten.
 Heute: Volkswirtschafts- und Berufsbildungsdirektion.
 
 5
@@ -337,6 +337,23 @@ Anonymisierte Personendaten dürfen öffentlichen Statistikstellen und Forschung
 Diese Stellen haben schriftlich zu bestätigen, dass sie die kantonalen Bestimmungen des Datenschutzes und des Statistikgeheimnisses respektieren.
 2
 
+Art. 17a Verknüpfung von Daten – Grundsätze
+1
+Zur Erfüllung seiner statistischen Aufgaben kann das Amt Daten miteinander verknüpfen, wenn diese unverzüglich nach ihrer Verknüpfung anonymisiert oder, falls es für Längsschnittvergleiche erforderlich ist, pseudonymisiert werden.
+2
+Werden besonders schützenswerte Daten verknüpft oder lässt die Verknüpfung Rückschlüsse auf wesentliche Aspekte der Persönlichkeit zu, so ist der
+gesamte Datensatz nach Abschluss der statistischen Auswertungsarbeiten zu
+löschen. Die Löschung wird der Eigentümerschaft der Daten mitgeteilt.
+3
+Der Staatsrat regelt die Einzelheiten auf dem Verordnungsweg.
+Art. 17b
+
+Verknüpfung von Daten – Verwendung der entsprechenden
+Identifikatoren
+1
+Um die Datenverknüpfung zu ermöglichen, müssen die Dienststellen des
+Staats und der Gemeinden dem Amt die entsprechenden Identifikatoren des
+Bundes übermitteln, soweit sie diese Identifikatoren gemäss geltendem Gesetz selber verwenden.
 Art. 18
 Datensicherheit und Datenaufbewahrung
 1
@@ -348,6 +365,13 @@ Personendaten sind so aufzubewahren, dass sie durch nicht befugte Personen weder
 3
 Zum Zweck der Datenerhebung oder Koordination von Erhebungen angelegte Namens- und Adresslisten sowie Erhebungsmaterial mit persönlichen
 Identifikationsnummern dürfen nicht aufbewahrt werden. Sie sind unter Vorbehalt von Artikel 14 dieses Gesetzes zu vernichten, sobald sie für die statistischen Arbeiten nicht mehr unbedingt benötigt werden.
+
+8
+
+110.1
+
+Kantonale Statistik – G
+
 5
 
 Veröffentlichungen und Dienstleistungen
@@ -370,13 +394,6 @@ besonderen statistischen Studien. Die Unabhängigkeit der Veröffentlichung
 muss gewährleistet sein.
 5
 Die betroffenen Instanzen dürfen die Informationen, von denen sie im Rahmen der Vernehmlassung Kenntnis erhalten, nicht zu ihrem Vorteil nutzen.
-
-8
-
-110.1
-
-Kantonale Statistik – G
-
 Art. 20
 Besondere Dienstleistungen
 1
@@ -392,8 +409,7 @@ Art. 21
 Wiederverwendung durch Dritte
 1
 Die veröffentlichten, zugänglich gemachten oder aus Daten der öffentlichen
-Statistik erarbeiteten statistischen Ergebnisse können mit Quellenhinweis
-ohne urheberrechtliche Bewilligung verwendet und wiedergegeben werden.
+Statistik erarbeiteten statistischen Ergebnisse können mit Quellenhinweis ohne urheberrechtliche Bewilligung verwendet und wiedergegeben werden.
 2
 Der Staatsrat kann für die Verwendung zu kommerziellen Zwecken Ausnahmen vorsehen.
 Art. 22
@@ -401,11 +417,23 @@ Gebühren
 1
 Der Staatsrat legt die Gebühren für die Veröffentlichungen, Dienstleistungen und Bewilligungen fest; dabei berücksichtigt er die Grundsätze der
 Gemeinnützigkeit und der Zugänglichkeit der Statistik.
-6 Beschwerde
+9
+
+110.1
+
+Kantonale Statistik – G
+
+6
+
+Beschwerde
+
 Art. 23
 1
 Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege anfechtbar.
-7 Strafbestimmungen
+7
+
+Strafbestimmungen
+
 Art. 24
 Verletzung der Auskunftspflicht
 1
@@ -413,13 +441,6 @@ Wer bei einer aufgrund dieses Gesetzes angeordneten Erhebung vorsätzlich
 falsche oder irreführende Angaben macht oder trotz schriftlicher Mahnung
 der gesetzlichen Auskunftspflicht nicht oder nicht richtig nachkommt, wird
 mit einer Busse von 100 bis 10'000 Franken bestraft.
-
-9
-
-110.1
-
-Kantonale Statistik – G
-
 Art. 25
 Verletzung des Statistikgeheimnisses
 1
@@ -457,6 +478,8 @@ Beschluss
 12.10.2023
 12.10.2023
 12.10.2023
+21.12.2023
+21.12.2023
 
 Berührtes Element
 Erlass
@@ -464,6 +487,8 @@ Art. 26
 Art. 5 Abs. 1
 Art. 16 Abs. 2
 Art. 16 Abs. 3
+Art. 17a
+Art. 17b
 
 Änderungstyp
 Grunderlass
@@ -471,6 +496,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 
 Inkrafttreten
 01.05.2006
@@ -478,6 +505,8 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.03.2024
+01.03.2024
 
 Quelle (ASF seit 2002)
 2006_010
@@ -485,12 +514,16 @@ Quelle (ASF seit 2002)
 2023_087
 2023_087
 2023_087
+2024_003
+2024_003
 
 Inkrafttreten
 01.05.2006
 01.01.2024
 01.01.2024
 01.01.2024
+01.03.2024
+01.03.2024
 01.01.2011
 
 Quelle (ASF seit 2002)
@@ -498,6 +531,8 @@ Quelle (ASF seit 2002)
 2023_087
 2023_087
 2023_087
+2024_003
+2024_003
 2010_066
 
 Änderungstabelle – Nach Artikel
@@ -506,6 +541,8 @@ Erlass
 Art. 5 Abs. 1
 Art. 16 Abs. 2
 Art. 16 Abs. 3
+Art. 17a
+Art. 17b
 Art. 26
 
 Änderungstyp
@@ -513,6 +550,8 @@ Grunderlass
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 geändert
 
 Beschluss
@@ -520,6 +559,8 @@ Beschluss
 12.10.2023
 12.10.2023
 12.10.2023
+21.12.2023
+21.12.2023
 31.05.2010
 
 11
