@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "214.5.1"
 title: "Gesetz über das Grundbuch"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/220344/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5730"
 format: "pdf"
 ---
 
 214.5.1
 Gesetz über das Grundbuch (GBG)
-vom 28.02.1986 (Fassung in Kraft getreten am 01.01.2016)
+vom 28.02.1986 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Artikel 942 bis 977 des Schweizerischen Zivilgesetzbuches
@@ -342,14 +342,15 @@ Art. 24
 Anerkennungskommission
 1
 Die Anerkennungen werden von der Grundbuchverwalterin oder vom
-Grundbuchverwalter durchgeführt. Die beauftragte Geometerin oder der beauftragte Geometer und eine vom Gemeinderat delegierte Person sind ebenfalls anwesend.
+Grundbuchverwalter durchgeführt. Die beauftragte Ingenieur-Geometerin
+oder der beauftragte Ingenieur-Geometer und eine vom Gemeinderat delegierte Person sind ebenfalls anwesend.
 2
-Ausnahmsweise und mit dem Einverständnis des Amtes, das für die amtliche Vermessung zuständig ist 3), kann sich die Geometerin oder der Geometer
-vertreten lassen.
+Ausnahmsweise und mit dem Einverständnis des Amtes, das für die Geoinformation zuständig ist 3), kann sich die beauftragte Ingenieur-Geometerin
+oder der beauftragte Ingenieur-Geometer vertreten lassen.
 
 3)
 
-Heute: Amt für Vermessung und Geomatik.
+Heute: Amt für Geoinformation.
 
 7
 
@@ -358,8 +359,8 @@ Heute: Amt für Vermessung und Geomatik.
 Grundbuch – G
 
 In einfachen Fällen und wenn das eidgenössische Grundbuch ohne vorherige neue Ersterhebung eingeführt wird, kann die Grundbuchverwalterin oder
-der Grundbuchverwalter die Geometerin oder den Geometer sowie die von
-der Gemeinde delegierte Person von der Teilnahme an den Anerkennungssitzungen dispensieren.
+der Grundbuchverwalter die beauftragte Ingenieur-Geometerin oder den beauftragten Ingenieur-Geometer und die von der Gemeinde delegierte Person
+von der Teilnahme an den Anerkennungssitzungen dispensieren.
 3
 
 Art. 25
@@ -402,8 +403,7 @@ Schlussverfügung insbesondere fest, dass:
 a) alle Blätter des Übergangskatasters Gegenstand des Anerkennungsverfahrens waren, und alle Betroffenen ordnungsgemäss vorgeladen wurden,
 b) alle notwendigen Zustimmungen gemäss Artikel 20 eingeholt wurden,
 insbesondere die der Grundpfandgläubigerinnen und Grundpfandgläubiger und der Berechtigten von Personaldienstbarkeiten,
-c) die Geometerin oder der Geometer auf den Vermessungsdokumenten
-alle Änderungen nachgeführt hat, die während den Anerkennungen vorgenommen wurden, und
+c) die beauftragte Ingenieur-Geometerin oder der beauftragte IngenieurGeometer auf den Vermessungsdokumenten alle Änderungen nachgeführt hat, die während den Anerkennungen vorgenommen wurden, und
 d) keine Fälle mehr hängig sind.
 2
 Die Schlussverfügung wird von den übrigen Mitgliedern der Anerkennungskommission gegengezeichnet.
@@ -560,8 +560,9 @@ vom Staat übernommen. Ausgenommen sind die Kosten für
 a) die Anwesenheit der Person, die die Gemeinde an den Anerkennungssitzungen vertritt; diese werden von der Gemeinde übernommen,
 b) die Ausfertigung von Urkunden oder Plänen; diese werden von den Begünstigten übernommen,
 c) die Nachführung und Neuausfertigung der Grundpfandtitel und Grundpfandverschreibungen; diese werden von den Grundpfandgläubigerinnen und Grundpfandgläubigern übernommen, und
-d) die Anwesenheit der Geometerin oder des Geometers an den Anerkennungssitzungen für die Anlegung des eidgenössischen Grundbuches im
-Zusammenhang mit der neuen Ersterhebung; diese sind in der Kostenverteilung gemäss Gesetzgebung über die amtliche Vermessung inbegriffen.
+d) die Anwesenheit der beauftragten Ingenieur-Geometerin oder des beauftragten Ingenieur-Geometers an den Anerkennungssitzungen für die
+Anlegung des eidgenössischen Grundbuches im Zusammenhang mit der
+neuen Ersterhebung; diese sind in der Kostenverteilung gemäss Gesetzgebung über die amtliche Vermessung inbegriffen.
 2.2
 
 Verfahren nach erfolgter Güterzusammenlegung
@@ -883,27 +884,28 @@ Die Rechtsgeschäfte zum Erwerb von Eigentum werden im Amtsblatt veröffentlicht
 Nicht veröffentlicht werden, nebst den Erwerbsgeschäften aus Erbschaften:
 a) der Erwerb von nicht bebauten Liegenschaften von weniger als 50 m²
 bei Bauland und weniger als 1000 m² bei anderem Land;
-b) der Erwerb von Liegenschaften, der von der Geometerin oder vom Geometer beziehungsweise von der Grundbuchverwalterin oder vom
-Grundbuchverwalter beurkundet wird;
+b) der Erwerb von Liegenschaften, der von der amtlichen Ingenieur-Geometerin oder vom amtlichen Ingenieur-Geometer beziehungsweise von
+der Grundbuchverwalterin oder vom Grundbuchverwalter beurkundet
+wird;
 c) der Erwerb von Miteigentumsanteilen oder Stockwerkeigentum von geringer Bedeutung, insbesondere wenn diese der Inhaberin oder dem Inhaber nur die Nutzung eines Parkplatzes, einer Garage, eines Kellers
 oder eines ähnlichen Lokals einräumen.
-Art. 59b Veröffentlichungen – Verfahren
-1
-Dem Begehren um Eintragung öffentlich beurkundeter Rechtsgeschäfte zum
-Erwerb von Eigentum, die zu veröffentlichen sind, muss eine Erklärung mit
-den zu veröffentlichenden Angaben beigelegt werden; die Direktion entwirft
-zu diesem Zweck ein Formular.
+
 19
 
 214.5.1
 
 Grundbuch – G
 
+Art. 59b Veröffentlichungen – Verfahren
+1
+Dem Begehren um Eintragung öffentlich beurkundeter Rechtsgeschäfte zum
+Erwerb von Eigentum, die zu veröffentlichen sind, muss eine Erklärung mit
+den zu veröffentlichenden Angaben beigelegt werden; die Direktion entwirft
+zu diesem Zweck ein Formular.
+2
 Fehlt diese Erklärung, so schiebt die Grundbuchverwalterin oder der Grundbuchverwalter die Eintragung auf, die in einer Frist von zehn Tagen zu ergänzen ist. Wird die Erklärung erneut nicht eingereicht, so weist der Grundbuchverwalter das Eintragungsbegehren ab.
 3
 Im Übrigen wird das Verfahren im Ausführungsreglement geregelt.
-2
-
 3.3
 
 Voraussetzungen für grundbuchliche Verrichtungen
@@ -937,19 +939,20 @@ Art. 64
 Urkunde – Notarielle Urkunden – Urkunden von Behörden
 1
 Die Grundbuchverwalterin oder der Grundbuchverwalter kann in Ausnahmefällen beglaubigte Kopien von Beilagen zu Urkunden verlangen (Vollmachten, Ermächtigungen usw.).
-2
-Werden durch Urkunden Liegenschaften abgeändert, geteilt oder vereinigt
-oder wird ein selbständiges und dauerndes Baurecht auf einem Grundstück
-aufgenommen oder abgeändert, so ist der für das Amt bestimmten Ausfertigung ein Verbal beizulegen; dieses muss gemäss der Gesetzgebung über die
-amtliche Vermessung erstellt werden.
-3
-Begehren, Ermächtigungen und andere Erklärungen von Behörden sind mit
-Unterschriften und Amtsstempeln zu versehen.
+
 20
 
 214.5.1
 
 Grundbuch – G
+
+Werden durch Urkunden Liegenschaften abgeändert, geteilt oder vereinigt
+oder wird ein selbständiges und dauerndes Baurecht auf einem Grundstück
+aufgenommen oder abgeändert, so ist der für das Amt bestimmten Ausfertigung ein Grenzmutationsverbal beizulegen; dieses muss gemäss der Gesetzgebung über die amtliche Vermessung erstellt werden.
+3
+Begehren, Ermächtigungen und andere Erklärungen von Behörden sind mit
+Unterschriften und Amtsstempeln zu versehen.
+2
 
 Art. 65
 Urkunde – Privaturkunden
@@ -976,20 +979,8 @@ Vertretung
 1
 Die Beschwerde führende Person kann selbst Beschwerde einreichen oder
 sich vertreten lassen von:
-a)
-
-einer Notarin oder einem Notar oder einer zur Ausübung des Anwaltsberufs im Kanton befugten Person, oder
-b) einer amtlichen Geometerin oder einem amtlichen Geometer, wenn diese oder dieser eine für unzulässig erklärte oder abgewiesene Urkunde
-ausgefertigt hat.
-2
-Die beauftragte Person weist sich über ihre Befugnisse mit einer schriftlichen Vollmacht aus, die mit der Beschwerde einzureichen ist. Weist sie sich
-nicht durch Vollmacht aus, so setzt ihr das mit der Abklärung beauftragte
-Mitglied der Aufsichtsbehörde (die mit der Abklärung beauftragte Person)
-unter Androhung der Verwirkung eine kurze Frist, die Vollmacht nachzureichen.
-Art. 68
-Berechnung der Fristen
-1
-Die Beschwerdefrist beginnt mit dem Tag nach der Zustellung des Entscheides zu laufen.
+a) einer Notarin oder einem Notar oder einer zur Ausübung des Anwaltsberufs im Kanton befugten Person, oder
+b) einer amtlichen Ingenieur-Geometerin oder einem amtlichen IngenieurGeometer, wenn diese oder dieser eine für unzulässig erklärte oder abgewiesene Urkunde ausgefertigt hat.
 
 21
 
@@ -997,6 +988,17 @@ Die Beschwerdefrist beginnt mit dem Tag nach der Zustellung des Entscheides zu l
 
 Grundbuch – G
 
+Die beauftragte Person weist sich über ihre Befugnisse mit einer schriftlichen Vollmacht aus, die mit der Beschwerde einzureichen ist. Weist sie sich
+nicht durch Vollmacht aus, so setzt ihr das mit der Abklärung beauftragte
+Mitglied der Aufsichtsbehörde (die mit der Abklärung beauftragte Person)
+unter Androhung der Verwirkung eine kurze Frist, die Vollmacht nachzureichen.
+2
+
+Art. 68
+Berechnung der Fristen
+1
+Die Beschwerdefrist beginnt mit dem Tag nach der Zustellung des Entscheides zu laufen.
+2
 Die Beschwerdefrist ist gewahrt, wenn die Beschwerde spätestens am letzten Tag der Aufsichtsbehörde selber oder einem schweizerischen Postamt
 oder einer schweizerischen diplomatischen oder konsularischen Vertretung
 zur Zustellung übergeben wird.
@@ -1009,8 +1011,6 @@ Die Frist kann nicht verlängert werden. Es gibt weder Ferien, noch können
 Fristen aufgeschoben werden.
 5
 Die Frist kann gemäss der Gesetzgebung über das Verfahren für Verwaltungsbeschwerden wiederhergestellt werden.
-2
-
 Art. 69
 Form
 1
@@ -1028,6 +1028,12 @@ Die Schriftstücke, die im Besitz der Beschwerde führenden Person sind, namentl
 4
 Entspricht die Beschwerdeschrift nicht den Anforderungen an Form und Inhalt, so setzt die mit der Abklärung beauftragte Person der Beschwerde führenden Person unter Androhung der Verwirkung eine kurze Frist, um das
 Versäumte nachzuholen.
+22
+
+214.5.1
+
+Grundbuch – G
+
 Art. 70
 Kostenvorschuss
 1
@@ -1038,13 +1044,6 @@ Auf Gesuch hin kann sie diese Frist verlängern.
 3
 Wird der Kostenvorschuss nicht innert der festgesetzten Frist geleistet, so
 wird die Beschwerde für unzulässig erklärt.
-
-22
-
-214.5.1
-
-Grundbuch – G
-
 Art. 71
 Stellungnahmen
 1
@@ -1076,7 +1075,16 @@ Art. 72a Präsidialentscheid
 Die Präsidentin oder der Präsident der Aufsichtsbehörde ist zuständig:
 a) für den Nichteintretensentscheid bei einer offensichtlich unzulässigen
 Beschwerde;
-b) Verfahren als erledigt zu erklären, die infolge Rückzugs oder Einigung
+
+23
+
+214.5.1
+
+Grundbuch – G
+
+b)
+
+Verfahren als erledigt zu erklären, die infolge Rückzugs oder Einigung
 unter den Parteien oder aus anderen Gründen gegenstandslos geworden
 sind.
 2
@@ -1086,13 +1094,6 @@ Wirkung des Entscheides
 1
 Wird die Beschwerde gutgeheissen, so hebt die Aufsichtsbehörde den angefochtenen Entscheid auf und verlangt von der Grundbuchverwalterin oder
 vom Grundbuchverwalter, dem Begehren nachzukommen.
-
-23
-
-214.5.1
-
-Grundbuch – G
-
 Art. 74
 Mitteilung des Entscheides
 1
@@ -1120,12 +1121,6 @@ Die Verfahrenskosten werden im Ausführungsreglement geregelt.
 4
 Gegen die Kostenfestsetzungsentscheide der Aufsichtsbehörde kann vorgängig bei dieser Behörde Einsprache erhoben werden, sofern nur dieser Teil
 des Entscheides angefochten wird.
-3.4a Beschwerde an das Kantonsgericht
-Art. 75a
-1
-Die Entscheide der Aufsichtsbehörde können mit Beschwerde an einen Appellationshof des Kantonsgerichts angefochten werden.
-2
-Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege; der Artikel 67 dieses Gesetzes ist jedoch anwendbar.
 
 24
 
@@ -1133,6 +1128,12 @@ Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege; de
 
 Grundbuch – G
 
+3.4a Beschwerde an das Kantonsgericht
+Art. 75a
+1
+Die Entscheide der Aufsichtsbehörde können mit Beschwerde an einen Appellationshof des Kantonsgerichts angefochten werden.
+2
+Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege; der Artikel 67 dieses Gesetzes ist jedoch anwendbar.
 3.5
 
 Gebühren
@@ -1172,22 +1173,19 @@ Die Beträge, auf denen die verhältnismässige Gebühr erhoben wird, sind auf
 die nächsten Fr. 1000 aufzurunden.
 4
 Für Tauschverträge wird die verhältnismässige Gebühr einzig auf dem höheren Wert oder dem höheren Steuerwert erhoben.
-5
-Für die einzelnen gebührenpflichtigen Fälle darf der Betrag nicht über das
-Maximum hinausgehen, das vom Staatsrat nach dem Grundsatz der Verhältnismässigkeit festgesetzt wurde.
-6
-Das für die Verwaltung der direkten Steuern zuständige Amt 5) teilt auf Ersuchen die für die Berechnung der Gebühren erforderlichen Elemente mit.
-Diese Daten können durch ein elektronisches Abrufverfahren zugänglich gemacht werden.
-
-5)
-
-Heute: Kantonale Steuerverwaltung.
 
 25
 
 214.5.1
 
 Grundbuch – G
+
+Für die einzelnen gebührenpflichtigen Fälle darf der Betrag nicht über das
+Maximum hinausgehen, das vom Staatsrat nach dem Grundsatz der Verhältnismässigkeit festgesetzt wurde.
+6
+Das für die Verwaltung der direkten Steuern zuständige Amt 5) teilt auf Ersuchen die für die Berechnung der Gebühren erforderlichen Elemente mit.
+Diese Daten können durch ein elektronisches Abrufverfahren zugänglich gemacht werden.
+5
 
 Art. 78
 Beträge – Feste Gebühren
@@ -1226,13 +1224,9 @@ Art. 82
 Beschwerden
 1
 Einspracheentscheide sind mit Beschwerde an das Kantonsgericht anfechtbar.
-Art. 83
+5)
 
-…
-
-Art. 83a Gesetzliches Grundpfandrecht
-1
-Die Gebühren werden durch ein gesetzliches Grundpfandrecht ohne Eintragung garantiert (Art. 73 EGZGB).
+Heute: Kantonale Steuerverwaltung.
 
 26
 
@@ -1240,6 +1234,13 @@ Die Gebühren werden durch ein gesetzliches Grundpfandrecht ohne Eintragung gara
 
 Grundbuch – G
 
+Art. 83
+
+…
+
+Art. 83a Gesetzliches Grundpfandrecht
+1
+Die Gebühren werden durch ein gesetzliches Grundpfandrecht ohne Eintragung garantiert (Art. 73 EGZGB).
 4
 
 Übergangs- und Schlussbestimmungen
@@ -1306,6 +1307,12 @@ Wo das Grundbuch am 1. Januar 2003 gemäss dem eidgenössischen System
 geführt wird, wird es innert zehn Jahren informatisiert.
 2
 Das Verfahren wird im Ausführungsreglement geregelt.
+27
+
+214.5.1
+
+Grundbuch – G
+
 4.1.1b
 
 Elektronischer Geschäftsverkehr
@@ -1313,12 +1320,6 @@ Elektronischer Geschäftsverkehr
 Art. 94b
 1
 Der Staatsrat bestimmt das Datum, ab dem der elektronische Geschäftsverkehr möglich ist.
-27
-
-214.5.1
-
-Grundbuch – G
-
 4.1.2
 
 Grundbuchführung
@@ -1353,6 +1354,13 @@ Art. 97
 Kantonaler Kataster – Anwendbares Recht
 1
 Die Bestimmungen betreffend die Führung des eidgenössischen Grundbuches sind analog auf die Führung des kantonalen Katasters anwendbar. Vorbehalten bleiben die nachfolgenden Bestimmungen.
+
+28
+
+214.5.1
+
+Grundbuch – G
+
 Art. 98
 
 Kantonaler Kataster – Hauptbuch
@@ -1362,17 +1370,10 @@ Folgende Dokumente des kantonalen Katasters gelten als Hauptbuch gemäss Artikel
 a) der Kataster,
 b) das Grundpfandregister,
 c) das Casier.
-28
-
-214.5.1
-
-Grundbuch – G
-
+2
 Die Eintragungen in diese Register haben die gleiche Wirkung wie diejenigen ins eidgenössische Grundbuch. Hingegen können sich Dritte nicht darauf
 berufen, nicht eingetragene Rechte bestünden nicht; ausgenommen davon
 sind die Rechte, die gemäss altem Recht hätten eingetragen sein müssen, damit sie Dritten entgegengehalten werden können.
-2
-
 Art. 99
 
 Kantonaler Kataster – Hauptbuch
@@ -1404,6 +1405,12 @@ dem Rang und
 der allfälligen Vormerkung des Rechtes auf freie Pfandstellen sowie
 c) dem allfälligen Verweis auf das Pfändungsregister oder auf das Register
 der vorläufigen Eintragungen.
+29
+
+214.5.1
+
+Grundbuch – G
+
 Art. 101
 
 …
@@ -1412,12 +1419,6 @@ Art. 101
 Art. 102 Aufhebung
 1
 Das Dekret vom 5. Juli 1848 betreffend die Hypothekar-Register ist aufgehoben.
-29
-
-214.5.1
-
-Grundbuch – G
-
 Art. 103 Änderungen – Einführungsgesetz zum ZGB
 1
 Das Gesetz vom 22. November 1911 betreffend das Einführungsgesetz zum
@@ -2329,6 +2330,12 @@ Beschluss
 17.03.2015
 17.03.2015
 17.03.2015
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
 
 Berührtes Element
 Art. 82
@@ -2377,6 +2384,12 @@ Art. 37
 Art. 43
 Art. 44
 Art. 45a
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+Art. 27 Abs. 1, c)
+Art. 37 Abs. 1
+Art. 37 Abs. 1, d)
 
 Änderungstyp
 geändert
@@ -2416,6 +2429,12 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2475,6 +2494,12 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
 
 Quelle (ASF seit 2002)
 2008_001
@@ -2523,10 +2548,129 @@ Quelle (ASF seit 2002)
 2015_029
 2015_029
 2015_029
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
 
 214.5.1
 
 Grundbuch – G
+Beschluss
+24.11.2023
+24.11.2023
+24.11.2023
+
+Berührtes Element
+Art. 59a Abs. 2, b)
+Art. 64 Abs. 2
+Art. 67 Abs. 1, b)
+
+Änderungstyp
+geändert
+geändert
+geändert
+
+Inkrafttreten
+01.03.2024
+01.03.2024
+01.03.2024
+
+Quelle (ASF seit 2002)
+2023_113
+2023_113
+2023_113
+
+Inkrafttreten
+01.01.1987
+01.01.2013
+01.01.2003
+01.01.2004
+01.01.2003
+01.01.2004
+01.01.2003
+01.01.2004
+01.01.2012
+01.01.2003
+01.01.2004
+01.01.2004
+01.01.2003
+01.01.2004
+01.01.2012
+01.01.2004
+01.01.2004
+01.01.2003
+01.01.2004
+01.01.2008
+01.01.1992
+01.01.2004
+01.01.2003
+01.01.2008
+01.01.1999
+01.01.2004
+01.01.1992
+01.01.1999
+01.01.2003
+01.01.2004
+01.01.1994
+01.01.2004
+01.01.2016
+01.01.1994
+01.01.2004
+01.01.2004
+01.01.1994
+01.01.2003
+01.01.2004
+01.01.2004
+01.01.1994
+01.01.2004
+
+Quelle (ASF seit 2002)
+BL/AGS 1986 f 83 / d 84
+2012_016
+2002_120
+2003_125
+2002_120
+2003_125
+2002_120
+2003_125
+2011_107
+2002_120
+2003_125
+2003_125
+2002_120
+2003_125
+2011_107
+2003_125
+2003_125
+2002_120
+2003_125
+2007_060
+BL/AGS 1991 f 448 / d 455
+2003_125
+2002_120
+2007_060
+BL/AGS 1998 f 462 / d 469
+2003_125
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1998 f 462 / d 469
+2002_120
+2003_125
+BL/AGS 1993 f 458 / d 462
+2003_125
+2015_029
+BL/AGS 1993 f 458 / d 462
+2003_125
+2003_125
+BL/AGS 1993 f 458 / d 462
+2002_120
+2003_125
+2003_125
+BL/AGS 1993 f 458 / d 462
+2003_125
+
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
@@ -2571,14 +2715,6 @@ Art. 17
 Art. 19
 Art. 20
 Art. 20
-Art. 21
-Art. 22
-Art. 23
-Art. 23
-Art. 24
-Art. 24
-Art. 24
-Art. 24
 
 Änderungstyp
 Grunderlass
@@ -2611,14 +2747,6 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -2675,129 +2803,29 @@ Beschluss
 07.10.2003
 28.09.1993
 07.10.2003
-07.10.2003
-07.10.2003
-28.09.1993
-07.10.2003
-28.09.1993
-14.11.2002
-07.10.2003
-17.03.2015
 
 36
-
-Inkrafttreten
-01.01.1987
-01.01.2013
-01.01.2003
-01.01.2004
-01.01.2003
-01.01.2004
-01.01.2003
-01.01.2004
-01.01.2012
-01.01.2003
-01.01.2004
-01.01.2004
-01.01.2003
-01.01.2004
-01.01.2012
-01.01.2004
-01.01.2004
-01.01.2003
-01.01.2004
-01.01.2008
-01.01.1992
-01.01.2004
-01.01.2003
-01.01.2008
-01.01.1999
-01.01.2004
-01.01.1992
-01.01.1999
-01.01.2003
-01.01.2004
-01.01.1994
-01.01.2004
-01.01.2016
-01.01.1994
-01.01.2004
-01.01.2004
-01.01.1994
-01.01.2003
-01.01.2004
-01.01.2004
-01.01.1994
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.1994
-01.01.2004
-01.01.1994
-01.01.2003
-01.01.2004
-01.01.2016
-
-Quelle (ASF seit 2002)
-BL/AGS 1986 f 83 / d 84
-2012_016
-2002_120
-2003_125
-2002_120
-2003_125
-2002_120
-2003_125
-2011_107
-2002_120
-2003_125
-2003_125
-2002_120
-2003_125
-2011_107
-2003_125
-2003_125
-2002_120
-2003_125
-2007_060
-BL/AGS 1991 f 448 / d 455
-2003_125
-2002_120
-2007_060
-BL/AGS 1998 f 462 / d 469
-2003_125
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1998 f 462 / d 469
-2002_120
-2003_125
-BL/AGS 1993 f 458 / d 462
-2003_125
-2015_029
-BL/AGS 1993 f 458 / d 462
-2003_125
-2003_125
-BL/AGS 1993 f 458 / d 462
-2002_120
-2003_125
-2003_125
-BL/AGS 1993 f 458 / d 462
-2003_125
-2003_125
-2003_125
-BL/AGS 1993 f 458 / d 462
-2003_125
-BL/AGS 1993 f 458 / d 462
-2002_120
-2003_125
-2015_029
 
 214.5.1
 
 Grundbuch – G
 Berührtes Element
+Art. 21
+Art. 22
+Art. 23
+Art. 23
+Art. 24
+Art. 24
+Art. 24
+Art. 24
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+Art. 24 Abs. 3
 Art. 25
 Art. 26
 Art. 26
 Art. 27
+Art. 27 Abs. 1, c)
 Art. 28
 Art. 28
 Art. 29
@@ -2814,6 +2842,8 @@ Art. 35
 Art. 36
 Art. 37
 Art. 37
+Art. 37 Abs. 1
+Art. 37 Abs. 1, d)
 Art. 38
 Art. 39
 Art. 39
@@ -2832,20 +2862,6 @@ Abschnitt 2a
 Art. 45a
 Art. 45a
 Art. 45a
-Abschnitt 2b
-Art. 45b
-Art. 46
-Art. 47
-Art. 48
-Art. 49
-Art. 50
-Art. 50
-Art. 50
-Art. 51
-Art. 52
-Art. 53
-Art. 53
-Art. 53a
 
 Änderungstyp
 geändert
@@ -2882,30 +2898,42 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
 geändert
-aufgehoben
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
+geändert
 
 Beschluss
 07.10.2003
 07.10.2003
+28.09.1993
+07.10.2003
+28.09.1993
+14.11.2002
+07.10.2003
+17.03.2015
+24.11.2023
+24.11.2023
+24.11.2023
+07.10.2003
+07.10.2003
 08.09.2011
 07.10.2003
+24.11.2023
 14.11.2002
 07.10.2003
 07.10.2003
@@ -2922,6 +2950,8 @@ Beschluss
 07.10.2003
 07.10.2003
 17.03.2015
+24.11.2023
+24.11.2023
 07.10.2003
 30.05.1990
 07.10.2003
@@ -2940,28 +2970,26 @@ Beschluss
 07.10.2003
 08.09.2011
 17.03.2015
-08.09.2011
-08.09.2011
-08.09.2011
-08.09.2011
-08.09.2011
-07.10.2003
-14.11.2002
-07.10.2003
-08.09.2011
-07.10.2003
-07.10.2003
-07.10.2003
-08.09.2011
-28.09.1993
 
 37
 
 Inkrafttreten
 01.01.2004
 01.01.2004
+01.01.1994
+01.01.2004
+01.01.1994
+01.01.2003
+01.01.2004
+01.01.2016
+01.03.2024
+01.03.2024
+01.03.2024
+01.01.2004
+01.01.2004
 01.01.2012
 01.01.2004
+01.03.2024
 01.01.2003
 01.01.2004
 01.01.2004
@@ -2978,6 +3006,8 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.01.2016
+01.03.2024
+01.03.2024
 01.01.2004
 01.01.1991
 01.01.2004
@@ -2996,26 +3026,24 @@ Inkrafttreten
 01.01.2004
 01.01.2012
 01.01.2016
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2004
-01.01.2003
-01.01.2004
-01.01.2012
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2012
-01.01.1994
 
 Quelle (ASF seit 2002)
 2003_125
 2003_125
+BL/AGS 1993 f 458 / d 462
+2003_125
+BL/AGS 1993 f 458 / d 462
+2002_120
+2003_125
+2015_029
+2023_113
+2023_113
+2023_113
+2003_125
+2003_125
 2011_107
 2003_125
+2023_113
 2002_120
 2003_125
 2003_125
@@ -3032,6 +3060,8 @@ BL/AGS 1998 f 462 / d 469
 2003_125
 2003_125
 2015_029
+2023_113
+2023_113
 2003_125
 BL/AGS 1990 f 241 / d 242
 2003_125
@@ -3050,25 +3080,25 @@ BL/AGS 1990 f 241 / d 242
 2003_125
 2011_107
 2015_029
-2011_107
-2011_107
-2011_107
-2011_107
-2011_107
-2003_125
-2002_120
-2003_125
-2011_107
-2003_125
-2003_125
-2003_125
-2011_107
-BL/AGS 1993 f 458 / d 462
 
 214.5.1
 
 Grundbuch – G
 Berührtes Element
+Abschnitt 2b
+Art. 45b
+Art. 46
+Art. 47
+Art. 48
+Art. 49
+Art. 50
+Art. 50
+Art. 50
+Art. 51
+Art. 52
+Art. 53
+Art. 53
+Art. 53a
 Art. 53a
 Art. 53a
 Art. 54
@@ -3091,6 +3121,7 @@ Art. 59
 Art. 59
 Art. 59a
 Art. 59a
+Art. 59a Abs. 2, b)
 Art. 59b
 Art. 59b
 Art. 59b
@@ -3105,6 +3136,230 @@ Art. 63
 Art. 64
 Art. 64
 Art. 64
+Art. 64 Abs. 2
+
+Änderungstyp
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+08.09.2011
+08.09.2011
+08.09.2011
+08.09.2011
+08.09.2011
+07.10.2003
+14.11.2002
+07.10.2003
+08.09.2011
+07.10.2003
+07.10.2003
+07.10.2003
+08.09.2011
+28.09.1993
+07.10.2003
+08.09.2011
+28.09.1993
+15.11.1995
+20.02.1997
+07.10.2003
+31.05.2010
+08.09.2011
+08.09.2011
+08.09.2011
+08.09.2011
+07.10.2003
+31.05.2010
+07.10.2003
+07.10.2003
+08.09.2011
+20.02.1997
+07.10.2003
+31.05.2010
+08.09.2011
+28.09.1993
+07.10.2003
+24.11.2023
+28.09.1993
+14.11.2002
+07.10.2003
+07.10.2003
+08.09.2011
+07.10.2003
+08.09.2011
+15.11.1995
+07.10.2003
+07.10.2003
+08.09.2011
+15.11.1995
+14.11.2002
+07.10.2003
+24.11.2023
+
+38
+
+Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2004
+01.01.2003
+01.01.2004
+01.01.2012
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2012
+01.01.1994
+01.01.2004
+01.01.2012
+01.01.1994
+01.03.1996
+01.01.1998
+01.01.2004
+01.01.2011
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2004
+01.01.2011
+01.01.2004
+01.01.2004
+01.01.2012
+01.01.1998
+01.01.2004
+01.01.2011
+01.01.2012
+01.01.1994
+01.01.2004
+01.03.2024
+01.01.1994
+01.01.2003
+01.01.2004
+01.01.2004
+01.01.2012
+01.01.2004
+01.01.2012
+01.03.1996
+01.01.2004
+01.01.2004
+01.01.2012
+01.03.1996
+01.01.2003
+01.01.2004
+01.03.2024
+
+Quelle (ASF seit 2002)
+2011_107
+2011_107
+2011_107
+2011_107
+2011_107
+2003_125
+2002_120
+2003_125
+2011_107
+2003_125
+2003_125
+2003_125
+2011_107
+BL/AGS 1993 f 458 / d 462
+2003_125
+2011_107
+BL/AGS 1993 f 458 / d 462
+BL/AGS 1995 f 583 / d 582
+BL/AGS 1997 f 93 / d 93
+2003_125
+2010_066
+2011_107
+2011_107
+2011_107
+2011_107
+2003_125
+2010_066
+2003_125
+2003_125
+2011_107
+BL/AGS 1997 f 93 / d 93
+2003_125
+2010_066
+2011_107
+BL/AGS 1993 f 458 / d 462
+2003_125
+2023_113
+BL/AGS 1993 f 458 / d 462
+2002_120
+2003_125
+2003_125
+2011_107
+2003_125
+2011_107
+BL/AGS 1995 f 583 / d 582
+2003_125
+2003_125
+2011_107
+BL/AGS 1995 f 583 / d 582
+2002_120
+2003_125
+2023_113
+
+214.5.1
+
+Grundbuch – G
+Berührtes Element
 Art. 65
 Art. 65
 Art. 66
@@ -3114,6 +3369,7 @@ Abschnitt 3.3a
 Art. 66a
 Art. 67
 Art. 67
+Art. 67 Abs. 1, b)
 Art. 68
 Art. 69
 Art. 70
@@ -3121,229 +3377,6 @@ Art. 71
 Art. 72
 Art. 72a
 Art. 73
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-
-Beschluss
-07.10.2003
-08.09.2011
-28.09.1993
-15.11.1995
-20.02.1997
-07.10.2003
-31.05.2010
-08.09.2011
-08.09.2011
-08.09.2011
-08.09.2011
-07.10.2003
-31.05.2010
-07.10.2003
-07.10.2003
-08.09.2011
-20.02.1997
-07.10.2003
-31.05.2010
-08.09.2011
-28.09.1993
-07.10.2003
-28.09.1993
-14.11.2002
-07.10.2003
-07.10.2003
-08.09.2011
-07.10.2003
-08.09.2011
-15.11.1995
-07.10.2003
-07.10.2003
-08.09.2011
-15.11.1995
-14.11.2002
-07.10.2003
-07.10.2003
-08.09.2011
-28.09.1993
-07.10.2003
-08.09.2011
-08.09.2011
-08.09.2011
-12.12.2002
-07.10.2003
-07.10.2003
-07.10.2003
-07.10.2003
-07.10.2003
-07.10.2003
-07.10.2003
-07.10.2003
-
-38
-
-Inkrafttreten
-01.01.2004
-01.01.2012
-01.01.1994
-01.03.1996
-01.01.1998
-01.01.2004
-01.01.2011
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2004
-01.01.2011
-01.01.2004
-01.01.2004
-01.01.2012
-01.01.1998
-01.01.2004
-01.01.2011
-01.01.2012
-01.01.1994
-01.01.2004
-01.01.1994
-01.01.2003
-01.01.2004
-01.01.2004
-01.01.2012
-01.01.2004
-01.01.2012
-01.03.1996
-01.01.2004
-01.01.2004
-01.01.2012
-01.03.1996
-01.01.2003
-01.01.2004
-01.01.2004
-01.01.2012
-01.01.1994
-01.01.2004
-01.01.2012
-01.01.2012
-01.01.2012
-01.07.2003
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-
-Quelle (ASF seit 2002)
-2003_125
-2011_107
-BL/AGS 1993 f 458 / d 462
-BL/AGS 1995 f 583 / d 582
-BL/AGS 1997 f 93 / d 93
-2003_125
-2010_066
-2011_107
-2011_107
-2011_107
-2011_107
-2003_125
-2010_066
-2003_125
-2003_125
-2011_107
-BL/AGS 1997 f 93 / d 93
-2003_125
-2010_066
-2011_107
-BL/AGS 1993 f 458 / d 462
-2003_125
-BL/AGS 1993 f 458 / d 462
-2002_120
-2003_125
-2003_125
-2011_107
-2003_125
-2011_107
-BL/AGS 1995 f 583 / d 582
-2003_125
-2003_125
-2011_107
-BL/AGS 1995 f 583 / d 582
-2002_120
-2003_125
-2003_125
-2011_107
-BL/AGS 1993 f 458 / d 462
-2003_125
-2011_107
-2011_107
-2011_107
-2003_005
-2003_125
-2003_125
-2003_125
-2003_125
-2003_125
-2003_125
-2003_125
-2003_125
-
-214.5.1
-
-Grundbuch – G
-Berührtes Element
 Art. 74
 Art. 75
 Art. 75
@@ -3379,22 +3412,28 @@ Art. 91
 Art. 92
 Art. 92
 Art. 93
-Art. 94
-Abschnitt 4.1.1a
-Art. 94a
-Abschnitt 4.1.1b
-Art. 94b
-Art. 95
-Art. 96
-Art. 98
-Art. 99
-Art. 100
-Art. 101
 
 Änderungstyp
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -3426,20 +3465,26 @@ geändert
 aufgehoben
 geändert
 aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 aufgehoben
 
 Beschluss
+07.10.2003
+08.09.2011
+28.09.1993
+07.10.2003
+08.09.2011
+08.09.2011
+08.09.2011
+12.12.2002
+07.10.2003
+24.11.2023
+07.10.2003
+07.10.2003
+07.10.2003
+07.10.2003
+07.10.2003
+07.10.2003
+07.10.2003
 07.10.2003
 17.09.1998
 07.10.2003
@@ -3475,21 +3520,27 @@ Beschluss
 14.11.2002
 07.10.2003
 07.10.2003
-07.10.2003
-07.10.2003
-07.10.2003
-08.09.2011
-08.09.2011
-07.10.2003
-07.10.2003
-07.10.2003
-07.10.2003
-07.10.2003
-07.10.2003
 
 39
 
 Inkrafttreten
+01.01.2004
+01.01.2012
+01.01.1994
+01.01.2004
+01.01.2012
+01.01.2012
+01.01.2012
+01.07.2003
+01.01.2004
+01.03.2024
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
 01.01.2004
 01.01.1999
 01.01.2004
@@ -3525,19 +3576,25 @@ Inkrafttreten
 01.01.2003
 01.01.2004
 01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2012
-01.01.2012
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
 
 Quelle (ASF seit 2002)
+2003_125
+2011_107
+BL/AGS 1993 f 458 / d 462
+2003_125
+2011_107
+2011_107
+2011_107
+2003_005
+2003_125
+2023_113
+2003_125
+2003_125
+2003_125
+2003_125
+2003_125
+2003_125
+2003_125
 2003_125
 BL/AGS 1998 f 462 / d 469
 2003_125
@@ -3573,6 +3630,65 @@ BL/AGS 1996 f 185 / d 187
 2002_120
 2003_125
 2003_125
+
+214.5.1
+
+Grundbuch – G
+Berührtes Element
+Art. 94
+Abschnitt 4.1.1a
+Art. 94a
+Abschnitt 4.1.1b
+Art. 94b
+Art. 95
+Art. 96
+Art. 98
+Art. 99
+Art. 100
+Art. 101
+
+Änderungstyp
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+Beschluss
+07.10.2003
+07.10.2003
+07.10.2003
+08.09.2011
+08.09.2011
+07.10.2003
+07.10.2003
+07.10.2003
+07.10.2003
+07.10.2003
+07.10.2003
+
+40
+
+Inkrafttreten
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2012
+01.01.2012
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+
+Quelle (ASF seit 2002)
 2003_125
 2003_125
 2003_125

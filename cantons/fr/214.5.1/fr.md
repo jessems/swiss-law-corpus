@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "214.5.1"
 title: "Gesetz über das Grundbuch"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/220344/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236410/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5730"
 format: "pdf"
 ---
 
 214.5.1
 Loi sur le registre foncier (LRF)
-du 28.02.1986 (version entrée en vigueur le 01.01.2016)
+du 28.02.1986 (version entrée en vigueur le 01.03.2024)
 
 Le Grand Conseil du canton de Fribourg
 Vu les articles 942 à 977 du code civil suisse (CC);
@@ -334,15 +334,13 @@ Art. 24
 Commission de reconnaissance
 1
 Les reconnaissances sont effectuées par le conservateur ou la conservatrice,
-en présence du ou de la géomètre adjudicataire et de la personne déléguée par
-le conseil communal.
+en présence de l'ingénieur-e géomètre adjudicataire et de la personne déléguée par le conseil communal.
 2
-Exceptionnellement et avec l'accord du service spécialisé en matière de
-mensuration officielle 3), le ou la géomètre peut se faire représenter.
+Exceptionnellement et avec l'accord du service spécialisé en matière de géoinformation 3), l'ingénieur-e géomètre adjudicataire peut se faire représenter.
 3
 Dans les cas simples ou lorsque le registre foncier fédéral est introduit sans
-premier relevé préalable, le conservateur ou la conservatrice dispense le ou la
-géomètre et la personne déléguée par la commune de participer aux séances.
+premier relevé préalable, le conservateur ou la conservatrice dispense l'ingénieur-e géomètre adjudicataire et la personne déléguée par la commune de
+participer aux séances.
 Art. 25
 Séances de reconnaissances
 1
@@ -357,7 +355,7 @@ leurs immeubles et informe les propriétaires des possibilités légales d'épur
 
 3)
 
-Actuellement: Service du cadastre et de la géomatique.
+Actuellement: Service de la géoinformation.
 
 7
 
@@ -397,7 +395,7 @@ de reconnaissance, en particulier que toutes les personnes qui devaient
 être convoquées l'ont été régulièrement,
 b) tous les consentements nécessaires au sens de l'article 20 ont été obtenus, notamment ceux des titulaires de droits de gage et de servitudes
 personnelles,
-c) le ou la géomètre a opéré sur les documents cadastraux les modifications survenues lors des reconnaissances, et
+c) l'ingénieur-e géomètre adjudicataire a opéré sur les documents cadastraux les modifications survenues lors des reconnaissances, et
 d) il n'y a plus de cas en suspens.
 2
 La décision est contresignée par les autres membres de la commission de reconnaissance.
@@ -550,7 +548,7 @@ Art. 37
 Frais
 1
 Les frais relatifs à l'établissement du registre foncier fédéral sont supportés
-par l'Etat, sous réserve
+par l'Etat, sous réserve:
 a) des frais liés à la présence de la personne déléguée par la commune aux
 séances de reconnaissances, qui sont supportés par la commune,
 b) des frais d'établissement d'actes ou de plans, qui sont supportés par les
@@ -559,9 +557,9 @@ c) des frais d'établissement des titres hypothécaires et de mise à jour des
 actes hypothécaires, qui sont supportés par les titulaires des droits de
 gage, et
 d) lorsque le registre foncier fédéral est établi en relation avec l'exécution
-d'un premier relevé, des frais liés à la présence du ou de la géomètre
-aux séances de reconnaissances, qui sont inclus dans la répartition des
-frais prévue dans la législation sur la mensuration officielle.
+d'un premier relevé, des frais liés à la présence de l'ingénieur-e géomètre adjudicataire aux séances de reconnaissances, qui sont inclus
+dans la répartition des frais prévue dans la législation sur la mensuration
+officielle.
 
 11
 
@@ -881,8 +879,7 @@ Ne sont pas publiées, outre les acquisitions faites par voie de succession,
 a) les acquisitions de biens-fonds non bâtis d'une surface inférieure à
 50 m² pour les terrains à bâtir et à 1000 m² pour les autres terrains,
 b) les acquisitions de biens-fonds opérées en vertu d'actes authentiques
-instrumentés par les géomètres ou les conservateurs ou conservatrices,
-et
+instrumentés par les ingénieur-e-s géomètres officiels ou les conservateurs ou conservatrices, et
 c) les acquisitions de parts de copropriété ou de propriété par étages d'importance minime, notamment lorsque ces parts ne confèrent à leur titulaire que l'utilisation d'une place de stationnement, d'un garage, d'une
 cave ou d'un local analogue.
 Art. 59b Publication – Procédure
@@ -936,7 +933,8 @@ A titre exceptionnel, le conservateur ou la conservatrice peut exiger la product
 autorisations, etc.).
 2
 Lorsque l'acte dont l'inscription est requise emporte modification, division
-ou réunion de biens-fonds, ou immatriculation ou modification d'un droit distinct et permanent de superficie sur un immeuble, le verbal établi conformément à la législation sur la mensuration officielle est joint à l'expédition destinée au Service.
+ou réunion de biens-fonds, ou immatriculation ou modification d'un droit distinct et permanent de superficie sur un immeuble, le verbal de mutation foncière établi conformément à la législation sur la mensuration officielle est
+joint à l'expédition destinée au Service.
 3
 Les réquisitions, autorisations et autres déclarations faites par les autorités
 doivent être signées et munies des sceaux officiels.
@@ -979,7 +977,8 @@ La personne qui recourt peut agir personnellement ou se faire représenter
 par:
 a) les notaires ou les personnes autorisées à exercer la profession d'avocat
 dans le canton, ou
-b) les géomètres officiels qui ont instrumenté les actes dont les réquisitions d'inscription ont été rejetées ou déclarées irrecevables.
+b) les ingénieur-e-s géomètres officiels qui ont instrumenté les actes dont
+les réquisitions d'inscription ont été rejetées ou déclarées irrecevables.
 2
 La personne mandataire justifie de ses pouvoirs par une procuration écrite,
 qui est jointe au recours; à défaut, le membre de l'Autorité de surveillance délégué à l'instruction de la cause (ci-après: la personne déléguée à l'instruction)
@@ -2320,6 +2319,8 @@ Elément touché
 17.03.2015
 17.03.2015
 17.03.2015
+24.11.2023
+24.11.2023
 
 Art. 101
 Art. 8
@@ -2370,6 +2371,8 @@ Art. 37
 Art. 43
 Art. 44
 Art. 45a
+Art. 24 al. 1
+Art. 24 al. 2
 
 Type de
 modification
@@ -2413,6 +2416,8 @@ modifié
 modifié
 introduit
 introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -2476,6 +2481,8 @@ vigueur
 01.01.2016
 01.01.2016
 01.01.2016
+01.03.2024
+01.03.2024
 
 Source (ROF depuis 2002)
 2003_125
@@ -2527,10 +2534,103 @@ Source (ROF depuis 2002)
 2015_029
 2015_029
 2015_029
+2023_113
+2023_113
 
 214.5.1
 
 Registre foncier – L
+Adoption
+
+Elément touché
+
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+
+Art. 24 al. 3
+Art. 27 al. 1, c)
+Art. 37 al. 1
+Art. 37 al. 1, d)
+Art. 59a al. 2, b)
+Art. 64 al. 2
+Art. 67 al. 1, b)
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+Entrée en
+vigueur
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.01.1987
+01.01.2013
+01.01.2003
+01.01.2004
+01.01.2003
+01.01.2004
+01.01.2003
+01.01.2004
+01.01.2012
+01.01.2003
+01.01.2004
+01.01.2004
+01.01.2003
+01.01.2004
+01.01.2012
+01.01.2004
+01.01.2004
+01.01.2003
+01.01.2004
+01.01.2008
+01.01.1992
+01.01.2004
+01.01.2003
+01.01.2008
+01.01.1999
+01.01.2004
+01.01.1992
+01.01.1999
+01.01.2003
+01.01.2004
+01.01.1994
+01.01.2004
+01.01.2016
+01.01.1994
+01.01.2004
+01.01.2004
+
+Source (ROF depuis 2002)
+
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+
 Tableau des modifications – Par article
 Elément touché
 Acte
@@ -2569,19 +2669,6 @@ Art. 13
 Art. 14
 Art. 14
 Art. 15
-Art. 17
-Art. 17
-Art. 17
-Art. 19
-Art. 20
-Art. 20
-Art. 21
-Art. 22
-Art. 23
-Art. 23
-Art. 24
-Art. 24
-Art. 24
 
 Type de
 modification
@@ -2615,19 +2702,6 @@ modifié
 modifié
 modifié
 abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -2672,75 +2746,9 @@ Adoption
 28.09.1993
 07.10.2003
 07.10.2003
-28.09.1993
-14.11.2002
-07.10.2003
-07.10.2003
-28.09.1993
-07.10.2003
-07.10.2003
-07.10.2003
-28.09.1993
-07.10.2003
-28.09.1993
-14.11.2002
-07.10.2003
 
 34
 
-Entrée en
-vigueur
-01.01.1987
-01.01.2013
-01.01.2003
-01.01.2004
-01.01.2003
-01.01.2004
-01.01.2003
-01.01.2004
-01.01.2012
-01.01.2003
-01.01.2004
-01.01.2004
-01.01.2003
-01.01.2004
-01.01.2012
-01.01.2004
-01.01.2004
-01.01.2003
-01.01.2004
-01.01.2008
-01.01.1992
-01.01.2004
-01.01.2003
-01.01.2008
-01.01.1999
-01.01.2004
-01.01.1992
-01.01.1999
-01.01.2003
-01.01.2004
-01.01.1994
-01.01.2004
-01.01.2016
-01.01.1994
-01.01.2004
-01.01.2004
-01.01.1994
-01.01.2003
-01.01.2004
-01.01.2004
-01.01.1994
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.1994
-01.01.2004
-01.01.1994
-01.01.2003
-01.01.2004
-
-Source (ROF depuis 2002)
 BL/AGS 1986 f 83 / d 84
 2012_016
 2002_120
@@ -2777,29 +2785,33 @@ BL/AGS 1993 f 458 / d 462
 BL/AGS 1993 f 458 / d 462
 2003_125
 2003_125
-BL/AGS 1993 f 458 / d 462
-2002_120
-2003_125
-2003_125
-BL/AGS 1993 f 458 / d 462
-2003_125
-2003_125
-2003_125
-BL/AGS 1993 f 458 / d 462
-2003_125
-BL/AGS 1993 f 458 / d 462
-2002_120
-2003_125
 
 214.5.1
 
 Registre foncier – L
 Elément touché
+Art. 17
+Art. 17
+Art. 17
+Art. 19
+Art. 20
+Art. 20
+Art. 21
+Art. 22
+Art. 23
+Art. 23
 Art. 24
+Art. 24
+Art. 24
+Art. 24
+Art. 24 al. 1
+Art. 24 al. 2
+Art. 24 al. 3
 Art. 25
 Art. 26
 Art. 26
 Art. 27
+Art. 27 al. 1, c)
 Art. 28
 Art. 28
 Art. 29
@@ -2816,6 +2828,8 @@ Art. 35
 Art. 36
 Art. 37
 Art. 37
+Art. 37 al. 1
+Art. 37 al. 1, d)
 Art. 38
 Art. 39
 Art. 39
@@ -2827,25 +2841,6 @@ Art. 42
 Art. 42
 Art. 42
 Art. 43
-Art. 43
-Art. 44
-Art. 44
-Section 2a
-Art. 45a
-Art. 45a
-Art. 45a
-Section 2b
-Art. 45b
-Art. 46
-Art. 47
-Art. 48
-Art. 49
-Art. 50
-Art. 50
-Art. 50
-Art. 51
-Art. 52
-Art. 53
 
 Type de
 modification
@@ -2884,29 +2879,46 @@ modifié
 modifié
 modifié
 modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
 modifié
 modifié
 modifié
 modifié
 modifié
 modifié
-abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
 
 Adoption
+28.09.1993
+14.11.2002
+07.10.2003
+07.10.2003
+28.09.1993
+07.10.2003
+07.10.2003
+07.10.2003
+28.09.1993
+07.10.2003
+28.09.1993
+14.11.2002
+07.10.2003
 17.03.2015
+24.11.2023
+24.11.2023
+24.11.2023
 07.10.2003
 07.10.2003
 08.09.2011
 07.10.2003
+24.11.2023
 14.11.2002
 07.10.2003
 07.10.2003
@@ -2923,6 +2935,8 @@ Adoption
 07.10.2003
 07.10.2003
 17.03.2015
+24.11.2023
+24.11.2023
 07.10.2003
 30.05.1990
 07.10.2003
@@ -2933,36 +2947,34 @@ Adoption
 14.11.2002
 07.10.2003
 08.09.2011
-07.10.2003
-17.03.2015
-08.09.2011
-17.03.2015
-07.10.2003
-07.10.2003
-08.09.2011
-17.03.2015
-08.09.2011
-08.09.2011
-08.09.2011
-08.09.2011
-08.09.2011
-07.10.2003
-14.11.2002
-07.10.2003
-08.09.2011
-07.10.2003
-07.10.2003
 07.10.2003
 
 35
 
 Entrée en
 vigueur
+01.01.1994
+01.01.2003
+01.01.2004
+01.01.2004
+01.01.1994
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.1994
+01.01.2004
+01.01.1994
+01.01.2003
+01.01.2004
 01.01.2016
+01.03.2024
+01.03.2024
+01.03.2024
 01.01.2004
 01.01.2004
 01.01.2012
 01.01.2004
+01.03.2024
 01.01.2003
 01.01.2004
 01.01.2004
@@ -2979,6 +2991,8 @@ vigueur
 01.01.2004
 01.01.2004
 01.01.2016
+01.03.2024
+01.03.2024
 01.01.2004
 01.01.1991
 01.01.2004
@@ -2989,33 +3003,31 @@ vigueur
 01.01.2003
 01.01.2004
 01.01.2012
-01.01.2004
-01.01.2016
-01.01.2012
-01.01.2016
-01.01.2004
-01.01.2004
-01.01.2012
-01.01.2016
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2004
-01.01.2003
-01.01.2004
-01.01.2012
-01.01.2004
-01.01.2004
 01.01.2004
 
 Source (ROF depuis 2002)
+BL/AGS 1993 f 458 / d 462
+2002_120
+2003_125
+2003_125
+BL/AGS 1993 f 458 / d 462
+2003_125
+2003_125
+2003_125
+BL/AGS 1993 f 458 / d 462
+2003_125
+BL/AGS 1993 f 458 / d 462
+2002_120
+2003_125
 2015_029
+2023_113
+2023_113
+2023_113
 2003_125
 2003_125
 2011_107
 2003_125
+2023_113
 2002_120
 2003_125
 2003_125
@@ -3032,6 +3044,8 @@ BL/AGS 1998 f 462 / d 469
 2003_125
 2003_125
 2015_029
+2023_113
+2023_113
 2003_125
 BL/AGS 1990 f 241 / d 242
 2003_125
@@ -3042,31 +3056,31 @@ BL/AGS 1990 f 241 / d 242
 2002_120
 2003_125
 2011_107
-2003_125
-2015_029
-2011_107
-2015_029
-2003_125
-2003_125
-2011_107
-2015_029
-2011_107
-2011_107
-2011_107
-2011_107
-2011_107
-2003_125
-2002_120
-2003_125
-2011_107
-2003_125
-2003_125
 2003_125
 
 214.5.1
 
 Registre foncier – L
 Elément touché
+Art. 43
+Art. 44
+Art. 44
+Section 2a
+Art. 45a
+Art. 45a
+Art. 45a
+Section 2b
+Art. 45b
+Art. 46
+Art. 47
+Art. 48
+Art. 49
+Art. 50
+Art. 50
+Art. 50
+Art. 51
+Art. 52
+Art. 53
 Art. 53
 Art. 53a
 Art. 53a
@@ -3091,6 +3105,7 @@ Art. 59
 Art. 59
 Art. 59a
 Art. 59a
+Art. 59a al. 2, b)
 Art. 59b
 Art. 59b
 Art. 59b
@@ -3098,57 +3113,18 @@ Art. 60
 Art. 60
 Art. 61
 Art. 61
-Art. 62
-Art. 62
-Art. 63
-Art. 63
-Art. 64
-Art. 64
-Art. 64
-Art. 65
-Art. 65
-Art. 66
-Art. 66
-Art. 66
-Section 3.3a
-Art. 66a
-Art. 67
-Art. 67
-Art. 68
-Art. 69
-Art. 70
-Art. 71
 
 Type de
 modification
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 introduit
 introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 introduit
-modifié
 introduit
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -3160,11 +3136,30 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-abrogé
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -3174,6 +3169,25 @@ modifié
 modifié
 
 Adoption
+17.03.2015
+08.09.2011
+17.03.2015
+07.10.2003
+07.10.2003
+08.09.2011
+17.03.2015
+08.09.2011
+08.09.2011
+08.09.2011
+08.09.2011
+08.09.2011
+07.10.2003
+14.11.2002
+07.10.2003
+08.09.2011
+07.10.2003
+07.10.2003
+07.10.2003
 08.09.2011
 28.09.1993
 07.10.2003
@@ -3198,6 +3212,7 @@ Adoption
 08.09.2011
 28.09.1993
 07.10.2003
+24.11.2023
 28.09.1993
 14.11.2002
 07.10.2003
@@ -3205,31 +3220,30 @@ Adoption
 08.09.2011
 07.10.2003
 08.09.2011
-15.11.1995
-07.10.2003
-07.10.2003
-08.09.2011
-15.11.1995
-14.11.2002
-07.10.2003
-07.10.2003
-08.09.2011
-28.09.1993
-07.10.2003
-08.09.2011
-08.09.2011
-08.09.2011
-12.12.2002
-07.10.2003
-07.10.2003
-07.10.2003
-07.10.2003
-07.10.2003
 
 36
 
 Entrée en
 vigueur
+01.01.2016
+01.01.2012
+01.01.2016
+01.01.2004
+01.01.2004
+01.01.2012
+01.01.2016
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2004
+01.01.2003
+01.01.2004
+01.01.2012
+01.01.2004
+01.01.2004
+01.01.2004
 01.01.2012
 01.01.1994
 01.01.2004
@@ -3254,6 +3268,7 @@ vigueur
 01.01.2012
 01.01.1994
 01.01.2004
+01.03.2024
 01.01.1994
 01.01.2003
 01.01.2004
@@ -3261,28 +3276,27 @@ vigueur
 01.01.2012
 01.01.2004
 01.01.2012
-01.03.1996
-01.01.2004
-01.01.2004
-01.01.2012
-01.03.1996
-01.01.2003
-01.01.2004
-01.01.2004
-01.01.2012
-01.01.1994
-01.01.2004
-01.01.2012
-01.01.2012
-01.01.2012
-01.07.2003
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
 
 Source (ROF depuis 2002)
+2015_029
+2011_107
+2015_029
+2003_125
+2003_125
+2011_107
+2015_029
+2011_107
+2011_107
+2011_107
+2011_107
+2011_107
+2003_125
+2002_120
+2003_125
+2011_107
+2003_125
+2003_125
+2003_125
 2011_107
 BL/AGS 1993 f 458 / d 462
 2003_125
@@ -3307,6 +3321,7 @@ BL/AGS 1997 f 93 / d 93
 2011_107
 BL/AGS 1993 f 458 / d 462
 2003_125
+2023_113
 BL/AGS 1993 f 458 / d 462
 2002_120
 2003_125
@@ -3314,31 +3329,33 @@ BL/AGS 1993 f 458 / d 462
 2011_107
 2003_125
 2011_107
-BL/AGS 1995 f 583 / d 582
-2003_125
-2003_125
-2011_107
-BL/AGS 1995 f 583 / d 582
-2002_120
-2003_125
-2003_125
-2011_107
-BL/AGS 1993 f 458 / d 462
-2003_125
-2011_107
-2011_107
-2011_107
-2003_005
-2003_125
-2003_125
-2003_125
-2003_125
-2003_125
 
 214.5.1
 
 Registre foncier – L
 Elément touché
+Art. 62
+Art. 62
+Art. 63
+Art. 63
+Art. 64
+Art. 64
+Art. 64
+Art. 64 al. 2
+Art. 65
+Art. 65
+Art. 66
+Art. 66
+Art. 66
+Section 3.3a
+Art. 66a
+Art. 67
+Art. 67
+Art. 67 al. 1, b)
+Art. 68
+Art. 69
+Art. 70
+Art. 71
 Art. 72
 Art. 72a
 Art. 73
@@ -3368,30 +3385,32 @@ Art. 83a
 Art. 84
 Art. 85
 Art. 86
-Art. 87
-Art. 88
-Art. 89
-Art. 90
-Art. 91
-Art. 91
-Art. 92
-Art. 92
-Art. 93
-Art. 94
-Section 4.1.1a
-Art. 94a
-Section 4.1.1b
-Art. 94b
-Art. 95
-Art. 96
-Art. 98
-Art. 99
-Art. 100
-Art. 101
 
 Type de
 modification
 modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -3419,29 +3438,31 @@ modifié
 modifié
 abrogé
 abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
 abrogé
 
 Adoption
+15.11.1995
+07.10.2003
+07.10.2003
+08.09.2011
+15.11.1995
+14.11.2002
+07.10.2003
+24.11.2023
+07.10.2003
+08.09.2011
+28.09.1993
+07.10.2003
+08.09.2011
+08.09.2011
+08.09.2011
+12.12.2002
+07.10.2003
+24.11.2023
+07.10.2003
+07.10.2003
+07.10.2003
+07.10.2003
 07.10.2003
 07.10.2003
 07.10.2003
@@ -3471,31 +3492,33 @@ Adoption
 07.10.2003
 07.10.2003
 07.10.2003
-07.10.2003
-07.10.2003
-07.10.2003
-07.10.2003
-14.11.2002
-07.10.2003
-14.11.2002
-07.10.2003
-07.10.2003
-07.10.2003
-07.10.2003
-07.10.2003
-08.09.2011
-08.09.2011
-07.10.2003
-07.10.2003
-07.10.2003
-07.10.2003
-07.10.2003
-07.10.2003
 
 37
 
 Entrée en
 vigueur
+01.03.1996
+01.01.2004
+01.01.2004
+01.01.2012
+01.03.1996
+01.01.2003
+01.01.2004
+01.03.2024
+01.01.2004
+01.01.2012
+01.01.1994
+01.01.2004
+01.01.2012
+01.01.2012
+01.01.2012
+01.07.2003
+01.01.2004
+01.03.2024
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
 01.01.2004
 01.01.2004
 01.01.2004
@@ -3525,28 +3548,30 @@ vigueur
 01.01.2004
 01.01.2004
 01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2003
-01.01.2004
-01.01.2003
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2012
-01.01.2012
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
 
 Source (ROF depuis 2002)
+BL/AGS 1995 f 583 / d 582
+2003_125
+2003_125
+2011_107
+BL/AGS 1995 f 583 / d 582
+2002_120
+2003_125
+2023_113
+2003_125
+2011_107
+BL/AGS 1993 f 458 / d 462
+2003_125
+2011_107
+2011_107
+2011_107
+2003_005
+2003_125
+2023_113
+2003_125
+2003_125
+2003_125
+2003_125
 2003_125
 2003_125
 2003_125
@@ -3576,6 +3601,103 @@ BL/AGS 1996 f 185 / d 187
 2003_125
 2003_125
 2003_125
+
+214.5.1
+
+Registre foncier – L
+Elément touché
+Art. 87
+Art. 88
+Art. 89
+Art. 90
+Art. 91
+Art. 91
+Art. 92
+Art. 92
+Art. 93
+Art. 94
+Section 4.1.1a
+Art. 94a
+Section 4.1.1b
+Art. 94b
+Art. 95
+Art. 96
+Art. 98
+Art. 99
+Art. 100
+Art. 101
+
+Type de
+modification
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+
+Adoption
+07.10.2003
+07.10.2003
+07.10.2003
+07.10.2003
+14.11.2002
+07.10.2003
+14.11.2002
+07.10.2003
+07.10.2003
+07.10.2003
+07.10.2003
+07.10.2003
+08.09.2011
+08.09.2011
+07.10.2003
+07.10.2003
+07.10.2003
+07.10.2003
+07.10.2003
+07.10.2003
+
+38
+
+Entrée en
+vigueur
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2003
+01.01.2004
+01.01.2003
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2012
+01.01.2012
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+
+Source (ROF depuis 2002)
 2003_125
 2003_125
 2003_125
