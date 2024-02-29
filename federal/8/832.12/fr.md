@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/839"
 title: "Loi fédérale du 26 septembre 2014 sur la surveillance de l'assurance-maladie sociale (Loi sur la surveillance de l'assurance-maladie, LSAMal)"
 short: "LSAMal"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/839/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-839-20230101-fr-xml-3.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/839/20240301/fr/xml/fedlex-data-admin-ch-eli-cc-2015-839-20240301-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la surveillance de l’assurance-maladie sociale<sup>[^1]�
 
 (Loi sur la surveillance de l’assurance-maladie, LSAMal)
 
-du 26 septembre 2014 (État le 1<sup>er</sup> janvier 2023)
+du 26 septembre 2014 (État le 1<sup>er</sup> mars 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -69,8 +69,8 @@ Les assureurs doivent remplir les conditions suivantes:
 - d. disposer d’un capital initial suffisant et être en mesure de remplir leurs obligations financières en tout temps, en disposant en particulier des réserves nécessaires;
 - e. disposer d’un organe de révision externe agréé;
 - f. pratiquer l’assurance-maladie sociale selon le principe de la mutualité, garantir l’égalité de traitement des assurés et n’affecter qu’à des buts d’assurance-maladie sociale les ressources provenant de celle-ci;
-- g. offrir aux personnes tenues de s’assurer qui résident dans un État membre de l’Union européenne, en Islande ou en Norvège la possibilité de s’affilier à l’assurance-maladie sociale; dans des cas particuliers, l’autorité de surveillance peut exempter de cette obligation les assureurs qui en font la demande;
-- h. pratiquer l’assurance facultative d’indemnités journalières conformément à la LAMal[^10];
+- g.[^10] proposer l’assurance-maladie sociale également aux personnes tenues de s’assurer qui résident dans un État membre de l’Union européenne, en Islande, en Norvège ou au Royaume-Uni; sur demande et dans des cas particuliers, l’autorité de surveillance peut dispenser les assureurs de cette obligation;
+- h. pratiquer l’assurance facultative d’indemnités journalières conformément à la LAMal[^11];
 - i. admettre, dans les limites de leur champ territorial d’activité, toute personne tenue de s’assurer et toute personne qui est en droit de conclure un contrat d’assurance d’indemnités journalières;
 - j. être en mesure de satisfaire aux autres exigences fixées par la présente loi et la LAMal.
 
@@ -83,7 +83,7 @@ Les assureurs doivent remplir les conditions suivantes:
 Il ne peut pas déléguer:
 
 - a. les tâches relevant de la direction générale et du contrôle par le conseil d’administration;
-- b. les autres tâches centrales de direction, y compris la compétence de rendre des décisions au sens de l’art. 49 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)[^11].
+- b. les autres tâches centrales de direction, y compris la compétence de rendre des décisions au sens de l’art. 49 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)[^12].
 
 <sup>3</sup> L’assureur doit garantir que la surveillance sur les tâches qu’il délègue puisse être exercée sans restriction.
 
@@ -100,7 +100,7 @@ Elle doit être accompagnée d’un plan d’exploitation. Celui-ci doit conteni
 - c. l’identité et le curriculum vitæ des membres des organes d’administration et de direction;
 - d. l’identité de l’organe de révision externe et du réviseur qui dirige la révision;
 - e. des indications sur les personnes qui détiennent, directement ou indirectement, au moins 10 % du capital ou des droits de vote ou qui, d’une autre manière, peuvent exercer une influence déterminante sur la gestion de l’assureur;
-- f. des indications relatives à la dotation financière de l’assurance obligatoire des soins et de l’assurance facultative d’indemnités journalières au sens de la LAMal[^12];
+- f. des indications relatives à la dotation financière de l’assurance obligatoire des soins et de l’assurance facultative d’indemnités journalières au sens de la LAMal[^13];
 - g. le bilan d’ouverture de la caisse-maladie;
 - h. les bilans et les comptes de profits et pertes prévisionnels de la caisse-maladie pour les trois premiers exercices annuels;
 - i. s’ils existent, le plan de réassurance et les contrats de réassurance;
@@ -122,7 +122,7 @@ Elle doit être accompagnée d’un plan d’exploitation. Celui-ci doit conteni
 
 ###### Art. 9 Modification de la structure juridique, transfert de patrimoine et transfert de l’effectif des assurés
 
-<sup>1</sup> L’assureur qui entend modifier sa structure juridique ou opérer un transfert de patrimoine au sens de la loi du 3 octobre 2003 sur la fusion[^13] le communique à l’autorité de surveillance.
+<sup>1</sup> L’assureur qui entend modifier sa structure juridique ou opérer un transfert de patrimoine au sens de la loi du 3 octobre 2003 sur la fusion[^14] le communique à l’autorité de surveillance.
 
 <sup>2</sup> L’autorité de surveillance peut, dans un délai de huit semaines à compter de la communication, interdire une modification ou la soumettre à des conditions lorsque sa nature ou son importance risque d’être préjudiciable à l’assureur ou de porter atteinte aux intérêts des assurés.
 
@@ -140,7 +140,7 @@ Elle doit être accompagnée d’un plan d’exploitation. Celui-ci doit conteni
 
 ###### Art. 11 Réserve d’autres actes
 
-Les dispositions de la loi du 6 octobre 1995 sur les cartels[^14] concernant l’appréciation des concentrations d’entreprises et les dispositions de la loi du 3 octobre 2003 sur la fusion[^15] sont réservées.
+Les dispositions de la loi du 6 octobre 1995 sur les cartels[^15] concernant l’appréciation des concentrations d’entreprises et les dispositions de la loi du 3 octobre 2003 sur la fusion[^16] sont réservées.
 
 # Chapitre 3 Exercice de l’activité d’assurance
 
@@ -174,7 +174,7 @@ Les assureurs financent l’assurance-maladie sociale en appliquant le système 
 
 <sup>1</sup> Les tarifs de primes de l’assurance obligatoire des soins et de l’assurance individuelle facultative d’indemnités journalières sont soumis à l’approbation de l’autorité de surveillance. Ils ne peuvent être rendus publics ni être appliqués avant leur approbation.
 
-<sup>2</sup> L’autorité de surveillance vérifie que les tarifs garantissent la solvabilité de l’assureur et les intérêts des assurés au sens de la LAMal[^16].
+<sup>2</sup> L’autorité de surveillance vérifie que les tarifs garantissent la solvabilité de l’assureur et les intérêts des assurés au sens de la LAMal[^17].
 
 <sup>3</sup> Les primes de l’assureur couvrent les coûts spécifiques des cantons. Le lieu de résidence de l’assuré est déterminant. L’assureur tient compte notamment de la compensation des risques, des variations des provisions ainsi que de la taille et de l’évolution permanente de l’effectif des assurés dans le canton donné.
 
@@ -262,7 +262,7 @@ Les indemnités comprennent notamment:
 
 ###### Art. 24 Rapports
 
-<sup>1</sup> Les assureurs établissent au 31 décembre de chaque année un rapport de gestion composé des comptes annuels, du rapport annuel et, lorsque le code des obligations (CO)[^17] le prévoit, des comptes du groupe.
+<sup>1</sup> Les assureurs établissent au 31 décembre de chaque année un rapport de gestion composé des comptes annuels, du rapport annuel et, lorsque le code des obligations (CO)[^18] le prévoit, des comptes du groupe.
 
 <sup>2</sup> Ils remettent leur rapport de gestion sur le dernier exercice à l’autorité de surveillance, au plus tard le 30 avril suivant. La décision de l’organe compétent de l’assureur concernant l’approbation des comptes peut être remise ultérieurement, au plus tard le 30 juin.
 
@@ -276,10 +276,10 @@ Les indemnités comprennent notamment:
 
 Les assureurs mandatent un organe de révision externe agréé; celui-ci est chargé des tâches suivantes:
 
-- a. procéder au contrôle ordinaire des comptes annuels et, le cas échéant, des comptes de groupe (art. 727 ss CO[^18]);
+- a. procéder au contrôle ordinaire des comptes annuels et, le cas échéant, des comptes de groupe (art. 727 ss CO[^19]);
 - b. examiner la régularité de la gestion.
 
-<sup>2</sup> Seules les entreprises de révision agréées en qualité d’experts-réviseurs au sens de la loi du 16 décembre 2005 sur la surveillance de la révision[^19] peuvent être mandatées.
+<sup>2</sup> Seules les entreprises de révision agréées en qualité d’experts-réviseurs au sens de la loi du 16 décembre 2005 sur la surveillance de la révision[^20] peuvent être mandatées.
 
 <sup>3</sup> Seule une personne physique agréée en qualité d’expert-réviseur au sens de la loi sur la surveillance de la révision peut exercer la tâche du réviseur qui dirige la révision.
 
@@ -290,11 +290,11 @@ Les assureurs mandatent un organe de révision externe agréé; celui-ci est cha
 L’organe de révision externe examine:
 
 - a. si les comptes annuels sont établis, tant sur la forme que sur le fond, conformément aux lois, aux statuts et aux règlements;
-- b. si, sur la base des instructions de l’autorité de surveillance, les dispositions de la présente loi, de la LAMal[^20] et de leurs ordonnances d’exécution sont respectées.
+- b. si, sur la base des instructions de l’autorité de surveillance, les dispositions de la présente loi, de la LAMal[^21] et de leurs ordonnances d’exécution sont respectées.
 
 <sup>2</sup> L’autorité de surveillance peut confier des mandats supplémentaires à l’organe de révision externe et ordonner des contrôles particuliers. En cas d’indice d’irrégularités ou d’actes illégaux, les frais sont à la charge de l’assureur contrôlé.
 
-<sup>3</sup> L’organe de révision externe consigne les résultats de ses vérifications et ses constatations dans un rapport au sens de l’art. 728*b* CO[^21]. Il remet ce rapport à l’autorité de surveillance au plus tard le 30 avril suivant.
+<sup>3</sup> L’organe de révision externe consigne les résultats de ses vérifications et ses constatations dans un rapport au sens de l’art. 728*b* CO[^22]. Il remet ce rapport à l’autorité de surveillance au plus tard le 30 avril suivant.
 
 ###### Art. 27 Obligation d’information de l’organe de révision externe
 
@@ -320,7 +320,7 @@ L’organe de révision externe informe immédiatement l’autorité de surveill
 Peuvent pratiquer la réassurance:
 
 - a. les assureurs au sens de l’art. 2 comptant un nombre minimum d’assurés fixé par le Conseil fédéral;
-- b. les entreprises d’assurance privées qui ont obtenu une autorisation de pratiquer la réassurance conformément à la LSA[^22] (réassureurs privés).
+- b. les entreprises d’assurance privées qui ont obtenu une autorisation de pratiquer la réassurance conformément à la LSA[^23] (réassureurs privés).
 
 <sup>2</sup>
 
@@ -350,7 +350,7 @@ Le plan d’exploitation du réassureur privé doit contenir au surplus les indi
 - a. l’organisation du réassureur privé et, le cas échéant, celle du groupe d’assurance auquel il appartient;
 - b. l’identité et le curriculum vitæ des membres des organes d’administration et de direction;
 - c. des indications sur les personnes qui détiennent, directement ou indirectement, au moins 10 % du capital ou des droits de vote ou qui, d’une autre manière, peuvent exercer une influence déterminante sur la gestion du réassureur;
-- d. des indications relatives à la dotation financière du réassureur et une attestation de la FINMA selon laquelle le réassureur satisfait aux exigences financières fixées par la LSA[^23] pour la pratique de réassurance en matière d’assurance-maladie sociale;
+- d. des indications relatives à la dotation financière du réassureur et une attestation de la FINMA selon laquelle le réassureur satisfait aux exigences financières fixées par la LSA[^24] pour la pratique de réassurance en matière d’assurance-maladie sociale;
 - e. des indications sur l’identité de l’organe de révision externe et de la personne responsable de l’exécution du mandat.
 
 <sup>4</sup> L’autorité de surveillance peut requérir les autres informations et documents qui lui sont nécessaires pour statuer sur la demande.
@@ -379,7 +379,7 @@ Le Conseil fédéral fixe la part minimale des risques d’assurance que les ass
 
 L’autorité de surveillance contrôle la pratique de l’assurance-maladie sociale. Elle accomplit en particulier les tâches suivantes:
 
-- a. elle veille au respect des dispositions de la présente loi et de la LAMal[^24];
+- a. elle veille au respect des dispositions de la présente loi et de la LAMal[^25];
 - b. elle s’assure de la garantie d’une activité irréprochable;
 - c. elle veille au respect du plan d’exploitation;
 - d. elle veille à ce que les assureurs soient solvables, à ce qu’ils constituent les réserves et les provisions conformément aux prescriptions, à ce qu’ils gèrent et investissent leurs biens correctement et à ce que tous les rendements du capital reviennent à l’assurance-maladie sociale;
@@ -391,31 +391,31 @@ L’autorité de surveillance contrôle la pratique de l’assurance-maladie soc
 
 <sup>4</sup> Elle peut en tout temps charger des tiers de vérifier que la présente loi est respectée. Les frais peuvent être mis à la charge de l’entreprise concernée si le contrôle révèle des irrégularités ou des actes illégaux. Les personnes mandatées ne sont pas tenues de garder le secret à l’égard de l’autorité de surveillance.
 
-<sup>5</sup> La FINMA surveille la pratique des assurances visées à l’art. 2, al. 2, conformément à la LSA[^25]. L’autorité de surveillance et la FINMA coordonnent leurs activités de surveillance. Elles s’informent dès qu’elles ont connaissance de faits importants pour l’autre autorité de surveillance.
+<sup>5</sup> La FINMA surveille la pratique des assurances visées à l’art. 2, al. 2, conformément à la LSA[^26]. L’autorité de surveillance et la FINMA coordonnent leurs activités de surveillance. Elles s’informent dès qu’elles ont connaissance de faits importants pour l’autre autorité de surveillance.
 
-###### Art. 35 Obligation de renseigner, de transmettre des données et d’annoncer[^26]
+###### Art. 35 Obligation de renseigner, de transmettre des données et d’annoncer[^27]
 
 <sup>1</sup> Les entreprises surveillées sont tenues de fournir à l’autorité de surveillance, à l’organe de révision externe ou aux personnes mandatées par l’autorité de surveillance tous les renseignements et documents nécessaires à l’exécution de la surveillance de l’assurance-maladie sociale.
 
-<sup>2</sup> Elles sont tenues de transmettre régulièrement à l’autorité de surveillance les données dont celle-ci a besoin pour accomplir les tâches de surveillance que la présente loi lui assigne. Les données doivent être transmises sous une forme agrégée. Le Conseil fédéral peut prévoir qu’elles doivent au surplus être transmises par assuré si l’accomplissement de certaines tâches de surveillance le requiert; il désigne ces tâches et les données qui doivent être transmises par assuré. L’autorité de surveillance est responsable de garantir l’anonymat des assurés dans le cadre de l’exploitation des données.[^27]
+<sup>2</sup> Elles sont tenues de transmettre régulièrement à l’autorité de surveillance les données dont celle-ci a besoin pour accomplir les tâches de surveillance que la présente loi lui assigne. Les données doivent être transmises sous une forme agrégée. Le Conseil fédéral peut prévoir qu’elles doivent au surplus être transmises par assuré si l’accomplissement de certaines tâches de surveillance le requiert; il désigne ces tâches et les données qui doivent être transmises par assuré. L’autorité de surveillance est responsable de garantir l’anonymat des assurés dans le cadre de l’exploitation des données.[^28]
 
 <sup>3</sup> Les assureurs doivent au surplus annoncer sans délai à l’autorité de surveillance les faits qui sont de grande importance pour la surveillance.
 
 ###### Art. 36 Échange d’informations et assistance administrative
 
-<sup>1</sup> En dérogation à l’art. 33 LPGA[^28], l’autorité de surveillance peut, dans le domaine de l’assurance-maladie sociale, transmettre à d’autres autorités de surveillance suisses et aux cantons des informations et documents non accessibles au public dont ceux-ci ont besoin pour accomplir leurs tâches.
+<sup>1</sup> En dérogation à l’art. 33 LPGA[^29], l’autorité de surveillance peut, dans le domaine de l’assurance-maladie sociale, transmettre à d’autres autorités de surveillance suisses et aux cantons des informations et documents non accessibles au public dont ceux-ci ont besoin pour accomplir leurs tâches.
 
 <sup>2</sup> Les autorités administratives et judiciaires de la Confédération et des cantons sont tenues, sous réserve de dispositions légales spécifiques, de coopérer aux vérifications de l’autorité de surveillance et, sur demande écrite et motivée, de mettre à sa disposition les documents nécessaires. L’assistance administrative doit lui être accordée sans frais.
 
 ###### Art. 37 Publication des décisions
 
-En dérogation à l’art. 33 LPGA[^29], l’autorité de surveillance peut informer le public sur les mesures qu’elle a prises et les sanctions pénales qu’elle a prononcées.
+En dérogation à l’art. 33 LPGA[^30], l’autorité de surveillance peut informer le public sur les mesures qu’elle a prises et les sanctions pénales qu’elle a prononcées.
 
 ## Section 2 Mesures de surveillance
 
 ###### Art. 38 Mesures conservatoires
 
-<sup>1</sup> Lorsqu’un assureur ne respecte pas les dispositions de la présente loi ou de la LAMal[^30] ou ne se conforme pas aux instructions de l’autorité de surveillance ou lorsque les intérêts des assurés paraissent menacés de toute autre manière, l’autorité de surveillance prend les mesures conservatoires qui lui paraissent nécessaires pour sauvegarder les intérêts des assurés.
+<sup>1</sup> Lorsqu’un assureur ne respecte pas les dispositions de la présente loi ou de la LAMal[^31] ou ne se conforme pas aux instructions de l’autorité de surveillance ou lorsque les intérêts des assurés paraissent menacés de toute autre manière, l’autorité de surveillance prend les mesures conservatoires qui lui paraissent nécessaires pour sauvegarder les intérêts des assurés.
 
 <sup>2</sup>
 
@@ -431,7 +431,7 @@ L’autorité de surveillance peut notamment:
 - h. ordonner la réalisation d’un plan de financement ou d’assainissement;
 - i. nommer une personne et lui confier des tâches et des attributions particulières, conformément à l’art. 39;
 - j. attribuer des avoirs de l’assureur à la fortune liée de l’assurance-maladie sociale jusqu’au montant du débit défini à l’art. 15, al. 2;
-- k. accorder un sursis concordataire en cas de risque d’insolvabilité d’un assureur conformément aux art. 293 à 304 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^31];
+- k. accorder un sursis concordataire en cas de risque d’insolvabilité d’un assureur conformément aux art. 293 à 304 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^32];
 - l. ordonner à l’assureur la conclusion d’un contrat de réassurance.
 
 <sup>3</sup> Si la situation d’un assureur est compromise et que les organes statutaires n’ont pas pris de mesures suffisantes, l’autorité de surveillance peut prendre les mesures prévues à l’al. 2, let. g et h, pour assurer le respect des prescriptions légales pendant les deux années suivantes.
@@ -514,7 +514,7 @@ L’institution commune remet à l’autorité de surveillance un rapport annuel
 
 ###### Art. 47 Gestion d’un fonds d’insolvabilité
 
-L’institution commune gère un fonds d’insolvabilité destiné à prendre en charge les coûts afférents aux prestations légales en lieu et place des assureurs insolvables, conformément à l’art. 18, al. 2, LAMal[^32].
+L’institution commune gère un fonds d’insolvabilité destiné à prendre en charge les coûts afférents aux prestations légales en lieu et place des assureurs insolvables, conformément à l’art. 18, al. 2, LAMal[^33].
 
 ###### Art. 48 Financement du fonds d’insolvabilité
 
@@ -543,7 +543,7 @@ L’institution commune prend en charge, au débit du fonds d’insolvabilité, 
 
 - a. les coûts des prestations de l’assurance obligatoire des soins;
 - b. les prestations de l’assurance facultative d’indemnités journalières;
-- c.[^33] les redevances de risque au sens de l’art. 16, al. 1, LAMal[^34];
+- c.[^34] les redevances de risque au sens de l’art. 16, al. 1, LAMal[^35];
 - d. les frais d’administration qui résultent de l’octroi des prestations mentionnées aux let. a à c.
 
 <sup>2</sup> L’institution commune règle cas par cas la manière appropriée de fournir les prestations.
@@ -589,7 +589,7 @@ Est puni d’une amende de 500 000 francs au plus quiconque, intentionnellement:
 - c. ne constitue pas les provisions requises par l’art. 13;
 - d. en sa qualité d’organe d’exécution au sens de la présente loi, viole ses obligations, notamment celle de garder le secret, ou abuse de sa fonction au détriment d’un tiers pour se procurer un avantage ou pour procurer à un tiers un avantage illicite;
 - e. s’oppose à un contrôle ordonné par l’autorité de surveillance ou le rend impossible de toute autre manière;
-- f. se soustrait au devoir d’assistance administrative visé à l’art. 32 LPGA[^35] et à l’art. 82 LAMal[^36];
+- f. se soustrait au devoir d’assistance administrative visé à l’art. 32 LPGA[^36] et à l’art. 82 LAMal[^37];
 - g. viole l’interdiction prévue aux art. 62, al. 2<sup>bis</sup>, ou 64, al. 8, LAMal.
 
 <sup>2</sup> Si l’auteur agit par négligence dans les cas visés à l’al. 1, il est puni d’une amende de 150 000 francs au plus.
@@ -614,7 +614,7 @@ Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:
 
 L’autorité compétente peut renoncer à poursuivre les personnes punissables et condamner à leur place l’entreprise au paiement de l’amende si les conditions suivantes sont réunies:
 
-- a. l’enquête à l’égard des personnes punissables selon l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^37] requerrait des mesures d’instruction disproportionnées par rapport à la peine encourue;
+- a. l’enquête à l’égard des personnes punissables selon l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^38] requerrait des mesures d’instruction disproportionnées par rapport à la peine encourue;
 - b. l’amende entrant en ligne de compte ne dépasse pas 20 000 francs.
 
 # Chapitre 9 Autorité de surveillance compétente
@@ -653,7 +653,7 @@ Ils doivent mettre en œuvre les dispositions suivantes dans les cinq ans qui su
 
 ###### Art. 60 Coordination avec la modification du 21 mars 2014 de la LAMal
 
-Quel que soit l’ordre dans lequel la modification du 21 mars 2014[^38] de la LAMal[^39] et la présente loi entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois ou à leur entrée en vigueur simultanée, l’art. 51, al. 1, let. c, a la teneur suivante: …[^40]
+Quel que soit l’ordre dans lequel la modification du 21 mars 2014[^39] de la LAMal[^40] et la présente loi entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois ou à leur entrée en vigueur simultanée, l’art. 51, al. 1, let. c, a la teneur suivante: …[^41]
 
 ###### Art. 61 Référendum et entrée en vigueur
 
@@ -661,7 +661,7 @@ Quel que soit l’ordre dans lequel la modification du 21 mars 2014[^38] de la L
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2016[^41]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2016[^42]
 
 Annexe
 
@@ -671,7 +671,7 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^42]
+…[^43]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -682,36 +682,37 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^7]: RS 221.229.1
 [^8]: RS 832.20
 [^9]: RS 961.01
-[^10]: RS 832.10
-[^11]: RS 830.1
-[^12]: RS 832.10
-[^13]: RS 221.301
-[^14]: RS 251
-[^15]: RS 221.301
-[^16]: RS 832.10
-[^17]: RS 220
+[^10]: Nouvelle teneur selon l’annexe ch. 2 de l’AF du 16 déc. 2022 portant approbation et mise en œuvre de la conv. sur la coordination de la sécurité sociale entre la Suisse et le Royaume‑Uni, en vigueur depuis le 1er mars 2024 (RO 2024 74; FF 2022 1180).
+[^11]: RS 832.10
+[^12]: RS 830.1
+[^13]: RS 832.10
+[^14]: RS 221.301
+[^15]: RS 251
+[^16]: RS 221.301
+[^17]: RS 832.10
 [^18]: RS 220
-[^19]: RS 221.302
-[^20]: RS 832.10
-[^21]: RS 220
-[^22]: RS 961.01
+[^19]: RS 220
+[^20]: RS 221.302
+[^21]: RS 832.10
+[^22]: RS 220
 [^23]: RS 961.01
-[^24]: RS 832.10
-[^25]: RS 961.01
-[^26]: Nouvelle teneur selon le ch. I 2 de la LF du 19 mars 2021 sur la transmission de données des assureurs dans l’assurance obligatoire des soins, en vigueur depuis le 1er janv. 2023 (RO 2022 731; FF 2019 5177, 5645).
+[^24]: RS 961.01
+[^25]: RS 832.10
+[^26]: RS 961.01
 [^27]: Nouvelle teneur selon le ch. I 2 de la LF du 19 mars 2021 sur la transmission de données des assureurs dans l’assurance obligatoire des soins, en vigueur depuis le 1er janv. 2023 (RO 2022 731; FF 2019 5177, 5645).
-[^28]: RS 830.1
+[^28]: Nouvelle teneur selon le ch. I 2 de la LF du 19 mars 2021 sur la transmission de données des assureurs dans l’assurance obligatoire des soins, en vigueur depuis le 1er janv. 2023 (RO 2022 731; FF 2019 5177, 5645).
 [^29]: RS 830.1
-[^30]: RS 832.10
-[^31]: RS 281.1
-[^32]: RS 832.10
-[^33]: Nouvelle teneur selon l’art. 60, en vigueur depuis le 1er janv. 2017.
-[^34]: RS 832.10
-[^35]: RS 830.1
-[^36]: RS 832.10
-[^37]: RS 313.0
-[^38]: RO 2014 3345
-[^39]: RS 832.10
-[^40]: L’art. 55 al. 1 let. c a été inséré ci-devant.
-[^41]: ACF du 18 nov. 2015
-[^42]: Les mod. peuvent être consultées au RO 2015 5137.
+[^30]: RS 830.1
+[^31]: RS 832.10
+[^32]: RS 281.1
+[^33]: RS 832.10
+[^34]: Nouvelle teneur selon l’art. 60, en vigueur depuis le 1er janv. 2017.
+[^35]: RS 832.10
+[^36]: RS 830.1
+[^37]: RS 832.10
+[^38]: RS 313.0
+[^39]: RO 2014 3345
+[^40]: RS 832.10
+[^41]: L’art. 55 al. 1 let. c a été inséré ci-devant.
+[^42]: ACF du 18 nov. 2015
+[^43]: Les mod. peuvent être consultées au RO 2015 5137.

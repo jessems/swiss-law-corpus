@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/839"
 title: "Bundesgesetz vom 26. September 2014 betreffend die Aufsicht über die soziale Krankenversicherung (Krankenversicherungsaufsichtsgesetz, KVAG)"
 short: "KVAG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/839/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2015-839-20230101-de-xml-3.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/839/20240301/de/xml/fedlex-data-admin-ch-eli-cc-2015-839-20240301-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz*<br>*betreffend die Aufsicht über die <br>soziale Krankenversicher
 
 (Krankenversicherungsaufsichtsgesetz, KVAG)
 
-vom 26. September 2014 (Stand am 1. Januar 2023)
+vom 26. September 2014 (Stand am 1. März 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -69,8 +69,8 @@ Die Versicherer müssen:
 - d. über ein ausreichendes Startkapital verfügen und jederzeit in der Lage sein, ihren finanziellen Verpflichtungen nachzukommen und insbesondere über die erforderlichen Reserven zu verfügen;
 - e. über eine zugelassene externe Revisionsstelle verfügen;
 - f. die soziale Krankenversicherung nach dem Grundsatz der Gegenseitigkeit durchführen und die Gleichbehandlung der Versicherten gewährleisten; sie dürfen die Mittel der sozialen Krankenversicherung nur zu deren Zwecken verwenden;
-- g. die soziale Krankenversicherung auch versicherungspflichtigen Personen anbieten, die in einem Mitgliedstaat der Europäischen Union, in Island oder in Norwegen wohnen; auf Gesuch hin und in besonderen Fällen kann die Aufsichtsbehörde Versicherer von dieser Verpflichtung befreien;
-- h. die freiwillige Taggeldversicherung nach dem KVG[^9] durchführen;
+- g.[^9] die soziale Krankenversicherung auch versicherungspflichtigen Personen anbieten, die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen; auf Gesuch hin und in besonderen Fällen kann die Aufsichtsbehörde Versicherer von dieser Ver-pflichtung befreien;
+- h. die freiwillige Taggeldversicherung nach dem KVG[^10] durchführen;
 - i. in ihrem örtlichen Tätigkeitsbereich jede versicherungspflichtige Person und jede Person, die berechtigt ist, einen Taggeldversicherungsvertrag abzuschliessen, aufnehmen;
 - j. in der Lage sein, alle anderen Anforderungen dieses Gesetzes und des KVG zu erfüllen.
 
@@ -83,7 +83,7 @@ Die Versicherer müssen:
 Nicht übertragen werden dürfen:
 
 - a. die Oberleitung und die Kontrolle durch den Verwaltungsrat;
-- b. sonstige zentrale Führungsaufgaben, einschliesslich des Erlasses von Verfügungen im Sinne von Artikel 49 des Bundesgesetzes vom 6. Oktober 2000[^10] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG).
+- b. sonstige zentrale Führungsaufgaben, einschliesslich des Erlasses von Verfügungen im Sinne von Artikel 49 des Bundesgesetzes vom 6. Oktober 2000[^11] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG).
 
 <sup>3</sup> Die Versicherer müssen sicherstellen, dass die Aufsicht über übertragene Aufgaben uneingeschränkt wahrgenommen werden kann.
 
@@ -100,7 +100,7 @@ Dem Gesuch ist der Geschäftsplan beizulegen. Dieser muss folgende Angaben und U
 - c. die namentliche Bezeichnung und die Lebensläufe der Mitglieder der Verwaltungs- und Leitungsorgane;
 - d. die namentliche Bezeichnung der externen Revisionsstelle und des leitenden Revisors oder der leitenden Revisorin;
 - e. Angaben über Personen, die direkt oder indirekt mit mindestens 10 Prozent des Kapitals oder der Stimmen am Versicherer beteiligt sind oder dessen Geschäftstätigkeit auf andere Weise massgebend beeinflussen können;
-- f. Angaben zur finanziellen Ausstattung der obligatorischen Krankenpflegeversicherung und der freiwilligen Taggeldversicherung nach dem KVG[^11];
+- f. Angaben zur finanziellen Ausstattung der obligatorischen Krankenpflegeversicherung und der freiwilligen Taggeldversicherung nach dem KVG[^12];
 - g. die Eröffnungsbilanz der Krankenkasse;
 - h. die Planbilanzen und Planerfolgsrechnungen für die ersten drei Geschäftsjahre der Krankenkasse;
 - i. falls vorhanden, den Rückversicherungsplan und die Rückversicherungsverträge;
@@ -122,7 +122,7 @@ Dem Gesuch ist der Geschäftsplan beizulegen. Dieser muss folgende Angaben und U
 
 ###### Art. 9 Änderung der rechtlichen Struktur, Vermögensübertragung und Versichertenbestandübertragung
 
-<sup>1</sup> Beabsichtigt ein Versicherer eine Änderung seiner rechtlichen Struktur oder eine Vermögensübertragung nach dem Fusionsgesetz vom 3. Oktober 2003[^12], so hat er dies der Aufsichtsbehörde mitzuteilen.
+<sup>1</sup> Beabsichtigt ein Versicherer eine Änderung seiner rechtlichen Struktur oder eine Vermögensübertragung nach dem Fusionsgesetz vom 3. Oktober 2003[^13], so hat er dies der Aufsichtsbehörde mitzuteilen.
 
 <sup>2</sup> Die Aufsichtsbehörde kann eine Änderung innert acht Wochen nach deren Mitteilung untersagen oder an Bedingungen knüpfen, wenn die Änderung nach Art und Umfang den Versicherer oder die Interessen der Versicherten gefährden kann.
 
@@ -140,7 +140,7 @@ Dem Gesuch ist der Geschäftsplan beizulegen. Dieser muss folgende Angaben und U
 
 ###### Art. 11 Vorbehalt anderer Erlasse
 
-Die Bestimmungen des Kartellgesetzes vom 6. Oktober 1995[^13] betreffend die Beurteilung von Unternehmenszusammenschlüssen sowie des Fusionsgesetzes vom 3. Oktober 2003[^14] bleiben vorbehalten.
+Die Bestimmungen des Kartellgesetzes vom 6. Oktober 1995[^14] betreffend die Beurteilung von Unternehmenszusammenschlüssen sowie des Fusionsgesetzes vom 3. Oktober 2003[^15] bleiben vorbehalten.
 
 # 3. Kapitel: Ausübung der Versicherungstätigkeit
 
@@ -174,7 +174,7 @@ Die Versicherer müssen die soziale Krankenversicherung nach dem Bedarfsdeckungs
 
 <sup>1</sup> Die Prämientarife für die obligatorische Krankenpflegeversicherung und die freiwillige Einzeltaggeldversicherung bedürfen der Genehmigung durch die Aufsichtsbehörde. Sie dürfen vor ihrer Genehmigung weder veröffentlicht noch angewendet werden.
 
-<sup>2</sup> Die Aufsichtsbehörde prüft, ob die vorgelegten Prämientarife die Solvenz des Versicherers und die Interessen der Versicherten nach dem KVG[^15] gewährleisten.
+<sup>2</sup> Die Aufsichtsbehörde prüft, ob die vorgelegten Prämientarife die Solvenz des Versicherers und die Interessen der Versicherten nach dem KVG[^16] gewährleisten.
 
 <sup>3</sup> Die Prämien des Versicherers decken die kantonal unterschiedlichen Kosten. Massgebend ist der Wohnort der versicherten Person. Der Versicherer berücksichtigt insbesondere den Risikoausgleich, die Veränderungen der Rückstellungen sowie die Grösse und die laufende Veränderung des Versichertenbestandes im entsprechenden Kanton.
 
@@ -262,7 +262,7 @@ Als Entschädigungen gelten insbesondere:
 
 ###### Art. 24 Berichterstattung
 
-<sup>1</sup> Die Versicherer erstellen jährlich auf den 31. Dezember einen Geschäftsbericht, der aus der Jahresrechnung, dem Jahresbericht und, wenn das Obligationenrecht (OR)[^16] dies vorschreibt, der Konzernrechnung besteht.
+<sup>1</sup> Die Versicherer erstellen jährlich auf den 31. Dezember einen Geschäftsbericht, der aus der Jahresrechnung, dem Jahresbericht und, wenn das Obligationenrecht (OR)[^17] dies vorschreibt, der Konzernrechnung besteht.
 
 <sup>2</sup> Die Versicherer reichen der Aufsichtsbehörde den Geschäftsbericht über das abgelaufene Geschäftsjahr bis zum 30. April ein. Der Beschluss des zuständigen Organs des Versicherers über die Genehmigung der Rechnung kann bis zum 30. Juni nachgereicht werden.
 
@@ -276,10 +276,10 @@ Als Entschädigungen gelten insbesondere:
 
 Die Versicherer bezeichnen eine zugelassene externe Revisionsstelle, die:
 
-- a. die Jahresrechnung und gegebenenfalls die Konzernrechnung ordentlich prüft (Art. 727 ff. OR[^17]);
+- a. die Jahresrechnung und gegebenenfalls die Konzernrechnung ordentlich prüft (Art. 727 ff. OR[^18]);
 - b. die Ordnungsmässigkeit der Geschäftsführung prüft.
 
-<sup>2</sup> Als Revisionsstelle tätig sein dürfen Revisionsunternehmen, die als Revisionsexpertinnen und Revisionsexperten nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005[^18] zugelassen sind.
+<sup>2</sup> Als Revisionsstelle tätig sein dürfen Revisionsunternehmen, die als Revisionsexpertinnen und Revisionsexperten nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005[^19] zugelassen sind.
 
 <sup>3</sup> Als leitende Revisorin oder leitender Revisor tätig sein dürfen natürliche Personen, die als Revisionsexpertinnen und Revisionsexperten nach dem Revisionsaufsichtsgesetz zugelassen sind.
 
@@ -290,11 +290,11 @@ Die Versicherer bezeichnen eine zugelassene externe Revisionsstelle, die:
 Die externe Revisionsstelle prüft:
 
 - a. ob die Jahresrechnung hinsichtlich Form und Inhalt den gesetzlichen Vorschriften, den Statuten und den Reglementen entspricht;
-- b. ob, nach Massgabe der Weisungen der Aufsichtsbehörde, die Bestimmungen dieses Gesetzes, des KVG[^19] und von deren Vollzugsverordnungen eingehalten sind.
+- b. ob, nach Massgabe der Weisungen der Aufsichtsbehörde, die Bestimmungen dieses Gesetzes, des KVG[^20] und von deren Vollzugsverordnungen eingehalten sind.
 
 <sup>2</sup> Die Aufsichtsbehörde kann der externen Revisionsstelle zusätzliche Aufträge erteilen und besondere Prüfungen anordnen. Liegt ein Hinweis auf Unregelmässigkeiten oder gesetzeswidrige Handlungen vor, so trägt der geprüfte Versicherer die Kosten.
 
-<sup>3</sup> Die externe Revisionsstelle hält ihre Prüfungsergebnisse und Feststellungen in einem Bericht nach Artikel 728*b* OR[^20] fest. Sie stellt diesen Bericht der Aufsichtsbehörde jeweils bis zum 30. April des Folgejahres zu.
+<sup>3</sup> Die externe Revisionsstelle hält ihre Prüfungsergebnisse und Feststellungen in einem Bericht nach Artikel 728*b* OR[^21] fest. Sie stellt diesen Bericht der Aufsichtsbehörde jeweils bis zum 30. April des Folgejahres zu.
 
 ###### Art. 27 Meldepflicht der externen Revisionsstelle
 
@@ -320,7 +320,7 @@ Die externe Revisionsstelle meldet der Aufsichtsbehörde unverzüglich, wenn sie
 Als Rückversicherer tätig sein können:
 
 - a. Versicherer nach Artikel 2 mit einem vom Bundesrat festgesetzten Mindestbestand an Versicherten;
-- b. private Versicherer, die nach dem VAG[^21] zur Rückversicherung zugelassen sind (private Rückversicherer).
+- b. private Versicherer, die nach dem VAG[^22] zur Rückversicherung zugelassen sind (private Rückversicherer).
 
 <sup>2</sup>
 
@@ -350,7 +350,7 @@ Der Geschäftsplan eines privaten Rückversicherers muss zudem folgende Angaben 
 - a. die Organisation des privaten Rückversicherers und gegebenenfalls der Versicherungsgruppe, der er angehört;
 - b. die namentliche Bezeichnung und die Lebensläufe der Mitglieder der Verwaltungs- und Leitungsorgane;
 - c. Angaben über Personen, die direkt oder indirekt mit mindestens 10 Prozent des Kapitals oder der Stimmen am Rückversicherer beteiligt sind oder dessen Geschäftstätigkeit auf andere Weise massgebend beeinflussen können;
-- d. Angaben zur finanziellen Ausstattung des Rückversicherers und eine Bestätigung der FINMA, wonach der Rückversicherer die finanziellen Anforderungen nach dem VAG[^22] erfüllt, um die Rückversicherung im Bereich der sozialen Krankenversicherung zu betreiben;
+- d. Angaben zur finanziellen Ausstattung des Rückversicherers und eine Bestätigung der FINMA, wonach der Rückversicherer die finanziellen Anforderungen nach dem VAG[^23] erfüllt, um die Rückversicherung im Bereich der sozialen Krankenversicherung zu betreiben;
 - e. die namentliche Bezeichnung der externen Revisionsstelle und des leitenden Revisors oder der leitenden Revisorin.
 
 <sup>4</sup> Die Aufsichtsbehörde kann weitere Angaben und Unterlagen verlangen, sofern diese für die Beurteilung des Gesuchs erforderlich sind.
@@ -379,7 +379,7 @@ Der Bundesrat legt den Mindestanteil der Versicherungsrisiken fest, den die Vers
 
 Die Aufsichtsbehörde überwacht die Durchführung der sozialen Krankenversicherung. Sie hat insbesondere folgende Aufgaben:
 
-- a. Sie wacht darüber, dass die Bestimmungen dieses Gesetzes und des KVG[^23] eingehalten werden.
+- a. Sie wacht darüber, dass die Bestimmungen dieses Gesetzes und des KVG[^24] eingehalten werden.
 - b. Sie prüft, ob Gewähr für eine einwandfreie Geschäftstätigkeit geboten wird.
 - c. Sie wacht über die Einhaltung des Geschäftsplans.
 - d. Sie wacht darüber, dass die Versicherer solvent sind, die Reserven und Rückstellungen vorschriftsgemäss bilden, die Vermögenswerte ordnungsgemäss verwalten und anlegen sowie die gesamten Kapitalerträge der sozialen Krankenversicherung zukommen lassen.
@@ -391,31 +391,31 @@ Die Aufsichtsbehörde überwacht die Durchführung der sozialen Krankenversicher
 
 <sup>4</sup> Zur Überprüfung der Einhaltung dieses Gesetzes kann die Aufsichtsbehörde jederzeit Dritte heranziehen. Die Kosten können dem kontrollierten Unternehmen belastet werden, wenn bei der Kontrolle Unregelmässigkeiten oder gesetzeswidrige Handlungen festgestellt werden. Die beauftragten Personen sind gegenüber der Aufsichtsbehörde von der Geheimhaltungspflicht entbunden.
 
-<sup>5</sup> Die Durchführung der Versicherungen nach Artikel 2 Absatz 2 wird von der FINMA nach dem VAG[^24] beaufsichtigt. Die Aufsichtsbehörde und die FINMA koordinieren ihre Aufsichtstätigkeiten. Sie informieren sich gegenseitig, sobald sie von Vorkommnissen Kenntnis haben, die für die andere Aufsichtsbehörde von Bedeutung sind.
+<sup>5</sup> Die Durchführung der Versicherungen nach Artikel 2 Absatz 2 wird von der FINMA nach dem VAG[^25] beaufsichtigt. Die Aufsichtsbehörde und die FINMA koordinieren ihre Aufsichtstätigkeiten. Sie informieren sich gegenseitig, sobald sie von Vorkommnissen Kenntnis haben, die für die andere Aufsichtsbehörde von Bedeutung sind.
 
-###### Art. 35 Auskunfts-, Datenweitergabe- und Meldepflicht[^25]
+###### Art. 35 Auskunfts-, Datenweitergabe- und Meldepflicht[^26]
 
 <sup>1</sup> Die beaufsichtigten Unternehmen sind verpflichtet, der Aufsichtsbehörde, der externen Revisionsstelle oder der von der Aufsichtsbehörde beauftragten Person alle erforderlichen Auskünfte zu erteilen und Belege einzureichen, die für die Aufsicht über die soziale Krankenversicherung erforderlich sind.
 
-<sup>2</sup> Sie sind verpflichtet, der Aufsichtsbehörde regelmässig die für die Erfüllung ihrer Aufsichtsaufgaben nach diesem Gesetz erforderlichen Daten weiterzugeben. Die Daten sind aggregiert weiterzugeben. Der Bundesrat kann vorsehen, dass die Daten zudem pro versicherte Person weiterzugeben sind, falls dies zur Erfüllung bestimmter Aufsichtsaufgaben notwendig ist; er bezeichnet diese Aufgaben und die Daten, die pro versicherte Person weiterzugeben sind. Die Aufsichtsbehörde ist dafür verantwortlich, dass im Rahmen der Datenverwendung die Anonymität der Versicherten gewahrt ist.[^26]
+<sup>2</sup> Sie sind verpflichtet, der Aufsichtsbehörde regelmässig die für die Erfüllung ihrer Aufsichtsaufgaben nach diesem Gesetz erforderlichen Daten weiterzugeben. Die Daten sind aggregiert weiterzugeben. Der Bundesrat kann vorsehen, dass die Daten zudem pro versicherte Person weiterzugeben sind, falls dies zur Erfüllung bestimmter Aufsichtsaufgaben notwendig ist; er bezeichnet diese Aufgaben und die Daten, die pro versicherte Person weiterzugeben sind. Die Aufsichtsbehörde ist dafür verantwortlich, dass im Rahmen der Datenverwendung die Anonymität der Versicherten gewahrt ist.[^27]
 
 <sup>3</sup> Die Versicherer müssen der Aufsichtsbehörde zudem unverzüglich Vorkommnisse melden, die für die Aufsicht von wesentlicher Bedeutung sind.
 
 ###### Art. 36 Informationsaustausch und Amtshilfe
 
-<sup>1</sup> In Abweichung von Artikel 33 ATSG[^27] ist die Aufsichtsbehörde befugt, im Bereich der sozialen Krankenversicherung anderen schweizerischen Aufsichtsbehörden und den Kantonen nicht öffentlich zugängliche Auskünfte und Unterlagen zu übermitteln, die diese zur Erfüllung ihrer Aufgaben benötigen.
+<sup>1</sup> In Abweichung von Artikel 33 ATSG[^28] ist die Aufsichtsbehörde befugt, im Bereich der sozialen Krankenversicherung anderen schweizerischen Aufsichtsbehörden und den Kantonen nicht öffentlich zugängliche Auskünfte und Unterlagen zu übermitteln, die diese zur Erfüllung ihrer Aufgaben benötigen.
 
 <sup>2</sup> Die Verwaltungs- und Rechtspflegebehörden des Bundes und der Kantone sind unter Vorbehalt spezialgesetzlicher Bestimmungen verpflichtet, an Abklärungen der Aufsichtsbehörde mitzuwirken und ihr die dafür notwendigen Daten auf schriftliche und begründete Anfrage bekannt zu geben. Für die Amtshilfe dürfen der Aufsichtsbehörde keine Kosten belastet werden.
 
 ###### Art. 37 Veröffentlichung der Entscheide
 
-Die Aufsichtsbehörde kann die Öffentlichkeit in Abweichung von Artikel 33 ATSG[^28] über ihre Massnahmen und über strafrechtliche Sanktionen informieren.
+Die Aufsichtsbehörde kann die Öffentlichkeit in Abweichung von Artikel 33 ATSG[^29] über ihre Massnahmen und über strafrechtliche Sanktionen informieren.
 
 ## 2. Abschnitt: Aufsichtsmassnahmen
 
 ###### Art. 38 Sichernde Massnahmen
 
-<sup>1</sup> Die Aufsichtsbehörde trifft die sichernden Massnahmen, die ihr zur Wahrung der Interessen der Versicherten erforderlich erscheinen, wenn ein Versicherer die Bestimmungen dieses Gesetzes und des KVG[^29], nicht einhält, Anordnungen der Aufsichtsbehörde nicht nachkommt oder die Interessen der Versicherten anderweitig gefährdet erscheinen.
+<sup>1</sup> Die Aufsichtsbehörde trifft die sichernden Massnahmen, die ihr zur Wahrung der Interessen der Versicherten erforderlich erscheinen, wenn ein Versicherer die Bestimmungen dieses Gesetzes und des KVG[^30], nicht einhält, Anordnungen der Aufsichtsbehörde nicht nachkommt oder die Interessen der Versicherten anderweitig gefährdet erscheinen.
 
 <sup>2</sup>
 
@@ -431,7 +431,7 @@ Die Aufsichtsbehörde kann insbesondere:
 - h. die Umsetzung eines Finanzierungs- oder Sanierungsplans anordnen;
 - i. eine Person ernennen und ihr besondere Aufträge und Befugnisse nach Artikel 39 erteilen;
 - j. Vermögenswerte des Versicherers dem gebundenen Vermögen der sozialen Krankenversicherung bis zur Höhe des Sollbetrages nach Artikel 15 Absatz 2 zuordnen;
-- k. bei Insolvenzgefahr eines Versicherers die Nachlassstundung nach den Artikeln 293−304 des Bundesgesetzes vom 11. April 1889[^30] über Schuldbetreibung und Konkurs anordnen;
+- k. bei Insolvenzgefahr eines Versicherers die Nachlassstundung nach den Artikeln 293−304 des Bundesgesetzes vom 11. April 1889[^31] über Schuldbetreibung und Konkurs anordnen;
 - l. vom Versicherer den Abschluss eines Rückversicherungsvertrages verlangen.
 
 <sup>3</sup> Ist die finanzielle Situation eines Versicherers gefährdet und ergreifen die statutarischen Organe keine ausreichenden Massnahmen, so kann die Aufsichtsbehörde die Massnahmen nach Absatz 2 Buchstaben g und h ergreifen, damit die gesetzlichen Vorgaben in den kommenden zwei Jahren erfüllt bleiben.
@@ -514,7 +514,7 @@ Die gemeinsame Einrichtung reicht der Aufsichtsbehörde bis zum 30. Juni des Fol
 
 ###### Art. 47 Führung eines Insolvenzfonds
 
-Die gemeinsame Einrichtung führt einen Insolvenzfonds, dessen Zweck die Übernahme der Kosten für die gesetzlichen Leistungen anstelle von insolventen Versicherern nach Artikel 18 Absatz 2 KVG[^31] ist.
+Die gemeinsame Einrichtung führt einen Insolvenzfonds, dessen Zweck die Übernahme der Kosten für die gesetzlichen Leistungen anstelle von insolventen Versicherern nach Artikel 18 Absatz 2 KVG[^32] ist.
 
 ###### Art. 48 Finanzierung des Insolvenzfonds
 
@@ -543,7 +543,7 @@ Die gemeinsame Einrichtung übernimmt zulasten des Insolvenzfonds den Betrag, de
 
 - a. die Kosten für die Leistungen der obligatorischen Krankenpflegeversicherung;
 - b. die Leistungen der freiwilligen Taggeldversicherung;
-- c.[^32] die Risikoabgaben nach Artikel 16 Absatz 1 KVG[^33];
+- c.[^33] die Risikoabgaben nach Artikel 16 Absatz 1 KVG[^34];
 - d. die mit der Gewährung der Leistungen nach den Buchstaben a–c verbundenen Verwaltungskosten.
 
 <sup>2</sup> Die gemeinsame Einrichtung legt im Einzelfall die zweckmässige Art der Leistungsbearbeitung fest.
@@ -589,7 +589,7 @@ Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
 - c. die nach Artikel 13 vorgesehenen Rückstellungen nicht bildet;
 - d. als Durchführungsorgan im Sinne dieses Gesetzes seine Pflichten, namentlich die Schweigepflicht, verletzt oder seine Stellung zum Nachteil Dritter, zum eigenen Vorteil oder zum unrechtmässigen Vorteil anderer missbraucht;
 - e. sich einer von der Aufsichtsbehörde angeordneten Kontrolle widersetzt oder diese auf eine andere Weise verunmöglicht;
-- f. sich der Pflicht zur Amts- und Verwaltungshilfe nach Artikel 32 ATSG[^34] und nach Artikel 82 KVG[^35] entzieht;
+- f. sich der Pflicht zur Amts- und Verwaltungshilfe nach Artikel 32 ATSG[^35] und nach Artikel 82 KVG[^36] entzieht;
 - g. gegen das Verbot nach Artikel 62 Absatz 2<sup>bis</sup> oder Artikel 64 Absatz 8 KVG verstösst.
 
 <sup>2</sup> Wer in den Fällen nach Absatz 1 fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft.
@@ -614,7 +614,7 @@ Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
 
 Von der Ermittlung der strafbaren Personen kann Umgang genommen und an ihrer Stelle der Geschäftsbetrieb zur Bezahlung der Busse verurteilt werden, wenn:
 
-- a. die Ermittlung der Personen, die nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^36] über das Verwaltungsstrafrecht strafbar sind, Untersuchungsmassnahmen bedingt, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären; und
+- a. die Ermittlung der Personen, die nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^37] über das Verwaltungsstrafrecht strafbar sind, Untersuchungsmassnahmen bedingt, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären; und
 - b. eine Busse von höchstens 20 000 Franken in Betracht fällt.
 
 # 9. Kapitel: Zuständige Aufsichtsbehörde
@@ -653,7 +653,7 @@ Sie müssen bis spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes:
 
 ###### Art. 60 Koordination mit der Änderung vom 21. März 2014 des KVG
 
-…[^37]
+…[^38]
 
 ###### Art. 61 Referendum und Inkrafttreten
 
@@ -661,7 +661,7 @@ Sie müssen bis spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2016[^38]
+Datum des Inkrafttretens: 1. Januar 2016[^39]
 
 Anhang
 
@@ -671,7 +671,7 @@ Anhang
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^39]
+…[^40]
 
 [^1]: SR 101
 [^2]: BBl 2012 1941
@@ -681,34 +681,35 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^6]: SR 221.229.1
 [^7]: SR 832.20
 [^8]: SR 961.01
-[^9]: SR 832.10
-[^10]: SR 830.1
-[^11]: SR 832.10
-[^12]: SR 221.301
-[^13]: SR 251
-[^14]: SR 221.301
-[^15]: SR 832.10
-[^16]: SR 220
+[^9]: Fassung gemäss Anhang Ziff. 2 des BB vom 16. Dez. 2022 über die Genehmigung und die Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweiz und dem Vereinigten Königreich, in Kraft seit 1. März 2024 (AS 2024 74; BBl 2022 1180).
+[^10]: SR 832.10
+[^11]: SR 830.1
+[^12]: SR 832.10
+[^13]: SR 221.301
+[^14]: SR 251
+[^15]: SR 221.301
+[^16]: SR 832.10
 [^17]: SR 220
-[^18]: SR 221.302
-[^19]: SR 832.10
-[^20]: SR 220
-[^21]: SR 961.01
+[^18]: SR 220
+[^19]: SR 221.302
+[^20]: SR 832.10
+[^21]: SR 220
 [^22]: SR 961.01
-[^23]: SR 832.10
-[^24]: SR 961.01
-[^25]: Fassung gemäss Ziff. I 2 des BG vom 19. März 2021 über die Datenweitergabe der Versicherer in der obligatorischen Krankenpflegeversicherung, in Kraft seit 1. Jan. 2023 (AS 2022 731; BBl 2019 5397, 5925).
+[^23]: SR 961.01
+[^24]: SR 832.10
+[^25]: SR 961.01
 [^26]: Fassung gemäss Ziff. I 2 des BG vom 19. März 2021 über die Datenweitergabe der Versicherer in der obligatorischen Krankenpflegeversicherung, in Kraft seit 1. Jan. 2023 (AS 2022 731; BBl 2019 5397, 5925).
-[^27]: SR 830.1
+[^27]: Fassung gemäss Ziff. I 2 des BG vom 19. März 2021 über die Datenweitergabe der Versicherer in der obligatorischen Krankenpflegeversicherung, in Kraft seit 1. Jan. 2023 (AS 2022 731; BBl 2019 5397, 5925).
 [^28]: SR 830.1
-[^29]: SR 832.10
-[^30]: SR 281.1
-[^31]: SR 832.10
-[^32]: Fassung gemäss Art. 60, in Kraft seit 1. Jan. 2017.
-[^33]: SR 832.10
-[^34]: SR 830.1
-[^35]: SR 832.10
-[^36]: SR 313.0
-[^37]: Art. 51 Abs. 1 Bst. c eingefügt hiervor.
-[^38]: BRB vom 18. November 2015
-[^39]: Die Änderungen können unter AS 2015 5137 konsultiert werden.
+[^29]: SR 830.1
+[^30]: SR 832.10
+[^31]: SR 281.1
+[^32]: SR 832.10
+[^33]: Fassung gemäss Art. 60, in Kraft seit 1. Jan. 2017.
+[^34]: SR 832.10
+[^35]: SR 830.1
+[^36]: SR 832.10
+[^37]: SR 313.0
+[^38]: Art. 51 Abs. 1 Bst. c eingefügt hiervor.
+[^39]: BRB vom 18. November 2015
+[^40]: Die Änderungen können unter AS 2015 5137 konsultiert werden.
