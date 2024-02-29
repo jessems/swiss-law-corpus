@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.14"
 title: "Règlement interne du Centre de formation professionnelle neuchâtelois"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/222651/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238573/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12144"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ interne du Centre de formation professionnelle
 neuchâtelois
 
 État au
-1er août 2022
+1er mars 2024
 
 La conseillère d’État, cheffe du Département de la formation, de la digitalisation
 et des sports,
@@ -60,18 +60,24 @@ aident la personne en formation à s'insérer dans le monde du travail,
 respectivement la préparent à suivre des filières de formation subséquentes.
 Délégation
 
-Art. 4 La direction générale peut prendre toute disposition utile qui n'est pas
-expressément réservée au Département de la formation, de la digitalisation et
-des sports (ci-après : DFDS) ou au service des formations postobligatoires et de
-l’orientation (ci-après : SFPO).
+Art. 43) La direction générale peut prendre toute disposition utile qui n'est pas
+expressément réservée au Département de la formation, des finances et de la
 
 FO 2022 No 36
 1) RSN 414.110.01
 2) RSN 414.110
+3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 1
 
 414.110.14
+digitalisation (ci-après : DFFD) ou au service des formations postobligatoires et
+de l’orientation (ci-après : SFPO).
+
 Section 2 : Organisation
 CODIP
 
@@ -136,18 +142,14 @@ Section 3 : Personnel enseignant
 Obligation
 générale
 
-Art. 12 Outre leur charge d’enseignement et les tâches prévues dans le
-règlement général d'application de la loi sur le statut de la fonction publique dans
-l'enseignement (RSten), du 21 décembre 20053), les enseignant-e-s assument
-les tâches suivantes :
-
-3)
-
 2
 
-RSN 152.513
+Art. 12 Outre leur charge d’enseignement et les tâches prévues dans le
+règlement général d'application de la loi sur le statut de la fonction publique dans
 
 414.110.14
+l'enseignement (RSten), du 21 décembre 20054), les enseignant-e-s assument
+les tâches suivantes :
 a) adapter leur enseignement à l'évolution technologique et aux modifications
 des programmes ;
 b) garder un niveau de formation compatible avec les exigences de leur
@@ -199,15 +201,19 @@ concerné en respectant les procédures propres à chaque filière.
 Les personnes en formation, leurs représentants légaux ainsi que les
 entreprises formatrices prennent connaissance des règles de vie du pôle et
 s'engagent à les observer.
+
+4)
+
+RSN 152.513
+
+3
+
+414.110.14
 b) autres
 formations
 
 Art. 16 1La personne en formation s’inscrit auprès du pôle concerné en
 respectant les procédures propres à chaque filière.
-
-3
-
-414.110.14
 2
 
 La personne en formation à plein temps signe un contrat de formation avec le
@@ -284,10 +290,10 @@ Outils numériques
 
 Art. 22 Pendant les cours, l'utilisation d'outils numériques n’est autorisée que
 dans un cadre pédagogique, selon les consignes de l’enseignant-e et de la
-formatrice ou du formateur ou pour des raisons de compensation des
-désavantages validées.
 
 414.110.14
+formatrice ou du formateur ou pour des raisons de compensation des
+désavantages validées.
 Assuranceaccident
 
 Art. 23 1Dans le cadre des formations CFC à plein temps des pôles
@@ -358,20 +364,20 @@ notes
 Art. 28 1Les notes obtenues aux épreuves d'évaluation sont communiquées
 aux personnes en formation conformément à l'arrêté concernant l'accès aux
 prestations du Service de l'enseignement obligatoire et du Service des
-formations postobligatoires et de l'orientation, du 30 octobre 20134). Elles ne
+formations postobligatoires et de l'orientation, du 30 octobre 20135). Elles ne
 sont pas disponibles en format papier.
-2
-
-Les enseignant-e-s ont la possibilité de demander à la formatrice ou au
-formateur en entreprise de viser les travaux ou les épreuves d’une personne en
-formation.
-4)
+5)
 
 RSN 410.194
 
 5
 
 414.110.14
+2
+
+Les enseignant-e-s ont la possibilité de demander à la formatrice ou au
+formateur en entreprise de viser les travaux ou les épreuves d’une personne en
+formation.
 Bulletin scolaire
 
 Art. 29 Un bulletin scolaire contenant les résultats est établi à la fin de chaque
@@ -443,14 +449,14 @@ institutions de formation.
 Pour autant qu'ils s'inscrivent dans la mission générale du CPNE, de tels
 accords peuvent également être conclus avec des entreprises privées, des
 associations professionnelles ou des administrations publiques.
-Communication
-
 6
+
+414.110.14
+Communication
 
 Art. 36 La politique de communication interne est définie par la direction
 générale du CPNE.
 
-414.110.14
 Section 8 : Discipline
 Principe
 
@@ -508,14 +514,13 @@ rattrapage, la note de 1 est attribuée.
 
 Dégâts
 
+7
+
+414.110.14
 Art. 41 Les personnes en formation sont responsables personnellement des
 dégâts commis dans les locaux ou au matériel mis à leur disposition. L'auteur
 ou les auteurs d'un dégât doivent s'annoncer immédiatement à la maîtresse ou
 au maître de classe ou en aviser le secrétariat.
-
-7
-
-414.110.14
 Surveillance
 
 Art. 42 1Les membres du personnel de l’établissement veille au respect des
@@ -536,7 +541,7 @@ l’objet d’un recours dans un délai de 30 jours auprès du Département de l
 formation, de la digitalisation et des sports.
 3
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19795),
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19796),
 s'applique pour le surplus.
 
 Section 9 : Dispositions finales
@@ -544,11 +549,11 @@ Abrogations
 
 Art. 44 Le présent règlement abroge les règlements suivants :
 a) le règlement organique du Centre interrégional de formation des
-Montagnes neuchâteloises (CIFOM), du 7 septembre 20076) ;
+Montagnes neuchâteloises (CIFOM), du 7 septembre 20077) ;
 b) le règlement organique du Centre cantonal de formation professionnelle du
-Littoral neuchâtelois (CPLN), du 20 août 20077) ;
+Littoral neuchâtelois (CPLN), du 20 août 20078) ;
 c) le règlement organique du Centre cantonal de formation professionnelle des
-métiers du bâtiment (CPMB), du 20 août 20078).
+métiers du bâtiment (CPMB), du 20 août 20079).
 
 Entrée en vigueur
 
@@ -559,10 +564,10 @@ août 2022.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
 6)
 7)
 8)
+9)
 
 8
 
