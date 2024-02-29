@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.212"
 title: "Règlement général concernant les filières ES"
 lang: "fr"
-version: "2023-08-14"
-source: "https://www.lexfind.ch/tolv/232276/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238579/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10917"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ juillet
 Règlement
 général concernant les filières ES
 
-État en
-août 2023
+État au
+1er mars 2024
 
 La Conseillère d’État, cheffe du Département de la formation, de la digitalisation
 et des sports,
@@ -385,17 +385,17 @@ semestre. Tout semestre débuté est entièrement dû.
 Section 6 : Dispositions finales
 Recours
 
-Art. 28 1Les décisions concernant l'application du présent règlement peuvent
+Art. 288) 1Les décisions concernant l'application du présent règlement peuvent
 faire l'objet d'un recours dans un délai de 30 jours auprès de la directrice ou du
 directeur général-e du CPNE. La procédure est gratuite.
 2
 
 Les décisions de la directrice ou du directeur général-e du CPNE peuvent faire
 l’objet d’un recours dans un délai de 30 jours auprès du Département de la
-formation, de la digitalisation et des sports.
+formation, des finances et de la digitalisation.
 3
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19798),
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19799),
 s'applique pour le surplus.
 Abrogation
 
@@ -416,8 +416,15 @@ neuchâteloise.
 
 8)
 
+9)
+
 6
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 RSN 152.130
 
 414.212
@@ -425,20 +432,20 @@ ANNEXE AU RÈGLEMENT
 (Art. 28)
 I. Les actes législatifs suivants sont abrogés :
 a) le règlement concernant les formations ES dans les domaines technique,
-économie d’entreprise et informatique de gestion, du 8 juillet 20229) ;
+économie d’entreprise et informatique de gestion, du 8 juillet 202210) ;
 b) le règlement concernant la formation de Designer dipl. ES, orientation Design
-de produit, spécialisation Objets horlogers, du 2 novembre 200910) ;
+de produit, spécialisation Objets horlogers, du 2 novembre 200911) ;
 c) le règlement de la filière de formation ES en éducation de l’enfance, du 14
-octobre 200811) ;
+octobre 200812) ;
 d) le règlement de la filière de formation ES en éducation sociale, du 31 mai
-201612).
+201613).
 
-9)
+10)
 
 FO 2022 N° 30
 FO 2009 N° 44
-11) FO 2008 N° 48
-12) FO 2016 N° 22
-10)
+12) FO 2008 N° 48
+13) FO 2016 N° 22
+11)
 
 7
