@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "917.1"
 title: "Gesetz über die Bodenverbesserungen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224231/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236405/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5893"
 format: "pdf"
 ---
 
 917.1
 Gesetz über die Bodenverbesserungen (BVG)
-vom 30.05.1990 (Fassung in Kraft getreten am 01.01.2023)
+vom 30.05.1990 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 29. April 1998 über die Landwirtschaft
@@ -612,8 +612,9 @@ die von der Erweiterung betroffenen Eigentümer dies gemäss Artikel 28 beschlos
 Art. 51
 Katasteranpassung
 1
-Befindet sich nur ein Teil eines Grundstückes innerhalb des endgültigen Perimeters, so ist der patentierte Geometer befugt, von Amtes wegen und ohne
-Unterschrift des Eigentümers ein Teilungsverbal zu erstellen. Er verlangt dessen Eintragung im Grundbuch.
+Befindet sich nur ein Teil eines Grundstückes innerhalb des endgültigen Perimeters, so ist der patentierte Ingenieur-Geometer befugt, von Amtes wegen
+und ohne Unterschrift des Eigentümers ein Teilungsverbal zu erstellen. Er
+meldet dessen Eintragung im Grundbuch an.
 Art. 52
 Änderung der Anmerkungen
 1
@@ -953,9 +954,10 @@ Vorbehalten bleiben die Artikel 121–128.
 Art. 84
 Technische Leitung
 1
-Die technische Leitung wird durch einen patentierten Geometer wahrgenommen. Seine Wahl bedarf der Bestätigung durch die Direktion.
+Die technische Leitung wird durch einen patentierten Ingenieur-Geometer
+wahrgenommen. Seine Wahl bedarf der Bestätigung durch die Direktion.
 2
-Der Geometer versieht das Sekretariat der Schätzungskommission.
+Der patentierte Ingenieur-Geometer versieht das Sekretariat der Schätzungskommission.
 3
 Missbraucht er direkt oder indirekt seine Funktion zugunsten seiner persönlichen Interessen oder jener ihm nahestehender Personen, so kann ihm die
 technische Leitung entzogen werden.
@@ -966,9 +968,9 @@ Das Projekt hält den allgemeinen Perimeter fest.
 2
 Es grenzt auch die einzelnen Unterperimeter, namentlich die des Rebbaus,
 der Forstwirtschaft und der Bauzonen, ab.
-3
 Bauzonen im Sinne des Raumplanungs- und Baugesetzes sollen nur dann in
 den Perimeter miteinbezogen werden, wenn sie für das Unternehmen notwendig sind.
+3
 
 20
 
@@ -1034,41 +1036,42 @@ Der Vorstand unterrichtet die Körperschaftsmitglieder mittels Veröffentlichung
 Art. 91
 Alter Zustand
 1
-Der Geometer erstellt auf der Grundlage der in Kraft stehenden Pläne und
-Kataster das den alten Zustand des Eigentums betreffende Dokument. Dieses
-Dokument führt die Grundpfandrechte nicht auf.
+Der patentierte Ingenieur-Geometer erstellt auf der Grundlage der in Kraft
+stehenden Pläne und Kataster das den alten Zustand des Eigentums betreffende Dokument. Dieses Dokument führt die Grundpfandrechte nicht auf.
 2
-Der Geometer prüft die für die Güterzusammenlegung notwendigen Katasterelemente, namentlich die Grundstückflächen. Nötigenfalls berichtigt er sie.
+Der patentierte Ingenieur-Geometer prüft die für die Güterzusammenlegung
+notwendigen Katasterelemente, namentlich die Grundstückflächen. Nötigenfalls berichtigt er sie.
 3
 Der Grundbuchverwalter prüft und ergänzt nötigenfalls dieses Dokument.
 Er führt dort die nicht eingetragenen Rechte provisorisch auf, die Gegenstand
 einer Geltendmachung waren.
 4
 Mit Ausnahme der Grundpfandrechte teilt der Grundbuchverwalter sämtliche Operationen mit, die zwischen dem Eintrag der Anmerkung «Bodenverbesserung» und der Inkraftsetzung des Übergangsregisters im Grundbuch
-vorgenommen wurden. Der Geometer hält die Dokumente der Güterzusammenlegung auf dem neuesten Stand.
+vorgenommen wurden. Der patentierte Ingenieur-Geometer hält die Dokumente der Güterzusammenlegung auf dem neuesten Stand.
 Art. 92
 Behandlung nicht eingetragener Rechte
 1
 Ist die Geltendmachung eines nicht eingetragenen Rechtes nicht offensichtlich unbegründet, so lädt der Grundbuchverwalter, im Einvernehmen mit dem
-Geometer, den Eigentümer des angeblich belasteten Grundstückes und, wenn
-notwendig, die übrigen Betroffenen vor und ersucht um ihre Zustimmung zur
-Eintragung dieses Rechts.
+patentierten Ingenieur-Geometer, den Eigentümer des angeblich belasteten
+Grundstückes und, wenn notwendig, die übrigen Betroffenen vor und ersucht
+um ihre Zustimmung zur Eintragung dieses Rechts
 2
 Haben sich diese Personen ausgesprochen, so teilt der Grundbuchverwalter
 schriftlich demjenigen mit, der das nicht eingetragene Recht geltend gemacht
 hat, ob dieses eingetragen wurde oder nicht; im letzteren Fall hält die Mitteilung fest, dass das Recht aufgehoben wird, wenn nicht binnen zwei Monaten
 seit dem Abschluss der Auflage des alten Zustandes eine Eintragung oder
 eine vorübergehende Eintragung des Rechtes vom Richter erwirkt wird.
-Art. 93
-Aufhebung nicht eingetragener dinglicher Rechte
-1
-Dingliche Rechte, die nicht Gegenstand einer Eintragung oder einer vorübergehenden Eintragung binnen zwei Monaten seit dem Abschluss der Auflage des alten Zustandes waren, sind endgültig aufgehoben.
+
 22
 
 917.1
 
 Bodenverbesserungen – G
 
+Art. 93
+Aufhebung nicht eingetragener dinglicher Rechte
+1
+Dingliche Rechte, die nicht Gegenstand einer Eintragung oder einer vorübergehenden Eintragung binnen zwei Monaten seit dem Abschluss der Auflage des alten Zustandes waren, sind endgültig aufgehoben.
 Art. 94
 Wege – Netz und technische Merkmale
 1
@@ -1107,15 +1110,15 @@ Vorzeitige Inbesitznahme
 1
 Für Wege und Werke des allgemeinen Interesses, die vor der Inkulturnahme
 erstellt werden, sind die Eigentümer verpflichtet, der Körperschaft das notwendige Land zu überlassen.
-2
-Im Falle bedeutender Nachteile ist Ersatz zu leisten; dieser wird durch die
-Schätzungskommission bestimmt und trägt den Vorteilen Rechnung, die daraus gezogen werden.
-
 23
 
 917.1
 
 Bodenverbesserungen – G
+
+Im Falle bedeutender Nachteile ist Ersatz zu leisten; dieser wird durch die
+Schätzungskommission bestimmt und trägt den Vorteilen Rechnung, die daraus gezogen werden.
+2
 
 Art. 99
 Bonitierung – Grundsätze
@@ -1150,6 +1153,13 @@ möglichen Vorteilen von der Schätzungskommission festgesetzt.
 3
 Das nicht benützte Land bleibt Eigentum der Körperschaft und wird gemäss
 den von der Generalversammlung bestimmten Bedingungen zugeteilt.
+
+24
+
+917.1
+
+Bodenverbesserungen – G
+
 Art. 104 Notwendige Landabtretung für die gemeinnützigen Arbeiten
 1
 Kann das Land, das für die von der Eidgenossenschaft, vom Kanton oder
@@ -1159,12 +1169,6 @@ nicht auf andere Weise erworben werden, so ordnet der Staatsrat dessen
 2
 Der Abzug wird durch die Schätzungskommission festgesetzt, die auch die
 vollumfängliche Entschädigung bestimmt, zu der er berechtigt.
-24
-
-917.1
-
-Bodenverbesserungen – G
-
 Art. 105 Vorübergehende Werte
 1
 Die vorübergehenden Werte sind mit dem Grundstück verbundene Bestandteile, die bei der Detailbonitierung nicht erfasst wurden.
@@ -1195,13 +1199,6 @@ die interessierten Eigentümer ihre Zustimmung zum Grundsatz eines Austausches g
 2
 Die Bestimmungen des Bundes über die Kündigung des Pachtvertrages sind
 auf die ausgetauschten Parzellen anwendbar.
-Art. 109 Siedlungen
-1
-Siedlungsareale können nach ihrer Auflage nur mit der Zustimmung des
-Siedlers geändert werden.
-2
-Leichte Bereinigungen sind jedoch möglich, wenn die Auflage vor der des
-neuen Zustandes erfolgte.
 
 25
 
@@ -1209,6 +1206,13 @@ neuen Zustandes erfolgte.
 
 Bodenverbesserungen – G
 
+Art. 109 Siedlungen
+1
+Siedlungsareale können nach ihrer Auflage nur mit der Zustimmung des
+Siedlers geändert werden.
+2
+Leichte Bereinigungen sind jedoch möglich, wenn die Auflage vor der des
+neuen Zustandes erfolgte.
 Art. 110 Neuzuteilung
 1
 Jeder Eigentümer hat das Recht, als Ersatz für die Grundstücke, die er abtritt, Land zu erhalten, das dem Wert seines alten Besitzstandes entspricht,
@@ -1243,7 +1247,6 @@ neue Zustand des Eigentums aufgelegt.
 Art. 113 Anpassung – der öffentlichen Durchgänge
 1
 Die Schätzungskommission passt ebenfalls die öffentlichen Durchgänge gemäss Artikel 112 an.
-
 26
 
 917.1
@@ -1279,7 +1282,8 @@ Art. 116 Übergangskataster
 Der Übergangskataster ist die Gesamtheit der Dokumente, die die Grundstücke und ihre rechtliche Stellung in der Folge der Güterzusammenlegung
 beschreiben.
 2
-Der Übergangskataster wird vom Geometer erstellt und umfasst:
+Der Übergangskataster wird vom amtlichen Ingenieur-Geometer erstellt und
+umfasst:
 a) die Pläne und die Grundstückbeschreibung;
 b) das Verzeichnis der Eigentumsrechte, der Vormerkungen, der Anmerkungen und der beschränkten dinglichen Rechte, unter Ausschluss der
 Grundpfandrechte;
@@ -1288,18 +1292,19 @@ einer vorübergehenden Eintragung wurden, wenn die Zusammenlegung
 der Anlegung des eidgenössischen Grundbuches vorangeht.
 3
 Die Pläne und die Flächen sind provisorisch.
-4
-Die auf den Plänen aufgeführten Grenzen enthalten nicht notwendigerweise
-die Grenzpunkte.
+
 27
 
 917.1
 
 Bodenverbesserungen – G
 
+Die auf den Plänen aufgeführten Grenzen enthalten nicht notwendigerweise
+die Grenzpunkte.
+5
 Die übertragenen, jedoch nicht behandelten Rechte bilden nicht Gegenstand
 einer Auflage.
-5
+4
 
 Art. 117 Übertrag der Grundpfandrechte
 1
@@ -1332,17 +1337,17 @@ Art. 120 Gegenstand der Auflagen
 Gemäss Artikel 16 sind vom Vorstand aufzulegen:
 a) der Gesamtperimeter des Unternehmens und die allfälligen Unterperimeter sowie ihre späteren Änderungen und, für jeden Eigentümer, das
 Verzeichnis der miteinbezogenen Grundstücke;
-b) der Grundstückbeschrieb des alten Zustandes und die eingetragenen
-oder vorgemerkten Rechte, mit Ausnahme der Grundpfandrechte;
 28
 
 917.1
 
 Bodenverbesserungen – G
 
-c)
+b)
 
-die Bonitierungsgrundsätze und -muster, die Detailbonitierungen und
+der Grundstückbeschrieb des alten Zustandes und die eingetragenen
+oder vorgemerkten Rechte, mit Ausnahme der Grundpfandrechte;
+c) die Bonitierungsgrundsätze und -muster, die Detailbonitierungen und
 die Ansprüche jedes Eigentümers;
 d) das generelle Wegnetz und die anderen gemeinschaftlichen Werke, deren Klassifizierung sowie ihre Hauptmerkmale;
 e) die Abzüge;
@@ -1363,23 +1368,15 @@ Der Vorstand legt andere Dokumente auf, wenn er dies für notwendig erachtet ode
 Durch Arbeiten von öffentlichem Interesse verursachte
 Güterzusammenlegungen
 
-Art. 121
-
-Anwendbares Recht
-
+Art. 121 Anwendbares Recht
+1
 Für freiwillige oder angeordnete Güterzusammenlegungen, die aufgrund
 von Arbeiten von öffentlichem Interesse ausgeführt werden, gelten die Vorschriften über die landwirtschaftlichen Güterzusammenlegungen, unter Vorbehalt der Artikel 122–128.
 2
 Wird das öffentliche Interesse des zu erstellenden Werkes bestritten, so entscheidet der Staatsrat.
-1
-
 Art. 122 Vorprojekt
 1
 Das Vorprojekt für die Zusammenlegung wird gemäss der Spezialgesetzgebung erstellt.
-Art. 123 Perimeter
-1
-Der Perimeter ist so zu bestimmen, dass die neue Zuteilung des Bodens die
-Nachteile, die dem Eigentum durch die Arbeitsausführung erwachsen, wirksam und rationell wiedergutmachen.
 
 29
 
@@ -1387,6 +1384,10 @@ Nachteile, die dem Eigentum durch die Arbeitsausführung erwachsen, wirksam und 
 
 Bodenverbesserungen – G
 
+Art. 123 Perimeter
+1
+Der Perimeter ist so zu bestimmen, dass die neue Zuteilung des Bodens die
+Nachteile, die dem Eigentum durch die Arbeitsausführung erwachsen, wirksam und rationell wiedergutmachen.
 Art. 124 Vorzeitige Inbesitznahme
 1
 Muss ein Werk von öffentlichem Interesse vor der Inkulturnahme erstellt
@@ -1420,18 +1421,17 @@ Art. 127 Schlussabrechnung
 1
 Nach Beendigung der Zusammenlegungsarbeiten erstellt der Vorstand die
 Schlussabrechnung und unterbreitet diese dem Bauherrn des Werkes von öffentlichem Interesse zur Genehmigung.
-Art. 128 Entschädigung für Nachteile
-1
-Können Nachteile nicht durch Bodenverbesserungsoperationen wiedergutgemacht werden, so bestimmt die Schätzungskommission die Entschädigungen, die der Bauherr dem Geschädigten schuldet.
 30
 
 917.1
 
 Bodenverbesserungen – G
+
+Art. 128 Entschädigung für Nachteile
+1
+Können Nachteile nicht durch Bodenverbesserungsoperationen wiedergutgemacht werden, so bestimmt die Schätzungskommission die Entschädigungen, die der Bauherr dem Geschädigten schuldet.
 2
-
 Im Streitfalle ist die Gesetzgebung über die Enteignung anwendbar.
-
 3.3
 
 Rebbauliche Güterzusammenlegungen
@@ -1463,9 +1463,9 @@ Art. 133 Begriff
 Bei der forstwirtschaftlichen Güterzusammenlegung werden die in einem
 bestimmten Perimeter gelegenen Waldgrundstücke vereinigt und nach Massgabe eines Wegnetzes neu verteilt, um ihre Bewirtschaftung zu erleichtern
 und um ihre Schutz- und sozialen Aufgaben zu erhalten oder zu steigern.
-2
 Die Wälder werden nach der Forstgesetzgebung bestimmt und durch die in
 diesem Bereich zuständigen Behörden abgegrenzt.
+2
 
 31
 
@@ -1480,11 +1480,11 @@ die Bestimmungen über die landwirtschaftlichen Güterzusammenlegungen
 Anwendung auf die forstwirtschaftlichen Güterzusammenlegungen und Unterperimeter.
 Art. 135 Technische Arbeiten und Leitung
 1
-Die technischen Arbeiten sind einem patentierten Geometer und einem
-Forstingenieur anzuvertrauen. Sie werden, unter Vorbehalt der Bestätigung
-durch die Direktion, von der Generalversammlung ernannt.
+Die technischen Arbeiten sind einem patentierten Ingenieur-Geometer und
+einem Forstingenieur anzuvertrauen. Sie werden, unter Vorbehalt der Bestätigung durch die Direktion, von der Generalversammlung ernannt.
 2
-In der Regel übernimmt der Geometer die technische Leitung.
+In der Regel übernimmt der patentierte Ingenieur-Geometer die technische
+Leitung.
 Art. 136 Bonitierung
 1
 Die Bonitierung des Bodens und die Bewertung des stehenden Holzes wird
@@ -1566,8 +1566,8 @@ Bodenverbesserungen – G
 
 Art. 146 Eintragung im Grundbuch
 1
-Die Eintragung im Grundbuch erfolgt auf der Grundlage des Begründungsvertrages und des Mutationsverbals oder des Übergangskatasters, nach der
-Genehmigung des neuen Zustandes durch den Staatsrat.
+Die Eintragung im Grundbuch erfolgt auf der Grundlage des Begründungsvertrages und des Grenzmutationsverbals oder des Übergangskatasters, nach
+der Genehmigung des neuen Zustandes durch den Staatsrat.
 2
 Ist die Arrondierung angeordnet worden, so gilt der Entscheid des Staatsrates als Begründungsvertrag.
 3
@@ -1587,12 +1587,13 @@ c) den Abtausch von nicht anstossenden Grundstücken.
 Art. 148 Vereinbarung
 1
 Im Falle einer freiwilligen Flurbereinigung bestimmt die Vereinbarung genau die in das Projekt einbezogenen Grundstücke, den mit den Operationen
-beauftragten amtlichen Geometer und die Kostenverteilung.
-Art. 149 Öffentliche Urkunden – Geometer
+beauftragten amtlichen Ingenieur-Geometer und die Kostenverteilung.
+Art. 149 Öffentliche Urkunden – amtlicher Ingenieur-Geometer
 1
-Der amtliche Geometer fertigt die öffentliche Urkunde für die im Artikel
-147 Bst. a und b vorgesehenen Operationen aus, unter Vorbehalt der Genehmigung des zuständigen Amtes und in den gemäss der Gesetzgebung über die
-amtliche Vermessung vorgeschriebenen Formen.
+Der amtliche Ingenieur-Geometer fertigt die öffentliche Urkunde für die im
+Artikel 147 Bst. a und b vorgesehenen Operationen aus, unter Vorbehalt der
+Genehmigung des zuständigen Amtes und in den gemäss der Gesetzgebung
+über die amtliche Vermessung vorgeschriebenen Formen.
 Art. 150 Öffentliche Urkunden – Grundbuchverwalter
 1
 Der Grundbuchverwalter kann öffentliche Urkunden für die im Artikel 147
@@ -2841,6 +2842,20 @@ Beschluss
 05.11.2021
 05.11.2021
 05.11.2021
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
 
 Berührtes Element
 Art. 5 Abs. 1
@@ -2876,6 +2891,20 @@ Art. 157 Abs. 1a
 Art. 157 Abs. 2
 Art. 157 Abs. 3
 Art. 158 Abs. 2
+Art. 51 Abs. 1
+Art. 84 Abs. 1
+Art. 84 Abs. 2
+Art. 91 Abs. 1
+Art. 91 Abs. 2
+Art. 91 Abs. 4
+Art. 92 Abs. 1
+Art. 116 Abs. 2
+Art. 135 Abs. 1
+Art. 135 Abs. 2
+Art. 146 Abs. 1
+Art. 148 Abs. 1
+Art. 149
+Art. 149 Abs. 1
 
 Änderungstyp
 geändert
@@ -2911,6 +2940,22 @@ eingefügt
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+
+52
 
 Inkrafttreten
 01.04.2019
@@ -2946,6 +2991,20 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
 
 Quelle (ASF seit 2002)
 2019_023
@@ -2981,35 +3040,24 @@ Quelle (ASF seit 2002)
 2021_147
 2021_147
 2021_147
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
 
-Inkrafttreten
-01.01.1991
-01.05.2008
-01.05.2008
-01.01.2013
-01.01.1992
-01.03.2007
-01.01.2003
-01.01.2003
-01.03.2007
-01.04.2019
-01.01.2022
-01.01.2022
+917.1
 
-Quelle (ASF seit 2002)
-BL/AGS 1990 f 241 / d 242
-2008_041
-2008_041
-2012_016
-BL/AGS 1991 f 448 / d 455
-2006_111
-2002_120
-2002_120
-2006_111
-2019_023
-2021_144
-2021_144
-
+Bodenverbesserungen – G
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
@@ -3024,10 +3072,86 @@ Art. 5
 Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 3
+Art. 6
+Art. 7
+Art. 10 Abs. 1
+Art. 13
+Art. 14
+Art. 14
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 1
+Art. 16
+Art. 18a
+Art. 18a Abs. 2
+Art. 18a Abs. 3
+Art. 18a Abs. 4
+Art. 18b
+Art. 18b
+Art. 19
+Art. 21
+Art. 51
+Art. 51 Abs. 1
+Art. 54
+Art. 54 Abs. 4
+Art. 59
+Art. 67
+Art. 67
+Art. 69
+Art. 69
+Art. 70
+Art. 75
+Art. 78
+Art. 80
+Art. 84
+Art. 84 Abs. 1
+Art. 84 Abs. 2
+Art. 91 Abs. 1
+Art. 91 Abs. 2
+Art. 91 Abs. 4
+Art. 92 Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -3052,121 +3176,6 @@ Beschluss
 02.04.2019
 05.11.2021
 05.11.2021
-
-52
-
-917.1
-
-Bodenverbesserungen – G
-Berührtes Element
-Art. 6
-Art. 7
-Art. 10 Abs. 1
-Art. 13
-Art. 14
-Art. 14
-Art. 14
-Art. 14 Abs. 1
-Art. 14 Abs. 1
-Art. 16
-Art. 18a
-Art. 18a Abs. 2
-Art. 18a Abs. 3
-Art. 18a Abs. 4
-Art. 18b
-Art. 18b
-Art. 19
-Art. 21
-Art. 51
-Art. 54
-Art. 54 Abs. 4
-Art. 59
-Art. 67
-Art. 67
-Art. 69
-Art. 69
-Art. 70
-Art. 75
-Art. 78
-Art. 80
-Art. 84
-Art. 94a
-Art. 95 Abs. 1
-Art. 95 Abs. 2
-Art. 96
-Art. 113
-Art. 113 Abs. 1
-Art. 115
-Art. 120 Abs. 1, f)
-Art. 135
-Art. 138
-Art. 138 Abs. 1
-Art. 140
-Art. 140 Abs. 1
-Art. 145
-Art. 145 Abs. 1
-Art. 147
-Art. 148
-Art. 149
-Art. 152
-Art. 152
-Art. 152 Abs. 2
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Beschluss
 03.10.2006
 14.11.2002
 05.11.2021
@@ -3186,6 +3195,7 @@ Beschluss
 14.11.2002
 14.11.2002
 07.11.2003
+24.11.2023
 14.11.2002
 02.04.2019
 25.09.1991
@@ -3198,31 +3208,28 @@ Beschluss
 25.09.1991
 25.09.1991
 07.11.2003
-05.11.2021
-05.11.2021
-05.11.2021
-05.11.2021
-05.11.2021
-05.11.2021
-25.09.1991
-05.11.2021
-07.11.2003
-14.11.2002
-02.04.2019
-14.11.2002
-02.04.2019
-14.11.2002
-02.04.2019
-28.03.2008
-07.11.2003
-07.11.2003
-14.11.2002
-03.10.2006
-02.04.2019
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
 
 53
 
 Inkrafttreten
+01.01.1991
+01.05.2008
+01.05.2008
+01.01.2013
+01.01.1992
+01.03.2007
+01.01.2003
+01.01.2003
+01.03.2007
+01.04.2019
+01.01.2022
+01.01.2022
 01.03.2007
 01.01.2003
 01.01.2023
@@ -3242,6 +3249,7 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.02.2004
+01.03.2024
 01.01.2003
 01.04.2019
 01.01.1992
@@ -3254,29 +3262,26 @@ Inkrafttreten
 01.01.1992
 01.01.1992
 01.02.2004
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.1992
-01.01.2023
-01.02.2004
-01.01.2003
-01.04.2019
-01.01.2003
-01.04.2019
-01.01.2003
-01.04.2019
-01.05.2008
-01.02.2004
-01.02.2004
-01.01.2003
-01.03.2007
-01.04.2019
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
 
 Quelle (ASF seit 2002)
+BL/AGS 1990 f 241 / d 242
+2008_041
+2008_041
+2012_016
+BL/AGS 1991 f 448 / d 455
+2006_111
+2002_120
+2002_120
+2006_111
+2019_023
+2021_144
+2021_144
 2006_111
 2002_120
 2021_147
@@ -3296,6 +3301,7 @@ BL/AGS 1996 f 562 / d 567
 2002_120
 2002_120
 2003_161
+2023_113
 2002_120
 2019_023
 BL/AGS 1991 f 448 / d 455
@@ -3308,32 +3314,45 @@ BL/AGS 1991 f 448 / d 455
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1991 f 448 / d 455
 2003_161
-2021_147
-2021_147
-2021_147
-2021_147
-2021_147
-2021_147
-BL/AGS 1991 f 448 / d 455
-2021_147
-2003_161
-2002_120
-2019_023
-2002_120
-2019_023
-2002_120
-2019_023
-2008_041
-2003_161
-2003_161
-2002_120
-2006_111
-2019_023
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
 
 917.1
 
 Bodenverbesserungen – G
 Berührtes Element
+Art. 94a
+Art. 95 Abs. 1
+Art. 95 Abs. 2
+Art. 96
+Art. 113
+Art. 113 Abs. 1
+Art. 115
+Art. 116 Abs. 2
+Art. 120 Abs. 1, f)
+Art. 135
+Art. 135 Abs. 1
+Art. 135 Abs. 2
+Art. 138
+Art. 138 Abs. 1
+Art. 140
+Art. 140 Abs. 1
+Art. 145
+Art. 145 Abs. 1
+Art. 146 Abs. 1
+Art. 147
+Art. 148
+Art. 148 Abs. 1
+Art. 149
+Art. 149
+Art. 149 Abs. 1
+Art. 152
+Art. 152
+Art. 152 Abs. 2
 Art. 152 Abs. 2
 Art. 155
 Art. 157 Abs. 1
@@ -3358,6 +3377,229 @@ Art. 189
 Art. 190
 Art. 190
 Art. 193
+
+Änderungstyp
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+25.09.1991
+24.11.2023
+05.11.2021
+07.11.2003
+24.11.2023
+24.11.2023
+14.11.2002
+02.04.2019
+14.11.2002
+02.04.2019
+14.11.2002
+02.04.2019
+24.11.2023
+28.03.2008
+07.11.2003
+24.11.2023
+07.11.2003
+24.11.2023
+24.11.2023
+14.11.2002
+03.10.2006
+02.04.2019
+05.11.2021
+07.11.2003
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+11.01.1994
+11.01.1994
+02.03.1999
+14.11.2002
+03.10.2006
+14.11.2002
+28.03.2008
+25.09.1991
+31.05.2010
+03.10.2006
+11.01.1994
+03.10.2006
+28.09.1993
+12.10.2004
+28.09.1993
+15.03.2016
+14.11.2002
+
+54
+
+Inkrafttreten
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.1992
+01.03.2024
+01.01.2023
+01.02.2004
+01.03.2024
+01.03.2024
+01.01.2003
+01.04.2019
+01.01.2003
+01.04.2019
+01.01.2003
+01.04.2019
+01.03.2024
+01.05.2008
+01.02.2004
+01.03.2024
+01.02.2004
+01.03.2024
+01.03.2024
+01.01.2003
+01.03.2007
+01.04.2019
+01.01.2022
+01.02.2004
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.1994
+01.01.1994
+01.11.1999
+01.01.2003
+01.03.2007
+01.01.2003
+01.05.2008
+01.01.1992
+01.01.2011
+01.03.2007
+01.01.1994
+01.03.2007
+01.01.1994
+01.01.2005
+01.01.1994
+01.01.2018
+01.01.2003
+
+Quelle (ASF seit 2002)
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+BL/AGS 1991 f 448 / d 455
+2023_113
+2021_147
+2003_161
+2023_113
+2023_113
+2002_120
+2019_023
+2002_120
+2019_023
+2002_120
+2019_023
+2023_113
+2008_041
+2003_161
+2023_113
+2003_161
+2023_113
+2023_113
+2002_120
+2006_111
+2019_023
+2021_144
+2003_161
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+BL/AGS 1994 f 58 / d 59
+BL/AGS 1994 f 58 / d 59
+BL/AGS 1999 f 58 / d 59
+2002_120
+2006_111
+2002_120
+2008_041
+BL/AGS 1991 f 448 / d 455
+2010_066
+2006_111
+BL/AGS 1994 f 58 / d 59
+2006_111
+BL/AGS 1993 f 449 / d 452
+2004_116
+BL/AGS 1993 f 449 / d 452
+2016_050
+2002_120
+
+917.1
+
+Bodenverbesserungen – G
+Berührtes Element
 Art. 193
 Art. 193 Abs. 1
 Art. 194
@@ -3386,35 +3628,30 @@ Art. 205
 Art. 205
 Art. 205
 Art. 206
+Art. 207
+Art. 207a
+Art. 207a
+Art. 207a
+Art. 207a
+Abschnitt 6.3
+Art. 208
+Art. 208
+Art. 208 Abs. 1
+Art. 208 Abs. 2
+Art. 208 Abs. 3
+Art. 209
+Art. 209
+Art. 209
+Art. 209
+Art. 210
+Art. 211
+Abschnitt 6.4
+Art. 212-222
 
 Änderungstyp
 geändert
 geändert
 geändert
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -3440,32 +3677,27 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 
 Beschluss
-05.11.2021
-07.11.2003
-05.11.2021
-05.11.2021
-05.11.2021
-05.11.2021
-05.11.2021
-11.01.1994
-11.01.1994
-02.03.1999
-14.11.2002
-03.10.2006
-14.11.2002
-28.03.2008
-25.09.1991
-31.05.2010
-03.10.2006
-11.01.1994
-03.10.2006
-28.09.1993
-12.10.2004
-28.09.1993
-15.03.2016
-14.11.2002
 03.10.2006
 05.11.2021
 03.10.2006
@@ -3494,34 +3726,29 @@ Beschluss
 14.11.2002
 11.05.2007
 25.09.1991
+25.09.1991
+17.09.1998
+08.01.2008
+09.09.2009
+31.05.2010
+25.09.1991
+25.09.1991
+08.01.2008
+05.11.2021
+05.11.2021
+05.11.2021
+25.09.1991
+12.11.1996
+17.09.1998
+08.01.2008
+25.09.1991
+25.09.1991
+25.09.1991
+25.09.1991
 
-54
+55
 
 Inkrafttreten
-01.01.2022
-01.02.2004
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.1994
-01.01.1994
-01.11.1999
-01.01.2003
-01.03.2007
-01.01.2003
-01.05.2008
-01.01.1992
-01.01.2011
-01.03.2007
-01.01.1994
-01.03.2007
-01.01.1994
-01.01.2005
-01.01.1994
-01.01.2018
-01.01.2003
 01.03.2007
 01.01.2022
 01.03.2007
@@ -3550,32 +3777,27 @@ Inkrafttreten
 01.01.2003
 01.01.2008
 01.01.1992
+01.01.1992
+01.01.1999
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.1992
+01.01.1992
+01.01.2008
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.1992
+01.01.1997
+01.01.1999
+01.01.2008
+01.01.1992
+01.01.1992
+01.01.1992
+01.01.1992
 
 Quelle (ASF seit 2002)
-2021_144
-2003_161
-2021_147
-2021_147
-2021_147
-2021_147
-2021_147
-BL/AGS 1994 f 58 / d 59
-BL/AGS 1994 f 58 / d 59
-BL/AGS 1999 f 58 / d 59
-2002_120
-2006_111
-2002_120
-2008_041
-BL/AGS 1991 f 448 / d 455
-2010_066
-2006_111
-BL/AGS 1994 f 58 / d 59
-2006_111
-BL/AGS 1993 f 449 / d 452
-2004_116
-BL/AGS 1993 f 449 / d 452
-2016_050
-2002_120
 2006_111
 2021_144
 2006_111
@@ -3604,97 +3826,6 @@ BL/AGS 1991 f 448 / d 455
 2002_120
 2007_060
 BL/AGS 1991 f 448 / d 455
-
-917.1
-
-Bodenverbesserungen – G
-Berührtes Element
-Art. 207
-Art. 207a
-Art. 207a
-Art. 207a
-Art. 207a
-Abschnitt 6.3
-Art. 208
-Art. 208
-Art. 208 Abs. 1
-Art. 208 Abs. 2
-Art. 208 Abs. 3
-Art. 209
-Art. 209
-Art. 209
-Art. 209
-Art. 210
-Art. 211
-Abschnitt 6.4
-Art. 212-222
-
-Änderungstyp
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-
-Beschluss
-25.09.1991
-17.09.1998
-08.01.2008
-09.09.2009
-31.05.2010
-25.09.1991
-25.09.1991
-08.01.2008
-05.11.2021
-05.11.2021
-05.11.2021
-25.09.1991
-12.11.1996
-17.09.1998
-08.01.2008
-25.09.1991
-25.09.1991
-25.09.1991
-25.09.1991
-
-55
-
-Inkrafttreten
-01.01.1992
-01.01.1999
-01.01.2008
-01.01.2011
-01.01.2011
-01.01.1992
-01.01.1992
-01.01.2008
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.1992
-01.01.1997
-01.01.1999
-01.01.2008
-01.01.1992
-01.01.1992
-01.01.1992
-01.01.1992
-
-Quelle (ASF seit 2002)
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1998 f 462 / d 469
 2008_001

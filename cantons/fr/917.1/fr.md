@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "917.1"
 title: "Gesetz über die Bodenverbesserungen"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224231/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236405/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5893"
 format: "pdf"
 ---
 
 917.1
 Loi sur les améliorations foncières (LAF)
-du 30.05.1990 (version entrée en vigueur le 01.01.2023)
+du 30.05.1990 (version entrée en vigueur le 01.03.2024)
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 29 avril 1998 sur l'agriculture (LAgr) et ses ordonnances
@@ -621,9 +621,9 @@ publie sa décision dans la Feuille officielle.
 Art. 51
 Adaptation cadastrale
 1
-Lorsqu'une partie seulement d'un immeuble est incluse dans le périmètre définitif, un géomètre breveté est habilité à établir d'office et sans la signature
-du propriétaire un verbal de division. Il en requiert l'inscription au registre
-foncier.
+Lorsqu'une partie seulement d'un immeuble est incluse dans le périmètre définitif, un ingénieur géomètre breveté est habilité à établir d'office et sans la
+signature du propriétaire un verbal de division. Il en requiert l'inscription au
+registre foncier.
 Art. 52
 Modification des mentions
 1
@@ -938,10 +938,11 @@ Les articles 121 à 128 sont réservés.
 Art. 84
 Direction technique
 1
-La direction technique est assumée par un géomètre breveté. Sa nomination
-est soumise à la ratification de la Direction.
+La direction technique est assumée par un ingénieur géomètre breveté. Sa
+nomination est soumise à la ratification de la Direction.
 2
-Le géomètre assume le secrétariat de la commission de classification.
+L'ingénieur géomètre breveté assume le secrétariat de la commission de
+classification.
 3
 La direction technique peut lui être retirée s'il abuse directement ou indirectement de sa fonction au profit de ses intérêts personnels ou de ceux de ses
 proches.
@@ -1021,26 +1022,26 @@ officielle.
 Art. 91
 Ancien état
 1
-Le géomètre établit le document relatif à l'ancien état des propriétés, sur la
-base des plans et cadastres en vigueur. Ce document n'indique pas les droits
-de gages.
+L'ingénieur géomètre breveté établit le document relatif à l'ancien état des
+propriétés, sur la base des plans et cadastres en vigueur. Ce document n'indique pas les droits de gages.
 2
-Le géomètre contrôle les éléments cadastraux nécessaires au remaniement
-parcellaire, notamment les surfaces des biens-fonds. Il les rectifie au besoin.
+L'ingénieur géomètre breveté contrôle les éléments cadastraux nécessaires
+au remaniement parcellaire, notamment les surfaces des biens-fonds. Il les
+rectifie au besoin.
 3
 Le conservateur du registre foncier contrôle et, au besoin, complète ce document. Il y porte provisoirement les droits non inscrits ayant fait l'objet d'une
 production.
 4
-Le conservateur communique au géomètre, à l'exception des droits de
-gages, l'ensemble des opérations effectuées au registre foncier postérieurement à l'inscription de la mention «amélioration foncière» et jusqu'à l'entrée
-en vigueur du registre transitoire. Le géomètre tient à jour les documents du
-remaniement parcellaire.
+Le conservateur communique à l'ingénieur géomètre breveté, à l'exception
+des droits de gages, l'ensemble des opérations effectuées au registre foncier
+postérieurement à l'inscription de la mention «amélioration foncière» et jusqu'à l'entrée en vigueur du registre transitoire. L'ingénieur géomètre breveté
+tient à jour les documents du remaniement parcellaire.
 Art. 92
 Traitement des droits non inscrits
 1
-Lorsque la production d'un droit non inscrit n'est pas manifestement infondée, le conservateur, d'entente avec le géomètre, convoque le propriétaire du
-fonds prétendument grevé et, au besoin, les autres intéressés, et sollicite leur
-consentement à l'inscription de ce droit.
+Lorsque la production d'un droit non inscrit n'est pas manifestement infondée, le conservateur, d'entente avec l'ingénieur géomètre breveté, convoque le
+propriétaire du fonds prétendument grevé et, au besoin, les autres intéressés,
+et sollicite leur consentement à l'inscription de ce droit.
 
 21
 
@@ -1263,7 +1264,7 @@ Art. 116 Cadastre transitoire
 1
 Le cadastre transitoire est l'ensemble des documents qui décrivent les immeubles et leur statut juridique à la suite du remaniement parcellaire.
 2
-Le géomètre établit le cadastre transitoire qui comprend:
+L'ingénieur géomètre officiel établit le cadastre transitoire qui comprend:
 a) les plans et l'état descriptif des biens-fonds;
 b) l'état des droits de propriété, des annotations, des mentions et des droits
 réels limités, à l'exclusion des droits de gages;
@@ -1463,10 +1464,11 @@ Améliorations foncières – L
 
 Art. 135 Travaux et direction techniques
 1
-Les travaux techniques sont confiés à un géomètre breveté et à un ingénieur
-forestier. Ils sont nommés par l'assemblée générale, sous réserve de ratification par la Direction.
+Les travaux techniques sont confiés à un ingénieur géomètre breveté et à un
+ingénieur forestier. Ils sont nommés par l'assemblée générale, sous réserve de
+ratification par la Direction.
 2
-En règle générale, le géomètre assume la direction technique.
+En règle générale, l'ingénieur géomètre breveté assume la direction technique.
 Art. 136 Taxation
 1
 La taxation du sol et du peuplement ligneux est établie par la commission de
@@ -1544,7 +1546,7 @@ Le traitement sylvicole est dirigé par le personnel forestier du canton.
 Art. 146 Inscription au registre foncier
 1
 L'inscription au registre foncier est opérée sur la base du contrat constitutif
-et du verbal de mutation ou du cadastre transitoire, après approbation du nouvel état par le Conseil d'Etat.
+et du verbal de mutation foncière ou du cadastre transitoire, après approbation du nouvel état par le Conseil d'Etat.
 2
 Lorsque la réunion est imposée, la décision du Conseil d'Etat tient lieu de
 contrat constitutif.
@@ -1571,13 +1573,12 @@ b) à une amélioration de limites, avec ou sans échange de terrain;
 c) à un échange de parcelles non contiguës.
 Art. 148 Convention
 1
-Pour le groupement volontaire de parcelles, la convention indique de manière précise les immeubles visés par le projet, le géomètre officiel chargé
-des opérations et la répartition des frais.
-Art. 149 Actes authentiques – Géomètre
+Pour le groupement volontaire de parcelles, la convention indique de manière précise les immeubles visés par le projet, l'ingénieur géomètre officiel chargé des opérations et la répartition des frais.
+Art. 149 Actes authentiques – Ingénieur géomètre officiel
 1
-Les actes authentiques relatifs aux opérations visées à l'article 147 lettres a
-et b sont reçus par le géomètre officiel, sous réserve de l'approbation du service compétent, dans les formes prévues par la législation sur la mensuration
-officielle.
+Les actes authentiques relatifs aux opérations visées à l'article 147 let. a et b
+sont reçus par l'ingénieur géomètre officiel, sous réserve de l'approbation du
+service compétent, dans les formes prévues par la législation sur la mensuration officielle.
 Art. 150 Actes authentiques – Conservateur du registre foncier
 1
 Les actes authentiques relatifs aux opérations visées à l'article 147 let. c
@@ -2829,6 +2830,20 @@ Elément touché
 05.11.2021
 05.11.2021
 05.11.2021
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
 
 Art. 198
 Art. 190
@@ -2865,6 +2880,20 @@ Art. 157 al. 1a
 Art. 157 al. 2
 Art. 157 al. 3
 Art. 158 al. 2
+Art. 51 al. 1
+Art. 84 al. 1
+Art. 84 al. 2
+Art. 91 al. 1
+Art. 91 al. 2
+Art. 91 al. 4
+Art. 92 al. 1
+Art. 116 al. 2
+Art. 135 al. 1
+Art. 135 al. 2
+Art. 146 al. 1
+Art. 148 al. 1
+Art. 149
+Art. 149 al. 1
 
 Type de
 modification
@@ -2903,6 +2932,22 @@ introduit
 abrogé
 abrogé
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+
+50
 
 Entrée en
 vigueur
@@ -2941,22 +2986,22 @@ vigueur
 01.01.2023
 01.01.2023
 01.01.2023
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.01.1991
-01.05.2008
-01.05.2008
-01.01.2013
-01.01.1992
-01.03.2007
-01.01.2003
-01.01.2003
-
-Source (ROF depuis 2002)
-
 2012_084
 2016_050
 2019_023
@@ -2992,7 +3037,24 @@ Source (ROF depuis 2002)
 2021_147
 2021_147
 2021_147
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
 
+917.1
+
+Améliorations foncières – L
 Tableau des modifications – Par article
 Elément touché
 Acte
@@ -3003,43 +3065,6 @@ Art. 3
 Art. 3
 Art. 4
 Art. 5
-
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-Adoption
-30.05.1990
-28.03.2008
-28.03.2008
-10.02.2012
-25.09.1991
-03.10.2006
-14.11.2002
-14.11.2002
-
-50
-
-BL/AGS 1990 f 241 / d 242
-2008_041
-2008_041
-2012_016
-BL/AGS 1991 f 448 / d 455
-2006_111
-2002_120
-2002_120
-
-917.1
-
-Améliorations foncières – L
-Elément touché
 Art. 5
 Art. 5 al. 1
 Art. 5 al. 1
@@ -3063,6 +3088,7 @@ Art. 18b
 Art. 19
 Art. 21
 Art. 51
+Art. 51 al. 1
 Art. 54
 Art. 54 al. 4
 Art. 59
@@ -3075,25 +3101,22 @@ Art. 75
 Art. 78
 Art. 80
 Art. 84
-Art. 94a
-Art. 95 al. 1
-Art. 95 al. 2
-Art. 96
-Art. 113
-Art. 113 al. 1
-Art. 115
-Art. 120 al. 1, f)
-Art. 135
-Art. 138
-Art. 138 al. 1
-Art. 140
-Art. 140 al. 1
-Art. 145
-Art. 145 al. 1
-Art. 147
+Art. 84 al. 1
+Art. 84 al. 2
+Art. 91 al. 1
+Art. 91 al. 2
+Art. 91 al. 4
 
 Type de
 modification
+acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -3113,6 +3136,7 @@ modifié
 modifié
 introduit
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -3125,17 +3149,6 @@ modifié
 modifié
 modifié
 abrogé
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-abrogé
-abrogé
-titre modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -3147,6 +3160,14 @@ modifié
 modifié
 
 Adoption
+30.05.1990
+28.03.2008
+28.03.2008
+10.02.2012
+25.09.1991
+03.10.2006
+14.11.2002
+14.11.2002
 03.10.2006
 02.04.2019
 05.11.2021
@@ -3170,6 +3191,7 @@ Adoption
 14.11.2002
 14.11.2002
 07.11.2003
+24.11.2023
 14.11.2002
 02.04.2019
 25.09.1991
@@ -3182,27 +3204,24 @@ Adoption
 25.09.1991
 25.09.1991
 07.11.2003
-05.11.2021
-05.11.2021
-05.11.2021
-05.11.2021
-05.11.2021
-05.11.2021
-25.09.1991
-05.11.2021
-07.11.2003
-14.11.2002
-02.04.2019
-14.11.2002
-02.04.2019
-14.11.2002
-02.04.2019
-28.03.2008
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
 
 51
 
 Entrée en
 vigueur
+01.01.1991
+01.05.2008
+01.05.2008
+01.01.2013
+01.01.1992
+01.03.2007
+01.01.2003
+01.01.2003
 01.03.2007
 01.04.2019
 01.01.2022
@@ -3226,6 +3245,7 @@ vigueur
 01.01.2003
 01.01.2003
 01.02.2004
+01.03.2024
 01.01.2003
 01.04.2019
 01.01.1992
@@ -3238,24 +3258,21 @@ vigueur
 01.01.1992
 01.01.1992
 01.02.2004
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.1992
-01.01.2023
-01.02.2004
-01.01.2003
-01.04.2019
-01.01.2003
-01.04.2019
-01.01.2003
-01.04.2019
-01.05.2008
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
 
 Source (ROF depuis 2002)
+BL/AGS 1990 f 241 / d 242
+2008_041
+2008_041
+2012_016
+BL/AGS 1991 f 448 / d 455
+2006_111
+2002_120
+2002_120
 2006_111
 2019_023
 2021_144
@@ -3279,6 +3296,7 @@ BL/AGS 1996 f 562 / d 567
 2002_120
 2002_120
 2003_161
+2023_113
 2002_120
 2019_023
 BL/AGS 1991 f 448 / d 455
@@ -3291,29 +3309,42 @@ BL/AGS 1991 f 448 / d 455
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1991 f 448 / d 455
 2003_161
-2021_147
-2021_147
-2021_147
-2021_147
-2021_147
-2021_147
-BL/AGS 1991 f 448 / d 455
-2021_147
-2003_161
-2002_120
-2019_023
-2002_120
-2019_023
-2002_120
-2019_023
-2008_041
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
 
 917.1
 
 Améliorations foncières – L
 Elément touché
+Art. 92 al. 1
+Art. 94a
+Art. 95 al. 1
+Art. 95 al. 2
+Art. 96
+Art. 113
+Art. 113 al. 1
+Art. 115
+Art. 116 al. 2
+Art. 120 al. 1, f)
+Art. 135
+Art. 135 al. 1
+Art. 135 al. 2
+Art. 138
+Art. 138 al. 1
+Art. 140
+Art. 140 al. 1
+Art. 145
+Art. 145 al. 1
+Art. 146 al. 1
+Art. 147
 Art. 148
+Art. 148 al. 1
 Art. 149
+Art. 149
+Art. 149 al. 1
 Art. 152
 Art. 152
 Art. 152 al. 2
@@ -3339,34 +3370,34 @@ Art. 181
 Art. 188
 Art. 189
 Art. 190
-Art. 190
-Art. 193
-Art. 193
-Art. 193 al. 1
-Art. 194
-Art. 194 al. 1
-Art. 195
-Art. 195 al. 1
-Section 6
-Section 6.1
-Art. 197
-Art. 197
-Art. 198
-Art. 198
-Art. 198
-Art. 199
-Art. 200
-Art. 201
-Art. 202
-Art. 202a
-Section 6.2
-Art. 203
-Art. 203
-Art. 204
 
 Type de
 modification
 modifié
+introduit
+modifié
+abrogé
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -3389,38 +3420,38 @@ modifié
 modifié
 modifié
 abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
 modifié
 modifié
 modifié
 modifié
 
 Adoption
+24.11.2023
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+25.09.1991
+24.11.2023
+05.11.2021
 07.11.2003
+24.11.2023
+24.11.2023
+14.11.2002
+02.04.2019
+14.11.2002
+02.04.2019
+14.11.2002
+02.04.2019
+24.11.2023
+28.03.2008
 07.11.2003
+24.11.2023
+07.11.2003
+24.11.2023
+24.11.2023
 14.11.2002
 03.10.2006
 02.04.2019
@@ -3446,37 +3477,37 @@ Adoption
 28.09.1993
 12.10.2004
 28.09.1993
-15.03.2016
-14.11.2002
-03.10.2006
-05.11.2021
-03.10.2006
-05.11.2021
-03.10.2006
-05.11.2021
-25.09.1991
-25.09.1991
-25.09.1991
-14.11.2002
-25.09.1991
-14.11.2002
-12.09.2012
-25.09.1991
-25.09.1991
-25.09.1991
-25.09.1991
-12.11.1996
-25.09.1991
-25.09.1991
-12.11.1996
-25.09.1991
 
 52
 
 Entrée en
 vigueur
+01.03.2024
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.1992
+01.03.2024
+01.01.2023
 01.02.2004
+01.03.2024
+01.03.2024
+01.01.2003
+01.04.2019
+01.01.2003
+01.04.2019
+01.01.2003
+01.04.2019
+01.03.2024
+01.05.2008
 01.02.2004
+01.03.2024
+01.02.2004
+01.03.2024
+01.03.2024
 01.01.2003
 01.03.2007
 01.04.2019
@@ -3502,34 +3533,34 @@ vigueur
 01.01.1994
 01.01.2005
 01.01.1994
-01.01.2018
-01.01.2003
-01.03.2007
-01.01.2022
-01.03.2007
-01.01.2022
-01.03.2007
-01.01.2022
-01.01.1992
-01.01.1992
-01.01.1992
-01.01.2003
-01.01.1992
-01.01.2003
-01.01.2014
-01.01.1992
-01.01.1992
-01.01.1992
-01.01.1992
-01.01.1997
-01.01.1992
-01.01.1992
-01.01.1997
-01.01.1992
 
 Source (ROF depuis 2002)
+2023_113
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+BL/AGS 1991 f 448 / d 455
+2023_113
+2021_147
 2003_161
+2023_113
+2023_113
+2002_120
+2019_023
+2002_120
+2019_023
+2002_120
+2019_023
+2023_113
+2008_041
 2003_161
+2023_113
+2003_161
+2023_113
+2023_113
 2002_120
 2006_111
 2019_023
@@ -3555,35 +3586,35 @@ BL/AGS 1994 f 58 / d 59
 BL/AGS 1993 f 449 / d 452
 2004_116
 BL/AGS 1993 f 449 / d 452
-2016_050
-2002_120
-2006_111
-2021_144
-2006_111
-2021_144
-2006_111
-2021_144
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-2002_120
-BL/AGS 1991 f 448 / d 455
-2002_120
-2012_084
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1996 f 562 / d 567
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1996 f 562 / d 567
-BL/AGS 1991 f 448 / d 455
 
 917.1
 
 Améliorations foncières – L
 Elément touché
+Art. 190
+Art. 193
+Art. 193
+Art. 193 al. 1
+Art. 194
+Art. 194 al. 1
+Art. 195
+Art. 195 al. 1
+Section 6
+Section 6.1
+Art. 197
+Art. 197
+Art. 198
+Art. 198
+Art. 198
+Art. 199
+Art. 200
+Art. 201
+Art. 202
+Art. 202a
+Section 6.2
+Art. 203
+Art. 203
+Art. 204
 Art. 204
 Art. 204
 Art. 205
@@ -3619,6 +3650,30 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -3639,6 +3694,30 @@ abrogé
 abrogé
 
 Adoption
+15.03.2016
+14.11.2002
+03.10.2006
+05.11.2021
+03.10.2006
+05.11.2021
+03.10.2006
+05.11.2021
+25.09.1991
+25.09.1991
+25.09.1991
+14.11.2002
+25.09.1991
+14.11.2002
+12.09.2012
+25.09.1991
+25.09.1991
+25.09.1991
+25.09.1991
+12.11.1996
+25.09.1991
+25.09.1991
+12.11.1996
+25.09.1991
 17.09.1998
 11.05.2007
 25.09.1991
@@ -3669,6 +3748,30 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2018
+01.01.2003
+01.03.2007
+01.01.2022
+01.03.2007
+01.01.2022
+01.03.2007
+01.01.2022
+01.01.1992
+01.01.1992
+01.01.1992
+01.01.2003
+01.01.1992
+01.01.2003
+01.01.2014
+01.01.1992
+01.01.1992
+01.01.1992
+01.01.1992
+01.01.1997
+01.01.1992
+01.01.1992
+01.01.1997
+01.01.1992
 01.01.1999
 01.01.2008
 01.01.1992
@@ -3696,6 +3799,30 @@ vigueur
 01.01.1992
 
 Source (ROF depuis 2002)
+2016_050
+2002_120
+2006_111
+2021_144
+2006_111
+2021_144
+2006_111
+2021_144
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+2002_120
+BL/AGS 1991 f 448 / d 455
+2002_120
+2012_084
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1996 f 562 / d 567
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1996 f 562 / d 567
+BL/AGS 1991 f 448 / d 455
 BL/AGS 1998 f 462 / d 469
 2007_060
 BL/AGS 1991 f 448 / d 455
