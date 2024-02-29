@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "832.105"
-title: "Arrêté fixant les modalités pour les organes de contrôle des écoles spécialisées relevant du Département de la formation, de la digitalisation et des sports"
+title: "Arrêté fixant les modalités pour les organes de contrôle des écoles spécialisées relevant du Département de la formation, des finances et de la digitalisation"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/225581/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238680/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12163"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ octobre
 2008
 
 Arrêté
-fixant les modalités pour les organes de contrôle
-des écoles spécialisées relevant du Département de
-la formation, de la digitalisation et des sports1)
+fixant les modalités pour les organes de contrôle des
+écoles spécialisées relevant du Département de la
+formation, des finances et de la digitalisation1)
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Département de l'éducation, de la culture et des sports de la République et
 Canton de Neuchâtel,
@@ -32,8 +32,8 @@ adolescents du canton (LESEA), du 22 novembre 19674);
 vu le règlement d’exécution de la loi sur l’aide financière aux établissements
 spécialisés pour enfants et adolescents du canton, du 29 mars 19895);
 vu la loi sur les mesures en faveur des invalides, du 11 décembre 19726);
-vu le règlement d’exécution de la loi sur les mesures en faveur des invalides,
-du 29 mars 19897);
+vu le règlement d’exécution de la loi sur les mesures en faveur des invalides, du
+29 mars 19897);
 sur la proposition du Département de l’éducation, de la culture et des sports et
 du contrôle cantonal des finances,
 décide:
@@ -43,7 +43,7 @@ d’application
 
 Article premier Le présent arrêté règle les exigences en matière de révision
 comptable des écoles spécialisées relevant du Département de la formation,
-de la digitalisation et des sports (ci-après: le département).
+des finances et de la digitalisation (ci-après: le département).
 
 Principe
 
@@ -66,8 +66,8 @@ les directives émises par le département;
 Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N°
-21), avec effet immédiat.
+l'organisation des départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10),
+avec effet au 1er mars 2024
 FO 2008 No 49
 2) RS 221.302
 3) RSN 601.8
@@ -119,8 +119,8 @@ L'organe de révision procède à des sondages:
 a) dans les comptes de charges, par l'examen des pièces justificatives en
 mettant l'accent sur l'emploi économe et judicieux des moyens;
 b) dans les rubriques salariales (y compris les prestations en nature octroyées
-au personnel) et les charges salariales, en vérifiant le respect des normes
-en vigueur, la correspondance des salaires versés avec ceux portés en
+au personnel) et les charges salariales, en vérifiant le respect des normes en
+vigueur, la correspondance des salaires versés avec ceux portés en
 comptes, et en examinant les dossiers individuels;
 c) dans les comptes de revenus, en examinant notamment les bases de
 facturation, l'intégralité et le respect des tarifs (participations facturées selon
@@ -163,8 +163,8 @@ g) signale des éléments éventuels gérés de manière extra-comptable.
 2
 
 L'organe de révision atteste expressément de la conformité de la demande de
-subventions en fonction des comptes et de la législation cantonale applicable.
-Il atteste notamment l'exactitude des annexes suivantes:
+subventions en fonction des comptes et de la législation cantonale applicable. Il
+atteste notamment l'exactitude des annexes suivantes:
 a) la liste nominative des élèves;
 b) la liste des salaires versés;
 c) la liste des salaires déclarés à l'AVS;
@@ -173,16 +173,16 @@ Délai pour la
 remise des
 rapports
 
-Art. 9 L'organe de révision procède chaque année au contrôle des comptes
-de l’établissement; un exemplaire de son rapport est joint à la demande de
+Art. 9 L'organe de révision procède chaque année au contrôle des comptes de
+l’établissement; un exemplaire de son rapport est joint à la demande de
 subventions, laquelle doit être déposée jusqu'au 30 juin suivant l'exercice
 contrôlé.
 
 Refus du rapport
 
 Art. 10 En cas de non-respect de la présente directive, le département peut
-refuser le rapport de révision présenté et exiger qu'il soit corrigé. Cette
-exigence devient une condition au versement de la subvention.
+refuser le rapport de révision présenté et exiger qu'il soit corrigé. Cette exigence
+devient une condition au versement de la subvention.
 
 Responsabilité
 
@@ -191,8 +191,8 @@ l'organe décisionnel de l’établissement.
 
 Entrée en vigueur
 
-Art. 12 1Le présent arrêté entre en vigueur le 1er janvier 2008 et s'applique
-dès la révision des comptes 2008.
+Art. 12 1Le présent arrêté entre en vigueur le 1er janvier 2008 et s'applique dès
+la révision des comptes 2008.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
