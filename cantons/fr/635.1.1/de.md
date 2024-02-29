@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "de"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.1.1/versions/7944/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.1.1/versions/8656/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Handänderungs- und Grundpfandrechtssteuern
 
 (HGStG)
 
-vom 01.05.1996 (Fassung in Kraft getreten am 01.01.2024)
+vom 01.05.1996 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -76,7 +76,7 @@ beschliesst:
 
 ###### Art. 6 Grundstücke
 
-<sup>1</sup> Grundstücke im Sinne dieses Gesetzes sind die in Artikel 655 des Schweizerischen Zivilgesetzbuches umschriebenen Grundstücke.
+<sup>1</sup> Grundstücke im Sinne dieses Gesetzes sind die in Artikel 655 des Schweizerischen Zivilgesetzbuches[^1] umschriebenen Grundstücke.
 
 ###### Art. 7 Immobiliengesellschaften
 
@@ -102,7 +102,7 @@ beschliesst:
 - b) Grundstücksübertragungen an kirchliche Körperschaften und öffentlich-rechtlich anerkannte juristische Personen des Kirchenrechts, soweit die Grundstücke unmittelbar und unwiderruflich für einen religiösen, erzieherischen oder sozialen Zweck bestimmt sind;
 - c) Grundstücksübertragungen an private Institutionen, soweit die Grundstücke unmittelbar und unwiderruflich für einen gemeinnützigen Zweck im Erziehungs-, im Gesundheits- oder im Sozialhilfe- und Sozialvorsorgewesen bestimmt sind und somit die öffentlichen Körperschaften des Kantons bei der Erfüllung ihrer gesetzlichen Aufgaben unterstützt werden;
 - d) Grundstücksübertragungen als Dotation an eine Einrichtung der beruflichen Vorsorge im Sinne der Spezialgesetzgebung, sofern die betreffenden Objekte dauernd und ausschliesslich für Vorsorgezwecke zugunsten des Personals bestimmt sind;
-- e) Grundstücksübertragungen bei einer Umstrukturierung im Sinne der Artikel 20 Abs. 1 und 103 Abs. 1 und 4 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern; die Handänderungssteuern werden erhoben, wenn die Voraussetzungen für eine nachträgliche Besteuerung nach den Artikeln 20 Abs. 2 und 103 Abs. 3 und 5 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern erfüllt sind;
+- e) Grundstücksübertragungen bei einer Umstrukturierung im Sinne der Artikel 20 Abs. 1 und 103 Abs. 1 und 4 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern[^2]; die Handänderungssteuern werden erhoben, wenn die Voraussetzungen für eine nachträgliche Besteuerung nach den Artikeln 20 Abs. 2 und 103 Abs. 3 und 5 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern[^3] erfüllt sind;
 - e<sup>bis</sup>) Grundstücksübertragungen im Sinne von Artikel 4 Bst. e, die Immobiliengesellschaften betreffen, deren Aktiven hauptsächlich aus Grundstücken bestehen, sofern diese Grundstücke ganz oder teilweise dem Handels oder Fabrikationszweck dieser Gesellschaften dienen;
 - f) Grundstücksübertragungen zwischen Verwandten in gerader Linie und zwischen Ehegatten;
 - f1) Grundstücksübertragungen, die einer Teilung zwischen ehemaligen Ehegatten gleichkommen, wenn es dabei um die von einem der geschiedenen Ehegatten bewohnte Wohnung der Familie geht;
@@ -111,7 +111,7 @@ beschliesst:
 - i) die Umwandlung von einer Form von gemeinschaftlichem Grundeigentum in eine andere, sofern die Personen und die Anteile nicht ändern;
 - j) die Umwandlung eines Nutzniessungsrechts in ein gleichwertiges Wohnrecht oder umgekehrt;
 - k) die rechtliche Übertragung von Grundstücken einer Immobiliengesellschaft, wenn und soweit eine weitere Steuererhebung für die natürlichen Personen, die direkt oder indirekt die Beteiligungsrechte innehaben, aufgrund einer bereits erfolgten Erhebung nach Artikel 4 Bst. e wirtschaftlich einer Doppelbesteuerung gleichkäme; ferner sind von der Steuerpflicht befreit die rechtlichen Übertragungen von Grundstücken von einer Immobiliengesellschaft an einen Inhaber von Beteiligungsrechten, dem die Eigenschaft einer natürlichen Person zukommt, im Verhältnis seiner Rechte und im Falle der vollständigen Auflösung der Gesellschaft;
-- l) Grundstücksübertragungen im Zusammenhang mit Bodenverbesserungen, die vom Amt, das nach der Gesetzgebung über die Bodenverbesserungen in diesem Bereich zuständig ist [^1], visiert wurden, sowie Eigentumsübertragungen im Zusammenhang mit katastertechnisch bedingten Grenzbereinigungen von geringer Bedeutung;
+- l) Grundstücksübertragungen im Zusammenhang mit Bodenverbesserungen, die vom gemäss Gesetzgebung für die Bodenverbesserungen zuständigen Amt[^4] visiert wurden, und Eigentumsübertragungen für Grenzvereinfachungen oder -bereinigungen gestützt auf Artikel 28 des Gesetzes vom 24. November 2023 über Geoinformation[^5];
 - m) die in anderen gesetzlichen Bestimmungen ausdrücklich vorgesehenen Fälle.
 
 <sup>2</sup> Die Stellung der eingetragenen Partner entspricht derjenigen der Ehegatten.
@@ -236,15 +236,15 @@ In jedem Fall ist ein Abzug nur für den ersten Anteil am erworbenen gemeinschaf
 <sup>1</sup> Die Vollzugsbehörden sind:
 
 - a) der Staatsrat;
-- b) die für die Handänderungssteuer zuständige Direktion[^2] (die Direktion);
+- b) die für die Handänderungssteuer zuständige Direktion[^6] (die Direktion);
 - c) die Grundbuchämter;
-- d) der mit dem Inkasso beauftragte Dienst[^3].
+- d) der mit dem Inkasso beauftragte Dienst[^7].
 
-<sup>2</sup> Das für die direkten Steuern zuständige Amt[^4] teilt auf Ersuchen die für die Anwendung dieses Gesetzes erforderlichen Elemente mit. Diese Daten können durch ein elektronisches Abrufverfahren zugänglich gemacht werden.
+<sup>2</sup> Das für die direkten Steuern zuständige Amt[^8] teilt auf Ersuchen die für die Anwendung dieses Gesetzes erforderlichen Elemente mit. Diese Daten können durch ein elektronisches Abrufverfahren zugänglich gemacht werden.
 
-<sup>3</sup> Das für die direkten Steuern zuständige Amt meldet den zuständigen Grundbuchämtern von Amtes wegen die ihm zur Kenntnis gelangten Fälle von Aktienübertragungen oder Übertragungen von Gesellschaftsanteilen im Sinne von Artikel 4 Abs. 1 Bst. e sowie die Fälle der nachträglichen Besteuerung nach den Artikeln 20 Abs. 2 und 103 Abs. 3 und 5 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern.
+<sup>3</sup> Das für die direkten Steuern zuständige Amt meldet den zuständigen Grundbuchämtern von Amtes wegen die ihm zur Kenntnis gelangten Fälle von Aktienübertragungen oder Übertragungen von Gesellschaftsanteilen im Sinne von Artikel 4 Abs. 1 Bst. e sowie die Fälle der nachträglichen Besteuerung nach den Artikeln 20 Abs. 2 und 103 Abs. 3 und 5 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern[^9].
 
-<sup>4</sup> Die für die Bau- und Raumplanung zuständige Direktion[^5] teilt dem zuständigen Grundbuchamt von Amtes wegen die von ihr ausgestellten Abbaubewilligungen für die Ausbeutung eines Grundstücks mit.
+<sup>4</sup> Die für die Bau- und Raumplanung zuständige Direktion[^10] teilt dem zuständigen Grundbuchamt von Amtes wegen die von ihr ausgestellten Abbaubewilligungen für die Ausbeutung eines Grundstücks mit.
 
 ###### Art. 25 Befugnisse – Staatsrat
 
@@ -286,7 +286,7 @@ In jedem Fall ist ein Abzug nur für den ersten Anteil am erworbenen gemeinschaf
 
 <sup>2</sup> Bei Grundstücksübertragungen müssen diese Belege schriftliche und mit der Unterschrift der Vertragsparteien oder ihrer Vertreter versehene Angaben über den Betrag sämtlicher vereinbarter Leistungen enthalten.
 
-<sup>3</sup> Die Parteien und ihre Vertreter, die Urkundsperson und die betreffende Gemeinde müssen die von ihnen angeforderten zusätzlichen Angaben nachreichen. Im Übrigen gelten die Artikel 142, 149, 159, 160 und 162 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern.
+<sup>3</sup> Die Parteien und ihre Vertreter, die Urkundsperson und die betreffende Gemeinde müssen die von ihnen angeforderten zusätzlichen Angaben nachreichen. Im Übrigen gelten die Artikel 142, 149, 159, 160 und 162 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern[^11].
 
 <sup>4</sup> Wird der Betrag der vereinbarten Leistungen nicht angegeben oder stimmen die Leistungen offenbar nicht mit dem Verkehrs- oder Realwert überein oder reichen die Grundlagen nicht aus, so können die Grundbuchämter die Steuern nach eigenem Ermessen aufgrund der Angaben, über die sie verfügen, festsetzen; wenn nötig unterbreiten sie den Fall vorgängig einer Schätzungskommission.
 
@@ -366,7 +366,7 @@ In jedem Fall ist ein Abzug nur für den ersten Anteil am erworbenen gemeinschaf
 
 ###### Art. 41 Revision
 
-<sup>1</sup> Rechtskräftige Entscheide können aus den Gründen und nach dem Verfahren nach den Artikeln 188, 189 und 190 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern, die sinngemäss gelten, revidiert werden.
+<sup>1</sup> Rechtskräftige Entscheide können aus den Gründen und nach dem Verfahren nach den Artikeln 188, 189 und 190 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern[^12], die sinngemäss gelten, revidiert werden.
 
 # 7 Steuerbezug
 
@@ -388,7 +388,7 @@ In jedem Fall ist ein Abzug nur für den ersten Anteil am erworbenen gemeinschaf
 
 ###### Art. 44 Sicherung
 
-<sup>1</sup> Die Bezahlung der Steuern, der Zusatzabgabe und der Verzugszinsen wird durch ein gesetzliches Grundpfandrecht sichergestellt (Art. 73 EGZGB).
+<sup>1</sup> Die Bezahlung der Steuern, der Zusatzabgabe und der Verzugszinsen wird durch ein gesetzliches Grundpfandrecht sichergestellt (Art. 73 EGZGB[^13]).
 
 ###### Art. 45 Stundung und Ratenzahlung
 
@@ -420,7 +420,7 @@ In jedem Fall ist ein Abzug nur für den ersten Anteil am erworbenen gemeinschaf
 - b) die Parteien das steuerpflichtige Geschäft rückgängig gemacht haben und der Schuldner den Nachweis erbringt, dass die Voraussetzungen für einen gesetzlichen Nichtigkeits- oder Aufhebungsgrund erfüllt sind;
 - c) der Entscheid, auf Grund dessen die Zahlung erfolgt ist, infolge einer Einsprache, einer Beschwerde oder einer Revision aufgehoben oder abgeändert wird;
 - d) er irrtümlicherweise einen nicht geschuldeten Betrag oder mehr als den geschuldeten Betrag bezahlt hat;
-- e) die Voraussetzungen nach Artikel 86 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs erfüllt sind.
+- e) die Voraussetzungen nach Artikel 86 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs[^14] erfüllt sind.
 
 <sup>2</sup> Eine Rückerstattung wird nicht gewährt, wenn sich herausstellt, dass im Rahmen des steuerpflichtigen Geschäfts vorsätzlich Steuern hinterzogen wurden.
 
@@ -452,7 +452,7 @@ In jedem Fall ist ein Abzug nur für den ersten Anteil am erworbenen gemeinschaf
 
 <sup>1</sup> Mit einer Busse in der Höhe des einfachen bis vierfachen Betrags der hinterzogenen Steuern bestraft wird, wer vorsätzlich oder fahrlässig:
 
-- a) bewirkt, dass eine Veranlagung zu Unrecht unterbleibt, insbesondere indem er ein Geschäft oder das Eintreten eine Bedingung, welche die Steuererhebung begründet, nicht innert der gesetzlichen Frist meldet;
+- a) bewirkt, dass eine Veranlagung zu Unrecht unterbleibt, insbesondere indem er ein Geschäft oder das Eintreten einer Bedingung, welche die Steuererhebung begründet, nicht innert der gesetzlichen Frist meldet;
 - b) bewirkt, dass eine rechtskräftige Veranlagung unvollständig ist;
 - c) eine unrechtmässige Rückerstattung (Art. 48), einen ungerechtfertigten Erlass (Art. 46) oder eine unzulässige Reduktion der Bemessungsgrundlage (Art. 19a) erwirkt.
 
@@ -496,7 +496,7 @@ In jedem Fall ist ein Abzug nur für den ersten Anteil am erworbenen gemeinschaf
 
 <sup>1</sup> Für die strafbaren Handlungen nach Artikel 58 Abs. 1 ist der ordentliche Strafrichter zuständig.
 
-<sup>2</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches und das Justizgesetz gelten unter Vorbehalt der besonderen Bestimmungen in den Artikeln 65 und 66.
+<sup>2</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches[^15] und das Justizgesetz[^16] gelten unter Vorbehalt der besonderen Bestimmungen in den Artikeln 65 und 66.
 
 # 9 Verjährung und Verwirkung
 
@@ -524,7 +524,7 @@ In jedem Fall ist ein Abzug nur für den ersten Anteil am erworbenen gemeinschaf
 
 ###### Art. 64 Steuern und Zusatzabgaben – Stillstand und Unterbrechung der Verjährung
 
-<sup>1</sup> Der Artikel 151 Abs. 2 und 3 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern gilt sinngemäss für den Stillstand und die Unterbrechung der Verjährung.
+<sup>1</sup> Der Artikel 151 Abs. 2 und 3 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern[^17] gilt sinngemäss für den Stillstand und die Unterbrechung der Verjährung.
 
 ###### Art. 65 Widerhandlungen – Recht auf Strafverfolgung
 
@@ -616,7 +616,7 @@ In jedem Fall ist ein Abzug nur für den ersten Anteil am erworbenen gemeinschaf
 
 ###### Art. 78 Inkrafttreten
 
-<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt das Datum des Inkrafttretens.[^6]
+<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt das Datum des Inkrafttretens.[^18]
 
 **Genehmigung**
 
@@ -699,6 +699,7 @@ BL/AGS 1996 f 185 / d 187
 | 06.09.2023 | Art. 53 Abs. 1, b) | eingefügt | 01.01.2024 | 2023_072 |
 | 06.09.2023 | Art. 53 Abs. 1, c) | eingefügt | 01.01.2024 | 2023_072 |
 | 06.09.2023 | Art. 67b | eingefügt | 01.01.2024 | 2023_072 |
+| 24.11.2023 | Art. 9 Abs. 1, l) | geändert | 01.03.2024 | 2023_113 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -721,6 +722,7 @@ BL/AGS 1996 f 185 / d 187
 | Art. 9 Abs. 1, f1) | eingefügt | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 9 Abs. 1, l) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 9 Abs. 1, l) | geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 9 Abs. 1, l) | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 11 | geändert | 08.10.2013 | 01.01.2014 | 2013_084 |
 | Art. 12 | geändert | 18.11.2004 | 01.01.2005 | 2004_140 |
 | Art. 12 | geändert | 08.10.2013 | 01.01.2014 | 2013_084 |
@@ -776,9 +778,21 @@ BL/AGS 1996 f 185 / d 187
 | Art. 67a | eingefügt | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 67b | eingefügt | 06.09.2023 | 01.01.2024 | 2023_072 |
 
-[^1]: Heute: Grangeneuve oder Amt für Wald und Natur.
-[^2]: Heute: Finanzdirektion.
-[^3]: Heute: kantonaler Finanzdienst.
-[^4]: Heute: Kantonale Steuerverwaltung.
-[^5]: Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
-[^6]: Datum des Inkrafttretens: 1. Januar 1997 (StRB 10.09.1996).
+[^1]: SR 210
+[^2]: SGF 631.1
+[^3]: SGF 631.1
+[^4]: Heute: Grangeneuve oder Amt für Wald und Natur.
+[^5]: SGF 214.7.1
+[^6]: Heute: Finanzdirektion.
+[^7]: Heute: kantonaler Finanzdienst.
+[^8]: Heute: Kantonale Steuerverwaltung.
+[^9]: SGF 631.1
+[^10]: Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
+[^11]: SGF 631.1
+[^12]: SGF 631.1
+[^13]: SGF 210.1
+[^14]: SR 281.1
+[^15]: SR 311.0
+[^16]: SGF 130.1
+[^17]: SGF 631.1
+[^18]: Datum des Inkrafttretens: 1. Januar 1997 (StRB 10.09.1996).
