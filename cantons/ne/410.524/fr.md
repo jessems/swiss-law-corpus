@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.524"
 title: "Arrêté concernant le cycle 2 et l’évaluation des apprentissages de l’élève dans les années 5 à 7 de la scolarité obligatoire"
 lang: "fr"
-version: "2022-08-15"
-source: "https://www.lexfind.ch/tolv/222653/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238537/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12454"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Arrêté
 concernant le cycle 2 et l’évaluation des apprentissages
 de l’élève dans les années 5 à 7 de la scolarité obligatoire 1)
 
-Etat en
-août 2022
+Etat au
+1er mars 2024
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19832);
@@ -134,8 +134,8 @@ détermine les disciplines non évaluées dans certaines situations particulièr
 Epreuves de
 référence
 
-Art. 89) 1En fin d'année scolaire, le Département de la formation, de la
-digitalisation et des sports organise des épreuves de référence qui contribuent,
+Art. 89) 1En fin d'année scolaire, le Département de la formation, des finances
+et de la digitalisation (DFFD) organise des épreuves de référence qui
 6)
 
 7)
@@ -155,8 +155,8 @@ attributions et l'organisation des départements et de la chancellerie d'État, 
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
 
 410.524
-entre autres moyens, à mesurer l'acquisition de connaissances et de
-compétences.
+contribuent, entre autres moyens, à mesurer l'acquisition de connaissances et
+de compétences.
 2
 
 Les résultats de l'élève aux épreuves de référence sont introduits dans le
@@ -219,8 +219,8 @@ moins une fois par année, entre les mois de février et de mai, afin de les
 informer, en s'appuyant sur le classeur et le bilan, de l'état de la progression des
 apprentissages de l’élève.
 
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 10) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
 11) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
 12) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
