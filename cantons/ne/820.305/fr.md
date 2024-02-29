@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.305"
 title: "Arrêté permettant l’octroi d’une aide au loyer"
 lang: "fr"
-version: "2023-08-23"
-source: "https://www.lexfind.ch/tolv/232285/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238624/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33818"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté
 permettant l’octroi d’une aide au loyer
 
 État au
-23 août 2023
+1er mars 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur les prestations complémentaires de l’AVS et de l’AI (LPC), du 6
@@ -97,8 +97,8 @@ logement octroie l'aide et procède au versement.
 
 Délégation
 
-Art. 7 1Le Département des finances et de la santé, par son chef, est autorisé
-à signer la convention prévue à l'article 5, alinéa 2.
+Art. 76) 1Le Département de la santé, des régions et des sports, par son chef,
+est autorisé à signer la convention prévue à l'article 5, alinéa 2.
 Il est notamment chargé de l’exécution du présent arrêté.
 
 2
@@ -107,13 +107,22 @@ Entrée en vigueur
 et publication
 
 Art. 8
-2
 
 1
 
 Le présent arrêté entre en vigueur le 1er janvier 2022.
 
+2
+
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+6)
+
 2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
