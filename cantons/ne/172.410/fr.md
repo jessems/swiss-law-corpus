@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "172.410"
 title: "Règlement d'application de la loi sur le fonds d'aide aux communes"
 lang: "fr"
-version: "2023-03-17"
-source: "https://www.lexfind.ch/tolv/230183/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238506/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11193"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'application
 de la loi sur le fonds d'aide aux communes (RALFAC)
 
 Etat au
-17 mars 2023
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le fonds d'aide aux communes (LFAC), du 3 décembre 20011);
@@ -29,9 +29,9 @@ arrête:
 I. Généralités
 Département
 
-Article premier2) Le Département des finances et de la santé (ci-devant: le
-département) est chargé de l'application de la loi sur le fonds d'aide aux
-communes (LFAC), du 3 décembre 2001 (ci-après: la loi).
+Article premier2) Le Département de la formation, des finances et de la
+digitalisation (ci-devant: le département) est chargé de l'application de la loi sur
+le fonds d'aide aux communes (LFAC), du 3 décembre 2001 (ci-après: la loi).
 
 Engagements
 annuels
@@ -66,19 +66,20 @@ d'investissement doit en faire la demande au Conseil d'Etat.
 
 Contenu
 
-Art. 6 1La demande comprend une description détaillée de l'investissement
-pour lequel l'aide est requise.
-
 FO 2003 No 82
 1) RSN 172.41
 2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 3) RSN 171.1
 
 1
 
 172.410
+Art. 6 1La demande comprend une description détaillée de l'investissement
+pour lequel l'aide est requise.
 2
 
 Elle fait en outre état de toutes les subventions ordinaires, prêts ou aides
@@ -144,18 +145,19 @@ Demande et
 formes de l'aide
 
 Art. 12
+
 2
 
 1
 
 Les articles 5 à 7 du présent règlement s'appliquent par analogie.
 
+172.410
+2
+
 L'aide est accordée en principe sous forme d'un subside, le prêt sans intérêt
 intervenant à titre complémentaire.
 
-2
-
-172.410
 IV. Aides d'encouragement
 Aides
 d'encouragement:
@@ -228,11 +230,6 @@ pas les conditions de l'alinéa premier est de 200 francs par habitant.
 Ces montants sont augmentés de 5% si le coefficient fiscal moyen des
 communes concernées est supérieur au coefficient fiscal moyen de l’ensemble
 des communes de 10% ou plus.
-3bis
-
-Ces montants sont diminués de 5% si le coefficient fiscal moyen des
-communes concernées est inférieur au coefficient fiscal moyen de l’ensemble
-des communes de 10% ou plus.
 
 4)
 
@@ -242,6 +239,11 @@ du 15 mars 2023 (FO 2023 N° 11) avec effet dès sa publication à la Feuille of
 3
 
 172.410
+3bis
+
+Ces montants sont diminués de 5% si le coefficient fiscal moyen des
+communes concernées est inférieur au coefficient fiscal moyen de l’ensemble
+des communes de 10% ou plus.
 4
 
 Le chiffre de la population ainsi que le coefficient d'impôt relatif moyen et le
@@ -297,10 +299,6 @@ fusion
 Art. 21 1Dans un premier temps, les communes intéressées présentent au
 Conseil d'Etat un projet de convention selon le modèle défini à l'article 20, signé
 par tous les Conseils communaux.
-2
-
-Sur proposition du département, le Conseil d'Etat rend une décision préalable,
-fixant notamment le montant de l'aide d'encouragement.
 
 5)
 
@@ -317,6 +315,10 @@ officielle
 Teneur selon A du 23 avril 2007 (FO 2007 N° 30)
 
 172.410
+2
+
+Sur proposition du département, le Conseil d'Etat rend une décision préalable,
+fixant notamment le montant de l'aide d'encouragement.
 3
 
 Le projet de convention, éventuellement amendé, est ensuite soumis aux
