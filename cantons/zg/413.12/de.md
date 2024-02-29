@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.12"
 title: "Reglement über die Organisation und den Betrieb der Bildungszentren"
 lang: "de"
-version: "2023-02-24"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.12/versions/2415/show_as_json"
+version: "2024-03-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.12/versions/2536/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20380"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Organisation und den Betrieb der Bildungszentren
 
 (Reglement Bildungszentren)
 
-Vom 19. Dezember 2007 (Stand 24. Februar 2023)
+Vom 19. Dezember 2007 (Stand 1. März 2024)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 
@@ -99,11 +99,11 @@ beschliesst:
 
 <sup>1</sup> Lehrpersonen mit mindestens dem halben ordentlichen Pensum bilden die Lehrerinnen- und Lehrerkonferenz, die von der Rektorin oder vom Rektor geleitet wird. Die Schulleitung kann weitere Lehrpersonen einladen.
 
-<sup>2</sup> Die Konferenz dient der gegenseitigen Information. Sie hat Antragsrecht gegenüber der Schulleitung sowie das Recht, Eingaben an die Kommission zu richten.
+<sup>2</sup> Die Konferenz dient der gegenseitigen Information. Sie hat Antragsrecht gegenüber der Schulleitung sowie das Recht, Eingaben an die Schulkommission Berufsbildung zu richten. \*
 
 <sup>3</sup> Die Konferenz schlägt der Volkswirtschaftsdirektion die Vertreterin oder den Vertreter der Lehrerschaft in der Kommission zur Wahl vor.
 
-<sup>4</sup> Die Konferenz tagt mindestens einmal pro Semester auf Einladung der Rektorin oder des Rektors oder auf Antrag ihrer Mitglieder. Sie ist für ihre Mitglieder obligatorisch und wird in der Regel ausserhalb der Schulzeit durchgeführt.
+<sup>4</sup> Die Konferenz tagt mindestens einmal pro Semester auf Einladung der Rektorin oder des Rektors oder auf Antrag mindestens der Hälfte ihrer Mitglieder. Sie ist für ihre Mitglieder obligatorisch und wird in der Regel ausserhalb der Schulzeit durchgeführt. \*
 
 # 3. Lehrpersonen
 
@@ -116,7 +116,7 @@ beschliesst:
 - a) unterrichten die Lernenden lernzielorientiert. Dazu gehört auch, dass sie den Unterricht bzw. die Bildungsmassnahmen planen, vorbereiten, organisieren, auswerten und dokumentieren;
 - b) informieren, beraten und unterstützen die Lernenden sowie die Schulleitung und arbeiten positiv mit ihnen zusammen;
 - c) dokumentieren die Unterrichtsqualitätsnachweise;
-- d) arbeiten in Teams bei Projekten, bei der Schulentwicklung und bei Lehrabschlussprüfungen mit;
+- d) \* arbeiten in Teams bei Projekten, bei der Schulentwicklung und im Rahmen des Qualifikationsverfahrens mit;
 - e) nehmen an angeordneten Mitarbeitergesprächen, Konferenzen, Sitzungen und Veranstaltungen teil;
 - f) \* bilden sich regelmässig und zielorientiert persönlich, fachlich sowie pädagogisch-didaktisch weiter. Sie nehmen insbesondere an schulinternen und schulexternen Weiterbildungsveranstaltungen teil. Die Weiterbildung hat sich auch an der Arbeits- und Berufswelt zu orientieren. Die Schulleitung kann Lehrpersonen anweisen, bestimmte Kurse zu besuchen.
 
@@ -154,7 +154,7 @@ beschliesst:
 
 ###### § 11 Zeugnis
 
-<sup>1</sup> Berufliche Grundbildung: Zeugnisse über den obligatorischen schulischen Unterricht werden in der Regel pro Semester ausgestellt. Einzelheiten sind in den jeweiligen Bildungsverordnungen geregelt. Das Zeugnis ist vom verantwortlichen Berufsbildner bzw. von der verantwortlichen Berufsbildnerin und – bei Unmündigen – von einer oder einem Erziehungsberechtigten zu unterzeichnen. \*
+<sup>1</sup> Berufliche Grundbildung: Zeugnisse über den obligatorischen schulischen Unterricht werden in der Regel pro Semester ausgestellt. Einzelheiten sind in den jeweiligen Bildungsverordnungen geregelt. Das Zeugnis ist vom verantwortlichen Berufsbildner bzw. von der verantwortlichen Berufsbildnerin und – bei Unmündigen – von einer oder einem Erziehungsberechtigten zu visieren. \*
 
 <sup>2</sup> Berufliche Weiterbildung: Der Zeitpunkt und die Häufigkeit der Abgabe von Zeugnissen und ähnlichen Dokumenten richtet sich nach den Ausbildungskonzepten der betreffenden Angebote.
 
@@ -174,11 +174,7 @@ beschliesst:
 
 <sup>1</sup> Für alle Belange, die in diesem Reglement nicht geregelt sind, findet die kantonale Schulgesetzgebung sinngemäss Anwendung.
 
-###### § 15 Inkrafttreten
-
-<sup>1</sup> Dieses Reglement tritt am 1. Januar 2008 in Kraft.
-
-<sup>2</sup> Das Reglement über die Organisation und den Betrieb der Bildungszentren (Reglement Bildungszentren) vom 3. November 2006[^4] wird aufgehoben.
+###### § 15 \* …
 
 GS 29, 615
 
@@ -205,6 +201,11 @@ GS 29, 615
 | 28.11.2017 | 01.01.2018 | Ingress | geändert | GS 2017/076 |
 | 02.02.2018 | 01.01.2018 | § 10 Abs. 7 | geändert | GS 2018/005 |
 | 15.02.2023 | 24.02.2023 | § 2 Abs. 2 | geändert | GS 2023/012 |
+| 21.02.2024 | 01.03.2024 | § 6 Abs. 2 | geändert | GS 2024/011 |
+| 21.02.2024 | 01.03.2024 | § 6 Abs. 4 | geändert | GS 2024/011 |
+| 21.02.2024 | 01.03.2024 | § 8 Abs. 1, d) | geändert | GS 2024/011 |
+| 21.02.2024 | 01.03.2024 | § 11 Abs. 1 | geändert | GS 2024/011 |
+| 21.02.2024 | 01.03.2024 | § 15 | aufgehoben | GS 2024/011 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -224,13 +225,17 @@ GS 29, 615
 | § 3b | 06.07.2009 | 01.08.2009 | eingefügt | GS 30, 209 |
 | § 3b | 22.12.2011 | 01.01.2012 | aufgehoben | GS 31, 375 |
 | § 4 | 06.07.2009 | 01.08.2009 | totalrevidiert | GS 30, 209 |
+| § 6 Abs. 2 | 21.02.2024 | 01.03.2024 | geändert | GS 2024/011 |
+| § 6 Abs. 4 | 21.02.2024 | 01.03.2024 | geändert | GS 2024/011 |
 | § 7 | 14.04.2014 | 18.04.2014 | aufgehoben | GS 2014/011 |
+| § 8 Abs. 1, d) | 21.02.2024 | 01.03.2024 | geändert | GS 2024/011 |
 | § 8 Abs. 1, f) | 14.04.2014 | 18.04.2014 | geändert | GS 2014/011 |
 | § 10 Abs. 7 | 14.04.2014 | 18.04.2014 | geändert | GS 2014/011 |
 | § 10 Abs. 7 | 02.02.2018 | 01.01.2018 | geändert | GS 2018/005 |
 | § 11 Abs. 1 | 14.04.2014 | 18.04.2014 | geändert | GS 2014/011 |
+| § 11 Abs. 1 | 21.02.2024 | 01.03.2024 | geändert | GS 2024/011 |
+| § 15 | 21.02.2024 | 01.03.2024 | aufgehoben | GS 2024/011 |
 
 [^1]: BGS 413.11
 [^2]: BGS 153.3
 [^3]: SR 412.10
-[^4]: GS 28, 843
