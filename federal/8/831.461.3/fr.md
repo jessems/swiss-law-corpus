@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778"
 title: "Ordonnance du 13 novembre 1985 sur les déductions admises fiscalement pour les cotisations versées à des formes reconnues de prévoyance (OPP 3)"
 short: "OPP 3"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20240101-fr-xml-2.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20240301/fr/xml/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20240301-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les déductions admises fiscalement pour les cotisations vers�
 
 (OPP 3)
 
-du 13 novembre 1985 (État le 1<sup>er</sup> janvier 2024)
+du 13 novembre 1985 (État le 1<sup>er</sup> mars 2024)
 
 Le Conseil fédéral suisse,
 
@@ -127,7 +127,7 @@ Le preneur de prévoyance peut résilier le rapport de prévoyance:
 
 <sup>2</sup> Les fonds placés par une fondation bancaire en son nom auprès d’une banque sont considérés comme des dépôts d’épargne, au sens de la loi du 8 novembre 1934 sur les banques, de chacun des preneurs de prévoyance.
 
-<sup>3</sup> Les art. 49 à 58 de l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2)[^30] s’appliquent par analogie au placement des fonds de la prévoyance liée sous forme d’épargne-titres. Par dérogation, il peut être investi en totalité dans un produit avec garantie du capital ou dans une obligation de débiteurs très solvables.
+<sup>3</sup> Les art. 49 à 58 de l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2)[^30] s’appliquent par analogie au placement des fonds de la prévoyance liée sous forme d’épargne-titres. Par dérogation, il est possible d’investir en totalité dans un produit avec garantie du capital ou dans une obligation de débiteurs très solvables. Les placements dans des *Limited Qualified Investor Funds* ainsi que les placements collectifs de capitaux étrangers qui ne sont soumis à aucune surveillance étrangère ne sont pas autorisés.[^31]
 
 # Section 2 Traitement fiscal
 
@@ -144,11 +144,11 @@ Les salariés et les indépendants peuvent déduire de leur revenu, en matière 
 - a. par année, jusqu’à 8 % du montant-limite supérieur fixé à l’art. 8, al. 1, LPP, s’ils sont affiliés à une institution de prévoyance au sens de l’art. 80 LPP;
 - b. par année, jusqu’à 20 % du revenu provenant d’une activité lucrative, mais au maximum jusqu’à 40 % du montant-limite supérieur fixé à l’art. 8, al. 1, LPP, s’ils ne sont pas affiliés à une institution de prévoyance au sens de l’art. 80 LPP.
 
-<sup>2</sup> Lorsque les deux époux ou les deux partenaires enregistrés exercent une activité lucrative et versent des cotisations à une forme reconnue de prévoyance, ils peuvent prétendre ces déductions pour chacun d’eux.[^31]
+<sup>2</sup> Lorsque les deux époux ou les deux partenaires enregistrés exercent une activité lucrative et versent des cotisations à une forme reconnue de prévoyance, ils peuvent prétendre ces déductions pour chacun d’eux.[^32]
 
-<sup>3</sup> Les cotisations à des formes reconnues de prévoyance peuvent être versées jusqu’à cinq ans au plus après l’âge de référence.[^32]
+<sup>3</sup> Les cotisations à des formes reconnues de prévoyance peuvent être versées jusqu’à cinq ans au plus après l’âge de référence.[^33]
 
-<sup>4</sup> Au cours de l’année civile où il met fin à son activité lucrative, l’assuré peut verser la totalité de la cotisation.[^33]
+<sup>4</sup> Au cours de l’année civile où il met fin à son activité lucrative, l’assuré peut verser la totalité de la cotisation.[^34]
 
 ###### Art. 8 Obligation d’attester
 
@@ -162,11 +162,11 @@ Les établissements d’assurances et les fondations bancaires doivent délivrer
 
 <sup>2</sup> L’art. 6 prend effet le 1<sup>er</sup> janvier 1985.
 
-# Disposition finale de la modification du 21 février 2001[^34]
+# Disposition finale de la modification du 21 février 2001[^35]
 
-Les femmes nées en 1944, 1945 et 1946 peuvent percevoir les prestations de vieillesse au plus tôt six ans avant d’atteindre l’âge ordinaire de la retraite de l’AVS (art. 21, al. 1, LAVS[^35]).
+Les femmes nées en 1944, 1945 et 1946 peuvent percevoir les prestations de vieillesse au plus tôt six ans avant d’atteindre l’âge ordinaire de la retraite de l’AVS (art. 21, al. 1, LAVS[^36]).
 
-# Dispositions transitoires de la modification du 19 septembre 2008[^36]
+# Dispositions transitoires de la modification du 19 septembre 2008[^37]
 
 Le placement des fonds de la prévoyance liée doit être adapté à la présente modification avant le 1<sup>er</sup> janvier 2011.
 
@@ -200,9 +200,10 @@ Le placement des fonds de la prévoyance liée doit être adapté à la présent
 [^28]: Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4651).
 [^29]: RS 952.0
 [^30]: RS 831.441.1
-[^31]: Nouvelle teneur selon le ch. I 4 de l’O du 29 sept. 2006 sur la mise en oeuvre de la L du 18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
-[^32]: Introduit par le ch. I de l’O du 21 fév. 2001 (RO 2001 1068). Nouvelle teneur selon l’annexe ch. 8 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
-[^33]: Introduit par le ch. I de l’O du 21 fév. 2001 (RO 2001 1068). Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5177).
-[^34]: RO 2001 1068
-[^35]: RS 831.10
-[^36]: RO 2008 4651
+[^31]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^32]: Nouvelle teneur selon le ch. I 4 de l’O du 29 sept. 2006 sur la mise en oeuvre de la L du 18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
+[^33]: Introduit par le ch. I de l’O du 21 fév. 2001 (RO 2001 1068). Nouvelle teneur selon l’annexe ch. 8 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^34]: Introduit par le ch. I de l’O du 21 fév. 2001 (RO 2001 1068). Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5177).
+[^35]: RO 2001 1068
+[^36]: RS 831.10
+[^37]: RO 2008 4651
