@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "812.1"
 title: "Gewässergesetz"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224260/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4612"
 format: "pdf"
 ---
 
 812.1
 Loi sur les eaux (LCEaux)
-du 18.12.2009 (version entrée en vigueur le 01.01.2023)
+du 18.12.2009 (version entrée en vigueur le 01.03.2024)
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux) et
@@ -216,6 +216,7 @@ Plan général d'évacuation des eaux (PGEE)
 1
 Chaque commune établit pour son territoire un plan général d'évacuation
 des eaux (art. 5 OEaux) en conformité avec le plan directeur de bassin versant. Elle veille à ce qu'il soit coordonné avec le plan d'aménagement local.
+En outre, elle transmet les données du PGEE au service compétent.
 2
 Le PGEE définit notamment les installations d'évacuation et d'épuration des
 eaux à réaliser et les priorités de mise en œuvre. La commune les reprend
@@ -246,13 +247,14 @@ L'Etat peut ordonner l'assainissement d'installations et d'équipements
 chaque fois que les eaux à évacuer risquent de polluer l'émissaire ou qu'elles
 représentent une charge importante pour les stations centrales vers lesquelles
 elles sont dirigées.
-3
-La procédure est fixée par le règlement d'exécution.
 5
 
 812.1
 
 Eaux – L
+3
+
+La procédure est fixée par le règlement d'exécution.
 
 Art. 15
 Secteurs de protection des eaux – Délimitation
@@ -290,29 +292,33 @@ Art. 18
 Zones de protection des eaux souterraines – Procédure
 1
 La procédure d'approbation des plans d'affectation des zones et de leur réglementation est applicable par analogie au plan et au règlement des zones de
-protection des eaux souterraines.
+protection des eaux souterraines, à l'exception de l'enquête publique au cours
+de laquelle les plans et les règlements des zones de protection des eaux souterraines peuvent être consultés dans le cadastre des restrictions de droit public à la propriété foncière.
 2
-Au terme de la procédure, les zones de protection sont reportées à titre indi catif sur le plan d'affectation des zones.
-Art. 19
-Zones de protection des eaux souterraines – Contrôle
-1
-Le détenteur ou la détentrice de captages d'eaux souterraines ou d'installations d'alimentation artificielle des eaux souterraines s'assure que le plan et le
-règlement des zones de protection des eaux souterraines sont respectés.
-
+Au terme de la procédure, les zones de protection des eaux souterraines sont
+publiées dans le cadastre des restrictions de droit public à la propriété foncière et reportées à titre indicatif sur le plan d'affectation des zones.
 6
 
 812.1
 
 Eaux – L
 
+Art. 19
+Zones de protection des eaux souterraines – Contrôle
+1
+Le détenteur ou la détentrice de captages d'eaux souterraines ou d'installations d'alimentation artificielle des eaux souterraines s'assure que le plan et le
+règlement des zones de protection des eaux souterraines sont respectés.
 Art. 20
 Périmètres de protection des eaux souterraines
 1
 L'Etat établit les plans des périmètres de protection des eaux souterraines
 (art. 21 al. 1 LEaux).
 2
-La procédure d'approbation des plans d'affectation cantonaux selon l'article
-22 LATeC est applicable par analogie. Au terme de la procédure, les périmètres sont reportés à titre indicatif sur le plan d'affectation des zones.
+La procédure d'approbation des plans d'affectation cantonaux selon l'article 22 LATeC est applicable par analogie, sous réserve des dispositions suivantes:
+a) les plans et les règlements des périmètres de protection des eaux souterraines peuvent être consultés dans le cadastre des restrictions de droit
+public à la propriété foncière;
+b) au terme de la procédure, les périmètres de protection des eaux souterraines sont publiés dans le cadastre des restrictions de droit public à la
+propriété foncière.
 3
 Les frais engagés par l'Etat pour l'établissement du plan ainsi que les éventuelles indemnités à verser en cas de restriction du droit de propriété sont à la
 charge des futurs détenteurs ou détentrices de captages d'eaux souterraines ou
@@ -330,6 +336,13 @@ d'exécution. La législation sur la défense incendie et les secours est réser
 2
 L'intervention couvre les atteintes nuisibles au sens de la loi fédérale sur la
 protection des eaux. Elle couvre en outre toutes les atteintes à l'environnement au sens de la loi fédérale sur la protection de l'environnement.
+
+7
+
+812.1
+
+Eaux – L
+
 4
 4.1
 
@@ -348,33 +361,17 @@ Art. 23
 Revitalisation
 1
 Les mesures de revitalisation consistent notamment à:
-a)
-
-laisser libre de toute intervention le tracé encore naturel ou proche de
+a) laisser libre de toute intervention le tracé encore naturel ou proche de
 l'état naturel des cours d'eau;
-
-7
-
-812.1
-
-Eaux – L
-
-b)
-c)
-
-d)
-
-protéger les tronçons de cours d'eau dont le tracé est encore naturel ou
+b) protéger les tronçons de cours d'eau dont le tracé est encore naturel ou
 proche de l'état naturel;
-reconstituer les conditions permettant aux cours d'eau de s'écouler dans
+c) reconstituer les conditions permettant aux cours d'eau de s'écouler dans
 un tracé naturel et de retrouver des biotopes proches de l'état naturel,
 chaque fois que cela est techniquement possible et économiquement
 supportable, notamment par leur remise à ciel ouvert;
-réaménager les rives afin qu'elles puissent, chaque fois que cela est
+d) réaménager les rives afin qu'elles puissent, chaque fois que cela est
 techniquement possible et économiquement supportable, retrouver leurs
-fonctions naturelles, en réservant l'espace minimal nécessaire au cours
-d'eau.
-
+fonctions naturelles, en tenant compte de l'espace réservé aux eaux.
 Art. 24
 Cours d'eau, lacs et rives
 1
@@ -382,34 +379,34 @@ Les cours d'eau, les lacs et leurs rives sont classés en zone protégée au sen
 de la législation sur l'aménagement du territoire par le plan d'affectation des
 zones.
 Art. 25
-Espace minimal nécessaire aux cours d'eau
+Espace réservé aux eaux
 1
-L'espace minimal nécessaire aux cours d'eau sert à la protection contre les
-crues et à la préservation des fonctions écologiques. Il est délimité par l'Etat.
+L'espace réservé aux eaux sert à la protection contre les crues et à la préservation des fonctions écologiques. Il est délimité par l'Etat.
 2
-Si l'espace minimal nécessaire d'un cours d'eau n'est pas délimité, le service
-compétent le détermine localement pour les projets qui lui sont soumis. A défaut d'une telle détermination, l'espace minimal nécessaire est fixé à 20
-mètres à partir de la ligne moyenne des hautes eaux.
+Si l'espace réservé aux eaux n'est pas délimité, le service compétent le détermine localement pour les projets qui lui sont soumis. A défaut d'une telle détermination, l'espace minimal nécessaire est fixé à 20 mètres à partir de la
+ligne moyenne des hautes eaux.
+La distance d'une construction à la limite de l'espace réservé aux eaux est de
+4 mètres au minimum.
 3
-La distance d'une construction à la limite de l'espace minimal nécessaire est
-de 4 mètres au minimum.
-4
-L'espace minimal nécessaire est classé en zone protégée par le plan d'affectation des zones; à défaut, il fait l'objet d'une mesure particulière de protection. La procédure d'approbation des plans d'affectation des zones et de leur
-réglementation est applicable.
-5
-Tout dépôt de matériaux et toute modification du terrain naturel sont interdits dans l'espace minimal nécessaire.
-6
-L'implantation de chemins pédestres ou de dessertes agricoles est possible
-dans l'espace minimal nécessaire.
-7
-Des aménagements extérieurs légers sont permis entre l'espace minimal nécessaire et la distance de construction à la condition que la circulation puisse
-s'y effectuer librement.
 
 8
 
 812.1
 
 Eaux – L
+
+L'espace réservé aux eaux est classé en zone protégée par le plan d'affectation des zones; à défaut, il fait l'objet d'une mesure particulière de protection.
+La procédure d'approbation des plans d'affectation des zones et de leur réglementation est applicable.
+5
+Tout dépôt de matériaux et toute modification du terrain naturel sont interdits dans l'espace réservé aux eaux.
+6
+L'implantation de chemins pédestres ou de dessertes agricoles est possible
+dans l'espace réservé aux eaux.
+7
+Des aménagements extérieurs légers sont permis entre l'espace réservé aux
+eaux et la distance de construction à la condition que la circulation puisse s'y
+effectuer librement.
+4
 
 Art. 26
 Service d'alerte
@@ -440,6 +437,13 @@ Travaux – Procédure
 1
 Les aménagements de cours d'eau sont soumis à la procédure de permis de
 construire.
+
+9
+
+812.1
+
+Eaux – L
+
 Art. 30
 Travaux – Mesures urgentes
 1
@@ -453,25 +457,19 @@ Travaux – Utilisation du fonds d'autrui
 1
 Les propriétaires des fonds riverains et autres personnes intéressées sont tenus de laisser leur fonds disponible, dans la mesure où les travaux l'exigent,
 notamment pour l'acheminement, l'enlèvement et le dépôt provisoire de matériaux.
-9
-
-812.1
-
-Eaux – L
-
+2
 En cas de litige, la Direction statue, après avoir entendu les parties.
+3
 A la fin des travaux, les lieux sont rétablis autant que possible dans leur état
 primitif.
 4
 Les personnes lésées peuvent requérir, dans les six mois dès la fin des travaux sur le fonds concerné, la réparation de leur dommage. A défaut d'entente, l'indemnité est fixée par le ou la juge de l'expropriation.
-2
-3
-
 Art. 32
 Acquisition de terrain – Forme
 1
 Les actes authentiques relatifs aux transferts de propriété nécessaires à
-l'aménagement de cours d'eau peuvent être reçus par un ou une géomètre officiel-le dans les formes prévues par la législation sur la mensuration officielle.
+l'aménagement de cours d'eau peuvent être reçus par un ou une ingénieur-e
+géomètre officiel-le dans les formes prévues par la législation sur la mensuration officielle.
 2
 Les transferts opérés en application du présent article sont exonérés des
 émoluments du registre foncier et des droits de mutation.
@@ -485,6 +483,13 @@ La mention est opérée sur réquisition de la collectivité publique; une copie
 de la convention est jointe à la réquisition.
 3
 La mention est radiée d'office par le conservateur ou la conservatrice au moment de l'inscription du transfert de propriété.
+
+10
+
+812.1
+
+Eaux – L
+
 4.2
 
 Police des eaux
@@ -502,18 +507,8 @@ c) de dégrader les rives et de nuire à la végétation riveraine;
 d) de circuler au moyen d'un véhicule sur la berge ou dans le lit d'un cours
 d'eau lorsque ce fait n'est pas nécessaire à son aménagement ou à son
 entretien;
-
-10
-
-812.1
-
-Eaux – L
-
-e)
-
-d'entraver ou de gêner la navigation et le libre passage sur le domaine
+e) d'entraver ou de gêner la navigation et le libre passage sur le domaine
 public par des travaux ou de quelque façon que ce soit.
-
 Art. 35
 Mesures d'intervention
 1
@@ -536,7 +531,16 @@ L'autorisation est limitée dans le temps. Il n'y a pas de droit à l'extraction
 L'extraction doit être justifiée par un intérêt public majeur, notamment pour:
 a) assurer un écoulement normal des eaux, la protection des terrains riverains, le maintien de bassins d'accumulation ou la sauvegarde de nappes
 phréatiques exploitables;
-b) permettre aux collectivités publiques d'exécuter des travaux d'utilité publique.
+
+11
+
+812.1
+
+Eaux – L
+
+b)
+
+permettre aux collectivités publiques d'exécuter des travaux d'utilité publique.
 4
 L'Etat veille à garantir un régime de charriage équilibré dans les cours d'eau.
 5
@@ -548,13 +552,6 @@ Le Conseil d'Etat fixe la taxe pour l'extraction de matériaux du domaine public
 7
 L'éventuel bénéfice de la vente des matériaux, après déduction des taxes et
 des frais d'extraction, est destiné aux travaux d'aménagement, de revitalisation et d'entretien des cours d'eau prévus par le plan directeur du bassin versant concerné.
-
-11
-
-812.1
-
-Eaux – L
-
 4.3
 
 …
@@ -584,7 +581,16 @@ Tâches du bassin versant
 1
 Les communes du bassin versant financent les tâches suivantes:
 a) l'élaboration du plan directeur de bassin versant;
-b) la constitution des structures nécessaires à la gestion du plan directeur
+
+12
+
+812.1
+
+Eaux – L
+
+b)
+
+la constitution des structures nécessaires à la gestion du plan directeur
 de bassin versant;
 c) la formation de personnel spécialisé chargé de la gestion des eaux (au
 niveau intercommunal, communal ou industriel);
@@ -596,13 +602,6 @@ Elles peuvent créer à cet effet un fonds alimenté par une redevance maximale 
 3
 La redevance est prélevée auprès des consommateurs et consommatrices
 d'eau potable.
-
-12
-
-812.1
-
-Eaux – L
-
 Art. 40
 Taxes communales – Principe
 1
@@ -631,6 +630,13 @@ charge financière excessive.
 4
 Pour les fonds non construits mais raccordables, une charge de préférence,
 correspondant au maximum à 70 % de la taxe de raccordement, est perçue.
+
+13
+
+812.1
+
+Eaux – L
+
 Art. 42
 Taxes communales – Taxe de base annuelle
 1
@@ -642,21 +648,13 @@ b) les coûts pour les installations d'évacuation et d'épuration des eaux
 2
 Pour les installations d'évacuation et d'épuration des eaux existantes, elle est
 calculée en fonction de leur durée de vie et de leur valeur actuelle de remplacement fondées sur le PGEE.
-
-13
-
-812.1
-
-Eaux – L
-
+3
 Pour les installations d'évacuation et d'épuration des eaux à réaliser, elle est
 calculée sur la base de la planification prévue par le PGEE, de manière à permettre une couverture des coûts de construction.
 4
 Elle est destinée exclusivement à couvrir les charges prévues à l'alinéa 1 et
 correspond au moins à 60 % de la somme des valeurs définies aux alinéas 2
 et 3.
-3
-
 Art. 43
 Taxes communales – Taxe d'exploitation
 1
@@ -683,6 +681,13 @@ aux tiers concernés.
 3
 Le coût des travaux prévus à l'article 27 al. 3 et 4 est à la charge de ceux à
 qui en incombe l'exécution.
+
+14
+
+812.1
+
+Eaux – L
+
 Art. 46
 Participation de tiers
 1
@@ -695,13 +700,6 @@ c) sont nécessités par une modification du régime d'écoulement résultant
 d'un terrain, d'une construction ou d'une installation.
 2
 La procédure fixée aux articles 102 et 103 LATeC est applicable par analogie.
-
-14
-
-812.1
-
-Eaux – L
-
 Art. 47
 Subventions: principes
 1
@@ -729,10 +727,18 @@ l'Etat, les décisions sur l'octroi et le montant des subventions sont de la com
 2
 Le Conseil d'Etat peut déléguer à la Direction la compétence d'octroyer des
 subventions jusqu'à 500'000 francs.
-3
+
+15
+
+812.1
+
+Eaux – L
+
 Pour les projets intégrés aux conventions-programmes, le montant de la subvention considéré pour définir les compétences d'octroi comprend la part de
 l'Etat et les montants qu'il reçoit de la Confédération. Pour les projets hors
 conventions-programmes, seul le montant de la subvention de l'Etat est considéré.
+3
+
 Art. 48
 
 Subventions complémentaires – en montagne ou lors de travaux
@@ -742,13 +748,6 @@ Une subvention complémentaire peut être accordée pour les travaux d'aménagem
 a) lorsqu'ils concernent des torrents ou des cours d'eau en montagne;
 b) lorsque les terrains sont acquis et répartis dans le cadre d'un projet
 d'améliorations foncières.
-
-15
-
-812.1
-
-Eaux – L
-
 Art. 49
 
 Subventions complémentaires – pour les travaux de revitalisation
@@ -777,8 +776,16 @@ Travaux urgents
 1
 En cas de force majeure, le Conseil d'Etat peut octroyer une avance de fonds
 pour le financement des travaux urgents.
-2
+
+16
+
+812.1
+
+Eaux – L
+
 Cette aide financière ne doit pas excéder le montant de la subvention cantonale prévisible.
+2
+
 5.3
 
 …
@@ -790,12 +797,6 @@ Art. 53
 Art. 54
 
 …
-
-16
-
-812.1
-
-Eaux – L
 
 6 Exécution
 Art. 55
@@ -813,9 +814,10 @@ chacune.
 La procédure d'avance de frais et de recouvrement est précisée dans le règlement d'exécution.
 5
 Les frais sont calculés sur la base du tarif fixé par le Conseil d'Etat.
-6
 Les frais d'intervention des sapeurs-pompiers sont réglés dans la législation
 sur la défense incendie et les secours.
+6
+
 Art. 56
 Hypothèque légale
 1
@@ -830,6 +832,13 @@ la perception d'émoluments.
 2
 Le tarif des émoluments cantonaux est fixé par le Conseil d'Etat et celui des
 émoluments communaux, par la commune.
+
+17
+
+812.1
+
+Eaux – L
+
 Art. 58
 Accès aux données
 1
@@ -840,13 +849,6 @@ moyen d'une procédure d'appel électronique.
 2
 Le règlement d'exécution précise notamment les données accessibles ainsi
 que les instances chargées de leur transmission.
-
-17
-
-812.1
-
-Eaux – L
-
 Art. 59
 Expropriation
 1
@@ -879,8 +881,17 @@ a) contrevient aux prescriptions des plans et règlements des zones de protectio
 b) n'exécute pas les travaux relatifs aux rives des lacs artificiels (art. 27 al.
 3);
 c) n'exécute pas les travaux nécessités par la présence d'ouvrages ou installations sur les cours d'eau et les lacs (art. 27 al. 4);
-d) enfreint les interdictions de police (art. 34);
-e) extrait sans autorisation des matériaux du domaine public des eaux (art.
+18
+
+812.1
+
+Eaux – L
+
+d)
+e)
+
+enfreint les interdictions de police (art. 34);
+extrait sans autorisation des matériaux du domaine public des eaux (art.
 36 al. 1);
 f)
 contrevient à une décision d'application de la présente loi, à lui ou à elle
@@ -888,16 +899,10 @@ communiquée sous commination des peines prévues par le présent article.
 2
 La poursuite et le jugement des infractions ont lieu conformément à la loi
 sur la justice.
-18
-
-812.1
-
-Eaux – L
 3
-
+Les dispositions pénales fédérales sont réservées.
 8
 
-Les dispositions pénales fédérales sont réservées.
 Dispositions transitoires et finales
 
 Art. 62
@@ -932,6 +937,13 @@ demande de subvention fédérale.
 Les décisions de subventionnement des projets d'aménagement des cours
 d'eau prises sous l'ancien droit restent valables; cependant, les travaux
 doivent se terminer dans les délais fixés par la décision.
+
+19
+
+812.1
+
+Eaux – L
+
 Art. 64
 Entreprises d'endiguement
 1
@@ -941,13 +953,7 @@ Les entreprises d'endiguement qui mènent d'importants travaux d'aménagement se
 3
 Dans tous les cas, les entreprises d'endiguement sont dissoutes de plein droit
 dix ans après l'entrée en vigueur de la présente loi.
-
-19
-
-812.1
-
-Eaux – L
-
+3a
 Après consultation des communes concernées, le Conseil d'Etat peut prolonger l'existence des entreprises d'endiguement pour de justes motifs et pour
 une période limitée. Le Conseil d'Etat peut donner à sa décision un effet rétroactif au 1er janvier 2021.
 4
@@ -955,8 +961,6 @@ Les communes peuvent reprendre ces tâches dans le cadre d'une association
 intercommunale lorsque l'entreprise d'endiguement concernait un périmètre
 intercommunal. Le tableau des taux de contributions de l'entreprise d'endiguement reste valable pour l'association intercommunale. Le règlement fixe
 les modalités concernant les contributions des propriétaires.
-3a
-
 Art. 65
 Modifications – Application du code civil
 1
@@ -978,6 +982,13 @@ Modifications – Pêche
 1
 La loi du 15 mai 1979 sur la pêche (RSF 923.1) est modifiée comme il suit:
 ...
+
+20
+
+812.1
+
+Eaux – L
+
 Art. 69
 Abrogations
 1
@@ -987,13 +998,6 @@ sur la protection des eaux contre la pollution (RSF 812.1);
 b) la loi du 26 novembre 1975 sur l'aménagement des eaux (RSF 743.0.1);
 c) le décret du 4 novembre 1976 relatif à l'application de l'article 42 de la
 loi du 26 novembre 1975 sur l'aménagement des eaux (RSF 743.0.14).
-
-20
-
-812.1
-
-Eaux – L
-
 Art. 70
 Entrée en vigueur et referendum
 1
@@ -1042,6 +1046,22 @@ Elément touché
 14.10.2022
 14.10.2022
 14.10.2022
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
 
 Acte
 Art. 61
@@ -1065,6 +1085,22 @@ Art. 47 al. 3a
 Art. 47 al. 4
 Art. 47a
 Art. 64 al. 3a
+Art. 12 al. 1
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 20 al. 2
+Art. 20 al. 2, a)
+Art. 20 al. 2, b)
+Art. 23 al. 1, d)
+Art. 25
+Art. 25 al. 1
+Art. 25 al. 2
+Art. 25 al. 3
+Art. 25 al. 4
+Art. 25 al. 5
+Art. 25 al. 6
+Art. 25 al. 7
+Art. 32 al. 1
 
 Type de
 modification
@@ -1090,6 +1126,22 @@ introduit
 abrogé
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -1115,30 +1167,30 @@ vigueur
 01.12.2022
 01.12.2022
 01.12.2022
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2011
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.03.2020
-01.12.2022
-01.12.2022
-01.12.2022
-01.12.2022
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2012
+01.03.2024
+01.03.2024
 
 Source (ROF depuis 2002)
 
@@ -1164,13 +1216,67 @@ Source (ROF depuis 2002)
 2022_109
 2022_109
 2022_109
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 12 al. 1
+Art. 18 al. 1
+
+Type de
+modification
+acte de base
+modifié
+modifié
+
+Adoption
+18.12.2009
+24.11.2023
+24.11.2023
+
+22
+
+2010_004
+2023_113
+2023_113
+
+812.1
+
+Eaux – L
+Elément touché
+Art. 18 al. 2
+Art. 20 al. 2
+Art. 20 al. 2, a)
+Art. 20 al. 2, b)
 Art. 21
 Art. 21 al. 1
 Art. 21 al. 2
+Art. 23 al. 1, d)
+Art. 25
+Art. 25 al. 1
+Art. 25 al. 2
+Art. 25 al. 3
+Art. 25 al. 4
+Art. 25 al. 5
+Art. 25 al. 6
+Art. 25 al. 7
+Art. 32 al. 1
 Section 4.3
 Art. 37
 Art. 42 al. 1, a)
@@ -1186,13 +1292,29 @@ Art. 55 al. 1
 Art. 55 al. 3
 Art. 55 al. 6
 Art. 56
+Art. 56
+Art. 61
+Art. 64 al. 3a
 
 Type de
 modification
-acte de base
+modifié
+modifié
+introduit
+introduit
 titre modifié
 modifié
 introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 abrogé
 modifié
@@ -1208,12 +1330,28 @@ modifié
 abrogé
 introduit
 modifié
+modifié
+modifié
+introduit
 
 Adoption
-18.12.2009
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
 26.03.2021
 26.03.2021
 26.03.2021
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
 05.11.2021
 05.11.2021
 04.02.2020
@@ -1229,13 +1367,68 @@ Adoption
 26.03.2021
 26.03.2021
 08.09.2011
+10.02.2012
+31.05.2010
+14.10.2022
 
-22
+23
 
-2010_004
+Entrée en
+vigueur
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.01.2023
+01.01.2023
+01.01.2023
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.01.2023
+01.01.2023
+01.03.2020
+01.12.2022
+01.12.2022
+01.12.2022
+01.12.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2012
+01.01.2013
+01.01.2011
+01.12.2022
+
+Source (ROF depuis 2002)
+2023_113
+2023_113
+2023_113
+2023_113
 2021_044
 2021_044
 2021_044
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
 2021_147
 2021_147
 2020_015
@@ -1251,35 +1444,6 @@ Adoption
 2021_044
 2021_044
 2011_107
-
-812.1
-
-Eaux – L
-Elément touché
-Art. 56
-Art. 61
-Art. 64 al. 3a
-
-Type de
-modification
-modifié
-modifié
-introduit
-
-Adoption
-10.02.2012
-31.05.2010
-14.10.2022
-
-23
-
-Entrée en
-vigueur
-01.01.2013
-01.01.2011
-01.12.2022
-
-Source (ROF depuis 2002)
 2012_016
 2010_066
 2022_109
