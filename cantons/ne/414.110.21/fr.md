@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.21"
 title: "Règlement concernant la filière créateur, créatrice de vêtements CFC à plein temps en trois ans"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/221284/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238565/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12137"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la filière créateur, créatrice de vêtements CFC
 à plein temps en trois ans
 
 État au
-1er août 2022
+1er mars 2024
 
 La conseillère d’État, cheffe du Département de la formation, de la digitalisation
 et des sports,
@@ -342,42 +342,50 @@ l'examen de fin de formation sont fixées dans une directive du pôle.
 Section 6 : Dispositions finales
 Recours
 
-Art. 21 1Les décisions rendues en application du présent règlement, hormis
+Art. 215) 1Les décisions rendues en application du présent règlement, hormis
 celles relatives à l'examen de fin de formation, peuvent faire l'objet d'un recours
 auprès de la ou du directeur général-e du CPNE.
 2
 
 Les décisions prises dans le cadre de l'examen de fin de formation peuvent
-faire l'objet d'un recours auprès du Département de la formation, de la
-digitalisation et des sports.
+faire l'objet d'un recours auprès du Département de la formation, des finances
+et de la digitalisation (DFFD).
 3
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19795),
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19796),
 s'applique pour le surplus.
 Abrogation
 
 Art. 22 Le présent règlement abroge le règlement des études pour la formation
 à plein temps (trois ans, voie CFC, créateur-créatrice de vêtements) de l’Ecole
 d’arts appliqués du Centre interrégional de formation des Montagnes
-neuchâteloises, du 14 février 20076).
+neuchâteloises, du 14 février 20077).
 
 Entrée en vigueur
+5)
 
+6)
+7)
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
+RSN 152.130
+FO 2008 N° 28
+
+5
+
+414.110.21
 Art. 23
+2
 
 1
 
 Le présent règlement entre en vigueur le 1er août 2022.
 
-2
-
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
-6)
-
-RSN 152.130
-FO 2008 N° 28
-
-5
+6
