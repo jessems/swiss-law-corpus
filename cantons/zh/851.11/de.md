@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233732/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236478/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ gesetzes5 unterstellten Heime sind von den Referenten jährlich mindestens einma
 2 Die Sicherheitsdirektion11 meldet dem Bezirksrat die Heime, die
 seiner Aufsicht unterstehen.
 
-1. 1. 24 - 123
+1. 4. 24 - 124
 
 1
 
@@ -134,7 +134,7 @@ ist.
 aufgrund ihrer Ausbildung oder der bisherigen Tätigkeit dafür geeig- Anforderungen
 net sein.
 
-1. 1. 24 - 123
+1. 4. 24 - 124
 
 3
 
@@ -165,10 +165,7 @@ Existenzminimum
 
 § 17. 1 Die wirtschaftliche Hilfe trägt den persönlichen und örtlichen Verhältnissen Rechnung und gewährleistet das soziale Existenzminimum des Hilfesuchenden. Sie bemisst sich nach den Richtlinien
 der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) in
-der ab 1. Januar 2023 geltenden Fassung (einschliesslich der ab diesem
-Datum geltenden Teuerungsanpassung für den Grundbedarf für den
-Lebensunterhalt)*. Vorbehalten bleiben begründete Abweichungen im
-Einzelfall.24
+der ab 1. Januar 2024 geltenden Fassung*. Vorbehalten bleiben begründete Abweichungen im Einzelfall.27
 2 Soweit in Abs. 1 nichts anderes geregelt wird, gelangt die in den
 SKOS-Richtlinien vorgesehene Teuerungsanpassung nicht zur Anwendung.
 3 Die Sicherheitsdirektion11 erlässt Weisungen über die Anwendung
@@ -223,7 +220,7 @@ Weisungen
 Auflagen und Weisungen verbunden werden:
 a. Beratung und Betreuung durch eine geeignete Person oder Stelle
 im Sinne der persönlichen Hilfe,
-1. 1. 24 - 123
+1. 4. 24 - 124
 
 5
 
@@ -314,7 +311,7 @@ b. Erstellung und Zustellung von Kopien des Observationsmaterials.
 § 48 a Abs. 6 des Sozialhilfegesetzes getrennt vom Sozialhilfedossier Vernichtung
 auf.
 
-1. 1. 24 - 123
+1. 4. 24 - 124
 
 7
 
@@ -402,7 +399,7 @@ Heime;
 ligung nachzusuchen.
 Übergangsfrist
 
-1. 1. 24 - 123
+1. 4. 24 - 124
 
 9
 
@@ -483,7 +480,7 @@ Die Gemeinden wenden die geänderten Bestimmungen der SKOSRichtlinien spätesten
 (OS 71, 453)
 Die Gemeinden wenden die geänderten Bestimmungen der SKOSRichtlinien spätestens ab dem 1. Mai 2017 an.
 
-1. 1. 24 - 123
+1. 4. 24 - 124
 
 11
 
@@ -563,6 +560,8 @@ In Kraft seit 1. Januar 2023.
 seit 1. Januar 2024.
 26 Fassung gemäss RRB vom 19. April 2023 (OS 78, 301; ABl 2023-05-05). In Kraft
 seit 1. Januar 2024.
-1. 1. 24 - 123
+27 Fassung gemäss RRB vom 29. November 2023 (OS 79, 52; ABl 2023-12-08).
+In Kraft seit 1. März 2024.
+1. 4. 24 - 124
 
 13
