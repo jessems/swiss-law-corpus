@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.73"
 title: "Règlement interne de la Haute école de gestion de Neuchâtel"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/226081/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238587/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11663"
 format: "pdf"
 ---
@@ -18,13 +18,13 @@ Règlement interne
 de la Haute école de gestion de Neuchâtel
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Département de l'instruction publique et des affaires culturelles de la
 République et Canton de Neuchâtel,
 vu la loi fédérale sur les hautes écoles spécialisées, du 6 octobre 19951);
-vu le concordat créant une Haute école spécialisée de Suisse occidentale, du
-9 janvier 19972);
+vu le concordat créant une Haute école spécialisée de Suisse occidentale, du 9
+janvier 19972);
 vu la loi sur la Haute école neuchâteloise, du 24 mars 19983);
 vu le règlement d'exécution de la loi sur la Haute école neuchâteloise, du 13
 septembre 20004,
@@ -46,12 +46,11 @@ domaine de l'économie et des services, en leur transmettant des savoir,
 savoir-faire et savoir-être fondés scientifiquement, tout en étant proches de
 la pratique et immédiatement utilisables;
 b) d'offrir à des diplômés de hautes écoles insérés dans la vie professionnelle
-des possibilités d'élargir et d'actualiser leurs connaissances et
-compétences;
+des possibilités d'élargir et d'actualiser leurs connaissances et compétences;
 c) de contribuer à la pérennité et au développement du tissu économique, en
-mettant à la disposition d'entreprises et d'organisations, plus
-particulièrement des petites et moyennes entreprises (ci-après: PME) ses
-compétences dans la réalisation de travaux et mandats;
+mettant à la disposition d'entreprises et d'organisations, plus particulièrement
+des petites et moyennes entreprises (ci-après: PME) ses compétences dans
+la réalisation de travaux et mandats;
 d) de développer des relations de collaboration avec des institutions de
 formation et de recherche en Suisse et à l'étranger.
 
@@ -100,10 +99,10 @@ d'enseignement certaines tâches d'ordre pédagogique ou administratif.
 Le Conseil
 consultatif HEG
 
-Art. 5 1L'organe consultatif défini à l'article 20 de la loi sur la HEN est
-constitué du directeur, d'un étudiant par filière, d'un représentant de
-l'Association des enseignants, d'un représentant du corps intermédiaire et d'un
-représentant du personnel technique et administratif.
+Art. 5 1L'organe consultatif défini à l'article 20 de la loi sur la HEN est constitué
+du directeur, d'un étudiant par filière, d'un représentant de l'Association des
+enseignants, d'un représentant du corps intermédiaire et d'un représentant du
+personnel technique et administratif.
 2
 
 Il est présidé par le directeur.
@@ -122,8 +121,8 @@ Conditions
 d'admission
 
 Art. 7 Les conditions d'admission à la HEG sont définies par la législation
-fédérale, les règlements-cadres promulgués par la HES-SO et la
-réglementation HEN.
+fédérale, les règlements-cadres promulgués par la HES-SO et la réglementation
+HEN.
 
 Inscription
 
@@ -142,9 +141,9 @@ L'étudiant est exmatriculé après la réussite des études.
 3
 
 En cas d'interruption des études, l'exmatriculation intervient au terme du
-semestre en cours, pour autant que l'étudiant ait, deux semaines au moins
-avant la fin d'un semestre, informé par écrit la direction de sa décision
-d'interrompre ses études.
+semestre en cours, pour autant que l'étudiant ait, deux semaines au moins avant
+la fin d'un semestre, informé par écrit la direction de sa décision d'interrompre
+ses études.
 Taxes et finances
 d'inscription, de
 cours et
@@ -229,8 +228,8 @@ Travaux
 personnels et
 autres activités
 
-Art. 14 Les travaux personnels et les activités liées à la formation, mais qui
-ne sont pas dispensés sous forme de cours, font partie intégrante des études.
+Art. 14 Les travaux personnels et les activités liées à la formation, mais qui ne
+sont pas dispensés sous forme de cours, font partie intégrante des études.
 2
 
 Des directives en précisent les modalités.
@@ -238,9 +237,9 @@ Des directives en précisent les modalités.
 Droits d'auteur et
 copyright
 
-Art. 15 Les étudiants s'engagent formellement à se conformer aux
-dispositions légales en matière de droit d'auteur et de copyright et le cas
-échéant de confidentialité.
+Art. 15 Les étudiants s'engagent formellement à se conformer aux dispositions
+légales en matière de droit d'auteur et de copyright et le cas échéant de
+confidentialité.
 
 Evaluations,
 Art. 16 1Le règlement de filière définit les modalités d'organisation et les
@@ -251,18 +250,15 @@ crédits.
 
 L'accès aux examens est subordonné à la fréquentation des cours et autres
 manifestations organisées sous l'égide de l'école, ainsi qu'à la remise, dans les
-formes et délais indiqués dans les directives y relatives, des travaux
-personnels.
+formes et délais indiqués dans les directives y relatives, des travaux personnels.
+Travail de diplôme
 
 3
 
 416.73
-Travail de diplôme
-
 Art. 17 Les étudiants effectuent, au terme de leurs études, un travail de
 diplôme, dont la réalisation et la prise en compte sont définis dans le règlement
 de filière, ainsi que dans des directives particulières.
-
 Titres
 
 Art. 18 Les titres délivrés sont conformes à la législation fédérale.
@@ -273,27 +269,27 @@ Etudes postgrades Art. 19
 1
 
 Les études postgrades constituent des filières complètes
-sanctionnées par un titre officiel et destinées à des porteurs d'un titre délivré
-par une haute école ou une école supérieure.
+sanctionnées par un titre officiel et destinées à des porteurs d'un titre délivré par
+une haute école ou une école supérieure.
 2
 
-Leurs modalités d'admission, d'organisation, d'examens et de travail de
-diplôme sont organisées par analogie avec les études au sens du chapitre II
-du présent règlement.
+Leurs modalités d'admission, d'organisation, d'examens et de travail de diplôme
+sont organisées par analogie avec les études au sens du chapitre II du présent
+règlement.
 Cours postgrades
 
 Art. 20 1Les cours postgrades sont destinés à des porteurs d'un titre délivré
 par une haute école ou une école supérieure et sont sanctionnés par un
-certificat. Ils consistent en modules d'enseignement sur des sujets ou
-domaines spécifiques.
+certificat. Ils consistent en modules d'enseignement sur des sujets ou domaines
+spécifiques.
 2
 
 Des modules de cours postgrades peuvent être crédités dans des filières
 d'études postgrades.
 Perfectionnement
 
-Art. 21 La HEG peut organiser, seule ou en collaboration avec d'autres
-hautes écoles, des cours et séminaires de perfectionnement.
+Art. 21 La HEG peut organiser, seule ou en collaboration avec d'autres hautes
+écoles, des cours et séminaires de perfectionnement.
 
 lV. Recherche appliquée et développement
 Activités
@@ -319,25 +315,26 @@ compétences de la HES-SO et d'autres institutions comparables.
 V. Dispositions finales
 Recours
 
-Art. 245) 1Les décisions prises par la direction peuvent faire l'objet d'un
-recours au comité de direction de la HEN; celles prises par le comité de
-direction de la HEN, d'un recours au Département de la formation, de la
-digitalisation et des sports.
+Art. 245) 1Les décisions prises par la direction peuvent faire l'objet d'un recours
+au comité de direction de la HEN; celles prises par le comité de direction de la
+
 5)
 
 4
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 416.73
+HEN, d'un recours au Département de la formation, des finances et de la
+digitalisation.
 2
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19796), est applicable.
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19796),
+est applicable.
 Abrogations
 
 Art. 25 Le présent règlement abroge le règlement général et le règlement de
