@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.100"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/230254/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238869/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16917"
 format: "pdf-layout"
 ---
@@ -92,7 +92,7 @@ Der Regierungsrat bestimmt nach Massgabe des Leitbildes der räumlichen Entwickl
 <sup>1</sup> Das vom Regierungsrat bezeichnete Departement ist befugt, Nutzungspläne mit den zugehörigen Vorschriften zu erlassen für:
 
 - a) schutzwürdige Gebiete und Objekte von mindestens regionaler Bedeutung;
-- b) öffentliche Bauten und Anlagen, die zur Erfüllung wichtiger kantonaler oder regionaler Aufgaben erforderlich sind;
+- b) öffentliche Bauten und Anlagen, die zur Erfüllung wichtiger kantonaler oder regionaler Aufgaben erforderlich sind, ausgenommen Hauptstrassen;
 - c) Materialabbau und Deponien, sofern die Standorte in der Deponieplanung und im kantonalen Richtplan festgesetzt sind.
 
 <sup>2</sup> Mit Zustimmung der Gemeinderäte der betroffenen Gemeinden können Nutzungspläne erlassen werden für:
@@ -118,7 +118,7 @@ Die davon betroffenen Grundeigentümer sind in geeigneter Weise in das Verfahren
 
 ###### § 12[^10] 3. Planungszonen
 
-<sup>1</sup> Das zuständige Departement kann bis zum Erlass oder während der Änderung von kantonalen Nutzungsplänen Planungszonen festlegen, in denen nichts unternommen werden darf, was die Nutzungsplanung erschweren könnte.
+<sup>1</sup> Das zuständige Departement kann bis zum Erlass oder während der Änderung von kantonalen Nutzungsplänen und bis zur Genehmigung von Hauptstrassen Planungszonen festlegen, in denen nichts unternommen werden darf, was die Nutzungsplanung oder die Projektgenehmigung erschweren könnte.
 
 <sup>2</sup> Planungszonen dürfen für längstens drei Jahre bestimmt werden. Die Geltungsdauer kann in begründeten Fällen um höchstens zwei Jahre verlängert werden.
 
@@ -231,7 +231,7 @@ Die davon betroffenen Grundeigentümer sind in geeigneter Weise in das Verfahren
 
 <sup>2</sup> Nach Bedarf enthält er namentlich:
 
-- a) die Bezeichnung der grob zu erschliessenden Baugebiete mit den Anschlussstellen der Groberschliessungsstrassen an das übergeordnete Strassen- netz;
+- a) die Bezeichnung der grob zu erschliessenden Baugebiete mit den Anschlussstellen der Groberschliessungsstrassen an das übergeordnete Strassennetz;
 - b) die Linienführung von Groberschliessungsstrassen, Fuss-, Rad-, Ski- und Schlittelwegen sowie die Lage öffentlicher Plätze (Verkehrsanlagen); dafür können auch Baulinien festgelegt werden;
 - c) Baulinien für den Ausbau bestehender Verkehrsanlagen und die Änderung der Erschliessungsfunktion bestehender Verkehrsanlagen;
 - d) die Linienführung der Leitungen und andere Anlagen für die Versorgung mit Wasser und Energie und für die Abwasserbeseitigung;
@@ -625,7 +625,9 @@ Bauten und Anlagen dürfen nur auf gemäss § 37 Abs. 1 erschlossenen Grundstüc
 
 <sup>2</sup> Bei der Errichtung und bei wesentlichen Erweiterungen von öffentlich zugänglichen Bauten sind die dem Publikum zugänglichen Bereiche so zu gestalten, dass sie für Menschen mit Behinderungen zugänglich und benutzbar sind.
 
-<sup>3</sup> Mehrfamilienhäuser mit sechs und mehr Wohneinheiten und Gebäude mit mehr als 50 Arbeitsplätzen sind so zu gestalten, dass sie den speziellen Bedürfnissen von Menschen mit Behinderungen angepasst werden können. Entstehen dadurch unverhältnismässige Mehrkosten oder überwiegen andere Interessen, so kann auf Vorkehren für Menschen mit Behinderungen ganz oder teilweise verzichtet werden.
+# [^3] Mehrfamilienhäuser mit sechs und mehr Wohneinheiten und Gebäude mit
+
+mehr als 50 Arbeitsplätzen sind so zu gestalten, dass sie den speziellen Bedürfnissen von Menschen mit Behinderungen angepasst werden können. Entstehen dadurch unverhältnismässige Mehrkosten oder überwiegen andere Interessen, so kann auf Vorkehren für Menschen mit Behinderungen ganz oder teilweise verzichtet werden.
 
 ###### § 58 7. Abstellflächen für Motorfahrzeuge
 
@@ -643,7 +645,7 @@ Bauten und Anlagen dürfen nur auf gemäss § 37 Abs. 1 erschlossenen Grundstüc
 
 ###### § 60[^59] b) Mass und Ermittlung
 
-<sup>1</sup> Für Bauten bis und mit 30 m Gebäudehöhe beträgt der Grenzabstand 50% der Gebäudehöhe, mindestens aber 3 m.
+<sup>1</sup> Für Bauten bis und mit 30 m Gebäudehöhe beträgt der Grenzabstand 50 % der Gebäudehöhe, mindestens aber 3 m.
 
 <sup>2</sup> Als Gebäudehöhe gilt das Mass vom ausgemittelten gewachsenen Boden in der Fassadenmitte bis zum Schnittpunkt der Fassade mit der Dachhaut, bei Flachdächern bis zur Oberkante des Dachabschlusses.
 
@@ -886,7 +888,9 @@ Bei Einhaltung des Gebäudeabstandes können die Grenzabstände durch einen Dien
 
 ###### § 87[^84] c) Einstellung von Bauarbeiten; Wiederinstandstellung
 
-<sup>1</sup> Die Bewilligungsbehörde verfügt die Einstellung von Bauarbeiten, die der erteilten Bewilligung widersprechen oder ohne Bewilligung in Angriff genommen worden sind. Einer dagegen erhobenen Beschwerde kommt keine aufschiebende Wirkung zu.
+<sup>1</sup> Die Bewilligungsbehörde verfügt die Einstellung von Bauarbeiten, die der erteilten Bewilligung widersprechen oder ohne Bewilligung in Angriff genommen worden sind. Einer dagegen erhobenen Beschwerde kommt keine aufschiebende
+
+# Wirkung zu.
 
 <sup>2</sup> Die Bewilligungsbehörde verfügt auf Kosten des Bauherrn die Abänderung oder Entfernung von widerrechtlichen Bauten und Anlagen, sofern die Abweichung gegenüber den Bauvorschriften nicht bedeutungslos ist.
 
@@ -914,8 +918,7 @@ Der Kantonsrat kann Vorschriften erlassen über:
 - b) die Landumlegung und die Grenzbereinigung;
 - c) Massnahmen zur Förderung der Energieeffizienz;
 - d) Massnahmen für verkehrsintensive Einrichtungen;
-
-### e) die Förderung, Koordination und Finanzierung der vom Bund mitfinanzierten Verkehrsinfrastrukturen in Agglomerationen.
+- e) die Förderung, Koordination und Finanzierung der vom Bund mitfinanzierten Verkehrsinfrastrukturen in Agglomerationen.
 
 ###### § 91[^87] 2. Vollzug
 
@@ -943,13 +946,15 @@ Der Kantonsrat kann Vorschriften erlassen über:
 
 <sup>2</sup> Die nachstehenden Erlasse werden wie folgt geändert:
 
-### a) Gerichtsordnung vom 10. Mai 1974:[^91]
+- a) Gerichtsordnung vom 10. Mai 1974:[^91]
 
-###### § 94 Abs. 3
+§ 94 Abs. 3
 
 <sup>3</sup> Vorbehalten bleiben Verhandlungen in dringenden Fällen und vorsorgliche Massnahmen, das summarische Verfahren, das Einsprache- und Rechtsmittelverfahren in Planungs-, Bau-, Beitrags- und Enteignungssachen, das öffentliche Beschaffungswesen, das Strafverfahren sowie Verhandlungen und Fristansetzungen im Einvernehmen mit den Parteien.
 
-- b) Kantonale Verordnung zum Bundesgesetz über den Umweltschutz vom 24. Mai 2000:[^92]
+- b) Kantonale Verordnung zum Bundesgesetz über den Umweltschutz vom 24.
+
+Mai 2000:[^92]
 
 § 30 Abs. 1 Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich nach der Verordnung über die Verwaltungsrechtspflege. Das Baubewilligungsverfahren richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
@@ -994,8 +999,7 @@ Der Kantonsrat kann Vorschriften erlassen über:
 
 <sup>3</sup> Im Übrigen findet das Verfahren nach den Bestimmungen der Planungs- und Baugesetzgebung Anwendung.
 
-| § 7a (neu) | Gefahrenkarten |
-|---|---|
+§ 7a (neu) Gefahrenkarten
 
 <sup>1</sup> Gefahrenkarten zeigen, welche Gebiete durch Naturgefahren oder schädliche Einwirkungen erheblich bedroht sind.
 
@@ -1011,7 +1015,7 @@ Der Kantonsrat kann Vorschriften erlassen über:
 
 § 4 Abs. 2 (neu)[^2] Werden zur Förderung der Energieeffizienz bauliche Massnahmen getroffen, die sich auf die Berechnung des Nutzungsmasses auswirken, so werden die dafür erforderlichen Grundflächen gegenüber einer konventionellen Bauweise nicht angerechnet.
 
-- l) Verordnung über die Anmerkung von Sondernutzungsrechten und von öffentlichrechtlichen Eigentumsbeschränkungen im Grundbuch vom 6. Juli 1982:[^101]
+- l) Verordnung über die Anmerkung von Sondernutzungsrechten und von öffentlich-rechtlichen Eigentumsbeschränkungen im Grundbuch vom 6. Juli 1982:[^101]
 
 § 4 Bst. c Auf Anordnung der zuständigen Behörde können im Bereich des öffentlichen Planungs- und Baurechts ohne spezielle Vorschrift als Eigentumsbeschränkungen im Grundbuch angemerkt werden:
 
@@ -1069,16 +1073,16 @@ Der Kantonsrat kann Vorschriften erlassen über:
 
 Für die vom Regierungsrat vor dem 1. Mai 2014 genehmigten Zonenpläne findet das bisherige Recht Anwendung. Die bei Inkrafttreten dieses Gesetzes beim Regierungsrat hängigen Verfahren werden nach altem Recht weitergeführt.
 
-[^1]: GS 17-685 mit Änderungen vom 26. Oktober 1994 (GS 19-10); vom 6. März 1996 (Verordnung über die amtliche Vermessung, GS 19-115); vom 8. Mai 1996 (GS 19-120), vom 16. September 1998 (Geschäftsordnung KR, GS 19-324), vom 15. September 1999 (Strassenverordnung, GS 19-434), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61k), vom 28. März 2007 (Umsetzung NFA, GS 21-121b), vom 19. September 2007 (GS 21-146), vom 16. September 2009 (Energiegesetz, GS 22-77b), vom 18. November 2009 (JV, GS 22-82ae), vom 22. April 2009 (EntG, GS 22-72b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80s), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 31. Mai 2017 (KRB über die Aufhebung des Gesetzes über die Wohnbau- und Eigentumsförderung, GS 25-2a), vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9k), vom 25. Oktober 2017 (GOG, GS 25-10h), vom 14. März 2018 (GS 25-23), vom 23. Oktober 2019 (GS 25-64) und vom 30. März 2022 (GS 26-75).
+[^1]: GS 17-685 mit Änderungen vom 26. Oktober 1994 (GS 19-10); vom 6. März 1996 (Verordnung über die amtliche Vermessung, GS 19-115); vom 8. Mai 1996 (GS 19-120), vom 16. September 1998 (Geschäftsordnung KR, GS 19-324), vom 15. September 1999 (Strassenverordnung, GS 19-434), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61k), vom 28. März 2007 (Umsetzung NFA, GS 21-121b), vom 19. September 2007 (GS 21-146), vom 16. September 2009 (Energiegesetz, GS 22-77b), vom 18. November 2009 (JV, GS 22-82ae), vom 22. April 2009 (EntG, GS 22-72b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80s), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 31. Mai 2017 (KRB über die Aufhebung des Gesetzes über die Wohnbau- und Eigentumsförderung, GS 25-2a), vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9k), vom 25. Oktober 2017 (GOG, GS 25-10h), vom 14. März 2018 (GS 25-23), vom 23. Oktober 2019 (GS 25-64), vom 30. März 2022 (GS 26-75) und vom 22. November 2023 (StraG, GS 27-21a).
 [^2]: Angenommen in der Volksabstimmung vom 6. Dezember 1987 mit 18 900 Ja gegen 15 113 Nein (Abl 1987 1193); Änderungen vom 8. Mai 1996 in der Volksabstimmung vom 1. Dezember 1996 mit 20 121 Ja gegen 10 108 Nein (Abl 1996 1671), vom 28. März 2007 in der Volksabstimmung vom 17. Juni 2007 mit 22 723 Ja gegen 7282 Nein (Abl 2007 1085), vom 19. September 2007 in der Volksabstimmung vom 25. November 2007 mit 22 244 Ja gegen 4 429 Nein (Abl 2007 2188) und vom 31. Mai 2017 in der Volksabstimmung vom 24. September 2017 mit 26 659 Ja gegen 20 654 Nein (Abl 2017 2085).
 [^3]: Abs. 1 in der Fassung vom 8. Mai 1996.
 [^4]: Abs. 3 in der Fassung vom 19. September 2007.
 [^5]: Abs. 2 in der Fassung vom 19. September 2007.
 [^6]: Abs. 3 in der Fassung vom 16. September 1998.
 [^7]: Abs. 2 aufgehoben am 19. September 2007.
-[^8]: Abs. 1 und 2 (neu) in der Fassung vom 19. September 2007; bisherige Abs. 2 und 3 werden zu Abs. 3 und 4; Abs. 1 Bst. c neu eingefügt am 30. März 2022.
+[^8]: Abs. 1 und 2 (neu) in der Fassung vom 19. September 2007; bisherige Abs. 2 und 3 werden zu Abs. 3 und 4; Abs. 1 Bst. c neu eingefügt am 30. März 2022; Abs. 1 Bst. b in der Fassung vom 22. November 2023.
 [^9]: Abs. 3 in der Fassung vom 19. September 2007.
-[^10]: Abs. 2 in der Fassung vom 8. Mai 1996.
+[^10]: Abs. 2 in der Fassung vom 8. Mai 1996; Abs. 1 in der Fassung vom 22. November 2023.
 [^11]: Abs. 2 in der Fassung vom 30. März 2022.
 [^12]: Abs. 2 in der Fassung vom 8. Mai 1996.
 [^13]: Abs. 1 in der Fassung vom 19. September 2007.
@@ -1173,4 +1177,4 @@ Für die vom Regierungsrat vor dem 1. Mai 2014 genehmigten Zonenpläne findet da
 [^102]: SRSZ 172.200.
 [^103]: SRSZ 400.100.
 [^104]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
-[^105]: Am 1. September 1988 in Kraft getreten (GS 17-706); Änderungen vom 26. Oktober 1994 am 1. November 1995 (Abl 1995 1525), vom 6. März 1996 am 1. Juni 1996 (Abl 1996 730), vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 15. September 1999 am 1. Januar 2000 (Abl 2000 76), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 16. September 2009 am 1. April 2010 (Abl 2010 450), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 22. April 2009 am 1. April 2011 (Abl 2010 2648), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 31. Mai 2017 am 1. April 2018 (Abl 2018 498), vom 25. Oktober 2017 am 1. Februar 2018 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, Abl 2018 83), vom 25. Oktober 2017 am 1. Juli 2018 (GOG, Abl 2018 498), vom 14. März 2018 am 1. Juli 2018 (Abl 2018 1491) vom 23. Oktober 2019 am 1. März 2020 (Abl 2020 498) und vom 30. März 2022 am 1. Juli 2022 (Abl 2022 1730) in Kraft getreten.
+[^105]: Am 1. September 1988 in Kraft getreten (GS 17-706); Änderungen vom 26. Oktober 1994 am 1. November 1995 (Abl 1995 1525), vom 6. März 1996 am 1. Juni 1996 (Abl 1996 730), vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 15. September 1999 am 1. Januar 2000 (Abl 2000 76), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 16. September 2009 am 1. April 2010 (Abl 2010 450), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 22. April 2009 am 1. April 2011 (Abl 2010 2648), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 31. Mai 2017 am 1. April 2018 (Abl 2018 498), vom 25. Oktober 2017 am 1. Februar 2018 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, Abl 2018 83), vom 25. Oktober 2017 am 1. Juli 2018 (GOG, Abl 2018 498), vom 14. März 2018 am 1. Juli 2018 (Abl 2018 1491) vom 23. Oktober 2019 am 1. März 2020 (Abl 2020 498), vom 30. März 2022 am 1. Juli 2022 (Abl 2022 1730) und vom 22. November 2023 am 1. März 2024 (Abl 2024 530) in Kraft getreten.
