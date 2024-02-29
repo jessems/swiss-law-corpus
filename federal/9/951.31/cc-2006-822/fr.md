@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/822"
 title: "Loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux (Loi sur les placements collectifs, LPCC)"
 short: "LPCC"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-822-20230101-fr-xml-6.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20240301/fr/xml/fedlex-data-admin-ch-eli-cc-2006-822-20240301-fr-xml-7.xml"
 format: "akn"
 ---
 
 951.31
 
-Loi fédérale <br>sur les placements collectifs de capitaux*
+Loi fédérale <br>sur les placements collectifs de capitaux[^1]*
 
 (Loi sur les placements collectifs, LPCC)
 
-du 23 juin 2006 (État le 1<sup>er</sup> janvier 2023)
+du 23 juin 2006 (État le 1<sup>er</sup> mars 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 98, al. 1 et 2, et 122, al. 1, de la Constitution[^1], <br>vu le message du Conseil fédéral du 23 septembre 2005[^2],
+vu les art. 98, al. 1 et 2, et 122, al. 1, de la Constitution[^2], <br>vu le message du Conseil fédéral du 23 septembre 2005[^3],
 
 arrête:
 
@@ -38,10 +38,10 @@ La présente loi a pour but de protéger les investisseurs et d’assurer la tra
 
 La présente loi s’applique, quelle que soit leur forme juridique:
 
-- a.[^3] aux placements collectifs et aux personnes qui les gardent;
-- b.[^4] aux placements collectifs étrangers qui sont proposés en Suisse;
-- c. à e.[^5] ...
-- f. aux personnes qui représentent en Suisse des placements collectifs étrangers.[^6]
+- a.[^4] aux placements collectifs et aux personnes qui les gardent;
+- b.[^5] aux placements collectifs étrangers qui sont proposés en Suisse;
+- c. à e.[^6] …
+- f. aux personnes qui représentent en Suisse des placements collectifs étrangers.[^7]
 
 <sup>2</sup>
 
@@ -51,23 +51,23 @@ Ne sont pas soumis à la présente loi, notamment:
 - b. les institutions des assurances sociales et les caisses de compensation;
 - c. les corporations et les institutions de droit public;
 - d. les sociétés exerçant une activité commerciale ou industrielle;
-- e.[^7] les sociétés qui rassemblent dans un groupe, sous une direction unique, une ou plusieurs sociétés par le biais d’une majorité de voix ou par d’autres moyens (holdings);
+- e.[^8] les sociétés qui rassemblent dans un groupe, sous une direction unique, une ou plusieurs sociétés par le biais d’une majorité de voix ou par d’autres moyens (holdings);
 - f. les clubs d’investissements lorsque leurs membres sont en mesure de défendre eux-mêmes leurs intérêts;
-- g. les associations et les fondations au sens du code civil[^8];
-- h.[^9] ...
+- g. les associations et les fondations au sens du code civil[^9];
+- h.[^10] …
 
-<sup>2bis</sup> ...[^10]
+<sup>2bis</sup> …[^11]
 
 <sup>3</sup>
 
-Les sociétés d’investissements revêtant la forme d’une société anonyme suisse ne sont pas soumises à la présente loi si elles sont cotées à une bourse suisse ou qu’elles remplissent les conditions suivantes:[^11]
+Les sociétés d’investissements revêtant la forme d’une société anonyme suisse ne sont pas soumises à la présente loi si elles sont cotées à une bourse suisse ou qu’elles remplissent les conditions suivantes:[^12]
 
-- a.[^12] seuls les actionnaires au sens de l’art. 10, al. 3 et 3<sup>ter</sup>, peuvent en détenir des participations;
-- b. leurs actions sont nominatives.[^13]
+- a.[^13] seuls les actionnaires au sens de l’art. 10, al. 3 et 3<sup>ter</sup>, peuvent en détenir des participations;
+- b. leurs actions sont nominatives.[^14]
 
-<sup>4</sup> ...[^14]
+<sup>4</sup> …[^15]
 
-###### Art. 3 à 6[^15]
+###### Art. 3 à 6[^16]
 
 ## Chapitre 2 Placements collectifs
 
@@ -77,15 +77,15 @@ Les sociétés d’investissements revêtant la forme d’une société anonyme 
 
 <sup>2</sup> Les placements collectifs peuvent être ouverts ou fermés.
 
-<sup>3</sup> Le Conseil fédéral peut fixer le nombre minimal d’investisseurs en fonction de la forme juridique et du cercle des destinataires. Il peut autoriser les placements collectifs pour un seul investisseur qualifié (fonds à investisseur unique) au sens de l’art. 10, al. 3, en relation avec l’art. 4, al. 3, let. b, e et f, de la loi fédérale du 15 juin 2018 sur les services financiers (LSFin)[^16].[^17] [^18]
+<sup>3</sup> Le Conseil fédéral peut fixer le nombre minimal d’investisseurs en fonction de la forme juridique et du cercle des destinataires. Il peut autoriser les placements collectifs pour un seul investisseur qualifié (fonds à investisseur unique) au sens de l’art. 10, al. 3, en relation avec l’art. 4, al. 3, let. b, e et f, de la loi fédérale du 15 juin 2018 sur les services financiers (LSFin)[^17].[^18] [^19]
 
-<sup>4</sup> Pour les fonds à investisseur unique la direction et la SICAV peuvent déléguer les décisions en matière de placement à l’investisseur. La FINMA peut libérer celui-ci de l’obligation d’être soumis à une surveillance reconnue au sens des art. 31, al. 3, et 36, al. 3.[^19]
+<sup>4</sup> Pour les fonds à investisseur unique, la direction et la société d’investissement à capital variable (SICAV) peuvent déléguer les décisions en matière de placement à l’investisseur. L’Autorité fédérale de surveillance des marchés financiers (FINMA) peut libérer celui-ci de l’obligation de disposer des autorisations visées à l’art. 14, al. 1, de la loi fédérale du 15 juin 2018 sur les établissements financiers (LEFin)[^20] ou de l’obligation d’être soumis à une surveillance reconnue conformément à l’art. 36, al. 3, de la présente loi.[^21]
 
-<sup>5</sup> Les placements collectifs doivent avoir leur siège et leur administration principale en Suisse.[^20]
+<sup>5</sup> Les placements collectifs doivent avoir leur siège et leur administration principale en Suisse.[^22]
 
 ###### Art. 8 Placements collectifs ouverts
 
-<sup>1</sup> Les placements collectifs ouverts revêtent soit la forme d’un fonds de placement contractuel (art. 25 ss), soit la forme d’une société d’investissement à capital variable (SICAV, art. 36 ss).
+<sup>1</sup> Les placements collectifs ouverts revêtent soit la forme d’un fonds de placement contractuel (art. 25 et suivants), soit la forme d’une SICAV (art. 36 et suivants).[^23]
 
 <sup>2</sup> Les placements collectifs ouverts donnent à l’investisseur un droit direct ou indirect au remboursement de ses parts à la valeur nette d’inventaire à la charge de la fortune collective.
 
@@ -93,11 +93,11 @@ Les sociétés d’investissements revêtant la forme d’une société anonyme 
 
 ###### Art. 9 Placements collectifs fermés
 
-<sup>1</sup> Les placements collectifs fermés revêtent soit la forme de la société en commandite de placements collectifs (art. 98 ss), soit la forme de la société d’investissement à capital fixe (SICAF, art. 110 ss).
+<sup>1</sup> Les placements collectifs fermés revêtent soit la forme d’une société en commandite de placements collectifs (SCmPC; art. 98 à 109), soit la forme d’une société d’investissement à capital fixe (SICAF; art. 110 à 118).[^24]
 
 <sup>2</sup> Les placements collectifs fermés ne donnent à l’investisseur aucun droit, direct ou indirect, au remboursement de ses parts à la valeur nette d’inventaire à la charge de la fortune collective.
 
-<sup>3</sup> La société en commandite de placements collectifs se fonde sur un contrat de société.
+<sup>3</sup> La SCmPC[^25] se fonde sur un contrat de société.
 
 <sup>4</sup> La SICAF se fonde sur des statuts et établit un règlement de placement.
 
@@ -107,20 +107,29 @@ Les sociétés d’investissements revêtant la forme d’une société anonyme 
 
 <sup>2</sup> Les placements collectifs sont ouverts à tous les investisseurs pour autant que la présente loi, le règlement ou les statuts ne restreignent pas le cercle des investisseurs à des investisseurs qualifiés.
 
-<sup>3</sup> Par investisseur qualifié au sens de la présente loi, on entend les clients professionnels au sens de l’art. 4, al. 3 à 5, ou de l’art. 5, al. 1 et 4, LSFin[^21].[^22]
+<sup>3</sup> Par investisseur qualifié au sens de la présente loi, on entend les clients professionnels au sens de l’art. 4, al. 3 à 5, ou de l’art. 5, al. 1 et 4, LSFin[^26].[^27]
 
-<sup>3bis</sup> ...[^23]
+<sup>3bis</sup> …[^28]
 
-<sup>3ter</sup> Sont également considérés comme des investisseurs qualifiés les clients privés à qui un intermédiaire financier au sens de l’art. 4, al. 3, let. a, LSFin ou un intermédiaire financier étranger soumis à une surveillance prudentielle équivalente fournit, dans le cadre de relations de gestion de fortune ou de conseil en placement établies sur le long terme, des services de gestion de fortune ou de conseil en placement au sens de l’art. 3, let. c, ch. 3 et 4, LSFin, à moins qu’ils n’aient déclaré qu’ils ne souhaitaient pas être considérés comme tels. La déclaration doit être effectuée par écrit ou sous toute autre forme permettant d’en établir la preuve par un texte.[^24]
+<sup>3ter</sup>
 
-<sup>4</sup> ...[^25]
+Sont également considérés comme des investisseurs qualifiés les clients privés:
+
+- a.
+  à qui une des personnes énumérées ci-après fournit, dans le cadre de relations de gestion de fortune ou de conseil en placement établies sur le long terme, des services de gestion de fortune ou de conseil en placement au sens de l’art. 3, let. c, ch. 3 et 4, LSFin:
+  - 1. un intermédiaire financier au sens de l’art. 4, al. 3, let. a, LSFin,
+  - 2. un intermédiaire financier étranger soumis à une surveillance prudentielle à l’instar de l’intermédiaire financier visé au ch. 1,
+  - 3. une entreprise d’assurance au sens de la loi du 17 décembre 2004 sur la surveillance des assurances (LSA)[^29], et
+- b. qui n’ont pas déclaré par écrit ou sous toute autre forme permettant d’en établir la preuve par un texte qu’ils ne souhaitaient pas être considérés comme tels.[^30]
+
+<sup>4</sup> …[^31]
 
 <sup>5</sup>
 
-La FINMA peut soustraire totalement ou partiellement à certaines dispositions des lois sur les marchés financiers au sens de l’art. 1, al. 1, de la loi du 22 juin 2007 sur la surveillance des marchés financiers (LFINMA)[^26] les placements collectifs qui sont exclusivement ouverts aux investisseurs qualifiés pour autant que la protection assurée par la présente loi ne soit pas compromise; ces dispositions peuvent notamment porter sur:[^27]
+La FINMA peut soustraire totalement ou partiellement à certaines dispositions des lois sur les marchés financiers au sens de l’art. 1, al. 1, de la loi du 22 juin 2007 sur la surveillance des marchés financiers (LFINMA)[^32] les placements collectifs qui sont exclusivement ouverts aux investisseurs qualifiés pour autant que la protection assurée par la présente loi ne soit pas compromise; ces dispositions peuvent notamment porter sur:[^33]
 
-- a.[^28] ...
-- b.[^29] ...
+- a.[^34] …
+- b.[^35] …
 - c. l’obligation d’établir un rapport semestriel;
 - d. l’obligation d’accorder aux investisseurs le droit de dénoncer le contrat en tout temps;
 - e. l’obligation d’émettre et de racheter les parts contre espèces;
@@ -134,7 +143,7 @@ Les parts sont des créances à l’encontre de la direction au titre de la part
 
 <sup>1</sup> La dénomination des placements collectifs ne doit pas prêter à confusion ou induire en erreur, en particulier quant aux placements effectués.
 
-<sup>2</sup> Les dénominations telles que «fonds de placement», «fonds d’investissement», «société d’investissement à capital variable», «SICAV», «société en commandite de placements collectifs», «SCmPC», «société d’investissement à capital fixe» et «SICAF» ne peuvent être utilisées que pour désigner les placements collectifs soumis à la présente loi.[^30]
+<sup>2</sup> Les dénominations telles que «fonds de placement», «fonds d’investissement», «société d’investissement à capital variable», «SICAV», «société en commandite de placements collectifs», «SCmPC», «société d’investissement à capital fixe», «SICAF», «*Limited Qualified Investor Fund*» ou «L-QIF» ne peuvent être utilisées que pour désigner les placements collectifs soumis à la présente loi.[^36]
 
 ## Chapitre 3 Autorisation et approbation
 
@@ -142,25 +151,27 @@ Les parts sont des créances à l’encontre de la direction au titre de la part
 
 ###### Art. 13 Obligation d’obtenir une autorisation
 
-<sup>1</sup> Quiconque constitue, exploite ou garde un placement collectif doit obtenir une autorisation de la FINMA.[^31]
+<sup>1</sup> Quiconque constitue, exploite ou garde un placement collectif doit obtenir une autorisation de la FINMA.[^37]
 
 <sup>2</sup>
 
 Doivent demander une autorisation:
 
-- a.[^32] ...
+- a.[^38] …
 - b. la SICAV;
-- c. la société en commandite de placements collectifs;
+- c. la SCmPC;
 - d. la SICAF;
-- e.[^33] la banque dépositaire;
-- f. et g.[^34] ...
+- e.[^39] la banque dépositaire;
+- f. et g.[^40] …
 - h. le représentant de placements collectifs étrangers.
 
-<sup>3</sup> Le Conseil fédéral peut libérer de l’obligation d’obtenir une autorisation les représentants soumis à une autorité de surveillance étatique équivalente à la FINMA.[^35]
+<sup>2bis</sup> N’est pas soumis à autorisation un *Limited Qualified Investor Fund* (L-QIF) revêtant la forme d’une SICAV ou d’une SCmPC.[^41]
 
-<sup>4</sup> ...[^36]
+<sup>3</sup> Le Conseil fédéral peut libérer de l’obligation d’obtenir une autorisation les représentants soumis à une autorité de surveillance étatique équivalente à la FINMA.[^42]
 
-<sup>5</sup> Les personnes mentionnées à l’al. 2, let. b à d, ne peuvent s’inscrire au registre du commerce qu’une fois en possession de l’autorisation de la FINMA.[^37]
+<sup>4</sup> …[^43]
+
+<sup>5</sup> Les personnes mentionnées à l’al. 2, let. b à d, ne peuvent s’inscrire au registre du commerce qu’une fois en possession de l’autorisation de la FINMA.[^44]
 
 ###### Art. 14 Conditions d’autorisation
 
@@ -168,18 +179,18 @@ Doivent demander une autorisation:
 
 L’autorisation est accordée, lorsque:
 
-- a.[^38] les personnes visées à l’art. 13, al. 2, et les personnes chargées de l’administration et de la gestion offrent toutes les garanties d’une activité irréprochable;
-- a<sup>bis</sup>.[^39] les personnes chargées de l’administration et de la gestion jouissent d’une bonne réputation et disposent des qualifications professionnelles requises par la fonction;
+- a.[^45] les personnes visées à l’art. 13, al. 2, et les personnes chargées de l’administration et de la gestion offrent toutes les garanties d’une activité irréprochable;
+- a<sup>bis</sup>.[^46] les personnes chargées de l’administration et de la gestion jouissent d’une bonne réputation et disposent des qualifications professionnelles requises par la fonction;
 - b. les personnes détenant une participation qualifiée jouissent d’une bonne réputation et leur influence n’est pas de nature à s’exercer au détriment d’une gestion prudente et saine;
 - c. les directives internes et une organisation appropriée garantissent l’exécution des obligations découlant de la présente loi;
 - d. les garanties financières sont suffisantes;
 - e. les autres conditions d’autorisation prévues par la présente loi sont remplies.
 
-<sup>1bis</sup> Le Conseil fédéral peut prévoir des prétentions en capital plus élevées que celles que prévues par le code des obligations[^40] [^41] lorsqu’il s’agit d’exigences en capital relatives à des garanties financières.[^42]
+<sup>1bis</sup> Le Conseil fédéral peut prévoir des prétentions en capital plus élevées que celles que prévues par le code des obligations[^47] [^48] lorsqu’il s’agit d’exigences en capital relatives à des garanties financières.[^49]
 
-<sup>1ter</sup> Le Conseil fédéral peut fixer des conditions d’autorisation supplémentaires si cela correspond aux normes internationales reconnues.[^43]
+<sup>1ter</sup> Le Conseil fédéral peut fixer des conditions d’autorisation supplémentaires si cela correspond aux normes internationales reconnues.[^50]
 
-<sup>2</sup> ...[^44]
+<sup>2</sup> …[^51]
 
 <sup>3</sup>
 
@@ -187,7 +198,7 @@ Sont réputées détenir une participation qualifiée, pour autant qu’elles d�
 
 - a. toute personne physique ou morale;
 - b. toute société en commandite ou en nom collectif;
-- c. les personnes ayant des intérêts économiques communs, lorsqu’elles atteignent ensemble ce taux minimal.[^45]
+- c. les personnes ayant des intérêts économiques communs, lorsqu’elles atteignent ensemble ce taux minimal.[^52]
 
 ###### Art. 15 Obligation d’obtenir une approbation
 
@@ -197,11 +208,13 @@ Les documents suivants sont soumis à l’approbation de la FINMA:
 
 - a. le contrat de placement collectif des fonds de placement (art. 25);
 - b. les statuts et le règlement de placement des SICAV;
-- c. le contrat de société des sociétés en commandite de placements collectifs;
+- c. le contrat de SCmPC;
 - d. les statuts et le règlement de placement des SICAF;
-- e.[^46] les documents correspondants des placements collectifs étrangers proposés à des investisseurs non qualifiés.
+- e.[^53] les documents correspondants des placements collectifs étrangers proposés à des investisseurs non qualifiés.
 
-<sup>2</sup> Lorsque le fonds de placement ou la SICAV est un placement collectif ouvert composé de compartiments (art. 92 ss), une approbation doit être demandée pour chaque compartiment ou catégorie d’actions.[^47]
+<sup>2</sup> Lorsque le fonds de placement ou la SICAV est un placement collectif ouvert composé de compartiments (art. 92 ss), une approbation doit être demandée pour chaque compartiment ou catégorie d’actions.[^54]
+
+<sup>3</sup> Les documents relatifs à un L-QIF et leurs modifications ne sont pas soumis aux approbations visées aux al. 1 et 2.[^55]
 
 ###### Art. 16 Modification des conditions
 
@@ -211,51 +224,51 @@ En cas de modification ultérieure des conditions en vigueur lors de l’octroi 
 
 Le Conseil fédéral peut prévoir une procédure simplifiée d’autorisation et d’approbation pour les placements collectifs.
 
-### Section 2 ...
+### Section 2 …
 
-###### Art. 18 à 18c[^48]
+###### Art. 18 à 18c[^56]
 
-### Section 3 ...
+### Section 3 …
 
-###### Art. 19[^49]
+###### Art. 19[^57]
 
-## Chapitre 4 Protection des intérêts des investisseurs[^50]
+## Chapitre 4 Protection des intérêts des investisseurs[^58]
 
 ###### Art. 20 Principes
 
 <sup>1</sup>
 
-Les personnes qui administrent, gardent ou représentent des placements collectifs de capitaux ainsi que leurs mandataires doivent notamment satisfaire aux devoirs suivants:[^51]
+Les personnes qui administrent, gardent ou représentent des placements collectifs de capitaux ainsi que leurs mandataires doivent notamment satisfaire aux devoirs suivants:[^59]
 
-- a.[^52] devoir de loyauté: ils agissent de manière indépendante et exclusivement dans l’intérêt des investisseurs;
+- a.[^60] devoir de loyauté: ils agissent de manière indépendante et exclusivement dans l’intérêt des investisseurs;
 - b. devoir de diligence: ils prennent les mesures organisationnelles nécessaires à l’exercice d’une activité irréprochable;
-- c.[^53] devoir d’information: ils rendent compte sur les placements collectifs qu’ils administrent, gardent ou représentent et ils communiquent tous les honoraires et frais imputés directement ou indirectement aux investisseurs ainsi que les rémunérations de la part de tiers, en particulier les provisions, rabais et autres avantages pécuniaires.
+- c.[^61] devoir d’information: ils rendent compte sur les placements collectifs qu’ils administrent, gardent ou représentent et ils communiquent tous les honoraires et frais imputés directement ou indirectement aux investisseurs ainsi que les rémunérations de la part de tiers, en particulier les provisions, rabais et autres avantages pécuniaires.
 
-<sup>2</sup> ...[^54]
+<sup>2</sup> …[^62]
 
-<sup>3</sup> Les personnes qui administrent, gardent ou représentent des placements collectifs de capitaux et leurs mandataires prennent toutes les mesures nécessaires à l’accomplissement de ces devoirs pour l’ensemble de leurs activités.[^55]
+<sup>3</sup> Les personnes qui administrent, gardent ou représentent des placements collectifs de capitaux et leurs mandataires prennent toutes les mesures nécessaires à l’accomplissement de ces devoirs pour l’ensemble de leurs activités.[^63]
 
 ###### Art. 21 Placement de la fortune
 
-<sup>1</sup> Les personnes qui administrent, gardent ou représentent des placements collectifs de capitaux ainsi que leurs mandataires appliquent une politique de placement qui respecte de façon permanente les caractéristiques d’investissement fixées dans les documents afférents à chaque placement collectif.[^56]
+<sup>1</sup> Les personnes qui administrent, gardent ou représentent des placements collectifs de capitaux ainsi que leurs mandataires appliquent une politique de placement qui respecte de façon permanente les caractéristiques d’investissement fixées dans les documents afférents à chaque placement collectif.[^64]
 
-<sup>2</sup> Lors de l’acquisition ou de l’aliénation d’avoirs ou de droits, ils ne peuvent recevoir, pour leur compte ou pour celui de tiers, que les rétributions prévues dans les documents. Les rémunérations visées à l’art. 26 LSFin[^57] doivent être créditées au placement collectif.[^58]
+<sup>2</sup> Lors de l’acquisition ou de l’aliénation d’avoirs ou de droits, ils ne peuvent recevoir, pour leur compte ou pour celui de tiers, que les rétributions prévues dans les documents. Les rémunérations visées à l’art. 26 LSFin[^65] doivent être créditées au placement collectif.[^66]
 
 <sup>3</sup> Ils ne peuvent acquérir ou céder des placements pour leur propre compte qu’au prix du marché.
 
-###### Art. 22[^59]
+###### Art. 22[^67]
 
 ###### Art. 23 Exercice des droits attachés à la qualité de sociétaire ou de créancier
 
 <sup>1</sup> Les droits attachés à la qualité de sociétaire ou de créancier doivent être exercés, dans le cadre des placements, de manière indépendante et exclusivement dans l’intérêt des investisseurs.
 
-<sup>2</sup> L’art. 685*d*, al. 2, du code des obligations[^60] ne s’applique pas aux fonds de placement.
+<sup>2</sup> L’art. 685*d*, al. 2, du code des obligations[^68] ne s’applique pas aux fonds de placement.
 
 <sup>3</sup> Si une direction gère plusieurs fonds de placement, le montant de la participation est calculé pour chaque fonds de placement en fonction de la limite en pour-cent au sens de l’art. 685*d*, al. 1, du code des obligations.
 
 <sup>4</sup> L’al. 3 s’applique également à chaque compartiment d’un placement collectif ouvert au sens des art. 92 ss.
 
-###### Art. 24[^61]
+###### Art. 24[^69]
 
 # Titre 2 Placements collectifs ouverts
 
@@ -284,7 +297,7 @@ Le fonds de placement contractuel (fonds de placement) est fondé sur un contrat
 
 <sup>2</sup> Le contrat de fonds de placement établit les droits et obligations des investisseurs, de la direction et de la banque dépositaire.
 
-<sup>3</sup> Le Conseil fédéral fixe le contenu minimal du contrat de fonds de placement.[^62]
+<sup>3</sup> Le Conseil fédéral fixe le contenu minimal du contrat de fonds de placement.[^70]
 
 ###### Art. 27 Modification du contrat de fonds de placement
 
@@ -292,19 +305,19 @@ Le fonds de placement contractuel (fonds de placement) est fondé sur un contrat
 
 <sup>2</sup> Lorsque la direction modifie le contrat, elle publie à l’avance un résumé des modifications principales, en indiquant les adresses auxquelles le texte intégral des modifications peut être obtenu gratuitement.
 
-<sup>3</sup> Les investisseurs doivent être informés de la possibilité de faire valoir des objections auprès de la FINMA dans les 30 jours qui suivent la publication. La procédure est réglée par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^63]. Les investisseurs doivent en outre être informés du fait qu’ils peuvent demander le paiement de leurs parts en espèces dans le respect des délais contractuels ou réglementaires.[^64]
+<sup>3</sup> Les investisseurs doivent être informés de la possibilité de faire valoir des objections auprès de la FINMA dans les 30 jours qui suivent la publication. La procédure est réglée par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^71]. Les investisseurs doivent en outre être informés du fait qu’ils peuvent demander le paiement de leurs parts en espèces dans le respect des délais contractuels ou réglementaires.[^72]
 
 <sup>4</sup> La FINMA publie sa décision dans les organes de publication prévus.
 
-### Section 3 ...
+### Section 3 …
 
-###### Art. 28 à 35[^65]
+###### Art. 28 à 35[^73]
 
 ## Chapitre 2 Société d’investissement à capital variable (SICAV)
 
 ### Section 1 Dispositions générales
 
-###### Art. 36 Définition et tâches[^66]
+###### Art. 36 Définition et tâches[^74]
 
 <sup>1</sup>
 
@@ -317,21 +330,21 @@ La société d’investissement à capital variable (SICAV) est une société:
 
 <sup>2</sup> La SICAV doit disposer d’une fortune minimale. Le Conseil fédéral fixe le montant de la fortune minimale et le délai dans lequel ce montant doit être constitué.
 
-<sup>3</sup> La SICAV ne peut déléguer les décisions en matière de placements qu’à des personnes disposant de l’autorisation requise pour cette activité. Les art. 14 et 35 de la loi fédérale du 15 juin 2018 sur les établissements financiers (LEFin)[^67] s’appliquent par analogie.[^68]
+<sup>3</sup> La SICAV ne peut déléguer les décisions en matière de placements qu’à des personnes disposant de l’autorisation requise pour cette activité. Les art. 14 et 35 LEFin[^75] s’appliquent par analogie.[^76] [^77]
 
 ###### Art. 37 Fondation
 
-<sup>1</sup> Les dispositions du code des obligations[^69] régissant la fondation de la société anonyme s’appliquent à la fondation de la SICAV à l’exception des dispositions sur les apports en nature, les reprises de biens et les avantages particuliers.
+<sup>1</sup> Les dispositions du code des obligations[^78] régissant la fondation de la société anonyme s’appliquent à la fondation de la SICAV à l’exception des dispositions sur les apports en nature, les reprises de biens et les avantages particuliers.
 
-<sup>2</sup> Le Conseil fédéral fixe l’apport minimal requis au moment de la fondation d’une SICAV.[^70]
+<sup>2</sup> Le Conseil fédéral fixe l’apport minimal requis au moment de la fondation d’une SICAV.[^79]
 
-<sup>3</sup> ...[^71]
+<sup>3</sup> …[^80]
 
 ###### Art. 38 Raison de commerce
 
 <sup>1</sup> La raison de commerce doit contenir la désignation de la forme juridique ou son abréviation (SICAV).
 
-<sup>2</sup> Au surplus, les dispositions du code des obligations[^72] sur la raison de commerce de la société anonyme sont applicables.
+<sup>2</sup> Au surplus, les dispositions du code des obligations[^81] sur la raison de commerce de la société anonyme sont applicables.
 
 ###### Art. 39 Fonds propres
 
@@ -355,7 +368,7 @@ La société d’investissement à capital variable (SICAV) est une société:
 
 <sup>1</sup> Les actionnaires entrepreneurs fournissent l’apport minimal requis pour la fondation de la SICAV.
 
-<sup>2</sup> Ils décident de dissoudre la SICAV et ses compartiments lorsque les conditions prévues à l’art. 96, al. 2 et 3, sont remplies.[^73]
+<sup>2</sup> Ils décident de dissoudre la SICAV et ses compartiments lorsque les conditions prévues à l’art. 96, al. 2 et 3, sont remplies.[^82]
 
 <sup>3</sup> Au surplus, les dispositions relatives aux droits des actionnaires (art. 46 ss) sont applicables.
 
@@ -391,14 +404,14 @@ Ne sont valables qu’à la condition de figurer dans les statuts, les dispositi
 - a. la durée de la société;
 - b. la limitation du cercle des actionnaires à des investisseurs qualifiés et la limitation de la transmissibilité des actions en découlant (art. 40, al. 3);
 - c. les catégories d’actions et les droits qui leur sont attachés;
-- d. la délégation de la direction des affaires et de la représentation ainsi que les modalités de cette délégation (art. 51);
+- d.[^83] la délégation de la gestion et de la représentation ainsi que les modalités de cette délégation (art. 51);
 - e. le vote par correspondance.
 
 ###### Art. 44 Règlement de placement
 
 La SICAV établit un règlement de placement. Pour autant que la loi ou les statuts n’en disposent pas autrement, le contenu se fonde sur les dispositions du contrat régissant les fonds de placement.
 
-###### Art. 44a[^74] Banque dépositaire
+###### Art. 44a[^84] Banque dépositaire
 
 <sup>1</sup> La SICAV doit avoir une banque dépositaire au sens des art. 72 à 74.
 
@@ -410,11 +423,11 @@ La FINMA peut, pour de justes motifs, autoriser des dérogations à cette obliga
 - b. un ou plusieurs établissements soumis à une surveillance équivalente effectuent les transactions liées aux opérations et sont spécialisés dans ces transactions (courtier principal) (*Prime Broker*);
 - c. il est garanti que les courtiers principaux ou les autorités de surveillance étrangères responsables des courtiers principaux fournissent à la FINMA tout renseignement et document utile à l’exécution de sa tâche.
 
-###### Art. 45[^75] Relation avec la loi sur l’infrastructure des marchés financiers
+###### Art. 45[^85] Relation avec la loi sur l’infrastructure des marchés financiers
 
-Les dispositions concernant les offres publiques d’acquisition (art. 125 à 141 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers[^76]) ne sont pas applicables à la SICAV.
+Les dispositions concernant les offres publiques d’acquisition (art. 125 à 141 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers[^86]) ne sont pas applicables à la SICAV.
 
-### Section 2 Droits et obligations des actionnaires[^77]
+### Section 2 Droits et obligations des actionnaires[^87]
 
 ###### Art. 46 Droits sociaux
 
@@ -422,17 +435,17 @@ Les dispositions concernant les offres publiques d’acquisition (art. 125 à 14
 
 <sup>2</sup> L’actionnaire peut représenter lui-même ses actions à l’assemblée générale ou les faire représenter par un tiers. Pour autant que les statuts n’en disposent pas autrement, ce dernier ne doit pas avoir la qualité d’actionnaire.
 
-<sup>3</sup> La SICAV tient un registre des actionnaires entrepreneurs, dans lequel sont inscrits leur nom et adresse. Par ailleurs, elle tient une liste des ayants droit économiques des actions d’actionnaires entrepreneurs selon l’art. 697*l* du code des obligations[^78].[^79]
+<sup>3</sup> La SICAV tient un registre des actionnaires entrepreneurs, dans lequel sont inscrits leur nom et adresse. Par ailleurs, elle tient une liste des ayants droit économiques des actions d’actionnaires entrepreneurs selon l’art. 697*l* du code des obligations[^88].[^89]
 
-<sup>4</sup> Les statuts peuvent prévoir pour les actionnaires entrepreneurs et les actionnaires investisseurs de SICAV autogérées ou à gestion externe le droit à au moins un siège dans le conseil d’administration.[^80]
+<sup>4</sup> Les statuts peuvent prévoir pour les actionnaires entrepreneurs et les actionnaires investisseurs de SICAV autogérées ou à gestion externe le droit à au moins un siège dans le conseil d’administration.[^90]
 
-###### Art. 46a[^81] Obligation d’annoncer des actionnaires entrepreneurs
+###### Art. 46a[^91] Obligation d’annoncer des actionnaires entrepreneurs
 
-<sup>1</sup> Les actionnaires entrepreneurs dont les actions ne sont pas cotées en bourse sont soumis à l’obligation d’annoncer prévue à l’art. 697*j* du code des obligations[^82].
+<sup>1</sup> Les actionnaires entrepreneurs dont les actions ne sont pas cotées en bourse sont soumis à l’obligation d’annoncer prévue à l’art. 697*j* du code des obligations[^92].
 
 <sup>2</sup> Les conséquences du non-respect de l’obligation d’annoncer sont réglées à l’art. 697*m* du code des obligations.
 
-###### Art. 47[^83] Droit de vote
+###### Art. 47[^93] Droit de vote
 
 <sup>1</sup> Chaque action donne droit à une voix.
 
@@ -440,7 +453,7 @@ Les dispositions concernant les offres publiques d’acquisition (art. 125 à 14
 
 ###### Art. 48 Droits de contrôle
 
-Les dispositions du code des obligations[^84] sur le droit de contrôle de l’actionnaire sont applicables aux droits de contrôle, pour autant que la présente loi n’en dispose pas autrement.
+Les dispositions du code des obligations[^94] sur le droit de contrôle de l’actionnaire sont applicables aux droits de contrôle, pour autant que la présente loi n’en dispose pas autrement.
 
 ###### Art. 49 Autres droits
 
@@ -454,21 +467,21 @@ Au surplus, les art. 78 ss sont applicables.
 
 <sup>2</sup> L’assemblée générale a lieu chaque année dans les quatre mois qui suivent la clôture de l’exercice.
 
-<sup>3</sup> Dans la mesure où le Conseil fédéral n’en dispose pas autrement, les dispositions du code des obligations[^85] concernant l’assemblée générale de la société anonyme sont par ailleurs applicables.[^86]
+<sup>3</sup> Dans la mesure où le Conseil fédéral n’en dispose pas autrement, les dispositions du code des obligations[^95] concernant l’assemblée générale de la société anonyme sont par ailleurs applicables.[^96]
 
 ###### Art. 51 Conseil d’administration
 
 <sup>1</sup> Le conseil d’administration se compose de trois membres au moins et de sept membres au plus.
 
-<sup>2</sup> Les statuts peuvent autoriser le conseil d’administration à déléguer la direction des affaires ou la représentation à certains de ses membres ou à des tiers, entièrement ou partiellement, conformément à son règlement d’organisation.
+<sup>2</sup> Les statuts peuvent autoriser le conseil d’administration à déléguer la gestion ou la représentation à certains de ses membres ou à des tiers, entièrement ou partiellement, conformément à son règlement d’organisation.[^97]
 
 <sup>3</sup> Les personnes à la tête de la SICAV doivent être indépendantes de la banque dépositaire et réciproquement.
 
-<sup>4</sup> Le conseil d’administration remplit les obligations liées à l’offre d’instruments financiers prévues au titre 3 LSFin[^87].[^88]
+<sup>4</sup> Le conseil d’administration remplit les obligations liées à l’offre d’instruments financiers prévues au titre 3 LSFin[^98].[^99]
 
-<sup>5</sup> L’administration ne peut être déléguée qu’à une direction de fonds au sens de l’art. 32 LEFin[^89] bénéficiant d’une autorisation.[^90]
+<sup>5</sup> L’administration de la SICAV ne peut être déléguée qu’à une direction de fonds au sens de l’art. 32 LEFin[^100] bénéficiant d’une autorisation.[^101]
 
-<sup>6</sup> Dans la mesure où le Conseil fédéral n’en dispose pas autrement, les dispositions du code des obligations[^91] concernant le conseil d’administration de la société anonyme sont par ailleurs applicables.[^92]
+<sup>6</sup> Dans la mesure où le Conseil fédéral n’en dispose pas autrement, les dispositions du code des obligations[^102] concernant le conseil d’administration de la société anonyme sont par ailleurs applicables.[^103]
 
 ###### Art. 52 Société d’audit
 
@@ -564,11 +577,11 @@ Les placements doivent être répartis en fonction des objets, de leur utilisati
 
 <sup>3</sup> La SICAV ne peut acquérir des valeurs immobilières de ses actionnaires entrepreneurs, de leurs mandataires ou des personnes physiques ou morales qui leur sont proches, ni leur en céder.
 
-<sup>4</sup> La FINMA peut, dans l’intérêt des investisseurs et pour de justes motifs, accorder des dérogations à l’interdiction d’effectuer des transactions avec des personnes visées aux al. 2 et 3. Le Conseil fédéral règle les critères de dérogation.[^93]
+<sup>4</sup> La FINMA peut, dans l’intérêt des investisseurs et pour de justes motifs, accorder des dérogations à l’interdiction d’effectuer des transactions avec des personnes visées aux al. 2 et 3. Le Conseil fédéral règle les critères de dérogation.[^104]
 
 ###### Art. 64 Experts chargés des estimations
 
-<sup>1</sup> La direction et la SICAV mandatent au moins deux personnes physiques ou une personne morale en qualité d’experts chargés des estimations. Le mandat est soumis à l’approbation de la FINMA.[^94]
+<sup>1</sup> La direction et la SICAV mandatent au moins deux personnes physiques ou une personne morale en qualité d’experts chargés des estimations. Le mandat est soumis à l’approbation de la FINMA.[^105]
 
 <sup>2</sup>
 
@@ -576,11 +589,11 @@ L’approbation est accordée lorsque les experts:
 
 - a. ont les qualifications requises;
 - b. sont indépendants;
-- c.[^95] ...
+- c.[^106] …
 
 <sup>3</sup> Les experts chargés des estimations doivent exercer leur tâche avec le soin d’un expert sérieux et qualifié.
 
-- [tab] <sup>4</sup> La FINMA peut subordonner son approbation à la conclusion d’une assurance responsabilité professionnelle ou à l’apport de garanties financières.[^96]
+<sup>4</sup> La FINMA peut subordonner son approbation à la conclusion d’une assurance responsabilité professionnelle ou à l’apport de garanties financières.[^107]
 
 <sup>5</sup> Elle peut imposer d’autres exigences aux experts chargés des estimations et définir les méthodes d’estimation.
 
@@ -633,9 +646,9 @@ Ils peuvent en particulier effectuer des placements:
 
 <sup>2</sup> L’effet de levier n’est autorisé que jusqu’à concurrence d’un pourcentage déterminé par rapport à la fortune nette du fonds. Le Conseil fédéral fixe le pourcentage. La FINMA règle les modalités.
 
-<sup>3</sup> Les risques particuliers liés aux placements alternatifs doivent être mentionnés dans la dénomination, dans le prospectus et la feuille d’information de base visés au titre 3 LSFin[^97] et dans la publicité.[^98]
+<sup>3</sup> Les risques particuliers liés aux placements alternatifs doivent être mentionnés dans la dénomination, dans le prospectus et la feuille d’information de base visés au titre 3 LSFin[^108] et dans la publicité.[^109]
 
-<sup>4</sup> ...[^99]
+<sup>4</sup> …[^110]
 
 <sup>5</sup> La FINMA peut autoriser des instituts spécialisés dans ce type de transactions («Prime Broker») et soumis à surveillance à fournir les prestations de service liées à l’exécution des transactions de fonds en investissements alternatifs effectuant des placements directs. Elle peut définir les contrôles que la direction ou la SICAV doivent effectuer.
 
@@ -645,39 +658,39 @@ Ils peuvent en particulier effectuer des placements:
 
 ###### Art. 72 Organisation
 
-<sup>1</sup> La banque dépositaire est une banque au sens de la loi du 8 novembre 1934 sur les banques[^100] et dispose d’une organisation adaptée à son activité de banque dépositaire de placements collectifs.[^101]
+<sup>1</sup> La banque dépositaire est une banque au sens de la loi du 8 novembre 1934 sur les banques[^111] et dispose d’une organisation adaptée à son activité de banque dépositaire de placements collectifs.[^112]
 
-<sup>2</sup> Outre les personnes responsables de la gestion, toutes les personnes exerçant des tâches relevant de la banque dépositaire doivent remplir les conditions fixées à l’art. 14, al. 1, let. a.
+<sup>2</sup> Outre les personnes responsables de la gestion, toutes les personnes exerçant des tâches relevant de la banque dépositaire doivent remplir les conditions fixées à l’art. 14, al. 1, let. a et a<sup>bis</sup>.[^113]
 
 ###### Art. 73 Tâches
 
 <sup>1</sup> La banque dépositaire assure la garde de la fortune collective, émet et rachète les parts de fonds et gère le trafic des paiements.
 
-<sup>2</sup> Elle peut confier la garde de la fortune collective à un tiers ou à un dépositaire central en Suisse ou à l’étranger pour autant qu’une garde appropriée soit assurée. Les investisseurs doivent être avertis des risques liés à cette délégation de compétence par le biais du prospectus et de la feuille d’information de base visés au titre 3 LSFin[^102].[^103]
+<sup>2</sup> Elle peut confier la garde de la fortune collective à un tiers ou à un dépositaire central en Suisse ou à l’étranger pour autant qu’une garde appropriée soit assurée. Les investisseurs doivent être avertis des risques liés à cette délégation de compétence par le biais du prospectus et de la feuille d’information de base visés au titre 3 LSFin[^114].[^115]
 
-<sup>2bis</sup> Pour ce qui est des instruments financiers, leur garde ne peut être confiée au sens de l’al. 2 qu’à un tiers ou à un dépositaire central soumis à la surveillance. Fait exception à cette règle la garde impérative en un lieu où la délégation à un tiers ou à un dépositaire central soumis à la surveillance est impossible, notamment en raison de prescriptions légales contraignantes ou des modalités du produit de placement. L’investisseur doit être averti de la garde par un tiers ou par un dépositaire central non soumis à la surveillance par le biais de la documentation relative au produit.[^104]
+<sup>2bis</sup> Pour ce qui est des instruments financiers, leur garde ne peut être confiée au sens de l’al. 2 qu’à un tiers ou à un dépositaire central soumis à la surveillance. Fait exception à cette règle la garde impérative en un lieu où la délégation à un tiers ou à un dépositaire central soumis à la surveillance est impossible, notamment en raison de prescriptions légales contraignantes ou des modalités du produit de placement. L’investisseur doit être averti de la garde par un tiers ou par un dépositaire central non soumis à la surveillance par le biais de la documentation relative au produit.[^116]
 
 <sup>3</sup>
 
-La banque dépositaire veille à ce que la direction ou la SICAV respectent la loi et le règlement. Elle vérifie que:[^105]
+La banque dépositaire veille à ce que la direction ou la SICAV respectent la loi et le règlement. Elle vérifie que:[^117]
 
 - a. le calcul de la valeur nette d’inventaire ainsi que des prix d’émission et de rachat des parts est conforme à la loi et au règlement;
 - b. les décisions afférentes aux placements sont conformes à la loi et au règlement;
 - c. le résultat est utilisé conformément au règlement.
 
-<sup>4</sup> Le Conseil fédéral règle les exigences applicables aux activités de la banque dépositaire et peut émettre des exigences afin de protéger les placements en valeurs mobilières.[^106]
+<sup>4</sup> Le Conseil fédéral règle les exigences applicables aux activités de la banque dépositaire et peut émettre des exigences afin de protéger les placements en valeurs mobilières.[^118]
 
 ###### Art. 74 Changement de banque dépositaire
 
-<sup>1</sup> Les dispositions sur le changement de direction de fonds (art. 39 LEFin[^107]) s’appliquent par analogie au changement de banque dépositaire pour les fonds de placement.[^108]
+<sup>1</sup> Les dispositions sur le changement de direction de fonds (art. 39 LEFin[^119]) s’appliquent par analogie au changement de banque dépositaire pour les fonds de placement.[^120]
 
-<sup>2</sup> Le changement de banque dépositaire d’une SICAV doit faire l’objet d’un contrat passé par écrit ou sous toute autre forme permettant d’en établir la preuve par un texte; il est subordonné à l’accord préalable de la FINMA.[^109]
+<sup>2</sup> Le changement de banque dépositaire d’une SICAV doit faire l’objet d’un contrat passé par écrit ou sous toute autre forme permettant d’en établir la preuve par un texte; il est subordonné à l’accord préalable de la FINMA.[^121]
 
 <sup>3</sup> La FINMA publie la décision dans les organes de publication prévus.
 
-### Section 2 ...
+### Section 2 …
 
-###### Art. 75 à 77[^110]
+###### Art. 75 à 77[^122]
 
 ### Section 3 Statut des investisseurs
 
@@ -698,9 +711,15 @@ Par la conclusion du contrat ou la souscription de parts et le paiement en espè
 
 <sup>5</sup> Dans le cas de placements collectifs à compartiments, les art. 93, al. 2, et 94, al. 2, s’appliquent aux droits patrimoniaux.
 
+###### Art. 78a[^123] Liquidité
+
+<sup>1</sup> La direction de fonds ou la SICAV garantit que la liquidité du placement collectif est adaptée aux placements, à la politique de placement, à la répartition des risques, au cercle des investisseurs et à la fréquence de rachat des parts.
+
+<sup>2</sup> Le Conseil fédéral peut préciser cette obligation.
+
 ###### Art. 79 Restrictions du droit de demander le rachat en tout temps
 
-<sup>1</sup> Le Conseil fédéral peut, dans le cas de placements collectifs contenant des placements difficilement évaluables ou négociables et compte tenu des règles de placement applicables (art. 54 ss, 59 ss et 69 ss), prévoir des exceptions au droit de l’investisseur de demander en tout temps le rachat de ses parts.
+<sup>1</sup> Le Conseil fédéral peut, dans le cas de placements collectifs contenant des placements difficilement évaluables ou négociables et compte tenu des règles de placement applicables (art. 54 à 57, 59 à 62, 69 à 71, 118*n* et 118*o*), prévoir des exceptions au droit de l’investisseur de demander en tout temps le rachat de ses parts.[^124]
 
 <sup>2</sup> Il ne peut toutefois restreindre le droit de demander le rachat en tout temps que pour une durée maximale de cinq ans.
 
@@ -735,7 +754,7 @@ Le Conseil fédéral prescrit le rachat forcé lorsque:
 
 <sup>1</sup> La direction et la SICAV informent les investisseurs qui le demandent sur les bases de calcul de la valeur nette d’inventaire des parts.
 
-<sup>2</sup> Lorsque les investisseurs souhaitent obtenir des informations détaillées sur des opérations déterminées de la direction ou de la SICAV, tel que l’exercice des droits découlant de la qualité de sociétaire ou de créancier, ou sur la gestion des risques, celles-ci leur donnent en tout temps les renseignements demandés.[^111]
+<sup>2</sup> Lorsque les investisseurs souhaitent obtenir des informations détaillées sur des opérations déterminées de la direction ou de la SICAV, tel que l’exercice des droits découlant de la qualité de sociétaire ou de créancier, ou sur la gestion des risques, celles-ci leur donnent en tout temps les renseignements demandés.[^125]
 
 <sup>3</sup> Les investisseurs peuvent demander au tribunal du siège de la direction ou de la SICAV que la société d’audit ou un autre expert examine les faits qui nécessitent une vérification et lui remette un compte-rendu.
 
@@ -759,7 +778,7 @@ Lorsque des avoirs ont été détournés ou des avantages patrimoniaux prélevé
 
 ###### Art. 87 Obligation de tenir une comptabilité
 
-Une comptabilité séparée doit être tenue pour chaque placement collectif ouvert. Pour autant que la présente loi ou les dispositions d’exécution n’en disposent pas autrement, les art. 662 ss du code des obligations[^112] sont applicables.
+Une comptabilité séparée doit être tenue pour chaque placement collectif ouvert. Pour autant que la présente loi ou les dispositions d’exécution n’en disposent pas autrement, les art. 662 ss du code des obligations[^126] sont applicables.
 
 ###### Art. 88 Évaluation de la valeur vénale
 
@@ -784,7 +803,7 @@ Un rapport annuel est publié pour chaque placement collectif ouvert dans un dé
   - 1. les modifications du règlement du fonds,
   - 2. les questions essentielles relevant de l’interprétation de la loi et du règlement du fonds,
   - 3. le changement de direction ou de banque dépositaire,
-  - 4.[^113] les changements de personnes à la tête de la direction, de la SICAV ou du gestionnaire de placements collectifs,
+  - 4.[^127] les changements de personnes à la tête de la direction, de la SICAV ou du gestionnaire de fortune collective[^128],
   - 5. les contentieux;
 - h. le résultat du placement collectif ouvert comparé à des placements semblables;
 - i. un rapport succinct de la société d’audit sur les indications qui précèdent et, pour les fonds immobiliers, sur les indications prévues à l’art. 90.
@@ -827,11 +846,11 @@ Chaque compartiment d’un placement collectif ouvert divisé en compartiments (
 
 <sup>1</sup> L’investisseur ne participe qu’à la fortune et au résultat du compartiment dont il détient des actions.
 
-<sup>2</sup> Chaque compartiment selon l’al. 1 n’est responsable que de ses engagements.[^114]
+<sup>2</sup> Chaque compartiment selon l’al. 1 n’est responsable que de ses engagements.[^129]
 
 ### Section 6 Restructuration et dissolution
 
-###### Art. 95[^115] Restructuration
+###### Art. 95[^130] Restructuration
 
 <sup>1</sup>
 
@@ -839,7 +858,7 @@ Les restructurations suivantes de placements collectifs ouverts sont autorisées
 
 - a. le regroupement par transfert des valeurs patrimoniales et des engagements;
 - b. la transformation d’un placement collectif en une autre forme juridique;
-- c. pour les SICAV: le transfert de patrimoine au sens des art. 69 à 77 de la loi du 3 octobre 2003 sur la fusion[^116].
+- c. pour les SICAV: le transfert de patrimoine au sens des art. 69 à 77 de la loi du 3 octobre 2003 sur la fusion[^131].
 
 <sup>2</sup> Une restructuration selon l’al. 1, let. b et c, ne peut être inscrite au registre du commerce qu’après l’approbation de la FINMA prévue à l’art. 15.
 
@@ -880,7 +899,7 @@ La SICAV est dissoute:
 
 <sup>2</sup> Les investisseurs du fonds de placement ont droit à une part proportionnelle du produit de la liquidation.
 
-<sup>3</sup> Les actionnaires investisseurs d’une SICAV ont droit à une part proportionnelle du résultat de la liquidation. Les actionnaires entrepreneurs sont colloqués en deuxième rang. Au surplus, les art. 737 ss du code des obligations[^117] sont applicables.
+<sup>3</sup> Les actionnaires investisseurs d’une SICAV ont droit à une part proportionnelle du résultat de la liquidation. Les actionnaires entrepreneurs sont colloqués en deuxième rang. Au surplus, les art. 737 ss du code des obligations[^132] sont applicables.
 
 # Titre 3 Placements collectifs fermés
 
@@ -888,17 +907,17 @@ La SICAV est dissoute:
 
 ###### Art. 98 Définition
 
-<sup>1</sup> La société en commandite de placements collectifs est une société dont le but exclusif est le placement collectif. Au moins un associé est indéfiniment responsable, les autres associés (commanditaires) n’étant responsables que jusqu’à concurrence d’un montant déterminé (commandite).
+<sup>1</sup> La société en commandite de placements collectifs (SCmPC) est une société dont le but exclusif est le placement collectif.[^133] Au moins un associé est indéfiniment responsable, les autres associés (commanditaires) n’étant responsables que jusqu’à concurrence d’un montant déterminé (commandite).
 
-<sup>2</sup> Les associés indéfiniment responsables doivent être des sociétés anonymes ayant leur siège en Suisse. Les sociétés anonymes non autorisées à opérer en tant que gestionnaire de placements collectifs ne peuvent être actives en qualité d’associé indéfiniment responsable que dans une seule société en commandite de placements collectifs.[^118]
+<sup>2</sup> Les associés indéfiniment responsables doivent être des sociétés anonymes ayant leur siège en Suisse. Les sociétés anonymes non autorisées à opérer en tant que gestionnaire de fortune collective ne peuvent être actives en qualité d’associé indéfiniment responsable que dans une seule SCmPC.[^134]
 
-<sup>2bis</sup> Les conditions d’autorisation mentionnées à l’art. 14 s’appliquent par analogie aux associés indéfiniment responsables.[^119]
+<sup>2bis</sup> Les conditions d’autorisation mentionnées à l’art. 14 s’appliquent par analogie aux associés indéfiniment responsables.[^135]
 
-<sup>3</sup> Les commanditaires doivent être des investisseurs qualifiés au sens de l’art. 10, al. 3 ou 3<sup>ter</sup>.[^120]
+<sup>3</sup> Les commanditaires doivent être des investisseurs qualifiés au sens de l’art. 10, al. 3 ou 3<sup>ter</sup>.[^136]
 
 ###### Art. 99 Relation avec le code des obligations
 
-Pour autant que la présente loi n’en dispose pas autrement, les dispositions du code des obligations[^121] relatives à la société en commandite sont applicables.
+Pour autant que la présente loi n’en dispose pas autrement, les dispositions du code des obligations[^137] relatives à la société en commandite sont applicables.
 
 ###### Art. 100 Registre du commerce
 
@@ -906,7 +925,7 @@ Pour autant que la présente loi n’en dispose pas autrement, les dispositions 
 
 <sup>2</sup> L’annonce des faits inscrits ou de leur changement doit être signée par tous les associés indéfiniment responsables auprès du registre du commerce ou lui être remise par écrit, munie des signatures dûment légalisées.
 
-###### Art. 101[^122] Raison sociale
+###### Art. 101[^138] Raison sociale
 
 La raison sociale de la société doit contenir la désignation de sa forme juridique ou son abréviation SCmPC.
 
@@ -919,7 +938,7 @@ Le contrat de société doit contenir des dispositions sur:
 - a. la raison sociale et le siège;
 - b. le but;
 - c. la raison sociale et le siège des associés indéfiniment responsables;
-- d. le montant total des commandites;
+- d.[^139] le montant total des commandites ou la fourchette du total des commandites (marge de fluctuation du capital);
 - e. la durée de la société;
 - f. les conditions d’entrée et de sortie des commanditaires;
 - g. la tenue d’un registre des commanditaires;
@@ -927,9 +946,22 @@ Le contrat de société doit contenir des dispositions sur:
 - i. la délégation de la gestion ainsi que de la représentation;
 - j. le recours à un service de dépôts et à un service de paiement.
 
-<sup>2</sup> Le contrat de société est passé en la forme écrite.
+<sup>2</sup> Le contrat de société requiert l’approbation et la signature de l’ensemble des associés lors de la fondation.[^140]
 
-<sup>3</sup> ...[^123]
+<sup>3</sup> …[^141]
+
+###### Art. 102a[^142] Modification du contrat de société
+
+<sup>1</sup> La modification du contrat de société requiert l’approbation et la signature de l’ensemble des associés.
+
+<sup>2</sup>
+
+La modification du contrat de société peut être décidée à la majorité des associés aux conditions suivantes:
+
+- a. le contrat prévoit cette possibilité, et
+- b. la décision fait l’objet d’un acte authentique.
+
+<sup>3</sup> Un contrat de société modifié sur décision de la majorité des associés requiert uniquement la signature des associés indéfiniment responsables.
 
 ###### Art. 103 Placements
 
@@ -941,19 +973,19 @@ Le contrat de société doit contenir des dispositions sur:
 
 <sup>1</sup> Les commanditaires sont autorisés, sans l’accord des associés indéfiniment responsables, à effectuer des affaires pour leur propre compte et pour le compte de tiers et à participer à d’autres entreprises.
 
-<sup>2</sup> Pour autant que le contrat de société n’en dispose pas autrement, les associés indéfiniment responsables peuvent, sans l’accord des commanditaires, effectuer des affaires pour leur propre compte et pour le compte de tiers et participer à d’autres entreprises pour autant qu’il en soit fait état et que cela ne porte pas atteinte aux intérêts de la société en commandite de placements collectifs.
+<sup>2</sup> Pour autant que le contrat de société n’en dispose pas autrement, les associés indéfiniment responsables peuvent, sans l’accord des commanditaires, effectuer des affaires pour leur propre compte et pour le compte de tiers et participer à d’autres entreprises pour autant qu’il en soit fait état et que cela ne porte pas atteinte aux intérêts de la SCmPC.
 
 ###### Art. 105 Entrée et sortie des commanditaires
 
 <sup>1</sup> Pour autant que le contrat de société le prévoie, l’associé indéfiniment responsable peut décider de l’entrée et de la sortie de commanditaires.
 
-<sup>2</sup> Les dispositions du code des obligations[^124] relatives à l’exclusion des associés dans la société en commandite sont réservées.
+<sup>2</sup> Les dispositions du code des obligations[^143] relatives à l’exclusion des associés dans la société en commandite sont réservées.
 
 <sup>3</sup> Le Conseil fédéral peut exiger des exclusions forcées. Elles sont réglées à l’art. 82.
 
 ###### Art. 106 Consultation et information
 
-<sup>1</sup> Les commanditaires sont autorisés à consulter en tout temps les livres de la société. Le secret des affaires des sociétés dans lesquelles la société en commandite investit est préservé.
+<sup>1</sup> Les commanditaires sont autorisés à consulter en tout temps les livres de la société. Le secret des affaires des sociétés dans lesquelles la SCmPC[^144] investit est préservé.
 
 <sup>2</sup> Les commanditaires ont le droit d’être renseignés au minimum une fois par trimestre sur la marche des affaires.
 
@@ -979,33 +1011,35 @@ La société est dissoute:
 
 ###### Art. 110 Définition
 
-La société d’investissement à capital fixe (SICAF) est une société anonyme au sens du code des obligations[^125] (art. 620 ss CO):
+<sup>1</sup>
+
+La société d’investissement à capital fixe (SICAF) est une société anonyme au sens du code des obligations[^145] (art. 620 ss CO):
 
 - a. dont le but unique est le placement collectif;
-- b.[^126] dont les actionnaires ne sont pas nécessairement des actionnaires qualifiés au sens de l’art. 10, al. 3;
+- b.[^146] dont les actionnaires ne sont pas nécessairement des actionnaires qualifiés au sens de l’art. 10, al. 3;
 - c. qui n’est pas cotée à une bourse suisse.
 
-<sup>2</sup> Un rapport approprié doit être maintenu entre les fonds propres et la fortune totale de la SICAF. Le Conseil fédéral définit ce rapport.[^127]
+<sup>2</sup> Un rapport approprié doit être maintenu entre les fonds propres et la fortune totale de la SICAF. Le Conseil fédéral définit ce rapport.[^147]
 
 ###### Art. 111 Raison sociale
 
 <sup>1</sup> La raison sociale de la société doit contenir la désignation de sa forme juridique ou de son abréviation (SICAF).
 
-<sup>2</sup> Au surplus, les dispositions du code des obligations[^128] sur la raison sociale de la société anonyme sont applicables.
+<sup>2</sup> Au surplus, les dispositions du code des obligations[^148] sur la raison sociale de la société anonyme sont applicables.
 
 ###### Art. 112 Relation avec le code des obligations
 
-Pour autant que la présente loi n’en dispose pas autrement, les dispositions du code des obligations[^129] sur la société anonyme sont applicables.
+Pour autant que la présente loi n’en dispose pas autrement, les dispositions du code des obligations[^149] sur la société anonyme sont applicables.
 
 ###### Art. 113 Actions
 
 <sup>1</sup> Les actions sont entièrement libérées.
 
-<sup>2</sup> L’émission d’actions à droit de vote privilégié, de bons de participation, de bons de jouissance et d’actions privilégiées est interdite.[^130]
+<sup>2</sup> L’émission d’actions à droit de vote privilégié, de bons de participation, de bons de jouissance et d’actions privilégiées est interdite.[^150]
 
 <sup>3</sup> Le Conseil fédéral peut exiger le rachat forcé. Celui-ci est réglé à l’art. 82.
 
-###### Art. 114[^131] Banque dépositaire
+###### Art. 114[^151] Banque dépositaire
 
 La SICAF doit avoir une banque dépositaire au sens des art. 72 à 74.
 
@@ -1017,7 +1051,7 @@ La SICAF doit avoir une banque dépositaire au sens des art. 72 à 74.
 
 <sup>3</sup> L’assemblée générale décide les modifications du règlement de placement à la majorité des voix des actions représentées.
 
-###### Art. 116[^132]
+###### Art. 116[^152]
 
 ###### Art. 117 Établissement des comptes
 
@@ -1026,6 +1060,184 @@ L’art. 89, al. 1, let. a et c à i, al. 2 à 4 ainsi que l’art. 90 s’appli
 ###### Art. 118 Société d’audit
 
 La SICAF désigne une société d’audit (art. 125 ss).
+
+# Titre 3a[^153] Limited Qualified Investor Fund
+
+## Chapitre 1 Dispositions générales
+
+###### Art. 118a Définition et applicabilité de la loi
+
+<sup>1</sup>
+
+Un *Limited Qualified Investor Fund* (L-QIF) est un placement collectif:
+
+- a. qui est exclusivement ouvert aux investisseurs qualifiés;
+- b. qui, s’il investit directement ses avoirs dans des immeubles, est exclusivement ouvert aux investisseurs qui sont considérés comme des clients professionnels au sens de l’art. 4, al. 3, let. a à h, LSFin[^154];
+- c. qui est administré selon les dispositions des art. 118*g* et 118*h*, et
+- d. qui ne dispose ni d’une autorisation ni d’une approbation de la FINMA et n’est pas non plus soumis à la surveillance de cette dernière.
+
+<sup>2</sup> Sauf disposition contraire de la présente loi, il est soumis à celle-ci.
+
+###### Art. 118b Modification du statut d’autorisation ou d’approbation
+
+<sup>1</sup>
+
+Un placement collectif qui dispose d’une autorisation ou d’une approbation de la FINMA peut restituer celle-ci:
+
+- a. lorsqu’il remplit les conditions de l’art. 118*a*, al. 1, let. a à c, et
+- b. lorsqu’il est garanti que les intérêts des investisseurs sont préservés.
+
+<sup>2</sup> Le Conseil fédéral règle les modalités. Il arrête les mesures qui permettent de garantir que les intérêts des investisseurs sont préservés.
+
+###### Art. 118c Forme juridique
+
+Le L-QIF peut revêtir la forme d’un fonds de placement contractuel, d’une SICAV ou d’une SCmPC.
+
+###### Art. 118d Prescriptions en matière de placement et dispositions de surveillance ne s’appliquant pas aux L-QIF
+
+Ne s’appliquent pas aux L-QIF:
+
+- a. les prescriptions en matière de placement énoncées aux art. 53 à 71 et 103;
+- b. les dispositions qui attribuent à la FINMA une compétence de décision dans le cas particulier ou une compétence de surveillance (art. 7, al. 4, 2<sup>e</sup> phrase, 10, al. 5, 26, al. 1, 27, 39, al. 2, 44*a*, al. 2, 47, al. 2, 74, 78, al. 4, 81, al. 2, 83, al. 3, 89, al. 4, 91, 95, al. 2, 96, al. 1, let. c, 2, let. c, et 4, 109, let. c, 126, 132 à 134, 136 à 139 et 144).
+
+###### Art. 118e Information des investisseurs et dénomination
+
+<sup>1</sup>
+
+La première page des documents concernant un L-QIF et la publicité doivent contenir:
+
+- a. la dénomination «*Limited Qualified Investor Fund*» ou le sigle «L-QIF»;
+- b. l’indication selon laquelle le L-QIF ne dispose ni d’une autorisation ni d’une approbation de la FINMA et qu’il n’est pas non plus soumis à la surveillance de cette dernière.
+
+<sup>2</sup> La raison sociale d’un L-QIF revêtant la forme d’une SICAV ou d’une SCmPC doit contenir la dénomination «*Limited Qualified Investor Fund*» ou le sigle «L-QIF», de même que la dénomination de la forme juridique.
+
+<sup>3</sup> Un L-QIF ne peut être désigné par la dénomination «fonds en valeurs mobilières», «fonds immobilier», «autre fonds en placements traditionnels» ou «autre fonds en placements alternatifs».
+
+###### Art. 118f Obligation d’annoncer et collecte de données
+
+<sup>1</sup> L’établissement chargé de l’administration conformément aux art. 118*g*, al. 1, et 118*h*, al. 1, 2 ou 4, annonce au Département fédéral des finances (DFF) la prise en charge ou l’abandon de l’administration d’un L-QIF dans un délai de 14 jours. Le Conseil fédéral peut déterminer les informations que doit contenir cette annonce.
+
+<sup>2</sup> Le DFF tient un registre public de tous les L-QIF et des établissements chargés de l’administration conformément aux art. 118*g*, al. 1, et 118*h*, al. 1, 2 ou 4.
+
+<sup>3</sup> Il peut collecter à des fins statistiques des données concernant l’activité commerciale du L-QIF auprès du L-QIF et des établissements chargés de l’administration conformément aux art. 118*g*, al. 1, et 118*h*, al. 1, 2 ou 4.
+
+<sup>4</sup> Il peut confier la collecte des données à des tiers ou obliger les personnes visées à l’al. 3 à lui communiquer ces données.
+
+<sup>5</sup> L’art. 144, al. 2 et 3, s’applique par analogie.
+
+###### Art. 118g Administration de L-QIF revêtant la forme d’un fonds de placement contractuel
+
+<sup>1</sup> Un L-QIF revêtant la forme d’un fonds de placement contractuel est administré par une direction de fonds.
+
+<sup>2</sup>
+
+La direction de fonds peut déléguer les décisions en matière de placement aux conditions prévues aux art. 14, al. 1, et 35 LEFin[^155]:
+
+- a. à un gestionnaire de fortune collective au sens de l’art. 2, al. 1, let. c, LEFin;
+- b.
+  à un gestionnaire étranger de fortune collective lorsque:
+  - 1. celui-ci est soumis dans son pays de domicile à une réglementation et à une surveillance appropriées, et
+  - 2. la FINMA et l’autorité de surveillance étrangère concernée ont conclu une convention de coopération et d’échange de renseignements, pour autant que le droit étranger l’exige.
+
+<sup>3</sup> Le gestionnaire de fortune collective peut déléguer les décisions en matière de placement aux personnes visées à l’al. 2, aux conditions prévues aux art. 14, al. 1, et 27, al. 1, LEFin.
+
+<sup>4</sup> Le contrat de fonds de placement doit mentionner à qui les décisions en matière de placement sont déléguées.
+
+###### Art. 118h Administration de L-QIF revêtant la forme d’une SICAV ou d’une SCmPC
+
+<sup>1</sup> Un L-QIF revêtant la forme d’une SICAV doit déléguer l’administration et les décisions en matière de placement à une seule et même direction de fonds.
+
+<sup>2</sup> Un L-QIF revêtant la forme d’une SCmPC doit déléguer la gestion à un gestionnaire de fortune collective.
+
+<sup>3</sup> La subdélégation des décisions en matière de placement s’effectue conformément à l’art. 118*g*, al. 2 et 3.
+
+<sup>4</sup> Un L-QIF revêtant la forme d’une SCmPC ne doit pas déléguer la gestion lorsque les associés indéfiniment responsables sont des banques, des entreprises d’assurance soumises à la LSA[^156], des maisons de titres, des directions ou des gestionnaires de fortune collective.
+
+<sup>5</sup> Les statuts ou le contrat de société doivent mentionner à qui la gestion ou l’administration est déléguée.
+
+###### Art. 118i Audit, établissement des comptes, évaluation et reddition des comptes
+
+<sup>1</sup> Doit être chargée de procéder à l’audit du L-QIF une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision selon l’art. 9*a*, al. 1, de la loi du 16 décembre 2005 sur la surveillance de la révision[^157].
+
+<sup>2</sup> Les comptes annuels et, le cas échéant, les comptes de groupe du L-QIF et de toute société immobilière lui appartenant doivent être révisés par une entreprise de révision soumise à la surveillance de l’État selon les principes du contrôle ordinaire du code des obligations[^158].
+
+<sup>3</sup> Doit être chargée de procéder à l’audit la société d’audit qui procède à celui de l’établissement responsable de l’administration conformément à l’art. 118*g*, al. 1, ou 118*h*, al. 1, 2 ou 4.
+
+<sup>4</sup> L’art. 730*b*, al. 2, du code des obligations s’applique par analogie au maintien du secret par la société d’audit.
+
+<sup>5</sup> Le L-QIF supporte les frais de l’audit.
+
+<sup>6</sup> Le Conseil fédéral règle les modalités de l’audit. Il peut édicter des prescriptions supplémentaires relatives à l’établissement des comptes, l’évaluation, la reddition des comptes et les publications.
+
+## Chapitre 2 Statut des investisseurs auprès de L-QIF qui sont des placements collectifs ouverts
+
+###### Art. 118j Établissement et modification ducontrat de fonds de placement
+
+<sup>1</sup> Lorsque le L-QIF revêt la forme d’un fonds de placement contractuel, la direction établit le contrat et demande l’accord de la banque dépositaire.
+
+<sup>2</sup>
+
+Si la direction entend modifier le contrat de fonds de placement, elle demande au préalable l’accord de la banque dépositaire et publie dans les organes de publication prévus pour le L-QIF:
+
+- a. un résumé des modifications principales;
+- b. une mention des adresses auxquelles le texte intégral des modifications peut être obtenu gratuitement, et
+- c. une mention de l’entrée en vigueur des modifications.
+
+<sup>3</sup> La publication prévue à l’al. 2 n’est pas nécessaire si tous les investisseurs sont informés, par écrit ou sous toute autre forme permettant d’en établir la preuve par un texte, du texte intégral des modifications et du moment de l’entrée en vigueur des modifications.
+
+<sup>4</sup>
+
+Les modifications apportées au contrat de fonds de placement entrent en vigueur au plus tôt:
+
+- a. pour un fonds de placement contractuel assorti d’une possibilité de rachat en tout temps: 30 jours après la publication prévue à l’al. 2 ou de l’information visée à l’al. 3;
+- b. pour un fonds de placement contractuel non assorti d’une possibilité de rachat en tout temps: le jour suivant le terme auquel les parts peuvent être rachetées en respect des délais de rachat et des termes contractuels ou réglementaires, si le contrat de fonds est résilié pour le trentième jour après la publication prévue à l’al. 2 ou l’information visée à l’al. 3.
+
+<sup>5</sup> Lorsque le délai de dénonciation contractuel ou réglementaire est supérieur à 30 jours, les modifications peuvent entrer en vigueur avant le moment prévu à l’al. 4 si tous les investisseurs donnent leur accord par écrit ou sous toute autre forme permettant d’en établir la preuve par un texte, mais au plus tôt 30 jours après la publication prévue à l’al. 2 ou l’information visée à l’al. 3.
+
+###### Art. 118k Changement de banque dépositaire
+
+<sup>1</sup> L’art. 39*a* LEFin[^159] s’applique par analogie au changement de banque dépositaire pour un L-QIF revêtant la forme d’un fonds de placement contractuel.
+
+<sup>2</sup> Le changement de banque dépositaire d’un L-QIF revêtant la forme d’une SICAV doit faire l’objet d’un contrat passé par écrit ou sous toute autre forme permettant d’en établir la preuve par un texte. Il doit être publié sans délai dans les organes de publication de la SICAV.
+
+###### Art. 118l Dérogations à l’obligation de paiement et de rachat en espèces
+
+Si le L-QIF revêt la forme d’un fonds de placement contractuel ou d’une SICAV, il est possible de déroger à l’obligation de payer et de racheter les parts en espèces prévue à l’art. 78, pour autant qu’elle ait été prévue dans les documents suivants:
+
+- a. pour un L-QIF revêtant la forme d’un fonds de placement contractuel: dans le contrat de fonds de placement;
+- b. pour un L-QIF revêtant la forme d’une SICAV: dans le règlement de placement.
+
+###### Art. 118m Suspension du remboursement des parts dans des cas exceptionnels
+
+Dans des cas exceptionnels, la direction de fonds d’un L-QIF revêtant la forme d’un fonds de placement contractuel ou d’une SICAV peut suspendre le remboursement des parts pour une durée déterminée, si cela sert l’intérêt de tous les investisseurs.
+
+## Chapitre 3 Prescriptions en matière de placement
+
+###### Art. 118n Placements et techniques de placement
+
+<sup>1</sup>
+
+Les placements autorisés pour un L-QIF sont réglés dans les documents suivants:
+
+- a. pour un L-QIF revêtant la forme d’un fonds de placement contractuel: dans le contrat de fonds de placement;
+- b. pour un L-QIF revêtant la forme d’une SICAV: dans le règlement de placement;
+- c. pour un L-QIF revêtant la forme d’une SCmPC: dans le contrat de société.
+
+<sup>2</sup> Si le L-QIF investit dans des placements alternatifs, les risques particuliers liés à ces placements doivent être mentionnés dans la dénomination, dans les documents énumérés à l’al. 1 et dans la publicité.
+
+<sup>3</sup> Le Conseil fédéral règle les techniques et les restrictions de placement.
+
+###### Art. 118o Répartition des risques
+
+La répartition des risques pour un L-QIF est définie dans les documents énumérés à l’art. 118*n*, al. 1.
+
+###### Art. 118p Prescriptions particulières relatives aux placements immobiliers
+
+<sup>1</sup> Si un L-QIF détient des placements immobiliers, l’art. 63, al. 1 à 3, s’applique par analogie.
+
+<sup>2</sup> Pour le L-QIF, au moins deux personnes physiques indépendantes ou une personne morale indépendante sont mandatées en qualité d’experts chargés de l’estimation des placements immobiliers.
+
+<sup>3</sup> Le Conseil fédéral règle les dérogations à l’al. 1 et les exigences applicables aux experts chargés de l’estimation visée à l’al. 2. Il règle notamment les dérogations à l’interdiction d’acquisition ou de cession prévue à l’art. 63, al. 2 et 3.
 
 # Titre 4 Placements collectifs étrangers
 
@@ -1044,29 +1256,29 @@ On entend par placements collectifs étrangers ouverts:
 
 ###### Art. 120 Obligation d’obtenir une approbation
 
-<sup>1</sup> Les placements collectifs étrangers doivent être approuvés par la FINMA avant d’être proposés en Suisse à des investisseurs non qualifiés. Le représentant présente à la FINMA les documents soumis à approbation.[^133]
+<sup>1</sup> Les placements collectifs étrangers doivent être approuvés par la FINMA avant d’être proposés en Suisse à des investisseurs non qualifiés. Le représentant présente à la FINMA les documents soumis à approbation.[^160]
 
 <sup>2</sup>
 
-L’approbation est accordée aux conditions suivantes:[^134]
+L’approbation est accordée aux conditions suivantes:[^161]
 
-- a.[^135] le placement collectif, la direction ou la société, le gestionnaire de placements collectifs et le dépositaire sont soumis à une surveillance de l’État visant la protection des investisseurs;
-- b.[^136] la direction ou la société ainsi que le dépositaire sont soumis à une réglementation équivalente aux dispositions de la présente loi au regard de l’organisation, des droits des investisseurs et de la politique de placement;
+- a.[^162] le placement collectif, la direction ou la société, le gestionnaire de fortune collective et le dépositaire sont soumis à une surveillance de l’État visant la protection des investisseurs;
+- b.[^163] la direction ou la société ainsi que le dépositaire sont soumis à une réglementation équivalente aux dispositions de la présente loi au regard de l’organisation, des droits des investisseurs et de la politique de placement;
 - c. la dénomination du placement collectif ne peut pas prêter à confusion ni induire en erreur;
-- d.[^137] un représentant et un service de paiement ont été désignés pour les parts proposées en Suisse;
-- e.[^138] une convention de coopération et d’échange de renseignements a été conclue entre la FINMA et les autorités de surveillance étrangères concernées par l’offre.
+- d.[^164] un représentant et un service de paiement ont été désignés pour les parts proposées en Suisse;
+- e.[^165] une convention de coopération et d’échange de renseignements a été conclue entre la FINMA et les autorités de surveillance étrangères concernées par l’offre.
 
-<sup>2bis</sup> Le représentant et le service de paiement ne peuvent mettre un terme à leur mandat qu’avec l’approbation préalable de la FINMA.[^139]
+<sup>2bis</sup> Le représentant et le service de paiement ne peuvent mettre un terme à leur mandat qu’avec l’approbation préalable de la FINMA.[^166]
 
 <sup>3</sup> Le Conseil fédéral peut prévoir une procédure d’approbation simplifiée et accélérée pour les placements collectifs étrangers, pour autant qu’ils aient été approuvés par une autorité de surveillance étrangère et que la réciprocité soit garantie.
 
-<sup>4</sup> Les placements collectifs étrangers qui sont proposés en Suisse à des investisseurs qualifiés selon l’art. 5, al. 1, de la loi fédérale du 15 juin 2018 sur les services financiers (LSFin)[^140] n’ont pas besoin d’approbation, mais doivent en tout temps remplir les conditions figurant à l’al. 2, let. c et d, du présent article.[^141]
+<sup>4</sup> Les placements collectifs étrangers qui sont proposés en Suisse à des investisseurs qualifiés selon l’art. 5, al. 1, de la loi fédérale du 15 juin 2018 sur les services financiers (LSFin)[^167] n’ont pas besoin d’approbation, mais doivent en tout temps remplir les conditions figurant à l’al. 2, let. c et d, du présent article.[^168]
 
-<sup>5</sup> Les programmes de participation des collaborateurs sous la forme de placements collectifs de capitaux étrangers qui sont proposés exclusivement aux collaborateurs n’ont pas besoin d’approbation.[^142]
+<sup>5</sup> Les programmes de participation des collaborateurs sous la forme de placements collectifs de capitaux étrangers qui sont proposés exclusivement aux collaborateurs n’ont pas besoin d’approbation.[^169]
 
 ###### Art. 121 Service de paiement
 
-<sup>1</sup> Le service de paiement est assuré par une banque au sens de la loi du 8 novembre 1934 sur les banques[^143].
+<sup>1</sup> Le service de paiement est assuré par une banque au sens de la loi du 8 novembre 1934 sur les banques[^170].
 
 <sup>2</sup> Les investisseurs peuvent exiger l’émission ou le rachat des parts auprès du service de paiement.
 
@@ -1078,7 +1290,7 @@ Le Conseil fédéral est autorisé à conclure des traités internationaux basé
 
 ###### Art. 123 Mandat
 
-<sup>1</sup> Les placements collectifs étrangers ne peuvent être proposés en Suisse à des investisseurs non qualifiés et en Suisse à des investisseurs qualifiés selon l’art. 5, al. 1, LSFin[^144] que si la direction de fonds ou la société a mandaté au préalable un représentant chargé d’assumer les obligations prévues à l’art. 124 de la présente loi. L’art. 122 de la présente loi est réservé.[^145]
+<sup>1</sup> Les placements collectifs étrangers ne peuvent être proposés en Suisse à des investisseurs non qualifiés et en Suisse à des investisseurs qualifiés selon l’art. 5, al. 1, LSFin[^171] que si la direction de fonds ou la société a mandaté au préalable un représentant chargé d’assumer les obligations prévues à l’art. 124 de la présente loi. L’art. 122 de la présente loi est réservé.[^172]
 
 <sup>2</sup> La direction et la société s’engagent à fournir au représentant toutes les informations nécessaires à l’exécution de ses tâches.
 
@@ -1088,9 +1300,9 @@ Le Conseil fédéral est autorisé à conclure des traités internationaux basé
 
 <sup>2</sup> Le représentant observe les obligations légales d’annoncer, de publier et d’informer ainsi que les règles de conduite des organisations professionnelles satisfaisant aux exigences minimales de la FINMA. Son identité doit être mentionnée dans toutes les publications.
 
-###### Art. 125 Lieu d’exécution et for[^146]
+###### Art. 125 Lieu d’exécution et for[^173]
 
-<sup>1</sup> Le lieu d’exécution pour les parts d’un placement collectif étranger proposé en Suisse est au siège du représentant.[^147]
+<sup>1</sup> Le lieu d’exécution pour les parts d’un placement collectif étranger proposé en Suisse est au siège du représentant.[^174]
 
 <sup>2</sup> Il est maintenu au siège du représentant après le retrait de l’autorisation ou la dissolution du placement collectif étranger.
 
@@ -1099,9 +1311,9 @@ Le Conseil fédéral est autorisé à conclure des traités internationaux basé
 Le for est:
 
 - a. au siège du représentant, ou
-- b. au siège ou au domicile de l’investisseur.[^148]
+- b. au siège ou au domicile de l’investisseur.[^175]
 
-# Titre 5 Audit[^149] et surveillance
+# Titre 5 Audit[^176] et surveillance
 
 ## Chapitre 1 Audit
 
@@ -1109,46 +1321,48 @@ Le for est:
 
 <sup>1</sup>
 
-Les personnes énoncées ci-après chargent une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision selon l’art. 9*a*, al. 1, de la loi du 16 décembre 2005 sur la surveillance de la révision[^150] de procéder à un audit conformément à l’art. 24 LFINMA[^151]:[^152]
+Les personnes énoncées ci-après chargent une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision selon l’art. 9*a*, al. 1, de la loi du 16 décembre 2005 sur la surveillance de la révision[^177] de procéder à un audit conformément à l’art. 24 LFINMA[^178]:[^179]
 
-- a.[^153] la direction de fonds pour les fonds de placement qu’elle administre;
+- a.[^180] la direction de fonds pour les fonds de placement qu’elle administre;
 - b. la SICAV;
-- c. la société en commandite de placement collectif;
+- c. la SCmPC;
 - d. la SICAF;
-- e.[^154] ...
+- e.[^181] …
 - f. le représentant de placements collectifs étrangers.
 
-<sup>2</sup> ...[^155]
+<sup>2</sup> …[^182]
 
-<sup>3</sup> La SICAV et la direction de fonds qu’elle a mandatée, le cas échéant, selon l’art. 51, al. 5, doivent être révisées par la même société d’audit. La FINMA peut autoriser des exceptions.[^156]
+<sup>3</sup> La SICAV et la direction de fonds qu’elle a mandatée, le cas échéant, selon l’art. 51, al. 5, doivent être révisées par la même société d’audit. La FINMA peut autoriser des exceptions.[^183]
 
-<sup>4</sup> ...[^157]
+<sup>4</sup> …[^184]
 
-<sup>5</sup> Les personnes mentionnées à l’al. 1, les fonds de placement administrés ainsi que toutes les sociétés immobilières appartenant aux fonds immobiliers ou aux sociétés d’investissement immobilier doivent faire réviser leurs comptes annuels et, le cas échéant, leurs comptes de groupe par une entreprise de révision soumise à la surveillance de l’État selon les principes du contrôle ordinaire du code des obligations[^158].[^159]
+<sup>5</sup> Les personnes mentionnées à l’al. 1, les fonds de placement administrés ainsi que toutes les sociétés immobilières appartenant aux fonds immobiliers ou aux sociétés d’investissement immobilier doivent faire réviser leurs comptes annuels et, le cas échéant, leurs comptes de groupe par une entreprise de révision soumise à la surveillance de l’État selon les principes du contrôle ordinaire du code des obligations[^185].[^186]
 
-<sup>6</sup> Le Conseil fédéral règle les modalités. Il peut autoriser la FINMA à édicter des dispositions d’exécution dans des domaines de portée restreinte, notamment ceux de nature particulièrement technique.[^160]
+<sup>6</sup> Le Conseil fédéral règle les modalités. Il peut autoriser la FINMA à édicter des dispositions d’exécution dans des domaines de portée restreinte, notamment ceux de nature particulièrement technique.[^187]
 
-###### Art. 127 à 129[^161]
+###### Art. 127 à 129[^188]
 
-###### Art. 130[^162] Obligation d’informer
+###### Art. 130[^189] Obligation d’informer
 
 <sup>1</sup> Les experts chargés des estimations ainsi que les sociétés immobilières qui font partie du placement collectif tiennent à la disposition de la société d’audit leurs livres, leurs pièces ainsi que les rapports d’estimation et lui fournissent tous les renseignements nécessaires à l’audit.
 
 <sup>2</sup> La société d’audit de la banque dépositaire collabore avec la société d’audit des autres titulaires.
 
-###### Art. 131[^163]
+###### Art. 131[^190]
 
 ## Chapitre 2 Surveillance
 
-###### Art. 132[^164] Surveillance
+###### Art. 132[^191] Surveillance
 
 <sup>1</sup> La FINMA octroie les autorisations et les approbations requises en vertu de la présente loi et veille au respect des dispositions légales, contractuelles, statutaires et réglementaires.
 
 <sup>2</sup> Elle ne vérifie pas l’opportunité des décisions des titulaires en matière de politique commerciale.
 
-###### Art. 133[^165] Instruments de surveillance
+<sup>3</sup> Les L-QIF ne sont pas soumis à la surveillance de la FINMA.[^192]
 
-<sup>1</sup> Les instruments de surveillance visés aux art. 30 à 37 LFINMA[^166] sont applicables par analogie aux violations des dispositions contractuelles, statutaires et réglementaires.[^167]
+###### Art. 133[^193] Instruments de surveillance
+
+<sup>1</sup> Les instruments de surveillance visés aux art. 30 à 37 LFINMA[^194] sont applicables par analogie aux violations des dispositions contractuelles, statutaires et réglementaires.[^195]
 
 <sup>2</sup> L’art. 37 LFINMA s’applique par analogie aux dispositions régissant l’approbation au sens de la présente loi.
 
@@ -1156,7 +1370,7 @@ Les personnes énoncées ci-après chargent une société d’audit agréée par
 
 <sup>4</sup> Si, en dépit d’une mise en demeure, une décision exécutoire de la FINMA n’est pas respectée dans le délai fixé, celle-ci peut, aux frais de la partie défaillante, prendre elle-même les mesures prescrites.
 
-###### Art. 134[^168] Liquidation
+###### Art. 134[^196] Liquidation
 
 La FINMA peut mettre en liquidation des titulaires auxquels elle a retiré son autorisation ou des placements collectifs auxquels elle a retiré son approbation. Le Conseil fédéral règle les modalités.
 
@@ -1172,23 +1386,23 @@ La FINMA peut mettre en liquidation des titulaires auxquels elle a retiré son a
 
 <sup>2</sup> Elle peut révoquer les experts chargés des estimations mandatés par le fonds immobilier ou par la société d’investissement immobilier.
 
-###### Art. 137[^169] Ouverture de la faillite
+###### Art. 137[^197] Ouverture de la faillite
 
-<sup>1</sup> Si des raisons sérieuses font craindre que le titulaire d’une autorisation visé à l’art. 13, al. 2, let. b à d, ne soit surendetté ou n’ait des problèmes de liquidité importants, la FINMA, à défaut de perspectives d’assainissement ou si l’assainissement a échoué, retire l’autorisation, prononce la faillite et la publie.[^170]
+<sup>1</sup> Si des raisons sérieuses font craindre que le titulaire d’une autorisation visé à l’art. 13, al. 2, let. b à d, ne soit surendetté ou n’ait des problèmes de liquidité importants, la FINMA, à défaut de perspectives d’assainissement ou si l’assainissement a échoué, retire l’autorisation, prononce la faillite et la publie.[^198]
 
-<sup>2</sup> Les dispositions sur la procédure concordataire (art. 293 à 336 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite, LP[^171]) et sur l’obligation d’aviser le tribunal (art. 716*a*, al. 1, ch. 8, 725*a*, al. 3, 725*b*, al. 3, et 728*c*, al. 3, du code des obligations[^172]) ne s’appliquent pas aux titulaires d’une autorisation visés à l’al. 1.[^173]
+<sup>2</sup> Les dispositions sur la procédure concordataire (art. 293 à 336 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite, LP[^199]) et sur l’obligation d’aviser le tribunal (art. 716*a*, al. 1, ch. 8, 725*a*, al. 3, 725*b*, al. 3, et 728*c*, al. 3, du code des obligations[^200]) ne s’appliquent pas aux titulaires d’une autorisation visés à l’al. 1.[^201]
 
-<sup>3</sup> La FINMA nomme un ou plusieurs liquidateurs de la faillite. Ceux-ci sont soumis à sa surveillance et lui font rapport à sa demande.[^174]
+<sup>3</sup> La FINMA nomme un ou plusieurs liquidateurs de la faillite. Ceux-ci sont soumis à sa surveillance et lui font rapport à sa demande.[^202]
 
-###### Art. 138[^175] Effets et procédure
+###### Art. 138[^203] Effets et procédure
 
-<sup>1</sup> La décision de liquidation déploie les effets de l’ouverture de la faillite au sens des art. 197 à 220 LP[^176].
+<sup>1</sup> La décision de liquidation déploie les effets de l’ouverture de la faillite au sens des art. 197 à 220 LP[^204].
 
 <sup>2</sup> Sous réserve des art. 138*a* à 138*c*, la faillite est exécutée selon les règles prescrites aux art. 221 à 270 LP.
 
 <sup>3</sup> La FINMA peut prendre des décisions et des mesures dérogeant à ces règles.
 
-###### Art. 138a[^177] Assemblée des créanciers et commission de surveillance
+###### Art. 138a[^205] Assemblée des créanciers et commission de surveillance
 
 <sup>1</sup>
 
@@ -1201,47 +1415,47 @@ Le liquidateur de la faillite peut proposer à la FINMA d’adopter les mesures 
 
 <sup>3</sup> La FINMA n’est pas liée par les propositions du liquidateur de la faillite.
 
-###### Art. 138b[^178] Distribution et clôture de la procédure
+###### Art. 138b[^206] Distribution et clôture de la procédure
 
-<sup>1</sup> Lorsque tous les actifs sont réalisés et que toutes les procédures concernant la détermination des masses active et passive sont achevées, les liquidateurs de la faillite établissent le tableau de distribution final et le compte final, puis les soumettent à la FINMA pour approbation. Les procédures découlant d’une cession de droits selon l’art. 260 LP[^179] ne sont pas concernées.[^180]
+<sup>1</sup> Lorsque tous les actifs sont réalisés et que toutes les procédures concernant la détermination des masses active et passive sont achevées, les liquidateurs de la faillite établissent le tableau de distribution final et le compte final, puis les soumettent à la FINMA pour approbation. Les procédures découlant d’une cession de droits selon l’art. 260 LP[^207] ne sont pas concernées.[^208]
 
-<sup>2</sup> La décision d’approbation, le tableau de distribution et le compte final sont déposés pendant 30 jours pour consultation. Le dépôt est publié dans la Feuille officielle suisse du commerce et sur le site Internet de la FINMA; il est annoncé au préalable à chaque créancier avec la mention de sa part et, le cas échéant, aux propriétaires.[^181]
+<sup>2</sup> La décision d’approbation, le tableau de distribution et le compte final sont déposés pendant 30 jours pour consultation. Le dépôt est publié dans la Feuille officielle suisse du commerce et sur le site Internet de la FINMA; il est annoncé au préalable à chaque créancier avec la mention de sa part et, le cas échéant, aux propriétaires.[^209]
 
 <sup>3</sup> La FINMA prend les mesures nécessaires pour clore la procédure. Elle publie sa décision.
 
-###### Art. 138c[^182] Procédures d’insolvabilité étrangères
+###### Art. 138c[^210] Procédures d’insolvabilité étrangères
 
-Les art. 37*f* et 37*g* de la loi du 8 novembre 1934 sur les banques[^183] s’appliquent par analogie à la reconnaissance des décisions de faillite et des mesures d’insolvabilité étrangères, ainsi qu’à la coordination avec les procédures d’insolvabilité étrangères.
+Les art. 37*f* et 37*g* de la loi du 8 novembre 1934 sur les banques[^211] s’appliquent par analogie à la reconnaissance des décisions de faillite et des mesures d’insolvabilité étrangères, ainsi qu’à la coordination avec les procédures d’insolvabilité étrangères.
 
-###### Art. 138d[^184] Recours
+###### Art. 138d[^212] Recours
 
-<sup>1</sup> Dans les procédures de faillite, les créanciers et les propriétaires d’un titulaire d’une autorisation visé à l’art. 137, al. 1, ne peuvent recourir que contre les opérations de réalisation ainsi que contre l’approbation du tableau de distribution et du compte final. Les recours au sens de l’art. 17 LP[^185] sont exclus.
+<sup>1</sup> Dans les procédures de faillite, les créanciers et les propriétaires d’un titulaire d’une autorisation visé à l’art. 137, al. 1, ne peuvent recourir que contre les opérations de réalisation ainsi que contre l’approbation du tableau de distribution et du compte final. Les recours au sens de l’art. 17 LP[^213] sont exclus.
 
 <sup>2</sup> Le délai de recours contre l’approbation du tableau de distribution et du compte final commence à courir le jour suivant leur dépôt pour consultation.
 
 <sup>3</sup> Les recours formés dans les procédures de faillite n’ont pas d’effet suspensif. Le juge instructeur peut accorder l’effet suspensif à la requête d’une partie.
 
-###### Art. 139[^186] Obligation de renseigner
+###### Art. 139[^214] Obligation de renseigner
 
 <sup>1</sup> Les personnes qui exercent une fonction en vertu de la présente loi doivent donner à la FINMA tous les renseignements et documents nécessaires à l’exécution de sa tâche.
 
-<sup>2</sup> La FINMA peut obliger les titulaires d’une autorisation à lui fournir les renseignements nécessaires à l’exécution de sa tâche.[^187]
+<sup>2</sup> La FINMA peut obliger les titulaires d’une autorisation à lui fournir les renseignements nécessaires à l’exécution de sa tâche.[^215]
 
-###### Art. 140[^188]
+###### Art. 140[^216]
 
-###### Art. 141[^189]
+###### Art. 141[^217]
 
-###### Art. 142[^190]
+###### Art. 142[^218]
 
-###### Art. 143[^191]
+###### Art. 143[^219]
 
-###### Art. 144 Collecte et communication de données[^192]
+###### Art. 144 Collecte et communication de données[^220]
 
-<sup>1</sup> La FINMA est autorisée, pour garantir la transparence du marché des placements collectifs ou à des fins de surveillance, à collecter des données concernant l’activité commerciale des titulaires d’une autorisation et le développement des placements collectifs qu’ils administrent ou représentent. Elle peut confier cette tâche à des tiers ou obliger les titulaires à lui communiquer ces données.[^193]
+<sup>1</sup> La FINMA est autorisée, pour garantir la transparence du marché des placements collectifs ou à des fins de surveillance, à collecter des données concernant l’activité commerciale des titulaires d’une autorisation et le développement des placements collectifs qu’ils administrent ou représentent. Elle peut confier cette tâche à des tiers ou obliger les titulaires à lui communiquer ces données.[^221]
 
 <sup>2</sup> Les tiers mandatés doivent garder le secret sur les données collectées.
 
-<sup>3</sup> Les obligations d’annonces statistiques à la Banque nationale suisse prévues par la loi du 3 octobre 2003 sur la Banque nationale[^194] ainsi que le droit de la FINMA et de la Banque nationale suisse d’échanger des données sont réservés.
+<sup>3</sup> Les obligations d’annonces statistiques à la Banque nationale suisse prévues par la loi du 3 octobre 2003 sur la Banque nationale[^222] ainsi que le droit de la FINMA et de la Banque nationale suisse d’échanger des données sont réservés.
 
 # Titre 6 Responsabilité et dispositions pénales
 
@@ -1251,25 +1465,25 @@ Les art. 37*f* et 37*g* de la loi du 8 novembre 1934 sur les banques[^183] s’a
 
 <sup>1</sup>
 
-Toute personne qui viole ses obligations répond envers la société, les investisseurs et les créanciers de la société des dommages causés, à moins qu’elle prouve qu’elle n’a commis aucune faute. Peut être rendue responsable toute personne chargée de la fondation, de la gestion, de la gestion de fortune, de l’audit ou de la liquidation auprès de:[^195]
+Toute personne qui viole ses obligations répond envers la société, les investisseurs et les créanciers de la société des dommages causés, à moins qu’elle prouve qu’elle n’a commis aucune faute. Peut être rendue responsable toute personne chargée de la fondation, de la gestion, de la gestion de fortune, de l’audit ou de la liquidation auprès de:[^223]
 
 - a. une direction;
 - b. une SICAV;
-- c. une société en commandite de placements collectifs;
+- c. une SCmPC;
 - d. une SICAF;
 - e. une banque dépositaire;
-- f.[^196] un gestionnaire de fortune collective;
+- f.[^224] un gestionnaire de fortune collective;
 - g. un représentant de placements collectifs étrangers;
 - h. une société d’audit;
 - i. un liquidateur.
 
-<sup>2</sup> La responsabilité selon l’al. 1 s’applique également à l’expert chargé des estimations et au représentant de la communauté des investisseurs.[^197]
+<sup>2</sup> La responsabilité selon l’al. 1 s’applique également à l’expert chargé des estimations et au représentant de la communauté des investisseurs.[^225]
 
-<sup>3</sup> Quiconque délègue à un tiers l’exécution d’une tâche répond du dommage causé par ce dernier, à moins qu’il prouve avoir pris en matière de choix, l’instruction et de surveillance, tous les soins commandés par les circonstances. Le Conseil fédéral peut régler les exigences auxquelles la surveillance doit répondre. L’art. 68, al. 3, LEFin[^198], est réservé.[^199] [^200]
+<sup>3</sup> Quiconque délègue à un tiers l’exécution d’une tâche répond du dommage causé par ce dernier, à moins qu’il prouve avoir pris en matière de choix, l’instruction et de surveillance, tous les soins commandés par les circonstances. Le Conseil fédéral peut régler les exigences auxquelles la surveillance doit répondre. L’art. 68, al. 3, LEFin[^226], est réservé.[^227] [^228]
 
-<sup>4</sup> La responsabilité des organes de la direction, de la SICAV et de la SICAF est régie par les dispositions du code des obligations[^201] sur la société anonyme.
+<sup>4</sup> La responsabilité des organes de la direction, de la SICAV et de la SICAF est régie par les dispositions du code des obligations[^229] sur la société anonyme.
 
-<sup>5</sup> La responsabilité de la société en commandite de placements collectifs est régie par les dispositions du code des obligations sur la société en commandite.
+<sup>5</sup> La responsabilité de la SCmPC est régie par les dispositions du code des obligations sur la société en commandite.
 
 ###### Art. 146 Solidarité et recours
 
@@ -1279,7 +1493,7 @@ Toute personne qui viole ses obligations répond envers la société, les invest
 
 <sup>3</sup> Le juge détermine le droit de recours de chacun des participants en fonction des circonstances.
 
-###### Art. 147[^202] Prescription
+###### Art. 147[^230] Prescription
 
 <sup>1</sup> L’action en dommages-intérêts se prescrit par cinq ans à compter du jour où la personne lésée a eu connaissance du dommage ainsi que de la personne tenue à réparation, mais au plus tard par trois ans à compter du remboursement d’une part et, dans tous les cas, par dix ans à compter du jour où le fait dommageable s’est produit ou a cessé.
 
@@ -1287,36 +1501,36 @@ Toute personne qui viole ses obligations répond envers la société, les invest
 
 ## Chapitre 2 Dispositions pénales
 
-###### Art. 148 Crimes et délits[^203]
+###### Art. 148 Crimes et délits[^231]
 
 <sup>1</sup>
 
-Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire celui qui, intentionnellement:[^204]
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire celui qui, intentionnellement:[^232]
 
-- a.[^205] ...
+- a.[^233] …
 - b. constitue un placement collectif sans autorisation ou approbation;
-- c.[^206] ...
-- d.[^207] offre à des investisseurs non qualifiés des placements collectifs suisses ou étrangers qui ne sont pas approuvés;
+- c.[^234] …
+- d.[^235] offre à des investisseurs non qualifiés des placements collectifs suisses ou étrangers qui ne sont pas approuvés;
 - e. ne tient pas de comptabilité régulière ou ne conserve pas les livres, les pièces et les documents conformément aux dispositions applicables;
-- f.[^208]
+- f.[^236]
   dans le rapport annuel ou le rapport semestriel:
   - 1. donne de fausses indications ou passe sous silence des faits importants,
   - 2. ne donne pas toutes les informations obligatoires;
-- g.[^209]
+- g.[^237]
   enfreint les dispositions concernant le rapport annuel ou le rapport semestriel, à savoir:
   - 1. ne les établit pas ou ne les établit pas en bonne et due forme,
   - 2. ne les publie pas ou ne les publie pas dans les délais prescrits;
 - h. donne de fausses informations ou refuse de donner les informations exigées à la société d’audit, au chargé d’enquête, au gérant, au liquidateur ou à la FINMA;
-- i.[^210] ...
+- i.[^238] …
 - j. viole gravement les devoirs qui lui sont imposés en qualité d’expert chargé des estimations;
-- k.[^211] ...
-- l.[^212] ...
+- k.[^239] …
+- l.[^240] …
 
-<sup>1bis</sup> ...[^213]
+<sup>1bis</sup> …[^241]
 
 <sup>2</sup> Quiconque agit par négligence est puni d’une amende de 250 000 francs au plus.
 
-<sup>3</sup> ...[^214]
+<sup>3</sup> …[^242]
 
 ###### Art. 149 Contraventions
 
@@ -1326,26 +1540,28 @@ Est puni d’une amende de 500 000 francs au plus quiconque, intentionnellement:
 
 - a. enfreint la disposition sur la protection contre la tromperie et la confusion (art. 12);
 - b. donne, dans la publicité, des indications non autorisées, fausses ou fallacieuses sur un placement collectif;
-- c.[^215] ...
+- c.[^243] …
 - d. ne fait pas les annonces prescrites à la FINMA, à la Banque nationale suisse ou aux investisseurs ou donne dans celles-ci de fausses indications;
-- e.[^216] ...
-- f.[^217] ne tient pas correctement le registre des actions visé à l’art. 46, al. 3.
+- e.[^244] …
+- f.[^245] ne tient pas correctement le registre des actions visé à l’art. 46, al. 3;
+- g.[^246] enfreint la disposition sur l’information des investisseurs et la dénomination d’un L-QIF (art. 118*e*);
+- h.[^247] enfreint l’obligation d’annoncer visée à l’art. 118*f*, al. 1.
 
-<sup>2</sup> ...[^218]
+<sup>2</sup> …[^248]
 
-<sup>3</sup> ...[^219]
+<sup>3</sup> …[^249]
 
-<sup>4</sup> ...[^220]
+<sup>4</sup> …[^250]
 
-###### Art. 150[^221]
+###### Art. 150[^251]
 
-###### Art. 151[^222]
+###### Art. 151[^252]
 
-# Titre 7 Dispositions finales[^223]
+# Titre 7 Dispositions finales[^253]
 
-## Chapitre 1 Exécution; abrogation et modification du droit en vigueur[^224]
+## Chapitre 1 Exécution; abrogation et modification du droit en vigueur[^254]
 
-###### Art. 152[^225] Exécution
+###### Art. 152[^255] Exécution
 
 <sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution.
 
@@ -1355,23 +1571,23 @@ Est puni d’une amende de 500 000 francs au plus quiconque, intentionnellement:
 
 L’abrogation et la modification du droit en vigueur sont réglées dans l’annexe.
 
-## Chapitre 2 ...
+## Chapitre 2 …
 
-###### Art. 154 à 158[^226]
+###### Art. 154 à 158[^256]
 
-## Chapitre 3 ...
+## Chapitre 3 …
 
-###### Art. 158a à 158e[^227]
+###### Art. 158a à 158e[^257]
 
-## Chapitre 4 Référendum et entrée en vigueur[^228]
+## Chapitre 4 Référendum et entrée en vigueur[^258]
 
-###### Art. 159 ...[^229]
+###### Art. 159 …[^259]
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2007[^230]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2007[^260]
 
 Annexe
 
@@ -1381,243 +1597,273 @@ Annexe
 
 I
 
-La loi fédérale du 18 mars 1994 sur les fonds de placement[^231] est abrogée.
+La loi fédérale du 18 mars 1994 sur les fonds de placement[^261] est abrogée.
 
 II
 
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 
-...[^232]
+…[^262]
 
-[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes. RS 101
-[^2]: FF 2005 5993
-[^3]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 101
+[^3]: FF 2005 5993
 [^4]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^5]: Abrogées par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^6]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^5]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^6]: Abrogées par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
 [^7]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^8]: RS 210
-[^9]: Introduite par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Abrogée par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^10]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Abrogé par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^11]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^8]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^9]: RS 210
+[^10]: Introduite par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Abrogée par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^11]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Abrogé par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
 [^12]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^13]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^14]: Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^15]: Abrogés par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^16]: RS 950.1
-[^17]: Nouvelle teneur de la phrase selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^18]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^19]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^20]: Introduit par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^21]: RS 950.1
-[^22]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^23]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^24]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^25]: Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^26]: RS 956.1
+[^13]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^14]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^15]: Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^16]: Abrogés par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^17]: RS 950.1
+[^18]: Nouvelle teneur de la phrase selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^19]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^20]: RS 954.1
+[^21]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^22]: Introduit par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^23]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^24]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^25]: Nouvelle expression selon le ch. I al. 1 de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^26]: RS 950.1
 [^27]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^28]: Abrogée par le ch. I de la LF du 28 sept. 2012, avec effet au 1er juin 2013 (RO 2013 585; FF 2012 3383).
-[^29]: Abrogée par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^30]: Nouvelle teneur selon le ch. III de la LF du 25 sept. 2015 (Droit des raisons de commerce), en vigueur depuis le 1er juil. 2016 (RO 2016 1507; FF 2014 9105).
-[^31]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^32]: Abrogée par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^33]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^34]: Abrogées par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^35]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^36]: Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^28]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^29]: RS 961.01
+[^30]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^31]: Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^32]: RS 956.1
+[^33]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^34]: Abrogée par le ch. I de la LF du 28 sept. 2012, avec effet au 1er juin 2013 (RO 2013 585; FF 2012 3383).
+[^35]: Abrogée par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^36]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
 [^37]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^38]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^39]: Introduite par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^40]: RS 220
-[^41]: Nouvelle expression selon le ch. I 6 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585). Il a été tenu compte de cette mod. dans tout le texte.
-[^42]: Introduit par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^43]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^44]: Abrogé par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^45]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^46]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^47]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^48]: Abrogés par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^49]: Abrogé par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^50]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^51]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^38]: Abrogée par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^39]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^40]: Abrogées par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^41]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^42]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^43]: Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^44]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^45]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^46]: Introduite par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^47]: RS 220
+[^48]: Nouvelle expression selon le ch. I 6 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585). Il a été tenu compte de cette mod. dans tout le texte.
+[^49]: Introduit par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^50]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^51]: Abrogé par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
 [^52]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^53]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^54]: Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^55]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^56]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^57]: RS 950.1
-[^58]: Nouvelle teneur de la phrase selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^59]: Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^60]: RS 220
-[^61]: Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^62]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^63]: RS 172.021
-[^64]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^65]: Abrogés par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^66]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^67]: RS 954.1
-[^68]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^69]: RS 220
+[^53]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^54]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^55]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^56]: Abrogés par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^57]: Abrogé par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^58]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^59]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^60]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^61]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^62]: Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^63]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^64]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^65]: RS 950.1
+[^66]: Nouvelle teneur de la phrase selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^67]: Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^68]: RS 220
+[^69]: Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
 [^70]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^71]: Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^72]: RS 220
-[^73]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^74]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^75]: Nouvelle teneur selon l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^76]: RS 958.1
-[^77]: Nouvelle teneur selon le ch. I 6 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
+[^71]: RS 172.021
+[^72]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^73]: Abrogés par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^74]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^75]: RS 954.1
+[^76]: Nouvelle teneur de la phrase selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^77]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
 [^78]: RS 220
-[^79]: Phrase introduite par le ch. I 6 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
-[^80]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^81]: Introduit par le ch. I 6 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
-[^82]: RS 220
-[^83]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^84]: RS 220
-[^85]: RS 220
-[^86]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^87]: RS 950.1
-[^88]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^89]: RS 954.1
-[^90]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^91]: RS 220
-[^92]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^93]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^94]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^95]: Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^96]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^97]: RS 950.1
-[^98]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^99]: Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^100]: RS 952.0
-[^101]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^102]: RS 950.1
-[^103]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^104]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^79]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^80]: Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^81]: RS 220
+[^82]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^83]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^84]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^85]: Nouvelle teneur selon l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^86]: RS 958.1
+[^87]: Nouvelle teneur selon le ch. I 6 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
+[^88]: RS 220
+[^89]: Phrase introduite par le ch. I 6 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
+[^90]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^91]: Introduit par le ch. I 6 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
+[^92]: RS 220
+[^93]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^94]: RS 220
+[^95]: RS 220
+[^96]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^97]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^98]: RS 950.1
+[^99]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^100]: RS 954.1
+[^101]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^102]: RS 220
+[^103]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^104]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
 [^105]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^106]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^107]: RS 954.1
-[^108]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^109]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^110]: Abrogés par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^111]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^112]: RS 220. Actuellement «les art. 957 ss CO».
-[^113]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^114]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^115]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^116]: RS 221.301
-[^117]: RS 220
-[^118]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^119]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^106]: Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^107]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^108]: RS 950.1
+[^109]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^110]: Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^111]: RS 952.0
+[^112]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^113]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^114]: RS 950.1
+[^115]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^116]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^117]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^118]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^119]: RS 954.1
 [^120]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^121]: RS 220
-[^122]: Nouvelle teneur selon le ch. III de la LF du 25 sept. 2015 (Droit des raisons de commerce), en vigueur depuis le 1er juil. 2016 (RO 2016 1507; FF 2014 9105).
-[^123]: Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^124]: RS 220
-[^125]: RS 220
-[^126]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^127]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^128]: RS 220
-[^129]: RS 220
-[^130]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^131]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^132]: Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^133]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^134]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^135]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^136]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^137]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^138]: Introduite par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^139]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^140]: RS 950.1
-[^141]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^142]: Introduit par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^143]: RS 952.0
-[^144]: RS 950.1
-[^145]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^146]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^147]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^148]: Introduit par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^149]: Nouvelle expression selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741). Il a été tenu compte de cette mod. dans tout le texte.
-[^150]: RS 221.302
-[^151]: RS 956.1
-[^152]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^153]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^154]: Abrogée par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^155]: Abrogé par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^156]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^157]: Abrogé par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^121]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^122]: Abrogés par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^123]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^124]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^125]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^126]: RS 220. Actuellement «les art. 957 ss CO».
+[^127]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^128]: Nouvelle expression selon le ch. I al. 3 de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^129]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^130]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^131]: RS 221.301
+[^132]: RS 220
+[^133]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^134]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^135]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^136]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^137]: RS 220
+[^138]: Nouvelle teneur selon le ch. III de la LF du 25 sept. 2015 (Droit des raisons de commerce), en vigueur depuis le 1er juil. 2016 (RO 2016 1507; FF 2014 9105).
+[^139]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^140]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^141]: Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^142]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^143]: RS 220
+[^144]: Nouvelle expression selon le ch. I al. 2 de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^145]: RS 220
+[^146]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^147]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^148]: RS 220
+[^149]: RS 220
+[^150]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^151]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^152]: Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^153]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^154]: RS 950.1
+[^155]: RS 954.1
+[^156]: RS 961.01
+[^157]: RS 221.302
 [^158]: RS 220
-[^159]: Introduit par l’annexe ch. 4 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^160]: Introduit par l’annexe ch. 4 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^161]: Abrogés par l’annexe ch. 4 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), avec effet au 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^162]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^163]: Abrogé par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^164]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^165]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^166]: RS 956.1
-[^167]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^168]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^169]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^170]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^171]: RS 281.1
-[^172]: RS 220
-[^173]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
-[^174]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^175]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^176]: RS 281.1
-[^177]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^178]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^179]: RS 281.1
+[^159]: RS 954.1
+[^160]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^161]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^162]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^163]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^164]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^165]: Introduite par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^166]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^167]: RS 950.1
+[^168]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^169]: Introduit par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^170]: RS 952.0
+[^171]: RS 950.1
+[^172]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^173]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^174]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^175]: Introduit par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^176]: Nouvelle expression selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741). Il a été tenu compte de cette mod. dans tout le texte.
+[^177]: RS 221.302
+[^178]: RS 956.1
+[^179]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 [^180]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^181]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^182]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^183]: RS 952.0
-[^184]: Introduit par l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers (RO 2015 5339; FF 2014 7235). Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^185]: RS 281.1
-[^186]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^187]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^188]: Abrogé par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^189]: Abrogé par l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^181]: Abrogée par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^182]: Abrogé par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^183]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^184]: Abrogé par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^185]: RS 220
+[^186]: Introduit par l’annexe ch. 4 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^187]: Introduit par l’annexe ch. 4 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^188]: Abrogés par l’annexe ch. 4 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), avec effet au 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^189]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
 [^190]: Abrogé par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^191]: Abrogé par l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^192]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^193]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^194]: RS 951.11
-[^195]: Nouvelle teneur de la 2e phrase selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^196]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^197]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^198]: RS 954.1
-[^199]: Nouvelle teneur de la 3e phrase selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^200]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^201]: RS 220
-[^202]: Nouvelle teneur selon l’annexe ch. 28 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^203]: Nouvelle teneur selon le ch. I 1 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en matière de violation du secret professionnel, en vigueur depuis le 1er juil. 2015 (RO 2015 1535; FF 2014 5997 6007).
-[^204]: Nouvelle teneur selon le ch. I 1 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en matière de violation du secret professionnel, en vigueur depuis le 1er juil. 2015 (RO 2015 1535; FF 2014 5997 6007).
-[^205]: Abrogée par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^206]: Abrogée par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^207]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^208]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^209]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^210]: Abrogée par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^211]: Abrogée par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^212]: Introduite par le ch. I 1 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en matière de violation du secret professionnel (RO 2015 1535; FF 2014 5997 6007). Abrogée par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^213]: Introduit par le ch. I 1 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en matière de violation du secret professionnel (RO 2015 1535; FF 2014 5997 6007). Abrogé par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^214]: Abrogé par l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^215]: Abrogée par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^216]: Abrogée par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^217]: Introduite par le ch. I 6 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
-[^218]: Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^191]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^192]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^193]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^194]: RS 956.1
+[^195]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^196]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^197]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
+[^198]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^199]: RS 281.1
+[^200]: RS 220
+[^201]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
+[^202]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^203]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^204]: RS 281.1
+[^205]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^206]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^207]: RS 281.1
+[^208]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^209]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^210]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^211]: RS 952.0
+[^212]: Introduit par l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers (RO 2015 5339; FF 2014 7235). Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^213]: RS 281.1
+[^214]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^215]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^216]: Abrogé par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^217]: Abrogé par l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^218]: Abrogé par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
 [^219]: Abrogé par l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^220]: Abrogé par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^221]: Abrogé par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^222]: Abrogé par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^223]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^224]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^220]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^221]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^222]: RS 951.11
+[^223]: Nouvelle teneur de la 2e phrase selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^224]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
 [^225]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^226]: Abrogés par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^227]: Introduits par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Abrogés par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^228]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^229]: Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^230]: ACF du 22 nov. 2006.
-[^231]: [RO 1994 2523; 2000 2355 annexe ch. 27; 2004 1985 annexe ch. II 4]
-[^232]: Les mod. peuvent être consultées au RO 2006 5379.
+[^226]: RS 954.1
+[^227]: Nouvelle teneur de la 3e phrase selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^228]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^229]: RS 220
+[^230]: Nouvelle teneur selon l’annexe ch. 28 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^231]: Nouvelle teneur selon le ch. I 1 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en matière de violation du secret professionnel, en vigueur depuis le 1er juil. 2015 (RO 2015 1535; FF 2014 5997 6007).
+[^232]: Nouvelle teneur selon le ch. I 1 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en matière de violation du secret professionnel, en vigueur depuis le 1er juil. 2015 (RO 2015 1535; FF 2014 5997 6007).
+[^233]: Abrogée par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^234]: Abrogée par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^235]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^236]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^237]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^238]: Abrogée par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^239]: Abrogée par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^240]: Introduite par le ch. I 1 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en matière de violation du secret professionnel (RO 2015 1535; FF 2014 5997 6007). Abrogée par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^241]: Introduit par le ch. I 1 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en matière de violation du secret professionnel (RO 2015 1535; FF 2014 5997 6007). Abrogé par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^242]: Abrogé par l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^243]: Abrogée par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^244]: Abrogée par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^245]: Introduite par le ch. I 6 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
+[^246]: Introduite par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^247]: Introduite par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^248]: Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^249]: Abrogé par l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^250]: Abrogé par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^251]: Abrogé par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^252]: Abrogé par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^253]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^254]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^255]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^256]: Abrogés par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^257]: Introduits par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Abrogés par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^258]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^259]: Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^260]: ACF du 22 nov. 2006.
+[^261]: [RO 1994 2523; 2000 2355 annexe ch. 27; 2004 1985 annexe ch. II 4]
+[^262]: Les mod. peuvent être consultées au RO 2006 5379.
