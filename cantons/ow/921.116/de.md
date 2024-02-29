@@ -1,132 +1,90 @@
 ---
 jurisdiction: "OW"
 number: "921.116"
-title: "Ausführungsbestimmungen über die Bekämpfung des Feuerbrands"
+title: "Ausführungsbestimmungen über Pflanzenschutzmassnahmen in der Landwirtschaft"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/236954/de"
+version: "2024-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/921.116/versions/1874/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13645"
-format: "pdf"
+format: "lexwork"
 ---
 
 921.116
-Ausführungsbestimmungen
-über die Bekämpfung des Feuerbrands
-vom 3. Juli 2007 (Stand 1. Januar 2017)
+
+Ausführungsbestimmungen<br>über Pflanzenschutzmassnahmen in der Landwirtschaft
+
+vom 30.01.2024 (Stand 01.03.2024)
+
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung der Verordnung über Pflanzenschutz vom 28. Februar
-20011),
-gestützt auf Artikel 3 Absatz 1 Buchstabe f des Einführungsgesetzes zum
-Bundesgesetz über die Landwirtschaft vom 26. Januar 20012),
+
+in Ausführung der Verordnung über den Schutz von Pflanzen vor besonders gefährlichen Schadorganismen (Pflanzengesundheitsverordnung) vom 31. Oktober 2018[^1],
+
+gestützt auf Artikel 3 Absatz 1 Buchstabe g des kantonalen Landwirtschaftsgesetztes vom 25. Januar 2008[^2],
+
 beschliesst:
-Art. 1
 
-Zuständigkeit
+###### Art. 1 Kantonaler Pflanzenschutzdienst
 
-1
+<sup>1</sup> Die Aufgaben des kantonalen Pflanzenschutzdiensts werden vom Amt für Landwirtschaft und Umwelt wahrgenommen.
 
-Das Amt für Landwirtschaft und Umwelt vollzieht die Vorschriften zur Bekämpfung des Feuerbrands und ordnet die notwendigen Massnahmen an.
-Art. 2 *
+###### Art. 2 Gebietsüberwachung
 
-…
+<sup>1</sup> Das Amt für Landwirtschaft und Umwelt ist zuständig für die Gebietsüberwachung nach der Pflanzengesundheitsverordnung und regional bedeutsamer Krankheiten, Schädlingen und Problempflanzen.
 
-Art. 3
+<sup>2</sup> Das Volkswirtschaftsdepartement kann Aufgaben der Gebietsüberwachung Dritten übertragen.
 
-Kostentragung
-a. Grundsatz
+###### Art. 3 Massnahmen
 
-1
+<sup>1</sup> Das Volkswirtschaftsdepartement ordnet die notwendigen Massnahmen zur Bekämpfung von besonders gefährlichen Schadorganismen und regional bedeutsamer Krankheiten, Schädlinge und Problempflanzen an.
 
-Die nach Abzug des Bundesbeitrags verbleibenden Kosten werden vom
-Kanton getragen.
-Art. 4
+<sup>2</sup> Bei Massnahmen in Naturschutzgebieten, inventarisierten Objekten sowie Flächen mit bestehenden Bewirtschaftungsvereinbarungen nach dem Bundesgesetz über den Natur- und Heimatschutz[^3] ist vorgängig das Amt für Wald und Landschaft zu konsultieren.
 
-b. Aufwand der Gemeinden
+<sup>3</sup> Das Volkswirtschaftsdepartement kann Aufgaben zur Umsetzung von Massnahmen Dritten übertragen.
 
-1
+###### Art. 4 Beiträge
 
-Die vom Bund anerkannten Kosten für den Aufwand der Gemeinden
-werden nach Abzug des Bundesbeitrags vom Kanton getragen.
-Art. 5
-1
+<sup>1</sup> Der Kanton kann für die Überwachung und angeordnete Massnahmen Beiträge leisten.
 
-Inkrafttreten
+<sup>2</sup> Es besteht kein Rechtsanspruch auf Beiträge.
 
-Diese Ausführungsbestimmungen treten rückwirkend ab 15. Juni 2007 in
-Kraft.
-1)
-2)
+###### Art. 5 Höhe der Beiträge
 
-SR 916.20
-GDB 921.1
+<sup>1</sup> Das Volkswirtschaftsdepartement legt im Einzelfall die Höhe der Beiträge fest. Es berücksichtigt dabei die Erkenntnisse des eidgenössischen und kantonalen Pflanzenschutzdiensts sowie die Beiträge des Bundes und Dritter.
 
-OGS 2007, 41
+###### Art. 6 Rückerstattung von Beiträgen
 
-921.116
-Informationen zum Erlass
-Ursprüngliche Fundstelle: OGS 2007, 41
-Ursprüngliches Inkrafttreten: 15. Juni 2007
-Geändert durch:
-- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64)
+<sup>1</sup> Zu Unrecht bezogene Kantonsbeiträge sind zurückzuerstatten.
 
-2
+###### Art. 7 Überwachung der Massnahmen
 
-921.116
+<sup>1</sup> Das Amt für Landwirtschaft und Umwelt überwacht die Umsetzung der angeordneten Massnahmen. Es kann Kontrollen durchführen und Unterlagen einverlangen.
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+<sup>2</sup> Das Amt für Landwirtschaft und Umwelt kann Überwachungsaufgaben Dritten übertragen.
 
-Inkrafttreten
+**Informationen zum Erlass**
 
-Element
+Ursprüngliche Fundstelle: OGS 2024, 2
 
-Änderung
+Ursprüngliches Inkrafttreten: 1. März 2024
 
-Fundstelle
+Aufgehobener Erlass:
 
-03.07.2007
-08.11.2016
+AB über die Bekämpfung des Feuerbrands vom 3. Juli 2007 (OGS 2007, 41, OGS 2016, 64)
 
-15.06.2007
-01.01.2017
+OGS 2024, 2
 
-Erlass
-Art. 2
+# Änderungstabelle - Nach Beschluss
 
-Erstfassung
-aufgehoben
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 30.01.2024 | 01.03.2024 | Erlass | Erstfassung | OGS 2024, 2 |
 
-OGS 2007, 41
-OGS 2016, 64
+# Änderungstabelle - Nach Artikel
 
-3
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.01.2024 | 01.03.2024 | Erstfassung | OGS 2024, 2 |
 
-921.116
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Art. 2
-
-03.07.2007
-08.11.2016
-
-15.06.2007
-01.01.2017
-
-Erstfassung
-aufgehoben
-
-OGS 2007, 41
-OGS 2016, 64
-
-4
+[^1]: SR 916.20
+[^2]: GDB 921.1
+[^3]: NHG; SR 451
