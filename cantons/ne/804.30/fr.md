@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "804.30"
 title: "Règlement d'application de la loi fédérale sur les stupéfiants"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/226206/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238657/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11899"
 format: "pdf"
 ---
@@ -18,11 +18,11 @@ Règlement d'application
 de la loi fédérale sur les stupéfiants
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur les stupéfiants et les substances psychotropes (LStup),
-du 3 octobre 19511), et ses ordonnances d'exécution;
+vu la loi fédérale sur les stupéfiants et les substances psychotropes (LStup), du
+3 octobre 19511), et ses ordonnances d'exécution;
 vu la loi de santé, du 6 février 19952);
 vu la loi sur l'aide financière aux établissements spécialisés pour enfants et
 adolescents du canton, du 22 novembre 19673);
@@ -42,8 +42,8 @@ Organes d'application
 Autorités
 cantonales
 
-Article premier6) Le Département de l’économie, de la sécurité et de la
-culture ainsi que le Département des finances et de la santé sont chargés de
+Article premier6) Le Département de l’économie, de la sécurité et de la culture
+ainsi que le Département de la santé, des régions et des sports sont chargés de
 l'application de la loi fédérale sur les stupéfiants, du 3 octobre 1951, et de ses
 ordonnances d'exécution.
 
@@ -63,8 +63,8 @@ FO 2001 N° 73
 6) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N°
-21), avec effet immédiat.
+l'organisation des départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10),
+avec effet au 1er mars 2024
 
 1
 
@@ -78,22 +78,22 @@ l’économie, de la
 sécurité et de la
 culture
 
-Art. 3 1Le Département de l’économie, de la sécurité et de la culture (ciaprès: le DESC) exerce les attributions qui lui sont conférées par l'article 8,
-alinéas 1 et 2, de la loi de santé.
+Art. 3 1Le Département de l’économie, de la sécurité et de la culture (ci-après:
+le DESC) exerce les attributions qui lui sont conférées par l'article 8, alinéas 1
+et 2, de la loi de santé.
 2
 
 Il délivre les autorisations prévues aux articles 4 et 14 LStup.
 
 3
 
-Il peut priver, pour un temps déterminé ou à titre définitif, des droits que
-confère l'article 9 LStup, la personne exerçant une profession médicale
-devenue toxico-dépendante ou qui contrevient aux articles 19 à 22 LStup.
+Il peut priver, pour un temps déterminé ou à titre définitif, des droits que confère
+l'article 9 LStup, la personne exerçant une profession médicale devenue toxicodépendante ou qui contrevient aux articles 19 à 22 LStup.
 Service de la
 santé publique
 
 Art. 4 1Le service de la santé publique (ci-après: le service) est l'organe
-d'exécution du DJSC au sens de l'article 8, alinéa 3, de la loi de santé.
+d'exécution du DESC au sens de l'article 8, alinéa 3, de la loi de santé.
 2
 
 Il est l'autorité compétente pour exécuter toutes les tâches prévues par la
@@ -124,8 +124,8 @@ la navigation
 Art. 6 Le service des automobiles et de la navigation est compétent pour la
 délivrance ou le retrait du permis d'élève conducteur ou du permis de conduire
 pour les personnes qui, du fait de leur dépendance pathologique, pourraient
-constituer un danger pour la sécurité routière selon l'article 14, alinéa 2, lettre
-c, et 16, alinéa 1, LCR7).
+constituer un danger pour la sécurité routière selon l'article 14, alinéa 2, lettre c,
+et 16, alinéa 1, LCR7).
 
 7)
 
@@ -140,16 +140,16 @@ Section 1: Médecins
 (médecins, médecins-dentistes et médecins-vétérinaires)
 Justificatifs
 
-Art. 7 Les médecins, médecins-dentistes et médecins-vétérinaires doivent
-être en mesure de justifier en tout temps, sur requête du service, leurs
-acquisitions de stupéfiants et l'emploi qu'ils en ont fait.
+Art. 7 Les médecins, médecins-dentistes et médecins-vétérinaires doivent être
+en mesure de justifier en tout temps, sur requête du service, leurs acquisitions
+de stupéfiants et l'emploi qu'ils en ont fait.
 
 Prescriptions
 
 Art. 8 1Les médecins, médecins-dentistes et médecins-vétérinaires doivent
-prescrire les stupéfiants conformément aux articles 41 à 43 de l'ordonnance
-sur les stupéfiants et les substances psychotropes (OStup), du 29 mai 19968),
-en utilisant exclusivement les formules d'ordonnance officielles.
+prescrire les stupéfiants conformément aux articles 41 à 43 de l'ordonnance sur
+les stupéfiants et les substances psychotropes (OStup), du 29 mai 19968), en
+utilisant exclusivement les formules d'ordonnance officielles.
 2
 
 Ils sont tenus:
@@ -160,36 +160,34 @@ numéro des ordonnances manquantes.
 Prescription
 simplifiée
 
-Art. 9 1La prescription simplifiée des stupéfiants visée à l'article 44 Ostup
-peut se faire au moyen d'un formulaire d'ordonnance normal.
+Art. 9 1La prescription simplifiée des stupéfiants visée à l'article 44 Ostup peut
+se faire au moyen d'un formulaire d'ordonnance normal.
 2
 
-Le médecin qui prescrit un stupéfiant est tenu d'indiquer la durée du
-traitement, conformément à l'article 44, alinéa 2, OStup, ainsi que la posologie
-journalière. Si la durée dépasse six mois, une nouvelle ordonnance doit être
-établie.
+Le médecin qui prescrit un stupéfiant est tenu d'indiquer la durée du traitement,
+conformément à l'article 44, alinéa 2, OStup, ainsi que la posologie journalière.
+Si la durée dépasse six mois, une nouvelle ordonnance doit être établie.
 Utilisation et
 inventaire
 
 Art. 10 1Les médecins-vétérinaires autorisés à tenir une pharmacie privée ont
 l'obligation d'inscrire dans un journal toute quantité de stupéfiants utilisée. Ils
-y indiqueront également la quantité administrée ou dispensée dans chaque
-cas ainsi que le nom du propriétaire et de son animal.
+y indiqueront également la quantité administrée ou dispensée dans chaque cas
+ainsi que le nom du propriétaire et de son animal.
 2
 
-Ils sont tenus d'établir, au 31 décembre de chaque année, le relevé des
-stocks de stupéfiants qu'ils détiennent, en mentionnant la somme des entrées
-et des sorties.
-Convention franco- Art. 11
+Ils sont tenus d'établir, au 31 décembre de chaque année, le relevé des stocks
+de stupéfiants qu'ils détiennent, en mentionnant la somme des entrées et des
+sorties.
+Convention franco- Art. 11 Les médecins et les médecins-vétérinaires français qui sont autorisés
 suisse
-
-Les médecins et les médecins-vétérinaires français qui sont autorisés
 à pratiquer dans les communes limitrophes en vertu de la "Convention entre la
+
 Suisse et la France concernant l'admission réciproque des médecins,
 chirurgiens, accoucheurs, sages-femmes et vétérinaires domiciliés à proximité
 de la frontière, à l'exercice de leur art dans les communes limitrophes des deux
-pays", du 29 mai 1889, peuvent utiliser et prescrire des stupéfiants qui leur
-sont nécessaires dans l'exercice de leur profession en Suisse.
+pays", du 29 mai 1889, peuvent utiliser et prescrire des stupéfiants qui leur sont
+nécessaires dans l'exercice de leur profession en Suisse.
 
 Section 2: Institutions
 Justificatifs
@@ -197,6 +195,7 @@ Justificatifs
 Art. 12 1Les hôpitaux ainsi que les établissements spécialisés au sens des
 articles 78, lettres b et c, de la loi de santé, et 1 et 2 du règlement d'exécution
 de la loi sur l'aide financière aux établissements spécialisés pour enfants et
+adolescents du canton, autorisés à détenir et à utiliser des stupéfiants, doivent
 8)
 
 RS 812.121.1
@@ -204,7 +203,6 @@ RS 812.121.1
 3
 
 804.30
-adolescents du canton, autorisés à détenir et à utiliser des stupéfiants, doivent
 être en mesure de justifier en tout temps, sur demande du service, leurs
 acquisitions de stupéfiants et l'emploi qu'ils en ont fait.
 2
@@ -245,15 +243,15 @@ a) justifier en tout temps, sur demande du service, les entrées et les sorties 
 stupéfiants. Ils tiennent à cet effet un livre de magasin;
 b) classer par ordre alphabétique, ensemble et par substance, les bulletins de
 livraison et les ordonnances de stupéfiants;
-c) souligner visiblement, dans le livre d'ordonnances, l'énoncé complet de
-toute prescription contenant un stupéfiant ou, cas échéant, créer un champ
+c) souligner visiblement, dans le livre d'ordonnances, l'énoncé complet de toute
+prescription contenant un stupéfiant ou, cas échéant, créer un champ
 particulier dans le logiciel informatique sécurisé;
 d) inscrire dans le livre d'ordonnances ou dans le logiciel informatique, avec
-l'indication du nom, prénoms, année de naissance et adresse du patient
-ainsi que le motif pour lequel le stupéfiant a été délivré et sa quantité, toute
+l'indication du nom, prénoms, année de naissance et adresse du patient ainsi
+que le motif pour lequel le stupéfiant a été délivré et sa quantité, toute
 dispensation de stupéfiants en cas d'urgence;
-e) établir au 31 décembre de chaque année le relevé des stocks de
-stupéfiants qu'ils détiennent, selon les instructions données par le service;
+e) établir au 31 décembre de chaque année le relevé des stocks de stupéfiants
+qu'ils détiennent, selon les instructions données par le service;
 f) conserver, à disposition du service, l'original de toutes les ordonnances de
 stupéfiants.
 
@@ -267,17 +265,16 @@ inutilisables, aux fins de destruction.
 
 Ils doivent notifier cet envoi à l'Office fédéral de la santé publique.
 
-4
-
-804.30
 CHAPITRE 3
 Traitements de substitution
 Principe
 
+4
+
+804.30
 Art. 17 Seuls les médecins au bénéfice d'une autorisation préalable délivrée,
 pour chaque patient, par le service peuvent dispenser et administrer des
 stupéfiants destinés aux traitements des personnes dépendantes.
-
 Délégation
 
 Art. 18 1Le médecin traitant peut en déléguer la dispensation au pharmacien
@@ -293,18 +290,17 @@ Art. 19 Le service édicte des directives fixant les conditions et les modalité
 d'application relatives aux traitements de substitution.
 
 TITRE III
-Département des finances et de la santé
+Département de la santé, des régions et des sports
 CHAPITRE PREMIER
 Compétences
-Département des
-finances et de la
-santé
+Département de la
+santé, des régions
+et des sports
 
-Art. 209) Le Département des finances et de la santé (ci-après: le DFS) est
-l'autorité compétente pour:
-a) approuver et financer l'organisation et le programme d'activité des
-institutions de traitement et d'assistance conformément aux articles 15 et
-15a LStup;
+Art. 209) Le Département de la santé, des régions et des sports (ci-après: le
+DSRS) est l'autorité compétente pour:
+a) approuver et financer l'organisation et le programme d'activité des institutions
+de traitement et d'assistance conformément aux articles 15 et 15a LStup;
 b) déléguer certaines tâches et attributions à des organisations privées (art.
 15a, al. 3, LStup);
 c) proposer au Conseil d'Etat la composition de la commission cantonale
@@ -314,12 +310,11 @@ CHAPITRE 2
 Commission cantonale addictions
 Composition
 
-Art. 2110) 1Le Conseil d'Etat nomme au début de chaque période législative
-une commission cantonale addictions (ci-après: commission addictions),
-composée de vingt-cinq membres au maximum, comprenant les représentants
-des divers secteurs concernés par les aspects préventifs, sociaux, curatifs et
-répressifs engendrés par l'usage abusif des stupéfiants et autres produits
-psychotropes.
+Art. 2110) 1Le Conseil d'Etat nomme au début de chaque période législative une
+commission cantonale addictions (ci-après: commission addictions), composée
+de vingt-cinq membres au maximum, comprenant les représentants des divers
+secteurs concernés par les aspects préventifs, sociaux, curatifs et répressifs
+engendrés par l'usage abusif des stupéfiants et autres produits psychotropes.
 2
 
 Son président est nommé par le Conseil d'Etat.
@@ -333,6 +328,13 @@ Art. 2211)
 
 La commission addictions se réunit, en principe, six fois par an.
 
+2
+
+Elle est également convoquée par son président chaque fois que les
+circonstances l'exigent ou lorsque deux tiers de ses membres en font la
+demande.
+Organisation
+
 9)
 
 Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
@@ -343,13 +345,6 @@ Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
 5
 
 804.30
-2
-
-Elle est également convoquée par son président chaque fois que les
-circonstances l'exigent ou lorsque deux tiers de ses membres en font la
-demande.
-Organisation
-
 Art. 2312) 1La commission addictions désigne un bureau de cinq à sept
 membres choisis en son sein, dont elle détermine les compétences.
 2
@@ -379,7 +374,7 @@ législatifs en matière d'addictions.
 3
 
 La commission addictions rend compte de ses travaux et soumet ses préavis
-au chef du DFS.
+au chef du DSRS.
 
 TITRE IV
 Dispositions pénales et finales
@@ -406,19 +401,21 @@ Abrogation
 
 Art. 28 Le présent règlement abroge le règlement d'application de la loi
 fédérale sur les stupéfiants, du 6 novembre 198515), ainsi que les directives du
+12 mai 198916) concernant la dispensation de la méthadone dans le traitement
+des personnes dépendantes de la drogue.
+
 12)
 
 Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
 Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
 14) RSN 152.150.10
 15) RLN XI 260
+16) Non publié
 13)
 
 6
 
 804.30
-12 mai 198916) concernant la dispensation de la méthadone dans le traitement
-des personnes dépendantes de la drogue.
 Entrée en vigueur
 et publication
 
@@ -432,9 +429,5 @@ Le présent règlement entre en vigueur immédiatement.
 
 Il sera publié dans la feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
-16)
-
-Non publié
 
 7
