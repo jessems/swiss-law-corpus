@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.014"
 title: "Règlement concernant l'accès aux données fiscales par le guichet sécurisé unique"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/226150/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238608/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11296"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l'accès aux données fiscales
 par le guichet sécurisé unique
 
 Etat au
-1er août 2013
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -37,16 +37,16 @@ sécurisé unique:
 a) la consultation des notifications de taxation de l'impôt direct des personnes
 physiques;
 b) la consultation des décomptes débiteurs de l'impôt à la source;
-c) la consultation des extraits immobiliers et des procès-verbaux de
-l'estimation cadastrale;
+c) la consultation des extraits immobiliers et des procès-verbaux de l'estimation
+cadastrale;
 d) la consultation des notifications de taxation des gains immobiliers;
 e) la consultation des notifications de taxation des droits de mutation.
 
 Accès et
 représentation
 
-Art. 2 1Le contribuable a accès uniquement aux données relatives à sa
-propre situation.
+Art. 2 1Le contribuable a accès uniquement aux données relatives à sa propre
+situation.
 2
 
 Le débiteur d'impôt à la source a accès aux données relatives au décompte
@@ -58,10 +58,9 @@ dans le cadre des pouvoirs de représentation conférés par le mandant. Est
 considérée comme mandataire la personne mentionnée en tant que tel sur la
 déclaration d'impôt signée par le contribuable, pour les prestations relatives à
 cet impôt.
-Toute personne peut consulter les extraits immobiliers à condition qu’elle
-rende son intérêt vraisemblable. Cet intérêt est rendu vraisemblable en
-particulier lorsque la demande d’extrait est directement liée à la conclusion
-d'un contrat.
+Toute personne peut consulter les extraits immobiliers à condition qu’elle rende
+son intérêt vraisemblable. Cet intérêt est rendu vraisemblable en particulier
+lorsque la demande d’extrait est directement liée à la conclusion d'un contrat.
 4
 
 FO 2005 N° 13
@@ -79,8 +78,8 @@ Art. 3 Les prestations suivantes sont disponibles sur le guichet sécurisé
 unique:
 a) la consultation des comptes courants de l'impôt direct des personnes
 physiques;
-b) la consultation des échéances et les montants des documents de
-perception de l'impôt direct des personnes physiques;
+b) la consultation des échéances et les montants des documents de perception
+de l'impôt direct des personnes physiques;
 c) la consultation des bases de calcul des tranches de l'impôt direct des
 personnes physiques;
 d) la consultation des comptes courants de l'impôt à la source.
@@ -88,8 +87,8 @@ d) la consultation des comptes courants de l'impôt à la source.
 Accès et
 représentation
 
-Art. 4 1Le contribuable a accès uniquement aux données relatives à sa
-propre situation.
+Art. 4 1Le contribuable a accès uniquement aux données relatives à sa propre
+situation.
 2
 
 Le débiteur d'impôt à la source a accès aux données relatives au décompte
@@ -148,14 +147,16 @@ Le présent arrêté entre en vigueur avec effet au 1er mars 2005.
 
 2
 
-Le Département des finances et de la santé est chargé de veiller à l'exécution
-du présent règlement qui sera publié dans la Feuille officielle et inséré au
-Recueil de la législation neuchâteloise.
+Le Département de la formation, des finances et de la digitalisation est chargé
+de veiller à l'exécution du présent règlement qui sera publié dans la Feuille
+officielle et inséré au Recueil de la législation neuchâteloise.
 
 4)
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 3
