@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.16"
 title: "Beschluss über die Strassenverkehrsgebühren"
 lang: "fr"
-version: "2022-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.16/versions/7492/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.16/versions/7895/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6091"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté fixant les émoluments en matière de circulation routière
 
-du 12.07.1991 (version entrée en vigueur le 01.07.2022)
+du 12.07.1991 (version entrée en vigueur le 01.03.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -225,8 +225,8 @@ Arrête:
 - e) pour un abonnement forfaitaire annuel pour la fourniture de renseignements aux compagnies d'assurances et professionnelles de la branche, selon l'importance du travail:
 - f) pour la délivrance d'une vignette pour cyclomoteurs:
 - g) pour les tâches administratives et techniques en vue de la délivrance des plaques professionnelles, selon l'importance du travail:
-- h) pour l'envoi d'un téléfax, en fonction de la destination, par page:
-- i) pour le remboursement par chèque d'un crédit d'impôt:
+- h) …
+- i) …
 - j) pour les travaux effectués par du personnel spécialisé en informatique, y compris les frais d'utilisation de moyens informatiques, par heure et par personne:
 - k) pour les recherches de police par traitement électronique des données (TED), par cas:
 - l) pour les tâches ou travaux, effectués par le personnel de l'OCN, qui ne font pas l'objet d'un émolument selon une autre disposition du présent arrêté, par heure et par personne:
@@ -303,6 +303,10 @@ BL/AGS 1991 f 335 / d 341
 | 03.05.2022 | Art. 3 al. 1 | modifié | 01.07.2022 | 2022_049 |
 | 03.05.2022 | Art. 3 al. 1, a) | modifié | 01.07.2022 | 2022_049 |
 | 03.05.2022 | Art. 4a | introduit | 01.07.2022 | 2022_049 |
+| 28.11.2023 | Art. 1 al. 1, a) | modifié | 01.03.2024 | 2023_114 |
+| 28.11.2023 | Art. 1 al. 3, b), 1. | modifié | 01.03.2024 | 2023_114 |
+| 28.11.2023 | Art. 12 al. 1, h) | abrogé | 01.03.2024 | 2023_114 |
+| 28.11.2023 | Art. 12 al. 1, i) | abrogé | 01.03.2024 | 2023_114 |
 
 # Tableau des modifications – Par article
 
@@ -316,6 +320,8 @@ BL/AGS 1991 f 335 / d 341
 | Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | modifié | 10.02.2003 | 01.04.2003 | 2003_038 |
 | Art. 1 | modifié | 06.11.2007 | 01.01.2008 | 2007_103 |
+| Art. 1 al. 1, a) | modifié | 28.11.2023 | 01.03.2024 | 2023_114 |
+| Art. 1 al. 3, b), 1. | modifié | 28.11.2023 | 01.03.2024 | 2023_114 |
 | Art. 2 | modifié | 10.01.1994 | 01.02.1994 | BL/AGS 1994 f 39 / f 40 |
 | Art. 2 | modifié | 24.08.1999 | 01.02.2000 | BL/AGS 1999 f 267 / d 271 |
 | Art. 3 | modifié | 22.04.1997 | 01.05.1997 | BL/AGS 1997 f 187 / d 190 |
@@ -363,3 +369,5 @@ BL/AGS 1991 f 335 / d 341
 | Art. 12 | modifié | 18.06.2001 | 01.07.2001 | BL/AGS 2001 f 255 / d 258 |
 | Art. 12 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 12 | modifié | 22.08.2017 | 01.01.2018 | 2017_069 |
+| Art. 12 al. 1, h) | abrogé | 28.11.2023 | 01.03.2024 | 2023_114 |
+| Art. 12 al. 1, i) | abrogé | 28.11.2023 | 01.03.2024 | 2023_114 |
