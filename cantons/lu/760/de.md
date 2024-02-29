@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "760"
 title: "Wasserbaugesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/760/versions/3461/show_as_json"
+version: "2024-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/760/versions/4182/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11287"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wasserbaugesetz
 
 (WBG)
 
-vom 17.06.2019 (Stand 01.01.2020)
+vom 17.06.2019 (Stand 01.03.2024)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -203,6 +203,8 @@ beschliesst:
 ###### § 17 Bewilligungsverfahren
 
 <sup>1</sup> Das Wasserbauprojekt ist nach den vom Regierungsrat in der Verordnung festgelegten Vorgaben öffentlich bekannt zu machen und zusammen mit den Beilagen öffentlich aufzulegen. Ist das Projektbewilligungsverfahren (Leitverfahren gemäss § 192a des Planungs- und Baugesetzes[^5]) mit weiteren Verfahren zu koordinieren, sorgt die Instruktionsinstanz für eine gemeinsame öffentliche Auflage aller massgebenden Unterlagen.
+
+<sup>1<sup>bis</sup></sup> Vor der öffentlichen Auflage ist den von einem Landerwerb betroffenen Grundeigentümerschaften frühzeitig ein Entwurf des Landerwerbsvertrags zu unterbreiten. Der Regierungsrat kann in der Verordnung Ausnahmen vorsehen für den Erwerb von geringfügigen Flächen oder wenn die frühzeitige Aushändigung des Entwurfes aufgrund besonderer Umstände zu erheblichen Verzögerungen in der weiteren Projektplanung führen würde. \*
 
 <sup>2</sup> Das Projekt ist während 20 Tagen öffentlich aufzulegen, sofern das Bundesrecht nichts anderes vorsieht.
 
@@ -478,6 +480,7 @@ G 2019-043
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 17.06.2019 | 01.01.2020 | Erstfassung | G 2019-043 |
+| § 17 Abs. 1<sup>bis</sup> | 04.12.2023 | 01.03.2024 | eingefügt | G 2024-002 |
 | § 40 Abs. 2 | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-060 |
 | § 44 Abs. 1 | 09.09.2019 | 01.01.2020 | geändert | G 2019-060 |
 | § 44 Abs. 4 | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-060 |
@@ -490,6 +493,7 @@ G 2019-043
 | 09.09.2019 | 01.01.2020 | § 40 Abs. 2 | eingefügt | G 2019-060 |
 | 09.09.2019 | 01.01.2020 | § 44 Abs. 1 | geändert | G 2019-060 |
 | 09.09.2019 | 01.01.2020 | § 44 Abs. 4 | eingefügt | G 2019-060 |
+| 04.12.2023 | 01.03.2024 | § 17 Abs. 1<sup>bis</sup> | eingefügt | G 2024-002 |
 
 [^1]: B 125-2018
 [^2]: SRL Nr. 730
