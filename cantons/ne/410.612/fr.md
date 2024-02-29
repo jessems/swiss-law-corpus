@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.612"
 title: "Arrêté concernant le remboursement des contributions communales en matière d'enseignement"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208792/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238542/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9975"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant le remboursement des contributions
 communales en matière d'enseignement
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -47,8 +47,8 @@ La même règle est applicable aux parents qui envoient leurs enfants dans une
 d'enseignement.
 Montant maximum
 
-Art. 24) 1Le montant de la part due par les parents ne peut excéder 2800
-francs par année.
+Art. 24) 1Le montant de la part due par les parents ne peut excéder 2800 francs
+par année.
 2
 
 Le principe du remboursement et le montant sont fixés par arrêté du Conseil
@@ -56,23 +56,28 @@ général.
 Dispositions
 finales
 
-Art. 35) 1Le Département de la formation, de la digitalisation et des sports est
-chargé de l'application du présent arrêté.
+Art. 35) 1Le Département de la formation, des finances et de la digitalisation
+(DFFD) est chargé de l'application du présent arrêté.
 2
 
 L'entrée en vigueur porte effet au début de l'année scolaire 1992–1993.
 Cependant, les élèves régulièrement inscrits dans une école publique pour
 l'année scolaire 1991–1992 restent au bénéfice de l'arrêté du 13 octobre 1986,
 révisé le 8 novembre 1989, pour toute la durée des études dans cette école.
+
 RLN XII 89
 1) RSN 410.10
 2) RSN 410.131
 3) RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
 4) Teneur selon A du 16 mars 1992 (RLN XVI 275)
-5) Teneur selon A du 16 mars 1992 (RLN XVI 275). La désignation du département a été
-adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant
-modification de l’A fixant les attributions et l'organisation des départements et de la
-chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet immédiat.
+5) Teneur selon A du 16 mars 1992 (RLN XVI 275). La désignation du département a été adaptée
+en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et
+de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de
+l’A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 6
+mars 2024 (FO 2024 N° 10), avec effet au 1er mars 2024
 
 1
+
+000.000
+
+2
