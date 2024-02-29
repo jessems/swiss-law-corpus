@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.16"
 title: "Beschluss über die Strassenverkehrsgebühren"
 lang: "fr"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/220494/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236399/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6091"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 781.16
 Arrêté fixant les émoluments en matière de circulation
 routière
-du 12.07.1991 (version entrée en vigueur le 01.07.2022)
+du 12.07.1991 (version entrée en vigueur le 01.03.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 19 décembre 1958 sur la circulation routière;
@@ -39,7 +39,7 @@ Permis de conduire – En général
 1
 L'obtention d'un permis de conduire est assujettie aux émoluments forfaitaires suivants:
 a) pour la catégorie A ou la sous-catégorie A1:
-Fr. 170
+Fr. 190
 
 1
 
@@ -70,7 +70,7 @@ Fr. 30
 b) pour la pratique:
 1.
 catégorie A ou sous-catégorie A1:
-Fr. 90
+Fr. 110
 2.
 catégorie B ou sous-catégorie B1:
 Fr. 110
@@ -549,9 +549,8 @@ l)
 
 m)
 
-pour l'envoi d'un téléfax, en fonction de la destination,
-par page:
-pour le remboursement par chèque d'un crédit d'impôt:
+…
+…
 pour les travaux effectués par du personnel spécialisé
 en informatique, y compris les frais d'utilisation de
 moyens informatiques, par heure et par personne:
@@ -563,8 +562,6 @@ pour toute décision, prise par l'OCN, qui ne fait pas
 l'objet d'un émolument selon une autre disposition du
 présent arrêté:
 
-Fr. 2 à 10
-Fr. 5 à 20
 Fr. 100 à 250
 Fr. 200 à 800
 
@@ -862,6 +859,10 @@ Elément touché
 03.05.2022
 03.05.2022
 03.05.2022
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
 
 Art. 7
 Art. 9
@@ -869,6 +870,10 @@ Art. 12
 Art. 3 al. 1
 Art. 3 al. 1, a)
 Art. 4a
+Art. 1 al. 1, a)
+Art. 1 al. 3, b), 1.
+Art. 12 al. 1, h)
+Art. 12 al. 1, i)
 
 Type de
 modification
@@ -878,6 +883,10 @@ modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+abrogé
+abrogé
 
 Entrée en
 vigueur
@@ -887,6 +896,10 @@ vigueur
 01.07.2022
 01.07.2022
 01.07.2022
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
 
 Source (ROF depuis 2002)
 
@@ -900,6 +913,8 @@ vigueur
 01.01.2003
 01.04.2003
 01.01.2008
+01.03.2024
+01.03.2024
 01.02.1994
 01.02.2000
 01.05.1997
@@ -923,12 +938,6 @@ vigueur
 01.05.1997
 01.02.2000
 01.07.2001
-01.01.2008
-01.01.2018
-01.02.1994
-01.05.1997
-01.02.2000
-01.01.2006
 
 Source (ROF depuis 2002)
 
@@ -938,6 +947,10 @@ Source (ROF depuis 2002)
 2022_049
 2022_049
 2022_049
+2023_114
+2023_114
+2023_114
+2023_114
 
 Tableau des modifications – Par article
 Elément touché
@@ -949,6 +962,8 @@ Art. 1
 Art. 1
 Art. 1
 Art. 1
+Art. 1 al. 1, a)
+Art. 1 al. 3, b), 1.
 Art. 2
 Art. 2
 Art. 3
@@ -972,12 +987,6 @@ Art. 6
 Art. 6
 Art. 6
 Art. 6
-Art. 6
-Art. 6
-Art. 7
-Art. 7
-Art. 7
-Art. 7
 
 Type de
 modification
@@ -1002,13 +1011,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -1028,6 +1033,8 @@ Adoption
 14.11.2002
 10.02.2003
 06.11.2007
+28.11.2023
+28.11.2023
 10.01.1994
 24.08.1999
 22.04.1997
@@ -1051,12 +1058,6 @@ Adoption
 22.04.1997
 24.08.1999
 18.06.2001
-06.11.2007
-22.08.2017
-10.01.1994
-22.04.1997
-24.08.1999
-06.12.2005
 
 11
 
@@ -1068,6 +1069,8 @@ BL/AGS 1999 f 267 / d 271
 2002_120
 2003_038
 2007_103
+2023_114
+2023_114
 BL/AGS 1994 f 39 / f 40
 BL/AGS 1999 f 267 / d 271
 BL/AGS 1997 f 187 / d 190
@@ -1091,17 +1094,17 @@ BL/AGS 1994 f 39 / f 40
 BL/AGS 1997 f 187 / d 190
 BL/AGS 1999 f 267 / d 271
 BL/AGS 2001 f 255 / d 258
-2007_103
-2017_069
-BL/AGS 1994 f 39 / f 40
-BL/AGS 1997 f 187 / d 190
-BL/AGS 1999 f 267 / d 271
-2005_128
 
 781.16
 
 Circulation routière, émoluments – A
 Elément touché
+Art. 6
+Art. 6
+Art. 7
+Art. 7
+Art. 7
+Art. 7
 Art. 7
 Art. 7
 Art. 8
@@ -1120,6 +1123,8 @@ Art. 12
 Art. 12
 Art. 12
 Art. 12
+Art. 12 al. 1, h)
+Art. 12 al. 1, i)
 
 Type de
 modification
@@ -1141,8 +1146,22 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
 
 Adoption
+06.11.2007
+22.08.2017
+10.01.1994
+22.04.1997
+24.08.1999
+06.12.2005
 06.11.2007
 22.08.2017
 22.04.1997
@@ -1161,11 +1180,19 @@ Adoption
 18.06.2001
 14.11.2002
 22.08.2017
+28.11.2023
+28.11.2023
 
 12
 
 Entrée en
 vigueur
+01.01.2008
+01.01.2018
+01.02.1994
+01.05.1997
+01.02.2000
+01.01.2006
 01.01.2008
 01.01.2018
 01.05.1997
@@ -1184,8 +1211,16 @@ vigueur
 01.07.2001
 01.01.2003
 01.01.2018
+01.03.2024
+01.03.2024
 
 Source (ROF depuis 2002)
+2007_103
+2017_069
+BL/AGS 1994 f 39 / f 40
+BL/AGS 1997 f 187 / d 190
+BL/AGS 1999 f 267 / d 271
+2005_128
 2007_103
 2017_069
 BL/AGS 1997 f 187 / d 190
@@ -1204,3 +1239,5 @@ BL/AGS 1999 f 267 / d 271
 BL/AGS 2001 f 255 / d 258
 2002_120
 2017_069
+2023_114
+2023_114

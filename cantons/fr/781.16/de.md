@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "781.16"
 title: "Beschluss über die Strassenverkehrsgebühren"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/220494/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236399/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6091"
 format: "pdf"
 ---
 
 781.16
 Beschluss über die Strassenverkehrsgebühren
-vom 12.07.1991 (Fassung in Kraft getreten am 01.07.2022)
+vom 12.07.1991 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr;
@@ -37,7 +37,7 @@ Führerausweis – Im Allgemeinen
 1
 Für die Erlangung eines Führerausweises werden folgende Pauschalgebühren erhoben:
 a) für die Kategorie A oder die Unterkategorie A1:
-Fr. 170
+Fr. 190
 1
 
 781.16
@@ -69,7 +69,7 @@ Fr. 30
 b) für die praktische Prüfung:
 1.
 Kategorie A oder Unterkategorie A1:
-Fr. 90
+Fr. 110
 2.
 Kategorie B oder Unterkategorie B1:
 Fr. 110
@@ -542,9 +542,8 @@ k)
 l)
 m)
 
-für die Sendung eines Telefaxes, je nach Bestimmungsort, pro Seite:
-für die Rückzahlung eines Steuerkredites mittels eines
-Checks:
+…
+…
 für Arbeiten, die durch einen Informatik-Spezialisten
 durchgeführt wurden, inklusive Benutzungsgebühren
 für die Informatik-Geräte, pro Stunde und Person:
@@ -553,8 +552,6 @@ für die vom Personal des Amtes ausgeführten Aufgaben und Arbeiten, deren Gebü
 für alle vom Amt gefällten Entscheide, deren Gebühr
 durch keine Bestimmung des vorliegenden Beschlusses geregelt wird:
 
-Fr. 2–10
-Fr. 5–20
 Fr. 100–250
 Fr. 200–800
 Fr. 40–100
@@ -850,6 +847,10 @@ Beschluss
 03.05.2022
 03.05.2022
 03.05.2022
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
 
 Berührtes Element
 Art. 9
@@ -857,6 +858,10 @@ Art. 12
 Art. 3 Abs. 1
 Art. 3 Abs. 1, a)
 Art. 4a
+Art. 1 Abs. 1, a)
+Art. 1 Abs. 3, b), 1.
+Art. 12 Abs. 1, h)
+Art. 12 Abs. 1, i)
 
 Änderungstyp
 geändert
@@ -864,6 +869,10 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
 
 Inkrafttreten
 01.01.2018
@@ -871,6 +880,10 @@ Inkrafttreten
 01.07.2022
 01.07.2022
 01.07.2022
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
 
 Quelle (ASF seit 2002)
 2017_069
@@ -878,6 +891,10 @@ Quelle (ASF seit 2002)
 2022_049
 2022_049
 2022_049
+2023_114
+2023_114
+2023_114
+2023_114
 
 Inkrafttreten
 01.10.1991
@@ -888,6 +905,8 @@ Inkrafttreten
 01.01.2003
 01.04.2003
 01.01.2008
+01.03.2024
+01.03.2024
 01.02.1994
 01.02.2000
 01.05.1997
@@ -914,12 +933,6 @@ Inkrafttreten
 01.01.2008
 01.01.2018
 01.02.1994
-01.05.1997
-01.02.2000
-01.01.2006
-01.01.2008
-01.01.2018
-01.05.1997
 
 Quelle (ASF seit 2002)
 BL/AGS 1991 f 335 / d 341
@@ -930,6 +943,8 @@ BL/AGS 1999 f 267 / d 271
 2002_120
 2003_038
 2007_103
+2023_114
+2023_114
 BL/AGS 1994 f 39 / f 40
 BL/AGS 1999 f 267 / d 271
 BL/AGS 1997 f 187 / d 190
@@ -956,12 +971,6 @@ BL/AGS 2001 f 255 / d 258
 2007_103
 2017_069
 BL/AGS 1994 f 39 / f 40
-BL/AGS 1997 f 187 / d 190
-BL/AGS 1999 f 267 / d 271
-2005_128
-2007_103
-2017_069
-BL/AGS 1997 f 187 / d 190
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -973,6 +982,8 @@ Art. 1
 Art. 1
 Art. 1
 Art. 1
+Art. 1 Abs. 1, a)
+Art. 1 Abs. 3, b), 1.
 Art. 2
 Art. 2
 Art. 3
@@ -999,15 +1010,11 @@ Art. 6
 Art. 6
 Art. 6
 Art. 7
-Art. 7
-Art. 7
-Art. 7
-Art. 7
-Art. 7
-Art. 8
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1041,12 +1048,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 Beschluss
 12.07.1991
@@ -1057,6 +1058,8 @@ Beschluss
 14.11.2002
 10.02.2003
 06.11.2007
+28.11.2023
+28.11.2023
 10.01.1994
 24.08.1999
 22.04.1997
@@ -1083,12 +1086,6 @@ Beschluss
 06.11.2007
 22.08.2017
 10.01.1994
-22.04.1997
-24.08.1999
-06.12.2005
-06.11.2007
-22.08.2017
-22.04.1997
 
 11
 
@@ -1096,6 +1093,12 @@ Beschluss
 
 Strassenverkehrsgebühren – B
 Berührtes Element
+Art. 7
+Art. 7
+Art. 7
+Art. 7
+Art. 7
+Art. 8
 Art. 8
 Art. 9
 Art. 9
@@ -1111,6 +1114,8 @@ Art. 12
 Art. 12
 Art. 12
 Art. 12
+Art. 12 Abs. 1, h)
+Art. 12 Abs. 1, i)
 
 Änderungstyp
 geändert
@@ -1128,8 +1133,22 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 
 Beschluss
+22.04.1997
+24.08.1999
+06.12.2005
+06.11.2007
+22.08.2017
+22.04.1997
 24.08.1999
 10.01.1994
 22.04.1997
@@ -1145,10 +1164,18 @@ Beschluss
 18.06.2001
 14.11.2002
 22.08.2017
+28.11.2023
+28.11.2023
 
 12
 
 Inkrafttreten
+01.05.1997
+01.02.2000
+01.01.2006
+01.01.2008
+01.01.2018
+01.05.1997
 01.02.2000
 01.02.1994
 01.05.1997
@@ -1164,8 +1191,16 @@ Inkrafttreten
 01.07.2001
 01.01.2003
 01.01.2018
+01.03.2024
+01.03.2024
 
 Quelle (ASF seit 2002)
+BL/AGS 1997 f 187 / d 190
+BL/AGS 1999 f 267 / d 271
+2005_128
+2007_103
+2017_069
+BL/AGS 1997 f 187 / d 190
 BL/AGS 1999 f 267 / d 271
 BL/AGS 1994 f 39 / f 40
 BL/AGS 1997 f 187 / d 190
@@ -1181,3 +1216,5 @@ BL/AGS 1999 f 267 / d 271
 BL/AGS 2001 f 255 / d 258
 2002_120
 2017_069
+2023_114
+2023_114
