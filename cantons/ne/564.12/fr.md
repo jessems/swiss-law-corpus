@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "564.12"
 title: "Arrêté sur l'usage des cloches dans les cérémonies funèbres"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/225890/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238596/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11661"
 format: "pdf"
 ---
@@ -18,12 +18,12 @@ Arrêté
 sur l'usage des cloches dans les cérémonies funèbres
 
 Etat au
-1er août 2013
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 entendu un rapport du département des Cultes, exposant que des plaintes se
-sont élevées au sujet des différences établies dans quelques localités du
-canton, quant à l'usage des cloches dans les cérémonies funèbres;
+sont élevées au sujet des différences établies dans quelques localités du canton,
+quant à l'usage des cloches dans les cérémonies funèbres;
 vu l'article 53 de la Constitution fédérale1);
 vu le règlement sur la police des inhumations, du 7 décembre 1866;
 vu le décret relatif à l'usage des cloches, du 16 décembre 18732);
@@ -31,10 +31,10 @@ vu la loi sur les communes3);
 considérant qu'aux termes de l'article 53 de la Constitution fédérale, l'autorité
 civile a le devoir de pourvoir à ce que toute personne décédée puisse être
 enterrée décemment;
-qu'une condition essentielle pour que cette prescription constitutionnelle
-reçoive un plein et entier effet, c'est qu'aucune différence ne soit établie entre
-les personnes décédées, quant aux cérémonies qui accompagnent leur
-inhumation, en tant que ces cérémonies dépendent de l'autorité civile;
+qu'une condition essentielle pour que cette prescription constitutionnelle reçoive
+un plein et entier effet, c'est qu'aucune différence ne soit établie entre les
+personnes décédées, quant aux cérémonies qui accompagnent leur inhumation,
+en tant que ces cérémonies dépendent de l'autorité civile;
 considérant que l'usage de sonner une ou plusieurs cloches pendant les
 ensevelissements est général dans le canton;
 que pour établir une égalité parfaite dans les honneurs rendus aux morts, dans
@@ -64,14 +64,15 @@ octobre 1951 (RSN 564.1)
 1
 
 564.12
-Art. 34) Le Département des finances et de la santé est chargé de surveiller
-l'exécution du présent arrêté.
+Art. 34) Le Département de la santé, des régions et des sports est chargé de
+surveiller l'exécution du présent arrêté.
 
 4)
 
 2
 
-Teneur selon A du 8 octobre 1990 (RLN XV 184). La désignation du département a été
-adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
-départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
-1er août 2013.
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024.
