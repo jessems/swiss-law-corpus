@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.1"
 title: "Gesetz über die Bodenverbesserungen"
 lang: "de"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.1/versions/7596/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.1/versions/7957/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5893"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Bodenverbesserungen
 
 (BVG)
 
-vom 30.05.1990 (Fassung in Kraft getreten am 01.01.2023)
+vom 30.05.1990 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -436,7 +436,7 @@ beschliesst:
 
 ###### Art. 51 Katasteranpassung
 
-<sup>1</sup> Befindet sich nur ein Teil eines Grundstückes innerhalb des endgültigen Perimeters, so ist der patentierte Geometer befugt, von Amtes wegen und ohne Unterschrift des Eigentümers ein Teilungsverbal zu erstellen. Er verlangt dessen Eintragung im Grundbuch.
+<sup>1</sup> Befindet sich nur ein Teil eines Grundstückes innerhalb des endgültigen Perimeters, so ist der patentierte Ingenieur-Geometer befugt, von Amtes wegen und ohne Unterschrift des Eigentümers ein Teilungsverbal zu erstellen. Er meldet dessen Eintragung im Grundbuch an.
 
 ###### Art. 52 Änderung der Anmerkungen
 
@@ -643,9 +643,9 @@ beschliesst:
 
 ###### Art. 84 Technische Leitung
 
-<sup>1</sup> Die technische Leitung wird durch einen patentierten Geometer wahrgenommen. Seine Wahl bedarf der Bestätigung durch die Direktion.
+<sup>1</sup> Die technische Leitung wird durch einen patentierten Ingenieur-Geometer wahrgenommen. Seine Wahl bedarf der Bestätigung durch die Direktion.
 
-<sup>2</sup> Der Geometer versieht das Sekretariat der Schätzungskommission.
+<sup>2</sup> Der patentierte Ingenieur-Geometer versieht das Sekretariat der Schätzungskommission.
 
 <sup>3</sup> Missbraucht er direkt oder indirekt seine Funktion zugunsten seiner persönlichen Interessen oder jener ihm nahestehender Personen, so kann ihm die technische Leitung entzogen werden.
 
@@ -693,17 +693,17 @@ beschliesst:
 
 ###### Art. 91 Alter Zustand
 
-<sup>1</sup> Der Geometer erstellt auf der Grundlage der in Kraft stehenden Pläne und Kataster das den alten Zustand des Eigentums betreffende Dokument. Dieses Dokument führt die Grundpfandrechte nicht auf.
+<sup>1</sup> Der patentierte Ingenieur-Geometer erstellt auf der Grundlage der in Kraft stehenden Pläne und Kataster das den alten Zustand des Eigentums betreffende Dokument. Dieses Dokument führt die Grundpfandrechte nicht auf.
 
-<sup>2</sup> Der Geometer prüft die für die Güterzusammenlegung notwendigen Katasterelemente, namentlich die Grundstückflächen. Nötigenfalls berichtigt er sie.
+<sup>2</sup> Der patentierte Ingenieur-Geometer prüft die für die Güterzusammenlegung notwendigen Katasterelemente, namentlich die Grundstückflächen. Nötigenfalls berichtigt er sie.
 
 <sup>3</sup> Der Grundbuchverwalter prüft und ergänzt nötigenfalls dieses Dokument. Er führt dort die nicht eingetragenen Rechte provisorisch auf, die Gegenstand einer Geltendmachung waren.
 
-<sup>4</sup> Mit Ausnahme der Grundpfandrechte teilt der Grundbuchverwalter sämtliche Operationen mit, die zwischen dem Eintrag der Anmerkung «Bodenverbesserung» und der Inkraftsetzung des Übergangsregisters im Grundbuch vorgenommen wurden. Der Geometer hält die Dokumente der Güterzusammenlegung auf dem neuesten Stand.
+<sup>4</sup> Mit Ausnahme der Grundpfandrechte teilt der Grundbuchverwalter sämtliche Operationen mit, die zwischen dem Eintrag der Anmerkung «Bodenverbesserung» und der Inkraftsetzung des Übergangsregisters im Grundbuch vorgenommen wurden. Der patentierte Ingenieur-Geometer hält die Dokumente der Güterzusammenlegung auf dem neuesten Stand.
 
 ###### Art. 92 Behandlung nicht eingetragener Rechte
 
-<sup>1</sup> Ist die Geltendmachung eines nicht eingetragenen Rechtes nicht offensichtlich unbegründet, so lädt der Grundbuchverwalter, im Einvernehmen mit dem Geometer, den Eigentümer des angeblich belasteten Grundstückes und, wenn notwendig, die übrigen Betroffenen vor und ersucht um ihre Zustimmung zur Eintragung dieses Rechts.
+<sup>1</sup> Ist die Geltendmachung eines nicht eingetragenen Rechtes nicht offensichtlich unbegründet, so lädt der Grundbuchverwalter, im Einvernehmen mit dem patentierten Ingenieur-Geometer, den Eigentümer des angeblich belasteten Grundstückes und, wenn notwendig, die übrigen Betroffenen vor und ersucht um ihre Zustimmung zur Eintragung dieses Rechts
 
 <sup>2</sup> Haben sich diese Personen ausgesprochen, so teilt der Grundbuchverwalter schriftlich demjenigen mit, der das nicht eingetragene Recht geltend gemacht hat, ob dieses eingetragen wurde oder nicht; im letzteren Fall hält die Mitteilung fest, dass das Recht aufgehoben wird, wenn nicht binnen zwei Monaten seit dem Abschluss der Auflage des alten Zustandes eine Eintragung oder eine vorübergehende Eintragung des Rechtes vom Richter erwirkt wird.
 
@@ -855,7 +855,7 @@ beschliesst:
 
 <sup>1</sup> Der Übergangskataster ist die Gesamtheit der Dokumente, die die Grundstücke und ihre rechtliche Stellung in der Folge der Güterzusammenlegung beschreiben.
 
-<sup>2</sup> Der Übergangskataster wird vom Geometer erstellt und umfasst:
+<sup>2</sup> Der Übergangskataster wird vom amtlichen Ingenieur-Geometer erstellt und umfasst:
 
 - a) die Pläne und die Grundstückbeschreibung;
 - b) das Verzeichnis der Eigentumsrechte, der Vormerkungen, der Anmerkungen und der beschränkten dinglichen Rechte, unter Ausschluss der Grundpfandrechte;
@@ -988,9 +988,9 @@ beschliesst:
 
 ###### Art. 135 Technische Arbeiten und Leitung
 
-<sup>1</sup> Die technischen Arbeiten sind einem patentierten Geometer und einem Forstingenieur anzuvertrauen. Sie werden, unter Vorbehalt der Bestätigung durch die Direktion, von der Generalversammlung ernannt.
+<sup>1</sup> Die technischen Arbeiten sind einem patentierten Ingenieur-Geometer und einem Forstingenieur anzuvertrauen. Sie werden, unter Vorbehalt der Bestätigung durch die Direktion, von der Generalversammlung ernannt.
 
-<sup>2</sup> In der Regel übernimmt der Geometer die technische Leitung.
+<sup>2</sup> In der Regel übernimmt der patentierte Ingenieur-Geometer die technische Leitung.
 
 ###### Art. 136 Bonitierung
 
@@ -1056,7 +1056,7 @@ beschliesst:
 
 ###### Art. 146 Eintragung im Grundbuch
 
-<sup>1</sup> Die Eintragung im Grundbuch erfolgt auf der Grundlage des Begründungsvertrages und des Mutationsverbals oder des Übergangskatasters, nach der Genehmigung des neuen Zustandes durch den Staatsrat.
+<sup>1</sup> Die Eintragung im Grundbuch erfolgt auf der Grundlage des Begründungsvertrages und des Grenzmutationsverbals oder des Übergangskatasters, nach der Genehmigung des neuen Zustandes durch den Staatsrat.
 
 <sup>2</sup> Ist die Arrondierung angeordnet worden, so gilt der Entscheid des Staatsrates als Begründungsvertrag.
 
@@ -1074,11 +1074,11 @@ beschliesst:
 
 ###### Art. 148 Vereinbarung
 
-<sup>1</sup> Im Falle einer freiwilligen Flurbereinigung bestimmt die Vereinbarung genau die in das Projekt einbezogenen Grundstücke, den mit den Operationen beauftragten amtlichen Geometer und die Kostenverteilung.
+<sup>1</sup> Im Falle einer freiwilligen Flurbereinigung bestimmt die Vereinbarung genau die in das Projekt einbezogenen Grundstücke, den mit den Operationen beauftragten amtlichen Ingenieur-Geometer und die Kostenverteilung.
 
-###### Art. 149 Öffentliche Urkunden – Geometer
+###### Art. 149 Öffentliche Urkunden – amtlicher Ingenieur-Geometer
 
-<sup>1</sup> Der amtliche Geometer fertigt die öffentliche Urkunde für die im Artikel 147 Bst. a und b vorgesehenen Operationen aus, unter Vorbehalt der Genehmigung des zuständigen Amtes und in den gemäss der Gesetzgebung über die amtliche Vermessung vorgeschriebenen Formen.
+<sup>1</sup> Der amtliche Ingenieur-Geometer fertigt die öffentliche Urkunde für die im Artikel 147 Bst. a und b vorgesehenen Operationen aus, unter Vorbehalt der Genehmigung des zuständigen Amtes und in den gemäss der Gesetzgebung über die amtliche Vermessung vorgeschriebenen Formen.
 
 ###### Art. 150 Öffentliche Urkunden – Grundbuchverwalter
 
@@ -1707,6 +1707,20 @@ BL/AGS 1990 f 241 / d 242
 | 05.11.2021 | Art. 157 Abs. 2 | aufgehoben | 01.01.2023 | 2021_147 |
 | 05.11.2021 | Art. 157 Abs. 3 | aufgehoben | 01.01.2023 | 2021_147 |
 | 05.11.2021 | Art. 158 Abs. 2 | geändert | 01.01.2023 | 2021_147 |
+| 24.11.2023 | Art. 51 Abs. 1 | geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 84 Abs. 1 | geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 84 Abs. 2 | geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 91 Abs. 1 | geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 91 Abs. 2 | geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 91 Abs. 4 | geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 92 Abs. 1 | geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 116 Abs. 2 | geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 135 Abs. 1 | geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 135 Abs. 2 | geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 146 Abs. 1 | geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 148 Abs. 1 | geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 149 | Titel geändert | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 149 Abs. 1 | geändert | 01.03.2024 | 2023_113 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1743,6 +1757,7 @@ BL/AGS 1990 f 241 / d 242
 | Art. 19 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 21 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 51 | geändert | 07.11.2003 | 01.02.2004 | 2003_161 |
+| Art. 51 Abs. 1 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 54 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 54 Abs. 4 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 59 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
@@ -1755,6 +1770,12 @@ BL/AGS 1990 f 241 / d 242
 | Art. 78 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 80 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 84 | geändert | 07.11.2003 | 01.02.2004 | 2003_161 |
+| Art. 84 Abs. 1 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 84 Abs. 2 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 91 Abs. 1 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 91 Abs. 2 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 91 Abs. 4 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 92 Abs. 1 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 94a | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 95 Abs. 1 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 95 Abs. 2 | aufgehoben | 05.11.2021 | 01.01.2023 | 2021_147 |
@@ -1762,17 +1783,24 @@ BL/AGS 1990 f 241 / d 242
 | Art. 113 | Titel geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 113 Abs. 1 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 115 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
+| Art. 116 Abs. 2 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 120 Abs. 1, f) | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 135 | geändert | 07.11.2003 | 01.02.2004 | 2003_161 |
+| Art. 135 Abs. 1 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 135 Abs. 2 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 138 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 138 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 140 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 140 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 145 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 145 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 146 Abs. 1 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 147 | geändert | 28.03.2008 | 01.05.2008 | 2008_041 |
 | Art. 148 | geändert | 07.11.2003 | 01.02.2004 | 2003_161 |
+| Art. 148 Abs. 1 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 149 | geändert | 07.11.2003 | 01.02.2004 | 2003_161 |
+| Art. 149 | Titel geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 149 Abs. 1 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 152 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 152 | geändert | 03.10.2006 | 01.03.2007 | 2006_111 |
 | Art. 152 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |

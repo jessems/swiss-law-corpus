@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.1"
 title: "Gesetz über die Bodenverbesserungen"
 lang: "fr"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.1/versions/7596/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.1/versions/7957/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5893"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les améliorations foncières
 
 (LAF)
 
-du 30.05.1990 (version entrée en vigueur le 01.01.2023)
+du 30.05.1990 (version entrée en vigueur le 01.03.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -436,7 +436,7 @@ Décrète:
 
 ###### Art. 51 Adaptation cadastrale
 
-<sup>1</sup> Lorsqu'une partie seulement d'un immeuble est incluse dans le périmètre définitif, un géomètre breveté est habilité à établir d'office et sans la signature du propriétaire un verbal de division. Il en requiert l'inscription au registre foncier.
+<sup>1</sup> Lorsqu'une partie seulement d'un immeuble est incluse dans le périmètre définitif, un ingénieur géomètre breveté est habilité à établir d'office et sans la signature du propriétaire un verbal de division. Il en requiert l'inscription au registre foncier.
 
 ###### Art. 52 Modification des mentions
 
@@ -643,9 +643,9 @@ Décrète:
 
 ###### Art. 84 Direction technique
 
-<sup>1</sup> La direction technique est assumée par un géomètre breveté. Sa nomination est soumise à la ratification de la Direction.
+<sup>1</sup> La direction technique est assumée par un ingénieur géomètre breveté. Sa nomination est soumise à la ratification de la Direction.
 
-<sup>2</sup> Le géomètre assume le secrétariat de la commission de classification.
+<sup>2</sup> L'ingénieur géomètre breveté assume le secrétariat de la commission de classification.
 
 <sup>3</sup> La direction technique peut lui être retirée s'il abuse directement ou indirectement de sa fonction au profit de ses intérêts personnels ou de ceux de ses proches.
 
@@ -693,17 +693,17 @@ Décrète:
 
 ###### Art. 91 Ancien état
 
-<sup>1</sup> Le géomètre établit le document relatif à l'ancien état des propriétés, sur la base des plans et cadastres en vigueur. Ce document n'indique pas les droits de gages.
+<sup>1</sup> L'ingénieur géomètre breveté établit le document relatif à l'ancien état des propriétés, sur la base des plans et cadastres en vigueur. Ce document n'indique pas les droits de gages.
 
-<sup>2</sup> Le géomètre contrôle les éléments cadastraux nécessaires au remaniement parcellaire, notamment les surfaces des biens-fonds. Il les rectifie au besoin.
+<sup>2</sup> L'ingénieur géomètre breveté contrôle les éléments cadastraux nécessaires au remaniement parcellaire, notamment les surfaces des biens-fonds. Il les rectifie au besoin.
 
 <sup>3</sup> Le conservateur du registre foncier contrôle et, au besoin, complète ce document. Il y porte provisoirement les droits non inscrits ayant fait l'objet d'une production.
 
-<sup>4</sup> Le conservateur communique au géomètre, à l'exception des droits de gages, l'ensemble des opérations effectuées au registre foncier postérieurement à l'inscription de la mention «amélioration foncière» et jusqu'à l'entrée en vigueur du registre transitoire. Le géomètre tient à jour les documents du remaniement parcellaire.
+<sup>4</sup> Le conservateur communique à l'ingénieur géomètre breveté, à l'exception des droits de gages, l'ensemble des opérations effectuées au registre foncier postérieurement à l'inscription de la mention «amélioration foncière» et jusqu'à l'entrée en vigueur du registre transitoire. L'ingénieur géomètre breveté tient à jour les documents du remaniement parcellaire.
 
 ###### Art. 92 Traitement des droits non inscrits
 
-<sup>1</sup> Lorsque la production d'un droit non inscrit n'est pas manifestement infondée, le conservateur, d'entente avec le géomètre, convoque le propriétaire du fonds prétendument grevé et, au besoin, les autres intéressés, et sollicite leur consentement à l'inscription de ce droit.
+<sup>1</sup> Lorsque la production d'un droit non inscrit n'est pas manifestement infondée, le conservateur, d'entente avec l'ingénieur géomètre breveté, convoque le propriétaire du fonds prétendument grevé et, au besoin, les autres intéressés, et sollicite leur consentement à l'inscription de ce droit.
 
 <sup>2</sup> Lorsque ces personnes se sont prononcées, le conservateur indique par écrit à celui qui a produit un droit non inscrit si celui-ci a fait l'objet d'une inscription ou non; dans ce dernier cas, l'avis précise que, si une inscription ou une inscription provisoire du droit n'est pas obtenue du juge dans les deux mois à compter de la clôture de l'enquête de l'ancien état, ce droit sera aboli.
 
@@ -855,7 +855,7 @@ Décrète:
 
 <sup>1</sup> Le cadastre transitoire est l'ensemble des documents qui décrivent les immeubles et leur statut juridique à la suite du remaniement parcellaire.
 
-<sup>2</sup> Le géomètre établit le cadastre transitoire qui comprend:
+<sup>2</sup> L'ingénieur géomètre officiel établit le cadastre transitoire qui comprend:
 
 - a) les plans et l'état descriptif des biens-fonds;
 - b) l'état des droits de propriété, des annotations, des mentions et des droits réels limités, à l'exclusion des droits de gages;
@@ -988,9 +988,9 @@ Décrète:
 
 ###### Art. 135 Travaux et direction techniques
 
-<sup>1</sup> Les travaux techniques sont confiés à un géomètre breveté et à un ingénieur forestier. Ils sont nommés par l'assemblée générale, sous réserve de ratification par la Direction.
+<sup>1</sup> Les travaux techniques sont confiés à un ingénieur géomètre breveté et à un ingénieur forestier. Ils sont nommés par l'assemblée générale, sous réserve de ratification par la Direction.
 
-<sup>2</sup> En règle générale, le géomètre assume la direction technique.
+<sup>2</sup> En règle générale, l'ingénieur géomètre breveté assume la direction technique.
 
 ###### Art. 136 Taxation
 
@@ -1056,7 +1056,7 @@ Décrète:
 
 ###### Art. 146 Inscription au registre foncier
 
-<sup>1</sup> L'inscription au registre foncier est opérée sur la base du contrat constitutif et du verbal de mutation ou du cadastre transitoire, après approbation du nouvel état par le Conseil d'Etat.
+<sup>1</sup> L'inscription au registre foncier est opérée sur la base du contrat constitutif et du verbal de mutation foncière ou du cadastre transitoire, après approbation du nouvel état par le Conseil d'Etat.
 
 <sup>2</sup> Lorsque la réunion est imposée, la décision du Conseil d'Etat tient lieu de contrat constitutif.
 
@@ -1074,11 +1074,11 @@ Décrète:
 
 ###### Art. 148 Convention
 
-<sup>1</sup> Pour le groupement volontaire de parcelles, la convention indique de manière précise les immeubles visés par le projet, le géomètre officiel chargé des opérations et la répartition des frais.
+<sup>1</sup> Pour le groupement volontaire de parcelles, la convention indique de manière précise les immeubles visés par le projet, l'ingénieur géomètre officiel chargé des opérations et la répartition des frais.
 
-###### Art. 149 Actes authentiques – Géomètre
+###### Art. 149 Actes authentiques – Ingénieur géomètre officiel
 
-<sup>1</sup> Les actes authentiques relatifs aux opérations visées à l'article 147 lettres a et b sont reçus par le géomètre officiel, sous réserve de l'approbation du service compétent, dans les formes prévues par la législation sur la mensuration officielle.
+<sup>1</sup> Les actes authentiques relatifs aux opérations visées à l'article 147 let. a et b sont reçus par l'ingénieur géomètre officiel, sous réserve de l'approbation du service compétent, dans les formes prévues par la législation sur la mensuration officielle.
 
 ###### Art. 150 Actes authentiques – Conservateur du registre foncier
 
@@ -1707,6 +1707,20 @@ BL/AGS 1990 f 241 / d 242
 | 05.11.2021 | Art. 157 al. 2 | abrogé | 01.01.2023 | 2021_147 |
 | 05.11.2021 | Art. 157 al. 3 | abrogé | 01.01.2023 | 2021_147 |
 | 05.11.2021 | Art. 158 al. 2 | modifié | 01.01.2023 | 2021_147 |
+| 24.11.2023 | Art. 51 al. 1 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 84 al. 1 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 84 al. 2 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 91 al. 1 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 91 al. 2 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 91 al. 4 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 92 al. 1 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 116 al. 2 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 135 al. 1 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 135 al. 2 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 146 al. 1 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 148 al. 1 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 149 | titre modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 149 al. 1 | modifié | 01.03.2024 | 2023_113 |
 
 # Tableau des modifications – Par article
 
@@ -1743,6 +1757,7 @@ BL/AGS 1990 f 241 / d 242
 | Art. 19 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 21 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 51 | modifié | 07.11.2003 | 01.02.2004 | 2003_161 |
+| Art. 51 al. 1 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 54 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 54 al. 4 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 59 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
@@ -1755,6 +1770,12 @@ BL/AGS 1990 f 241 / d 242
 | Art. 78 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 80 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 84 | modifié | 07.11.2003 | 01.02.2004 | 2003_161 |
+| Art. 84 al. 1 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 84 al. 2 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 91 al. 1 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 91 al. 2 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 91 al. 4 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 92 al. 1 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 94a | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 95 al. 1 | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 95 al. 2 | abrogé | 05.11.2021 | 01.01.2023 | 2021_147 |
@@ -1762,17 +1783,24 @@ BL/AGS 1990 f 241 / d 242
 | Art. 113 | titre modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 113 al. 1 | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 115 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
+| Art. 116 al. 2 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 120 al. 1, f) | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 135 | modifié | 07.11.2003 | 01.02.2004 | 2003_161 |
+| Art. 135 al. 1 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 135 al. 2 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 138 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 138 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 140 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 140 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 145 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 145 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 146 al. 1 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 147 | modifié | 28.03.2008 | 01.05.2008 | 2008_041 |
 | Art. 148 | modifié | 07.11.2003 | 01.02.2004 | 2003_161 |
+| Art. 148 al. 1 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 149 | modifié | 07.11.2003 | 01.02.2004 | 2003_161 |
+| Art. 149 | titre modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 149 al. 1 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 152 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 152 | modifié | 03.10.2006 | 01.03.2007 | 2006_111 |
 | Art. 152 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
