@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.06"
 title: "Règlement d'organisation de la chancellerie d'État"
 lang: "fr"
-version: "2017-05-17"
-source: "https://www.lexfind.ch/tolv/226007/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238494/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9953"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 d'organisation de la chancellerie d'État (RO-CHAN)
 
 État au
-17 mai 2017
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'État et de l'administration cantonale
@@ -57,8 +57,8 @@ Elle ou il assume les fonctions de secrétaire du Conseil d'État.
 3
 
 Ses attributions sont fixées par la loi sur l'organisation du Conseil d'État et de
-l'administration cantonale (LCE), du 22 mars 1983, et par la loi d'organisation
-du Grand Conseil (OGC), du 30 octobre 20123).
+l'administration cantonale (LCE), du 22 mars 1983, et par la loi d'organisation du
+Grand Conseil (OGC), du 30 octobre 20123).
 Vice-chancelière
 ou vice-chancelier
 
@@ -71,8 +71,7 @@ Art. 4 La chancellerie d'État comprend les services suivants :
 a) la chancellerie ;
 b) le service d'achat, de logistique et des imprimés.
 
-Rencontre avec le Art. 5 1La chancelière ou le chancelier d'État rencontre régulièrement les
-service d’achat, de chef-fe-s d’entités sous forme de réunion générale ou individuelle.
+Rencontre avec le Art. 5 1La chancelière ou le chancelier d'État rencontre régulièrement les chefservice d’achat, de fe-s d’entités sous forme de réunion générale ou individuelle.
 logistique et des
 2
 imprimés
@@ -80,9 +79,6 @@ La vice-chancelière ou le vice-chancelier participe à la réunion avec le serv
 
 d’achat, de logistique et des imprimés et assure la liaison entre la chancelière
 ou le chancelier d'État et le service.
-3
-
-Le secrétariat des rencontres est assuré par la chancellerie.
 
 FO 2017 No 20
 1) RSN 152.100
@@ -92,18 +88,22 @@ FO 2017 No 20
 1
 
 152.100.06
+3
+
+Le secrétariat des rencontres est assuré par la chancellerie.
+
 Séance de suivi
 stratégique
 
 Art. 6 1La chancelière ou le chancelier d’État organise une séance
 hebdomadaire de suivi stratégique des séances du Conseil d’État en vue
 d’assurer la cohérence transversale des activités intéressant l’ensemble des
-départements et la chancellerie d’État, dont notamment les relations
-extérieures et la communication de l’État.
+départements et la chancellerie d’État, dont notamment les relations extérieures
+et la communication de l’État.
 2
 
-La vice-chancelière ou le vice-chancelier ainsi que les secrétaires générales
-et secrétaires généraux des départements participent à cette séance.
+La vice-chancelière ou le vice-chancelier ainsi que les secrétaires générales et
+secrétaires généraux des départements participent à cette séance.
 
 Section 2 : Chancellerie
 Missions
@@ -172,8 +172,8 @@ départements ;
 - l’organisation d’un système de veille des dossiers stratégiques ;
 - le développement et l’utilisation de canaux diversifiés (digitaux,
 traditionnels) pour la diffusion des messages de l’État ;
-- la production de publications médiatisées, l’animation de communautés
-et la publication de communications internes ;
+- la production de publications médiatisées, l’animation de communautés et
+la publication de communications internes ;
 - l’organisation d’événements et de réceptions du Conseil d’État ;
 - la gestion des relations avec les médias ;
 - la responsabilité de l’identité visuelle.
@@ -181,7 +181,7 @@ et la publication de communications internes ;
 Section 3 : Service d'achat, de logistique et des imprimés
 Missions
 
-Art. 8 1Le service d'achat, de logistique et des imprimés a notamment pour
+Art. 84) 1Le service d'achat, de logistique et des imprimés a notamment pour
 missions :
 a) domaine des achats :
 - la mise en œuvre de la politique d'achat de l'État ;
@@ -196,22 +196,32 @@ matériel scolaire pour l'école obligatoire ;
 multifonctions ;
 - la réalisation de diverses missions de logistique pour l'administration
 cantonale ;
-- la logistique du matériel des élections et des votations fédérales et
-cantonales.
-c) centre éditique de l’État de Neuchâtel :
-- la conception et la distribution aux entités de l'administration cantonale
-de l'ensemble des documents nécessaires à leur fonctionnement et la
+
+4)
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
+
 3
 
 152.100.06
+- la logistique du matériel des élections et des votations fédérales et
+cantonales.
+c) centre éditique de l’État de Neuchâtel :
+- la conception et la distribution aux entités de l'administration cantonale de
+l'ensemble des documents nécessaires à leur fonctionnement et la
 réalisation des travaux pour les communes, les entités paraétatiques et
 les clients externes ;
-- l'édition et la réalisation des documents administratifs et de divers
-manuels d’enseignement.
+- l'édition et la réalisation des documents administratifs et de divers manuels
+d’enseignement.
 2
 
 La responsabilité pédagogique, financière et administrative pour le secteur du
-matériel scolaire relève du Département de l'éducation et de la famille.
+matériel scolaire relève du Département de de la formation, des finances et de
+la digitalisation.
 
 Section 4 : Dispositions finales
 Dispositions
@@ -223,7 +233,7 @@ concernant ses tâches et son organisation interne.
 Abrogation
 
 Art. 10 Le règlement d'organisation de la chancellerie d'État (RO-CHAN), du
-11 février 20154), est abrogé.
+11 février 20155), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -239,7 +249,7 @@ Le présent règlement entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
+5)
 
 4
 
