@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/801"
 title: "Bundesgesetz vom 15. Juni 2018 über die Finanzinstitute (Finanzinstitutsgesetz, FINIG)"
 short: "FINIG"
 lang: "de"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/801/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2018-801-20210801-de-xml-5.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/801/20240301/de/xml/fedlex-data-admin-ch-eli-cc-2018-801-20240301-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Finanzinstitute
 
 (Finanzinstitutsgesetz, FINIG)
 
-vom 15. Juni 2018 (Stand am 1. August 2021)
+vom 15. Juni 2018 (Stand am 1. März 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -305,9 +305,9 @@ Der Verwalter von Kollektivvermögen meldet die Übernahme seiner Rechte und Pfl
 
 ## 3. Abschnitt: Fondsleitungen
 
-###### Art. 32 Begriff
+###### Art. 32[^17] Begriff
 
-Als Fondsleitung gilt, wer in eigenem Namen und für Rechnung der Anlegerinnen und Anleger selbstständig Anlagefonds verwaltet.
+Als Fondsleitung gilt, wer in eigenem Namen und für Rechnung der Anlegerinnen und Anleger selbstständig Anlagefonds nach Artikel 15 Absatz 1 Buchstabe a des Kollektivanlagengesetzes vom 23. Juni 2006[^18] (KAG) verwaltet oder die Administration einer SICAV nach Artikel 13 Absatz 2 Buchstabe b KAG wahrnimmt.
 
 ###### Art. 33 Rechtsform und Organisation
 
@@ -366,15 +366,39 @@ Die Fondsleitung hat Anspruch auf:
 
 <sup>3</sup> Die bisherige Fondsleitung gibt die geplante Übertragung vor der Genehmigung durch die FINMA in den Publikationsorganen bekannt.
 
-<sup>4</sup> In den Publikationen sind die Anlegerinnen und Anleger auf die Möglichkeit hinzuweisen, bei der FINMA innert 30 Tagen nach der Publikation Einwendungen zu erheben. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^17].
+<sup>4</sup> In den Publikationen sind die Anlegerinnen und Anleger auf die Möglichkeit hinzuweisen, bei der FINMA innert 30 Tagen nach der Publikation Einwendungen zu erheben. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^19].
 
 <sup>5</sup> Die FINMA genehmigt den Wechsel der Fondsleitung, wenn die gesetzlichen Vorschriften eingehalten sind und die Fortführung des Anlagefonds im Interesse der Anlegerinnen und Anleger liegt.
 
 <sup>6</sup> Sie veröffentlicht den Entscheid in den Publikationsorganen.
 
+###### Art. 39a[^20] Wechsel der Fondsleitung eines Limited Qualified Investor Fund
+
+<sup>1</sup> Artikel 39 Absätze 2–6 findet auf den Wechsel der Fondsleitung eines Limited Qualified Investor Fund (L-QIF) in der Rechtsform eines vertraglichen Anlagefonds keine Anwendung.
+
+<sup>2</sup> Der Übertragungsvertrag bedarf zu seiner Gültigkeit der Schriftform oder einer anderen Form, die den Nachweis durch Text ermöglicht, sowie der vorgängigen Zustimmung der Depotbank.
+
+<sup>3</sup> Die bisherige Fondsleitung gibt die geplante Übertragung in den Publikationsorganen bekannt und weist darauf hin, wann der Wechsel vollzogen wird.
+
+<sup>4</sup> Auf eine Publikation nach Absatz 3 kann verzichtet werden, wenn sämtliche Anlegerinnen und Anleger schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, über die Übertragung und den Zeitpunkt des Vollzugs des Wechsels informiert werden.
+
+<sup>5</sup>
+
+Der Wechsel der Fondsleitung kann frühestens vollzogen werden:
+
+- a. im Fall eines vertraglichen Anlagefonds mit jederzeitiger Rückgabemöglichkeit: 30 Tage nach der Publikation nach Absatz 3 oder der Information nach Absatz 4;
+- b. im Fall eines vertraglichen Anlagefonds ohne jederzeitige Rückgabemöglichkeit: am Tag nach dem Tag, an dem die Anteile unter Beachtung der vertraglichen oder reglementarischen Rückgabefristen und Termine zurückgegeben werden können, wenn der Fondsvertrag am 30. Tag nach der Publikation nach Absatz 3 oder der Information nach Absatz 4 gekündigt würde.
+
+<sup>6</sup> Dauert die vertragliche oder reglementarische Kündigungsfrist länger als 30 Tage, so kann der Vollzug früher als nach Absatz 5 erfolgen, wenn sämtliche Anlegerinnen und Anleger schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, zustimmen, frühestens aber 30 Tage nach der Publikation nach Absatz 3 oder der Information nach Absatz 4.
+
 ###### Art. 40 Absonderung des Fondsvermögens
 
-<sup>1</sup> Sachen und Rechte, die zum Anlagefonds gehören, werden im Konkurs der Fondsleitung zugunsten der Anlegerinnen und Anleger abgesondert. Vorbehalten bleiben die Ansprüche der Fondsleitung nach Artikel 38.
+<sup>1</sup>
+
+Im Konkurs der Fondsleitung werden zugunsten der Anlegerinnen und Anleger oder Kontoinhaberinnen und Kontoinhaber abgesondert:
+
+- a. Sachen und Rechte, die zum Anlagefonds gehören, unter Vorbehalt der Ansprüche der Fondsleitung nach Artikel 38;
+- b. Anteile kollektiver Kapitalanlagen, die Anteilskonten gutgeschrieben sind.[^21]
 
 <sup>2</sup> Schulden der Fondsleitung, die sich nicht aus dem Fondsvertrag ergeben, können nicht mit Forderungen, die zum Anlagefonds gehören, verrechnet werden.
 
@@ -389,7 +413,7 @@ Als Wertpapierhaus gilt, wer gewerbsmässig:
   für eigene Rechnung kurzfristig mit Effekten handelt, hauptsächlich auf dem Finanzmarkt tätig ist und:
   - 1. dadurch die Funktionsfähigkeit des Finanzmarkts gefährden könnte, oder
   - 2. als Mitglied eines Handelsplatzes tätig ist, oder
-  - 3.[^18] ein organisiertes Handelssystem nach Artikel 42 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015[^19] betreibt; oder
+  - 3.[^22] ein organisiertes Handelssystem nach Artikel 42 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015[^23] betreibt; oder
 - c. für eigene Rechnung kurzfristig mit Effekten handelt und öffentlich dauernd oder auf Anfrage Kurse für einzelne Effekten stellt (*Market Maker*).
 
 ###### Art. 42 Rechtsform
@@ -398,7 +422,7 @@ Ein Wertpapierhaus mit Sitz in der Schweiz muss die Rechtsform einer Handelsgese
 
 ###### Art. 43 Ausländisch beherrschte Wertpapierhäuser
 
-Die Vorschriften des BankG[^20] über ausländisch beherrschte Banken gelten sinngemäss.
+Die Vorschriften des BankG[^24] über ausländisch beherrschte Banken gelten sinngemäss.
 
 ###### Art. 44 Aufgaben
 
@@ -437,11 +461,11 @@ Das Wertpapierhaus kann insbesondere:
 
 ###### Art. 47 Zusätzliches Kapital
 
-Die Vorschriften des BankG[^21] über das zusätzliche Kapital gelten sinngemäss.
+Die Vorschriften des BankG[^25] über das zusätzliche Kapital gelten sinngemäss.
 
 ###### Art. 48 Rechnungslegung
 
-Die Vorschriften des BankG[^22] über die Rechnungslegung gelten sinngemäss.
+Die Vorschriften des BankG[^26] über die Rechnungslegung gelten sinngemäss.
 
 ###### Art. 49 Gruppen- und Konglomeratsaufsicht
 
@@ -455,7 +479,7 @@ Als wertpapierhausdominierte Finanzgruppe gelten zwei oder mehrere Unternehmen:
 
 <sup>2</sup> Als wertpapierhausdominiertes Finanzkonglomerat gilt eine Finanzgruppe nach Absatz 1, die hauptsächlich im Wertpapierhandelsbereich tätig ist und zu der mindestens ein Versicherungsunternehmen von erheblicher wirtschaftlicher Bedeutung gehört.
 
-<sup>3</sup> Die Vorschriften des BankG[^23] über Finanzgruppen und Finanzkonglomerate gelten sinngemäss.
+<sup>3</sup> Die Vorschriften des BankG[^27] über Finanzgruppen und Finanzkonglomerate gelten sinngemäss.
 
 ###### Art. 50 Aufzeichnungspflicht
 
@@ -467,7 +491,7 @@ Das Wertpapierhaus muss die Aufträge und die von ihm getätigten Geschäfte mit
 
 <sup>2</sup> Die FINMA regelt, welche Informationen in welcher Form wem zu melden sind.
 
-<sup>3</sup> Sofern die Erreichung des Gesetzeszweckes dies verlangt, kann der Bundesrat die Meldepflicht nach Absatz 1 auch Personen und Gesellschaften auferlegen, die Effekten gewerbsmässig, aber ohne Beizug eines Wertpapierhauses kaufen und verkaufen. Die Gesellschaften haben die Einhaltung dieser Meldepflicht durch eine von der Eidgenössischen Revisionsaufsichtsbehörde (RAB) nach Artikel 9*a* Absatz 1 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^24] (RAG) zugelassene Prüfgesellschaft prüfen zu lassen und sind der FINMA zur Auskunft verpflichtet.
+<sup>3</sup> Sofern die Erreichung des Gesetzeszweckes dies verlangt, kann der Bundesrat die Meldepflicht nach Absatz 1 auch Personen und Gesellschaften auferlegen, die Effekten gewerbsmässig, aber ohne Beizug eines Wertpapierhauses kaufen und verkaufen. Die Gesellschaften haben die Einhaltung dieser Meldepflicht durch eine von der Eidgenössischen Revisionsaufsichtsbehörde (RAB) nach Artikel 9*a* Absatz 1 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^28] (RAG) zugelassene Prüfgesellschaft prüfen zu lassen und sind der FINMA zur Auskunft verpflichtet.
 
 ## 5. Abschnitt: Zweigniederlassungen
 
@@ -552,7 +576,7 @@ Der Bundesrat kann vorsehen, dass Vertretungen ausländischer Finanzinstitute vo
 
 ###### Art. 61 Zuständigkeit
 
-<sup>1</sup> Vermögensverwalter und Trustees werden von der FINMA unter Beizug einer Aufsichtsorganisation nach dem FINMAG[^25] beaufsichtigt. Vorbehalten bleibt die konsolidierte Aufsicht durch die FINMA nach den Artikeln 30 und 49 des vorliegende Gesetzes oder nach den Finanzmarktgesetzen nach Artikel 1 Absatz 1 FINMAG.
+<sup>1</sup> Vermögensverwalter und Trustees werden von der FINMA unter Beizug einer Aufsichtsorganisation nach dem FINMAG[^29] beaufsichtigt. Vorbehalten bleibt die konsolidierte Aufsicht durch die FINMA nach den Artikeln 30 und 49 des vorliegende Gesetzes oder nach den Finanzmarktgesetzen nach Artikel 1 Absatz 1 FINMAG.
 
 <sup>2</sup> Die laufende Aufsichtstätigkeit über die Vermögensverwalter und Trustees wird durch Aufsichtsorganisationen wahrgenommen, die von der FINMA bewilligt sind.
 
@@ -562,7 +586,7 @@ Der Bundesrat kann vorsehen, dass Vertretungen ausländischer Finanzinstitute vo
 
 ###### Art. 62 Prüfung der Vermögensverwalter und Trustees
 
-<sup>1</sup> Die Vermögensverwalter und die Trustees müssen eine Prüfgesellschaft nach Artikel 43k Absatz 1 FINMAG[^26] mit einer jährlichen Prüfung beauftragen, soweit diese Prüfung nicht von der betreffenden Aufsichtsorganisation selber ausgeführt wird.
+<sup>1</sup> Die Vermögensverwalter und die Trustees müssen eine Prüfgesellschaft nach Artikel 43k Absatz 1 FINMAG[^30] mit einer jährlichen Prüfung beauftragen, soweit diese Prüfung nicht von der betreffenden Aufsichtsorganisation selber ausgeführt wird.
 
 <sup>2</sup> Die Aufsichtsorganisation kann die Prüfperiodizität unter Berücksichtigung der Tätigkeit der Beaufsichtigten und der damit verbundenen Risiken auf maximal vier Jahre erhöhen.
 
@@ -574,8 +598,8 @@ Der Bundesrat kann vorsehen, dass Vertretungen ausländischer Finanzinstitute vo
 
 Die Verwalter von Kollektivvermögen, die Fondsleitungen, die Wertpapierhäuser, die Finanzgruppen und die Finanzkonglomerate müssen:
 
-- a. eine von der RAB nach Artikel 9*a* Absatz 1 RAG[^27] zugelassene Prüfgesellschaft mit einer jährlichen Prüfung nach Artikel 24 FINMAG[^28] beauftragen;
-- b. ihre Jahresrechnung und gegebenenfalls ihre Konzernrechnung von einem staatlich beaufsichtigten Revisionsunternehmen nach den Grundsätzen der ordentlichen Revision des Obligationenrechts (OR)[^29] prüfen lassen.
+- a. eine von der RAB nach Artikel 9*a* Absatz 1 RAG[^31] zugelassene Prüfgesellschaft mit einer jährlichen Prüfung nach Artikel 24 FINMAG[^32] beauftragen;
+- b. ihre Jahresrechnung und gegebenenfalls ihre Konzernrechnung von einem staatlich beaufsichtigten Revisionsunternehmen nach den Grundsätzen der ordentlichen Revision des Obligationenrechts (OR)[^33] prüfen lassen.
 
 <sup>2</sup> Die FINMA kann unter Berücksichtigung der Tätigkeit der Beaufsichtigten und der damit verbundenen Risiken für die Prüfung nach Absatz 1 Buchstabe a eine mehrjährige Prüfperiodizität vorsehen.
 
@@ -587,7 +611,7 @@ Die Verwalter von Kollektivvermögen, die Fondsleitungen, die Wertpapierhäuser,
 
 ###### Art. 64 Auskunfts- und Meldepflicht bei Übertragung wesentlicher Funktionen
 
-<sup>1</sup> Überträgt ein Finanzinstitut wesentliche Funktionen auf andere Personen, so unterstehen diese der Auskunfts- und Meldepflicht nach Artikel 29 FINMAG[^30].
+<sup>1</sup> Überträgt ein Finanzinstitut wesentliche Funktionen auf andere Personen, so unterstehen diese der Auskunfts- und Meldepflicht nach Artikel 29 FINMAG[^34].
 
 <sup>2</sup> Die FINMA kann bei diesen Personen jederzeit Prüfungen vornehmen.
 
@@ -605,9 +629,9 @@ Zur Durchsetzung von Artikel 11 Absätze 3 und 5 kann die FINMA das Stimmrecht s
 
 ###### Art. 67 Insolvenzrechtliche Massnahmen
 
-<sup>1</sup> Die Bestimmungen des BankG[^31] über die Massnahmen bei Insolvenzgefahr und den Bankenkonkurs gelten für Fondsleitungen und Wertpapierhäuser sinngemäss.
+<sup>1</sup> Die Bestimmungen des BankG[^35] über die Massnahmen bei Insolvenzgefahr und den Bankenkonkurs gelten für Fondsleitungen und Wertpapierhäuser sinngemäss.
 
-<sup>2</sup> Die Bestimmungen des BankG über die Einlagensicherung und die nachrichtenlosen Vermögenswerte gelten für Wertpapierhäuser nach Artikel 41 Buchstabe a sinngemäss.[^32]
+<sup>2</sup> Die Bestimmungen des BankG über die Einlagensicherung und die nachrichtenlosen Vermögenswerte gelten für Wertpapierhäuser nach Artikel 41 Buchstabe a sinngemäss.[^36]
 
 # 4. Kapitel: Verantwortlichkeit und Strafbestimmungen
 
@@ -615,7 +639,7 @@ Zur Durchsetzung von Artikel 11 Absätze 3 und 5 kann die FINMA das Stimmrecht s
 
 ###### Art. 68
 
-<sup>1</sup> Die Verantwortlichkeit der Finanzinstitute und ihrer Organe richtet sich nach den Bestimmungen des OR[^33].
+<sup>1</sup> Die Verantwortlichkeit der Finanzinstitute und ihrer Organe richtet sich nach den Bestimmungen des OR[^37].
 
 <sup>2</sup> Überträgt ein Finanzinstitut die Erfüllung einer Aufgabe an einen Dritten, so haftet es für den von diesem verursachten Schaden, sofern es nicht nachweist, dass es bei der Auswahl, Instruktion und Überwachung die nach den Umständen gebotene Sorgfalt angewendet hat. Der Bundesrat kann die Anforderungen an die Überwachung regeln.
 
@@ -669,17 +693,17 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 ###### Art. 74 Übergangsbestimmungen
 
-<sup>1</sup> Finanzinstitute, die bei Inkrafttreten dieses Gesetzes über eine Bewilligung nach einem Finanzmarktgesetz nach Artikel 1 Absatz 1 FINMAG[^34] für die entsprechende Tätigkeit verfügen, bedürfen keiner neuen Bewilligung. Sie müssen die Anforderungen dieses Gesetzes innert eines Jahres ab dessen Inkrafttreten erfüllen.
+<sup>1</sup> Finanzinstitute, die bei Inkrafttreten dieses Gesetzes über eine Bewilligung nach einem Finanzmarktgesetz nach Artikel 1 Absatz 1 FINMAG[^38] für die entsprechende Tätigkeit verfügen, bedürfen keiner neuen Bewilligung. Sie müssen die Anforderungen dieses Gesetzes innert eines Jahres ab dessen Inkrafttreten erfüllen.
 
-<sup>2</sup> Finanzinstitute, die nach bisherigem Recht keiner Bewilligungspflicht unterstehen, die aber bei Inkrafttreten dieses Gesetzes neu einer Bewilligungspflicht unterstehen, melden sich innert sechs Monaten ab Inkrafttreten dieses Gesetzes bei der FINMA. Sie müssen innert dreier Jahre ab Inkrafttreten den Anforderungen dieses Gesetzes genügen und ein Bewilligungsgesuch stellen. Bis zum Entscheid über die Bewilligung können sie ihre Tätigkeit fortführen, sofern sie einer Selbstregulierungsorganisation nach Artikel 24 des Geldwäschereigesetzes vom 10. Oktober 1997[^35] (GwG) angeschlossen sind und durch diese in Bezug auf die Einhaltung der entsprechenden Pflichten beaufsichtigt werden.
+<sup>2</sup> Finanzinstitute, die nach bisherigem Recht keiner Bewilligungspflicht unterstehen, die aber bei Inkrafttreten dieses Gesetzes neu einer Bewilligungspflicht unterstehen, melden sich innert sechs Monaten ab Inkrafttreten dieses Gesetzes bei der FINMA. Sie müssen innert dreier Jahre ab Inkrafttreten den Anforderungen dieses Gesetzes genügen und ein Bewilligungsgesuch stellen. Bis zum Entscheid über die Bewilligung können sie ihre Tätigkeit fortführen, sofern sie einer Selbstregulierungsorganisation nach Artikel 24 des Geldwäschereigesetzes vom 10. Oktober 1997[^39] (GwG) angeschlossen sind und durch diese in Bezug auf die Einhaltung der entsprechenden Pflichten beaufsichtigt werden.
 
 <sup>3</sup> Vermögensverwalter und Trustees, welche innerhalb eines Jahres nach dem Inkrafttreten dieses Gesetzes ihre Tätigkeit aufnehmen, müssen sich unverzüglich bei der FINMA melden und ab Aufnahme ihrer Tätigkeit die Bewilligungsvoraussetzungen mit Ausnahme von Artikel 7 Absatz 2 erfüllen. Spätestens ein Jahr nachdem die FINMA eine Aufsichtsorganisation nach Artikel 43*a* FINMAG bewilligt hat, haben sie sich einer solchen Aufsichtsorganisation anzuschliessen und ein Bewilligungsgesuch zu stellen. Bis zum Entscheid über die Bewilligung können sie ihre Tätigkeit ausüben, sofern sie einer Selbstregulierungsorganisation nach Artikel 24 GwG angeschlossen sind und durch diese in Bezug auf die Einhaltung der entsprechenden Pflichten beaufsichtigt werden.
 
 <sup>4</sup> In besonderen Fällen kann die FINMA die Fristen nach den Absätzen 1 und 2 erstrecken.
 
-###### Art. 74a[^36] Koordination mit der Änderung des Geldwäschereigesetzes im Rahmen des Geldspielgesetzes vom 29. September 2017
+###### Art. 74a[^40] Koordination mit der Änderung des Geldwäschereigesetzes im Rahmen des Geldspielgesetzes vom 29. September 2017
 
-...[^37]
+...[^41]
 
 ###### Art. 75 Referendum und Inkrafttreten
 
@@ -687,21 +711,21 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-<sup>3</sup> Dieses Gesetz tritt nur zusammen mit dem FIDLEG[^38] in Kraft.
+<sup>3</sup> Dieses Gesetz tritt nur zusammen mit dem FIDLEG[^42] in Kraft.
 
 <sup>4</sup>
 
 Der Bundesrat kann folgende Bestimmungen vorzeitig in Kraft setzen:
 
-- a. Die Änderungen des Bundesgesetzes vom 23. März 2001[^39] über den Konsumkredit (Anhang Ziff. 2);
-- b. Artikel 9*a*Absatz 4<sup>bis</sup> RAG[^40] (Anhang Ziff. 3);
-- c. die Artikel 1*a*, 1*b*, 47 Absatz 1 Buchstabe a und 52*a*BankG[^41] (Anhang Ziff. 14);
-- d. Artikel 2 Absatz 2 Buchstabe a GwG[^42] (Anhang Ziff. 15);
-- e. die Artikel 4, 5 und 15 Absatz 2 Buchstabe a FINMAG[^43] (Anhang Ziff. 16).
+- a. Die Änderungen des Bundesgesetzes vom 23. März 2001[^43] über den Konsumkredit (Anhang Ziff. 2);
+- b. Artikel 9*a*Absatz 4<sup>bis</sup> RAG[^44] (Anhang Ziff. 3);
+- c. die Artikel 1*a*, 1*b*, 47 Absatz 1 Buchstabe a und 52*a*BankG[^45] (Anhang Ziff. 14);
+- d. Artikel 2 Absatz 2 Buchstabe a GwG[^46] (Anhang Ziff. 15);
+- e. die Artikel 4, 5 und 15 Absatz 2 Buchstabe a FINMAG[^47] (Anhang Ziff. 16).
 
 <sup>5</sup> Artikel 15 Absatz 2 Buchstabe a FINMAG gilt bis zum Inkrafttreten von Artikel 15 Absatz 2 Buchstabe a<sup>bis</sup> FINMAG (Anhang Ziff. 16).
 
-Datum des Inkrafttretens: 1. Januar 2020[^44]
+Datum des Inkrafttretens: 1. Januar 2020[^48]
 
 Anhang
 
@@ -711,13 +735,13 @@ Anhang
 
 I
 
-Das Börsengesetz vom 24. März 1995[^45] wird aufgehoben.
+Das Börsengesetz vom 24. März 1995[^49] wird aufgehoben.
 
 II
 
 Die folgenden Erlasse werden wie folgt geändert:
 
-...[^46]
+...[^50]
 
 [^1]: SR 101
 [^2]: BBl 2015 8901
@@ -735,33 +759,37 @@ Die folgenden Erlasse werden wie folgt geändert:
 [^14]: SR 950.1
 [^15]: SR 0.221.371
 [^16]: SR 951.31
-[^17]: SR 172.021
-[^18]: Eingefügt durch Ziff. I 7 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^19]: SR 958.1
-[^20]: SR 952.0
-[^21]: SR 952.0
-[^22]: SR 952.0
-[^23]: SR 952.0
-[^24]: SR 221.302
-[^25]: SR 956.1
-[^26]: SR 956.1
-[^27]: SR 221.302
-[^28]: SR 956.1
-[^29]: SR 220
+[^17]: Fassung gemäss Anhang Ziff. 5 des BG vom 17. Dez. 2021, in Kraft seit 1. März 2024 (AS 2024 53; BBl 2020 6885).
+[^18]: SR 951.31
+[^19]: SR 172.021
+[^20]: Eingefügt durch Anhang Ziff. 5 des BG vom 17. Dez. 2021, in Kraft seit 1. März 2024 (AS 2024 53; BBl 2020 6885).
+[^21]: Fassung gemäss Anhang Ziff. 5 des BG vom 17. Dez. 2021, in Kraft seit 1. März 2024 (AS 2024 53; BBl 2020 6885).
+[^22]: Eingefügt durch Ziff. I 7 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^23]: SR 958.1
+[^24]: SR 952.0
+[^25]: SR 952.0
+[^26]: SR 952.0
+[^27]: SR 952.0
+[^28]: SR 221.302
+[^29]: SR 956.1
 [^30]: SR 956.1
-[^31]: SR 952.0
-[^32]: Fassung gemäss Ziff. I 7 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^31]: SR 221.302
+[^32]: SR 956.1
 [^33]: SR 220
 [^34]: SR 956.1
-[^35]: SR 955.0
-[^36]: Eingefügt durch Berichtigung der RedK der BVers vom 24. Sept. 2019 (AS 2019 5065).
-[^37]: Die Koordinationsbestimmungen können unter AS 2019 5065 und AS 2020 501 konsultiert werden. Berichtigung der RedK der BVers vom 31. Jan. 2020, veröffentlicht am 18. Febr. 2020 (AS 2020 501).
-[^38]: SR 950.1
-[^39]: SR 221.214.1
-[^40]: SR 221.302
-[^41]: SR 952.0
-[^42]: SR 955.0
-[^43]: SR 956.1
-[^44]: V vom 6. Nov. 2019 (AS 2019 4631).
-[^45]: [AS 1997 68 2044, 2005 5269 Anhang Ziff. II 7, 2006 2197 Anhang Ziff. 146, 2008 5207 Anhang Ziff. 16, 2012 6679 Anhang Ziff. 8, 2013 1103, 2014 4073 Anhang Ziff. 6, 2015 1535 Ziff. I 3 5339 Anhang Ziff. 11]
-[^46]: Die Änderungen können unter AS 2018 5247 konsultiert werden.
+[^35]: SR 952.0
+[^36]: Fassung gemäss Ziff. I 7 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^37]: SR 220
+[^38]: SR 956.1
+[^39]: SR 955.0
+[^40]: Eingefügt durch Berichtigung der RedK der BVers vom 24. Sept. 2019 (AS 2019 5065).
+[^41]: Die Koordinationsbestimmungen können unter AS 2019 5065 und AS 2020 501 konsultiert werden. Berichtigung der RedK der BVers vom 31. Jan. 2020, veröffentlicht am 18. Febr. 2020 (AS 2020 501).
+[^42]: SR 950.1
+[^43]: SR 221.214.1
+[^44]: SR 221.302
+[^45]: SR 952.0
+[^46]: SR 955.0
+[^47]: SR 956.1
+[^48]: V vom 6. Nov. 2019 (AS 2019 4631).
+[^49]: [AS 1997 68 2044, 2005 5269 Anhang Ziff. II 7, 2006 2197 Anhang Ziff. 146, 2008 5207 Anhang Ziff. 16, 2012 6679 Anhang Ziff. 8, 2013 1103, 2014 4073 Anhang Ziff. 6, 2015 1535 Ziff. I 3 5339 Anhang Ziff. 11]
+[^50]: Die Änderungen können unter AS 2018 5247 konsultiert werden.
