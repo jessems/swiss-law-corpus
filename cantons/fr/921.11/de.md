@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.11"
 title: "Reglement über den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2022-12-01"
-source: "https://www.lexfind.ch/tolv/223406/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236415/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4320"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 921.11
 Reglement über den Wald und den Schutz vor
 Naturereignissen (WSR)
-vom 11.12.2001 (Fassung in Kraft getreten am 01.12.2022)
+vom 11.12.2001 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 2. März 1999 über den Wald und den Schutz vor
@@ -36,8 +36,14 @@ Art. 1
 
 …
 
-1.1a Behörden
-1.1a.1 Konsultativkommission für den Wald (Art. 6a WSG)
+1.1a
+
+Behörden
+
+1.1a.1
+
+Konsultativkommission für den Wald (Art. 6a WSG)
+
 Art. 1a
 Zusammensetzung
 1
@@ -62,9 +68,11 @@ Um besondere Probleme zu behandeln, kann die Kommission Dritte beiziehen oder un
 3
 Das Amt für Wald und Natur (das Amt) führt das Sekretariat.
 1.1b
-1.1b.1
 
 Forstorganisation
+
+1.1b.1
+
 Forstkreise
 
 Art. 1c
@@ -290,6 +298,7 @@ f)
 Wildbachverbauungen gegen Geröllmaterial oder Muren, wenn sie Teil
 eines integrierten Projekts sind;
 g) Waldzusammenlegungen.
+
 6
 
 921.11
@@ -309,7 +318,10 @@ Sie können ausschliesslich zur Wahrnehmung der von der zuständigen Behörde ge
 3
 Das Amt legt mit einer Verfügung den Betrag und die Bezugsmodalitäten
 der Sicherheit fest.
-2 Schutz des Waldes vor Eingriffen des Menschen
+2
+
+Schutz des Waldes vor Eingriffen des Menschen
+
 2.1
 
 Rodung und Waldfeststellung
@@ -405,7 +417,7 @@ Im Rahmen der Waldfeststellung zieht das Amt die Grenzen des Waldes
 und lässt sie auf einem Lageplan nachführen. Bei Abgrenzungen von Wald
 und Bauzone werden die Grenzen des Waldes während der öffentlichen Auflage vor Ort markiert.
 2
-Der Plan wird während dreissig Tagen öffentlich aufgelegt. Während der öffentlichen Auflage können die Waldgrenzen digital eingesehen werden.
+Der Plan wird während dreissig Tagen öffentlich aufgelegt. Während der öffentlichen Auflage können die Waldgrenzen im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen eingesehen werden.
 3
 Nachdem der Entscheid über die Waldgrenzen in Kraft getreten ist, werden
 die Geodaten, die zur Erstellung des Plans dienten, im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen veröffentlicht.
@@ -431,19 +443,24 @@ Wird eine Bauzone parzellisiert, muss der Wald als selbstständiges Grundstück 
 2
 Jede Waldeigentümerin und jeder Waldeigentümer kann auf eigene Kosten
 die Vermarkung des Waldes fordern. Artikel 669 ZGB bleibt vorbehalten.
-2.2 Bauten und Anlagen
-Art. 24
-Waldabstand (Art. 26 WSG) – Grundsätze bei Ausnahmen
-1
-Ausnahmen vom Verbot, im Abstand von weniger als 20 m vom Waldrand
-zu bauen, sind wenn nötig nur zulässig, wenn ein Wegrecht als Grunddienstbarkeit zu Gunsten der betroffenen Waldgrundstücke und zu Lasten des vom
-Verbot ausgenommenen Grundstücks errichtet wird.
+
 9
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 
+2.2
+
+Bauten und Anlagen
+
+Art. 24
+Waldabstand (Art. 26 WSG) – Grundsätze bei Ausnahmen
+1
+Ausnahmen vom Verbot, im Abstand von weniger als 20 m vom Waldrand
+zu bauen, sind wenn nötig nur zulässig, wenn ein Wegrecht als Grunddienstbarkeit zu Gunsten der betroffenen Waldgrundstücke und zu Lasten des vom
+Verbot ausgenommenen Grundstücks errichtet wird.
+1a
 Das Amt kann die Ausnahmebewilligung an die Einreichung eines Antrags
 auf Eintragung der Dienstbarkeit im Grundbuch knüpfen.
 2
@@ -454,8 +471,6 @@ vom Wald und insbesondere eine Ausnahme vom Verbot, innerhalb von 20
 Metern vom Waldrand zu bauen, im Plan eingetragen werden.
 4
 Die Übernahme der Kosten für den Unterhalt des Waldrands erfolgt grundsätzlich in Form einer Vereinbarung.
-1a
-
 Art. 24a
 
 Waldabstand (Art. 26 WSG) – Verfahrenskoordination bei Ausnahmen
@@ -483,19 +498,21 @@ Art. 25
 
 …
 
-2.4 Betreten und Befahren des Waldes
-Art. 26
-Zugänglichkeit – Grundsatz (Art. 27 WSG)
-1
-Das Amt ist befugt, Hindernisse zu entfernen, welche die Zugänglichkeit
-des Waldes einschränken.
-
 10
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 
+2.4
+
+Betreten und Befahren des Waldes
+
+Art. 26
+Zugänglichkeit – Grundsatz (Art. 27 WSG)
+1
+Das Amt ist befugt, Hindernisse zu entfernen, welche die Zugänglichkeit
+des Waldes einschränken.
 Art. 27
 Zugänglichkeit – Ausnahmen (Art. 28 WSG)
 1
@@ -530,11 +547,6 @@ Verkehr (Art. 29 WSG) – Sperrung und Signalisation
 1
 Für den Vollzug eines Fahrverbotes sowie die entsprechende Signalisation
 gilt das Verfahren gemäss dem Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr.
-Art. 30
-Verkehr (Art. 29 WSG) – Parkieren
-1
-Die Gemeinden ergreifen Massnahmen, um die Errichtung von Parkplätzen
-am Waldeingang zu ermöglichen.
 
 11
 
@@ -542,6 +554,11 @@ am Waldeingang zu ermöglichen.
 
 Wald und Schutz vor Naturereignissen – R
 
+Art. 30
+Verkehr (Art. 29 WSG) – Parkieren
+1
+Die Gemeinden ergreifen Massnahmen, um die Errichtung von Parkplätzen
+am Waldeingang zu ermöglichen.
 Art. 31
 
 Verkehr (Art. 29 WSG) – Fahrräder, andere Fahrzeuge, Reiter
@@ -552,7 +569,10 @@ Das Amt ist befugt, besonders gekennzeichnete Strecken im Sinne von Artikel 30 d
 Um Konflikte zwischen den Waldbenützern und um Schäden am Wald zu
 vermeiden, kann das Amt den Zugang auf gewissen Strassen- und Fahrwegabschnitten nach dem Verfahren gemäss dem Gesetz zur Ausführung der
 Bundesgesetzgebung über den Strassenverkehr einschränken.
-2.5 Schutz vor anderen Beeinträchtigungen
+2.5
+
+Schutz vor anderen Beeinträchtigungen
+
 Art. 32
 Nachteilige Nutzungen und Anlagen (Art. 31 WSG)
 1
@@ -583,26 +603,28 @@ zu entfachen, muss gut sichtbar angezeigt werden.
 Art. 33a Abfallverbrennung im Freien
 1
 Das Verbrennen von Schlagabraum ist verboten.
-2
-Das Amt kann das Verbrennen von Schlagabraum ausserhalb von Anlagen
-bewilligen, sofern keine übermässigen Immissionen zu erwarten sind und
-a) der Schlagabraum von Parasiten oder Krankheiten befallen ist, die den
-Wald bedrohen, oder
 12
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 
-b)
-
-die Aufschichtung oder Entfernung des Schlagabraums mit übermässigen Kosten verbunden wäre, weil er sich beispielsweise in einer Böschung am Rand eines Wildbachs, in einem Bachbett (Verklausungsgefahr) oder auf einer steilen Landwirtschaftsfläche (Wiese, Weide) befindet, oder
+Das Amt kann das Verbrennen von Schlagabraum ausserhalb von Anlagen
+bewilligen, sofern keine übermässigen Immissionen zu erwarten sind und
+a) der Schlagabraum von Parasiten oder Krankheiten befallen ist, die den
+Wald bedrohen, oder
+b) die Aufschichtung oder Entfernung des Schlagabraums mit übermässigen Kosten verbunden wäre, weil er sich beispielsweise in einer Böschung am Rand eines Wildbachs, in einem Bachbett (Verklausungsgefahr) oder auf einer steilen Landwirtschaftsfläche (Wiese, Weide) befindet, oder
 c) die Sicherheit am Arbeitsplatz keine Wahl lässt, weil es sich um ein
 steiles Gebiet handelt.
 3
 Das Verbrennen wird nur bewilligt, wenn die Überwachung des Feuers
 gewährleistet ist.
-3 Schutz vor Naturereignissen
+2
+
+3
+
+Schutz vor Naturereignissen
+
 Art. 34
 Naturereignisse und erste Sofortmassnahmen (Art. 36 WSG)
 1
@@ -626,12 +648,10 @@ c) darüber der Staatsrat.
 Der Staat zieht die Vorschüsse gegebenenfalls nach spätestens drei Jahren
 wieder ein.
 Art. 36
-Aufgaben der Gemeinden (Art. 38 WSG)
 1
 …
-2
-Die Gemeinden können Dritte mit der Ausführung bestimmter Massnahmen
-beauftragen.
+
+Aufgaben der Gemeinden (Art. 38 WSG)
 
 13
 
@@ -639,11 +659,18 @@ beauftragen.
 
 Wald und Schutz vor Naturereignissen – R
 
+Die Gemeinden können Dritte mit der Ausführung bestimmter Massnahmen
+beauftragen.
+2
+
 4
 
 Pflege und Nutzung des Waldes
 
-4.1 Bewirtschaftung des Waldes
+4.1
+
+Bewirtschaftung des Waldes
+
 Art. 37
 Privatwald (Art. 39 WSG)
 1
@@ -675,7 +702,8 @@ c) Anzuwendende Bewirtschaftungsmethoden;
 d) Verantwortung für die Pflege;
 e) Finanzierung des Reservats.
 3
-Falls nötig werden Reservate als Anmerkung in das Grundbuch eingetragen.
+Die Waldreservate werden im Kataster der öffentlich-rechtlichen
+Eigentumsbeschränkungen eingetragen.
 
 14
 
@@ -828,7 +856,10 @@ beigezogen werden.
 
 Wald und Schutz vor Naturereignissen – R
 
-5 Berufsbildung, Beratung und Information
+5
+
+Berufsbildung, Beratung und Information
+
 Art. 55
 Berufsbildung (Art. 61 WSG)
 1
@@ -942,7 +973,10 @@ Beiträge – Arten und Kriterien (Art. 66 Abs. 1 WSG)
 Die Beitragsarten sowie die Berechnung und die Kriterien der Beiträge werden in einer Spezialverordnung festgelegt.
 2
 Die Investitionskredite werden in einem besonderen Beschluss geregelt.
-7 Staatswald
+7
+
+Staatswald
+
 Art. 66
 Bewirtschaftung (Art. 70 WSG)
 1
@@ -956,7 +990,10 @@ Grundstücken.
 2
 Die Direktion darf Mittelentnahmen bis zu 100'000 Franken zu anderen, im
 Gesetz festgelegten Zwecken bewilligen. Die Finanzverwaltung bewirtschaftet den Fonds. Alle Wälder des Kantons müssen grundsätzlich gleich behandelt werden.
-8 Strafbestimmungen
+8
+
+Strafbestimmungen
+
 Art. 68
 Übertretungen (Art. 77 WSG)
 1
@@ -993,15 +1030,17 @@ Försterinnen Adjunktinnen und Förstern Adjunkten, den Revierförsterinnen
 und Revierförstern, leisten die von der Amtsvorsteherin oder vom Amtsvorsteher bezeichneten wissenschaftlichen Mitarbeiterinnen und Mitarbeiter den
 Eid oder das feierliche Versprechen vor der Oberamtsperson des Orts ihrer
 Haupttätigkeit.
-9 Schlussbestimmungen
+9
+
+Schlussbestimmungen
+
 Art. 70
 
 …
 
 Art. 70a Übergangsrecht zur Änderung vom 22. September 2020
 1
-Die Betriebseinheiten verfügen über eine Frist von drei Jahren ab dem Inkrafttreten der Änderung vom 22. September 2020 dieses Reglements, um
-ihre Statuten zu folgenden Punkten zu ändern:
+Die Betriebseinheiten verfügen über eine Frist von drei Jahren ab dem Inkrafttreten der Änderung vom 22. September 2020 dieses Reglements, um ihre Statuten zu folgenden Punkten zu ändern:
 a) den Begriff «Revierkörperschaft» gegebenenfalls durch «Betriebseinheit» ersetzen;
 b) die Verbindung zwischen der Funktion der Leiterin oder des Leiters der
 Betriebseinheit und jener der Revierförsterin oder des Revierförsters
@@ -1023,6 +1062,7 @@ Wald und Schutz vor Naturereignissen – R
 
 c)
 d)
+
 e)
 
 der Beschluss vom 21. Dezember 1962 betreffend die Instandstellung
@@ -1267,6 +1307,7 @@ Berücksichtigt wird das Nutzungspotenzial des nutzbaren Privatwaldes (Silven/Ja
 Eigentümerin oder Eigentümer.
 2
 Der jährliche Basiszeitaufwand beträgt 0,06 Stunden pro Silve.
+
 26
 
 921.11
@@ -2216,6 +2257,8 @@ Beschluss
 23.11.2021
 14.12.2021
 08.11.2022
+20.02.2024
+20.02.2024
 
 Berührtes Element
 Art. 56 Abs. 1
@@ -2256,6 +2299,8 @@ Art. 68a
 Art. 68b
 Art. 55 Abs. 1
 Art. 33 Abs. 1
+Art. 22 Abs. 2
+Art. 40 Abs. 3
 
 Änderungstyp
 geändert
@@ -2294,6 +2339,8 @@ aufgehoben
 eingefügt
 aufgehoben
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 
@@ -2336,6 +2383,8 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.12.2022
+01.03.2024
+01.03.2024
 
 Quelle (ASF seit 2002)
 2020_114
@@ -2376,6 +2425,8 @@ Quelle (ASF seit 2002)
 2021_148
 2021_186
 2022_113
+2024_016
+2024_016
 
 Inkrafttreten
 01.01.2002
@@ -2383,8 +2434,6 @@ Inkrafttreten
 01.10.2020
 01.06.2005
 01.03.2016
-01.10.2020
-01.10.2020
 
 Quelle (ASF seit 2002)
 2002_008
@@ -2392,8 +2441,6 @@ Quelle (ASF seit 2002)
 2020_114
 2004_144
 2015_092
-2020_114
-2020_114
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -2402,8 +2449,6 @@ Abschnitt 1.1
 Abschnitt 1.1.1
 Art. 1
 Art. 1
-Art. 1
-Abschnitt 1.1a
 
 Änderungstyp
 Grunderlass
@@ -2411,8 +2456,6 @@ aufgehoben
 aufgehoben
 geändert
 geändert
-aufgehoben
-eingefügt
 
 Beschluss
 11.12.2001
@@ -2420,8 +2463,6 @@ Beschluss
 22.09.2020
 30.11.2004
 22.09.2015
-22.09.2020
-22.09.2020
 
 32
 
@@ -2429,6 +2470,8 @@ Beschluss
 
 Wald und Schutz vor Naturereignissen – R
 Berührtes Element
+Art. 1
+Abschnitt 1.1a
 Abschnitt 1.1a.1
 Art. 1a
 Art. 1b
@@ -2479,10 +2522,10 @@ Art. 11
 Art. 11
 Art. 11 Abs. 1
 Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 11a
 
 Änderungstyp
+aufgehoben
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2532,11 +2575,11 @@ geändert
 geändert
 Titel geändert
 geändert
-eingefügt
-eingefügt
 eingefügt
 
 Beschluss
+22.09.2020
+22.09.2020
 22.09.2020
 22.09.2020
 22.09.2020
@@ -2587,12 +2630,12 @@ Beschluss
 22.09.2020
 22.09.2020
 22.09.2020
-22.09.2020
-22.09.2020
 
 33
 
 Inkrafttreten
+01.10.2020
+01.10.2020
 01.10.2020
 01.10.2020
 01.10.2020
@@ -2643,10 +2686,10 @@ Inkrafttreten
 01.10.2020
 01.10.2020
 01.10.2020
-01.10.2020
-01.10.2020
 
 Quelle (ASF seit 2002)
+2020_114
+2020_114
 2020_114
 2020_114
 2020_114
@@ -2697,13 +2740,13 @@ Quelle (ASF seit 2002)
 2020_114
 2020_114
 2020_114
-2020_114
-2020_114
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 Berührtes Element
+Art. 11 Abs. 3
+Art. 11a
 Art. 12
 Art. 12 Abs. 1
 Art. 13
@@ -2732,6 +2775,7 @@ Art. 22
 Art. 22
 Art. 22 Abs. 1
 Art. 22 Abs. 2
+Art. 22 Abs. 2
 Art. 22 Abs. 3
 Art. 22 Abs. 4
 Art. 22 Abs. 5
@@ -2753,11 +2797,10 @@ Art. 32 Abs. 1
 Art. 33 Abs. 1
 Art. 33 Abs. 1
 Art. 33 Abs. 2
-Art. 33 Abs. 3
-Art. 33 Abs. 4
-Art. 33a
 
 Änderungstyp
+eingefügt
+eingefügt
 Titel geändert
 geändert
 Titel geändert
@@ -2788,6 +2831,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 Titel geändert
@@ -2807,11 +2851,10 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
 
 Beschluss
+22.09.2020
+22.09.2020
 22.09.2020
 22.09.2020
 22.09.2020
@@ -2840,6 +2883,7 @@ Beschluss
 22.09.2020
 22.09.2020
 22.09.2020
+20.02.2024
 22.09.2020
 22.09.2020
 22.09.2020
@@ -2861,13 +2905,12 @@ Beschluss
 22.09.2020
 08.11.2022
 22.09.2020
-22.09.2020
-22.09.2020
-30.09.2008
 
 34
 
 Inkrafttreten
+01.10.2020
+01.10.2020
 01.10.2020
 01.10.2020
 01.10.2020
@@ -2896,6 +2939,7 @@ Inkrafttreten
 01.10.2020
 01.10.2020
 01.10.2020
+01.03.2024
 01.10.2020
 01.10.2020
 01.10.2020
@@ -2917,11 +2961,10 @@ Inkrafttreten
 01.10.2020
 01.12.2022
 01.10.2020
-01.10.2020
-01.10.2020
-01.01.2009
 
 Quelle (ASF seit 2002)
+2020_114
+2020_114
 2020_114
 2020_114
 2020_114
@@ -2950,6 +2993,7 @@ Quelle (ASF seit 2002)
 2020_114
 2020_114
 2020_114
+2024_016
 2020_114
 2020_114
 2020_114
@@ -2971,20 +3015,21 @@ Quelle (ASF seit 2002)
 2020_114
 2022_113
 2020_114
-2020_114
-2020_114
-2008_104
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 Berührtes Element
+Art. 33 Abs. 3
+Art. 33 Abs. 4
+Art. 33a
 Art. 34 Abs. 1
 Art. 34 Abs. 2
 Art. 34 Abs. 3
 Art. 35
 Art. 35
 Art. 36 Abs. 1
+Art. 40 Abs. 3
 Art. 40 Abs. 3
 Art. 43 Abs. 1
 Art. 47
@@ -3027,12 +3072,11 @@ Art. 68 Abs. 1
 Art. 68 Abs. 2
 Art. 68a
 Art. 68a
-Art. 68b
-Art. 68b
-Art. 68c
-Art. 69
 
 Änderungstyp
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -3041,6 +3085,7 @@ Titel geändert
 aufgehoben
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -3081,12 +3126,11 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-geändert
 
 Beschluss
+22.09.2020
+22.09.2020
+30.09.2008
 22.09.2020
 22.09.2020
 22.09.2020
@@ -3094,6 +3138,7 @@ Beschluss
 22.09.2020
 22.09.2020
 22.09.2020
+20.02.2024
 22.09.2020
 22.09.2020
 22.09.2020
@@ -3135,14 +3180,13 @@ Beschluss
 23.11.2021
 22.09.2020
 23.11.2021
-22.09.2020
-23.11.2021
-22.09.2020
-16.12.2003
 
 35
 
 Inkrafttreten
+01.10.2020
+01.10.2020
+01.01.2009
 01.10.2020
 01.10.2020
 01.10.2020
@@ -3150,6 +3194,7 @@ Inkrafttreten
 01.10.2020
 01.10.2020
 01.10.2020
+01.03.2024
 01.10.2020
 01.10.2020
 01.10.2020
@@ -3191,12 +3236,11 @@ Inkrafttreten
 01.01.2022
 01.10.2020
 01.01.2022
-01.10.2020
-01.01.2022
-01.10.2020
-01.01.2004
 
 Quelle (ASF seit 2002)
+2020_114
+2020_114
+2008_104
 2020_114
 2020_114
 2020_114
@@ -3204,6 +3248,7 @@ Quelle (ASF seit 2002)
 2020_114
 2020_114
 2020_114
+2024_016
 2020_114
 2020_114
 2020_114
@@ -3245,15 +3290,15 @@ Quelle (ASF seit 2002)
 2021_148
 2020_114
 2021_148
-2020_114
-2021_148
-2020_114
-2003_188
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 Berührtes Element
+Art. 68b
+Art. 68b
+Art. 68c
+Art. 69
 Art. 69 Abs. 1
 Art. 69a
 Art. 70
@@ -3285,6 +3330,10 @@ Anhang 1
 Anhang 2
 
 Änderungstyp
+eingefügt
+aufgehoben
+eingefügt
+geändert
 geändert
 eingefügt
 aufgehoben
@@ -3316,6 +3365,10 @@ aufgehoben
 aufgehoben
 
 Beschluss
+22.09.2020
+23.11.2021
+22.09.2020
+16.12.2003
 22.09.2020
 22.09.2020
 22.09.2020
@@ -3350,6 +3403,10 @@ Beschluss
 
 Inkrafttreten
 01.10.2020
+01.01.2022
+01.10.2020
+01.01.2004
+01.10.2020
 01.10.2020
 01.10.2020
 01.10.2020
@@ -3380,6 +3437,10 @@ Inkrafttreten
 01.10.2020
 
 Quelle (ASF seit 2002)
+2020_114
+2021_148
+2020_114
+2003_188
 2020_114
 2020_114
 2020_114

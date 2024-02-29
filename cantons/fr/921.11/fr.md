@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.11"
 title: "Reglement über den Wald und den Schutz vor Naturereignissen"
 lang: "fr"
-version: "2022-12-01"
-source: "https://www.lexfind.ch/tolv/223406/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236415/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4320"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 921.11
 Règlement sur les forêts et la protection contre les
 catastrophes naturelles (RFCN)
-du 11.12.2001 (version entrée en vigueur le 01.12.2022)
+du 11.12.2001 (version entrée en vigueur le 01.03.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 2 mars 1999 sur les forêts et la protection contre les catastrophes
@@ -34,11 +34,12 @@ Dispositions générales
 
 Art. 1
 1.1a
+1.1a.1
 
 …
 Autorités
+Commission consultative pour la forêt (art. 6a LFCN)
 
-1.1a.1 Commission consultative pour la forêt (art. 6a LFCN)
 Art. 1a
 Composition
 1
@@ -64,9 +65,11 @@ la collaboration de tiers ou désigner un groupe de travail parmi ses membres.
 3
 Le Service des forêts et de la nature (ci-après: le Service) assure le secrétariat.
 1.1b
-1.1b.1
 
 Organisation forestière
+
+1.1b.1
+
 Arrondissements forestiers
 
 Art. 1c
@@ -201,6 +204,7 @@ Comité
 Le comité se compose de trois membres au moins et de neuf membres au
 plus, selon l'importance de l'unité de gestion. S'il ou si elle n'est pas membre
 du comité, le ou la chef-fe de l'arrondissement forestier est invité-e à participer aux séances du comité, avec voix consultative.
+
 4
 
 Forêts et protection contre les catastrophes naturelles – R
@@ -406,7 +410,7 @@ Constatation de la nature forestière (art. 21 à 22b LFCN) – Procédure
 Dans le cadre de la constatation de la nature forestière, le Service fixe les limites de la forêt et les fait reporter sur un plan. S'il s'agit d'une délimitation
 par rapport à la zone à bâtir, les limites de la forêt sont jalonnées sur le terrain, durant la mise à l'enquête.
 2
-Le plan est mis à l'enquête pendant trente jours. Pendant la durée de l'enquête, les limites de la forêt sont consultables sous forme numérique.
+Le plan est mis à l'enquête pendant trente jours. Pendant la durée de l'enquête, les limites de la forêt peuvent être consultées dans le cadastre des res trictions de droit public à la propriété foncière.
 3
 Après que la décision sur les limites de la forêt soit entrée en force, les géodonnées qui ont servi à l'élaboration du plan sont publiées sur le cadastre des
 restrictions de droit public à la propriété foncière.
@@ -654,9 +658,10 @@ Tâches des communes (art. 38 LFCN)
 2
 Les communes peuvent déléguer la réalisation de certaines mesures à des
 tiers.
-4 Entretien et exploitation des forêts
+4
 4.1
 
+Entretien et exploitation des forêts
 Gestion des forêts
 
 Art. 37
@@ -703,7 +708,8 @@ c) les méthodes de gestion qui doivent être utilisées;
 d) la responsabilité de l'entretien;
 e) le financement de la réserve.
 3
-En cas de nécessité, les réserves font l'objet d'une mention au registre foncier.
+Les réserves forestières sont inscrites au cadastre des restrictions de droit
+public à la propriété foncière.
 Art. 41
 
 Abattage d'arbres en forêt (art. 43 LFCN) – Propres besoins ordinaires
@@ -768,6 +774,7 @@ Planification directrice des forêts – Contenu (art. 48 LFCN)
 La planification directrice des forêts contient notamment les documents suivants:
 a) les documents de base ou leurs références pour la région concernée;
 b) les fiches de mesures;
+
 15
 
 Forêts et protection contre les catastrophes naturelles – R
@@ -835,7 +842,7 @@ faute de quoi l'exécution peut être ordonnée d'office à leurs frais.
 2
 Les menaces biotiques visées par la loi fédérale sur les forêts font l'objet de
 mesures de prévention consistant notamment dans la régénération des forêts
-et dans l'entretien des jeunes peuplements de manière à augmenter leur résilience.
+et dans l'entretien des jeunes peuplements de manière à augmenter leur rési lience.
 Art. 53a Changements climatiques (art. 58a LFCN)
 1
 Le Service élabore une stratégie concernant l'adaptation des forêts aux changements climatiques. Il conseille les propriétaires et les gestionnaires forestiers sur les mesures sylvicoles permettant d'augmenter la résilience des forêts.
@@ -1106,7 +1113,7 @@ Chanéaz (RSF 721.1.52), est modifié comme il suit:
 Art. 76
 Modifications – Réserve naturelle du lac de Pérolles
 1
-Le règlement du 31 mai 1983 concernant la réserve naturelle du lac de Pérolles (RSF 721.2.31) est modifié comme il suit:
+Le règlement du 31 mai 1983 concernant la réserve naturelle du lac de Pé rolles (RSF 721.2.31) est modifié comme il suit:
 ...
 Art. 77
 
@@ -1261,7 +1268,7 @@ annuel d'heures à indemniser.
 2
 Le tarif horaire (fr./h) est fixé dans la convention établie entre la Direction
 des institutions, de l'agriculture et des forêts et l'employeur du forestier ou de
-la forestière. Il s'oriente sur l'échelle des traitements appliqués à l'Etat de Fribourg pour la fonction de forestier ou forestière de triage.
+la forestière. Il s'oriente sur l'échelle des traitements appliqués à l'Etat de Fri bourg pour la fonction de forestier ou forestière de triage.
 A1.2
 
 Conservation et protection des forêts
@@ -2272,6 +2279,8 @@ Elément touché
 23.11.2021
 14.12.2021
 08.11.2022
+20.02.2024
+20.02.2024
 
 Art. 55 al. 2
 Art. 55 al. 3
@@ -2314,6 +2323,8 @@ Art. 68a
 Art. 68b
 Art. 55 al. 1
 Art. 33 al. 1
+Art. 22 al. 2
+Art. 40 al. 3
 
 Type de
 modification
@@ -2358,6 +2369,10 @@ abrogé
 abrogé
 modifié
 modifié
+modifié
+modifié
+
+32
 
 Entrée en
 vigueur
@@ -2402,16 +2417,10 @@ vigueur
 01.01.2022
 01.01.2022
 01.12.2022
+01.03.2024
+01.03.2024
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.01.2002
-01.10.2020
-
-Source (ROF depuis 2002)
-
 2020_114
 2020_114
 2020_114
@@ -2453,30 +2462,16 @@ Source (ROF depuis 2002)
 2021_148
 2021_186
 2022_113
-
-Tableau des modifications – Par article
-Elément touché
-Acte
-Section 1.1
-
-Type de
-modification
-acte de base
-abrogé
-
-Adoption
-11.12.2001
-22.09.2020
-
-32
-
-2002_008
-2020_114
+2024_016
+2024_016
 
 921.11
 
 Forêts et protection contre les catastrophes naturelles – R
+Tableau des modifications – Par article
 Elément touché
+Acte
+Section 1.1
 Section 1.1.1
 Art. 1
 Art. 1
@@ -2524,13 +2519,11 @@ Art. 9 al. 1
 Art. 9 al. 2, b1)
 Art. 9 al. 2, b2)
 Art. 9 al. 2, c)
-Art. 9 al. 2a
-Art. 9 al. 3
-Art. 10
-Art. 10 al. 1
 
 Type de
 modification
+acte de base
+abrogé
 abrogé
 modifié
 modifié
@@ -2577,13 +2570,11 @@ titre modifié
 modifié
 introduit
 introduit
-modifié
-introduit
-modifié
-titre modifié
 modifié
 
 Adoption
+11.12.2001
+22.09.2020
 22.09.2020
 30.11.2004
 22.09.2015
@@ -2631,15 +2622,13 @@ Adoption
 22.09.2020
 22.09.2020
 22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
 
 33
 
 Entrée en
 vigueur
+01.01.2002
+01.10.2020
 01.10.2020
 01.06.2005
 01.03.2016
@@ -2687,12 +2676,10 @@ vigueur
 01.10.2020
 01.10.2020
 01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
 
 Source (ROF depuis 2002)
+2002_008
+2020_114
 2020_114
 2004_144
 2015_092
@@ -2740,15 +2727,15 @@ Source (ROF depuis 2002)
 2020_114
 2020_114
 2020_114
-2020_114
-2020_114
-2020_114
-2020_114
 
 921.11
 
 Forêts et protection contre les catastrophes naturelles – R
 Elément touché
+Art. 9 al. 2a
+Art. 9 al. 3
+Art. 10
+Art. 10 al. 1
 Art. 11
 Art. 11
 Art. 11 al. 1
@@ -2783,6 +2770,7 @@ Art. 22
 Art. 22
 Art. 22 al. 1
 Art. 22 al. 2
+Art. 22 al. 2
 Art. 22 al. 3
 Art. 22 al. 4
 Art. 22 al. 5
@@ -2795,14 +2783,13 @@ Art. 24 al. 1a
 Art. 24 al. 4
 Art. 24a
 Section 2.3
-Art. 25
-Art. 25
-Art. 28
-Art. 28
-Art. 30 al. 1
 
 Type de
 modification
+introduit
+modifié
+titre modifié
+modifié
 modifié
 titre modifié
 modifié
@@ -2839,6 +2826,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 titre modifié
@@ -2849,13 +2837,12 @@ introduit
 introduit
 introduit
 abrogé
-modifié
-abrogé
-modifié
-modifié
-modifié
 
 Adoption
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 25.11.2008
 22.09.2020
 22.09.2020
@@ -2890,6 +2877,7 @@ Adoption
 22.09.2020
 22.09.2020
 22.09.2020
+20.02.2024
 22.09.2020
 22.09.2020
 22.09.2020
@@ -2901,17 +2889,16 @@ Adoption
 22.09.2020
 22.09.2020
 22.09.2020
-22.09.2020
-25.11.2008
-22.09.2020
-14.11.2002
-25.11.2008
 22.09.2020
 
 34
 
 Entrée en
 vigueur
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 01.01.2009
 01.10.2020
 01.10.2020
@@ -2946,6 +2933,7 @@ vigueur
 01.10.2020
 01.10.2020
 01.10.2020
+01.03.2024
 01.10.2020
 01.10.2020
 01.10.2020
@@ -2957,14 +2945,13 @@ vigueur
 01.10.2020
 01.10.2020
 01.10.2020
-01.10.2020
-01.01.2009
-01.10.2020
-01.01.2003
-01.01.2009
 01.10.2020
 
 Source (ROF depuis 2002)
+2020_114
+2020_114
+2020_114
+2020_114
 2008_136
 2020_114
 2020_114
@@ -2999,6 +2986,7 @@ Source (ROF depuis 2002)
 2020_114
 2020_114
 2020_114
+2024_016
 2020_114
 2020_114
 2020_114
@@ -3010,17 +2998,17 @@ Source (ROF depuis 2002)
 2020_114
 2020_114
 2020_114
-2020_114
-2008_136
-2020_114
-2002_120
-2008_136
 2020_114
 
 921.11
 
 Forêts et protection contre les catastrophes naturelles – R
 Elément touché
+Art. 25
+Art. 25
+Art. 28
+Art. 28
+Art. 30 al. 1
 Art. 32 al. 1
 Art. 33 al. 1
 Art. 33 al. 1
@@ -3034,6 +3022,7 @@ Art. 34 al. 3
 Art. 35
 Art. 35
 Art. 36 al. 1
+Art. 40 al. 3
 Art. 40 al. 3
 Art. 43 al. 1
 Art. 47
@@ -3066,16 +3055,15 @@ Art. 55 al. 4
 Art. 56 al. 1
 Art. 61 al. 1
 Art. 62
-Art. 64
-Art. 64 al. 1
-Art. 64 al. 2
-Art. 65 al. 1
-Art. 66
-Art. 67
 
 Type de
 modification
 modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -3090,6 +3078,7 @@ titre modifié
 abrogé
 modifié
 modifié
+modifié
 titre modifié
 modifié
 modifié
@@ -3117,17 +3106,16 @@ modifié
 modifié
 modifié
 abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
 
 Adoption
+25.11.2008
+22.09.2020
+14.11.2002
+25.11.2008
+22.09.2020
 22.09.2020
 22.09.2020
 08.11.2022
@@ -3142,6 +3130,7 @@ Adoption
 22.09.2020
 22.09.2020
 22.09.2020
+20.02.2024
 22.09.2020
 22.09.2020
 22.09.2020
@@ -3173,17 +3162,16 @@ Adoption
 22.09.2020
 22.09.2020
 25.11.2008
-25.11.2008
-22.09.2020
-22.09.2020
-22.09.2020
-14.11.2002
-14.11.2002
 
 35
 
 Entrée en
 vigueur
+01.01.2009
+01.10.2020
+01.01.2003
+01.01.2009
+01.10.2020
 01.10.2020
 01.10.2020
 01.12.2022
@@ -3198,6 +3186,7 @@ vigueur
 01.10.2020
 01.10.2020
 01.10.2020
+01.03.2024
 01.10.2020
 01.10.2020
 01.10.2020
@@ -3229,14 +3218,13 @@ vigueur
 01.10.2020
 01.10.2020
 01.01.2008
-01.01.2009
-01.10.2020
-01.10.2020
-01.10.2020
-01.01.2003
-01.01.2003
 
 Source (ROF depuis 2002)
+2008_136
+2020_114
+2002_120
+2008_136
+2020_114
 2020_114
 2020_114
 2022_113
@@ -3251,6 +3239,7 @@ Source (ROF depuis 2002)
 2020_114
 2020_114
 2020_114
+2024_016
 2020_114
 2020_114
 2020_114
@@ -3282,17 +3271,17 @@ Source (ROF depuis 2002)
 2020_114
 2020_114
 2008_136
-2008_136
-2020_114
-2020_114
-2020_114
-2002_120
-2002_120
 
 921.11
 
 Forêts et protection contre les catastrophes naturelles – R
 Elément touché
+Art. 64
+Art. 64 al. 1
+Art. 64 al. 2
+Art. 65 al. 1
+Art. 66
+Art. 67
 Art. 68 al. 1
 Art. 68 al. 2
 Art. 68a
@@ -3334,6 +3323,12 @@ Annexe 2
 Type de
 modification
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 abrogé
@@ -3372,6 +3367,12 @@ abrogé
 abrogé
 
 Adoption
+25.11.2008
+22.09.2020
+22.09.2020
+22.09.2020
+14.11.2002
+14.11.2002
 22.09.2020
 23.11.2021
 22.09.2020
@@ -3414,6 +3415,12 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2009
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2003
+01.01.2003
 01.10.2020
 01.01.2022
 01.10.2020
@@ -3453,6 +3460,12 @@ vigueur
 01.10.2020
 
 Source (ROF depuis 2002)
+2008_136
+2020_114
+2020_114
+2020_114
+2002_120
+2002_120
 2020_114
 2021_148
 2020_114
