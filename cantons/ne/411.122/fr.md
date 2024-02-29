@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.122"
 title: "Règlement interne du Lycée Jean-Piaget, Neuchâtel"
 lang: "fr"
-version: "2023-06-26"
-source: "https://www.lexfind.ch/tolv/232270/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238551/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10789"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 interne du Lycée Jean-Piaget, Neuchâtel
 
 Etat au
-26 juin 2023
+1er mars 2024
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports,
@@ -445,8 +445,8 @@ Recours
 
 Art. 2317) Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours dans les 30 jours auprès du Département de la
-formation, de la digitalisation et des sports, conformément à la loi sur la
-procédure et la juridiction administratives, du 27 juin 197918).
+formation, des finances et de la digitalisation (DFFD), conformément à la loi sur
+la procédure et la juridiction administratives, du 27 juin 197918).
 
 CHAPITRE 6
 Dispositions finales
@@ -473,8 +473,8 @@ systématique de la législation neuchâteloise.
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 18) RSN 152.130
 19) FO 1999 N° 36
 
