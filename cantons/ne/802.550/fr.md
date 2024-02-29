@@ -1,98 +1,86 @@
 ---
 jurisdiction: "NE"
 number: "802.550"
-title: "Règlement d'application de la loi fédérale sur les centres de consultation en matière de grossesse"
+title: "Règlement d’application de la loi fédérale sur les centres de consultation en matière de grossesse"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/225897/fr"
+version: "2024-03-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/802.550.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10212"
-format: "pdf"
+format: "portal-html"
 ---
 
-802.550
-10
-septembre
-1986
+7 février 2024
 
-Règlement d'application
-de la loi fédérale sur les centres de consultation
-en matière de grossesse
+Règlement<br>d’application de la loi fédérale sur les centres de consultation en matière de grossesse
 
-Etat au
-1er janvier 2018
+[^1]
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur les centres de consultation en matière de grossesse, du 9
-octobre 19811) et son ordonnance, du 12 décembre 19832);
-vu la loi sur l'aide hospitalière, du 22 novembre 19673);
-vu le préavis du service cantonal de la santé publique;
-sur la proposition du conseiller d'Etat, chef du département de l'Intérieur,
-arrête:
+État au<br>1<sup>er</sup> mars 2024
 
-Article premier Sont désignés comme "centres de consultation en matière
-de grossesse" (ci-après: "les centres") prescrits par la loi fédérale sur les
-centres de consultation en matière de grossesse, du 9 octobre 1981 (ci-après:
-"loi fédérale"):
-– le service de planning familial, Neuchâtel,
-– le centre d'information et de planning familial, La Chaux-de-Fonds.
-Art. 24) Le libre choix des personnes consultantes restant réservé, les centres
-déploient leur activité selon la répartition géographique suivante:
-Centre de Neuchâtel: Boudry, Corcelles-Cormondrèche, Cornaux, Cortaillod,
-Cressier, Enges, Hauterive, La Côte-Fées, La Grande Béroche, La Tène, Le
-Landeron, Les Verrières, Lignières, Milvignes, Neuchâtel, Peseux, Rochefort,
-Saint-Blaise et Val-de-Travers.
-Centre de La Chaux-de-Fonds: Brot-Plamboz, La Brévine, La Chaux-deFonds, La Chaux-du-Milieu, Le Cerneux-Péquignot, Le Locle, Les Brenets, La
-Sagne, les Planchettes, Les Ponts-de-Martel, Val-de-Ruz, Valangin.
-Art. 35) Les centres disposent du personnel nécessaire et dispensent leurs
-prestations dans leurs locaux respectifs de Neuchâtel et de La Chaux-deFonds / Le Locle, ainsi que dans les antennes qu'ils créent.
-Art. 4 Les centres organisent les consultations dans les antennes de manière
-à pouvoir répondre aux besoins des régions concernées.
+Le Conseil d’État de la République et Canton de Neuchâtel,
 
-RLN XII 78
-1) RS 857.5
-2) RS 857.51
-3) RLN III 869; actuellement L du 25 mars 1996 (RSN 802.10)
-4) Teneur selon L du 21 février 2017 (FO 2017 N° 16) avec effet au 1 er janvier 2018
-5) Teneur selon L du 21 février 2017 (FO 2017 N° 16) avec effet au 1 er janvier 2018
+vu la loi fédérale sur les centres de consultation en matière de grossesse, du 9 octobre 1981[^2] ;
 
-1
+vu l’ordonnance fédérale concernant les centres de consultation en matière de grossesse, du 12 décembre 1983[^3] ;
 
-802.550
-Art. 5 Dans l'accomplissement de leurs tâches, les centres collaborent avec
-les médecins praticiens, les établissements hospitaliers et les autres services
-de consultation, d'entraide ou sociaux du canton.
-Art. 6 1Les centres sont reconnus d'utilité publique en tant qu'institution
-parahospitalière, organisme spécialisé de consultation, au sens de l'article 7,
-chiffre 3, de la loi sur l'aide hospitalière, du 22 novembre 19676).
-2
+vu la loi de santé (LS), du 6 février 1995[^4] ;
 
-Le déficit reconnu d'exploitation des centres est pris en charge à raison de
-50% par l'Etat.
-Art. 77) Le service de la santé publique (ci-après: le service) est désigné
-comme organe de surveillance des centres, au sens de l'article premier de
-l'ordonnance fédérale concernant les centres de consultation en matière de
-grossesse, du 12 décembre 1983.
-Art. 88) Les centres soumettent chaque année au service:
-– leurs comptes d'exploitation, dès bouclement;
-– le rapport d'activité de l'exercice écoulé, traitant aussi de l'organisation
-interne et de la composition du personnel;
-– le budget pour l'exercice à venir.
-Art. 9 Le présent règlement entre en vigueur avec effet rétroactif au 1er
-janvier 1986.
-Art. 109) Le Département des finances et de la santé est chargé de
-l'exécution du présent règlement qui sera publié dans la Feuille officielle et
-inséré au Recueil de la législation neuchâteloise.
+vu le règlement sur l'autorisation d'exploitation et la surveillance des institutions (RASI), du 21 août 2002[^5] ;
 
-6)
-7)
-8)
-9)
+sur la proposition du conseiller d'État, chef du Département des finances et de la santé,
 
-2
+arrête :
 
-RSN 802.10
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+###### Article premier
+
+Sont désignés comme « centres de consultation en matière de grossesse » (ci-après : les centres) prescrits par la loi fédérale sur les centres de consultation en matière de grossesse, du 9 octobre 1981 :
+
+- le centre de santé sexuelle - planning familial, exploité par la commune de Neuchâtel ;
+- le centre de santé sexuelle - planning familial, exploité par la commune de La Chaux-de-Fonds.
+
+###### Art. 2
+
+Les centres offrent leurs prestations de consultations en matière de grossesse à toute citoyenne ou tout citoyen sans distinction.
+
+###### Art. 3
+
+Les centres s’organisent eux-mêmes dans le respect de la législation fédérale sur les centres de consultation en matière de grossesse et du contrat de prestations passé avec l’État.
+
+###### Art. 4
+
+Dans l’accomplissement de leurs tâches, les centres collaborent avec les médecins, les établissements hospitaliers et les autres services de consultation, d’entraide ou sociaux du canton.
+
+###### Art. 5
+
+<sup>1</sup> Les centres sont reconnus comme institutions d’utilité publique en tant que services d’information et de conseil.
+
+<sup>2</sup> L’État soutient financièrement les centres pour leurs activités par contrat de prestations.
+
+###### Art. 6
+
+Le service cantonal de la santé publique (ci-après : le service) est désigné comme organe de surveillance des centres.
+
+###### Art. 7
+
+Les centres soumettent chaque année au service :
+
+- leurs comptes d'exploitation, dès bouclement ;
+- le rapport d'activité de l'exercice écoulé, traitant aussi de l'organisation interne et de la composition du personnel ;
+- le budget pour l'exercice à venir.
+
+###### Art. 8
+
+Le présent règlement abroge le règlement d’application de la loi fédérale sur les centres de consultation en matière de grossesse, du 10 septembre 1986[^6].
+
+###### Art. 9
+
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> mars 2024.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2024 No 6
+[^2]: RS 857.5
+[^3]: RS 857.51
+[^4]: RSN 800.1
+[^5]: RS 800.100.01
+[^6]: RLN XII 78
