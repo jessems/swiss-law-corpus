@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.010"
 title: "Arrêté fixant les taux d'intérêts pour la perception de l'impôt cantonal direct, de l'impôt communal direct et de leurs contributions annexes"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/226149/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238606/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10794"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ cantonal direct, de l'impôt communal direct et de leurs
 contributions annexes
 
 Etat au
-1er janvier 2020
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -37,8 +37,8 @@ Article premier 1Le taux de l'intérêt compensatoire en faveur du contribuable
 prévu à l'article 234, lettre a LCdir est de 1% l'an.
 2
 
-Le taux de l'intérêt compensatoire à charge du contribuable prévu à l'article
-234, lettre b LCdir est de 3% l'an.
+Le taux de l'intérêt compensatoire à charge du contribuable prévu à l'article 234,
+lettre b LCdir est de 3% l'an.
 
 Intérêt
 Art. 22) 1Le taux de l'intérêt compensatoire en faveur du contribuable prévu à
@@ -97,14 +97,14 @@ des facilités de paiement, pour autant que les conditions fixées soient
 respectées.
 3
 
-Les taux d'intérêts prévus aux alinéas 1 et 2 s'appliquent, à compter du 1er
-avril 2017 et pour l’année civile concernée, à toutes les créances fiscales,
-amendes et frais.
+Les taux d'intérêts prévus aux alinéas 1 et 2 s'appliquent, à compter du 1er avril
+2017 et pour l’année civile concernée, à toutes les créances fiscales, amendes
+et frais.
 Intérêt
 rémunératoire
 
-Art. 55) 1Le taux de l'intérêt rémunératoire prévu aux articles 236 et 238,
-alinéa 3 LCdir est de 0.00%.
+Art. 55) 1Le taux de l'intérêt rémunératoire prévu aux articles 236 et 238, alinéa
+3 LCdir est de 0.00%.
 2
 
 Il commence à courir dès que le montant total des versements dépasse le
@@ -138,14 +138,14 @@ précédents.
 Département
 compétent
 
-Art. 9 Le Département des finances et de la santé est chargé de veiller à
-l'exécution du présent arrêté.
+Art. 97) Le Département de la formation, des finances et de la digitalisation est
+chargé de veiller à l'exécution du présent arrêté.
 
 Abrogation
 
 Art. 10 L'arrêté fixant les taux d'intérêts pour la perception de l'impôt cantonal
 direct, de l'impôt communal direct et de leurs contributions annexes, du 21
-décembre 20057), est abrogé.
+décembre 20058), est abrogé.
 
 Disposition
 transitoire
@@ -158,21 +158,31 @@ et publication
 
 Art. 12
 
+5)
+6)
+7)
+
+8)
+
+2
+
 1
 
 Le présent arrêté entre en vigueur le 1er janvier 2015.
 
+Teneur selon A du 16 novembre 2016 (FO 2016 N° 46) avec effet au 1 er janvier 2017
+Teneur selon A du 16 novembre 2016 (FO 2016 N° 46) avec effet au 1 er janvier 2017
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
+FO 2005 N°100
+
+152.510
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
-6)
-7)
-
-2
-
-Teneur selon A du 16 novembre 2016 (FO 2016 N° 46) avec effet au 1 er janvier 2017
-Teneur selon A du 16 novembre 2016 (FO 2016 N° 46) avec effet au 1er janvier 2017
-FO 2005 N°100
+3
