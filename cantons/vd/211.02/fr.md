@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.02"
 title: "CODE de droit privé judiciaire vaudois"
 lang: "fr"
-version: "2024-02-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/44070a4a-823d-43a9-b75f-7dc2a27d95b8/html"
+version: "2024-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/211.02?id=ad4e8c23-b444-4fb7-82a3-3149dc38ed0e"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24246"
 format: "portal-html"
 ---
@@ -451,6 +451,21 @@ décrète
 
 <sup>2</sup> Si, en raison du défaut de collaboration du bénéficiaire de l'assistance judiciaire, le département ne peut établir sa situation financière, celle-ci est présumée lui permettre de rembourser les avances fournies par l'Etat au titre de l'assistance judiciaire.
 
+###### Art. 39c Médiation civile[^40]
+
+<sup>1</sup> Lorsque les parties procèdent à une médiation au sens des articles 213 et suivants CPC, le juge peut, sur requête, leur octroyer l'assistance judiciaire pour les frais de la médiation aux conditions suivantes:
+
+- a. les parties recourent à un médiateur agréé au sens de l'article 40;
+- b. les conditions posées par l'article 117 CPC, applicable par analogie, sont remplies par la partie requérant l'assistance judiciaire.
+
+<sup>2</sup> La requête d'assistance judiciaire peut être déposée en début ou en cours de médiation.
+
+<sup>3</sup> L'assistance judiciaire ne s'étend en principe qu'aux frais du médiateur. Le juge peut l'étendre à d'autres frais s'il l'estime nécessaire.
+
+<sup>4</sup> L'assistance judiciaire est octroyée pour une durée fixée par le juge, mais au maximum pour un total de dix heures de médiation par situation. Le juge peut prolonger cette durée sur requête s'il estime, sur la base d'un rapport du médiateur, que la procédure de médiation peut aboutir à brève échéance.
+
+<sup>5</sup> L'article 123 CPC est applicable au remboursement de l'assistance judiciaire octroyée pour la médiation.
+
 ###### Art. 40 Médiateurs civils agréés
 
 <sup>1</sup> Le tribunal tient à disposition des parties une liste des médiateurs civils agréés par le Tribunal cantonal qui en tient le tableau.
@@ -515,7 +530,7 @@ décrète
 
 <sup>4</sup> Les procédures spéciales de la présente loi (art. 163) demeurent réservées.
 
-###### Art. 44a Preuve à futur[^40]
+###### Art. 44a Preuve à futur[^41]
 
 <sup>1</sup> Avant la litispendance, l'autorité compétente pour statuer sur les requêtes de preuve à futur est le président du tribunal d'arrondissement s'agissant de la preuve par témoin et par pièce, ou le juge de paix s'agissant de la preuve par expertise ou par inspection locale.
 
@@ -523,7 +538,7 @@ décrète
 
 ###### Art. 45 Exécution forcée
 
-<sup>1</sup> Le juge de paix est le tribunal de l'exécution forcée des prestations ne relevant pas de la loi fédérale sur la poursuite pour dettes et la faillite[^41] .
+<sup>1</sup> Le juge de paix est le tribunal de l'exécution forcée des prestations ne relevant pas de la loi fédérale sur la poursuite pour dettes et la faillite[^42] .
 
 <sup>2</sup> Le président du tribunal d'arrondissement statue toutefois sur le caractère exécutoire d'une décision étrangère à la Suisse (art. 335, al. 3, 338 et 339 CPC[^11] ).
 
@@ -553,7 +568,7 @@ décrète
 
 ## Chapitre I Droit cantonal matériel complémentaire
 
-###### Art. 48 Violence, menace et harcèlement - Expulsion immédiate[^42]
+###### Art. 48 Violence, menace et harcèlement - Expulsion immédiate[^43]
 
 <sup>1</sup> En cas de harcèlement, de menaces ou de violence pouvant mettre en danger la vie ou l'intégrité corporelle, psychique ou sexuelle d'une ou de plusieurs personnes, en particulier dans les cas de violence domestique, la police judiciaire peut ordonner l'expulsion immédiate du logement commun de l'auteur de l'atteinte.
 
@@ -567,13 +582,13 @@ décrète
 
 <sup>5</sup> La police judiciaire remet à la personne expulsée et à la victime un exemplaire du formulaire d'expulsion. Elle établit un rapport de son intervention qu'elle transmet dans les vingt-quatre heures, avec le formulaire d'expulsion, au président du tribunal d'arrondissement du for de l'intervention.
 
-###### Art. 49 …[^43]
+###### Art. 49 …[^44]
 
-###### Art. 50 Examen judiciaire d'office de l'expulsion immédiate[^44]
+###### Art. 50 Examen judiciaire d'office de l'expulsion immédiate[^45]
 
 <sup>1</sup> Le premier jour utile dès réception du rapport d'intervention, le président du tribunal d'arrondissement rend une ordonnance dans laquelle la mesure policière est confirmée, réformée ou annulée.
 
-<sup>2</sup> Il peut assortir sa décision de la menace de la peine d'amende prévue à l'article 292 du Code pénal suisse[^45] en cas d'insoumission à une décision de l'autorité.
+<sup>2</sup> Il peut assortir sa décision de la menace de la peine d'amende prévue à l'article 292 du Code pénal suisse[^46] en cas d'insoumission à une décision de l'autorité.
 
 <sup>3</sup> Le président du tribunal fixe une audience de validation qui doit se tenir dans les meilleurs délais, mais au plus tard quatorze jours suivant la date de l'ordonnance. A défaut, la mesure policière prend fin à l'échéance du délai fixé par la police.
 
@@ -581,7 +596,7 @@ décrète
 
 <sup>5</sup> Le président rend la victime attentive au fait que la mesure d'expulsion, le cas échéant, prend fin à la date fixée par l'ordonnance. La victime est informée qu'elle doit déposer une requête au sens de l'article 28b, alinéa 1 CC[^1] si elle souhaite obtenir des mesure d'interdiction de périmètre ou de contact.
 
-###### Art. 51 Audition judiciaire des parties[^46]
+###### Art. 51 Audition judiciaire des parties[^47]
 
 <sup>1</sup> A l'audience fixée par l'ordonnance de validation, les parties sont entendues séparément, puis, en cas de besoin, ensemble.
 
@@ -589,7 +604,7 @@ décrète
 
 <sup>3</sup> Sous réserve de ce qui précède, le président statue selon les formes de la procédure sommaire de l'article 109 de la présente loi.
 
-###### Art. 51a Dispositif de surveillance électronique en cas de violence, menaces ou harcèlement (art. 28c CC)[^47]
+###### Art. 51a Dispositif de surveillance électronique en cas de violence, menaces ou harcèlement (art. 28c CC)[^48]
 
 <sup>1</sup> Lorsqu'une interdiction d'approche ou de périmètre ou une expulsion de domicile est prononcée, le président du tribunal d'arrondissement peut, si la partie demanderesse le requiert, astreindre l'auteur de violence, menace ou harcèlement à une surveillance électronique.
 
@@ -603,19 +618,19 @@ décrète
 
 <sup>6</sup> Les coûts de la mesure peuvent être mis à la charge de la personne concernée (art. 28c, al. 4 CC). Le tribunal cantonal est compétent pour édicter un tarif.
 
-###### Art. 52 Etat civil[^48]
+###### Art. 52 Etat civil[^49]
 
 <sup>1</sup> Les dispositions complémentaires du droit cantonal sur les registres et les autorités d'état civil, ainsi que sur les modalités de célébration des mariages, sont contenues dans une loi spéciale.
 
-###### Art. 53 Fondations et institutions de prévoyance[^49]
+###### Art. 53 Fondations et institutions de prévoyance[^50]
 
 <sup>1</sup> La surveillance des fondations et des institutions de prévoyance est régie par le Concordat sur la création et l'exploitation de l'Autorité de surveillance LPP et des fondations de Suisse occidentale.
 
 <sup>2</sup> Il n'y a pas de surveillance communale.
 
-###### Art. 54 …[^50]
+###### Art. 54 …[^51]
 
-###### Art. 55 …[^51]
+###### Art. 55 …[^52]
 
 ###### Art. 56 Collectes
 
@@ -678,7 +693,7 @@ décrète
 - 2. les ports, les enrochements, les grèves, ainsi que les rivages jusqu'à la limite des hautes eaux normales, telles que définies par la loi sur le registre foncier, le cadastre et le système d'information du territoire[^19] ;
 - 3. les eaux de sources, dès qu'elles ont abandonné le fonds sur lequel elles jaillissent ;
 - 4. les eaux de sources débordant ou traversant la frontière du canton ;
-- 5. les eaux souterraines dans les limites de la loi sur l'occupation et l'exploitation des eaux souterraines[^52].
+- 5. les eaux souterraines dans les limites de la loi sur l'occupation et l'exploitation des eaux souterraines[^53].
 
 <sup>2</sup> Toutefois, les eaux captées hors du canton et amenées par des ayants droit sur son territoire, de même que les eaux d'une source captée sur le fonds où elles jaillissent, et conduites hors de ce fonds par son propriétaire ou d'autres ayants droit, conformément au code rural et foncier[^4] , n'entrent dans le domaine que lorsqu'elles ont abandonné le lieu où les ayants droit ont cessé de les utiliser.
 
@@ -740,13 +755,13 @@ décrète
 
 ###### Art. 74 c) Fixation par remaniement parcellaire
 
-<sup>1</sup> Lorsque à l'intérieur d'un périmètre de terrain en mouvement permanent défini conformément aux dispositions qui précèdent, plusieurs propriétaires ne prêtent pas leur concours à la détermination des nouvelles limites de leurs parcelles, il y est procédé par la voie d'un remaniement parcellaire, conformément à la législation sur les améliorations foncières[^53] . Les procès civils en fixation de limites et en règlement des plus-values ou des moins-values sont suspendus dans la mesure où ils conservent leur objet.
+<sup>1</sup> Lorsque à l'intérieur d'un périmètre de terrain en mouvement permanent défini conformément aux dispositions qui précèdent, plusieurs propriétaires ne prêtent pas leur concours à la détermination des nouvelles limites de leurs parcelles, il y est procédé par la voie d'un remaniement parcellaire, conformément à la législation sur les améliorations foncières[^54] . Les procès civils en fixation de limites et en règlement des plus-values ou des moins-values sont suspendus dans la mesure où ils conservent leur objet.
 
 ###### Art. 75 Sources, droits d'eau
 
 <sup>1</sup> Les dispositions du code rural et foncier[^4] font règle en ce qui concerne les restrictions du droit de dériver des sources et l'utilisation par les riverains ou d'autres personnes de sources, fontaines et ruisseaux qui sont restés propriété privée.
 
-<sup>2</sup> La loi sur l'expropriation[^54] est applicable aux cas des articles 711 et 712 CC[^1] .
+<sup>2</sup> La loi sur l'expropriation[^55] est applicable aux cas des articles 711 et 712 CC[^1] .
 
 ###### Art. 76 Choses trouvées – a) Avis
 
@@ -824,7 +839,7 @@ décrète
 
 <sup>6</sup> Le prix payé par l'adjudicataire ou par le propriétaire est consigné sous l'autorité du juge de paix selon l'article 165 de la présente loi.
 
-<sup>7</sup> S'il y a plusieurs créanciers, le juge de paix fait établir un tableau de répartition par le conservateur du registre foncier et le communique aux intéressés, avec avis que la répartition aura lieu conformément au tableau à l'échéance d'un délai de dix jours, si aucune opposition n'y est faite. En cas d'opposition, le juge de paix renvoie les intéressés à se pourvoir en justice devant le juge compétent au même for, l'article 148 de la loi sur la poursuite pour dettes et la faillite[^41] étant applicable supplétivement, et le prix demeure consigné en tout ou en partie.
+<sup>7</sup> S'il y a plusieurs créanciers, le juge de paix fait établir un tableau de répartition par le conservateur du registre foncier et le communique aux intéressés, avec avis que la répartition aura lieu conformément au tableau à l'échéance d'un délai de dix jours, si aucune opposition n'y est faite. En cas d'opposition, le juge de paix renvoie les intéressés à se pourvoir en justice devant le juge compétent au même for, l'article 148 de la loi sur la poursuite pour dettes et la faillite[^42] étant applicable supplétivement, et le prix demeure consigné en tout ou en partie.
 
 <sup>8</sup> La radiation a lieu par le conservateur du registre foncier, moyennant le consentement écrit des créanciers. A défaut de ce consentement écrit, elle a lieu sur le vu d'une décision du juge de paix constatant que la répartition est effectuée ou que le prix en a été consigné sous son autorité.
 
@@ -852,7 +867,7 @@ décrète
 
 <sup>3</sup> L'inscription de l'hypothèque de droit public ne rend pas la créance imprescriptible. Au surplus, cette hypothèque est soumise aux dispositions du Code civil suisse.
 
-<sup>4</sup> Lorsque le débiteur n'est plus propriétaire des immeubles grevés, il ne peut invoquer l'article 41, alinéa 1 de la loi fédérale sur la poursuite pour dettes et la faillite[^41] .
+<sup>4</sup> Lorsque le débiteur n'est plus propriétaire des immeubles grevés, il ne peut invoquer l'article 41, alinéa 1 de la loi fédérale sur la poursuite pour dettes et la faillite[^42] .
 
 ###### Art. 90 d) Charges foncières
 
@@ -874,7 +889,7 @@ décrète
 
 ###### Art. 93 Registre foncier – a) Propriété par étages
 
-<sup>1</sup> Le Conseil d'Etat fixe[^55] les dispositions complémentaires applicables aux écritures liées à la propriété par étages et à son droit transitoire.
+<sup>1</sup> Le Conseil d'Etat fixe[^56] les dispositions complémentaires applicables aux écritures liées à la propriété par étages et à son droit transitoire.
 
 ###### Art. 94 b) Epuration publique
 
@@ -898,7 +913,7 @@ décrète
 
 ###### Art. 96 Vente aux enchères publiques – a) Champ d'application
 
-<sup>1</sup> Les dispositions qui suivent règlent les formalités de la vente aux enchères publiques ordonnée par une autorité hors du champ d'application de la loi fédérale sur la poursuite pour dettes et la faillite[^41] , ainsi que les dispositions propres à la vente aux enchères publiques volontaires (art. 236 CO[^2] ).
+<sup>1</sup> Les dispositions qui suivent règlent les formalités de la vente aux enchères publiques ordonnée par une autorité hors du champ d'application de la loi fédérale sur la poursuite pour dettes et la faillite[^42] , ainsi que les dispositions propres à la vente aux enchères publiques volontaires (art. 236 CO[^2] ).
 
 ###### Art. 97 b) Vente pour une corporation publique
 
@@ -1390,11 +1405,11 @@ décrète
 
 <sup>2</sup> Les défenses administratives relevant de la législation forestière sont réservées.
 
-<sup>3</sup> La mise à ban de portions du domaine public ou d'ouvrages concessionnés sur ce domaine relève exclusivement de la législation cantonale sur l'utilisation des lacs et cours d'eau dépendant du domaine public[^56] .
+<sup>3</sup> La mise à ban de portions du domaine public ou d'ouvrages concessionnés sur ce domaine relève exclusivement de la législation cantonale sur l'utilisation des lacs et cours d'eau dépendant du domaine public[^57] .
 
 ###### Art. 164 Consignation – a) Extrajudiciaire
 
-<sup>1</sup> Lorsque le droit fédéral autorise une consignation sans intervention de l'autorité, notamment pour des marchandises entreposées, cette opération intervient valablement, s'il s'agit de valeurs pécuniaires, dans un établissement soumis à la loi fédérale sur les banques et les caisses d'épargne[^57] ayant son siège ou une agence dans le canton.
+<sup>1</sup> Lorsque le droit fédéral autorise une consignation sans intervention de l'autorité, notamment pour des marchandises entreposées, cette opération intervient valablement, s'il s'agit de valeurs pécuniaires, dans un établissement soumis à la loi fédérale sur les banques et les caisses d'épargne[^58] ayant son siège ou une agence dans le canton.
 
 ###### Art. 165 b) Judiciaire
 
@@ -1422,11 +1437,11 @@ décrète
 
 <sup>1</sup> Le préposé au registre du commerce est chargé de la consultation des registres des régimes matrimoniaux.
 
-<sup>2</sup> En tant qu'elle ne relève pas de l'ancien droit fédéral, la procédure, la juridiction administrative et la surveillance relèvent de la loi sur le registre du commerce[^58] .
+<sup>2</sup> En tant qu'elle ne relève pas de l'ancien droit fédéral, la procédure, la juridiction administrative et la surveillance relèvent de la loi sur le registre du commerce[^59] .
 
 ###### Art. 169 Lettres de rentes
 
-<sup>1</sup> Jusqu'à l'entrée en vigueur de la loi fédérale du 11 décembre 2009 modifiant le Code civil suisse (Cédule hypothécaire de registre et autres modifications des droits réels)[^59] , l'estimation officielle applicable aux lettres de rentes est l'estimation fiscale des immeubles lorsque l'objet du gage ne relève pas du droit foncier rural.
+<sup>1</sup> Jusqu'à l'entrée en vigueur de la loi fédérale du 11 décembre 2009 modifiant le Code civil suisse (Cédule hypothécaire de registre et autres modifications des droits réels)[^60] , l'estimation officielle applicable aux lettres de rentes est l'estimation fiscale des immeubles lorsque l'objet du gage ne relève pas du droit foncier rural.
 
 <sup>2</sup> Avant comme après l'entrée en vigueur de la loi fédérale du 11 décembre 2009 modifiant le Code civil suisse[^1] (Cédule hypothécaire de registre et autres modifications des droits réels), le préfet est chargé de contrôler le tirage au sort des lettres de rentes émises en série (art. 882, al. 2 CC, teneur de 1907).
 
@@ -1442,7 +1457,7 @@ décrète
 
 ###### Art. 172 Arbitrage de droit public
 
-<sup>1</sup> Le Concordat intercantonal sur l'arbitrage[^60] approuvé par le Conseil fédéral le 27 août 1969 reste applicable en matière administrative si la convention des parties prévoit son application. Dans ce cas, le président de la Chambre des recours reste compétent pour l'application des articles 12, 16, 21, 23, 27, 38 et 43 du Concordat, et le greffe du Tribunal cantonal reçoit, notifie la sentence et y appose la mention de son caractère exécutoire (art. 35 et 44 du Concordat). L'interprétation et la révision relèvent du Code de procédure civile suisse[^11] .
+<sup>1</sup> Le Concordat intercantonal sur l'arbitrage[^61] approuvé par le Conseil fédéral le 27 août 1969 reste applicable en matière administrative si la convention des parties prévoit son application. Dans ce cas, le président de la Chambre des recours reste compétent pour l'application des articles 12, 16, 21, 23, 27, 38 et 43 du Concordat, et le greffe du Tribunal cantonal reçoit, notifie la sentence et y appose la mention de son caractère exécutoire (art. 35 et 44 du Concordat). L'interprétation et la révision relèvent du Code de procédure civile suisse[^11] .
 
 ## Chapitre II Abrogations et entrée en vigueur
 
@@ -1466,7 +1481,7 @@ décrète
 
 <sup>2</sup> Les dispositions du code de procédure civile vaudois du 14 décembre 1966 touchant à la protection de l'enfant, à l'interdiction et à la main levée de cette mesure, ainsi qu'à la procédure de privation de liberté à des fins d'assistance (art. 379 à 408, 605 et 617 de ce code), comme toutes autres dispositions utiles de cette loi à l'application des dispositions citées à l'alinéa 1, restent en vigueur jusqu'au même terme.
 
-###### Art. 174a Disposition transitoire de la modification du 14 décembre 2021[^61]
+###### Art. 174a Disposition transitoire de la modification du 14 décembre 2021[^62]
 
 <sup>1</sup> Le dispositif de surveillance électronique (art. 51a) peut s'appliquer rétroactivement aux procédures ouvertes avant l'entrée en vigueur de la présente loi.
 
@@ -1513,37 +1528,38 @@ décrète
 [^37]: Historique: Modif. 6 du 11.12.2018 (Introduction Art. 39a; entrée en vigueur au 01.03.2019)
 [^38]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 [^39]: Historique: Modif. 6 du 11.12.2018 (Introduction tArt; entrée en vigueur au 01.03.2019; Introduction Al. 1-2; entrée en vigueur au 01.03.2019; Introduction Art. 39b; entrée en vigueur au 01.03.2019)
-[^40]: Historique: Modif. 1 du 09.11.2010 (Introduction Art. 44a; entrée en vigueur au 01.01.2011)
-[^41]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^42]: Historique: Modif. 4 du 26.09.2017 (Modification Al. t,1,2; entrée en vigueur au 01.11.2018; Introduction Al. 4bis; entrée en vigueur au 01.11.2018)
-[^43]: Historique: Modif. 4 du 26.09.2017 (Abrogation Art. 49; entrée en vigueur au 01.11.2018)
-[^44]: Historique: Modif. 4 du 26.09.2017 (Modification Al. 1,5; entrée en vigueur au 01.11.2018)
-[^45]: Code pénal suisse du 21.12.1937, RS 311.0
-[^46]: Historique: Modif. 4 du 26.09.2017 (Modification Al. t,1; entrée en vigueur au 01.11.2018)
-[^47]: Historique: Modif. 4 du 26.09.2017 (Introduction Art. 51a; entrée en vigueur au 01.11.2018) / Modif. 7 du 14.12.2021 (Modification tArt; entrée en vigueur au 01.03.2022; Modification Al. 1-2; entrée en vigueur au 01.03.2022; Introduction Al. 3-6; entrée en vigueur au 01.03.2022)
-[^48]: Historique: Modif. 8 du 07.11.2023 (Modification Al. 1; entrée en vigueur au 01.02.2024)
-[^49]: Historique: Modif. 2 du 14.06.2011 (Modification Al. 1; entrée en vigueur au 01.08.2011)
-[^50]: Historique: Modif. 2 du 14.06.2011 (Abrogation Art. 54; entrée en vigueur au 01.08.2011)
-[^51]: Historique: Modif. 2 du 14.06.2011 (Abrogation Art. 55; entrée en vigueur au 01.08.2011)
-[^52]: Loi du 12.05.1948 réglant l’occupation et l’exploitation des eaux souterraines dépendant du domaine public cantonal (BLV 721.03)
-[^53]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
-[^54]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
-[^55]: Voir arrêté du 18.06.1965 relatif à la propriété par étages (BLV 211.43.1)
-[^56]: Loi du 05.09.1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public (BLV 731.01)
-[^57]: Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
-[^58]: Loi du 15.06.1999 sur le registre du commerce (BLV 221.41)
-[^59]: Feuille fédérale n°51 du 22.12.2009 p. 7943 ss
-[^60]: Concordat du 27.08.1969 sur l'arbitrage (BLV 278.91)
-[^61]: Historique: Modif. 7 du 14.12.2021 (Introduction Art. 174a; entrée en vigueur au 01.03.2022)
-[^62]: Loi du 23.05.1972 sur le registre foncier, le cadastre et le système de l'information sur le territoire (BLV 216.61)
-[^63]: Loi du 25.11.1987 sur l'état civil (BLV 211.11)
-[^64]: Loi du 10.12.1956 sur le notariat (RSV 178.11)
-[^65]: Voir la section RSV 922 et 923
-[^66]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^67]: Pas encore adopté par le Conseil d'Etat
-[^68]: Loi fédérale du 18.12.1987 sur le droit international privé (RS 291)
-[^69]: Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe (RS 211.231)
-[^70]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^71]: Loi du 08.11.1999 sur l'activité de courtage transnationale visant à la conclusion d'un mariage ou à l'établissement d'un partenariat (BLV 221.355)
-[^72]: Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
-[^73]: Règlement du 08.01.2001 fixant les émoluments en matière administrative (BLV 172.55.1)
+[^40]: Historique: Modif. 9 du 13.12.2023 (Introduction Art. 39c; entrée en vigueur au 01.03.2024)
+[^41]: Historique: Modif. 1 du 09.11.2010 (Introduction Art. 44a; entrée en vigueur au 01.01.2011)
+[^42]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^43]: Historique: Modif. 4 du 26.09.2017 (Modification Al. t,1,2; entrée en vigueur au 01.11.2018; Introduction Al. 4bis; entrée en vigueur au 01.11.2018)
+[^44]: Historique: Modif. 4 du 26.09.2017 (Abrogation Art. 49; entrée en vigueur au 01.11.2018)
+[^45]: Historique: Modif. 4 du 26.09.2017 (Modification Al. 1,5; entrée en vigueur au 01.11.2018)
+[^46]: Code pénal suisse du 21.12.1937, RS 311.0
+[^47]: Historique: Modif. 4 du 26.09.2017 (Modification Al. t,1; entrée en vigueur au 01.11.2018)
+[^48]: Historique: Modif. 4 du 26.09.2017 (Introduction Art. 51a; entrée en vigueur au 01.11.2018) / Modif. 7 du 14.12.2021 (Modification tArt; entrée en vigueur au 01.03.2022; Modification Al. 1-2; entrée en vigueur au 01.03.2022; Introduction Al. 3-6; entrée en vigueur au 01.03.2022)
+[^49]: Historique: Modif. 8 du 07.11.2023 (Modification Al. 1; entrée en vigueur au 01.02.2024)
+[^50]: Historique: Modif. 2 du 14.06.2011 (Modification Al. 1; entrée en vigueur au 01.08.2011)
+[^51]: Historique: Modif. 2 du 14.06.2011 (Abrogation Art. 54; entrée en vigueur au 01.08.2011)
+[^52]: Historique: Modif. 2 du 14.06.2011 (Abrogation Art. 55; entrée en vigueur au 01.08.2011)
+[^53]: Loi du 12.05.1948 réglant l’occupation et l’exploitation des eaux souterraines dépendant du domaine public cantonal (BLV 721.03)
+[^54]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
+[^55]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
+[^56]: Voir arrêté du 18.06.1965 relatif à la propriété par étages (BLV 211.43.1)
+[^57]: Loi du 05.09.1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public (BLV 731.01)
+[^58]: Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
+[^59]: Loi du 15.06.1999 sur le registre du commerce (BLV 221.41)
+[^60]: Feuille fédérale n°51 du 22.12.2009 p. 7943 ss
+[^61]: Concordat du 27.08.1969 sur l'arbitrage (BLV 278.91)
+[^62]: Historique: Modif. 7 du 14.12.2021 (Introduction Art. 174a; entrée en vigueur au 01.03.2022)
+[^63]: Loi du 23.05.1972 sur le registre foncier, le cadastre et le système de l'information sur le territoire (BLV 216.61)
+[^64]: Loi du 25.11.1987 sur l'état civil (BLV 211.11)
+[^65]: Loi du 10.12.1956 sur le notariat (RSV 178.11)
+[^66]: Voir la section RSV 922 et 923
+[^67]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^68]: Pas encore adopté par le Conseil d'Etat
+[^69]: Loi fédérale du 18.12.1987 sur le droit international privé (RS 291)
+[^70]: Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe (RS 211.231)
+[^71]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^72]: Loi du 08.11.1999 sur l'activité de courtage transnationale visant à la conclusion d'un mariage ou à l'établissement d'un partenariat (BLV 221.355)
+[^73]: Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
+[^74]: Règlement du 08.01.2001 fixant les émoluments en matière administrative (BLV 172.55.1)
