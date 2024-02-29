@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.131.7"
 title: "Arrêté de ratification de deux conventions tarifaires pour la formation scolaire spéciale"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/224930/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238525/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12110"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de ratification de deux conventions tarifaires pour la
 formation scolaire spéciale
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’arrêté fédéral concernant la réforme de la péréquation financière et de la
@@ -38,10 +38,10 @@ arrête:
 
 Article premier2) Les conventions tarifaires suivantes, conclues le
 21 décembre 2007 et valables à partir du 1er janvier 2008, sont approuvées:
-a) la convention tarifaire liant le Département de la formation, de la digitalisation
-et des sports (DFDS), représenté par l’office de l’enseignement spécialisé
-(OES) et l’Association suisse des thérapeutes en psychomotricité (astp),
-sous-section neuchâteloise;
+a) la convention tarifaire liant le Département de la formation, des finances et
+de la digitalisation (DFFD), représenté par l’office de l’enseignement
+spécialisé (OES) et l’Association suisse des thérapeutes en psychomotricité
+(astp), sous-section neuchâteloise;
 b) la convention tarifaire liant le DFDS, représenté par l’OES et l’Association
 romande des logopédistes diplômé(e)s (ARLD), section neuchâteloise.
 Art. 2
@@ -60,7 +60,7 @@ FO 2008 No 8
 2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 1
