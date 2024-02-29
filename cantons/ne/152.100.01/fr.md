@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.01"
 title: "Règlement d’organisation du Département de l’économie, de la sécurité et de la culture"
 lang: "fr"
-version: "2021-11-10"
-source: "https://www.lexfind.ch/tolv/213420/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238368/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10597"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’organisation du Département de l’économie, de la
 sécurité et de la culture (RO-DESC)
 
 État au
-10 novembre 2021
+1er mars 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'État et de l'administration cantonale
@@ -33,13 +33,14 @@ arrête :
 Section1 : Dispositions générales
 Tâches
 
-Article premier Le Département de l’économie, de la sécurité et de la culture
-(DESC ; ci-après : le département) assume les tâches dévolues à l’État dans les
-domaines du développement et de la promotion de l’économie et du tourisme,
-du registre du commerce, de la politique régionale, de la population, de la police,
-de la sécurité civile et militaire, de l’exécution des peines, des poursuites et
-faillites, de la culture, des ressources humaines, des institutions politiques, ainsi
-qu’en matière de services juridiques, de législation et de caisse de pensions.
+Article premier3) Le Département de l’économie, de la sécurité et de la culture
+(DESC ; ci-après : le département) assume les tâches dévolues à l'État dans les
+domaines du développement et de la promotion de l’économie, du tourisme et
+de la domiciliation, du registre du commerce, de la politique régionale, de la
+population, de la police, de la sécurité civile et militaire, de l’exécution des
+peines, des poursuites et faillites, de la culture, des ressources humaines, des
+institutions politiques, ainsi qu’en matière de services juridiques, de législation
+et de caisse de pensions.
 
 Organisation
 
@@ -68,16 +69,17 @@ Il est chargé des relations avec les entités suivantes :
 
 a) Établissement cantonal de prévention et d'assurance des dommages dus à
 l'incendie et aux éléments naturels (ECAP) ;
-b) Caisse de pensions de la fonction publique du Canton de Neuchâtel
-(prévoyance.ne).
 
 FO 2021 No 27
 1) RSN 152.100
 2) RSN 152.100.0
+3) Teneur selon A du 6 mars 2024 (FO 2024 N° 10) avec effet au 1er mars 2024
 
 1
 
 152.100.01
+b) Caisse de pensions de la fonction publique du Canton de Neuchâtel
+(prévoyance.ne).
 Rencontre des
 services
 
@@ -116,7 +118,7 @@ c) la coordination des activités internes au département ;
 d) la coordination interdépartementale ;
 e) la planification, la direction et la coordination de la gestion financière en
 application de la loi sur les finances de l'État et des communes (LFinEC), du
-24 juin 20143) ;
+24 juin 20144) ;
 f) les tâches incombant au département en matière de ressources humaines;
 g) la communication et l'information interne et externe en collaboration avec la
 chancellerie d'État.
@@ -128,8 +130,8 @@ Section 3: Services
 Service de
 l’économie
 
-Art. 6 1Le service de l’économie est chargé de l’application de la législation en
-matière de politique économique, touristique et régionale.
+Art. 65) 1Le service de l’économie est chargé de l’application de la législation
+en matière de politique économique, touristique et régionale.
 Il a notamment comme champ d’activité :
 
 2
@@ -138,18 +140,21 @@ a) l’appui aux entreprises innovatrices ;
 b) la promotion de l’image de la place économique neuchâteloise ;
 c) la prospection et l’implantation d’entreprises ;
 d) la facilitation des procédures en lien avec les entreprises ;
-e) la mise en place et le suivi de collaborations et partenariats dans le domaine
-de la promotion économique au plan international, national, intercantonal ou
-cantonal, aussi bien avec les acteurs publics ou parapublics que privés ;
-f) l’octroi d’aides ciblées.
 
-3)
+4)
+5)
 
 2
 
 RSN 601
+Teneur selon A du 6 mars 2024 (FO 2024 N° 10) avec effet au 1er mars 2024
 
 152.100.01
+e) la mise en place et le suivi de collaborations et partenariats dans le domaine
+de la promotion économique au plan international, national, intercantonal ou
+cantonal, aussi bien avec les acteurs publics ou parapublics que privés ;
+f) l’octroi d’aides ciblées ;
+g) la promotion à la domiciliation.
 2
 
 Le registre du commerce lui est rattaché administrativement. Il est notamment
@@ -200,21 +205,16 @@ pénitentiaire
 
 Art. 9 1Le service pénitentiaire est, dans le domaine de l’exécution des peines
 et mesures, l’autorité compétente ou d’exécution selon le code pénal suisse
-(CP), du 21 décembre 19374) et le code de procédure pénale (CPP), du 5
-octobre 20075), sauf disposition contraire du droit fédéral ou cantonal.
+(CP), du 21 décembre 19376) et le code de procédure pénale (CPP), du 5
+octobre 20077), sauf disposition contraire du droit fédéral ou cantonal.
 Il a notamment comme champ d’activité :
 
 2
 
 a) la mise en œuvre de la politique pénitentiaire cantonale ;
-b) l’administration des établissements de détention ;
-c) l'exécution de la détention provisoire, de la détention pour des motifs de
-sûreté et des peines privatives de liberté et des mesures prononcées à
-l'encontre des personnes adultes ;
-d) les tâches prévues par le CP dans le cadre de la probation et de l'assistance
-sociale ;
-4)
-5)
+
+6)
+7)
 
 RS 311.0
 RSN 312.0
@@ -222,6 +222,12 @@ RSN 312.0
 3
 
 152.100.01
+b) l’administration des établissements de détention ;
+c) l'exécution de la détention provisoire, de la détention pour des motifs de
+sûreté et des peines privatives de liberté et des mesures prononcées à
+l'encontre des personnes adultes ;
+d) les tâches prévues par le CP dans le cadre de la probation et de l'assistance
+sociale ;
 e) le secrétariat de la commission de dangerosité ;
 f) le rôle de service de liaison avec les diverses autorités fédérales,
 intercantonales et cantonales.
@@ -229,7 +235,7 @@ Police
 neuchâteloise
 
 Art. 10 La police neuchâteloise est régie par la loi sur la police neuchâteloise
-(LPol), du 20 février 20076), et ses dispositions d'application.
+(LPol), du 20 février 20078), et ses dispositions d'application.
 
 Service de la
 sécurité civile et
@@ -241,10 +247,10 @@ la population
 Art. 11 1Le service de la sécurité civile et militaire est l'organe d'exécution
 cantonal des tâches découlant de :
 a) la loi fédérale sur la protection de la population et sur la protection civile
-(LPPCi), du 4 octobre 20027), et de ses dispositions d'application fédérales et
+(LPPCi), du 4 octobre 20029), et de ses dispositions d'application fédérales et
 cantonales ;
 b) la loi sur la prévention et la défense contre les incendies et les éléments
-naturels, ainsi que les secours (LPDIENS), du 27 juin 20128), et de ses
+naturels, ainsi que les secours (LPDIENS), du 27 juin 201210), et de ses
 dispositions d'application, sur délégation du Conseil d'État qui exerce la haute
 surveillance ;
 2
@@ -255,7 +261,7 @@ Il assume la mise en œuvre de l'organisation et la coordination des secours lor
 d'événements majeurs, de crises et de catastrophes en temps de paix, en
 application du règlement d'exécution de la loi d'application de la législation
 fédérale sur la protection de la population et sur la protection civile du 25 mai
-20059).
+200511).
 3
 
 4
@@ -268,14 +274,28 @@ militaire
 Art. 12 1Le service de la sécurité civile et militaire est l'organe d'exécution
 cantonal des tâches découlant de :
 a) la loi fédérale sur l'armée et l'administration militaire (LAAM), du 3 février
-199510) ;
+199512) ;
 b) la loi fédérale sur la taxe d'exemption de l'obligation de servir (LTEO), du 12
-juin 195911), et de ses dispositions d'application fédérales et cantonales.
+juin 195913), et de ses dispositions d'application fédérales et cantonales.
 2
 
 Il exécute les tâches militaires administratives et logistiques déléguées au
 canton par la Confédération sur la base de la législation et des contrats de
 prestations.
+
+8)
+
+RSN 561.1
+RS 520.1
+10) RSN 861.10
+11) RSN 521.10
+12) RS 510.10
+13) RS 661
+9)
+
+4
+
+152.100.01
 3. Logistique et
 infrastructure
 
@@ -286,20 +306,6 @@ paraétatiques.
 
 Il gère les infrastructures et les installations militaires du canton, sises sur le
 site de Colombier et ses dépendances en fonction de la législation en vigueur.
-
-6)
-
-RSN 561.1
-RS 520.1
-8) RSN 861.10
-9) RSN 521.10
-10) RS 510.10
-11) RS 661
-7)
-
-4
-
-152.100.01
 Service de la
 culture
 
@@ -335,7 +341,7 @@ administratives ou de conseil.
 
 Service juridique
 
-Art. 1612) 1Le service juridique est un service central de l’État qui fournit ses
+Art. 1614) 1Le service juridique est un service central de l’État qui fournit ses
 prestations aux autorités ainsi qu’à l’administration cantonale.
 2
 
@@ -366,31 +372,33 @@ particulières
 Art. 17 Le département peut arrêter des dispositions particulières concernant
 les tâches et l'organisation interne des services.
 
+14)
+
+Teneur selon A du 10 novembre 2021 (FO 2021 N° 45) avec effet immédiat
+
+5
+
+152.100.01
 Abrogation
 
 Art. 18 Le règlement d’organisation du Département de la justice, de la
-sécurité et de la culture (RO-DJSC), du 13 novembre 201313), est abrogé.
+sécurité et de la culture (RO-DJSC), du 13 novembre 201315), est abrogé.
 
 Entrée en vigueur
 et publication
 
 Art. 19
 
-12)
-13)
-
 1Le présent règlement entre en vigueur immédiatement.
 
-Teneur selon A du 10 novembre 2021 (FO 2021 N° 45) avec effet immédiat
-FO 2013 N° 46
-
-5
-
-152.100.01
 2Il sera publié
 
 neuchâteloise.
 
+15)
+
 6
+
+FO 2013 N° 46
 
 dans la Feuille officielle et inséré au Recueil de la législation
