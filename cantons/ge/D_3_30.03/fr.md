@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 30.03"
 title: "Règlement d’application de l'article 8A de la loi sur les droits d'enregistrement"
 lang: "fr"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/226482/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/237459/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30912"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 30.03: Règlement d’application de l'article 8A de la loi sur les dro
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er mars 2023
+Dernières modifications au 1er mars 2024
 
 Règlement d’application de
 l'article 8A de la loi sur les droits
@@ -45,11 +45,11 @@ Adaptation périodique et publication
 3 L'adaptation est calculée au mois de janvier de chaque année, la première fois en 2005.
 4 Les montants indexés, arrondis au franc, sont publiés dans le présent règlement; ils sont applicables pour les
 actes instrumentés et les opérations effectuées dès le 1er mars de chaque année.
-Adaptation au 1er mars 2023
-5 Pour l’adaptation en 2023, le niveau de l’indice s’élève à 110,6 points. (20)
+Adaptation au 1er mars 2024
+5 Pour l’adaptation en 2024, le niveau de l’indice s’élève à 112,6 points. (21)
 6 Les montants indexés s’élèvent à :
-a) valeur maximale des opérations : 1 335 749 francs;
-b) réduction du droit de vente : 20 036 francs.(20)
+a) valeur maximale des opérations : 1 359 903 francs;
+b) réduction du droit de vente : 20 399 francs.(21)
 
 Chapitre II
 
@@ -186,6 +186,7 @@ rsGE D 3 30.03: Règlement d’application de l'article 8A de la loi sur les dro
 18. n.t. : 1/5, 1/6
 19. n.t. : 1/1, 1/2, 1/5, 1/6
 20. n.t. : 1/5, 1/6
+21. n.t. : 1/5, 1/6
 
 21.02.2007
 20.02.2008
@@ -205,6 +206,7 @@ rsGE D 3 30.03: Règlement d’application de l'article 8A de la loi sur les dro
 10.02.2021
 09.02.2022
 15.02.2023
+14.02.2024
 
 01.03.2007
 01.03.2008
@@ -224,5 +226,6 @@ rsGE D 3 30.03: Règlement d’application de l'article 8A de la loi sur les dro
 01.03.2021
 01.03.2022
 01.03.2023
+01.03.2024
 
 Source SILGENEVE PUBLIC, 3
