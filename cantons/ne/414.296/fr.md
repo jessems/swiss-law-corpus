@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.296"
 title: "Arrêté approuvant la convention sur les contributions équitables dans le domaine de la formation professionnelle entre les cantons de Berne, du Jura et de Neuchâtel"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/222541/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238580/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11129"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ dans le domaine de la formation professionnelle entre les
 cantons de Berne, du Jura et de Neuchâtel
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -32,7 +32,7 @@ arrête:
 Article premier La convention sur les contributions équitables dans le
 domaine de la formation professionnelle entre les cantons de Berne, du Jura et
 de Neuchâtel est approuvée.
-Art. 23) 1Le Département de la formation, de la digitalisation et des sports est
+Art. 23) 1Le Département de la formation, des finances et de la digitalisation est
 chargé de l'application du présent arrêté, qui entre en vigueur le 1er août 2001.
 2
 
@@ -44,8 +44,8 @@ FO 2001 No 33
 2) RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
 3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 1
