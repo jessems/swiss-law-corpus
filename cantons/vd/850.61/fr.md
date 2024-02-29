@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.61"
 title: "LOI sur les mesures d'aide et d'intégration pour personnes handicapées"
 lang: "fr"
-version: "2024-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/9e2b343a-d0ee-4943-bfa1-f71249fed71f/html"
+version: "2024-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/de893ac2-f879-4d2d-a80b-6c62aad8a6a7/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24160"
 format: "portal-html"
 ---
@@ -778,7 +778,21 @@ Dans ces domaines, il collabore directement avec la direction de l'établissemen
 
 <sup>3</sup> Le règlement[^53] fixe les modalités.
 
-###### Art. 49 Héritiers[^92]
+###### Art. 48a Avances d'aides[^92]
+
+<sup>1</sup> Lorsqu'une aide individuelle est accordée à une personne propriétaire de biens immobiliers ou d'autres valeurs dont on ne peut exiger la réalisation immédiate, cette aide est considérée comme une avance. Cette avance peut également couvrir les frais annexes au placement.
+
+<sup>2</sup> Pour que l'avance soit accordée, son remboursement doit être garanti par un gage immobilier, respectivement un gage mobilier. La constitution, de même que la radiation du gage, incombent à la personne qui sollicite l'aide individuelle, sur demande de la direction en charge de l'octroi des prestations au sens de la présente loi.
+
+<sup>3</sup> Le remboursement de l'avance est exigé à la suite de la réalisation du bien immobilier, respectivement du bien mobilier, ou d'une autre opération donnant accès à des liquidités, mais au plus tard au décès du bénéficiaire.
+
+<sup>4</sup> Une obligation de remboursement incombe également aux héritiers du bénéficiaire de l'avance, pour autant qu'ils tirent profit de la succession.
+
+<sup>5</sup> La direction en charge de l'octroi des prestations au sens de la présente loi réclame, par voie de décision, le remboursement des avances octroyées.
+
+<sup>6</sup> Le règlement fixe les modalités.
+
+###### Art. 49 Héritiers[^93]
 
 <sup>1</sup> Les héritiers sont tenus au remboursement de l'aide touchée par le bénéficiaire défunt, pour autant qu'ils tirent profit de la situation, et jusqu'à concurrence de celui-ci, que l'aide ait été obtenue indûment ou que le département se soit substitué pour le paiement de la contribution personnelle et/ou des frais annexes au placement.
 
@@ -792,9 +806,9 @@ Dans ces domaines, il collabore directement avec la direction de l'établissemen
 
 ### Section III Financement d'autres mesures
 
-###### Art. 51 …[^93]
+###### Art. 51 …[^94]
 
-###### Art. 52 Financement des prestations socio-éducatives spécialisées et des prestations d'insertion[^94]
+###### Art. 52 Financement des prestations socio-éducatives spécialisées et des prestations d'insertion[^95]
 
 <sup>1</sup> Le département peut apporter une aide financière :
 
@@ -807,19 +821,19 @@ Dans ces domaines, il collabore directement avec la direction de l'établissemen
 
 <sup>4</sup> Le département peut contribuer à la rétribution financière des personnes occupées.
 
-###### Art. 53 …[^95]
+###### Art. 53 …[^96]
 
-### Section IV Infrastructures[^96]
+### Section IV Infrastructures[^97]
 
-###### Art. 53a Principes[^97]
+###### Art. 53a Principes[^98]
 
 <sup>1</sup> Les établissements socio-éducatifs doivent obtenir une décision du département avant d'entreprendre des travaux de construction, transformation, réfection ou mise en conformité de leurs infrastructures.
 
-<sup>2</sup> La législation sur les marchés publics[^98] est réservée.
+<sup>2</sup> La législation sur les marchés publics[^99] est réservée.
 
 <sup>3</sup> Le département établit des Directives sur les infrastructures.
 
-###### Art. 53b Maintenance, réfection ou mise en conformité[^99]
+###### Art. 53b Maintenance, réfection ou mise en conformité[^100]
 
 <sup>1</sup> Les travaux de maintenance sont les interventions simples et régulières qui garantissent les performances requises pour l'utilisation des infrastructures.
 
@@ -831,7 +845,7 @@ Dans ces domaines, il collabore directement avec la direction de l'établissemen
 
 <sup>5</sup> Le règlement[^53] fixe les critères et modalités de fonctionnement, ainsi que les exceptions.
 
-###### Art. 53c Constructions et transformations[^100]
+###### Art. 53c Constructions et transformations[^101]
 
 <sup>1</sup> Les travaux de construction neuve ou de transformation sont ceux qui permettent la création ou la modification d'une infrastructure pour répondre à de nouveaux besoins.
 
@@ -843,11 +857,11 @@ Dans ces domaines, il collabore directement avec la direction de l'établissemen
 
 ###### Art. 54 Participation des communes
 
-<sup>1</sup> La répartition des dépenses et revenus entre l'Etat et les communes, engagés en vertu de la présente loi, s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale[^101] .
+<sup>1</sup> La répartition des dépenses et revenus entre l'Etat et les communes, engagés en vertu de la présente loi, s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale[^102] .
 
-# Titre V Dispositions disciplinaires, pénales et voies de droit[^102]
+# Titre V Dispositions disciplinaires, pénales et voies de droit[^103]
 
-###### Art. 55 Sanctions disciplinaires[^103]
+###### Art. 55 Sanctions disciplinaires[^104]
 
 <sup>1</sup> Le département peut prononcer, à l'encontre de celui qui a enfreint la présente loi ou une de ses dispositions d'exécution, ou a fait preuve dans l'exercice de sa profession de négligence, de résistance aux ordres de l'autorité ou d'incapacité, ou a commis de graves manquements dans l'organisation de l'établissement socio-éducatif en compromettant la mission de celui-ci :
 
@@ -864,35 +878,35 @@ Dans ces domaines, il collabore directement avec la direction de l'établissemen
 
 <sup>4</sup> La poursuite se prescrit par cinq ans dès le jour où la personne a été condamnée ou a exercé son activité répréhensible, dès le jour du dernier acte, si cette activité s'est exercée à plusieurs reprises, dès le jour où ils ont cessé, si les agissements répréhensibles ont eu une certaine durée.
 
-###### Art. 55a Dispositions pénales[^104]
+###### Art. 55a Dispositions pénales[^105]
 
 <sup>1</sup> Toute contravention à la présente loi, ses dispositions d'exécution ou à des décisions fondées sur celles-ci, est passible d'une amende de CHF 500.– à CHF 200'000.–.
 
-<sup>2</sup> La poursuite a lieu conformément à la loi sur les contraventions[^105] .
+<sup>2</sup> La poursuite a lieu conformément à la loi sur les contraventions[^106] .
 
-###### Art. 55b Fausse déclaration, contraventions[^106]
+###### Art. 55b Fausse déclaration, contraventions[^107]
 
 <sup>1</sup> Celui qui, pour se procurer ou pour procurer à un tiers des subventions ou des aides individuelles fondées sur la loi, aura sciemment trompé l'autorité par des déclarations inexactes, aura omis de lui fournir les informations indispensables ou aura gravement failli à ses obligations, sera puni d'une amende de CHF 500.– à CHF 200'000.–.
 
 <sup>2</sup> La violation de l'article 39, alinéa 4, est punie d'une amende jusqu'à CHF 5'000.–.
 
-<sup>3</sup> La poursuite a lieu conformément à la loi sur les contraventions[^105] .
+<sup>3</sup> La poursuite a lieu conformément à la loi sur les contraventions[^106] .
 
-###### Art. 55c Obligation de rembourser[^107]
+###### Art. 55c Obligation de rembourser[^108]
 
 <sup>1</sup> Indépendamment de toute sanction, la personne qui a obtenu indûment des subventions ou aides individuelles est tenue de les rembourser.
 
 <sup>2</sup> Le département réclame, par voie de décision, le remboursement des prestations.
 
-<sup>3</sup> La décision entrée en force est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^108] .
+<sup>3</sup> La décision entrée en force est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^109] .
 
-###### Art. 56 Prescription[^109]
+###### Art. 56 Prescription[^110]
 
 <sup>1</sup> L'obligation de rembourser une subvention ou une aide individuelle se prescrit par une année à compter du jour où l'Etat a eu connaissance du fait qu'elles ont été perçues indûment, mais au plus tard par dix ans à compter du jour où la dernière subvention ou aide individuelle a été versée.
 
 <sup>2</sup> A l'égard des héritiers du bénéficiaire, l'obligation de remboursement se prescrit par une année à compter de la dévolution de la succession.
 
-###### Art. 57 Autres mesures[^110]
+###### Art. 57 Autres mesures[^111]
 
 <sup>1</sup> Le département peut en tout temps prendre les mesures propres à prévenir ou faire cesser un état de fait contraire à la présente loi, ou menaçant la sécurité des bénéficiaires de la loi et le respect de leurs droits fondamentaux. Il peut notamment décider :
 
@@ -902,17 +916,17 @@ Dans ces domaines, il collabore directement avec la direction de l'établissemen
 
 <sup>2</sup> En cas d'urgence, le département peut retirer provisoirement le droit de diriger un établissement au directeur. L'organe compétent de l'établissement dispose alors d'un délai de un mois pour remplacer le responsable de l'exploitation. A défaut, le département désigne un responsable de l'exploitation provisoire.
 
-###### Art. 58 Réclamation[^111]
+###### Art. 58 Réclamation[^112]
 
 <sup>1</sup> Toute personne requérant une aide financière ou une prestation peut former réclamation à l'encontre de la décision du département portant sur le montant de l'aide ou la nature de la prestation.
 
 <sup>2</sup> …
 
-###### Art. 58a Dénonciation[^112]
+###### Art. 58a Dénonciation[^113]
 
-<sup>1</sup> Le département a qualité de partie dans la procédure pénale, au sens de l'article 104, alinéa 2 du Code de procédure pénale[^113] . Il dispose des mêmes droits que la partie plaignante.
+<sup>1</sup> Le département a qualité de partie dans la procédure pénale, au sens de l'article 104, alinéa 2 du Code de procédure pénale[^114] . Il dispose des mêmes droits que la partie plaignante.
 
-###### Art. 58b Émoluments[^114]
+###### Art. 58b Émoluments[^115]
 
 <sup>1</sup> Le service, de même que le département, peuvent percevoir des émoluments, de CHF 100.- à CHF 10'000.- pour toute opération ou décision prise en application de la présente loi.
 
@@ -926,19 +940,19 @@ Dans ces domaines, il collabore directement avec la direction de l'établissemen
 
 <sup>6</sup> Le service peut les mettre à la charge d'un tiers si les circonstances le justifient, notamment lorsque celui-ci a rendu nécessaire l'intervention de l'autorité ou a adopté un comportement téméraire ou abusif.
 
-###### Art. 59 Recours[^115]
+###### Art. 59 Recours[^116]
 
-<sup>1</sup> La loi sur la procédure administrative[^116] est applicable aux recours contre les décisions du département.
+<sup>1</sup> La loi sur la procédure administrative[^117] est applicable aux recours contre les décisions du département.
 
 <sup>2</sup> …
 
 # Titre VI Dispositions transitoires et finales
 
-###### Art. 60 Dispositions transitoires[^117]
+###### Art. 60 Dispositions transitoires[^118]
 
 <sup>1</sup> Les directeurs d'établissement socio-éducatif en fonction disposent d'un délai de trois mois, dès l'entrée en vigueur de la présente loi, pour solliciter une autorisation de diriger.
 
-###### Art. 60a Dispositions transitoires de la loi du 5 mars 2013[^118]
+###### Art. 60a Dispositions transitoires de la loi du 5 mars 2013[^119]
 
 <sup>1</sup> Les procédures liées au financement des établissements socio-éducatifs (art. 42 et suivants) sont applicables dès l'entrée en vigueur de la loi, mais au plus tard le 01.01.2014.
 
@@ -1039,34 +1053,35 @@ Dans ces domaines, il collabore directement avec la direction de l'établissemen
 [^89]: Historique: Modif. 7 du 05.03.2013 (Abrogation Art. 46; entrée en vigueur au 01.05.2013)
 [^90]: Historique: Modif. 7 du 05.03.2013 (Introduction Al. 3; entrée en vigueur au 01.05.2013)
 [^91]: Historique: Modif. 15 du 17.12.2025 (Modification Al. 1-2; entrée en vigueur au 01.03.2026)
-[^92]: Historique: Modif. 15 du 17.12.2025 (Modification Al. 1; entrée en vigueur au 01.03.2026)
-[^93]: Historique: Modif. 1 du 24.01.2006 (Abrogation Art. 51; entrée en vigueur au 01.05.2006)
-[^94]: Historique: Modif. 7 du 05.03.2013 (Modification Al. t,1,2; entrée en vigueur au 01.05.2013; Introduction Al. 3,4; entrée en vigueur au 01.05.2013)
-[^95]: Historique: Modif. 7 du 05.03.2013 (Abrogation Art. 53; entrée en vigueur au 01.05.2013)
-[^96]: Historique: Modif. 7 du 05.03.2013 (Introduction ; entrée en vigueur au 01.05.2013)
-[^97]: Historique: Modif. 7 du 05.03.2013 (Introduction Art. 53a; entrée en vigueur au 01.05.2013)
-[^98]: Loi du 24.06.1996 sur les marchés publics (BLV 726.01)
-[^99]: Historique: Modif. 7 du 05.03.2013 (Introduction Art. 53b; entrée en vigueur au 01.05.2013)
-[^100]: Historique: Modif. 7 du 05.03.2013 (Introduction Art. 53c; entrée en vigueur au 01.05.2013)
-[^101]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
-[^102]: Historique: Modif. 4 du 17.03.2009 (Modification ; entrée en vigueur au 01.10.2009)
-[^103]: Historique: Modif. 4 du 17.03.2009 (Modification Art. 55; entrée en vigueur au 01.10.2009)
-[^104]: Historique: Modif. 4 du 17.03.2009 (Introduction Art. 55a; entrée en vigueur au 01.10.2009)
-[^105]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^106]: Historique: Modif. 4 du 17.03.2009 (Introduction Art. 55b; entrée en vigueur au 01.10.2009)
-[^107]: Historique: Modif. 4 du 17.03.2009 (Introduction Art. 55c; entrée en vigueur au 01.10.2009)
-[^108]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^109]: Historique: Modif. 4 du 17.03.2009 (Modification Art. 56; entrée en vigueur au 01.10.2009)
-[^110]: Historique: Modif. 4 du 17.03.2009 (Modification Art. 57; entrée en vigueur au 01.10.2009) / Modif. 7 du 05.03.2013 (Modification Al. t,1; entrée en vigueur au 01.05.2013)
-[^111]: Historique: Modif. 3 du 28.10.2008 (Modification Art. 58; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
-[^112]: Historique: Modif. 7 du 05.03.2013 (Introduction Art. 58a; entrée en vigueur au 01.05.2013)
-[^113]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
-[^114]: Historique: Modif. 11 du 11.12.2018 (Introduction Art. 58b; entrée en vigueur au 01.01.2019)
-[^115]: Historique: Modif. 2 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 3 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
-[^116]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^117]: Historique: Modif. 4 du 17.03.2009 (Modification Art. 60; entrée en vigueur au 01.10.2009) / Modif. 7 du 05.03.2013 (Modification Al. 1; entrée en vigueur au 01.05.2013)
-[^118]: Historique: Modif. 7 du 05.03.2013 (Introduction Art. 60a; entrée en vigueur au 01.05.2013)
-[^119]: Voir art. 360 et ss modification du 19.12.2008, en vigueur au 01.01.2013 - RO 2011, 725
-[^120]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^121]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
-[^122]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+[^92]: Historique: Modif. 14 du 12.12.2023 (Introduction Art. 48a; entrée en vigueur au 01.03.2024)
+[^93]: Historique: Modif. 15 du 17.12.2025 (Modification Al. 1; entrée en vigueur au 01.03.2026)
+[^94]: Historique: Modif. 1 du 24.01.2006 (Abrogation Art. 51; entrée en vigueur au 01.05.2006)
+[^95]: Historique: Modif. 7 du 05.03.2013 (Modification Al. t,1,2; entrée en vigueur au 01.05.2013; Introduction Al. 3,4; entrée en vigueur au 01.05.2013)
+[^96]: Historique: Modif. 7 du 05.03.2013 (Abrogation Art. 53; entrée en vigueur au 01.05.2013)
+[^97]: Historique: Modif. 7 du 05.03.2013 (Introduction ; entrée en vigueur au 01.05.2013)
+[^98]: Historique: Modif. 7 du 05.03.2013 (Introduction Art. 53a; entrée en vigueur au 01.05.2013)
+[^99]: Loi du 24.06.1996 sur les marchés publics (BLV 726.01)
+[^100]: Historique: Modif. 7 du 05.03.2013 (Introduction Art. 53b; entrée en vigueur au 01.05.2013)
+[^101]: Historique: Modif. 7 du 05.03.2013 (Introduction Art. 53c; entrée en vigueur au 01.05.2013)
+[^102]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+[^103]: Historique: Modif. 4 du 17.03.2009 (Modification ; entrée en vigueur au 01.10.2009)
+[^104]: Historique: Modif. 4 du 17.03.2009 (Modification Art. 55; entrée en vigueur au 01.10.2009)
+[^105]: Historique: Modif. 4 du 17.03.2009 (Introduction Art. 55a; entrée en vigueur au 01.10.2009)
+[^106]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^107]: Historique: Modif. 4 du 17.03.2009 (Introduction Art. 55b; entrée en vigueur au 01.10.2009)
+[^108]: Historique: Modif. 4 du 17.03.2009 (Introduction Art. 55c; entrée en vigueur au 01.10.2009)
+[^109]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^110]: Historique: Modif. 4 du 17.03.2009 (Modification Art. 56; entrée en vigueur au 01.10.2009)
+[^111]: Historique: Modif. 4 du 17.03.2009 (Modification Art. 57; entrée en vigueur au 01.10.2009) / Modif. 7 du 05.03.2013 (Modification Al. t,1; entrée en vigueur au 01.05.2013)
+[^112]: Historique: Modif. 3 du 28.10.2008 (Modification Art. 58; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
+[^113]: Historique: Modif. 7 du 05.03.2013 (Introduction Art. 58a; entrée en vigueur au 01.05.2013)
+[^114]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
+[^115]: Historique: Modif. 11 du 11.12.2018 (Introduction Art. 58b; entrée en vigueur au 01.01.2019)
+[^116]: Historique: Modif. 2 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 3 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
+[^117]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^118]: Historique: Modif. 4 du 17.03.2009 (Modification Art. 60; entrée en vigueur au 01.10.2009) / Modif. 7 du 05.03.2013 (Modification Al. 1; entrée en vigueur au 01.05.2013)
+[^119]: Historique: Modif. 7 du 05.03.2013 (Introduction Art. 60a; entrée en vigueur au 01.05.2013)
+[^120]: Voir art. 360 et ss modification du 19.12.2008, en vigueur au 01.01.2013 - RO 2011, 725
+[^121]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^122]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
+[^123]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
