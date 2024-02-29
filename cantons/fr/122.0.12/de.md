@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/232231/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236414/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.12
 Verordnung über die Zuständigkeitsbereiche der
 Direktionen des Staatsrats und der Staatskanzlei (ZDirV)
-vom 12.03.2002 (Fassung in Kraft getreten am 01.08.2023)
+vom 12.03.2002 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 45, 46 und 48 Abs. 2 des Gesetzes vom 16. Oktober
@@ -36,7 +36,10 @@ e) die Direktion für Gesundheit und Soziales (GSD);
 f)
 die Finanzdirektion (FIND);
 g) die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt (RIMU).
-2 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei
+2
+
+Zuständigkeitsbereiche der Direktionen und der Staatskanzlei
+
 Art. 2
 Direktion für Bildung und kulturelle Angelegenheiten
 1
@@ -236,7 +239,7 @@ i)
 die Beziehungen zur Pensionskasse des Staatspersonals;
 j)
 die Versicherung der Vermögenswerte des Staates;
-k) die Katastervermessung;
+k) die Geoinformation;
 l)
 das Grundbuch;
 m) die Digitalisierung und die Informationssysteme des Staates;
@@ -324,7 +327,10 @@ Instruktion der Beschwerden an den Staatsrat
 Die Beschwerden, für die der Staatsrat zuständig ist, werden von der Direktion, zu deren Aufgabenbereich der Gegenstand der Beschwerde gehört, oder
 allenfalls von der Stellvertretenden Direktion instruiert, auch wenn es sich
 um eine Beschwerde wegen fehlenden Entscheids handelt.
-3 Schlussbestimmungen
+3
+
+Schlussbestimmungen
+
 Art. 10
 Aufhebung bisherigen Rechts
 1
@@ -624,6 +630,7 @@ Beschluss
 31.01.2022
 20.12.2022
 06.07.2023
+20.02.2024
 
 Berührtes Element
 Art. 5
@@ -632,6 +639,7 @@ Art. 8
 Art. 8 Abs. 1
 Art. 8 Abs. 1, h)
 Art. 3 Abs. 1, r)
+Art. 7 Abs. 1, k)
 
 Änderungstyp
 Titel geändert
@@ -640,6 +648,7 @@ Titel geändert
 geändert
 geändert
 eingefügt
+geändert
 
 122.0.12
 
@@ -650,6 +659,7 @@ Inkrafttreten
 01.02.2022
 01.01.2023
 01.08.2023
+01.03.2024
 
 Quelle (ASF seit 2002)
 2022_009
@@ -658,6 +668,7 @@ Quelle (ASF seit 2002)
 2022_009
 2022_147
 2023_062
+2024_016
 
 Inkrafttreten
 01.01.2003
@@ -698,7 +709,6 @@ Inkrafttreten
 01.01.2005
 01.01.2008
 01.01.2010
-01.10.2011
 
 Quelle (ASF seit 2002)
 2002_034
@@ -739,7 +749,6 @@ Quelle (ASF seit 2002)
 2004_166
 2007_126
 2009_102
-2011_090
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -781,7 +790,6 @@ Art. 5 Abs. 1
 Art. 6
 Art. 6
 Art. 6
-Art. 6
 
 Änderungstyp
 Grunderlass
@@ -818,7 +826,6 @@ geändert
 geändert
 geändert
 Titel geändert
-geändert
 geändert
 geändert
 geändert
@@ -863,13 +870,14 @@ Beschluss
 21.12.2004
 10.12.2007
 15.09.2009
-27.09.2011
 
 10
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 Berührtes Element
+Art. 6
 Art. 7
+Art. 7 Abs. 1, k)
 Art. 7 Abs. 1, m)
 Art. 8
 Art. 8
@@ -894,6 +902,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 Titel geändert
 geändert
 aufgehoben
@@ -907,7 +917,9 @@ geändert
 eingefügt
 
 Beschluss
+27.09.2011
 06.03.2012
+20.02.2024
 28.06.2021
 03.06.2008
 13.04.2010
@@ -928,7 +940,9 @@ Beschluss
 11
 
 Inkrafttreten
+01.10.2011
 01.04.2012
+01.03.2024
 01.07.2021
 01.07.2008
 01.05.2010
@@ -948,7 +962,9 @@ Inkrafttreten
 
 122.0.12
 Quelle (ASF seit 2002)
+2011_090
 2012_021
+2024_016
 2021_087
 2008_058
 2010_047

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/232231/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236414/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.12
 Ordonnance fixant les attributions des Directions du Conseil
 d'Etat et de la Chancellerie d'Etat (OADir)
-du 12.03.2002 (version entrée en vigueur le 01.08.2023)
+du 12.03.2002 (version entrée en vigueur le 01.03.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 45, 46 et 48 al. 2 de la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration;
@@ -244,7 +244,7 @@ i)
 les relations avec la Caisse de prévoyance du personnel de l'Etat;
 j)
 les assurances patrimoniales de l'Etat;
-k) le cadastre;
+k) la géoinformation;
 l)
 le registre foncier;
 m) la digitalisation et les systèmes d'information de l'Etat;
@@ -515,6 +515,8 @@ modifié
 titre modifié
 modifié
 
+8
+
 Entrée en
 vigueur
 01.01.2003
@@ -566,8 +568,6 @@ vigueur
 01.02.2022
 01.02.2022
 01.02.2022
-
-8
 
 Source (ROF depuis 2002)
 2002_034
@@ -634,6 +634,7 @@ Elément touché
 31.01.2022
 20.12.2022
 06.07.2023
+20.02.2024
 
 Art. 3 al. 1, q)
 Art. 5
@@ -642,6 +643,7 @@ Art. 8
 Art. 8 al. 1
 Art. 8 al. 1, h)
 Art. 3 al. 1, r)
+Art. 7 al. 1, k)
 
 Type de
 modification
@@ -652,6 +654,7 @@ titre modifié
 modifié
 modifié
 introduit
+modifié
 
 Entrée en
 vigueur
@@ -662,6 +665,7 @@ vigueur
 01.02.2022
 01.01.2023
 01.08.2023
+01.03.2024
 
 Source (ROF depuis 2002)
 
@@ -702,7 +706,6 @@ vigueur
 01.01.2015
 01.02.2022
 01.02.2022
-01.01.2005
 
 Source (ROF depuis 2002)
 
@@ -713,6 +716,7 @@ Source (ROF depuis 2002)
 2022_009
 2022_147
 2023_062
+2024_016
 
 Tableau des modifications – Par article
 Elément touché
@@ -751,7 +755,6 @@ Art. 5
 Art. 5
 Art. 5
 Art. 5 al. 1
-Art. 6
 
 Type de
 modification
@@ -790,7 +793,6 @@ modifié
 modifié
 titre modifié
 modifié
-modifié
 
 Adoption
 12.03.2002
@@ -828,7 +830,6 @@ Adoption
 14.12.2015
 31.01.2022
 31.01.2022
-21.12.2004
 
 9
 
@@ -867,7 +868,6 @@ Adoption
 2015_136
 2022_009
 2022_009
-2004_166
 
 122.0.12
 
@@ -876,7 +876,9 @@ Elément touché
 Art. 6
 Art. 6
 Art. 6
+Art. 6
 Art. 7
+Art. 7 al. 1, k)
 Art. 7 al. 1, m)
 Art. 8
 Art. 8
@@ -905,6 +907,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 titre modifié
 modifié
 abrogé
@@ -918,10 +922,12 @@ modifié
 introduit
 
 Adoption
+21.12.2004
 10.12.2007
 15.09.2009
 27.09.2011
 06.03.2012
+20.02.2024
 28.06.2021
 03.06.2008
 13.04.2010
@@ -943,10 +949,12 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2005
 01.01.2008
 01.01.2010
 01.10.2011
 01.04.2012
+01.03.2024
 01.07.2021
 01.07.2008
 01.05.2010
@@ -965,10 +973,12 @@ vigueur
 01.03.2016
 
 Source (ROF depuis 2002)
+2004_166
 2007_126
 2009_102
 2011_090
 2012_021
+2024_016
 2021_087
 2008_058
 2010_047
