@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2023-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/7820/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/7973/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und 
 
 (ZDirV)
 
-vom 12.03.2002 (Fassung in Kraft getreten am 01.08.2023)
+vom 12.03.2002 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -173,7 +173,7 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 - h) das Personalwesen;
 - i) die Beziehungen zur Pensionskasse des Staatspersonals;
 - j) die Versicherung der Vermögenswerte des Staates;
-- k) die Katastervermessung;
+- k) die Geoinformation;
 - l) das Grundbuch;
 - m) die Digitalisierung und die Informationssysteme des Staates;
 - n) die Eintreibung von Forderungen des Staates;
@@ -312,6 +312,7 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 | 31.01.2022 | Art. 8 Abs. 1 | geändert | 01.02.2022 | 2022_009 |
 | 20.12.2022 | Art. 8 Abs. 1, h) | geändert | 01.01.2023 | 2022_147 |
 | 06.07.2023 | Art. 3 Abs. 1, r) | eingefügt | 01.08.2023 | 2023_062 |
+| 20.02.2024 | Art. 7 Abs. 1, k) | geändert | 01.03.2024 | 2024_016 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -357,6 +358,7 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 | Art. 6 | geändert | 15.09.2009 | 01.01.2010 | 2009_102 |
 | Art. 6 | geändert | 27.09.2011 | 01.10.2011 | 2011_090 |
 | Art. 7 | geändert | 06.03.2012 | 01.04.2012 | 2012_021 |
+| Art. 7 Abs. 1, k) | geändert | 20.02.2024 | 01.03.2024 | 2024_016 |
 | Art. 7 Abs. 1, m) | geändert | 28.06.2021 | 01.07.2021 | 2021_087 |
 | Art. 8 | geändert | 03.06.2008 | 01.07.2008 | 2008_058 |
 | Art. 8 | geändert | 13.04.2010 | 01.05.2010 | 2010_047 |
