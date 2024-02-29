@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.111.3"
 title: "Arrêté d'exécution du décret instituant des aides à la création de nouvelles filières de formation professionnelle duale dans les domaines techniques"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/226073/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238572/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12460"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ nouvelles filières de formation professionnelle duale dans
 les domaines techniques
 
 État au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -30,8 +30,8 @@ vu la loi sur le fonds pour la formation et le perfectionnement professionnels
 (LFFPP), du 17 août 19993) ;
 vu le décret instituant des aides à la création de nouvelles filières de formation
 professionnelle duale dans les domaines techniques, du 4 novembre 20154) ;
-sur la proposition de la conseillère d'État, cheffe du Département de
-l'éducation et de la famille,
+sur la proposition de la conseillère d'État, cheffe du Département de l'éducation
+et de la famille,
 arrête :
 
 CHAPITRE PREMIER
@@ -39,8 +39,8 @@ Dispositions générales
 But
 
 Article premier 1Le présent arrêté vise l'exécution du décret instituant des
-aides à la création de nouvelles filières de formation professionnelle duale
-dans les domaines techniques, du 4 novembre 2015 (ci-après : le décret).
+aides à la création de nouvelles filières de formation professionnelle duale dans
+les domaines techniques, du 4 novembre 2015 (ci-après : le décret).
 2
 
 Il règlemente les rapports entre l'État et le fonds pour la formation et le
@@ -51,12 +51,9 @@ Filières techniques Art. 2
 Le Fonds, par sa direction, établit une liste des professions dans les
 domaines techniques. La liste est approuvée par le Conseil d'État.
 
-Création de places Art. 35) 1Les aides peuvent être
+Création de places Art. 35) 1Les aides peuvent être octroyées en lien avec la création de nouvelles
 d'apprentissage
-nouvelles places d'apprentissage.
-
-octroyées en lien avec la création de
-
+places d'apprentissage.
 2
 
 La création de nouvelles places est en principe prise en considération au sein
@@ -80,17 +77,16 @@ en particulier des relations existantes entre les requérants ou avec des tiers,
 nombre de places créées et celles offertes.
 4
 
-L'octroi des aides est en outre conditionné au maintien des places créées
-pour une durée d'en principe 10 ans.
+L'octroi des aides est en outre conditionné au maintien des places créées pour
+une durée d'en principe 10 ans.
 Priorité
 
 Art. 4 1Les aides sont octroyées prioritairement à la création de nouvelles
 places d'apprentissages relevant :
-- d'un partage de la durée de formation à plein temps au sein
-d'établissements publics d'enseignement et en entreprise (partenariat
-flexible). L'aide est alors conditionnée à un accord écrit entre les
-établissements d'enseignement et un groupement d'entreprises doté de la
-personnalité morale ;
+- d'un partage de la durée de formation à plein temps au sein d'établissements
+publics d'enseignement et en entreprise (partenariat flexible). L'aide est alors
+conditionnée à un accord écrit entre les établissements d'enseignement et un
+groupement d'entreprises doté de la personnalité morale ;
 - de l'utilisation des infrastructures publiques existantes ;
 - d'une extension des centres privés existants.
 2
@@ -104,9 +100,9 @@ Les aides sont par ailleurs octroyées en application de l'article 5 du décret.
 Evaluation de
 l'intérêt
 
-Art. 5 La direction du Fonds procède en accord avec le service des
-formations postobligatoires et de l'orientation (ci-après : le service) pour
-évaluer l'intérêt des projets présentés.
+Art. 5 La direction du Fonds procède en accord avec le service des formations
+postobligatoires et de l'orientation (ci-après : le service) pour évaluer l'intérêt des
+projets présentés.
 
 CHAPITRE 2
 Type d'aides
@@ -118,10 +114,10 @@ Art. 6 1Le Fonds verse une aide forfaitaire à la création de nouvelles places
 d'apprentissages.
 2
 
-Le forfait est établi par la direction du Fonds. Il peut tenir compte du nombre
-de places offertes et nouvellement créées, du domaine concerné, du type de
-projet, de la structure envisagée et du requérant, vu les priorités inscrites dans
-loi et le présent règlement.
+Le forfait est établi par la direction du Fonds. Il peut tenir compte du nombre de
+places offertes et nouvellement créées, du domaine concerné, du type de projet,
+de la structure envisagée et du requérant, vu les priorités inscrites dans loi et le
+présent règlement.
 3
 
 La direction du Fonds décide chaque année le montant des aides, au vu des
@@ -131,18 +127,19 @@ Section 2 : aides supplémentaires aux investissements
 Aides aux
 investissements
 
-Art. 7 1Le Fonds peut octroyer une aide supplémentaire destinée à soutenir
-les investissements nécessaires à la création d'un nombre important de
-nouvelles places d'apprentissages.
+Art. 7 1Le Fonds peut octroyer une aide supplémentaire destinée à soutenir les
+investissements nécessaires à la création d'un nombre important de nouvelles
+places d'apprentissages.
 2
 
 Les investissements aidés consistent en principe dans l'acquisition
-d'immeubles ou de meubles, en particulier d'outillage, qui seront
-spécifiquement affectés à la formation.
+d'immeubles ou de meubles, en particulier d'outillage, qui seront spécifiquement
+affectés à la formation.
 3
 
 Les aides peuvent éventuellement aussi être octroyées à des conventions par
 lesquelles le bénéficiaire s'assure, d'une autre manière que par l'acquisition
+
 2
 
 414.111.3
@@ -158,10 +155,10 @@ Elles consistent en la prise en charge d'une partie des coûts reconnus
 nécessaires à mettre en place l'infrastructure de formation.
 3
 
-Le Fonds, par sa direction, décide annuellement des divers taux de
-participation qui peuvent être appliqués aux investissements, selon leur nature,
-vu les priorités établies par la loi et le règlement, l'intérêt des projets et les
-garanties octroyées.
+Le Fonds, par sa direction, décide annuellement des divers taux de participation
+qui peuvent être appliqués aux investissements, selon leur nature, vu les
+priorités établies par la loi et le règlement, l'intérêt des projets et les garanties
+octroyées.
 
 Section 3 : participation aux frais d'engagement de personnel ou de
 mandataires
@@ -187,17 +184,16 @@ mois avant le début des actions envisagées, accompagnée d'un plan d'affaire
 qui décrit les actions envisagées, leur déroulement et évalue la viabilité.
 3
 
-Lorsque le Fonds sollicite des compléments, la demande n'est réputée
-déposée que lorsque le requérant a fourni les pièces ou informations
-demandées.
+Lorsque le Fonds sollicite des compléments, la demande n'est réputée déposée
+que lorsque le requérant a fourni les pièces ou informations demandées.
 Forme
 
 Art. 10 1Le Fonds, par sa direction, statue par décision, en particulier pour
 l'octroi d'aides de portée limitée, ainsi que pour le refus des aides.
 2
 
-Il peut négocier et conclure des conventions avec les bénéficiaires, lorsque
-les aides octroyés sont importantes.
+Il peut négocier et conclure des conventions avec les bénéficiaires, lorsque les
+aides octroyés sont importantes.
 Conditions et
 charges
 
@@ -217,9 +213,12 @@ contrôles et
 restitution
 
 Art. 12 1Le Fonds conditionne l'octroi de toute aide d'importance à l'obligation
-du tiers de l'informer ou de collaborer à la remise d'informations sur tout
-élément intéressant les actions aidées, l'utilisation des aides et le respect des
-charges.
+du tiers de l'informer ou de collaborer à la remise d'informations sur tout élément
+intéressant les actions aidées, l'utilisation des aides et le respect des charges.
+2
+
+Des informations, accompagnées de justificatifs, sont en principe exigées
+annuellement par le Fonds, mais celui-ci peut aussi les solliciter en tout temps,
 6)
 
 Introduit par A du 23 octobre 2019 (FO 2019 N° 43) avec effet immédiat
@@ -227,22 +226,18 @@ Introduit par A du 23 octobre 2019 (FO 2019 N° 43) avec effet immédiat
 3
 
 414.111.3
-2
-
-Des informations, accompagnées de justificatifs, sont en principe exigées
-annuellement par le Fonds, mais celui-ci peut aussi les solliciter en tout temps,
-y compris auprès de tiers en lien avec le bénéficiaire. Il peut aussi procéder à
-la visite de locaux ou d'installations.
+y compris auprès de tiers en lien avec le bénéficiaire. Il peut aussi procéder à la
+visite de locaux ou d'installations.
 3
 
-Le devoir d'information découlant de la présente disposition est repris dans
-les conventions ou décisions octroyant les aides.
+Le devoir d'information découlant de la présente disposition est repris dans les
+conventions ou décisions octroyant les aides.
 4
 
 En cas de violation par le bénéficiaire de son obligation de fournir les
-renseignements ou de collaborer à leur remise, ainsi qu'à défaut de respect
-des charges ou conditions, le Fonds peut, moyennant en principe sommation
-et fixation d'un délai convenable, révoquer la décision ou se départir de la
+renseignements ou de collaborer à leur remise, ainsi qu'à défaut de respect des
+charges ou conditions, le Fonds peut, moyennant en principe sommation et
+fixation d'un délai convenable, révoquer la décision ou se départir de la
 convention. Il réclame alors la restitution des aides octroyées.
 Information au
 service
@@ -271,7 +266,7 @@ potentiels d'aides.
 2
 
 Ils peuvent convenir avec les bénéficiaires potentiels d'aides, sous réserve de
-ratification par le Département de la formation, de la digitalisation et des sports
+ratification par le Département de la formation, des finances et de la digitalisation
 (ci-après : le département), de conventions portant sur la mise à disposition
 d'infrastructures ou de matériels.
 3
@@ -303,24 +298,22 @@ aides
 
 Art. 16 1L'État verse la contribution annuelle prévue aux conditions du décret
 durant le premier semestre de l'année civile concernée, cela dès 2016.
+2
 
+Le Fonds communique la première fois avec son rapport annuel, puis durant
+les trois derniers mois de l'année civile, et dans les limites du décret, une
+prévision des aides dont il prévoit qu'elles devraient être versées.
 7)
 
 4
 
 Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet immédiat. La désignation du
 département a été adaptée en application de l'article 12 de l'A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N°
-31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31)
+et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
+de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er mars 2024
 
 414.111.3
-2
-
-Le Fonds communique la première fois avec son rapport annuel, puis durant
-les trois derniers mois de l'année civile, et dans les limites du décret, une
-prévision des aides dont il prévoit qu'elles devraient être versées.
 Comptabilisation
 
 Art. 17 Le Fonds gère et comptabilise les sommes reçues et versées en
@@ -348,13 +341,12 @@ probable ;
 3
 
 Le récapitulatif est mis à jour et transmis chaque semestre suivant le 31
-décembre 2026 et le Fonds convient d'entente, avec le service, des montants
-à restituer.
+décembre 2026 et le Fonds convient d'entente, avec le service, des montants à
+restituer.
 4
 
-À défaut de fixation selon l'alinéa précédent, le département est compétent
-pour décider, à l'encontre du Fonds, des montants dont la restitution doit être
-exigée.
+À défaut de fixation selon l'alinéa précédent, le département est compétent pour
+décider, à l'encontre du Fonds, des montants dont la restitution doit être exigée.
 Rapports
 
 Art. 20 1La direction du Fonds établit les rapports annuels prévus par la loi et
