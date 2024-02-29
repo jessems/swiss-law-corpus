@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "442.17"
 title: "Arrêté concernant l'établissement d'une statistique cantonale des logements vacants"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/222534/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238595/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10392"
 format: "pdf"
 ---
@@ -19,14 +19,14 @@ concernant l'établissement d'une statistique cantonale des
 logements vacants
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 6a de la loi sur l'aide au logement, du 17 décembre 19851);
 vu l'ordonnance fédérale concernant l'exécution des relevés statistiques
 fédéraux, du 30 juin 19932);
-sur la proposition des conseillers d'Etat, chefs des Départements de
-l'économie publique et des finances et des affaires sociales,
+sur la proposition des conseillers d'Etat, chefs des Départements de l'économie
+publique et des finances et des affaires sociales,
 arrête:
 
 Principe
@@ -36,28 +36,27 @@ communes, une statistique des logements vacants dans le canton.
 
 Portée
 
-Art. 2 L'enquête porte sur l'ensemble des logements vacants sis sur le
-territoire du canton.
+Art. 2 L'enquête porte sur l'ensemble des logements vacants sis sur le territoire
+du canton.
 
 Définitions
 
 Art. 3 1Par logement, on entend l'ensemble des pièces qui, en tant qu'unité
-construite, sont destinées à être habitées par un ou plusieurs ménage(s) et
-qui, à la date de l'enquête, servent exclusivement à l'usage d'habitation.
+construite, sont destinées à être habitées par un ou plusieurs ménage(s) et qui,
+à la date de l'enquête, servent exclusivement à l'usage d'habitation.
 Par logement vacant, on entend tout logement ou toute maison individuelle –
 meublé(e) ou non – qui est:
 2
 
 – habitable;
 – destiné(e) à la location durable (trois mois au moins) ou à la vente;
-– inoccupé(e) à la date de l'enquête, que la location ou la vente en soit
-prévue pour une date ultérieure ou non.
+– inoccupé(e) à la date de l'enquête, que la location ou la vente en soit prévue
+pour une date ultérieure ou non.
 3
 
 Sont assimilés aux logements vacants les résidences secondaires et les
-logements de vacances qui sont inoccupés tout en étant habitables toute
-l'année et destinés à être loués durablement (trois mois au moins) ou à être
-vendus.
+logements de vacances qui sont inoccupés tout en étant habitables toute l'année
+et destinés à être loués durablement (trois mois au moins) ou à être vendus.
 Obligation de
 renseigner
 
@@ -70,6 +69,7 @@ Sont tenues de fournir les renseignements requis:
 a) toute personne, physique ou morale, propriétaire d'immeubles sis sur le
 territoire du canton et comprenant au moins un logement au sens de l'article
 3 ci-devant, ou son représentant;
+
 FO 1994 No 31
 1) RSN 841.0
 2) RS 431.011
@@ -98,9 +98,9 @@ b) par rapport au logement vacant:
 5. la durée de vacance.
 2
 
-Toute personne, physique ou morale, s'occupant, à titre principal ou
-accessoire, de gérance d'immeubles sis dans le canton fournira en outre une
-indication sur le nombre total de logements qu'elle gère dans le canton.
+Toute personne, physique ou morale, s'occupant, à titre principal ou accessoire,
+de gérance d'immeubles sis dans le canton fournira en outre une indication sur
+le nombre total de logements qu'elle gère dans le canton.
 Date de l'enquête
 
 Art. 6 Le jour de référence de l'enquête est fixé au 1er juin.
@@ -136,8 +136,8 @@ intégrées.
 2
 
 Les communes sont autorisées à constituer un registre des personnes
-interrogées directement par la commune (propriétaires ou personnes
-physiques ou morales mandatées par les propriétaires).
+interrogées directement par la commune (propriétaires ou personnes physiques
+ou morales mandatées par les propriétaires).
 3
 
 L'office cantonal, en collaboration avec les communes, détermine le contenu
@@ -149,8 +149,8 @@ des registres respectifs.
 Organes
 d'exécution
 
-Art. 9 1L'office cantonal du logement, en collaboration avec l'office cantonal
-de statistique, est chargé de l'organisation de la statistique cantonale des
+Art. 9 1L'office cantonal du logement, en collaboration avec l'office cantonal de
+statistique, est chargé de l'organisation de la statistique cantonale des
 logements vacants.
 2
 
@@ -160,9 +160,9 @@ Utilisation des
 données
 
 Art. 10 Les données recueillies dans le cadre de l'enquête ne peuvent servir
-qu'à des fins statistiques. Elles doivent être rendues anonymes et les
-documents d'enquête doivent être détruits une fois la saisie et le contrôle des
-données terminés.
+qu'à des fins statistiques. Elles doivent être rendues anonymes et les documents
+d'enquête doivent être détruits une fois la saisie et le contrôle des données
+terminés.
 
 Publication des
 résultats
@@ -174,9 +174,9 @@ fédéral des logements vacants.
 Frais
 
 Art. 12 1Le canton prend à sa charge les frais occasionnés par l'organisation
-générale de l'enquête, par l'impression et l'envoi des formulaires aux
-personnes inscrites dans son registre des destinataires, par le dépouillement
-des documents d'enquête et par la publication des résultats.
+générale de l'enquête, par l'impression et l'envoi des formulaires aux personnes
+inscrites dans son registre des destinataires, par le dépouillement des
+documents d'enquête et par la publication des résultats.
 2
 
 Les communes supportent l'ensemble des frais que l'exécution de l'enquête
@@ -186,20 +186,20 @@ Disposition pénale
 Art. 13 Quiconque aura, intentionnellement, fourni des indications fausses ou
 trompeuses lors de l'enquête ou qui, malgré un avertissement, ne se sera pas
 acquitté de l'obligation de renseigner ou l'aura fait de manière insatisfaisante,
-sera puni de l'amende jusqu'à 5000 francs.
+sera puni de l'amende jusqu'à 5’000 francs.
 
 Disposition finale
 
-Art. 143) Le Département des finances et de la santé est chargé de
+Art. 143) Le Département de la santé, des régions et des sports est chargé de
 l'exécution du présent arrêté, qui entre en vigueur immédiatement, sera publié
 dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
 3)
 
-La compétence du département a été adaptée en application de l'article 12 de l'A fixant les
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 3
