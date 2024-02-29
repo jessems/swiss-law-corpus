@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.03"
 title: "Règlement d’organisation du Département du développement territorial et de l’environnement"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/235031/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/245589/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10470"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’organisation du Département du développement
 territorial et de l’environnement (RO-DDTE)
 
 État au
-1er janvier 2024
+1er mars 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation du Conseil d’État et de l'administration cantonale
@@ -33,14 +33,14 @@ arrête :
 Section 1: Dispositions générales
 Tâches
 
-Article premier Le Département du développement territorial et de
+Article premier3) Le Département du développement territorial et de
 l'environnement (DDTE ; ci-après : le département) assume les tâches dévolues
-à l’État dans les domaines de l’aménagement du territoire, des travaux publics,
-des transports, de l’énergie, de l'agriculture, de la viticulture, du développement
-durable, de la protection de l’environnement, de la nature, des forêts, de la
+à l’État dans les domaines de l’aménagement du territoire, des réseaux de
+mobilité et hydrographiques, des transports, de l’énergie, de l'agriculture, de la
+viticulture, de la protection de l’environnement, de la nature, des forêts, de la
 faune, de l'approvisionnement économique, ainsi qu'en matière de
-consommation, d'affaires vétérinaires, de cadastre, de registre foncier et de
-promotion de la domiciliation.
+consommation, d'affaires vétérinaires, de cadastre, de registre foncier, de
+politique foncière, de politiques climatique et de durabilité.
 
 Organisation
 
@@ -73,6 +73,7 @@ b) le Centre neuchâtelois pour la viabilité des infrastructures autoroutières
 FO 2021 No 27
 1) RSN 152.100
 2) RSN 152.100.0
+3) Teneur selon A du 6 mars 2024 (FO 2024 N° 10) avec effet au 1 er mars 2024
 
 1
 
@@ -105,7 +106,7 @@ L'attribution de tâches ou de mandats spéciaux est réservée.
 Section 2: Secrétariat général
 Tâches
 
-Art 5 1Le secrétariat général est chargé des tâches de coordination, de
+Art 54) 1Le secrétariat général est chargé des tâches de coordination, de
 planification, de conseil et d'information.
 Il a pour champ d’activité :
 
@@ -118,59 +119,65 @@ c) la coordination des activités internes au département ;
 d) la coordination interdépartementale ;
 e) la planification, la direction et la coordination de la gestion financière dans les
 limites de la loi sur les finances de l'État et des communes (LFinEC), du 24
-juin 20143) ;
+juin 20145) ;
 f) les tâches incombant au département en matière de ressources humaines ;
 g) la communication et l'information interne et externe en collaboration avec la
 chancellerie d'État.
 3
 
-Le délégué à la domiciliation lui est rattaché administrativement.
+La cellule Développement durable et Climat lui est rattachée. Elle a pour champ
+d’activité la coordination dans l’élaboration et la mise en œuvre des politiques
+du canton en matière de durabilité et de protection du climat.
 
 Section 3: Services
 Service de
 l'aménagement du
 territoire
 
-Art. 64)
-
-Le service de l’aménagement du territoire a pour champ d’activité :
+Art. 66)
 
 1
 
-a) l’élaboration, la gestion et la révision des plans directeurs cantonaux ;
+Le service de l’aménagement du territoire a pour champ d’activité :
+
+a) l’élaboration, la gestion et la révision de la planification cantonale du territoire,
+à travers le plan directeur cantonal, les plans directeurs sectoriels et les plans
+d’affectation cantonaux ;
 b) l'application de la législation en matière d'aménagement du territoire,
 d'espaces réservés aux eaux et de l'information, y compris l'exploitation de
 l'observatoire du territoire ;
-c) la direction de la communauté de travail pour l’aménagement du territoire
+c) la gestion des surfaces d’assolement et le management des zones
+d’activités ;
+
+4)
+5)
+6)
+
+2
+
+Teneur selon A du 6 mars 2024 (FO 2024 N° 10) avec effet au 1 er mars 2024
+RSN 601
+Teneur selon A du 20 décembre 2023 (FO 2023 N° 51) avec effet au 1er janvier 2024 et A du
+6 mars 2024 (FO 2024 N° 10) avec effet au 1er mars 2024
+
+152.100.03
+d) la direction de la communauté de travail pour l’aménagement du territoire
 (CTAT) ;
-d) abrogée ;
 e) la mise en circulation des dossiers de permis de construire dans les services
 concernés, cas échéant la mise à l'enquête publique des demandes de
 permis de construire ;
-
-3)
-4)
-
-2
-
-RSN 601
-Teneur selon A du 20 décembre 2023 (FO 2023 N° 51) avec effet au 1er janvier 2024
-
-152.100.03
-f) la synthèse et la communication des préavis dans la procédure d’octroi des
-permis de construire ;
+f) la synthèse et la communication des préavis dans la procédure de révision
+des plans d’aménagement, de planification de détail et d’octroi des permis de
+construire ;
 g) la haute surveillance en matière de police des constructions ;
 h) l'exploitation métier de l'application informatique de gestion des permis de
-construire ;
-i) le conseil aux collectivités publiques et personnes privées.
-Le géologue cantonal lui est rattaché administrativement. Il a pour champ
-d'activité :
+construire (SATAC) ;
+i) la gestion des dossiers d’exploitation des matériaux minéraux ;
+j) le conseil aux collectivités publiques et personnes privées.
+La coordination de la cellule foncière y est rattachée. Elle assume l’organisation
+des travaux en matière de politique foncière et immobilière de l’État.
 2
 
-a) la gestion de l'exploitation des matériaux ;
-b) la gestion des dangers naturels ;
-c) le suivi géologique des projets menés par l’État ;
-d) le conseil en matière de géologie.
 Service des
 transports
 
@@ -186,23 +193,38 @@ de fer nationales et internationales.
 Service des ponts
 et chaussées
 
-Art. 8 Le service des ponts et chaussées a pour champ d’activité :
+Art. 87) Le service des ponts et chaussées a pour champ d’activité :
 a) l’étude et la direction de tous les travaux de construction des routes et des
 ponts et autres travaux d’art du réseau routier cantonal ;
 b) l’entretien ordinaire des routes, ponts et travaux d’art et leur exploitation ;
-c) l'étude et la direction des travaux d'endiguement, de correction, de
+c) l'étude et la direction des travaux de correction, d’aménagement, de
 revitalisation et d'entretien des cours d'eau, d'entretien constructif des rives
 des lacs du domaine public cantonal, de la surveillance des ouvrages
-d'accumulation et de l'usage des eaux et des concessions hydrauliques ;
+d'accumulation et de l'usage des eaux ainsi que la gestion des concessions
+hydrauliques ;
 d) le développement et la promotion de la mobilité douce ;
-e) la haute surveillance des routes, des cours d’eau et des rives des lacs ;
-f) le contrôle et l’inspection des mines et des carrières exploitées en galeries.
+e) la haute surveillance des routes, des cours d’eau et des rives des lacs, dont
+l'utilisation des grèves des lacs et des cours d'eau faisant partie du domaine
+de l'État ;
+f) la gestion et la coordination au niveau cantonal en matière de dangers
+naturels liés à l’eau et à la géologie ;
+g) la collecte et le suivi des données géologiques cantonales, la gestion de
+l’exploitation des matériaux minéraux, la haute surveillance des mines et des
 
+7)
+
+Teneur selon A du 6 mars 2024 (FO 2024 N° 10) avec effet au 1 er mars 2024
+
+3
+
+152.100.03
+carrières exploitées en galeries, le suivi géologique des projets menés par
+l’État et le conseil en matière de géologie.
 Service de
 l'énergie et de
 l'environnement
 
-Art. 9 1Le service de l'énergie et de l'environnement a pour champ d’activité,
+Art. 98) 1Le service de l'énergie et de l'environnement a pour champ d’activité,
 en matière d’énergie :
 a) la planification des besoins et de l'offre en énergie ;
 b) le contrôle des installations productrices et distributrices d'énergies et des
@@ -212,10 +234,16 @@ des communes ayant reçu cette délégation ;
 d) la promotion des énergies renouvelables et de l'efficacité énergétique en
 général ;
 e) la gestion des éventuels programmes de subventions ;
-3
+f) la coordination des mesures
+économique du canton ;
 
-152.100.03
-f) l'information en matière d'énergie.
+d’approvisionnement
+
+énergétique
+
+et
+
+g) l'information en matière d'énergie.
 2
 
 En matière de protection de l'environnement, il a pour champ d’activité :
@@ -246,13 +274,21 @@ environnemental ;
 i) le développement et l’application des mesures encourageant l'adoption, sur
 une base volontaire, de décisions et d'actions favorables à l'environnement
 et au développement durable ;
+
+8)
+
+4
+
+Teneur selon A du 6 mars 2024 (FO 2024 N° 10) avec effet au 1 er mars 2024
+
+152.100.03
 j) la sensibilisation et la diffusion d’informations dans tous les domaines de sa
 compétence.
 Service de la
 faune, des forêts
 et de la nature
 
-Art. 10 Le service de la faune, des forêts et de la nature a pour champ
+Art. 109) Le service de la faune, des forêts et de la nature a pour champ
 d’activité :
 a) l’application, de manière coordonnée, des législations sur la faune, les forêts
 et la protection de la nature et leurs dispositions d'exécution ;
@@ -265,13 +301,8 @@ e) la création d’un réseau pour la biodiversité ;
 f) la gestion durable des ressources naturelles renouvelables sous sa
 responsabilité, qu'il s'agisse de biens à valeur économique ou de prestations
 d'utilité publique ;
-
-4
-
-152.100.03
 g) la gestion des forêts publiques et d’autres biens immobiliers servant aux
-intérêts de la faune, des forêts et de la nature, ainsi que l'utilisation des grèves
-des lacs et des cours d'eau faisant partie du domaine de l'État ;
+intérêts de la faune, des forêts et de la nature ;
 h) la collaboration avec les propriétaires fonciers et les exploitant-te-s
 concernés par l'application des législations sur la faune, les forêts et la
 nature ;
@@ -288,18 +319,30 @@ m) la réalisation des autres tâches prévues par les législations concernées
 notamment la prévention et l’indemnisation des dommages causés par la
 faune, la protection contre les dangers naturels géologiques, dans l’aire
 forestière, la promotion de l'utilisation du bois indigène et de la filière forêtsbois, la gestion des catastrophes forestières et l'établissement de
-recensements et de statistiques.
+recensements et de statistiques ;
+n) l’accompagnement à la gestion des parcs d’importance nationale.
+
 Service de
 l'agriculture
 
-Art. 11
+Art. 1110)
 
 Le service de l'agriculture a pour champ d’activité :
 
 1
 
-a) l’application de la législation en matière d'améliorations foncières et de droit
-agricole ;
+a) l’application de la législation en matière d'améliorations structurelles et de
+droit agricole ;
+
+9)
+10)
+
+Teneur selon A du 6 mars 2024 (FO 2024 N° 10) avec effet au 1 er mars 2024
+Teneur selon A du 6 mars 2024 (FO 2024 N° 10) avec effet au 1 er mars 2024
+
+5
+
+152.100.03
 b) le conseil et le subventionnement en matière de construction et d'équipement
 de fermes et la gestion du crédit agricole ainsi que l'aide aux exploitations
 paysannes ;
@@ -318,12 +361,9 @@ j) la gestion et l’administration de la Station viticole et l'Encavage de l'É
 a pour tâches l'aménagement et la reconstitution du vignoble, la vulgarisation
 et les essais dans le domaine de la viti-viniculture, la gestion des vignes et la
 vente des vins de l'État ;
-k) la gestion et l’administration d’Evologia, dans des buts de réinsertion sociale
-et professionnelle, de formation et de sensibilisation à la terre et à la nature.
-
-5
-
-152.100.03
+k) la haute surveillance d’Evologia qui suit des buts de réinsertion sociale et
+professionnelle, promotion de manifestations culturelles, de formation et de
+sensibilisation à l’agriculture durable, à la nature et à la biodiversité.
 Il constitue l'antenne neuchâteloise du service intercantonal BE-FR-NE de
 consultation en économie fromagère (Casei).
 2
@@ -333,11 +373,12 @@ consommation et
 des affaires
 vétérinaires
 
-Art. 125) 1Le service de la consommation et des affaires vétérinaires a pour
+Art. 1211) 1Le service de la consommation et des affaires vétérinaires a pour
 champ d’activité :
 a) la protection des consommatrices et consommateurs dans les domaines de
-la sécurité alimentaire, des eaux de baignade, de la vérification des poids et
-mesures, de la police du commerce et de la lutte contre les zoonoses ;
+la sécurité alimentaire, des produits du tabac, des eaux de baignade, de la
+vérification des poids et mesures, de la police du commerce et de la lutte
+contre les zoonoses ;
 b) la protection des animaux dans les domaines de la santé animale et du bienêtre animal ;
 c) la sécurité publique dans le domaine des chiens dangereux ;
 d) la police du commerce (activités soumises à autorisation ou annonce,
@@ -351,9 +392,18 @@ Service de la
 géomatique et du
 registre foncier
 
-Art. 13 1Le service de la géomatique et du registre foncier a pour champ
+Art. 1312) 1Le service de la géomatique et du registre foncier a pour champ
 d’activité :
 a) la saisie, la mise à jour et la gestion des géodonnées de base ;
+11)
+
+Teneur selon A du 20 décembre 2023 (FO 2023 N° 51) avec effet au 1er janvier 2024 et A du
+6 mars 2024 (FO 2024 N° 10) avec effet au 1er mars 2024
+12) Teneur selon A du 6 mars 2024 (FO 2024 N° 10) avec effet au 1 er mars 2024
+
+6
+
+152.100.03
 b) la définition des géodonnées de base de droit cantonal et, en collaboration
 avec les communes, celles de droit communal ;
 c) l’accessibilité des géodonnées de base à la population et qu’elles puissent
@@ -367,23 +417,13 @@ g) le conseil aux collectivités publiques lors de l'acquisition de géodonnées
 de mise en œuvre de géoservices ;
 h) la collaboration en matière d’échanges des géodonnées ainsi que la
 coordination de leur saisie, mise à jour et gestion ;
-i) l’ordre de destruction des données ou de confiscation des supports de
-données chez quiconque les a utilisées de manière, indépendamment
-d'éventuelles poursuites pénales ;
+i) la diffusion et la mise en place du cadastre souterrain sous sa forme
+numérique pour atteindre une couverture cantonale ;
 j) la gestion et vérification des éléments de la mensuration officielle ainsi que
 leur mise à jour, leur amélioration et leur renouvellement ;
 k) l’élaboration des plans de mises en œuvre servant de fondement à la
 conclusion des conventions-programmes et d'en surveiller l'exécution ;
-l) la coordination entre la mensuration officielle et les autres projets de
-mensuration du canton ;
-
-5)
-
-6
-
-Teneur selon A du 20 décembre 2023 (FO 2023 N° 51) avec effet au 1er janvier 2024
-
-152.100.03
+l) la coordination entre la mensuration officielle et les autres projets du canton ;
 m) la bonne gestion des droits du registre foncier, la conservation des pièces
 justificatives, conformément aux prescriptions légales ;
 n) le pilotage de l’introduction du registre foncier fédéral ;
@@ -421,6 +461,9 @@ Son organisation fait l’objet d’une loi spéciale et de son règlement d'app
 
 2
 
+7
+
+152.100.03
 Section 4: Dispositions finales
 Dispositions
 particulières
@@ -431,7 +474,8 @@ les tâches et l'organisation interne des services.
 Abrogation
 
 Art. 17 Le règlement d’organisation du Département du développement
-territorial et de l’environnement (RO-DDTE), du 13 novembre 20136), est abrogé.
+territorial et de l’environnement (RO-DDTE), du 13 novembre 201313), est
+abrogé.
 
 Entrée en vigueur
 et publication
@@ -446,8 +490,8 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 2
 
-6)
+13)
+
+8
 
 FO 2013 N° 46
-
-7
