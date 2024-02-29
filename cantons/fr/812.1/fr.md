@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "812.1"
 title: "Gewässergesetz"
 lang: "fr"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.1/versions/7651/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.1/versions/7956/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4612"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les eaux
 
 (LCEaux)
 
-du 18.12.2009 (version entrée en vigueur le 01.01.2023)
+du 18.12.2009 (version entrée en vigueur le 01.03.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -147,7 +147,7 @@ Décrète:
 
 ###### Art. 12 Plan général d'évacuation des eaux (PGEE)
 
-<sup>1</sup> Chaque commune établit pour son territoire un plan général d'évacuation des eaux (art. 5 OEaux) en conformité avec le plan directeur de bassin versant. Elle veille à ce qu'il soit coordonné avec le plan d'aménagement local.
+<sup>1</sup> Chaque commune établit pour son territoire un plan général d'évacuation des eaux (art. 5 OEaux) en conformité avec le plan directeur de bassin versant. Elle veille à ce qu'il soit coordonné avec le plan d'aménagement local. En outre, elle transmet les données du PGEE au service compétent.
 
 <sup>2</sup> Le PGEE définit notamment les installations d'évacuation et d'épuration des eaux à réaliser et les priorités de mise en œuvre. La commune les reprend dans son programme d'équipement.
 
@@ -191,9 +191,9 @@ Décrète:
 
 ###### Art. 18 Zones de protection des eaux souterraines – Procédure
 
-<sup>1</sup> La procédure d'approbation des plans d'affectation des zones et de leur réglementation est applicable par analogie au plan et au règlement des zones de protection des eaux souterraines.
+<sup>1</sup> La procédure d'approbation des plans d'affectation des zones et de leur réglementation est applicable par analogie au plan et au règlement des zones de protection des eaux souterraines, à l'exception de l'enquête publique au cours de laquelle les plans et les règlements des zones de protection des eaux souterraines peuvent être consultés dans le cadastre des restrictions de droit public à la propriété foncière.
 
-<sup>2</sup> Au terme de la procédure, les zones de protection sont reportées à titre indicatif sur le plan d'affectation des zones.
+<sup>2</sup> Au terme de la procédure, les zones de protection des eaux souterraines sont publiées dans le cadastre des restrictions de droit public à la propriété foncière et reportées à titre indicatif sur le plan d'affectation des zones.
 
 ###### Art. 19 Zones de protection des eaux souterraines – Contrôle
 
@@ -203,7 +203,10 @@ Décrète:
 
 <sup>1</sup> L'Etat établit les plans des périmètres de protection des eaux souterraines (art. 21 al. 1 LEaux).
 
-<sup>2</sup> La procédure d'approbation des plans d'affectation cantonaux selon l'article 22 LATeC est applicable par analogie. Au terme de la procédure, les périmètres sont reportés à titre indicatif sur le plan d'affectation des zones.
+<sup>2</sup> La procédure d'approbation des plans d'affectation cantonaux selon l'article 22 LATeC est applicable par analogie, sous réserve des dispositions suivantes:
+
+- a) les plans et les règlements des périmètres de protection des eaux souterraines peuvent être consultés dans le cadastre des restrictions de droit public à la propriété foncière;
+- b) au terme de la procédure, les périmètres de protection des eaux souterraines sont publiés dans le cadastre des restrictions de droit public à la propriété foncière.
 
 <sup>3</sup> Les frais engagés par l'Etat pour l'établissement du plan ainsi que les éventuelles indemnités à verser en cas de restriction du droit de propriété sont à la charge des futurs détenteurs ou détentrices de captages d'eaux souterraines ou d'installations d'alimentation artificielle des eaux souterraines (art. 21 al. 2 LEaux).
 
@@ -232,27 +235,27 @@ Décrète:
 - a) laisser libre de toute intervention le tracé encore naturel ou proche de l'état naturel des cours d'eau;
 - b) protéger les tronçons de cours d'eau dont le tracé est encore naturel ou proche de l'état naturel;
 - c) reconstituer les conditions permettant aux cours d'eau de s'écouler dans un tracé naturel et de retrouver des biotopes proches de l'état naturel, chaque fois que cela est techniquement possible et économiquement supportable, notamment par leur remise à ciel ouvert;
-- d) réaménager les rives afin qu'elles puissent, chaque fois que cela est techniquement possible et économiquement supportable, retrouver leurs fonctions naturelles, en réservant l'espace minimal nécessaire au cours d'eau.
+- d) réaménager les rives afin qu'elles puissent, chaque fois que cela est techniquement possible et économiquement supportable, retrouver leurs fonctions naturelles, en tenant compte de l'espace réservé aux eaux.
 
 ###### Art. 24 Cours d'eau, lacs et rives
 
 <sup>1</sup> Les cours d'eau, les lacs et leurs rives sont classés en zone protégée au sens de la législation sur l'aménagement du territoire par le plan d'affectation des zones.
 
-###### Art. 25 Espace minimal nécessaire aux cours d'eau
+###### Art. 25 Espace réservé aux eaux
 
-<sup>1</sup> L'espace minimal nécessaire aux cours d'eau sert à la protection contre les crues et à la préservation des fonctions écologiques. Il est délimité par l'Etat.
+<sup>1</sup> L'espace réservé aux eaux sert à la protection contre les crues et à la préservation des fonctions écologiques. Il est délimité par l'Etat.
 
-<sup>2</sup> Si l'espace minimal nécessaire d'un cours d'eau n'est pas délimité, le service compétent le détermine localement pour les projets qui lui sont soumis. A défaut d'une telle détermination, l'espace minimal nécessaire est fixé à 20 mètres à partir de la ligne moyenne des hautes eaux.
+<sup>2</sup> Si l'espace réservé aux eaux n'est pas délimité, le service compétent le détermine localement pour les projets qui lui sont soumis. A défaut d'une telle détermination, l'espace minimal nécessaire est fixé à 20 mètres à partir de la ligne moyenne des hautes eaux.
 
-<sup>3</sup> La distance d'une construction à la limite de l'espace minimal nécessaire est de 4 mètres au minimum.
+<sup>3</sup> La distance d'une construction à la limite de l'espace réservé aux eaux est de 4 mètres au minimum.
 
-<sup>4</sup> L'espace minimal nécessaire est classé en zone protégée par le plan d'affectation des zones; à défaut, il fait l'objet d'une mesure particulière de protection. La procédure d'approbation des plans d'affectation des zones et de leur réglementation est applicable.
+<sup>4</sup> L'espace réservé aux eaux est classé en zone protégée par le plan d'affectation des zones; à défaut, il fait l'objet d'une mesure particulière de protection. La procédure d'approbation des plans d'affectation des zones et de leur réglementation est applicable.
 
-<sup>5</sup> Tout dépôt de matériaux et toute modification du terrain naturel sont interdits dans l'espace minimal nécessaire.
+<sup>5</sup> Tout dépôt de matériaux et toute modification du terrain naturel sont interdits dans l'espace réservé aux eaux.
 
-<sup>6</sup> L'implantation de chemins pédestres ou de dessertes agricoles est possible dans l'espace minimal nécessaire.
+<sup>6</sup> L'implantation de chemins pédestres ou de dessertes agricoles est possible dans l'espace réservé aux eaux.
 
-<sup>7</sup> Des aménagements extérieurs légers sont permis entre l'espace minimal nécessaire et la distance de construction à la condition que la circulation puisse s'y effectuer librement.
+<sup>7</sup> Des aménagements extérieurs légers sont permis entre l'espace réservé aux eaux et la distance de construction à la condition que la circulation puisse s'y effectuer librement.
 
 ###### Art. 26 Service d'alerte
 
@@ -294,7 +297,7 @@ Décrète:
 
 ###### Art. 32 Acquisition de terrain – Forme
 
-<sup>1</sup> Les actes authentiques relatifs aux transferts de propriété nécessaires à l'aménagement de cours d'eau peuvent être reçus par un ou une géomètre officiel-le dans les formes prévues par la législation sur la mensuration officielle.
+<sup>1</sup> Les actes authentiques relatifs aux transferts de propriété nécessaires à l'aménagement de cours d'eau peuvent être reçus par un ou une ingénieur‑e géomètre officiel‑le dans les formes prévues par la législation sur la mensuration officielle.
 
 <sup>2</sup> Les transferts opérés en application du présent article sont exonérés des émoluments du registre foncier et des droits de mutation.
 
@@ -667,15 +670,47 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | 14.10.2022 | Art. 47 al. 4 | abrogé | 01.12.2022 | 2022_109 |
 | 14.10.2022 | Art. 47a | introduit | 01.12.2022 | 2022_109 |
 | 14.10.2022 | Art. 64 al. 3a | introduit | 01.12.2022 | 2022_109 |
+| 24.11.2023 | Art. 12 al. 1 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 18 al. 1 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 18 al. 2 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 20 al. 2 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 20 al. 2, a) | introduit | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 20 al. 2, b) | introduit | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 23 al. 1, d) | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 25 | titre modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 25 al. 1 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 25 al. 2 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 25 al. 3 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 25 al. 4 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 25 al. 5 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 25 al. 6 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 25 al. 7 | modifié | 01.03.2024 | 2023_113 |
+| 24.11.2023 | Art. 32 al. 1 | modifié | 01.03.2024 | 2023_113 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 18.12.2009 | 01.01.2011 | 2010_004 |
+| Art. 12 al. 1 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 18 al. 1 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 18 al. 2 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 20 al. 2 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 20 al. 2, a) | introduit | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 20 al. 2, b) | introduit | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 21 | titre modifié | 26.03.2021 | 01.01.2023 | 2021_044 |
 | Art. 21 al. 1 | modifié | 26.03.2021 | 01.01.2023 | 2021_044 |
 | Art. 21 al. 2 | introduit | 26.03.2021 | 01.01.2023 | 2021_044 |
+| Art. 23 al. 1, d) | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 25 | titre modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 25 al. 1 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 25 al. 2 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 25 al. 3 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 25 al. 4 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 25 al. 5 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 25 al. 6 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 25 al. 7 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 32 al. 1 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Section 4.3 | abrogé | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 37 | abrogé | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 42 al. 1, a) | modifié | 04.02.2020 | 01.03.2020 | 2020_015 |
