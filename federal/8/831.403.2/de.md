@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/459"
 title: "Verordnung vom 22. Juni 2011 über die Anlagestiftungen (ASV)"
 short: "ASV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/459/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2011-459-20220101-de-xml-6.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/459/20240301/de/xml/fedlex-data-admin-ch-eli-cc-2011-459-20240301-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Anlagestiftungen
 
 (ASV)
 
-vom 10. und 22. Juni 2011 (Stand am 1. Januar 2022)
+vom 10. und 22. Juni 2011 (Stand am 1. März 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -400,29 +400,38 @@ Für gemischte Anlagegruppen gelten folgende Grundsätze:[^46]
 Alternative Anlagen sind zulässig mittels:
 
 - a. Anlagegruppen nach Artikel 28; oder
-- b. kollektiven Anlagen, die der Aufsicht der FINMA oder einer gleichwertigen ausländischen Aufsichtsbehörde unterstehen oder von der FINMA in der Schweiz zum Vertrieb zugelassen sind;
+- b.[^49] kollektiver Anlagen nach Artikel 30;
 - c. Zertifikaten und strukturierten Produkten, sofern sie auf einen breiten Index im Bereich alternativer Anlagen ausgerichtet sind.
 
 ###### Art. 30 Kollektive Anlagen (Art. 53k Bst. d BVG)
 
-<sup>1</sup> Anlagevermögen darf nur in angemessen diversifizierten kollektiven Anlagen nach Artikel 56 Absatz 2 BVV 2[^49] mit ausreichender Informations- und Auskunftspflicht angelegt werden. Die Aufsichtsbehörde kann in begründeten Einzelfällen bei Anlagegruppen in den Bereichen Auslandimmobilien, Infrastrukturen, Private Debt Schweiz, Private Equity Schweiz oder alternative Anlagen Abweichungen nach Artikel 26 Absatz 9 zulassen.[^50]
+<sup>1</sup> Anlagevermögen darf nur in angemessen diversifizierten kollektiven Anlagen nach Artikel 56 Absatz 2 BVV 2[^50] mit ausreichender Informations- und Auskunftspflicht angelegt werden. Die Aufsichtsbehörde kann in begründeten Einzelfällen bei Anlagegruppen in den Bereichen Auslandimmobilien, Infrastrukturen, Private Debt Schweiz, Private Equity Schweiz oder alternative Anlagen Abweichungen nach Artikel 26 Absatz 9 zulassen.[^51]
 
 <sup>2</sup> Unzulässig sind kollektive Anlagen, die für die Anleger Nachschuss- oder Sicherstellungspflichten bedingen.
 
 <sup>3</sup>
 
-Der Anteil einer kollektiven Anlage ist auf höchstens 20 Prozent des Vermögens der Anlagegruppe zu beschränken, sofern die kollektive Anlage nicht:
+Anlagevermögen darf in schweizerischen kollektiven Anlagen angelegt werden, wenn die kollektive Anlage:
 
-- a. der Aufsicht der FINMA untersteht oder von ihr in der Schweiz zum Vertrieb zugelassen ist;
-- b. von schweizerischen Anlagestiftungen aufgelegt wurde.
+- a. der Aufsicht der FINMA untersteht;
+- b. von schweizerischen Anlagestiftungen aufgelegt wurde; oder
+- c. ein Limited Qualified Investor Fund nach dem Kollektivanlagengesetz vom 23. Juni 2006[^52] (KAG) ist.[^53]
 
-<sup>3bis</sup> Der Anteil einer ausländischen kollektiven Anlage kann mehr als 20 Prozent des Vermögens der Anlagegruppe betragen, sofern diese Anlage von einer ausländischen Aufsichtsbehörde zugelassen ist, mit welcher die FINMA eine Vereinbarung nach Artikel 120 Absatz 2 Buchstabe e des Kollektivanlagengesetzes vom 23. Juni 2006[^51] abgeschlossen hat.[^52]
+<sup>3bis</sup>
+
+Der Anteil einer ausländischen kollektiven Anlage ist auf höchstens 20 Prozent des Vermögens einer Anlagegruppe zu beschränken; er darf mehr als 20 Prozent des Vermögens der Anlagegruppe betragen, wenn:
+
+- a. die kollektive Anlage von der FINMA nach Artikel 120 Absatz 1 KAG genehmigt wurde;
+- b. die kollektive Anlage der Aufsicht einer ausländischen Aufsichtsbehörde untersteht, mit der die FINMA eine Vereinbarung nach Artikel 120 Absatz 2 Buchstabe e KAG abgeschlossen hat; oder
+- c. die Fondsleitung oder die Fondsgesellschaft sowie der Vermögensverwalter der kollektiven Anlage und die Verwahrstelle der Aufsicht der FINMA oder einer ausländischen Aufsichtsbehörde unterstehen, mit der die FINMA eine Vereinbarung nach Artikel 120 Absatz 2 Buchstabe e KAG abgeschlossen hat.[^54]
+
+<sup>3ter</sup> Die Stiftung muss die Anleger bei Anlagen nach Absatz 3 Buchstabe c oder Absatz 3<sup>bis</sup> Buchstabe c über die mit dieser Investition verbundenen Risiken schriftlich informieren.[^55]
 
 <sup>4</sup> Die Anlage in kollektiven Anlagen darf die Einhaltung der Anlagerichtlinien und die Wahrung der Führungsverantwortung nicht beeinträchtigen.
 
 ###### Art. 31 Effektenleihe und Pensionsgeschäfte (Art. 53k Bst. d BVG)
 
-<sup>1</sup> Für die Effektenleihe und Pensionsgeschäfte gelten das Kollektivanlagengesetz vom 23. Juni 2006[^53] und seine Ausführungsbestimmungen sinngemäss. Die Beschränkung nach Artikel 26 Absatz 4 ist nicht anwendbar.
+<sup>1</sup> Für die Effektenleihe und Pensionsgeschäfte gelten das Kollektivanlagengesetz vom 23. Juni 2006[^56] und seine Ausführungsbestimmungen sinngemäss. Die Beschränkung nach Artikel 26 Absatz 4 ist nicht anwendbar.
 
 <sup>2</sup> Pensionsgeschäfte, bei denen eine Anlagestiftung als Pensionsgeberin handelt, sind unzulässig.
 
@@ -435,8 +444,8 @@ Der Anteil einer kollektiven Anlage ist auf höchstens 20 Prozent des Vermögens
 Sie sind nur zulässig bei:
 
 - a. Immobilien-Anlagegruppen;
-- a<sup>bis</sup>.[^54] Infrastruktur-Anlagegruppen;
-- b.[^55] Anlagegruppen in den Bereichen Private Debt Schweiz, Private Equity Schweiz oder alternative Anlagen, sofern die Notwendigkeit einer Tochtergesellschaft mit Anlagecharakter im Rahmen des Vorprüfungsverfahrens schlüssig dargelegt wird.
+- a<sup>bis</sup>.[^57] Infrastruktur-Anlagegruppen;
+- b.[^58] Anlagegruppen in den Bereichen Private Debt Schweiz, Private Equity Schweiz oder alternative Anlagen, sofern die Notwendigkeit einer Tochtergesellschaft mit Anlagecharakter im Rahmen des Vorprüfungsverfahrens schlüssig dargelegt wird.
 
 <sup>3</sup> Die Anlagerichtlinien regeln die Zulässigkeit und Beschränkungen solcher Beteiligungen.
 
@@ -471,14 +480,14 @@ Kapitalzusagen der Stiftung müssen jederzeit durch verbindliche Kapitalzusagen 
 Die Stiftung veröffentlicht innerhalb von vier Monaten nach Abschluss des Geschäftsjahres einen Jahresbericht, der zumindest die folgenden Angaben enthält:
 
 - a. Organe der Stiftung;
-- b.[^56] Namen und Funktionen der Expertinnen und Experten, einschliesslich der Schätzungsexpertinnen und -experten (Art. 11), der Anlageberaterinnen und -berater sowie der Vermögensverwalterinnen und Vermögensverwalter;
+- b.[^59] Namen und Funktionen der Expertinnen und Experten, einschliesslich der Schätzungsexpertinnen und -experten (Art. 11), der Anlageberaterinnen und -berater sowie der Vermögensverwalterinnen und Vermögensverwalter;
 - c. Jahresrechnung nach den Artikeln 38–41;
 - d. Bericht der Revisionsstelle;
 - e. Anzahl der ausgegebenen Ansprüche pro Anlagegruppe;
 - f. wichtige Ereignisse, Geschäfte und Beschlüsse der Stiftung und der Tochtergesellschaften;
 - g. Hinweise auf Prospekte;
-- h.[^57] Überschreitungen der Begrenzungen von Forderungen gegenüber einzelnen Schuldnern und von einzelnen Gesellschaftsbeteiligungen durch Anlagegruppen nach Artikel 26*a* Absatz 1;
-- i.[^58] Überschreitungen der Begrenzungen durch gemischte Anlagegruppen nach Artikel 29 Absatz 1 Buchstabe e.
+- h.[^60] Überschreitungen der Begrenzungen von Forderungen gegenüber einzelnen Schuldnern und von einzelnen Gesellschaftsbeteiligungen durch Anlagegruppen nach Artikel 26*a* Absatz 1;
+- i.[^61] Überschreitungen der Begrenzungen durch gemischte Anlagegruppen nach Artikel 29 Absatz 1 Buchstabe e.
 
 <sup>3</sup> Die Aufsichtsbehörde kann im Interesse der Anleger zusätzliche Angaben verlangen.
 
@@ -494,7 +503,7 @@ Die Stiftung veröffentlicht innerhalb von vier Monaten nach Abschluss des Gesch
 
 <sup>1</sup> Publikationen müssen in geeigneter Form veröffentlicht werden. Die Aufsichtsbehörde kann Auflagen machen.
 
-<sup>2</sup> Bei Anlagegruppen in den Bereichen Immobilien, Infrastrukturen, Private Debt Schweiz, Private Equity Schweiz, alternative Anlagen oder hochverzinsliche Obligationen sowie in Fällen nach Artikel 21 Absatz 2 muss die Stiftung einen Prospekt veröffentlichen.[^59] Bei neuen Anlagegruppen muss der Prospekt vor der Eröffnung der Zeichnungsfrist veröffentlicht werden. Änderungen des Prospekts sind ebenfalls zu veröffentlichen.[^60]
+<sup>2</sup> Bei Anlagegruppen in den Bereichen Immobilien, Infrastrukturen, Private Debt Schweiz, Private Equity Schweiz, alternative Anlagen oder hochverzinsliche Obligationen sowie in Fällen nach Artikel 21 Absatz 2 muss die Stiftung einen Prospekt veröffentlichen.[^62] Bei neuen Anlagegruppen muss der Prospekt vor der Eröffnung der Zeichnungsfrist veröffentlicht werden. Änderungen des Prospekts sind ebenfalls zu veröffentlichen.[^63]
 
 <sup>3</sup> Die Aufsichtsbehörde kann zum Prospekt Auflagen machen und für weitere Anlagegruppen mit erhöhten Risiken oder einem komplexen Anlage- oder Organisationskonzept die Veröffentlichung eines Prospekts anordnen. Eine nachträgliche Anordnung ist innerhalb dreier Monate zu befolgen.
 
@@ -506,7 +515,7 @@ Die Stiftung veröffentlicht innerhalb von vier Monaten nach Abschluss des Gesch
 
 ###### Art. 38 Allgemeine Bestimmungen (Art. 65a Abs. 5, 53k Bst. d und 71 Abs. 1 BVG)
 
-<sup>1</sup> Für die Anlagestiftungen gilt Artikel 47 BVV 2[^61] über die Ordnungsmässigkeit der Buchführung und Rechnungslegung.
+<sup>1</sup> Für die Anlagestiftungen gilt Artikel 47 BVV 2[^64] über die Ordnungsmässigkeit der Buchführung und Rechnungslegung.
 
 <sup>2</sup> Für das Stammvermögen und für die einzelnen Anlagegruppen ist gesondert Buch zu führen.
 
@@ -538,9 +547,9 @@ Tochtergesellschaften im Stammvermögen, Beteiligungen im Stammvermögen nach Ar
 
 <sup>1</sup> Das Nettovermögen einer Anlagegruppe besteht im Wert der einzelnen Aktiven, zuzüglich allfälliger Marchzinsen, vermindert um allfällige Verbindlichkeiten. Bei Immobilienanlagen werden die bei der Veräusserung der Grundstücke wahrscheinlich anfallenden Steuern abgezogen.
 
-<sup>2</sup> Für die Bewertung von Aktiven und Passiven der Stiftungen ist Artikel 48 erster Satz BVV 2[^62] anwendbar. Für die Bewertung der Anlagen kann die Aufsichtsbehörde Kriterien vorgeben sowie die Artikel 84 und 85 der Kollektivanlagenverordnung-FINMA vom 27. August 2014[^63] als massgeblich erklären.[^64]
+<sup>2</sup> Für die Bewertung von Aktiven und Passiven der Stiftungen ist Artikel 48 erster Satz BVV 2[^65] anwendbar. Für die Bewertung der Anlagen kann die Aufsichtsbehörde Kriterien vorgeben sowie die Artikel 84 und 85 der Kollektivanlagenverordnung-FINMA vom 27. August 2014[^66] als massgeblich erklären.[^67]
 
-<sup>3</sup> Bei Direktanlagen in Immobilien ist in den Stiftungssatzungen die Schätzungsmethode vorzuschreiben. Bewertungen von Auslandimmobilien sind nach anerkannten internationalen Standards vorzunehmen. Die Stiftung lässt den Verkehrswert von Grundstücken einmal jährlich durch die Experten und Expertinnen nach Artikel 11 schätzen. Ohne sichtbare wesentliche Änderungen kann dieser Wert für die Stichtage nach Absatz 6 übernommen werden. Artikel 93 Absätze 2 und 4 KKV[^65] gilt sinngemäss.
+<sup>3</sup> Bei Direktanlagen in Immobilien ist in den Stiftungssatzungen die Schätzungsmethode vorzuschreiben. Bewertungen von Auslandimmobilien sind nach anerkannten internationalen Standards vorzunehmen. Die Stiftung lässt den Verkehrswert von Grundstücken einmal jährlich durch die Experten und Expertinnen nach Artikel 11 schätzen. Ohne sichtbare wesentliche Änderungen kann dieser Wert für die Stichtage nach Absatz 6 übernommen werden. Artikel 93 Absätze 2 und 4 KKV[^68] gilt sinngemäss.
 
 <sup>4</sup> Bei Sacheinlagen muss der Preis der Immobilie durch eine Person nach Artikel 11 Absatz 1 nach der in den Satzungen vorgeschriebenen Schätzungsmethode bewertet werden. Die Bewertung muss durch eine zweite Person nach Artikel 11 Absatz 3 überprüft werden, die von der ersten Person und der Stiftung unabhängig ist. Im Übrigen gilt bei Erwerb oder Veräusserung von Grundstücken für die Bewertung Artikel 92 KKV sinngemäss.
 
@@ -552,7 +561,7 @@ Tochtergesellschaften im Stammvermögen, Beteiligungen im Stammvermögen nach Ar
 
 ###### Art. 42 Aufhebung der Stiftung (Art. 53k Bst. c BVG)
 
-<sup>1</sup> Die Aufhebung der Stiftung richtet sich nach den Artikeln 88 und 89 des Zivilgesetzbuchs[^66]. Sie wird durch die Aufsichtsbehörde verfügt.
+<sup>1</sup> Die Aufhebung der Stiftung richtet sich nach den Artikeln 88 und 89 des Zivilgesetzbuchs[^69]. Sie wird durch die Aufsichtsbehörde verfügt.
 
 <sup>2</sup> Das Anlagevermögen wird bei der Liquidation den Anlegern entsprechend ihren Ansprüchen verteilt.
 
@@ -570,13 +579,13 @@ Tochtergesellschaften im Stammvermögen, Beteiligungen im Stammvermögen nach Ar
 
 Bestehende Anlagestiftungen müssen ihre Stiftungssatzungen bis zum 31. Dezember 2013 an diese Verordnung anpassen.
 
-###### Art. 44a[^67] Übergangsbestimmungen zur Änderung vom 6. Juni 2014
+###### Art. 44a[^70] Übergangsbestimmungen zur Änderung vom 6. Juni 2014
 
 <sup>1</sup> Bestehende Anlagestiftungen müssen die Anlage des Vermögens sowie ihre Stiftungssatzungen bis zum 31. Dezember 2014 der Änderung vom 6. Juni 2014 dieser Verordnung anpassen.
 
 <sup>2</sup> Die erstmalige Prüfung nach den neuen Bestimmungen erfolgt für das Rechnungsjahr 2015.
 
-###### Art. 44b[^68] Übergangsbestimmungen zur Änderung vom 21. Juni 2019
+###### Art. 44b[^71] Übergangsbestimmungen zur Änderung vom 21. Juni 2019
 
 <sup>1</sup> Bestehende Anlagestiftungen müssen ihre Stiftungssatzungen innerhalb von zwei Jahren ab Inkrafttreten der Änderung vom 21. Juni 2019 an die geänderten Bestimmungen anpassen.
 
@@ -634,23 +643,26 @@ Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 [^46]: Fassung gemäss Ziff. I der V vom 21. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2221).
 [^47]: Eingefügt durch Ziff. I der V vom 21. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2221).
 [^48]: Eingefügt durch Ziff. I der V vom 21. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2221).
-[^49]: SR 831.441.1
-[^50]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 17. Nov. 2022, in Kraft seit 1. Jan. 2022 (AS 2021 793).
-[^51]: SR 951.31
-[^52]: Eingefügt durch Ziff. I der V vom 21. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2221).
-[^53]: SR 951.31
-[^54]: Eingefügt durch Ziff. I 4 der V vom 26. Aug. 2020 über Änderungen in der beruflichen Vorsorge, in Kraft seit 1. Okt. 2020 (AS 2020 3755).
-[^55]: Fassung gemäss Ziff. I der V vom 17. Nov. 2022, in Kraft seit 1. Jan. 2022 (AS 2021 793).
-[^56]: Fassung gemäss Ziff. I der V vom 21. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2221).
-[^57]: Fassung gemäss Ziff. I der V vom 21. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2221).
-[^58]: Eingefügt durch Ziff. I der V vom 21. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2221).
-[^59]: Fassung gemäss Ziff. I der V vom 17. Nov. 2022, in Kraft seit 1. Jan. 2022 (AS 2021 793).
-[^60]: Fassung gemäss Ziff. I 4 der V vom 26. Aug. 2020 über Änderungen in der beruflichen Vorsorge, in Kraft seit 1. Okt. 2020 (AS 2020 3755).
-[^61]: SR 831.441.1
-[^62]: SR 831.441.1
-[^63]: SR 951.312
-[^64]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 21. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2221).
-[^65]: SR 951.311
-[^66]: SR 210
-[^67]: Eingefügt durch Ziff. II der V vom 6. Juni 2014, in Kraft seit 1. Juli 2014 (AS 2014 1585).
-[^68]: Eingefügt durch Ziff. I der V vom 21. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2221).
+[^49]: Fassung gemäss Anhang Ziff. 4 der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
+[^50]: SR 831.441.1
+[^51]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 17. Nov. 2022, in Kraft seit 1. Jan. 2022 (AS 2021 793).
+[^52]: SR 951.31
+[^53]: Fassung gemäss Anhang Ziff. 4 der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
+[^54]: Eingefügt durch Ziff. I der V vom 21. Juni 2019 (AS 2019 2221). Fassung gemäss Anhang Ziff. 4 der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
+[^55]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
+[^56]: SR 951.31
+[^57]: Eingefügt durch Ziff. I 4 der V vom 26. Aug. 2020 über Änderungen in der beruflichen Vorsorge, in Kraft seit 1. Okt. 2020 (AS 2020 3755).
+[^58]: Fassung gemäss Ziff. I der V vom 17. Nov. 2022, in Kraft seit 1. Jan. 2022 (AS 2021 793).
+[^59]: Fassung gemäss Ziff. I der V vom 21. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2221).
+[^60]: Fassung gemäss Ziff. I der V vom 21. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2221).
+[^61]: Eingefügt durch Ziff. I der V vom 21. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2221).
+[^62]: Fassung gemäss Ziff. I der V vom 17. Nov. 2022, in Kraft seit 1. Jan. 2022 (AS 2021 793).
+[^63]: Fassung gemäss Ziff. I 4 der V vom 26. Aug. 2020 über Änderungen in der beruflichen Vorsorge, in Kraft seit 1. Okt. 2020 (AS 2020 3755).
+[^64]: SR 831.441.1
+[^65]: SR 831.441.1
+[^66]: SR 951.312
+[^67]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 21. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2221).
+[^68]: SR 951.311
+[^69]: SR 210
+[^70]: Eingefügt durch Ziff. II der V vom 6. Juni 2014, in Kraft seit 1. Juli 2014 (AS 2014 1585).
+[^71]: Eingefügt durch Ziff. I der V vom 21. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2221).

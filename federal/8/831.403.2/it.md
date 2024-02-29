@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/459"
 title: "Ordinanza del 22 giugno 2011 sulle fondazioni d'investimento (OFond)"
 short: "OFond"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/459/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2011-459-20220101-it-xml-6.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/459/20240301/it/xml/fedlex-data-admin-ch-eli-cc-2011-459-20240301-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle fondazioni d’investimento
 
 (OFond)
 
-del 10 e 22 giugno 2011 (Stato 1° gennaio 2022)
+del 10 e 22 giugno 2011 (Stato 1° marzo 2024)
 
 Il Consiglio federale svizzero,
 
@@ -400,29 +400,38 @@ Ai gruppi d’investimento misti si applicano i principi seguenti:[^46]
 Gli investimenti alternativi sono autorizzati mediante:
 
 - a. i gruppi d’investimento secondo l’articolo 28;
-- b. gli investimenti collettivi assoggettati alla vigilanza della FINMA o a un’autorità di vigilanza straniera equivalente oppure autorizzati dalla FINMA alla distribuzione in Svizzera;
+- b.[^49] gli investimenti collettivi secondo l’articolo 30;
 - c. i certificati e i prodotti strutturati, sempre che si basino su un ampio indice nel settore degli investimenti alternativi.
 
 ###### Art. 30 Investimenti collettivi (art. 53k lett. d LPP)
 
-<sup>1</sup> Il patrimonio d’investimento può essere collocato soltanto in investimenti collettivi diversificati in modo appropriato secondo l’articolo 56 capoverso 2 OPP 2[^49] e assoggettati ad adeguati obblighi d’informazione. In singoli casi motivati l’autorità di vigilanza può, in virtù dell’articolo 26 capoverso 9, concedere deroghe a gruppi d’investimento che operano nei settori degli immobili all’estero, delle infrastrutture, del *private debt* Svizzera, del *private equity* Svizzera o degli investimenti alternativi.[^50]
+<sup>1</sup> Il patrimonio d’investimento può essere collocato soltanto in investimenti collettivi diversificati in modo appropriato secondo l’articolo 56 capoverso 2 OPP 2[^50] e assoggettati ad adeguati obblighi d’informazione. In singoli casi motivati l’autorità di vigilanza può, in virtù dell’articolo 26 capoverso 9, concedere deroghe a gruppi d’investimento che operano nei settori degli immobili all’estero, delle infrastrutture, del *private debt* Svizzera, del *private equity* Svizzera o degli investimenti alternativi.[^51]
 
 <sup>2</sup> Non sono ammessi gli investimenti collettivi che comportano per l’investitore obblighi di effettuare versamenti suppletivi o di fornire garanzie.
 
 <sup>3</sup>
 
-La quota di un investimento collettivo non può eccedere il 20 per cento del patrimonio del gruppo d’investimento, salvo se l’investimento collettivo:
+Il patrimonio d’investimento può essere collocato in investimenti collettivi svizzeri, se l’investimento collettivo:
 
-- a. è assoggettato alla vigilanza della FINMA o è stato autorizzato da quest’ultima alla distribuzione in Svizzera;
-- b. è stato lanciato da fondazioni d’investimento svizzere.
+- a. è assoggettato alla vigilanza della FINMA;
+- b. è stato lanciato da fondazioni d’investimento svizzere; o
+- c. è un fondo riservato a investitori qualificati (L-QIF) secondo la legge del 23 giugno 2006[^52] sugli investimenti collettivi (LICol).[^53]
 
-<sup>3bis</sup> La quota di un investimento collettivo estero può eccedere il 20 per cento del patrimonio del gruppo d’investimento, se questo investimento è stato autorizzato da un’autorità di vigilanza estera con cui la FINMA ha concluso un accordo ai sensi dell’articolo 120 capoverso 2 lettera e della legge del 23 giugno 2006[^51] sugli investimenti collettivi.[^52]
+<sup>3bis</sup>
+
+La quota di un investimento collettivo estero deve essere limitata a un massimo del 20 per cento del patrimonio del gruppo d’investimento; può eccedere il 20 per cento del patrimonio del gruppo d’investimento se:
+
+- a. l’investimento collettivo è stato approvato dalla FINMA conformemente all’articolo 120 capoverso 1 LICol;
+- b. l’investimento collettivo è assoggettato alla vigilanza di un’autorità di vigilanza estera con cui la FINMA ha concluso un accordo ai sensi dell’articolo 120 capoverso 2 lettera e LICol; o
+- c. la direzione del fondo o la società del fondo nonché l’amministratore di patrimoni dell’investimento collettivo e l’ente di custodia sono assoggettati alla vigilanza della FINMA o di un’autorità di vigilanza estera con cui la FINMA ha concluso un accordo ai sensi dell’articolo 120 capoverso 2 lettera e LICol.[^54]
+
+<sup>3ter</sup> Nel caso di investimenti secondo il capoverso 3 lettera c o 3<sup>bis</sup> lettera c, la fondazione deve informare gli investitori, per scritto, sui rischi legati a questo investimento.[^55]
 
 <sup>4</sup> Il ricorso a investimenti collettivi non può pregiudicare il rispetto delle direttive di investimento né la salvaguardia della responsabilità gestionale.
 
 ###### Art. 31 Prestiti di valori mobiliari e operazioni di pensione (art. 53k lett. d LPP)
 
-<sup>1</sup> La legge del 23 giugno 2006[^53] sugli investimenti collettivi e le relative disposizioni d’esecuzione si applicano per analogia ai prestiti di valori mobiliari e alle operazioni di pensione. Il limite di cui all’articolo 26 capoverso 4 non è applicabile.
+<sup>1</sup> La legge del 23 giugno 2006[^56] sugli investimenti collettivi e le relative disposizioni d’esecuzione si applicano per analogia ai prestiti di valori mobiliari e alle operazioni di pensione. Il limite di cui all’articolo 26 capoverso 4 non è applicabile.
 
 <sup>2</sup> Le operazioni di pensione in cui una fondazione d’investimento agisce quale cedente non sono autorizzate.
 
@@ -435,8 +444,8 @@ La quota di un investimento collettivo non può eccedere il 20 per cento del pat
 Esse sono ammesse esclusivamente:
 
 - a. nei gruppi d’investimento immobiliare;
-- a<sup>bis</sup>.[^54] nei gruppi d’investimento operanti nel settore delle infrastrutture;
-- b.[^55] nei gruppi d’investimento operanti nei settori del *private debt* Svizzera, del *private equity* Svizzera o degli investimenti alternativi, se la necessità di una filiale avente carattere d’investimento è comprovata nell’ambito della procedura d’esame preliminare.
+- a<sup>bis</sup>.[^57] nei gruppi d’investimento operanti nel settore delle infrastrutture;
+- b.[^58] nei gruppi d’investimento operanti nei settori del *private debt* Svizzera, del *private equity* Svizzera o degli investimenti alternativi, se la necessità di una filiale avente carattere d’investimento è comprovata nell’ambito della procedura d’esame preliminare.
 
 <sup>3</sup> Le direttive di investimento disciplinano l’ammissibilità e i limiti di tali partecipazioni.
 
@@ -471,14 +480,14 @@ Gli impegni all’investimento della fondazione devono essere coperti in ogni te
 Entro quattro mesi dalla chiusura dell’esercizio, la fondazione pubblica un rapporto annuale comprendente almeno le informazioni seguenti:
 
 - a. gli organi della fondazione;
-- b.[^56] il nome e la funzione dei periti, compresi i periti incaricati delle stime (art. 11), dei consulenti in investimenti e degli amministratori di patrimoni;
+- b.[^59] il nome e la funzione dei periti, compresi i periti incaricati delle stime (art. 11), dei consulenti in investimenti e degli amministratori di patrimoni;
 - c. il conto annuale, conformemente agli articoli 38–41;
 - d. il rapporto dell’ufficio di revisione;
 - e. il numero dei diritti emessi per ciascun gruppo d’investimento;
 - f. eventi, affari e decisioni importanti della fondazione e delle filiali;
 - g. il rinvio a prospetti;
-- h.[^57] i superamenti del limite previsto per i crediti nei confronti del singolo debitore e di quello per partecipazioni a società da parte di gruppi d’investimento secondo l’articolo 26*a* capoverso 1;
-- i.[^58] i superamenti dei limiti da parte di gruppi d’investimento misti secondo l’articolo 29 capoverso 1 lettera e.
+- h.[^60] i superamenti del limite previsto per i crediti nei confronti del singolo debitore e di quello per partecipazioni a società da parte di gruppi d’investimento secondo l’articolo 26*a* capoverso 1;
+- i.[^61] i superamenti dei limiti da parte di gruppi d’investimento misti secondo l’articolo 29 capoverso 1 lettera e.
 
 <sup>3</sup> L’autorità di vigilanza può esigere la pubblicazione di ulteriori informazioni nell’interesse degli investitori.
 
@@ -494,7 +503,7 @@ Entro quattro mesi dalla chiusura dell’esercizio, la fondazione pubblica un ra
 
 <sup>1</sup> Le pubblicazioni devono essere presentate in una forma appropriata. L’autorità di vigilanza può porre condizioni al riguardo.
 
-<sup>2</sup> Per i gruppi d’investimento che operano nei settori degli immobili, delle infrastrutture, del *private debt* Svizzera, del *private equity* Svizzera, degli investimenti alternativi o delle obbligazioni ad alto rendimento, nonché nei casi di cui all’articolo 21 capoverso 2, la fondazione deve pubblicare un prospetto.[^59] Nel caso dei gruppi d’investimento di nuova costituzione il prospetto deve essere pubblicato prima dell’apertura della fase di sottoscrizione. Le modifiche del prospetto devono parimenti essere pubblicate.[^60]
+<sup>2</sup> Per i gruppi d’investimento che operano nei settori degli immobili, delle infrastrutture, del *private debt* Svizzera, del *private equity* Svizzera, degli investimenti alternativi o delle obbligazioni ad alto rendimento, nonché nei casi di cui all’articolo 21 capoverso 2, la fondazione deve pubblicare un prospetto.[^62] Nel caso dei gruppi d’investimento di nuova costituzione il prospetto deve essere pubblicato prima dell’apertura della fase di sottoscrizione. Le modifiche del prospetto devono parimenti essere pubblicate.[^63]
 
 <sup>3</sup> L’autorità di vigilanza può porre condizioni riguardo al prospetto ed esigere la pubblicazione dello stesso per altri gruppi d’investimento che comportano rischi elevati o dispongono di un piano d’investimento o organizzativo complesso. A eventuali istruzioni successive dell’autorità di vigilanza va dato seguito entro tre mesi.
 
@@ -506,7 +515,7 @@ Entro quattro mesi dalla chiusura dell’esercizio, la fondazione pubblica un ra
 
 ###### Art. 38 Disposizioni generali (art. 65a cpv. 5, 53k lett. d e 71 cpv. 1 LPP)
 
-<sup>1</sup> Alle fondazioni d’investimento si applicano le norme sulla contabilità e sul rendiconto di cui all’articolo 47 OPP 2[^61].
+<sup>1</sup> Alle fondazioni d’investimento si applicano le norme sulla contabilità e sul rendiconto di cui all’articolo 47 OPP 2[^64].
 
 <sup>2</sup> Per il patrimonio di base e per ciascun gruppo d’investimento va tenuta una contabilità separata.
 
@@ -538,9 +547,9 @@ Le filiali nel patrimonio di base, le partecipazioni al patrimonio di base secon
 
 <sup>1</sup> Il patrimonio netto di un gruppo d’investimento si compone del valore dei singoli attivi e degli eventuali interessi decorsi, al netto degli eventuali impegni. Nel caso degli investimenti immobiliari, sono dedotte le imposte che dovranno verosimilmente essere pagate al momento dell’alienazione dei beni fondiari.
 
-<sup>2</sup> L’articolo 48 primo periodo OPP 2[^62] è applicabile alla valutazione di attivi e passivi delle fondazioni. In materia di valutazione degli investimenti, l’autorità di vigilanza può prescrivere criteri e dichiarare determinanti gli articoli 84 e 85 dell’ordinanza FINMA del 27 agosto 2014[^63] sugli investimenti collettivi.[^64]
+<sup>2</sup> L’articolo 48 primo periodo OPP 2[^65] è applicabile alla valutazione di attivi e passivi delle fondazioni. In materia di valutazione degli investimenti, l’autorità di vigilanza può prescrivere criteri e dichiarare determinanti gli articoli 84 e 85 dell’ordinanza FINMA del 27 agosto 2014[^66] sugli investimenti collettivi.[^67]
 
-<sup>3</sup> Se si operano investimenti diretti in immobili, gli statuti devono indicarne il metodo di valutazione. La valutazione degli immobili all’estero deve conformarsi a standard internazionali riconosciuti. Una volta all’anno la fondazione fa stimare il valore venale dei beni fondiari dai periti di cui all’articolo 11. In assenza di palesi variazioni sostanziali, tale valore può essere ripreso per le date di riferimento di cui al capoverso 6. L’articolo 93 capoversi 2 e 4 OICol[^65] si applica per analogia.
+<sup>3</sup> Se si operano investimenti diretti in immobili, gli statuti devono indicarne il metodo di valutazione. La valutazione degli immobili all’estero deve conformarsi a standard internazionali riconosciuti. Una volta all’anno la fondazione fa stimare il valore venale dei beni fondiari dai periti di cui all’articolo 11. In assenza di palesi variazioni sostanziali, tale valore può essere ripreso per le date di riferimento di cui al capoverso 6. L’articolo 93 capoversi 2 e 4 OICol[^68] si applica per analogia.
 
 <sup>4</sup> In caso di conferimenti in natura, una delle persone di cui all’articolo 11 capoverso 1 deve stimare il prezzo degli immobili secondo il metodo di valutazione previsto negli atti regolatori della fondazione. Una seconda persona indipendente dalla prima e dalla fondazione (art. 11 cpv. 3) verifica la valutazione. Per il rimanente, l’articolo 92 OICol si applica per analogia alla valutazione in caso di acquisto o di alienazione di beni fondiari.
 
@@ -552,7 +561,7 @@ Le filiali nel patrimonio di base, le partecipazioni al patrimonio di base secon
 
 ###### Art. 42 Scioglimento della fondazione (art. 53k lett. c LPP)
 
-<sup>1</sup> Lo scioglimento della fondazione è retto dagli articoli 88 e 89 del Codice civile[^66]. Esso è disposto dall’autorità di vigilanza.
+<sup>1</sup> Lo scioglimento della fondazione è retto dagli articoli 88 e 89 del Codice civile[^69]. Esso è disposto dall’autorità di vigilanza.
 
 <sup>2</sup> Alla liquidazione, il patrimonio d’investimento è ripartito tra gli investitori in ragione dei diritti da essi detenuti.
 
@@ -570,13 +579,13 @@ Le filiali nel patrimonio di base, le partecipazioni al patrimonio di base secon
 
 Le fondazioni d’investimento esistenti devono adeguare i loro statuti alla presente ordinanza entro il 31 dicembre 2013.
 
-###### Art. 44a[^67] Disposizioni transitorie della modifica del 6 giugno 2014
+###### Art. 44a[^70] Disposizioni transitorie della modifica del 6 giugno 2014
 
 <sup>1</sup> Le fondazioni d’investimento esistenti devono adeguare l’investimento del patrimonio e i loro statuti alla modifica della presente ordinanza del 6 giugno 2014 entro il 31 dicembre 2014.
 
 <sup>2</sup> La prima verifica secondo le nuove disposizioni è effettuata per l’esercizio 2015.
 
-###### Art. 44b[^68] Disposizioni transitorie della modifica del 21 giugno 2019
+###### Art. 44b[^71] Disposizioni transitorie della modifica del 21 giugno 2019
 
 <sup>1</sup> Le fondazioni d’investimento esistenti devono adeguare i loro atti regolatori alle nuove disposizioni entro due anni dall’entrata in vigore della modifica del 21 giugno 2019.
 
@@ -634,23 +643,26 @@ La presente ordinanza entra in vigore il 1° gennaio 2012.
 [^46]: Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
 [^47]: Introdotta dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
 [^48]: Introdotta dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
-[^49]: RS 831.441.1
-[^50]: Nuovo testo del per. giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 793).
-[^51]: RS 951.31
-[^52]: Introdotto dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
-[^53]: RS 951.31
-[^54]: Introdotta dal n. I 4 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° ott. 2020 (RU 2020 3755).
-[^55]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 793).
-[^56]: Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
-[^57]: Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
-[^58]: Introdotta dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
-[^59]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 793).
-[^60]: Nuovo testo giusta il n. I 4 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° ott. 2020 (RU 2020 3755).
-[^61]: RS 831.441.1
-[^62]: RS 831.441.1
-[^63]: RS 951.312
-[^64]: Nuovo testo del per. giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
-[^65]: RS 951.311
-[^66]: RS 210
-[^67]: Introdotto dal n. II dell’O del 6 giu. 2014 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° lug. 2014 (RU 2014 1585).
-[^68]: Introdotto dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
+[^49]: Nuovo testo giusta l’all. n. 4 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^50]: RS 831.441.1
+[^51]: Nuovo testo del per. giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 793).
+[^52]: RS 951.31
+[^53]: Nuovo testo giusta l’all. n. 4 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^54]: Introdotto dal n. I dell’O del 21 giu. 2019 (RU 2019 2221). Nuovo testo giusta l’all. n. 4 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^55]: Introdotto dall’all. n. 4 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^56]: RS 951.31
+[^57]: Introdotta dal n. I 4 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° ott. 2020 (RU 2020 3755).
+[^58]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 793).
+[^59]: Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
+[^60]: Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
+[^61]: Introdotta dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
+[^62]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 793).
+[^63]: Nuovo testo giusta il n. I 4 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° ott. 2020 (RU 2020 3755).
+[^64]: RS 831.441.1
+[^65]: RS 831.441.1
+[^66]: RS 951.312
+[^67]: Nuovo testo del per. giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
+[^68]: RS 951.311
+[^69]: RS 210
+[^70]: Introdotto dal n. II dell’O del 6 giu. 2014 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° lug. 2014 (RU 2014 1585).
+[^71]: Introdotto dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).

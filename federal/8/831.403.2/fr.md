@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/459"
 title: "Ordonnance du 22 juin 2011 sur les fondations de placement (OFP)"
 short: "OFP"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/459/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-459-20220101-fr-xml-6.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/459/20240301/fr/xml/fedlex-data-admin-ch-eli-cc-2011-459-20240301-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les fondations de placement
 
 (OFP)
 
-des 10 et 22 juin 2011 (État le 1<sup>er</sup> janvier 2022)
+des 10 et 22 juin 2011 (État le 1<sup>er</sup> mars 2024)
 
 Le Conseil fédéral suisse,
 
@@ -400,29 +400,38 @@ Les principes suivants s’appliquent pour les groupes de placements mixtes:[^46
 Les placements alternatifs sont autorisés au moyen:
 
 - a. de groupes de placements au sens de l’art. 28;
-- b. de placements collectifs soumis à la surveillance de la FINMA ou d’une autorité de surveillance étrangère comparable, ou autorisés à la vente en Suisse par la FINMA;
+- b.[^49] de placements collectifs au sens de l’art. 30;
 - c. de certificats et de produits structurés, à condition qu’ils s’opèrent en fonction d’un large indice du domaine des placements alternatifs.
 
 ###### Art. 30 Placements collectifs (art. 53k, let. d, LPP)
 
-<sup>1</sup> La fortune de placement ne peut être placée que dans des placements collectifs selon l’art. 56, al. 2, OPP 2[^49] soumis à un devoir suffisamment étendu d’information et de renseignement. Dans des cas fondés, l’autorité de surveillance peut, en vertu de l’art. 26, al. 9, autoriser des dérogations pour les groupes de placements dans les domaines des biens immobiliers à l’étranger, des infrastructures, *private debt* Suisse, *private equity* Suisse ou des placements alternatifs.[^50]
+<sup>1</sup> La fortune de placement ne peut être placée que dans des placements collectifs selon l’art. 56, al. 2, OPP 2[^50] soumis à un devoir suffisamment étendu d’information et de renseignement. Dans des cas fondés, l’autorité de surveillance peut, en vertu de l’art. 26, al. 9, autoriser des dérogations pour les groupes de placements dans les domaines des biens immobiliers à l’étranger, des infrastructures, *private debt* Suisse, *private equity* Suisse ou des placements alternatifs.[^51]
 
 <sup>2</sup> Les placements collectifs obligeant l’investisseur à effectuer des versements supplémentaires ou à donner des garanties ne sont pas autorisés.
 
 <sup>3</sup>
 
-La part d’un placement collectif est limitée à 20 % au maximum de la fortune du groupe de placements, pour autant que le placement collectif:
+La fortune de placement peut être placée dans des placements collectifs suisses si le placement collectif:
 
-- a. n’est pas soumis à la surveillance de la FINMA ou autorisé par celle-ci à la vente en Suisse;
-- b. n’a pas été lancé par des fondations de placement suisses.
+- a. est soumis à la surveillance de la FINMA;
+- b. a été lancé par des fondations de placement suisse, ou
+- c. est un *Limited Qualified Investor Fund* au sens de la loi du 23 juin 2006 sur les placements collectifs (LPCC)[^52].[^53]
 
-<sup>3bis</sup> La part d’un placement collectif étranger peut dépasser 20 % de la fortune du groupe de placements si ce placement est autorisé par une autorité de surveillance étrangère avec laquelle la FINMA a conclu une convention en vertu de l’art. 120, al. 2, let. e, de la loi du 23 juin 2006 sur les placements collectifs[^51].[^52]
+<sup>3bis</sup>
+
+La part d’un placement collectif étranger doit être limitée à 20 % de la fortune du groupe de placements; elle peut dépasser 20 % de la fortune si:
+
+- a. le placement collectif a été approuvé par la FINMA conformément à l’art. 120, al. 1, LPCC;
+- b. le placement collectif est soumis à la surveillance d’une autorité de surveillance étrangère avec laquelle la FINMA a conclu une convention en vertu de l’art. 120, al. 2, let. e, LPCC, ou
+- c. la direction du fonds ou la société de fonds ainsi que le gestionnaire du placement collectif et le dépositaire sont soumis à la surveillance de la FINMA ou d’une autorité de surveillance étrangère avec laquelle la FINMA a conclu une convention en vertu de l’art. 120, al. 2, let. e, LPCC.[^54]
+
+<sup>3ter</sup> En cas de placement selon l’al. 3, let. c, ou l’al. 3<sup>bis</sup>, let c, la fondation doit informer les investisseurs des risques liés à cet investissement en la forme écrite.[^55]
 
 <sup>4</sup> Le placement dans des placements collectifs ne peut pas porter atteinte au respect des directives de placement et de la responsabilité de direction.
 
 ###### Art. 31 Prêt de valeurs mobilières et opérations de prise ou de mise en pension (art. 53k, let. d, LPP)
 
-<sup>1</sup> La loi fédérale du 23 juin 2006 sur les placements collectifs[^53] et ses dispositions d’exécution s’appliquent par analogie au prêt de valeurs mobilières et aux opérations de prise ou de mise en pension. La limite de l’art. 26, al. 4, ne s’applique pas.
+<sup>1</sup> La loi fédérale du 23 juin 2006 sur les placements collectifs[^56] et ses dispositions d’exécution s’appliquent par analogie au prêt de valeurs mobilières et aux opérations de prise ou de mise en pension. La limite de l’art. 26, al. 4, ne s’applique pas.
 
 <sup>2</sup> Les opérations de mise en pension dans lesquelles une fondation de placement agit comme cédante ne sont pas autorisées.
 
@@ -435,8 +444,8 @@ La part d’un placement collectif est limitée à 20 % au maximum de la fortune
 Elles ne sont autorisées que dans:
 
 - a. les groupes de placements immobiliers;
-- a<sup>bis</sup>.[^54] les groupes de placements dans les infrastructures;
-- b.[^55] les groupes de placements relevant des domaines *private debt* Suisse, *private equity* Suisse ou des placements alternatifs, à condition que la nécessité d’une filiale à caractère d’investissement soit dûment établie dans le cadre de la procédure d’examen.
+- a<sup>bis</sup>.[^57] les groupes de placements dans les infrastructures;
+- b.[^58] les groupes de placements relevant des domaines *private debt* Suisse, *private equity* Suisse ou des placements alternatifs, à condition que la nécessité d’une filiale à caractère d’investissement soit dûment établie dans le cadre de la procédure d’examen.
 
 <sup>3</sup> Les directives de placement règlent l’admissibilité et les limitations de telles participations.
 
@@ -471,14 +480,14 @@ Les engagements de capital de la fondation doivent être couverts en tout temps 
 La fondation publie, dans les quatre mois qui suivent la clôture de l’exercice, un rapport annuel contenant au moins les informations suivantes:
 
 - a. les organes de la fondation;
-- b.[^56] les noms et les fonctions des experts, y compris des experts chargés des estimations (art. 11), des conseillers en placement et des gestionnaires de fortune;
+- b.[^59] les noms et les fonctions des experts, y compris des experts chargés des estimations (art. 11), des conseillers en placement et des gestionnaires de fortune;
 - c. les comptes annuels au sens des art. 38 à 41;
 - d. le rapport de l’organe de révision;
 - e. le nombre de droits émis pour chaque groupe de placements;
 - f. les principaux événements, affaires et décisions de la fondation et des filiales;
 - g. des renvois aux prospectus;
-- h.[^57] les dépassements des limites fixées pour les créances par débiteur et en matière de participation effectués dans les groupes de placements, conformément à l’art. 26*a*, al. 1;
-- i.[^58] les dépassements des limites de placement effectués dans les groupes de placements mixtes, conformément à l’art. 29, al. 1, let. e.
+- h.[^60] les dépassements des limites fixées pour les créances par débiteur et en matière de participation effectués dans les groupes de placements, conformément à l’art. 26*a*, al. 1;
+- i.[^61] les dépassements des limites de placement effectués dans les groupes de placements mixtes, conformément à l’art. 29, al. 1, let. e.
 
 <sup>3</sup> L’autorité de surveillance peut, dans l’intérêt des investisseurs, exiger des informations complémentaires.
 
@@ -494,7 +503,7 @@ La fondation publie, dans les quatre mois qui suivent la clôture de l’exercic
 
 <sup>1</sup> Les publications paraissent sous une forme appropriée. L’autorité de surveillance peut fixer des conditions à ce sujet.
 
-<sup>2</sup> La fondation publie un prospectus pour les groupes de placements dans les domaines des biens immobiliers, des infrastructures, *private debt* Suisse, *private equity* Suisse, des placements alternatifs ou les groupes de placements contenant des obligations à taux élevés et dans les cas visés à l’art. 21, al. 2.[^59] Pour les nouveaux groupes de placements, le prospectus doit être publié avant l’ouverture de la période de souscription. Les modifications du prospectus doivent également être publiées.[^60]
+<sup>2</sup> La fondation publie un prospectus pour les groupes de placements dans les domaines des biens immobiliers, des infrastructures, *private debt* Suisse, *private equity* Suisse, des placements alternatifs ou les groupes de placements contenant des obligations à taux élevés et dans les cas visés à l’art. 21, al. 2.[^62] Pour les nouveaux groupes de placements, le prospectus doit être publié avant l’ouverture de la période de souscription. Les modifications du prospectus doivent également être publiées.[^63]
 
 <sup>3</sup> L’autorité de surveillance peut fixer des conditions pour l’établissement du prospectus et exiger la publication d’un prospectus pour d’autres groupes de placements présentant un concept de placement ou d’organisation complexe ou des risques plus élevés. La mise en conformité doit avoir lieu dans les trois mois.
 
@@ -506,7 +515,7 @@ La fondation publie, dans les quatre mois qui suivent la clôture de l’exercic
 
 ###### Art. 38 Dispositions générales (art. 65a, al. 5, 53k, let. d, et 71, al. 1, LPP)
 
-<sup>1</sup> L’art. 47 OPP 2[^61] sur la tenue régulière de la comptabilité s’applique aux fondations de placement.
+<sup>1</sup> L’art. 47 OPP 2[^64] sur la tenue régulière de la comptabilité s’applique aux fondations de placement.
 
 <sup>2</sup> Une comptabilité séparée est tenue pour la fortune de base et pour chaque groupe de placements.
 
@@ -538,9 +547,9 @@ Les filiales dans la fortune de base, les participations dans la fortune de base
 
 <sup>1</sup> La fortune nette des groupes de placements est calculée en partant de la valeur des différents actifs augmentée des éventuels intérêts courus, et après soustraction des éventuels engagements. Dans le cas des placements immobiliers, les impôts qui devront probablement être payés lors de la cession des biens-fonds sont déduits.
 
-<sup>2</sup> L’art. 48, 1<sup>re</sup> phrase, OPP 2[^62] s’applique à l’évaluation des actifs et des passifs des fondations. S’agissant de l’évaluation des placements, l’autorité de surveillance peut imposer des critères et déclarer déterminants les art. 84 et 85 de l’ordonnance de la FINMA du 27 août 2014 sur les placements collectifs[^63].[^64]
+<sup>2</sup> L’art. 48, 1<sup>re</sup> phrase, OPP 2[^65] s’applique à l’évaluation des actifs et des passifs des fondations. S’agissant de l’évaluation des placements, l’autorité de surveillance peut imposer des critères et déclarer déterminants les art. 84 et 85 de l’ordonnance de la FINMA du 27 août 2014 sur les placements collectifs[^66].[^67]
 
-<sup>3</sup> S’il existe des placements directs dans l’immobilier, la méthode d’évaluation est prescrite dans les statuts de la fondation. L’évaluation des biens-fonds à l’étranger se conforme à des normes internationales reconnues. La fondation demande une fois par année aux experts au sens de l’art. 11 d’estimer la valeur marchande des biens-fonds. En l’absence de changement notoire, cette valeur peut être reprise pour les dates de références mentionnées à l’al. 6. L’art. 93, al. 2 et 4, OPCC[^65] s’applique par analogie.
+<sup>3</sup> S’il existe des placements directs dans l’immobilier, la méthode d’évaluation est prescrite dans les statuts de la fondation. L’évaluation des biens-fonds à l’étranger se conforme à des normes internationales reconnues. La fondation demande une fois par année aux experts au sens de l’art. 11 d’estimer la valeur marchande des biens-fonds. En l’absence de changement notoire, cette valeur peut être reprise pour les dates de références mentionnées à l’al. 6. L’art. 93, al. 2 et 4, OPCC[^68] s’applique par analogie.
 
 <sup>4</sup> En cas d’apports en nature, une des personnes mentionnées à l’art. 11, al. 1, estime le prix de l’objet selon la méthode prescrite dans les statuts. Une deuxième personne indépendante de la première et de la fondation (art. 11, al. 3), vérifie l’évaluation. Pour le reste, l’art. 92 OPCC s’applique par analogie à l’évaluation en cas d’acquisition ou de cession de biens-fonds.
 
@@ -552,7 +561,7 @@ Les filiales dans la fortune de base, les participations dans la fortune de base
 
 ###### Art. 42 Dissolution de la fondation (art. 53k, let. c, LPP)
 
-<sup>1</sup> La dissolution de la fondation est régie par les art. 88 et 89 du code civil[^66]. Elle est prononcée par l’autorité de surveillance.
+<sup>1</sup> La dissolution de la fondation est régie par les art. 88 et 89 du code civil[^69]. Elle est prononcée par l’autorité de surveillance.
 
 <sup>2</sup> Lors de la liquidation, la fortune de placement est répartie entre les investisseurs à concurrence de leurs droits.
 
@@ -570,13 +579,13 @@ Les filiales dans la fortune de base, les participations dans la fortune de base
 
 Les fondations de placement existantes adaptent leurs statuts à la présente ordonnance d’ici au 31 décembre 2013.
 
-###### Art. 44a[^67] Dispositions transitoires de la modification du 6 juin 2014
+###### Art. 44a[^70] Dispositions transitoires de la modification du 6 juin 2014
 
 <sup>1</sup> Les fondations de placement existantes adaptent le placement de leur fortune et leurs statuts à la modification du 6 juin 2014 de la présente ordonnance d’ici au 31 décembre 2014.
 
 <sup>2</sup> Le premier contrôle selon les nouvelles dispositions porte sur l’exercice comptable 2015.
 
-###### Art. 44b[^68] Dispositions transitoires de la modification du 21 juin 2019
+###### Art. 44b[^71] Dispositions transitoires de la modification du 21 juin 2019
 
 <sup>1</sup> Les fondations de placement existantes adaptent leurs statuts aux nouvelles dispositions dans les deux années qui suivent l’entrée en vigueur de la modification du 21 juin 2019.
 
@@ -634,23 +643,26 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2012.
 [^46]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
 [^47]: Introduite par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
 [^48]: Introduite par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
-[^49]: RS 831.441.1
-[^50]: Nouvelle teneur de la phrase selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 793).
-[^51]: RS 951.31
-[^52]: Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
-[^53]: RS 951.31
-[^54]: Introduite par le ch. I 4 de l’O du 26 août 2020 portant modification de dispositions dans la prévoyance professionnelle, en vigueur depuis le 1er oct. 2020 (RO 2020 3755).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 793).
-[^56]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
-[^58]: Introduite par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 793).
-[^60]: Nouvelle teneur selon le ch. I 4 de l’O du 26 août 2020 portant modification de dispositions dans la prévoyance professionnelle, en vigueur depuis le 1er oct. 2020 (RO 2020 3755).
-[^61]: RS 831.441.1
-[^62]: RS 831.441.1
-[^63]: RS 951.312
-[^64]: Nouvelle teneur de la phrase selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
-[^65]: RS 951.311
-[^66]: RS 210
-[^67]: Introduit par le ch. II de l’O du 6 juin 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1585).
-[^68]: Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^49]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^50]: RS 831.441.1
+[^51]: Nouvelle teneur de la phrase selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 793).
+[^52]: RS 951.31
+[^53]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^54]: Introduit par le ch. I de l’O du 21 juin 2019 (RO 2019 2221). Nouvelle teneur selon l’annexe ch. 4 de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^55]: Introduit par l’annexe ch. 4 de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^56]: RS 951.31
+[^57]: Introduite par le ch. I 4 de l’O du 26 août 2020 portant modification de dispositions dans la prévoyance professionnelle, en vigueur depuis le 1er oct. 2020 (RO 2020 3755).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 793).
+[^59]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^61]: Introduite par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 793).
+[^63]: Nouvelle teneur selon le ch. I 4 de l’O du 26 août 2020 portant modification de dispositions dans la prévoyance professionnelle, en vigueur depuis le 1er oct. 2020 (RO 2020 3755).
+[^64]: RS 831.441.1
+[^65]: RS 831.441.1
+[^66]: RS 951.312
+[^67]: Nouvelle teneur de la phrase selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^68]: RS 951.311
+[^69]: RS 210
+[^70]: Introduit par le ch. II de l’O du 6 juin 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1585).
+[^71]: Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
