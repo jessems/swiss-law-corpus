@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "916.500"
-title: "Beschluss über die Sömmerung 2023"
+title: "Beschluss über die Sömmerung 2024"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/227636/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/244858/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19727"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 916.500
 
 Beschluss
-über die Sömmerung 2023
-vom 14.03.2023 (Stand 01.03.2023)
+über die Sömmerung 2024
+vom 28.02.2024 (Stand 01.03.2024)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über Lebensmittel und Gebrauchsgegenstände vom 20. Juni 2014 (Lebensmittelgesetz, LMG);
@@ -25,6 +25,9 @@ beschliesst:
 
 1 Allgemeines
 Art. 1
+
+Allgemeines
+
 Alle Tiere, welche zum Zweck der Sömmerung auf Weiden und Alpen getrieben werden, müssen gesund und frei von ansteckenden Krankheiten
 sein.
 1
@@ -48,10 +51,14 @@ Krankheitsverdacht den zuständigen Tierarzt beizuziehen.
 916.500
 Die Sömmerung beginnt am 15. Mai und endet am 15. Oktober. Der
 Kantonstierarzt kann auf schriftliches und begründetes Gesuch hin die Erlaubnis für eine Sömmerungsdauer bis am 30. Oktober erteilen. Wenn sich
-Tiere über diesem Datum hinaus auf der Sommerweide befinden und von
-extremen Wetterbedingungen bedroht sein sollten, müssen sie sofort von ihrem Besitzer wegtransportiert und geschützt werden. Ist letzterer nicht bekannt oder ist er nicht handlungsfähig, ist die Gemeinde dafür verantwortlich,
-alle notwendigen Massnahmen gemäss Artikel 15 Absatz 2 des Ausführungsgesetzes zum eidgenössischen Tierschutzgesetz (AGTSchG) zu ergreifen. Sie kann sich letztlich an den Wildhüter wenden, der nach positiver
-Vormeinung des Kantonstierarztes die betroffenen Tiere abschiessen kann.
+Tiere über dieses Datum hinaus auf der Sommerweide befinden sollten und
+von extremen Wetterbedingungen bedroht sein sollten, müssten sie sofort
+von ihrem Besitzer entalpt und in einen Unterstand gebracht werden. Ist letzterer nicht bekannt oder ist er nicht handlungsfähig, ist die Gemeinde dafür
+verantwortlich, alle notwendigen Massnahmen gemäss Artikel 15 Absatz 2
+des Ausführungsgesetzes zum eidgenössischen Tierschutzgesetz
+(AGTSchG) zu ergreifen. Sie kann sich letztlich an den Wildhüter wenden,
+der nach positiver Vormeinung des Kantonstierarztes die betroffenen Tiere
+erschiessen kann.
 4
 
 Aufzeichnungspflicht für Tierarzneimittel: Gemäss der Tierarzneimittelverordnung (TAMV) gilt die Aufzeichnungspflicht für fast alle Tierarzneimittel,
@@ -84,7 +91,8 @@ verschrieben, abgegeben oder verabreicht hat.
 
 Werden Medikamente auf Vorrat bezogen, muss mit dem Tierarzt eine
 Tierarzneimittelvereinbarung abgeschlossen werden. Wird eine Tierarzneimittelvereinbarung abgeschlossen, muss der Tierarzt im Sömmerungsbetrieb während der Sömmerungsperiode mindestens einen Betriebsbesuch
-durchführen (Art. 10 Anhang 1 TAMV). Bei Medikamenten, die auf Vorrat bezogen oder zurückgegeben werden, müssen folgende Aufzeichnungen in einer Inventarliste vorgenommen werden:
+durchführen (Art. 10 und Anhang 1 TAMV). Bei Medikamenten, die auf Vorrat bezogen oder zurückgegeben werden, müssen folgende Aufzeichnungen
+in einer Inventarliste vorgenommen werden:
 6
 
 a)
@@ -131,6 +139,9 @@ Kantonstierarzt.
 
 2 Tierverkehrskontrolle
 Art. 3
+
+Grundsatz
+
 Für die Sömmerung gelten grundsätzlich alle Gesetze, Verordnungen und
 Weisungen wie für den übrigen Tierverkehr. Die nachfolgenden Punkte sind
 besonders zu beachten.
@@ -150,6 +161,7 @@ Jeder Sömmerungsbetrieb muss einen verantwortlichen Tierhalter bezeichnen. Der 
 a)
 
 b)
+
 c)
 
 d)
@@ -276,6 +288,7 @@ den Veterinärdiensten des Bestimmungsortes abzusprechen. Das Gesundheitszeugnis
 3
 
 a)
+
 b)
 c)
 
@@ -377,7 +390,7 @@ e)
 Datum des Abtransportes;
 Anzahl der Rinder und Kennzeichnung (Nummer der Ohrmarke);
 Anschrift des Bestimmungsbetriebes;
-Zulassungsnummer des Transportunternehmens (bei Transportstrecken über 50km);
+Zulassungsnummer des Transportunternehmens (bei Transportstrecken über 50 km);
 Bestätigung des Amtstierarztes, die Rinder innerhalb von 48 Stunden
 vor der Rückkehr in den Heimatbetrieb untersucht und frei von Anzeichen einer Infektionskrankheit befunden zu haben;
 
@@ -626,7 +639,7 @@ dem kantonalen Herdenschutzbeauftragten (DLW, Landwirtschaftszentrum Visp);
 einem Vertreter des Veterinäramtes (Vetamt, Dienststelle für Verbraucherschutz und Veterinärwesen, DVSV);
 einem Vertreter der Dienststelle für Jagd, Fischerei und Wildtiere
 (DJFW);
-ein Vertreter der Vereinigung «Walliser Wanderwege» (Valrando).
+ein Vertreter der Vereinigung "Walliser Wanderwege" (Valrando).
 
 Vorfälle, die durch geprüfte, im Sinne von Absatz 2, Nutzhunde verursacht
 werden, werden vom Vetamt nach Artikel 39 AGTSchG behandelt. In diesen
@@ -711,6 +724,7 @@ Definition
 Ein Platz für einen mobilen Melkstand umfasst zwei Zonen:
 
 a)
+
 b)
 
 der Melkplatz umfasst die Fläche des Platzes, auf dem die Melkanlage
@@ -734,7 +748,7 @@ wenn der Boden undurchlässig ist, und die Abwasser in einer Güllengrube
 gesammelt werden.
 2
 
-Der Abstand des Melkplatzes für den mobilen Melkstand zu Oberflächengewässern muss mindestens 20 Meter betragen. Bei sehr ungünstigen Bedingungen muss der Abstand erhöht oder die Anlage verlegt werden.
+Der Abstand des Melkplatzes für den mobilen Melkstand zu Oberflächengewässern muss mindestens 20 Meter betragen. Bei sehr ungünstigen Bedingungen muss der Abstand erhöht oder die Anlage verlegt werden (gerichtete Abflüsse).
 3
 
 Art. 29
@@ -816,12 +830,12 @@ Ausführung dieses Beschlusses zu treffen.
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-14.03.2023
+28.02.2024
 
 18
 
 Inkrafttreten
-01.03.2023
+01.03.2024
 
 Element
 Erlass
@@ -830,7 +844,7 @@ Erlass
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2023-036
+RO/AGS 2024-026
 
 916.500
 
@@ -839,15 +853,15 @@ Element
 Erlass
 
 Beschluss
-14.03.2023
+28.02.2024
 
 Inkrafttreten
-01.03.2023
+01.03.2024
 
 Änderung
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2023-036
+RO/AGS 2024-026
 
 19

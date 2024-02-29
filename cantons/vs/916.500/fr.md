@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "916.500"
-title: "Beschluss über die Sömmerung 2023"
+title: "Beschluss über die Sömmerung 2024"
 lang: "fr"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/227636/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/244858/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19727"
 format: "pdf"
 ---
@@ -12,22 +12,25 @@ format: "pdf"
 916.500
 
 Arrêté
-concernant l'estivage 2023
-du 14.03.2023 (état 01.03.2023)
+concernant l'estivage 2024
+du 28.02.2024 (état 01.03.2024)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur les denrées alimentaires et les objets usuels du 20 juin
-2014 (Loi sur les denrées alimentaires, LDAI);
-vu la loi fédérale sur la protection des eaux du 24 janviers 1991 (LEaux);
+2014 (loi sur les denrées alimentaires, LDAI);
+vu la loi fédérale sur la protection des eaux du 24 janvier 1991 (LEaux);
 vu l'article 32 alinéa 1 de l'ordonnance fédérale sur les épizooties du 27 juin
 1995 (OFE);
-vu les articles 69, 77, 78 et 101 de l'ordonnance fédérale sur la protection
+vu les articles 69, 77, 78 et 101 de l’ordonnance fédérale sur la protection
 des animaux du 23 avril 2008 (OPAn);
 sur la proposition du département en charge de la santé,
 arrête:
 
 1 Généralités
 Art. 1
+
+Généralités
+
 Tous les animaux estivés sur des pâturages ou sur des alpages doivent
 être sains et indemnes de maladies contagieuses.
 1
@@ -164,6 +167,7 @@ points suivants:
 a)
 
 b)
+
 c)
 
 d)
@@ -215,7 +219,7 @@ ovine et caprine à la banque de données sur le trafic des animaux (BDTA)
 
 Tous les mouvements d'animaux des espèces bovine, ovine et caprine déplacés vers des exploitations d'estivage, des exploitations de pâturage, des
 exploitations de pâturages communautaires ou estivés à l'étranger doivent
-être notifiés à la BDTA en utilisant le portail internet www.agate.ch. Les informations de celle-ci concernant les divers types et possibilités de notification doivent être prises en considération.
+être notifiés à la BDTA en utilisant le portail internet www.agate.ch. Les in formations de celle-ci concernant les divers types et possibilités de notification doivent être prises en considération.
 1
 
 Si le détenteur d’animaux responsable de l’exploitation d’estivage n’a pas
@@ -303,8 +307,10 @@ journalier doit comporter les informations suivantes:
 3
 
 a)
+
 b)
 c)
+
 d)
 e)
 f)
@@ -319,10 +325,10 @@ séjourné dans l'exploitation de provenance et ils n'ont pas eu de
 contact avec des animaux importés;
 nombre d’animaux de l’espèce bovine et identification des animaux
 (marque auriculaire);
-numéro d’agrément du transporteur (si la distance de transport est supérieure à 50km);
+numéro d’agrément du transporteur (si la distance de transport est supérieure à 50 km);
 adresse de l’exploitation de destination, y compris code d’enregistrement du pâturage; en cas de pacage frontalier en Allemagne, cette rubrique ne doit pas être remplie.
 
-Une convention écrite doit être conclue entre le vétérinaire officiel et le détenteur d'animaux. Dans cette convention, le détenteur d'animaux déclare
+Une convention écrite doit être conclue entre le vétérinaire officiel et le dé tenteur d'animaux. Dans cette convention, le détenteur d'animaux déclare
 accepter toutes les mesures prévues et les autres mesures prises au niveau
 local dans le pays de destination et il s'engage à supporter tous les frais liés
 au contrôle. La convention doit contenir une disposition stipulant que le détenteur d'animaux est tenu d'informer les autorités étrangères (annonce de
@@ -383,7 +389,7 @@ vétérinaire officiel des animaux au lieu de destination. Le détenteur d'anima
 animaux sur le lieu de pacage.
 2
 
-Selon la décision 2001/672 CE, les animaux doivent être enregistrés dans
+Selon la décision 2001/672/CE, les animaux doivent être enregistrés dans
 la banque de données nationale sur les mouvements d’animaux du pays
 destination au plus tard 7 jours après la date de montée à l'alpage.
 3
@@ -784,11 +790,12 @@ Le sol doit supporter le piétinement et offrir la possibilité d'être nettoyé
 1
 
 L’aire de traite mobile doit être située en dehors des zones de protection
-des eaux S. En zone S3, elle peut être autorisée au cas par cas par l'autorité compétente avec un sol imperméabilisé et les eaux évacuées dans un réservoir à lisier.
+des eaux S. En zone S3, elle peut être autorisée au cas par cas par l'autori té compétente avec un sol imperméabilisé et les eaux évacuées dans un réservoir à lisier.
 2
 
-La distance jusqu'aux eaux superficielles doit être de 20 mètres au minimum. Il convient d'augmenter cette distance ou de renoncer à la place en
-cas de situation particulièrement défavorable (écoulements dirigés).
+La distance entre le poste de traite pour la salle de traite mobile et les jusqu'aux eaux superficielles doit être de 20 mètres au minimum. Il convient
+d'augmenter cette distance ou de renoncer à la place en cas de situation
+particulièrement défavorable (écoulements dirigés).
 3
 
 Art. 29
@@ -860,49 +867,38 @@ présent arrêté.
 
 Tableau des modifications par date de décision
 Adoption
-14.03.2023
+28.02.2024
 
 18
 
-Entrée en
-vigueur
-01.03.2023
+Entrée en vigueur
+01.03.2024
 
 Elément
-
-Modification
-
-Source publication
-
 Acte législatif
 
-première
-version
+Modification
+première version
 
-RO/AGS 2023-036
+Source publication
+RO/AGS 2024-026
 
 916.500
 
 Tableau des modifications par disposition
 Elément
-
-Adoption
-
 Acte législatif
 
-14.03.2023
+Adoption
+28.02.2024
 
-Entrée en
-vigueur
-01.03.2023
+Entrée en vigueur
+01.03.2024
 
 Modification
+première version
 
 Source publication
-
-première
-version
-
-RO/AGS 2023-036
+RO/AGS 2024-026
 
 19
