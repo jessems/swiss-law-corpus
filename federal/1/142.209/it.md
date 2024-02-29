@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Ordinanza del 24 ottobre 2007 sugli emolumenti della legge federale sugli stranieri e la loro integrazione (Ordinanza sugli emolumenti LStrI, OEmol-LStrI)"
 short: "OEmol-LStrI"
 lang: "it"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2007-763-20230123-it-xml-4.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20240301/it/xml/fedlex-data-admin-ch-eli-cc-2007-763-20240301-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli emolumenti della legge federale <br>sugli stranieri e la loro
 
 (Ordinanza sugli emolumenti LStrI, OEmol-LStrI)
 
-del 24 ottobre 2007 (Stato 23 gennaio 2023)
+del 24 ottobre 2007 (Stato 1° marzo 2024)
 
 Il Consiglio federale svizzero,
 
@@ -163,7 +163,7 @@ Nell’ambito della sua competenza in materia di visti la SEM o il DFAE può, in
 - a. al fine di promuovere interessi culturali o sportivi oppure interessi in materia di politica estera, di politica di sviluppo o altri importanti interessi pubblici della Svizzera; o
 - b. per motivi umanitari o per ossequiare obblighi internazionali.[^20]
 
-<sup>3</sup> Nell’ambito della sua competenza in materia di visti la SEM o il DFAE può aumentare gli emolumenti per i cittadini di determinati Stati qualora un accordo internazionale lo preveda.[^21]
+<sup>3</sup> Nell’ambito della sua competenza in materia di visti la SEM o il DFAE può aumentare o ridurre gli emolumenti per i cittadini di determinati Stati qualora un accordo internazionale lo preveda.[^21]
 
 <sup>4</sup> Sono fatti salvi gli emolumenti previsti da accordi internazionali.
 
@@ -194,7 +194,7 @@ I visti sono esenti da emolumento per i seguenti stranieri :
   - 2. i parenti e gli affini in linea ascendente, se a carico,
   - 3. nel caso di studenti, il coniuge e i figli a carico.[^25]
 
-<sup>1bis</sup> In deroga al capoverso 1 lettera c, i visti non sono rilasciati gratuitamente ai titolari di passaporti ufficiali validi della Repubblica del Gambia. Sono fatti salvi gli obblighi internazionali della Svizzera in quanto Stato ospite di conferenze e di organizzazioni internazionali.[^26]
+<sup>1bis</sup> In deroga al capoverso 1 lettera c, i visti non sono rilasciati gratuitamente ai titolari di passaporti ufficiali validi di un determinato Stato qualora un accordo internazionale lo preveda. Non è applicabile il capoverso 1 lettera i. Sono fatti salvi gli obblighi internazionali della Svizzera in quanto Stato ospite di conferenze e di organizzazioni internazionali.[^26]
 
 <sup>2</sup>
 
@@ -250,12 +250,12 @@ Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 [^18]: RS 142.204
 [^19]: Nuovo testo giusta l’all. n. 1 dell’O del 14 ago. 2019, in vigore dal 2 feb. 2019 (RU 2019 2633).
 [^20]: Nuovo testo giusta l’all. n. 1 dell’O del 14 ago. 2019, in vigore dal 2 feb. 2019 (RU 2019 2633).
-[^21]: Nuovo testo giusta il n. I dell’O dell’11 gen. 2023, in vigore dall’11 gen. 2023 alle ore 18.00 (RU 2023 10).
+[^21]: Nuovo testo giusta il n. I dell’O del 14 feb. 2024, in vigore dal 1° mar. 2024 (RU 2024 76).
 [^22]: RS 192.12
 [^23]: Raccomandazione del Parlamento europeo e del Consiglio, del 28 set. 2005, diretta a facilitare il rilascio, da parte degli Stati membri, di visti uniformi di soggiorno di breve durata per i ricercatori di paesi terzi che si spostano nella Comunità a fini di ricerca scientifica (GU L 289 del 3.11.2005, pag. 23).
 [^24]: Introdotta dal n. II dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010 (RU 2010 1205).
 [^25]: Nuovo testo giusta il n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^26]: Introdotto dal n. I dell’O del 27 ott. 2021, in vigore dal 5 nov. 2021 (RU 2021 637).
+[^26]: Introdotto dal n. I dell’O del 27 ott. 2021 (RU 2021 637). Nuovo testo giusta il n. I dell’O del 14 feb. 2024, in vigore dal 1° mar. 2024 (RU 2024 76).
 [^27]: Introdotto dal n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
 [^28]: [RU 1987 784; 1995 5266; 1998 194 art. 30, 847; 2002 3985; 2003 1380 art. 18 n. 2, 4331; 2004 1569 n. II 4; 2006 1945 all. 3 n. 3, 3363, 4869 n. I 1]
 [^29]: RS 0.362.31
