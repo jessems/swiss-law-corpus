@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.612"
 title: "Reglement der Justizleitung über die Anzahl der übrigen Richterinnen und Richter (nebenamtliche Richterinnen und Richter an den Bezirksgerichten; Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes; Mitglieder der Schlichtungsbehörden für Miete und Pacht; Mitglieder der Schlichtungsstelle für Gleichstellungsfragen; Friedensrichterinnen und Friedensrichter nach Kreisen)"
 lang: "de"
-version: "2022-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.612/versions/3159/show_as_json"
+version: "2024-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.612/versions/3578/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1610"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>der Justizleitung über die Anzahl der übrigen Richterinnen und Richter (nebenamtliche Richterinnen und Richter an den Bezirksgerichten; Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes; Mitglieder der Schlichtungsbehörden für Miete und Pacht; Mitglieder der Schlichtungsstelle für Gleichstellungsfragen; Friedensrichterinnen und Friedensrichter nach Kreisen) \*
 
-Vom 07.06.2012 (Stand 01.03.2022)
+Vom 07.06.2012 (Stand 01.03.2024)
 
 Die Justizleitung des Kantons Aargau,
 
@@ -55,7 +55,7 @@ beschliesst:
 
 ###### § 3 Abteilung Familiengericht
 
-<sup>1</sup> Die Familiengerichte im Kanton Aargau verfügen gesamthaft über 17–25 Fachrichterinnen beziehungsweise Fachrichter KESR in Voll- und Teilpensen. Die Stellvertretung erfolgt im ganzen Kanton aufgrund eines von der Justizleitung genehmigten Vertretungsplans[^2]. \*
+<sup>1</sup> Die Familiengerichte im Kanton Aargau verfügen gesamthaft über 17–28 Fachrichterinnen beziehungsweise Fachrichter KESR in Voll- und Teilpensen. Die Stellvertretung erfolgt im ganzen Kanton aufgrund eines von der Justizleitung genehmigten Vertretungsplans[^2]. \*
 
 <sup>2</sup> Sie verfügen gesamthaft über bis zu 14–18 nebenamtliche Fachrichterinnen beziehungsweise Fachrichter KESR. Der Einsatz der nebenamtlichen Fachrichterinnen und Fachrichter KESR erfolgt im Rahmen ihres Fachgebietes. Die Stellvertretung erfolgt im ganzen Kanton. \*
 
@@ -188,6 +188,7 @@ Urs Hodel
 | 16.11.2020 | 01.01.2021 | § 7 Abs. 1, Tabelle, "Kreis II, Bezirk: Aarau" / "Anzahl Friedensrichterinnen beziehungsweise Friedensrichter" | geändert | 2020/15-25 |
 | 14.01.2022 | 01.03.2022 | § 7 Abs. 1, Tabelle, "Kreis XI, Bezirk: Lenzburg" / "Anzahl Friedensrichterinnen beziehungsweise Friedensrichter" | geändert | 2022/05-06 |
 | 14.01.2022 | 01.03.2022 | § 7 Abs. 1, Tabelle, "Kreis XII, Bezirk: Lenzburg" / "Anzahl Friedensrichterinnen beziehungsweise Friedensrichter" | geändert | 2022/05-06 |
+| 22.01.2024 | 01.03.2024 | § 3 Abs. 1 | geändert | 2024/01-10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -197,6 +198,7 @@ Urs Hodel
 | Erlasstitel | 09.12.2019 | 01.03.2020 | geändert | 2020/1-09 |
 | Ingress | 26.08.2013 | 01.11.2013 | geändert | 2013/6-10 |
 | § 3 Abs. 1 | 26.08.2013 | 01.11.2013 | geändert | 2013/6-10 |
+| § 3 Abs. 1 | 22.01.2024 | 01.03.2024 | geändert | 2024/01-10 |
 | § 3 Abs. 2 | 26.08.2013 | 01.11.2013 | geändert | 2013/6-10 |
 | § 3 Abs. 3 | 26.08.2013 | 01.11.2013 | geändert | 2013/6-10 |
 | § 3 Abs. 3 | 19.02.2016 | 01.05.2016 | geändert | 2016/2-13 |
