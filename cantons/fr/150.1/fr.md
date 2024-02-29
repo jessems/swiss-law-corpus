@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.1/versions/7924/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.1/versions/7947/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Code de procédure et de juridiction administrative
 
 (CPJA)
 
-du 23.05.1991 (version entrée en vigueur le 01.01.2024)
+du 23.05.1991 (version entrée en vigueur le 01.03.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -1013,7 +1013,7 @@ Le refus doit être motivé.
 
 - a) la Commission de recours de l'Université;
 - b) la Commission de recours en matière d'améliorations foncières;
-- c) la Commission de recours en matière de premier relevé.
+- c) la Commission de recours en matière de premier relevé et de renouvellement.
 
 ###### Art. 118 Epuisement des voies préalables
 
@@ -1442,6 +1442,7 @@ BL/AGS 1991 f 242 / d 244
 | 09.09.2021 | Art. 148 al. 3 | introduit | 01.01.2022 | 2021_111 |
 | 12.10.2023 | Art. 66a | introduit | 01.01.2024 | 2023_087 |
 | 12.10.2023 | Art. A1-4a | introduit | 01.01.2024 | 2023_087 |
+| 24.11.2023 | Art. 117 al. 1, c) | modifié | 01.03.2024 | 2023_113 |
 
 # Tableau des modifications – Par article
 
@@ -1504,6 +1505,7 @@ BL/AGS 1991 f 242 / d 244
 | Art. 115 | modifié | 21.09.1995 | 01.01.1996 | BL/AGS 1995 f 436 / d 440 |
 | Art. 115 | modifié | 17.09.1998 | 01.01.1999 | BL/AGS 1998 f 462 / d 469 |
 | Art. 117 | modifié | 17.03.2015 | 01.01.2016 | 2015_029 |
+| Art. 117 al. 1, c) | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 120 | modifié | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 123 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 128 | modifié | 04.10.2006 | 01.01.2007 | 2006_112 |
