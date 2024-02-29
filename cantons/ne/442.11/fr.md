@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "442.11"
 title: "Arrêté concernant la statistique fédérale sur l'état annuel de la population"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/222559/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238593/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10187"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la statistique fédérale sur l'état annuel de la
 population
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'ordonnance fédérale concernant la statistique fédérale sur l'état annuel de
@@ -58,15 +58,15 @@ RLN VII 921
 1
 
 442.11
-Art. 72) Le Département des finances et de la santé est chargé de l'exécution
-du présent arrêté qui sera publié dans la Feuille officielle.
+Art. 72) Le Département de la santé, des régions et des sports est chargé de
+l'exécution du présent arrêté qui sera publié dans la Feuille officielle.
 
 2)
 
 2
 
-La compétence du département a été adaptée en application de l'article 12 de l'A fixant les
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
