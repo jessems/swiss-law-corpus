@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.121.2"
 title: "Arrêté fixant la liste des hôpitaux admis à pratiquer à charge de l'assurance obligatoire des soins (loi fédérale sur l'assurance-maladie (LAMal))"
 lang: "fr"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/232286/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238626/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11780"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ l'assurance obligatoire des soins (loi fédérale sur
 l'assurance-maladie (LAMal))
 
 Etat au
-1er septembre 2023
+1er mars 2024
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
@@ -112,8 +112,8 @@ palliatifs:
 
 Exécution
 
-Art. 6 Le Département des finances et de la santé est chargé de veiller à
-l'exécution du présent arrêté.
+Art. 69) Le Département de la santé, des régions et des sports est chargé de
+veiller à l'exécution du présent arrêté.
 
 Recours
 
@@ -125,22 +125,27 @@ Il est dépourvu d’effet suspensif.
 
 Abrogation
 
-Art. 8 L'arrêté fixant la liste des hôpitaux neuchâtelois admis à pratiquer à
-charge de l'assurance obligatoire des soins (loi fédérale sur l'assurance-maladie
-
 6)
 7)
 8)
+9)
 
 Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
 Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
 Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 2
 
 821.121.2
-(LAMal)), du 21 décembre 20119) et l'arrêté fixant la liste des hôpitaux sis en
-dehors du canton de Neuchâtel, du 21 décembre 201110), sont abrogés.
+Art. 8 L'arrêté fixant la liste des hôpitaux neuchâtelois admis à pratiquer à
+charge de l'assurance obligatoire des soins (loi fédérale sur l'assurance-maladie
+(LAMal)), du 21 décembre 201110) et l'arrêté fixant la liste des hôpitaux sis en
+dehors du canton de Neuchâtel, du 21 décembre 201111), sont abrogés.
 Entrée en vigueur
 
 Art. 9 Le présent arrêté entre en vigueur le 1er janvier 2016.
@@ -150,8 +155,8 @@ Publication
 Art. 11 Le présent arrêté est publié dans la Feuille officielle et inséré au Recueil
 de la législation neuchâteloise.
 
-9)
 10)
+11)
 
 FO 2011 N° 51
 FO 2011 N° 51 et FO 2012 N° 2
@@ -234,7 +239,7 @@ HNO1.3.1
 Neurochirurgie
 
 Neurologie
-11)
+12)
 
 Teneur selon A du 30 août 2023 (FO 2023 N° 352) avec effet au 1er septembre 2023
 
@@ -276,7 +281,7 @@ Groupes de prestations
 
 RHNe
 
-Annexe 111)
+Annexe 112)
 
 
 
@@ -1156,7 +1161,7 @@ Groupes de prestation
 RHNe
 
 Liste hospitalière pour les soins de réadaptation et les soins palliatifs,
-valable dès le 1er janvier 201612)
+valable dès le 1er janvier 201613)
 
 
 
@@ -1167,7 +1172,7 @@ valable dès le 1er janvier 201612)
 
 * mandat attribué sous conditions
 
-12)
+13)
 
 Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat et A du 19 mai 2021 (FO
 2021 N° 20) avec effet au 1er octobre 2021
@@ -1177,7 +1182,7 @@ Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat et A du 1
 821.121.2
 Annexe 3
 Liste hospitalière pour les soins psychiatriques, valable dès le 1er janvier
-201613)
+201614)
 
 Groupes de prestation
 
@@ -1203,7 +1208,7 @@ Psychiatrie de l'âge avancé
 
 * mandat attribué sous conditions
 
-13)
+14)
 
 Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
 
