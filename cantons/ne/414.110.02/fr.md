@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.02"
 title: "Arrêté relatif au subventionnement des cours interentreprises dans le canton et hors du canton"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208749/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238560/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10906"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Arrêté
 relatif au subventionnement des cours interentreprises
 dans le canton et hors du canton
 
-État en
-25 mai 2021
+État au
+1er mars 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur la formation professionnelle, du 22 février 20051) ;
@@ -107,7 +107,7 @@ Le FFPP verse une contribution pour la partie non-couverte par le canton pour
 les apprenti-e-s sous contrat neuchâtelois, mais au maximum du coût moyen
 suisse de l’article 2, alinéa 2. Le pourcentage de cette couverture est défini pour
 chaque année scolaire par le FFPP et validé par voie d’arrêté par le
-Département de la formation, de la digitalisation et des sports.
+Département de la formation, des finances et de la digitalisation (DFFD).
 4
 
 Le montant non couvert par le canton et le FFPP est à charge des centres
@@ -157,8 +157,8 @@ autoriser un centre de formation dans une entreprise ou un groupement
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 414.110.02
 d’entreprises à dispenser des cours interentreprises. Le subventionnement est
