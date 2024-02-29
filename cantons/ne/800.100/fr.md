@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.100"
 title: "Règlement provisoire d'exécution de la loi de santé"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/226200/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238660/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11445"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 provisoire d'exécution de la loi de santé
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi de santé, du 6 février 19951);
@@ -30,12 +30,11 @@ CHAPITRE PREMIER
 
 Organisation
 Départements:
-a) des finances et
-de la santé
-
-Article premier2) 1Le Département des finances et de la santé (ci-après: le
-département) est chargé de l'application de la loi de santé, du 6 février 19953),
-et de ses dispositions d'exécution.
+Article premier2) 1Le Département de la santé, des régions et des sports (cia) de la santé, des
+après: le département) est chargé de l'application de la loi de santé, du 6 février
+régions et des
+19953), et de ses dispositions d'exécution.
+sports
 2
 
 Il planifie, coordonne et met en oeuvre la politique sanitaire du canton.
@@ -60,22 +59,24 @@ g) pour exploiter une pharmacie ou une droguerie (art. 109, al. 3)
 
 Il est l'autorité compétente pour délier du secret professionnel les personnes
 qui y sont tenues (art. 63).
-b) de l'éducation et Article 1a4) Le Département de la formation, de la digitalisation et des sports
+b) de l'éducation et
 de la famille
-est l'autorité compétente pour délivrer l'autorisation requise pour tout
 
-établissement préparant à une profession du domaine de la santé (art. 76).
-FO 2010 No
+FO 1996 No 10
 1) RSN 800.1
 2) Teneur selon A du 28 août 2002 (FO 2002 N° 65). Dans tout le texte, la désignation du
 département a été adaptée en application de l'article 12 de l'A fixant les attributions et
-l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
-31), avec effet au 1er août 2013.
+l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31)
+et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
+de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er mars 2024
 3) RSN 800.1
 
 1
 
 800.100
+Article 1a4) Le Département de la formation, des finances et de la digitalisation
+est l'autorité compétente pour délivrer l'autorisation requise pour tout
+établissement préparant à une profession du domaine de la santé (art. 76).
 Services:
 a) de la santé
 publique
@@ -84,15 +85,15 @@ Art. 25) 1Le service de la santé publique est l'organe d'exécution du
 département.
 2
 
-Il accomplit les tâches que lui confient la loi et les règlements. Il est
-notamment chargé de surveiller:
+Il accomplit les tâches que lui confient la loi et les règlements. Il est notamment
+chargé de surveiller:
 a) l'exercice des professions de la santé (art. 72);
 b) l'exploitation des institutions (art. 81).
 3
 
 Il reçoit les signalements des autorités administratives et judiciaires (art. 39),
-ainsi que les informations prescrites en cas d'usage inadéquat des
-médicaments (art. 115). Il enregistre les assistants (art. 60 et 61).
+ainsi que les informations prescrites en cas d'usage inadéquat des médicaments
+(art. 115). Il enregistre les assistants (art. 60 et 61).
 4
 
 Il est l'autorité compétente pour limiter l'accès aux médicaments psychotropes
@@ -118,8 +119,8 @@ représentant des médecins.
 2
 
 Au début de chaque période administrative, le Conseil d'Etat nomme le
-président de l'autorité, les représentants des patients et des médecins, ainsi
-que leurs suppléants.
+président de l'autorité, les représentants des patients et des médecins, ainsi que
+leurs suppléants.
 3
 
 Lorsque le litige met en cause un professionnel de la santé autre qu'un
@@ -135,10 +136,9 @@ La plainte est adressée par écrit à l'autorité de conciliation.
 
 2
 
-Aussitôt qu'il en est saisi, le président transmet la plainte au soignant
-concerné. Il réunit les membres de l'autorité et assigne les parties à
-comparaître, en les invitant à produire toutes les pièces dont elles entendent
-faire état.
+Aussitôt qu'il en est saisi, le président transmet la plainte au soignant concerné.
+Il réunit les membres de l'autorité et assigne les parties à comparaître, en les
+invitant à produire toutes les pièces dont elles entendent faire état.
 3
 
 L'autorité tente de concilier les parties. Elle prend à cet effet les informations
@@ -149,23 +149,16 @@ Si la conciliation n'aboutit pas, l'autorité transmet le dossier au départemen
 avec son préavis.
 
 4)
-
 5)
 6)
 
 2
 
-Introduit par A du 28 août 2002 (FO 2002 N° 65). Dans tout le texte, la désignation du
-département a été adaptée en application de l'article 12 de l'A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N°
-31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+Introduit par A du 28 août 2002 (FO 2002 N° 65)
 Teneur selon A du 28 août 2002 (FO 2002 N° 65) et A du 24 mai 2006 (FO 2006 N° 39)
 Introduit par A du 28 août 2002 (FO 2002 N° 65)
 
 800.100
-
 CHAPITRE 2
 
 Obligation de se soumettre à un traitement
@@ -181,8 +174,8 @@ Le médecin cantonal est l'autorité compétente pour ordonner un traitement
 ambulatoire.
 3
 
-Ses décisions sont susceptibles d'un recours au département, puis au
-Tribunal cantonal.
+Ses décisions sont susceptibles d'un recours au département, puis au Tribunal
+cantonal.
 Art. 69)
 CHAPITRE 3
 
@@ -202,25 +195,23 @@ Abrogation du droit Art. 11
 antérieur
 
 Sont abrogés:
-
-a) l'arrêté désignant le département de l'Intérieur comme autorité chargée de
-se prononcer sur la levée du secret professionnel dans les professions
+a) l'arrêté désignant le département de l'Intérieur comme autorité chargée de se
+prononcer sur la levée du secret professionnel dans les professions
 médicales, du 22 juin 196212);
-b) les articles 25 à 31 et 44 à 47 du règlement sur l'exercice de la
-chiropratique et des professions médicales auxiliaires, du 3 septembre
-195213).
+b) les articles 25 à 31 et 44 à 47 du règlement sur l'exercice de la chiropratique
+et des professions médicales auxiliaires, du 3 septembre 195213).
 
 Autres dispositions Art. 12
 
 Pour le surplus, et dans la mesure où ils n'entrent pas en conflit avec
 les dispositions de la loi de santé et du présent règlement, les arrêtés et
-règlements édictés par le Conseil d'Etat dans le domaine de la santé
-demeurent en vigueur.
+règlements édictés par le Conseil d'Etat dans le domaine de la santé demeurent
+en vigueur.
 
 7)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010
-N° 51) avec effet au 1er janvier 2011
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010 N° 51)
+avec effet au 1er janvier 2011
 8) RSN 807.301
 9) Abrogé par R du 26 novembre 1997 (RSN 807.401)
 10) Abrogés par R du 2 mars 1998 (FO 1998 N° 18)
@@ -231,7 +222,6 @@ N° 51) avec effet au 1er janvier 2011
 3
 
 800.100
-
 Entrée en vigueur
 
 Art. 13
