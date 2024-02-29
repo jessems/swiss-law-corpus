@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.401"
 title: "Règlement d'exécution de la loi sur le guichet sécurisé unique"
 lang: "fr"
-version: "2018-05-05"
-source: "https://www.lexfind.ch/tolv/225949/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238481/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11562"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de la loi sur le guichet sécurisé unique (RELGSU)
 
 Etat au
-5 mai 2018
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le guichet sécurisé unique (LGSU), du 28 septembre 20041);
@@ -30,10 +30,10 @@ CHAPITRE PREMIER
 Autorités compétentes
 Département
 
-Article premier2) Le Département des finances et de la santé (ci-après: le
-département) est le département compétent pour assumer les tâches dévolues
-à l'Etat par la loi sur le guichet sécurisé unique (LGSU), du 28 septembre
-2004.
+Article premier2) Le Département de la formation, des finances et de la
+digitalisation (ci-après: le département) est le département compétent pour
+assumer les tâches dévolues à l'Etat par la loi sur le guichet sécurisé unique
+(LGSU), du 28 septembre 2004.
 
 Exploitant
 
@@ -50,8 +50,8 @@ chaque période législative.
 
 La commission se constitue elle-même et organise ses travaux. Elle est
 convoquée à cet effet par la présidente ou le président, désigné par la LGSU.
-L’exploitant et la chancellerie d’Etat, en tant que gestionnaires du GSU,
-siègent au sein de la commission avec voix consultative.
+L’exploitant et la chancellerie d’Etat, en tant que gestionnaires du GSU, siègent
+au sein de la commission avec voix consultative.
 3
 
 4
@@ -66,15 +66,17 @@ Les séances de la commission du GSU ne sont pas publiques.
 Contrat de
 collaboration
 
-Art. 4 1L'autorité cantonale ou communale qui désire offrir des prestations
-aux utilisatrices et utilisateurs (ci-après: utilisateurs) du GSU doit avoir signé
+Art. 4 1L'autorité cantonale ou communale qui désire offrir des prestations aux
+utilisatrices et utilisateurs (ci-après: utilisateurs) du GSU doit avoir signé
 préalablement un contrat de collaboration avec le Conseil d’Etat.
 
 FO 2004 No 101
 1) RSN 150.40
 2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 3) Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 
 1
@@ -83,24 +85,23 @@ attributions et l'organisation des départements et de la chancellerie d'Etat, d
 2
 
 Le contrat de collaboration précise les clauses organisationnelles, financières
-et techniques de collaboration entre l’autorité cantonale ou communale et
-l'Etat.
+et techniques de collaboration entre l’autorité cantonale ou communale et l'Etat.
 
 CHAPITRE 2
 Conclusion du contrat d’utilisation et représentation
 Apposition d'une
 signature
 
-Art. 5 Pour être valable, l'apposition d'une signature doit remplir les
-conditions suivantes :
+Art. 5 Pour être valable, l'apposition d'une signature doit remplir les conditions
+suivantes :
 a) les personnes habilitées à valider l'apposition d'une signature sont pour la
 chancellerie d'Etat, la chancelière ou le chancelier ou la secrétaire ou le
 secrétaire général, pour les administrations communales, la chancelière ou
-le chancelier communal, l’administratrice ou l'administrateur communal ou
-la préposée ou le préposé communal au contrôle des habitants;
+le chancelier communal, l’administratrice ou l'administrateur communal ou la
+préposée ou le préposé communal au contrôle des habitants;
 b) les personnes physiques doivent se présenter personnellement à la
-chancellerie d'Etat ou à l'administration communale de leur domicile avec
-une pièce d'identité valable;
+chancellerie d'Etat ou à l'administration communale de leur domicile avec une
+pièce d'identité valable;
 c) les personnes morales agissant par l’organe de leurs représentants
 statutaires, dûment légitimés et munis, s’il y a lieu, des autorisations
 nécessaires, doivent se présenter à la chancellerie d’Etat, avec une pièce
@@ -132,14 +133,22 @@ Art. 6a5) L’apposition de l’apostille sur les contrats signés conformément
 règles de la Convention de La Haye, du 5 octobre 19616) est autorisée pour les
 Suissesses et les Suisses de l’étranger habitant trop loin d’une représentation
 suisse.
+Le contrat d’utilisation, dont la signature a été valablement légalisée ou
+apposée, est adressé à la chancellerie d'Etat en double exemplaire.
 
 Conclusion du
-Art. 7 1Le contrat d’utilisation, dont la signature a été valablement légalisée
-contrat d’utilisation ou apposée, est adressé à la chancellerie d'Etat en double exemplaire.
+Art. 7
+contrat d’utilisation
+
+1
 
 Après examen des conditions requises, la chancellerie d’Etat signe le contrat
 d’utilisation.
 2
+
+Un exemplaire du contrat d’utilisation est retourné à l'utilisateur et l'autre
+conservé à la chancellerie d’Etat pour inscription dans le registre des utilisateurs.
+3
 
 4)
 5)
@@ -152,11 +161,6 @@ Introduit par A du 10 décembre 2007 (FO 2007 N° 94)
 RS 0.172.030.4
 
 150.401
-Un exemplaire du contrat d’utilisation est retourné à l'utilisateur et l'autre
-conservé à la chancellerie d’Etat pour inscription dans le registre des
-utilisateurs.
-3
-
 Droits d'accès
 a) chancellerie
 d'Etat
@@ -185,10 +189,9 @@ d'accès conformément aux articles 8 et 9 du présent règlement.
 
 Mandataires
 
-Art. 11 1Conformément à l’article 22, alinéa 3, LGSU, la procuration doit, si
-elle ne concerne pas toutes les prestations offertes par le GSU, mentionner
-explicitement les thèmes qu’elle englobe au sens de l’article 20, alinéa 2,
-LGSU.
+Art. 11 1Conformément à l’article 22, alinéa 3, LGSU, la procuration doit, si elle
+ne concerne pas toutes les prestations offertes par le GSU, mentionner
+explicitement les thèmes qu’elle englobe au sens de l’article 20, alinéa 2, LGSU.
 2
 
 La liste des thèmes disponibles est accessible sur le site Internet du GSU.
@@ -211,8 +214,8 @@ Elle communique aux utilisateurs toutes informations utiles relatives au
 fonctionnement et à l’évolution du GSU.
 3
 
-Les partenaires sont les seuls répondants des utilisateurs pour tous les
-aspects liés à leurs prestations.
+Les partenaires sont les seuls répondants des utilisateurs pour tous les aspects
+liés à leurs prestations.
 Registre des
 utilisateurs
 
@@ -226,14 +229,6 @@ e) le type du contrat;
 f) le statut du contrat;
 g) les rôles autorisés;
 h) les prestations autorisées.
-7)
-
-Modifié par A du 14 novembre 2012 (FO 2012 N°46) avec effet rétroactif au 1 er décembre
-2012
-
-3
-
-150.401
 Le registre des utilisateurs est accessible à la chancellerie d’Etat, à l’exploitant
 et aux partenaires.
 2
@@ -242,18 +237,25 @@ et aux partenaires.
 
 Tout utilisateur peut demander à consulter les informations du registre qui le
 concernent.
+7)
+
+Modifié par A du 14 novembre 2012 (FO 2012 N°46) avec effet rétroactif au 1er décembre 2012
+
+3
+
+150.401
 Registre des
 procurations
 
-Art. 14 1Le registre des procurations du GSU contient au moins les
-indications suivantes:
+Art. 14 1Le registre des procurations du GSU contient au moins les indications
+suivantes:
 a) le mandataire;
 b) le mandant;
 c) la date de la procuration;
 d) le statut de la procuration;
 e) les domaines de droits.
-Le registre des procurations est accessible à la chancellerie d’Etat, à
-l’exploitant et aux partenaires.
+Le registre des procurations est accessible à la chancellerie d’Etat, à l’exploitant
+et aux partenaires.
 2
 
 3
@@ -288,8 +290,8 @@ Historique
 temporaire des
 transactions
 
-Art. 16 1L'historique temporaire des transactions permet de journaliser dans
-un fichier informatique toutes les transactions activées par les utilisateurs à
+Art. 16 1L'historique temporaire des transactions permet de journaliser dans un
+fichier informatique toutes les transactions activées par les utilisateurs à
 l'exclusion de celles associées au vote électronique.
 2
 
@@ -300,10 +302,6 @@ temporaire des transactions relatives au mois précédent.
 L'exploitant peut utiliser l'historique temporaire des transactions archivé à des
 fins de facturation des prestations et de statistique d'utilisation des prestations
 du GSU.
-
-4
-
-150.401
 4
 
 Après 18 mois d'archivage, l'exploitant détruit l'historique temporaire des
@@ -313,13 +311,15 @@ transactions.
 Aucune donnée personnelle associée aux transactions n'étant conservée,
 l'exploitant ne peut donner aucune information sur les données transmises par
 le GSU.
+4
 
+150.401
 CHAPITRE 5
 Sécurité
 Audit de sécurité
 
-Art. 178) 1Le contrôle cantonal des finances est chargé d’effectuer, au
-minimum tous les 4 ans, un audit de sécurité du GSU.
+Art. 178) 1Le contrôle cantonal des finances est chargé d’effectuer, au minimum
+tous les 4 ans, un audit de sécurité du GSU.
 Le service de l’inspection des finances de l’Etat peut mandater un consultant
 externe spécialisé pour les audits de sécurité du GSU.
 2
@@ -344,8 +344,8 @@ d'un tiers.
 Personnes
 autorisées
 
-Art. 18 1Les personnes autorisées au sens de l'article 15 LGSU sont
-nommées par le Conseil d'Etat.
+Art. 18 1Les personnes autorisées au sens de l'article 15 LGSU sont nommées
+par le Conseil d'Etat.
 2
 
 Les personnes autorisées doivent remettre tout document justifiant qu'elles
@@ -355,30 +355,22 @@ remplissent les conditions légales prévues par l'article 15, alinéa 2, LGSU.
 Chaque candidate ou candidat doit indiquer sous réserve du secret
 professionnel ses liens d'intérêts, à savoir:
 a) son activité professionnelle;
-b) ses fonctions au sein d’organes de direction ou de surveillance de
-fondations, de sociétés et d’établissements importants, suisses ou
-étrangers, de droit public ou de droit privé;
-c) ses fonctions permanentes de direction ou de consultation pour le compte
-de groupes d’intérêts importants, suisses ou étrangers;
+b) ses fonctions au sein d’organes de direction ou de surveillance de fondations,
+de sociétés et d’établissements importants, suisses ou étrangers, de droit
+public ou de droit privé;
+c) ses fonctions permanentes de direction ou de consultation pour le compte de
+groupes d’intérêts importants, suisses ou étrangers;
 d) ses fonctions au sein de commissions ou d’autres organes de la
 Confédération, du canton et des communes;
 e) ses fonctions politiques.
 4
 
-Les modifications intervenues sont indiquées chaque année par les
-personnes autorisées.
+Les modifications intervenues sont indiquées chaque année par les personnes
+autorisées.
 5
 
 Le Conseil d'Etat procède à l'assermentation de ces personnes avant leur
 entrée en fonction.
-
-8)
-
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
-
-5
-
-150.401
 6
 
 La prestation de serment s'énonce par la formule: "Je jure (ou je promets) de
@@ -390,10 +382,17 @@ sensibles
 Art. 19
 sont:
 
+8)
+
 1
 
 Les serveurs extrêmement sensibles au sens de l'article 16 LGSU
 
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+
+5
+
+150.401
 a) les serveurs qui enregistrent les votes cryptés;
 b) les serveurs qui gèrent les données liées aux droits d'accès des utilisateurs
 du GSU.
@@ -401,11 +400,11 @@ du GSU.
 
 Au sens de l'article 16, alinéa 2, LGSU, les conditions d'intervention sur ces
 serveurs sont:
-a) chaque intervention est ordonnée, par écrit, par l'exploitant ou la
-chancellerie d’Etat;
+a) chaque intervention est ordonnée, par écrit, par l'exploitant ou la chancellerie
+d’Etat;
 b) les personnes autorisées doivent intervenir à deux;
-c) le rapport d'intervention, contresigné par les deux personnes autorisées,
-doit être déposé dans un délai de 15 jours auprès de la chancellerie d'Etat;
+c) le rapport d'intervention, contresigné par les deux personnes autorisées, doit
+être déposé dans un délai de 15 jours auprès de la chancellerie d'Etat;
 d) les rapports d'intervention sont archivés durant 18 mois, puis détruits par la
 chancellerie d'Etat.
 Environnement
@@ -435,29 +434,16 @@ déterminé par l'article 13 de l'arrêté fixant le tarif des émoluments des n
 du 20 janvier 198210).
 3
 
-L'émolument perçu pour la légalisation de la signature par les juges du
-Tribunal d'instance est déterminé par l'article 23, lettre b, de l'arrêté temporaire
-fixant les tarifs des frais, des émoluments de chancellerie et des dépens en
-matière civile, pénale et administrative du 22 décembre 201011).
+L'émolument perçu pour la légalisation de la signature par les juges du Tribunal
+d'instance est déterminé par l'article 23, lettre b, de l'arrêté temporaire fixant les
+tarifs des frais, des émoluments de chancellerie et des dépens en matière civile,
+pénale et administrative du 22 décembre 201011).
 Gestion
 administrative
 
 Art. 2212) 1Aucun émolument n’est perçu auprès des utilisateurs par la
 chancellerie d’Etat et l’exploitant pour l’enregistrement du contrat d’utilisation et
 l’envoi des droits d’accès.
-
-9)
-
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
-RSN 166.31
-11) RSN 164.11
-12) Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication
-dans la FO, soit le 5 mai 2018
-10)
-
-6
-
-150.401
 Pour chaque attribution de droits d’accès supplémentaires aux personnes
 dûment autorisées par les utilisateurs signataires des personnes morales, un
 émolument de 21 francs sera perçu par la chancellerie d’Etat.
@@ -468,17 +454,29 @@ Pour toute demande de renouvellement des droits d’accès perdus, un
 d’Etat.
 3
 
+9)
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+RSN 166.31
+11) RSN 164.11
+12) Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication
+dans la FO, soit le 5 mai 2018
+10)
+
+6
+
+150.401
 Coûts des
 prestations
 
-Art. 23 1Les coûts des prestations sont fixés et facturés par les partenaires
-aux utilisateurs, sur la base d'émoluments déterminés.
+Art. 23 1Les coûts des prestations sont fixés et facturés par les partenaires aux
+utilisateurs, sur la base d'émoluments déterminés.
 2
 
 Ces coûts font l'objet d'une réglementation spéciale.
 
-Emoluments dus Art. 24 Le contrat de collaboration fixe les émoluments dus par le partenaire
-par les partenaires à l’exploitant.
+Emoluments dus Art. 24 Le contrat de collaboration fixe les émoluments dus par le partenaire à
+par les partenaires l’exploitant.
 
 CHAPITRE 7
 Dispositions finales
