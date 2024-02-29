@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "807.13"
 title: "Règlement d'application des prescriptions fédérales sur la lutte contre la tuberculose"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/226212/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238619/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11022"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ des prescriptions fédérales sur la lutte contre la
 tuberculose
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la lutte contre la tuberculose, du 13 juin 19281), (désignée
@@ -44,8 +44,8 @@ contre les maladies transmissibles de l'homme.
 Surveillance
 
 Art. 24) 1L'application de la législation sur la lutte contre la tuberculose
-s'effectue sous la direction et la surveillance du Département des finances et
-de la santé (ci-après: le département).
+s'effectue sous la direction et la surveillance du Département des finances et de
+la santé (ci-après: le département).
 2
 
 Ce dernier approuve les statuts de la Ligue cantonale neuchâteloise contre la
@@ -71,9 +71,9 @@ de l'A fixant les attributions et l'organisation des départements et de la chan
 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
 5) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 1
 
@@ -82,7 +82,7 @@ c) les commissions locales de salubrité publique.
 2
 
 Pour l'exécution des mesures à prendre dans les écoles, la collaboration du
-Département de la formation, de la digitalisation et des sports peut être
+Département de la formation, des finances et de la digitalisation peut être
 requise.
 
 II. Service de la santé publique
@@ -92,8 +92,8 @@ Art. 4 Le service de la santé publique (désigné ci-après: par le service) es
 l'autorité compétente pour:
 a) désigner les établissements et les institutions prévus par l'article 10, lettre c,
 de la loi fédérale;
-b) édicter des directives relatives à la lutte contre la tuberculose dans le
-canton, en requérant la collaboration de la LNT;
+b) édicter des directives relatives à la lutte contre la tuberculose dans le canton,
+en requérant la collaboration de la LNT;
 c) appuyer la LNT dans les tâches qui lui sont confiées et procéder, en cas de
 besoin, à des contrôles;
 d) s'assurer que les dispositions prévues par les législations fédérale et
@@ -113,9 +113,8 @@ statistiques.
 III. Ligues
 Mandat
 
-Art. 6 1La LNT effectue les mandats qui lui sont confiés par le service,
-relevant de la lutte contre la tuberculose ou la prévention des maladies
-pulmonaires.
+Art. 6 1La LNT effectue les mandats qui lui sont confiés par le service, relevant
+de la lutte contre la tuberculose ou la prévention des maladies pulmonaires.
 2
 
 Elle est responsable des contrôles d'entourage.
@@ -126,8 +125,8 @@ Elle participe à l'élaboration des données épidémiologiques.
 
 4
 
-Le service peut confier un ou des mandats à la LNT pour une tâche
-particulière.
+Le service peut confier un ou des mandats à la LNT pour une tâche particulière.
+
 LNT
 
 Art. 7
@@ -141,14 +140,15 @@ Le centre signale aux intéressés les anomalies et les affections qu'il
 découvre;
 b) d'une structure qui procède aux tests tuberculiniques, en fonction des
 mandats.
+
 2
 
 807.13
 2
 
 Elle signale au service les personnes qui refusent les contrôles obligatoires,
-soit à l'entrée en fonction pour les professions à risque, soit pour la répétition
-du contrôle ou lors de contrôle d'entourage.
+soit à l'entrée en fonction pour les professions à risque, soit pour la répétition du
+contrôle ou lors de contrôle d'entourage.
 Art. 8
 
 1
@@ -160,8 +160,8 @@ b) de collaborer aux mesures prophylactiques, notamment aux contrôles
 d'entourage.
 2
 
-A cet effet, elle s'assure de la collaboration d'un médecin, le cas échéant
-d'une infirmière diplômée, voire de personnel auxiliaire.
+A cet effet, elle s'assure de la collaboration d'un médecin, le cas échéant d'une
+infirmière diplômée, voire de personnel auxiliaire.
 Art. 9 Chaque année, la LNT envoie un rapport annuel au service avec un
 rapport d'activités complété par ses statistiques et ses comptes.
 
@@ -176,23 +176,22 @@ V. Mesures à prendre dans les écoles et établissements destinés à
 l'enfance et à la jeunesse
 Ecoles
 
-Art. 11 1En plus de celles définies à l'article 28, alinéa 1, de l'ordonnance,
-sont réputées écoles soumises à surveillance médicale les établissements
+Art. 11 1En plus de celles définies à l'article 28, alinéa 1, de l'ordonnance, sont
+réputées écoles soumises à surveillance médicale les établissements
 d'instruction ou tous locaux dans lesquels des mineurs reçoivent un
 enseignement collectif prodigué de manière régulière.
 2
 
 Cet enseignement peut revêtir les formes les plus diverses et porter sur toutes
-matières, notamment les activités artistiques, culturelles, corporelles et de
-loisir.
+matières, notamment les activités artistiques, culturelles, corporelles et de loisir.
 Etablissements
 
 Art. 12 En plus de ceux définis à l'article 29, alinéa 1, de l'ordonnance, sont
 réputés établissements soumis à surveillance médicale les institutions qui
 reçoivent des jeunes gens à l'âge postscolaire.
 
-VI. Placement d'enfants et mesures à prendre en faveur des
-enfants menacés
+VI. Placement d'enfants et mesures à prendre en faveur des enfants
+menacés
 Attributions du
 service de
 protection de
@@ -227,8 +226,8 @@ b) pour les écoles et établissements définis aux articles 11 et 12 du présen
 règlement, par un médecin responsable désigné par l'école ou
 l'établissement, autorisé à pratiquer dans le canton.
 2. s'adresse:
-à certains élèves, enfants, provenant de pays à haute endémie
-tuberculeuse dont la liste est établie par le service.
+à certains élèves, enfants, provenant de pays à haute endémie tuberculeuse
+dont la liste est établie par le service.
 3. s'effectue:
 a) par un examen clinique selon les articles 31 et 35 de l'ordonnance;
 b) par des tests tuberculiniques et, si nécessaire, d'examens radiologiques.
@@ -288,13 +287,13 @@ groupes de personnes en cas d'apparition de nouveaux risques
 épidémiologiques, aux dispositions des articles 15 et 16.
 2
 
-Le service est habilité à imposer les examens ou les mesures nécessaires
-aux contrevenants des articles 13, 14, 15 et 16.
+Le service est habilité à imposer les examens ou les mesures nécessaires aux
+contrevenants des articles 13, 14, 15 et 16.
 Exception
 
 Art. 19 A la demande de l'intéressé et à ses frais, les examens nécessaires
-peuvent être effectués par un médecin de son choix autorisé à pratiquer dans
-le canton.
+peuvent être effectués par un médecin de son choix autorisé à pratiquer dans le
+canton.
 
 Périodicité
 
@@ -311,8 +310,8 @@ selon un tarif fixé par le département.
 VIII. Prophylaxie
 Promotion
 
-Art. 23 1La promotion du dépistage et de la lutte contre la tuberculose ainsi
-que l'instruction du public sur la nature, les dangers et la prophylaxie de cette
+Art. 23 1La promotion du dépistage et de la lutte contre la tuberculose ainsi que
+l'instruction du public sur la nature, les dangers et la prophylaxie de cette
 maladie, sont du ressort du service et de la LNT, qui arrêtent d'un commun
 accord les mesures adéquates.
 2
@@ -350,3 +349,7 @@ RLN XIV 238
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 5
+
+807.13
+
+6
