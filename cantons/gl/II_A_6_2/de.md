@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/2"
 title: "Personalverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/235296/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7508"
 format: "pdf"
 ---
@@ -12,8 +12,7 @@ format: "pdf"
 II A/6/2
 Personalverordnung
 (PV)
-
-Vom 6. Juli 2017 (Stand 1. Januar 2021)
+Vom 6. Juli 2017 (Stand 1. März 2024)
 
 Der Regierungsrat,
 gestützt auf das Personalgesetz1) und die Lohnverordnung2),
@@ -24,21 +23,19 @@ Art. 1
 
 Gegenstand und Geltungsbereich
 
-1
-
 Diese Verordnung regelt das Arbeitsverhältnis der Angestellten in Ergänzung zum Personalgesetz und zur Lohnverordnung.
 2
 Sie gilt für alle Angestellten des Kantons, soweit nicht besondere Bestimmungen etwas anderes vorsehen.
 3
 Als Angestellte des Kantons gelten die nach Personalgesetz angestellten
 Personen der kantonalen Verwaltung, der Gerichte sowie der selbstständigen öffentlich-rechtlichen kantonalen Anstalten und Körperschaften.
+1
+
 Art. 2
 
 Privatrechtliche Anstellungen
 
-1
-
-Folgende Arbeitsverhältnisse können dem Obligationenrecht 3) unterstellt
+Folgende Arbeitsverhältnisse können dem Obligationenrecht3) unterstellt
 werden:
 a.
 Lehr- und Praktikumsverhältnisse;
@@ -47,6 +44,7 @@ Aushilfspersonal mit einer befristeten Anstellung bis zu einem
 Jahr.
 2
 Der Regierungsrat kann weitere befristete Anstellungen dem Obligationenrecht unterstellen.
+1
 
 2. Arbeitsverhältnis
 2.1. Begründung
@@ -54,12 +52,12 @@ Art. 3
 
 Stellenausschreibung
 
-1
-
 Die Stellenausschreibung richtet sich nach der Stellenbeschreibung und
 dem Anforderungsprofil.
 2
 Die Stelle gilt als öffentlich ausgeschrieben, wenn sie mindestens im Amtsblatt des Kantons publiziert wird.
+1
+
 1)
 2)
 3)
@@ -87,21 +85,19 @@ Stelle, die mit einem eigenen Lernenden besetzt wird, der nach
 Lehrabschluss eine Stelle sucht.
 4
 Für die Ausschreibung zu besetzender Stellen der kantonalen Verwaltung
-ist der Personaldienst zuständig.
+ist die Hauptabteilung Personal und Organisation zuständig. *
 3
 
 Art. 4
 
 Stellenzugang
 
+Arbeitsverhältnisse, die durch Wahl auf Amtsdauer begründet werden, können nur durch Personen mit Schweizer Bürgerrecht besetzt werden.
 1
 
-Arbeitsverhältnisse, die durch Wahl auf Amtsdauer begründet werden, können nur durch Personen mit Schweizer Bürgerrecht besetzt werden.
 Art. 5
 
 Anstellungsinstanz
-
-1
 
 Der Regierungsrat ist für die Anstellung folgender Funktionen zuständig:
 a.
@@ -120,8 +116,9 @@ Körperschaften des Kantons.
 2
 Für die Anstellung der übrigen Funktionen sind die Departemente, die
 Staatskanzlei sowie die Leitungsorgane der selbstständigen öffentlichrechtlichen Anstalten und Körperschaften des Kantons zuständig.
-Art. 6
 1
+
+Art. 6
 
 Arbeitsvertrag
 
@@ -144,6 +141,7 @@ f.
 den Arbeitsort;
 g.
 die Dauer der Probezeit.
+1
 
 2
 
@@ -151,8 +149,6 @@ II A/6/2
 Art. 7
 
 Probezeit
-
-1
 
 Bei befristeten Arbeitsverhältnissen bis zu einem Jahr oder bei internen
 Wechseln in eine andere Funktion oder Organisationseinheit kann auf die
@@ -162,6 +158,7 @@ Beträgt die Abwesenheit während der Probezeit mehr als einen Sechstel,
 verlängert sich diese um die Dauer der Abwesenheit.
 3
 Bei dem vom Landrat gewählten Personal wird auf eine Probezeit verzichtet.
+1
 
 2.2. Rechte der Angestellten
 2.2.1. Persönlichkeitsschutz
@@ -176,15 +173,15 @@ Suchterkrankung, Mobbing und Diskriminierung.
 Bei krankheits- oder unfallbedingter Arbeitsverhinderung hat er alle sinnvollen und angemessenen Möglichkeiten auszuschöpfen, um die erkrankte
 oder verunfallte angestellte Person rasch wieder in den Arbeitsprozess einzugliedern.
 3
-Der Personaldienst besorgt die Koordination und Kommunikation mit weiteren Beteiligten, insbesondere mit Ärztinnen und Ärzten, therapeutisch tätigen Fachpersonen, Beratungsstellen und Versicherungen. Er kann die dazu
-erforderlichen Personendaten beschaffen, bearbeiten und weitergeben.
+Die Hauptabteilung Personal und Organisation besorgt die Koordination
+und Kommunikation mit weiteren Beteiligten, insbesondere mit Ärztinnen
+und Ärzten, therapeutisch tätigen Fachpersonen, Beratungsstellen und Versicherungen. Sie kann die dazu erforderlichen Personendaten beschaffen,
+bearbeiten und weitergeben. *
 1
 
 Art. 9
 
 Rechtsbeistand
-
-1
 
 Die für personalrechtliche Entscheide zuständige Behörde entscheidet
 über die Übernahme der Kosten von Rechtsstreitigkeiten, welche der angestellten Person aus ungerechtfertigten Angriffen Dritter im Zusammenhang
@@ -192,21 +189,20 @@ mit der Aufgabenerfüllung erwächst.
 2
 Ergibt sich aus dem Rechtsstreit, dass die angestellte Person schuldhaft
 gehandelt hat, kann die für personalrechtliche Entscheide zuständige Behörde die Kosten ganz oder teilweise zurückfordern.
+1
+
+3
+
+II A/6/2
 2.2.2. Ferien
 Art. 10
 
 Feriendauer
 
-1
-
 Der jährliche Ferienanspruch der Angestellten beträgt:
 a.
 bis und mit Alter 49 und für Lernende:
-
 25 Tage;
-3
-
-II A/6/2
 b.
 ab Alter 50 bis und mit Alter 59:
 27 Tage;
@@ -217,11 +213,11 @@ ab Alter 60:
 Massgebend ist das Kalenderjahr, in dem das Alter erreicht wird.
 3
 Beginnt oder endet das Arbeitsverhältnis während des Kalenderjahres, bemisst sich die Feriendauer entsprechend der Anstellungsdauer.
+1
+
 Art. 11
 
 Ferienbezug und -übertrag
-
-1
 
 Der Bezug der Ferien ist mit der vorgesetzten Stelle rechtzeitig abzusprechen. Die Wünsche der Angestellten werden berücksichtigt, sofern der
 Betrieb sichergestellt ist.
@@ -238,69 +234,67 @@ a.
 einer höheren Anzahl von Ferientagen oder über eine längere Bezugsdauer;
 b.
 in das Langzeitkonto (Art. 77).
+1
+
 Art. 12
 
 Finanzielle Abgeltung, Rückforderung
-
-1
 
 Eine finanzielle Abgeltung der Ferien ist nur möglich, wenn die Ferien aus
 dienstlichen Gründen oder wegen Krankheit oder Unfalls bis zum Zeitpunkt
 des Austritts nicht mehr bezogen werden können.
 2
-Hat eine angestellte Person mehr Ferien bezogen, als ihr zusteht, erfolgt
-eine entsprechende Lohnkürzung durch den Personaldienst oder, sofern
-möglich, eine entsprechende Kürzung des Ferienanspruchs im folgenden
-Kalenderjahr.
+Hat eine angestellte Person mehr Ferien bezogen, als ihr zusteht, erfolgt eine entsprechende Lohnkürzung durch die Hauptabteilung Personal und Organisation oder, sofern möglich, eine entsprechende Kürzung des Ferienanspruchs im folgenden Kalenderjahr. *
 3
 Hinterbliebene einer angestellten Person, die verstorbenen ist, haben Anspruch auf finanzielle Abgeltung des Ferienguthabens im Umfang von maximal 25 Tagen, nach fünfjähriger Dienstdauer im Umfang von maximal 50 Tagen.
-Art. 13
 1
+
+Art. 13
 
 Ausgleich von Krankheits- und Unfalltagen
 
 Ferientage, die durch Krankheit oder Unfall beeinträchtigt werden, dürfen
 nachbezogen werden, wenn der Erholungszweck vereitelt wird.
-2
+1
+
+4
+
+II A/6/2
 Die krankheits- oder unfallbedingte Arbeitsunfähigkeit während der Ferien
 ist der vorgesetzten Stelle zu melden und mit einem Arztzeugnis zu belegen,
 welches die Arbeitsunfähigkeit vom ersten Tag an bescheinigt.
 3
 Werden Ferien während teilweiser krankheits- oder unfallbedingter Arbeitsunfähigkeit bezogen, zählen sie voll.
+2
 
-4
-
-II A/6/2
 Art. 14
 
 Neubemessung infolge Abwesenheiten
-
-1
 
 Bei Verhinderung an der Arbeitsleistung von mehr als 60 Arbeitstagen pro
 Kalenderjahr infolge Unfalls, Krankheit, Militär-, Zivilschutz-, Feuerwehr-, zivilen Ersatzdienstes oder Rekrutenschule wird der Ferienanspruch im Verhältnis zur Beschäftigungsdauer während des Kalenderjahres neu bemessen.
 2
 Bei Abwesenheiten infolge unbezahlten Urlaubs von mehr als 20 Arbeitstagen pro Kalenderjahr wird der Ferienanspruch im Verhältnis zur Beschäftigungsdauer während des Kalenderjahres neu bemessen.
+1
+
 Art. 15
 
 Ferienanspruch bei Stundenlohn
 
-1
-
 Die angestellte Person mit unregelmässigem Arbeitspensum, die im Stundenlohn angestellt ist, erhält ihren Ferien- und Feiertagslohn mit dem Lohn
 ausbezahlt.
 2
-Der Personaldienst legt die Höhe des Lohnzuschlags, abhängig von der
-Anzahl Ferien- und Feiertagen, in Prozenten des Lohns fest.
+Die Hauptabteilung Personal und Organisation legt die Höhe des Lohnzuschlags, abhängig von der Anzahl Ferien- und Feiertagen, in Prozenten des
+Lohns fest. *
 3
 Die Höhe des Ferien- und Feiertagslohns wird im Arbeitsvertrag und in den
 Lohnabrechnungen in Prozenten ausgewiesen.
+1
+
 2.2.3. Bezahlte und unbezahlte Urlaube
 Art. 16
 
 Kurzurlaube
-
-1
 
 Die angestellte Person hat für folgende Ereignisse Anspruch auf bezahlten
 Urlaub:
@@ -322,25 +316,25 @@ einen Tag für die Heirat eigener Kinder, Geschwister oder Eltern;
 b.
 einen Tag beim Hinschied von verwandten und verschwägerten
 oder anderen nahestehenden Personen;
-c.
+1
+
+5
+
+II A/6/2
 bis fünf Tage pro Jahr für unentgeltliche, leitende, betreuende
 oder beratende Tätigkeiten im Rahmen ausserschulischer Jugendarbeit in einer kulturellen oder sozialen Organisation sowie für die
 dazu notwendige Aus- und Weiterbildung;
 d.
 bis drei Tage pro Jahr für die Mitwirkung oder aktive Teilnahme an
 kulturellen oder sportlichen Anlässen mit nationaler oder internationaler Bedeutung;
-5
-
-II A/6/2
 e.
-
 bis drei Tage pro Fall bei Krankheit eigener Kinder oder bei Krankheit pflegebedürftiger Familienmitglieder, wenn die Hilfeleistung
 nicht von einer anderen Person wahrgenommen werden kann;
 f.
 einen Tag für die Stellensuche im Zusammenhang mit der Beendigung des Arbeitsverhältnisses;
 g.
 die für das Stillen im ersten Lebensjahr der eigenen Kinder erforderliche Zeit, maximal jedoch die Zeit gemäss Artikel 60 Absatz 2
-der Verordnung 1 zum Arbeitsgesetz 1);
+der Verordnung 1 zum Arbeitsgesetz1);
 h.
 bis vier Tage für die Dauer der militärischen Rekrutierung und Inspektionen inklusive obligatorischem Orientierungstag.
 3
@@ -348,13 +342,15 @@ bis vier Tage für die Dauer der militärischen Rekrutierung und Inspektionen in
 personalrechtliche Entscheide zuständige Behörde.
 4
 Die Bestimmungen gelten sinngemäss auch für Angestellte in eingetragener Partnerschaft und faktischer Lebensgemeinschaft.
+c.
+
 Art. 17
 
 Unbezahlter Urlaub, a. im Allgemeinen
 
 Sofern es die betrieblichen Bedürfnisse erlauben, kann die für personalrechtliche Entscheide zuständige Behörde unbezahlten Urlaub gewähren.
 2
-Die Leistung von Beiträgen an die Pensionskasse während eines unbezahl ten Urlaubs richtet sich nach den pensionskassenrechtlichen Bestimmungen.
+Die Leistung von Beiträgen an die Pensionskasse während eines unbezahlten Urlaubs richtet sich nach den pensionskassenrechtlichen Bestimmungen.
 3
 Bei einem zusammenhängenden unbezahlten Urlaub von mehr als 30 Kalendertagen erlischt die Unfallversicherung. Die angestellte Person hat die
 Möglichkeit, eine Abredeversicherung abzuschliessen.
@@ -363,21 +359,16 @@ Der Versicherungsschutz der Krankentaggeldversicherung richtet sich
 nach den Versicherungsbedingungen. Ein Übertritt in die Einzelversicherung
 ist nicht möglich.
 5
-Die Ausrichtung der Kinder- und Ausbildungszulagen während eines unbezahlten Urlaubs richtet sich nach der Verordnung über die Familienzulagen 2).
+Die Ausrichtung der Kinder- und Ausbildungszulagen während eines unbezahlten Urlaubs richtet sich nach der Verordnung über die Familienzulagen2).
 1
 
 Art. 18
 
 Unbezahlter Urlaub, b. Geburt eigener Kinder
 
+Wird das Arbeitsverhältnis nach der Geburt fortgesetzt, so kann die Angestellte im Anschluss an den bezahlten Mutterschaftsurlaub einen unbezahlten Urlaub beziehen.
 1
 
-Wird das Arbeitsverhältnis nach der Geburt fortgesetzt, so kann die Angestellte im Anschluss an den bezahlten Mutterschaftsurlaub einen unbezahlten Urlaub beziehen.
-2
-Der Angestellte kann innerhalb eines Jahres nach Geburt des eigenen Kindes einen unbezahlten Urlaub von bis zu vier Wochen beziehen. Er kann
-dazu den 13. Monatslohn einsetzen.
-3
-Die Gewährung des unbezahlten Urlaubs darf von der für personalrechtliche Entscheide zuständigen Behörde nur verwehrt werden, wenn schwerwiegende betriebliche Gründe dagegen sprechen.
 1)
 2)
 
@@ -387,11 +378,14 @@ SR 822.111
 SR 836.21
 
 II A/6/2
+Der Angestellte kann innerhalb eines Jahres nach Geburt des eigenen Kindes einen unbezahlten Urlaub von bis zu vier Wochen beziehen. Er kann dazu den 13. Monatslohn einsetzen.
+3
+Die Gewährung des unbezahlten Urlaubs darf von der für personalrechtliche Entscheide zuständigen Behörde nur verwehrt werden, wenn schwerwiegende betriebliche Gründe dagegen sprechen.
+2
+
 Art. 19
 
 Feiertage, arbeitsfreie Tage
-
-1
 
 Neben den Sonntagen haben die Angestellten Anspruch auf die folgenden
 bezahlten Feiertage:
@@ -426,39 +420,40 @@ c.
 Silvester.
 3
 Feiertage sowie arbeitsfreie Tage können nicht nachbezogen werden. Fallen sie in die Ferien, so zählen sie nicht als Ferientage.
+1
+
 2.2.4. Personalentwicklung
 Art. 20
 
 Berufliche Aus- und Weiterbildung
 
-1
-
 Die berufliche Aus- und Weiterbildung wird auf allen Stufen gefördert, soweit dies im Interesse des Kantons liegt.
 2
 Der Kanton sorgt für ein angemessenes und zielgerichtetes Aus- und Weiterbildungsprogramm.
+1
+
 Art. 21
 
 Verantwortlichkeiten
 
-1
-
 Die vorgesetzte Stelle plant mit der angestellten Person ihre berufliche Entwicklung.
 2
 Die angestellte Person hat keinen Anspruch darauf, eine von ihr gewünschte Aus- oder Weiterbildung zu besuchen.
-3
-Der Besuch von externen Aus- oder Weiterbildungsveranstaltungen während der Arbeitszeit ist von der vorgesetzten Stelle zu bewilligen. Sie kann
-den Besuch von Aus- und Weiterbildungsveranstaltungen anordnen.
-4
-Der Personaldienst bietet für die Angestellten Aus- oder Weiterbildungsveranstaltungen an. Der Besuch einzelner Veranstaltungen kann für obligatorisch erklärt werden.
+1
 
 7
 
 II A/6/2
+Der Besuch von externen Aus- oder Weiterbildungsveranstaltungen während der Arbeitszeit ist von der vorgesetzten Stelle zu bewilligen. Sie kann
+den Besuch von Aus- und Weiterbildungsveranstaltungen anordnen.
+4
+Die Hauptabteilung Personal und Organisation bietet für die Angestellten
+Aus- oder Weiterbildungsveranstaltungen an. Der Besuch einzelner Veranstaltungen kann für obligatorisch erklärt werden. *
+3
+
 Art. 22
 
 Aus- und Weiterbildungskosten
-
-1
 
 Die Aus- und Weiterbildungskosten umfassen:
 a.
@@ -469,11 +464,11 @@ der Aus- oder Weiterbildung anfallen, inklusive Anteil 13. Monatslohn und Sozial
 c.
 Spesen, die im Zusammenhang mit der Aus- oder Weiterbildung
 anfallen.
+1
+
 Art. 23
 
 Kostenübernahme
-
-1
 
 Bei individuellen Aus- oder Weiterbildungen, die in beidseitigem Interesse
 liegen, kann der Kanton bis 70 Prozent der Weiterbildungskosten übernehmen.
@@ -491,8 +486,12 @@ d.
 ab 30 000 Franken der Regierungsrat beziehungsweise die Verwaltungskommission der Gerichte.
 4
 Es können nur effektiv anfallende Kosten übernommen werden.
-Art. 24
 1
+
+8
+
+II A/6/2
+Art. 24
 
 Bindungszeit
 
@@ -508,25 +507,21 @@ b.
 Die Bindungszeit beginnt mit Abschluss der Aus- oder Weiterbildung.
 3
 Bei angeordneten Aus- oder Weiterbildungen kann die für die Kostenübernahme zuständige Instanz von der Bindungszeit Abstand nehmen.
+1
 
-8
-
-II A/6/2
 Art. 25
 
 Weiterbildungsvereinbarung
 
+Eine individuelle Aus- oder Weiterbildung, die eine Bindungszeit mit Rückerstattungspflicht auslöst, ist zwischen der für die Kostenübernahme zuständigen Instanz (Art. 23) und der angestellten Person im Einvernehmen mit
+der Hauptabteilung Personal und Organisation schriftlich zu vereinbaren. *
+2
+Die Weiterbildungsvereinbarung regelt die Einzelheiten der Aus- oder Weiterbildung. Sie wird von der Hauptabteilung Personal und Organisation erstellt. *
 1
 
-Eine individuelle Aus- oder Weiterbildung, die eine Bindungszeit mit Rückerstattungspflicht auslöst, ist zwischen der für die Kostenübernahme zuständigen Instanz (Art. 23) und der angestellten Person im Einvernehmen mit
-dem Personaldienst schriftlich zu vereinbaren.
-2
-Die Weiterbildungsvereinbarung regelt die Einzelheiten der Aus- oder Weiterbildung. Sie wird vom Personaldienst erstellt.
 Art. 26
 
 Rückerstattungspflicht
-
-1
 
 Kündigt die angestellte Person das Arbeitsverhältnis vor Beginn der Bindungszeit, hat sie sämtliche vom Kanton effektiv geleisteten Aus- und Weiterbildungskosten zurück zu erstatten.
 2
@@ -538,11 +533,11 @@ Nichtbestehen der Prüfung sind sämtliche vom Kanton effektiv geleisteten
 Aus- und Weiterbildungskosten zurück zu erstatten.
 4
 Die Rückzahlung kann mit Lohnansprüchen verrechnet werden.
+1
+
 Art. 27
 
 Verzicht auf Rückerstattung
-
-1
 
 Die für personalrechtliche Entscheide zuständige Behörde kann in Härtefällen auf die Rückerstattung der nach Artikel 26 Absätze 1 und 2 geschuldeten
 Beträge ganz oder teilweise verzichten.
@@ -551,22 +546,22 @@ Als Härtefall gilt die Kündigung des Arbeitsverhältnisses durch die angestell
 Krankheit oder Unfalls, einer finanziellen Notlage oder aus anderen, in ihrer
 Person liegenden Gründen, welche die Erfüllung der Arbeitsverpflichtung als
 unzumutbar erscheinen lassen.
-3
+1
+
+9
+
+II A/6/2
 Auf die Rückerstattung kann auch verzichtet werden, wenn die Kündigung
 des Arbeitsverhältnisses durch die angestellte Person auf Gründen beruht,
 die nicht in ihrer Person liegen, sofern sie kein Verschulden trifft.
 4
 Für den Verzicht auf die Rückerstattung in Fällen nach Artikel 26 Absatz 3
 und bei Beendigung des Arbeitsverhältnisses in gegenseitigem Einvernehmen gilt die Bestimmung sinngemäss.
+3
 
-9
-
-II A/6/2
 Art. 28
 
 Übernahme von Rückzahlungsverpflichtungen
-
-1
 
 Bei einer Neuanstellung kann die Anstellungsinstanz die nachgewiesenen
 Rückerstattungskosten der angestellten Person gegenüber der ehemaligen
@@ -577,6 +572,8 @@ von Nutzen ist.
 Bei einer Kostenübernahme ab 10 000 Franken entscheidet der Regierungsrat beziehungsweise die Verwaltungskommission der Gerichte.
 3
 Bei der Übernahme einer Rückzahlungsverpflichtung sind die Bestimmungen von Artikel 24 und 25 sinngemäss anwendbar.
+1
+
 Art. 29
 
 Abwesenheiten infolge Weiterbildung
@@ -584,8 +581,9 @@ Abwesenheiten infolge Weiterbildung
 An die Arbeitszeit können vollumfänglich angerechnet werden:
 a.
 angeordnete Aus- und Weiterbildungen;
-b.
-vom Personaldienst angebotene Aus- und Weiterbildungen;
+b. *
+von der Hauptabteilung Personal und Organisation angebotene
+Aus- und Weiterbildungen;
 c.
 externe Aus- und Weiterbildungen, die im überwiegenden Interesse des Kantons sind.
 2
@@ -596,31 +594,33 @@ Die Anrechnung von ganztägigen Abwesenheiten erfolgt maximal im Umfang von 8 St
 
 Art. 30
 
-Personalbeurteilung
-
-1
+Leistungs- und Entwicklungsdialog *
 
 Die vorgesetzten Stellen führen vor Ablauf der Probezeit und danach mindestens einmal jährlich ein Gespräch mit ihren Angestellten. Gegenstand
-des Gesprächs bildet die Beurteilung von Leistung und Verhalten.
+des Gesprächs bildet in erster Linie die fachliche und persönliche Entwicklung der angestellten Person sowie die Beurteilung von Leistung und Verhalten. *
 2
-Das Gespräch dient der Standortbestimmung und ist ein Instrument der
-Leistungssteuerung. Es bildet Grundlage für personalrechtliche Massnahmen und Entscheide.
+Es bildet Grundlage für personalrechtliche Massnahmen und Entscheide. *
 3
-Ist die angestellte Person mit der Beurteilung nicht einverstanden, so kann
-sie eine Besprechung mit der nächsthöheren vorgesetzten Stelle verlangen.
-4
-Der Personaldienst stellt die Beurteilungsinstrumente zur Verfügung und
-erlässt die entsprechenden Wegleitungen. Er kann für ein Vermittlungsgespräch beigezogen werden.
-2.2.5. Melderechte
-Art. 31
+Ist die angestellte Person mit dem Gesprächsergebnis nicht einverstanden,
+so kann sie eine Besprechung mit der nächsthöheren vorgesetzten Stelle
+verlangen. *
 1
 
-Konflikte am Arbeitsplatz
-
-Bei Konflikten am Arbeitsplatz wie sexueller Belästigung oder Mobbing so wie bei Streitigkeiten aus dem Arbeitsverhältnis können sich die Angestellten an die vorgesetzten Stellen wenden.
 10
 
 II A/6/2
+Die Hauptabteilung Personal und Organisation stellt geeignete Instrumente
+zur Verfügung und erlässt die entsprechenden Wegleitungen. Sie kann für
+ein Vermittlungsgespräch beigezogen werden. *
+4
+
+2.2.5. Melderechte
+Art. 31
+
+Konflikte am Arbeitsplatz
+
+Bei Konflikten am Arbeitsplatz wie sexueller Belästigung oder Mobbing sowie bei Streitigkeiten aus dem Arbeitsverhältnis können sich die Angestellten an die vorgesetzten Stellen wenden.
+2
 Reagiert die vorgesetzte Stelle nicht angemessen auf die Meldung oder ist
 sie als Ansprechpartner unzumutbar, können sich die Angestellten an die
 Anlauf- und Meldestelle wenden, sofern weder eine personalrechtliche
@@ -630,7 +630,7 @@ Die Anlauf- und Meldestelle nimmt die Meldungen entgegen und berät die
 angestellte Person. Die Meldungen bleiben vertraulich. Auf deren Wunsch
 hin würdigt sie die Meldung zuhanden der für personalrechtliche Entscheide
 zuständigen Stelle und begleitet sie im weiteren Verfahren.
-2
+1
 
 Art. 32
 
@@ -652,12 +652,13 @@ Meldungen unter Bezeichnung der angestellten Person, welche die Meldung
 gemacht hat, an die zuständigen Aufsichtsinstanzen.
 1
 
+11
+
+II A/6/2
 2.2.6. Weitere Rechte
 Art. 33
 
 Mitwirkung
-
-1
 
 Die Angestellten nehmen ihre sozialpartnerschaftlichen Mitwirkungs- und
 Mitspracherechte in der Regel über die Personalverbände und die Personalvertretung wahr.
@@ -668,15 +669,11 @@ Personalverbände jeweils auf vier Jahre gewählt werden. Im Übrigen konstituie
 Die Personalvertretung lässt sich zu Änderungen personalrechtlicher Erlasse vernehmen, wird zweimal jährlich zu Beratungen der Personalkommission
 eingeladen und übt weitere, ihr durch die Personalverbände übertragenen
 Aufgaben wahr.
+1
 
-11
-
-II A/6/2
 Art. 34
 
 Arbeitszeugnis
-
-1
 
 Die Angestellten können während der Dauer des Arbeitsverhältnisses jederzeit sowie bei Beendigung des Arbeitsverhältnisses von der vorgesetzten
 Stelle ein Arbeitszeugnis verlangen.
@@ -688,36 +685,47 @@ des Arbeitsverhältnisses zu beschränken.
 4
 Der Anspruch auf ein Lehrzeugnis richtet sich nach den Bestimmungen des
 Obligationenrechts.
+1
+
 Art. 35
 
 Betriebliche Vorschläge
 
-Die Angestellten können Vorschläge zur Verbesserung des Betriebs einreichen.
+Die Angestellten können Vorschläge zur Verbesserung des Betriebs oder
+zur Stellenbesetzung einreichen. *
 2
-Für umgesetzte Verbesserungsvorschläge kann eine Prämie ausgerichtet
-werden.
+Für umgesetzte Vorschläge kann eine Prämie ausgerichtet werden. *
 1
 
 Art. 36
 
-Teleheimarbeit
+Ort- und zeitunabhängiges Arbeiten *
 
+Die angestellte Person kann unter den Bedingungen von Absatz 2 ihre
+Arbeit orts- und zeitunabhängig erbringen, wobei dies grundsätzlich auf
+50 Prozent des vertraglichen Pensums beschränkt ist. *
+2
+Die angestellte Person kann mit der Zustimmung des Departementsvorstehers oder der Departementsvorsteherin beziehungsweise des Ratsschreibers oder der Ratsschreiberin oder des jeweiligen Präsidiums der Gerichte
+orts- und zeitunabhängige Arbeit vereinbaren, wenn sie: *
+a. *
+über einen Arbeitsplatz verfügt, welcher die Aufgabenerfüllung in
+vergleichbarer Weise wie am Dienstort zulässt;
+b. *
+keine betrieblichen Gründe entgegenstehen; und
+c. *
+die Arbeitsleistung innerhalb des Arbeitszeitrahmens (Art. 59) erfolgt.
 1
 
-Es besteht kein Anspruch auf Teleheimarbeit.
-2
-Die angestellte Person kann mit der für personalrechtliche Entscheide zuständigen Behörde regelmässige Teleheimarbeit vereinbaren, wenn sie:
-a.
-über einen privaten Arbeitsplatz verfügt, welcher die Aufgabenerfüllung in vergleichbarer Weise wie am Dienstort zulässt; und
-b.
-keine betrieblichen Gründe entgegenstehen.
-3
-Die Kosten des privaten Arbeitsplatzes gehen zulasten der angestellten
+12
+
+II A/6/2
+Die Kosten des externen Arbeitsplatzes gehen zulasten der angestellten
 Person. Der Kanton kann sich im Rahmen einer Vereinbarung an den Kosten
-beteiligen.
+beteiligen. *
 4
 Die angestellte Person hat in der Regel keinen Anspruch auf Nacht- oder
 Sonntagsdienstzulagen.
+3
 
 2.3. Pflichten der Angestellten
 2.3.1. Allgemeine Dienstpflichten
@@ -725,10 +733,10 @@ Art. 37
 
 Treuepflicht
 
-1
-
 Die Angestellten haben die Interessen des Kantons zu wahren und alles zu
 unterlassen, was diese beeinträchtigt.
+1
+
 Art. 38
 1
 
@@ -736,15 +744,10 @@ Arbeitspflicht
 
 Die angestellte Person hat die Arbeit persönlich zu erfüllen.
 
-12
-
-II A/6/2
 2.3.2. Geheimhaltungspflicht, Geschenkannahmeverbot
 Art. 39
 
 Geheimhaltungspflicht, Aktenedition
-
-1
 
 Die Geheimhaltungspflicht gilt nicht für Angelegenheiten, an deren Geheimhaltung keine öffentlichen Interessen oder keine schutzwürdigen Interessen Dritter bestehen.
 2
@@ -753,6 +756,8 @@ straf- oder verwaltungsrechtlichen Verfahren entscheidet die für personalrechtl
 über die Beendigung des Arbeitsverhältnisses hinaus bestehen.
 3
 Über die Edition dienstlicher Akten in zivil-, straf- oder verwaltungsrechtlichen Verfahren entscheidet die für personalrechtliche Entscheide zuständige Behörde.
+1
+
 Art. 40
 
 Geschenkannahmeverbot
@@ -766,7 +771,11 @@ a.
 vom Regierungsrat beschlossene oder bewilligte Personalvergünstigungen Dritter;
 b.
 von Berufsorganisationen für ihre Mitglieder vereinbarte Vorzugsbedingungen;
-c.
+1
+
+13
+
+II A/6/2
 Höflichkeitsgeschenke von geringfügigem Wert im sozial üblichen
 Rahmen.
 3
@@ -774,29 +783,23 @@ Die angestellte Person meldet der vorgesetzten Stelle, wenn ihr Zuwendungen oder
 Zweifel über die Beeinträchtigung der Unabhängigkeit besteht.
 4
 Die vorgesetzte Person entscheidet über das weitere Vorgehen.
-1
+c.
 
 Art. 41
 
 Einladungen
-
-1
 
 Die angestellte Person lehnt Einladungen ab, wenn deren Annahme ihre
 Unabhängigkeit oder ihre Handlungsfähigkeit beeinträchtigen könnte, insbesondere im Zusammenhang mit einem Beschaffungs- oder Entscheidprozess.
 2
 In Zweifelsfällen klärt die angestellte Person mit der vorgesetzten Stelle ab,
 ob sie die Einladung annehmen darf.
+1
 
-13
-
-II A/6/2
 2.3.3. Nebentätigkeiten, Unvereinbarkeit
 Art. 42
 
 Melde- und Bewilligungspflicht
-
-1
 
 Angestellte mit einem Beschäftigungsgrad von mindestens 50 Prozent haben die Nomination, Annahme oder Ausübung öffentlicher Ämter sowie folgender Nebenbeschäftigungen zu melden:
 a.
@@ -822,36 +825,33 @@ d.
 Nebenbeschäftigungen, sofern Interessenkonflikte nicht ausgeschlossen sind;
 e.
 Nebenbeschäftigungen, sofern für deren Ausübung Arbeitszeit beansprucht wird.
-5
+1
+
+14
+
+II A/6/2
 Die für personalrechtliche Entscheide zuständige Behörde bewilligt oder
 verweigert die Ausübung von Nebenbeschäftigungen oder von öffentlichen
 Ämtern.
+5
+
 Art. 43
 
 Beanspruchung von Arbeitszeit, Ablieferung von Nebeneinkünften
-
-1
 
 Nebenbeschäftigungen oder die Ausübung öffentlicher Ämter sind in der
 Freizeit zu verrichten. Die dafür aufgewendete Zeit ist nicht an die bezahlte
 Arbeitszeit anrechenbar.
 2
 Davon ausgenommen ist die Mitwirkung in externen Behörden, Kommissionen oder anderen Institutionen, wenn die Tätigkeit zur Funktionsausübung gehört oder wenn die angestellte Person die Tätigkeit als Vertretender des Kantons im Sinne von Artikel 21 des Regierungs- und Verwaltungsorganisationsgesetzes1) ausübt. Die dafür aufgewendete Zeit gilt als Arbeitszeit, die dafür erhaltenen Honorare und Vergütungen sind dem Kanton abzuliefern, davon ausgenommen sind Sitzungsgelder und Spesen.
-
-1)
-
-14
-
-GS II A/3/2
-
-II A/6/2
+3
 Wird für Nebenbeschäftigungen oder die Ausübung öffentlicher Ämter ausnahmsweise bezahlte, nicht durch Mehrarbeit kompensierte Arbeitszeit beansprucht, sind die dafür erhaltenen Honorare und Vergütungen abzuliefern.
 4
 Für die Ausübung bewilligter öffentlicher Ämter wird bezahlter Urlaub von
 bis zu zehn Tagen pro Kalenderjahr gewährt. Bei der Festlegung der Höhe
 des bezahlten Urlaubs sind die effektive zeitliche Beanspruchung und die
 Höhe der Vergütung, welche für die Ausübung des öffentlichen Amts ausgerichtet wird, zu berücksichtigen.
-3
+1
 
 Art. 44
 
@@ -871,84 +871,89 @@ Art. 45
 
 Arbeitsverhinderung, vertrauensärztliche Untersuchung
 
-1
-
 Arbeitsabsenzen infolge Krankheit und Unfalls sind der vorgesetzten Stelle
 unverzüglich zu melden.
-2
+1
+
+1)
+
+GS II A/3/2
+
+15
+
+II A/6/2
 Arbeitsabsenzen infolge Krankheit und Unfalls von mehr als fünf Arbeitstagen sind mit einem Arztzeugnis zu belegen. In begründeten Fällen kann die
 vorgesetzte Stelle schon vor Ablauf von fünf Tagen ein Arztzeugnis verlangen.
 3
 Die Lohnfortzahlung bei Arbeitsverhinderung infolge Krankheit oder Unfalls
 kann von einer vertrauensärztlichen Untersuchung abhängig gemacht werden.
 4
-Der Personaldienst kann jederzeit nach Rücksprache mit der vorgesetzten
-Stelle oder auf Veranlassung der vorgesetzten Stelle eine vertrauensärztliche Untersuchung anordnen.
+Die Hauptabteilung Personal und Organisation kann jederzeit nach Rücksprache mit der vorgesetzten Stelle oder auf Veranlassung der vorgesetzten
+Stelle eine vertrauensärztliche Untersuchung anordnen. *
+2
+
 Art. 46
 
 Wiederaufnahme der Arbeit
 
-1
-
 Die angestellte Person:
 a.
-beteiligt sich aktiv an eingeleiteten Massnahmen zur Wiederaufnahme der bisherigen Tätigkeit oder zur Wiedereingliederung in
-eine andere Erwerbstätigkeit;
+beteiligt sich aktiv an eingeleiteten Massnahmen zur Wiederaufnahme der bisherigen Tätigkeit oder zur Wiedereingliederung in eine andere Erwerbstätigkeit;
 b.
 trifft die ihr zumutbaren Vorkehrungen, um Dauer und Ausmass
 der Arbeitsverhinderung zu verringern;
 c.
 informiert die vorgesetzte Stelle über den Zeitpunkt und den Umfang der voraussichtlichen und definitiven Wiederaufnahme der
 Arbeit.
-15
+1
 
-II A/6/2
 2.4. Beendigung
 Art. 47
 
 Besondere Kündigungsfristen und -termine
 
+Sofern vertraglich nicht ausgeschlossen, kann ein befristetes Arbeitsverhältnis unter Einhaltung einer Kündigungsfrist von einem Monat auf das Ende eines Monats gekündigt werden.
 1
 
-Sofern vertraglich nicht ausgeschlossen, kann ein befristetes Arbeitsverhältnis unter Einhaltung einer Kündigungsfrist von einem Monat auf das
-Ende eines Monats gekündigt werden.
 Art. 48
 
 Kündigung durch die angestellte Person
 
-1
-
 Die Kündigung des Arbeitsverhältnisses durch die angestellte Person ist
 der vorgesetzten Stelle schriftlich mitzuteilen.
+1
+
 Art. 49
 
 Erreichen der Altersgrenze, Pensionierung aus gesundheitlichen
 Gründen
-
-1
 
 Für Lehrpersonen an kantonalen Schulen endet das Arbeitsverhältnis ohne
 Kündigung am Ende des Semesters oder des Schuljahres, in dem sie die ordentliche Altersgrenze erreichen.
 2
 Bei einer Pensionierung aus gesundheitlichen Gründen endet das Arbeitsverhältnis ohne Kündigung spätestens am Ende des Monats, in welchem die
 Invalidenversicherungsstelle ihren Entscheid eröffnet.
+1
+
+16
+
+II A/6/2
 Art. 50
 
 Vorzeitige Alterspensionierung, a. Einlage in Pensionskasse
-
-1
 
 Liegt ein Härtefall vor, kann der Kanton die bis zum Erreichen der ordentlichen Altersgrenze durch entgangene Prämienzahlungen entstehende
 Schmälerung der pensionskassenrechtlichen Vorsorgeleistung durch eine
 einmalige Einlage in die Pensionskasse ganz oder teilweise ausgleichen.
 2
-Ordnet der Kanton die vorzeitige Alterspensionierung an, so hat der Aus gleich nach Absatz 1 unabhängig vom Vorliegen eines Härtefalles zu erfolgen.
+Ordnet der Kanton die vorzeitige Alterspensionierung an, so hat der Ausgleich nach Absatz 1 unabhängig vom Vorliegen eines Härtefalles zu erfolgen.
 3
 Über den Ausgleich der durch die vorzeitige Alterspensionierung erfolgten
 Schmälerung der pensionskassenrechtlichen Vorsorgeleistung und über die
 Anordnung einer vorzeitigen Alterspensionierung entscheidet die für personalrechtliche Entscheide zuständige Behörde.
-Art. 51
 1
+
+Art. 51
 
 Vorzeitige Alterspensionierung, b. Übergangsrente
 
@@ -958,12 +963,9 @@ einfachen AHV-Altersrente ausrichten.
 2
 Für die Berechnung der Höhe ist der durchschnittliche Beschäftigungsgrad
 der letzten fünf Jahre massgebend.
-
-16
-
-II A/6/2
+3
 Die Übergangsrenten sind gemäss Artikel 7 Buchstabe q der Verordnung
-über die Alters- und Hinterlassenenversicherung 1) beitragspflichtig. Die Beiträge werden im Zeitpunkt des Antritts einer vorzeitigen Pensionierung fällig.
+über die Alters- und Hinterlassenenversicherung1) beitragspflichtig. Die Beiträge werden im Zeitpunkt des Antritts einer vorzeitigen Pensionierung fällig.
 Die angestellte Person übernimmt die eigenen Beiträge für die AHV und ALV.
 4
 Die Übergangsrente wird gekürzt, soweit das Gesamteinkommen aufgrund
@@ -972,10 +974,10 @@ mit Leistungen aus Renten und Vorsorge mehr als 90 Prozent des früheren
 Einkommens ausmacht.
 5
 Bezügerinnen und Bezüger von Übergangsrenten sind verpflichtet, die Aufnahme einer neuen oder einer über den bisherigen Umfang hinausgehenden
-Erwerbstätigkeit und das dabei erzielte Erwerbseinkommen dem Personaldienst zu melden.
+Erwerbstätigkeit und das dabei erzielte Erwerbseinkommen der Hauptabteilung Personal und Organisation zu melden. *
 6
 Über die Ausrichtung und eine allfällige Kürzung der Übergangsrente entscheidet die für personalrechtliche Entscheide zuständige Behörde.
-3
+1
 
 Art. 52
 
@@ -987,25 +989,7 @@ mit dem bisherigen versicherten Lohn weiterführen, ganz oder teilweise beteilig
 2
 Auf die Gewährung einer teil- oder schrittweisen Pensionierung und die
 finanzielle Beteiligung des Kantons besteht kein Anspruch.
-3
-Die Beteiligung ist auf die Beiträge an die Pensionskasse beschränkt, die
-sich aus der Differenz zwischen dem bisherigen versicherten Lohn und dem
-versicherten Lohn, der sich aus dem aktuell anrechenbaren Jahreslohn ergibt.
-4
-Die für personalrechtliche Entscheide zuständige Behörde entscheidet unter Berücksichtigung der betrieblichen Bedürfnisse. Sie legt den Grad und
-Zeitpunkt der teil- oder schrittweisen Pensionierung und eine allfällige Weiterbeschäftigung über den Zeitpunkt der ordentlichen Pensionierung im Einvernehmen mit der angestellten Person fest und bestimmt die Höhe der
-finanziellen Beteiligung.
 1
-
-Art. 53
-
-Aufgeschobener Altersrücktritt
-
-1
-
-Die Weiterbeschäftigung nach Erreichen der Altersgrenze erfolgt im Rahmen eines befristeten Arbeitsverhältnisses.
-2
-Es erfolgt keine Anrechnung der nach Erreichen der Altersgrenze geleisteten Dienstzeiten.
 
 1)
 
@@ -1014,19 +998,36 @@ SR 831.101
 17
 
 II A/6/2
+Die Beteiligung ist auf die Beiträge an die Pensionskasse beschränkt, die
+sich aus der Differenz zwischen dem bisherigen versicherten Lohn und dem
+versicherten Lohn, der sich aus dem aktuell anrechenbaren Jahreslohn ergibt.
+4
+Die für personalrechtliche Entscheide zuständige Behörde entscheidet unter Berücksichtigung der betrieblichen Bedürfnisse. Sie legt den Grad und
+Zeitpunkt der teil- oder schrittweisen Pensionierung und eine allfällige Weiterbeschäftigung über den Zeitpunkt der ordentlichen Pensionierung im Einvernehmen mit der angestellten Person fest und bestimmt die Höhe der
+finanziellen Beteiligung.
+3
+
+Art. 53
+
+Aufgeschobener Altersrücktritt
+
+Die Weiterbeschäftigung nach Erreichen der Altersgrenze erfolgt im Rahmen eines befristeten Arbeitsverhältnisses.
+2
+Es erfolgt keine Anrechnung der nach Erreichen der Altersgrenze geleisteten Dienstzeiten.
+1
+
 Art. 54
 
 Aufhebung oder Anpassung der Stelle
 
+Die Abfindung nach Artikel 46a Absatz 1 des Personalgesetzes wird in Monatslöhnen ohne Zulagen berechnet und innerhalb folgenden Rahmens anhand der persönlichen Verhältnisse durch die Anstellungsinstanz festgelegt:
 1
 
-Die Abfindung nach Artikel 46a Absatz 1 des Personalgesetzes wird in Monatslöhnen ohne Zulagen berechnet und innerhalb folgenden Rahmens anhand der persönlichen Verhältnisse durch die Anstellungsinstanz festgelegt:
 Dienstjahre
 Lebensjahre 35–39
 Lebensjahre 40–49
 Lebensjahre 50–60
 Lebensjahre ab 60
-2
 
 5–9
 0–3
@@ -1056,11 +1057,11 @@ Verhältnisse und die Umstände des Stellenverlusts zu berücksichtigen.
 3
 Zusätzliche Kostenbeteiligungen an Umschulungen oder Berufsneuorientierungen bilden die Ausnahme. Sie dürfen höchstens im Umfang von drei
 Monatslöhnen erfolgen.
+2
+
 Art. 55
 
 Entschädigung bei unrechtmässiger Kündigung
-
-1
 
 Beurteilt eine Beschwerdeinstanz eine Kündigung als nach Artikel 55a Absatz 1 Buchstabe a des Personalgesetzes unrechtmässig, legt sie die Höhe
 der Entschädigung fest.
@@ -1076,13 +1077,18 @@ d.
 das Lebensalter und die soziale Lage;
 e.
 die bisherigen Leistungen und das Verhalten;
+1
+
+18
+
+II A/6/2
 f.
+
 den Grad des Mitverschuldens.
 
 3. Arbeitszeit
 3.1. Allgemeine Bestimmungen
 Art. 56
-1
 
 Grundsätze
 
@@ -1091,87 +1097,61 @@ Aufgaben auszurichten. Die Interessen der externen und internen Kundschaft haben
 des Teams gegenüber denjenigen der einzelnen Angestellten.
 2
 Arbeitszeitregelungen können aus betrieblichen Gründen oder bei Missbrauch eingeschränkt werden.
+1
 
-18
-
-II A/6/2
 Art. 57
 
 Sollarbeitszeit
-
-1
 
 Die Sollarbeitszeit bei einer Vollzeitbeschäftigung beträgt unter Vorbehalt
 spezialgesetzlicher Regelungen 8 Stunden und 24 Minuten (8,4 Stunden) pro
 Tag.
 2
-Der Personaldienst berechnet unter Berücksichtigung der Feiertage und
-arbeitsfreien Tage die jährliche und monatliche Sollarbeitszeit und gibt diese
-jeweils im Voraus bekannt.
+Die Hauptabteilung Personal und Organisation berechnet unter Berücksichtigung der Feiertage und arbeitsfreien Tage die jährliche und monatliche
+Sollarbeitszeit und gibt diese jeweils im Voraus bekannt. *
+1
+
 Art. 58
 
 Arbeitszeitvarianten
 
+Sofern es die betrieblichen Bedürfnisse erlauben, können Angestellte mit
+einem Pensum vom mindestens 80 Prozent und mit vorgängiger Zustimmung der vorgesetzten Stelle eine der folgenden Arbeitszeitvarianten wählen: *
+Variante
+Lohn in Prozenten des Pensums *
+Ausgleichstage
 1
 
-Sofern es die betrieblichen Bedürfnisse erlauben, können vollzeitliche
-Angestellte mit vorgängiger Zustimmung der vorgesetzten Stelle eine der
-folgenden Arbeitszeitvarianten wählen:
-Variante Wochenstunden
 1
-42
 2
-42
 3
-42
 4
-42
-5
-40
-6
-40
-7
-40
-2
 
-Tagesstunden
-8:24
-8:24
-8:24
-8:24
-8:00
-8:00
-8:00
-
-Lohn in Prozenten
 98.0
 96.0
 94.0
 92.0
-95.2
-93.2
-91.2
 
-Ausgleichstage
 5
 10
 15
 20
-0
-5
-10
 
-Die gewählte Variante gilt für ein Kalenderjahr. Ohne anders lautenden Ent scheid gilt sie unverändert auch im folgenden Jahr, maximal jedoch für drei
+Die gewählte Variante gilt für ein Kalenderjahr. Ohne anders lautenden Entscheid gilt sie unverändert auch im folgenden Jahr, maximal jedoch für drei
 Jahre.
 3
-Bei Festlegung einer Variante mit einem Jahreslohn von weniger als 100
-Prozent übernimmt der Kanton während längstens drei Jahren die Arbeitgeberbeiträge an die berufliche Vorsorge für den Unterschied zwischen dem
-tatsächlichen Jahreslohn und dem Jahreslohn zu 100 Prozent.
+Bei Festlegung einer Variante mit einem Jahreslohn von weniger als
+100 Prozent des Pensums übernimmt der Kanton während längstens drei
+Jahren die Arbeitgeberbeiträge an die berufliche Vorsorge für den Unterschied zwischen dem tatsächlichen Jahreslohn und dem vertraglichen
+Jahreslohn. *
+2
+
+19
+
+II A/6/2
 Art. 59
 
 Arbeitszeitrahmen
-
-1
 
 Soweit keine festen Einsatzpläne bestehen, ist die Arbeit von Montag bis
 Freitag zwischen 06.00 Uhr und 20.00 Uhr zu leisten.
@@ -1185,23 +1165,24 @@ vorgesetzte Stelle.
 Für Angestellte in Führungspositionen, Angestellte mit Pikettdienst und
 weiteren, durch die für personalrechtliche Entscheide zuständige Behörde
 bezeichneten Funktionen kann die Arbeit auch ausserhalb des Arbeitszeitrahmens erfolgen.
+1
 
-19
-
-II A/6/2
 Art. 60
 
 Erreichbarkeit
 
-1
-
-Die für personalrechtliche Entscheide zuständigen Behörden und vorgesetzten Stellen gewährleisten die Erreichbarkeit ihrer Organisationseinheiten
-für die Öffentlichkeit von Montag bis Freitag zwischen 08.00 Uhr und 12.00
-Uhr sowie zwischen 13.30 Uhr und 17.00 Uhr und am Donnerstag bis 17.30
-Uhr.
+Die Departemente, die Staatskanzlei und die Gerichte gewährleisten die
+generelle Erreichbarkeit ihrer Organisationseinheiten für die Öffentlichkeit
+von Montag bis Freitag zwischen 08.00 Uhr und 12.00 Uhr sowie zwischen
+13.30 Uhr und 17.00 Uhr und am Donnerstag bis 17.30 Uhr. *
 2
 Vor Feiertagen und öffentlichen Ruhetagen ist die Erreichbarkeit bis 16.30
 Uhr sicher zu stellen.
+3
+Die Schalteröffnungszeiten können mit Zustimmung des Departements, der
+Staatskanzlei oder der Gerichte abweichend von der generellen Erreichbarkeit gemäss Absatz 1 und 2 ausgestaltet werden. *
+1
+
 Art. 61
 
 Pausen
@@ -1217,22 +1198,24 @@ Art. 62
 
 Zeiterfassung
 
-1
-
 Die Angestellten haben ihre Arbeitszeit und Abwesenheiten elektronisch
 mit dem dafür vorgesehenen System zu erfassen.
 2
 Über Ausnahmen entscheidet die für personalrechtliche Entscheide zuständige Behörde.
 3
-Die vorgesetzte und für die Zeiterfassung verantwortliche Stelle sowie der
-Personaldienst dürfen jederzeit Einsicht in die Zeiterfassungsdaten nehmen.
+Die vorgesetzte und für die Zeiterfassung verantwortliche Stelle sowie die
+Hauptabteilung Personal und Organisation dürfen jederzeit Einsicht in die
+Zeiterfassungsdaten nehmen. *
 4
-Die Kontrolle, Unterzeichnung und Aufbewahrung der Zeiterfassungsdaten
-richtet sich nach den Wegleitungen des Personaldienstes.
+Die Kontrolle, Visierung und Aufbewahrung der Zeiterfassungsdaten richtet
+sich nach den Wegleitungen der Hauptabteilung Personal und Organisation. *
+1
 
+20
+
+II A/6/2
 3.2. Abwesenheiten
 Art. 63
-1
 
 Bezahlte Abwesenheiten
 
@@ -1247,33 +1230,30 @@ ist die benötigte Zeit als Krankheit beziehungsweise Unfall an die Arbeitszeit
 anzurechnen, wenn ein entsprechendes Arztzeugnis vorliegt.
 4
 Bei Teilnahme an Personalanlässen wird die tägliche Sollarbeitszeit angerechnet, höchstens jedoch 8 Stunden und 24 Minuten.
-20
-
-II A/6/2
-Bei der Teilnahme an Personalanlässen von kurzer Dauer kann maximal eine Stunde als Arbeitszeit angerechnet werden.
 5
+Bei der Teilnahme an Personalanlässen von kurzer Dauer kann maximal eine Stunde als Arbeitszeit angerechnet werden.
+1
 
 Art. 64
 
 Unbezahlte Abwesenheiten
 
-Abwesenheiten aus privaten Gründen wie insbesondere ordentliche Arztund Zahnarztbesuche oder Apéros gelten nicht als Arbeitszeit.
+Abwesenheiten aus privaten Gründen oder die Teilnahme an Anlässen mit
+überwiegend nicht dienstlichem Charakter gelten nicht als Arbeitszeit. *
 2
-Sie sind wenn möglich so zu legen, dass sie ausserhalb der ordentlichen
-Arbeitszeiten erfolgen.
+…*
 1
 
 Art. 65
 
 Aussendienst
 
-1
-
 Bei erforderlichen Arbeitseinsätzen ausserhalb des Arbeitsortes wird der
 tatsächliche Zeitaufwand als Arbeitszeit angerechnet.
 2
 Die Reisezeit zwischen Arbeitsort und Einsatzort gilt als Arbeitszeit. Liegt
 der Einsatzort näher beim Wohnort der angestellten Person, wird die Reisezeit ab Wohnort zum Einsatzort als Arbeitszeit angerechnet.
+1
 
 3.3. Arbeitszeitformen
 3.3.1. Flexible und feste Arbeitszeiten
@@ -1281,21 +1261,23 @@ Art. 66
 
 Flexible Arbeitszeiten
 
-1
-
 Für alle voll- und teilzeitbeschäftigten Angestellten, die nicht an feste
 Arbeitszeiten gebunden sind, gilt das Modell der Jahresarbeitszeit (Art. 68
 bis 72).
 2
 Wenn es die betrieblichen Bedürfnisse erfordern, so kann die vorgesetzte
 Stelle ausnahmsweise das Modell der Monatsarbeitszeit anordnen.
-3
+1
+
+21
+
+II A/6/2
 Teilzeitbeschäftigte Angestellte legen mit der vorgesetzten Stelle ihre Arbeitseinsätze an den einzelnen Wochentagen fest. Der vereinbarte Einsatzplan bleibt in der Regel während des Kalenderjahres unverändert.
+3
+
 Art. 67
 
 Feste Arbeitszeiten
-
-1
 
 Feste Arbeitszeiten sind angezeigt, falls die Organisationseinheit aus
 betrieblichen Gründen:
@@ -1304,37 +1286,34 @@ an Dienst- beziehungsweise Einsatzpläne oder Schichtdienst gebunden ist;
 b.
 die Leistungserbringung nicht anders sichergestellt werden kann.
 2
-Die Arbeitszeiten werden in Absprache mit der angestellten Person im Voraus in Einsatzplänen festgelegt. Die Angestellten sind an die darin festgeleg ten Arbeitszeiten gebunden.
+Die Arbeitszeiten werden in Absprache mit der angestellten Person im Voraus in Einsatzplänen festgelegt. Die Angestellten sind an die darin festgelegten Arbeitszeiten gebunden.
+1
 
-21
-
-II A/6/2
 3.3.2. Jahresarbeitszeit
 Art. 68
 
 Zweck
 
-1
-
 Mit der Jahresarbeitszeit soll die Arbeitszeit an Schwankungen der Arbeitsbelastung während des Jahres sowie an die unterschiedlichen Bedürfnisse
 der Angestellten angepasst werden.
+1
+
 Art. 69
 
 Arbeitsleistung, Zeitausgleich
 
-1
-
 Die jährliche Sollarbeitszeit kann innert weniger als zwölf Monaten erbracht
 werden.
 2
-Die An- und Abwesenheiten der Angestellten sowie der Zeitpunkt und Um fang des Zeitausgleichs sind zwischen der vorgesetzten Stelle und der
+Die An- und Abwesenheiten der Angestellten sowie der Zeitpunkt und Umfang des Zeitausgleichs sind zwischen der vorgesetzten Stelle und der
 angestellten Person abzusprechen.
 3
 Der Zeitausgleich kann zusammenhängend erfolgen.
 4
-Zur Bewirtschaftung der Arbeitszeit während des Jahres stellt der Personaldienst den vorgesetzten Stellen ein Steuerungssystem (Ampelsteuerung)
-zur Verfügung, das abhängig vom aktuellen Zeitsaldo verschiedene Phasen
-mit unterschiedlichen Massnahmen vorsieht.
+Zur Bewirtschaftung der Arbeitszeit während des Jahres stellt die Hauptabteilung Personal und Organisation den vorgesetzten Stellen ein Steuerungssystem (Ampelsteuerung) zur Verfügung, das abhängig vom aktuellen
+Zeitsaldo verschiedene Phasen mit unterschiedlichen Massnahmen vorsieht. *
+1
+
 Art. 70
 1
 
@@ -1346,10 +1325,12 @@ Art. 71
 
 Zeitsaldo und -übertrag
 
+Der Zeitsaldo ist die positive oder negative Differenz zwischen der Sollarbeitszeit und der tatsächlich erbrachten Arbeitszeit eines Jahres.
 1
 
-Der Zeitsaldo ist die positive oder negative Differenz zwischen der Sollarbeitszeit und der tatsächlich erbrachten Arbeitszeit eines Jahres.
-2
+22
+
+II A/6/2
 Die Abrechnungsperiode entspricht dem Kalenderjahr. Die vorgesetzten
 Personen können aus betrieblichen Gründen einen anderen Abrechnungszeitpunkt bestimmen.
 3
@@ -1359,8 +1340,9 @@ auf das neue Kalenderjahr übertragen werden.
 Der zum Abrechnungszeitpunkt + 60 Stunden übersteigende Teil des Zeitkontos verfällt ohne Vergütung.
 5
 Der zum Abrechnungszeitpunkt - 60 Stunden übersteigende Teil des Zeitkontos ist in der Regel mit einem Lohnabzug auszugleichen.
+2
+
 Art. 72
-1
 
 Beendigung Arbeitsverhältnis
 
@@ -1368,17 +1350,14 @@ Vor Beendigung des Arbeitsverhältnisses ist ein positiver oder negativer
 Zeitsaldo auszugleichen.
 2
 Ein positiver Zeitsaldo verfällt am Austrittstag ohne Vergütung.
-
-22
-
-II A/6/2
+3
 Die für personalrechtliche Entscheide zuständige Behörde kann ausnahmsweise eine Vergütung bewilligen, wenn ein Ausgleich des positiven
 Zeitsaldos aus betrieblichen Gründen oder wegen Krankheit oder Unfalls bis
 zum Austrittstag nicht möglich war.
 4
 Ein negativer Zeitsaldo am Austrittstag führt zu einem entsprechenden
 Lohnabzug oder zur Rückforderung des zu viel bezahlten Lohnes.
-3
+1
 
 3.3.3. Monatsarbeitszeit
 Art. 73
@@ -1386,15 +1365,13 @@ Art. 73
 Arbeitsleistung
 
 Die jährliche Sollarbeitszeit ist monatlich anteilsmässig zu erbringen.
-2
 Die An- und Abwesenheiten der Angestellten sind zwischen der vorgesetzten Stelle und der angestellten Person abzusprechen.
 1
+2
 
 Art. 74
 
 Zeitausgleich
-
-1
 
 Der Zeitsaldo ergibt sich aus der täglich anrechenbaren Arbeitszeit abzüglich der täglichen Sollarbeitszeit.
 2
@@ -1406,22 +1383,24 @@ werden.
 4
 Der halbtage- oder tageweise Ausgleich ist auf höchstens 25 ganze
 Arbeitstage pro Kalenderjahr beschränkt.
+1
+
 Art. 75
 
 Zeitübertrag, Beendigung Arbeitsverhältnis
 
-1
-
 Der Übertrag auf den nächsten Monat darf höchstens +/- 60 Stunden betragen.
 2
 Bei der Beendigung des Arbeitsverhältnisses gilt Artikel 72 sinngemäss.
+1
 
+23
+
+II A/6/2
 3.4. Langzeitkonto
 Art. 76
 
 Gegenstand
-
-1
 
 Das Langzeitkonto ist ein persönliches Arbeitszeitkonto zum Ansparen von
 Zeitguthaben.
@@ -1431,12 +1410,10 @@ beim Kanton angestellt sind.
 3
 Das Langzeitkonto ist mit der für personalrechtliche Entscheide zuständigen Behörde und für Personen, die vom Regierungsrat angestellt werden,
 mit dem Departementsvorsteher oder der Departementsvorsteherin beziehungsweise dem Ratsschreiber oder der Ratsschreiberin schriftlich zu vereinbaren.
-23
-
-II A/6/2
+4
 Die Vereinbarung regelt die Anspardauer sowie die Art und den Zeitraum
 der Verwendung des Zeitguthabens.
-4
+1
 
 Art. 77
 
@@ -1460,8 +1437,6 @@ Art. 78
 
 Verwendung
 
-1
-
 Das angesparte Zeitguthaben ist bis spätestens innert dreier Jahre nach
 Ablauf der Anspardauer zu verwenden für:
 a.
@@ -1473,44 +1448,47 @@ vorzeitige Alterspensionierung.
 2
 Langjährige Angestellte im Monatslohn können mit dem angesparten Zeitguthaben ab dem vollendeten 10. Dienstjahr einen bezahlten Langzeiturlaub
 beziehen, wenn keine dienstlichen Gründe dagegensprechen.
+1
+
 Art. 79
 
 Beendigung Arbeitsverhältnis
 
-1
-
 Vor Beendigung des Arbeitsverhältnisses ist das Zeitguthaben auszugleichen.
 2
 Ein positives Zeitguthaben verfällt am Austrittstag ohne Vergütung.
-3
+1
+
+24
+
+II A/6/2
 Die für personalrechtliche Entscheide zuständige Behörde kann ausnahmsweise eine Vergütung bewilligen, wenn ein Ausgleich des Zeitguthabens aus betrieblichen Gründen oder wegen Krankheit oder Unfalls bis zum
 Austrittstag nicht möglich war.
+3
 
 4. Entlöhnung
 4.1. Einreihung der Stellen
 Art. 80
-1
 
 Arbeitsplatzbewertung
 
 Die Bewertung der Funktionen gemäss Artikel 7 der Lohnverordnung erfolgt nach folgenden Kriterien:
 a.
 fachliche Anforderungen;
-b.
-Kommunikationsanforderungen;
-24
-
-II A/6/2
-c.
-Führungsanforderungen;
-d.
-Schwierigkeitsgrad der Aufgabe;
-e.
-Verantwortungsrahmen;
-f.
-Handlungsspielraum;
-g.
-physische Belastungen;
+b. *
+Kommunikation und Sozialkompetenz;
+c. *
+operative Personalführung;
+c1. *
+übergeordnete Personalführung;
+d. *
+Komplexität der Aufgaben;
+e. *
+…
+f. *
+Handlungsspielraum und Fachverantwortung;
+g. *
+physische und emotionale Belastung;
 h.
 Umgebungseinflüsse.
 2
@@ -1519,12 +1497,12 @@ Die Beurteilung der Kriterien richtet sich insbesondere nach der Stellenbeschrei
 Die Bewertung der Stelle erfolgt durch das Bewertungsteam (Art. 120), die
 darauf gestützte Einreihung der Stelle in die Lohnbänder bedarf der Genehmigung durch den Regierungsrat beziehungsweise der Verwaltungskommission der Gerichte.
 4
-Der Personaldienst ist zuständig für das Verfahren.
+Die Hauptabteilung Personal und Organisation ist zuständig für das Verfahren. *
+1
+
 Art. 81
 
 Überprüfung der Stelleneinreihung
-
-1
 
 Die angestellte Person kann einmal jährlich und mit Wirkung auf das
 nächste Kalenderjahr mit begründetem Gesuch an die für personalrechtliche
@@ -1532,8 +1510,13 @@ Entscheide zuständige Behörde eine Überprüfung der Einreihung der Stelle
 beantragen.
 2
 Die für personalrechtliche Entscheide zuständige Behörde tritt auf das Gesuch ein, wenn sich die Verhältnisse seit der letzten Einreihung der Stelle
-wesentlich verändert haben. Ist dies der Fall, leitet sie das Gesuch zusammen mit der neuen Stellenbeschreibung an den Personaldienst zur Überprüfung nach Artikel 80 weiter.
-3
+wesentlich verändert haben. Ist dies der Fall, leitet sie das Gesuch zusammen mit der neuen Stellenbeschreibung an die Hauptabteilung Personal und
+Organisation zur Überprüfung nach Artikel 80 weiter. *
+1
+
+25
+
+II A/6/2
 Eine Überprüfung der Stelleneinreihung ist von Amtes wegen vorzunehmen, wenn:
 a.
 eine bestehende Stelle von organisatorischen Veränderungen
@@ -1542,11 +1525,11 @@ b.
 die Aufgabenzuteilung dauerhaft gegenüber der Funktion der Stelle so stark gegen oben oder unten abweicht, dass sie einer anderen, höher- oder tieferwertigen Funktion gleichkommt;
 c.
 eine Funktion, welche langjährig durch eine Einzelperson ausgeübt worden ist, neu besetzt wird.
+3
+
 Art. 82
 
 Besitzstand
-
-1
 
 Bei einer Tiefereinreihung nach Artikel 8 der Lohnverordnung wird der betragsmässige Besitzstand für drei Jahre gewährt.
 2
@@ -1555,20 +1538,18 @@ Während dieser Zeit werden keine Lohnerhöhungen ausgerichtet.
 Liegt der Lohn nach drei Jahren nicht innerhalb des Lohnbands, wird der
 betragsmässige Lohn auf das Maximum des Lohnbands herabgesetzt, in
 welchem die Stelle eingereiht ist.
+1
 
-25
-
-II A/6/2
 4.2. Lohnfestsetzung
 Art. 83
 
 Anfangslohn
 
-1
-
 Als ausserberufliche Erfahrungen und Kenntnisse sind bei der Festsetzung
 des Anfangslohns insbesondere die Lebenserfahrung, die Führungserfahrung sowie besondere Kenntnisse und Fertigkeiten in Erziehung, Betreuung
 und Beratung zu berücksichtigen.
+1
+
 Art. 84
 
 Jährliche Lohnfestsetzung
@@ -1591,47 +1572,43 @@ Angestellten, deren Arbeitsverhältnis zum Kanton erst nach dem 1. August
 beginnt, die sich in einem gekündigten Arbeitsverhältnis befinden oder die
 mehr als 180 Tage Abwesenheit vom Arbeitsplatz aufweisen, wird in der Regel keine Lohnerhöhung gewährt.
 3
-Der Personaldienst setzt die Löhne der Lernenden inklusive besonderer
-Zulagen, Materialgelder und Prämien sowie die Löhne der Praktikantinnen
-und Praktikanten fest.
+Die Hauptabteilung Personal und Organisation setzt die Löhne der Lernenden inklusive besonderer Zulagen, Materialgelder und Prämien sowie die
+Löhne der Praktikantinnen und Praktikanten fest. *
 1
 
+26
+
+II A/6/2
 4.3. Lohnbestandteile
 4.3.1. Lohnzahlungstermine, Lohnberechnungen
 Art. 85
 
 Lohnzahlungstermine
 
-1
-
 Die Auszahlung der Löhne erfolgt in der Regel bis am 25. des Monats, im
 Dezember bis zum 20.
 2
 Der 13. Monatslohn wird je zur Hälfte im Juni und Dezember ausgerichtet.
 3
-Der Versand der Lohnabrechnung erfolgt jeweils im Januar, am Ende jedes
-Quartals und in jenen Monaten, in denen sich der Auszahlungsbetrag ändert.
-Art. 86
+…*
 1
+
+Art. 86
 
 Lohnberechnung für einen Bruchteil
 
 Bei einem Eintritt während des Monats wird der anteilmässige Monatslohn
 inklusive Anteil 13. Monatslohn vom vertraglichen Arbeitsbeginn an ausgerichtet.
-26
-
-II A/6/2
+2
 Bei einem Austritt während des Monats wird der anteilmässige Monatslohn
 inklusive Anteil 13. Monatslohn bis zum vertraglichen Beendigungszeitpunkt
 ausgerichtet.
-2
+1
 
 4.3.2. Leistungsprämien
 Art. 87
 
 Höhe
-
-1
 
 Der angestellten Person kann jährlich eine Leistungsprämie zwischen 200
 und 3000 Franken in bar oder auch in Form von Naturalleistungen ausgerichtet werden.
@@ -1644,12 +1621,12 @@ der Gerichte sind für die Ausrichtung zuständig.
 4
 Sie können anstelle einer Prämie auch bis zu drei bezahlte Urlaubstage
 gewähren.
+1
+
 4.3.3. Inkonvenienzen
 Art. 88
 
 Nacht-, Sonntags- und Schichtdienst
-
-1
 
 Die angestellte Person, die mit einer gewissen Regelmässigkeit über eine
 längere Zeitspanne ausserhalb des Arbeitszeitrahmens (Art. 59) angeordneten Nacht- oder Sonntagsdienst (inkl. Feiertage) leistet oder ihre Arbeit im
@@ -1659,14 +1636,18 @@ Die Höhe der Zulage richtet sich nach dem Anhang.
 3
 Anstelle der Zulage pro Arbeitsstunde können Pauschalen gemäss Anhang
 ausgerichtet werden.
-4
+1
+
+27
+
+II A/6/2
 Vorgesetzte Personen haben keinen Anspruch auf zusätzliche Vergütung.
 Ausnahmen regelt der Anhang.
+4
+
 Art. 89
 
 Bereitschaftsdienst
-
-1
 
 Die angestellte Person, die mit einer gewissen Regelmässigkeit über eine
 längere Zeitspanne ausserhalb des Arbeitszeitrahmens (Art. 59) angeordneten Präsenz- oder Pikettdienst leistet, hat Anspruch auf eine Inkonvenienzentschädigung.
@@ -1675,19 +1656,16 @@ Die Höhe der Entschädigung richtet sich nach dem Anhang.
 3
 Vorgesetzte Personen haben keinen Anspruch auf zusätzliche Vergütung.
 Ausnahmen regelt der Anhang.
+1
+
 Art. 90
 
 Erfassung und Ausrichtung
 
-1
-
 Die Auszahlung der Inkonvenienzentschädigung erfolgt in der Regel monatlich. *
-27
-
-II A/6/2
-Sie sind gemäss den Weisungen des Personaldienstes zu erfassen und
-ihm rechtzeitig für die Auszahlung zu melden.
 2
+Sie sind gemäss den Weisungen der Hauptabteilung Personal und Organisation zu erfassen und ihr rechtzeitig für die Auszahlung zu melden. *
+1
 
 Art. 91
 
@@ -1703,48 +1681,44 @@ Art. 92
 
 Kinder- und Ausbildungszulagen
 
+Der Anspruch auf Kinder- und Ausbildungszulagen ist bei der Hauptabteilung Personal und Organisation schriftlich geltend zu machen. *
+2
+Entfällt der Anspruch auf Kinder- und Ausbildungszulagen, ist dies der
+Hauptabteilung Personal und Organisation unverzüglich zu melden. *
 1
 
-Der Anspruch auf Kinder- und Ausbildungszulagen ist beim Personaldienst
-schriftlich geltend zu machen.
-2
-Entfällt der Anspruch auf Kinder- und Ausbildungszulagen, ist dies dem
-Personaldienst unverzüglich zu melden.
 Art. 93
 
 Besondere Familienzulage
 
-1
-
 Angestellten, die bereits eine Kinder- oder Ausbildungszulage bei der
 kantonalen Verwaltung beziehen, wird die besondere Familienzulage durch
-den Personaldienst automatisch ausgerichtet. Die übrigen Angestellten
-müssen sie speziell beantragen.
+die Hauptabteilung Personal und Organisation automatisch ausgerichtet.
+Die übrigen Angestellten müssen sie speziell beantragen. *
 2
-Änderungen in der Anspruchsberechtigung sind dem Personaldienst unverzüglich zu melden. Verspätet gemeldeten Ansprüchen wird rückwirkend
-für höchstens fünf Jahre entsprochen.
-3
+Änderungen in der Anspruchsberechtigung sind der Hauptabteilung Personal und Organisation unverzüglich zu melden. Verspätet gemeldeten Ansprüchen wird rückwirkend für höchstens fünf Jahre entsprochen. *
+1
+
+1)
+
+GS V A/11/4
+
+28
+
+II A/6/2
 An die von der kantonalen Verwaltung ausgerichtete besondere Familienzulage können angerechnet werden:
 a.
 Zulagen anderer, unmittelbar dem Personalgesetz unterstellter
 Arbeitgeber;
 b.
 Zulagen anderer, nicht unmittelbar dem Personalgesetz unterstellter Arbeitgeber, welche der besonderen Familienzulage gleichkommen.
+3
 
-1)
-
-28
-
-GS V A/11/4
-
-II A/6/2
 4.4. Spesen
 4.4.1. Grundsätze
 Art. 94
 
 Arten
-
-1
 
 Der Kanton vergütet nur Aufwendungen der Angestellten, welche bei der
 Erfüllung dienstlicher Aufgaben zwingend notwendig sind und tatsächlich
@@ -1766,64 +1740,63 @@ Weitere, dienstlich begründete Auslagen werden vergütet, soweit sie durch
 Belege nachgewiesen sind.
 4
 In begründeten Fällen können pauschale Spesenvergütungen gemäss Anhang ausgerichtet oder davon abweichende Pauschalen vereinbart werden.
+1
+
 Art. 95
 
 Erfassung und Ausrichtung
 
-1
-
 Die Angestellten der kantonalen Verwaltung haben die Auslagen nach den
-Vorgaben des Personaldienstes zu erfassen und ihm zusammen mit den Belegen einzureichen.
+Vorgaben der Hauptabteilung Personal und Organisation zu erfassen und ihr
+zusammen mit den Belegen einzureichen. *
 2
 Die Auszahlung erfolgt in der Regel monatlich. *
+1
+
 Art. 96
 
 Kontrolle
 
+Die Kontrolle der Abrechnungen richtet sich nach den Vorgaben der Hauptabteilung Personal und Organisation. *
+2
+Sie legt die Spesenabrechnungen mit den Belegen zentral ab und ist berechtigt, die eingereichten Abrechnungen auf ihre Plausibilität und Rechtmässigkeit zu überprüfen. *
 1
 
-Die Kontrolle der Abrechnungen richtet sich nach den Vorgaben des Personaldienstes.
-2
-Er legt die Spesenabrechnungen mit den Belegen zentral ab und ist berechtigt, die eingereichten Abrechnungen auf ihre Plausibilität und Recht mässigkeit zu überprüfen.
+29
+
+II A/6/2
 4.4.2. Verpflegung und Unterkunft
 Art. 97
 
 Verpflegung
 
-1
-
 Die Höhe der Vergütung für die Verpflegung richtet sich nach dem Anhang.
+2
 Der Anspruch auf Vergütung des Morgenessens besteht nur, wenn das
 Frühstück wegen einer dienstlichen Verrichtung auswärts eingenommen
 werden musste oder bei vorangehender Übernachtung, sofern das Frühstück nicht bereits in den Kosten für die Unterkunft eingeschlossen ist.
-2
-
-29
-
-II A/6/2
+3
 Ist die Verpflegung bei der Teilnahme an einer Veranstaltung, Tagung oder
 Ähnlichem bereits eingeschlossen, kann sie nicht separat geltend gemacht
 werden.
-3
+1
 
 Art. 98
 
 Unterkunft
 
-1
-
 Auslagen für die Unterkunft werden vergütet, wenn die Anreise am Vortag
 nötig oder die Rückfahrt am Tag der Anreise nicht mehr möglich ist oder als
 nicht mehr sinnvoll erscheint.
 2
-Für Übernachtungen sind in der Regel Mittelklasse-Hotels zu wählen. Vor behalten bleibt die Festlegung eines besonderen Tagessatzes insbesondere
+Für Übernachtungen sind in der Regel Mittelklasse-Hotels zu wählen. Vorbehalten bleibt die Festlegung eines besonderen Tagessatzes insbesondere
 bei mehrtägigen Dienstreisen.
+1
+
 4.4.3. Dienstreisen
 Art. 99
 
 Öffentliche Verkehrsmittel
-
-1
 
 Für Dienstfahrten sind nach Möglichkeit die öffentlichen Verkehrsmittel zu
 benützen.
@@ -1839,32 +1812,36 @@ Angestellte können die Kosten für privat erworbene Abonnemente des öffentlich
 Dienstfahrten verwendet und damit die gesamte Spesenentschädigung reduziert werden kann.
 5
 Es ist ein Halbtax-Abonnement zu lösen, wenn damit die gesamten Reiseentschädigungen reduziert werden können.
-Art. 100
 1
+
+Art. 100
 
 Privatfahrzeuge
 
 Die Hauptabteilungen und Abteilungen der kantonalen Verwaltung bestimmen die angestellten Personen, die ihr privates Motorfahrzeug für Dienstfahrten einzusetzen haben.
-2
+1
+
+30
+
+II A/6/2
 Für Dienstfahrten mit privaten Motorfahrzeugen werden Kilometervergütungen gemäss Anhang ausgerichtet.
 3
-Für ausserordentliche Beanspruchungen des Motorfahrzeugs können Zulagen oder Pauschalen gemäss Anhang ausgerichtet werden.
+…*
 4
 Mit der Kilometervergütung sind sämtliche Ansprüche für die Benützung
 des privaten Motorfahrzeugs abgegolten.
 5
 Für die Übernahme von auf Dienstfahrten am privaten Motorfahrzeug entstandenen Schäden besteht eine Dienstfahrtenkasko-Versicherung.
-30
+2
 
-II A/6/2
 Art. 101
 
 Auslandreise
 
-1
-
 Bei Dienstreisen ins Ausland können die tatsächlichen Auslagen geltend
 gemacht werden, sofern nicht ein besonderer Tagesansatz festgelegt worden ist.
+1
+
 4.4.4. Kommunikation
 Art. 102
 
@@ -1877,44 +1854,41 @@ Art. 103
 
 Mobiltelefonie
 
-1
-
 Die Anschaffung von betrieblich notwendigen Mobiltelefonen und die Beteiligung des Kantons an den Anschaffungskosten privater Mobiltelefone,
 die von Angestellten der kantonalen Verwaltung für dienstliche Zwecke verwendet werden, richten sich nach der Weisung zur Nutzung der geschäftlichen Mobiltelefonie.
 2
 Für dienstliche Belange kann der Kanton die monatlichen Abonnementsund Gesprächsgebühren gemäss der Weisung zur Nutzung der geschäftlichen Mobiltelefonie bis zu einem Betrag von 75 Franken übernehmen. Der
 darüber hinaus gehende Teil wird den Angestellten monatlich in Rechnung
 gestellt.
+1
+
 4.4.5. Dienst- und Schutzkleidung
 Art. 104
 
 Dienst- und Schutzkleidung
 
-1
-
 Ist eine Dienst- oder Schutzkleidung oder das Tragen einer Uniform zur Erfüllung der Aufgaben vorgeschrieben, haben die Angestellten Anspruch auf
 Vergütung der Anschaffungs- und Instandhaltungskosten.
 2
 Statt einer Vergütung kann der Kanton die Kleidung gemäss interner Richtlinien und Vorgaben selber anschaffen und abgeben sowie für deren Instandhaltung sorgen.
+1
+
+31
+
+II A/6/2
 4.4.6. Weitere Spesen
 Art. 105
 
 Diensthunde
 
-1
-
 An die Kosten für die Haltung von Diensthunden richtet der Kanton eine
 vierteljährliche Pauschale gemäss Anhang aus.
+1
 
-31
-
-II A/6/2
 4.5. Treueprämie
 Art. 106
 
 Berechnungsgrundlagen
-
-1
 
 Bei einer angestellten Person mit schwankendem Beschäftigungsgrad bemisst sich der für die Bemessung der Treueprämie massgebende Beschäftigungsgrad am Durchschnitt der letzten fünf Jahre.
 2
@@ -1922,31 +1896,30 @@ Massgebend ist der letzte Eintritt beim Kanton.
 3
 Bei einem Wiedereintritt werden frühere Dienstjahre angerechnet. Davon
 ausgenommen sind Ausbildungszeiten wie Berufslehren, Schulen und Praktika.
+1
+
 Art. 107
 
 Umwandlung in Urlaubstage
-
-1
 
 Anstelle des Barbetrags kann die vorgesetzte Stelle den Angestellten auf
 Gesuch hin einen bezahlten Urlaub von fünf Tagen gewähren.
 2
 Nach Ablauf von zwei Jahren verfällt der nicht bezogene Urlaub ersatzlos.
+1
+
 Art. 108
 
 Beendigung des Arbeitsverhältnisses
 
-1
-
 Endet das Arbeitsverhältnis nach mehr als zehn Dienstjahren infolge Erreichens der Altersgrenze, vorzeitiger Pensionierung oder Pensionierung aus
 gesundheitlichen Gründen wird die Treueprämie anteilsmässig ausgerichtet.
+1
 
 4.6. Lohnfortzahlung
 Art. 109
 
 Anrechenbarer Lohn
-
-1
 
 Bei einer angestellten Person mit schwankendem Beschäftigungsgrad bemisst sich der für die Lohnfortzahlung anrechenbare Lohn nach dem Durchschnitt der letzten sechs Monate.
 2
@@ -1956,26 +1929,26 @@ des für die Lohnfortzahlung anrechenbaren Lohns.
 3
 Im Übrigen gelten für die Lohnfortzahlung während des Mutterschaftsurlaubs nach Artikel 24 des Personalgesetzes die Bestimmungen über die
 Mutterschaftsentschädigung in der Bundesgesetzgebung über die Erwerbsersatzordnung1) sinngemäss.
-Art. 110
 1
+
+1)
+
+SR 834
+
+32
+
+II A/6/2
+Art. 110
 
 Nichtantritt der Stelle
 
 Angestellten, welche die Stelle infolge Krankheit oder Unfalls nicht antreten
 können, wird der volle Lohn für die Dauer eines Monats ausgerichtet.
+1
 
-1)
-
-32
-
-SR 834
-
-II A/6/2
 Art. 111
 
 Kürzung oder Einstellung
-
-1
 
 Die für personalrechtliche Entscheide zuständige Behörde kann die Lohnfortzahlung bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls kürzen oder
 einstellen:
@@ -1989,37 +1962,36 @@ c.
 bei einer Verletzung der Mitwirkungspflichten gemäss Artikel 46
 oder der Verweigerung einer vertrauensärztlichen Untersuchung
 nach Artikel 45.
+1
+
 Art. 112
 
 Leistungen Dritter
 
-1
-
-Die angestellte Person hat dem Personaldienst die Ausrichtung allfälliger
-Versicherungsleistungen und von haftpflichtigen Dritten bei Krankheit oder
-Unfall zu melden.
+Die angestellte Person hat der Hauptabteilung Personal und Organisation
+die Ausrichtung allfälliger Versicherungsleistungen und von haftpflichtigen
+Dritten bei Krankheit oder Unfall zu melden. *
 2
 Aus solchen Leistungen dürfen der angestellten Person keine finanziellen
 Vorteile erwachsen. Sie sind an die Lohnfortzahlung des Kantons anzurechnen.
 3
-Der Personaldienst kann im Rahmen der Lohnfortzahlung in Ansprüche gegenüber Dritten eintreten und diese selbstständig und direkt geltend machen.
+Die Hauptabteilung Personal und Organisation kann im Rahmen der Lohnfortzahlung in Ansprüche gegenüber Dritten eintreten und diese selbstständig und direkt geltend machen. *
+1
+
 Art. 113
 
 Rekrutenschule, freiwillig geleistete Dienste, Feuerwehrdienst
 
-1
-
 Während der Rekrutenschule beträgt die Lohnfortzahlung 100 Prozent.
+2
 Während freiwillig geleisteter Dienste wie insbesondere Beförderungsdienste beträgt die Lohnfortzahlung 90 Prozent des Lohns.
 3
 Während des Feuerwehrdiensts wird der volle Lohn ausgerichtet. Als Feuerwehrdienst gelten Brandbekämpfungs- und Rettungseinsätze, nicht jedoch Feuerwehrübungen.
-2
+1
 
 Art. 114
 
 Erwerbsausfallentschädigung
-
-1
 
 Die Angestellten haben Anspruch auf Erstattung der Erwerbsausfallentschädigung:
 a.
@@ -2027,22 +1999,34 @@ während einzelner Dienstleistungen an Samstagen, Sonntagen
 und Feiertagen oder in der Freizeit;
 b.
 für Dienstleistungen während der Ferien.
-2
-Die Erstattung der Erwerbsausfallentschädigung ist beim Personaldienst
-geltend zu machen.
+1
 
 33
 
 II A/6/2
+Die Erstattung der Erwerbsausfallentschädigung ist bei der Hauptabteilung
+Personal und Organisation geltend zu machen. *
+2
+
+4a. Personelle Ereignisse mit dienstlichem Charakter *
+Art. 114a * Beträge
+Für personelle Ereignisse mit dienstlichem Charakter stehen den Departementen, der Staatskanzlei und den Gerichten maximal die im Anhang aufgeführten Beträge zur Verfügung.
+2
+Für nicht im Anhang aufgeführte personelle Ereignisse mit dienstlichem
+Charakter können in der Regel keine Beträge geltend gemacht werden. Über
+Ausnahmen entscheidet der Departementsvorsteher oder die Departementsvorsteherin beziehungsweise der Ratsschreiber oder die Ratsschreiberin oder das jeweilige Präsidium der Gerichte.
+3
+Für personelle Ereignisse mit überwiegend nicht dienstlichem Charakter
+können keine Beträge geltend gemacht werden.
+1
+
 5. Personalvorsorge
 Art. 115
 
 Unfallversicherung
 
-1
-
 Die Angestellten sind nach den Bestimmungen des Bundesgesetzes über
-die Unfallversicherung 1) gegen die Folgen von Berufs- und Nichtberufsunfall
+die Unfallversicherung1) gegen die Folgen von Berufs- und Nichtberufsunfall
 versichert.
 2
 Die Prämien tragen:
@@ -2051,13 +2035,12 @@ der Kanton für die Berufsunfallversicherung;
 b.
 der Kanton und die Angestellten je hälftig für die Nichtberufsunfallversicherung.
 3
-Die Angestellten haben die Möglichkeit, sich freiwillig über den Kanton
-kollektiv gegen Tod und Invalidität im Rahmen einer Kapitalzahlung zu versichern. Die Prämien gehen zu ihren Lasten und werden direkt mit den Lohnzahlungen des Kantons verrechnet.
+…*
+1
+
 Art. 116
 
 Krankentaggeldversicherung
-
-1
 
 Zur Deckung des Erwerbsausfalls, der durch Arbeitsunfähigkeit infolge
 Krankheit entsteht, schliesst der Kanton für seine Angestellten eine Krankentaggeldversicherung ab.
@@ -2065,11 +2048,18 @@ Krankheit entsteht, schliesst der Kanton für seine Angestellten eine Krankentag
 Der Kanton trägt die Prämien.
 3
 Die Leistungen richten sich nach dem Versicherungsvertrag.
+1
+
+1)
+
+SR 832.20
+
+34
+
+II A/6/2
 Art. 117
 
 Leistungen im Todesfall
-
-1
 
 Beim Tod einer angestellten Person werden die Leistungen gemäss Artikel
 18 der Lohnverordnung der Reihe nach an folgende Hinterbliebene ausgerichtet:
@@ -2083,35 +2073,27 @@ d.
 regelmässig unterstützte Pflegekinder und Pflegeeltern;
 e.
 andere Personen, die von der verstorbenen Person aufgrund gesetzlicher Bestimmungen oder gerichtlicher Entscheide regelmässig unterstützt worden sind.
+1
 
 6. Personalwesen
 Art. 118
-1
 
 Personalkommission
 
 Die Personalkommission besteht aus zwei Mitgliedern des Regierungsrates
 und einem Vertreter der Gerichte.
-1)
-
-34
-
-SR 832.20
-
-II A/6/2
+2
 Das für das Personalwesen zuständige Mitglied des Regierungsrates führt
 den Vorsitz.
 3
-Die Leiterin oder der Leiter des Personaldienstes nimmt mit beratender
-Stimme an den Sitzungen teil und führt das Protokoll. Die Leiterin oder der
-Leiter Rechtsdienst kann beigezogen werden.
-2
+Die Leiterin oder der Leiter der Hauptabteilung Personal und Organisation
+nimmt mit beratender Stimme an den Sitzungen teil und führt das Protokoll.
+Die Leiterin oder der Leiter Rechtsdienst kann beigezogen werden. *
+1
 
 Art. 119
 
 Anlauf- und Meldestelle
-
-1
 
 Die Aufgaben der verwaltungsexternen Anlauf- und Meldestelle werden
 durch eine vom Regierungsrat bezeichnete Person oder deren Stellvertreterin oder Stellvertreter auf der Grundlage einer Leistungsvereinbarung wahrgenommen.
@@ -2124,29 +2106,35 @@ durch Beratung und Abgabe von Empfehlungen.
 4
 Die Anlauf- und Meldestelle ist administrativ dem Departement Finanzen
 und Gesundheit zugewiesen und hat dem Regierungsrat jährlich einen Bericht über ihre Tätigkeit zu erstatten.
+1
+
 Art. 120
 
 Bewertungsteam
 
+Das Bewertungsteam nach Artikel 80 setzt sich aus Vertretern der Hauptabteilung Personal und Organisation, der Departemente und Staatskanzlei
+sowie der Gerichte zusammen. *
 1
 
-Das Bewertungsteam nach Artikel 80 setzt sich aus Vertretern des Personaldienstes, der Departemente und Staatskanzlei sowie der Gerichte zusammen.
+35
+
+II A/6/2
 2
+
 Es kann für die Bewertung weitere Personen beiziehen.
+
 Art. 121
 
-Personaldienst, a. Stellung und Aufgaben
+Hauptabteilung Personal und Organisation, a. Stellung und Aufgaben *
 
-1
-
-Der Personaldienst ist Fachstelle für sämtliche Personalfragen. Er sorgt für
-eine einheitliche Anwendung des Personalrechts.
+Die Hauptabteilung Personal und Organisation ist Fachstelle für sämtliche
+Personalfragen. Sie sorgt für eine einheitliche Anwendung des Personalrechts. *
 2
-Er arbeitet mit den Verwaltungseinheiten der kantonalen Verwaltung und
+Sie arbeitet mit den Verwaltungseinheiten der kantonalen Verwaltung und
 den Gerichten zusammen, unterstützt diese durch Beratung und weitere
-Dienstleistungen und bereitet für sie Verträge und personalrechtliche Entscheide vor. Im Einzelnen:
-a.
-sorgt er für die Weiterentwicklung des kantonalen Personalrechts;
+Dienstleistungen und bereitet für sie Verträge und personalrechtliche Entscheide vor. Im Einzelnen: *
+a. *
+sorgt für die Weiterentwicklung des kantonalen Personalrechts;
 b.
 gewährleistet effiziente Personalprozesse;
 c.
@@ -2160,40 +2148,37 @@ f.
 sorgt für eine effiziente Personaldaten- und Stellenbewirtschaftung;
 g.
 unterstützt Angestellte und vorgesetzte Personen bei der Beurteilung allgemeiner und individueller Personalfragen;
-35
-
-II A/6/2
 h.
-i
-
 ist verantwortlich für das Lehrlingswesen;
+i
 verfasst Berichte und Stellungnahmen in seinem Sach- und Aufgabengebiet;
 j.
 führt ein Controlling.
 3
-Der Personaldienst arbeitet nach Massgabe von Leistungsvereinbarungen
-mit den selbstständigen öffentlich-rechtlichen Anstalten und Körperschaften
-des Kantons zusammen, deren Arbeitsverhältnisse dem Personalgesetz unterliegen.
+Die Hauptabteilung Personal und Organisation arbeitet nach Massgabe
+von Leistungsvereinbarungen mit den selbstständigen öffentlich-rechtlichen
+Anstalten und Körperschaften des Kantons zusammen, deren Arbeitsverhältnisse dem Personalgesetz unterliegen. *
+1
+
 Art. 122
 
-Personaldienst, b. Befugnisse
+Hauptabteilung Personal und Organisation, b. Befugnisse *
 
-Der Personaldienst hat vollumfängliches Einsichts- und Auskunftsrecht in
-sämtliche personalrechtlichen Angelegenheiten der Verwaltungseinheiten
-der kantonalen Verwaltung.
+Die Hauptabteilung Personal und Organisation hat vollumfängliches Einsichts- und Auskunftsrecht in sämtliche personalrechtlichen Angelegenheiten der Verwaltungseinheiten der kantonalen Verwaltung. *
 2
-Der Personaldienst kann bei der nächsthöheren Aufsichtsinstanz Meldung
-erstatten, wenn er zur Auffassung gelangt, dass Vollzugshandlungen oder
-Entscheide nicht im Einklang mit personalrechtlichen Vorschriften stehen.
-Der Regierungsrat bzw. die Verwaltungskommission der Gerichte entscheidet abschliessend.
+Die Hauptabteilung Personal und Organisation kann bei der nächsthöheren
+Aufsichtsinstanz Meldung erstatten, wenn sie zur Auffassung gelangt, dass
+Vollzugshandlungen oder Entscheide nicht im Einklang mit personalrechtlichen Vorschriften stehen. Der Regierungsrat bzw. die Verwaltungskommission der Gerichte entscheidet abschliessend. *
 3
-Er trifft selbstständige Entscheide, wo er durch Gesetz oder Verordnung für
-zuständig erklärt wird, und erlässt Weisungen und Richtlinien in seinem
-Sachgebiet.
+Sie trifft selbstständige Entscheide, wo sie durch Gesetz oder Verordnung
+für zuständig erklärt wird, und erlässt Weisungen und Richtlinien in ihrem
+Sachgebiet. *
 1
 
+36
+
+II A/6/2
 Art. 123
-1
 
 Aufbewahrung und Vernichtung von Personendaten
 
@@ -2203,7 +2188,7 @@ nach dem Austritt zu vernichten.
 Personendaten von Bewerbenden sind bei einer Nichtanstellung innert
 sechs Monaten zurückzugeben oder zu vernichten.
 3
-Der Personaldienst führt für jedes Arbeitsverhältnis zentral ein Personaldossier.
+Die Hauptabteilung Personal und Organisation führt für jedes Arbeitsverhältnis zentral ein Personaldossier. *
 4
 In die Personaldossiers werden insbesondere Unterlagen abgelegt, die erstellt wurden im Zusammenhang mit:
 a.
@@ -2222,66 +2207,59 @@ g.
 persönlichen und beruflichen Qualifikationen;
 h.
 personal- und aufsichtsrechtlichen Auseinandersetzungen, Massnahmen, Verfahren und Entscheiden.
+1
 
-36
-
-II A/6/2
 Art. 124
 
 Datenbearbeitung und -zugriff
 
-1
-
-Der Personaldienst und die direkt vorgesetzten Stellen bearbeiten diejenigen Daten in den Personalsystemen, die sie zur Erfüllung ihrer Aufgaben benötigen.
+Die Hauptabteilung Personal und Organisation und die direkt vorgesetzten
+Stellen bearbeiten diejenigen Daten in den Personalsystemen, die sie zur Erfüllung ihrer Aufgaben benötigen. *
 2
 Die Angestellten können ihre eigenen Daten und die Vorgesetzten die Daten ihrer Angestellten in den zentralen Personalsystemen bearbeiten und
 einsehen, soweit ihnen ein Zugriffsrecht zusteht.
 3
-Der Personaldienst legt die Zugriffsrechte sowie Art und Umfang der Berechtigungen fest.
+Die Hauptabteilung Personal und Organisation legt die Zugriffsrechte sowie Art und Umfang der Berechtigungen fest. *
 4
 Wechseln Angestellte innerhalb der kantonalen Verwaltung zu einer anderen Verwaltungseinheit, so wird der bisherigen Verwaltungseinheit die Zugriffsberechtigung auf die Personalsysteme für alle Daten, welche diese Person betreffen, entzogen und der neuen Verwaltungseinheit übertragen.
+1
 
 7. Schluss- und Übergangsbestimmungen
 Art. 125
 
 Umsetzung
 
-1
-
-Der Personaldienst trifft die für die Umsetzung erforderlichen Massnahmen.
+Die Hauptabteilung Personal und Organisation trifft die für die Umsetzung
+erforderlichen Massnahmen. *
 2
-Die Angestellten haben ihre Nebentätigkeiten gemäss Artikel 42 bis spätestens am 31. Dezember 2017 mit dem entsprechenden Formular dem Personaldienst zu melden.
-Art. 126
-
-Übergangsbestimmungen
-
+Die Angestellten haben ihre Nebentätigkeiten gemäss Artikel 42 bis spätestens am 31. Dezember 2017 mit dem entsprechenden Formular der Hauptabteilung Personal und Organisation zu melden. *
 1
-
-Die Bestimmungen über die Feiertage und arbeitsfreien Tage (Art. 19) sowie die Arbeitszeit (Art. 56–79) sind erst ab dem 1. Januar 2018 rechtswirksam. Bis dahin richtet sich die Regelung der Arbeitszeit nach den Bestimmungen der Verordnung über die Arbeitszeit der Kantonsangestellten vom
-28. September 2004 (Stand 1. Januar 2016) 1).
-2
-Die Bestimmungen über die Entlöhnung (Art. 80–93), die Treueprämie (Art.
-106–108), die Leistungen im Todesfall (Art. 117) und über das Bewertungsteam (Art. 120) werden mit Inkrafttreten der neuen Lohnverordnung rechtswirksam. Bis dahin gelten die Bestimmungen der Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals vom
-21. November 2007 (Stand 1. Januar 2016) 2), der Verordnung über den
-Vollzug der Lohnverordnung vom 2. Juli 2009 (Stand 1. September 2014) 3)
-sowie der Verordnung über die Entschädigung von Spesen und Inkonvenienzen vom 19. März 2013 (Stand 1. Juli 2016) 4).
-1)
-2)
-3)
-4)
-
-SBE IX/3 160
-GS II C/1/1
-SBE XI/4 259
-SBE 2013 10
 
 37
 
 II A/6/2
-A1. Anhang: Zusammenstellung der Entschädigung
-Art. A1-1 Spesen
+Art. 126
+
+Übergangsbestimmungen
+
+Die Bestimmungen über die Feiertage und arbeitsfreien Tage (Art. 19) sowie die Arbeitszeit (Art. 56–79) sind erst ab dem 1. Januar 2018 rechtswirksam. Bis dahin richtet sich die Regelung der Arbeitszeit nach den Bestimmungen der Verordnung über die Arbeitszeit der Kantonsangestellten vom
+28. September 2004 (Stand 1. Januar 2016)1).
+2
+Die Bestimmungen über die Entlöhnung (Art. 80–93), die Treueprämie (Art.
+106–108), die Leistungen im Todesfall (Art. 117) und über das Bewertungsteam (Art. 120) werden mit Inkrafttreten der neuen Lohnverordnung rechtswirksam. Bis dahin gelten die Bestimmungen der Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals vom
+21. November 2007 (Stand 1. Januar 2016)2), der Verordnung über den
+Vollzug der Lohnverordnung vom 2. Juli 2009 (Stand 1. September 2014)3)
+sowie der Verordnung über die Entschädigung von Spesen und Inkonvenienzen vom 19. März 2013 (Stand 1. Juli 2016)4).
 1
 
+Art. 127 * Übergangsbestimmungen zur Änderung vom 20. Februar 2024
+Angestellte Personen mit einem Pensum unter 100 Prozent können eine
+Arbeitszeitvariante gemäss Artikel 58 Absatz 1 erstmals per 1. Juli 2024
+wählen.
+1
+
+A1. Anhang: Zusammenstellung der Entschädigung
+Art. A1-1 Spesen
 Pauschalspesen Fahrzeugentschädigung gemäss Artikel 100:
 a.
 Kilometerentschädigung für Dienstfahrten:
@@ -2294,8 +2272,8 @@ mit dem Elektro-Bike: 20 Rp./km;
 b.
 pauschale Entschädigung für Wildhüter: Festlegung Departement
 Bau und Umwelt;
-c.
-Kilometerentschädigung für Kreisforstingenieure: 80 Rp./km.
+c. *
+…
 2
 Weitere Pauschalspesen gemäss den Artikeln 97 und 105:
 a.
@@ -2306,14 +2284,29 @@ Frühstück: 8 Fr.;
 Mittagessen: 25 Fr.;
 3.
 Abendessen: 25 Fr.;
-b.
-Verpflegungspauschale für Mitarbeitende Strassenunterhaltsdienst und Wildhüter: 160 Fr./Monat;
-c.
-Vergütung für die Haltung eines Diensthundes (Polizei, Wildhüter):
-1800 Fr./Jahr.
-Art. A1-2 Inkonvenienzen
 1
 
+1)
+2)
+3)
+4)
+
+SBE IX/3 160
+GS II C/1/1
+SBE XI/4 259
+SBE 2013 10
+
+38
+
+II A/6/2
+b.
+c.
+
+Verpflegungspauschale für Mitarbeitende Strassenunterhaltsdienst und Wildhüter: 160 Fr./Monat;
+Vergütung für die Haltung eines Diensthundes (Polizei, Wildhüter):
+1800 Fr./Jahr.
+
+Art. A1-2 Inkonvenienzen
 Pauschale Pikett- und Inkonvenienzentschädigung gemäss den Artikeln 88
 und 89:
 a.
@@ -2322,8 +2315,9 @@ b.
 Staatsanwaltschaft: 250 Fr./Monat;
 c.
 Umwelt und Energie: 200 Fr./Monat;
-d.
-Wildhüter: 200 Fr./Monat;
+d. *
+Wildhüter: 200 Fr./Monat für Pikettentschädigung, 200 Fr./Monat
+für Nacht- und Sonntagsarbeit;
 e.
 Winterpikett Strassenunterhalt: 21 Fr./Tag;
 f.
@@ -2341,8 +2335,39 @@ Fr./Stunde;
 b.
 angeordnete Arbeit an Samstagen, Sonn- und Feiertagen: 7 Fr./
 Stunde.
+1
 
-38
+A2. Anhang: Personelle Ereignisse mit dienstlichem Charakter *
+Art. A2-1 * Personelle Ereignisse mit dienstlichem Charakter
+Maximalbeträge für personelle Ereignisse mit dienstlichem Charakter gemäss Artikel 114a:
+a.
+Personalanlässe (Ausflüge, Weihnachtsessen und Ähnliches): 150
+Fr. pro angestellte Person und Jahr;
+b.
+Eintrittsgeschenk: 50 Fr.;
+c.
+Dienstjubiläum ab dem vollendeten 10. Dienstjahr alle 5 Jahre:
+Mittagessen, Apéro oder dergleichen mit der vorgesetzten Stelle:
+150 Fr. insgesamt;
+d.
+Dienstjubiläumgsgeschenk ab dem vollendeten 20. Dienstjahr alle
+5 Jahre: Kosten für Apéro und Geschenk, organisiert durch die
+Hauptabteilung Personal und Organisation;
+e.
+Pensionierungsgeschenk: 300 Fr.;
+f.
+längere Krankheit oder Unfall: 50 Fr. für Karte und Geschenk;
+1
+
+39
+
+II A/6/2
+g.
+
+40
+
+Todesfall einer angestellten Person: Kosten für Kondolenzschreiben, Todesanzeige, Spende und Kranz (in Rücksprache mit der
+Staatskanzlei).
 
 II A/6/2
 
@@ -2387,7 +2412,994 @@ geändert
 
 SBE 2020 23
 
-39
+20.02.2024
+
+01.03.2024
+
+Art. 3 Abs. 4
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 8 Abs. 3
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 12 Abs. 2
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 15 Abs. 2
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 21 Abs. 4
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 25 Abs. 1
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 25 Abs. 2
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 29 Abs. 1, b.
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 30
+
+Sachüberschrift geänd.
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 30 Abs. 1
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 30 Abs. 2
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 30 Abs. 3
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 30 Abs. 4
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 35 Abs. 1
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 35 Abs. 2
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 36
+
+Sachüberschrift geänd.
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 36 Abs. 1
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 36 Abs. 2
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 36 Abs. 2, a.
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 36 Abs. 2, b.
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 36 Abs. 2, c.
+
+eingefügt
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 36 Abs. 3
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 45 Abs. 4
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 51 Abs. 5
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 57 Abs. 2
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 58 Abs. 1
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 58 Abs. 1, Tabelle, "Wochenstunden"
+
+aufgehoben
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 58 Abs. 1, Tabelle, "Wochenstunden"
+
+aufgehoben
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 58 Abs. 1, Tabelle, "Wochenstunden"
+
+aufgehoben
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 58 Abs. 1, Tabelle, "Wochenstunden"
+
+aufgehoben
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 58 Abs. 1, Tabelle, "Tagesstunden"
+
+aufgehoben
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 58 Abs. 1, Tabelle, "Tagesstunden"
+
+aufgehoben
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 58 Abs. 1, Tabelle, "Tagesstunden"
+
+aufgehoben
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 58 Abs. 1, Tabelle, "Tagesstunden"
+
+aufgehoben
+
+SBE 2024 06
+
+41
+
+II A/6/2
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+20.02.2024
+
+01.03.2024
+
+Art. 58 Abs. 1, Tabelle, "Lohn in Prozenten des Pen-
+
+umbenannt
+
+SBE 2024 06
+
+umbenannt
+
+SBE 2024 06
+
+umbenannt
+
+SBE 2024 06
+
+umbenannt
+
+SBE 2024 06
+
+sums"
+20.02.2024
+
+01.03.2024
+
+Art. 58 Abs. 1, Tabelle, "Lohn in Prozenten des Pensums"
+
+20.02.2024
+
+01.03.2024
+
+Art. 58 Abs. 1, Tabelle, "Lohn in Prozenten des Pensums"
+
+20.02.2024
+
+01.03.2024
+
+Art. 58 Abs. 1, Tabelle, "Lohn in Prozenten des Pensums"
+
+20.02.2024
+
+01.03.2024
+
+Art. 58 Abs. 1, Tabelle, "5"
+
+aufgehoben
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 58 Abs. 1, Tabelle, "6"
+
+aufgehoben
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 58 Abs. 1, Tabelle, "7"
+
+aufgehoben
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 58 Abs. 3
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 60 Abs. 1
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 60 Abs. 3
+
+eingefügt
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 62 Abs. 3
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 62 Abs. 4
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 64 Abs. 1
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 64 Abs. 2
+
+aufgehoben
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 69 Abs. 4
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 80 Abs. 1, b.
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 80 Abs. 1, c.
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 80 Abs. 1, c1.
+
+eingefügt
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 80 Abs. 1, d.
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 80 Abs. 1, e.
+
+aufgehoben
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 80 Abs. 1, f.
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 80 Abs. 1, g.
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 80 Abs. 4
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 81 Abs. 2
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 84 Abs. 3
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 85 Abs. 3
+
+aufgehoben
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 90 Abs. 2
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 92 Abs. 1
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 92 Abs. 2
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 93 Abs. 1
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 93 Abs. 2
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 95 Abs. 1
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 96 Abs. 1
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 96 Abs. 2
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 100 Abs. 3
+
+aufgehoben
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 112 Abs. 1
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 112 Abs. 3
+
+geändert
+
+SBE 2024 06
+
+42
+
+II A/6/2
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+20.02.2024
+
+01.03.2024
+
+Art. 114 Abs. 2
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Titel 4a.
+
+eingefügt
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 114a
+
+eingefügt
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 115 Abs. 3
+
+aufgehoben
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 118 Abs. 3
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 120 Abs. 1
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 121
+
+Sachüberschrift geänd.
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 121 Abs. 1
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 121 Abs. 2
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 121 Abs. 2, a.
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 121 Abs. 3
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 122
+
+Sachüberschrift geänd.
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 122 Abs. 1
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 122 Abs. 2
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 122 Abs. 3
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 123 Abs. 3
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 124 Abs. 1
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 124 Abs. 3
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 125 Abs. 1
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 125 Abs. 2
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. 127
+
+eingefügt
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. A1-1 Abs. 1, c.
+
+aufgehoben
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. A1-2 Abs. 1, d.
+
+geändert
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Titel A2.
+
+eingefügt
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+Art. A2-1
+
+eingefügt
+
+SBE 2024 06
+
+43
 
 II A/6/2
 
@@ -2402,6 +3414,618 @@ Inkrafttreten
 
 SBE Fundstelle
 
+Art. 3 Abs. 4
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 8 Abs. 3
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 12 Abs. 2
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 15 Abs. 2
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 21 Abs. 4
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 25 Abs. 1
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 25 Abs. 2
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 29 Abs. 1, b.
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 30
+
+20.02.2024
+
+01.03.2024
+
+Sachüberschrift geänd.
+
+SBE 2024 06
+
+Art. 30 Abs. 1
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 30 Abs. 2
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 30 Abs. 3
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 30 Abs. 4
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 35 Abs. 1
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 35 Abs. 2
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 36
+
+20.02.2024
+
+01.03.2024
+
+Sachüberschrift geänd.
+
+SBE 2024 06
+
+Art. 36 Abs. 1
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 36 Abs. 2
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 36 Abs. 2, a.
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 36 Abs. 2, b.
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 36 Abs. 2, c.
+
+20.02.2024
+
+01.03.2024
+
+eingefügt
+
+SBE 2024 06
+
+Art. 36 Abs. 3
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 45 Abs. 4
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 51 Abs. 5
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 57 Abs. 2
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 58 Abs. 1
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 58 Abs. 1, Tabelle, "Wochenstunden"
+
+20.02.2024
+
+01.03.2024
+
+aufgehoben
+
+SBE 2024 06
+
+Art. 58 Abs. 1, Tabelle, "Wochenstunden"
+
+20.02.2024
+
+01.03.2024
+
+aufgehoben
+
+SBE 2024 06
+
+Art. 58 Abs. 1, Tabelle, "Wochenstunden"
+
+20.02.2024
+
+01.03.2024
+
+aufgehoben
+
+SBE 2024 06
+
+Art. 58 Abs. 1, Tabelle, "Wochenstunden"
+
+20.02.2024
+
+01.03.2024
+
+aufgehoben
+
+SBE 2024 06
+
+Art. 58 Abs. 1, Tabelle, "Tagesstunden"
+
+20.02.2024
+
+01.03.2024
+
+aufgehoben
+
+SBE 2024 06
+
+Art. 58 Abs. 1, Tabelle, "Tagesstunden"
+
+20.02.2024
+
+01.03.2024
+
+aufgehoben
+
+SBE 2024 06
+
+Art. 58 Abs. 1, Tabelle, "Tagesstunden"
+
+20.02.2024
+
+01.03.2024
+
+aufgehoben
+
+SBE 2024 06
+
+Art. 58 Abs. 1, Tabelle, "Tagesstunden"
+
+20.02.2024
+
+01.03.2024
+
+aufgehoben
+
+SBE 2024 06
+
+Art. 58 Abs. 1, Tabelle, "Lohn in Prozenten des Pen-
+
+20.02.2024
+
+01.03.2024
+
+umbenannt
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+umbenannt
+
+SBE 2024 06
+
+sums"
+Art. 58 Abs. 1, Tabelle, "Lohn in Prozenten des Pensums"
+
+44
+
+II A/6/2
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 58 Abs. 1, Tabelle, "Lohn in Prozenten des Pen-
+
+20.02.2024
+
+01.03.2024
+
+umbenannt
+
+SBE 2024 06
+
+20.02.2024
+
+01.03.2024
+
+umbenannt
+
+SBE 2024 06
+
+Art. 58 Abs. 1, Tabelle, "5"
+
+20.02.2024
+
+01.03.2024
+
+aufgehoben
+
+SBE 2024 06
+
+Art. 58 Abs. 1, Tabelle, "6"
+
+20.02.2024
+
+01.03.2024
+
+aufgehoben
+
+SBE 2024 06
+
+Art. 58 Abs. 1, Tabelle, "7"
+
+20.02.2024
+
+01.03.2024
+
+aufgehoben
+
+SBE 2024 06
+
+Art. 58 Abs. 3
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 60 Abs. 1
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 60 Abs. 3
+
+20.02.2024
+
+01.03.2024
+
+eingefügt
+
+SBE 2024 06
+
+Art. 62 Abs. 3
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 62 Abs. 4
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 64 Abs. 1
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 64 Abs. 2
+
+20.02.2024
+
+01.03.2024
+
+aufgehoben
+
+SBE 2024 06
+
+Art. 69 Abs. 4
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 80 Abs. 1, b.
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 80 Abs. 1, c.
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 80 Abs. 1, c1.
+
+20.02.2024
+
+01.03.2024
+
+eingefügt
+
+SBE 2024 06
+
+Art. 80 Abs. 1, d.
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 80 Abs. 1, e.
+
+20.02.2024
+
+01.03.2024
+
+aufgehoben
+
+SBE 2024 06
+
+Art. 80 Abs. 1, f.
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 80 Abs. 1, g.
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 80 Abs. 4
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 81 Abs. 2
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 84 Abs. 3
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 85 Abs. 3
+
+20.02.2024
+
+01.03.2024
+
+aufgehoben
+
+SBE 2024 06
+
 Art. 90 Abs. 1
 
 09.06.2020
@@ -2411,6 +4035,66 @@ Art. 90 Abs. 1
 geändert
 
 SBE 2020 23
+
+Art. 90 Abs. 2
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 92 Abs. 1
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 92 Abs. 2
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 93 Abs. 1
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 93 Abs. 2
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 95 Abs. 1
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
 
 Art. 95 Abs. 2
 
@@ -2422,6 +4106,282 @@ geändert
 
 SBE 2020 23
 
+Art. 96 Abs. 1
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 96 Abs. 2
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 100 Abs. 3
+
+20.02.2024
+
+01.03.2024
+
+aufgehoben
+
+SBE 2024 06
+
+Art. 112 Abs. 1
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 112 Abs. 3
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 114 Abs. 2
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Titel 4a.
+
+20.02.2024
+
+01.03.2024
+
+eingefügt
+
+SBE 2024 06
+
+sums"
+Art. 58 Abs. 1, Tabelle, "Lohn in Prozenten des Pensums"
+
+45
+
+II A/6/2
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 114a
+
+20.02.2024
+
+01.03.2024
+
+eingefügt
+
+SBE 2024 06
+
+Art. 115 Abs. 3
+
+20.02.2024
+
+01.03.2024
+
+aufgehoben
+
+SBE 2024 06
+
+Art. 118 Abs. 3
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 120 Abs. 1
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 121
+
+20.02.2024
+
+01.03.2024
+
+Sachüberschrift geänd.
+
+SBE 2024 06
+
+Art. 121 Abs. 1
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 121 Abs. 2
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 121 Abs. 2, a.
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 121 Abs. 3
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 122
+
+20.02.2024
+
+01.03.2024
+
+Sachüberschrift geänd.
+
+SBE 2024 06
+
+Art. 122 Abs. 1
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 122 Abs. 2
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 122 Abs. 3
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 123 Abs. 3
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 124 Abs. 1
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 124 Abs. 3
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 125 Abs. 1
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 125 Abs. 2
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Art. 127
+
+20.02.2024
+
+01.03.2024
+
+eingefügt
+
+SBE 2024 06
+
 Art. A1-1 Abs. 1, a., 3.
 
 10.12.2019
@@ -2432,4 +4392,44 @@ eingefügt
 
 SBE 2019 39
 
-40
+Art. A1-1 Abs. 1, c.
+
+20.02.2024
+
+01.03.2024
+
+aufgehoben
+
+SBE 2024 06
+
+Art. A1-2 Abs. 1, d.
+
+20.02.2024
+
+01.03.2024
+
+geändert
+
+SBE 2024 06
+
+Titel A2.
+
+20.02.2024
+
+01.03.2024
+
+eingefügt
+
+SBE 2024 06
+
+Art. A2-1
+
+20.02.2024
+
+01.03.2024
+
+eingefügt
+
+SBE 2024 06
+
+46
