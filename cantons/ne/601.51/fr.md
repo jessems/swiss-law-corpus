@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.51"
 title: "Arrêté sur la gestion des risques et le contrôle interne au sens de l'article 6 du règlement sur le contrôle des finances"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/221289/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238600/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12033"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la gestion des risques et le contrôle interne au sens
 de l'article 6 du règlement sur le contrôle des finances
 
 Etat au
-1er août 2013
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le contrôle des finances(LCCF), du 3 octobre 20061);
@@ -156,14 +156,16 @@ La mise en application complète du SCI des entités de l'administration
 cantonale devra être achevée au plus tard le 31 mars 2009.
 Exécution
 
-Art. 113) Le Département des finances et de la santé est chargé de l'exécution
-du présent règlement, qui sera publié dans la Feuille officielle et inséré au
-Recueil de la législation neuchâteloise.
+Art. 113) Le Département de la formation, des finances et de la digitalisation
+est chargé de l'exécution du présent règlement, qui sera publié dans la Feuille
+officielle et inséré au Recueil de la législation neuchâteloise.
 
 3)
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 3
