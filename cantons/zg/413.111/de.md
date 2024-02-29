@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.111"
 title: "Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/236537/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/243671/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20190"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ Kanton Zug
 
 Ausführungsbestimmungen 1 zum Einführungsgesetz
 Berufsbildung
-Vom 5. Juni 2012 (Stand 1. Januar 2022)
+Vom 5. Juni 2012 (Stand 1. März 2024)
 
 Das Amt für Berufsbildung des Kantons Zug,
 gestützt auf § 2 Abs. 2 Bst. a–c des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen vom 30. August
 20011),
-verfügt:
+beschliesst:
 § 1
 Lehrbetriebsverbunde
 1
@@ -78,6 +78,9 @@ Die ÜK-Pauschalen werden auch an ÜK-befreite Lehrbetriebe ausgerichtet.
 Die Abrechnung erfolgt am Ende des Kalenderjahrs. Der Kanton kann per
 Ende des 1. Quartals eine Vorauszahlung von maximal 70 % des erwarteten
 Kantonsbeitrags leisten.
+10
+Das Amt für Berufsbildung übernimmt den Arbeitgeberbeitrag für Lernende ohne Lehrvertrag, welcher beim Besuch der überbetrieblichen Kurse
+anfällt. *
 § 3
 Bildungsbewilligung
 1
@@ -89,7 +92,6 @@ worden sind.
 3
 Eine Bildungsbewilligung wird in der Regel an Betriebe erteilt, die seit
 mindestens zwei Jahren bestehen. *
-
 2
 
 413.111
@@ -115,27 +117,30 @@ mindestens zwei Jahren Berufspraxis zugelassen.
 2
 Gesuche um Befreiung von Kursen für Berufsbildnerinnen und Berufsbildner sind dem Amt mit der Meldung der/des Berufsbildungsverantwortlichen
 einzureichen. Dem Gesuch sind die Unterlagen zum Nachweis einer gleichwertigen Ausbildung beizulegen.
+3
+Auf Gesuch hin kann sich das Amt für Berufsbildung an den Kosten eines
+anderweitig absolvierten Kurses (durchgeführt durch einen anderen Anbieter) beteiligen, sofern dieser denselben Qualitätsansprüchen genügt. *
 § 7
 Aufnahmeverfahren an die Berufsmaturitätsschulen
 1
 Schülerinnen und Schüler der 3. Klasse der Sekundarschule der gemeindlichen und privaten Schulen aus dem Kanton Zug sowie aus dem Schulischen
 Brückenangebot des Kantons Zug, die den Zuweisungsentscheid zur
 Berufsmaturitätsschule gemäss § 27f des Reglements über die Promotion an
-den öffentlichen Schulen vom 5. Juni 19821) vorweisen, können prüfungsfrei in die lehrbegleitenden Berufsmaturitätsschulen (BM 1) eintreten. Dabei gilt bei der Erfahrungsnote für den Eintritt in die Berufsmaturitätsschulen ein Orientierungswert von 5.0. *
-1a
-Schülerinnen und Schüler aus dem Kanton Zug, die aus der 3. Klasse (Sekundarstufe I) des Gymnasiums in eine Berufslehre übertreten, können prüfungsfrei in die lehrbegleitenden Berufsmaturitätsschulen (BM 1) eintreten,
-wenn sie mindestens die provisorische Promotion in das 2. Semester der 3.
-Klasse erreichen. *
+den öffentlichen Schulen vom 5. Juni 19822) vorweisen, können prüfungsfrei in die lehrbegleitenden Berufsmaturitätsschulen (BM 1) eintreten. Dabei gilt bei der Erfahrungsnote für den Eintritt in die Berufsmaturitätsschulen ein Orientierungswert von 5.0. *
 
-1)
+2)
 
 BGS 412.113
 
 3
 
 413.111
-2
+1a
 
+Schülerinnen und Schüler aus dem Kanton Zug, die aus der 3. Klasse (Sekundarstufe I) des Gymnasiums in eine Berufslehre übertreten, können prüfungsfrei in die lehrbegleitenden Berufsmaturitätsschulen (BM 1) eintreten,
+wenn sie mindestens die provisorische Promotion in das 2. Semester der 3.
+Klasse erreichen. *
+2
 Schülerinnen und Schüler aus dem Kanton Zug, die aus einem Schultyp
 der Sekundarstufe II in eine Berufslehre übertreten, werden prüfungsfrei in
 die lehrbegleitenden Berufsmaturitätsschulen (BM 1) aufgenommen, sofern
@@ -158,19 +163,25 @@ Die Anmeldung an die lehrbegleitende Berufsmaturitätsschule erfolgt
 durch die Schülerin oder durch den Schüler an das Amt, welches das ent sprechende Anmeldeformular zur Verfügung stellt. *
 7
 Für gelernte Berufsleute, die im Besitz eines eidgenössischen Fähigkeitszeugnisses sind, kommt das Aufnahmeverfahren an eine Berufsmaturitätsschule (BM 2) gemäss Abs. 3 und 4 in erwachsenengerechter Form sinngemäss zur Anwendung und ist in den Reglementen der Berufsmaturitätsschulen des Kantons Zug geregelt. *
+7a
+Die Berufsmaturitätsschulen reichen dem Amt für Berufsbildung ihre Reglemente nach erfolgter Anpassung ein3). *
 8
 Die Anmeldung an eine Berufsmaturitätsschule (BM 2) für gelernte
 Berufsleute, die im Besitz eines eidgenössischen Fähigkeitszeugnisses sind,
 erfolgt direkt an die entsprechende Berufsmaturitätsschule. *
+3)
+
+4
+
+SR 412.103.1
+
+413.111
 9
+
 Mit Bezug auf den Eintritt in eine Berufsmaturitätsschule für gelernte
 Berufsleute entscheidet das Amt über die Gleichwertigkeit von Berufsabschlüssen, die ausserhalb der SBFI-Normen erworben worden sind. *
 10
 In Grenz- und Spezialfällen entscheidet das Amt über die Aufnahme.
-
-4
-
-413.111
 § 7a *
 Genehmigung von Praktika in Kindertagesstätten
 1
@@ -184,7 +195,7 @@ bei der höheren Berufsbildung *
 1
 Der aktuelle Wohnsitzkanton übernimmt die Kosten einer Nachholbildung
 oder Validierung von Bildungsleistungen gemäss Art. 31 und Art. 32 der
-Berufsbildungsverordnung1).
+Berufsbildungsverordnung4).
 2
 Für die Kostenübernahme besteht keine Alterslimite. *
 3
@@ -211,6 +222,16 @@ Wird eine Lernende bzw. ein Lernender aufgrund einer disziplinarischen
 Massnahme von der Berufsfachschule gewiesen, kann das Amt die neuen
 oder zusätzlichen durch den Schulortswechsel entstehenden Schulkosten
 dem Lernenden weiter verrechnen.
+4)
+
+SR 412.101
+
+5
+
+413.111
+
+6
+
 § 10 *
 
 …
@@ -218,12 +239,6 @@ dem Lernenden weiter verrechnen.
 § 11 *
 
 …
-
-1)
-
-SR 412.101
-
-5
 
 413.111
 
@@ -254,8 +269,9 @@ Beschluss
 28.11.2019
 28.11.2019
 04.11.2021
-
-6
+15.02.2024
+15.02.2024
+15.02.2024
 
 Inkrafttreten
 01.07.2012
@@ -283,6 +299,9 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2022
+01.03.2024
+01.03.2024
+01.03.2024
 
 Element
 Erlass
@@ -310,6 +329,9 @@ Erlass
 § 10
 § 11
 § 7a
+§ 2 Abs. 10
+§ 6 Abs. 3
+§ 7 Abs. 7a
 
 Änderung
 Erstfassung
@@ -336,6 +358,9 @@ eingefügt
 eingefügt
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
 GS Fundstelle
@@ -364,6 +389,11 @@ GS 2019/064
 GS 2019/064
 GS 2019/064
 GS 2021/064
+GS 2024/008
+GS 2024/008
+GS 2024/008
+
+7
 
 413.111
 
@@ -371,8 +401,10 @@ GS 2021/064
 Element
 Erlass
 § 2 Abs. 3
+§ 2 Abs. 10
 § 3 Abs. 3
 § 4 Abs. 2
+§ 6 Abs. 3
 § 7 Abs. 1
 § 7 Abs. 1
 § 7 Abs. 1
@@ -382,6 +414,7 @@ Erlass
 § 7 Abs. 6
 § 7 Abs. 7
 § 7 Abs. 7
+§ 7 Abs. 7a
 § 7 Abs. 8
 § 7 Abs. 9
 § 7 Abs. 9
@@ -395,11 +428,15 @@ Erlass
 § 10
 § 11
 
+8
+
 Beschluss
 05.06.2012
 28.05.2015
+15.02.2024
 28.11.2019
 28.11.2019
+15.02.2024
 06.09.2013
 22.11.2016
 28.11.2019
@@ -409,6 +446,7 @@ Beschluss
 28.11.2019
 06.09.2013
 28.11.2019
+15.02.2024
 28.11.2019
 06.09.2013
 28.11.2019
@@ -425,8 +463,10 @@ Beschluss
 Inkrafttreten
 01.07.2012
 01.08.2016
+01.03.2024
 01.01.2020
 01.01.2020
+01.03.2024
 01.08.2013
 01.01.2017
 01.01.2020
@@ -436,6 +476,7 @@ Inkrafttreten
 01.01.2020
 01.08.2013
 01.01.2020
+01.03.2024
 01.01.2020
 01.08.2013
 01.01.2020
@@ -454,6 +495,8 @@ Erstfassung
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -463,6 +506,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -479,8 +523,10 @@ aufgehoben
 GS Fundstelle
 GS 31, 531
 GS 2015/022
+GS 2024/008
 GS 2019/064
 GS 2019/064
+GS 2024/008
 GS 2013/055
 GS 2016/050
 GS 2019/064
@@ -490,6 +536,7 @@ GS 2016/050
 GS 2019/064
 GS 2013/055
 GS 2019/064
+GS 2024/008
 GS 2019/064
 GS 2013/055
 GS 2019/064
@@ -502,5 +549,3 @@ GS 2016/050
 GS 2019/064
 GS 2019/064
 GS 2019/064
-
-7
