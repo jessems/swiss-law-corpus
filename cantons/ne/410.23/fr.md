@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.23"
 title: "Loi concernant les autorités scolaires"
 lang: "fr"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208745/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238514/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10129"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 concernant les autorités scolaires (LAS)
 
 Etat au
-1er septembre 2021
+1er mars 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 27 de la Constitution fédérale1);
@@ -44,8 +44,8 @@ Autorités
 Art. 28) Les autorités chargées des affaires scolaires sont:
 a) au niveau cantonal:
 – le Conseil d'Etat;
-– le Département de la formation, de la digitalisation et des sports (ci-après:
-le département);
+– le Département de la formation, des finances et de la digitalisation (DFFD)
+(ci-après: le département);
 b) au niveau communal, intercommunal et régional:
 – le Conseil communal et le Conseil d’établissement scolaire pour les écoles
 communales;
@@ -63,7 +63,7 @@ RLN X 53
 8) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 25 juin
 2008 (FO 2008 N° 33). La désignation du département a été adaptée en application de l'article
 40a de la L portant modification de la L sur l'organisation du Conseil d'État et de l'administration
-cantonale, du 29 juin 2021 (FO 2021 N° 27), avec effet au 1er septembre 2021.
+cantonale (LCE), du 22 mars 1983
 
 1
 
