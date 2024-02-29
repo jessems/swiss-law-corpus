@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.112"
 title: "Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung (Regelung des Qualifikationsverfahrens)"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/236640/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/243672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20847"
 format: "pdf"
 ---
@@ -15,17 +15,20 @@ Kanton Zug
 
 Ausführungsbestimmungen 2 zum Einführungsgesetz
 Berufsbildung (Regelung des Qualifikationsverfahrens)
-Vom 30. Mai 2008 (Stand 1. Januar 2022)
+Vom 30. Mai 2008 (Stand 1. März 2024)
 
 Das Amt für Berufsbildung des Kantons Zug,
 gestützt auf § 2 Abs. 2 Bst. a des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen vom 30. August
 20011),
-verfügt:
+beschliesst:
 § 1
 Prüfungstermin
 1
 Die Abschlussprüfungen werden jährlich einmal im Zeitraum Mai–Juli
 durchgeführt.
+2
+Einzelne Prüfungsteile können vorzeitig abgeschlossen werden (namentlich Modulprüfungen, ÜK-Kompetenznachweise, Kompetenznachweise der
+Beruflichen Praxis und dgl.). *
 § 2
 1
 …*
@@ -36,12 +39,7 @@ Weiterbildung nach der Anlehre
 Prüfungsinformationen
 1
 Das Amt stellt die Prüfungsinformationen zusammen mit den erforderlichen Weisungen rechtzeitig den Kandidatinnen und Kandidaten, den Lehrbetrieben, Expertinnen und Experten sowie den Berufsfachschulen zu.
-§ 4
-Krankheit und Unfall
-1
-Lernende, die wegen Krankheit, Unfall oder aus anderen wichtigen Gründen nicht an der Prüfung teilnehmen können, haben dies unverzüglich der
-Prüfungsleitung zumelden. Bei Krankheit oder Unfall ist ein Arztzeugnis
-einzureichen. Die Lernende oder der Lernende hat sich zu Beginn der Prüfung zu entscheiden, ob sie bzw. er diese aus gesundheitlichen Gründen ohne Vorbehalte ablegen kann. Plötzliche Erkrankungen während einer Prüfung können nicht berücksichtigt werden.
+
 1)
 
 BGS 413.11
@@ -51,6 +49,12 @@ GS 29, 763
 1
 
 413.112
+§ 4
+Krankheit und Unfall
+1
+Lernende, die wegen Krankheit, Unfall oder aus anderen wichtigen Gründen nicht an der Prüfung teilnehmen können, haben dies unverzüglich der
+Prüfungsleitung zumelden. Bei Krankheit oder Unfall ist ein Arztzeugnis
+einzureichen. Die Lernende oder der Lernende hat sich zu Beginn der Prüfung zu entscheiden, ob sie bzw. er diese aus gesundheitlichen Gründen ohne Vorbehalte ablegen kann. Plötzliche Erkrankungen während einer Prüfung können nicht berücksichtigt werden.
 § 5
 Aufteilung der Abschlussprüfung
 1
@@ -61,7 +65,7 @@ Behinderung
 Behinderungen oder Lern- und Leistungsschwierigkeiten von Lernenden
 sind bei Beginn der beruflichen Grundbildung von der Berufsfachschule zu
 erfassen. Die Lernenden haben ein Journal der Fördermassnahmen zu führen. Gesuche um Berücksichtigung einer Behinderung im Sinn von
-Art. 35 Abs. 3 der Verordnung über die Berufsbildung (BBV) 1) sind dem
+Art. 35 Abs. 3 der Verordnung über die Berufsbildung (BBV) 2) sind dem
 Amt zusammen mit der Prüfungsanmeldung unter Beilage von Arztzeugnissen bzw. Gutachten sowie dem Journal der Fördermassnahmen einzureichen. Eine nachträglich geltend gemachte Behinderung wird als Grund für
 einen Nachteilsausgleich nicht anerkannt. *
 § 7
@@ -69,27 +73,33 @@ Fernbleiben
 1
 Für Lernende, welche ohne entschuldbaren Grund eine Prüfung oder einen
 Prüfungsteil nicht ablegen, nicht rechtzeitig oder nicht am vorgegebenen
-Prüfungsort erscheinen, gilt die betreffende Prüfung als nicht ausgeführt
-und wird nicht bewertet. *
+Prüfungsort erscheinen, gilt die betreffende Prüfung als abgelegt und nicht
+bestanden. *
 2
 In Fällen von leichtem Verschulden kann die Prüfungsleitung auf schriftliches Gesuch der Lernenden oder des Lernenden eine Nachprüfung ansetzen.
 Die Kosten der Nachprüfung sind von der lernenden Person zu tragen. Der
 Nachprüfungstermin wird von der Prüfungsleitung festgelegt. *
-§ 8
-Sammelprüfung
-1
-Je nach den Bedürfnissen der einzelnen Berufsgruppen und der Anzahl der
-Kandidatinnen und Kandidaten werden die praktischen Arbeiten im Rahmen von Einzel- oder Sammelprüfungen durchgeführt. Sammelprüfungen
-sind anzustreben und sollen überall dort durchgeführt werden, wo durch
-zweckmässige Räumlichkeiten und Betriebseinrichtungen sowie eine genügende Anzahl von Fachexpertinnen und -experten eine einwandfreie Durchführung gewährleistet ist.
 
-1)
+2)
 
 2
 
 SR 412.101
 
 413.112
+3
+
+Bei vorzeitig abgeschlossenen Prüfungsteilen wie Modul-Prüfungen, ÜKKompetenznachweisen und dgl. kann die Prüfungsleitung den Entscheid
+über die Sanktionierung an die zuständige Institution (Schule, ÜK-Träger
+und dgl.) delegieren. Ein Nichtablegen eines vorgezogenen Prüfungselements ohne entschuldbaren Grund kann mit der Bewertung 1.0 sanktioniert
+werden. *
+§ 8
+Sammelprüfung
+1
+Je nach den Bedürfnissen der einzelnen Berufsgruppen und der Anzahl der
+Kandidatinnen und Kandidaten werden die praktischen Arbeiten im Rahmen von Einzel- oder Sammelprüfungen durchgeführt. Sammelprüfungen
+sind anzustreben und sollen überall dort durchgeführt werden, wo durch
+zweckmässige Räumlichkeiten und Betriebseinrichtungen sowie eine genügende Anzahl von Expertinnen und Experten eine einwandfreie Durchführung gewährleistet ist. *
 § 9
 Prüfungsprotokoll
 1
@@ -101,13 +111,18 @@ fest. Notenabzüge sind im Einzelnen zu begründen.
 Zutritt zu den Prüfungen
 1
 Die Prüfungen sind nicht öffentlich. Zu den Prüfungen haben ausser den
-Vertreterinnen und Vertretern des Bundes und des Kantons sowie den Prüfungsexpertinnen und -experten des betreffenden Berufs nur Personen Zutritt, die vom Amt bzw. von der Prüfungsleitung eine schriftliche Bewilligung erhalten haben. Die Expertinnen und Experten sind verpflichtet, Personen wegzuweisen, die ohne schriftliche Bewilligung der Prüfung beiwohnen.
+Vertreterinnen und Vertretern des Bundes und des Kantons sowie den Expertinnen und Experten des betreffenden Berufs nur Personen Zutritt, die
+vom Amt bzw. von der Prüfungsleitung eine schriftliche Bewilligung erhalten haben. Die Expertinnen und Experten sind verpflichtet, Personen wegzuweisen, die ohne schriftliche Bewilligung der Prüfung beiwohnen. *
 § 11
 Prüfungsergebnis
 1
 Aufgrund der Bestimmungen über das Qualifikationsverfahren stellt das
 Amt fest, ob die Prüfung bestanden ist. In Grenzfällen setzt es nach Rück sprache mit den Chefexpertinnen und -experten die Fachnoten und das
 Schlussergebnis endgültig fest. Die Prüfungsresultate werden den Lernenden und Lehrbetrieben schriftlich mitgeteilt.
+
+3
+
+413.112
 § 12
 Anerkennung
 1
@@ -117,10 +132,6 @@ verleihen. Es setzt die Kriterien fest.
 Lehrabschlussfeier
 1
 Das Amt ist für die Organisation der jährlichen Abschlussfeier verantwortlich. Es kann die Durchführung der Feier delegieren.
-
-3
-
-413.112
 § 14
 Prüfungsarbeiten
 1
@@ -149,6 +160,10 @@ oder finanziellen Gründen nicht rechtfertigt, anderen Kantonen zu.
 Das Amt kann Kandidatinnen und Kandidaten, die ihm von anderen
 Kantonen zugewiesen werden, im Kanton Zug prüfen lassen. Die Kosten
 dieser Prüfungen sind dem Lehrortskanton zu belasten.
+
+4
+
+413.112
 § 17
 Widerhandlung gegen die Prüfungsordnung
 1
@@ -159,13 +174,8 @@ bzw. dieser unerlaubte Hilfsmittel benützt, fremde Hilfe beansprucht oder in
 anderer Weise gegen die Prüfungsordnung verstösst. *
 2
 Die Kandidatin oder der Kandidat, die bzw. der erheblich stört oder die
-vorgeschriebenen Prüfungszeiten grundlos nicht einhält, kann von der Expertin bzw. vom Experten unter Meldung an die Prüfungsleitung weggewiesen werden. Die Prüfung wird in diesem Fall nicht bewertet. *
-
-4
-
-413.112
+vorgeschriebenen Prüfungszeiten grundlos nicht einhält, kann von der Expertin bzw. vom Experten unter Meldung an die Prüfungsleitung weggewiesen werden. Die Prüfung gilt in diesem Fall als abgelegt und nicht bestanden. *
 2a
-
 Die Prüfungsleitung entscheidet, ob nur die nicht bewerteten Prüfungen
 oder das gesamte Qualifikationsverfahren wiederholt werden. Prüfungen
 können frühestens nach einem Jahr wiederholt werden. *
@@ -180,10 +190,10 @@ Das Amt leitet und organisiert die Qualifikationsverfahren.
 § 19
 Expertinnen und Experten
 1
-Das Amt wählt die Expertinnen und Experten. Es sind gelernte und erfahrene Berufsleute einzusetzen, welche aktiv im Berufsfeld tätig sind und die
-vorzugsweise über eine höhere Berufsbildung, jedoch mindestens über das
-Fähigkeitszeugnis im einschlägigen Beruf und über entsprechende Praxis
-verfügen. Diese haben ausserdem einen Expertenkurs zu absolvieren.
+Das Amt wählt die Expertinnen und Experten auf Antrag oder Empfehlung
+der Organisation der Arbeitswelt. Es sind gelernte und erfahrene Berufsleute einzusetzen, welche aktiv im Berufsfeld tätig sind und die vorzugsweise
+über eine höhere Berufsbildung, jedoch mindestens über das Fähigkeitszeugnis im einschlägigen Beruf und über entsprechende Praxis verfügen.
+Diese haben ausserdem einen Expertenkurs zu absolvieren. *
 2
 Die Expertinnen und Experten sind so einzusetzen, dass für die Kandidatin
 oder den Kandidaten keine Bevorzugung oder Benachteiligung entsteht.
@@ -194,20 +204,22 @@ und Experten in den Ausstand.
 4
 Berufsfachschul-Lehrpersonen können als Expertinnen oder Experten für
 die Prüfungen, insbesondere der Berufskenntnisse, beigezogen werden.
-5
-Die Chefexpertinnen oder -experten sorgen für eine reglementsgemässe
-Durchführung der Prüfungen, überwachen Tätigkeit und Einsatz der Expertinnen und Experten und wirken auf eine nach einheitlichen Gesichtspunkten ausgerichtete Notengebung hin.
-6
-Chefexpertinnen oder -experten sowie Fachexpertinnen und -experten unterstehen der Schweigepflicht.
-§ 20
-Entschädigungen
-1
-Die Entschädigung der Prüfungsexpertinnen und -experten werden vom
-Regierungsrat festgelegt. Berufsfachschul-Lehrpersonen, die im Rahmen ihres Arbeitspensums tätig sind, haben keinen Anspruch auf Entschädigung.
 
 5
 
 413.112
+5
+
+Die Chefexpertinnen oder -experten sorgen für eine reglementsgemässe
+Durchführung der Prüfungen, überwachen Tätigkeit und Einsatz der Expertinnen und Experten und wirken auf eine nach einheitlichen Gesichtspunkten ausgerichtete Notengebung hin.
+6
+Chefexpertinnen oder -experten sowie Expertinnen und Experten unterstehen der Schweigepflicht. *
+§ 20
+Entschädigungen
+1
+Vorbehältlich Abs. 2 legt der Regierungsrat die Entschädigung der Expertinnen und Experten fest. Berufsfachschul-Lehrpersonen, die im Rahmen ihres Arbeitspensums tätig sind, haben keinen Anspruch auf Entschädigung. *
+2
+Für den Einsatz von Expertinnen und Experten mit Wohnsitz und Prüfungsort im Kanton Zug werden pauschale Spesen in der Höhe von 20 Franken pro Prüfungstag vergütet. *
 § 21
 Materialkosten
 1
@@ -230,10 +242,14 @@ Wiederholung des Qualifikationsverfahrens
 1
 Die nicht bestandenen Qualifikationsbereiche können in der Regel nur
 wiederholt werden, wenn ein genehmigter Lehrvertrag vorliegt.
+
+6
+
+413.112
 § 23
 Allgemeinbildung
 1
-Das Amt legt die Grundsätze für die Abschlussprüfung im Fach Allgemeinbildung fest und regelt das Verfahren bei Übertritten aus der Berufsmaturitätsschule in Ergänzung zur Verordnung des Bundesamts für Berufsbildung und Technologie BBT über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung1).
+Das Amt legt die Grundsätze für die Abschlussprüfung im Fach Allgemeinbildung fest und regelt das Verfahren bei Übertritten aus der Berufsmaturitätsschule in Ergänzung zur Verordnung des SBFI über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung3). *
 § 24
 Noten für die Bildung in beruflicher Praxis
 1
@@ -252,11 +268,11 @@ entscheidet das Amt.
 
 …
 
-1)
-
-6
+3)
 
 SR 412.101.241
+
+7
 
 413.112
 
@@ -278,6 +294,19 @@ Beschluss
 13.12.2021
 13.12.2021
 13.12.2021
+15.02.2024
+15.02.2024
+15.02.2024
+15.02.2024
+15.02.2024
+15.02.2024
+15.02.2024
+15.02.2024
+15.02.2024
+15.02.2024
+15.02.2024
+
+8
 
 Inkrafttreten
 01.06.2008
@@ -296,6 +325,17 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
 
 Element
 Erlass
@@ -314,6 +354,17 @@ Erlass
 § 17 Abs. 1
 § 17 Abs. 2
 § 17 Abs. 2a
+§ 1 Abs. 2
+§ 7 Abs. 1
+§ 7 Abs. 3
+§ 8 Abs. 1
+§ 10 Abs. 1
+§ 17 Abs. 2
+§ 19 Abs. 1
+§ 19 Abs. 6
+§ 20 Abs. 1
+§ 20 Abs. 2
+§ 23 Abs. 1
 
 Änderung
 Erstfassung
@@ -332,6 +383,17 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 GS Fundstelle
 GS 29, 763
@@ -350,75 +412,125 @@ GS 2021/073
 GS 2021/073
 GS 2021/073
 GS 2021/073
-
-7
+GS 2024/009
+GS 2024/009
+GS 2024/009
+GS 2024/009
+GS 2024/009
+GS 2024/009
+GS 2024/009
+GS 2024/009
+GS 2024/009
+GS 2024/009
+GS 2024/009
 
 413.112
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 1 Abs. 2
 § 2 Abs. 1
 § 6 Abs. 1
 § 7 Abs. 1
+§ 7 Abs. 1
 § 7 Abs. 2
+§ 7 Abs. 3
+§ 8 Abs. 1
+§ 10 Abs. 1
 § 17 Abs. 1
 § 17 Abs. 2
+§ 17 Abs. 2
 § 17 Abs. 2a
+§ 19 Abs. 1
+§ 19 Abs. 6
+§ 20 Abs. 1
+§ 20 Abs. 2
 § 21 Abs. 1
 § 21 Abs. 1
 § 21 Abs. 2
 § 21 Abs. 3
 § 21a
 § 21a Abs. 1
+§ 23 Abs. 1
 § 25
 § 26
 
-8
-
 Beschluss
 30.05.2008
+15.02.2024
 28.11.2019
 28.11.2019
 13.12.2021
+15.02.2024
+13.12.2021
+15.02.2024
+15.02.2024
+15.02.2024
 13.12.2021
 13.12.2021
+15.02.2024
 13.12.2021
-13.12.2021
+15.02.2024
+15.02.2024
+15.02.2024
+15.02.2024
 28.05.2015
 14.12.2020
 14.12.2020
 28.11.2019
 28.05.2015
 14.12.2020
+15.02.2024
 28.11.2019
 28.11.2019
 
 Inkrafttreten
 01.06.2008
+01.03.2024
 01.01.2020
 01.01.2020
 01.01.2022
+01.03.2024
+01.01.2022
+01.03.2024
+01.03.2024
+01.03.2024
 01.01.2022
 01.01.2022
+01.03.2024
 01.01.2022
-01.01.2022
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
 01.08.2016
 01.01.2021
 01.01.2021
 01.01.2020
 01.08.2016
 01.01.2021
+01.03.2024
 01.01.2020
 01.01.2020
 
 Änderung
 Erstfassung
+eingefügt
 aufgehoben
 geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -426,24 +538,38 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+geändert
 geändert
 aufgehoben
 aufgehoben
 
 GS Fundstelle
 GS 29, 763
+GS 2024/009
 GS 2019/065
 GS 2019/065
 GS 2021/073
+GS 2024/009
+GS 2021/073
+GS 2024/009
+GS 2024/009
+GS 2024/009
 GS 2021/073
 GS 2021/073
+GS 2024/009
 GS 2021/073
-GS 2021/073
+GS 2024/009
+GS 2024/009
+GS 2024/009
+GS 2024/009
 GS 2015/023
 GS 2020/096
 GS 2020/096
 GS 2019/065
 GS 2015/023
 GS 2020/096
+GS 2024/009
 GS 2019/065
 GS 2019/065
+
+9
