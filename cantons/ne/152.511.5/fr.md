@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.5"
 title: "Règlement relatif à l'interdiction de fumer dans les locaux de l'administration de la République et Canton de Neuchâtel"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208626/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238489/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12032"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ relatif à l'interdiction de fumer dans les locaux de
 l'administration de la République et Canton de Neuchâtel
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce (loi sur
@@ -72,7 +72,7 @@ FO 2007 No 47
 3) RSN 152.100
 4) RSN 152.510
 5) RSN 800.1
-6) Teneur selon A du 31 août 2020 (FO 2020 N° 36) avec effet au 1 er octobre 2020
+6) Teneur selon A du 31 août 2020 (FO 2020 N° 36) avec effet au 1er octobre 2020
 
 1
 
@@ -115,9 +115,9 @@ Art. 7 L'Etat encourage notamment les communes, les établissements et
 autres institutions de droit public ou reconnus d'utilité publique, et plus
 généralement toutes les entreprises qui occupent du personnel et accueillent du
 public, à le suivre dans la démarche prévue dans le cadre du présent règlement.
-Art. 87) Le Département des finances et de la santé ainsi que le Département
-de l’économie, de la sécurité et de la culture sont chargés de l'exécution du
-présent arrêté et de veiller en particulier à son respect.
+Art. 87) Le Département de la santé, des régions et des sports ainsi que le
+Département de l’économie, de la sécurité et de la culture sont chargés de
+l'exécution du présent arrêté et de veiller en particulier à son respect.
 
 Entrée en vigueur
 
@@ -139,5 +139,5 @@ neuchâteloise.
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
