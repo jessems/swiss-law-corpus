@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.127"
 title: "Règlement concernant la maturité spécialisée travail social de l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208636/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238555/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12299"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la maturité spécialisée travail social de l'Ecole
 supérieure Numa-Droz du Lycée Jean-Piaget1)
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports de la République et Canton de Neuchâtel
@@ -33,10 +33,10 @@ CHAPITRE PREMIER
 Dispositions générales
 Principe
 
-Article premier2) 1Le Département de la formation, de la digitalisation et des
-sports (ci-après: le département) délivre un certificat de maturité spécialisée
-travail social (ci-après: MSTS) aux candidats qui ont suivi et réussi l'ensemble
-des stages pratiques et le travail de maturité spécialisée.
+Article premier2) 1Le Département de la formation, des finances et de la
+digitalisation (ci-après: le département) délivre un certificat de maturité
+spécialisée travail social (ci-après: MSTS) aux candidats qui ont suivi et réussi
+l'ensemble des stages pratiques et le travail de maturité spécialisée.
 2
 
 La MSTS est une formation d'une année destinée aux étudiants certifiés d'une
@@ -59,8 +59,7 @@ généraux
 Art. 3 La MSTS comprend:
 – le certificat de culture générale (CECG) en option socio-pédagogique ou
 options jugées équivalentes;
-– des stages pratiques validés selon les critères définis par une directive
-séparée;
+
 1)
 
 Teneur selon A du 21 novembre 2012 (FO 2012 N°48) avec effet au 1 er janvier 2013
@@ -68,13 +67,15 @@ FO 2011 No 10
 2) Teneur selon A du 21 novembre 2012 (FO 2012 N°48) avec effet au 1 er janvier 2013. La
 désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 1
 
 411.127
+– des stages pratiques validés selon les critères définis par une directive
+séparée;
 – un travail de maturité en lien avec le domaine social.
 
 CHAPITRE 2
@@ -82,8 +83,8 @@ Organisation de la formation
 Préinscription à la
 MSTS
 
-Art. 4 Les candidats doivent se préinscrire auprès du secrétariat de l'ECG
-dans le délai fixé.
+Art. 4 Les candidats doivent se préinscrire auprès du secrétariat de l'ECG dans
+le délai fixé.
 
 Admission à la
 formation
@@ -92,8 +93,8 @@ Art. 5 Sont admis les candidats qui réunissent les conditions cumulatives
 suivantes:
 – être titulaire d'un CECG en option socio-pédagogique ou options jugées
 équivalentes;
-– avoir fait 12 semaines de stages pratiques préalables et rédigé un rapport
-de stage;
+– avoir fait 12 semaines de stages pratiques préalables et rédigé un rapport de
+stage;
 – avoir un contrat de stage d'au moins 20 semaines spécifique dans un
 domaine social agréé par l'ECG;
 – avoir acquitté la taxe d'inscription.
@@ -109,8 +110,8 @@ Art. 7 1Les étudiants doivent rechercher des places de stages pratiques,
 équivalents à plein temps, d'une durée totale de 40 semaines comme suit:
 – 20 semaines de stages non spécifiques, dont 12 semaines préalables à
 l'admission;
-– 20 semaines de stages spécifiques au domaine social auprès d'une
-institution agréée par l'ECG.
+– 20 semaines de stages spécifiques au domaine social auprès d'une institution
+agréée par l'ECG.
 2
 
 Les stages non spécifiques peuvent être réalisés dans le domaine social.
@@ -118,17 +119,17 @@ Les stages non spécifiques peuvent être réalisés dans le domaine social.
 Stages pratiques
 non spécifiques
 
-Art. 8 1Tous les stages pratiques non spécifiques doivent être effectués au
-plus tard jusqu'à fin juin de l'année de MSTS.
+Art. 8 1Tous les stages pratiques non spécifiques doivent être effectués au plus
+tard jusqu'à fin juin de l'année de MSTS.
 2
 
-Pour être admis, les étudiants doivent avoir accompli au minimum 12
-semaines de stages préalables, dont 6 semaines en principe consécutives et
+Pour être admis, les étudiants doivent avoir accompli au minimum 12 semaines
+de stages préalables, dont 6 semaines en principe consécutives et
 obligatoirement effectuées après l'obtention du CECG.
 3
 
-Les stages effectués pendant les trois ans de formation du CECG peuvent
-être comptabilisés dans les 20 semaines de stages non spécifiques.
+Les stages effectués pendant les trois ans de formation du CECG peuvent être
+comptabilisés dans les 20 semaines de stages non spécifiques.
 Stages pratiques
 spécifiques
 
@@ -140,12 +141,10 @@ Le lieu de stage doit être avalisé par l'ECG.
 
 3
 
-D'une durée minimum de 20 semaines à plein temps, ce stage est encadré
-par l'ECG.
+D'une durée minimum de 20 semaines à plein temps, ce stage est encadré par
+l'ECG.
 Directives de
 stages
-
-Travail de maturité
 
 2
 
@@ -153,8 +152,12 @@ Art. 10 Les modalités des stages pratiques sont précisées dans une directive
 séparée.
 
 411.127
-Art. 11 1Le travail de maturité est réalisé dans le domaine social et
-approfondit une problématique en lien avec le stage spécifique.
+Travail de maturité Art. 11
+
+1
+
+Le travail de maturité est réalisé dans le domaine social et approfondit
+une problématique en lien avec le stage spécifique.
 2
 
 Il se compose de deux parties:
@@ -176,9 +179,8 @@ Les modalités sont précisées dans une directive séparée.
 
 Fraude ou plagiat
 
-Art. 12 Toute fraude, tentative de fraude ou plagiat est passible d'une
-sanction qui va de l'échec à la maturité à la perte de tout droit à la maturité
-spécialisée.
+Art. 12 Toute fraude, tentative de fraude ou plagiat est passible d'une sanction
+qui va de l'échec à la maturité à la perte de tout droit à la maturité spécialisée.
 
 CHAPITRE 3
 Obtention du certificat de maturité spécialisée
@@ -186,8 +188,8 @@ Validation de la
 formation
 
 Art. 13 1Les stages pratiques spécifiques de 20 semaines sont validés par
-l'ECG, en collaboration avec des experts professionnels du domaine social et
-le répondant de l'institution où a lieu le stage spécifique.
+l'ECG, en collaboration avec des experts professionnels du domaine social et le
+répondant de l'institution où a lieu le stage spécifique.
 2
 
 Les 20 semaines de stages non spécifiques sont validées par l'ECG.
@@ -202,9 +204,9 @@ Les modalités de validation des stages pratiques et du travail de maturité son
 précisées dans des directives séparées.
 Obtention du titre
 
-Art. 14 La MSTS est obtenue si les stages pratiques ont été réussis et
-validés et si le travail de maturité, rédigé, rendu dans les délais et défendu, a
-obtenu au moins la mention "suffisant".
+Art. 14 La MSTS est obtenue si les stages pratiques ont été réussis et validés
+et si le travail de maturité, rédigé, rendu dans les délais et défendu, a obtenu au
+moins la mention "suffisant".
 
 Echec au stage ou Art. 15
 travail insuffisant
@@ -216,8 +218,8 @@ spécialisée. Il doit être refait.
 2
 
 Un travail de maturité insuffisant implique un échec à la maturité spécialisée.
-Le travail de maturité et le stage spécifique de 20 semaines au minimum
-doivent être refaits.
+Le travail de maturité et le stage spécifique de 20 semaines au minimum doivent
+être refaits.
 3
 
 En cas d'échec, il n'est possible de se représenter qu'une seule fois.
@@ -247,25 +249,24 @@ la date.
 Procédure de
 recours
 
-Art. 17 1Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours, en deux exemplaires, dans un délai de 30 jours,
-auprès du département.
+Art. 17 1Les décisions prises en application du présent règlement peuvent faire
+l'objet d'un recours, en deux exemplaires, dans un délai de 30 jours, auprès du
+département.
 2
 
 Le recours doit être signé, indiquer la décision attaquée, les motifs, les
 conclusions et les moyens de preuve éventuels.
 3
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19793), s'applique pour le surplus.
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19793),
+s'applique pour le surplus.
 Entrée en vigueur
 
 Art. 18
-2012.
 
 1
 
-Le présent règlement entre en vigueur à la rentrée scolaire 2011-
+Le présent règlement entre en vigueur à la rentrée scolaire 2011-2012.
 
 2
 
