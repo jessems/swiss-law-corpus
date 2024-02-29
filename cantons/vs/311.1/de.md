@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233650/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/244721/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Strafgesetzbuch
 (EGStGB)
-vom 12.05.2016 (Stand 01.01.2024)
+vom 12.05.2016 (Stand 01.03.2024)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 333, 335, 372 und folgende, 381 und folgende und
@@ -87,6 +87,7 @@ a)
 
 b)
 c)
+
 d)
 
 e)
@@ -184,6 +185,7 @@ b)
 c)
 
 d)
+
 e)
 f)
 
@@ -246,7 +248,9 @@ Das Departement ist dafür zuständig:
 a)
 
 b)
+
 c)
+
 d)
 2
 
@@ -299,8 +303,7 @@ a)
 b)
 
 die Vollzugsbehörde im Sinne des StGB;
-die zuständige Behörde im Sinne des StGB, wenn diese nicht durch
-eine Sonderbestimmung des vorliegenden Gesetzes festgelegt wird.
+die zuständige Behörde im Sinne des StGB, wenn diese nicht durch eine Sonderbestimmung des vorliegenden Gesetzes festgelegt wird.
 
 Sie gewährleistet die administrative Leitung des Bewährungsnetzes (Art.
 16, 57, 58).
@@ -527,6 +530,9 @@ Vorbehältlich der Bestimmungen des Bundesrechts ist für Entscheide, die
 von einer Verwaltungsbehörde gefällt werden, das VVRG anwendbar.
 1
 
+Gegen diese Entscheide kann innerhalb von 30 Tagen nach ihrer Zustellung eine Einsprache nach den Artikeln 34a bis 34g VVRG eingereicht werden. Die Einsprache hat keine aufschiebende Wirkung, sofern die Verwaltungsbehörde nichts anderes beschliesst. *
+1bis
+
 Unter Vorbehalt eines gegenteiligen Entscheids des befassten Richters haben Verwaltungsgerichtsbeschwerden keine aufschiebende Wirkung gegen:
 2
 
@@ -541,6 +547,9 @@ Ohne gegenteilige Bestimmungen unterliegen die erstinstanzlichen Entscheide der 
 einen Einzelrichter des Kantonsgerichts.
 3
 
+10
+
+311.1
 Art. 27
 
 Untersuchung von richterlichen und administrativen Strafsachen
@@ -549,9 +558,6 @@ a) Auskunftspflicht
 Die mit dem Straf- und Massnahmenvollzug betrauten Verwaltungsbehörden unterstützen sich gegenseitig und tauschen die zur Erfüllung ihrer Aufgaben nötigen Informationen aus.
 1
 
-10
-
-311.1
 Die Justizbehörden, die Staatsanwaltschaft, die Kantonspolizei und die
 Gemeindepolizeien sowie die Dienststellen der kantonalen Verwaltung und
 der kommunalen Verwaltungen liefern den mit dem Straf- und Massnahmenvollzug betrauten Justiz- und Verwaltungsbehörden die zur Erfüllung ihrer
@@ -595,14 +601,14 @@ Sie beurteilen von Fall zu Fall, ob die Fakten, von denen sie Kenntnis haben, ei
 zu sprechen.
 2
 
+11
+
+311.1
 Der in Kenntnis gesetzte Psychiater informiert unverzüglich die Dienststelle
 (Art. 12 Abs. 1 Bst. b) über den ihm gemeldeten rechtserheblichen Sachverhalt. Wenn nötig, leitet die Dienststelle die Information unverzüglich weiter,
 womit für die zuständige Behörde die Pflicht entsteht, die nötigen superprovisorischen und vorsorglichen Massnahmen zu ergreifen. *
 3
 
-11
-
-311.1
 Kann die Dienststelle nicht eindeutig feststellen, ob der gemeldete Verurteilte eine Gefahr für die öffentliche Sicherheit darstellt, beruft sie unverzüglich die Kommission zur Beurteilung der Gemeingefährlichkeit ein und informiert sie über den gemeldeten rechtserheblichen Sachverhalt, womit für die
 Kommission die Pflicht entsteht, die Situation des gefährlichen Verurteilten
 neu einzuschätzen und der Dienststelle Bericht zu erstatten. *
@@ -636,7 +642,9 @@ Das Begnadigungsgesuch muss begründet und begleitet sein von:
 a)
 b)
 c)
+
 d)
+
 e)
 
 einer Kopie des Urteils oder der Urteile, die sich auf den Fall beziehen;
@@ -651,6 +659,9 @@ Wenn diese Bedingungen erfüllt sind, ist das Gesuch unverzüglich zu behandeln.
 aufgrund der Akten durch den Grossen Rat für unzulässig erklärt.
 3
 
+12
+
+311.1
 Art. 30
 
 b) Untersuchung - Bericht
@@ -658,9 +669,6 @@ b) Untersuchung - Bericht
 Der Staatsrat untersucht den Fall und erstellt einen Bericht, der den Abgeordneten am vorgesehenen Tag der Behandlung übergeben wird.
 1
 
-12
-
-311.1
 Von diesem vertraulichen Bericht darf nur gemäss den allgemeinen Grundsätzen über den Schutz der Persönlichkeit Gebrauch gemacht werden.
 2
 
@@ -718,14 +726,14 @@ hat so vorzugehen, dass die Identität des Gesuchstellers der Öffentlichkeit
 nicht bekannt wird.
 1
 
+13
+
+311.1
 Die Begnadigung kann in einem vollständigen oder teilweisen Erlass von
 Haupt- und Nebenstrafen, in einer Strafumwandlung und in der Auferlegung
 von gewissen Bedingungen bestehen.
 2
 
-13
-
-311.1
 Bei vollständiger oder teilweiser Ablehnung der Begnadigung darf ein neues Begnadigungsgesuch erst nach Ablauf eines Jahres seit dem Entscheid
 gestellt werden. Vorbehalten bleiben ausserordentliche Umstände, die vom
 Gesuchsteller ordnungsgemäss geltend gemacht werden müssen.
@@ -759,8 +767,6 @@ b)
 
 c)
 
-d)
-
 14
 
 die von den Walliser Behörden verurteilten Personen, die ihre Sanktion
@@ -771,11 +777,14 @@ Urteilskantons fallen, allerdings vorbehalten bleiben;
 die von den Walliser Behörden verurteilten Personen, die ihre Sanktion
 in einem anderen Kanton verbüssen, wobei die Massnahme in die Zuständigkeit des Urteilskantons fällt und die Zuständigkeitsdelegation
 vorbehalten bleibt;
+
+311.1
+d)
+
 die von einem ausländischen Staat verurteilten Personen, die ihre
 Sanktion im Kanton Wallis in Anwendung der Bundesgesetzgebung
 über internationale Rechtshilfe in Strafsachen oder des Übereinkommens über die Überstellung verurteilter Personen verbüssen.
 
-311.1
 Art. 36
 
 Übermittlung von Strafbefehlen und Urteilen
@@ -822,7 +831,6 @@ a)
 b)
 c)
 d)
-e)
 
 den Verurteilten zu einem eigenverantwortlichen Verhalten bewegen,
 wobei er die Rechte der anderen und der Gesellschaft achtet;
@@ -830,6 +838,11 @@ das Sozialverhalten des Verurteilten verbessern;
 die Einsicht des Verurteilten in die Folgen seiner Straftat für sich
 selbst, das Opfer und die Allgemeinheit wecken;
 die Wiedergutmachung des Unrechts fördern, das den Opfern zugefügt wurde;
+15
+
+311.1
+e)
+
 gegebenenfalls die berufliche Wiedereingliederung fördern.
 
 Art. 40
@@ -838,9 +851,7 @@ Art. 40
 Richtlinien
 
 Der Dienstchef erarbeitet Richtlinien zum Vollzug der Sanktionen.
-15
 
-311.1
 Er achtet auf deren Umsetzung, insbesondere indem er das Amt und die
 Haftanstalten beaufsichtigt und berät.
 2
@@ -979,6 +990,7 @@ Der Richter für den Straf- und Massnahmenvollzug ist die zuständige Behörde f
 Die Dienststelle:
 
 a)
+
 b)
 
 18
@@ -1078,10 +1090,13 @@ die Dienststelle:
 
 a)
 b)
+
 c)
+
 d)
 
 e)
+
 f)
 
 die Zerstörung, die Unbrauchbarmachung und/oder die eventuelle
@@ -1223,8 +1238,11 @@ Vollzug in Form von Halbgefangenschaft.
 Die Verordnung muss:
 
 a)
+
 b)
+
 c)
+
 d)
 
 die Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten über die Europäischen Strafvollzugsgrundsätze berücksichtigen;
@@ -1513,6 +1531,7 @@ geahndet wird. Ausserdem:
 1
 
 a)
+
 b)
 
 können Ersatzfreiheitsstrafen, mit denen eine Widerhandlung gegen
@@ -1668,12 +1687,12 @@ Beurteilung
 Das EGStPO bezeichnet das zuständige Gericht, welches entscheidet:
 
 a)
+
 b)
 
 wenn das zuständige eidgenössische Departement die Voraussetzungen einer Freiheitsstrafe oder einer freiheitsentziehenden Massnahme
 als gegeben erachtet (Art. 21 Abs. 1 VStrR);
-wenn die von der Strafverfügung der Verwaltung betroffene Person
-eine Beurteilung durch ein Gericht verlangt (Art. 21 Abs. 2 VStrR).
+wenn die von der Strafverfügung der Verwaltung betroffene Person eine Beurteilung durch ein Gericht verlangt (Art. 21 Abs. 2 VStrR).
 
 Art. 81
 
@@ -1825,79 +1844,53 @@ Der vorliegende Rechtserlass findet auf die bei seinem Inkrafttreten hängigen S
 Änderungstabelle - Nach Beschluss
 Beschluss
 12.05.2016
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+08.06.2021
+08.06.2021
+15.06.2023
 
 Inkrafttreten
 01.01.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.09.2021
+01.09.2021
+01.03.2024
 
 Element
 Erlass
+Art. 28 Abs. 3
+Art. 28 Abs. 4
+Titel T2
+Art. T2-1
+Titel 5.3
+Art. 86a
+Art. 26 Abs. 1bis
 
 Änderung
 Erstfassung
-
-13.09.2019
-
-01.01.2020
-
-Art. 28 Abs. 3
-
 geändert
-
-13.09.2019
-
-01.01.2020
-
-Art. 28 Abs. 4
-
 geändert
-
-13.09.2019
-
-01.01.2020
-
-Titel T2
-
 eingefügt
-
-13.09.2019
-
-01.01.2020
-
-Art. T2-1
-
 eingefügt
-
-08.06.2021
-
-01.09.2021
-
-Titel 5.3
-
 eingefügt
-
-08.06.2021
-
-01.09.2021
-
-Art. 86a
-
+eingefügt
 eingefügt
 
 Quelle Publikation
-BO/Abl. 24/2016,
-40/2017
-RO/AGS 2020-014,
-2020-015
-RO/AGS 2020-014,
-2020-015
-RO/AGS 2020-014,
-2020-015
-RO/AGS 2020-014,
-2020-015
-RO/AGS 2021-101,
-2021-102
-RO/AGS 2021-101,
-2021-102
+BO/Abl. 24/2016, 40/2017
+RO/AGS 2020-014, 2020-015
+RO/AGS 2020-014, 2020-015
+RO/AGS 2020-014, 2020-015
+RO/AGS 2020-014, 2020-015
+RO/AGS 2021-101, 2021-102
+RO/AGS 2021-101, 2021-102
+RO/AGS 2024-021
 
 35
 
@@ -1906,78 +1899,52 @@ RO/AGS 2021-101,
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-Beschluss
-12.05.2016
-
-Inkrafttreten
-01.01.2018
-
-Änderung
-Erstfassung
-
+Art. 26 Abs. 1bis
 Art. 28 Abs. 3
-
-13.09.2019
-
-01.01.2020
-
-geändert
-
 Art. 28 Abs. 4
-
-13.09.2019
-
-01.01.2020
-
-geändert
-
 Titel 5.3
-
-08.06.2021
-
-01.09.2021
-
-eingefügt
-
 Art. 86a
-
-08.06.2021
-
-01.09.2021
-
-eingefügt
-
 Titel T2
-
-13.09.2019
-
-01.01.2020
-
-eingefügt
-
 Art. T2-1
-
-13.09.2019
-
-01.01.2020
-
-eingefügt
 
 36
 
+Beschluss
+12.05.2016
+15.06.2023
+13.09.2019
+13.09.2019
+08.06.2021
+08.06.2021
+13.09.2019
+13.09.2019
+
+Inkrafttreten
+01.01.2018
+01.03.2024
+01.01.2020
+01.01.2020
+01.09.2021
+01.09.2021
+01.01.2020
+01.01.2020
+
+Änderung
+Erstfassung
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
 Quelle Publikation
-BO/Abl. 24/2016,
-40/2017
-RO/AGS 2020-014,
-2020-015
-RO/AGS 2020-014,
-2020-015
-RO/AGS 2021-101,
-2021-102
-RO/AGS 2021-101,
-2021-102
-RO/AGS 2020-014,
-2020-015
-RO/AGS 2020-014,
-2020-015
+BO/Abl. 24/2016, 40/2017
+RO/AGS 2024-021
+RO/AGS 2020-014, 2020-015
+RO/AGS 2020-014, 2020-015
+RO/AGS 2021-101, 2021-102
+RO/AGS 2021-101, 2021-102
+RO/AGS 2020-014, 2020-015
+RO/AGS 2020-014, 2020-015

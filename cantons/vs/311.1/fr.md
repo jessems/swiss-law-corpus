@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233650/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/244721/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 d'application du code pénal
 (LACP)
-du 12.05.2016 (état 01.01.2024)
+du 12.05.2016 (état 01.03.2024)
 
 Le Grand Conseil du canton du Valais
 vu les articles 333, 335, 372 et suivants, 381 et suivants et 391 du code pénal suisse (CP);
@@ -88,7 +88,9 @@ a)
 
 b)
 c)
+
 d)
+
 e)
 
 le code de procédure pénale suisse (CPP), la loi fédérale régissant la
@@ -97,7 +99,7 @@ pénale applicable aux mineurs (PPMin), la loi fédérale sur l'entraide interna
 la loi d'application du code de procédure pénale suisse (LACPP);
 la loi d'application de la loi fédérale régissant la condition pénale des
 mineurs (LADPMin) et la loi d'application de la loi fédérale sur la procédure pénale applicable aux mineurs (LAPPMin);
-la loi sur l'organisation de la Justice (LOJ), la loi sur l'assistance judiciaire (LAJ) et la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives (LTar);
+la loi sur l'organisation de la Justice (LOJ), la loi sur l'assistance judiciaire (LAJ) et la loi fixant le tarif des frais et dépens devant les autori tés judiciaires ou administratives (LTar);
 les législations cantonale et communale spéciales en matière pénale.
 
 2 Autorités compétentes pour l'exécution des jugements
@@ -169,13 +171,16 @@ Art. 10
 
 b) Compétences spéciales
 
-De plus, et sous les mêmes réserves qu'à l'article 9, il exerce les attributions suivantes:
+De plus, et sous les mêmes réserves qu'à l'article 9, il exerce les attribu tions suivantes:
 1
 
 a)
 b)
+
 c)
+
 d)
+
 e)
 f)
 
@@ -242,7 +247,9 @@ Le département est compétent pour:
 a)
 
 b)
+
 c)
+
 d)
 2
 
@@ -527,6 +534,11 @@ Affaires administratives - Règles de procédure
 Sous réserve des dispositions du droit fédéral, la LPJA s'applique aux décisions prises par l'autorité administrative.
 1
 
+Ces décisions peuvent faire l'objet d'une réclamation au sens des articles
+34a à 34g LPJA dans les 30 jours dès leur notification. La réclamation n'a
+pas d'effet suspensif, sauf décision contraire de l'autorité administrative. *
+1bis
+
 N'a pas d'effet suspensif, sauf décision contraire du juge saisi, le recours
 de droit administratif contre:
 2
@@ -540,6 +552,9 @@ une sanction disciplinaire.
 Sauf dispositions contraires, les décisions de première instance des autorités administratives sont susceptibles d'un recours de droit administratif auprès d'un juge du Tribunal cantonal.
 3
 
+9
+
+311.1
 Art. 27
 
 Instruction dans les affaires judiciaires et administratives
@@ -548,9 +563,6 @@ a) Obligation de renseigner
 Les autorités administratives chargées de l'exécution des peines et mesures se prêtent mutuellement assistance et se communiquent tous les renseignements nécessaires à l'accomplissement de leurs missions.
 1
 
-9
-
-311.1
 Les autorités judiciaires, le ministère public, la police cantonale et les polices municipales, ainsi que les services de l'administration cantonale et des
 administrations communales fournissent aux autorités administratives et judiciaires chargées de l'exécution des peines et mesures les renseignements
 nécessaires à l'accomplissement de leurs missions.
@@ -596,15 +608,15 @@ Ils apprécient de cas en cas si l'état de fait dont ils ont connaissance
 constitue un fait pertinent au sens de l'ordonnance, sans pour autant transmettre un diagnostic ni se prononcer sur un risque de récidive.
 2
 
+10
+
+311.1
 Le médecin psychiatre ainsi avisé informe immédiatement le service (art.
 12 al. 1 let. b) sur le fait pertinent qui lui a été signalé. Au besoin, le service
 relaie l'information sans délai, à charge pour l’autorité compétente de
 prendre les mesures super-provisionnelles et provisionnelles nécessaires. *
 3
 
-10
-
-311.1
 Lorsque le service ne peut déterminer de manière catégorique si le détenu
 signalé représente un danger pour la sécurité publique, il convoque sans délai la commission de dangerosité et la renseigne sur le fait pertinent signalé,
 à charge pour celle-ci d’évaluer la situation du condamné dangereux et de
@@ -636,6 +648,7 @@ La demande de grâce doit être motivée et accompagnée:
 a)
 b)
 c)
+
 d)
 e)
 
@@ -659,12 +672,12 @@ Le Conseil d'Etat procède à une enquête et établit un rapport qui est remis
 aux députés le jour prévu pour le traitement.
 1
 
-Il sera fait de ce rapport confidentiel un usage compatible avec les principes généraux régissant la protection de la personnalité.
-2
-
 11
 
 311.1
+Il sera fait de ce rapport confidentiel un usage compatible avec les principes généraux régissant la protection de la personnalité.
+2
+
 Art. 31
 1
 
@@ -878,7 +891,7 @@ l'amende en peine privative de liberté de substitution.
 4
 
 Le service peut autoriser l'exécution de la sanction pécuniaire sous forme
-de travail d'intérêt général, l'article 53 alinéa 2 de la présente loi étant applicable par analogie.
+de travail d'intérêt général, l'article 53 alinéa 2 de la présente loi étant appli cable par analogie.
 5
 
 Le recouvrement de la peine pécuniaire et de l'amende est arrêté, pour le
@@ -977,6 +990,7 @@ contact et de l'interdiction géographique.
 Le service:
 
 a)
+
 b)
 
 c)
@@ -1074,9 +1088,11 @@ Suivant les instructions figurant sur le prononcé confiscatoire, le service:
 a)
 b)
 c)
+
 d)
 
 e)
+
 f)
 
 ordonne la destruction, la mise hors d'usage ou/et l'éventuelle restitution des objets dangereux confisqués;
@@ -1144,7 +1160,7 @@ de liberté. Une ordonnance du Conseil d'Etat arrête les dispositions compléme
 couverture d'assurance du condamné, des rapports de l'Etat avec les bénéficiaires et de la procédure.
 2
 
-Il peut autoriser l'exécution de tout ou partie de la peine sous forme des arrêts domiciliaires (surveillance électronique), en fixer les modalités, mettre
+Il peut autoriser l'exécution de tout ou partie de la peine sous forme des ar rêts domiciliaires (surveillance électronique), en fixer les modalités, mettre
 fin aux arrêts domiciliaires ou limiter le temps libre accordé au condamné.
 Une ordonnance du Conseil d'Etat arrête les dispositions complémentaires,
 en particulier celles traitant du régime juridique et de la procédure.
@@ -1212,8 +1228,10 @@ exécution sous le régime de la semi-détention.
 L'ordonnance doit:
 
 a)
+
 b)
 c)
+
 d)
 
 prendre en compte la Recommandation du Comité des Ministres aux
@@ -1235,7 +1253,7 @@ Art. 56
 
 Personnel pénitentiaire et personnel éducatif
 
-En fonction des principes retenus aux alinéas 2 et 3, le Conseil d'Etat arrête dans une ordonnance les droits et les devoirs spécifiques du personnel
+En fonction des principes retenus aux alinéas 2 et 3, le Conseil d'Etat ar rête dans une ordonnance les droits et les devoirs spécifiques du personnel
 pénitentiaire et du personnel éducatif (ci-après: personnel) afin que chaque
 détention soit gérée de manière à faciliter l'intégration dans la société des
 personnes détenues, tout en respectant les besoins sécuritaires de la collectivité, du personnel et des codétenus.
@@ -1253,6 +1271,7 @@ Le personnel a l'obligation:
 
 a)
 b)
+
 c)
 4
 
@@ -1824,85 +1843,38 @@ lors de son entrée en vigueur.
 
 Tableau des modifications par date de décision
 Adoption
-
-Elément
-
+Entrée en vigueur Elément
 Modification
-
 Source publication
-
-12.05.2016
-
-Entrée en
-vigueur
-01.01.2018
-
-Acte législatif
-
-13.09.2019
-
-01.01.2020
-
+12.05.2016 01.01.2018
+Acte législatif première version BO/Abl. 24/2016, 40/2017
+13.09.2019 01.01.2020
 Art. 28 al. 3
-
-première
-version
 modifié
-
-13.09.2019
-
-01.01.2020
-
+RO/AGS 2020-014, 2020015
+13.09.2019 01.01.2020
 Art. 28 al. 4
-
 modifié
-
-13.09.2019
-
-01.01.2020
-
+RO/AGS 2020-014, 2020015
+13.09.2019 01.01.2020
 Titre T2
-
 introduit
-
-13.09.2019
-
-01.01.2020
-
+RO/AGS 2020-014, 2020015
+13.09.2019 01.01.2020
 Art. T2-1
-
 introduit
-
-08.06.2021
-
-01.09.2021
-
+RO/AGS 2020-014, 2020015
+08.06.2021 01.09.2021
 Titre 5.3
-
 introduit
-
-08.06.2021
-
-01.09.2021
-
+RO/AGS 2021-101, 2021102
+08.06.2021 01.09.2021
 Art. 86a
-
 introduit
-
-BO/Abl. 24/2016,
-40/2017
-RO/AGS 2020-014,
-2020-015
-RO/AGS 2020-014,
-2020-015
-RO/AGS 2020-014,
-2020-015
-RO/AGS 2020-014,
-2020-015
-RO/AGS 2021-101,
-2021-102
-RO/AGS 2021-101,
-2021-102
+RO/AGS 2021-101, 2021102
+15.06.2023 01.03.2024
+Art. 26 al. 1bis introduit
+RO/AGS 2024-021
 
 33
 
@@ -1910,84 +1882,63 @@ RO/AGS 2021-101,
 
 Tableau des modifications par disposition
 Elément
+Acte législatif
+Art. 26 al. 1bis
+Art. 28 al. 3
 
 Adoption
-
-Acte législatif
-
 12.05.2016
-
-Entrée en
-vigueur
-01.01.2018
-
-Modification
-
-Source publication
-
-01.01.2020
-
-première
-version
-modifié
-
+15.06.2023
 13.09.2019
 
-01.01.2020
+Art. 28 al. 4
+
+13.09.2019 01.01.2020
 
 modifié
 
 Titre 5.3
 
-08.06.2021
-
-01.09.2021
+08.06.2021 01.09.2021
 
 introduit
 
 Art. 86a
 
-08.06.2021
-
-01.09.2021
+08.06.2021 01.09.2021
 
 introduit
 
 Titre T2
 
-13.09.2019
-
-01.01.2020
+13.09.2019 01.01.2020
 
 introduit
 
 Art. T2-1
 
-13.09.2019
-
-01.01.2020
+13.09.2019 01.01.2020
 
 introduit
 
-BO/Abl. 24/2016,
-40/2017
-RO/AGS 2020-014,
-2020-015
-RO/AGS 2020-014,
-2020-015
-RO/AGS 2021-101,
-2021-102
-RO/AGS 2021-101,
-2021-102
-RO/AGS 2020-014,
-2020-015
-RO/AGS 2020-014,
-2020-015
-
-Art. 28 al. 3
-
-13.09.2019
-
-Art. 28 al. 4
-
 34
+
+Entrée en vigueur
+01.01.2018
+01.03.2024
+01.01.2020
+
+Modification
+première version
+introduit
+modifié
+
+Source publication
+BO/Abl. 24/2016, 40/2017
+RO/AGS 2024-021
+RO/AGS 2020-014, 2020015
+RO/AGS 2020-014, 2020015
+RO/AGS 2021-101, 2021102
+RO/AGS 2021-101, 2021102
+RO/AGS 2020-014, 2020015
+RO/AGS 2020-014, 2020015
