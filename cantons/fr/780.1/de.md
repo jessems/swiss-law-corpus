@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "780.1"
 title: "Mobilitätsgesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224285/de"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/236402/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5988"
 format: "pdf"
 ---
 
 780.1
 Mobilitätsgesetz (MobG)
-vom 05.11.2021 (Fassung in Kraft getreten am 01.01.2023)
+vom 05.11.2021 (Fassung in Kraft getreten am 01.03.2024)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Verfassung des Kantons Freiburg vom 16. Mai 2004 (KV),
@@ -1183,7 +1183,7 @@ Art. 88
 Planungszonen – Inhalt
 1
 Um die freie Verfügung über den benötigten Boden für den Bau einer Mobilitätsinfrastruktur zu sichern, kann die Direktion beziehungsweise die
-Gemeinde Planungszonen erlassen.
+Gemeinde nach positiver Stellungnahme der Direktion Planungszonen erlassen.
 2
 In den Planungszonen darf ohne die Bewilligung der Direktion, wenn es
 sich um eine Mobilitätsinfrastruktur, für die der Staat einen Mobilitätsinfrastrukturplan erstellt hat, handelt, beziehungsweise der Gemeinde, wenn es
@@ -1192,32 +1192,39 @@ sich um eine andere Mobilitätsinfrastruktur handelt, kein Neu- und kein Umbau a
 Die Bewilligung kann erteilt werden, wenn die projektierten Arbeiten den
 Bau der Mobilitätsinfrastruktur nicht erschweren oder verteuern und sie nicht
 in die Festlegung von Baugrenzen eingreifen.
-Art. 89
-Planungszonen – Verfahren
-1
-Die Festlegung der Planungszone wird in den Gemeinden durch Veröffentlichung im Amtsblatt und durch Auflage der Pläne auf der Gemeindeschreiberei bekannt gegeben, wo sie während dreissig Tagen eingesehen werden können. Die betroffenen Grundeigentümerschaften werden persönlich benachrichtigt.
+
 24
 
 780.1
 
 Mobilität – G
 
-Wer von den Plänen betroffen ist, kann während der öffentlichen Auflage
-bei der Behörde, welche die Pläne erlassen hat, Einsprache erheben.
+Art. 89
+Planungszonen – Verfahren
+1
+Die Festlegung der Planungszonen wird von der Direktion im Amtsblatt des
+Kantons Freiburg veröffentlicht. Die Planungszonen können im Kataster der
+öffentlich-rechtlichen Eigentumsbeschränkungen eingesehen werden. Die
+betroffenen Grundstückseigentümerschaften werden mit separatem Schreiben
+benachrichtigt.
+2
+Wer von den Planungszonen betroffen ist, kann während der öffentlichen
+Auflage bei der Behörde, welche die Planungszonen erlassen hat, Einsprache
+erheben.
 3
 Die zuständige Behörde führt eine Einigungsverhandlung mit den Einsprechenden durch und entscheidet bei deren Scheitern über die Einsprachen.
 4
 Die Festlegung der Planungszonen tritt nach deren Veröffentlichung in
 Kraft; eine allfällige Einsprache oder Beschwerde hat keine aufschiebende
 Wirkung.
-2
-
 Art. 90
 Planungszonen – Verfall
 1
 Die Planungszonen fallen mit der öffentlichen Auflage des Mobilitätsinfrastrukturplans oder spätestens fünf Jahre nach ihrer Veröffentlichung dahin.
 2
 Die Direktion kann diese Frist aus wichtigen Gründen um drei Jahre verlängern.
+3
+Hinfällige Planungszonen werden aus dem Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen entfernt.
 4.1.1.3
 
 Erarbeitung
@@ -1237,11 +1244,6 @@ Er kann seine Zuständigkeit auf Antrag einer Gemeinde an diese delegieren.
 3
 Der Gemeinde erstellt den Mobilitätsinfrastrukturplan für:
 a) eine Gemeindestrasse;
-b) eine Privatstrasse in öffentlicher Nutzung;
-c) ein städtebauliches Objekt, an dem der Staat sich nicht finanziell beteiligt;
-d) einen Weg der sanften Mobilität für Fussgängerinnen und Fussgänger;
-e) einen Weg der sanften Mobilität, der von einem kommunalen Veloweg
-genutzt wird, sofern dieser sich nicht entlang einer Kantonsstrasse befindet.
 
 25
 
@@ -1249,10 +1251,17 @@ genutzt wird, sofern dieser sich nicht entlang einer Kantonsstrasse befindet.
 
 Mobilität – G
 
+b)
+c)
+
+eine Privatstrasse in öffentlicher Nutzung;
+ein städtebauliches Objekt, an dem der Staat sich nicht finanziell beteiligt;
+d) einen Weg der sanften Mobilität für Fussgängerinnen und Fussgänger;
+e) einen Weg der sanften Mobilität, der von einem kommunalen Veloweg
+genutzt wird, sofern dieser sich nicht entlang einer Kantonsstrasse befindet.
+4
 Das offizielle Tourismusorgan des Kantons erstellt in Zusammenarbeit mit
 dem Staat und der Gemeinde den Mobilitätsinfrastrukturplan für Freizeitrouten.
-4
-
 Art. 92
 
 Für den öffentlichen Verkehr bestimmte Infrastrukturen als Bestandteil der Strasse
@@ -1281,16 +1290,17 @@ Ersatzvornahme
 Der Staat kann anstelle der betroffenen Gemeinde einen Mobilitätsinfrastrukturplan erstellen, nachdem er die Gemeinde gemahnt und ihr eine angemessene Frist gesetzt hat, wenn der Bau oder die Sanierung einer Mobilitätsinfrastruktur erforderlich ist und:
 a) sich die betroffenen Gemeinden nicht einigen können, oder
 b) eine Gemeinde die erforderlichen Pläne nicht erarbeitet.
-2
-Weigert sich eine Gemeinde oder eine Privatperson, die Arbeiten gemäss
-dem Mobilitätsinfrastrukturplan durchzuführen, so führt der Staat die Arbeiten auf Kosten der Gemeinde oder der Infrastruktureigentümerschaft aus,
-nachdem er diese gemahnt und ihr eine angemessene Frist gesetzt hat.
 
 26
 
 780.1
 
 Mobilität – G
+
+Weigert sich eine Gemeinde oder eine Privatperson, die Arbeiten gemäss
+dem Mobilitätsinfrastrukturplan durchzuführen, so führt der Staat die Arbeiten auf Kosten der Gemeinde oder der Infrastruktureigentümerschaft aus,
+nachdem er diese gemahnt und ihr eine angemessene Frist gesetzt hat.
+2
 
 Art. 95
 Koordinierung
@@ -1327,12 +1337,6 @@ Bushaltestellen, sind zu bauen, wenn die Verkehrsdichte oder die Erfordernisse d
 Die Beschaffenheit der Anlagen sowie die technischen Anforderungen werden im Ausführungsreglement bestimmt.
 3
 Es dürfen keine neuen Bahnübergänge geschaffen werden.
-Art. 98
-
-Massnahmen zur Verkehrsberuhigung und zur Geschwindigkeitsbeschränkung
-1
-Massnahmen zur Verkehrsberuhigung und Geschwindigkeitsbeschränkung
-müssen grundsätzlich Teil eines Gesamtkonzepts sein und in den Gemeinderichtplan integriert werden.
 
 27
 
@@ -1340,11 +1344,16 @@ müssen grundsätzlich Teil eines Gesamtkonzepts sein und in den Gemeinderichtpl
 
 Mobilität – G
 
+Art. 98
+
+Massnahmen zur Verkehrsberuhigung und zur Geschwindigkeitsbeschränkung
+1
+Massnahmen zur Verkehrsberuhigung und Geschwindigkeitsbeschränkung
+müssen grundsätzlich Teil eines Gesamtkonzepts sein und in den Gemeinderichtplan integriert werden.
+2
 Bei Projekten zur Neugestaltung von Ortsdurchfahrten auf Kantons- und
 Gemeindestrassen wird im Besonderen darauf geachtet, dass die vom Verkehr verursachten Belastungen und Konflikte reduziert und die Qualität des
 öffentlichen Raums verbessert werden.
-2
-
 4.1.1.5
 
 Verfahren
@@ -1378,20 +1387,18 @@ auf den Verkehr müssen begleitende Massnahmen zum Verkehrsmanagement
 angeordnet werden.
 4
 Jeder Mobilitätsinfrastrukturplan kann Gegenstand eines Vorprüfungsgesuchs sein, um die Zulässigkeit des Projekts zu prüfen.
-Art. 101 Vereinfachtes Verfahren
-1
-Das vereinfachtes Plangenehmigungsverfahren wird angewendet bei:
-a) örtlich begrenzten Projekten mit wenigen, eindeutig bestimmbaren
-Betroffenen;
 28
 
 780.1
 
 Mobilität – G
 
-b)
-
-Infrastrukturen, deren Änderung oder Umnutzung das äussere Erscheinungsbild nicht wesentlich verändert, die keine schutzwürdigen Interessen Dritter tangieren und sich nur unerheblich auf Mobilität, Raumplanung und Umwelt auswirken;
+Art. 101 Vereinfachtes Verfahren
+1
+Das vereinfachtes Plangenehmigungsverfahren wird angewendet bei:
+a) örtlich begrenzten Projekten mit wenigen, eindeutig bestimmbaren
+Betroffenen;
+b) Infrastrukturen, deren Änderung oder Umnutzung das äussere Erscheinungsbild nicht wesentlich verändert, die keine schutzwürdigen Interessen Dritter tangieren und sich nur unerheblich auf Mobilität, Raumplanung und Umwelt auswirken;
 c) Infrastrukturen, die spätestens nach 3 Jahren wieder entfernt werden;
 d) geringfügigen Änderungen des Mobilitätsinfrastrukturplans im Verlauf
 des Verfahrens.
@@ -1418,10 +1425,6 @@ Anforderungen von Artikel 41 ff. RPBG zu genügen.
 4
 Betrifft der Detailbebauungsplan eine Mobilitätsinfrastruktur in der Zuständigkeit des Kantons, so muss vorab die Genehmigung der Direktion eingeholt
 werden.
-Art. 103 Sperrwirkung
-1
-Nach der Auflage des Mobilitätsinfrastrukturplans oder der Benachrichtigung der Grundeigentümerschaften darf auf den betroffenen Grundstücken
-nichts vorgenommen werden, was die Ausführung des Plans behindern könnte. Insbesondere ist die Überbauung der für das Projekt ausgeschiedenen Flächen und innerhalb der Bauverbotsgrenzen untersagt.
 
 29
 
@@ -1429,13 +1432,16 @@ nichts vorgenommen werden, was die Ausführung des Plans behindern könnte. Insb
 
 Mobilität – G
 
+Art. 103 Sperrwirkung
+1
+Nach der Auflage des Mobilitätsinfrastrukturplans oder der Benachrichtigung der Grundeigentümerschaften darf auf den betroffenen Grundstücken
+nichts vorgenommen werden, was die Ausführung des Plans behindern könnte. Insbesondere ist die Überbauung der für das Projekt ausgeschiedenen Flächen und innerhalb der Bauverbotsgrenzen untersagt.
+2
 Auf den betroffenen Grundstücken ist die Direktion, wenn es sich um eine
 Mobilitätsinfrastruktur handelt, für die der Staat den Mobilitätsinfrastrukturplan erstellt hat, oder die Gemeinde, bei den anderen Mobilitätsinfrastrukturen, für die Erteilung der Bewilligung zuständig.
 3
 Die Bewilligung wird erteilt, wenn das Projekt den Bau der Mobilitätsinfrastruktur nicht erschwert oder verteuert und die spätere Beanspruchung des
 Bauverbotsstreifens nicht beeinträchtigt.
-2
-
 Art. 104 Vorzeitiger Baubeginn
 1
 Ausnahmsweise kann die Direktion den vorzeitigen Baubeginn unter den im
@@ -1456,6 +1462,13 @@ begonnen wird.
 Bei überwiegendem Interesse kann die Direktion die Geltungsdauer der Pläne um höchstens drei Jahre verlängern. Die Verlängerung ist ausgeschlossen,
 wenn sich die massgebenden tatsächlichen oder rechtlichen Verhältnisse seit
 dem rechtskräftigen Plangenehmigungsentscheid wesentlich verändert haben.
+
+30
+
+780.1
+
+Mobilität – G
+
 4.1.1.7
 
 Landerwerb
@@ -1468,19 +1481,12 @@ freihändig oder durch Güterzusammenlegung einvernehmlich zu erwerben.
 Kommt keine Einigung zustande, so wird das Enteignungsverfahren durchgeführt.
 2
 Das Verfahren zur Güterzusammenlegung wird nach der kantonalen Gesetzgebung über die Bodenverbesserung und der Raumplanungs- und Baugesetzgebung durchgeführt.
-
-30
-
-780.1
-
-Mobilität – G
-
 Art. 108 Öffentliche Urkunden
 1
 Die für den freihändigen Landerwerb erforderlichen öffentlichen Urkunden
-können von der amtlichen Geometerin oder vom amtlichen Geometer in der
-Form gemäss der Gesetzgebung über die amtliche Vermessung ausgefertigt
-werden, wenn die folgenden beiden Bedingungen erfüllt sind:
+können von der amtlichen Ingenieur-Geometerin oder vom amtlichen Ingenieur-Geometer in der Form gemäss der Gesetzgebung über die amtliche
+Vermessung ausgefertigt werden, wenn die folgenden beiden Bedingungen
+erfüllt sind:
 a) sie beziehen sich auf Landerwerb durch ein Gemeinwesen im Hinblick
 auf den Bau oder Ausbau von Mobilitätsinfrastrukturen; und
 b) sie beziehen sich weder auf den Erwerb ganzer Parzellen im Hinblick
@@ -1501,7 +1507,13 @@ angemerkt werden.
 2
 Die Anmerkung wird auf die Anmeldung durch das Gemeinwesen hin eingetragen.
 3
-Die Anmerkung wird von Amtes wegen zum Zeitpunkt des von der amtlichen Geometerin oder vom amtlichen Geometer beantragten Eigentumsübergangs gelöscht.
+Die Anmerkung wird von der Grundbuchverwalterin oder vom Grundbuchverwalter von Amtes wegen zum Zeitpunkt des von der amtlichen IngenieurGeometerin oder vom amtlichen Ingenieur-Geometer beantragten Eigentumsübergangs gelöscht.
+31
+
+780.1
+
+Mobilität – G
+
 Art. 110 Enteignung
 1
 Mit der Genehmigung des Mobilitätsinfrastrukturplans werden die im Enteignungsplan ausgewiesenen Flächen, die für den Bau, den Unterhalt und den
@@ -1512,13 +1524,6 @@ welche die Enteignung betreffen.
 Können sich die Behörde und die betroffene Grundeigentümerschaft nicht
 über die Höhe einer allfälligen Entschädigung einigen, können sie sich an die
 Enteignungskommission wenden, die über die Entschädigung entscheidet.
-
-31
-
-780.1
-
-Mobilität – G
-
 4.1.2
 
 Ausführung der Arbeiten
@@ -1553,6 +1558,13 @@ Privaten
 1
 Bau- und Ausbau von Mobilitätsinfrastrukturen im Eigentum von Privaten
 werden von diesen ausgeführt.
+
+32
+
+780.1
+
+Mobilität – G
+
 Art. 114 Zuständigkeiten – Koordination
 1
 Ist für das Projekt die Intervention von mehreren Gemeinwesen vorgesehen,
@@ -1562,13 +1574,6 @@ die vorteilhafteste Lösung gewählt werden kann.
 2
 Namentlich können sämtliche Arbeiten gemeinsam vergeben werden oder
 eines der Gemeinwesen kann ermächtigt werden, sämtliche Arbeiten zu vergeben.
-
-32
-
-780.1
-
-Mobilität – G
-
 Art. 115 Anforderungen
 1
 Bei der Durchführung der Arbeiten sind die Sicherheit und die schutzwürdigen Belange im Sinne von Artikel 96 Abs. 2 zu berücksichtigen, insbesondere durch den Einsatz von recycelten Materialien sowie energieeffizienter und
@@ -1592,24 +1597,28 @@ Die Mobilitätsinfrastrukturen dürfen dem Verkehr erst dann übergeben werden, 
 
 Grundsätze
 
-Art. 118 Gemeingebrauch
-1
+Art. 118
+
+Gemeingebrauch
+
 Die Mobilitätsinfrastrukturen dürfen im Rahmen ihrer Zweckbestimmung,
 ihrer Gestaltung, der örtlichen Verhältnisse und der geltenden Vorschriften
 von allen unentgeltlich und ohne besondere Erlaubnis benutzt werden.
-2
-Der Gemeingebrauch kann im überwiegenden öffentlichen Interesse beschränkt oder aufgehoben werden.
-3
-Die Einschränkung des Gemeingebrauchs berechtigt nicht zu einer Entschädigung.
-4
-Die gesetzlichen Bestimmungen über den gesteigerten Gemeingebrauch und
-die Sondernutzung bleiben vorbehalten.
+1
 
 33
 
 780.1
 
 Mobilität – G
+
+Der Gemeingebrauch kann im überwiegenden öffentlichen Interesse beschränkt oder aufgehoben werden.
+3
+Die Einschränkung des Gemeingebrauchs berechtigt nicht zu einer Entschädigung.
+4
+Die gesetzlichen Bestimmungen über den gesteigerten Gemeingebrauch und
+die Sondernutzung bleiben vorbehalten.
+2
 
 Art. 119 Bereitstellung der Infrastruktur
 1
@@ -1640,6 +1649,13 @@ nachweislich nicht möglich ist. Ihr Bau und ihre Instandhaltung dürfen den
 Verkehr nicht gefährden.
 3
 Arbeiten an den Werkleitungen sind mit dem Unterhalt der Mobilitätsinfrastrukturen zu koordinieren.
+
+34
+
+780.1
+
+Mobilität – G
+
 Art. 122 Haftung der Werkleitungseigentümerschaft
 1
 Die Werkleitungseigentümerschaft haftet gegenüber der Eigentümerschaft
@@ -1651,12 +1667,6 @@ Verlegung der Werkleitungen, ist die Werkleitungseigentümerschaft verpflichtet,
 3
 Verursacht die Rücksichtnahme auf Leitungen Mehrkosten beim Bau oder
 Unterhalt von Mobilitätsinfrastrukturen, so trägt die Werkleitungseigentümerschaft diese Mehrkosten.
-34
-
-780.1
-
-Mobilität – G
-
 4.2.3
 
 Eigentumsbeschränkungen
@@ -1684,6 +1694,13 @@ Die betroffenen Personen werden vorgängig mit einer amtlichen Veröffentlichung
 Das Entfernen von Pflöcken, Fixpunkten und dergleichen ist untersagt.
 4
 Die Enteignungsgesetzgebung bleibt vorbehalten.
+
+35
+
+780.1
+
+Mobilität – G
+
 Art. 125 Temporäre Verkehrsmassnahmen
 1
 Sind aufgrund von Verkehrsstörungen Verkehrsmassnahmen nötig, insbesondere infolge von Naturereignissen, Unfällen, Grossanlässen oder Bauarbeiten, so sind die Anstösserinnen und Anstösser gehalten, ihr Grundstück
@@ -1695,13 +1712,6 @@ Schaden, welcher der Eigentümerschaft der Strasse entstanden ist, und für die
 Kosten solcher Massnahmen.
 3
 Die Direktion und die Kantonspolizei koordinieren die Verkehrsmassnahmen. Die Kantonspolizei gewährleistet den Verkehrsfluss bei Beschränkungen des Verkehrs. Beide können ihre Zuständigkeit an eine Gemeinde delegieren.
-
-35
-
-780.1
-
-Mobilität – G
-
 Art. 126 Installation von Elektroladestationen
 1
 Auf Gesuch bestimmen die öffentlichen Gemeinwesen Standorte für die Errichtung von Elektroladesäulen oder -stationen auf ihrem öffentlichen Grund,
@@ -1729,17 +1739,6 @@ Art. 128 Aussergewöhnliche Abnützung
 1
 Verursachen Transporte eine ungewöhnliche Abnützung oder Beschädigung
 der Mobilitätsinfrastrukturen, so trägt die Person, die diese Transporte angeordnet, und subsidiär die Person, die sie unternommen hat, die Reparaturoder Unterhaltskosten.
-2
-Hat eine Fortbewegungsart eine besondere Abnützung einer Mobilitätsinfrastruktur zur Folge, so können die betroffenen Nutzerinnen und Nutzer zur
-Mitfinanzierung herangezogen werden.
-3
-Vorbehalten bleibt die Möglichkeit, die voraussichtlichen Schäden im Voraus durch eine Vereinbarung zu regeln.
-Art. 129 Schadenersatz
-1
-Der Betrag des Schadenersatzes für die Beschädigung, Verunreinigung oder
-aussergewöhnliche Abnützung wird bei Mobilitätsinfrastrukturen, die
-Eigentum des Staates sind, von der Direktion, bei den anderen Mobilitätsinfrastrukturen von der Gemeinde jeweils nach Anhörung der Betroffenen
-durch Verfügung festgesetzt.
 
 36
 
@@ -1747,6 +1746,18 @@ durch Verfügung festgesetzt.
 
 Mobilität – G
 
+Hat eine Fortbewegungsart eine besondere Abnützung einer Mobilitätsinfrastruktur zur Folge, so können die betroffenen Nutzerinnen und Nutzer zur
+Mitfinanzierung herangezogen werden.
+3
+Vorbehalten bleibt die Möglichkeit, die voraussichtlichen Schäden im Voraus durch eine Vereinbarung zu regeln.
+2
+
+Art. 129 Schadenersatz
+1
+Der Betrag des Schadenersatzes für die Beschädigung, Verunreinigung oder
+aussergewöhnliche Abnützung wird bei Mobilitätsinfrastrukturen, die
+Eigentum des Staates sind, von der Direktion, bei den anderen Mobilitätsinfrastrukturen von der Gemeinde jeweils nach Anhörung der Betroffenen
+durch Verfügung festgesetzt.
 Art. 130 Verlassene Fahrzeuge
 1
 Es ist verboten, auf einer öffentlichen Strasse Fahrzeuge ohne Kontrollschilder oder in schrottreifem Zustand zu lagern.
@@ -1758,8 +1769,10 @@ Im Ausführungsreglement wird das Entsorgungsverfahren bestimmt.
 Angrenzende Grundstücke
 Grundsätze
 
-Art. 131 Im Allgemeinen
-1
+Art. 131
+
+Im Allgemeinen
+
 Die Eigentümerschaften angrenzender Grundstücke dürfen die Mobilitätsrouten weder durch Bauten, Anlagen, Pflanzen, Bäume noch durch sonstige
 Vorkehren beeinträchtigen. Sie haben ihr Grundstück entsprechend zu unterhalten.
 2
@@ -1768,24 +1781,12 @@ Die Nutzung dieser Grundstücke darf insbesondere keine Sicherheitsprobleme veru
 Bei Mobilitätsrouten auf staatlichem Grundeigentum ordnet die Direktion,
 bei anderen Mobilitätsrouten die Gemeinde, die Beseitigung der bestehenden
 Gefahrenursache an.
-Art. 132
+1
 
-Änderung am Gelände
-
+Art. 132 Änderung am Gelände
+1
 Die Eigentümerschaften dürfen an den an Mobilitätsrouten anstossenden
 Grundstücken keine Änderungen vornehmen, welche die Festigkeit der Mobilitätsinfrastruktur und die Verkehrssicherheit beeinträchtigen.
-2
-Wenn natürliche oder künstliche Veränderungen des umliegenden Geländes
-die Integrität der Mobilitätsroute bedrohen oder eine Verkehrsgefahr darstellen, muss die oder der Unterhaltspflichtige die erforderlichen Sicherheitsmassnahmen ergreifen.
-3
-Wenn die Umstände es erfordern, trifft die zuständige Behörde diese Massnahmen unverzüglich auf Kosten der Eigentümerschaft des Nachbargrundstücks.
-1
-
-Art. 133 Wasserabfluss – von benachbarten Grundstücken
-1
-Es ist untersagt, Wasser oder andere Flüssigkeiten auf die Mobilitätsinfrastruktur zu leiten, umzuleiten oder darüber fliessen zu lassen.
-Die Zuleitung von Wasser in eine Entwässerungsanlage einer Mobilitätsinfrastruktur bedarf einer Bewilligung der Eigentümerschaft der Mobilitätsinfrastruktur.
-2
 
 37
 
@@ -1793,6 +1794,17 @@ Die Zuleitung von Wasser in eine Entwässerungsanlage einer Mobilitätsinfrastru
 
 Mobilität – G
 
+Wenn natürliche oder künstliche Veränderungen des umliegenden Geländes
+die Integrität der Mobilitätsroute bedrohen oder eine Verkehrsgefahr darstellen, muss die oder der Unterhaltspflichtige die erforderlichen Sicherheitsmassnahmen ergreifen.
+3
+Wenn die Umstände es erfordern, trifft die zuständige Behörde diese Massnahmen unverzüglich auf Kosten der Eigentümerschaft des Nachbargrundstücks.
+2
+
+Art. 133 Wasserabfluss – von benachbarten Grundstücken
+1
+Es ist untersagt, Wasser oder andere Flüssigkeiten auf die Mobilitätsinfrastruktur zu leiten, umzuleiten oder darüber fliessen zu lassen.
+2
+Die Zuleitung von Wasser in eine Entwässerungsanlage einer Mobilitätsinfrastruktur bedarf einer Bewilligung der Eigentümerschaft der Mobilitätsinfrastruktur.
 Art. 134 Wasserabfluss – Strassenabwasser
 1
 Abwässer der Fahrbahnen müssen von den tiefergelegenen Grundstücken
@@ -1821,12 +1833,6 @@ eine Höhe von mindestens 4,50 Meter frei zu halten.
 2
 Der Raum über Routen der sanften Mobilität, mit Ausnahme von offiziellen
 Freizeitrouten, ist bis auf eine Höhe von 4 Metern frei zu halten.
-Art. 136 Bauabstand zu Velowegen
-1
-Der Mindestabstand von einem getrennten Veloweg, der von Gebäuden und
-Anlagen eingehalten werden muss, beträgt 5 Meter ab dem Fahrbahnrand.
-2
-Die Bestimmungen der Artikel 138-140 bleiben vorbehalten.
 
 38
 
@@ -1834,6 +1840,12 @@ Die Bestimmungen der Artikel 138-140 bleiben vorbehalten.
 
 Mobilität – G
 
+Art. 136 Bauabstand zu Velowegen
+1
+Der Mindestabstand von einem getrennten Veloweg, der von Gebäuden und
+Anlagen eingehalten werden muss, beträgt 5 Meter ab dem Fahrbahnrand.
+2
+Die Bestimmungen der Artikel 138-140 bleiben vorbehalten.
 Art. 137 Bauabstand zu Strassen – Grundsatz
 1
 Die ab dem Fahrbahnrand der Strasse gemessenen Mindestabstände, die für
@@ -1866,23 +1878,23 @@ zum Fahrbahnrand eingehalten wird.
 Innerhalb des Bauabstands und unabhängig von der Strassenart sind zulässig:
 a) Bepflanzungen, die im Rahmen von städtebaulichen Arbeiten und Ausbauten vorgenommen werden;
 b) Wälder bis zu einem Abstand von 6 Metern vom Fahrbahnrand; die eidgenössischen und kantonalen Bestimmungen zur Rodung bleiben vorbehalten.
-Art. 139 Bauabstand zu Strassen – Mauern und Einfriedungen
-1
-Mauern und Einfriedungen dürfen nur in einem Abstand von mindestens
-1,65 Metern vom Fahrbahnrand der öffentlichen Strassen erstellt, wiederhergestellt oder erhöht werden, sofern ihre Höhe 1 Meter ab dem Fahrbahnrand
-nicht übersteigt.
+
 39
 
 780.1
 
 Mobilität – G
 
+Art. 139 Bauabstand zu Strassen – Mauern und Einfriedungen
+1
+Mauern und Einfriedungen dürfen nur in einem Abstand von mindestens
+1,65 Metern vom Fahrbahnrand der öffentlichen Strassen erstellt, wiederhergestellt oder erhöht werden, sofern ihre Höhe 1 Meter ab dem Fahrbahnrand
+nicht übersteigt.
+2
 Stacheldrahtzäune sind untersagt.
+3
 Leichte oder provisorische Einfriedungen können entlang von Gemeindestrassen sowie privaten Strassen in öffentlicher Nutzung bis 0,75 Meter an
 den Fahrbahnrand hin erstellt werden.
-2
-3
-
 Art. 140 Bauabstand zu Strassen – Reklametafeln
 1
 Die Reklame in Strassennähe wird durch die Spezialgesetzgebung des Bundes und des Kantons geregelt.
@@ -1908,6 +1920,13 @@ Vorschriftswidrige Pflanzungen und andere kleine Objekte sind den geltenden Vors
 Anbaus oder ihrer Errichtung rechtmässig waren.
 2
 Die Gesetzgebung über den Natur- und Landschaftsschutz bleibt vorbehalten.
+
+40
+
+780.1
+
+Mobilität – G
+
 Art. 144 Unterhalt
 1
 Mauern, Einfriedungen, Pflanzen, Bauten und anderen Anlagen längs der
@@ -1917,12 +1936,6 @@ unterhalten werden.
 Stellen sie eine Gefahr dar, so hat die Eigentümerschaft oder die oder der
 verantwortliche Dritte sofort entsprechende Vorkehrungen zu treffen, um die
 Sicherheit der Mobilitätsroute zu gewährleisten.
-40
-
-780.1
-
-Mobilität – G
-
 Art. 145 Ausnahmen
 1
 Die Direktion, für kantonale Mobilitätsrouten auf Grundstücken im
@@ -1952,6 +1965,13 @@ In dringenden Fällen trifft die Behörde sofort die notwendigen Vorkehren.
 3
 Diese Kosten können durch ein im Grundbuch eingetragenes gesetzliches
 Grundpfandrecht sichergestellt werden.
+
+41
+
+780.1
+
+Mobilität – G
+
 4.3.3
 
 Private Zufahrten
@@ -1963,20 +1983,12 @@ bedürfen einer Baubewilligung.
 2
 Die Anzahl der motorisierten Zugänge zu einer Mobilitätsinfrastruktur ist
 auf das strikte Minimum zu beschränken.
-
-41
-
-780.1
-
-Mobilität – G
-
+3
 Die Kosten eines neuen oder geänderten Anschlusses und die Anpassung
 der Infrastruktur trägt die betroffene Grundeigentümerschaft.
 4
 Im Interesse der Verkehrssicherheit kann die Zufahrt zu einem Grundstück
 durch ein Fahrverbot oder eine Änderung der Mobilitätsinfrastruktur aufgehoben oder eingeschränkt werden. Im Falle einer Aufhebung muss die Infrastruktureigentümerschaft sicherstellen, dass ein alternativer Netzzugang sichergestellt wird. Ist dies nicht der Fall, muss sie einen ausreichenden Zugang schaffen oder eine angemessene Abgeltung leisten.
-3
-
 5
 
 Öffentlicher Verkehr
@@ -1999,17 +2011,18 @@ Soweit es die Gemeinden nicht anders bestimmen, ist der regionale Verkehrsverbun
 Der Staatsrat kann, sofern ein bedeutendes regionales Interesse es erfordert,
 eine Änderung des Perimeters verfügen und namentlich das Gebiet einer
 Gemeinde ganz oder teilweise in den festgelegten Perimeter einschliessen.
-5.2 Bestellung von Angeboten des öffentlichen Verkehrs
-Art. 150 Grundsatz
-1
-Die Bestellerinnen oder Besteller bestellen die Verkehrsangebote von den
-Unternehmen des öffentlichen Verkehrs und gelten das Betriebsdefizit gemäss einer Angebotsvereinbarung in Übereinstimmung mit der Bundesgesetzgebung ab.
 42
 
 780.1
 
 Mobilität – G
 
+5.2 Bestellung von Angeboten des öffentlichen Verkehrs
+Art. 150 Grundsatz
+1
+Die Bestellerinnen oder Besteller bestellen die Verkehrsangebote von den
+Unternehmen des öffentlichen Verkehrs und gelten das Betriebsdefizit gemäss einer Angebotsvereinbarung in Übereinstimmung mit der Bundesgesetzgebung ab.
+2
 Soweit bundesrechtliche Vorschriften nichts anderes vorsehen und dem kein
 öffentliches Interesse entgegensteht, können die von den Unternehmen des
 öffentlichen Verkehrs zu erbringenden Leistungen auf den Linien des öffentlichen Personenverkehrs ausgeschrieben werden.
@@ -2017,8 +2030,6 @@ Soweit bundesrechtliche Vorschriften nichts anderes vorsehen und dem kein
 Im Ausführungsreglement wird das Nähere geregelt, insbesondere wann
 Transportleistungen auszuschreiben sind, wie die Verfahren zu koordinieren
 sind und in welchen Fällen auf eine Ausschreibung verzichtet werden kann.
-2
-
 Art. 151 Zielvereinbarung
 1
 Die Bestellerin oder der Besteller kann für die bestellten Transportleistungen, die nicht ausgeschrieben werden, mit dem betroffenen Unternehmen
@@ -2045,17 +2056,19 @@ Für das Bestellverfahren gelten die Bestimmungen für die Bestellung von
 regionalem Personenverkehr sinngemäss.
 4
 Der Staat berücksichtigt die Interessen der Gemeinden bei der Bestellung.
-5
-Im Ausführungsreglement werden die entsprechenden Bedingungen festgelegt.
-Art. 153 Bestellung von lokalem Personenverkehr – Grundsatz
-1
-Die Gemeinden können Angebote für den lokalen Personenverkehr auf ihrem Gebiet bestellen, sofern diese die Linien des regionalen Personenverkehrs nicht konkurrieren.
 43
 
 780.1
 
 Mobilität – G
 
+Im Ausführungsreglement werden die entsprechenden Bedingungen festgelegt.
+5
+
+Art. 153 Bestellung von lokalem Personenverkehr – Grundsatz
+1
+Die Gemeinden können Angebote für den lokalen Personenverkehr auf ihrem Gebiet bestellen, sofern diese die Linien des regionalen Personenverkehrs nicht konkurrieren.
+2
 Der Staat als Mitbesteller beteiligt sich an der Bestellung eines Angebots
 des lokalen Personenverkehrs, sofern dieses:
 a) ermöglicht, die Ziele des kantonalen Verkehrsplans zu erreichen;
@@ -2063,8 +2076,6 @@ b) die Anforderungen an Wirtschaftlichkeit und Nachhaltigkeit, so wie sie
 im Ausführungsreglement präzisiert werden, erfüllt; und
 c) mit den von der Gemeinde oder vom Regionalverbund festgelegten
 Leitgrundsätzen übereinstimmt.
-2
-
 Art. 154
 
 Bestellung von lokalem Personenverkehr – Verfahren für die
@@ -2087,11 +2098,6 @@ Es können weitere Anforderungen gestellt werden, insbesondere zugunsten
 des Fernverkehrs oder der nachhaltigen Entwicklung.
 3
 Die Vereinbarung kann ein Bonus-Malus-System für die Qualität und die finanziellen Kennzahlen enthalten.
-Art. 156 Zuweisung des Ertragsüberschusses
-1
-Die Regelungen des Bundes über die Zuweisung und die Obergrenze des
-Überschusses aus dem regionalen Personenverkehr gelten sinngemäss für den
-Personenverkehr von kantonalem Interesse und den lokalen Personenverkehr.
 
 44
 
@@ -2099,6 +2105,11 @@ Personenverkehr von kantonalem Interesse und den lokalen Personenverkehr.
 
 Mobilität – G
 
+Art. 156 Zuweisung des Ertragsüberschusses
+1
+Die Regelungen des Bundes über die Zuweisung und die Obergrenze des
+Überschusses aus dem regionalen Personenverkehr gelten sinngemäss für den
+Personenverkehr von kantonalem Interesse und den lokalen Personenverkehr.
 5.3 Bewilligung zum Betrieb einer Seilbahn
 Art. 157
 1
@@ -2131,12 +2142,6 @@ Art. 159 Beitragsberechtigte
 Beitragsberechtigt sind Gemeinden, Unternehmen des öffentlichen Verkehrs, Nutzerinnen und Nutzer von Mobilitätsinfrastrukturen und des öffentlichen Verkehrs sowie weitere Personen oder Organisationen, die mobilitätsbezogene Aktivitäten durchführen.
 2
 Die Bestimmungen, die den Kreis der Berechtigten bestimmter Subventionsarten festlegen, bleiben vorbehalten.
-Art. 160
-
-Berechnung, Vergabe, Verwaltung und Überwachung der Subventionen
-1
-Die Berechnungsgrundlage und die Modalitäten der Subventionsgewährung
-werden vom Staatsrat festgelegt.
 
 45
 
@@ -2144,9 +2149,14 @@ werden vom Staatsrat festgelegt.
 
 Mobilität – G
 
-Die Subventionen werden gemäss den Bestimmungen der Subventionsgesetzgebung verwaltet und überwacht.
-2
+Art. 160
 
+Berechnung, Vergabe, Verwaltung und Überwachung der Subventionen
+1
+Die Berechnungsgrundlage und die Modalitäten der Subventionsgewährung
+werden vom Staatsrat festgelegt.
+2
+Die Subventionen werden gemäss den Bestimmungen der Subventionsgesetzgebung verwaltet und überwacht.
 Art. 161 Dauer
 1
 Bei der Dauer einer Subvention wird die für die Durchführung des Projekts
@@ -2181,18 +2191,17 @@ wird.
 Die Direktion und die für die Sicherheit und die Justiz zuständige Direktion
 entscheiden auf Vorschlag der Kommission hin gemeinsam über die Zweckbestimmung der verfügbaren Mittel bis zu einer Höhe von 100 000 Franken.
 Über diesen Betrag hinaus liegt die Zuständigkeit beim Staatsrat.
-6
-Über die Zweckbestimmung der verfügbaren Mittel wird grundsätzlich jährlich entschieden. Die Direktion kann aber die Verwendung aufschieben,
-wenn der verfügbare Betrag für eine wirksame Verwendung nicht ausreicht.
-
 46
 
 780.1
 
 Mobilität – G
 
-Die eingegangenen finanziellen Verpflichtungen dürfen den im Fonds verfügbaren Betrag nicht übersteigen.
+Über die Zweckbestimmung der verfügbaren Mittel wird grundsätzlich jährlich entschieden. Die Direktion kann aber die Verwendung aufschieben,
+wenn der verfügbare Betrag für eine wirksame Verwendung nicht ausreicht.
 7
+Die eingegangenen finanziellen Verpflichtungen dürfen den im Fonds verfügbaren Betrag nicht übersteigen.
+6
 
 6.3
 
@@ -2221,6 +2230,13 @@ Im Ausführungsreglement werden die Kriterien für die Kostenaufteilung
 festgelegt.
 3
 Die betroffenen Parteien können ihren Anteil an den Kosten der Mobilitätsinfrastruktur in einem verwaltungsrechtlichen Vertrag festlegen.
+
+47
+
+780.1
+
+Mobilität – G
+
 6.4.2
 
 Strassen
@@ -2229,20 +2245,12 @@ Art. 166 Grundsatz
 1
 Die Bau- und Ausbaukosten sowie die Kosten der Bestandteile der Strassen
 werden von der Strasseneigentümerschaft getragen.
-
-47
-
-780.1
-
-Mobilität – G
-
+2
 Zu den Kosten gehören insbesondere die Ausgaben für die Studien zur
 Projektierung, den Grundstückserwerb, die Bauarbeiten, die Bauaufsicht und
 die Vermarkung.
 3
 Das Raumplanungsrecht, insbesondere die Beteiligung der Eigentümerschaften an den Erschliessungskosten, bleibt vorbehalten.
-2
-
 Art. 167 Städtebauliche Objekte
 1
 Die Bau- und Ausbaukosten von städtebaulichen Objekten gehen zu Lasten
@@ -2270,6 +2278,13 @@ Die Baukosten neuer Kreuzungen fallen zu Lasten der Eigentümerschaft der
 neuen Strasse, darin inbegriffen sind die erforderlichen Anpassungen der bestehenden Strasse.
 2
 Im Ausführungsreglement werden die Details dazu festgelegt.
+
+48
+
+780.1
+
+Mobilität – G
+
 6.4.3
 
 Sanfte Mobilitätsinfrastrukturen
@@ -2277,15 +2292,8 @@ Sanfte Mobilitätsinfrastrukturen
 Art. 170 Wege der sanften Mobilität für Fussgängerinnen und Fussgänger
 1
 Die Bau- und Ausbaukosten für Wege der sanften Mobilität für Fussgängerinnen und Fussgänger tragen die Gemeinden.
-48
-
-780.1
-
-Mobilität – G
 2
-
 Artikel 167 Abs. 2 bleibt vorbehalten.
-
 Art. 171 Wege der sanften Mobilität, die von Velowegen genutzt werden
 1
 Die Kosten für den Bau und Ausbau von Wegen der sanften Mobilität, die
@@ -2318,15 +2326,16 @@ Art. 174 Grundsatz
 Die für den öffentlichen Verkehr bestimmten Infrastrukturen als Bestandteil
 der Strasse werden vom Besteller des Personenverkehrsangebots finanziert.
 Bestellt der Staat gemeinsam mit dem Bund oder einem anderen Gemeinwesen, so gilt der Staat als Besteller.
-2
-Bei den sonstigen öffentlichen Verkehrsinfrastrukturen verständigen sich
-die Gemeinwesen mit den betroffenen Transportunternehmen, den betroffenen Eigentümerschaften und gegebenenfalls Dritten über die Finanzierung.
 
 49
 
 780.1
 
 Mobilität – G
+
+Bei den sonstigen öffentlichen Verkehrsinfrastrukturen verständigen sich
+die Gemeinwesen mit den betroffenen Transportunternehmen, den betroffenen Eigentümerschaften und gegebenenfalls Dritten über die Finanzierung.
+2
 
 Art. 175 Bahninfrastrukturfonds
 1
@@ -2791,32 +2800,96 @@ Mobilität – G
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 05.11.2021
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
 
 Berührtes Element
 Erlass
+Art. 88 Abs. 1
+Art. 89 Abs. 1
+Art. 89 Abs. 2
+Art. 90 Abs. 3
+Art. 108 Abs. 1
+Art. 109 Abs. 3
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2023
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+
+Quelle (ASF seit 2002)
 2021_147
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+
+Inkrafttreten
+01.01.2023
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+01.03.2024
+
+Quelle (ASF seit 2002)
+2021_147
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
+2023_113
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 88 Abs. 1
+Art. 89 Abs. 1
+Art. 89 Abs. 2
+Art. 90 Abs. 3
+Art. 108 Abs. 1
+Art. 109 Abs. 3
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 
 Beschluss
 05.11.2021
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
+24.11.2023
 
 61
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2023
-2021_147
 
 Übersichtskarte
 
