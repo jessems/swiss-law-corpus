@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.240"
 title: "Arrêté concernant la fréquentation de l'école obligatoire"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208710/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238528/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10772"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté
 concernant la fréquentation de l'école obligatoire
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -40,10 +40,10 @@ Art. 3 Des retards répétés peuvent être considérés comme des absences
 injustifiées.
 Art. 45) L’autorité scolaire communale ou intercommunale dénonce les
 absences injustifiées au ministère public.
-Art. 56) Le Département de la formation, de la digitalisation et des sports est
-chargé de l'application du présent arrêté qui entre immédiatement en vigueur,
-est publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+Art. 56) Le Département de la formation, des finances et de la digitalisation
+(DFFD) est chargé de l'application du présent arrêté qui entre immédiatement
+en vigueur, est publié dans la Feuille officielle et inséré au Recueil de la
+législation neuchâteloise.
 
 RLN XI 350
 1) RSN 410.10
@@ -54,7 +54,7 @@ RLN XI 350
 6) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 1
