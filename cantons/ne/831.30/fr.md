@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.30"
 title: "Règlement d’exécution de la loi sur la lutte et la prévention contre le surendettement"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213414/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238655/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11548"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’exécution de la loi sur la lutte et la prévention contre le
 surendettement (RLLPS)
 
 État au
-1er janvier 2022
+1er mars 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur la lutte et la prévention contre le surendettement (LLPS), du 24 juin
@@ -70,8 +70,8 @@ FO 2021 No 48
 1
 
 831.30
-Art. 3 1Le SFIN peut accorder au requérant ou à la requérante des remises de
-dette partielles si les conditions suivantes sont remplies :
+Art. 32) 1Le SFIN peut accorder au requérant ou à la requérante des remises
+de dette partielles si les conditions suivantes sont remplies :
 a) le requérant ou la requérante a fourni au SFIN tous les renseignements requis
 au sujet de ses revenus, sa fortune, ses charges courantes, ses dettes
 échues et les éventuels arrangements de paiement ou remise de dette
@@ -92,10 +92,10 @@ la débitrice ait payé à temps à l'État les montants stipulés dans la conve
 mentionnée à l'article 6.
 3
 
-Le chef du Département des finances et de la santé peut fixer, de manière
-générale, un taux maximal de la remise par rapport au montant total des
-créances de droit public à l’exception de celle découlant d’un prêt au sens de
-l’article 4.
+Le chef du Département de la formation, des finances et de la digitalisation peut
+fixer, de manière générale, un taux maximal de la remise par rapport au montant
+total des créances de droit public à l’exception de celle découlant d’un prêt au
+sens de l’article 4.
 Prêt
 1. conditions
 
@@ -124,6 +124,18 @@ maximal de 48 mois si le requérant ou la requérante fournit une garantie.
 
 Le prêt ne porte pas intérêt. Toutefois, en cas de dénonciation du prêt en vertu
 de l'alinéa 5, le solde à rembourser donne lieu à un intérêt annuel de 5%.
+
+2)
+
+2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
+
+831.30
 4
 
 Le montant prêté, le délai dans lequel il doit être intégralement remboursé, le
@@ -134,10 +146,6 @@ convention prévue à l’article 6.
 En cas de retard dans le paiement d'un acompte et après avoir entendu le
 débiteur, le SFIN dénonce le prêt et le solde est immédiatement exigible. En cas
 de circonstances exceptionnelles indépendantes de la volonté du débiteur ayant
-
-2
-
-831.30
 des conséquences significatives sur sa situation financière et sur requête du
 débiteur ou de la débitrice, le SFIN peut renoncer à dénoncer le prêt.
 Conditions
@@ -172,7 +180,7 @@ individuelle sous forme de prêt ne soit rendue par le SFIN et qu'une convention
 au sens de l'article 6 lui soit proposée.
 Le montant de l’émolument est fixé conformément à l’article 1h, alinéa 1, lettre
 j de l’arrêté d'exécution de la loi du 10 novembre 1920 concernant les
-émoluments du 7 janvier 19212).
+émoluments du 7 janvier 19213).
 2
 
 Si le requérant ou la requérante s’acquitte intégralement du montant dû à
@@ -197,30 +205,29 @@ Est réputé complet un dossier qui comprend toutes les informations et pièces
 requises permettant à l'OREE de vérifier que les conditions posées à l'octroi d'un
 arrangement de paiement, une remise de dette ou un prêt au sens du présent
 règlement sont remplies.
+
+3)
+
+RSN 152.150
+
+3
+
+831.30
 Voies de droit
 
 Art. 9 1Les décisions du SFIN peuvent faire l’objet d’un recours auprès du
 département, puis auprès du Tribunal cantonal.
 2
 
-La loi sur la procédure et la juridiction administratives, du 27 juin 19793), est
+La loi sur la procédure et la juridiction administratives, du 27 juin 19794), est
 applicable.
-2)
-3)
-
-RSN 152.150
-RSN 152.130
-
-3
-
-831.30
 Modification du
 droit en vigueur
 1. arrêté
 émoluments
 
 Art. 10 L’arrêté d'exécution de la loi du 10 novembre 1920 concernant les
-émoluments, du 7 janvier 19214), est modifié comme suit :
+émoluments, du 7 janvier 19215), est modifié comme suit :
 Art. 1h, al. 1, let. j
 j) Dans le cadre du traitement de la convention de désendettement, une
 avance de frais forfaitaire de 630 francs sera demandée pour les
@@ -233,7 +240,7 @@ inférieur à 30’000 francs.
 2. remise impôts
 
 Art. 11 1Le règlement concernant le traitement des demandes en remise des
-impôts directs cantonal et communal, du 1er novembre 20005), est modifié
+impôts directs cantonal et communal, du 1er novembre 20006), est modifié
 comme suit :
 Art. 15
 Abrogé.
@@ -242,9 +249,9 @@ Abrogation
 
 Art. 12 Sont abrogés :
 a) le règlement du fonds de désendettement et de prévention à l'endettement,
-du 11 août 19996) ;
+du 11 août 19997) ;
 b) l’arrêté concernant le fonds de désendettement et de prévention à
-l'endettement, du 7 mars 20127).
+l'endettement, du 7 mars 20128).
 
 Entrée en vigueur
 et publication
@@ -264,9 +271,11 @@ neuchâteloise.
 5)
 6)
 7)
+8)
 
 4
 
+RSN 152.130
 RSN 152.150.10
 RSN 631.011
 FO 1999 N° 63
