@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.517.1"
 title: "Arrêté concernant la libération de la scolarité obligatoire"
 lang: "fr"
-version: "2023-12-15"
-source: "https://www.lexfind.ch/tolv/235027/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238535/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11482"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté
 concernant la libération de la scolarité obligatoire
 
 Etat au
-15 décembre 2023
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -84,8 +84,8 @@ RLN XIV 450
 410.517.1
 Exécution
 
-Art. 88) 1Le Département de la formation, de la digitalisation et des sports est
-chargé de l'application du présent arrêté.
+Art. 88) 1Le Département de la formation, des finances et de la digitalisation
+(DFFD) est chargé de l'application du présent arrêté.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -96,7 +96,7 @@ neuchâteloise.
 2
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013 et de l’A portant modification de l’A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO
-2021 N° 21), avec effet immédiat.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
