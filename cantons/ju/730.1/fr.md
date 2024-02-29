@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "730.1"
 title: "Loi sur l’énergie"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/48693/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/251909/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9192"
 format: "pdf"
 ---
@@ -23,7 +23,6 @@ de la Constitution cantonale1),4)
 arrête:
 
 SECTION 1 : Dispositions générales
-
 Buts7)
 
 Article premier Dans la perspective du développement durable, la
@@ -168,14 +167,13 @@ quartier.
 730.1
 
 SECTION 2 : Approvisionnement
-
 1. Installations
 énergétiques
 a) en général
 
 Art. 5 1 L'Etat et les communes peuvent aménager et exploiter euxmêmes des installations de production, de transformation, de stockage
 ou de distribution d'énergie ou participer à des entreprises qui en sont
-chargées. L'article 8 est réservé.
+chargées.12)
 2 Ils peuvent conclure des conventions avec des entreprises publiques
 
 ou privées à l'intérieur ou à l'extérieur du territoire cantonal. Les
@@ -196,37 +194,27 @@ lorsque l'installation est conforme aux buts visés par la présente loi.
 c) distribution et
 concession
 
-Art. 7 1 La construction et l'exploitation de réseaux de distribution
-d'énergie sont soumises à une concession octroyée par la commune.
-2 Par énergie de réseau, on entend l'énergie amenée à l'usager par les
-
-réseaux de transport de gaz, d'électricité ou de chaleur.
+Art. 7 1 La construction et l'exploitation de réseaux de distribution de gaz
+et de chaleur sont soumises à une concession octroyée par la
+commune.12)
+2 …13)
 3 La concession fixe notamment les droits et obligations du distributeur
 
 d'énergie. Elle précise les obligations inhérentes à l'utilisation des biensfonds publics et au respect des dispositions de la présente loi.
 4 L'octroi de la concession peut être sujet à redevance.
 
-2. Energie
-électrique
-
-Art. 8 1 La fourniture, le transport et la distribution d'énergie électrique
-sur territoire cantonal sont assurés en principe par l'établissement
-jurassien désigné à cet effet par le Parlement.
-2 Toutes les activités énergétiques de l'établissement désigné à l'alinéa 1
-
-sont soumises aux buts de la présente loi et à la politique énergétique
-déterminée par le Gouvernement.
-
-4
-
-730.1
-
+Art. 813)
 SECTION 3 : Utilisation rationnelle et économe de l'énergie10)
 Principes
 
 Art. 97) 1 Les bâtiments et les installations, ainsi que leurs équipements,
 doivent être conçus, réalisés et entretenus de manière à garantir une
 utilisation économe et rationnelle de l'énergie.
+
+4
+
+730.1
+
 2
 
 Les bâtiments, parties de bâtiments ou installations existants ne
@@ -275,20 +263,19 @@ qui touchent en particulier :
 a) la conception, la puissance et le rendement des installations de
 chauffage et de préparation d'eau chaude;
 b) la régulation et le contrôle de la consommation de chaleur;
-
-5
-
-730.1
 c)
 les pertes de chaleur des fumées;
-8)
-d)
-les nouvelles installations de production de chaleur fonctionnant à
+d)8) les nouvelles installations de production de chaleur fonctionnant à
 l'énergie fossile et le remplacement de telles installations;
 8)
 e)
 l'équipement des bâtiments destinés à être occupés seulement par
 intermittence.
+
+5
+
+730.1
+
 4
 
 Le Département veille au contrôle périodique des systèmes de
@@ -334,10 +321,6 @@ c) l'affectation du bâtiment, ou de certaines de ses parties, ou
 l'emplacement de celles-ci, nécessitent un tel système.
 2 Les modalités et exceptions sont fixées par voie d'ordonnance.
 
-6
-
-730.1
-
 Obligation des
 propriétaires
 d'immeubles
@@ -347,6 +330,11 @@ régulièrement les installations de chauffage, de production d'eau chaude,
 de ventilation et de climatisation, de manière à assurer un
 fonctionnement correct et une consommation d'énergie aussi limitée que
 possible.
+
+6
+
+730.1
+
 2 Il est tenu de prendre les mesures qui s'imposent.
 
 Rejets
@@ -391,10 +379,6 @@ Art. 167) 1 Sous réserve des exceptions fixées par voie d'ordonnance, il
 est interdit :
 a) de monter de nouveaux chauffages électriques fixes à résistance
 pour le chauffage des bâtiments;
-
-7
-
-730.1
 b) de monter des chauffages électriques fixes à résistance pour
 remplacer des chauffages électriques fixes à résistance alimentant
 des systèmes de distribution de chaleur par eau;
@@ -404,6 +388,11 @@ chauffages d'appoint.
 
 que dans une mesure limitée. Les modalités sont déterminées par voie
 d'ordonnance.
+
+7
+
+730.1
+
 Production
 autonome
 d'électricité
@@ -449,11 +438,6 @@ air
 Art. 17c8) 1 Les chauffages de plein air (terrasses, rampes, chenaux,
 estrades, etc.) doivent être exclusivement alimentés par des énergies
 renouvelables ou des rejets thermiques inutilisables d'une autre manière.
-
-8
-
-730.1
-
 Une exception à l’alinéa 1 peut être accordée pour le montage, le
 renouvellement ou la modification d’un chauffage de plein air s’il est
 démontré, cumulativement que :
@@ -464,6 +448,10 @@ d'équipements techniques l’exige;
 b) des travaux de construction (par exemple mise sous toit) ou des
 mesures d'exploitation (par exemple déneigement) sont impossibles
 ou demandent des moyens disproportionnés;
+
+8
+
+730.1
 c) le chauffage de plein air est équipé d'un réglage thermique et
 hygrométrique.
 Eclairage
@@ -504,11 +492,6 @@ consommateurs
 Art. 17f8) 1 Les gros consommateurs de chaleur ou d’électricité doivent
 analyser leur consommation d’énergie et prendre des mesures
 raisonnables d’optimisation.
-
-9
-
-730.1
-
 2 Les mesures sont raisonnables si elles correspondent au niveau des
 
 connaissances techniques, si elles sont rentables sur la durée
@@ -520,6 +503,11 @@ individuellement ou en groupes, à poursuivre les objectifs fixés par l'Etat
 en matière d'évolution de la consommation d'énergie. De plus, ils
 peuvent être exemptés du strict respect de certaines exigences
 techniques particulières en matière d'énergie.
+
+9
+
+730.1
+
 4 Les
 
 conditions pour être considéré comme gros consommateur sont
@@ -545,13 +533,11 @@ Art. 19 1 En collaboration avec les communes, l'Etat peut, par des
 subventions ou des dégrèvements fiscaux, favoriser les initiatives
 particulières (individuelles ou collectives) permettant l'utilisation économe
 et rationnelle de l’énergie ou l'exploitation d'énergies renouvelables.
-2 La participation financière de l'Etat ne peut être accordée que
+2 La participation financière de l'Etat ne peut être accordée que si les
 
-si les
 mesures prises correspondent aux critères de qualité définis par l'autorité
 compétente.
 SECTION 5 : Organisation
-
 Contrôle de
 l'application des
 mesures
@@ -561,10 +547,6 @@ constructions7)
 Art. 20 1 La police des constructions du Canton et des communes
 contrôle l'application des mesures prévues aux articles 9, 10, 11 et 13.
 2 …11)
-
-10
-
-730.1
 
 b) Service du
 développement
@@ -580,6 +562,11 @@ et dénoncer les infractions constatées.
 
 irrégularité a été constatée. Ils peuvent être réduits en fonction de
 l'importance de celle-ci.
+
+10
+
+730.1
+
 Collaboration
 des milieux
 intéressés
@@ -599,7 +586,6 @@ couverts par un crédit porté au budget de l'Etat.
 2 Le Parlement fixe les émoluments par voie de décret.
 
 SECTION 6 : Dispositions pénales et voies de droit
-
 Voies de droit
 
 Art. 23 1 Toute décision prise en application de la présente loi ou des
@@ -619,11 +605,6 @@ articles 108 à 111 du Code de procédure administrative.
 L'autorité compétente peut faire modifier les installations et
 équipements non conformes à la présente loi. Les frais occasionnés par
 ces modifications incombent au contrevenant.
-
-11
-
-730.1
-
 Mesure pénale
 
 Art. 25 Celui qui contrevient aux dispositions de la présente loi et aux
@@ -642,6 +623,10 @@ b) communales
 
 Art. 27 Les règlements communaux seront adaptés à la présente loi
 dans les quatre ans.
+
+11
+
+730.1
 
 Projets en cours
 
@@ -677,19 +662,11 @@ Le président : Claude Hêche
 Le secrétaire : Jean-Claude Montavon
 
 1)
-2)
 
 RSJU 101
 RSJU 175.1
-
-12
-
-730.1
-
-3)
-
-1er février 1989
-Nouvelle teneur du préambule selon le ch. I de la loi du 18 novembre 2015, en
+3) 1er février 1989
+4) Nouvelle teneur du préambule selon le ch. I de la loi du 18 novembre 2015, en
 vigueur depuis le 1er avril 2019
 5) RS 730.0
 6) RS 730.01
@@ -706,10 +683,11 @@ Titre introduit par le ch. I de la loi du 18 novembre 2015, en vigueur depuis le
 depuis le 1er avril 2019
 11) Abrogé par le ch. I de la loi du 18 novembre 2015, en vigueur depuis le 1 er avril
 2019
-4)
+12) Nouvelle teneur selon l'article 42 de la loi du 23 novembre 2022 sur
+l'approvisionnement en électricité (LAEl) (RSJU 731.1), en vigueur depuis le
+1er mars 2024
+13) Abrogé par l'article 42 de la loi du 23 novembre 2022 sur l'approvisionnement en
+électricité (LAEl) (RSJU 731.1), en vigueur depuis le 1er mars 2024
+2)
 
-13
-
-730.1
-
-14
+12
