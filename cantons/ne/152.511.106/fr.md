@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.106"
 title: "Arrêté concernant la subvention aux abonnements de transports publics"
 lang: "fr"
-version: "2023-06-01"
-source: "https://www.lexfind.ch/tolv/231060/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238493/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12477"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la subvention aux abonnements de transports
 publics
 
 État au
-1er juin 2023
+1er mars 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique (LSt), du 28 juin 1995 1) ;
@@ -67,20 +67,24 @@ collaborateurs et collaboratrices.
 
 Exécution
 
-Art. 5 Le Département des finances et de la santé est chargé de l’exécution du présent
-arrêté.
-
-Entrée en vigueur Art. 6 1Le présent arrêté entre en vigueur le 1er janvier 2017. Il annule et remplace le
-et publication
-règlement JobAbo du 27 juin 2011.
+Art. 54) Le Département de la formation, des finances et de la digitalisation est chargé
+de l’exécution du présent arrêté.
 FO 2016 No 43
 1) RSN 152.510
 2) RSN 152.511
 3) Teneur selon A du 5 avril 2023 (FO 2023 N° 14) avec effet au 1 er juin 2023
+4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet
+au 1er mars 2024
 
 1
 
 152.511.106
+Entrée en vigueur Art. 6 1Le présent arrêté entre en vigueur le 1er janvier 2017. Il annule et remplace le
+et publication
+règlement JobAbo du 27 juin 2011.
 2Le présent règlement sera publié dans la Feuille officielle et inséré au Recueil de la
 
 législation neuchâteloise.
