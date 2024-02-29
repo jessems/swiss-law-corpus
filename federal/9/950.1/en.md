@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/758"
 title: "Federal Act of 15 June 2018 on Financial Services (Financial Services Act, FinSA)"
 short: "FinSA"
 lang: "en"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/758/20210801/en/xml/fedlex-data-admin-ch-eli-cc-2019-758-20210801-en-xml-7.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/758/20240301/en/xml/fedlex-data-admin-ch-eli-cc-2019-758-20240301-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on Financial Services
 
 (Financial Services Act, FinSA)
 
-of 15 June 2018 (Status as of 1 August 2021)
+of 15 June 2018 (Status as of 1 March 2024)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -106,16 +106,16 @@ Financial service providers shall assign the persons for whom they provide finan
 Professional clients[^10] are:
 
 - a. financial intermediaries as defined in the Banking Act of 8 November 1934[^11] (BankA), the Financial Institutions Act of 15 June 2018[^12] (FinIA) and the CISA[^13];
-- b. insurance companies as defined in the ISA[^14];
+- b.[^14] supervised insurance institutions;
 - c. foreign clients subject to prudential supervision as the persons listed under a and b above;
 - d. central banks;
-- e. public entities with professional treasury operations;
+- e.[^15] public entities, institutions and foundations with professional treasury operations;
 - f. occupational pension schemes with professional treasury operations and other occupational pension institutions providing professional treasury operations;
 - g. companies with professional treasury operations;
 - h. large companies;
 - i. private investment structures with professional treasury operations created for high-net-worth retail clients.
 
-<sup>4</sup> Institutional clients[^15] are professional clients as defined in paragraph 3 letters a to d as well as national and supranational public entities with professional treasury operations.
+<sup>4</sup> Institutional clients[^16] are professional clients as defined in paragraph 3 letters a to d as well as national and supranational public entities with professional treasury operations.
 
 <sup>5</sup> A large company is a company which exceeds two of the following parameters:
 
@@ -315,7 +315,7 @@ Financial service providers shall ensure that they fulfil their duties under thi
 
 <sup>1</sup> Financial service providers shall ensure that their staff possess the necessary skills, knowledge and experience to perform their work.
 
-<sup>2</sup> Financial service providers not subject to supervision in accordance with Article 3 of the Financial Market Supervision Act of 22 June 2007[^16] (FINMASA) must also ensure that only persons listed in the register of advisers (Article 29) act as client advisers for them.
+<sup>2</sup> Financial service providers not subject to supervision in accordance with Article 3 of the Financial Market Supervision Act of 22 June 2007[^17] (FINMASA) must also ensure that only persons listed in the register of advisers (Article 29) act as client advisers for them.
 
 ###### Art. 23 Involvement of third parties
 
@@ -362,7 +362,7 @@ Financial service providers may accept compensation from third parties in associ
 
 ###### Art. 28 Duty to register
 
-<sup>1</sup> Client advisers of Swiss financial service providers not subject to supervision in accordance with Article 3 FINMASA[^17] as well as client advisers of foreign financial service providers may carry out their activity in Switzerland only if they are entered in a register of advisers.
+<sup>1</sup> Client advisers of Swiss financial service providers not subject to supervision in accordance with Article 3 FINMASA[^18] as well as client advisers of foreign financial service providers may carry out their activity in Switzerland only if they are entered in a register of advisers.
 
 <sup>2</sup> The Federal Council may exempt prudentially supervised client advisers of foreign financial service providers from the duty to register if the services they provide in Switzerland are exclusively for professional or institutional clients within the meaning of Article 4.
 
@@ -376,14 +376,14 @@ Client advisers are entered in the register of advisers if they prove that they:
 
 - a. satisfy the requirements set out in Article 6;
 - b. have taken out professional indemnity insurance or that equivalent collateral exists; and
-- c.[^18] are themselves affiliated to an ombudsman (Art. 74) in their capacity as a financial service provider, or that the financial service provider for which they work is affiliated to an ombudsman, where a duty to affiliate exists (Art. 77).
+- c.[^19] are themselves affiliated to an ombudsman (Art. 74) in their capacity as a financial service provider, or that the financial service provider for which they work is affiliated to an ombudsman, where a duty to affiliate exists (Art. 77).
 
 <sup>2</sup>
 
 Client advisers shall not be entered in the register of advisers if they:
 
-- a. have been convicted of criminal offences in accordance with Articles 89 to 92 of this Act or Article 86 ISA[^19] or of property offences under Articles 137 to 172<sup>ter</sup> of the Swiss Criminal Code[^20]; or
-- b. have been prohibited from performing the registrable activity in accordance with Article 33*a* FINMASA[^21] or from practising a profession in accordance with Article 33 FINMASA.
+- a. have been convicted of criminal offences in accordance with Articles 89 to 92 of this Act or Article 86 ISA[^20] or of property offences under Articles 137 to 172<sup>ter</sup> of the Swiss Criminal Code[^21]; or
+- b. have been prohibited from performing the registrable activity in accordance with Article 33*a* FINMASA[^22] or from practising a profession in accordance with Article 33 FINMASA.
 
 <sup>3</sup> If client advisers are employed as staff by a financial service provider, the condition set out in paragraph 1 letter b may be fulfilled by the latter.
 
@@ -434,11 +434,11 @@ The competent supervisory authorities shall notify the registration body if they
 
 <sup>1</sup> The registration body shall charge fees to cover the expenses incurred in its rulings and services.
 
-<sup>2</sup> The Federal Council shall regulate the details. This regulation is based on Article 46*a* of the Government and Administration Organisation Act of 21 March 1997[^22].
+<sup>2</sup> The Federal Council shall regulate the details. This regulation is based on Article 46*a* of the Government and Administration Organisation Act of 21 March 1997[^23].
 
 ###### Art. 34 Procedure
 
-The procedure for registration entries is based on the Administrative Procedure Act of 20 December 1968[^23].
+The procedure for registration entries is based on the Administrative Procedure Act of 20 December 1968[^24].
 
 # Title 3 Offering of Financial Instruments
 
@@ -448,9 +448,9 @@ The procedure for registration entries is based on the Administrative Procedure 
 
 ###### Art. 35 Duty to publish a prospectus
 
-<sup>1</sup> Any person in Switzerland who makes a public offer for the acquisition of securities or any person who seeks the admission of securities to trading on a trading venue in accordance with Article 26 letter a of the FinMIA[^24] must first publish a prospectus.[^25]
+<sup>1</sup> Any person in Switzerland who makes a public offer for the acquisition of securities or any person who seeks the admission of securities to trading on a trading venue in accordance with Article 26 letter a of the FinMIA[^25] must first publish a prospectus.[^26]
 
-<sup>1bis</sup> Articles 35 to 57 and 64 to 69 apply by analogy to the admission of DLT securities in accordance with Article 2 letter b<sup>bis</sup> of the FinMIA to trading on a DLT trading facility in accordance with Article 73*a* of the FinMIA.[^26]
+<sup>1bis</sup> Articles 35 to 57 and 64 to 69 apply by analogy to the admission of DLT securities in accordance with Article 2 letter b<sup>bis</sup> of the FinMIA to trading on a DLT trading facility in accordance with Article 73*a* of the FinMIA.[^27]
 
 <sup>2</sup> If the issuer of the securities does not participate in the public offer, it is not obliged to cooperate with the preparation of the prospectus.
 
@@ -584,7 +584,7 @@ If it consists of two or more individual documents, it may be broken down into:
 
 ###### Art. 45 Base prospectus
 
-<sup>1</sup> For debt instruments issued in an offer programme or issued in a continuous or repeated manner by banks in accordance with the BankA[^27] or securities firms in accordance with the FinIA[^28], the prospectus may be drafted in the form of a base prospectus.
+<sup>1</sup> For debt instruments issued in an offer programme or issued in a continuous or repeated manner by banks in accordance with the BankA[^28] or securities firms in accordance with the FinIA[^29], the prospectus may be drafted in the form of a base prospectus.
 
 <sup>2</sup> The base prospectus shall contain all the information available at the time of publication on the issuer, the guarantor and security provider and the securities, but not the final terms.
 
@@ -635,7 +635,7 @@ It shall grant a relaxation of the requirements uniformly and, in particular, wi
 
 ###### Art. 48 Open-ended collective investment schemes
 
-<sup>1</sup> For open-ended collective investment schemes as defined in Title 2 of the CISA[^29], the fund management company (Article 32 FinIA[^30]) and the investment company with variable capital (SICAV) (Article 13 paragraph 2 letter b CISA) shall produce a prospectus.
+<sup>1</sup> For open-ended collective investment schemes as defined in Title 2 of the CISA[^30], the fund management company (Article 32 FinIA[^31]) and the investment company with variable capital (SICAV) (Article 13 paragraph 2 letter b CISA) shall produce a prospectus.
 
 <sup>2</sup> The prospectus shall include the fund regulations in cases where interested persons are not notified as to where such regulations may be separately obtained prior to an agreement being concluded or prior to subscription.
 
@@ -645,15 +645,17 @@ It shall grant a relaxation of the requirements uniformly and, in particular, wi
 
 ###### Art. 49 Closed-ended collective investment schemes
 
-<sup>1</sup> A limited partnership for collective investment under Article 98 CISA[^31] shall produce a prospectus.
+<sup>1</sup> A limited partnership for collective investment under Article 98 CISA[^32] shall produce a prospectus.
 
 <sup>2</sup> Specifically, this shall contain the information contained in the partnership agreement in accordance with Article 102 paragraph 1 letter h CISA.
 
 <sup>3</sup> For the prospectus of an investment company with fixed capital (SICAF) in accordance with Article 110 CISA, Article 48 applies by analogy.
 
-###### Art. 50 Exemptions
+###### Art. 50[^33] Exemptions
 
-FINMA may exempt collective investment schemes under the CISA[^32] from all or some of the provisions of this chapter provided that they are open only to qualified investors in accordance with Article 10 paragraphs 3 and 3<sup>ter</sup> CISA and the protective purpose of the law is not thereby affected.
+<sup>1</sup> No prospectus need be produced for a Limited Qualified Investor Fund (L-QIF).
+
+<sup>2</sup> FINMA may exempt collective investment schemes under the CISA[^34] from all or some of the provisions of this chapter provided that they are open only to qualified investors in accordance with Article 10 paragraphs 3 and 3ter CISA and the protective purpose of the law is not thereby affected.
 
 ### Section 5 Review of the Prospectus
 
@@ -661,9 +663,9 @@ FINMA may exempt collective investment schemes under the CISA[^32] from all or s
 
 <sup>1</sup> The prospectus must be submitted to the reviewing body prior to publication. The reviewing body shall check that it is complete, coherent and understandable.
 
-<sup>2</sup> The Federal Council may designate securities whose prospectus must be reviewed only after publication if a bank in accordance with the BankA[^33] or a securities firm in accordance with the FinIA[^34] confirms that the most important information on the issuers and the securities is known at the time of publication.
+<sup>2</sup> The Federal Council may designate securities whose prospectus must be reviewed only after publication if a bank in accordance with the BankA[^35] or a securities firm in accordance with the FinIA[^36] confirms that the most important information on the issuers and the securities is known at the time of publication.
 
-<sup>3</sup> Prospectuses for collective investment schemes do not have to be reviewed; the foregoing does not apply to the approval requirement for the documentation of foreign collective investment schemes under Article 15 paragraph 1 letter e and Article 120 CISA[^35].
+<sup>3</sup> Prospectuses for collective investment schemes do not have to be reviewed; the foregoing does not apply to the approval requirement for the documentation of foreign collective investment schemes under Article 15 paragraph 1 letter e and Article 120 CISA[^37].
 
 ###### Art. 52 Reviewing body
 
@@ -679,7 +681,7 @@ FINMA may exempt collective investment schemes under the CISA[^32] from all or s
 
 ###### Art. 53 Procedure and deadlines
 
-<sup>1</sup> The procedure followed by the reviewing body is based on the Administrative Procedure Act of 20 December 1968[^36].
+<sup>1</sup> The procedure followed by the reviewing body is based on the Administrative Procedure Act of 20 December 1968[^38].
 
 <sup>2</sup> The reviewing body shall check prospectuses as soon as they are received.
 
@@ -708,7 +710,7 @@ The reviewing body may approve a prospectus produced under foreign legislation i
 
 <sup>1</sup> Prospectuses shall be valid for 12 months after approval for public offers or admission to trading on a trading venue of securities of the same category and the same issuer.
 
-<sup>2</sup> Prospectuses for debt instruments issued by a bank in accordance with the BankA[^37] or a securities firm in accordance with the FinIA[^38] in an offer programme shall be valid until none of the debt instruments in question is issued in a continuous or repeated manner any more.
+<sup>2</sup> Prospectuses for debt instruments issued by a bank in accordance with the BankA[^39] or a securities firm in accordance with the FinIA[^40] in an offer programme shall be valid until none of the debt instruments in question is issued in a continuous or repeated manner any more.
 
 ###### Art. 56 Supplements
 
@@ -726,7 +728,7 @@ The reviewing body may approve a prospectus produced under foreign legislation i
 
 <sup>1</sup> The reviewing body shall charge fees to cover the expenses incurred in its rulings and services.
 
-<sup>2</sup> The Federal Council shall regulate the fees. This regulation is based on Article 46a of the Government and Administration Organisation Act of 21 March 1997[^39].
+<sup>2</sup> The Federal Council shall regulate the fees. This regulation is based on Article 46a of the Government and Administration Organisation Act of 21 March 1997[^41].
 
 ## Chapter 2 Key Information Document for Financial Instruments
 
@@ -860,9 +862,9 @@ The prospectus may be published:
 
 Structured products may be offered in or from Switzerland to retail clients with whom there is no permanent portfolio management or investment advice relationship only if these are issued, guaranteed or secured in an equivalent manner by:
 
-- a. a bank as defined in the BankA[^40];
-- b. an insurance company as defined in the ISA[^41];
-- c. a securities firm as defined in the FinIA[^42];
+- a. a bank as defined in the BankA[^42];
+- b. an insurance company as defined in the ISA[^43];
+- c. a securities firm as defined in the FinIA[^44];
 - d. a foreign institution that is subject to equivalent prudential supervision.
 
 <sup>2</sup>
@@ -871,7 +873,7 @@ The issuing of structured products to retail clients by special purpose entities
 
 - a.
   these products are offered by:
-  - 1. financial intermediaries as defined in the BankA, the FinIA and the CISA[^43],
+  - 1. financial intermediaries as defined in the BankA, the FinIA and the CISA[^45],
   - 2. insurance companies as defined in the ISA,
   - 3. a foreign institution that is subject to equivalent supervision, and
 - b. collateral corresponding to the requirements under paragraph 1 is guaranteed.
@@ -882,7 +884,7 @@ The issuing of structured products to retail clients by special purpose entities
 
 <sup>1</sup>
 
-In-house funds of a contractual nature for the purpose of collectively managing the assets of existing clients may be created by banks as defined in the BankA[^44] and securities firms in accordance with the FinIA[^45] only if said banks and securities firms meet the following conditions:
+In-house funds of a contractual nature for the purpose of collectively managing the assets of existing clients may be created by banks as defined in the BankA[^46] and securities firms in accordance with the FinIA[^47] only if said banks and securities firms meet the following conditions:
 
 - a. they manage clients' participation in the in-house funds exclusively on the basis of a permanent portfolio management or investment advice relationship;
 - b. they do not issue any unit certificates for this;
@@ -949,13 +951,13 @@ A mediation request is permissible at any time if:
 
 <sup>1</sup> Filing a mediation request with an ombudsman does not rule out civil action and does not prevent such from being initiated.
 
-<sup>2</sup> After bringing proceedings before an ombudsman, the plaintiff may unilaterally waive conciliation proceedings under the Civil Procedure Code[^46].
+<sup>2</sup> After bringing proceedings before an ombudsman, the plaintiff may unilaterally waive conciliation proceedings under the Civil Procedure Code[^48].
 
 <sup>3</sup> The ombudsman shall terminate proceedings once a conciliation authority, a court, a court of arbitration or an administrative authority begins dealing with the case.
 
 ## Chapter 2 Duties of Financial Service Providers
 
-###### Art. 77[^47] Duty to affiliate
+###### Art. 77[^49] Duty to affiliate
 
 Financial service providers that do not provide financial services exclusively to institutional or professional clients in accordance with Article 4 paragraphs 3 and 4 must affiliate to an ombudsman at the latest on commencing their activity.
 
@@ -1071,7 +1073,7 @@ A fine not exceeding CHF 500,000 shall be imposed on any person who wilfully:
 
 ###### Art. 92 Exemptions
 
-Articles 89 to 91 do not apply to persons and entities subject to supervision in accordance with Article 3 FINMASA[^48] and to persons working for them.
+Articles 89 to 91 do not apply to persons and entities subject to supervision in accordance with Article 3 FINMASA[^50] and to persons working for them.
 
 # Title 8 Final Provisions
 
@@ -1106,9 +1108,9 @@ The provisions of Title 3 of this Act will come into force two years after this 
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-<sup>3</sup> This Act shall only come into force with the FinIA[^49].
+<sup>3</sup> This Act shall only come into force with the FinIA[^51].
 
-Commencement date: 1 January 2020[^50]
+Commencement date: 1 January 2020[^52]
 
 Annex
 
@@ -1118,7 +1120,7 @@ Annex
 
 The legislative instruments below are amended as follows:
 
-...[^51]
+...[^53]
 
 [^1]: SR 101
 [^2]: BBl 2015 8901
@@ -1129,45 +1131,47 @@ The legislative instruments below are amended as follows:
 [^7]: SR 958.1
 [^8]: Amended by No I 4 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
 [^9]: SR 220
-[^10]: As professional clients are primarily legal entities, they are referred to herein as «it».
+[^10]: As professional clients are primarily legal entities, they are referred to herein as ‘it’.
 [^11]: SR 952.0
 [^12]: SR 954.1
 [^13]: SR 951.31
-[^14]: SR 961.01
-[^15]: As institutional clients are primarily legal entities, they are referred to as «it».
-[^16]: SR 956.1
+[^14]: Amended by Annex No 4 of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
+[^15]: Amended by Annex No 4 of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
+[^16]: As institutional clients are primarily legal entities, they are referred to as «it».
 [^17]: SR 956.1
-[^18]: Amended by No I 4 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
-[^19]: SR 961.01
-[^20]: SR 311.0
-[^21]: SR 956.1
-[^22]: SR 172.010
-[^23]: SR 172.021
-[^24]: SR 958.1
-[^25]: Amended by No I 4 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^26]: Inserted by No I 4 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^27]: SR 952.0
-[^28]: SR 954.1
-[^29]: SR 951.31
-[^30]: SR 954.1
-[^31]: SR 951.31
+[^18]: SR 956.1
+[^19]: Amended by No I 4 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^20]: SR 961.01
+[^21]: SR 311.0
+[^22]: SR 956.1
+[^23]: SR 172.010
+[^24]: SR 172.021
+[^25]: SR 958.1
+[^26]: Amended by No I 4 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^27]: Inserted by No I 4 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^28]: SR 952.0
+[^29]: SR 954.1
+[^30]: SR 951.31
+[^31]: SR 954.1
 [^32]: SR 951.31
-[^33]: SR 952.0
-[^34]: SR 954.1
-[^35]: SR 951.31
-[^36]: SR 172.021
-[^37]: SR 952.0
-[^38]: SR 954.1
-[^39]: SR 172.010
-[^40]: SR 952.0
-[^41]: SR 961.01
-[^42]: SR 954.1
-[^43]: SR 951.31
-[^44]: SR 952.0
-[^45]: SR 954.1
-[^46]: SR 272
-[^47]: Amended by No I 4 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
-[^48]: SR 956.1
-[^49]: SR 954.1
-[^50]: O of 6 Nov. 2019 on the Final Commencement of the Financial Institutions Act (AS 2019 4631).
-[^51]: The amendments may be consulted under AS 2019 4417.
+[^33]: Amended by Annex No 4 of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
+[^34]: SR 951.31
+[^35]: SR 952.0
+[^36]: SR 954.1
+[^37]: SR 951.31
+[^38]: SR 172.021
+[^39]: SR 952.0
+[^40]: SR 954.1
+[^41]: SR 172.010
+[^42]: SR 952.0
+[^43]: SR 961.01
+[^44]: SR 954.1
+[^45]: SR 951.31
+[^46]: SR 952.0
+[^47]: SR 954.1
+[^48]: SR 272
+[^49]: Amended by No I 4 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^50]: SR 956.1
+[^51]: SR 954.1
+[^52]: O of 6 Nov. 2019 on the Final Commencement of the Financial Institutions Act (AS 2019 4631).
+[^53]: The amendments may be consulted under AS 2019 4417.
