@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.5.11"
 title: "Ausführungsreglement zum Gesetz über das Grundbuch"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.5.11/versions/8589/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.5.11/versions/8590/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5779"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement d'exécution de la loi sur le registre foncier
 
 (RELRF)
 
-du 09.12.1986 (version entrée en vigueur le 01.02.2022)
+du 09.12.1986 (version entrée en vigueur le 01.03.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -94,7 +94,7 @@ Arrête:
 <sup>1</sup> Les instructions de l'Autorité de surveillance sont transmises à la Direction et, dans la mesure où elles ont un intérêt pour l'exercice de leur profession,
 
 - a) aux notaires, avec l'approbation de la Direction de la sécurité, de la justice et du sport, par l'intermédiaire du président ou de la présidente de la Chambre des notaires, et
-- b) aux géomètres, par l'intermédiaire du Service du cadastre et de la géomatique.
+- b) aux ingénieur-e-s géomètres brevetés, par l'intermédiaire du Service de la géoinformation.
 
 ###### Art. 17 Attributions (Art. 10 LRF) – Etablissement des modèles et formules
 
@@ -114,7 +114,7 @@ Arrête:
 
 ###### Art. 19 Décision d'exécution (Art. 14 LRF) – Publication
 
-<sup>1</sup> Lorsqu'il dépose le cadastre transitoire au registre foncier, le Service du cadastre et de la géomatique avise la Direction.
+<sup>1</sup> Lorsqu'il dépose le cadastre transitoire au registre foncier, le Service de la géoinformation avise la Direction.
 
 <sup>2</sup> La décision prise par le Conseil d'Etat en vue de l'établissement du registre foncier fédéral est publiée par le Registre foncier au début des travaux d'exécution.
 
@@ -172,7 +172,7 @@ Arrête:
 
 ###### Art. 26 Procès-verbal et lieu (Art. 24 LRF)
 
-<sup>1</sup> Le ou la géomètre tient un procès-verbal de la séance.
+<sup>1</sup> L'ingénieur‑e géomètre adjudicataire tient un procès-verbal de la séance.
 
 <sup>2</sup> La séance a lieu, en règle générale, au Registre foncier.
 
@@ -197,7 +197,7 @@ Arrête:
 
 ###### Art. 30 Clôture de la procédure des reconnaissances (Art. 27 LRF) – Documents cadastraux
 
-<sup>1</sup> Lorsque les modifications survenues lors des séances de reconnaissances ont été opérées sur les documents cadastraux, le ou la géomètre établit, à l'intention du conservateur ou de la conservatrice, une liste de ces modifications. Le conservateur ou la conservatrice transmet une copie de la liste au Service du cadastre et de la géomatique.
+<sup>1</sup> Lorsque les modifications survenues lors des séances de reconnaissances ont été opérées sur les documents cadastraux, l'ingénieur‑e géomètre adjudicataire établit, à l'intention du conservateur ou de la conservatrice, une liste de ces modifications. Le conservateur ou la conservatrice transmet une copie de la liste au Service de la géoinformation.
 
 ###### Art. 31 Clôture de la procédure des reconnaissances (Art. 27 LRF) – Contenu de la décision
 
@@ -212,13 +212,13 @@ Arrête:
 - e) la liste des personnes convoquées qui ne se sont pas présentées, et
 - f) s'il y a lieu, d'autres observations.
 
-<sup>3</sup> Le conservateur ou la conservatrice transmet une copie de la décision de clôture de la procédure des reconnaissances au Service du cadastre et de la géomatique.
+<sup>3</sup> Le conservateur ou la conservatrice transmet une copie de la décision de clôture de la procédure des reconnaissances au Service de la géoinformation.
 
 ## 2.3 Mise à l'enquête du registre foncier fédéral
 
 ###### Art. 32 Enquêtes partielles (Art. 28 LRF)
 
-<sup>1</sup> Exceptionnellement, le conservateur ou la conservatrice peut, avec l'accord du Service du cadastre et de la géomatique, procéder à des enquêtes partielles, par étapes, pour autant qu'il ne soit pas nécessaire d'établir des verbaux pour définir le périmètre objet de l'enquête partielle.
+<sup>1</sup> Exceptionnellement, le conservateur ou la conservatrice peut, avec l'accord du Service de la géoinformation, procéder à des enquêtes partielles, par étapes, pour autant qu'il ne soit pas nécessaire d'établir des verbaux pour définir le périmètre objet de l'enquête partielle.
 
 <sup>2</sup> L'entrée en vigueur se fait alors séparément pour chacune des étapes.
 
@@ -477,7 +477,7 @@ Arrête:
 
 <sup>4</sup> Les avis imposés par le droit fédéral sont réservés.
 
-<sup>5</sup> Le Service du cadastre et de la géomatique est informé, par voie informatique, de l'état de traitement des verbaux déposés au Registre foncier.
+<sup>5</sup> Le Service de la géoinformation est informé, par voie informatique, de l'état de traitement des verbaux déposés au Registre foncier.
 
 ###### Art. 63 …
 
@@ -750,6 +750,13 @@ BL/AGS 1986 f 531 / d 547
 | 21.02.2017 | Art. 57 | modifié | 01.04.2017 | 2017_018 |
 | 08.10.2018 | Art. 54h al. 4 | modifié | 01.12.2018 | 2018_088 |
 | 25.02.2022 | Art. 16 al. 1, a) | modifié | 01.02.2022 | 2022_024 |
+| 20.02.2024 | Art. 16 al. 1, b) | modifié | 01.03.2024 | 2024_017 |
+| 20.02.2024 | Art. 19 al. 1 | modifié | 01.03.2024 | 2024_017 |
+| 20.02.2024 | Art. 26 al. 1 | modifié | 01.03.2024 | 2024_017 |
+| 20.02.2024 | Art. 30 al. 1 | modifié | 01.03.2024 | 2024_017 |
+| 20.02.2024 | Art. 31 al. 3 | modifié | 01.03.2024 | 2024_017 |
+| 20.02.2024 | Art. 32 al. 1 | modifié | 01.03.2024 | 2024_017 |
+| 20.02.2024 | Art. 62 al. 5 | modifié | 01.03.2024 | 2024_017 |
 
 # Tableau des modifications – Par article
 
@@ -782,11 +789,13 @@ BL/AGS 1986 f 531 / d 547
 | Art. 16 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 16 | modifié | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 16 al. 1, a) | modifié | 25.02.2022 | 01.02.2022 | 2022_024 |
+| Art. 16 al. 1, b) | modifié | 20.02.2024 | 01.03.2024 | 2024_017 |
 | Art. 17 | modifié | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 18 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 18 | modifié | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 19 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 19 | modifié | 22.02.2005 | 01.04.2005 | 2005_018 |
+| Art. 19 al. 1 | modifié | 20.02.2024 | 01.03.2024 | 2024_017 |
 | Art. 20 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 21 | abrogé | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 22 | modifié | 22.02.2005 | 01.04.2005 | 2005_018 |
@@ -796,14 +805,18 @@ BL/AGS 1986 f 531 / d 547
 | Art. 25 | abrogé | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 26 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 26 | modifié | 22.02.2005 | 01.04.2005 | 2005_018 |
+| Art. 26 al. 1 | modifié | 20.02.2024 | 01.03.2024 | 2024_017 |
 | Art. 27 | modifié | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 28 | modifié | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 29 | modifié | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 30 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 30 | modifié | 22.02.2005 | 01.04.2005 | 2005_018 |
+| Art. 30 al. 1 | modifié | 20.02.2024 | 01.03.2024 | 2024_017 |
 | Art. 31 | modifié | 22.02.2005 | 01.04.2005 | 2005_018 |
+| Art. 31 al. 3 | modifié | 20.02.2024 | 01.03.2024 | 2024_017 |
 | Art. 32 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 32 | modifié | 22.02.2005 | 01.04.2005 | 2005_018 |
+| Art. 32 al. 1 | modifié | 20.02.2024 | 01.03.2024 | 2024_017 |
 | Art. 33 | modifié | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 34 | modifié | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 35 | modifié | 22.02.2005 | 01.04.2005 | 2005_018 |
@@ -867,6 +880,7 @@ BL/AGS 1986 f 531 / d 547
 | Art. 61 | modifié | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 62 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 62 | modifié | 22.02.2005 | 01.04.2005 | 2005_018 |
+| Art. 62 al. 5 | modifié | 20.02.2024 | 01.03.2024 | 2024_017 |
 | Art. 63 | modifié | 07.11.1995 | 01.01.1996 | BL/AGS 1995 f 557 / d 556 |
 | Art. 63 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 63 | abrogé | 22.02.2005 | 01.04.2005 | 2005_018 |
