@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2022-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/7624/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/8036/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance désignant les unités administratives des Directions du Conseil d'Etat et de la Chancellerie d'Etat
 
-du 09.07.2002 (version entrée en vigueur le 01.12.2022)
+du 09.07.2002 (version entrée en vigueur le 01.03.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -145,7 +145,7 @@ Arrête:
 - d) …
 - e) le Service du personnel et d'organisation (SPO);
 - f) le Service de l'informatique et des télécommunications (SITel);
-- g) le Service du cadastre et de la géomatique (SCG);
+- g) le Service de la géoinformation (SGéo);
 - h) les Registres fonciers (par district: RFSa, RFSi, RFGr, RFLac, RFGl, RFBr, RFVe).
 
 <sup>2</sup> Lui sont rattachées administrativement les unités suivantes:
@@ -206,7 +206,7 @@ Arrête:
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Organigrammes (art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/4791)
+- [Annexe 1: Organigrammes (art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/6839)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -308,6 +308,7 @@ Arrête:
 | 18.02.2022 | Art. 7 al. 1, a) | modifié | 01.02.2022 | 2022_018 |
 | 08.11.2022 | Art. 2 al. 1, c) | modifié | 01.12.2022 | 2022_113 |
 | 08.11.2022 | Annexe 1 | contenu modifié | 01.12.2022 | 2022_113 |
+| 20.02.2024 | Art. 6 al. 1, g) | modifié | 01.03.2024 | 2024_016 |
 
 # Tableau des modifications – Par article
 
@@ -367,6 +368,7 @@ Arrête:
 | Art. 5 | modifié | 04.11.2014 | 01.01.2015 | 2014_080 |
 | Art. 6 | modifié | 03.12.2002 | 01.01.2003 | 2002_131 |
 | Art. 6 | modifié | 16.06.2015 | 01.01.2016 | 2015_054 |
+| Art. 6 al. 1, g) | modifié | 20.02.2024 | 01.03.2024 | 2024_016 |
 | Art. 7 | modifié | 03.12.2002 | 01.01.2003 | 2002_131 |
 | Art. 7 | modifié | 06.12.2011 | 01.01.2012 | 2011_135 |
 | Art. 7 | modifié | 27.05.2014 | 01.07.2014 | 2014_052 |
