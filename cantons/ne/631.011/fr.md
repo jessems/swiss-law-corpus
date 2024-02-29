@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.011"
 title: "Règlement concernant le traitement des demandes en remise des impôts directs cantonal et communal"
 lang: "fr"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219720/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238607/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11414"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant le traitement des demandes
 en remise des impôts directs cantonal et communal
 
 Etat au
-1er juillet 2022
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -70,16 +70,18 @@ la somme due dans un délai convenable, l'autorité de remise en tient compte.
 Département
 compétent
 
+Art. 44) 1Le Département de la formation, des finances et de la digitalisation (ciaprès: le département) est compétent pour statuer sur les demandes en remise.
+
 FO 2000 No 85
 1) RSN 631.0
 2) Teneur selon A du 4 juillet 2022 (FO 2022 N° 27), avec effet au 1er juillet 2022
 3) RS 281.1
+4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 
 1
 
 631.011
-Art. 44) 1Le Département des finances et de la santé (ci-après: le département)
-est compétent pour statuer sur les demandes en remise.
 2
 
 Sa décision porte sur les remises d'impôts, cantonal et communal.
@@ -159,7 +161,6 @@ prises en compte lors de la taxation et ne constituent pas un motif de remise.
 Lorsque le contribuable a volontairement cédé des sources de son revenu ou
 des éléments de sa fortune, la diminution du revenu ou de la fortune ne sera pas
 prise en considération lors de l'examen de la demande en remise.
-4)
 
 5)
 
@@ -167,15 +168,14 @@ prise en considération lors de l'examen de la demande en remise.
 
 2
 
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A provisoire du 28 mai 2013 (FO 2013 N°
 22) avec effet immédiat
 Teneur selon A du 4 juillet 2022 (FO 2022 N° 27), avec effet au 1er juillet 2022
 
 631.011
-
 CHAPITRE 4
 Remise dans les procédures de liquidation et d'exécution forcée
 Remise au stade
