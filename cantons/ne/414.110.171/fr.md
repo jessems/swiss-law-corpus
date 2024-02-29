@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.171"
 title: "Règlement portant sur le cours préparatoire et l’examen complémentaire permettant aux titulaires d’un certificat fédéral de maturité professionnelle ou d’un certificat de maturité spécialisée reconnu au niveau suisse d’être admis aux hautes écoles universitaires"
 lang: "fr"
-version: "2023-08-14"
-source: "https://www.lexfind.ch/tolv/232274/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238569/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12534"
 format: "pdf"
 ---
@@ -21,8 +21,8 @@ fédéral de maturité professionnelle ou d’un certificat de
 maturité spécialisée reconnu au niveau suisse d’être
 admis aux hautes écoles universitaires
 
-État en
-août 2023
+État au
+1er mars 2024
 
 La conseillère d'État, cheffe du Département de l'éducation et de la famille,
 vu l’ordonnance relative à l’examen complémentaire permettant aux titulaires
@@ -493,7 +493,7 @@ ou l'échec de tous les élèves.
 Le certificat porte les indications suivantes :
 
 a) l’inscription « Confédération suisse » et la dénomination du canton soit :
-« Département de la formation, de la digitalisation et des sports » ;
+« Département de la formation, des finances et de la digitalisation » ;
 c) les données personnelles de la personne certifiée, soit ses nom(s),
 prénom(s), date de naissance, lieu d'origine et la mention « titulaire d’une
 maturité professionnelle ou spécialisée (avec indication de l’orientation ou du
@@ -516,28 +516,32 @@ Recours
 
 Art. 28 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours dans les 30 jours auprès du Département de la
-formation, de la digitalisation et des sports, Château, 2001 Neuchâtel,
+formation, des finances et de la digitalisation, Château, 2001 Neuchâtel,
 conformément à la loi sur la procédure et la juridiction administratives (LPJA),
 du 27 juin 19799).
-
-Entrée en vigueur
-
-Art. 29
-
 8)
+
 9)
 
-1
-
-Le présent règlement entre en vigueur le 31 janvier 2019.
-
-Teneur selon A du 25 avril 2023 (FO 2023 N° 22) avec effet à la rentrée scolaire 2023-2024
+Teneur selon A du 25 avril 2023 (FO 2023 N° 22) avec effet à la rentrée scolaire 2023-2024.
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10),
+avec effet au 1er mars 2024
 RSN 152.130
 
 7
 
 414.110.171
+Entrée en vigueur
+
+Art. 29
 2
+
+1
+
+Le présent règlement entre en vigueur le 31 janvier 2019.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
