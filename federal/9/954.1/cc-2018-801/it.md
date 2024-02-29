@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/801"
 title: "Legge federale del 15 giugno 2018 sugli istituti finanziari (Legge sugli istituti finanziari, LIsFi)"
 short: "LIsFi"
 lang: "it"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/801/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2018-801-20210801-it-xml-5.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/801/20240301/it/xml/fedlex-data-admin-ch-eli-cc-2018-801-20240301-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sugli istituti finanziari
 
 (Legge sugli istituti finanziari, LIsFi)
 
-del 15 giugno 2018 (Stato 1° agosto 2021)
+del 15 giugno 2018 (Stato 1° marzo 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -305,9 +305,9 @@ Il gestore di patrimoni collettivi comunica previamente l’assunzione dei suoi 
 
 ## Sezione 3: Direzioni dei fondi
 
-###### Art. 32 Definizione
+###### Art. 32[^17] Definizione
 
-Per direzione del fondo s’intende chiunque gestisce autonomamente fondi di investimento in nome proprio e per conto degli investitori.
+Per direzione del fondo s’intende chiunque, in nome proprio e per conto degli investitori, gestisce autonomamente fondi di investimento di cui all’articolo 15 capoverso 1 lettera a della legge del 23 giugno 2006[^18] sugli investimenti collettivi (LICol) o esercita l’amministrazione di una SICAV di cui all’articolo 13 capoverso 2 lettera b LICol.
 
 ###### Art. 33 Forma giuridica e organizzazione
 
@@ -366,15 +366,39 @@ La direzione del fondo ha diritto:
 
 <sup>3</sup> Prima dell’approvazione da parte della FINMA, la precedente direzione del fondo rende noto negli organi di pubblicazione il previsto trasferimento.
 
-<sup>4</sup> Nelle pubblicazioni occorre indicare agli investitori la possibilità di fare valere le loro obiezioni alla FINMA entro 30 giorni dalla pubblicazione. La procedura è retta dalla legge federale del 20 dicembre 1968[^17] sulla procedura amministrativa.
+<sup>4</sup> Nelle pubblicazioni occorre indicare agli investitori la possibilità di fare valere le loro obiezioni alla FINMA entro 30 giorni dalla pubblicazione. La procedura è retta dalla legge federale del 20 dicembre 1968[^19] sulla procedura amministrativa.
 
 <sup>5</sup> La FINMA approva il cambiamento della direzione del fondo se le prescrizioni legali sono rispettate e se la continuazione del fondo di investimento è nell’interesse degli investitori.
 
 <sup>6</sup> Essa pubblica la sua decisione negli organi di pubblicazione.
 
+###### Art. 39a[^20] Cambiamento della direzione di un fondo riservato a investitori qualificati
+
+<sup>1</sup> L’articolo 39 capoversi 2–6 non si applica al cambiamento della direzione di un fondo riservato a investitori qualificati (L-QIF) che riveste la forma giuridica di un fondo contrattuale di investimento.
+
+<sup>2</sup> Per essere valido, il contratto di trasferimento deve avere la forma scritta o un’altra forma che ne consenta la prova per testo e ottenere dapprima l’accordo della banca depositaria.
+
+<sup>3</sup> La direzione in carica rende noto negli organi di pubblicazione il previsto trasferimento e indica quando sarà eseguito il cambiamento.
+
+<sup>4</sup> Si può omettere una pubblicazione secondo il capoverso 3 se tutti gli investitori vengono informati, per scritto o in un’altra forma che consenta la prova per testo, sul trasferimento e sul momento dell’esecuzione del cambiamento.
+
+<sup>5</sup>
+
+Il cambiamento della direzione del fondo può essere eseguito al più presto:
+
+- a. nel caso di un fondo contrattuale di investimento con possibilità di riscatto in qualsiasi momento, 30 giorni dopo la pubblicazione secondo il capoverso 3 o l’informazione secondo il capoverso 4;
+- b. nel caso di un fondo contrattuale di investimento senza possibilità di riscatto in qualsiasi momento, il giorno successivo alla data in cui le quote possono essere riscattate nel rispetto dei termini di riscatto e delle scadenze contrattuali o regolamentari, se il contratto fosse disdetto il 30° giorno dopo la pubblicazione secondo il capoverso 3 o l’informazione secondo il capoverso 4.
+
+<sup>6</sup> Qualora il termine contrattuale o regolamentare di disdetta superi i 30 giorni, il cambiamento può essere eseguito prima di quanto previsto al capoverso 5 se tutti gli investitori hanno dato il loro consenso per scritto o in un’altra forma che ne consenta la prova per testo, ma al più presto 30 giorni dopo la pubblicazione secondo il capoverso 3 o l’informazione secondo il capoverso 4.
+
 ###### Art. 40 Scorporo del patrimonio del fondo
 
-<sup>1</sup> In caso di fallimento della direzione del fondo i beni e i diritti appartenenti al fondo di investimento sono scorporati in favore degli investitori. Sono fatte salve le pretese della direzione del fondo di cui all’articolo 38.
+<sup>1</sup>
+
+In caso di fallimento della direzione del fondo, sono scorporati in favore degli investitori o dei titolari dei conti:
+
+- a. i beni e i diritti appartenenti al fondo di investimento, fatte salve le pretese della direzione del fondo di cui all’articolo 38;
+- b. le quote di investimenti collettivi di capitale accreditate su conti di quote.[^21]
 
 <sup>2</sup> I debiti della direzione del fondo che non risultano dal contratto del fondo non possono essere compensati con crediti appartenenti al fondo di investimento.
 
@@ -389,7 +413,7 @@ Per società di intermediazione mobiliare s’intende chiunque, a titolo profess
   negozia per conto proprio e a breve scadenza valori mobiliari, è attivo principalmente sul mercato finanziario e:
   - 1. potrebbe in tal modo compromettere la funzionalità di tale mercato, o
   - 2. opera quale membro di una sede di negoziazione, o
-  - 3.[^18] gestisce un sistema organizzato di negoziazione secondo l’articolo 42 della legge del 19 giugno 2015[^19] sull’infrastruttura finanziaria; o
+  - 3.[^22] gestisce un sistema organizzato di negoziazione secondo l’articolo 42 della legge del 19 giugno 2015[^23] sull’infrastruttura finanziaria; o
 - c. negozia per conto proprio e a breve scadenza valori mobiliari e fissa i corsi di singoli valori mobiliari pubblicamente e durevolmente oppure su richiesta (*market maker*).
 
 ###### Art. 42 Forma giuridica
@@ -398,7 +422,7 @@ Le società di intermediazione mobiliare con sede in Svizzera rivestono la forma
 
 ###### Art. 43 Società di intermediazione mobiliare sotto dominio straniero
 
-Le disposizioni della LBCR[^20] relative alle banche sotto dominio straniero si applicano per analogia.
+Le disposizioni della LBCR[^24] relative alle banche sotto dominio straniero si applicano per analogia.
 
 ###### Art. 44 Compiti
 
@@ -437,11 +461,11 @@ La società di intermediazione mobiliare può in particolare:
 
 ###### Art. 47 Capitale supplementare
 
-Le disposizioni della LBCR[^21] relative al capitale supplementare si applicano per analogia.
+Le disposizioni della LBCR[^25] relative al capitale supplementare si applicano per analogia.
 
 ###### Art. 48 Presentazione dei conti
 
-Le disposizioni della LBCR[^22] relative alla presentazione dei conti si applicano per analogia.
+Le disposizioni della LBCR[^26] relative alla presentazione dei conti si applicano per analogia.
 
 ###### Art. 49 Vigilanza sui gruppi e sui conglomerati
 
@@ -455,7 +479,7 @@ Due o più imprese sono considerate gruppo finanziario dominato da una società 
 
 <sup>2</sup> È considerato conglomerato finanziario dominato da una società di intermediazione mobiliare un gruppo finanziario ai sensi del capoverso 1 che è attivo principalmente nel settore dell’intermediazione mobiliare e a cui appartiene almeno un’impresa di assicurazione di notevole importanza economica.
 
-<sup>3</sup> Le disposizioni della LBCR[^23] relative ai gruppi finanziari e ai conglomerati finanziari si applicano per analogia.
+<sup>3</sup> Le disposizioni della LBCR[^27] relative ai gruppi finanziari e ai conglomerati finanziari si applicano per analogia.
 
 ###### Art. 50 Obbligo di registrazione
 
@@ -467,7 +491,7 @@ La società di intermediazione mobiliare registra i mandati e le operazioni da e
 
 <sup>2</sup> La FINMA disciplina le informazioni che devono essere comunicate, la loro forma e i destinatari.
 
-<sup>3</sup> Se lo scopo della presente legge lo esige, il Consiglio federale può sottoporre all’obbligo di comunicazione secondo il capoverso 1 anche le persone e le società che acquistano e alienano a titolo professionale valori mobiliari senza il concorso di una società di intermediazione mobiliare. Le società sono tenute a incaricare una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a*capoverso 1 della legge del 16 dicembre 2005[^24] sui revisori (LSR) di controllare l’osservanza di questo obbligo e a comunicare alla FINMA le informazioni richieste.
+<sup>3</sup> Se lo scopo della presente legge lo esige, il Consiglio federale può sottoporre all’obbligo di comunicazione secondo il capoverso 1 anche le persone e le società che acquistano e alienano a titolo professionale valori mobiliari senza il concorso di una società di intermediazione mobiliare. Le società sono tenute a incaricare una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a*capoverso 1 della legge del 16 dicembre 2005[^28] sui revisori (LSR) di controllare l’osservanza di questo obbligo e a comunicare alla FINMA le informazioni richieste.
 
 ## Sezione 5: Succursali
 
@@ -552,7 +576,7 @@ Il Consiglio federale può prevedere che le rappresentanze di istituti finanziar
 
 ###### Art. 61 Competenze
 
-<sup>1</sup> I gestori patrimoniali e i trustee sottostanno alla vigilanza della FINMA in cooperazione con un organismo di vigilanza ai sensi della LFINMA[^25]. È fatta salva la vigilanza consolidata da parte della FINMA in virtù degli articoli 30 e 49 della presente legge o delle leggi sui mercati finanziari di cui all’articolo 1 capoverso 1 LFINMA.
+<sup>1</sup> I gestori patrimoniali e i trustee sottostanno alla vigilanza della FINMA in cooperazione con un organismo di vigilanza ai sensi della LFINMA[^29]. È fatta salva la vigilanza consolidata da parte della FINMA in virtù degli articoli 30 e 49 della presente legge o delle leggi sui mercati finanziari di cui all’articolo 1 capoverso 1 LFINMA.
 
 <sup>2</sup> La vigilanza continua sui gestori patrimoniali e sui trustee è esercitata dagli organismi di vigilanza autorizzati dalla FINMA.
 
@@ -562,7 +586,7 @@ Il Consiglio federale può prevedere che le rappresentanze di istituti finanziar
 
 ###### Art. 62 Verifica dei gestori patrimoniali e trustee
 
-<sup>1</sup> I gestori patrimoniali e i trustee devono incaricare una società di audit secondo l’articolo 43*k* capoverso 1 LFINMA[^26] di effettuare una verifica annuale se quest’ultima non è effettuata direttamente dall’organismo di vigilanza interessato.
+<sup>1</sup> I gestori patrimoniali e i trustee devono incaricare una società di audit secondo l’articolo 43*k* capoverso 1 LFINMA[^30] di effettuare una verifica annuale se quest’ultima non è effettuata direttamente dall’organismo di vigilanza interessato.
 
 <sup>2</sup> L’organismo di vigilanza può estendere a un massimo di quattro anni la periodicità della verifica tenendo conto dell’attività degli assoggettati alla vigilanza e dei rischi a essa connessi.
 
@@ -574,8 +598,8 @@ Il Consiglio federale può prevedere che le rappresentanze di istituti finanziar
 
 I gestori di patrimoni collettivi, le direzioni dei fondi, le società di intermediazione mobiliare, i gruppi finanziari e i conglomerati finanziari devono:
 
-- a. incaricare una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 LSR[^27] di effettuare una verifica annuale secondo l’articolo 24 LFINMA[^28];
-- b. far verificare il loro conto annuale e, se del caso, il loro conto di gruppo da un’impresa di revisione sotto sorveglianza statale secondo i principi della revisione ordinaria del Codice delle obbligazioni[^29].
+- a. incaricare una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 LSR[^31] di effettuare una verifica annuale secondo l’articolo 24 LFINMA[^32];
+- b. far verificare il loro conto annuale e, se del caso, il loro conto di gruppo da un’impresa di revisione sotto sorveglianza statale secondo i principi della revisione ordinaria del Codice delle obbligazioni[^33].
 
 <sup>2</sup> La FINMA può prevedere che la verifica di cui al capoverso 1 lettera a abbia periodicità pluriennale, tenendo conto dell’attività degli assoggettati alla vigilanza e dei rischi a essa connessi.
 
@@ -587,7 +611,7 @@ I gestori di patrimoni collettivi, le direzioni dei fondi, le società di interm
 
 ###### Art. 64 Obbligo d’informazione e di notifica in caso di delega di funzioni importanti
 
-<sup>1</sup> Se un istituto finanziario delega funzioni importanti ad altre persone, queste sono sottoposte all’obbligo d’informazione e di notifica di cui all’articolo 29 LFINMA[^30].
+<sup>1</sup> Se un istituto finanziario delega funzioni importanti ad altre persone, queste sono sottoposte all’obbligo d’informazione e di notifica di cui all’articolo 29 LFINMA[^34].
 
 <sup>2</sup> La FINMA può effettuare in ogni momento verifiche presso queste persone.
 
@@ -605,9 +629,9 @@ Al fine di far rispettare l’articolo 11 capoversi 3 e 5, la FINMA può sospend
 
 ###### Art. 67 Misure in materia di insolvenza
 
-<sup>1</sup> Le disposizioni della LBCR[^31] relative alle misure in caso di rischio d’insolvenza e al fallimento di banche si applicano per analogia alle direzioni dei fondi e alle società di intermediazione mobiliare.
+<sup>1</sup> Le disposizioni della LBCR[^35] relative alle misure in caso di rischio d’insolvenza e al fallimento di banche si applicano per analogia alle direzioni dei fondi e alle società di intermediazione mobiliare.
 
-<sup>2</sup> Le disposizioni della LBCR relative alla garanzia dei depositi e agli averi non rivendicati si applicano per analogia alle società di intermediazione mobiliare secondo l’articolo 41 lettera a.[^32]
+<sup>2</sup> Le disposizioni della LBCR relative alla garanzia dei depositi e agli averi non rivendicati si applicano per analogia alle società di intermediazione mobiliare secondo l’articolo 41 lettera a.[^36]
 
 # Capitolo 4: Responsabilità e disposizioni penali
 
@@ -615,7 +639,7 @@ Al fine di far rispettare l’articolo 11 capoversi 3 e 5, la FINMA può sospend
 
 ###### Art. 68
 
-<sup>1</sup> La responsabilità degli istituti finanziari e dei loro organi è retta dalle disposizioni del Codice delle obbligazioni[^33].
+<sup>1</sup> La responsabilità degli istituti finanziari e dei loro organi è retta dalle disposizioni del Codice delle obbligazioni[^37].
 
 <sup>2</sup> L’istituto finanziario che delega a un terzo l’adempimento di un compito è responsabile del danno da questo cagionato, in quanto non provi di aver adoperato tutta la diligenza richiesta dalle circostanze nello sceglierlo, nell’istruirlo e nel vigilarlo. Il Consiglio federale può stabilire le esigenze relative alla vigilanza.
 
@@ -669,17 +693,17 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 ###### Art. 74 Disposizioni transitorie
 
-<sup>1</sup> Gli istituti finanziari che all’entrata in vigore della presente legge dispongono di un’autorizzazione secondo una legge sui mercati finanziari di cui all’articolo 1 capoverso 1 LFINMA[^34], per la relativa attività non necessitano di una nuova autorizzazione. Devono adempiere i requisiti previsti dalla presente legge entro un anno dalla sua entrata in vigore.
+<sup>1</sup> Gli istituti finanziari che all’entrata in vigore della presente legge dispongono di un’autorizzazione secondo una legge sui mercati finanziari di cui all’articolo 1 capoverso 1 LFINMA[^38], per la relativa attività non necessitano di una nuova autorizzazione. Devono adempiere i requisiti previsti dalla presente legge entro un anno dalla sua entrata in vigore.
 
-<sup>2</sup> Gli istituti finanziari che non sottostavano all’obbligo di autorizzazione secondo il diritto anteriore ma che sottostanno a tale obbligo in virtù della presente legge devono annunciarsi alla FINMA entro sei mesi dalla sua entrata in vigore. Entro tre anni dalla stessa data devono adempiere i requisiti previsti dalla presente legge e presentare una richiesta di autorizzazione. Possono proseguire la loro attività fino alla decisione concernente l’autorizzazione, a condizione che siano affiliati a un organismo di autodisciplina secondo l’articolo 24 della legge del 10 ottobre 1997[^35] sul riciclaggio di denaro (LRD) e che lo stesso vigili sul rispetto, da parte loro, degli obblighi in materia di lotta contro il riciclaggio di denaro.
+<sup>2</sup> Gli istituti finanziari che non sottostavano all’obbligo di autorizzazione secondo il diritto anteriore ma che sottostanno a tale obbligo in virtù della presente legge devono annunciarsi alla FINMA entro sei mesi dalla sua entrata in vigore. Entro tre anni dalla stessa data devono adempiere i requisiti previsti dalla presente legge e presentare una richiesta di autorizzazione. Possono proseguire la loro attività fino alla decisione concernente l’autorizzazione, a condizione che siano affiliati a un organismo di autodisciplina secondo l’articolo 24 della legge del 10 ottobre 1997[^39] sul riciclaggio di denaro (LRD) e che lo stesso vigili sul rispetto, da parte loro, degli obblighi in materia di lotta contro il riciclaggio di denaro.
 
 <sup>3</sup> I gestori patrimoniali e i trustee che avviano la loro attività entro un anno dall’entrata in vigore della presente legge devono annunciarsi senza indugio alla FINMA e soddisfare le condizioni per l’autorizzazione, ad eccezione dell’articolo 7 capoverso 2, sin dall’avvio dell’attività. Entro un anno dopo che la FINMA ha autorizzato un organismo di vigilanza secondo l’articolo 43*a* LFINMA, essi devono affiliarsi a tale organismo e presentare una richiesta di autorizzazione. Possono esercitare la loro attività fino alla decisione concernente l’autorizzazione, a condizione che siano affiliati a un organismo di autodisciplina secondo l’articolo 24 LRD e che lo stesso vigili sul rispetto, da parte loro, degli obblighi in materia di lotta contro il riciclaggio di denaro.
 
 <sup>4</sup> In casi particolari la FINMA può prorogare i termini di cui ai capoversi 1 e 2.
 
-###### Art. 74a[^36] Coordinamento con la modifica della legge sul riciclaggio di denaro nel quadro della legge federale del 29 settembre 2017 sui giochi
+###### Art. 74a[^40] Coordinamento con la modifica della legge sul riciclaggio di denaro nel quadro della legge federale del 29 settembre 2017 sui giochi
 
-...[^37]
+...[^41]
 
 ###### Art. 75 Referendum ed entrata in vigore
 
@@ -687,21 +711,21 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-<sup>3</sup> La presente legge entra in vigore soltanto unitamente alla LSerFi[^38].
+<sup>3</sup> La presente legge entra in vigore soltanto unitamente alla LSerFi[^42].
 
 <sup>4</sup>
 
 Il Consiglio federale può anticipare l’entrata in vigore delle disposizioni seguenti:
 
-- a. la modifica della legge federale del 23 marzo 2001[^39] sul credito al consumo (all. n. 2);
-- b. l’articolo 9*a* capoverso 4<sup>bis</sup> LSR[^40] (all. n. 3);
-- c. gli articoli 1*a*, 1*b*, 47 capoverso 1 lettera a e 52*a* LBCR[^41] (all. n. 14);
-- d. l’articolo 2 capoverso 2 lettera a LRD[^42] (all. n. 15);
-- e. gli articoli 4, 5 e 15 capoverso 2 lettera a LFINMA[^43] (all. n. 16).
+- a. la modifica della legge federale del 23 marzo 2001[^43] sul credito al consumo (all. n. 2);
+- b. l’articolo 9*a* capoverso 4<sup>bis</sup> LSR[^44] (all. n. 3);
+- c. gli articoli 1*a*, 1*b*, 47 capoverso 1 lettera a e 52*a* LBCR[^45] (all. n. 14);
+- d. l’articolo 2 capoverso 2 lettera a LRD[^46] (all. n. 15);
+- e. gli articoli 4, 5 e 15 capoverso 2 lettera a LFINMA[^47] (all. n. 16).
 
 <sup>5</sup> L’articolo 15 capoverso 2 lettera a LFINMA ha effetto fino all’entrata in vigore dell’articolo 15 capoverso 2 lettera a<sup>bis</sup> LFINMA (all. n. 16).
 
-Data dell’entrata in vigore: 1° gennaio 2020[^44]
+Data dell’entrata in vigore: 1° gennaio 2020[^48]
 
 Allegato
 
@@ -711,13 +735,13 @@ Allegato
 
 I
 
-La legge del 24 marzo 1995[^45] sulle borse è abrogata.
+La legge del 24 marzo 1995[^49] sulle borse è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^46]
+...[^50]
 
 [^1]: RS 101
 [^2]: FF 2015 7293
@@ -735,33 +759,37 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^14]: RS 950.1
 [^15]: RS 0.221.371
 [^16]: RS 951.31
-[^17]: RS 172.021
-[^18]: Introdotto dal n. I 7 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
-[^19]: RS 958.1
-[^20]: RS 952.0
-[^21]: RS 952.0
-[^22]: RS 952.0
-[^23]: RS 952.0
-[^24]: RS 221.302
-[^25]: RS 956.1
-[^26]: RS 956.1
-[^27]: RS 221.302
-[^28]: RS 956.1
-[^29]: RS 220
+[^17]: Nuovo testo giusta l’all. n. 5 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^18]: RS 951.31
+[^19]: RS 172.021
+[^20]: Introdotto dall’all. n. 5 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^21]: Nuovo testo giusta l’all. n. 5 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^22]: Introdotto dal n. I 7 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^23]: RS 958.1
+[^24]: RS 952.0
+[^25]: RS 952.0
+[^26]: RS 952.0
+[^27]: RS 952.0
+[^28]: RS 221.302
+[^29]: RS 956.1
 [^30]: RS 956.1
-[^31]: RS 952.0
-[^32]: Nuovo testo giusta il n. I 7 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^31]: RS 221.302
+[^32]: RS 956.1
 [^33]: RS 220
 [^34]: RS 956.1
-[^35]: RS 955.0
-[^36]: Introdotto dalla correzione della Commissione di redazione dell’AF del 24 sett. 2019 (RU 2019 5065). Correzione della Commissione di redazione dell’AF del 31 gen. 2020, pubblicata il 18 feb. 2020 (RU 2020 501).
-[^37]: La mod. può essere consultata alla RU 2019 5065, 2020 501.
-[^38]: RS 950.1
-[^39]: RS 221.214.1
-[^40]: RS 221.302
-[^41]: RS 952.0
-[^42]: RS 955.0
-[^43]: RS 956.1
-[^44]: O del 6 nov. 2019 concernente l’entrata in vigore integrale della legge sugli istituti finanziari (RU 2019 4631).
-[^45]: [RU 1997 68 2044, 2005 5269 all. n. II 7, 2006 2197 all. n. 146, 2008 5207 all. n. 16 6257, 2012 6679 all. n. 8, 2013 1103, 2014 4073 all. n. 6, 2015 1535 n. I 3 5339 all. n. 11]
-[^46]: Le mod. possono essere consultate alla RU 2018 5247.
+[^35]: RS 952.0
+[^36]: Nuovo testo giusta il n. I 7 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^37]: RS 220
+[^38]: RS 956.1
+[^39]: RS 955.0
+[^40]: Introdotto dalla correzione della Commissione di redazione dell’AF del 24 sett. 2019 (RU 2019 5065). Correzione della Commissione di redazione dell’AF del 31 gen. 2020, pubblicata il 18 feb. 2020 (RU 2020 501).
+[^41]: La mod. può essere consultata alla RU 2019 5065, 2020 501.
+[^42]: RS 950.1
+[^43]: RS 221.214.1
+[^44]: RS 221.302
+[^45]: RS 952.0
+[^46]: RS 955.0
+[^47]: RS 956.1
+[^48]: O del 6 nov. 2019 concernente l’entrata in vigore integrale della legge sugli istituti finanziari (RU 2019 4631).
+[^49]: [RU 1997 68, 2044; 2005 5269 all. n. II 7; 2006 2197 all. n. 146; 2008 5207 all. n. 16 6257; 2012 6679 all. n. 8; 2013 1103; 2014 4073 all. n. 6; 2015 1535 n. I 3, 5339 all. n. 11]
+[^50]: Le mod. possono essere consultate alla RU 2018 5247.
