@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.7"
 title: "Arrêté concernant le statut des enseignants porteurs d'un titre HES reconnu"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208741/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238500/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10374"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant le statut des enseignants porteurs d'un titre
 HES reconnu
 
 Etat au
-25 mai 2021
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 2 de la loi fédérale sur les hautes écoles spécialisées (LHES), du 6
@@ -92,8 +92,8 @@ Le présent arrêté entre en vigueur à la rentrée scolaire d'août 2002.
 
 Son application ne peut donner droit à une quelconque rétroactivité.
 
-Art. 510) 1Le Département de la formation, de la digitalisation et des sports est
-chargé de l'application du présent arrêté.
+Art. 510) 1Le Département de la formation, des finances et de la digitalisation
+est chargé de l'application du présent arrêté.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -108,5 +108,5 @@ Teneur selon A du 20 août 2008 (FO 2008 N° 40)
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
