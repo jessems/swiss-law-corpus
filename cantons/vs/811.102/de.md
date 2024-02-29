@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.102"
 title: "Verordnung über die Beaufsichtigung der Gesundheitsberufe"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/811.102/versions/2778/show_as_json"
+version: "2024-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.102/versions/3306/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33123"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Beaufsichtigung der Gesundheitsberufe
 
 (VBGB)
 
-vom 25.11.2020 (Stand 01.01.2021)
+vom 25.11.2020 (Stand 01.03.2024)
 
 Der Staatsrat des Kantons Wallis
 
@@ -102,7 +102,7 @@ verordnet:
 
 <sup>2</sup> Insbesondere sind die Bestimmungen von Artikel 10 VVRG bezüglich Ausstands anwendbar.
 
-<sup>3</sup> Wenn ein Patient Beschwerde einlegt, sind die Fachpersonen, gegen die Beschwerde eingelegt wurde, ausschliesslich in Bezug auf die für das Verfahren notwendigen Daten automatisch gegenüber dem Departement, der DGW und der BAKGB vom Berufsgeheimnis und gegebenenfalls vom Amtsgeheimnis befreit. Andernfalls ist das ordentliche Verfahren zur Aufhebung des Berufsgeheimnisses anwendbar.
+<sup>3</sup> Wenn ein Patient oder sein Vertreter Beschwerde einlegt, sind die Fachpersonen, gegen die Beschwerde eingelegt wurde, ausschliesslich in Bezug auf die für das Verfahren notwendigen Daten automatisch gegenüber dem Departement, der DGW und der BAKGB vom Berufsgeheimnis und gegebenenfalls vom Amtsgeheimnis befreit. Andernfalls ist das ordentliche Verfahren zur Aufhebung des Berufsgeheimnisses anwendbar. \*
 
 <sup>4</sup> Die für die Beaufsichtigung der Gesundheitsberufe zuständigen Behörden haben keine Entscheidungsbefugnis in Bezug auf zivilrechtliche Haftungsklagen, Schadensersatz- und Genugtuungsansprüche. Sie sind ebenso wenig befugt, Honorarforderungen oder Rechnungen der Behandelnden und der Krankeninstitution zu ändern oder aufzuheben.
 
@@ -174,6 +174,10 @@ verordnet:
 
 <sup>3</sup> Die Parteien erhalten weder den Entscheidungsvorschlag der DGW noch die Vormeinung der BAKGB, welche interne Vorbereitungsdokumente der Verwaltung sind.
 
+<sup>4</sup> Wenn sie es für sinnvoll hält, kann die Beschwerdestelle, gegebenenfalls auf Vorschlag der BAKGB, den Beschwerdeführer über den Ausgang des Verfahrens informieren. \*
+
+<sup>5</sup> Um die Interessen der öffentlichen Gesundheit zu wahren, hat die Beschwerdestelle zudem die Möglichkeit, die Leitung einer Gesundheitseinrichtung über die Eröffnung oder den Ausgang eines Verfahrens, das einen ihrer Angestellten betrifft, zu informieren. \*
+
 ###### Art. 14 Fristen
 
 <sup>1</sup> Die in der Gesundheitsgesetzgebung vorgesehenen Verjährungsfristen sind auf das Disziplinarverfahren anwendbar, das mit der Beaufsichtigung der Gesundheitsberufe verbunden ist.
@@ -184,7 +188,7 @@ verordnet:
 
 <sup>2</sup> Die Aufgaben dieser Stelle sind die folgenden:
 
-- a) dem Departement die Einstellung des Verfahrens in Bezug auf Beschwerden und Anzeigen vorzuschlagen, wenn diese offensichtlich unzulässig oder unbegründet sind;
+- a) \* die Beschwerden und Anzeigen, die offensichtlich unzulässig oder unbegründet sind, sowie Beschwerden und Anzeigen, deren Gegenstand nicht bestimmt werden kann oder ausserhalb des Zuständigkeitsbereichs der Aufsichtsbehörden liegt, zu den Akten legen;
 - b) zu untersuchen, ob die Möglichkeit besteht, eine Schlichtung vorzuschlagen;
 - c) dem Departement vorsorgliche Massnahmen vorzuschlagen oder selbst solche Massnahmen zu ergreifen;
 - d) die Eröffnung eines Verfahrens zu beschliessen, dessen Untersuchung dem Untersuchungsverantwortlichen übertragen wird.
@@ -246,9 +250,17 @@ CSW RO/AGS 2020-118
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 25.11.2020 | 01.01.2021 | Erlass | Erstfassung | RO/AGS 2020-118 |
+| 10.04.2024 | 01.03.2024 | Art. 7 Abs. 3 | geändert | RO/AGS 2024-044 |
+| 10.04.2024 | 01.03.2024 | Art. 13 Abs. 4 | eingefügt | RO/AGS 2024-044 |
+| 10.04.2024 | 01.03.2024 | Art. 13 Abs. 5 | eingefügt | RO/AGS 2024-044 |
+| 10.04.2024 | 01.03.2024 | Art. 15 Abs. 2, a) | geändert | RO/AGS 2024-044 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 25.11.2020 | 01.01.2021 | Erstfassung | RO/AGS 2020-118 |
+| Art. 7 Abs. 3 | 10.04.2024 | 01.03.2024 | geändert | RO/AGS 2024-044 |
+| Art. 13 Abs. 4 | 10.04.2024 | 01.03.2024 | eingefügt | RO/AGS 2024-044 |
+| Art. 13 Abs. 5 | 10.04.2024 | 01.03.2024 | eingefügt | RO/AGS 2024-044 |
+| Art. 15 Abs. 2, a) | 10.04.2024 | 01.03.2024 | geändert | RO/AGS 2024-044 |

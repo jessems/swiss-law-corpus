@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.102"
 title: "Verordnung über die Beaufsichtigung der Gesundheitsberufe"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/811.102/versions/2778/show_as_json"
+version: "2024-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.102/versions/3306/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33123"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur la surveillance des professions de la santé
 
 (OSPS)
 
-du 25.11.2020 (état 01.01.2021)
+du 25.11.2020 (état 01.03.2024)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -102,7 +102,7 @@ ordonne:
 
 <sup>2</sup> En particulier, les dispositions de l’article 10 LPJA sont applicables en matière de récusation.
 
-<sup>3</sup> Lorsqu’une plainte émane d’un patient, les professionnels visés par la plainte sont automatiquement déliés du secret professionnel à l’égard du département, du SSP et de la CCSPS, et le cas échéant du secret de fonction, dans les limites des données nécessaires à l’instruction de la plainte. Dans les autres cas, la procédure ordinaire de levée du secret s’applique.
+<sup>3</sup> Lorsqu’une plainte émane d’un patient ou de son mandataire, les professionnels visés par la plainte sont automatiquement déliés du secret professionnel à l’égard du département, du SSP et de la CCSPS, et le cas échéant du secret de fonction, dans les limites des données nécessaires à l’instruction de la plainte. Dans les autres cas, la procédure ordinaire de levée du secret s’applique. \*
 
 <sup>4</sup> Les autorités compétentes en charge de la surveillance des professions de la santé n’ont pas la compétence de statuer sur les actions en responsabilité civile ni pour allouer des dommages-intérêts ou des torts moraux. Elles n’ont pas non plus la compétence de modifier ou d’annuler les notes d’honoraires ou factures des praticiens et des institutions sanitaires.
 
@@ -174,6 +174,10 @@ ordonne:
 
 <sup>3</sup> Les parties ne reçoivent ni la proposition de décision du SSP ni le préavis de la CCSPS, lesquels constituent des documents préparatoires internes de l’administration.
 
+<sup>4</sup> Lorsqu'il le juge utile, le bureau des plaintes, le cas échéant sur proposition de la CCSPS, peut communiquer l'issue de la procédure au plaignant. \*
+
+<sup>5</sup> Afin de préserver des intérêts de santé publique, le bureau des plaintes a en outre la possibilité d'informer la direction d'une institution de santé de l'ouverture ou de l'issue d'une procédure concernant l'un de ses employés. \*
+
 ###### Art. 14 Délais
 
 <sup>1</sup> Les délais de prescription prévus dans les législations sanitaires sont applicables à la poursuite disciplinaire relevant de la surveillance des professions de la santé.
@@ -184,7 +188,7 @@ ordonne:
 
 <sup>2</sup> Les tâches du bureau sont les suivantes:
 
-- a) proposer au département le classement des plaintes et dénonciations qui sont manifestement irrecevables ou mal fondées;
+- a) \* classer les plaintes et les dénonciations qui sont manifestement irrecevables ou mal fondées, ainsi que celles dont l'objet ne peut être déterminé ou se situe hors du champ de compétences des autorités de surveillance;
 - b) examiner l’opportunité de proposer une médiation;
 - c) proposer au département des mesures provisionnelles ou prendre lui-même de telles mesures;
 - d) décider l’ouverture d’une procédure dont l’instruction est confiée au responsable des instructions.
@@ -246,9 +250,17 @@ RCV RO/AGS 2020-118
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 25.11.2020 | 01.01.2021 | Acte législatif | première version | RO/AGS 2020-118 |
+| 10.04.2024 | 01.03.2024 | Art. 7 al. 3 | modifié | RO/AGS 2024-044 |
+| 10.04.2024 | 01.03.2024 | Art. 13 al. 4 | introduit | RO/AGS 2024-044 |
+| 10.04.2024 | 01.03.2024 | Art. 13 al. 5 | introduit | RO/AGS 2024-044 |
+| 10.04.2024 | 01.03.2024 | Art. 15 al. 2, a) | modifié | RO/AGS 2024-044 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 25.11.2020 | 01.01.2021 | première version | RO/AGS 2020-118 |
+| Art. 7 al. 3 | 10.04.2024 | 01.03.2024 | modifié | RO/AGS 2024-044 |
+| Art. 13 al. 4 | 10.04.2024 | 01.03.2024 | introduit | RO/AGS 2024-044 |
+| Art. 13 al. 5 | 10.04.2024 | 01.03.2024 | introduit | RO/AGS 2024-044 |
+| Art. 15 al. 2, a) | 10.04.2024 | 01.03.2024 | modifié | RO/AGS 2024-044 |
