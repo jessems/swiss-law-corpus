@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.107"
 title: "Règlement sur le financement résiduel des soins en cas de maladie"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/226221/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238625/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12315"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur le financement résiduel des soins en cas de maladie
 (RFRS)
 
 État au
-1er janvier 2022
+1er mars 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941) ;
@@ -220,10 +220,10 @@ requises effectives de chaque résident.
 
 L'application par les EMS des CCT Santé21 donne droit à une majoration de la
 part cantonale. L'application de conditions générales de travail (CGT) émises
-par une association professionnelle et reconnues par le Département des
-finances et de la santé (DFS) donne également droit à une majoration de la part
-cantonale, cette dernière étant toutefois inférieure à celle due à l'application des
-CCT Santé21.
+par une association professionnelle et reconnues par le Département de la
+santé, des régions et des sports donne également droit à une majoration de la
+part cantonale, cette dernière étant toutefois inférieure à celle due à l'application
+des CCT Santé21.
 Accord
 transactionnel
 
@@ -232,17 +232,21 @@ obligatoire des accords transactionnels réglant le financement des temps de
 communication au sujet du bénéficiaire (CSB) sont compensées par l'État de
 Neuchâtel, sous réserve des EMS présentant des résultats financiers
 bénéficiaires sur les soins.
-2
-
-Le DFS définit les modalités du versement des montants compensatoires.
-
 12)
 
-Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 
 3
 
 821.107
+2
+
+Le DFS définit les modalités du versement des montants compensatoires.
+
 Les dispositions contenues dans les accords transactionnels n’engagent pas
 l'État de Neuchâtel en dehors de leur champ d’application.
 3
@@ -309,18 +313,18 @@ En général
 Art. 14 En cas de soins de longue durée prodigués par des infirmières ou des
 infirmiers indépendants autorisés à pratiquer à charge de l'assurance obligatoire
 des soins selon l'article 49 OAMal, la part du coût des soins qui n’est pas prise
-en charge par l’assurance-maladie incombe à l'État (part cantonale), selon
-l’article 7.
 
 13)
 14)
 
 4
 
-Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1er janvier 2019
+Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
 Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
 
 821.107
+en charge par l’assurance-maladie incombe à l'État (part cantonale), selon
+l’article 7.
 Part cantonale
 a) fixation
 
@@ -379,19 +383,19 @@ Définition
 Art. 20 1Les soins aigus et de transition au sens de l’article 25a, alinéa 2 LAMal
 peuvent être prescrits par des médecins d’hôpitaux si les conditions suivantes
 sont remplies de manière cumulative :
-a) les problèmes de santé aigus sont connus et stabilisés, de sorte que des
-prestations diagnostiques et thérapeutiques dans un hôpital de soins aigus
-ne sont plus nécessaires ;
 
 15)
 16)
 
-Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
+Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1er janvier 2019
 Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
 
 5
 
 821.107
+a) les problèmes de santé aigus sont connus et stabilisés, de sorte que des
+prestations diagnostiques et thérapeutiques dans un hôpital de soins aigus
+ne sont plus nécessaires ;
 b) la patiente ou le patient a besoin d‘un encadrement professionnel qualifié, en
 particulier par du personnel soignant ;
 c) un séjour dans une clinique de réadaptation n’est pas indiqué ;
@@ -447,8 +451,6 @@ Art. 2417) 1Pour la personne domiciliée dans le canton mais recevant des soins
 de longue durée ou des soins aigus ou de transition au sens du présent
 règlement en dehors du territoire neuchâtelois, la participation cantonale aux
 soins est versée conformément à la législation du canton dans lequel ces soins
-sont fournis, à condition que le SCSP ait donné son accord, conformément à
-l'article 24c.
 
 17)
 
@@ -457,6 +459,8 @@ l'article 24c.
 Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
 
 821.107
+sont fournis, à condition que le SCSP ait donné son accord, conformément à
+l'article 24c.
 2
 
 Lorsqu'aucune demande n'a été déposée ou que la demande a été rejetée, la
@@ -523,23 +527,23 @@ bénéficiant d'une reconnaissance LAMal au sens de l'article 8, alinéa 1
 LFinEMS et selon les dispositions prévues dans le règlement sur le
 financement résiduel des soins en cas de maladie (RFRS), du 9 juillet
 2018.
-Abrogation du droit
-en vigueur
 
 18)
 
-Introduit par A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1er janvier 2019
+Introduit par A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
 Introduit par A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
 20) Introduit par A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
-21) Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1er janvier 2019
+21) Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
 22) RSN 832.300
 19)
 
 7
 
 821.107
-Art. 27 Le présent règlement abroge et remplace le règlement d'introduction
+Abrogation du droit Art. 27 Le présent règlement abroge et remplace le règlement d'introduction
+en vigueur
 de la loi fédérale sur le nouveau régime de financement des soins, du 19
+
 décembre 201223).
 Entrée en
 vigueur
