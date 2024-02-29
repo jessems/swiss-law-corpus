@@ -3,446 +3,402 @@ jurisdiction: "SH"
 number: "172.101"
 title: "Verordnung über die Organisation der kantonalen Verwaltung"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/215171/de"
+version: "2024-03-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/172.101/versions/1809/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14143"
-format: "pdf"
+format: "lexwork"
 ---
 
 172.101
 
-Verordnung
-über die Organisation der kantonalen
-Verwaltung (Organisationsverordnung)
-vom 6. Mai 1986
+Verordnung über die Organisation der kantonalen Verwaltung
+
+(Organisationsverordnung)
+
+Vom 06.05.1986 (Stand 01.03.2024)
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 68 der Kantonsverfassung 1) sowie Art. 31 und 33
-des Gesetzes über die Organisation der Regierungs- und Verwaltungstätigkeit (Organisationsgesetz) vom 18. Februar 1985 2),
-verordnet:
 
-I.
+gestützt auf Art. 68 der Kantonsverfassung[^1] sowie Art. 31 und 33 des Gesetzes über die Organisation der Regierungs- und Verwaltungstätigkeit (Organisationsgesetz) vom 18. Februar 1985[^2],
 
-Aufgabenbereich der Departemente
+beschliesst:
 
-§ 1 3)
-1 Der Aufgabenbereich des Departementes des Innern umfasst:
-Departement
-des Innern
-a) Allg. Gesundheitswesen (inkl. Prävention)
-11)
-b) Spitäler
-c) Alters- und Pflegeheime
-d) ... 15)
-e) Krankenversicherung
-f) Lebensmittelkontrolle
-g) Veterinärwesen
-h) Umweltschutz (inkl. Gewässerschutz)
-i) Sozialhilfe
-j) Sozialversicherungen
-k) Ausländerwesen (inkl. Integration)
-l) Gastgewerbe und Spielautomaten
-m) Warenhandel und Hausierwesen
-n) Jagd und Fischerei
-o) Opferhilfe 8)
-p) Bewilligung von Lotterie- und Ausspielgeschäften (OR Art.
-515) 21)
-q) Alimenteninkassohilfe und -bevorschussung 51).
-r) Informatik 58)
-Amtsblatt 1986, S. 435.
-Schaffhauser Rechtsbuch 1997
+# 1 Aufgabenbereich der Departemente
 
-1/2022
+###### § 1 \* Departement des Innern
 
-1
+<sup>1</sup> Der Aufgabenbereich des Departementes des Innern umfasst:
 
-172.101
+- a) Allg. Gesundheitswesen (inkl. Prävention)
+- b) \* Spitäler
+- c) Alters- und Pflegeheime
+- d) \* …
+- e) Krankenversicherung
+- f) Lebensmittelkontrolle
+- g) Veterinärwesen
+- h) Umweltschutz (inkl. Gewässerschutz)
+- i) Sozialhilfe
+- j) Sozialversicherungen
+- k) Ausländerwesen (inkl. Integration)
+- l) Gastgewerbe und Spielautomaten
+- m) Warenhandel und Hausierwesen
+- n) Jagd und Fischerei
+- o) \* Opferhilfe
+- p) \* Bewilligung von Lotterie- und Ausspielgeschäften (Art. 515 OR)
+- q) \* Alimenteninkassohilfe und ‑bevorschussung
+- r) \* Informatik
 
-Organisationsverordnung
-2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und
-Anstalten gebildet:
-a) Sekretariat (mit Veterinäramt und Koordinationsstelle für Umweltschutz) 57)
-b) Migrationsamt und Passbüro 31)
-c) Interkantonales Labor 36)
-d) Gesundheitsamt (mit Kantonsärztlichem Dienst) 57)
-e) ... 17)
-f) ... 12)
-g) Sozialamt
-h) Sozialversicherungsamt
-i) KSD 58)
-3 Ausserdem werden dem Departement des Innern die selbständigen Anstalten der Sozialversicherungen und die Spitäler Schaffhausen zugeordnet. 18)
+<sup>2</sup> Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und Anstalten gebildet:
 
-§ 2 23)
+- a) \* Sekretariat (mit Veterinäramt und Koordinationsstelle für Umweltschutz)
+- b) \* Migrationsamt und Passbüro
+- c) \* Interkantonales Labor
+- d) \* Gesundheitsamt (mit Kantonsärztlichem Dienst)
+- e)–f) \* …
+- g) Sozialamt
+- h) Sozialversicherungsamt
+- i) \* KSD
 
-Erziehungsdepartement
+<sup>3</sup> Ausserdem werden dem Departement des Innern die selbständigen Anstalten der Sozialversicherungen und die Spitäler Schaffhausen zugeordnet. \*
 
-2
+###### § 2 \* Erziehungsdepartement
 
-1 Der Aufgabenbereich des Erziehungsdepartementes umfasst:
+<sup>1</sup> Der Aufgabenbereich des Erziehungsdepartementes umfasst:
 
-a) Kindergarten / Vorschule
-b) Primarschule, Schulen der Sekundarstufe I
-c) Sonderpädagogik
-d) Sonderschulen
-e) Schulische Abklärungen und Beratungen
-f) Schulen der Sekundarstufe II
-g) Höhere Berufsbildung und Weiterbildung
-h) Fachhochschulen und Hochschulen
-i) Berufsbildung
-j) Berufs-, Studien- und Laufbahnberatung
-k) Stipendien und Studiendarlehen
-l) Schulärztliche und schulzahnärztliche Aufgaben
-m) Sport
-n) Kultur
-o) Jugend und Familien, soweit nicht andere Departemente zuständig sind 26)
-p) Kirchenwesen
-q) Aussenbeziehungen, soweit nicht andere Departemente zuständig sind. 54)
-2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen gebildet: 42)
-a) Departementssekretariat, Mittel- und Hochschulbildung 66)
-b) Primar- und Sekundarstufe I
-c) Berufsbildung und Berufsberatung 66)
-d) Berufsbildungszentrum BBZ mit höheren Fachschulen
-e) Kantonsschule
-Schaffhauser Rechtsbuch 1997
+- a) Kindergarten / Vorschule
+- b) Primarschule, Schulen der Sekundarstufe I
+- c) Sonderpädagogik
+- d) Sonderschulen
+- e) Schulische Abklärungen und Beratungen
+- f) Schulen der Sekundarstufe II
+- g) Höhere Berufsbildung und Weiterbildung
+- h) Fachhochschulen und Hochschulen
+- i) Berufsbildung
+- j) Berufs-, Studien- und Laufbahnberatung
+- k) Stipendien und Studiendarlehen
+- l) Schulärztliche und schulzahnärztliche Aufgaben
+- m) Sport
+- n) Kultur
+- o) \* Jugend und Familien, soweit nicht andere Departemente zuständig sind
+- p) Kirchenwesen
+- q) \* Aussenbeziehungen, soweit nicht andere Departemente zuständig sind
 
-Organisationsverordnung
+<sup>2</sup> Zur Erfüllung dieser Aufgaben werden folgende Dienststellen gebildet: \*
 
-172.101
+- a) \* Departementssekretariat
+- b) Primar- und Sekundarstufe I
+- c) \* Berufsbildung und Berufsberatung
+- d) Berufsbildungszentrum BBZ mit höheren Fachschulen
+- e) Kantonsschule
+- f) \* …
+- g) \* Familie und Jugend
 
-f) … 62)
-g) Dienststelle Sport, Familie und Jugend (mit Inspektorat für den
-Sport) 56)
-3 Ausserdem werden dem Erziehungsdepartement die Fachstelle
-für Kulturfragen, die Schaffhauser Sonderschulen, die Pädagogische Hochschule sowie mit privater Trägerschaft und Leistungsvereinbarung die Handelsschule des Kaufmännischen Verbandes
-zugeordnet. 63)
-§ 3 3)
-1 Der Aufgabenbereich des Baudepartementes umfasst:
-Baudepartement
-a) Hochbau
-b) Tiefbau (inkl. Nationalstrassen)
-c) Strassenverkehr und Schifffahrt
-d) Öffentlicher Verkehr
-e) Baubewilligungen
-f) Grundstückverwaltung
-g) Raumplanung
-h) Natur- und Heimatschutz
-i) Forstwirtschaft
-j) Wasserwirtschaft
-k) Denkmalpflege und Archäologie
-l) Energie
-m) ... 55)
-2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen gebildet:
-a) Sekretariat (mit Rechtsdienst und Energiefachstelle) 46)
-b) … 47)
-c) … 24)
-d) Planungs- und Naturschutzamt (mit Bauinspektorat) 35)
-e) Tiefbau Schaffhausen 57)
-f) Strassenverkehrs- und Schifffahrtsamt
-g) Hochbauamt 49)
-h) Kantonsforstamt
-i) Koordinationsstelle öffentlicher Verkehr 7)
-j) Amt für Denkmalpflege und Archäologie 50)
-3
-Dem Baudepartement werden zugeordnet: 7)
-a) Elektrizitätswerk des Kantons Schaffhausen AG
-b) … 61)
+<sup>3</sup> Ausserdem werden dem Erziehungsdepartement die Fachstelle für Kulturfragen, die Schaffhauser Sonderschulen, die Pädagogische Hochschule sowie mit privater Trägerschaft und Leistungsvereinbarung die Handelsschule des Kaufmännischen Verbandes zugeordnet. \*
 
-Schaffhauser Rechtsbuch 1997
+###### § 3 \* Baudepartement
 
-1/2023
+<sup>1</sup> Der Aufgabenbereich des Baudepartementes umfasst:
 
-3
+- a) Hochbau
+- b) Tiefbau (inkl. Nationalstrassen)
+- c) Strassenverkehr und Schifffahrt
+- d) Öffentlicher Verkehr
+- e) Baubewilligungen
+- f) Grundstückverwaltung
+- g) Raumplanung
+- h) Natur- und Heimatschutz
+- i) Forstwirtschaft
+- j) Wasserwirtschaft
+- k) Denkmalpflege und Archäologie
+- l) Energie
+- m) \* …
 
-172.101
+<sup>2</sup> Zur Erfüllung dieser Aufgaben werden folgende Dienststellen gebildet:
 
-Volkswirtschaftsdepartement
+- a) \* Sekretariat (mit Rechtsdienst und Energiefachstelle)
+- b)–c) \* …
+- d) \* Planungs- und Naturschutzamt (mit Bauinspektorat)
+- e) \* Tiefbau Schaffhausen
+- f) Strassenverkehrs- und Schifffahrtsamt
+- g) \* Hochbauamt
+- h) Kantonsforstamt
+- i) \* Koordinationsstelle öffentlicher Verkehr
+- j) \* Amt für Denkmalpflege und Archäologie
 
-4
+<sup>3</sup> Dem Baudepartement werden zugeordnet: \*
 
-Organisationsverordnung
-§ 4 3)
-Der Aufgabenbereich des Volkswirtschaftsdepartementes umfasst:
-a) Industrie, Gewerbe und Arbeit
-b) Wirtschaftsförderung
-c) Landwirtschaft
-d) Tourismus
-e) Rechtssetzung und Rechtsfragen, soweit nicht andere Departemente zuständig sind
-f) Justizverwaltung (inkl. Staatsanwaltschaft)
-g) Justizvollzug und Vollzug der zivilrechtlichen elektronischen
-Überwachung 67)
-h) Gefängnis 5)
-i) Zivilstand, Bürgerrecht, Adoptionen, Namensänderungen, Erbschaft und Ehevermittlung 43)
-j) Gemeindewesen, soweit nicht andere Departemente zuständig
-sind
-k) Finanzausgleich
-l) Grundbuch
-m) Grundstückschätzung
-n) Bodenrecht
-o) Vermessung und Geoinformation 44)
-p) Meliorationswesen
-q) Handelsregister
-r) Aufsicht über die Stiftungen 22)
-s) Statistik
-t) Datenschutz
-u) Öffentliche Beurkundungen 39)
-2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und
-Anstalten gebildet:
-a) Sekretariat
-b) Wirtschaftsamt
-c) Arbeitsamt
-d) Landwirtschaftsamt
-e) Amt für Justiz und Gemeinden
-f) Staatsanwaltschaft
-g) Gefängnisverwaltung 5)
-h) Grundbuchamt/Notariat 48)
-i) Amt für Grundstückschätzungen
-j) Amt für Geoinformation 44)
-k) Handelsregisteramt 48)
-3
-Dem Volkswirtschaftsdepartement werden zugeordnet:
-a) Schaffhauser Kantonalbank
-b) … 27)
-c) Bauernkreditkasse
-1
+- a) Elektrizitätswerk des Kantons Schaffhausen AG
+- b) \* …
 
-Schaffhauser Rechtsbuch 1997
+###### § 4 \* Volkswirtschaftsdepartement
 
-Organisationsverordnung
+<sup>1</sup> Der Aufgabenbereich des Volkswirtschaftsdepartementes umfasst:
 
-172.101
+- a) Industrie, Gewerbe und Arbeit
+- b) Wirtschaftsförderung
+- c) Landwirtschaft
+- d) Tourismus
+- e) Rechtssetzung und Rechtsfragen, soweit nicht andere Departemente zuständig sind
+- f) Justizverwaltung (inkl. Staatsanwaltschaft)
+- g) \* Justizvollzug und Vollzug der zivilrechtlichen elektronischen Überwachung
+- h) \* Gefängnis
+- i) \* Zivilstand, Bürgerrecht, Adoptionen, Namensänderungen, Erbschaft und Ehevermittlung
+- j) Gemeindewesen, soweit nicht andere Departemente zuständig sind
+- k) Finanzausgleich
+- l) Grundbuch
+- m) Grundstückschätzung
+- n) Bodenrecht
+- o) \* Vermessung und Geoinformation
+- p) Meliorationswesen
+- q) Handelsregister
+- r) \* Aufsicht über die Stiftungen
+- s) Statistik
+- t) Datenschutz
+- u) \* Öffentliche Beurkundungen
 
-d) Aufsichtsstelle über den Datenschutz
-e) Wirtschaftsförderungsstelle
-f) Pensionskasse Schaffhausen 64)
-§ 5 3)
-1 Der Aufgabenbereich des Finanzdepartementes umfasst:
-Finanzdepartement
-a) Finanzverwaltung
-b) Finanzkontrolle
-c) Steuern
-d) Personal
-e) Polizeiwesen (inkl. Feuerpolizei) 13)
-f) … 41)
-g) Bevölkerungsschutz 59)
-h) Zivilschutz (inkl. Kulturgüterschutz)
-i) Militärisches Kontrollwesen (inkl. Wehrpflichtersatz und
-Schiesswesen) 59)
-j) Retablierung 52)
-k) Gebäudeversicherung und Feuerwehr
-l) … 60)
-2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und
-Anstalten gebildet:
-a) Sekretariat
-b) Personalamt
-c) ... 9)
-d) Finanzverwaltung
-e) Steuerverwaltung
-f) Polizei
-g) … 41)
-h) Amt für Bevölkerungsschutz und Armee 59)
-i) Feuerpolizei 14)
-j) … 37)
-3
-Dem Finanzdepartement werden zugeordnet:
-a) … 65)
-b) Gebäudeversicherung
-c) Finanzkontrolle 10)
-d) … 60)
-e) Kantonale Führungsorganisation KFO 53)
+<sup>2</sup> Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und Anstalten gebildet:
 
-II.
+- a) Sekretariat
+- b) Wirtschaftsamt
+- c) Arbeitsamt
+- d) Landwirtschaftsamt
+- e) Amt für Justiz und Gemeinden
+- f) Staatsanwaltschaft
+- g) \* Gefängnisverwaltung
+- h) \* Grundbuchamt / Notariat
+- i) Amt für Grundstückschätzungen
+- j) \* Amt für Geoinformation
+- k) \* Handelsregisteramt
 
-Ergänzende Bestimmungen
+<sup>3</sup> Dem Volkswirtschaftsdepartement werden zugeordnet:
 
-§ 5a 6)
-Die Staatskanzlei (inkl. Staatsarchiv) ist dem Departement des je- Staatskanzlei
-weiligen Regierungspräsidenten zugeordnet.
+- a) Schaffhauser Kantonalbank
+- b) \* …
+- c) Bauernkreditkasse
+- d) Aufsichtsstelle über den Datenschutz
+- e) Wirtschaftsförderungsstelle
+- f) \* Pensionskasse Schaffhausen
 
-Schaffhauser Rechtsbuch 1997
+###### § 5 \* Finanzdepartement
 
-1/2023
+<sup>1</sup> Der Aufgabenbereich des Finanzdepartementes umfasst:
 
-5
+- a) Finanzverwaltung
+- b) Finanzkontrolle
+- c) Steuern
+- d) Personal
+- e) \* Polizeiwesen (inkl. Feuerpolizei)
+- f) \* …
+- g) \* Bevölkerungsschutz
+- h) Zivilschutz (inkl. Kulturgüterschutz)
+- i) \* Militärisches Kontrollwesen (inkl. Wehrpflichtersatz und Schiesswesen)
+- j) \* Retablierung
+- k) Gebäudeversicherung und Feuerwehr
+- l) \* …
 
-172.101
+<sup>2</sup> Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und Anstalten gebildet:
 
-Organisationsverordnung
+- a) Sekretariat
+- b) Personalamt
+- c) \* …
+- d) Finanzverwaltung
+- e) Steuerverwaltung
+- f) Polizei
+- g) \* …
+- h) \* Amt für Bevölkerungsschutz und Armee
+- i) \* Feuerpolizei
+- j) \* …
 
-Umweltschutz
+<sup>3</sup> Dem Finanzdepartement werden zugeordnet:
 
-§ 6
-Die Aufgaben des Umweltschutzes werden entsprechend der vom
-Regierungsrat festgelegten Umweltschutzorganisation wahrgenommen.
+- a) \* …
+- b) Gebäudeversicherung
+- c) \* Finanzkontrolle
+- d) \* …
+- e) \* Kantonale Führungsorganisation KFO
 
-Zuteilung neuer
-Sachgebiete
+# 2 Ergänzende Bestimmungen
 
-Unterteilung der
-Dienststellen
+###### § 5a \* Staatskanzlei
 
-§ 7
-Vorstehend nicht genannte Sachgebiete teilt der Regierungsrat einem Departement zu.
-§ 8
-Die Departemente können ihre Dienststellen weiter unterteilen in
-Abteilungen. 23)
-2 Mit der Unterteilung ist auch die Unterschriftenberechtigung zu
-regeln.
-1
+<sup>1</sup> Die Staatskanzlei (inkl. Staatsarchiv) ist dem Departement des jeweiligen Regierungspräsidenten zugeordnet.
 
-Pflichtenheft
+###### § 6 Umweltschutz
 
-§ 9
-Für jede Stelle ist ein Pflichtenheft zu erlassen, das Aufgabenbereich, Kompetenzen und Verantwortung festlegt.
+<sup>1</sup> Die Aufgaben des Umweltschutzes werden entsprechend der vom Regierungsrat festgelegten Umweltschutzorganisation wahrgenommen.
 
-Inkrafttreten
+###### § 7 Zuteilung neuer Sachgebiete
 
-§ 10
-Diese Verordnung tritt am 1. Januar 1987 in Kraft. Sie ist im Amtsblatt zu veröffentlichen 4) und in die kantonale Gesetzessammlung
-aufzunehmen.
-Fussnoten:
-1) SHR 101.000.
-2) SHR 172.100.
-3) Fassung gemäss RRB vom 3. Januar 2001, in Kraft getreten am
-1. Januar 2001 (Amtsblatt 2001, S. 63).
-4) Amtsblatt 1986, S. 435.
-5) Fassung gemäss RRB vom 3. Januar 2001, in Kraft getreten am
-1. Juni 2001 (Amtsblatt 2001, S. 63).
-6) Eingefügt durch RRB vom 3. Januar 2001, in Kraft getreten am
-1. Januar 2001 (Amtsblatt 2001, S. 63).
-7) Fassung gemäss RRB vom 29. Mai 2001, in Kraft getreten am
-1. Juni 2001 (Amtsblatt 2001, S. 855).
-8) Eingefügt durch RRB vom 26. März 2002, in Kraft getreten am
-1. April 2002 (Amtsblatt 2002, S. 463).
-9) Aufgehoben gemäss RRB vom 25. Juni 2002, in Kraft getreten am
-1. Juli 2002 (Amtsblatt 2002, S. 981).
-10) Eingefügt durch RRB vom 25. Juni 2002, in Kraft getreten am 1. Juli
-2002 (Amtsblatt 2002, S. 981).
-11) Fassung gemäss RRB vom 18. Januar 2005, in Kraft getreten am
-1. Januar 2005 (Amtsblatt 2005, S. 115).
+<sup>1</sup> Vorstehend nicht genannte Sachgebiete teilt der Regierungsrat einem Departement zu.
 
-6
+###### § 8 Unterteilung der Dienststellen
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Die Departemente können ihre Dienststellen weiter unterteilen in Abteilungen. \*
 
-Organisationsverordnung
+<sup>2</sup> Mit der Unterteilung ist auch die Unterschriftenberechtigung zu regeln.
 
-172.101
+###### § 9 Pflichtenheft
 
-12) Aufgehoben durch RRB vom 18. Januar 2005, in Kraft getreten am
-1. Januar 2005 (Amtsblatt 2005, S. 115).
-13) Fassung gemäss RRB vom 14. Dezember 2004, in Kraft getreten
-am 1. Januar 2005 (Amtsblatt 2004, S. 1919).
-14) Eingefügt durch RRB vom 14. Dezember 2004, in Kraft getreten am
-1. Januar 2005 (Amtsblatt 2004, S. 1919).
-15) Aufgehoben durch RRB vom 18. Januar 2005, in Kraft getreten am
-1. Januar 2005 (Amtsblatt 2005, S. 619).
-16) Fassung gemäss RRB vom 29. November 2005, in Kraft getreten
-am 1. Januar 2006 (Amtsblatt 2005, S. 1647).
-17) Aufgehoben durch RRB vom 20. Dezember 2005, in Kraft getreten
-am 1. Januar 2006 (Amtsblatt 2005, S. 1785).
-18) Fassung gemäss RRB vom 20. Dezember 2005, in Kraft getreten
-am 1. Januar 2006 (Amtsblatt 2005, S. 1785).
-19) Fassung gemäss RRB vom 17. Januar 2006, in Kraft getreten am
-1. Februar 2006 (Amtsblatt 2006, S. 86).
-20) Fassung gemäss RRB vom 19. Dezember 2006, in Kraft getreten
-am 1. Januar 2007 (Amtsblatt 2006, S. 1851).
-21) Eingefügt durch RRB vom 19. Juni 2007, in Kraft getreten am 1. Juli
-2007 (Amtsblatt 2007, S. 901).
-22) Fassung gemäss RRB vom 19. Juni 2007, in Kraft getreten am
-1. Juli 2007 (Amtsblatt 2007, S. 901).
-23) Fassung gemäss RRB vom 10. Juli 2007, in Kraft getreten am
-1. Januar 2008 (Amtsblatt 2007, S.1031).
-24) Aufgehoben gemäss RRB vom 2. September 2008, in Kraft getreten
-am 1. Oktober 2008 (Amtsblatt 2008, S. 1249).
-26) Fassung gemäss RRB vom 23. September 2008, in Kraft getreten
-am 1. Januar 2009 (Amtsblatt 2008, S. 1354).
-27) Aufgehoben durch RRB vom 11. November 2008, in Kraft getreten
-am 11. November 2008 (Amtsblatt 2008, S. 1662).
-31) Fassung gemäss RRB vom 2. September 2009, in Kraft getreten am
-1. März 2010 (Amtsblatt 2009, S. 1807).
-35) Fassung gemäss RRB vom 20. April 2010, in Kraft getreten am
-1. Juli 2010 (Amtsblatt 2010, S. 643).
-36) Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am
-1. Juli 2010 (Amtsblatt 2010, S. 726).
-37) Aufgehoben durch RRB vom 9. November 2010, in Kraft getreten
-am 1. Januar 2011 (Amtsblatt 2010, S. 1695).
-38) Fassung gemäss RRB vom 9. November 2010, in Kraft getreten am
-1. Januar 2011 (Amtsblatt 2010, S. 1695).
-39) Eingefügt durch RRB vom 21. Dezember 2010, in Kraft getreten am
-1. Januar 2011 (Amtsblatt 2010, S. 1881).
-41) Aufgehoben durch RRB vom 21. Dezember 2010, in Kraft getreten
-am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
-42) Fassung gemäss RRB vom 6. Dezember 2011, in Kraft getreten am
-1. Januar 2012 (Amtsblatt 2011, S.1666).
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Für jede Stelle ist ein Pflichtenheft zu erlassen, das Aufgabenbereich, Kompetenzen und Verantwortung festlegt.
 
-1/2022
+###### § 10 Inkrafttreten
 
-7
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1987 in Kraft. Sie ist im Amtsblatt zu veröffentlichen[^3] und in die kantonale Gesetzessammlung aufzunehmen.
 
-172.101
+Abl. 1986, S. 435
 
-Organisationsverordnung
-43) Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am
-1. Januar 2013 (Amtsblatt 2012, S. 1817).
-44) Fassung gemäss RRB vom 3. Dezember 2013, in Kraft getreten am
-1. Januar 2014 (Amtsblatt 2013, S. 1801).
-46) Fassung gemäss RRB vom 15. Dezember 2015, in Kraft getreten
-am 1. Januar 2016 (Amtsblatt 2015, S. 1978).
-47) Aufgehoben durch RRB vom 15. Dezember 2015, in Kraft getreten
-am 1. Januar 2016 (Amtsblatt 2015, S. 1978).
-48) Fassung gemäss RRB vom 22. Dezember 2015, in Kraft getreten
-am 1. Januar 2016 (Amtsblatt 2015, S. 2015).
-49) Fassung gemäss RRB vom 23. August 2016, in Kraft getreten am
-1. Januar 2017 (Amtsblatt 2016, S. 1316).
-50) Eingefügt durch RRB vom 23. August 2016, in Kraft getreten am
-1. Januar 2017 (Amtsblatt 2016, S. 1316).
-51) Fassung gemäss RRB vom 27. September 2016, in Kraft getreten
-am 1. Januar 2017 (Amtsblatt 2016, S. 1517).
-52) Fassung gemäss RRB vom 13. Dezember 2016, in Kraft getreten
-am 1. Januar 2017 (Amtsblatt 2016, S. 2019).
-53) Eingefügt durch RRB vom 13. Dezember 2016, in Kraft getreten am
-1. Januar 2017 (Amtsblatt 2016, S. 2019).
-54) Fassung gemäss RRB vom 10. Januar 2017, in Kraft getreten am
-1. Januar 2017 (Amtsblatt 2017, S. 58).
-55) Aufgehoben durch RRB vom 10. Januar 2017, in Kraft getreten am
-1. Januar 2017 (Amtsblatt 2017, S. 58).
-56) Fassung gemäss RRB vom 14. November 2017, in Kraft getreten
-am 1. Januar 2018 (Amtsblatt 2017, S. 1814).
-57) Fassung gemäss RRB vom 19. Dezember 2017, in Kraft getreten
-am 1. Januar 2018 (Amtsblatt 2017, S. 2054).
-58) Eingefügt durch RRB vom 25. Juni 2019, in Kraft getreten am 1. Juli
-2019 (Amtsblatt 2019, S. 1067).
-59) Fassung gemäss RRB vom 25. Juni 2019, in Kraft getreten am
-1. Juli 2019 (Amtsblatt 2019, S. 1067).
-60) Aufgehoben durch RRB vom 25. Juni 2019, in Kraft getreten am
-1. Juli 2019 (Amtsblatt 2019, S. 1067).
-61) Aufgehoben durch RRB vom 6. August 2019, in Kraft getreten am
-1. August 2019 (Amtsblatt 2019, S. 1316).
-62) Aufgehoben durch RRB vom 18. August 2020, in Kraft getreten am
-1. August 2020 (Amtsblatt 2020, S. 1375).
-63) Fassung gemäss RRB vom 18. August 2020, in Kraft getreten am
-1. August 2020 (Amtsblatt 2020, S. 1375).
-64) Eingefügt durch RRB vom 15. Dezember 2020, in Kraft getreten am
-1. Januar 2021 (Amtsblatt 2020, S. 2258).
-65) Aufgehoben durch RRB vom 15. Dezember 2020, in Kraft getreten
-am 1. Januar 2021 (Amtsblatt 2020, S. 2258).
-66) Fassung gemäss RRB vom 15. Juni 2021, in Kraft getreten am
-1. August 2021 (Amtsblatt 2021, S. 1109).
+# Änderungstabelle - Nach Beschluss
 
-8
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 06.05.1986 | 01.01.1987 | Erlass | Erstfassung | Abl. 1986, S. 435 |
+| 03.01.2001 | 01.01.2001 | § 1 | totalrevidiert | Abl. 2001, S. 63 |
+| 03.01.2001 | 01.01.2001 | § 3 | totalrevidiert | Abl. 2001, S. 63 |
+| 03.01.2001 | 01.01.2001 | § 4 | totalrevidiert | Abl. 2001, S. 63 |
+| 03.01.2001 | 01.01.2001 | § 4 Abs. 1, h) | geändert | Abl. 2001, S. 63 |
+| 03.01.2001 | 01.01.2001 | § 4 Abs. 2, g) | geändert | Abl. 2001, S. 63 |
+| 03.01.2001 | 01.01.2001 | § 5 | totalrevidiert | Abl. 2001, S. 63 |
+| 03.01.2001 | 01.01.2001 | § 5a | eingefügt | Abl. 2001, S. 63 |
+| 29.05.2001 | 01.06.2001 | § 3 Abs. 2, i) | geändert | Abl. 2001, S. 855 |
+| 29.05.2001 | 01.06.2001 | § 3 Abs. 3 | geändert | Abl. 2001, S. 855 |
+| 26.03.2002 | 01.04.2002 | § 1 Abs. 1, o) | eingefügt | Abl. 2002, S. 463 |
+| 25.06.2002 | 01.07.2002 | § 5 Abs. 2, c) | aufgehoben | Abl. 2002, S. 981 |
+| 25.06.2002 | 01.07.2002 | § 5 Abs. 3, c) | eingefügt | Abl. 2002, S. 981 |
+| 14.12.2004 | 01.01.2005 | § 5 Abs. 1, e) | geändert | Abl. 2004, S. 1919 |
+| 14.12.2004 | 01.01.2005 | § 5 Abs. 2, i) | eingefügt | Abl. 2004, S. 1919 |
+| 18.01.2005 | 01.01.2005 | § 1 Abs. 1, b) | geändert | Abl. 2005, S. 115 |
+| 18.01.2005 | 01.01.2005 | § 1 Abs. 2, f) | aufgehoben | Abl. 2005, S. 115 |
+| 18.01.2005 | 01.01.2005 | § 1 Abs. 1, d) | aufgehoben | Abl. 2005, S. 619 |
+| 20.12.2005 | 01.01.2006 | § 1 Abs. 2, e) | aufgehoben | Abl. 2005, S. 1785 |
+| 20.12.2005 | 01.01.2006 | § 1 Abs. 3 | geändert | Abl. 2005, S. 1785 |
+| 19.06.2007 | 01.07.2007 | § 1 Abs. 1, p) | eingefügt | Abl. 2007, S. 901 |
+| 19.06.2007 | 01.07.2007 | § 4 Abs. 1, r) | geändert | Abl. 2007, S. 901 |
+| 10.07.2007 | 01.01.2008 | § 2 | totalrevidiert | Abl. 2007, S.1031 |
+| 10.07.2007 | 01.01.2008 | § 8 Abs. 1 | geändert | Abl. 2007, S.1031 |
+| 02.09.2008 | 01.10.2008 | § 3 Abs. 2, c) | aufgehoben | Abl. 2008, S. 1249 |
+| 23.09.2008 | 01.01.2009 | § 2 Abs. 1, o) | geändert | Abl. 2008, S. 1354 |
+| 11.11.2008 | 11.11.2008 | § 4 Abs. 3, b) | aufgehoben | Abl. 2008, S. 1662 |
+| 02.09.2009 | 01.03.2010 | § 1 Abs. 2, b) | geändert | Abl. 2009, S. 1807 |
+| 05.01.2010 | 01.04.2010 | § 5 Abs. 2, j) | eingefügt | Abl. 2010, S. 41 |
+| 05.01.2010 | 01.04.2010 | § 5 Abs. 3, d) | eingefügt | Abl. 2010, S. 41 |
+| 20.04.2010 | 01.07.2010 | § 3 Abs. 2, d) | geändert | Abl. 2010, S. 643 |
+| 11.05.2010 | 01.07.2010 | § 1 Abs. 2, c) | geändert | Abl. 2010, S. 726 |
+| 09.11.2010 | 01.01.2011 | § 5 Abs. 2, j) | aufgehoben | Abl. 2010, S. 1695 |
+| 09.11.2010 | 01.01.2011 | § 5 Abs. 3, d) | geändert | Abl. 2010, S. 1695 |
+| 21.12.2010 | 01.01.2011 | § 4 Abs. 1, u) | eingefügt | Abl. 2010, S. 1881 |
+| 21.12.2010 | 01.01.2011 | § 5 Abs. 1, f) | aufgehoben | Abl. 2010, S. 1881 |
+| 21.12.2010 | 01.01.2011 | § 5 Abs. 2, g) | aufgehoben | Abl. 2010, S. 1881 |
+| 06.12.2011 | 01.01.2012 | § 2 Abs. 2 | geändert | Abl. 2011, S.1666 |
+| 04.12.2012 | 01.01.2013 | § 4 Abs. 1, i) | geändert | Abl. 2012, S. 1817 |
+| 03.12.2013 | 01.01.2014 | § 4 Abs. 1, o) | geändert | Abl. 2013, S. 1801 |
+| 03.12.2013 | 01.01.2014 | § 4 Abs. 2, j) | geändert | Abl. 2013, S. 1801 |
+| 15.12.2015 | 01.01.2016 | § 3 Abs. 2, a) | geändert | Abl. 2015, S. 1978 |
+| 15.12.2015 | 01.01.2016 | § 3 Abs. 2, b) | aufgehoben | Abl. 2015, S. 1978 |
+| 22.12.2015 | 01.01.2016 | § 4 Abs. 2, h) | geändert | Abl. 2015, S. 2015 |
+| 22.12.2015 | 01.01.2016 | § 4 Abs. 2, k) | geändert | Abl. 2015, S. 2015 |
+| 23.08.2016 | 01.01.2017 | § 3 Abs. 2, g) | geändert | Abl. 2016, S. 1316 |
+| 23.08.2016 | 01.01.2017 | § 3 Abs. 2, j) | eingefügt | Abl. 2016, S. 1316 |
+| 27.09.2016 | 01.01.2017 | § 1 Abs. 1, q) | eingefügt | Abl. 2016, S. 1517 |
+| 13.12.2016 | 01.01.2017 | § 5 Abs. 1, j) | geändert | Abl. 2016, S. 2019 |
+| 13.12.2016 | 01.01.2017 | § 5 Abs. 3, e) | eingefügt | Abl. 2016, S. 2019 |
+| 10.01.2017 | 01.01.2017 | § 2 Abs. 1, q) | geändert | Abl. 2017, S. 58 |
+| 10.01.2017 | 01.01.2017 | § 3 Abs. 1, m) | aufgehoben | Abl. 2017, S. 58 |
+| 19.12.2017 | 01.01.2018 | § 1 Abs. 2, a) | geändert | Abl. 2017, S. 2054 |
+| 19.12.2017 | 01.01.2018 | § 1 Abs. 2, d) | geändert | Abl. 2017, S. 2054 |
+| 19.12.2017 | 01.01.2018 | § 3 Abs. 2, e) | geändert | Abl. 2017, S. 2054 |
+| 25.06.2019 | 01.07.2019 | § 1 Abs. 1, r) | eingefügt | Abl. 2019, S. 1067 |
+| 25.06.2019 | 01.07.2019 | § 1 Abs. 2, i) | eingefügt | Abl. 2019, S. 1067 |
+| 25.06.2019 | 01.07.2019 | § 5 Abs. 1, g) | geändert | Abl. 2019, S. 1067 |
+| 25.06.2019 | 01.07.2019 | § 5 Abs. 1, i) | geändert | Abl. 2019, S. 1067 |
+| 25.06.2019 | 01.07.2019 | § 5 Abs. 1, l) | aufgehoben | Abl. 2019, S. 1067 |
+| 25.06.2019 | 01.07.2019 | § 5 Abs. 2, h) | geändert | Abl. 2019, S. 1067 |
+| 25.06.2019 | 01.07.2019 | § 5 Abs. 3, d) | aufgehoben | Abl. 2019, S. 1067 |
+| 06.08.2019 | 01.08.2019 | § 3 Abs. 3, b) | aufgehoben | Abl. 2019, S. 1316 |
+| 18.08.2020 | 01.08.2020 | § 2 Abs. 2, f) | aufgehoben | Abl. 2020, S. 1375 |
+| 18.08.2020 | 01.08.2020 | § 2 Abs. 3 | geändert | Abl. 2020, S. 1375 |
+| 15.12.2020 | 01.01.2021 | § 4 Abs. 3, f) | eingefügt | Abl. 2020, S. 2258 |
+| 15.12.2020 | 01.01.2021 | § 5 Abs. 3, a) | aufgehoben | Abl. 2020, S. 2258 |
+| 15.06.2021 | 01.08.2021 | § 2 Abs. 2, c) | geändert | Abl. 2021, S. 1109 |
+| 29.03.2022 | 01.04.2022 | § 4 Abs. 1, g) | geändert | Abl. 2022, S. 619 |
+| 13.02.2024 | 01.03.2024 | § 2 Abs. 2, a) | geändert | Abl. 16.02.2024, S. 11 |
+| 13.02.2024 | 01.03.2024 | § 2 Abs. 2, g) | geändert | Abl. 16.02.2024, S. 11 |
 
-Schaffhauser Rechtsbuch 1997
+# Änderungstabelle - Nach Artikel
 
-Organisationsverordnung
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.05.1986 | 01.01.1987 | Erstfassung | Abl. 1986, S. 435 |
+| § 1 | 03.01.2001 | 01.01.2001 | totalrevidiert | Abl. 2001, S. 63 |
+| § 1 Abs. 1, b) | 18.01.2005 | 01.01.2005 | geändert | Abl. 2005, S. 115 |
+| § 1 Abs. 1, d) | 18.01.2005 | 01.01.2005 | aufgehoben | Abl. 2005, S. 619 |
+| § 1 Abs. 1, o) | 26.03.2002 | 01.04.2002 | eingefügt | Abl. 2002, S. 463 |
+| § 1 Abs. 1, p) | 19.06.2007 | 01.07.2007 | eingefügt | Abl. 2007, S. 901 |
+| § 1 Abs. 1, q) | 27.09.2016 | 01.01.2017 | eingefügt | Abl. 2016, S. 1517 |
+| § 1 Abs. 1, r) | 25.06.2019 | 01.07.2019 | eingefügt | Abl. 2019, S. 1067 |
+| § 1 Abs. 2, a) | 19.12.2017 | 01.01.2018 | geändert | Abl. 2017, S. 2054 |
+| § 1 Abs. 2, b) | 02.09.2009 | 01.03.2010 | geändert | Abl. 2009, S. 1807 |
+| § 1 Abs. 2, c) | 11.05.2010 | 01.07.2010 | geändert | Abl. 2010, S. 726 |
+| § 1 Abs. 2, d) | 19.12.2017 | 01.01.2018 | geändert | Abl. 2017, S. 2054 |
+| § 1 Abs. 2, e) | 20.12.2005 | 01.01.2006 | aufgehoben | Abl. 2005, S. 1785 |
+| § 1 Abs. 2, f) | 18.01.2005 | 01.01.2005 | aufgehoben | Abl. 2005, S. 115 |
+| § 1 Abs. 2, i) | 25.06.2019 | 01.07.2019 | eingefügt | Abl. 2019, S. 1067 |
+| § 1 Abs. 3 | 20.12.2005 | 01.01.2006 | geändert | Abl. 2005, S. 1785 |
+| § 2 | 10.07.2007 | 01.01.2008 | totalrevidiert | Abl. 2007, S.1031 |
+| § 2 Abs. 1, o) | 23.09.2008 | 01.01.2009 | geändert | Abl. 2008, S. 1354 |
+| § 2 Abs. 1, q) | 10.01.2017 | 01.01.2017 | geändert | Abl. 2017, S. 58 |
+| § 2 Abs. 2 | 06.12.2011 | 01.01.2012 | geändert | Abl. 2011, S.1666 |
+| § 2 Abs. 2, a) | 13.02.2024 | 01.03.2024 | geändert | Abl. 16.02.2024, S. 11 |
+| § 2 Abs. 2, c) | 15.06.2021 | 01.08.2021 | geändert | Abl. 2021, S. 1109 |
+| § 2 Abs. 2, f) | 18.08.2020 | 01.08.2020 | aufgehoben | Abl. 2020, S. 1375 |
+| § 2 Abs. 2, g) | 13.02.2024 | 01.03.2024 | geändert | Abl. 16.02.2024, S. 11 |
+| § 2 Abs. 3 | 18.08.2020 | 01.08.2020 | geändert | Abl. 2020, S. 1375 |
+| § 3 | 03.01.2001 | 01.01.2001 | totalrevidiert | Abl. 2001, S. 63 |
+| § 3 Abs. 1, m) | 10.01.2017 | 01.01.2017 | aufgehoben | Abl. 2017, S. 58 |
+| § 3 Abs. 2, a) | 15.12.2015 | 01.01.2016 | geändert | Abl. 2015, S. 1978 |
+| § 3 Abs. 2, b) | 15.12.2015 | 01.01.2016 | aufgehoben | Abl. 2015, S. 1978 |
+| § 3 Abs. 2, c) | 02.09.2008 | 01.10.2008 | aufgehoben | Abl. 2008, S. 1249 |
+| § 3 Abs. 2, d) | 20.04.2010 | 01.07.2010 | geändert | Abl. 2010, S. 643 |
+| § 3 Abs. 2, e) | 19.12.2017 | 01.01.2018 | geändert | Abl. 2017, S. 2054 |
+| § 3 Abs. 2, g) | 23.08.2016 | 01.01.2017 | geändert | Abl. 2016, S. 1316 |
+| § 3 Abs. 2, i) | 29.05.2001 | 01.06.2001 | geändert | Abl. 2001, S. 855 |
+| § 3 Abs. 2, j) | 23.08.2016 | 01.01.2017 | eingefügt | Abl. 2016, S. 1316 |
+| § 3 Abs. 3 | 29.05.2001 | 01.06.2001 | geändert | Abl. 2001, S. 855 |
+| § 3 Abs. 3, b) | 06.08.2019 | 01.08.2019 | aufgehoben | Abl. 2019, S. 1316 |
+| § 4 | 03.01.2001 | 01.01.2001 | totalrevidiert | Abl. 2001, S. 63 |
+| § 4 Abs. 1, g) | 29.03.2022 | 01.04.2022 | geändert | Abl. 2022, S. 619 |
+| § 4 Abs. 1, h) | 03.01.2001 | 01.01.2001 | geändert | Abl. 2001, S. 63 |
+| § 4 Abs. 1, i) | 04.12.2012 | 01.01.2013 | geändert | Abl. 2012, S. 1817 |
+| § 4 Abs. 1, o) | 03.12.2013 | 01.01.2014 | geändert | Abl. 2013, S. 1801 |
+| § 4 Abs. 1, r) | 19.06.2007 | 01.07.2007 | geändert | Abl. 2007, S. 901 |
+| § 4 Abs. 1, u) | 21.12.2010 | 01.01.2011 | eingefügt | Abl. 2010, S. 1881 |
+| § 4 Abs. 2, g) | 03.01.2001 | 01.01.2001 | geändert | Abl. 2001, S. 63 |
+| § 4 Abs. 2, h) | 22.12.2015 | 01.01.2016 | geändert | Abl. 2015, S. 2015 |
+| § 4 Abs. 2, j) | 03.12.2013 | 01.01.2014 | geändert | Abl. 2013, S. 1801 |
+| § 4 Abs. 2, k) | 22.12.2015 | 01.01.2016 | geändert | Abl. 2015, S. 2015 |
+| § 4 Abs. 3, b) | 11.11.2008 | 11.11.2008 | aufgehoben | Abl. 2008, S. 1662 |
+| § 4 Abs. 3, f) | 15.12.2020 | 01.01.2021 | eingefügt | Abl. 2020, S. 2258 |
+| § 5 | 03.01.2001 | 01.01.2001 | totalrevidiert | Abl. 2001, S. 63 |
+| § 5 Abs. 1, e) | 14.12.2004 | 01.01.2005 | geändert | Abl. 2004, S. 1919 |
+| § 5 Abs. 1, f) | 21.12.2010 | 01.01.2011 | aufgehoben | Abl. 2010, S. 1881 |
+| § 5 Abs. 1, g) | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1067 |
+| § 5 Abs. 1, i) | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1067 |
+| § 5 Abs. 1, j) | 13.12.2016 | 01.01.2017 | geändert | Abl. 2016, S. 2019 |
+| § 5 Abs. 1, l) | 25.06.2019 | 01.07.2019 | aufgehoben | Abl. 2019, S. 1067 |
+| § 5 Abs. 2, c) | 25.06.2002 | 01.07.2002 | aufgehoben | Abl. 2002, S. 981 |
+| § 5 Abs. 2, g) | 21.12.2010 | 01.01.2011 | aufgehoben | Abl. 2010, S. 1881 |
+| § 5 Abs. 2, h) | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1067 |
+| § 5 Abs. 2, i) | 14.12.2004 | 01.01.2005 | eingefügt | Abl. 2004, S. 1919 |
+| § 5 Abs. 2, j) | 05.01.2010 | 01.04.2010 | eingefügt | Abl. 2010, S. 41 |
+| § 5 Abs. 2, j) | 09.11.2010 | 01.01.2011 | aufgehoben | Abl. 2010, S. 1695 |
+| § 5 Abs. 3, a) | 15.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S. 2258 |
+| § 5 Abs. 3, c) | 25.06.2002 | 01.07.2002 | eingefügt | Abl. 2002, S. 981 |
+| § 5 Abs. 3, d) | 05.01.2010 | 01.04.2010 | eingefügt | Abl. 2010, S. 41 |
+| § 5 Abs. 3, d) | 09.11.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1695 |
+| § 5 Abs. 3, d) | 25.06.2019 | 01.07.2019 | aufgehoben | Abl. 2019, S. 1067 |
+| § 5 Abs. 3, e) | 13.12.2016 | 01.01.2017 | eingefügt | Abl. 2016, S. 2019 |
+| § 5a | 03.01.2001 | 01.01.2001 | eingefügt | Abl. 2001, S. 63 |
+| § 8 Abs. 1 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S.1031 |
 
-172.101
-
-67) Fassung gemäss RRB vom 29. März 2022, in Kraft getreten am
-1. April 2022 (Amtsblatt 2022, S. 619).
-
-Schaffhauser Rechtsbuch 1997
-
-1/2023
-
-9
+[^1]: SHR 101.000.
+[^2]: SHR 172.100.
+[^3]: Amtsblatt 1986, S. 435.
