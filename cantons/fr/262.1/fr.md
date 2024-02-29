@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "262.1"
 title: "Gesetz über die Beglaubigung von Unterschriften"
 lang: "fr"
-version: "2006-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/262.1/versions/5149/show_as_json"
+version: "2024-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/262.1/versions/8480/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5761"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi sur la légalisation des signatures
 
-du 17.11.2005 (version entrée en vigueur le 01.01.2006)
+du 17.11.2005 (version entrée en vigueur le 01.03.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -25,7 +25,7 @@ Décrète:
 
 ###### Art. 1
 
-<sup>1</sup> Les légalisations des signatures apposées sur les actes sous seing privé sont délivrées par les notaires, conformément à la loi sur le notariat.
+<sup>1</sup> Les légalisations des signatures apposées sur les actes sous seing privé sont délivrées par les notaires, conformément à la loi sur le notariat[^1]. Demeure réservée la compétence des ingénieur-e-s géomètres officiels de légaliser certaines signatures aux conditions et dans les cas prévus par la loi sur la géoinformation[^2].
 
 <sup>2</sup> Le Conseil d'Etat peut également habiliter les préfectures ainsi que les communes qui remplissent les conditions à légaliser ces signatures.
 
@@ -37,9 +37,9 @@ Décrète:
 
 <sup>1</sup> Sont réservées les dispositions particulières:
 
-- a) de la convention de La Haye du 5 octobre 1961 supprimant l'exigence de la légalisation des actes publics étrangers;
-- b) de l'ordonnance fédérale sur l'état civil;
-- c) de l'ordonnance fédérale sur le registre du commerce et de la législation cantonale applicable en la matière.
+- a) de la convention de La Haye du 5 octobre 1961 supprimant l'exigence de la légalisation des actes publics étrangers[^3];
+- b) de l'ordonnance fédérale sur l'état civil[^4];
+- c) de l'ordonnance fédérale sur le registre du commerce[^5] et de la législation cantonale applicable en la matière.
 
 ###### Art. 4
 
@@ -62,9 +62,17 @@ Décrète:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 17.11.2005 | Acte | acte de base | 01.01.2006 | 2005_120 |
+| 24.11.2023 | Art. 1 al. 1 | modifié | 01.03.2024 | 2023_113 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 17.11.2005 | 01.01.2006 | 2005_120 |
+| Art. 1 al. 1 | modifié | 24.11.2023 | 01.03.2024 | 2023_113 |
+
+[^1]: RSF 261.1
+[^2]: RSF 214.7.1
+[^3]: RS 0.172.030.4
+[^4]: RS 211.112.2
+[^5]: RS 221.411
