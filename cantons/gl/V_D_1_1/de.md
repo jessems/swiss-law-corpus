@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V D/1/1"
 title: "Gesetz über die Kantonale Sachversicherung Glarus"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20D/1/1/versions/2358/show_as_json"
+version: "2024-03-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20D/1/1/versions/2474/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7587"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Kantonale Sachversicherung Glarus
 
 (Sachversicherungsgesetz, SachVG)
 
-Vom 02.05.2010 (Stand 01.01.2023)
+Vom 02.05.2010 (Stand 01.03.2024)
 
 Die Landsgemeinde,
 
@@ -46,6 +46,10 @@ beschliesst:
 ###### Art. 3 Beteiligungen und Zusammenarbeit
 
 <sup>1</sup> Die Glarnersach kann im Rahmen ihrer Aufgaben alle Geschäfte tätigen, die ihrer Entwicklung dienen. Insbesondere kann sie Verbindungen mit anderen Institutionen eingehen, Rückversicherungsverträge abschliessen und sich an Schadenpools beteiligen.
+
+###### Art. 3a \* Öffentliches Beschaffungswesen
+
+<sup>1</sup> Die Glarnersach ist für Anlageinvestitionen dem öffentlichen Beschaffungswesen nicht unterstellt.
 
 # 2. Organisation
 
@@ -627,6 +631,7 @@ SBE XI/7 441
 | 05.09.2021 | 01.01.2023 | Art. 17a | eingefügt | SBE 2022 47 |
 | 01.05.2022 | 01.01.2023 | Titel 2.4. | geändert | SBE 2022 30 |
 | 01.05.2022 | 01.01.2023 | Art. 11 Abs. 1a | eingefügt | SBE 2022 30 |
+| 07.05.2023 | 01.03.2024 | Art. 3a | eingefügt | SBE 2024 03 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -634,6 +639,7 @@ SBE XI/7 441
 |---|---|---|---|---|
 | Erlass | 02.05.2010 | 01.01.2011 | Erstfassung | SBE XI/7 441 |
 | Art. 2 Abs. 1, d. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 3a | 07.05.2023 | 01.03.2024 | eingefügt | SBE 2024 03 |
 | Titel 2.4. | 01.05.2022 | 01.01.2023 | geändert | SBE 2022 30 |
 | Art. 11 Abs. 1a | 01.05.2022 | 01.01.2023 | eingefügt | SBE 2022 30 |
 | Art. 17a | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 47 |
