@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.4"
 title: "Règlement relatif aux obligations attachées à certaines fonctions de l'administration cantonale"
 lang: "fr"
-version: "2022-09-01"
-source: "https://www.lexfind.ch/tolv/222655/fr"
+version: "2024-03-01"
+source: "https://www.lexfind.ch/tolv/238488/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10177"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ relatif aux obligations attachées à certaines fonctions de
 l'administration cantonale
 
 Etat au
-1er septembre 2022
+1er mars 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19951);
@@ -162,7 +162,7 @@ Le port de l'uniforme est en principe obligatoire en service.
 2
 
 Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018
-Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1er juin 2018
+Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018
 Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018
 Abrogés par A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1er juin 2018
 
@@ -241,18 +241,10 @@ Vice-chancelier-ère
 Huissier-ère
 Huissier-èreréceptionniste
 
-DÉPARTEMENT DES FINANCES ET DE LA SANTÉ
+DÉPARTEMENT DE LA SANTÉ, DES RÉGIONS ET DES SPORTS
 Secrétariat général
 Chef-fe de l'office
 d'organisation
-
-Service financier
-Chef-fe de l’office du
-recouvrement
-
-Service des
-contributions
-Chef-fe de service
 
 Service de la santé
 publique
@@ -266,14 +258,21 @@ Service des
 bâtiments
 Chef-fe de service
 Concierge responsable
+Concierge itinérant-e
+Concierge
+Aide-concierge
+
+Service des
+communes
+Chef-fe de service
 
 10)
 
 La désignation des départements a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat
+départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
+mars 2024
 11) Teneur selon A du 22 juin 2020 (FO 2020 N° 26) avec effet au 1 er juillet 2020, A du 29 mars
 2021 (FO 2021 N° 13) avec effet rétroactif au 1 er février 2021 et A du 24 août 2022 (FO 2022
 N° 35) avec effet au 1er septembre 2022
@@ -314,14 +313,6 @@ libre du
 temps de
 travail12
 
-Concierge itinérant-e
-Concierge
-Aide-concierge
-
-Service des
-communes
-Chef-fe de service
-
 DÉPARTEMENT DE L’ECONOMIE, DE LA SÉCURITÉ ET DE LA
 CULTURE
 Service
@@ -361,6 +352,13 @@ Chef-fe de Police
 secours
 Chef-fe de la Police de
 la circulation
+Chef-fe de l’État-Major
+opérationnel
+Ensemble du
+personnel du service
+
+Service de
+l'économie
 
 5
 
@@ -371,13 +369,29 @@ de la
 nationalité
 suisse
 
-Chef-fe de l’État-Major
-opérationnel
-Ensemble du
-personnel du service
+Prestation
+de
+serment
 
-Service de
-l'économie
+Domicile
+dans le
+canton
+
+Domicile
+à
+proximité
+du lieu
+de travail
+
+Certificat
+médical
+
+Fonction
+physiquement
+éprouvante
+
+Uniforme
+
 Chef-fe de service
 
 Chef-fe de service
@@ -415,31 +429,13 @@ poursuites et des
 faillites
 Chef-fe de l’office des
 faillites, préposé-e
+Chef-fe de l’office des
+poursuites, préposé-e
+
+DÉPARTEMENT DE LA FORMATION, DES FINANCES ET DE LA
+DIGITALISATION
 
 6
-
-Prestation
-de
-serment
-
-Domicile
-dans le
-canton
-
-Domicile
-à
-proximité
-du lieu
-de travail
-
-Certificat
-médical
-
-Fonction
-physiquement
-éprouvante
-
-Uniforme
 
 Gestion
 libre du
@@ -480,11 +476,6 @@ libre du
 temps de
 travail12
 
-Chef-fe de l’office des
-poursuites, préposé-e
-
-DÉPARTEMENT DE LA FORMATION, DE LA DIGITALISATION ET
-DE DES SPORTS
 Secrétariat général
 Délégué-e à la
 digitalisation
@@ -504,6 +495,14 @@ Chef-fe de l'office
 cantonal de
 l'orientation scolaire et
 professionnelle
+
+Service financier
+Chef-fe de l’office du
+recouvrement
+
+Service des
+contributions
+Chef-fe de service
 
 Service
 informatique de
