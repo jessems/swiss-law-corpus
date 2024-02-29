@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/812"
 title: "Verordnung vom 21. November 2012 über die anerkannten Standards zur Rechnungslegung (VASR)"
 short: "VASR"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/812/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2012-812-20200101-de-xml-5.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/812/20240301/de/xml/fedlex-data-admin-ch-eli-cc-2012-812-20240301-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die anerkannten Standards zur Rechnungslegung
 
 (VASR)
 
-vom 21. November 2012 (Stand am 1. Januar 2020)
+vom 21. November 2012 (Stand am 1. März 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -42,7 +42,7 @@ Für Unternehmen, die der Pflicht zur Buchführung und Rechnungslegung gemäss A
 
 <sup>1</sup> Für Banken gemäss Bankengesetz vom 8. November 1934 und für Wertpapierhäuser gemäss Finanzinstitutsgesetz vom 15. Juni 2018 sind die Rechnungslegungsvorschriften der Eidgenössischen Finanzmarktaufsicht (FINMA) für Banken und Wertpapierhäuser (Art. 25–42 der Bankenverordnung vom 30. April 2014[^10]) einem anerkannten Standard zur Rechnungslegung gleichgestellt.[^11]
 
-<sup>2</sup> Für kollektive Kapitalanlagen gemäss dem Kollektivanlagengesetz vom 23. Juni 2006[^12] (KAG) sind die Rechnungslegungsvorschriften der FINMA für kollektive Kapitalanlagen (Art. 91 KAG) einem anerkannten Standard zur Rechnungslegung gleichgestellt.
+<sup>2</sup> Für kollektive Kapitalanlagen gemäss dem Kollektivanlagengesetz vom 23. Juni 2006[^12] (KAG) sind die Rechnungslegungsvorschriften des Bundesrates und der FINMA für kollektive Kapitalanlagen (Art. 91 und 118*i* Abs. 6 KAG) einem anerkannten Standard zur Rechnungslegung gleichgestellt.[^13]
 
 ###### Art. 3 Änderung bisherigen Rechts
 
@@ -58,7 +58,7 @@ Anhang
 
 # Änderung bisherigen Rechts
 
-…[^13]
+…[^14]
 
 [^1]: SR 220
 [^2]: SR 952.0
@@ -72,4 +72,5 @@ Anhang
 [^10]: SR 952.01
 [^11]: Fassung gemäss Anhang 1 Ziff. II 2 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
 [^12]: SR 951.31
-[^13]: Die Änderung kann unter AS 2012 6709 konsultiert werden.
+[^13]: Fassung gemäss Anhang Ziff. 3 der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
+[^14]: Die Änderung kann unter AS 2012 6709 konsultiert werden.

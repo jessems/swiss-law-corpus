@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/812"
 title: "Ordonnance du 21 novembre 2012 sur les normes comptables reconnues (ONCR)"
 short: "ONCR"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/812/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-812-20200101-fr-xml-5.xml"
+version: "2024-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/812/20240301/fr/xml/fedlex-data-admin-ch-eli-cc-2012-812-20240301-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les normes comptables reconnues
 
 (ONCR)
 
-du 21 novembre 2012 (État le 1<sup>er</sup> janvier 2020)
+du 21 novembre 2012 (État le 1<sup>er</sup> mars 2024)
 
 Le Conseil fédéral suisse,
 
@@ -42,7 +42,7 @@ Les normes comptables ci-après sont réputées reconnues pour les entreprises q
 
 <sup>1</sup> Les prescriptions de l’Autorité fédérale de surveillance des marchés financiers (FINMA) en matière d’établissement des comptes pour les banques et les maisons de titres (art. 25 à 42 de l’ordonnance du 30 avril 2014 sur les banques[^10]) équivalent à une norme comptable reconnue pour les banques au sens de la loi du 8 novembre 1934 sur les banques et pour les maisons de titres au sens de la loi fédérale du 15 juin 2018 sur les établissements financiers.[^11]
 
-<sup>2</sup> Les prescriptions de la FINMA en matière de placements collectifs de capitaux (art. 91 LPCC) équivalent à une norme comptable reconnue pour les placements collectifs de capitaux au sens de la loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux (LPCC)[^12].
+<sup>2</sup> Les prescriptions du Conseil fédéral et de la FINMA en matière de placements collectifs de capitaux (art. 91 et 118*i*, al. 6 de la loi du 23 juin 2006 sur les placements collectifs [LPCC][^12]) équivalent à une norme comptable reconnue pour les placements collectifs de capitaux au sens de la LPCC.[^13]
 
 ###### Art. 3 Modification du droit en vigueur
 
@@ -58,7 +58,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-...[^13]
+...[^14]
 
 [^1]: RS 220
 [^2]: RS 952.0
@@ -68,8 +68,9 @@ Annexe
 [^6]: www.ifrs.org
 [^7]: www.fer.ch
 [^8]: www.fasb.org
-[^9]: www.ifac.org/public-sector
+[^9]: www.ipsasb.org
 [^10]: RS 952.01
 [^11]: Nouvelle teneur selon l’annexe 1 ch. II 2 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
 [^12]: RS 951.31
-[^13]: La mod. peut être consultée au RO 2012 6709.
+[^13]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^14]: La mod. peut être consultée au RO 2012 6709.
