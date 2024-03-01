@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "731.150.207"
 title: "Bebauungsplan 207: Basel Gesamtrevision des Zonenplans der Stadt Basel"
 lang: "de"
-version: "2014-03-02"
-source: "https://www.lexfind.ch/tolv/263769/de"
+version: "2024-03-02"
+source: "https://www.lexfind.ch/tolv/263731/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35758"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Bebauungspläne und spezielle Bauvorschriften
 
 Bebauungsplan 207: Basel Gesamtrevision des Zonenplans der Stadt Basel
 (BP 207)
-Vom 15. Januar 2014 (Stand 2. März 2014)
+Vom 15. Januar 2014 (Stand 2. März 2024)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf §§ 101 und 105 des Bau- und Planungsgesetzes vom 17. November 1999 1), § 8 des Gesetzes über den Natur- und Landschaftsschutz vom 25. Januar 1995 2) und § 11 des Umweltschutzgesetzes Basel-Stadt vom 13. März 1991 3) sowie nach Einsichtnahme in den Ratschlag des Regierungsrats Nr. 12.0740.01 vom 15. Mai 2012 und in den Minderheitsbericht der Bau- und Raumplanungskommission Nr. 12.0740.02 vom 16. Dezember 2013, beschliesst:
 Für den Text des Bebauungsplans siehe Anhang.
@@ -47,7 +47,7 @@ Fundstelle
 
 15.01.2014
 
-02.03.2014
+02.03.2024
 
 Erlass
 
@@ -76,7 +76,7 @@ Erlass
 
 15.01.2014
 
-02.03.2014
+02.03.2024
 
 Erstfassung
 
