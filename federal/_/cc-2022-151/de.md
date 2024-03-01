@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Verordnung vom 4. März 2022 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20240301/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20240301-de-xml-4.xml"
+version: "2024-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20240302/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20240302-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen im Zusammenhang <br>mit der Situation in der Ukraine
 
-vom 4. März 2022 (Stand am 1. März 2024)
+vom 4. März 2022 (Stand am 2. März 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -814,7 +814,9 @@ Personen und Einrichtungen, die gewerbsmässig Dienstleistungen im Zusammenhang 
 - b. in der Russischen Föderation ansässige natürliche Personen;
 - c. in der Russischen Föderation niedergelassene juristische Personen, Unternehmen oder Organisationen.[^177]
 
-<sup>3</sup> Die Verbote nach den Absätzen 1–2<sup>bis</sup>gelten nicht für Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaats oder des Vereinigten Königreichs und natürliche Personen, die über einen befristeten oder unbefristeten Aufenthaltstitel der Schweiz, eines EWR-Mitgliedstaats oder des Vereinigten Königreichs verfügen.[^178]
+<sup>2bis</sup> Russischen Staatsangehörigen oder in der Russischen Föderation ansässigen natürlichen Personen ist es verboten, direktes oder indirektes Eigentum an einer nach dem Recht der Schweiz oder eines Mitgliedstaats des EWR gegründeten oder eingetragenen juristischen Person, Organisation oder Einrichtung, die die in Absatz 2 genannten Dienstleistungen erbringt, zu erwerben, die juristische Person, Organisation oder Einrichtung direkt oder indirekt neu zu kontrollieren oder eine neue Funktion in ihren Leitungsgremien auszuüben.[^178]
+
+<sup>3</sup> Die Verbote nach den Absätzen 1–2<sup>bis</sup>gelten nicht für Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaats oder des Vereinigten Königreichs und natürliche Personen, die über einen befristeten oder unbefristeten Aufenthaltstitel der Schweiz, eines EWR-Mitgliedstaats oder des Vereinigten Königreichs verfügen.[^179]
 
 <sup>4</sup>
 
@@ -823,30 +825,30 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD
 - a. zur Vermeidung von Härtefällen;
 - b. zu humanitären Zwecken oder zu Evakuierungszwecken;
 - c. für zivilgesellschaftliche Aktivitäten, welche die Demokratie, die Menschenrechte oder die Rechtsstaatlichkeit in der Russischen Föderation unmittelbar fördern;
-- c<sup>bis</sup>.[^179] zur Bezahlung von Gebühren oder Kosten für die routinemässige Verwahrung oder Verwaltung eingefrorener Gelder oder wirtschaftlicher Ressourcen;
+- c<sup>bis</sup>.[^180] zur Bezahlung von Gebühren oder Kosten für die routinemässige Verwahrung oder Verwaltung eingefrorener Gelder oder wirtschaftlicher Ressourcen;
 - d. zur Erfüllung amtlicher Tätigkeiten diplomatischer oder konsularischer Vertretungen oder internationaler Organisationen;
 - e. zur Wahrung schweizerischer Interessen;
-- f.[^180] für den nicht verbotenen grenzüberschreitenden Handel mit Gütern und Dienstleistungen zwischen der Schweiz und der Russischen Föderation, der Schweiz und dem EWR oder dem EWR und der Russischen Föderation.
+- f.[^181] für den nicht verbotenen grenzüberschreitenden Handel mit Gütern und Dienstleistungen zwischen der Schweiz und der Russischen Föderation, der Schweiz und dem EWR oder dem EWR und der Russischen Föderation.
 
-###### Art. 21[^181] Meldepflicht für bestehende Einlagen
+###### Art. 21[^182] Meldepflicht für bestehende Einlagen
 
 Personen und Einrichtungen, die gewerbsmässig Einlagen entgegennehmen und Kredite gewähren, sind verpflichtet, dem SECO bis zum 3. Juni 2022 eine Liste der 100 000 Franken übersteigenden Einlagen von russischen Staatsangehörigen, in der Russischen Föderation ansässigen natürlichen Personen und in der Russischen Föderation niedergelassenen Banken, Unternehmen oder Organisationen zu übermitteln. Sie legen dem SECO alle zwölf Monate aktuelle Informationen über die Höhe dieser Einlagen vor.
 
 ###### Art. 22 Verbot der Erbringung von gewissen Dienstleistungen für Zentralverwahrer
 
-<sup>1</sup> Zentralverwahrern ist es verboten, ihre Dienstleistungen für Effekten zu erbringen, die nach dem 12. April 2022 an russische Staatsangehörige, in der Russischen Föderation ansässige natürliche Personen oder in der Russischen Föderation niedergelassene Banken, Unternehmen oder Organisationen ausgegeben wurden.[^182]
+<sup>1</sup> Zentralverwahrern ist es verboten, ihre Dienstleistungen für Effekten zu erbringen, die nach dem 12. April 2022 an russische Staatsangehörige, in der Russischen Föderation ansässige natürliche Personen oder in der Russischen Föderation niedergelassene Banken, Unternehmen oder Organisationen ausgegeben wurden.[^183]
 
-<sup>2</sup> Dieses Verbot gilt nicht für Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaats oder des Vereinigten Königreichs und natürliche Personen, die über einen befristeten oder unbefristeten Aufenthaltstitel der Schweiz, eines EWR-Mitgliedstaats oder des Vereinigten Königreichs verfügen.[^183]
+<sup>2</sup> Dieses Verbot gilt nicht für Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaats oder des Vereinigten Königreichs und natürliche Personen, die über einen befristeten oder unbefristeten Aufenthaltstitel der Schweiz, eines EWR-Mitgliedstaats oder des Vereinigten Königreichs verfügen.[^184]
 
-###### Art. 23 Verbot des Verkaufs von Effekten[^184]
+###### Art. 23 Verbot des Verkaufs von Effekten[^185]
 
-<sup>1</sup> Der Verkauf von auf Schweizerfranken oder auf eine amtliche Währung eines Mitgliedstaates der Europäischen Union lautenden Effekten, die nach dem 12. April 2022 ausgegeben wurden, von auf eine andere Währung lautenden Effekten, die nach dem 6. August 2023 ausgegeben wurden, oder von Anteilen an kollektiven Kapitalanlagen, die in diesen Effekten investiert sind, an russische Staatsangehörige, in der Russischen Föderation ansässige natürliche Personen oder an in der Russischen Föderation niedergelassene Banken, Unternehmen oder Organisationen ist verboten.[^185]
+<sup>1</sup> Der Verkauf von auf Schweizerfranken oder auf eine amtliche Währung eines Mitgliedstaates der Europäischen Union lautenden Effekten, die nach dem 12. April 2022 ausgegeben wurden, von auf eine andere Währung lautenden Effekten, die nach dem 6. August 2023 ausgegeben wurden, oder von Anteilen an kollektiven Kapitalanlagen, die in diesen Effekten investiert sind, an russische Staatsangehörige, in der Russischen Föderation ansässige natürliche Personen oder an in der Russischen Föderation niedergelassene Banken, Unternehmen oder Organisationen ist verboten.[^186]
 
-<sup>2</sup> Dieses Verbot gilt nicht für Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaats oder des Vereinigten Königreichs und natürliche Personen, die über einen befristeten oder unbefristeten Aufenthaltstitel der Schweiz, eines EWR-Mitgliedstaats oder des Vereinigten Königreichs verfügen.[^186]
+<sup>2</sup> Dieses Verbot gilt nicht für Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaats oder des Vereinigten Königreichs und natürliche Personen, die über einen befristeten oder unbefristeten Aufenthaltstitel der Schweiz, eines EWR-Mitgliedstaats oder des Vereinigten Königreichs verfügen.[^187]
 
-###### Art. 24[^187] Verbot von Transaktionen mit der Zentralbank der Russischen Föderation
+###### Art. 24[^188] Verbot von Transaktionen mit der Zentralbank der Russischen Föderation
 
-<sup>1</sup> Transaktionen im Zusammenhang mit der Verwaltung von Reserven und Vermögenswerten der Zentralbank der Russischen Föderation sind verboten; dies schliesst Transaktionen mit Banken, Unternehmen und Organisationen ein, die im Namen oder auf Anweisung der Zentralbank der Russischen Föderation handeln, wie der russische Staatsfonds *National Wealth Fund*.[^188]
+<sup>1</sup> Transaktionen im Zusammenhang mit der Verwaltung von Reserven und Vermögenswerten der Zentralbank der Russischen Föderation sind verboten; dies schliesst Transaktionen mit Banken, Unternehmen und Organisationen ein, die im Namen oder auf Anweisung der Zentralbank der Russischen Föderation handeln, wie der russische Staatsfonds *National Wealth Fund*.[^189]
 
 <sup>2</sup>
 
@@ -860,18 +862,18 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD
 Personen, Organisationen und Einrichtungen, die Reserven und Vermögenswerte nach Absatz 1 halten, kontrollieren oder davon Gegenpartei sind, namentlich die Schweizerische Nationalbank, Unternehmen der Finanzbranche, Versicherungs- und Rückversicherungsunternehmen, Zentralverwahrer und zentrale Gegenparteien, müssen dies dem SECO melden:
 
 - a. bis zum 12. April 2023 und anschliessend quartalsweise; und
-- b. unverzüglich, nachdem sie festgestellt haben, dass es bei den genannten Reserven und Vermögenswerten nach Absatz 1 zu einem aussergewöhnlichen und unvorhergesehenen Verlust oder Schaden gekommen ist.[^189]
+- b. unverzüglich, nachdem sie festgestellt haben, dass es bei den genannten Reserven und Vermögenswerten nach Absatz 1 zu einem aussergewöhnlichen und unvorhergesehenen Verlust oder Schaden gekommen ist.[^190]
 
-<sup>4</sup> Die Meldungen müssen die Namen der Personen, Organisationen und Einrichtungen gemäss Absatz 3 sowie Angaben zur Art und zum Wert der betreffenden Gelder und wirtschaftlichen Ressourcen enthalten.[^190]
+<sup>4</sup> Die Meldungen müssen die Namen der Personen, Organisationen und Einrichtungen gemäss Absatz 3 sowie Angaben zur Art und zum Wert der betreffenden Gelder und wirtschaftlichen Ressourcen enthalten.[^191]
 
-###### Art. 24a[^191] Verbot von Transaktionen mit staatseigenen Unternehmen
+###### Art. 24a[^192] Verbot von Transaktionen mit staatseigenen Unternehmen
 
 <sup>1</sup>
 
 Es ist verboten, unmittelbar oder mittelbar Geschäfte zu tätigen mit:
 
 - a. Banken, Unternehmen oder Organisationen mit Sitz in der Russischen Föderation gemäss Anhang 15;
-- b.[^192] Banken, Unternehmen oder Organisationen mit Sitz ausserhalb der Schweiz oder eines EWR-Mitgliedstaats, die von Banken oder Unternehmen nach Buchstabe a zu über 50 Prozent beherrscht werden;
+- b.[^193] Banken, Unternehmen oder Organisationen mit Sitz ausserhalb der Schweiz oder eines EWR-Mitgliedstaats, die von Banken oder Unternehmen nach Buchstabe a zu über 50 Prozent beherrscht werden;
 - c. Unternehmen und Organisationen, die im Namen oder auf Anweisung von Banken, Unternehmen oder Organisationen nach Buchstabe a oder b handeln.
 
 <sup>1bis</sup>
@@ -881,30 +883,30 @@ Es ist verboten, eine Funktion auszuüben in den Leitungsgremien von:
 - a. juristischen Personen, Organisationen oder Einrichtungen nach Absatz 1;
 - b. juristischen Personen, Organisationen oder Einrichtungen mit Sitz in der Russischen Föderation, die sich unter öffentlicher Kontrolle oder zu über 50 Prozent in öffentlichem Eigentum befinden, bei denen die Russische Föderation und ihre Regierung oder ihre Zentralbank das Recht auf Gewinnbeteiligung haben oder mit denen die Russische Föderation und ihre Regierung oder ihre Zentralbank andere wesentliche wirtschaftliche Beziehungen unterhalten;
 - c. juristischen Personen, Organisationen oder Einrichtungen mit Sitz ausserhalb der Schweiz oder eines EWR-Mitgliedstaats, die von einer juristischen Person, Organisation oder Einrichtung nach Buchstabe b zu über 50 Prozent beherrscht werden;
-- d. juristischen Personen, Organisationen oder Einrichtungen, die im Namen oder auf Anweisung einer juristischen Person, Organisation oder Einrichtung nach Buchstabe b oder c handeln.[^193]
+- d. juristischen Personen, Organisationen oder Einrichtungen, die im Namen oder auf Anweisung einer juristischen Person, Organisation oder Einrichtung nach Buchstabe b oder c handeln.[^194]
 
 <sup>2</sup>
 
-Sofern kein anderes Verbot vorliegt, gilt das Verbot nach Absatz 1 nicht für:[^194]
+Sofern kein anderes Verbot vorliegt, gilt das Verbot nach Absatz 1 nicht für:[^195]
 
-- a.[^195] Transaktionen, die erforderlich sind für den Kauf, die Einfuhr oder den Transport von Erdgas, Titan, Aluminium, Kupfer, Nickel, Palladium und Eisenerz aus der Russischen Föderation oder durch die Russische Föderation in die Schweiz, einen EWR-Mitgliedstaat, nach Albanien, Bosnien und Herzegowina, in den Kosovo, nach Montenegro, Nordmazedonien oder Serbien;
+- a.[^196] Transaktionen, die erforderlich sind für den Kauf, die Einfuhr oder den Transport von Erdgas, Titan, Aluminium, Kupfer, Nickel, Palladium und Eisenerz aus der Russischen Föderation oder durch die Russische Föderation in die Schweiz, einen EWR-Mitgliedstaat, nach Albanien, Bosnien und Herzegowina, in den Kosovo, nach Montenegro, Nordmazedonien oder Serbien;
 - b. Transaktionen im Zusammenhang mit Energieprojekten ausserhalb der Russischen Föderation, in denen Banken, Unternehmen oder Organisationen gemäss Anhang 15 Minderheitsgesellschafter sind;
 - c.
   Transaktionen, die getätigt werden:
   - 1. zur Durchführung humanitärer Aktivitäten oder zur Unterstützung der Zivilbevölkerung im Zusammenhang mit der Situation in der Ukraine durch öffentliche Stellen oder Unternehmen und Organisationen, die für die Durchführung humanitärer Aktivitäten oder zur Unterstützung der Zivilbevölkerung Beiträge des Bundes erhalten, oder
   - 2. zur Erfüllung amtlicher Tätigkeiten diplomatischer oder konsularischer Vertretungen der Schweiz und zur Erfüllung offizieller Missionen des Bundes;
-- d.[^196] Transaktionen im Zusammenhang mit der Bereitstellung von Fernmelde- oder Rechenzentrumsdiensten oder von Diensten und Ausrüstungen, die für den Betrieb, die Wartung und die Sicherheit der Fernmeldedienste erforderlich sind, einschliesslich der Bereitstellung von Firewalls und von Callcenter-Diensten, für eine Bank, ein Unternehmen oder eine Organisation nach Anhang 15;
-- e.[^197] Transaktionen, die unmittelbar oder mittelbar erforderlich sind für den Kauf, die Einfuhr oder den Transport von Erdöl, einschliesslich raffinierter Erdölerzeugnisse, aus oder durch die Russische Föderation;
-- f.[^198] Transaktionen, die erforderlich sind für den Kauf, die Einfuhr oder den Transport von pharmazeutischen Erzeugnissen, Medizinprodukten sowie landwirtschaftlichen Erzeugnissen und Lebensmitteln, einschliesslich Weizen und Düngemitteln;
-- g.[^199] Transaktionen, die erforderlich sind zur Gewährleistung des Zugangs zu Gerichts-, Verwaltungs- oder Schiedsverfahren in der Schweiz oder einem EWR-Mitgliedstaat oder für die Anerkennung oder Vollstreckung eines Gerichtsurteils oder eines Schiedsspruchs aus der Schweiz oder einem EWR-Mitgliedstaat;
-- h.[^200] …
+- d.[^197] Transaktionen im Zusammenhang mit der Bereitstellung von Fernmelde- oder Rechenzentrumsdiensten oder von Diensten und Ausrüstungen, die für den Betrieb, die Wartung und die Sicherheit der Fernmeldedienste erforderlich sind, einschliesslich der Bereitstellung von Firewalls und von Callcenter-Diensten, für eine Bank, ein Unternehmen oder eine Organisation nach Anhang 15;
+- e.[^198] Transaktionen, die unmittelbar oder mittelbar erforderlich sind für den Kauf, die Einfuhr oder den Transport von Erdöl, einschliesslich raffinierter Erdölerzeugnisse, aus oder durch die Russische Föderation;
+- f.[^199] Transaktionen, die erforderlich sind für den Kauf, die Einfuhr oder den Transport von pharmazeutischen Erzeugnissen, Medizinprodukten sowie landwirtschaftlichen Erzeugnissen und Lebensmitteln, einschliesslich Weizen und Düngemitteln;
+- g.[^200] Transaktionen, die erforderlich sind zur Gewährleistung des Zugangs zu Gerichts-, Verwaltungs- oder Schiedsverfahren in der Schweiz oder einem EWR-Mitgliedstaat oder für die Anerkennung oder Vollstreckung eines Gerichtsurteils oder eines Schiedsspruchs aus der Schweiz oder einem EWR-Mitgliedstaat;
+- h.[^201] …
 
 <sup>3</sup>
 
 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen vom Verbot nach Absatz 1 bewilligen, um:
 
 - a. die Durchführung humanitärer Aktivitäten oder die Unterstützung der Zivilbevölkerung im Zusammenhang mit der Situation in der Ukraine zu ermöglichen;
-- b.[^201] Transaktionen nach Artikel 30*b* zu ermöglichen.[^202]
+- b.[^202] Transaktionen nach Artikel 30*b* zu ermöglichen.[^203]
 
 <sup>4</sup>
 
@@ -913,7 +915,7 @@ Es kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausna
 - a. eine juristische Person, Organisation oder Einrichtung ein Joint Venture oder eine ähnliche Rechtsform ist, an dem oder der eine juristische Person, Organisation oder Einrichtung nach Absatz 1<sup>bis</sup> Buchstabe b, c oder d beteiligt ist und das oder die vor dem 25. Januar 2023 von einer nach Schweizer Recht oder dem Recht eines EWR-Mitgliedstaats gegründeten oder eingetragenen juristischen Person, Organisation oder Einrichtung geschlossen wurde;
 - b. eine juristische Person, Organisation oder Einrichtung eine juristische Person, Organisation oder Einrichtung nach Absatz 1<sup>bis</sup> Buchstabe b, c oder d ist, die sich in der Russischen Föderation vor dem 25. Januar 2023 niedergelassen hat und sich im Eigentum oder unter der alleinigen oder gemeinsamen Kontrolle einer nach Schweizer Recht oder dem Recht eines EWR-Mitgliedstaats gegründeten oder eingetragenen juristischen Person, Organisation oder Einrichtung befindet;
 - c. es für die Sicherstellung der kritischen Energieversorgung erforderlich ist, eine Funktion nach Absatz 1<sup>bis</sup> Buchstabe b, c oder d auszuüben;
-- d. eine juristische Person, Organisation oder Einrichtung an der Durchfuhr von Öl mit Ursprung in einem Drittland durch die Russische Föderation beteiligt ist und die Ausübung einer Funktion nach Absatz 1<sup>bis</sup> Buchstabe b, c oder d für Vorgänge bestimmt ist, die nach den Artikeln 12*a* und 12*b* nicht verboten sind.[^203]
+- d. eine juristische Person, Organisation oder Einrichtung an der Durchfuhr von Öl mit Ursprung in einem Drittland durch die Russische Föderation beteiligt ist und die Ausübung einer Funktion nach Absatz 1<sup>bis</sup> Buchstabe b, c oder d für Vorgänge bestimmt ist, die nach den Artikeln 12*a* und 12*b* nicht verboten sind.[^204]
 
 ###### Art. 25 Verbot von Finanzierungen, Beteiligungen und Dienstleistungen in den bezeichneten Gebieten
 
@@ -921,7 +923,7 @@ Es kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausna
 
 <sup>2</sup> Der Erwerb und die Ausweitung von Beteiligungen an Unternehmen und Immobilien in den bezeichneten Gebieten sowie die Gründung von Joint Ventures zusammen mit Unternehmen oder Organisationen in den in Anhang 6 bezeichneten Gebieten sind verboten.
 
-<sup>3</sup> Die Erbringung von Effektendienstleistungen, die direkt mit den Tätigkeiten nach den Absätzen 1 und 2 zusammenhängen, ist verboten.[^204]
+<sup>3</sup> Die Erbringung von Effektendienstleistungen, die direkt mit den Tätigkeiten nach den Absätzen 1 und 2 zusammenhängen, ist verboten.[^205]
 
 <sup>4</sup> Die Erbringung von Dienstleistungen im Zusammenhang mit tourismusbezogenen Aktivitäten in den in Anhang 6 bezeichneten Gebieten ist verboten.
 
@@ -933,11 +935,11 @@ Es kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausna
 
 <sup>2</sup> In Abweichung von Absatz 1 kann das SECO nach Rücksprache mit den zuständigen Stellen des EDA und des EFD die Beteiligung an einer Investition in Projekte, die aus dem*Russian Direct Investment Fund* kofinanziert werden, oder einen Beitrag an solche Projekte bewilligen, nachdem es festgestellt hat, dass diese Beteiligung an der Investition oder dieser Beitrag aufgrund von vor dem 5. März 2022 abgeschlossenen Verträgen oder aufgrund von Nebenabreden zur Erfüllung dieser Verträge erforderlich ist.
 
-###### Art. 27[^205] Verbot der Bereitstellung spezialisierter Nachrichtenübermittlungsdienste für den Zahlungsverkehr
+###### Art. 27[^206] Verbot der Bereitstellung spezialisierter Nachrichtenübermittlungsdienste für den Zahlungsverkehr
 
 Die Bereitstellung spezialisierter Nachrichtenübermittlungsdienste für den Zahlungsverkehr, die für den Austausch von Finanzdaten verwendet werden, für Banken, Unternehmen oder Organisationen nach Anhang 14 oder Banken, Unternehmen oder Organisationen mit Sitz in der Russischen Föderation, die zu über 50 Prozent von Banken, Unternehmen oder Organisationen nach Anhang 14 beherrscht werden, ist verboten.
 
-###### Art. 28[^206] Verbot betreffend Banknoten
+###### Art. 28[^207] Verbot betreffend Banknoten
 
 <sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von auf Schweizerfranken oder eine amtliche Währung eines Mitgliedsstaates der Europäischen Union <br>lautenden Banknoten an die Russische Föderation oder an natürliche oder juristische Personen, Organisationen oder Unternehmen in der Russischen Föderation, einschliesslich der Regierung und der Zentralbank der Russischen Föderation, oder zur Verwendung in der Russischen Föderation sind verboten.
 
@@ -948,20 +950,20 @@ Das Verbot nach Absatz 1 gilt nicht für den Verkauf, die Lieferung, die Ausfuhr
 - a. die persönliche Verwendung durch in die Russische Föderation reisende Personen oder ihre mit ihnen reisenden nahen Verwandten; oder
 - b. die Erfüllung amtlicher Tätigkeiten diplomatischer oder konsularischer Vertretungen oder internationaler Organisationen in der Russischen Föderation.
 
-###### Art. 28a[^207] Verbote im Zusammenhang mit Ratingdiensten
+###### Art. 28a[^208] Verbote im Zusammenhang mit Ratingdiensten
 
-<sup>1</sup> Die Erbringung von Ratingdiensten und die Gewährung des Zugangs zu Abonnementsdiensten im Zusammenhang mit Ratingdiensten für oder in Bezug auf russische Staatsangehörige, in der Russischen Föderation ansässige natürliche Personen oder in der Russischen Föderation niedergelassene Banken, Unternehmen oder Organisationen ist verboten.[^208]
+<sup>1</sup> Die Erbringung von Ratingdiensten und die Gewährung des Zugangs zu Abonnementsdiensten im Zusammenhang mit Ratingdiensten für oder in Bezug auf russische Staatsangehörige, in der Russischen Föderation ansässige natürliche Personen oder in der Russischen Föderation niedergelassene Banken, Unternehmen oder Organisationen ist verboten.[^209]
 
 <sup>2</sup> Die Verbote nach Absatz 1 gelten nicht für Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaats und natürliche Personen, die über einen befristeten oder unbefristeten Aufenthaltstitel der Schweiz oder eines EWR-Mitgliedstaats verfügen.
 
-###### Art. 28b[^209] Verbote im Zusammenhang mit Unternehmen im Energie- und im Bergbausektor der Russischen Föderation
+###### Art. 28b[^210] Verbote im Zusammenhang mit Unternehmen im Energie- und im Bergbausektor der Russischen Föderation
 
 <sup>1</sup>
 
 Die folgenden Tätigkeiten im Zusammenhang mit Unternehmen im Energie- und im Bergbausektor der Russischen Föderation sind verboten:
 
 - a. der Erwerb neuer oder die Ausweitung bestehender Beteiligungen an juristischen Personen, Unternehmen oder Organisationen, die nach dem Recht eines Staates ausserhalb der Schweiz oder des EWR gegründet oder eingetragen wurden und im Energie- oder im Bergbausektor in der Russischen Föderation tätig sind;
-- b.[^210] die Bereitstellung von oder die Beteiligung an neuen Darlehen, Krediten oder sonstigen Finanzmitteln, einschliesslich Eigenkapital, für oder für die Finanzierung von juristischen Personen, Unternehmen oder Organisationen, die nach dem Recht eines Staates ausserhalb der Schweiz und des EWR gegründet oder eingetragen wurden und im Energie- oder im Bergbausektor in der Russischen Föderation tätig sind;
+- b.[^211] die Bereitstellung von oder die Beteiligung an neuen Darlehen, Krediten oder sonstigen Finanzmitteln, einschliesslich Eigenkapital, für oder für die Finanzierung von juristischen Personen, Unternehmen oder Organisationen, die nach dem Recht eines Staates ausserhalb der Schweiz und des EWR gegründet oder eingetragen wurden und im Energie- oder im Bergbausektor in der Russischen Föderation tätig sind;
 - c. die Gründung von Joint Ventures mit juristischen Personen, Unternehmen oder Organisationen, die dem Recht eines Staates ausserhalb der Schweiz oder des EWR gegründet oder eingetragen wurden und im Energie- oder im Bergbausektor in der Russischen Föderation tätig sind;
 - d. die Erbringung von Effektendienstleistungen, die unmittelbar oder mittelbar mit den in den Buchstaben a, b und c genannten Tätigkeiten in Zusammenhang stehen.
 
@@ -972,11 +974,11 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA, des UVEK u
 - a. erforderlich sind, um bei einer unmittelbar drohenden oder bereits bestehenden schweren Mangellage die Energieversorgung der Schweiz oder eines EWR-Mitgliedstaates sicherzustellen und Erdgas und Erdöl, einschliesslich raffinierter Erdölerzeugnisse, aus oder durch die Russische Föderation in die Schweiz oder in die EWR-Mitgliedstaaten zu befördern; oder
 - b. ausschliesslich zugunsten einer juristischen Person, eines Unternehmens oder einer Organisation erfolgen, die im Energiesektor in der Russischen Föderation tätig ist und die sich im Eigentum einer nach Schweizer Recht oder dem Recht eines EWR-Mitgliedstaates gegründeten oder eingetragenen Unternehmens oder Organisation befindet.
 
-<sup>2bis</sup> Es kann nach Rücksprache mit den zuständigen Stellen des EDA, des UVEK und des EFD Ausnahmen von den Verboten betreffend den Energiesektor nach Absatz 1 Buchstabe b bewilligen, falls die vorgesehenen Tätigkeiten gemäss Artikel 24*a* Absatz 2 Buchstabe b erforderlich sind, um den Betrieb eines Tiefwasser-Offshore-Gasprojekts im Mittelmeer sicherzustellen, in dem Banken, Unternehmen oder Organisationen gemäss Anhang 15 seit vor dem 31. Oktober 2017 Minderheitsgesellschafter sind, sofern das Projekt ausschliesslich von oder gemeinsam mit einer nach Schweizer Recht oder dem Recht eines EWR-Mitgliedstaats eingetragenen oder gegründeten juristischen Person kontrolliert oder betrieben wird.[^211]
+<sup>2bis</sup> Es kann nach Rücksprache mit den zuständigen Stellen des EDA, des UVEK und des EFD Ausnahmen von den Verboten betreffend den Energiesektor nach Absatz 1 Buchstabe b bewilligen, falls die vorgesehenen Tätigkeiten gemäss Artikel 24*a* Absatz 2 Buchstabe b erforderlich sind, um den Betrieb eines Tiefwasser-Offshore-Gasprojekts im Mittelmeer sicherzustellen, in dem Banken, Unternehmen oder Organisationen gemäss Anhang 15 seit vor dem 31. Oktober 2017 Minderheitsgesellschafter sind, sofern das Projekt ausschliesslich von oder gemeinsam mit einer nach Schweizer Recht oder dem Recht eines EWR-Mitgliedstaats eingetragenen oder gegründeten juristischen Person kontrolliert oder betrieben wird.[^212]
 
 <sup>3</sup> Das Verbot nach Absatz 1 betreffend den Bergbausektor gilt nicht für Tätigkeiten, bei denen der höchste finanzielle Ertrag aus der Erzeugung von Materialien nach Anhang 30 erzielt wird oder deren vorrangiges Ziel in der Erzeugung dieser Materialien besteht.
 
-###### Art. 28c[^212] Verbote betreffend die Unterstützung öffentlicher Einrichtungen
+###### Art. 28c[^213] Verbote betreffend die Unterstützung öffentlicher Einrichtungen
 
 <sup>1</sup> Die unmittelbare oder mittelbare Unterstützung, insbesondere durch die Gewährung von Finanzmitteln, Finanzhilfen oder sonstigen Vorteilen im Rahmen eines nationalen Programms der Schweiz, von in der Russischen Föderationen niedergelassenen juristischen Personen, Unternehmen oder Organisationen, die von einer staatlichen Stelle kontrolliert werden oder an denen eine staatliche Stelle zu über fünfzig Prozent beteiligt ist, ist verboten.
 
@@ -987,13 +989,13 @@ Das Verbot nach Absatz 1 gilt nicht für:
 - a. humanitäre Aktivitäten, die Bekämpfung von Notlagen im Bereich der öffentlichen Gesundheit, die dringende Abwendung oder Eindämmung eines Ereignisses, das voraussichtlich schwerwiegende und wesentliche Auswirkungen auf die Gesundheit und Sicherheit von Menschen oder die Umwelt haben wird, oder die Bewältigung von Naturkatastrophen;
 - b. Pflanzenschutz- und Veterinärprogramme;
 - c. die zwischenstaatliche Zusammenarbeit bei Raumfahrtprogrammen und die Zusammenarbeit im Rahmen des internationalen thermonuklearen Versuchsreaktors ITER;
-- d. die zwischenstaatliche Zusammenarbeit im Rahmen des Übereinkommens vom 30. November 2009[^213] über den Bau und Betrieb einer Europäischen Freie-Elektronen-Röntgenlaseranlage und des Übereinkommens vom 16. Dezember 1988[^214] über den Bau und Betrieb einer europäischen Synchrotronstrahlungsanlage;
+- d. die zwischenstaatliche Zusammenarbeit im Rahmen des Übereinkommens vom 30. November 2009[^214] über den Bau und Betrieb einer Europäischen Freie-Elektronen-Röntgenlaseranlage und des Übereinkommens vom 16. Dezember 1988[^215] über den Bau und Betrieb einer europäischen Synchrotronstrahlungsanlage;
 - e. den Betrieb, die Instandhaltung und die Stilllegung ziviler nuklearer Einrichtungen, die Entsorgung ihrer radioaktiven Abfälle, ihre Versorgung mit und die Wiederaufbereitung von Brennelementen und die Gewährleistung ihrer Sicherheit, die Lieferung von Ausgangsstoffen zur Herstellung medizinischer Radioisotope, ähnlicher medizinischer Anwendungen und kritischer Technologien zur radiologischen Umweltüberwachung sowie die zivile nukleare Zusammenarbeit, insbesondere im Bereich der Forschung und Entwicklung;
 - f. Mobilitäts- und Austauschprogramme für Einzelpersonen und zur Förderung direkter Kontakte zwischen den Menschen;
 - g. Klima- und Umweltprogramme, die nicht der Forschung und Innovation dienen;
 - h. die amtliche Tätigkeit diplomatischer und konsularischer Vertretungen der Schweiz und ihrer Partner oder internationaler Organisationen, die nach dem Völkerrecht Immunität geniessen, in der Russischen Föderation.
 
-###### Art. 28d[^215] Verbote betreffend Trusts
+###### Art. 28d[^216] Verbote betreffend Trusts
 
 <sup>1</sup>
 
@@ -1005,9 +1007,9 @@ Die Errichtung eines Trusts oder einer ähnlichen Rechtsform und die Bereitstell
 - d. juristische Personen, Unternehmen oder Organisationen, die von einer der natürlichen oder juristischen Personen, Unternehmen oder Organisationen nach den Buchstaben a–c kontrolliert werden;
 - e. juristische Personen, Unternehmen oder Organisationen, die für eine natürliche oder juristische Person, ein Unternehmen oder eine Organisation nach den Buchstaben a–d handeln.
 
-<sup>2</sup> Es ist verboten, als Treuhänder, nomineller Anteilseigner, Geschäftsführer, Sekretär oder in einer ähnlichen Funktion für einen Trust oder ähnliche Rechtsform nach Absatz 1 zu handeln oder dies einer anderen Person zu ermöglichen.[^216]
+<sup>2</sup> Es ist verboten, als Treuhänder, nomineller Anteilseigner, Geschäftsführer, Sekretär oder in einer ähnlichen Funktion für einen Trust oder ähnliche Rechtsform nach Absatz 1 zu handeln oder dies einer anderen Person zu ermöglichen.[^217]
 
-<sup>3</sup> Die Verbote nach den Absätzen 1 und 2 gelten nicht, wenn die Begründer oder Begünstigten Schweizer Staatsangehörige oder Staatsangehörige eines EWR-Mitgliedstaates oder des Vereinigten Königreichs sind oder über einen befristeten oder unbefristeten Aufenthaltstitel in der Schweiz, einem EWR-Mitgliedstaat oder dem Vereinigten Königreich verfügen.[^217]
+<sup>3</sup> Die Verbote nach den Absätzen 1 und 2 gelten nicht, wenn die Begründer oder Begünstigten Schweizer Staatsangehörige oder Staatsangehörige eines EWR-Mitgliedstaates oder des Vereinigten Königreichs sind oder über einen befristeten oder unbefristeten Aufenthaltstitel in der Schweiz, einem EWR-Mitgliedstaat oder dem Vereinigten Königreich verfügen.[^218]
 
 <sup>4</sup>
 
@@ -1015,76 +1017,76 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD
 
 - a. humanitäre Aktivitäten wie die Durchführung oder die Erleichterung von Hilfsleistungen, einschliesslich der Versorgung mit medizinischen Hilfsgütern und Nahrungsmitteln, des Transports humanitärer Helferinnen und Helfer und damit verbundener Hilfe oder Evakuierungen;
 - b. zivilgesellschaftliche Aktivitäten zur direkten Förderung der Demokratie, der Menschenrechte oder der Rechtsstaatlichkeit in der Russischen Föderation; oder
-- c.[^218] den Betrieb von Trusts oder ähnlichen Rechtsformen, deren Zweck die Verwaltung von Mitteln der beruflichen Vorsorge, Versicherungsverträgen oder Belegschaftsaktienprogrammen oder von gemeinnützigen Organisationen, Amateursportvereinen oder Fonds für Minderjährige oder vulnerable Erwachsene ist.
+- c.[^219] den Betrieb von Trusts oder ähnlichen Rechtsformen, deren Zweck die Verwaltung von Mitteln der beruflichen Vorsorge, Versicherungsverträgen oder Belegschaftsaktienprogrammen oder von gemeinnützigen Organisationen, Amateursportvereinen oder Fonds für Minderjährige oder vulnerable Erwachsene ist.
 
 <sup>5</sup>
 
 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen vom Verbot nach Absatz 2 bewilligen, um die Fortsetzung dieser Dienstleistungen aus den folgenden Gründen zu ermöglichen:
 
 - a. zum Abschluss von Transaktionen, die erforderlich sind für die Beendigung der mit diesem Artikel nicht vereinbaren und vor dem 28. April 2022 abgeschlossenen Verträge, sofern diese Transaktionen vor dem 30. Mai 2022 eingeleitet wurden und bis zum 1. Oktober 2022 abgeschlossen sind;
-- b. aus anderen Gründen als demjenigen nach Buchstabe a, sofern die Dienstleister von den Personen nach Absatz 1 weder direkt noch indirekt Gelder oder wirtschaftliche Ressourcen entgegennehmen, diesen zur Verfügung stellen oder diesen anderweitig Vorteile aus den in einem Trust oder in einer ähnlichen Rechtsform platzierten Vermögenswerten verschaffen.[^219]
+- b. aus anderen Gründen als demjenigen nach Buchstabe a, sofern die Dienstleister von den Personen nach Absatz 1 weder direkt noch indirekt Gelder oder wirtschaftliche Ressourcen entgegennehmen, diesen zur Verfügung stellen oder diesen anderweitig Vorteile aus den in einem Trust oder in einer ähnlichen Rechtsform platzierten Vermögenswerten verschaffen.[^220]
 
-###### Art. 28e[^220] Verbote betreffend Dienstleistungen und Software[^221]
+###### Art. 28e[^221] Verbote betreffend Dienstleistungen und Software[^222]
 
 <sup>1</sup> Die direkte und indirekte Erbringung von Dienstleistungen in den Bereichen Wirtschaftsprüfung, einschliesslich Abschlussprüfung, Buchführung und Steuerberatung, sowie Unternehmens- und Public-Relations-Beratung für die Regierung der Russischen Föderation oder in der Russischen Föderation niedergelassene juristische Personen, Unternehmen oder Organisationen ist verboten.
 
-<sup>1bis</sup> Die direkte und indirekte Erbringung von Dienstleistungen in den Bereichen Architektur und Ingenieurwesen, Rechtsberatung und IT-Beratung für die Regierung der Russischen Föderation oder in der Russischen Föderation niedergelassene juristische Personen, Unternehmen oder Organisationen ist verboten.[^222]
+<sup>1bis</sup> Die direkte und indirekte Erbringung von Dienstleistungen in den Bereichen Architektur und Ingenieurwesen, Rechtsberatung und IT-Beratung für die Regierung der Russischen Föderation oder in der Russischen Föderation niedergelassene juristische Personen, Unternehmen oder Organisationen ist verboten.[^223]
 
-<sup>1ter</sup> Die direkte und indirekte Erbringung von Dienstleistungen in den Bereichen Markt- und Meinungsforschung, technische physikalische und chemische Untersuchung sowie Werbung für die Regierung der Russischen Föderation oder in der Russischen Föderation niedergelassene juristische Personen, Unternehmen oder Organisationen ist verboten.[^223]
+<sup>1ter</sup> Die direkte und indirekte Erbringung von Dienstleistungen in den Bereichen Markt- und Meinungsforschung, technische physikalische und chemische Untersuchung sowie Werbung für die Regierung der Russischen Föderation oder in der Russischen Föderation niedergelassene juristische Personen, Unternehmen oder Organisationen ist verboten.[^224]
 
-<sup>1quater</sup> Der Verkauf, die Lieferung, die Ausfuhr und die Bereitstellung von Software für die Unternehmensführung und Software für Industriedesign und Fertigung gemäss Anhang 32 an die Regierung der Russischen Föderation oder an in der Russischen Föderation niedergelassene juristische Personen, Unternehmen oder Organisationen sowie der Transport und die Durchfuhr dieser Güter durch die Schweiz sind verboten.[^224]
+<sup>1quater</sup> Der Verkauf, die Lieferung, die Ausfuhr und die Bereitstellung von Software für die Unternehmensführung und Software für Industriedesign und Fertigung gemäss Anhang 32 an die Regierung der Russischen Föderation oder an in der Russischen Föderation niedergelassene juristische Personen, Unternehmen oder Organisationen sowie der Transport und die Durchfuhr dieser Güter durch die Schweiz sind verboten.[^225]
 
-<sup>1quinquies</sup> Die Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleistungen, Vermittlung und technischer Beratung, sowie die Gewährung von Finanzmitteln im Zusammenhang mit Dienstleistungen oder Software nach den Absätzen 1–1<sup>quater</sup> oder im Zusammenhang mit dem Verkauf, der Ausfuhr, der Durchfuhr, dem Transport oder der Bereitstellung dieser Dienstleistungen oder Software nach oder zur Verwendung in der Russischen Föderation sind verboten.[^225]
+<sup>1quinquies</sup> Die Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleistungen, Vermittlung und technischer Beratung, sowie die Gewährung von Finanzmitteln im Zusammenhang mit Dienstleistungen oder Software nach den Absätzen 1–1<sup>quater</sup> oder im Zusammenhang mit dem Verkauf, der Ausfuhr, der Durchfuhr, dem Transport oder der Bereitstellung dieser Dienstleistungen oder Software nach oder zur Verwendung in der Russischen Föderation sind verboten.[^226]
 
 <sup>2</sup>
 
-Die Verbote nach den Absätzen 1–1<sup>quater</sup> gelten nicht für:[^226]
+Die Verbote nach den Absätzen 1–1<sup>quater</sup> gelten nicht für:[^227]
 
-- a.[^227] Dienstleistungen und Software, die zur ausschliesslichen Nutzung durch in der Russischen Föderation niedergelassene juristische Personen, Unternehmen oder Organisationen bestimmt sind, die sich im Eigentum oder unter der alleinigen oder gemeinsamen Kontrolle von juristischen Personen, Unternehmen oder Organisationen befinden, die nach Schweizer Recht, dem Recht eines EWR-Mitgliedstaats oder dem Recht eines Partners gegründet oder eingetragen sind;
-- b. humanitäre Aktivitäten wie die Durchführung oder die Erleichterung von Hilfsleistungen, einschliesslich der Versorgung mit medizinischen Hilfsgütern und Nahrungsmitteln, des Transports humanitärer Helferinnen und Helfer und damit verbundener Hilfe oder Evakuierungen, sofern die Aktivitäten durchgeführt werden durch öffentliche Stellen oder durch Unternehmen und Organisationen, die für die Durchführung humanitärer Aktivitäten Beiträge des Bundes erhalten.[^228]
+- a.[^228] Dienstleistungen und Software, die zur ausschliesslichen Nutzung durch in der Russischen Föderation niedergelassene juristische Personen, Unternehmen oder Organisationen bestimmt sind, die sich im Eigentum oder unter der alleinigen oder gemeinsamen Kontrolle von juristischen Personen, Unternehmen oder Organisationen befinden, die nach Schweizer Recht, dem Recht eines EWR-Mitgliedstaats oder dem Recht eines Partners gegründet oder eingetragen sind;
+- b. humanitäre Aktivitäten wie die Durchführung oder die Erleichterung von Hilfsleistungen, einschliesslich der Versorgung mit medizinischen Hilfsgütern und Nahrungsmitteln, des Transports humanitärer Helferinnen und Helfer und damit verbundener Hilfe oder Evakuierungen, sofern die Aktivitäten durchgeführt werden durch öffentliche Stellen oder durch Unternehmen und Organisationen, die für die Durchführung humanitärer Aktivitäten Beiträge des Bundes erhalten.[^229]
 
 <sup>2bis</sup>
 
 Die Verbote nach den Absätzen 1 und 1<sup>bis</sup> gelten nicht für Dienstleistungen, die erforderlich sind:
 
 - a. zur Wahrnehmung des Rechts auf Verteidigung in Gerichtsverfahren oder des Rechts auf eine wirksame Beschwerde;
-- b. zur Gewährleistung des Zugangs zu Gerichts-, Verwaltungs- oder Schiedsverfahren in der Schweiz, einem EWR-Mitgliedstaat oder dem Vereinigten Königreich oder für die Anerkennung oder Vollstreckung eines Gerichtsurteils oder eines Schiedsspruchs aus der Schweiz, einem EWR-Mitgliedstaat oder dem Vereinigten Königreich erforderlich sind.[^229]
+- b. zur Gewährleistung des Zugangs zu Gerichts-, Verwaltungs- oder Schiedsverfahren in der Schweiz, einem EWR-Mitgliedstaat oder dem Vereinigten Königreich oder für die Anerkennung oder Vollstreckung eines Gerichtsurteils oder eines Schiedsspruchs aus der Schweiz, einem EWR-Mitgliedstaat oder dem Vereinigten Königreich erforderlich sind.[^230]
 
 <sup>2ter</sup>
 
-Die Verbote nach den Absätzen 1<sup>bis</sup>–1<sup>quater</sup> gelten nicht für Dienstleistungen und Software, die erforderlich sind:[^230]
+Die Verbote nach den Absätzen 1<sup>bis</sup>–1<sup>quater</sup> gelten nicht für Dienstleistungen und Software, die erforderlich sind:[^231]
 
 - a. für die Bekämpfung von Notlagen im Bereich der öffentlichen Gesundheit;
 - b. für die dringende Abwendung oder Eindämmung eines Ereignisses, das voraussichtlich schwerwiegende und wesentliche Auswirkungen auf die Gesundheit und Sicherheit von Menschen oder die Umwelt haben wird;
-- c. für die Bewältigung von Naturkatastrophen.[^231]
+- c. für die Bewältigung von Naturkatastrophen.[^232]
 
-<sup>2quater</sup> …[^232]
+<sup>2quater</sup> …[^233]
 
 <sup>3</sup>
 
-Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen von den Verboten nach den Absätzen 1–1<sup>quater</sup> bewilligen für Dienstleistungen und Software, die erforderlich sind für:[^233]
+Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen von den Verboten nach den Absätzen 1–1<sup>quater</sup> bewilligen für Dienstleistungen und Software, die erforderlich sind für:[^234]
 
 - a. humanitäre Aktivitäten wie die Durchführung oder die Erleichterung von Hilfsleistungen, einschliesslich der Versorgung mit medizinischen Hilfsgütern und Nahrungsmitteln, des Transports humanitärer Helferinnen und Helfer und damit verbundener Hilfe oder Evakuierungen;
 - b. zivilgesellschaftliche Aktivitäten zur direkten Förderung der Demokratie, der Menschenrechte oder der Rechtsstaatlichkeit in der Russischen Föderation;
-- c.[^234] die amtliche Tätigkeit diplomatischer und konsularischer Vertretungen der Schweiz und ihrer Partner oder internationaler Organisationen, die nach dem Völkerrecht Immunität geniessen, in der Russischen Föderation;
-- d.[^235] die Sicherstellung der Energieversorgung der Schweiz oder eines EWR-Mitgliedstaates bei einer unmittelbar drohenden oder bereits bestehenden schweren Mangellage;
-- e.[^236] den Kauf von Titan, Aluminium, Kupfer, Nickel, Palladium und Eisenerz und deren Einfuhr oder Beförderung in die Schweiz oder einen EWR-Mitgliedstaat;
-- f.[^237] die Gewährleistung des Betriebs von Infrastrukturen, Hardware und Software, die für die Gesundheit und Sicherheit von Menschen oder die Sicherheit der Umwelt von grundlegender Bedeutung sind;
-- g.[^238] die Einrichtung und den Betrieb ziviler nuklearer Kapazitäten, ihre Instandhaltung, ihre Versorgung mit und die Wiederaufbereitung von Brennelementen und ihre Sicherheit und die Weiterführung der Planung, des Baus und die Abnahmetests für die Indienststellung ziviler Atomanlagen, die Lieferung von Ausgangsstoffen zur Herstellung medizinischer Radioisotope und ähnlicher medizinischer Anwendungen oder kritischer Technologien zur radiologischen Umweltüberwachung sowie für die zivile nukleare Zusammenarbeit, insbesondere im Bereich Forschung und Entwicklung;
-- h.[^239]
+- c.[^235] die amtliche Tätigkeit diplomatischer und konsularischer Vertretungen der Schweiz und ihrer Partner oder internationaler Organisationen, die nach dem Völkerrecht Immunität geniessen, in der Russischen Föderation;
+- d.[^236] die Sicherstellung der Energieversorgung der Schweiz oder eines EWR-Mitgliedstaates bei einer unmittelbar drohenden oder bereits bestehenden schweren Mangellage;
+- e.[^237] den Kauf von Titan, Aluminium, Kupfer, Nickel, Palladium und Eisenerz und deren Einfuhr oder Beförderung in die Schweiz oder einen EWR-Mitgliedstaat;
+- f.[^238] die Gewährleistung des Betriebs von Infrastrukturen, Hardware und Software, die für die Gesundheit und Sicherheit von Menschen oder die Sicherheit der Umwelt von grundlegender Bedeutung sind;
+- g.[^239] die Einrichtung und den Betrieb ziviler nuklearer Kapazitäten, ihre Instandhaltung, ihre Versorgung mit und die Wiederaufbereitung von Brennelementen und ihre Sicherheit und die Weiterführung der Planung, des Baus und die Abnahmetests für die Indienststellung ziviler Atomanlagen, die Lieferung von Ausgangsstoffen zur Herstellung medizinischer Radioisotope und ähnlicher medizinischer Anwendungen oder kritischer Technologien zur radiologischen Umweltüberwachung sowie für die zivile nukleare Zusammenarbeit, insbesondere im Bereich Forschung und Entwicklung;
+- h.[^240]
   die Erbringungen von Dienstleistungen durch Telekommunikationsbetreiber in der Schweiz oder einem EWR-Mitgliedstaat, die erforderlich sind für:
   - 1. den Betrieb, die Instandhaltung und die Sicherheit, einschliesslich der Cybersicherheit, von elektronischen Kommunikationsdiensten in der Russischen Föderation, der Ukraine, der Schweiz oder einem EWR-Mitgliedstaat, zwischen der Russischen Föderation oder der Ukraine und der Schweiz oder einem EWR-Mitgliedstaat, oder
   - 2. Rechenzentrumsdienste in der Schweiz oder einem EWR-Mitgliedstaat.
 
-<sup>4</sup> Es kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen von den Verboten nach den Absätzen 1 und 1<sup>bis</sup> bewilligen für Dienstleistungen, die erforderlich sind für die Errichtung, Zertifizierung oder Bewertung eines Systems nach Artikel 15 Absatz 10.[^240]
+<sup>4</sup> Es kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen von den Verboten nach den Absätzen 1 und 1<sup>bis</sup> bewilligen für Dienstleistungen, die erforderlich sind für die Errichtung, Zertifizierung oder Bewertung eines Systems nach Artikel 15 Absatz 10.[^241]
 
-<sup>5</sup> Es kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen von den Verboten nach Absatz 1<sup>quater</sup>bewilligen, sofern die Software für den Beitrag russischer Staatsangehöriger zu internationalen Open-Source-Projekten erforderlich ist.[^241]
+<sup>5</sup> Es kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen von den Verboten nach Absatz 1<sup>quater</sup>bewilligen, sofern die Software für den Beitrag russischer Staatsangehöriger zu internationalen Open-Source-Projekten erforderlich ist.[^242]
 
-<sup>6</sup> Juristische Personen, Unternehmen oder Organisationen müssen Dienstleistungen oder Software, die sie gemäss Absatz 2 Buchstabe a erbringen oder bereitstellen, dem SECO bis zum 31. Juli 2024 und anschliessend semesterweise melden.[^242]
+<sup>6</sup> Juristische Personen, Unternehmen oder Organisationen müssen Dienstleistungen oder Software, die sie gemäss Absatz 2 Buchstabe a erbringen oder bereitstellen, dem SECO bis zum 31. Juli 2024 und anschliessend semesterweise melden.[^243]
 
-<sup>7</sup> Die Meldungen müssen die Namen der Begünstigten sowie Angaben zur Art und zum Wert der betreffenden Dienstleistungen oder Software enthalten.[^243]
+<sup>7</sup> Die Meldungen müssen die Namen der Begünstigten sowie Angaben zur Art und zum Wert der betreffenden Dienstleistungen oder Software enthalten.[^244]
 
-###### Art. 28f[^244] Verbot betreffend die Einflussnahme in kritischen Infrastrukturen
+###### Art. 28f[^245] Verbot betreffend die Einflussnahme in kritischen Infrastrukturen
 
 <sup>1</sup> Es ist verboten, russischen Staatsangehörigen und in der Russischen Föderation ansässigen natürlichen Personen zu ermöglichen, eine Funktion in den Leitungsgremien der Eigentümer oder Betreiber von kritischen Infrastrukturen auszuüben.
 
@@ -1098,20 +1100,20 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD
 
 <sup>2</sup>
 
-Das Staatssekretariat für Migration (SEM) sowie das EDA im Rahmen seiner Zuständigkeit nach Artikel 38 der Verordnung vom 15. August 2018[^245] über die Einreise und die Visumerteilung können Ausnahmen gewähren:
+Das Staatssekretariat für Migration (SEM) sowie das EDA im Rahmen seiner Zuständigkeit nach Artikel 38 der Verordnung vom 15. August 2018[^246] über die Einreise und die Visumerteilung können Ausnahmen gewähren:
 
 - a. aus erwiesenen humanitären Gründen;
 - b. für die Teilnahme an internationalen Konferenzen oder an einem politischen Dialog betreffend die Situation in der Ukraine; oder
 - c. zur Wahrung schweizerischer Interessen.
 
-###### Art. 29a[^246] Luftverkehr
+###### Art. 29a[^247] Luftverkehr
 
 <sup>1</sup>
 
 Das Starten vom und das Landen im Hoheitsgebiet der Schweiz sowie das Überfliegen des Schweizer Hoheitsgebiets ist folgenden Luftfahrzeugen verboten:
 
 - a. Luftfahrzeuge russischer Luftfahrtunternehmen mit einer Betriebsgenehmigung oder einer gleichwertigen Genehmigung der russischen Behörden, einschliesslich Luftfahrzeugen, die von diesen Unternehmen im Rahmen von Code-Sharing- oder Blocked-Space-Vereinbarungen eingesetzt werden;
-- b.[^247] Luftfahrzeuge, die in Russland registriert sind oder sich im Eigentum russischer natürlicher oder juristischer Personen, Organisationen oder Einrichtungen befinden oder von diesen gechartert werden oder anderweitig unter deren Kontrolle stehen.
+- b.[^248] Luftfahrzeuge, die in Russland registriert sind oder sich im Eigentum russischer natürlicher oder juristischer Personen, Organisationen oder Einrichtungen befinden oder von diesen gechartert werden oder anderweitig unter deren Kontrolle stehen.
 
 <sup>2</sup>
 
@@ -1121,21 +1123,21 @@ Vom Verbot nach Absatz 1 ausgenommen sind:
 - b. Such- und Rettungsflüge;
 - c. einmalige Rückführungsflüge von geleasten Luftfahrzeugen mit entsprechender Bewilligung des Bundesamtes für Zivilluftfahrt (BAZL);
 - d. Überflüge und Landungen in Notsituationen;
-- e. Flüge ausländischer Militär- und anderer Staatsluftfahrzeuge, die über eine Bewilligung (diplomatic clearance) gemäss Artikel 4 der Verordnung vom 23. März 2005[^248] über die Wahrung der Lufthoheit verfügen.
+- e. Flüge ausländischer Militär- und anderer Staatsluftfahrzeuge, die über eine Bewilligung (diplomatic clearance) gemäss Artikel 4 der Verordnung vom 23. März 2005[^249] über die Wahrung der Lufthoheit verfügen.
 
 <sup>3</sup> Das BAZL kann nach Rücksprache mit den zuständigen Stellen des SECO und des EDA zur Wahrung schweizerischer Interessen oder für andere mit den Zielen dieser Verordnung im Einklang stehende Zwecke weitere Ausnahmen vom Verbot nach Absatz 1 bewilligen.
 
-<sup>4</sup> Luftfahrzeugbetreiber, die zwischen der Russischen Föderation und der Schweiz Nichtlinienflüge, einschliesslich Flügen über ein Drittland, durchführen, müssen dem BAZL mindestens 48 Stunden vor dem Flug alle diesbezüglichen Informationen übermitteln.[^249]
+<sup>4</sup> Luftfahrzeugbetreiber, die zwischen der Russischen Föderation und der Schweiz Nichtlinienflüge, einschliesslich Flügen über ein Drittland, durchführen, müssen dem BAZL mindestens 48 Stunden vor dem Flug alle diesbezüglichen Informationen übermitteln.[^250]
 
-###### Art. 29b[^250] Verbote betreffend Werbung in bestimmten russischen Medien
+###### Art. 29b[^251] Verbote betreffend Werbung in bestimmten russischen Medien
 
 Es ist verboten, Werbung für Produkte oder Dienstleistungen in Auftrag zu geben oder zu vermitteln, die in Radio- oder Fernsehprogrammen oder anderen elektronischen Inhalten übertragen oder verbreitet wird, die von einer juristischen Person, Organisation oder Einrichtung nach Anhang 25 erstellt oder gesendet werden. Dies gilt unabhängig von der Art der Übertragung oder Verbreitung der Inhalte.
 
-###### Art. 29c[^251] Verbote im Zusammenhang mit der Vergabe öffentlicher Aufträge
+###### Art. 29c[^252] Verbote im Zusammenhang mit der Vergabe öffentlicher Aufträge
 
 <sup>1</sup>
 
-Auftraggeberinnen im Staatsvertragsbereich nach Artikel 4 Absätze 1 und 2 des Bundesgesetzes vom 21. Juni 2019[^252] über das öffentliche Beschaffungswesen (BöB), Artikel 8 Absatz 1 der Interkantonalen Vereinbarung vom 25. November 1994/ 15. März 2001[^253] über das öffentliche Beschaffungswesen (IVöB 2001) sowie Artikel 4 Absätze 1 und 2 der Interkantonalen Vereinbarung vom 15. November 2019[^254] über das öffentliche Beschaffungswesen (IVöB 2019) ist es verboten, öffentliche Aufträge im Sinne von Artikel 8 BöB, Artikel 6 IVöB 2001 und Artikel 8 IVöB 2019 ab den Schwellenwerten des Staatsvertragsbereichs zu vergeben an:
+Auftraggeberinnen im Staatsvertragsbereich nach Artikel 4 Absätze 1 und 2 des Bundesgesetzes vom 21. Juni 2019[^253] über das öffentliche Beschaffungswesen (BöB), Artikel 8 Absatz 1 der Interkantonalen Vereinbarung vom 25. November 1994/ 15. März 2001[^254] über das öffentliche Beschaffungswesen (IVöB 2001) sowie Artikel 4 Absätze 1 und 2 der Interkantonalen Vereinbarung vom 15. November 2019[^255] über das öffentliche Beschaffungswesen (IVöB 2019) ist es verboten, öffentliche Aufträge im Sinne von Artikel 8 BöB, Artikel 6 IVöB 2001 und Artikel 8 IVöB 2019 ab den Schwellenwerten des Staatsvertragsbereichs zu vergeben an:
 
 - a. russische Staatsangehörige oder in der Russischen Föderation ansässige natürliche Personen;
 - b. in der Russischen Föderation niedergelassene juristische Personen, Unternehmen oder Organisationen;
@@ -1173,20 +1175,20 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD
 
 ###### Art. 30 Verbot der Erfüllung bestimmter Forderungen
 
-Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, deren Durchführung direkt oder indirekt verhindert oder beeinträchtigt wurde durch Massnahmen nach dieser Verordnung, nach der Verordnung vom 27. August 2014[^255] über Massnahmen im Zusammenhang mit der Situation in der Ukraine oder nach der Verordnung vom 2. April 2014[^256] über Massnahmen zur Vermeidung der Umgehung internationaler Sanktionen im Zusammenhang mit der Situation in der Ukraine; dieses Verbot gilt für Forderungen von:
+Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, deren Durchführung direkt oder indirekt verhindert oder beeinträchtigt wurde durch Massnahmen nach dieser Verordnung, nach der Verordnung vom 27. August 2014[^256] über Massnahmen im Zusammenhang mit der Situation in der Ukraine oder nach der Verordnung vom 2. April 2014[^257] über Massnahmen zur Vermeidung der Umgehung internationaler Sanktionen im Zusammenhang mit der Situation in der Ukraine; dieses Verbot gilt für Forderungen von:
 
-- a.[^257] juristischen Personen, Unternehmen oder Organisationen nach den Anhängen dieser Verordnung;
-- a<sup>bis</sup>.[^258] juristischen Personen, Unternehmen oder Organisationen, die ausserhalb der Schweiz und des EWR niedergelassen sind und an denen juristische Personen, Unternehmen oder Organisationen nach den Anhängen dieser Verordnung zu über fünfzig Prozent unmittelbar oder mittelbar beteiligt sind.
+- a.[^258] juristischen Personen, Unternehmen oder Organisationen nach den Anhängen dieser Verordnung;
+- a<sup>bis</sup>.[^259] juristischen Personen, Unternehmen oder Organisationen, die ausserhalb der Schweiz und des EWR niedergelassen sind und an denen juristische Personen, Unternehmen oder Organisationen nach den Anhängen dieser Verordnung zu über fünfzig Prozent unmittelbar oder mittelbar beteiligt sind.
 - b. allen anderen russischen natürlichen Personen, Unternehmen oder Organisationen;
 - c. natürlichen Personen, Unternehmen oder Organisationen, die im Namen <br> oder auf Anweisung von natürlichen Personen, Unternehmen oder Organisationen nach den Buchstaben a und b handeln.
 
-# 4a. Abschnitt:[^259] Ausnahmebewilligungen für den Abzug von Investitionen aus der Russischen Föderation
+# 4a. Abschnitt:[^260] Ausnahmebewilligungen für den Abzug von Investitionen aus der Russischen Föderation
 
 ###### Art. 30a Ausnahmen von Verboten betreffend die Einfuhr, den Verkauf, die Lieferung, die Durchfuhr und den Transport von Gütern
 
 <sup>1</sup>
 
-Das SECO kann bis zum 30. Juni 2024 Ausnahmen von den Verboten nach den Artikeln 4, 5, 9, 9*a*, 9*b*, 10, 11, 11*a* und 14*b* bewilligen betreffend den Verkauf, die Lieferung, die Durchfuhr oder den Transport von in den entsprechenden Anhängen 1, 3, 4, 5, 16, 18, 19 und 23 aufgeführten Gütern und Technologien und von Gütern nach Anhang 2 GKV[^260] sowie den Verkauf, die Lizenzierung oder anderweitige Übertragung von Rechten des geistigen Eigentums oder Geschäftsgeheimnissen sowie die Gewährung von Rechten auf Zugang zu oder auf die Weiterverwendung von Materialien oder Informationen im Zusammenhang mit diesen Gütern und Technologien, die durch Rechte des geistigen Eigentums geschützt sind oder Geschäftsgeheimnisse darstellen, sofern:[^261]
+Das SECO kann bis zum 30. Juni 2024 Ausnahmen von den Verboten nach den Artikeln 4, 5, 9, 9*a*, 9*b*, 10, 11, 11*a* und 14*b* bewilligen betreffend den Verkauf, die Lieferung, die Durchfuhr oder den Transport von in den entsprechenden Anhängen 1, 3, 4, 5, 16, 18, 19 und 23 aufgeführten Gütern und Technologien und von Gütern nach Anhang 2 GKV[^261] sowie den Verkauf, die Lizenzierung oder anderweitige Übertragung von Rechten des geistigen Eigentums oder Geschäftsgeheimnissen sowie die Gewährung von Rechten auf Zugang zu oder auf die Weiterverwendung von Materialien oder Informationen im Zusammenhang mit diesen Gütern und Technologien, die durch Rechte des geistigen Eigentums geschützt sind oder Geschäftsgeheimnisse darstellen, sofern:[^262]
 
 - a. die genannten Tätigkeiten für den Abzug von Investitionen aus der Russischen Föderation oder den Abschluss von Geschäftstätigkeiten in der Russischen Föderation unbedingt erforderlich sind;
 - b.
@@ -1201,15 +1203,15 @@ Das SECO kann bis zum 30. Juni 2024 Ausnahmen von den Verboten nach den Artikeln
 
 <sup>2bis</sup>
 
-Es kann bis zum 30. September 2024 Ausnahmen von den Verboten nach Artikel 11 bewilligen betreffend den Verkauf, die Lieferung, die Durchfuhr oder den Transport von in Anhang 5 aufgeführten Gütern, sofern diese Tätigkeiten unbedingt erforderlich sind für den Abzug von Investitionen aus einem Joint Venture, das:[^262]
+Es kann bis zum 30. September 2024 Ausnahmen von den Verboten nach Artikel 11 bewilligen betreffend den Verkauf, die Lieferung, die Durchfuhr oder den Transport von in Anhang 5 aufgeführten Gütern, sofern diese Tätigkeiten unbedingt erforderlich sind für den Abzug von Investitionen aus einem Joint Venture, das:[^263]
 
 - a. eine Gasinfrastruktur zwischen der Russischen Föderation und Drittländern betreibt;
 - b. vor dem 3. März 2022 nach Schweizer Recht oder dem Recht eines EWR-Mitgliedstaats gegründet oder eingetragen wurde; und
-- c. eine russische juristische Person, Organisation oder Einrichtung umfasst.[^263]
+- c. eine russische juristische Person, Organisation oder Einrichtung umfasst.[^264]
 
 <sup>3</sup>
 
-Es kann Ausnahmen von den Verboten nach den Artikeln 14*a* und 14*c* betreffend die Einfuhr, die Durchfuhr und den Transport von in den Anhängen 17 und 20 aufgeführten Gütern bis zum 30. Juni 2024 bewilligen, sofern:[^264]
+Es kann Ausnahmen von den Verboten nach den Artikeln 14*a* und 14*c* betreffend die Einfuhr, die Durchfuhr und den Transport von in den Anhängen 17 und 20 aufgeführten Gütern bis zum 30. Juni 2024 bewilligen, sofern:[^265]
 
 - a. die genannten Tätigkeiten für den Abzug von Investitionen aus der Russischen Föderation oder den Abschluss von Geschäftstätigkeiten in der Russischen Föderation unbedingt erforderlich sind;
 - b.
@@ -1220,24 +1222,24 @@ Es kann Ausnahmen von den Verboten nach den Artikeln 14*a* und 14*c* betreffend 
   - 4. einer in der Russischen Föderation niedergelassenen juristischen Person, Organisation oder Einrichtung, die sich im Eigentum oder unter der alleinigen oder gemeinsamen Kontrolle einer nach Schweizer Recht oder dem Recht eines EWR-Mitgliedstaats gegründeten oder eingetragenen juristischen Person, Organisation oder Einrichtung befindet; und
 - c. sich die betreffenden Güter physisch in der Russischen Föderation befanden, bevor die jeweiligen Verbote nach den Artikeln 14*a* und 14*c* für diese Güter in Kraft getreten sind.
 
-###### Art. 30b[^265] Ausnahmen vom Verbot von Transaktionen mit staatseigenen Unternehmen
+###### Art. 30b[^266] Ausnahmen vom Verbot von Transaktionen mit staatseigenen Unternehmen
 
 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen vom Verbot von Transaktionen mit staatseigenen Unternehmen nach Artikel 24*a* Absatz 1 bewilligen, um Transaktionen zu ermöglichen, die für den Abzug von Investitionen und den Rückzug aus einer in der Schweiz oder einem EWR-Mitgliedstaat niedergelassenen juristischen Person, Organisation oder Einrichtung durch die in Artikel 24*a* Absatz 1 genannten Organisationen oder ihre Niederlassungen in der Schweiz oder in einem EWR-Mitgliedstaat bis zum 31. Dezember 2024 unbedingt erforderlich sind.
 
-###### Art. 30c Ausnahmen von den Verboten betreffend Dienstleistungen und Software[^266]
+###### Art. 30c Ausnahmen von den Verboten betreffend Dienstleistungen und Software[^267]
 
 <sup>1</sup>
 
 Das SECO kann bis zum 31. Juli 2024 nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen von den Verboten betreffend Dienstleistungen und Software nach Artikel 28*e* bewilligen, sofern:
 
 - a. die Dienstleistungen oder die Software für den Abzug von Investitionen aus der Russischen Föderation oder den Abschluss von Geschäftstätigkeiten in der Russischen Föderation unbedingt erforderlich sind; und
-- b. die Dienstleistungen oder die Software ausschliesslich zugunsten der aus dem Abzug von Investitionen hervorgehenden juristischen Personen, Organisationen oder Einrichtungen erbracht werden.[^267]
+- b. die Dienstleistungen oder die Software ausschliesslich zugunsten der aus dem Abzug von Investitionen hervorgehenden juristischen Personen, Organisationen oder Einrichtungen erbracht werden.[^268]
 
-<sup>2</sup> Es lehnt das Gesuch um Bewilligung einer Ausnahme nach Absatz 1 ab, wenn es hinreichende Gründe zur Annahme hat, dass die Dienstleistungen oder die Software mittelbar oder unmittelbar für die Regierung der Russischen Föderation, militärische Endnutzerinnen und Endnutzer oder eine militärische Endverwendung in der Russischen Föderation bestimmt sein könnten.[^268]
+<sup>2</sup> Es lehnt das Gesuch um Bewilligung einer Ausnahme nach Absatz 1 ab, wenn es hinreichende Gründe zur Annahme hat, dass die Dienstleistungen oder die Software mittelbar oder unmittelbar für die Regierung der Russischen Föderation, militärische Endnutzerinnen und Endnutzer oder eine militärische Endverwendung in der Russischen Föderation bestimmt sein könnten.[^269]
 
-<sup>3</sup> Es kann bis zum 31. März 2024 nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen vom Verbot nach Artikel 28*e* Absatz 1<sup>bis</sup> betreffend Dienstleistungen im Bereich Rechtsberatung bewilligen, sofern diese Dienstleistungen rechtlich erforderlich sind für den Abschluss des Verkaufs oder der Übertragung von Anteilen an einer in einem EWR-Mitgliedstaat oder der Schweiz niedergelassenen juristischen Person, Organisation oder Einrichtung, die von einer in der Russischen Föderation niedergelassenen juristischen Person, Organisation oder Einrichtung unmittelbar oder mittelbar gehalten werden.[^269]
+<sup>3</sup> Es kann bis zum 31. März 2024 nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen vom Verbot nach Artikel 28*e* Absatz 1<sup>bis</sup> betreffend Dienstleistungen im Bereich Rechtsberatung bewilligen, sofern diese Dienstleistungen rechtlich erforderlich sind für den Abschluss des Verkaufs oder der Übertragung von Anteilen an einer in einem EWR-Mitgliedstaat oder der Schweiz niedergelassenen juristischen Person, Organisation oder Einrichtung, die von einer in der Russischen Föderation niedergelassenen juristischen Person, Organisation oder Einrichtung unmittelbar oder mittelbar gehalten werden.[^270]
 
-# 4b. Abschnitt:[^270] Ausnahmebewilligungen für Güter und Dienstleistungen im Zusammenhang mit dem Kaspischen Pipeline-Konsortium
+# 4b. Abschnitt:[^271] Ausnahmebewilligungen für Güter und Dienstleistungen im Zusammenhang mit dem Kaspischen Pipeline-Konsortium
 
 ###### Art. 30d
 
@@ -1252,7 +1254,7 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD
 
 <sup>2</sup> Es kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen von den Verboten nach Artikel 28*e* Absatz 1 betreffend Dienstleistungen im Bereich Wirtschaftsprüfung, Artikel 28*e* Absatz 1<sup>bis</sup> betreffend Dienstleistungen in den Bereichen Ingenieurwesen und Rechtsberatung sowie Artikel 28*e*Absatz 1<sup>ter</sup> betreffend Dienstleistungen im Bereich technische physikalische und chemische Untersuchung bewilligen, sofern die Dienstleistungen für den Betrieb, die grundlegende Wartung, die Reparatur oder den Austausch von Komponenten der CPC-Pipeline und der zugehörigen Infrastrukturen erforderlich sind.
 
-# 4c. Abschnitt:[^271] Ausnahmen von Verboten aus Gründen der Sicherheit des Seeverkehrs
+# 4c. Abschnitt:[^272] Ausnahmen von Verboten aus Gründen der Sicherheit des Seeverkehrs
 
 ###### Art. 30e
 
@@ -1262,23 +1264,23 @@ Die Verbote nach dieser Verordnung gelten nicht für die Erbringung von aus Grü
 
 ###### Art. 31 Vollzug und Kontrolle
 
-<sup>1</sup> Das SECO überwacht den Vollzug der Artikel 2*a*, 4–6, 9–28*f* und 29*c*–30*d*.[^272]
+<sup>1</sup> Das SECO überwacht den Vollzug der Artikel 2*a*, 4–6, 9–28*f* und 29*c*–30*d*.[^273]
 
-<sup>1bis</sup> Das Bundesamt für Landwirtschaft überwacht den Vollzug von Artikel 14*c* Absatz 3.[^273]
+<sup>1bis</sup> Das Bundesamt für Landwirtschaft überwacht den Vollzug von Artikel 14*c* Absatz 3.[^274]
 
 <sup>2</sup> Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 29.
 
-<sup>2bis</sup> Das BAZL überwacht den Vollzug von Artikel 29*a*.[^274]
+<sup>2bis</sup> Das BAZL überwacht den Vollzug von Artikel 29*a*.[^275]
 
-<sup>2ter</sup> Das Bundesamt für Kommunikation überwacht den Vollzug von Artikel 29*b.*[^275]
+<sup>2ter</sup> Das Bundesamt für Kommunikation überwacht den Vollzug von Artikel 29*b.*[^276]
 
 <sup>3</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit.
 
-<sup>4</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen wie die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.[^276]
+<sup>4</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen wie die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.[^277]
 
-###### Art. 31a[^277] Bestimmungen zur Überführung von Gütern in ein Zollverfahren
+###### Art. 31a[^278] Bestimmungen zur Überführung von Gütern in ein Zollverfahren
 
-<sup>1</sup> Güter, die sich physisch in der Schweiz befinden und deren Gestellung gemäss Artikel 24 des Zollgesetzes vom 18. März 2005[^278] (ZG) vor dem Geltungsbeginn eines Einfuhrverbots erfolgt ist, dürfen durch das Bundesamt für Zoll und Grenzsicherheit (BAZG) in ein Zollverfahren nach den Artikeln 47 und 48 ZG überführt werden.
+<sup>1</sup> Güter, die sich physisch in der Schweiz befinden und deren Gestellung gemäss Artikel 24 des Zollgesetzes vom 18. März 2005[^279] (ZG) vor dem Geltungsbeginn eines Einfuhrverbots erfolgt ist, dürfen durch das Bundesamt für Zoll und Grenzsicherheit (BAZG) in ein Zollverfahren nach den Artikeln 47 und 48 ZG überführt werden.
 
 <sup>2</sup> Alle Verfahrensschritte, die für die Überführung von Gütern nach Absatz 1 in ein Zollverfahren erforderlich sind, sind zulässig.
 
@@ -1288,7 +1290,7 @@ Die Verbote nach dieser Verordnung gelten nicht für die Erbringung von aus Grü
 
 ###### Art. 32 Strafbestimmungen
 
-<sup>1</sup> Wer gegen die Artikel 2*a*, 4–6, 9–15, 17–20 und 22–30 verstösst, wird nach Artikel 9 EmbG bestraft.[^279]
+<sup>1</sup> Wer gegen die Artikel 2*a*, 4–6, 9–15, 17–20 und 22–30 verstösst, wird nach Artikel 9 EmbG bestraft.[^280]
 
 <sup>2</sup> Wer gegen die Artikel 16 und 21 verstösst, wird nach Artikel 10 EmbG bestraft.
 
@@ -1296,13 +1298,13 @@ Die Verbote nach dieser Verordnung gelten nicht für die Erbringung von aus Grü
 
 # 6. Abschnitt: Veröffentlichung und Schlussbestimmungen
 
-###### Art. 33[^280] Veröffentlichung
+###### Art. 33[^281] Veröffentlichung
 
 Die Inhalte der Anhänge 1, 2, 8–15, 23 und 25 werden in der Amtlichen Sammlung und in der Systematischen Sammlung des Bundesrechts nur durch Verweis veröffentlicht.
 
 ###### Art. 34 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 27. August 2014[^281] über Massnahmen im Zusammenhang mit der Situation in der Ukraine wird aufgehoben.
+Die Verordnung vom 27. August 2014[^282] über Massnahmen im Zusammenhang mit der Situation in der Ukraine wird aufgehoben.
 
 ###### Art. 35 Übergangsbestimmungen
 
@@ -1314,50 +1316,50 @@ Die Verordnung vom 27. August 2014[^281] über Massnahmen im Zusammenhang mit de
 
 <sup>4</sup> Das SECO bewilligt in Abweichung von den Verboten nach den Artikeln 4 Absätze 1 und 2 sowie 5 Absätze 1 und 2 bis zum 8. Mai 2022 gestellte Gesuche für Tätigkeiten, die für zivile Zwecke und zivile Endempfänger bestimmt sind und auf Verträgen beruhen, die vor dem 5. März 2022 abgeschlossen wurden. Endempfänger nach Anhang 2 sind von dieser Bestimmung erfasst, sofern die beantragten Tätigkeiten ausschliesslich ziviler Natur sind.
 
-<sup>5–7</sup> …[^282]
+<sup>5–7</sup> …[^283]
 
-<sup>8</sup> Artikel 14*a*Absätze 1 und 2[^283] sind nicht auf Geschäfte anwendbar, die vor dem 26. März 2022 vertraglich vereinbart wurden und bis zum 17. Juni 2022 erfüllt sind.[^284]
+<sup>8</sup> Artikel 14*a*Absätze 1 und 2[^284] sind nicht auf Geschäfte anwendbar, die vor dem 26. März 2022 vertraglich vereinbart wurden und bis zum 17. Juni 2022 erfüllt sind.[^285]
 
-<sup>9</sup> Artikel 10 ist nicht auf Geschäfte anwendbar, die vor dem 5. März 2022 vertraglich vereinbart wurden und bis zum 3. Juni 2022 erfüllt sind.[^285]
+<sup>9</sup> Artikel 10 ist nicht auf Geschäfte anwendbar, die vor dem 5. März 2022 vertraglich vereinbart wurden und bis zum 3. Juni 2022 erfüllt sind.[^286]
 
 <sup>10</sup>
 
 Artikel 11*a* ist nicht anwendbar auf Geschäfte über:
 
 - a. Güter nach Anhang 23 Ziffer 2, sofern das Geschäft vor dem 1. Februar 2024 vereinbart wurde und bis zum 3. Mai 2024 erfüllt ist;
-- b. Güter nach Anhang 23 Ziffer 3, sofern das Geschäft vor dem 1. Februar 2024 vereinbart wurde und bis zum 1. Juni 2024 erfüllt ist.[^286]
+- b. Güter nach Anhang 23 Ziffer 3, sofern das Geschäft vor dem 1. Februar 2024 vereinbart wurde und bis zum 1. Juni 2024 erfüllt ist.[^287]
 
-<sup>11</sup> …[^287]
+<sup>11</sup> …[^288]
 
-<sup>12</sup> und <sup>13</sup> …[^288]
+<sup>12</sup> und <sup>13</sup> …[^289]
 
-<sup>14</sup> Artikel 28*c* Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 28. April 2022 vertraglich vereinbart wurden und bis zum 29. Oktober 2022 erfüllt sind.[^289]
+<sup>14</sup> Artikel 28*c* Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 28. April 2022 vertraglich vereinbart wurden und bis zum 29. Oktober 2022 erfüllt sind.[^290]
 
 <sup>15</sup>
 
 Artikel 12*a*Absätze 1 und 2 ist nicht anwendbar:
 
 - a. auf Geschäfte über den Kauf, die Einfuhr, die Durchfuhr oder den Transport von Gütern der Zolltarifnummer 2709 00, die vor dem 30. Juni 2022 vertraglich vereinbart wurden und bis zum 5. Dezember 2022 erfüllt sind, sowie auf kurzfristige einmalige Geschäfte gleichen Inhalts, die bis zum 5. Dezember 2022 erfüllt sind, sofern bestehende Verträge bis zum 21. Juli 2022 und kurzfristige einmalige Geschäfte innerhalb von 10 Tagen nach ihrer Vollendung dem SECO gemeldet werden;
-- b. auf Geschäfte über den Kauf, die Einfuhr, die Durchfuhr oder den Transport von Gütern der Zolltarifnummer 2710, die vor dem 30. Juni 2022 vertraglich vereinbart wurden und bis zum 5. Februar 2023 erfüllt sind, sowie auf kurzfristige einmalige Geschäfte gleichen Inhalts, die bis zum 5. Februar 2023 erfüllt sind, sofern bestehende Verträge bis zum 21. Juli 2022 und kurzfristige einmalige Geschäfte innerhalb von 10 Tagen nach ihrer Vollendung dem SECO gemeldet werden.[^290]
+- b. auf Geschäfte über den Kauf, die Einfuhr, die Durchfuhr oder den Transport von Gütern der Zolltarifnummer 2710, die vor dem 30. Juni 2022 vertraglich vereinbart wurden und bis zum 5. Februar 2023 erfüllt sind, sowie auf kurzfristige einmalige Geschäfte gleichen Inhalts, die bis zum 5. Februar 2023 erfüllt sind, sofern bestehende Verträge bis zum 21. Juli 2022 und kurzfristige einmalige Geschäfte innerhalb von 10 Tagen nach ihrer Vollendung dem SECO gemeldet werden.[^291]
 
-<sup>16</sup> Artikel 12*b*Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 30. Juni 2022 vertraglich vereinbart wurden und bis zum 5. Dezember 2022 erfüllt sind.[^291]
+<sup>16</sup> Artikel 12*b*Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 30. Juni 2022 vertraglich vereinbart wurden und bis zum 5. Dezember 2022 erfüllt sind.[^292]
 
 <sup>17</sup>
 
 Artikel 24*a* Absatz 1 ist nicht anwendbar auf:
 
 - a. die Entgegennahme von Zahlungen, die von den Banken, Unternehmen oder Organisationen nach Artikel 24*a*Absatz 1 aufgrund von Verträgen geschuldet werden, die vor dem 15. Mai 2022 ausgeführt wurden;
-- b.[^292] Transaktionen, einschliesslich Verkäufe, die erforderlich sind für den Abschluss eines Joint Ventures oder eines Vorhabens mit einer ähnlichen Rechtsform, das vor dem 26. März 2022 gegründet wurde und an dem eine Bank, ein Unternehmen oder eine Organisation nach Artikel 24*a* Absatz 1 beteiligt ist, bis zum 31. Dezember 2024.[^293]
+- b.[^293] Transaktionen, einschliesslich Verkäufe, die erforderlich sind für den Abschluss eines Joint Ventures oder eines Vorhabens mit einer ähnlichen Rechtsform, das vor dem 26. März 2022 gegründet wurde und an dem eine Bank, ein Unternehmen oder eine Organisation nach Artikel 24*a* Absatz 1 beteiligt ist, bis zum 31. Dezember 2024.[^294]
 
-<sup>18</sup> Artikel 28*d*Absatz 1 ist nicht auf Transaktionen anwendbar, die erforderlich sind, um vor dem 28. April 2022 geschlossene Verträge, die mit den Bestimmungen von Artikel 28*d* nicht vereinbar sind, bis zum 31. Juli 2022 zu beenden.[^294]
+<sup>18</sup> Artikel 28*d*Absatz 1 ist nicht auf Transaktionen anwendbar, die erforderlich sind, um vor dem 28. April 2022 geschlossene Verträge, die mit den Bestimmungen von Artikel 28*d* nicht vereinbar sind, bis zum 31. Juli 2022 zu beenden.[^295]
 
-<sup>19</sup> …[^295]
+<sup>19</sup> …[^296]
 
-<sup>20</sup> …[^296]
+<sup>20</sup> …[^297]
 
-<sup>20bis</sup> …[^297]
+<sup>20bis</sup> …[^298]
 
-<sup>21–23</sup> …[^298]
+<sup>21–23</sup> …[^299]
 
 <sup>24</sup>
 
@@ -1366,7 +1368,7 @@ Artikel 12*b*Absatz 2 ist nicht anwendbar auf:
 - a. Geschäfte über die Erbringung von Dienstleistungen aller Art im Zusammenhang mit Rohöl der Zolltarifnummer 2709 00, die vor dem 30. Juni 2022 vertraglich vereinbart wurden und bis zum 5. Dezember 2022 erfüllt sind;
 - b. Geschäfte über die Erbringung von Dienstleistungen aller Art im Zusammenhang mit Erdölerzeugnissen der Zolltarifnummer 2710, die vor dem 30. Juni 2022 vertraglich vereinbart wurden und bis zum 5. Februar 2023 erfüllt sind;
 - c. Zahlungen von Versicherungsleistungen für Rohöl der Zolltarifnummer 2709 00, die nach dem 5. Dezember 2022 erfolgen und auf Versicherungsverträgen basieren, die vor dem 30. Juni 2022 geschlossen wurden, sofern der Versicherungsschutz zum Zeitpunkt der Zahlung nicht mehr besteht;
-- d. Zahlungen von Versicherungsleistungen für Erdölerzeugnisse der Zolltarifnummer 2710, die nach dem 5. Februar 2023 erfolgen und auf Versicherungsverträgen basieren, die vor dem 30. Juni 2022 geschlossen wurden, sofern der Versicherungsschutz zum Zeitpunkt der Zahlung nicht mehr besteht.[^299]
+- d. Zahlungen von Versicherungsleistungen für Erdölerzeugnisse der Zolltarifnummer 2710, die nach dem 5. Februar 2023 erfolgen und auf Versicherungsverträgen basieren, die vor dem 30. Juni 2022 geschlossen wurden, sofern der Versicherungsschutz zum Zeitpunkt der Zahlung nicht mehr besteht.[^300]
 
 <sup>25</sup>
 
@@ -1374,34 +1376,34 @@ Artikel 12*b* Absätze 1 und 2 ist nicht anwendbar auf:
 
 - a. den Transport von Rohöl der Zolltarifnummer 2709 00, wenn dieser bis zum 5. Dezember 2022 erfolgt;
 - b. den Transport von Erdölerzeugnissen der Zolltarifnummer 2710, wenn dieser bis zum 5. Februar 2023 erfolgt;
-- c.[^300]
+- c.[^301]
   den Transport von Rohöl und Erdölerzeugnissen während 90 Tagen nach einer Änderung von Anhang 28 und die Erbringung von technischer Hilfe, Vermittlungsdiensten und Finanzdienstleistungen sowie die Gewährung von Finanzmitteln im Zusammenhang mit einem solchen Transport, wenn:
   - 1. die genannten Tätigkeiten auf der Grundlage eines Vertrags erfolgen, der vor der Änderung von Anhang 28 geschlossen wurde, und
   - 2. der Einkaufspreis zum Zeitpunkt des Vertragsabschlusses die in Anhang 28 festgelegte Preisobergrenze nicht überstieg;
-- d.[^301] den Transport von Rohöl der Zolltarifnummer 2709 00 aus der Russischen Föderation oder mit Ursprung in der Russischen Föderation, das vor dem 16. Dezember 2022 im Verladehafen auf ein Schiff verladen und vor dem 19. Januar 2023 im Endbestimmungshafen entladen wurde und dessen Einkaufspreis die in Anhang 28 festgelegte Preisobergrenze übersteigt;
-- e.[^302] den Handel, die Vermittlung und den Transport von Erdölerzeugnissen der Zolltarifnummer 2710 aus der Russischen Föderation oder mit Ursprung in der Russischen Föderation, die vor dem 15. Februar 2023 im Verladehafen auf ein Schiff verladen und vor dem 11. April 2023 im Endbestimmungshafen entladen wurden und deren Einkaufspreis die in Anhang 28 festgelegte Preisobergrenze übersteigt.[^303]
+- d.[^302] den Transport von Rohöl der Zolltarifnummer 2709 00 aus der Russischen Föderation oder mit Ursprung in der Russischen Föderation, das vor dem 16. Dezember 2022 im Verladehafen auf ein Schiff verladen und vor dem 19. Januar 2023 im Endbestimmungshafen entladen wurde und dessen Einkaufspreis die in Anhang 28 festgelegte Preisobergrenze übersteigt;
+- e.[^303] den Handel, die Vermittlung und den Transport von Erdölerzeugnissen der Zolltarifnummer 2710 aus der Russischen Föderation oder mit Ursprung in der Russischen Föderation, die vor dem 15. Februar 2023 im Verladehafen auf ein Schiff verladen und vor dem 11. April 2023 im Endbestimmungshafen entladen wurden und deren Einkaufspreis die in Anhang 28 festgelegte Preisobergrenze übersteigt.[^304]
 
 <sup>26</sup>
 
 Artikel 24*a* Absatz 1 ist nicht anwendbar auf:
 
 - a. die Entgegennahme von Zahlungen, die von der in Anhang 15 unter der SSID-Nummer 175-57347 genannten Organisation aufgrund eines Vertrags geschuldet werden, der bis zum 4. Februar 2023 erfüllt wurde;
-- b.[^304] …
-- c.[^305] die Entgegennahme von Zahlungen, die von der in Anhang 15 unter der SSID-Nummer 175-59958 genannten Organisation aufgrund eines Vertrags geschuldet werden, der bis zum 26. April 2023 erfüllt wurde;
-- d.[^306] …[^307]
+- b.[^305] …
+- c.[^306] die Entgegennahme von Zahlungen, die von der in Anhang 15 unter der SSID-Nummer 175-59958 genannten Organisation aufgrund eines Vertrags geschuldet werden, der bis zum 26. April 2023 erfüllt wurde;
+- d.[^307] …[^308]
 
-<sup>27</sup> …[^308]
+<sup>27</sup> …[^309]
 
-<sup>28</sup> Artikel 28*e* Absatz 1<sup>quater</sup> ist nicht auf Geschäfte anwendbar, die erforderlich sind, um Verträge, die vor dem 1. Februar 2024 geschlossen wurden und mit den Bestimmungen von Artikel 28*e* nicht vereinbar sind, bis zum 3. Mai 2024 zu beenden.[^309]
+<sup>28</sup> Artikel 28*e* Absatz 1<sup>quater</sup> ist nicht auf Geschäfte anwendbar, die erforderlich sind, um Verträge, die vor dem 1. Februar 2024 geschlossen wurden und mit den Bestimmungen von Artikel 28*e* nicht vereinbar sind, bis zum 3. Mai 2024 zu beenden.[^310]
 
-<sup>29</sup> …[^310]
+<sup>29</sup> …[^311]
 
 <sup>30</sup>
 
 Artikel 14*c* ist nicht anwendbar auf Geschäfte über:
 
 - a. Güter der Zolltarifnummern 7205, 7408, 7604, 7605, 7607 und 7608, sofern das Geschäft vor dem 1. Februar 2024 vereinbart wurde und bis zum 3. Mai 2024 erfüllt ist;
-- b. Güter der Zolltarifnummern 2711 12, 2711 13, 2711 14, 2711 19 und 7202, sofern das Geschäft vor dem 1. Februar 2024 vereinbart wurde und bis zum 20. Dezember 2024 erfüllt ist.[^311]
+- b. Güter der Zolltarifnummern 2711 12, 2711 13, 2711 14, 2711 19 und 7202, sofern das Geschäft vor dem 1. Februar 2024 vereinbart wurde und bis zum 20. Dezember 2024 erfüllt ist.[^312]
 
 ###### Art. 36 Inkrafttreten
 
@@ -1411,17 +1413,17 @@ Anhang 1
 
 (Art. 5 Abs. 1 und 2)
 
-# Güter zur militärischen und technologischen Stärkung oder zur Entwicklung des Verteidigungs- und Sicherheitssektors[^312]
+# Güter zur militärischen und technologischen Stärkung oder zur Entwicklung des Verteidigungs- und Sicherheitssektors[^313]
 
 Anhang 2
 
 (Art. 6 Abs. 3 Bst. a, 35 Abs. 4)
 
-# Endempfänger nach Art. 6 Abs. 3 Bst. a, 35 Abs. 4[^313]
+# Endempfänger nach Art. 6 Abs. 3 Bst. a, 35 Abs. 4[^314]
 
 Anhang 3
 
-(Art. 9 Abs. 1–3 und 6<sup>bis</sup>–6<sup>quinquies</sup> sowie 14*f*Abs. 1[^314])
+(Art. 9 Abs. 1–3 und 6<sup>bis</sup>–6<sup>quinquies</sup> sowie 14*f*Abs. 1[^315])
 
 # Güter zur Verwendung für die Luft- und Raumfahrt
 
@@ -1732,49 +1734,49 @@ Anhang 8
 
 (Art. 15 Abs. 1 und 4 sowie 29 Abs. 1)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, <br>sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^315]
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, <br>sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^316]
 
 Anhang 9
 
 (Art. 18 Abs. 1 Bst. a und b sowie 19 Abs. 3 Bst. c)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^316]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^317]
 
 Anhang 10
 
 (Art. 18 Abs. 2 Bst. a und b)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^317]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^318]
 
 Anhang 11
 
 (Art. 18 Abs. 2 Bst. a und b)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^318]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^319]
 
 Anhang 12
 
 (Art. 18 Abs. 3 Bst. a)
 
-# Banken und andere Unternehmen <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^319]
+# Banken und andere Unternehmen <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^320]
 
 Anhang 13
 
 (Art. 18 Abs. 3 Bst. a)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^320]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^321]
 
 Anhang 14
 
 (Art. 27)
 
-# Banken und andere Unternehmen, die dem Verbot der Bereitstellung spezialisierter Nachrichtenübermittlungsdienste für den Zahlungsverkehr unterliegen[^321]
+# Banken und andere Unternehmen, die dem Verbot der Bereitstellung spezialisierter Nachrichtenübermittlungsdienste für den Zahlungsverkehr unterliegen[^322]
 
 Anhang 15
 
 (Art. 15 Abs. 9<sup>bis</sup>, 24*a* Abs. 1 Bst. a und 2 Bst. b und d sowie 28*b* Abs. 2<sup>bis</sup>)
 
-# Banken und andere Organisationen, <br>die Transaktionsverboten unterliegen[^322]
+# Banken und andere Organisationen, <br>die Transaktionsverboten unterliegen[^323]
 
 Anhang 16
 
@@ -2263,7 +2265,7 @@ Sofern in diesem Anhang nichts anderes angegeben ist, gilt das Verbot nach Artik
 
 Anhang 19
 
-(Art. 9*b* Abs. 1 und 14*f* Abs. 1[^323])
+(Art. 9*b* Abs. 1 und 14*f* Abs. 1[^324])
 
 # Flugturbinenkraftstoffe und Kraftstoffadditive
 
@@ -2535,7 +2537,7 @@ Anhang 23
 
 (Art. 11*a* Abs. 1)
 
-# Güter für die Stärkung der Industrie[^324]
+# Güter für die Stärkung der Industrie[^325]
 
 Anhang 23a
 
@@ -2575,7 +2577,7 @@ Anhang 25
 
 (Art. 29*b*)
 
-# Russische Medien[^325]
+# Russische Medien[^326]
 
 Anhang 26
 
@@ -2717,9 +2719,9 @@ Vanadium
 
 Anhang 31
 
-(Art. 14*f*Abs. 1[^326])
+(Art. 14*f*Abs. 1[^327])
 
-# Güter mit hoher Priorität[^327]
+# Güter mit hoher Priorität[^328]
 
 Anhang 32
 
@@ -2928,153 +2930,154 @@ Entwurfs- und Fertigungssoftware, die in den Bereichen Architektur, Ingenieurwes
 [^175]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
 [^176]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
 [^177]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
-[^178]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
-[^179]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^180]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
-[^181]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^178]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 2. März 2024 (AS 2024 51).
+[^179]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
+[^180]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^181]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
 [^182]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^183]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^184]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^185]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
-[^186]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^187]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
-[^188]: Fassung gemäss Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
-[^189]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
+[^183]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^184]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
+[^185]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^186]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
+[^187]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
+[^188]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^189]: Fassung gemäss Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
 [^190]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
-[^191]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
-[^192]: Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^193]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022 (AS 2022 708). Fassung gemäss Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr, Bst. b–d in Kraft seit 24. Febr. 2023 (AS 2023 31).
-[^194]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
-[^195]: Fassung gemäss Ziff. I der V vom 3. Aug. 2022, in Kraft seit 3. Aug. 2022 um 18.00 Uhr (AS 2022 436).
-[^196]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^197]: Eingefügt durch Ziff. I der V vom 3. Aug. 2022 (AS 2022 436). Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
+[^191]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
+[^192]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^193]: Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^194]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022 (AS 2022 708). Fassung gemäss Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr, Bst. b–d in Kraft seit 24. Febr. 2023 (AS 2023 31).
+[^195]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
+[^196]: Fassung gemäss Ziff. I der V vom 3. Aug. 2022, in Kraft seit 3. Aug. 2022 um 18.00 Uhr (AS 2022 436).
+[^197]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
 [^198]: Eingefügt durch Ziff. I der V vom 3. Aug. 2022 (AS 2022 436). Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
-[^199]: Eingefügt durch Ziff. I der V vom 3. Aug. 2022, in Kraft seit 3. Aug. 2022 um 18.00 Uhr (AS 2022 436).
-[^200]: Eingefügt durch Ziff. I der V vom 29. März 2023 (AS 2023 168). Aufgehoben durch Ziff. I der V vom 31. Jan. 2024, mit Wirkung seit 1. Febr. 2024 (AS 2024 51).
-[^201]: Fassung gemäss Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
-[^202]: Fassung gemäss Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
-[^203]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
-[^204]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^205]: Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^206]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^207]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 15. April 2022 (AS 2022 198).
-[^208]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
-[^209]: Eingefügt durch Ziff. I der V vom 25. März 2022 (AS 2022 198). Fassung gemäss Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
-[^210]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
-[^211]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
-[^212]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^213]: SR 0.422.10
-[^214]: SR 0.424.10
-[^215]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr, Abs. 2 seit 29. Mai 2022 (AS 2022 260).
-[^216]: Temporär aufgehoben durch Ziff. I der V vom 29. Juni 2022, mit Wirkung vom 29. Juni 2022 um 18.00 Uhr bis zum 31. Juli 2022 (AS 2022 381).
-[^217]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^218]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^219]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 381).
-[^220]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^221]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
-[^222]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^223]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
-[^224]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
+[^199]: Eingefügt durch Ziff. I der V vom 3. Aug. 2022 (AS 2022 436). Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
+[^200]: Eingefügt durch Ziff. I der V vom 3. Aug. 2022, in Kraft seit 3. Aug. 2022 um 18.00 Uhr (AS 2022 436).
+[^201]: Eingefügt durch Ziff. I der V vom 29. März 2023 (AS 2023 168). Aufgehoben durch Ziff. I der V vom 31. Jan. 2024, mit Wirkung seit 1. Febr. 2024 (AS 2024 51).
+[^202]: Fassung gemäss Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
+[^203]: Fassung gemäss Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
+[^204]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
+[^205]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^206]: Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^207]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^208]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 15. April 2022 (AS 2022 198).
+[^209]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
+[^210]: Eingefügt durch Ziff. I der V vom 25. März 2022 (AS 2022 198). Fassung gemäss Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
+[^211]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
+[^212]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
+[^213]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^214]: SR 0.422.10
+[^215]: SR 0.424.10
+[^216]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr, Abs. 2 seit 29. Mai 2022 (AS 2022 260).
+[^217]: Temporär aufgehoben durch Ziff. I der V vom 29. Juni 2022, mit Wirkung vom 29. Juni 2022 um 18.00 Uhr bis zum 31. Juli 2022 (AS 2022 381).
+[^218]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
+[^219]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^220]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 381).
+[^221]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^222]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
+[^223]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
+[^224]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
 [^225]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
-[^226]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
+[^226]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
 [^227]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
-[^228]: Fassung gemäss Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
-[^229]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022 (AS 2022 708). Fassung gemäss Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
-[^230]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
-[^231]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
-[^232]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023 (AS 2023 31). Aufgehoben durch Ziff. I der V vom 31. Jan. 2024, mit Wirkung seit 1. Febr. 2024 (AS 2024 51).
-[^233]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
-[^234]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
+[^228]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
+[^229]: Fassung gemäss Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
+[^230]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022 (AS 2022 708). Fassung gemäss Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
+[^231]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
+[^232]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
+[^233]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023 (AS 2023 31). Aufgehoben durch Ziff. I der V vom 31. Jan. 2024, mit Wirkung seit 1. Febr. 2024 (AS 2024 51).
+[^234]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
 [^235]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
 [^236]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
 [^237]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
 [^238]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
 [^239]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^240]: Eingefügt durch Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
-[^241]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
+[^240]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
+[^241]: Eingefügt durch Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
 [^242]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
 [^243]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
-[^244]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 27. April 2023 (AS 2023 168).
-[^245]: SR 142.204
-[^246]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^247]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
-[^248]: SR 748.111.1
-[^249]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
-[^250]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^251]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
-[^252]: SR 172.056.1
-[^253]: Diese Vereinbarung kann abgerufen werden unter www.lexfind.ch/fe/de/tol/33879/versions/219579/de
-[^254]: Diese Vereinbarung kann abgerufen werden unter www.lexfind.ch/fe/de/tol/33884/versions/219203/de
-[^255]: AS 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
-[^256]: AS 2014 877, 1003, 1213, 2479
-[^257]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^258]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^259]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
-[^260]: SR 946.202.1
-[^261]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
+[^244]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
+[^245]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 27. April 2023 (AS 2023 168).
+[^246]: SR 142.204
+[^247]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^248]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
+[^249]: SR 748.111.1
+[^250]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
+[^251]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^252]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
+[^253]: SR 172.056.1
+[^254]: Diese Vereinbarung kann abgerufen werden unter www.lexfind.ch/fe/de/tol/33879/versions/219579/de
+[^255]: Diese Vereinbarung kann abgerufen werden unter www.lexfind.ch/fe/de/tol/33884/versions/219203/de
+[^256]: AS 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
+[^257]: AS 2014 877, 1003, 1213, 2479
+[^258]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^259]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^260]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
+[^261]: SR 946.202.1
 [^262]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
-[^263]: Eingefügt durch Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
-[^264]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
+[^263]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
+[^264]: Eingefügt durch Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
 [^265]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
 [^266]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
 [^267]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
 [^268]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
-[^269]: Eingefügt durch Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
+[^269]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
 [^270]: Eingefügt durch Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
-[^271]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
-[^272]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
-[^273]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 29. Juli 2022 (AS 2022 260).
-[^274]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^275]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^276]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
-[^277]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
-[^278]: SR 631.0
-[^279]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
-[^280]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^281]: [AS 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144]
-[^282]: Eingefügt durch Ziff. I der V vom 25. März 2022 (AS 2022 198). Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
-[^283]: Heute: Artikel 14a Absätze 1 und 3
-[^284]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
-[^285]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^286]: Eingefügt durch Ziff. I der V vom 27. April 2022 (AS 2022 260). Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
-[^287]: Eingefügt durch Ziff. I der V vom 27. April 2022 (AS 2022 260). Aufgehoben durch Ziff. I der V vom 31. Jan. 2024, mit Wirkung seit 1. Febr. 2024 (AS 2024 51).
-[^288]: Eingefügt durch Ziff. I der V vom 27. April 2022 (AS 2022 260). Aufgehoben durch Ziff. I der V vom 16. Aug. 2023, mit Wirkung seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
-[^289]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^290]: Eingefügt durch Ziff. I der V vom 27. April 2022 (AS 2022 260). Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^291]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^292]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
-[^293]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^271]: Eingefügt durch Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
+[^272]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
+[^273]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
+[^274]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 29. Juli 2022 (AS 2022 260).
+[^275]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^276]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^277]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
+[^278]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
+[^279]: SR 631.0
+[^280]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
+[^281]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
+[^282]: [AS 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144]
+[^283]: Eingefügt durch Ziff. I der V vom 25. März 2022 (AS 2022 198). Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
+[^284]: Heute: Artikel 14a Absätze 1 und 3
+[^285]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^286]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^287]: Eingefügt durch Ziff. I der V vom 27. April 2022 (AS 2022 260). Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
+[^288]: Eingefügt durch Ziff. I der V vom 27. April 2022 (AS 2022 260). Aufgehoben durch Ziff. I der V vom 31. Jan. 2024, mit Wirkung seit 1. Febr. 2024 (AS 2024 51).
+[^289]: Eingefügt durch Ziff. I der V vom 27. April 2022 (AS 2022 260). Aufgehoben durch Ziff. I der V vom 16. Aug. 2023, mit Wirkung seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
+[^290]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^291]: Eingefügt durch Ziff. I der V vom 27. April 2022 (AS 2022 260). Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^292]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^293]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
 [^294]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^295]: Eingefügt durch Ziff. I der V vom 29. Juni 2022 (AS 2022 381). Aufgehoben durch Ziff. I der V vom 31. Jan. 2024, mit Wirkung seit 1. Febr. 2024 (AS 2024 51).
-[^296]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022 (AS 2022 708). Aufgehoben durch Ziff. I der V vom 31. Jan. 2024, mit Wirkung seit 1. Febr. 2024 (AS 2024 51).
-[^297]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023 (AS 2023 31). Aufgehoben durch Ziff. I der V vom 31. Jan. 2024, mit Wirkung seit 1. Febr. 2024 (AS 2024 51).
-[^298]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022 (AS 2022 708). Aufgehoben durch Ziff. I der V vom 16. Aug. 2023, mit Wirkung seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
-[^299]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^300]: Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft seit 16. Dez. 2022 um 18.00 Uhr (AS 2022 824).
-[^301]: Eingefügt durch Ziff. I der V vom 16. Dez. 2022 (AS 2022 824). Fassung gemäss Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
-[^302]: Eingefügt durch Ziff. I der V vom 15. Febr. 2023, in Kraft seit 15. Febr. 2023 um 18.00 Uhr (AS 2023 71).
-[^303]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^304]: Aufgehoben durch Ziff. I der V vom 31. Jan. 2024, mit Wirkung seit 1. Febr. 2024 (AS 2024 51).
-[^305]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
-[^306]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023 (AS 2023 31). Aufgehoben durch Ziff. I der V vom 31. Jan. 2024, mit Wirkung seit 1. Febr. 2024 (AS 2024 51).
-[^307]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^308]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022 (AS 2022 708). Aufgehoben durch Ziff. I der V vom 31. Jan. 2024, mit Wirkung seit 1. Febr. 2024 (AS 2024 51).
-[^309]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023 (AS 2023 31). Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
-[^310]: Tritt am 20. März 2024 in Kraft (AS 2024 51).
-[^311]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
-[^312]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/94 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^295]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^296]: Eingefügt durch Ziff. I der V vom 29. Juni 2022 (AS 2022 381). Aufgehoben durch Ziff. I der V vom 31. Jan. 2024, mit Wirkung seit 1. Febr. 2024 (AS 2024 51).
+[^297]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022 (AS 2022 708). Aufgehoben durch Ziff. I der V vom 31. Jan. 2024, mit Wirkung seit 1. Febr. 2024 (AS 2024 51).
+[^298]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023 (AS 2023 31). Aufgehoben durch Ziff. I der V vom 31. Jan. 2024, mit Wirkung seit 1. Febr. 2024 (AS 2024 51).
+[^299]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022 (AS 2022 708). Aufgehoben durch Ziff. I der V vom 16. Aug. 2023, mit Wirkung seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
+[^300]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
+[^301]: Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft seit 16. Dez. 2022 um 18.00 Uhr (AS 2022 824).
+[^302]: Eingefügt durch Ziff. I der V vom 16. Dez. 2022 (AS 2022 824). Fassung gemäss Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
+[^303]: Eingefügt durch Ziff. I der V vom 15. Febr. 2023, in Kraft seit 15. Febr. 2023 um 18.00 Uhr (AS 2023 71).
+[^304]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
+[^305]: Aufgehoben durch Ziff. I der V vom 31. Jan. 2024, mit Wirkung seit 1. Febr. 2024 (AS 2024 51).
+[^306]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
+[^307]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023 (AS 2023 31). Aufgehoben durch Ziff. I der V vom 31. Jan. 2024, mit Wirkung seit 1. Febr. 2024 (AS 2024 51).
+[^308]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
+[^309]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022 (AS 2022 708). Aufgehoben durch Ziff. I der V vom 31. Jan. 2024, mit Wirkung seit 1. Febr. 2024 (AS 2024 51).
+[^310]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023 (AS 2023 31). Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
+[^311]: Tritt am 20. März 2024 in Kraft (AS 2024 51).
+[^312]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. Febr. 2024 (AS 2024 51).
 [^313]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/94 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^314]: In Kraft seit 20. März 2024.
-[^315]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/94 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^316]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^314]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/94 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^315]: In Kraft seit 20. März 2024.
+[^316]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/94 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^317]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^318]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^319]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^320]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^321]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^322]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/708 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^323]: In Kraft seit 20. März 2024.
-[^324]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/94 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^325]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/575 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^326]: In Kraft seit 20. März 2024.
-[^327]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/51 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^322]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^323]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/708 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^324]: In Kraft seit 20. März 2024.
+[^325]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/94 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^326]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/575 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^327]: In Kraft seit 20. März 2024.
+[^328]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/51 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
