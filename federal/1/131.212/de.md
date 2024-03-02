@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga"
 title: "Verfassung des Kantons Bern, vom 6. Juni 1993 (KV)"
 short: "KV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1994-1_401_401_361_fga-20240101-de-xml-4.xml"
+version: "2024-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga/20240303/de/xml/fedlex-data-admin-ch-eli-cc-1994-1_401_401_361_fga-20240303-de-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Verfassung<br>des Kantons Bern (KV)[^1]
 
-vom 6. Juni 1993 (Stand am 1. Januar 2024)[^2]
+vom 6. Juni 1993 (Stand am 3. März 2024)[^2]
 
 In der Absicht, Freiheit und Recht zu schützen und ein Gemeinwesen zu gestalten, in dem alle in Verantwortung gegenüber der Schöpfung zusammenleben,
 
@@ -676,11 +676,12 @@ Initiativen sind ganz oder teilweise ungültig zu erklären, wenn sie:
 Obligatorisch unterliegen der Volksabstimmung:
 
 - a. Verfassungsrevisionen;
+- a1.[^14] dringliche Gesetze;
 - b. Initiativen, denen der Grosse Rat nicht zustimmt oder denen er einen Gegenvorschlag gegenüberstellt;
 - c. interkantonale und internationale Verträge, die mit der Verfassung nicht vereinbar sind;
 - d. Änderungen des Kantonsgebietes, ausgenommen Grenzkorrekturen.
 
-<sup>2</sup> Vorlagen, die der fakultativen Volksabstimmung unterliegen, werden der obligatorischen Volksabstimmung unterstellt, wenn 100 Mitglieder des Grossen Rates es verlangen.[^14]
+<sup>2</sup> Vorlagen, die der fakultativen Volksabstimmung unterliegen, werden der obligatorischen Volksabstimmung unterstellt, wenn 100 Mitglieder des Grossen Rates es verlangen.[^15]
 
 ### Fakultative Volksabstimmung
 
@@ -695,7 +696,7 @@ Ferner unterliegen der Volksabstimmung, wenn das Referendum zustande gekommen is
 - c. Ausgabenbeschlüsse des Grossen Rates, sofern sie einmalige Ausgaben über zwei Millionen Franken oder wiederkehrende Ausgaben über 400 000 Franken betreffen;
 - d. Konzessionsbeschlüsse des Grossen Rates;
 - e. Grundsatzbeschlüsse des Grossen Rates;
-- f.[^15] weitere Sachbeschlüsse des Grossen Rates, wenn das Gesetz es vorschreibt sowie wenn der Grosse Rat oder 70 seiner Mitglieder es verlangen. Nicht referendumsfähig sind Wahlen, Justizgeschäfte, der Geschäftsbericht und der Voranschlag.
+- f.[^16] weitere Sachbeschlüsse des Grossen Rates, wenn das Gesetz es vorschreibt sowie wenn der Grosse Rat oder 70 seiner Mitglieder es verlangen. Nicht referendumsfähig sind Wahlen, Justizgeschäfte, der Geschäftsbericht und der Voranschlag.
 
 <sup>2</sup> Das Referendum ist zustande gekommen, wenn innert drei Monaten seit Publikation der Vorlage 10 000 Stimmberechtigte die Volksabstimmung über den Gegenstand verlangen.
 
@@ -705,9 +706,9 @@ Ferner unterliegen der Volksabstimmung, wenn das Referendum zustande gekommen is
 
 <sup>1</sup> Eine Abstimmungsvorlage ist angenommen, wenn sie die Mehrheit der im Kanton gültig abgegebenen Stimmen erhalten hat.
 
-<sup>2</sup> Der Grosse Rat kann in einer Vorlage, die der Volksabstimmung untersteht, einen Eventualantrag stellen. Findet die Volksabstimmung statt und wird kein Volksvorschlag nach Absatz 3 eingereicht, so ist neben der Hauptvorlage auch der Eventualantrag den Stimmberechtigten zu unterbreiten. Findet keine Volksabstimmung statt oder wird ein Volksvorschlag eingereicht, so fällt der Eventualantrag dahin.[^16]
+<sup>2</sup> Der Grosse Rat kann in einer Vorlage, die der Volksabstimmung untersteht, einen Eventualantrag stellen. Findet die Volksabstimmung statt und wird kein Volksvorschlag nach Absatz 3 eingereicht, so ist neben der Hauptvorlage auch der Eventualantrag den Stimmberechtigten zu unterbreiten. Findet keine Volksabstimmung statt oder wird ein Volksvorschlag eingereicht, so fällt der Eventualantrag dahin.[^17]
 
-<sup>3</sup> 10 000 Stimmberechtigte können innert drei Monaten seit Publikation eines Gesetzes oder eines Grundsatzbeschlusses einen Volksvorschlag einreichen. Dieser gilt als Referendum.[^17]
+<sup>3</sup> 10 000 Stimmberechtigte können innert drei Monaten seit Publikation eines Gesetzes oder eines Grundsatzbeschlusses einen Volksvorschlag einreichen. Dieser gilt als Referendum.[^18]
 
 <sup>4</sup> Bei Eventualanträgen und Volksvorschlägen findet das gleiche Abstimmungsverfahren wie bei einem Gegenvorschlag zu einer Initiative Anwendung.
 
@@ -762,18 +763,18 @@ Ferner unterliegen der Volksabstimmung, wenn das Referendum zustande gekommen is
 Dem Grossen Rat dürfen nicht gleichzeitig angehören:
 
 - a. die Mitglieder des Regierungsrates;
-- b.[^18] die Mitglieder der kantonalen richterlichen Behörden und der Staatsanwaltschaft;
-- c.[^19] das Personal der zentralen und der dezentralen kantonalen Verwaltung;
-- c1.[^20] das Personal der Gerichtsbehörden und der Staatsanwaltschaft;
+- b.[^19] die Mitglieder der kantonalen richterlichen Behörden und der Staatsanwaltschaft;
+- c.[^20] das Personal der zentralen und der dezentralen kantonalen Verwaltung;
+- c1.[^21] das Personal der Gerichtsbehörden und der Staatsanwaltschaft;
 - d. weitere Personen, sofern das Gesetz es vorsieht.
 
-<sup>1a</sup> Das Gesetz kann in begründeten Fällen Ausnahmen von Absatz 1 Buchstabe c vorsehen.[^21]
+<sup>1a</sup> Das Gesetz kann in begründeten Fällen Ausnahmen von Absatz 1 Buchstabe c vorsehen.[^22]
 
-<sup>2</sup> Wer Mitglied einer kantonalen Gerichtsbehörde oder der Staatsanwaltschaft ist, darf nicht gleichzeitig dem Regierungsrat oder der zentralen oder dezentralen kantonalen Verwaltung angehören.[^22]
+<sup>2</sup> Wer Mitglied einer kantonalen Gerichtsbehörde oder der Staatsanwaltschaft ist, darf nicht gleichzeitig dem Regierungsrat oder der zentralen oder dezentralen kantonalen Verwaltung angehören.[^23]
 
 <sup>3</sup> Die Mitglieder des Regierungsrates dürfen nicht der Bundesversammlung angehören.
 
-<sup>4</sup> Mitglieder von Behörden sowie das Personal der kantonalen Verwaltung, der Gerichtsbehörden und der Staatsanwaltschaft haben bei Geschäften, die sie unmittelbar betreffen, in den Ausstand zu treten.[^23]
+<sup>4</sup> Mitglieder von Behörden sowie das Personal der kantonalen Verwaltung, der Gerichtsbehörden und der Staatsanwaltschaft haben bei Geschäften, die sie unmittelbar betreffen, in den Ausstand zu treten.[^24]
 
 ### Delegationen
 
@@ -815,7 +816,7 @@ Die Behörden müssen über ihre Tätigkeit ausreichend informieren.
 
 ### Mitglieder, Amtsdauer
 
-###### Art. 72[^24]
+###### Art. 72[^25]
 
 Der Grosse Rat besteht aus 160 Mitgliedern, die für eine vierjährige Amtsdauer gewählt werden.
 
@@ -825,11 +826,11 @@ Der Grosse Rat besteht aus 160 Mitgliedern, die für eine vierjährige Amtsdauer
 
 <sup>1</sup> Der Grosse Rat wird im Verhältniswahlverfahren gewählt.
 
-<sup>2</sup> Das Gesetz bezeichnet die Wahlkreise.[^25]
+<sup>2</sup> Das Gesetz bezeichnet die Wahlkreise.[^26]
 
-<sup>3</sup> Die Mandate werden entsprechend der Einwohnerzahl den Wahlkreisen zugeordnet. Dem Wahlkreis Berner Jura werden zwölf Mandate garantiert. Es ist eine angemessene Vertretung der französischsprachigen Minderheit des Wahlkreises Biel-Seeland sicherzustellen.[^26]
+<sup>3</sup> Die Mandate werden entsprechend der Einwohnerzahl den Wahlkreisen zugeordnet. Dem Wahlkreis Berner Jura werden zwölf Mandate garantiert. Es ist eine angemessene Vertretung der französischsprachigen Minderheit des Wahlkreises Biel-Seeland sicherzustellen.[^27]
 
-<sup>4</sup> Die Sitzverteilung an die Listen richtet sich nach den in den Wahlkreisen erzielten Parteistimmen.[^27]
+<sup>4</sup> Die Sitzverteilung an die Listen richtet sich nach den in den Wahlkreisen erzielten Parteistimmen.[^28]
 
 ### Rechtsetzung
 
@@ -842,9 +843,19 @@ Der Grosse Rat besteht aus 160 Mitgliedern, die für eine vierjährige Amtsdauer
 - a. die internationalen Verträge sowie
 - b. die interkantonalen Verträge, soweit diese nicht in die alleinige Zuständigkeit des Regierungsrates fallen.
 
+### Rechtsetzung bei Dringlichkeit
+
+###### Art. 74a[^29]
+
+<sup>1</sup> Ein Gesetz, dessen Inkrafttreten keinen Aufschub duldet, kann sofort in Kraft gesetzt werden, wenn es der Grosse Rat mit einer Mehrheit von zwei Dritteln seiner Mitglieder beschliesst.
+
+<sup>2</sup> Zu einem Gesetz gemäss Absatz 1 sind Eventualanträge gemäss Artikel 63 Absatz 2 ausgeschlossen.
+
+<sup>3</sup> Die Volksabstimmung gemäss Artikel 61 Absatz 1 Buchstabe a1 findet spätestens sechs Monate nach Inkrafttreten des dringlichen Gesetzes statt. Bei Ablehnung tritt das dringliche Gesetz unmittelbar nach der Volksabstimmung ausser Kraft.
+
 ### Planung
 
-###### Art. 75[^28]
+###### Art. 75[^30]
 
 Der Grosse Rat behandelt den Bericht über die Richtlinien der Regierungspolitik, den Aufgaben- und Finanzplan sowie weitere grundlegende Pläne in einzelnen Aufgabenbereichen.
 
@@ -855,10 +866,10 @@ Der Grosse Rat behandelt den Bericht über die Richtlinien der Regierungspolitik
 Der Grosse Rat beschliesst über:
 
 - a. den Voranschlag;
-- b.[^29] den Geschäftsbericht;
+- b.[^31] den Geschäftsbericht;
 - c. die Steueranlage;
 - d. den Rahmen einer Neuverschuldung;
-- e.[^30] Ausgaben, soweit sie nicht in die Zuständigkeit des Regierungsrates oder der Justizverwaltungsleitung fallen.
+- e.[^32] Ausgaben, soweit sie nicht in die Zuständigkeit des Regierungsrates oder der Justizverwaltungsleitung fallen.
 
 ### Wahlen
 
@@ -872,8 +883,8 @@ Der Grosse Rat wählt:
 - b. die Regierungspräsidentin oder den Regierungspräsidenten;
 - c. die Staatsschreiberin oder den Staatsschreiber;
 - d. die Präsidentin oder den Präsidenten von Obergericht und Verwaltungsgericht;
-- e.[^31] die übrigen Mitglieder der Gerichte, soweit das Gesetz nichts anderes bestimmt;
-- f.[^32] die Generalstaatsanwältin oder den Generalstaatsanwalt sowie die stellvertretenden Generalstaatsanwältinnen und Generalstaatsanwälte.
+- e.[^33] die übrigen Mitglieder der Gerichte, soweit das Gesetz nichts anderes bestimmt;
+- f.[^34] die Generalstaatsanwältin oder den Generalstaatsanwalt sowie die stellvertretenden Generalstaatsanwältinnen und Generalstaatsanwälte.
 
 <sup>2</sup> Das Gesetz kann ihm weitere Wahlen übertragen.
 
@@ -886,9 +897,9 @@ Der Grosse Rat wählt:
 Der Grosse Rat beaufsichtigt:
 
 - a. die Regierung;
-- b. die Geschäftsführung der Justizverwaltungsleitung, der obersten Gerichte und der Generalstaatsanwaltschaft.[^33]
+- b. die Geschäftsführung der Justizverwaltungsleitung, der obersten Gerichte und der Generalstaatsanwaltschaft.[^35]
 
-<sup>2</sup> Er übt die Oberaufsicht über die Verwaltung und die anderen Träger öffentlicher Aufgaben aus.[^34]
+<sup>2</sup> Er übt die Oberaufsicht über die Verwaltung und die anderen Träger öffentlicher Aufgaben aus.[^36]
 
 ### Weitere<br>Befugnisse
 
@@ -899,11 +910,11 @@ Der Grosse Rat beaufsichtigt:
 Der Grosse Rat:
 
 - a. berät und beschliesst über alle Gegenstände, die der Volksabstimmung unterliegen;
-- b. übt die von der Bundesverfassung[^35] den Kantonen eingeräumten Mitwirkungsrechte aus;
+- b. übt die von der Bundesverfassung[^37] den Kantonen eingeräumten Mitwirkungsrechte aus;
 - c. kann bei Vernehmlassungen an Bundesbehörden Stellung nehmen;
 - d. entscheidet Zuständigkeitskonflikte zwischen den obersten kantonalen Behörden;
 - e. beschliesst über Amnestie und Begnadigungen;
-- f.[^36] …
+- f.[^38] …
 - g. erfüllt weitere Aufgaben, die ihm durch Verfassung oder Gesetzgebung übertragen werden.
 
 <sup>2</sup> Das Gesetz überträgt die Kompetenz zur Verleihung, Änderung, Erneuerung und Übertragung von wichtigen Konzessionen dem Grossen Rat.
@@ -952,7 +963,7 @@ Der Grosse Rat:
 
 ### Stellung der Justizverwaltungs-leitung im Grossen Rat
 
-###### Art. 83a[^37]
+###### Art. 83a[^39]
 
 <sup>1</sup> Die Justizverwaltungsleitung hat das Recht, dem Grossen Rat in den im Gesetz vorgesehenen Geschäften Anträge zu stellen.
 
@@ -1021,7 +1032,7 @@ Der Regierungsrat bestimmt unter Vorbehalt der Zuständigkeiten des Grossen Rate
 
 ###### Art. 89
 
-<sup>1</sup> Der Regierungsrat erstellt den Aufgaben- und Finanzplan und verabschiedet den Voranschlag und den Geschäftsbericht zuhanden des Grossen Rates.[^38]
+<sup>1</sup> Der Regierungsrat erstellt den Aufgaben- und Finanzplan und verabschiedet den Voranschlag und den Geschäftsbericht zuhanden des Grossen Rates.[^40]
 
 <sup>2</sup>
 
@@ -1070,7 +1081,7 @@ Der Regierungsrat kann ohne gesetzliche Grundlage Massnahmen ergreifen, um einge
 
 ### Bezirksverwaltung
 
-###### Art. 93[^39]
+###### Art. 93[^41]
 
 <sup>1</sup> Die Verwaltungsregionen und die Verwaltungskreise sind die ordentlichen dezentralen Verwaltungseinheiten des Kantons. Sie werden durch das Gesetz bezeichnet.
 
@@ -1117,23 +1128,23 @@ Im Gesetz zu regeln sind namentlich:
 
 Durch Gesetz kann eine kantonale Ombudsstelle geschaffen werden.
 
-## 5.5 Gerichte und Staatsanwaltschaft[^40]
+## 5.5 Gerichte und Staatsanwaltschaft[^42]
 
 ### Allgemeines
 
 ###### Art. 97
 
-<sup>1</sup> Die Gerichte und die Staatsanwaltschaft sind in der Rechtsprechung und der Strafverfolgung unabhängig und nur dem Recht verpflichtet.[^41]
+<sup>1</sup> Die Gerichte und die Staatsanwaltschaft sind in der Rechtsprechung und der Strafverfolgung unabhängig und nur dem Recht verpflichtet.[^43]
 
-<sup>1a</sup> Sie verwalten sich selbst, soweit das Gesetz nichts anderes bestimmt.[^42]
+<sup>1a</sup> Sie verwalten sich selbst, soweit das Gesetz nichts anderes bestimmt.[^44]
 
 <sup>2</sup> Die Gerichtsverhandlungen sind öffentlich. Die Urteile sind schriftlich zu begründen. Das Gesetz bezeichnet die Ausnahmen.
 
-<sup>3</sup> Das Gesetz regelt die Organisation und die Zuständigkeit der Gerichte und der Staatsanwaltschaft.[^43]
+<sup>3</sup> Das Gesetz regelt die Organisation und die Zuständigkeit der Gerichte und der Staatsanwaltschaft.[^45]
 
 ### Justizverwaltungsleitung
 
-###### Art. 97a[^44]
+###### Art. 97a[^46]
 
 <sup>1</sup> Die Justizverwaltungsleitung ist das gemeinsame Organ von Obergericht, Verwaltungsgericht und Generalstaatsanwaltschaft für die Selbstverwaltung der Justiz.
 
@@ -1157,9 +1168,9 @@ Die Zivilgerichtsbarkeit wird ausgeübt durch:
 
 - a. die Schlichtungsbehörden;
 - b. die Regionalgerichte.
-- c. das Obergericht.[^45]
+- c. das Obergericht.[^47]
 
-<sup>2</sup> Durch Gesetz können besondere richterliche Behörden eingesetzt werden.[^46]
+<sup>2</sup> Durch Gesetz können besondere richterliche Behörden eingesetzt werden.[^48]
 
 ### Strafgerichte
 
@@ -1169,11 +1180,11 @@ Die Zivilgerichtsbarkeit wird ausgeübt durch:
 
 Die Strafgerichtsbarkeit wird ausgeübt durch:
 
-- a.[^47] die Regionalgerichte;
-- b.–d.[^48] …
+- a.[^49] die Regionalgerichte;
+- b.–d.[^50] …
 - e. das Obergericht.
 
-<sup>1a</sup> Durch Gesetz können besondere richterliche Behörden eingesetzt werden.[^49]
+<sup>1a</sup> Durch Gesetz können besondere richterliche Behörden eingesetzt werden.[^51]
 
 <sup>2</sup> Durch Gesetz können Verwaltungsstrafbefugnisse auch den Verwaltungsbehörden des Kantons und der Gemeinden übertragen werden. Die richterliche Überprüfung bleibt vorbehalten.
 
@@ -1187,7 +1198,7 @@ Die Strafgerichtsbarkeit wird ausgeübt durch:
 
 ### Staatsanwaltschaft
 
-###### Art. 100a[^50]
+###### Art. 100a[^52]
 
 Die Staatsanwaltschaft nimmt die ihr im Gesetz zugewiesenen Aufgaben im Bereich der Strafverfolgung wahr.
 
@@ -1207,7 +1218,7 @@ Die Staatsanwaltschaft nimmt die ihr im Gesetz zugewiesenen Aufgaben im Bereich 
 
 ## Schuldenbremse für die Erfolgs-rechnung
 
-###### Art. 101a[^51]
+###### Art. 101a[^53]
 
 <sup>1</sup> Das Budget darf nur einen Aufwandüberschuss aufweisen, wenn dieser durch einen Bilanzüberschuss gedeckt ist.
 
@@ -1221,21 +1232,21 @@ Die Staatsanwaltschaft nimmt die ihr im Gesetz zugewiesenen Aufgaben im Bereich 
 
 ## Schuldenbremse für die Investitionsrechnung
 
-###### Art. 101b[^52]
+###### Art. 101b[^54]
 
 <sup>1</sup> Der Selbstfinanzierungsgrad der Nettoinvestitionen hat mittelfristig mindestens 100 Prozent zu betragen.
 
-<sup>2</sup> Ein Selbstfinanzierungsgrad der Nettoinvestitionen unter 100 Prozent im Budget ist im Aufgaben- und Finanzplan zu kompensieren, soweit er nicht durch Finanzierungsüber-schüsse der fünf dem Budgetjahr vorausgegangenen Jahre gedeckt ist.[^53]
+<sup>2</sup> Ein Selbstfinanzierungsgrad der Nettoinvestitionen unter 100 Prozent im Budget ist im Aufgaben- und Finanzplan zu kompensieren, soweit er nicht durch Finanzierungsüber-schüsse der fünf dem Budgetjahr vorausgegangenen Jahre gedeckt ist.[^55]
 
-<sup>3</sup> Ein Finanzierungsfehlbetrag im Geschäftsbericht ist innert fünf Jahren zu kompensieren, soweit er nicht durch Finanzierungsüberschüsse der fünf dem Rechnungsjahr vorausgegangenen Jahre gedeckt ist.[^54]
+<sup>3</sup> Ein Finanzierungsfehlbetrag im Geschäftsbericht ist innert fünf Jahren zu kompensieren, soweit er nicht durch Finanzierungsüberschüsse der fünf dem Rechnungsjahr vorausgegangenen Jahre gedeckt ist.[^56]
 
-<sup>4</sup> Der Grosse Rat kann die Frist für die Kompensation des Finanzierungsfehlbetrags mit Zustimmung von drei Fünfteln seiner Mitglieder auf neun Jahre verlängern oder ganz auf die Kompensation verzichten.[^55]
+<sup>4</sup> Der Grosse Rat kann die Frist für die Kompensation des Finanzierungsfehlbetrags mit Zustimmung von drei Fünfteln seiner Mitglieder auf neun Jahre verlängern oder ganz auf die Kompensation verzichten.[^57]
 
-<sup>5</sup> Die Absätze 1–4 gelangen zur Anwendung, wenn die Nettoschuldenquote, definiert als Nettoschuld I relativ zum kantonalen Bruttoinlandprodukt, einen Wert von sechs Prozent übersteigt. Massgebend ist die Quote am Ende des vorausgegangenen Kalenderjahres.[^56]
+<sup>5</sup> Die Absätze 1–4 gelangen zur Anwendung, wenn die Nettoschuldenquote, definiert als Nettoschuld I relativ zum kantonalen Bruttoinlandprodukt, einen Wert von sechs Prozent übersteigt. Massgebend ist die Quote am Ende des vorausgegangenen Kalenderjahres.[^58]
 
 ## Steuererhöhungsbremse
 
-###### Art. 101c[^57]
+###### Art. 101c[^59]
 
 Jede Erhöhung der Steueranlage durch den Grossen Rat, die gesamthaft zu mehr Steuereinnahmen des Kantons führt, bedarf der Zustimmung der Mehrheit seiner Mitglieder.
 
@@ -1319,13 +1330,13 @@ Der Kanton Bern kennt folgende Gemeindearten:
 
 <sup>1</sup> Bestand, Gebiet und Vermögen der Gemeinden sind gewährleistet.
 
-<sup>2</sup> Der Regierungsrat genehmigt die Bildung, Aufhebung oder Veränderung des Gebiets sowie den Zusammenschluss von Gemeinden, wenn die betroffenen Gemeinden zugestimmt haben. Lehnt er die Genehmigung ab, entscheidet der Grosse Rat.[^58]
+<sup>2</sup> Der Regierungsrat genehmigt die Bildung, Aufhebung oder Veränderung des Gebiets sowie den Zusammenschluss von Gemeinden, wenn die betroffenen Gemeinden zugestimmt haben. Lehnt er die Genehmigung ab, entscheidet der Grosse Rat.[^60]
 
-<sup>3</sup> Der Grosse Rat kann den Zusammenschluss von Gemeinden gegen ihren Willen anordnen, wenn es überwiegende kommunale, regionale oder kantonale Interessen erfordern. Die betroffenen Gemeinden sind vorher anzuhören.[^59]
+<sup>3</sup> Der Grosse Rat kann den Zusammenschluss von Gemeinden gegen ihren Willen anordnen, wenn es überwiegende kommunale, regionale oder kantonale Interessen erfordern. Die betroffenen Gemeinden sind vorher anzuhören.[^61]
 
-<sup>4</sup> Das Gesetz regelt das Nähere, insbesondere die Voraussetzungen und das Verfahren für die Anordnung eines Zusammenschlusses von Gemeinden gegen ihren Willen.[^60]
+<sup>4</sup> Das Gesetz regelt das Nähere, insbesondere die Voraussetzungen und das Verfahren für die Anordnung eines Zusammenschlusses von Gemeinden gegen ihren Willen.[^62]
 
-<sup>5</sup> Der Kanton fördert den Zusammenschluss von Gemeinden.[^61]
+<sup>5</sup> Der Kanton fördert den Zusammenschluss von Gemeinden.[^63]
 
 ### Gemeindeautonomie
 
@@ -1349,7 +1360,7 @@ Der Kanton Bern kennt folgende Gemeindearten:
 
 ### Regionale Zusammenarbeit
 
-###### Art. 110a[^62]
+###### Art. 110a[^64]
 
 <sup>1</sup> Der Kanton sieht besondere gemeinderechtliche Körperschaften für die verbindliche regionale Zusammenarbeit der Gemeinden vor.
 
@@ -1387,7 +1398,7 @@ Der Kanton Bern kennt folgende Gemeindearten:
 
 <sup>2</sup> Sie können weitere Steuern erheben, soweit das Gesetz dies vorsieht.
 
-<sup>3</sup> Durch einen Finanzausgleich ist die Steuerkraft der Einwohnergemeinden auszugleichen, und es sind ausgewogene Verhältnisse in der Steuerbelastung anzustreben. In den gesetzlich vorgesehenen Fällen können Leistungen aus dem Finanzausgleich gekürzt oder verweigert werden.[^63]
+<sup>3</sup> Durch einen Finanzausgleich ist die Steuerkraft der Einwohnergemeinden auszugleichen, und es sind ausgewogene Verhältnisse in der Steuerbelastung anzustreben. In den gesetzlich vorgesehenen Fällen können Leistungen aus dem Finanzausgleich gekürzt oder verweigert werden.[^65]
 
 #### Stimmrecht
 
@@ -1854,7 +1865,7 @@ Chancengleichheit
 
 **Diskriminierungsverbot** 10
 
-**Dringliche Rechtssetzung** 88
+**Dringliche Rechtssetzung** 61<sup>1a1</sup>, 74*a*, 88
 
 **Drittwirkung** 27
 
@@ -2047,6 +2058,7 @@ Gerichtsbehörden
 
 Gesetze
 
+- – dringliche Gesetze 61<sup>1a1</sup>, 74*a*
 - – Erlass 74
 - – fakultative Volksabstimmung 62
 - – notwendiger Inhalt 69
@@ -2982,53 +2994,55 @@ Zusammenarbeit
 [^11]: Angenommen in der Volksabstimmung vom 24. Nov. 2013, in Kraft seit 11. Dez. 2013. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 1; 2014 9091).
 [^12]: Angenommen in der Volksabstimmung vom 26. Sept. 2021, in Kraft seit 26. Sept. 2021. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 1, 1203).
 [^13]: Angenommen in der Volksabstimmung vom 26. Sept. 2021, in Kraft seit 26. Sept. 2021. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 1, 1203).
-[^14]: Angenommen in der Volksabstimmung vom 22. Sept. 2002, in Kraft seit 1. Juni 2006. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 1, 3388).
-[^15]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
-[^16]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 15. Mai 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 2, 1495).
+[^14]: Angenommen in der Volksabstimmung vom 3. März 2024, in Kraft seit 3. März 2024. Gewährleistungsbeschluss vom 17. März 2025 (BBl 2025 966 Art. 2; 2024 2852).
+[^15]: Angenommen in der Volksabstimmung vom 22. Sept. 2002, in Kraft seit 1. Juni 2006. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 1, 3388).
+[^16]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
 [^17]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 15. Mai 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 2, 1495).
-[^18]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
-[^19]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1, 1417).
-[^20]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
+[^18]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 15. Mai 2022. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 2, 1495).
+[^19]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
+[^20]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1, 1417).
 [^21]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
 [^22]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
 [^23]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
-[^24]: Angenommen in der Volksabstimmung vom 22. Sept. 2002, in Kraft seit 1. Jan. 2006. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 1, 3388).
+[^24]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
 [^25]: Angenommen in der Volksabstimmung vom 22. Sept. 2002, in Kraft seit 1. Jan. 2006. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 1, 3388).
 [^26]: Angenommen in der Volksabstimmung vom 22. Sept. 2002, in Kraft seit 1. Jan. 2006. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 1, 3388).
-[^27]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 1, 5961).
-[^28]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
-[^29]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
-[^30]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
-[^31]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
+[^27]: Angenommen in der Volksabstimmung vom 22. Sept. 2002, in Kraft seit 1. Jan. 2006. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 1, 3388).
+[^28]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 1, 5961).
+[^29]: Angenommen in der Volksabstimmung vom 3. März 2024, in Kraft seit 3. März 2024. Gewährleistungsbeschluss vom 17. März 2025 (BBl 2025 966 Art. 2; 2024 2852).
+[^30]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
+[^31]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
 [^32]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
 [^33]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
 [^34]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
-[^35]: SR 101
-[^36]: Aufgehoben in der Volksabstimmung vom 25. Sept. 2005, mit Wirkung seit 1. Juni 2006. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 1, 629).
-[^37]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
-[^38]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
-[^39]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1, 1417).
-[^40]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
-[^41]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
+[^35]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
+[^36]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
+[^37]: SR 101
+[^38]: Aufgehoben in der Volksabstimmung vom 25. Sept. 2005, mit Wirkung seit 1. Juni 2006. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 1, 629).
+[^39]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
+[^40]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
+[^41]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1, 1417).
 [^42]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
 [^43]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
 [^44]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
 [^45]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
 [^46]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
 [^47]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
-[^48]: Aufgehoben in der Volksabstimmung vom 12. März 2023, mit Wirkung seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
+[^48]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
 [^49]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
-[^50]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
-[^51]: Angenommen in der Volksabstimmung vom 18. Juni 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 18. Sept. 2024 (BBl 2024 2375 Art. 1, 1245).
-[^52]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
+[^50]: Aufgehoben in der Volksabstimmung vom 12. März 2023, mit Wirkung seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
+[^51]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
+[^52]: Angenommen in der Volksabstimmung vom 12. März 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 1; 2023 2671).
 [^53]: Angenommen in der Volksabstimmung vom 18. Juni 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 18. Sept. 2024 (BBl 2024 2375 Art. 1, 1245).
-[^54]: Angenommen in der Volksabstimmung vom 18. Juni 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 18. Sept. 2024 (BBl 2024 2375 Art. 1, 1245).
+[^54]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
 [^55]: Angenommen in der Volksabstimmung vom 18. Juni 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 18. Sept. 2024 (BBl 2024 2375 Art. 1, 1245).
 [^56]: Angenommen in der Volksabstimmung vom 18. Juni 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 18. Sept. 2024 (BBl 2024 2375 Art. 1, 1245).
-[^57]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
-[^58]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 2, 3723).
-[^59]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 2, 3723).
+[^57]: Angenommen in der Volksabstimmung vom 18. Juni 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 18. Sept. 2024 (BBl 2024 2375 Art. 1, 1245).
+[^58]: Angenommen in der Volksabstimmung vom 18. Juni 2023, in Kraft seit 1. Jan. 2024. Gewährleistungsbeschluss vom 18. Sept. 2024 (BBl 2024 2375 Art. 1, 1245).
+[^59]: Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 1; 2008 6053).
 [^60]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 2, 3723).
 [^61]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 2, 3723).
-[^62]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1, 1417).
+[^62]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 2, 3723).
 [^63]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 2, 3723).
+[^64]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 1, 1417).
+[^65]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 2, 3723).
