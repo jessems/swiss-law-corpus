@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
 title: "Federal Constitution of 18 April 1999 of the Swiss Confederation"
 short: "Cst."
 lang: "en"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20240101/en/xml/fedlex-data-admin-ch-eli-cc-1999-404-20240101-en-xml-9.xml"
+version: "2024-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20240303/en/xml/fedlex-data-admin-ch-eli-cc-1999-404-20240303-en-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 Federal Constitution <br>of the Swiss Confederation
 
-of 18 April 1999 (Status as of 1 January 2024)
+of 18 April 1999 (Status as of 3 March 2024)
 
 **Preamble**
 
@@ -1145,16 +1145,16 @@ The Confederation may legislate on:
 
 <sup>4</sup> In cooperation with the Cantons, it shall encourage private pension schemes, in particular through measures relating to taxation policy and the policy of promoting property ownership.
 
-###### Art. 112 Old-age, Survivors’ and Invalidity Insurance
+###### Art. 112 Old-Age, Survivors’ and Invalidity Insurance[^64]*
 
-<sup>1</sup> The Confederation shall legislate on the Old-age, Survivors and Invalidity Insurance.
+<sup>1</sup> The Confederation shall legislate on the Old-Age, Survivors’ and Invalidity Insurance.
 
 <sup>2</sup>
 
 In doing so, it shall adhere to the following principles:
 
 - a. the insurance is compulsory;
-- a<sup>bis</sup>.[^64] it provides cash and non-cash benefits;
+- a<sup>bis</sup>.[^65] it provides cash and non-cash benefits;
 - b. pensions must be sufficient to cover basic living expenses adequately;
 - c. the maximum pension must not be more than twice the minimum pension;
 - d. pensions must as a minimum be adjusted in line with price trends.
@@ -1164,21 +1164,21 @@ In doing so, it shall adhere to the following principles:
 The insurance is funded:
 
 - a. through contributions from those insured, whereby employers must pay one half of the contributions payable by their employees;
-- b.[^65] through subsidies from the Confederation.
+- b.[^66] through subsidies from the Confederation.
 
-<sup>4</sup> The subsidies from the Confederation may not exceed one half of the disbursements made under the scheme.[^66].
+<sup>4</sup> The subsidies from the Confederation may not exceed one half of the disbursements made under the scheme.[^67].
 
 <sup>5</sup> The subsidies from the Confederation shall in the first place be funded from the net proceeds of the tax on tobacco, the tax on distilled spirits and the tax on the revenues from gaming houses.
 
-<sup>6</sup> ...[^67]
+<sup>6</sup> ...[^68]
 
-###### Art. 112a[^68] Supplementary benefits
+###### Art. 112a[^69] Supplementary benefits
 
 <sup>1</sup> Confederation and Cantons shall pay supplementary benefits to people whose basic living expenses are not covered by benefits under the Old-age, Survivors and Invalidity Insurance.
 
 <sup>2</sup> The law determines the extent of the supplementary benefits as well as the tasks and responsibilities of the Confederation and Cantons.
 
-###### Art. 112b[^69] Promoting the rehabilitation of people eligible for invalidity benefits[^70]*
+###### Art. 112b[^70] Promoting the rehabilitation of people eligible for invalidity benefits[^71]*
 
 <sup>1</sup> The Confederation shall encourage the rehabilitation of people eligible for invalidity benefits by providing cash and non-cash benefits. For this purpose, it may use resources from the Invalidity Insurance.
 
@@ -1186,13 +1186,13 @@ The insurance is funded:
 
 <sup>3</sup> The law determines the goals of rehabilitation and the principles and criteria.
 
-###### Art. 112c[^71] Aid for elderly people and people with disabilities[^72]*
+###### Art. 112c[^72] Aid for elderly people and people with disabilities[^73]*
 
 <sup>1</sup> The Cantons shall provide for assistance and care in the home for elderly people and people with disabilities.
 
 <sup>2</sup> The Confederation shall support national efforts for the benefit of elderly people and people with disabilities. For this purpose, it may use resources from the Old-age, Survivors and Invalidity Insurance.
 
-###### Art. 113 Occupational pension scheme[^73]*
+###### Art. 113 Occupational pension scheme[^74]*
 
 <sup>1</sup> The Confederation shall legislate for an occupational pension scheme.
 
@@ -1248,7 +1248,7 @@ Persons in need shall be supported by their Canton of residence. The Confederati
 
 <sup>2</sup> It may declare health and the accident insurance to be compulsory, either in general terms or for individual sections of the population.
 
-###### Art. 117a[^74] Primary medical care
+###### Art. 117a[^75] Primary medical care
 
 <sup>1</sup> The Confederation and the Cantons shall within the scope of their powers ensure the adequate provision of high quality primary medical care that is accessible to all. They shall recognise and promote family medicine as an essential component of primary care.
 
@@ -1259,7 +1259,7 @@ The Confederation shall legislate on:
 - a. basic and continuing education and training for family medicine professions and the requirements for practising these professions;
 - b. appropriate remuneration for family medicine services.
 
-###### Art. 117b[^75] Nursing care[^76]*
+###### Art. 117b[^76] Nursing care[^77]*
 
 <sup>1</sup> The Confederation and Cantons shall recognise and promote nursing care as an important component of health care and shall ensure that sufficient provision of high-quality nursing care is accessible to all.
 
@@ -1274,14 +1274,14 @@ The Confederation shall legislate on:
 It shall legislate on:
 
 - a. the use of foodstuffs as well as therapeutic products, narcotics, organisms, chemicals and items that may be dangerous to health;
-- b.[^77] the combating of communicable, widespread or particularly dangerous human and animal diseases; it shall in particular prohibit any form of advertising for tobacco products from reaching children and adolescents;[^78]*
+- b.[^78] the combating of communicable, widespread or particularly dangerous human and animal diseases; it shall in particular prohibit any form of advertising for tobacco products from reaching children and adolescents;[^79]*
 - c. protection against ionising radiation.
 
-###### Art. 118a[^79] Complementary medicine
+###### Art. 118a[^80] Complementary medicine
 
 The Confederation and the Cantons shall within the scope of their powers ensure that consideration is given to complementary medicine.
 
-###### Art. 118b[^80] Research on human beings
+###### Art. 118b[^81] Research on human beings
 
 <sup>1</sup> The Confederation shall legislate on research on human beings where this is required in order to protect their dignity and privacy. In doing so, it shall preserve the freedom to conduct research and shall take account of the importance of research to health and society.
 
@@ -1304,13 +1304,13 @@ The Confederation shall legislate on the use of human reproductive and genetic m
 
 - a. All forms of cloning and interference with the genetic material of human reproductive cells and embryos are unlawful.
 - b. Non-human reproductive and genetic material may neither be introduced into nor combined with human reproductive material.
-- c.[^81] The procedures for medically-assisted reproduction may be used only if infertility or the risk of transmitting a serious illness cannot otherwise be overcome, but not in order to conceive a child with specific characteristics or to further research; the fertilisation of human egg cells outside a woman’s body is permitted only under the conditions laid down by the law; no more human egg cells may be developed into embryos outside a woman’s body than are required for medically-assisted reproduction.
+- c.[^82] The procedures for medically-assisted reproduction may be used only if infertility or the risk of transmitting a serious illness cannot otherwise be overcome, but not in order to conceive a child with specific characteristics or to further research; the fertilisation of human egg cells outside a woman’s body is permitted only under the conditions laid down by the law; no more human egg cells may be developed into embryos outside a woman’s body than are required for medically-assisted reproduction.
 - d. The donation of embryos and all forms of surrogate motherhood are unlawful.
 - e. The trade in human reproductive material and in products obtained from embryos is prohibited.
 - f. The genetic material of a person may be analysed, registered or made public only with the consent of the person concerned or if the law so provides.
 - g. Every person shall have access to data relating to their ancestry.
 
-###### Art. 119a[^82] Transplant medicine
+###### Art. 119a[^83] Transplant medicine
 
 <sup>1</sup> The Confederation shall legislate in the field of organ, tissue and cell transplants. In doing so, it shall ensure the protection of human dignity, privacy and health.
 
@@ -1318,7 +1318,7 @@ The Confederation shall legislate on the use of human reproductive and genetic m
 
 <sup>3</sup> Any donation of human organs, tissue and cells must be free of charge. The trade in human organs is prohibited.
 
-###### Art. 120 Non-human gene technology[^83]*
+###### Art. 120 Non-human gene technology[^84]*
 
 <sup>1</sup> Human beings and their environment shall be protected against the misuse of gene technology.
 
@@ -1326,7 +1326,7 @@ The Confederation shall legislate on the use of human reproductive and genetic m
 
 ### Section 9 Residence and Permanent Settlement of Foreign Nationals
 
-###### Art. 121 Legislation on foreign nationals and asylum[^84]* [^85]
+###### Art. 121 Legislation on foreign nationals and asylum[^85]* [^86]
 
 <sup>1</sup> The Confederation is responsible for legislation on entry to and exit from Switzerland, the residence and the permanent settlement of foreign nationals and on the granting of asylum.
 
@@ -1337,21 +1337,21 @@ The Confederation shall legislate on the use of human reproductive and genetic m
 Irrespective of their status under the law on foreign nationals, foreign nationals shall lose their right of residence and all other legal rights to remain in Switzerland if they:
 
 - a. are convicted with legal binding effect of an offence of intentional homicide, rape or any other serious sexual offence, any other violent offence such as robbery, the offences of trafficking in human beings or in drugs, or a burglary offence; or
-- b. have improperly claimed social insurance or social assistance benefits.[^86]
+- b. have improperly claimed social insurance or social assistance benefits.[^87]
 
-<sup>4</sup> The legislature shall define the offences covered by paragraph 3 in more detail. It may add additional offences.[^87]
+<sup>4</sup> The legislature shall define the offences covered by paragraph 3 in more detail. It may add additional offences.[^88]
 
-<sup>5</sup> Foreign nationals who lose their right of residence and all other legal rights to remain in Switzerland in accordance with paragraphs 3 and 4 must be deported from Switzerland by the competent authority and must be made subject to a ban on entry of from 5–15 years. In the event of reoffending, the ban on entry is for 20 years.[^88]
+<sup>5</sup> Foreign nationals who lose their right of residence and all other legal rights to remain in Switzerland in accordance with paragraphs 3 and 4 must be deported from Switzerland by the competent authority and must be made subject to a ban on entry of from 5–15 years. In the event of reoffending, the ban on entry is for 20 years.[^89]
 
-<sup>6</sup> Any person who fails to comply with the ban on entry or otherwise enters Switzerland illegally commits an offence. The legislature shall issue the relevant provisions.[^89]
+<sup>6</sup> Any person who fails to comply with the ban on entry or otherwise enters Switzerland illegally commits an offence. The legislature shall issue the relevant provisions.[^90]
 
-###### Art. 121a[^90] Control of immigration[^91]*
+###### Art. 121a[^91] Control of immigration[^92]*
 
 <sup>1</sup> Switzerland shall control the immigration of foreign nationals autonomously.
 
 <sup>2</sup> The number of residence permits for foreign nationals in Switzerland shall be restricted by annual quantitative limits and quotas. The quantitative limits apply to all permits issued under legislation on foreign nationals, including those related to asylum matters. The right to permanent residence, family reunification and social benefits may be restricted.
 
-<sup>3</sup> The annual quantitative limits and quotas for foreign nationals in gainful employment must be determined according to Switzerland's general economic interests, while giving priority to Swiss citizens; the limits and quotas must include cross-border commuters. The decisive criteria for granting residence permits are primarily a application from an employer, ability to integrate, and adequate, independent means of subsistence.
+<sup>3</sup> The annual quantitative limits and quotas for foreign nationals in gainful employment must be determined according to Switzerland's general economic interests, while giving priority to Swiss citizens; the limits and quotas must include cross-border commuters. The decisive criteria for granting residence permits are primarily an application from an employer, ability to integrate, and adequate, independent means of subsistence.
 
 <sup>4</sup> No international agreements may be concluded that breach this Article.
 
@@ -1359,13 +1359,13 @@ Irrespective of their status under the law on foreign nationals, foreign nationa
 
 ### Section 10 Civil Law, Criminal Law, Weights and Measures
 
-###### Art. 122[^92] Civil law
+###### Art. 122[^93] Civil law
 
 <sup>1</sup> The Confederation is responsible for legislation in the field of civil law and the law of civil procedure.
 
 <sup>2</sup> The Cantons are responsible for the organisation of the courts and the administration of justice in civil matters, unless the law provides otherwise.
 
-###### Art. 123[^93] Criminal law
+###### Art. 123[^94] Criminal law
 
 <sup>1</sup> The Confederation is responsible for legislation in the field of criminal law and the law of criminal procedure.
 
@@ -1377,9 +1377,9 @@ The Confederation may issue regulations on the execution of penalties and measur
 
 - a. the construction of penal institutions;
 - b. improvements in the execution of penalties and measures;
-- c. institutions that conduct educative measures for the benefit of children, adolescents and young adults.[^94]
+- c. institutions that conduct educative measures for the benefit of children, adolescents and young adults.[^95]
 
-###### Art. 123a[^95]
+###### Art. 123a[^96]
 
 <sup>1</sup> If a sex offender or violent offender is regarded in the reports required for sentencing as being extremely dangerous and his or her condition assessed as untreatable, he or she must be incarcerated until the end of his or her life due to the high risk of reoffending. Early release and release on temporary licence are not permitted.
 
@@ -1387,11 +1387,11 @@ The Confederation may issue regulations on the execution of penalties and measur
 
 <sup>3</sup> All reports assessing sex offenders or violent offenders must be drawn up by at least two experienced specialists who are independent of each other. The reports must take account of all the principles that are important for the assessment.
 
-###### Art. 123b[^96] No time limit for the right to prosecute or for penalties for sexual or pornography offences involving prepubescent children
+###### Art. 123b[^97] No time limit for the right to prosecute or for penalties for sexual or pornography offences involving prepubescent children
 
 The right to prosecute sexual or pornography offences involving prepubescent children and the penalties for such offences is not subject to a time limit.
 
-###### Art. 123c[^97] Measure relating to sexual offences involving children or persons who are incapable of judgement or resistance
+###### Art. 123c[^98] Measure relating to sexual offences involving children or persons who are incapable of judgement or resistance
 
 Persons convicted of harming the sexual integrity of a child or of a dependent person shall permanently lose the right to carry on a profession or voluntary activity involving minors or dependent persons.
 
@@ -1405,7 +1405,7 @@ The Confederation is responsible for legislation on weights and measures.
 
 ## Chapter 3 Financial System
 
-###### Art. 126[^98] Financial management
+###### Art. 126[^99] Financial management
 
 <sup>1</sup> The Confederation shall maintain its income and expenditure in balance over time.
 
@@ -1425,21 +1425,21 @@ The Confederation is responsible for legislation on weights and measures.
 
 <sup>3</sup> Intercantonal double taxation is prohibited. The Confederation shall take the measures required.
 
-###### Art. 128 Direct taxes[^99]*
+###### Art. 128 Direct taxes[^100]*
 
 <sup>1</sup>
 
 The Confederation may levy a direct tax:
 
 - a. of a maximum of 11.5 per cent on the income of private individuals;
-- b.[^100] of a maximum of 8.5 per cent of the net profit of legal entities;
-- c.[^101] ...
+- b.[^101] of a maximum of 8.5 per cent of the net profit of legal entities;
+- c.[^102] ...
 
 <sup>2</sup> The Confederation, in fixing the taxation rates, shall take account of the burden of direct taxation imposed by the Cantons and communes.
 
 <sup>3</sup> In relation to the tax on the income of private individuals, regular revisions shall be made to compensate for the consequences of an increased tax burden due to inflation.
 
-<sup>4</sup> The tax is assessed and collected by the Cantons. A minimum of 17 per cent of the gross revenue from taxation is allocated to the Cantons. This share may be reduced to 15 per cent if the consequences of financial equalisation so require.[^102]
+<sup>4</sup> The tax is assessed and collected by the Cantons. A minimum of 17 per cent of the gross revenue from taxation is allocated to the Cantons. This share may be reduced to 15 per cent if the consequences of financial equalisation so require.[^103]
 
 ###### Art. 129 Tax harmonisation
 
@@ -1449,7 +1449,7 @@ The Confederation may levy a direct tax:
 
 <sup>3</sup> The Confederation may issue regulations to prevent unjustified tax benefits.
 
-###### Art. 129a[^103] Special taxation of large corporate groups
+###### Art. 129a[^104] Special taxation of large corporate groups
 
 <sup>1</sup> The Confederation may issue regulations for large corporate groups on being taxed in the market state and on a minimum rate of tax.
 
@@ -1464,23 +1464,23 @@ In order to safeguard the interests of the Swiss economy as a whole, it may dero
 - c. the regulations on enforcement in accordance with the first sentence of Article 128 paragraph 4;
 - d. the matters excluded from tax harmonisation in accordance with the second sentence of Article 129 paragraph 2.
 
-###### Art. 130[^104] Value added tax<sup>*</sup>
+###### Art. 130[^105] Value added tax<sup>*</sup>
 
 <sup>1</sup> The Confederation may levy value added tax on the supply of goods, on services, including goods and services for personal use, and on imports, at a standard rate of a maximum of 6.5 per cent and at a reduced rate of at least 2.0 per cent.
 
-<sup>2</sup> The law may provide for the taxation of accommodation services at a rate between the reduced rate and the standard rate.[^105]
+<sup>2</sup> The law may provide for the taxation of accommodation services at a rate between the reduced rate and the standard rate.[^106]
 
-<sup>3</sup> If, due to demographic changes, the funding of the Old-Age, Survivors’ and Invalidity Insurance is no longer guaranteed, the standard rate may be increased by federal act by a maximum of 1 percentage point and the reduced rate by a maximum of 0.3 of a percentage point.[^106]
+<sup>3</sup> If, due to demographic changes, the funding of the Old-Age, Survivors’ and Invalidity Insurance is no longer guaranteed, the standard rate may be increased by federal act by a maximum of 1 percentage point and the reduced rate by a maximum of 0.3 of a percentage point.[^107]
 
-<sup>3bis</sup> In order to finance railway infrastructure, the rates shall be increased by 0.1 of a percentage point.[^107]
+<sup>3bis</sup> In order to finance railway infrastructure, the rates shall be increased by 0.1 of a percentage point.[^108]
 
-<sup>3ter</sup> In order to safeguard funding for the Old-Age and Survivors’ Insurance, the Federal Council shall raise the standard rate by 0.4 of a percentage point, and the reduced rate and special rate for accommodation services each by 0.1 of a percentage point, provided the principle of standardising the reference age for men and women in the Old-Age and Survivors’ Insurance is enshrined in law.[^108]
+<sup>3ter</sup> In order to safeguard funding for the Old-Age and Survivors’ Insurance, the Federal Council shall raise the standard rate by 0.4 of a percentage point, and the reduced rate and special rate for accommodation services each by 0.1 of a percentage point, provided the principle of standardising the reference age for men and women in the Old-Age and Survivors’ Insurance is enshrined in law.[^109]
 
-<sup>3quater</sup> The entire revenue from the increase in accordance with paragraph 3<sup>ter</sup> shall be allocated to the Compensation Fund for the Old-Age and Survivors’ Insurance.[^109]
+<sup>3quater</sup> The entire revenue from the increase in accordance with paragraph 3<sup>ter</sup> shall be allocated to the Compensation Fund for the Old-Age and Survivors’ Insurance.[^110]
 
 <sup>4</sup> 5 per cent of the non-earmarked revenues shall be used to reduce the health insurance premiums of persons on low incomes, unless an alternative method of assisting such persons is provided for by law.
 
-###### Art. 131 Special consumption taxes[^110]*
+###### Art. 131 Special consumption taxes[^111]*
 
 <sup>1</sup>
 
@@ -1497,9 +1497,9 @@ The Confederation may level special consumption taxes on:
 It may also levy:
 
 - a. a surcharge on the consumption tax on motor fuels with the exception of aviation fuels;
-- b. a charge that applies when motor vehicles are powered by means other than motor fuels in accordance with paragraph 1 letter e.[^111]
+- b. a charge that applies when motor vehicles are powered by means other than motor fuels in accordance with paragraph 1 letter e.[^112]
 
-<sup>2bis</sup> If the monies are insufficient to carry out the tasks provided for under Article 87*b* in connection with air traffic, the Confederation shall levy a surcharge on the consumption tax on aviation fuels.[^112]
+<sup>2bis</sup> If the monies are insufficient to carry out the tasks provided for under Article 87*b* in connection with air traffic, the Confederation shall levy a surcharge on the consumption tax on aviation fuels.[^113]
 
 <sup>3</sup> The Cantons shall receive ten per cent of the net proceeds from the taxation of distilled spirits. These funds must be used to fight the causes and effects of substance addiction.
 
@@ -1507,7 +1507,7 @@ It may also levy:
 
 <sup>1</sup> The Confederation may levy a stamp duty on securities, on receipts for insurance premiums and on other commercial deeds; deeds relating to property and mortgage transactions are exempt from stamp duty.
 
-<sup>2</sup> The Confederation may levy a withholding tax on income from moveable capital assets, on lottery winnings and on insurance benefits. 10 per cent of the tax revenue shall be allocated to the Cantons.[^113]
+<sup>2</sup> The Confederation may levy a withholding tax on income from moveable capital assets, on lottery winnings and on insurance benefits. 10 per cent of the tax revenue shall be allocated to the Cantons.[^114]
 
 ###### Art. 133 Customs duties
 
@@ -1517,7 +1517,7 @@ The Confederation is responsible for legislation on customs duties and other dut
 
 Anything that is declared by federal legislation to be subject to, or exempt from value added tax, special consumption taxes, stamp duty or withholding tax may not be made liable to similar taxes by the Cantons or communes.
 
-###### Art. 135[^114] Equalisation of financial resources and burdens
+###### Art. 135[^115] Equalisation of financial resources and burdens
 
 <sup>1</sup> The Confederation shall issue regulations on the equitable equalisation of financial resources and burdens between the Confederation and the Cantons as well as among the Cantons.
 
@@ -1551,11 +1551,11 @@ The political parties shall contribute to forming the opinion and will of the Pe
 
 ###### Art. 138 Popular initiative requesting the total revision of the Federal Constitution
 
-<sup>1</sup> Any 100,000 persons eligible to vote may within 18 months of the official publication of their initiative propose a total revision of the Federal Constitution.[^115]
+<sup>1</sup> Any 100,000 persons eligible to vote may within 18 months of the official publication of their initiative propose a total revision of the Federal Constitution.[^116]
 
 <sup>2</sup> This proposal must be submitted to a vote of the People.
 
-###### Art. 139[^116] Popular initiative requesting a partial revision of the Federal Constitution in specific terms
+###### Art. 139[^117] Popular initiative requesting a partial revision of the Federal Constitution in specific terms
 
 <sup>1</sup> Any 100,000 persons eligible to vote may within 18 months of the official publication of their initiative request a partial revision of the Federal Constitution.
 
@@ -1567,11 +1567,11 @@ The political parties shall contribute to forming the opinion and will of the Pe
 
 <sup>5</sup> An initiative in the form of a specific draft shall be submitted to the vote of the People and the Cantons. The Federal Assembly shall recommend whether the initiative should be adopted or rejected. It may submit a counter-proposal to the initiative.
 
-###### Art. 139a[^117]
+###### Art. 139a[^118]
 
-###### Art. 139b[^118] Procedure applicable to an initiative and counter-proposal
+###### Art. 139b[^119] Procedure applicable to an initiative and counter-proposal
 
-<sup>1</sup> The People vote on the initiative and the counter-proposal at the same time.[^119]
+<sup>1</sup> The People vote on the initiative and the counter-proposal at the same time.[^120]
 
 <sup>2</sup> The People may vote in favour of both proposals. In response to the third question, they may indicate the proposal that they prefer if both are accepted.
 
@@ -1592,15 +1592,15 @@ The following must be put to the vote of the People and the Cantons:
 The following are submitted to a vote of the People:
 
 - popular initiatives for a total revision of the Federal Constitution;
-- a<sup>bis</sup>.[^120] ...
-- b.[^121] popular initiatives for a partial revision of the Federal Constitution in the form of a general proposal that have been rejected by the Federal Assembly;
+- a<sup>bis</sup>.[^121] ...
+- b.[^122] popular initiatives for a partial revision of the Federal Constitution in the form of a general proposal that have been rejected by the Federal Assembly;
 - c. the question of whether a total revision of the Federal Constitution should be carried out, in the event that there is disagreement between the two Councils.
 
 ###### Art. 141 Optional referendum
 
 <sup>1</sup>
 
-If within 100 days of the official publication of the enactment any 50,000 persons eligible to vote or any eight Cantons request it, the following shall be submitted to a vote of the People:[^122]
+If within 100 days of the official publication of the enactment any 50,000 persons eligible to vote or any eight Cantons request it, the following shall be submitted to a vote of the People:[^123]
 
 - a. federal acts;
 - b. emergency federal acts whose term of validity exceeds one year;
@@ -1609,11 +1609,11 @@ If within 100 days of the official publication of the enactment any 50,000 perso
   international treaties that:
   - 1. are of unlimited duration and may not be terminated,
   - 2. provide for accession to an international organisation,
-  - 3.[^123] contain important legislative provisions or whose implementation requires the enactment of federal legislation.
+  - 3.[^124] contain important legislative provisions or whose implementation requires the enactment of federal legislation.
 
-<sup>2</sup> ...[^124]
+<sup>2</sup> ...[^125]
 
-###### Art. 141a[^125] Implementation of international treaties
+###### Art. 141a[^126] Implementation of international treaties
 
 <sup>1</sup> If the decision on ratification of an international treaty is subject to a mandatory referendum, the Federal Assembly may incorporate in the decision on ratification the amendments to the Constitution that provide for the implementation of the treaty.
 
@@ -1726,9 +1726,9 @@ The Federal Assembly has parliamentary services at its disposal. It may call on 
 Provision shall be made by the law to ensure that in the event of disagreement between the Councils decisions are made on:
 
 - a. the validity or partial invalidity of a popular initiative;
-- b.[^126] the implementation of a popular initiative in the form of a general proposal that has been adopted by the People;
-- c.[^127] the implementation of a Federal Decree initiating a total revision of the Federal Constitution that has been approved by the People;
-- d. the budget or any amendment to it.[^128]
+- b.[^127] the implementation of a popular initiative in the form of a general proposal that has been adopted by the People;
+- c.[^128] the implementation of a Federal Decree initiating a total revision of the Federal Constitution that has been approved by the People;
+- d. the budget or any amendment to it.[^129]
 
 ###### Art. 157 Joint proceedings
 
@@ -1758,9 +1758,9 @@ However, the consent of an absolute majority of the members of each of the two C
 
 - a. a declaration that a federal act is urgent;
 - b. provisions on subsidies, guarantee credits or spending ceilings that involve new non-recurrent expenditure of more than 20 million francs or new recurrent expenditure of more than 2 million francs;
-- c.[^129] an increase in overall expenditure in the case of extraordinary financial requirements in terms of Article 126 paragraph 3.
+- c.[^130] an increase in overall expenditure in the case of extraordinary financial requirements in terms of Article 126 paragraph 3.
 
-<sup>4</sup> The Federal Assembly may, by ordinance, adjust subsidies made in terms of paragraph 3 letter b in line with inflation.[^130]
+<sup>4</sup> The Federal Assembly may, by ordinance, adjust subsidies made in terms of paragraph 3 letter b in line with inflation.[^131]
 
 ###### Art. 160 Right to submit initiatives and motions
 
@@ -1887,9 +1887,9 @@ The Federal Council is the supreme governing and executive authority of the Conf
 
 <sup>2</sup> The members of the Federal Council are elected by the Federal Assembly following each general election to the National Council.
 
-<sup>3</sup> They are elected for a term of office of four years. Any Swiss citizen eligible for election to the National Council may be elected to the Federal Council.[^131]
+<sup>3</sup> They are elected for a term of office of four years. Any Swiss citizen eligible for election to the National Council may be elected to the Federal Council.[^132]
 
-<sup>4</sup> In electing the Federal Council, care must be taken to ensure that the various geographical and language regions of the country are appropriately represented.[^132]
+<sup>4</sup> In electing the Federal Council, care must be taken to ensure that the various geographical and language regions of the country are appropriately represented.[^133]
 
 ###### Art. 176 Presidency
 
@@ -1984,7 +1984,7 @@ The Federal Council also has the following duties and powers:
 
 <sup>2</sup> Other duties and powers may be delegated by law to the Federal Council.
 
-## Chapter 4[^133] Federal Supreme Court and other Judicial Authorities
+## Chapter 4[^134] Federal Supreme Court and other Judicial Authorities
 
 ###### Art. 188 Status
 
@@ -2006,7 +2006,7 @@ The Federal Supreme Court hears disputes concerning violations of:
 - d. cantonal constitutional rights;
 - e. the autonomy of the communes and other cantonal guarantees in favour of public law corporations;
 - f. federal and cantonal provisions on political rights.
-- [tab] <sup>1bis</sup> ...[^134]
+- [tab] <sup>1bis</sup> ...[^135]
 
 <sup>2</sup> It hears disputes between the Confederation and Cantons or between Cantons.
 
@@ -2028,7 +2028,7 @@ The Federal Supreme Court and the other judicial authorities apply the federal a
 
 <sup>4</sup> The law may provide for a simplified procedure for appeals that are manifestly unfounded.
 
-###### Art. 191a[^135] Other federal judicial authorities
+###### Art. 191a[^136] Other federal judicial authorities
 
 <sup>1</sup> The Confederation shall appoint a criminal court, which hears at first instance criminal cases that by law come under federal jurisdiction. The law may confer further powers on the Federal Criminal Court.
 
@@ -2080,7 +2080,7 @@ The totally or partly revised Federal Constitution comes into force when it is a
 
 ## Chapter 2 Transitional Provisions
 
-###### Art. 196 Transitional provisions in terms of the Federal Decree of 18 December 1998 on a new Federal Constitution[^136]
+###### Art. 196 Transitional provisions in terms of the Federal Decree of 18 December 1998 on a new Federal Constitution[^137]
 
 #### Transitional provision to Art. 84 (Transalpine transit traffic)
 
@@ -2107,7 +2107,7 @@ The transfer of freight transit traffic from road to rail must be completed ten 
 
 <sup>3</sup> The rates of the charge may be adjusted by federal act insofar as this is justified by the cost of road transport.
 
-<sup>4</sup> In addition, the Federal Council may adjust by ordinance the tariff category above 12 t in accordance with paragraph 2 to comply with any amendments to the weight categories contained in the Road Traffic Act of 19 December 1958[^137].
+<sup>4</sup> In addition, the Federal Council may adjust by ordinance the tariff category above 12 t in accordance with paragraph 2 to comply with any amendments to the weight categories contained in the Road Traffic Act of 19 December 1958[^138].
 
 <sup>5</sup> For vehicles that are not on the road in Switzerland for the entire year, the Federal Council shall determine suitably graduated rates of the charge; it shall take account of the costs of collecting the charge.
 
@@ -2115,19 +2115,19 @@ The transfer of freight transit traffic from road to rail must be completed ten 
 
 <sup>7</sup> The charge may be limited or abolished by law.
 
-<sup>8</sup> This provision applies until the Heavy Vehicle Charge Act of 19 December 1997[^138] comes into force.
+<sup>8</sup> This provision applies until the Heavy Vehicle Charge Act of 19 December 1997[^139] comes into force.
 
-#### Transitional provisions to Art. 86 (Use of charges for tasks and costs in connection with road transport), Art. 87 (Railways and other carriers) and Art. 87a (Railway infrastructure)[^139]
+#### Transitional provisions to Art. 86 (Use of charges for tasks and costs in connection with road transport), Art. 87 (Railways and other carriers) and Art. 87a (Railway infrastructure)[^140]
 
 <sup>1</sup> The major rail projects include the New Rail Link through the Alps (NRLA), RAIL 2000, the connection of Eastern and Western Switzerland to the European High Speed Rail Network as well as the improvement of noise protection along railway lines through active and passive measures.
 
-<sup>2</sup> Until the interest payments and repayments on the advances made to the fund in accordance with Article 87*a* paragraph 2 have been made in full, the monies in accordance with Article 86 paragraph 2 letter e shall be allocated to the special finance programme for road transport in accordance with Article 86 paragraph 4 instead of the fund in accordance with Article 86 paragraph 2.[^140]
+<sup>2</sup> Until the interest payments and repayments on the advances made to the fund in accordance with Article 87*a* paragraph 2 have been made in full, the monies in accordance with Article 86 paragraph 2 letter e shall be allocated to the special finance programme for road transport in accordance with Article 86 paragraph 4 instead of the fund in accordance with Article 86 paragraph 2.[^141]
 
-<sup>2bis</sup> In order to finance railway infrastructure and thereafter to finance the interest and repayments on the advances made to the fund in accordance with Article 87*a* paragraph 2, the Federal Council may use monies in accordance with paragraph 2 until 31 December 2018. The monies shall be calculated in accordance with Article 86 paragraph 2 letter e.[^141]
+<sup>2bis</sup> In order to finance railway infrastructure and thereafter to finance the interest and repayments on the advances made to the fund in accordance with Article 87*a* paragraph 2, the Federal Council may use monies in accordance with paragraph 2 until 31 December 2018. The monies shall be calculated in accordance with Article 86 paragraph 2 letter e.[^142]
 
-<sup>2ter</sup> The percentage in accordance with Article 86 paragraph 2 letter f applies from two years after this provision comes into force. Prior to that, it shall be 5 per cent.[^142]
+<sup>2ter</sup> The percentage in accordance with Article 86 paragraph 2 letter f applies from two years after this provision comes into force. Prior to that, it shall be 5 per cent.[^143]
 
-<sup>3</sup> The financing of the major rail projects in accordance with paragraph 1 shall be carried out through the fund under Article 87*a* paragraph 2.[^143]
+<sup>3</sup> The financing of the major rail projects in accordance with paragraph 1 shall be carried out through the fund under Article 87*a* paragraph 2.[^144]
 
 <sup>4</sup> The four major rail projects in terms of paragraph 1 shall be adopted by federal acts. Proof must be established of the necessity and readiness for implementation For each major project in its entirety. In the case of the NRLA project, each of the construction phases shall form the subject matter of a federal act. The Federal Assembly shall approve the required financing through guarantee credits. The Federal Council shall approve the construction phases and determine the time schedule.
 
@@ -2151,100 +2151,100 @@ Until the enactment of federal legislation, the Cantons must mutually recognise 
 
 For no more than ten years from the date on which the Constitution comes into force, the Cantons may retain existing regulations that make the opening of new businesses dependent on establishing a need, in order to guarantee the existence of important parts of a specific branch of the hotel and restaurant industry.
 
-#### 8.[^144] ...
+#### 8.[^145] ...
 
 #### Transitional provision to Art. 110 para. 3 (National Day of the Swiss Confederation)
 
 <sup>1</sup> Until the amended federal legislation comes into force, the Federal Council shall regulate the details.
 
-<sup>2</sup> The National Day of the Swiss Confederation shall not be included in the calculation of the number the public holidays in accordance with Article 18 paragraph 2 of the Employment Act of 13 March 1964[^145].
+<sup>2</sup> The National Day of the Swiss Confederation shall not be included in the calculation of the number the public holidays in accordance with Article 18 paragraph 2 of the Employment Act of 13 March 1964[^146].
 
-*10.*[^146] ...
+*10.*[^147] ...
 
 #### Transitional provision to Art. 113 (Occupational Pension Scheme)
 
 Insured persons who belong to the generation working at the time of the introduction of the occupational pension scheme and therefore do not contribute for the full period shall receive the statutory minimum benefits, according to their income, within 10 to 20 years of the Act coming into force.
 
-#### 12.[^147] ...
+#### 12.[^148] ...
 
-#### 13.[^148] Transitional provision to Art. 128 (Duration of tax levy)
+#### 13.[^149] Transitional provision to Art. 128 (Duration of tax levy)
 
 The power to levy the direct federal tax shall be limited until the end of 2035.
 
-#### 14.[^149] Transitional provision to Art. 130 (Value Added Tax)[^150]
+#### 14.[^150] Transitional provision to Art. 130 (Value Added Tax)[^151]
 
-<sup>1</sup> The power to levy value added tax is limited until the end of 2035.[^151]
+<sup>1</sup> The power to levy value added tax is limited until the end of 2035.[^152]
 
 <sup>2</sup> In order to guarantee the funding of invalidity insurance, the Federal Council shall raise the value added tax rates from 1 January 2011 until 31 December 2017 as follows: ...
 
-<sup>3</sup> The revenue from the increase in rates in accordance with paragraph 2 will be allocated in full to the Compensation Fund for Invalidity Insurance.[^152]
+<sup>3</sup> The revenue from the increase in rates in accordance with paragraph 2 will be allocated in full to the Compensation Fund for Invalidity Insurance.[^153]
 
-<sup>4</sup> In order to secure the financing of railway infrastructure, the Federal Council shall raise the tax rates under Article 25 of the Value Added Tax Act of 12 June 2009[^153] from 1 January 2018 by 0.1 of a percentage point, in the event of an extension of the time limit under paragraph 1 until 31 December 2030 at the latest.[^154]
+<sup>4</sup> In order to secure the financing of railway infrastructure, the Federal Council shall raise the tax rates under Article 25 of the Value Added Tax Act of 12 June 2009[^154] from 1 January 2018 by 0.1 of a percentage point, in the event of an extension of the time limit under paragraph 1 until 31 December 2030 at the latest.[^155]
 
-<sup>5</sup> The entire revenue from the increase under paragraph 4 shall be allocated to the fund under Article 87*a*.[^155]
+<sup>5</sup> The entire revenue from the increase under paragraph 4 shall be allocated to the fund under Article 87*a*.[^156]
 
-#### 15.[^156] ...
+#### 15.[^157] ...
 
-*16*.[^157] ...
+*16*.[^158] ...
 
-###### Art. 197[^158] Transitional provisions following the adoption of the Federal Constitution of 18 April 1999
+###### Art. 197[^159] Transitional provisions following the adoption of the Federal Constitution of 18 April 1999
 
 #### Accession of Switzerland to the United Nations
 
 <sup>1</sup> Switzerland shall accede to the United Nations.
 
-<sup>2</sup> The Federal Council shall be authorised to submit an application to the Secretary General of the United Nations (UN) requesting Switzerland’s accession to the organisation, together with a declaration on the acceptance of the obligations contained in the UN Charter[^159].
+<sup>2</sup> The Federal Council shall be authorised to submit an application to the Secretary General of the United Nations (UN) requesting Switzerland’s accession to the organisation, together with a declaration on the acceptance of the obligations contained in the UN Charter[^160].
 
-#### 2.[^160] Transitional provision to Art. 62 (School education)
+#### 2.[^161] Transitional provision to Art. 62 (School education)
 
-From the date on which the Federal Decree of 3 October 2003[^161] on the New System of Financial Equalisation and the Allocation of Tasks between the Confederation and Cantons comes into force, the Cantons shall, until they have their own approved special-needs school strategies, but for a minimum of three years, assume responsibility for the current payments made by the Invalidity Insurance for special needs education (including the special needs pre-school education in accordance with Art. 19 of the Federal Act of 19 June 1959[^162] on Invalidity Insurance).
+From the date on which the Federal Decree of 3 October 2003[^162] on the New System of Financial Equalisation and the Allocation of Tasks between the Confederation and Cantons comes into force, the Cantons shall, until they have their own approved special-needs school strategies, but for a minimum of three years, assume responsibility for the current payments made by the Invalidity Insurance for special needs education (including the special needs pre-school education in accordance with Art. 19 of the Federal Act of 19 June 1959[^163] on Invalidity Insurance).
 
-#### 3.[^163] Transitional provision to Art. 83 (National highways)
+#### 3.[^164] Transitional provision to Art. 83 (National highways)
 
-The Cantons shall construct the national highways listed in the Federal Decree of 21 June 1960[^164] on the National Highway Network (in its version valid on the commencement of the Federal Decree of 3 Oct. 2003[^165] on the New System of Financial Equalisation and the Allocation of Tasks between the Confederation and Cantons) in accordance with the regulations of and subject to the oversight of the Confederation. The Confederation and Cantons shall share the costs. The share of the costs borne by the individual Cantons shall be determined by the burden imposed on them by the national highways, their interest in these highways, and their financial capacity.
+The Cantons shall construct the national highways listed in the Federal Decree of 21 June 1960[^165] on the National Highway Network (in its version valid on the commencement of the Federal Decree of 3 Oct. 2003[^166] on the New System of Financial Equalisation and the Allocation of Tasks between the Confederation and Cantons) in accordance with the regulations of and subject to the oversight of the Confederation. The Confederation and Cantons shall share the costs. The share of the costs borne by the individual Cantons shall be determined by the burden imposed on them by the national highways, their interest in these highways, and their financial capacity.
 
-#### 4.[^166] Transitional provision to Art. 112b (Promoting the rehabilitation of people eligible for invalidity benefits)
+#### 4.[^167] Transitional provision to Art. 112b (Promoting the rehabilitation of people eligible for invalidity benefits)
 
-From the date on which the Federal Decree of 3 October 2003[^167] on the New System of Financial Equalisation and the Allocation of Tasks between the Confederation and Cantons comes into force, the Cantons shall assume responsibility for the current payments made by the Invalidity Insurance to institutions, workshops and residential homes until they have an approved strategy on people with disabilities that also regulates the granting of cantonal contributions towards the construction and running of institutions that accept residents from outside the relevant canton, but for a minimum of three years.
+From the date on which the Federal Decree of 3 October 2003[^168] on the New System of Financial Equalisation and the Allocation of Tasks between the Confederation and Cantons comes into force, the Cantons shall assume responsibility for the current payments made by the Invalidity Insurance to institutions, workshops and residential homes until they have an approved strategy on people with disabilities that also regulates the granting of cantonal contributions towards the construction and running of institutions that accept residents from outside the relevant canton, but for a minimum of three years.
 
-#### 5.[^168] Transitional provision to Art. 112c (Aid for elderly people and people with disabilities)
+#### 5.[^169] Transitional provision to Art. 112c (Aid for elderly people and people with disabilities)
 
-#### The current payments under Article 101<sup>bis</sup> of the Federal Act of 20 December 1946[^169] on the Old-Age and Survivors’ Insurance for assistance and care in the home for elderly people and people with disabilities shall continue to be paid by the Cantons until cantonal regulations on the financing of assistance and care in the home come into force.
+#### The current payments under Article 101<sup>bis</sup> of the Federal Act of 20 December 1946[^170] on the Old-Age and Survivors’ Insurance for assistance and care in the home for elderly people and people with disabilities shall continue to be paid by the Cantons until cantonal regulations on the financing of assistance and care in the home come into force.
 
-#### 6.[^170]
+#### 6.[^171]
 
-#### 7.[^171] Transitional Provision to Art. 120 (Non-human gene technology)
+#### 7.[^172] Transitional Provision to Art. 120 (Non-human gene technology)
 
 Swiss agriculture shall remain free of gene technology for a period of five years following the adoption of this constitutional provision. In particular, the following may neither be imported nor placed on the market:
 
 - a. genetically modified plants that are capable of propagation, parts of plants and seeds that are intended for agricultural, horticultural or forestry use in the environment;
 - b. genetically modified animals that are intended for the production of foodstuffs and other agricultural products.
 
-#### 8.[^172] Transitional provision to Art. 121 (Residence and Permanent Settlement of Foreign Nationals)
+#### 8.[^173] Transitional provision to Art. 121 (Residence and Permanent Settlement of Foreign Nationals)
 
 The legislature must define and add to the offences covered by Article 121 paragraph 3 and issue the criminal provisions relating to illegal entry in accordance with Article 121 paragraph 6 within five years of the adoption of Article 121 paragraphs 3–6 by the People and the Cantons.
 
-#### 9.[^173] Transitional provision to Art. 75b (Second homes)
+#### 9.[^174] Transitional provision to Art. 75b (Second homes)
 
 <sup>1</sup> If the relevant legislation does not come into force within two years of the adoption of Article 75*b*, the Federal Council shall issue the required implementing provisions on construction, sale and recording in the land register by ordinance.
 
 <sup>2</sup> Building permits for second homes granted between 1 January of the year following the adoption of Article 75*b* and the date on which the implementing provisions come into force shall be null and void.
 
-#### 10.[^174] Transitional provision to Art. 95 para. 3
+#### 10.[^175] Transitional provision to Art. 95 para. 3
 
 Until the statutory provisions come into force, the Federal Council shall issue the required implementing provisions within one year of the adoption of Article 95 paragraph 3 by the People and the Cantons.
 
-#### 11.[^175] Transitional provision to Art. 121a (Control of immigration)
+#### 11.[^176] Transitional provision to Art. 121a (Control of immigration)
 
 <sup>1</sup> International agreements that contradict Article 121*a* must be renegotiated and amended within three years of its adoption by the People and the Cantons.
 
 <sup>2</sup> If the implementing legislation for Article 121*a*has not come into force within three years of its adoption by the People and the Cantons, the Federal Council shall issue temporary implementing provisions in the form of an ordinance.
 
-#### 12.[^176] Transitional provision to Art. 10a <br>(Ban on covering the face)
+#### 12.[^177] Transitional provision to Art. 10a <br>(Ban on covering the face)
 
 The implementing legislation for Article 10*a* must be drawn up within two years of its adoption by the People and the Cantons.
 
-#### 13.[^177] Transitional provision to Art. 117b (Nursing care)
+#### 13.[^178] Transitional provision to Art. 117b (Nursing care)
 
 <sup>1</sup>
 
@@ -2260,11 +2260,11 @@ The Confederation shall, within the scope of its powers, enact implementing prov
 
 <sup>2</sup> The Federal Assembly shall approve the statutory implementing provisions within four years of the adoption of Article 117*b* by the People and Cantons. Before the statutory implementing provisions come into force, the Federal Council shall, within eighteen months of the adoption of Article 117*b* by the People and Cantons, take effective measures in order to address the shortage of qualified nursing staff.
 
-#### 14.[^178] Transitional provision to Art. 118 para. 2 let. b (Health protection)
+#### 14.[^179] Transitional provision to Art. 118 para. 2 let. b (Health protection)
 
 The Federal Assembly shall approve the statutory implementing provisions within three years of the adoption of Article 118 paragraph 2 letter b by the People and Cantons.
 
-#### 15.[^179] Transitional provision to Art. 129a (Special taxation of large corporate groups)
+#### 15.[^180] Transitional provision to Art. 129a (Special taxation of large corporate groups)
 
 <sup>1</sup> Until the statutory provisions come into force, the Federal Council may issue the required regulations on the minimum rate of tax for large corporate groups.
 
@@ -2305,21 +2305,29 @@ The Federal Council may issue supplementary regulations on implementing the mini
 
 <sup>9</sup> The Confederation shall use its share of the gross revenue from the supplementary tax, after deducting its additional expenditure for the equalisation of financial resources and burdens caused by the supplementary tax, to further promote Switzerland's attractiveness as a business location.
 
-Commencement Date: 1 January 2000[^180]
+#### 16.[^181] Transitional provision to Art. 112 <br>(Old-Age, Survivors’ and Invalidity Insurance)
+
+<sup>1</sup> Persons in receipt of a retirement pension are entitled to an annual additional payment amounting to one twelfth of their annual pension.
+
+<sup>2</sup> Entitlement to the annual additional payment arises at the latest at the start of the second calendar year following the adoption of this provision by the People and the Cantons.
+
+<sup>3</sup> The law shall ensure that the annual additional payment does not lead to a reduction in supplementary benefits nor to the loss of entitlement to such benefits.
+
+Commencement Date: 1 January 2000[^182]
 
 # Final Provisions of the Federal Decree of 18 December 1998
 
 II
 
-<sup>1</sup> The Federal Constitution of the Swiss Confederation of 29 May 1874[^181] is repealed.
+<sup>1</sup> The Federal Constitution of the Swiss Confederation of 29 May 1874[^183] is repealed.
 
 <sup>2</sup> The following provisions of the Federal Constitution, which must be re-enacted as statute law, continue to apply until the corresponding statutory provisions come into force:
 
-a. Art. 32<sup>quater</sup> para. 6[^182]
+a. Art. 32<sup>quater</sup> para. 6[^184]
 
 Hawking and other forms of itinerant sale of spirits are prohibited.
 
-b. Art. 36<sup>quinquies</sup> para. 1 first sentence, 2 second–last sentence and 4 second sentence[^183]
+b. Art. 36<sup>quinquies</sup> para. 1 first sentence, 2 second–last sentence and 4 second sentence[^185]
 
 <sup>1</sup> For the use of first and second class national highways, the Confederation shall levy an annual charge of 40 francs on each Swiss and foreign motor vehicle and trailer with a total weight not exceeding 3.5 tonnes. ...
 
@@ -2327,7 +2335,7 @@ b. Art. 36<sup>quinquies</sup> para. 1 first sentence, 2 second–last sentence 
 
 <sup>4</sup> ... The charge may be extended by federal act to further categories of vehicle that are not liable to pay the heavy vehicle charge.
 
-c. Art. 121<sup>bis</sup> para. 1, 2 and para. 3 first and second sentence[^184]
+c. Art. 121<sup>bis</sup> para. 1, 2 and para. 3 first and second sentence[^186]
 
 <sup>1</sup> If the Federal Assembly decides to submit a counter-proposal, voters shall be asked three questions on the same ballot paper. Each voter has the unrestricted right to state:
 
@@ -2412,124 +2420,126 @@ IV
 [^61]: Adopted by the popular vote on 24. Sept. 2017, in force since 24 Sept. 2017 (FedD of 14 March 2017, FCD of 30 Nov. 2017 – AS 2017 6735; BBl 2014 6135, 2015 5753, 2017 2495 7829).
 [^62]: Adopted by the popular vote on 11 March 2012, in force since 11 March 2012 (FedD of 29 Sept. 2011, FCD of 20 June 2012; AS 2012 3629; BBl 2009 7019, 2010 7961, 2012 6623).
 [^63]: * With transitional provision
-[^64]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct. 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^64]: * With transitional provision.
 [^65]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct. 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^66]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct. 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^67]: Repealed by the popular vote on 28 Nov. 2004, with effect from 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^68]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct. 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^69]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^70]: * With transitional provision.
-[^71]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^72]: * With transitional provision.
-[^73]: * With transitional provision
-[^74]: Adopted by the popular vote on 18 May 2014, in force since 18 May 2014 (FedD of 19 Sept. 2013, FCD of 18 Aug. 2014; AS 2014 2769; BBl 2010 2939, 2011 7553, 2013 7347, 2014 6349).
-[^75]: Adopted by the popular vote on 28 Nov. 2021, in force since 28 Nov. 2021 (FedD of 18 June 2021, FCD of 11 April 2022 – AS 2022 240; BBl 2017 7724, 2018 7653, 2021 1488, 2022 894).
-[^76]: * With transitional provision.
-[^77]: Adopted by the popular vote on 13 Feb. 2022, in force since 13 Feb. 2022 (FedD of 1 Oct. 2021, FCD of 11 April 2022 – AS 2022 241; BBl 2019 6883; 2020 7049; 2021 2315; 2022 895).
-[^78]: * With transitional provision.
-[^79]: Adopted by the popular vote on 17 May 2009, in force since 17 May 2009 (FedD of 3 Oct. 2008, FCD of 21 Oct. 2009; AS 2009 5325; BBl 2005 6001, 2006 7591, 2008 8229, 2009 7539).
-[^80]: Adopted by the popular vote on 7 March 2010, in force since 7 March 2010 (FedD of 25 Sept. 2009, FCD of 15 April 2010; AS 2010 1569; BBl 2007 6713, 2009 6649, 2010 2625).
-[^81]: Adopted by the popular vote on 14 June 2015, in force since 14 June 2015 (FedD of 12 Dec. 2014, FCD of 21 Aug. 2015; AS 2015 2887; BBl 2013 5853, 2014 9675, 2015 6313).
-[^82]: Adopted by the popular vote on 7 Feb. 1999, in force since 1 Jan 2000 (FedD of 26 June 1998, FCD of 23 March 1999; AS 1999 1341; BBl 1997 III 653, 1998 3473,1999 2912 8768).
-[^83]: * With transitional provision
-[^84]: * With transitional provision.
-[^85]: Adopted by the popular vote on 9 Feb. 2014, in force since 9 Feb. 2014 (FedD of 27 Sept. 2013, FCD of 13 May 2014; AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
-[^86]: Adopted by the popular vote on 28 Nov. 2010, in force since 28 Nov. 2010 (FedD of 18 June 2010, FCD of 17 March 2011; AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^67]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct. 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^68]: Repealed by the popular vote on 28 Nov. 2004, with effect from 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^69]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct. 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^70]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^71]: * With transitional provision.
+[^72]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^73]: * With transitional provision.
+[^74]: * With transitional provision
+[^75]: Adopted by the popular vote on 18 May 2014, in force since 18 May 2014 (FedD of 19 Sept. 2013, FCD of 18 Aug. 2014; AS 2014 2769; BBl 2010 2939, 2011 7553, 2013 7347, 2014 6349).
+[^76]: Adopted by the popular vote on 28 Nov. 2021, in force since 28 Nov. 2021 (FedD of 18 June 2021, FCD of 11 April 2022 – AS 2022 240; BBl 2017 7724, 2018 7653, 2021 1488, 2022 894).
+[^77]: * With transitional provision.
+[^78]: Adopted by the popular vote on 13 Feb. 2022, in force since 13 Feb. 2022 (FedD of 1 Oct. 2021, FCD of 11 April 2022 – AS 2022 241; BBl 2019 6883; 2020 7049; 2021 2315; 2022 895).
+[^79]: * With transitional provision.
+[^80]: Adopted by the popular vote on 17 May 2009, in force since 17 May 2009 (FedD of 3 Oct. 2008, FCD of 21 Oct. 2009; AS 2009 5325; BBl 2005 6001, 2006 7591, 2008 8229, 2009 7539).
+[^81]: Adopted by the popular vote on 7 March 2010, in force since 7 March 2010 (FedD of 25 Sept. 2009, FCD of 15 April 2010; AS 2010 1569; BBl 2007 6713, 2009 6649, 2010 2625).
+[^82]: Adopted by the popular vote on 14 June 2015, in force since 14 June 2015 (FedD of 12 Dec. 2014, FCD of 21 Aug. 2015; AS 2015 2887; BBl 2013 5853, 2014 9675, 2015 6313).
+[^83]: Adopted by the popular vote on 7 Feb. 1999, in force since 1 Jan 2000 (FedD of 26 June 1998, FCD of 23 March 1999; AS 1999 1341; BBl 1997 III 653, 1998 3473,1999 2912 8768).
+[^84]: * With transitional provision
+[^85]: * With transitional provision.
+[^86]: Adopted by the popular vote on 9 Feb. 2014, in force since 9 Feb. 2014 (FedD of 27 Sept. 2013, FCD of 13 May 2014; AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
 [^87]: Adopted by the popular vote on 28 Nov. 2010, in force since 28 Nov. 2010 (FedD of 18 June 2010, FCD of 17 March 2011; AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
 [^88]: Adopted by the popular vote on 28 Nov. 2010, in force since 28 Nov. 2010 (FedD of 18 June 2010, FCD of 17 March 2011; AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
 [^89]: Adopted by the popular vote on 28 Nov. 2010, in force since 28 Nov. 2010 (FedD of 18 June 2010, FCD of 17 March 2011; AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
-[^90]: Adopted by the popular vote on 9 Feb. 2014, in force since 9 Feb. 2014 (FedD of 27 Sept. 2013, FCD of 13 May 2014; AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
-[^91]: * With transitional provision.
-[^92]: Adopted by the popular vote on 12 March 2000, in force since 1 Jan. 2007 (FedD of 8 Oct. 1999, FCD of 17 May 2000, FedD of 8 March 2005; AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
-[^93]: Adopted by the popular vote on 12 March 2000, in force since 1 April 2003 (FCD of 8 Oct. 1999, FCD of 17 May 2000, FCD of 24 Sept. 2002; AS 2002 3148; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
-[^94]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^95]: Adopted by the popular vote on 8 Feb. 2004, in force since 8 Feb. 2004 (FedD of 20 June 2003, FCD of 21 April 2004; AS 2004 2341; BBl 2000 3336, 2001 3433, 2003 4434, 2004 2199).
-[^96]: Adopted by the popular vote on 30 Nov. 2008, in force since 30 Nov. 2008 (FedD of 13 June 2008, FCD of 23 Jan. 2009; AS 2009 471; BBl 2006 3657, 2007 5369, 2008 5245, 2009 605).
-[^97]: Adopted by the popular vote on 18 May 2014, in force since 18 May 2014 (FCD of 20 Feb. 2014; AS 2014 2771; BBl 2009 7021, 2011 4435, 2012 8819, 2014 6349 1779).
-[^98]: Adopted by the popular vote on 2 Dec. 2001, in force since 2 Dec. 2001 (FedD of 22 June 2001, FCD of 4 Feb. 2002; AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
-[^99]: * With transitional provision
-[^100]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2007 (FedD of 19 March 2004, FCD of 26 Jan. 2005, FCD of 2 Feb. 2006; AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^101]: Repealed by the popular vote on 28 Nov. 2004, with effect from 1 Jan. 2007 (FedD of 19 March 2004, FCD of 26 Jan. 2005, FCD of 2 Feb. 2006; AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^102]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^103]: Adopted by the popular vote on 18 June 2023, in force since 1 Jan. 2024 (FedD of 16 Dec. 2022, FCD of 12 April 2023, FCD of 28 Aug. 2023 – AS 2023 482; BBl 2022 1700; 2023 970, 2015).
-[^104]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2007 (FedD of 19 March 2004, FCD of 26 Jan. 2005, FCD of 2 Feb. 2006; AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951). * With transitional provision
-[^105]: The legislature has made use of this power; see Art. 25 para. 4 of the Value Added Tax Act of 12 June 2009 (SR 641.20), under which the rate of value added tax amounts to 3.8% (special rate for accommodation services).
-[^106]: The legislature has made use of this power; see Art. 25 para. 1 and 2 of the Value Added Tax Act of 12 June 2009 (SR 641.20) under which the rates of value added tax amounts to 8.1% (standard rate) and 2.6% (reduced rate).
-[^107]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (FedD of 20 June 2013, FCD of 13 May 2014, FCD of 2 June 2014, FCD of 6 June 2014; AS 2015 645; BBl 20106637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
-[^108]: Adopted by the popular vote on 25 Sept. 2022, in force since 1 Jan. 2024 (FedD of 17 Dec. 2021, FCD of 9 Dec. 2022, FCD of 20 Feb. 2023 – AS 2023 91; BBl 2019 6305; 2021 2991; 2023 486).
+[^90]: Adopted by the popular vote on 28 Nov. 2010, in force since 28 Nov. 2010 (FedD of 18 June 2010, FCD of 17 March 2011; AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^91]: Adopted by the popular vote on 9 Feb. 2014, in force since 9 Feb. 2014 (FedD of 27 Sept. 2013, FCD of 13 May 2014; AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
+[^92]: * With transitional provision.
+[^93]: Adopted by the popular vote on 12 March 2000, in force since 1 Jan. 2007 (FedD of 8 Oct. 1999, FCD of 17 May 2000, FedD of 8 March 2005; AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
+[^94]: Adopted by the popular vote on 12 March 2000, in force since 1 April 2003 (FCD of 8 Oct. 1999, FCD of 17 May 2000, FCD of 24 Sept. 2002; AS 2002 3148; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
+[^95]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^96]: Adopted by the popular vote on 8 Feb. 2004, in force since 8 Feb. 2004 (FedD of 20 June 2003, FCD of 21 April 2004; AS 2004 2341; BBl 2000 3336, 2001 3433, 2003 4434, 2004 2199).
+[^97]: Adopted by the popular vote on 30 Nov. 2008, in force since 30 Nov. 2008 (FedD of 13 June 2008, FCD of 23 Jan. 2009; AS 2009 471; BBl 2006 3657, 2007 5369, 2008 5245, 2009 605).
+[^98]: Adopted by the popular vote on 18 May 2014, in force since 18 May 2014 (FCD of 20 Feb. 2014; AS 2014 2771; BBl 2009 7021, 2011 4435, 2012 8819, 2014 6349 1779).
+[^99]: Adopted by the popular vote on 2 Dec. 2001, in force since 2 Dec. 2001 (FedD of 22 June 2001, FCD of 4 Feb. 2002; AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
+[^100]: * With transitional provision
+[^101]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2007 (FedD of 19 March 2004, FCD of 26 Jan. 2005, FCD of 2 Feb. 2006; AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
+[^102]: Repealed by the popular vote on 28 Nov. 2004, with effect from 1 Jan. 2007 (FedD of 19 March 2004, FCD of 26 Jan. 2005, FCD of 2 Feb. 2006; AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
+[^103]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^104]: Adopted by the popular vote on 18 June 2023, in force since 1 Jan. 2024 (FedD of 16 Dec. 2022, FCD of 12 April 2023, FCD of 28 Aug. 2023 – AS 2023 482; BBl 2022 1700; 2023 970, 2015).
+[^105]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2007 (FedD of 19 March 2004, FCD of 26 Jan. 2005, FCD of 2 Feb. 2006; AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951). * With transitional provision
+[^106]: The legislature has made use of this power; see Art. 25 para. 4 of the Value Added Tax Act of 12 June 2009 (SR 641.20), under which the rate of value added tax amounts to 3.8% (special rate for accommodation services).
+[^107]: The legislature has made use of this power; see Art. 25 para. 1 and 2 of the Value Added Tax Act of 12 June 2009 (SR 641.20) under which the rates of value added tax amounts to 8.1% (standard rate) and 2.6% (reduced rate).
+[^108]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (FedD of 20 June 2013, FCD of 13 May 2014, FCD of 2 June 2014, FCD of 6 June 2014; AS 2015 645; BBl 20106637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
 [^109]: Adopted by the popular vote on 25 Sept. 2022, in force since 1 Jan. 2024 (FedD of 17 Dec. 2021, FCD of 9 Dec. 2022, FCD of 20 Feb. 2023 – AS 2023 91; BBl 2019 6305; 2021 2991; 2023 486).
-[^110]: * With transitional provision
-[^111]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (FedD of 30 Sept. 2016, FCD of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^110]: Adopted by the popular vote on 25 Sept. 2022, in force since 1 Jan. 2024 (FedD of 17 Dec. 2021, FCD of 9 Dec. 2022, FCD of 20 Feb. 2023 – AS 2023 91; BBl 2019 6305; 2021 2991; 2023 486).
+[^111]: * With transitional provision
 [^112]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (FedD of 30 Sept. 2016, FCD of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^113]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^113]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (FedD of 30 Sept. 2016, FCD of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
 [^114]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^115]: Adopted by the popular vote on 9 Feb. 2003, in force since 1 Aug. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003, FedD of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
-[^116]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
-[^117]: Adopted by the popular vote on 9 Feb. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Repealed in the Popular Vote on 27 Sept. 2009, with effect from 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). This article in its version in the FedD of 4 Oct. 2002 never came into force.
-[^118]: Adopted by the popular vote on 9 Feb. 2003, para. 2 und 3 in force since 1 Aug. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003, FedD of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). Para. 1 in its version in the FedD of 4 Oct. 2002 never came into force.
-[^119]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
-[^120]: Adopted by the popular vote on 9 Feb. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Repealed in the Popular Vote on 27 Sept. 2009, with effect from 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). This let. in its version of FedD of 4 Oct. 2002 never came into force.
-[^121]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
-[^122]: Adopted by the popular vote on 9 Feb. 2003, in force since 1 Aug. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003, FedD of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^115]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^116]: Adopted by the popular vote on 9 Feb. 2003, in force since 1 Aug. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003, FedD of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^117]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
+[^118]: Adopted by the popular vote on 9 Feb. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Repealed in the Popular Vote on 27 Sept. 2009, with effect from 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). This article in its version in the FedD of 4 Oct. 2002 never came into force.
+[^119]: Adopted by the popular vote on 9 Feb. 2003, para. 2 und 3 in force since 1 Aug. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003, FedD of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). Para. 1 in its version in the FedD of 4 Oct. 2002 never came into force.
+[^120]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
+[^121]: Adopted by the popular vote on 9 Feb. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Repealed in the Popular Vote on 27 Sept. 2009, with effect from 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). This let. in its version of FedD of 4 Oct. 2002 never came into force.
+[^122]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
 [^123]: Adopted by the popular vote on 9 Feb. 2003, in force since 1 Aug. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003, FedD of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
-[^124]: Repealed by the popular vote on 9 Feb. 2003, with effect from 1 Aug. 2003 (FedD of 4 Oct. 2002, FCD of 25. March 2003, FedD of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
-[^125]: Adopted by the popular vote on 9 Feb. 2003, in force since 1 Aug. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003, FedD of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
-[^126]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
+[^124]: Adopted by the popular vote on 9 Feb. 2003, in force since 1 Aug. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003, FedD of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^125]: Repealed by the popular vote on 9 Feb. 2003, with effect from 1 Aug. 2003 (FedD of 4 Oct. 2002, FCD of 25. March 2003, FedD of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^126]: Adopted by the popular vote on 9 Feb. 2003, in force since 1 Aug. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003, FedD of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
 [^127]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
-[^128]: Adopted by the popular vote on 9 Feb. 2003, lets. a and d in force since 1 Aug. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003, FedD of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
-[^129]: Adopted by the popular vote on 2 Dec. 2001, in force since 2 Dec. 2001 (FedD of 22 June 2001, FCD of 4 Feb. 2002; AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
+[^128]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
+[^129]: Adopted by the popular vote on 9 Feb. 2003, lets. a and d in force since 1 Aug. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003, FedD of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
 [^130]: Adopted by the popular vote on 2 Dec. 2001, in force since 2 Dec. 2001 (FedD of 22 June 2001, FCD of 4 Feb. 2002; AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
-[^131]: Adopted by the popular vote on 7 Feb. 1999, in force since 1 Jan 2000 (FedD of 9 Oct. 1998, FCD of 2 March 1999; AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
+[^131]: Adopted by the popular vote on 2 Dec. 2001, in force since 2 Dec. 2001 (FedD of 22 June 2001, FCD of 4 Feb. 2002; AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
 [^132]: Adopted by the popular vote on 7 Feb. 1999, in force since 1 Jan 2000 (FedD of 9 Oct. 1998, FCD of 2 March 1999; AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
-[^133]: Adopted by the popular vote on 12 March 2000, in force since 1 Jan. 2007 (FedD of 8 Oct. 1999, FCD of 17 May 2000, FedD of 8 March 2005; AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
-[^134]: Adopted by the popular vote on 9 Feb. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Repealed in the Popular Vote on 27 Sept. 2009, with effect from 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). This paragraph in its version of FedD of 4 Oct. 2002 never came into force.
-[^135]: Adopted by the popular vote on 12 March 2000, para. 1 in force since 1 April 2003, paras 2 and 3 in force since 1 Sept. 2005 (FedD of 8 Oct. 1999, FCD of 17 May 2000, FedD of 24 Sept. 2002; AS 2002 3148; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202, 2005 1475).
-[^136]: Adopted by the popular vote on 3 March 2002, in force since 3 March 2002 (FedD of 5 Oct. 2001, FCD of 26 April 2002; AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
-[^137]: SR 741.01
-[^138]: SR 641.81
-[^139]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (FedD of 30 Sept. 2016, FCD of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^133]: Adopted by the popular vote on 7 Feb. 1999, in force since 1 Jan 2000 (FedD of 9 Oct. 1998, FCD of 2 March 1999; AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
+[^134]: Adopted by the popular vote on 12 March 2000, in force since 1 Jan. 2007 (FedD of 8 Oct. 1999, FCD of 17 May 2000, FedD of 8 March 2005; AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
+[^135]: Adopted by the popular vote on 9 Feb. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Repealed in the Popular Vote on 27 Sept. 2009, with effect from 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). This paragraph in its version of FedD of 4 Oct. 2002 never came into force.
+[^136]: Adopted by the popular vote on 12 March 2000, para. 1 in force since 1 April 2003, paras 2 and 3 in force since 1 Sept. 2005 (FedD of 8 Oct. 1999, FCD of 17 May 2000, FedD of 24 Sept. 2002; AS 2002 3148; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202, 2005 1475).
+[^137]: Adopted by the popular vote on 3 March 2002, in force since 3 March 2002 (FedD of 5 Oct. 2001, FCD of 26 April 2002; AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
+[^138]: SR 741.01
+[^139]: SR 641.81
 [^140]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (FedD of 30 Sept. 2016, FCD of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
 [^141]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (FedD of 30 Sept. 2016, FCD of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
 [^142]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (FedD of 30 Sept. 2016, FCD of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^143]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (FedD of 20 June 2013, FCD of 13 May 2014, FCD of 2 June 2014, FCD of 6 June 2014; AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
-[^144]: Art. 106 was revised on 11 March 2012.
-[^145]: SR 822.11
-[^146]: Repealed by the popular vote on 28 Nov. 2004, with effect from 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951)
-[^147]: Art. 126 was revised on 2 Dec. 2001.
-[^148]: Adopted by the popular vote on 4 March 2018, in force since 1 Jan. 2021 (FedD of 16 June 2017, FCD of 13 Feb. 2019; AS 2019 769; BBl 2016 6221, 2017 4205, 2018 2761).
-[^149]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2007 (FedD of 19 March 2004, FCD of 26 Jan. 2005, FCD of 2 Feb. 2006; AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^150]: Adopted by the popular vote on 27 Sept. 2009, in force since 1 Jan. 2011 (FedD of 13 June 2008 and of 12 June 2009, FCD of 7 Sept. 2010; AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
-[^151]: Adopted by the popular vote on 4 March 2018, in force since 1 Jan. 2021 (FedD of 16 June 2017, FCD of 13 Feb. 2019; AS 2019 769; BBl 2016 6221, 2017 4205, 2018 2761).
-[^152]: Adopted by the popular vote on 27 Sept. 2009, in force since 1 Jan. 2011 (FedD of 13 June 2008 and of 12 June 2009, FCD of 7 Sept. 2010; AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
-[^153]: SR 641.20
-[^154]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (FedD of 20 June 2013, FCD of 13 May 2014, FCD of 2 June 2014, FCD of 6 June 2014; AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^143]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (FedD of 30 Sept. 2016, FCD of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^144]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (FedD of 20 June 2013, FCD of 13 May 2014, FCD of 2 June 2014, FCD of 6 June 2014; AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^145]: Art. 106 was revised on 11 March 2012.
+[^146]: SR 822.11
+[^147]: Repealed by the popular vote on 28 Nov. 2004, with effect from 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951)
+[^148]: Art. 126 was revised on 2 Dec. 2001.
+[^149]: Adopted by the popular vote on 4 March 2018, in force since 1 Jan. 2021 (FedD of 16 June 2017, FCD of 13 Feb. 2019; AS 2019 769; BBl 2016 6221, 2017 4205, 2018 2761).
+[^150]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2007 (FedD of 19 March 2004, FCD of 26 Jan. 2005, FCD of 2 Feb. 2006; AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
+[^151]: Adopted by the popular vote on 27 Sept. 2009, in force since 1 Jan. 2011 (FedD of 13 June 2008 and of 12 June 2009, FCD of 7 Sept. 2010; AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
+[^152]: Adopted by the popular vote on 4 March 2018, in force since 1 Jan. 2021 (FedD of 16 June 2017, FCD of 13 Feb. 2019; AS 2019 769; BBl 2016 6221, 2017 4205, 2018 2761).
+[^153]: Adopted by the popular vote on 27 Sept. 2009, in force since 1 Jan. 2011 (FedD of 13 June 2008 and of 12 June 2009, FCD of 7 Sept. 2010; AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
+[^154]: SR 641.20
 [^155]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (FedD of 20 June 2013, FCD of 13 May 2014, FCD of 2 June 2014, FCD of 6 June 2014; AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
-[^156]: Repealed by the popular vote on 4 March 2018, with effect from 1 Jan. 2021 (FedD of 16 June 2017, FCD of 13 Feb. 2019; AS 2019 769; BBl 2016 6221, 2017 4205, 2018 2761).
-[^157]: Repealed by the popular vote on 28 Nov. 2004, with effect from 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951)
-[^158]: Adopted by the popular vote on 3 March 2002, in force since 3 March 2002 (FedD of 5 Oct. 2001, FCD of 26 April 2002; AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
-[^159]: SR 0.120
-[^160]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^161]: AS 2007 5765
-[^162]: SR 831.20
-[^163]: Article 83 has now been revised. Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^164]: SR 725.113.11
-[^165]: AS 2007 5765
-[^166]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^167]: AS 2007 5765
-[^168]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^169]: SR 831.10
-[^170]: This number has no provision.
-[^171]: Adopted by the popular vote on 27 Nov. 2005, in force since 27 Nov. 2005 (FedD of 17 June 2005, FCD of 19 Jan. 2006; AS 2006 89; BBl 2003 6903, 2004 4937, 2005 4039, 2006 1061).
-[^172]: Adopted by the popular vote on 28 Nov. 2010, in force since 28 Nov. 2010 (FedD of 18 June 2010, FCD of 17 March 2011; AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
-[^173]: Adopted by the popular vote on 11 March 2012, in force since 11 March 2012 (FedD of 17 June 2011, FCD of 20 June 2012; AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623).
-[^174]: Adopted by the popular vote on 3 March 2013, in force since 3 March 2013 (FCD of 15 Nov. 2012 und 30 April 2013; AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129).
-[^175]: Adopted by the popular vote on 9 Feb. 2014, in force since 9 Feb. 2014 (FedD of 27 Sept. 2013, FCD of 13 May 2014; AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
-[^176]: Adopted by the popular vote on 7 March 2021, in force since 7 March 2021 (FedD of 19 June 2020, FCD of 31 May 2021 – AS 2021 310; BBl 2017 6447; 2019 2913; 2020 5507; 2021 1185).
-[^177]: Adopted by the popular vote on 28 Nov. 2021, in force since 28 Nov. 2021 (FedD of 18 June 2021, FCD of 11 April 2022 – AS 2022 240; BBl 2017 7724, 2018 7653, 2021 1488, 2022 894).
-[^178]: Adopted by the popular vote on 13 Feb. 2022, in force since 13 Feb. 2022 (FedD of 1 Oct. 2021, FCD of 11 April 2022 – AS 2022 241; BBl 2019 6883; 2020 7049; 2021 2315; 2022 895).
-[^179]: Adopted by the popular vote on 18 June 2023, in force since 1 Jan. 2024 (FedD of 16 Dec. 2022, FCD of 12 April 2023, FCD of 28 Aug. 2023 – AS 2023 482; BBl 2022 1700; 2023 970, 2015).
-[^180]: FedD of 28 Sept. 1999 (AS 1999 2555; BBl 1999 7922).
-[^181]: [BS 1 3; AS 1949 1511; 1951 606; 1957 1027; 1958 362, 768, 770; 1959 224, 912; 1961 476; 1962 749, 1637, 1804; 1964 97; 1966 1672; 1969 1249; 1970 1649; 1971 325, 905, 907; 1972 1481, 1484; 1973 429, 1051, 1455; 1974 721; 1975 1205; 1976 713, 715, 2003; 1977 807, 1849, 2228, 2230; 1978 212, 484, 1578; 1979 678; 1980 380; 1981 1243, 1244; 1982 138; 1983 240, 444; 1984 290; 1985 150, 151, 658, 659, 1025, 1026, 1648; 1987 282, 1125; 1988 352; 1991 246, 247, 1122; 1992 1578, 1579; 1993 3040, 3041; 1994 258, 263, 265, 267, 1096, 1097, 1099, 1101; 1995 1455; 1996 1490, 1491, 1492, 2502; 1998 918, 2031; 1999 741, 743, 1239, 1341]
-[^182]: Art. 105.
-[^183]: Art. 86 para. 2.
-[^184]: See now: Art. 139b.
+[^156]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (FedD of 20 June 2013, FCD of 13 May 2014, FCD of 2 June 2014, FCD of 6 June 2014; AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^157]: Repealed by the popular vote on 4 March 2018, with effect from 1 Jan. 2021 (FedD of 16 June 2017, FCD of 13 Feb. 2019; AS 2019 769; BBl 2016 6221, 2017 4205, 2018 2761).
+[^158]: Repealed by the popular vote on 28 Nov. 2004, with effect from 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951)
+[^159]: Adopted by the popular vote on 3 March 2002, in force since 3 March 2002 (FedD of 5 Oct. 2001, FCD of 26 April 2002; AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
+[^160]: SR 0.120
+[^161]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^162]: AS 2007 5765
+[^163]: SR 831.20
+[^164]: Article 83 has now been revised. Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^165]: SR 725.113.11
+[^166]: AS 2007 5765
+[^167]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^168]: AS 2007 5765
+[^169]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^170]: SR 831.10
+[^171]: This number has no provision.
+[^172]: Adopted by the popular vote on 27 Nov. 2005, in force since 27 Nov. 2005 (FedD of 17 June 2005, FCD of 19 Jan. 2006; AS 2006 89; BBl 2003 6903, 2004 4937, 2005 4039, 2006 1061).
+[^173]: Adopted by the popular vote on 28 Nov. 2010, in force since 28 Nov. 2010 (FedD of 18 June 2010, FCD of 17 March 2011; AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^174]: Adopted by the popular vote on 11 March 2012, in force since 11 March 2012 (FedD of 17 June 2011, FCD of 20 June 2012; AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623).
+[^175]: Adopted by the popular vote on 3 March 2013, in force since 3 March 2013 (FCD of 15 Nov. 2012 und 30 April 2013; AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129).
+[^176]: Adopted by the popular vote on 9 Feb. 2014, in force since 9 Feb. 2014 (FedD of 27 Sept. 2013, FCD of 13 May 2014; AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
+[^177]: Adopted by the popular vote on 7 March 2021, in force since 7 March 2021 (FedD of 19 June 2020, FCD of 31 May 2021 – AS 2021 310; BBl 2017 6447; 2019 2913; 2020 5507; 2021 1185).
+[^178]: Adopted by the popular vote on 28 Nov. 2021, in force since 28 Nov. 2021 (FedD of 18 June 2021, FCD of 11 April 2022 – AS 2022 240; BBl 2017 7724, 2018 7653, 2021 1488, 2022 894).
+[^179]: Adopted by the popular vote on 13 Feb. 2022, in force since 13 Feb. 2022 (FedD of 1 Oct. 2021, FCD of 11 April 2022 – AS 2022 241; BBl 2019 6883; 2020 7049; 2021 2315; 2022 895).
+[^180]: Adopted by the popular vote on 18 June 2023, in force since 1 Jan. 2024 (FedD of 16 Dec. 2022, FCD of 12 April 2023, FCD of 28 Aug. 2023 – AS 2023 482; BBl 2022 1700; 2023 970, 2015).
+[^181]: Adopted by the popular vote on 3 March 2024, in force since 3 March 2024 (FedD of 17 March 2023, FCD of 7 May 2024 – AS 2024 197; BBl 2021 1505; 2022 1485; 2023 781; 2024 996).
+[^182]: FedD of 28 Sept. 1999 (AS 1999 2555; BBl 1999 7922).
+[^183]: [BS 1 3; AS 1949 1511; 1951 606; 1957 1027; 1958 362, 768, 770; 1959 224, 912; 1961 476; 1962 749, 1637, 1804; 1964 97; 1966 1672; 1969 1249; 1970 1649; 1971 325, 905, 907; 1972 1481, 1484; 1973 429, 1051, 1455; 1974 721; 1975 1205; 1976 713, 715, 2003; 1977 807, 1849, 2228, 2230; 1978 212, 484, 1578; 1979 678; 1980 380; 1981 1243, 1244; 1982 138; 1983 240, 444; 1984 290; 1985 150, 151, 658, 659, 1025, 1026, 1648; 1987 282, 1125; 1988 352; 1991 246, 247, 1122; 1992 1578, 1579; 1993 3040, 3041; 1994 258, 263, 265, 267, 1096, 1097, 1099, 1101; 1995 1455; 1996 1490, 1491, 1492, 2502; 1998 918, 2031; 1999 741, 743, 1239, 1341]
+[^184]: Art. 105.
+[^185]: Art. 86 para. 2.
+[^186]: See now: Art. 139b.
