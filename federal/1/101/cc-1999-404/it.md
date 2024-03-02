@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1999-404-20240101-it-xml-19.xml"
+version: "2024-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20240303/it/xml/fedlex-data-admin-ch-eli-cc-1999-404-20240303-it-xml-10.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Costituzione federale <br>della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 1° gennaio 2024)
+del 18 aprile 1999 (Stato 3 marzo 2024)
 
 **Preambolo**
 
@@ -2308,21 +2308,29 @@ Il Consiglio federale può emanare disposizioni complementari per l’attuazione
 
 <sup>9</sup> La Confederazione utilizza la propria quota del gettito lordo dell’imposta integrativa, al netto delle maggiori uscite per la perequazione finanziaria e la compensazione degli oneri generate da tale imposta, per promuovere ulteriormente l’attrattiva della piazza economica svizzera.
 
-Data dell’entrata in vigore: 1° gennaio 2000[^180]
+#### 16.[^180] Disposizione transitoria dell’art. 112 (Assicurazione vecchiaia, superstiti e invalidità)
+
+<sup>1</sup> I beneficiari di una rendita di vecchiaia hanno diritto a un supplemento annuo pari a un dodicesimo della loro rendita annua.
+
+<sup>2</sup> Il diritto al supplemento annuo nasce al più tardi all’inizio del secondo anno civile che segue l’accettazione della presente disposizione da parte del Popolo e dei Cantoni.
+
+<sup>3</sup> La legge assicura che il supplemento annuo non comporti né la riduzione delle prestazioni complementari né la perdita del diritto a tali prestazioni.
+
+Data dell’entrata in vigore: 1° gennaio 2000[^181]
 
 # Disposizioni finali del Decreto federale del 18 dicembre 1998
 
 II
 
-<sup>1</sup> La Costituzione federale della Confederazione Svizzera del 29 maggio 1874[^181] è abrogata.
+<sup>1</sup> La Costituzione federale della Confederazione Svizzera del 29 maggio 1874[^182] è abrogata.
 
 <sup>2</sup> Le seguenti disposizioni della Costituzione federale abrogata che devono essere trasposte a livello di legge rimangono nondimeno applicabili fino all’entrata in vigore delle pertinenti disposizioni legislative:
 
-a. Art. 32<sup>quater</sup> cpv. 6[^182]
+a. Art. 32<sup>quater</sup> cpv. 6[^183]
 
 Per le bevande spiritose sono vietati il commercio ambulante e ogni forma di vendita girovaga.
 
-b. Art. 36<sup>quinquies</sup> cpv. 1 primo periodo, 2 dal secondo all’ultimo periodo, e 4 secondo periodo[^183]
+b. Art. 36<sup>quinquies</sup> cpv. 1 primo periodo, 2 dal secondo all’ultimo periodo, e 4 secondo periodo[^184]
 
 <sup>1</sup> La Confederazione riscuote, per l’utilizzazione delle strade nazionali di prima e seconda classe, una tassa annuale di 40 franchi sui veicoli a motore e sui rimorchi immatricolati in Svizzera o all’estero, il cui peso complessivo non superi le 3,5 tonnellate. ...
 
@@ -2330,7 +2338,7 @@ b. Art. 36<sup>quinquies</sup> cpv. 1 primo periodo, 2 dal secondo all’ultimo 
 
 <sup>4</sup> ... Essa [la tassa] può anche essere applicata ad altre categorie di veicoli che non sono assoggettati alla tassa sul traffico pesante.
 
-c. Art. 121<sup>bis</sup> cpv. 1, 2 e 3 primo e secondo periodo[^184]
+c. Art. 121<sup>bis</sup> cpv. 1, 2 e 3 primo e secondo periodo[^185]
 
 <sup>1</sup> Se l’Assemblea federale adotta un controprogetto, ai votanti sono poste sulla stessa scheda tre domande. Ogni votante può dichiarare senza riserve:
 
@@ -2524,7 +2532,7 @@ Assicurazione
 - – contro la disoccupazione 114
 - – contro le malattie 117, 130
 - – per la maternità 116
-- – vecchiaia, superstiti e invalidità 106, 112 - 112c, 130, 196 n. 14
+- – vecchiaia, superstiti e invalidità 106, 112 - 112c, 130, 196 n. 14 e 16
 
 **Assicurazioni** 98
 
@@ -5090,8 +5098,9 @@ Voto
 [^177]: Accettato nella votazione popolare del 28 nov. 2021, in vigore dal 28 nov. 2021 (DF del 18 giu. 2021, DCF dell’11 apr. 2022 – RU 2022 240; FF 2017 6626; 2018 6465; 2021 1488, 2022 894).
 [^178]: Accettato nella votazione popolare del 13 feb. 2022, in vigore dal 13 feb. 2022 (DF del 1° ott. 2021, DCF dell’11 apr. 2022 – RU 2022 241; FF 2019 5707; 2020 6165; 2021 2315; 2022 895).
 [^179]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 1° gen. 2024 (DF del 16 dic. 2022, DCF del 12 apr. 2023, DCF del 28 ago. 2023 – RU 2023 482; FF 2022 1700; 2023 970, 2015).
-[^180]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784).
-[^181]: [RS 1 3; RU 1949 1544 art. 2, 1951 619 art. 2, 1957 1065 art. 2, 1958 375 art. 2 804 art. 2 806 art. 2, 1959 234 art. 2 933 art. 2, 1961 498 art. 2, 1962 803 art. 2 1717 art. 2 1888, 1964 93 art. 2, 1966 1714 art. 2, 1969 1267 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1681 art. 2 1684 art. 2, 1973 429 art. 2 n. I a IV 1049 art. 2 1455, 1974 721 art. 2 n. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578 n. I e II, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025 n. I e II, 1026 n. I e II 1648, 1987 282 art. 2 cpv. 2 1125, 1988 art. 1, cpv. 2, 1991 246 247 art. 1, cpv. 2 1122 1578, 1992 1579 art. 2, cpv. 2, 1993 3040 3041 art. 1, cpv. 2, 1994 258 n. I e II 263 n. I e II 265 267 n. II 1096 1097 1099 1101 art. 1, cpv. 2, 1995 1455, 1996 1490 a 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
-[^182]: Art. 105
-[^183]: Art. 86 cpv. 2
-[^184]: Ora art. 139b
+[^180]: Accettato nella votazione popolare del 3 mar. 2024, in vigore dal 3 mar. 2024 (DF del 17 mar. 2023, DCF del 7 mag. 2024 – RU 2024 197; FF 2021 1505; 2022 1485; 2023 781; 2024 996).
+[^181]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784).
+[^182]: [RS 1 3; RU 1949 1544 art. 2, 1951 619 art. 2, 1957 1065 art. 2, 1958 375 art. 2 804 art. 2 806 art. 2, 1959 234 art. 2 933 art. 2, 1961 498 art. 2, 1962 803 art. 2 1717 art. 2 1888, 1964 93 art. 2, 1966 1714 art. 2, 1969 1267 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1681 art. 2 1684 art. 2, 1973 429 art. 2 n. I a IV 1049 art. 2 1455, 1974 721 art. 2 n. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578 n. I e II, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025 n. I e II, 1026 n. I e II 1648, 1987 282 art. 2 cpv. 2 1125, 1988 art. 1, cpv. 2, 1991 246 247 art. 1, cpv. 2 1122 1578, 1992 1579 art. 2, cpv. 2, 1993 3040 3041 art. 1, cpv. 2, 1994 258 n. I e II 263 n. I e II 265 267 n. II 1096 1097 1099 1101 art. 1, cpv. 2, 1995 1455, 1996 1490 a 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
+[^183]: Art. 105
+[^184]: Art. 86 cpv. 2
+[^185]: Ora art. 139b

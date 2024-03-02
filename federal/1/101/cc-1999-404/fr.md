@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-404-20240101-fr-xml-19.xml"
+version: "2024-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20240303/fr/xml/fedlex-data-admin-ch-eli-cc-1999-404-20240303-fr-xml-10.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Constitution fédérale <br>de la Confédération suisse
 
-du 18 avril 1999 (État le 1<sup>er</sup> janvier 2024)
+du 18 avril 1999 (État le 3 mars 2024)
 
 **Préambule**
 
@@ -2304,21 +2304,29 @@ Le Conseil fédéral peut arrêter des dispositions complémentaires relatives �
 
 <sup>9</sup> Après déduction des dépenses supplémentaires induites au titre de la péréquation financière et de la compensation des charges, la Confédération affecte sa part du produit brut de l’impôt complémentaire au renforcement de la promotion de l’attrait économique de la Suisse.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2000[^181]
+#### 16.[^181] Disposition transitoire ad art. 112 (Assurance-vieillesse, survivants et invalidité)
+
+<sup>1</sup> Les bénéficiaires d’une rente de vieillesse ont droit à un supplément annuel s’élevant à un douzième de leur rente annuelle.
+
+<sup>2</sup> Le droit au supplément annuel prend naissance au plus tard au début de la deuxième année civile suivant l’acceptation de la présente disposition par le peuple et les cantons.
+
+<sup>3</sup> La loi garantit que le supplément annuel n’entraîne ni la réduction des prestations complémentaires ni la perte du droit à ces prestations.
+
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2000[^182]
 
 # Dispositions finales de l’arrêté fédéral du 18 décembre 1998
 
 II
 
-<sup>1</sup> La Constitution fédérale de la Confédération suisse du 29 mai 1874[^182] est abrogée.
+<sup>1</sup> La Constitution fédérale de la Confédération suisse du 29 mai 1874[^183] est abrogée.
 
 <sup>2</sup> Les dispositions constitutionnelles suivantes, qui doivent être converties en normes légales, restent applicables jusqu’à l’entrée en vigueur de ces normes:
 
-a. Art. 32<sup>quater</sup>, al. 6[^183]
+a. Art. 32<sup>quater</sup>, al. 6[^184]
 
 Le colportage et les autres modes de vente ambulante des boissons spiritueuses sont interdits.
 
-b. Art. 36<sup>quinquies</sup>, al. 1, 1<sup>re</sup> phrase, al. 2, phrases 2 à 5 et al. 4, 2<sup>e</sup> phrase[^184]
+b. Art. 36<sup>quinquies</sup>, al. 1, 1<sup>re</sup> phrase, al. 2, phrases 2 à 5 et al. 4, 2<sup>e</sup> phrase[^185]
 
 <sup>1</sup> La Confédération perçoit pour l’utilisation des routes nationales de première et de deuxième classe une redevance annuelle de 40 francs sur les véhicules automobiles et les remorques immatriculés en Suisse ou à l’étranger dont le poids total ne dépasse pas 3,5 t pour chacune de ces deux catégories de véhicules. …
 
@@ -2326,7 +2334,7 @@ b. Art. 36<sup>quinquies</sup>, al. 1, 1<sup>re</sup> phrase, al. 2, phrases 2 �
 
 <sup>4</sup> … La loi pourra aussi étendre la perception de la redevance à d’autres catégories de véhicules qui ne sont pas soumises à la redevance sur le trafic des poids lourds.
 
-c. Art. 121<sup>bis</sup>, al. 1, 2 et 3, phrases 1 et 2[^185]
+c. Art. 121<sup>bis</sup>, al. 1, 2 et 3, phrases 1 et 2[^186]
 
 <sup>1</sup> Lorsque l’Assemblée fédérale élabore un contre-projet, trois questions seront soumises aux électeurs sur le même bulletin de vote. Chaque électeur peut déclarer sans réserve:
 
@@ -2529,7 +2537,7 @@ Assurance
 - – maternité 116
 - – obligatoire 112, 113, 116, 117
 - – privée 98
-- – vieillesse, survivants et invalidité 106, 112, 130
+- – vieillesse, survivants et invalidité 106, 112, 130, 197 ch. 16
   - – financement de l’AI 196 ch. 14
   - – prestations complémentaires 112*a*
 
@@ -3529,7 +3537,7 @@ Homme
 
 ## I
 
-**Immogration**121*a*, 197 ch. 11
+**Immi****gration**121*a*, 197 ch. 11
 
 **Immunité**162
 
@@ -3905,7 +3913,7 @@ Mesures
 
 **Mise**sur pied de l’armée 173, 185
 
-**Mode de vie** 8
+**Mode de****vie** 8
 
 **Modification** du nombre ou du statut des cantons 53
 
@@ -4422,7 +4430,7 @@ Rente
 
 - – maximale et minimale 112
 
-**Rentes** 112
+**Rentes** 112, 197 ch. 16
 
 **Renvoi**121 al. 3 à 6
 
@@ -5011,8 +5019,9 @@ Votations populaires
 [^178]: Accepté en votation populaire du 28 nov. 2021, en vigueur depuis le 28 nov. 2021 (AF du 18 juin 2021, ACF du 11 avr. 2022; RO 2022 240; FF 2017 7314, 2018 7633, 2021 1488, 2022 894).
 [^179]: Accepté en votation populaire du 13 fév. 2022, en vigueur depuis le 13 fév. 2022 (AF du 1er oct. 2021, ACF du 11 avr. 2022; RO 2022 241; FF 2019 6529; 2020 6837; 2021 2315; 2022 895).
 [^180]: Accepté en votation populaire du 18 juin 2023, en vigueur depuis le 1er janv. 2024 (AF du 16 déc. 2022, ACF du 12 avr. 2023, ACF du 28 août 2023; RO 2023 482; FF 2022 1700; 2023 970, 2015).
-[^181]: AF du 28 sept. 1999 (RO 1999 2555; FF 1999 7145)
-[^182]: [RS 1 3; RO 1949 1614 art. 2, 1951 603 art. 2, 1957 1041 art. 2, 1958 371 art. 2 798 art. 2 800 art. 2, 1959 234 art. 2 942 art. 2, 1961 486 art. 2, 1962 783 art. 2 1695 art. 2 1858, 1964 93 art. 2, 1966 1730 art. 2, 1969 1265 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1509 art. 2 1512 art. 2, 1973 429 art. 2 ch. I à IV 1051 art. 2 1455, 1974 721 art. 2 ch. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025, 1026 1648, 1987 282 art. 2 al. 2 1125, 1988 art. 1 al. 2, 1991 246 247 art. 1 al. 2 1122 1578, 1992 1579 art. 2 al. 2, 1993 3040 3041 art. 1 al. 2, 1994 258 263 265 267 ch. II 1096 1097 1099 1101 art. 1 al. 2, 1995 1455, 1996 1490 à 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
-[^183]: Art. 105
-[^184]: Art. 86 al. 2
-[^185]: Voir actuellement l’art. 139b.
+[^181]: Accepté en votation populaire du 3 mars 2024, en vigueur depuis le 3 mars 2024 (AF du 17 mars 2023, ACF du 7 mai 2024; RO 2024 197; FF 2021 1505; 2022 1485; 2023 781; 2024 996).
+[^182]: AF du 28 sept. 1999 (RO 1999 2555; FF 1999 7145)
+[^183]: [RS 1 3; RO 1949 1614 art. 2, 1951 603 art. 2, 1957 1041 art. 2, 1958 371 art. 2 798 art. 2 800 art. 2, 1959 234 art. 2 942 art. 2, 1961 486 art. 2, 1962 783 art. 2 1695 art. 2 1858, 1964 93 art. 2, 1966 1730 art. 2, 1969 1265 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1509 art. 2 1512 art. 2, 1973 429 art. 2 ch. I à IV 1051 art. 2 1455, 1974 721 art. 2 ch. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025, 1026 1648, 1987 282 art. 2 al. 2 1125, 1988 art. 1 al. 2, 1991 246 247 art. 1 al. 2 1122 1578, 1992 1579 art. 2 al. 2, 1993 3040 3041 art. 1 al. 2, 1994 258 263 265 267 ch. II 1096 1097 1099 1101 art. 1 al. 2, 1995 1455, 1996 1490 à 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
+[^184]: Art. 105
+[^185]: Art. 86 al. 2
+[^186]: Voir actuellement l’art. 139b.
