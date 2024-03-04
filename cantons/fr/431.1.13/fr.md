@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.13"
-title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2023/24"
+title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2024/25"
 lang: "fr"
-version: "2023-03-07"
-source: "https://www.lexfind.ch/tolv/227199/fr"
+version: "2024-03-05"
+source: "https://www.lexfind.ch/tolv/237918/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6628"
 format: "pdf"
 ---
@@ -12,24 +12,20 @@ format: "pdf"
 431.1.13
 Ordonnance concernant la capacité d'accueil et le test
 d'aptitudes pour le Bachelor of Medicine (BMed)
-à l'Université de Fribourg pour l'année académique 2023/24
-du 07.03.2023 (version entrée en vigueur le 07.03.2023)
+à l'Université de Fribourg pour l'année académique 2024/25
+du 05.03.2024 (version entrée en vigueur le 05.03.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l'Université (LUni);
 Considérant:
-Le 23 février 2023, la Conférence suisse des hautes écoles, après avoir
-constaté que les capacités d'accueil étaient une nouvelle fois largement dépassées et que des transferts d'une université à l'autre ne parvenaient pas à résoudre les problèmes posés, a renouvelé sa recommandation aux cantons universitaires de Bâle-Ville, Bâle-Campagne, Berne, Fribourg, du Tessin et de
-Zurich ainsi qu'au Conseil des EPF de procéder au test d'aptitudes pour les
-études de médecine humaine et dentaire.
-Procéder au test d'aptitudes à Fribourg assure aux candidats et candidates fribourgeois la possibilité, le cas échéant, d'entreprendre leurs études dans une
-université d'un autre canton. En effet, une grande partie des étudiants et étudiantes fribourgeois en médecine se forment dans l'une des universités alémaniques qui procèdent également au test d'aptitudes.
-En raison de la décision du 25 novembre 2021 de la Conférence suisse des
-hautes écoles d'augmenter la taxe de participation des candidats et candidates
-au test d'aptitudes de 200 à 300 francs dès 2023, l'article 6 al. 1 de la présente
-ordonnance pour l'année académique 2023/24 a été modifiée en conséquence.
-Le Rectorat de l'Université de Fribourg, en sa séance du 30 janvier 2023, a
-préavisé favorablement le recours au test d'aptitudes dans ces conditions.
+Le 22 février 2024, la Conférence suisse des hautes écoles, après avoir
+constaté que les capacités d'accueil étaient une nouvelle fois largement dépassées et que des transferts d'une université à l'autre ne parvenaient pas à résoudre les problèmes posés, a renouvelé sa recommandation aux cantons universitaires de Bâle-Ville, Bâle-Campagne, Berne, Fribourg, Tessin et Zurich
+ainsi qu'au Conseil des EPF de procéder au test d'aptitudes pour les études de
+médecine humaine, dentaire, vétérinaire et chiropraxie.
+Procéder au test d'aptitudes à Fribourg assure aux étudiants et étudiantes la
+possibilité de poursuivre leurs études dans une autre université, étant donné
+qu'une grande partie d'entre eux continuent leurs études dans l'une des universités alémaniques qui ont introduit le test d'aptitudes.
+Le Rectorat de l'Université de Fribourg, en sa séance du 5 février 2024, a préavisé favorablement le recours au test d'aptitudes dans ces conditions.
 Sur la proposition de la Direction de la formation et des affaires culturelles,
 
 Arrête:
@@ -37,6 +33,10 @@ Art. 1
 Champ d'application
 1
 La présente ordonnance règle la limitation de l'accès au Bachelor of Medicine (BMed) par le biais d'un test d'aptitudes.
+Art. 2
+Capacité d'accueil
+1
+Pour l'année académique 2024/25, la capacité d'accueil pour la première année d'études de médecine humaine a été fixée à 125 places.
 
 1
 
@@ -44,10 +44,6 @@ La présente ordonnance règle la limitation de l'accès au Bachelor of Medicine
 
 Université, Bachelor of Medicine (BMed) – O
 
-Art. 2
-Capacité d'accueil
-1
-Pour l'année académique 2023/24, la capacité d'accueil pour la première année d'études de médecine humaine a été fixée à 125 places.
 Art. 3
 Inscription aux études de médecine humaine
 1
@@ -67,16 +63,16 @@ d'aptitudes ainsi que de la procédure d'attribution des places d'études.
 Art. 6
 Participation aux frais
 1
-Les candidats et candidates doivent s'acquitter d'une participation de 300
-francs aux frais liés au déroulement du test d'aptitudes.
+Les candidats et candidates doivent s'acquitter d'une participation de
+300 francs aux frais liés au déroulement du test d'aptitudes.
 2
-Toute personne n'ayant pas versé ce montant jusqu'au 23 mai 2023 au plus
+Toute personne n'ayant pas versé ce montant jusqu'au 21 mai 2024 au plus
 tard à swissuniversities n'est pas admise à passer le test d'aptitudes. Son inscription est considérée comme retirée.
 Art. 7
 Date du test d'aptitudes
 1
 Conformément à la décision de la Conférence suisse des hautes écoles, le
-test d'aptitudes pour l'année académique 2023/24 est fixé au 7 juillet 2023.
+test d'aptitudes pour l'année académique 2024/25 est fixé au 5 juillet 2024.
 Art. 8
 Irrégularités pendant le test d'aptitudes
 1
@@ -89,7 +85,8 @@ non autorisé ou l'accomplissement d'une partie du test en dehors du temps
 imparti.
 3
 Lorsque le renvoi d'un candidat ou d'une candidate est prononcé en cours de
-test pour cause de fraude ou que la fraude est constatée à l'issue du test d'aptitudes, le résultat de celui-ci est de zéro point.
+test pour cause de fraude ou que la fraude est constatée à l'issue du test d'apti tudes, le résultat de celui-ci est de zéro point.
+
 2
 
 431.1.13
@@ -176,10 +173,9 @@ condition que les résultats obtenus au test d'aptitudes aient donné droit à l
 les autres conditions d'admission doivent être satisfaites et des places d'études
 doivent être disponibles.
 3
-Les étudiants et étudiantes qui, après des études de master réussies en médecine humaine, dentaire ou vétérinaire ou en chiropratique (MMed), souhaitent
-effectuer des études en médecine humaine peuvent être admis, dans la mesure
-où ils satisfont aux autres conditions d'admission et où des places d'études
-sont disponibles.
+Les étudiants et étudiantes qui, après des études de master réussies en médecine dentaire ou vétérinaire ou en chiropratique (MMed), souhaitent effectuer
+des études en médecine humaine peuvent être admis, dans la mesure où ils
+satisfont aux autres conditions d'admission et où des places d'études sont disponibles.
 4
 Les étudiants et étudiantes d'autres universités qui ont été admis aux études
 de médecine humaine sans passer le test d'aptitudes ainsi que ceux et celles
@@ -191,6 +187,7 @@ Dispositions réservées
 Demeurent réservées les conditions d'admission générales de l'Université de
 Fribourg ainsi que les dispositions concernant l'admission des candidats et
 candidates étrangers aux études de médecine à l'Université de Fribourg.
+
 4
 
 431.1.13
@@ -216,7 +213,7 @@ Adoption
 
 Elément touché
 
-07.03.2023
+05.03.2024
 
 Acte
 
@@ -226,17 +223,17 @@ acte de base
 
 Entrée en
 vigueur
-07.03.2023
+05.03.2024
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-07.03.2023
+05.03.2024
 
 Source (ROF depuis 2002)
 
-2023_031
+2024_022
 
 Tableau des modifications – Par article
 Elément touché
@@ -247,8 +244,8 @@ modification
 acte de base
 
 Adoption
-07.03.2023
+05.03.2024
 
 6
 
-2023_031
+2024_022
