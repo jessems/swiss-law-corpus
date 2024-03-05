@@ -1,40 +1,43 @@
 ---
 jurisdiction: "NE"
 number: "152.100.05"
-title: "Règlement d’organisation du Département de la formation, de la digitalisation et des sports"
+title: "Règlement d’organisation du Département de la formation, des finances et de la digitalisation"
 lang: "fr"
-version: "2021-07-05"
-source: "https://www.lexfind.ch/tolv/207720/fr"
+version: "2024-03-06"
+source: "https://www.lexfind.ch/tolv/238364/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11085"
 format: "pdf"
 ---
 
 152.100.05
-5
-juillet
-2021
+6
+mars
+2024
 
 Règlement
-d’organisation du Département de la formation, de la
-digitalisation et des sports (RO-DFDS)
+d’organisation du Département de la formation, des
+finances et de la digitalisation (RO-DFFD)
+
+État au
+6 mars 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'État et de l'administration cantonale
 (LCE), du 22 mars 19831) ;
 vu l'arrêté fixant les attributions et l'organisation des départements et de la
-chancellerie, du 25 mai 20212) ;
+chancellerie d’État, du 26 juillet 20132) ;
 sur la proposition de la conseillère d'État, cheffe du Département de la formation,
-de la digitalisation et des sports,
+des finances et de la digitalisation,
 arrête :
 
 Section 1 : Dispositions générales
 Tâches
 
-Article premier Le Département de la formation, de la digitalisation et des
-sports (DFDS ; ci-après : le département) assume les tâches dévolues à l'État
-dans les domaines de l'éducation et de la formation, de la protection de l'adulte
-et de la jeunesse, de l'accueil extrafamilial, des institutions d’éducation
-spécialisée, d’informatique et de digitalisation, ainsi qu’en matière de sports.
+Article premier Le Département de la formation, des finances et de la
+digitalisation (DFFD ; ci-après : le département) assume les tâches dévolues à
+l'État dans les domaines de la formation, des finances, des contributions
+publiques, d’informatique et de digitalisation, ainsi qu’en matière de
+responsabilité de l’État.
 
 Organisation
 
@@ -50,17 +53,27 @@ Il comprend les services suivants ;
 
 a) le service de l'enseignement obligatoire ;
 b) le service des formations postobligatoires et de l'orientation ;
-c) le service de la protection de l'adulte et de la jeunesse ;
-d) le service des sports ;
+c) le service financier ;
+d) le service des contributions ;
 e) le service informatique de l’Entité neuchâteloise.
 3
 
 Il est chargé des relations avec les entités suivantes :
 
-a) l’Université de Neuchâtel (UniNE) ;
-b) la Haute école pédagogique BEJUNE (HEP-BEJUNE) ;
-c) la Haute école spécialisée de Suisse occidentale (HES-SO) ;
-d) la Haute école ARC Neuchâtel, Berne, Jura (HE-ARC).
+a) Université de Neuchâtel (UniNE) ;
+b) Haute école pédagogique BEJUNE (HEP-BEJUNE) ;
+c) Haute école spécialisée de Suisse occidentale (HES-SO) ;
+d) Haute école ARC Neuchâtel, Berne, Jura (HE-ARC) ;
+e) Banque cantonale neuchâteloise (BCN) ;
+f) Caisse cantonale d'assurance populaire (CCAP) ;
+g) Contrôle cantonal des finances (CCFI).
+FO 2024 No 10
+1) RSN 152.100
+2) RSN 152.100.0
+
+1
+
+152.100.05
 Rencontre des
 services
 
@@ -70,14 +83,6 @@ individuelle.
 
 La ou le secrétaire général-e participe à ces réunions et assure la liaison entre
 la cheffe ou le chef du département et les services.
-
-FO 2021 No 27
-1) RSN 152.100
-2) RSN 152.100.0
-
-1
-
-152.100.05
 3
 
 Le secrétariat des rencontres est assuré par le secrétariat général.
@@ -115,18 +120,13 @@ h) le suivi des projets informatiques et d’infrastructures destinés aux écol
 coordination avec celles-ci, le service informatique et le service des
 bâtiments ;
 i) le suivi de la politique de l'éducation en Suisse et à l'étranger.
-3
-
-Le centre d'accompagnement et de prévention pour les professionnel-le-s des
-établissements scolaires ainsi que la déléguée ou le délégué à la digitalisation
-lui sont rattachés administrativement.
 
 Section 3 : Services
 Service de
 l'enseignement
 obligatoire
 
-Art. 7
+Art. 6
 
 1Le service de l'enseignement obligatoire a pour champ d'activité :
 
@@ -144,9 +144,6 @@ cadre du
 centre de
 
 e) l'informatique scolaire sur les plans pédagogique, technique et administratif.
-2
-
-Il a principalement pour tâches :
 
 3)
 
@@ -155,6 +152,10 @@ Il a principalement pour tâches :
 RSN 601
 
 152.100.05
+2
+
+Il a principalement pour tâches :
+
 a) la mise en œuvre de la politique scolaire définie par les instances nationales,
 intercantonales et l’autorité cantonale, en assurant le lien avec les cercles
 scolaires ;
@@ -184,7 +185,7 @@ formations
 postobligatoires et
 de l'orientation
 
-Art. 8 Le service des formations postobligatoires et de l'orientation a pour
+Art. 7 Le service des formations postobligatoires et de l'orientation a pour
 champ d'activité :
 a) l'organisation et la surveillance de la formation professionnelle initiale ;
 b) l'organisation des procédures de qualification ;
@@ -204,7 +205,6 @@ g) la promotion et la stratégie en terme d’expériences linguistiques, cultur
 et professionnelles ;
 h) la coordination de la gestion et du développement de l’éducation numérique
 dans les écoles neuchâteloises du degré secondaire 2 ;
-
 3
 
 152.100.05
@@ -212,51 +212,59 @@ i) le pilotage et la surveillance des institutions de formation du degré tertia
 j) l'information et le conseil aux élèves, aux jeunes et aux adultes dans leur
 choix de formation scolaire, professionnelle, universitaire et de carrière, en
 application de la loi sur l'orientation scolaire et professionnelle, du 4
-novembre 20084) ;
+novembre 2008 ;
 k) l’intervention précoce auprès des élèves et l'insertion des jeunes en formation
 professionnelle, en application de la loi sur l’insertion des jeunes en formation
-professionnelle (LIFP), du 26 janvier 20165) ;
+professionnelle (LIFP), du 26 janvier 2016 ;
 l) le pilotage du dispositif d’insertion des migrant-e-s en formation.
-Service de
-protection de
-l'adulte et de la
-jeunesse
+Service financier
 
-Art. 9 1Le service de protection de l'adulte et de la jeunesse assure la
-prévention, la promotion et la protection de la jeunesse et prend en charge les
-adultes en difficulté sociale.
+Art. 8 1Le service financier prépare, propose et exécute la politique financière
+définie par le Grand Conseil et le Conseil d'État.
 2
 
-Il gère et finance le dispositif de prise en charge ambulatoire des enfants et
-celui de l'accueil extrafamilial des enfants, ainsi que les institutions d’éducation
-spécialisée.
+Ses attributions et son organisation font l'objet d'un règlement.
+
+Service des
+contributions
+
+Art. 9 1Le service des contributions est chargé de la taxation et de la perception
+pour :
+a) les impôts directs fédéral, cantonal et communal sur le revenu et la fortune
+des personnes physiques et sur le bénéfice et le capital des personnes
+morales ;
+b) l'impôt sur les gains immobiliers, les droits de mutation sur les transferts
+immobiliers et l'impôt foncier cantonal et communal (à l’exception des
+personnes morales) ;
+c) l'impôt sur les successions et les donations entre vifs ;
+d) l’impôt complémentaire selon l’ordonnance sur l’imposition minimale des
+grands groupes d’entreprises (Ordonnance sur l’imposition minimale, OIMin),
+du 22 décembre 2023.
+2
+
+Il est responsable du contrôle des demandes de restitution de l'impôt anticipé
+fédéral des personnes physiques et de l'application des traités internationaux
+pour éviter les doubles impositions.
 3
 
-Il fonctionne comme organe de liaison avec les autres cantons et la
-Confédération pour les institutions citées à l’alinéa 2, ainsi que pour les écoles
-spécialisées dépendant du département.
-4Ses attributions et son organisation font l'objet d'un règlement.
+Il procède également à l'évaluation des titres non cotés en bourse pour l'impôt
+sur la fortune et à l'estimation cadastrale des immeubles.
+4
 
-Service des sports
+Dans le cadre de ses attributions, il est chargé de procéder aux investigations
+et enquêtes fiscales permettant d'assurer des taxations conformes à la loi,
+d'établir les rappels d'impôts, d'infliger les amendes pour soustractions fiscales
+et de dénoncer les actes délictueux au ministère public.
+5
 
-Art. 10 Le service des sports a pour champ d’activité :
-a) l'encouragement, la promotion et la coordination du sport sous toutes ses
-formes et à tous les niveaux de pratique, en collaboration avec les autorités
-et organisations compétentes en la matière ;
-b) la surveillance des projets de construction et du développement des
-installations sportives, en collaboration avec les communes, les écoles et les
-organisations sportives ;
-c) la responsabilité et les tâches du canton en relation avec le mouvement
-Jeunesse+Sport ;
-d) l’administration des fonds provenant de la Confédération, du canton ou de
-toute autre source.
+Il collabore avec les partenaires fédéraux, cantonaux et communaux.
 
 Service
 informatique de
 l’entité
 neuchâteloise
 
-Art. 11 1Le service informatique de l'Entité neuchâteloise a la responsabilité de
+Art. 10 1Le service informatique de l'Entité neuchâteloise a la responsabilité de
 l'informatique de l'État.
 2
 
@@ -264,23 +272,18 @@ Il a principalement pour tâches :
 
 a) la proposition et la mise en œuvre, au travers du schéma directeur, de la
 politique informatique de l'État et des partenaires sous convention ;
-b) l’étude des besoins de l'administration et la conception de concepts
+b) la mise en œuvre de la stratégie digitale cantonale en orchestrant la
+démarche de transformation digitale ;
+c) l’étude des besoins de l'administration et l’élaboration de concepts
 informatiques globaux ;
-c) le soutien des utilisatrices et des utilisateurs dans le cadre de l'utilisation des
-outils bureautiques ;
-
-4)
-5)
-
 4
 
-RSN 521.10
-RSN 414.112
-
 152.100.05
-d) l’installation et la gestion du parc informatique de l'administration cantonale
+d) le soutien des utilisatrices et des utilisateurs dans le cadre de l'utilisation des
+outils bureautiques ;
+e) l’installation et la gestion du parc informatique de l'administration cantonale
 et de l’école obligatoire ;
-e) le développement,
+f) le développement,
 informatiques ;
 
 le
@@ -295,13 +298,13 @@ des
 
 applications
 
-f) la gestion du réseau informatique cantonal et du réseau pédagogique
+g) la gestion du réseau informatique cantonal et du réseau pédagogique
 neuchâtelois ;
-g) l’exploitation des infrastructures du Guichet sécurisé unique des collectivités
+h) l’exploitation des infrastructures du Guichet sécurisé unique des collectivités
 publiques neuchâteloises ;
-h) la gestion des bases de données relatives aux personnes et entreprises utiles
+i) la gestion des bases de données relatives aux personnes et entreprises utiles
 à l'ensemble de l'administration ;
-i) la gestion du réseau téléphonique de l'État et, en collaboration avec le service
+j) la gestion du réseau téléphonique de l'État et, en collaboration avec le service
 des bâtiments, le câblage des bâtiments.
 3
 
@@ -311,29 +314,28 @@ Section 4 : Dispositions finales
 Dispositions
 particulières
 
-Art. 12 Le département peut arrêter des dispositions particulières concernant
+Art. 11 Le département peut arrêter des dispositions particulières concernant
 les tâches et l'organisation interne des services.
 
 Abrogation
 
-Art. 13 Le règlement d’organisation du Département de l’éducation et de la
-famille (RO-DEF), du 13 novembre 20136), est abrogé.
+Art. 12 Le règlement d’organisation du Département de la formation, de la
+digitalisation et des sports (RO-DFDS), du 5 juillet 20214), est abrogé.
 
 Entrée en vigueur
 et publication
 
-Art. 14
+Art. 13
 
 1Le présent règlement entre en vigueur immédiatement.
 
-2Il sera publié
+2
 
-dans la Feuille officielle et inséré au Recueil de la législation
-
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-6)
+4)
 
-FO 2013 N° 46
+FO 2021 N°27
 
 5
