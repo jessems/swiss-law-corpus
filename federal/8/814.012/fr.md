@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Ordonnance du 27 février 1991 sur la protection contre les accidents majeurs (Ordonnance sur les accidents majeurs, OPAM)"
 short: "OPAM"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20230901-fr-xml-4.xml"
+version: "2024-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20240308/fr/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20240308-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection contre les accidents majeurs
 
 (Ordonnance sur les accidents majeurs, OPAM)
 
-du 27 février 1991 (État le 1<sup>er</sup> septembre 2023)
+du 27 février 1991 (État le 8 mars 2024)
 
 Le Conseil fédéral suisse,
 
@@ -342,7 +342,7 @@ Annexe 1.1
 
 <sup>1</sup> Sont applicables, pour les substances et les préparations du tableau figurant au ch. 3, les seuils quantitatifs figurant dans ledit tableau.
 
-<sup>2</sup> Le détenteur détermine le seuil quantitatif des autres substances et des autres préparations en appliquant les critères énoncés au ch. 4 d’après l’annexe I de la classification/de l’étiquetage selon le règlement CLP (CE) n<sup>o</sup> 1272/2008[^66] et les critères arrêtés au ch. 5 pour les substances et les préparations de haute activité. Le seuil le plus bas ainsi établi est le seuil déterminant.
+<sup>2</sup> Le détenteur détermine le seuil quantitatif des autres substances et des autres préparations en appliquant les critères énoncés au ch. 4 d’après l’annexe I du règlement CLP (CE) n<sup>o</sup> 1272/2008[^66] et les critères arrêtés au ch. 5 pour les substances et les préparations de haute activité. Le seuil le plus bas ainsi établi est le seuil déterminant.
 
 <sup>3</sup> Le détenteur peut renoncer à déterminer le seuil quantitatif pour un critère ou un domaine lorsqu’il établit de manière crédible que l’acquisition des données requerrait un investissement démesuré.
 

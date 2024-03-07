@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Verordnung vom 27. Februar 1991 über den Schutz vor Störfällen (Störfallverordnung, StFV)"
 short: "StFV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20230901-de-xml-4.xml"
+version: "2024-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20240308/de/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20240308-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Schutz vor Störfällen
 
 (Störfallverordnung, StFV)
 
-vom 27. Februar 1991 (Stand am 1. September 2023)
+vom 27. Februar 1991 (Stand am 8. März 2024)
 
 Der Schweizerische Bundesrat,
 

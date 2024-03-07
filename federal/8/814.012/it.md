@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Ordinanza del 27 febbraio 1991 sulla protezione contro gli incidenti rilevanti (OPIR)"
 short: "OPIR"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20230901-it-xml-4.xml"
+version: "2024-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20240308/it/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20240308-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione contro gli incidenti rilevanti
 
 (OPIR)
 
-del 27 febbraio 1991 (Stato 1° settembre 2023)
+del 27 febbraio 1991 (Stato 8 marzo 2024)
 
 Il Consiglio federale svizzero,
 
