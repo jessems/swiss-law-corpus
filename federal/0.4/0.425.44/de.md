@@ -4,8 +4,8 @@ sr: "0.425.44"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/421"
 title: "Abkommen vom 9. April 2010 über die Errichtung der wirtschaftlichen Interessenvereinigung EUMETNET (mit Anhang)"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/421/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2013-421-20240101-de-xml-3.xml"
+version: "2024-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/421/20240308/de/xml/fedlex-data-admin-ch-eli-cc-2013-421-20240308-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Geändert durch Abkommen vom 6. Dezember 2023[^1]
 
 In Kraft getreten für die Schweiz am 1. Januar 2024
 
-(Stand am 1. Januar 2024)
+(Stand am 8. März 2024)
 
 # Abkommen zur Errichtung der wirtschaftlichen Interessenvereinigung (EUMETNET)
 
@@ -498,7 +498,7 @@ Anhang 1
 
 *EU*– Europäische Union
 
-Geltungsbereich am 6. Juni 2013
+Geltungsbereich am 8. März 2024
 
 | Vertragsstaaten | Ratifikation Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -514,6 +514,7 @@ Geltungsbereich am 6. Juni 2013
 | Italien | 17. September | 2009 U | 17. September | 2009 |
 | Kroatien | 3. November | 2009 U | 3. November | 2009 |
 | Lettland | 17. September | 2009 U | 17. September | 2009 |
+| Litauen | 1. Januar | 2023 | 1. Januar | 2023 |
 | Luxemburg | 17. September | 2009 U | 17. September | 2009 |
 | Malta | 1. Juni | 2013 U | 1. Juni | 2013 |
 | Montenegro | 1. Januar | 2011 U | 1. Januar | 2011 |
@@ -523,9 +524,11 @@ Geltungsbereich am 6. Juni 2013
 | Österreich | 17. September | 2009 U | 17. September | 2009 |
 | Polen | 17. September | 2009 U | 17. September | 2009 |
 | Portugal | 17. September | 2009 U | 17. September | 2009 |
+| Rumänien | 1. Januar | 2024 | 1. Januar | 2024 |
 | Schweden | 17. September | 2009 U | 17. September | 2009 |
 | Schweiz | 9. April | 2010 U | 9. April | 2010 |
 | Serbien | 17. September | 2009 U | 17. September | 2009 |
+| Slowakei | 1. Januar | 2023 | 1. Januar | 2023 |
 | Slowenien | 17. September | 2009 U | 17. September | 2009 |
 | Spanien | 17. September | 2009 U | 17. September | 2009 |
 | Tschechische Republik | 1. Januar | 2011 U | 1. Januar | 2011 |
