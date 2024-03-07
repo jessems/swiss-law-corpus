@@ -4,8 +4,8 @@ sr: "0.425.44"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/421"
 title: "Accord du 9 avril 2010 portant création du groupement d'intérêt économique EUMETNET (avec annexe)"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/421/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-421-20240101-fr-xml-3.xml"
+version: "2024-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/421/20240308/fr/xml/fedlex-data-admin-ch-eli-cc-2013-421-20240308-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,11 @@ Texte original
 
 Accord<br>portant création du groupement d’intérêt économique EUMETNET
 
-Conclu à Bruxelles le 17 septembre 2009
-
-Adhésion de la Suisse le 9 avril 2010
-
-Amendé par l’accord du 6 décembre 2023[^1]
+Conclu à Bruxelles le 17 septembre 2009<br>Adhésion de la Suisse le 9 avril 2010<br>Amendé par l’accord du 6 décembre 2023[^1]
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> janvier 2024
 
-(État le 1<sup>er</sup> janvier 2024)
+(État le 8 mars 2024)
 
 Accord portant création du groupement d’intérêt économique (EUMETNET)
 
@@ -63,7 +59,7 @@ entre les Services Météorologiques ou Hydrométéorologiques Nationaux («SMN�
 - 30. SMN de Suède, l’Institut Météorologique et Hydrologique (SMHI), une agence gouvernementale, créée par l’Ordonnance SFS 1918:903 du 29 octobre 1918, immatriculée à la TVA sous le numéro SE202100069601, ayant son siège social à SE-601 76 Norrköping, Suède;
 - 31. SMN de Suisse, Office Fédéral de la Météorologie et de la Climatologie (MétéoSuisse) du Département Fédéral de l’Intérieur, immatriculé à la TVA sous le numéro CHE-116.066.488, ayant son siège social à Operation Center 1, P.O. Box 257, CH-8058 Zurich-Airport, Suisse;
 - 32. SMN de la République de Macédoine du Nord, Service Hydrométéorologique (HMS), établi par 5732131/Gazette 58/2000 du 27 juillet 2000 et l’art. 21 du 7 janvier 1947, ayant son siège social à Skupi 28, Skopje – 1000, République de Macédoine du nord, et
-- 33**.** SMN du Royaume-Uni, Met Office, pour et au nom du Secrétaire d’Etat aux Sciences, à l’Innovation et à la Technologie du Royaume Uni de Grande-Bretagne et d’Irlande du Nord, un Fonds de Commerce Gouvernemental, créé en 1996 par le Statutory Instrument Ref N<sup>o</sup> SI1996/774, immatriculé à la TVA sous le numéro UK888 8053 62, ayant son siège social à FitzRoy Road, Exeter, EX1 3PB, Royaume-Uni.
+- 33. SMN du Royaume-Uni, Met Office, pour et au nom du Secrétaire d’Etat aux Sciences, à l’Innovation et à la Technologie du Royaume Uni de Grande-Bretagne et d’Irlande du Nord, un Fonds de Commerce Gouvernemental, créé en 1996 par le Statutory Instrument Ref N<sup>o</sup> SI1996/774, immatriculé à la TVA sous le numéro UK888 8053 62, ayant son siège social à FitzRoy Road, Exeter, EX1 3PB, Royaume-Uni.
 
 Ci-après désignés individuellement par «Membre» et collectivement par «Membres».
 
@@ -498,9 +494,9 @@ Annexe 1
 
 *UE*– Union européenne
 
-Champ d’application le 6 juin 2013
+Champ d’application le 8 mars 2024
 
-| États parties | Ratification<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Signature sans <br>réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne | 17 septembre | 2009 Si | 17 septembre | 2009 |
 | Autriche | 17 septembre | 2009 Si | 17 septembre | 2009 |
@@ -518,6 +514,7 @@ Champ d’application le 6 juin 2013
 | Islande | 17 septembre | 2009 Si | 17 septembre | 2009 |
 | Italie | 17 septembre | 2009 Si | 17 septembre | 2009 |
 | Lettonie | 17 septembre | 2009 Si | 17 septembre | 2009 |
+| Lituanie | 1<sup>er</sup> janvier | 2023 | 1<sup>er</sup> janvier | 2023 |
 | Luxembourg | 17 septembre | 2009 Si | 17 septembre | 2009 |
 | Macédoine du Nord | 1<sup>er</sup> janvier | 2011 Si | 1<sup>er</sup> janvier | 2011 |
 | Malte | 1<sup>er</sup> juin | 2013 Si | 1<sup>er</sup> juin | 2013 |
@@ -527,8 +524,10 @@ Champ d’application le 6 juin 2013
 | Pologne | 17 septembre | 2009 Si | 17 septembre | 2009 |
 | Portugal | 17 septembre | 2009 Si | 17 septembre | 2009 |
 | République tchèque | 1<sup>er</sup> janvier | 2011 Si | 1<sup>er</sup> janvier | 2011 |
+| Roumanie | 1<sup>er</sup> janvier | 2024 | 1<sup>er</sup> janvier | 2024 |
 | Royaume-Uni | 17 septembre | 2009 Si | 17 septembre | 2009 |
 | Serbie | 17 septembre | 2009 Si | 17 septembre | 2009 |
+| Slovaquie | 1<sup>er</sup> janvier | 2023 | 1<sup>er</sup> janvier | 2023 |
 | Slovénie | 17 septembre | 2009 Si | 17 septembre | 2009 |
 | Suède | 17 septembre | 2009 Si | 17 septembre | 2009 |
 | Suisse | 9 avril | 2010 Si | 9 avril | 2010 |

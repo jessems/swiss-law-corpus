@@ -4,8 +4,8 @@ sr: "0.425.44"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/421"
 title: "Accordo del 9 aprile 2010 che istituisce il Gruppo d'interesse economico EUMETNET (con all.)"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/421/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2013-421-20240101-it-xml-3.xml"
+version: "2024-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/421/20240308/it/xml/fedlex-data-admin-ch-eli-cc-2013-421-20240308-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Accordo<br>che istituisce il Gruppo d’interesse economico EUMETNET
 
 Concluso a Bruxelles il 17 settembre 2009<br>Adesione della Svizzera il 9 aprile 2010<br>Modificato dall’Accordo del 6 dicembre 2023[^1]<br>Entrata il vigore per la Svizzera il 1° gennaio 2024
 
-(Stato 1° gennaio 2024)
+(Stato 8 marzo 2024)
 
 Accordo che istituisce il Gruppo d’interesse economico EUMETNET
 
@@ -492,7 +492,7 @@ Allegato 1
 
 *UE* – Unione europea
 
-Campo d’applicazione il 6 giugno 2013
+Campo d’applicazione l’8 marzo 2024
 
 | Stati Parte | Ratifica<br>Firma senza riserva di ratifica (Fi) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -510,6 +510,7 @@ Campo d’applicazione il 6 giugno 2013
 | Islanda | 17 settembre | 2009 Fi | 17 settembre | 2009 |
 | Italia | 17 settembre | 2009 Fi | 17 settembre | 2009 |
 | Lettonia | 17 settembre | 2009 Fi | 17 settembre | 2009 |
+| Lituania | 1° gennaio | 2023 | 1° gennaio | 2023 |
 | Lussemburgo | 17 settembre | 2009 Fi | 17 settembre | 2009 |
 | Macedonia del Nord | 1° gennaio | 2011 Fi | 1° gennaio | 2011 |
 | Malta | 1° giugno | 2013 Fi | 1° giugno | 2013 |
@@ -520,7 +521,9 @@ Campo d’applicazione il 6 giugno 2013
 | Portogallo | 17 settembre | 2009 Fi | 17 settembre | 2009 |
 | Regno Unito | 17 settembre | 2009 Fi | 17 settembre | 2009 |
 | Repubblica Ceca | 1° gennaio | 2011 Fi | 1° gennaio | 2011 |
+| Romania | 1° gennaio | 2024 | 1° gennaio | 2024 |
 | Serbia | 17 settembre | 2009 Fi | 17 settembre | 2009 |
+| Slovacchia | 1° gennaio | 2023 | 1° gennaio | 2023 |
 | Slovenia | 17 settembre | 2009 Fi | 17 settembre | 2009 |
 | Spagna | 17 settembre | 2009 Fi | 17 settembre | 2009 |
 | Svezia | 17 settembre | 2009 Fi | 17 settembre | 2009 |
