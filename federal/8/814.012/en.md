@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Ordinance of 27 February 1991 on Protection against Major Accidents (Major Accidents Ordinance, MAO)"
 short: "MAO"
 lang: "en"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20230901/en/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20230901-en-xml-2.xml"
+version: "2024-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20240308/en/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20240308-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Protection against Major Accidents
 
 (Major Accidents Ordinance, MAO)
 
-of 27 February 1991 (Status as of 1 September 2023)
+of 27 February 1991 (Status as of 8 March 2024)
 
 The Swiss Federal Council,
 
