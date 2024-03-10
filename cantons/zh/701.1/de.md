@@ -3,41 +3,10 @@ jurisdiction: "ZH"
 number: "701.1"
 title: "Beschluss des Kantonsrates über die Festsetzung des revidierten kantonalen Richtplans"
 lang: "de"
-version: "2022-12-05"
-source: "https://zh.odat.ch/cc/701.1-125.html"
+version: "2024-03-11"
+source: "https://www.lexfind.ch/tolv/262875/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23051"
-format: "odat"
-license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
+format: "pdf-tagged"
 ---
 
-Beschluss des Kantonsrates über die Festsetzung des revidierten kantonalen Richtplans
-
-(vom 18. März 2014)
-
-Der Richtplan wird weder in der Offiziellen Gesetzessammlung (OS) noch in der Loseblattsammlung (LS) veröffentlicht.
-
-Er kann eingesehen werden unter www.richtplan.zh.ch.
-
-Fundstellen in der Offiziellen Gesetzessammlung:
-
-OS 69, 209
-
-und
-
-OS 69, 210
-
-| Änderungen: Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4 Verkehr, Groberschliessungsstrasse für öffentliche Bauten und Anlagen sowie Glattalbahn und Kapitel 6 öffentliche Bauten und Anlagen, Gebietsplanung Nationaler Innovationspark, Hubstandort Dübendorf sowie Heliport mit Bundesbasis, Wangen-Brüttisellen) vom 29. Juni 2015 | OS 72, 181 |
-|---|---|
-| Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 6.3 öffentliche Bauten und Anlagen – Bildung und Forschung, Eintrag Universität Zürich-Zentrum, Ersatzneubau Plattenstrasse 14–22) vom 24. August 2015 | OS 72, 182 |
-| Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Glattalautobahn) vom 27. März 2017 | OS 74, 163 |
-| Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Ausbau A1, Baltenswil–Töss) vom 27. März 2017 | OS 74, 164 |
-| Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Depot Limmattalbahn) vom 27. März 2017 | OS 74, 165 |
-
-| Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Lückenschliessung Oberlandautobahn) vom 29. Mai 2017 | OS 74, 166 |
-|---|---|
-| Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Zentrumserschliessung Neuhegi-Grüze) vom 7. Juli 2017 | OS 74, 167 |
-| Beschluss des Kantonsrates über die Teilrevision 2015 des kantonalen Richtplans vom 22. Oktober 2018 Beschluss des Kantonsrates über die Teilrevision 2016 des kantonalen Richtplans, Kapitel 2 «Siedlung», Kapitel 3 «Landschaft» und Kapitel 6 «Öffentliche Bauten und Anlagen» vom 28. Oktober 2019 Beschluss des Kantonsrates über die Teilrevision 2016 des kantonalen Richtplans, Kapitel 4 «Verkehr» und Kapitel 5 «Versorgung, Entsorgung» vom 28. Oktober 2019 | OS 75, 244 OS 75, 245 OS 75, 246 |
-| Beschluss des Kantonsrates über die Teilrevision 2016 des kantonalen Richtplans, Kapitel 4 «Verkehr – Rosengartentram und Rosengartentunnel» vom 25. März 2019 | OS 75, 449 |
-| Beschluss des Kantonsrates über die Teilrevision 2017 des kantonalen Richtplans, Kapitel 4 «Verkehr» vom 22. Juni 2020 | OS 75, 450 |
-| Beschluss des Kantonsrates über die Teilrevision 2017 des kantonalen Richtplans, Kapitel 5 «Versorgung, Entsorgung» | OS 79, 76 |
-| Beschluss des Kantonsrates über die Teilrevision 2017 des kantonalen Richtplans, Kapitel 6 «Öffentliche Bauten und Anlagen» | OS 79, 164 |
+Beschluss des Kantonsrates über die Festsetzung des revidierten kantonalen Richtplans(vom 18. März 2014)Der Richtplan wird weder in der Offiziellen Gesetzessammlung (OS) noch in der Loseblattsammlung (LS) veröffentlicht.Er kann eingesehen werden unter www.richtplan.zh.ch.Fundstellen in der Offiziellen Gesetzessammlung: OS 69, 209 und OS 69, 210Änderungen:Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4 Verkehr, Groberschliessungsstrasse für öffentliche Bauten und Anlagen sowie Glattalbahn und Kapitel 6 öffentliche Bauten und Anlagen, Gebietsplanung Nationaler Innovationspark, Hubstandort Dübendorf sowie Heliport mit Bundesbasis, Wangen-Brüttisellen) vom 29. Juni 2015OS 72, 181Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 6.3 öffentliche Bauten und Anlagen – Bildung und Forschung, Eintrag Universität Zürich-Zentrum, Ersatzneubau Plattenstrasse 14–22) vom 24. August 2015OS 72, 182Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Glattalautobahn) vom 27. März 2017OS 74, 163Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Ausbau A1, Baltenswil–Töss) vom 27. März 2017OS 74, 164Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Depot Limmattalbahn) vom 27. März 2017OS 74, 165Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Lückenschliessung Oberlandautobahn) vom 29. Mai 2017OS 74, 166Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Zentrumserschliessung Neuhegi-Grüze) vom 7. Juli 2017OS 74, 167Beschluss des Kantonsrates über die Teilrevision 2015 des kantonalen Richtplans vom 22. Oktober 2018OS 75, 244Beschluss des Kantonsrates über die Teilrevision 2016 des kantonalen Richtplans, Kapitel 2 «Siedlung», Kapitel 3 «Landschaft» und Kapitel 6 «Öffentliche Bauten und Anlagen» vom 28. Oktober 2019OS 75, 245Beschluss des Kantonsrates über die Teilrevision 2016 des kantonalen Richtplans, Kapitel 4 «Verkehr» und Kapitel 5 «Versorgung, Entsorgung» vom 28. Oktober 2019OS 75, 246Beschluss des Kantonsrates über die Teilrevision 2016 des kantonalen Richtplans, Kapitel 4 «Verkehr – Rosengartentram und Rosengartentunnel» vom 25. März 2019OS 75, 449Beschluss des Kantonsrates über die Teilrevision 2017 des kantonalen Richtplans, Kapitel 4 «Verkehr» vom 22. Juni 2020OS 75, 450Beschluss des Kantonsrates über die Teilrevision 2017 des kantonalen Richtplans, Kapitel 5 «Versorgung, Entsorgung»OS 79, 76Beschluss des Kantonsrates über die Teilrevision 2017 des kantonalen Richtplans, Kapitel 6 «Öffentliche Bauten und Anlagen»OS 79, 164Beschluss des Kantonsrates über die Teilrevision «Gebietsentwicklung Flugplatzareal Dübendorf» und die Teilrevision 2018, Kapitel 4.7.2 «Weitere Flugplätze», des kantonalen RichtplansOS 79, 187Beschluss des Kantonsrates über die Teilrevision 2018 des kantonalen Richtplans, Kapitel 3 «Landschaft» und Kapitel 6 «Öffentliche Bauten und Anlagen»OS 80, 83Beschluss des Kantonsrates über die Teilrevision 2018 des kantonalen Richtplans, Kapitel 4.2 «Strassenverkehr», 4.3 «Öffentlicher Verkehr» und 4.9 «Grundlagen»OS 80, 84Beschluss des Kantonsrates über die Teilrevision 2017 des kantonalen Richtplans, Kapitel 5.3.2, Objekt Nr. 13, und 5.7.2, Objekte Nrn. 15 und 16OS 80, 85Beschluss des Kantonsrates über die Teilrevision 2020 des kantonalen Richtplans, Kapitel 1 «Raumordnungs- konzept», Kapitel 2 «Siedlung» und Kapitel 6 «Öffentliche Bauten und Anlagen»OS 80, 86Beschluss des Kantonsrates über die Teilrevision 2020 des kantonalen Richtplans, Kapitel 4 «Verkehr» und Kapitel 5 «Versorgung, Entsorgung»OS 81, 35Beschluss des Kantonsrates über die Teilrevision 2020 des kantonalen Richtplans, Kapitel 1 «Raumordnungs- konzept», Kapitel 2 «Siedlung» und Kapitel 6 «Öffent-OS 81, 437 liche Bauten und Anlagen»
