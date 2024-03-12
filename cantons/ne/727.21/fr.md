@@ -3,28 +3,28 @@ jurisdiction: "NE"
 number: "727.21"
 title: "Arrêté portant sur la mise à disposition d’un site provisoire pour le transit des convois nomades"
 lang: "fr"
-version: "2023-03-15"
-source: "https://www.lexfind.ch/tolv/230176/fr"
+version: "2024-03-13"
+source: "https://www.lexfind.ch/tolv/239446/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12514"
 format: "pdf"
 ---
 
 727.21
-15
+13
 mars
-2023
+2024
 
 Arrêté
 portant sur la mise à disposition d’un site provisoire pour
 le transit des convois nomades
 
 État au
-15 mars 2023
+13 mars 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
-vu la loi fédérale sur le commerce itinérant, du 23 mars 20011) ;
 vu la loi sur le stationnement des communautés nomades (LSCN), du 20 février
-20182) ;
+20181) ;
+vu la loi fédérale sur le commerce itinérant, du 23 mars 20012) ;
 vu les recommandations du 31 octobre 2013 relatives au stationnement de gens
 du voyage en Suisse latine, prises par la Conférence latine des chef-fe-s des
 départements de justice et police ;
@@ -36,7 +36,7 @@ But et objet
 
 Article premier 1Le présent arrêté a pour but de mettre à disposition à titre
 temporaire, un site provisoire pour le transit des convois des autres
-communautés nomades au sens de la loi sur les parcs3) sis sur le bien-fonds DP
+communautés nomades au sens de la loi sur les parcs sis sur le bien-fonds DP
 67 du cadastre de Fontaines, au lieu-dit Pré Raguel.
 2
 
@@ -45,7 +45,7 @@ Il règle les conditions et les modalités de la mise à disposition du DP 67 pr
 Période
 d’ouverture
 
-Art. 2 1Le site provisoire est ouvert du 20 mars au 31 octobre 2023. Des
+Art. 2 1Le site provisoire est ouvert du 14 mars au 31 octobre 2024. Des
 fermetures temporaires peuvent intervenir pour des manifestations particulières.
 2
 
@@ -71,28 +71,25 @@ Art. 5 1Les utilisateurs ou les utilisatrices du site provisoire annoncent au mo
 24 heures à l’avance la date de leur arrivée et de leur départ à la police
 neuchâteloise, au numéro de téléphone +41 32 889 80 80, les jours ouvrables
 du lundi au vendredi de 9h00 à 12h00 et de 14h00 à 17h00.
-
-FO 2023 No 11
-1) RS 943.1
-2) RSN 727.2
-3) Actuellement la loi sur le stationnement des communautés nomades (LSCN) (RSN 727.2)
-
-1
-
-727.21
 2
 
 Les procédures d'entrée et de sortie sont effectuées en présence de la police
 neuchâteloise ou de son ou sa délégué-e, les jours ouvrables du lundi au
 vendredi de 9h00 à 12h00 et de 14h00 à 17h00.
+FO 2024 No 11
+1) RSN 727.2
+2) RS 943.1
+
+1
+
+727.21
 Taxe journalière
 
 Art. 6 1Une taxe journalière de 20 francs par jour et par caravane est perçue à
 l’arrivée, pour la durée prévue du séjour.
-2
-
-Pour chaque jour supplémentaire, il est prélevé un montant de 20 francs par
+2Pour chaque jour supplémentaire, il est prélevé un montant de 20 francs par
 caravane.
+
 Garantie
 
 Art. 7
@@ -164,14 +161,15 @@ d’exécution ou au présent arrêté peut faire l’objet d’une peine d’am
 
 Les dispositions du code pénal demeurent par ailleurs réservées.
 
-2
-
-727.21
 Entrée en vigueur
 et publication
 
+2
+
 Art. 14 1Le présent arrêté entre en vigueur immédiatement et a effet jusqu’au
-31 décembre 2023.
+31 décembre 2024.
+
+727.21
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
