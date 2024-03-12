@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.01"
 title: "Règlement d'application de la loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2023-10-25"
-source: "https://www.lexfind.ch/tolv/232647/fr"
+version: "2024-03-13"
+source: "https://www.lexfind.ch/tolv/238410/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31843"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personne
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 25 octobre 2023
+Dernières modifications au 13 mars 2024
 
 Règlement d'application de la loi
 sur l'imposition des personnes
@@ -26,8 +26,8 @@ du 13 janvier 2010
 (Entrée en vigueur : 21 janvier 2010)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu notamment les articles 14, 34, lettre d, 50, lettre a, et 68 de la loi sur l’imposition des personnes physiques,
-du 27 septembre 2009 (ci-après : LIPP),
+vu notamment les articles 14, 34, lettres d et e, 50, lettre a, et 68 de la loi sur l’imposition des personnes
+physiques, du 27 septembre 2009 (ci-après : LIPP),(22)
 arrête :
 
 Chapitre I
@@ -40,7 +40,7 @@ Art. 1(9)
 Art. 2
 Déductions dans le cadre du calcul de l'impôt visé à l’article 14, alinéa 6, LIPP(10)
 1 Le calcul de l’impôt visé à l’article 14, alinéa 6, LIPP permet de déduire :(10)
-a) les frais d’entretien des immeubles, conformément à l’article 34, lettre d, LIPP;
+a) les frais d’entretien des immeubles, conformément à l’article 34, lettres d et e, LIPP; (22)
 b) les frais usuels d’administration des capitaux mobiliers (art. 34, lettre c, LIPP), pour autant que leur
 rendement soit imposé.
 2 D’autres déductions, notamment les intérêts passifs, les rentes et les charges durables, ne sont pas
@@ -755,15 +755,10 @@ Section 2
 
 Détermination du revenu net
 
-Sous-section 1 Déduction des frais relatifs aux immeubles privés (art. 34, lettre d, LIPP)
-Art. 20
-Déduction forfaitaire
-1 Au lieu du montant effectif des frais et primes ainsi que des investissements destinés à économiser l’énergie
-et à ménager l’environnement, qui sont assimilés aux frais d’entretien, le contribuable peut, pour son propre
-logement, faire valoir une déduction forfaitaire.
-2 Cette déduction forfaitaire, calculée sur la valeur locative selon l’article 24, alinéa 2, LIPP, est la suivante :
-a) 10%, si l’âge du bâtiment au début de la période fiscale est inférieur ou égal à 10 ans;
-b) 20%, si l’âge du bâtiment au début de la période fiscale est supérieur à 10 ans. (1)
+Sous-section 1(22)
+Déduction des frais relatifs aux immeubles privés (art. 34, lettres d et e,
+LIPP)
+Art. 20(22)
 Art. 21
 Liberté de choisir du contribuable
 Le contribuable peut choisir entre la déduction des frais effectifs et la déduction forfaitaire lors de chaque période
@@ -791,14 +786,12 @@ de l’institution bénéficiaire en raison de ses buts de service public ou d�
 contribuable.
 6 S’agissant des dons sous forme d’autres valeurs patrimoniales, l’administration peut demander au
 contribuable de démontrer la valeur de la libéralité à la déduction de laquelle il prétend (valeur vénale).
+7 La cotisation statutaire n’est pas un don.
+8 Des formulaires de quittances de dons peuvent être obtenus auprès du département des finances, des
+ressources humaines et des affaires extérieures (20).
 Source SILGENEVE PUBLIC, 6
 
 rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes physiques (RIPP)
-7 La cotisation statutaire n’est pas un don.
-8 Des
-
-formulaires de quittances de dons peuvent être obtenus auprès du département des finances, des
-ressources humaines et des affaires extérieures (20).
 Art. 23(17) Contribution religieuse volontaire
 La contribution religieuse volontaire versée en vertu de l'article 5 de la loi sur la laïcité de l'Etat, du 26 avril 2018,
 est déductible lorsque les conditions prévues à l'article 37, alinéa 1, première phrase, de la loi sur l'imposition
@@ -849,7 +842,7 @@ Commission d'experts
 Conseil d'Etat. Elle comprend :
 a) 4 représentants de l'administration fiscale;
 b) 4 personnes spécialement qualifiées en matière de propriétés immobilières et désignées par le
-département des finances, des ressources humaines et des affaires extérieures (20).
+département des finances, des ressources humaines et des affaires extérieures(20).
 
 Chapitre IV
 
@@ -866,12 +859,12 @@ c) le règlement d’application de la loi sur l’imposition des personnes phys
 imposable), du 14 novembre 2001;
 d) le règlement d’application de la loi sur l’imposition des personnes physiques – Impôt sur la fortune, du 19
 décembre 2001;
-Source SILGENEVE PUBLIC, 7
-
-rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes physiques (RIPP)
 e) le règlement d’application de la loi sur l’imposition des personnes physiques – Détermination du revenu
 net – Calcul de l’impôt et rabais d’impôt – Compensation des effets de la progression à froid, du
 19 décembre 2001;
+Source SILGENEVE PUBLIC, 7
+
+rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes physiques (RIPP)
 f) le règlement provisoire relatif à l'imposition d'après la dépense selon le droit fédéral harmonisé, du 16
 décembre 2015;(10)
 g) le règlement déclarant que trois Eglises sont reconnues publiques, du 16 mai 1944.(17)
@@ -922,6 +915,9 @@ a. : 2°cons.
 20. n.t. : rectification selon 7C/1, B 2 05
 (22/8, 25/4b)
 21. n.t. : 25/3
+22. n.t. : cons., 2/1a, sous-section 1 de la
+section 2 du chap. II;
+a. : 20
 
 Date
 d'adoption
@@ -982,7 +978,9 @@ vigueur
 29.08.2023
 
 18.10.2023
+06.03.2024
 
 25.10.2023
+13.03.2024
 
 Source SILGENEVE PUBLIC, 8
