@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "351.0"
 title: "Loi sur l'exécution des peines et des mesures pour les personnes adultes"
 lang: "fr"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/230194/fr"
+version: "2024-03-13"
+source: "https://www.lexfind.ch/tolv/238511/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12064"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'exécution des peines et des mesures pour les
 personnes adultes (LPMPA)
 
 État au
-1er avril 2023
+13 mars 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le code pénal (CP), du 21 décembre 19371) ;
@@ -795,9 +795,9 @@ raisons médicales l’exigent (art. 234, al. 2 CPP).
 Détention pour
 motifs de sûreté
 
-Art. 38 En cas d’urgence, le service pénitentiaire peut, pour garantir l’exécution
-d’une peine ou d’une mesure, ordonner la détention de la personne condamnée
-pour motifs de sûreté (art. 440 CPP).
+Art. 3824) Aux conditions de l’article 440, alinéa 1 CPP, le service pénitentiaire
+peut, pour garantir l’exécution d’une peine ou d’une mesure, ordonner la
+détention de la personne condamnée pour des motifs de sûreté.
 
 CHAPITRE 5
 Exécution des peines privatives de liberté et des mesures
@@ -836,7 +836,7 @@ Plan d’exécution
 Art. 41 1Un plan d'exécution de la peine ou de la mesure est établi par
 l’établissement en collaboration avec la personne détenue.
 Ce plan n’est pas une décision au sens de l’article 3 de la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197924).
+et la juridiction administratives (LPJA), du 27 juin 197925).
 2
 
 Section 3: Régimes d'exécution
@@ -849,16 +849,18 @@ passe ses heures de loisirs et de repos (art. 77 CP).
 2
 
 24)
+25)
 
 12
 
+Teneur selon L du 23 janvier 2024 (FO 2024 N° 6) avec effet au 13 mars 2024
 RSN 152.130
 
 351.0
-Section 3a : Régimes d’exécution particuliers25)
+Section 3a : Régimes d’exécution particuliers26)
 Semi-détention
 
-Art. 4326) Aux conditions de l’article 77b CP, une peine privative de liberté de
+Art. 4327) Aux conditions de l’article 77b CP, une peine privative de liberté de
 douze mois au plus ou un solde de peine de six mois au plus après imputation
 de la détention subie avant le jugement peuvent, à la demande de la personne
 condamnée, être exécutés sous la forme de la semi-détention.
@@ -866,7 +868,7 @@ condamnée, être exécutés sous la forme de la semi-détention.
 Travail d’intérêt
 général
 
-Art. 43a27) Aux conditions de l’article 79a CP, une peine privative de liberté de
+Art. 43a28) Aux conditions de l’article 79a CP, une peine privative de liberté de
 six mois au plus, un solde de peine de six mois au plus après imputation de la
 détention avant jugement, une peine pécuniaire ou une amende, peuvent, à la
 demande de la personne condamnée, être exécutés sous la forme d’un travail
@@ -875,7 +877,7 @@ d’intérêt général.
 Surveillance
 électronique
 
-Art. 43b28) Aux conditions de l’article 79b CP, l’utilisation d’un appareil
+Art. 43b29) Aux conditions de l’article 79b CP, l’utilisation d’un appareil
 électronique fixé à la personne condamnée peut, à sa demande, être ordonnée :
 a) au titre de l’exécution d’une peine privative de liberté ou d’une peine privative
 de liberté de substitution de vingt jours à douze mois ; ou
@@ -884,13 +886,13 @@ de trois à douze mois.
 
 Travail externe
 
-Art. 4429) Aux conditions de l’article 77a CP, la peine privative de liberté est
+Art. 4430) Aux conditions de l’article 77a CP, la peine privative de liberté est
 exécutée sous la forme de travail externe.
 
 Travail externe et
 logement externe
 
-Art. 4530) Conformément à l’article 77a, alinéa 3 CP, si la personne détenue
+Art. 4531) Conformément à l’article 77a, alinéa 3 CP, si la personne détenue
 donne satisfaction dans le travail externe, l’exécution de la peine se poursuit
 sous la forme de travail et de logement externes.
 
@@ -919,15 +921,15 @@ dérogatoires
 
 Art. 48 1Il est possible de déroger en faveur de la personne détenue aux règles
 d’exécution de la peine privative de liberté ou des mesures :
-25)
-
-Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er janvier 2018
-Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
-27) Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
-28) Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
-29) Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
-30) Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
 26)
+
+Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+28) Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+29) Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+30) Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+31) Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+27)
 
 13
 
@@ -1161,7 +1163,7 @@ produits semblables sont interdits.
 Assistance
 médicale
 
-Art. 6431) 1La personne détenue a droit à une assistance médicale et des soins
+Art. 6432) 1La personne détenue a droit à une assistance médicale et des soins
 médicaux adaptés aux circonstances.
 L’assistance et les soins peuvent être délégués, par contrat de prestations, à
 une entité médicale externe.
@@ -1189,11 +1191,11 @@ Travail
 Art. 67 La personne détenue est astreinte au travail qui lui est attribué. Il n’y a
 pas d’obligation de travailler pendant la détention avant jugement.
 
-31)
+32)
 
 16
 
-Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er janvier 2018
+Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
 
 351.0
 Formation et
@@ -1463,7 +1465,7 @@ une fouille corporelle intime.
 19
 
 351.0
-Mesures de sûreté Art. 8932) 1La direction de l’établissement ordonne des mesures de sûreté
+Mesures de sûreté Art. 8933) 1La direction de l’établissement ordonne des mesures de sûreté
 particulières
 particulières lorsqu’il existe un risque élevé que la personne détenue s’évade ou
 
@@ -1496,7 +1498,7 @@ Vidéosurveillance
 1. Zones
 surveillées
 
-Art. 9033) 1Pour des motifs de sécurité, les espaces communs intérieurs et
+Art. 9034) 1Pour des motifs de sécurité, les espaces communs intérieurs et
 extérieurs ainsi que le périmètre extérieur des établissements peuvent être
 surveillés au moyen d'installations de vidéosurveillance.
 Les cellules disciplinaires, les cellules de sûreté et les cellules d’attente peuvent
@@ -1514,13 +1516,13 @@ et enregistrent les images 24 heures sur 24, et 7 jours sur 7.
 
 2. Sécurité
 
-Art. 9134) La direction de l'établissement s’assure du fonctionnement des
+Art. 9135) La direction de l'établissement s’assure du fonctionnement des
 installations et prend les mesures organisationnelles et techniques propres à
 assurer l’intégrité, la disponibilité et la confidentialité des données.
 
 3. Enregistrement
 
-Art. 9235) 1Les installations de vidéosurveillance sont équipées d’un système
+Art. 9236) 1Les installations de vidéosurveillance sont équipées d’un système
 d’enregistrement.
 2
 
@@ -1533,20 +1535,20 @@ la direction de l’établissement, respectivement l'autorité en charge de la
 procédure, peut décider de prolonger la conservation des données enregistrées
 pendant la durée de l'évènement particulier ou de la procédure.
 
-32)
+33)
 
 Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
-Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
-34) Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er janvier 2018
 35) Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
-33)
+36) Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+34)
 
 20
 
 351.0
 4. Accès
 
-Art. 92a36) 1Dans le cadre de leur travail, les collaborateurs du service
+Art. 92a37) 1Dans le cadre de leur travail, les collaborateurs du service
 pénitentiaire peuvent visionner les images captées à des seules fins de sécurité
 du personnel et des personnes détenues. En cas d'alarme ou d’intervention, les
 images peuvent également être visionnées, sur place, par la police, aux mêmes
@@ -1564,7 +1566,7 @@ Un système de protection par mot de passe permet de restreindre les accès
 aux données.
 5. Information
 
-Art. 92b37) 1Des panneaux clairs et visibles, faisant référence à la présente loi,
+Art. 92b38) 1Des panneaux clairs et visibles, faisant référence à la présente loi,
 indiquent la présence d’installations de vidéosurveillance destinées à surveiller
 le périmètre des établissements.
 2
@@ -1574,7 +1576,7 @@ cellule d’attente doivent être avisées de la surveillance en cours.
 La direction de l’établissement a qualité de maître du fichier
 contenant les images enregistrées.
 
-6. Maître du fichier Art. 92c38)
+6. Maître du fichier Art. 92c39)
 
 1
 
@@ -1616,12 +1618,12 @@ personne détenue se comporte d’une manière violente.
 Alimentation
 forcée
 
-36)
+37)
 
 Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er janvier 2018
-Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er janvier 2018
-38) Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
-37)
+Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+39) Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+38)
 
 21
 
@@ -1647,7 +1649,7 @@ Discipline
 Infractions
 disciplinaires
 
-Art. 9639) 1Les manquements à la présente loi, à ses dispositions d’exécution,
+Art. 9640) 1Les manquements à la présente loi, à ses dispositions d’exécution,
 au règlement de l’établissement, aux instructions complémentaires ou aux
 ordres de la direction ainsi que du personnel de l’établissement sont des
 infractions disciplinaires et peuvent être sanctionnés.
@@ -1694,7 +1696,7 @@ disciplinaires
 
 Art. 97
 
-39)
+40)
 
 22
 
@@ -1702,7 +1704,7 @@ Art. 97
 
 Les sanctions disciplinaires sont :
 
-Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er janvier 2018
 
 351.0
 a) l’avertissement écrit ;
@@ -1817,7 +1819,7 @@ Sa décision est communiquée par écrit aux intéressés, ainsi qu'à l'autorit
 chargée de l'exécuter.
 Voies de droit
 
-Art. 10540) 1Sous réserve des règles spéciales afférentes aux décisions
+Art. 10541) 1Sous réserve des règles spéciales afférentes aux décisions
 disciplinaires, les décisions des autorités administratives d’exécution peuvent
 faire l’objet d'un recours devant le département, puis au tribunal cantonal,
 conformément à la LPJA.
@@ -1837,7 +1839,7 @@ Le Ministère public a qualité pour recourir.
 Retrait d’effet
 suspensif
 
-Art. 105a41) Le recours contre une décision de révocation d’un régime
+Art. 105a42) Le recours contre une décision de révocation d’un régime
 d’exécution particulier n’a pas d’effet suspensif.
 
 Ordre donné
@@ -1863,18 +1865,18 @@ Le recours disciplinaire n’a pas d’effet suspensif.
 
 Au surplus, la LPJA est applicable.
 
-40)
 41)
+42)
 
 24
 
-Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er janvier 2018
+Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
 Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
 
 351.0
 Frais
 
-Art. 10842) 1Lorsque la décision administrative est prise dans le cours ordinaire
+Art. 10843) 1Lorsque la décision administrative est prise dans le cours ordinaire
 de l'exécution des peines et mesures, elle est rendue sans frais à la charge de
 la personne condamnée.
 2
@@ -1888,7 +1890,7 @@ La gratuité de l’alinéa 1 ne s’applique pas aux procédures de recours.
 CHAPITRE 13
 Dispositions finales
 La loi sur l’exécution des peines privatives de liberté et des mesures
-pour les personnes adultes (LPMPA), du 27 janvier 201043), est abrogée.
+pour les personnes adultes (LPMPA), du 27 janvier 201044), est abrogée.
 
 Abrogation du droit Art. 109
 en vigueur
@@ -1912,10 +1914,10 @@ Le Conseil d'État pourvoit, s'il y a lieu, à sa promulgation et à son exécut
 
 Loi promulguée par le Conseil d'État le 4 juillet 2016.
 
-42)
 43)
+44)
 
-Teneur selon L du 24 janvier 2023 (FO 2023 N° 6) avec effet au 1 er avril 2023
+Teneur selon L du 24 janvier 2023 (FO 2023 N° 6) avec effet au 1er avril 2023
 FO 2010 N° 5
 
 25
