@@ -1,368 +1,564 @@
 ---
 jurisdiction: "GE"
 number: "C 1 10.53"
-title: "Règlement du centre d’enseignement professionnel technique et artisanal"
+title: "Règlement du centre de formation professionnelle social"
 lang: "fr"
-version: "2016-01-27"
-source: "https://www.lexfind.ch/tolv/172234/fr"
+version: "2024-03-13"
+source: "https://www.lexfind.ch/tolv/238413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31124"
 format: "pdf"
 ---
 
-Règlement du centre d’enseignement
-professionnel technique et artisanal
-(REPTA)
+rsGE C 1 10.53: Règlement du centre de formation professionnelle social (RCFPSo)
+
+Source SILGENEVE PUBLIC
+
+Nouveau règlement
+
+Règlement du centre de
+formation professionnelle social
+(RCFPSo)
 
 C 1 10.53
 
-Tableau historique
-du 18 août 1997
-(Entrée en vigueur : 25 août 1997)
+du 6 mars 2024
+(Entrée en vigueur : 13 mars 2024)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002 (ci‑après : la loi fédérale); (4)
-vu l'ordonnance sur la formation professionnelle, du 19 novembre 2003; (4)
-vu l’ordonnance concernant l’organisation, les conditions d’admission, la promotion et l’examen final de l’école professionnelle supérieure, du 8 février 1983;
-vu l’ordonnance concernant les conditions minimales de reconnaissance des écoles techniques, du 25 novembre 1982;
-vu la loi sur l’instruction publique, du 17 septembre 2015 (ci-après : la loi sur l’instruction publique), en particulier ses articles 16, 84, 85 et 93 à 98; (8)
-vu la loi sur la formation professionnelle, du 15 juin 2007 (ci-après : la loi sur la formation professionnelle), et son règlement d'application, du 17 mars 2008; (4)
-vu le règlement de l’enseignement secondaire, du 14 octobre 1998; (1)
-vu le règlement relatif à la maturité professionnelle, du 11 janvier 1995,
+vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et son ordonnance, du 19 novembre
+2003;
+vu l'ordonnance fédérale sur la maturité professionnelle fédérale, du 24 juin 2009;
+vu l'ordonnance du Département fédéral de l’économie, de la formation et de la recherche concernant les
+conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles
+supérieures, du 11 septembre 2017;
+vu l'ordonnance du Secrétariat d’Etat à la formation, à la recherche et à l’innovation concernant les conditions
+minimales relatives à la culture générale dans la formation professionnelle initiale, du 27 avril 2006;
+vu la loi sur l'instruction publique, du 17 septembre 2015;
+vu la loi sur la formation professionnelle, du 15 juin 2007;
+vu la loi sur la formation continue des adultes, du 18 mai 2000;
+vu le règlement d'application de la loi sur la formation professionnelle, du 17 mars 2008;
+vu le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016;
+vu le règlement relatif à l'admission dans l'enseignement secondaire II, du 14 avril 2021;
+vu le règlement relatif à la maturité professionnelle, du 29 juin 2016,
 arrête :
 
-Chapitre I Définition et but
-Art. 1 Définition
-1 Le centre d’enseignement professionnel technique et artisanal (CEPTA – ci‑après : centre) est un établissement de l’enseignement secondaire postobligatoire au sens de l’article 84,
-alinéa 1, lettre c, de la loi sur l’instruction publique.(8)
-2 Il comprend :
-a) une école professionnelle au sens de l’article 27 de la loi fédérale qui dispense aux apprentis en entreprise, dans le cadre de l’enseignement obligatoire, des connaissances
-théoriques de base indispensables à l’exercice de leur profession;
-b) une école de métiers au sens de l’article 7, lettre b, de la loi fédérale qui dispense aux apprentis en école à plein temps, du 10 e au 13 e degré de la scolarité, la formation
-pratique et l’enseignement professionnel permettant l’exercice de leur profession;
-c) une école professionnelle supérieure au sens de l’article 29 de la loi fédérale qui dispense la culture générale approfondie complémentaire au certificat fédéral de capacité, qui
-confère l’aptitude générale à accéder, selon l’orientation choisie, à une formation professionnelle supérieure ou dans une haute école spécialisée au sens de la loi fédérale sur les
-hautes écoles spécialisées, du 6 octobre 1995;
-d) une école technique au sens de l’article 58 de la loi fédérale qui dispense du 14 e au 15 e degré de scolarité les connaissances théoriques et pratiques permettant d’assumer
-des tâches techniques de cadre moyen.
-Art. 2 Offre de formation
-Certificat de fin d’études professionnelles théoriques
+Titre I
 
-1 Le centre dispense, en formation duale, l’enseignement professionnel obligatoire aux apprentis de l’industrie et de l’artisanat sanctionné par le certificat de fin d’études
-professionnelles théoriques.
-Certificat fédéral de capacité
+Dispositions générales
 
-2 Il dispense, en école à plein temps, la formation théorique et pratique menant au certificat fédéral de capacité pour les professions de l’industrie et de l’artisanat.
+Chapitre I
+
+Tâches du centre
+
+Art. 1
+Définition
+1 Le centre de formation professionnelle social (ci-après : centre) est un établissement de l'enseignement
+secondaire II au sens de l'article 84 de la loi sur l'instruction publique, du 17 septembre 2015.
+2 En fonction des filières, il peut dispenser :
+a) une formation professionnelle initiale en voie duale;
+b) une formation professionnelle initiale en voie plein temps;
+c) une formation professionnelle supérieure (tertiaire B).
+3 Le centre est rattaché au pôle de formation santé et social.
+Art. 2
+Terminologie
+Sont considérées comme parents les personnes qui détiennent l’autorité parentale, à défaut la représentante
+légale ou le représentant légal.
+Art. 3
+Assistance pédagogique et cours facultatifs
+1 Le centre développe des mesures d'assistance pédagogique, notamment des cours d'appui, en fonction des
+besoins analysés et après validation en conseil de direction.
+2 Il peut organiser des cours facultatifs en complément au programme obligatoire.
+
+Chapitre II
+Art. 4
+
+Offre de formation et titres délivrés
+
+Préparatoire
+Source SILGENEVE PUBLIC, 1
+
+rsGE C 1 10.53: Règlement du centre de formation professionnelle social (RCFPSo)
+Le centre peut ouvrir des classes préparatoires pour les élèves n'ayant pas atteint le niveau suffisant pour entrer
+en formation professionnelle initiale.
+Art. 5
+Formation professionnelle initiale
+Le centre dispense, en voie duale ou plein temps, l'enseignement professionnel obligatoire relatif aux
+professions apparentées au pôle de formation santé et social, dans le respect des ordonnances fédérales de
+formation.
+Art. 6
+Formation pour adultes
+1 Le centre organise, à la demande de l'office pour l'orientation, la formation professionnelle et continue, des
+cours pour adultes se préparant à l'obtention d'une attestation fédérale de formation ou d'un certificat fédéral
+de capacité.
+2 En accord avec la direction générale de l'enseignement secondaire II, le centre peut collaborer avec les
+associations professionnelles à l'organisation des cours professionnels ou des cours préparatoires à un examen
+professionnel conduisant à un brevet ou une maîtrise.
+3 En accord avec la direction générale de l'enseignement secondaire II, le centre peut collaborer avec les
+associations professionnelles à l'organisation de cours de formation professionnelle pour adultes.
+Art. 7
+Ecole supérieure
+Le centre propose des formations de niveau tertiaire B pour les métiers apparentés au pôle de formation santé
+et social.
+Art. 8
+Titres délivrés
+Les formations dispensées au centre peuvent conduire à l'obtention des titres suivants :
+a) attestation fédérale de formation professionnelle;
+b) certificat fédéral de capacité;
+c) certificat de maturité professionnelle;
+d) diplôme d’école supérieure.
+
+Chapitre III
+
+Organisation
+
+Art. 9
+Structure du centre
+Le centre est composé d'un domaine d’enseignement général et de 2 filières d'enseignement professionnel :
+a) l'école d'assistantes et d'assistants socio-éducatifs;
+b) l'école supérieure d'éducatrices et d'éducateurs de l'enfance.
+
+Chapitre IV
+
+Coordination interne et liens avec l'extérieur
+
+Art. 10
+Coordination interne
+La coordination interne du centre est assumée par la direction du centre (ci-après : la direction) en collaboration,
+notamment, avec :
+a) le conseil de direction;
+b) les doyennes et doyens;
+c) les maîtresses et maîtres adjoints;
+d) les maîtresses et maîtres de classe;
+e) les conseils de classe, qui arrêtent notamment les résultats relatifs à la promotion et à l'obtention du
+diplôme ou du certificat;
+f) les conférences partielles, par domaine(s), par profession(s) ou par discipline(s);
+g) les commissions d'études mandatées par la direction;
+h) des groupes d'études de disciplines;
+i) la commission consultative, le cas échéant.
+Art. 11
+Liens avec l'extérieur
+Le centre assure la coordination externe en collaboration avec :
+a) la conférence des directrices et directeurs des centres de formation professionnelle;
+b) la direction générale de l'enseignement secondaire II;
+c) l'office pour l'orientation, la formation professionnelle et continue;
+d) les hautes écoles spécialisées;
+e) la Conférence des directrices et directeurs cantonaux de l’instruction publique;
+f) la Conférence intercantonale de l’instruction publique de la Suisse romande et du Tessin;
+g) la Conférence suisse des directrices et directeurs d'écoles professionnelles;
+Source SILGENEVE PUBLIC, 2
+
+rsGE C 1 10.53: Règlement du centre de formation professionnelle social (RCFPSo)
+h) la Conférence romande des écoles supérieures;
+i) les organes représentatifs du monde du travail local, régional, cantonal et fédéral;
+j) le Secrétariat d’Etat à la formation, à la recherche et à l'innovation;
+k) l'Institut universitaire de formation pour l'enseignement;
+l) la Haute école fédérale en formation professionnelle.
+Art. 12
+Commission de formation professionnelle
+1 Le centre participe à la commission de formation professionnelle santé et social, régie par le règlement
+d'application de la loi sur la formation professionnelle, du 17 mars 2008.
+2 Cette commission est composée, en plus de la représentante ou du représentant de l'office pour l'orientation,
+la formation professionnelle et continue, d'un nombre égal de représentantes et représentants de la direction et
+de membres du corps enseignant.
+
+Chapitre V
+
+Dispositions générales relatives aux élèves
+
+Art. 13
+Déontologie professionnelle
+1 Les élèves doivent adapter leur comportement aux principes déontologiques de la profession, précisés dans
+les dispositions internes de chaque filière du centre, notamment en ce qui concerne le respect de la personne
+accompagnée, de l'enfant et de leur famille.
+Obligation de garder le secret
+2 Ils ne doivent ni révéler, ni utiliser des faits destinés à rester confidentiels. Ils sont tenus au secret professionnel
+et, le cas échéant, de fonction, conformément aux articles 320 et 321 du code pénal suisse, du 21 décembre
+1937.
+Art. 14
+Examens médicaux des élèves
+Les élèves doivent se conformer aux prescriptions relatives aux vaccinations et aux examens médicaux
+requises par la nature de leur formation ou aux exigences de leur employeur.
+
+Titre II
+
+Formation professionnelle initiale
+
+Chapitre I
+
+Admission
+
+Art. 15
+Admission
+Les conditions d'admission sont régies par le règlement relatif à l'admission dans l'enseignement secondaire II,
+du 14 avril 2021, et précisées, le cas échéant, dans les dispositions internes de chaque filière concernée.
+
+Chapitre II
+
+Stages en institution
+
+Art. 16
+Définition et but
+1 Les élèves en voie plein temps sont tenus d'effectuer durant leur formation un ou plusieurs stages en institution
+organisés par l’école.
+2 Les stages font partie intégrante de la formation professionnelle initiale, au même titre que les cours théoriques
+dont ils sont le complément pratique ou clinique.
+3 Les stages doivent répondre aux exigences fixées par les ordonnances fédérales de formation propres à
+chaque métier.
+Art. 17
+Responsabilités
+1 La doyenne ou le doyen responsable de la filière s’assure de l’adéquation des objectifs de stage avec le plan
+de formation et veille à la qualité de l’encadrement.
+2 En cas de problème, la situation est évaluée en concertation entre la doyenne ou le doyen responsable de la
+filière, ou une personne désignée par elle ou lui, et l’institution de stage. La doyenne ou le doyen est seul habilité
+à prononcer les décisions affectant la situation de la ou du stagiaire, en concertation avec la direction.
+Art. 18
+Cadre général du contrat de stage
+1 La doyenne ou le doyen responsable de la filière fixe le cadre général de l’organisation des stages et détermine
+l’ensemble des points sur lesquels un accord doit intervenir entre l’école et l'institution de stage.
+Admission en stage
+2 En fonction des exigences du lieu de stage, un extrait du casier judiciaire et/ou du casier judiciaire spécial et
+la mise à jour des vaccins peuvent être exigés par l’école à l'admission en stage.
+Convention et contrat de stage
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 10.53: Règlement du centre de formation professionnelle social (RCFPSo)
+3 Un contrat est conclu entre l’école et l'institution de stage. Il tient compte des particularités liées à la profession
+
+et à l'institution concernées.
+Information
+4 Une information détaillée est donnée à la ou au stagiaire ainsi qu’à toute personne associée à sa formation.
+Cette information porte, en particulier, sur les objectifs, l’organisation et l’évaluation du stage, ainsi que sur sa
+prise en compte pour la promotion.
+Art. 19
+Absence
+L’élève absent de son lieu de stage doit en informer sans délai l'école et le lieu de stage.
+
+Chapitre III
+
+Promotion
+
+Art. 20
+Coefficients et notes éliminatoires
+1 Pour le calcul de la moyenne générale, des coefficients peuvent être attribués aux moyennes des diverses
+branches et matières. Ces coefficients sont définis dans les dispositions internes validées et publiées par la
+direction.
+2 Les dispositions internes précisent, pour chaque formation, les notes éliminatoires.
+Art. 21
+Conditions de réussite de l'année préparatoire
+1 Pour être admis en 1re année de formation initiale, les élèves ayant suivi une classe préparatoire doivent avoir
+obtenu des résultats suffisants au terme de l'année scolaire. Ils doivent en outre réussir le concours d'entrée.
+2 La classe préparatoire est réussie si l'élève obtient les résultats suivants :
+a) une moyenne générale égale ou supérieure à 4,0;
+b) une somme des écarts négatifs égale ou inférieure à 2,0.
+Art. 22
+Conditions de promotion en formation professionnelle initiale (certificat fédéral de capacité)
+Est promu dans l'année supérieure l'élève qui obtient les résultats suivants :
+a) une moyenne générale égale ou supérieure à 4,0;
+b) une moyenne annuelle des branches de culture générale égale ou supérieure à 4,0;
+c) une moyenne annuelle des enseignements professionnels égale ou supérieure à 4,0;
+d) une note égale ou supérieure à 4,0 dans les enseignements professionnels précisés dans les dispositions
+internes;
+e) au maximum 2 notes d'enseignement professionnel inférieures à 4,0;
+f) la somme des écarts des branches professionnelles dont la note est inférieure à 4,0 égale ou inférieure à
+1,0.
+Art. 23
+Bulletin
+Au minimum deux fois par année, un bulletin renseigne l’élève et/ou ses parents et, pour la voie duale,
+l’employeur, sur la qualité de son travail, ses résultats, ses absences et son comportement général.
+Art. 24
+Résiliation du contrat d'apprentissage
+1 Lorsque la personne en formation plein temps ne fait pas preuve des aptitudes indispensables à l'exercice de
+la profession, la doyenne ou le doyen responsable de la filière peut résilier le contrat en avertissant
+immédiatement l'office pour l'orientation, la formation professionnelle et continue.
+2 Toute résiliation pour inaptitude doit reposer sur une évaluation régulière des notes et/ou sur des rapports
+circonstanciés. Cette résiliation entraîne l'exclusion de la formation considérée.
+Art. 25
+Conditions de promotion en maturité professionnelle
+Les conditions de promotion pour la filière maturité professionnelle sont régies par le règlement relatif à la
+maturité professionnelle, du 29 juin 2016.
+
+Chapitre IV
+
+Procédure de qualification, conditions de réussite, échec au titre
+
+Art. 26
+Certificat fédéral de capacité et attestation fédérale de formation professionnelle
+La procédure de qualification et les conditions de réussite sont régies conformément à la loi fédérale sur la
+formation professionnelle, du 13 décembre 2002, aux ordonnances fédérales de formation propres à chaque
+métier, ainsi qu'à la loi sur la formation professionnelle, du 15 juin 2007.
+Art. 27
+
+Echec au certificat fédéral de capacité ou à l'attestation fédérale de formation
+professionnelle
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 10.53: Règlement du centre de formation professionnelle social (RCFPSo)
+L'élève ayant échoué aux examens finaux peut être admis à suivre les cours en qualité d'auditeur l'année
+suivante, pour autant qu'il ait adopté un comportement adéquat pendant sa formation et qu'il respecte le statut
+d'auditeur.
+Art. 28
 Maturité professionnelle
+L'examen de maturité professionnelle et les conditions de réussite sont fixés par le règlement relatif à la maturité
+professionnelle, du 29 juin 2016.
 
-3 Il prépare à la maturité professionnelle d’orientations technique et artisanale conformément au règlement relatif à la maturité professionnelle, du 11 janvier 1995.
-Diplôme de technicien ET
+Titre III
 
-4 Il prépare au diplôme de technicien ET.
-Art. 3 Offre de formation complémentaire
-Assistance pédagogique
+Ecole supérieure d'éducatrices et d'éducateurs de l'enfance
 
-1 Le centre développe des mesures d’assistance pédagogique, notamment des cours d’appoint.
-Cours facultatifs
+Chapitre I
 
-2 Il peut organiser des cours facultatifs en complément au programme obligatoire, notamment à la demande des élèves, des parents ou des partenaires sociaux.
-Cours pratiques de formation
+Admission
 
-3 Il dispense des cours pratiques de formation au sens de l’article 51 du règlement d’application de la loi sur l’orientation, la formation professionnelle, du 1 er juillet 1987. Les cours
-sont organisés sous la responsabilité des associations professionnelles en collaboration avec l’office pour l’orientation, la formation professionnelle et continue(5) (ci-après : l’office).
-Formations et perfectionnements pour adultes
+Art. 29
+Ouverture des inscriptions
+1 Les contingents sont déterminés chaque année par la direction et par la doyenne ou le doyen responsable de
+la filière, en fonction des places disponibles, et en particulier celles sur les lieux de stage.
+2 Les modalités et conditions d'admission sont publiées chaque année sur le site Internet du centre.
+3 La doyenne ou le doyen responsable de la filière peut prolonger le délai d'inscription. La nouvelle échéance
+est publiée sur le site Internet du centre.
+Art. 30
+Conditions
+1 Peut s'inscrire à l'école supérieure d'éducatrices et d'éducateurs de l'enfance la candidate ou le candidat
+titulaire d'un titre du degré secondaire II ou d'un titre jugé équivalent.
+2 La candidate ou le candidat doit, de plus, remplir les conditions suivantes :
+a) avoir en principe 18 ans révolus le jour de la rentrée scolaire;
+b) avoir une condition physique et de santé compatible avec la formation envisagée;
+c) avoir une bonne connaissance de la langue française (niveau B2);
+d) être exempt de condamnation pour fait incompatible avec l’exercice de la profession envisagée.
+3 La candidate ou le candidat à l'admission à l’école supérieure d'éducatrices et d’éducateurs de l’enfance doit
+démontrer, en fonction de son profil, 400 ou 800 heures de pratique professionnelle. Les profils devant effectuer
+800 heures de pratique professionnelle sont définis dans les dispositions internes et publiés sur le site Internet
+du centre.
+Art. 31
+Equivalences
+Sur la base des critères fixés dans les dispositions internes, après validation par la direction, la doyenne ou le
+doyen responsable de la filière statue sur l'équivalence des certificats et diplômes présentés par la candidate
+ou le candidat qui ne remplit pas toutes les conditions fixées à l’article 30.
+Art. 32
+Informations relatives aux tests d'aptitude et aux autres conditions d’admission
+Au moment de l’inscription, les candidates et candidats doivent être renseignés, par écrit, sur les points
+suivants :
+a) le nombre de tests d'aptitude, leur nature et la procédure d’évaluation des résultats;
+b) le fait que la priorité est donnée aux candidates et candidats remplissant les conditions de l'article 3, alinéa
+1, du règlement relatif à l'admission dans l'enseignement secondaire II, du 14 avril 2021.
 
-4 Le centre assure notamment la préparation aux examens de fin d'apprentissage pour adultes en emploi et met en œuvre des formations professionnelles supérieures, à plein temps
-ou en emploi, en collaboration avec l'office.(1)
+Chapitre II
 
-Chapitre II Organisation et direction
-Art. 4 Domaines de culture générale-scientifique et professionnels
-Le centre comprend cinq domaines : un domaine de culture générale et scientifique et quatre domaines d’enseignement professionnels :
-a) mécanique et automobile;
-b) horlogerie, électricité et électronique;
-c) bâtiments;
-d) alimentation, chimie et artisanat.
-Art. 5 Direction
-1 Le centre est dirigé par un directeur ou une directrice (ci-après : directeur).
-2 Chacun des quatre domaines professionnels ainsi que le domaine de culture générale sont placés sous la responsabilité d’un directeur adjoint ou d’une directrice adjointe.
-3 Le directeur, les directeurs adjoints et/ou les directrices adjointes et l’administrateur ou l’administratrice forment la direction du centre qui se réunit en conseil.
-4 La mission de la direction est définie à l’article 5 du règlement de l’enseignement secondaire.
+Tests d'aptitude
 
-Chapitre III Elèves et parents
-Art. 6 Droits des élèves et des parents
-1 L’élève, et s’il est mineur son représentant légal, doit être entendu avant qu’une décision affectant sensiblement la situation scolaire ne soit prise par l’école. L’application de normes
-en matière d’évaluation de travaux et d’examens demeure réservée.
-2 La liaison avec les élèves et les parents est notamment assurée selon les articles 10, 10A et 11 du règlement de l’enseignement secondaire et l’article 50 de la loi sur la formation
-professionnelle.
+Art. 33
+Organisation
+1 La doyenne ou le doyen responsable de la filière organise des tests portant sur les aptitudes de la candidate
+ou du candidat à exercer la profession envisagée. Dans le cas où le nombre de candidatures dépasse celui des
+places disponibles, les tests se déroulent sous la forme d'un concours.
+2 L’étendue et le contenu des tests d’aptitude sont réglés par les dispositions internes.
+Art. 34
+Commission d’admission
+1 Une commission d’admission est constituée.
+Composition
+2 La commission d’admission est composée de membres de l’école et d'une représentante ou d'un représentant
+des milieux professionnels.
+3 En font obligatoirement partie :
+a) la doyenne ou le doyen responsable de la filière, qui la préside;
+b) au moins une représentante ou un représentant des associations professionnelles;
+Source SILGENEVE PUBLIC, 5
 
-Chapitre IV Coordination interne et externe
-Art. 7 Coordination interne
-La coordination interne du centre est assumée par la direction en collaboration avec :
-a) les doyens et/ou doyennes dont la mission est définie à l’article 6 du règlement de l’enseignement secondaire;
-b) les maîtres principaux et/ou maîtresses principales dont le cahier des charges est fixé par la direction;
-c) les maîtres et maîtresses de classe dont le rôle est fixé à l’article 8 du règlement de l’enseignement secondaire;
-d) les conseils de classe qui arrêtent notamment les résultats relatifs à la promotion et à l’obtention du diplôme ou du certificat;
-e) les conférences partielles, par domaine(s), par profession(s) ou par discipline(s) dont le rôle est fixé à l’article 9, alinéa 2, du règlement de l’enseignement secondaire;
-f) les commissions d’études mandatées par la direction.
-Art. 8 Coordination externe
-La coordination externe du centre est assumée par la direction en collaboration avec :
-a) pour l’apprentissage : l’office, la direction de l’école supérieure de commerce, de l’école des arts décoratifs, de l’école de culture générale, du centre de formation
+rsGE C 1 10.53: Règlement du centre de formation professionnelle social (RCFPSo)
+c) une maîtresse ou un maître d’enseignement professionnel.
+4 Les autres membres de l'école sont choisis par la doyenne ou le doyen.
 
-professionnelle santé-social, du centre horticole; (2)
-b) pour la maturité professionnelle : la direction de l’école d’ingénieurs de Genève, de l’école supérieure de commerce, de l’école des arts décoratifs, du centre horticole;
-c) pour les formations et perfectionnements pour adultes : l’office.
+Art. 35
+Tâches et attributions
+1 La commission d’admission récapitule, en séance plénière, les résultats des épreuves et classe les candidates
+et candidats.
+2 Elle examine les dossiers des candidates et candidats et les apprécie de façon à pouvoir :
+a) déceler les inaptitudes évidentes en relation avec la profession envisagée;
+b) établir un classement des candidates et candidats qui présentent les qualifications requises.
+3 Elle décide l’admission des candidates et candidats dans l’ordre du classement établi, jusqu’à concurrence du
+contingent fixé.
+Art. 36
+Participation aux frais
+Une participation aux frais d'inscription et de traitement des dossiers d'un montant de 200 francs est demandée.
+Elle n'est pas remboursable.
+Art. 37
+Refus d’admission
+La candidate ou le candidat refusé peut consulter ses résultats dans le mois qui suit la décision de nonadmission. Elle ou il peut se renseigner auprès du décanat de l'école sur ses résultats ainsi que sur sa position
+dans le classement final.
+Art. 38
+Réinscription
+1 Les candidates et candidats qui n’ont pas été admis ne peuvent se représenter qu’à la suite d’une nouvelle
+procédure d’inscription. Elles et ils doivent subir à nouveau l’ensemble des épreuves.
+2 Le nombre maximum de tentatives est fixé à 3.
+Admission différée
+3 La candidate ou le candidat admis qui, pour cause de force majeure, n’a pu commencer ses études à la date
+prévue, peut l’être à nouveau, sur décision de la doyenne ou du doyen responsable de la filière, l’année suivante
+exclusivement.
 
-Chapitre V Participation de l’ensemble du corps enseignant
-Art. 9 Participation
-Corps enseignant
+Chapitre III
 
-1 La direction du centre assure la liaison avec l’ensemble du corps enseignant par :
-a) la conférence générale des maîtres et maîtresses; son rôle est précisé à l’article 9, alinéa 1, du règlement de l’enseignement secondaire. Les modalités de fonctionnement de la
-conférence sont précisées dans le règlement interne du centre;
-b) le conseil paritaire dont la fonction est fixée à l’article 9, alinéa 3, du règlement de l’enseignement secondaire. Ses règles de fonctionnement sont précisées dans le règlement
-interne du centre.
-Association de maîtres
+Stages en institution
 
-2 La direction entretient des liens avec les comités des associations professionnelles représentatives de maîtres et maîtresses selon l’article 9, alinéa 4, du règlement de l’enseignement
-secondaire.
+Art. 39
+Stages en institution
+Les articles 16 à 19, régissant les stages effectués dans le cadre de la formation professionnelle initiale,
+s'appliquent par analogie aux stages effectués en formation du degré tertiaire B.
 
-Chapitre VI Liaisons externes
-Art. 10 Milieux professionnels
-La direction assure la liaison avec les milieux professionnels, notamment par :
-a) la commission consultative définie à l’article 139 de la loi sur la formation professionnelle;
-b) les commissions d’apprentissage définies à l’article 140 de la loi sur la formation professionnelle.
-Art. 11 Lieux de formation du corps enseignant
-La direction assure la liaison avec les lieux de formation, notamment « l’institut suisse de pédagogie pour la formation professionnelle » et le centre des études pédagogiques de
-l’enseignement secondaire pour la formation pédagogique des maîtres et maîtresses.
+Chapitre IV
 
-Chapitre VII Admission
-Art. 12 Formation duale
-Toute personne en possession d’un contrat d’apprentissage d’une profession de l’industrie ou de l’artisanat est soumise à l’enseignement professionnel conformément à la législation
-fédérale sur la formation professionnelle.
-Art. 13 Formation en école
-1 Sont en principe admis en 1 re année de la formation en école à plein temps les élèves promus de 9 e du cycle d’orientation. Les élèves promus de 8 e ayant 15 ans révolus peuvent
-être admis dans certains métiers.
-2 Un test d'entrée est organisé dans le cas où le nombre des candidates et candidats dépasse celui des places disponibles. Demeurent réservées les directives internes établies par les
-directions générales du cycle d'orientation et de l'enseignement postobligatoire, approuvées par le conseiller ou la conseillère d'Etat responsable du département de l'instruction
-publique, de la culture et du sport(6) (ci-après : département). (1)
-3 L'admission des élèves qui ne sont pas issus d'une école publique suisse est régie par l'article 17 du règlement de l'enseignement secondaire, du 14 octobre 1998. (1)
-4 Les conditions d'admission pour la filière maturité professionnelle sont régies par le règlement relatif à la maturité professionnelle, du 11 janvier 1995. (1)
-Art. 14 Formations de technicien ET
-1 Les candidats à la formation de technicien ET doivent avoir terminé avec succès un apprentissage dans une des professions correspondantes ou justifier d’une formation équivalente.
-2 Ils doivent avoir obtenu le certificat fédéral de capacité avec une moyenne théorique de dernière année de formation de 4,8 au minimum ou réussir un examen d’entrée.
-3 Une filière raccourcie peut être organisée pour les élèves issus de la formation en école plein temps. Les modalités sont prévues dans le règlement d’études pour techniciens ET en
-fonction des résultats obtenus par les candidats et de l’organisation de chaque domaine.
-Art. 15 Elèves stagiaires
-1 Sont considérés comme élèves stagiaires, les candidats qui satisfont aux conditions d’admission mais qui temporairement ne sont pas au bénéfice d’un contrat d’apprentissage.
-2 Les conditions relatives à leur admission ainsi qu’à leur statut sont fixées par des directives internes et concrétisées par un contrat de formation.
-Art. 16 Elèves majeurs
-1 Sont considérés comme majeurs, tous les élèves, quelle que soit leur nationalité, qui ont 18 ans révolus.
-2 Les élèves majeurs assument seuls tous les droits et obligations.
-3 Les renseignements relatifs à la situation scolaire des élèves majeurs ne peuvent être communiqués à des tiers qu’avec l’accord préalable des élèves concernés. Font exception,
-l’office, le maître d’apprentissage et le commissaire d’apprentissage ou d’autres personnes prévues par la loi.
-Art. 17 Assurance-maladie
-Les élèves et les élèves stagiaires de la filière plein temps doivent être assurés contre les risques de maladie, couvrant les frais médicaux et pharmaceutiques, auprès d’une caissemaladie agréée par l’Etat de Genève.
-Art. 18 Assurance-accidents
-1 En application de la loi fédérale sur l’assurance-accidents, du 20 mars 1981, les élèves de la filière plein temps sont assurés auprès de la caisse nationale suisse d’assurance en cas
-d’accidents, contre les risques d’accidents professionnels et non professionnels, et de maladie professionnelle.
-2 La prime afférente aux accidents et maladies professionnels est entièrement à la charge de l’Etat.
-3 La prime afférente aux accidents non professionnels est à la charge de l’élève. Elle est facturée par l’école au début de chaque année scolaire.
-Art. 19 Période d’essai et prolongation, formation en école
-1 Les nouveaux élèves de la filière plein temps sont définitivement admis après un temps d’essai de 3 mois, moyennant validation du contrat d’apprentissage par le médecin-conseil, la
-signature des parties au contrat et l’approbation de l’office, en application de l’article 20 de la loi fédérale.
-2 La direction peut exceptionnellement adresser une demande écrite, dûment motivée, à l’office, afin que le temps d’essai soit prolongé jusqu’à 6 mois.
-3 L’élève qui ne remplit pas les conditions de promotion au terme du temps d’essai peut être renvoyé du domaine par la direction, sur préavis des doyens, de la conférence des maîtres
-ou du médecin-conseil. Le contrat d’apprentissage est alors résilié.
+Evaluation du travail et promotion
 
-Chapitre VIII Evaluation du travail
-Art. 20 Evaluation du travail
-1 Le travail des élèves est évalué conformément à l’article 13, alinéas 1, 5 et 6, du règlement de l’enseignement secondaire.
-2 Le nombre de notes par période, le nombre de périodes annuelles, ainsi que la fréquence des bulletins scolaires sont fixés dans des directives internes.
-Notes
+Art. 40
+Contrôle périodique des connaissances
+1 Des épreuves périodiques portant sur les enseignements théoriques, pratiques ou cliniques peuvent être
+organisées au cours de toute l’année scolaire.
+2 En principe, les stages font l’objet d’une évaluation et d’un rapport de la ou du responsable du stage. Lorsque
+les objectifs du stage ne sont pas atteints, la ou le responsable du stage précise les insuffisances constatées.
+Art. 41
+Examens à la fin d’une période d’études et examens de diplôme
+Les examens organisés à la fin d’une période d’études, les coefficients intervenant dans le calcul des moyennes
+ainsi que les examens de diplôme sont décrits dans les dispositions internes.
+Art. 42
+Examinatrices et examinateurs
+1 Les examens oraux et les examens pratiques, ainsi que les examens de diplôme, sont évalués par une
+enseignante ou un enseignant ayant dispensé tout ou partie de l’enseignement et par une jurée ou un juré.
+2 La note d’examen est la moyenne arrondie au demi-point des notes attribuées par les examinatrices et
+examinateurs.
+3 Tout examen écrit est évalué par une enseignante ou un enseignant ayant dispensé tout ou partie de
+l’enseignement et éventuellement par une jurée ou un juré.
+Art. 43
+Conditions de promotion
+1 Est promu dans l'année supérieure l'étudiante ou l'étudiant qui obtient les résultats suivants :
+a) une note du rapport ou des rapports de la formatrice ou du formateur à la pratique professionnelle (note
+de pratique professionnelle accompagnée) égale ou supérieure à 4,0;
+Source SILGENEVE PUBLIC, 6
 
-3 Conformément à l’article 29 de l’ordonnance sur la formation professionnelle, du 7 novembre 1979, la valeur des travaux est indiquée par des notes échelonnées de 1 à 6. Des notes
-égales ou supérieures à 4 expriment des résultats suffisants; celles inférieures à 4 traduisent des résultats insuffisants. Hormis les demi-notes, les notes intermédiaires ne sont pas
-admises.
-Notes de période
+rsGE C 1 10.53: Règlement du centre de formation professionnelle social (RCFPSo)
+b) pour chaque module, une note théorique et une note en lien avec l'observation et l'analyse de la pratique
+professionnelle, égale ou supérieure à 4,0.
+2 Une promotion par dérogation est possible aux conditions cumulatives suivantes :
+a) obtenir au maximum une moyenne de module égale ou supérieure à 3,5;
+b) obtenir au maximum une note théorique ou une note en lien avec l'observation et l'analyse de la pratique
+professionnelle égale ou supérieure à 3,0.
 
-4 Pour chaque discipline, la note d’une période est exprimée conformément à l’alinéa 3. La note de période de chaque discipline est la moyenne des notes arrondie à celle qui est la
-plus proche de l’échelle; un résultat médian entre 2 notes de l’échelle étant forcé à la note supérieure. Pour les branches enseignées sur une seule période, la moyenne est calculée au
-dixième. La moyenne générale d’une période est arrondie au dixième.
-Pondération des notes
+Chapitre V
 
-5 Des coefficients sont attribués aux moyennes des diverses disciplines. Ces coefficients sont portés à la connaissance des élèves et de leurs répondants légaux au début de l’année
-scolaire. Il en va de même, le cas échéant, des branches faisant l’objet d’un examen récapitulatif final.
-Art. 21 Fraude
-Toute fraude ou tentative de fraude entraîne la note 1 pour le travail au cours duquel elle a eu lieu et le cas échéant, une sanction disciplinaire.
+Conditions d'obtention du diplôme
 
-Chapitre IX Résultats scolaires et promotion
+Art. 44
+Admission à la procédure de qualification
+Sont admis à la procédure de qualification les étudiantes et étudiants qui remplissent les conditions suivantes :
+a) avoir suivi régulièrement les cours de la dernière année;
+b) avoir obtenu des notes égales ou supérieures à 4,0 à chacun des modules;
+c) avoir obtenu une note égale ou supérieure à 4,0 au rapport de la formatrice ou du formateur à la pratique
+professionnelle;
+d) avoir réalisé au moins les trois-quarts des heures de pratique professionnelle exigées pour la voie de
+formation suivie.
+Art. 45
+Procédure de qualification
+La procédure de qualification comprend :
+a) un examen professionnel pratique comprenant une évaluation de la pratique professionnelle;
+b) un travail de diplôme;
+c) un entretien professionnel.
+Art. 46
+Evaluation de la pratique professionnelle
+1 L'évaluation finale de la pratique professionnelle (examen professionnel pratique) se déroule sous le contrôle
+d'un jury, sur le lieu où l'étudiante ou l'étudiant effectue sa pratique d'année terminale.
+2 Le jury est composé :
+a) d'une experte ou d'un expert qui n'est pas employé par l'institution dans laquelle se déroule l'examen;
+b) d'une maîtresse ou d'un maître d'enseignement professionnel qui, en principe, n'a pas suivi l'étudiante ou
+l'étudiant durant sa pratique professionnelle, ni pour son travail de diplôme, durant l'année terminale.
+3 La délibération fait l’objet d’un procès-verbal transmis à l’étudiante ou l'étudiant, en principe, dans les 4
+semaines qui suivent.
+Art. 47
+Travail de diplôme
+1 Le travail de diplôme est axé sur la pratique et en lien avec la profession.
+2 Il peut être réalisé seul ou à deux.
+3 La thématique doit être validée par la commission de qualification.
+4 Les exigences relatives à l'élaboration et à l'évaluation du travail de diplôme sont fixées dans les dispositions
+internes.
+5 La délibération fait l’objet d’un procès-verbal transmis à l’étudiante ou l'étudiant dans les 4 semaines qui
+suivent.
+Art. 48
+Evaluation de l'entretien professionnel
+1 L'entretien professionnel se déroule sous le contrôle d'un jury, sur le lieu où l'étudiante ou l'étudiant effectue
+sa pratique professionnelle d'année terminale.
+2 La délibération fait l'objet d'un procès-verbal transmis à l'étudiante ou l'étudiant, en principe, dans les 4
+semaines qui suivent.
+Art. 49
+Obtention du diplôme
+Le diplôme est réussi si l'étudiante ou l'étudiant obtient une note égale ou supérieure à 4,0 à l'examen
+professionnel pratique, au travail de diplôme et à l'entretien professionnel, et pour autant qu'elle ou il ait effectué
+le nombre d'heures d'activité professionnelle exigées pour la voie de formation suivie.
 
-Art. 22 Promotion
-1 Un élève est promu lorsque sa moyenne générale de travail est égale ou supérieure à 4 et qu’il n’a pas plus d’une note inférieure à 3.
-Redoublement
+Chapitre VI
 
-2 L’élève qui ne satisfait pas aux conditions de promotion double sa classe.
-Résiliation
+Echec au titre
 
-3 Si un élève ne satisfait pas aux conditions de promotion à la fin d’une année redoublée, le contrat d’apprentissage est automatiquement résilié.
-4 Au maximum 2 redoublements sont tolérés pendant la durée de la formation, sous réserve de l’alinéa 3 du présent article.
-Dérogation
+Art. 50
+Principes
+1 L'étudiante ou l'étudiant qui échoue à la procédure de qualification peut se présenter une seconde fois, à
+condition qu'elle ou il refasse l'année terminale avec toutes ses exigences.
+Source SILGENEVE PUBLIC, 7
 
-5 A titre exceptionnel, une dérogation, tenant compte notamment des efforts accomplis, peut être accordée par la direction du centre sur proposition du conseil de classe, à un élève qui
-ne satisfait pas aux conditions de promotion.
-Interruption
+rsGE C 1 10.53: Règlement du centre de formation professionnelle social (RCFPSo)
+2 Le cas échéant, la doyenne ou le doyen responsable de la filière peut, sur préavis du conseil de classe,
 
-6 En cas de reprise de l’apprentissage après une interruption, les résultats de la dernière année scolaire suivie entièrement ou partiellement pourront être reconsidérés pour déterminer
-dans quel degré l’élève sera intégré.
-Art. 23 Contrôle des résultats scolaires
-1 Le maître d’apprentissage et le représentant légal peuvent en tout temps prendre connaissance des résultats obtenus par l’élève en consultant « l’avis permanent des résultats
-scolaires ».
-2 Lorsque à la fin d’une période ou de l’année scolaire l’élève obtient des résultats insuffisants, la direction du domaine informe les signataires du contrat d’apprentissage ainsi que
-l’office qui prend, le cas échéant, les dispositions nécessaires, conformément à l’article 49, alinéa 2, de la loi sur la formation professionnelle. L’article 22, alinéa 3, du présent règlement
-est réservé.
-Mesures en cours d’année
+dispenser l'étudiante ou l'étudiant de repasser les modules ou les disciplines pour lesquels elle ou il a obtenu
+des notes égales ou supérieures à 4,0.
+3 Sauf exception justifiée par la forme des enseignements et sous réserve de ce qui figure dans les dispositions
+internes, l'étudiante ou l'étudiant ne peut pas être dispensé des modules ou disciplines pratiques.
+4 Sur la base des conditions fixées à l'article 51, l'étudiante ou l'étudiant peut être tenu de ne refaire que les
+parties de la procédure de qualification dans lesquelles elle ou il a échoué.
+5 Les directives internes peuvent également préciser que l'étudiante ou l'étudiant a la possibilité de suivre les
+cours des années inférieures pour se préparer aux examens finaux auxquels elle ou il a obtenu une moyenne
+insuffisante.
+6 Une seconde insuffisance à l'une des parties de la procédure de qualification entraîne un échec définitif au
+titre.
+Art. 51
+Insuffisance à une partie de la procédure de qualification
+1 En cas d'insuffisance au travail de diplôme, la doyenne ou le doyen responsable de la filière, sur préavis du
+conseil de classe, peut demander à l'étudiante ou l'étudiant d'approfondir le travail présenté à l'issue de sa
+première année terminale ou de choisir un nouveau sujet d'études. La doyenne ou le doyen responsable de la
+filière fixe le délai dans lequel le dépôt du travail de diplôme et la soutenance doivent être réalisés.
+2 En cas d'insuffisance à l'examen professionnel pratique, la doyenne ou le doyen responsable de la filière, sur
+préavis de la commission de qualification, décide si l'étudiante ou l'étudiant est apte à repasser un nouvel
+examen professionnel pratique et fixe le délai dans lequel celui-ci doit être organisé.
+3 En cas d'insuffisance à l'entretien professionnel, la doyenne ou le doyen responsable de la filière, sur préavis
+de la commission de qualification, décide si l'étudiante ou l'étudiant est apte à repasser un nouvel entretien
+professionnel et fixe le délai dans lequel celui-ci doit être organisé.
 
-3 Dès qu’un élève obtient un résultat insuffisant dans une discipline, il peut s’inscrire à un cours d’appoint en s’adressant au maître enseignant la discipline ou au responsable du
-secteur. L’ouverture du cours sera subordonnée à un nombre suffisant d’inscriptions.
-4 La direction peut décider des mesures pédagogiques nécessaires pour aider l’élève à améliorer ses résultats ou à rattraper son retard.
-Art. 24 Formation de technicien ET
-Les conditions de promotion desélèvestechniciens ET sont régies par le règlement d’études de technicien ET.
-Art. 25 Présentation au travail de diplôme de technicien ET
-L’accès au travail de diplôme des élèves techniciens ET est régi par le règlement d’études de techniciens ET.
+Titre IV
 
-Chapitre X Certificats, mentions et diplômes
-Art. 26 Certificat fédéral de capacité : bases légales de l’examen final
-L’examen de fin d’apprentissage est régi conformément à la loi fédérale, à son ordonnance d’application, ainsi qu’à la loi sur la formation professionnelle.
-Art. 27 Mention annuelle
-Un certificat annuel est décerné aux conditions suivantes :
-a) moyenne des branches théoriques : 5 au minimum;
-b) moyenne de pratique : 5 au minimum pour la filière plein temps;
-c) pas de moyenne de branche inférieure à 4;
-d) note annuelle de conduite de 4,5 au minimum.
-Art. 28 Diplôme de fin d’études théoriques
-1 L’obtention du diplôme de fin d’études théoriques est subordonnée aux conditions suivantes :
-a) obtenir le certificat fédéral de capacité durant la dernière année de formation;
-b) une moyenne des branches théoriques des 2 dernières années d’études : 4,8 au minimum;
-c) une moyenne deconduite pourles 2 dernières années d’études : 4,5 au minimum.
-Diplôme de fin d’études théoriques et pratiques
+Dispositions finales et transitoires
 
-2 Le diplôme de fin d’études théoriques et pratiques est décerné aux élèves de la filière plein temps s’ils remplissent les conditions de l’alinéa 1 et s’ils obtiennent une moyenne de
-pratique pourles 2 dernières années d’études de 4,8 au minimum. Dans ce cas, ce diplôme remplace celui attribué selon l’alinéa 1.
-Redoublement
-
-3 En cas de redoublement, seuls les résultats de l’année répétée sont pris en compte.
-Art. 29 Diplôme de technicien ET
-Pour la formation de technicien ET, le diplôme est délivré selon le règlement d’études pour techniciens ET.
-
-Chapitre XI Fournitures scolaires
-Art. 30 Fournitures scolaires
-La mise à disposition de matériel et de fournitures est réglée par l’article 25, alinéas 3 et 4, du règlement de l’enseignement secondaire.
-
-Chapitre XII Comportement des élèves
-Art. 31 Généralités
-1 La direction et le corps enseignant sont en droit d’attendre des élèves l’observation des règlements, la ponctualité et le respect d’autrui. Ils doivent pouvoir compter sur la
-collaboration des parents, des maîtres d’apprentissage et des commissaires d’apprentissage.
-2 Les règles relatives à la discipline et à la fréquentation scolaire sont définies par le règlement de l’enseignement secondaire, par le présent règlement et ses directives internes.
-3 Les infractions graves ou réitérées à la discipline de l’école commises par des apprentis du système dual sont signalées à l’office.
-4 Les élèves sont tenus de se conformer aux normes de sécurité et d’hygiène propres à chaque atelier, machine et appareil, ainsi qu’aux instructions des maîtres.
-5 Les élèves sont responsables des dommages qu’ils causent en infraction aux dispositions légales et réglementaires, ainsi qu’aux directives de l’école, des maîtres et du personnel de
-l’école; leurs parents ou leur répondant peuvent être appelés à supporter le coût du dommage.
-6 Les déplacements d’études faisant partie de l’enseignement, les élèves ont l’obligation d’y participer et d’observer les règles de discipline du domaine.
-Art. 32 Départ anticipé
-1 L’élève en école à plein temps qui désire quitter l’école avant la fin de ses études est tenu d’en informer préalablement la direction par écrit. S’il est mineur, la lettre doit être signée par
-le représentant légal.
-2 L’exclusion disciplinaire entraîne la résiliation du contrat d’apprentissage.
-Art. 33 Absences
-1 L’obligation de fréquenter les cours pour les apprentis découle :
-a) de la loi sur l’instruction publique;
-b) de la loi fédérale;
-c) de la loi sur la formation professionnelle.
-2 Chaque absence est suivie d’un avis envoyé au répondant légal de l’apprenti mineur et au maître d’apprentissage pour la filière duale.
-3 Toute absence ou arrivée tardive doit être justifiée par une excuse motivée, signée et datée par le répondant légal de l’apprenti mineur et par le maître d’apprentissage pour la filière
-duale.
-4 Les élèves ne sont autorisés à s’absenter que dans les cas de maladie, d’accident, de deuil ou de force majeure.
-5 En cas d’absence justifiée le jour fixé pour une épreuve, l’élève doit, dans le plus bref délai demander à subir une épreuve de remplacement.
-6 Un travail non exécuté, non remis à temps, sans excuse valable, reçoit la note minimale.
-7 Des sanctions disciplinaires sont prises dans le cas d’absences non excusées ou dont le motif n’est pas reconnu valable.
-Art. 34(7) Interventions pédagogiques et sanctions disciplinaires
-1 Les interventions pédagogiques et les sanctions disciplinaires sont énumérées de façon exhaustive aux articles 34 à 34D du règlement de l'enseignement secondaire, du 14 octobre
-1998.
-2 Les parents ou les responsables légaux des élèves mineurs sont informés des sanctions prises.
-
-3 L'employeur de même que l'office pour l'orientation, la formation professionnelle et continue sont informés dans les cas jugés graves par l'autorité compétente.
-Art. 35(7) Dégâts aux lieux, aux locaux et au matériel
-En cas de violation intentionnelle ou par négligence des règles et usages en matière de respect des lieux, du bâtiment, du mobilier et du matériel du centre, les élèves peuvent faire
-l'objet d'interventions pédagogiques et/ou d'une sanction disciplinaire selon la gravité de la faute et sont tenus de supporter les frais de réparation ou de remplacement. Le cas échéant,
-leurs parents ou leurs représentants légaux sont tenus de la réparation.
-
-Chapitre XIII Voies de droit des élèves
-Art. 36(7) Voies de recours
-1 Les voies de recours sont régies par les articles 29 et 30 du règlement de l'enseignement secondaire, du 14 octobre 1998.
-2 En matière de sanctions, les voies de recours sont régies par l'article 34E du règlement de l'enseignement secondaire, du 14 octobre 1998.
-[Art. 37, 38, 39] (7)
-
-Chapitre XIV Dispositions finales et transitoires(3)
-Art. 40 Dispositions internes
-Sont approuvées par le conseiller ou la conseillère d’Etat chargé du département, sur préavis de la direction générale de l’enseignement secondaire postobligatoire :
-a) le règlement interne du centre qui précise le présent règlement;
-b) le règlement d’études pour techniciens ET;
-c) les dispositions internes relatives à l’admission et au statut des élèves stagiaires.
-Art. 41 Clause abrogatoire
-Sont abrogés :
-a) le règlement du centre d’enseignement professionnel pour l’industrie et l’artisanat, du 30 mai 1990;
-b) le règlement des écoles techniques et de métiers, du 20 août 1986.
-Art. 42 Entrée en vigueur
-Le présent règlement entre en vigueur le 25 août 1997.
-Art. 43(3) Dispositions transitoires
-Modification du 19 septembre 2007
-
-1 Le département de l'instruction publique, de la culture et du sport (6) est autorisé à prendre, à titre transitoire, les dispositions internes nécessaires, jusqu'à la mise en œuvre complète
-de la réorganisation des filières de formation du centre d'enseignement professionnel technique et artisanal en :
-a) centre de formation professionnelle – construction;
-b) centre de formation professionnelle – services et hôtellerie/restauration;
-c) centre de formation professionnelle – technique.
-2 Les dispositions transitoires internes édictées à cet effet par le département de l'instruction publique, de la culture et du sport (6) sont approuvées par le conseiller d'Etat chargé du
-département.
+Art. 52
+Règlement de l'enseignement secondaire II et tertiaire B
+Le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016, est applicable à titre subsidiaire
+pour toute problématique non traitée par le présent règlement.
+Art. 53
+Entrée en vigueur
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+Art. 54
+Dispositions transitoires
+Les étudiantes et étudiants ayant commencé leur formation avant l'entrée en vigueur du présent règlement
+restent soumis aux normes de promotion en vigueur lors de leur entrée en formation.
 
 RSG
 
 Intitulé
 
-C 1 10.53
+C 1 10.53 R du centre de formation
+professionnelle social
+Modification : néant
 
-R du centre d’enseignement professionnel technique et artisanal
+Date
+d'adoption
 
-Date d'adoption
+Entrée en
+vigueur
 
-Entrée en vigueur
+06.03.2024
 
-18.08.1997
+13.03.2024
 
-25.08.1997
-
-18.06.2003
-18.05.2005
-19.09.2007
-17.03.2008
-11.11.2008
-18.05.2010
-30.06.2010
-20.01.2016
-
-26.06.2003
-26.05.2005
-27.08.2007
-01.04.2008
-11.11.2008
-18.05.2010
-30.08.2010
-27.01.2016
-
-Modifications :
-1. n.t. : 7°cons., 1/1, 3/4, 13/2-4
-2. n.t. : 8/a
-3. n. : 43; n.t. : chap. XIV
-4. n.t. : 1°cons., 2°cons., 6°cons.
-5. n.t. : rectification selon 7C/1, B 2 05 (3/3)
-6. n.t. : rectification selon 7C/1, B 2 05 (13/2, 43/1, 43/2)
-7. n.t. : 34, 35, 36; a. : 37, 38, 39
-8. n.t. : 5°cons., 1/1
+Source SILGENEVE PUBLIC, 8
