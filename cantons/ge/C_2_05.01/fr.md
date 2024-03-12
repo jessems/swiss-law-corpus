@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.01"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2023-12-23"
-source: "https://www.lexfind.ch/tolv/234534/fr"
+version: "2024-03-13"
+source: "https://www.lexfind.ch/tolv/238416/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31196"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 2 05.01: Règlement d'application de la loi sur la formation professionne
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 23 décembre 2023
+Dernières modifications au 13 mars 2024
 
 Règlement d'application de la loi
 sur la formation professionnelle
@@ -44,8 +44,8 @@ d) services et hôtellerie / restauration;
 e) nature et environnement;
 f) santé et social;
 g) technique.
-3 Chaque pôle de formation comprend un centre de formation professionnelle et une commission de formation
-professionnelle au sens de l'article 87 du présent règlement.
+3 Chaque pôle de formation comprend au moins un centre de formation professionnelle et une commission de
+formation professionnelle au sens de l'article 87 du présent règlement.(20)
 
 Titre II
 
@@ -259,7 +259,7 @@ d’un brevet cantonal établissent un règlement d’examen qui est soumis à l
 consultation du conseil interprofessionnel pour la formation.
 2 L'organisation de l'examen professionnel cantonal est confiée à une commission d'examen. Ses membres
 sont nommés par le Conseil d'Etat pour un mandat de 5 ans. Ils sont rémunérés selon les modalités prévues
-par le règlement sur les commissions officielles, du 10 mars 2010.(10)
+par le règlement sur les commissions officielles, du 10 mars 2010. (10)
 3 Le règlement d’examen fixe en particulier :
 a) la composition et les attributions de la commission d’examen;
 b) les conditions d’admission à l’examen;
@@ -1052,7 +1052,7 @@ représentant les associations professionnelles d'employeurs et d'employeuses ai
 professionnelles de travailleurs et de travailleuses;
 b) d'une personne représentant la direction générale de l'office;
 c) d'une personne représentant la direction générale de l'enseignement secondaire II (16);
-d) d'une personne représentant la direction générale de l'office de l’enfance et de la jeunesse(8);
+d) d'une personne représentant la direction générale de l'office de l’enfance et de la jeunesse (8);
 e) d'une personne représentant la direction générale de l'office cantonal de l'emploi;
 f) d'une personne représentant la direction générale de l'Hospice général;
 g) d'une personne représentant la Fondation genevoise pour l'animation socioculturelle;
@@ -1263,6 +1263,7 @@ titre IX, 61, 62/2, 63, 64/3, 67, 72, 74, 75
 75/f, 76, 77;
 a. : 58, 78
 19. n.t. : 70/1b
+20. n.t. : 1/3
 
 06.12.2017
 16.05.2018
@@ -1281,7 +1282,9 @@ a. : 58, 78
 01.01.2023
 
 20.12.2023
+06.03.2024
 
 23.12.2023
+13.03.2024
 
 Source SILGENEVE PUBLIC, 19
