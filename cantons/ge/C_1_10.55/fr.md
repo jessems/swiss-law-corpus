@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "C 1 10.55"
 title: "Règlement du centre de formation professionnelle nature et environnement"
 lang: "fr"
-version: "2021-04-21"
-source: "https://www.lexfind.ch/tolv/218293/fr"
+version: "2024-03-13"
+source: "https://www.lexfind.ch/tolv/238414/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32007"
 format: "pdf"
 ---
 
-rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement ...
+rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement (RCFPNE)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 21 avril 2021
+Dernières modifications au 13 mars 2024
 
 Règlement du centre de
 formation professionnelle nature
@@ -71,7 +71,7 @@ Assistance pédagogique
 Cours facultatifs
 Source SILGENEVE PUBLIC, 1
 
-rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement ...
+rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement (RCFPNE)
 2 Il peut organiser des cours facultatifs en complément au programme obligatoire.
 
 Chapitre II
@@ -144,7 +144,7 @@ b) la direction générale de l'enseignement secondaire II;
 c) l'office pour l'orientation, la formation professionnelle et continue;
 Source SILGENEVE PUBLIC, 2
 
-rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement ...
+rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement (RCFPNE)
 d) la Haute école spécialisée de Suisse occidentale;
 e) la Conférence suisse des directeurs cantonaux de l’instruction publique;
 f) la Conférence intercantonale de l’instruction publique de la Suisse romande et du Tessin;
@@ -215,7 +215,7 @@ Art. 25
 Admission en 1re année des élèves en classe préparatoire
 Source SILGENEVE PUBLIC, 3
 
-rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement ...
+rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement (RCFPNE)
 1 Pour être
 
 admis en 1re année, les élèves ayant suivi les classes préparatoires doivent avoir obtenu des
@@ -225,49 +225,49 @@ a) la moyenne générale est égale ou supérieure à 4,0;
 b) la somme des écarts négatifs n'excède pas 2,0.
 Art. 26
 Conditions de promotion en formation professionnelle initiale, voie duale
-1 Est promu l'élève qui obtient une note annuelle égale ou supérieure à 4,0 pour chacun des domaines
-d'enseignement suivis.
+1 Est promu l'élève qui obtient une moyenne annuelle égale ou supérieure à 4,0 pour chacun des domaines
+d'enseignement suivis.(3)
 2 Est promu par tolérance l’élève en formation dont les résultats satisfont aux conditions suivantes :
 a) une moyenne générale égale ou supérieure à 4,0;
 b) au maximum un domaine d’enseignement de cours professionnel et général compris entre 3,5 et 3,9;
-c) au maximum 2 notes insuffisantes, totalisant un écart à la moyenne de 2,0 au maximum.
+c) au maximum 2 moyennes insuffisantes, totalisant un écart à la moyenne de 2,0 au maximum. (3)
 Art. 27
 Conditions de promotion à l’école d’horticulture, voie plein temps
-1 Est promu à l'issue de chaque semestre l'élève qui obtient une note égale ou supérieure à 4,0 pour chacune
-des branches d'enseignement suivies.
+1 Est promu à l'issue de chaque année scolaire l'élève qui obtient une moyenne égale ou supérieure à 4,0 pour
+chacune des branches d'enseignement suivies.(3)
 2 Est promu à l'issue du stage en entreprise l'élève dont le stage a été validé.
 Attestation de formation professionnelle
-3 Est promu par tolérance, à l’issue de chaque semestre, l'élève dont les résultats satisfont aux conditions
-suivantes :
+3 Est promu par tolérance, à l’issue de chaque année scolaire, l'élève dont les résultats satisfont aux conditions
+suivantes :(3)
 a) une moyenne générale égale ou supérieure à 4,0;
 b) au maximum 1 regroupement de cours professionnel et général compris entre 3,5 et 3,9;
-c) au maximum 2 notes insuffisantes totalisant un écart à la moyenne de 2,0 au maximum;
-d) aucune note inférieure à 4,0 dans les branches de pratique professionnelle.
+c) au maximum 2 moyennes insuffisantes totalisant un écart à la moyenne de 2,0 au maximum;(3)
+d) aucune moyenne inférieure à 4,0 dans les branches de pratique professionnelle. (3)
 Certificat fédéral de capacité et diplôme cantonal
-4 Est promu par tolérance, à l’issue de chaque semestre, l'élève dont les résultats satisfont aux conditions
-suivantes :
+4 Est promu par tolérance, à l’issue de chaque année scolaire, l'élève dont les résultats satisfont aux conditions
+suivantes :(3)
 a) une moyenne générale égale ou supérieure à 4,0;
-b) aucune note inférieure à 4,0 dans les branches de pratique professionnelle;
+b) aucune moyenne inférieure à 4,0 dans les branches de pratique professionnelle; (3)
 c) au maximum 1 regroupement de cours professionnel et général compris entre 3,5 et 3,9 en 1 re et 2e années;
-d) au maximum 4 notes de cours insuffisantes totalisant un écart à la moyenne de 2,0 au maximum en 1 re et
-2e années;
+d) au maximum 4 moyennes de cours insuffisantes totalisant un écart à la moyenne de 2,0 au maximum en
+1re et 2e années;(3)
 e) aucun regroupement de cours professionnel et général inférieur à 4,0 en 3e et 4e années;
-f) au maximum 2 notes de cours insuffisantes totalisant un écart à la moyenne de 1,0 au maximum en 3 e et
-4e années.
+f) au maximum 2 moyennes de cours insuffisantes totalisant un écart à la moyenne de 1,0 au maximum en
+3e et 4e années.(3)
 5 Par ailleurs, pour être promu en 4e année en vue de l'obtention d'un second certificat fédéral de capacité et
 du diplôme cantonal de l'école d'horticulture, l'élève doit avoir obtenu un premier certificat fédéral de capacité
 et avoir réussi les examens comptant pour le diplôme cantonal.
 Art. 28
 Conditions de promotion à l’école pour fleuriste
-1 Est promu à l'issue de chaque semestre, l'élève qui obtient une note égale ou supérieure à 4,0 pour chacune
-des branches d'enseignement suivies.
+1 Est promu à l'issue de chaque année scolaire l'élève qui obtient une moyenne égale ou supérieure à 4,0 pour
+chacune des branches d'enseignement suivies.(3)
 2 Est promu à l'issue du stage en entreprise, l'élève dont le stage a été validé.
-3 Est promu par tolérance, à l’issue de chaque semestre, l'élève dont les résultats satisfont aux conditions
-suivantes :
+3 Est promu par tolérance, à l’issue de chaque année scolaire, l'élève dont les résultats satisfont aux conditions
+suivantes :(3)
 a) une moyenne générale égale ou supérieure à 4,0;
 b) au maximum 1 regroupement de cours professionnel et général compris entre 3,5 et 3,9;
-c) au maximum 2 notes de cours insuffisantes totalisant un écart à la moyenne de 1,0 au maximum;
-d) aucune note inférieure à 4,0 dans les branches de pratique professionnelle.
+c) au maximum 2 moyennes de cours insuffisantes totalisant un écart à la moyenne de 1,0 au maximum; (3)
+d) aucune moyenne inférieure à 4,0 dans les branches de pratique professionnelle. (3)
 Art. 29
 Conditions de promotion en maturité professionnelle
 Les conditions de promotion pour la filière maturité professionnelle sont régies par le règlement relatif à la
@@ -277,11 +277,12 @@ Résiliation du contrat d'apprentissage
 1 Lorsque la personne en formation ne fait pas preuve des aptitudes physiques et intellectuelles indispensables
 à l'exercice de la profession, la direction du centre peut résilier le contrat en avertissant immédiatement l'office
 pour l'orientation, la formation professionnelle et continue.
-
 Source SILGENEVE PUBLIC, 4
 
-rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement ...
-2 Toute résiliation doit reposer sur une évaluation régulière des notes et/ou des rapports circonstanciés du
+rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement (RCFPNE)
+2 Toute résiliation doit reposer sur une évaluation régulière des notes
+
+et/ou des rapports circonstanciés du
 
 centre. Cette résiliation entraîne l'exclusion de la formation considérée.
 
@@ -354,7 +355,7 @@ a) la domiciliation hors canton de l'élève;
 b) l'âge de l'élève;
 Source SILGENEVE PUBLIC, 5
 
-rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement ...
+rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement (RCFPNE)
 c) l'éloignement du domicile familial dans le canton de Genève.
 3 Les élèves de plus de 21 ans ne sont pas garantis de pouvoir disposer d'une chambre jusqu'à la fin de leur
 
@@ -428,21 +429,23 @@ vigueur
 
 Source SILGENEVE PUBLIC, 6
 
-rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement ...
+rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement (RCFPNE)
 Modifications :
 1. n. : (d. : chap. X >> chap. XI) chap. X,
+28.06.2017
 37A, 37B, 37C, 37D, 37E, 37F, 37G,
 37H;
 n.t. : 17/3;
 a. : 2
 2. n.t. : 14; a. : 15, 16, 17, 18, 19, 20
-
-28.06.2017
+14.04.2021
+3. n.t. : 26/1, 26/2c, 27/1, 27/3 phr. 1, 27/3c, 06.03.2024
+27/3d, 27/4 phr. 1, 27/4b, 27/4d, 27/4f,
+28/1, 28/3 phr. 1, 28/3c, 28/3d
 
 28.08.2017
 
-14.04.2021
-
 21.04.2021
+13.03.2024
 
 Source SILGENEVE PUBLIC, 7
