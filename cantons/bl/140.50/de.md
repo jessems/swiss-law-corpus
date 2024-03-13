@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.50"
 title: "Verordnung Digitale Transformation"
 lang: "de"
-version: "2024-02-01"
-source: "https://www.lexfind.ch/tolv/235091/de"
+version: "2024-03-14"
+source: "https://www.lexfind.ch/tolv/253010/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34542"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 Digitale Transformation (VoDiT)
-Vom 23. Januar 2024 (Stand 1. Februar 2024)
+Vom 23. Januar 2024 (Stand 14. März 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und das Gesetz über die Organisation des Regierungsrats und
@@ -106,6 +106,7 @@ fördert die behördenübergreifende Zusammenarbeit;
 b.
 erteilt der DiDiT den Auftrag zur Erarbeitung der Digitalisierungsstrategie,
 prüft diese und empfiehlt sie dem Regierungsrat zur Annahme;
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2024.006
@@ -261,8 +262,8 @@ GS 2024.006
 
 6
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -281,6 +282,16 @@ Erlass
 Erstfassung
 
 GS 2024.006
+
+12.03.2024
+
+14.03.2024
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2024.013
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -290,10 +301,10 @@ GS 2024.006
 
 7
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -311,14 +322,24 @@ Erstfassung
 
 GS 2024.006
 
+Anhang 1
+
+12.03.2024
+
+14.03.2024
+
+Name und Inhalt geändert
+
+GS 2024.013
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2024.006
 
-Anhang 1 zu SGS 140.50, Stand 01.02.2024
+Anhang 1 zu SGS 140.50, Stand 14.03.2024
 
-Anhang 1: Kompetenzteams gemäss § 10 Abs. 4
-(Stand 01.02.2024)
+Anhang 1: Kompetenzteams gemäss § 10 Abs. 4 VoDiT
+(Stand 14. März 2024)
 
 Kompetenzteam
 
@@ -369,4 +390,28 @@ Kantonaler Metadatenkatalog, kantonale Dashboards und Applikationen
 
 zur Datenerhebung, -analyse und -visualisierung
 
-1/1
+1/2
+
+Anhang 1 zu SGS 140.50, Stand 14.03.2024
+Kompetenzteam
+Online-ServicePlattform (KT OSP)
+
+Landeskanzlei
+
+Digitaler Schalter für Private
+und juristische Personen inkl.
+dem notwendigen Identifikationsservice
+
+Online-Service-Plattform, insbesondere BL-Konto
+
+Leistungsverzeichnis und online Darstellung des Verzeichnisses
+
+Leistungsverzeichnis und OnlineSchalter im CMS
+
+Web-Formular-Entwicklung
+und
+Web-Formular-Infrastruktur, inkl. den notwendigen Payment-Service
+
+Web-Formulardienst
+
+2/2
