@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2024-03-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20240312/de/xml/fedlex-data-admin-ch-eli-cc-2012-394-20240312-de-xml-2.xml"
+version: "2024-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20240315/de/xml/fedlex-data-admin-ch-eli-cc-2012-394-20240315-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Syrien
 
-vom 8. Juni 2012 (Stand am 12. März 2024)
+vom 8. Juni 2012 (Stand am 15. März 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -359,7 +359,7 @@ Das Staatssekretariat für Migration (SEM)[^30] kann Ausnahmen gewähren:
 
 ###### Art. 19 Meldepflichten
 
-<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 10 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
+<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 10 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.[^33]
 
 <sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Angaben zur Art und zum Wert der betreffenden Gelder und wirtschaftlichen Ressourcen enthalten.
 
@@ -371,15 +371,15 @@ Das Staatssekretariat für Migration (SEM)[^30] kann Ausnahmen gewähren:
 
 <sup>3</sup> Verstösse nach den Absätzen 1 und 2 werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-# 6. Abschnitt: Veröffentlichung und Schlussbestimmungen[^33]
+# 6. Abschnitt: Veröffentlichung und Schlussbestimmungen[^34]
 
-###### Art. 20a[^34] Veröffentlichung
+###### Art. 20a[^35] Veröffentlichung
 
 Der Inhalt von Anhang 7 wird in der Amtlichen Sammlung des Bundesrechts (AS) und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
 
 ###### Art. 21 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Mai 2011[^35] über Massnahmen gegenüber Syrien wird aufgehoben.
+Die Verordnung vom 18. Mai 2011[^36] über Massnahmen gegenüber Syrien wird aufgehoben.
 
 ###### Art. 22 Inkrafttreten
 
@@ -391,7 +391,7 @@ Anhang 1
 
 # Güter, die zur internen Repression verwendet werden können
 
-- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^36] (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 2016[^37] (GKV)[^38] erfasst werden.
+- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^37] (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 2016[^38] (GKV)[^39] erfasst werden.
 - 2
   Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte Fahrzeuge, wie folgt:
   - 2.1 mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders konstruiert oder geändert für die Bekämpfung von Ausschreitungen und Unruhen;
@@ -782,7 +782,7 @@ Anhang 7
 
 (Art. 10 Abs. 1 und 17 Abs. 1)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie <br>Unternehmen und Organisationen, gegen die sich die <br>Finanzsanktionen richten[^39]
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie <br>Unternehmen und Organisationen, gegen die sich die <br>Finanzsanktionen richten[^40]
 
 Anhang 8
 
@@ -906,10 +906,11 @@ Anhang 10
 [^30]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 [^31]: Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
 [^32]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^33]: Fassung gemäss Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-[^34]: Eingefügt durch Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-[^35]: [AS 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
-[^36]: SR 514.511
-[^37]: SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
-[^38]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
-[^39]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/54 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^33]: Die Berichtigung vom 15. März 2024 betrifft nur den italienischen Text (AS 2024 107).
+[^34]: Fassung gemäss Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+[^35]: Eingefügt durch Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+[^36]: [AS 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
+[^37]: SR 514.511
+[^38]: SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
+[^39]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
+[^40]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/54 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
