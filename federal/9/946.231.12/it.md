@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo"
 lang: "it"
-version: "2024-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20240130/it/xml/fedlex-data-admin-ch-eli-cc-2005-442-20240130-it-xml-2.xml"
+version: "2024-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20240315/it/xml/fedlex-data-admin-ch-eli-cc-2005-442-20240315-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della <br>Repubblica democratica del Congo
 
-del 22 giugno 2005 (Stato 30 gennaio 2024)
+del 22 giugno 2005 (Stato 15 marzo 2024)
 
 Il Consiglio federale svizzero,
 
@@ -108,7 +108,7 @@ Essa può concedere deroghe alle persone fisiche di cui all’allegato 2:
 
 ###### Art. 6 Dichiarazioni obbligatorie
 
-<sup>1</sup> Le persone fisiche e le istituzioni che detengono o amministrano averi, oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1, lo dichiarano senza indugio alla SECO.
+<sup>1</sup> Le persone[^17] e le istituzioni che detengono o amministrano averi, oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1, lo dichiarano senza indugio alla SECO.
 
 <sup>2</sup> Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati.
 
@@ -120,13 +120,13 @@ Essa può concedere deroghe alle persone fisiche di cui all’allegato 2:
 
 <sup>3</sup> Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; esso può ordinare sequestri o confische.
 
-# Sezione 3: Recepimento automatico di liste ed entrata in vigore[^17]
+# Sezione 3: Recepimento automatico di liste ed entrata in vigore[^18]
 
-###### Art. 7a[^18] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
+###### Art. 7a[^19] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
 
 Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite o dal Comitato competente del Consiglio di sicurezza delle Nazioni Unite (allegato 1), sono recepite automaticamente. La pubblicazione delle voci secondo l’allegato 1 non è prevista né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
-###### Art. 8 Entrata in vigore[^19]
+###### Art. 8 Entrata in vigore[^20]
 
 La presente ordinanza entra in vigore il 23 giugno 2005.
 
@@ -138,14 +138,14 @@ Allegato 1
 
 Nota bene
 
-- 1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal Comitato competente del Consiglio di sicurezza delle Nazioni Unite[^20].
-- 2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo alla loro comunicazione da parte delle Nazioni Unite[^21].
+- 1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal Comitato competente del Consiglio di sicurezza delle Nazioni Unite[^21].
+- 2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo alla loro comunicazione da parte delle Nazioni Unite[^22].
 
 Allegato 2
 
 (art. 2 cpv. 1, 4 cpv. 1 e 3)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^22]
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^23]
 
 [^1]: RS 946.231
 [^2]: Nuovo testo giusta il n. I dell’O del 21 feb. 2018, in vigore dal 21 feb. 2018 (RU 2018 863).
@@ -163,9 +163,10 @@ Allegato 2
 [^14]: Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008 (RU 2008 3185).
 [^15]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 [^16]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^17]: Nuovo testo giusta il n. I 4 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^18]: Introdotto dal n. I 6 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I dell’O del 21 feb. 2018, in vigore dal 21 feb. 2018 (RU 2018 863).
-[^19]: Introdotta dal n. I 6 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-[^20]: La lista è consultabile al seguente indirizzo Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > The Democratic Republic of Congo Sanctions Committee > Sanctions List Materials.
-[^21]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
-[^22]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/43 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^17]: N. 3 della correzione del 15 mar. 2024 (RU 2024 107).
+[^18]: Nuovo testo giusta il n. I 4 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^19]: Introdotto dal n. I 6 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I dell’O del 21 feb. 2018, in vigore dal 21 feb. 2018 (RU 2018 863).
+[^20]: Introdotta dal n. I 6 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+[^21]: La lista è consultabile al seguente indirizzo Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > The Democratic Republic of Congo Sanctions Committee > Sanctions List Materials.
+[^22]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^23]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/43 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
