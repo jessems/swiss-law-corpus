@@ -4,8 +4,8 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Ordonnance du 24 février 2010 instituant des mesures à l'encontre de la Guinée"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-117-20220101-fr-xml-2.xml"
+version: "2024-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20240315/fr/xml/fedlex-data-admin-ch-eli-cc-2010-117-20240315-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la Guinée
 
-du 24 février 2010 (État le 1<sup>er</sup> janvier 2022)
+du 24 février 2010 (État le 15 mars 2024)
 
 Le Conseil fédéral suisse,
 
@@ -62,27 +62,27 @@ Au sens de la présente ordonnance, on entend par:
 
 ###### Art. 6 Déclaration obligatoire
 
-<sup>1</sup> Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le coup du gel des avoirs prévu à l’art. 2, al. 1 doivent le déclarer sans délai au SECO.
+<sup>1</sup> Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le coup du gel des avoirs prévu à l’art. 2, al. 1 doivent le déclarer sans délai au SECO.[^7]
 
 <sup>2</sup> La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés.
 
 ###### Art. 7 Dispositions pénales
 
-<sup>1</sup> Quiconque enfreint les dispositions des art. 2 ou 4 est puni conformément à l’art. 9 LEmb.[^7]
+<sup>1</sup> Quiconque enfreint les dispositions des art. 2 ou 4 est puni conformément à l’art. 9 LEmb.[^8]
 
 <sup>2</sup> Quiconque viole les dispositions de l’art. 6 est puni conformément à l’art. 10 LEmb.
 
 <sup>3</sup> Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut ordonner des saisies ou des confiscations.
 
-# Section 3 Publication et entrée en vigueur[^8]
+# Section 3 Publication et entrée en vigueur[^9]
 
-###### Art. 7a[^9] Publication
+###### Art. 7a[^10] Publication
 
 Le texte de l’annexe 2 n’est publié ni au Recueil officiel du droit fédéral (RO) ni au Recueil systématique du droit fédéral (RS).
 
 ###### Art. 8 Abrogation du droit en vigueur
 
-L’ordonnance du 16 décembre 2009 instituant des mesures à l’encontre de la Guinée[^10] est abrogée.
+L’ordonnance du 16 décembre 2009 instituant des mesures à l’encontre de la Guinée[^11] est abrogée.
 
 ###### Art. 9 Entrée en vigueur
 
@@ -94,7 +94,7 @@ Annexe 2
 
 (art. 2 et 4)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^11]
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^12]
 
 [^1]: RS 946.231
 [^2]: Abrogé par le ch. I de l’O du 5 nov. 2014, avec effet au 1er déc. 2014 (RO 2014 3709).
@@ -102,8 +102,9 @@ Annexe 2
 [^4]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^5]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3709).
 [^6]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3709).
-[^8]: Nouvelle teneur selon le ch. I 13 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
-[^9]: Introduit par le ch. I 13 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
-[^10]: [RO 2009 6863]
-[^11]: Non publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions / Embargos.
+[^7]: Erratum du 15 mars 2024, ne concerne que le texte italien (RO 2024 107).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3709).
+[^9]: Nouvelle teneur selon le ch. I 13 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+[^10]: Introduit par le ch. I 13 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+[^11]: [RO 2009 6863]
+[^12]: Non publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions / Embargos.
