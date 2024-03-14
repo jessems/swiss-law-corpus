@@ -4,8 +4,8 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Ordinanza del 13 maggio 2009 che istituisce provvedimenti nei confronti della Somalia"
 lang: "it"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20230601/it/xml/fedlex-data-admin-ch-eli-cc-2009-295-20230601-it-xml-3.xml"
+version: "2024-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20240315/it/xml/fedlex-data-admin-ch-eli-cc-2009-295-20240315-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti nei confronti <br>della Somalia
 
-del 13 maggio 2009 (Stato 1° giugno 2023)
+del 13 maggio 2009 (Stato 15 marzo 2024)
 
 Il Consiglio federale svizzero,
 
@@ -110,25 +110,25 @@ Nella presente ordinanza s’intende per:
 
 ###### Art. 6 Dichiarazioni obbligatorie
 
-<sup>1</sup> Le persone fisiche e le istituzioni che detengono o amministrano averi, oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1, li dichiarano senza indugio alla SECO.
+<sup>1</sup> Le persone[^20] e le istituzioni che detengono o amministrano averi, oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1, li dichiarano senza indugio alla SECO.
 
 <sup>2</sup> Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati.
 
 ###### Art. 7 Disposizioni penali
 
-<sup>1</sup> Chiunque viola gli articoli 1, 1*a*, 2 o 4 è punito conformemente all’articolo 9 LEmb.[^20]
+<sup>1</sup> Chiunque viola gli articoli 1, 1*a*, 2 o 4 è punito conformemente all’articolo 9 LEmb.[^21]
 
 <sup>2</sup> Chiunque viola l’articolo 6 della presente ordinanza è punito conformemente all’articolo 10 LEmb.
 
 <sup>3</sup> Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; essa può ordinare sequestri o confische.
 
-# Sezione 3: Recepimento automatico di liste ed entrata in vigore[^21]
+# Sezione 3: Recepimento automatico di liste ed entrata in vigore[^22]
 
-###### Art. 7a[^22] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
+###### Art. 7a[^23] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
 
 Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato competente del Consiglio di sicurezza delle Nazioni Unite (allegato 1), sono recepite automaticamente. La pubblicazione delle voci secondo l’Allegato 1 non è prevista né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
-###### Art. 8 Entrata in vigore[^23]
+###### Art. 8 Entrata in vigore[^24]
 
 La presente ordinanza entra in vigore il 25 maggio 2009.
 
@@ -140,9 +140,9 @@ Allegato 1
 
 **Nota bene**
 
-1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^24].
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^25].
 
-2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^25].
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^26].
 
 Allegato 2
 
@@ -186,9 +186,10 @@ Allegato 3
 [^17]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 [^18]: Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
 [^19]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^20]: Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
-[^21]: Nuovo testo giusta il n. I 14 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^22]: Introdotto dal n. I 17 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I 14 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^23]: Introdotta dal n. I 17 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-[^24]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > Somalia and Eritrea Sanctions Committee > Sanctions List Materials.
-[^25]: La banca dati SESAM è liberamente accessibile su Internet:
+[^20]: N. 10 della correzione del 15 mar. 2024 (RU 2024 107).
+[^21]: Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
+[^22]: Nuovo testo giusta il n. I 14 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^23]: Introdotto dal n. I 17 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I 14 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^24]: Introdotta dal n. I 17 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+[^25]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > Somalia and Eritrea Sanctions Committee > Sanctions List Materials.
+[^26]: La banca dati SESAM è liberamente accessibile su Internet:
