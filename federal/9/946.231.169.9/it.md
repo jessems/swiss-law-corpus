@@ -4,8 +4,8 @@ sr: "946.231.169.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/532"
 title: "Ordinanza del 12 agosto 2015 che istituisce provvedimenti nei confronti della Repubblica del Sudan del Sud"
 lang: "it"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20230601/it/xml/fedlex-data-admin-ch-eli-cc-2015-532-20230601-it-xml-2.xml"
+version: "2024-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20240315/it/xml/fedlex-data-admin-ch-eli-cc-2015-532-20240315-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti <br>della Repubblica del Sudan del Sud
 
-del 12 agosto 2015 (Stato 1° giugno 2023)
+del 12 agosto 2015 (Stato 15 marzo 2024)
 
 Il Consiglio federale svizzero,
 
@@ -129,7 +129,7 @@ Essa può concedere deroghe alle persone fisiche di cui all’allegato 2:
 
 ###### Art. 6 Dichiarazioni obbligatorie
 
-<sup>1</sup> Le persone fisiche e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1, sono tenute a dichiararli senza indugio alla SECO.
+<sup>1</sup> Le persone[^18] e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1, sono tenute a dichiararli senza indugio alla SECO.
 
 <sup>2</sup> Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati.
 
@@ -141,13 +141,13 @@ Essa può concedere deroghe alle persone fisiche di cui all’allegato 2:
 
 <sup>3</sup> Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; essa può ordinare sequestri e confische.
 
-# Sezione 3: Recepimento automatico di liste, pubblicazione ed entrata in vigore[^18]
+# Sezione 3: Recepimento automatico di liste, pubblicazione ed entrata in vigore[^19]
 
-###### Art. 8[^19] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
+###### Art. 8[^20] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
 
 Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite o dal Comitato competente del Consiglio di sicurezza delle Nazioni Unite (allegato 1), sono recepite automaticamente.
 
-###### Art. 8a[^20] Pubblicazione
+###### Art. 8a[^21] Pubblicazione
 
 Il contenuto degli allegati 1 e 2 non è pubblicato né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
@@ -159,15 +159,15 @@ Allegato 1
 
 (art. 2 cpv. 1 lett. a, 4 cpv. 1 e 2, 8 e 8*a*)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^21]
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^22]
 
-Nota bene1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal Comitato competente del Consiglio di sicurezza delle Nazioni Unite[^22].2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo alla loro comunicazione da parte delle Nazioni Unite[^23].
+Nota bene1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal Comitato competente del Consiglio di sicurezza delle Nazioni Unite[^23].2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo alla loro comunicazione da parte delle Nazioni Unite[^24].
 
 Allegato 2
 
 (art. 2 cpv. 1 lett. a, 4 cpv. 1 e 3, e 8*a*)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^24]
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^25]
 
 [^1]: RS 946.231
 [^2]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 14 dic. 2018 (RU 2018 4557).
@@ -186,10 +186,11 @@ Allegato 2
 [^15]: I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono disponibili all’indirizzo: www.un.org/fr > Etat de droit > Paix et sécurité > Conseil de sécurité > Documents > Résolutions.
 [^16]: Introdotto dal n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
 [^17]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^18]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
+[^18]: N. 11 della correzione del 15 mar. 2024 (RU 2024 107).
 [^19]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
-[^20]: Introdotto dal n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
-[^21]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/26 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^22]: Le liste sono consultabili al seguente indirizzo Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > South Sudan Sanctions Committee > Sanctions List Materials.
-[^23]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
-[^24]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/26 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^20]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
+[^21]: Introdotto dal n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
+[^22]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/26 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^23]: Le liste sono consultabili al seguente indirizzo Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > South Sudan Sanctions Committee > Sanctions List Materials.
+[^24]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^25]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/26 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.

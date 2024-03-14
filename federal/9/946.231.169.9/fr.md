@@ -4,8 +4,8 @@ sr: "946.231.169.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/532"
 title: "Ordonnance du 12 août 2015 instituant des mesures à l'encontre de la République du Soudan du Sud"
 lang: "fr"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-2015-532-20230601-fr-xml-2.xml"
+version: "2024-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20240315/fr/xml/fedlex-data-admin-ch-eli-cc-2015-532-20240315-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre de la République du Soudan du Sud
 
-du 12 août 2015 (État le 1<sup>er</sup> juin 2023)
+du 12 août 2015 (État le 15 mars 2024)
 
 Le Conseil fédéral suisse,
 
@@ -129,7 +129,7 @@ Il peut, pour des personnes physiques visées à l’annexe 2, accorder des exce
 
 ###### Art. 6 Déclaration obligatoire
 
-<sup>1</sup> Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le coup du gel des avoirs prévu à l’art. 2, al. 1, doivent les déclarer sans délai au SECO.
+<sup>1</sup> Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le coup du gel des avoirs prévu à l’art. 2, al. 1, doivent les déclarer sans délai au SECO.[^18]
 
 <sup>2</sup> La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés.
 
@@ -141,13 +141,13 @@ Il peut, pour des personnes physiques visées à l’annexe 2, accorder des exce
 
 <sup>3</sup> Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut ordonner des saisies ou des confiscations.
 
-# Section 3 Reprise automatique de listes, publication et entrée en vigueur[^18]
+# Section 3 Reprise automatique de listes, publication et entrée en vigueur[^19]
 
-###### Art. 8[^19] Reprise automatique des listes des personnes physiques, entreprises et entités visées par les sanctions
+###### Art. 8[^20] Reprise automatique des listes des personnes physiques, entreprises et entités visées par les sanctions
 
 Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe 1) sont reprises automatiquement.
 
-###### Art. 8a[^20] Publication
+###### Art. 8a[^21] Publication
 
 Le contenu des annexes 1 et 2 n’est publié ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du droit fédéral (RS).
 
@@ -159,18 +159,18 @@ Annexe 1
 
 (art. 2, al. 1, let. a, 4, al. 1 et 2, 8 et 8*a*)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit et entreprises et entités visées par les sanctions financières[^21]
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit et entreprises et entités visées par les sanctions financières[^22]
 
 Remarque
 
-- 1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies ou par son comité compétent[^22].
-- 2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies[^23].
+- 1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies ou par son comité compétent[^23].
+- 2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies[^24].
 
 Annexe 2
 
 (art. 2, al. 1, let. a, 4, al. 1 et 3, et 8*a*)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit et entreprises et entités visées par les sanctions financières[^24]
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit et entreprises et entités visées par les sanctions financières[^25]
 
 [^1]: RS 946.231
 [^2]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 14 déc. 2018 (RO 2018 4557).
@@ -189,10 +189,11 @@ Annexe 2
 [^15]: Les textes des résolutions du Conseil de sécurité des Nations Unies sont accessibles en ligne à l’adresse: www.un.org > Etat de droit > Paix et sécurité > Conseil de sécurité > Documents > Résolutions.
 [^16]: Introduit par le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018 à 18 heures (RO 2018 1213).
 [^17]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018 à 18 heures (RO 2018 1213).
+[^18]: Erratum du 15 mars 2024, ne concerne que le texte italien (RO 2024 107).
 [^19]: Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018 à 18 heures (RO 2018 1213).
-[^20]: Introduit par le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018 à 18 heures (RO 2018 1213).
-[^21]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/26 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^22]: Les listes peuvent être consultées sur Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité du Conseil concernant la République du Soudan du Sud > Matériaux relatifs à la liste de sanctions.
-[^23]: La banque de données SESAM est librement accessible sur Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée des listes peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
-[^24]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/26 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^20]: Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018 à 18 heures (RO 2018 1213).
+[^21]: Introduit par le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018 à 18 heures (RO 2018 1213).
+[^22]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/26 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^23]: Les listes peuvent être consultées sur Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité du Conseil concernant la République du Soudan du Sud > Matériaux relatifs à la liste de sanctions.
+[^24]: La banque de données SESAM est librement accessible sur Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée des listes peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+[^25]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/26 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
