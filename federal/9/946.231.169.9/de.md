@@ -4,8 +4,8 @@ sr: "946.231.169.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/532"
 title: "Verordnung vom 12. August 2015 über Massnahmen gegenüber der Republik Südsudan"
 lang: "de"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2015-532-20230601-de-xml-2.xml"
+version: "2024-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20240315/de/xml/fedlex-data-admin-ch-eli-cc-2015-532-20240315-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber der Republik Südsudan
 
-vom 12. August 2015 (Stand am 1. Juni 2023)
+vom 12. August 2015 (Stand am 15. März 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -129,7 +129,7 @@ Es kann für natürliche Personen nach Anhang 2 Ausnahmen gewähren:
 
 ###### Art. 6 Meldepflichten
 
-<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
+<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.[^18]
 
 <sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
 
@@ -141,13 +141,13 @@ Es kann für natürliche Personen nach Anhang 2 Ausnahmen gewähren:
 
 <sup>3</sup> Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-# 3. Abschnitt: Automatische Übernahme von Listen, Veröffentlichung und Inkrafttreten[^18]
+# 3. Abschnitt: Automatische Übernahme von Listen, Veröffentlichung und Inkrafttreten[^19]
 
-###### Art. 8[^19] Automatische Übernahme von Listen der natürlichen Personen, Unternehmen und Organisationen, die Gegenstand von Sanktionen sind
+###### Art. 8[^20] Automatische Übernahme von Listen der natürlichen Personen, Unternehmen und Organisationen, die Gegenstand von Sanktionen sind
 
 Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche Personen, Unternehmen und Organisationen erlassen oder aktualisiert hat (Anhang 1), werden automatisch übernommen.
 
-###### Art. 8a[^20] Veröffentlichung
+###### Art. 8a[^21] Veröffentlichung
 
 Die Inhalte der Anhänge 1 und 2 werden weder in der Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 
@@ -159,19 +159,19 @@ Anhang 1
 
 (Art. 2 Abs. 1 Bst. a, Art. 4 Abs. 1 und 2 sowie Art. 8 und 8*a*)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^21]
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^22]
 
 Anmerkung
 
-- 1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.[^22]
-- 2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^23]
+- 1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.[^23]
+- 2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^24]
 - [tab]
 
 Anhang 2
 
 (Art. 2 Abs. 1 Bst. a, Art. 4 Abs. 1 und 3 sowie Art. 8*a*)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^24]
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^25]
 
 [^1]: SR 946.231
 [^2]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 14. Dez. 2018 (AS 2018 4557).
@@ -190,10 +190,11 @@ Anhang 2
 [^15]: Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen ist im Internet unter folgender Adresse auf Französisch oder Englisch einsehbar: www.un.org > Peace and Security > Security Council > Documents > Resolutions.
 [^16]: Eingefügt durch Ziff. I der V vom 28. März 2018, in Kraft seit 28. März 2018 um 18 Uhr (AS 2018 1213).
 [^17]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^18]: Fassung gemäss Ziff. I der V vom 28. März 2018, in Kraft seit 28. März 2018 um 18 Uhr (AS 2018 1213).
+[^18]: Die Berichtigung vom 15. März 2024 betrifft nur den italienischen Text (AS 2024 107).
 [^19]: Fassung gemäss Ziff. I der V vom 28. März 2018, in Kraft seit 28. März 2018 um 18 Uhr (AS 2018 1213).
-[^20]: Eingefügt durch Ziff. I der V vom 28. März 2018, in Kraft seit 28. März 2018 um 18 Uhr (AS 2018 1213).
-[^21]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/26 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^22]: Die Listen sind im Internet unter folgender Adresse abrufbar: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions concernant le Soudan du Sud > Matériaux relatifs à la liste de sanctions.
-[^23]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
-[^24]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/26 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^20]: Fassung gemäss Ziff. I der V vom 28. März 2018, in Kraft seit 28. März 2018 um 18 Uhr (AS 2018 1213).
+[^21]: Eingefügt durch Ziff. I der V vom 28. März 2018, in Kraft seit 28. März 2018 um 18 Uhr (AS 2018 1213).
+[^22]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/26 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^23]: Die Listen sind im Internet unter folgender Adresse abrufbar: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions concernant le Soudan du Sud > Matériaux relatifs à la liste de sanctions.
+[^24]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
+[^25]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/26 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
