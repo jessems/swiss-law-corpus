@@ -4,8 +4,8 @@ sr: "946.231.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/5"
 title: "Verordnung vom 21. Dezember 2005 über Massnahmen gegenüber bestimmten Personen in Zusammenhang mit dem Attentat auf Rafik Hariri"
 lang: "de"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/5/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2006-5-20230601-de-xml-2.xml"
+version: "2024-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/5/20240315/de/xml/fedlex-data-admin-ch-eli-cc-2006-5-20240315-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber bestimmten Personen <br>in Zusammenhang mit dem Attentat auf Rafik Hariri
 
-vom 21. Dezember 2005 (Stand am 1. Juni 2023)
+vom 21. Dezember 2005 (Stand am 15. März 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -71,7 +71,7 @@ In dieser Verordnung bedeuten:
 
 ###### Art. 5 Meldepflichten
 
-<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 1 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
+<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 1 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.[^10]
 
 <sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
 
@@ -83,13 +83,13 @@ In dieser Verordnung bedeuten:
 
 <sup>3</sup> Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-# 3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten[^10]
+# 3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten[^11]
 
-###### Art. 6a[^11] Automatische Übernahme von Listen der natürlichen und juristischen Personen, die Gegenstand von Sanktionen sind
+###### Art. 6a[^12] Automatische Übernahme von Listen der natürlichen und juristischen Personen, die Gegenstand von Sanktionen sind
 
 Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche und juristische Personen erlassen oder aktualisiert hat (Anhang), werden automatisch übernommen. Die Einträge nach dem Anhang werden weder in der Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 
-###### Art. 7 Inkrafttreten[^12]
+###### Art. 7 Inkrafttreten[^13]
 
 Diese Verordnung tritt am 10. Januar 2006 in Kraft.
 
@@ -101,9 +101,9 @@ Anhang
 
 **Anmerkung**
 
-1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen und juristischen Personen.[^13]
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen und juristischen Personen.[^14]
 
-2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^14]
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^15]
 
 [^1]: SR 946.231
 [^2]: Die Resolutionen sind auf Französisch und Englisch abrufbar unter www.un.org/securitycouncil/fr >Sanctions > Comité des sanctions > Résolutions.
@@ -114,8 +114,9 @@ Anhang
 [^7]: Fassung gemäss Ziff. I 3 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
 [^8]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst.
 [^9]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^10]: Fassung gemäss Ziff. I 3 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^11]: Eingefügt durch Ziff. I 5 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen (AS 2013 255). Fassung gemäss Ziff. I 3 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^12]: Eingefügt durch Ziff. I 5 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-[^13]: Die Liste ist im Internet unter folgender Adresse abrufbar: https://www.un.org/securitycouncil/ > Subsidiary Organs > Sanctions > 1636 Sanctions Committee.
-[^14]: Die Datenbank SESAM ist im Internet frei zugänglich unter: https://www.seco.admin.ch/seco/de/home.html > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
+[^10]: Die Berichtigung vom 15. März 2024 betrifft nur den italienischen Text (AS 2024 107).
+[^11]: Fassung gemäss Ziff. I 3 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^12]: Eingefügt durch Ziff. I 5 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen (AS 2013 255). Fassung gemäss Ziff. I 3 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^13]: Eingefügt durch Ziff. I 5 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+[^14]: Die Liste ist im Internet unter folgender Adresse abrufbar: https://www.un.org/securitycouncil/ > Subsidiary Organs > Sanctions > 1636 Sanctions Committee.
+[^15]: Die Datenbank SESAM ist im Internet frei zugänglich unter: https://www.seco.admin.ch/seco/de/home.html > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
