@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "923.013"
 title: "Standeskommissionsbeschluss über die Fischerei"
 lang: "de"
-version: "2023-03-14"
-source: "https://www.lexfind.ch/tolv/227672/de"
+version: "2024-03-15"
+source: "https://www.lexfind.ch/tolv/238694/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32237"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über die
 Fischerei *
 (StKB Fischerei)
-vom 4. Februar 2020 (Stand 14. März 2023)
+vom 4. Februar 2020 (Stand 15. März 2024)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 2 Abs. 1 der Fischereiverordnung vom 28. Oktober 1996
 (FischV), *
@@ -27,15 +27,16 @@ Art. 1
 
 Fangzeiten
 
-In Fliessgewässern kann vom 8. April bis am 16. September gefischt werden. *
+Die Fangzeiten für Fliessgewässer und Seen sowie für Personen mit Wochen- und Tagespatenten ergeben sich aus dem Anhang. *
 1
 
-In den Bergseen kann vom 8. April bis am 30. September gefischt werden. *
 2
 
-Mit Wochen- und Tagespatenten kann vom 15. Mai bis am 16. September
-gefischt werden. *
+…*
+
 3
+
+…*
 
 II. Mindestmasse und Fangzahlen
 Art. 2
@@ -50,31 +51,29 @@ b) *
 c)
 d)
 e)
+f)
 
 Fliessgewässer
 Fählensee
 Sämtisersee
 Seealpsee
 Befischbare Zuflüsse Bergseen
-
-* vgl. Änderungstabelle am Schluss des Erlasses
+Abfluss Seealpsee Berggasthaus Seealpsee bis
+Wasserfall Chobel
 
 26cm
 28cm
 28cm
 24cm
 24cm
+24cm
 1
 
+* vgl. Änderungstabelle am Schluss des Erlasses
+
 923.013
-f)
 
 Kanton Appenzell Innerrhoden
-
-Abfluss Seealpsee Berggasthaus Seealpsee bis
-Wasserfall Chobel
-
-24cm
 
 Für den Amerikanischen Seesaibling (Namaycush) gelten keine Mindestmassbeschränkungen. Gefangene Amerikanische Seesaiblinge aller Grössen müssen behändigt und unverzüglich getötet werden.
 2
@@ -117,21 +116,21 @@ Kanzleigebühren
 Zusätzlich zu den Patentgebühren wird eine Kanzleigebühr von Fr. 5.-- erhoben.
 1
 
-2
-
-Kanton Appenzell Innerrhoden
-
-923.013
-
 IV. Schongewässer und Fliegenstrecken
 Art. 6
 1
 
-Schongewässer
-
 Als Schongewässer, in denen jeder Fischfang verboten ist, gelten:
 
 a. *
+
+2
+
+Schongewässer
+die Schwarz bis zur Bahnbrücke beim Neffenmoos mit sämtlichen
+Nebengewässern;
+
+Kanton Appenzell Innerrhoden
 b.
 c. *
 d. *
@@ -139,8 +138,8 @@ e.
 f.
 Art. 7
 
-die Schwarz bis zur Bahnbrücke beim Neffenmoos mit sämtlichen
-Nebengewässern;
+923.013
+
 der Mühlelibach im Unterrain bis zur Einmündung in die Sitter;
 …
 …
@@ -179,25 +178,19 @@ Fischerei das Fischereipatent und einen amtlichen Ausweis mitzuführen.
 Jede Befischung ist im Fischereipatent festzuhalten, wobei gilt:
 
 a)
-
-die Eintragung ist wahrheitsgetreu und unverzüglich mit nicht entfernbarer Schrift (Kugelschreiber, Filzstift oder Ähnliches) vorzunehmen;
-3
-
-923.013
 b)
 c)
 d)
 
-4
-
-Kanton Appenzell Innerrhoden
-
+die Eintragung ist wahrheitsgetreu und unverzüglich mit nicht entfernbarer Schrift (Kugelschreiber, Filzstift oder Ähnliches) vorzunehmen;
 einzutragen sind der Strecken-Code gemäss Liste im Anhang, das
 Datum, die Anfangs- und Endzeit der Befischung und bei einem Fang
 die Fangzeit, die gemessene Länge und die Fischart;
 für jeden Fisch ist eine neue Zeile zu verwenden;
 wird die Befischung unterbrochen oder die Strecke gewechselt, sind
 die entsprechenden Daten (Zeiten, Strecken-Code usw.) neu einzutragen.
+
+3
 
 923.013
 
@@ -404,7 +397,47 @@ geändert
 
 2023-4
 
-5
+05.03.2024
+
+15.03.2024
+
+Art. 1 Abs. 1
+
+geändert
+
+2024-3
+
+05.03.2024
+
+15.03.2024
+
+Art. 1 Abs. 2
+
+aufgehoben
+
+2024-3
+
+05.03.2024
+
+15.03.2024
+
+Art. 1 Abs. 3
+
+aufgehoben
+
+2024-3
+
+05.03.2024
+
+15.03.2024
+
+Anhang Anhang
+
+Inhalt geändert
+
+2024-3
+
+4
 
 923.013
 
@@ -491,6 +524,16 @@ geändert
 
 2023-4
 
+Art. 1 Abs. 1
+
+05.03.2024
+
+15.03.2024
+
+geändert
+
+2024-3
+
 Art. 1 Abs. 2
 
 02.03.2021
@@ -521,6 +564,16 @@ geändert
 
 2023-4
 
+Art. 1 Abs. 2
+
+05.03.2024
+
+15.03.2024
+
+aufgehoben
+
+2024-3
+
 Art. 1 Abs. 3
 
 02.03.2021
@@ -550,6 +603,16 @@ Art. 1 Abs. 3
 geändert
 
 2023-4
+
+Art. 1 Abs. 3
+
+05.03.2024
+
+15.03.2024
+
+aufgehoben
+
+2024-3
 
 Art. 2 Abs. 1, b)
 
@@ -611,13 +674,46 @@ Inhalt geändert
 
 2022-12
 
-6
+Anhang Anhang
+
+05.03.2024
+
+15.03.2024
+
+Inhalt geändert
+
+2024-3
+
+5
 
 Kanton Appenzell Innerrhoden
 
 923.013-A1
 
-Anhang: Liste der Gewässercodes
+Anhang
+(Stand: 15. März 2024)
+
+1.
+
+Fangzeiten
+
+-
+
+In Fliessgewässern kann vom 13. April bis am 14. September gefischt
+werden.
+
+-
+
+In den Bergseen kann vom 13. April bis am 28. September gefischt werden.
+
+-
+
+Mit Wochen- und Tagespatenten kann vom 1. Mai bis am 14. September
+gefischt werden.
+
+2.
+
+Liste der Gewässercodes
 
 1
 
@@ -682,5 +778,4 @@ Bäche in Oberegg
 16
 
 Übrige Bäche
-
 1
