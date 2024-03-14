@@ -4,8 +4,8 @@ sr: "946.231.123.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/150"
 title: "Verordnung vom 14. März 2014 über Massnahmen gegenüber der Zentralafrikanischen Republik"
 lang: "de"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2014-150-20230601-de-xml-2.xml"
+version: "2024-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20240315/de/xml/fedlex-data-admin-ch-eli-cc-2014-150-20240315-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber der <br>Zentralafrikanischen Republik
 
-vom 14. März 2014 (Stand am 1. Juni 2023)
+vom 14. März 2014 (Stand am 15. März 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -121,7 +121,7 @@ In dieser Verordnung bedeuten:
 
 ###### Art. 6 Meldepflichten
 
-<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
+<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.[^17]
 
 <sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
 
@@ -133,9 +133,9 @@ In dieser Verordnung bedeuten:
 
 <sup>3</sup> Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-# 3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten[^17]
+# 3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten[^18]
 
-###### Art. 8[^18] Automatische Übernahme von Listen der natürlichen Personen, Unternehmen und Organisationen, die Gegenstand von Sanktionen sind
+###### Art. 8[^19] Automatische Übernahme von Listen der natürlichen Personen, Unternehmen und Organisationen, die Gegenstand von Sanktionen sind
 
 Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche Personen, Unternehmen und Organisationen erlassen oder aktualisiert hat (Anhang), werden automatisch übernommen. Die Einträge nach dem Anhang werden weder in der Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 
@@ -151,9 +151,9 @@ Anhang
 
 **Anmerkung**
 
-1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.[^19]
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.[^20]
 
-2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^20]
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^21]
 
 [^1]: SR 946.231
 [^2]: Die Resolutionen sind auf Französisch und Englisch abrufbar unter www.un.org/securitycouncil/fr >Sanctions > Comité des sanctions > Résolutions.
@@ -171,7 +171,8 @@ Anhang
 [^14]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
 [^15]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 [^16]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^17]: Fassung gemäss Ziff. I 8 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^17]: Die Berichtigung vom 15. März 2024 betrifft nur den italienischen Text (AS 2024 107).
 [^18]: Fassung gemäss Ziff. I 8 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^19]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > The Central African Republic Sanctions Committee > Sanctions List Materials.
-[^20]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
+[^19]: Fassung gemäss Ziff. I 8 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^20]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > The Central African Republic Sanctions Committee > Sanctions List Materials.
+[^21]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
