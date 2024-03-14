@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordinanza dell' 11 novembre 2015 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2023-12-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20231221/it/xml/fedlex-data-admin-ch-eli-cc-2016-15-20231221-it-xml-2.xml"
+version: "2024-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20240315/it/xml/fedlex-data-admin-ch-eli-cc-2016-15-20240315-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della<br>Repubblica Islamica dell’Iran
 
-dell’11 novembre 2015 (Stato 21 dicembre 2023)
+dell’11 novembre 2015 (Stato 15 marzo 2024)
 
 Il Consiglio federale svizzero,
 
@@ -186,7 +186,7 @@ La SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimen
 
 ###### Art. 8 Obbligo di dichiarazione per i valori patrimoniali bloccati
 
-<sup>1</sup> Le persone fisiche e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 7 capoverso 1 li dichiarano senza indugio alla SECO.
+<sup>1</sup> Le persone[^31] e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 7 capoverso 1 li dichiarano senza indugio alla SECO.
 
 <sup>2</sup> Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche.
 
@@ -204,13 +204,13 @@ La SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimen
 
 ###### Art. 10 Divieto di ingresso e di transito
 
-<sup>1</sup> L’ingresso in Svizzera e il transito attraverso la Svizzera sono vietati alle persone fisiche di cui agli allegati 5, 6 e 6*a*.[^31]
+<sup>1</sup> L’ingresso in Svizzera e il transito attraverso la Svizzera sono vietati alle persone fisiche di cui agli allegati 5, 6 e 6*a*.[^32]
 
-<sup>2</sup> La Segreteria di Stato della migrazione (SEM) può concedere deroghe alle persone fisiche di cui all’allegato 5 in conformità alle decisioni del comitato competente del Consiglio di sicurezza delle Nazioni Unite.[^32]
+<sup>2</sup> La Segreteria di Stato della migrazione (SEM) può concedere deroghe alle persone fisiche di cui all’allegato 5 in conformità alle decisioni del comitato competente del Consiglio di sicurezza delle Nazioni Unite.[^33]
 
 <sup>3</sup>
 
-La SEM può concedere deroghe alle persone fisiche di cui agli allegati 6 e 6*a*:[^33]
+La SEM può concedere deroghe alle persone fisiche di cui agli allegati 6 e 6*a*:[^34]
 
 - a. per comprovati motivi umanitari;
 - b. per consentire la partecipazione a congressi di organismi internazionali o a un dialogo politico concernente l’Iran; o
@@ -218,7 +218,7 @@ La SEM può concedere deroghe alle persone fisiche di cui agli allegati 6 e 6*a*
 
 ###### Art. 11 Divieto di soddisfare determinati crediti
 
-È vietato soddisfare crediti delle seguenti persone fisiche, imprese e organizzazioni se vi è correlazione tra tali crediti e un contratto o un’attività la cui esecuzione viene direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza, dall’ordinanza del 19 gennaio 2011[^34] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran o dall’ordinanza del 14 febbraio 2007[^35] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran:
+È vietato soddisfare crediti delle seguenti persone fisiche, imprese e organizzazioni se vi è correlazione tra tali crediti e un contratto o un’attività la cui esecuzione viene direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza, dall’ordinanza del 19 gennaio 2011[^35] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran o dall’ordinanza del 14 febbraio 2007[^36] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran:
 
 - a. persone od organizzazioni iraniane;
 - b. persone fisiche, imprese e organizzazioni di cui agli allegati 5, 6 e 7;
@@ -230,7 +230,7 @@ La SEM può concedere deroghe alle persone fisiche di cui agli allegati 6 e 6*a*
 
 <sup>1</sup> La SECO è responsabile dell’esecuzione degli articoli 2−9 e 11.
 
-<sup>2</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^36].
+<sup>2</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^37].
 
 <sup>3</sup> La SEM è responsabile dell’esecuzione dell’articolo 10.
 
@@ -244,21 +244,21 @@ La SEM può concedere deroghe alle persone fisiche di cui agli allegati 6 e 6*a*
 
 <sup>3</sup> Le infrazioni agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; essa può disporre sequestri o confische.
 
-# Sezione 7: Recepimento automatico di liste, pubblicazione e disposizioni finali[^37]
+# Sezione 7: Recepimento automatico di liste, pubblicazione e disposizioni finali[^38]
 
-###### Art. 14[^38] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
+###### Art. 14[^39] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
 
 Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite (allegato 5), sono recepite automaticamente.
 
-###### Art. 14a[^39] Pubblicazione
+###### Art. 14a[^40] Pubblicazione
 
 Le voci secondo gli allegati 5–7 sono pubblicate nella Raccolta ufficiale delle leggi federali (RU) e nella Raccolta sistematica del diritto federale (RS) soltanto mediante rimando.
 
 ###### Art. 15 Diritto previgente: abrogazione
 
-L’ordinanza del 19 gennaio 2011[^40] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran è abrogata.
+L’ordinanza del 19 gennaio 2011[^41] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran è abrogata.
 
-###### Art. 15a[^41] Disposizione transitoria della modifica del 29 settembre 2023
+###### Art. 15a[^42] Disposizione transitoria della modifica del 29 settembre 2023
 
 I divieti secondo l’articolo 2*a* capoversi 1–3 per i beni e le tecnologie di cui all’allegato 1*a* non si applicano fino al 27 ottobre 2023 agli obblighi derivanti da contratti conclusi prima del 29 settembre 2023.
 
@@ -275,8 +275,8 @@ Allegato 1
 ## Beni, tecnologie e software
 
 - 1. Sistemi completi di razzi e veicoli aerei senza equipaggio, compresi sottosistemi completi.
-- 2. Beni giusta l’allegato 2, 2a parte OBDI[^42] dal numero di controllo delle esportazioni codice 101–199.
-- 3. Tutti i beni rimanenti che possono essere impiegati in relazione con sistemi di razzi e con veicoli aerei senza equipaggio, giusta il punto 3, e quelli contemplati dall’allegato 2, 2*a* parte OBDI, dall’allegato 3 OBDI e dall’allegato 1 dell’ordinanza del 25 febbraio 1998[^43] concernente il materiale bellico (OMB).
+- 2. Beni giusta l’allegato 2, 2a parte OBDI[^43] dal numero di controllo delle esportazioni codice 101–199.
+- 3. Tutti i beni rimanenti che possono essere impiegati in relazione con sistemi di razzi e con veicoli aerei senza equipaggio, giusta il punto 3, e quelli contemplati dall’allegato 2, 2*a* parte OBDI, dall’allegato 3 OBDI e dall’allegato 1 dell’ordinanza del 25 febbraio 1998[^44] concernente il materiale bellico (OMB).
 
 Allegato 1a
 
@@ -343,8 +343,8 @@ Allegato 2
 
 ## A. Beni, tecnologie e software
 
-- 1. Materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 2004[^44] sull’energia nucleare.
-- 2. Beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI<sup>[^45]</sup>.
+- 1. Materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 2004[^45] sull’energia nucleare.
+- 2. Beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI<sup>[^46]</sup>.
 - 3. Beni, tecnologie e software di cui all’allegato 2 OBDI dal numero di controllo delle esportazioni codice 201-299.
 
 ## B. Altri beni
@@ -464,7 +464,7 @@ Allegato 3
 
 # Beni che possono essere utilizzati per la repressione interna
 
-- 1 Bombe e bombe a mano non menzionate nell’allegato 1 OMB[^46] e nell’allegato 3 OBDI[^47].
+- 1 Bombe e bombe a mano non menzionate nell’allegato 1 OMB[^47] e nell’allegato 3 OBDI[^48].
 - 2
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
   - 2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a fini antisommossa;
@@ -567,11 +567,11 @@ Allegato 5
 
 (art. 7 cpv. 1, 10 cpv. 1 e 2, 11 lett. b, 14 e 14*a*)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^48]
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^49]
 
 **Nota bene**
 
-1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite[^49].
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite[^50].
 
 2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite.
 
@@ -579,19 +579,19 @@ Allegato 6
 
 (art. 7 cpv. 1, 10 cpv. 1 e 3, 11 lett. b)
 
-# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di ingresso e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^50]
+# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di ingresso e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^51]
 
 Allegato 6a
 
 (art. 7 cpv. 1, 10 cpv. 1 e 3 nonché 11 lett. b)
 
-# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di ingresso e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^51]
+# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di ingresso e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^52]
 
 Allegato 7
 
 (art. 7 cpv. 1 e 11 lett. b)
 
-# Persone fisiche interessate dalle sanzioni finanziarie[^52]
+# Persone fisiche interessate dalle sanzioni finanziarie[^53]
 
 [^1]: RS 946.231
 [^2]: Correzione del 25 ago. 2020 (RU 2020 3607).
@@ -623,25 +623,26 @@ Allegato 7
 [^28]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
 [^29]: Introdotto dal n. I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
 [^30]: Introdotto dal n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
-[^31]: Nuovo testo giusta il n. I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
-[^32]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
-[^33]: Nuovo testo giusta il n. I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
-[^34]: [RU 2011 383; 2012 3869; 2013 255 n. I 1, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
-[^35]: [RU 2007 403; 2008 1821, 4101; 2010 2879, 3569]
-[^36]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^37]: Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^31]: N. 8 della correzione del 15 mar. 2024 (RU 2024 107).
+[^32]: Nuovo testo giusta il n. I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
+[^33]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^34]: Nuovo testo giusta il n. I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
+[^35]: [RU 2011 383; 2012 3869; 2013 255 n. I 1, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
+[^36]: [RU 2007 403; 2008 1821, 4101; 2010 2879, 3569]
+[^37]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
 [^38]: Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^39]: Introdotto dal n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite (RU 2016 671). Nuovo testo giusta il n. I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
-[^40]: [RU 2011 383; 2012 3869; 2013 255 n. I 1, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
-[^41]: Introdotto dal n. I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
-[^42]: RS 946.202.1
-[^43]: RS 514.511
-[^44]: RS 732.11
-[^45]: RS 946.202.1
-[^46]: RS 514.511
-[^47]: RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
-[^48]: Non pubblicato nella RU. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/435 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^49]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > 2231 (2015) > 2231 list.
-[^50]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/606 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^51]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/817 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando
-[^52]: Non pubblicato nella RU. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/435 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^39]: Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^40]: Introdotto dal n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite (RU 2016 671). Nuovo testo giusta il n. I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
+[^41]: [RU 2011 383; 2012 3869; 2013 255 n. I 1, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
+[^42]: Introdotto dal n. I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
+[^43]: RS 946.202.1
+[^44]: RS 514.511
+[^45]: RS 732.11
+[^46]: RS 946.202.1
+[^47]: RS 514.511
+[^48]: RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^49]: Non pubblicato nella RU. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/435 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^50]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > 2231 (2015) > 2231 list.
+[^51]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/606 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^52]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/817 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando
+[^53]: Non pubblicato nella RU. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/435 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
