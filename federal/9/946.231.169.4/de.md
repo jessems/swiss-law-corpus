@@ -4,8 +4,8 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Verordnung vom 13. Mai 2009 über Massnahmen gegenüber Somalia"
 lang: "de"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2009-295-20230601-de-xml-3.xml"
+version: "2024-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20240315/de/xml/fedlex-data-admin-ch-eli-cc-2009-295-20240315-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber Somalia
 
-vom 13. Mai 2009 (Stand am 1. Juni 2023)
+vom 13. Mai 2009 (Stand am 15. März 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -110,25 +110,25 @@ In dieser Verordnung bedeuten:
 
 ###### Art. 6 Meldepflichten
 
-<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
+<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.[^20]
 
 <sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
 
 ###### Art. 7 Strafbestimmungen
 
-<sup>1</sup> Wer gegen Artikel 1, 1*a*, 2 oder 4 verstösst, wird nach Artikel 9 EmbG bestraft.[^20]
+<sup>1</sup> Wer gegen Artikel 1, 1*a*, 2 oder 4 verstösst, wird nach Artikel 9 EmbG bestraft.[^21]
 
 <sup>2</sup> Wer gegen Artikel 6 verstösst, wird nach Artikel 10 EmbG bestraft.
 
 <sup>3</sup> Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-# 3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten[^21]
+# 3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten[^22]
 
-###### Art. 7a[^22] Automatische Übernahme von Listen der natürlichen Personen, Unternehmen und Organisationen, die Gegenstand von Sanktionen sind
+###### Art. 7a[^23] Automatische Übernahme von Listen der natürlichen Personen, Unternehmen und Organisationen, die Gegenstand von Sanktionen sind
 
 Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche Personen, Unternehmen und Organisationen erlassen oder aktualisiert hat (Anhang 1), werden automatisch übernommen. Die Einträge nach Anhang 1 werden weder in der Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 
-###### Art. 8 Inkrafttreten[^23]
+###### Art. 8 Inkrafttreten[^24]
 
 Diese Verordnung tritt am 25. Mai 2009 in Kraft.
 
@@ -140,9 +140,9 @@ Anhang 1
 
 **Anmerkung**
 
-1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.[^24]
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.[^25]
 
-2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^25]
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^26]
 
 Anhang 2
 
@@ -186,9 +186,10 @@ Anhang 3
 [^17]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 anepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 [^18]: Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013 (AS 2013 1545).
 [^19]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^20]: Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013 (AS 2013 1545).
-[^21]: Fassung gemäss Ziff. I 14 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^22]: Eingefügt durch Ziff. I 17 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen (AS 2013 255). Fassung gemäss Ziff. I 14 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^23]: Eingefügt durch Ziff. I 17 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-[^24]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions 751 ( Al-Shabaab) > Sanctions List Materials.
-[^25]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
+[^20]: Die Berichtigung vom 15. März 2024 betrifft nur den italienischen Text (AS 2024 107).
+[^21]: Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013 (AS 2013 1545).
+[^22]: Fassung gemäss Ziff. I 14 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^23]: Eingefügt durch Ziff. I 17 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen (AS 2013 255). Fassung gemäss Ziff. I 14 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^24]: Eingefügt durch Ziff. I 17 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+[^25]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions 751 ( Al-Shabaab) > Sanctions List Materials.
+[^26]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
