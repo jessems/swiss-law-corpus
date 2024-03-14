@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2024-03-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20240312/fr/xml/fedlex-data-admin-ch-eli-cc-2012-394-20240312-fr-xml-2.xml"
+version: "2024-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20240315/fr/xml/fedlex-data-admin-ch-eli-cc-2012-394-20240315-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la Syrie
 
-du 8 juin 2012 (État le 12 mars 2024)
+du 8 juin 2012 (État le 15 mars 2024)
 
 Le Conseil fédéral suisse,
 
@@ -359,7 +359,7 @@ Le Secrétariat d’État aux migrations (SEM)[^30] peut accorder des dérogatio
 
 ###### Art. 19 Déclaration obligatoire
 
-<sup>1</sup> Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le coup du gel des avoirs prévu à l’art. 10, al. 1, doivent le déclarer sans délai au SECO.
+<sup>1</sup> Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le coup du gel des avoirs prévu à l’art. 10, al. 1, doivent le déclarer sans délai au SECO.[^33]
 
 <sup>2</sup> La déclaration doit mentionner le nom du bénéficiaire ainsi que la nature et la valeur des avoirs et des ressources économiques concernés.
 
@@ -371,15 +371,15 @@ Le Secrétariat d’État aux migrations (SEM)[^30] peut accorder des dérogatio
 
 <sup>3</sup> Le SECO poursuit et juge les infractions au sens des al. 1 et 2; il peut ordonner des saisies ou des confiscations.
 
-# Section 6 Publication et dispositions finales[^33]
+# Section 6 Publication et dispositions finales[^34]
 
-###### Art. 20a[^34] Publication
+###### Art. 20a[^35] Publication
 
 Le texte de l’annexe 7 n’est publié ni au Recueil officiel du droit fédéral (RO) ni au Recueil systématique du droit fédéral (RS).
 
 ###### Art. 21 Abrogation du droit en vigueur
 
-L’ordonnance du 18 mai 2011 instituant des mesures à l’encontre de la Syrie[^35] est abrogée.
+L’ordonnance du 18 mai 2011 instituant des mesures à l’encontre de la Syrie[^36] est abrogée.
 
 ###### Art. 22 Entrée en vigueur
 
@@ -391,7 +391,7 @@ Annexe 1
 
 # Biens susceptibles d’être utilisés à des fins de répression interne
 
-- 1 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^36] et dans l’annexe 3 de l’ordonnance du 3 juin 2016[^37] sur le contrôle des biens (OCB)[^38].
+- 1 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^37] et dans l’annexe 3 de l’ordonnance du 3 juin 2016[^38] sur le contrôle des biens (OCB)[^39].
 - 2
   Véhicules autres que ceux spécialement conçus pour la lutte contre l’incendie, comme suit:
   - 2.1 véhicules équipés d’un canon à eau, spécialement conçus ou modifiés à des fins anti-émeutes;
@@ -782,7 +782,7 @@ Annexe 7
 
 (art. 10, al. 1 et 17, al. 1)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^39]
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^40]
 
 Annexe 8
 
@@ -931,10 +931,11 @@ Annexe 10
 [^30]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^31]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014 (RO 2015 45).
 [^32]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^33]: Nouvelle teneur selon le ch. I 18 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013(RO 2013 255).
-[^34]: Introduit par le ch. I 18 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
-[^35]: [RO 2011 2193 4483 4515 6269, 2012 1209 2339 3257]
-[^36]: RS 514.511
-[^37]: Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^38]: RS 946.202.1. L’annexe 3 peut être consultée sur le site Internet suivant: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
-[^39]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/54 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^33]: Erratum du 15 mars 2024, ne concerne que le texte italien (RO 2024 107).
+[^34]: Nouvelle teneur selon le ch. I 18 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013(RO 2013 255).
+[^35]: Introduit par le ch. I 18 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+[^36]: [RO 2011 2193 4483 4515 6269, 2012 1209 2339 3257]
+[^37]: RS 514.511
+[^38]: Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^39]: RS 946.202.1. L’annexe 3 peut être consultée sur le site Internet suivant: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
+[^40]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/54 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.

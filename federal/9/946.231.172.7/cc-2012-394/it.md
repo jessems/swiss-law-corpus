@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2024-03-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20240312/it/xml/fedlex-data-admin-ch-eli-cc-2012-394-20240312-it-xml-2.xml"
+version: "2024-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20240315/it/xml/fedlex-data-admin-ch-eli-cc-2012-394-20240315-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della Siria
 
-dell’8 giugno 2012 (Stato 12 marzo 2024)
+dell’8 giugno 2012 (Stato 15 marzo 2024)
 
 Il Consiglio federale svizzero,
 
@@ -359,7 +359,7 @@ La Segreteria di Stato della migrazione (SEM)[^30] può concedere deroghe:
 
 ###### Art. 19 Dichiarazioni obbligatorie
 
-<sup>1</sup> Le persone fisiche e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 10 capoverso 1, sono tenute a dichiararlo senza indugio alla SECO.
+<sup>1</sup> Le persone[^33] e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 10 capoverso 1, sono tenute a dichiararlo senza indugio alla SECO.
 
 <sup>2</sup> Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati.
 
@@ -371,15 +371,15 @@ La Segreteria di Stato della migrazione (SEM)[^30] può concedere deroghe:
 
 <sup>3</sup> Le infrazioni di cui ai capoversi 1 e 2 sono perseguite e giudicate dalla SECO; essa può ordinare sequestri o confische.
 
-# Sezione 6: Pubblicazione e disposizioni finali[^33]
+# Sezione 6: Pubblicazione e disposizioni finali[^34]
 
-###### Art. 20a[^34] Pubblicazione
+###### Art. 20a[^35] Pubblicazione
 
 Il contenuto dell’allegato 7 non è pubblicato né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
 ###### Art. 21 Diritto previgente: abrogazione
 
-L’ordinanza del 18 maggio 2011[^35] che istituisce provvedimenti nei confronti della Siria è abrogata.
+L’ordinanza del 18 maggio 2011[^36] che istituisce provvedimenti nei confronti della Siria è abrogata.
 
 ###### Art. 22 Entrata in vigore
 
@@ -391,7 +391,7 @@ Allegato 1
 
 # Beni che possono essere utilizzati per la repressione interna
 
-- 1. Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^36] sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 3 giugno 2016[^37] sul controllo dei beni a duplice impiego (OBDI)[^38].
+- 1. Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^37] sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 3 giugno 2016[^38] sul controllo dei beni a duplice impiego (OBDI)[^39].
 - 2.
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
   - 2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a fini antisommossa;
@@ -782,7 +782,7 @@ Allegato 7
 
 (art. 10 cpv. 1, 17 cpv. 1)
 
-# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di entrata e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^39]
+# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di entrata e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^40]
 
 Allegato 8
 
@@ -907,10 +907,11 @@ Allegato 10
 [^30]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 [^31]: Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
 [^32]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^33]: Nuovo testo giusta il n. I 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-[^34]: Introdotto dal n. I 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-[^35]: [RU 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
-[^36]: RS 514.511
-[^37]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch> Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
-[^38]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
-[^39]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/54 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^33]: N. 12 della correzione del 15 mar. 2024 (RU 2024 107).
+[^34]: Nuovo testo giusta il n. I 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+[^35]: Introdotto dal n. I 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+[^36]: [RU 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
+[^37]: RS 514.511
+[^38]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch> Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^39]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
+[^40]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/54 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
