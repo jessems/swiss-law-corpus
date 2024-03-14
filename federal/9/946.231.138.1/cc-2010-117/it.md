@@ -4,8 +4,8 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Ordinanza del 24 febbraio 2010 che istituisce provvedimenti nei confronti della Guinea"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2010-117-20220101-it-xml-2.xml"
+version: "2024-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20240315/it/xml/fedlex-data-admin-ch-eli-cc-2010-117-20240315-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della Guinea
 
-del 24 febbraio 2010 (Stato 1° gennaio 2022)
+del 24 febbraio 2010 (Stato 15 marzo 2024)
 
 Il Consiglio federale svizzero,
 
@@ -62,27 +62,27 @@ Nella presente ordinanza s’intende per:
 
 ###### Art. 6 Dichiarazioni obbligatorie
 
-<sup>1</sup> Le persone fisiche e le istituzioni che detengono o amministrano averi, oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1, lo dichiarano senza indugio alla SECO.
+<sup>1</sup> Le persone[^7] e le istituzioni che detengono o amministrano averi, oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1, lo dichiarano senza indugio alla SECO.
 
 <sup>2</sup> Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati.
 
 ###### Art. 7 Disposizioni penali
 
-<sup>1</sup> Chiunque viola gli articoli 2 o 4 della presente ordinanza è punito conformemente all’articolo 9 LEmb.[^7]
+<sup>1</sup> Chiunque viola gli articoli 2 o 4 della presente ordinanza è punito conformemente all’articolo 9 LEmb.[^8]
 
 <sup>2</sup> Chiunque viola l’articolo 6 della presente ordinanza è punito conformemente all’articolo 10 LEmb.
 
 <sup>3</sup> Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; essa può ordinare sequestri o confische.
 
-# Sezione 3: Pubblicazione ed entrata in vigore[^8]
+# Sezione 3: Pubblicazione ed entrata in vigore[^9]
 
-###### Art. 7a[^9] Pubblicazione
+###### Art. 7a[^10] Pubblicazione
 
 Il contenuto dell’allegato 2 non è pubblicato né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
 ###### Art. 8 Diritto previgente: abrogazione
 
-L’ordinanza del 16 dicembre 2009[^10] che istituisce provvedimenti nei confronti della Guinea è abrogata.
+L’ordinanza del 16 dicembre 2009[^11] che istituisce provvedimenti nei confronti della Guinea è abrogata.
 
 ###### Art. 9 Entrata in vigore
 
@@ -94,7 +94,7 @@ Allegato 2
 
 (art. 2 e 4)
 
-# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di entrata e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^11]
+# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di entrata e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^12]
 
 [^1]: RS 946.231
 [^2]: Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° dic. 2014 (RU 2014 3709).
@@ -102,8 +102,9 @@ Allegato 2
 [^4]: La designazione dell’unità amministrativa è stata adattatain applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 [^5]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° dic. 2014 (RU 2014 3709).
 [^6]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^7]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° dic. 2014 (RU 2014 3709).
-[^8]: Nuovo testo giusta il n. I 13 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-[^9]: Introdotto dal n. I 13 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-[^10]: [RU 2009 6863]
-[^11]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
+[^7]: N. 6 della correzione del 15 mar. 2024 (RU 2024 107).
+[^8]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° dic. 2014 (RU 2014 3709).
+[^9]: Nuovo testo giusta il n. I 13 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+[^10]: Introdotto dal n. I 13 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+[^11]: [RU 2009 6863]
+[^12]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
