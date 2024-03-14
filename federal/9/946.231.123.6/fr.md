@@ -4,8 +4,8 @@ sr: "946.231.123.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/150"
 title: "Ordonnance du 14 mars 2014 instituant des mesures à l'encontre de la République centrafricaine"
 lang: "fr"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-2014-150-20230601-fr-xml-2.xml"
+version: "2024-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20240315/fr/xml/fedlex-data-admin-ch-eli-cc-2014-150-20240315-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la<br>République centrafricaine
 
-du 14 mars 2014 (État le 1<sup>er</sup> juin 2023)
+du 14 mars 2014 (État le 15 mars 2024)
 
 Le Conseil fédéral suisse,
 
@@ -121,7 +121,7 @@ Au sens de la présente ordonnance, on entend par:
 
 ###### Art. 6 Déclaration obligatoire
 
-<sup>1</sup> Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le coup du gel des avoirs prévu à l’art. 2, al. 1, doivent le déclarer sans délai au SECO.
+<sup>1</sup> Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le coup du gel des avoirs prévu à l’art. 2, al. 1, doivent le déclarer sans délai au SECO.[^17]
 
 <sup>2</sup> La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés.
 
@@ -133,9 +133,9 @@ Au sens de la présente ordonnance, on entend par:
 
 <sup>3</sup> Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut ordonner des saisies ou des confiscations.
 
-# Section 3 Reprise automatique de listes et entrée en vigueur[^17]
+# Section 3 Reprise automatique de listes et entrée en vigueur[^18]
 
-###### Art. 8[^18] Reprise automatique des listes des personnes physiques, entreprises et entités visées par les sanctions
+###### Art. 8[^19] Reprise automatique des listes des personnes physiques, entreprises et entités visées par les sanctions
 
 Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe) sont reprises automatiquement. Les inscriptions figurant en annexe ne sont publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du droit fédéral (RS).
 
@@ -151,9 +151,9 @@ Annexe
 
 **Remarque**
 
-1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies ou par son comité compétent[^19].
+1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies ou par son comité compétent[^20].
 
-2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies[^20].
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies[^21].
 
 [^1]: RS 946.231
 [^2]: Les textes des résolutions du Conseil de sécurité des Nations Unies peuvent être consultés à l’adresse suivante: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
@@ -171,7 +171,8 @@ Annexe
 [^14]: Erratum du 25 août 2020 (RO 2020 3607).
 [^15]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2014 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^16]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^17]: Nouvelle teneur selon le ch. I 8 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+[^17]: Erratum du 15 mars 2024, ne concerne que le texte italien (RO 2024 107).
 [^18]: Nouvelle teneur selon le ch. I 8 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
-[^19]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité des sanctions concernant la République centrafricaine > Matériaux relatifs à la liste de sanctions.
-[^20]: La banque de données SESAM est librement accessible Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+[^19]: Nouvelle teneur selon le ch. I 8 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+[^20]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité des sanctions concernant la République centrafricaine > Matériaux relatifs à la liste de sanctions.
+[^21]: La banque de données SESAM est librement accessible Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
