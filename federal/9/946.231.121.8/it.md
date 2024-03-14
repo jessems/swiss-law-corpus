@@ -4,8 +4,8 @@ sr: "946.231.121.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/849"
 title: "Ordinanza del 4 dicembre 2015 che istituisce provvedimenti nei confronti del Burundi"
 lang: "it"
-version: "2022-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20221104/it/xml/fedlex-data-admin-ch-eli-cc-2015-849-20221104-it-xml-4.xml"
+version: "2024-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20240315/it/xml/fedlex-data-admin-ch-eli-cc-2015-849-20240315-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti del Burundi
 
-del 4 dicembre 2015 (Stato 4 novembre 2022)
+del 4 dicembre 2015 (Stato 15 marzo 2024)
 
 Il Consiglio federale svizzero,
 
@@ -67,7 +67,7 @@ Ai sensi della presente ordinanza si intende per:
 
 ###### Art. 4 Dichiarazioni obbligatorie
 
-<sup>1</sup> Le persone fisiche e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 1 capoverso 1 sono tenute a dichiararli senza indugio alla SECO.
+<sup>1</sup> Le persone[^4] e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 1 capoverso 1 sono tenute a dichiararli senza indugio alla SECO.
 
 <sup>2</sup> Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati.
 
@@ -93,9 +93,10 @@ Allegato
 
 (art. 1 cpv. 1)
 
-# Persone fisiche, imprese e organizzazioni soggette alle sanzioni finanziarie[^4]
+# Persone fisiche, imprese e organizzazioni soggette alle sanzioni finanziarie[^5]
 
 [^1]: RS 946.231
 [^2]: Correzione del 25 ago. 2020 (RU 2020 3607).
 [^3]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^4]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/644 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^4]: N. 4 della correzione del 15 mar. 2024 (RU 2024 107).
+[^5]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/644 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
