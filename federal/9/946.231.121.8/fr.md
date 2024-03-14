@@ -4,8 +4,8 @@ sr: "946.231.121.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/849"
 title: "Ordonnance du 4 décembre 2015 instituant des mesures à l'encontre du Burundi"
 lang: "fr"
-version: "2022-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20221104/fr/xml/fedlex-data-admin-ch-eli-cc-2015-849-20221104-fr-xml-4.xml"
+version: "2024-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20240315/fr/xml/fedlex-data-admin-ch-eli-cc-2015-849-20240315-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre du Burundi
 
-du 4 décembre 2015 (État le 4 novembre 2022)
+du 4 décembre 2015 (État le 15 mars 2024)
 
 Le Conseil fédéral suisse,
 
@@ -67,7 +67,7 @@ Au sens de la présente ordonnance, on entend par:
 
 ###### Art. 4 Déclaration obligatoire
 
-<sup>1</sup> Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le coup du gel des avoirs prévu à l’art. 1, al. 1, doivent les déclarer sans délai au SECO.
+<sup>1</sup> Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le coup du gel des avoirs prévu à l’art. 1, al. 1, doivent les déclarer sans délai au SECO.[^4]
 
 <sup>2</sup> La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés.
 
@@ -93,9 +93,10 @@ Annexe
 
 (art. 1, al. 1)
 
-# Personnes physiques, entreprises et entités visées par les sanctions financières[^4]
+# Personnes physiques, entreprises et entités visées par les sanctions financières[^5]
 
 [^1]: RS 946.231
 [^2]: Erratum du 25 août 2020 (RO 2020 3607).
 [^3]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^4]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/644 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^4]: Erratum du 15 mars 2024, ne concerne que le texte italien (RO 2024 107).
+[^5]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/644 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
