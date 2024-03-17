@@ -4,8 +4,8 @@ sr: "0.632.231.422"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/609_609_609"
 title: "Revidiertes Übereinkommen vom 15. April 1994 über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/609_609_609/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1996-609_609_609-20210101-de-xml-2.xml"
+version: "2024-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/609_609_609/20240318/de/xml/fedlex-data-admin-ch-eli-cc-1996-609_609_609-20240318-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ AS **1996** 609; BBl **1994** IV 1
 
 Übersetzung
 
-Revidiertes Übereinkommen <br>über das öffentliche Beschaffungswesen**[^1]**
+Revidiertes Übereinkommen <br>über das öffentliche Beschaffungswesen[^1]
 
 Abgeschlossen in Marrakesch am 15. April 1994 <br>Von der Bundesversammlung genehmigt am 8. Dezember 1994[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 19. Dezember 1995 <br>In Kraft getreten für die Schweiz am 1. Januar 1996
 
-(Stand am 1. Januar 2021)
+(Stand am 18. März 2024)
 
 Die Parteien dieses Übereinkommens (im folgenden «die Vertragsparteien» <br>genannt),
 
@@ -910,7 +910,7 @@ Geschehen zu Marrakesch am fünfzehnten April neunzehnhundertvierundneunzig in e
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 2. Juli 2019
+Geltungsbereich am 18. März 2024
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) | Inkrafttreten |  |  |
 |---|---|---|---|---|
@@ -931,45 +931,18 @@ Geltungsbereich am 2. Juli 2019
 | Neuseeland | 12. August | 2015 | 12. August | 2015 |
 | Niederlande |  |  |  |  |
 | Aruba | 25. Oktober | 1996 | 25. Oktober | 1996 |
+| Nordmazedonien | 30. September | 2023 B | 30. Oktober | 2023 |
 | Norwegen | 7. Dezember | 1994 | 1. Januar | 1996 |
 | Schweiz | 19. Dezember | 1995 | 1. Januar | 1996 |
 | Singapur | 20. Oktober | 1997 B | 20. Oktober | 1997 |
 | Ukraine | 18. Mai | 2016 | 18. Mai | 2016 |
+| Vereinigtes Königreich | 1. Januar | 2021 B | 1. Januar | 2021 |
 | Vereinigte Staaten von Amerika | 1. Dezember | 1995 | 1. Januar | 1996 |
-| <sup>a</sup> Europäische Union in Bezug auf ihre 28 Mitgliedstaaten (mit Datum des Inkrafttretens): Belgien, Dänemark, Deutschland, Finnland, Frankreich, Griechenland, Irland, Italien, Luxemburg, Niederlande, Österreich, Portugal, Spanien, Schweden, Vereinigtes Königreich, 1. Januar 1996; Estland, Lettland, Litauen, Malta, Polen, Slowakei und Slowenien, Tschechische Republik, Ungarn, Zypern, 1. Mai 2004; Bulgarien und <br>Rumänien, 1. Januar 2007; Kroatien, 1. Juli 2013 |  |  |  |  |
-
-# Geltungsbereich des Revidierten Übereinkommens, am 1. Januar 2021[^7]
-
-| Vertragsstaaten | Inkrafttreten |  |
-|---|---|---|
-| Armenien | 6. Juni | 2015 |
-| Australien | 5. Mai | 2019 |
-| China |  |  |
-| Hongkong | 6. April | 2014 |
-| Taiwan (Chinesisches Taipei) | 6. April | 2014 |
-| Europäische Union | 6. April | 2014 |
-| Island | 6. April | 2014 |
-| Israel | 6. April | 2014 |
-| Japan | 16. April | 2014 |
-| Kanada | 6. April | 2014 |
-| Korea (Süd) | 14. Juni | 2016 |
-| Liechtenstein | 6. April | 2014 |
-| Moldau | 14. Juli | 2016 |
-| Montenegro | 15. Juli | 2015 |
-| Neuseeland | 12. August | 2015 |
-| Niederlande |  |  |
-| Aruba | 21. August | 2014 |
-| Norwegen | 6. April | 2014 |
-| Schweiz | 1. Januar | 2021 |
-| Singapur | 6. April | 2014 |
-| Ukraine | 18. Mai | 2016 |
-| Vereinigte Staaten | 6. April | 2014 |
-| Vereinigtes Königreich | 1. Januar | 2021 |
+| <sup>a</sup> Europäische Union in Bezug auf ihre 27 Mitgliedstaaten (mit Datum des Inkrafttretens): Belgien, Dänemark, Deutschland, Finnland, Frankreich, Griechenland, Irland, Italien, <br>Luxemburg, Niederlande, Österreich, Portugal, Spanien, Schweden, 1. Januar 1996; Estland, Lettland, Litauen, Malta, Polen, Slowakei und Slowenien, Tschechische Republik, Ungarn, Zypern, 1. Mai 2004; Bulgarien und Rumänien, <br>1. Januar 2007; Kroatien, 1. Juli 2013. |  |  |  |  |
 
 [^1]: Fassung des revidierten Übereinkommens gemäss Ziff. 1 des Prot. vom 30. März 2012, von der BVers genehmigt am 21. Juni 2019 und in Kraft für die Schweiz seit 1. Jan. 2021 (AS 2020 6493 6491; BBl 2017 2053).
 [^2]: Art. 1 Abs. 1 Ziff. 1 des BB vom 8. Dez. 1994 (AS 1995 2116).
-[^3]: Die Anhänge und Annexe werden in der AS nicht publiziert. Sie können im Internet unter www.wto.org/french/tratop_f/gproc_f/appendices_f.htm konsultiert werden.
+[^3]: Die Anhänge und Annexe werden in der AS nicht publiziert. Sie können im Internet unter: www.wto.org/french/tratop_f/gproc_f/appendices_f.htm konsultiert werden.
 [^4]: Im Sinne dieses Übereinkommens umfasst der Begriff «Regierung» auch die zuständigen Behörden der Europäischen Union.
 [^5]: SR 0.632.20
 [^6]: SR 0.120
-[^7]: AS 2020 6493
