@@ -4,8 +4,8 @@ sr: "0.632.231.422"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/609_609_609"
 title: "Accordo riveduto del 15 aprile 1994 sugli appalti pubblici"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/609_609_609/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1996-609_609_609-20210101-it-xml-2.xml"
+version: "2024-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/609_609_609/20240318/it/xml/fedlex-data-admin-ch-eli-cc-1996-609_609_609-20240318-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,11 @@ format: "akn"
 
 Traduzione
 
-Accordo riveduto <br>sugli appalti pubblici**[^1]**
+Accordo riveduto <br>sugli appalti pubblici[^1]
 
-Concluso a Marrakech il 15 aprile 1994
+Concluso a Marrakech il 15 aprile 1994<br>Approvato dall’Assemblea federale l’8 dicembre 1994[^2]<br>Ratificato con strumento depositato dalla Svizzera il 19 dicembre 1995<br>Entrato in vigore per la Svizzera il 1° gennaio 1996
 
-Approvato dall’Assemblea federale l’8 dicembre 1994[^2]
-
-Ratificato con strumento depositato dalla Svizzera il 19 dicembre 1995
-
-Entrato in vigore per la Svizzera il 1° gennaio 1996
-
-(Stato 1° gennaio 2021)
+(Stato 18 marzo 2024)
 
 Le Parti contraenti al presente Accordo
 
@@ -432,7 +426,7 @@ I committenti di cui all’Allegato 2 o 3 possono utilizzare come bando di gara 
 
 ## Informazioni sulle decisioni dei committenti
 
-<sup>14.</sup> I committenti comunicano senza indugio agli offerenti che chiedono di partecipare a un appalto o di essere iscritti in un elenco la sua decisione in merito alla richiesta.
+<sup>14.</sup> I committenti comunicano senza indugio agli offerenti che chiedono di partecipare a un appalto o di essere iscritti in un elenco la loro decisione in merito alla richiesta.
 
 <sup>15.</sup> Se il committente respinge la domanda di un offerente di partecipare a una gara d’appalto o di essere iscritto in un elenco, non riconosce più un offerente come qualificato o lo esclude da un elenco, ne informa senza indugio l’offerente e, su sua richiesta, gli fornisce tempestivamente una spiegazione scritta che motivi la sua decisione.
 
@@ -914,9 +908,9 @@ Fatto a Marrakech il 15 aprile millenovecentonovantaquattro, in un solo esemplar
 
 (Seguono le firme)
 
-Campo d’applicazione il 2 luglio 2019
+Campo d’applicazione il 18 marzo 2024
 
-| Stati partecipanti | Ratificazione Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratificazione <br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Armenia | 15 settembre | 2011 A | 15 settembre | 2011 |
 | Australia | 5 maggio | 2019 A | 5 maggio | 2019 |
@@ -929,51 +923,24 @@ Campo d’applicazione il 2 luglio 2019
 | Islanda | 28 aprile | 2001 A | 28 aprile | 2001 |
 | Israele | 31 dicembre | 1995 | 1° gennaio | 1996 |
 | Liechtenstein | 18 settembre | 1997 A | 18 settembre | 1997 |
+| Macedonia del Nord | 30 settembre | 2023 A | 30 ottobre | 2023 |
 | Moldova | 14 luglio | 2016 A | 14 luglio | 2016 |
 | Montenegro | 15 luglio | 2015 | 15 luglio | 2015 |
 | Norvegia | 7 dicembre | 1994 | 1° gennaio | 1996 |
 | Nuova Zelanda | 12 agosto | 2015 | 12 agosto | 2015 |
 | Paesi-Bassi |  |  |  |  |
 | Aruba | 25 ottobre | 1996 | 25 ottobre | 1996 |
+| Regno Unito | 1° gennaio | 2021 A | 1° gennaio | 2021 |
 | Singapore | 20 ottobre | 1997 A | 20 ottobre | 1997 |
 | Stati Uniti | 1° dicembre | 1995 | 1° gennaio | 1996 |
 | Svizzera | 19 dicembre | 1995 | 1° gennaio | 1996 |
 | Ucraina | 18 maggio | 2016 | 18 maggio | 2016 |
 | Unione europea <sup>a</sup> | 30 dicembre | 1994 | 1° gennaio | 1996 |
-| <sup>a</sup>Unione europea concernente i suoi ventotto stati membri (con la data d’entrata in vigore): Austria, Belgio, Danimarca, Germania, Grecia, Finlandia, Francia, Irlanda, Italia, Lussemburgo, Paesi Bassi, Portogallo, Spagna, Svezia, Regno Unito, 1° gen. 1996; Cipro, Repubblica ceca, Estonia, Ungheria, Lettonia, Lituania, Malta, Polonia, Slovacchia, Slovenia, 1° mag. 2004; Bulgaria e Romania, 1° gen. 2007; Croazia, 1° lug. 2013. |  |  |  |  |
-
-# Campo d’applicazione dell’Accordo riveduto del 1° gennaio 2021[^7]
-
-| Stati parte | Entrata in vigore |  |
-|---|---|---|
-| Armenia | 6 giugno | 2015 |
-| Australia | 5 maggio | 2019 |
-| Canada | 6 aprile | 2014 |
-| Cina |  |  |
-| Hong Kong | 6 aprile | 2014 |
-| Taïwan (Taipei cinese) | 6 aprile | 2014 |
-| Corea (Sud) | 14 giugno | 2016 |
-| Giappone | 16 aprile | 2014 |
-| Islanda | 6 aprile | 2014 |
-| Israele | 6 aprile | 2014 |
-| Liechtenstein | 6 aprile | 2014 |
-| Moldova | 14 luglio | 2016 |
-| Montenegro | 15 luglio | 2015 |
-| Norvegia | 6 aprile | 2014 |
-| Nuova Zelanda | 12 agosto | 2015 |
-| Paesi Bassi |  |  |
-| Aruba | 21 agosto | 2014 |
-| Regno Unito | 1° gennaio | 2021 |
-| Singapore | 6 aprile | 2014 |
-| Stati Uniti | 6 aprile | 2014 |
-| Svizzera | 1° gennaio | 2021 |
-| Ucraina | 18 maggio | 2016 |
-| Unione europea | 6 aprile | 2014 |
+| <sup>a</sup> Unione europea concernente i suoi ventisette stati membri (con la data d’entrata in vigore): Austria, Belgio, Danimarca, Germania, Grecia, Finlandia, Francia, Irlanda, Italia, Lussemburgo, Paesi Bassi, Portogallo, Spagna, Svezia, 1° gen. 1996; Cipro, Repubblica ceca, Estonia, Ungheria, Lettonia, Lituania, Malta, Polonia, Slovacchia, Slovenia, <br>1° mag. 2004; Bulgaria e Romania, 1° gen. 2007; Croazia, 1° lug. 2013. |  |  |  |  |
 
 [^1]: RU 1996 609; FF 1994 IV 1 Nuovo testo dell’Acc. riveduto giusta il n. 1 del Prot. del 30 mar. 2012, approvato dall’AF il 21 giu. 2019, in vigore per la Svizzera dal 1° gen. 2021 (RU 2020 6493 6491; FF 2017 1787).
-[^2]: Art. 1 cpv. 1 n. del DF dell’8 dic. 1994 (RU 1995 2116).
-[^3]: Le appendici e gli all. non sono pubblicati nella RU. Possono essere consultati su Internet all’indirizzo www.wto.org/french/tratop_f/gproc_f/appendices_f.htm
+[^2]: Art. 1 cpv. 1 n. 1 del DF dell’8 dic. 1994 (RU 1995 2116).
+[^3]: Le appendici e gli all. non sono pubblicati nella RU. Possono essere consultati su Internet all’indirizzo: www.wto.org/french/tratop_f/gproc_f/appendices_f.htm
 [^4]: Ai fini del presente Accordo, il termine «Governo» comprende anche le autorità competenti dell’Unione europea
 [^5]: RS 0.632.20
 [^6]: RS 0.120
-[^7]: RU 2020 6493

@@ -4,8 +4,8 @@ sr: "0.632.231.422"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/609_609_609"
 title: "Accord révisé du 15 avril 1994 sur les marchés publics"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/609_609_609/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-609_609_609-20210101-fr-xml-2.xml"
+version: "2024-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/609_609_609/20240318/fr/xml/fedlex-data-admin-ch-eli-cc-1996-609_609_609-20240318-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -15,17 +15,11 @@ format: "akn"
 
 Texte original
 
-Accord révisé<br>sur les marchés publics**<sup>[^1]</sup>**
+Accord révisé<br>sur les marchés publics<sup>[^1]</sup>
 
-Conclu à Marrakech le 15 avril 1994
+Conclu à Marrakech le 15 avril 1994<br>Approuvé par l’Assemblée fédérale le 8 décembre 1994[^2]<br>Instrument de ratification déposé par la Suisse le 19 décembre 1995<br>Entré en vigueur pour la Suisse le 1<sup>er</sup> janvier 1996
 
-Approuvé par l’Assemblée fédérale le 8 décembre 1994[^2]
-
-Instrument de ratification déposé par la Suisse le 19 décembre 1995
-
-Entré en vigueur pour la Suisse le 1<sup>er</sup> janvier 1996
-
-(Etat le 1<sup>er</sup> janvier 2021)
+(État le 18 mars 2024)
 
 *Préambule*
 
@@ -912,7 +906,7 @@ Les Parties pourront amender le présent Accord. Une décision visant à adopter
 
 <sup>18.</sup> Le présent Accord sera enregistré conformément aux dispositions de l’art. 102 de la Charte des Nations Unies[^6].
 
-Champ d’application de l’accord le 2 juillet 2019
+Champ d’application de l’accord le 18 mars 2024
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -923,50 +917,24 @@ Champ d’application de l’accord le 2 juillet 2019
 | Hong Kong | 19 juin | 1997 A | 19 juin | 1997 |
 | Taïwan (Taipei chinois) | 15 juillet | 2009 | 15 juillet | 2009 |
 | Corée (Sud) | 22 décembre | 1995 | 1<sup>er</sup> janvier | 1996 |
-| états-Unis | 1<sup>er</sup> décembre | 1995 | 1<sup>er</sup> janvier | 1996 |
+| États-Unis | 1<sup>er</sup> décembre | 1995 | 1<sup>er</sup> janvier | 1996 |
 | Islande | 28 avril | 2001 A | 28 avril | 2001 |
 | Israël | 31 décembre | 1995 | 1<sup>er</sup> janvier | 1996 |
 | Japon | 5 décembre | 1995 | 1<sup>er</sup> janvier | 1996 |
 | Liechtenstein | 18 septembre | 1997 A | 18 septembre | 1997 |
+| Macédoine du Nord | 30 septembre | 2023 A | 30 octobre | 2023 |
 | Moldova | 14 juillet | 2016 A | 14 juillet | 2016 |
 | Monténégro | 15 juillet | 2015 | 15 juillet | 2015 |
 | Norvège | 7 décembre | 1994 | 1<sup>er</sup> janvier | 1996 |
 | Nouvelle-Zélande | 12 août | 2015 | 12 août | 2015 |
 | Pays-Bas |  |  |  |  |
 | Aruba | 25 octobre | 1996 | 25 octobre | 1996 |
+| Royaume-Uni | 1<sup>er</sup> janvier | 2021 A | 1<sup>er</sup> janvier | 2021 |
 | Singapour | 20 octobre | 1997 A | 20 octobre | 1997 |
 | Suisse | 19 décembre | 1995 | 1<sup>er</sup> janvier | 1996 |
-| Union européenne <sup>a</sup> | 30 décembre | 1994 | 1<sup>er</sup> janvier | 1996 |
 | Ukraine | 18 mai | 2016 | 18 mai | 2016 |
-| <sup>a</sup>Union européenne en ce qui concerne ses 28 États parties (avec date d’entrée en vigueur): Allemagne, Autriche, Belgique, Danemark, Espagne, Finlande, France, Grèce, Irlande, Italie, Luxembourg, Pays-Bas, Portugal, Suède, Royaume-Uni, 1<sup>er</sup> janvier 1996; Chypre, Estonie, Hongrie, Lettonie, Lituanie, Malte, Pologne, République tchèque, Slovaquie, Slovénie, 1<sup>er</sup> mai 2004; Bulgarie et Roumanie, 1<sup>er</sup> janvier 2007; Croatie, 1<sup>er</sup> juillet 2013. |  |  |  |  |
-
-# Champ d’application de l’accord révisé du 1<sup>er</sup> janvier 2021[^7]
-
-| États parties | Entrée en vigueur |  |
-|---|---|---|
-| Arménie | 6 juin | 2015 |
-| Australie | 5 mai | 2019 |
-| Canada | 6 avril | 2014 |
-| Chine |  |  |
-| Hong Kong | 6 avril | 2014 |
-| Taïwan (Taipei chinois) | 6 avril | 2014 |
-| Corée (Sud) | 14 juin | 2016 |
-| États-Unis | 6 avril | 2014 |
-| Islande | 6 avril | 2014 |
-| Israël | 6 avril | 2014 |
-| Japon | 16 avril | 2014 |
-| Liechtenstein | 6 avril | 2014 |
-| Moldova | 14 juillet | 2016 |
-| Monténégro | 15 juillet | 2015 |
-| Norvège | 6 avril | 2014 |
-| Nouvelle-Zélande | 12 août | 2015 |
-| Pays-Bas |  |  |
-| Aruba | 21 août | 2014 |
-| Royaume-Uni | 1<sup>er</sup> janvier | 2021 |
-| Singapour | 6 avril | 2014 |
-| Suisse | 1<sup>er</sup> janvier | 2021 |
-| Ukraine | 18 mai | 2016 |
-| Union européenne | 6 avril | 2014 |
+| Union européenne <sup>a</sup> | 30 décembre | 1994 | 1<sup>er</sup> janvier | 1996 |
+| <sup>a</sup> Union européenne en ce qui concerne ses 27 États parties (avec date d’entrée en vigueur): Allemagne, Autriche, Belgique, Danemark, Espagne, Finlande, France, Grèce, Irlande, Italie, Luxembourg, Pays-Bas, Portugal, Suède, 1<sup>er</sup> janvier 1996; Chypre, Estonie, Hongrie, Lettonie, Lituanie, Malte, Pologne, République tchèque, Slovaquie, Slovénie, 1<sup>er</sup> mai 2004; Bulgarie et Roumanie, 1<sup>er</sup> janvier 2007; Croatie, 1<sup>er</sup> juillet 2013. |  |  |  |  |
 
 [^1]: Nouvelle teneur de l’Ac. selon le ch. 1 du Prot. du 30 mars 2012 portant amendement de l’Accord sur les marchés publics, approuvé par l’Ass. féd. le 21 juin 2019 et en vigueur pour la Suisse depuis le 1er janv. 2021 (RO 2020 6493 6491; FF 2017 1899).
 [^2]: Art. 1 al. 1 ch. 1 de l’AF du 8 déc. 1994 (RO 1995 2116).
@@ -974,4 +942,3 @@ Champ d’application de l’accord le 2 juillet 2019
 [^4]: Aux fins du présent Accord, le terme «gouvernement» est réputé comprendre les autorités compétentes de l’Union européenne.
 [^5]: RS 0.632.20
 [^6]: RS 0.120
-[^7]: RO 2020 6493
