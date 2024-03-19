@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 15 octobre 2016"
 lang: "fr"
-version: "2024-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20240223/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20240223-fr-xml-2.xml"
+version: "2024-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20240320/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20240320-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,13 +15,13 @@ RO **2018**5421
 
 Amendement au Protocole de Montréal<br>relatif à des substances qui appauvrissent<br>la couche d’ozone
 
-Adopté à la 28<sup>ème</sup> Réunion des Parties à Kigali le 15 octobre 2016
+Adopté à la 28<sup>e</sup> Réunion des Parties à Kigali le 15 octobre 2016
 
 Instrument de ratification déposé par la Suisse le 7 novembre 2018
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> janvier 2019
 
-(État le 23 février 2024)
+(État le 20 mars 2024)
 
 Texte original
 
@@ -319,9 +319,9 @@ Toute Partie peut, à tout moment avant l’entrée en vigueur du présent Amend
 
 (Suivent les signatures)
 
-Champ d’application le 23 février 2024
+Champ d’application le 20 mars 2024
 
-| états parties | Ratification <br>Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification <br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 1<sup>er</sup> août | 2019 | 30 octobre | 2019 |
 | Albanie* | 18 janvier | 2019 | 18 avril | 2019 |
@@ -365,6 +365,7 @@ Champ d’application le 23 février 2024
 | Croatie | 6 décembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Cuba | 20 juin | 2019 | 18 septembre | 2019 |
 | Danemark <sup>a</sup> | 6 décembre | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Djibouti | 8 mars | 2024 | 6 juin | 2024 |
 | Égypte | 22 août | 2023 | 20 novembre | 2023 |
 | El Salvador | 13 septembre | 2021 | 12 décembre | 2021 |
 | équateur | 22 janvier | 2018 | 1<sup>er</sup> janvier | 2019 |
@@ -384,6 +385,7 @@ Champ d’application le 23 février 2024
 | Grèce* | 5 octobre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Grenade | 29 mai | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Guatemala | 11 janvier | 2024 | 10 avril | 2024 |
+| Guinée | 5 décembre | 2019 | 4 mars | 2020 |
 | Guinée-Bissau | 22 octobre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Honduras | 28 janvier | 2019 | 28 avril | 2019 |
 | Hongrie | 14 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
@@ -459,6 +461,7 @@ Champ d’application le 23 février 2024
 | Singapour | 1<sup>er</sup> juin | 2022 | 30 août | 2022 |
 | Slovaquie | 16 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Slovénie | 7 décembre | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Somalie | 27 novembre | 2019 | 25 février | 2020 |
 | Sri Lanka | 28 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Suède | 17 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Suisse | 7 novembre | 2018 | 1<sup>er</sup> janvier | 2019 |

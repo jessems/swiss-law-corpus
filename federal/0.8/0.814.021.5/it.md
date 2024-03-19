@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 15 ottobre 2016"
 lang: "it"
-version: "2024-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20240223/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20240223-it-xml-2.xml"
+version: "2024-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20240320/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20240320-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Emendamento al Protocollo di Montreal<br>sulle sostanze che impoveriscono lo str
 
 Adottato dalla 28<sup>a</sup> riunione delle Parti a Kigali il 15 ottobre 2016<br>Ratificato con strumento depositato dalla Svizzera il 7 novembre 2018<br>Entrato in vigore per la Svizzera il 1° gennaio 2019
 
-(Stato 23 febbraio 2024)
+(Stato 20 marzo 2024)
 
 Traduzione
 
@@ -316,7 +316,7 @@ Ogni Parte può, in qualsiasi momento prima che il presente emendamento entri in
 
 (Seguono le firme)
 
-Campo d’applicazione il 23 febbraio 2024
+Campo d’applicazione il 20 marzo 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -379,10 +379,12 @@ Campo d’applicazione il 23 febbraio 2024
 | Germania** | 14 novembre | 2017 | 1° gennaio | 2019 |
 | Ghana | 2 agosto | 2019 | 31 ottobre | 2019 |
 | Giappone | 18 dicembre | 2018 | 1° gennaio | 2019 |
+| Gibuti | 8 marzo | 2024 | 6 giugno | 2024 |
 | Giordania | 16 ottobre | 2019 | 14 gennaio | 2020 |
 | Grecia* | 5 ottobre | 2018 | 1° gennaio | 2019 |
 | Grenada | 29 maggio | 2018 | 1° gennaio | 2019 |
 | Guatemala | 11 gennaio | 2024 | 10 aprile | 2024 |
+| Guinea | 5 dicembre | 2019 | 4 marzo | 2020 |
 | Guinea-Bissau | 22 ottobre | 2018 | 1° gennaio | 2019 |
 | Honduras | 28 gennaio | 2019 | 28 aprile | 2019 |
 | India | 27 settembre | 2021 | 26 dicembre | 2021 |
@@ -453,6 +455,7 @@ Campo d’applicazione il 23 febbraio 2024
 | Siria | 5 aprile | 2021 | 4 luglio | 2021 |
 | Slovacchia | 16 novembre | 2017 | 1° gennaio | 2019 |
 | Slovenia | 7 dicembre | 2018 | 1° gennaio | 2019 |
+| Somalia | 27 novembre | 2019 | 25 febbraio | 2020 |
 | Spagna | 9 giugno | 2023 | 7 settembre | 2023 |
 | Sri Lanka | 28 settembre | 2018 | 1° gennaio | 2019 |
 | Stati Uniti | 31 ottobre | 2022 | 29 gennaio | 2023 |
@@ -477,7 +480,7 @@ Campo d’applicazione il 23 febbraio 2024
 | Vietnam | 27 settembre | 2019 | 26 dicembre | 2019 |
 | Zambia | 15 marzo | 2021 | 13 giugno | 2021 |
 | Zimbabwe | 18 ottobre | 2022 | 16 gennaio | 2023 |
-| * Riserve e dichiarazioni.** Obiezioni.Le Riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi in francese ed in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.<sup>a</sup> L’Emendamento al Prot. di Montreal non si applica alla Groenlandia.<sup>b</sup> L’Emendamento al Prot. di Montreal non si applica a Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi in francese ed in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.<sup>a</sup> L’Emendamento al Prot. di Montreal non si applica alla Groenlandia.<sup>b</sup> L’Emendamento al Prot. di Montreal non si applica a Tokelau. |  |  |  |  |
 
 [^1]: RS 0.814.021
 [^2]: RS 0.814.021.4

@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 15. Oktober 2016"
 lang: "de"
-version: "2024-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20240223/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20240223-de-xml-2.xml"
+version: "2024-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20240320/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20240320-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 7. November 2018
 
 In Kraft getreten für die Schweiz am 1. Januar 2019
 
-(Stand am 23. Februar 2024)
+(Stand am 20. März 2024)
 
 Übersetzung
 
@@ -318,7 +318,7 @@ Jede Vertragspartei kann jederzeit vor Inkrafttreten dieser Änderung für sie e
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 23. Februar 2024
+Geltungsbereich am 20. März 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten <br> |  |
 |---|---|---|---|---|
@@ -353,6 +353,7 @@ Geltungsbereich am 23. Februar 2024
 | Dänemark <sup>a</sup> | 6. Dezember | 2018 | 1. Januar | 2019 |
 | Deutschland** | 14. November | 2017 | 1. Januar | 2019 |
 | Dominikanische Republik | 14. April | 2021 | 13. Juli | 2021 |
+| Dschibuti | 8. März | 2024 | 6. Juni | 2024 |
 | Ecuador | 22. Januar | 2018 | 1. Januar | 2019 |
 | El Salvador | 13. September | 2021 | 12. Dezember | 2021 |
 | Eritrea | 7. Februar | 2023 | 8. Mai | 2023 |
@@ -369,6 +370,7 @@ Geltungsbereich am 23. Februar 2024
 | Grenada | 29. Mai | 2018 | 1. Januar | 2019 |
 | Griechenland* | 5. Oktober | 2018 | 1. Januar | 2019 |
 | Guatemala | 11. Januar | 2024 | 10. April | 2024 |
+| Guinea | 5. Dezember | 2019 | 4. März | 2020 |
 | Guinea-Bissau | 22. Oktober | 2018 | 1. Januar | 2019 |
 | Heiliger Stuhl* | 17. Juni | 2020 B | 15. September | 2020 |
 | Honduras | 28. Januar | 2019 | 28. April | 2019 |
@@ -451,6 +453,7 @@ Geltungsbereich am 23. Februar 2024
 | Singapur | 1. Juni | 2022 | 30. August | 2022 |
 | Slowakei | 16. November | 2017 | 1. Januar | 2019 |
 | Slowenien | 7. Dezember | 2018 | 1. Januar | 2019 |
+| Somalia | 27. November | 2019 | 25. Februar | 2020 |
 | Spanien | 9. Juni | 2023 | 7. September | 2023 |
 | Sri Lanka | 28. September | 2018 | 1. Januar | 2019 |
 | St. Lucia | 2. November | 2021 | 31. Januar | 2022 |
