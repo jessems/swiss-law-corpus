@@ -4,14 +4,14 @@ sr: "0.814.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/610"
 title: "Übereinkommen vom 25. Februar 1991 über die Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen (Übereinkommen von Espoo) (mit Anhängen)"
 lang: "de"
-version: "2017-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20171023/de/xml/fedlex-data-admin-ch-eli-cc-2003-610-20171023-de-xml-2.xml"
+version: "2024-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20240321/de/xml/fedlex-data-admin-ch-eli-cc-2003-610-20240321-de-xml-3.xml"
 format: "akn"
 ---
 
 0.814.06
 
-AS **2003**4093; BBl **1995** IV 397
+<sup></sup>AS **2003** 4093
 
 Übersetzung
 
@@ -23,7 +23,7 @@ Abgeschlossen in Espoo am 25. Februar 1991 <br>Von der Bundesversammlung genehmi
 
 In Kraft getreten für die Schweiz am 10. September 1997
 
-(Stand am 23. Oktober 2017)
+(Stand am 21. März 2024)
 
 Die Parteien dieses Übereinkommens,
 
@@ -500,10 +500,10 @@ Geltungsbereich am 14. Januar 2016
 | Litauen | 11. Januar | 2001 B | 11. April | 2001 |
 | Luxemburg** | 29. August | 1995 | 10. September | 1997 |
 | Malta | 20. Oktober | 2010 B | 18. Januar | 2011 |
-| Mazedonien | 31. August | 1999 | 29. November | 1999 |
 | Moldau | 4. Januar | 1994 B | 10. September | 1997 |
 | Montenegro | 9. Juli | 2009 B | 7. Oktober | 2009 |
 | Niederlande* <sup>a</sup> | 28. Februar | 1995 | 10. September | 1997 |
+| Nordmazedonien | 31. August | 1999 | 29. November | 1999 |
 | Norwegen** | 23. Juni | 1993 | 10. September | 1997 |
 | Österreich* | 27. Juli | 1994 | 10. September | 1997 |
 | Polen | 12. Juni | 1997 | 10. September | 1997 |
@@ -524,47 +524,62 @@ Geltungsbereich am 14. Januar 2016
 | Insel Man | 10. Oktober | 1997 | 8. Januar | 1998 |
 | Jersey | 10. Oktober | 1997 | 8. Januar | 1998 |
 | Zypern | 20. Juli | 2000 B | 20. Juli | 2000 |
-| * Vorbehalte und Erklärungen.** Einwendungen. <br>Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die Originaltexte können unter: http://treaties.un.org/ eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup>Für das Königreich in Europa.<sup>b</sup>28. Mai 1993: Nachfolge zur Unterzeichnung der Tschechoslowakei vom 30. Aug. 1991.<sup>c</sup>30. Sept. 1993: Nachfolge zur Unterzeichnung der Tschechoslowakei vom 30. Aug. 1991. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen. <br>Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die Originaltexte können unter: http://treaties.un.org/ eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Für das Königreich in Europa.<sup>b</sup> 28. Mai 1993: Nachfolge zur Unterzeichnung der Tschechoslowakei vom 30. Aug. 1991.<sup>c</sup> 30. Sept. 1993: Nachfolge zur Unterzeichnung der Tschechoslowakei vom 30. Aug. 1991. |  |  |  |  |
 
 Geltungsbereich der Änderungen durch Beschluss II/14 vom
 
-27. Febr. 2001 am 17. September 2014
+27. Febr. 2001 am 21. März 2024
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 12. Mai | 2006 | 26. August | 2014 |
+| Aserbaidschan | 10. September | 2019 | 9. Dezember | 2019 |
 | Belarus | 23. März | 2011 | 26. August | 2014 |
 | Bulgarien | 25. Januar | 2007 | 26. August | 2014 |
+| Dänemark <sup>a</sup> | 25. Juli | 2017 | 23. Oktober | 2017 |
 | Deutschland | 8. August | 2002 | 26. August | 2014 |
 | Estland | 12. April | 2010 | 26. August | 2014 |
 | Europäische Union | 18. Januar | 2008 | 26. August | 2014 |
 | Finnland | 19. Februar | 2014 | 26. August | 2014 |
+| Frankreich | 16. Januar | 2024 | 15. April | 2024 |
+| Griechenland | 2. November | 2018 | 31. Januar | 2019 |
+| Irland | 20. Januar | 2023 | 20. April | 2023 |
+| Italien | 18. Juli | 2016 | 16. Oktober | 2016 |
+| Kanada | 26. April | 2018 | 25. Juli | 2018 |
 | Kroatien | 11. Februar | 2009 | 26. August | 2014 |
+| Lettland | 23. März | 2016 | 21. Juni | 2016 |
+| Liechtenstein | 12. Mai | 2015 | 10. August | 2015 |
 | Litauen | 22. März | 2011 | 26. August | 2014 |
 | Luxemburg | 5. Mai | 2003 | 26. August | 2014 |
 | Malta | 28. Mai | 2014 | 26. August | 2014 |
+| Moldau | 15. März | 2016 | 13. Juni | 2016 |
 | Montenegro | 9. Juli | 2009 | 26. August | 2014 |
-| Niederlande <sup>a</sup> | 14. April | 2009 | 26. August | 2014 |
+| Niederlande <sup>b</sup> | 14. April | 2009 | 26. August | 2014 |
 | Norwegen | 24. Februar | 2010 | 26. August | 2014 |
 | Österreich | 14. September | 2006 | 26. August | 2014 |
 | Polen | 20. Juli | 2004 | 26. August | 2014 |
+| Portugal | 22. Mai | 2015 | 20. August | 2015 |
 | Rumänien | 16. November | 2006 | 26. August | 2014 |
 | Schweden | 30. März | 2006 | 26. August | 2014 |
 | Schweiz | 16. Juni | 2010 | 26. August | 2014 |
+| Serbien | 21. März | 2016 | 19. Juni | 2016 |
 | Slowakei | 29. Mai | 2008 | 26. August | 2014 |
 | Slowenien | 25. März | 2014 | 26. August | 2014 |
 | Spanien | 16. Juli | 2008 | 26. August | 2014 |
 | Tschechische Republik | 18. April | 2007 | 26. August | 2014 |
+| Ukraine | 15. Dezember | 2022 | 15. März | 2023 |
 | Ungarn | 29. Mai | 2009 | 26. August | 2014 |
-| <sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
+| Zypern | 15. Februar | 2017 | 16. Mai | 2017 |
+| <sup>a</sup> Die Änderung gilt nicht für die Färöer und Grönland.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Geltungsbereich der Änderungen durch Beschluss III/7 vom
 
-4. Juni 2004 am 17. Oktober 2017
+4. Juni 2004 am 21. März 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 12. Mai | 2006 | 23. Oktober | 2017 |
+| Aserbaidschan | 10. September | 2019 | 9. Dezember | 2019 |
 | Bulgarien | 25. Januar | 2007 | 23. Oktober | 2017 |
 | Deutschland | 22. Februar | 2007 | 23. Oktober | 2017 |
 | Dänemark<sup>a</sup> | 25. Juli | 2017 | 23. Oktober | 2017 |
@@ -572,13 +587,16 @@ Geltungsbereich der Änderungen durch Beschluss III/7 vom
 | Europäische Union | 18. Januar | 2008 | 23. Oktober | 2017 |
 | Finnland | 19. Februar | 2014 | 23. Oktober | 2017 |
 | Frankreich | 22. November | 2011 | 23. Oktober | 2017 |
+| Griechenland | 2. November | 2018 | 31. Januar | 2019 |
 | Italien | 18. Juli | 2016 | 23. Oktober | 2017 |
+| Kanada | 26. April | 2018 | 25. Juli | 2018 |
 | Kroatien | 11. Februar | 2009 | 23. Oktober | 2017 |
 | Lettland | 23. März | 2016 | 23. Oktober | 2017 |
 | Liechtenstein | 12. Mai | 2015 | 23. Oktober | 2017 |
 | Litauen | 22. März | 2011 | 23. Oktober | 2017 |
 | Luxemburg | 4. Mai | 2007 | 23. Oktober | 2017 |
 | Malta | 28. Mai | 2014 | 23. Oktober | 2017 |
+| Moldau | 10. Dezember | 2018 | 10. März | 2019 |
 | Montenegro | 9. Juli | 2009 | 23. Oktober | 2017 |
 | Niederlande | 14. April | 2009 | 23. Oktober | 2017 |
 | Norwegen | 24. Februar | 2010 | 23. Oktober | 2017 |
@@ -593,6 +611,7 @@ Geltungsbereich der Änderungen durch Beschluss III/7 vom
 | Slowenien | 25. März | 2014 | 23. Oktober | 2017 |
 | Spanien | 6. April | 2009 | 23. Oktober | 2017 |
 | Tschechische Republik | 18. April | 2007 | 23. Oktober | 2017 |
+| Ukraine | 15. Dezember | 2022 | 15. März | 2023 |
 | Ungarn | 29. Mai | 2009 | 23. Oktober | 2017 |
 | Zypern | 15. Februar | 2017 | 23. Oktober | 2017 |
 | <sup>a</sup> Die Zweite Änderung gilt nicht für die Färöer und Grönland. |  |  |  |  |

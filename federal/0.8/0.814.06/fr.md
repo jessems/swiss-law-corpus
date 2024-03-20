@@ -4,8 +4,8 @@ sr: "0.814.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/610"
 title: "Convention du 25 février 1991 sur l'évaluation de l'impact sur l'environnement dans un contexte transfrontière (Convention d'Espoo) (avec appendices)"
 lang: "fr"
-version: "2017-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20171023/fr/xml/fedlex-data-admin-ch-eli-cc-2003-610-20171023-fr-xml-2.xml"
+version: "2024-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20240321/fr/xml/fedlex-data-admin-ch-eli-cc-2003-610-20240321-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Instrument de ratification déposé par la Suisse le 16 septembre 1996
 
 Entrée en vigueur pour la Suisse le 10 septembre 1997
 
-(Etat le 23 octobre 2017)
+(État le 21 mars 2024)
 
 Les Parties à la présente Convention,
 
@@ -526,53 +526,70 @@ Champ d’application le 14 janvier 2016
 | Suisse | 16 septembre | 1996 A | 10 septembre | 1997 |
 | [tab]Union européenne* | 24 juin | 1997 | 10 septembre | 1997 |
 | Ukraine | 20 juillet | 1999 | 18 octobre | 1999 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de la Commission économique des Nations Unies pour l’Europe (UNECE): www.unece.org/env/eia/welcome.html ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Pour le Royaume en Europe.b 30 septembre 1993: succession à la signature de la Tchécoslovaquie qui avait signé<br>la Convention le 30 août 1991.<sup>c</sup>28 mai 1993: succession à la signature de la Tchécoslovaquie qui avait signé<br>la Convention le 30 août 1991. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de la Commission économique des Nations Unies pour l’Europe (UNECE): www.unece.org/env/eia/welcome.html ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe.b 30 septembre 1993: succession à la signature de la Tchécoslovaquie qui avait signé<br>la Convention le 30 août 1991.<sup>c</sup> 28 mai 1993: succession à la signature de la Tchécoslovaquie qui avait signé<br>la Convention le 30 août 1991. |  |  |  |  |
 
-Champ d’application de l’amendement selon la décision II/14 du 27 fév. 2001 le 17 septembre 2014
+Champ d’application de l’amendement selon la décision II/14 du 27 fév. 2001 le 21 mars 2024
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 12 mai | 2006 | 26 août | 2014 |
 | Allemagne | 8 août | 2002 | 26 août | 2014 |
 | Autriche | 14 septembre | 2006 | 26 août | 2014 |
-| Bulgarie | 25 janvier | 2007 | 26 août | 2014 |
+| Azerbaïdjan | 10 septembre | 2019 | 9 décembre | 2019 |
 | Bélarus | 23 mars | 2011 | 26 août | 2014 |
+| Bulgarie | 25 janvier | 2007 | 26 août | 2014 |
+| Canada | 26 avril | 2018 | 25 juillet | 2018 |
+| Chypre | 15 février | 2017 | 16 mai | 2017 |
 | Croatie | 11 février | 2009 | 26 août | 2014 |
+| Danemark <sup>a</sup> | 25 juillet | 2017 | 23 octobre | 2017 |
 | Espagne | 16 juillet | 2008 | 26 août | 2014 |
 | Estonie | 12 avril | 2010 | 26 août | 2014 |
 | Finlande | 19 février | 2014 | 26 août | 2014 |
+| France | 16 janvier | 2024 | 15 avril | 2024 |
+| Grèce | 2 novembre | 2018 | 31 janvier | 2019 |
 | Hongrie | 29 mai | 2009 | 26 août | 2014 |
+| Irlande | 20 janvier | 2023 | 20 avril | 2023 |
+| Italie | 18 juillet | 2016 | 16 octobre | 2016 |
+| Lettonie | 23 mars | 2016 | 21 juin | 2016 |
+| Liechtenstein | 12 mai | 2015 | 10 août | 2015 |
 | Lituanie | 22 mars | 2011 | 26 août | 2014 |
 | Luxembourg | 5 mai | 2003 | 26 août | 2014 |
 | Malte | 28 mai | 2014 | 26 août | 2014 |
+| Moldova | 15 mars | 2016 | 13 juin | 2016 |
 | Monténégro | 9 juillet | 2009 | 26 août | 2014 |
 | Norvège | 24 février | 2010 | 26 août | 2014 |
-| Pays-Bas<sup>a</sup> | 14 avril | 2009 | 26 août | 2014 |
+| Pays-Bas <sup>b</sup> | 14 avril | 2009 | 26 août | 2014 |
 | Pologne | 20 juillet | 2004 | 26 août | 2014 |
-| Roumanie | 16 novembre | 2006 | 26 août | 2014 |
+| Portugal | 22 mai | 2015 | 20 août | 2015 |
 | République tchèque | 18 avril | 2007 | 26 août | 2014 |
+| Roumanie | 16 novembre | 2006 | 26 août | 2014 |
+| Serbie | 21 mars | 2016 | 19 juin | 2016 |
 | Slovaquie | 29 mai | 2008 | 26 août | 2014 |
 | Slovénie | 25 mars | 2014 | 26 août | 2014 |
-| Suisse | 16 juin | 2010 | 26 août | 2014 |
 | Suède | 30 mars | 2006 | 26 août | 2014 |
+| Suisse | 16 juin | 2010 | 26 août | 2014 |
+| Ukraine | 15 décembre | 2022 | 15 mars | 2023 |
 | Union européenne | 18 janvier | 2008 | 26 août | 2014 |
-| <sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
+| <sup>a</sup> L’Amendement ne s’applique pas aux îles Féroé et au Groenland. <sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
-Champ d’application de l’amendement selon la décision III/7 du 4 juin 2004 le 17 octobre 2017
+Champ d’application de l’amendement selon la décision III/7 du 4 juin 2004 le 21 mars 2024
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 12 mai | 2006 | 23 octobre | 2017 |
 | Allemagne | 22 février | 2017 | 23 octobre | 2017 |
 | Autriche | 14 septembre | 2006 | 23 octobre | 2017 |
+| Azerbaïdjan | 10 septembre | 2019 | 9 décembre | 2019 |
 | Bulgarie | 25 janvier | 2007 | 23 octobre | 2017 |
+| Canada | 26 avril | 2018 | 25 juillet | 2018 |
 | Chypre | 15 février | 2017 | 23 octobre | 2017 |
 | Croatie | 11 février | 2009 | 23 octobre | 2017 |
-| Danemark<sup>a</sup> | 25 juillet | 2017 | 23 octobre | 2017 |
+| Danemark <sup>a</sup> | 25 juillet | 2017 | 23 octobre | 2017 |
 | Espagne | 6 avril | 2009 | 23 octobre | 2017 |
 | Estonie | 12 avril | 2010 | 23 octobre | 2017 |
 | Finlande | 19 février | 2014 | 23 octobre | 2017 |
 | France | 22 novembre | 2011 | 23 octobre | 2017 |
+| Grèce | 2 novembre | 2018 | 31 janvier | 2019 |
 | Hongrie | 29 mai | 2009 | 23 octobre | 2017 |
 | Italie | 18 juillet | 2016 | 23 octobre | 2017 |
 | Lettonie | 23 mars | 2016 | 23 octobre | 2017 |
@@ -580,18 +597,20 @@ Champ d’application de l’amendement selon la décision III/7 du 4 juin 2004 
 | Lituanie | 22 mars | 2011 | 23 octobre | 2017 |
 | Luxembourg | 4 mai | 2007 | 23 octobre | 2017 |
 | Malte | 28 mai | 2014 | 23 octobre | 2017 |
+| Moldova | 10 décembre | 2018 | 10 mars | 2019 |
 | Monténégro | 9 juillet | 2009 | 23 octobre | 2017 |
 | Norvège | 24 février | 2010 | 23 octobre | 2017 |
 | Pays-Bas | 14 avril | 2009 | 23 octobre | 2017 |
 | Pologne | 11 janvier | 2012 | 23 octobre | 2017 |
 | Portugal | 9 mars | 2012 | 23 octobre | 2017 |
-| Roumanie | 3 mai | 2016 | 23 octobre | 2017 |
 | République tchèque | 18 avril | 2007 | 23 octobre | 2017 |
+| Roumanie | 3 mai | 2016 | 23 octobre | 2017 |
 | Serbie | 21 mars | 2016 | 23 octobre | 2017 |
 | Slovaquie | 29 mai | 2008 | 23 octobre | 2017 |
 | Slovénie | 25 mars | 2014 | 23 octobre | 2017 |
 | Suisse | 15 mars | 2013 | 23 octobre | 2017 |
 | Suède | 30 mars | 2006 | 23 octobre | 2017 |
+| Ukraine | 15 décembre | 2022 | 15 mars | 2023 |
 | Union européenne | 18 janvier | 2008 | 23 octobre | 2017 |
 | <sup>a</sup> Le deuxième amendement ne s’applique pas aux îles Féroé et au Groenland. |  |  |  |  |
 
