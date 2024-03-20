@@ -3,18 +3,18 @@ jurisdiction: "BS"
 number: "365.150"
 title: "Reglement betreffend das Halten von Hunden"
 lang: "de"
-version: "2019-09-12"
-source: "https://www.lexfind.ch/tolv/223039/de"
+version: "2024-03-21"
+source: "https://www.lexfind.ch/tolv/240538/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3991"
 format: "pdf"
 ---
 
-Hundehaltung: Reglement
+Tierhaltung und Tierschutz
 
 365.150
 
 Reglement betreffend das Halten von Hunden
-Vom 21. April 2011 (Stand 12. September 2019)
+Vom 21. April 2011 (Stand 21. März 2024)
 Das Veterinäramt Basel-Stadt,
 gestützt auf §§ 4 und 5 der Verordnung betreffend das Halten von Hunden (Hundeverordnung)
 vom 10. Juli 2007 1) und im Einvernehmen mit den Gemeinderäten von Bettingen und Riehen sowie
@@ -74,15 +74,13 @@ nicht mitgeführt werden:
 1
 
 a)
-
-1)
-2)
-
 1.
 2.
 3.
 4.
 5.
+1)
+2)
 
 Basel
 Ackermättteli 2)
@@ -96,7 +94,7 @@ Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstab
 
 1
 
-Hundehaltung: Reglement
+Tierhaltung und Tierschutz
 
 6.
 7.
@@ -104,10 +102,10 @@ Hundehaltung: Reglement
 9.
 10.
 11.
-12. 3)
+12. *
 13.
 14.
-15. 4)
+15. *
 16.
 17.
 18.
@@ -117,10 +115,10 @@ Hundehaltung: Reglement
 22.
 23.
 24.
-24a. 5)
-25. 6)
+24a. *
+25. *
 26.
-27. 7)
+27. *
 28.
 29.
 30.
@@ -129,7 +127,7 @@ Hundehaltung: Reglement
 33.
 34.
 35.
-35a. 8)
+35a. *
 36.
 37.
 38.
@@ -140,13 +138,9 @@ Hundehaltung: Reglement
 43.
 44.
 45.
-
-3)
-4)
-5)
-6)
-7)
-8)
+46. *
+47.
+48.
 
 365.150
 
@@ -193,28 +187,18 @@ und südöstlicher Teil der Anlage: Leinenpflicht)
 Steinbühlplatz
 Steinenschanze
 St. Johanns-Park
-
-Fassung vom 6. März 2018, in Kraft seit 15. März 2018 (KB 10.03.2018)
-§ 4 Abs. 1 lit. a Ziff. 15 aufgehoben durch Veterinäramtsbeschluss vom 8. 5. 2014 (wirksam seit 29. 5. 2014).
-Eingefügt am 6. März 2018, in Kraft seit 15. März 2018 (KB 10.03.2018)
-Aufgehoben am 11. August 2015, wirksam seit 16. August 2015 (KB 15.08.2015)
-Aufgehoben am 11. August 2015, wirksam seit 16. August 2015 (KB 15.08.2015)
-Eingefügt am 11. August 2015, wirksam seit 16. August 2015 (KB 15.08.2015)
+St. Johanns-Platz (beide an den St. Johannsring angrenzenden Abschnitte; Ausgenommen befestigte Wege: Leinenpflicht)
+St. Johanns-Tor-Anlage
+Theodorsgrabenanlage
 
 2
 
-Hundehaltung: Reglement
+Tierhaltung und Tierschutz
 
 365.150
 
-46. 9)
+49. *
 
-St. Johanns-Platz (beide an den St. Johannsring angrenzenden Abschnitte; Ausgenommen befestigte Wege: Leinenpflicht)
-47.
-St. Johanns-Tor-Anlage
-48.
-Theodorsgrabenanlage
-49. 10)
 Untere Rheinbermen: entlang St. Alban-Rheinweg (ausgenommen ausgeschilderte
 Hundebadezone), entlang St. Johanns-Rheinweg, entlang Elsässerrheinweg, entlang
 Schaffhauserrheinweg, entlang Oberer Rheinweg, entlang Unterer Rheinweg
@@ -226,7 +210,7 @@ Verkehrsgarten
 Voltamatte: Spielplatzbereich
 53.
 Wiese zwischen Schorenweg – Pumpwerk (Ausgenommen Fussweg)
-54. 11)
+54. *
 …
 55.
 Winkelriedplatz
@@ -255,10 +239,8 @@ Wenkenhofpark (Ausgenommen an der Leine auf der Wegachse WenkenmattwegHellring, 
 12.
 Wettsteinanlage: Parkanlagen (Ausgenommen Promenade zwischen Kilchgässli und
 Sieglinweg: Leinenpflicht)
-c)
-Bettingen
-1.
-Mattenwegli
+c) *
+…
 § 5
 
 Leinenpflicht
@@ -268,11 +250,6 @@ an der kurzen Leine geführt werden:
 1
 
 a)
-
-9)
-10)
-11)
-12)
 
 Basel
 1.
@@ -295,49 +272,41 @@ Dreirosen-Anlage: östlich der Achse Breisacherstrasse
 Elisabethen-Anlage
 10.
 Elsässerrheinweg
-12)
-11.
+11. *
 Erlenmattpark: auf Wegflächen
 12.
 Falkensteinerpark
-
-Fassung vom 11. August 2015, wirksam seit 16. August 2015 (KB 15.08.2015)
-§ 4 Abs. 1 lit. a Ziff. 49 in der Fassung des Veterinäramtsbeschlusses vom 28. 5. 2013 (wirksam seit 1. 6. 2013).
-Aufgehoben am 15. Juli 2019, in Kraft seit 12. September 2019 (KB 07.09.2019)
-Fassung vom 6. März 2018, in Kraft seit 15. März 2018 (KB 10.03.2018)
-
+12a. * Guisan-Promenade
+13.
+Helvetiaplatz: Ring um die Anlage
+14.
+Kasernenmatte: Ring um die Rasenfläche
+15.
+Klingentalweglein
+16.
+Lachenalweglein
+17.
+Lange Erlen: Verbindungsweglein Parkplatz Lange Erlen – Wiesendammpromenade
+18.
+Lehenmattstrasse: Bereich zwischen Zürcherstrasse und Froburgstrasse
 3
 
-Hundehaltung: Reglement
+Tierhaltung und Tierschutz
 
 365.150
 
-12a. 13)
-13.
-14.
-15.
-16.
-17.
-18.
 19.
 20.
 21.
-21.bis 14)
-21a. 15)
+21.bis *
+21a. *
 22.
 23.
 24.
 25.
 26.
-27. 16)
+27. *
 
-Guisan-Promenade
-Helvetiaplatz: Ring um die Anlage
-Kasernenmatte: Ring um die Rasenfläche
-Klingentalweglein
-Lachenalweglein
-Lange Erlen: Verbindungsweglein Parkplatz Lange Erlen – Wiesendammpromenade
-Lehenmattstrasse: Bereich zwischen Zürcherstrasse und Froburgstrasse
 Letziplatz
 Liestaleranlage (Ausgenommen Spielplatzbereich: Hundeverbot)
 Matthäuskirchplatz (Ausgenommen Spielplatzbereich: Hundeverbot)
@@ -366,7 +335,7 @@ Teil der Anlage
 St. Galler-Ring: auf Höhe Gotthelfschulhaus
 35.
 St. Johanns-Parkweg
-36. 17)
+36. *
 St. Johanns-Platz (beide an den St. Johannsring angrenzenden Abschnitte): befestigte
 Wege
 37.
@@ -375,8 +344,7 @@ Tierpark Lange Erlen
 Unterer Rheinweg: Fussgängerpromenade
 39.
 Voltamatte: Bereich um Robispielplatz
-18)
-40.
+40. *
 Wilhelm Klein-Promenade: Fussweg zwischen Wilhelm Klein-Strasse und Flughafenstrasse
 b)
 Riehen
@@ -397,27 +365,8 @@ zu Reithalle/Café und auf Fusswegen der Terrassenanlage im Teil westlich der Be
 Wettsteinanlage: Promenade zwischen Kilchgässli und Sieglinweg
 c)
 Bettingen
-1.
-Parkplatz, Wiese (Wiese zwischen Parkplatz Gottesacker)
-13)
-14)
-15)
-16)
-17)
-18)
-
-§ 5 Abs. 1 lit. a Ziff. 12a eingefügt durch Veterinäramtsbeschluss vom 8. 5. 2014 (wirksam seit 29. 5. 2014).
-Eingefügt am 6. März 2018, in Kraft seit 15. März 2018 (KB 10.03.2018)
-Eingefügt am 11. August 2015, wirksam seit 16. August 2015 (KB 15.08.2015)
-Fassung vom 11. August 2015, wirksam seit 16. August 2015 (KB 15.08.2015)
-Fassung vom 11. August 2015, wirksam seit 16. August 2015 (KB 15.08.2015)
-Eingefügt am 15. Juli 2019, in Kraft seit 12. September 2019 (KB 07.09.2019)
-
-4
-
-Hundehaltung: Reglement
-
-365.150
+1. *
+Mattenwegli inkl. Vorplatz Schwimmbadeingang
 
 3. Strafbestimmungen
 § 6
@@ -427,5 +376,420 @@ Zuwiderhandlungen gegen dieses Reglement werden gemäss § 89 des Übertretungss
 
 Dieses Reglement ist zu publizieren. Es wird am 1. Mai 2011 wirksam. Auf den gleichen Zeitpunkt
 werden die Anordnungen betreffend das Halten von Hunden vom 31. Oktober 1978 aufgehoben.
+4
+
+365.150
+
+Tierhaltung und Tierschutz
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+21.04.2011
+
+01.05.2011
+
+Erlass
+
+Erstfassung
+
+KB 30.04.2011
+
+28.05.2013
+
+01.06.2013
+
+§ 4 Abs. 1, lit. a), 49.
+
+geändert
+
+-
+
+08.05.2014
+
+29.05.2014
+
+§ 4 Abs. 1, lit. a), 15.
+
+aufgehoben
+
+-
+
+08.05.2014
+
+29.05.2014
+
+§ 5 Abs. 1, lit. a), 12a.
+
+eingefügt
+
+-
+
+11.08.2015
+
+16.08.2015
+
+§ 4 Abs. 1, lit. a), 25.
+
+aufgehoben
+
+KB 15.08.2015
+
+11.08.2015
+
+16.08.2015
+
+§ 4 Abs. 1, lit. a), 27.
+
+aufgehoben
+
+KB 15.08.2015
+
+11.08.2015
+
+16.08.2015
+
+§ 4 Abs. 1, lit. a), 35a.
+
+eingefügt
+
+KB 15.08.2015
+
+11.08.2015
+
+16.08.2015
+
+§ 4 Abs. 1, lit. a), 46.
+
+geändert
+
+KB 15.08.2015
+
+11.08.2015
+
+16.08.2015
+
+§ 5 Abs. 1, lit. a), 21a.
+
+eingefügt
+
+KB 15.08.2015
+
+11.08.2015
+
+16.08.2015
+
+§ 5 Abs. 1, lit. a), 27.
+
+geändert
+
+KB 15.08.2015
+
+11.08.2015
+
+16.08.2015
+
+§ 5 Abs. 1, lit. a), 36.
+
+geändert
+
+KB 15.08.2015
+
+06.03.2018
+
+15.03.2018
+
+§ 4 Abs. 1, lit. a), 12.
+
+geändert
+
+KB 10.03.2018
+
+06.03.2018
+
+15.03.2018
+
+§ 4 Abs. 1, lit. a), 24a.
+
+eingefügt
+
+KB 10.03.2018
+
+06.03.2018
+
+15.03.2018
+
+§ 5 Abs. 1, lit. a), 11.
+
+geändert
+
+KB 10.03.2018
+
+06.03.2018
+
+15.03.2018
+
+§ 5 Abs. 1, lit. a), 21.
+
+eingefügt
+
+KB 10.03.2018
+
+15.07.2019
+
+12.09.2019
+
+§ 4 Abs. 1, lit. a), 54.
+
+aufgehoben
+
+KB 07.09.2019
+
+15.07.2019
+
+12.09.2019
+
+§ 5 Abs. 1, lit. a), 40.
+
+eingefügt
+
+KB 07.09.2019
+
+14.03.2024
+
+21.03.2024
+
+§ 4 Abs. 1, lit. c)
+
+aufgehoben
+
+KB 16.03.2024
+
+14.03.2024
+
+21.03.2024
+
+§ 5 Abs. 1, lit. c), 1.
+
+geändert
+
+KB 16.03.2024
+
+bis
 
 5
+
+365.150
+
+Tierhaltung und Tierschutz
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+21.04.2011
+
+01.05.2011
+
+Erstfassung
+
+KB 30.04.2011
+
+§ 4 Abs. 1, lit. a), 12.
+
+06.03.2018
+
+15.03.2018
+
+geändert
+
+KB 10.03.2018
+
+§ 4 Abs. 1, lit. a), 15.
+
+08.05.2014
+
+29.05.2014
+
+aufgehoben
+
+-
+
+§ 4 Abs. 1, lit. a), 24a.
+
+06.03.2018
+
+15.03.2018
+
+eingefügt
+
+KB 10.03.2018
+
+§ 4 Abs. 1, lit. a), 25.
+
+11.08.2015
+
+16.08.2015
+
+aufgehoben
+
+KB 15.08.2015
+
+§ 4 Abs. 1, lit. a), 27.
+
+11.08.2015
+
+16.08.2015
+
+aufgehoben
+
+KB 15.08.2015
+
+§ 4 Abs. 1, lit. a), 35a.
+
+11.08.2015
+
+16.08.2015
+
+eingefügt
+
+KB 15.08.2015
+
+§ 4 Abs. 1, lit. a), 46.
+
+11.08.2015
+
+16.08.2015
+
+geändert
+
+KB 15.08.2015
+
+§ 4 Abs. 1, lit. a), 49.
+
+28.05.2013
+
+01.06.2013
+
+geändert
+
+-
+
+§ 4 Abs. 1, lit. a), 54.
+
+15.07.2019
+
+12.09.2019
+
+aufgehoben
+
+KB 07.09.2019
+
+§ 4 Abs. 1, lit. c)
+
+14.03.2024
+
+21.03.2024
+
+aufgehoben
+
+KB 16.03.2024
+
+§ 5 Abs. 1, lit. a), 11.
+
+06.03.2018
+
+15.03.2018
+
+geändert
+
+KB 10.03.2018
+
+§ 5 Abs. 1, lit. a), 12a.
+
+08.05.2014
+
+29.05.2014
+
+eingefügt
+
+-
+
+§ 5 Abs. 1, lit. a), 21.bis
+
+06.03.2018
+
+15.03.2018
+
+eingefügt
+
+KB 10.03.2018
+
+§ 5 Abs. 1, lit. a), 21a.
+
+11.08.2015
+
+16.08.2015
+
+eingefügt
+
+KB 15.08.2015
+
+§ 5 Abs. 1, lit. a), 27.
+
+11.08.2015
+
+16.08.2015
+
+geändert
+
+KB 15.08.2015
+
+§ 5 Abs. 1, lit. a), 36.
+
+11.08.2015
+
+16.08.2015
+
+geändert
+
+KB 15.08.2015
+
+§ 5 Abs. 1, lit. a), 40.
+
+15.07.2019
+
+12.09.2019
+
+eingefügt
+
+KB 07.09.2019
+
+§ 5 Abs. 1, lit. c), 1.
+
+14.03.2024
+
+21.03.2024
+
+geändert
+
+KB 16.03.2024
+
+6
