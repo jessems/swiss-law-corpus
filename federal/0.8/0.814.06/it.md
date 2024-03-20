@@ -4,14 +4,14 @@ sr: "0.814.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/610"
 title: "Convenzione del 25 febbraio 1991 sulla valutazione dell'impatto ambientale in un contesto transfrontaliero (Conv. di Espoo) (con appendici)"
 lang: "it"
-version: "2017-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20171023/it/xml/fedlex-data-admin-ch-eli-cc-2003-610-20171023-it-xml-2.xml"
+version: "2024-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20240321/it/xml/fedlex-data-admin-ch-eli-cc-2003-610-20240321-it-xml-3.xml"
 format: "akn"
 ---
 
 0.814.06
 
-RU **2003** 4093; FF **1995** IV 392
+<sup></sup>RU **2003** 4093; FF **1995** IV 392
 
 Traduzione
 
@@ -19,15 +19,9 @@ Convenzione<br>sulla valutazione dell’impatto ambientale in un contesto transf
 
 (Convenzione di Espoo)
 
-Conclusa a Espoo il 25 febbraio 1991
+Conclusa a Espoo il 25 febbraio 1991<br>Approvata dall’Assemblea federale il 13 giugno 1996[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 16 settembre 1996<br>Entrata in vigore per la Svizzera il 10 settembre 1997
 
-Approvata dall’Assemblea federale il 13 giugno 1996[^1]
-
-Ratificata con strumenti depositati dalla Svizzera il 16 settembre 1996
-
-Entrata in vigore per la Svizzera il 10 settembre 1997
-
-(Stato 23 ottobre 2017)
+(Stato 21 marzo 2024)
 
 Le Parti alla presente Convenzione,
 
@@ -527,65 +521,80 @@ Campo d’applicazione il 14 gennaio 2016
 | Ucraina | 20 luglio | 1999 | 18 ottobre | 1999 |
 | Ungheria | 11 luglio | 1997 | 9 ottobre | 1997 |
 | Unione europea* | 24 giugno | 1997 | 10 settembre | 1997 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi originali si possono consultare sotto: http://treaties.un.org/ od ottenere presso il DDIP/DFAE, Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> 30.09.1993: successione alla firma della Cecoslovacchia che aveva firmato la Conv. il 30.08.1991. |  |  |  |  |
-| <sup>b</sup> Per il Regno in Europa. |  |  |  |  |
-| <sup>c</sup>28.05.1993: successione alla firma della Cecoslovacchia che aveva firmato la Conv. il 30.08.1991. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi originali si possono consultare sotto: http://treaties.un.org/ od ottenere presso il DDIP/DFAE, Sezione trattati internazionali, 3003 Berna.<sup>a</sup> 30.09.1993: successione alla firma della Cecoslovacchia che aveva firmato la Conv. il 30.08.1991.<sup>b</sup> Per il Regno in Europa.<sup>c</sup> 28.05.1993: successione alla firma della Cecoslovacchia che aveva firmato la Conv. il 30.08.1991. |  |  |  |  |
 
 Campo d’applicazione dell’emendamento giusta da Dec. II/14
 
-del 27 feb. 2001 il 17 settembre 2014
+del 27 feb. 2001 il 21 marzo 2024
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 12 maggio | 2006 | 26 agosto | 2014 |
 | Austria | 14 settembre | 2006 | 26 agosto | 2014 |
+| Azerbaigian | 10 settembre | 2019 | 9 dicembre | 2019 |
 | Belarus | 23 marzo | 2011 | 26 agosto | 2014 |
 | Bulgaria | 25 gennaio | 2007 | 26 agosto | 2014 |
+| Canada | 26 aprile | 2018 | 25 luglio | 2018 |
 | Ceca, Repubblica | 18 aprile | 2007 | 26 agosto | 2014 |
+| Cipro | 15 febbraio | 2017 | 16 maggio | 2017 |
 | Croazia | 11 febbraio | 2009 | 26 agosto | 2014 |
+| Danimarca <sup>a</sup> | 25 luglio | 2017 | 23 ottobre | 2017 |
 | Estonia | 12 aprile | 2010 | 26 agosto | 2014 |
 | Finlandia | 19 febbraio | 2014 | 26 agosto | 2014 |
+| Francia | 16 gennaio | 2024 | 15 aprile | 2024 |
 | Germania | 8 agosto | 2002 | 26 agosto | 2014 |
+| Grecia | 2 novembre | 2018 | 31 gennaio | 2019 |
+| Irlanda | 20 gennaio | 2023 | 20 aprile | 2023 |
+| Italia | 18 luglio | 2016 | 16 ottobre | 2016 |
+| Lettonia | 23 marzo | 2016 | 21 giugno | 2016 |
+| Liechtenstein | 12 maggio | 2015 | 10 agosto | 2015 |
 | Lituania | 22 marzo | 2011 | 26 agosto | 2014 |
 | Lussemburgo | 5 maggio | 2003 | 26 agosto | 2014 |
 | Malta | 28 maggio | 2014 | 26 agosto | 2014 |
+| Moldova | 15 marzo | 2016 | 13 giugno | 2016 |
 | Montenegro | 9 luglio | 2009 | 26 agosto | 2014 |
 | Norvegia | 24 febbraio | 2010 | 26 agosto | 2014 |
-| Paesi Bassi<sup>a</sup> | 14 aprile | 2009 | 26 agosto | 2014 |
+| Paesi Bassi<sup>b</sup> | 14 aprile | 2009 | 26 agosto | 2014 |
 | Polonia | 20 luglio | 2004 | 26 agosto | 2014 |
+| Portogallo | 22 maggio | 2015 | 20 agosto | 2015 |
 | Romania | 16 novembre | 2006 | 26 agosto | 2014 |
+| Serbia | 21 marzo | 2016 | 19 giugno | 2016 |
 | Slovacchia | 29 maggio | 2008 | 26 agosto | 2014 |
 | Slovenia | 25 marzo | 2014 | 26 agosto | 2014 |
 | Spagna | 16 luglio | 2008 | 26 agosto | 2014 |
 | Svezia | 30 marzo | 2006 | 26 agosto | 2014 |
 | Svizzera | 16 giugno | 2010 | 26 agosto | 2014 |
+| Ucraina | 15 dicembre | 2022 | 15 marzo | 2023 |
 | Ungheria | 29 maggio | 2009 | 26 agosto | 2014 |
 | Unione europea | 18 gennaio | 2008 | 26 agosto | 2014 |
-| <sup>a</sup>Per il Regno in Europa. |  |  |  |  |
+| <sup>a</sup> L’emendamento non si applica alle Isole Färöer e alla Groenlandia.<sup>b</sup> Per il Regno in Europa. |  |  |  |  |
 
 Campo d’applicazione dell’emendamento giusta da Dec. III/7
 
-del 4 giu. 2017 il 17 ottobre 2017
+del 4 giugno 2017 il 21 marzo 2024
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 12 maggio | 2006 | 23 ottobre | 2017 |
 | Austria | 14 settembre | 2006 | 23 ottobre | 2017 |
+| Azerbaigian | 10 settembre | 2019 | 9 dicembre | 2019 |
 | Bulgaria | 25 gennaio | 2007 | 23 ottobre | 2017 |
+| Canada | 26 aprile | 2018 | 25 luglio | 2018 |
 | Cipro | 15 febbraio | 2017 | 23 ottobre | 2017 |
 | Croazia | 11 febbraio | 2009 | 23 ottobre | 2017 |
-| Danimarca<sup>a</sup> | 25 luglio | 2017 | 23 ottobre | 2017 |
+| Danimarca <sup>a</sup> | 25 luglio | 2017 | 23 ottobre | 2017 |
 | Estonia | 12 aprile | 2010 | 23 ottobre | 2017 |
 | Finlandia | 19 febbraio | 2014 | 23 ottobre | 2017 |
 | Francia | 22 novembre | 2011 | 23 ottobre | 2017 |
 | Germania | 22 febbraio | 2017 | 23 ottobre | 2017 |
+| Grecia | 2 novembre | 2018 | 31 gennaio | 2019 |
 | Italia | 18 giugno | 2016 | 23 ottobre | 2017 |
 | Lettonia | 23 marzo | 2016 | 23 ottobre | 2017 |
 | Liechtenstein | 12 maggio | 2015 | 23 ottobre | 2017 |
 | Lituania | 22 marzo | 2011 | 23 ottobre | 2017 |
 | Lussemburgo | 4 maggio | 2007 | 23 ottobre | 2017 |
 | Malta | 28 maggio | 2014 | 23 ottobre | 2017 |
+| Moldova | 10 dicembre | 2018 | 10 marzo | 2019 |
 | Montenegro | 9 luglio | 2009 | 23 ottobre | 2017 |
 | Norvegia | 24 febbraio | 2010 | 23 ottobre | 2017 |
 | Paesi Bassi | 14 aprile | 2009 | 23 ottobre | 2017 |
@@ -599,6 +608,7 @@ del 4 giu. 2017 il 17 ottobre 2017
 | Spagna | 6 aprile | 2009 | 23 ottobre | 2017 |
 | Svezia | 30 marzo | 2006 | 23 ottobre | 2017 |
 | Svizzera | 15 marzo | 2013 | 23 ottobre | 2017 |
+| Ucraina | 15 dicembre | 2022 | 15 marzo | 2023 |
 | Ungheria | 29 maggio | 2009 | 23 ottobre | 2017 |
 | Unione europea | 18 gennaio | 2008 | 23 ottobre | 2017 |
 | <sup>a</sup> Il secondo emendamento non si applica alle Isole Färöer né alla Groenlandia. |  |  |  |  |
