@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "365.150"
 title: "Reglement betreffend das Halten von Hunden"
 lang: "de"
-version: "2019-09-12"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.150/versions/4704/show_as_json"
+version: "2024-03-21"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.150/versions/6166/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3991"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement betreffend das Halten von Hunden
 
-Vom 21. April 2011 (Stand 12. September 2019)
+Vom 21. April 2011 (Stand 21. März 2024)
 
 Das Veterinäramt Basel-Stadt,
 
@@ -123,8 +123,7 @@ beschliesst:
   -  Sarasinpark
   -  Wenkenhofpark (Ausgenommen an der Leine auf der Wegachse Wenkenmattweg-Hellring, auf dem Zugangsweg zu Reithalle/Café und auf Fusswegen der Terrassenanlage im Teil westlich der Bettingerstrasse)
   -  Wettsteinanlage: Parkanlagen (Ausgenommen Promenade zwischen Kilchgässli und Sieglinweg: Leinenpflicht)
-- c) Bettingen
-  -  Mattenwegli
+- c) \* …
 
 ###### § 5 Leinenpflicht
 
@@ -183,7 +182,7 @@ beschliesst:
   -  Wenkenhofpark: Auf der Wegachse Wenkenmattweg-Hellring, auf dem Zugangsweg zu Reithalle/Café und auf Fusswegen der Terrassenanlage im Teil westlich der Bettingerstrasse
   -  Wettsteinanlage: Promenade zwischen Kilchgässli und Sieglinweg
 - c) Bettingen
-  -  Parkplatz, Wiese (Wiese zwischen Parkplatz Gottesacker)
+  -  Mattenwegli inkl. Vorplatz Schwimmbadeingang
 
 # 3. Strafbestimmungen
 
@@ -216,6 +215,8 @@ KB 30.04.2011
 | 06.03.2018 | 15.03.2018 | § 5 Abs. 1, lit. a), 21.<sup>bis</sup> | eingefügt | KB 10.03.2018 |
 | 15.07.2019 | 12.09.2019 | § 4 Abs. 1, lit. a), 54. | aufgehoben | KB 07.09.2019 |
 | 15.07.2019 | 12.09.2019 | § 5 Abs. 1, lit. a), 40. | eingefügt | KB 07.09.2019 |
+| 14.03.2024 | 21.03.2024 | § 4 Abs. 1, lit. c) | aufgehoben | KB 16.03.2024 |
+| 14.03.2024 | 21.03.2024 | § 5 Abs. 1, lit. c), 1. | geändert | KB 16.03.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -231,6 +232,7 @@ KB 30.04.2011
 | § 4 Abs. 1, lit. a), 46. | 11.08.2015 | 16.08.2015 | geändert | KB 15.08.2015 |
 | § 4 Abs. 1, lit. a), 49. | 28.05.2013 | 01.06.2013 | geändert | - |
 | § 4 Abs. 1, lit. a), 54. | 15.07.2019 | 12.09.2019 | aufgehoben | KB 07.09.2019 |
+| § 4 Abs. 1, lit. c) | 14.03.2024 | 21.03.2024 | aufgehoben | KB 16.03.2024 |
 | § 5 Abs. 1, lit. a), 11. | 06.03.2018 | 15.03.2018 | geändert | KB 10.03.2018 |
 | § 5 Abs. 1, lit. a), 12a. | 08.05.2014 | 29.05.2014 | eingefügt | - |
 | § 5 Abs. 1, lit. a), 21.<sup>bis</sup> | 06.03.2018 | 15.03.2018 | eingefügt | KB 10.03.2018 |
@@ -238,6 +240,7 @@ KB 30.04.2011
 | § 5 Abs. 1, lit. a), 27. | 11.08.2015 | 16.08.2015 | geändert | KB 15.08.2015 |
 | § 5 Abs. 1, lit. a), 36. | 11.08.2015 | 16.08.2015 | geändert | KB 15.08.2015 |
 | § 5 Abs. 1, lit. a), 40. | 15.07.2019 | 12.09.2019 | eingefügt | KB 07.09.2019 |
+| § 5 Abs. 1, lit. c), 1. | 14.03.2024 | 21.03.2024 | geändert | KB 16.03.2024 |
 
 [^1]: SG 365.110.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
