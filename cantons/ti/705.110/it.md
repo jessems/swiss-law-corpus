@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "705.110"
 title: "Regolamento di applicazione della legge edilizia"
 lang: "it"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233602/it"
+version: "2024-03-22"
+source: "https://www.lexfind.ch/tolv/238697/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20644"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 di applicazione della legge edilizia
 (RLE)
-del 9 dicembre 1992 (stato 1° gennaio 2024)
+del 9 dicembre 1992 (stato 22 marzo 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge edilizia cantonale del 13 marzo 1991,
@@ -209,7 +209,9 @@ Lett. modificata dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174; preced
 Art. 9
 La domanda deve contenere:
 a) il nome e l’indirizzo della persona che chiede la licenza, del proprietario del fondo, del
-progettista e del garante della qualità ai sensi dell’art. 44bter;13
+progettista e del responsabile della garanzia della qualità (art. 12 legge sulla protezione
+antincendio del 14 dicembre 2022 - LPA);13
+b) il genere dell’edificio o degli impianti e la qualità dei materiali impiegati;
 c) l'esatta destinazione dell'edificio o degli impianti;
 d) le coordinate secondo la carta nazionale, il numero di mappa, la località e la descrizione del
 fondo, un estratto della carta nazionale alla scala 1:25 000, con l'indicazione dell'ubicazione;
@@ -229,8 +231,7 @@ presumibilmente occupate;
 relativa ordinanza federale, le dichiarazioni inerenti le emissioni atmosferiche, le sostanze
 eventualmente impiegate ed i provvedimenti per il risparmio energetico.14
 l)
-l’attestato di conformità del progetto alle prescrizioni antincendio ove prescritto (art. 41d cpv. 3
-LE );15
+l’attestato di conformità del progetto alle prescrizioni antincendio ove prescritto (art. 3 LPA);15
 m) la data probabile dell’inizio dei lavori e la loro durata;16
 n) le informazioni ai sensi dell’art. 16 dell’ordinanza sulla prevenzione e lo smaltimento dei rifiuti
 del 4 dicembre 2015 (OPSR) concernenti la tipologia, la qualità e la quantità dei rifiuti edili
@@ -258,23 +259,25 @@ a) in generale
 1I progetti devono fornire tutte le indicazioni atte a rendere chiaramente comprensibili la
 Art. 11
 natura e l'estensione delle opere oggetto della domanda.
-2Si possono prevedere soluzioni varianti o alternative.
-3L’autorità può all’occorrenza chiedere informazioni o completamenti; in casi particolari può essere
-chiesto anche l’allestimento di studi speciali, come perizie geologiche, di meccanica delle terre,
-Lett. modificata dal R 29.4.2015; in vigore dal 1.3.2015 - BU 2015, 208.
-Lett. modificata dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174; precedenti modifiche: BU
+Lett. modificata dal R 20.3.2024; in vigore dal 22.3.2024 - BU 2024, 82; precedente modifica: BU 2015,
+208.
+14 Lett. modificata dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174; precedenti modifiche: BU
 2006, 128; BU 2013, 391.
-15 Lett. modificata dal R 7.3.2012; in vigore dal 1.4.2012 - BU 2012, 97.
+15 Lett. modificata dal R 20.3.2024; in vigore dal 22.3.2024 - BU 2024, 82; precendente modifica: BU 2012,
+97.
 16 Lett. introdotta dal R 7.3.2012; in vigore dal 1.4.2012 - BU 2012, 97.
 17 Lett. modificata dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174; precedente modifica: BU 2016,
 334.
 18 Lett. modificata dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
 13
-14
 
 4
 
 705.110
+2Si possono prevedere soluzioni varianti o alternative.
+3L’autorità può all’occorrenza chiedere informazioni o completamenti; in casi particolari può essere
+
+chiesto anche l’allestimento di studi speciali, come perizie geologiche, di meccanica delle terre,
 idrografiche o del traffico, foniche e simili, o perizie sull’uso o sullo smaltimento di sostanze, prodotti
 o materiali potenzialmente pericolosi o nocivi per la salute.19
 4Eventuali contestazioni circa la necessità di allestire studi speciali o perizie ai sensi del cpv. 3 sono
@@ -297,12 +300,12 @@ f) il piano dei rifugi di protezione civile elaborato secondo le direttive della
 2Di regola i progetti sono allestiti alla scala 1:100; per progetti di grandi dimensioni può essere usata
 la scala 1:200; nel caso di trasformazione o di rinnovazione, le demolizioni saranno indicate con
 colore giallo e le nuove costruzioni con colore rosso.
-Art. 12a23 b2) per gli edifici protetti secondo il PUC-PEIP (rustici)
-1Per le domande concernenti edifici meritevoli di conservazione (categorie 1a, 1c, 1d), gli edifici
-meritevoli già trasformati (categoria 3) e le ricostruzioni di edifici diroccati ricostruibili (categoria 1b)
-secondo l’inventario comunale degli edifici fuori della zona edificabile (IEFZE) all’interno del Piano
-di utilizzazione cantonale degli edifici ed impianti protetti (PUC-PEIP), a dipendenza della natura
-dell’intervento, i progetti devono comprendere:
+b2) per gli edifici protetti secondo il PUC-PEIP (rustici)
+Art. 12a23 1Per le domande concernenti edifici meritevoli di conservazione (categorie 1a, 1c, 1d), gli
+edifici meritevoli già trasformati (categoria 3) e le ricostruzioni di edifici diroccati ricostruibili
+(categoria 1b) secondo l’inventario comunale degli edifici fuori della zona edificabile (IEFZE)
+all’interno del Piano di utilizzazione cantonale degli edifici ed impianti protetti (PUC-PEIP), a
+dipendenza della natura dell’intervento, i progetti devono comprendere:
 a) i piani di rilievo e i piani di progetto:
 – delle piante di ogni piano, con le misure principali e la destinazione di ogni vano (scala 1:50),
 – delle sezioni di ogni corpo dell’edificio, da cui si possano dedurre le quote dell’opera e quella
@@ -325,10 +328,7 @@ domanda di costruzione;
 f) una proposta dell’istante per la gestione dell’unità paesaggistica di riferimento dell’edificio.
 2Nel caso di interventi minori, il Dipartimento può esonerare l’istante dalla produzione di singoli
 documenti richiesti dal capoverso precedente.
-c) per le canalizzazioni
-1I progetti delle canalizzazioni devono comprendere:
-Art. 13
-a) il piano di situazione (di regola in scala 1:500);
+
 Cpv. modificato dal R 28.3.2006; in vigore dal 31.3.2006 - BU 2006, 128.
 Cpv. introdotto dal R 22.8.2006; in vigore dal 25.8.2006 - BU 2006, 308.
 21 Lett. introdotta dal R 7.11.2012; in vigore dal 9.11.2012 - BU 2012, 520.
@@ -340,9 +340,11 @@ Cpv. introdotto dal R 22.8.2006; in vigore dal 25.8.2006 - BU 2006, 308.
 5
 
 705.110
-b)
-
-le piante e il profilo longitudinale delle canalizzazioni, con i manufatti di trattamento delle acque,
+c) per le canalizzazioni
+1I progetti delle canalizzazioni devono comprendere:
+Art. 13
+a) il piano di situazione (di regola in scala 1:500);
+b) le piante e il profilo longitudinale delle canalizzazioni, con i manufatti di trattamento delle acque,
 i pozzetti di raccolta e d'ispezione, i manufatti per lo smaltimento delle acque di scarico, le aree
 a dispersione superficiale, come pure il punto di allacciamento alla fognatura pubblica;
 c) i particolari costruttivi dei manufatti speciali di trattamento, evacuazione e smaltimento delle
@@ -395,8 +397,6 @@ f) il periodo della pubblicazione e gli orari in cui può essere presa conoscenz
 g) il termine per le opposizioni.
 2Copia dell'avviso è notificato all'istante e ai proprietari confinanti; per edifici o impianti che si trovano
 fuori delle zone edificabili è pure dato avviso nel Foglio ufficiale.26
-3La pubblicazione non può avvenire prima che le mutazioni dei luoghi conseguenti all'opera siano
-state adeguatamente indicate sul terreno con picchetti e modine.
 
 Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
 Cpv. introdotto dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
@@ -407,10 +407,12 @@ Cpv. introdotto dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
 6
 
 705.110
+3La pubblicazione non può avvenire prima che le mutazioni dei luoghi conseguenti all'opera siano
+state adeguatamente indicate sul terreno con picchetti e modine.
 4Per i lavori soggetti alla procedura della notifica non è richiesta la pubblicazione nel Foglio ufficiale;
-
 il Municipio può altresì prescindere dalla pubblicazione negli albi comunali e dall'avviso ai vicini se
 è escluso il coinvolgimento di interessi pubblici o privati particolari.
+
 Trasmissione atti al Dipartimento
 1Contemporaneamente alla pubblicazione, quattro copie della domanda e degli annessi
 Art. 18
@@ -457,8 +459,6 @@ informandolo sul nominativo dell’impresa di costruzione esecutrice dei lavori,
 esecuzione, sulle macchine impiegate e sui provvedimenti previsti per la tutela della quiete dei
 rumori, come pure sulle modalità d’uso o di smaltimento di sostanze, materiali o prodotti
 potenzialmente pericolosi o nocivi per la salute.
-3L’impresa di costruzione esecutrice dei lavori è tenuta a far sì che sul cantiere venga installata e
-mantenuta durante tutto il periodo d’esecuzione dei lavori una tavola di dimensioni non inferiori a
 Cpv. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
 Cpv. introdotto dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174.
 29 Cpv. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
@@ -473,6 +473,8 @@ Cpv. introdotto dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174.
 7
 
 705.110
+3L’impresa di costruzione esecutrice dei lavori è tenuta a far sì che sul cantiere venga installata e
+mantenuta durante tutto il periodo d’esecuzione dei lavori una tavola di dimensioni non inferiori a
 metri 1 di larghezza e metri 0.5 di altezza, collocata in luogo ben visibile entro cinque giorni dall’inizio
 dei lavori. Tanto la tavola quanto il sistema di sostegno dovranno essere eseguiti con materiali di
 adeguata resistenza e di decoroso aspetto. La tavola dovrà recare impresse a colori indelebili la
@@ -486,6 +488,7 @@ vicine; oppure
 d) sono state gettate le fondamenta dell’edificio o impianto.
 5Trascorso il periodo di due anni senza che i lavori siano stati iniziati, il permesso non può più essere
 utilizzato prima dell’ottenimento del rinnovo (art. 14 LE).
+
 b) revoca
 1Il permesso può essere revocato, previa diffida, se i lavori non vengono proseguiti nei
 Art. 24
@@ -524,9 +527,6 @@ Art. 28
 I Comuni sono tenuti a conservare gli atti relativi alle licenze di costruzione per il periodo
 di dieci anni.
 Tasse e spese
-Art. 29
-Per la concessione della licenza di costruzione non si possono prelevare tasse e spese
-oltre quelle stabilite dall'art. 19 LE; è riservato il prelevamento di tasse previste da leggi speciali.
 Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
 Art. modificato dal R 4.3.1998; in vigore dal 10.3.1998 - BU 1998, 65; introdotto dal R 13.11.1996 - BU
 1996, 377.
@@ -538,7 +538,9 @@ Art. modificato dal R 4.3.1998; in vigore dal 10.3.1998 - BU 1998, 65; introdott
 8
 
 705.110
-
+Art. 29
+Per la concessione della licenza di costruzione non si possono prelevare tasse e spese
+oltre quelle stabilite dall'art. 19 LE; è riservato il prelevamento di tasse previste da leggi speciali.
 CAPITOLO II
 Norme edilizie generali
 Sicurezza e igiene degli edifici e impianti
@@ -553,8 +555,8 @@ professionisti della strada (VSS).
 destinati all'abitazione e al lavoro devono corrispondere alle esigenze dell'igiene, tenuto conto delle
 condizioni locali.
 3Devono inoltre essere ossequiate le disposizioni speciali, in particolare della legislazione sulla
-protezione dell'ambiente e delle acque, della legislazione sanitaria, del lavoro, della polizia del fuoco,
-della prevenzione degli infortuni e del risparmio energetico.
+protezione dell'ambiente e delle acque, della legislazione sanitaria, del lavoro, della protezione
+antincendio, della prevenzione degli infortuni e del risparmio energetico.38
 Sicurezza sui cantieri
 Art. 31
 Oltre ai provvedimenti di sicurezza per gli addetti ai lavori prescritti dalla legislazione
@@ -562,7 +564,7 @@ speciale, devono essere adottati anche adeguati provvedimenti per la salvaguardi
 dei terzi.
 Art. 32
 
-...38
+...39
 
 Calcoli statici
 Art. 33
@@ -570,16 +572,16 @@ I calcoli statici per i progetti di cui all'art. 7 del presente regolamento devo
 elaborati da un ingegnere giusta l'art. 4 LE.
 Art. 34
 
-…39
+…40
 
 Altezza dei locali d'abitazione
 1Fino all'introduzione dei piani regolatori l'altezza minima dei locali d'abitazione è di ml.
 Art. 35
-2.30; i piani ammezzati possono avere un'altezza inferiore. Per i sottotetti fa stato l'altezza media.40
+2.30; i piani ammezzati possono avere un'altezza inferiore. Per i sottotetti fa stato l'altezza media.41
 2Per le costruzioni di montagna, come capanne e baite, l'altezza può essere inferiore ai ml 2,30.
 3Deroghe possono essere concesse nel caso di rinnovazione o trasformazione di edifici esistenti.
-Ascensori41
-Art. 3642 1Le installazioni di nuovi ascensori e componenti di sicurezza come pure le
+Ascensori42
+Art. 3643 1Le installazioni di nuovi ascensori e componenti di sicurezza come pure le
 trasformazioni o i rinnovamenti che incidono considerevolmente sulla sicurezza degli stessi devono
 rispettare le norme dell’ordinanza sulla sicurezza degli ascensori del 23 giugno 1999.
 2In particolare, nuovi ascensori e componenti di sicurezza possono essere installati soltanto se la
@@ -591,15 +593,13 @@ a) sistema di azionamento con una cattiva precisione di livellamento o fermata (
 pericoli significativi);
 b) vetro inadeguato nelle porte (n. 27);
 c) superficie di cabina troppo ampia rispetto alla portata (n. 38);
-d) cabina senza porte (n. 40);
-e) nessuna o inadeguata illuminazione di emergenza nella cabina (n. 46);
-f) nessuno o inadeguati ammortizzatori (n. 56);
+Cpv. modificato dal R 20.3.2024; in vigore dal 22.3.2024 - BU 2024, 82.
 Art. abrogato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-Art. abrogato dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 147; precedente modifica: BU 2007,
+40 Art. abrogato dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 147; precedente modifica: BU 2007,
 70.
-40 Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-41 Nota marginale modificata dal R 17.9.2013; in vigore dal 1.1.2014 - BU 2013, 391.
-42 Art. modificato dal R 21.5.2014; in vigore dal 23.5.2014 - BU 2014, 282; precedenti modifiche: BU 2006,
+41 Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
+42 Nota marginale modificata dal R 17.9.2013; in vigore dal 1.1.2014 - BU 2013, 391.
+43 Art. modificato dal R 21.5.2014; in vigore dal 23.5.2014 - BU 2014, 282; precedenti modifiche: BU 2006,
 28; BU 2013, 391.
 38
 39
@@ -607,6 +607,9 @@ Art. abrogato dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 147; precedente
 9
 
 705.110
+d) cabina senza porte (n. 40);
+e) nessuna o inadeguata illuminazione di emergenza nella cabina (n. 46);
+f) nessuno o inadeguati ammortizzatori (n. 56);
 g) nessuno o inadeguato dispositivo di allarme (n. 71).
 4Il rispetto di tali requisiti dev’essere certificato da un installatore che soddisfi gli obblighi di cui al
 punto 2 degli allegati 8, 9 o 10 dell’ordinanza oppure da un ente accreditato presso il Servizio di
@@ -636,7 +639,7 @@ Edifici, impianti e ogni altra opera, compreso il terreno annesso, devono essere
 mantenuti in modo da non offendere il decoro e da non mettere in pericolo le persone e le cose.
 Art. 39
 
-…43
+…44
 CAPITOLO III
 Computo di indici, distanze e altezze
 
@@ -647,28 +650,28 @@ superficie utile lorda i rifugi di protezione civile, le piscine familiari, gli 
 sotterranei, non accessibili al pubblico e che non servono per il lavoro.
 2Nell'indice di occupazione non vengono computati i balconi non calcolati nella distanza dal confine.
 3Per il computo della superficie utile lorda, edificabile e edificata, lo spessore dei muri perimetrali
-con isolamento termico dei nuovi edifici è considerato nella misura di 35 centimetri al massimo.44
+con isolamento termico dei nuovi edifici è considerato nella misura di 35 centimetri al massimo.45
 4Il bonus sulla superficie utile lorda ai sensi dell’art. 40a cpv. 3 della legge è concesso soltanto per
 la realizzazione di nuovi edifici certificati almeno con la classe AB secondo la Certificazione
 energetica cantonale degli edifici (CECE) o che hanno ottenuto un certificato provvisorio MinergieP. Nell’ambito della ristrutturazione di edifici esistenti è sufficiente una certificazione CECE di classe
 BB oppure un certificato provvisorio Minergie. In ogni caso, la certificazione CECE o il certificato
-provvisorio Minergie devono essere prodotti assieme alla domanda di costruzione.45
+provvisorio Minergie devono essere prodotti assieme alla domanda di costruzione.46
 Registri degli indici
-Art. 40a46 I Comuni esercitano il controllo delle quantità edificatorie tramite un registro ufficiale
+Art. 40a47 I Comuni esercitano il controllo delle quantità edificatorie tramite un registro ufficiale
 allestito secondo i disposti dell'art. 38b) della Legge edilizia.
-Modo di misurare le distanze
 
 Art. abrogato dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 147; precedente modifica: BU 2011,
 648.
-44 Cpv. introdotto dalla L 14.12.2010; in vigore dal 1.1.2011 - BU 2010, 535.
-45 Cpv. modificato dal R 13.12.2023; in vigore dal 1.1.2024 - BU 2023, 389; precedente modifica: BU 2010,
+45 Cpv. introdotto dalla L 14.12.2010; in vigore dal 1.1.2011 - BU 2010, 535.
+46 Cpv. modificato dal R 13.12.2023; in vigore dal 1.1.2024 - BU 2023, 389; precedente modifica: BU 2010,
 535.
-46 Art. introdotto dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-43
+47 Art. introdotto dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
+44
 
 10
 
 705.110
+Modo di misurare le distanze
 1La distanza è misurata nel punto in cui l'edificio o l'impianto più si avvicina al confine,
 Art. 41
 dall'estremità dei corpi sporgenti, escluse le gronde e i balconi che hanno una sporgenza fino a m
@@ -676,7 +679,6 @@ dall'estremità dei corpi sporgenti, escluse le gronde e i balconi che hanno una
 2Se i confini sono irregolari si può prendere una distanza media.
 3I balconi chiusi ai lati sono considerati come corpi sporgenti, indipendentemente dalla loro
 larghezza.
-
 Edifici e impianti sotterranei
 1Se il regolamento edilizio o il piano regolatore non dispongano altrimenti, le distanze dal
 Art. 42
@@ -694,15 +696,15 @@ I piani semi-interrati, sporgenti più di m 1.50 dal terreno sistemato almeno su
 facciata, e sottotetti sono computati come piano quando la loro superficie supera i due terzi della
 superficie di un piano intero.
 CAPITOLO IV
-…47
+…48
 Art. 44a-44i
 
-…48
-CAPITOLO IVa49
+…49
+CAPITOLO IVa50
 Abitazioni secondarie
 
 Competenze
-Art. 44l50 1I municipi sono competenti per l’applicazione della legge federale sulle abitazioni
+Art. 44l51 1I municipi sono competenti per l’applicazione della legge federale sulle abitazioni
 secondarie del 20 marzo 2015 (LASec) nell’ambito della procedura di rilascio della licenza edilizia,
 riservato il cpv. 2.
 2La Sezione dello sviluppo territoriale attesta l’adempimento dei presupposti di cui all’art. 9 LASec
@@ -716,7 +718,7 @@ procedure edilizie essa è esercitata secondo i disposti dell’art. 52.
 5L’Ufficio del registro fondiario notifica al Municipio le iscrizioni ai sensi dell’art. 16 cpv. 2 LASec con
 i dati dell’acquirente conformemente all’art. 970 cpv. 2 del Codice civile svizzero.
 Nuove abitazioni secondarie in edifici protetti o tipici del sito
-Art. 44m51 1Ai sensi dell’art. 9 LASec sono protetti tutti gli edifici tutelati quali beni culturali cantonali
+Art. 44m52 1Ai sensi dell’art. 9 LASec sono protetti tutti gli edifici tutelati quali beni culturali cantonali
 o locali in base alla legge sulla protezione dei beni culturali del 13 maggio 1997.
 2Per edifici tipici ai sensi dell’art. 9 cpv. 1 LASec e dell’art. 6 cpv. 1 dell’ordinanza sulle abitazioni
 secondarie del 4 dicembre 2015 (OASec) si intendono le costruzioni tradizionali meritevoli di essere
@@ -727,11 +729,11 @@ a qualificare il carattere del sito in cui si collocano.
 Capitolo abrogato dal R 6.12.2023; in vigore dal 1.1.2024 - BU 2024, 357.
 Art. abrogati dal R 6.12.2023; in vigore dal 1.1.2024 - BU 2024, 357; precedenti modifiche: BU 1996,
 377; BU 2002, 355; BU 2007, 70; BU 2012, 97; BU 2015, 208; BU 2017, 174.
-49 Capitolo introdotto dal R 6.7.2016; in vigore dal 8.7.2016 - BU 2016, 334.
-50 Art. introdotto dal R 6.7.2016; in vigore dal 8.7.2016 - BU 2016, 334.
+50 Capitolo introdotto dal R 6.7.2016; in vigore dal 8.7.2016 - BU 2016, 334.
 51 Art. introdotto dal R 6.7.2016; in vigore dal 8.7.2016 - BU 2016, 334.
-47
+52 Art. introdotto dal R 6.7.2016; in vigore dal 8.7.2016 - BU 2016, 334.
 48
+49
 
 11
 
@@ -786,23 +788,23 @@ modificate per accordo delle parti, nemmeno col consenso dell'autorità, tranne 
 espressamente previsti dalla legge, dai piani o dai regolamenti.
 2Le restrizioni di diritto pubblico sussistono anche senza iscrizione nel registro fondiario.
 Ritrovamenti archeologici
-Art. 5052 Chiunque, scavando nel proprio terreno o nell’altrui terreno, scopre oggetti archeologici,
+Art. 5053 Chiunque, scavando nel proprio terreno o nell’altrui terreno, scopre oggetti archeologici,
 reliquie o altre costruzioni antiche, deve sospendere lo scavo, provvedere perché nessuno
 manometta i ritrovamenti e darne immediata notizia al Municipio e all’Ufficio dei beni culturali.
 Notifica delle decisioni al Dipartimento
 
-52
+53
 
 12
 
 Art. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
 
 705.110
-Art. 5153 Tutte le decisioni di concessione della licenza edilizia, siano esse nella forma della
+Art. 5154 Tutte le decisioni di concessione della licenza edilizia, siano esse nella forma della
 procedura ordinaria (art. 4 ss. LE), di sospensione lavori (art. 42 cpv. 1 LE), di demolizione (art. 43
 LE) e di sanzione pecuniaria (art. 44 LE) devono essere notificate anche all’UDC.
 Vidimazione dei piani
-Art. 51a54 Nell’ambito delle procedure riguardanti edifici o impianti situati fuori zona edificabile,
+Art. 51a55 Nell’ambito delle procedure riguardanti edifici o impianti situati fuori zona edificabile,
 l’UDC vidima con un timbro i piani della domanda di costruzione che sono stati oggetto di un esame
 sfociato in un preavviso favorevole.
 Vigilanza
@@ -810,7 +812,7 @@ Art. 52
 Il Dipartimento vigila sull'osservanza della legge nei Comuni, facendone rapporto al
 Consiglio di Stato nei casi in cui si giustifichi l'intervento d'ufficio previsto dall'art. 48 cpv. 2 LE.
 Prestazioni del Dipartimento ai Comuni
-Art. 52a55 1Le prestazioni fornite dal Dipartimento o dai suoi servizi a favore dei Comuni
+Art. 52a56 1Le prestazioni fornite dal Dipartimento o dai suoi servizi a favore dei Comuni
 conformemente all’art. 3 cpv. 2 della legge sono remunerate in funzione della classe di stipendio dei
 funzionari coinvolti e secondo il seguente tariffario:
 Classe stipendio
@@ -825,255 +827,163 @@ fr. 122.-2I Comuni richiedenti sono inoltre tenuti a rifondere al Dipartimento l
 trasferte ed altri costi.
 3Le tasse e le spese di cui al presente articolo sono addebitate direttamente sul conto StatoComune.
 Tassa per l’esame delle notifiche
-Art. 52b56 1Per l’esame delle notifiche ai sensi dell’art. 6 cpv. 2 la tassa cantonale ammonta a fr.
+Art. 52b57 1Per l’esame delle notifiche ai sensi dell’art. 6 cpv. 2 la tassa cantonale ammonta a fr.
 50.-- per ogni preavviso.
 2Essa è prelevata dal Municipio ed è successivamente accreditata al Cantone sul conto StatoComune a cura del servizio cantonale che ha rilasciato il preavviso.
 Rappresentanza
-Art. 52c57 L’UDC rappresenta il Cantone per tutto quanto attiene la gestione di procedure edilizie
+Art. 52c58 L’UDC rappresenta il Cantone per tutto quanto attiene la gestione di procedure edilizie
 secondo la legislazione edilizia cantonale e federale, incluse le relative vertenze.
 Disposizioni finali
-1Il regolamento di applicazione della legge edilizia, del 22 gennaio 1974 è abrogato.
+1Il regolamento di applicazione della legge edilizia del 22 gennaio 1974 è abrogato.
 Art. 53
 2Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra
 in vigore il 1° gennaio 1993.
 Pubblicato nel BU 1993, 10.
-Allegato 158
+Allegato 159
 Elenco della legislazione che prevede competenze cantonali
 
 Art. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70; precedente modifica: BU 1996,
 377.
-54 Art. introdotto dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174.
-55 Art. introdotto dal R 17.9.2013; in vigore dal 1.1.2014 - BU 2013, 391.
+55 Art. introdotto dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174.
 56 Art. introdotto dal R 17.9.2013; in vigore dal 1.1.2014 - BU 2013, 391.
-57 Art. introdotto dal R 13.12.2023; in vigore dal 1.1.2024 - BU 2023, 381.
-58 Allegato modificato dal R 26.6.2001; in vigore dal 3.7.2001 - BU 2001, 175; precedente modifica: BU
-1996, 384.
-53
+57 Art. introdotto dal R 17.9.2013; in vigore dal 1.1.2014 - BU 2013, 391.
+58 Art. introdotto dal R 13.12.2023; in vigore dal 1.1.2024 - BU 2023, 381.
+59 Allegato modificato dal R 20.3.2024; in vigore dal 22.3.2024 - BU 2024, 82; precedenti modifiche: BU
+1996, 384; BU 2001, 175.
+54
 
 13
 
 705.110
-1. 2. -
-
-Legge federale sulla protezione dell'ambiente (LPA) del 7 ottobre 1983: art. 9 esame
-dell'impatto sull'ambiente;
-Ordinanza federale contro l'inquinamento atmosferico (OIAt) del 16 dicembre 1985;
-Ordinanza federale contro l'inquinamento fonico (OIF) del 15 dicembre 1986;
-Ordinanza federale sulle sostanze pericolose per l'ambiente (Osost) del 9 giugno 1986;
-Ordinanza federale concernente l'esame dell'impatto sull'ambiente (OEIA) del 19 ottobre
-1988;
-Ordinanza federale sulla protezione contro gli incendi rilevanti (OPIR) del 27 febbraio 1991;
-Ordinanza federale sull'impiego parsimonioso e razionale dell'energia del 22 gennaio 1992;
-Ordinanza tecnica sui rifiuti (OTR) del 10 dicembre 1990;
-Decreto federale sull'impiego parsimonioso e razionale dell'energia del 14 dicembre 1990;
-Decreto legislativo di applicazione della Legge federale sulla protezione dell'ambiente del 7
-ottobre 1983 del 16 dicembre 1991;
-Decreto esecutivo concernente la pulizia periodica degli impianti calorici a combustione del
-19 settembre 1979;
-Decreto esecutivo concernente il divieto dei fuochi all'aperto e il compostaggio degli scarti
-vegetali del 21 ottobre 1987;
-Ordinanza sulla protezione dalle radiazioni non ionizzanti (ORNI) del 23 dicembre 1999;
-Regolamento di applicazione dell’Ordinanza federale sulla protezione da radiazioni non
-ionizzanti (RORNI) del 26 giugno 2001;
-
-3. -
-
-Legge federale sulla protezione della natura e del paesaggio del 1° luglio 1966: art. 18;
-Ordinanza federale sulla protezione della natura e del paesaggio del 16 gennaio 1991: art.
-14;
-
-4. -
-
-Legge federale sulle foreste (LFo) del 4 ottobre 1991: art. 3 seg; art 17;
-Ordinanza federale sulle foreste (OFo);
-Legge cantonale d'applicazione della Legge federale 11.10.1902-13.3.1903, del 26.6.1912;
-
-5. -
-
-Legge federale sulla protezione delle acque (LPAc) del 24 gennaio 1991;
-Ordinanza federale generale sulla protezione delle acque (OGen) del 19 giugno 1972;
-Ordinanza federale sull'immissione delle acque di rifiuto dell'8 dicembre 1975;
-Ordinanza federale contro l'inquinamento delle acque con liquidi nocivi (Oliq) del 28
-settembre 1981;
-Legge cantonale di applicazione della LF sulla protezione delle acque dall'inquinamento, del
-2 aprile 1975: art. 80 ogni intervento che possa avere effetto sulle acque;
-
-6. 7. -
+1.
+Legge federale sulla pianificazione del territorio del 22 giugno 1979 (LPT; RS 700)
+Ordinanza sulla pianificazione del territorio del 28 giugno 2000 (OPT; RS 700.1)
+Legge sullo sviluppo territoriale del 21 giugno 2011 (LST; RL 701.100)
+Regolamento sullo sviluppo territoriale del 20 dicembre 2011 (RLST; RL 701.110)
+2.
+Legge federale sulla protezione dell'ambiente del 7 ottobre 1983 (LPAmb; RS 814.01)
+Ordinanza contro l'inquinamento atmosferico del 16 dicembre 1985 (OIAt; RS 814.318.142.1)
+Ordinanza contro l'inquinamento fonico del 15 dicembre 1986 (OIF; RS 814.41)
+Ordinanza concernente l'esame dell'impatto sull'ambiente del 19 ottobre 1988 (OEIA; RS 814.011)
+Ordinanza sulla protezione contro gli incendi rilevanti del 27 febbraio 1991 (OPIR; RS 814.012)
+Ordinanza sulla prevenzione e lo smaltimento dei rifiuti del 4 dicembre 2015 (OPSR; RS 814.600)
+Ordinanza contro il deterioramento del suolo del 1° luglio 1998 (O suolo; RS 814.12)
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici del 18 maggio 2005 (ORRPChim; RS
+814.81)
+Legge cantonale di applicazione della legge federale sulla protezione dell'ambiente del 24 marzo
+2004 (LALPAmb; RL 831.100)
+Ordinanza sulla protezione dalle radiazioni non ionizzanti del 23 dicembre 1999 (ORNI; RS 814.710)
+Regolamento di applicazione dell’ordinanza federale sulla protezione da radiazioni non ionizzanti
+del 26 giugno 2001 (RORNI; RL 837.110)
+Legge federale sulla protezione contro le sostanze chimiche e i preparati pericolosi del 15 dicembre
+2000 (LPChim; RS 813.1)
+Legge federale sull’energia del 30 settembre 2016 (LEne; RS 730.0)
+Ordinanza sull'energia del 1° novembre 2017 (OEn; RS 730.01)
+Legge cantonale sull’energia del 8 febbraio 1994 (Len; RL 740.100)
+Regolamento sull’utilizzazione dell’energia del 15 marzo 2023 (RUEn; RL 740.110)
+3.
+Legge federale sulla protezione della natura e del paesaggio del 1° luglio 1966 (LPN; RS 451)
+Ordinanza sulla protezione della natura e del paesaggio del 16 gennaio 1991 (OPN; RS 451.1)
+4.
+Legge federale sulle foreste del 4 ottobre 1991 (LFo; RS 921.0)
+Ordinanza sulle foreste del 30 novembre 1992 (OFo; RS 921.01)
+Legge cantonale sulle foreste del 21 aprile 1998 (LCFo; RL 921.100)
+5.
+Legge federale sulla protezione delle acque del 24 gennaio 1991 (LPAc; RS 814.20)
+Ordinanza sulla protezione delle acque del 28 ottobre 1998 (OPAc; RS 814.201)
+Legge d’applicazione della legge federale contro l’inquinamento delle acque del 2 aprile 1975 (RL
+833.100)
+6.
+Ordinanza sugli impianti a fune adibiti al trasporto di persone del 21 dicembre 2006 (OIFT; RS
+743.011)
+Concordato concernente gli impianti di trasporto a fune e le sciovie esonerati dalla concessione
+federale del 15 ottobre 1951 (RL 770.200)
+Regolamento concernente le funivie e le sciovie esonerate dalla concessione federale del 14
+dicembre 1982 (RLFun; RL 770.310)
+7.
+Legge federale sulla protezione degli animali del 16 dicembre 2005 (LPAn; RS 455)
+Ordinanza sulla protezione degli animali del 23 aprile 2008 (OPAn; RS 455.1)
+Legge di applicazione della legge federale sulla protezione degli animali del 10 febbraio 1987 (RL
+482.100)
+Regolamento di applicazione della legge cantonale sulla protezione degli animali del 30 giugno 1987
+(RL 482.110)
+8.
 
 14
 
-Legge federale sulla pianificazione del territorio (LPT) del 22 giugno 1979: art. 24/25 cpv. 1:
-edifici e impianti fuori delle zone edificabili;
-Ordinanza federale sulla pianificazione del territorio (OPT) del 2 ottobre 1989;
-Legge cantonale di applicazione della Legge federale sulla pianificazione del territorio;
-Regolamento della Legge cantonale di applicazione della legge federale sulla pianificazione
-del territorio;
-
-Ordinanza federale sul rilascio della concessione agli impianti di trasporto a fune dell'8
-novembre 1978;
-Ordinanza federale sulle funivie esenti dalla concessione federale e le sciovie del 22 marzo
-1972;
-Concordato concernente le teleferiche e le sciovie senza concessione federale del 15
-ottobre 1951 / 27 novembre 1972 (RS 743.22);
-Regolamento concernente le funivie e le sciovie esonerate dalla concessione federale del
-14 dicembre 1982 (RL 770.310);
-Legge federale sulla protezione degli animali (LPDA) del 9 marzo 1978;
-Ordinanza federale sulla protezione degli animali (OPA n) del 27 maggio 1981;
-Legge di applicazione della legge federale sulla protezione degli animali del 10 febbraio
-1987 (RL 482.100);
-Regolamento di applicazione della legge cantonale sulla protezione degli animali del 30
-giugno 1987 (RL 482.110);
-
 705.110
-8. -
+Legge sull'organizzazione della lotta contro gli incendi, gli inquinamenti e i danni della natura del 5
+febbraio 1996 (LLI; RL 835.100)
+9.
+Legge sulla protezione delle rive dei laghi del 20 novembre 1961 (RL 701.400)
+10.
+Legge sulla protezione dei beni culturali del 13 maggio 1997 (RL 445.100)
+Regolamento sulla protezione dei beni culturali del 6 aprile 2004 (RL 445.110)
+11.
+Legge edilizia cantonale del 13 marzo 1991 (RL 705.100)
+12.
+Legge di applicazione della legge federale sulle strade nazionali del 17 settembre 2007 (LALSN; RL
+725.200)
+Legge sulle strade del 23 marzo 1983 (RL 725.100)
+Regolamento d'applicazione della legge sulle strade del 13 dicembre 2023 (RStr; RL 725.110)
+13.
+Legge sui campeggi del 26 gennaio 2004 (RL 943.100)
+14.
+Legge sugli esercizi alberghieri e sulla ristorazione del 15 marzo 2023 (LEAR; RL 942.100)
+15.
+Legge sul cinema del 9 novembre 2005 (RL 443.100)
+16.
+Legge sul raggruppamento e la permuta dei terreni del 23 novembre 1970 (RL 702.100)
+17.
+Legge sulla protezione civile del 26 febbraio 2007 (LPCi; RL 520.100)
+18.
+Legge sulle acque sotterranee del 12 settembre 1978 (RL 722.300)
+Regolamento della legge sulle acque sotterranee del 19 gennaio 1979 (RL 722.310)
+Legge sull'utilizzazione delle acque del 7 ottobre 2002 (RL 721.100)
+Regolamento sull’utilizzazione delle acque del 29 aprile 2003 (RL 721.110)
+Legge sull’approvvigionamento idrico del 22 giugno 1994 (RL 722.100)
+19.
+Legge sui territori interessati da pericoli naturali del 29 maggio 2017 (LTPNat; RL 701.500)
+20.
+Legge sulla promozione della salute e il coordinamento sanitario del 18 aprile 1989 (LSan; RL
+801.100)
+Regolamento sull'igiene del suolo e dell'abitato del 14 ottobre 1958 (RL 831.350)
+Regolamento sull'igiene delle acque balneabili lacustri e fluviali del 12 luglio 2011 (RL 825.150)
+21.
+Legge federale sulle strade nazionali dell'8 marzo 1960 (LSN; RS 725.11)
+Legge cantonale di applicazione della legge federale sulle strade nazionali del 17 settembre 2007
+(LALSN; RL 725.200)
+Legge sulle strade del 23 marzo 1983 (RL 725.100)
+22.
+Legge federale sul lavoro nell'industria, nell'artigianato e nel commercio del 13 marzo 1964 (LL; RS
+822.11)
+Legge di applicazione della legge federale sul lavoro nell'industria, nell'artigianato e nel commercio
+e della legge federale sul lavoro a domicilio del 14 marzo 2011 (RL 843.100)
 
-Legge sull'organizzazione della lotta contro gli incendi, gli inquinamenti e i danni della natura
-(LLI), del 5 febbraio 1996 (RL 835.100);
-
-9. -
-
-DL sulla protezione delle bellezze naturali e del paesaggio, del 16 gennaio 1940: art. 2:
-progetti concernenti costruzioni, ampliamenti, rinnovazioni, trasformazioni e ricostruzioni di
-edifici e impianti nelle zone dichiarate sito pittoresco o disciplinate da piani di protezione
-delle bellezze naturali e del paesaggio o dall'elenco dei monumenti naturali e dei punti di
-vista protetti;
-Regolamento d'applicazione del decreto legislativo 16 gennaio 1940 sulla protezione delle
-bellezze naturali e del paesaggio del 22 gennaio 1974: art. 4 e 5;
-
-10. -
-
-Legge sulla protezione delle rive dei laghi, del 20 novembre 1961 (RL 701.400): art. 20:
-costruzioni, ampliamenti, rinnovazioni, trasformazioni e ricostruzioni di edifici e impianti nella
-zona protetta (cfr. art. 7);
-
-11. -
-
-Legge per la protezione dei monumenti storici ed artistici, del 15 aprile 1946: art. 7:
-manutenzione e di restauro dei monumenti; art. 12 costruzioni, ampliamenti, rinnovazioni,
-trasformazioni e ricostruzioni di edifici e impianti nelle zone protette e nelle immediate
-adiacenze dei monumenti;
-Decreto legislativo per la tutela dei ritrovamenti archeologici del 26.1.1942: art. 1;
-
-12. -
-
-Legge edilizia cantonale, del 13 marzo 1991 (RL 705.100): art. 25: deroghe alle distanze
-dalle strade cantonali; art. 34: costruzioni e impianti che richiedono lo scavo dell'ordine di
-almeno mc 10000;
-
-13. -
-
-Legge cantonale di applicazione della LF sulle strade nazionali, del 7 novembre 1960: art.
-6 e 12: costruzioni, ampliamenti, rinnovazioni, trasformazioni e ricostruzioni di edifici e
-impianti nelle zone riservate e nell'ambito degli allineamenti;
-Legge sulle strade del 23.3.1983 (RL 725.100): art. 47-52;
-Regolamento d'applicazione della Legge sulle strade del 22.12.1967;
-
-14. -
-
-Legge sui campeggi, del 16 aprile 1985: art. 18: formazione, ampliamento e relative
-costruzioni e impianti;
-
-15. -
-
-Legge sugli esercizi pubblici del 21.12.1994;
-
-16. -
-
-Legge sui cinematografi del 26.5.1986: art. 1;
-
-17. -
-
-Legge sul raggruppamento e la permuta dei terreni, del 23 novembre 1970 (RL 702.100):
-art. 6: modificazioni dello stato fisico dei fondi nel periodo intercorrente fra l'approvazione
-del progetto di massima e la definitiva approvazione del nuovo riparto dei fondi; art. 79:
-rimborso sussidi;
-
-18. -
-
-Legge cantonale di applicazione, della Legge federale sull'edilizia di protezione civile, del 7
-novembre 1988: art. 4: sistemazione di rifugi nelle nuove costruzioni e trasformazioni,
-concessione di deroghe;
-
-19. -
-
-Legge sulle acque sotterranee, del 12.9.1978 (RL 722.300 – 722.310): art. 31; i sondaggi,
-le trivellazioni o gli scavi in genere nelle zone di presenza di acque sotterranee devono
-essere autorizzati dal Dipartimento;
-Legge cantonale riguardante l'utilizzazione delle acque, del 17.5.1894: art. 1;
-
-20. -
-
-Legge sui territori soggetti a pericoli naturali, del 29.1.1990: art. 2, 6;
-
-21. -
-
-Legge sulla promozione della salute e il coordinamento sanitario (Legge sanitaria), del
-18.4.1989 (RL 801.100): art. 38 cpv. 2, stabili di uso pubblico e collettivo;
-Regolamento sull'igiene del suolo e dell'abitato, del 14.10.1958 (RL 831.350): art. 4, stabili
-di uso pubblico e collettivo;
-Regolamento sull'igiene delle acque balneabili del 13.4.1994: art. 8, piscine collettive.
-
-22. -
-
-Legge federale sulle strade nazionali dell'8 marzo 1960;
 15
 
 705.110
-23. -
 
-Legge cantonale di applicazione della Legge federale sulle strade nazionali;
-Legge sulle strade del 23 marzo 1983;
-Legge federale sul lavoro nell'industria, nell'artigianato e nel commercio del 13 marzo 1964
-(RS 822.11);
-Legge cantonale sul lavoro dell'11 novembre 1968 (RL 841.100).
-
-Allegato 259
+Allegato 260
 Elenco delle competenze delegate ai Municipi
 a) applicazione della legge federale sulle abitazioni secondarie (LASec) del 20 marzo 2015,
 riservato l’art. 44l;
 b) applicazione dell’art. 6 della legge sul raggruppamento e la permuta dei terreni del 23 novembre
 1970, previo avviso del geometra assuntore.
-Allegato 360
-Edifici e impianti che non richiedono la qualifica di tecnico riconosciuto in possesso di
-entrambi i certificati di specialista antincendio rilasciato da un ente accreditato secondo le
-norme SN EN ISO/IEC 17024 e di esperto antincendio AICAA
-1) Edifici e impianti industriali o artigianali per i quali sono previsti concetti di protezione
-antincendio standard (art. 10 della Norma antincendio AICAA 2015), di piccole dimensioni (art.
-13 cpv. 3 lett. d della Norma antincendio AICAA 2015) e che non presentano un rischio
-d’incendio elevato.
-2) Altri edifici e impianti per i quali sono previsti concetti di protezione antincendio standard (art.
-10 della Norma antincendio AICAA 2015), di altezza ridotta (art. 13 cpv. 3 lett. a della Norma
-antincendio AICAA 2015) e che rientrano nelle seguenti categorie:
-a) parcheggi con una superficie sino a 600 mq e al massimo 1 piano;
-b) immobili agricoli sino a 3000 mc;
-c) negozi sino a 1200 mq e con capienza massima di 100 persone;
-d) ristoranti e edifici/impianti con locali con capienza massima di 100 persone;
-e) scuole, asili, sale multiuso con locali con capienza massima di 100 persone;
-f) edifici amministrativi con superficie complessiva massima di 600 mq;
-g) attività di alloggio limitatamente al tipo b ai sensi dell’art. 13 cpv. 2 della Norma antincendio
-AICAA 2015;
-h) edifici abitativi;
-i)
-edifici in legno, solo se a destinazione abitativa.
-Allegato 461
-Edifici e impianti che richiedono la presentazione di un attestato di conformità antincendio
-in base all’art. 44d
-1) Edifici e impianti ad uso collettivo, quali ad esempio esercizi alberghieri e di ristorazione ai sensi
-della legge sugli esercizi alberghieri e sulla ristorazione del 1. giugno 2010 (Lear), istituti di cura
-(ospedali, case di riposo, ecc.) e scuole.
-2) Fabbriche (edifici industriali, artigianali e amministrativi), empori (negozi e locali di vendita),
-sale di svago.
-3) Edifici di grande mole e segnatamente: edifici con più unità abitative, edifici con locali in cui
-possono trattenersi più di 100 persone, edifici alti (con un’altezza complessiva maggiore a 30
-metri), edifici amministrativi con una superficie complessiva maggiore a 600 mq, parcheggi con
-superficie complessiva maggiore a 600 mq.
-4) Costruzioni prevalentemente sotterranee indipendenti da un edificio.
-5) Impianti per il deposito di carburante e gas.
+Allegato 3
+
+…61
+
+Allegato 4
+
+…62
+
 Allegato modificato dal R 6.7.2016; in vigore dal 8.7.2016 - BU 2016, 334; precedente modifica: BU
 2012, 616.
-60 Allegato modificato dal R 29.4.2015; in vigore dal 1.3.2015 - BU 2015, 208; precedente modifica: BU
-1996, 384.
-61 Allegato introdotto dal R 29.4.2015; in vigore dal 1.3.2015 - BU 2015, 208.
-59
+61 Allegato abrogato dal R 20.3.2024; in vigore dal 22.3.2024 - BU 2024, 82; precedenti modifiche: BU
+1996, 384; BU 2015, 208.
+62 Allegato abrogato dal R 20.3.2024; in vigore dal 22.3.2024 - BU 2024, 82; precedente modifica: BU
+2015, 208;
+60
 
 16
