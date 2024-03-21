@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2024-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20240320/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20240320-it-xml-5.xml"
+version: "2024-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20240322/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20240322-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina
 
-del 4 marzo 2022 (Stato 20 marzo 2024)
+del 4 marzo 2022 (Stato 22 marzo 2024)
 
 Il Consiglio federale svizzero,
 
@@ -2097,8 +2097,8 @@ Il divieto di cui all’articolo 14*b* si applica ai beni di lusso di valore sup
 |  | 8418 10 00 | Frigoriferi, congelatori-conservatori e altro materiale, altre macchine e apparecchi per la produzione del freddo, con attrezzatura elettrica o di altra specie; pompe di calore diverse dalle macchine e apparecchi per il condizionamento dell’aria della voce 8415, combinazioni di frigoriferi e congelatori-conservatori, con sportelli o cassetti esterni separati, o una combinazione di tali elementi |
 |  | 8418 21 00 | Frigoriferi a compressione |
 |  | 8418 29 00 | Altri |
-|  | 8418 30 00 | mobili congelatori-conservatori, tipo baule, di capacità non eccedente 800 l |
-|  | 8418 40 00 | mobili congelatori-conservatori, tipo armadio, di capacità non eccedente 900 l |
+|  | 8418 30 00 | Mobili congelatori-conservatori, tipo baule, di capacità non eccedente 800 l |
+|  | 8418 40 00 | Mobili congelatori-conservatori, tipo armadio, di capacità non eccedente 900 l |
 |  | 8419 81 00 | Altri apparecchi e dispositivi, per la preparazione di bevande calde o per la cottura o per il riscaldamento delle vivande |
 |  | 8422 11 00 | Lavastoviglie di tipo familiare |
 |  | 8423 10 00 | Pesapersone, compresi pesabambini; bilance per uso casalingo |
@@ -2130,13 +2130,9 @@ Il divieto di cui all’articolo 14*b* si applica ai beni di lusso di valore sup
 |  | 8517 11 00 | Apparecchi telefonici per abbonati su filo con apparecchio «cordless» |
 |  | 8517 13 00 | Smartphone |
 |  | 8517 18 00 | Altri |
-| ex | 8529 10 00 | Antenne per interni, di apparecchi riceventi di radiodiffusione e di televisione, comprese quelle incorporate |
 |  | 8529 10 00 | Antenne e riflettori di antenne di ogni tipo; parti riconoscibili come destinate a essere utilizzate insieme a tali oggetti |
 |  | 8531 10 00 | Apparecchi elettrici di avvertimento contro il furto e l’incendio e apparecchi simili |
-| ex | 8543 70 | Macchine elettriche con funzioni di traduzione o dizionario |
-| ex | 8543 70 | Amplificatori d’antenne |
-| ex | 8543 70 | Lettini e lampade solari e simili apparecchi per abbronzatura |
-| ex | 8543 70 | Altri |
+|  | 8543 70 | Macchine elettriche con funzioni di traduzione o dizionario, amplificatori d’antenne, lettini e lampade solari e simili apparecchi per abbronzatura, altri |
 |  | 9504 50 00 | Mensole e macchine a videogiochi, diverse da quelle della voce 9504.30 |
 |  | 9504 90 00 | Altri |
 
@@ -2163,8 +2159,7 @@ Il divieto di cui all’articolo 14*b* si applica ai beni di lusso di valore sup
 |  | 8407 | Motori a pistone, con accensione per compressione (motori diesel o semi-diesel) |
 |  | 8409 | Parti riconoscibili come destinate, esclusivamente o principalmente, ai motori delle voci 8407 o 8408 |
 |  | 8428 60 00 | Teleferiche (comprese le seggiovie e sciovie); meccanismi di trazione per funicolari |
-| ex | 8512 30 | Apparecchi elettrici di avvertimento per la protezione contro il furto del tipo utilizzato per autoveicoli |
-| ex | 8512 30 | Altri |
+|  | 8512 30 | Apparecchi elettrici di avvertimento per la protezione contro il furto del tipo utilizzato per autoveicoli, altri |
 |  | 8512 40 | Tergicristalli, sbrinatori e dispositivi antiappannanti |
 |  | 8603 | Automotrici e elettromotrici, diverse da quelle della voce 8604 |
 |  | 8605 00 00 | Vetture per viaggiatori, bagagliai, carri postali e altre vetture speciali, per strade ferrate o simili (escluse le vetture della voce 8604) |
@@ -2213,7 +2208,7 @@ Il divieto di cui all’articolo 14*b* si applica ai beni di lusso di valore sup
 
 |  | Voce di tariffa <br>doganale | Designazione |
 |---|---|---|
-| ex | 97 | Oggetti d’arte, da collezione o di antichità |
+|  | 97 | Oggetti d’arte, da collezione o di antichità |
 
 ## 21. Articoli e attrezzature per sport ricreativi, tra cui sci, golf, immersione e sport acquatici
 
@@ -2606,8 +2601,8 @@ Allegato 27
 
 | Voce di tariffa<br>doganale | Designazione |
 |---|---|
-| ex 7113 | Minuterie e oggetti di gioielleria e loro parti, di metalli preziosi o di placcati o doppiati di metalli preziosi |
-| ex 7114 | Oggetti di oreficeria e loro parti, di metalli preziosi o di placcati o doppiati di metalli preziosi |
+| ex 7113 | Minuterie e oggetti di gioielleria e loro parti, di oro o contenenti oro o di placcati o doppiati di oro |
+| ex 7114 | Oggetti di oreficeria e loro parti, di oro o contenenti oro o di placcati o doppiati di oro |
 
 Allegato 27a
 
@@ -3062,7 +3057,7 @@ Software di progettazione e fabbricazione utilizzati nei settori dell’architet
 [^313]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/94 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^314]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/94 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^315]: In vigore dal 20 mar. 2024.
-[^316]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/94 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^316]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/123 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^317]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^318]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^319]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.

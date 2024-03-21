@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordonnance du 4 mars 2022 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2024-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20240320/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20240320-fr-xml-5.xml"
+version: "2024-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20240322/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20240322-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures en lien avec la situation <br>en Ukraine
 
-du 4 mars 2022 (État le 20 mars 2024)
+du 4 mars 2022 (État le 22 mars 2024)
 
 Le Conseil fédéral suisse,
 
@@ -1090,7 +1090,7 @@ Le SECO peut, après avoir consulté les services compétents du DFAE et du DFF,
 
 <sup>5</sup> Il peut, après avoir consulté les services compétents du DFAE et du DFF, autoriser des dérogations aux interdictions prévues à l’al. 1<sup>quater</sup>, pour autant que les logiciels soient nécessaires à la contribution de ressortissants russes à des projets *open source* internationaux.[^238]
 
-<sup>6</sup> Les personnes morales, entreprises et entités doivent déclarer au SECO d’ici au 31 juillet 2024, puis sur une base semestrielle, les services et logiciels qu’elles fournissent ou mettent à disposition conformément à l’art. 2, al. a.[^239]
+<sup>6</sup> Les personnes morales, entreprises et entités doivent déclarer au SECO d’ici au 31 juillet 2024, puis sur une base semestrielle, les services et logiciels qu’elles fournissent ou mettent à disposition conformément à l’art. 2, let. a.[^239]
 
 <sup>7</sup> La déclaration doit mentionner le nom du bénéficiaire ainsi que la nature et la valeur des services ou logiciels concernés.[^240]
 
@@ -2131,13 +2131,9 @@ Sauf indication contraire dans la présente annexe, l’interdiction prévue à 
 |  | 8517 11 00 | Postes téléphoniques d’usagers par fil à combinés sans fil |
 |  | 8517 13 00 | Téléphones intelligents |
 |  | 8517 18 00 | Autres |
-| ex | 8529 10 00 | Antennes d’intérieur pour récepteurs de radiodiffusion et de télévision, y compris celles à incorporer |
 |  | 8529 10 00 | Antennes et réflecteurs d’antennes de tous types; parties reconnaissables comme étant utilisées conjointement avec ces articles |
 |  | 8531 10 00 | Avertisseurs électriques pour la protection contre le vol ou l’incendie et appareils similaires |
-| ex | 8543 70 | Machines électriques avec fonctions de traduction ou de dictionnaire |
-| ex | 8543 70 | Amplificateurs d’antennes |
-| ex | 8543 70 | Bancs et ciels solaires et appareils similaires pour le bronzage |
-| ex | 8543 70 | Autres |
+|  | 8543 70 | Machines électriques avec fonctions de traduction ou de dictionnaire, amplificateurs d’antennes, bancs et ciels solaires et appareils similaires pour le bronzage, autres |
 |  | 9504 50 00 | Consoles et machines de jeux vidéo, autres que celles du n<sup>o</sup> 9504.30 |
 |  | 9504 90 00 | Autres |
 
@@ -2164,8 +2160,7 @@ Sauf indication contraire dans la présente annexe, l’interdiction prévue à 
 |  | 8407 | Moteurs à piston alternatif ou rotatif, à allumage par étincelles (moteurs à explosion) |
 |  | 8409 | Parties reconnaissables comme étant exclusivement ou principalement destinées aux moteurs des n<sup>os</sup> 8407 ou 8408 |
 |  | 8428 60 00 | Téléphériques (y compris les télésièges et remonte-pentes); mécanismes de traction pour funiculaires |
-| ex | 8512 30 | Avertisseurs électriques pour la protection contre le vol des types utilisés pour véhicules automobiles |
-| ex | 8512 30 | Autres |
+|  | 8512 30 | Avertisseurs électriques pour la protection contre le vol des types utilisés pour véhicules automobiles, autres |
 |  | 8512 40 | Essuie-glaces, dégivreurs et dispositifs antibuée |
 |  | 8603 | Automotrices et autorails, autres que ceux du n<sup>o</sup> 8604 |
 |  | 8605 00 00 | Voitures à voyageurs, fourgons à bagages, voitures postales et autres voitures spéciales, pour voies ferrées ou similaires (à l’exclusion des voitures du n<sup>o</sup> 8604) |
@@ -2214,7 +2209,7 @@ Sauf indication contraire dans la présente annexe, l’interdiction prévue à 
 
 |  | Position tarifaire | Désignation |
 |---|---|---|
-| ex | 97 | Objets d’art, de collection ou d’antiquité |
+|  | 97 | Objets d’art, de collection ou d’antiquité |
 
 ## 21. Articles et équipements destinés à la pratique du sport, notamment du ski, du golf, de la plongée sous‑marine et des sports nautiques
 
@@ -2614,8 +2609,8 @@ Annexe 27
 
 | Position tarifaire | Désignation |
 |---|---|
-| ex 7113 | Articles de bijouterie ou de joaillerie et leurs parties, en métaux précieux ou en plaqués ou doublés de métaux précieux |
-| ex 7114 | Articles d’orfèvrerie et leurs parties, en métaux précieux ou en plaqués ou doublés de métaux précieux |
+| ex 7113 | Articles de bijouterie ou de joaillerie et leurs parties, en or, contenant de l’or ou en plaqués ou doublés d’or |
+| ex 7114 | Articles d’orfèvrerie et leurs parties, en or, contenant de l’or ou en plaqués ou doublés d’or |
 
 Annexe 27a
 
@@ -3078,7 +3073,7 @@ Logiciels de conception et de fabrication utilisés dans les domaines de l’arc
 [^308]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: : https://fedlex.data.admin.ch/eli/oc/2024/94 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^309]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: : https://fedlex.data.admin.ch/eli/oc/2024/94 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^310]: En vigueur depuis le 20 mars 2024.
-[^311]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: : https://fedlex.data.admin.ch/eli/oc/2024/94 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^311]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/123 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^312]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^313]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^314]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
