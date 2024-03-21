@@ -3,91 +3,94 @@ jurisdiction: "TI"
 number: "855.110"
 title: "Regolamento della legge sulle indennità di perdita di guadagno in caso di adozione"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/131801/it"
+version: "2024-03-22"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/343"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23453"
-format: "pdf"
+format: "portal-html"
 ---
 
-855.110
-
 Regolamento
+
 della legge sulle indennità di perdita di guadagno in caso di adozione
-(Reg. Lipga)
-(del 30 novembre 2016)
+
+(RLIPGA)[^1]
+
+del 30 novembre 2016 (stato 22 marzo 2024)
+
 IL CONSIGLIO DI STATO
+
 DELLA REPUBBLICA E CANTONE TICINO
-vista la legge sulle indennità di perdita di guadagno in caso di adozione del 23 settembre 2015;
+
+vista la legge sulle indennità di perdita di guadagno in caso di adozione del 23 settembre 2015 (LIPGA),
+
 decreta:
-Capitolo primo
-Disposizioni generali
-Vigilanza
-(art. 4 Lipga)
-Art. 1
-Il Dipartimento della sanità e della socialità esercita la vigilanza sull’applicazione della
-legge sulle indennità di perdita di guadagno in caso di adozione (in seguito Lipga). Allo scopo,
-esso si avvale dell’Istituto delle assicurazioni sociali.
-Capitolo secondo
-Indennità in caso di adozione
-A. Avente diritto in caso di adozione congiunta
-(art. 5 cpv. 3 Lipga)
-1Qualora il diritto all’indennità sia esercitato da entrambi i genitori, lo stesso è
-Art. 2
-riconosciuto al genitore che per primo ha depositato la richiesta.
-2Se la richiesta è depositata simultaneamente da entrambi i genitori, il diritto all’indennità spetta al
-genitore che ha esercitato attività lucrativa per il periodo più lungo, con riferimento all’art. 5 cpv. 1
-lett. b) Lipga.
-3La richiesta è considerata depositata al momento della ricezione del formulario ufficiale presso la
-Cassa cantonale di compensazione per gli assegni familiari.
-B. Estinzione del diritto
-(art. 9 cpv. 2 Lipga)
-1In caso di estinzione del diritto ai sensi dell’art. 9 cpv. 2 lett. a. Lipga, l’altro genitore
-Art. 3
-che soddisfa le condizioni di legge può fare valere l’indennità per i giorni restanti.
-2Allo scopo, il genitore inoltra richiesta alla Cassa cantonale di compensazione per gli assegni
-familiari.
-Capitolo terzo
-Finanziamento
-A. Contributi per il finanziamento
-I. Riscossione
-(art. 19 Lipga)
-1La Cassa di compensazione per gli assegni familiari fattura i contributi per il
-Art. 4
-finanziamento delle indennità di adozione presso le persone ad essa affiliate e tenute a contribuire
-unitamente alle persone senza attività lavorativa.
-2Per le persone senza attività lavorativa l’indennità di adozione è finanziata tramite un contributo
-percentuale prelevato sui contributi AVS pagati dalle stesse.
-II. Versamento al Fondo di compensazione
-(art. 22 Lipga)
-Art. 5
-La Cassa di compensazione per gli assegni familiari versa al Fondo di compensazione i
-contributi prelevati, nei termini e secondo le modalità definite dall’Istituto delle assicurazioni sociali.
 
-1
+# Capitolo primo Disposizioni generali
 
-855.110
-B. Spese amministrative
-(art. 21 Lipga)
-1Per la riscossione dei contributi è corrisposto alle Casse di compensazione per gli
-Art. 6
-assegni familiari un indennizzo pari all’1% sui contributi prelevati, ma almeno di 300.– franchi
-annui.
-2Per l’erogazione delle prestazioni è corrisposto alla Cassa cantonale di compensazione per gli
-assegni familiari un indennizzo commisurato ai costi effettivi sostenuti.
-C. Riserva di fluttuazione
-(art. 23 cpv. 2 Lipga)
-1La riserva di fluttuazione corrisponde a un minimo del 20% e a un massimo del 100%
-Art. 7
-delle uscite annue medie per le indennità di adozione.
-2La spesa annua media è calcolata considerando la spesa per le indennità di adozione degli ultimi
-tre anni.
-Capitolo quarto
-Disposizione finale
-Entrata in vigore
-Art. 8
-Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore
-il 1° gennaio 2017.
+###### Art. 1 Vigilanza (art. 4 LIPGA)
 
-Pubblicato nel BU 2016, 495.
+Il Dipartimento della sanità e della socialità esercita la vigilanza sull’applicazione della legge sulle indennità di perdita di guadagno in caso di adozione del 23 settembre 2015 (LIPGA). Allo scopo, esso si avvale dell’Istituto delle assicurazioni sociali.
 
-2
+# Capitolo secondo
+
+## Indennità in caso di adozione
+
+###### Art. 2[^2] A. Aventi diritto (art. 5 LIPGA)
+
+<sup>1</sup> Danno diritto all'indennità i minori ai sensi dell'articolo 2 lettera b LIPGA. Le condizioni dell'articolo 16t LIPG si applicano:
+
+- a) alla situazione precedente l’accoglimento del minore (art. 16t cpv. 1 lett. b LIPG);
+- b) alla situazione esistente al momento dell'accoglimento del minore (art. 16t cpv. 1 lett. c LIPG);
+- c) all'accoglimento contemporaneo di più adottandi (art. 16t cpv. 4 LIPG);
+- d) all'adozione del figliastro (art. 16t cpv. 5 LIPG).
+
+<sup>2</sup> In caso di adozione congiunta, se il diritto all’indennità è esercitato da entrambi i genitori per il medesimo giorno, il diritto è riconosciuto al genitore che per primo ha depositato la richiesta. La richiesta è considerata depositata al momento della ricezione del formulario ufficiale presso la Cassa cantonale di compensazione per gli assegni familiari. Se la richiesta è depositata simultaneamente, il diritto spetta, nell'ordine:
+
+- a) al genitore che ha esercitato un'attività lucrativa più a lungo durante il periodo minimo d'assicurazione (art. 16t cpv. 1 lett. b LIPG);
+- b) al genitore con il reddito più elevato sottoposto all’AVS.
+
+###### Art. 3[^3] B. Inizio ed estinzione del diritto (art. 9 LIPGA)
+
+<sup>1</sup> Per i genitori che non soddisfano la condizione di cui all'articolo 16t capoverso 1 lettera a LIPG, avendo accolto un minore d’età uguale o superiore ai quattro anni, il diritto all’indennità cantonale inizia il giorno in cui il minore è accolto a casa. L'indennità può essere riscossa entro il termine di sei mesi a partire dall'inizio del diritto.
+
+<sup>2</sup> In ogni caso, il diritto si estingue quando il minore raggiunge la maggiore età (art. 2 lett. b LIPGA).
+
+# Capitolo terzo
+
+## Finanziamento
+
+###### Art. 4 A. Contributi per il finanziamento – I. Riscossione (art. 19 LIPGA)
+
+<sup>1</sup> La Cassa di compensazione per gli assegni familiari fattura i contributi per il finanziamento delle indennità di adozione presso le persone ad essa affiliate e tenute a contribuire unitamente alle persone senza attività lavorativa.
+
+<sup>2</sup> Per le persone senza attività lavorativa l’indennità di adozione è finanziata tramite un contributo percentuale prelevato sui contributi AVS pagati dalle stesse.
+
+###### Art. 5 II. Versamento al Fondo di compensazione (art. 22 LIPGA)
+
+La Cassa di compensazione per gli assegni familiari versa al Fondo di compensazione i contributi prelevati, nei termini e secondo le modalità definite dall’Istituto delle assicurazioni sociali.
+
+###### Art. 6 B. Spese amministrative (art. 21 LIPGA)
+
+<sup>1</sup> Per la riscossione dei contributi è corrisposto alle Casse di compensazione per gli assegni familiari un indennizzo pari all’1% sui contributi prelevati, ma almeno di 300 franchi annui.
+
+<sup>2</sup> Per l’erogazione delle prestazioni è corrisposto alla Cassa cantonale di compensazione per gli assegni familiari un indennizzo commisurato ai costi effettivi sostenuti.
+
+###### Art. 7 C. Riserva di fluttuazione (art. 23 cpv. 2 LIPGA)
+
+<sup>1</sup> La riserva di fluttuazione corrisponde a un minimo del 20% e a un massimo del 100% delle uscite annue medie per le indennità di adozione.
+
+<sup>2</sup> La spesa annua media è calcolata considerando la spesa per le indennità di adozione degli ultimi tre anni.
+
+# Capitolo quarto
+
+## Disposizione finale
+
+###### Art. 8 Entrata in vigore
+
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore il 1° gennaio 2017.
+
+Pubblicato nel BU **2016**, 495.
+
+[^1]: Titolo modificato dal R 20.3.2024; in vigore dal 1.1.2024 - BU 2024, 81.
+[^2]: Art. modificato dal R 20.3.2024; in vigore dal 1.1.2024 - BU 2024, 81.
+[^3]: Art. modificato dal R 20.3.2024; in vigore dal 1.1.2024 - BU 2024, 81.
