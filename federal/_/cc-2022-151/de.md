@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Verordnung vom 4. März 2022 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2024-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20240320/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20240320-de-xml-5.xml"
+version: "2024-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20240322/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20240322-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen im Zusammenhang <br>mit der Situation in der Ukraine
 
-vom 4. März 2022 (Stand am 20. März 2024)
+vom 4. März 2022 (Stand am 22. März 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -2131,13 +2131,9 @@ Sofern in diesem Anhang nichts anderes angegeben ist, gilt das Verbot nach Artik
 |  | 8517 11 00 | drahtgebundene Telefonapparate mit drahtlosem Handapparat |
 |  | 8517 13 00 | Smartphones |
 |  | 8517 18 00 | andere |
-| ex | 8529 10 00 | Innenantennen für Rundfunk- und Fernsehempfang, einschliesslich Geräteeinbauantennen |
 |  | 8529 10 00 | Antennen und Antennenreflektoren aller Art; Teile, die erkennbar gemeinsam mit diesen Waren verwendet werden |
 |  | 8531 10 00 | elektrische Diebstahlalarmgeräte oder Feuermelder und ähnliche Geräte |
-| ex | 8543 70 | Geräte mit Übersetzungs- oder Wörterbuchfunktionen |
-| ex | 8543 70 | Antennenverstärker |
-| ex | 8543 70 | Sonnenbänke, Sonnenlampen und ähnliche Bräunungsgeräte |
-| ex | 8543 70 | andere |
+|  | 8543 70 | Geräte mit Übersetzungs- oder Wörterbuchfunktionen, Antennenverstärker, Sonnenbänke, Sonnenlampen und ähnliche Bräunungsgeräte, andere |
 |  | 9504 50 00 | Video-Spielkonsolen und -geräte, andere als solche der Nr. 9504.30 |
 |  | 9504 90 00 | andere |
 
@@ -2164,8 +2160,7 @@ Sofern in diesem Anhang nichts anderes angegeben ist, gilt das Verbot nach Artik
 |  | 8407 | Hubkolben- oder Kreiskolbenmotoren mit Funkenzündung (Verbrennungsmotoren) |
 |  | 8409 | Teile, erkennbar als ausschliesslich oder hauptsächlich für Motoren der Nr. 8407 oder 8408 bestimmt |
 |  | 8428 60 00 | Seilschwebebahnen (einschl. Sessellifte und Schlepplifte); Zugmechanismen für Standseilbahnen |
-| ex | 8512 30 | Diebstahlalarmanlagen von der für Kraftfahrzeuge verwendeten Art |
-| ex | 8512 30 | andere |
+|  | 8512 30 | Diebstahlalarmanlagen von der für Kraftfahrzeuge verwendeten Art, andere |
 |  | 8512 40 | Scheibenwischer, Scheibenentfroster und Vorrichtungen gegen das Beschlagen der Fensterscheiben |
 |  | 8603 | Triebwagen und Schienenbusse, ausgenommen solche der Nr. 8604 |
 |  | 8605 00 00 | Personenwagen, Gepäckwagen, Postwagen und andere schienengebundene Spezialwagen (ausg. Wagen der Nr. 8604) |
@@ -2214,7 +2209,7 @@ Sofern in diesem Anhang nichts anderes angegeben ist, gilt das Verbot nach Artik
 
 |  | Zolltarifnummer | Bezeichnung |
 |---|---|---|
-| ex | 97 | Kunstgegenstände, Sammlungsstücke und Antiquitäten |
+|  | 97 | Kunstgegenstände, Sammlungsstücke und Antiquitäten |
 
 ## 21. Artikel und Ausrüstung für Sport, einschliesslich Skifahren, Golf, Tauchen und Wassersport
 
@@ -2607,8 +2602,8 @@ Anhang 27
 
 | Zolltarifnummer | Bezeichnung |
 |---|---|
-| ex 7113 | Bijouterie und Juwelierwaren und Teile davon, aus Edelmetallen oder Edelmetallplattierungen |
-| ex 7114 | Gold- und Silberschmiedewaren und Teile davon, aus Edelmetallen oder Edelmetallplattierungen |
+| ex 7113 | Bijouterie und Juwelierwaren und Teile davon, aus Gold oder Gold erhaltend oder aus Goldplattierungen |
+| ex 7114 | Gold- und Silberschmiedewaren und Teile davon, aus Gold oder Gold erhaltend oder aus Goldplattierungen |
 
 Anhang 27a
 
@@ -3077,7 +3072,7 @@ Entwurfs- und Fertigungssoftware, die in den Bereichen Architektur, Ingenieurwes
 [^314]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/94 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^315]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/94 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^316]: In Kraft seit 20. März 2024.
-[^317]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/94 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^317]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/123 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^318]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^319]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^320]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
