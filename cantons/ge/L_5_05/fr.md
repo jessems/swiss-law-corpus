@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/231696/fr"
+version: "2024-03-23"
+source: "https://www.lexfind.ch/tolv/246896/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 23 mars 2024
 
 Loi sur les constructions et les
 installations diverses
@@ -135,14 +135,15 @@ commissions.(57)
 toutefois, les départements consultés se déterminent, en règle générale, sans délai. A l'échéance du délai de
 15 jours, le département peut statuer, considérant que le défaut de réponse équivaut à une approbation sans
 réserve.(57)
-10 Les demandes de pièces complémentaires ou de projet modifié sont formulées dans les 5 jours dès réception
-du dossier par les entités consultées. Le requérant dispose d'un délai de 10 jours pour y répondre. Passé ce
-délai et à défaut de justes motifs, le département renvoie la requête au requérant, le cas échéant, la refuse. (57)
+10 Les demandes de pièces complémentaires ou de projet modifié sont motivées et formulées dans les 5 jours
+dès réception du dossier par les entités consultées. Le requérant dispose d’un délai de 10 jours pour y répondre.
+Passé ce délai et à défaut de justes motifs, le département renvoie la requête au requérant, le cas échéant, la
+refuse. Le refus doit être motivé.(80)
 Source SILGENEVE PUBLIC, 2
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
 Procédure par annonce de travaux
-11 Lorsque des travaux décrits à l’alinéa 7 (72) ne nécessitent pas le préavis d’autres départements ou organismes
+11 Lorsque des travaux décrits à l’alinéa 7(72) ne nécessitent pas le préavis d’autres départements ou organismes
 
 intéressés, le département peut se borner à en publier l’annonce dans la Feuille d’avis officielle et ce dans un
 délai de 15 jours. L’annonce vaut autorisation de construire. Si aucun recours contre cette annonce n’a été
@@ -171,8 +172,10 @@ la demande. Dans le cadre d'une autorisation en procédure accélérée, le dél
 dispositions régissant les zones de développement, si l’importance du projet le justifie ou encore pour les
 entreprises soumises à la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964,
 le département peut prolonger le délai et en fixer l’échéance. Le requérant en est avisé par écrit.
-3 Lorsque le département demande des pièces ou renseignements complémentaires nécessaires, le délai est
-suspendu jusqu’à réception des documents. Le requérant en est avisé par écrit.
+3 Lorsque le département demande de manière motivée des pièces ou renseignements complémentaires
+nécessaires, le délai est suspendu jusqu’à réception des documents. Le requérant en est avisé par écrit. Dans
+le cadre de travaux améliorant la performance énergétique d’un bâtiment existant, la demande de pièces ou
+renseignements complémentaires motivée par le département ne suspend pas le délai.(80)
 4 Si le requérant n’a pas reçu de réponse dans le délai, il peut aviser le département, par lettre recommandée,
 qu’il va procéder à l’exécution de ses plans. A défaut de notification de la décision dans un nouveau délai de
 10 jours à compter de la réception de cet avis, le requérant est en droit de commencer les travaux.
@@ -190,7 +193,7 @@ Prolongation
 le département peut prolonger d’une année la validité de l’autorisation de construire; dans ce cas, la
 présentation des pièces prévues à l’article 2, alinéa 2, n’est pas exigible. (7)
 8 Sous réserve de circonstances exceptionnelles, l'autorisation ne peut être prolongée que deux fois. (42)
-9 La décision accordant une prolongation est publiée dans la Feuille d'avis officielle. (42)
+9 La décision accordant une prolongation est publiée dans la Feuille d'avis officielle.(42)
 Art. 5
 
 Demande préalable
@@ -198,14 +201,16 @@ Objet
 1 La demande préalable tend à obtenir du département une réponse sur l’implantation, la destination, le gabarit,
 le volume et la dévestiture du projet présenté.
 Conversion
-2 Le département peut traiter une demande définitive comme une demande préalable si la nature ou
-l’importance du projet justifient cette mesure. Le requérant en est avisé par écrit.
-Procédure ordinaire
+
 Source SILGENEVE PUBLIC, 3
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
-3 L’article 2, alinéas 1, 2 et 3, l’article 3, alinéas 1 à 5, ainsi que l’article 4, alinéas 1, 2 et 3, sont applicables,
+2 Le
 
+département peut traiter une demande définitive comme une demande préalable si la nature ou
+l’importance du projet justifient cette mesure. Le requérant en est avisé par écrit.
+Procédure ordinaire
+3 L’article 2, alinéas 1, 2 et 3, l’article 3, alinéas 1 à 5, ainsi que l’article 4, alinéas 1, 2 et 3, sont applicables,
 par analogie, à la demande préalable.(7)
 Demandes de renseignement
 4 Toutefois, si le département en est requis expressément, la demande préalable n’est pas publiée, à moins
@@ -241,7 +246,7 @@ c) la confection, le dépôt ou la vente de matières inflammables, explosives o
 cause,
 ne peuvent être occupées ou utilisées à un titre quelconque avant le dépôt au département d'un dossier de
 plans conformes à l'exécution et d'une attestation de conformité établie par un mandataire professionnellement
-qualifié, cas échéant le requérant, dans les cas prévus par les articles 2, alinéa 3, 2 e phrase, et 6.
+qualifié, cas échéant le requérant, dans les cas prévus par les articles 2, alinéa 3, 2e phrase, et 6.
 2 L'attestation certifie que les constructions ou installations sont conformes à l'autorisation de construire, aux
 conditions de celle-ci, ainsi qu'aux lois et règlements applicables au moment d'entrée en force de l'autorisation
 de construire.
@@ -258,15 +263,15 @@ Art. 8
 Visite des constructions, installations et dépôts
 1 Le département peut faire visiter en tout temps par ses agents ou ceux des départements intéressés les
 constructions, les installations et les dépôts en tout genre.
-2 Toutefois les logements habités ne peuvent être visités que si cela est nécessaire pour contrôler l’application
-de la loi, notamment en cas d’urgence, sur plainte relative à leur état de sécurité ou de salubrité ou si des
-travaux y sont ou y ont été exécutés.
 
 Source SILGENEVE PUBLIC, 4
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
-3 Si les intéressés ou les personnes qui les représentent sont absents ou refusent de laisser visiter les lieux, le
+2 Toutefois les logements habités ne peuvent être visités que si cela est nécessaire pour contrôler l’application
 
+de la loi, notamment en cas d’urgence, sur plainte relative à leur état de sécurité ou de salubrité ou si des
+travaux y sont ou y ont été exécutés.
+3 Si les intéressés ou les personnes qui les représentent sont absents ou refusent de laisser visiter les lieux, le
 département doit requérir l’assistance d’un commissaire(65) de police ou du maire de la commune pour faire
 ouvrir les locaux.
 4 Les propriétaires ou leurs mandataires, les architectes et les entrepreneurs sont tenus de faciliter l’exercice
@@ -329,11 +334,11 @@ commissions d'urbanisme et d'architecture, du 24 février 1961, est réservé.(3
 gabarit prescrit par la loi lorsque les constructions prévues :
 a) sont édifiées sur des terrains dont la surface libre est suffisante pour préserver les voisins des
 inconvénients que pourrait impliquer le supplément de hauteur;
-b) n'excèdent pas l'indice d'utilisation du sol qui résulterait de la stricte application de la loi;
-c) ne nuisent pas à l'harmonie de la silhouette de l'agglomération ni à la perception de sa topographie;
 Source SILGENEVE PUBLIC, 5
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
+b) n'excèdent pas l'indice d'utilisation du sol qui résulterait de la stricte application de la loi;
+c) ne nuisent pas à l'harmonie de la silhouette de l'agglomération ni à la perception de sa topographie;
 d) se justifient par leur aspect esthétique et leur destination et sont compatibles avec le caractère, l'harmonie
 et l'aménagement du quartier.
 L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961, est réservé. (36)
@@ -391,14 +396,15 @@ Esthétique des constructions
 1 Le département peut interdire ou n’autoriser que sous réserve de modification toute construction qui, par ses
 dimensions, sa situation ou son aspect extérieur nuirait au caractère ou à l’intérêt d’un quartier, d’une rue ou
 d’un chemin, d’un site naturel ou de points de vue accessibles au public.
-2 La décision du département se fonde notamment sur le préavis de la commission d’architecture ou, pour les
-objets qui sont de son ressort, sur celui de la commission des monuments, de la nature et des sites. Elle tient
-compte également, le cas échéant, de ceux émis par la commune ou les services compétents du département.(3)
+
 Source SILGENEVE PUBLIC, 6
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
-3 Le département peut subordonner la délivrance d’une autorisation de démolir à la présentation préalable par
+2 La décision du département se fonde notamment sur le préavis de la commission d’architecture ou, pour les
 
+objets qui sont de son ressort, sur celui de la commission des monuments, de la nature et des sites. Elle tient
+compte également, le cas échéant, de ceux émis par la commune ou les services compétents du département.(3)
+3 Le département peut subordonner la délivrance d’une autorisation de démolir à la présentation préalable par
 le requérant d’un projet de nouvelle construction dont l’exécution soit assurée dans un délai maximum de 10
 ans. La loi sur les démolitions, transformations et rénovations de maisons d’habitation est réservée.
 4 Il est interdit d’entreposer sur des terrains des objets nuisibles au bon aspect d’une rue, d’un chemin ou d’un
@@ -464,15 +470,18 @@ les zones de développement, du 29 juin 1957 (H ≤ 24).(7)
 4 Lorsqu’en bordure des voies publiques et privées la distance entre alignements est inférieure à 12 m, la
 hauteur du gabarit ne peut dépasser plus de 3 m les 5 tiers de cette distance; cette hauteur ne peut en aucun
 cas dépasser 18 m
-5
-(H ≤
-D + 3 ≤ 18).
-3
 Source SILGENEVE PUBLIC, 7
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
 
+(H ≤
+
 Section 2
+
+5
+3
+
+D + 3 ≤ 18).
 
 Rapport des constructions avec les limites de propriétés
 
@@ -538,11 +547,11 @@ construction de logements supplémentaires au sens des alinéas 3 à 5, la haute
 ne peut dépasser nulle part 30 m (H ≤ 30).(41)
 7 Les dispositions relatives à la protection du patrimoine, notamment les articles 89 et suivants de la présente
 loi, restent applicables, de même que celles des articles 10 et 11, des plans localisés de quartier au sens de la
-loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et
-de la loi générale sur les zones de développement, du 29 juin 1957.(41)
 Source SILGENEVE PUBLIC, 8
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
+loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et
+de la loi générale sur les zones de développement, du 29 juin 1957. (41)
 
 Section 2
 
@@ -617,12 +626,13 @@ plus de 6 m les trois quarts de la distance fixée entre alignements
 (H ≤
 D + 6).
 4
-La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions
-de l'article 29, alinéa 2
 Source SILGENEVE PUBLIC, 9
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
+La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions
+de l'article 29, alinéa 2
 5
+(H ≤
 D + 6).(41)
 3
 6 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 21 m (H ≤ 21). Afin de permettre la
@@ -632,7 +642,6 @@ ne peut dépasser nulle part 27 m (H ≤ 27).(41)
 loi, restent applicables, de même que celles des articles 10 et 11, des plans localisés de quartier au sens de la
 loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et
 de la loi générale sur les zones de développement, du 29 juin 1957.(41)
-(H ≤
 
 Section 2
 
@@ -694,13 +703,14 @@ Art. 32
 Dimensions du gabarit
 1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser la moitié de la
 distance fixée entre alignements augmentée de 1 m (H ≤ ½ D + 1).(56)
-2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux
-dispositions de l’article 34 (H ≤ D + 1).(56)
 Source SILGENEVE PUBLIC, 10
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
-3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 15 m en zone urbaine et 10 m en zone
+2 La
 
+hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux
+dispositions de l’article 34 (H ≤ D + 1).(56)
+3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 15 m en zone urbaine et 10 m en zone
 rurale; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier
 au sens de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9
 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 15 ou H ≤ 10).(7)
@@ -765,13 +775,13 @@ bloc.
 des sites, le département peut déroger à cette disposition lorsqu’il est fait application de l’article 21, alinéa 5.
 3 En aucun cas cette profondeur ne peut dépasser 20 m.
 Art. 38
+
 Constructions sur plusieurs rues
-Lorsqu’une construction, sans être à angle de rues, a des façades sur des rues de largeurs différentes, la
-hauteur de la ligne verticale du gabarit est fixée par les dimensions de la rue la plus large.
 Source SILGENEVE PUBLIC, 11
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
-
+Lorsqu’une construction, sans être à angle de rues, a des façades sur des rues de largeurs différentes, la
+hauteur de la ligne verticale du gabarit est fixée par les dimensions de la rue la plus large.
 Art. 39
 Saillies
 Le règlement d’application fixe les dimensions et la nature des saillies dont la construction peut être autorisée
@@ -841,12 +851,13 @@ Servitudes
 1 Lorsque les distances aux limites de propriétés et les distances en constructions ne sont assurées que par un
 accord entre propriétaires voisins, sans modification des limites de leurs parcelles, cet accord doit faire l’objet
 d’une servitude inscrite au registre foncier.
-2 L’autorisation de construire est subordonnée à la remise d’un extrait du registre foncier attestant que cette
-inscription a été opérée.
-3 Le règlement d’application fixe les termes dans lesquels la servitude doit être établie.
 Source SILGENEVE PUBLIC, 12
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
+2 L’autorisation de construire est subordonnée à la remise d’un extrait du registre foncier attestant que cette
+
+inscription a été opérée.
+3 Le règlement d’application fixe les termes dans lesquels la servitude doit être établie.
 
 Section 6
 
@@ -908,12 +919,13 @@ suffisant (une au moins par preneur de bail).
 3 Le règlement d’application détermine les conditions relatives à l’hygiène et à la sécurité des installations
 sanitaires, des salles de bains et des salles d’eau.
 Art. 54
+
 Ventilation
-Les WC, les cuisines, les laboratoires, les buanderies, les salles d’eau et, en général, tous les locaux dans
-lesquels se dégagent des vapeurs doivent être munis d’un moyen de ventilation autre que la fenêtre.
 Source SILGENEVE PUBLIC, 13
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
+Les WC, les cuisines, les laboratoires, les buanderies, les salles d’eau et, en général, tous les locaux dans
+lesquels se dégagent des vapeurs doivent être munis d’un moyen de ventilation autre que la fenêtre.
 Art. 55
 Fumée et suie
 1 Toutes les mesures nécessaires doivent être prises pour que la fumée, la suie et les produits de combustion
@@ -977,12 +989,13 @@ délibération municipale et après la consultation de la commission d’archite
 en ordre contigu ou sous forme d’habitat groupé dont la surface de plancher habitable n’excède pas 55%
 de la surface du terrain, 60% lorsque la construction est conforme à un standard de très haute performance
 énergétique (THPE), reconnue comme telle par le service compétent.(74)
-4bis Dans les communes qui n’ont pas défini de périmètres de densification accrue dans leur plan directeur
-communal, lorsque les circonstances le justifient et que cette mesure est compatible avec le caractère,
-l’harmonie et l’aménagement du quartier, le département peut accorder des dérogations conformes aux
 Source SILGENEVE PUBLIC, 14
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
+4bis Dans les communes qui n’ont pas défini de périmètres de densification accrue dans leur plan directeur
+
+communal, lorsque les circonstances le justifient et que cette mesure est compatible avec le caractère,
+l’harmonie et l’aménagement du quartier, le département peut accorder des dérogations conformes aux
 pourcentages et aux conditions de l’alinéa 4, lettres a et b. Pour toutes les demandes d’autorisation de
 construire déposées avant le 1er janvier 2023 un préavis communal favorable est nécessaire.(74)
 4ter Les pourcentages visés à l’alinéa 4 sont également applicables aux constructions rénovées qui respectent
@@ -1007,7 +1020,7 @@ compétent.(60)
 surfaces, tel que défini aux alinéas 8 et 9 du présent article, si la construction de garages au sous-sol permet
 de renoncer à l’édification de constructions de peu d’importance à destination de garages en surface. (3)
 11 Les dispositions du présent article ne sont pas applicables aux constructions agricoles, ainsi qu’aux bâtiments
-ou installations d’intérêt général dont l’emplacement est imposé par leur destination. (3)
+ou installations d’intérêt général dont l’emplacement est imposé par leur destination.(3)
 
 Section 2
 
@@ -1045,11 +1058,12 @@ Toitures et superstructures
 1 Les constructions peuvent être couvertes par une toiture en terrasse ou par un toit dont la pente ne peut
 excéder 35°. Des dérogations peuvent toutefois être accordées, sur préavis de la commission d’architecture, si
 des motifs d’esthétique le justifient.
-2 Des dérogations peuvent également être accordées en vue de faciliter la pose d’installations de captage de
-l’énergie solaire.
 Source SILGENEVE PUBLIC, 15
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
+2 Des dérogations peuvent également être accordées en vue de faciliter la pose d’installations de captage de
+
+l’énergie solaire.
 Art. 65
 Saillies
 Le règlement d’application fixe les dimensions et la nature des saillies dont la construction peut être autorisée
@@ -1107,23 +1121,22 @@ inscription a été opérée.
 3 Le règlement d’application fixe les termes dans lesquels la servitude doit être établie.
 
 Section 4
+Art. 72
 
 Vues droites
 
-Art. 72
 Baies et vues droites
+
+Source SILGENEVE PUBLIC, 16
+
+rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
 Les pièces servant à l’habitation de jour ou de nuit, les cuisines et les locaux où l’on travaille en permanence
 doivent être pourvus de baies ouvrant directement sur l’extérieur et disposant d’un champ de vue libre dénommé
 vue droite.
 Art. 73
-
 Calcul des vues droites
-Source SILGENEVE PUBLIC, 16
-
-rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
 1 La longueur des vues droites se calcule de la même manière que les distances entre constructions (art. 70).
 2 Elle est mesurée, pour chaque baie, perpendiculairement à la façade et sur une longueur de 4 m au moins.
-
 Le champ visuel d’une baie doit s’étendre en outre sur toute la hauteur et toute la largeur de cette baie.
 
 Section 5
@@ -1190,16 +1203,17 @@ alinéa 5, dernière phrase, de ladite loi.(55)
 2 Des logements ne peuvent être établis dans les zones industrielles ou artisanales que lorsqu’ils sont
 nécessaires pour assurer la garde ou la surveillance des installations.
 Art. 81
-Dérogations
-1 Le règlement d’application détermine la mesure dans laquelle il peut être dérogé aux distances entre
-constructions; ces dérogations ne doivent toutefois pas porter atteinte aux jours des locaux de travail.
-Constructions basses ou de peu d’importance
 
+Dérogations
 Source SILGENEVE PUBLIC, 17
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
-2 Des constructions basses ou de peu d’importance peuvent être édifiées à la limite de propriété ou à une
+1 Le
 
+règlement d’application détermine la mesure dans laquelle il peut être dérogé aux distances entre
+constructions; ces dérogations ne doivent toutefois pas porter atteinte aux jours des locaux de travail.
+Constructions basses ou de peu d’importance
+2 Des constructions basses ou de peu d’importance peuvent être édifiées à la limite de propriété ou à une
 distance inférieure à celle prévue à l’article 29, dans les conditions fixées par le règlement d’application.
 
 Chapitre VIII
@@ -1262,13 +1276,11 @@ Gabarit des constructions
 1 Le gabarit de hauteur des constructions ne doit pas dépasser la hauteur des bâtiments existants.
 2 Toutefois, sous réserve des autres dispositions de la loi, le département peut autoriser ou imposer des
 dérogations aux dispositions de l’alinéa 1 si une telle mesure est dictée par des raisons d’esthétique.
-Art. 88
-
-Assainissement des îlots
-
 Source SILGENEVE PUBLIC, 18
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
+Art. 88
+Assainissement des îlots
 En vue d’assainir un îlot ou d’améliorer l’aménagement des cours et jardins, le département peut subordonner
 l’octroi d’une autorisation de construire ou de transformer à des mesures telles que la démolition partielle ou
 totale de bâtiments, l’exécution de terrassements ou la suppression de murs de clôture.
@@ -1280,7 +1292,7 @@ du XXe siècle
 
 Art. 89
 Principes et buts
-1 L’unité architecturale et urbanistique des ensembles du XIX e siècle et du début du XX e siècle situés en dehors
+1 L’unité architecturale et urbanistique des ensembles du XIX e siècle et du début du XXe siècle situés en dehors
 des périmètres de protection :
 a) de la Vieille-Ville et du secteur sud des anciennes fortifications;
 b) du vieux Carouge,
@@ -1331,14 +1343,15 @@ Art. 93A(14) Normes spéciales
 1 Dans le secteur Rôtisserie-Pélisserie, il ne peut être édifié qu’un ensemble de bâtiments comprenant des
 habitations, ainsi que des locaux à usage administratif et un garage collectif souterrain, dont les modalités
 d’exploitation sont fixées par le Conseil d’Etat.
-2 Les constructions doivent s’harmoniser avec celles de la zone protégée de la Vieille-Ville et du secteur sud
-des anciennes fortifications selon l’article 83, ainsi qu’avec la salle de spectacle existante de l’Alhambra. Des
-liaisons entre la basse et la haute ville doivent être aménagées.
+
 Source SILGENEVE PUBLIC, 19
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
-3 Les demandes d’autorisation, à l’exception de celles instruites en procédure accélérée, sont soumises, pour
+2 Les constructions doivent s’harmoniser avec celles de la zone protégée de la Vieille-Ville et du secteur sud
 
+des anciennes fortifications selon l’article 83, ainsi qu’avec la salle de spectacle existante de l’Alhambra. Des
+liaisons entre la basse et la haute ville doivent être aménagées.
+3 Les demandes d’autorisation, à l’exception de celles instruites en procédure accélérée, sont soumises, pour
 préavis, à la commission des monuments, de la nature et des sites.(67)
 4 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à l’office du
 patrimoine et des sites.(67)
@@ -1393,14 +1406,16 @@ Le faîtage ne doit pas, par sa hauteur, nuire au caractère d’ensemble.
 2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites,
 accorder des dérogations aux dispositions de l'alinéa 1 pour harmoniser la toiture d'une construction avec celles
 des constructions voisines, ou pour d'autres motifs d'ordre esthétique. (45)
-Art. 100 Lucarnes
-1 Des lucarnes isolées ou groupées peuvent être établies sur cour au-dessus du gabarit défini par l’article 98,
-si elles ne nuisent pas à l’ordonnance générale des toitures et au caractère architectural du vieux Carouge.
-2 Dans les mêmes conditions, des lucarnes isolées peuvent être établies sur rue.
+Art. 100
+
+Lucarnes
 Source SILGENEVE PUBLIC, 20
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
+1 Des lucarnes isolées ou groupées peuvent être établies sur cour au-dessus du gabarit défini par l’article 98,
 
+si elles ne nuisent pas à l’ordonnance générale des toitures et au caractère architectural du vieux Carouge.
+2 Dans les mêmes conditions, des lucarnes isolées peuvent être établies sur rue.
 Art. 101 Distances aux limites de propriétés
 1 Sous réserve des autres dispositions de la loi, la distance entre une construction et une limite de propriétés
 privées doit être au moins égale aux deux tiers de la hauteur du gabarit de la construction envisagée et en
@@ -1426,7 +1441,7 @@ c) d'améliorer l'aménagement de cours et de jardins,
 le département peut, sur préavis de la commission des monuments, de la nature et des sites, subordonner la
 délivrance d'une autorisation de construire ou de transformer à certaines mesures, telles que le remaniement
 parcellaire ou la cession fiduciaire des droits à l'Etat, ainsi que la démolition partielle ou totale de bâtiments,
-l'exécution de terrassements ou la suppression de murs de clôture, de dépôts ou de parcs à voitures.(45)
+l'exécution de terrassements ou la suppression de murs de clôture, de dépôts ou de parcs à voitures. (45)
 2 L’aménagement de parcs à voitures en plein air ne peut être autorisé qu’à bien plaire et à la condition qu’ils
 ne nuisent pas à l’esthétique et à la salubrité.
 3 Des constructions basses peuvent être autorisées, dans les cours, lors d’une réalisation d’ensemble,
@@ -1442,7 +1457,7 @@ Villages protégés
 Art. 105 Limites de zone
 Sous réserve des dispositions de l’article 15 de la loi d’application de la loi fédérale sur l’aménagement du
 territoire, du 4 juin 1987, les limites exactes de zone des villages protégés sont déterminées par des plans de
-détail adoptés par le Conseil d’Etat sur préavis du département(46), de la commune intéressée, de la commission
+détail adoptés par le Conseil d’Etat sur préavis du département (46), de la commune intéressée, de la commission
 d’urbanisme et de la commission des monuments, de la nature et des sites.
 Art. 106(67) Dispositions spéciales
 1 Dans les villages protégés, le département, sur préavis de la commune et de la commission des monuments,
@@ -1455,13 +1470,14 @@ façades et de toitures, ainsi que les enseignes, attributs de commerce, panneau
 autres objets soumis à la vue du public, sont soumises, pour préavis, à la commune et à l’office du patrimoine
 et des sites.
 3 Les préavis sont motivés.
-4 En application de l’article 18a, alinéa 2, lettre a, de la loi fédérale sur l’aménagement du territoire, du 22 juin
-1979, et selon les modalités de l’article 1, alinéa 3, de la présente loi, la pose d’installations solaires n’est pas
 Source SILGENEVE PUBLIC, 21
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
+4 En application de l’article 18a, alinéa 2, lettre a, de la loi fédérale sur l’aménagement du territoire, du 22 juin
+
+1979, et selon les modalités de l’article 1, alinéa 3, de la présente loi, la pose d’installations solaires n’est pas
 soumise à autorisation de construire, sous réserve de l’alinéa 5 et dans les limites fixées par le droit fédéral, en
-particulier à l’article 32a de l’ordonnance fédérale sur l’aménagement du territoire, du 28 juin 2000. (77)
+particulier à l’article 32a de l’ordonnance fédérale sur l’aménagement du territoire, du 28 juin 2000.(77)
 5 La pose d’installations solaires sur des bâtiments au bénéfice d’une mesure de protection individuelle au sens
 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976, ou désignés par le droit
 fédéral comme bien culturel d’importance nationale est soumise à autorisation de construire, sur préavis de
@@ -1489,7 +1505,7 @@ aux exigences précitées.
 3 L’édification d’un garage collectif en excavation peut être imposée par le département à l’occasion de la
 construction d’un immeuble d’habitation ou d’activités professionnelles, notamment s’il en résulte une
 amélioration sensible de l’environnement ou de la circulation.
-Art. 109(9) Accessibilité des constructions et installations et adaptabilité des logements(70)
+Art. 109(9) Accessibilité des constructions et installations et adaptabilité des logements (70)
 1 Les constructions et installations, de même que leurs abords, doivent être conçus et aménagés de manière à
 en permettre l’accès et l’utilisation par tous les usagers, y compris ceux qui éprouvent des difficultés à s’orienter,
 à se mouvoir ou à communiquer.(49)
@@ -1501,7 +1517,7 @@ c) bâtiments comprenant des logements.(70)
 3 Le règlement d’application détermine les mesures à prendre dans les différentes catégories ci-dessus. Lors
 de son élaboration, le département consulte le département chargé de la politique du handicap et les milieux
 intéressés, notamment les associations actives depuis plus de 3 ans dans la défense des intérêts des
-personnes en situation de handicap et des personnes âgées.(70)
+personnes en situation de handicap et des personnes âgées. (70)
 4 Les nouveaux logements doivent être adaptables aux personnes en situation de handicap et doivent permettre
 leur utilisation par tous les visiteurs, cas échéant avec l'aide de tiers. (70)
 5 En outre, le département peut ordonner l’adaptation de bâtiments ou d’installations existants, plus
@@ -1519,7 +1535,6 @@ Les demandes de dérogation doivent être motivées.(70)
 Art. 110
 
 Exploitations rurales
-
 Source SILGENEVE PUBLIC, 22
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
@@ -1692,15 +1707,13 @@ entreprises d’office par le département.
 Il en informe les intéressés dans les délais les plus courts.
 3 Dans les autres cas, si le délai d’exécution est expiré sans résultat, il n’est procédé d’office aux mesures
 ordonnées qu’à l’échéance d’un nouveau délai d’au moins 5 jours, imparti par lettre recommandée.
-Art. 134
-
-Réfection des travaux
-
+Art. 134 Réfection des travaux
+Les travaux qui ne sont pas exécutés conformément aux mesures prescrites doivent être refaits sur demande
+du département et sont, au besoin, exécutés d’office.
 Source SILGENEVE PUBLIC, 25
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
-Les travaux qui ne sont pas exécutés conformément aux mesures prescrites doivent être refaits sur demande
-du département et sont, au besoin, exécutés d’office.
+
 Art. 135 Responsabilité civile et pénale
 L’exécution des ordonnances ou des travaux ne dégage en rien la responsabilité de l’intéressé pour les
 dommages causés à des tiers, avant, pendant ou après l’exécution des travaux, ni ne le libère des
@@ -1760,11 +1773,14 @@ de la présente loi.
 2 Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont solidairement obligées envers l’Etat
 au paiement de ces frais.
 3 La créance de l’Etat est productive d’intérêts au taux de 5% l’an dès la notification du bordereau.
+Art. 141
+
+Poursuites
 Source SILGENEVE PUBLIC, 26
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
-Art. 141 Poursuites
 1 Conformément aux dispositions générales de la loi sur la procédure administrative, du 12 septembre 1985,
+
 les décisions définitives infligeant une amende ou imposant le paiement d’une redevance, ainsi que les
 bordereaux définitifs relatifs aux émoluments administratifs et aux frais des travaux d’office sont assimilés à des
 jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11
@@ -1828,15 +1844,16 @@ l’environnement ou à la protection des monuments, de la nature ou des sites o
 4 La qualité pour recourir contre une autorisation de construire ou de transformer consacrant une inégalité qui
 affecte un nombre important de personnes handicapées appartient, en outre, aux associations d'importance
 nationale d'aide aux personnes handicapées qui existent depuis 10 ans au moins, selon la liste établie par le
+Conseil fédéral en annexe de l’ordonnance fédérale sur l’élimination des inégalités frappant les personnes
+handicapées, du 19 novembre 2003.(49)
 Source SILGENEVE PUBLIC, 27
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
-Conseil fédéral en annexe de l’ordonnance fédérale sur l’élimination des inégalités frappant les personnes
-handicapées, du 19 novembre 2003.(49)
 Composition du Tribunal administratif de première instance(48)
 5 En cas de recours formé contre les décisions rendues en vertu de la présente loi et de la loi sur les démolitions,
+
 transformations et rénovations de maisons d’habitation, du 25 janvier 1996, le Tribunal administratif de première
-instance(48) siège dans la composition prévue à l’article 45, alinéa 3, de cette dernière loi. (49)
+instance(48) siège dans la composition prévue à l’article 45, alinéa 3, de cette dernière loi.(49)
 Art. 146 Moyens
 1 Le recours dirigé contre une autorisation définitive, précédée d’une autorisation préalable en force au sens de
 l’article 5, alinéa 1, ou d’un plan localisé de quartier en force, ne peut porter sur les objets tels qu’agréés par
@@ -1889,12 +1906,11 @@ loi.
 Art. 153 Restrictions du droit de propriété
 1 Les restrictions du droit de propriété résultant de l’application de la présente loi peuvent faire l’objet d’une
 mention au registre foncier.
+2 Lorsqu’une autorisation de construire implique, pour assurer le respect de conditions dont elle est assortie en
+vertu de la présente loi ou de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
 Source SILGENEVE PUBLIC, 28
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
-2 Lorsqu’une autorisation de construire implique, pour assurer le respect de conditions dont elle est assortie en
-
-vertu de la présente loi ou de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
 1987, une interdiction relative d’aliéner un immeuble dont il est fait mention au registre foncier, le conservateur
 écarte la réquisition translative de propriété qui n’a pas reçu l’agrément préalable du département.
 Art. 154 Emoluments
@@ -1918,6 +1934,7 @@ son entrée en vigueur.(70)
 
 Modification du 1er octobre 2020
 5 L’article 59, alinéas 3bis, 4 et 5, dans leur teneur du 1 er octobre 2020 s’applique aux demandes d’autorisation
+
 déposées après leur entrée en vigueur.(74)
 
 RSG
@@ -1931,7 +1948,7 @@ Modifications :
 1. n. : 108A
 2. n.t. : 117
 3. n. : 11/6, (d. : 49/2-4 >> 49/3-5) 49/2,
-(d. : 59/8 >> 59/11) 59/8-10;
+(d. : 59/8 >> 59/11) 59/8, 59/9, 59/10;
 n.t. : 15/2, 36, 42, 59/2, 77/2
 4. n.t. : 145/4
 5. n.t. : dénomination du département (105)
@@ -1941,8 +1958,9 @@ n.t. : 3/6, 5/3, 5/6, 9, 14, 19/3, 21/3, 23/3,
 25/3, 27/3, 29/2, 32/3, 34/2, 36/a, 36/c,
 42 (note), 59/7
 8. n. : chap. I du titre III, chap. II du titre III,
-section 1 du chap. II du titre III (119A119C), section 2 du chap. II du titre III
-(119D-119H),
+section 1 du chap. II du titre III, 119A,
+119B, 119C, section 2 du chap. II du
+titre III, 119D, 119E, 119F, 119G, 119H,
 section 3 du chap. II du titre III, 119I;
 n.t. : 113/3, 119
 9. n.t. : 109
@@ -1950,6 +1968,7 @@ n.t. : 113/3, 119
 11. n.t. : 118/1, 119B/4, 119B/7
 12. n.t. : dénomination du département (2/1,
 4/6, 11/4 phr. 1, 105, 123)
+13. n.t. : chap. VII du titre II, 80
 
 Date
 d'adoption
@@ -1992,16 +2011,19 @@ vigueur
 26.06.1993
 26.03.1994
 25.06.1994
+
+21.10.1994
+
+17.12.1994
 Source SILGENEVE PUBLIC, 29
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
-13. n.t. : chap. VII du titre II, 80
-14. n. : section 2B du chap. IX du titre II
-(93A-93B)
+14. n. : section 2B du chap. IX du titre II,
+93A, 93B
 15. n.t. : 59/4b, 75/1, 75/3
 16. n. : 3/7
 17. n. : (d. : 3/4-7 >> 3/5-8) 3/4; n.t. : 147
-18. n. : 12A-12C
+18. n. : 12A, 12B, 12C
 19. n.t. : 145/4
 20. n. : titre IIIA, 118A
 21. n. : 108/2, (d. : 121/2 >> 121/3) 121/2
@@ -2011,17 +2033,18 @@ rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
 25. n.t. : 128/1
 26. n.t. : section 1 du chap. III du titre VI,
 143/1, 145/3, 149/1
-27. a. : titre III A, 118A
+27. a. : titre IIIA, 118A
 28. n.t. : 118/1, 119B/4, 119/7
 29. n. : 3A
 30. n.t. : 4/6 phr. 2, 116, section 2 du chap.
 III du titre VI;
-a. : chap. I du titre III, 117-118, chap. II
+a. : chap. I du titre III, 117, 118, chap. II
 du titre III, section 1 du chap. II du titre III,
-119, 119A-119C, section 2 du chap. II du
-titre III, 119D-119H, section 3 du chap. II
-du titre III, 119I
-31. n. : (d. : 1/2 >> 1/5) 1/2, 1/3-4
+119, 119A, 119B, 119C, section 2 du
+chap. II du titre III, 119D, 119E, 119F,
+119G, 119H, section 3 du chap. II du titre
+III, 119I
+31. n. : (d. : 1/2 >> 1/5) 1/2, 1/3, 1/4
 32. n. : 82/2
 33. n. : (d. : 1/5 >> 1/6) 1/5
 34. n.t. : 5/4
@@ -2050,11 +2073,11 @@ n.t. : 7, 137/1, 137/5
 48. n.t. : rectification selon 7C/1, B 2 05
 (section 1 du chap. III du titre VI, 144/2,
 section 2 du chap. III du titre VI, 145/1,
+145/4, 147/1, 147/2, section 3 du chap. III
+du titre VI, 149/1, 149/2)
 
 21.10.1994
-21.10.1994
 
-17.12.1994
 01.04.1995
 
 17.11.1994
@@ -2146,8 +2169,6 @@ section 2 du chap. III du titre VI, 145/1,
 Source SILGENEVE PUBLIC, 30
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
-145/4, 147/1, 147/2, section 3 du chap. III
-du titre VI, 149/1, 149/2)
 49. n. : (d. : 109/3-5 >> 109/5-6) 109/3,
 (d. : 145/4 >> 145/5) 145/4, 156;
 n.t. : 109 (note), 109/1, 109/2, 109/5,
@@ -2204,6 +2225,7 @@ ACST/11/2021)
 76. n.t. : rectification selon 7C/1, B 2 05
 (123)
 77. n. : 106/5; n.t. : 106/4
+78. n. : 2/5
 
 28.01.2011
 
@@ -2292,19 +2314,23 @@ ACST/11/2021)
 31.08.2021
 
 25.11.2022
+12.05.2023
 
 28.01.2023
+08.07.2023
 Source SILGENEVE PUBLIC, 31
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
-78. n. : 2/5
 79. n.t. : rectification selon 7C/1, B 2 05
 (123)
+80. n.t. : 3/10, 4/3
 
-12.05.2023
 29.08.2023
 
-08.07.2023
 29.08.2023
+
+25.01.2024
+
+23.03.2024
 
 Source SILGENEVE PUBLIC, 32
