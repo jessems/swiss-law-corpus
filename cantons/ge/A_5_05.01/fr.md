@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2024-02-14"
-source: "https://www.lexfind.ch/tolv/235715/fr"
+version: "2024-03-23"
+source: "https://www.lexfind.ch/tolv/238719/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 14 février 2024
+Dernières modifications au 23 mars 2024
 
 Règlement d’application de la loi
 sur l’exercice des droits
@@ -938,18 +938,6 @@ Les groupements au sens de l’article 29A, alinéa 5, de la loi remplissent les
 4D du présent règlement à partir de la votation du 11 mars 2012.
 
 ANNEXES
-ANNEXE 1
-
-(31)
-
-ANNEXE 2
-
-(38)
-
-ANNEXE 3
-
-(38)
-
 ANNEXE 4
 
 (26)
@@ -963,6 +951,13 @@ Bardonnex
 Bellevue
 Bernex
 Carouge
+Cartigny
+Céligny
+Chêne-Bougeries
+Chêne-Bourg
+Choulex
+Collex-Bossy
+Collonge-Bellerive
 
 Gy
 Hermance
@@ -972,16 +967,16 @@ Meinier
 Meyrin
 Onex
 Perly-Certoux
+Plan-les-Ouates
+Pregny-Chambésy
+Presinge
+Puplinge
+Russin
+Satigny
+Soral
 Source SILGENEVE PUBLIC, 12
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
-Cartigny
-Céligny
-Chêne-Bougeries
-Chêne-Bourg
-Choulex
-Collex-Bossy
-Collonge-Bellerive
 Cologny
 Confignon
 Corsier
@@ -992,13 +987,6 @@ Grand-Saconnex
 
 ANNEXE 5
 
-Plan-les-Ouates
-Pregny-Chambésy
-Presinge
-Puplinge
-Russin
-Satigny
-Soral
 Thônex
 Troinex
 Vandœuvres
@@ -1006,7 +994,7 @@ Vernier
 Versoix
 Veyrier
 
-(39)
+(40)
 
 Nombre de signatures pour une initiative populaire ou un référendum (art. 3C)
 1.
@@ -1022,11 +1010,11 @@ d’électeurs
 2.
 
 Pourcentage
-3%
+2%
 
 Nombre de
 signatures
-8 307
+5 538
 
 Initiative populaire législative cantonale
 (art. 57, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
@@ -1039,11 +1027,11 @@ d’électeurs
 3.
 
 Pourcentage
-2%
+1,5%
 
 Nombre de
 signatures
-5 538
+4 153
 
 Référendum cantonal
 (art. 67, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
@@ -1056,11 +1044,11 @@ d’électeurs
 4.
 
 Pourcentage
-2%
+1,5%
 
 Nombre de
 signatures
-5 538
+4 153
 
 Initiative populaire communale ou référendum communal
 (art. 71, al. 1, et art. 77, al. 1, de la constitution de la République et canton de Genève, du 14 octobre
@@ -1070,21 +1058,6 @@ l'aboutissement d'une initiative populaire communale ou d'un référendum commun
 
 Communes
 Aire-la-Ville
-
-Nombre
-d’électeurs
-880
-
-Pourcentage
-16%
-
-Nombre de
-signatures
-140
-Source SILGENEVE PUBLIC, 13
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
-Communes
 Anières
 Avully
 Avusy
@@ -1094,6 +1067,7 @@ Bernex
 
 Nombre
 d’électeurs
+880
 1 670
 1 275
 1 084
@@ -1101,8 +1075,34 @@ d’électeurs
 2 477
 7 841
 
+Pourcentage
+10%
+10%
+10%
+10%
+10%
+10%
+5%, mais au
+minimum 300
+
+Nombre de
+signatures
+88
+167
+127
+108
+184
+247
+392
+
+Source SILGENEVE PUBLIC, 13
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
+Communes
 Carouge
 
+Nombre
+d’électeurs
 15 416
 
 Cartigny
@@ -1189,119 +1189,10 @@ Thônex
 
 Troinex
 Vandœuvres
+Vernier
 
 2 057
 1 947
-
-Pourcentage
-16%
-16%
-16%
-16%
-16%
-8%, mais au
-minimum 800
-8%, mais au
-minimum 800
-16%
-16%
-16%
-8%, mais au
-minimum 800
-8%, mais au
-minimum 800
-16%
-16%
-8%, mais au
-minimum 800
-16%
-16%
-16%
-16%
-4%, mais au
-minimum 2 400
-et au maximum
-3 200
-16%
-8%, mais au
-minimum 800
-16%
-16%
-16%
-16%
-8%, mais au
-minimum 800
-16%
-8%, mais au
-minimum 800
-8%, mais au
-minimum 800
-16%
-8%, mais au
-minimum 800
-16%
-16%
-16%
-16%
-16%
-16%
-8%, mais au
-minimum 800
-16%
-16%
-
-Nombre de
-signatures
-267
-204
-173
-295
-396
-800
-1 233
-119
-91
-185
-800
-800
-143
-174
-800
-632
-546
-255
-211
-3 200
-
-295
-800
-63
-143
-135
-85
-1 999
-244
-1 359
-1 081
-379
-800
-333
-87
-290
-60
-490
-108
-910
-329
-311
-Source SILGENEVE PUBLIC, 14
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
-Communes
-Vernier
-
-Nombre
-d’électeurs
 25 073
 
 Versoix
@@ -1315,21 +1206,108 @@ Veyrier
 ANNEXE 6
 
 Pourcentage
-8%, mais au
-minimum 800
-8%, mais au
-minimum 800
-8%, mais au
-minimum 800
+5%, mais au
+minimum 300
+10%
+10%
+10%
+5%, mais au
+minimum 300
+5%, mais au
+minimum 300
+10%
+10%
+5%, mais au
+minimum 300
+10%
+10%
+10%
+10%
+3%, mais au
+minimum 1 800
+et au maximum
+2 400
+10%
+5%, mais au
+minimum 300
+10%
+10%
+10%
+10%
+5%, mais au
+minimum 300
+10%
+5%, mais au
+minimum 300
+5%, mais au
+minimum 300
+10%
+5%, mais au
+minimum 300
+10%
+10%
+10%
+10%
+10%
+10%
+5%, mais au
+minimum 300
+10%
+10%
+5%, mais au
+minimum 300
+5%, mais au
+minimum 300
+5%, mais au
+minimum 300
 
 Nombre de
 signatures
-2 005
-800
-800
+770
+74
+56
+116
+453
+318
+89
+108
+300
+395
+341
+159
+132
+2 400
+
+184
+378
+39
+89
+84
+53
+1 249
+152
+849
+676
+237
+439
+208
+54
+181
+37
+306
+67
+568
+205
+194
+1 253
+420
+415
 
 (13)
 
+Source SILGENEVE PUBLIC, 14
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
 Nombre minimal d’emplacements d’affichage par commune (art. 10A)
 Le nombre minimal d’emplacements d’affichage par commune est le suivant :
 Affichages
@@ -1471,6 +1449,42 @@ Plan-les-Ouates
 1 x 21
 21
 0
+Pregny1 x 21
+21
+0
+Chambésy
+Presinge
+1 x 21
+21
+0
+Puplinge
+1 x 21
+21
+0
+Russin
+1 x 21
+21
+0
+Satigny
+1 x 21
+21
+0
+Soral
+1 x 21
+21
+0
+Thônex
+2 x 21
+42
+42
+Troinex
+1 x 21
+21
+0
+Vandœuvres
+1 x 21
+21
+0
 Affichages
 temporaires en
 grappes
@@ -1509,6 +1523,15 @@ Totaux
 126
 21
 21
+21
+21
+21
+21
+21
+21
+84
+21
+21
 Source SILGENEVE PUBLIC, 15
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
@@ -1518,53 +1541,27 @@ emplacements
 fixes
 Quantités Sous-total
 Quantités
+4 x 21
+84
+63
 1 x 21
 21
 0
+1 x 21
+21
+0
+1 878
+1 161
 Affichages
 temporaires en
 grappes
 
 Communes
-PregnyChambésy
-Presinge
-Puplinge
-Russin
-Satigny
-Soral
-Thônex
-Troinex
-Vandœuvres
 Vernier
 Versoix
 Veyrier
 
 RSG
-
-1 x 21
-1 x 21
-1 x 21
-1 x 21
-1 x 21
-2 x 21
-1 x 21
-1 x 21
-4 x 21
-1 x 21
-1 x 21
-
-21
-21
-21
-21
-21
-42
-21
-21
-84
-21
-21
-1 878
 
 Intitulé
 
@@ -1600,31 +1597,18 @@ a. : 8
 n.t. : 7/1, 10 (note);
 a. : 10/c, 10/d, 10/e, 10/f
 14. n.t. : 16, 17/3
+15. n.t. : rectification selon 7C/1, B 2 05
+(33/1 (sous-note))
+16. n.t. : annexe 4
+17. n.t. : annexe 5
+18. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+19. n.t. : annexe 4
+20. n. : 3D, 4/4, 4/5, (d. : 7/2 >> 7/3) 7/2,
+24/6, 26/3, 26A/3, (d. : 26B >> 26C) 26B,
+29/2;
+n.t. : 3B/1, 19/3, 21, 24/3, 24/4, 26/2,
 
 Totaux
-21
-
-0
-0
-0
-0
-0
-42
-0
-0
-63
-0
-0
-1 161
-
-21
-21
-21
-21
-21
-84
-21
-21
 147
 21
 21
@@ -1681,21 +1665,26 @@ vigueur
 01.06.2013
 
 24.04.2013
+09.07.2013
 
 01.06.2013
+09.07.2013
+
+24.07.2013
+12.02.2014
+15.05.2014
+11.06.2014
+03.09.2014
+
+01.09.2013
+15.02.2014
+15.05.2014
+01.09.2014
+06.09.2014
+
 Source SILGENEVE PUBLIC, 16
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
-15. n.t. : rectification selon 7C/1, B 2 05
-(33/1 (sous-note))
-16. n.t. : annexe 4
-17. n.t. : annexe 5
-18. n.t. : rectification selon 7C/1, B 2 05 (2/1)
-19. n.t. : annexe 4
-20. n. : 3D, 4/4, 4/5, (d. : 7/2 >> 7/3) 7/2,
-24/6, 26/3, 26A/3, (d. : 26B >> 26C) 26B,
-29/2;
-n.t. : 3B/1, 19/3, 21, 24/3, 24/4, 26/2,
 26C, 32/1f, 32/1g, 32/2, 33/2, 33/6;
 a. : 30
 21. n.t. : section 2 du chap. VI, 14A, section
@@ -1736,22 +1725,7 @@ n.t. : 4C/1, 4C/5 (sous-note), 4C/6 (sousnote), 4D (note), 4D/1 phr. 1, 4E (note
 4E/1, 4E/4 phr. 1, 4F (note), 4F/1, 4F/4
 phr. 1, annexe 2, annexe 3, annexe 5
 39. n.t. : annexe 5
-
-09.07.2013
-
-09.07.2013
-
-24.07.2013
-12.02.2014
-15.05.2014
-11.06.2014
-03.09.2014
-
-01.09.2013
-15.02.2014
-15.05.2014
-01.09.2014
-06.09.2014
+40. n.t. : annexe 5
 
 17.12.2014
 
@@ -1807,7 +1781,9 @@ phr. 1, annexe 2, annexe 3, annexe 5
 15.02.2023
 
 07.02.2024
+20.03.2024
 
 14.02.2024
+23.03.2024
 
 Source SILGENEVE PUBLIC, 17
