@@ -4,8 +4,8 @@ sr: "0.790.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/95_99_99"
 title: "Accordo del 22 aprile 1968 sul salvataggio ed il ricupero dei cosmonauti nonché sulla restituzione degli oggetti lanciati nello spazio extra-atmosferico"
 lang: "it"
-version: "2020-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/95_99_99/20200603/it/xml/fedlex-data-admin-ch-eli-cc-1970-95_99_99-20200603-it-xml-2.xml"
+version: "2024-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/95_99_99/20240325/it/xml/fedlex-data-admin-ch-eli-cc-1970-95_99_99-20240325-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,17 +17,9 @@ Traduzione
 
 Accordo<br>sul salvataggio ed il ricupero dei cosmonauti <br>nonché sulla restituzione degli oggetti lanciati <br>nello spazio extra-atmosferico
 
-Conchiuso a Londra, Mosca e Washington il 22 aprile 1968
+Conchiuso a Londra, Mosca e Washington il 22 aprile 1968<br>Firmato dalla Svizzera il 22 aprile 1968<br>Approvato dall’Assemblea federale il 2 ottobre 1969[^1]<br>Strumento di ratificazione depositato dalla Svizzera il 18 dicembre 1969<br>Entrato in vigore per la Svizzera il 18 dicembre 1969
 
-Firmato dalla Svizzera il 22 aprile 1968
-
-Approvato dall’Assemblea federale il 2 ottobre 1969[^1]
-
-Strumento di ratificazione depositato dalla Svizzera il 18 dicembre 1969
-
-Entrato in vigore per la Svizzera il 18 dicembre 1969
-
-(Stato 3 giugno 2020)
+(Stato 25 marzo 2024)
 
 Gli Stati partecipi del presente Accordo,
 
@@ -108,11 +100,12 @@ Fatto a Londra, Mosca e Washington, il 22 aprile 1968, in triplo esemplare.
 
 (Seguono le firme)
 
-Campo d’applicazione il 3 giugno 2020
+Campo d’applicazione il 25 marzo 2024
 
-| Stati partecipanti | Ratifica[^4] Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica[^4]<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Antigua e Barbuda | 26 dicembre | 1988 S | 1° novembre | 1981 |
+| Arabia Saudita | 11 novembre | 2021 A | 11 novembre | 2021 |
 | Argentina | 26 marzo | 1969 | 26 marzo | 1969 |
 | Armenia | 28 marzo | 2018 A | 28 marzo | 2018 |
 | Australia | 18 marzo | 1986 | 18 marzo | 1986 |
@@ -137,6 +130,9 @@ Campo d’applicazione il 3 giugno 2020
 | Croazia | 18 maggio | 1994 S | 8 ottobre | 1991 |
 | Cuba | 3 aprile | 1984 A | 3 aprile | 1984 |
 | Danimarca | 6 maggio | 1969 | 6 maggio | 1969 |
+
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
+|---|---|---|---|---|
 | Ecuador | 7 marzo | 1969 | 7 marzo | 1969 |
 | Egitto | 11 dicembre | 1968 | 11 dicembre | 1968 |
 | El Salvador | 19 febbraio | 1970 | 19 febbraio | 1970 |
@@ -181,20 +177,22 @@ Campo d’applicazione il 3 giugno 2020
 | Nigeria | 26 febbraio | 1973 | 26 febbraio | 1973 |
 | Norvegia | 20 aprile | 1970 | 20 aprile | 1970 |
 | Nuova Zelanda | 8 luglio | 1969 | 8 luglio | 1969 |
+| Oman | 4 febbraio | 2022 A | 4 febbraio | 2022 |
 | Paesi Bassi | 17 febbraio | 1981 | 17 febbraio | 1981 |
 | Aruba | 17 febbraio | 1981 | 17 febbraio | 1981 |
 | Curaçao | 17 febbraio | 1981 | 17 febbraio | 1981 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 17 febbraio | 1981 | 17 febbraio | 1981 |
+| Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba) | 17 febbraio | 1981 | 17 febbraio | 1981 |
 | Sint Maarten | 17 febbraio | 1981 | 17 febbraio | 1981 |
 | Pakistan | 17 ottobre | 1973 A | 17 ottobre | 1973 |
 | Papua Nuova Guinea | 27 ottobre | 1980 A | 27 ottobre | 1980 |
+| Paraguay | 26 gennaio | 2024 A | 26 gennaio | 2024 |
 | Perù | 21 marzo | 1979 A | 21 marzo | 1979 |
 | Polonia | 14 febbraio | 1969 | 14 febbraio | 1969 |
 | Portogallo | 25 marzo | 1970 | 25 marzo | 1970 |
 | Qatar | 13 marzo | 2012 A | 13 marzo | 2012 |
 | Regno Unito | 3 dicembre | 1968 | 3 dicembre | 1968 |
 | Anguilla | 3 dicembre | 1968 | 3 dicembre | 1968 |
-| Territori sotto la sovranità territoriale del Regno Unito | 3 dicembre | 1968 | 3 dicembre | 1968 |
+| Territori sotto la sovranità <br> territoriale del Regno Unito | 3 dicembre | 1968 | 3 dicembre | 1968 |
 | Romania* | 28 giugno | 1971 | 28 giugno | 1971 |
 | Russia | 3 dicembre | 1968 | 3 dicembre | 1968 |
 | Saint Vincent e Grenadine | 13 maggio | 1999 S | 3 dicembre | 1968 |
@@ -217,9 +215,9 @@ Campo d’applicazione il 3 giugno 2020
 | Ungheria** | 4 giugno | 1969 | 4 giugno | 1969 |
 | Uruguay | 25 febbraio | 1969 | 25 febbraio | 1969 |
 | Zambia | 20 agosto | 1973 A | 20 agosto | 1973 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Dal 3 dic. 1968 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
-| <sup>b</sup>Dal 25 mar. 1970 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal<br>20 dic. 1999. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Dal 3 dic. 1968 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| <sup>b</sup> Dal 25 mar. 1970 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal<br>20 dic. 1999. |  |  |  |  |
 
 [^1]: RU 1970 89
 [^2]: RS 0.790

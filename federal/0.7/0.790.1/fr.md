@@ -4,8 +4,8 @@ sr: "0.790.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/95_99_99"
 title: "Accord du 22 avril 1968 sur le sauvetage des astronautes, le retour des astronautes et la restitution des objets lancés dans l'espace extra-atmosphérique"
 lang: "fr"
-version: "2020-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/95_99_99/20200603/fr/xml/fedlex-data-admin-ch-eli-cc-1970-95_99_99-20200603-fr-xml-2.xml"
+version: "2024-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/95_99_99/20240325/fr/xml/fedlex-data-admin-ch-eli-cc-1970-95_99_99-20240325-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord<br>sur le sauvetage des astronautes, le retour des astronautes<br>et la r
 
 Conclu à Washington, Moscou et Londres le 22 avril 1968<br>Signé par la Suisse le 22 avril 1968<br>Approuvé par l’Assemblée fédérale le 2 octobre 1969[^1]<br>Instrument de ratification déposé par la Suisse le 18 décembre 1969<br>Entrée en vigueur pour la Suisse le 18 décembre 1969
 
-(Etat le 3 juin 2020)
+(État le 25 mars 2024)
 
 Les Parties contractantes,
 
@@ -98,7 +98,7 @@ Le présent Accord, dont les textes anglais, russe, espagnol, français et chino
 
 Fait en trois exemplaires, à Washington, Londres et Moscou, le vingt‑deux avril mil neuf cent soixante‑huit.
 
-Champ d’application le 3 juin 2020
+Champ d’application le 25 mars 2024
 
 | États parties | Ratification[^4] Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -106,6 +106,7 @@ Champ d’application le 3 juin 2020
 | [tab]Agence spatiale européenne (ASE) | 25 juin | 1975 | 31 décembre | 1975 |
 | Allemagne | 17 février | 1972 | 17 février | 1972 |
 | Antigua-et-Barbuda | 26 décembre | 1988 S | 1<sup>er</sup> novembre | 1981 |
+| Arabie Saoudite | 11 novembre | 2021 A | 11 novembre | 2021 |
 | Argentine | 26 mars | 1969 | 26 mars | 1969 |
 | Arménie | 28 mars | 2018 A | 28 mars | 2018 |
 | Australie | 18 mars | 1986 | 18 mars | 1986 |
@@ -174,12 +175,14 @@ Champ d’application le 3 juin 2020
 | Nigéria | 26 février | 1973 | 26 février | 1973 |
 | Norvège | 20 avril | 1970 | 20 avril | 1970 |
 | Nouvelle-Zélande | 8 juillet | 1969 | 8 juillet | 1969 |
+| Oman | 4 février | 2022 A | 4 février | 2022 |
 | Pakistan | 17 octobre | 1973 A | 17 octobre | 1973 |
 | Papouasie-Nouvelle-Guinée | 27 octobre | 1980 A | 27 octobre | 1980 |
+| Paraguay | 26 janvier | 2024 A | 26 janvier | 2024 |
 | Pays-Bas | 17 février | 1981 | 17 février | 1981 |
 | Aruba | 17 février | 1981 | 17 février | 1981 |
 | Curaçao | 17 février | 1981 | 17 février | 1981 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 17 février | 1981 | 17 février | 1981 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 17 février | 1981 | 17 février | 1981 |
 | Sint Maarten | 17 février | 1981 | 17 février | 1981 |
 | Pérou | 21 mars | 1979 A | 21 mars | 1979 |
 | Pologne | 14 février | 1969 | 14 février | 1969 |
@@ -207,7 +210,7 @@ Champ d’application le 3 juin 2020
 | Ukraine | 16 janvier | 1969 | 16 janvier | 1969 |
 | Uruguay | 25 février | 1969 | 25 février | 1969 |
 | Zambie | 20 août | 1973 A | 20 août | 1973 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Du 3 déc. 1968 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est également <br>applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup>Du 25 mars 1970 au 19 déc. 1999, la Conv. était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 déc. 1999, la conv. est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 3 déc. 1968 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est également <br>applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> Du 25 mars 1970 au 19 déc. 1999, la Conv. était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 déc. 1999, la conv. est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
 
 [^1]: RO 1970 89
 [^2]: RS 0.790

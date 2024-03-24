@@ -4,8 +4,8 @@ sr: "0.790.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/95_99_99"
 title: "Übereinkommen vom 22. April 1968 über die Rettung und die Rückführung von Raumfahrern sowie die Rückgabe von in den Weltraum gestarteten Gegenständen"
 lang: "de"
-version: "2020-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/95_99_99/20200603/de/xml/fedlex-data-admin-ch-eli-cc-1970-95_99_99-20200603-de-xml-2.xml"
+version: "2024-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/95_99_99/20240325/de/xml/fedlex-data-admin-ch-eli-cc-1970-95_99_99-20240325-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1970** 95; BBl **1969** I 857
 
 Abgeschlossen in Washington, Moskau und London am 22. April 1968 <br>Unterzeichnet von der Schweiz am 22. April 1968 <br>Von der Bundesversammlung genehmigt am 2. Oktober 1969[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 18. Dezember 1969 <br>In Kraft getreten für die Schweiz am 18. Dezember 1969
 
-(Stand am 3. Juni 2020)
+(Stand am 25. März 2024)
 
 Die Vertragsparteien,
 
@@ -100,7 +100,7 @@ Geschehen zu London, Moskau und Washington am 22. April 1968 in drei Urschriften
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 3. Juni 2020
+Geltungsbereich am 25. März 2024
 
 | Vertragsstaaten | Ratifikation<sup>[^4]</sup> Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -127,7 +127,7 @@ Geltungsbereich am 3. Juni 2020
 | El Salvador | 19. Februar | 1970 | 19. Februar | 1970 |
 | Eswatini | 9. Juni | 1969 B | 9. Juni | 1969 |
 | EUMETSAT | 19. Dezember | 2005 | 19. Dezember | 2005 |
-| [tab]Europäische Weltraum-Organisation (ESA) | 25. Juni | 1975 | 31. Dezember | 1975 |
+| Europäische Weltraum-Organisation <br> (ESA) | 25. Juni | 1975 | 31. Dezember | 1975 |
 | Fidschi | 14. Juli | 1972 N | 10. Oktober | 1970 |
 | Finnland | 10. September | 1970 | 10. September | 1970 |
 | Frankreich | 31. Dezember | 1975 B | 31. Dezember | 1975 |
@@ -175,9 +175,11 @@ Geltungsbereich am 3. Juni 2020
 | Niger | 15. Januar | 1969 | 15. Januar | 1969 |
 | Nigeria | 26. Februar | 1973 | 26. Februar | 1973 |
 | Norwegen | 20. April | 1970 | 20. April | 1970 |
+| Oman | 4. Februar | 2022 B | 4. Februar | 2022 |
 | Österreich | 19. Februar | 1970 | 19. Februar | 1970 |
 | Pakistan | 17. Oktober | 1973 B | 17. Oktober | 1973 |
 | Papua-Neuguinea | 27. Oktober | 1980 B | 27. Oktober | 1980 |
+| Paraguay | 26. Januar | 2024 B | 26. Januar | 2024 |
 | Peru | 21. März | 1979 B | 21. März | 1979 |
 | Polen | 14. Februar | 1969 | 14. Februar | 1969 |
 | Portugal | 25. März | 1970 | 25. März | 1970 |
@@ -185,6 +187,7 @@ Geltungsbereich am 3. Juni 2020
 | Russland | 3. Dezember | 1968 | 3. Dezember | 1968 |
 | Sambia | 20. August | 1973 B | 20. August | 1973 |
 | San Marino | 10. August | 1970 | 10. August | 1970 |
+| Saudi-Arabien | 11. November | 2021 B | 11. November | 2021 |
 | Schweden | 21. Juli | 1969 B | 21. Juli | 1969 |
 | Schweiz | 18. Dezember | 1969 | 18. Dezember | 1969 |
 | Serbien | 27. April | 1992 N | 1. März | 1971 |
@@ -209,7 +212,7 @@ Geltungsbereich am 3. Juni 2020
 | Anguilla | 3. Dezember | 1968 | 3. Dezember | 1968 |
 | Gebiete unter territorialer <br> Souveränität des Vereinigten <br> Königreichs | 3. Dezember | 1968 | 3. Dezember | 1968 |
 | Zypern | 17. Dezember | 1970 | 17. Dezember | 1970 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite des Vereinigten Königreichs Regierung: www.gov.uk/ > Topic > Government > Legislative process > Treaties for which the UK is depositary eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Vom 3. Dez. 1968 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 | <sup>b</sup> Vom 25. März 1970 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
 
