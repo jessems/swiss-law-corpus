@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/32"
 title: "Ordinance of 15 November 2017 on the Surveillance of Post and Telecommunications (SPTO)"
 short: "SPTO"
 lang: "en"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2018-32-20240101-en-xml-5.xml"
+version: "2024-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20240326/en/xml/fedlex-data-admin-ch-eli-cc-2018-32-20240326-en-xml-8.xml"
 format: "akn"
 ---
 
@@ -14,15 +14,15 @@ format: "akn"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-Ordinance<br>on the Surveillance of Post and Telecommunications
+Ordinance<br>on Post and Telecommunications Surveillance
 
-(SPTO)
+(OPTS)
 
-of 15 November 2017 (Status as of 1 January 2024)
+of 15 November 2017 (Status as of 26 March 2024)
 
 The Swiss Federal Council,
 
-based on the Federal Act of 18 March 2016[^1] on the Surveillance of Post and Telecommunications (SPTA), <br>on Articles 269<sup>bis</sup> paragraph 2, 269<sup>ter</sup> paragraph 4 and 445 of the Criminal Procedure Code (CrimPC)[^2] <br>and on Articles 70<sup>bis</sup> paragraph 2, 70<sup>ter</sup> paragraph 4 and 218 of the Military Criminal Procedure Code of 23 March 1979[^3] (MCPC),
+based on the Federal Act of 18 March 2016[^1] on Post and Telecommunications Surveillance (FAPTS), <br>on Articles 269<sup>bis</sup> paragraph 2, 269<sup>ter</sup> paragraph 4 and 445 of the Criminal Procedure Code (CrimPC)[^2] <br>and on Articles 70<sup>bis</sup> paragraph 2, 70<sup>ter</sup> paragraph 4 and 218 of the Military Criminal Procedure Code of 23 March 1979[^3] (MCPC),
 
 ordains:
 
@@ -32,7 +32,7 @@ ordains:
 
 ###### Art. 1 Subject matter and scope of application
 
-<sup>1</sup> This Ordinance regulates the organisational aspects of and procedure for the surveillance of post and telecommunications and for the provision of information on postal and telecommunications services.[^4]
+<sup>1</sup> This Ordinance regulates the organisational aspects of and procedure for post and telecommunications surveillance and for the provision of information on postal and telecommunications services.[^4]
 
 <sup>2</sup>
 
@@ -70,7 +70,7 @@ The ordering authority and the approval authority shall transmit surveillance or
 
 <sup>1</sup> The PTSS shall determine in specific cases the technical and organisational measures for conducting surveillance, unless these are directly specified in the applicable regulations, in particular for standardised types of information and surveillance.
 
-<sup>2</sup> If, as a result of operational problems, a person or entity required to cooperate is unable to meet its obligations for the surveillance of post or telecommunications, it shall report this to the PTSS without delay and thereafter submit a written statement of the reasons. The PTSS shall inform the person or entity required to cooperate without delay if surveillance cannot be carried out because of operational problems on its side.
+<sup>2</sup> If, as a result of operational problems, a person or entity required to cooperate is unable to meet its obligations for post or telecommunications surveillance, it shall report this to the PTSS without delay and thereafter submit a written statement of the reasons. The PTSS shall inform the person or entity required to cooperate without delay if surveillance cannot be carried out because of operational problems on its side.
 
 <sup>3</sup> Irrespective of where the cause of the error lies, the person or entity required to cooperate must temporarily store at least the undelivered secondary telecommunications data from real-time surveillance and deliver it without delay. If the secondary telecommunications data from real-time surveillance is no longer available or incomplete, the person or entity required to cooperate must deliver without delay the secondary telecommunications data from retroactive surveillance in accordance with the instructions of the PTSS.
 
@@ -123,7 +123,7 @@ The file contains all the documents on the case concerned, namely:
 - i. the protection measures specially ordered;
 - j. the accounting records.
 
-<sup>3</sup> The surveillance data shall be stored in accordance with Article 11 SPTA and destroyed in accordance with Article 14 of the Ordinance of 15 November 2017[^11] on the Processing System for the Surveillance of Post and Telecommunications (PSO-PTSS).
+<sup>3</sup> The surveillance data shall be stored in accordance with Article 11 SPTA and destroyed in accordance with Article 14 of the Ordinance of 15 November 2017[^11] on the Processing System for Post and Telecommunications Surveillance (PSO-PTS).
 
 ## Section 3 Working Hours and On-Call Arrangements
 
@@ -233,7 +233,7 @@ The following types of surveillance may be ordered:
 
 ###### Art. 17 Requests for information
 
-<sup>1</sup> Requests for information from the authorities specified in Article 15 SPTA to TSPs, providers of derived communication, PDCSs[^15] and operators of internal telecommunications networks as well as the information returned to the authorities are transmitted in the online request procedure or via the interfaces using the processing system specified in the PSO-PTSS[^16].
+<sup>1</sup> Requests for information from the authorities specified in Article 15 SPTA to TSPs, providers of derived communication, PDCSs[^15] and operators of internal telecommunications networks as well as the information returned to the authorities are transmitted in the online request procedure or via the interfaces using the processing system specified in the PSO-PTS[^16].
 
 <sup>2</sup> If the online request procedure using the processing system is unavailable for technical reasons, requests for information and the information returned to the authorities may be submitted to the PTSS by post or fax.
 
@@ -283,7 +283,7 @@ If the number the data records found exceeds the maximum number specified in the
 
 <sup>1</sup> TSPs, PDCSs with more extensive duties to provide information in accordance with Article 22, PDCSs with more extensive surveillance duties in accordance with Article 52 and retailers in accordance with Article 2 letter f SPTA must ensure that subscribers are identified by suitable means.
 
-<sup>2</sup> In the case of professionally operated public WLAN access points[^21], TSPs must ensure that all end users are identified by suitable means.
+<sup>2</sup> In the case of professionally operated public WLAN hotspots[^21], TSPs must ensure that all end users are identified by suitable means.
 
 ###### Art. 20[^22] Verifying personal details in the case of mobile services
 
@@ -357,7 +357,7 @@ The following providers must retain and be able to provide the following data fo
 - a. TSPs and PDCSs with more extensive duties in accordance with Article 22 or 52: the data on the services and the data for the purpose of identification in accordance with Article 19 paragraph 1;
 - b. TSPs: in addition, data on identifiers assigned on a long-term basis in accordance with Article 48*a*.
 
-<sup>2</sup> TSPs must retain and be able to provide identification data in accordance with Article 19 paragraph 2 for the duration of and for 6 months following the end of authorisation to access the professionally operated public WLAN access.
+<sup>2</sup> TSPs must retain and be able to provide identification data in accordance with Article 19 paragraph 2 for the duration of and for 6 months following the end of authorisation to access the professionally operated public WLAN hotspot.
 
 <sup>3</sup> They must for the purpose of identification retain the data on the unique assignment of IP addresses for the network access point for 6 months and be able to provide the information in accordance with Article 37.
 
@@ -388,7 +388,7 @@ The PTSS shall declare a PDCSs to be a provider with more extensive duties to pr
 
 <sup>3</sup> Providers that exceed or fail to meet the criteria in paragraph 1 letter b must notify the PTSS of this in writing within three months of the end of their financial year and submit related supporting documents.
 
-<sup>4</sup> Providers must on request provide the PTSS with the information and supporting documents for assessing the criteria under paragraph 1 letter b. The PTSS may rely on data obtained in implementing the legislation relating to the surveillance of post and telecommunications or by other authorities in implementing federal law.
+<sup>4</sup> Providers must on request provide the PTSS with the information and supporting documents for assessing the criteria under paragraph 1 letter b. The PTSS may rely on data obtained in implementing the legislation relating to post and telecommunications surveillance or by other authorities in implementing federal law.
 
 <sup>5</sup> A provider that is declared to have more extensive duties to provide information must ensure that it can store the data required for providing information within 2 months and provide the information within 12 months of the declaration.
 
@@ -552,7 +552,6 @@ The PTSS shall immediately declare a confirmation of ability to provide informat
 Information Request Type IR_4_NA comprises the following data about subscribers to network access services:
 
 - a. if available, the unique subscriber identifier (e.g. customer number);
-
 - b.[^33]
   in the case of mobile services:
   - 1. the data on the natural person or legal entity in accordance with Articles 20–20*b*,
@@ -576,11 +575,12 @@ Information Request Type IR_4_NA comprises the following data about subscribers 
   - 9.[^37] if applicable, the associated ICCID at the time of its supply,
   - 10.[^38] if applicable, the associated IMSI or SUPI,
   - 11.[^39] the type of customer relationship (e.g. prepaid, subscription),
+  - 12.[^40] if applicable, the list or area for the additional addressing resources and identifiers (e.g. ICCID) registered in connection with or associated with the service (e.g. MSISDN) and their term of validity,
+  - 13.[^41] the name of the service (e.g. name of the subscriptions or of the tariff).
 
-- 12.[^40] if applicable, the list or area for the additional addressing resources and identifiers (e.g. ICCID) registered in connection with or associated with the service (e.g. MSISDN) and their term of validity,
-- 13.[^41] the name of the service (e.g. name of the subscriptions or of the tariff).
+<sup>2</sup>
 
-<sup>2</sup> The request for information shall specify the period to which the request relates. It shall contain at least one of the following query criteria.[^42]
+The request for information shall specify the period to which the request relates. It shall contain at least one of the following query criteria:[^42]
 
 - a. surname(s), first name(s);
 - b. date of birth;
@@ -607,7 +607,7 @@ Information Request Type IR_6_NA comprises the following data about network acce
   the following data about the requested services and any additional associated network access services:
   - 1. the unique service identifier (e.g. user name),
   - 2. if applicable, all identifiers associated with the service concerned (e.g. user name, MSISDN, GPSI) and their term of validity,
-  - 3. if available, the alternative subscriber identifier, and in particular in the case of professionally operated public WLAN access, an identifier that enables a request for the identification data in accordance with Article 19 paragraph 2 to be made,
+  - 3. if available, the alternative subscriber identifier, and in particular in the case of a professionally operated public WLAN hotspot, an identifier that enables a request for the identification data in accordance with Article 19 paragraph 2 to be made,
   - 4. the unique device identifiers in accordance with international standards (e.g. IMEI, PEI, MAC address) of the devices used in connection with the service for the devices used at the provider in connection with the service concerned in the last 6 months and, if available, the individual names of the devices,
   - 5. if applicable, the ICCID of all SIMs associated with the service concerned and their term of validity, the PUK and PUK2 codes, the IMSI or the SUPI, the MSISDN or the GPSI and the eUICC-ID,
   - 6. in the case of a multi-device offer: information on whether the device is the main device or a secondary device.
@@ -630,7 +630,7 @@ Information Request Type IR_7_IP comprises the following data for the purpose of
 
 - a. if available, the unique subscriber identifier (e.g. user name);
 - b.[^50] the unique service identifier (e.g. user name, MSISDN, GPSI) of the network access service or an identifier that enables a request for the identification data in accordance with Article 19 paragraph 2 to be made;
-- c. the unique identifier that indicates the provider of the network access service (e.g. TSP number).
+- c. the unique identifier that indicates the provider of the network access service (e.g. TSP number).<br>
 
 <sup>2</sup>
 
@@ -875,7 +875,7 @@ The request for information shall specify the period to which the request relate
 
 ###### Art. 48[^95] Information Request Type IR_21_TECH: Technical data
 
-<sup>1</sup> Information Request Type IR_21_TECH comprises the provision of technical data relating to telecommunications systems and network elements at the requested location, in particular the location data for mobile radio cells and professionally operated public WLAN access points.
+<sup>1</sup> Information Request Type IR_21_TECH comprises the provision of technical data relating to telecommunications systems and network elements at the requested location, in particular the location data for mobile radio cells and professionally operated public WLAN hotspots.
 
 <sup>2</sup>
 
@@ -918,9 +918,9 @@ The request for information shall specify the communication or attempt at commun
 - b. the addressing resources to which the communication or attempt at communication was addressed; and
 - c. if available, the addressing resources for the origin of the communication or the attempt at communication.
 
-## Section 7 General Provisions on the Surveillance of Telecommunications
+## Section 7 General Provisions on Telecommunications Surveillance
 
-###### Art. 49 Order to conduct surveillance of telecommunications
+###### Art. 49 Order to conduct telecommunications surveillance
 
 <sup>1</sup>
 
@@ -945,7 +945,7 @@ The surveillance order submitted to the PTSS shall contain the following data:
 
 <sup>1</sup> Each TSP, with the exception of those with reduced surveillance duties (Art. 51), and each PDCS with more extensive surveillance duties (Art. 52) must be able to conduct the surveillance activities in Sections 8–12 of this Chapter (Art. 54–69) that relate to services that they provide, or they must be able to arrange for third parties to conduct the surveillance. PDCSs with more extensive surveillance duties are not required to conduct the types of surveillance in Articles 56*a*, 56*b*, 67 letters b and c and 68 paragraph 1 letters b and c.[^99]
 
-<sup>2</sup> The provider shall ensure its ability to conduct surveillance of telecommunications from the commercial launch of a service provided to customers.
+<sup>2</sup> The provider shall ensure its ability to conduct telecommunications surveillance from the commercial launch of a service provided to customers.
 
 <sup>3</sup> It shall ensure that it can accept surveillance assignments outside normal working hours in accordance with Article 10 and can conduct them or arrange for third party to do so in accordance with the FDJP requirements.
 
@@ -982,7 +982,7 @@ TSPs with reduced surveillance duties are required to give written notice to the
 - a. no longer offer their services exclusively in the field of education and research; or
 - b. achieve the value specified in paragraph 1 letter b number 2 for a second successive financial year; notice must be given within three months of the end of the financial year.
 
-<sup>4</sup> The PTSS may rely on data obtained in implementing the legislation relating to the surveillance of post and telecommunications or by other authorities in implementing federal law.
+<sup>4</sup> The PTSS may rely on data obtained in implementing the legislation relating to post and telecommunications surveillance or by other authorities in implementing federal law.
 
 <sup>5</sup> A provider that is declared to have more extensive duties to provide information must ensure that it can store the data required for providing information and provide the information within 2 months and 12 months of the declaration respectively.
 
@@ -1029,7 +1029,7 @@ The following secondary telecommunications data of telecommunications traffic se
 
 The location data comprise the associated timestamps and, if available, the type of network access point technology used and:
 
-- a. the identifiers (e.g. cell or geographical area identifier) and the geographical coordinates of the cells and if applicable the directions of emission of the cells and in the case of a combined cell, additional location data in accordance with the applicable FDJP regulations;
+- the identifiers (e.g. cell or geographical area identifier) and the geographical coordinates of the cells and if applicable the directions of emission of the cells and in the case of a combined cell, additional location data in accordance with the applicable FDJP regulations;
 - b. the position of the target determined by the network, for example in the form of geographical coordinates and the related uncertainty value, or in the form of polygons with details of the geographical coordinates of each polygon point;
 - c. other data on the location of the target or of the cells in accordance with international standards;
 - d.
@@ -1152,7 +1152,7 @@ Surveillance Type HD_28_NA comprises the retroactive surveillance of secondary t
 - e. the unique device identifier of the terminal device used by the target in accordance with international standards (e.g. MAC address, IMEI or PEI in the case of mobile services);
 - f. the volumes of data that were uploaded and downloaded during the session;
 - g. in the case of mobile services: the GPRS, EPS or 5GS information (in particular IMSI, SUPI, MSISDN. GPSI) and the location data at the beginning, end of and during the session in accordance with the applicable FDJP regulations;
-- h. in the case of access to the network via a professionally operated public WLAN: the identifiers (e.g. BSSID) or other suitable designations (e.g. hotspot name), the location data (geographical coordinates or postal address) and, if available, the type of authentication, an identifier that enables a request for the identification data in accordance with Article 19 paragraph 2 to be made and the IP-address of the access used by the target;
+- h. in the case of access to the network via a professionally operated public WLAN hotspot: the identifiers (e.g. BSSID) or other suitable designations (e.g. hotspot name), the location data (geographical coordinates or postal address) and, if available, the type of authentication, an identifier that enables a request for the identification data in accordance with Article 19 paragraph 2 to be made and the IP-address of the access used by the target;
 - i. if available, in addition to the data in letters g and h, the location information from maritime navigation or aviation;
 - j. in the case of fixed network access: the addressing resources of the access and. if available, the postal address.
 
@@ -1167,10 +1167,7 @@ Surveillance Type HD_29_TEL comprises the retroactive surveillance of secondary 
 - e. if applicable, the type of carrier service;
 - f. in the case of SMS and MMS: the information on the event, the type (only in the case of SMS) and the status;
 - g.[^115] in the case of mobile services: the location data determined by the network if possible and indicated accordingly for the cell or the non-3GPP access used by the target at the beginning and at the end of the communication or the communication attempt and, if available, during the communication, in accordance with the applicable FDJP regulations;
-  - 1. the cell and geographical area identifiers, the geographical coordinates and if applicable the main directions of emission and the postal address, or
-  - 2. the positions of the target determined by the network (e.g. in the form of geographical coordinates and the related uncertainty value or in the form of polygons with details of the geographical coordinates of each polygon point) as well as the related postal addresses, or
-  - 3. other details in accordance with international standards of the target’s locations or the cells that he or she used, as well as the related postal addresses;
-- [tab] g<sup>bis</sup>.[^116] if available, in addition to the data in letter g, the location information from maritime navigation or aviation;
+- g<sup>bis</sup>.[^116] if available, in addition to the data in letter g, the location information from maritime navigation or aviation;
 - h.
   in the case of multimedia services:
   - 1. the customer’s IP address and its type and the port number,
@@ -1212,13 +1209,13 @@ The following data shall be transmitted:
 
 ###### Art. 64 Surveillance Type AS_32_PREP_COV: Network coverage analysis in preparation for an antenna search
 
-<sup>1</sup> Surveillance Type AS_32_PREP_COV comprises the network analysis in preparation for an antenna search in accordance with Article 66. It is carried out by the TSPs and serves to identify the mobile radio cells or public WLAN access points that most probably cover the location described by the ordering authority in the form of geographical coordinates or by means of postal address, if applicable taking account of additional information (e.g. time of day, weather, day of the week, location within or outside of a building).
+<sup>1</sup> Surveillance Type AS_32_PREP_COV comprises the network analysis in preparation for an antenna search in accordance with Article 66. It is carried out by the TSPs and serves to identify the mobile radio cells or public WLAN hotspots that most probably cover the location described by the ordering authority in the form of geographical coordinates or by means of postal address, if applicable taking account of additional information (e.g. time of day, weather, day of the week, location within or outside of a building).
 
-<sup>2</sup> TSPs shall supply the PTSS with a list of cell or geographical area identifiers for the mobile radio cells and identifiers identified (e.g. BSSID) or other suitable designations (e.g. hotspot name) for the professionally operated public WLAN access points identified.[^121]
+<sup>2</sup> TSPs shall supply the PTSS with a list of cell or geographical area identifiers of the mobile radio cells identified and the identifiers (e.g. BSSID) or other suitable designations (e.g. hotspot name) of the professionally operated public WLAN hotspots identified.[^121]
 
 ###### Art. 65 Surveillance Type AS_33_PREP_REF: Reference communications or instances of reference network access in preparation for an antenna search
 
-<sup>1</sup> Surveillance Type AS_33_PREP_REF comprises the identification of mobile radio cells or public WLAN access points on the basis of reference communications and instances of reference network access in preparation for an antenna search in accordance with Article 66.
+<sup>1</sup> Surveillance Type AS_33_PREP_REF comprises the identification of mobile radio cells or public WLAN hotspots on the basis of reference communications and instances of reference network access in preparation for an antenna search in accordance with Article 66.
 
 <sup>2</sup>
 
@@ -1229,11 +1226,11 @@ The ordering authority shall itself arrange for reference communications to be m
 - c. the addressing resource of the telephony and multimedia service used or of the network access service;
 - d. if applicable, the name of the mobile network used.
 
-<sup>3</sup> The PTSS shall instruct the TSPs, on the basis of the secondary telecommunications data relating to previous telecommunications traffic, to identify the mobile radio cells or public WLAN access points used in each case at the beginning and at the end of the reference communications and instances of reference network access in accordance with paragraph 2 and to provide it with a list of the corresponding cell or geographical area identifiers der mobile cells, the associated identifiers (e.g. BSSID) or suitable designations (e.g. hotspot name) for the WLAN accesses completed in accordance with paragraph 2.[^123]
+<sup>3</sup> The PTSS shall instruct the TSPs, on the basis of the secondary telecommunications data relating to previous telecommunications traffic, to identify the mobile radio cells or public WLAN hotspots used in each case at the beginning and at the end of the reference communications and instances of reference network access in accordance with paragraph 2 and to provide it with the list in accordance with paragraph 2, completed with the corresponding cell or geographical area identifiers of the mobile cells and the associated identifiers (e.g. BSSID) or other suitable designations (e.g. hotspot name) of the WLAN hotspots.[^123]
 
 ###### Art. 66 Surveillance Type AS_34: Antenna search
 
-<sup>1</sup> Surveillance Type AS_34 comprises the retroactive surveillance of all communications, communication attempts and instances of network access that have taken place via a specific mobile radio cell or a specific public WLAN access point over a period of up to two hours.[^124]
+<sup>1</sup> Surveillance Type AS_34 comprises the retroactive surveillance of all communications, communication attempts and instances of network access that have taken place via a specific mobile radio cell or a specific public WLAN hotspot over a period of up to two hours.[^124]
 
 <sup>2</sup> The TSP shall supply the secondary telecommunications data resulting from paragraph 1 relating to previous telecommunications traffic in accordance with Article 60 and 61.
 
@@ -1286,7 +1283,7 @@ Surveillance in accordance with Articles 56–59, 61 and 62 also includes teleco
 
 ###### Art. 70 Organisational, administrative and technical regulations
 
-The FDJP shall issue the organisational, administrative and technical regulations on conducting surveillance of post and telecommunications. In particular, it shall determine the deadlines within which the relevant data must be supplied.
+The FDJP shall issue the organisational, administrative and technical regulations on conducting post and telecommunications surveillance. In particular, it shall determine the deadlines within which the relevant data must be supplied.
 
 ###### Art. 71 Implementation
 
@@ -1308,7 +1305,7 @@ The PTSS shall provide electronic forms and interfaces to be used by those conce
 
 ###### Art. 72 Repeal of another enactment
 
-The Ordinance of 31 October 2001[^130] on the Surveillance of Post and Telecommunications is repealed.
+The Ordinance of 31 October 2001[^130] on Post and Telecommunications Surveillance is repealed.
 
 ###### Art. 73 Amendment of other enactments
 
@@ -1440,7 +1437,7 @@ Annex
 - 52. *5GS (5G-System)*: system architecture of the 5G mobile communication standard of the 3GPP;
 - 53. *SMS (Short Message Service):* messaging service for transmitting short text messages;
 - 54. *Voice mail:* storage devices used in telecommunication networks that offer answering services (e.g. receiving, forwarding and storing voice messages). There are extensions for various types of media and services, such as SMS, email, fax or video messages as well as function extensions such as converting from one type of media to another (e.g. text to voice) and the sending of messages;
-- 45. *RCS (Rich Communications Services,*originally: Rich Communication Suite) specification of the international industry organisation for mobile telephony providers GSM Association, GSMA for the IMS based provision of interoperable (i.e. cross-provider and cross-terminal) multimedia services with extended functional scope. Various types of media (e.g. language, music, photographs, videos) and services (e.g. chat, chat groups, calls, multimedia messages, short messages, instant messages, presence information, transmission of files, address books) can be combined; what is meant here is only the RCS services that are provided to subscribers by their mobile telephony provider;
+- 55. *RCS (Rich Communications Services,*originally: Rich Communication Suite) specification of the international industry organisation for mobile telephony providers GSM Association, GSMA for the IMS based provision of interoperable (i.e. cross-provider and cross-terminal) multimedia services with extended functional scope. Various types of media (e.g. language, music, photographs, videos) and services (e.g. chat, chat groups, calls, multimedia messages, short messages, instant messages, presence information, transmission of files, address books) can be combined; what is meant here is only the RCS services that are provided to subscribers by their mobile telephony provider;
 - 56. *E.164 number:* telephone number in accordance with international numbering plan E.164 of the ITU-T;
 - 57. *DTMF (Dual-Tone Multi-Frequency):* a signalling procedure, i.e. during a telephone conversation, sound signals can be sent by pressing the telephone keypad, for example to interact with answering machines or automatic voice response systems;
 - 58. *BSSID (Basic Service Set Identifier):* unique identifier (MAC address) of the WLAN access point;
@@ -1466,7 +1463,7 @@ Annex
 [^18]: Inserted by No I of the O of 15 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 685).
 [^19]: Inserted by No I of the O of 15 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 685).
 [^20]: Inserted by No I of the O of 15 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 685).
-[^21]: Term in accordance with No 1 para. 1 of the FA of 15 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 685). This amendment is made in the provisions specified in the AS.
+[^21]: Term in accordance with No 1 para. 1 of the FA of 15 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 685). The correction of 26 March 2024 concerns the French text only (AS 2024 125). This amendment is made in the provisions specified in the AS.
 [^22]: Amended by No I of the O of 15 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 685).
 [^23]: Inserted by No I of the O of 15 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 685).
 [^24]: SR 142.201
