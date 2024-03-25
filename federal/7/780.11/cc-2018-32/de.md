@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/32"
 title: "Verordnung vom 15. November 2017 über die Überwachung des Post- und Fernmeldeverkehrs (VÜPF)"
 short: "VÜPF"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2018-32-20240101-de-xml-9.xml"
+version: "2024-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20240326/de/xml/fedlex-data-admin-ch-eli-cc-2018-32-20240326-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Überwachung des Post- und Fernmeldeverkehrs
 
 (VÜPF)
 
-vom 15. November 2017 (Stand am 1. Januar 2024)
+vom 15. November 2017 (Stand am 26. März 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -355,7 +355,7 @@ Die folgenden Anbieterinnen müssen während der Dauer und während 6 Monaten na
 - a. die FDA und die AAKD mit weitergehenden Pflichten gemäss Artikel 22 oder 52: die Angaben über die Dienste und die Angaben zum Zweck der Identifikation gemäss Artikel 19 Absatz 1;
 - b. die FDA: zusätzlich die Angaben über längerfristig zugeordnete Identifikatoren gemäss Artikel 48*a*.
 
-<sup>2</sup> Die FDA müssen Identifikationsangaben gemäss Artikel 19 Absatz 2 während der Dauer und während 6 Monaten nach der Beendigung der Zugangsberechtigung zum professionell betriebenen öffentlichen WLAN-Zugang aufbewahren und in der Lage sein, sie zu liefern.
+<sup>2</sup> Die FDA müssen Identifikationsangaben gemäss Artikel 19 Absatz 2 während der Dauer und während 6 Monaten nach der Beendigung der Zugangsberechtigung zum professionell betriebenen öffentlichen WLAN-Zugang aufbewahren und in der Lage sein, sie zu liefern.[^29]
 
 <sup>3</sup> Sie müssen zum Zweck der Identifikation die Daten über die eindeutige Zuteilung von IP-Adressen für den Netzzugang während 6 Monaten aufbewahren und in der Lage sein, die Auskünfte gemäss Artikel 37 zu erteilen.
 
@@ -382,7 +382,7 @@ Der Dienst ÜPF erklärt eine AAKD als eine mit weitergehenden Auskunftspflichte
 - a. 100 Auskunftsgesuche in den letzten 12 Monaten (Stichtag: 30. Juni);
 - b. Jahresumsatz in der Schweiz von 100 Millionen Franken in zwei aufeinander folgenden Geschäftsjahren, wobei ein grosser Teil ihrer Geschäftstätigkeit im Anbieten abgeleiteter Kommunikationsdienste besteht, und 5000 Teilnehmende, die die Dienste der Anbieterin in Anspruch nehmen.
 
-<sup>2</sup> Kontrolliert eine Anbieterin im Sinn von Artikel 963 Absatz 2 des Obligationenrechts[^29] ein oder mehrere rechnungslegungspflichtige Unternehmen, so sind bei der Berechnung der Grössen gemäss Absatz 1 die Anbieterin und die kontrollierten Unternehmen als eine Einheit zu betrachten.
+<sup>2</sup> Kontrolliert eine Anbieterin im Sinn von Artikel 963 Absatz 2 des Obligationenrechts[^30] ein oder mehrere rechnungslegungspflichtige Unternehmen, so sind bei der Berechnung der Grössen gemäss Absatz 1 die Anbieterin und die kontrollierten Unternehmen als eine Einheit zu betrachten.
 
 <sup>3</sup> Anbieterinnen, die die Grössen gemäss Absatz 1 Buchstabe b über- oder unterschreiten, haben dies dem Dienst ÜPF innert drei Monaten nach Abschluss ihres Geschäftsjahres schriftlich mitzuteilen und entsprechende Belege einzureichen.
 
@@ -404,7 +404,7 @@ Werden Dritte von der Anbieterin als Erfüllungsgehilfen zur Erteilung von Ausk�
 
 Bei Auskünften und Überwachungen, die nicht einem standardisierten Auskunfts- oder Überwachungstypen entsprechen, stellen die FDA und die AAKD dem Dienst ÜPF alle bereits vorhandenen Schnittstellen und Anbindungen zum Verarbeitungssystem des Dienstes ÜPF zur Verfügung. Der Inhalt und die Randdaten des Fernmeldeverkehrs der überwachten Person sind soweit möglich gemäss Artikel 26 Absatz 1 BÜPF zu liefern. Der Dienst ÜPF bestimmt die Modalitäten im Einzelfall.
 
-###### Art. 26[^30] Auskunftstypen
+###### Art. 26[^31] Auskunftstypen
 
 <sup>1</sup>
 
@@ -428,7 +428,7 @@ Die Auskunftstypen betreffen Auskünfte über:
 
 <sup>2</sup> Das Auskunftsgesuch enthält jeweils das erste und mindestens ein weiteres Anfragekriterium des zugrundeliegenden Auskunftstyps.
 
-###### Art. 28[^31] Überwachungstypen
+###### Art. 28[^32] Überwachungstypen
 
 Es bestehen die folgenden Überwachungstypen:
 
@@ -492,7 +492,7 @@ Der Dienst ÜPF kann Testschaltungen vornehmen und dabei mit den Strafverfolgung
 
 <sup>2</sup> Der Dienst ÜPF kann die Mitwirkungspflichtigen beauftragen, bei der Erzeugung der Testdaten mitzuwirken. Der Dienst ÜPF erstellt nach Anhörung der Mitwirkungspflichtigen ein Testkonzept.
 
-<sup>3</sup> Die Mitwirkungspflichtigen stellen dem Dienst ÜPF auf dessen Ersuchen hin kostenlos und dauerhaft die notwendigen Testschaltungen sowie die dafür erforderlichen Fernmeldedienste und abgeleiteten Kommunikationsdienste zur Verfügung. Sie ermöglichen ihm die Durchführung von notwendigen Testschaltungen, die sie ihm nicht selber zur Verfügung stellen können.[^32]
+<sup>3</sup> Die Mitwirkungspflichtigen stellen dem Dienst ÜPF auf dessen Ersuchen hin kostenlos und dauerhaft die notwendigen Testschaltungen sowie die dafür erforderlichen Fernmeldedienste und abgeleiteten Kommunikationsdienste zur Verfügung. Sie ermöglichen ihm die Durchführung von notwendigen Testschaltungen, die sie ihm nicht selber zur Verfügung stellen können.[^33]
 
 <sup>4</sup> Die Strafverfolgungsbehörden und der NDB können auf eigene Kosten ebenfalls Testschaltungen zu Zwecken der Qualitätssicherung und der Schulung vornehmen. Dazu reichen sie beim Dienst ÜPF die entsprechenden Anordnungen ein und entrichten Gebühren.
 
@@ -550,35 +550,35 @@ Der Dienst ÜPF erklärt eine bereits erteilte Bestätigung der Auskunfts- und �
 Der Auskunftstyp IR_4_NA umfasst die folgenden Angaben über Teilnehmende von Netzzugangsdiensten:
 
 - a. falls vorhanden, den eindeutigen Teilnehmeridentifikator (z.B. Kundennummer);
-- b.[^33]
+- b.[^34]
   bei Mobilfunkdiensten:
   - 1. die Angaben zur natürlichen oder juristischen Person gemäss den Artikeln 20–20*b*,
   - 2. soweit vorhanden weitere Adressen und Kontaktdaten sowie deren Gültigkeitszeitraum, und
   - 3. bei natürlichen Personen das Geschlecht;
-- c.[^34]
+- c.[^35]
   bei den übrigen Netzzugangsdiensten:
   - 1. die Identifikationsangaben gemäss Artikel 19,
   - 2. soweit vorhanden, die Angaben zur natürlichen oder juristischen Person, weitere Adressen und Kontaktdaten sowie deren Gültigkeitszeitraum, und
   - 3. bei natürlichen Personen das Geschlecht;
 - d.
-  die folgenden Angaben über jeden von der oder dem Teilnehmenden bei der Anbieterin bezogenen Netzzugangsdienst:[^35]
+  die folgenden Angaben über jeden von der oder dem Teilnehmenden bei der Anbieterin bezogenen Netzzugangsdienst:[^36]
   - 1. den eindeutigen Identifikator, welcher die Anbieterin bezeichnet (z.B. FDA-Nummer),
-  - 2.[^36] den eindeutigen Haupt-Dienstidentifikator (z. B. Benutzername, MSISDN, GPSI),
+  - 2.[^37] den eindeutigen Haupt-Dienstidentifikator (z. B. Benutzername, MSISDN, GPSI),
   - 3. den Zeitraum des Dienstbezugs (Beginn, erstmalige Aktivierung und gegebenenfalls Ende),
   - 4. falls zutreffend, weitere Angaben über zusätzliche Optionen oder Einschränkungen des Netzzugangsdienstes,
   - 5. falls zutreffend, die Installationsadressen des ortsgebundenen Netzzugangs und jeweils deren Gültigkeitszeitraum,
   - 6. die Zustände des Dienstes gemäss den internen Bezeichnungen der Anbieterin (z.B. aktiv, suspendiert, gesperrt) und jeweils deren Gültigkeitszeitraum,
   - 7. falls zutreffend, alle diesem Netzzugangsdienst zugeteilten statischen IP-Adressen, IP-Präfixe, IP-Adressbereiche und Netzmasken beziehungsweise Präfixlängen und jeweils deren Gültigkeitszeitraum,
   - 8. bei Kundenbeziehungen ohne Abonnementsverhältnis, den Zeitpunkt und die Stelle (Name und vollständige Adresse) der Abgabe des Zugangsmittels sowie den Namen der abgebenden Person,
-  - 9.[^37] falls zutreffend, die zugehörigen ICCID zum Zeitpunkt der Abgabe,
-  - 10.[^38] falls zutreffend, die zugehörigen IMSI oder SUPI,
-  - 11.[^39] den Typ der Kundenbeziehung (z. B. Prepaid, Abonnement),
-  - 12.[^40] falls zutreffend, die Liste oder den Bereich der weiteren im Zusammenhang mit diesem Dienst registrierten oder zugehörigen Adressierungselemente (z. B. MSISDN) und Identifikatoren (z. B. ICCID) sowie deren jeweiliger Gültigkeitszeitraum,
-  - 13.[^41] die Bezeichnung des Dienstes (z. B. Name des Abonnements oder des Tarifs).
+  - 9.[^38] falls zutreffend, die zugehörigen ICCID zum Zeitpunkt der Abgabe,
+  - 10.[^39] falls zutreffend, die zugehörigen IMSI oder SUPI,
+  - 11.[^40] den Typ der Kundenbeziehung (z. B. Prepaid, Abonnement),
+  - 12.[^41] falls zutreffend, die Liste oder den Bereich der weiteren im Zusammenhang mit diesem Dienst registrierten oder zugehörigen Adressierungselemente (z. B. MSISDN) und Identifikatoren (z. B. ICCID) sowie deren jeweiliger Gültigkeitszeitraum,
+  - 13.[^42] die Bezeichnung des Dienstes (z. B. Name des Abonnements oder des Tarifs).
 
 <sup>2</sup>
 
-Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht. Es enthält mindestens eines der folgenden Anfragekriterien:[^42]
+Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht. Es enthält mindestens eines der folgenden Anfragekriterien:[^43]
 
 - a. Name(n), Vorname(n);
 - b. Geburtsdatum;
@@ -586,15 +586,15 @@ Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht. 
 - d. Strasse und allenfalls Hausnummer;
 - e. Ausweisnummer und optional Art des Ausweises;
 - f. Name und optional Sitz der juristischen Person;
-- g.[^43] UID oder LEI;
+- g.[^44] UID oder LEI;
 - h. Teilnehmeridentifikator (z.B. Kundennummer);
-- i.[^44] Teilnehmeridentifikator oder Dienstidentifikator ausser den IP-Adressen (z. B. Benutzername, MSISDN, GPSI);
-- j.[^45] IMSI oder SUPI;
-- k.[^46] ICCID.
+- i.[^45] Teilnehmeridentifikator oder Dienstidentifikator ausser den IP-Adressen (z. B. Benutzername, MSISDN, GPSI);
+- j.[^46] IMSI oder SUPI;
+- k.[^47] ICCID.
 
-<sup>3</sup> Bei den Kriterien nach Absatz 2 Buchstaben a–d ist ein zweites Anfragekriterium hinzuzufügen. Bei Suchen nach Zeichenketten (Abs. 2 Bst. a, c, d und f) hat die Anbieterin eine buchstabengetreue Suche gemäss den Vorschriften des EJPD durchzuführen.[^47]
+<sup>3</sup> Bei den Kriterien nach Absatz 2 Buchstaben a–d ist ein zweites Anfragekriterium hinzuzufügen. Bei Suchen nach Zeichenketten (Abs. 2 Bst. a, c, d und f) hat die Anbieterin eine buchstabengetreue Suche gemäss den Vorschriften des EJPD durchzuführen.[^48]
 
-###### Art. 36[^48] Auskunftstyp IR_6_NA: Auskünfte über Netzzugangsdienste
+###### Art. 36[^49] Auskunftstyp IR_6_NA: Auskünfte über Netzzugangsdienste
 
 <sup>1</sup>
 
@@ -624,10 +624,10 @@ Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht. 
 
 <sup>1</sup>
 
-Der Auskunftstyp IR_7_IP umfasst die folgenden Angaben über die identifizierte Teilnehmende oder den identifizierten Teilnehmenden, falls dieser oder diesem zum massgeblichen Zeitpunkt eine IP-Adresse eindeutig zugeteilt war:[^49]
+Der Auskunftstyp IR_7_IP umfasst die folgenden Angaben über die identifizierte Teilnehmende oder den identifizierten Teilnehmenden, falls dieser oder diesem zum massgeblichen Zeitpunkt eine IP-Adresse eindeutig zugeteilt war:[^50]
 
 - a. falls vorhanden, den eindeutigen Teilnehmeridentifikator (z.B. Benutzername);
-- b.[^50] den eindeutigen Dienstidentifikator (z. B. Benutzername, MSISDN, GPSI) des Netzzugangsdienstes oder einen Identifikator, der eine Anfrage der Identifikationsangaben gemäss Artikel 19 Absatz 2 ermöglicht;
+- b.[^51] den eindeutigen Dienstidentifikator (z. B. Benutzername, MSISDN, GPSI) des Netzzugangsdienstes oder einen Identifikator, der eine Anfrage der Identifikationsangaben gemäss Artikel 19 Absatz 2 ermöglicht;
 - c. den eindeutigen Identifikator, der die Anbieterin des Netzzugangsdienstes bezeichnet (z.B. FDA-Nummer).
 
 <sup>2</sup>
@@ -641,23 +641,23 @@ Das Auskunftsgesuch enthält die folgenden Angaben:
 
 <sup>1</sup>
 
-Der Auskunftstyp IR_8_IP (NAT) umfasst die folgenden Angaben zum Zweck der Identifikation, falls die IP-Adresse nicht eindeutig zugeteilt war (NAT):[^51]
+Der Auskunftstyp IR_8_IP (NAT) umfasst die folgenden Angaben zum Zweck der Identifikation, falls die IP-Adresse nicht eindeutig zugeteilt war (NAT):[^52]
 
 - a. falls vorhanden, den eindeutigen Teilnehmeridentifikator (z.B. Benutzername);
-- b.[^52] den eindeutigen Dienstidentifikator (z. B. Benutzername, MSISDN, GPSI) des Netzzugangsdienstes oder einen Identifikator, der eine Anfrage der Identifikationsangaben gemäss Artikel 19 Absatz 2 ermöglicht.
+- b.[^53] den eindeutigen Dienstidentifikator (z. B. Benutzername, MSISDN, GPSI) des Netzzugangsdienstes oder einen Identifikator, der eine Anfrage der Identifikationsangaben gemäss Artikel 19 Absatz 2 ermöglicht.
 
 <sup>2</sup>
 
-Das Auskunftsgesuch enthält die bekannten Angaben über den angefragten NAT-Übersetzungskontext:[^53]
+Das Auskunftsgesuch enthält die bekannten Angaben über den angefragten NAT-Übersetzungskontext:[^54]
 
 - a. die öffentliche Quell-IP-Adresse;
 - b. falls für die Identifikation notwendig, die öffentliche Quell-Portnummer;
 - c. falls für die Identifikation notwendig, die öffentliche Ziel-IP-Adresse;
 - d. falls für die Identifikation notwendig, die Ziel-Portnummer;
 - e. falls für die Identifikation notwendig, den Typ des Transportprotokolls;
-- f.[^54] den massgeblichen Zeitpunkt, nach Datum und Uhrzeit, zu Beginn, innerhalb oder am Ende des NAT-Übersetzungskontextes.
+- f.[^55] den massgeblichen Zeitpunkt, nach Datum und Uhrzeit, zu Beginn, innerhalb oder am Ende des NAT-Übersetzungskontextes.
 
-###### Art. 39[^55] Auskunftstyp IR_9_NAT: Auskünfte über NAT‑Übersetzungskontexte
+###### Art. 39[^56] Auskunftstyp IR_9_NAT: Auskünfte über NAT‑Übersetzungskontexte
 
 <sup>1</sup>
 
@@ -686,35 +686,35 @@ Das Auskunftsgesuch enthält die bekannten Angaben über den angefragten NAT-Üb
 Der Auskunftstyp IR_10_TEL umfasst die folgenden Angaben über Teilnehmende von Telefonie- und Multimediadiensten:
 
 - a. falls vorhanden, den eindeutigen Teilnehmeridentifikator (z.B. Kundennummer);
-- b.[^56]
+- b.[^57]
   bei Mobilfunkdiensten:
   - 1. die Angaben zur natürlichen oder juristischen Person gemäss den Artikeln 20, 20*a* und 20*b*,
   - 2. soweit vorhanden, weitere Adressen und Kontaktdaten sowie deren Gültigkeitszeitraum, und
   - 3. bei natürlichen Personen das Geschlecht;
-- c.[^57]
+- c.[^58]
   bei den übrigen Telefonie- und Multimediadiensten:
   - 1. die Identifikationsangaben gemäss Artikel 19,
   - 2. soweit vorhanden, die Angaben zur natürlichen oder juristischen Person, weitere Adressen und Kontaktdaten sowie deren Gültigkeitszeitraum, und
   - 3. bei natürlichen Personen das Geschlecht;
 - d.
-  die folgenden Angaben über jeden von der oder dem Teilnehmenden bei der Anbieterin bezogenen Telefonie- und Multimediadienst:[^58]
+  die folgenden Angaben über jeden von der oder dem Teilnehmenden bei der Anbieterin bezogenen Telefonie- und Multimediadienst:[^59]
   - 1. den eindeutigen Identifikator, welcher die Anbieterin bezeichnet (z.B. FDA-Nummer),
-  - 2.[^59] den eindeutigen Haupt-Dienstidentifikator (z. B. Telefonnummer, SIP URI),
+  - 2.[^60] den eindeutigen Haupt-Dienstidentifikator (z. B. Telefonnummer, SIP URI),
   - 3. den Zeitraum des Dienstbezugs (Beginn, erstmalige Aktivierung und gegebenenfalls Ende),
   - 4. den Typ des Dienstes (z.B. private Fernmeldeanlage, öffentliche Sprechstelle, ortsgebundener oder ortsunabhängiger Dienst),
   - 5. falls zutreffend, die Installationsadressen des ortsgebundenen Netzzugangs zum Dienst und jeweils deren Gültigkeitszeitraum,
-  - 6.[^60] die Zustände des Dienstes gemäss den internen Bezeichnungen der Anbieterin (z. B. aktiv, suspendiert, gesperrt) und deren Gültigkeitszeitraum,
-  - 7.[^61] falls zutreffend, die Liste oder den Bereich der weiteren im Zusammenhang mit diesem Dienst registrierten oder zugehörigen Adressierungselemente (z. B. Telefonnummern, IMPU) und Identifikatoren (z. B. ICCID) sowie deren jeweiliger Gültigkeitszeitraum,
+  - 6.[^61] die Zustände des Dienstes gemäss den internen Bezeichnungen der Anbieterin (z. B. aktiv, suspendiert, gesperrt) und deren Gültigkeitszeitraum,
+  - 7.[^62] falls zutreffend, die Liste oder den Bereich der weiteren im Zusammenhang mit diesem Dienst registrierten oder zugehörigen Adressierungselemente (z. B. Telefonnummern, IMPU) und Identifikatoren (z. B. ICCID) sowie deren jeweiliger Gültigkeitszeitraum,
   - 8. bei Kundenbeziehungen ohne Abonnementsverhältnis, den Zeitpunkt und die Stelle (Name und vollständige Adresse) der Abgabe des Zugangsmittels sowie den Namen der abgebenden Person,
   - 9. falls zutreffend, die Angaben zur vorbestimmten freien Wahl der Dienstanbieterin für Verbindungen,
-  - 10.[^62] falls zutreffend, die zugehörigen IMSI oder SUPI,
-  - 11.[^63] falls zutreffend, die zugehörigen ICCID zum Zeitpunkt der Abgabe,
-  - 12.[^64] den Typ der Kundenbeziehung (z. B. Prepaid, Abonnement),
-  - 13.[^65] die Bezeichnung des Dienstes (z. B. Name des Abonnements oder des Tarifs).
+  - 10.[^63] falls zutreffend, die zugehörigen IMSI oder SUPI,
+  - 11.[^64] falls zutreffend, die zugehörigen ICCID zum Zeitpunkt der Abgabe,
+  - 12.[^65] den Typ der Kundenbeziehung (z. B. Prepaid, Abonnement),
+  - 13.[^66] die Bezeichnung des Dienstes (z. B. Name des Abonnements oder des Tarifs).
 
 <sup>2</sup>
 
-Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht. Es enthält mindestens eines der folgenden Anfragekriterien:[^66]
+Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht. Es enthält mindestens eines der folgenden Anfragekriterien:[^67]
 
 - a. Name(n), Vorname(n);
 - b. Geburtsdatum;
@@ -722,15 +722,15 @@ Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht. 
 - d. Strasse und allenfalls Hausnummer;
 - e. Ausweisnummer und optional Art des Ausweises;
 - f. Name und optional Sitz der juristischen Person;
-- g.[^67] UID oder LEI;
+- g.[^68] UID oder LEI;
 - h. Teilnehmeridentifikator (z.B. Kundennummer);
 - i. Adressierungselemente oder Identifikatoren (z.B. Telefonnummer, SIP URI, TEL URI, IMPU);
-- j.[^68] IMSI oder SUPI;
-- k.[^69] ICCID.
+- j.[^69] IMSI oder SUPI;
+- k.[^70] ICCID.
 
-<sup>3</sup> Bei den Kriterien gemäss Absatz 2 Buchstaben a–d ist ein zweites Anfragekriterium hinzuzufügen. Bei Suchen nach Zeichenketten (Abs. 2 Bst. a, c, d und f) hat die Anbieterin eine buchstabengetreue Suche gemäss den Vorschriften des EJPD durchzuführen.[^70]
+<sup>3</sup> Bei den Kriterien gemäss Absatz 2 Buchstaben a–d ist ein zweites Anfragekriterium hinzuzufügen. Bei Suchen nach Zeichenketten (Abs. 2 Bst. a, c, d und f) hat die Anbieterin eine buchstabengetreue Suche gemäss den Vorschriften des EJPD durchzuführen.[^71]
 
-###### Art. 41[^71] Auskunftstyp IR_12_TEL: Auskünfte über Telefonie- und Multimediadienste
+###### Art. 41[^72] Auskunftstyp IR_12_TEL: Auskünfte über Telefonie- und Multimediadienste
 
 <sup>1</sup>
 
@@ -764,18 +764,18 @@ Der Auskunftstyp IR_13_EMAIL umfasst die folgenden Angaben über Teilnehmende vo
 - a. falls vorhanden, den eindeutigen Teilnehmeridentifikator (z.B. Kundennummer);
 - b. die Identifikationsangaben gemäss Artikel 19 und, falls bekannt, die Angaben zur natürlichen beziehungsweise juristischen Person, weitere Kontaktdaten sowie das Geschlecht der natürlichen Person;
 - c.
-  die folgenden Angaben über jeden von der oder dem Teilnehmenden bei der Anbieterin bezogenen E-Mail-Dienst:[^72]
+  die folgenden Angaben über jeden von der oder dem Teilnehmenden bei der Anbieterin bezogenen E-Mail-Dienst:[^73]
   - 1. den eindeutigen Identifikator, welcher die Anbieterin des Dienstes bezeichnet,
   - 2. den eindeutigen Dienstidentifikator (z.B. E-Mail-Adresse, Benutzername),
   - 3. den Zeitraum des Dienstbezugs (Beginn, erstmalige Aktivierung und gegebenenfalls Ende),
   - 4. falls zutreffend, die Liste aller weiteren Adressierungselemente (z.B. Alias-Adressen), die zu diesem Dienst gehören,
   - 5. falls zutreffend, die Liste aller Adressen, an welche die an die angefragte Adresse adressierten Nachrichten weitergeleitet werden (z.B. Mailingliste),
-  - 6.[^73] die Bezeichnung des Dienstes;
-- d.[^74] falls zutreffend, die im Zusammenhang mit diesem Dienst bei der Anbieterin erfassten weiteren Adressierungselemente oder Identifikatoren (z. B. E-Mail-Adresse, MSISDN, GPSI, zur Wiederherstellung eines verlorenen Zugangs zum E-Mail-Konto hinterlegtes Adressierungselement).
+  - 6.[^74] die Bezeichnung des Dienstes;
+- d.[^75] falls zutreffend, die im Zusammenhang mit diesem Dienst bei der Anbieterin erfassten weiteren Adressierungselemente oder Identifikatoren (z. B. E-Mail-Adresse, MSISDN, GPSI, zur Wiederherstellung eines verlorenen Zugangs zum E-Mail-Konto hinterlegtes Adressierungselement).
 
 <sup>2</sup>
 
-Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht. Es enthält mindestens eines der folgenden Anfragekriterien:[^75]
+Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht. Es enthält mindestens eines der folgenden Anfragekriterien:[^76]
 
 - a. Name(n), Vorname(n);
 - b. Geburtsdatum;
@@ -783,33 +783,33 @@ Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht. 
 - d. Strasse und allenfalls Hausnummer;
 - e. Ausweisnummer und optional Art des Ausweises;
 - f. Name und optional Sitz der juristischen Person;
-- g.[^76] UID oder LEI;
+- g.[^77] UID oder LEI;
 - h. Teilnehmeridentifikator (z.B. Kundennummer);
 - i. Dienstidentifikator (z.B. E-Mail-Adresse, Benutzername);
-- j.[^77] mit dem angefragten Dienst verbundene Identifikatoren, zum Beispiel ein Wiederherstellungs-Adressierungselement.
+- j.[^78] mit dem angefragten Dienst verbundene Identifikatoren, zum Beispiel ein Wiederherstellungs-Adressierungselement.
 
-<sup>3</sup> Bei den Kriterien gemäss Absatz 2 Buchstaben a–d ist ein zweites Anfragekriterium hinzuzufügen. Bei Suchen nach Zeichenketten (Abs. 2 Bst. a, c, d und f) hat die Anbieterin eine buchstabengetreue Suche gemäss den Vorschriften des EJPD durchzuführen.[^78]
+<sup>3</sup> Bei den Kriterien gemäss Absatz 2 Buchstaben a–d ist ein zweites Anfragekriterium hinzuzufügen. Bei Suchen nach Zeichenketten (Abs. 2 Bst. a, c, d und f) hat die Anbieterin eine buchstabengetreue Suche gemäss den Vorschriften des EJPD durchzuführen.[^79]
 
 ###### Art. 43 Auskunftstyp IR_15_COM: Auskünfte über Teilnehmende von anderen Fernmelde- oder abgeleiteten Kommunikationsdiensten
 
 <sup>1</sup>
 
-Der Auskunftstyp IR_15_COM umfasst die folgenden Angaben über Teilnehmende von anderen Fernmelde- oder abgeleiteten Kommunikationsdiensten (z. B. Mitteilungsdienste, Kommunikationsdienste in sozialen Netzen):[^79]
+Der Auskunftstyp IR_15_COM umfasst die folgenden Angaben über Teilnehmende von anderen Fernmelde- oder abgeleiteten Kommunikationsdiensten (z. B. Mitteilungsdienste, Kommunikationsdienste in sozialen Netzen):[^80]
 
 - a. falls vorhanden, den eindeutigen Teilnehmeridentifikator (z.B. Kundennummer);
 - b. die Identifikationsangaben gemäss Artikel 19 und, falls bekannt, die Angaben zur natürlichen beziehungsweise juristischen Person, weitere Kontaktdaten sowie das Geschlecht der natürlichen Person;
 - c.
-  die folgenden Angaben über jeden von der oder dem Teilnehmenden bei der Anbieterin bezogenen anderen Fernmeldedienst oder abgeleiteten Kommunikationsdienst:[^80]
+  die folgenden Angaben über jeden von der oder dem Teilnehmenden bei der Anbieterin bezogenen anderen Fernmeldedienst oder abgeleiteten Kommunikationsdienst:[^81]
   - 1. den eindeutigen Identifikator, welcher die Anbieterin bezeichnet,
   - 2. den eindeutigen Dienstidentifikator (z.B. Benutzername),
   - 3. den Zeitraum des Dienstbezugs (Beginn, erstmalige Aktivierung und gegebenenfalls Ende),
   - 4. die Zustände des Dienstes gemäss den internen Bezeichnungen der Anbieterin (z.B. aktiv, suspendiert, gesperrt) und jeweils deren Gültigkeitszeitraum,
   - 5. die Liste der weiteren im Zusammenhang mit diesem Dienst registrierten Adressierungselemente oder Identifikatoren,
-  - 6.[^81] die Bezeichnung des Dienstes.
+  - 6.[^82] die Bezeichnung des Dienstes.
 
 <sup>2</sup>
 
-Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht. Es enthält mindestens eines der folgenden Anfragekriterien:[^82]
+Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht. Es enthält mindestens eines der folgenden Anfragekriterien:[^83]
 
 - a. Name(n), Vorname(n);
 - b. Geburtsdatum;
@@ -817,12 +817,12 @@ Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht. 
 - d. Strasse und allenfalls Hausnummer;
 - e. Ausweisnummer und optional Art des Ausweises;
 - f. Name und optional Sitz der juristischen Person;
-- g.[^83] UID oder LEI
+- g.[^84] UID oder LEI
 - h. Teilnehmeridentifikator (z.B. Kundennummer);
-- i.[^84] Adressierungselement oder Identifikator des Dienstes (z. B. Nutzeradresse, Pseudonym, eindeutiger applikationsspezifischer Identifikator);
-- j.[^85] mit dem angefragten Dienst verbundenen Identifikator, zum Beispiel ein Wiederherstellungs-Adressierungselement.
+- i.[^85] Adressierungselement oder Identifikator des Dienstes (z. B. Nutzeradresse, Pseudonym, eindeutiger applikationsspezifischer Identifikator);
+- j.[^86] mit dem angefragten Dienst verbundenen Identifikator, zum Beispiel ein Wiederherstellungs-Adressierungselement.
 
-<sup>3</sup> Bei den Kriterien gemäss Absatz 2 Buchstaben a–d ist ein zweites Anfragekriterium hinzuzufügen. Bei Suchen nach Zeichenketten (Abs. 2 Bst. a, c, d und f) hat die Anbieterin eine buchstabengetreue Suche gemäss den Vorschriften des EJPD durchzuführen.[^86]
+<sup>3</sup> Bei den Kriterien gemäss Absatz 2 Buchstaben a–d ist ein zweites Anfragekriterium hinzuzufügen. Bei Suchen nach Zeichenketten (Abs. 2 Bst. a, c, d und f) hat die Anbieterin eine buchstabengetreue Suche gemäss den Vorschriften des EJPD durchzuführen.[^87]
 
 ## 6. Abschnitt: Weitere Auskunftstypen
 
@@ -834,10 +834,10 @@ Der Auskunftstyp IR_17_PAY umfasst die folgenden Angaben über die Zahlungsweise
 
 - a. den eindeutigen Identifikator, welcher die Anbieterin bezeichnet;
 - b. den eindeutigen Teilnehmeridentifikator (z.B. Kundennummer);
-- c.[^87] den eindeutigen Identifikator, den die Anbieterin der oder dem Teilnehmenden für die Abrechnung beziehungsweise Rechnungsstellung zugeteilt hat;
+- c.[^88] den eindeutigen Identifikator, den die Anbieterin der oder dem Teilnehmenden für die Abrechnung beziehungsweise Rechnungsstellung zugeteilt hat;
 - d. den eindeutigen Dienstidentifikator (z.B. Telefonnummer, SIP URI, Benutzername);
 - e. die Zahlungsmethode (Debit, Überweisung oder Prepaid);
-- f.[^88] die bei der Anbieterin hinterlegten Kontoinformationen der oder des Teilnehmenden, bestehend aus dem Namen der Bank und der Kontoinhaberin oder des Kontoinhabers und der IBAN (oder dem BIC und der Kontonummer) oder der nationalen Banknummer und der Kontonummer;
+- f.[^89] die bei der Anbieterin hinterlegten Kontoinformationen der oder des Teilnehmenden, bestehend aus dem Namen der Bank und der Kontoinhaberin oder des Kontoinhabers und der IBAN (oder dem BIC und der Kontonummer) oder der nationalen Banknummer und der Kontonummer;
 - g. die Rechnungsadressen (Hausnummer, Strasse, Postfach, Postleitzahl, Ort, Land) und deren Gültigkeitszeitraum (Beginn und gegebenenfalls Ende).
 
 <sup>2</sup> Die Angaben gemäss Absatz 1 sind zu liefern, soweit die Anbieterin über sie verfügt.
@@ -848,12 +848,12 @@ Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht. 
 
 - a. den Teilnehmeridentifikator (z.B. Kundennummer);
 - b. den Dienstidentifikator (z.B. Telefonnummer, SIP URI, Benutzername);
-- c.[^89] den Identifikator, den die Anbieterin der oder dem Teilnehmenden für die Abrechnung beziehungsweise Rechnungsstellung zugeteilt hat;
-- d.[^90] die Kontoinformationen der oder des Teilnehmenden: IBAN (oder BIC und Kontonummer) oder nationale Banknummer und Kontonummer;
+- c.[^90] den Identifikator, den die Anbieterin der oder dem Teilnehmenden für die Abrechnung beziehungsweise Rechnungsstellung zugeteilt hat;
+- d.[^91] die Kontoinformationen der oder des Teilnehmenden: IBAN (oder BIC und Kontonummer) oder nationale Banknummer und Kontonummer;
 - e. die Rechnungsadresse (Hausnummer, Strasse, Postfach, Postleitzahl, Ort, Land);
-- f.[^91] den Code zum Aufladen des Guthabens oder zur Bezahlung der Dienstleistung.
+- f.[^92] den Code zum Aufladen des Guthabens oder zur Bezahlung der Dienstleistung.
 
-###### Art. 45[^92] Auskunftstyp IR_18_ID: Identitätsnachweis
+###### Art. 45[^93] Auskunftstyp IR_18_ID: Identitätsnachweis
 
 <sup>1</sup> Der Auskunftstyp IR_18_ID umfasst die Lieferung der elektronischen Kopie des erfassten Dokuments gemäss Artikel 20*a* Absatz 4 der oder des Teilnehmenden.
 
@@ -861,17 +861,17 @@ Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht. 
 
 ###### Art. 46 Auskunftstyp IR_19_BILL: Rechnungskopie
 
-<sup>1</sup> Der Auskunftstyp IR_19_BILL umfasst die Lieferung von elektronischen Kopien aller vorhandenen Rechnungsunterlagen der oder des Teilnehmenden, ohne Randdaten für Fernmeldedienste und abgeleitete Kommunikationsdienste.[^93]
+<sup>1</sup> Der Auskunftstyp IR_19_BILL umfasst die Lieferung von elektronischen Kopien aller vorhandenen Rechnungsunterlagen der oder des Teilnehmenden, ohne Randdaten für Fernmeldedienste und abgeleitete Kommunikationsdienste.[^94]
 
 <sup>2</sup> Das Auskunftsgesuch präzisiert, auf welchen Zeitraum und auf welchen eindeutigen Teilnehmer- oder Dienstidentifikator beziehungsweise eindeutigen Identifikator für die Abrechnung oder Rechnungsstellung sich die Anfrage bezieht.
 
-###### Art. 47[^94] Auskunftstyp IR_20_CONTRACT: Vertragskopie
+###### Art. 47[^95] Auskunftstyp IR_20_CONTRACT: Vertragskopie
 
 <sup>1</sup> Der Auskunftstyp IR_20_CONTRACT umfasst die Lieferung von elektronischen Kopien aller vorhandenen Vertragsunterlagen der oder des Teilnehmenden für Fernmeldedienste und abgeleitete Kommunikationsdienste.
 
 <sup>2</sup> Das Auskunftsgesuch präzisiert, auf welchen Zeitpunkt und auf welchen Teilnehmer- oder Dienstidentifikator, auf welche ICCID, IMSI, SUPI oder gegebenenfalls auf welchen Geräteidentifikator sich die Anfrage bezieht.
 
-###### Art. 48[^95] Auskunftstyp IR_21_TECH: Technische Daten
+###### Art. 48[^96] Auskunftstyp IR_21_TECH: Technische Daten
 
 <sup>1</sup> Der Auskunftstyp IR_21_TECH umfasst die Lieferung von technischen Daten von Fernmeldesystemen und Netzelementen am angefragten Standort, insbesondere der Standortangaben von Mobilfunkzellen und professionell betriebenen öffentlichen WLAN-Zugängen.
 
@@ -892,19 +892,19 @@ Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht. 
 - a. die geografischen Koordinaten des angefragten Standorts des Netzelements;
 - b. den Identifikator eines Netzelements am angefragten Standort (z. B. Zell- oder Gebietsidentifikator) oder eine andere geeignete Bezeichnung (z. B. Hotspotname).
 
-###### Art. 48a[^96] Auskunftstyp IR_51_ASSOC_PERM: Auskünfte über längerfristig zugeordnete Identifikatoren
+###### Art. 48a[^97] Auskunftstyp IR_51_ASSOC_PERM: Auskünfte über längerfristig zugeordnete Identifikatoren
 
 <sup>1</sup> Der Auskunftstyp IR_51_ASSOC_PERM umfasst die Lieferung aller Identifikatoren (IMPU und IMPI), die dem angefragten Identifikator (IMPU oder IMPI) zum massgeblichen Zeitpunkt für die Erbringung eines bestimmten Telefonie- und Multimediadienstes zugeordnet sind oder waren, und den Gültigkeitszeitraum dieser Zuordnung.
 
 <sup>2</sup> Das Auskunftsgesuch präzisiert den massgeblichen Zeitpunkt, den angefragten Identifikator und dessen Typ (IMPU oder IMPI).
 
-###### Art. 48b[^97] Auskunftstyp IR_52_ASSOC_TEMP: sofortige Auskünfte über kurzzeitig zugeordnete Identifikatoren
+###### Art. 48b[^98] Auskunftstyp IR_52_ASSOC_TEMP: sofortige Auskünfte über kurzzeitig zugeordnete Identifikatoren
 
 <sup>1</sup> Der Auskunftstyp IR_52_ASSOC_TEMP umfasst die Lieferung der permanenten Identifikatoren (z. B. SUPI), die den angefragten temporären Identifikatoren (z. B. SUCI, 5G-GUTI) zum Zeitpunkt der Anfrage für die Erbringung eines bestimmten Fernmeldedienstes zugeordnet sind.
 
 <sup>2</sup> Das Auskunftsgesuch präzisiert die angefragten temporären Identifikatoren und das zugehörige Mobilfunkgebiet.
 
-###### Art. 48c[^98] Auskunftstyp IR_53_TEL_ADJ_NET: Bestimmung der benachbarten Netze bei Telefonie- und Multimediadiensten
+###### Art. 48c[^99] Auskunftstyp IR_53_TEL_ADJ_NET: Bestimmung der benachbarten Netze bei Telefonie- und Multimediadiensten
 
 <sup>1</sup> Der Auskunftstyp IR_53_TEL_ADJ_NET umfasst, soweit zutreffend, die Bestimmung und die Lieferung der Bezeichnung der unmittelbar benachbarten Netze einer Kommunikation oder eines Kommunikationsversuchs bei Telefonie- und Multimediadiensten (z. B. Inter-Operator-Identifier, IP-Adresse).
 
@@ -941,23 +941,23 @@ Die beim Dienst ÜPF eingereichte Überwachungsanordnung enthält folgende Angab
 
 ###### Art. 50 Überwachungspflichten
 
-<sup>1</sup> Jede FDA, mit Ausnahme derjenigen mit reduzierten Überwachungspflichten (Art. 51), und jede AAKD mit weitergehenden Überwachungspflichten (Art. 52) muss in der Lage sein, die Überwachungen gemäss den 8.–12. Abschnitten dieses Kapitels (Art. 54–69), welche die von ihr angebotenen Dienste betreffen, auszuführen oder durch Dritte ausführen zu lassen. Die AAKD mit weitergehenden Überwachungspflichten sind von den Überwachungstypen gemäss den Artikeln 56*a*, 56*b*, 67 Buchstaben b und c sowie 68 Absatz 1 Buchstaben b und c befreit.[^99]
+<sup>1</sup> Jede FDA, mit Ausnahme derjenigen mit reduzierten Überwachungspflichten (Art. 51), und jede AAKD mit weitergehenden Überwachungspflichten (Art. 52) muss in der Lage sein, die Überwachungen gemäss den 8.–12. Abschnitten dieses Kapitels (Art. 54–69), welche die von ihr angebotenen Dienste betreffen, auszuführen oder durch Dritte ausführen zu lassen. Die AAKD mit weitergehenden Überwachungspflichten sind von den Überwachungstypen gemäss den Artikeln 56*a*, 56*b*, 67 Buchstaben b und c sowie 68 Absatz 1 Buchstaben b und c befreit.[^100]
 
 <sup>2</sup> Die Anbieterin stellt die Bereitschaft zur Überwachung des Fernmeldeverkehrs von der kommerziellen Aufnahme des Kundenbetriebes eines Dienstes an sicher.
 
 <sup>3</sup> Sie stellt sicher, dass sie die Überwachungsaufträge auch ausserhalb der Normalarbeitszeiten gemäss Artikel 10 entgegennehmen und gemäss den Vorgaben des EJPD ausführen oder durch Dritte ausführen lassen kann.
 
-<sup>4</sup> Sie gewährleistet, dass innerhalb des durch den Überwachungsauftrag bestimmten Zeitraumes die Überwachung des gesamten, über die von ihr kontrollierten Infrastrukturen geführten Fernmeldeverkehrs ausgeführt wird, wenn er über die überwachten Dienste abgewickelt wird und dem Target-ID[^100] zugeordnet werden kann.
+<sup>4</sup> Sie gewährleistet, dass innerhalb des durch den Überwachungsauftrag bestimmten Zeitraumes die Überwachung des gesamten, über die von ihr kontrollierten Infrastrukturen geführten Fernmeldeverkehrs ausgeführt wird, wenn er über die überwachten Dienste abgewickelt wird und dem Target-ID[^101] zugeordnet werden kann.
 
-<sup>5</sup> Sie unterstützt den Dienst ÜPF auf dessen Aufforderung hin, um sicherzustellen, dass die übermittelten Überwachungsdaten tatsächlich mit dem im Überwachungsauftrag bezeichneten Fernmeldeverkehr übereinstimmen.[^101]
+<sup>5</sup> Sie unterstützt den Dienst ÜPF auf dessen Aufforderung hin, um sicherzustellen, dass die übermittelten Überwachungsdaten tatsächlich mit dem im Überwachungsauftrag bezeichneten Fernmeldeverkehr übereinstimmen.[^102]
 
-<sup>6</sup> Sind weitere Identifikatoren mit der Target-ID assoziiert (z. B. IMPI mit IMPU, E‑Mail-Adresse mit Alias-Adressen, Extra-SIM, Multi-Device), so stellt die Anbieterin sicher, dass auch diese im Rahmen des Überwachungstyps überwacht werden.[^102]
+<sup>6</sup> Sind weitere Identifikatoren mit der Target-ID assoziiert (z. B. IMPI mit IMPU, E‑Mail-Adresse mit Alias-Adressen, Extra-SIM, Multi-Device), so stellt die Anbieterin sicher, dass auch diese im Rahmen des Überwachungstyps überwacht werden.[^103]
 
-<sup>7</sup> Bei der Echtzeitüberwachung von Mobilfunkdiensten sind auch relevante Netzelemente wie HLR, HSS und UDM zu überwachen, insbesondere um Informationen über das diensterbringende Netz, über die Änderung der zugeordneten Dienst- und Geräteidentifikatoren, über standortbezogene Ereignisse, über den Wechsel des diensterbringenden Netzelements sowie über Identifizierungs- und Authentifizierungsereignisse der Target-ID zu erfassen und in den IRI standardisiert zu übermitteln.[^103]
+<sup>7</sup> Bei der Echtzeitüberwachung von Mobilfunkdiensten sind auch relevante Netzelemente wie HLR, HSS und UDM zu überwachen, insbesondere um Informationen über das diensterbringende Netz, über die Änderung der zugeordneten Dienst- und Geräteidentifikatoren, über standortbezogene Ereignisse, über den Wechsel des diensterbringenden Netzelements sowie über Identifizierungs- und Authentifizierungsereignisse der Target-ID zu erfassen und in den IRI standardisiert zu übermitteln.[^104]
 
-<sup>8</sup> Bei der Echtzeitüberwachung im IMS ist die netzwerkseitige Bestimmung der Standortangaben der Target-ID gegebenenfalls auszulösen.[^104]
+<sup>8</sup> Bei der Echtzeitüberwachung im IMS ist die netzwerkseitige Bestimmung der Standortangaben der Target-ID gegebenenfalls auszulösen.[^105]
 
-<sup>9</sup> Wenn bei einer bereits aktiven Echtzeitüberwachung oder periodischen Positionsbestimmung ein neues Endgerät (Multi-Device) oder eine neue SIM (Extra-SIM) zu einem Dienst hinzukommt, ist dieses oder diese ebenfalls zu überwachen. Es wird dafür keine zusätzliche Gebühr fällig und keine zusätzliche Entschädigung ausgerichtet. Bei Bedarf kann die Anbieterin dafür eine zusätzliche administrative Identifikationsnummer der Überwachung anfordern.[^105]
+<sup>9</sup> Wenn bei einer bereits aktiven Echtzeitüberwachung oder periodischen Positionsbestimmung ein neues Endgerät (Multi-Device) oder eine neue SIM (Extra-SIM) zu einem Dienst hinzukommt, ist dieses oder diese ebenfalls zu überwachen. Es wird dafür keine zusätzliche Gebühr fällig und keine zusätzliche Entschädigung ausgerichtet. Bei Bedarf kann die Anbieterin dafür eine zusätzliche administrative Identifikationsnummer der Überwachung anfordern.[^106]
 
 ###### Art. 51 FDA mit reduzierten Überwachungspflichten
 
@@ -995,7 +995,7 @@ Der Dienst ÜPF erklärt mit Verfügung eine AAKD als eine mit weitergehenden Ü
 
 <sup>2</sup> Artikel 22 Absätze 2–5 gelten sinngemäss.
 
-###### Art. 53[^106] Zugang zu den Anlagen
+###### Art. 53[^107] Zugang zu den Anlagen
 
 <sup>1</sup> Die Mitwirkungspflichtigen, die dem Dienst ÜPF oder dessen Beauftragten Zugang zu ihren Anlagen gewähren müssen, ermöglichen ihm oder ihnen den Zugang zu Gebäuden, Geräten, Leitungen, Systemen, Netzen und Diensten, soweit dies für die Überwachung oder für Testschaltungen (Art. 30) notwendig ist.
 
@@ -1003,7 +1003,7 @@ Der Dienst ÜPF erklärt mit Verfügung eine AAKD als eine mit weitergehenden Ü
 
 ## 8. Abschnitt: Typen der Echtzeitüberwachung von Netzzugangsdiensten
 
-###### Art. 54[^107] Überwachungstyp RT_22_NA_IRI: Echtzeitüberwachung von Randdaten bei Netzzugangsdiensten
+###### Art. 54[^108] Überwachungstyp RT_22_NA_IRI: Echtzeitüberwachung von Randdaten bei Netzzugangsdiensten
 
 <sup>1</sup> Der Überwachungstyp RT_22_NA_IRI umfasst die Echtzeitüberwachung eines Netzzugangsdienstes im Mobilfunkbereich.
 
@@ -1041,7 +1041,7 @@ Der Überwachungstyp RT_23_NA_CC_IRI umfasst die Echtzeitüberwachung eines Netz
 
 ## 9. Abschnitt: Typen der Echtzeitüberwachung von Anwendungen
 
-###### Art. 56[^108] Überwachungstyp RT_24_TEL_IRI: Echtzeitüberwachung von Randdaten bei Telefonie- und Multimediadiensten
+###### Art. 56[^109] Überwachungstyp RT_24_TEL_IRI: Echtzeitüberwachung von Randdaten bei Telefonie- und Multimediadiensten
 
 <sup>1</sup> Der Überwachungstyp RT_24_TEL_IRI umfasst die Echtzeitüberwachung eines Telefonie- und Multimediadienstes und, falls zutreffend, die Echtzeitüberwachung der mit diesem konvergierenden Dienste, insbesondere SMS, Voice Mail und RCS.
 
@@ -1066,7 +1066,7 @@ Es sind die folgenden Randdaten des Fernmeldeverkehrs, der über die überwachte
   - 9. bei Mobilfunkdiensten: zusätzlich die soweit möglich vom Netzwerk bestimmten und dementsprechend gekennzeichneten aktuellen Standortangaben gemäss Artikel 54 Absätze 2 Buchstabe h und 3;
 - f. bei Mobilfunkdiensten: zusätzlich Informationen über das vorherige und das aktuelle diensterbringende Netz, über die Änderung der zugeordneten Dienst- und Geräteidentifikatoren, über standortbezogene Ereignisse und gegebenenfalls deren Grund, über den Wechsel des diensterbringenden Netzelements sowie über Identifizierungs- und Authentifizierungsereignisse des Targets.
 
-###### Art. 56a[^109] Überwachungstyp RT_54_POS_ONCE: einmalige, sofortige Positionsbestimmung durch das Netzwerk
+###### Art. 56a[^110] Überwachungstyp RT_54_POS_ONCE: einmalige, sofortige Positionsbestimmung durch das Netzwerk
 
 <sup>1</sup> Der Überwachungstyp RT_54_POS_ONCE umfasst jeweils die einmalige, sofortige Positionsbestimmung durch das Netzwerk von allen mit der Target-ID assoziierten mobilen Endgeräten.
 
@@ -1090,7 +1090,7 @@ Es sind jeweils die folgenden Angaben sofort zu übermitteln:
   - 4. soweit verfügbar, die Höhenangaben der Position, die Dienstqualität, der Bewegungszustand sowie die Geschwindigkeit und die Richtung der Bewegung des Endgeräts;
 - d. bei nicht erfolgreicher Positionsbestimmung: der Grund des Misserfolgs (Fehlercode) und die in Artikel 63 definierten Standortangaben bei der letzten feststellbaren Aktivität, ohne zusätzliche Kostenfolgen.
 
-###### Art. 56b[^110] Überwachungstyp RT_55_POS_PERIOD: periodisch wiederkehrende Positionsbestimmung durch das Netzwerk
+###### Art. 56b[^111] Überwachungstyp RT_55_POS_PERIOD: periodisch wiederkehrende Positionsbestimmung durch das Netzwerk
 
 <sup>1</sup> Der Überwachungstyp RT_55_POS_PERIOD umfasst jeweils die periodisch wiederkehrende Positionsbestimmung durch das Netzwerk von allen mit der Target-ID assoziierten mobilen Endgeräten.
 
@@ -1139,7 +1139,7 @@ Der Überwachungstyp RT_27_EMAIL_CC_IRI umfasst die Echtzeitüberwachung eines E
 
 ## 10. Abschnitt: Typen der rückwirkenden Überwachung
 
-###### Art. 60[^111] Überwachungstyp HD_28_NA: rückwirkende Überwachung von Randdaten bei Netzzugangsdiensten
+###### Art. 60[^112] Überwachungstyp HD_28_NA: rückwirkende Überwachung von Randdaten bei Netzzugangsdiensten
 
 Der Überwachungstyp HD_28_NA umfasst die rückwirkende Überwachung von Randdaten eines Netzzugangsdienstes. Es sind die folgenden Randdaten des Fernmeldeverkehrs, der über den überwachten Netzzugangsdienst gesendet oder empfangen wurde, zu übermitteln:
 
@@ -1156,19 +1156,16 @@ Der Überwachungstyp HD_28_NA umfasst die rückwirkende Überwachung von Randdat
 
 ###### Art. 61 Überwachungstyp HD_29_TEL: rückwirkende Überwachung von Randdaten bei Telefonie- und Multimediadiensten
 
-Der Überwachungstyp HD_29_TEL umfasst die rückwirkende Überwachung von Randdaten eines Telefonie- und Multimediadienstes und, falls zutreffend, der mit diesem konvergierenden Dienste, insbesondere SMS, Voice Mail und RCS. Es sind die folgenden Randdaten des vergangenen Fernmeldeverkehrs von Kommunikationen und Kommunikationsversuchen der überwachten Dienste zu übermitteln:[^112]
+Der Überwachungstyp HD_29_TEL umfasst die rückwirkende Überwachung von Randdaten eines Telefonie- und Multimediadienstes und, falls zutreffend, der mit diesem konvergierenden Dienste, insbesondere SMS, Voice Mail und RCS. Es sind die folgenden Randdaten des vergangenen Fernmeldeverkehrs von Kommunikationen und Kommunikationsversuchen der überwachten Dienste zu übermitteln:[^113]
 
 - a. deren Art, das Datum und die Uhrzeit des Beginns und gegebenenfalls des Endes oder deren Dauer;
-- b.[^113] die Adressierungselemente (z. B. MSISDN, GPSI, E.164-Nummer, SIP URI, IMPU) aller Kommunikationsbeteiligten und deren Rollen;
+- b.[^114] die Adressierungselemente (z. B. MSISDN, GPSI, E.164-Nummer, SIP URI, IMPU) aller Kommunikationsbeteiligten und deren Rollen;
 - c. der Grund für das Ende der Kommunikation oder des Kommunikationsversuches;
-- d.[^114] bei Mobilfunkdiensten: IMEI oder PEI des benutzten Endgeräts des Targets und IMSI oder SUPI des Targets;
+- d.[^115] bei Mobilfunkdiensten: IMEI oder PEI des benutzten Endgeräts des Targets und IMSI oder SUPI des Targets;
 - e. falls zutreffend, der Typ des Trägerdienstes;
 - f. bei SMS und MMS: die Informationen über das Ereignis, den Typ (nur bei SMS) und den Status;
-- g.[^115] bei Mobilfunkdiensten: die soweit möglich vom Netzwerk bestimmten und dementsprechend gekennzeichneten Standortangaben der vom Target benutzten Zellen oder des Nicht-3GPP-Zugangs zu Beginn der Kommunikation oder des Kommunikationsversuchs und am Ende sowie, soweit verfügbar, während der Kommunikation, gemäss den anwendbaren Vorschriften des EJPD;
-  - 1. die Zell- und Gebietsidentifikatoren, die geografischen Koordinaten und gegebenenfalls die Hauptstrahlungsrichtungen und die Postadresse, oder
-  - 2. die vom Netzwerk bestimmten Positionen des Targets (z.B. in Form von geografischen Koordinaten und dem zugehörigen Unsicherheitswert oder in Form von Polygonen unter Angabe der geografischen Koordinaten jedes Polygonpunktes) sowie die zugehörigen Postadressen, oder
-  - 3. andere Angaben zu den Standorten des Targets oder der von diesem benutzten Zellen, gemäss internationalen Standards sowie die zugehörigen Postadressen;
-- g<sup>bis</sup>.[^116] soweit vorhanden, zusätzlich zu den Angaben nach Buchstabe g die Standortinformationen aus der Seeschifffahrt und der Luftfahrt;
+- g.[^116] bei Mobilfunkdiensten: die soweit möglich vom Netzwerk bestimmten und dementsprechend gekennzeichneten Standortangaben der vom Target benutzten Zellen oder des Nicht-3GPP-Zugangs zu Beginn der Kommunikation oder des Kommunikationsversuchs und am Ende sowie, soweit verfügbar, während der Kommunikation, gemäss den anwendbaren Vorschriften des EJPD;
+- g<sup>bis</sup>.[^117] soweit vorhanden, zusätzlich zu den Angaben nach Buchstabe g die Standortinformationen aus der Seeschifffahrt und der Luftfahrt;
 - h.
   bei Multimediadiensten:
   - 1. die IP-Adresse des Clients und deren Typ und die Portnummer,
@@ -1176,22 +1173,22 @@ Der Überwachungstyp HD_29_TEL umfasst die rückwirkende Überwachung von Randda
   - 3. die Typen der Multimediainhalte,
   - 4. die Informationen über die Multimediakomponenten (Zeit, Name, Beschreibung, Initiator, Zugangs-Korrelationsidentifikator), und
   - 5. falls zutreffend, die Informationen über die IMS-Dienste (Typ des benutzten IMS-Dienstes, Rolle des Netzelements, von dem die Randdaten stammen); und
-- i.[^117]
+- i.[^118]
   bei Multimediadiensten: die Informationen über den Netzzugang des Targets:
   - 1. der Zugangstyp,
   - 2. die Zugangsklasse,
   - 3. die Angabe, ob die Informationen über den Netzzugang vom Netzwerk stammen, und
   - 4. die Standortangaben über den Netzzugang zu Beginn und am Ende der Multimediasitzung sowie, soweit verfügbar, während der Multimediasitzung, gemäss den anwendbaren Vorschriften des EJPD;
-- j.[^118] soweit zutreffend, die Bezeichnung der unmittelbar benachbarten Netze der Kommunikation oder des Kommunikationsversuchs.
+- j.[^119] soweit zutreffend, die Bezeichnung der unmittelbar benachbarten Netze der Kommunikation oder des Kommunikationsversuchs.
 
-###### Art. 62[^119] Überwachungstyp HD_30_EMAIL: rückwirkende Überwachung von Randdaten bei E-Mail-Diensten
+###### Art. 62[^120] Überwachungstyp HD_30_EMAIL: rückwirkende Überwachung von Randdaten bei E-Mail-Diensten
 
 Der Überwachungstyp HD_30_EMAIL umfasst die rückwirkende Überwachung von Randdaten eines E-Mail-Dienstes. Es sind die folgenden Randdaten des vergangenen Fernmeldeverkehrs, der über den überwachten Dienst gesendet, bearbeitet oder empfangen wurde, zu übermitteln:
 
 - a. das Datum, die Uhrzeit, die Art des Ereignisses, die Teilnehmeridentifikatoren, gegebenenfalls die Alias-Adressen, die Sender- und Empfängeradressen, das verwendete Protokoll, die IP-Adressen und Portnummern des Servers und des Clients sowie gegebenenfalls der Zustellstatus der Nachricht bei den folgenden Ereignissen: Senden, Empfangen, Mailbox-Anmeldung, Mailbox-Abmeldung und bei den folgenden Ereignissen, soweit vorhanden: Herunterladen, Hochladen, Löschen, Bearbeiten, Hinzufügen einer Nachricht;
 - b. die IP-Adressen und Namen der sendenden und empfangenden E-Mail-<br> Server.
 
-###### Art. 63[^120] Überwachungstyp HD_31_PAGING: Bestimmung des Standorts bei der letzten Aktivität
+###### Art. 63[^121] Überwachungstyp HD_31_PAGING: Bestimmung des Standorts bei der letzten Aktivität
 
 <sup>1</sup> Der Überwachungstyp HD_31_PAGING umfasst die jeweilige Bestimmung des Standorts bei der letzten durch die Mobilfunkanbieterin feststellbaren Aktivität für Netzzugangsdienste sowie Telefonie- und Multimediadienste von allen mit der Target-ID assoziierten mobilen Endgeräten der überwachten Person.
 
@@ -1212,7 +1209,7 @@ Zu übermitteln sind:
 
 <sup>1</sup> Der Überwachungstyp AS_32_PREP_COV umfasst die Netzanalyse in Vorbereitung des Antennensuchlaufs gemäss Artikel 66. Sie wird durch die FDA durchgeführt und dient dazu, die Mobilfunkzellen oder öffentlichen WLAN-Zugänge zu ermitteln, welche den durch die anordnende Behörde in Form geografischer Koordinaten oder mittels Postadresse bezeichneten Standort, gegebenenfalls unter Berücksichtigung weiterer Angaben (z.B. Tageszeit, Witterung, Wochentag, Standort innerhalb oder ausserhalb eines Gebäudes) am wahrscheinlichsten abdecken.
 
-<sup>2</sup> Die FDA liefert dem Dienst ÜPF eine Liste der Zell- oder Gebietsidentifikatoren der ermittelten Mobilfunkzellen und der Identifikatoren (z. B. BSSID) oder andere geeigneten Bezeichnungen (z. B. Hotspotname) der ermittelten professionell betriebenen öffentlichen WLAN-Zugänge.[^121]
+<sup>2</sup> Die FDA liefert dem Dienst ÜPF eine Liste der Zell- oder Gebietsidentifikatoren der ermittelten Mobilfunkzellen und der Identifikatoren (z. B. BSSID) oder andere geeigneten Bezeichnungen (z. B. Hotspotname) der ermittelten professionell betriebenen öffentlichen WLAN-Zugänge.[^122]
 
 ###### Art. 65 Überwachungstyp AS_33_PREP_REF: Referenzkommunikationen oder Referenznetzzugänge in Vorbereitung eines Antennensuchlaufs
 
@@ -1220,24 +1217,24 @@ Zu übermitteln sind:
 
 <sup>2</sup>
 
-Die anordnende Behörde lässt in eigener Regie am massgeblichen Standort Referenzkommunikationen und Referenznetzzugänge durchführen und übermittelt dem Dienst ÜPF eine Liste mit den folgenden diesbezüglichen Angaben:[^122]
+Die anordnende Behörde lässt in eigener Regie am massgeblichen Standort Referenzkommunikationen und Referenznetzzugänge durchführen und übermittelt dem Dienst ÜPF eine Liste mit den folgenden diesbezüglichen Angaben:[^123]
 
 - a. die Art der Kommunikation oder des Netzzugangs;
 - b. das Datum und die Uhrzeit der Kommunikation oder des Netzzugangs;
 - c. das Adressierungselement des benutzten Telefonie- und Multimediadienstes beziehungsweise des Netzzugangsdienstes;
 - d. falls zutreffend, der Name des benutzten Mobilfunknetzes.
 
-<sup>3</sup> Der Dienst ÜPF beauftragt die FDA, anhand der Randdaten des vergangenen Fernmeldeverkehrs die zu Beginn und am Ende der Referenzkommunikationen und der Referenznetzzugänge gemäss Absatz 2 jeweils benutzten Mobilfunkzellen oder öffentlichen WLAN-Zugänge zu bestimmen und ihm die mit den entsprechenden Zell- oder Gebietsidentifikatoren der Mobilfunkzellen, den entsprechenden Identifikatoren (z. B. BSSID) oder anderen geeigneten Bezeichnungen (z. B. Hotspotname) der WLAN-Zugänge vervollständigte Liste gemäss Absatz 2 zu liefern.[^123]
+<sup>3</sup> Der Dienst ÜPF beauftragt die FDA, anhand der Randdaten des vergangenen Fernmeldeverkehrs die zu Beginn und am Ende der Referenzkommunikationen und der Referenznetzzugänge gemäss Absatz 2 jeweils benutzten Mobilfunkzellen oder öffentlichen WLAN-Zugänge zu bestimmen und ihm die mit den entsprechenden Zell- oder Gebietsidentifikatoren der Mobilfunkzellen und den entsprechenden Identifikatoren (z. B. BSSID) oder anderen geeigneten Bezeichnungen (z. B. Hotspotname) der WLAN-Zugänge vervollständigte Liste gemäss Absatz 2 zu liefern.[^124]
 
 ###### Art. 66 Überwachungstyp AS_34: Antennensuchlauf
 
-<sup>1</sup> Der Überwachungstyp AS_34 umfasst die rückwirkende Überwachung aller Kommunikationen, Kommunikationsversuche und Netzzugänge, welche über eine bestimmte Mobilfunkzelle beziehungsweise über einen bestimmten öffentlichen WLAN-Zugang während eines Zeitraumes von bis zu zwei Stunden stattgefunden haben.[^124]
+<sup>1</sup> Der Überwachungstyp AS_34 umfasst die rückwirkende Überwachung aller Kommunikationen, Kommunikationsversuche und Netzzugänge, welche über eine bestimmte Mobilfunkzelle beziehungsweise über einen bestimmten öffentlichen WLAN-Zugang während eines Zeitraumes von bis zu zwei Stunden stattgefunden haben.[^125]
 
 <sup>2</sup> Die FDA übermittelt die aus Absatz 1 resultierenden Randdaten des vergangenen Fernmeldeverkehrs gemäss Artikel 60 und 61.
 
-## 11. Abschnitt: Notsuche, Fahndung und Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder<sup>[^125]</sup>
+## 11. Abschnitt: Notsuche, Fahndung und Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder<sup>[^126]</sup>
 
-###### Art. 67[^126] Überwachungstypen EP: Notsuche
+###### Art. 67[^127] Überwachungstypen EP: Notsuche
 
 Für die Notsuche gemäss Artikel 35 BÜPF können die folgenden Überwachungstypen angeordnet werden:
 
@@ -1248,7 +1245,7 @@ Für die Notsuche gemäss Artikel 35 BÜPF können die folgenden Überwachungsty
 - e. der Typ EP_37_RT_IRI: Echtzeitüberwachung von Randdaten; dieser Typ entspricht der Kombination der Überwachungstypen gemäss Artikel 54 (Netzzugangsdienste) und gemäss Artikel 56 (Telefonie- und Multimediadienste);
 - f. der Typ EP_38_HD: rückwirkende Überwachung von Randdaten; dieser Typ entspricht der Kombination der Überwachungstypen gemäss Artikel 60 (Netzzugangsdienste) und gemäss Artikel 61 (Telefonie- und Multimediadienste).
 
-###### Art. 68[^127] Fahndung
+###### Art. 68[^128] Fahndung
 
 <sup>1</sup>
 
@@ -1264,9 +1261,9 @@ Für die Fahndung nach verurteilten Personen gemäss Artikel 36 BÜPF können di
 
 <sup>2</sup> Beim Überwachungstyp gemäss Absatz 1 Buchstabe f richten sich Beginn und Ende der Überwachung nach Artikel 4*a*.
 
-###### Art. 68a[^128] Überwachungstyp ML_50_RT: Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder in Echtzeit
+###### Art. 68a[^129] Überwachungstyp ML_50_RT: Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder in Echtzeit
 
-<sup>1</sup> Für die Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder gemäss Artikel 23*q* Absatz 3 des Bundesgesetzes vom 21. März 1997[^129] über Massnahmen zur Wahrung der inneren Sicherheit kann der Überwachungstyp ML_50_RT angeordnet werden.
+<sup>1</sup> Für die Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder gemäss Artikel 23*q* Absatz 3 des Bundesgesetzes vom 21. März 1997[^130] über Massnahmen zur Wahrung der inneren Sicherheit kann der Überwachungstyp ML_50_RT angeordnet werden.
 
 <sup>2</sup> Er umfasst die Kombination der Echtzeitüberwachung der für die Mobilfunklokalisierung erforderlichen Randdaten bei mobilen Netzzugangsdiensten, bei mobilen Telefonie- und Multimediadiensten und, falls zutreffend, bei den mit diesen konvergierenden mobilen Diensten, insbesondere SMS, Voice Mail und RCS.
 
@@ -1306,13 +1303,13 @@ Der Dienst ÜPF stellt elektronische Formulare und Schnittstellen zur Verfügung
 
 ###### Art. 72 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 31. Oktober 2001[^130] über die Überwachung des Post- und Fernmeldeverkehrs wird aufgehoben.
+Die Verordnung vom 31. Oktober 2001[^131] über die Überwachung des Post- und Fernmeldeverkehrs wird aufgehoben.
 
 ###### Art. 73 Änderung anderer Erlasse
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^131]
+…[^132]
 
 ###### Art. 74 Übergangsbestimmungen
 
@@ -1335,7 +1332,7 @@ Spätestens 24 Monate nach Inkrafttreten dieser Verordnung:
 
 <sup>7</sup>
 
-Bis zur Inbetriebnahme des neuen Verarbeitungssystems, das mit dem Programm FMÜ[^132] beschafft wird:
+Bis zur Inbetriebnahme des neuen Verarbeitungssystems, das mit dem Programm FMÜ[^133] beschafft wird:
 
 - a. kann der Dienst ÜPF die Statistiken (Art. 12) noch nach bisherigem Recht erstellen;
 - b. werden die Auskünfte (Art. 35–48) und Überwachungen (Art. 54–68) noch mit dem bestehenden System, den bisherigen Formaten und den entsprechenden Formularen abgewickelt. Dabei werden sie mit einem durch den Dienst ÜPF zugelassenen sicheren Übertragungsmittel, per Post oder Telefax übermittelt; Artikel 17 Absätze 1–2 ist nicht anwendbar;
@@ -1343,7 +1340,7 @@ Bis zur Inbetriebnahme des neuen Verarbeitungssystems, das mit dem Programm FMÜ
 
 <sup>8</sup> Spätestens 12 Monate nach Inbetriebnahme des neuen Verarbeitungssystems passen die FDA und die AAKD mit weitergehenden Auskunftspflichten gemäss Artikel 22 ihre Systeme an, um die Auskünfte gemäss den Artikeln 35–37 und 40–42 sowie Artikel 27 in Verbindung mit den Artikeln 35, 40 und 42 automatisiert über die Abfrageschnittstelle des Verarbeitungssystems erteilen (Art. 18 Abs. 2) und um die flexible Namenssuche gemäss Artikel 27 in Verbindung mit den Artikeln 35, 40, 42 und 43 durchführen zu können.
 
-###### Art. 74a[^133] Übergangsbestimmung zur Änderung vom 4. Mai 2022 betreffend die Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder
+###### Art. 74a[^134] Übergangsbestimmung zur Änderung vom 4. Mai 2022 betreffend die Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder
 
 <sup>1</sup> Der Dienst ÜPF passt sein Verarbeitungssystem innerhalb von 12 Monaten nach der Erneuerung der Echtzeitsystemkomponente des Verarbeitungssystems an, um die Mobilfunklokalisierungen terroristischer Gefährderinnen und Gefährder standardisiert durchführen und in der Statistik erfassen zu können.
 
@@ -1351,7 +1348,7 @@ Bis zur Inbetriebnahme des neuen Verarbeitungssystems, das mit dem Programm FMÜ
 
 <sup>3</sup> Solange die Mobilfunklokalisierungen terroristischer Gefährderinnen und Gefährder noch nicht standardisiert nach Artikel 68*a* durchgeführt werden können, führen die Anbieterinnen stattdessen die Überwachungstypen nach Artikel 54 sowie bei Bedarf nach den Artikeln 56 und 63 aus. Der Dienst ÜPF leitet den berechtigten Behörden die Daten nach den Artikeln 54 und 63 weiter. Die Daten nach Artikel 56 leitet der Dienst ÜPF nur im Umfang von Artikel 68*a* weiter. Kann sein Verarbeitungssystem diese Filterung nicht sicherstellen, so leitet er keine Daten weiter. Daten, die er nicht weiterleitet, vernichtet er. Die Gebühren und Entschädigungen richten sich nach den angeordneten Überwachungstypen (Art. 54, 56 und 63).
 
-###### Art. 74b[^134] Übergangsbestimmung zur Änderung vom 15. November 2023
+###### Art. 74b[^135] Übergangsbestimmung zur Änderung vom 15. November 2023
 
 <sup>1</sup> Die FDA stellen die Auskunftsbereitschaft für die Auskünfte gemäss den Artikeln 48*a* und 48*c* innerhalb von 24 Monaten nach Inkrafttreten der Änderung vom 15. November 2023 her.
 
@@ -1464,7 +1461,7 @@ Anhang
 [^18]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^19]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^20]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^21]: Ausdruck gemäss Ziff. I Abs. 1 der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685). Diese Änd. ist in der in den AS genannten Bestimmungen berücksichtigt.
+[^21]: Ausdruck gemäss Ziff. I Abs. 1 der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685). Die Berichtigung vom 26. März 2024 betrifft nur den französischen Text (AS 2024 125). Diese Änd. ist in der in den AS genannten Bestimmungen berücksichtigt.
 [^22]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^23]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^24]: SR 142.201
@@ -1472,8 +1469,8 @@ Anhang
 [^26]: SR 431.03
 [^27]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^28]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^29]: SR 220
-[^30]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^29]: Die Berichtigung vom 26. März 2024 betrifft nur den französischen Text (AS 2024 125).
+[^30]: SR 220
 [^31]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^32]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^33]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
@@ -1484,14 +1481,14 @@ Anhang
 [^38]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^39]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^40]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^41]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^42]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^41]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^42]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^43]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^44]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^45]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^46]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^47]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^48]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^47]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^48]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^49]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^50]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^51]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
@@ -1507,74 +1504,75 @@ Anhang
 [^61]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^62]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^63]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^64]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^64]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^65]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^66]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^66]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^67]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^68]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^69]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^70]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^71]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^70]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^71]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^72]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^73]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^74]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^73]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^74]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^75]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^76]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^77]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^77]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^78]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^79]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^79]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^80]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^81]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^82]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^81]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^82]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^83]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^84]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^85]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^85]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^86]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^87]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^87]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^88]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^89]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^90]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^91]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^92]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^91]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^92]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^93]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^94]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^95]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^96]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^96]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^97]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^98]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^99]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^100]: Ausdruck gemäss Ziff. I Abs. 2 der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685). Diese Änd. ist in der in den AS genannten Bestimmungen berücksichtigt.
-[^101]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^99]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^100]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^101]: Ausdruck gemäss Ziff. I Abs. 2 der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685). Diese Änd. ist in der in den AS genannten Bestimmungen berücksichtigt.
 [^102]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^103]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^103]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^104]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^105]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^106]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^106]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^107]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^108]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^109]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^109]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^110]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^111]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^111]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^112]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^113]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^114]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^115]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^116]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^117]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^118]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^119]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^116]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^117]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^118]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^119]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^120]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^121]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^122]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
 [^123]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^124]: Die Berichtigung vom 3. Juli 2018 betrifft nur den italienischen Text (AS 2018 2551).
-[^125]: Fassung gemäss Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^126]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^124]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^125]: Die Berichtigung vom 3. Juli 2018 betrifft nur den italienischen Text (AS 2018 2551).
+[^126]: Fassung gemäss Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
 [^127]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
-[^128]: Eingefügt durch Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^129]: SR 120
-[^130]: [AS 2001 3111; 2004 1431, 2021 Art. 7, 3383; 2006 4705 Ziff. II 77; 2007 4029; 2011 5955; 2016 4337 Ziff. II; 2017 4151 Anhang 4 Ziff. II 11]
-[^131]: Die Änderungen können unter AS 2018 147 konsultiert werden.
-[^132]: BBl 2015 3033
-[^133]: Eingefügt durch Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^134]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^128]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
+[^129]: Eingefügt durch Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^130]: SR 120
+[^131]: [AS 2001 3111; 2004 1431, 2021 Art. 7, 3383; 2006 4705 Ziff. II 77; 2007 4029; 2011 5955; 2016 4337 Ziff. II; 2017 4151 Anhang 4 Ziff. II 11]
+[^132]: Die Änderungen können unter AS 2018 147 konsultiert werden.
+[^133]: BBl 2015 3033
+[^134]: Eingefügt durch Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^135]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 685).
