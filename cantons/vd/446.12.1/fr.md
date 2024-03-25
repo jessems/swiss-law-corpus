@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "446.12.1"
 title: "RÈGLEMENT d'application de la loi du 8 avril 2014 sur le patrimoine mobilier et immatériel"
 lang: "fr"
-version: "2015-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/311c72fa-e361-4201-8be4-b7cd8df50cd5/html"
+version: "2024-03-26"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/446.12.1?id=45a65234-7602-4cc2-b6b5-d854c2379393"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24333"
 format: "portal-html"
 ---
@@ -35,11 +35,11 @@ arrête
 
 ###### Art. 2 Composition[^2]
 
-<sup>1</sup> La commission est composée de sept membres, à savoir le chef du service en charge des affaires culturelles (ci-après : le chef de service), le responsable en charge du patrimoine au sein du service en charge des affaires culturelles (ci-après : le service), un représentant du département en charge de l'archéologie et des monuments historiques[^3] , et de quatre autres membres choisis en raison de leurs compétences avérées en matière de patrimoine mobilier ou immatériel.
+<sup>1</sup> La commission est composée de sept membres, à savoir du chef du service en charge des affaires culturelles (ci-après : le chef de service), du responsable en charge du patrimoine au sein du service en charge des affaires culturelles (ci-après : le service), d'un représentant du département en charge de l'archéologie et des monuments historiques, de la direction du Musée cantonal d'archéologie et d'histoire et de trois autres membres choisis en raison de leurs compétences avérées en matière de patrimoine mobilier ou immatériel.
 
-<sup>2</sup> Le conservateur du patrimoine immatériel et le coordinateur du patrimoine mobilier au sens de l'article 12 du présent règlement, assistent aux séances avec voix consultative.
+<sup>2</sup> Le conservateur du patrimoine immatériel et le coordinateur du patrimoine mobilier, au sens de l'article 12 du présent règlement, assistent aux séances avec voix consultative.
 
-<sup>3</sup> La commission peut faire appel à des experts externes conformément à l'article 8, alinéa 3 LPMI[^1] .
+<sup>3</sup> La commission peut faire appel à des experts externes conformément à l'article 8, alinéa 3 LPMI.
 
 ###### Art. 3 Autorité de désignation et durée du mandat
 
@@ -70,7 +70,7 @@ arrête
 
 <sup>6</sup> Le président détermine la composition des deux sous-commissions, en désigne les présidents et répartit l'examen des dossiers en leur sein.
 
-<sup>7</sup> Les membres de la commission, respectivement des sous-commissions qui la composent, sont indemnisés conformément à l'arrêté du 19 octobre 1977 sur les commissions[^4] .
+<sup>7</sup> Les membres de la commission, respectivement des sous-commissions qui la composent, sont indemnisés conformément à l'arrêté du 19 octobre 1977 sur les commissions[^3] .
 
 # Chapitre II Recensement et inventaire
 
@@ -86,7 +86,7 @@ arrête
 
 ###### Art. 7 Mesures conservatoires
 
-<sup>1</sup> Une décision du département relative à la prise d'une mesure conservatoire concernant un bien culturel mobilier qui n'est pas propriété de l'Etat est sujette à recours conformément à la loi sur la procédure administrative[^5] .
+<sup>1</sup> Une décision du département relative à la prise d'une mesure conservatoire concernant un bien culturel mobilier qui n'est pas propriété de l'Etat est sujette à recours conformément à la loi sur la procédure administrative[^4] .
 
 ###### Art. 8 Droit de préemption
 
@@ -108,7 +108,7 @@ arrête
 
 <sup>1</sup> La compétence de l'Etat d'exercer le droit de préemption relève du département si le prix d'acquisition est inférieur ou égal à 100'000 francs. Au-delà de ce montant, le Conseil d'Etat décide, sur la proposition du département.
 
-<sup>2</sup> Les dispositions de la loi sur les finances[^6] demeurent réservées.
+<sup>2</sup> Les dispositions de la loi sur les finances[^5] demeurent réservées.
 
 # Chapitre IV Coordination du patrimoine mobilier et conservation du patrimoine immatériel
 
@@ -130,24 +130,31 @@ arrête
 
 # Chapitre V Institutions patrimoniales cantonales
 
-###### Art. 14 Désignation et champ d'application[^7]
+###### Art. 14 Désignation et champ d'application[^6]
 
-<sup>1</sup> Sont des institutions patrimoniales cantonales (ci-après : institution) au sens de la LPMI[^1] :
+<sup>1</sup> Sont des institutions patrimoniales cantonales (ci-après : institutions) au sens de la LPMI :
 
 - a. les Archives cantonales vaudoises ;
 - b. la Bibliothèque cantonale et universitaire Lausanne ;
-- c. le Musée cantonal des Beaux-Arts ;
-- d. le Musée de l'Elysée (Musée cantonal de la photographie) ;
-- e. le Musée cantonal de zoologie ;
-- f. le Musée cantonal de géologie ;
-- g. les Musée et jardins botaniques cantonaux ;
-- h. le Musée cantonal d'archéologie et d'histoire ;
-- i. les Site et musée romains d'Avenches ;
-- j. le Musée monétaire cantonal ;
-- k. le Musée militaire vaudois ;
+- c. le Musée cantonal des Beaux-Arts (MCBA) ;
+- d. le Musée cantonal pour la photographie (Musée de l'Elysée ; Photo Elysée) ;
+- e. le Muséum cantonal des sciences naturelles (Naturéum), lequel comprend :
+  - 1. le Jardin botanique cantonal de Lausanne ;
+  - 2. le Jardin alpin cantonal de Pont de Nant (La Thomasia) ;
+- f. ...
+- g. ...
+- h. le Musée cantonal d'archéologie et d'histoire (MCAH) ;
+- i. les Site et Musée romains d'Avenches ;
+- j. ...
+- k. le Château de Morges et ses musées ;
 - l. la Fondation Toms Pauli.
+- m. le Musée cantonal de design et d'arts appliqués contemporains (mudac).
 
-<sup>2</sup> Les dispositions du présent chapitre ne s'appliquent pas aux Archives cantonales vaudoises et à la Bibliothèque cantonale et universitaire Lausanne qui disposent chacune d'un règlement spécifique.
+<sup>2</sup> Les dispositions du présent chapitre ne s'appliquent pas :
+
+- a. aux Archives cantonales vaudoises ;
+- b. à la Bibliothèque cantonale et universitaire de Lausanne et
+- c. au Cabinet cantonal des estampes qui conserve notamment la collection des estampes du Canton de Vaud.
 
 <sup>3</sup> Les législations spéciales sont réservées.
 
@@ -201,9 +208,9 @@ arrête
 
 <sup>1</sup> Au surplus, chaque institution dispose d'un règlement interne approuvé par le service, qui fixe les règles de fonctionnement interne de celle-ci.
 
-###### Art. 23 Institutions patrimoniales reconnues[^8]
+###### Art. 23 Institutions patrimoniales reconnues[^7]
 
-<sup>1</sup> Conformément à l'article 36 LPMI[^1] , l'Etat peut reconnaître des institutions patrimoniales communales ou privées auxquelles il confie des collections propriété du canton, notamment celles qui assurent la mise en valeur des trouvailles archéologiques.
+<sup>1</sup> Conformément à l'article 36 LPMI, l'Etat peut reconnaître des institutions patrimoniales communales ou privées auxquelles il confie des collections propriété du canton, notamment celles qui assurent la conservation et la mise en valeur des trouvailles archéologiques.
 
 <sup>2</sup> Les conditions et critères de reconnaissance sont fixés par voie de convention.
 
@@ -273,10 +280,10 @@ arrête
 <sup>1</sup> Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent règlement qui entre en vigueur le 1er mai 2015.
 
 [^1]: Loi du 08.04.2014 sur le patrimoine mobilier et immatériel (BLV 446.12)
-[^2]: Historique: Modif. 1 du 20.03.2024 (Modification Al. 1-3; entrée en vigueur au 26.03.2024; Introduction Art. 14, Al. 1, e, 1-2; entrée en vigueur au 26.03.2024; Introduction Art. 14, Al. 1, m; entrée en vigueur au 26.03.2024; Introduction Art. 14, Al. 2, a-c; entrée en vigueur au 26.03.2024)
-[^3]: Voir l'organigramme de l'Etat de Vaud
-[^4]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
-[^5]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^6]: Loi du 20.09.2005 sur les finances (BLV 610.11)
-[^7]: Historique: Modif. 1 du 20.03.2024 (Modification Al. 1; entrée en vigueur au 26.03.2024; Modification Al. 1, c-e; entrée en vigueur au 26.03.2024; Introduction Al. 1, e, 1-2; entrée en vigueur au 26.03.2024; Abrogation Al. 1, f-g; entrée en vigueur au 26.03.2024; Modification Al. 1, h-i; entrée en vigueur au 26.03.2024; Abrogation Al. 1, j; entrée en vigueur au 26.03.2024; Modification Al. 1, k; entrée en vigueur au 26.03.2024; Introduction Al. 1, m; entrée en vigueur au 26.03.2024; Modification Al. 2; entrée en vigueur au 26.03.2024; Introduction Al. 2, a-c; entrée en vigueur au 26.03.2024)
-[^8]: Historique: Modif. 1 du 20.03.2024 (Introduction Art. 14, Al. 1, e, 1-2; entrée en vigueur au 26.03.2024; Introduction Art. 14, Al. 1, m; entrée en vigueur au 26.03.2024; Introduction Art. 14, Al. 2, a-c; entrée en vigueur au 26.03.2024; Modification Al. 1; entrée en vigueur au 26.03.2024)
+[^2]: Historique: Modif. 1 du 20.03.2024 (Modification Al. 1-3; entrée en vigueur au 26.03.2024)
+[^3]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
+[^4]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^5]: Loi du 20.09.2005 sur les finances (BLV 610.11)
+[^6]: Historique: Modif. 1 du 20.03.2024 (Modification Al. 1; entrée en vigueur au 26.03.2024; Modification Al. 1, c-e; entrée en vigueur au 26.03.2024; Introduction Al. 1, e, 1-2; entrée en vigueur au 26.03.2024; Abrogation Al. 1, f-g; entrée en vigueur au 26.03.2024; Modification Al. 1, h-i; entrée en vigueur au 26.03.2024; Abrogation Al. 1, j; entrée en vigueur au 26.03.2024; Modification Al. 1, k; entrée en vigueur au 26.03.2024; Introduction Al. 1, m; entrée en vigueur au 26.03.2024; Modification Al. 2; entrée en vigueur au 26.03.2024; Introduction Al. 2, a-c; entrée en vigueur au 26.03.2024)
+[^7]: Historique: Modif. 1 du 20.03.2024 (Modification Al. 1; entrée en vigueur au 26.03.2024)
+[^8]: Voir l'organigramme de l'Etat de Vaud
