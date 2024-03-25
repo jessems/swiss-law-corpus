@@ -4,8 +4,8 @@ sr: "0.732.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/505_527_527"
 title: "Statut de l'Agence internationale de l'énergie atomique du 26 octobre 1956 (avec annexe)"
 lang: "fr"
-version: "2020-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/505_527_527/20200512/fr/xml/fedlex-data-admin-ch-eli-cc-1958-505_527_527-20200512-fr-xml-2.xml"
+version: "2024-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/505_527_527/20240326/fr/xml/fedlex-data-admin-ch-eli-cc-1958-505_527_527-20240326-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 5 avril 1957
 
 Entré en vigueur pour la Suisse le 29 juillet 1957
 
-(Etat le 12 mai 2020)
+(État le 26 mars 2024)
 
 ###### Art. I Création de l’Agence
 
@@ -378,7 +378,7 @@ C. La Commission préparatoire:
 - 7. a. entamera des négociations avec les Nations Unies pour préparer, conformément à l’art. XVI du présent statut, un projet d’accord à soumettre à la Conférence générale à sa première session et au Conseil des gouverneurs à sa première réunion;
   - b. fera des recommandations à la Conférence générale, à sa première session, et au Conseil des gouverneurs, à sa première réunion, au sujet des relations, dont il est question à l’art. XVI du présent statut, entre l’Agence et d’autres organisations internationales.
 
-Champ d’application le 12 mai 2020
+Champ d’application le 26 mars 2024
 
 | États parties | Ratification Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -389,7 +389,7 @@ Champ d’application le 12 mai 2020
 | Allemagne | 1<sup>er</sup> octobre | 1957 | 1<sup>er</sup> octobre | 1957 |
 | Angola <sup>a</sup> | 9 novembre | 1999 | 9 novembre | 1999 |
 | Antigua-et-Barbuda <sup>a</sup> | 14 octobre | 2015 | 14 octobre | 2015 |
-| Arabie Saoudite | 13 décembre | 1962 | 13 décembre | 1962 |
+| Arabie Saoudite<sup>a</sup> | 13 décembre | 1962 | 13 décembre | 1962 |
 | Argentine* | 3 octobre | 1957 | 3 octobre | 1957 |
 | Arménie <sup>a</sup> | 27 septembre | 1993 | 27 septembre | 1993 |
 | Australie | 29 juillet | 1957 | 29 juillet | 1957 |
@@ -411,13 +411,15 @@ Champ d’application le 12 mai 2020
 | Bulgarie | 17 août | 1957 | 17 août | 1957 |
 | Burkina Faso <sup>a</sup> | 14 septembre | 1998 | 14 septembre | 1998 |
 | Burundi <sup>a</sup> | 24 juin | 2009 | 24 juin | 2009 |
-| Cambodge | 23 novembre | 2009 | 23 novembre | 2009 |
-| Cameroun | 13 juillet | 1964 | 13 juillet | 1964 |
+| Cambodge<sup>a</sup> | 23 novembre | 2009 | 23 novembre | 2009 |
+| Cameroun<sup>a</sup> | 13 juillet | 1964 | 13 juillet | 1964 |
 | Canada | 29 juillet | 1957 | 29 juillet | 1957 |
+| Cap-Vert <sup>a</sup> | 4 avril | 2023 | 4 avril | 2023 |
 | Chili | 19 septembre | 1960 | 19 septembre | 1960 |
 | Chine <sup>a</sup> | 1<sup>er</sup> janvier | 1984 | 1<sup>er</sup> janvier | 1984 |
 | Chypre <sup>a</sup> | 7 juin | 1965 | 7 juin | 1965 |
 | Colombie | 30 septembre | 1960 | 30 septembre | 1960 |
+| Comores <sup>a</sup> | 17 septembre | 2020 | 17 septembre | 2020 |
 | Congo (Brazzaville)<sup>a</sup> | 15 juillet | 2009 | 15 juillet | 2009 |
 | Congo (Kinshasa)<sup>a</sup> | 10 octobre | 1961 | 10 octobre | 1961 |
 | Corée (Sud) | 8 août | 1957 | 8 août | 1957 |
@@ -442,14 +444,16 @@ Champ d’application le 12 mai 2020
 | Finlande <sup>a</sup> | 7 janvier | 1958 | 7 janvier | 1958 |
 | France | 29 juillet | 1957 | 29 juillet | 1957 |
 | Gabon <sup>a</sup> | 21 janvier | 1964 | 21 janvier | 1964 |
+| Gambie <sup>a</sup> | 3 janvier | 2023 | 3 janvier | 2023 |
 | Géorgie <sup>a</sup> | 23 février | 1996 | 23 février | 1996 |
 | Ghana <sup>a</sup> | 28 septembre | 1960 | 28 septembre | 1960 |
 | Grèce | 30 septembre | 1957 | 30 septembre | 1957 |
 | Grenade <sup>a</sup> | 30 avril | 2018 | 30 avril | 2018 |
 | Guatemala | 29 mars | 1957 | 29 juillet | 1957 |
+| Guinée <sup>a</sup> | 19 septembre | 2023 | 19 septembre | 2023 |
 | Guyana <sup>a</sup> | 27 janvier | 2015 | 27 janvier | 2015 |
 | Haïti | 7 octobre | 1957 | 7 octobre | 1957 |
-| Honduras | 24 février | 2003 | 24 février | 2003 |
+| Honduras<sup>a</sup> | 24 février | 2003 | 24 février | 2003 |
 | Hongrie | 8 août | 1957 | 8 août | 1957 |
 | Îles Marshall <sup>a</sup> | 26 janvier | 1994 | 26 janvier | 1994 |
 | Inde* | 16 juillet | 1957 | 29 juillet | 1957 |
@@ -500,7 +504,7 @@ Champ d’application le 12 mai 2020
 | Norvège | 10 juin | 1957 | 29 juillet | 1957 |
 | Nouvelle-Zélande | 13 septembre | 1957 | 13 septembre | 1957 |
 | Oman <sup>a</sup> | 5 février | 2009 | 5 février | 2009 |
-| Ouganda | 30 août | 1967 | 30 août | 1967 |
+| Ouganda<sup>a</sup> | 30 août | 1967 | 30 août | 1967 |
 | Ouzbékistan <sup>a</sup> | 26 janvier | 1994 | 26 janvier | 1994 |
 | Pakistan | 2 mai | 1957 | 29 juillet | 1957 |
 | Palaos <sup>a</sup> | 2 mars | 2007 | 2 mars | 2007 |
@@ -518,22 +522,24 @@ Champ d’application le 12 mai 2020
 | Portugal | 12 juillet | 1957 | 29 juillet | 1957 |
 | Qatar <sup>a</sup> | 27 février | 1976 | 27 février | 1976 |
 | République centrafricaine <sup>a</sup> | 5 janvier | 2001 | 5 janvier | 2001 |
-| République dominicaine <sup>a</sup> | 11 juillet | 1957 | 29 juillet | 1957 |
+| République dominicaine | 11 juillet | 1957 | 29 juillet | 1957 |
 | République tchèque <sup>a</sup> | 27 septembre | 1993 | 27 septembre | 1993 |
 | Roumanie | 12 avril | 1957 | 29 juillet | 1957 |
 | Royaume-Uni* | 29 juillet | 1957 | 29 juillet | 1957 |
 | Russie | 8 avril | 1957 | 29 juillet | 1957 |
 | Rwanda <sup>a</sup> | 4 septembre | 2012 | 4 septembre | 2012 |
+| Saint-Kitts-et-Nevis <sup>a</sup> | 9 février | 2022 | 9 février | 2022 |
 | Saint-Marin <sup>a</sup> | 25 novembre | 2013 | 25 novembre | 2013 |
 | Saint-Siège | 20 août | 1957 | 20 août | 1957 |
 | Saint-Vincent-et-les Grenadines <sup>a</sup> | 4 décembre | 2017 | 4 décembre | 2017 |
-| Sainte-Lucie <sup>a</sup> | 5 février | 2019 | 5 février | 2019 |
+| Sainte-Lucie | 5 février | 2019 | 5 février | 2019 |
+| Samoa <sup>a</sup> | 7 avril | 2021 | 7 avril | 2021 |
 | Sénégal <sup>a</sup> | 1<sup>er</sup> novembre | 1960 | 1<sup>er</sup> novembre | 1960 |
 | Serbie <sup>a</sup> | 31 octobre | 2001 | 31 octobre | 2001 |
 | Seychelles <sup>a</sup> | 22 avril | 2003 | 22 avril | 2003 |
 | Sierra Leone <sup>a</sup> | 4 juin | 1967 | 4 juin | 1967 |
-| Singapour <sup>a</sup> | 5 janvier | 1967 | 5 janvier | 1967 |
-| Slovaquie <sup>a</sup> | 27 septembre | 1993 | 27 septembre | 1993 |
+| Singapour | 5 janvier | 1967 | 5 janvier | 1967 |
+| Slovaquie | 27 septembre | 1993 | 27 septembre | 1993 |
 | Slovénie <sup>a</sup> | 21 septembre | 1992 | 21 septembre | 1992 |
 | Soudan | 17 juillet | 1958 | 17 juillet | 1958 |
 | Sri Lanka | 22 août | 1957 | 22 août | 1957 |
@@ -545,10 +551,11 @@ Champ d’application le 12 mai 2020
 | Tchad <sup>a</sup> | 2 novembre | 2005 | 2 novembre | 2005 |
 | Thaïlande | 15 octobre | 1957 | 15 octobre | 1957 |
 | Togo <sup>a</sup> | 1<sup>er</sup> novembre | 2012 | 1<sup>er</sup> novembre | 2012 |
+| Tonga <sup>a</sup> | 2 mars | 2022 | 2 mars | 2022 |
 | Trinité-et-Tobago <sup>a</sup> | 9 novembre | 2012 | 9 novembre | 2012 |
 | Tunisie | 14 octobre | 1957 | 14 octobre | 1957 |
 | Turkménistan <sup>a</sup> | 16 février | 2016 | 16 février | 2016 |
-| Turquie | 19 juillet | 1957 | 29 juillet | 1957 |
+| Turquie<sup>a</sup> | 19 juillet | 1957 | 29 juillet | 1957 |
 | Ukraine* | 31 juillet | 1957 | 31 juillet | 1957 |
 | Uruguay | 22 janvier | 1963 | 22 janvier | 1963 |
 | Vanuatu <sup>a</sup> | 9 septembre | 2015 | 9 septembre | 2015 |
@@ -557,11 +564,11 @@ Champ d’application le 12 mai 2020
 | Yémen <sup>a</sup> | 14 octobre | 1994 | 14 octobre | 1994 |
 | Zambie <sup>a</sup> | 8 janvier | 1969 | 8 janvier | 1969 |
 | Zimbabwe <sup>a</sup> | 1<sup>er</sup> août | 1986 | 1<sup>er</sup> août | 1986 |
-| * Réserves et déclarations. Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet des États-Unis d’Amérique: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Agreement Texts, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. <sup>a</sup> Cet État participant a déposé un instrument d’acceptation selon art. IV lettre B du Statut. |  |  |  |  |
+| * Réserves et déclarations. Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet des États-Unis d’Amérique: www.state.gov > Home > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Depositary Information > Status List > Nuclear Energy, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. <sup>a</sup> Cet État participant a déposé un instrument d’acceptation selon art. IV lettre B du Statut. |  |  |  |  |
 
 Réserves et déclarations
 
-Suisse**[^9]**
+Suisse[^9]
 
 À l’occasion du dépôt de son instrument de ratification concernant le statut de l’Agence internationale de l’énergie atomique, la Suisse fait la réserve de portée générale que sa collaboration à l’Agence internationale de l’énergie atomique, notamment en ce qui concerne les relations de cette organisation avec l’Organisation des Nations Unies, ne peut dépasser le cadre que lui assigne sa position d’État perpétuellement neutre. C’est dans le sens de cette réserve générale qu’elle formule une réserve particulière tant à l’égard du texte de l’art. 111, let. B, ch. 4, du statut, qu’à l’égard de toute clause analogue qui pourrait remplacer ou compléter ces dispositions dans ce statut ou dans un autre arrangement.
 
