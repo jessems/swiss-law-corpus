@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/32"
 title: "Ordinanza del 15 novembre 2017 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OSCPT)"
 short: "OSCPT"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2018-32-20240101-it-xml-9.xml"
+version: "2024-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20240326/it/xml/fedlex-data-admin-ch-eli-cc-2018-32-20240326-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla sorveglianza della corrispondenza postale <br>e del traffico 
 
 (OSCPT)
 
-del 15 novembre 2017 (Stato 1° gennaio 2024)
+del 15 novembre 2017 (Stato 26 marzo 2024)
 
 Il Consiglio federale svizzero,
 
@@ -460,7 +460,7 @@ Sono previsti i seguenti tipi di sorveglianza:
   - 4. la sorveglianza in tempo reale dei metadati per i servizi di accesso alla rete o per le applicazioni (art. 68 cpv. 1 lett. e),
   - 5. la sorveglianza retroattiva dei servizi di accesso alla rete o delle applicazioni (art. 68 cpv. 1 lett. f),
   - 6. una ricerca per zona di copertura dell’antenna e i pertinenti preparativi (art. 68 cpv. 1 lett. g);
-  - e. localizzazione in tempo reale di potenziali terroristi tramite telefonia mobile (art. 68*a*).
+- e. localizzazione in tempo reale di potenziali terroristi tramite telefonia mobile (art. 68*a*).
 
 ## Sezione 2: Garanzia della qualità
 
@@ -1165,7 +1165,7 @@ Il tipo di sorveglianza HD_29_TEL comprende la sorveglianza retroattiva dei meta
 - e. se pertinente, il tipo di servizio portante;
 - f. per gli SMS e gli MMS: le informazioni sull’evento, il tipo (soltanto per gli SMS) e lo stato;
 - g.[^111] per i servizi di telefonia mobile: i dati di localizzazione, determinati per quanto possibile dalla rete e contrassegnati come tali, delle celle utilizzate dal target o dell’accesso non 3GPP all’inizio e alla fine della comunicazione o del tentativo di comunicazione nonché, se disponibili, quelli durante la comunicazione conformemente alle prescrizioni applicabili del DFGP;
-- g.<sup>bis</sup> [^112] se disponibili, in aggiunta ai dati di cui alla lettera g, le informazioni relative alla localizzazione provenienti dalla navigazione marittima e aerea;
+- g<sup>bis</sup>.[^112] se disponibili, in aggiunta ai dati di cui alla lettera g, le informazioni relative alla localizzazione provenienti dalla navigazione marittima e aerea;
 - h.
   per i servizi multimedia:
   - 1. l’indirizzo IP del client, il suo tipo e il numero di porto,
@@ -1224,7 +1224,7 @@ L’autorità che dispone la sorveglianza fa eseguire di sua iniziativa comunica
 - c. l’elemento d’indirizzo del servizio di telefonia e multimediale utilizzato oppure del servizio di accesso alla rete;
 - d. se del caso, il nome della rete mobile utilizzata.
 
-<sup>3</sup> Il Servizio SCPT incarica i FST di identificare, sulla scorta dei metadati del traffico delle telecomunicazioni, le celle radio o gli accessi WLAN pubblici usati all’inizio e alla fine delle comunicazioni di riferimento e degli accessi di riferimento alla rete di cui al capoverso 2 e di trasmettergli l’elenco di cui al capoverso 2 completo dei relativi identificativi della cella o della zona delle celle radio, dei relativi identificativi (p. es. BSSID) o di altre designazioni idonee (p. es. nome dell’hotspot) degli accessi WLAN.[^119]
+<sup>3</sup> Il Servizio SCPT incarica i FST di identificare, sulla scorta dei metadati del traffico delle telecomunicazioni, le celle radio o gli accessi WLAN pubblici usati all’inizio e alla fine delle comunicazioni di riferimento e degli accessi di riferimento alla rete di cui al capoverso 2 e di trasmettergli l’elenco di cui al capoverso 2 completo dei relativi identificativi della cella o della zona delle celle radio e dei relativi identificativi (p. es. BSSID) o di altre designazioni idonee (p. es. nome dell’hotspot) degli accessi WLAN.[^119]
 
 ###### Art. 66 Tipo di sorveglianza AS_34: ricerca per zona di copertura dell’antenna
 
@@ -1309,7 +1309,7 @@ L’ordinanza del 31 ottobre 2001<sup>[^126]</sup> sulla sorveglianza della corr
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^127]
+…[^127]
 
 ###### Art. 74 Disposizioni transitorie
 
@@ -1461,7 +1461,7 @@ Allegato
 [^18]: Introdotto dal n. I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 685).
 [^19]: Introdotto dal n. I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 685).
 [^20]: Introdotto dal n. I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 685).
-[^21]: Nuova espr. giusta il n. I cpv. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 685). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^21]: Nuova espr. giusta il n. I cpv. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 685). La correzione del 26 mar. 2024 concerne soltanto il testo francese (RU 2024 125). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 [^22]: Nuovo testo giusta il n. I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 685).
 [^23]: Introdotto dal n. I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 685).
 [^24]: RS 142.201
