@@ -4,8 +4,8 @@ sr: "0.732.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/505_527_527"
 title: "Statut der Internationalen Atomenergie-Agentur vom 26. Oktober 1956 (mit Anhang)"
 lang: "de"
-version: "2020-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/505_527_527/20200512/de/xml/fedlex-data-admin-ch-eli-cc-1958-505_527_527-20200512-de-xml-2.xml"
+version: "2024-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/505_527_527/20240326/de/xml/fedlex-data-admin-ch-eli-cc-1958-505_527_527-20240326-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Statut der Internationalen <br>Atomenergie-Agentur
 
 Abgeschlossen in New York am 26. Oktober 1956 <br>Von der Bundesversammlung genehmigt am 18. März 1957[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 5. April 1957 <br>In Kraft getreten für die Schweiz am 29. Juli 1957
 
-(Stand am 12. Mai 2020)
+(Stand am 26. März 2024)
 
 ###### Art. I Errichtung der Agentur
 
@@ -371,7 +371,7 @@ C. Die Vorbereitende Kommission
 - 7. a) nimmt Verhandlungen mit den Vereinten Nationen zwecks Ausarbeitung des Entwurfs einer Vereinbarung gemäss Artikel XVI dieses Statuts auf; dieser Entwurf ist der Generalkonferenz bei ihrer ersten Tagung und dem Direktionskomitee bei einer ersten Sitzung vorzulegen; und
   - b) unterbreitet der ersten Tagung der Generalkonferenz und der ersten Sitzung des Direktionskomitees Empfehlungen über die in Artikel XVI dieses Statuts vorgesehenen Beziehungen der Agentur zu anderen internationalen Organisationen.
 
-Geltungsbereich am 12. Mai 2020
+Geltungsbereich am 26. März 2024
 
 | Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -420,15 +420,17 @@ Geltungsbereich am 12. Mai 2020
 | Finnland <sup>a</sup> | 7. Januar | 1958 | 7. Januar | 1958 |
 | Frankreich | 29. Juli | 1957 | 29. Juli | 1957 |
 | Gabun <sup>a</sup> | 21. Januar | 1964 | 21. Januar | 1964 |
+| Gambia <sup>a</sup> | 3. Januar | 2023 | 3. Januar | 2023 |
 | Georgien <sup>a</sup> | 23. Februar | 1996 | 23. Februar | 1996 |
 | Ghana <sup>a</sup> | 28. September | 1960 | 28. September | 1960 |
 | Grenada <sup>a</sup> | 30. April | 2018 | 30. April | 2018 |
 | Griechenland | 30. September | 1957 | 30. September | 1957 |
 | Guatemala | 29. März | 1957 | 29. Juli | 1957 |
+| Guinea <sup>a</sup> | 19. September | 2023 | 19. September | 2023 |
 | Guyana <sup>a</sup> | 27. Januar | 2015 | 27. Januar | 2015 |
 | Haiti | 7. Oktober | 1957 | 7. Oktober | 1957 |
 | Heiliger Stuhl | 20. August | 1957 | 20. August | 1957 |
-| Honduras | 24. Februar | 2003 | 24. Februar | 2003 |
+| Honduras <sup>a</sup> | 24. Februar | 2003 | 24. Februar | 2003 |
 | Indien* | 16. Juli | 1957 | 29. Juli | 1957 |
 | Indonesien | 7. August | 1957 | 7. August | 1957 |
 | Irak | 4. März | 1959 | 4. März | 1959 |
@@ -444,11 +446,13 @@ Geltungsbereich am 12. Mai 2020
 | Kambodscha <sup>a</sup> | 23. November | 2009 | 23. November | 2009 |
 | Kamerun <sup>a</sup> | 13. Juli | 1964 | 13. Juli | 1964 |
 | Kanada | 29. Juli | 1957 | 29. Juli | 1957 |
+| Kap Verde <sup>a</sup> | 4. April | 2023 | 4. April | 2023 |
 | Kasachstan <sup>a</sup> | 14. Februar | 1994 | 14. Februar | 1994 |
 | Katar <sup>a</sup> | 27. Februar | 1976 | 27. Februar | 1976 |
 | Kenia <sup>a</sup> | 12. Juli | 1965 | 12. Juli | 1965 |
 | Kirgisistan <sup>a</sup> | 10. September | 2003 | 10. September | 2003 |
 | Kolumbien | 30. September | 1960 | 30. September | 1960 |
+| Komoren <sup>a</sup> | 17. September | 2020 | 17. September | 2020 |
 | Kongo (Brazzaville)<sup>a</sup> | 15. Juli | 2009 | 15. Juli | 2009 |
 | Kongo (Kinshasa)<sup>a</sup> | 10. Oktober | 1961 | 10. Oktober | 1961 |
 | Korea (Süd-) | 8. August | 1957 | 8. August | 1957 |
@@ -487,7 +491,7 @@ Geltungsbereich am 12. Mai 2020
 | Niederlande | 30. Juli | 1957 | 30. Juli | 1957 |
 | Aruba | 30. Juli | 1957 | 30. Juli | 1957 |
 | Curaçao | 30. Juli | 1957 | 30. Juli | 1957 |
-| Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 30. Juli | 1957 | 30. Juli | 1957 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 30. Juli | 1957 | 30. Juli | 1957 |
 | Sint Maarten | 30. Juli | 1957 | 30. Juli | 1957 |
 | Niger <sup>a</sup> | 27. März | 1969 | 27. März | 1969 |
 | Nigeria <sup>a</sup> | 25. März | 1964 | 25. März | 1964 |
@@ -508,6 +512,7 @@ Geltungsbereich am 12. Mai 2020
 | Rumänien | 12. April | 1957 | 29. Juli | 1957 |
 | Russland | 8. April | 1957 | 29. Juli | 1957 |
 | Sambia <sup>a</sup> | 8. Januar | 1969 | 8. Januar | 1969 |
+| Samoa <sup>a</sup> | 7. April | 2021 | 7. April | 2021 |
 | San Marino <sup>a</sup> | 25. November | 2013 | 25. November | 2013 |
 | Saudi-Arabien <sup>a</sup> | 13. Dezember | 1962 | 13. Dezember | 1962 |
 | Schweden | 19. Juni | 1957 | 29. Juli | 1957 |
@@ -517,12 +522,13 @@ Geltungsbereich am 12. Mai 2020
 | Seychellen <sup>a</sup> | 22. April | 2003 | 22. April | 2003 |
 | Sierra Leone <sup>a</sup> | 4. Juni | 1967 | 4. Juni | 1967 |
 | Simbabwe <sup>a</sup> | 1. August | 1986 | 1. August | 1986 |
-| Singapur <sup>a</sup> | 5. Januar | 1967 | 5. Januar | 1967 |
-| Slowakei <sup>a</sup> | 27. September | 1993 | 27. September | 1993 |
+| Singapur | 5. Januar | 1967 | 5. Januar | 1967 |
+| Slowakei | 27. September | 1993 | 27. September | 1993 |
 | Slowenien <sup>a</sup> | 21. September | 1992 | 21. September | 1992 |
 | Spanien | 26. August | 1957 | 26. August | 1957 |
 | Sri Lanka | 22. August | 1957 | 22. August | 1957 |
-| St. Lucia <sup>a</sup> | 5. Februar | 2019 | 5. Februar | 2019 |
+| St. Kitts und Nevis <sup>a</sup> | 9. Februar | 2022 | 9. Februar | 2022 |
+| St. Lucia | 5. Februar | 2019 | 5. Februar | 2019 |
 | St. Vincent und die Grenadinen <sup>a</sup> | 4. Dezember | 2017 | 4. Dezember | 2017 |
 | Sudan | 17. Juli | 1958 | 17. Juli | 1958 |
 | Syrien | 6. Juni | 1963 | 6. Juni | 1963 |
@@ -531,12 +537,13 @@ Geltungsbereich am 12. Mai 2020
 | Tansania <sup>a</sup> | 6. Januar | 1976 | 6. Januar | 1976 |
 | Thailand | 15. Oktober | 1957 | 15. Oktober | 1957 |
 | Togo <sup>a</sup> | 1. November | 2012 | 1. November | 2012 |
+| Tonga <sup>a</sup> | 2. März | 2022 | 2. März | 2022 |
 | Trinidad und Tobago <sup>a</sup> | 9. November | 2012 | 9. November | 2012 |
 | Tschad <sup>a</sup> | 2. November | 2005 | 2. November | 2005 |
 | Tschechische Republik <sup>a</sup> | 27. September | 1993 | 27. September | 1993 |
 | Tunesien | 14. Oktober | 1957 | 14. Oktober | 1957 |
 | Turkmenistan <sup>a</sup> | 16. Februar | 2016 | 16. Februar | 2016 |
-| Türkei | 19. Juli | 1957 | 29. Juli | 1957 |
+| Türkei <sup>a</sup> | 19. Juli | 1957 | 29. Juli | 1957 |
 | Uganda <sup>a</sup> | 30. August | 1967 | 30. August | 1967 |
 | Ukraine* | 31. Juli | 1957 | 31. Juli | 1957 |
 | Ungarn | 8. August | 1957 | 8. August | 1957 |
@@ -550,7 +557,7 @@ Geltungsbereich am 12. Mai 2020
 | Vietnam | 20. Juli | 1976 N | 2. Juli | 1976 |
 | Zentralafrikanische Republik <sup>a</sup> | 5. Januar | 2001 | 5. Januar | 2001 |
 | Zypern <sup>a</sup> | 7. Juni | 1965 | 7. Juni | 1965 |
-| * Vorbehalte und Erklärungen<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme derjenigen der Schweiz. Die englischen Texte können auf der Internetseite der Vereinigten Staaten: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Agreement Texts eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Dieser Vertragsstaat hat eine Annahmeurkunde gemäss Art. IV Buchstabe B der Satzung hinterlegt. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme derjenigen der Schweiz. Die englischen Texte können auf der Internetseite der Vereinigten Staaten: https://www.state.gov/nuclear-energy-status-lists/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Dieser Vertragsstaat hat eine Annahmeurkunde gemäss Art. IV Buchstabe B der Satzung hinterlegt. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
