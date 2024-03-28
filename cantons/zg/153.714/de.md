@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.714"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild"
 lang: "de"
-version: "2020-07-04"
-source: "https://www.lexfind.ch/tolv/236506/de"
+version: "2024-03-29"
+source: "https://www.lexfind.ch/tolv/243060/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20885"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verfügung über die Delegation von
 Entscheidungsbefugnissen der Direktion des Innern an das
 Amt für Wald und Wild
-Vom 21. Dezember 2011 (Stand 4. Juli 2020)
+Vom 21. Dezember 2011 (Stand 29. März 2024)
 
 Die Direktion des Innern des Kantons Zug,
 gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der
@@ -57,7 +57,7 @@ GS 31, 367
 m) * …
 n) * …
 o) * § 6 Abs. 1 der Verordnung über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel (Jagdverordnung) vom 15. Januar 20191) betreffend Ausstellung von Gastkarten mit und ohne Waffe für die Niederwildjagd;
+Säugetiere und Vögel (Jagdverordnung) vom 15. Januar 20194) betreffend Ausstellung von Gastkarten mit und ohne Waffe für die Niederwildjagd;
 p) * § 7 Abs. 1 der Jagdverordnung betreffend Erteilung von Sonderbewilligungen;
 q) * § 11 Abs. 2 der Jagdverordnung betreffend Verlängerung der tageszeitlichen Einschränkungen der Jagd;
 r) * § 17 Abs. 3 der Jagdverordnung betreffend Bewilligung der Wildsuche mit Jagdhunden zwecks Anlernung oder Prüfung;
@@ -75,13 +75,13 @@ Ziff. 1a * Fischerei
 Folgende der Direktion des Innern im Rahmen der Fischereigesetzgebung
 zustehende Befugnisse werden an das Amt für Wald und Wild
 (§ 3 Abs. 1 Ziff. 3 der Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug vom 2. Oktober
-20182)) delegiert:
-a) § 14 des Gesetzes über die Fischerei vom 26. Januar 19953) betreffend
+20185)) delegiert:
+a) § 14 des Gesetzes über die Fischerei vom 26. Januar 19956) betreffend
 Verpachtung der Fischereireviere und der Schwebnetzfischerei;
 
-1)
-2)
-3)
+4)
+5)
+6)
 
 2
 
@@ -97,7 +97,7 @@ c)
 Leistungen zur Förderung der Fischerei bis zum Betrag von 150'000
 Franken;
 § 18 Abs. 1 Bst. c des Gesetzes über die Fischerei betreffend Erteilung
-von Bewilligungen technischer Eingriffe im Sinne von Art. 8 des Bundesgesetzes über die Fischerei (BGF) vom 21. Juni 1991 3) sowie die
+von Bewilligungen technischer Eingriffe im Sinne von Art. 8 des Bundesgesetzes über die Fischerei (BGF) vom 21. Juni 1991 7) sowie die
 Anordnung von Massnahmen für technische Anlagen im Sinne der
 Art. 9 und 10 BGF.
 
@@ -105,13 +105,13 @@ Ziff. 1b * Wald
 1
 Folgende der Direktion des Innern im Rahmen der Waldgesetzgebung zustehende Befugnisse werden an das Amt für Wald und Wild
 (§ 3 Abs. 1 Ziff. 3 der Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug vom 2. Oktober
-20184)) delegiert:
+20188)) delegiert:
 a) § 3 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über den Wald
-(EG Waldgesetz) vom 17. Dezember 1998 5) betreffend Rodungsbewilligungsverfahren;
+(EG Waldgesetz) vom 17. Dezember 1998 9) betreffend Rodungsbewilligungsverfahren;
 b) § 5 Abs. 1 EG Waldgesetz betreffend Gesuchseinreichung für ein
 Waldfeststellungsverfahren;
 c) * §§ 6 Abs. 1 und 29 Abs. 1 Bst. c EG Waldgesetz sowie § 6 Abs. 1 des
-Planungs- und Baugesetzes (PBG) vom 26. November 1998 6) betreffend Bewilligung forstlicher Bauten und Anlagen im Wald sowie baupolizeiliche Aufgaben;
+Planungs- und Baugesetzes (PBG) vom 26. November 199810) betreffend Bewilligung forstlicher Bauten und Anlagen im Wald sowie baupolizeiliche Aufgaben;
 d) * §§ 6 Abs. 2 und 29 Abs. 1 Bst. d EG Waldgesetz sowie § 6 Abs. 1
 PBG betreffend Bewilligung nichtforstlicher Kleinbauten und -anlagen im Wald sowie baupolizeiliche Aufgaben;
 e) * § 6 Abs. 4 EG Waldgesetz und § 6 Abs. 2 Bst. b PBG betreffend Zustimmung für den forstlichen Wasserbau;
@@ -120,15 +120,15 @@ f)
 oder Teilung von Wald (§§ 17 Abs. 2 Satz 1 und 3), sofern nicht die
 Volkswirtschaftsdirektion dafür zuständig ist (§§ 17 Abs. 2 Satz 2);
 
-3)
-4)
-5)
-6)
+7)
 
 SR 923.0
 BGS 153.2
+9)
 BGS 931.1
+10)
 BGS 721.11
+8)
 
 3
 
@@ -136,7 +136,7 @@ BGS 721.11
 g)
 
 § 19 Abs. 1 EG Waldgesetz in Verbindung mit § 3 Abs. 3 Bst. b und
-§ 14 Abs. 1 und 2 des Gesetzes über den Natur- und Landschaftsschutz vom 1. Juli 19931) betreffend Unterzeichnung der Waldnaturschutzverträge mit den Waldeigentümerinnen und Waldeigentümern
+§ 14 Abs. 1 und 2 des Gesetzes über den Natur- und Landschaftsschutz vom 1. Juli 199311) betreffend Unterzeichnung der Waldnaturschutzverträge mit den Waldeigentümerinnen und Waldeigentümern
 respektive Erlass entsprechender Verfügungen sowie Erstellung von
 Nutzungs-, Pflege- oder Bewirtschaftungsplänen;
 h) §§ 20 Abs. 1 und 29 Abs. 1 Bst. i EG Waldgesetz betreffend Auftragserteilung sowie Mitfinanzierung von Forschungsarbeiten bis zum Betrag von Fr. 150'000.–;
@@ -153,7 +153,7 @@ Waldgesetz
 in
 Verbindung
 mit
-§ 4 Abs. 1 Ziff. 4 der Delegationsverordnung (DelV) vom 28. November 20172) betreffend Kantonsbeiträge an bauliche Massnahmen zum
+§ 4 Abs. 1 Ziff. 4 der Delegationsverordnung (DelV) vom 28. November 201712) betreffend Kantonsbeiträge an bauliche Massnahmen zum
 Schutz von Menschen oder erheblichen Sachwerten vor Naturereignissen, sofern der Kantonsbeitrag den Betrag von Fr. 150'000.– nicht
 übersteigt;
 k) § 28 Abs. 1 Bst. e
@@ -174,8 +174,8 @@ m) § 29 Abs. 1 Bst. a EG Waldgesetz betreffend Vornahme von Waldfeststellungen;
 n) § 29 Abs. 1 Bst. b EG Waldgesetz betreffend Bewilligung von Rodungsgesuchen, sofern nicht der Bund dafür zuständig ist;
 o) § 29 Abs. 1 Bst. e EG Waldgesetz betreffend Anordnung forstlicher
 Massnahmen zum Schutz vor Naturereignissen;
-1)
-2)
+11)
+12)
 
 4
 
@@ -194,15 +194,42 @@ Wald;
 Holznutzungsmengen;
 § 6 Abs. 2 Bst. a PBG betreffend Ausnahmebewilligungen zur Unterschreitung des Waldabstandes.
 
-Ziff. 2
+Ziff. 1c * Schutz vor Schadorganismen
 1
-Diese Verfügung tritt am 1. Januar 2012 in Kraft. Auf den gleichen Zeitpunkt wird die Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern im Bereich des Jagdwesens an das Amt für Fischerei und Jagd vom 29. April 20031) aufgehoben.
+Folgende der Direktion des Innern im Rahmen der Bootsstationierungsverordnung zustehende Befugnisse werden an das Amt für Wald und Wild
+(§ 3 Abs. 1 Ziff. 3 Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug vom 2. Oktober 2018) delegiert:
+a) § 9b Abs. 1 der Verordnung über die Inbetriebnahme und das Stationieren von Booten (Bootsstationierungsverordnung, BSVO) vom
+17. Dezember 197413) betreffend Entgegennahmen der Meldungen und
+Nachweisen, dass keine Gefahr der Einschleppung von Schadorganismen besteht;
+b) § 9b Abs. 2 der Verordnung über die Inbetriebnahme und das Stationieren von Booten (Bootsstationierungsverordnung, BSVO) vom
+17. Dezember 197414) betreffend Bewilligungserteilung zur Einwasserung von immatrikulierungspflichten Booten, die zuvor auf einem
+anderen kantonalen, ausserkantonalen oder ausländischen Gewässer
+eingesetzt worden sind, einschliesslich Zuständigkeit zur Bewilligungserteilung;
+c) § 9c Abs. 1 der Verordnung über die Inbetriebnahme und das Stationieren von Booten (Bootsstationierungsverordnung, BSVO) vom
+17. Dezember 197415) betreffend Abschluss von Vereinbarungen mit
+Inhaberinnen und Inhabern von Bootsreinigungsanlagen sowie von
+konzessionierten Einwasserungsstellen über die Reinigung von einzuwassernden Booten.
 
-1)
+13)
 
-GS 27, 725
+BGS 753.3
+BGS 753.3
+15)
+BGS 753.3
+14)
 
 5
+
+153.714
+Ziff. 2
+1
+Diese Verfügung tritt am 1. Januar 2012 in Kraft. Auf den gleichen Zeitpunkt wird die Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern im Bereich des Jagdwesens an das Amt für Fischerei und Jagd vom 29. April 200316) aufgehoben.
+
+16)
+
+6
+
+GS 27, 725
 
 153.714
 
@@ -245,8 +272,6 @@ Beschluss
 11.12.2019
 11.12.2019
 
-6
-
 Inkrafttreten
 01.01.2012
 01.01.2016
@@ -399,6 +424,8 @@ GS 2019/043
 GS 2019/091
 GS 2019/091
 
+7
+
 153.714
 Beschluss
 29.06.2020
@@ -414,6 +441,9 @@ Beschluss
 29.06.2020
 29.06.2020
 29.06.2020
+26.03.2024
+
+8
 
 Inkrafttreten
 04.07.2020
@@ -429,6 +459,7 @@ Inkrafttreten
 04.07.2020
 04.07.2020
 04.07.2020
+29.03.2024
 
 Element
 Ziff. 1 Abs. 1, b)
@@ -444,11 +475,13 @@ Ziff. 1 Abs. 1, u)
 Ziff. 1 Abs. 1, v)
 Ziff. 1 Abs. 1, w)
 Ziff. 1 Abs. 1, x)
+Ziff. 1c
 
 Änderung
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -474,8 +507,7 @@ GS 2020/032
 GS 2020/032
 GS 2020/032
 GS 2020/032
-
-7
+GS 2024/021
 
 153.714
 
@@ -517,8 +549,6 @@ Ziff. 1 Abs. 1, o)
 Ziff. 1 Abs. 1, p)
 Ziff. 1 Abs. 1, q)
 Ziff. 1 Abs. 1, r)
-
-8
 
 Beschluss
 21.12.2011
@@ -672,6 +702,8 @@ GS 2020/032
 GS 2020/032
 GS 2020/032
 
+9
+
 153.714
 Element
 Ziff. 1 Abs. 1, s)
@@ -687,6 +719,9 @@ Ziff. 1b Abs. 1, d)
 Ziff. 1b Abs. 1, e)
 Ziff. 1b Abs. 1, i.1)
 Ziff. 1b Abs. 1, i.2)
+Ziff. 1c
+
+10
 
 Beschluss
 29.06.2020
@@ -702,6 +737,7 @@ Beschluss
 10.07.2019
 11.12.2019
 11.12.2019
+26.03.2024
 
 Inkrafttreten
 04.07.2020
@@ -717,6 +753,7 @@ Inkrafttreten
 20.07.2019
 01.01.2020
 01.01.2020
+29.03.2024
 
 Änderung
 eingefügt
@@ -730,6 +767,7 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -747,5 +785,4 @@ GS 2019/043
 GS 2019/043
 GS 2019/091
 GS 2019/091
-
-9
+GS 2024/021
