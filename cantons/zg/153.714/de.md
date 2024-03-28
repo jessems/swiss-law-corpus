@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.714"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild"
 lang: "de"
-version: "2020-07-04"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.714/versions/2109/show_as_json"
+version: "2024-03-29"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.714/versions/2545/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20885"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild
 
-Vom 21. Dezember 2011 (Stand 4. Juli 2020)
+Vom 21. Dezember 2011 (Stand 29. März 2024)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -83,9 +83,17 @@ verfügt:
 - q) § 29 Abs. 1 Bst. g EG Waldgesetz betreffend Erlass der maximalen Holznutzungsmengen;
 - r) § 6 Abs. 2 Bst. a PBG betreffend Ausnahmebewilligungen zur Unterschreitung des Waldabstandes.
 
+###### Ziff. 1c \* Schutz vor Schadorganismen
+
+<sup>1</sup> Folgende der Direktion des Innern im Rahmen der Bootsstationierungsverordnung zustehende Befugnisse werden an das Amt für Wald und Wild (§ 3 Abs. 1 Ziff. 3 Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug vom 2. Oktober 2018) delegiert:
+
+- a) § 9b Abs. 1 der Verordnung über die Inbetriebnahme und das Stationieren von Booten (Bootsstationierungsverordnung, BSVO) vom 17. Dezember 1974[^13] betreffend Entgegennahmen der Meldungen und Nachweisen, dass keine Gefahr der Einschleppung von Schadorganismen besteht;
+- b) § 9b Abs. 2 der Verordnung über die Inbetriebnahme und das Stationieren von Booten (Bootsstationierungsverordnung, BSVO) vom 17. Dezember 1974[^14] betreffend Bewilligungserteilung zur Einwasserung von immatrikulierungspflichten Booten, die zuvor auf einem anderen kantonalen, ausserkantonalen oder ausländischen Gewässer eingesetzt worden sind, einschliesslich Zuständigkeit zur Bewilligungserteilung;
+- c) § 9c Abs. 1 der Verordnung über die Inbetriebnahme und das Stationieren von Booten (Bootsstationierungsverordnung, BSVO) vom 17. Dezember 1974[^15] betreffend Abschluss von Vereinbarungen mit Inhaberinnen und Inhabern von Bootsreinigungsanlagen sowie von konzessionierten Einwasserungsstellen über die Reinigung von einzuwassernden Booten.
+
 ###### Ziff. 2
 
-<sup>1</sup> Diese Verfügung tritt am 1. Januar 2012 in Kraft. Auf den gleichen Zeitpunkt wird die Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern im Bereich des Jagdwesens an das Amt für Fischerei und Jagd vom 29. April 2003[^13] aufgehoben.
+<sup>1</sup> Diese Verfügung tritt am 1. Januar 2012 in Kraft. Auf den gleichen Zeitpunkt wird die Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern im Bereich des Jagdwesens an das Amt für Fischerei und Jagd vom 29. April 2003[^16] aufgehoben.
 
 GS 31, 367
 
@@ -142,6 +150,7 @@ GS 31, 367
 | 29.06.2020 | 04.07.2020 | Ziff. 1 Abs. 1, v) | eingefügt | GS 2020/032 |
 | 29.06.2020 | 04.07.2020 | Ziff. 1 Abs. 1, w) | eingefügt | GS 2020/032 |
 | 29.06.2020 | 04.07.2020 | Ziff. 1 Abs. 1, x) | eingefügt | GS 2020/032 |
+| 26.03.2024 | 29.03.2024 | Ziff. 1c | eingefügt | GS 2024/021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -196,6 +205,7 @@ GS 31, 367
 | Ziff. 1b Abs. 1, e) | 10.07.2019 | 20.07.2019 | geändert | GS 2019/043 |
 | Ziff. 1b Abs. 1, i.1) | 11.12.2019 | 01.01.2020 | eingefügt | GS 2019/091 |
 | Ziff. 1b Abs. 1, i.2) | 11.12.2019 | 01.01.2020 | eingefügt | GS 2019/091 |
+| Ziff. 1c | 26.03.2024 | 29.03.2024 | eingefügt | GS 2024/021 |
 
 [^1]: BGS 153.1
 [^2]: BGS 153.2
@@ -209,4 +219,7 @@ GS 31, 367
 [^10]: BGS 721.11
 [^11]: BGS 432.1
 [^12]: BGS 153.3
-[^13]: GS 27, 725
+[^13]: BGS 753.3
+[^14]: BGS 753.3
+[^15]: BGS 753.3
+[^16]: GS 27, 725
