@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "331.11"
 title: "Gesetz über den Justizvollzug"
 lang: "de"
-version: "2021-11-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/331.11/versions/5141/show_as_json"
+version: "2024-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/331.11/versions/5433/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15424"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Justizvollzug
 
 (JUVG)
 
-Vom 13.11.2013 (Stand 01.11.2021)
+Vom 13.11.2013 (Stand 01.04.2024)
 
 Der Kantonsrat von Solothurn
 
@@ -333,11 +333,12 @@ beschliesst:
 - b) Vollzug von Kontakt- und Rayonverboten gemäss Strafgesetzbuch, Bundesgesetz über das Jugendstrafrecht (Jugendstrafgesetz, JStG) vom 20. Juni 2003[^19] und MStG[^20];
 - c) Überwachung von Ersatzmassnahmen gemäss Strafprozessordnung[^21];
 - d) elektronische Überwachung gemäss ZGB[^22];
-- e) Überwachung von Weisungen und Auflagen gemäss § 7 Absatz 2 Buchstabe a<sup>quinquies</sup>.
+- e)\* Überwachung von Weisungen und Auflagen gemäss § 7 Absatz 2 Buchstabe a<sup>quinquies</sup>;
+- f)\* elektronische Überwachung gemäss Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) vom 21. März 1997[^23].
 
 <sup>2</sup> Die Aufzeichnungen gemäss Absatz 1 Buchstaben a, b, c und e müssen, sofern sie nicht im Rahmen eines Straf-, Zivil- oder Verwaltungsverfahrens beigezogen worden sind, spätestens ein Jahr nach der Aufzeichnung vernichtet oder überschrieben werden. Aufzeichnungen gemäss Absatz 1 Buchstabe d sind spätestens 12 Monate nach dem Ende der Massnahme zu vernichten oder zu überschreiben.
 
-<sup>3</sup> Der Regierungsrat legt den Kostenrahmen für den Vollzug der elektronischen Überwachung gemäss ZGB unter Berücksichtigung der für die elektronische Überwachung im Bereich des Strafvollzugs geltenden Ansätze in einer Verordnung fest.
+<sup>3</sup> Der Regierungsrat legt den Kostenrahmen für den Vollzug der elektronischen Überwachung gemäss ZGB[^24] und BWIS[^25] unter Berücksichtigung der für die elektronische Überwachung im Bereich des Strafvollzugs geltenden Ansätze in einer Verordnung fest.\*
 
 ###### § 17 Arbeit, Aus- und Weiterbildung
 
@@ -349,7 +350,7 @@ beschliesst:
 
 ###### § 18 Arbeitsentgelt
 
-<sup>1</sup> Die Höhe, die Grundsätze der Bemessung, die Verwaltung und die Verwendung des Arbeitsentgelts richten sich nach den Bestimmungen des Konkordats[^23].
+<sup>1</sup> Die Höhe, die Grundsätze der Bemessung, die Verwaltung und die Verwendung des Arbeitsentgelts richten sich nach den Bestimmungen des Konkordats[^26].
 
 ###### § 19\* …
 
@@ -377,7 +378,7 @@ beschliesst:
 
 ###### § 21<sup>bis</sup>\* Vollzugsrechtliche Sicherheitshaft
 
-<sup>1</sup> Das Amt kann in dringenden Fällen vor oder gleichzeitig mit der Einleitung eines Verfahrens auf Erlass eines selbstständigen nachträglichen richterlichen Entscheids gemäss Strafprozessordnung[^24] vorsorglich Sicherheitshaft anordnen, sofern ernsthaft zu erwarten ist, dass gegen die betreffende Person der Vollzug einer freiheitsentziehenden Sanktion angeordnet wird und sie:
+<sup>1</sup> Das Amt kann in dringenden Fällen vor oder gleichzeitig mit der Einleitung eines Verfahrens auf Erlass eines selbstständigen nachträglichen richterlichen Entscheids gemäss Strafprozessordnung[^27] vorsorglich Sicherheitshaft anordnen, sofern ernsthaft zu erwarten ist, dass gegen die betreffende Person der Vollzug einer freiheitsentziehenden Sanktion angeordnet wird und sie:
 
 - a) sich dem Vollzug entziehen könnte oder
 - b) erneut ein Verbrechen oder ein schweres Vergehen begehen könnte.
@@ -392,7 +393,7 @@ beschliesst:
 
 <sup>2</sup> Der Dienst der Sicherheitskräfte erfolgt ohne Schusswaffe.
 
-<sup>3</sup> Kommen Angehörige der Polizei zum Einsatz, gelten die Bestimmungen des Gesetzes über die Kantonspolizei vom 23. September 1990[^25].
+<sup>3</sup> Kommen Angehörige der Polizei zum Einsatz, gelten die Bestimmungen des Gesetzes über die Kantonspolizei vom 23. September 1990[^28].
 
 ###### § 22<sup>bis</sup>\* Annäherungs-, Kontakt- und Flugverbot im Bereich von Vollzugseinrichtungen
 
@@ -451,7 +452,7 @@ beschliesst:
 <sup>3</sup> Die einweisende Behörde kann für eine Dauer von bis zu drei Monaten folgende, besondere Sicherungsmassnahmen anordnen:\*
 
 - a) Unterbringung in einer Abteilung mit erhöhter Sicherheit, sofern Gründe gemäss Absatz 1 vorliegen;
-- b) Einzelhaft oder Einzelunterbringung, sofern Gründe gemäss Strafgesetzbuch[^26] vorliegen.
+- b) Einzelhaft oder Einzelunterbringung, sofern Gründe gemäss Strafgesetzbuch[^29] vorliegen.
 
 ###### § 25<sup>bis</sup>\* Unmittelbarer Zwang
 
@@ -533,14 +534,14 @@ beschliesst:
 
 <sup>3<sup>bis</sup></sup> Die Behörden des Justizvollzugs sind zur Mitteilung an die Staatsanwaltschaft berechtigt, aber nicht verpflichtet, wenn ihnen im Rahmen ihrer amtlichen Tätigkeit konkrete Verdachtsgründe für ein auf Antrag zu verfolgendes Vergehen bekannt werden.\*
 
-<sup>3<sup>ter</sup></sup> Das Amt kann der Kantonspolizei zwecks Abwehr von konkreten Gefahren für die öffentliche Sicherheit und Ordnung, Beseitigung von eingetretenen Störungen und Verhinderung bevorstehender oder bereits begonnener Straftaten Personendaten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, melden. Das Amt kann Abklärungen durch die Kantonspolizei durchführen lassen. Im Übrigen sind §§ 35<sup>bis</sup> ff. des Gesetzes über die Kantonspolizei vom 23. September 1990[^27] sinngemäss anwendbar.\*
+<sup>3<sup>ter</sup></sup> Das Amt kann der Kantonspolizei zwecks Abwehr von konkreten Gefahren für die öffentliche Sicherheit und Ordnung, Beseitigung von eingetretenen Störungen und Verhinderung bevorstehender oder bereits begonnener Straftaten Personendaten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, melden. Das Amt kann Abklärungen durch die Kantonspolizei durchführen lassen. Im Übrigen sind §§ 35<sup>bis</sup> ff. des Gesetzes über die Kantonspolizei vom 23. September 1990[^30] sinngemäss anwendbar.\*
 
 <sup>3<sup>quater</sup></sup> Das Amt:\*
 
 - a) übermittelt der Migrationsbehörde unaufgefordert die Vollzugsaufträge betreffend ausländische Personen sowie die Entscheide betreffend die bedingte oder definitive Entlassung von ausländischen Personen aus dem Justizvollzug;
 - b) informiert die Migrationsbehörde über den Beginn von Freiheitsentzügen von ausländischen Personen sowie frühzeitig über deren voraussichtliche Beendigung.
 
-<sup>3<sup>quinquies</sup></sup> Das Amt informiert die Zivilgerichte, die eine elektronische Überwachung gemäss ZGB[^28] angeordnet haben, und die Kantonspolizei über die sich während des Vollzugs dieser Massnahmen ereignenden Vorfälle.\*
+<sup>3<sup>quinquies</sup></sup> Das Amt informiert die Zivilgerichte, die eine elektronische Überwachung gemäss ZGB[^31] angeordnet haben, und die Kantonspolizei über die sich während des Vollzugs dieser Massnahmen ereignenden Vorfälle.\*
 
 <sup>3<sup>sexies</sup></sup> Der Regierungsrat regelt die übrigen, für die Gewährleistung eines zweckmässigen und koordinierten Justizvollzugs erforderlichen Meldepflichten der Behörden des Justizvollzugs und der Strafbehörden an andere Behörden in einer Verordnung.\*
 
@@ -574,7 +575,7 @@ beschliesst:
 
 <sup>1</sup> Die Mitarbeitenden des Amts sowie Fachpersonen und beigezogene Private dürfen Dritten Personendaten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, bekanntgeben, sofern dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist. Ein allfälliges Berufsgeheimnis bleibt vorbehalten.
 
-<sup>2</sup> Opfer, ihre Angehörigen oder Dritte, soweit diese über ein schutzwürdiges Interesse verfügen, haben ein Informationsrecht gemäss Strafgesetzbuch[^29].
+<sup>2</sup> Opfer, ihre Angehörigen oder Dritte, soweit diese über ein schutzwürdiges Interesse verfügen, haben ein Informationsrecht gemäss Strafgesetzbuch[^32].
 
 ###### § 32<sup>ter</sup>\* Meldepflicht
 
@@ -658,10 +659,10 @@ beschliesst:
 
 - a) Verlegungsverfügungen;
 - b) Verfügungen betreffend:
-  -  den Widerruf der Halbgefangenenschaft und der elektronischen Überwachung gemäss Strafgesetzbuch[^30],
+  -  den Widerruf der Halbgefangenenschaft und der elektronischen Überwachung gemäss Strafgesetzbuch[^33],
   -  besondere Sicherungsmassnahmen und Disziplinarsanktionen.
 
-<sup>3</sup> Das Verfahren richtet sich im Übrigen nach den Bestimmungen des Verwaltungsrechtspflegegesetzes[^31] und des Gesetzes über die Gerichtsorganisation[^32].\*
+<sup>3</sup> Das Verfahren richtet sich im Übrigen nach den Bestimmungen des Verwaltungsrechtspflegegesetzes[^34] und des Gesetzes über die Gerichtsorganisation[^35].\*
 
 # 8. Kosten\*
 
@@ -682,7 +683,7 @@ beschliesst:
 - g) durch den internen Gesundheitsdienst erbrachte, ambulante medizinische Behandlungen, soweit diese nicht durch die Krankenkasse oder anderweitig gedeckt sind;
 - h) im direkten Zusammenhang mit dem Vollzug durchzuführende Aktivitäten im Rahmen der Vollzugsplanung.
 
-<sup>3</sup> Die Erhebung von Kostgeldern durch die Vollzugseinrichtungen richtet sich im interkantonalen Verhältnis nach den Vorgaben des Konkordats[^33].
+<sup>3</sup> Die Erhebung von Kostgeldern durch die Vollzugseinrichtungen richtet sich im interkantonalen Verhältnis nach den Vorgaben des Konkordats[^36].
 
 ###### § 36<sup>ter</sup>\* Persönliche Auslagen
 
@@ -716,9 +717,9 @@ beschliesst:
 - d)\* vorläufigen Festnahmen und Polizeigewahrsam;
 - e)\* freiheitsentziehenden Massnahmen des Ausländerrechts.
 
-<sup>2</sup> Die Übernahme der Kosten im interkantonalen Bereich richtet sich nach dem Konkordat[^34].
+<sup>2</sup> Die Übernahme der Kosten im interkantonalen Bereich richtet sich nach dem Konkordat[^37].
 
-<sup>2<sup>bis</sup></sup> Die Tragung der Vollzugskosten von freiheitsentziehenden strafrechtlichen Schutzmassnahmen und Freiheitsentzügen bei Jugendlichen richtet sich nach der JStPO[^35].\*
+<sup>2<sup>bis</sup></sup> Die Tragung der Vollzugskosten von freiheitsentziehenden strafrechtlichen Schutzmassnahmen und Freiheitsentzügen bei Jugendlichen richtet sich nach der JStPO[^38].\*
 
 <sup>3</sup> Die Gefangenen haben sich im Rahmen ihrer finanziellen Möglichkeiten angemessen an den Vollzugskosten zu beteiligen.
 
@@ -759,15 +760,9 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat kann in einer Verordnung international, national oder interkantonal anerkannte Richtlinien, wie insbesondere die Richtlinien des Konkordats, als verbindlich erklären.\*
 
-KRB Nr. RG 113/2013 vom 13. November 2013.
-
 Dieser Beschluss unterliegt dem fakultativen Referendum.
 
-Die Referendumsfrist ist am 28. Februar 2014 unbenutzt abgelaufen.
-
-Inkrafttreten am 1. Juli 2014.
-
-Publiziert im Amtsblatt vom 21. März 2014.
+Die Referendumsfrist ist am ....... unbenutzt abgelaufen. Publiziert im Amtsblatt vom.......
 
 GS 2013, 49
 
@@ -939,6 +934,9 @@ GS 2013, 49
 | 04.11.2020 | 01.11.2021 | § 38 Abs. 1, f) | eingefügt | GS 2020, 73 |
 | 04.11.2020 | 01.11.2021 | § 38 Abs. 1, g) | eingefügt | GS 2020, 73 |
 | 04.11.2020 | 01.11.2021 | § 38 Abs. 2 | eingefügt | GS 2020, 73 |
+| 07.11.2023 | 01.04.2024 | § 16<sup>ter</sup> Abs. 1, e) | geändert | GS 2023, 48 |
+| 07.11.2023 | 01.04.2024 | § 16<sup>ter</sup> Abs. 1, f) | eingefügt | GS 2023, 48 |
+| 07.11.2023 | 01.04.2024 | § 16<sup>ter</sup> Abs. 3 | geändert | GS 2023, 48 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1018,6 +1016,9 @@ GS 2013, 49
 | § 16 Abs. 3 | 04.11.2020 | 01.11.2021 | geändert | GS 2020, 73 |
 | § 16<sup>bis</sup> | 04.11.2020 | 01.11.2021 | eingefügt | GS 2020, 73 |
 | § 16<sup>ter</sup> | 04.11.2020 | 01.11.2021 | eingefügt | GS 2020, 73 |
+| § 16<sup>ter</sup> Abs. 1, e) | 07.11.2023 | 01.04.2024 | geändert | GS 2023, 48 |
+| § 16<sup>ter</sup> Abs. 1, f) | 07.11.2023 | 01.04.2024 | eingefügt | GS 2023, 48 |
+| § 16<sup>ter</sup> Abs. 3 | 07.11.2023 | 01.04.2024 | geändert | GS 2023, 48 |
 | § 19 | 04.11.2020 | 01.11.2021 | aufgehoben | GS 2020, 73 |
 | § 20 Abs. 1 | 04.11.2020 | 01.11.2021 | geändert | GS 2020, 73 |
 | § 21 Abs. 1 | 04.11.2020 | 01.11.2021 | geändert | GS 2020, 73 |
@@ -1131,16 +1132,19 @@ GS 2013, 49
 [^20]: SR 321.0.
 [^21]: SR 312.0.
 [^22]: SR 210.
-[^23]: BGS 333.111.
-[^24]: SR 312.0.
-[^25]: BGS 511.11.
-[^26]: SR 311.0.
-[^27]: BGS 511.11.
-[^28]: SR 210.
+[^23]: SR 120.
+[^24]: SR 210.
+[^25]: SR 120.
+[^26]: BGS 333.111.
+[^27]: SR 312.0.
+[^28]: BGS 511.11.
 [^29]: SR 311.0.
-[^30]: SR 311.0.
-[^31]: BGS 124.11.
-[^32]: BGS 125.12.
-[^33]: BGS 333.111.
-[^34]: BGS 333.111.
-[^35]: SR 312.1.
+[^30]: BGS 511.11.
+[^31]: SR 210.
+[^32]: SR 311.0.
+[^33]: SR 311.0.
+[^34]: BGS 124.11.
+[^35]: BGS 125.12.
+[^36]: BGS 333.111.
+[^37]: BGS 333.111.
+[^38]: SR 312.1.
