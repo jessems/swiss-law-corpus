@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/565"
 title: "Ordinanza della SEFRI del 15 settembre 2023 sulla formazione professionale di base delle professioni con AFC nel campo professionale «Logistica»"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/565/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2023-565-20240101-it-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/565/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2023-565-20240401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>delle professioni con AFC <br>nel campo professionale «Logistica»
 
-del 15 settembre 2023 (Stato 1° gennaio 2024)
+del 15 settembre 2023 (Stato 1° aprile 2024)
 
 | 95512 | Impiegata in logistica AFC / Impiegato in logistica AFC Logistikerin EFZ / Logistiker EFZ Logisticienne CFC / Logisticien CFC |
 |---|---|
@@ -21,7 +21,7 @@ del 15 settembre 2023 (Stato 1° gennaio 2024)
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr) <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
 
 ordina:
 
@@ -162,7 +162,7 @@ La formazione di agente del trasporto ferroviario AFC prevede, nei campi di comp
   conduzione del veicolo motore:
   - 1. organizzare l’impiego nel servizio di manovra,
   - 2. prendere in consegna il veicolo motore e metterlo in funzione,
-  - 3. condurre i veicoli secondo la rispettiva categoria dell’ordinanza del DATEC del 27 novembre 2009[^4] concernente l’abilitazione alla guida di veicoli motore delle ferrovie (OVF),
+  - 3. condurre i veicoli secondo la rispettiva categoria dell’ordinanza del DATEC del 27 novembre 2009[^5] concernente l’abilitazione alla guida di veicoli motore delle ferrovie (OVF),
   - 4. mettere fuori servizio i veicoli o consegnarli,
   - 5. gestire, documentare e segnalare le irregolarità che si verificano durante la corsa;
 - d.
@@ -182,7 +182,7 @@ La formazione di agente del trasporto ferroviario AFC prevede, nei campi di comp
 
 <sup>3</sup> Gli aspetti specifici della professione inerenti allo sviluppo sostenibile sono trasmessi in tutti i luoghi di formazione.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate nell’allegato 2 del piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^6] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate nell’allegato 2 del piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo; tali precauzioni particolari sono fissate nell’allegato 2 del piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -192,9 +192,9 @@ La formazione di agente del trasporto ferroviario AFC prevede, nei campi di comp
 
 <sup>1</sup> La formazione professionale pratica in azienda comprende in media quattro giornate alla settimana per tutta la durata della formazione professionale di base.
 
-<sup>2</sup> Nell’indirizzo professionale «Distribuzione» della professione di impiegato in logistica AFC l’azienda di tirocinio offre la possibilità di conseguire la licenza di condurre della categoria A1 o B secondo l’ordinanza del 27 ottobre 1976[^5] sull’ammissione alla circolazione. L’azienda di tirocinio si assume i costi come segue: 1200 franchi per la licenza di condurre della categoria A1 e 2200 franchi per la licenza di condurre della categoria B.
+<sup>2</sup> Nell’indirizzo professionale «Distribuzione» della professione di impiegato in logistica AFC l’azienda di tirocinio offre la possibilità di conseguire la licenza di condurre della categoria A1 o B secondo l’ordinanza del 27 ottobre 1976[^7] sull’ammissione alla circolazione. L’azienda di tirocinio si assume i costi come segue: 1200 franchi per la licenza di condurre della categoria A1 e 2200 franchi per la licenza di condurre della categoria B.
 
-<sup>3</sup> Nella professione di agente del trasporto ferroviario AFC l’azienda di tirocinio garantisce che le persone in formazione conseguano la licenza di condurre veicoli motore della categoria A40 secondo l’OVF[^6]. L’azienda di tirocinio si assume i costi per il conseguimento della licenza di condurre.
+<sup>3</sup> Nella professione di agente del trasporto ferroviario AFC l’azienda di tirocinio garantisce che le persone in formazione conseguano la licenza di condurre veicoli motore della categoria A40 secondo l’OVF[^8]. L’azienda di tirocinio si assume i costi per il conseguimento della licenza di condurre.
 
 ###### Art. 8 Scuola professionale
 
@@ -229,7 +229,7 @@ L’insegnamento obbligatorio presso la scuola professionale comprende 1020–10
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -274,7 +274,7 @@ Le giornate e i contenuti sono ripartiti in 3–6 corsi come segue:
 
 ###### Art. 10
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile per ciascuna professione un piano di formazione[^8] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile per ciascuna professione un piano di formazione[^10] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -410,7 +410,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 2 | Organizzazione dei mandati Impostazione e ottimizzazione degli incarichi Preparazione e conduzione dei movimenti di manovra | 40 % |
 | 3 | Colloquio professionale | 20 % |
 
-- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006<sup>[^9]</sup> sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006<sup>[^11]</sup> sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -537,7 +537,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 26 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 9 novembre 2015<sup>[^10]</sup> sulla formazione professionale di base Impiegata in logistica/Impiegato in logistica con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 9 novembre 2015<sup>[^12]</sup> sulla formazione professionale di base Impiegata in logistica/Impiegato in logistica con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 27 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -553,11 +553,13 @@ La presente ordinanza entra in vigore il 1° gennaio 2024.
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 742.141.21
-[^5]: RS 741.51
-[^6]: RS 742.141.21
-[^7]: RS 412.101.241
-[^8]: I piani del 15 settembre 2023 sono disponibili sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
+[^5]: RS 742.141.21
+[^6]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^7]: RS 741.51
+[^8]: RS 742.141.21
 [^9]: RS 412.101.241
-[^10]: [RU 2015 5569; 2017 7331 n. I 21, II 21; III 7; 2018 2757]
+[^10]: I piani del 15 settembre 2023 sono disponibili sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^11]: RS 412.101.241
+[^12]: [RU 2015 5569; 2017 7331 n. I 21, II 21; III 7; 2018 2757]
