@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/236478/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/251540/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ gesetzes5 unterstellten Heime sind von den Referenten jährlich mindestens einma
 2 Die Sicherheitsdirektion11 meldet dem Bezirksrat die Heime, die
 seiner Aufsicht unterstehen.
 
-1. 4. 24 - 124
+1. 4. 25 - 128
 
 1
 
@@ -134,7 +134,7 @@ ist.
 aufgrund ihrer Ausbildung oder der bisherigen Tätigkeit dafür geeig- Anforderungen
 net sein.
 
-1. 4. 24 - 124
+1. 4. 25 - 128
 
 3
 
@@ -165,7 +165,10 @@ Existenzminimum
 
 § 17. 1 Die wirtschaftliche Hilfe trägt den persönlichen und örtlichen Verhältnissen Rechnung und gewährleistet das soziale Existenzminimum des Hilfesuchenden. Sie bemisst sich nach den Richtlinien
 der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) in
-der ab 1. Januar 2024 geltenden Fassung*. Vorbehalten bleiben begründete Abweichungen im Einzelfall.27
+der ab 1. Januar 2025 geltenden Fassung (einschliesslich der ab diesem
+Datum geltenden Teuerungsanpassung für den Grundbedarf für den
+Lebensunterhalt)*. Vorbehalten bleiben begründete Abweichungen
+im Einzelfall.27
 2 Soweit in Abs. 1 nichts anderes geregelt wird, gelangt die in den
 SKOS-Richtlinien vorgesehene Teuerungsanpassung nicht zur Anwendung.
 3 Die Sicherheitsdirektion11 erlässt Weisungen über die Anwendung
@@ -220,7 +223,7 @@ Weisungen
 Auflagen und Weisungen verbunden werden:
 a. Beratung und Betreuung durch eine geeignete Person oder Stelle
 im Sinne der persönlichen Hilfe,
-1. 4. 24 - 124
+1. 4. 25 - 128
 
 5
 
@@ -311,7 +314,7 @@ b. Erstellung und Zustellung von Kopien des Observationsmaterials.
 § 48 a Abs. 6 des Sozialhilfegesetzes getrennt vom Sozialhilfedossier Vernichtung
 auf.
 
-1. 4. 24 - 124
+1. 4. 25 - 128
 
 7
 
@@ -399,7 +402,7 @@ Heime;
 ligung nachzusuchen.
 Übergangsfrist
 
-1. 4. 24 - 124
+1. 4. 25 - 128
 
 9
 
@@ -450,16 +453,15 @@ vom Dezember 2004 spätestens ab dem 1. Oktober 2005 an.
 2 Sie teilen den Empfängerinnen und Empfängern von wirtschaftlicher Hilfe mit, welche Fassung der SKOS-Richtlinien für sie von
 Anfang April bis Ende September 2005 gilt.
 
+Übergangsbestimmung zur Änderung vom 25. Mai 2011 (OS 66, 495)
+Die Gemeinden wenden die neuen Beträge gemäss Kapitel B.2.2
+der SKOS-Richtlinien spätestens nach vier Monaten ab Inkraftsetzung
+der Verordnungsänderung an.
 10
 
 Verordnung zum Sozialhilfegesetz (SHV)
 
 851.11
-
-Übergangsbestimmung zur Änderung vom 25. Mai 2011 (OS 66, 495)
-Die Gemeinden wenden die neuen Beträge gemäss Kapitel B.2.2
-der SKOS-Richtlinien spätestens nach vier Monaten ab Inkraftsetzung
-der Verordnungsänderung an.
 
 Übergangsbestimmung zur Änderung vom 5. Oktober 2011
 (OS 66, 904)
@@ -480,17 +482,17 @@ Die Gemeinden wenden die geänderten Bestimmungen der SKOSRichtlinien spätesten
 (OS 71, 453)
 Die Gemeinden wenden die geänderten Bestimmungen der SKOSRichtlinien spätestens ab dem 1. Mai 2017 an.
 
-1. 4. 24 - 124
+Übergangsbestimmung zur Änderung vom 17. April 2019 (OS 74, 386)
+Die Gemeinden wenden die Teuerungsanpassung spätestens nach
+vier Monaten nach Inkrafttreten der Verordnungsänderung an.
+
+1. 4. 25 - 128
 
 11
 
 851.11
 
 Verordnung zum Sozialhilfegesetz (SHV)
-
-Übergangsbestimmung zur Änderung vom 17. April 2019 (OS 74, 386)
-Die Gemeinden wenden die Teuerungsanpassung spätestens nach
-vier Monaten nach Inkrafttreten der Verordnungsänderung an.
 
 Übergangsbestimmungen zur Änderung vom 23. September 2020
 (OS 75, 544)
@@ -503,6 +505,11 @@ Monate nach Inkrafttreten der Verordnungsänderung an.
 
 Übergangsbestimmung zur Änderung vom 30. November 2022
 (OS 77, 599)
+Die Gemeinden wenden die Teuerungsanpassung spätestens nach
+drei Monaten nach Inkrafttreten der Verordnungsänderung an.
+
+Übergangsbestimmung zur Änderung vom 4. Dezember 2024
+(OS 80, 72)
 Die Gemeinden wenden die Teuerungsanpassung spätestens nach
 drei Monaten nach Inkrafttreten der Verordnungsänderung an.
 
@@ -560,8 +567,8 @@ In Kraft seit 1. Januar 2023.
 seit 1. Januar 2024.
 26 Fassung gemäss RRB vom 19. April 2023 (OS 78, 301; ABl 2023-05-05). In Kraft
 seit 1. Januar 2024.
-27 Fassung gemäss RRB vom 29. November 2023 (OS 79, 52; ABl 2023-12-08).
-In Kraft seit 1. März 2024.
-1. 4. 24 - 124
+27 Fassung gemäss RRB vom 4. Dezember 2024 (OS 80, 72; ABl 2024-12-13). In
+Kraft seit 1. April 2025.
+1. 4. 25 - 128
 
 13
