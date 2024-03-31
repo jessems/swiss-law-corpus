@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.17"
 title: "Verordnung über die Staatsratssitzungen"
 lang: "fr"
-version: "2023-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.17/versions/7756/show_as_json"
+version: "2024-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.17/versions/7980/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4836"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur la gestion des séances du Conseil d'Etat
 
 (OGSCE)
 
-du 08.04.2014 (version entrée en vigueur le 01.05.2023)
+du 08.04.2014 (version entrée en vigueur le 01.04.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -147,6 +147,16 @@ Arrête:
 <sup>1</sup> Aucune affaire n'est soumise au Conseil d'Etat sans que le membre du Conseil d'Etat responsable ait validé la proposition et la documentation y relative.
 
 <sup>2</sup> Lorsque plusieurs Directions sont concernées par une affaire, la Direction responsable doit prendre l'avis des autres Directions concernées avant de soumettre l'affaire au Conseil d'Etat.
+
+<sup>3</sup> Au besoin, les Directions précisent dans leurs propositions les modes de traitement de l'affaire désirée.
+
+###### Art. 12a Modes de traitement des affaires
+
+<sup>1</sup> Les affaires sont soumises au Conseil d'Etat pour que celui-ci puisse notamment:
+
+- a) les adopter, avec ou sans modifications, lorsqu'elles sont de sa compétence;
+- b) les approuver ou valider lorsque la compétence de gestion se situe essentiellement dans la Direction qui les propose;
+- c) en prendre acte avec ou sans remarques, reconnaissant ainsi officiellement leur existence, leur contenu demeurant sous la seule responsabilité de la Direction qui les présente.
 
 ###### Art. 13 Ordre du jour et documentation
 
@@ -325,7 +335,7 @@ Arrête:
 
 ###### Art. 33 Chapitre «Affaires pour adoption globale»
 
-<sup>1</sup> Les Directions inscrivent dans le chapitre «Affaires pour adoption globale» les dossiers de peu d'importance placés dans la compétence du Conseil d'Etat.
+<sup>1</sup> Les Directions inscrivent dans le chapitre «Affaires pour adoption globale» les dossiers de peu d'importance placés dans la compétence du Conseil d'Etat, ainsi que les demandes de crédits supplémentaires.
 
 <sup>2</sup> En principe, les affaires de ce chapitre sont adoptées en bloc.
 
@@ -456,6 +466,9 @@ Arrête:
 | 04.04.2023 | Art. 39 al. 4 | introduit | 01.05.2023 | 2023_039 |
 | 04.04.2023 | Art. 39 al. 5 | introduit | 01.05.2023 | 2023_039 |
 | 04.04.2023 | Art. 39 al. 6 | introduit | 01.05.2023 | 2023_039 |
+| 27.02.2024 | Art. 12 al. 3 | introduit | 01.04.2024 | 2024_020 |
+| 27.02.2024 | Art. 12a | introduit | 01.04.2024 | 2024_020 |
+| 27.02.2024 | Art. 33 al. 1 | modifié | 01.04.2024 | 2024_020 |
 
 # Tableau des modifications – Par article
 
@@ -483,6 +496,8 @@ Arrête:
 | Art. 7 al. 2, e) | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 7 al. 2, f) | introduit | 14.12.2020 | 01.01.2021 | 2020_185 |
 | Art. 9 al. 2, b) | modifié | 04.04.2023 | 01.05.2023 | 2023_039 |
+| Art. 12 al. 3 | introduit | 27.02.2024 | 01.04.2024 | 2024_020 |
+| Art. 12a | introduit | 27.02.2024 | 01.04.2024 | 2024_020 |
 | Art. 13 al. 2 | modifié | 04.04.2023 | 01.05.2023 | 2023_039 |
 | Art. 14 al. 2 | abrogé | 04.04.2023 | 01.05.2023 | 2023_039 |
 | Art. 14 al. 3 | modifié | 04.04.2023 | 01.05.2023 | 2023_039 |
@@ -507,6 +522,7 @@ Arrête:
 | Art. 29 al. 1, – | introduit | 04.04.2023 | 01.05.2023 | 2023_039 |
 | Art. 29 al. 2 | modifié | 04.04.2023 | 01.05.2023 | 2023_039 |
 | Art. 29a | introduit | 04.04.2023 | 01.05.2023 | 2023_039 |
+| Art. 33 al. 1 | modifié | 27.02.2024 | 01.04.2024 | 2024_020 |
 | Art. 35 | abrogé | 04.04.2023 | 01.05.2023 | 2023_039 |
 | Art. 37 al. 2 | modifié | 04.04.2023 | 01.05.2023 | 2023_039 |
 | Art. 38 | titre modifié | 04.04.2023 | 01.05.2023 | 2023_039 |
