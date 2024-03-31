@@ -4,8 +4,8 @@ sr: "412.101.221.87"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/816"
 title: "Verordnung des SBFI vom 15. Oktober 2012 über die berufliche Grundbildung Forstpraktikerin/Forstpraktiker mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/816/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2012-816-20180101-de-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/816/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2012-816-20240401-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Forstpraktikerin/Forstpraktiker <br>mit eidgenössischem Berufsattest (EBA)
 
-vom 15. Oktober 2012 (Stand am 1. Januar 2018)
+vom 15. Oktober 2012 (Stand am 1. April 2024)
 
 | 19103 | Forstpraktikerin EBA/Forstpraktiker EBA Praticienne forestière AFP/Praticien forestier AFP Addetta selvicoltrice CFP/Addetto selvicoltore CFP |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
-verordnet:*[^4]*
+verordnet:[^5]
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -85,7 +85,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 5[^5]
+###### Art. 5[^6]
 
 <sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
@@ -93,7 +93,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 <sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^7] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -115,7 +115,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 # 5. Abschnitt: Bildungsplan und Allgemeinbildung
 
-###### Art. 8 Bildungsplan[^6]
+###### Art. 8 Bildungsplan[^8]
 
 <sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der zuständigen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt wird.
 
@@ -128,11 +128,11 @@ Der Bildungsplan hat folgenden Inhalt:
 - c. Er bezeichnet die Trägerschaft der überbetrieblichen Kurse und legt deren Organisation und Aufteilung über die Dauer der beruflichen Grundbildung fest;
 - d. Er bezieht die Handlungskompetenzen konsistent auf das Qualifikationsverfahren und beschreibt dessen System.
 
-<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^7]
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^9]
 
 ###### Art. 9 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
@@ -143,7 +143,7 @@ Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben 
 - a. Forstwartin EFZ/Forstwart EFZ mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
 - b. Forstwartin/Forstwart mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet.
 
-###### Art. 11 Höchstzahl der Lernenden[^9]
+###### Art. 11 Höchstzahl der Lernenden[^11]
 
 <sup>1</sup> Betriebe, welche eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
@@ -184,7 +184,7 @@ Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung 
 - c.
   ausserhalb eines geregelten Bildungsganges und:
   - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-  - 2. von dieser beruflichen Erfahrung mindestens 2 Jahre im Bereich der Forstpraktikerin EBA/des Forstpraktikers EBA erworben hat, und[^10]
+  - 2. von dieser beruflichen Erfahrung mindestens 2 Jahre im Bereich der Forstpraktikerin EBA/des Forstpraktikers EBA erworben hat, und[^12]
   - 3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Artikel 17) gewachsen zu sein.
 
 ###### Art. 16 Gegenstand der Qualifikationsverfahren
@@ -199,7 +199,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 10–12 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 2 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich und mündlich geprüft. Die mündliche Prüfung dauert höchstens 1 Stunde.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^11] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^13] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -228,7 +228,7 @@ Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
 - a. den berufskundlichen Unterricht;
 - b. die überbetrieblichen Kurse.
 
-<sup>4</sup> Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der vier Semesterzeugnisnoten des berufskundlichen Unterrichts.[^12]
+<sup>4</sup> Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der vier Semesterzeugnisnoten des berufskundlichen Unterrichts.[^14]
 
 <sup>5</sup> Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
 
@@ -267,7 +267,7 @@ Ist das Berufsattest mittels Qualifikationsverfahren mit Abschlussprüfung erwor
 - a. die Gesamtnote;
 - b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 20 Absatz 1, die Erfahrungsnote.
 
-# 10. Abschnitt: Qualitätsentwicklung und Organisation[^13]
+# 10. Abschnitt: Qualitätsentwicklung und Organisation[^15]
 
 ###### Art. 22 Schweizerische Kommission für Berufsentwicklung <br>und Qualität der Waldberufe
 
@@ -301,19 +301,21 @@ Sie hat insbesondere folgende Aufgaben:
 
 <sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 15–21) treten am 1. Januar 2015 in Kraft.
 
-<sup>3</sup> Die Änderungen vom 6 Juli 2015 treten am 1. August 2015 in Kraft.[^14]
+<sup>3</sup> Die Änderungen vom 6 Juli 2015 treten am 1. August 2015 in Kraft.[^16]
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: Fassung gemäss Ziff. I 136 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^5]: Fassung gemäss Ziff. II 136 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^6]: Fassung vom 6. Juli 2015 in Kraft seit 1. August 2015
-[^7]: Fassung gemäss Ziff. III 28 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^8]: SR 412.101.241
-[^9]: Fassung vom 6. Juli 2015 in Kraft seit 1. August 2015
-[^10]: Fassung vom 6. Juli 2015 in Kraft seit 1. August 2015
-[^11]: SR 412.101.241
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: Fassung gemäss Ziff. I 136 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: Fassung gemäss Ziff. II 136 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^8]: Fassung vom 6. Juli 2015 in Kraft seit 1. August 2015
+[^9]: Fassung gemäss Ziff. III 28 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^10]: SR 412.101.241
+[^11]: Fassung vom 6. Juli 2015 in Kraft seit 1. August 2015
 [^12]: Fassung vom 6. Juli 2015 in Kraft seit 1. August 2015
-[^13]: Fassung vom 6. Juli 2015 in Kraft seit 1. August 2015.
-[^14]: Eingefügt am 6. Juli 2015
+[^13]: SR 412.101.241
+[^14]: Fassung vom 6. Juli 2015 in Kraft seit 1. August 2015
+[^15]: Fassung vom 6. Juli 2015 in Kraft seit 1. August 2015.
+[^16]: Eingefügt am 6. Juli 2015
