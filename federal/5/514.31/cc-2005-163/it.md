@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/163"
 title: "Ordinanza del 23 febbraio 2005 concernente i veicoli della Confederazione e i loro conducenti (OVCC)"
 short: "OVCC"
 lang: "it"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2005-163-20220601-it-xml-3.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2005-163-20240401-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente i veicoli della Confederazione e <br>i loro conducenti
 
 (OVCC)
 
-del 23 febbraio 2005 (Stato 1° giugno 2022)
+del 23 febbraio 2005 (Stato 1° aprile 2024)
 
 Il Consiglio federale svizzero,
 
@@ -165,7 +165,7 @@ I veicoli di rappresentanza vengono messi a disposizione:
 
 - a. per il trasporto di ospiti stranieri in visita ufficiale in Svizzera;
 - b. per la rappresentanza di un dipartimento o della Confederazione presso rappresentanti di Stati esteri;
-- c. per altri compiti di rappresentanza, nei casi in cui l’impiego di un veicolo di rappresentanza è necessario e proporzionato; il comitato di vigilanza emana le relative istruzioni.
+- c.[^31] per altri compiti di rappresentanza, nei casi in cui l’impiego di un veicolo di rappresentanza è necessario e proporzionato.
 
 <sup>2</sup>
 
@@ -177,11 +177,11 @@ Se l’adempimento di compiti di rappresentanza lo richiede, si possono mettere 
 - d. ex membri del Consiglio federale o membri delle direzioni degli uffici che agiscono su mandato del Consiglio federale;
 - e. rappresentanti di Stati stranieri, organi direttivi di organizzazioni internazionali e ufficiali stranieri con rango di generale in visita ufficiale in Svizzera.
 
-<sup>3</sup> I veicoli con protezione speciale vengono messi a disposizione per il trasporto di persone di cui all’articolo 6 dell’ordinanza del 24 giugno 2020[^31] sulla protezione di persone ed edifici di competenza federale, se ciò è necessario alla protezione di tali persone.[^32]
+<sup>3</sup> I veicoli con protezione speciale vengono messi a disposizione per il trasporto di persone di cui all’articolo 6 dell’ordinanza del 24 giugno 2020[^32] sulla protezione di persone ed edifici di competenza federale, se ciò è necessario alla protezione di tali persone.[^33]
 
-<sup>4</sup> *...*[^33]
+<sup>4</sup> *...*[^34]
 
-###### Art. 14a[^34] Richieste di veicoli
+###### Art. 14a[^35] Richieste di veicoli
 
 <sup>1</sup> I servizi di cui all’articolo 2 capoverso 1 designano, ciascuno per la propria sfera di competenze, i servizi abilitati a notificare richieste di veicoli di rappresentanza all’organo di coordinamento.
 
@@ -197,66 +197,64 @@ Se l’adempimento di compiti di rappresentanza lo richiede, si possono mettere 
 
 <sup>2</sup> A seconda delle necessità e delle disponibilità, l’organo di coordinamento può impiegare come veicoli di rappresentanza anche veicoli di servizio dei capi dei Dipartimenti e del Cancelliere della Confederazione.
 
-<sup>3</sup> Il Dipartimento federale degli affari esteri gestisce un proprio servizio di veicoli di rappresentanza e disciplina l’impiego dei propri veicoli e dei loro conducenti.[^35]
+<sup>3</sup> Il Dipartimento federale degli affari esteri gestisce un proprio servizio di veicoli di rappresentanza e disciplina l’impiego dei propri veicoli e dei loro conducenti.[^36]
 
-<sup>4</sup> ...[^36]
+<sup>4</sup> ...[^37]
 
-<sup>5</sup> ...[^37]
+<sup>5</sup> ...[^38]
 
-###### Art. 15a[^38] Conducenti
+###### Art. 15a[^39] Conducenti
 
 <sup>1</sup> Di regola, i conducenti di veicoli di rappresentanza sono reclutati tra il personale delle unità amministrative della Confederazione. L’organo di coordinamento può anche far capo a conducenti esterni.
 
 <sup>2</sup> In linea di massima, il personale militare impiegato come conducente di veicoli di rappresentanza e di veicoli con protezione speciale esegue i mandati di trasporto portando con sé l’arma di servizio; sono fatte salve le restrizioni stabilite dall’organo di coordinamento. Le armi di servizio portate con sé possono essere utilizzate esclusivamente per legittima difesa o aiuto in caso di legittima difesa altrui.
 
-###### Art. 16 Vigilanza
-
-La Cancelleria federale garantisce la vigilanza, in collaborazione con la Conferenza dei segretari generali e i tribunali della Confederazione.
+###### Art. 16[^40]
 
 # Sezione 4: Formazione dei conducenti
 
 ###### Art. 17 Formazione
 
-<sup>1</sup> L’organo di coordinamento è responsabile della formazione dei conducenti.[^39]
+<sup>1</sup> L’organo di coordinamento è responsabile della formazione dei conducenti.[^41]
 
-<sup>1bis</sup> Per istruire gli impiegati dei servizi di cui all’articolo 2 capoverso 1 su veicoli della Confederazione è necessario il consenso del servizio competente.[^40]
+<sup>1bis</sup> Per istruire gli impiegati dei servizi di cui all’articolo 2 capoverso 1 su veicoli della Confederazione è necessario il consenso del servizio competente.[^42]
 
 <sup>2</sup> Per l’istruzione di apprendisti non è necessario alcun consenso; fanno stato gli accordi previsti nel contratto di tirocinio.
 
-<sup>3</sup> Gli impiegati dei servizi di cui all’articolo 2 capoverso 1 possono essere istruiti come conducenti a spese della Confederazione solamente se esiste un’imperiosa necessità di servizio.[^41]
+<sup>3</sup> Gli impiegati dei servizi di cui all’articolo 2 capoverso 1 possono essere istruiti come conducenti a spese della Confederazione solamente se esiste un’imperiosa necessità di servizio.[^43]
 
 <sup>4</sup> Per gli impiegati che devono guidare veicoli della Confederazione per ragioni di servizio, quest’ultima si assume il pagamento delle tasse cantonali per la partecipazione agli esami e per l’allestimento della licenza nonché le spese per le visite e i controlli medici.
 
-###### Art. 18[^42]
+###### Art. 18[^44]
 
 # Sezione 5: Incidenti della circolazione
 
-###### Art. 19[^43] Intervento della polizia
+###### Art. 19[^45] Intervento della polizia
 
 La polizia dev’essere avvertita, oltre che nei casi previsti all’articolo 51 LCStr, quando in un incidente della circolazione o in un sinistro in cui sono coinvolti veicoli della Confederazione:
 
 - a. l’ammontare del danno è superiore a 5000 franchi; o
 - b. i fatti sono poco chiari oppure sono contestati.
 
-###### Art. 20[^44] Notifica d’incidente e avviso di sinistro
+###### Art. 20[^46] Notifica d’incidente e avviso di sinistro
 
 <sup>1</sup> Gli incidenti della circolazione e i sinistri devono essere sempre notificati al superiore.
 
-<sup>2</sup> ...[^45]
+<sup>2</sup> ...[^47]
 
-<sup>3</sup> Il superiore inoltra entro cinque giorni al Centro danni DDPS, mediante il modulo «Notifica d’incidente/notifica di danno per autoveicoli della Confederazione», le notifiche concernenti gli incidenti della circolazione e i sinistri.[^46]
+<sup>3</sup> Il superiore inoltra entro cinque giorni al Centro danni DDPS, mediante il modulo «Notifica d’incidente/notifica di danno per autoveicoli della Confederazione», le notifiche concernenti gli incidenti della circolazione e i sinistri.[^48]
 
 <sup>4</sup> In caso di utilizzo di veicoli privati per ragioni di servizio, il conducente deve inoltre informare l’assicurazione dei veicoli a motore privata.
 
 ###### Art. 21 Liquidazione dei sinistri
 
-<sup>1</sup> La liquidazione dei sinistri avviene per il tramite del Centro danni DDPS. Se si tratta di veicoli privati di cui è stato autorizzato l’impiego per ragioni di servizio, la liquidazione del sinistro avviene in primo luogo per il tramite dell’assicurazione dei veicoli a motore privata.[^47]
+<sup>1</sup> La liquidazione dei sinistri avviene per il tramite del Centro danni DDPS. Se si tratta di veicoli privati di cui è stato autorizzato l’impiego per ragioni di servizio, la liquidazione del sinistro avviene in primo luogo per il tramite dell’assicurazione dei veicoli a motore privata.[^49]
 
-<sup>2</sup> Il Centro danni DDPS decide in prima sede in merito alle azioni di rivalsa nei confronti di impiegati dei servizi di cui all’articolo 2 capoverso 1 e alla loro partecipazione alle spese per i sinistri in cui sono coinvolti veicoli della Confederazione.[^48]
+<sup>2</sup> Il Centro danni DDPS decide in prima sede in merito alle azioni di rivalsa nei confronti di impiegati dei servizi di cui all’articolo 2 capoverso 1 e alla loro partecipazione alle spese per i sinistri in cui sono coinvolti veicoli della Confederazione.[^50]
 
 <sup>3</sup> Ai conducenti di veicoli della Confederazione non è consentito firmare alcun riconoscimento di colpa.
 
-###### Art. 21a[^49] Risarcimento dei danni in caso di utilizzo di veicoli privati per ragioni di servizio
+###### Art. 21a[^51] Risarcimento dei danni in caso di utilizzo di veicoli privati per ragioni di servizio
 
 <sup>1</sup> I danni alle persone e alle cose subiti dagli impiegati durante l’utilizzo di veicoli privati per ragioni di servizio e non coperti dall’assicurazione dei veicoli a motore privata sono risarciti.
 
@@ -264,25 +262,25 @@ La polizia dev’essere avvertita, oltre che nei casi previsti all’articolo 51
 
 <sup>3</sup> Non è accordato nessun risarcimento se l’impiegato ha causato il danno intenzionalmente o per negligenza grave.
 
-###### Art. 22[^50] Riparazione
+###### Art. 22[^52] Riparazione
 
 <sup>1</sup> I veicoli accidentati possono essere riparati soltanto con il benestare del Centro danni DDPS, salvo diversa disposizione degli organi inquirenti o dell’UCNEs.
 
-<sup>2</sup> Le aziende della Confederazione non sono autorizzate ad effettuare lavori di riparazione su veicoli privati utilizzati per ragioni di servizio.[^51]
+<sup>2</sup> Le aziende della Confederazione non sono autorizzate ad effettuare lavori di riparazione su veicoli privati utilizzati per ragioni di servizio.[^53]
 
 # Sezione 6: Acquisizione, ammissione alla circolazione e manutenzione dei veicoli della Confederazione
 
-###### Art. 23[^52] Acquisizione di veicoli dell’amministrazione
+###### Art. 23[^54] Acquisizione di veicoli dell’amministrazione
 
-<sup>1</sup> I servizi di cui all’articolo 2 capoverso 1 lettera a ordinano i veicoli dell’amministrazione di cui hanno bisogno presso armasuisse. I costi d’acquisizione vanno a carico dei crediti dei servizi interessati.[^53]
+<sup>1</sup> I servizi di cui all’articolo 2 capoverso 1 lettera a ordinano i veicoli dell’amministrazione di cui hanno bisogno presso armasuisse. I costi d’acquisizione vanno a carico dei crediti dei servizi interessati.[^55]
 
 <sup>2</sup> Occorre dare la preferenza al noleggio o al leasing, piuttosto che all’acquisto di veicoli, se tali modalità d’acquisizione risultano più convenienti dal profilo economico ed ecologico.
 
-<sup>3</sup> La scelta dei veicoli per i servizi di cui all’articolo 2 capoverso 1 lettera a dev’essere fondata su principi economici ed ecologici, e in particolare sul principio di efficienza energetica. In linea di principio, per le nuove acquisizioni devono sempre essere acquistati veicoli con la tecnologia più neutrale possibile in termini di emissioni di CO<sub>2</sub>.[^54]
+<sup>3</sup> La scelta dei veicoli per i servizi di cui all’articolo 2 capoverso 1 lettera a dev’essere fondata su principi economici ed ecologici, e in particolare sul principio di efficienza energetica. In linea di principio, per le nuove acquisizioni devono sempre essere acquistati veicoli con la tecnologia più neutrale possibile in termini di emissioni di CO<sub>2</sub>.[^56]
 
-<sup>4</sup> L’acquisizione di veicoli di servizio personali è retta dall’articolo 71 dell’ordinanza del 3 luglio 2001[^55] sul personale federale.
+<sup>4</sup> L’acquisizione di veicoli di servizio personali è retta dall’articolo 71 dell’ordinanza del 3 luglio 2001[^57] sul personale federale.
 
-###### Art. 24[^56] Immatricolazione ed esame dei veicoli dell’amministrazione
+###### Art. 24[^58] Immatricolazione ed esame dei veicoli dell’amministrazione
 
 <sup>1</sup> I veicoli dell’amministrazione sono immatricolati con targhe di controllo cantonali.
 
@@ -294,21 +292,21 @@ La polizia dev’essere avvertita, oltre che nei casi previsti all’articolo 51
 
 ###### Art. 25 Manutenzione dei veicoli dell’amministrazione
 
-<sup>1</sup> I servizi di cui all’articolo 2 capoverso 1 sono responsabili della manutenzione dei veicoli dell’amministrazione che hanno in dotazione. Incaricano i concessionari ufficiali di tutti i lavori di manutenzione. I crediti corrispondenti devono essere iscritti nel preventivo del servizio interessato.[^57]
+<sup>1</sup> I servizi di cui all’articolo 2 capoverso 1 sono responsabili della manutenzione dei veicoli dell’amministrazione che hanno in dotazione. Incaricano i concessionari ufficiali di tutti i lavori di manutenzione. I crediti corrispondenti devono essere iscritti nel preventivo del servizio interessato.[^59]
 
-<sup>2</sup> In linea di massima, gli esercizi logistici della BLEs non forniscono prestazioni ai servizi civili di cui all’articolo 2 capoverso 1; tuttavia, il capo della BLEs può concedere delle eccezioni in presenza di giustificati motivi oppure per veicoli equipaggiati con strumenti sensibili o classificati.[^58]
+<sup>2</sup> In linea di massima, gli esercizi logistici della BLEs non forniscono prestazioni ai servizi civili di cui all’articolo 2 capoverso 1; tuttavia, il capo della BLEs può concedere delle eccezioni in presenza di giustificati motivi oppure per veicoli equipaggiati con strumenti sensibili o classificati.[^60]
 
-###### Art. 26[^59] Messa fuori servizio di veicoli dell’amministrazione
+###### Art. 26[^61] Messa fuori servizio di veicoli dell’amministrazione
 
 <sup>1</sup> I servizi di cui all’articolo 2 capoverso 1 sono responsabili della messa fuori servizio.
 
 <sup>2</sup> Essi realizzano i veicoli messi fuori servizio secondo i criteri e le tariffe usuali di mercato.
 
-###### Art. 27[^60] Messa in circolazione di motocicli
+###### Art. 27[^62] Messa in circolazione di motocicli
 
 L’UCNEs mette in circolazione motocicli provvisti di targhe di controllo della Posta e delle imprese in regìa (targhe PR).
 
-###### Art. 28[^61] Immatricolazione con targhe di controllo militari
+###### Art. 28[^63] Immatricolazione con targhe di controllo militari
 
 <sup>1</sup> L’UCNEs immatricola i veicoli militari nonché i veicoli del Servizio delle attività informative della Confederazione e di armasuisse con targhe di controllo militari.
 
@@ -316,7 +314,37 @@ L’UCNEs mette in circolazione motocicli provvisti di targhe di controllo della
 
 # Sezione 7: Disposizioni finali
 
-###### Art. 29[^62] Disposizione transitoria
+###### Art. 28a[^64] Esecuzione
+
+<sup>1</sup> I servizi di cui all’articolo 2 capoverso 1 sono responsabili dell’esecuzione, nella misura in cui la presente ordinanza non designi altri servizi responsabili.
+
+<sup>2</sup> Per i servizi di cui all’articolo 2 capoverso 1 lettera a, il DDPS emana istruzioni riguardanti i principi ecologici dell’acquisto e dell’utilizzo di veicoli dell’amministrazione.
+
+###### Art. 28b[^65] Gruppo di lavoro veicoli di rappresentanza
+
+<sup>1</sup> La Cancelleria federale gestisce un gruppo di lavoro veicoli di rappresentanza.
+
+<sup>2</sup>
+
+Nell’ambito dei compiti seguenti il gruppo di lavoro è responsabile del coordinamento e dello scambio tra i servizi di cui all’articolo 2 capoverso 1:
+
+- a. provvede a basi unitarie per le richieste di trasporto;
+- b. provvede a una prassi d’esecuzione unitaria presso le unità amministrative;
+- c. rileva annualmente indicatori statistici sui trasporti di rappresentanza;
+- d. in caso di necessità elabora raccomandazioni per l’ottimizzazione dei trasporti di rappresentanza all’attenzione della Conferenza dei segretari generali.
+
+<sup>3</sup>
+
+Il gruppo di lavoro si compone di un rappresentante ciascuno delle seguenti unità amministrative:
+
+- a. Cancelleria federale;
+- b. Segreteria di Stato del Dipartimento federale degli affari esteri;
+- c. Ufficio federale di polizia;
+- d. Segreteria generale del DDPS;
+- e. Comando Operazioni;
+- f. BLEs.
+
+###### Art. 29[^66] Disposizione transitoria
 
 I veicoli del Corpo delle guardie di confine e delle autorità inquirenti doganali possono circolare con le licenze di circolazione militari e le targhe di controllo militari al più tardi fino al 31 dicembre 2023.
 
@@ -326,7 +354,7 @@ L’abrogazione e la modifica del diritto previgente sono regolate nell’append
 
 ###### Art. 31 Entrata in vigore
 
-La presente ordinanza entra in vigore il 15 marzo 2005[^63].
+La presente ordinanza entra in vigore il 15 marzo 2005[^67].
 
 Appendice
 
@@ -338,18 +366,18 @@ I
 
 Sono abrogati:
 
-- 1. l’ordinanza del 31 marzo 1971[^64] concernente gli autoveicoli della Confederazione e i loro conducenti (OACC);
-- 2. l’ordinanza del 5 dicembre 1978[^65] concernente gli autoveicoli del Servizio di sicurezza dell’esercito e i loro conducenti;
-- 3. l’ordinanza del 21 novembre 1990[^66] concernente l’impiego di veicoli di noleggio e di rappresentanza da parte di agenti della Confederazione;
-- 4. l’ordinanza del 20 dicembre 1978[^67] concernente la concessione di sussidi per i veicoli a motore utilizzabili dall’esercito;
-- 5. il decreto del Consiglio federale del 29 novembre 1949[^68] che regola la consegna di autoveicoli di servizio;
-- 6. l’ordinanza del Dipartimento militare federale del 16 gennaio 1967[^69] concernente la consegna di autoveicoli di servizio.
+- 1. l’ordinanza del 31 marzo 1971[^68] concernente gli autoveicoli della Confederazione e i loro conducenti (OACC);
+- 2. l’ordinanza del 5 dicembre 1978[^69] concernente gli autoveicoli del Servizio di sicurezza dell’esercito e i loro conducenti;
+- 3. l’ordinanza del 21 novembre 1990[^70] concernente l’impiego di veicoli di noleggio e di rappresentanza da parte di agenti della Confederazione;
+- 4. l’ordinanza del 20 dicembre 1978[^71] concernente la concessione di sussidi per i veicoli a motore utilizzabili dall’esercito;
+- 5. il decreto del Consiglio federale del 29 novembre 1949[^72] che regola la consegna di autoveicoli di servizio;
+- 6. l’ordinanza del Dipartimento militare federale del 16 gennaio 1967[^73] concernente la consegna di autoveicoli di servizio.
 
 II
 
 Le ordinanze in appresso sono modificate come segue:
 
-...[^70]
+...[^74]
 
 [^1]: RS 172.010
 [^2]: RS 170.32
@@ -381,43 +409,47 @@ Le ordinanze in appresso sono modificate come segue:
 [^28]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
 [^29]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 399).
 [^30]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 399).
-[^31]: RS 120.72
-[^32]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
-[^33]: Abrogato dal n. I dell’O del 13 gen. 2016, con effetto dal 1° mar. 2016 (RU 2016 399).
-[^34]: Introdotto dal n. I dell’O del 13 gen. 2016 (RU 2016 399). Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
-[^35]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 399).
-[^36]: Abrogato dal n. I dell’O del 13 gen. 2016, con effetto dal 1° mar. 2016 (RU 2016 399).
-[^37]: Introdotto dal n. I dell’O del 14 giu. 2013 (RU 2013 1871). Abrogato dal n. I dell’O del 13 gen. 2016, con effetto dal 1° mar. 2016 (RU 2016 399).
-[^38]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 399).
+[^31]: Nuovo testo giusta il n. I dell’O del 14 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 87).
+[^32]: RS 120.72
+[^33]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
+[^34]: Abrogato dal n. I dell’O del 13 gen. 2016, con effetto dal 1° mar. 2016 (RU 2016 399).
+[^35]: Introdotto dal n. I dell’O del 13 gen. 2016 (RU 2016 399). Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
+[^36]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 399).
+[^37]: Abrogato dal n. I dell’O del 13 gen. 2016, con effetto dal 1° mar. 2016 (RU 2016 399).
+[^38]: Introdotto dal n. I dell’O del 14 giu. 2013 (RU 2013 1871). Abrogato dal n. I dell’O del 13 gen. 2016, con effetto dal 1° mar. 2016 (RU 2016 399).
 [^39]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 399).
-[^40]: Originario cpv. 1. Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
-[^41]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
-[^42]: Abrogato dal n. I dell’O del 4 mag. 2022, con effetto dal 1° giu. 2022 (RU 2022 305).
-[^43]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1871).
-[^44]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1871).
-[^45]: Abrogato dal n. III dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6015).
-[^46]: Nuovo testo giusta il n III dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
-[^47]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1871).
-[^48]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
-[^49]: Introdotto dal n. III 1 dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4507).
-[^50]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1871).
+[^40]: Abrogato dal n. I dell’O del 14 feb. 2024, con effetto dal 1° apr. 2024 (RU 2024 87).
+[^41]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 399).
+[^42]: Originario cpv. 1. Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
+[^43]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
+[^44]: Abrogato dal n. I dell’O del 4 mag. 2022, con effetto dal 1° giu. 2022 (RU 2022 305).
+[^45]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1871).
+[^46]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1871).
+[^47]: Abrogato dal n. III dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6015).
+[^48]: Nuovo testo giusta il n III dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
+[^49]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1871).
+[^50]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
 [^51]: Introdotto dal n. III 1 dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4507).
-[^52]: Nuovo testo giusta il n. I dell’O del 22 feb. 2006, in vigore dal 1° gen. 2007 (RU 2006 793).
-[^53]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
-[^54]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
-[^55]: RS 172.220.111.3
+[^52]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1871).
+[^53]: Introdotto dal n. III 1 dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4507).
+[^54]: Nuovo testo giusta il n. I dell’O del 22 feb. 2006, in vigore dal 1° gen. 2007 (RU 2006 793).
+[^55]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
 [^56]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
-[^57]: Nuovo testo giusta il n. I dell’O del 22 feb. 2006, in vigore dal 1° gen. 2007 (RU 2006 793).
+[^57]: RS 172.220.111.3
 [^58]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
 [^59]: Nuovo testo giusta il n. I dell’O del 22 feb. 2006, in vigore dal 1° gen. 2007 (RU 2006 793).
-[^60]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4923).
-[^61]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
-[^62]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
-[^63]: RU 2005 1635
-[^64]: [RU 1971 399, 1983 627 art. 88 n. 2, 1985 907, 1989 937, 1990 1838 art. 8, 1994 2211 art. 63 n. 2, 1998 1796 art. 1 n. 16, 1999 891]
-[^65]: [RU 1978 1982, 1994 1667]
-[^66]: [RU 1990 1838, 2002; 1997 2779 n. II 7; 2000 198 art. 32 n. 2]
-[^67]: [RU 1979 61, 1985 254, 1988 565, 1990 16]
-[^68]: [RU 1949 1632; 1953 153, 184; 1971 359]
-[^69]: [RU 1967 88]
-[^70]: Le mod. possono essere consultate alla RU 2005 1167.
+[^60]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
+[^61]: Nuovo testo giusta il n. I dell’O del 22 feb. 2006, in vigore dal 1° gen. 2007 (RU 2006 793).
+[^62]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4923).
+[^63]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
+[^64]: Introdotto dal n. I dell’O del 14 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 87).
+[^65]: Introdotto dal n. I dell’O del 14 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 87).
+[^66]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 305).
+[^67]: RU 2005 1635
+[^68]: [RU 1971 399, 1983 627 art. 88 n. 2, 1985 907, 1989 937, 1990 1838 art. 8, 1994 2211 art. 63 n. 2, 1998 1796 art. 1 n. 16, 1999 891]
+[^69]: [RU 1978 1982, 1994 1667]
+[^70]: [RU 1990 1838, 2002; 1997 2779 n. II 7; 2000 198 art. 32 n. 2]
+[^71]: [RU 1979 61, 1985 254, 1988 565, 1990 16]
+[^72]: [RU 1949 1632; 1953 153, 184; 1971 359]
+[^73]: [RU 1967 88]
+[^74]: Le mod. possono essere consultate alla RU 2005 1167.
