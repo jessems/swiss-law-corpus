@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20240101-de-xml-3.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20240401-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 1. Januar 2024)
+vom 16. Januar 2019 (Stand am 1. April 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -523,8 +523,8 @@ Anhang 1
 | 1. die erforderliche Glocke bei Motorfahrrädern (Art. 178*b* Abs. 1, 179*b* Abs. 2, 181*a* Abs. 4 VTS) | 20 |
 | 2. fest angebrachte Rückstrahler (Art. 178*a* Abs. 2 und 217 Abs. 1 VTS) | 40 |
 | 3. den erforderlichen Rückspiegel bei Motorfahrrädern (Art. 179*b* Abs. 1 VTS) | 20 |
+| 4. den erforderlichen Geschwindigkeitsmesser <br>(Art. 178*b*Abs. 3 und 222*q* VTS) | 20 |
 | 704. Mangelhafter Zustand des Reifens (Art. 175 Abs. 1, 178 Abs. 2 und 214 Abs. 1 VTS) pro Rad | 20 |
-| [tab] |  |
 | [tab] |  |
 | [tab] |  |
 | 8. Mitfahrerinnen und Mitfahrer |  |

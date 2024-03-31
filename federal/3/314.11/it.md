@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20240101-it-xml-3.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20240401-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le multe disciplinari
 
 (OMD)
 
-del 16 gennaio 2019 (Stato 1° gennaio 2024)
+del 16 gennaio 2019 (Stato 1° aprile 2024)
 
 Il Consiglio federale svizzero,
 
@@ -523,6 +523,7 @@ Allegato 1
 | 1. campanello necessario per ciclomotori (art. 178*b* cpv. 1, 179*b* cpv. 2 e 181a cpv. 4 OETV) | 20 |
 | 2. catarifrangente fissato stabilmente (art. 178*a* cpv. 2 e 217 cpv. 1 OETV) | 40 |
 | 3. specchio retrovisore necessario per ciclomotori (art. 179*b* cpv. 1 OETV) | 20 |
+| 4. il tachimetro richiesto (art. 178*b*cpv. 3 e 222*q* OETV) | 20 |
 | 704. Pneumatico difettoso (art. 175 cpv. 1, 178 cpv. 2 e 214 cpv. 1 OETV), per ruota | 20 |
 | 8. Passeggeri |  |
 | 800. Omissione di |  |
@@ -705,7 +706,7 @@ Gli atti normativi qui appresso sono modificati come segue:
 
 [^1]: RS 314.1
 [^2]: RS 741.01
-[^3]: [RU 1996 1078, 1997 2404 n. II 1, 1998 1440 n. III 1796 art. 1 n. 2, 2000 2880, 2001 1372, 2002 1928 3210 4212 art. 29 cpv. 2 n. 1, 2004 3517, 2005 4481, 2006 1669, 2009 5699, 2011 4931, 2012 1819, 2013 4681, 2015 1311 2449, 2017 2647]
+[^3]: [RU 1996 1078; 1997 2404 n. II 1; 1998 1440 n. III, 1796 art. 1 n. 2; 2000 2880; 2001 1372; 2002 1928, 3210, 4212 art. 29 cpv. 2 n. 1; 2004 3517; 2005 4481; 2006 1669; 2009 5699; 2011 4931; 2012 1819; 2013 4681; 2015 1311, 2449; 2017 2647]
 [^4]: RS 741.01
 [^5]: O del 13 nov. 1962 sulle norme della circolazione stradale (RS 741.11).
 [^6]: O del 5 set. 1979 sulla segnaletica stradale (RS 741.21).
