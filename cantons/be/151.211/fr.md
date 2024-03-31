@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.211"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "fr"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/218963/fr"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/242760/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23817"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Règlement
 du Grand Conseil (RGC)
-du 04.06.2013 (état au 01.06.2022)
+du 04.06.2013 (état au 01.04.2024)
 
 Le Grand Conseil du canton de Berne,
-vu l’article 3 de la loi du 4 juin 2013 sur le Grand Conseil (LGC) 1),
+vu l’article 3 de la loi du 4 juin 2013 sur le Grand Conseil (LGC)1),
 sur proposition de la Commission de révision du droit parlementaire,
 arrête:
 
@@ -315,7 +315,7 @@ il s'agit d'un mandat bénévole ou rémunéré, pour lequel l'indemnisation
 des frais n'est pas prise en compte.
 2
 Le secret professionnel au sens du Code pénal suisse du 21 décembre 1937
-(CP)1) est réservé.
+(CP)2) est réservé.
 3
 
 Le registre des indications fournies par les membres du Grand Conseil est
@@ -347,7 +347,7 @@ h * conduire les votes par voie de circulation (art.105b).
 Les vice-présidents et vice-présidentes assurent la suppléance du président
 ou de la présidente et accomplissent les autres tâches qui leur sont confiées.
 
-1)
+2)
 
 RS 311.0
 
@@ -459,8 +459,18 @@ c2 * fixer la période durant laquelle il est possible pour les organes du Grand
 Conseil de tenir des séances virtuelles et, le cas échéant, des précisions
 concernant ces séances virtuelles ou la procédure par voie de circulation
 au sein des organes du Grand Conseil (art. 108a);
+c3 * mener un échange avec le Conseil-exécutif au sujet de l'entrée en situation extraordinaire (art. 91 de la Constitution cantonale [ConstC] 3)) ou de
+la fin d'une telle situation.
 d
 traiter les autres affaires que le Grand Conseil lui confie ou qui ne ressortissent à aucun autre organe du Grand Conseil.
+
+3)
+
+RSB 101.1
+
+9
+
+151.211
 
 3.2.3 Bureau
 Art. 25
@@ -472,10 +482,6 @@ Le Bureau planifie et prépare les sessions.
 2
 
 Il adopte le plan et le programme des sessions.
-
-9
-
-151.211
 
 3
 
@@ -506,6 +512,9 @@ Il enregistre les demandes de rectification du Journal.
 
 Il soumet une proposition au Grand Conseil sur les demandes de levée de
 l’immunité.
+4a
+
+Il échange avec le Conseil-exécutif au sujet de l'entrée en situation extraordinaire (art. 91 ConstC) et de la fin d'une telle situation. *
 5
 
 Il traite les autres affaires que le Grand Conseil lui confie ou qui ne ressortissent à aucun autre organe du Grand Conseil.
@@ -524,6 +533,11 @@ Il enregistre les informations du Conseil-exécutif concernant les actes contest
 
 Il statue sur la représentation du canton par le Grand Conseil lorsqu’un acte
 du Grand Conseil est contesté par voie de recours. L’article 24 est réservé.
+
+151.211
+
+10
+
 5
 
 Il arbitre les divergences entre le Grand Conseil, ses organes ou les Services
@@ -535,10 +549,6 @@ Le Bureau fixe la clé de répartition des sièges et de la présidence des comm
 2
 
 Il désigne les commissions spéciales et fixe le nombre de leurs membres.
-
-151.211
-
-10
 
 3
 
@@ -584,7 +594,11 @@ Le Bureau enregistre les indications des membres du Grand Conseil concernant leu
 
 Il statue sur les demandes d’information déposées par des membres du
 Grand Conseil.
+
+11
 3
+
+151.211
 
 Il enregistre les demandes de levée de l’immunité.
 
@@ -597,19 +611,16 @@ Le Bureau conclut une convention de prestations avec les Services parlementaires
 Il conclut une convention de prestations avec le Conseil-exécutif concernant
 la fourniture de prestations au Grand Conseil par la Chancellerie d’Etat et
 éventuellement d’autres services de l’administration cantonale.
-
-11
 3
-
-151.211
 
 Il fixe les effectifs des Services parlementaires.
 
-Art. 33a * 10. Situations de crise
+Art. 33a * 10. Crises *
 1
-Dans les situations de crise, le Bureau est seul compétent pour décider si des
-affaires du Grand Conseil doivent faire l’objet d’un vote à distance ou d’une
-procédure par voie de circulation lors des sessions et fixe les exigences techniques du vote (art. 77a et 77b LGC).
+Lors de crises, le Bureau est seul compétent pour décider si des affaires du
+Grand Conseil doivent faire l’objet d’un vote à distance ou d’une procédure par
+voie de circulation lors des sessions et fixe les exigences techniques du vote
+(art. 77a et 77b LGC). *
 Art. 33b *
 
 11. Séances virtuelles des organes du Grand Conseil et procédure par voie de circulation
@@ -643,6 +654,10 @@ tenir le procès-verbal des décisions du Grand Conseil;
 tenir la liste des présences et assurer le contrôle des présences au Grand
 Conseil.
 
+151.211
+
+12
+
 3.4 Commissions
 3.4.1 Commissions de surveillance
 Art. 36
@@ -653,11 +668,14 @@ La Commission des finances compte 17 membres.
 
 Elle s’occupe du pilotage des finances et des prestations et exerce la haute
 surveillance sur les finances cantonales.
+2a
 
-151.211
+En cas de catastrophe, d'évènement majeur, de situation d'urgence, de situation extraordinaire ou de crise, elle est consultée au préalable au sujet des dépenses du Conseil-exécutif, des ordonnances et des modifications d'ordonnances prévues en la matière (art. 41a LGC, art. 80 de la loi cantonale du
+19 mars 2014 sur la protection de la population et sur la protection civile
+[LCPPCi]4)). Si elle estime qu'un autre organe du Grand Conseil est compétent
+pour examiner une ordonnance ou une modification d'ordonnance, elle transmet immédiatement l'affaire à l'organe en question et en informe le Bureau du
+Grand Conseil. *
 3
-
-12
 
 Elle préavise en particulier les affaires suivantes:
 
@@ -687,7 +705,17 @@ Elle consulte en règle générale les autres commissions permanentes concernant
 4
 
 Elle traite les dépenses liées au sens de l’article 48, alinéa 3 de la loi du 26
-mars 2002 sur le pilotage des finances et des prestations (LFP)1).
+mars 2002 sur le pilotage des finances et des prestations (LFP)5).
+4)
+5)
+
+RSB 521.1
+RSB 620.0
+
+13
+
+151.211
+
 5
 
 Dans l’exercice de ses activités, elle contrôle en particulier, en coordination
@@ -715,15 +743,7 @@ Art. 37
 Commission de gestion (CGes)
 1
 La Commission de gestion compte 17 membres.
-
-1)
-
-RSB 620.0
-
-13
 2
-
-151.211
 
 Elle a en particulier les attributions suivantes:
 
@@ -743,13 +763,21 @@ la haute surveillance;
 e
 exercer la surveillance de la mise en oeuvre des ordonnances exploratoires édictées par le Conseil-exécutif en vertu de l’article 44 de la loi du
 20 juin 1995 sur l’organisation du Conseil-exécutif et de l’administration
-(loi d’organisation, LOCA)2).
+(loi d’organisation, LOCA)6).
 3
 Elle exerce la haute surveillance dans la mesure où aucun autre organe du
 Grand Conseil n’est compétent.
 4
 
+6)
+
 Elle détermine en principe elle-même les priorités de ses contrôles.
+
+RSB 152.01
+
+151.211
+
+14
 
 5
 
@@ -762,29 +790,20 @@ Commission de justice (CJus)
 La Commission de justice compte 17 membres.
 2
 
-a
-b
-c
-d
-
-2)
-
 Elle a en particulier les attributions suivantes:
+
+a
+
 exercer la haute surveillance sur la gestion de la Cour suprême, du Tribunal administratif, du Parquet général et de la Direction de la magistrature;
+b
 préaviser le budget, le plan intégré mission-financement, les crédits supplémentaires, le rapport de gestion, les motions financières ainsi que les
 autres affaires financières des autorités judiciaires et du Ministère public;
+c
 assurer la préparation de l’élection et de la réélection des autorités judiciaires, du procureur général ou de la procureure générale et de ses suppléants ou suppléantes, et émettre des recommandations à ce sujet;
+d
 préaviser la candidature proposée par le Conseil-exécutif pour l’élection
 du délégué ou de la déléguée à la protection des données;
-
-RSB 152.01
-
-151.211
-
-14
-
 e
-
 délivrer les autorisations aux membres de la Cour suprême, du Tribunal
 administratif et du Parquet général concernant l’exercice d’activités annexes ou de charges publiques;
 f
@@ -808,6 +827,11 @@ Commission des institutions politiques et des relations extérieures
 1
 La Commission des institutions politiques et des relations extérieures compte
 17 membres.
+
+15
+
+151.211
+
 2
 
 Elle s’occupe des questions fondamentales concernant le système politique
@@ -834,26 +858,19 @@ Dans le domaine des relations extérieures, elle a en particulier les attributio
 suivantes:
 a
 b
+c
+d
+e
+f
 
 traiter les questions stratégiques;
 mener le dialogue avec le Conseil-exécutif sur les dossiers, questions de
 principe, objectifs, mesures et décisions qui sont importants pour le canton;
-
-15
-
-151.211
-
-c
-d
-
 coordonner les activités du Grand Conseil;
-prendre connaissance des traités (art. 88, al. 4 de la Constitution du canton de Berne1)) et des affaires ressortissant exclusivement au Conseilexécutif qui entrent dans l’exercice de la haute surveillance;
+prendre connaissance des traités (art. 88, al. 4 de la Constitution du canton de Berne7)) et des affaires ressortissant exclusivement au Conseilexécutif qui entrent dans l’exercice de la haute surveillance;
 examiner les affaires qui concernent les relations extérieures et qui ne
 ressortissent à aucune commission spécialisée permanente;
 représenter le Grand Conseil dans les organes parlementaires internationaux ou intercantonaux qui ne ressortissent à aucune commission spécialisée permanente.
-
-e
-f
 
 Art. 40
 Commissions spécialisées
@@ -862,14 +879,22 @@ Les commissions spécialisées, comptant chacune 17 membres, sont les suivantes:
 a
 b
 c
+d
+7)
 
 la Commission de la formation (CFor),
 la Commission de la santé et des affaires sociales (CSoc),
 la Commission des infrastructures et de l’aménagement du territoire
 (CIAT),
-d
 la Commission de la sécurité (CSéc).
+RSB 101.1
+
+151.211
+
+16
+
 2
+
 Les commissions ont en particulier les attributions suivantes dans leur domaine de compétence:
 a
 b
@@ -897,18 +922,10 @@ Conseil qui concernent les relations extérieures.
 Dans leur domaine de compétence, les commissions représentent le Grand
 Conseil dans les organes parlementaires internationaux et intercantonaux
 a
-
-1)
+b
 
 qui sont chargés de prendre position sur des projets de traité international
 ou intercantonal ou
-RSB 101.1
-
-151.211
-b
-
-16
-
 qui ont été mis en place par des traités internationaux ou intercantonaux.
 
 3.4.3 Commissions spéciales
@@ -928,6 +945,11 @@ Fonctions
 1
 Les commissions assument des fonctions de surveillance, des fonctions spécialisées ou des fonctions transversales, selon les attributions qui sont les
 leurs.
+
+17
+
+151.211
+
 Art. 43
 Composition
 1
@@ -950,11 +972,6 @@ Art. 44
 Représentation de la Députation
 1
 La Députation a droit à un siège au moins par commission si elle peut présenter suffisamment de candidats et de candidates.
-
-17
-
-151.211
-
 Art. 45
 Cumul des mandats
 1
@@ -982,6 +999,10 @@ ou elle remplace le président ou la présidente en cas d’empêchement.
 
 Elles organisent leurs travaux en toute indépendance.
 
+151.211
+
+18
+
 Art. 47
 Secrétariat et rédaction des procès-verbaux
 1
@@ -1001,11 +1022,6 @@ consignées dans un procès-verbal intégral.
 Les commissions permanentes peuvent faire rédiger soit un procèsverbal intégral des délibérations, soit un procès-verbal des décisions élargi. Celui-ci
 consigne au moins le nom des personnes présentes et des personnes absentes, la teneur des propositions, un résumé des délibérations et la teneur
 des décisions.
-
-151.211
-
-18
-
 5
 
 Au surplus, un procès-verbal des décisions peut être rédigé, sauf décision de
@@ -1034,6 +1050,10 @@ Grand Conseil.
 
 Les commissions de surveillance peuvent échanger leurs documents.
 
+19
+
+151.211
+
 4
 
 Au surplus, les documents des commissions et des sections ne sont pas publics.
@@ -1052,11 +1072,6 @@ chaque membre sont par contre confidentiels.
 
 La commission peut charger d’autres membres de la commission de diffuser
 l’information et décider de publier rapidement les conclusions de ses investigations.
-
-19
-
-151.211
-
 3
 
 Les membres de la commission peuvent s’exprimer sur les délibérations, exception faite des faits soumis au secret de fonction, devant leur groupe ou le
@@ -1082,6 +1097,11 @@ la législation sur le Grand Conseil ne le prévoie de toute façon.
 
 Les commissions de surveillance présentent un rapport d’activité au Grand
 Conseil au moins une fois par an. Elles rendent également compte du déroulement et des conclusions des investigations particulières de grande portée menées dans le cadre de la haute surveillance.
+
+151.211
+
+20
+
 Art. 51
 Conférence de conciliation des commissions de surveillance
 1
@@ -1101,16 +1121,11 @@ de Bienne-Seeland.
 
 a
 b
+c
 
 Il est exclu au sujet des décisions
 sur les motions d’ordre,
 sur les conflits de compétences,
-
-151.211
-c
-
-20
-
 sur l’octroi de l’amnistie ou de la grâce.
 
 Art. 53
@@ -1125,7 +1140,7 @@ Le président ou la présidente constate le quorum de la Députation.
 Art. 54
 Déroulement et conséquences
 1
-Si les conditions du vote séparé sont réunies, le résultat du vote de la Dépu tation est établi séparément de celui du Grand Conseil.
+Si les conditions du vote séparé sont réunies, le résultat du vote de la Députation est établi séparément de celui du Grand Conseil.
 2
 
 Si le vote de la Députation et le vote du Grand Conseil expriment deux décisions opposées, l’affaire est renvoyée au Conseil-exécutif ou à l’organe compétent du Grand Conseil pour réexamen.
@@ -1136,6 +1151,10 @@ de la Députation et du Grand Conseil. Elle entend la Députation avant que l’
 4
 
 Lorsque l’affaire est soumise une seconde fois au Grand Conseil, le vote séparé ne peut plus être demandé.
+
+21
+
+151.211
 
 3.5.2 Secrétariat
 Art. 55
@@ -1152,10 +1171,6 @@ Groupes non représentés dans les commissions
 1
 Les groupes qui ne sont pas représentés dans une commission peuvent déléguer un de leurs membres aux séances de commissions qui traitent d’actes législatifs ou de rapports. Il peut assister au débat d’entrée en matière et au débat de principe ainsi qu’aux auditions. Il peut prendre la parole, mais n’a pas le
 droit de proposition ni de vote.
-
-21
-
-151.211
 
 4 Haute surveillance
 Art. 58
@@ -1190,6 +1205,10 @@ la légalité et la régularité,
 l’opportunité et l’efficacité,
 la rentabilité.
 
+151.211
+
+22
+
 Art. 61
 Organes
 1
@@ -1212,11 +1231,6 @@ desquelles elles souhaitent être informées et consultées.
 
 Le service compétent informe sur l’état de la procédure et enregistre le cas
 échéant les propositions matérielles des commissions.
-
-151.211
-
-22
-
 Art. 63
 Participation du Conseil-exécutif aux séances plénières
 1
@@ -1240,6 +1254,11 @@ Les commissions sont habilitées à convoquer des membres du Conseil-exécutif �
 
 Elles prennent en principe leurs décisions en l’absence du conseiller ou de la
 conseillère d’Etat. Les exceptions sont possibles, en particulier pour la délibération des projets législatifs.
+
+23
+
+151.211
+
 4
 
 Les membres du Conseil-exécutif peuvent exceptionnellement se faire représenter par des personnes au service du canton, avec l’accord du président ou
@@ -1264,11 +1283,6 @@ Principe
 1
 Un rapport est présenté au Grand Conseil pour chaque projet législatif, traité
 international ou intercantonal, arrêté de principe et arrêté de dépenses.
-
-23
-
-151.211
-
 2
 
 Le rapport peut faire l’objet d’ajouts, de suppressions ou de corrections, apportés sur proposition de l’autorité qui a l’a rédigé, sous une forme adaptée, en
@@ -1281,29 +1295,34 @@ ou à un arrêté de principe renseigne sur les objectifs politiques recherchés
 sur les problèmes devant être résolus. Si nécessaire, il commente les dispositions.
 2
 
-Le rapport aborde en particulier les points suivants:
-
 a
 b
 c
 d
 e
+f
+g
+h
+i
 
+Le rapport aborde en particulier les points suivants:
 le contexte et les besoins,
 la présentation du projet,
 les différentes solutions proposées ou étudiées,
 les aspects juridiques,
 la place du projet dans le programme gouvernemental de législature et
 dans d’autres planifications importantes,
-f
 les répercussions financières,
-g
 les répercussions sur le personnel et l’organisation,
-h
 les répercussions sur les communes,
-i
 les répercussions sur l’économie.
+
+151.211
+
+24
+
 3
+
 Les présentes dispositions sont applicables par analogie aux rapports relatifs
 aux initiatives, aux contre-projets et aux projets populaires.
 Art. 68
@@ -1323,7 +1342,7 @@ les autres solutions possibles,
 les bases légales et la légalité de la dépense,
 les motifs, de manière détaillée, dans le cas des dépenses liées,
 la place de l’arrêté dans le programme gouvernemental de législature et
-d’autres planifications importantes, en particulier le budget et le plan inté gré mission-financement,
+d’autres planifications importantes, en particulier le budget et le plan intégré mission-financement,
 g
 les répercussions sur le canton et les communes,
 h
@@ -1331,10 +1350,6 @@ l’évaluation éventuellement prévue et les coûts induits.
 2
 Si le projet est important ou de grande envergure, le rapport renseigne sur les
 détails des répercussions escomptées.
-
-151.211
-
-24
 
 7 Outils parlementaires
 7.1 Initiative parlementaire
@@ -1356,13 +1371,17 @@ Art. 70
 La commission chargée de préaviser l'initiative parlementaire peut soumettre
 préalablement le projet à des experts ou expertes.
 2
+3
 
 Elle peut proposer des modifications ou élaborer un contre-projet.
 
-3
-
 Elle soumet le résultat de ses délibérations à la procédure de consultation.
 Les dispositions édictées par le Conseil-exécutif sur la procédure de consultation sont applicables par analogie.
+
+25
+
+151.211
+
 4
 
 La commission entend le député ou la députée qui a déposé l'initiative parlementaire s'il ou elle n'en est pas membre.
@@ -1389,11 +1408,6 @@ Les motions et les postulats sont pourvus d’une proposition et d’un bref dé
 
 Ils peuvent être adoptés ou rejetés. S’ils sont déjà réalisés au moment de la
 délibération, ils peuvent être classés.
-
-25
-
-151.211
-
 3
 
 S’ils sont susceptibles de fractionnement, la délibération et le vote ont lieu séparément sur chaque partie.
@@ -1425,6 +1439,10 @@ Conseil.
 
 Il ou elle peut motiver brièvement le retrait.
 
+151.211
+
+26
+
 Art. 74
 Urgence
 1
@@ -1454,11 +1472,6 @@ Art. 76
 Délai de réponse aux questions
 1
 Les questions déposées le premier jour de la session avant 16 heures obtiennent une réponse pendant la même session.
-
-151.211
-
-26
-
 Art. 77
 Cours des délais de réponse
 1
@@ -1476,6 +1489,11 @@ Art. 78
 Libellé
 1
 Le libellé de l’initiative ou de l’intervention parlementaire ne peut plus être modifié après le dépôt.
+
+27
+
+151.211
+
 Art. 79
 Rapporteur ou rapporteuse
 1
@@ -1502,11 +1520,6 @@ Modification du programme de la session, délibération groupée
 Des modifications peuvent être apportées au programme de la session tant
 que le Bureau ne l’a pas adopté. Elles requièrent ensuite l’approbation du
 Grand Conseil ou, si elles sont proposées par le Conseil-exécutif et la commission consultative, du président ou de la présidente du Grand Conseil.
-
-27
-
-151.211
-
 2
 
 Tant que la délibération au Grand Conseil n’a pas débuté, un objet peut être
@@ -1524,16 +1537,22 @@ Examen préalable
 1
 Les objets soumis à délibération sont préavisés par une commission, à l’exception
 a
+b
+c
 
 des interventions parlementaires, sauf disposition contraire de la législation sur le Grand Conseil,
-b
 des candidatures proposées pour les élections, sauf disposition contraire
 de la législation sur le Grand Conseil,
-c
 des motions d’ordre,
+
+151.211
+
+28
+
 d
-des déclarations du Conseil-exécutif,
 e
+
+des déclarations du Conseil-exécutif,
 des autres objets définis par la législation sur le Grand Conseil.
 2
 Tout objet peut en outre être préavisé si le Grand Conseil ou une commission
@@ -1562,14 +1581,10 @@ s’excusent préalablement.
 
 Les noms des personnes absentes, excusées ou non, sont consignés au procès-verbal.
 
-151.211
-
-28
-
 8.4 Demande de parole et octroi de la parole
 Art. 85
 1
-Personne ne peut prendre la parole sans l’accord du président ou de la prési dente.
+Personne ne peut prendre la parole sans l’accord du président ou de la présidente.
 2
 
 Quiconque souhaite prendre la parole en fait la demande au président ou à la
@@ -1578,6 +1593,11 @@ présidente.
 
 Si le président ou la présidente souhaite prendre la parole, il ou elle en informe le Grand Conseil. Pendant qu’il ou elle s’exprime, un des autres
 membres de la présidence dirige les débats.
+
+29
+
+151.211
+
 4
 
 En principe, personne ne peut prendre la parole plus d’une fois sur le même
@@ -1619,10 +1639,6 @@ délibération ou blesse les convenances parlementaires.
 Il ou elle retire la parole au député ou à la députée qui persiste à contrevenir
 à la discipline parlementaire.
 
-29
-
-151.211
-
 8.5 Délibération
 Art. 86
 Mode de délibération et temps de parole
@@ -1639,7 +1655,13 @@ le débat libre (catégorie I),
 le débat organisé (catégorie II),
 le débat réduit (catégorie III),
 la procédure écrite (catégorie IV).
+
+151.211
+
+30
+
 2
+
 Le Bureau peut prévoir un autre mode de délibération. Il doit en informer le
 Grand Conseil à l’avance. Il peut également rallonger ou réduire le temps de
 parole.
@@ -1664,7 +1686,7 @@ a
 cinq minutes pour les interventions des porte-parole des groupes, des auteurs et auteures des propositions et de l’auteur ou de l’auteure de l’initiative parlementaire, de la motion ou du postulat ou éventuellement du ou
 de la porte-parole de la Députation,
 b
-trois minutes pour les interventions des membres qui soutiennent une proposition déjà déposée ainsi que pour les autres membres et pour la se conde intervention du rapporteur ou de la rapporteuse de la commission,
+trois minutes pour les interventions des membres qui soutiennent une proposition déjà déposée ainsi que pour les autres membres et pour la seconde intervention du rapporteur ou de la rapporteuse de la commission,
 de l’auteur ou de l’auteure de l’initiative parlementaire, de la motion ou du
 postulat.
 4
@@ -1675,17 +1697,13 @@ Débat organisé
 1
 Lors du débat organisé, le temps de parole total et le nombre d’orateurs et
 d’oratrices sont limités.
-
-151.211
 2
-
-30
-
-Peuvent notamment faire l’objet du débat organisé
 
 a
 b
 c
+
+Peuvent notamment faire l’objet du débat organisé
 
 les débats d’entrée en matière,
 la délibération des rapports,
@@ -1695,6 +1713,11 @@ Le président ou la présidente répartit équitablement le temps de parole tota
 entre d’une part le rapporteur ou la rapporteuse de la commission, l’auteur ou
 l’auteure de la proposition, de l’initiative parlementaire, de la motion ou du postulat et d’autre part entre la Députation et les groupes et le conseiller ou la
 conseillère d’Etat.
+
+31
+
+151.211
+
 4
 
 Les groupes indiquent suffisamment tôt comment ils entendent répartir entre
@@ -1744,10 +1767,6 @@ de la réponse, et publiées dans le Journal.
 
 Les questions sont distribuées aux membres du Grand Conseil, accompagnées de la réponse, et publiées dans le Journal.
 
-31
-
-151.211
-
 8.6 Propositions
 Art. 91
 Motion d’ordre
@@ -1766,11 +1785,16 @@ Elles portent sur les questions de procédure et de discipline parlementaire.
 La clôture de la discussion peut être demandée. Si la proposition est adoptée,
 la parole n’est plus donnée qu’aux seuls membres du Grand Conseil qui
 l’avaient préalablement demandée.
+
+151.211
+
+32
+
 Art. 92
 Droit de proposition
 1
 Tout député et toute députée a le droit de présenter des propositions sur une
-affaire en cours, notamment dans le but de ne pas entrer en matière, de la ren voyer, de la modifier ou de rouvrir la discussion.
+affaire en cours, notamment dans le but de ne pas entrer en matière, de la renvoyer, de la modifier ou de rouvrir la discussion.
 2
 
 Les propositions sont déposées auprès du président ou de la présidente.
@@ -1800,17 +1824,13 @@ Art. 94
 Le Grand Conseil décide d’abord s’il veut traiter l’affaire (débat d’entrée en
 matière).
 2
-3
 
 S’il refuse d’entrer en matière, l’affaire est classée.
 
+3
+
 Après l’entrée en matière, le Grand Conseil passe à la discussion par article.
 Il peut aussi décider de discuter le projet par chapitre ou dans son ensemble.
-
-151.211
-
-32
-
 4
 
 L’entrée en matière est obligatoire lorsqu’il s’agit d’affaires dont le traitement
@@ -1826,7 +1846,11 @@ Conseil peut renvoyer le projet ou certains des chapitres ou articles au Conseil
 
 Les propositions de renvoi indiquent les éléments à réexaminer, à modifier ou
 à compléter ainsi que le sens du remaniement.
+
+33
 3
+
+151.211
 
 Les interventions parlementaires ne peuvent pas être renvoyées.
 
@@ -1838,7 +1862,7 @@ ou les compléments à opérer.
 Art. 97
 Réouverture de la discussion
 1
-Tant qu’un projet n’a pas fait l’objet du vote d’ensemble ou du vote final, la ré ouverture de la discussion sur certains articles, chapitres ou parties peut être
+Tant qu’un projet n’a pas fait l’objet du vote d’ensemble ou du vote final, la réouverture de la discussion sur certains articles, chapitres ou parties peut être
 demandée par une motion d’ordre.
 2
 
@@ -1859,12 +1883,7 @@ La proposition de renoncer à la seconde lecture est mise aux voix avant la
 discussion par article.
 2
 
-Tant que le projet n’a pas fait l’objet du vote final, le Grand Conseil peut déci der le maintien de la seconde lecture.
-
-33
-
-151.211
-
+Tant que le projet n’a pas fait l’objet du vote final, le Grand Conseil peut décider le maintien de la seconde lecture.
 Art. 99
 Vote d’ensemble et vote final
 1
@@ -1879,6 +1898,10 @@ vote final. Si le Grand Conseil l’adopte, il a abouti. Si le Grand Conseil le 
 
 A l’issue de la seconde lecture, le projet législatif fait l’objet d’un vote final.
 Les conséquences juridiques sont celles au sens de l’alinéa 2.
+
+151.211
+
+34
 
 8.10 Procédure de vote
 Art. 100
@@ -1917,11 +1940,6 @@ Elimination progressive des propositions
 Si plus de deux propositions sont déposées sur une même question, elles
 sont mises aux voix successivement, deux par deux (vote préliminaire), jusqu’à
 ce qu’il n’en reste plus que deux à opposer.
-
-151.211
-
-34
-
 2
 
 La mise aux voix des propositions débute avec celles qui divergent le moins
@@ -1933,6 +1951,10 @@ principale.
 S’il est impossible d’établir un ordre précis, sont opposées successivement
 les propositions des membres du Grand Conseil, puis les propositions du
 Conseil-exécutif, puis les propositions de la minorité de la commission. La proposition qui l’a emporté est opposée à la proposition de la majorité de la commission.
+
+35
+
+151.211
 
 8.11 Vote, résultat du vote, procès-verbal des décisions
 Art. 103
@@ -1978,29 +2000,30 @@ Art. 105
 Vote par appel nominal
 1
 Lorsque le vote a lieu par appel nominal, les membres du Grand Conseil répondent dans l’ordre alphabétique par «oui», «non» ou «abstention» à la question posée.
-
-35
-
-151.211
-
 2
 
 Seules comptent les voix des membres du Grand Conseil qui ont répondu immédiatement à l’appel.
-Art. 105a * Vote à distance en situation de crise
+Art. 105a * Vote à distance en cas de crise *
 1
 Dès que le Bureau du Grand Conseil a pris la décision d’autoriser le vote à
 distance (art. 77a LGC), les Services parlementaires en informent les membres
 du Grand Conseil.
+
+151.211
+
+36
+
 2
 
-Les membres du Grand Conseil qui, en raison de la situation de crise, souhaitent voter de cette façon en informent la présidence du Grand Conseil la
-veille de la séance au plus tard.
+Les membres du Grand Conseil qui, en raison de la crise, souhaitent voter de
+cette façon en informent la présidence du Grand Conseil la veille de la séance
+au plus tard. *
 3
 
 Les suffrages communiqués à distance sont enregistrés en même temps que
 le vote au sein du Grand Conseil. Le vote n’est pas répété si un membre n’a
 pas pu, pour des raisons techniques, communiquer son suffrage.
-Art. 105b * Décision par voie de circulation en situation de crise
+Art. 105b * Décision par voie de circulation lors de crises *
 1
 Dès que le Bureau du Grand Conseil a pris la décision d’autoriser le vote par
 voie de circulation (art. 77b LGC), les Services parlementaires en informent les
@@ -2037,27 +2060,29 @@ Proclamation du résultat
 1
 Le président ou la présidente proclame le résultat du vote, qui est consigné
 au procès-verbal des décisions.
-
-151.211
-
-36
-
 Art. 108
 Procès-verbal des décisions
 1
 Le Grand Conseil tient un procès-verbal de ses décisions qui indique
 a
+b
 
 le nom du président ou de la présidente de séance, le nombre des
 membres présents et le nom des membres absents;
-b
 les objets en délibération et, le cas échéant, ceux qui ont été retirés, les
 propositions et le texte de l’affaire tel qu’adopté par le Grand Conseil;
+
+37
+
+151.211
+
 c
+
 les initiatives et interventions parlementaires déposées.
-2
 Le président ou la présidente approuve le procès-verbal des décisions qui
 peut être consulté pendant la séance plénière suivante.
+2
+
 3
 
 Les demandes de rectification du procès-verbal des décisions sont déposées
@@ -2075,26 +2100,20 @@ Les séances des organes du Grand Conseil se tiennent en principe en présence d
 Une séance d'un organe du Grand Conseil peut exceptionnellement se tenir
 sans rassemblement des membres, au sens où elle peut avoir lieu virtuellement, si les conditions suivantes sont réunies:
 a
-b
-c
-d
-e
 
 le Bureau du Grand Conseil a décidé d’admettre le principe de séances
 virtuelles des organes du Grand Conseil pour une période définie;
+b
 un organe du Grand Conseil décide à la majorité de ses membres d’opter
 pour une telle solution;
+c
 les affaires se prêtent à une prise de décision virtuelle;
+d
 le travail des membres s’effectue exclusivement avec la plateforme informatique mise à disposition par le canton;
+e
 les personnes participant à la séance garantissent que la confidentialité et
 la protection des données restent assurées même dans leur autre environnement (locaux, etc.).
-
-37
-
-151.211
-
 3
-
 Un organe du Grand Conseil peut exceptionnellement décider qu’une affaire
 fasse l’objet d’une décision par voie de circulation, si les conditions suivantes
 sont réunies:
@@ -2107,6 +2126,10 @@ l’affaire se prête à une décision par voie de circulation;
 la confidentialité et la protection des données restent garanties.
 4
 Le Bureau du Grand Conseil peut apporter des précisions à ces directives.
+
+151.211
+
+38
 
 9 Elections
 Art. 109
@@ -2151,11 +2174,6 @@ Pétitions et autres requêtes au Grand Conseil
 La Commission de justice accuse réception des pétitions et requêtes ou les
 transmet à l’autorité compétente lorsqu’elles ne ressortissent pas au Grand
 Conseil.
-
-151.211
-
-38
-
 2
 
 Les pétitions qui concernent une affaire inscrite au programme de la session
@@ -2173,11 +2191,15 @@ Réponse doit être donnée aux pétitions dans le délai d’un an.
 
 La Commission de justice informe le Grand Conseil des suites données.
 
+39
+
+151.211
+
 Art. 112
 Initiative, projet populaire
 1
 Si une initiative déposée sous la forme d’un projet rédigé de toutes pièces ou
-un projet populaire a abouti, le Grand Conseil statue sur sa validité. Si l’initia tive ou le projet populaire est validé, le Grand Conseil émet, s’il y a lieu, une recommandation d’adoption ou de rejet.
+un projet populaire a abouti, le Grand Conseil statue sur sa validité. Si l’initiative ou le projet populaire est validé, le Grand Conseil émet, s’il y a lieu, une recommandation d’adoption ou de rejet.
 Art. 113
 Initiative accompagnée d’un contre-projet
 1
@@ -2202,20 +2224,11 @@ S’il rejette l’initiative, il décide également s’il recommande au peuple
 Art. 114
 Projet alternatif
 1
-Les projets alternatifs au sens de l’article 63, alinéa 2 de la Constitution cantonale1) doivent être présentés au plus tard à la fin de la discussion par article.
+Les projets alternatifs au sens de l’article 63, alinéa 2 de la Constitution cantonale8) doivent être présentés au plus tard à la fin de la discussion par article.
 2
 
 En cas de présentation d’un projet alternatif, la discussion par article a lieu
 après la discussion par article du projet principal.
-
-1)
-
-RSB 101.1
-
-39
-
-151.211
-
 Art. 115
 Référendum des autorités
 1
@@ -2230,6 +2243,14 @@ Initiative cantonale et référendum cantonal
 1
 Le dépôt d’une initiative cantonale ou d’une demande de référendum cantonal
 ressortit au Grand Conseil.
+8)
+
+RSB 101.1
+
+151.211
+
+40
+
 2
 
 Le dépôt peut être demandé par voie de motion, d’initiative parlementaire ou
@@ -2263,10 +2284,6 @@ Celle-ci informe alors le Grand Conseil.
 Les membres du Grand Conseil sont informés régulièrement des procédures
 de consultation fédérales.
 
-151.211
-
-40
-
 11 Ressources financières du Grand Conseil
 11.1 Compétences en matière d’autorisation de dépenses
 Art. 118
@@ -2289,17 +2306,24 @@ Président ou présidente
 1
 Le président ou la présidente du Grand Conseil autorise les dépenses suivantes dans la limite du compte spécial du Grand Conseil:
 a
-b
-c
-d
 
 les dépenses nouvelles uniques comprises entre 100 000 et 500 000
 francs,
+
+41
+
+151.211
+
+b
+
 les dépenses nouvelles périodiques comprises entre 50 000 et 100 000
 francs,
 les dépenses liées uniques comprises entre 200 000 et 1 000 000 francs,
 les dépenses liées périodiques comprises entre 100 000 et 200 000
 francs.
+
+c
+d
 
 Art. 120
 Secrétaire général ou secrétaire générale du Grand Conseil
@@ -2326,11 +2350,6 @@ une comptabilité des immobilisations.
 
 La gestion du compte spécial est réglée par convention de prestations entre
 le Grand Conseil et la Chancellerie d’Etat.
-
-41
-
-151.211
-
 3
 
 La législation sur le pilotage des finances et des prestations est applicable par
@@ -2356,6 +2375,10 @@ autorisés au moment de l’adoption du rapport de gestion.
 
 Elle peut reporter une seule fois sur l’exercice suivant les crédits budgétaires
 non utilisés, selon les critères définis à l’article 56 LFP.
+
+151.211
+
+42
 
 11.3 Indemnités parlementaires
 Art. 124
@@ -2385,13 +2408,7 @@ b
 au président ou à la présidente, à raison de 10 000 francs par an,
 au premier vice-président ou à la première vice-présidente, à raison de
 5000 francs par an,
-
-151.211
-
-42
-
 c
-
 au deuxième vice-président ou à la deuxième vice-présidente, à raison de
 3500 francs par an,
 d
@@ -2418,6 +2435,11 @@ La direction du Bureau peut accorder un supplément aux membres du Grand
 Conseil qui accomplissent des tâches particulières, notamment la clarification
 d’une question ou l’étude d’un volumineux dossier. Elle en fixe le montant en
 fonction du temps investi.
+
+43
+
+151.211
+
 Art. 128
 Frais
 1
@@ -2446,11 +2468,6 @@ Art. 129
 Réexamen des indemnités
 1
 Les indemnités sont réexaminées une fois par législature.
-
-43
-
-151.211
-
 Art. 130
 Cas particuliers
 1
@@ -2479,6 +2496,10 @@ La subvention versée aux groupes chaque année comprend
 une contribution de base de 24 000 francs,
 une contribution supplémentaire de 3500 francs par membre.
 
+151.211
+
+44
+
 12 Prestations fournies au Grand Conseil
 12.1 Services parlementaires
 Art. 132
@@ -2498,15 +2519,7 @@ Les échelons sont fixés conformément à la législation sur le personnel. La
 fixation du traitement de départ et l’octroi des échelons ressortissent au secrétaire général ou à la secrétaire générale pour les membres du personnel des
 Services parlementaires. Si le montant du traitement de départ s'écarte des
 plages de valeurs fixées dans l’annexe II de l’ordonnance du 18 mai 2005 sur
-le personnel (OPers)1), l’accord de l’Office du personnel est nécessaire.
-
-1)
-
-RSB 153.011.1
-
-151.211
-
-44
+le personnel (OPers)9), l’accord de l’Office du personnel est nécessaire.
 
 12.2 Chancellerie d’Etat
 Art. 133
@@ -2536,6 +2549,15 @@ k
 assurer la gestion des locaux et le service des huissiers.
 2
 Les modalités de détail sont réglées dans une convention de prestations.
+
+9)
+
+RSB 153.011.1
+
+45
+
+151.211
+
 3
 
 Dès la communication des résultats de l’élection du Grand Conseil, la Chancellerie d’Etat procède à l’examen préalable des incompatibilités. Si nécessaire, elle propose au Conseil-exécutif de sommer la personne élue d’indiquer
@@ -2567,11 +2589,6 @@ c
 à des experts ou expertes externes.
 3
 Elle organise ses travaux en toute indépendance.
-
-45
-
-151.211
-
 Art. 135
 Objet et chronologie de l’examen
 1
@@ -2595,12 +2612,16 @@ Indemnités
 Les membres de la Commission de rédaction touchent les mêmes jetons de
 présence que les membres du Grand Conseil.
 
+151.211
+
+46
+
 13 Dispositions finales
 Art. 137
 Modification d’un acte législatif
 1
 Le décret du 1er février 2011 sur le compte spécial du Bureau cantonal pour
-la surveillance de la protection des données (DCSPD) 1) est modifié comme
+la surveillance de la protection des données (DCSPD)10) est modifié comme
 suit:
 Art. 138
 Abrogation d’actes législatifs
@@ -2615,7 +2636,7 @@ Le présent règlement entre en vigueur en même temps que la loi du 4 juin
 
 Berne, le 4 juin 2013
 
-1)
+10)
 
 RSB 620.03
 
@@ -2623,9 +2644,9 @@ Au nom du Grand Conseil,
 le président: Antener
 le chancelier: Auer
 
-151.211
+47
 
-46
+151.211
 
 Tableau des modifications par date de décision
 Décision
@@ -2645,6 +2666,14 @@ Décision
 07.03.2022
 07.03.2022
 07.03.2022
+04.09.2023
+04.09.2023
+04.09.2023
+04.09.2023
+04.09.2023
+04.09.2023
+04.09.2023
+04.09.2023
 
 Entrée en vigueur
 01.06.2014
@@ -2663,6 +2692,14 @@ Entrée en vigueur
 01.06.2022
 01.06.2022
 01.06.2022
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
 
 Elément
 
@@ -2686,6 +2723,14 @@ Art. 16 al. 1, e
 Art. 16 al. 1a
 Art. 36 al. 3a
 Art. 72 al. 5a
+Art. 24 al. 1, c3
+Art. 27 al. 4a
+Art. 33a
+Art. 33a al. 1
+Art. 36 al. 2a
+Art. 105a
+Art. 105a al. 2
+Art. 105b
 
 première version
 modifié
@@ -2703,6 +2748,14 @@ modifié
 introduit
 introduit
 introduit
+introduit
+introduit
+titre modifié
+modifié
+introduit
+titre modifié
+modifié
+titre modifié
 
 13-87
 22-042
@@ -2720,10 +2773,18 @@ introduit
 22-026
 22-026
 22-026
-
-47
+24-012
+24-012
+24-012
+24-012
+24-012
+24-012
+24-012
+24-012
 
 151.211
+
+48
 
 Tableau des modifications par disposition
 Elément
@@ -2738,11 +2799,19 @@ Art. 17 al. 1, g
 Art. 17 al. 1, h
 Art. 24 al. 1, c1
 Art. 24 al. 1, c2
+Art. 24 al. 1, c3
+Art. 27 al. 4a
 Art. 33a
+Art. 33a
+Art. 33a al. 1
 Art. 33b
+Art. 36 al. 2a
 Art. 36 al. 3a
 Art. 72 al. 5a
 Art. 105a
+Art. 105a
+Art. 105a al. 2
+Art. 105b
 Art. 105b
 Titre 8.12
 Art. 108a
@@ -2755,12 +2824,20 @@ Art. 108a
 29.11.2021
 29.11.2021
 29.11.2021
+04.09.2023
+04.09.2023
 29.11.2021
+04.09.2023
+04.09.2023
 29.11.2021
+04.09.2023
 07.03.2022
 07.03.2022
 29.11.2021
+04.09.2023
+04.09.2023
 29.11.2021
+04.09.2023
 29.11.2021
 29.11.2021
 
@@ -2773,12 +2850,20 @@ Entrée en vigueur
 01.06.2022
 01.06.2022
 01.06.2022
+01.04.2024
+01.04.2024
+01.06.2022
+01.04.2024
+01.04.2024
+01.06.2022
+01.04.2024
 01.06.2022
 01.06.2022
 01.06.2022
+01.04.2024
+01.04.2024
 01.06.2022
-01.06.2022
-01.06.2022
+01.04.2024
 01.06.2022
 01.06.2022
 
@@ -2797,9 +2882,17 @@ introduit
 introduit
 introduit
 introduit
+titre modifié
+modifié
 introduit
 introduit
 introduit
+introduit
+introduit
+titre modifié
+modifié
+introduit
+titre modifié
 introduit
 introduit
 
@@ -2811,11 +2904,19 @@ introduit
 22-042
 22-042
 22-042
+24-012
+24-012
 22-042
+24-012
+24-012
 22-042
+24-012
 22-026
 22-026
 22-042
+24-012
+24-012
 22-042
+24-012
 22-042
 22-042
