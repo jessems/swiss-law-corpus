@@ -4,8 +4,8 @@ sr: "412.101.220.99"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/41"
 title: "Ordonnance du SEFRI du 5 décembre 2008 sur la formation professionnelle initiale d'artisane du bois/artisan du bois avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/41/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-41-20180101-fr-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/41/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2009-41-20240401-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’artisane du bois/artisan du bois avec certificat fédéral de capacité (CFC)[^1]*
 
-du 5 décembre 2008 (État le 1<sup>er</sup> janvier 2018)
+du 5 décembre 2008 (État le 1<sup>er</sup> avril 2024)
 
 | 30203 | Artisane du bois CFC/Artisan du bois CFC Holzhandwerkerin EFZ/Holzhandwerker EFZ Artigiana del legno AFC/Artigiano del legno AFC |
 |---|---|
@@ -22,9 +22,9 @@ du 5 décembre 2008 (État le 1<sup>er</sup> janvier 2018)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:[^5]
+arrête:[^6]
 
 # Section 1 Objet, orientations et durée
 
@@ -98,7 +98,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 7[^6]
+###### Art. 7[^7]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -106,7 +106,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^8], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -116,7 +116,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 <sup>1</sup> La formation à la pratique professionnelle s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 4 jours par semaine.
 
-- [tab] <sup>2</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 1440 périodes d’enseignement. Parmi celles-ci, 160 périodes sont consacrées à l’enseignement du sport.
+<sup>2</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 1440 périodes d’enseignement. Parmi celles-ci, 160 périodes sont consacrées à l’enseignement du sport.
 
 <sup>3</sup> Les cours interentreprises comprennent au total 22 jours de cours au minimum et 26 au maximum, à raison de 8 heures de cours par jour. Durant le dernier semestre de la formation professionnelle initiale, aucun cours interentreprises n’a lieu.
 
@@ -156,7 +156,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -230,7 +230,7 @@ L’examen final porte sur les domaines de qualification ci-après selon les mod
 
 - a. travail pratique d’une durée de 20 à 24 heures. La personne en formation doit montrer, dans le cadre d’un travail pratique prescrit ou effectué dans un contexte donné, qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 4 heures. La personne en formation subit un examen écrit et un examen oral. L’examen oral se déroule sous la forme d’un entretien professionnel et dure 1 heure au maximum. Le dossier de formation sert de base à l’entretien professionnel; les participants à l’entretien disposent de ce dossier;
-- c. culture générale. L’examen final est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- c. culture générale. L’examen final est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 ###### Art. 19 Conditions de réussite, calcul et pondération des notes
 
@@ -305,7 +305,7 @@ La Commission suisse pour le développement professionnel et la qualité de la f
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^9]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^11]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -322,9 +322,9 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 1<sup>er</sup> décembre 1997 concernant l’apprentissage et l’examen de fin d’apprentissage de tourneur sur bois[^10];
-- b. le programme d’enseignement professionnel du 1<sup>er</sup> décembre 1997 pour les tourneurs sur bois[^11];
-- c. les règlements du 31 janvier 1952 concernant l’apprentissage et les exigences minimums de l’examen de fin d’apprentissage de la profession de boisselier[^12].
+- a. le règlement du 1<sup>er</sup> décembre 1997 concernant l’apprentissage et l’examen de fin d’apprentissage de tourneur sur bois[^12];
+- b. le programme d’enseignement professionnel du 1<sup>er</sup> décembre 1997 pour les tourneurs sur bois[^13];
+- c. les règlements du 31 janvier 1952 concernant l’apprentissage et les exigences minimums de l’examen de fin d’apprentissage de la profession de boisselier[^14].
 
 <sup>2</sup> L’approbation du règlement du 2 juin 1995 concernant les cours d’introduction pour les tourneurs sur bois est révoquée.
 
@@ -345,12 +345,14 @@ Sont abrogés:
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 69 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Nouvelle teneur selon le ch. II 69 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^7]: RS 412.101.241
-[^8]: RS 412.101.241
-[^9]: RS 172.31
-[^10]: FF 1998 III 2350
-[^11]: FF 1998 III 2350
-[^12]: FF 1952 I 597–603
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 69 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Nouvelle teneur selon le ch. II 69 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^9]: RS 412.101.241
+[^10]: RS 412.101.241
+[^11]: RS 172.31
+[^12]: FF 1998 III 2350
+[^13]: FF 1998 III 2350
+[^14]: FF 1952 I 597–603
