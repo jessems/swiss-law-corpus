@@ -4,8 +4,8 @@ sr: "412.101.221.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/810"
 title: "Ordonnance du SEFRI du 20 septembre 2011 sur la formation professionnelle initiale de peintre en décors de théâtre avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/810/20230801/fr/xml/fedlex-data-admin-ch-eli-cc-2011-810-20230801-fr-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/810/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2011-810-20240401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,14 +13,14 @@ format: "akn"
 
 Ordonnance du SEFRI<sup>[^1]</sup><br>sur la formation professionnelle initiale <br>de peintre en décors de théâtre <br>avec certificat fédéral de capacité (CFC)[^2]*
 
-du 20 septembre 2011 (État le 1<sup>er</sup> août 2023)
+du 20 septembre 2011 (État le 1<sup>er</sup> avril 2024)
 
 | 53107 | Peintre en décors de théâtre CFC Theatermalerin EFZ/Theatermaler EFZ Pittrice di scenari AFC/Pittore di scenari AFC |
 |---|---|
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 <br>sur la formation professionnelle[^3],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 <br>sur la formation professionnelle (OFPr)[^4],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 <br>sur la protection des jeunes travailleurs (OLT 5)[^5],[^6]
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^3],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^4],<br>vu l’art. 4*a*, al. 1[^5], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^6],[^7]
 
 arrête:
 
@@ -74,7 +74,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
   - 7. garantir la sécurité au travail et la protection de la santé,
   - 8. garantir la protection de l’environnement.
 
-# Section 3[^7] Sécurité au travail, protection de la santé, protection de l’environnement et développement durable
+# Section 3[^8] Sécurité au travail, protection de la santé, protection de l’environnement et développement durable
 
 ###### Art. 5
 
@@ -84,7 +84,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>3</sup> Les aspects liés au développement durable spécifiques à la profession sont transmis dans tous les lieux de formation.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe 2 du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^9], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe 2 du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe 2 du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -96,7 +96,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>2</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 1620 périodes d’enseignement. Parmi celles-ci, 180 périodes sont consacrées à l’enseignement du sport.
 
-<sup>3</sup> Les cours interentreprises comprennent au total 37 jours de cours, à raison de 8 heures de cours par jour. Durant le dernier semestre de la formation professionnelle initiale, aucun cours interentreprises n’a lieu.[^8]
+<sup>3</sup> Les cours interentreprises comprennent au total 37 jours de cours, à raison de 8 heures de cours par jour. Durant le dernier semestre de la formation professionnelle initiale, aucun cours interentreprises n’a lieu.[^10]
 
 ###### Art. 7 Langue d’enseignement
 
@@ -110,7 +110,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 ###### Art. 8 Plan de formation
 
-<sup>1</sup> Un plan de formation[^9] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.[^10]
+<sup>1</sup> Un plan de formation[^11] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.[^12]
 
 <sup>2</sup>
 
@@ -133,9 +133,9 @@ En outre, le plan de formation fixe:
 
 ###### Art. 9 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
 
-# Section 6[^12] Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
+# Section 6[^14] Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
 ###### Art. 10 Exigences posées aux formateurs
 
@@ -158,15 +158,15 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:
 
 <sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation, rapport de formation et dossier des prestations[^13]
+# Section 7 Dossier de formation, rapport de formation et dossier des prestations[^15]
 
-###### Art. 12[^14] Dossier de formation
+###### Art. 12[^16] Dossier de formation
 
 <sup>1</sup> Pendant la formation à la pratique professionnelle, la personne en formation tient un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants concernant les compétences opérationnelles à acquérir.
 
 <sup>2</sup> Au moins une fois par semestre, le formateur contrôle et signe le dossier de formation et en discute avec la personne en formation.
 
-###### Art. 12a[^15] Rapport de formation
+###### Art. 12a[^17] Rapport de formation
 
 <sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport de formation attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations fournies durant la formation à la pratique professionnelle, à l’école professionnelle et durant les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
@@ -176,7 +176,7 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:
 
 <sup>4</sup> Si les objectifs ne sont pas atteints malgré les mesures prises ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
-###### Art. 13 Dossier des prestations fournies dans la formation scolaire et dans la formation initiale en école[^16]
+###### Art. 13 Dossier des prestations fournies dans la formation scolaire et dans la formation initiale en école[^18]
 
 Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
@@ -198,7 +198,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
 
-###### Art. 16 Etendue et organisation de la procédure de qualification <br>avec examen final
+###### Art. 16 Étendue et organisation de la procédure de qualification <br>avec examen final
 
 <sup>1</sup>
 
@@ -206,7 +206,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 36 à 40 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 2 heures et demie à 3 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit et un examen oral. L’examen oral dure 1 heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^17].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^19].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -265,7 +265,7 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 - a. la note globale;
 - b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 19, al. 1, la note d’expérience.
 
-# Section 10[^18] Commission suisse pour le développement de la profession et la qualité de la formation des peintres en décors de théâtre CFC
+# Section 10[^20] Commission suisse pour le développement de la profession et la qualité de la formation des peintres en décors de théâtre CFC
 
 ###### Art. 21
 
@@ -301,8 +301,8 @@ Elle est notamment chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 26 avril 1993 concernant l’apprentissage et l’examen de fin d’apprentissage de peintre en décors de théâtre[^19];
-- b. le programme d’enseignement professionnel du 26 avril 1993 pour les peintres en décors de théâtre[^20].
+- a. le règlement du 26 avril 1993 concernant l’apprentissage et l’examen de fin d’apprentissage de peintre en décors de théâtre[^21];
+- b. le programme d’enseignement professionnel du 26 avril 1993 pour les peintres en décors de théâtre[^22].
 
 ###### Art. 23 Dispositions transitoires
 
@@ -310,7 +310,7 @@ Sont abrogés:
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2017 l’examen de fin d’apprentissage de peintre en décors de théâtre verront leurs prestations appréciées selon l’ancien droit.
 
-###### Art. 23a[^21] Disposition transitoire concernant la modification du 7 juin 2023
+###### Art. 23a[^23] Disposition transitoire concernant la modification du 7 juin 2023
 
 Pour les personnes qui ont commencé leur formation de peintre en décors de théâtre CFC avant l’entrée en vigueur de la modification du 7 juin 2023, les dispositions relatives aux cours interentreprises de l’ancien droit sont applicables.
 
@@ -324,20 +324,22 @@ Pour les personnes qui ont commencé leur formation de peintre en décors de th�
 [^2]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^3]: RS 412.10
 [^4]: RS 412.101
-[^5]: RS 822.115
-[^6]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^6]: RS 822.115
 [^7]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
 [^8]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
-[^9]: Le plan de formation du 7 juin 2023 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
-[^11]: RS 412.101.241
+[^11]: Le plan de formation du 7 juin 2023 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
 [^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
-[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^13]: RS 412.101.241
 [^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
-[^15]: Introduit par le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
 [^16]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
-[^17]: RS 412.101.241
+[^17]: Introduit par le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
 [^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
-[^19]: FF 1993 II 642
-[^20]: FF 1993 II 642
-[^21]: Introduit par le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^19]: RS 412.101.241
+[^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).
+[^21]: FF 1993 II 642
+[^22]: FF 1993 II 642
+[^23]: Introduit par le ch. I de l’O du SEFRI du 7 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 339).

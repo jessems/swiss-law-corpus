@@ -4,8 +4,8 @@ sr: "412.101.221.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/810"
 title: "Ordinanza della SEFRI del 20 settembre 2011 sulla formazione professionale di base Pittrice di scenari/Pittore di scenari con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/810/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2011-810-20230801-it-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/810/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2011-810-20240401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,14 +13,14 @@ format: "akn"
 
 Ordinanza della SEFRI<sup>[^1]</sup> <br>sulla formazione professionale di base <br>Pittrice di scenari/Pittore di scenari <br>con attestato federale di capacità (AFC)
 
-del 20 settembre 2011 (Stato 1° agosto 2023)
+del 20 settembre 2011 (Stato 1° aprile 2024)
 
 | 53107 | Pittrice di scenari AFC/Pittore di scenari AFC Theatermalerin EFZ/Theatermaler EFZ Peintre en décors de théâtre CFC |
 |---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^2] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] <br>sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^4] <br>sulla protezione dei giovani lavoratori (OLL 5),[^5]
+visto l’articolo 19 della legge del 13 dicembre 2002[^2] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione professionale (OFPr);<br>visto l’articolo 4*a* capoverso 1[^4] dell’ordinanza del 28 settembre 2007[^5] <br>sulla protezione dei giovani lavoratori (OLL 5),[^6]
 
 ordina:
 
@@ -74,7 +74,7 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
   - 7. garantire la sicurezza sul lavoro e la protezione della salute,
   - 8. garantire la protezione dell’ambiente.
 
-# Sezione 3:[^6] Sicurezza sul lavoro, protezione della salute, protezione dell’ambiente e sviluppo sostenibile
+# Sezione 3:[^7] Sicurezza sul lavoro, protezione della salute, protezione dell’ambiente e sviluppo sostenibile
 
 ###### Art. 5
 
@@ -84,7 +84,7 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
 
 <sup>3</sup> Gli aspetti specifici della professione inerenti allo sviluppo sostenibile sono trasmessi in tutti i luoghi di formazione.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate nell’allegato 2 del piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^8] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate nell’allegato 2 del piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo; tali precauzioni particolari sono fissate nell’allegato 2 del piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -96,7 +96,7 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
 
 <sup>2</sup> L’insegnamento scolastico obbligatorio comprende 1620 lezioni. Di queste, 180 sono dedicate all’insegnamento dello sport.
 
-<sup>3</sup> I corsi interaziendali hanno una durata complessiva di 37 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.[^7]
+<sup>3</sup> I corsi interaziendali hanno una durata complessiva di 37 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.[^9]
 
 ###### Art. 7 Lingua d’insegnamento
 
@@ -110,7 +110,7 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
 
 ###### Art. 8 Piano di formazione
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione<sup>[^8]</sup> della competente organizzazione del mondo del lavoro.[^9]
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione<sup>[^10]</sup> della competente organizzazione del mondo del lavoro.[^11]
 
 <sup>2</sup>
 
@@ -133,9 +133,9 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 9 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^12] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
-# Sezione 6:[^11] Requisiti professionali per i formatori e numero massimo di persone in formazione in azienda
+# Sezione 6:[^13] Requisiti professionali per i formatori e numero massimo di persone in formazione in azienda
 
 ###### Art. 10 Requisiti professionali richiesti ai formatori
 
@@ -158,15 +158,15 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare un numero maggiore di persone in formazione nelle aziende che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
 
-# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^12]
+# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^14]
 
-###### Art. 12[^13] Documentazione dell’apprendimento
+###### Art. 12[^15] Documentazione dell’apprendimento
 
 <sup>1</sup> Nel corso della formazione professionale pratica la persona in formazione tiene una documentazione dell’apprendimento in cui annota regolarmente i principali lavori eseguiti in relazione alle competenze operative da acquisire.
 
 <sup>2</sup> Almeno una volta al semestre il formatore controlla e firma la documentazione dell’apprendimento e la discute con la persona in formazione.
 
-###### Art. 12a[^14] Rapporto di formazione
+###### Art. 12a[^16] Rapporto di formazione
 
 <sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. A tal fine si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
 
@@ -176,7 +176,7 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 <sup>4</sup> Se nonostante le misure concordate gli obiettivi non sono raggiunti o se è a rischio il buon esito della formazione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
 
-###### Art. 13 Documentazione delle prestazioni nella formazione scolastica e formazione di base organizzata dalla scuola[^15]
+###### Art. 13 Documentazione delle prestazioni nella formazione scolastica e formazione di base organizzata dalla scuola[^17]
 
 Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
 
@@ -205,7 +205,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata da 36 a 40 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata da due e mezzo a tre ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto e orale. L’esame orale dura al massimo un’ora.
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^16] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^18] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -264,7 +264,7 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 - a. la nota complessiva;
 - b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 19 capoverso 1, la nota relativa all’insegnamento professionale.
 
-# Sezione 10:[^17] Commissione svizzera per lo sviluppo professionale e la qualità della formazione dei pittori di scenari AFC
+# Sezione 10:[^19] Commissione svizzera per lo sviluppo professionale e la qualità della formazione dei pittori di scenari AFC
 
 ###### Art. 21
 
@@ -300,8 +300,8 @@ Essa svolge in particolare i compiti seguenti:
 
 Sono abrogati:
 
-- a. il regolamento del 26 aprile 1993[^18] concernente il tirocinio e l’esame finale di tirocinio – pittore di scenari;
-- b. il programma del 26 aprile 1993[^19] d’insegnamento professionale – pittore di scenari.
+- a. il regolamento del 26 aprile 1993[^20] concernente il tirocinio e l’esame finale di tirocinio – pittore di scenari;
+- b. il programma del 26 aprile 1993[^21] d’insegnamento professionale – pittore di scenari.
 
 ###### Art. 23 Disposizioni transitorie
 
@@ -309,7 +309,7 @@ Sono abrogati:
 
 <sup>2</sup> Chi ripete l’esame finale di tirocinio per pittori di scenari entro il 31 dicembre 2017 viene valutato, su richiesta, in base al diritto anteriore.
 
-###### Art. 23a[^20] Disposizione transitoria relativa alla modifica del 7 giugno 2023
+###### Art. 23a[^22] Disposizione transitoria relativa alla modifica del 7 giugno 2023
 
 Per le persone che hanno iniziato la formazione di pittore di scenari AFC prima dell’entrata in vigore della modifica del 7 giugno 2023 si applicano le disposizioni relative ai corsi interaziendali secondo il diritto anteriore.
 
@@ -322,20 +322,22 @@ Per le persone che hanno iniziato la formazione di pittore di scenari AFC prima 
 [^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nuovo testo giuta il n. I dell’O della SEFRI del 7 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 339).
+[^4]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^5]: RS 822.115
 [^6]: Nuovo testo giuta il n. I dell’O della SEFRI del 7 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 339).
 [^7]: Nuovo testo giuta il n. I dell’O della SEFRI del 7 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 339).
-[^8]: Il piano del 7 giu. 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^8]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^9]: Nuovo testo giuta il n. I dell’O della SEFRI del 7 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 339).
-[^10]: RS 412.101.241
+[^10]: Il piano del 7 giu. 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
 [^11]: Nuovo testo giuta il n. I dell’O della SEFRI del 7 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 339).
-[^12]: Nuovo testo giuta il n. I dell’O della SEFRI del 7 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 339).
+[^12]: RS 412.101.241
 [^13]: Nuovo testo giuta il n. I dell’O della SEFRI del 7 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 339).
-[^14]: Introdotto dal n. I dell’O della SEFRI del 7 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 339).
+[^14]: Nuovo testo giuta il n. I dell’O della SEFRI del 7 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 339).
 [^15]: Nuovo testo giuta il n. I dell’O della SEFRI del 7 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 339).
-[^16]: RS 412.101.241
+[^16]: Introdotto dal n. I dell’O della SEFRI del 7 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 339).
 [^17]: Nuovo testo giuta il n. I dell’O della SEFRI del 7 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 339).
-[^18]: FF 1993 II 579
-[^19]: FF 1993 II 579
-[^20]: Introdotto dal n. I dell’O della SEFRI del 7 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 339).
+[^18]: RS 412.101.241
+[^19]: Nuovo testo giuta il n. I dell’O della SEFRI del 7 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 339).
+[^20]: FF 1993 II 579
+[^21]: FF 1993 II 579
+[^22]: Introdotto dal n. I dell’O della SEFRI del 7 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 339).
