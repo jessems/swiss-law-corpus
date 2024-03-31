@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/238190/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/238782/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17040"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 143.11
 
 Personalverordnung
-vom 13. Dezember 2011 (Stand 1. Januar 2024)
+vom 13. Dezember 2011 (Stand 1. April 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -4207,6 +4207,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 3
 Anhang 4
 Anhang 5
@@ -4241,6 +4242,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4311,6 +4313,7 @@ Vollzugsbeginn
 2019-061
 2020-110
 2023-032
+2024-005
 2014-059
 2022-033
 2023-032
@@ -4340,6 +4343,7 @@ Vollzugsbeginn
 10.09.2019
 15.12.2020
 02.05.2023
+13.02.2024
 07.10.2014
 24.05.2022
 02.05.2023
@@ -4369,6 +4373,7 @@ Vollzugsbeginn
 01.01.2020
 01.01.2021
 01.01.2024
+01.04.2024
 01.01.2015
 01.09.2020
 01.01.2024
@@ -5313,6 +5318,7 @@ Erlassdatum
 30.05.2023
 30.05.2023
 30.05.2023
+13.02.2024
 
 64
 
@@ -5355,6 +5361,7 @@ Vollzugsbeginn
 01.07.2023
 01.07.2023
 01.07.2023
+01.04.2024
 
 Bestimmung
 Art. 66a, Abs. 3
@@ -5395,6 +5402,7 @@ Art. 116, Abs. 1, c)
 Art. 116, Abs. 1, d)
 Art. 117, Abs. 1, d)
 Art. 127, Abs. 2
+Anhang 1
 
 Änderungstyp
 eingefügt
@@ -5435,6 +5443,7 @@ aufgehoben
 geändert
 geändert
 geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2022-033
@@ -5475,10 +5484,11 @@ nGS-Fundstelle
 2023-040
 2023-040
 2023-040
+2024-005
 
 143.11
 Anhang 1: Referenzfunktionen (Art. 73b)
-A Verwaltung1
+A Verwaltung und Justiz1, 2
 1. Allgemeine Verwaltungsfunktionen
 Bezeichnung
 
@@ -5490,7 +5500,7 @@ breite
 Administrative Mitarbeit 1
 Administrative Mitarbeit 2
 Administrative Mitarbeit 3
-Administrative Mitarbeit 4
+Administrative Mitarbeit 42
 Administrative Sachbearbeitung 1
 Administrative Sachbearbeitung 2
 Administrative Sachbearbeitung 3
@@ -5511,8 +5521,6 @@ Leitung Fachbereich 3
 Leitung Fachbereich 4
 Leitung Fachbereich 5
 Leitung Amt 1
-Generalsekretär/in
-Vorsitz/Mitglied Geschäftsleitung 12
 
 AMA1
 AMA2
@@ -5538,13 +5546,11 @@ LFB3
 LFB4
 LFB5
 LAM1
-LGS1
-VMG1
 
 1 bis 3
 4 bis 8
 6 bis 10
-8 bis 13
+8 bis 14
 10 bis 16
 12 bis 18
 15 bis 21
@@ -5565,17 +5571,30 @@ VMG1
 26 bis 31
 28 bis 33
 28 bis 37
-31 bis 37
-28 bis 37
 
 1
 2
 
 Fassung gemäss III. Nachtrag vom 4. Juli 2017, nGS 2017-055.
-Geändert durch XI. Nachtrag vom 15. Dezember 2020, nGS 2020-110.
+Geändert durch XVII. Nachtrag vom 13. Februar 2024, nGS 2024-005.
 
 143.11
-2. Handwerk, Technik und Betrieb
+Bezeichnung
+
+Abkürzung
+
+Lohnband­
+breite
+
+Generalsekretär/in
+Vorsitz/Mitglied Geschäftsleitung 13
+
+LGS1
+VMG1
+
+31 bis 37
+28 bis 37
+
 Bezeichnung
 
 Abkürzung
@@ -5631,15 +5650,11 @@ breite
 
 Mitarbeit Betreuung 1
 Mitarbeit Betreuung 2
-Betreuung und Soziales 13
-Betreuung und Soziales 23
+Betreuung und Soziales 14
+Betreuung und Soziales 24
 Betreuung und Soziales 3
 Betreuung und Soziales 4
 Betreuung und Soziales 5
-Leitung Betreuung und Soziales 1
-Leitung Betreuung und Soziales 2
-Leitung Betreuung und Soziales 3
-Leitung Betreuung und Soziales 4
 
 MAB1
 MAB2
@@ -5648,31 +5663,48 @@ BUS2
 BUS3
 BUS4
 BUS5
+
+6 bis 10
+8 bis 13
+10 bis 16
+12 bis 18
+14 bis 19
+16 bis 21
+18 bis 23
+
+2. Handwerk, Technik und Betrieb
+
+3. Betreuung und Soziales
+
+3
+4
+
+Geändert durch XI. Nachtrag vom 15. Dezember 2020, nGS 2020-110.
+Geändert durch XVII. Nachtrag vom 13. Februar 2024, nGS 2024-005.
+
+143.11
+Bezeichnung
+
+Abkürzung
+
+Lohnband­
+breite
+
+Leitung Betreuung und Soziales 1
+Leitung Betreuung und Soziales 2
+Leitung Betreuung und Soziales 3
+Leitung Betreuung und Soziales 4
+
 LBS1
 LBS2
 LBS3
 LBS4
 
-6 bis 10
-8 bis 13
-10 bis 15
-12 bis 17
-14 bis 19
-16 bis 21
-18 bis 23
 16 bis 21
 18 bis 23
 20 bis 25
 22 bis 27
 
-3. Betreuung und Soziales
-
-3
-
-Geändert durch VII. Nachtrag vom 10. September 2019, nGS 2019-061.
-
-143.11
-4. Polizei
 Bezeichnung
 
 Abkürzung
@@ -5686,6 +5718,7 @@ Allgemeine Polizeiarbeit 3
 Spezialisierte Polizeiarbeit 1
 Spezialisierte Polizeiarbeit 2
 Spezialisierte Polizeiarbeit 3
+Spezialisierte Polizeiarbeit 45
 Leitung Polizei 1
 Leitung Polizei 2
 Leitung Polizei 3
@@ -5700,6 +5733,7 @@ APO3
 SPO1
 SPO2
 SPO3
+SPO4
 LPO1
 LPO2
 LPO3
@@ -5714,6 +5748,7 @@ LPO7
 18 bis 22
 19 bis 23
 21 bis 25
+23 bis 27
 18 bis 23
 20 bis 25
 22 bis 27
@@ -5721,6 +5756,16 @@ LPO7
 26 bis 31
 28 bis 33
 30 bis 34
+
+4. Polizei
+
+5
+
+Eingefügt durch XVII. Nachtrag vom 13. Februar 2024, nGS 2024-005.
+
+143.11
+5. Rechtspflege
+Bezeichnung
 
 Abkürzung
 
@@ -5749,23 +5794,6 @@ LSJ3
 30 bis 35
 32 bis 37
 
-5. Rechtspflege
-Bezeichnung
-
-Sachbearbeiter/-in mit staats- oder
-jugendanwaltlichen Befugnissen 1
-Staatsanwältin / Staatsanwalt 1
-Jugendanwältin / Jugendanwalt 1
-Staatsanwältin / Staatsanwalt 2
-Jugendanwältin / Jugendanwalt 2
-Stv. leitende Staats- oder Jugendanwältin
-Stv. leitender Staats- oder Jugendanwalt
-Leitende Staats- oder Jugendanwältin
-Leitender Staats- oder Jugendanwalt
-Erste Staatsanwältin / Erster Staatsanwalt
-
-143.11
-6. Justiz
 Bezeichnung
 
 Abkürzung
@@ -5775,11 +5803,11 @@ breite
 
 Gerichtsschreiber/in 1
 Gerichtsschreiber/in 2
-…4
-…4
-…4
-…4
-…4
+…6
+…6
+…6
+…6
+…6
 
 GES1
 GES2
@@ -5797,6 +5825,26 @@ GES2
 … … …
 … … …
 
+Sachbearbeiter/-in mit staats- oder
+jugendanwaltlichen Befugnissen 1
+Staatsanwältin / Staatsanwalt 1
+Jugendanwältin / Jugendanwalt 1
+Staatsanwältin / Staatsanwalt 2
+Jugendanwältin / Jugendanwalt 2
+Stv. leitende Staats- oder Jugendanwältin
+Stv. leitender Staats- oder Jugendanwalt
+Leitende Staats- oder Jugendanwältin
+Leitender Staats- oder Jugendanwalt
+Erste Staatsanwältin / Erster Staatsanwalt
+6. Justiz
+
+6
+
+Aufgehoben durch VII. Nachtrag vom 10. September 2019, nGS 2019-061.
+
+143.11
+B Gesundheit 7
+1. Pflege und Betreuung
 Bezeichnung
 
 Abkürzung
@@ -5807,71 +5855,40 @@ breite
 Pflege- und Betreuungsassistenz 1
 Pflege- und Betreuungsassistenz 2
 Lagerungspflege 1
-Lagerungspflege 2
+…8
 Fachperson Pflege und Betreuung 1
 Fachperson Pflege und Betreuung 2
 Dipl. Pflegefachperson 1
 Dipl. Pflegefachperson 2
 Dipl. Pflegefachperson 3
-Dipl. Fachperson Operationstechnik 1
-Dipl. Fachperson Operationstechnik 2
-Entbindung 1
-Pflegeexpertin/experte 1
-Pflegeexpertin/experte 2
-Pflegeexpertin/experte 3
-Ausbildung in der Pflege 1
 
 PBA1
 PBA2
 OPL1
-OPL2
+
+6 bis 10
+8 bis 12
+10 bis 16
+
 FPB1
 FPB2
 DPF1
 DPF2
 DPF3
-TOA1
-TOA2
-ENT1
-PEX1
-PEX2
-PEX3
-AUS1
 
-6 bis 10
-8 bis 12
-10 bis 16
-15 bis 21
 10 bis 16
 12 bis 18
 14 bis 20
 15 bis 21
 16 bis 22
-13 bis 18
-15 bis 20
-15 bis 20
-16 bis 22
-18 bis 23
-20 bis 25
-16 bis 22
 
-B Bereich Gesundheit5
-1. Pflege und Betreuung
-
-4
-5
-
-Aufgehoben durch VII. Nachtrag vom 10. September 2019, nGS 2019-061.
-Geändert durch XV. Nachtrag vom 2. Mai 2023, nGS 2023-032.
-
-143.11
-Bezeichnung
-
-Abkürzung
-
-Lohnband­
-breite
-
+Dipl. Fachperson Operationstechnik 17
+Dipl. Fachperson Operationstechnik 2 7
+Entbindung 1
+Pflegeexpertin/experte 1
+Pflegeexpertin/experte 2
+Pflegeexpertin/experte 3
+Ausbildung in der Pflege 1
 Ausbildung in der Pflege 2
 Ausbildung in der Pflege 3
 Leitung Pflege und Betreuung 1
@@ -5881,6 +5898,13 @@ Leitung Pflege und Betreuung 4
 Leitung Pflege und Betreuung 5
 Leitung Pflege und Betreuung 6
 
+OT1
+OT2
+ENT1
+PEX1
+PEX2
+PEX3
+AUS1
 AUS2
 AUS3
 LPB1
@@ -5890,6 +5914,13 @@ LPB4
 LPB5
 LPB6
 
+14 bis 20
+15 bis 21
+15 bis 20
+16 bis 22
+18 bis 23
+20 bis 25
+16 bis 22
 18 bis 23
 20 bis 25
 16 bis 22
@@ -5899,6 +5930,14 @@ LPB6
 24 bis 29
 26 bis 31
 
+7
+8
+
+Geändert durch XVII. Nachtrag vom 13. Februar 2024, nGS 2024-005.
+Aufgehoben durch XVII. Nachtrag vom 13. Februar 2024, nGS 2024-005.
+
+143.11
+2. Therapie
 Bezeichnung
 
 Abkürzung
@@ -5942,18 +5981,6 @@ LTH3
 18 bis 22
 20 bis 25
 
-Bezeichnung
-
-Abkürzung
-
-Lohnband­
-breite
-
-Assistenzpsychologie
-Fachpsychologie
-Leitung Psychologie 1
-Leitung Psychologie 2
-
 PSY1
 PSY2
 LPS1
@@ -5964,12 +5991,6 @@ LPS2
 27 bis 30
 28 bis 31
 
-2. Therapie
-
-3. Psychologie
-
-143.11
-4. Ärztinnen/Ärzte
 Bezeichnung
 
 Abkürzung
@@ -5982,10 +6003,10 @@ Fachärztin / Facharzt
 Spitalfachärztin / Spitalfacharzt
 Oberärztin / Oberarzt i.V.
 Oberärztin / Oberarzt
-Akademikerin / Akademiker in Ausbildung zu FAMH
-ZLM6
-Spezialistin / Spezialist Labormedizin FAMH ZLM 16
-Spezialistin / Spezialist Labormedizin FAMH ZLM 26
+Akademikerin / Akademiker in Ausbildung zu
+FAMH ZLM6
+Spezialistin / Spezialist Labormedizin FAMH ZLM 19
+Spezialistin / Spezialist Labormedizin FAMH ZLM 29
 
 ASS1
 FMH1
@@ -6007,6 +6028,19 @@ LMZ2
 23 bis 28
 29 bis 31
 
+3. Psychologie
+Assistenzpsychologie
+Fachpsychologie
+Leitung Psychologie 1
+Leitung Psychologie 2
+4. Ärztinnen/Ärzte
+
+9
+
+Eingefügt durch XV. Nachtrag vom 2. Mai 2023, nGS 2023-032.
+
+143.11
+5. Medizintechnik
 Bezeichnung
 
 Abkürzung
@@ -6014,21 +6048,27 @@ Abkürzung
 Lohnband­
 breite
 
-Technische Sterilisationsassistenz 1
-Technische Sterilisationsassistenz 2
-Leitung techn. Sterilisationsassistenz 1
+Technische Sterilisationsassistenz 110
+Technische Sterilisationsassistenz 2 10
+Leitung techn. Sterilisationsassistenz 110
 Mitarbeit Medizintechnik 1
 Mitarbeit Medizintechnik 2
 Mitarbeit Medizintechnik 3
 Mitarbeit Medizintechnik 4
 Mitarbeit Medizintechnik 5
+Medizinproduktetechnologie 111
 Dipl. Orthoptik 1
+Dipl. Orthoptik 211
 Dipl. Medizin-technische Radiologie 1
 Dipl. Medizin-technische Radiologie 2
 Dipl. Biomedizinische Analytik 1
 Dipl. Biomedizinische Analytik 2
 Ausbildung MTR / BMA 1
 Ausbildung MTR / BMA 2
+Leitung Medizintechnik 110
+Leitung Medizintechnik 2
+Leitung Medizintechnik 3
+Leitung Medizintechnik 4
 
 TSA1
 TSA2
@@ -6038,48 +6078,38 @@ MMT2
 MMT3
 MMT4
 MMT5
+MPT1
 ORT1
+ORT2
 MTR1
 MTR2
 BMA1
 BMA2
 AMB1
 AMB2
+LMT1
+LMT2
+LMT3
+LMT4
 
-6 bis 10
-8 bis 12
-10 bis 14
+6 bis 12
+8 bis 14
+10 bis 16
 6 bis 10
 8 bis 12
 10 bis 15
 11 bis 16
 13 bis 18
+10 bis 16
 13 bis 18
+16 bis 21
 13 bis 18
 15 bis 20
 13 bis 18
 15 bis 20
 15 bis 20
 17 bis 22
-
-5. Medizintechnik
-
-6
-
-Eingefügt durch XV. Nachtrag vom 2. Mai 2023, nGS 2023-032.
-
-143.11
-Leitung Medizintechnik 1
-Leitung Medizintechnik 2
-Leitung Medizintechnik 3
-Leitung Medizintechnik 4
-
-LMT1
-LMT2
-LMT3
-LMT4
-
-10 bis 14
+12 bis 16
 16 bis 20
 18 bis 22
 20 bis 24
@@ -6093,7 +6123,32 @@ breite
 
 Rettungssanität 1
 Rettungssanität 2
-Rettungssanität 3
+Rettungssanität 310
+
+RET1
+RET2
+RET3
+
+10 bis 16
+13 bis 18
+15 bis 21
+
+6. Diverse Funktionen (Gesundheit)
+
+10
+11
+
+Geändert durch XVII. Nachtrag vom 13. Februar 2024, nGS 2024-005.
+Eingefügt durch XVII. Nachtrag vom 13. Februar 2024, nGS 2024-005.
+
+143.11
+Bezeichnung
+
+Abkürzung
+
+Lohnband­
+breite
+
 Zahnärztin / Zahnarzt 1
 Zahnärztin / Zahnarzt 2
 Zahnärztin / Zahnarzt 3
@@ -6106,13 +6161,11 @@ Medizin Naturwissenschaft 3
 Fachspezialist/in Pflegeinformatik 1
 Fachspezialist/in Pflegeinformatik 2
 Fachspezialist/in Pflegeinformatik 3
-Betten- und OP-Disposition
+Betten- und OP-Disposition 112
+Betten- und OP-Disposition 213
 Study Nurse 1
 Study Nurse 2
 
-RET1
-RET2
-RET3
 ZAH1
 ZAH2
 ZAH3
@@ -6126,12 +6179,10 @@ PIN1
 PIN2
 PIN3
 BOD1
+BOD2
 SNU1
 SNU2
 
-10 bis 16
-13 bis 18
-15 bis 20
 20 bis 24
 24 bis 28
 29 bis 31
@@ -6145,10 +6196,15 @@ SNU2
 18 bis 23
 20 bis 25
 12 bis 18
+14 bis 20
 12 bis 18
 15 bis 21
 
-6. Diverse Funktionen (Gesundheit)
+12
+13
+
+Geändert durch XVII. Nachtrag vom 13. Februar 2024, nGS 2024-005.
+Eingefügt durch XVII. Nachtrag vom 13. Februar 2024, nGS 2024-005.
 
 143.11
 Anhang 2: Stundenlohn (Art. 78)
