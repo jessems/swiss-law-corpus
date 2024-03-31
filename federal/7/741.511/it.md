@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordinanza del 19 giugno 1995 concernente l'approvazione del tipo di veicoli stradali (OATV)"
 short: "OATV"
 lang: "it"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20220401/it/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20220401-it-xml-13.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20240401/it/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20240401-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’approvazione del tipo <br>di veicoli stradali
 
 (OATV)
 
-del 19 giugno 1995 (Stato 1° aprile 2022)
+del 19 giugno 1995 (Stato 1° aprile 2024)
 
 Il Consiglio federale svizzero,
 
@@ -463,12 +463,14 @@ Sottostanno all’approvazione del tipo i veicoli e oggetti seguenti, fabbricati
   - – luci di circolazione diurna di ciclomotori di cui all’articolo 18 lettera a OETV;
   - – luci gialle di cui agli articoli 120*a* lettera a e 193 capoverso 1 lettera s OETV;
   - – luci e catarifrangenti di monopattini elettrici e ciclomotori leggeri; agli indicatori di direzione lampeggianti si applica il numero 2.2.
-- 2.2 Dispositivi di segnalazione
+- 2.2
+  Dispositivi di segnalazione:
   - – segnale di veicolo fermo (triangolo);
   - – indicatori di direzione lampeggianti;
   - – avvisatori acustici obbligatori e facoltativi.
   - [tab] Fanno eccezione:
-  - – indicatori di direzione lampeggianti di velocipedi.
+  - – indicatori di direzione lampeggianti di velocipedi;
+  - – sistemi di avviso acustico volti ad assicurare l’udibilità dei veicoli (art. 82 cpv. 1<sup>bis</sup> OETV).
 - 2.3
   Altri sistemi di veicoli, parti staccate di veicoli, accessori d’equipaggiamento nonché dispositivi di protezione per gli utenti dei veicoli:
   - – silenziatori di ricambio che non sono già stati approvati con il tipo di veicolo;
@@ -553,15 +555,15 @@ Allegato 5
 [^3]: RS 930.11
 [^4]: Nuovo testo giusta il n. I 4 dell’O dell’11 giu. 2010 che adegua le ordinanze settoriali in materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
 [^5]: Nuovo testo giusta il n. I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2501).
-[^6]: Nuova espr. giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 325). Di detta mod. é tenuto conto in tutto il presente testo.
-[^7]: Nuova espr. giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 325). Di detta mod. é tenuto conto in tutto il presente testo.
+[^6]: Nuova espressione giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 325). Di detta mod. é tenuto conto in tutto il presente testo.
+[^7]: Nuova espresione giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 325). Di detta mod. é tenuto conto in tutto il presente testo.
 [^8]: Nuovo testo giusta il n. I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2501).
 [^9]: Nuovo testo giusta il n. I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2501).
 [^10]: Introdotta dal n. I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2501).
 [^11]: Introdotta dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
 [^12]: Introdotta dal n. I dell’O del 29 nov. 2006 (RU 2007 95). Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 325).
 [^13]: Introdotta dal n. I dell’O del 29 nov. 2006 (RU 2007 95). Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 325).
-[^14]: Nuova espr. giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 325). Di detta mod. é tenuto conto in tutto il presente testo.
+[^14]: Nuova espressione giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 325). Di detta mod. é tenuto conto in tutto il presente testo.
 [^15]: Introdotto dal n. I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2501).
 [^16]: Introdotto dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
 [^17]: Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5805).
