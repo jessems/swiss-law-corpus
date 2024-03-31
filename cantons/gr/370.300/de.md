@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.300"
 title: "Einführungsgesetz zum Schlichtungs- und Schiedsgerichtsverfahren nach eidgenössischem Sozialversicherungsrecht"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/51141/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/242165/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9683"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ format: "pdf"
 Einführungsgesetz zum Schlichtungs- und
 Schiedsgerichtsverfahren nach eidgenössischem
 Sozialversicherungsrecht (EGzSSV)
-Vom 31. August 2006 (Stand 1. Januar 2011)
+Vom 31. August 2006 (Stand 1. April 2024)
 
 Der Grosse Rat des Kantons Graubünden1),
-gestützt auf Art. 31 und 56 der Kantonsverfassung 2),
+gestützt auf Art. 31 und 56 der Kantonsverfassung2),
 nach Einsicht in die Botschaft der Regierung vom 30. Mai 20063),
 beschliesst:
 
@@ -73,11 +73,12 @@ Art. 5
 Die von den Parteien als Schiedsrichter bezeichneten Personen haben die Voraussetzungen der richterlichen Unabhängigkeit zu erfüllen.
 2
 Hat eine Partei innert der von der oder dem Vorsitzenden angesetzten Frist ihre
-Vertretung im Schiedsgericht nicht bezeichnet, wird diese nach Anhörung der betreffenden Partei von der oder dem Vorsitzenden des Verwaltungsgerichts bestimmt.
+Vertretung im Schiedsgericht nicht bezeichnet, wird diese nach Anhörung der
+betreffenden Partei von der oder dem Vorsitzenden des Verwaltungsgerichts bestimmt.
 Art. 6
 Ausstand
 1
-Der Ausstand richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes1). *
+Der Ausstand richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes4). *
 2
 Die oder der Vorsitzende des Verwaltungsgerichts beurteilt als einzige kantonale
 Instanz bestrittene Ausstandseinreden.
@@ -89,15 +90,14 @@ Die Entschädigung der Mitglieder der Schlichtungsstelle richtet sich nach dem e
 Die Mitglieder des Schiedsgerichts erhalten für Sitzungen und Aktenstudium ein
 Taggeld, das den Betrag von 300 beziehungsweise 500 Franken nicht unter- beziehungsweise überschreiten darf.
 3
-Das Verwaltungsgericht regelt die Einzelheiten in einer Verordnung 2) und passt das
+Das Verwaltungsgericht regelt die Einzelheiten in einer Verordnung 5) und passt das
 Taggeld periodisch der Teuerung an.
 Art. 8
 Verfahrenskosten und unentgeltliche Rechtspflege
 1
 Das Schlichtungs- und das Schiedsverfahren sind kostenpflichtig.
-
-1)
-2)
+4)
+5)
 
 2
 
@@ -108,7 +108,7 @@ BR 370.310
 2
 
 Die Kosten, die Parteientschädigung und die unentgeltliche Rechtspflege richten
-sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes 2).
+sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes6).
 3
 Gegen Entscheide der Schlichtungsstelle und des Schiedsgerichts betreffend die
 unentgeltliche Rechtspflege kann innert zehn Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
@@ -126,6 +126,8 @@ Das Schlichtungsverfahren wird durch Einreichen eines schriftlichen Schlichtungs
 Das Schlichtungsbegehren muss die genaue Parteibezeichnung und das Rechtsbegehren enthalten.
 3
 Das Einreichen des Schlichtungsbegehrens bewirkt die Rechtshängigkeit der Streitsache.
+4
+Der elektronische Verkehr richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes7). *
 Art. 10
 2. Widerklage
 1
@@ -145,17 +147,20 @@ Schiedsgericht
 1
 Die oder der Vorsitzende des Schiedsgerichts setzt der Partei, welche die Schlichtungsstelle zuerst angerufen hat, eine einmal erstreckbare Frist von 30 Tagen zur
 Einreichung der Klageschrift.
-2
-Hat eine vertraglich eingesetzte Schlichtungsinstanz geamtet, so ist die Klage
-schriftlich innert 30 Tagen seit der Mitteilung des Scheiterns der Schlichtungsverhandlung beim Schiedsgericht einzureichen.
 
-2)
+6)
+7)
 
+BR 370.100
 BR 370.100
 
 3
 
 370.300
+2
+
+Hat eine vertraglich eingesetzte Schlichtungsinstanz geamtet, so ist die Klage
+schriftlich innert 30 Tagen seit der Mitteilung des Scheiterns der Schlichtungsverhandlung beim Schiedsgericht einzureichen.
 Art. 13
 2. Verfahren
 1
@@ -174,12 +179,12 @@ Bei den im Zeitpunkt des In-Kraft-Tretens dieses Gesetzes anhängigen Streitigke
 Art. 16
 Referendum und In-Kraft-Treten
 1
-Dieses Gesetz untersteht dem fakultativen Referendum 1).
+Dieses Gesetz untersteht dem fakultativen Referendum8).
 2
-Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 2).
+Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens9).
 
-1)
-2)
+8)
+9)
 
 4
 
@@ -192,21 +197,26 @@ Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 Beschluss
 31.08.2006
 16.06.2010
+16.06.2010
 
 Inkrafttreten
 01.01.2007
 01.01.2011
+01.04.2024
 
 Element
 Erlass
 Art. 6 Abs. 1
+Art. 9 Abs. 4
 
 Änderung
 Erstfassung
 geändert
+eingefügt
 
 AGS Fundstelle
 2010, 2553
+2024-006
 
 5
 
@@ -216,20 +226,25 @@ AGS Fundstelle
 Element
 Erlass
 Art. 6 Abs. 1
+Art. 9 Abs. 4
 
 6
 
 Beschluss
 31.08.2006
 16.06.2010
+16.06.2010
 
 Inkrafttreten
 01.01.2007
 01.01.2011
+01.04.2024
 
 Änderung
 Erstfassung
 geändert
+eingefügt
 
 AGS Fundstelle
 2010, 2553
+2024-006
