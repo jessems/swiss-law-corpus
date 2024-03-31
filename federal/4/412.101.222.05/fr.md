@@ -4,8 +4,8 @@ sr: "412.101.222.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/103"
 title: "Ordonnance du SEFRI du 4 février 2014 sur la formation professionnelle initiale de conductrice de véhicules légers/conducteur de véhicules légers avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/103/20231001/fr/xml/fedlex-data-admin-ch-eli-cc-2014-103-20231001-fr-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/103/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2014-103-20240401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de conductrice de véhicules légers/conducteur de véhicules légers avec attestation fédérale de formation professionnelle (AFP)[^1]*
 
-du 4 février 2014 (État le 1<sup>er</sup> octobre 2023)
+du 4 février 2014 (État le 1<sup>er</sup> avril 2024)
 
 | 73305 | Conductrice de véhicules légers AFP/ Conducteur de véhicules légers AFP Strassentransportpraktikerin EBA/ Strassentransportpraktiker EBA Autista di veicoli leggeri CFP |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:[^5]
+arrête:[^6]
 
 # Section 1 Objet et durée
 
@@ -77,7 +77,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5[^6]
+###### Art. 5[^7]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -85,7 +85,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^8], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -134,7 +134,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 9 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -151,9 +151,9 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 <sup>1</sup> L’entreprise formatrice est responsable de l’enseignement de la conduite des personnes en formation.
 
-<sup>2</sup> …[^8]
+<sup>2</sup> …[^10]
 
-<sup>3</sup> Les courses d’apprentissage sont régies par les art. 15 de la loi fédérale du 19 décembre 1958 sur la circulation routière[^9] et 6, al. 2<sup>bis</sup> et 2<sup>ter</sup>, de l’ordonnance du 27 octobre 1976 réglant l’admission à la circulation routière[^10].[^11]
+<sup>3</sup> Les courses d’apprentissage sont régies par les art. 15 de la loi fédérale du 19 décembre 1958 sur la circulation routière[^11] et 6, al. 2<sup>bis</sup> et 2<sup>ter</sup>, de l’ordonnance du 27 octobre 1976 réglant l’admission à la circulation routière[^12].[^13]
 
 <sup>4</sup> Les coûts des leçons de conduite et du premier examen de conduite dans toutes les catégories sont à la charge de l’entreprise formatrice.
 
@@ -218,7 +218,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 6 à 8 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 2 à 3 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure une demi-heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^14].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -315,12 +315,14 @@ Elle est notamment chargée des tâches suivantes:
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 152 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Nouvelle teneur selon le ch. II 152 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^7]: RS 412.101.241
-[^8]: Abrogé par le ch. I de l’O du SEFRI du 26 mars 2021, avec effet au 1er mai 2021 (RO 2021 180).
-[^9]: RS 741.01
-[^10]: RS 741.51
-[^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 10 août 2023, en vigueur depuis le 1er oct. 2023 (RO 2023 472).
-[^12]: RS 412.101.241
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 152 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Nouvelle teneur selon le ch. II 152 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^9]: RS 412.101.241
+[^10]: Abrogé par le ch. I de l’O du SEFRI du 26 mars 2021, avec effet au 1er mai 2021 (RO 2021 180).
+[^11]: RS 741.01
+[^12]: RS 741.51
+[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 10 août 2023, en vigueur depuis le 1er oct. 2023 (RO 2023 472).
+[^14]: RS 412.101.241
