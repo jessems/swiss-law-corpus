@@ -4,8 +4,8 @@ sr: "412.101.220.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/393"
 title: "Verordnung des SBFI vom 15. Mai 2017 über die berufliche Grundbildung Carrosseriespenglerin/Carrosseriespengler mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/393/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2017-393-20180101-de-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/393/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2017-393-20240401-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Carrosseriespenglerin / Carrosseriespengler <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 15. Mai 2017 (Stand am 1. Januar 2018) (Stand am 1. Januar 2018)
+vom 15. Mai 2017 (Stand am 1. April 2024)
 
 | 45306 | Carrosseriespenglerin EFZ / Carrosseriespengler EFZ Carrossière-tôlière CFC / Carrossier-tôlier CFC Carrozziera lattoniera AFC / Carrozziere lattoniere AFC |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
-verordnet:[^4]
+verordnet:[^5]
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -80,7 +80,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 5[^5]
+###### Art. 5[^6]
 
 <sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
@@ -88,7 +88,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 <sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^7] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -114,7 +114,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Geringfügige Abweichungen von der vorgegebenen Anzahl Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes. Die Kantone können neben der Landessprache des Schulortes andere Unterrichtssprachen zulassen.
 
@@ -165,7 +165,7 @@ Der Bildungsplan hat folgenden Inhalt:
   - 2. der Übersicht über die Handlungskompetenzbereiche und die Handlungskompetenzen;
   - 3. dem Anforderungsniveau des Berufes.
 - b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
-- c.[^7] …
+- c.[^9] …
 
 <sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.
 
@@ -272,7 +272,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 4 | Rückformen, Trennen und Fügen von Carrosserieteilen | 40 Min. |  | 20 % |
 | 5 | Handlungskompetenzbereiche 1–4 vernetzen (Fachgespräch) |  | 40 Min. | 20 % |
 
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -391,7 +391,7 @@ Träger für die überbetrieblichen Kurse sind:
 
 ###### Art. 25 Aufhebung anderer Erlasse und Widerruf von Genehmigungen
 
-<sup>1</sup> Die Verordnung des SBFI vom 31. März 2005<sup>[^9]</sup> über die berufliche Grundbildung Carrossierin Spenglerei / Carrossier Spenglerei mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+<sup>1</sup> Die Verordnung des SBFI vom 31. März 2005<sup>[^11]</sup> über die berufliche Grundbildung Carrossierin Spenglerei / Carrossier Spenglerei mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 <sup>2</sup> Die Genehmigung des Bildungsplans Carrossierin Spenglerei / Carrossier Spenglerei mit eidgenössischem Fähigkeitszeugnis (EFZ) vom 31. März 2005 wird widerrufen.
 
@@ -409,10 +409,12 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: Fassung gemäss Ziff. I 9 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^5]: Fassung gemäss Ziff. II 9 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^6]: SR 412.101.241
-[^7]: Aufgehoben durch Ziff. V 1 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, mit Wirkung seit 1. Jan. 2018 (AS 2017 7331).
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: Fassung gemäss Ziff. I 9 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: Fassung gemäss Ziff. II 9 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: SR 412.101.241
-[^9]: [AS 2005 3351]
+[^9]: Aufgehoben durch Ziff. V 1 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, mit Wirkung seit 1. Jan. 2018 (AS 2017 7331).
+[^10]: SR 412.101.241
+[^11]: [AS 2005 3351]
