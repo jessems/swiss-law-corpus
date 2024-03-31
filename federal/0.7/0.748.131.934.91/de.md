@@ -4,38 +4,40 @@ sr: "0.748.131.934.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/129_135_141"
 title: "Abkommen vom 25. April 1956 zwischen der Schweiz und Frankreich betreffend den Ausbau des Flughafens Genf-Cointrin und die Errichtung von nebeneinander liegenden Kontrollbüros der beiden Staaten in Ferney-Voltaire und in Genf-Cointrin"
 lang: "de"
-version: "1962-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/129_135_141/19620904/de/xml/fedlex-data-admin-ch-eli-cc-1958-129_135_141-19620904-de-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/129_135_141/20240401/de/xml/fedlex-data-admin-ch-eli-cc-1958-129_135_141-20240401-de-xml-3.xml"
 format: "akn"
 ---
 
 0.748.131.934.91
 
-[^1]as Übersetzung*[^2]*
+Übersetzung
 
-Abkommen<br>zwischen der Schweiz und Frankreich betreffend den Ausbau<br>des Flughafens Genf‑Cointrin und die Errichtung von nebeneinander liegenden Kontrollbüros der beiden Staaten in Ferney-Voltaire<br>und in Genf-Cointrin
+Abkommen<br>zwischen der Schweiz und Frankreich betreffend den Ausbau <br>des Flughafens Genf‑Cointrin und die Errichtung von nebeneinander liegenden Kontrollbüros der beiden Staaten in Ferney-Voltaire <br>und in Genf-Cointrin
 
 Abgeschlossen am 25. April 1956
 
-Von der Bundesversammlung genehmigt am 5. Oktober 1956[^3]
+Von der Bundesversammlung genehmigt am 5. Oktober 1956[^1]
 
 In Kraft getreten am 6. März 1958
 
-(Stand am 4. September 1962)
+(Stand am 1. April 2024)
 
-Der Schweizerische Bundesrat<br>und<br>Der Präsident der Französischen Republik
+Der Schweizerische Bundesrat <br>und <br>Der Präsident der Französischen Republik
 
 haben zu ihren Bevollmächtigten ernannt:
 
 (Es folgen die Namen der Bevollmächtigten)
 
-die, nachdem sie ihre Vollmachten ausgetauscht und diese in guter und gehöriger Form befunden, folgende Bestimmungen vereinbart haben:
+die, nachdem sie ihre Vollmachten ausgetauscht und diese in guter und gehöriger Form befunden,
+
+folgende Bestimmungen vereinbart haben:
 
 # I. Kapitel Fragen betreffend Gebietsabtausch
 
 ###### Art. 1
 
-Die schweizerisch‑französische Grenze zwischen dem Kanton Genf und dem Departement Ain wird im Abschnitt zwischen den Grenzsteinen 41 bis 90[^4] gemäss dem Situationsplan im Maßstab 1:5000 festgelegt, der diesem Abkommen beigefügt ist und dessen integrierenden Bestandteil bildet[^5] (Anlage I[^6]).
+Die schweizerisch‑französische Grenze zwischen dem Kanton Genf und dem Departement Ain wird im Abschnitt zwischen den Grenzsteinen 41 bis 90[^2] gemäss dem Situationsplan im Maßstab 1:5000 festgelegt, der diesem Abkommen beigefügt ist und dessen integrierenden Bestandteil bildet (Anlage I[^3]).
 
 Geringfügige Änderungen, die sich aus der Vermarkung der abgeänderten Grenze ergeben, bleiben vorbehalten.
 
@@ -52,7 +54,7 @@ Nach Beendigung der erwähnten Arbeiten wird ein Protokoll mit Tabellen, Plänen
 
 Die Vertragsstaaten werden dafür sorgen, dass die abgetauschten Grundstücke frei von allen dinglichen Rechten übertragen werden. Auf Verlangen eines Staates und bei Fehlen eines direkten Einvernehmens mit den Eigentümern verpflichtet sich der andere Staat, die Grundstücke frei von allen dinglichen Rechten zu übertragen.
 
-Jede Änderung des diesem Abkommen beigefügten generellen Ausbauplanes des Flughafens (Anlage II[^7]), die den Erwerb neuer dinglicher Rechte in der Gemeinde Ferney‑Voltaire zur Folge hätte, bedarf einer Ermächtigung der in Artikel 45 vorgesehenen Kommission.
+Jede Änderung des diesem Abkommen beigefügten generellen Ausbauplanes des Flughafens (Anlage II[^4]), die den Erwerb neuer dinglicher Rechte in der Gemeinde Ferney‑Voltaire zur Folge hätte, bedarf einer Ermächtigung der in Artikel 45 vorgesehenen Kommission.
 
 ###### Art. 4
 
@@ -60,11 +62,11 @@ Die zuständigen Behörden des abtretenden Staates beurteilen auf Grund ihrer ei
 
 # II. Kapitel Fragen betreffend die Sicherheitszonen und Flugsicherungsanlagen <br>des Flughafens auf französischem Gebiet
 
-###### Art. 5
+###### Art. 5[^5]
 
-Frankreich verpflichtet sich, auf den in Betracht kommenden französischen Gebiets-teilen entsprechend dem diesem Abkommen beigefügten Ausbauprogramm (Anlage III) die die Luftfahrt betreffenden sowie die radioelektrischen Dienstbarkeiten zu errichten, die zum Betrieb des Flughafens Genf‑Cointrin und seiner für den Anflug, die Landung und den Abflug notwendigen Flugsicherungsanlagen erforderlich sind.
+Frankreich verpflichtet sich, auf den in Betracht kommenden französischen Gebietsteilen entsprechend dem diesem Abkommen beigefügten Ausbauprogramm (Anlage III) die die Luftfahrt betreffenden sowie die radioelektrischen Dienstbarkeiten zu errichten, die zum Betrieb des Flughafens Genf‑Cointrin und seiner für den Anflug, die Landung und den Abflug notwendigen Flugsicherungsanlagen erforderlich sind.
 
-Diese Dienstbarkeitspläne werden durch die zuständigen französischen Behörden auf Verlangen der schweizerischen Regierung und entsprechend den einschlägigen Bestimmungen der französischen Gesetzgebung erstellt, veröffentlicht und angewendet. Sie sollen mit den von der ICAO in Anwendung des Abkommens von Chicago[^8] aufgestellten Normen und Empfehlungen übereinstimmen, ohne jedoch weiter zu gehen als die einschlägigen französischen Vorschriften sowie die auf schweizerischem Gebiet durch die zuständigen schweizerischen Behörden ihrerseits angewandten Bestimmungen.
+Diese Dienstbarkeitspläne werden durch die zuständigen französischen Behörden auf Verlangen des Schweizerischen Bundesrates und entsprechend den einschlägigen Bestimmungen der französischen Gesetzgebung erstellt, veröffentlicht und angewendet. Sie sollen mit den von der ICAO in Anwendung des Abkommens von Chicago[^6] sowie den von der Europäischen Agentur für Flugsicherheit (EASA) aufgestellten Normen übereinstimmen, ohne jedoch weiter zu gehen als die einschlägigen französischen Vorschriften sowie die auf schweizerischem Gebiet durch die zuständigen schweizerischen Behörden ihrerseits angewandten Bestimmungen.
 
 Die Dienstbarkeitspläne werden Angaben über die Lage und die bezeichnenden Merkmale der vorgenannten Flugsicherungsanlagen enthalten.
 
@@ -94,11 +96,11 @@ Die genannten Materialien und Geräte können vorbehältlich der Erfüllung der 
 
 <sup>2.</sup> Der Elektrizitätsverbrauch der im vorstehenden Paragraphen erwähnten und in Frankreich befindlichen Bauten, Apparate und Einrichtungen braucht dem französischen Zoll nicht gemeldet zu werden und ist von allen Einfuhrzöllen und ‑abgaben befreit.
 
-###### Art. 9
+###### Art. 9[^7]
 
 Das Personal der Flughafendirektion und der zuständigen schweizerischen Dienststellen hat jederzeit Zugang zu den Flugsicherungsanlagen, die sich auf französischem Gebiet befinden.
 
-Der Übertritt nach Frankreich an anderen Stellen als denjenigen, die normalerweise benützt werden dürfen, ist den in Betracht kommenden Mitgliedern des schweizerischen Personals vorbehalten, die eine von den französischen Behörden visierte Dauerkarte besitzen.
+Der Übertritt nach Frankreich an anderen Stellen als denjenigen, die normalerweise benützt werden dürfen, ist den in Betracht kommenden Angehörigen des schweizerischen Personals vorbehalten, die über einen von den zuständigen Behörden ausgestellten Ausweis verfügen.
 
 ###### Art. 10
 
@@ -122,9 +124,9 @@ Um die Erfüllung der Formalitäten und die Ausübung der Kontrollen zu erleicht
 - – einen Sektor für die schweizerischen Dienststellen, die mit der Kontrolle der Reisenden, Waren, finanziellen Vermögenswerte und Gepäckstücke mit Herkunft oder Bestimmung Schweiz betraut sind;
 - – einen dritten Sektor, der die Pisten umfasst und für die allgemeinen Dienste des Flughafens sowie für den Transitverkehr der Reisenden, Waren, finanziellen Vermögenswerte und Gepäckstücke bestimmt ist.
 
-###### Art. 12
+###### Art. 12[^8]
 
-Dieses Abkommen findet ebenfalls Anwendung auf die Helikopterdienste mit Herkunft oder Bestimmung Frankreich. Die schweizerische Regierung verpflichtet sich, solchen Apparaten die Benützung des Flughafens Genf‑Cointrin, zu den gleichen Bedingungen wie den Flugzeugen des herkömmlichen Typs zu gestatten.
+Dieses Abkommen findet ebenfalls Anwendung auf die Helikopterdienste mit Herkunft oder Bestimmung Frankreich. Der Schweizerische Bundesrat verpflichtet sich, solchen Apparaten die Benützung des Flughafens Genf-Cointrin zu den gleichen Bedingungen wie den Flugzeugen des herkömmlichen Typs zu gestatten.
 
 ###### Art. 13
 
@@ -227,11 +229,11 @@ Die Texte, die die schweizerischen Gesetze und Verordnungen abändern, werden do
 
 Zur Durchführung von Verfolgungen und Bestrafungen sind diejenigen schweizerischen Gerichtsbehörden zuständig, die über die betreffenden Zuwiderhandlungen zu erkennen hätten, wenn sie in der Gemeinde Grand‑Saconnex begangen worden wären.
 
-<sup>2.</sup> Für Tatbestände, die sowohl nach schweizerischem als auch nach französischem Strafrecht als Zuwiderhandlungen gelten, ist die Zuständigkeit der französischen Gerichtsbehörden ausdrücklich vorbehalten, und zwar auch gegenüber allen schweizerischen Staatsangehörigen oder Beamten, sofern diese Zuwiderhandlungen im Bürovon Ferney‑Voltaire begangen wurden.
+<sup>2.</sup> Für Tatbestände, die sowohl nach schweizerischem als auch nach französischem Strafrecht als Zuwiderhandlungen gelten, ist die Zuständigkeit der französischen Gerichtsbehörden ausdrücklich vorbehalten, und zwar auch gegenüber allen schweizerischen Staatsangehörigen, Beamten oder Staatsangestellten, sofern diese Zuwiderhandlungen im Büro von Ferney-Voltaire begangen wurden.[^10]
 
 ###### Art. 25
 
-<sup>1.</sup> Für das Büro von Ferney‑Voltaire und das bis zur Grenze reichende Strassenstück sichert die französische Regierung der schweizerischen das Gegenrecht in Bezug auf die in den Artikeln 15, 16, 18 und 19 dieses Abkommens enthaltenen Bestimmungen zu.
+<sup>1.</sup> Für das Büro von Ferney‑Voltaire und das bis zur Grenze reichende Strassenstück sichert die französische Regierung dem Schweizerischen Bundesrat das Gegenrecht in Bezug auf die in den Artikeln 15, 16, 18 und 19 dieses Abkommens enthaltenen Bestimmungen zu.[^11]
 
 <sup>2.</sup> Den französischen Behörden obliegt die Aufrechterhaltung der öffentlichen Ordnung in dem den schweizerischen Dienststellen zugewiesenen Sektor.
 
@@ -247,9 +249,9 @@ Zur Durchführung von Verfolgungen und Bestrafungen sind diejenigen schweizerisc
 
 <sup>4.</sup> Die Unterhaltskosten für die im vorstehenden Paragraphen 1 genannten Bauten, mit Ausnahme der Dienstwohnungen, sowie die Kosten der Heizung, der Beleuchtung und der Reinigung der in Paragraph 3 erwähnten Räumlichkeiten und Einrichtungen werden in gegenseitigem Einvernehmen unter die beteiligten schweizerischen und französischen Verwaltungen aufgeteilt.
 
-<sup>5.</sup> Die schweizerischen Behörden werden sich ausserdem im Rahmen der französischen Gesetzgebung an der Errichtung von Mietwohnungen auf französischem Gebiet beteiligen, die dem französischen Zoll‑, Polizei‑ und PTT-Personal vorbehalten sind.
+<sup>5.</sup> Die schweizerischen Behörden werden sich ausserdem im Rahmen der französischen Gesetzgebung an der Errichtung von Mietwohnungen auf französischem Gebiet beteiligen, die dem Personal der französischen Zoll-, Polizeibehörden und Postdiensten vorbehalten sind.
 
-Zu diesem Zwecke worden die schweizerischen Behörden einen zinslosen, in dreissig gleichen Jahresraten rückzahlbaren Vorschuss gewähren, der dem Gegenwert von 25 Prozent der Baukosten für 35 Wohnungen gemäss den HLM‑Normen entspricht. Die Auszahlung dieses Vorschusses wird an eine durch die französische Verwaltung zu bezeichnende HLM‑Organisation erfolgen. Die erwähnten Auszahlungen werden in Schweizerfranken vorgenommen.
+Zu diesem Zweck werden die schweizerischen Behörden einen zinslosen, in dreissig gleichen Jahresraten rückzahlbaren Vorschuss gewähren, der dem Gegenwert von 25 Prozent der Baukosten für 35 Wohnungen gemäss den HLM‑Normen entspricht. Die Auszahlung dieses Vorschusses wird an eine durch die französische Verwaltung zu bezeichnende HLM‑Organisation erfolgen. Die erwähnten Auszahlungen werden in Schweizerfranken vorgenommen.[^12]
 
 ###### Art. 27
 
@@ -261,49 +263,49 @@ Die staatlichen Dienststellen, die auf dem Gebiet des anderen Staates eingericht
 
 Die Zoll‑ und Polizeibeamten dürfen in Ausübung ihrer Tätigkeit ihre Waffen tragen. Der Waffengebrauch untersteht den geltenden Bestimmungen des Staates, auf dessen Gebiet das Büro eingerichtet ist.
 
-###### Art. 29
+###### Art. 29[^13]
 
-Die Beamten des einen Staates, die in Anwendung dieses Abkommens ihre Tätigkeit auf dem Gebiet des anderen Staates auszuüben haben, sind vom Pass- und Visumzwang befreit. Sie sind ermächtigt, die Grenze zu überschreiten und sich an ihren Dienstort zu begeben, indem sie sich lediglich über ihre Person und ihre Stellung ausweisen.
+Die Beamten und Angestellten des einen Staates, die in Anwendung dieses Abkommens ihre Tätigkeit auf dem Gebiet des anderen Staates auszuüben haben, sind vom Pass- und Visumzwang befreit. Sie sind ermächtigt, die Grenze zu überschreiten und sich an ihren Dienstort zu begeben, indem sie sich lediglich über ihre Person und ihre Stellung ausweisen.
 
-Die Fahrzeuge für dienstlichen oder persönlichen Gebrauch, die durch die Beamten des einen Staates für ihren Dienst oder für Inspektionen vorübergehend eingeführt werden, sind im andern Staat von Zöllen und allen anderen Abgaben befreit und von Sicherheitsleistungen entbunden. Diese Fahrzeuge sind Beschränkungen oder Verboten der Einfuhr oder Ausfuhr nicht unterworfen. Die Kontrollmassnahmen werden in gegenseitigem Einvernehmen durch die zuständigen Verwaltungen festgelegt.
+Die Fahrzeuge für den dienstlichen oder persönlichen Gebrauch, die durch die Beamten und Angestellten des einen Staates für ihren Dienst oder für Inspektionen vorübergehend eingeführt werden, sind im anderen Staat von Zöllen und allen anderen Abgaben befreit und von Sicherheitsleistungen entbunden. Diese Fahrzeuge sind Beschränkungen oder Verboten der Einfuhr oder Ausfuhr nicht unterworfen. Die Kontrollmassnahmen werden in gegenseitigem Einvernehmen durch die zuständigen Verwaltungen festgelegt.
 
-###### Art. 30
+###### Art. 30[^14]
 
-Die Behörden des Staates, auf dessen Gebiet das Büro gelegen ist, gewähren den Beamten des anderen Staates bei der Ausübung ihrer Tätigkeit den gleichen Schutz wie ihren eigenen Beamten.
+Die Behörden des Staates, auf dessen Gebiet das Büro gelegen ist, gewähren den Beamten und Angestellten des anderen Staates bei der Ausübung ihrer Tätigkeit den gleichen Schutz wie ihren eigenen Beamten und Angestellten.
 
-###### Art. 31
+###### Art. 31[^15]
 
-Die Behörden des Staates, auf dessen Gebiet das Bürogelegen ist, behalten sich das Recht vor, die Behörden des anderen Staates einzuladen, bestimmte Beamte abzuberufen. Die Behörden dieses Staates werden die Abberufung der betreffenden Beamten vornehmen.
+Die Behörden des Staates, auf dessen Gebiet das Büro gelegen ist, behalten sich das Recht vor, die Behörden des anderen Staates einzuladen, bestimmte Beamte oder Angestellte abzuberufen. Die Behörden dieses Staates werden die Abberufung der betreffenden Beamten oder Angestellten vornehmen.
 
-###### Art. 32
+###### Art. 32[^16]
 
-<sup>1.</sup> Die Beamten eines der bei ein Staaten, die ihre Tätigkeit auf dem Gebiet des andern Staates ausüben, hängen ausschliesslich von denjenigen Behörden ab, denen sie für alles, was ihre amtliche Tätigkeit, das Dienstverhältnis und die Disziplin anbelangt, unterstellt sind. Gelangen auf diese Beamten die Bestimmungen von Artikel 19, Paragraph 2 und Artikel 24 Paragraph 2 zur Anwendung, so sind die Behörden, denen sie unterstellt sind, unverzüglich zu verständigen.
+<sup>1.</sup> Die Beamten und Angestellten eines der beiden Staaten, die ihre Tätigkeit im Gebiet des anderen Staates ausüben, hängen ausschliesslich von denjenigen Behörden ab, denen sie für alles, was ihre amtliche Tätigkeit, das Dienstverhältnis und die Disziplin anbelangt, unterstellt sind. Gelangen auf diese Beamten und Angestellten die Bestimmungen von Artikel 19 Paragraph 2 und Artikel 24 Paragraph 2 zur Anwendung, so sind die Behörden, denen sie unterstellt sind, unverzüglich zu verständigen.
 
-<sup>2.</sup> Die Beamten des einen Staates sowie ihre Familienangehörigen werden zu keinerlei Militärdienst noch irgendeiner anderen persönlichen Dienstleistung auf dem Gebiet des anderen Staates herangezogen.
+<sup>2.</sup> Die Beamten und Angestellten des einen Staates sowie ihre Familienangehörigen werden zu keinerlei Militärdienst noch irgendeiner anderen persönlichen Dienstleistung auf dem Gebiet des anderen Staates herangezogen.
 
-###### Art. 33
+###### Art. 33[^17]
 
-<sup>1.</sup> Die Beamten eines der beiden Staaten, die ihre Tätigkeit auf dem Gebiet des anderen Staates ausüben und auf dem Gebiet dieses Staates Wohnsitz nehmen, sind keinerlei Steuern oder Abgaben unterworfen, von denen die Bewohner der Ortschaften, in denen das Büro gelegen ist, befreit sind. Sie und ihre Familien geniessen bei ihrer ersten Niederlassung vorübergehende Befreiung von Zöllen oder andern Abgaben für die Möbel, persönlichen Effekten und andern Haushaltungsgegenstände, vorbehältlich der Erfüllung der Zollformalitäten.
+<sup>1.</sup> Die Beamten und Angestellten eines der beiden Staaten, die ihre Tätigkeit auf dem Gebiet des anderen Staates ausüben und im Gebiet dieses Staates Wohnsitz nehmen, sind keinerlei Steuern oder Abgaben unterworfen, von denen die Einwohnerinnen und Einwohner der Ortschaften, in denen das Büro gelegen ist, befreit sind. Sie und ihre Familien geniessen bei ihrer ersten Niederlassung vorübergehende Befreiung von Zöllen oder anderen Abgaben für die Möbel, persönlichen Effekten und anderen Haushaltungsgegenstände, vorbehaltlich der Erfüllung der Zollformalitäten.
 
-<sup>2.</sup> Wenn sie ihren Wohnsitz nicht auf dem Gebiet des Staates nehmen, in dem das Büro gelegen ist, sind sie in diesem Staat von allen persönlichen Abgaben und direkten Steuern befreit.
+<sup>2.</sup> Wenn sie ihren Wohnsitz nicht im Gebiet des Staates nehmen, in dem das Büro gelegen ist, sind sie in diesem Staat von allen persönlichen Abgaben und direkten Steuern befreit.
 
-<sup>3.</sup> Die Gehälter der in diesem Artikel erwähnten Beamten sind keinerlei Devisenbeschränkungen unterworfen.
+<sup>3.</sup> Die Gehälter der in diesem Artikel erwähnten Beamten und Angestellten sind keinerlei Devisenbeschränkungen unterworfen.
 
-###### Art. 34
+###### Art. 34[^18]
 
-<sup>1.</sup> Das dem einen der beiden Staaten unterstellte Personal, das auf dem Gebiet des anderen Staates dienstlich tätig ist und dort wohnt, hat gegenüber den zuständigen Behörden alle seinen Wohnsitz betreffenden Bedingungen entsprechend den Bestimmungen über den Aufenthalt von Ausländern zu erfüllen. Es erhält, soweit erforderlich, unentgeltlich die Aufenthaltsbewilligung und andere Schriften von den Behörden des Staates, in dem es seine Tätigkeit ausübt. Die Aufenthaltsbewilligung kann der Ehefrau und den Kindern, die im Haushalt des betreffenden Beamten wohnen und keine Erwerbstätigkeit ausüben, nur dann verweigert werden, wenn ein persönlich gegen sie gerichtetes Einreiseverbot besteht.
+<sup>1.</sup> Das dem einen der beiden Staaten unterstellte Personal, das auf dem Gebiet des anderen Staates dienstlich tätig ist und dort wohnt, hat gegenüber den zuständigen Behörden alle seinen Wohnsitz betreffenden Bedingungen entsprechend den Bestimmungen über den Aufenthalt von ausländischen Staatsangehörigen zu erfüllen. Es erhält, soweit erforderlich, unentgeltlich die Aufenthaltsbewilligung und andere Schriften von den Behörden des Staates, in dem es seine Tätigkeit ausübt. Die Aufenthaltsbewilligung kann der Ehefrau bzw. dem Ehemann und den Kindern, die im Haushalt der betreffenden Beamtin bzw. des betreffenden Beamten oder Staatsangestellten wohnen und keine Erwerbstätigkeit ausüben, nur dann verweigert werden, wenn ein persönlich gegen sie gerichtetes Einreiseverbot besteht.
 
-Die Frauen und Kinder, die im Haushalt dieser Beamten wohnen und keine Erwerbstätigkeit ausüben, sind von den mit der Aufenthaltsbewilligung verbundenen Abgaben befreit. Die Erteilung einer Bewilligung zum Ausüben einer Erwerbstätigkeit an die Familienmitglieder der genannten Beamten bleibt dem Ermessen der zuständigen Behörden überlassen. Wenn eine solche Bewilligung verlangt wird, werden bei ihrer Erteilung die vorgeschriebenen Abgaben erhoben.
+Die Ehefrau bzw. der Ehemann und die Kinder, die im Haushalt dieser Beamten und Staatsangestellten wohnen und keine Erwerbstätigkeit ausüben, sind von den mit der Aufenthaltsbewilligung verbundenen Abgaben befreit. Die Erteilung einer Bewilligung zum Ausüben einer Erwerbstätigkeit an die Familienmitglieder der genannten Beamten und Staatsangestellten bleibt dem Ermessen der zuständigen Behörden überlassen. Wenn eine solche Bewilligung verlangt wird, werden bei ihrer Erteilung die vorgeschriebenen Abgaben erhoben.
 
-<sup>2.</sup> Die Zeit, während der die Beamten eines der beiden Staaten auf dem Gebiet des andern Staates ihre Tätigkeit ausüben, wird nicht auf die Fristen angerechnet, die auf Grund bestehender Abkommen zwischen den beiden Staaten ein Anrecht auf bevorzugte Behandlung geben. Das gleiche gilt für die Familienmitglieder, die infolge der Anwesenheit des Familienhauptes auf dem Gebiet des anderen Staates im Genuss einer Aufenthaltsbewilligung stehen.
+<sup>2.</sup> Die Zeit, während der die Beamten und Angestellten eines der beiden Staaten ihre Tätigkeit auf dem Gebiet des anderen Staates ausüben, wird nicht auf die Fristen angerechnet, die aufgrund bestehender Abkommen zwischen den beiden Staaten ein Anrecht auf bevorzugte Behandlung geben. Das Gleiche gilt für die Familienmitglieder, die infolge der Anwesenheit des Beamten bzw. der Beamtin oder der bzw. des Staatsangestellten auf dem Gebiet des anderen Staates eine Aufenthaltsbewilligung haben.
 
 ###### Art. 35
 
 Die Geräte, das Mobiliar und die Gegenstände, die für den Betrieb der Dienststellen eines der beiden Staaten auf dem Gebiet des anderen notwendig sind, können, vorbehältlich ihrer Anmeldung beim Zolldienst, frei von allen Zöllen und Abgaben eingeführt und wiederausgeführt werden. Die Verbote oder Beschränkungen der Einfuhr und Ausfuhr sind auf sie nicht anwendbar.
 
-###### Art. 36
+###### Art. 36[^19]
 
-Jeder Staat wird die Verlängerung der Telefonlinien des anderen Staates auf seinem Gebiet gestatten, um die unmittelbare Verbindung der Zoll‑, Polizei- und PTT‑ Dienststellen, die in den in den Artikeln 11, 23 und 39 erwähnten Büros eingerichtet sind, mit ihren eigenen Verwaltungen zu ermöglichen.
+Jeder Staat wird die Verlängerung der Telefonlinien des anderen Staates auf seinem Gebiet gestatten, um die unmittelbare Verbindung der Dienststellen des Zolls, der Polizei und der Post, die in den in den Artikeln 11, 23 und 39 erwähnten Büros eingerichtet sind, mit ihren eigenen Verwaltungen zu ermöglichen.
 
 ###### Art. 37
 
@@ -325,13 +327,15 @@ Die Behörden des Staates, auf dessen Gebiet das Büro gelegen ist,werden die zu
 
 Der Staat, auf dessen Gebiet sich das Büro befindet, wird die Behörden des anderen Staates ermächtigen, darin die mit der Handhabung der Veterinärpolizei betrauten Dienststellen einzurichten. Sondermassnahmen können namentlich im Falle von Tierseuchen ergriffen werden.
 
-###### Art. 39
+###### Art. 39[^20]
 
 Jeder Staat kann in den Büros mit nebeneinander liegenden Kontrollstellen der beiden Staaten ein Postamt einrichten.
 
-Die Einzelheiten des Betriebs dieser Ämter werden in gegenseitigem Einvernehmen zwischen den beteiligten Verwaltungen festgelegt.
+Die Einzelheiten des Betriebs dieser Ämter werden im gegenseitigen Einvernehmen zwischen den beteiligten Verwaltungen festgelegt.
 
-Sollten die französischen Dienststellen der PTT beschliessen, ein Postamt in dem den französischen Dienststellen des Flughafens zugewiesenen Sektor zu errichten, so würden die schweizerischen Behörden ihnen die notwendigen Räumlichkeiten zur Verfügung stellen. Die Kosten der Einrichtung der genannten Räumlichkeiten sowie der übliche Mietzins würden zu Lasten des französischen Staates gehen.
+Sollte die französische Post beschliessen, ein Postamt in dem den französischen Dienststellen des Flughafens zugewiesenen Sektor zu errichten, so würden die schweizerischen Behörden ihnen die notwendigen Räumlichkeiten zur Verfügung stellen.
+
+Die Kosten der Einrichtung der genannten Räumlichkeiten sowie der übliche Mietzins würden zu Lasten des französischen Staates gehen.
 
 ###### Art. 40
 
@@ -341,7 +345,7 @@ Die beteiligten Verwaltungen der beiden Staaten werden in gegenseitigem in Einve
 
 ###### Art. 41
 
-Die schweizerische Regierung übernimmt zu ihren Lasten alle Kosten, die sich aus der Vergrösserung des Flughafens Genf‑Cointrin ergeben. Insbesondere verpflichtet sich die schweizerische Regierung, zu ihren Lasten die Ausgaben zu übernehmen, die sich beziehen auf:
+Der Schweizerische Bundesrat übernimmt zu seinen Lasten alle Kosten, die sich aus der Vergrösserung des Flughafens Genf-Cointrin ergeben. Insbesondere verpflichtet sich der Schweizerische Bundesrat, zu seinen Lasten die Ausgaben zu übernehmen, die sich beziehen auf:[^21]
 
 - a. die in den Artikeln 1 und 2 erwähnte Grenzbereinigung;
 - b. die in den Artikeln 3 und 4 erwähnten Massnahmen, ausser wenn diese Massnahmen auf Verlangen der französischen Behörden vorgenommen werden;
@@ -387,35 +391,26 @@ Es tritt mit dem Datum des Austausches der Ratifikationsurkunden in Kraft.
 
 So geschehen in französischer Sprache in Bern, am 25. April 1956.
 
-| Für die<br>Schweizerische Eidgenossenschaft: | Für die<br>Französische Republik: |
+| Für die <br>Schweizerische Eidgenossenschaft: Bindschedler | Für die <br>Französische Republik: E. Dennery |
 |---|---|
-| Bindschedler | E. Dennery |
+
+Anlagen I und II
 
 Anlage III
 
 # Ausbauprogramm des Flughafens Genf‑Cointrin
 
-1. Verlängerung der Piste.
+1. Verlängerung der Piste
 
-In nächster Zukunft wird die Piste des Flughafens Genf‑Cointrin auf 3000 Meter verlängert.
+Die Piste wurde auf 3900 m verlängert.
 
-Die Schweiz wird später eine weitere Verlängerung vornehmen, um die von der ICAO für einen Flughafen der Klasse A vorgesehene maximale Pistenlänge zu schaffen.
+2. Rollwege
 
-2. Rollstrassen.
+An das östliche Pistenende wird ein auf der Südseite der Piste und zu dieser parallel laufender Rollweg angeschlossen.
 
-An das östliche Pistenende wird eine auf der Südseite der Piste und zu dieser in einem Achsabstand von 210 m parallel laufende Rollstrasse angeschlossen.
+Nördlich der Piste ist kein Rollweg vorgesehen.
 
-Nördlich der Piste ist keine Rollstrasse vorgesehen.
-
-3. Einrichtung für Schlechtwetterlandungen.
-
-Am östlichen Ende der Piste wird die Einrichtung für die Landungen unter verminderten Sichtverhältnissen aufgestellt.
-
-Dieses Ende wird mit den entsprechenden, von der ICAO vorgesehenen radioelektrischen und optischen Hilfen versehen.
-
-Die radioelektrischen Landehilfen, insbesondere der Gleitwegsender, werden nördlich der Piste aufgestellt.
-
-4. Plan der Hindernisfreiheit.
+4. Plan der Hindernisfreiheit
 
 a. Die Bezugshöhe des Flugplatzes ist Kote 419 m der schweizerischen Landesvermessung.
 
@@ -427,39 +422,29 @@ d. Die Neigung der Anflugebene beträgt 2 Prozent. Der Öffnungswinkel der seitl
 
 e. Die Neigung der seitlichen Übergangsflächen beträgt 1 : 7.
 
-f. Die Horizontalebene befindet sich 45 m über der Flugplatz‑Bezugshöhe (419 m).
+f. Die innere Horizontalfläche befindet sich 45 m über der Flugplatz‑Bezugshöhe (419 m).
 
 g. Die obere Begrenzung der Konusfläche befindet sich 145 m über derselben Bezugshöhe.
 
-h. Die Horizontalebene wird durch einen Kreis von 4000 m Radius begrenzt.
+h. Die innere Horizontalfläche wird durch einen Kreis von 4000 m Radius begrenzt.
 
-i. Die Erzeugenden der Konusfläche bilden zum Horizont eine Neigung von 5 Prozent.
-
-5. Dienstbarkeitsplan der Hindernisfreiheit.
+5. Dienstbarkeitsplan der Hindernisfreiheit
 
 Durch den nördlichen Teil der Begrenzungsebenen der Hindernisfreiheit wird französisches Gebiet berührt.
 
 Durch den Dienstbarkeitsplan der Hindernisfreiheit werden Grundstücke auf französischem Gebiet, die sich unter den unter § 4 hiervor erwähnten Begrenzungsebenen der Hindernisfreiheit befinden, mit Dienstbarkeiten «non edificandi» und «non altius tollendi» belegt.
 
-- a. Kein massives Hindernis (Bauwerke, Pflanzen usw.) darf über die von der Begrenzungsfläche der Hindernisfreiheit bestimmten Koten hinausragen.
-- b. Kein auch weniger bedeutendes Hindernis (Maste, Kamine, elektrische Leitungen usw.) darf über die um 15 m verminderten, von den Begrenzungsflächen der Hindernisfreiheit bestimmten Koten hinausragen.
-- c. Im Einvernehmen zwischen den beiden zuständigen Behörden der Schweiz und Frankreichs können jedoch gewisse bestehende Hindernisse (insbesondere die Ziegelei in Ferney‑Voltaire) bestehen bleiben, sofern sie mit einer Tagesmarkierung und einer Nachtbefeuerung versehen werden.
+a. Kein dauerhaftes massives Hindernis (Bauwerke, Pflanzen usw.) darf über die von der Begrenzungsfläche der Hindernisfreiheit bestimmten Koten hinausragen.
 
-6. Aufstellung der radioelektrischen Hilfen.
+b. Kein auch weniger bedeutendes Hindernis (Maste, Kamine, elektrische Leitungen usw.) darf über die von den Begrenzungsflächen der Hindernisfreiheit bestimmten Koten hinausragen.
 
-a. Der ILS‑Gleitwegsender wird auf Schweizergebiet, aber in der Nähe der Landesgrenze errichtet. Er bildet Gegenstand eines Dienstbarkeitsplanes für radioelektrische Anlagen auf französischem Gebiet.
+c. Im Einvernehmen zwischen den beiden zuständigen Behörden der Schweiz und Frankreichs können jedoch gewisse bestehende Hindernisse (insbesondere die Ziegelei in Ferney-Voltaire) bestehen bleiben, sofern sie mit einer Tagesmarkierung und einer Nachtbefeuerung versehen werden.
 
-b. Schon jetzt wird die Möglichkeit vorgesehen, auf französischem Gebiet in der Gegend zwischen Jura, Salève und Voirons eine oder mehrere radioelektrische Hilfen für den Anflug zum und den Abflug vom Flughafen Genf‑Cointrin aufzustellen.
+# Zusatzprotokoll[^22]
 
-c. Ebenso wird bereits jetzt die Möglichkeit vorgesehen, auf französischem Gebiet und nördlich des Flugplatzes ein *Überwachungsradar* aufzustellen.
+Abgeschlossen am 25. Oktober 1961
 
-d. Die Aufstellung und die Eigenschaften der unter b und c dieses Paragraphen erwähnten Einrichtungen werden später in gemeinsamem Einvernehmen zwischen den zuständigen französischen und schweizerischen Behörden festgelegt und unterliegen der Prüfung der in Artikel 45 des Abkommens vorgesehenen gemischten Kommission.
-
-# Zusatzprotokoll
-
-[^10]as Abgeschlossen am 25. Oktober 1961
-
-Von der Bundesversammlung genehmigt am 23. März 1962[^11]
+Von der Bundesversammlung genehmigt am 23. März 1962[^23]
 
 In Kraft getreten am 4. September 1962
 
@@ -467,7 +452,7 @@ Der Schweizerische Bundesrat und die Regierung der Französischen Republik, vom 
 
 ###### Art. 1
 
-Die schweizerisch‑französische Grenze zwischen dem Kanton Genf und dem Departement Ain wird im Abschnitt zwischen den Grenzsteinen 39 bis 90 gemäss dem Plan im Maßstab 1 : 5000 festgelegt, der diesem Protokoll beigefügt ist[^12]. Von dessen Inkrafttreten an wird dieser Plan an die Stelle desjenigen treten, der die Anlage 1 des obenerwähnten Abkommens bildet.
+Die schweizerisch‑französische Grenze zwischen dem Kanton Genf und dem Departement Ain wird im Abschnitt zwischen den Grenzsteinen 39 bis 90 gemäss dem Plan im Maßstab 1 : 5000 festgelegt, der diesem Protokoll beigefügt ist[^24]. Von dessen Inkrafttreten an wird dieser Plan an die Stelle desjenigen treten, der die Anlage I des obenerwähnten Abkommens bildet.
 
 ###### Art. 2
 
@@ -475,19 +460,30 @@ Jede der beiden Regierungen wird der anderen die auf ihrer Seite erfolgte Durchf
 
 Paris, den 25. Oktober 1961.
 
-| Für den<br>Schweizerischen Bundesrat: | Für die Regierung<br>der Französische Republik: |
+| Für den <br>Schweizerischen Bundesrat: Agostino Soldati | Für die Regierung <br>der Französischen Republik: Eric de Carbonnel |
 |---|---|
-| Agostino Soldati | Eric de Carbonnel |
 
-[^1]: AS 1958 129; BBl 1956 II 49
-[^2]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^3]: AS 1958 127
-[^4]: Siehe jedoch Art. 1 des Zusatzprotokolls am Schluss dieses Abkommens.
-[^5]: Diese Anlage wird in der SR nicht wiedergegeben.
-[^6]: Diese Anlage wird in der SR nicht wiedergegeben.
-[^7]: Diese Anlage wird in der SR nicht wiedergegeben.
-[^8]: SR 0.748.0
-[^9]: Siehe Fussnote zu Art. 3.
-[^10]: AS 1962 1039; BBl 1961 II 1289
-[^11]: AS 1962 1037
-[^12]: Dieser Plan wird in der SR nicht wiedergegeben.
+[^1]: AS 1958 129; BBl 1956 II 49 AS 1958 127
+[^2]: Siehe jedoch Art. 1 des Zusatzprotokolls am Schluss dieses Abkommens.
+[^3]: Diese Anlage wird in der SR nicht wiedergegeben.
+[^4]: Diese Anlage wird in der SR nicht wiedergegeben.
+[^5]: Fassung gemäss Notenaustausch vom 1. Dez. 2023 / 26. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 162).
+[^6]: SR 0.748.0
+[^7]: Fassung gemäss Notenaustausch vom 1. Dez. 2023 / 26. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 162).
+[^8]: Fassung gemäss Notenaustausch vom 1. Dez. 2023 / 26. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 162).
+[^9]: Diese Anlage wird in der SR nicht wiedergegeben.
+[^10]: Fassung gemäss Notenaustausch vom 1. Dez. 2023 / 26. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 162).
+[^11]: Fassung gemäss Notenaustausch vom 1. Dez. 2023 / 26. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 162).
+[^12]: Fassung gemäss Notenaustausch vom 1. Dez. 2023 / 26. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 162).
+[^13]: Fassung gemäss Notenaustausch vom 1. Dez. 2023 / 26. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 162).
+[^14]: Fassung gemäss Notenaustausch vom 1. Dez. 2023 / 26. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 162).
+[^15]: Fassung gemäss Notenaustausch vom 1. Dez. 2023 / 26. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 162).
+[^16]: Fassung gemäss Notenaustausch vom 1. Dez. 2023 / 26. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 162).
+[^17]: Fassung gemäss Notenaustausch vom 1. Dez. 2023 / 26. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 162).
+[^18]: Fassung gemäss Notenaustausch vom 1. Dez. 2023 / 26. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 162).
+[^19]: Fassung gemäss Notenaustausch vom 1. Dez. 2023 / 26. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 162).
+[^20]: Fassung gemäss Notenaustausch vom 1. Dez. 2023 / 26. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 162).
+[^21]: Fassung gemäss Notenaustausch vom 1. Dez. 2023 / 26. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 162).
+[^22]: AS 1962 1039; BBl 1961 II 1289
+[^23]: AS 1962 1037
+[^24]: Dieser Plan wird in der SR nicht wiedergegeben.
