@@ -4,8 +4,8 @@ sr: "412.101.220.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/778"
 title: "Verordnung des SBFI vom 29. September 2020 über die berufliche Grundbildung Podologin/Podologe mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/778/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-778-20210101-de-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/778/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2020-778-20240401-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung<br>Podologin/Podologe<br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 29. September 2020 (Stand am 1. Januar 2021)
+vom 29. September 2020 (Stand am 1. April 2024)
 
 | 82118 | Podologin EFZ / Podologe EFZ |
 |---|---|
@@ -22,7 +22,7 @@ vom 29. September 2020 (Stand am 1. Januar 2021)
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
 verordnet:
 
@@ -30,14 +30,12 @@ verordnet:
 
 ###### Art. 1 Berufsbild
 
-<sup>1</sup>
-
 Podologinnen und Podologen auf Stufe EFZ beherrschen namentlich die folgenden Tätigkeiten und zeichnen sich durch folgende Kenntnisse, Fähigkeiten und Haltungen aus:
 
 - a. Sie lindern oder beseitigen durch nicht operative podologische Behandlungen oder Anbringung von Hilfsmitteln epidermale, unguale und funktionelle Probleme an den Füssen, Zehen und Zehennägeln und die damit verbundenen Beschwerden; durch die Fussbehandlung und die podologische Massage sorgen sie für die verbesserte Bewegungsfähigkeit und das Wohlbefinden ihrer Patientinnen und Patienten.
 - b.
   Sie betreuen, behandeln und beraten Patientinnen und Patienten aller Altersgruppen und in unterschiedlichem Gesundheitszustand; dabei gilt Folgendes:
-  - 1. für Patientinnen und Patienten, die zu keiner Risikogruppe gemäss der Definition der Organisation Podologie Schweiz (OPS)[^4] gehören, interpretieren sie ärztliche Diagnosen und Verordnungen und erstellen Behandlungspläne eigenständig,
+  - 1. für Patientinnen und Patienten, die zu keiner Risikogruppe gemäss der Definition der Organisation Podologie Schweiz (OPS)[^5] gehören, interpretieren sie ärztliche Diagnosen und Verordnungen und erstellen Behandlungspläne eigenständig,
   - 2.
     bei der Behandlung von Patientinnen und Patienten, die zu einer Risikogruppe gemäss der Definition der OPS gehören, arbeiten sie auf Anweisung und unter Verantwortung einer dipl. Podologin HF, eines dipl. Podologen HF, einer Fachperson mit einem gleichwertigen Abschluss oder einer Inhaberin oder eines Inhabers eines der folgenden Abschlüsse:
     - – Fähigkeitszeugnis als Podologin oder Podologe des Schweizerischen Podologen-Verbandes (SPV),
@@ -114,7 +112,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 <sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^6] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -140,7 +138,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^5] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -174,7 +172,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^6] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -187,7 +185,8 @@ Der Bildungsplan hat folgenden Inhalt:
   - 3. dem Anforderungsniveau des Berufes.
 - b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus.
 - c. Er bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
-- [tab] <sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität mit Angabe der Bezugsquelle.
+
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität mit Angabe der Bezugsquelle.
 
 # 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner <br>und Höchstzahl der Lernenden im Betrieb
 
@@ -285,7 +284,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 2 | b. Ausführen von nicht operativen podologischen Behandlungen c. Anbringen von podologischen Hilfsmitteln und Spezialitätend. Vor- und Nachbereiten des Arbeitsumfeldes | 70 Min. | 40 % |
 | 3 | e. Ausführen von administrativen Aufgaben | 40 Min. | 20 % |
 
-- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -395,7 +394,7 @@ Im Hinblick auf die Zulassung zu einer weiteren Ausbildung auf der Sekundarstufe
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 26. September 2012<sup>[^8]</sup> über die berufliche Grundbildung Podologin/Podologe mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 26. September 2012<sup>[^10]</sup> über die berufliche Grundbildung Podologin/Podologe mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -411,9 +410,11 @@ Diese Verordnung tritt am 1. Januar 2021 in Kraft.
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: «Definition von Risikogruppen» der Organisation Podologie Schweiz (OPS), verfügbar auf der Website: www.podologie.swiss und als Anhang zum Bildungsplan nach Art. 9.
-[^5]: SR 412.101.241
-[^6]: Der Bildungsplan vom 29. September 2020 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: «Definition von Risikogruppen» der Organisation Podologie Schweiz (OPS), verfügbar auf der Website: www.podologie.swiss und als Anhang zum Bildungsplan nach Art. 9.
+[^6]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^7]: SR 412.101.241
-[^8]: [AS 2012 6475, 2017 7331 Ziff. I 8 und II 8]
+[^8]: Der Bildungsplan vom 29. September 2020 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^9]: SR 412.101.241
+[^10]: [AS 2012 6475, 2017 7331 Ziff. I 8 und II 8]
