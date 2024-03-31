@@ -4,8 +4,8 @@ sr: "412.101.221.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/817"
 title: "Ordinanza della SEFRI del 6 ottobre 2009 sulla formazione professionale di base campo professionale «Progettazione nella tecnica della costruzione» con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/817/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2009-817-20190101-it-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/817/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2009-817-20240401-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>campo professionale «Progettazione nella tecnica della <br>costruzione» con attestato federale di capacità (AFC)
 
-del 6 ottobre 2009 (Stato 1° gennaio 2019)
+del 6 ottobre 2009 (Stato 1° aprile 2024)
 
 | 64616 | Progettista nella tecnica della costruzione riscaldamento AFC Gebäudetechnikplanerin Heizung EFZ/ Gebäudetechnikplaner Heizung EFZ Projeteuse en technique du bâtiment chauffage CFC/ Projeteur en technique du bâtiment chauffage CFC |
 |---|---|
@@ -22,9 +22,9 @@ del 6 ottobre 2009 (Stato 1° gennaio 2019)
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:*[^4]*
+ordina:[^5]
 
 # Sezione 1: Oggetto e durata
 
@@ -107,7 +107,7 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 7[^5]
+###### Art. 7[^6]
 
 <sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
@@ -115,7 +115,7 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 <sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^7] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -144,9 +144,9 @@ La formazione professionale pratica si svolge:
 
 # Sezione 5: Piano di formazione e cultura generale
 
-###### Art. 10[^6] Piano di formazione
+###### Art. 10[^8] Piano di formazione
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^9] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -162,7 +162,7 @@ Il piano di formazione:
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
@@ -187,7 +187,7 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
   - 2. diploma di una scuola universitaria professionale in ambito pertinente e almeno tre anni di esperienza professionale nel campo d’insegnamento;
   - 3. i formatori che all’entrata in vigore della presente ordinanza non sono in possesso di un titolo della formazione professionale superiore possono continuare l’attività di formazione se soddisfano i requisiti di cui all’articolo 44 OFPr.
 
-###### Art. 13[^9] Numero massimo di persone in formazione in azienda
+###### Art. 13[^11] Numero massimo di persone in formazione in azienda
 
 <sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
 
@@ -199,15 +199,15 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare un numero maggiore di persone in formazione nelle aziende che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
 
-# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^10]
+# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^12]
 
-###### Art. 14[^11] Documentazione dell’apprendimento
+###### Art. 14[^13] Documentazione dell’apprendimento
 
 <sup>1</sup> Nel corso della formazione professionale pratica la persona in formazione tiene una documentazione dell’apprendimento in cui annota regolarmente i principali lavori eseguiti in relazione alle competenze operative da acquisire.
 
 <sup>2</sup> Almeno una volta al semestre il formatore controlla e firma la documentazione dell’apprendimento e la discute con la persona in formazione.
 
-###### Art. 14a[^12] Rapporto di formazione
+###### Art. 14a[^14] Rapporto di formazione
 
 <sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. A tal fine si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
 
@@ -217,11 +217,11 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 
 <sup>4</sup> Se nonostante le misure concordate gli obiettivi non sono raggiunti o se è a rischio il buon esito della formazione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
 
-###### Art. 15 Documentazione delle prestazioni nella scuola professionale[^13]
+###### Art. 15 Documentazione delle prestazioni nella scuola professionale[^15]
 
 Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
 
-###### Art. 16 Documentazione delle prestazioni nei corsi interaziendali[^14]
+###### Art. 16 Documentazione delle prestazioni nei corsi interaziendali[^16]
 
 <sup>1</sup> Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in formazione mediante controlli delle competenze dopo ogni corso interaziendale.
 
@@ -249,19 +249,19 @@ Nelle procedure di qualificazione si deve dimostrare di aver acquisito le compet
 
 <sup>1</sup>
 
-Nella procedura di qualificazione con esame finale sono esaminati, nel modo sotto elencato, i campi di qualificazione seguenti:[^15]
+Nella procedura di qualificazione con esame finale sono esaminati, nel modo sotto elencato, i campi di qualificazione seguenti:[^17]
 
-- a.[^16]
+- a.[^18]
   «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di 21 ore e ¾; vale quanto segue:
   - 1. l’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base,
   - 2. la persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione,
   - 3. è ammessa la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
-- b.[^17] ...
-- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^18] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b.[^19] ...
+- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^20] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
-###### Art. 20[^19] Superamento della procedura di qualificazione, calcolo e ponderazione delle note
+###### Art. 20[^21] Superamento della procedura di qualificazione, calcolo e ponderazione delle note
 
 <sup>1</sup>
 
@@ -299,7 +299,7 @@ Per nota dei luoghi di formazione si intende la media arrotondata a un decimale 
 
 <sup>4</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interaziendali, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
 
-###### Art. 22[^20] Qualifiche acquisite al di fuori di un ciclo di formazione regolamentato (caso particolare)
+###### Art. 22[^22] Qualifiche acquisite al di fuori di un ciclo di formazione regolamentato (caso particolare)
 
 <sup>1</sup> Per i candidati che hanno acquisito le competenze operative necessarie al di fuori di un ciclo di formazione regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza viene meno la nota dei luoghi di formazione.
 
@@ -341,11 +341,11 @@ La Commissione svizzera per lo sviluppo professionale e la qualità della formaz
 
 - a. da sette a otto rappresentanti dell’Associazione svizzera e del Liechtenstein della tecnica della costruzione «suissetec»;
 - b. un rappresentante dei docenti di materie professionali;
-- c. almeno un rappresentante della Confederazione e almeno uno dei Cantoni.[^21]
+- c. almeno un rappresentante della Confederazione e almeno uno dei Cantoni.[^23]
 
 <sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^22] sulle commissioni. Essa si autocostituisce.
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^24] sulle commissioni. Essa si autocostituisce.
 
 <sup>4</sup>
 
@@ -354,7 +354,7 @@ Essa svolge in particolare i compiti seguenti:
 - a. verifica almeno ogni cinque anni la presente ordinanza e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici; nella verifica tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base;
 - b. se osserva sviluppi che richiedono una modifica della presente ordinanza, chiede all’organizzazione del mondo del lavoro competente di proporre alla SEFRI la corrispondente modifica;
 - c. se osserva sviluppi che richiedono una modifica del piano di formazione, presenta all’organizzazione del mondo del lavoro competente una proposta di adeguamento del piano di formazione;
-- d. esprime un parere riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.[^23]
+- d. esprime un parere riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.[^25]
 
 # Sezione 11: Disposizioni finali
 
@@ -364,8 +364,8 @@ Essa svolge in particolare i compiti seguenti:
 
 Sono abrogati:
 
-- a. il regolamento del 30 settembre 1999[^24] concernente il tirocinio e l’esame finale di tirocinio – Progettista nella tecnica della costruzione, indirizzi professionali riscaldamento (64611), ventilazione (64613) e impianti sanitari (64614);
-- b. il programma del 30 settembre 1999[^25] d’insegnamento professionale – Progettista nella tecnica della costruzione, indirizzi professionali riscaldamento (64611), ventilazione (64613) e impianti sanitari (64614).
+- a. il regolamento del 30 settembre 1999[^26] concernente il tirocinio e l’esame finale di tirocinio – Progettista nella tecnica della costruzione, indirizzi professionali riscaldamento (64611), ventilazione (64613) e impianti sanitari (64614);
+- b. il programma del 30 settembre 1999[^27] d’insegnamento professionale – Progettista nella tecnica della costruzione, indirizzi professionali riscaldamento (64611), ventilazione (64613) e impianti sanitari (64614).
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 22 agosto 2000 concernente i corsi d’introduzione per progettisti nella tecnica della costruzione negli indirizzi professionali riscaldamento (64611), ventilazione (64613) e impianti sanitari (64614).
 
@@ -375,7 +375,7 @@ Sono abrogati:
 
 <sup>2</sup> Chi ripete l’esame finale di tirocinio per progettista nella tecnica della costruzione entro il 31 dicembre 2015 viene valutato, su richiesta, in base al diritto anteriore.
 
-###### Art. 26a[^26] Disposizioni transitorie della modifica del 28 maggio 2018
+###### Art. 26a[^28] Disposizioni transitorie della modifica del 28 maggio 2018
 
 <sup>1</sup> Le persone che hanno iniziato la formazione prima del 1° gennaio 2019 e che ripetono l’esame finale di tirocinio entro il 31 dicembre 2024 sono valutate, su richiesta, in base al diritto anteriore.
 
@@ -391,27 +391,29 @@ Sono abrogati:
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: Nuovo testo giusta il n. I 89 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^5]: Nuovo testo giusta il n. II 89 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
-[^7]: Il piano del 28 maggio 2018 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
-[^8]: RS 412.101.241
-[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
-[^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
+[^5]: Nuovo testo giusta il n. I 89 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Nuovo testo giusta il n. II 89 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^8]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
+[^9]: Il piano del 28 maggio 2018 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^10]: RS 412.101.241
 [^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
-[^12]: Introdotto dal n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
+[^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
 [^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
-[^14]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
+[^14]: Introdotto dal n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
 [^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
 [^16]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
-[^17]: Abrogata dal n. I dell’O della SEFRI del 28 mag. 2018, con effetto dal 1° gen. 2019 (RU 2018 2899).
-[^18]: RS 412.101.241
-[^19]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
-[^20]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
+[^17]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
+[^18]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
+[^19]: Abrogata dal n. I dell’O della SEFRI del 28 mag. 2018, con effetto dal 1° gen. 2019 (RU 2018 2899).
+[^20]: RS 412.101.241
 [^21]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
-[^22]: [RU 1996 1651, 2000 1157, 2008 5949 n. II. RU 2009 6137 n. II 1]
+[^22]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
 [^23]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
-[^24]: FF 1999 8168
-[^25]: FF 1999 8168
-[^26]: Introdotto dal n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
+[^24]: [RU 1996 1651, 2000 1157, 2008 5949 n. II. RU 2009 6137 n. II 1]
+[^25]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
+[^26]: FF 1999 8168
+[^27]: FF 1999 8168
+[^28]: Introdotto dal n. I dell’O della SEFRI del 28 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 2899).
