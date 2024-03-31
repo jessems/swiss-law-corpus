@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/163"
 title: "Ordonnance du 23 février 2005 concernant les véhicules automobiles de la Confédération et leurs conducteurs (OVCC)"
 short: "OVCC"
 lang: "fr"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2005-163-20220601-fr-xml-3.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2005-163-20240401-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant les véhicules automobiles de la Confédération et leu
 
 (OVCC)
 
-du 23 février 2005 (Etat le 1<sup>er</sup> juin 2022)
+du 23 février 2005 (État le 1<sup>er</sup> avril 2024)
 
 Le Conseil fédéral suisse,
 
@@ -165,7 +165,7 @@ Les véhicules officiels peuvent être demandés dans le cadre de l’accompliss
 
 - a. assistance d’hôtes étrangers qui séjournent en Suisse pour une visite officielle;
 - b. représentation d’un département ou de la Confédération envers des représentants étrangers;
-- c. représentation dans les cas pour lesquels l’engagement d’un véhicule officiel est indispensable et proportionnel; la commission de surveillance édicte les directives correspondantes.
+- c.[^31] représentation dans les cas pour lesquels l’engagement d’un véhicule officiel est indispensable et proportionnel.
 
 <sup>2</sup>
 
@@ -177,11 +177,11 @@ Lorsque des missions officielles l’exigent, des véhicules officiels avec chau
 - d. les anciens membres du Conseil fédéral ou les membres des directions d’offices, pour autant qu’ils soient engagés sur ordre du Conseil fédéral;
 - e. les femmes ou hommes d’État étrangers, les organes de direction d’organisations internationales ainsi que les officiers étrangers ayant le rang de général en visite officielle en Suisse.
 
-<sup>3</sup> Des véhicules de protection particulière sont mis à disposition pour le transport des personnes visées à l’art. 6 de l’ordonnance du 24 juin 2020 sur la protection des personnes et des bâtiments relevant de la compétence fédérale[^31], dans la mesure où la protection de ces personnes l’exige.[^32]
+<sup>3</sup> Des véhicules de protection particulière sont mis à disposition pour le transport des personnes visées à l’art. 6 de l’ordonnance du 24 juin 2020 sur la protection des personnes et des bâtiments relevant de la compétence fédérale[^32], dans la mesure où la protection de ces personnes l’exige.[^33]
 
-<sup>4</sup> ...[^33]
+<sup>4</sup> ...[^34]
 
-###### Art. 14a[^34] Demande de transport
+###### Art. 14a[^35] Demande de transport
 
 <sup>1</sup> Les services cités à l’art. 2, al. 1, désignent dans leur domaine de compétence les services qui peuvent annoncer aux postes d’engagement les demandes de transport à bord de véhicules officiels.
 
@@ -197,66 +197,64 @@ Lorsque des missions officielles l’exigent, des véhicules officiels avec chau
 
 <sup>2</sup> Selon le besoin et la disponibilité, les véhicules de service des chefs de département et de la chancelière ou du chancelier de la Confédération peuvent également être utilisés comme véhicules officiels.
 
-<sup>3</sup> Le Département fédéral des affaires étrangères exploite son propre service de véhicules officiels et règle l’engagement des véhicules et conducteurs.[^35]
+<sup>3</sup> Le Département fédéral des affaires étrangères exploite son propre service de véhicules officiels et règle l’engagement des véhicules et conducteurs.[^36]
 
-<sup>4</sup> ...[^36]
+<sup>4</sup> ...[^37]
 
-<sup>5</sup> ...[^37]
+<sup>5</sup> ...[^38]
 
-###### Art. 15a[^38] Conducteurs
+###### Art. 15a[^39] Conducteurs
 
 <sup>1</sup> Les conducteurs de véhicules officiels doivent généralement être recrutés au sein des unités administratives de la Confédération. Le poste d’engagement peut faire appel à des conducteurs externes.
 
 <sup>2</sup> Le personnel militaire engagé pour conduire des véhicules officiels et des véhicules de protection particulière effectue ses missions en emportant l’arme de service, sous réserve des restrictions décidées par le poste d’engagement. L’arme de service doit être utilisée uniquement en cas de légitime défense ou de légitime défense d’autrui.
 
-###### Art. 16 Surveillance
-
-La Chancellerie fédérale assure la surveillance en collaboration avec la Conférence des secrétaires généraux et les tribunaux de la Confédération.
+###### Art. 16[^40]
 
 # Section 4 Instruction des conducteurs
 
 ###### Art. 17 Instruction
 
-<sup>1</sup> Le poste d’engagement est responsable de la formation des conducteurs.[^39]
+<sup>1</sup> Le poste d’engagement est responsable de la formation des conducteurs.[^41]
 
-<sup>1bis</sup> Les employés des services cités à l’art. 2, al. 1, ne peuvent être instruits sur des véhicules de la Confédération qu’avec l’assentiment du service responsable.[^40]
+<sup>1bis</sup> Les employés des services cités à l’art. 2, al. 1, ne peuvent être instruits sur des véhicules de la Confédération qu’avec l’assentiment du service responsable.[^42]
 
 <sup>2</sup> Cet assentiment n’est pas nécessaire pour l’instruction d’apprentis; les accords convenus selon le contrat d’apprentissage sont applicables.
 
-<sup>3</sup> Les employés des services cités à l’art. 2, al. 1, ne peuvent être instruits comme conducteur aux frais de la Confédération que pour les besoins impérieux du service.[^41]
+<sup>3</sup> Les employés des services cités à l’art. 2, al. 1, ne peuvent être instruits comme conducteur aux frais de la Confédération que pour les besoins impérieux du service.[^43]
 
 <sup>4</sup> Si les employés doivent conduire des véhicules de la Confédération pour les besoins du service, la Confédération prend à sa charge les frais relatifs au permis et aux examens cantonaux ainsi que les frais des visites médicales et des contrôles.
 
-###### Art. 18[^42]
+###### Art. 18[^44]
 
 # Section 5 Accidents de la circulation
 
-###### Art. 19[^43] Recours à la police
+###### Art. 19[^45] Recours à la police
 
 Outre les dispositions de l’art. 51 LCR, il faut faire appel à la police si, en cas d’accident ou d’autre sinistre impliquant des véhicules de la Confédération:
 
 - a. le montant des dommages dépasse 5000 francs, ou
 - b. les faits sont peu clairs ou contestés.
 
-###### Art. 20[^44] Déclaration d’accident et avis de sinistre
+###### Art. 20[^46] Déclaration d’accident et avis de sinistre
 
 <sup>1</sup> Les accidents de la circulation et les sinistres doivent toujours être annoncés au supérieur.
 
-<sup>2</sup> ...[^45]
+<sup>2</sup> ...[^47]
 
-<sup>3</sup> Le supérieur transmet dans les cinq jours les déclarations concernant les accidents de la circulation et les sinistres au Centre de dommages du DDPS, au moyen du formulaire «Déclaration d’accident / Avis de sinistre».[^46]
+<sup>3</sup> Le supérieur transmet dans les cinq jours les déclarations concernant les accidents de la circulation et les sinistres au Centre de dommages du DDPS, au moyen du formulaire «Déclaration d’accident / Avis de sinistre».[^48]
 
 <sup>4</sup> Lorsqu’un véhicule privé est utilisé pour les besoins du service, son conducteur doit en outre informer l’assurance automobile privée.
 
 ###### Art. 21 Règlement des sinistres
 
-<sup>1</sup> Le règlement des dommages se fait par le Centre de dommages du DDPS. En cas d’utilisation autorisée d’un véhicule privé à des fins de service, le règlement des dommages s’effectue au préalable par l’assurance automobile privée.[^47]
+<sup>1</sup> Le règlement des dommages se fait par le Centre de dommages du DDPS. En cas d’utilisation autorisée d’un véhicule privé à des fins de service, le règlement des dommages s’effectue au préalable par l’assurance automobile privée.[^49]
 
-<sup>2</sup> Le Centre de dommages du DDPS statue en première instance à l’égard des employés des services cités à l’art. 2, al. 1, sur les recours et les participations aux frais découlant de sinistres en rapport avec des véhicules de la Confédération.[^48]
+<sup>2</sup> Le Centre de dommages du DDPS statue en première instance à l’égard des employés des services cités à l’art. 2, al. 1, sur les recours et les participations aux frais découlant de sinistres en rapport avec des véhicules de la Confédération.[^50]
 
-<sup>3</sup> Les conducteurs de véhicules de la Confédération ne doivent signer aucune reconnaissance de responsabilité.[^49]
+<sup>3</sup> Les conducteurs de véhicules de la Confédération ne doivent signer aucune reconnaissance de responsabilité.[^51]
 
-###### Art. 21a[^50] Réparation des dommages lors de l’utilisation de véhicules privés pour les besoins du service
+###### Art. 21a[^52] Réparation des dommages lors de l’utilisation de véhicules privés pour les besoins du service
 
 <sup>1</sup> Les dommages causés à des personnes ou à des objets lors de l’utilisation de véhicules privés pour les besoins du service et non couverts par l’assurance automobile privée sont remboursés aux employés.
 
@@ -264,25 +262,25 @@ Outre les dispositions de l’art. 51 LCR, il faut faire appel à la police si, 
 
 <sup>3</sup> Aucune réparation n’est accordée aux employés lorsque le dommage a été causé intentionnellement ou par négligence grave.
 
-###### Art. 22[^51] Remise en état
+###### Art. 22[^53] Remise en état
 
 <sup>1</sup> Les véhicules accidentés ne peuvent être remis en état qu’avec l’accord du Centre de dommages du DDPS. Les directives d’une autre teneur édictées par les organes d’instruction ou l’OCRNA sont réservées.
 
-<sup>2</sup> Les entreprises de la Confédération ne sont pas autorisées à effectuer des travaux de remise en état sur des véhicules privés utilisés pour les besoins du service.[^52]
+<sup>2</sup> Les entreprises de la Confédération ne sont pas autorisées à effectuer des travaux de remise en état sur des véhicules privés utilisés pour les besoins du service.[^54]
 
 # Section 6 Acquisition, immatriculation et entretien de véhicules de la Confédération
 
-###### Art. 23[^53] Acquisition de véhicules de l’administration
+###### Art. 23[^55] Acquisition de véhicules de l’administration
 
-<sup>1</sup> Les services cités à l’art. 2, al. 1, let. a, commandent auprès d’armasuisse les véhicules de l’administration à acquérir. Les coûts d’acquisition sont imputés aux crédits des services concernés.[^54]
+<sup>1</sup> Les services cités à l’art. 2, al. 1, let. a, commandent auprès d’armasuisse les véhicules de l’administration à acquérir. Les coûts d’acquisition sont imputés aux crédits des services concernés.[^56]
 
 <sup>2</sup> Si la location ou le leasing de véhicules se révèlent économiquement et écologiquement plus judicieux, il faut préférer ces types d’acquisition à l’achat du véhicule.
 
-<sup>3</sup> Les véhicules destinés aux services cités à l’art. 2, al. 1, let. a, doivent être choisis selon des critères économiques et écologiques, notamment selon le principe du rendement énergétique. Lors de nouvelles acquisitions, le choix doit se porter en principe sur des véhicules dont la technologie est aussi neutre que possible en termes d’émissions de CO<sub>2</sub>.[^55]
+<sup>3</sup> Les véhicules destinés aux services cités à l’art. 2, al. 1, let. a, doivent être choisis selon des critères économiques et écologiques, notamment selon le principe du rendement énergétique. Lors de nouvelles acquisitions, le choix doit se porter en principe sur des véhicules dont la technologie est aussi neutre que possible en termes d’émissions de CO<sub>2</sub>.[^57]
 
-<sup>4</sup> L’acquisition de véhicules personnels de service est régie par l’art. 71 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération[^56].
+<sup>4</sup> L’acquisition de véhicules personnels de service est régie par l’art. 71 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération[^58].
 
-###### Art. 24[^57] Immatriculation et contrôle de véhicules de l’administration
+###### Art. 24[^59] Immatriculation et contrôle de véhicules de l’administration
 
 <sup>1</sup> Les véhicules de l’administration sont immatriculés avec des plaques de contrôle cantonales.
 
@@ -294,21 +292,21 @@ Outre les dispositions de l’art. 51 LCR, il faut faire appel à la police si, 
 
 ###### Art. 25 Entretien de véhicules de l’administration
 
-<sup>1</sup> Les services cités à l’art. 2, al. 1, sont responsables de l’entretien de leurs véhicules de l’administration. Ils mandatent les agences officielles pour les travaux d’entretien. Les crédits d’entretien doivent être inscrits au budget du service concerné.[^58]
+<sup>1</sup> Les services cités à l’art. 2, al. 1, sont responsables de l’entretien de leurs véhicules de l’administration. Ils mandatent les agences officielles pour les travaux d’entretien. Les crédits d’entretien doivent être inscrits au budget du service concerné.[^60]
 
-<sup>2</sup> Les exploitations logistiques de la BLA ne fournissent en principe aucune prestation aux services civils cités à l’art. 2, al. 1. Dans des cas motivés ou pour les véhicules disposant d’un équipement sensible ou classifié, le chef de la BLA peut autoriser des exceptions.[^59]
+<sup>2</sup> Les exploitations logistiques de la BLA ne fournissent en principe aucune prestation aux services civils cités à l’art. 2, al. 1. Dans des cas motivés ou pour les véhicules disposant d’un équipement sensible ou classifié, le chef de la BLA peut autoriser des exceptions.[^61]
 
-###### Art. 26[^60] Mise hors service de véhicules de l’administration
+###### Art. 26[^62] Mise hors service de véhicules de l’administration
 
 <sup>1</sup> Les services cités à l’art. 2, al. 1, sont responsables de la mise hors service.
 
 <sup>2</sup> Ils réalisent les véhicules mis hors service selon les critères et tarifs usuels du marché.
 
-###### Art. 27[^61] Immatriculation de cyclomoteurs
+###### Art. 27[^63] Immatriculation de cyclomoteurs
 
 Les cyclomoteurs sont immatriculés par l’OCRNA avec des plaques de contrôle de la Poste et de la régie (plaques PR).
 
-###### Art. 28[^62] Immatriculation avec des plaques de contrôle militaires
+###### Art. 28[^64] Immatriculation avec des plaques de contrôle militaires
 
 <sup>1</sup> Les véhicules militaires, les véhicules du Service de renseignement de la Confédération et ceux d’armasuisse sont immatriculés par l’OCRNA avec des plaques de contrôle militaires.
 
@@ -316,7 +314,37 @@ Les cyclomoteurs sont immatriculés par l’OCRNA avec des plaques de contrôle 
 
 # Section 7 Dispositions finales
 
-###### Art. 29[^63] Disposition transitoire
+###### Art. 28a[^65] Exécution
+
+<sup>1</sup> Les services visés à l’art. 2, al. 1, sont responsables de l’exécution pour autant qu’aucun autre service ne soit désigné à cette fin dans la présente ordonnance.
+
+<sup>2</sup> Pour les services visés à l’art. 2, al. 1, let. a, le DDPS édicte des directives concernant les principes écologiques régissant l’acquisition et l’utilisation des véhicules de l’administration.
+
+###### Art. 28b[^66] Groupe de travail consacré aux véhicules officiels
+
+<sup>1</sup> La Chancellerie fédérale dirige un groupe de travail consacré aux véhicules officiels.
+
+<sup>2</sup>
+
+Le groupe de travail est responsable de la coordination et des échanges entre les services visés à l’art. 2, al. 1, dans le cadre des tâches suivantes:
+
+- a. il veille à ce que les bases concernant les demandes de transport soient uniformes;
+- b. il veille à ce que les unités administratives adoptent une pratique uniforme;
+- c. il collecte chaque année des indicateurs statistiques concernant les transports officiels;
+- d. il élabore au besoin des recommandations visant à optimiser les transports officiels à l’intention de la Conférence des secrétaires généraux.
+
+<sup>3</sup>
+
+Le groupe de travail est composé d’un représentant de chacune des unités administratives suivantes:
+
+- a. Chancellerie fédérale;
+- b. Secrétariat d’État du Département fédéral des affaires étrangères;
+- c. Office fédéral de la police;
+- d. Secrétariat général du DDPS;
+- e. commandement des Opérations;
+- f. BLA.
+
+###### Art. 29[^67] Disposition transitoire
 
 Les véhicules du Corps des gardes-frontière et des autorités de visite douanière peuvent encore être conduits jusqu’au 31 décembre 2023 au plus tard avec des permis de circulation militaires et des plaques de contrôle militaires.
 
@@ -326,7 +354,7 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 ###### Art. 31 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 15 mars 2005.[^64]
+La présente ordonnance entre en vigueur le 15 mars 2005.[^68]
 
 Annexe
 
@@ -338,18 +366,18 @@ I
 
 Sont abrogés:
 
-- 1. l’ordonnance du 31 mars 1971 concernant les véhicules automobiles de la Confédération et leurs conducteurs (OVCC)[^65];
-- 2. l’ordonnance du 5 décembre 1978 sur les véhicules du Service de sécurité de l’armée et leurs conducteurs[^66];
-- 3. l’ordonnance du 21 novembre 1990 relative à l’utilisation de véhicules de location et de véhicules de la flotte officielle par des agents de la Confédération[^67];
-- 4. l’ordonnance du 20 décembre 1978 sur l’octroi de subventions pour les véhicules à moteur utilisables par l’armée[^68];
-- 5. l’arrêté du Conseil fédéral du 29 novembre 1949 réglant la remise de véhicules à moteur de service[^69];
-- 6. l’ordonnance du DMF du 16 janvier 1967 concernant la remise de véhicules à moteur de service[^70].
+- 1. l’ordonnance du 31 mars 1971 concernant les véhicules automobiles de la Confédération et leurs conducteurs (OVCC)[^69];
+- 2. l’ordonnance du 5 décembre 1978 sur les véhicules du Service de sécurité de l’armée et leurs conducteurs[^70];
+- 3. l’ordonnance du 21 novembre 1990 relative à l’utilisation de véhicules de location et de véhicules de la flotte officielle par des agents de la Confédération[^71];
+- 4. l’ordonnance du 20 décembre 1978 sur l’octroi de subventions pour les véhicules à moteur utilisables par l’armée[^72];
+- 5. l’arrêté du Conseil fédéral du 29 novembre 1949 réglant la remise de véhicules à moteur de service[^73];
+- 6. l’ordonnance du DMF du 16 janvier 1967 concernant la remise de véhicules à moteur de service[^74].
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^71]
+...[^75]
 
 [^1]: RS 172.010
 [^2]: RS 170.32
@@ -381,44 +409,48 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^28]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 399).
 [^30]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 399).
-[^31]: RS 120.72
-[^32]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
-[^33]: Abrogé par le ch. I de l’O du 13 janv. 2016, avec effet au 1er mars 2016 (RO 2016 399).
-[^34]: Introduit par le ch. I de l’O du 13 janv. 2016 (RO 2016 399). Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 399).
-[^36]: Abrogé par le ch. I de l’O du 13 janv. 2016, avec effet au 1er mars 2016 (RO 2016 399).
-[^37]: Introduit par le ch. I de l’O du 14 juin 2013 (RO 2013 1871). Abrogé par le ch. I de l’O du 13 janv. 2016, avec effet au 1er mars 2016 (RO 2016 399).
-[^38]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 399).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 14 fév. 2024, en vigueur depuis le 1er avr. 2024 (RO 2024 87).
+[^32]: RS 120.72
+[^33]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
+[^34]: Abrogé par le ch. I de l’O du 13 janv. 2016, avec effet au 1er mars 2016 (RO 2016 399).
+[^35]: Introduit par le ch. I de l’O du 13 janv. 2016 (RO 2016 399). Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 399).
+[^37]: Abrogé par le ch. I de l’O du 13 janv. 2016, avec effet au 1er mars 2016 (RO 2016 399).
+[^38]: Introduit par le ch. I de l’O du 14 juin 2013 (RO 2013 1871). Abrogé par le ch. I de l’O du 13 janv. 2016, avec effet au 1er mars 2016 (RO 2016 399).
 [^39]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 399).
-[^40]: Anciennement al. 1. Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
-[^42]: Abrogé par le ch. I de l’O du 4 mai 2022, avec effet au 1er juin 2022 (RO 2022 305).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1871).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1871).
-[^45]: Abrogé par le ch. III de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6015).
-[^46]: Nouvelle teneur le ch. III de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1871).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
-[^49]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
-[^50]: Introduit par le ch. III 1 de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4507).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1871).
+[^40]: Abrogé par le ch. I de l’O du 14 fév. 2024, avec effet au 1er avr. 2024 (RO 2024 87).
+[^41]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 399).
+[^42]: Anciennement al. 1. Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
+[^44]: Abrogé par le ch. I de l’O du 4 mai 2022, avec effet au 1er juin 2022 (RO 2022 305).
+[^45]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1871).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1871).
+[^47]: Abrogé par le ch. III de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6015).
+[^48]: Nouvelle teneur le ch. III de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6015).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1871).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
 [^52]: Introduit par le ch. III 1 de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4507).
-[^53]: Nouvelle teneur selon le ch. I de l’O du 22 fév. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 793).
-[^54]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
-[^56]: RS 172.220.111.3
+[^53]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1871).
+[^54]: Introduit par le ch. III 1 de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4507).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 22 fév. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 793).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
 [^57]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 22 fév. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 793).
+[^58]: RS 172.220.111.3
 [^59]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
 [^60]: Nouvelle teneur selon le ch. I de l’O du 22 fév. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 793).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4923).
-[^62]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
-[^63]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
-[^64]: RO 2005 1635
-[^65]: [RO 1971 399; 1983 627 art. 88 ch. 2; 1985 907; 1989 937; 1990 1838 art. 8; 1994 2211 art. 63 ch. 2; 1998 1796 art. 1 ch. 16; 1999 891]
-[^66]: [RO 1978 1982; 1994 1667]
-[^67]: [RO 1990 1838,2002; 1997 2779 ch. II 7; 2000 198 art. 32 ch. 2]
-[^68]: [RO 1979 61; 1985 254; 1988 565; 1990 16]
-[^69]: [RO 1949 1701; 1953 154; 1971 359]
-[^70]: [RO 1967 94]
-[^71]: Les mod. peuvent être consultées au RO 2005 1167.
+[^61]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 22 fév. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 793).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4923).
+[^64]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
+[^65]: Introduit par le ch. I de l’O du 14 fév. 2024, en vigueur depuis le 1er avr. 2024 (RO 2024 87).
+[^66]: Introduit par le ch. I de l’O du 14 fév. 2024, en vigueur depuis le 1er avr. 2024 (RO 2024 87).
+[^67]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 305).
+[^68]: RO 2005 1635
+[^69]: [RO 1971 399; 1983 627 art. 88 ch. 2; 1985 907; 1989 937; 1990 1838 art. 8; 1994 2211 art. 63 ch. 2; 1998 1796 art. 1 ch. 16; 1999 891]
+[^70]: [RO 1978 1982; 1994 1667]
+[^71]: [RO 1990 1838,2002; 1997 2779 ch. II 7; 2000 198 art. 32 ch. 2]
+[^72]: [RO 1979 61; 1985 254; 1988 565; 1990 16]
+[^73]: [RO 1949 1701; 1953 154; 1971 359]
+[^74]: [RO 1967 94]
+[^75]: Les mod. peuvent être consultées au RO 2005 1167.
