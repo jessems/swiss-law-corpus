@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20240301/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20240301-fr-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20240401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’importation de produits agricoles
 
 (Ordonnance sur les importations agricoles, OIAgr)
 
-du 26 octobre 2011 (État le 1<sup>er</sup> mars 2024)
+du 26 octobre 2011 (État le 1<sup>er</sup> avril 2024)
 
 Le Conseil fédéral suisse,
 
@@ -2735,6 +2735,7 @@ Annexe 3
 | 14.2 | Pommes de terre destinées à la transformation | 9250 |
 | 14.2.1 | Augmentation temporaire du contingent tarifaire partiel pour 2024: du 1<sup>er</sup> janvier au 30 juin 2024 | 10 000 |
 | 14.2.2 | Augmentation temporaire du contingent tarifaire partiel pour 2024: du 1<sup>er</sup> février au 30 juin 2024 | 25 000 |
+| 14.2.3 | Augmentation temporaire du contingent tarifaire partiel pour 2024: du 1<sup>er</sup> avril au 31 juillet 2024 | 12 000 |
 | 14.3 | Pommes de terre de table | 6500 |
 | 14.3.1 | Augmentation temporaire du contingent tarifaire partiel pour 2024: du 1<sup>er</sup> février au 15 juillet 2024 | 20 000 |
 | 14.4 | Produits de pommes de terre, dont: | 4000 |

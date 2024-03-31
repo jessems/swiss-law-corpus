@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20240301/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20240301-it-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20240401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione di prodotti agricoli
 
 (Ordinanza sulle importazioni agricole, OIAgr)
 
-del 26 ottobre 2011 (Stato 1° marzo 2024)
+del 26 ottobre 2011 (Stato 1° aprile 2024)
 
 Il Consiglio federale svizzero,
 
@@ -2745,6 +2745,7 @@ Allegato 3
 | **14.2** | **Patate destinate alla valorizzazione** | **9250** |
 | **14.2.1** | **Aumento temporaneo del contingente doganale parziale per il 2024: dal 1° gennaio al 30 giugno 2024** | **10 000** |
 | 14.2.2 | Aumento temporaneo del contingente doganale parziale per il 2024: dal 1° febbraio al 30 giugno 2024 | 25 000 |
+| 14.2.3 | Aumento temporaneo del contingente doganale parziale<br>per il 2024: dal 1° aprile al 31 luglio 2024 | 12 000 |
 | **14.3** | **Patate da tavola** | **6500** |
 | 14.3.1 | Aumento temporaneo del contingente doganale parziale per il 2024: dal 1° febbraio al 15 luglio 2024 | 20 000 |
 | **14.4** | **Prodotti a base di patate, di cui:** | **4000** |
