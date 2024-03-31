@@ -4,8 +4,8 @@ sr: "412.101.221.64"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/645"
 title: "Ordinanza della SEFRI del 17 agosto 2011 sulla formazione professionale di base Cartaia/Cartaio con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/645/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2011-645-20180101-it-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/645/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2011-645-20240401-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Cartaia/Cartaio con <br>attestato federale di capacità (AFC)
 
-del 17 agosto 2011 (Stato 1° gennaio 2018)
+del 17 agosto 2011 (Stato 1° aprile 2024)
 
 | 33004 | Cartaia AFC/Cartaio AFC Papiertechnologin EFZ/Papiertechnologe EFZ Papetière CFC/Papetier CFC |
 |---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:*[^4]*
+ordina:[^5]
 
 # Sezione 1: Oggetto, durata e organizzazione
 
@@ -49,8 +49,8 @@ I cartai di livello AFC svolgono, in particolare, le seguenti attività e si con
 
 Essa è disciplinata da:
 
-- a. l’ordinanza del Ministero Federale Tedesco per l’Economia e la Tecnologia del 20 aprile 2010[^5] sulla formazione professionale di cartaio (*Verordnung über die Berufsausbildung zum Papiertechnologen/zur Papiertechnologin*), compreso il programma quadro di formazione per la professione di cartaia/cartaio;
-- b. il programma quadro d’insegnamento della *Kultusministerkonferenz* del 25 marzo 2010[^6] per la professione di cartaia/cartaio.
+- a. l’ordinanza del Ministero Federale Tedesco per l’Economia e la Tecnologia del 20 aprile 2010[^6] sulla formazione professionale di cartaio (*Verordnung über die Berufsausbildung zum Papiertechnologen/zur Papiertechnologin*), compreso il programma quadro di formazione per la professione di cartaia/cartaio;
+- b. il programma quadro d’insegnamento della *Kultusministerkonferenz* del 25 marzo 2010[^7] per la professione di cartaia/cartaio.
 
 <sup>3</sup> I Cantoni interessati stipulano una convenzione di prestazioni con la scuola di cui al capoverso 1.
 
@@ -66,7 +66,7 @@ Essa è disciplinata da:
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 5[^7]
+###### Art. 5[^8]
 
 <sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
@@ -74,7 +74,7 @@ Essa è disciplinata da:
 
 <sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^9] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -180,9 +180,9 @@ La Commissione per lo sviluppo professionale e la qualità della formazione di c
 
 Sono abrogati:
 
-- a. il regolamento del 14 gennaio 2002[^8] (disposizioni per i germanofoni) concernente il tirocinio e l’esame finale di tirocinio per cartaio/cartaia;
-- b. il regolamento del 6 aprile 1989[^9] (disposizioni per i francofoni e gli italofoni) concernente il tirocinio e l’esame finale di tirocinio nella professione di cartaio.
-- c. il programma del 6 aprile 1989[^10] (disposizioni per i francofoni e gli italofoni) d’insegnamento professionale per gli apprendisti cartai.
+- a. il regolamento del 14 gennaio 2002[^10] (disposizioni per i germanofoni) concernente il tirocinio e l’esame finale di tirocinio per cartaio/cartaia;
+- b. il regolamento del 6 aprile 1989[^11] (disposizioni per i francofoni e gli italofoni) concernente il tirocinio e l’esame finale di tirocinio nella professione di cartaio.
+- c. il programma del 6 aprile 1989[^12] (disposizioni per i francofoni e gli italofoni) d’insegnamento professionale per gli apprendisti cartai.
 
 ###### Art. 17 Disposizioni transitorie
 
@@ -198,11 +198,13 @@ Sono abrogati:
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: Nuovo testo giusta il n. I 117 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^5]: Bundesgesetzblatt 2010 I 17 del 28 apr. 2010; l’O può essere consultata al seguente indirizzo web: www.bibb.de.
-[^6]: Il programma quadro d’insegnamento può essere consultato al seguente indirizzo web: www.bibb.de.
-[^7]: Nuovo testo giusta il n. II 117 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^8]: FF 2002 4170
-[^9]: FF 1989 II 1089
-[^10]: FF 1989 II 1089
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
+[^5]: Nuovo testo giusta il n. I 117 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Bundesgesetzblatt 2010 I 17 del 28 apr. 2010; l’O può essere consultata al seguente indirizzo web: www.bibb.de
+[^7]: Il programma quadro d’insegnamento può essere consultato al seguente indirizzo web: www.bibb.de
+[^8]: Nuovo testo giusta il n. II 117 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^10]: FF 2002 4170
+[^11]: FF 1989 II 1089
+[^12]: FF 1989 II 1089
