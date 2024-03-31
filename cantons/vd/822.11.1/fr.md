@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "822.11.1"
 title: "RÈGLEMENT d'application de la loi du 5 juillet 2005 sur l'emploi"
 lang: "fr"
-version: "2023-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/682f0709-2229-47b8-9c55-9ac0d9bcd98e/html"
+version: "2024-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/822.11.1?id=074bb949-3cac-4798-8e6f-a598204bedf0"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19551"
 format: "portal-html"
 ---
@@ -298,7 +298,7 @@ arrête
 
 ###### Art. 10j Taux de cotisation (Art. 19m, al. 2 LEmp)[^29]
 
-<sup>1</sup> Le taux de cotisation prélevé sur les indemnités de chômage, ainsi que sur les prestations versées au titre de l'APGM, est fixé à 2.8%.
+<sup>1</sup> Le taux de cotisation prélevé sur les indemnités de chômage, ainsi que sur les prestations versées au titre de l'APGM, est fixé à 3.6%.
 
 ###### Art. 10k Frais d'administration de l'APGM (Art. 19n, al. 2 LEmp)[^30]
 
