@@ -4,8 +4,8 @@ sr: "412.101.220.19"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/36"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> décembre 2005 sur la formation professionnelle initiale d'aide-menuisière/aide-menuisier avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/36/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-36-20180101-fr-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/36/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2006-36-20240401-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>d’aide‑menuisière/aide-menuisier avec attestation fédérale de formation professionnelle (AFP)[^1]* [^2]
 
-du 1<sup>er</sup> décembre 2005 (État le 1<sup>er</sup> janvier 2018)
+du 1<sup>er</sup> décembre 2005 (État le 1<sup>er</sup> avril 2024)
 
 | 30506 | Aide-menuisière AFP/Aide-menuisier AFP Schreinerpraktikerin EBA/Schreinerpraktiker EBA Falegname CFP |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^3], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^4], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^3], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^4], <br>vu l’art. 4*a*, al. 1[^5], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^6],
 
-arrête:[^6]
+arrête:[^7]
 
 # Section 1 Objet, domaines spécifiques et durée<sup>2</sup>
 
@@ -45,7 +45,7 @@ Les aides-menuisiers se distinguent notamment par les activités et les comporte
 Les aides-menuisiers de niveau AFP peuvent choisir entre les domaines spécifiques suivants:
 
 - a. menuiserie;
-- b. fabrication de fenêtres[^7].
+- b. fabrication de fenêtres[^8].
 
 <sup>4</sup> Le domaine spécifique choisi est inscrit dans le contrat d’apprentissage avant le début de la formation professionnelle initiale<sup>6</sup>.
 
@@ -101,7 +101,7 @@ Les compétences sociales et personnelles concernent les domaines suivants:
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 7[^8]
+###### Art. 7[^9]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -109,7 +109,7 @@ Les compétences sociales et personnelles concernent les domaines suivants:
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^10], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -251,7 +251,7 @@ Pour le calcul de la note globale, les domaines de qualification sont pris en co
 
 <sup>3</sup> Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles pendant 2 semestres, la nouvelle note d’école compte.
 
-<sup>4</sup> Pour les personnes qui suivent à nouveau les cours interentreprises pendant deux semestres, c’est la nouvelle note d’école des cours 5 et 7 ou la note d’un examen complémentaire qui compte[^9].
+<sup>4</sup> Pour les personnes qui suivent à nouveau les cours interentreprises pendant deux semestres, c’est la nouvelle note d’école des cours 5 et 7 ou la note d’un examen complémentaire qui compte[^11].
 
 ###### Art. 20 Cas particuliers
 
@@ -282,7 +282,7 @@ La Commission suisse pour le développement professionnel et la qualité de la f
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne tombe pas dans le champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^10]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne tombe pas dans le champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^12]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -297,7 +297,7 @@ La commission est chargée des tâches suivantes:
 
 <sup>1</sup> Les autorités cantonales compétentes décident de la reconnaissance de l’équivalence de formations pilotes et de titres de même valeur que l’attestation fédérale de formation professionnelle (AFP).
 
-<sup>2</sup> La modification du 15 novembre 2012 concerne les personnes qui ont commencé leur formation après le 1<sup>er</sup> janvier 2013[^11].
+<sup>2</sup> La modification du 15 novembre 2012 concerne les personnes qui ont commencé leur formation après le 1<sup>er</sup> janvier 2013[^13].
 
 ###### Art. 24 Entrée en vigueur
 
@@ -305,17 +305,19 @@ La commission est chargée des tâches suivantes:
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 16 à 21) entrent en vigueur le 1<sup>er</sup> janvier 2008.
 
-<sup>3</sup> La présente modification du 15 novembre 2012 entre en vigueur le 1<sup>er</sup> janvier 2013[^12].
+<sup>3</sup> La présente modification du 15 novembre 2012 entre en vigueur le 1<sup>er</sup> janvier 2013[^14].
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: Version du 15 nov. 2012, en vigueur depuis le 1er janv. 2013
 [^3]: RS 412.10
 [^4]: RS 412.101
-[^5]: RS 822.115
-[^6]: Nouvelle teneur selon le ch. I 12 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^7]: Introduit par la mod. du 15 nov. 2012, en vigueur depuis le 1er janv. 2013.
-[^8]: Nouvelle teneur selon le ch. II 12 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^9]: Version du 15 nov. 2012, en vigueur depuis le 1er janv. 2013.
-[^10]: RS 172.31
-[^11]: Introduit par la mod. du 15 nov. 2012, en vigueur depuis le 1er janv. 2013.
-[^12]: Introduit par la mod. du 15 nov. 2012, en vigueur depuis le 1er janv. 2013.
+[^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^6]: RS 822.115
+[^7]: Nouvelle teneur selon le ch. I 12 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^8]: Introduit par la mod. du 15 nov. 2012, en vigueur depuis le 1er janv. 2013.
+[^9]: Nouvelle teneur selon le ch. II 12 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^10]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^11]: Version du 15 nov. 2012, en vigueur depuis le 1er janv. 2013.
+[^12]: RS 172.31
+[^13]: Introduit par la mod. du 15 nov. 2012, en vigueur depuis le 1er janv. 2013.
+[^14]: Introduit par la mod. du 15 nov. 2012, en vigueur depuis le 1er janv. 2013.

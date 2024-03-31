@@ -4,8 +4,8 @@ sr: "412.101.220.19"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/36"
 title: "Ordinanza della SEFRI del 1° dicembre 2005 sulla formazione professionale di base Falegname con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/36/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2006-36-20180101-it-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/36/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2006-36-20240401-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Falegname CFP con certificato federale <br>di formazione pratica (CFP)[^1]
 
-del 1° dicembre 2005 (Stato 1° gennaio 2018)
+del 1° dicembre 2005 (Stato 1° aprile 2024)
 
 | 30506 | Falegname CFP |
 |---|---|
@@ -22,9 +22,9 @@ del 1° dicembre 2005 (Stato 1° gennaio 2018)
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^2] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^2] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione professionale (OFPr); <br>visto l’articolo 4*a* capoverso 1[^4] dell’ordinanza del 28 settembre 2007[^5] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:[^5]
+ordina:[^6]
 
 # Sezione 1: Oggetto, orientamenti e durata<sup>1</sup>
 
@@ -47,7 +47,7 @@ I falegnami CFP svolgono, in particolare, le seguenti attività e si contraddist
 La professione di falegname di livello CFP prevede i seguenti orientamenti:
 
 - a. falegnameria;
-- b. costruzione di finestre[^6].
+- b. costruzione di finestre[^7].
 
 <sup>4</sup> L’orientamento viene riportato nel contratto di tirocinio prima dell’inizio della formazione professionale di base<sup>5</sup>.
 
@@ -103,7 +103,7 @@ La competenza sociale e personale comprende:
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 7[^7]
+###### Art. 7[^8]
 
 <sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
@@ -111,7 +111,7 @@ La competenza sociale e personale comprende:
 
 <sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^9] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -253,7 +253,7 @@ Per il calcolo della nota complessiva valgono i campi di qualificazione con la s
 
 <sup>3</sup> Se si ripetono due semestri di insegnamento professionale, fa stato la nuova nota scolastica.
 
-<sup>4</sup> Se si ripetono i corsi interaziendali durante due semestri, fa stato la nuova nota scolastica dei corsi 5 e 7 oppure la nota di un esame sostituivo[^8].
+<sup>4</sup> Se si ripetono i corsi interaziendali durante due semestri, fa stato la nuova nota scolastica dei corsi 5 e 7 oppure la nota di un esame sostituivo[^10].
 
 ###### Art. 20 Casi particolari
 
@@ -284,7 +284,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità per falegnam
 
 <sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^9] sulle commissioni. Essa si autocostituisce.
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^11] sulle commissioni. Essa si autocostituisce.
 
 <sup>4</sup>
 
@@ -299,7 +299,7 @@ La Commissione ha i seguenti compiti:
 
 <sup>1</sup> L’autorità cantonale competente decide in merito al riconoscimento dell’equipollenza delle formazioni pilota precedenti o di titoli a livello del certificato federale di formazione pratica (CFP).
 
-<sup>2</sup> La modifica del 15 novembre 2012 si applica a tutte le persone che hanno cominciato la formazione dopo il 1° gennaio 2013[^10].
+<sup>2</sup> La modifica del 15 novembre 2012 si applica a tutte le persone che hanno cominciato la formazione dopo il 1° gennaio 2013[^12].
 
 ###### Art. 24 Entrata in vigore
 
@@ -307,15 +307,18 @@ La Commissione ha i seguenti compiti:
 
 <sup>2</sup> Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 16–21) entrano in vigore il 1° gennaio 2008.
 
-<sup>3</sup> La presente modifica del 15 novembre 2012 entra in vigore il 1° gennaio 2013<sup>9</sup>.
+<sup>3</sup> La presente modifica del 15 novembre 2012 entra in vigore il 1° gennaio 2013[^13].
 
-[^1]: RU 2006 201 Versione del 15 novembre 2012, in vigore dal 1° gennaio 2013
+[^1]: RU 2006 201 Versione del 15 nov. 2012, in vigore dal 1° gen. 2013.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nuovo testo giusta il n. I 12 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: Aggiunto mediante modifica del 15 novembre 2012, in vigore dal 1° gennaio 2013
-[^7]: Nuovo testo giusta il n. II 12 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^8]: Versione del 15 novembre 2012, in vigore dal 1° gennaio 2013
-[^9]: RS 172.31
-[^10]: Aggiunto mediante modifica del 15 novembre 2012, in vigore dal 1° gennaio 2013.
+[^4]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^5]: RS 822.115
+[^6]: Nuovo testo giusta il n. I 12 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^7]: Aggiunto mediante modifica del 15 novembre 2012, in vigore dal 1° gennaio 2013
+[^8]: Nuovo testo giusta il n. II 12 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^10]: Versione del 15 nov. 2012, in vigore dal 1° gen. 2013.
+[^11]: RS 172.31
+[^12]: Aggiunto mediante mod. del 15 nov. 2012, in vigore dal 1° gen. 2013.
+[^13]: Aggiunto mediante mod. del 15 nov. 2012, in vigore dal 1° gen. 2013.

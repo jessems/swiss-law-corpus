@@ -4,8 +4,8 @@ sr: "412.101.220.19"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/36"
 title: "Verordnung des SBFI vom 1. Dezember 2005 über die berufliche Grundbildung Schreinerpraktikerin/Schreinerpraktiker mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/36/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2006-36-20180101-de-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/36/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2006-36-20240401-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Schreinerpraktikerin/Schreinerpraktiker <br>mit eidgenössischem Berufsattest (EBA)[^1]
 
-vom 1. Dezember 2005 (Stand am 1. Januar 2018)
+vom 1. Dezember 2005 (Stand am 1. April 2024)
 
 | 30506 | Schreinerpraktikerin EBA/Schreinerpraktiker EBA |
 |---|---|
@@ -22,9 +22,9 @@ vom 1. Dezember 2005 (Stand am 1. Januar 2018)
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV) <br>und auf Artikel 4*a* Absatz 1[^4] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^5] (ArGV 5),
 
-verordnet:[^5]
+verordnet:[^6]
 
 # 1. Abschnitt: Gegenstand, Schwerpunkte und Dauer
 
@@ -47,9 +47,9 @@ Die Schreinerpraktikerinnen und Schreinerpraktiker zeichnen sich insbesondere du
 Innerhalb des Berufs der Schreinerpraktikerin oder des Schreinerpraktikers auf Stufe EBA gibt es folgende Schwerpunkte:
 
 - a. Schreinerei;
-- b. Fensterbau[^6].
+- b. Fensterbau[^7].
 
-<sup>4</sup> Der Schwerpunkt wird vor Beginn der beruflichen Grundbildung im Lehrvertrag festgehalten<sup>6</sup>.
+<sup>4</sup> Der Schwerpunkt wird vor Beginn der beruflichen Grundbildung im Lehrvertrag festgehalten.
 
 ###### Art. 2 Dauer und Beginn
 
@@ -103,7 +103,7 @@ Die Sozial- und Selbstkompetenz umfasst:
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 7[^7]
+###### Art. 7[^8]
 
 <sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
@@ -111,7 +111,7 @@ Die Sozial- und Selbstkompetenz umfasst:
 
 <sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^9] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -253,7 +253,7 @@ Für die Berechnung der Gesamtnote zählen die Qualifikationsbereiche mit folgen
 
 <sup>3</sup> Wird der berufskundliche Unterricht während 2 Semestern wiederholt, so zählt die neue Erfahrungsnote.
 
-<sup>4</sup> Werden die überbetrieblichen Kurse während 2 Semestern wiederholt, so zählt die neue Erfahrungsnote der Kurse 5 und 7 oder die Note einer Ersatzprüfung[^8].
+<sup>4</sup> Werden die überbetrieblichen Kurse während 2 Semestern wiederholt, so zählt die neue Erfahrungsnote der Kurse 5 und 7 oder die Note einer Ersatzprüfung[^10].
 
 ###### Art. 20 Spezialfälle
 
@@ -284,7 +284,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für Schreine
 
 <sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^9]. Sie konstituiert sich selbst.
+<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^11]. Sie konstituiert sich selbst.
 
 <sup>4</sup>
 
@@ -299,7 +299,7 @@ Die Kommission hat folgende Aufgaben:
 
 <sup>1</sup> Über die Anerkennung einer Gleichwertigkeit bisheriger Pilotausbildungen bzw. Abschlüsse der Stufe des eidgenössischen Berufsattests (EBA) entscheidet die zuständige kantonale Behörde.
 
-<sup>2</sup> Die Änderung vom 15. November 2012 gilt für Lernende, die ihre Bildung nach dem 1. Januar 2013 begonnen haben[^10].
+<sup>2</sup> Die Änderung vom 15. November 2012 gilt für Lernende, die ihre Bildung nach dem 1. Januar 2013 begonnen haben[^12].
 
 ###### Art. 24 Inkrafttreten
 
@@ -307,15 +307,18 @@ Die Kommission hat folgende Aufgaben:
 
 <sup>2</sup> Die Bestimmungen über das Qualifikationsverfahren, die Ausweise und die Titel (Art. 16–21) treten am 1. Januar 2008 in Kraft.
 
-<sup>3</sup> Diese Änderung vom 15. November 2012 tritt am 1. Januar 2013 in Kraft<sup>10</sup>.
+<sup>3</sup> Diese Änderung vom 15. November 2012 tritt am 1. Januar 2013 in Kraft[^13].
 
-[^1]: Fassung vom 15. November 2012, in Kraft ab 1. Januar 2013
+[^1]: Fassung vom 15. November 2012, in Kraft ab 1. Januar 2013.
 [^2]: SR 412.10
 [^3]: SR 412.101
-[^4]: SR 822.115
-[^5]: Fassung gemäss Ziff. I 12 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^6]: Eingefügt durch die Änderung vom 15. November 2012, in Kraft ab 1. Januar 2013
-[^7]: Fassung gemäss Ziff. II 12 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^8]: Fassung vom 15. November 2012, in Kraft ab 1. Januar 2013
-[^9]: SR 172.31
-[^10]: Eingefügt durch die Änderung vom 15. November 2012, in Kraft ab 1. Januar 2013
+[^4]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^5]: SR 822.115
+[^6]: Fassung gemäss Ziff. I 12 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^7]: Eingefügt durch die Änderung vom 15. November 2012, in Kraft ab 1. Januar 2013.
+[^8]: Fassung gemäss Ziff. II 12 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^10]: Fassung vom 15. November 2012, in Kraft ab 1. Januar 2013.
+[^11]: SR 172.31
+[^12]: Eingefügt durch die Änderung vom 15. November 2012, in Kraft ab 1. Januar 2013.
+[^13]: Eingefügt durch die Änderung vom 15. November 2012, in Kraft ab 1. Januar 2013.
