@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.01"
 title: "Règlement d’exécution de la loi sur les eaux"
 lang: "fr"
-version: "2024-02-27"
-source: "https://www.lexfind.ch/tolv/235875/fr"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/238835/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31377"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 2 05.01: Règlement d’exécution de la loi sur les eaux (REaux-GE)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 février 2024
+Dernières modifications au 1er avril 2024
 
 Règlement d’exécution de la loi
 sur les eaux
@@ -153,7 +153,7 @@ l'espace minimal pour tous les cours d'eau du canton quel que soit leur statut f
 3 La perte de terrain peut être indemnisée par le département sur demande écrite du propriétaire concerné :
 a) lorsque des travaux de stabilisation ou de protection sont refusés pour maintenir les fonctions écologiques
 du cours d'eau;
-b) en cas d'enlèvement d'ouvrages de protection dans le cadre de la renaturation d'un cours d'eau.(6)
+b) en cas d'enlèvement d'ouvrages de protection dans le cadre de la renaturation d'un cours d'eau. (6)
 
 Section 2
 
@@ -166,7 +166,7 @@ ou faible, et est caractérisé par son intensité et par la probabilité d'occu
 2 Dans les zones de danger élevé ou moyen, les objets tels que clôtures, dépôts ou autres installations dont les
 caractéristiques sont propres à modifier le bon écoulement des crues est interdit.
 3 Le département fixe les objectifs et les recommandations de protection des personnes et des biens contre les
-dangers dus aux crues en fonction de leur importance et de leur vulnérabilité.(6)
+dangers dus aux crues en fonction de leur importance et de leur vulnérabilité. (6)
 Art. 10(6) Surfaces inondables
 La réduction des surfaces inondables ne peut être admise que si les fonctions de laminage et d'écrêtage sont
 préservées de manière à assurer la sécurité des personnes et des biens, et ce conformément aux objectifs
@@ -266,7 +266,7 @@ Art. 19
 Planification
 1 Les projets de plans régionaux d'évacuation des eaux sont établis et mis à jour par le département en
 collaboration avec un comité consultatif composé des communes concernées, des associations de protection
-de l’environnement, du voisinage et des autres partenaires concernés. (6)
+de l’environnement, du voisinage et des autres partenaires concernés.(6)
 2 Le département vérifie, d'une part, que les projets de plans généraux d'évacuation des eaux établis par les
 communes sont conformes à la législation applicable en matière de protection des eaux et il contrôle, d'autre
 part, la conformité de tout nouveau projet de construction par rapport à ces plans. Il exige, au besoin, les
@@ -317,7 +317,7 @@ Art. 24
 Obligations et conditions de raccordement
 1 Lors de la réalisation ou de la transformation du réseau public existant, les propriétaires sont tenus d'adapter
 le système d'évacuation des eaux de leur bien-fonds conformément aux exigences du département, aux normes
-des associations professionnelles et à l'état de la technique. (6)
+des associations professionnelles et à l'état de la technique.(6)
 2 Le département peut imposer aux propriétaires des mesures de gestion des eaux pluviales à la parcelle, telles
 que l'infiltration si les conditions locales le permettent, ou la rétention. Lorsque de telles mesures ne sont pas
 envisageables, les raccordements se font en système séparatif dans la mesure où cela n'implique pas des
@@ -336,7 +336,7 @@ des véhicules les plus lourds.
 plusieurs chambres de contrôle doivent être réalisées sur le bien-fonds privé conformément aux exigences du
 département.(6)
 4 Le département peut accorder une dérogation à cette obligation lorsque la réalisation de telles chambres n'est
-techniquement pas possible ou engendre des coûts disproportionnés. (6)
+techniquement pas possible ou engendre des coûts disproportionnés.(6)
 Art. 26
 Plan des canalisations privées, attestations et contrats
 1 Pour des nouvelles constructions et lors de transformations importantes, le propriétaire remet au département
@@ -538,7 +538,8 @@ c) 4 représentants des milieux de la pêche et de protection de la nature.
 d) 1 à 2 représentants des exploitants bénéficiaires des concessions des barrages;
 e) le chef du service de la surveillance et de la protection des eaux et des milieux aquatiques (13);
 f) 1 représentant du service de l'aménagement des eaux et de la pêche(13);
-g) 1 représentant du service de la biodiversité de l’office cantonal de l'agriculture et de la nature(11).
+g) 1 représentant de la direction de la biodiversité et des forêts de l'office cantonal de l'agriculture et de la
+nature.(14)
 Art. 47(3) Organisation et fonctionnement
 1 La commission se réunit aussi souvent que nécessaire, mais au minimum une fois par an. Elle est présidée
 par un représentant de l’administration cantonale.
@@ -547,12 +548,10 @@ Art. 48(3) Rôle des exploitants des barrages
 Les exploitants des barrages sont tenus de fournir à la commission toutes les informations nécessaires à la
 compréhension des problématiques. Ils tiennent en particulier à jour un tableau de bord avec des indicateurs
 couvrant tous les domaines du développement durable.
-Art. 49(3)
-
-Rémunération
 Source SILGENEVE PUBLIC, 8
 
 rsGE L 2 05.01: Règlement d’exécution de la loi sur les eaux (REaux-GE)
+Art. 49(3) Rémunération
 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les
 commissions officielles, du 10 mars 2010.
 
@@ -610,6 +609,7 @@ a. : 1/2 (d. : 1/3 >> 1/2)
 12. n.t. : 23/1, 27/5; a. : 20/3, 23/3
 13. n.t. : rectification selon 7C/1, B 2 05
 (46/e, 46/f)
+14. n.t. : 46/g
 
 Date
 d'adoption
@@ -656,5 +656,9 @@ vigueur
 
 21.12.2019
 27.02.2024
+
+20.03.2024
+
+01.04.2024
 
 Source SILGENEVE PUBLIC, 9
