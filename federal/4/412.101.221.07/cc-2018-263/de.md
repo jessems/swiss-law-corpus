@@ -4,8 +4,8 @@ sr: "412.101.221.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/263"
 title: "Verordnung des SBFI vom 15. März 2018 über die berufliche Grundbildung Medizinische Praxisassistentin/Medizinischer Praxisassistent mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/263/20190701/de/xml/fedlex-data-admin-ch-eli-cc-2018-263-20190701-de-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/263/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2018-263-20240401-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,14 +13,14 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Medizinische Praxisassistentin/<br>Medizinischer Praxisassistent <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 15. März 2018 (Stand am 1. Juli 2019)
+vom 15. März 2018 (Stand am 1. April 2024)
 
 | 86915 | Medizinische Praxisassistentin EFZ/<br>Medizinischer Praxisassistent EFZ Assistante médicale CFC/Assistant médical CFC Assistente di studio medico AFC |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung vom <br>28. September 2007[^4] (ArGV 5),
 
 verordnet:
 
@@ -101,7 +101,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 <sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^5] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -130,7 +130,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -152,7 +152,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 | 2 | Kurs 6 | Gerätschaften für Laboruntersuchungen prüfen, bedienen, reinigen und warten patientenspezifische Laboranalysen unter Vorgaben des Qualitätsmanagements durchführen und die Laborparameter beurteilen Analysedaten validieren, mit den Standardwerten vergleichen und interpretieren sowie die Daten an die Ärztin / den Arzt weiterleiten | 4 Tage |
 | 2 | Kurs 7 | bildgebende Untersuchungen analog und digital im Niedrigdosisbereich bei Thorax und Extremitäten durchführen und die Vorgaben zum Strahlenschutz einhalten die Bildqualität beurteilen und die Bilder der Ärztin / dem Arzt weiterleiten | 6 Tage |
 | 2 | Kurs 8 | therapeutische Massnahmen gemäss Vorgaben patientengerecht durchführen | 1 Tag |
-| 3 | Kurs 9**[^5]** | Patientinnen/Patienten und das Sprechzimmer für spezifische diagnostische oder therapeutische Massnahmen durch die Ärztin / den Arzt vorbereiten Patientinnen/Patienten über die notwendigen Vorbereitungen und den geplanten Ablauf der Sprechstunde instruieren der Ärztin / dem Arzt in der Sprechstunde assistieren und diagnostische Massnahmen durchführen | 1 Tag |
+| 3 | Kurs 9**[^7]** | Patientinnen/Patienten und das Sprechzimmer für spezifische diagnostische oder therapeutische Massnahmen durch die Ärztin / den Arzt vorbereiten Patientinnen/Patienten über die notwendigen Vorbereitungen und den geplanten Ablauf der Sprechstunde instruieren der Ärztin / dem Arzt in der Sprechstunde assistieren und diagnostische Massnahmen durchführen | 1 Tag |
 | 3 | Kurs 10 | Gerätschaften für Laboruntersuchungen prüfen, bedienen, reinigen und warten patientenspezifische Laboranalysen unter Vorgaben des Qualitätsmanagements durchführen und die Laborparameter beurteilen Analysedaten validieren, mit den Standardwerten vergleichen und interpretieren sowie die Daten an die Ärztin / den Arzt weiterleiten | 2 Tage |
 | 3 | Kurs 11 | bildgebende Untersuchungen analog und digital im Niedrigdosisbereich bei Thorax und Extremitäten durchführen und die Vorgaben zum Strahlenschutz einhalten die Bildqualität beurteilen und die Bilder der Ärztin / dem Arzt weiterleiten | 1 Tag |
 | 3. | Kurs 12 | therapeutische Massnahmen gemäss Vorgaben patientengerecht durchführen Nachsorge und Prävention von Komplikationen gemäss Vorgaben planen und ausführen | 2 Tage |
@@ -164,7 +164,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^6] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -175,7 +175,7 @@ Der Bildungsplan hat folgenden Inhalt:
   - 1. dem Berufsbild,
   - 2. der Übersicht über die Handlungskompetenzbereiche und die Handlungskompetenzen,
   - 3. dem Anforderungsniveau des Berufes.
-- b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus; dabei führt er auch für die Anwendung ionisierender Strahlen die Anforderungen an die Strahlenschutzausbildung von Personen im Bereich der Medizin nach Artikel 182 Absatz 1 Buchstabe i der Strahlenschutzverordnung vom 26. April 2017[^7] sowie die Bildungsinhalte nach Anhang 2 Tabellen 1–4 der Strahlenschutz-Ausbildungsverordnung vom 26. April 2017[^8] genauer aus.
+- b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus; dabei führt er auch für die Anwendung ionisierender Strahlen die Anforderungen an die Strahlenschutzausbildung von Personen im Bereich der Medizin nach Artikel 182 Absatz 1 Buchstabe i der Strahlenschutzverordnung vom 26. April 2017[^9] sowie die Bildungsinhalte nach Anhang 2 Tabellen 1–4 der Strahlenschutz-Ausbildungsverordnung vom 26. April 2017[^10] genauer aus.
 - c. Er bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
 
 <sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.
@@ -267,7 +267,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | Position | Handlungskompetenzbereiche | Prüfungsform und Dauer |  | Gewichtung |
 |---|---|---|---|---|
 |  |  | praktisch | mündlich |  |
-| 1[^9] | Organisieren und Administrieren der medizinischen Praxis Assistieren in der medizinischen Sprechstunde und Durchführen von diagnostischen Massnahmen | 20 Min. | 10 Min. | 15 % |
+| 1[^11] | Organisieren und Administrieren der medizinischen Praxis Assistieren in der medizinischen Sprechstunde und Durchführen von diagnostischen Massnahmen | 20 Min. | 10 Min. | 15 % |
 | 2 | Durchführen von Laboruntersuchungen und Beurteilen der Laborparameter | 60 Min. |  | 30 % |
 | 3 | Durchführen von bildgebender Diagnostik Beurteilen der Bildqualität | 30 Min. | 15 Min. | 40 % |
 | 4 | Ausführen von therapeutischen Massnahmen | 45 Min. |  | 15 % |
@@ -285,7 +285,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 4 | Durchführen von bildgebender Diagnostik und Beurteilung der Bildqualität | 30 Min. | 30 % |
 | 5 | Ausführen von therapeutischen Massnahmen | 30 Min. | 15 % |
 
-- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^12] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -394,13 +394,13 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 8. Juli 2009[^11] über die berufliche Grundbildung Medizinische Praxisassistentin / Medizinischer Praxisassistent mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 8. Juli 2009[^13] über die berufliche Grundbildung Medizinische Praxisassistentin / Medizinischer Praxisassistent mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
-<sup>1</sup> Ausweise DVSA für Arztgehilfinnen mit Röntgenberechtigung, die ihre Ausbildung bis am 31. Dezember 1998 abgeschlossen haben, bleiben dem eidgenössischen Fähigkeitszeugnis gemäss Reglement vom 12. September 1994[^12] über die Ausbildung und die Lehrabschlussprüfung der Medizinischen Praxisassistentin / des Medizinischen Praxisassistenten gleichgestellt.
+<sup>1</sup> Ausweise DVSA für Arztgehilfinnen mit Röntgenberechtigung, die ihre Ausbildung bis am 31. Dezember 1998 abgeschlossen haben, bleiben dem eidgenössischen Fähigkeitszeugnis gemäss Reglement vom 12. September 1994[^14] über die Ausbildung und die Lehrabschlussprüfung der Medizinischen Praxisassistentin / des Medizinischen Praxisassistenten gleichgestellt.
 
-<sup>2</sup> Lernende, die ihre Bildung als medizinische Praxisassistentin / medizinischer Praxisassistent vor dem 1. Januar 2019 begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2023.[^13]
+<sup>2</sup> Lernende, die ihre Bildung als medizinische Praxisassistentin / medizinischer Praxisassistent vor dem 1. Januar 2019 begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2023.[^15]
 
 <sup>3</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für medizinische Praxisassistentin oder medizinischer Praxisassistent bis zum 31. Dezember 2023 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.
 
@@ -412,14 +412,16 @@ Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: SR 412.101.241
-[^5]: Die Berichtigung vom 28. Aug. 2018 betrifft nur den französischen Text (AS 2018 3077).
-[^6]: Der Bildungsplan vom 15. März 2018 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^7]: SR 814.501
-[^8]: SR 814.501.261
-[^9]: Fassung gemäss Ziff. I der V der SBFI vom 21. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1655).
-[^10]: SR 412.101.241
-[^11]: [AS 2009 4545, 2012 4577, 2017 7331]
-[^12]: BBl 1995 III 329
-[^13]: Fassung gemäss Ziff. I der V der SBFI vom 21. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1655).
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^6]: SR 412.101.241
+[^7]: Die Berichtigung vom 28. Aug. 2018 betrifft nur den französischen Text (AS 2018 3077).
+[^8]: Der Bildungsplan vom 15. März 2018 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z
+[^9]: SR 814.501
+[^10]: SR 814.501.261
+[^11]: Fassung gemäss Ziff. I der V der SBFI vom 21. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1655).
+[^12]: SR 412.101.241
+[^13]: [AS 2009 4545, 2012 4577, 2017 7331]
+[^14]: BBl 1995 III 329
+[^15]: Fassung gemäss Ziff. I der V der SBFI vom 21. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1655).
