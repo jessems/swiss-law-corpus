@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Verordnung vom 19. Juni 1995 über die Typengenehmigung von Strassenfahrzeugen (TGV)"
 short: "TGV"
 lang: "de"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20220401/de/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20220401-de-xml-13.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20240401/de/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20240401-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Typengenehmigung <br>von Strassenfahrzeugen
 
 (TGV)
 
-vom 19. Juni 1995 (Stand am 1. April 2022)
+vom 19. Juni 1995 (Stand am 1. April 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -469,7 +469,8 @@ Es unterstehen folgende serienmässig hergestellte Gegenstände der Typengenehmi
   - – Richtungsblinker;
   - – obligatorische und fakultative akustische Warnvorrichtungen.
   - [tab] Ausgenommen sind:
-  - – Richtungsblinker von Fahrrädern.
+  - – Richtungsblinker von Fahrrädern;
+  - – akustische Fahrzeug-Warnsysteme zur Sicherstellung der Hörbarkeit (Art. 82 Abs. 1bis VTS).
 - 2.3
   Weitere Fahrzeugsysteme, Fahrzeugteile, Ausrüstungsgegenstände sowie Schutzvorrichtungen für Fahrzeugbenützer:
   - – Ersatzschalldämpfer, die nicht bereits mit dem Fahrzeug typengenehmigt sind;
@@ -614,7 +615,7 @@ Anhang 5
 [^63]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5805).
 [^64]: Aufgehoben durch Ziff. I der V vom 14. Okt. 2009, mit Wirkung seit 1. April 2010 (AS 2009 5805).
 [^65]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5805).
-[^66]: Titel eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5805).
+[^66]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5805).
 [^67]: Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 95).
 [^68]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5805).
 [^69]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5805).
