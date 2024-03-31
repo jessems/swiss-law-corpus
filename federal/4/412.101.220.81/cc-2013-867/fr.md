@@ -4,8 +4,8 @@ sr: "412.101.220.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/867"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> novembre 2013 sur la formation professionnelle initiale dans le champ professionnel «construction de voies de communication» avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/867/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-867-20180101-fr-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/867/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2013-867-20240401-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale champ professionnel «construction de voies de communication» avec attestation fédérale de formation professionnelle (AFP)[^1]*
 
-du 1<sup>er</sup> novembre 2013 (État le 1<sup>er</sup> janvier 2018)
+du 1<sup>er</sup> novembre 2013 (État le 1<sup>er</sup> avril 2024)
 
 | 51422 | Assistante-constructrice de voies ferrées AFP/ Assistant-constructeur de voies ferrées AFP Gleisbaupraktikerin EBA/Gleisbaupraktiker EBA Addetta alla costruzione di binari CFP/ Addetto alla costruzione di binari CFP |
 |---|---|
@@ -26,9 +26,9 @@ Le Secrétariat d’État à la formation, à la recherche et à l’innovation 
 
 vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],
 
-vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:[^5]
+arrête:[^6]
 
 # Section 1 Objet et durée
 
@@ -36,7 +36,7 @@ arrête:[^5]
 
 <sup>1</sup>
 
-Les dénominations officielles des professions dans le champ professionnel «construction de voies de communication» sont :
+Les dénominations officielles des professions dans le champ professionnel «construction de voies de communication» sont:
 
 - a. assistante-constructrice de voies ferrées AFP/assistant-constructeur de voies ferrées AFP
 - b. assistante-constructrice de fondations AFP/assistant-constructeur de fondations AFP;
@@ -53,7 +53,7 @@ Les spécialistes du champ professionnel «construction de voies de communicatio
 - c. les assistants-constructeurs de voies ferrées AFP veillent à ce que le transport des personnes et des marchandises s’effectue sur un réseau ferré sûr et fiable. Ils aident à remplacer des aiguillages et des voies ou à construire de nouveaux tronçons ferroviaires; ils construisent des voies ballastées ou sur béton et exécutent des travaux de bétonnage ou d’aménagement;
 - d. les assistants-constructeurs de fondations AFP veillent à ce que le fond sur lequel les bâtiments ou les voies de communication seront construits ultérieurement soit solide et sûr. Ils aident à consolider le sol, à sécuriser des fouilles et à tenir compte du niveau de la nappe phréatique;
 - e. les constructeurs de sols industriels et de chapes AFP aident à réaliser et à entretenir d’une part des sols industriels et des chapes flottantes dans des halles de fabriques et des entrepôts et d’autre part des revêtements de sol servant de supports pour des tapis, des parquets ou d’autres revêtements de sol dans des constructions publiques ou privées;
-- f. les poseurs de pierres AFP aident à embellir les vielles villes, les esplanades, les parcs et les jardins, les bordures, les séparateurs de trafic et les trottoirs en procédant à des travaux de pavage. A cette fin, ils maîtrisent différents procédés de pose. Ils aident à exécuter des travaux de terrassement et à poser des conduites, à réaliser des puits et des bordures ou à exécuter de petits travaux de bétonnage;
+- f. les poseurs de pierres AFP aident à embellir les vielles villes, les esplanades, les parcs et les jardins, les bordures, les séparateurs de trafic et les trottoirs en procédant à des travaux de pavage. À cette fin, ils maîtrisent différents procédés de pose. Ils aident à exécuter des travaux de terrassement et à poser des conduites, à réaliser des puits et des bordures ou à exécuter de petits travaux de bétonnage;
 - g. les assistants-constructeurs de routes CFC aident à construire tous les types de chaussées, à poser des revêtements de bitume, à construire des places et des trottoirs, des pistes cyclables et des chemins pédestres, de petits murs et des escaliers ainsi que des giratoires et des îlots pour piétons, à poser dans le sol les conduites électriques et d’eau et à réaliser des puits.
 
 ###### Art. 2 Durée et début
@@ -122,7 +122,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5[^6]
+###### Art. 5[^7]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -130,17 +130,17 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^8], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
-# Section 4 Etendue de la formation dans les différents lieux de formation et langue d’enseignement
+# Section 4 Étendue de la formation dans les différents lieux de formation et langue d’enseignement
 
 ###### Art. 6 Formation à la pratique professionnelle dans l’entreprise et dans d’autres lieux de formation comparables
 
 La formation à la pratique professionnelle en entreprise s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 4 jours par semaine.
 
-###### Art. 7 Ecole professionnelle
+###### Art. 7 École professionnelle
 
 <sup>1</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 720 périodes d’enseignement. Celles-ci sont réparties selon le tableau suivant:
 
@@ -150,13 +150,13 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 | – Exécution des travaux généraux de construction de voies de communication | 40 | 40 | 80 |
 | – Domaines de compétences opérationnelles spécifiques à la profession | 120 | 120 | 240 |
 | Total | 200 | 200 | 400 |
-| c. Culture générale | 120 | 120 | 240 |
+| b. Culture générale | 120 | 120 | 240 |
 | c. Sport | 40 | 40 | 80 |
 | Total des périodes d’enseignement | 360 | 360 | 720 |
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -172,7 +172,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 Les jours et les contenus sont répartis sur 4 à 6 cours comme suit:
 
-- a. Cours interentreprises communs à toutes les professions
+- a. Cours interentreprises communs à toutes les professions:
 
 | Cours | Domaine de compétences opérationnelles | Contenu | AA | Jours |
 |---|---|---|---|---|
@@ -182,7 +182,7 @@ Les jours et les contenus sont répartis sur 4 à 6 cours comme suit:
 
 AA = année d’apprentissage
 
-- b. Cours interentreprises spécifiques aux assistants-constructeurs de voies ferrées AFP
+- b. Cours interentreprises spécifiques aux assistants-constructeurs de voies ferrées AFP:
 
 | Cours | Domaine de compétences opérationnelles | Contenu | AA | Jours |
 |---|---|---|---|---|
@@ -190,7 +190,7 @@ AA = année d’apprentissage
 | ACVF2 | Exécution des travaux de construction de voies ferrées | – Entretien des voies et des aiguillages– Exécution des travaux d’aménagement | 2<sup>e</sup> | 5 |
 | Nombre total de jours de cours |  | 10 |  |  |
 
-- c. Cours interentreprises spécifiques aux assistants-constructeurs de fondations AFP
+- c. Cours interentreprises spécifiques aux assistants-constructeurs de fondations AFP:
 
 | Cours | Domaine de compétences opérationnelles | Contenu | AA | Jours |
 |---|---|---|---|---|
@@ -198,7 +198,7 @@ AA = année d’apprentissage
 | ACF2 | Exécution des travaux de fondation | – Exécution des travaux d’ancrage, de raidissement et d’injection – Exécution des travaux de battage de pieux et de fonçage | 2<sup>e</sup> | 5 |
 | Nombre total de jours de cours |  | 10 |  |  |
 
-- d. Cours interentreprises spécifiques aux assistants-constructeurs de sols industriels et de chapes AFP
+- d. Cours interentreprises spécifiques aux assistants-constructeurs de sols industriels et de chapes AFP:
 
 | Cours | Domaine de compétences opérationnelles | Contenu | AA | Jours |
 |---|---|---|---|---|
@@ -208,7 +208,7 @@ AA = année d’apprentissage
 | ACSC4 | Exécution de travaux sur des chapes et des sols industriels | Revêtements en béton et en résine synthétique:– Vérification et préparation du fond– Réalisation de joints et de profils de finition et exécution de travaux annexes– Réalisation de chapes flottantes et des sols industriels | 2<sup>e</sup> | 5 |
 | Nombre total de jours de cours |  | 25 |  |  |
 
-- e. Cours interentreprises spécifiques aux poseurs de pierres AFP
+- e. Cours interentreprises spécifiques aux poseurs de pierres AFP:
 
 | Cours | Domaine de compétences opérationnelles | Contenu | AA | Jours |
 |---|---|---|---|---|
@@ -217,7 +217,7 @@ AA = année d’apprentissage
 | APP3 | Exécution de travaux de pose de pierres Exécution de travaux de construction de routes | – Piquetages– Pavages de surfaces– Dallages en pierre naturelle– Bordures | 2<sup>e</sup> | 5 |
 | Nombre total de jours de cours |  | 20 |  |  |
 
-- f. Cours interentreprises spécifiques aux assistants-constructeurs de routes AFP
+- f. Cours interentreprises spécifiques aux assistants-constructeurs de routes AFP:
 
 | Cours | Domaine de compétences opérationnelles | Contenu | AA | Jours |
 |---|---|---|---|---|
@@ -282,7 +282,7 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 ###### Art. 13 Rapport de formation
 
-<sup>1</sup> Le formateur établit à la fin de chaque semestre un rapport attestant le niveau atteint par la personne en formation. A cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il en discute avec la personne en formation au moins une fois par semestre.
+<sup>1</sup> Le formateur établit à la fin de chaque semestre un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il en discute avec la personne en formation au moins une fois par semestre.
 
 <sup>2</sup> Le formateur et la personne en formation conviennent si nécessaire de mesures permettant d’atteindre les objectifs de la formation et fixent des délais. Ils gardent une trace écrite des décisions et des mesures prises.
 
@@ -307,7 +307,7 @@ Les écoles professionnelles documentent les prestations des personnes en format
 Est admise aux procédures de qualification la personne qui a suivi la formation professionnelle initiale:
 
 - a. conformément à la présente ordonnance;
-- b. dans une institution de formation accréditée par le canton; ou
+- b. dans une institution de formation accréditée par le canton, ou
 - c.
   dans un autre cadre que celui d’une filière de formation réglementée et qui:
   - 1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
@@ -318,7 +318,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
 
-###### Art. 18 Etendue et organisation de la procédure de qualification <br>avec examen final
+###### Art. 18 Étendue et organisation de la procédure de qualification <br>avec examen final
 
 <sup>1</sup>
 
@@ -347,7 +347,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1 | Organisation du travail et application des mesures de sécurité au travail et de protection de la santé et de l’environnement Exécution de travaux généraux dans la construction de voies de communication | 30 min |  | 30 % |
 | 2 | Exécution de travaux spécifiques à la profession | 30 min | 30 min | 70 % |
 
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006[^8] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale.
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006[^10] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale.
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -357,7 +357,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 
 La procédure de qualification avec examen final est réussie si:
 
-- a. la note du domaine de qualification «travail pratique» est supérieure ou égale à 4; et
+- a. la note du domaine de qualification «travail pratique» est supérieure ou égale à 4, et
 - b. la note globale est supérieure ou égale à 4.
 
 <sup>2</sup> La note globale correspond à la moyenne, arrondie à la première décimale, des notes pondérées des domaines de qualification de l’examen final et de la note d’expérience pondérée.
@@ -414,10 +414,10 @@ Pour le calcul de la note globale, les notes sont pondérées de la manière sui
 
 L’AFP autorise ses titulaires à porter le titre légalement protégé ci-après correspondant à la profession apprise:
 
-- a. «assistante-constructrice de voies ferrées AFP»/«assistant-constructeur voies ferrées AFP»; ou
-- b. «assistante-constructrice de fondations AFP/assistant-constructeur de fondations AFP»; ou
-- c. «assistante-constructrice de sols industriels et de chapes AFP»/«assistant-constructeur de sols industriels et de chapes AFP»; ou
-- d. «poseuse de pierres AFP»/«poseur de pierres AFP»; ou
+- a. «assistante-constructrice de voies ferrées AFP»/«assistant-constructeur voies ferrées AFP», ou
+- b. «assistante-constructrice de fondations AFP/assistant-constructeur de fondations AFP», ou
+- c. «assistante-constructrice de sols industriels et de chapes AFP»/«assistant-constructeur de sols industriels et de chapes AFP», ou
+- d. «poseuse de pierres AFP»/«poseur de pierres AFP», ou
 - e. «assistante-constructrice de routes AFP»/«assistant-constructeur de routes AFP».
 
 <sup>3</sup>
@@ -473,7 +473,7 @@ La commission est chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation du droit en vigueur
 
-<sup>1</sup> L’ordonnance du SEFRI du 18 décembre 2007 sur la formation professionnelle initiale dans le champ professionnel «construction de voies de communication» est abrogée[^9].
+<sup>1</sup> L’ordonnance du SEFRI du 18 décembre 2007 sur la formation professionnelle initiale dans le champ professionnel «construction de voies de communication» est abrogée[^11].
 
 <sup>2</sup> L’approbation du plan de formation pour le champ professionnel «construction de voies de communication» du 18 décembre 2007 est révoquée.
 
@@ -492,9 +492,11 @@ La commission est chargée des tâches suivantes:
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 56 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Nouvelle teneur selon le ch. II 56 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^7]: RS 412.101.241
-[^8]: RS 412.101.241
-[^9]: RS 412.101.220.81
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 56 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Nouvelle teneur selon le ch. II 56 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^9]: RS 412.101.241
+[^10]: RS 412.101.241
+[^11]: RS 412.101.220.81
