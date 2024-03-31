@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.1"
 title: "Kantonales Bevölkerungsschutz- und Zivilschutzgesetz"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200816/fr"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/253733/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20792"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ format: "pdf"
 Loi
 cantonale sur la protection de la population et sur la protection civile
 (LCPPCi)
-du 19.03.2014 (état au 01.04.2021)
+du 19.03.2014 (état au 01.04.2024)
 
 Le Grand Conseil du canton de Berne,
 en application de l’article 37 de la Constitution cantonale 1), vu les articles 6, 27,
-alinéa 3, 27a, alinéa 4, 38, alinéa 1, 47, 67, alinéa 1 et 75, alinéa 3 de la loi fé dérale du 4 octobre 2002 sur la protection de la population et sur la protection
+alinéa 3, 27a, alinéa 4, 38, alinéa 1, 47, 67, alinéa 1 et 75, alinéa 3 de la loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection
 civile (LPPCi)2), les articles 4, alinéa 1, 10, 11 et 14 de la loi fédérale du 6 octobre 1966 sur la protection des biens culturels en cas de conflit armé 3) ainsi
 que l’article 54 de la loi fédérale du 8 octobre 1992 sur l’approvisionnement
 économique du pays (loi sur l’approvisionnement du pays, LAP)4),
@@ -28,16 +28,14 @@ sur proposition du Conseil-exécutif,
 arrête:
 
 1 Généralités
-Art. 1
-Objet
+Art. 1 Objet
 1
 La présente loi règle les tâches cantonales en matière de protection de la population et de protection civile.
 2
 
 Elle définit les compétences et responsabilités et fixe les principes de la collaboration entre organisations partenaires de la protection de la population applicables pour se préparer et faire face aux catastrophes, situations d’urgence,
 événements majeurs et grandes manifestations.
-Art. 2
-Notions
+Art. 2 Notions
 1
 Une catastrophe ou une situation d’urgence est une mise en danger imminente de la sécurité et de l’ordre publics ou une situation de détresse sociale
 qui ne peuvent plus être maîtrisées avec les seuls moyens et compétences
@@ -69,16 +67,14 @@ la population.
 Une grande manifestation est un événement prévisible, organisé et limité
 dans le temps qui nécessite l’intervention d’éléments du système coordonné de
 protection de la population.
-Art. 3
-Compétence
+Art. 3 Compétence
 1
 Les communes sont les principales responsables de la protection de la population et de la protection civile.
 2
 
 Le canton règle le pilotage du système et le controlling.
 
-Art. 4
-Subsidiarité
+Art. 4 Subsidiarité
 1
 Sous réserve de l’article 9, les organes compétents des arrondissements administratifs ou du canton n’interviennent en cas de catastrophes ou en situation
 d’urgence que si la commune ou l’arrondissement administratif n’en est plus
@@ -86,8 +82,7 @@ capable ou sollicite de l’aide.
 
 2 Protection de la population
 2.1 Principes
-Art. 5
-Système coordonné de la protection de la population
+Art. 5 Système coordonné de la protection de la population
 1
 Les organisations partenaires suivantes collaborent au sein de la protection
 de la population:
@@ -115,17 +110,15 @@ e
 
 la protection civile, chargée de protéger la population, d’assister les personnes en quête de protection, de protéger les biens culturels, d’appuyer
 les organes de conduite et les autres organisations partenaires ainsi que
-d’effectuer des travaux de remise en état et des interventions en faveur de
-la collectivité.
+d’effectuer des travaux de remise en état et des interventions en faveur
+de la collectivité.
 2
 En fonction des besoins, d’autres organisations ou institutions publiques ou
 privées ou des particuliers peuvent être tenus de collaborer au système coordonné de la protection de la population, en particulier pour les cours et les
 exercices. Le Conseil-exécutif règle les détails par voie d’ordonnance.
-Art. 6
-Objectifs des organisations partenaires
+Art. 6 Objectifs des organisations partenaires
 1
-En cas de catastrophe, en situation d’urgence ou lors d’un événement majeur,
-l’action des organisations partenaires poursuit les trois objectifs suivants:
+En cas de catastrophe, en situation d’urgence ou lors d’un événement majeur, l’action des organisations partenaires poursuit les trois objectifs suivants:
 a
 b
 c
@@ -134,8 +127,7 @@ la protection de la population et de ses bases d’existence,
 le maintien de la liberté d’action,
 le rétablissement de l’ordre.
 
-Art. 7
-Tâches des organisations partenaires
+Art. 7 Tâches des organisations partenaires
 1
 Les tâches que doivent accomplir les organisations partenaires en cas de catastrophe, en situation d’urgence ou lors d’un événement majeur sont notamment les suivantes:
 a
@@ -166,8 +158,7 @@ limiter les effets des dommages existants et empêcher les dommages indirects.
 
 4
 
-Art. 8
-Organes de conduite
+Art. 8 Organes de conduite
 1
 Le canton, les arrondissements administratifs et les communes mettent sur
 pied des organes de conduite pour
@@ -183,8 +174,7 @@ en situation d’urgence ou lors d’un événement majeur,
 le conseil aux autorités politiques supérieures et la préparation de leurs
 décisions.
 
-Art. 9
-Compétence cantonale
+Art. 9 Compétence cantonale
 1
 Lorsque les prescriptions fédérales n’en disposent pas autrement, le canton
 assure la coordination générale de la protection de la population en particulier
@@ -201,13 +191,11 @@ risque d’événement de nature nucléaire, biologique ou chimique,
 danger pour la sécurité publique,
 événement majeur, grande manifestation et dangers particuliers.
 
-Art. 10
-Capacité d’agir des autorités
+Art. 10 Capacité d’agir des autorités
 1
 Les autorités s’efforcent de garantir leur capacité d’agir dans le cadre des
 structures ordinaires. Elles veillent à assurer un état de préparation approprié.
-Art. 11
-Aide supralocale
+Art. 11 Aide supralocale
 1
 La commune touchée par une catastrophe ou une situation d’urgence peut
 demander une aide supralocale au canton, à titre subsidiaire, en s’adressant à
@@ -216,8 +204,7 @@ l’organe de conduite compétent.
 
 Les communes sont tenues de fournir, dans les limites de leurs possibilités,
 une aide supralocale, intercantonale ou transfrontalière.
-Art. 12
-Aide intercantonale et transfrontalière
+Art. 12 Aide intercantonale et transfrontalière
 1
 L’autorité cantonale coordonne l’aide intercantonale.
 2
@@ -233,8 +220,7 @@ Le Conseil-exécutif conclut les conventions nécessaires.
 521.1
 
 2.2 Mesures préparatoires
-Art. 13
-Préparation
+Art. 13 Préparation
 1
 Les autorités se préparent, d’entente avec les organisations partenaires et sur
 la base d’une analyse des dangers, à faire face à des catastrophes, à des situations d’urgence et à des événements majeurs. Cette préparation comprend
@@ -252,8 +238,7 @@ préparatoires. *
 
 Le canton peut apporter une contribution financière à l’élaboration de plans
 d’urgence. Le Conseil-exécutif règle les détails par voie d’ordonnance.
-Art. 14
-Alarme
+Art. 14 Alarme
 1
 Pour l’alarme, le service compétent de la Direction de la sécurité établit le
 plan de sonorisation et coordonne l’acquisition des sirènes conformément aux
@@ -265,16 +250,14 @@ Les communes assurent la transmission de l’alarme à la population conforméme
 
 Elles veillent, sur leur territoire, à la diffusion des consignes de comportement
 et à l’entretien des installations d’alarme.
-Art. 15
-Contrats
+Art. 15 Contrats
 1
 Le Conseil-exécutif conclut avec d’autres cantons, des communes, des institutions privées ou des particuliers des contrats de prestations sur les mesures
 préparatoires, qui règlent notamment les obligations financières du canton.
 
 2.3 Organes, moyens et compétences
 2.3.1 Canton
-Art. 16
-Organes et moyens
+Art. 16 Organes et moyens
 1
 Le Conseil-exécutif dispose en particulier des moyens suivants pour faire face
 aux catastrophes et aux situations d’urgence:
@@ -309,9 +292,7 @@ Il recourt en premier lieu aux services de sauvetage pour faire face aux événe
 5
 
 Le chancelier ou la chancelière est le délégué ou la déléguée du Conseil-exécutif en cas de catastrophe ou en situation d’urgence.
-Art. 17
-
-Organe de conduite cantonal (OCCant)
+Art. 17 Organe de conduite cantonal (OCCant)
 1. Organisation
 1
 Le Conseil-exécutif fixe l’organisation de l’OCCant et ses compétences par
@@ -325,8 +306,7 @@ et les membres du groupe de base OCCant.
 
 Il désigne le secrétariat de l’OCCant.
 
-Art. 18
-2. Attributions
+Art. 18 2. Attributions
 1
 L’OCCant assume la responsabilité générale de la protection de la population
 dans le canton.
@@ -347,8 +327,7 @@ se conformant à l’article 17, alinéa 1, puis informe le Conseil-exécutif.
 
 521.1
 
-Art. 19
-Organes de conduite des échelons inférieurs
+Art. 19 Organes de conduite des échelons inférieurs
 1
 Le Conseil-exécutif édicte des prescriptions sur la structure de l’organe de
 conduite de l’arrondissement administratif (OCAA) et de l’organe de conduite
@@ -362,8 +341,7 @@ Il règle l’instruction, le financement et l’assurance de ces organes.
 Il fixe les exigences pour le contrôle de la capacité d’engagement de l’OCAA.
 
 2.3.2 Arrondissement administratif
-Art. 20
-Tâches
+Art. 20 Tâches
 1
 Le préfet ou la préfète organise la conduite et la coordination au niveau de
 l’arrondissement administratif.
@@ -377,11 +355,11 @@ domaine de compétence.
 Il ou elle vérifie périodiquement la préparation et la capacité d’engagement
 des OCCne, des formations d’engagement communales et des postes
 d’alarme des communes, selon les prescriptions du service compétent de la Direction de la sécurité et en collaboration avec elle. *
-Art. 21
-Organes et moyens
+Art. 21 Organes et moyens
 1
-Pour faire face à une catastrophe, à une situation d’urgence ou à un événe ment majeur, le préfet ou la préfète dispose en particulier de l’OCAA ou du soutien en personnel nécessaire pour accomplir les tâches de coordination, ainsi
-que des moyens attribués par le canton.
+Pour faire face à une catastrophe, à une situation d’urgence ou à un événement majeur, le préfet ou la préfète dispose en particulier de l’OCAA ou du
+soutien en personnel nécessaire pour accomplir les tâches de coordination,
+ainsi que des moyens attribués par le canton.
 2
 
 Si nécessaire, il ou elle désigne une personne responsable de la coordination
@@ -391,8 +369,7 @@ des interventions sur place.
 Il ou elle peut solliciter ou se procurer d’autres moyens, d’entente avec les organes compétents, en s’adressant à l’OCCant.
 
 2.3.3 Commune
-Art. 22
-Responsabilité
+Art. 22 Responsabilité
 1
 La commune est responsable de faire face aux catastrophes et de maîtriser
 les situations d’urgence sur son territoire.
@@ -401,8 +378,7 @@ les situations d’urgence sur son territoire.
 
 8
 
-Art. 23
-Tâches
+Art. 23 Tâches
 1
 La commune recense périodiquement les risques et les dangers potentiels,
 selon les prescriptions du service compétent de la Direction de la sécurité. *
@@ -414,8 +390,7 @@ et met en place les moyens requis pour faire face aux événements.
 
 L’organe compétent fixe l’organisation d’urgence, les tâches et compétences
 de l’organe de conduite, et la planification d’urgence au sens de l’article 13, alinéa 1.
-Art. 24
-Organes et moyens
+Art. 24 Organes et moyens
 1
 Pour faire face aux catastrophes et maîtriser les situations d’urgence, le
 conseil communal dispose en particulier des moyens suivants:
@@ -440,16 +415,14 @@ les institutions privées et les particuliers liés par contrat,
 le poste d’alarme de la commune.
 2
 Il peut solliciter des spécialistes auprès des organes compétents et les engager.
-Art. 25
-Organe de conduite régional
+Art. 25 Organe de conduite régional
 1
 Plusieurs communes d’un même arrondissement administratif peuvent créer
 ensemble un organe de conduite régional (OCRég).
 2
 
 La création d’un OCRég impliquant des communes de différents arrondissements administratifs requiert l’accord préalable de la Direction de la sécurité. *
-Art. 26
-Conduite supralocale
+Art. 26 Conduite supralocale
 1
 Les tâches de conduite et de coordination incombent à l’OCAA ou à l’OCCant
 en cas de catastrophe ou en situation d’urgence dépassant le cadre de la commune ou de la région, sous réserve de l’article 4.
@@ -467,7 +440,7 @@ conduite est assurée par les formations engagées.
 Art. 27
 1
 Les organes de police du canton et des communes assument les tâches qui
-leur incombent en cas de catastrophe, en situation d’urgence et lors d’événements majeurs conformément à la loi du 8 juin 1997 sur la police (LPol) 1).
+leur incombent en cas de catastrophe, en situation d’urgence et lors d’événements majeurs conformément à la loi du 8 juin 1997 sur la police (LPol)5).
 2
 
 Ils se chargent des tâches de coordination initiales dans la région sinistrée.
@@ -500,10 +473,10 @@ Des dispositions contractuelles dérogatoires sont réservées.
 2.4.2 Sapeurs-pompiers
 Art. 28
 1
-Les sapeurs-pompiers remplissent leur mission en cas de catastrophe, en situation d’urgence ou lors d’événement majeur, conformément à la loi du 20 janvier 1994 sur la protection contre le feu et sur les sapeurs-pompiers (LPFSP) 2).
+Les sapeurs-pompiers remplissent leur mission en cas de catastrophe, en situation d’urgence ou lors d’événement majeur, conformément à la loi du 20 janvier 1994 sur la protection contre le feu et sur les sapeurs-pompiers (LPFSP)6).
 
-1)
-2)
+5)
+6)
 
 RSB 551.1
 RSB 871.11
@@ -513,14 +486,12 @@ RSB 871.11
 10
 
 2.4.3 Services de santé
-Art. 29
-Services publics et privés
+Art. 29 Services publics et privés
 1
 Les services de santé publics et privés tels qu’hôpitaux, services de sauvetage, cabinets médicaux et pharmacies assument leurs tâches dans le cadre
 du Service sanitaire coordonné afin de garantir l’accès de la population aux
 soins médicaux.
-Art. 30
-Service sanitaire coordonné
+Art. 30 Service sanitaire coordonné
 1
 Le Service sanitaire coordonné assure, en cas de catastrophe, en situation
 d’urgence ou lors d’événement majeur, la coordination des moyens sanitaires
@@ -529,8 +500,7 @@ engagés par le service public, les organisations privées et la Confédération
 
 Le service compétent de la Direction de la santé, des affaires sociales et de
 l’intégration dirige le Service sanitaire coordonné et ordonne les mesures requises. L’article 31 est réservé. *
-Art. 31
-Compétences
+Art. 31 Compétences
 1
 En cas de catastrophe ou en situation d’urgence, le Conseil-exécutif est habilité
 a
@@ -608,8 +578,7 @@ de l’information au public.
 12
 
 2.6.2 Assistance
-Art. 36
-Assistance des personnes en quête de protection
+Art. 36 Assistance des personnes en quête de protection
 1
 Le canton et les communes mettent à disposition des installations pour loger,
 restaurer et assister les personnes en quête de protection.
@@ -631,14 +600,12 @@ personnes en quête de protection.
 
 Pour restaurer et assister les personnes en quête de protection, le canton et
 les communes peuvent recourir aux services d’oeuvres d’entraide, d’organisations caritatives des Eglises ou de bénévoles.
-Art. 37
-Assistance psychologique et spirituelle
+Art. 37 Assistance psychologique et spirituelle
 1
 Le Conseil-exécutif définit les mesures d’assistance psychologique et spirituelle au personnel engagé, aux victimes et à leurs proches.
 
 2.6.3 Réquisition
-Art. 38
-Attributions
+Art. 38 Attributions
 1
 Les autorités sont habilitées à réquisitionner les moyens nécessaires (biens
 mobiliers ou immobiliers, animaux) lorsque, en cas de catastrophe ou en situation d’urgence, les moyens publics ne suffisent plus et que les moyens privés
@@ -652,8 +619,7 @@ indemnité.
 
 Les attributions de la Confédération sont réservées.
 
-Art. 39
-Responsabilité et indemnisation
+Art. 39 Responsabilité et indemnisation
 1
 L’autorité de réquisition assume la responsabilité incombant à la personne qui
 détient l’objet réquisitionné ou en est propriétaire.
@@ -667,14 +633,12 @@ perte d’objets réquisitionnés.
 521.1
 
 2.6.4 Approvisionnement économique
-Art. 40
-Tâches générales
+Art. 40 Tâches générales
 1
 Le canton, les communes ainsi que les entreprises et organisations économiques remplissent les tâches qui leur incombent de par la loi dans le domaine
 de l’approvisionnement économique du pays et veillent à ce que les organes et
 moyens nécessaires soient toujours disponibles.
-Art. 41
-Canton
+Art. 41 Canton
 1
 Les tâches qui incombent au canton sont assumées par les Directions compétentes en la matière, par la Chancellerie d’Etat et par les préfets et préfètes.
 2
@@ -684,22 +648,19 @@ Le service compétent de la Direction de la sécurité dirige, coordonne et surv
 
 Le Conseil-exécutif peut, en fonction de la situation et aussi longtemps que
 nécessaire, attribuer aux organes d’exécution cantonaux compétents du personnel de l’administration cantonale avec son infrastructure.
-Art. 42
-Communes
+Art. 42 Communes
 1
 Les communes désignent un organe compétent et en fixent l’organisation selon les prescriptions cantonales.
 2
 
 Sur injonction du service compétent de la Direction de la sécurité, elles
 prennent les mesures qui s’imposent pour préparer l’approvisionnement économique. *
-Art. 43
-Economie privée
+Art. 43 Economie privée
 1
 L’économie privée est tenue de renseigner les services cantonaux compétents, en tout temps et conformément au droit fédéral, sur l’exécution des mesures ordonnées par la Confédération en matière d’approvisionnement économique.
 
 2.7 Infrastructure
-Art. 44
-Installations et matériel
+Art. 44 Installations et matériel
 1
 Le canton, les communes et les organisations partenaires acquièrent et entretiennent dans leur domaine de compétence le matériel ainsi que les installations nécessaires pour faire face aux catastrophes, aux situations d’urgence et
 aux événements majeurs.
@@ -711,8 +672,7 @@ Le Conseil-exécutif fixe les tâches et les compétences par voie d’ordonnanc
 
 14
 
-Art. 45
-Moyens de communication
+Art. 45 Moyens de communication
 1
 La personne qui gère un système d’alarme ou de transmission est tenue de
 transmettre en tout temps les alarmes et les messages.
@@ -723,8 +683,7 @@ réseau cantonal de communications sécurisées sert en premier lieu aux besoins
 3
 
 Les utilisateurs et utilisatrices garantissent la disponibilité du personnel assurant le fonctionnement des moyens de communication et se chargent de la formation technique, conformément aux directives du service compétent de la Direction de la sécurité. *
-Art. 46
-Communication et logiciels
+Art. 46 Communication et logiciels
 1
 Le Conseil-exécutif détermine les logiciels et moyens de communication utilisés dans le canton en cas de catastrophe et en situation d’urgence, ainsi que
 les interfaces qui le relient aux communes et aux organisations partenaires.
@@ -739,8 +698,7 @@ travail le personnel nécessaire.
 
 3 Protection civile
 3.1 Principes et organisation
-Art. 47
-Structure
+Art. 47 Structure
 1
 Les communes créent leur propre organisation de protection civile, ou des organisations régionales de protection civile.
 2
@@ -763,12 +721,10 @@ La Direction de la sécurité peut autoriser des dérogations dans des cas parti
 
 521.1
 
-Art. 48
-Formations cantonales
+Art. 48 Formations cantonales
 1
 Le service compétent de la Direction de la sécurité met sur pied des formations cantonales pour accomplir les tâches spéciales qui incombent au canton. *
-Art. 49
-Attribution, incorporation
+Art. 49 Attribution, incorporation
 1
 Lors du recrutement auquel elle procède, la Confédération affecte les personnes astreintes au service à une fonction de base et les incorpore à l’organisation de protection civile à laquelle leur commune de domicile est affiliée.
 2
@@ -794,8 +750,7 @@ dans les formations cantonales. *
 
 Le service compétent de la Direction de la sécurité et les communes tiennent
 le contrôle des personnes astreintes qui leur sont attribuées. *
-Art. 50
-Durée du service actif
+Art. 50 Durée du service actif
 1
 Le service actif s’étend en principe de la 20e à la 40e année.
 2
@@ -805,8 +760,7 @@ L’organisation de protection civile décide d’un transfert anticipé dans la
 
 Le service compétent de la Direction de la sécurité statue, sur la base des
 prescriptions du droit fédéral, sur les demandes de libération de service au profit d’une organisation partenaire. *
-Art. 51
-Volontariat
+Art. 51 Volontariat
 1
 Pour le service volontaire, la décision est rendue par l’organisation de protection civile de la commune en fonction des besoins, ou par le service compétent
 de la Direction de la sécurité dans le cas du service dans les formations cantonales. *
@@ -816,19 +770,16 @@ de la Direction de la sécurité dans le cas du service dans les formations cant
 16
 
 3.2 Compétences
-Art. 52
-Direction de la sécurité *
+Art. 52 Direction de la sécurité *
 1
 L’exécution de la protection civile, le pilotage du système et le controlling incombent au service compétent de la Direction de la sécurité. *
-Art. 53
-Communes
+Art. 53 Communes
 1
 Les communes assument toutes les tâches de protection civile qui ne sont
 pas expressément attribuées au canton ou à une autre institution.
 
 3.3 Interventions
-Art. 54
-Convocation
+Art. 54 Convocation
 1
 Les personnes astreintes peuvent être convoquées par le canton ou les communes
 a
@@ -840,14 +791,11 @@ d’événements majeurs,
 pour des travaux de remise en état,
 en vue d’interventions en faveur de la collectivité.
 
-Art. 55
-
-Durée
+Art. 55 Durée
 1. Catastrophes, situations d’urgence, événements majeurs
 1
 La durée des services au sens de l’article 54, lettre a n’est pas limitée.
-Art. 56
-2. Travaux de remise en état
+Art. 56 2. Travaux de remise en état
 1
 Les travaux de remise en état requièrent l’autorisation du service compétent
 de la Direction de la sécurité. *
@@ -860,14 +808,13 @@ Ils sont limités à 21 jours par année et par personne astreinte.
 La protection civile peut être engagée pour des travaux de remise en état durant les trois années qui suivent un événement.
 4
 
-Dans des situations exceptionnelles et dans le respect des prescriptions fédérales, la durée prévue à l’alinéa 2 et le délai prévu à l’alinéa 3 peuvent être pro longés. Le Service compétent de la Direction de la sécurité décide des exceptions. *
+Dans des situations exceptionnelles et dans le respect des prescriptions fédérales, la durée prévue à l’alinéa 2 et le délai prévu à l’alinéa 3 peuvent être prolongés. Le Service compétent de la Direction de la sécurité décide des exceptions. *
 
 17
 
 521.1
 
-Art. 57
-3. Interventions en faveur de la collectivité
+Art. 57 3. Interventions en faveur de la collectivité
 1
 Les interventions en faveur de la collectivité requièrent l’autorisation de la Direction de la sécurité. *
 2
@@ -892,16 +839,14 @@ Des services sur la base du volontariat dépassant la durée mentionnée à l’
 Le droit à l’obtention d’allocations pour perte de gain liées à des prestations
 de service de protection fournis par le personnel des services cantonaux ou
 communaux responsables de la protection civile en faveur de la collectivité est
-régi par l’article 1a, alinéa 3 de la loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain en cas de service et de maternité (loi sur les allo cations pour perte de gain, LAPG)1).
-Art. 58
-4. Limite maximale
+régi par l’article 1a, alinéa 3 de la loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain en cas de service et de maternité (loi sur les allocations pour perte de gain, LAPG)7).
+Art. 58 4. Limite maximale
 1
 La durée totale des services de protection civile visés aux articles 27a et 33 à
 37 LPPCi ne doit pas dépasser 40 jours par an.
 
 3.4 Instruction
-Art. 59
-Principe
+Art. 59 Principe
 1
 Les personnes astreintes incorporées et actives doivent être instruites selon
 les directives fédérales et cantonales. Elles achèvent l’instruction de base au
@@ -912,7 +857,7 @@ Les personnes astreintes admises dans le personnel de réserve sans avoir
 suivi l’instruction de base peuvent être convoquées pour la faire jusqu’à la fin
 de l’année de leurs 30 ans révolus.
 
-1)
+7)
 
 RS 834.1
 
@@ -929,8 +874,7 @@ leurs 30 ans révolus.
 
 Les personnes qui accomplissent un service volontaire doivent achever l’instruction de base dans les trois ans suivant le recrutement. Si une personne dispose déjà d’une formation similaire, le service compétent de la Direction de la
 sécurité décide si elle peut en être dispensée. *
-Art. 60
-Compétence
+Art. 60 Compétence
 1
 Les communes sont compétentes pour l’organisation de l’instruction de base,
 de l’instruction complémentaire, de l’instruction des cadres et des cours de répétition des personnes astreintes, dans le cadre prévu par les articles 33 à 38
@@ -942,8 +886,7 @@ responsable de l’instruction des membres des formations cantonales, pour une
 partie de la formation des personnes assumant la fonction de commandant,
 ainsi que pour le perfectionnement des personnes astreintes visées à l’article
 35, alinéa 2 LPPCi. *
-Art. 61
-Durée
+Art. 61 Durée
 1
 La durée des formations est fixée comme suit:
 a
@@ -980,8 +923,7 @@ des communes.
 
 Pour les autres personnes astreintes, le perfectionnement se fait lors des
 cours de répétition incombant aux communes.
-Art. 62
-Personnel d’instruction
+Art. 62 Personnel d’instruction
 1
 Le personnel d’instruction doit remplir les conditions fixées par la Confédération.
 2
@@ -993,26 +935,23 @@ de perfectionnement.
 
 Le Conseil-exécutif peut prévoir des exceptions.
 
-Art. 63
-Infrastructure de formation
+Art. 63 Infrastructure de formation
 1
 Les communes prévoient une infrastructure moderne adaptée aux besoins de
 la formation.
-Art. 64
-Centres d’instruction désaffectés
+Art. 64 Centres d’instruction désaffectés
 1
 Si des centres d’instruction de la protection civile sont désaffectés et utilisés à
 des fins étrangères à leur destination première ou aliénés (art. 42, al. 1 LPPCi),
 les subventions cantonales doivent être remboursées, par analogie à la pratique fédérale.
 2
 
-Si la désaffectation est ordonnée par le canton, les subventions cantonales ne
-doivent pas être remboursées, à l’exception de celles qui ont servi à financer
-l’acquisition du terrain, pour autant que l’aliénation de celui-ci rapporte un bénéfice.
+Si la désaffectation est ordonnée par le canton, les subventions cantonales
+ne doivent pas être remboursées, à l’exception de celles qui ont servi à financer l’acquisition du terrain, pour autant que l’aliénation de celui-ci rapporte un
+bénéfice.
 
 3.5 Matériel
-Art. 65
-Matériel d’engagement et équipement personnel
+Art. 65 Matériel d’engagement et équipement personnel
 1
 Les communes fournissent le matériel d’engagement et l’équipement des personnes astreintes.
 2
@@ -1030,16 +969,14 @@ Il acquiert le matériel nécessaire pour les formations cantonales.
 4
 
 L’acquisition du matériel à la charge du fonds des contributions de remplacement est régie par l’article 75, alinéa 5.
-Art. 66
-Matériel de protection civile supplémentaire
+Art. 66 Matériel de protection civile supplémentaire
 1
 Le matériel que le canton remet aux communes devient la propriété de ces
 dernières. Elles sont responsables de son entretien et de son élimination. Le
 canton les soutient dans ces tâches.
 
 3.6 Protection des biens culturels
-Art. 67
-Tâches des communes
+Art. 67 Tâches des communes
 1
 Les communes sont les responsables principales de la protection des biens
 culturels.
@@ -1047,20 +984,17 @@ culturels.
 
 Elles assument l’ensemble des tâches relevant de la protection des biens
 culturels qui ne sont pas expressément dévolues au canton ou à une autre institution.
-Art. 68
-Tâches de la Direction de la sécurité *
+Art. 68 Tâches de la Direction de la sécurité *
 1
 Le service compétent de la Direction de la sécurité est responsable du pilotage et du controlling de la protection des biens culturels. *
-Art. 69
-Mesures de protection
+Art. 69 Mesures de protection
 1
 Les propriétaires et détenteurs ou détentrices de biens culturels mobiliers ou
 immobiliers sont tenus de prendre ou de tolérer des mesures de construction
 destinées à la protection de ces biens.
 
 4. Abris et contributions de remplacement
-Art. 70
-Tâches de la Direction de la sécurité *
+Art. 70 Tâches de la Direction de la sécurité *
 1
 Le service compétent de la Direction de la sécurité assume la régulation de la
 construction d’abris dans le cadre des prescriptions fédérales, est responsable
@@ -1072,8 +1006,7 @@ l’article 47 LPPCi. *
 
 521.1
 
-Art. 71
-Tâches des communes
+Art. 71 Tâches des communes
 1
 Les communes procèdent au contrôle périodique des abris dans le cadre des
 prescriptions fédérales et cantonales, et en fournissent le résultat au service
@@ -1081,8 +1014,7 @@ compétent de la Direction de la sécurité selon les directives de celui-ci. *
 2
 
 Elles établissent le plan d’affectation, dans le cadre des prescriptions fédérales et cantonales.
-Art. 72
-Obligation de construire des abris, contribution de remplacement
+Art. 72 Obligation de construire des abris, contribution de remplacement
 1
 L’obligation de construire des abris et le montant des contributions de remplacement sont réglés par les prescriptions fédérales.
 2
@@ -1103,13 +1035,11 @@ Pour les bâtiments isolés dans lesquels des personnes ne séjournent que
 temporairement, il n’y a pas d’obligation de construire un abri ni de verser
 la contribution de remplacement.
 
-Art. 73
-Montant de la contribution de remplacement
+Art. 73 Montant de la contribution de remplacement
 1
 Une contribution de remplacement est due pour chaque place protégée manquante. Le Conseil-exécutif en fixe le montant par voie d’ordonnance dans le
 cadre des prescriptions fédérales. Il peut déléguer cette compétence à la Direction de la sécurité. *
-Art. 74
-Exigibilité de la contribution de remplacement
+Art. 74 Exigibilité de la contribution de remplacement
 1
 Les contributions de remplacement sont dues dès la réception du banquetage
 au sens de la législation sur les constructions.
@@ -1117,8 +1047,7 @@ au sens de la législation sur les constructions.
 
 La commune informe le service compétent de la Direction de la sécurité de la
 réception du banquetage. *
-Art. 75
-Fonds des contributions de remplacement
+Art. 75 Fonds des contributions de remplacement
 1
 Toutes les contributions de remplacement sont versées au fonds des contributions de remplacement du canton.
 
@@ -1128,8 +1057,8 @@ Toutes les contributions de remplacement sont versées au fonds des contribution
 
 2
 
-L’affectation des contributions de remplacement est réglée par le Conseil-exécutif, dans le cadre des prescriptions fédérales. Ce dernier peut déléguer ses
-compétences à la Direction de la sécurité. *
+L’affectation des contributions de remplacement est réglée par le Conseilexécutif, dans le cadre des prescriptions fédérales. Ce dernier peut déléguer
+ses compétences à la Direction de la sécurité. *
 3
 
 Les coûts de gestion du fonds sont à la charge de celui-ci.
@@ -1141,8 +1070,7 @@ L’autorisation d’un prélèvement sur ce fonds peut dépendre d’un contrô
 
 Le prélèvement de moyens du fonds des contributions de remplacement peut
 être autorisé pour l’acquisition de matériel de protection civile conforme aux recommandations du canton.
-Art. 76
-Abris communs
+Art. 76 Abris communs
 1
 Le service compétent de la Direction de la sécurité peut ordonner que les
 places protégées prescrites, prévues pour de nouveaux bâtiments individuels,
@@ -1155,8 +1083,7 @@ avant le début de la construction de chaque bâtiment.
 
 Les abris communs doivent être aménagés au plus tard trois ans après le début des travaux du premier projet de construction concerné. Si le délai n’est
 pas respecté, la sûreté est versée au fond des contributions de remplacement.
-Art. 77
-Désaffectation
+Art. 77 Désaffectation
 1
 Si un abri public est désaffecté selon l’article 49, alinéa 2 LPPCi, les subventions cantonales doivent être remboursées.
 2
@@ -1165,8 +1092,7 @@ Si d’autres abris sont désaffectés en vertu de l’article 49, alinéa 1 LPP
 subventions cantonales ne doivent pas être remboursées.
 
 5 Infrastructures de protection
-Art. 78
-Constructions protégées
+Art. 78 Constructions protégées
 1
 Le service compétent de la Direction de la sécurité définit les besoins en
 constructions protégées, dans le cadre des prescriptions fédérales. *
@@ -1182,16 +1108,13 @@ Les communes sont responsables de la réalisation, de l’équipement, de l’en
 
 521.1
 
-Art. 79
-Désaffectation de constructions protégées
+Art. 79 Désaffectation de constructions protégées
 1
 Si des constructions protégées sont désaffectées en vertu de l’article 55 LPPCi, les subventions cantonales doivent être remboursées, sauf si la désaffectation est ordonnée par le canton.
 
 6 Financement
 6.1 Protection de la population
-Art. 80
-
-Délégation de compétences en matière d’autorisation de dépenses
+Art. 80 Délégation de compétences en matière d’autorisation de dépenses
 1. Cas d’urgence
 1
 Les compétences en matière d’autorisation de dépenses du peuple et du
@@ -1205,8 +1128,7 @@ pour parer à un danger imminent ou pour assurer les premiers travaux de répara
 ordinairement compétent en matière d’autorisation des dépenses.
 3
 
-La Commission des finances du Grand Conseil doit être informée sans délai
-de la décision de dépense.
+La Commission des finances du Grand Conseil doit être consultée au préalable au sujet des décisions de dépenses prévues. *
 4
 
 Le Conseil-exécutif peut déléguer ses compétences en matière d’autorisation
@@ -1215,8 +1137,7 @@ de dépenses.
 
 Les alinéas 1 et 2 s’appliquent par analogie aux communes si elles n’ont pas
 arrêté leurs propres réglementations.
-Art. 81
-2. Prélèvement sur le fonds des contributions de remplacement
+Art. 81 2. Prélèvement sur le fonds des contributions de remplacement
 1
 Les compétences du peuple et du Grand Conseil en matière de prélèvement
 sur le fonds des contributions de remplacement sont déléguées au Conseilexécutif. Celui-ci peut déléguer ses compétences en matière d’autorisation de
@@ -1230,15 +1151,14 @@ Conseil.
 
 24
 
-Art. 82
-Répartition des frais
+Art. 82 Répartition des frais
 1
 Le canton supporte les frais d’organisation, d’équipement et d’instruction de
 l’OCCant, de l’administration cantonale et des OCAA. Il supporte ses propres
 frais en cas de catastrophe, en situation d’urgence ou lors d’événement majeur.
 2
 
-Il supporte les frais encourus par les organisations partenaires en cas de ca tastrophe, en situation d’urgence ou lors d’événements majeurs pour les cas
+Il supporte les frais encourus par les organisations partenaires en cas de catastrophe, en situation d’urgence ou lors d’événements majeurs pour les cas
 prévus à l’article 9, lettres a et c.
 3
 
@@ -1252,8 +1172,7 @@ l’institution qui lui est venue en aide.
 
 Le Conseil-exécutif édicte des prescriptions détaillées par voie d’ordonnance
 pour la répartition des frais liés à l’aide supralocale. Il peut déléguer cette compétence à la Direction concernée.
-Art. 83
-Aide financière, aide immédiate
+Art. 83 Aide financière, aide immédiate
 1
 Le Conseil-exécutif prévoit une solution actuarielle pour le financement du
 solde des frais d’intervention et de déblaiement à la charge des communes. Il
@@ -1269,13 +1188,13 @@ Les communes sont tenues de participer aux frais.
 Le Conseil-exécutif institue une instance de recours pour les affaires relatives
 à l’assurance des frais d’intervention, sous la forme d’une commission de trois
 membres, qui statue en qualité de dernière instance cantonale. La loi du 23
-mai 1989 sur la procédure et la juridiction administratives (LPJA) 1) s’applique à
+mai 1989 sur la procédure et la juridiction administratives (LPJA) 8) s’applique à
 la procédure.
 4
 
 Le canton supporte ses frais d’intervention et peut participer aux frais de déblaiement et de remise en état.
 
-1)
+8)
 
 RSB 155.21
 
@@ -1283,30 +1202,25 @@ RSB 155.21
 
 521.1
 
-Art. 84
-Droit au remboursement
+Art. 84 Droit au remboursement
 1
 Le canton et les communes peuvent demander que le ou la responsable rembourse les frais occasionnés par l’intervention, le déblaiement et la remise en
 état lorsque les conditions fondant sa responsabilité sont remplies.
-Art. 85
-Constructions protégées du service sanitaire
+Art. 85 Constructions protégées du service sanitaire
 1
 Le canton supporte les frais de réalisation, d’équipement, d’entretien et de
 modernisation des constructions protégées du service sanitaire, en vue d’un
 degré de préparation réduit, dans la mesure où ces frais ne sont pas pris en
 charge par la Confédération.
-Art. 86
-Assurance et indemnisation
+Art. 86 Assurance et indemnisation
 1
 Le Conseil-exécutif règle par voie d’ordonnance l’assurance et l’indemnisation
 du personnel astreint à servir.
-Art. 87
-Formations et exercices
+Art. 87 Formations et exercices
 1
 Les organisations partenaires visées à l’article 5 mettent du personnel à disposition pour les formations et les exercices organisés par le canton. Le
 Conseil-exécutif peut définir les modalités en détail de ces formations et exercices par voie d’ordonnance.
-Art. 88
-Approvisionnement économique
+Art. 88 Approvisionnement économique
 1
 Les communes supportent les frais du personnel compétent au sens de l’article 42, y compris les frais d’instruction.
 
@@ -1319,8 +1233,7 @@ Les communes supportent les frais des tâches de protection civile qui leur inco
 Le canton supporte les frais des tâches qui lui incombent.
 
 7 Exécution et procédure
-Art. 90
-Dispositions d’exécution
+Art. 90 Dispositions d’exécution
 1
 Le Conseil-exécutif édicte les dispositions d’exécution nécessaires.
 
@@ -1328,8 +1241,7 @@ Le Conseil-exécutif édicte les dispositions d’exécution nécessaires.
 
 26
 
-Art. 91
-Procédure
+Art. 91 Procédure
 1
 Les dispositions de la LPJA s’appliquent aux décisions fondées sur la LPPCi
 ainsi que sur la présente loi. Les dispositions de la législation spéciale sont réservées.
@@ -1337,10 +1249,8 @@ ainsi que sur la présente loi. Les dispositions de la législation spéciale so
 
 Les recours touchant à l’approvisionnement économique doivent être formés
 dans les dix jours, sous réserve des prescriptions fédérales contraires. La première instance de recours statue en qualité de dernière instance cantonale.
-Art. 92
-
-Responsabilité pour les dommages au régime d’allocation pour
-perte de gain
+Art. 92 Responsabilité pour les dommages au régime d’allocation pour perte
+de gain
 1
 Le canton ou les communes ayant convoqué les personnes astreintes sont
 responsables des dommages invoqués par la Confédération en vertu de l’article 20a LAPG.
@@ -1349,8 +1259,7 @@ responsables des dommages invoqués par la Confédération en vertu de l’artic
 La réparation que le canton doit payer à la Confédération en vertu de l’article
 20a LAPG est intégralement répercutée sur les communes ayant convoqué les
 personnes astreintes.
-Art. 93
-Dommages intérêts et action récursoire
+Art. 93 Dommages intérêts et action récursoire
 1
 Le service cantonal ou communal compétent statue sur les demandes en
 dommages-intérêts et les actions récursoires concernant des dommages liés à
@@ -1359,8 +1268,8 @@ des prestations de service de protection fournies par le personnel de la protect
 
 La législation spéciale ou les dispositions sur la responsabilité de l’Etat
 conformément aux articles 100 et suivants de la loi du 16 septembre 2004 sur
-le personnel (LPers)1) ainsi qu’à l’article 84 de la loi du 16 mars 1998 sur les
-communes (LCo)2) s’appliquent aux demandes en dommages-intérêts et actions récursoires concernant des dommages liés à des prestations de protection mais ne relevant pas de la législation sur la protection civile.
+le personnel (LPers)9) ainsi qu’à l’article 84 de la loi du 16 mars 1998 sur les
+communes (LCo)10) s’appliquent aux demandes en dommages-intérêts et actions récursoires concernant des dommages liés à des prestations de protection mais ne relevant pas de la législation sur la protection civile.
 3
 
 Toute personne qui demande une intervention de la protection civile en faveur
@@ -1369,8 +1278,8 @@ prestations à des tiers et ne peut faire valoir de dommages-intérêts envers c
 collectivités pour les dommages qu’elle a directement subis. Les prétentions
 résultant d’un dommage causé intentionnellement ou par négligence grave
 sont réservées.
-1)
-2)
+9)
+10)
 
 RSB 153.01
 RSB 170.11
@@ -1380,8 +1289,7 @@ RSB 170.11
 521.1
 
 8 Dispositions transitoires et dispositions finales
-Art. 94
-Contributions de remplacement
+Art. 94 Contributions de remplacement
 1
 Les contributions de remplacement perçues avant l’entrée en vigueur de la
 modification de la LPPCi du 17 juin 2011 restent acquises aux communes jusqu’au 31 décembre 2019. Elles sont ensuite versées au fonds cantonal des
@@ -1398,17 +1306,14 @@ les ressources du fonds.
 
 Le fonds cantonal des contributions de remplacement ne peut être affecté
 qu’après épuisement des fonds communaux concernés.
-Art. 95
-Disposition transitoire
+Art. 95 Disposition transitoire
 1
 Les communes adaptent leurs structures conformément aux articles 25 et 47
 dans un délai de cinq ans suivant l’entrée en vigueur de la présente loi.
-Art. 96
-Modification d’un acte législatif
+Art. 96 Modification d’un acte législatif
 1
-La loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (LOCA)1) est modifiée comme suit:
-Art. 97
-Abrogation d’actes législatifs
+La loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (LOCA)11) est modifiée comme suit:
+Art. 97 Abrogation d’actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 1.
@@ -1420,12 +1325,11 @@ ordonnance du 23 novembre 2011 portant introduction de la loi fédérale
 sur la protection de la population et sur la protection civile (OiLPPCi)
 (RSB 521.12).
 
-Art. 98
-Entrée en vigueur
+Art. 98 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
 
-1)
+11)
 
 RSB 152.01
 
@@ -1484,6 +1388,7 @@ Décision
 24.02.2021
 24.02.2021
 24.02.2021
+04.09.2023
 
 Entrée en vigueur
 01.01.2015
@@ -1524,6 +1429,7 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.04.2024
 
 Elément
 
@@ -1569,6 +1475,7 @@ Art. 74 al. 2
 Art. 75 al. 2
 Art. 76 al. 1
 Art. 78 al. 1
+Art. 80 al. 3
 
 première version
 modifié
@@ -1601,6 +1508,7 @@ modifié
 titre modifié
 modifié
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -1647,6 +1555,7 @@ modifié
 21-020
 21-020
 21-020
+24-011
 
 521.1
 
@@ -1695,6 +1604,7 @@ Art. 74 al. 2
 Art. 75 al. 2
 Art. 76 al. 1
 Art. 78 al. 1
+Art. 80 al. 3
 
 19.03.2014
 24.02.2021
@@ -1734,6 +1644,7 @@ Art. 78 al. 1
 24.02.2021
 24.02.2021
 24.02.2021
+04.09.2023
 
 Entrée en vigueur
 01.01.2015
@@ -1774,6 +1685,7 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.04.2024
 
 Modification
 
@@ -1810,6 +1722,7 @@ modifié
 titre modifié
 modifié
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -1856,3 +1769,4 @@ modifié
 21-020
 21-020
 21-020
+24-011
