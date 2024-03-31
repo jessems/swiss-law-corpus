@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "910.1"
 title: "Gesetz über die Landwirtschaft und die Entwicklung des ländlichen Raumes"
 lang: "de"
-version: "2017-11-01"
-source: "https://www.lexfind.ch/tolv/96122/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/243911/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18971"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 über die Landwirtschaft und die Entwicklung
 des ländlichen Raumes
 (Landwirtschaftsgesetz, kLwG)
-vom 08.02.2007 (Stand 01.11.2017)
+vom 08.02.2007 (Stand 01.04.2024)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen den Artikel 104 der Schweizerischen Bundesverfassung;
@@ -70,7 +70,8 @@ Raumplanerisch durch:
 die Erhaltung und Entwicklung von Aktivitäten mit hoher Wertschöpfung im Wallis,
 2.
 die ausgewogene Bewirtschaftung, Bewahrung und den Schutz
-des bewirtschafteten Bodens und den Kampf gegen Brachlegung und Waldeinwuchs,
+des bewirtschafteten Bodens und den Kampf gegen Brachlegung
+und Waldeinwuchs,
 3.
 die Förderung einer dezentralen Besiedlung im Wallis,
 4.
@@ -88,7 +89,8 @@ Wallis,
 die Inwertsetzung der Umweltleistungen der Tätigkeiten im ländlichen Bereich;
 Soziokulturell durch:
 1.
-die Erfüllung der Erwartungen der Gesellschaft an den ländlichen Raum,
+die Erfüllung der Erwartungen der Gesellschaft an den ländlichen
+Raum,
 2.
 das Respektieren und Fördern der ländlich-kulturellen Identität,
 3.
@@ -122,8 +124,8 @@ Konsum oder zur Verarbeitung eignen und aus dem Pflanzenbau oder
 der Nutztierhaltung stammen;
 die Verwertung, die Lagerung und den Verkauf landwirtschaftlicher Erzeugnisse.
 
-Das vorliegende Gesetz ist anwendbar für Strukturverbesserungen, die
-unter Mitwirkung der öffentlichen Hand vorgenommen werden und Anspruch auf Investitionshilfen haben.
+Das vorliegende Gesetz ist anwendbar für Strukturverbesserungen, die unter Mitwirkung der öffentlichen Hand vorgenommen werden und Anspruch
+auf Investitionshilfen haben.
 3
 
 Die Baulandumlegungen werden durch die kantonale Raumplanungsgesetzgebung geregelt.
@@ -159,8 +161,8 @@ Förderung und Entwicklung des Agrotourismus, und deren Koordination mit den and
 Bei der Anwendung des vorliegenden Gesetzes wird dem Schwierigkeitsgrad der Produktionsbedingungen Rechnung getragen.
 2
 
-Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts
-oder der Funktion in gleicher Weise für Mann oder Frau.
+Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder
+der Funktion in gleicher Weise für Mann oder Frau.
 3
 
 Art. 4
@@ -241,15 +243,15 @@ Art. 8
 Das für Lebensmittelkontrolle und Veterinärwesen zuständige
 Departement
 
-Das für die Lebensmittelkontrolle und Veterinärwesen zuständige Departement ist verantwortlich für die Kontrolle landwirtschaftlicher Nahrungsmittel sowie für den Handel mit Pflanzenschutz- und Düngemitteln, sowie das
-Veterinärwesen.
+Das für die Lebensmittelkontrolle und Veterinärwesen zuständige Departement ist verantwortlich für die Kontrolle landwirtschaftlicher Nahrungsmittel
+sowie für den Handel mit Pflanzenschutz- und Düngemitteln, sowie das Veterinärwesen.
 1
 
 Art. 9
 
 Kantonale Rekurskommission
 
-Auf Vorschlag des Staatsrates ernennt der Grosse Rat für jede Amtsperi ode eine kantonale Rekurskommission für den Bereich Landwirtschaft und
+Auf Vorschlag des Staatsrates ernennt der Grosse Rat für jede Amtsperiode eine kantonale Rekurskommission für den Bereich Landwirtschaft und
 Landumlegungen.
 1
 
@@ -261,7 +263,8 @@ Art. 10
 
 Gemeinden
 
-Die Gemeinden setzen die ihnen durch das vorliegende Gesetz übertragenen Aufgaben auf eigene Kosten um. Das Departement kann ihnen jedoch einen Beitrag gewähren.
+Die Gemeinden setzen die ihnen durch das vorliegende Gesetz übertragenen Aufgaben auf eigene Kosten um. Das Departement kann ihnen jedoch
+einen Beitrag gewähren.
 1
 
 Das Departement kann ihnen gegen Entschädigung andere Aufgaben
@@ -273,13 +276,14 @@ und Entscheidungen, die ihr Gebiet betreffen, angehört.
 3
 
 Art. 11
+1
 
 Walliser Landwirtschaftskammer
 
 Die Walliser Landwirtschaftskammer ist die Dachorganisation der Branche.
-1
 
-Insofern der Staatsrat ihre Statuten genehmigt, ist sie das Konsultativorgan des Kantons in landwirtschaftlichen Belangen.
+Insofern der Staatsrat ihre Statuten genehmigt, ist sie das Konsultativorgan
+des Kantons in landwirtschaftlichen Belangen.
 2
 
 3
@@ -315,8 +319,7 @@ andere private Organisationen können unter Aufsicht des zuständigen Departemen
 Die Delegationsmodalitäten sowie die Aufgaben sind in Form von Leistungsaufträgen festgelegt.
 2
 
-Durch Leistungsaufträge können diese Organe ermächtigt werden, zur
-Deckung der Kosten angemessene Gebühren zu erheben.
+Durch Leistungsaufträge können diese Organe ermächtigt werden, zur Deckung der Kosten angemessene Gebühren zu erheben.
 3
 
 Die mit öffentlichrechtlichen Aufgaben betrauten Organisationen reichen
@@ -324,6 +327,7 @@ jährlich beim zuständigen Departement einen Tätigkeitsbericht ein.
 4
 
 3 Qualitäts- und Absatzförderung
+3.1 Im Allgemeinen *
 Art. 14
 
 Grundsatz und Finanzierung
@@ -334,26 +338,26 @@ Der Kanton unterstützt Massnahmen zur Qualitätsverbesserung und Information so
 Diese Tätigkeiten werden namentlich durch staatlich erhobene Abgaben finanziert.
 2
 
+6
+
+910.1
+3.2 Landwirtschaftliche Abgaben *
 Art. 15
 1
+
+Abgabepflicht
 
 Abgabepflichtig sind:
 
 a)
 b)
 c)
-6
-
-Abgabepflicht
+d)
+e)
 
 die Eigentümer von Reben;
 die Einkellerer die zur ganzen oder teilweisen Vermarktung die Traubenernte verarbeiten oder vinifizieren;
 die Eigentümer von Obst- und Gemüsekulturen;
-
-910.1
-d)
-e)
-
 die Spediteure und Unternehmer, die Obst und Gemüse vermarkten
 oder verarbeiten;
 die Produzenten und Händler von Walliser Käse.
@@ -366,8 +370,9 @@ Nach Anhörung der interessierten Branchenorganisationen kann der
 Staatsrat andere Agrarzweige nach den gleichen Grundsätzen der Abgabepflicht unterwerfen.
 3
 
-Wer seine eigene Ernte vermarktet oder verarbeitet, muss Abgaben für
-die Produktion und für die Vermarktung entrichten. Gleiches gilt für denjenigen, der seine Ernte einem ausserhalb des Kantons ansässigen Käufer liefert.
+Wer seine eigene Ernte vermarktet oder verarbeitet, muss Abgaben für die
+Produktion und für die Vermarktung entrichten. Gleiches gilt für denjenigen,
+der seine Ernte einem ausserhalb des Kantons ansässigen Käufer liefert.
 4
 
 Der Stand des Eigentums am 31. Dezember des Produktionsjahres ist
@@ -398,16 +403,16 @@ für den Handel:
 2.1. von 1.5 bis 5 Rappen pro Kilo eingekellerte Weinernte,
 2.2. von 0.8 bis 1 Rappen pro Kilo vermarktetes oder verarbeitetes
 Obst und Gemüse,
-2.3. von 15 bis 30 Rappen Kilo vermarkteter Käse.
-
-Für die gemäss Artikel 15 Absatz 3 neu der Abgabepflicht unterstellten
-Produzenten werden die Abgaben für Produktion und Vermarktung nach
-demselben Prinzip erhoben. Sie betragen insgesamt höchstens vier Prozent des Marktpreises. *
-3
-
 7
 
 910.1
+2.3. von 15 bis 30 Rappen Kilo vermarkteter Käse.
+Für die gemäss Artikel 15 Absatz 3 neu der Abgabepflicht unterstellten
+Produzenten werden die Abgaben für Produktion und Vermarktung nach
+demselben Prinzip erhoben. Sie betragen insgesamt höchstens vier Prozent
+des Marktpreises. *
+3
+
 Art. 17
 
 Erhebung
@@ -424,7 +429,8 @@ einem der Eigentümer erhoben werden.
 
 Bei Miteigentum wird die Abgabe anteilmässig aufgeteilt.
 
-Die Gebührenerhebung, die Entscheide und die definitiven Veranlagungsverfügungen der Vollzugsbehörden gelten als vollstreckbare Urteile im Sinne des Bundesgesetzes über Schuldbetreibung und Konkurs.
+Die Gebührenerhebung, die Entscheide und die definitiven Veranlagungsverfügungen der Vollzugsbehörden gelten als vollstreckbare Urteile im Sinne
+des Bundesgesetzes über Schuldbetreibung und Konkurs.
 4
 
 Art. 18
@@ -463,6 +469,9 @@ Sie entschädigt die beteiligten Organisationen im Verhältnis zu den ihnen
 im Bereich Information, Absatzförderung und Verwertung übertragenen Aufgaben.
 3
 
+8
+
+910.1
 Art. 20
 
 Eidgenössische Abgaben
@@ -470,7 +479,193 @@ Eidgenössische Abgaben
 Werden auf Bundesebene auf den gleichen Produkten Abgaben mit ähnlicher Zielsetzung erhoben, kann der Staatsrat die kantonalen Abgaben anpassen oder aufheben.
 1
 
+3.3 Spezialfinanzierung für meteorologische oder phytosanitäre
+Risiken *
+Art. 20a * System und Zweck
+Der Staatsrat kann nach Anhörung des Branchenverbands der beitragspflichtigen Branche die Zahlung von Beiträgen obligatorisch machen.
+1
+
+Diese Beiträge sollen in einen Fonds fliessen, der zu diesem Zweck im Sinne von Artikel 9 des Gesetzes über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle (FHG) eingerichtet wurde und
+den Namen “Spezialfinanzierung für meteorologische oder phytosanitäre Risiken“ trägt. Dieser Fonds ist rechtlich an den Kanton gebunden und besitzt
+keine eigene Rechtspersönlichkeit. Er wird von der für die Landwirtschaft zuständigen Dienststelle (nachfolgend: die Dienststelle) autonom verwaltet und
+verfügt über eine eigene Buchhaltung.
+2
+
+Die Kosten für die Verwaltung des Fonds und die Verteilung der Beiträge
+werden über das ordentliche Budget des Staates finanziert.
+3
+
+Der Fonds dient ausschliesslich dem Zweck, den Fortbestand der Walliser
+Landwirtschaftskulturen bzw. der beitragspflichtigen Branchen bei Eintritt
+schwerwiegender meteorologischer oder phytosanitärer Ereignisse oder bei
+der Bewältigung bedeutender phytosanitärer Risiken wie folgt sicherzustellen:
+4
+
+a)
+
+b)
+
+schwerwiegende meteorologische oder phytosanitäre Ereignisse:
+durch gezielte finanzielle Unterstützung für Massnahmen zur Beteiligung an der Versicherungsdeckung oder für Hilfsmassnahmen im
+Schadensfall;
+bedeutende phytosanitäre Risiken: durch gezielte finanzielle Unterstützung für Präventiv- oder Bekämpfungsmassnahmen.
+
+Als schwerwiegende meteorologische Ereignisse gelten alle bedeutenden
+meteorologischen Ereignisse, die sehr grossen Schaden verursachen und
+dabei eine Produktionsbranche oder eine Kulturart in ihrer Gesamtheit auf
+kantonaler Ebene oder in einem klar definierten Perimeter gefährden.
+5
+
+9
+
+910.1
+Als schwerwiegende phytosanitäre Ereignisse gelten die Vermehrung von
+Schadorganismen, die sehr grossen Schaden verursachen und dabei eine
+Produktionsbranche oder eine Kulturart in ihrer Gesamtheit auf kantonaler
+Ebene oder in einem klar definierten Perimeter gefährden.
+6
+
+Als bedeutende phytosanitäre Risiken gelten Schadorganismen, insbesondere neu auftretende, die sehr grossen wirtschaftlichen Schaden verursachen können, wenn sie sich rasch über das gesamte beitragspflichtige Produktionsgebiet verbreiten oder wenn ihre Auswirkungen signifikant zunehmen.
+7
+
+Der Staatsrat erlässt ein Reglement zur Ausführung der vorliegenden Gesetzesbestimmungen. Dieses legt namentlich die Einzelheiten der Modalitäten fest:
 8
+
+a)
+b)
+c)
+
+für die Struktur und die Verwaltung des Fonds;
+für die Erhebung der Beiträge;
+für die Verteilung der Beiträge an die Begünstigten.
+
+Art. 20b * Beitragspflicht
+Beitragspflichtig können durch ausdrückliche Bezeichnung im Reglement
+des Staatsrates folgende Personen sein:
+1
+
+a)
+b)
+
+die gemeldeten Bewirtschafter;
+die Verarbeiter oder Vermarkter von landwirtschaftlichen Erzeugnissen.
+
+Als gemeldete Bewirtschafter gelten Personen, die eines der nachfolgenden Kriterien erfüllen:
+2
+
+a)
+b)
+
+Empfänger von Direktzahlungen in der beitragspflichtigen Branche;
+Bewirtschafter, deren Anbaufläche in der beitragspflichtigen Branche
+mindestens eine Standardarbeitskraft (SAK) erfordert und die sich vor
+dem 1. Januar des Produktionsjahres mittels des von der Dienststelle
+zur Verfügung gestellten offiziellen Formulars für Beiträge angemeldet
+haben.
+
+Das Reglement des Staatsrates kann nach Anhörung des beitragspflichtigen Branchenverbands unterschiedliche Beiträge vorsehen, die von den inhärenten Risiken der jeweiligen Kulturart abhängen. Gegebenenfalls werden
+die für eine bestimmte Kulturart gesammelten Beträge in erster Linie für den
+Ausgleich von schwerwiegenden Ereignissen oder bedeutenden Risiken, die
+diese betreffen, verwendet.
+3
+
+10
+
+910.1
+Wer seine eigene Produktion vermarktet oder verarbeitet, muss die Beiträge für Produktion und für Vermarktung entrichten. Gleiches gilt für denjenigen, der seine Ernte einem ausserhalb des Kantons ansässigen Käufer liefert.
+4
+
+Massgebend ist der Bewirtschaftungszustand der Parzellen am 1. Januar
+des Produktionsjahres.
+5
+
+Art. 20c * Höhe der Beiträge
+Der Staatsrat setzt nach Anhörung des beitragspflichtigen Branchenverbands die Höhe der Beiträge fest.
+1
+
+Die Höhe der Beiträge wird im Reglement des Staatsrates festgelegt und
+beträgt höchstens:
+2
+
+a)
+b)
+
+5 Rappen pro Quadratmeter Anbaufläche;
+5 Rappen pro Kilo eingekellerter Weinernte, 1 Rappen pro Kilo vermarkteten oder verarbeiteten Obsts und Gemüses, bzw. 5 Rappen pro
+Kilo anderer vermarkteter oder verarbeiteter landwirtschaftlicher Erzeugnisse.
+
+Die öffentliche Hand und private Dritte können freiwillig zur Äufnung des
+Fonds beitragen.
+3
+
+Der Staat Wallis stattet den Fonds mit einer Anfangskapitaleinlage von 1
+Million Franken aus, die der Spezialfinanzierung im Sinne von Artikel 9 FHG
+bezüglich des Kantonsanteils an der leistungsabhängigen Schwerverkehrsabgabe LSVA der Dienststelle entnommen wird.
+4
+
+Art. 20d * Erhebung
+Die Beiträge werden nach dem gleichen Verfahren erhoben wie die landwirtschaftlichen Abgaben, unter Vorbehalt der besonderen Bestimmungen
+des vorliegenden Gesetzestitels und seines Ausführungsreglements.
+1
+
+2
+
+Die Auskunftspflicht ist identisch mit jener für landwirtschaftliche Abgaben.
+
+Art. 20e * Zuweisung und Verwendung
+Die Beiträge werden vollumfänglich in den Fonds eingezahlt. Sie werden
+nicht verzinst.
+1
+
+Sie werden ausschliesslich dem in Artikel 20a definierten Zweck zugewiesen und pro beitragspflichtige Branche oder Kulturart gemäss den Vorschriften des Reglements des Staatsrates verwendet.
+2
+
+11
+
+910.1
+Die Beträge der ausbezahlten Beiträge werden systematisch der Steuerverwaltung gemeldet.
+3
+
+Das Departement übt die Oberaufsicht über den Fonds in Bezug auf alle
+Elemente aus, die in diesen Gesetzesbestimmungen festgelegt sind, sowie
+in Bezug auf die Vorschriften, die im Reglement des Staatsrates genannt
+werden.
+4
+
+Art. 20f *
+
+Nachfinanzierung des Fonds
+
+Sollte der Fonds bei einem in Artikel 20a aufgeführten Ereignis oder Risiko
+nicht ausreichen, kann der Kanton auf die künftig zu erwartenden Beiträge
+der beitragspflichtigen Branche oder Kulturart einen angemessenen Vorschuss gewähren.
+1
+
+Die Summe der noch nicht zurückgezahlten Vorschüsse darf in keinem Fall
+die Beiträge übersteigen, die für die beitragspflichtige Branche oder Kulturart
+in den 5 Jahren nach dem Antrag mit hoher Wahrscheinlichkeit erhoben
+werden.
+2
+
+Die Vorschüsse werden vorrangig in dem Masse zurückgezahlt, wie Mittel
+in den Fonds für die beitragspflichtige Branche oder Kulturart fliessen.
+3
+
+4
+
+Die vom Kanton gewährten Vorschüsse sind zinsfrei.
+
+Art. 20g * Koordination
+Sollten auf nationaler Ebene Beiträge mit ähnlichen Zwecken auf dieselben
+Produkte erhoben werden, kann der Staatsrat die von ihm genehmigten Beiträge kürzen oder aufheben und sein Reglement entsprechend anpassen.
+1
+
+Der Staatsrat kann die Beiträge, die nach Eintritt eines schwerwiegenden
+meteorologischen oder phytosanitären Ereignisses oder nach Bewältigung
+eines bedeutenden phytosanitären Risikos ausbezahlt werden, insofern kürzen oder aufheben, als diese sonst zu einer Überentschädigung führen würden.
+2
+
+12
 
 910.1
 4 Reb- und Weinbau
@@ -494,8 +689,9 @@ Jede Gemeinde erstellt in Zusammenarbeit mit dem Departement einen
 Plan seines Rebbaukatasters.
 1
 
-Der Plan unterscheidet das Weingebiet, bestehend aus der Gesamtheit
-der zur Weinproduktion geeigneten Parzellen und die mit Reben bepflanzten Parzellen ausserhalb des Weingebietes.
+Der Plan unterscheidet das Weingebiet, bestehend aus der Gesamtheit der
+zur Weinproduktion geeigneten Parzellen und die mit Reben bepflanzten
+Parzellen ausserhalb des Weingebietes.
 2
 
 Der Staatsrat legt das Genehmigungsverfahren fest und homologiert die
@@ -503,11 +699,11 @@ Pläne.
 3
 
 Art. 23
+1
 
 Rebbergregister
 
 Das Rebbergregister beschreibt sämtliche Parzellen des Rebbaukatasters.
-1
 
 Der Staatsrat legt den Inhalt sowie die Grundsätze der Registerführung
 fest.
@@ -533,11 +729,11 @@ Art. 25
 
 Bedingungen
 
-Das Anpflanzen von Reben, die zur Weinbereitung bestimmt sind, kann
-nur im Weingebiet und das Anpflanzen von Reben, die zur Tafeltraubenproduktion bestimmt sind, nur ausserhalb dieses Gebietes bewilligt werden.
+Das Anpflanzen von Reben, die zur Weinbereitung bestimmt sind, kann nur
+im Weingebiet und das Anpflanzen von Reben, die zur Tafeltraubenproduktion bestimmt sind, nur ausserhalb dieses Gebietes bewilligt werden.
 1
 
-9
+13
 
 910.1
 Der Staatsrat kann spezifische Regeln für gewisse Tafeltraubensorten vorsehen. *
@@ -585,18 +781,16 @@ Art. 29
 Ziel, Begriff und Genehmigung
 
 Um die Eignung der Rebsorten bezüglich Bodenbeschaffenheit und Klima
-sicherzustellen, bezeichnen die Gemeinden in Zusammenarbeit mit dem
-Departement für ihre Weingebiete Rebbausektoren.
+sicherzustellen, bezeichnen die Gemeinden in Zusammenarbeit mit dem Departement für ihre Weingebiete Rebbausektoren.
 1
 
-Gestützt auf die vom Departement festgelegten Kriterien unterscheiden
-sie für ihre Sektoren angepasste, erlaubte, ungeeignete und verbotene
-Rebsorten.
+Gestützt auf die vom Departement festgelegten Kriterien unterscheiden sie
+für ihre Sektoren angepasste, erlaubte, ungeeignete und verbotene Rebsorten.
 2
 
 3
 
-10
+14
 
 Die Sektoren werden mindestens einmal alle zehn Jahre überprüft.
 
@@ -614,8 +808,9 @@ vorliegenden Gesetzes in Sektoren angepflanzt wurden, in welchen sie als
 verboten angesehen sind, haben keinen Anspruch auf die Ursprungsbezeichnung ''AOC Wallis''.
 1
 
-Der Staatsrat kann die Verwendung der Ursprungsbezeichnung "AOC
-Wallis" für Weinernten aus Rebsorten verbieten, sofern diese nach Inkraft treten des vorliegenden Gesetzes in Sektoren angepflanzt werden, in denen sie als ungeeignet erachtet werden.
+Der Staatsrat kann die Verwendung der Ursprungsbezeichnung "AOC Wallis" für Weinernten aus Rebsorten verbieten, sofern diese nach Inkrafttreten
+des vorliegenden Gesetzes in Sektoren angepflanzt werden, in denen sie als
+ungeeignet erachtet werden.
 2
 
 4.3 Anforderungen an die Reben, die Weinernte und die Weine
@@ -627,18 +822,17 @@ Der Staatsrat legt nach Anhörung der zuständigen Branchenorganisation
 die qualitativen und quantitativen Anforderungen an die Weinernte fest.
 1
 
-Insbesondere bestimmt er die Mindestzuckergehalte und die Ertragsgrenze der Produktion.
+Insbesondere bestimmt er die Mindestzuckergehalte und die Ertragsgrenze
+der Produktion.
 2
 
-In Jahren mit aussergewöhnlichen klimatischen Bedingungen kann das
-Departement zu Beginn der Ernte eine Herabsetzung der natürlichen Mindestzuckergehalte verfügen oder andere zweckdienliche Massnahmen zur
-Gewährleistung der Weinqualität ergreifen.
+In Jahren mit aussergewöhnlichen klimatischen Bedingungen kann das Departement zu Beginn der Ernte eine Herabsetzung der natürlichen Mindestzuckergehalte verfügen oder andere zweckdienliche Massnahmen zur Gewährleistung der Weinqualität ergreifen.
 3
 
 Der Staatsrat kann die Zuständigkeit, die Ertragsgrenzen der Weine mit
 kontrollierter Ursprungsbezeichnung "AOC Wallis'' um maximal 0.2kg/m²
-Trauben oder 0.16l/m² Most zu senken oder zu erhöhen und bei der Kategorie II um maximal 0.3kg/m² Trauben oder um 0.24l/m² Most zu senken
-oder zu erhöhen, der Branchenorganisation übertragen. *
+Trauben oder 0.16l/m² Most zu senken oder zu erhöhen und bei der Kategorie II um maximal 0.3kg/m² Trauben oder um 0.24l/m² Most zu senken oder
+zu erhöhen, der Branchenorganisation übertragen. *
 4
 
 Art. 32
@@ -647,10 +841,12 @@ Ursprungsregeln
 
 Der Staatsrat legt nach Anhörung der zuständigen Branchenorganisation
 die Ursprungsregeln der Weinernte und der Weine fest, die insbesondere
-vorsehen, dass Weine mit kontrollierter Ursprungsbezeichnung "AOC Wallis" oder Walliser Herkunftsbezeichnung von Trauben stammen, die im Wallis geerntet, gewogen, geprüft und zu Wein verarbeitet wurden.
+vorsehen, dass Weine mit kontrollierter Ursprungsbezeichnung "AOC Wallis"
+oder Walliser Herkunftsbezeichnung von Trauben stammen, die im Wallis
+geerntet, gewogen, geprüft und zu Wein verarbeitet wurden.
 1
 
-11
+15
 
 910.1
 Er kann zu gegebener Zeit für Weine mit kontrollierter Ursprungsbezeichnung "AOC Wallis" oder Walliser Herkunftsbezeichnung die Verpflichtung
@@ -694,18 +890,19 @@ Art. 35
 
 Selbstkontrollen
 
-Jeden Sommer prüft der Einkellerer gemeinsam mit seinen Lieferanten
-die Produktionsbedingungen der Weinernte.
+Jeden Sommer prüft der Einkellerer gemeinsam mit seinen Lieferanten die
+Produktionsbedingungen der Weinernte.
 1
 
-Jede Weinernte wird durch den Einkellerer und seine Lieferanten bezüglich Qualität und Menge kontrolliert.
+Jede Weinernte wird durch den Einkellerer und seine Lieferanten bezüglich
+Qualität und Menge kontrolliert.
 2
 
 Vor dem Vertrieb kontrolliert der Einkellerer die organoleptische Qualität
 seiner Weine.
 3
 
-12
+16
 
 910.1
 Art. 36
@@ -755,8 +952,9 @@ Die Kontrolle umfasst die Qualität und Echtheit der Walliser Weine mit
 kontrollierter Ursprungsbezeichnung ''AOC Wallis''.
 1
 
-Erfüllt ein Wein die vorgeschriebenen Qualitätsanforderungen nicht, ergeht ein Deklassierungsentscheid. Dieser Wein darf nicht unter der
-kontrollierten Ursprungsbezeichnung ''AOC Wallis'' vermarktet werden.
+Erfüllt ein Wein die vorgeschriebenen Qualitätsanforderungen nicht, ergeht
+ein Deklassierungsentscheid. Dieser Wein darf nicht unter der kontrollierten
+Ursprungsbezeichnung ''AOC Wallis'' vermarktet werden.
 2
 
 Eine Beschwerde gegen den Einspracheentscheid hat keine aufschiebende Wirkung.
@@ -773,12 +971,10 @@ Er achtet auf deren Ausführung und auf die Durchführung der erlassenen
 Entscheide.
 2
 
-Der Staatsrat und das Departement können ihre Befugnisse ganz oder
-teilweise der repräsentativen Branchenorganisation übertragen. Diese kann
-Ad-hoc-Kommissionen ernennen.
+Der Staatsrat und das Departement können ihre Befugnisse ganz oder teilweise der repräsentativen Branchenorganisation übertragen. Diese kann Adhoc-Kommissionen ernennen.
 3
 
-13
+17
 
 910.1
 Die übertragenen Kontrollen bilden Gegenstand von Reglementen, die homologiert werden müssen.
@@ -793,8 +989,9 @@ Ein Wein mit der Bezeichnung Grand Cru ist ein Wein mit kontrollierter Ursprungs
 Eigenschaften seines Terroirs und die Eigenart der heimischen und traditionellen Walliser Rebsorten hervorhebt.
 1
 
-Ein Terroir ist ein begrenzter Weinbergperimeter, dessen bodenklimatische Eigenschaften die Herstellung eines ursprünglichen, ausgeprägten
-Weins ermöglichen, der sich von Weinen anderer Herkunft unterscheidet.
+Ein Terroir ist ein begrenzter Weinbergperimeter, dessen bodenklimatische
+Eigenschaften die Herstellung eines ursprünglichen, ausgeprägten Weins
+ermöglichen, der sich von Weinen anderer Herkunft unterscheidet.
 2
 
 Art. 42
@@ -809,7 +1006,8 @@ des Departements repräsentativen Organisation festgehalten werden. Dieses bedar
 Der Staatsrat legt den Inhalt und das Genehmigungsverfahren des Reglements fest und homologiert dieses.
 2
 
-Mehrere Gemeinden können ein gemeinsames Reglement erlassen, sofern sie über einheitliche bodenklimatische Voraussetzungen verfügen.
+Mehrere Gemeinden können ein gemeinsames Reglement erlassen, sofern
+sie über einheitliche bodenklimatische Voraussetzungen verfügen.
 3
 
 4
@@ -824,36 +1022,35 @@ Der Staatsrat bestimmt, welchen Rebsorten die Bezeichnung Grand Cru
 zukommt.
 1
 
-Das Reglement bezeichnet maximal vier Rebsorten, respektive vier Weine, die die Bezeichnung Grand Cru verwenden dürfen.
+Das Reglement bezeichnet maximal vier Rebsorten, respektive vier Weine,
+die die Bezeichnung Grand Cru verwenden dürfen.
 2
 
 Es bezeichnet ein oder mehrere Gebiete, in denen die entsprechenden
 Rebsorten als besonders geeignet angesehen werden.
 3
 
-14
+18
 
 910.1
-Eine besonders geeignete Rebsorte ist eine Rebsorte, welche den Beweis, sich vollkommen den lokalen bodenklimatischen Bedingungen angepasst zu haben, erbracht hat und welche die Herstellung eines besonderen,
-typischen und sich von anderen Herkunftsgebieten unterscheidenden
-Weins ermöglicht.
+Eine besonders geeignete Rebsorte ist eine Rebsorte, welche den Beweis,
+sich vollkommen den lokalen bodenklimatischen Bedingungen angepasst zu
+haben, erbracht hat und welche die Herstellung eines besonderen, typischen
+und sich von anderen Herkunftsgebieten unterscheidenden Weins ermöglicht.
 4
 
 Art. 44
 
 Anforderungen
 
-Der Staatsrat legt namentlich die natürlichen Mindestzuckergehalte, die
-Ertragsgrenzen, die Anbauverfahren, die Weinbereitungsregeln, die Benennungen, die Etikettierungs- und Vermarktungsvorschriften sowie die
-Kontrollvorschriften fest.
+Der Staatsrat legt namentlich die natürlichen Mindestzuckergehalte, die Ertragsgrenzen, die Anbauverfahren, die Weinbereitungsregeln, die Benennungen, die Etikettierungs- und Vermarktungsvorschriften sowie die Kontrollvorschriften fest.
 1
 
 Die Verwendung der Bezeichnung Grand Cru ist für Weine verboten, die
 den homologierten Reglementen nicht entsprechen.
 2
 
-Nur die Gemeinden, deren bestehende Rebbausektoren nachgeprüft, verfeinert und homologiert wurden, dürfen aus der Bezeichnung Grand Cru
-Nutzen ziehen.
+Nur die Gemeinden, deren bestehende Rebbausektoren nachgeprüft, verfeinert und homologiert wurden, dürfen aus der Bezeichnung Grand Cru Nutzen ziehen.
 3
 
 5 Aufsicht, Kulturpflege und Schutzperimeter
@@ -869,8 +1066,8 @@ Jeder Bewirtschafter, oder andernfalls der Eigentümer, muss rechtzeitig
 Präventiv- oder Bekämpfungsmassnahmen gegen Pflanzenschadorganismen einsetzen, um die Gesundheit der Nachbarparzellen zu wahren. *
 2
 
-Das Departement kann durch einen im Amtsblatt veröffentlichten Beschluss die obligatorische Bekämpfung auf Schadorganismen ausweiten,
-die nicht auf den eidgenössischen Listen aufgeführt sind. *
+Das Departement kann durch einen im Amtsblatt veröffentlichten Beschluss die obligatorische Bekämpfung auf Schadorganismen ausweiten, die
+nicht auf den eidgenössischen Listen aufgeführt sind. *
 3
 
 Mit Einverständnis des Departements und wenn das allgemeine Interesse
@@ -881,7 +1078,7 @@ Jede Ersatzvornahme von nützlichen Massnahmen, die für den Vollzug eines in Kr
 der Gemeinde des Standorts der Parzelle umgesetzt und den Zuwiderhandelnden in Rechnung gestellt. *
 5
 
-15
+19
 
 910.1
 Werden Massnahmen vom Kanton finanziell unterstützt, haben sich die
@@ -920,7 +1117,8 @@ Falls es im öffentlichen Interesse liegt, kann jeder Bewirtschafter das Departe
 
 Die Bewilligung wird für eine Dauer von maximal drei Jahren erteilt.
 
-Ohne Kündigung durch den Eigentümer oder Bewirtschafter sechs Monate vor Verfall wird die Duldungspflicht jeweils für weitere drei Jahre verlängert.
+Ohne Kündigung durch den Eigentümer oder Bewirtschafter sechs Monate
+vor Verfall wird die Duldungspflicht jeweils für weitere drei Jahre verlängert.
 4
 
 Art. 49
@@ -935,7 +1133,7 @@ Das Departement kann besondere Schutzperimeter ausscheiden und die
 entsprechenden Vorschriften erlassen.
 2
 
-16
+20
 
 910.1
 Art. 50
@@ -967,11 +1165,8 @@ f)
 Bodenverbesserungen, nämlich Werke und Anlagen im Bereich des
 ländlichen Tiefbaus, die Neuordnung des Grundeigentums und der
 Pachtverhältnisse und die Verbesserung der Produktionsbedingungen;
-den Bau und die Sanierung von landwirtschaftlichen Gebäuden,
-Alpsanierungen und Verbesserungen der Lebensbedingungen der
-ländlichen Bevölkerung;
-die periodische Instandsetzung und technische Anpassung der Strukturverbesserungswerke, der landwirtschaftlichen Bauten und der
-Alpinfrastrukturen;
+den Bau und die Sanierung von landwirtschaftlichen Gebäuden, Alpsanierungen und Verbesserungen der Lebensbedingungen der ländlichen Bevölkerung;
+die periodische Instandsetzung und technische Anpassung der Strukturverbesserungswerke, der landwirtschaftlichen Bauten und der Alpinfrastrukturen;
 regionale Entwicklungsprojekte, die Förderung von einheimischen und
 regionalen Produkten und sämtliche Strukturverbesserungen im ländlichen Raum;
 Gebäude und Einrichtungen für die Lagerung, Verwertung, Verarbeitung und Verpackung landwirtschaftlicher Erzeugnisse;
@@ -995,7 +1190,7 @@ Strukturverbesserungsgenossenschaften;
 Körperschaften des öffentlichen Rechts;
 Privaten.
 
-17
+21
 
 910.1
 Das Departement kann die Verfahren im Fall von Bodenverbesserungen
@@ -1006,8 +1201,8 @@ Art. 53
 
 Öffentliche Auflage
 
-Nach Prüfung durch das Departement legt der Bauherr oder der Initiant
-alle wichtigen Bauphasen, die das Departement festlegt, sowie jede nachträgliche Änderung öffentlich auf.
+Nach Prüfung durch das Departement legt der Bauherr oder der Initiant alle
+wichtigen Bauphasen, die das Departement festlegt, sowie jede nachträgliche Änderung öffentlich auf.
 1
 
 Wurde der Beschluss von einer übergeordneten Behörde erlassen, ist das
@@ -1021,16 +1216,15 @@ Art. 54
 
 Genehmigung
 
-Die für die Gewährung von Investitionshilfen zuständige Behörde erteilt
-alle erforderlichen Genehmigungen zur Ausführung der mit Beiträgen unterstützten Werke.
+Die für die Gewährung von Investitionshilfen zuständige Behörde erteilt alle
+erforderlichen Genehmigungen zur Ausführung der mit Beiträgen unterstützten Werke.
 1
 
 Vorbehalten bleiben Spezialbewilligungen, namentlich in den Bereichen
 Wald, Fischerei, Strassen, Umwelt und Gewässerschutz.
 2
 
-Der Staatsrat bestimmt die von den zuständigen Stellen zu treffenden
-Entscheide und integriert diese in einen Globalentscheid.
+Der Staatsrat bestimmt die von den zuständigen Stellen zu treffenden Entscheide und integriert diese in einen Globalentscheid.
 3
 
 Die zuständige Behörde wendet sinngemäss die entsprechenden Gesetzgebungen an, insbesondere die Baugesetzgebung in Bezug auf die Baubewilligungen.
@@ -1052,7 +1246,7 @@ Das Departement berät den Bauherrn, leitet die Verfahren zur Projektgenehmigung
 über die Ausführung und den Unterhalt der unterstützten Werke aus.
 1
 
-18
+22
 
 910.1
 Art. 57
@@ -1065,7 +1259,7 @@ Werke verlangt.
 
 Die Anmerkung verbleibt während 20 Jahren ab der Schlusszahlung des
 Beitrags im Grundbuch aufgeführt. Im Falle einer Landumlegung verbleibt
-die Anmerkung für unbegrenzte Zeit, auf Grund des Verbots der Zerstücke lung gemäss Artikel 87 nachstehend.
+die Anmerkung für unbegrenzte Zeit, auf Grund des Verbots der Zerstückelung gemäss Artikel 87 nachstehend.
 2
 
 Das Departement kann bei der obligatorischen Anmerkungspflicht Ausnahmen vorsehen.
@@ -1075,13 +1269,12 @@ Art. 58
 
 Anschluss weiterer Bauwerke
 
-Eigentümer von Grundstücken, Bauwerken oder Anlagen, die mit Beiträgen unterstützt worden sind, haben den Anschluss weiterer Bauwerke zu
-dulden, wenn dieser aufgrund der natürlichen und technischen Verhältnisse
-zweckmässig ist.
+Eigentümer von Grundstücken, Bauwerken oder Anlagen, die mit Beiträgen
+unterstützt worden sind, haben den Anschluss weiterer Bauwerke zu dulden,
+wenn dieser aufgrund der natürlichen und technischen Verhältnisse zweckmässig ist.
 1
 
-Das Departement entscheidet über den Anschluss und setzt nötigenfalls
-eine angemessene Vergütung fest.
+Das Departement entscheidet über den Anschluss und setzt nötigenfalls eine angemessene Vergütung fest.
 2
 
 Art. 59
@@ -1095,13 +1288,13 @@ den ländlichen Raum und eines Alpbewirtschaftungsplanes.
 Erachtet das Departement die Ausarbeitung eines solchen Planes als erforderlich, kann es eine Gemeinde dazu verpflichten.
 2
 
-Ein Entwicklungsplan für den ländlichen Raum rechtfertigt sich namentlich:
 3
+
+Ein Entwicklungsplan für den ländlichen Raum rechtfertigt sich namentlich:
 
 a)
 b)
 c)
-
 4
 
 wenn eine ungeeignete Bodenbewirtschaftung festgestellt wird;
@@ -1112,20 +1305,17 @@ Ein Alpbewirtschaftungsplan rechtfertigt sich namentlich:
 
 a)
 b)
+c)
 
 wenn dies für eine gute Alpbewirtschaftung erforderlich ist;
 wenn der Alpbetrieb oder Infrastrukturprojekte die Wasserqualität der
 Trinkwasserversorgung beeinträchtigen;
-
-19
-
-910.1
-c)
-
 wenn ein offenkundiger Koordinierungsbedarf, insbesondere bei der
 Bestimmung von Natur- und Landschaftsschutzzonen, festgestellt
 wird.
+23
 
+910.1
 Die Gewährung von Kantonsbeiträgen kann von der Ausarbeitung eines
 solchen Planes abhängig gemacht werden.
 5
@@ -1180,25 +1370,27 @@ Obligatorische Bodenverbesserungen
 Wenn es das öffentliche Interesse verlangt, kann der Staatsrat eine obligatorische Bodenverbesserung beschliessen.
 1
 
-20
-
-910.1
 Die Ausführung wird entweder einer Bodenverbesserungsgenossenschaft,
 deren Gründung von Amtes wegen angeordnet werden kann, oder einer
 Körperschaft des öffentlichen Rechts übertragen.
 2
 
+24
+
+910.1
 Art. 64
 
 Landumlegung
 
-Eine Landumlegung besteht im Zusammenschluss von Grundstücken eines bestimmten Gebietes und deren Aufteilung unter den beteiligten Eigentümern um eine geeignete Nutzung und eine bessere Bodenbewirtschaftung zu gewährleisten.
+Eine Landumlegung besteht im Zusammenschluss von Grundstücken eines bestimmten Gebietes und deren Aufteilung unter den beteiligten Eigentümern um eine geeignete Nutzung und eine bessere Bodenbewirtschaftung
+zu gewährleisten.
 1
 
 Die Durchführung einer Gesamtmelioration umschliesst ebenfalls weitere
-im allgemeinen Interesse erforderliche Verbesserungen, namentlich den
-Bau oder die Verbesserung der Wegnetze, der Be- und Entwässerungsanlagen, sowie weitere Vorhaben, die im Interesse des Umweltschutzes im
-weitesten Sinne liegen und Naturgefahren vorbeugen.
+im allgemeinen Interesse erforderliche Verbesserungen, namentlich den Bau
+oder die Verbesserung der Wegnetze, der Be- und Entwässerungsanlagen,
+sowie weitere Vorhaben, die im Interesse des Umweltschutzes im weitesten
+Sinne liegen und Naturgefahren vorbeugen.
 2
 
 Landumlegungen können nur von einer Bodenverbesserungsgenossenschaft durchgeführt werden.
@@ -1225,21 +1417,25 @@ nach folgenden Grundsätzen behandelt:
 
 a)
 
-die für die Durchführung einer Gesamtmelioration erforderlichen Flächen werden in Form des entschädigungslosen prozentualen
-Abzuges auf den Wert der in das Unternehmen einbezogenen Grundstücke erworben. Für bedeutende Arbeiten, die im öffentlichen Interesse liegen, entspricht die Entschädigung dem Verkehrswert;
+die für die Durchführung einer Gesamtmelioration erforderlichen Flächen werden in Form des entschädigungslosen prozentualen Abzuges
+auf den Wert der in das Unternehmen einbezogenen Grundstücke erworben. Für bedeutende Arbeiten, die im öffentlichen Interesse liegen,
+entspricht die Entschädigung dem Verkehrswert;
 b) * die Ansprüche, welche nicht 20 Prozent des Durchschnittsanspruches
-erreichen, können gegen Verkehrswertentschädigung ausgeschlossen werden;
+erreichen, können gegen Verkehrswertentschädigung ausgeschlossen
+werden;
 c)
 können einem Eigentümer bei der Neuzuteilung seine abgetretenen
 Flächen und Werte nicht ersetzt werden, so werden Mehr- oder Minderzuteilungen zum Verkehrswert abgerechnet;
-21
+d)
+die Dienstbarkeiten sind aufzuheben, den neuen Gegebenheiten entsprechend anzupassen oder neu zu begründen. Bei Landumlegungen,
+mit Inbesitznahme der neuen Parzellen, werden alle Dienstbarkeiten
+des alten Zustandes aufgehoben, mit Ausnahme von übertragenen
+oder neuen Lasten und Dienstbarkeiten;
+25
 
 910.1
-d)
-
 e)
 
-die Dienstbarkeiten sind aufzuheben, den neuen Gegebenheiten entsprechend anzupassen oder neu zu begründen. Bei Landumlegungen, mit Inbesitznahme der neuen Parzellen, werden alle Dienstbarkeiten des alten Zustandes aufgehoben, mit Ausnahme von übertragenen oder neuen Lasten und Dienstbarkeiten;
 während der Ausarbeitung des neuen Zustandes darf ohne Zustimmung des Departements keine Eigentumsübertragung vorgenommen
 und ins Grundbuch eingetragen werden.
 
@@ -1256,7 +1452,7 @@ b)
 
 c)
 
-wird eine Ausführungskommission ernannt, ist sie für die Grundstück schätzung zuständig;
+wird eine Ausführungskommission ernannt, ist sie für die Grundstückschätzung zuständig;
 die Teile der Parzellen, die für eine rationelle Nutzung oder für eine
 Erschliessung der Nachbargrundstücke zu gering sind, werden nach
 Möglichkeit und im Rahmen des endgültigen Vorhabens durch Verbindung mit den angrenzenden Grundstücken ausgeschieden;
@@ -1277,24 +1473,22 @@ Die Nachbarn haben gegen Entschädigung die erforderlichen Arbeiten zur
 Ausführung des Werkes zu dulden.
 3
 
-22
-
-910.1
 Art. 69
 
 Änderungen
 
-Von der Eintragung der Anmerkung Bodenverbesserung bis zum Inkrafttreten des neuen Zustandes dürfen an Gebäuden, die Bestandteil des Perimeters sind, ohne Bewilligung des Departements keine Änderungen von
-Tatsachen und Rechten vorgenommen werden.
+Von der Eintragung der Anmerkung Bodenverbesserung bis zum Inkrafttreten des neuen Zustandes dürfen an Gebäuden, die Bestandteil des Perimeters sind, ohne Bewilligung des Departements keine Änderungen von Tatsachen und Rechten vorgenommen werden.
 1
 
+26
+
+910.1
 Art. 70
 
 Ausführungskommission
 
 Der Staatsrat ernennt zur Ausführung eines Strukturverbesserungswerkes
-eine Ausführungskommission. Er legt das Vorgehen zu Bezeichnung der
-Experten fest.
+eine Ausführungskommission. Er legt das Vorgehen zu Bezeichnung der Experten fest.
 1
 
 Er ernennt für jede Legislaturperiode eine Expertenkommission, die als
@@ -1317,9 +1511,7 @@ Art. 72
 
 Definition *
 
-Eine Bodenverbesserungsgenossenschaft ist eine öffentlich-rechtliche
-Körperschaft, welche gegenüber ihren Mitgliedern im erforderlichen Masse
-hoheitliche Befugnisse ausüben kann, um geplante Verbesserungswerke zu
+Eine Bodenverbesserungsgenossenschaft ist eine öffentlich-rechtliche Körperschaft, welche gegenüber ihren Mitgliedern im erforderlichen Masse hoheitliche Befugnisse ausüben kann, um geplante Verbesserungswerke zu
 verwirklichen.
 1
 
@@ -1331,8 +1523,7 @@ Die an der Beschlussfassung nicht mitwirkenden Grundeigentümer gelten
 als zustimmend.
 3
 
-Für alle übrigen Beschlüsse reicht das absolute Mehr der anwesenden
-Mitglieder.
+Für alle übrigen Beschlüsse reicht das absolute Mehr der anwesenden Mitglieder.
 4
 
 Art. 73
@@ -1343,9 +1534,6 @@ Die Gründungsversammlung genehmigt die Statuten der Genossenschaft,
 deren Mindestinhalt vom Departement festgelegt wird.
 1
 
-23
-
-910.1
 Die Statuten und deren Änderungen müssen nach Anhörung der betroffenen Gemeinden vom Staatsrat genehmigt werden.
 2
 
@@ -1355,7 +1543,9 @@ Die Genehmigung der Statuten verleiht der Genossenschaft öffentlichrechtlichen 
 4
 
 Nicht genehmigte Statuten und Änderungen sind nichtig.
+27
 
+910.1
 Art. 74
 
 Organe
@@ -1363,15 +1553,15 @@ Organe
 Die Organe der Genossenschaft sind die Generalversammlung, der Vorstand und die Rechnungsprüfungskommission.
 1
 
-Der Vorstand und die Rechnungsprüfungskommission werden von der
-Generalversammlung ernannt.
+Der Vorstand und die Rechnungsprüfungskommission werden von der Generalversammlung ernannt.
 2
 
 Art. 75
 
 Kompetenzaufteilung
 
-Der Staatsrat regelt die Kompetenzaufteilung zwischen den verschiedenen Genossenschaftsorganen und der Ausführungskommission.
+Der Staatsrat regelt die Kompetenzaufteilung zwischen den verschiedenen
+Genossenschaftsorganen und der Ausführungskommission.
 1
 
 Art. 76
@@ -1404,18 +1594,18 @@ Werden weitere Werke von der Standortgemeinde übernommen, erfolgt
 dies im Einvernehmen mit den Eigentümern und in der Regel ohne Entschädigung.
 2
 
-24
-
-910.1
-Die Beteiligung der betroffenen Eigentümer an der Finanzierung der Werke wird dennoch berücksichtigt.
+Die Beteiligung der betroffenen Eigentümer an der Finanzierung der Werke
+wird dennoch berücksichtigt.
 3
 
+28
+
+910.1
 Art. 79
 
 Auflösung der Genossenschaft
 
-Sind das Ziel der Genossenschaft erreicht, ihre Pflichten erfüllt und der
-Unterhalt der Werke gewährleistet, beruft der Vorstand eine Generalversammlung ein, die die Auflösung beschliesst.
+Sind das Ziel der Genossenschaft erreicht, ihre Pflichten erfüllt und der Unterhalt der Werke gewährleistet, beruft der Vorstand eine Generalversammlung ein, die die Auflösung beschliesst.
 1
 
 2
@@ -1448,8 +1638,8 @@ Art. 81
 
 Subsidiäre Bestimmungen
 
-Bei Fehlen gesetzlicher oder statutarischer Vorschriften gelten sinngemäss die Bestimmungen des Schweizerischen Zivilgesetzbuches über die
-Vereine.
+Bei Fehlen gesetzlicher oder statutarischer Vorschriften gelten sinngemäss
+die Bestimmungen des Schweizerischen Zivilgesetzbuches über die Vereine.
 1
 
 6.4 Finanzierung
@@ -1457,18 +1647,14 @@ Art. 82
 
 Gewährung der Unterstützung
 
-Strukturverbesserungen werden einzeln in der Regel nur unterstützt,
-wenn sie nicht gemeinschaftlich umgesetzt werden können.
+Strukturverbesserungen werden einzeln in der Regel nur unterstützt, wenn
+sie nicht gemeinschaftlich umgesetzt werden können.
 1
 
-Vorbehalten gegenteilige Bestimmungen werden für die Gewährung
-kantonaler Beiträge die bundesrechtlichen Vorschriften angewendet, selbst
-wenn die Massnahme nicht mit eidgenössischen Investitionshilfen unterstützt wird.
+Vorbehalten gegenteilige Bestimmungen werden für die Gewährung kantonaler Beiträge die bundesrechtlichen Vorschriften angewendet, selbst wenn
+die Massnahme nicht mit eidgenössischen Investitionshilfen unterstützt wird.
 2
 
-25
-
-910.1
 Art. 83
 
 Gemeindebeteiligung
@@ -1476,8 +1662,10 @@ Gemeindebeteiligung
 Die Standortgemeinde des Werkes beteiligt sich im Umfang von 25 Prozent des kantonalen Beitrages.
 1
 
-Sind mehrere Gemeinden betroffen, berechnet sich die Beteiligung im
-Verhältnis ihrer jeweiligen Interessen.
+29
+
+910.1
+Sind mehrere Gemeinden betroffen, berechnet sich die Beteiligung im Verhältnis ihrer jeweiligen Interessen.
 2
 
 Art. 84
@@ -1504,12 +1692,12 @@ Art. 86
 
 Eigentümerwechsel
 
-Alle Rechte und Pflichten gegenüber dem Bauherrn gehen beim Erwerb
-eines Grundstücks innerhalb des Perimeters vom bisherigen Eigentümer
-auf den Erwerber über.
+Alle Rechte und Pflichten gegenüber dem Bauherrn gehen beim Erwerb eines Grundstücks innerhalb des Perimeters vom bisherigen Eigentümer auf
+den Erwerber über.
 1
 
-Im Falle einer Eigentumsübertragung während der Ausführung des Werkes wird der Beitrag von demjenigen geschuldet, der im Zeitpunkt der öffentlichen Auflage des Kostenverteilers Eigentümer ist.
+Im Falle einer Eigentumsübertragung während der Ausführung des Werkes
+wird der Beitrag von demjenigen geschuldet, der im Zeitpunkt der öffentlichen Auflage des Kostenverteilers Eigentümer ist.
 2
 
 Die gleiche Regelung gilt in Bezug auf die Erhebung von Zwischenleistungen.
@@ -1524,13 +1712,13 @@ Grundstücke, Werke und Anlagen sowie Alp- und landwirtschaftliche Gebäude, die
 landwirtschaftlichen Zweck nicht entfremdet werden.
 1
 
-26
-
-910.1
 Boden, der Gegenstand einer Landumlegung war, darf nicht zerstückelt
 werden. Dieses Verbot gilt auf unbestimmte Dauer.
 2
 
+30
+
+910.1
 Wer das Verbot der Zweckentfremdung oder der Zerstückelung verletzt,
 hat die erhaltenen Beiträge zurückzuerstatten und allen verursachten Schaden zu ersetzen.
 3
@@ -1557,8 +1745,8 @@ Departement den Verantwortlichen eine angemessene Frist, um Abhilfe zu
 schaffen.
 2
 
-Wird dieser Aufforderung nicht Folge geleistet, wird die Rückerstattung
-der Beiträge gefordert.
+Wird dieser Aufforderung nicht Folge geleistet, wird die Rückerstattung der
+Beiträge gefordert.
 3
 
 Art. 89
@@ -1584,22 +1772,20 @@ kantonalen Beiträge, namentlich wenn:
 a)
 b)
 
+c)
+d)
+
 die Bedingungen und Auflagen nicht erfüllt sind;
 das Werk nur zum Teil fertig gestellt, in seinem Charakter verändert
 oder die Frist zur Ausführung ohne triftigen Grund nicht eingehalten
 worden ist;
-
-27
-
-910.1
-c)
-d)
-
 das Werk nicht oder nur teilweise die Funktion erfüllt, die zur Beitragsgewährung geführt hat;
 ein zerstörtes Gebäude nicht wieder aufgebaut wird.
 
-Fordert das Departement die Rückerstattung von kantonalen Beiträgen,
-informiert es die Standortgemeinde des Werks über ihr Recht, die Rückerstattung zu verlangen.
+31
+
+910.1
+Fordert das Departement die Rückerstattung von kantonalen Beiträgen, informiert es die Standortgemeinde des Werks über ihr Recht, die Rückerstattung zu verlangen.
 2
 
 Art. 91
@@ -1625,8 +1811,8 @@ b)
 die Rückzahlung der Beiträge zu garantieren;
 die Ausführungs-, Unterhalts- und Nutzungskosten eines Bodenverbesserungswerkes zu decken.
 
-Dieses Pfandrecht geht allen bereits auf dem Grundstück lastenden
-Pfandrechten vor, mit Ausnahme der gesetzlichen Pfandrechte der kantonalen Steuergesetzgebung.
+Dieses Pfandrecht geht allen bereits auf dem Grundstück lastenden Pfandrechten vor, mit Ausnahme der gesetzlichen Pfandrechte der kantonalen
+Steuergesetzgebung.
 2
 
 Die kantonalen und kommunalen Beiträge sind in Rangparität sichergestellt.
@@ -1647,15 +1833,15 @@ Der Kanton ist für die Verwaltung und für die Auszahlung der vom Bund finanzie
 
 2
 
-28
-
 Das Departement erlässt die erforderlichen Ausführungsbestimmungen.
 
-910.1
 Art. 94 *
+
+32
 
 …
 
+910.1
 7 Bildung, Beratung, Forschung und Entwicklung
 Art. 95
 
@@ -1668,14 +1854,15 @@ Grundausbildung, Weiterbildung und Beratung.
 Er verfügt über Bildungsinstitute und die erforderlichen Staatsgüter, insbesondere für die praktische Ausbildung.
 2
 
-Für nicht vermittelte Ausbildungen kann der Staatsrat Verträge mit anderen Schulen oder Kantonen abschliessen.
+Für nicht vermittelte Ausbildungen kann der Staatsrat Verträge mit anderen
+Schulen oder Kantonen abschliessen.
 3
 
 Art. 96
 
 Kantonale Kommission für landwirtschaftliche Berufsbildung
 
-Der Staatsrat ernennt für jede Amtsperiode eine kantonale landwirtschaft liche Berufsbildungskommission.
+Der Staatsrat ernennt für jede Amtsperiode eine kantonale landwirtschaftliche Berufsbildungskommission.
 1
 
 Diese Kommission ist das Beratungsorgan des Kantons in sämtlichen Belangen der landwirtschaftlichen Berufsbildung.
@@ -1689,9 +1876,8 @@ Art. 97
 
 Forschung und Entwicklung
 
-Der Kanton unterstützt die praktische Forschung, die Entwicklung von
-neuen Produkten und Produktionstechniken und -arten sowie alle Projekte,
-die der Zielerreichung dieses Gesetzes dienen.
+Der Kanton unterstützt die praktische Forschung, die Entwicklung von neuen Produkten und Produktionstechniken und -arten sowie alle Projekte, die
+der Zielerreichung dieses Gesetzes dienen.
 1
 
 2
@@ -1706,9 +1892,6 @@ Landwirtschaftliche Pacht
 Die Nachkommen des Verpächters, die einen Landwirtschaftsbetrieb selber bewirtschaften wollen und dafür geeignet sind, haben ein Vorpachtrecht.
 1
 
-29
-
-910.1
 Ein Vorpachtrecht an benachbarten Alpweiden wird für Landwirte in Bergregionen eingeführt.
 2
 
@@ -1719,6 +1902,9 @@ Der Staatsrat regelt die Einzelheiten und das Verfahren.
 Er kann den Pachtwert der Alpweiden und Nutzungs- und Beteiligungsrechte an diesen anpassen, wenn dies für ihren Unterhalt erforderlich ist.
 4
 
+33
+
+910.1
 Art. 99
 
 Landwirtschaftliches Kulturerbe
@@ -1746,7 +1932,8 @@ Art. 101
 
 Ringkuhkämpfe
 
-Der Staatsrat kann die Bewilligungsvoraussetzungen von Ringkuhkämpfen festlegen und deren Organisation regeln.
+Der Staatsrat kann die Bewilligungsvoraussetzungen von Ringkuhkämpfen
+festlegen und deren Organisation regeln.
 1
 
 Art. 102
@@ -1763,11 +1950,8 @@ Genauigkeit zu überprüfen und zu gewährleisten.
 
 3
 
-30
-
 Der Staatsrat kann regionale Verantwortliche ernennen.
 
-910.1
 9 Rechtsmittel, Verwaltungsmassnahmen und
 Strafbestimmungen
 9.1 Rechtsmittel
@@ -1780,6 +1964,9 @@ gestützt auf die landwirtschaftliche Bundesgesetzgebung, dieses Gesetz
 oder dessen Ausführungsbestimmungen erlassen wurde, Einsprache erhoben werden.
 1
 
+34
+
+910.1
 Art. 104
 
 Beschwerde
@@ -1789,7 +1976,8 @@ an die kantonale Rekurskommission für den Bereich Landwirtschaft und
 Landumlegungen, die in letzter Instanz entscheidet, weitergezogen werden.
 1
 
-Gegen die auf Grund einer Kompetenzübertragung erlassenen Entscheide ist die Beschwerde an die kompetenzübertragende Behörde nicht zulässig.
+Gegen die auf Grund einer Kompetenzübertragung erlassenen Entscheide
+ist die Beschwerde an die kompetenzübertragende Behörde nicht zulässig.
 2
 
 Art. 105
@@ -1805,15 +1993,14 @@ kann weder Einsprache noch Beschwerde bei der kantonalen Rekurskommission für d
 Eine Beschwerde ans Kantonsgericht ist zulässig.
 
 Art. 105a * Entscheide im Bereich der Ringkuhkämpfe
-Gegen Entscheide im Bereich der Ringkuhkämpfe kann bei der kantonalen Rekurskommission für den Bereich Landwirtschaft und Landumlegungen weder Einsprache noch Beschwerde erhoben werden.
+Gegen Entscheide im Bereich der Ringkuhkämpfe kann bei der kantonalen
+Rekurskommission für den Bereich Landwirtschaft und Landumlegungen
+weder Einsprache noch Beschwerde erhoben werden.
 1
 
 Sie werden gemäss den Statuten des Schweizerischen Eringerviehzuchtverbands schiedsrichterlich geregelt.
 2
 
-31
-
-910.1
 Art. 106
 
 Aufschiebende Wirkung
@@ -1831,6 +2018,9 @@ Verfahren
 Im Übrigen wird das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege sinngemäss angewendet.
 1
 
+35
+
+910.1
 9.2 Verwaltungsmassnahmen und Strafbestimmungen
 Art. 108
 
@@ -1852,8 +2042,6 @@ j)
 k)
 l)
 
-32
-
 Verwarnung;
 Entzug von Anerkennung oder Bewilligung;
 Deklassierung der Ware;
@@ -1865,9 +2053,10 @@ Rücktritt vom Verkauf;
 Information der potentiellen Marktteilnehmer;
 Ersatzvornahme auf Kosten des Zuwiderhandelnden;
 Beschlagnahme;
-Ordnungsbusse in Höhe des Betrags der unrechtmässig vermarkteten Produkte oder der zu Unrecht bezogenen Beiträge oder des aufgrund falscher Angaben erzielten Gewinns.
+Ordnungsbusse in Höhe des Betrags der unrechtmässig vermarkteten
+Produkte oder der zu Unrecht bezogenen Beiträge oder des aufgrund
+falscher Angaben erzielten Gewinns.
 
-910.1
 Art. 109
 
 Übertretungen
@@ -1887,20 +2076,23 @@ Juristische Personen und Personengemeinschaften
 
 Wird eine Widerhandlung bei der Geschäftsführung einer juristischen Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit oder sonst in Ausübung geschäftlicher
 oder dienstlicher Verrichtungen für einen Dritten begangen, so finden die
-Strafbestimmungen auf diejenigen natürlichen Personen Anwendung, die
-die Tat verübt haben.
+Strafbestimmungen auf diejenigen natürlichen Personen Anwendung, die die
+Tat verübt haben.
 1
 
+36
+
+910.1
 Der Geschäftsführer oder Arbeitgeber, Auftraggeber oder Vertretene, der
-es vorsätzlich oder fahrlässig in Verletzung einer Rechtspflicht unterlässt,
-eine Widerhandlung des Untergebenen, Beauftragten oder Vertreters abzuwenden oder deren Wirkung aufzuheben, untersteht den entsprechenden
-Strafbestimmungen, die für den vorsätzlich oder fahrlässig handelnden Täter gelten.
+es vorsätzlich oder fahrlässig in Verletzung einer Rechtspflicht unterlässt, eine Widerhandlung des Untergebenen, Beauftragten oder Vertreters abzuwenden oder deren Wirkung aufzuheben, untersteht den entsprechenden
+Strafbestimmungen, die für den vorsätzlich oder fahrlässig handelnden Täter
+gelten.
 2
 
-Ist der Geschäftsführer oder Arbeitgeber, Auftraggeber oder Vertretene
-eine juristische Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma
-oder Personengesamtheit ohne Rechtspersönlichkeit, findet Absatz 2 auf
-die schuldigen Organe, Organmitglieder, geschäftsführenden Gesellschafter, tatsächlich leitenden Personen oder Liquidatoren Anwendung.
+Ist der Geschäftsführer oder Arbeitgeber, Auftraggeber oder Vertretene eine juristische Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma
+oder Personengesamtheit ohne Rechtspersönlichkeit, findet Absatz 2 auf die
+schuldigen Organe, Organmitglieder, geschäftsführenden Gesellschafter,
+tatsächlich leitenden Personen oder Liquidatoren Anwendung.
 3
 
 Fällt eine Busse von höchstens 5'000 Franken in Betracht und würde die
@@ -1913,23 +2105,12 @@ Art. 111
 
 Anwendung
 
-Das Departement entscheidet gemäss dem
-administrative Strafentscheide anwendbar ist.
+Das Departement entscheidet gemäss dem Verfahren, das für administrative Strafentscheide anwendbar ist.
 1
 
-Verfahren,
-
-das
-
-für
-
-Der Staat und die Gemeinden können im Strafverfahren Parteistellung
-einnehmen.
+Der Staat und die Gemeinden können im Strafverfahren Parteistellung einnehmen.
 2
 
-33
-
-910.1
 Die Berufung ans Kantonsgericht ist durch die Strafprozessordnung geregelt.
 3
 
@@ -1939,17 +2120,22 @@ Art. 112
 
 Ausführungsbestimmungen
 
-Der Staatsrat erlässt die Ausführungsbestimmungen zum vorliegenden
-Gesetz.
+Der Staatsrat erlässt die Ausführungsbestimmungen zum vorliegenden Gesetz.
 1
 
+37
+
+910.1
 Art. 113
 
 Auskunftspflicht
 
-Soweit es die Anwendung des vorliegenden Gesetzes, der Ausführungsbestimmungen oder der gestützt darauf erlassenen Verfügungen erfordert,
-sind die betroffenen Personen, Unternehmen und Organisationen verpflichtet, den zuständigen Organen insbesondere die verlangten Auskünfte zu
-erteilen sowie Belege vorübergehend zur Prüfung auszuhändigen, den Zutritt zum Betrieb und zu Geschäfts- und Lagerräumen sowie Einsicht in Bücher und Korrespondenzen zu gewähren und Probeentnahmen zu dulden.
+Soweit es die Anwendung des vorliegenden Gesetzes, der Ausführungsbestimmungen oder der gestützt darauf erlassenen Verfügungen erfordert, sind
+die betroffenen Personen, Unternehmen und Organisationen verpflichtet,
+den zuständigen Organen insbesondere die verlangten Auskünfte zu erteilen
+sowie Belege vorübergehend zur Prüfung auszuhändigen, den Zutritt zum
+Betrieb und zu Geschäfts- und Lagerräumen sowie Einsicht in Bücher und
+Korrespondenzen zu gewähren und Probeentnahmen zu dulden.
 1
 
 Art. 114
@@ -1966,9 +2152,7 @@ Vermuten sie einen Straftatbestand, melden sie dies von sich aus die
 Vollzugsbehörden.
 2
 
-Die Gerichte, die Staatsanwaltschaft und die Strafverfolgungsbehörden
-erteilen der Dienststelle für Landwirtschaft die zur Erfüllung ihrer Aufgaben
-erforderlichen Angaben und Auskünfte, insbesondere den Inhalt der im Bereich Landwirtschaft erlassenen Strafbefehlsverfahren. *
+Die Gerichte, die Staatsanwaltschaft und die Strafverfolgungsbehörden erteilen der Dienststelle für Landwirtschaft die zur Erfüllung ihrer Aufgaben erforderlichen Angaben und Auskünfte, insbesondere den Inhalt der im Bereich Landwirtschaft erlassenen Strafbefehlsverfahren. *
 3
 
 Art. 115
@@ -1979,9 +2163,6 @@ Das Departement greift zu Ersatzmassnahmen, wenn die Behörden oder
 die zuständigen Organe ihren Aufgaben nicht nachkommen.
 1
 
-34
-
-910.1
 2
 
 Es kann die Kosten diesen Behörden oder Organen überbinden.
@@ -1998,6 +2179,9 @@ den Anforderungen des vorliegenden Gesetzes und dessen Ausführungsbestimmungen 
 Die bestehenden Pläne des Rebbaukatasters und die bestehenden Rebbausektoren müssen bis zum 31. Dezember 2009 nachgeprüft und genehmigt werden.
 2
 
+38
+
+910.1
 Art. 117
 
 Aufhebung
@@ -2007,8 +2191,7 @@ Das Gesetz über die Landwirtschaft vom 28. September 1993 wird aufgehoben.
 
 10.3 Änderungen des bisherigen Rechts
 Art. 118
-Das Gesetz über die Landumlegung und die Grenzregulierung vom 16.
-November 1989 wird geändert.
+Das Gesetz über die Landumlegung und die Grenzregulierung vom 16. November 1989 wird geändert.
 1
 
 10.4 Referendum und Inkrafttreten
@@ -2023,484 +2206,374 @@ Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens des vorliegenden
 Gesetzes.
 2
 
-35
+39
 
 910.1
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 08.02.2007
-
-Inkrafttreten
-01.07.2007
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
 12.05.2016
 12.05.2016
 12.05.2016
 08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+16.11.2023
+16.11.2023
+16.11.2023
+16.11.2023
+16.11.2023
+16.11.2023
+16.11.2023
+16.11.2023
+16.11.2023
+16.11.2023
 
+40
+
+Inkrafttreten
+01.07.2007
 01.06.2016
 01.06.2016
 01.06.2016
 01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
 
+Element
+Erlass
 Art. 31 Abs. 4
 Art. 114 Abs. 1
 Art. 114 Abs. 3
 Art. 15 Abs. 5
-
-geändert
-geändert
-eingefügt
-geändert
-
-08.06.2017
-
-01.11.2017
-
 Art. 16 Abs. 3
-
-geändert
-
-08.06.2017
-
-01.11.2017
-
 Art. 25 Abs. 2
-
-geändert
-
-08.06.2017
-
-01.11.2017
-
 Art. 45
-
-Titel geändert
-
-08.06.2017
-
-01.11.2017
-
 Art. 45 Abs. 1
-
-geändert
-
-08.06.2017
-
-01.11.2017
-
 Art. 45 Abs. 2
-
-eingefügt
-
-08.06.2017
-
-01.11.2017
-
 Art. 45 Abs. 3
-
-eingefügt
-
-08.06.2017
-
-01.11.2017
-
 Art. 45 Abs. 4
-
-eingefügt
-
-08.06.2017
-
-01.11.2017
-
 Art. 45 Abs. 5
-
-eingefügt
-
-08.06.2017
-
-01.11.2017
-
 Art. 45 Abs. 6
-
-eingefügt
-
-08.06.2017
-
-01.11.2017
-
 Art. 46
-
-aufgehoben
-
-08.06.2017
-
-01.11.2017
-
-Art. 48 Abs. 1
-
-eingefügt
-
-08.06.2017
-
-01.11.2017
-
+Art. 48 Abs. 1bis
 Art. 55 Abs. 1
-
-geändert
-
-08.06.2017
-
-01.11.2017
-
 Art. 66 Abs. 1, b)
-
-geändert
-
-08.06.2017
-
-01.11.2017
-
 Art. 72
-
-Titel geändert
-
-08.06.2017
-
-01.11.2017
-
 Art. 72 Abs. 2
-
-geändert
-
-08.06.2017
-
-01.11.2017
-
 Art. 73
-
-Titel geändert
-
-08.06.2017
-
-01.11.2017
-
 Art. 85 Abs. 1
-
-geändert
-
-08.06.2017
-
-01.11.2017
-
 Art. 94
-
-aufgehoben
-
-08.06.2017
-
-01.11.2017
-
 Art. 105a
+Titel 3.1
+Titel 3.2
+Titel 3.3
+Art. 20a
+Art. 20b
+Art. 20c
+Art. 20d
+Art. 20e
+Art. 20f
+Art. 20g
 
+Änderung
+Erstfassung
+geändert
+geändert
 eingefügt
-
-36
-
-bis
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Quelle Publikation
-BO/Abl. 10/2007,
-26/2007
+BO/Abl. 10/2007, 26/2007
 BO/Abl. 24/2016
 BO/Abl. 24/2016
 BO/Abl. 24/2016
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+RO/AGS 2024-048
+RO/AGS 2024-048
+RO/AGS 2024-048
+RO/AGS 2024-048
+RO/AGS 2024-048
+RO/AGS 2024-048
+RO/AGS 2024-048
+RO/AGS 2024-048
+RO/AGS 2024-048
+RO/AGS 2024-048
 
 910.1
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-Beschluss
-08.02.2007
-
-Inkrafttreten
-01.07.2007
-
-Änderung
-Erstfassung
-
+Titel 3.1
+Titel 3.2
 Art. 15 Abs. 5
-
-08.06.2017
-
-01.11.2017
-
-geändert
-
 Art. 16 Abs. 3
-
-08.06.2017
-
-01.11.2017
-
-geändert
-
+Titel 3.3
+Art. 20a
+Art. 20b
+Art. 20c
+Art. 20d
+Art. 20e
+Art. 20f
+Art. 20g
 Art. 25 Abs. 2
-
-08.06.2017
-
-01.11.2017
-
-geändert
-
 Art. 31 Abs. 4
 Art. 45
-
-12.05.2016
-08.06.2017
-
-01.06.2016
-01.11.2017
-
-geändert
-Titel geändert
-
 Art. 45 Abs. 1
-
-08.06.2017
-
-01.11.2017
-
-geändert
-
 Art. 45 Abs. 2
-
-08.06.2017
-
-01.11.2017
-
-eingefügt
-
 Art. 45 Abs. 3
-
-08.06.2017
-
-01.11.2017
-
-eingefügt
-
 Art. 45 Abs. 4
-
-08.06.2017
-
-01.11.2017
-
-eingefügt
-
 Art. 45 Abs. 5
-
-08.06.2017
-
-01.11.2017
-
-eingefügt
-
 Art. 45 Abs. 6
-
-08.06.2017
-
-01.11.2017
-
-eingefügt
-
 Art. 46
-
-08.06.2017
-
-01.11.2017
-
-aufgehoben
-
-Art. 48 Abs. 1
-
-08.06.2017
-
-01.11.2017
-
-eingefügt
-
+Art. 48 Abs. 1bis
 Art. 55 Abs. 1
-
-08.06.2017
-
-01.11.2017
-
-geändert
-
 Art. 66 Abs. 1, b)
-
-08.06.2017
-
-01.11.2017
-
-geändert
-
 Art. 72
-
-08.06.2017
-
-01.11.2017
-
-Titel geändert
-
 Art. 72 Abs. 2
-
-08.06.2017
-
-01.11.2017
-
-geändert
-
 Art. 73
-
-08.06.2017
-
-01.11.2017
-
-Titel geändert
-
 Art. 85 Abs. 1
-
-08.06.2017
-
-01.11.2017
-
-geändert
-
 Art. 94
-
-08.06.2017
-
-01.11.2017
-
-aufgehoben
-
 Art. 105a
-
-08.06.2017
-
-01.11.2017
-
-eingefügt
-
 Art. 114 Abs. 1
 Art. 114 Abs. 3
 
+Beschluss
+08.02.2007
+16.11.2023
+16.11.2023
+08.06.2017
+08.06.2017
+16.11.2023
+16.11.2023
+16.11.2023
+16.11.2023
+16.11.2023
+16.11.2023
+16.11.2023
+16.11.2023
+08.06.2017
+12.05.2016
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
+08.06.2017
 12.05.2016
 12.05.2016
 
+Inkrafttreten
+01.07.2007
+01.04.2024
+01.04.2024
+01.11.2017
+01.11.2017
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.11.2017
+01.06.2016
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
+01.11.2017
 01.06.2016
 01.06.2016
 
+Änderung
+Erstfassung
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+eingefügt
 geändert
 eingefügt
 
-bis
-
 Quelle Publikation
-BO/Abl. 10/2007,
-26/2007
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
+BO/Abl. 10/2007, 26/2007
+RO/AGS 2024-048
+RO/AGS 2024-048
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+RO/AGS 2024-048
+RO/AGS 2024-048
+RO/AGS 2024-048
+RO/AGS 2024-048
+RO/AGS 2024-048
+RO/AGS 2024-048
+RO/AGS 2024-048
+RO/AGS 2024-048
+BO/Abl. 26/2017, 43/2017
 BO/Abl. 24/2016
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
-BO/Abl. 26/2017,
-43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
+BO/Abl. 26/2017, 43/2017
 BO/Abl. 24/2016
 BO/Abl. 24/2016
 
-37
+41
