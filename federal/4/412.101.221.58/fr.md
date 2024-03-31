@@ -4,25 +4,25 @@ sr: "412.101.221.58"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/102"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> février 2011 sur la formation professionnelle initiale de techniscéniste avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/102/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-102-20210101-fr-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/102/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2011-102-20240401-fr-xml-6.xml"
 format: "akn"
 ---
 
 412.101.221.58
 
-Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de techniscéniste <br>avec certificat fédéral de capacité (CFC)**[^1]***
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de techniscéniste <br>avec certificat fédéral de capacité (CFC)[^1]*
 
-du 1<sup>er</sup> février 2011 (Etat le 1<sup>er</sup> janvier 2021)
+du 1<sup>er</sup> février 2011 (État le 1<sup>er</sup> avril 2024)
 
 | 66500 | Techniscéniste CFC Veranstaltungsfachfrau EFZ/ Veranstaltungsfachmann EFZ Operatrice di palcoscenico AFC/ Operatore di palcoscenico AFC |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:*[^5]*
+arrête:[^6]
 
 # Section 1 Objet et durée
 
@@ -30,8 +30,8 @@ arrête:*[^5]*
 
 Les techniscénistes de niveau CFC maîtrisent notamment les activités suivantes et se distinguent par les comportements ci-après:
 
-- a.[^6] ils installent les systèmes de sonorisation, de projection vidéo, d’éclairage et d’équipement de scène, les règlent et en assurent l’exploitation;
-- b.[^7] ...
+- a.[^7] ils installent les systèmes de sonorisation, de projection vidéo, d’éclairage et d’équipement de scène, les règlent et en assurent l’exploitation;
+- b.[^8] …
 - c. ils intègrent de nouveaux médias et les dispositifs de commande afférents et les exploitent au besoin à un niveau élémentaire;
 - d. ils évaluent l’utilisation d’effets spéciaux pendant une manifestation ou une production et assurent partiellement leur exploitation;
 - e. ils évaluent les équipements de sécurité et la sécurité des lieux qu’ils exploitent. Par ailleurs, ils travaillent en appliquant les dispositions en matière de sécurité et de protection de la santé;
@@ -93,14 +93,14 @@ La formation comprend les compétences opérationnelles ci-après relatives aux 
   - 6. dresser et fixer des scènes et des décors;
   - 7. évaluer la stabilité et la limite de charge de constructions temporaires, de structures porteuses, d’installations techniques et scéniques et organiser leur contrôle;
   - 8. manipuler des équipements techniques de scène.
-- e.[^8] Gestion des médias, des ordinateurs et des réseaux de données
+- e.[^9] Gestion des médias, des ordinateurs et des réseaux de données
   - 1. mettre en service des systèmes informatiques élémentaires;
   - 2. implémenter et exploiter la mise en réseau d’ordinateurs à travers des composants de réseaux élémentaires;
   - 3. installer sur un ordinateur des logiciels spécifiques de médias, les configurer et les utiliser;
   - 4. choisir et utiliser des logiciels et du matériel informatique pour le contrôle de données externes et de médias.
 - f. Évaluation et mise en œuvre des effets spéciaux
   - 1. choisir et mettre en œuvre des effets spéciaux tels que des effets de fumée ou de brouillard;
-  - 2.[^9] ...
+  - 2.[^10] …
   - 3. évaluer les possibilités d’utilisation d’effets laser selon les consignes et règlements;
   - 4. évaluer le montage d’une installation laser.
 - g. Évaluation et application de la technique de sécurité
@@ -127,7 +127,7 @@ La formation comprend les compétences opérationnelles ci-après relatives aux 
   - 3. planifier et mettre au point des concepts en cas de dommages;
   - 4. mettre les installations à disposition des clients et instruire les utilisateurs. Rédiger des rapports de réception;
   - 5. comparer les prix, les prestations et les conditions;
-  - 6.[^10] élaborer et utiliser des planifications de ressources élémentaires;
+  - 6.[^11] élaborer et utiliser des planifications de ressources élémentaires;
   - 7. respecter les droits d’auteur, d’usage et de la personnalité, ainsi que les réglementations sur la protection des données.
 - j. Gestion adéquate du matériel
   - 1. s’assurer du bon état du matériel, le stocker et le gérer;
@@ -138,7 +138,7 @@ La formation comprend les compétences opérationnelles ci-après relatives aux 
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5[^11]
+###### Art. 5[^12]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -146,7 +146,7 @@ La formation comprend les compétences opérationnelles ci-après relatives aux 
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^13], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -170,9 +170,9 @@ La formation comprend les compétences opérationnelles ci-après relatives aux 
 
 # Section 5 Plan de formation et culture générale
 
-###### Art. 8[^12] Plan de formation
+###### Art. 8[^14] Plan de formation
 
-<sup>1</sup> Un plan de formation[^13] édicté par les organisations du monde du travail compétentes est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^15] édicté par les organisations du monde du travail compétentes est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -187,11 +187,11 @@ Le plan de formation:
 
 ###### Art. 9 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^14].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^16].
 
-# Section 6 Exigences posées aux formateurs et nombre maximal <br>de personnes en formation dans l’entreprise[^15]
+# Section 6 Exigences posées aux formateurs et nombre maximal <br>de personnes en formation dans l’entreprise[^17]
 
-###### Art. 10[^16] Exigences posées aux formateurs
+###### Art. 10[^18] Exigences posées aux formateurs
 
 Les personnes ci-après remplissent les exigences posées aux formateurs:
 
@@ -200,7 +200,7 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:
 - c. les titulaires d’un titre correspondant de la formation professionnelle supérieure;
 - d. les titulaires d’un diplôme correspondant d’une haute école justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent.
 
-###### Art. 11[^17] Nombre maximal de personnes en formation
+###### Art. 11[^19] Nombre maximal de personnes en formation
 
 <sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
@@ -212,15 +212,15 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:
 
 <sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation, rapport de formation et dossiers des prestations[^18]
+# Section 7 Dossier de formation, rapport de formation et dossiers des prestations[^20]
 
-###### Art. 12[^19] Dossier de formation
+###### Art. 12[^21] Dossier de formation
 
 <sup>1</sup> Pendant la formation à la pratique professionnelle, la personne en formation tient un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants concernant les compétences opérationnelles à acquérir.
 
 <sup>2</sup> Au moins une fois par semestre, le formateur contrôle et signe le dossier de formation et en discute avec la personne en formation.
 
-###### Art. 12a[^20] Rapport de formation
+###### Art. 12a[^22] Rapport de formation
 
 <sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
@@ -230,11 +230,11 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:
 
 <sup>4</sup> Si les objectifs ne sont pas atteints malgré les mesures prises ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
-###### Art. 13 Dossier des prestations fournies durant la formation scolaire et durant la formation initiale en école[^21]
+###### Art. 13 Dossier des prestations fournies durant la formation scolaire et durant la formation initiale en école[^23]
 
-<sup>1</sup> Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
+Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
-###### Art. 14 Dossier des prestations fournies durant les cours interentreprises[^22]
+###### Art. 14 Dossier des prestations fournies durant les cours interentreprises[^24]
 
 <sup>1</sup> Les prestataires des cours interentreprises documentent les prestations de la personne en formation sous la forme de contrôles de compétence effectués selon les dispositions du plan de formation.
 
@@ -252,7 +252,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
   dans un autre cadre que celui d’une filière de formation réglementée et qui:
   - 1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
   - 2. a effectué 3 ans au minimum de cette expérience professionnelle dans le domaine d’activité des techniscénistes CFC,
-  - 3.[^23] démontre qu’elle satisfait aux exigences des procédures de qualification.
+  - 3.[^25] démontre qu’elle satisfait aux exigences des procédures de qualification.
 
 ###### Art. 16 Objet des procédures de qualification
 
@@ -266,7 +266,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 8 heures ou sous la forme d’un travail pratique individuel (TPI) d’une durée de 16 à 40 heures. L’autorité cantonale compétente décide, d’entente avec l’organisation du monde du travail compétente, de la forme de l’examen. Le domaine de qualification «travail pratique» est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation, la littérature spécialisée et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 3 à 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure une demi-heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^24].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^26].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -295,7 +295,7 @@ La note d’expérience correspond à la moyenne, arrondie à la première déci
 - a. l’enseignement des connaissances professionnelles;
 - b. les cours interentreprises.
 
-<sup>4</sup> La note de l’enseignement des connaissances professionnelles correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 8 notes semestrielles.[^25]
+<sup>4</sup> La note de l’enseignement des connaissances professionnelles correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 8 notes semestrielles.[^27]
 
 <sup>5</sup> La note des cours interentreprises correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes des contrôles de compétence.
 
@@ -336,7 +336,7 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 
 # Section 10 Commission suisse pour le développement professionnel et la qualité
 
-###### Art. 22[^26]
+###### Art. 22[^28]
 
 <sup>1</sup>
 
@@ -366,7 +366,7 @@ Elle est notamment chargée des tâches suivantes:
 
 # Section 11 Dispositions finales
 
-###### Art. 22a[^27] Dispositions transitoires relatives à la modification du 16 novembre 2020 et première application de dispositions particulières modifiées
+###### Art. 22a[^29] Dispositions transitoires relatives à la modification du 16 novembre 2020 et première application de dispositions particulières modifiées
 
 <sup>1</sup> Les personnes qui ont commencé leur formation de techniscéniste CFC avant l’entrée en vigueur de la modification du 16 novembre 2020 l’achèvent selon l’ancien droit, mais au plus tard le 31 décembre 2026.
 
@@ -381,27 +381,29 @@ Elle est notamment chargée des tâches suivantes:
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 112 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
-[^7]: Abrogée par le ch. I de l’O du SEFRI du 16 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5211).
-[^8]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
-[^9]: Abrogé par le ch. I de l’O du SEFRI du 16 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5211).
-[^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
-[^11]: Nouvelle teneur selon le ch. II 112 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
-[^13]: Le plan de formation du 1er février 2011 (état 1er janvier 2021) est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^14]: RS 412.101.241
-[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
-[^16]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 112 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
+[^8]: Abrogée par le ch. I de l’O du SEFRI du 16 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5211).
+[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
+[^10]: Abrogé par le ch. I de l’O du SEFRI du 16 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5211).
+[^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
+[^12]: Nouvelle teneur selon le ch. II 112 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^13]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
+[^15]: Le plan de formation du 1er février 2011 (état 1er janvier 2021) est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^16]: RS 412.101.241
 [^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
 [^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
 [^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
-[^20]: Introduit par le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
+[^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
 [^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
-[^22]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
+[^22]: Introduit par le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
 [^23]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
-[^24]: RS 412.101.241
+[^24]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
 [^25]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
-[^26]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
-[^27]: Introduit par le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
+[^26]: RS 412.101.241
+[^27]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
+[^28]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
+[^29]: Introduit par le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
