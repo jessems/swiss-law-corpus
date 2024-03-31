@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "442.111"
 title: "Strassenverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234491/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/245265/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16686"
 format: "pdf-layout"
 ---
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### § 3 Konkretisierung der Kriterien
 
-<sup>1</sup> Strassen im Sinne von § 6 des Strassengesetzes können als Verbindungsstrassen bezeichnet werden, wenn sie
+<sup>1</sup> Strassen im Sinne von § 6 des Strassengesetzes können als Verbindungs stras sen bezeichnet werden, wenn sie
 
 - a) Ortschaften mit einander verbinden,
 - b) eine Fahrbahnbreite von mindestens 5.0 Metern auf mindestens 50 Prozent der Länge ausweisen und
@@ -59,41 +59,25 @@ beschliesst:
 
 <sup>3</sup> Werden bei der Kontrolle bedeutende Mängel festgestellt, fordert die Fachstelle den Strassenträger auf, diese innert einer gesetzten Frist zu beseitigen. Sie verbindet die Aufforderung mit der Androhung, dass die Pauschalbeiträge gekürzt werden.
 
-# III. Radrouten
+# III.[^5]
 
-###### § 6 Gesamtes Radroutennetz
+###### § 6[^6]
 
-Radrouten bestehen aus den kantonalen Radrouten und den Nebenradrouten der Bezirke und Gemeinden.
+###### § 7[^7]
 
-###### § 7 Kantonales Radroutenkonzept
+###### § 8[^8]
 
-<sup>1</sup> Das kantonale Radroutenkonzept koordiniert die Radrouten zwischen den Gemeinden, Bezirken und dem Kanton.
-
-<sup>2</sup> Es bestimmt die kantonalen Radrouten entlang von Hauptstrassen und setzt Prioritäten bei der Umsetzung.
-
-<sup>3</sup> Die Fachstelle erarbeitet das kantonale Radroutenkonzept und unterbreitet es nach Anhören der Gemeinden und Bezirke dem Regierungsrat zum Beschluss.
-
-###### § 8 Nebenradrouten
-
-Die Gemeinden legen die Nebenradrouten und die örtlichen Radwege in Absprache mit den Bezirken in der Nutzungsplanung nach dem Planungs- und Baugesetz fest.
-
-###### § 9 Zuständigkeiten
-
-<sup>1</sup> Für die Erstellung und die Signalisation der Radrouten auf oder entlang von Strassen ist der Strassenträger zuständig und kostenpflichtig.
-
-<sup>2</sup> Die Kosten von Nebenradrouten und örtlichen Radwegen, die nicht entlang von bestehenden Strassen führen, gehen zu Lasten der Gemeinden.
-
-<sup>3</sup> Über die Ausgestaltung der Einmündungen und Zufahrten haben sich die Strassenträger zu einigen. Die Kosten sind nach dem Verursacherprinzip zu verteilen. Kann keine Einigung erzielt werden, entscheidet der Träger der übergeordneten Strasse unter Vorbehalt der Beschwerde an den Regierungsrat oder an das Verwaltungsgericht.
+###### § 9[^9]
 
 # IV. Planungshoheit
 
-###### § 10[^5] Strassen des Kantons
+###### § 10[^10] Strassen des Kantons
 
-<sup>1</sup> Die Planungszuständigkeit bei Hauptstrassen richtet sich nach der Vollzugsverordnung zum Planungs- und Baugesetz.[^6]
+<sup>1</sup> Hauptstrassen werden im Rahmen des Projektgenehmigungsverfahrens geplant.
 
-<sup>2</sup> Die Planung erfolgt unter der Federführung des Baudepartementes durch die Fachstelle.
+<sup>2</sup> Die Planung erfolgt unter der Federführung der Fachstelle.
 
-<sup>3</sup> Die Planungskosten werden der Strassenspezialfinanzierung belastet.
+<sup>3</sup> Für den Erlass von Planungszonen ist das Baudepartement zuständig.
 
 ###### § 11 Strassen der Gemeinden und Bezirke
 
@@ -103,9 +87,9 @@ Die Gemeinden legen die Nebenradrouten und die örtlichen Radwege in Absprache m
 
 # V. Projektgenehmigungsverfahren
 
-###### § 12 Auflage und Einsprache
+###### § 12[^11] Auflage und Einsprache
 
-<sup>1</sup> Projekte nach § 16 Abs. 1 des Strassengesetzes werden auf der Kanzlei der betroffenen Gemeinden während 20 Tagen öffentlich aufgelegt.
+<sup>1</sup> Projekte nach § 17 Abs. 1 des Strassengesetzes werden auf der Kanzlei der betroffenen Gemeinden während 20 Tagen öffentlich aufgelegt.
 
 <sup>2</sup> Innerhalb der Auflagefrist kann für Hauptstrassen beim Baudepartement, für Bezirksstrassen beim Bezirksrat und für Gemeindestrassen beim Gemeinderat Einsprache erhoben werden.
 
@@ -119,21 +103,21 @@ Die Gemeinden legen die Nebenradrouten und die örtlichen Radwege in Absprache m
 
 <sup>3</sup> Unerledigte Einsprachen werden mit der Projektgenehmigung entschieden.
 
-###### § 14[^7] Koordinationsverfahren
+###### § 14[^12] Koordinationsverfahren
 
 <sup>1</sup> Die Projektunterlagen sind der kantonalen Baukontrolle für das kantonale Koordinationsverfahren einzureichen, sobald das definitive Projekt feststeht.
 
-<sup>2</sup> Das Amt für Raumentwicklung erteilt die Zustimmung nach § 14 des Strassengesetzes.
+<sup>2</sup> Das Amt für Raumentwicklung erteilt die Zustimmung nach § 15 des Strassengesetzes.
 
 <sup>3</sup> Das Koordinationsverfahren richtet sich im Übrigen nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
-###### § 15 Genehmigungsbeschluss
+###### § 15[^13] Genehmigungsbeschluss
 
 <sup>1</sup> Das Projekt wird im Anschluss an das Koordinationsverfahren genehmigt.
 
 <sup>2</sup> Der Genehmigungsbeschluss enthält mindestens:
 
-- a) eine Beschreibung des Projekts und dessen Rechtmässigkeit;
+- a) die Beschreibung des Projekts und gegebenenfalls die erforderliche Raumausscheidung;
 - b) die Entscheide über unerledigte Einsprachen sowie eine Übersicht über die Abschreibungsentscheide;
 - c) die Verfügungen und Stellungnahme der zuständigen Stellen;
 - d) eine Zusammenstellung der Kosten und der Kostendeckung;
@@ -149,7 +133,7 @@ Die Gemeinden legen die Nebenradrouten und die örtlichen Radwege in Absprache m
 
 ###### § 17 Grundsatz der Preisbestimmung
 
-Die Entschädigung für den Erwerb von dinglichen Rechten richtet sich nach den Grundsätzen des Expropriationsgesetzes.[^8]
+Die Entschädigung für den Erwerb von dinglichen Rechten richtet sich nach den Grundsätzen des Expropriationsgesetzes.[^14]
 
 # VII. Verkehrsanordnungen
 
@@ -165,7 +149,7 @@ Die Entschädigung für den Erwerb von dinglichen Rechten richtet sich nach den 
 
 <sup>1</sup> Verkehrsanordnungen wegen Baustellen ordnet bei Hauptstrassen die Fachstelle, bei anderen Strassen der Gemeinderat beziehungsweise der Bezirksrat an.
 
-<sup>2</sup> Umzüge, Veranstaltungen und dergleichen, die Verkehrsbeschränkungen oder Verkehrsumleitungen erfordern, bedürfen der Bewilligung der Kantonspolizei. Vorbehalten bleiben Anordnungen nach Art. 3 Abs. 6 des Strassenverkehrsgesetzes.[^9]
+<sup>2</sup> Umzüge, Veranstaltungen und dergleichen, die Verkehrsbeschränkungen oder Verkehrsumleitungen erfordern, bedürfen der Bewilligung der Kantonspolizei. Vorbehalten bleiben Anordnungen nach Art. 3 Abs. 6 des Strassenverkehrsgesetzes.[^15]
 
 ###### § 20 Information, Veröffentlichung und Rechtskraft
 
@@ -196,7 +180,7 @@ Die Erstellung einer Baute über oder unter einer Strasse bedarf nebst der Bewil
 - a) die Voraussetzungen nach § 72 des Planungs- und Baugesetzes erfüllt sind und
 - b) keine überwiegenden Interessen der Verkehrssicherheit entgegenstehen.
 
-###### § 24[^10] Reklamen
+###### § 24[^16] Reklamen
 
 <sup>1</sup> Reklamen und ähnliche Ankündigungen im Strassenbereich dürfen die Verkehrsteilnehmer nicht ablenken. Ausserorts sind freistehende Fremdreklamen untersagt.
 
@@ -206,11 +190,11 @@ Die Erstellung einer Baute über oder unter einer Strasse bedarf nebst der Bewil
 - b) durch die Kantonspolizei im Bereich von Hauptstrassen;
 - c) durch den Gemeinderat bei anderen Strassen, vorbehältlich der abschliessenden Beurteilung der Verkehrssicherheit durch die Kantonspolizei.
 
-###### § 24a[^11] Wahl- und Abstimmungsplakate
+###### § 24a[^17] Wahl- und Abstimmungsplakate
 
 <sup>1</sup> Das Aufstellen oder Anbringen von Abstimmungs- und Wahlplakaten ist innerorts gestattet und bedarf keiner Bewilligung. Die Gemeinden können in einem Reglement Standorte ausscheiden, an denen das Plakatieren ausgeschlossen ist. Vorbehalten bleibt die Zustimmung des Grundeigentümers.
 
-<sup>2</sup> Die Plakate müssen die Anforderungen an die Verkehrssicherheit gemäss dem Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)[^12] und der Signalisationsverordnung vom 5. September 1999 (SSV)[^13] erfüllen.
+<sup>2</sup> Die Plakate müssen die Anforderungen an die Verkehrssicherheit gemäss dem Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)[^18] und der Signalisationsverordnung vom 5. September 1999 (SSV)[^19] erfüllen.
 
 <sup>3</sup> Abstimmungs- und Wahlplakate dürfen frühestens sechs Wochen vor dem Urnengang aufgestellt oder angebracht werden und sind bis spätestens eine Woche nach dem Urnengang wieder zu entfernen.
 
@@ -235,7 +219,7 @@ Die Verursacher und die Kostenverteilung für bauliche Massnahmen nach § 51 des
 
 ###### § 27 Beleuchtung
 
-<sup>1</sup> Die Beleuchtungsdichte einer Strasse richtet sich in der Regel nach den Leitsätzen der Schweizer Licht Gesellschaft.[^14] Diese Vorgaben können unterschritten werden, wenn die Fussgängersicherheit und eine gleichmässige Beleuchtungsintensität gewährleistet ist.
+<sup>1</sup> Die Beleuchtungsdichte einer Strasse richtet sich in der Regel nach den Leitsätzen der Schweizer Licht Gesellschaft.[^20] Diese Vorgaben können unterschritten werden, wenn die Fussgängersicherheit und eine gleichmässige Beleuchtungsintensität gewährleistet ist.
 
 <sup>2</sup> Als Errichtung gilt das erstmalige Erstellen der Beleuchtungsanlage, samt Zuleitungen.
 
@@ -255,41 +239,47 @@ Die Verursacher und die Kostenverteilung für bauliche Massnahmen nach § 51 des
 
 <sup>4</sup> Der Verkehrswert wird auf Grund einer Schätzung der kantonalen Güterschatzungskommission festgelegt.
 
-# IXa. Programmvereinbarungen[^15]
+# IXa. Programmvereinbarungen[^21]
 
-###### § 28a[^16] Lärmschutzmassnahmen der Bezirke und Gemeinden
+###### § 28a[^22] Lärmschutzmassnahmen der Bezirke und Gemeinden
 
 <sup>1</sup> Die Bezirke und Gemeinden reichen dem Tiefbauamt zusammen mit dem Beitragsgesuch die erforderlichen Angaben und Unterlagen für die an ihren Strassen geplanten Lärmschutzmassnahmen ein, die in die Programmvereinbarungen aufgenommen werden sollen.
 
 <sup>2</sup> Das Tiefbauamt leitet die Bundesbeiträge, die im Rahmen der Programmvereinbarungen für Lärmschutzmassnahmen von Bezirken und Gemeinden ausgerichtet werden, an diese weiter.
 
-###### § 28b[^17] Aufgaben des Tiefbauamtes
+###### § 28b[^23] Aufgaben des Tiefbauamtes
 
 <sup>1</sup> Das Tiefbauamt führt die Verhandlungen mit dem Bundesamt über den Inhalt der Programmvereinbarungen.
 
 <sup>2</sup> Es ist verantwortlich für das Controlling beim Vollzug des Lärmschutzes an Bezirks- und Gemeindestrassen, soweit die auszuführenden Massnahmen Bestandteil der Programmvereinbarungen sind.
 
-# X. Übergangsbestimmungen
+# X. Übergangs- und Schlussbestimmungen[^24]
+
+###### § 28c[^25] Übergangsbestimmung zur Änderung vom 5. März 2024
+
+Das kantonale Radroutenkonzept gemäss § 7 in der Fassung vom 18. Januar 2000 bleibt bis zum Erlass des kantonalen Velowegnetzplans anwendbar.
 
 ###### § 29 Aufhebung
 
-Mit Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss über den Vollzug der Strassengesetzgebung vom 26. Mai 1965[^18] aufgehoben.
+Mit Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss über den Vollzug der Strassengesetzgebung vom 26. Mai 1965[^26] aufgehoben.
 
 ###### § 30 Änderung bisherigen Rechts
 
-Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkeitsprüfung[^19] wird wie folgt geändert:
+Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkeitsprüfung[^27] wird wie folgt geändert:
 
-| Nr. Anlagetyp | Massgebliches Verfahren | Zuständige Behörde |
-|---|---|---|
-| 1 Verkehr: |  |  |
-| 11 Strassenverkehr |  |  |
-| 11.2 Hauptstrassen (§ 5 StraG): | Projektgenehmigungsverfahren (§§ 14, 15 ff. StraG) | Regierungsrat (§ 18 StraG) |
-| 11.3 Verbindungsstras- | Projektgenehmigungs- | Gemeinde-/Bezirksrat |
-| sen (§ 6 StraG) | verfahren (§§ 14, 15 ff. StraG) | (§ 21 StraG) |
+| Nr. | Anlagetyp | Massgebliches Verfahren | Zuständige Behörde |
+|---|---|---|---|
+
+# 1 Verkehr:
+
+| 11 | Strassenverkehr |  |  |
+|---|---|---|---|
+| 11.2 | Hauptstrassen (§ 5 StraG): | Projektgenehmigungsverfahren (§§ 14, 15 ff. StraG) | Regierungsrat (§ 18 StraG) |
+| 11.3 | Verbindungsstrassen (§ 6 StraG) | Projektgenehmigungsverfahren (§§ 14, 15 ff. StraG) | Gemeinde-/Bezirksrat (§ 21 StraG) |
 
 ###### § 31 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2000 in Kraft.[^20]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2000 in Kraft.[^28]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
@@ -297,133 +287,109 @@ Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkei
 
 |  | Anfangspunkt: | Endpunkt: | Länge in m[^1]: |
 |---|---|---|---|
-| Bezirk Schwyz[^21] Hauptplatz Schwyz (Verbindungsstück der Hauptstrasse Nr. 8) | Schmiedgasse | Herrengasse | 36 |
-| Steinerstrasse | Kreisel Feld, Seewen | Hauptstrasse Nr. 371 (Schutt, Goldau) | 7420 |
+| Bezirk Schwyz[^29] Hauptplatz Schwyz (Verbindungsstück der | Schmiedgasse | Herrengasse | 36 |
+| Hauptstrasse Nr. 8) Steinerstrasse | Kreisel Feld, Seewen | Hauptstrasse Nr. 371 (Schutt, Goldau) | 7420 |
 | Pragelstrasse | Hauptstrasse Nr. 387 (Hinterthal) | Einmündung Bisisthalerstrasse (Stützli) | 224 |
 | Morschacherstrasse | Axenstrasse (Wolfssprung) | Katastergrenze Gemeindestrasse Morschach | 1715 9395 |
-
-| Bezirk March[^22] Speerstrasse | Autobahnzubringer Reichenburg | Knoten Speer-/Benknerstrasse | 905 |
-|---|---|---|---|
-| Benknerstrasse | Knoten Speer-/Benknerstrasse | Kantonsgrenze SZ/SG | 605 |
+| Bezirk March[^30] Speerstrasse | Autobahnzubringer Reichenburg | Knoten Speer-/ Benknerstrasse | 905 |
+| Benknerstrasse | Knoten Speer-/Benknerstrasse Kantonsgrenze SZ/SG |  | 605 |
 | Mühlenenstrasse | Hauptstrasse Nr. 3 (Schübelbach) | Hauptstrasse Nr. 390 (Tuggen) | 3089 |
 | Bahnhofstrasse | Hauptstrasse Nr. 3 (Siebnen) | Hauptstrasse Nr. 390 (Wangen) | 1884 |
 | Wägitalstrasse | Abzweigung Satteleggstrasse (Vorderthal) | Post Innerthal | 4774 11 257 |
-
-| Bezirk Einsiedeln[^23] Bennauer-/Burgern-/ | SOB-Übergang | Hauptstrasse Nr. 386.1 | 3396 |
-|---|---|---|---|
+| Bezirk Einsiedeln[^31] Bennauer-/Burgern-/ | SOB-Übergang | Hauptstrasse Nr. 386.1 | 3396 |
 | Schnabelsbergstrasse | Biberbrugg | (Einsiedeln) |  |
 | Langrüti-/Trachslauer-/ | Dorfplatz Einsiedeln | Gemeindegrenze Alpthal | 4765 |
-| Alpthalerstrasse Bahnhofplatz/Eisenbahn- | Hauptstrasse Nr. 386.1 | Grosser Herrgott | 666 |
-| strasse | (Bahnhof Einsiedeln) |  |  |
+| Alpthalerstrasse Bahnhofplatz/ | Hauptstrasse Nr. 386.1 | Grosser Herrgott | 666 |
+| Eisenbahnstrasse | (Bahnhof Einsiedeln) |  |  |
 | Birchlistrasse | Grosser Herrgott | Verkehrsknoten Birchli | 996 |
 | Etzelstrasse | Grosser Herrgott | Hühnermattdamm (exklusiv) | 1485 |
 | Alte Etzelstrasse | Hauptstrasse Nr. 386 (Horgenberg) | Etzelstrasse | 405 |
-| Staumauer-/Rabennest- | Staumauer (exklusiv) | Hauptstrasse Nr. 386 (Hor- | 2774 |
-| strasse |  | genberg) |  |
-| Staumauer-/Sulzelstrasse | Staumauer (exklusiv) | Viaduktstrasse (Willerzell) | 3369 |
+| Staumauer-/ | Staumauer (exklusiv) | Hauptstrasse Nr. 386 | 2774 |
+| Rabenneststrasse |  | (Horgenberg) |  |
+| Staumauer-/Sulzelstrasse Staumauer (exklusiv) |  | Viaduktstrasse (Willerzell) | 3369 |
 | Seestrasse | Kirche Willerzell | Hauptstrasse Nr. 386 (Steinbachviadukt) | 3332 |
 | Eggerstrasse | Verkehrsknoten Langrüti | Kirche Egg | 1574 |
 | Studenstrasse | Hauptstrasse Nr. 386 (Höhbort) | Gemeindegrenze Unteriberg | 2094 24856 |
-
-| Bezirk Küssnacht Bahnhof-/Haltikerstrasse | Hauptstrasse Nr. 2 Kantonsgrenze SZ/LU | 3044 |
-|---|---|---|
-| Verbindung Vollanschluss | Verkehrskreisel Bahnhof- Einmündung Gsteigstrasse | 83 |
-| Baer | strasse |  |
-| Eichlistrasse | Hauptstrasse Nr. 2 (Post) Dorfplatz Immensee | 545 3672 |
-
-Gemeinde Schwyz[^24]
-
-| Gemeinde Muotathal[^25] Bisisthalerstrasse | Stützli | Gasthaus Schönenboden | 6118 |
-|---|---|---|---|
-
+| Bezirk Küssnacht Bahnhof-/Haltikerstrasse | Hauptstrasse Nr. 2 | Kantonsgrenze SZ/LU | 3044 |
+| Verbindung Vollanschluss | Verkehrskreisel | Einmündung Gsteigstrasse | 83 |
+| Baer | Bahnhofstrasse |  |  |
+| Eichlistrasse | Hauptstrasse Nr. 2 (Post) | Dorfplatz Immensee | 545 3672 |
+| Gemeinde Schwyz[^32] |  |  |  |
+|  | Anfangspunkt: | Endpunkt: | Länge in m[^1]: |
+| Gemeinde Muotathal[^33] Bisisthalerstrasse | Stützli | Gasthaus Schönenboden | 6118 |
 | Gemeinde Steinen Rossbergstrasse | Dorfplatz | Gemeindegrenze Sattel | 2873 |
-|---|---|---|---|
-
 | Gemeinde Sattel Steinerstrasse | Hauptstrasse Nr. 371 (Ecce Homo) | Gemeindegrenze Steinen | 202 |
-|---|---|---|---|
-
-| Gemeinde Unteriberg[^26] Studenstrasse | Bezirksgrenze Einsiedeln | Sihlbrücke Studen (inklusive) | 85 |
-|---|---|---|---|
+| Gemeinde Unteriberg[^34] Studenstrasse | Bezirksgrenze Einsiedeln | Sihlbrücke Studen (inklusive) | 85 |
 | Waagtalstrasse | Hauptstrasse Nr. 386 | Weglosen | 4449 4534 |
-| Gemeinde Morschach Morschacherstrasse | Katastergrenze Bezirksstrasse | Post Morschach | 331 |
-
+| Gemeinde Morschach Morschacherstrasse | Katastergrenze Bezirksstrasse Post Morschach |  | 331 |
 | Gemeinde Alpthal Alpthalerstrasse | Bezirksgrenze Einsiedeln | Brunni | 5725 |
-|---|---|---|---|
-
 | Gemeinde Illgau Illgauerstrasse | Hauptstrasse Nr. 387 | Schulhaus Illgau | 3426 |
-|---|---|---|---|
-
 | Gemeinde Riemenstalden Riemenstaldenstrasse | Kantonsgrenze UR/SZ | Kirche Riemenstalden | 5147 |
-|---|---|---|---|
-
 | Gemeinde Wangen Seestrasse | Hauptstrasse Nr. 390 (Knoten Wangen) | Kollegium Nuolen | 2160 |
-|---|---|---|---|
-
-| Gemeinde Reichenburg[^27] Allmeindli- und Benk- | Hauptstrasse Nr. 3 | Knoten Speer-/Benknerstrasse | 1084 |
-|---|---|---|---|
-| nerstrasse | (Reichenburg) |  |  |
-
+| Gemeinde Reichenburg[^35] Allmeindli- und | Hauptstrasse Nr. 3 | Knoten Speer-/ | 1084 |
+| Benknerstrasse | (Reichenburg) | Benknerstrasse |  |
 | Gemeinde Wollerau Bächerstrasse | Hauptstrasse Nr. 389 | Hauptstrasse Nr. 3 (Bäch) | 1430 |
-|---|---|---|---|
 | Roosstrasse | Hauptstrasse Nr. 389 (Dorfplatz) | A3-Zubringer | 421 |
-| Samstagernstrasse | Hauptstrasse Nr. 389 | Kantonsgrenze SZ/ZH | 1756 |
-|  | (Fürti) |  |  |
+| Samstagernstrasse | Hauptstrasse Nr. 389 (Fürti) | Kantonsgrenze SZ/ZH | 1756 |
 | Verenastrasse | A3-Zubringer | Roosstrasse | 222 |
 | Wilenstrasse | Hauptstrasse Nr. 389 (Weingarten) | Gemeindegrenze Freienbach | 152 3981 |
-
 | Gemeinde Freienbach Wilenstrasse | Hauptstrasse Nr. 3 (Freienbach) | Gemeindegrenze Wollerau | 2823 |
-|---|---|---|---|
-
 | Gemeinde Feusisberg Brandstrasse | Hauptstrasse Nr. 8 (Verkehrskreisel Chrüzstrasse) | Kirche Feusisberg | 1735 |
-|---|---|---|---|
+|  | Anfangspunkt: | Endpunkt: | Länge in m[^1]: |
 
-Oberallmeindkorporation Schwyz[^28]
+Oberallmeindkorporation Schwyz[^36]
 
-Genossame Muotathal[^29]
+Genossame Muotathal[^37]
 
-Elektrizitätswerk des Bezirkes Schwyz[^30]
+Elektrizitätswerk des Bezirkes Schwyz[^38]
 
-Etzelwerk AG, Altendorf[^31]
+Etzelwerk AG, Altendorf[^39]
 
 | Strassenkonsortium Studen-Ochsenboden Studenstrasse | Sihlbrücke (exklusiv) | Dorfeingang Studen | 253 |
 |---|---|---|---|
+| Schweizerische Südostbahn, Wädenswil SOB-Übergang Radschuh in Steinen (Rossbergstrasse) |  |  | 30 |
+| SOB-Übergang Schutt in |  |  | 15 |
+| Goldau (Steinerstrasse) SOB-Übergang |  |  | 11 |
+| Waldschloss in Biberbrugg (Bennauerstrasse) SOB-Übergang in Wilen (Wilenstrasse) |  |  | 25 81 |
+| Total Länge[^40] |  |  | 89 653 |
 
-| Schweizerische Südostbahn, Wädenswil SOB-Übergang Radschuh in Steinen (Rossbergstrasse) | 30 |
-|---|---|
-| SOB-Übergang Schutt in | 15 |
-| Goldau (Steinerstrasse) SOB-Übergang Waldschloss in Biberbrugg (Bennauerstrasse) | 11 |
-| SOB-Übergang in Wilen (Wilenstrasse) | 25 81 |
-| Total Länge[^32] | 89 653 |
-
-[^1]: GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 29. November 2005 (GS 21-43), vom 24. Oktober 2006 (GS 21-90), vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159a), vom 18. Juni 2008 (VVzPBG, GS 22-19e), vom 16. Dezember 2008 (GS 22-53), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 22. März 2022 (PolV, GS 26-72b), vom 23. Mai 2023 (GS 27-7) und vom 29. August 2023 (GS 27-15).
+[^1]: GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 29. November 2005 (GS 21-43), vom 24. Oktober 2006 (GS 21-90), vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159a), vom 18. Juni 2008 (VVzPBG, GS 22-19e), vom 16. Dezember 2008 (GS 22-53), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 22. März 2022 (PolV, GS 26-72b), vom 23. Mai 2023 (GS 27-7), vom 29. August 2023 (GS 27-15) und vom 5. März 2024 (GS 27-29).
 [^2]: SRSZ 442.110.
 [^3]: SRSZ 400.100.
 [^4]: Fassung vom 7. Januar 2002.
-[^5]: Abs. 2 in der Fassung vom 18. Juni 2008.
-[^6]: SRSZ 400.111.
-[^7]: Abs. 2 und 3 in der Fassung vom 18. Juni 2008.
-[^8]: SRSZ 470.100.
-[^9]: SR 742.01.
-[^10]: Abs. 2 in der Fassung vom, Abs. 3 und 4 aufgehoben am 22. März 2022.
-[^11]: Neu eingefügt am 22. März 2022.
-[^12]: SR 741.01.
-[^13]: SR 741.21.
-[^14]: Bezugsadresse: Schweizer Licht Gesellschaft, Postgasse 17, 3008 Bern.
-[^15]: Neu eingefügt am 11. Dezember 2007.
-[^16]: Neu eingefügt am 11. Dezember 2007.
-[^17]: Neu eingefügt am 11. Dezember 2007.
-[^18]: GS 15-110.
-[^19]: SRSZ 711.114.
-[^20]: Änderungen vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54); vom 29. November 2005 am 29. November 2005 (Abl 2005 1971); vom 24. Oktober 2006 am 1. Januar 2007 (Abl 2006 1902), vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402), vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323), vom 16. Dezember 2008 am 1. Januar 2009 (Abl 2009 3), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 22. März 2022 am 1. April 2022 (Abl 2022 851), vom 23. Mai 2023 am 1. Januar 2024 (Abl 2023 1187) und vom 29. August 2023 am 1. Januar 2024 (Abl 2023 1986) in Kraft getreten.
-[^21]: Fassung vom 29. August 2023.
-[^22]: Fassung vom 23. Mai 2023.
-[^23]: Fassung vom 16. Dezember 2008.
-[^24]: Aufgehoben am 29. August 2023.
-[^25]: Fassung vom 29. November 2005.
-[^26]: Fassung vom 24. Oktober 2006.
-[^27]: Neu eingefügt am 23. Mai 2023.
-[^28]: Aufgehoben am 29. November 2005.
-[^29]: Aufgehoben am 29. November 2005.
-[^30]: Aufgehoben am 29. November 2005.
-[^31]: Aufgehoben am 24. Oktober 2006.
-[^32]: Fassung vom 29. August 2023.
+[^5]: Haupttitel aufgehoben am 5. März 2024.
+[^6]: Aufgehoben am 5. März 2024.
+[^7]: Aufgehoben am 5. März 2024.
+[^8]: Aufgehoben am 5. März 2024.
+[^9]: Aufgehoben am 5. März 2024.
+[^10]: Abs. 1 bis 3 in der Fassung vom 5. März 2024.
+[^11]: Abs. 1 in der Fassung vom 5. März 2024.
+[^12]: Abs. 3 in der Fassung vom 18. Juni 2008; Abs. 2 in der Fassung vom 5. März 2024.
+[^13]: Abs. 2 Bst. a in der Fassung vom 5. März 2024.
+[^14]: SRSZ 470.100.
+[^15]: SR 742.01.
+[^16]: Abs. 2 in der Fassung vom, Abs. 3 und 4 aufgehoben am 22. März 2022.
+[^17]: Neu eingefügt am 22. März 2022.
+[^18]: SR 741.01.
+[^19]: SR 741.21.
+[^20]: Bezugsadresse: Schweizer Licht Gesellschaft, Postgasse 17, 3008 Bern.
+[^21]: Neu eingefügt am 11. Dezember 2007.
+[^22]: Neu eingefügt am 11. Dezember 2007.
+[^23]: Neu eingefügt am 11. Dezember 2007.
+[^24]: Haupttitel in der Fassung vom 5. März 2024.
+[^25]: Neu eingefügt am 5. März 2024.
+[^26]: GS 15-110.
+[^27]: SRSZ 711.114.
+[^28]: Änderungen vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54); vom 29. November 2005 am 29. November 2005 (Abl 2005 1971); vom 24. Oktober 2006 am 1. Januar 2007 (Abl 2006 1902), vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402), vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323), vom 16. Dezember 2008 am 1. Januar 2009 (Abl 2009 3), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 22. März 2022 am 1. April 2022 (Abl 2022 851), vom 23. Mai 2023 am 1. Januar 2024 (Abl 2023 1187), vom 29. August 2023 am 1. Januar 2024 (Abl 2023 1986) und vom 5. März 2024 am 1. April 2024 (Abl 2024 680) in Kraft getreten.
+[^29]: Fassung vom 29. August 2023.
+[^30]: Fassung vom 23. Mai 2023.
+[^31]: Fassung vom 16. Dezember 2008.
+[^32]: Aufgehoben am 29. August 2023.
+[^33]: Fassung vom 29. November 2005.
+[^34]: Fassung vom 24. Oktober 2006.
+[^35]: Neu eingefügt am 23. Mai 2023.
+[^36]: Aufgehoben am 29. November 2005.
+[^37]: Aufgehoben am 29. November 2005.
+[^38]: Aufgehoben am 29. November 2005.
+[^39]: Aufgehoben am 24. Oktober 2006.
+[^40]: Fassung vom 29. August 2023.
