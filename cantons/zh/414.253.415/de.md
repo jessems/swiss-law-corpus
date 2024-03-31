@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.415"
 title: "Studienordnung für den Masterstudiengang Angewandte Linguistik an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/229761/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/247095/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23684"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ Masterstudiengang Angewandte Linguistik an der ZHAW
 
 414.253.415
 
-Studienordnung 
-für den Masterstudiengang Angewandte Linguistik 
-an der Zürcher Hochschule für Angewandte 
+Studienordnung
+für den Masterstudiengang Angewandte Linguistik
+an der Zürcher Hochschule für Angewandte
 Wissenschaften
 (vom 4. Juni 2009)1
 Die Hochschulleitung,
@@ -34,12 +34,12 @@ durchgeführt werden:10
 a. Fachübersetzen,
 b. Konferenzdolmetschen,
 c. Linguistic Diversity Management,
-d. Organisationskommunikation.
+d.14 Strategic Communication Management.
 § 4. 1 Der Studiengang wird als Vollzeitstudium geführt. Er kann Studienform
 auch im Teilzeitstudium besucht werden.
 2 Ein Wechsel vom Vollzeitstudium ins Teilzeitstudium und umgekehrt ist jeweils auf Semesterbeginn gemäss den im Anhang festgelegten Bedingungen möglich. Über Ausnahmen entscheidet die Studiengangleitung.5
 
-1. 4. 23 - 120
+1. 10. 24 - 126
 
 1
 
@@ -57,18 +57,16 @@ B. Zulassung zum Studium
 Voraussetzungen
 
 § 6.5 1 Bewerberinnen und Bewerber werden zum Studium zugelassen, wenn sie folgende Voraussetzungen erfüllen:
-a. Bachelorabschluss im Umfang von 180 Credits im Bereich der angestrebten Vertiefung oder ein mindestens gleichwertiger Hochschulabschluss,
-b. Bestehen einer vertiefungsspezifischen Aufnahmeprüfung fachliche
-Eignung.
+a.14 Bachelorabschluss im Umfang von 180 Credits in einem für die
+Vertiefung relevanten Bereich oder ein mindestens gleichwertiger
+Hochschulabschluss,
+b. Bestehen einer vertiefungsspezifischen Aufnahmeprüfung fachliche Eignung.
 2 Die Studiengangleitung entscheidet über die Gleichwertigkeit der
 Abschlüsse gemäss Abs. 1 lit. a.
-3 Bewerberinnen und Bewerber, die einen anderen Hochschulabschluss als den in Abs. 1 lit. a genannten mitbringen, müssen vor
-Studienbeginn einen Kompetenznachweis in Angewandter Linguistik
-sowie in den theoretischen Grundlagen für die angestrebte Vertiefung
-erbringen.
+3 . . .15
 
-Aufnahmeprüfung 
-fachliche 
+Aufnahmeprüfung
+fachliche
 Eignung
 
 § 7. 1 Die ZHAW führt für sämtliche Bewerberinnen und Bewerber eine Aufnahmeprüfung fachliche Eignung für die gewählte Vertiefung durch. Die Prüfung besteht aus folgenden Teilen:10
@@ -79,11 +77,18 @@ und Potenzial für Studium und Beruf;
 c. Linguistic Diversity Management: Prüfung über Kompetenzen im
 Bereich der Sprachbildung sowie Potenzial für Studium und Beruf;
 Nachweis über relevante berufliche Erfahrung sowie über Sprachkenntnisse;
-d. Organisationskommunikation: Prüfung über Kompetenzen im Bereich der Organisationskommunikation sowie Potenzial für Studium
-und Beruf; Nachweis über relevante berufliche Erfahrung sowie
-über Sprachkenntnisse.
+d.14 Strategic Communication Management: Prüfung über Kompetenzen im Bereich des Kommunikationsmanagements sowie Potenzial
+für Studium und Beruf; Nachweis über relevante berufliche Erfahrung sowie über Sprachkenntnisse.
 2 Die Einzelheiten werden im Anhang geregelt.
 3 . . .7
+
+Endgültige
+Abweisung an
+einer anderen
+Hochschule
+
+§ 7 a.8 Bewerberinnen und Bewerber, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig
+abgewiesen wurden, wird die Zulassung zum Studium in der entsprechenden Vertiefung verweigert. Die Entscheidung liegt bei der Studiengangleitung.
 
 2
 
@@ -91,12 +96,6 @@ Masterstudiengang Angewandte Linguistik an der ZHAW
 
 414.253.415
 
-§ 7 a.8 Bewerberinnen und Bewerber, die an einer anderen Hoch- Endgültige 
-schule in einem inhaltlich entsprechenden Masterstudiengang endgültig Abweisung an
-anderen
-abgewiesen wurden, wird die Zulassung zum Studium in der entspre- einer
-Hochschule
-chenden Vertiefung verweigert. Die Entscheidung liegt bei der Studiengangleitung.
 § 8. 1 Ein Wechsel der Vertiefung muss schriftlich bei der Studien- Wechsel der
 Vertiefung
 gangleitung beantragt werden.
@@ -114,6 +113,15 @@ oder einem Dozierenden abgenommen und bewertet.
 aus berufsfeldrelevanten Bereichen beigezogen. Die Benotung erfolgt
 einvernehmlich mit der oder dem prüfenden Dozierenden. Kommt
 keine Einigung zustande, steht der Stichentscheid der oder dem prüfenden Dozierenden zu.
+§ 10 a.13 1 Für nicht bestandene Leistungsnachweise können Nach- Nachprüfungen
+und Nachprüfungen und Nachbesserungen angeboten werden, wenn
+besserungen
+a. es die Modulbeschreibung vorsieht und
+b. der Leistungsnachweis mit einer Note zwischen 3,50 und 3,99 oder
+dem Prädikat «nicht bestanden» bewertet wurde.
+2 Im Falle einer benoteten Nachbesserung kann höchstens die Note
+4,00 erreicht werden.
+3 Über Einzelheiten entscheidet die Studiengangleitung.
 § 11. Wer ein Modul nicht besteht, muss alle nicht bestandenen Wiederholung
 Leistungsnachweise des Moduls wiederholen.
 
@@ -122,18 +130,20 @@ D. Studienabschluss und Masterdiplom
 Abschluss
 a. die im Anhang vorgeschriebenen Module beziehungsweise Modulgruppen bestanden sind,
 b. 90 Credits erreicht sind.
-§ 13. 1 Die Abschlussnote setzt sich aus den gemäss Anhang rele- Abschlussnote
-vanten Modulnoten zusammen.12
-a. Allgemein
-2 Die Modulnoten werden nach Credits gewichtet.
 
-1. 4. 23 - 120
+1. 10. 24 - 126
 
 3
 
 414.253.415
 
 Masterstudiengang Angewandte Linguistik an der ZHAW
+
+Abschlussnote
+a. Allgemein
+
+§ 13. 1 Die Abschlussnote setzt sich aus den gemäss Anhang relevanten Modulnoten zusammen.12
+2 Die Modulnoten werden nach Credits gewichtet.
 
 b. Credits aus
 Wahlpflichtmodulen
@@ -152,18 +162,35 @@ ZHAW in Angewandter Linguistik mit Vertiefung in [gewählte Vertiefung]» abgesc
 
 E. Schlussbestimmung
 Genehmigung
-und 
+und
 Inkrafttreten
 
 § 15. Diese Studienordnung tritt nach der Genehmigung durch
 den Fachhochschulrat am 1. August 2009 in Kraft.
+
+F. Übergangsbestimmung zur Änderung vom 9. November 202313
+§ 16.13 Studierende in der Vertiefung Organisationskommunikation,
+die ihr Studium vor dem Frühlingssemester 2025 begonnen haben und
+bis spätestens Ende des Frühlingssemesters 2025 beenden, schliessen
+mit dem Titel «Master of Arts ZHAW in Angewandter Linguistik mit
+Vertiefung in Organisationskommunikation» ab.
 
 1
 
 OS 64, 417. Vom Fachhochschulrat genehmigt am 30. Juni 2009.
 LS 414.252.3.
 3 Obsolet.
-4 Eingefügt durch B vom 2. Juli 2013 (OS 69, 5; ABl 2013-11-15). In Kraft seit
+2
+
+4
+
+Masterstudiengang Angewandte Linguistik an der ZHAW
+
+414.253.415
+
+4
+
+Eingefügt durch B vom 2. Juli 2013 (OS 69, 5; ABl 2013-11-15). In Kraft seit
 1. Februar 2014.
 5 Fassung gemäss B vom 2. Juli 2013 (OS 69, 5; ABl 2013-11-15). In Kraft seit
 1. Februar 2014.
@@ -181,20 +208,26 @@ seit 1. Juli 2022.
 1. April 2023.
 12 Fassung gemäss B vom 7. Juli 2022 (OS 77, 567; ABl 2022-10-28). In Kraft seit
 1. April 2023.
-2
+13 Eingefügt durch B vom 9. November 2023 (OS 79, 49; ABl 2023-12-22). In Kraft
+seit 1. April 2024.
+14 Fassung gemäss B vom 9. November 2023 (OS 79, 49; ABl 2023-12-22). In Kraft
+seit 1. April 2024.
+15 Aufgehoben durch B vom 9. November 2023 (OS 79, 49; ABl 2023-12-22). In
+Kraft seit 1. April 2024.
+1. 10. 24 - 126
 
-4
-
-Masterstudiengang Angewandte Linguistik an der ZHAW
+5
 
 414.253.415
 
-Anhang10
-zur Studienordnung für den Masterstudiengang 
-Angewandte Linguistik an der Zürcher Hochschule 
+Masterstudiengang Angewandte Linguistik an der ZHAW
+
+Anhang14
+zur Studienordnung für den Masterstudiengang
+Angewandte Linguistik an der Zürcher Hochschule
 für Angewandte Wissenschaften
-Der Anhang zur Studienordnung für den Masterstudiengang Angewandte Linguistik an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in
-die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+Der Anhang zur Studienordnung für den Masterstudiengang Angewandte Linguistik an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die
+Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
 Ressort Bildung
 Gertrudstrasse 15
@@ -202,6 +235,4 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 4. 23 - 120
-
-5
+6
