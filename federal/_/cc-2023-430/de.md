@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/430"
 title: "Verordnung des SBFI vom 6. Juli 2023 über die berufliche Grundbildung Pferdewartin/Pferdewart mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/430/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2023-430-20240101-de-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/430/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2023-430-20240401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,14 +12,14 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Pferdewartin/Pferdewart <br>mit eidgenössischem Berufsattest (EBA)
 
-vom 6. Juli 2023 (Stand am 1. Januar 2024)
+vom 6. Juli 2023 (Stand am 1. April 2024)
 
 | 18123 | Pferdewartin EBA / Pferdewart EBA Gardienne de chevaux AFP / Gardien de chevaux AFP Custode di cavalli CFP |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
 verordnet:
 
@@ -84,7 +84,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 <sup>3</sup> Die berufsspezifischen Aspekte für eine nachhaltige Entwicklung werden an allen Lernorten vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die in Anhang 2 zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^5] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die in Anhang 2 zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden in Anhang 2 zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -110,7 +110,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulorts. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -134,7 +134,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^5] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -339,7 +339,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 23 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 4. November 2013[^6] über die berufliche Grundbildung Pferdewartin/Pferdewart mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
+Die Verordnung des SBFI vom 4. November 2013[^8] über die berufliche Grundbildung Pferdewartin/Pferdewart mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
 
 ###### Art. 24 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -355,7 +355,9 @@ Diese Verordnung tritt am 1. Januar 2024 in Kraft.
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: SR 412.101.241
-[^5]: Der Bildungsplan vom 6. Juli 2023 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
-[^6]: [AS 2013 5387; 2017 7331 Ziff. I 54 und II 54]
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^6]: SR 412.101.241
+[^7]: Der Bildungsplan vom 6. Juli 2023 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^8]: [AS 2013 5387; 2017 7331 Ziff. I 54 und II 54]
