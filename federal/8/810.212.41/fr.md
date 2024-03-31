@@ -4,8 +4,8 @@ sr: "810.212.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/282"
 title: "Ordonnance du DFI du 2 mai 2007 sur l'attribution d'organes destinés à une transplantation (Ordonnance du DFI sur l'attribution d'organes)"
 lang: "fr"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-2007-282-20211201-fr-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2007-282-20240401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI<br>sur l’attribution d’organes destinés à une transplant
 
 (Ordonnance du DFI sur l’attribution d’organes)
 
-du 2 mai 2007 (Etat le 1<sup>er</sup> décembre 2021)
+du 2 mai 2007 (État le 1<sup>er</sup> avril 2024)
 
 Le Département fédéral de l’intérieur,
 
@@ -80,7 +80,7 @@ Si le recours d’un patient contre une décision de non-inscription sur la list
 
 <sup>4</sup> Si une transplantation de rein est indiquée, le temps d’attente sans dialyse à prendre en compte est limité à 18 mois au maximum.
 
-<sup>5</sup> Si une transplantation de cœur est indiquée, le temps d’attente à prendre en compte est limité à deux ans au maximum.
+<sup>5</sup> …[^6]
 
 <sup>6</sup> Le temps d’attente depuis l’inscription sur une liste à l’étranger est compté si le patient produit une attestation écrite de l’instance compétente de ce pays certifiant la durée de l’attente; les al. 4 et 5 sont réservés.
 
@@ -133,14 +133,14 @@ Lorsque le degré de priorité est le même pour plusieurs patients, le cœur es
 
 <sup>1</sup>
 
-Lorsqu’il n’y a pas urgence médicale, le poumon est attribué:[^6]
+Lorsqu’il n’y a pas urgence médicale, le poumon est attribué:[^7]
 
 - a. en premier lieu à un patient pour lequel une transplantation combinée cœur-poumon est nécessaire;
-- b.[^7] en deuxième lieu à un patient souffrant d’hypertonie pulmonaire;
-- c.[^8] en troisième lieu à un patient de moins de 40 ans, si le donneur est âgé de moins de 40 ans;
-- d.[^9] en quatrième lieu à un patient atteint d’une fibrose pulmonaire.
+- b.[^8] en deuxième lieu à un patient souffrant d’hypertonie pulmonaire;
+- c.[^9] en troisième lieu à un patient de moins de 40 ans, si le donneur est âgé de moins de 40 ans;
+- d.[^10] en quatrième lieu à un patient atteint d’une fibrose pulmonaire.
 
-<sup>2</sup> …[^10]
+<sup>2</sup> …[^11]
 
 ###### Art. 9 Attribution en présence de degrés de priorité identiques
 
@@ -151,7 +151,7 @@ Lorsque le degré de priorité est le même pour plusieurs patients, le poumon e
 - a. en premier lieu à un patient pour lequel une transplantation multiple est indiquée, conformément à l’art. 11 de l’ordonnance sur l’attribution d’organes;
 - b. en deuxième lieu à un patient en soins intensifs placé sous oxygénation par membrane extracorporelle et sous ventilation mécanique invasive;
 - c. en troisième lieu à un patient de groupe sanguin 0 ou B, si le donneur est de groupe sanguin 0;
-- d. en quatrième lieu au patient qui attend la transplantation depuis le plus longtemps.[^11]
+- d. en quatrième lieu au patient qui attend la transplantation depuis le plus longtemps.[^12]
 
 <sup>2</sup> Lorsqu’il y a urgence médicale pour plusieurs patients au sens de l’art. 7, al. 1, le poumon est attribué au patient pour lequel l’urgence médicale est la plus grande. Lorsque l’urgence médicale est la même pour plusieurs patients, le poumon est attribué selon l’ordre de priorité défini à l’al. 1.
 
@@ -161,20 +161,20 @@ Lorsque le degré de priorité est le même pour plusieurs patients, le poumon e
 
 <sup>1</sup>
 
-<sup></sup>Est considéré comme exposé à un risque de mort immédiate le patient:[^12]
+<sup></sup>Est considéré comme exposé à un risque de mort immédiate le patient:[^13]
 
 - a. qui présente, dans les huit jours qui suivent une transplantation, un non-fonctionnement de la greffe hépatique, soit primaire, soit dû à une thrombose de l’artère hépatique;
 - b. qui présente une défaillance hépatique fulgurante aiguë;
 - c. qui est atteint d’une dégénérescence hépatolenticulaire (maladie de Wilson) fulgurante décompensée;
-- d.[^13] qui ne remplit pas les critères des let. a à c, mais dont le pronostic est défavorable dans une mesure similaire s’il ne reçoit pas de transplantation.
+- d.[^14] qui ne remplit pas les critères des let. a à c, mais dont le pronostic est défavorable dans une mesure similaire s’il ne reçoit pas de transplantation.
 
-<sup>1bis</sup> Le centre de transplantation du foie compétent demande à tous les autres centres de transplantation du foie en Suisse s’ils approuvent le classement effectué en application de l’al. 1, let. d. Si les centres ne parviennent pas à s’accorder, la décision est prise par le service national des attributions.[^14]
+<sup>1bis</sup> Le centre de transplantation du foie compétent demande à tous les autres centres de transplantation du foie en Suisse s’ils approuvent le classement effectué en application de l’al. 1, let. d. Si les centres ne parviennent pas à s’accorder, la décision est prise par le service national des attributions.[^15]
 
 <sup>2</sup> <sup></sup>L’urgence médicale dure six jours au maximum. Elle est prolongée tous les deux jours lorsqu’elle est confirmée par le centre de transplantation compétent.
 
 <sup>3</sup> <sup></sup>Si un organe ne peut être attribué à un patient dont le groupe sanguin est identique à celui du donneur ou compatible avec le groupe de ce dernier, le foie peut être attribué à un patient dont le groupe sanguin n’est pas compatible, si celui-ci donne son consentement.
 
-###### Art. 11[^15] Attribution selon le système de points pour les donneurs de moins de 18 ans
+###### Art. 11[^16] Attribution selon le système de points pour les donneurs de moins de 18 ans
 
 <sup>1</sup>
 
@@ -195,7 +195,7 @@ Si le donneur est du groupe sanguin 0, le foie, à l’intérieur des priorités
 
 <sup>3</sup> Si le donneur est d’un autre groupe sanguin que le groupe 0, le foie, à l’intérieur des priorités définies à l’al. 1, est attribué au patient qui a obtenu le plus de points selon le système fixé à l’annexe 1.
 
-###### Art. 11a[^16] Attribution selon le système de points pour les donneurs âgés de 18 à 49 ans
+###### Art. 11a[^17] Attribution selon le système de points pour les donneurs âgés de 18 à 49 ans
 
 <sup>1</sup> Si le patient n’est pas exposé à un risque de mort immédiate au sens de l’art. 10, al. 1, et que le donneur est âgé de 18 à 49 ans, le foie est attribué en premier lieu au patient ayant un poids corporel inférieur à 25 kilogrammes.
 
@@ -203,7 +203,7 @@ Si le donneur est du groupe sanguin 0, le foie, à l’intérieur des priorités
 
 <sup>3</sup> Si le donneur est d’un autre groupe sanguin que le groupe 0, le foie, à l’intérieur des priorités définies à l’al. 1, est attribué au patient qui a obtenu le plus de points selon le système fixé à l’annexe 1.
 
-###### Art. 11b[^17] Attribution selon le système de points pour les donneurs âgé de 50 ans ou plus
+###### Art. 11b[^18] Attribution selon le système de points pour les donneurs âgé de 50 ans ou plus
 
 Si le patient n’est pas exposé à un risque de mort immédiate au sens de l’art. 10, al. 1, et que le donneur est âgé de 50 ans ou plus, le foie est attribué:
 
@@ -218,7 +218,7 @@ Lorsque le degré de priorité est le même pour plusieurs patients, le foie est
 - b. puis à un patient dont le groupe sanguin est identique à celui du donneur;
 - c. enfin, au patient qui attend la transplantation depuis le plus longtemps.
 
-###### Art. 12a[^18] Attribution en cas de transplantation multiple
+###### Art. 12a[^19] Attribution en cas de transplantation multiple
 
 Les patients présentant un risque accru de mortalité selon l’art. 11, al. 1<sup>bis</sup>, let. b, de l’ordonnance sur l’attribution d’organes sont ceux qui totalisent au moins 25 points selon le système défini à l’annexe 1.
 
@@ -228,11 +228,11 @@ Les patients présentant un risque accru de mortalité selon l’art. 11, al. 1<
 
 Est notamment considéré comme exposé à un risque de mort immédiate le patient qui ne peut pas ou qui ne peut plus être dialysé.
 
-###### Art. 13a[^19] Compatibilité du groupe sanguin et adéquation de l’âge
+###### Art. 13a[^20] Adéquation de l’âge et compatibilité du groupe sanguin[^21]
 
 <sup>1</sup>
 
-S’il n'y a pas d’urgence médicale au sens de l’art. 13 et que le donneur est âgé de 60 ans ou moins, le rein est attribué en deuxième priorité:
+S’il n’y a pas d’urgence médicale au sens de l’art. 13 et que le donneur est âgé de 60 ans ou moins, le rein est attribué en deuxième priorité:
 
 - a. en premier lieu au patient de moins de 20 ans, si son groupe sanguin est identique à celui du donneur;
 - b. en deuxième lieu au patient de moins de 20 ans, si son groupe sanguin est compatible avec celui du donneur;
@@ -248,7 +248,14 @@ Si le donneur est âgé de plus de 60 ans, le rein est attribué:
 - c. en troisième lieu au patient de moins de 20 ans, si son groupe sanguin est identique à celui du donneur;
 - d. en quatrième lieu au patient de moins de 20 ans, si son groupe sanguin est compatible avec celui du donneur.
 
-###### Art. 14[^20] Compatibilité tissulaire
+<sup>3</sup>
+
+Au sein d’une même tranche d’âge, les combinaisons suivantes ont le même degré de priorité que celles de groupe sanguin identique (al. 1, let. a et c, et 2, let. a et c):
+
+- a. le donneur est de groupe sanguin 0; le patient est de groupe sanguin B et présente une valeur calculée d’anticorps réactifs sur le panel (annexe 2, ch. 3.1) supérieure à 98 %;
+- b. le donneur est de groupe sanguin A; le patient est de groupe sanguin AB et présente une valeur calculée d’anticorps réactifs sur le panel (annexe 2, ch. 3.1) supérieure à 98 %.[^22]
+
+###### Art. 14[^23] Compatibilité tissulaire
 
 <sup>1</sup>
 
@@ -268,13 +275,29 @@ Le service national des attributions autorise uniquement les anticorps anti-HLA 
 
 <sup>4</sup> Le nombre autorisable d’anticorps anti-HLA spécifiques du donneur est calculé lors de l’inscription sur la liste d’attente. Il doit être recalculé au début de chaque année civile ou lorsque de nouvelles données concernant les anticorps anti-HLA d’un patient sont disponibles.
 
-###### Art. 15[^21] Statut infectieux
+###### Art. 14a[^24] Prise en compte de l’âge et de la valeur calculée d’anticorps réactifs sur le panel
 
-Si le donneur a obtenu un résultat négatif au test de détection du virus d’Epstein-Barr, le rein est attribué en quatrième priorité au patient qui a également obtenu un résultat négatif au test de détection du virus d’Epstein-Barr.
+<sup>1</sup>
 
-###### Art. 15a[^22] Attribution selon un système de points
+Si le donneur a moins de 30 ans, le rein est attribué en quatrième priorité:
 
-Le rein est attribué en cinquième priorité au patient qui obtient le plus de points selon le système défini à l’annexe 2.
+- a. au patient entre 20 et 59 ans, ou
+- b. au patient de 60 ans ou plus qui présente une valeur calculée d’anticorps réactifs sur le panel (annexe 2, ch. 3.1) supérieure à 98 %.
+
+<sup>2</sup>
+
+Si le donneur a 80 ans ou plus, le rein est attribué:
+
+- a. au patient de 60 ans ou plus, ou
+- b. au patient de moins de 60 ans qui présente une valeur calculée d’anticorps réactifs sur le panel (annexe 2, ch. 3.1) supérieure à 98 %.
+
+###### Art. 15[^25] Statut infectieux
+
+Si le donneur a obtenu un résultat négatif au test de détection du virus d’Epstein-Barr, le rein est attribué en cinquième priorité au patient qui a également obtenu un résultat négatif au test de détection du virus d’Epstein-Barr.
+
+###### Art. 15a[^26] Attribution selon un système de points
+
+Le rein est attribué en sixième priorité au patient qui obtient le plus de points selon le système défini à l’annexe 2.
 
 ###### Art. 16 Attribution en présence de degrés de priorité identiques
 
@@ -285,7 +308,7 @@ Lorsque le degré de priorité est le même pour plusieurs patients, le rein est
 
 ## Section 6 Attribution d’un pancréas ou d’îlots pancréatiques
 
-###### Art. 17[^23] Compatibilité du groupe sanguin et adéquation de l’âge
+###### Art. 17[^27] Compatibilité du groupe sanguin et adéquation de l’âge
 
 <sup>1</sup>
 
@@ -305,11 +328,11 @@ Si le donneur est âgé de plus de 60 ans, le pancréas et les îlots pancréati
 - c. en troisième lieu au patient âgé de moins de 20 ans, si son groupe sanguin est identique à celui du donneur;
 - d. en quatrième lieu au patient âgé de moins de 20 ans, si son groupe sanguin est compatible avec celui du donneur.
 
-###### Art. 18[^24] Attribution selon un système de points
+###### Art. 18[^28] Attribution selon un système de points
 
 Le pancréas et les îlots pancréatiques sont attribués en deuxième priorité au patient qui totalise le plus de points selon le système défini à l’annexe 2*a*.
 
-###### Art. 19[^25] Attribution en présence de degrés de priorité identiques
+###### Art. 19[^29] Attribution en présence de degrés de priorité identiques
 
 Lorsque le degré de priorité est le même pour plusieurs patients, le pancréas ou les îlots pancréatiques sont attribués:
 
@@ -345,7 +368,7 @@ Est notamment considéré comme exposé à un risque de mort immédiate le patie
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2007.
 
-# Dispositions transitoires de la modification du 3 novembre 2010[^26]
+# Dispositions transitoires de la modification du 3 novembre 2010[^30]
 
 <sup>1</sup> L’art. 3, al. 2, s’applique également aux patients qui figurent sur la liste d’attente au moment de l’entrée en vigueur de la présente modification.
 
@@ -391,19 +414,35 @@ Annexe 2
 
 # Système de points pour l’attribution d’un rein
 
+## 1 Critères d’attribution et calcul du nombre de points
+
+-
+  Pour chaque patient, le nombre de points décisif pour l’attribution d’un rein selon l’art. 15*a* est calculé sur la base des critères suivants, qui s’additionnent:
+  - a. la compatibilité au niveau du locus HLA;
+  - b. la valeur calculée d’anticorps réactifs sur le panel;
+  - c. le temps d’attente.
+
+## 2 Compatibilité au niveau du locus HLA
+
 | Critères | Points |
 |---|---|
-| Pour chaque compatibilité au niveau du locus HLA-DR | 12 |
+| Pour chaque compatibilité au niveau du locus HLA-DR | 8 |
+| Pour chaque compatibilité au niveau du locus HLA-DQ | 8 |
 | Pour chaque compatibilité au niveau du locus HLA-B | 4 |
 | Pour chaque compatibilité au niveau du locus HLA-A | 4 |
+
+## 3 Valeur calculée d’anticorps réactifs sur le panel
+
+- 3.1 La valeur calculée d’anticorps réactifs sur le panel correspond au pourcentage de tous les donneurs enregistrés dans le *Swiss Organ Allocation System* (SOAS) contre lesquels un patient possède des anticorps anti-HLA préformés. Cette valeur doit être calculée individuellement pour chaque patient. Pour ce faire, il est tenu compte des loci listés ci-dessus et des loci HLA-C et HLA-DP.
+- 3.2 Pour la valeur calculée d’anticorps réactifs sur le panel, un nombre de points doit être attribué à chaque patient. Il est calculé selon la formule suivante:
+- Nombre de points = 160 × (valeur calculée d’anticorps réactifs sur le panel)<sup>3</sup>
+
+## 4 Temps d’attente
+
+| Critères | Points |
+|---|---|
 | Temps d’attente (par mois) dès l’inscription sur la liste d’attente, sans dialyse | 0,75 |
 | Temps d’attente (par mois) depuis le début de la dialyse | 1,5 |
-
-<sup>1</sup> Pour chaque patient, il faut calculer le pourcentage de tous les donneurs enregistrés dans la banque de données du service national des attributions contre lesquels il possède des anticorps anti-HLA préformés (calcul du pourcentage des anticorps réactifs sur le panel).
-
-<sup>2</sup> Pour chaque patient, un nombre de points doit être calculé selon la formule suivante, basée sur le pourcentage d’anticorps réactifs sur le panel:
-
-Nombre de points = 84 × x<sup>2</sup> (x = pourcentage d’anticorps réactifs sur le panel).
 
 Annexe 2a
 
@@ -416,7 +455,7 @@ Annexe 2a
 -
   Pour chaque patient, le nombre de points décisif pour l’attribution d’un pancréas ou d’îlots pancréatiques selon l’art. 18 est calculé sur la base des critères suivants, qui s’additionnent:
   - a. la compatibilité au niveau du locus HLA;
-  - b. le pourcentage d’anticorps réactifs sur le panel;
+  - b. la valeur calculée d’anticorps réactifs sur le panel;
   - c. le temps d’attente et d’éventuelles transplantations antérieures;
   - d. le tour de ventre et l’âge du donneur.
 
@@ -428,11 +467,11 @@ Annexe 2a
 | Pour chaque compatibilité au niveau du locus HLA-B | 100 |
 | Pour chaque compatibilité au niveau du locus HLA-A | 100 |
 
-## 3 Pourcentage d’anticorps réactifs sur le panel
+## 3 Valeur calculée d’anticorps réactifs sur le panel
 
-- 3.1 Pour chaque patient, il faut calculer le pourcentage de tous les donneurs enregistrés dans la banque de données du service national des attributions contre lesquels il possède des anticorps anti-HLA préformés (calcul du pourcentage des anticorps réactifs sur le panel).
-- 3.2 Pour chaque patient, un nombre de points doit être calculé selon la formule suivante, basée sur le pourcentage d’anticorps réactifs sur le panel:
-- Nombre de points = (pourcentage d’anticorps réactifs sur le panel)<sup>3</sup> ÷ 1000.
+- 3.1 La valeur calculée d’anticorps réactifs sur le panel correspond au pourcentage de tous les donneurs enregistrés dans le *Swiss Organ Allocation System* (SOAS) contre lesquels un patient possède des anticorps anti-HLA préformés. Cette valeur doit être calculée individuellement pour chaque patient. Pour ce faire, il est tenu compte des loci listés ci-dessus et des loci HLA-C, HLA-DQ et HLA-DP.
+- 3.2 Pour la valeur calculée d’anticorps réactifs sur le panel, un nombre de points doit être attribué à chaque patient. Il est calculé selon la formule suivante:
+- Nombre de points = (valeur calculée d’anticorps réactifs sur le panel)<sup>3</sup> ÷ 1000
 
 ## 4 Temps d’attente et éventuelles transplantations antérieures
 
@@ -447,7 +486,9 @@ Annexe 2a
 - 4.2 Pour la première transplantation d’un pancréas ou d’îlots pancréatiques sans dialyse préalable, le nombre de points est calculé selon la formule suivante:
 - Nombre de points = (temps d’attente en jours)<sup>2</sup> ÷ 365
 - 4.3 Après le début de la dialyse, le nombre de points est calculé selon la formule suivante:
-- Nombre de points = 2 x (temps d’attente en jours)<sup>2</sup>÷ 365
+- Nombre de points = ((TASD + TAAD)<sup>2</sup> + TAAD<sup>2</sup>) ÷ 365
+- TASD = temps d’attente en jours sans dialyse
+- TAAD = temps d’attente en jours avec dialyse
 
 ## 5 Tour de ventre du donneur ou de la donneuse
 
@@ -503,24 +544,28 @@ Annexe 3
 [^3]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 3139).
 [^4]: Nouvelle teneur selon le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671). Voir aussi les disp. trans. de la mod. du 3 nov. 2010 à la fin du texte.
 [^5]: Introduit par le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671).
-[^6]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 642).
-[^7]: Nouvelle teneur selon le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008 (RO 2008 4469).
-[^8]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2011, en vigueur depuis le 1er août 2011 (RO 2011 3377).
-[^9]: Introduite par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008 (RO 2008 4469).
-[^10]: Abrogé par le ch. I de l’O du DFI du 1er oct. 2021, avec effet au 1er déc. 2021 (RO 2021 642).
-[^11]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2011, en vigueur depuis le 1er août 2011 (RO 2011 3377).
-[^12]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 642).
-[^13]: Introduite par le ch. I de l’O du DFI du 1er oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 642).
-[^14]: Introduit par le ch. I de l’O du DFI du 1er oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 642).
-[^15]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 mai 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1429).
-[^16]: Introduit par le ch. I de l’O du DFI du 12 mai 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1429).
+[^6]: Abrogé par le ch. I de l’O du DFI du 5 déc. 2023, avec effet au 1er avr. 2024 (RO 2023 813).
+[^7]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 642).
+[^8]: Nouvelle teneur selon le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008 (RO 2008 4469).
+[^9]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2011, en vigueur depuis le 1er août 2011 (RO 2011 3377).
+[^10]: Introduite par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008 (RO 2008 4469).
+[^11]: Abrogé par le ch. I de l’O du DFI du 1er oct. 2021, avec effet au 1er déc. 2021 (RO 2021 642).
+[^12]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2011, en vigueur depuis le 1er août 2011 (RO 2011 3377).
+[^13]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 642).
+[^14]: Introduite par le ch. I de l’O du DFI du 1er oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 642).
+[^15]: Introduit par le ch. I de l’O du DFI du 1er oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 642).
+[^16]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 mai 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1429).
 [^17]: Introduit par le ch. I de l’O du DFI du 12 mai 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1429).
-[^18]: Introduit par le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671).
-[^19]: Introduit par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008 (RO 2008 4469).
-[^20]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 3139).
-[^21]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 3139).
-[^22]: Introduit par le ch. I de l’O du DFI du 17 sept. 2008 (RO 2008 4469). Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 3139).
-[^23]: Nouvelle teneur selon le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671).
-[^24]: Nouvelle teneur selon le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671).
-[^25]: Nouvelle teneur selon le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671).
-[^26]: RO 2010 5073, 2017 5671
+[^18]: Introduit par le ch. I de l’O du DFI du 12 mai 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1429).
+[^19]: Introduit par le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671).
+[^20]: Introduit par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008 (RO 2008 4469).
+[^21]: Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2023, en vigueur depuis le 1er avr. 2024 (RO 2023 813).
+[^22]: Introduit par le ch. I de l’O du DFI du 5 déc. 2023, en vigueur depuis le 1er avr. 2024 (RO 2023 813).
+[^23]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 3139).
+[^24]: Introduit par le ch. I de l’O du DFI du 5 déc. 2023, en vigueur depuis le 1er avr. 2024 (RO 2023 813).
+[^25]: Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2023, en vigueur depuis le 1er avr. 2024 (RO 2023 813).
+[^26]: Introduit par le ch. I de l’O du DFI du 17 sept. 2008 (RO 2008 4469). Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2023, en vigueur depuis le 1er avr. 2024 (RO 2023 813).
+[^27]: Nouvelle teneur selon le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671).
+[^28]: Nouvelle teneur selon le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671).
+[^29]: Nouvelle teneur selon le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671).
+[^30]: RO 2010 5073, 2017 5671

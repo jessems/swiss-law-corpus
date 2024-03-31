@@ -4,8 +4,8 @@ sr: "810.212.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/282"
 title: "Verordnung des EDI vom 2. Mai 2007 über die Zuteilung von Organen zur Transplantation (Organzuteilungsverordnung EDI)"
 lang: "de"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20211201/de/xml/fedlex-data-admin-ch-eli-cc-2007-282-20211201-de-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2007-282-20240401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI<br>über die Zuteilung von Organen<br>zur Transplantation
 
 (Organzuteilungsverordnung EDI)
 
-vom 2. Mai 2007 (Stand am 1. Dezember 2021)
+vom 2. Mai 2007 (Stand am 1. April 2024)
 
 Das Eidgenössische Departement des Innern,
 
@@ -29,7 +29,7 @@ verordnet:
 
 Im Sinne dieser Verordnung gelten als:
 
-- a.[^2] ...
+- a.[^2] …
 - b.[^3] *präformierte Anti-HLA-Antikörper:* im Blut zirkulierende körpereigene Abwehrstoffe, die gegen körperfremde menschliche Zellen gerichtet sind und im Falle einer Transplantation zur Zerstörung des transplantierten Organs führen können;
 - c. *HLA-Locus:* der Genort der Gewebemerkmale.
 
@@ -80,7 +80,7 @@ Wird die Beschwerde einer Patientin oder eines Patienten gegen einen Entscheid d
 
 <sup>4</sup> Ist die Transplantation einer Niere indiziert, so beträgt die anrechenbare Wartezeit ohne Dialyse höchstens 18 Monate.
 
-<sup>5</sup> Ist die Transplantation eines Herzens indiziert, so beträgt die anrechenbare Wartezeit höchstens zwei Jahre.
+<sup>5</sup> …[^6]
 
 <sup>6</sup> Die Wartezeit auf einer Warteliste im Ausland wird angerechnet, wenn die Patientin oder der Patient eine schriftliche Bestätigung der zuständigen ausländischen Stelle über die betreffende Zeit vorlegt; die Absätze 4 und 5 bleiben vorbehalten.
 
@@ -133,14 +133,14 @@ Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so ist
 
 <sup>1</sup>
 
-Liegt keine medizinische Dringlichkeit vor, so sind Lungen wie folgt zuzuteilen:[^6]
+Liegt keine medizinische Dringlichkeit vor, so sind Lungen wie folgt zuzuteilen:[^7]
 
 - a. an erster Stelle Patientinnen und Patienten, die eine kombinierte Transplantation der Lunge und des Herzens benötigen;
 - b. an zweiter Stelle Patientinnen und Patienten mit pulmonaler Hypertonie;
-- c.[^7] an dritter Stelle Patientinnen und Patienten unter 40 Jahren, wenn die Spenderin oder der Spender weniger als 40 Jahre alt ist;
-- d.[^8] an vierter Stelle Patientinnen und Patienten mit pulmonaler Fibrose.
+- c.[^8] an dritter Stelle Patientinnen und Patienten unter 40 Jahren, wenn die Spenderin oder der Spender weniger als 40 Jahre alt ist;
+- d.[^9] an vierter Stelle Patientinnen und Patienten mit pulmonaler Fibrose.
 
-<sup>2</sup> ...[^9]
+<sup>2</sup> …[^10]
 
 ###### Art. 9 Zuteilung bei gleicher Priorität
 
@@ -151,7 +151,7 @@ Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so ist
 - a. an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert ist;
 - b. an zweiter Stelle einer Patientin oder einem Patienten mit extrakorporaler Membranoxigenierung und invasiver mechanischer Beatmung auf der Intensivpflegestation;
 - c. an dritter Stelle einer Patientin oder einem Patienten mit der Blutgruppe 0 oder B, wenn die Spenderin oder der Spender die Blutgruppe 0 hat;
-- d. an vierter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.[^10]
+- d. an vierter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.[^11]
 
 <sup>2</sup> Liegt bei mehreren Patientinnen und Patienten eine medizinische Dringlichkeit nach Artikel 7 Absatz 1 vor, so ist die Lunge der Patientin oder dem Patienten mit der grössten medizinischen Dringlichkeit zuzuteilen. Ist die Dringlichkeit bei mehreren Patientinnen und Patienten gleich, so gilt für die Zuteilung die Reihenfolge nach Absatz 1.
 
@@ -161,20 +161,20 @@ Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so ist
 
 <sup>1</sup>
 
-Eine unmittelbare Bedrohung des Lebens liegt vor bei Patientinnen und Patienten:[^11]
+Eine unmittelbare Bedrohung des Lebens liegt vor bei Patientinnen und Patienten:[^12]
 
 - a. bei denen innerhalb von acht Tagen nach der Transplantation eine primäre oder durch eine Thrombose der Leberschlagader bedingte Nichtfunktion der Leber auftritt;
 - b. die ein akutes fulminantes Leberversagen haben;
 - c. die einen dekompensierten fulminanten Morbus Wilson haben;
-- d.[^12] die die Kriterien nach den Buchstaben a–c nicht erfüllen, ohne Transplantation aber eine ähnlich schlechte Prognose haben.
+- d.[^13] die die Kriterien nach den Buchstaben a–c nicht erfüllen, ohne Transplantation aber eine ähnlich schlechte Prognose haben.
 
-<sup>1bis</sup> Das zuständige Leber-Transplantationszentrum fragt alle anderen Leber-Transplantationszentren in der Schweiz an, ob sie mit der Einstufung nach Absatz 1 Buchstabe d einverstanden sind. Können sich die Zentren nicht einigen, so entscheidet die Nationale Zuteilungsstelle.[^13]
+<sup>1bis</sup> Das zuständige Leber-Transplantationszentrum fragt alle anderen Leber-Transplantationszentren in der Schweiz an, ob sie mit der Einstufung nach Absatz 1 Buchstabe d einverstanden sind. Können sich die Zentren nicht einigen, so entscheidet die Nationale Zuteilungsstelle.[^14]
 
 <sup>2</sup> Eine medizinische Dringlichkeit gilt während längstens sechs Tagen. Sie bleibt nach Ablauf von jeweils zwei Tagen bestehen, wenn das zuständige Transplantationszentrum sie bestätigt.
 
 <sup>3</sup> Ist eine Zuteilung nach der Identität oder Kompatibilität der Blutgruppe nicht möglich, so kann eine Leber einer Patientin oder einem Patienten mit nicht kompatibler Blutgruppe zugeteilt werden, wenn sie oder er darin einwilligt.
 
-###### Art. 11[^14] Zuteilung nach Punktesystem bei Spenderinnen und Spendern unter 18 Jahren
+###### Art. 11[^15] Zuteilung nach Punktesystem bei Spenderinnen und Spendern unter 18 Jahren
 
 <sup>1</sup>
 
@@ -195,7 +195,7 @@ Hat die Spenderin oder der Spender die Blutgruppe 0, so ist die Leber innerhalb 
 
 <sup>3</sup> Hat die Spenderin oder der Spender eine andere Blutgruppe als die Blutgruppe 0, so ist die Leber innerhalb der Prioritäten nach Absatz 1 der Patientin oder dem Patienten zuzuteilen, der oder dem nach Anhang 1 die meisten Punkte zugeordnet wurden.
 
-###### Art. 11a[^15] Zuteilung nach Punktesystem bei Spenderinnen und Spendern <br>von 18‒49 Jahren
+###### Art. 11a[^16] Zuteilung nach Punktesystem bei Spenderinnen und Spendern <br>von 18‒49 Jahren
 
 <sup>1</sup> Liegt keine unmittelbare Bedrohung des Lebens nach Artikel 10 Absatz 1 vor und ist die Spenderin oder der Spender zwischen 18 und 49 Jahre alt, so ist die Leber an erster Stelle der Patientin oder dem Patienten mit einem Körpergewicht bis 25 Kilogramm zuzuteilen.
 
@@ -203,7 +203,7 @@ Hat die Spenderin oder der Spender die Blutgruppe 0, so ist die Leber innerhalb 
 
 <sup>3</sup> Hat die Spenderin oder der Spender eine andere Blutgruppe als die Blutgruppe 0, so ist die Leber innerhalb der Prioritäten nach Absatz 1 der Patientin oder dem Patienten zuzuteilen, der oder dem nach Anhang 1 die meisten Punkte zugeordnet wurden.
 
-###### Art. 11b[^16] Zuteilung nach Punktesystem bei Spenderinnen und Spendern ab 50 Jahren
+###### Art. 11b[^17] Zuteilung nach Punktesystem bei Spenderinnen und Spendern ab 50 Jahren
 
 Liegt keine unmittelbare Bedrohung des Lebens nach Artikel 10 Absatz 1 vor und ist die Spenderin oder der Spender 50 Jahre alt oder älter, so ist die Leber wie folgt zuzuteilen:
 
@@ -218,7 +218,7 @@ Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so ist
 - b. an zweiter Stelle der Patientin oder dem Patienten mit identischer Blutgruppe;
 - c. an dritter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.
 
-###### Art. 12a[^17] Zuteilung bei einer Mehrfachtransplantation
+###### Art. 12a[^18] Zuteilung bei einer Mehrfachtransplantation
 
 Ein erhöhtes Mortalitätsrisiko nach Artikel 11 Absatz 1<sup>bis</sup> Buchstabe b der Organzuteilungsverordnung weisen Patientinnen und Patienten auf, denen nach Anhang 1 mindestens 25 Punkte zugeordnet wurden.
 
@@ -228,7 +228,7 @@ Ein erhöhtes Mortalitätsrisiko nach Artikel 11 Absatz 1<sup>bis</sup> Buchstab
 
 Eine unmittelbare Bedrohung des Lebens liegt namentlich vor bei Patientinnen und Patienten, bei denen eine Dialyse nicht oder nicht mehr möglich ist.
 
-###### Art. 13a[^18] Übereinstimmung der Blutgruppe und des Alters
+###### Art. 13a[^19] Übereinstimmung des Alters und der Blutgruppe[^20]
 
 <sup>1</sup>
 
@@ -248,7 +248,14 @@ Ist die Spenderin oder der Spender mehr als 60 Jahre alt, so sind Nieren wie fol
 - c. an dritter Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
 - d. an vierter Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist.
 
-###### Art. 14[^19] Gewebeverträglichkeit
+<sup>3</sup>
+
+Die folgenden Konstellationen sind innerhalb derselben Altersgruppe gleich zu berücksichtigen wie jene mit identischer Blutgruppe (Abs. 1 Bst. a und c sowie 2 Bst. a und c):
+
+- a. Die Blutgruppe der Spenderin oder des Spenders ist 0, die Blutgruppe der Patientin oder des Patienten B und der Wert ihrer oder seiner kalkulierten Panel-reaktiven Antikörper (Anh. 2 Ziff. 3.1) beträgt mehr als 98 Prozent.
+- b. Die Blutgruppe der Spenderin oder des Spenders ist A, die Blutgruppe der Patientin oder des Patienten AB und der Wert ihrer oder seiner kalkulierten Panel-reaktiven Antikörper (Anh. 2 Ziff. 3.1) beträgt mehr als 98 Prozent.[^21]
+
+###### Art. 14[^22] Gewebeverträglichkeit
 
 <sup>1</sup>
 
@@ -268,13 +275,29 @@ Die Nationale Zuteilungsstelle genehmigt nur spenderspezifische Anti-HLA-Antikö
 
 <sup>4</sup> Die zu genehmigende Anzahl spenderspezifische Anti-HLA-Antikörper ist bei der Aufnahme in die Warteliste zu berechnen. Sie ist jeweils zu Beginn des Kalenderjahres oder wenn neue Erkenntnisse zu den spenderspezifischen Anti-HLA-Antikörpern einer Patientin oder eines Patienten vorliegen, neu zu berechnen.
 
-###### Art. 15[^20] Infektionsstatus
+###### Art. 14a[^23] Berücksichtigung des Alters und des Werts der kalkulierten Panel‑reaktiven Antikörper
 
-Werden Spenderinnen und Spender auf das Epstein-Barr-Virus negativ getestet, so werden Nieren in vierter Priorität Patientinnen und Patienten zugeteilt, die auf das Epstein-Barr-Virus ebenfalls negativ getestet wurden.
+<sup>1</sup>
 
-###### Art. 15a[^21] Zuteilung nach Punktesystem
+Ist die Spenderin oder der Spender unter 30 Jahre alt, so sind Nieren in vierter Priorität wie folgt zuzuteilen:
 
-Nieren sind in fünfter Priorität Patientinnen und Patienten zuzuteilen, denen nach Anhang 2 die meisten Punkte zugeordnet wurden.
+- a. Patientinnen und Patienten zwischen 20 und 59 Jahren; oder
+- b. Patientinnen und Patienten ab 60 Jahren, deren Wert der kalkulierten Panel-reaktiven Antikörper (Anh. 2 Ziff. 3.1) mehr als 98 Prozent beträgt.
+
+<sup>2</sup>
+
+Ist die Spenderin oder der Spender 80 Jahre alt oder älter, so sind Nieren wie folgt zuzuteilen:
+
+- a. Patientinnen und Patienten ab 60 Jahren; oder
+- b. Patientinnen und Patienten unter 60 Jahren, deren Wert der kalkulierten Panel-reaktiven Antikörper (Anh. 2 Ziff. 3.1) mehr als 98 Prozent beträgt.
+
+###### Art. 15[^24] Infektionsstatus
+
+Werden Spenderinnen und Spender auf das Epstein-Barr-Virus negativ getestet, so werden Nieren in fünfter Priorität Patientinnen und Patienten zugeteilt, die auf das Epstein-Barr-Virus ebenfalls negativ getestet wurden.
+
+###### Art. 15a[^25] Zuteilung nach Punktesystem
+
+Nieren sind in sechster Priorität Patientinnen und Patienten zuzuteilen, denen nach Anhang 2 die meisten Punkte zugeordnet wurden.
 
 ###### Art. 16 Zuteilung bei gleicher Priorität
 
@@ -285,7 +308,7 @@ Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so ist
 
 ## 6. Abschnitt: Zuteilung von Bauchspeicheldrüsen und Inseln
 
-###### Art. 17[^22] Übereinstimmung der Blutgruppe und des Alters
+###### Art. 17[^26] Übereinstimmung der Blutgruppe und des Alters
 
 <sup>1</sup>
 
@@ -305,11 +328,11 @@ Ist die Spenderin oder der Spender mehr als 60 Jahre alt, so sind Bauchspeicheld
 - c. an dritter Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
 - d. an vierter Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist.
 
-###### Art. 18[^23] Zuteilung nach Punktesystem
+###### Art. 18[^27] Zuteilung nach Punktesystem
 
 Bauchspeicheldrüsen und Inseln sind in zweiter Priorität Patientinnen und Patienten zuzuteilen, denen nach Anhang 2*a* die meisten Punkte zugeordnet wurden.
 
-###### Art. 19[^24] Zuteilung bei gleicher Priorität
+###### Art. 19[^28] Zuteilung bei gleicher Priorität
 
 Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so sind Bauchspeicheldrüsen und Inseln wie folgt zuzuteilen:
 
@@ -345,7 +368,7 @@ Liegt bei mehreren Patientinnen und Patienten keine medizinische Dringlichkeit v
 
 Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
-# Übergangsbestimmung zur Änderung vom 3. November 2010[^25]
+# Übergangsbestimmung zur Änderung vom 3. November 2010[^29]
 
 <sup>1</sup> Artikel 3 Absatz 2 gilt auch für Patientinnen und Patienten, die beim Inkrafttreten dieser Änderung bereits in die Warteliste aufgenommen worden sind.
 
@@ -391,19 +414,35 @@ Anhang 2
 
 # Punktesystem für die Zuteilung von Nieren
 
+## 1 Kriterien und Berechnung der Punkte
+
+-
+  Die für die Zuteilung von Nieren nach Artikel 15*a* relevanten Punkte sind für jede Patientin und jeden Patienten gestützt auf die folgenden Kriterien zu berechnen und anschliessend zu addieren:
+  - a. Übereinstimmung auf dem HLA-Locus;
+  - b. Wert der kalkulierten Panel-reaktiven Antikörper;
+  - c. Wartezeit.
+
+## 2 Übereinstimmung auf dem HLA-Locus
+
 | Kriterien | Punkte |
 |---|---|
-| für jede Übereinstimmung auf dem HLA-DR-Locus | 12 |
+| für jede Übereinstimmung auf dem HLA-DR-Locus | 8 |
+| für jede Übereinstimmung auf dem HLA-DQ-Locus | 8 |
 | für jede Übereinstimmung auf dem HLA-B-Locus | 4 |
 | für jede Übereinstimmung auf dem HLA-A-Locus | 4 |
+
+## 3 Wert der kalkulierten Panel-reaktiven Antikörper
+
+- 3.1 Der Wert der kalkulierten Panel-reaktiven Antikörper entspricht dem prozentualen Anteil aller im Swiss Organ Allocation System (SOAS) erfassten Spenderinnen und Spender, gegen die eine Patientin oder ein Patient präformierte Anti-HLA-Antikörper aufweist. Dieser Wert ist für jede Patientin und jeden Patienten individuell zu berechnen. Dabei werden die oben aufgeführten Loci sowie zusätzlich der HLA-C- und der HLA-DP-Locus berücksichtigt.
+- 3.2 Für den Wert der kalkulierten Panel-reaktiven Antikörper ist für jede Patientin und jeden Patienten eine Punktezahl zu vergeben. Diese ist nach folgender Formel zu berechnen:
+- Punktezahl = 160 × (Wert der kalkulierten Panel-reaktiven Antikörper)<sup>3</sup>
+
+## 4 Wartezeit
+
+| Kriterien | Punkte |
+|---|---|
 | Wartezeit pro Monat seit der Aufnahme in die Warteliste ohne Dialyse | 0,75 |
 | Wartezeit pro Monat seit Beginn der Dialyse | 1,5 |
-
-<sup>1</sup> Für jede Patientin und jeden Patienten ist der prozentuale Anteil aller in der Datenbank der Nationalen Zuteilungsstelle erfassten Spenderinnen und Spender zu ermitteln, gegen die sie oder er präformierte Anti-HLA-Antikörper hat (kalkulierte Panel-reaktive Antikörper).
-
-<sup>2</sup> Für die kalkulierten Panel-reaktiven Antikörper ist für jede Patientin und jeden Patienten eine Punktezahl nach folgender Formel zu berechnen:
-
-Punktezahl = 84 × x<sup>2</sup> (x = kalkulierte Panel-reaktive Antikörper)
 
 Anhang 2a
 
@@ -414,9 +453,9 @@ Anhang 2a
 ## 1 Kriterien und Berechnung der Punkte
 
 -
-  Die für die Zuteilung von Bauchspeicheldrüsen und Inseln nach Artikel 18 relevanten Punkte sind für jede Patientin und jeden Patienten aus den folgenden Kriterien zu berechnen und anschliessend zu addieren:
+  Die für die Zuteilung von Bauchspeicheldrüsen und Inseln nach Artikel 18 relevanten Punkte sind für jede Patientin und jeden Patienten gestützt auf die folgenden Kriterien zu berechnen und anschliessend zu addieren:
   - a. Übereinstimmung auf dem HLA-Locus;
-  - b. prozentualer Anteil der kalkulierten Panel-reaktiven Antikörper;
+  - b. Wert der kalkulierten Panel-reaktiven Antikörper;
   - c. Wartezeit und allfällige frühere Transplantationen;
   - d. Bauchumfang und Alter der Spenderin oder des Spenders.
 
@@ -428,11 +467,11 @@ Anhang 2a
 | Für jede Übereinstimmung auf dem HLA-B-Locus | 100 |
 | Für jede Übereinstimmung auf dem HLA-A-Locus | 100 |
 
-## 3 Prozentualer Anteil der kalkulierten Panel-reaktiven Antikörper
+## 3 Wert der kalkulierten Panel-reaktiven Antikörper
 
-- 3.1 Für jede Patientin und jeden Patienten ist der prozentuale Anteil aller in der Datenbank der Nationalen Zuteilungsstelle erfassten Spenderinnen und Spender zu ermitteln, gegen die sie oder er präformierte Anti-HLA-Antikörper hat (kalkulierte Panel-reaktive Antikörper).
-- 3.2 Für die kalkulierten Panel-reaktiven Antikörper ist für jede Patientin und jeden Patienten eine Punktezahl nach folgender Formel zu berechnen:
-- Punktezahl = (kalkulierte Panel-reaktive Antikörper)<sup>3</sup> ÷ 1000
+- 3.1 Der Wert der kalkulierten Panel-reaktiven Antikörper entspricht dem prozentualen Anteil aller im Swiss Organ Allocation System (SOAS) erfassten Spenderinnen und Spender, gegen die eine Patientin oder ein Patient präformierte Anti-HLA-Antikörper aufweist. Dieser Wert ist für jede Patientin und jeden Patienten individuell zu berechnen. Dabei werden die oben aufgeführten Loci sowie zusätzlich der HLA-C-, der HLA-DQ- und der HLA-DP-Locus berücksichtigt.
+- 3.2 Für den Wert der kalkulierten Panel-reaktiven Antikörper ist für jede Patientin und jeden Patienten eine Punktezahl zu vergeben. Diese ist nach folgender Formel zu berechnen:
+- Punktezahl = (Wert der kalkulierten Panel-reaktiven Antikörper)<sup>3</sup> ÷ 1000
 
 ## 4 Wartezeit und allfällige frühere Transplantationen
 
@@ -447,7 +486,9 @@ Anhang 2a
 - 4.2 Für die erstmalige Transplantation einer Bauchspeicheldrüse oder der Inseln ohne vorherige Dialyse ist die Punktezahl nach folgender Formel zu berechnen:
 - Punktezahl = (Wartezeit in Tagen)<sup>2</sup> ÷ 365
 - 4.3 Nach Beginn der Dialyse ist die Punktezahl nach folgender Formel zu berechnen:
-- Punktezahl = 2 × (Wartezeit in Tagen)<sup>2</sup>÷ 365
+- Punktezahl = ((WzoD + WzmD)<sup>2</sup> + WzmD<sup>2</sup>) ÷ 365
+- WzoD = Wartezeit in Tagen ohne Dialyse
+- WzmD = Wartezeit in Tagen mit Dialyse
 
 ## 5 Bauchumfang der Spenderin oder des Spenders
 
@@ -490,36 +531,40 @@ Anhang 3
 | zentralvenöse Zugänge: |  |  |
 | – kein thrombosierter Zugang |  | 0 |
 | – Verlust eines Zugangs beim Erwachsenen |  | 1 |
-| – Verlust eines Zugangs beim Kind oder von zwei Zugängen beim<br>Erwachsenen |  | <br>2 |
-| – Verlust von mehr als einem Zugang beim Kind und von mehr als<br>zwei Zugängen beim Erwachsenen |  | <br>3 |
+| – Verlust eines Zugangs beim Kind oder von zwei Zugängen beim <br>Erwachsenen |  | <br>2 |
+| – Verlust von mehr als einem Zugang beim Kind und von mehr als <br>zwei Zugängen beim Erwachsenen |  | <br>3 |
 | Dünndarm: |  |  |
 | – kein Kurzdarmsyndrom |  | 0 |
 | – Ultra-Kurzdarm in Kontinuität beim Erwachsenen |  | 1 |
 | – Ultra-Kurzdarm mit Stoma beim Erwachsenen |  | 2 |
-| – Kurzdarmsyndrom beim Kind oder angeborene Enteropathie mit<br>Malabsorption |  | <br>3 |
+| – Kurzdarmsyndrom beim Kind oder angeborene Enteropathie mit <br>Malabsorption |  | <br>3 |
 
 [^1]: SR 810.212.4
 [^2]: Aufgehoben durch Ziff. I der V des EDI vom 1. Okt. 2021, mit Wirkung seit 1. Dez. 2021 (AS 2021 642).
 [^3]: Fassung gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012 (AS 2012 3139).
 [^4]: Fassung gemäss Ziff. I der V des EDI vom 19. Okt. 2017, in Kraft seit 15. Nov 2017 (AS 2017 5671). Siehe auch die UeB Änd. 3.11.2010 am Schluss des Textes.
 [^5]: Eingefügt durch Ziff. I der V des EDI vom 19. Okt. 2017, in Kraft seit 15. Nov 2017 (AS 2017 5671).
-[^6]: Fassung gemäss Ziff. I der V des EDI vom 1. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 642).
-[^7]: Fassung gemäss Ziff. I der V des EDI vom 1. Juli 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3377).
-[^8]: Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008 (AS 2008 4469).
-[^9]: Aufgehoben durch Ziff. I der V des EDI vom 1. Okt. 2021, mit Wirkung seit 1. Dez. 2021 (AS 2021 642).
-[^10]: Fassung gemäss Ziff. I der V des EDI vom 1. Juli 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3377).
-[^11]: Fassung gemäss Ziff. I der V des EDI vom 1. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 642).
-[^12]: Eingefügt durch Ziff. I der V des EDI vom 1. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 642).
+[^6]: Aufgehoben durch Ziff. I der V des EDI vom 5. Dez. 2023, mit Wirkung seit 1. April 2024 (AS 2023 813).
+[^7]: Fassung gemäss Ziff. I der V des EDI vom 1. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 642).
+[^8]: Fassung gemäss Ziff. I der V des EDI vom 1. Juli 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3377).
+[^9]: Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008 (AS 2008 4469).
+[^10]: Aufgehoben durch Ziff. I der V des EDI vom 1. Okt. 2021, mit Wirkung seit 1. Dez. 2021 (AS 2021 642).
+[^11]: Fassung gemäss Ziff. I der V des EDI vom 1. Juli 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3377).
+[^12]: Fassung gemäss Ziff. I der V des EDI vom 1. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 642).
 [^13]: Eingefügt durch Ziff. I der V des EDI vom 1. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 642).
-[^14]: Fassung gemäss Ziff. I der V des EDI vom 12. Mai 2015, in Kraft seit 1. Juni 2015 (AS 2015 1429).
-[^15]: Eingefügt durch Ziff. I der V des EDI vom 12. Mai 2015, in Kraft seit 1. Juni 2015 (AS 2015 1429).
+[^14]: Eingefügt durch Ziff. I der V des EDI vom 1. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 642).
+[^15]: Fassung gemäss Ziff. I der V des EDI vom 12. Mai 2015, in Kraft seit 1. Juni 2015 (AS 2015 1429).
 [^16]: Eingefügt durch Ziff. I der V des EDI vom 12. Mai 2015, in Kraft seit 1. Juni 2015 (AS 2015 1429).
-[^17]: Eingefügt durch Ziff. I der V des EDI vom 19. Okt. 2017, in Kraft seit 15. Nov 2017 (AS 2017 5671).
-[^18]: Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008 (AS 2008 4469).
-[^19]: Fassung gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012 (AS 2012 3139).
-[^20]: Fassung gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012 (AS 2012 3139).
-[^21]: Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008 (AS 2008 4469). Fassung gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012 (AS 2012 3139).
-[^22]: Fassung gemäss Ziff. I der V des EDI vom 19. Okt. 2017, in Kraft seit 15. Nov 2017 (AS 2017 5671).
-[^23]: Fassung gemäss Ziff. I der V des EDI vom 19. Okt. 2017, in Kraft seit 15. Nov 2017 (AS 2017 5671).
-[^24]: Fassung gemäss Ziff. I der V des EDI vom 19. Okt. 2017, in Kraft seit 15. Nov 2017 (AS 2017 5671).
-[^25]: AS 2010 5073; 2017 5671
+[^17]: Eingefügt durch Ziff. I der V des EDI vom 12. Mai 2015, in Kraft seit 1. Juni 2015 (AS 2015 1429).
+[^18]: Eingefügt durch Ziff. I der V des EDI vom 19. Okt. 2017, in Kraft seit 15. Nov 2017 (AS 2017 5671).
+[^19]: Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008 (AS 2008 4469).
+[^20]: Fassung gemäss Ziff. I der V des EDI vom 5. Dez. 2023, in Kraft seit 1. April 2024 (AS 2023 813).
+[^21]: Eingefügt durch Ziff. I der V des EDI vom 5. Dez. 2023, in Kraft seit 1. April 2024 (AS 2023 813).
+[^22]: Fassung gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012 (AS 2012 3139).
+[^23]: Eingefügt durch Ziff. I der V des EDI vom 5. Dez. 2023, in Kraft seit 1. April 2024 (AS 2023 813).
+[^24]: Fassung gemäss Ziff. I der V des EDI vom 5. Dez. 2023, in Kraft seit 1. April 2024 (AS 2023 813).
+[^25]: Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008 (AS 2008 4469). Fassung gemäss Ziff. I der V des EDI vom 5. Dez. 2023, in Kraft seit 1. April 2024 (AS 2023 813).
+[^26]: Fassung gemäss Ziff. I der V des EDI vom 19. Okt. 2017, in Kraft seit 15. Nov 2017 (AS 2017 5671).
+[^27]: Fassung gemäss Ziff. I der V des EDI vom 19. Okt. 2017, in Kraft seit 15. Nov 2017 (AS 2017 5671).
+[^28]: Fassung gemäss Ziff. I der V des EDI vom 19. Okt. 2017, in Kraft seit 15. Nov 2017 (AS 2017 5671).
+[^29]: AS 2010 5073; 2017 5671
