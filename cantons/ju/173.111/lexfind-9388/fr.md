@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.111"
 title: "Ordonnance sur le personnel de l'Etat"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234675/fr"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/239348/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9388"
 format: "pdf"
 ---
@@ -1406,101 +1406,10 @@ Art. 90
 Sur proposition du Service des ressources humaines, le
 Gouvernement fixe la participation des employés au financement de
 l’assurance pour perte de gain, pour l'année civile à venir.
-SECTION 2 : Programme d'allégement lié à l'âge
-
-Principe
-
-Art. 91 1 Les employés de l'Etat peuvent bénéficier d'une baisse progressive
-volontaire du temps de travail précédant leur mise à la retraite, aux conditions
-et selon les modalités de la présente section.
-2
-
-Pour des motifs dûment justifiés relatifs à la bonne marche de
-l’administration, le Gouvernement peut refuser, dans des cas particuliers,
-qu’un employé bénéficie du programme d’allégement lié à l’âge.
-Conditions
-
-Art. 9217) 1 Pour bénéficier du programme d'allégement lié à l'âge, l'intéressé
-doit avoir été au service de l'Etat durant au moins 10 années ininterrompues
-et être engagé sur la base d'un contrat de durée indéterminée, à un taux
-minimum de 70 %.
-2 La baisse progressive du temps de travail peut intervenir au plus tôt cinq ans
-
-avant la prise complète de la retraite, anticipée ou non, mais pas avant l'âge
-de 58 ans. L'intéressé s'engage à prendre sa retraite complète à l'issue du
-programme.
-3 Les membres de la police cantonale sont exclus du programme.
-
-25
-
-173.111
-
-Modalités
-
-Art. 9317) 1 La baisse progressive du temps de travail consiste en une
-réduction du taux d'occupation de l'intéressé en deux paliers au minimum,
-chacun d'au moins 10 %.
-2 Le taux d'activité résiduel est d'au minimum 50 %.
-3 Le taux d'occupation choisi par l'intéressé est valable au minimum pour une
-
-année complète à compter de son entrée en vigueur; il est valable pour une
-année scolaire au minimum pour les enseignants.
-3bis Pour les enseignants, la réduction du taux d'occupation ne peut intervenir
-
-qu'au début d'un semestre scolaire.25)
-4 Le Gouvernement statue sur l'admission de l'intéressé dans le programme
-
-d'allégement lié à l'âge et sur les paliers. Au surplus, une convention est
-passée entre l'intéressé et le Service des ressources humaines pour en
-préciser les modalités.
-Délai d'annonce
-
-Art. 94 1 L'intéressé doit annoncer son intention de bénéficier de la baisse
-progressive de son temps de travail au moins six mois à l'avance. Le chef du
-département concerné peut accepter un délai plus court.
-2 L'intéressé communique simultanément le plan de réduction choisi pour la
-
-totalité de la période.
-3
-
-Ce choix est en principe irrévocable. Le Gouvernement statue sur les
-conditions d'annulation de l'aménagement.
-Incidences
-financières
-
-Art. 9517) 1 Le traitement du bénéficiaire est réduit en fonction de la baisse de
-son temps de travail, conformément aux alinéas 2 et 3.
-2 L’Etat prend en charge la moitié de la réduction du traitement lorsque le
-
-salaire du bénéficiaire, ramené à celui d’un emploi à plein temps, ne dépasse
-pas un traitement mensuel brut maximal de 8 000 francs. Lorsque le
-traitement du bénéficiaire, ramené à celui d’un emploi à plein temps, excède
-ce montant, la prise en charge par l’Etat correspond à celle applicable pour un
-traitement mensuel brut de 8 000 francs.
-
-26
-
-173.111
-
-3
-
-En dérogation à l'alinéa précédent et pour les employés exerçant une
-profession pénible, l'Etat prend en charge 60 % de la réduction du traitement
-lorsque le salaire du bénéficiaire, ramené à celui d'un emploi à plein temps,
-ne dépasse pas un traitement mensuel brut maximal de 8 000 francs. Lorsque
-le traitement du bénéficiaire, ramené à celui d’un emploi à plein temps,
-excède ce montant, la prise en charge par l’Etat correspond à celle applicable
-pour un traitement mensuel brut de 8 000 francs. Par profession pénible, on
-entend une fonction qui obtient, dans le système d'évaluation des fonctions
-EVALUATION.JU, un total supérieur ou égal à 75 points au niveau des
-charges du domaine physique (critère P3).
-4 Au surplus, l'Etat et l'employé versent, à titre de rachat et conformément aux
-
-pourcentages prévus dans la loi du 2 octobre 2013 sur la Caisse de pensions
-de la République et Canton du Jura3), la cotisation épargne sur la différence
-entre le traitement initial et le traitement effectif comprenant la part de l'Etat
-prévue aux alinéas 2 et 3.
+SECTION 2 : 35)
+Art. 91 à 9535)
 SECTION 3 : Vacances
+
 Vacances pour le Art. 96 1 Les employés de l'administration cantonale et les magistrats ont
 personnel de
 droit à 20 jours ouvrables de vacances par an.
@@ -1522,6 +1431,9 @@ vacances
 Art. 97 Les vacances sont fixées en principe au début de l'année d'entente
 entre le supérieur hiérarchique et l'intéressé, de telle sorte que le bon
 fonctionnement du service soit assuré.
+25
+
+173.111
 
 c) Modalités,
 fractionnement
@@ -1532,11 +1444,6 @@ consécutive durant l'année.
 2 Le solde des vacances peut être fractionné, à raison de journées entières ou
 
 de demi-journées.
-
-27
-
-173.111
-
 d) Réduction du
 droit aux
 vacances
@@ -1585,11 +1492,11 @@ conformément à un échéancier annuel.23)
 3 La participation aux séances relatives à l'organisation de la rentrée scolaire
 
 est requise uniquement sur le lieu d'enseignement principal.
-4 Les cas de rigueur demeurent réservés.
-
-28
+26
 
 173.111
+
+4 Les cas de rigueur demeurent réservés.
 
 SECTION 4 : Congés
 Congés
@@ -1632,6 +1539,11 @@ l'accouchement.
 
 Le congé est payé, au prorata du taux d'occupation. Les indemnités de
 l'assurance pour perte de gain sont acquises à l'Etat.
+
+27
+
+173.111
+
 Congé
 d'allaitement
 
@@ -1639,10 +1551,6 @@ Art. 104 1 L'employée qui allaite son enfant au terme du congé de maternité
 peut bénéficier d'un congé d'allaitement payé d'une durée de 4 semaines. Elle
 fournit au Service des ressources humaines un certificat médical attestant
 l'allaitement à la fin du congé de maternité.
-29
-
-173.111
-
 2 Dès la fin du congé d'allaitement, l'employée peut bénéficier d'une heure de
 
 congé payé pour l'allaitement par jour complet de travail, au plus tard jusqu'à
@@ -1683,6 +1591,11 @@ semaines de congés est possible entre eux.
 
 L'adoption des enfants du conjoint, de même que l'adoption d'un enfant
 placé, ne donne pas droit à un congé d'adoption.
+
+28
+
+173.111
+
 SECTION 5 : Jours fériés
 Jours fériés et
 ponts
@@ -1692,11 +1605,6 @@ fériés officiels et le repos dominical5).
 2 Chaque année, le Service des ressources humaines établit l'horaire annuel
 
 en mentionnant les jours fériés et les ponts.
-
-30
-
-173.111
-
 SECTION 6 : Exercice d'une charge publique
 Exercice d'une
 charge publique
@@ -1741,6 +1649,11 @@ a) l'indépendance de l'employé en serait compromise;
 b) l'employé se verrait confronté à des conflits d'intérêts;
 c) la crédibilité de l'employé ou de l'administration en serait atteinte;
 d) la pleine capacité de travail de l'employé ne serait plus assurée.
+
+29
+
+173.111
+
 3 Sont réservées les dispositions en matière d'incompatibilités.
 
 d) Demande de
@@ -1753,11 +1666,6 @@ ressources humaines, au moyen d'une formule établie par ce dernier.
 
 Service des ressources humaines statue, sous réserve de recours au
 département auquel il est rattaché.
-
-31
-
-173.111
-
 e) Utilisation du
 congé
 
@@ -1802,10 +1710,14 @@ possibilités suivantes, avec l'accord du Gouvernement :
 a) des congés non payés;
 b) une réduction temporaire de son taux d'activité, avec une diminution de
 salaire correspondante;
+
+30
+
+173.111
+
 c) l'autorisation d'exercer sa charge en partie sur son temps de travail,
 moyennant une restitution adéquate à l'Etat de la rémunération perçue
 pour ladite charge.
-
 h) Information
 relative à
 l'absence
@@ -1819,11 +1731,6 @@ fédérales
 
 Art. 116 1 L’employé élu à l'Assemblée fédérale bénéficie des congés payés
 nécessaires aux séances plénières du Conseil auquel il appartient.
-
-32
-
-173.111
-
 2 Pour les autres activités liées à cette charge, l'article 114 s'applique.
 
 SECTION 7 : Congés non payés
@@ -1862,6 +1769,11 @@ Principe
 Art. 120 1 Tout comportement qui va à l'encontre de la volonté d'une
 personne et qui est de nature à porter atteinte à sa dignité, à son intégrité
 physique ou psychique ou qui l’empêche d’exercer sa fonction est interdit.
+
+31
+
+173.111
+
 2
 
 Sont notamment interdits le harcèlement sexuel et le harcèlement
@@ -1876,11 +1788,6 @@ l'appartenance ou l’orientation sexuelle, qui porte atteinte à la dignité de
 personne sur son lieu de travail, en particulier le fait de proférer des menaces,
 de promettre des avantages ou d'exercer des pressions de toute nature sur
 une personne en vue d'obtenir des faveurs de nature sexuelle.
-
-33
-
-173.111
-
 2
 
 Est considérée comme harcèlement psychologique toute attitude abusive
@@ -1924,6 +1831,11 @@ membre.
 
 médiation en vue de poursuivre la relation de travail dans un esprit de respect
 durable et mutuel.
+
+32
+
+173.111
+
 Issue de la
 procédure de
 médiation
@@ -1936,11 +1848,6 @@ dernières.
 
 au procès-verbal. Les intéressés conviennent s'il y a lieu d'informer le
 supérieur hiérarchique et de quelle manière.
-
-34
-
-173.111
-
 3 …27)
 
 Relations entre
@@ -1971,9 +1878,9 @@ Non-ingérence
 Art. 128 1 Les membres du groupe de confiance s'abstiennent d'intervenir si
 une procédure impliquant la personne plaignante est en cours auprès du
 supérieur hiérarchique ou du Service des ressources humaines.
-2 Lorsque la bonne marche de l'administration ou de l'école ne risque
+2 Lorsque la bonne marche de l'administration ou de l'école ne
 
-pas
+risque pas
 d'être compromise, l'autorité compétente s'abstient d'intervenir par l'ouverture
 d'une procédure tant et aussi longtemps qu'une procédure de médiation est
 en cours.26)
@@ -1985,17 +1892,16 @@ l'encontre de l'employé responsable.
 2 Des faits de harcèlement avérés peuvent, selon leur fréquence, leur durée
 
 ou leur gravité, constituer un motif justifié de licenciement.
+33
+
+173.111
+
 3 Les résultats de la procédure, de même que les éventuelles mesures prises,
 
 sont portés à la connaissance de la personne plaignante.
 4 Demeurent réservées les procédures judiciaires engagées par la personne
 
 plaignante contre la personne mise en cause.
-
-35
-
-173.111
-
 Dénonciation
 calomnieuse
 
@@ -2041,16 +1947,16 @@ clarifier les problèmes particuliers liés aux administrés, aux élèves, aux
 parents d'élèves et aux autorités, de prendre de la distance et de trouver des
 solutions face aux difficultés quotidiennes (organisation, tensions,
 découragement, lassitude, etc.).
+
+34
+
+173.111
+
 3 Le Service des ressources humaines, sur requête spécifique ou collective
 
 d'un service, peut mettre en place des mesures telles que la supervision
 permettant à l'employé d'avoir un soutien professionnel et psychologique sur
 le long terme.
-
-36
-
-173.111
-
 SECTION 9 : Protection de la santé
 Interdiction
 générale de
@@ -2093,15 +1999,15 @@ des élèves et des étudiants.
 
 prescriptions sur l'hygiène, la protection de la santé et la prévention des
 accidents et maladies professionnels.
+
+35
+
+173.111
+
 6 Ils doivent, en particulier, utiliser les équipements individuels de protection et
 
 employer correctement les dispositifs de sécurité et s'abstenir de les enlever
 ou de les modifier sans autorisation du supérieur hiérarchique.
-
-37
-
-173.111
-
 7 Ils ont l'obligation de signaler immédiatement au supérieur hiérarchique les
 
 anomalies et les défauts compromettant l'hygiène, la protection de la santé et
@@ -2148,14 +2054,14 @@ Procédure
 Art. 138 1 L'employé qui entend participer à un cours sollicite l'autorisation
 préalable de son supérieur hiérarchique, au moyen de la formule établie par le
 Service des ressources humaines, et transmet la demande à ce dernier.
-2 Les chefs d'unité administrative et les magistrats requièrent le préavis du
 
-chef du département auquel ils sont rattachés.
-
-38
+36
 
 173.111
 
+2 Les chefs d'unité administrative et les magistrats requièrent le préavis du
+
+chef du département auquel ils sont rattachés.
 3
 
 Le Service des ressources humaines statue sur les demandes pour
@@ -2210,13 +2116,13 @@ l'Etat :
 a) les finances de cours;
 b) les taxes d'examen;
 c) les frais de déplacement, de repas et d'hébergement.
-2 Les taxes d’examen sont prises en charge selon les mêmes modalités que
-
-les finances de cours.
-39
+37
 
 173.111
 
+2 Les taxes d’examen sont prises en charge selon les mêmes modalités que
+
+les finances de cours.
 3
 
 S'ils sont pris en charge, les frais de déplacement, de repas et
@@ -2275,6 +2181,11 @@ l’employeur proportionnellement à la durée de travail non effectuée.
 
 L'employé qui interrompt son perfectionnement professionnel sans juste
 motif est tenu au remboursement des frais engagés par l’employeur.
+
+38
+
+173.111
+
 4
 
 L'autorité au sens de l'article 138, alinéa 3, peut renoncer totalement ou
@@ -2282,11 +2193,6 @@ partiellement au remboursement, lorsque le perfectionnement professionnel
 ou l’activité professionnelle doit être interrompu pour des raisons impératives
 (notamment un changement fondamental dans l’organisation familiale, une
 maladie, un accident, une invalidité, un échec).
-
-40
-
-173.111
-
 5
 
 La décision par laquelle le perfectionnement professionnel est autorisé
@@ -2326,24 +2232,44 @@ appelés à consacrer une partie des vacances scolaires à leur formation.
 2 Les cours de formation continue à caractère non obligatoire se déroulent en
 
 dehors du temps scolaire.
+
+39
+
+173.111
+
 Prise en charge
 des frais
+a) Pour les
+enseignants de
+la scolarité
+obligatoire
 
-Art. 148 1 Les cours de formation continue organisés par la Haute école
-pédagogique BEJUNE sont pris en charge dans le cadre du budget de
-formation continue de cette dernière.
+Art. 14837) 1 Les cours de formation continue pour les enseignants du niveau
+de la scolarité obligatoire sont organisés par la HEP-BEJUNE et pris en
+charge dans le cadre du budget de formation continue de cette dernière.
+
+b) Pour les
+enseignants de
+la scolarité
+postobligatoire
+
+Art. 148a38) 1 Les cours de formation continue pour les enseignants du
+niveau de la scolarité postobligatoire sont organisés par le Service de la
+formation postobligatoire et pris en charge dans le cadre du budget de
+formation continue de ce dernier.
+
 2
 
 Les enseignants peuvent solliciter auprès de la HEP-BEJUNE une
 subvention individuelle ou collective pour des projets de formation continue.
-La demande, visée par le directeur du cercle scolaire ou de la division, est
-confirmée par le Service de l'enseignement et le Service de la formation
-postobligatoire.23)
+La demande, visée par le directeur du cercle scolaire, est confirmée par le
+Service de l’enseignement.
 
-41
+2
 
-173.111
-
+Les enseignants peuvent solliciter auprès du Service de la formation
+postobligatoire une subvention individuelle ou collective pour des projets de
+formation continue. La demande est visée par le directeur de la division.
 Formation
 complémentaire
 
@@ -2373,6 +2299,11 @@ des sports statue sur les demandes pour lesquelles les coûts totaux excèdent
 ce montant. Les montants sont prélevés sur le budget de la formation
 continue du service concerné.
 3 Les dépenses prises en charge sont celles figurant à l'article 141, alinéa 1.
+
+40
+
+173.111
+
 4 Les articles 142 et 144 s'appliquent par analogie.
 5
 
@@ -2394,11 +2325,6 @@ Requête
 
 Art. 151 1 Les employés de l'administration cantonale adressent leur requête
 au Service des ressources humaines.
-
-42
-
-173.111
-
 2 Les enseignants adressent leur demande de certificat à la direction de leur
 
 cercle scolaire ou de la division du Service de la formation postobligatoire.
@@ -2424,6 +2350,10 @@ certificats de travail et les attestations des membres des directions des école
 ou des divisions du Service de la formation postobligatoire.23).
 4 La requête est traitée dans un délai de 15 jours dans la mesure du possible
 
+41
+
+173.111
+
 CHAPITRE VII : Mobilité interne et mutation
 Mobilité interne
 
@@ -2445,11 +2375,6 @@ Art. 154 1 En cas de mutation pour cause de suppression de poste, le dossier
 de candidature de l'employé concerné est automatiquement proposé, avec
 son accord, comme candidat à un poste ouvert pour lequel il satisfait aux
 exigences.
-
-43
-
-173.111
-
 2
 
 Si le nouveau poste est de niveau équivalent et que son attribution
@@ -2469,12 +2394,17 @@ les enseignants
 
 Art. 156 1 Lorsque l’organisation de l’enseignement l’exige, le Service de
 l'enseignement et le Service de la formation postobligatoire peuvent transférer
-leurs enseignants respectifs dans d'autres écoles ou lieux d'enseignement.23)
+leurs enseignants respectifs dans d'autres écoles ou lieux d'enseignement. 23)
 2
 
 L'enseignant ainsi que les commissions d'écoles et les directions de
 divisions concernées sont préalablement entendus.
 Art. 15718)
+
+42
+
+173.111
+
 CHAPITRE VIII : Cessation des rapports de service
 Résiliation d'un
 commun accord
@@ -2506,15 +2436,12 @@ Service de l'informatique, prend toutes les mesures utiles, notamment en ce
 qui concerne :
 a) l'accès à la messagerie informatique de l'intéressé ou à tout autre outil
 professionnel, le blocage ou la déviation de ces derniers;
-
-44
-
-173.111
 b) l'accès téléphonique de l'intéressé, le blocage ou la déviation de cet
 accès;
 c) la restitution des clés par l'intéressé;
 d) les modalités de libération du poste de travail et de la récupération des
 affaires personnelles par l'intéressé.
+
 Entretien de
 départ
 
@@ -2530,6 +2457,11 @@ cercle scolaire ou de la division concernée, pour les enseignants. 23)
 3 L'entretien porte notamment sur les conditions de travail générales au sein
 
 de l'unité administrative ou de l'école concernée.
+
+43
+
+173.111
+
 4 Sur la base de l'entretien, l'autorité compétente détermine si des mesures
 
 doivent être prises, notamment
@@ -2571,10 +2503,6 @@ L'indemnité de suppléance est fixée par le Service des ressources
 humaines. Elle correspond à la différence, calculée sur la base de l'annuité 5,
 entre la classe de traitement du suppléant et la classe de traitement de la
 personne remplacée. L'indemnité est versée trimestriellement.
-45
-
-173.111
-
 CHAPITRE IX : Application de la loi
 SECTION 1 : Autorité de conciliation
 Président
@@ -2595,6 +2523,11 @@ Art. 164 1 Le président de l'autorité de conciliation est rétribué selon les
 mêmes modalités que les juges suppléants du Tribunal cantonal,
 conformément au décret concernant les indemnités journalières et de
 déplacement dans l'administration de la justice et des tribunaux7).
+
+44
+
+173.111
+
 2 Les membres de l'autorité de conciliation qui ne sont pas employés de l'Etat
 
 sont rétribués selon les mêmes modalités que les assesseurs, conformément
@@ -2626,11 +2559,6 @@ exécutoire et ne peut plus être contestée ultérieurement.
 
 être adressée à l'autorité de conciliation tant que la prétention n'est pas
 prescrite.
-
-46
-
-173.111
-
 4 La procédure d'opposition est exclue.
 
 Composition de
@@ -2656,6 +2584,10 @@ applicable
 
 Art. 169 Le Code de procédure administrative8) s'applique à la procédure
 devant l'autorité de conciliation.
+
+45
+
+173.111
 
 Relation avec la
 procédure de
@@ -2685,11 +2617,6 @@ législation soient appliquées de manière uniforme.
 
 Il organise des rencontres régulières afin de faciliter la coordination des
 activités en matière de ressources humaines et de politique du personnel.
-
-47
-
-173.111
-
 Correspondants
 RH
 
@@ -2711,8 +2638,12 @@ c) apporter des conseils en matière de ressources humaines;
 d) fournir les informations utiles en matière de ressources humaines;
 e) proposer toutes mesures pour prévenir et résoudre les conflits;
 f) informer et soutenir les employés au sein de leurs unités.
-SECTION 3 : Abus ou violation de la loi
 
+46
+
+173.111
+
+SECTION 3 : Abus ou violation de la loi
 Suspicions
 d'abus ou de
 violation de la
@@ -2739,11 +2670,6 @@ mois de décembre, une contribution facultative annuelle de 25 francs pour les
 employés en fonction à ce moment-là qui exercent une activité à plus de
 50 %. Ce montant est reversé à la coordination des syndicats de la fonction
 publique.
-
-48
-
-173.111
-
 2 L'employé qui entend refuser de verser la contribution remplit une formule
 
 établie par le Service des ressources humaines, au plus tard jusqu'à la fin du
@@ -2755,62 +2681,31 @@ CHAPITRE XI : Dispositions transitoires et finales
 Programmes
 d'allégement
 liés à l'âge
+a) Conventions
+conclues avant le
+1er août 2023
 
-Art. 17717) A la demande des bénéficiaires, les programmes d'allégement liés
-à l'âge en vigueur avant le 1er août 2016 peuvent être revus en application
-des nouvelles dispositions.
+Art. 17736) 1 Pour les employés admis dans le programmes d'allégement lié à
+l'âge avant le 1er août 2023, les conventions conclues avec le Service des
+ressources humaines demeurent applicables jusqu'à la cessation des rapports
+de service.
+2 Les conventions ne peuvent pas être modifiées.
 
-Utilisation du
-compte épargnetemps
-a) Principe
-
-Art. 177a20) 1 Le compte épargne-temps constitué avant l'entrée en vigueur
-de la présente disposition peut être utilisé comme il suit :
-a) par la prise de congés;
-b) par conversion en espèces.
-2 Le compte épargne-temps est supprimé le 31 juillet 2022. A cette date, le
-
-solde éventuel du compte épargne-temps est converti en espèces et est versé
-à l'employé, conformément à l'article 177c, alinéa 2. Il en va de même
-lorsqu'un employé quitte l'administration ou qu'il est muté.
-b) Par la prise de
-congés
-
-Art. 177b20) 1 Jusqu’à épuisement du compte épargne-temps, l’équivalent
-d’une semaine de congé est prélevé automatiquement le 1er août de chaque
-année pour être transféré sur le compte des heures variables de l’employé, la
-première fois le 1er août 2016. Les congés y relatifs doivent être pris jusqu’au
-31 juillet de l’année suivante. L’article 61, alinéas 1 et 3, est applicable en cas
-de solde positif à cette date.
-2 Au surplus, l’employé peut demander au chef de l’unité administrative, au
-
-moins trois mois à l’avance, l’autorisation de prélever des congés sur son
-compte épargne-temps à raison d’une ou de plusieurs semaines entières, qui
-peuvent être cumulées avec des vacances ordinaires. Le chef de l’unité
-administrative peut accepter une requête formulée dans un délai plus court.
-c) En espèces
-
-Art. 177c20) 1 A la demande de l’employé, le compte épargne-temps peut
-être, en tout ou en partie, compensé en espèces.
-
-49
+47
 
 173.111
 
-2
+b) Demandes
+déposées avant
+le 1er août 2023
 
-La compensation en espèces est calculée en prenant la moyenne des
-salaires de l’employé qui ont été affectés au compte épargne-temps. Lorsque
-le compte épargne-temps a été alimenté par l’affectation d’une gratification, la
-valeur de cette gratification est calculée selon sa valeur en espèces au sens
-de l’article 17, alinéa 2, du décret sur les traitements du personnel de l’Etat21);
-elle est payée en priorité.
-d) Remplacement
+Art. 177a36) 1 Les demandes d'admission dans le programmes d'allégement
+lié à l'âge déposées avant le 1er août 2023 en vue d'une entrée en vigueur au
+plus tard le 1er février 2024 sont traitées conformément aux dispositions en
+vigueur jusqu'au 31 juillet 2023.
+2 Les conventions conclues ne peuvent pas être modifiées.
 
-Art. 177d20) Un congé prélevé sur le compte épargne-temps ne peut donner
-lieu au remplacement du bénéficiaire que si la durée du congé est supérieure
-à un mois.
-
+Art. 177b à 177d35)
 Formations en
 emploi
 obligatoires des
@@ -2849,7 +2744,7 @@ Abrogé
 Article 204
 Abrogé
 
-50
+48
 
 173.111
 
@@ -2891,7 +2786,7 @@ Abrogés
 Article 26
 …11)
 
-51
+49
 
 173.111
 
@@ -2941,7 +2836,7 @@ personnel de l’Etat;
 l'ordonnance du 1er février 1994 sur les mutations d’agents de
 l’administration jurassienne;
 
-52
+50
 
 173.111
 7. les directives du 26 août 2008 concernant l'octroi de congés
@@ -2991,7 +2886,7 @@ RSJU 555.1
 RSJU 173.461.111
 RSJU 186.1
 
-53
+51
 
 173.111
 
@@ -3011,7 +2906,7 @@ personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
 du personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
 15) Abrogé par l'article 14 de l'ordonnance du 2 décembre 2014 sur les traitements du
 personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
-16) Nouvelle teneur selon le ch. I de l'ordonnance du 1er décembre 2015, en vigueur depuis le
+16) Nouvelle teneur selon le ch. I de l'ordonnance du 1 er décembre 2015, en vigueur depuis le
 1er janvier 2016
 17) Nouvelle teneur selon le ch. I de l'ordonnance du 21 juin 2016, en vigueur depuis le
 1er août 2016
@@ -3026,7 +2921,7 @@ le 15 juillet 2019
 15 juillet 2019
 24) Introduit par le ch. I de l'ordonnance du 18 juin 2019, en vigueur depuis le 15 juillet 2019
 25) Introduit par le ch. I de l'ordonnance du 2 juillet 2019, en vigueur depuis le 1er août 2019
-26) Nouvelle teneur selon le ch. I de l'ordonnance du 4 mai 2021, en vigueur depuis le 1 er juin
+26) Nouvelle teneur selon le ch. I de l'ordonnance du 4 mai 2021, en vigueur depuis le 1er juin
 2021
 27) Abrogé par le ch. I de l'ordonnance du 4 mai 2021, en vigueur depuis le 1 er juin 2021
 28) Nouvelle teneur selon le ch. I de l'ordonnance du 10 mai 2022, en vigueur depuis le
@@ -3041,6 +2936,14 @@ le 15 juillet 2019
 33) Nouvelle teneur selon le ch. I de l'ordonnance du 29 août 2023, en vigueur depuis le
 1er janvier 2024
 34) Introduit par le ch. I de l'ordonnance du 29 août 2023, en vigueur depuis le 1er janvier 2024
+35) Abrogé(e)(s) par le ch. I de l'ordonnance du 13 février 2024, en vigueur depuis le 1er avril
+2024
+36) Nouvelle teneur le ch. I de l'ordonnance du 13 février 2024, en vigueur depuis le 1er avril
+2024
+37) Nouvelle teneur le ch. I de l'ordonnance du 26 mars 2024, en vigueur depuis le 1 er janvier
+2024
+38) Introduit par le ch. I de l'ordonnance du 26 mars 2024, en vigueur depuis le 1 er janvier
+2024
 9)
 
-54
+52
