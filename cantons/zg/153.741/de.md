@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.741"
 title: "Verfügung über die Delegation von Zuständigkeiten der Baudirektion in den nachfolgend definierten Bereichen: Natur- und Heimatschutz an das Amt für Raum und Verkehr; Baurecht an das Amt für Raum und Verkehr bzw. an alle Ämter der Baudirektion; Wasserrecht, Gewässerschutz, Kehrichtbeseitigung, Schutz des ökologischen Gleichgewichts, Energiebeiträge an das Amt für Umwelt; Bewilligungen zur Personenbeförderung und zur Abgabe von Stellungnahmen zu Konzessionsgesuchen des Bundesamts für Verkehr an das Amt für Raum und Verkehr"
 lang: "de"
-version: "2022-04-02"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.741/versions/2326/show_as_json"
+version: "2024-04-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.741/versions/2546/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20099"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verfügung über die Delegation von Zuständigkeiten der Baudirektion in den nac
 
 (Delegationsverfügung der Baudirektion)
 
-Vom 12. Mai 2003 (Stand 2. April 2022)
+Vom 12. Mai 2003 (Stand 1. April 2024)
 
 Die Baudirektion des Kantons Zug,
 
@@ -45,7 +45,7 @@ verfügt:
 
 <sup>1</sup> Die Befugnisse der Baudirektion im Submissionsrecht werden wie folgt delegiert: \*
 
-- a) \* Das Amt, das die Vergabe vorbereitet, bestimmt die Verfahrensart (§ 41 Abs. 1 Bst. c der Submissionsverordnung vom 20. September 2005, SubV[^6]). Im Rahmen der Anweisungsberechtigung können die Abteilungen und Mitarbeitenden die Verfahrensart selber bestimmen.
+- a) \* Das Amt, das die Vergabe vorbereitet, bestimmt die Verfahrensart (§ 6 Abs. 1 Bst. c der Submissionsverordnung vom 20. Februar 2024, SubV[^6]). Im Rahmen der Anweisungsberechtigung können die Abteilungen und Mitarbeitenden die Verfahrensart selber bestimmen.
 - b) \* Die Zuschlagskompetenzen der Ämter, Abteilungen und Mitarbeitenden ergeben sich aus der Anweisungsberechtigung.
 
 <sup>2</sup> Die Befugnis der Baudirektion zur Kreditfreigabe, zur Einholung von verwaltungsexternen Gutachten und zur Verabschiedung der Schlussabrechnung wird im Rahmen der Anweisungsberechtigung an die Amtsleitung bzw. die stellvertretende Amtsleitung delegiert, welche das Projekt führt. \*
@@ -71,7 +71,8 @@ verfügt:
 - b) \* Verfügung betreffend Rückerstattung von Kosten für die notwendigen Untersuchungsmassnahmen gemäss Art. 32d Abs. 5 USG;
 - c) \* Verfügung betreffend Sicherstellung der Kostendeckung nach Art. 32d<sup>bis</sup> Abs. 1 und 2 USG;
 - d) \* Bewilligung zur Veräusserung oder Teilung eines im Kataster der belasteten Standorte (KbS) eingetragenen Grundstücks gemäss Art. 32d<sup>bis</sup> Abs. 3 USG;
-- e) \* Verfügung betreffend Auszahlung von Förderbeiträgen im Rahmen des Gebäudeprogramms bis zu 1500 Franken.
+- e) \* Verfügung betreffend Auszahlung von Förderbeiträgen im Rahmen des Gebäudeprogramms bis zu 1500 Franken;
+- f) \* Verfügungen betreffend Ausfallkosten nach Art. 32d Abs. 3 USG.
 
 ###### Ziff. 6b \*
 
@@ -141,6 +142,9 @@ GS 27, 751
 | 29.03.2022 | 02.04.2022 | Ziff. 6a Abs. 1, d) | eingefügt | GS 2022/017 |
 | 29.03.2022 | 02.04.2022 | Ziff. 6a Abs. 1, e) | eingefügt | GS 2022/017 |
 | 29.03.2022 | 02.04.2022 | Ziff. 6b Abs. 1 | geändert | GS 2022/017 |
+| 26.03.2024 | 01.04.2024 | Ziff. 3 Abs. 1, a) | geändert | GS 2024/022 |
+| 26.03.2024 | 01.04.2024 | Ziff. 6a Abs. 1, e) | geändert | GS 2024/022 |
+| 26.03.2024 | 01.04.2024 | Ziff. 6a Abs. 1, f) | eingefügt | GS 2024/022 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -166,6 +170,7 @@ GS 27, 751
 | Ziff. 3 Abs. 1 | 12.03.2012 | 01.04.2012 | geändert | GS 31, 423 |
 | Ziff. 3 Abs. 1, a) | 12.03.2012 | 01.04.2012 | eingefügt | GS 31, 423 |
 | Ziff. 3 Abs. 1, a) | 17.12.2014 | 01.01.2015 | geändert | GS 2014/071 |
+| Ziff. 3 Abs. 1, a) | 26.03.2024 | 01.04.2024 | geändert | GS 2024/022 |
 | Ziff. 3 Abs. 1, b) | 12.03.2012 | 01.04.2012 | eingefügt | GS 31, 423 |
 | Ziff. 3 Abs. 1, b) | 17.12.2014 | 01.01.2015 | geändert | GS 2014/071 |
 | Ziff. 3 Abs. 2 | 17.12.2014 | 01.01.2015 | eingefügt | GS 2014/071 |
@@ -191,6 +196,8 @@ GS 27, 751
 | Ziff. 6a Abs. 1, c) | 29.03.2022 | 02.04.2022 | eingefügt | GS 2022/017 |
 | Ziff. 6a Abs. 1, d) | 29.03.2022 | 02.04.2022 | eingefügt | GS 2022/017 |
 | Ziff. 6a Abs. 1, e) | 29.03.2022 | 02.04.2022 | eingefügt | GS 2022/017 |
+| Ziff. 6a Abs. 1, e) | 26.03.2024 | 01.04.2024 | geändert | GS 2024/022 |
+| Ziff. 6a Abs. 1, f) | 26.03.2024 | 01.04.2024 | eingefügt | GS 2024/022 |
 | Ziff. 6b | 22.11.2018 | 01.01.2019 | eingefügt | GS 2018/041 |
 | Ziff. 6b Abs. 1 | 29.03.2022 | 02.04.2022 | geändert | GS 2022/017 |
 
