@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/429"
 title: "Ordinanza della SEFRI del 6 luglio 2023 sulla formazione professionale di base Professionista del cavallo con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/429/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2023-429-20240101-it-xml-3.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/429/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2023-429-20240401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,14 +12,14 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Professionista del cavallo <br>con attestato federale di capacità (AFC)
 
-del 6 luglio 2023 (Stato 1° gennaio 2024)
+del 6 luglio 2023 (Stato 1° aprile 2024)
 
 | 18122 | Professionista del cavallo AFC Pferdefachfrau EFZ / Pferdefachmann EFZ Professionnelle du cheval CFC / Professionnel du cheval CFC |
 |---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] <br>sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] <br>sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] <br>sulla formazione professionale (OFPr);<br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] <br>sulla protezione dei giovani lavoratori (OLL 5),
 
 ordina:
 
@@ -132,7 +132,7 @@ Nei campi di competenze operative di cui al capoverso 1 lettere c e d le compete
 
 <sup>3</sup> Gli aspetti specifici della professione inerenti allo sviluppo sostenibile sono trasmessi in tutti i luoghi di formazione.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate nell’allegato 2 del piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^5] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate nell’allegato 2 del piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo; tali precauzioni particolari sono fissate nell’allegato 2 del piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -159,7 +159,7 @@ La formazione professionale pratica in azienda comprende in media 4,5 giornate a
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -187,7 +187,7 @@ La formazione professionale pratica in azienda comprende in media 4,5 giornate a
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^5] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -259,7 +259,7 @@ La scuola professionale documenta le prestazioni della persona in formazione nei
 - c.
   al di fuori di un ciclo di formazione regolamentato, se la persona adempie le condizioni seguenti:
   - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr,
-  - 2.[^6] ha svolto almeno tre anni di tale esperienza nel campo del professionista del cavallo AFC, e
+  - 2.[^8] ha svolto almeno tre anni di tale esperienza nel campo del professionista del cavallo AFC, e
   - 3. rende verosimile il possesso dei requisiti per la procedura di qualificazione.
 
 ###### Art. 16 Oggetto
@@ -296,7 +296,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 1 | Cura dei cavalli e manutenzione dell’infrastruttura Addestramento dei cavalli | 60 min. | 65 % |
 | 2 | Preparazione e lavori di rientro dei cavalli e del materiale Servizi | 30 min. | 35 % |
 
-- c. cultura generale: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. cultura generale: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -396,7 +396,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 23 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 4 novembre 2013[^8] sulla formazione professionale di base Professionista del cavallo con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 4 novembre 2013[^10] sulla formazione professionale di base Professionista del cavallo con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 24 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -412,9 +412,11 @@ La presente ordinanza entra in vigore il 1° gennaio 2024.
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: Il piano del 6 lug. 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^6]: Correzione del 16 nov. 2023 (RU 2023 653).
-[^7]: RS 412.101.241
-[^8]: [RU 2013 5385; 2016 5119; 2017 7331 n. I 53 II 53 V 3]
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
+[^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^6]: RS 412.101.241
+[^7]: Il piano del 6 lug. 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^8]: Correzione del 16 nov. 2023 (RU 2023 653).
+[^9]: RS 412.101.241
+[^10]: [RU 2013 5385; 2016 5119; 2017 7331 n. I 53 II 53 V 3]
