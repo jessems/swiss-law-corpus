@@ -3,16 +3,16 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/455"
 title: "Ordonnance du SEFRI du 9 juillet 2021 sur la formation professionnelle initiale dans le champ professionnel «création de bijoux et d’objets» avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/455/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-455-20220101-fr-xml-3.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/455/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2021-455-20240401-fr-xml-3.xml"
 format: "akn"
 ---
 
 412.101.221.08
 
-Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>dans le champ professionnel «création de bijoux et d’objets» avec certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>dans le champ professionnel «création de bijoux <br>et d’objets» avec certificat fédéral de capacité (CFC)
 
-du 9 juillet 2021 (État le 1<sup>er</sup> janvier 2022)
+du 9 juillet 2021 (État le 1<sup>er</sup> avril 2024)
 
 | 50007 | Bijoutière-joaillière CFC / Bijoutier-joaillier CFC Goldschmiedin EFZ / Goldschmied EFZ Orafa AFC / Orafo AFC |
 |---|---|
@@ -21,7 +21,7 @@ du 9 juillet 2021 (État le 1<sup>er</sup> janvier 2022)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2],<br>vu l’art. 4*a*, al. 1[^3], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
 arrête:
 
@@ -136,7 +136,7 @@ Les personnes en formation doivent obligatoirement acquérir les compétences op
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, dans tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^5], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -166,7 +166,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -226,7 +226,7 @@ Les cours interentreprises comprennent, selon la profession, le nombre ci-après
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^5] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^7] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -249,22 +249,22 @@ Le plan de formation:
 Les personnes ci-après remplissent les exigences posées aux formateurs:
 
 - a. les titulaires d’un CFC de la profession correspondante dans le champ professionnel «création de bijoux et d’objets» justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent ou les titulaires d’un CFC d’une autre profession du même champ professionnel justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
-- b. les titulaires d’un CFC de bijoutier dans l’orientation correspondante selon l’ordonnance du SEFRI du 8 juillet 2009 sur la formation professionnelle initiale de bijoutière / bijoutier avec certificat fédéral de capacité (CFC)<sup>[^6]</sup> justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent ou les titulaires d’un CFC dans une autre orientation de la même profession justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
+- b. les titulaires d’un CFC de bijoutier dans l’orientation correspondante selon l’ordonnance du SEFRI du 8 juillet 2009 sur la formation professionnelle initiale de bijoutière / bijoutier avec certificat fédéral de capacité (CFC)<sup>[^8]</sup> justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent ou les titulaires d’un CFC dans une autre orientation de la même profession justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - c. les titulaires d’un CFC dans une profession apparentée justifiant des connaissances professionnelles requises propres au champ professionnel «création de bijoux et d’objets» de niveau CFC et d’au moins 4 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - d. les titulaires d’un titre correspondant de la formation professionnelle supérieure justifiant d’au moins 4 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - e. les titulaires d’un diplôme correspondant d’une haute école justifiant d’au moins 4 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent.
 
 ###### Art. 11 Nombre maximal de personnes en formation
 
-1 Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
+<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
-2 Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.
+<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.
 
-3 Sont réputés professionnels les titulaires d’un certificat fédéral de capacité ou d’une qualification équivalente dans le domaine de la personne en formation.
+<sup>3</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité ou d’une qualification équivalente dans le domaine de la personne en formation.
 
-4 Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.
+<sup>4</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.
 
-5 Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
+<sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
 # Section 7 Dossier de formation, rapport de formation et dossiers des prestations
 
@@ -332,7 +332,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3 | Domaine de compétences opérationnelles spécifique à la profession <br>(d, e ou f) | 45 % |
 | 4 | Entretien professionnel | 10 % |
 
-- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -350,15 +350,15 @@ La procédure de qualification avec examen final est réussie si les conditions 
 La note globale correspond à la moyenne, arrondie à la première décimale, des notes pondérées des domaines de qualification de l’examen final et de la note d’expérience pondérée; la pondération suivante s’applique:
 
 - a. travail pratique: 50 %;
-- c. culture générale: 20 %;
-- d. note d’expérience: 30 %.
+- b. culture générale: 20 %;
+- c. note d’expérience: 30 %.
 
 <sup>3</sup>
 
 La note d’expérience correspond à la moyenne, arrondie à la première décimale, des notes ci-après pondérées de la manière suivante:
 
-- b. enseignement des connaissances professionnelles: 50 %;
-- c. cours interentreprises: 50 %.
+- a. enseignement des connaissances professionnelles: 50 %;
+- b. cours interentreprises: 50 %.
 
 <sup>4</sup> La note de l’enseignement des connaissances professionnelles correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 8 notes semestrielles.
 
@@ -451,7 +451,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 8 juillet 2009 sur la formation professionnelle initiale de bijoutière / bijoutier avec certificat fédéral de capacité (CFC)[^8] est abrogée.
+L’ordonnance du SEFRI du 8 juillet 2009 sur la formation professionnelle initiale de bijoutière / bijoutier avec certificat fédéral de capacité (CFC)[^10] est abrogée.
 
 ###### Art. 26 Dispositions transitoires et première application de dispositions particulières
 
@@ -467,9 +467,11 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2022
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: Le plan de formation du 9 juillet 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^6]: RO 2009 4779, 2012 445, 2015 551, 2017 7331
-[^7]: RS 412.101.241
-[^8]: [RO 2009 4779; 2012 445; 2015 551; 2017 7331 ch. I 77 et II 77]
+[^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^4]: RS 822.115
+[^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^6]: RS 412.101.241
+[^7]: Le plan de formation du 9 juillet 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^8]: RO 2009 4779, 2012 445, 2015 551, 2017 7331
+[^9]: RS 412.101.241
+[^10]: [RO 2009 4779; 2012 445; 2015 551; 2017 7331 ch. I 77 et II 77]
