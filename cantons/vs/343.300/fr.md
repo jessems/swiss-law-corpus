@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "343.300"
 title: "Reglement über die Gewährung von Ausgangsbewilligungen für erwachsene und junge erwachsene Verurteilte"
 lang: "fr"
-version: "2014-04-04"
-source: "https://lex.vs.ch/api/fr/texts_of_law/343.300/versions/1520/show_as_json"
+version: "2024-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/343.300/versions/3383/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19405"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>concernant l'octroi d'autorisations de sortie aux personnes condamnées adultes et jeunes adultes[^1]
 
-du 31.10.2013 (état 04.04.2014)
+du 31.10.2013 (état 01.04.2024)
 
 La Conférence latine des autorités cantonales compétentes en matière d'exécution des peines et des mesures
 
@@ -61,11 +61,13 @@ décide:
 
 <sup>2</sup> Ces dispositions s'appliquent par analogie pour la semi-détention, le régime des courtes peines, le travail externe ainsi que pour l'exécution de mesures et l'exécution de la peine qui précède l'internement.
 
+<sup>3</sup> Pour les personnes détenues en exécution anticipée de peine ou de mesure, l’octroi d’une conduite, d’une permission ou d’un congé est de la compétence de la direction de la procédure. Celle-ci peut décider du principe de l'autorisation et la subordonner à la réalisation de conditions ou au respect de charges. Elle peut déléguer à l'autorité de placement la compétence d'exécution pour les différentes sorties, notamment en ce qui concerne le moment, la durée ainsi que les conditions et les charges. \*
+
 ###### Art. 2 Principes
 
 <sup>1</sup> L'autorisation de sortie ne doit enlever à la condamnation ni ses caractères de prévention, ni nuire à la sécurité ou mettre en danger la collectivité, en particulier pour les cas d'internement.
 
-<sup>2</sup> Pour les personnes détenues en exécution anticipée de peine ou de mesure, une conduite, une permission ou un congé peuvent être accordés. L'autorité judiciaire peut être appelée à donner son préavis.
+<sup>2</sup> … \*
 
 <sup>3</sup> La personne détenue placée en régime de travail externe peut bénéficier de congés selon le barème progressif prévu à l'article 11 alinéa 4 du présent règlement.
 
@@ -450,12 +452,16 @@ RCV BO/Abl. 51/2013
 |---|---|---|---|---|
 | 31.10.2013 | 01.01.2014 | Acte législatif | première version | BO/Abl. 51/2013 |
 | 03.04.2014 | 04.04.2014 | Art. 9 al. 2 | modifié | BO/Abl. 21/2014 |
+| 21.03.2024 | 01.04.2024 | Art. 1 al. 3 | introduit | RO/AGS 2024-109 |
+| 21.03.2024 | 01.04.2024 | Art. 2 al. 2 | abrogé | RO/AGS 2024-109 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 31.10.2013 | 01.01.2014 | première version | BO/Abl. 51/2013 |
+| Art. 1 al. 3 | 21.03.2024 | 01.04.2024 | introduit | RO/AGS 2024-109 |
+| Art. 2 al. 2 | 21.03.2024 | 01.04.2024 | abrogé | RO/AGS 2024-109 |
 | Art. 9 al. 2 | 03.04.2014 | 04.04.2014 | modifié | BO/Abl. 21/2014 |
 
 [^1]: Adopté par le canton du Valais le 20.11.2013. Entrée en vigueur le 01.01.2014.
