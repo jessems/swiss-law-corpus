@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "214.305"
 title: "Geoinformationsverordnung"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/229942/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/240981/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4798"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Geoinformationsverordnung
 
 Geoinformationsverordnung
 (KGeoIV)
-Vom 7. August 2012 (Stand 1. April 2023)
+Vom 7. August 2012 (Stand 1. April 2024)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Geoinformationsgesetz (KGeoIG) vom 16. November 2011 1),
 beschliesst:
@@ -58,7 +58,7 @@ verbindliche Festlegungen gemäss dieser Verordnung.
 
 Für den Beschluss über Anpassungen der Anhänge 1-3 ist die Vorsteherin oder der Vorsteher des
 Bau- und Verkehrsdepartements zuständig. Die GIS-Koordination (§ 26) kann als Fachgremium zu
-den Anpassungen Stellung nehmen. 2)
+den Anpassungen Stellung nehmen. *
 4
 
 § 3
@@ -68,7 +68,7 @@ Bezugsrahmen und Bezugssystem
 Der Lage- und Höhenbezug der Geobasisdaten richtet sich nach den für die Geobasisdaten des Bundesrechts geltenden Vorschriften und technischen Normen.
 2
 Der Lagebezug der amtlichen Vermessung richtet sich nach dem Lagebezugssystem CH1903+ mit
-dem Lagebezugsrahmen LV95. 3)
+dem Lagebezugsrahmen LV95. *
 1
 
 § 4
@@ -78,27 +78,22 @@ Geodatenmodelle
 Den Geobasisdaten und anderen Geodaten ist mindestens ein Geodatenmodell zugeordnet.
 Die zuständige Fachstelle bestimmt auf Grund des fachgesetzlichen Rahmens und der fachlichen Anforderungen ein Geodatenmodell. Sie legt darin die Struktur und den Detaillierungsgrad des Inhalts
 fest.
+3
+Das Geodatenmodell richtet sich nach den für die Geobasisdaten des Bundesrechts geltenden Vorschriften und technischen Normen.
 1
 2
 
 1)
-2)
-3)
 
 SG 214.300.
-Eingefügt am 20. September 2016, wirksam seit 1. Oktober 2016 (KB 24.09.2016)
-§ 3 Abs. 2 beigefügt durch RRB vom 13. 8. 2013 (wirksam seit 1. 11. 2013).
 
 1
 
 Geoinformationsverordnung
 
-214.305
-
-Das Geodatenmodell richtet sich nach den für die Geobasisdaten des Bundesrechts geltenden Vorschriften und technischen Normen.
-3
-
 § 5
+
+214.305
 
 Darstellungsmodelle
 
@@ -165,19 +160,19 @@ Die zuständigen Fachstellen oder die Gemeinden liefern die jeweils aktualisiert
 anderen Geodaten zeitnah und in vorgegebener Qualität kostenlos an die Fachstelle für Geoinformation.
 1
 
-2
-
-Geoinformationsverordnung
-
 § 11
-
-214.305
 
 Weiterführende Vorschriften
 
 Die Konferenz für Organisation und Informatik des Kantons Basel-Stadt kann auf Antrag der GISKoordination (§ 26) für die Geobasisdaten und die anderen Geodaten weiterführende Vorschriften
-betreffend technische Anforderungen und Normen erlassen. 4)
+betreffend technische Anforderungen und Normen erlassen. *
 1
+
+2
+
+Geoinformationsverordnung
+
+214.305
 
 B. Zugang
 § 12
@@ -249,23 +244,18 @@ Die Einwilligung zur Nutzung gilt vorbehältlich der Einhaltung der Vorschriften
 Verfahren
 
 Die Einwilligung zur Nutzung kann durch ein technisches Verfahren, durch Vertrag oder durch Verfügung gewährt werden.
+2
+Werden Geobasisdaten des Bundesrechts, des kantonalen Rechts oder andere Geodaten widerrechtlich genutzt, so wird das Verfahren zur Erteilung der Einwilligung nachträglich von Amtes wegen
+durchgeführt.
 1
-
-4)
-
-Fassung vom 20. September 2016, wirksam seit 1. Oktober 2016 (KB 24.09.2016)
 
 3
 
 Geoinformationsverordnung
 
-214.305
-
-Werden Geobasisdaten des Bundesrechts, des kantonalen Rechts oder andere Geodaten widerrechtlich genutzt, so wird das Verfahren zur Erteilung der Einwilligung nachträglich von Amtes wegen
-durchgeführt.
-2
-
 § 18
+
+214.305
 
 Datenabgabe
 
@@ -319,7 +309,7 @@ die Versandkosten.
 
 Bereitstellungsgebühr für öffentliche Geodaten
 
-Bereitstellungsgebühr für beschränkt öffentliche Geodaten 5)
+Bereitstellungsgebühr für beschränkt öffentliche Geodaten *
 
 Beim Bezug über einen direkten elektronischen Zugriff werden folgende Gebühren verlangt:
 a)
@@ -327,7 +317,7 @@ für die einmalige Einrichtung der Zugriffsberechtigung max. CHF 250
 b)
 für den nutzungsbezogenen Beitrag an den Betrieb des elektronischen Zugriffs.
 
-Beim Bezug über eine Abgabestelle werden zusätzlich zu den Bereitstellungsgebühren in § 21 für je den beschränkt öffentlichen Datensatz max. CHF 150 erhoben. 6)
+Beim Bezug über eine Abgabestelle werden zusätzlich zu den Bereitstellungsgebühren in § 21 für je den beschränkt öffentlichen Datensatz max. CHF 150 erhoben. *
 2
 
 § 23
@@ -337,22 +327,15 @@ Weitere Gebührenbestimmungen
 Zusätzliche kundenspezifische Dienstleistungen werden nach Aufwand verrechnet. Der interne Zeitaufwand wird gemäss den Stundenansätzen der Koordinationskonferenz der Bau- und Liegenschaftsorgane der öffentlichen Bauherren (KBOB) verrechnet.
 2
 Unterstehen Leistungen der Mehrwertsteuer, so wird diese zusätzlich belastet.
+3
+Für anerkannte Bildungsinstitutionen kann die Bereitstellungsgebühr reduziert werden.
 1
-
-5)
-6)
-
-§ 22 Titel in der Fassung des RRB vom 13. 8. 2013 (wirksam seit 1. 11. 2013).
-§ 22 Abs. 2 in der Fassung des RRB vom 13. 8. 2013 (wirksam seit 1. 11. 2013).
 
 4
 
 Geoinformationsverordnung
-3
 
 214.305
-
-Für anerkannte Bildungsinstitutionen kann die Bereitstellungsgebühr reduziert werden.
 
 E. Organisation
 § 24
@@ -389,7 +372,7 @@ Fachstelle für Geoinformation.
 Sie stellt die Koordination und den Informationsaustausch sicher.
 3
 Sie bereitet den Leistungsauftrag für die GIS-Basisleistungen sowie technische und organisatorische
-Weisungen zu Handen der Konferenz für Organisation und Informatik vor. 7)
+Weisungen zu Handen der Konferenz für Organisation und Informatik vor. *
 1
 
 § 27
@@ -403,7 +386,7 @@ Bundesamt für Landestopografie.
 Die zuständigen Fachstellen melden diese Flüge vorgängig dem Grundbuch- und Vermessungsamt.
 1
 
-§ 27a 8)
+§ 27a *
 
 Umgang mit nicht mehr benötigten Informationen
 
@@ -417,28 +400,14 @@ Datensystemen oder Datennutzern, sind angemessene Fristen bis zur Vernichtung de
 der Geodateninfrastruktur vorzusehen.
 1
 
-§ 27b 9)
+§ 27b *
 
 Übertragung der Bearbeitung auf Dritte
 
 Das zuständige öffentliche Organ gemäss § 25 kann das Bearbeiten von Informationen unter Einhaltung der Voraussetzungen gemäss § 7 des Informations- und Datenschutzgesetzes Dritten übertragen.
 1
 
-7)
-8)
-9)
-
-Fassung vom 20. September 2016, wirksam seit 1. Oktober 2016 (KB 24.09.2016)
-Eingefügt am 20. September 2016, wirksam seit 1. Oktober 2016 (KB 24.09.2016)
-Eingefügt am 20. September 2016, wirksam seit 1. Oktober 2016 (KB 24.09.2016)
-
-5
-
-Geoinformationsverordnung
-
-§ 27c 10)
-
-214.305
+§ 27c *
 
 Auflösung der Geodateninfrastruktur
 
@@ -448,6 +417,12 @@ Ist eine Rückgabe nicht möglich, sind die Informationsbestände unter Berücks
 von § 16 des Informations- und Datenschutzgesetzes zu vernichten.
 1
 
+5
+
+Geoinformationsverordnung
+
+214.305
+
 F. Übergangsbestimmungen
 § 28
 
@@ -455,25 +430,393 @@ Fristen
 
 Die Geobasisdaten des kantonalen Rechts haben bis zum 1. Januar 2021 den qualitativen und technischen Anforderungen des KGeoIG und dieser Verordnung zu entsprechen.
 2
-… 11)
+…*
 1
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren. Sie wird am 1. September 2012 wirksam.
 
-10)
-11)
-
-Eingefügt am 20. September 2016, wirksam seit 1. Oktober 2016 (KB 24.09.2016)
-§ 28 Abs. 2 aufgehoben durch RRB vom 13. 8. 2013 (wirksam seit 1. 11. 2013).
-
 6
+
+214.305
+
+Geoinformationsverordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+07.08.2012
+
+01.09.2012
+
+Erlass
+
+Erstfassung
+
+KB 11.08.2012
+
+13.08.2013
+
+01.11.2013
+
+§ 3 Abs. 2
+
+eingefügt
+
+-
+
+13.08.2013
+
+01.11.2013
+
+§ 22
+
+Titel geändert
+
+-
+
+13.08.2013
+
+01.11.2013
+
+§ 22 Abs. 2
+
+geändert
+
+-
+
+13.08.2013
+
+01.11.2013
+
+§ 28 Abs. 2
+
+aufgehoben
+
+-
+
+20.09.2016
+
+01.10.2016
+
+§ 2 Abs. 4
+
+eingefügt
+
+KB 24.09.2016
+
+20.09.2016
+
+01.10.2016
+
+§ 11 Abs. 1
+
+geändert
+
+KB 24.09.2016
+
+20.09.2016
+
+01.10.2016
+
+§ 26 Abs. 3
+
+geändert
+
+KB 24.09.2016
+
+20.09.2016
+
+01.10.2016
+
+§ 27a
+
+eingefügt
+
+KB 24.09.2016
+
+20.09.2016
+
+01.10.2016
+
+§ 27b
+
+eingefügt
+
+KB 24.09.2016
+
+20.09.2016
+
+01.10.2016
+
+§ 27c
+
+eingefügt
+
+KB 24.09.2016
+
+02.03.2023
+
+01.04.2023
+
+Anhang 214.305 Anhang 1
+
+Inhalt geändert
+
+KB 19.04.2023
+
+02.03.2023
+
+01.04.2023
+
+Anhang 214.305 Anhang 2
+
+Inhalt geändert
+
+KB 19.04.2023
+
+02.03.2023
+
+01.04.2023
+
+Anhang 214.305 Anhang 3
+
+Inhalt geändert
+
+KB 19.04.2023
+
+05.03.2024
+
+01.04.2024
+
+Anhang 214.305 Anhang 1
+
+Inhalt geändert
+
+KB 03.04.2024
+
+05.03.2024
+
+01.04.2024
+
+Anhang 214.305 Anhang 2
+
+Inhalt geändert
+
+KB 03.04.2024
+
+05.03.2024
+
+01.04.2024
+
+Anhang 214.305 Anhang 3
+
+Inhalt geändert
+
+KB 03.04.2024
+
+7
+
+214.305
+
+Geoinformationsverordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+07.08.2012
+
+01.09.2012
+
+Erstfassung
+
+KB 11.08.2012
+
+§ 2 Abs. 4
+
+20.09.2016
+
+01.10.2016
+
+eingefügt
+
+KB 24.09.2016
+
+§ 3 Abs. 2
+
+13.08.2013
+
+01.11.2013
+
+eingefügt
+
+-
+
+§ 11 Abs. 1
+
+20.09.2016
+
+01.10.2016
+
+geändert
+
+KB 24.09.2016
+
+§ 22
+
+13.08.2013
+
+01.11.2013
+
+Titel geändert
+
+-
+
+§ 22 Abs. 2
+
+13.08.2013
+
+01.11.2013
+
+geändert
+
+-
+
+§ 26 Abs. 3
+
+20.09.2016
+
+01.10.2016
+
+geändert
+
+KB 24.09.2016
+
+§ 27a
+
+20.09.2016
+
+01.10.2016
+
+eingefügt
+
+KB 24.09.2016
+
+§ 27b
+
+20.09.2016
+
+01.10.2016
+
+eingefügt
+
+KB 24.09.2016
+
+§ 27c
+
+20.09.2016
+
+01.10.2016
+
+eingefügt
+
+KB 24.09.2016
+
+§ 28 Abs. 2
+
+13.08.2013
+
+01.11.2013
+
+aufgehoben
+
+-
+
+Anhang 214.305 Anhang 1
+
+02.03.2023
+
+01.04.2023
+
+Inhalt geändert
+
+KB 19.04.2023
+
+Anhang 214.305 Anhang 1
+
+05.03.2024
+
+01.04.2024
+
+Inhalt geändert
+
+KB 03.04.2024
+
+Anhang 214.305 Anhang 2
+
+02.03.2023
+
+01.04.2023
+
+Inhalt geändert
+
+KB 19.04.2023
+
+Anhang 214.305 Anhang 2
+
+05.03.2024
+
+01.04.2024
+
+Inhalt geändert
+
+KB 03.04.2024
+
+Anhang 214.305 Anhang 3
+
+02.03.2023
+
+01.04.2023
+
+Inhalt geändert
+
+KB 19.04.2023
+
+Anhang 214.305 Anhang 3
+
+05.03.2024
+
+01.04.2024
+
+Inhalt geändert
+
+KB 03.04.2024
+
+8
 
 Anhang 1 214.305
 
 Geoinformationsverordnung
 
-Anhang I - Katalog der Geobasisdaten des Bundesrechts in Zuständigkeit Kanton1
+Anhang I - Katalog der Geobasisdaten des Bundesrechts in Zuständigkeit Kanton 1)
 (mit Ausnahme der Spalten "Rechtsgrundlage Kanton", "Zuständige Fachstelle" und "Zuständigkeit Gemeinde" ist ausschliesslich die GeoIV SR 510.620 verbindlich)
 
 Rechtsgrundlage
@@ -494,7 +837,7 @@ SR 210 Art. 949a
 Abs. 3, 970
 Grundbuch: übrige Da- SR 211.432.1
 ten gemäss eGRISDM Art. 26 Abs. 1
-Bst. b und c, 98,
+lit. b und c, 98,
 101 ff.
 
 14
@@ -509,7 +852,7 @@ SG 214.310
 SR 211.432.1
 §§ 1 ff.
 Art. 26 Abs. 1
-Bst. a, 27
+lit. a, 27
 
 SG 214.310
 §§ 1 ff.
@@ -560,7 +903,7 @@ ja
 
 1)
 
-Fassung vom 2. März 2023, in Kraft seit 1. April 2023 (KB 19.04.2023)
+Fassung vom 5. März 2024, in Kraft seit 1. April 2024 (KB 03.04.2024)
 Bundesamt für Justiz
 3)
 Bau- und Verkehrsdepartement
@@ -609,10 +952,10 @@ und lokal
 
 SR 172.217.1
 Art. 10 Abs. 3
-Bst. a
+lit. a
 SR 451 Art. 5
 SR 451.1 Art. 23
-Abs. 1 Bst. c
+Abs. 1 lit. c
 
 SG 497.100
 §§ 5, 6
@@ -719,21 +1062,15 @@ ja
 
 ÖREBKataster
 
-7)
-
-Städtebau & Architektur
-Bundesamt für Umwelt
-9)
-Stadtgärtnerei
-8)
+7) Städtebau & Architektur
+8) Bundesamt für Umwelt
+9) Stadtgärtnerei
 
 2
 
 Anhang 1 214.305
 
 Geoinformationsverordnung
-
-10)
 
 ID
 
@@ -756,9 +1093,35 @@ SR 451.34 Art. 5
 51
 
 SR 211.432.2
-Plan für das Grundbuch Art. 5
+Plan für das Grundbuch Art. 7
 (amtliche Vermessung) SR 510.62
 Art. 29 ff.
+
+66
+
+Inventar TrinkwasserSR 531.32 Art. 8
+versorgung in Notlagen
+
+67
+
+68
+
+Velowegnetze
+
+SR 172.217.1
+Art. 10 Abs. 3
+lit. a
+SR 700 Art. 3
+Abs. 3 lit. c,
+Art. 6 Abs. 3
+
+Fruchtfolgeflächen
+
+SR 700 Art. 6
+Abs. 2 lit. a
+SR 700.1
+Art. 26 ff.,
+28 Abs. 2
 
 Rechtsgrundlage Kanton
 
@@ -769,10 +1132,6 @@ SG 789.100
 §§ 3 ff., 6
 
 [BAFU]
-
-Zuständige
-Fachstelle
-Kanton
 
 Zuständigkeit
 Gemeinde
@@ -791,8 +1150,6 @@ A
 
 ja
 
-SG 214.320 § 6 [V + D 10)]
-
 BVD - GVA
 
 ..
@@ -800,335 +1157,12 @@ BVD - GVA
 A
 
 ja
-
-52
-
-SR 211.432.2
-Basisplan-AV-CH
-Art. 5
-(amtliche Vermessung) SR 510.62
-Art. 29 ff.
-
-SG 214.300
-§ 20
-[V + D]
-SG 214.320 § 1
-
-BVD - GVA
-
-..
-
-A
-
-ja
-
-54
-
-SR 211.432.2
-Fixpunkte LFP2,
-Art. 6
-HFP2, LFP3, HFP3
-SR 510.62
-(amtliche Vermessung)
-Art. 29 ff.
-
-SG 214.300
-§ 20
-[V + D]
-SG 214.320 § 1
-
-BVD - GVA
-
-..
-
-A
-
-ja
-
-55
-
-SR 211.432.2
-Bodenbedeckung
-Art. 6
-(amtliche Vermessung) SR 510.62
-Art. 29 ff.
-
-SG 214.300
-§ 20
-[V + D]
-SG 214.320 § 1
-
-BVD - GVA
-
-..
-
-A
-
-ja
-
-56
-
-SR 211.432.2
-Einzelobjekte
-Art. 6
-(amtliche Vermessung) SR 510.62
-Art. 29 ff.
-
-SG 214.300
-§ 20
-[V + D]
-SG 214.320 § 1
-
-BVD - GVA
-
-..
-
-A
-
-ja
-
-Eidgenössische Vermessungsdirektion
-
-3
-
-Anhang 1 214.305
-
-Geoinformationsverordnung
-
-ID
-
-Bezeichnung
-
-Rechtsgrundlage
-Bund
-
-Rechtsgrundlage Kanton
-
-Zuständige
-Stelle Bund
-
-Zuständige
-Fachstelle
-Kanton
-
-Zuständigkeit
-Gemeinde
-
-ÖREBKataster
-
-Zugangsberechtigungsstufe
-
-Downloaddienst
-
-57
-
-SR 211.432.2
-Höhen
-Art. 6
-(amtliche Vermessung) SR 510.62
-Art. 29 ff.
-
-SG 214.300
-§ 20
-[V + D]
-SG 214.320 § 1
-
-BVD - GVA
-
-..
-
-A
-
-ja
-
-58
-
-SR 211.432.2
-Nomenklatur
-Art. 6
-(amtliche Vermessung) SR 510.62
-Art. 29 ff.
-
-SG 214.300
-§ 20
-[V + D]
-SG 214.320 § 1
-
-BVD - GVA
-
-..
-
-A
-
-ja
-
-59
-
-SR 211.432.2
-Liegenschaften
-Art. 6
-(amtliche Vermessung) SR 510.62
-Art. 29 ff.
-
-SG 214.300
-§ 20
-[V + D]
-SG 214.320 § 1
-
-BVD - GVA
-
-..
-
-A
-
-ja
-
-60
-
-SR 211.432.2
-Gebäudeadressen
-Art. 6
-(amtliche Vermessung) SR 510.62
-Art. 29 ff.
-
-SG 214.300
-§ 20
-[V + D]
-SG 214.320 § 1
-
-BVD - GVA
-
-..
-
-A
-
-ja
-
-61
-
-SR 211.432.2
-Dauernde BodenverArt. 6
-schiebungen
-SR 510.62
-(amtliche Vermessung)
-Art. 29 ff.
-
-SG 214.300
-§ 20
-[V + D]
-SG 214.320 § 1
-
-BVD - GVA
-
-..
-
-A
-
-ja
-
-62
-
-SR 211.432.2
-Hoheitsgrenzen
-Art. 6
-(amtliche Vermessung) SR 510.62
-Art. 29 ff.
-
-SG 214.300
-§ 20
-[V + D]
-SG 214.320 § 1
-
-BVD - GVA
-
-..
-
-A
-
-ja
-
-63
-
-SR 211.432.2
-Administrative EinteiArt. 6
-lungen
-SR 510.62
-(amtliche Vermessung)
-Art. 29 ff.
-
-SG 214.300
-§ 20
-[V + D]
-SG 214.320 § 1
-
-BVD - GVA
-
-..
-
-A
-
-ja
-
-4
-
-Anhang 1 214.305
-
-Geoinformationsverordnung
-
-ID
-
-Bezeichnung
-
-Rechtsgrundlage
-Bund
-
-Rechtsgrundlage Kanton
-
-Zuständige
-Stelle Bund
-
-Zuständige
-Fachstelle
-Kanton
-
-Zugangsberechtigungsstufe
-
-Downloaddienst
-
-..
-
-A
-
-ja
-
-Zuständigkeit
-Gemeinde
-
-ÖREBKataster
-
-64
-
-SR 211.432.2
-Art. 6
-Rohrleitungen
-SR 510.62
-(amtliche Vermessung)
-Art. 29 ff.
-SR 746.1 Art. 1
-
-SG 214.300
-§ 20
-[V + D]
-SG 214.320 § 1
-
-66
-
-Inventar TrinkwasserSR 531.32 Art. 8
-versorgung in Notlagen
 
 [BAFU]
 
-WSU 11) - IWB 12) ..
+WSU 11) - IWB 12)
+
+..
 
 B
 
@@ -1152,13 +1186,79 @@ A
 
 ja
 
+SG 214.320 § 6 [V + D 10)]
+
+SG 780.100
+§ 13
+
+Zuständige
+Fachstelle
+Kanton
+
+10) Eidgenössische Vermessungsdirektion
+11)
+12)
+13)
+
+Departement für Wirtschaft, Soziales und Umwelt
+Industrielle Werke Basel
+Bundesamt für Raumentwicklung
+
+3
+
+Anhang 1 214.305
+
+Geoinformationsverordnung
+
+ID
+
+69
+
+73
+
+74
+
+76
+
+14)
+15)
+
+Bezeichnung
+
+Rechtsgrundlage
+Bund
+
+Rechtsgrundlage Kanton
+
+SG 730.100
+SR 700 Art. 6 ff.
+§ 94
+Richtpläne der Kantone
+SR 700.1 Art. 4 ff. SG 730.110
+§ 70
+Nutzungsplanung (kantonal/kommunal)
+
+Stand der Erschliessung
+Planungszonen
+
+Zuständige
+Stelle Bund
+
+Zuständige
+Fachstelle
+Kanton
+
+Zuständigkeit
+Gemeinde
+
 [ARE]
 
 BVD - S&A
 
 ..
 
-A
+SR 700 Art. 14,
+26
 
 SG 730.100
 §§ 95 ff., 101
@@ -1168,119 +1268,6 @@ SG 861.250 § 3
 
 [BVD - S&A]
 
-Gemeinde
-
-Velowegnetze
-
-SR 172.217.1
-Art. 10 Abs. 3
-Bst. a
-SR 700 Art. 3
-Abs. 3 Bst. c,
-Art. 6 Abs. 3
-
-68
-
-Fruchtfolgeflächen
-
-SR 700 Art. 6
-Abs. 2 Bst. a
-SR 700.1
-Art. 26 ff.,
-28 Abs. 2
-
-69
-
-SG 730.100
-SR 700 Art. 6 ff.
-§ 94
-Richtpläne der Kantone
-SR 700.1 Art. 4 ff. SG 730.110
-§ 70
-
-67
-
-73
-
-Nutzungsplanung (kantonal/kommunal)
-
-SR 700 Art. 14,
-26
-
-SG 780.100
-§ 13
-
-BVD - GVA
-
-X
-
-A
-
-ja
-
-11)
-
-Departement für Wirtschaft, Soziales und Umwelt
-Industrielle Werke Basel
-13)
-Bundesamt für Raumentwicklung
-12)
-
-5
-
-Anhang 1 214.305
-
-Geoinformationsverordnung
-
-ID
-
-Bezeichnung
-
-74
-
-Stand der Erschliessung
-
-76
-
-Planungszonen
-
-Zugangsberechtigungsstufe
-
-Downloaddienst
-
-A
-
-ja
-
-A
-
-ja
-
-..
-
-A
-
-ja
-
-BVD - TBA 14)
-
-..
-
-A
-
-Zuständige
-Fachstelle
-Kanton
-
-Rechtsgrundlage
-Bund
-
-Rechtsgrundlage Kanton
-
-Zuständige
-Stelle Bund
-
-Zuständigkeit
 Gemeinde
 
 SR 700 Art. 19
@@ -1316,10 +1303,6 @@ BVD - MOB
 
 [BAFU]
 
-ÖREBKataster
-
-X
-
 79
 
 Fuss- und WanderwegSR 704 Art. 4, 16
@@ -1341,11 +1324,83 @@ die Binnenschifffahrt
 
 SR 747.201 Art. 3 SG 955.700 § 9 [BAV15)]
 
+ÖREBKataster
+
+Zugangsberechtigungsstufe
+
+Downloaddienst
+
+A
+
+X
+
+A
+
+ja
+
+A
+
+ja
+
+A
+
+ja
+
+..
+
+A
+
+ja
+
+BVD - TBA 14)
+
+..
+
+A
+
 BVD - TBA
 
 ..
 
 A
+
+X
+
+ja
+
+Tiefbauamt
+Bundesamt für Verkehr
+
+4
+
+Anhang 1 214.305
+
+Geoinformationsverordnung
+
+ID
+
+Bezeichnung
+
+Rechtsgrundlage
+Bund
+
+Rechtsgrundlage Kanton
+
+Zuständige
+Stelle Bund
+
+Zuständige
+Fachstelle
+Kanton
+
+Zuständigkeit
+Gemeinde
+
+ÖREBKataster
+
+Zugangsberechtigungsstufe
+
+Downloaddienst
 
 Risikokataster
 113 (Erhebungen der Kantone)
@@ -1376,6 +1431,10 @@ A
 
 ja
 
+Kataster der belasteten
+116
+Standorte
+
 SR 814.01
 SG 780.100
 Art. 32c
@@ -1388,59 +1447,6 @@ WSU - AUE
 
 A
 
-ja
-
-116
-
-Kataster der belasteten
-Standorte
-
-[BAFU]
-
-X
-
-ja
-
-14)
-
-Tiefbauamt
-Bundesamt für Verkehr
-16)
-Gesundheitsdepartement
-17)
-Kantonales Laboratorium
-18)
-Kontrollstelle für Chemie- und Biosicherheit
-15)
-
-6
-
-Anhang 1 214.305
-
-Geoinformationsverordnung
-
-ID
-
-Bezeichnung
-
-Rechtsgrundlage
-Bund
-
-Zuständige
-Stelle Bund
-
-Zuständige
-Fachstelle
-Kanton
-
-Zuständigkeit
-Gemeinde
-
-ÖREBKataster
-
-Zugangsberechtigungsstufe
-
-Downloaddienst
 ja
 
 Kantonale Erhebungen
@@ -1456,6 +1462,8 @@ WSU - LHA 19)
 ..
 
 A
+
+ja
 
 Ergebnisse Kantonale
 125 Überwachung Bodenbelastung
@@ -1520,73 +1528,24 @@ A
 
 ja
 
-SG 730.100
-§ 106 Abs. 1
-[BAFU]
-SG 783.400
-SG 783.410 § 1
-
-WSU - AUE
-
-..
-
-X
-
-A
-
-ja
-
-X
-
-A
-
-ja
-
-Gewässerschutz-berei130
+Gewässerschutzberei130
 che
 
-SR 814.20 Art. 20
-Grundwasserschutz-zo- SR 814.201
-131
-nen
-Art. 29, 30, Anhang 4
-
-19)
-
-Rechtsgrundlage Kanton
-
-132
-
-Grundwasserschutzareale
-
-SR 814.20 Art. 21
-SG 730.100
-SR 814.201 Art.
-§ 106 Abs. 1
-29, 30, Anhang 4
-
 [BAFU]
 
-WSU - AUE
+X
 
-..
+16)
 
-134
-
-Wasserqualität
-(weitere Erhebungen)
-
-SR 814.20 Art. 58 SG 783.200 § 3 [BAFU]
-
-WSU - AUE
-
-..
-
-B
-
+Gesundheitsdepartement
+Kantonales Laboratorium
+18)
+Kontrollstelle für Chemie- und Biosicherheit
+19)
 Lufthygieneamt beider Basel
+17)
 
-7
+5
 
 Anhang 1 214.305
 
@@ -1599,10 +1558,28 @@ Bezeichnung
 Rechtsgrundlage
 Bund
 
+SR 814.20 Art. 20
+Grundwasserschutz-zo- SR 814.201
+131
+nen
+Art. 29, 30, Anhang 4
+Grundwasserschutz132
+areale
+134
+
+Wasserqualität
+(weitere Erhebungen)
+
 Rechtsgrundlage Kanton
 
 Zuständige
 Stelle Bund
+
+SG 730.100
+§ 106 Abs. 1
+[BAFU]
+SG 783.400
+SG 783.410 § 1
 
 Zuständige
 Fachstelle
@@ -1614,6 +1591,44 @@ Gemeinde
 ÖREBKataster
 
 Zugangsberechtigungsstufe
+
+Downloaddienst
+
+WSU - AUE
+
+..
+
+X
+
+A
+
+ja
+
+[BAFU]
+
+WSU - AUE
+
+..
+
+X
+
+A
+
+ja
+
+SR 814.20 Art. 58 SG 783.200 § 3 [BAFU]
+
+WSU - AUE
+
+..
+
+B
+
+SR 814.20 Art. 21
+SG 730.100
+SR 814.201 Art.
+§ 106 Abs. 1
+29, 30, Anhang 4
 
 Hydrologische Verhält- SR 721.100
 SG 783.200
@@ -1675,6 +1690,12 @@ WSU - AUE
 
 A
 
+WSU - AUE
+
+..
+
+A
+
 140
 
 Grundwasseraustritte, SR 814.201
@@ -1686,11 +1707,40 @@ SG 783.410
 
 [BAFU]
 
-WSU - AUE
+ja
 
-..
+ja
 
-A
+6
+
+Anhang 1 214.305
+
+Geoinformationsverordnung
+
+ID
+
+20)
+
+Bezeichnung
+
+Rechtsgrundlage
+Bund
+
+Rechtsgrundlage Kanton
+
+Zuständige
+Stelle Bund
+
+Zuständige
+Fachstelle
+Kanton
+
+Zuständigkeit
+Gemeinde
+
+ÖREBKataster
+
+Zugangsberechtigungsstufe
 
 Lärmbelastungskataster
 für Hauptstrassen
@@ -1730,44 +1780,6 @@ Gemeinde
 
 A
 
-Downloaddienst
-
-ja
-
-ja
-
-8
-
-Anhang 1 214.305
-
-Geoinformationsverordnung
-
-ID
-
-Rechtsgrundlage Kanton
-
-Zuständige
-Stelle Bund
-
-Zuständige
-Fachstelle
-Kanton
-
-Zuständigkeit
-Gemeinde
-
-ÖREBKataster
-
-Zugangsberechtigungsstufe
-
-Downloaddienst
-
-X
-
-A
-
-ja
-
 Lärmempfindlichkeitsstufen (in Nutzungszonen)
 145
 (Gemeinde der Stadt
@@ -1795,9 +1807,50 @@ WSU - AUE
 
 ..
 
+X
+
+Downloaddienst
+
 A
 
 ja
+
+A
+
+ja
+
+Bundesamt für Landwirtschaft
+
+7
+
+Anhang 1 214.305
+
+Geoinformationsverordnung
+
+ID
+
+Bezeichnung
+
+Rechtsgrundlage
+Bund
+
+Rechtsgrundlage Kanton
+
+Zuständige
+Stelle Bund
+
+Zuständige
+Fachstelle
+Kanton
+
+Zuständigkeit
+Gemeinde
+
+ÖREBKataster
+
+Zugangsberechtigungsstufe
+
+Downloaddienst
 
 Landwirtschaftliche
 Kulturflächen
@@ -1844,6 +1897,71 @@ Abs. 2, 13
 SR 921.01
 Art. 12a
 
+SG 911.600 § 5
+[BAFU]
+SG 911.610 § 9
+
+WSU - AfW
+
+..
+
+X
+
+A
+
+ja
+
+159 Waldabstandslinien
+
+SR 921.0 Art. 17
+
+SG 911.600
+§ 15
+
+[BAFU]
+
+WSU - AfW
+
+..
+
+X
+
+A
+
+ja
+
+160 Waldreservate
+
+SR 921.0 Art. 20
+SG 911.600
+Abs. 4
+§ 25
+SR 921.01 Art. 41
+
+[BAFU]
+
+WSU - AfW
+
+..
+
+X
+
+A
+
+ja
+
+Forstliche Planung
+161 (Standortverhältnisse,
+Waldfunktionen)
+
+SR 921.0 Art. 20
+SG 911.610
+SR 921.01 Art. 18
+§ 23
+Abs. 2
+
+[BAFU]
+
 WSU - AfW
 
 ..
@@ -1854,60 +1972,31 @@ ja
 
 153
 
-20)
-
-Bezeichnung
-
-Rechtsgrundlage
-Bund
-
-SG 911.600 § 5
-[BAFU]
-SG 911.610 § 9
-
-X
-
-Bundesamt für Landwirtschaft
-
-9
+8
 
 Anhang 1 214.305
 
 Geoinformationsverordnung
 
-ÖREBKataster
-
-Zugangsberechtigungsstufe
+Zuständige
+Fachstelle
+Kanton
 
 Downloaddienst
 
-..
+Rechtsgrundlage Kanton
 
-X
+Zuständige
+Stelle Bund
 
-A
+166 Gefahrenkarten
 
-ja
-
-WSU - AfW
-
-..
-
-X
-
-A
-
-ja
-
-[BAFU]
-
-WSU - AfW
-
-..
-
-A
-
-ja
+SR 721.100 Art. 6
+SR 721.100.1
+Art. 21, 27
+SR 921.0 Art. 36
+SR 921.01
+Art. 15 ff.
 
 SG 911.600
 § 18
@@ -1957,9 +2046,7 @@ SG 912.210
 
 [BAFU]
 
-JSD21) - KAPO22)
-
-..
+JSD 21) - KAPO 22) ..
 
 A
 
@@ -1976,96 +2063,13 @@ SG 912.210
 
 [BAFU]
 
-[JSD-KAPO]
+[JSD - KAPO]
 
 Gemeinde
 
 A
 
 ja
-
-Bezeichnung
-
-Rechtsgrundlage Kanton
-
-Zuständige
-Stelle Bund
-
-159 Waldabstandslinien
-
-SR 921.0 Art. 17
-
-SG 911.600
-§ 15
-
-[BAFU]
-
-WSU - AfW
-
-160 Waldreservate
-
-SR 921.0 Art. 20
-SG 911.600
-Abs. 4
-§ 25
-SR 921.01 Art. 41
-
-[BAFU]
-
-Forstliche Planung
-161 (Standortverhältnisse,
-Waldfunktionen)
-
-SR 921.0 Art. 20
-SG 911.610
-SR 921.01 Art. 18
-§ 23
-Abs. 2
-
-166 Gefahrenkarten
-
-SR 721.100 Art. 6
-SR 721.100.1
-Art. 21, 27
-SR 921.0 Art. 36
-SR 921.01
-Art. 15 ff.
-
-ID
-
-21)
-22)
-
-Zuständige
-Fachstelle
-Kanton
-
-Rechtsgrundlage
-Bund
-
-Zuständigkeit
-Gemeinde
-
-Justiz- und Sicherheitsdepartement
-Kantonspolizei
-
-10
-
-Anhang 1 214.305
-
-Geoinformationsverordnung
-
-Zuständige
-Fachstelle
-Kanton
-
-Rechtsgrundlage
-Bund
-
-Rechtsgrundlage Kanton
-
-Zuständige
-Stelle Bund
 
 Vogelreservate
 kantonal
@@ -2078,7 +2082,13 @@ SG 912.210
 
 [BAFU]
 
-BVD-STG
+BVD - STG
+
+..
+
+A
+
+ja
 
 174 Fischschongebiete
 
@@ -2090,7 +2100,13 @@ SG 912.510
 
 [BAFU]
 
-WSU-AUE
+WSU - AUE
+
+..
+
+A
+
+ja
 
 182 Radondatenbank
 
@@ -2104,39 +2120,6 @@ SG 780.100
 
 GD - GS - KL
 
-ID
-
-172
-
-Bezeichnung
-
-Zugangsberechtigungsstufe
-
-Downloaddienst
-
-..
-
-A
-
-ja
-
-..
-
-A
-
-ja
-
-Zuständigkeit
-Gemeinde
-
-ÖREBKataster
-
-B
-
-183
-
-Stromversorgungssicherheit: Netzgebiete
-
 SR 734.7 Art. 5
 Abs. 1
 
@@ -2146,11 +2129,74 @@ SG 772.400
 
 WSU - IWB
 
+ID
+
+172
+
+183
+
+Bezeichnung
+
+Stromversorgungssicherheit: Netzgebiete
+
+Zuständigkeit
+Gemeinde
+
+Zugangsberechtigungsstufe
+
+Rechtsgrundlage
+Bund
+
+ÖREBKataster
+
+B
 ..
 
 A
 
 ja
+
+21)
+
+Justiz- und Sicherheitsdepartement
+Kantonspolizei
+23)
+Bundesamt für Gesundheit
+24)
+Eidgenössische Elektrizitätskommission
+22)
+
+9
+
+Anhang 1 214.305
+
+Geoinformationsverordnung
+
+26)
+27)
+
+Rechtsgrundlage Kanton
+
+Zuständige
+Stelle Bund
+
+Zuständige
+Fachstelle
+Kanton
+
+Zuständigkeit
+Gemeinde
+
+ÖREBKataster
+
+Zugangsberechtigungsstufe
+
+Downloaddienst
+ja
+
+ID
+
+Bezeichnung
 
 184
 
@@ -2169,8 +2215,6 @@ BVD - TBA
 ..
 
 A
-
-ja
 
 185
 
@@ -2215,65 +2259,6 @@ PD 26) - Kultur 27)
 A
 
 Kantonales Inventar
-der Kulturgüter von re188
-SR 520.31 Art. 2
-gionaler und lokaler
-Bedeutung
-
-SG 111.100
-§ 35
-
-23)
-
-Bundesamt für Gesundheit
-Eidgenössische Elektrizitätskommission
-25)
-Bundesamt für Bevölkerungsschutz
-26)
-Präsidialdepartement
-27)
-Abteilung Kultur
-24)
-
-11
-
-Anhang 1 214.305
-
-Geoinformationsverordnung
-
-ID
-
-Bezeichnung
-
-Rechtsgrundlage
-Bund
-
-Rechtsgrundlage Kanton
-
-Zuständige
-Fachstelle
-Kanton
-
-Zuständigkeit
-Gemeinde
-
-ÖREBKataster
-
-Zugangsberechtigungsstufe
-
-Downloaddienst
-
-A
-
-ja
-
-A
-
-ja
-
-ja
-
-Kantonales Inventar
 der Trockenwiesen und SR 451.0 Art. 18a,
 189 -weiden von nationaler, 18b
 SG 789.600 § 5 [BAFU]
@@ -2283,6 +2268,10 @@ Bedeutung
 BVD - STG
 
 ..
+
+A
+
+ja
 
 190 Gewässerraum
 
@@ -2296,6 +2285,10 @@ Art. 41a, 41b
 BVD - S&A
 
 ..
+
+A
+
+ja
 
 Planung der Revitali191 sierungen von Gewässern
 
@@ -2312,13 +2305,52 @@ WSU - AUE
 
 A
 
-[BAFU]
+ja
 
-WSU - AUE
+Kantonales Inventar
+der Kulturgüter von re188
+gionaler und lokaler
+Bedeutung
 
-..
+25)
 
-A
+Rechtsgrundlage
+Bund
+
+SR 520.31 Art. 2
+
+SG 111.100
+§ 35
+
+X
+
+Bundesamt für Bevölkerungsschutz
+Präsidialdepartement
+Abteilung Kultur
+
+10
+
+Anhang 1 214.305
+
+Geoinformationsverordnung
+
+ID
+
+Bezeichnung
+
+Rechtsgrundlage
+Bund
+
+Rechtsgrundlage Kanton
+
+SR 814.20
+Planung und Berichter- Art. 83b
+192 stattung der Sanierung SR 814.201
+Wasserkraft
+Art. 41f, 42b
+SR 923.01 Art. 9b
+
+Downloaddienst
 
 [BFE 28)]
 
@@ -2338,49 +2370,7 @@ A
 
 ja
 
-SR 814.20
-Planung und Berichter- Art. 83b
-192 stattung der Sanierung SR 814.201
-Wasserkraft
-Art. 41f, 42b
-SR 923.01 Art. 9b
-Stauanlagen unter kan194
-tonaler Aufsicht
-195
-
-28)
-
-Zuständige
-Stelle Bund
-
-SR 721.10
-Art. 3bis
-SR 721.102
-Art. 1, 21
-
-Ruhezonen für WildSR 922.01
-tiere (inkl. Routennetz) Abs. 4bis
-
-SG 912.210
-§ 22
-
-X
-
-Bundesamt für Energie
-
-12
-
-Anhang 1 214.305
-
-Geoinformationsverordnung
-
-ID
-
-Bezeichnung
-
-Zugangsberechtigungsstufe
-
-Downloaddienst
+[BAFU]
 
 WSU - AUE
 
@@ -2399,14 +2389,34 @@ A
 
 SR 913.1 Art. 59
 
+SG 911.200 §1
+
 WSU - AUE
 
 A
 
-Rechtsgrundlage
-Bund
+ja
 
-Rechtsgrundlage Kanton
+SR 211.432.2
+Art. 6
+
+SG 214.300
+§ 20
+[V + D 29)]
+SG 214.320 § 1
+
+BVD - GVA
+
+A
+
+ja
+
+SR 721.10
+Art. 3bis
+SR 721.102
+Art. 1, 21
+SG 912.210
+§ 22
 
 SR 814.01 Art. 34
 Nutzungseinschränkun- Abs. 2
@@ -2414,41 +2424,64 @@ Nutzungseinschränkun- Abs. 2
 den
 Abs. 2, Art. 10
 Abs. 1
-Lage und angrenzende
-Bereiche gemäss Stör210
-fallverordnung (Erhebung der Kantone)
-227
+
+28)
+
+Zugangsberechtigungsstufe
+
+A
+
+Ruhezonen für WildSR 922.01
+tiere (inkl. Routennetz) Abs. 4bis
+
+228 Amtliche Vermessung
+
+ÖREBKataster
+
+..
+
+195
 
 Landwirtschaftliche
 Infrastrukturanlagen
 
-Zuständige
-Stelle Bund
+Zuständigkeit
+Gemeinde
 
-[BAFU]
+WSU - AUE
 
-SG 911.200 §1
+Stauanlagen unter kantonaler Aufsicht
 
-BLW
+227
 
 Zuständige
 Fachstelle
 Kanton
 
-Zuständigkeit
-Gemeinde
+[BAFU]
 
-ÖREBKataster
+194
 
-ja
+Lage und angrenzende
+Bereiche gemäss Stör210
+fallverordnung (Erhebung der Kantone)
 
-13
+Zuständige
+Stelle Bund
+
+BLW
+
+Bundesamt für Energie
+
+29) Eidgenössische Vermessungsdirektion
+
+11
 
 Anhang 2 214.305
 
 Geoinformationsverordnung
 
-Anhang II - Katalog der Geobasisdaten nach kantonalem Recht1
+Anhang II - Katalog der Geobasisdaten nach kantonalem Recht 1)
 Zugangs-berechtigungsstufe
 
 Downloaddienst
@@ -2538,27 +2571,6 @@ A
 
 ja
 
-14-BS
-
-Amtliche Vermessung BS (ErweiteSG 214.320 § 8
-rungen und Mehranforderungen geSG 214.310 §§ 4,
-mäss DM01AVBS) (Erweiterung von
-10
-54, 55, 56, 59, 60)
-
-BVD - GVA
-
-A
-
-ja
-
-15-BS
-
-Nomenklatur der Strassennamen
-
-SG 214.320 § 39
-SG 730.110 § 22
-
 BVD - GVA
 
 A
@@ -2587,16 +2599,22 @@ Bezeichnung
 
 01-BS
 
+14-BS
+
+Amtliche Vermessung BS (Erweiterungen und Mehranforderungen geSG 214.320 § 8
+mäss DM01AVBS) (Erweiterung von SG 214.310 §§ 4,
+54, 55, 56, 59, 60)
+10
+
 Zuständigkeit
 Gemeinde
 
 ÖREBKataster
 
-1)
+1) Fassung vom 5. März 2024, in Kraft seit 1. April 2024 (KB 03.04.2024)
+2)
 
-Fassung vom 2. März 2023, in Kraft seit 1. April 2023 (KB 19.04.2023)
 Bau- und Verkehrsdepartement
-3)
 Städtebau & Architektur
 4)
 Präsidialdepartement
@@ -2604,28 +2622,13 @@ Präsidialdepartement
 Statistisches Amt
 6)
 Grundbuch- und Vermessungsamt
-2)
+3)
 
 1
 
 Anhang 2 214.305
 
 Geoinformationsverordnung
-
-ID
-
-Bezeichnung
-
-Rechtsgrundlage
-Kanton
-
-Zuständige Fachstelle
-oder Aufsichtsbehörde
-
-Zuständigkeit
-Gemeinde
-
-ÖREBKataster
 
 Zugangs-berechtigungsstufe
 
@@ -2635,32 +2638,15 @@ A
 
 ja
 
-(Gemeinde Basel und Kantonsstrassen)
-16-BS
+A
 
-Nomenklatur der Strassennamen
-(Landgemeinden)
-
-SG 214.320 § 39
-SG 730.110 § 22
-
-[BVD - GVA]
-
-17-BS
-
-Hundesignalisation
-
-SG 365.110 § 4
+ja
 
 GD 7) - VA 8)
 
 A
 
 ja
-
-18-BS
-
-Inventar der schützenswerten Bauten
 
 SG 497.100 § 24a
 SG 497.110 § 24
@@ -2670,8 +2656,6 @@ BVD - S&A
 A
 
 ja
-
-19-BS
 
 Archäologischer Plan
 
@@ -2711,6 +2695,54 @@ A
 
 ja
 
+WSU 11) - AUE 12)
+
+A
+
+ja
+
+Rechtsgrundlage
+Kanton
+
+Zuständige Fachstelle
+oder Aufsichtsbehörde
+
+Nomenklatur der Strassennamen
+(Gemeinde Basel und Kantonsstrassen)
+
+SG 214.320 § 39
+SG 730.110 § 22
+
+BVD - GVA
+
+16-BS
+
+Nomenklatur der Strassennamen
+(Landgemeinden)
+
+SG 214.320 § 39
+SG 730.110 § 22
+
+[BVD - GVA]
+
+17-BS
+
+Hundesignalisation
+
+SG 365.110 § 4
+
+18-BS
+
+Inventar der schützenswerten Bauten
+
+19-BS
+
+ID
+
+Bezeichnung
+
+15-BS
+
 23-BS
 
 Gastro-Sekundärlärm
@@ -2720,25 +2752,10 @@ SG 563.100 §§ 4,
 SG 563.110 §§ 11,
 20
 
-WSU 11) - AUE 12)
+Zuständigkeit
+Gemeinde
 
-A
-
-ja
-
-24-BS
-
-Zivilschutzkataster
-
-SG 576.100 §§ 1, 3
-SG 576.200 §§ 4, 9
-und 13
-
-JSD 13) - Rettung
-
-B
-
-ja
+ÖREBKataster
 
 Gemeinde
 
@@ -2748,18 +2765,14 @@ X
 
 Gesundheitsdepartement
 Veterinäramt
-Abteilung Kultur
+9) Abteilung Kultur
 10)
 Archäologische Bodenforschung
 11)
 Departement für Wirtschaft, Soziales und Umwelt
 12)
 Amt für Umwelt und Energie
-13)
-Justiz- und Sicherheitsdepartement
 8)
-
-9)
 
 2
 
@@ -2769,20 +2782,26 @@ Geoinformationsverordnung
 
 ID
 
-Bezeichnung
-
-Rechtsgrundlage
-Kanton
+14)
 
 Zugangs-berechtigungsstufe
 
 Downloaddienst
+
+JSD 13) - Rettung
+
+B
+
+ja
 
 BVD - GVA
 
 A
 
 ja
+
+Rechtsgrundlage
+Kanton
 
 Zuständige Fachstelle
 oder Aufsichtsbehörde
@@ -2792,10 +2811,15 @@ Gemeinde
 
 ÖREBKataster
 
+24-BS
+
+Zivilschutzkataster
+
+SG 576.100 §§ 1, 3
+SG 576.200 §§ 4, 9
+und 13
 SG 576.700 §§ 1-4,
 12
-
-14)
 
 26-BS
 
@@ -2863,7 +2887,7 @@ Strassen- und Weglinien (kantonal)
 
 SG 730.100 §§ 96,
 97
-SG 214.320 § 7
+SG 730.110 § 69
 
 BVD - TBA
 
@@ -2879,7 +2903,7 @@ Strassen- und Weglinien (kommunal)
 
 SG 730.100 §§ 96,
 97
-SG 214.320 § 7
+SG 730.110 § 69
 
 [BVD - TBA]
 
@@ -2889,13 +2913,11 @@ A
 
 ja
 
-37-BS
-
 Baulinien (kantonal)
 
 SG 730.100 §§ 96,
 97 und 98
-SG 214.320 § 7
+SG 730.110 § 69
 
 BVD - TBA
 
@@ -2905,28 +2927,17 @@ A
 
 ja
 
-38-BS
+37-BS
 
-Baulinien (kommunal)
+13)
 
-SG 730.100 §§ 96,
-97 und 98
-SG 214.320 § 7
-
-[BVD - TBA]
-
-X
-
-A
-
-ja
+Bezeichnung
 
 Gemeinde
 
 Gemeinde
 
-Gemeinde
-
+Justiz- und Sicherheitsdepartement
 Tiefbauamt
 
 3
@@ -2935,9 +2946,22 @@ Anhang 2 214.305
 
 Geoinformationsverordnung
 
+Zuständigkeit
+Gemeinde
+
+ÖREBKataster
+
 Zugangs-berechtigungsstufe
 
 Downloaddienst
+
+Gemeinde
+
+X
+
+A
+
+ja
 
 BVD - BGI 15)
 
@@ -3030,6 +3054,7 @@ ja
 Langsamverkehr
 
 SG 780.100 § 13
+SG 724.100 § 10
 
 BVD - MOB 17)
 
@@ -3049,6 +3074,77 @@ BVD - MOB
 A
 
 ja
+
+Rechtsgrundlage
+Kanton
+
+Zuständige Fachstelle
+oder Aufsichtsbehörde
+
+Baulinien (kommunal)
+
+SG 730.100 §§ 96,
+97 und 98
+SG 730.110 § 69
+
+[BVD - TBA]
+
+39-BS
+
+Baubegehren Bauprojekte
+
+SG 730.100
+§§ 84 ff.
+SG 730.110 §§ 26,
+37, 38 und 45
+
+40-BS
+
+Gebäudekennzeichnung
+
+41-BS
+
+ID
+
+38-BS
+
+Bezeichnung
+
+15)
+
+Bau- und Gastgewerbeinspektorat
+Kantonales Laboratorium
+17)
+Amt für Mobilität
+16)
+
+4
+
+Anhang 2 214.305
+
+Geoinformationsverordnung
+
+ID
+
+18)
+19)
+
+Bezeichnung
+
+Rechtsgrundlage
+Kanton
+
+Zuständige Fachstelle
+oder Aufsichtsbehörde
+
+Zuständigkeit
+Gemeinde
+
+ÖREBKataster
+
+Zugangs-berechtigungsstufe
+
+Downloaddienst
 
 56-BS
 
@@ -3075,79 +3171,6 @@ A
 
 ja
 
-Bezeichnung
-
-Rechtsgrundlage
-Kanton
-
-Zuständige Fachstelle
-oder Aufsichtsbehörde
-
-39-BS
-
-Baubegehren Bauprojekte
-
-SG 730.100
-§§ 84 ff.
-SG 730.110 §§ 26,
-37, 38 und 45
-
-40-BS
-
-Gebäudekennzeichnung
-
-41-BS
-
-ID
-
-Zuständigkeit
-Gemeinde
-
-ÖREBKataster
-
-15)
-
-Bau- und Gastgewerbeinspektorat
-Kantonales Laboratorium
-17)
-Amt für Mobilität
-16)
-
-4
-
-Anhang 2 214.305
-
-Geoinformationsverordnung
-
-ID
-
-Bezeichnung
-
-Rechtsgrundlage
-Kanton
-
-Zuständige Fachstelle
-oder Aufsichtsbehörde
-
-Zuständigkeit
-Gemeinde
-
-ÖREBKataster
-
-Gemeinde
-
-Zugangs-berechtigungsstufe
-
-Downloaddienst
-
-A
-
-ja
-
-A
-
-ja
-
 58-BS
 
 Versickerungskataster
@@ -3155,6 +3178,10 @@ Versickerungskataster
 SG 783.200 § 4
 
 WSU - AUE
+
+A
+
+ja
 
 60-BS
 
@@ -3164,6 +3191,10 @@ Naturobjekte
 SG 789.100 § 6
 
 BVD - STG 18)
+
+A
+
+ja
 
 62-BS
 
@@ -3262,14 +3293,7 @@ SG 724.140
 
 BVD - TBA
 
-77-BS
-
-Standorte und Perimeter Mobilfunkund Rundfunkantennen
-
-SG 781.110 § 4
-
-WSU - LHA 20)
-
+Gemeinde
 X
 
 Gemeinde
@@ -3287,17 +3311,8 @@ A
 
 ja
 
-A
-
-ja
-
-18)
-
 Stadtgärtnerei
 Amt für Wirtschaft und Arbeit
-20)
-Lufthygieneamt beider Basel
-19)
 
 5
 
@@ -3305,17 +3320,28 @@ Anhang 2 214.305
 
 Geoinformationsverordnung
 
-21)
+20)
 
 Zugangs-berechtigungsstufe
 
 Downloaddienst
+
+WSU - LHA 20)
+
+A
+
+ja
+
+SG 730.100 § 120
+SG 730.110 § 86
 
 BVD - S&A
 
 B
 
 ja
+
+Karten der öffentlichen Statistik
 
 SG 153.260 § 20
 
@@ -3324,6 +3350,8 @@ PD - StatA
 A
 
 ja
+
+80-BS
 
 Öffentlicher Raum
 
@@ -3371,8 +3399,7 @@ ja
 
 88-BS
 
-Verkehrsberuhigte Zonen (Gemeinde
-Basel und Kantonsstrassen)
+Verkehrsberuhigte Zonen
 
 SG 780.100 § 13
 SG 952.300 § 1,
@@ -3442,51 +3469,37 @@ A
 
 ja
 
-93-BS
-
-Recyclingstellen
-
-SG 780.100 §§ 23,
-31
-
-[BVD - TBA]
-
-Gemeinde
-
-A
-
-ja
-
-ID
-
-Bezeichnung
-
 Rechtsgrundlage
 Kanton
 
 Zuständige Fachstelle
 oder Aufsichtsbehörde
 
+Standorte und Perimeter Mobilfunkund Rundfunkantennen
+
+SG 781.110 § 4
+
 78-BS
 
 Leitbild Strassenbäume (Gemeinde
 Basel)
 
-SG 730.100 § 120
-SG 730.110 § 86
-
 79-BS
 
-Karten der öffentlichen Statistik
+ID
 
-80-BS
+Bezeichnung
+
+77-BS
 
 Zuständigkeit
 Gemeinde
 
 ÖREBKataster
 
-Kantonspolizei
+Lufthygieneamt beider Basel
+
+21) Kantonspolizei
 
 6
 
@@ -3512,6 +3525,19 @@ Gemeinde
 Zugangs-berechtigungsstufe
 
 Downloaddienst
+
+A
+
+ja
+
+93-BS
+
+Recyclingstellen
+
+SG 780.100 §§ 23,
+31
+
+[BVD - TBA]
 
 94-BS
 
@@ -3563,6 +3589,8 @@ SG 410.100 §§ 2,
 
 98-BS
 100-BS
+
+Gemeinde
 
 [ED - ZD]
 
@@ -3633,26 +3661,13 @@ A
 
 ja
 
-104-BS
-
-Kinder- und Jugendangebote
-
-SG 415.100 § 13
-
-ED - JFS
-
-A
-
-ja
-
 Gemeinde
 
 22)
 
 Erziehungsdepartement
 Zentrale Dienste
-24)
-Kantons- und Stadtentwicklung
+24) Kantons- und Stadtentwicklung
 23)
 
 7
@@ -3662,8 +3677,6 @@ Anhang 2 214.305
 Geoinformationsverordnung
 
 ID
-
-25)
 
 Bezeichnung
 
@@ -3681,6 +3694,18 @@ Gemeinde
 Zugangs-berechtigungsstufe
 
 Downloaddienst
+
+104-BS
+
+Kinder- und Jugendangebote
+
+SG 415.100 § 13
+
+ED - JFS
+
+A
+
+ja
 
 105-BS
 
@@ -3805,19 +3830,7 @@ A
 
 ja
 
-116-BS
-
-Öffentliche Parkierungsanlagen
-
-SG 780.100 § 17
-
-BVD - MOB
-
-A
-
-ja
-
-Bereich Gesundheitsversorgung
+25) Bereich Gesundheitsversorgung
 
 8
 
@@ -3826,9 +3839,6 @@ Anhang 2 214.305
 Geoinformationsverordnung
 
 ID
-
-26)
-27)
 
 Bezeichnung
 
@@ -3846,6 +3856,18 @@ Gemeinde
 Zugangs-berechtigungsstufe
 
 Downloaddienst
+
+116-BS
+
+Öffentliche Parkierungsanlagen
+
+SG 780.100 § 17
+
+BVD - MOB
+
+A
+
+ja
 
 117-BS
 
@@ -3900,7 +3922,7 @@ Gebietseinteilung Feuerpolizei
 
 SG 735.200 § 1
 
-GVBS 26) – FP 27)
+GVBS 26) - FP 27)
 
 A
 
@@ -3962,20 +3984,8 @@ B
 
 ja
 
-128-BS
-
-Polizeiposten
-
-SG 510.100 § 2
-
-JSD - KAPO
-
-A
-
-ja
-
-Gebäudeversicherung Basel-Stadt
-Feuerpolizei
+26) Gebäudeversicherung Basel-Stadt
+27) Feuerpolizei
 
 9
 
@@ -3987,26 +3997,46 @@ Zugangs-berechtigungsstufe
 
 Downloaddienst
 
+JSD - KAPO
+
+A
+
+ja
+
+Archäologische Informationsstellen
+
+SG 497.100 §§ 4
+Abs. 1bis, 5 Abs. 2
+Ziff. 7
+SG 497.120 § 4
+Abs. 1 Ziff. 6
+
 PD - AK
 
 A
 
 ja
 
+130-BS
+
+Angebot Behindertenhilfe
+
 SG 869.700
 SG 869.100
 
-WSU-ASB28
+WSU - ASB28)
 
 A
 
 ja
 
+131-BS
+
 Gebietseinteilung Tiefbauamt
 
 SG 153.100 §32
 
-BVD-TBA
+BVD - TBA
 
 A
 
@@ -4018,7 +4048,7 @@ Strassenverkehrsunfälle
 
 SG 952.200 §7a
 
-JSD-KAPO
+JSD - KAPO
 
 A
 
@@ -4031,7 +4061,7 @@ Grundlagen der Parkraumbewirtschaftung
 SG 730.310 §§ 5,
 11
 
-BVD-MOB
+BVD - MOB
 
 A
 
@@ -4043,7 +4073,7 @@ Grundwasserstand und -temperatur
 
 SG 771.510 §7
 
-WSU-AUE
+WSU - AUE
 
 A
 
@@ -4056,11 +4086,85 @@ Fokusgebiete Stadtklimakonzept
 SG 780.100
 SG 730.100
 
-BVD-S&A
+BVD - S&A
 
 A
 
 ja
+
+136-BS
+
+Allmendverwaltung Gebührenzonen
+
+SG 724.910
+SG 724.115 §2
+Abs. 1
+
+BVD - TBA
+
+A
+
+Ja
+
+137-BS
+
+Spielgruppen mit Sprachförderung
+
+ED - JFS
+
+A
+
+Ja
+
+Rechtsgrundlage
+Kanton
+
+Zuständige Fachstelle
+oder Aufsichtsbehörde
+
+Polizeiposten
+
+SG 510.100 § 2
+
+129-BS
+
+ID
+
+128-BS
+
+Bezeichnung
+
+SG 410.100 §56a
+SG 412.400
+
+Zuständigkeit
+Gemeinde
+
+ÖREBKataster
+
+28) Amt für Sozialbeiträge
+
+10
+
+Anhang 2 214.305
+
+Geoinformationsverordnung
+
+Zugangs-berechtigungsstufe
+
+Downloaddienst
+
+GD - MD
+
+B
+
+Ja
+
+IWB
+
+A
+
+Ja
 
 Bezeichnung
 
@@ -4070,41 +4174,34 @@ Kanton
 Zuständige Fachstelle
 oder Aufsichtsbehörde
 
-129-BS
+138-BS
 
-Archäologische Informationsstellen
+Übertragbare Krankheiten
 
-SG 497.100 §§ 4
-Abs. 1bis, 5 Abs. 2
-Ziff. 7
-SG 497.120 § 4
-Abs. 1 Ziff. 6
+SR 818.101
+Art. 15, 47 und 58
 
-130-BS
+139-BS
 
-Angebot Behindertenhilfe
+Fernwärme Versorgungsgebiet
 
-131-BS
+SG 772.300
 
 ID
-
-28
 
 Zuständigkeit
 Gemeinde
 
 ÖREBKataster
 
-Amt für Sozialbeiträge
-
-10
+11
 
 Anhang 3 214.305
 
 Geoinformationsverordnung
 
 Anhang III
-Katalog der "anderen Geodaten"1
+Katalog der "anderen Geodaten" 1)
 
 Zuständige Fachstelle
 Kanton
@@ -4215,17 +4312,6 @@ B
 
 ja
 
-16-Geo
-
-Dichte der Einwohner und
-Beschäftigten
-
-BVD - S&A
-
-B
-
-ja
-
 17-Geo
 
 Siedlungsentwicklung seit
@@ -4284,30 +4370,6 @@ A
 
 ja
 
-1) Fassung vom 2. März 2023, in Kraft seit 1. April 2023 (KB 19.04.2023)
-2) Grundbuch- und Vermessungsamt
-3) Finanzdepartement
-
-4) Immobilien Basel-Stadt
-
-5) Departement für Wirtschaft, Soziales und Umwelt
-6) Amt für Umwelt und Energie
-7) Gesundheitsdepartement
-8) Medizinische Dienste
-
-1
-
-Anhang 3 214.305
-
-Geoinformationsverordnung
-
-ID
-
-Bezeichnung
-
-Zuständige Fachstelle
-Kanton
-
 24-Geo
 
 Abfuhrzonen Gemeinden
@@ -4315,10 +4377,20 @@ Riehen und Bettingen
 
 Gemeinde
 
-Zugangs-berechtigungsstufe
 A
 
-Downloaddienst
 ja
 
-2
+1) Fassung vom 5. März 2024, in Kraft seit 1. April 2024 (KB 03.04.2024)
+2) Grundbuch- und Vermessungsamt
+3)
+
+Finanzdepartement
+
+4) Immobilien Basel-Stadt
+5) Departement für Wirtschaft, Soziales und Umwelt
+6) Amt für Umwelt und Energie
+7) Gesundheitsdepartement
+8) Medizinische Dienste
+
+1
