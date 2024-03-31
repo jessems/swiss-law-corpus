@@ -4,8 +4,8 @@ sr: "412.101.221.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/98"
 title: "Ordonnance du SEFRI du 19 janvier 2018 sur la formation professionnelle initiale de termineuse en habillage horloger/termineur en habillage horloger avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/98/20180301/fr/xml/fedlex-data-admin-ch-eli-cc-2018-98-20180301-fr-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/98/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2018-98-20240401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale<br>de termineuse en habillage horloger/termineur en habillage horloger[^1]* avec certificat fédéral de capacité (CFC)
 
-du 19 janvier 2018 (Etat le 1<sup>er</sup> mars 2018)
+du 19 janvier 2018 (État le 1<sup>er</sup> avril 2024)
 
 | 49707 | Termineuse en habillage horloger CFC/ Termineur en habillage horloger CFC |
 |---|---|
@@ -22,7 +22,7 @@ du 19 janvier 2018 (Etat le 1<sup>er</sup> mars 2018)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
 arrête:
 
@@ -118,7 +118,7 @@ Les personnes en formation doivent obligatoirement acquérir les compétences op
 
 <sup>3</sup> Les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^6], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -145,7 +145,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent admettre des langues d’enseignement supplémentaires.
 
@@ -168,7 +168,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^6] édicté par l’organisation du monde du travail compétente est disponible au moment de l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible au moment de l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -273,7 +273,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
   connaissances professionnelles d’une durée de 3 heures; les règles suivantes s’appliquent:
   - 1. le domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
   - 2. il fait l’objet d’un examen écrit et porte sur l’ensemble des domaines de compétences opérationnelles;
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -391,7 +391,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 15 décembre 2010 sur la formation professionnelle initiale de termineur en habillage horloger avec certificat fédéral de capacité (CFC)[^8] est abrogée.
+L’ordonnance du SEFRI du 15 décembre 2010 sur la formation professionnelle initiale de termineur en habillage horloger avec certificat fédéral de capacité (CFC)[^10] est abrogée.
 
 ###### Art. 26 Dispositions transitoires et première application de dispositions particulières
 
@@ -408,8 +408,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2018.
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: RS 412.101.241
-[^6]: Le plan de formation du 19 janvier 2018 est disponible sur le site Internet du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^7]: RS 412.101.241
-[^8]: [RO 2011 285, 2017 7331 ch. I 110 et ch. II 110]
+[^8]: Le plan de formation du 19 janvier 2018 est disponible sur le site Internet du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^9]: RS 412.101.241
+[^10]: [RO 2011 285, 2017 7331 ch. I 110 et ch. II 110]
