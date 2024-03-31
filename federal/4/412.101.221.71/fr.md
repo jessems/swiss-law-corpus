@@ -4,25 +4,25 @@ sr: "412.101.221.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/731"
 title: "Ordonnance du SEFRI du 5 septembre 2011 sur la formation professionnelle initiale de mécanicienne en motocycles de petite cylindrée et cycles/mécanicien en motocycles de petite cylindrée et cycles avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/731/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-731-20180101-fr-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/731/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2011-731-20240401-fr-xml-8.xml"
 format: "akn"
 ---
 
 412.101.221.71
 
-Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de mécanicienne en motocycles de petite cylindrée et cycles/ mécanicien en motocycles de petite cylindrée et cycles avec certificat fédéral de capacité (CFC)**[^1]***
+Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de mécanicienne en motocycles de petite cylindrée et cycles/ mécanicien en motocycles de petite cylindrée et cycles avec certificat fédéral de capacité (CFC)[^1]*
 
-du 5 septembre 2011 (Etat le 1<sup>er</sup> janvier 2018)
+du 5 septembre 2011 (État le 1<sup>er</sup> avril 2024)
 
 | 46106 | Mécanicienne en motocycles de petite cylindrée et cycles CFC/ Mécanicien en motocycles de petite cylindrée et cycles CFC Kleinmotorrad- und Fahrradmechanikerin EFZ/ Kleinmotorrad- und Fahrradmechaniker EFZ Meccanica di motoleggere e biciclette AFC/ Meccanico di motoleggere e biciclette AFC |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:*[^5]*
+arrête:[^6]
 
 # Section 1 Objet et durée
 
@@ -59,54 +59,54 @@ Les mécaniciens en motocycles de petite cylindrée et cycles de niveau CFC maî
 La formation comprend les compétences opérationnelles ci-après dans les domaines de compétences opérationnelles suivants:
 
 - a.
-  Entretenir et réparer des cadres et des châssis:
-  - 1. contrôler et remplacer des cadres;
-  - 2. contrôler, assembler et monter des roues, des roulements de roues et des pneus;
-  - 3. contrôler, entretenir et remplacer des suspensions de roues et des directions;
-  - 4. contrôler, entretenir, remettre en état de marche des suspensions et des amortisseurs;
-  - 5. contrôler, entretenir et remette en état de marche des dispositifs de freinage.
+  entretenir et réparer des cadres et des châssis:
+  - 1. contrôler et remplacer des cadres,
+  - 2. contrôler, assembler et monter des roues, des roulements de roues et des pneus,
+  - 3. contrôler, entretenir et remplacer des suspensions de roues et des directions,
+  - 4. contrôler, entretenir, remettre en état de marche des suspensions et des amortisseurs,
+  - 5. contrôler, entretenir et remette en état de marche des dispositifs de freinage;
 - b.
-  Assurer la maintenance et réparer des éléments de transmission et de changement de vitesse:
-  - 1. contrôler et entretenir des transmissions par chaîne et des changements de vitesse par dérailleur;
-  - 2. contrôler et entretenir des boîtes à vitesses intégrées;
-  - 3. contrôler et remettre en état de marche des embrayages;
-  - 4. contrôler et entretenir des boîtes à vitesses;
-  - 5. contrôler et entretenir des boîtes à vitesses à réglage continu.
+  assurer la maintenance et réparer des éléments de transmission et de changement de vitesse:
+  - 1. contrôler et entretenir des transmissions par chaîne et des changements de vitesse par dérailleur,
+  - 2. contrôler et entretenir des boîtes à vitesses intégrées,
+  - 3. contrôler et remettre en état de marche des embrayages,
+  - 4. contrôler et entretenir des boîtes à vitesses,
+  - 5. contrôler et entretenir des boîtes à vitesses à réglage continu;
 - c.
-  Assurer la maintenance et réparer des composants de moteurs et des systèmes de gestion des moteurs:
-  - 1. contrôler et remplacer des cylindres, des culasses et des embiellages;
-  - 2. contrôler, régler et remplacer des éléments de pilotage des moteurs;
-  - 3. contrôler, entretenir, établir des diagnostics des installations de gestion des carburants et des gaz d’échappement et éliminer des défectuosités;
-  - 4. contrôler et entretenir des systèmes de graissage et de refroidissement.
+  assurer la maintenance et réparer des composants de moteurs et des systèmes de gestion des moteurs:
+  - 1. contrôler et remplacer des cylindres, des culasses et des embiellages,
+  - 2. contrôler, régler et remplacer des éléments de pilotage des moteurs,
+  - 3. contrôler, entretenir, établir des diagnostics des installations de gestion des carburants et des gaz d’échappement et éliminer des défectuosités,
+  - 4. contrôler et entretenir des systèmes de graissage et de refroidissement;
 
 - d.
-  Assurer la maintenance et réparer des éléments électriques et électroniques:
-  - 1. contrôler, entretenir, établir des diagnostics et remplacer des batteries de démarrage;
-  - 2. contrôler, localiser des défectuosités et remettre en état de marche des dispositifs de charge;
-  - 3. contrôler, localiser des dérangements et remettre en état de marche des dispositifs de démarrage;
-  - 4. contrôler, localiser des dérangements et remettre en état de marche des dispositifs d’allumage;
-  - 5. contrôler, régler, équiper des dispositifs d’éclairage et de signalisation, localiser des défectuosités et les éliminer.
+  assurer la maintenance et réparer des éléments électriques et électroniques:
+  - 1. contrôler, entretenir, établir des diagnostics et remplacer des batteries de démarrage,
+  - 2. contrôler, localiser des défectuosités et remettre en état de marche des dispositifs de charge,
+  - 3. contrôler, localiser des dérangements et remettre en état de marche des dispositifs de démarrage,
+  - 4. contrôler, localiser des dérangements et remettre en état de marche des dispositifs d’allumage,
+  - 5. contrôler, régler, équiper des dispositifs d’éclairage et de signalisation, localiser des défectuosités et les éliminer;
 - e.
-  Assurer la communication interne et utiliser un langage technique correct:
-  - 1. utiliser des termes techniques lors de discussions internes, expliquer les interactions et conduire des entretiens techniques;
-  - 2. déterminer des éléments et des critères de mesure électrique, mesurer des éléments, établir des diagnostics et remplacer des éléments;
-  - 3. exécuter des processus de finition en tenant compte des propriétés des matériaux et des matières consommables et auxiliaires;
-  - 4. rechercher, interpréter, compléter des informations techniques et les utiliser lors d’échanges d’informations en interne.
+  assurer la communication interne et utiliser un langage technique correct:
+  - 1. utiliser des termes techniques lors de discussions internes, expliquer les interactions et conduire des entretiens techniques,
+  - 2. déterminer des éléments et des critères de mesure électrique, mesurer des éléments, établir des diagnostics et remplacer des éléments,
+  - 3. exécuter des processus de finition en tenant compte des propriétés des matériaux et des matières consommables et auxiliaires,
+  - 4. rechercher, interpréter, compléter des informations techniques et les utiliser lors d’échanges d’informations en interne;
 - f.
-  Répondre aux souhaits des clients, concevoir et mettre en œuvre des procédures de travail propres à l’entreprise et des mesures de protection de l’environnement:
-  - 1. utiliser des moyens de communication dans les contacts avec les clients et dans la communication interne et externe;
-  - 2. rechercher, interpréter et utiliser des informations requises en français et en anglais sur la maintenance et la réparation;
-  - 3. prendre en compte les souhaits et les informations des clients. Questionner, informer et conseiller les clients. Remettre des véhicules et évaluer des ordres avec les clients.
-  - 4. planifier et préparer des ordres de travail. Appliquer le système qualité de l’entreprise. Contrôler, évaluer et documenter le travail effectué;
-  - 5. commander, préparer et documenter des pièces de rechange. Gérer le stock de pièces de rechange;
+  répondre aux souhaits des clients, concevoir et mettre en œuvre des procédures de travail propres à l’entreprise et des mesures de protection de l’environnement:
+  - 1. utiliser des moyens de communication dans les contacts avec les clients et dans la communication interne et externe,
+  - 2. rechercher, interpréter et utiliser des informations requises en français et en anglais sur la maintenance et la réparation,
+  - 3. prendre en compte les souhaits et les informations des clients. Questionner, informer et conseiller les clients. Remettre des véhicules et évaluer des ordres avec les clients,
+  - 4. planifier et préparer des ordres de travail. Appliquer le système qualité de l’entreprise. Contrôler, évaluer et documenter le travail effectué,
+  - 5. commander, préparer et documenter des pièces de rechange. Gérer le stock de pièces de rechange,
   - 6. consulter, interpréter et appliquer des prescriptions techniques, ainsi que des prescriptions sur la sécurité du travail, sur la prévention des accidents et sur la protection de l’environnement;
 
 - g.
-  Utiliser et entretenir des appareils et des installations:
-  - 1. ranger, entretenir et utiliser des installations, des machines et des appareils;
-  - 2. utiliser, entretenir et ranger les outils de l’atelier et personnels;
-  - 3. utiliser des systèmes informatiques pour élaborer des documents, pour gérer et échanger des données et pour rechercher des informations;
-  - 4. évaluer les véhicules des clients et éliminer des pannes. Préparer des véhicules neufs ou d’occasion pour l’admission à la circulation. Effectuer des courses d’essai.
+  utiliser et entretenir des appareils et des installations:
+  - 1. ranger, entretenir et utiliser des installations, des machines et des appareils,
+  - 2. utiliser, entretenir et ranger les outils de l’atelier et personnels,
+  - 3. utiliser des systèmes informatiques pour élaborer des documents, pour gérer et échanger des données et pour rechercher des informations,
+  - 4. évaluer les véhicules des clients et éliminer des pannes. Préparer des véhicules neufs ou d’occasion pour l’admission à la circulation. Effectuer des courses d’essai,
   - 5. utiliser et entretenir des testeurs assistés par ordinateur de l’atelier et personnels.
 
 ###### Art. 5 Examen de conduite
@@ -115,7 +115,7 @@ Les personnes en formation dans la profession de mécanicien en motocycles de pe
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 6[^6]
+###### Art. 6[^7]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -123,7 +123,7 @@ Les personnes en formation dans la profession de mécanicien en motocycles de pe
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^8], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -172,7 +172,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 10 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -241,7 +241,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
 
-###### Art. 18 Etendue et organisation de la procédure de qualification avec examen final
+###### Art. 18 Étendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -249,7 +249,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 12 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Les documents relatifs aux cours interentreprises peuvent être utilisés comme aides.
 - b. connaissances professionnelles d’une durée de 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 1 heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -350,8 +350,8 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 31 janvier 2002 concernant l’apprentissage et l’examen de fin d’apprentissage de mécanicienne deux-roues/mécanicien deux-roues (motocycles de petite cylindrée)[^9];
-- b. le programme d’enseignement professionnel du 31 janvier 2002 pour les mécaniciennes deux-roues/mécaniciens deux-roues (motocycles de petite cylindrée)[^10].
+- a. le règlement du 31 janvier 2002 concernant l’apprentissage et l’examen de fin d’apprentissage de mécanicienne deux-roues/mécanicien deux-roues (motocycles de petite cylindrée)[^11];
+- b. le programme d’enseignement professionnel du 31 janvier 2002 pour les mécaniciennes deux-roues/mécaniciens deux-roues (motocycles de petite cylindrée)[^12].
 
 <sup>2</sup> L’approbation du règlement du 9 octobre 2002 des cours d’introduction Mécanicien en motocycles/Mécanicienne en motocycles, Mécanicien/Mécanicienne deux-roues (cycles) et Mécanicien/Mécanicienne deux-roues (motocycles de petite cylindrée) est révoquée.
 
@@ -370,10 +370,12 @@ Sont abrogés:
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 123 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Nouvelle teneur selon le ch. II 123 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^7]: RS 412.101.241
-[^8]: RS 412.101.241
-[^9]: FF 2002 4358
-[^10]: FF 2002 4358
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 123 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Nouvelle teneur selon le ch. II 123 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^9]: RS 412.101.241
+[^10]: RS 412.101.241
+[^11]: FF 2002 4358
+[^12]: FF 2002 4358

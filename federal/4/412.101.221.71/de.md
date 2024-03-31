@@ -4,25 +4,25 @@ sr: "412.101.221.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/731"
 title: "Verordnung des SBFI vom 5. September 2011 über die berufliche Grundbildung Kleinmotorrad- und Fahrradmechanikerin/Kleinmotorrad- und Fahrradmechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/731/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2011-731-20180101-de-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/731/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2011-731-20240401-de-xml-8.xml"
 format: "akn"
 ---
 
 412.101.221.71
 
-Verordnung des SBFI<sup><br></sup>über die berufliche Grundbildung <br>Kleinmotorrad- und Fahrradmechanikerin/<br>Kleinmotorrad- und Fahrradmechaniker <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Kleinmotorrad- und Fahrradmechanikerin/<br>Kleinmotorrad- und Fahrradmechaniker <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 5. September 2011 (Stand am 1. Januar 2018)
+vom 5. September 2011 (Stand am 1. April 2024)
 
 | 46106 | Kleinmotorrad- und Fahrradmechanikerin EFZ/ Kleinmotorrad- und Fahrradmechaniker EFZ Mécanicienne en motocycles de petite cylindrée et cycles CFC/ Mécanicien en motocycles de petite cylindrée et cycles CFC Meccanica di motoleggere e biciclette AFC/ Meccanico di motoleggere e biciclette AFC |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
-verordnet:*[^4]*
+verordnet:[^5]
 
 # 1. Abschnitt: Gegenstand, und Dauer
 
@@ -59,40 +59,40 @@ Kleinmotorrad- und Fahrradmechanikerinnen und Kleinmotorrad- und Fahrradmechanik
 Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachstehenden Handlungskompetenzen:
 
 - a.
-  Warten und reparieren von Rahmen und Fahrwerksteilen:
+  warten und reparieren von Rahmen und Fahrwerksteilen:
   - 1. Rahmen prüfen und ersetzen,
   - 2. Räder, Radlager und Bereifungen prüfen, zusammenstellen und montieren,
   - 3. Radaufhängungen und Lenkungen prüfen, instand halten und ersetzen,
   - 4. Federungen und Dämpfungen prüfen, instand halten und instand setzen,
   - 5. Bremsanlagen prüfen, instand halten und instand setzen;
 - b.
-  Warten und reparieren von Antriebsbauteilen und Schaltkomponenten:
+  warten und reparieren von Antriebsbauteilen und Schaltkomponenten:
   - 1. Kettenantriebe und Kettenschaltungen prüfen und instand halten,
   - 2. Nabengetriebe prüfen und instand halten,
   - 3. Kupplungen prüfen und instand setzen,
   - 4. Getriebe prüfen und instand halten,
   - 5. Stufenlose Antriebe prüfen und instand halten;
 - c.
-  Warten und reparieren von Motorkomponenten und Motormanagementsystemen:
+  warten und reparieren von Motorkomponenten und Motormanagementsystemen:
   - 1. Zylinder, Zylinderköpfe und Kurbeltriebe prüfen und ersetzen,
   - 2. Motorsteuerungsbauteile prüfen, einstellen und ersetzen,
   - 3. Treibstoff- und Abgasanlagen prüfen, instand halten, diagnostizieren und Fehler beheben,
   - 4. Schmier- und Kühlsysteme prüfen und instand halten;
 - d.
-  Warten und reparieren von elektrischen und elektronischen Anlagen:
+  warten und reparieren von elektrischen und elektronischen Anlagen:
   - 1. Starterbatterien prüfen und instand halten, diagnostizieren und ersetzen,
   - 2. Ladeanlagen prüfen. Fehler lokalisieren und instand setzen,
   - 3. Starteranlagen prüfen, Fehler lokalisieren und instand setzen,
   - 4. Zündanlagen prüfen, Fehler lokalisieren und instand setzen,
   - 5. Beleuchtungs- und Signalanlagen prüfen, einstellen, erstausrüsten, Fehler lokalisieren und beheben;
 - e.
-  Sicherstellen der internen Kommunikation und verwenden der korrekten Fachsprache:
+  sicherstellen der internen Kommunikation und verwenden der korrekten Fachsprache:
   - 1. Technische Begriffe im internen Kommunikationsprozess anwenden, Zusammenhänge erklären und Fachgespräche führen,
   - 2. Elektrische Elemente und Messgrössen bestimmen, Bauteile ausmessen, diagnostizieren und ersetzen,
   - 3. Fertigungsverfahren unter Berücksichtigung der Werkstoff-, Betriebs- und Hilfsstoffeigenschaften durchführen,
   - 4. Technische Informationen suchen, interpretieren, ergänzen und im internen Informationsaustausch anwenden;
 - f.
-  Umsetzen und gestalten von Kundenwünschen, betriebsinternen Arbeitsabläufen und Massnahmen zum Umweltschutz:
+  umsetzen und gestalten von Kundenwünschen, betriebsinternen Arbeitsabläufen und Massnahmen zum Umweltschutz:
   - 1. Kommunikationsmittel für den Kundenkontakt sowie für externe und interne Kommunikationsprozesse einsetzen,
   - 2. Wartungs- und Reparaturinformationen auf Deutsch und Englisch suchen, interpretieren und einsetzen,
   - 3. Kundenwünsche und Informationen entgegennehmen. Kunden befragen, informieren, beraten. Fahrzeuge übergeben und Auftrag mit Kunden auswerten,
@@ -100,7 +100,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
   - 5. Ersatzteile auftragsbezogen anfordern, bereitstellen und dokumentieren, Ersatzteillager bewirtschaften,
   - 6. Vorschriften zur Arbeitssicherheit, zum Unfall- und Umweltschutz sowie technische Verordnungen nachschlagen, interpretieren und anwenden;
 - g.
-  Einsetzen und unterhalten von Geräten und Einrichtungen:
+  einsetzen und unterhalten von Geräten und Einrichtungen:
   - 1. Einrichtungen, Maschinen und Geräte ordnen, instand halten und einsetzen,
   - 2. Werkzeuge der Werkstatt und eigene Werkzeuge anwenden, instand halten und ordnen,
   - 3. Datenkommunikationssysteme zum Erstellen von Dokumenten, zum Verwalten und austauschen von Daten sowie zum Suchen von Informationen einsetzen,
@@ -113,7 +113,7 @@ Lernende im Beruf Kleinmotor- und Fahrradmechanikerin/Kleinmotorrad- und Fahrrad
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 6[^5]
+###### Art. 6[^6]
 
 <sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
@@ -121,7 +121,7 @@ Lernende im Beruf Kleinmotor- und Fahrradmechanikerin/Kleinmotorrad- und Fahrrad
 
 <sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^7] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -170,7 +170,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 10 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
 
@@ -247,7 +247,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 12 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -348,8 +348,8 @@ Die Kommission hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 31. Januar 2002[^8] über die Ausbildung und die Lehrabschlussprüfung der Zweiradmechanikerin/des Zweiradmechanikers (Kleinmotorräder);
-- b. der Lehrplan vom 31. Januar 2002[^9] für den beruflichen Unterricht der Zweiradmechanikerin/des Zweiradmechanikers (Kleinmotorräder).
+- a. das Reglement vom 31. Januar 2002[^10] über die Ausbildung und die Lehrabschlussprüfung der Zweiradmechanikerin/des Zweiradmechanikers (Kleinmotorräder);
+- b. der Lehrplan vom 31. Januar 2002[^11] für den beruflichen Unterricht der Zweiradmechanikerin/des Zweiradmechanikers (Kleinmotorräder).
 
 <sup>2</sup> Die Genehmigung des Reglements vom 9. Oktober 2002 über die Einführungskurse für Motorradmechanikerin/Motorradmechaniker, Zweiradmechanikerin/Zweiradmechaniker (Fahrräder) und Zweiradmechanikerin/Zweiradmechaniker (Kleinmotorräder) wird widerrufen.
 
@@ -367,10 +367,12 @@ Es werden aufgehoben:
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: Fassung gemäss Ziff. I 123 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^5]: Fassung gemäss Ziff. II 123 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^6]: SR 412.101.241
-[^7]: SR 412.101.241
-[^8]: BBl 2002 4683
-[^9]: BBl 2002 4683
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: Fassung gemäss Ziff. I 123 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: Fassung gemäss Ziff. II 123 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^8]: SR 412.101.241
+[^9]: SR 412.101.241
+[^10]: BBl 2002 4683
+[^11]: BBl 2002 4683
