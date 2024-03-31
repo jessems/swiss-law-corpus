@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/310"
 title: "Ordinanza della SEFRI del 7 giugno 2023 sulla formazione professionale di base Estetista con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/310/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2023-310-20240101-it-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/310/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2023-310-20240401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,14 +12,14 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Estetista <br>con attestato federale di capacità (AFC)
 
-del 7 giugno 2023 (Stato 1° gennaio 2024)
+del 7 giugno 2023 (Stato 1° aprile 2024)
 
 | 82113 | Estetista AFC Kosmetikerin EFZ / Kosmetiker EFZ Esthéticienne CFC / Esthéticien CFC |
 |---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
 
 ordina:
 
@@ -27,7 +27,7 @@ ordina:
 
 ###### Art. 1 Profilo professionale
 
-Le estetiste[^4] con attestato federale di capacità (AFC) svolgono in particolare le attività seguenti e si contraddistinguono per le conoscenze, capacità e attitudini sotto indicate:
+Le estetiste[^5] con attestato federale di capacità (AFC) svolgono in particolare le attività seguenti e si contraddistinguono per le conoscenze, capacità e attitudini sotto indicate:
 
 - a. svolgono trattamenti di cura e estetici del corpo e del viso su clienti di ogni età, soddisfacendo necessità e desideri con empatia e professionalità; comunicano in modo appropriato alla situazione e all’interlocutore e pongono il benessere del cliente sempre al primo posto;
 - b. conducono colloqui di anamnesi e svolgono valutazioni della pelle, del viso e del corpo, ne documentano i risultati e i trattamenti individuali che pianificano in base a essi.
@@ -100,7 +100,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 <sup>3</sup> Gli aspetti specifici della professione inerenti allo sviluppo sostenibile sono trasmessi in tutti i luoghi di formazione.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate nell’allegato 2 del piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’ articolo 4*a* capoverso 1[^6] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate nell’allegato 2 del piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo; tali precauzioni particolari sono fissate nell’allegato 2 del piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -127,7 +127,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -156,7 +156,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^6] delle competenti organizzazioni del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] delle competenti organizzazioni del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -269,7 +269,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 1 | Organizzazione dei processi aziendali <br>Registrazione delle informazioni relative allo stato della pelle e del corpo e pianificazione dei trattamenti <br>Trattamenti viso, collo, nuca e décolleté | 60 % |
 | 2 | Accoglienza e fidelizzazione della clientela <br>Trattamento di varie parti del corpo | 40 % |
 
-- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -376,7 +376,7 @@ Sono responsabili dei corsi interaziendali:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 12 dicembre 2006<sup>[^8]</sup> sulla formazione professionale di base Estetista con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 12 dicembre 2006<sup>[^10]</sup> sulla formazione professionale di base Estetista con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -394,9 +394,11 @@ La presente ordinanza entra in vigore il 1° gennaio 2024.
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: La denominazione al femminile si applica a tutte le persone senza distinzione di genere.
-[^5]: RS 412.101.241
-[^6]: Il piano del 7 giu. 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
+[^5]: La denominazione al femminile si applica a tutte le persone senza distinzione di genere.
+[^6]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^7]: RS 412.101.241
-[^8]: [RU 2007 353; 2016 3647]
+[^8]: Il piano del 7 giu. 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^9]: RS 412.101.241
+[^10]: [RU 2007 353; 2016 3647]
