@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/692"
 title: "Verordnung 5 vom 28. September 2007 zum Arbeitsgesetz (Jugendarbeitsschutzverordnung, ArGV 5)"
 short: "ArGV 5"
 lang: "de"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/692/20180701/de/xml/fedlex-data-admin-ch-eli-cc-2007-692-20180701-de-xml-6.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/692/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2007-692-20240401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung 5 <br>zum Arbeitsgesetz
 
 (Jugendarbeitsschutzverordnung, ArGV 5)
 
-vom 28. September 2007 (Stand am 1. Juli 2018)
+vom 28. September 2007 (Stand am 1. April 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -42,27 +42,45 @@ Soweit diese Verordnung keine besonderen Bestimmungen enthält, gelten das Arbei
 
 # 2. Abschnitt: Besondere Tätigkeiten
 
-###### Art. 4 Gefährliche Arbeiten (Art. 29 Abs. 3 ArG)
+###### Art. 4[^3] Gefährliche Arbeiten: Grundsätze
 
 <sup>1</sup> Jugendliche dürfen nicht für gefährliche Arbeiten beschäftigt werden.
 
-<sup>1bis</sup> Jugendliche mit einem eidgenössischen Berufsattest (EBA) oder einem eidgenössischen Fähigkeitszeugnis (EFZ) dürfen für gefährliche Arbeiten beschäftigt werden, wenn sie diese im Rahmen des erlernten Berufs ausführen.[^3]
+<sup>2</sup> Als gefährlich gelten alle Arbeiten, die ihrer Natur nach oder aufgrund der Um-stände, unter denen sie verrichtet werden, die Gesundheit, die Ausbildung und die Sicherheit der Jugendlichen sowie deren physische und psychische Entwicklung beeinträchtigen können.
 
-<sup>2</sup> Als gefährlich gelten alle Arbeiten, die ihrer Natur nach oder aufgrund der Umstände, unter denen sie verrichtet werden, die Gesundheit, die Ausbildung und die Sicherheit der Jugendlichen sowie deren physische und psychische Entwicklung beeinträchtigen können.
+<sup>3</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF) legt fest, welche Arbeiten nach der Erfahrung und dem Stand der Technik als gefährlich gelten. Es berücksichtigt dabei, dass bei Jugendlichen mangels Erfahrung oder Ausbildung das Bewusstsein für Gefahren und die Fähigkeit, sich vor ihnen zu schützen, im Vergleich zu Erwachsenen weniger ausgeprägt sind.
 
-<sup>3</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^4] legt fest, welche Arbeiten nach der Erfahrung und dem Stand der Technik als gefährlich gelten. Es berücksichtigt dabei, dass bei Jugendlichen mangels Erfahrung oder Ausbildung das Bewusstsein für Gefahren und die Fähigkeit, sich vor ihnen zu schützen, im Vergleich zu Erwachsenen weniger ausgeprägt sind.
+<sup>4</sup> Jugendliche mit einem eidgenössischen Berufsattest (EBA) oder einem eidgenössischen Fähigkeitszeugnis (EFZ) dürfen für gefährliche Arbeiten beschäftigt werden, wenn sie diese im Rahmen des erlernten Berufs ausführen.
 
-<sup>4</sup> Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI) kann mit Zustimmung des Staatssekretariats für Wirtschaft (SECO) für Jugendliche ab 15 Jahren in den Bildungsverordnungen Ausnahmen vorsehen, sofern dies für das Erreichen der Ziele der beruflichen Grundbildung oder von behördlich anerkannten Kursen unentbehrlich ist. Die Organisationen der Arbeitswelt definieren im Anhang zu den Bildungsplänen begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes. Sie hören dazu vorgängig eine Spezialistin oder einen Spezialisten der Arbeitssicherheit gemäss der Verordnung vom 25. November 1996[^5] über die Eignung der Spezialistinnen und Spezialisten der Arbeitssicherheit an.[^6]
+###### Art. 4a[^4] Gefährliche Arbeiten: berufliche Grundbildung
 
-<sup>5</sup> Die Beschäftigung Jugendlicher für gefährliche Arbeiten im Sinne der Arbeitsgesetzgebung und der Unfallversicherungsgesetzgebung, die zum Erreichen der Ziele der beruflichen Grundbildung oder von behördlich anerkannten Kursen unentbehrlich ist, muss Gegenstand der Bildungsbewilligung nach Artikel 20 Absatz 2 BBG[^7] sein. Das kantonale Berufsbildungsamt hört vor Erteilung der Bewilligung die kantonale Arbeitsinspektion an.[^8]
+<sup>1</sup> Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI) kann mit Zustimmung des Staatssekretariats für Wirtschaft (SECO) für Jugendliche ab 15 Jahren in den Bildungsverordnungen Ausnahmen vom Verbot nach Artikel 4 Absatz 1 vorsehen, sofern dies für das Erreichen der Ziele der beruflichen Grundbildung oder für den Besuch von behördlich anerkannten Kursen unentbehrlich ist. Die Organisationen der Arbeitswelt definieren im Anhang zu den Bildungsplänen begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes. Sie hören dazu vorgängig eine Spezialistin oder einen Spezialisten der Arbeitssicherheit gemäss der Verordnung vom 25. November 1996[^5] über die Eignung der Spezialistinnen und Spezialisten der Arbeitssicherheit an.
 
-<sup>6</sup> Das SECO kann im Einzelfall Bewilligungen erteilen, die über die Ausnahmen nach Absatz 4 hinausgehen, sofern dies für das Erreichen der Ziele der beruflichen Grundbildung oder von behördlich anerkannten Kursen unentbehrlich ist.[^9]
+<sup>2</sup> Die Beschäftigung Jugendlicher für gefährliche Arbeiten nach Absatz 1 muss vom kantonalen Berufsbildungsamt bewilligt werden und Gegenstand der kantonalen Bildungsbewilligung nach Artikel 20 Absatz 2 BBG[^6] sein. Das kantonale Berufsbildungsamt hört vor Erteilung der Bewilligung die kantonale Arbeitsinspektion an.
+
+<sup>3</sup> Das SECO kann auf Gesuch des Betriebs hin eine Ausnahmebewilligung erteilen für die Beschäftigung von Jugendlichen für gefährliche Arbeiten, für die in den Bildungsverordnungen keine Ausnahmen vorgesehen sind, sofern dies für das Erreichen der Ziele der beruflichen Grundbildung oder für den Besuch von behördlich anerkannten Kursen unentbehrlich ist.
+
+###### Art. 4b[^7] Gefährliche Arbeiten: Massnahmen zur beruflichen Eingliederung und zur Vorbereitung auf die berufliche Grundbildung
+
+<sup>1</sup>
+
+Jugendliche ab 15 Jahren dürfen für gefährliche Arbeiten ausserhalb der beruflichen Grundbildung beschäftigt werden, wenn die Arbeiten im Rahmen einer eidgenössischen oder kantonalen Massnahme zur beruflichen Eingliederung oder im Rahmen eines Angebots zur Vorbereitung auf die berufliche Grundbildung nach Artikel 12 BBG[^8] ausgeführt werden und die folgenden Voraussetzungen erfüllt sind:
+
+- a. Die Massnahme oder das Angebot wird gemäss eidgenössischen oder kantonalen Vorgaben von einer Behörde beaufsichtigt.
+- b. Es handelt sich um eine Tätigkeit, für die in einer Bildungsverordnung eine Ausnahme nach Artikel 4*a* Absatz 1 vorgesehen ist.
+- c. Der Betrieb verfügt über eine Bildungsbewilligung nach Artikel 20 Absatz 2 BBG, die die Beschäftigung Jugendlicher für gefährliche Arbeiten vorsieht.
+- d. Der Betrieb hält für die von den Jugendlichen ausgeführten Arbeiten die nach Artikel 4*a* Absatz 1 im Anhang zu den Bildungsplänen definierten begleitenden Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes ein.
+- e. Die Jugendlichen werden von einer erfahrenen erwachsenen Fachkraft ausreichend und angemessen geschult und angeleitet, welche sie während der Ausführung der gefährlichen Arbeiten überwacht.
+
+<sup>2</sup> Schnupperlehren und einzelne Arbeitseinsätze im Rahmen eines vorübergehenden Unterrichtsausschlusses sind keine Massnahmen zur beruflichen Eingliederung und zur Vorbereitung auf die berufliche Grundausbildung. Es gilt Artikel 4.
+
+<sup>3</sup> Das Kantonale Arbeitsinspektorat kann einem Betrieb, der nicht über eine Bildungsbewilligung nach Artikel 20 Absatz 2 BBG verfügt, auf Gesuch hin eine Ausnahmebewilligung für die Beschäftigung Jugendlicher ab 15 Jahren für gefährliche Arbeiten ausserhalb der beruflichen Grundbildung erteilen, wenn die von ihm durchgeführte Kontrolle ergeben hat, dass die Voraussetzungen nach Absatz 1 Buchstaben a, b, d und e erfüllt sind. Es kann die Ausnahmebewilligung befristen und mit Auflagen versehen. Ein Ausnahmefall liegt insbesondere dann vor, wenn der Betrieb bereits die notwendigen Massnahmen getroffen hat, um innerhalb eines Jahres eine Bildungsbewilligung zu erlangen.
 
 ###### Art. 5 Bedienung von Gästen in Betrieben der Unterhaltung, Hotels, Restaurants und Cafés (Art. 29 Abs. 3 ArG)
 
 <sup>1</sup> Jugendliche dürfen nicht beschäftigt werden für die Bedienung von Gästen in Betrieben der Unterhaltung wie Nachtlokalen, Dancings, Diskotheken und Barbetrieben.
 
-<sup>2</sup> Jugendliche unter 16 Jahren dürfen nicht beschäftigt werden für die Bedienung von Gästen in Hotels, Restaurants und Cafés. Diese Beschäftigung ist zulässig im Rahmen der beruflichen Grundbildung oder von Programmen, die zur Berufswahlvorbereitung vom Betrieb, von den ausbildungs- und prüfungsverantwortlichen Organisationen der Arbeitswelt, von Berufsberatungsstellen oder von Organisationen, die ausserschulische Jugendarbeit nach dem Bundesgesetz vom 6. Oktober 1989[^10] über die Förderung der ausserschulischen Jugendarbeit betreiben, angeboten werden.
+<sup>2</sup> Jugendliche unter 16 Jahren dürfen nicht beschäftigt werden für die Bedienung von Gästen in Hotels, Restaurants und Cafés. Diese Beschäftigung ist zulässig im Rahmen der beruflichen Grundbildung oder von Programmen, die zur Berufswahlvorbereitung vom Betrieb, von den ausbildungs- und prüfungsverantwortlichen Organisationen der Arbeitswelt, von Berufsberatungsstellen oder von Organisationen, die ausserschulische Kinder- und Jugendarbeit nach dem Kinder- und Jugendförderungsgesetz vom 30. September 2011[^9] betreiben, angeboten werden.[^10]
 
 ###### Art. 6 Arbeit in Betrieben der Filmvorführung sowie in Zirkus- und Schaustellerbetrieben (Art. 29 Abs. 3 ArG)
 
@@ -74,9 +92,9 @@ Jugendliche unter 16 Jahren dürfen nicht beschäftigt werden für die Arbeit in
 
 <sup>2</sup> Die Beschäftigung von Jugendlichen unter 15 Jahren für Tätigkeiten nach Absatz 1 muss den zuständigen kantonalen Behörden 14 Tage vor deren Aufnahme angezeigt werden. Ohne Gegenbericht innert zehn Tagen ist die Beschäftigung zulässig.
 
-###### Art. 8 Leichte Arbeiten (Art. 30 Abs. 2 Bst. a ArG)
+###### Art. 8[^11] Leichte Arbeiten (Art. 30 Abs. 2 Bst. a ArG)
 
-Wo nicht eine der Sonderbestimmungen nach den Artikeln 4–7 gilt, dürfen Jugendliche ab 13 Jahren beschäftigt werden, sofern die Arbeit ihrer Natur oder den Umständen nach, unter denen sie verrichtet wird, keinen negativen Einfluss auf die Gesundheit, die Sicherheit sowie die physische und psychische Entwicklung der Jugendlichen hat und die Tätigkeit weder den Schulbesuch noch die Schulleistung beeinträchtigt. Sie dürfen namentlich beschäftigt werden in Programmen, die im Rahmen der Berufswahlvorbereitung vom Betrieb, von den ausbildungs- und prüfungsverantwortlichen Organisationen der Arbeitswelt, von Berufsberatungsstellen oder von Organisationen, die ausserschulische Jugendarbeit nach dem Bundesgesetz vom 6. Oktober 1989[^11] über die Förderung der ausserschulischen Jugendarbeit betreiben, angeboten werden.
+Wo nicht eine der Sonderbestimmungen nach den Artikeln 4–7 gilt, dürfen Jugendliche ab 13 Jahren beschäftigt werden, sofern die Arbeit ihrer Natur oder den Umständen nach, unter denen sie verrichtet wird, keinen negativen Einfluss auf die Gesundheit, die Sicherheit sowie die physische und psychische Entwicklung der Jugendlichen hat und die Tätigkeit weder den Schulbesuch noch die Schulleistung beeinträchtigt. Sie dürfen namentlich beschäftigt werden in Programmen, die im Rahmen der Berufswahlvorbereitung vom Betrieb, von den ausbildungs- und prüfungsverantwortlichen Organisationen der Arbeitswelt, von Berufsberatungsstellen oder von Organisationen, die ausserschulische Kinder- und Jugendarbeit nach dem Kinder- und Jugendförderungsgesetz vom 30. September 2011[^12] betreiben, angeboten werden.
 
 # 3. Abschnitt: Beschäftigung schulentlassener Jugendlicher unter 15 Jahren (Art. 30 Abs. 3 ArG)
 
@@ -148,7 +166,7 @@ Das WBF legt unter Berücksichtigung der Voraussetzungen nach den Artikeln 12 Ab
 
 <sup>1</sup> Jugendliche dürfen bei kulturellen, künstlerischen und sportlichen Anlässen, die nur abends oder am Sonntag stattfinden, ausnahmsweise bis 23 Uhr und am Sonntag beschäftigt werden.
 
-<sup>2</sup> In Betrieben in Fremdenverkehrsgebieten nach Artikel 25 der Verordnung 2 vom 10. Mai 2000[^12] zum Arbeitsgesetz dürfen Jugendliche ausserhalb der Berufsbildung an 26 Sonntagen pro Kalenderjahr beschäftigt werden. Die Sonntage können unregelmässig auf das Jahr verteilt werden.
+<sup>2</sup> In Betrieben in Fremdenverkehrsgebieten nach Artikel 25 der Verordnung 2 vom 10. Mai 2000[^13] zum Arbeitsgesetz dürfen Jugendliche ausserhalb der Berufsbildung an 26 Sonntagen pro Kalenderjahr beschäftigt werden. Die Sonntage können unregelmässig auf das Jahr verteilt werden.
 
 ###### Art. 16 Tägliche Ruhezeit (Art. 31 Abs. 2 ArG)
 
@@ -188,7 +206,7 @@ Die Eidgenössische Arbeitskommission überprüft alle fünf Jahre die Departeme
 
 <sup>1</sup> Das SECO, das SBFI und die Schweizerische Unfallversicherungsanstalt (SUVA) arbeiten für alle Fragen der Gesundheit und der Sicherheit von Jugendlichen in Ausbildung zusammen.
 
-<sup>2</sup> Das SBFI konsultiert bei der Ausarbeitung der Bildungsverordnungen und vor der Genehmigung der Bildungspläne das SECO; dieses holt die Stellungnahme der SUVA und gegebenenfalls anderer Fachorganisationen der Arbeitssicherheit und des Gesundheitsschutzes ein.[^13]
+<sup>2</sup> Das SBFI konsultiert bei der Ausarbeitung der Bildungsverordnungen und vor der Genehmigung der Bildungspläne das SECO; dieses holt die Stellungnahme der SUVA und gegebenenfalls anderer Fachorganisationen der Arbeitssicherheit und des Gesundheitsschutzes ein.[^14]
 
 <sup>3</sup> Das SECO konsultiert das SBFI bei der Ausarbeitung der Departementsverordnungen nach den Artikeln 4 Absatz 3 und 14.
 
@@ -196,22 +214,11 @@ Die Eidgenössische Arbeitskommission überprüft alle fünf Jahre die Departeme
 
 ###### Art. 22 Änderung bisherigen Rechts
 
-Die Verordnung 1 vom 10. Mai 2000[^14]6 zum Arbeitsgesetz wird wie folgt geändert:
+Die Verordnung 1 vom 10. Mai 2000[^15]6 zum Arbeitsgesetz wird wie folgt geändert:
 
-…[^15]
+…[^16]
 
-###### Art. 22a[^16] Übergangsbestimmungen zur Änderung vom 25. Juni 2014
-
-<sup>1</sup> Die zuständigen Organisationen der Arbeitswelt sorgen innert dreier Jahre ab Inkrafttreten der Änderung vom 25. Juni 2014 dieser Verordnung dafür, dass begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes im Sinne von Artikel 4 Absatz 4 definiert und vom SBFI genehmigt sind. Liegen nach Ablauf dieser Frist keine genehmigten begleitenden Massnahmen vor, so dürfen in der entsprechenden beruflichen Grundbildung keine Jugendlichen mehr im Sinne von Artikel 4 Absatz 4 beschäftigt werden.
-
-<sup>2</sup> Die kantonalen Berufsbildungsämter überprüfen innert zweier Jahre ab der Genehmigung der begleitenden Massnahmen nach Absatz 1 die zu diesem Zeitpunkt bereits erteilten Bildungsbewilligungen gemäss Artikel 20 Absatz 2 BBG[^17]. Bis zum Abschluss dieser Überprüfung gilt bisheriges Recht. Liegt nach Ablauf der Überprüfungsfrist von zwei Jahren keine überprüfte Bildungsbewilligungen vor, so darf der betreffende Betrieb in der entsprechenden beruflichen Grundbildung keine Jugendlichen mehr im Sinne von Artikel 4 Absatz 4 beschäftigen.
-
-<sup>3</sup>
-
-Jugendliche, die eine der beiden folgenden Voraussetzungen erfüllen, schliessen die berufliche Grundbildung nach bisherigem Recht ab:
-
-- a. Sie haben eine berufliche Grundbildung begonnen, ohne dass innerhalb der Frist von Absatz 1 die begleitenden Massnahmen nach Artikel 4 Absatz 4 genehmigt worden sind.
-- b. Sie haben eine berufliche Grundbildung in einem Betrieb begonnen, dessen Bildungsbewilligung nicht innerhalb der Frist von Absatz 2 überprüft worden ist.
+###### Art. 22a[^17]
 
 ###### Art. 23 Inkrafttreten
 
@@ -219,18 +226,18 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 [^1]: SR 822.11
 [^2]: SR 412.10
-[^3]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juli 2018 (AS 2018 1841).
-[^4]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^3]: Fassung gemäss Ziff. I der V vom 14. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 93).
+[^4]: Eingefügt durch Ziff. I der V vom 14. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 93).
 [^5]: SR 822.116
-[^6]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2241).
-[^7]: SR 412.10
-[^8]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2241).
-[^9]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2241).
-[^10]: [AS 1990 2007, 2006 5599 Ziff. I 8. AS 2012 5959 Art. 25]. Siehe heute: das Kinder- und Jugendförderungsgesetz vom 30. September 2011 (SR 446.1).
-[^11]: [AS 1990 2007, 2006 5599 Ziff. I 8. AS 2012 5959 Art. 25]. Siehe heute: das Kinder- und Jugendförderungsgesetz vom 30. September 2011 (SR 446.1).
-[^12]: SR 822.112
-[^13]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2241).
-[^14]: SR 822.111
-[^15]: Die Änderung kann unter AS 2007 4959 konsultiert werden.
-[^16]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2241).
-[^17]: SR 412.10
+[^6]: SR 412.10
+[^7]: Eingefügt durch Ziff. I der V vom 14. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 93).
+[^8]: SR 412.10
+[^9]: SR 446.1
+[^10]: Fassung gemäss Ziff. I der V vom 14. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 93).
+[^11]: Fassung gemäss Ziff. I der V vom 14. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 93).
+[^12]: SR 446.1
+[^13]: SR 822.112
+[^14]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2241).
+[^15]: SR 822.111
+[^16]: Die Änderung kann unter AS 2007 4959 konsultiert werden.
+[^17]: Eingefügt durch Ziff. I der V vom 25. Juni 2014 (AS 2014 2241). Aufgehoben durch Ziff. I der V vom 14. Febr. 2024, mit Wirkung seit 1. April 2024 (AS 2024 93).
