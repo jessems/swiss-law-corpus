@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "914.13"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.13/versions/2943/show_as_json"
+version: "2024-04-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.13/versions/3589/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17206"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Grundbuch
 
 (VGB)
 
-vom 07.01.2014 (Stand 01.06.2020)
+vom 07.01.2014 (Stand 01.04.2024)
 
 Die Regierung des Kantons St.Gallen
 
@@ -42,13 +42,7 @@ als Verordnung:[^3]
 - e) erlässt Verfügungen;
 - f) unterzeichnet Grundbuchauszüge und Anzeigen.
 
-###### Art. 3 Grundbuchführung
-
-<sup>1</sup> Das Grundbuch wird informatisiert mit dem System TERRIS geführt. Die Abteilung Grundbuchaufsicht legt den Funktionsumfang fest.\*
-
-<sup>2</sup> Zusatzanwendungen, Schnittstellen und Programmänderungen bedürfen der Bewilligung der Abteilung Grundbuchaufsicht.\*
-
-<sup>3</sup> Das Departement des Innern schliesst mit den Anbietern Rahmenverträge über Bereitstellung, Betrieb und Unterhalt des Systems ab.
+###### Art. 3\* …
 
 ###### Art. 4 Datenaustausch zwischen amtlicher Vermessung und Grundbuch
 
@@ -72,7 +66,7 @@ als Verordnung:[^3]
 
 <sup>1</sup> Die Daten des informatisierten Grundbuches, einschliesslich der elektronisch eingelesenen Belege, dürfen nur innerhalb der schweizerischen Landesgrenzen bearbeitet werden.
 
-<sup>2</sup> Das Grundbuchamt sichert die Daten jährlich auf Datenträgern und liefert diese der Abteilung Grundbuchaufsicht ab.\*
+<sup>2</sup> Das Grundbuchamt sichert die Daten jährlich auf Datenträgern und liefert diese der E-Government St.Gallen ab.\*
 
 ###### Art. 8 b) langfristige Sicherung (Art. 35 GBV)
 
@@ -94,13 +88,13 @@ als Verordnung:[^3]
 
 ###### Art. 11 Elektronischer Geschäftsverkehr a) Meldung (Art. 39 GBV; Art. 175bis EG-ZGB)
 
-<sup>1</sup> Die politische Gemeinde, die den elektronischen Geschäftsverkehr für einen Grundbuchkreis zulässt, meldet dies der Abteilung Grundbuchaufsicht.\*
+<sup>1</sup> Die politische Gemeinde, die den elektronischen Geschäftsverkehr für einen Grundbuchkreis zulässt, meldet dies der E-Government St.Gallen.\*
 
-<sup>2</sup> Die Abteilung Grundbuchaufsicht führt das Verzeichnis der Grundbuchkreise, für die der elektronische Geschäftsverkehr zugelassen ist, und veröffentlicht dieses im Internet.\*
+<sup>2</sup> Die E-Government St.Gallen führt das Verzeichnis der Grundbuchkreise, für die der elektronische Geschäftsverkehr zugelassen ist, und veröffentlicht dieses im Internet.\*
 
 ###### Art. 12 b) qualifizierte Zertifikate (Art. 44 Abs. 3 GBV)
 
-<sup>1</sup> Die Abteilung Grundbuchaufsicht bestätigt:\*
+<sup>1</sup> Die E-Government St.Gallen bestätigt:\*
 
 - a) die Funktionsbezeichnung der Zertifikatinhaberin oder des Zertifikatinhabers;
 - b) die Bezeichnung der Organisation.
@@ -414,12 +408,17 @@ nGS 2014–041
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2014–041 | 07.01.2014 | 01.03.2014 |
+| Art. 3 | aufgehoben | 2024-003 | 06.02.2024 | 01.04.2024 |
 | Art. 3, Abs. 1 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
 | Art. 3, Abs. 2 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
 | Art. 7, Abs. 2 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 7, Abs. 2 | geändert | 2024-003 | 06.02.2024 | 01.04.2024 |
 | Art. 11, Abs. 1 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 11, Abs. 1 | geändert | 2024-003 | 06.02.2024 | 01.04.2024 |
 | Art. 11, Abs. 2 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 11, Abs. 2 | geändert | 2024-003 | 06.02.2024 | 01.04.2024 |
 | Art. 12, Abs. 1 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 12, Abs. 1 | geändert | 2024-003 | 06.02.2024 | 01.04.2024 |
 | Art. 15, Abs. 1 | geändert | 2017-050 | 27.06.2017 | 01.10.2017 |
 | Art. 22, Abs. 1, b) | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 24, Abs. 1, a), 3. | geändert | 2017-050 | 27.06.2017 | 01.10.2017 |
@@ -454,6 +453,11 @@ nGS 2014–041
 | 24.03.2020 | 01.06.2020 | Art. 52, Abs. 3 | geändert | 2020-017 |
 | 24.03.2020 | 01.06.2020 | Art. 53, Abs. 1 | geändert | 2020-017 |
 | 24.03.2020 | 01.06.2020 | Art. 53, Abs. 2 | geändert | 2020-017 |
+| 06.02.2024 | 01.04.2024 | Art. 3 | aufgehoben | 2024-003 |
+| 06.02.2024 | 01.04.2024 | Art. 7, Abs. 2 | geändert | 2024-003 |
+| 06.02.2024 | 01.04.2024 | Art. 11, Abs. 1 | geändert | 2024-003 |
+| 06.02.2024 | 01.04.2024 | Art. 11, Abs. 2 | geändert | 2024-003 |
+| 06.02.2024 | 01.04.2024 | Art. 12, Abs. 1 | geändert | 2024-003 |
 
 [^1]: sGS 911.1.
 [^2]: SR 211.432.1.
