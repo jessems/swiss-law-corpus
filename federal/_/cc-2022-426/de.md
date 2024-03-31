@@ -3,23 +3,23 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/426"
 title: "Verordnung des SBFI vom 15. Juli 2022 über die berufliche Grundbildung Kapitänin der Binnenschifffahrt / Kapitän der Binnenschifffahrt mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/426/20220801/de/xml/fedlex-data-admin-ch-eli-cc-2022-426-20220801-de-xml-4.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/426/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2022-426-20240401-de-xml-2.xml"
 format: "akn"
 ---
 
 412.101.222.38
 
-Verordnung des SBFI<br>über die berufliche Grundbildung <br>Kapitänin der Binnenschifffahrt / Kapitän der Binnenschifffahrt <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Kapitänin der Binnenschifffahrt / <br>Kapitän der Binnenschifffahrt <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 15. Juli 2022 (Stand am 1. August 2022)
+vom 15. Juli 2022 (Stand am 1. April 2024)
 
 | 75105 | Kapitänin der Binnenschifffahrt EFZ / Kapitän der Binnenschifffahrt EFZ Capitaine de la navigation intérieure CFC Capitano della navigazione interna AFC / Capitana della navigazione interna AFC |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1],<br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV)<br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung<br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1],<br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV)<br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
 verordnet:
 
@@ -42,8 +42,8 @@ Kapitäninnen und Kapitäne der Binnenschifffahrt mit eidgenössischem Fähigkei
 
 Die Dauer der beruflichen Grundbildung richtet sich nach:
 
-- a. der Verordnung des deutschen Bundesministeriums für Wirtschaft und Klimaschutz vom 2. März 2022[^4] über die Berufsausbildung zum Binnenschifffahrtskapitän und zur Binnenschifffahrtskapitänin, einschliesslich des Ausbildungsrahmenplans für die Berufsausbildung zum Binnenschifffahrtskapitän und zur Binnenschifffahrtskapitänin; und
-- b. dem Rahmenlehrplan der Kultusministerkonferenz vom 17. Dezember 2021[^5] für die Ausbildungsberufe Binnenschiffer und Binnenschifferin und Binnenschifffahrtskapitän und Binnenschifffahrtskapitänin.
+- a. der Verordnung des deutschen Bundesministeriums für Wirtschaft und Klimaschutz vom 2. März 2022[^5] über die Berufsausbildung zum Binnenschifffahrtskapitän und zur Binnenschifffahrtskapitänin, einschliesslich des Ausbildungsrahmenplans für die Berufsausbildung zum Binnenschifffahrtskapitän und zur Binnenschifffahrtskapitänin; und
+- b. dem Rahmenlehrplan der Kultusministerkonferenz vom 17. Dezember 2021[^6] für die Ausbildungsberufe Binnenschiffer und Binnenschifferin und Binnenschifffahrtskapitän und Binnenschifffahrtskapitänin.
 
 <sup>2</sup> Inhaberinnen und Inhabern eines eidgenössischen Fähigkeitszeugnisses «nautische Fachfrau EFZ» oder «nautischer Fachmann EFZ» werden die zwei ersten Jahre der beruflichen Grundbildung angerechnet.
 
@@ -79,7 +79,7 @@ Die Dauer der beruflichen Grundbildung richtet sich nach:
 
 <sup>3</sup> Die berufsspezifischen Aspekte für eine nachhaltige Entwicklung werden an allen Lernorten vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die in Anhang 2 zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^7] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die in Anhang 2 zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden in Anhang 2 zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -89,7 +89,7 @@ Die Dauer der beruflichen Grundbildung richtet sich nach:
 
 <sup>1</sup>
 
-Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^6] der zuständigen Organisation der Arbeitswelt mit folgendem Inhalt vor:
+Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt mit folgendem Inhalt vor:
 
 - a. dem Berufsbild;
 - b. der Übersicht der Handlungskompetenzen.
@@ -209,7 +209,9 @@ Diese Verordnung tritt am 1. August 2022 in Kraft.
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: Bundesgesetzblatt Jahrgang 2022 Teil I Nr. 7; die Verordnung kann kostenlos abgerufen werden unter www.bibb.de > Die Themen > Berufe > Information zu Aus- und Fortbildungsberufen > Binnenschifffahrtskapitän/Binnenschifffahrtskapitänin (IH).
-[^5]: Der Rahmenlehrplan kann kostenlos abgerufen werden unter www.bibb.de > Die Themen > Berufe > Information zu Aus- und Fortbildungsberufen > Binnenschifffahrtskapitän/Binnenschifffahrtskapitänin (IH).
-[^6]: Der Bildungsplan vom 15. Juli 2022 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: Bundesgesetzblatt Jahrgang 2022 Teil I Nr. 7; die Verordnung kann kostenlos abgerufen werden unter: www.bibb.de > Die Themen > Berufe > Information zu Aus- und Fortbildungsberufen > Binnenschifffahrtskapitän/Binnenschifffahrtskapitänin (IH).
+[^6]: Der Rahmenlehrplan kann kostenlos abgerufen werden unter: www.bibb.de > Die Themen > Berufe > Information zu Aus- und Fortbildungsberufen > Binnenschifffahrtskapitän/Binnenschifffahrtskapitänin (IH).
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^8]: Der Bildungsplan vom 15. Juli 2022 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
