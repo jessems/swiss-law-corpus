@@ -4,8 +4,8 @@ sr: "412.101.221.75"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/331"
 title: "Ordonnance du SEFRI du 15 avril 2020 sur la formation professionnelle initiale d'aide-monteuse frigoriste / aide-monteur frigoriste avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/331/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-331-20210101-fr-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/331/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-331-20240401-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale<br>d’aide-monteuse frigoriste / aide-monteur frigoriste<br>avec attestation fédérale de formation professionnelle (AFP)
 
-du 15 avril 2020 (Etat le 1<sup>er</sup> janvier 2021)
+du 15 avril 2020 (État le 1<sup>er</sup> avril 2024)
 
 | 47808 | Aide-monteuse frigoriste AFP / Aide-monteur frigoriste AFP |
 |---|---|
@@ -22,7 +22,7 @@ du 15 avril 2020 (Etat le 1<sup>er</sup> janvier 2021)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2],<br>vu l’art. 4*a*, al. 1[^3], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
 arrête:
 
@@ -83,7 +83,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, dans tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^5], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -110,7 +110,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -122,9 +122,9 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 | Semestre | Cours | Domaine de compétences opérationnelles/Compétence opérationnelle | Durée |
 |---|---|---|---|
-| 1 | 1 | *Introduction au travail d’installation<br>*Préparation et réalisation des travaux<br>Pose des conduites et installation des composants | 8 jours |
-| 2 | 2 | *Bases du travail d’installation<br>*Préparation et réalisation des travaux<br>Pose des conduites et installation des composants<br>Travaux avec des équipements de protection individuelle contre les chutes | 5 jours |
-| 3 | 3 | *Approfondissement du travail d’installation<br>*Préparation et réalisation des travaux<br>Pose des conduites et installation des composants | 4 jours |
+| 1 | 1 | *Introduction au travail d’installation**<br>*Préparation et réalisation des travaux<br>Pose des conduites et installation des composants | 8 jours |
+| 2 | 2 | *Bases du travail d’installation**<br>*Préparation et réalisation des travaux<br>Pose des conduites et installation des composants<br>Travaux avec des équipements de protection individuelle contre les chutes | 5 jours |
+| 3 | 3 | *Approfondissement du travail d’installation**<br>*Préparation et réalisation des travaux<br>Pose des conduites et installation des composants | 4 jours |
 | Total | 17 jours |  |  |
 
 <sup>3</sup> Aucun cours interentreprises ne doit avoir lieu durant le dernier semestre de la formation professionnelle initiale.
@@ -133,7 +133,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^5] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^7] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -242,7 +242,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 2 | Pose des conduites et installation des composants | 60 min | 60 % |
 | 3 | Démontage et élimination de systèmes frigorifiques | 20 min | 10 % |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -340,7 +340,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 4 novembre 2011 sur la formation professionnelle initiale d’aide-monteur frigoriste avec attestation fédérale de formation professionnelle (AFP)[^7] est abrogée.
+L’ordonnance du SEFRI du 4 novembre 2011 sur la formation professionnelle initiale d’aide-monteur frigoriste avec attestation fédérale de formation professionnelle (AFP)[^9] est abrogée.
 
 ###### Art. 25 Dispositions transitoires et première application de dispositions particulières
 
@@ -356,8 +356,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2021.
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: Le plan de formation du 15 avril 2020 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^4]: RS 822.115
+[^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^6]: RS 412.101.241
-[^7]: [RO 2011 6115,2017 7331 ch. I 125 et II 125]
+[^7]: Le plan de formation du 15 avril 2020 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^8]: RS 412.101.241
+[^9]: [RO 2011 6115,2017 7331 ch. I 125 et II 125]
