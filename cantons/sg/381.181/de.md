@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234759/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/239349/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Pflegeheimliste
-vom 20. Dezember 2011 (Stand 1. Januar 2024)
+vom 20. Dezember 2011 (Stand 1. April 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -118,9 +118,11 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -170,6 +172,7 @@ nGS-Fundstelle
 2023-041
 2023-058
 2023-073
+2024-007
 
 Erlassdatum
 20.12.2011
@@ -196,6 +199,7 @@ Erlassdatum
 30.05.2023
 29.08.2023
 29.11.2023
+05.03.2024
 
 Vollzugsbeginn
 01.01.2012
@@ -222,10 +226,10 @@ Vollzugsbeginn
 01.07.2023
 01.10.2023
 01.01.2024
+01.04.2024
 
 Änderungstyp
 Grunderlass
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -247,7 +251,6 @@ nGS-Fundstelle
 2017-048
 2017-065
 2018-023
-2018-035
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -261,7 +264,6 @@ Erlassdatum
 20.06.2017
 12.09.2017
 12.12.2017
-06.03.2018
 
 Vollzugsbeginn
 01.01.2012
@@ -274,11 +276,9 @@ Vollzugsbeginn
 01.07.2017
 01.10.2017
 01.02.2018
-01.04.2018
 
 Bestimmung
 Erlass
-Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -293,6 +293,7 @@ Anhang 1
 
 381.181
 Erlassdatum
+06.03.2018
 14.08.2018
 30.04.2019
 29.10.2019
@@ -306,10 +307,12 @@ Erlassdatum
 30.05.2023
 29.08.2023
 29.11.2023
+05.03.2024
 
 4
 
 Vollzugsbeginn
+01.04.2018
 01.10.2018
 01.06.2019
 01.01.2020
@@ -323,8 +326,11 @@ Vollzugsbeginn
 01.07.2023
 01.10.2023
 01.01.2024
+01.04.2024
 
 Bestimmung
+Anhang 1
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -353,8 +359,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2018-035
 2018-066
 2019-041
 2019-080
@@ -368,6 +377,7 @@ nGS-Fundstelle
 2023-041
 2023-058
 2023-073
+2024-007
 
 381.181
 Anhang
@@ -394,10 +404,12 @@ Betagtenzentrum Schwalbe
 VitaTertia
 1.07 11
 Altersheim Rotmonten
-1.087
-Altersresidenz Singenberg
-1.09
-Alters- und Pflegeheim Bürgerspital
+1.0810
+Wohnen am Singenberg,
+Haus Singenberg
+1.0910
+Wohnen am Singenberg,
+Haus Bürgerspital
 1.10
 Alters- und Pflegeheim Hof Riedern
 1.118
@@ -419,10 +431,6 @@ Evang. Pflegeheim Heiligkreuz
 …
 1.19 9
 …
-1.20
-Kursana Residenz
-1.2110
-b51 Wohnen und Pflege im Alter
 
 1
 2
@@ -452,10 +460,6 @@ Gossau
 Gossau
 St.Gallen
 St.Gallen
-St.Gallen
-St.Gallen
-St.Gallen
-St.Gallen
 
 71
 …
@@ -463,7 +467,15 @@ St.Gallen
 70
 60
 93
+
+St.Gallen
+
 131
+
+St.Gallen
+St.Gallen
+St.Gallen
+
 18
 105
 80
@@ -475,8 +487,6 @@ St.Gallen
 St.Gallen
 …
 …
-St.Gallen
-St.Gallen
 
 15
 108
@@ -485,8 +495,6 @@ St.Gallen
 100
 …
 …
-64
-44
 
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Geändert durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
@@ -497,44 +505,36 @@ Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
 Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
 Aufgehoben durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
-Geändert durch XXIV. Nachtrag vom 29. August 2023, nGS 2023-058.
+Geändert durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
 Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 
 381.181
 Nr.
 (nach Pflege­heim-Versorgungsgebiet)
 
-1.221
-1.232
-1.243
-1.254
-1.26
-1.27 5
-1.286
-1.297
-1.308
-1.314
-1.329
-1.3310
-1.3410
-1.3511
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-
 Name der Einrichtung
 
 Standort
 
+1.20
+1.211
+1.222
+1.233
+1.244
+1.255
+1.26
+1.27 6
+1.287
+1.298
+1.309
+1.315
+1.3210
+1.3311
+1.3412
+1.3513
+
+Kursana Residenz
+b51 Wohnen und Pflege im Alter
 Pflegeheim St.Otmar
 …
 Verein Altersheime Sömmerli
@@ -547,11 +547,11 @@ Senevita Oberhalden
 GHG Rosenberg
 Senevita Wisental
 Stiftung Kronbühl
-Ostschweizer Verein zur Schaffung und
-zum Betrieb von Wohnmöglichkeiten für
-Körperbehinderte
+Viv.
 GHG Sonnhalde Tandem
 
+St.Gallen
+St.Gallen
 St.Gallen
 …
 St.Gallen
@@ -565,7 +565,40 @@ St.Gallen
 Abtwil
 Wittenbach
 St.Gallen
+St.Gallen
 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+
+Geändert durch XXIV. Nachtrag vom 29. August 2023, nGS 2023-058.
+Geändert durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
+Aufgehoben durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
+Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
+Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
+Eingefügt durch IV. Nachtrag vom 9. Dezember 2014, nGS 2015-036.
+Eingefügt durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
+Eingefügt durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
+Eingefügt durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
+Eingefügt durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
+Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
+Geändert durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
+Eingefügt durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
+
+Plätze
+
+64
+44
 87
 …
 117
@@ -579,24 +612,7 @@ St.Gallen
 78
 41
 36
-
-St.Gallen
-
 28
-
-Geändert durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
-Aufgehoben durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
-Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
-Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
-Eingefügt durch IV. Nachtrag vom 9. Dezember 2014, nGS 2015-036.
-Eingefügt durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
-Eingefügt durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
-Eingefügt durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
-Eingefügt durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
-Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
-Eingefügt durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
-
-Plätze
 
 381.181
 Nr.
@@ -630,8 +646,8 @@ Alters- und Pflegeheim Hächleren AG
 Pflegewohnheim Thal-Rheineck
 GHG Maurini
 2.12 7
-HPV Rorschach
 2.139
+HPV Rorschach
 
 1
 2
@@ -709,7 +725,7 @@ Alters- und Pflegeheim Städtli
 3.07 9
 Zentrum Rheinauen
 3.086
-Altersheim Feldhof
+Huus Feldhof
 3.09
 Altersheim Geserhus Rebstein-Marbach
 3.103
@@ -754,7 +770,7 @@ Rebstein
 48
 42
 72
-74
+108
 48
 
 Rebstein
@@ -774,7 +790,7 @@ Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
 Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
 Geändert durch XXIV. Nachtrag vom 29. August 2023, nGS 2023-058.
-Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
+Geändert durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
 Geändert durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
 Eingefügt durch XVIII. Nachtrag vom 25. Mai 2021, nGS 2021-044.
 Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
@@ -860,14 +876,14 @@ Name der Einrichtung
 5 Wahlkreis Sarganserland
 5.01
 Altersheim Allmend
-5.0211
+5.0210
 Alterszentrum Kirchbünte
 5.03 1
 …
 5.04 9
 …
-5.0510
-Pflegezentrum Sarganserland
+5.053
+Collina
 5.06
 Altersheim Monteluna
 5.074
@@ -926,7 +942,7 @@ Aufgehoben durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 2
 Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 3
-Geändert durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
+Geändert durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
 4
 Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
 5
@@ -938,8 +954,7 @@ Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 Aufgehoben durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 9
 Aufgehoben durch XXI. Nachtrag vom 13. September 2022, nGS 2022-051.
-10 Geändert durch XXI. Nachtrag vom 13. September 2022, nGS 2022-051.
-11 Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
+10 Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 
 381.181
 Nr.
@@ -1188,9 +1203,9 @@ Tertianum Steinegg und Feldegg
 8.022
 Wohn- und Pflegeheim Flawil
 8.033
-Seniorenzentrum Uzwil, Sonnmatt
-8.043
-Seniorenzentrum Uzwil, Marienfried
+Seniorenzentrum Uzwil
+8.049
+…
 8.054
 Betreuungs- und Pflegezentrum
 Wolfgang
@@ -1202,12 +1217,11 @@ Thurvita AG
 8.08 1
 Dörfli Seniorenwohnsitz AG
 8.094
-Alterszentrum Sonnenhof, Thurvita
-AG
+Alterszentrum Sonnenhof, Thurvita AG
 8.104
 Pflegezentrum Fürstenau, Thurvita AG
-8.111
-Spezialwohnheim Eggfeld
+8.113
+Wohnheim Eggfeld
 8.126
 …
 8.134
@@ -1226,6 +1240,7 @@ Casa Solaris
 6
 7
 8
+9
 
 Standort
 
@@ -1234,12 +1249,12 @@ Plätze
 Degersheim
 Flawil
 Niederuzwil
-Niederuzwil
+…
 
 64
 135
-120
-55
+175
+…
 
 Oberuzwil
 Oberuzwil
@@ -1251,17 +1266,15 @@ Rossrüti
 
 Schwarzenbach
 Wil
-
-30
-106
-
 Wil
 Wil
 …
 Wil
 
+30
+106
 84
-92
+81
 …
 15
 
@@ -1273,9 +1286,10 @@ Niederuzwil
 
 Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
-Geändert durch Nachtrag vom 22. Januar 2013, nGS 48-62.
+Geändert durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Aufgehoben durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 Eingefügt durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
+Aufgehoben durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
