@@ -4,8 +4,8 @@ sr: "412.101.220.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/42"
 title: "Ordonnance du SEFRI du 20 décembre 2006 sur la formation professionnelle initiale de dessinatrice-constructrice sur métal/dessinateur-constructeur sur métal avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/42/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-42-20180101-fr-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/42/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2007-42-20240401-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de dessinatrice‑constructrice sur métal/ <br>dessinateur‑constructeur sur métal avec certificat fédéral de capacité (CFC)[^1]*
 
-du 20 décembre 2006 (État le 1<sup>er</sup> janvier 2018)
+du 20 décembre 2006 (État le 1<sup>er</sup> avril 2024)
 
 | 64404 | Dessinatrice-constructrice sur métal CFC/ Dessinateur-constructeur sur métal CFC |
 |---|---|
@@ -22,9 +22,9 @@ du 20 décembre 2006 (État le 1<sup>er</sup> janvier 2018)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:[^5]
+arrête:[^6]
 
 # Section 1 Objet et durée
 
@@ -98,7 +98,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 7[^6]
+###### Art. 7[^7]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -106,7 +106,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^8], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -163,7 +163,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 11 Culture générale
 
-Pour l’enseignement de la culture générale, l’ordonnance du 27 avril 2006 du SEFRI concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7] est applicable.
+Pour l’enseignement de la culture générale, l’ordonnance du 27 avril 2006 du SEFRI concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9] est applicable.
 
 # Section 6 Exigences posées aux prestataires de la formation dans l’entreprise formatrice
 
@@ -296,7 +296,7 @@ La Commission suisse pour le développement professionnel et la qualité de la f
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne tombe pas dans le champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^8]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne tombe pas dans le champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^10]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -313,8 +313,8 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 27 novembre 1998 concernant l’apprentissage et l’examen de fin d’apprentissage de dessinateur-constructeur sur métal[^9];
-- b. le programme d’enseignement professionnel du 27 novembre 1998 pour les dessinateurs-constructeurs sur métal[^10].
+- a. le règlement du 27 novembre 1998 concernant l’apprentissage et l’examen de fin d’apprentissage de dessinateur-constructeur sur métal[^11];
+- b. le programme d’enseignement professionnel du 27 novembre 1998 pour les dessinateurs-constructeurs sur métal[^12].
 
 <sup>2</sup> L’approbation du règlement du 1<sup>er</sup> décembre 1998 concernant les cours d’introduction pour les dessinateurs-constructeurs sur métal est révoquée.
 
@@ -333,10 +333,12 @@ Sont abrogés:
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 30 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Nouvelle teneur selon le ch. II 30 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^7]: RS 412.101.241
-[^8]: RS 172.31
-[^9]: FF 1999 2291
-[^10]: FF 1999 2291
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 30 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Nouvelle teneur selon le ch. II 30 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^9]: RS 412.101.241
+[^10]: RS 172.31
+[^11]: FF 1999 2291
+[^12]: FF 1999 2291
