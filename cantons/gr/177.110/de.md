@@ -1,51 +1,56 @@
 ---
 jurisdiction: "GR"
 number: "177.110"
-title: "E-Konto-Verordnung"
+title: "Verordnung zum Gesetz über die digitale Verwaltung"
 lang: "de"
-version: "2023-06-01"
-source: "https://www.lexfind.ch/tolv/237609/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/245185/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34278"
 format: "pdf"
 ---
 
 177.110
 
-E-Konto-Verordnung (EKV)
-Vom 9. Mai 2023 (Stand 1. Juni 2023)
+Verordnung zum Gesetz über die digitale Verwaltung
+(VDVG)
+Vom 5. März 2024 (Stand 1. April 2024)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
-von der Regierung erlassen am 9. Mai 2023
+von der Regierung erlassen am 5. März 2024
 
-1. Allgemeine Bestimmungen
+1. Auslagerung
 Art. 1
-Gegenstand
+
+Auslagerung
+1. Verantwortlichkeit
 1
-Diese Verordnung regelt die Organisation, den Betrieb und die Nutzung sowie das
-Verfahren für die Erstellung eines zentralen E-Kontos.
+Die Verwaltungsbehörde, welche die Bearbeitung von Daten oder die Verwaltung
+von Informatiklösungen auslagert, bleibt verantwortlich für die Einhaltung der Anforderungen an den Datenschutz und die Datensicherheit.
 2
-Sie stellt die Einhaltung der datenschutzrechtlichen Grundsätze sicher.
+Wenn die Auslagerung mehrere Behörden betrifft, ist eine hauptverantwortliche
+Behörde zu bestimmen.
 Art. 2
-Begriffe
+2. Anforderungskriterien
 1
-In dieser Verordnung bedeuten:
+Mittels Vereinbarung, Auflage oder auf andere geeignete Weise sind mindestens
+folgende Punkte zu regeln:
 a)
-E-Konto: digitales Konto zur Inanspruchnahme verschiedener Dienstleistungen mit denselben Zugangsdaten;
+Inhalt der Dienstleistung;
 b)
-Benutzerin und Benutzer: natürliche Person, die über ein E-Konto verfügt;
+Wahrung des Amtsgeheimnisses sowie besonderer Geheimhaltungspflichten;
 c)
-Dienstleistung: Tätigkeit oder Ergebnis, die oder das von einer Fachbehörde
-nach einem durch die Fachbehörde, die Benutzerin oder den Benutzer ausgelösten Verfahren erbracht wird;
+Verantwortlichkeiten;
 d)
-Fachbehörde: Verwaltungseinheit der kantonalen Verwaltung;
+technische und organisatorische Massnahmen zur Wahrung des Datenschutzes
+und der Datensicherheit;
 e)
-Fachanwendung: Informatikanwendung der Fachbehörde;
+Ort der Datenbearbeitung;
 f)
-Kontodaten: Daten, die im E-Konto gespeichert sind;
+Nachweismöglichkeit und Audits;
 g)
-Unternehmensvertretung: Benutzerin oder Benutzer, welche oder welcher ein
-Unternehmen gegenüber dem System vertritt und weitere Benutzerinnen und
-Benutzer berechtigen kann.
+Beizug von Dritten;
+h)
+Rückführung und Löschung der Daten.
 
 1)
 
@@ -56,135 +61,114 @@ BR 110.100
 1
 
 177.110
+2. Basisdienste
 Art. 3
-E-Konto
+Basisdienste
 1
-Das E-Konto ermöglicht den Bezug von Dienstleistungen der Fachbehörden mit
-denselben Kontodaten. Es stellt eine genügende Authentifizierung der Benutzerinnen und Benutzer sicher.
-2
-Dienstleistungen, welche über das E-Konto bezogen werden können, stehen weiterhin in nicht-elektronischer Form zur Verfügung.
+Als Basisdienste gelten:
+a)
+ein Portal für Leistungen der Behörden und für die Interaktion mit den Behörden (E-Government-Portal);
+b)
+ein E-Konto und die zentrale Verwaltung der Identitäten von Benutzerinnen
+und Benutzern (Identity and Access Management);
+c)
+ein Dienst zur elektronischen Signierung unterschriftsbedürftiger Dokumente
+(Signatur-Service);
+d)
+Dienste zum Austausch von Mitteilungen und Dokumenten mit Behörden
+über das E-Government-Portal (Zustellplattform);
+e)
+ein Dienst zur zentralen und einheitlichen Erstellung und Verwaltung von
+Webformularen zwecks Erbringung von Dienstleistungen über das E-Government-Portal oder über eine Webseite (Formulardienst).
 Art. 4
-Kosten
+Integration bestehender Dienstleistungen
 1
-Der Kanton trägt die Kosten für den Aufbau und den Betrieb des E-Kontos.
-2
-Die Erstellung und die Nutzung des E-Kontos durch die Benutzerinnen und Benutzer sind kostenlos.
-3
-Die Kosten für anerkannte elektronische Identifizierungseinheiten anderer Anbieter
-tragen die Benutzerinnen und Benutzer.
-4
-Wenn kostenpflichtige Dienstleistungen in den Fachanwendungen über das E-Konto abgewickelt werden, richtet sich die Kostentragung nach den jeweiligen Gebührenbestimmungen.
+Bestehende Dienstleistungen über das Internet können in ihrer bisherigen Form
+weiterbetrieben werden. Sie sind zusätzlich über das E-Government-Portal anzubieten, soweit dies sinnvoll und technisch machbar ist.
 
-2. Zuständigkeiten
+3. E-Government-Portal
+3.1. ZUSTÄNDIGKEITEN
 Art. 5
-Standeskanzlei
+Zuständige Verwaltungseinheit
 1
-Die Standeskanzlei stellt den administrativen Betrieb des E-Kontos sicher und verwaltet die Beziehungen zu den Benutzerinnen und Benutzern.
+Die Stabstelle Digitale Verwaltung ist die für den administrativen Betrieb des EGovernment-Portals und die damit verbundenen Basisdienste zuständige Verwaltungseinheit.
 Art. 6
-Amt für Informatik
+Für die Informatik zuständige Verwaltungseinheit
 1
-Das Amt für Informatik ist verantwortlich für den technischen Betrieb, den Unterhalt und die technische Weiterentwicklung des E-Kontos.
-2
-Es trifft die erforderlichen technischen und organisatorischen Massnahmen zum
-Schutz der Daten und zum Schutz vor Zugriffen durch unbefugte Dritte.
+Das Amt für Informatik ist die für die Informatik zuständige Verwaltungseinheit.
+
+3.2. E-KONTO
 Art. 7
-Fachbehörden
+Eröffnung
 1
-Die Fachbehörden sind verantwortlich für die Bearbeitung ihrer Daten gemäss der
-jeweils anwendbaren Spezialgesetzgebung.
-2
-Sie definieren den Schutzbedarf der Daten, welche im Zusammenhang mit den
-Dienstleistungen bearbeitet werden, gestützt auf die Vorgaben des Datenschutzes
-und der Informationssicherheit.
-3
-Sind mehrere Fachbehörden an der Erbringung einer Dienstleistung beteiligt, regeln sie die Verantwortung.
+Die Eröffnung eines E-Kontos erfolgt über ein elektronisches Formular.
 
 2
 
 177.110
-3. E-Konto
-Art. 8
-Eröffnung
-1
-Das Gesuch um Eröffnung eines E-Kontos erfolgt über ein elektronisches Formular
-unter Angabe folgender Daten:
-a)
-amtlicher Name;
-b)
-E-Mail-Adresse;
-c)
-Geburtsdatum;
-d)
-Benutzername und Passwort;
-e)
-mobile Telefonnummer.
 2
-Im E-Konto können weitere Kontodaten gespeichert werden, namentlich:
-a)
-Wohnadresse;
-b)
-AHV-Nummer gemäss Artikel 50c des Bundesgesetzes über die Alters- und
-Hinterlassenenversicherung1).
-Art. 9
-Rechte und Pflichten der Benutzerinnen und Benutzer
-1
-Die Benutzerinnen und Benutzer sind verantwortlich für ihr eigenes Informatiksystem. Sie sind insbesondere verpflichtet:
-a)
-ihre Daten wahrheitsgetreu zu erfassen und zu aktualisieren;
-b)
-ihre Zugangsdaten zum E-Konto sorgfältig aufzubewahren und Vorsichtsmassnahmen zu treffen, damit keine unberechtigten Drittpersonen Zugang erlangen;
-c)
-die erforderlichen technischen Massnahmen zum Schutz ihrer Informatiksysteme zu treffen.
-2
-Die zuständige Behörde kann weitere Rechte und Pflichten der Benutzerinnen und
-Benutzer im Zusammenhang mit dem E-Konto festlegen.
+
+Zur Eröffnung des E-Kontos müssen mindestens die Kontodaten gemäss Artikel 17 Absatz 1 Litera a bis Litera e des Gesetzes über die digitale Verwaltung 2)
+angegeben werden.
 3
+Jede Benutzerin und jeder Benutzer kann nur über ein E-Konto verfügen.
+Art. 8
+Doublettenprüfung
+1
+Bei der Eröffnung der Kontos findet zur Doublettenprüfung ein Abgleich der eingegebenen Daten mit den bestehenden Konten statt.
+2
+Wird beim Abgleich ein bestehendes E-Konto gefunden, kann dieses weitergenutzt
+oder reaktiviert werden. Dies gilt nicht, wenn das Konto nach Artikel 16 Absatz 2 Litera a des Gesetzes über die digitale Verwaltung 3) durch die zuständige Behörde gesperrt wurde.
+Art. 9
+Zustimmung zu den Rechten und Pflichten
+1
 Die Benutzerinnen und Benutzer sind über ihre Rechte und Pflichten bei der Eröffnung des E-Kontos und bei jeder Änderung der Rechte und Pflichten rechtzeitig in
-geeigneter Weise zu informieren. Die Nutzung kann eingeschränkt werden, solange
-den geänderten Bestimmungen nicht zugestimmt wird.
+geeigneter Weise zu informieren.
+2
+Die Benutzerinnen und Benutzer haben den Rechten und Pflichten bei der Eröffnung des E-Kontos und bei jeder Änderung der Rechte und Pflichten zuzustimmen.
+Die Nutzung des E-Kontos kann eingeschränkt werden, solange den geänderten Bestimmungen nicht zugestimmt wird.
+3
+Die Zustimmung ist durch die für die Informatik zuständige Verwaltungseinheit in
+geeigneter Weise aufzuzeichnen.
 Art. 10
 Vertretung natürlicher Personen
 1
-Die Benutzerin oder der Benutzer kann andere Personen, welche über ein eigenes
-E-Konto verfügen, elektronisch als Vertreterinnen oder Vertreter zum Bezug von
-Dienstleistungen in seinem oder ihrem Namen und auf seine oder ihre Rechnung berechtigen.
+Der Umfang der Vertretungsbefugnis ist klar zu definieren, insbesondere hinsichtlich der betroffenen Dienstleistungen.
 2
-Die beteiligten Personen haben den Umfang der Vertretungsbefugnis klar zu definieren, insbesondere hinsichtlich der betroffenen Dienstleistungen.
-3
 Das Vertretungsverhältnis kann jederzeit beidseitig widerrufen werden.
-
-1)
-
-SR 831.10
-
-3
-
-177.110
 Art. 11
 
 Handeln juristischer Personen
 1. Generelle Vorgaben
 1
-Juristische Personen müssen zum Bezug von Dienstleistungen Benutzerinnen und
-Benutzer berechtigen.
+Für den Bezug von Dienstleistungen durch juristische Personen, sind diese einmalig im System zu erfassen und es sind die berechtigten Benutzerinnen und Benutzer
+zu benennen.
 2
-Zu diesem Zweck ist die juristische Person einmalig zu erfassen. Im Zuge der Erfassung wird mindestens eine Benutzerin oder ein Benutzer als Unternehmensvertretung benannt.
+Im Zuge der Erfassung wird mindestens eine Benutzerin oder ein Benutzer als Unternehmensvertretung benannt.
 3
 Die Fachbehörde kann zusätzliche Nachweise der Vertretungsbefugnis einfordern.
 Diese Vorgaben sind den Benutzerinnen und Benutzern durch die Fachbehörde in
 geeigneter Weise bekannt zu geben.
+2)
+3)
+
+BR 177.100
+BR 177.100
+
+3
+
+177.110
 Art. 12
 2. Erfassung
 1
-Juristische Personen mit einer Unternehmens-Identifikationsnummer (UID-Nummer) gemäss dem Bundesgesetz über die Unternehmens-Identifikationsnummer1)
+Juristische Personen mit einer Unternehmens-Identifikationsnummer (UID-Nummer) gemäss dem Bundesgesetz über die Unternehmens-Identifikationsnummer4)
 (UID-Einheiten) beantragen die Erfassung über das E-Konto einer Benutzerin oder
 eines Benutzers unter Angabe von Firmenname und UID-Nummer.
 2
-Nach der Antragstellung wird ein Aktivierungscode zuhanden der Geschäftsleitung
-an die im UID-Register des Bundes hinterlegte Sitzadresse der UID-Einheit gesendet.
+Nach der Antragsstellung wird ein Aktivierungscode zuhanden der Geschäftsleitung an die im UID-Register des Bundes hinterlegte Sitzadresse der UID-Einheit gesendet.
 3
-Durch Eingabe des Zahlencodes über das E-Konto der dafür benannten Benutzerin
-oder des dafür benannten Benutzers wird die UID-Einheit aktiviert und die entsprechende Person zur Unternehmensvertretung berechtigt.
+Durch Eingabe des Aktivierungscodes über das E-Konto der dafür benannten Benutzerin oder des dafür benannten Benutzers wird die UID-Einheit aktiviert und die
+entsprechende Person zur Unternehmensvertretung berechtigt.
 4
 Bei juristischen Personen ohne UID-Nummer erfolgt die Zusendung des Aktivierungscodes an die durch die Benutzerin oder den Benutzer eingegebene Adresse.
 Dienstleistungen gewisser Vertrauensstufen können von der Nutzung durch juristische Personen ohne UID-Nummer ausgenommen werden.
@@ -198,33 +182,51 @@ Die Unternehmensvertretung ist für die Nachführung der berechtigten Benutzerin
 Das E-Konto der zum Bezug von Dienstleistungen berechtigten Benutzerinnen und
 Benutzer hat die für die Dienstleistung erforderliche Vertrauensstufe aufzuweisen.
 Art. 14
-Deaktivierung und Einschränkung
-1
-Die Benutzerin oder der Benutzer kann jederzeit die Deaktivierung des eigenen EKontos veranlassen.
 
-1)
+Deaktivierung und Einschränkung
+1. Durch die Benutzerin oder den Benutzer
+1
+Die Benutzerin oder der Benutzer kann die Deaktivierung des eigenen E-Kontos
+ohne Angabe von Gründen jederzeit in ihrem oder seinem E-Konto veranlassen.
+Art. 15
+2. Durch eine Behörde
+1
+Eine Behörde kann eine Deaktivierung oder Einschränkung veranlassen, sofern die
+Voraussetzungen von Artikel 16 Absatz 2 des Gesetzes über die digitale Verwaltung5) erfüllt sind.
+2
+Ein Missbrauch des E-Kontos durch das Konto einer Benutzerin oder eines Benutzers liegt insbesondere vor, wenn sie oder er gegen die Rechte und Pflichten ver stösst oder Anzeichen auf eine Kompromittierung des E-Kontos durch Dritte bestehen.
+
+4)
+5)
 
 4
 
 SR 431.03
+BR 177.100
 
 177.110
-2
+3
 
-Bei Verstössen gegen die Rechte und Pflichten kann nach vorgängiger Mitteilung
-der Zugriff auf das E-Konto oder auf einzelne Dienstleistungen eingeschränkt oder
-das E-Konto deaktiviert werden.
-
-4. Datenschutz und Datensicherheit
-Art. 15
-Datenbearbeitung
-1
-Die zuständigen Behörden können die Kontodaten der Benutzerinnen und Benutzer
-sowie die Daten gemäss Artikel 21 bearbeiten.
-2
-Sie beschränken die Bearbeitung der in Absatz 1 genannten Daten auf das, was zur
-Erfüllung der ihnen gesetzlich übertragenen Aufgaben erforderlich ist.
+Die Deaktivierung oder Einschränkung ist der Benutzerin oder dem Benutzer auf
+die im System hinterlegte E-Mail-Adresse mitzuteilen.
+4
+Die Benutzerin oder der Benutzer kann die Reaktivierung des Kontos oder die Aufhebung der Einschränkung bei der Behörde beantragen. Die Behörde kann das Gesuch ablehnen, wenn eine Person mehrfach oder in schwerer Weise gegen die Rechte und Pflichten verstossen hat oder die Gefahr der Kompromittierung noch nicht behoben ist.
+5
+Die betroffene Person kann bei der zuständigen Verwaltungseinheit gemäss Artikel 5 den Erlass eines schriftlichen Entscheids über die Verweigerung verlangen.
 Art. 16
+3. Folgen
+1
+Mit der Deaktivierung oder Einschränkung besteht kein Zugriff mehr auf die im
+Portal gespeicherten und die mit dem E-Konto verknüpften Daten. Die Benutzerin
+oder der Benutzer ist selber für die vorgängige Sicherung der eigenen Daten verantwortlich.
+2
+Befindet sich die Benutzerin oder der Benutzer zum Zeitpunkt der Deaktivierung
+oder Einschränkung in einem hängigen Verfahren, welches gemäss den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege6) über das E-Government-Portal
+als Übermittlungssystem geführt wird, so haben die weiteren Verfahrenshandlungen
+in Papierform zu erfolgen.
+
+3.3. DATENSCHUTZ UND DATENSICHERHEIT
+Art. 17
 Authentisierung
 1
 Um sich für eine Dienstleistung in einer Fachanwendung zu authentisieren, muss
@@ -244,89 +246,93 @@ c)
 Vertrauensstufe 2: erhöhter Schutzbedarf;
 d)
 Vertrauensstufe 3: sehr hoher Schutzbedarf.
-Art. 17
+Art. 18
 Erlangung einer höheren Vertrauensstufe
 1
 Eine höhere Vertrauensstufe kann erlangt werden, indem die Benutzerin oder der
 Benutzer:
 a)
 ein amtliches Identifizierungsverfahren durchläuft; oder
-b)
-eine elektronische Identifizierungseinheit verwendet, welche die Vorgaben der
-jeweiligen Vertrauensstufe erfüllt.
-2
-Die Anforderungen zur Erlangung einer Vertrauensstufe richten sich nach dem
-Qualitätsmodell zur Authentifizierung von Subjekten (Standard eCH-0170).
-Art. 18
-Amtliche Identifizierung
-1
-Das amtliche Identifizierungsverfahren wird durchgeführt mittels:
-a)
-persönlicher Vorsprache bei einer Identifizierungsstelle; oder
-b)
-eines Verfahrens zur Personenidentifikation mittels audiovisueller Kommunikation in Echtzeit, welches den Anforderungen des Bundesgesetzes über die
-Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung1) entspricht.
-1)
+6)
 
-SR 955.0
+BR 370.100
 
 5
 
 177.110
-2
+b)
 
+eine elektronische Identifizierungseinheit vorweist, welche die Vorgaben der
+jeweiligen Vertrauensstufe erfüllt.
+2
+Die Anforderungen zur Erlangung einer Vertrauensstufe richten sich nach dem
+Qualitätsmodell zur Authentifizierung von Subjekten (Standard eCH-0170).
+Art. 19
+Amtliche Identifizierung
+1
+Das amtliche Identifizierungsverfahren wird durchgeführt durch:
+a)
+persönliche Vorsprache bei einer Identifizierungsstelle; oder
+b)
+ein nach aktuellem Stand der Technik sicheres Online-Identifizierungsverfahren.
+2
 Die zuständige Verwaltungseinheit definiert die Identifizierungsprozesse und Identifizierungsstellen und hat die Vorgaben für jede Vertrauensstufe zu publizieren.
 3
-Zum Zweck der amtlichen Identifizierung kann die zuständige Verwaltungseinheit
-die AHV-Nummer gemäss Artikel 50c des Bundesgesetzes über die Alters- und Hinterlassenenversicherung2) mit den entsprechenden Registern des Bundes abgleichen.
-4
-Der Nachweis über das Durchlaufen des Identifizierungsprozesses wird im E-Konto gespeichert.
-Art. 19
-Verknüpfung mit Fachanwendungen
+Der Nachweis über das Durchlaufen des Identifizierungsprozesses kann im E-Konto gespeichert werden.
+Art. 20
+Verknüpfung mit der Fachanwendung
 1
 Die Verknüpfung eines E-Kontos mit einer Fachanwendung wird hergestellt, sofern die Kontodaten mit den entsprechenden Daten in der Fachapplikation übereinstimmen. Je nach Vertrauensstufe kann die Eingabe weiterer Daten verlangt werden,
 welche der Benutzerin oder dem Benutzer bekannt sind.
 2
+Sofern Kontodaten nicht in einer Fachanwendung gespeichert sind, können diese
+mit der Einwilligung der Benutzerin oder des Benutzers der Fachanwendung zur
+Verfügung gestellt werden.
+3
 Die Personendaten aus den Fachanwendungen werden während der Verknüpfung
 im E-Konto zwischengespeichert.
-3
+4
 Bei erfolgreicher Verknüpfung wird die Benutzeridentifizierungsnummer aus der
 Fachanwendung dauerhaft im E-Konto gespeichert.
-Art. 20
+Art. 21
 Verwendung elektronischer Identifizierungseinheiten
 1
-Benutzerinnen und Benutzer, die über eine anerkannte elektronische Identifizierungseinheit verfügen, können diese mit dem E-Konto verknüpfen.
-2
-Als anerkannte elektronische Identifizierungseinheiten gelten:
+Als anerkannte, elektronische Identifizierungseinheiten gelten:
 a)
 SwissID;
 b)
 gemäss bundesrechtlichen Vorgaben anerkannte elektronische Identifizierungseinheiten.
-3
+2
 Die Daten aus der anerkannten elektronischen Identifizierungseinheit werden mit
 dem Einverständnis der Benutzerin oder des Benutzers im E-Konto gespeichert.
-Art. 21
-Protokollierung
-1
-Die Zugriffe der Benutzerinnen und Benutzer und der Behörden auf das E-Konto
-werden zwecks Nachvollziehbarkeit protokolliert. Die Protokolle können von einem
-beschränkten Personenkreis eingesehen und kontrolliert werden.
-2
-Die Speicherung umfasst die zugreifende Benutzerin oder den zugreifenden Benutzer, den Zeitpunkt des Zugriffs sowie die Art der vorgenommenen Handlungen.
 3
-Diese Daten werden nach zwölf Monaten gelöscht. Vorbehalten bleiben abweichende Aufbewahrungsfristen der anwendbaren Spezialgesetzgebung.
-
-2)
+Die für die Informatik zuständige Verwaltungseinheit definiert unter Beachtung
+bundesrechtlicher Vorgaben, welche Vertrauensstufen die elektronischen Identifizierungseinheiten erfüllen.
 
 6
 
-SR 831.10
-
 177.110
 Art. 22
+Protokollierung
+1
+Die Speicherung umfasst die zugreifende Benutzerin oder den zugreifenden Benutzer, den Zeitpunkt des Zugriffs sowie die Art der vorgenommenen Handlungen.
+2
+Die Protokolle können von einem beschränkten Personenkreis eingesehen und
+kontrolliert werden.
+3
+Die gespeicherten Daten werden nach zwölf Monaten gelöscht. Vorbehalten bleiben abweichende Aufbewahrungsfristen der anwendbaren Spezialgesetzgebung.
+Art. 23
 Auslagerung von Datenbearbeitungen
 1
-Die zuständige Verwaltungseinheit kann Dritte mit der Durchführung des Identifizierungsprozesses und der Sicherstellung der Benutzendenunterstützung beauftragen.
+Die zuständige Verwaltungseinheit kann Dritte mit Datenbearbeitungen im Zusammenhang mit dem E-Konto, namentlich der Durchführung des Identifizierungsprozesses und der Sicherstellung der Benutzerunterstützung, beauftragen.
+
+4. Schlussbestimmungen
+Art. 24
+Übergangsbestimmungen
+1
+Bestehende Vereinbarungen, Auflagen oder auf andere geeignete Weise getroffene
+Abreden zur Auslagerung bleiben bis zu ihrem Ablauf gültig. Sie müssen bei einer
+allfälligen Erneuerung den Bestimmungen dieser Verordnung angepasst werden.
 
 7
 
@@ -334,12 +340,12 @@ Die zuständige Verwaltungseinheit kann Dritte mit der Durchführung des Identif
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-09.05.2023
+05.03.2024
 
 8
 
 Inkrafttreten
-01.06.2023
+01.04.2024
 
 Element
 Erlass
@@ -348,7 +354,7 @@ Erlass
 Erstfassung
 
 AGS Fundstelle
-2023-013
+2024-007
 
 177.110
 
@@ -357,15 +363,15 @@ Element
 Erlass
 
 Beschluss
-09.05.2023
+05.03.2024
 
 Inkrafttreten
-01.06.2023
+01.04.2024
 
 Änderung
 Erstfassung
 
 AGS Fundstelle
-2023-013
+2024-007
 
 9
