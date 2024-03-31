@@ -4,8 +4,8 @@ sr: "412.101.221.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/160"
 title: "Ordonnance du SEFRI du 10 février 2015 sur la formation professionnelle initiale d'opératrice en horlogerie/opérateur en horlogerie avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2021-11-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/160/20211123/fr/xml/fedlex-data-admin-ch-eli-cc-2015-160-20211123-fr-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/160/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2015-160-20240401-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’opératrice en horlogerie / opérateur en horlogerie avec attestation fédérale de formation professionnelle (AFP)[^1]*
 
-du 10 février 2015 (État le 23 novembre 2021)
+du 10 février 2015 (État le 1<sup>er</sup> avril 2024)
 
 | 49208 | Opératrice en horlogerie AFP / opérateur en horlogerie AFP Uhrenarbeiterin EBA / Uhrenarbeiter EBA Operatrice in orologeria CFP / operatore in orologeria CFP |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:[^5]
+arrête:[^6]
 
 # Section 1 Objet, domaines spécifiques, durée et forme
 
@@ -32,7 +32,7 @@ arrête:[^5]
 
 Les opérateurs en horlogerie de niveau AFP maîtrisent notamment les activités suivantes et se distinguent par les connaissances, les aptitudes et les comportements ci-après:
 
-- a.[^6] ils travaillent dans les ateliers horlogers dans les domaines de l’assemblage de mouvements mécaniques et électroniques, de l’emboîtage et la pose de cadrans et d’aiguilles, du réglage et de l’assemblage de composants d’habillage;
+- a.[^7] ils travaillent dans les ateliers horlogers dans les domaines de l’assemblage de mouvements mécaniques et électroniques, de l’emboîtage et la pose de cadrans et d’aiguilles, du réglage et de l’assemblage de composants d’habillage;
 - b. ils effectuent les opérations propres à leur métier de manière fiable et en respectant les directives des responsables d’atelier et les procédures propres aux entreprises. Ils sont en mesure d’exécuter leurs tâches de manière autonome et ont l’habitude de travailler en groupe ou en îlots de production.
 
 <sup>2</sup>
@@ -41,7 +41,7 @@ Les opérateurs en horlogerie de niveau AFP peuvent choisir entre les domaines s
 
 - a. assemblage;
 - b. réglage;
-- c.[^7] habillage horloger.
+- c.[^8] habillage horloger.
 
 <sup>3</sup> Le domaine spécifique est défini par l’entreprise formatrice avant le début de la formation professionnelle initiale. Il est inscrit dans le contrat d’apprentissage.
 
@@ -53,7 +53,7 @@ Les opérateurs en horlogerie de niveau AFP peuvent choisir entre les domaines s
 
 ###### Art. 3 Formation modulaire
 
-<sup>1</sup> La formation professionnelle initiale d’opérateur en horlogerie peut également être proposée sous la forme de modules pour adultes.[^8]
+<sup>1</sup> La formation professionnelle initiale d’opérateur en horlogerie peut également être proposée sous la forme de modules pour adultes.[^9]
 
 <sup>2</sup> Peut être admise dans la formation modulaire toute personne âgée de 20 ans révolus au début de la formation.
 
@@ -82,23 +82,23 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
   Assemblage de composants:
   - 1. assembler des composants de mouvements simples mécanique, automatique et à quantième,
   - 2. effectuer des mesures et des contrôles fonctionnels et esthétiques,
-  - 3.[^9] assembler des composants de mouvements,
+  - 3.[^10] assembler des composants de mouvements,
   - 4. réaliser des opérations de posage et d’emboîtage,
   - 5. effectuer du réglage traditionnel,
   - 6. effectuer du réglage et de l’achevage industriel,
-  - 7.[^10] assembler des composants d’habillage horloger;
+  - 7.[^11] assembler des composants d’habillage horloger;
 - c.
   Respect des standards de production:
   - 1. réaliser des opérations d’autocontrôle dans la production,
   - 2. utiliser et organiser des documents informatiques,
   - 3. appliquer les procédures dans le cadre d’une organisation de production;
 - d.
-  Application des directives de sécurité au travail, de protection de la santé et de protection de l’environnement:[^11]
+  Application des directives de sécurité au travail, de protection de la santé et de protection de l’environnement:[^12]
   - 1. appliquer les mesures de protection de la santé,
   - 2. appliquer les mesures de sécurité au travail,
   - 3. appliquer les mesures de protection de l’environnement.
 
-<sup>2</sup> Les personnes en formation doivent obligatoirement acquérir les compétences opérationnelles dans les domaines de compétences opérationnelles visées à l’al. 1, let. a, b, ch. 1 et 2, c et d.[^12]
+<sup>2</sup> Les personnes en formation doivent obligatoirement acquérir les compétences opérationnelles dans les domaines de compétences opérationnelles visées à l’al. 1, let. a, b, ch. 1 et 2, c et d.[^13]
 
 <sup>3</sup>
 
@@ -106,11 +106,11 @@ Selon le domaine spécifique choisi, les compétences opérationnelles suivantes
 
 - a. domaine spécifique assemblage: compétences opérationnelles visées à l’al. 1, let. b, ch. 3 et 4;
 - b. domaine spécifique réglage: compétences opérationnelles visées à l’al. 1, let. b, ch. 5 et 6;
-- c. domaine spécifique habillage horloger: compétences opérationnelles visées à l’al. 1, let. b, ch. 4 et 7.[^13]
+- c. domaine spécifique habillage horloger: compétences opérationnelles visées à l’al. 1, let. b, ch. 4 et 7.[^14]
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 6[^14]
+###### Art. 6[^15]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -118,7 +118,7 @@ Selon le domaine spécifique choisi, les compétences opérationnelles suivantes
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^16], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -143,11 +143,11 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 | Total | 200 | 200 | 400 |
 | b. Culture générale | [tab]120 | [tab]120 | [tab]240 |
 | c. Sport | [tab]40 | [tab]40 | [tab]80 |
-| Total des périodes d’enseignement | 360 | 360 | 720[^15] |
+| Total des périodes d’enseignement | 360 | 360 | 720[^17] |
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^16].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^18].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -170,9 +170,9 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 | 1. Module de base | 260 | 190 | 450 |
 | 2. Module d’assemblage ou module d’habillage horloger | 220 | 105 | 325 |
 | 3. Module de posage-emboîtage | 205 | 75 | 280 |
-| Total des périodes de formation | 685 | 370 | **1055**[^17] |
+| Total des périodes de formation | 685 | 370 | **1055**[^19] |
 
-<sup>1bis</sup> La personne en formation choisit entre le module d’assemblage et le module d’habillage horloger.[^18]
+<sup>1bis</sup> La personne en formation choisit entre le module d’assemblage et le module d’habillage horloger.[^20]
 
 <sup>2</sup> La répartition des compétences opérationnelles dans les modules est définie dans le règlement de la formation modulaire du 19 décembre 2014 édicté par la Convention patronale de l’industrie horlogère suisse.
 
@@ -197,18 +197,18 @@ Le plan de formation:
   - 3. le niveau d’exigences de la profession;
 - b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation.
 
-<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^19]
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^21]
 
 # Section 6 Exigences minimales posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
-###### Art. 12 Exigences posées aux formateurs[^20]
+###### Art. 12 Exigences posées aux formateurs[^22]
 
-Les personnes ci-après remplissent les exigences posées aux formateurs:[^21]
+Les personnes ci-après remplissent les exigences posées aux formateurs:[^23]
 
 - a. les horlogers qualifiés dans le domaine professionnel du rhabillage et les horlogers qualifiés dans le domaine professionnel de l’industrie justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - b. les horlogers praticiens qualifiés justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - c. les horlogers CFC et les horlogers de production CFC justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
-- d.[^22] les personnes titulaires d’un titre jugé équivalent au CFC d’horloger ou au CFC d’horloger de production qui justifient des connaissances professionnelles requises propres aux opérateurs en horlogerie AFP et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’elles dispensent;
+- d.[^24] les personnes titulaires d’un titre jugé équivalent au CFC d’horloger ou au CFC d’horloger de production qui justifient des connaissances professionnelles requises propres aux opérateurs en horlogerie AFP et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’elles dispensent;
 - e. les personnes titulaires d’un titre correspondant de la formation professionnelle supérieure et justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent.
 
 ###### Art. 13 Nombre maximal de personnes en formation
@@ -233,11 +233,11 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:[^21]
 
 ###### Art. 15 Rapport de formation
 
-<sup>1</sup> A la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. A cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans le cours interentreprises. Il discute du rapport de formation avec la personne en formation.
+<sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans le cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
 <sup>2</sup> Le formateur et la personne en formation conviennent si nécessaire de mesures permettant d’atteindre les objectifs de la formation et fixent des délais en conséquence. Ils consignent les décisions et les mesures prises par écrit.
 
-<sup>3</sup> A l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le prochain rapport de formation.
+<sup>3</sup> À l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le prochain rapport de formation.
 
 <sup>4</sup> Si les objectifs liés aux mesures fixées ne sont pas atteints ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
@@ -288,7 +288,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 2. | Compétences opérationnelles selon domaine spécifique | 40 % |
 | 3. | Entretien professionnel | 20 % |
 
-- b. culture générale: ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^23].[^24]
+- b. culture générale: ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^25].[^26]
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -313,7 +313,7 @@ Les examens de fin de modules se composent:
 |---|---|---|
 | 1. Module de base | 5 heures | 1 heure |
 | 2. Module d’assemblage ou module d’habillage horloger | 6 heures | 1 heure |
-| 3. Module de posage-emboîtage | 4 heures | 1 heure [^25] |
+| 3. Module de posage-emboîtage | 4 heures | 1 heure [^27] |
 
 ###### Art. 22 Conditions de réussite, calcul et pondération des notes dans la procédure de qualification avec examen final
 
@@ -331,7 +331,7 @@ La procédure de qualification avec examen final est réussie si:
 La note d’expérience correspond à la moyenne, arrondie à la première décimale, des notes ci-après pondérées de la manière suivante:
 
 - a. enseignement des connaissances professionnelles: 80 %;
-- b. cours interentreprises: 20 %.[^26]
+- b. cours interentreprises: 20 %.[^28]
 
 <sup>4</sup> La note de l’enseignement des connaissances professionnelles correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 4 notes semestrielles.
 
@@ -343,7 +343,7 @@ Pour le calcul de la note globale, les notes sont pondérées de la manière sui
 
 - a. travail pratique: 50%;
 - b. culture générale: 20 %;
-- c. note d’expérience: 30%.[^27]
+- c. note d’expérience: 30%.[^29]
 
 ###### Art. 23 Conditions de réussite, calcul et pondération des notes dans la procédure de qualification de la formation modulaire
 
@@ -367,14 +367,14 @@ La note de module indique le résultat de fin de chaque module; elle correspond 
 
 <sup>4</sup>
 
-La note globale correspond à la moyenne, arrondie à la première décimale, des notes ci-après:[^28]
+La note globale correspond à la moyenne, arrondie à la première décimale, des notes ci-après:[^30]
 
 - a. module de base;
-- b.[^29] module d’assemblage ou module d’habillage horloger;
+- b.[^31] module d’assemblage ou module d’habillage horloger;
 - c. module de posage-emboîtage;
 - d. culture générale.
 
-<sup>5</sup> Le domaine de qualification de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^30].
+<sup>5</sup> Le domaine de qualification de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^32].
 
 ###### Art. 24 Répétitions de la procédure de qualification avec examen final
 
@@ -384,7 +384,7 @@ La note globale correspond à la moyenne, arrondie à la première décimale, de
 
 <sup>3</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus l’enseignement des connaissances professionnelles, l’ancienne note d’expérience est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
 
-- [tab] <sup>4</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus le cours interentreprises, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau le cours interentreprises, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
+<sup>4</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus le cours interentreprises, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau le cours interentreprises, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
 
 ###### Art. 25 Répétitions de la procédure de qualification de la formation modulaire
 
@@ -405,7 +405,7 @@ La note globale correspond à la moyenne, arrondie à la première décimale, de
 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
 
 - a. travail pratique: 80 %;
-- b. culture générale: 20 %.[^31]
+- b. culture générale: 20 %.[^33]
 
 # Section 9 Certificat et titre
 
@@ -471,7 +471,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 30 Abrogation du droit en vigueur
 
-<sup>1</sup> L’ordonnance du SEFRI du 18 décembre 2009 sur la formation professionnelle initiale d’opérateur en horlogerie avec attestation fédérale de formation professionnelle (AFP)[^32] est abrogée.
+<sup>1</sup> L’ordonnance du SEFRI du 18 décembre 2009 sur la formation professionnelle initiale d’opérateur en horlogerie avec attestation fédérale de formation professionnelle (AFP)[^34] est abrogée.
 
 <sup>2</sup> L’approbation du plan de formation d’opérateur en horlogerie du 12 décembre 2009 est révoquée.
 
@@ -483,7 +483,7 @@ Elle est notamment chargée des tâches suivantes:
 
 <sup>3</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2020 le dernier module de la formation modulaire d’opérateur en horlogerie verront leurs prestations appréciées selon l’ancien droit.
 
-###### Art. 31a[^33] Dispositions transitoires relatives à la modification <br>du 22 décembre 2020
+###### Art. 31a[^35] Dispositions transitoires relatives à la modification <br>du 22 décembre 2020
 
 <sup>1</sup> Les personnes qui ont commencé leur formation d’opérateur en horlogerie AFP avant l’entrée en vigueur de la modification du 22 décembre 2020 l’achèvent selon l’ancien droit.
 
@@ -500,33 +500,35 @@ Elle est notamment chargée des tâches suivantes:
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 93 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
-[^7]: Introduite par le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
-[^8]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 93 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
+[^8]: Introduite par le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
 [^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
-[^10]: Introduit par le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
-[^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
-[^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34). Erratum du 23 nov. 2021 (RO 2021 731).
-[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
-[^14]: Nouvelle teneur selon le ch. II 93 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
-[^16]: RS 412.101.241
+[^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
+[^11]: Introduit par le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
+[^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
+[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34). Erratum du 23 nov. 2021 (RO 2021 731).
+[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
+[^15]: Nouvelle teneur selon le ch. II 93 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^16]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
-[^18]: Introduit par le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
-[^19]: Nouvelle teneur selon le ch. III 27 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
-[^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
+[^18]: RS 412.101.241
+[^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
+[^20]: Introduit par le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
+[^21]: Nouvelle teneur selon le ch. III 27 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^22]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
-[^23]: RS 412.101.241
+[^23]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
 [^24]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
-[^25]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
+[^25]: RS 412.101.241
 [^26]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
 [^27]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
 [^28]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
 [^29]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
-[^30]: RS 412.101.241
+[^30]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
 [^31]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
-[^32]: RO 2010 441
-[^33]: Introduit par le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
+[^32]: RS 412.101.241
+[^33]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
+[^34]: RO 2010 441
+[^35]: Introduit par le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
