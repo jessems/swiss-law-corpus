@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/796"
 title: "Nationalstrassenverordnung vom 7. November 2007 (NSV)"
 short: "NSV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2007-796-20240101-de-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2007-796-20240401-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Nationalstrassenverordnung
 
 (NSV)
 
-vom 7. November 2007 (Stand am 1. Januar 2024)
+vom 7. November 2007 (Stand am 1. April 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -572,7 +572,7 @@ Anhang 1
 
 (Art. 32)
 
-# Strecken, die im Rahmen der Fertigstellung des beschlossenen Nationalstrassennetzes durch die Kantone erstellt werden (Stand: 31. Dezember 2017)
+# Strecken, die im Rahmen der Fertigstellung des beschlossenen Nationalstrassennetzes durch die Kantone erstellt werden (Stand: 31. Dezember 2023)
 
 Legende:
 
@@ -584,72 +584,63 @@ Legende:
 
 ## 1. Liste der in Arbeit stehenden Strecken
 
-| N | Kl. | Ab. | Bezeichnung |  | Spurenzahl | Länge km in Arbeit |
-|---|---|---|---|---|---|---|
-|  |  |  | Valais |  |  |  |
-| N09 | 2 | 55 | Sierre–Gampel |  | 2 + 2 | 8,0 |
-| N09 | 2 | 56 | Gampel–Brig-Glis |  | 2 + 2 | 17,0 |
+| N | Kl. | Ab. | Bezeichnung | Spurenzahl | Länge km in Arbeit |
+|---|---|---|---|---|---|
+|  |  |  | Uri |  |  |
+| N04 | 2 | 09 | Neue Axenstrasse<br>Kantonsgrenze SZ – Flüelen (Sisikoner-Tunnel) | 2 | 3,5 |
+|  |  |  | Schwyz |  |  |
+| N04 | 2 | 09 | Neue Axenstrasse<br>Anschluss Brunnen – Kantonsgrenze UR <br>(Morschacher- und Sisikoner-Tunnel) | 2 | 7,3 |
+|  |  |  | Obwalden |  |  |
+| N08 | 2 | 53 | Lungern Nord – Giswil Süd | 2 | 4,0 |
+|  |  |  | Wallis |  |  |
+| N09 | 2 | 55 | Sierre – Gampel | 2+2 | 7,5 |
+| N09 | 2 | 56 | Gampel – Brig-Gils | 2+2 | 5,5 |
 
-## 2. Liste der in Betrieb befindlichen Strecken mit Restarbeiten oder ‑zahlungen
+## 2. Liste der in Betrieb befindlichen Strecken mit Restarbeiten oder Restzahlungen
 
 | N | Kl. | Ab. | Bezeichnung |  | Spurenzahl | Länge km |
 |---|---|---|---|---|---|---|
 |  |  |  | Zürich |  |  |  |
-| N04 | 1 | 06 | Fildern–Knonau |  | 2 + 2 | 13,4 |
-| N1c | 1 | 04 | Bergermoos–Fildern |  | 2 + 2 | 5,2 |
+| N04 | 1 | 06 | Fildern – Knonau |  | 2 + 2 | 13,4 |
+| N1c | 1 | 04 | Bergermoos – Fildern |  | 2 + 2 | 5,2 |
 |  |  |  | Bern |  |  |  |
-| N16 | 2 | 02 | Moutier Est – Court |  | 2 / 2 + 2 | 7,8 |
-| N05 | 2 | 09 | Biel Ost (Längfeld)–Biel Süd (Brüggmoos) |  | 2 + 2 | 7,1 |
-| N16 | 2 | 03 | Court–Loveresse |  | 2 / 2 + 2 | 8,8 |
-|  |  |  | Nidwalden |  |  |  |
-| N02 | 2 | 02 | Obkirchen–Acheregg |  | 2 / 2 + 2 | 1,8 |
-| N08 | 2 | 01 | Loppertunnel/Kirchenwaldtunnel Verbindungstunnel N8 an N2 |  | 2 + 2 2 | 2,0 |
-|  |  |  | Fribourg |  |  |  |
-| N01 | 2 | 01 | Cheyres–Cugy, y compris Domdidier, (mesure de compensation) |  | 2 + 2 | 11,8 |
+| N05 | 2 | 09 | Biel Ost (Längfeld) – Biel Süd (Brüggmoos) |  | 2 + 2 | 7,1 |
+| N16 | 2 | 03 | Court – Loveresse |  | 2 / 2 + 2 | 8,8 |
+|  |  |  | Freiburg |  |  |  |
+| N01 | 2 | 01 | Cheyres – Cugy, Domdidier,<br>(mesure de compensation) |  | 2 + 2 | 11,8 |
 |  |  |  | Basel-Stadt |  |  |  |
-| N02 | 2 | 08 | Wiese–Landesgrenze F | SN | 2 + 2 | 2,8 |
-|  |  |  | Aargau |  |  |  |
-| N1c | – | 00 | Flankierende Massnahmen |  | 2 |  |
+| N02 | 2 | 08 | Wiese – Landesgrenze F | SN | 2 + 2 | 2,8 |
 |  |  |  | Graubünden |  |  |  |
-| N28 | 2/3 | 01 | Landquart–Klosters Selfranga (Trasse Mezzaselva) |  | 2 | 1,1 |
-| N28 | 2/3 | 01 | Landquart-Klosters Selfranga (Umfahrung Küblis und Anschluss Küblis) |  | 2 | 3,3 |
-|  |  |  | Valais |  |  |  |
-| N09 | 2 | 54 | Sion–Sierre (mesure de compensation) |  | 2 + 2 | 12,1 |
-| N09 | 2 | 55 | Sierre-Gampel |  | 2 + 2 | 7,5 |
-|  |  |  | Vaud |  |  |  |
-| N01 | 2 | 07 | Yverdon–Arrissoules (Frontière FR) |  | 2 + 2 | 12,2 |
-| N05 | 2 | 02 | Frontière NE–Arnon |  | 2 + 2 | 8,6 |
-|  |  |  | Neuchâtel |  |  |  |
-| N05 | 2 | 04 | Serrières–Areuse (Contournement de Serrières) |  | 2 + 2 | 1,7 |
+| N28 | 2/3 | 01 | Landquart – Klosters Selfranga<br>(Umfahrung Küblis) |  | 2 | 3,3 |
+|  |  |  | Wallis |  |  |  |
+| N09 | 2 | 54 | Sion – Sierre (mesure de compensation) |  | 2 + 2 | 12,1 |
+| N09 | 2 | 55 | Sierre – Gampel |  | 2 + 2 | 8,0 |
+| N09 | 2 | 56 | Gampel – Brig-Gils |  | 2 + 2 | 11,5 |
+|  |  |  | Waadt |  |  |  |
+| N01 | 2 | 07 | Yverdon – Arrissoules (Frontière FR) |  | 2 + 2 | 12,2 |
+| N05 | 2 | 02 | Frontière NE – Arnon |  | 2 + 2 | 8,6 |
+|  |  |  | Neuenburg |  |  |  |
+| N05 | 2 | 04 | Serrières – Areuse (Contournement de Serrières) |  | 2 + 2 | 1,7 |
 |  |  |  | Jura |  |  |  |
-| N16 | 2 | 02 | Frontière F–Porrentruy Ouest |  | 2/2 + 2 | 13,7 |
-| N16 | 2 | 08 | Delémont Est–Frontière BE |  | 2/2 + 2 | 4,9 |
+| N16 | 2 | 02 | Frontière F – Porrentruy Ouest |  | 2/2 + 2 | 13,7 |
+| N16 | 2 | 08 | Delémont Est – Frontière BE |  | 2/2 + 2 | 4,9 |
 
 ## 3. Liste der noch nicht begonnenen Strecken
 
 | N | Kl. | Ab. | Bezeichnung |  | Spurenzahl | Länge km |
 |---|---|---|---|---|---|---|
-|  |  |  | Zürich |  |  |  |
-| N01 | 2 | 01 | Hardturm–Verkehrsdreieck Letten | SN | 3 + 3 | 2,8 |
-| N01 | 2 | 02 | Stadttunnel Letten–Irchel | SN | 3 + 3 | 0,7 |
-| N03 | 2 | 01 | Letten–Sihlhölzli | SN | 3 + 3 | 2,6 |
 |  |  |  | Bern |  |  |  |
-| N05 | 2 | 08 | Biel Süd (Brüggmoos)–Biel West (See-Vorstadt) |  | 2 + 2 | 5,2 |
+| N05 | 2 | 08 | Biel Süd (Brüggmoos) – Biel West (See-Vorstadt) |  | 2 + 2 | 5,2 |
 | N05 | 2 | 01 | Zubringer rechtes Bielerseeufer (Porttunnel) | SN | 2 | 2,2 |
-| N05 | 2 | 08 | Biel West–Rusel (Umfahrung Vingelz) |  | 2 | 2,7 |
+| N05 | 2 | 08 | Biel West – Rusel (Umfahrung Vingelz) |  | 2 | 2,7 |
 | N05 | 3 | 09 | Anschluss Biel Nord |  | 2 + 2 | 0,3 |
-| N08 | 2/3 | 09 | Brienzwiler Ost–Kantonsgrenze OW (Brünigtunnel/Passstrasse) | G | 2 | 5,9 |
-|  |  |  | Uri |  |  |  |
-| N04 | 2 | 09 | Neue Axenstrasse Kantonsgrenze SZ–Flüelen (Sisikoner-Tunnel) |  | 2 | 3,5 |
-|  |  |  | Schwyz |  |  |  |
-| N04 | 2 | 09 | Neue Axenstrasse Anschluss Brunnen–Kantonsgrenze UR (Morschacher- und Sisikoner-Tunnel) |  | 2 | 7,3 |
+| N08 | 2/3 | 09 | Brienzwiler Ost – Kantonsgrenze OW (Brünigtunnel/Passstrasse) | G | 2 | 5,9 |
 |  |  |  | Obwalden |  |  |  |
-| N08 | 3 | 51 | Brünig Kantonsgrenze BE–Lungern Süd (Brünigtunnel/Passstrasse) | G | 2 | 4,8 |
-| N08 | 2 | 53 | Lungern Nord–Giswil Süd |  | 2 | 4,0 |
+| N08 | 3 | 51 | Brünig<br>Kantonsgrenze BE – Lungern Süd (Brünigtunnel/Passstrasse) | G | 2 | 4,8 |
 |  |  |  | Basel-Stadt |  |  |  |
-| N02 | 2 | 07 | Zubringer Bahnhof SBB–Gellertdreieck | SN | 2 + 2 | 2,0 |
+| N02 | 2 | 07 | Zubringer Bahnhof SBB – Gellertdreieck | SN | 2 + 2 | 2,0 |
 |  |  |  | Graubünden |  |  |  |
-| N28 | 2/3 | 01 | Landquart–Klosters Selfranga (Trasse Jenaz–Dalvazza) |  | 2 | 2,9 |
+| N28 | 2/3 | 01 | Landquart – Klosters Selfranga <br>(Trasse Jenaz – Dalvazza) |  | 2 | 2,9 |
 
 Anhang 2
 
