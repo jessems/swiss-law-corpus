@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/313"
 title: "Verordnung des SBFI vom 18. Mai 2021 über die berufliche Grundbildung Detailhandelsassistentin/Detailhandelsassistent mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/313/20220801/de/xml/fedlex-data-admin-ch-eli-cc-2021-313-20220801-de-xml-6.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/313/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2021-313-20240401-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -12,14 +12,14 @@ format: "akn"
 
 Verordnung des SBFI<br>über die berufliche Grundbildung<br>Detailhandelsassistentin/Detailhandelsassistent<br>mit eidgenössischem Berufsattest (EBA)
 
-vom 18. Mai 2021 (Stand am 1. August 2022)
+vom 18. Mai 2021 (Stand am 1. April 2024)
 
 | 71800 | Detailhandelsassistentin EBA / <br>Detailhandelsassistent EBA Assistante du commerce de détail AFP / <br>Assistant du commerce de détail AFP Assistente del commercio al dettaglio CFP |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
 verordnet:
 
@@ -29,7 +29,7 @@ verordnet:
 
 Detailhandelsassistentinnen und -assistenten auf Stufe EBA beherrschen namentlich die folgenden Tätigkeiten und zeichnen sich durch folgende Kenntnisse, Fähigkeiten und Haltungen aus:
 
-- a. Sie beraten, unterstützen und bedienen Kundinnen und Kunden in der lokalen Landessprache und in einer Fremdsprache (Niveau A2 gemäss dem Gemeinsamen Europäischem Referenzrahmen GER[^4]) auf den ihnen zur Verfügung stehenden betrieblichen Kanälen.
+- a. Sie beraten, unterstützen und bedienen Kundinnen und Kunden in der lokalen Landessprache und in einer Fremdsprache (Niveau A2 gemäss dem Gemeinsamen Europäischem Referenzrahmen GER[^5]) auf den ihnen zur Verfügung stehenden betrieblichen Kanälen.
 - b. Sie führen Beratungs- und Verkaufsgespräche über das Produkte- und Dienstleistungssortiment ihres Betriebes in der lokalen Landessprache und in einer Fremdsprache (Niveau A2 gemäss GER); sie repräsentieren den Betrieb nach aussen, sind verantwortungsbewusst und können im Team sowie unter Anleitung arbeiten.
 - c. Sie arbeiten unter Anleitung in Betriebs- und Warenbewirtschaftungsprozessen und nutzen dazu die aktuellen digitalen Instrumente, um die Verkaufsbereitschaft sicherzustellen.
 - d. Sie arbeiten unter Einhaltung der Vorschriften über die Arbeitssicherheit und der betrieblichen Richtlinien.
@@ -95,7 +95,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 <sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^6] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -123,9 +123,9 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt unter dem Vorbehalt der Absätze 4 und 5 die Verordnung des SBFI vom 27. April 2006[^5] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt unter dem Vorbehalt der Absätze 4 und 5 die Verordnung des SBFI vom 27. April 2006[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
-<sup>4</sup> Teile der Inhalte der Allgemeinbildung werden in der Berufsfachschule zusammen mit den Berufskenntnissen in den Handlungskompetenzbereichen a–d vermittelt; dabei werden das spezifische Berufsbild der Detailhandelsassistentin und des Detailhandelsassistenten auf Stufe EBA und ihre beruflichen Bedürfnisse und Erfahrungen berücksichtigt. Die Inhalte stützen sich auf den Rahmenlehrplan vom 27. April 2006[^6] für den allgemeinbildenden Unterricht ab und sind im Bildungsplan sowie im Nationalen Lehrplan Allgemeinbildung vom 19. Februar 2021[^7] für Detailhandelsassistentinnen und Detailhandelsassistenten EBA entsprechend konkretisiert. Der Nationale Lehrplan Allgemeinbildung konkretisiert ebenfalls die Inhalte der Allgemeinbildung, die nicht durch den Unterricht in den Berufskenntnissen abgedeckt und Gegenstand eines separaten allgemeinbildenden Unterrichtes sind.
+<sup>4</sup> Teile der Inhalte der Allgemeinbildung werden in der Berufsfachschule zusammen mit den Berufskenntnissen in den Handlungskompetenzbereichen a–d vermittelt; dabei werden das spezifische Berufsbild der Detailhandelsassistentin und des Detailhandelsassistenten auf Stufe EBA und ihre beruflichen Bedürfnisse und Erfahrungen berücksichtigt. Die Inhalte stützen sich auf den Rahmenlehrplan vom 27. April 2006[^8] für den allgemeinbildenden Unterricht ab und sind im Bildungsplan sowie im Nationalen Lehrplan Allgemeinbildung vom 19. Februar 2021[^9] für Detailhandelsassistentinnen und Detailhandelsassistenten EBA entsprechend konkretisiert. Der Nationale Lehrplan Allgemeinbildung konkretisiert ebenfalls die Inhalte der Allgemeinbildung, die nicht durch den Unterricht in den Berufskenntnissen abgedeckt und Gegenstand eines separaten allgemeinbildenden Unterrichtes sind.
 
 <sup>5</sup> Der Nationale Lehrplan Allgemeinbildung wird von der zuständigen Organisation der Arbeitswelt «Bildung Detailhandel Schweiz» (BDS) verantwortet. Er wird nach Stellungnahme der Schweizerischen Kommission für Berufsentwicklung und Qualität im Detailhandel von BDS erlassen. Er ersetzt die Schullehrpläne gemäss Artikel 5 der Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
@@ -151,7 +151,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 10
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^10] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -254,7 +254,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
   - 1. dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft,
   - 2. die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen,
   - 3. die praktische Arbeit erfolgt in der im Lehrvertrag festgelegten Ausbildungs- und Prüfungsbranche nach dem Anhang,
-  - 4.[^9] der Qualifikationsbereich umfasst für die Ausbildungs- und Prüfungsbranchen (AP) nach dem Anhang die folgenden Handlungskompetenzbereiche mit den nachstehenden Gewichtungen:
+  - 4.[^11] der Qualifikationsbereich umfasst für die Ausbildungs- und Prüfungsbranchen (AP) nach dem Anhang die folgenden Handlungskompetenzbereiche mit den nachstehenden Gewichtungen:
 
 | Position | Handlungskompetenzbereiche | Gewichtung |  |
 |---|---|---|---|
@@ -409,7 +409,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 27 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 8. Dezember 2004[^10] über die berufliche Grundbildung Detailhandelsassistentin/Detailhandelsassistent mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
+Die Verordnung des SBFI vom 8. Dezember 2004[^12] über die berufliche Grundbildung Detailhandelsassistentin/Detailhandelsassistent mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
 
 ###### Art. 28 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -456,11 +456,13 @@ Anhang
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: www.coe.int/fr/web/common-european-framework-reference-languages
-[^5]: SR 412.101.241
-[^6]: Der Rahmenlehrplan vom 27. April 2006 für den allgemeinbildenden Unterricht ist zu finden auf der Website des SBFI unter: www.sbfi.admin.ch > Bildung > Berufliche Grundbildung > Allgemein bildender Unterricht
-[^7]: Anhang 1 zum Bildungsplan (Art. 10 Abs. 3)
-[^8]: Der Bildungsplan vom 18. Mai 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^9]: Fassung gemäss Ziff. I der V des SBFI vom 17. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 383).
-[^10]: [AS 2005 719; 2010 1451; 2011 4453; 2017 4821]
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: www.coe.int/fr/web/common-european-framework-reference-languages
+[^6]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^7]: SR 412.101.241
+[^8]: Der Rahmenlehrplan vom 27. April 2006 für den allgemeinbildenden Unterricht ist zu finden auf der Website des SBFI unter: www.sbfi.admin.ch > Bildung > Berufliche Grundbildung > Allgemein bildender Unterricht
+[^9]: Anhang 1 zum Bildungsplan (Art. 10 Abs. 3)
+[^10]: Der Bildungsplan vom 18. Mai 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^11]: Fassung gemäss Ziff. I der V des SBFI vom 17. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 383).
+[^12]: [AS 2005 719; 2010 1451; 2011 4453; 2017 4821]
