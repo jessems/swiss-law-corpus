@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2024-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5315/show_as_json"
+version: "2024-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5431/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gebührentarif
 
 (GT)
 
-Vom 08.03.2016 (Stand 01.01.2024)
+Vom 08.03.2016 (Stand 01.04.2024)
 
 Der Kantonsrat von Solothurn
 
@@ -545,6 +545,7 @@ beschliesst:
 - b) den Einsatz technischer Hilfsmittel der Schifffahrtspolizei
 - c) Verbrauchsmaterial
 - d) Videoauswertungen, Untersuchungen von Ausweisen, Mikrospuren und Glühlampen, kriminaltechnische Gutachten, Sargversiegelungen
+- e)\* die Vernichtung von Daten
 
 ###### § 62 Lagern und Einstellen
 
@@ -574,9 +575,11 @@ beschliesst:
 - a) der Gebühr nach § 66 Absatz 1 und
 - b) den Personalkosten gemäss Weisung des Regierungsrates über den Vollzug des Gebührentarifs.
 
-###### § 65 Motorfahrrad
+###### § 65 Motorfahrräder und Kleinmotorräder\*
 
 <sup>1</sup> Die Gebühren für die technische Kontrolle eines Motorfahrrades betragen 120 Franken.
+
+<sup>2</sup> Die Gebühren für Geschwindigkeitskontrollen von Kleinmotorrädern nach Artikel 14 Buchstabe b Ziffer 1 der Verordnung über die technischen Anforderungen an Strassenfahrzeuge (VTS) vom 19. Juni 1995[^20], beispielsweise mittels Prüfrolle, betragen 50 Franken.\*
 
 ###### § 66 Einsatz staatlicher Motorfahrzeuge
 
@@ -620,19 +623,21 @@ beschliesst:
 
 ###### § 70 Häusliche Gewalt
 
-<sup>1</sup> Die Gebühren für Verfügungen über Wegweisung und Rückkehrverbot bei häuslicher Gewalt (§ 37<sup>ter</sup> des Gesetzes über die Kantonspolizei vom 23. September 1990[^20]) betragen 100-1'000 Franken.
+<sup>1</sup> Die Gebühren für Verfügungen über Wegweisung und Rückkehrverbot bei häuslicher Gewalt (§ 37<sup>ter</sup> des Gesetzes über die Kantonspolizei vom 23. September 1990[^21]) betragen 100-1'000 Franken.
 
 ###### § 71 Verkehrserziehung
 
-<sup>1</sup> Die Gebühren für Massnahmen und Verfügungen im Bereich der Verkehrserziehung gegenüber Personen, welche dem Jugendstrafrecht unterstehen (§ 85 Abs. 2 des Gesetzes über die Gerichtsorganisation vom 13. März 1977[^21]) betragen 20-100 Franken.
+<sup>1</sup> Die Gebühren für Massnahmen und Verfügungen im Bereich der Verkehrserziehung gegenüber Personen, welche dem Jugendstrafrecht unterstehen (§ 85 Abs. 2 des Gesetzes über die Gerichtsorganisation vom 13. März 1977[^22]) betragen 20-100 Franken.
 
-###### § 72 Rayonverbot, Meldeauflagen und Polizeigewahrsam
+###### § 72 Rayonverbot, Meldeauflage, Polizeigewahrsam und Mobilfunklokalisierung\*
 
-<sup>1</sup> Die Gebühren für Verfügungen über Rayonverbote, Meldeauflagen und Polizeigewahrsam (Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^22]) betragen 100-500 Franken.\*
+<sup>1</sup> Die Gebühren für Verfügungen über Rayonverbote, Meldeauflagen und Polizeigewahrsam (Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^23]) betragen 100-500 Franken.\*
+
+<sup>2</sup> Wird zum Vollzug einer Massnahme nach den Artikeln 23l-23o des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) vom 21. März 1997[^24] eine Mobilfunklokalisierung angeordnet, kann der terroristische Gefährder zu teilweisem oder vollem Kostenersatz verpflichtet werden.\*
 
 ###### § 73 Zu viel bezahlte Ordnungsbussen
 
-<sup>1</sup> Die Gebühr für die Rückzahlung von zu viel bezahlten Beträgen, die zusammen mit der geschuldeten Ordnungsbusse nach der Ordnungsbussenverordnung vom 4. Mai 1996[^23] geleistet wurden, beträgt 20 Franken.
+<sup>1</sup> Die Gebühr für die Rückzahlung von zu viel bezahlten Beträgen, die zusammen mit der geschuldeten Ordnungsbusse nach der Ordnungsbussenverordnung vom 4. Mai 1996[^25] geleistet wurden, beträgt 20 Franken.
 
 <sup>2</sup> Rückzahlungen von Beträgen, die die geschuldete Ordnungsbusse um weniger als 21 Franken übersteigen, werden nicht vorgenommen.
 
@@ -664,7 +669,7 @@ beschliesst:
 
 ###### § 78 Verordnung über den Natur- und Heimatschutz
 
-<sup>1</sup> Die Gebühren für eine Ausnahmebewilligung nach der Verordnung über den Natur- und Heimatschutz vom 14. November 1980[^24] betragen 100-1'000 Franken.
+<sup>1</sup> Die Gebühren für eine Ausnahmebewilligung nach der Verordnung über den Natur- und Heimatschutz vom 14. November 1980[^26] betragen 100-1'000 Franken.
 
 ###### § 79 Unterschreitung des gesetzlichen Waldabstandes
 
@@ -682,7 +687,7 @@ beschliesst:
 
 ###### § 82 Sterilisationsgesetz
 
-<sup>1</sup> Die Gebühren für die Bewilligung nach dem Bundesgesetz über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz) vom 17. Dezember 2004[^25] betragen 100-1'000 Franken.
+<sup>1</sup> Die Gebühren für die Bewilligung nach dem Bundesgesetz über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz) vom 17. Dezember 2004[^27] betragen 100-1'000 Franken.
 
 ###### § 83 Pflege und Adoption
 
@@ -709,13 +714,13 @@ beschliesst:
 <sup>1</sup> Für die Anordnung, Aufhebung und Abänderung von Massnahmen, einschliesslich vorsorglicher Massnahmen, im Bereich des Kindes- und Erwachsenenschutzes sind folgende Gebühren geschuldet:
 
 - a) Anordnung, Aufhebung und Abänderung von Beistandschaften und Vormundschaften zum Schutze von Nettovermögen ab 50'000 Franken
-- b) Anordnung zur Aufnahme eines öffentlichen Inventars nach Artikel 405 Absatz 3 ZGB[^26]
-- c) Erteilung von Zustimmungen nach Artikel 416 Absatz 1 Ziffer 3 bis 9 ZGB[^27]. Von der Gebühr kann abgesehen werden, wenn die betroffene Person keinen finanziellen Vorteil aus dem Geschäft zieht.
+- b) Anordnung zur Aufnahme eines öffentlichen Inventars nach Artikel 405 Absatz 3 ZGB[^28]
+- c) Erteilung von Zustimmungen nach Artikel 416 Absatz 1 Ziffer 3 bis 9 ZGB[^29]. Von der Gebühr kann abgesehen werden, wenn die betroffene Person keinen finanziellen Vorteil aus dem Geschäft zieht.
 - d) Prüfung und Genehmigung der Rechnung bei Beistandschaften, Vormundschaften und anderen Vermögensverwaltungen sowie -kontrollen
 - e) Vormundschaften und Beistandschaften im Zusammenhang mit Adoptionen einschliesslich die Ernennung von Mandatsträgerinnen und Mandatsträgern
-- f) Zustimmung zur Adoption gemäss Artikel 265 ZGB[^28]
+- f) Zustimmung zur Adoption gemäss Artikel 265 ZGB[^30]
 - g) Verfahren zur Regelung, Ausgestaltung und Umsetzung des persönlichen Verkehrs, einschliesslich der Anordnung, Änderung und Aufhebung von Schutzmassnahmen
-- h) Genehmigung einer Abfindungsvereinbarung nach Artikel 288 ZGB[^29]
+- h) Genehmigung einer Abfindungsvereinbarung nach Artikel 288 ZGB[^31]
 - i) Verfahren zur Regelung der elterlichen Sorge, einschliesslich der Ausgestaltung und Umsetzung der Obhutsausübung
 - j) Entgegennahme der Erklärung für die gemeinsame elterliche Sorge
 - k) Schriftliche Auskünfte über das Bestehen oder nicht Bestehen einer Massnahme und über die Regelung der elterlichen Sorge gegenüber Privatpersonen und privaten Unternehmen
@@ -777,7 +782,7 @@ beschliesst:
 
 ###### § 93 Substitution
 
-<sup>1</sup> Die Gebühren für die Bewilligung nach § 10 Absatz 1 des Gesetzes über die Rechtsanwälte und Rechtsanwältinnen (Anwaltsgesetz, AnwG) vom 10. Mai 2000[^30] (Substitution) betragen 100-500 Franken.
+<sup>1</sup> Die Gebühren für die Bewilligung nach § 10 Absatz 1 des Gesetzes über die Rechtsanwälte und Rechtsanwältinnen (Anwaltsgesetz, AnwG) vom 10. Mai 2000[^32] (Substitution) betragen 100-500 Franken.
 
 ###### § 94 Notariat
 
@@ -809,7 +814,7 @@ beschliesst:
 
 ###### § 97 Medizinische Staatshaftung
 
-<sup>1</sup> Die Gebühren für Verfügungen über die medizinische Staatshaftung nach §§ 19<sup>bis</sup> ff. des Spitalgesetzes (SpiG) vom 12. Mai 2004[^31] betragen 100-5'000 Franken.
+<sup>1</sup> Die Gebühren für Verfügungen über die medizinische Staatshaftung nach §§ 19<sup>bis</sup> ff. des Spitalgesetzes (SpiG) vom 12. Mai 2004[^33] betragen 100-5'000 Franken.
 
 ### 2.2.16. Steuerwesen
 
@@ -879,16 +884,16 @@ beschliesst:
 
 ###### § 101 Gebühren für Kreisbauämter
 
-<sup>1</sup> Die Gebühren für Tätigkeiten der Kreisbauämter nach der Kantonalen Bauverordnung vom 3. Juli 1978[^32] betragen für Auskünfte, Beratungen, Abklärungen, soweit sie das übliche Mass überschreiten und keine spezielle Gebühr verlangt wird, 150-2'000 Franken.
+<sup>1</sup> Die Gebühren für Tätigkeiten der Kreisbauämter nach der Kantonalen Bauverordnung vom 3. Juli 1978[^34] betragen für Auskünfte, Beratungen, Abklärungen, soweit sie das übliche Mass überschreiten und keine spezielle Gebühr verlangt wird, 150-2'000 Franken.
 
 ### 2.2.18. Umwelt
 
 ###### § 102 Wasser, Boden, Abfall
 
-<sup>1</sup> Für folgende Tätigkeiten nach dem Gesetz über Wasser, Boden und Abfall (GWBA) vom 4. März 2009[^33] sind Gebühren geschuldet:
+<sup>1</sup> Für folgende Tätigkeiten nach dem Gesetz über Wasser, Boden und Abfall (GWBA) vom 4. März 2009[^35] sind Gebühren geschuldet:
 
 - a) Erteilung, Änderung oder Entzug einer Bewilligung
-- b) Abnahme und Kontrolle von Anlagen, die nach dem GWBA[^34] bewilligt wurden
+- b) Abnahme und Kontrolle von Anlagen, die nach dem GWBA[^36] bewilligt wurden
 
 ###### § 103 Materialentnahmestellen
 
@@ -992,37 +997,37 @@ beschliesst:
 - a) Bewilligung und Erlass einer Verfügung
 - b) Herausgabe von Daten ausserhalb der ordentlichen Publikationen
 
-<sup>2</sup> Die Gebühren für die Beurteilung von Umweltverträglichkeitsprüfungen (inkl. Erfolgskontrolle nach der eidgenössischen Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988[^35]) betragen 100-100'000 Franken.
+<sup>2</sup> Die Gebühren für die Beurteilung von Umweltverträglichkeitsprüfungen (inkl. Erfolgskontrolle nach der eidgenössischen Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988[^37]) betragen 100-100'000 Franken.
 
-<sup>3</sup> Für Tätigkeiten nach der eidgenössischen Verordnung über den Schutz vor Störfällen (Störfallverordnung, StFV) vom 27. Februar 1991[^36] sind folgende Gebühren geschuldet:
+<sup>3</sup> Für Tätigkeiten nach der eidgenössischen Verordnung über den Schutz vor Störfällen (Störfallverordnung, StFV) vom 27. Februar 1991[^38] sind folgende Gebühren geschuldet:
 
 - a) Beurteilung von Kurzberichten und Risikoermittlungen
 - b) Kontrolle und Anordnung von Massnahmen
 
-<sup>4</sup> Für Tätigkeiten nach der eidgenössischen Luftreinhalte-Verordnung (LRV) vom 16. Dezember 1985[^37] sind folgende Gebühren geschuldet:
+<sup>4</sup> Für Tätigkeiten nach der eidgenössischen Luftreinhalte-Verordnung (LRV) vom 16. Dezember 1985[^39] sind folgende Gebühren geschuldet:
 
 - a) Kontrolle und Erlass einer Verfügung
 - b) Emissions- und Immissionsmessungen
 - c) Ausbildung und Beratung der Feuerungskontrolleure und Feuerungskontrolleurinnen, pro Kontrolle
 
-<sup>5</sup> Für Tätigkeiten nach der eidgenössischen Lärmschutz-Verordnung (LSV) vom 15. Dezember 1986[^38] und der eidgenössischen Verordnung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen (Schall- und Laserverordnung, SLV) vom 28. Februar 2007[^39] sind folgende Gebühren geschuldet:
+<sup>5</sup> Für Tätigkeiten nach der eidgenössischen Lärmschutz-Verordnung (LSV) vom 15. Dezember 1986[^40] und der eidgenössischen Verordnung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen (Schall- und Laserverordnung, SLV) vom 28. Februar 2007[^41] sind folgende Gebühren geschuldet:
 
 - a) Erlass einer Verfügung
 - b) Bewilligung, Kontrolle, Messungen
 
-<sup>6</sup> Für Tätigkeiten nach der eidgenössischen Technischen Verordnung über Abfälle (TVA) vom 10. Dezember 1990[^40], der eidgenössischen Verordnung über den Verkehr mit Abfällen (VeVA) vom 22. Juni 2005[^41] und den die Abfallwirtschaft betreffenden Bestimmungen des kantonalen Gesetzes über Wasser, Boden und Abfall (GWBA) vom 4. März 2009[^42] sind folgende Gebühren geschuldet:
+<sup>6</sup> Für Tätigkeiten nach der eidgenössischen Technischen Verordnung über Abfälle (TVA) vom 10. Dezember 1990[^42], der eidgenössischen Verordnung über den Verkehr mit Abfällen (VeVA) vom 22. Juni 2005[^43] und den die Abfallwirtschaft betreffenden Bestimmungen des kantonalen Gesetzes über Wasser, Boden und Abfall (GWBA) vom 4. März 2009[^44] sind folgende Gebühren geschuldet:
 
 - a) Betriebs- und andere Bewilligungen
 - b) Erlass einer Verfügung
 - c) Kontrollen und Untersuchungen
 - d) Kontrolle und Erfassen von Listen und Berichten pro Seite resp. Bericht
 
-<sup>7</sup> Für Tätigkeiten nach dem eidgenössischen Strahlenschutzgesetz (StSG) vom 22. März 1991[^43] und der eidgenössischen Strahlenschutzverordnung (StSV) vom 22. Juni 1994[^44] sind folgende Gebühren geschuldet:
+<sup>7</sup> Für Tätigkeiten nach dem eidgenössischen Strahlenschutzgesetz (StSG) vom 22. März 1991[^45] und der eidgenössischen Strahlenschutzverordnung (StSV) vom 22. Juni 1994[^46] sind folgende Gebühren geschuldet:
 
 - a) Durchführen von Messungen
 - b) Kontrolle und Erlass einer Verfügung
 
-<sup>8</sup> Für Tätigkeiten nach der eidgenössischen Verordnung über die Sanierung von belasteten Standorten (Altlasten-Verordnung, AltlV) vom 26. August 1998[^45] und den die Abfallwirtschaft betreffenden Bestimmungen des kantonalen Gesetzes über Wasser, Boden und Abfall (GWBA) vom 4. März 2009[^46] sind folgende Gebühren geschuldet:
+<sup>8</sup> Für Tätigkeiten nach der eidgenössischen Verordnung über die Sanierung von belasteten Standorten (Altlasten-Verordnung, AltlV) vom 26. August 1998[^47] und den die Abfallwirtschaft betreffenden Bestimmungen des kantonalen Gesetzes über Wasser, Boden und Abfall (GWBA) vom 4. März 2009[^48] sind folgende Gebühren geschuldet:
 
 - a) Genehmigung von Pflichtenheften für technische Untersuchungen
 - b) Begleitung von Voruntersuchungen
@@ -1030,14 +1035,14 @@ beschliesst:
 - d) Erlass einer Verfügung
 - e) Erteilung von Auskünften
 
-<sup>9</sup> Die Gebühren für Tätigkeiten nach der Verordnung über Belastungen des Bodens (VBBo) vom 1. Juli 1998[^47] betragen 200-30'000 Franken.
+<sup>9</sup> Die Gebühren für Tätigkeiten nach der Verordnung über Belastungen des Bodens (VBBo) vom 1. Juli 1998[^49] betragen 200-30'000 Franken.
 
-<sup>10</sup> Für Tätigkeiten nach der eidgenössischen Verordnung über den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV) vom 9. Mai 2012[^48] in geschlossenen Systemen und der eidgenössischen Verordnung über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV) vom 10. September 2008[^49] sind folgende Gebühren geschuldet:
+<sup>10</sup> Für Tätigkeiten nach der eidgenössischen Verordnung über den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV) vom 9. Mai 2012[^50] in geschlossenen Systemen und der eidgenössischen Verordnung über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV) vom 10. September 2008[^51] sind folgende Gebühren geschuldet:
 
 - a) Kontrolle und Erlass einer Verfügung
 - b) Erhebung und Untersuchung von Proben
 
-<sup>11</sup> Für Tätigkeiten nach der eidgenössischen Verordnung über den Schutz vor nichtionisierender Strahlung (NISV) vom 23. Dezember 1999[^50] sind folgende Gebühren geschuldet:
+<sup>11</sup> Für Tätigkeiten nach der eidgenössischen Verordnung über den Schutz vor nichtionisierender Strahlung (NISV) vom 23. Dezember 1999[^52] sind folgende Gebühren geschuldet:
 
 - a) Überprüfung der Berechnungsgrundlagen
 - b) Veranlassen von Messungen, Beurteilung, Verfassen des Messberichtes
@@ -1080,7 +1085,7 @@ beschliesst:
 
 ###### § 110 Pflanzenschutzmittelverordnung
 
-<sup>1</sup> Für Tätigkeiten nach der eidgenössischen Verordnung über das Inverkehrbringen von Pflanzenschutzmitteln (Pflanzenschutzmittelverordnung, PSMV) vom 12. Mai 2010[^51] sind folgende Gebühren geschuldet:
+<sup>1</sup> Für Tätigkeiten nach der eidgenössischen Verordnung über das Inverkehrbringen von Pflanzenschutzmitteln (Pflanzenschutzmittelverordnung, PSMV) vom 12. Mai 2010[^53] sind folgende Gebühren geschuldet:
 
 - a) Erhebung, Untersuchung und Beurteilung von Proben
 - b) Kontrollen
@@ -1089,7 +1094,7 @@ beschliesst:
 
 ###### § 111 Dünger-Verordnung
 
-<sup>1</sup> Für Tätigkeiten nach der eidgenössischen Verordnung über das Inverkehrbringen von Düngern (Dünger-Verordnung, DüV) vom 10. Januar 2001[^52] sind folgende Gebühren geschuldet:
+<sup>1</sup> Für Tätigkeiten nach der eidgenössischen Verordnung über das Inverkehrbringen von Düngern (Dünger-Verordnung, DüV) vom 10. Januar 2001[^54] sind folgende Gebühren geschuldet:
 
 - a) Erhebung, Untersuchung und Beurteilung von Proben
 - b) Kontrollen
@@ -1098,7 +1103,7 @@ beschliesst:
 
 ###### § 112 Gefahrengutbeauftragtenverordnung
 
-<sup>1</sup> Für Tätigkeiten nach der eidgenössischen Verordnung über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung, GGBV) vom 15. Juni 2001[^53] sind folgende Gebühren geschuldet:
+<sup>1</sup> Für Tätigkeiten nach der eidgenössischen Verordnung über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung, GGBV) vom 15. Juni 2001[^55] sind folgende Gebühren geschuldet:
 
 - a) Kontrollen
 - b) Erlass einer Verfügung
@@ -1122,7 +1127,7 @@ beschliesst:
 
 ###### § 115 Hundehaltung
 
-<sup>1</sup> Die Gebühren für folgende Tätigkeiten nach dem Gesetz über das Halten von Hunden (Hundegesetz) vom 7. November 2006[^54] betragen:
+<sup>1</sup> Die Gebühren für folgende Tätigkeiten nach dem Gesetz über das Halten von Hunden (Hundegesetz) vom 7. November 2006[^56] betragen:
 
 - a) Haltebewilligung für Hunde bestimmter Rassen (§ 4)
 - b) Anordnung von Massnahmen (§ 5)
@@ -1134,7 +1139,7 @@ beschliesst:
 <sup>1</sup> Die Gebühren betragen für
 
 - a) die Detailhandelsbewilligung
-- b) Kontrollen in Praxen und Betrieben (mit Berichterstattung) nach Artikel 30 Absatz 1 Buchstaben a und b der eidgenössischen Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 2004[^55]
+- b) Kontrollen in Praxen und Betrieben (mit Berichterstattung) nach Artikel 30 Absatz 1 Buchstaben a und b der eidgenössischen Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 2004[^57]
 - c) übrige Verwaltungsmassnahmen
 
 ###### § 117 Viehhandel
@@ -1151,7 +1156,7 @@ beschliesst:
 - a) Kontrollen und Bewilligungen nach der Tierseuchengesetzgebung
 - b) die Anordnung von Verwaltungsmassnahmen
 - c) Kontrollen, Zertifikate, usw.
-- d) Bewilligungen nach der Verordnung über die Entsorgung von tierischen Nebenprodukten (VTNP) vom 25. Mai 2011[^56]
+- d) Bewilligungen nach der Verordnung über die Entsorgung von tierischen Nebenprodukten (VTNP) vom 25. Mai 2011[^58]
 
 ###### § 118<sup>bis</sup>\* Schlachttier- und Fleischuntersuchung
 
@@ -1316,7 +1321,7 @@ beschliesst:
 
 <sup>1</sup> Die Gebühren betragen für
 
-- a) die Anordung von Massnahmen nach Artikel 52 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964[^57]
+- a) die Anordung von Massnahmen nach Artikel 52 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964[^59]
 - b) die Arbeitszeitbewilligung, je nach Anzahl bewilligter Arbeitsstunden
 - c) den Entzug und die Sperre von Arbeitszeitbewilligungen
 - d) den Entzug der Befugnis, Überzeit ohne Bewilligung anzuordnen
@@ -1340,7 +1345,7 @@ beschliesst:
 
 ###### § 134 Konsumkredit
 
-<sup>1</sup> Die Gebühren für Verfügungen nach dem Bundesgesetz über den Konsumkredit (KKG) vom 23. März 2001[^58] betragen 500-5'000 Franken.
+<sup>1</sup> Die Gebühren für Verfügungen nach dem Bundesgesetz über den Konsumkredit (KKG) vom 23. März 2001[^60] betragen 500-5'000 Franken.
 
 ###### § 135 Plangenehmigungen und Betriebsbewilligungen
 
@@ -1358,7 +1363,7 @@ beschliesst:
 
 ###### § 137 Ausnahmebewilligung
 
-<sup>1</sup> Die Gebühren für Ausnahmebewilligungen von den Öffnungszeiten für Geschäfte nach dem Wirtschafts- und Arbeitsgesetz (WAG) vom 8. März 2015[^59] betragen 50-200 Franken.
+<sup>1</sup> Die Gebühren für Ausnahmebewilligungen von den Öffnungszeiten für Geschäfte nach dem Wirtschafts- und Arbeitsgesetz (WAG) vom 8. März 2015[^61] betragen 50-200 Franken.
 
 ###### § 138 Lotterie
 
@@ -1366,7 +1371,7 @@ beschliesst:
 
 ###### § 139 Ausnahmebewilligung
 
-<sup>1</sup> Die Gebühren für Ausnahmebewilligungen nach dem Gesetz über die öffentlichen Ruhetage (Ruhetagsgesetz, RTG) vom 18. Mai 2014[^60] betragen 50-1'000 Franken.
+<sup>1</sup> Die Gebühren für Ausnahmebewilligungen nach dem Gesetz über die öffentlichen Ruhetage (Ruhetagsgesetz, RTG) vom 18. Mai 2014[^62] betragen 50-1'000 Franken.
 
 ###### § 140 Bewilligung für Ehe- und Partnerschaftsvermittlungen mit dem Ausland
 
@@ -1378,7 +1383,7 @@ beschliesst:
 
 ###### § 140<sup>bis</sup>\* Submissionsrechtliche Sanktionen gegenüber Anbietern und Subunternehmern
 
-<sup>1</sup> Die Gebühren für Verfügungen nach Artikel 45 der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. November 2019[^61] betragen 100-10'000 Franken.
+<sup>1</sup> Die Gebühren für Verfügungen nach Artikel 45 der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. November 2019[^63] betragen 100-10'000 Franken.
 
 # 3. Gebühren der Gerichte
 
@@ -1454,7 +1459,7 @@ beschliesst:
 
 <sup>1</sup> Folgende Gebühren sind geschuldet für
 
-- a) Verfahren nach §§ 48 und 49 des Gesetzes über die Gerichtsorganisation vom 13. März 1977[^62]
+- a) Verfahren nach §§ 48 und 49 des Gesetzes über die Gerichtsorganisation vom 13. März 1977[^64]
 - b) übrige Verfahren
 
 ###### § 148 Versicherungsgericht
@@ -1479,10 +1484,10 @@ beschliesst:
   -  Gemeindesteuerrekurse
   -  Beschwerden betreffend direkte Bundessteuer, wenn nur die Bundessteuertaxation umstritten ist:
   -  Beschwerden betreffend direkte Bundessteuer, bei gleichzeitiger Beurteilung der Staatssteuerveranlagung
-  -  Militärpflichtersatz, Verrechnungssteuer sowie Nebensteuern und Gebühren nach § 56 Absatz 1 Buchstabe b GO[^63]
+  -  Militärpflichtersatz, Verrechnungssteuer sowie Nebensteuern und Gebühren nach § 56 Absatz 1 Buchstabe b GO[^65]
   -  Beschwerden gegen die Katasterschätzung
 
-<sup>2</sup> In besonderen Fällen, wie bei Steuerhoheitsstreitigkeiten, Zwischenveranlagungen, Anwendung von § 58 Absatz 3 StG[^64], Steueraufschub, Verfahrens- und Bezugsfragen, kann auf den Zuschlag verzichtet werden.
+<sup>2</sup> In besonderen Fällen, wie bei Steuerhoheitsstreitigkeiten, Zwischenveranlagungen, Anwendung von § 58 Absatz 3 StG[^66], Steueraufschub, Verfahrens- und Bezugsfragen, kann auf den Zuschlag verzichtet werden.
 
 <sup>3</sup> Die Gerichtsgebühr beträgt maximal 15'000 Franken.
 
@@ -1504,7 +1509,7 @@ beschliesst:
 - b) Gebühren in Strafsachen: Für den Erlass eines Strafbefehls oder einer Einstellungsverfügung
 - c) Gebühren für andere Tätigkeiten:
   -  Durchführung einer Steigerung von anderen Gegenständen als Grundstücken, Vieh und Handelsware und Mitwirkung beim Verkauf von Waren, pro Stunde
-  -  Anzeige an den Verkäufer oder eine Partei nach Artikel 204 Absatz 3, 427 und 445 OR[^65]
+  -  Anzeige an den Verkäufer oder eine Partei nach Artikel 204 Absatz 3, 427 und 445 OR[^67]
 
 <sup>2</sup> Neben den Gebühren nach Absatz 1 können sie den Ersatz der Auslagen für die Zustellung von Strafbefehlen und Einstellungsverfügungen verlangen.
 
@@ -1558,7 +1563,7 @@ beschliesst:
 
 ###### § 159 Entschädigung Anwalt erster Stunde
 
-<sup>1</sup> Die Tätigkeiten des Anwalts der ersten Stunde werden durch den Kanton entschädigt, wenn sich nach einer vorläufigen Festnahme durch die Polizei erweist, dass keine amtliche Verteidigung zu gewähren ist, obwohl zum Zeitpunkt des Beizugs die Anordnung der amtlichen Verteidigung als wahrscheinlich erschien, und die Entschädigung bei der beschuldigten Person selber uneinbringlich ist. Der Staatsanwalt oder Jugendanwalt bestimmt die Entschädigung des Anwalts der ersten Stunde in Anwendung von § 158 Absätze 3 und 5. Artikel 135 Absätze 4 und 5 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^66] gelten sinngemäss.\*
+<sup>1</sup> Die Tätigkeiten des Anwalts der ersten Stunde werden durch den Kanton entschädigt, wenn sich nach einer vorläufigen Festnahme durch die Polizei erweist, dass keine amtliche Verteidigung zu gewähren ist, obwohl zum Zeitpunkt des Beizugs die Anordnung der amtlichen Verteidigung als wahrscheinlich erschien, und die Entschädigung bei der beschuldigten Person selber uneinbringlich ist. Der Staatsanwalt oder Jugendanwalt bestimmt die Entschädigung des Anwalts der ersten Stunde in Anwendung von § 158 Absätze 3 und 5. Artikel 135 Absätze 4 und 5 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^68] gelten sinngemäss.\*
 
 ## 3.8. Parteientschädigungen und Entschädigungen der unentgeltlichen Rechtsbeistände in Zivilverfahren
 
@@ -1586,13 +1591,9 @@ beschliesst:
 
 <sup>1</sup> Die Spruchgebühr bei böswilliger oder mutwilliger Beschwerdeführung beträgt 100–3'000 Franken.
 
-KRB Nr. RG 0025b/2016 vom 8. März 2016.
-
 Dieser Beschluss unterliegt dem fakultativen Referendum.
 
-Die Referendumsfrist ist am 8. Juli 2016 unbenutzt abgelaufen.
-
-Inkrafttreten mit der Publikation im Amtsblatt am 15. Juli 2016.
+Die Referendumsfrist ist am .... unbenutzt abgelaufen. Publiziert im Amtsblatt vom ....
 
 GS 2016, 8
 
@@ -1700,6 +1701,12 @@ GS 2016, 8
 | 07.09.2022 | 01.01.2024 | § 123 Abs. 1, e) | geändert | GS 2022, 36 |
 | 07.09.2022 | 01.01.2024 | § 123 Abs. 1, f) | geändert | GS 2022, 36 |
 | 07.09.2022 | 01.01.2024 | § 126 Abs. 2 | geändert | GS 2022, 36 |
+| 07.11.2023 | 01.04.2024 | § 61 Abs. 1, e) | eingefügt | GS 2023, 49 |
+| 07.11.2023 | 01.04.2024 | § 65 | Sachüberschrift geändert | GS 2023, 49 |
+| 07.11.2023 | 01.04.2024 | § 65 Abs. 2 | eingefügt | GS 2023, 49 |
+| 07.11.2023 | 01.04.2024 | § 72 | Sachüberschrift geändert | GS 2023, 49 |
+| 07.11.2023 | 01.04.2024 | § 72 Abs. 1 | geändert | GS 2023, 49 |
+| 07.11.2023 | 01.04.2024 | § 72 Abs. 2 | eingefügt | GS 2023, 49 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1751,14 +1758,20 @@ GS 2016, 8
 | § 52 Abs. 1, d) | 07.05.2019 | 01.10.2019 | aufgehoben | GS 2019, 15 |
 | § 52 Abs. 1, f) | 07.05.2019 | 01.10.2019 | aufgehoben | GS 2019, 15 |
 | § 52 Abs. 1, g) | 07.05.2019 | 01.10.2019 | aufgehoben | GS 2019, 15 |
+| § 61 Abs. 1, e) | 07.11.2023 | 01.04.2024 | eingefügt | GS 2023, 49 |
 | § 62 Abs. 1, a) | 07.05.2019 | 01.10.2019 | geändert | GS 2019, 15 |
 | § 64 | 06.05.2020 | 01.03.2021 | Sachüberschrift geändert | GS 2020, 22 |
 | § 64 Abs. 2 | 06.05.2020 | 01.03.2021 | eingefügt | GS 2020, 22 |
 | § 64 Abs. 3 | 06.05.2020 | 01.03.2021 | eingefügt | GS 2020, 22 |
+| § 65 | 07.11.2023 | 01.04.2024 | Sachüberschrift geändert | GS 2023, 49 |
+| § 65 Abs. 2 | 07.11.2023 | 01.04.2024 | eingefügt | GS 2023, 49 |
 | § 67 | 06.05.2020 | 01.03.2021 | Sachüberschrift geändert | GS 2020, 22 |
 | § 67 Abs. 1, a) | 06.05.2020 | 01.03.2021 | geändert | GS 2020, 22 |
 | § 69<sup>bis</sup> | 06.05.2020 | 01.03.2021 | eingefügt | GS 2020, 22 |
+| § 72 | 07.11.2023 | 01.04.2024 | Sachüberschrift geändert | GS 2023, 49 |
 | § 72 Abs. 1 | 07.05.2019 | 01.10.2019 | geändert | GS 2019, 15 |
+| § 72 Abs. 1 | 07.11.2023 | 01.04.2024 | geändert | GS 2023, 49 |
+| § 72 Abs. 2 | 07.11.2023 | 01.04.2024 | eingefügt | GS 2023, 49 |
 | § 73<sup>bis</sup> | 06.05.2020 | 01.03.2021 | eingefügt | GS 2020, 22 |
 | § 86<sup>bis</sup> | 19.12.2018 | 01.09.2019 | eingefügt | GS 2018, 35 |
 | § 94 Abs. 1, a) | 08.09.2020 | 01.08.2021 | geändert | GS 2020, 50 |
@@ -1825,50 +1838,52 @@ GS 2016, 8
 [^17]: BGS 923.12.
 [^18]: BGS 512.251.
 [^19]: BGS 511.11.
-[^20]: BGS 511.11.
-[^21]: BGS 125.12.
-[^22]: BGS 511.14.
-[^23]: SR 741.031.
-[^24]: BGS 435.141.
-[^25]: SR 211.111.1.
-[^26]: SR 210.
-[^27]: SR 210.
+[^20]: SR 741.41.
+[^21]: BGS 511.11.
+[^22]: BGS 125.12.
+[^23]: BGS 511.14.
+[^24]: SR 120.
+[^25]: SR 741.031.
+[^26]: BGS 435.141.
+[^27]: SR 211.111.1.
 [^28]: SR 210.
 [^29]: SR 210.
-[^30]: BGS 127.10.
-[^31]: BGS 817.11.
-[^32]: BGS 711.61.
-[^33]: BGS 712.15.
-[^34]: BGS 712.15.
-[^35]: SR 814.011.
-[^36]: SR 814.012.
-[^37]: SR 814.318.142.1.
-[^38]: SR 814.41.
-[^39]: SR 814.49.
-[^40]: SR 814.600.
-[^41]: SR 814.610.
-[^42]: BGS 712.15.
-[^43]: SR 814.50.
-[^44]: SR 814.501.
-[^45]: SR 814.680.
-[^46]: BGS 712.15.
-[^47]: SR 814.12.
-[^48]: SR 814.912.
-[^49]: SR 814.911.
-[^50]: SR 814.710.
-[^51]: SR 916.161.
-[^52]: SR 916.171.
-[^53]: SR 741.622.
-[^54]: BGS 614.71.
-[^55]: SR 812.212.27.
-[^56]: SR 916.441.22.
-[^57]: SR 822.11.
-[^58]: SR 221.214.1.
-[^59]: BGS 940.11.
-[^60]: BGS 512.41.
-[^61]: BGS 721.532.
-[^62]: BGS 125.12.
-[^63]: BGS 125.12.
-[^64]: BGS 614.11.
-[^65]: SR 220.
-[^66]: SR 312.0.
+[^30]: SR 210.
+[^31]: SR 210.
+[^32]: BGS 127.10.
+[^33]: BGS 817.11.
+[^34]: BGS 711.61.
+[^35]: BGS 712.15.
+[^36]: BGS 712.15.
+[^37]: SR 814.011.
+[^38]: SR 814.012.
+[^39]: SR 814.318.142.1.
+[^40]: SR 814.41.
+[^41]: SR 814.49.
+[^42]: SR 814.600.
+[^43]: SR 814.610.
+[^44]: BGS 712.15.
+[^45]: SR 814.50.
+[^46]: SR 814.501.
+[^47]: SR 814.680.
+[^48]: BGS 712.15.
+[^49]: SR 814.12.
+[^50]: SR 814.912.
+[^51]: SR 814.911.
+[^52]: SR 814.710.
+[^53]: SR 916.161.
+[^54]: SR 916.171.
+[^55]: SR 741.622.
+[^56]: BGS 614.71.
+[^57]: SR 812.212.27.
+[^58]: SR 916.441.22.
+[^59]: SR 822.11.
+[^60]: SR 221.214.1.
+[^61]: BGS 940.11.
+[^62]: BGS 512.41.
+[^63]: BGS 721.532.
+[^64]: BGS 125.12.
+[^65]: BGS 125.12.
+[^66]: BGS 614.11.
+[^67]: SR 220.
+[^68]: SR 312.0.
