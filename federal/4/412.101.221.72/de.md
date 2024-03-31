@@ -4,8 +4,8 @@ sr: "412.101.221.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/810"
 title: "Verordnung des SBFI vom 20. September 2011 über die berufliche Grundbildung Theatermalerin/Theatermaler mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/810/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2011-810-20230801-de-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/810/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2011-810-20240401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,14 +13,14 @@ format: "akn"
 
 Verordnung des SBFI<sup>[^1]</sup> <br>über die berufliche Grundbildung <br>Theatermalerin/Theatermaler <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 20. September 2011 (Stand am 1. August 2023)
+vom 20. September 2011 (Stand am 1. April 2024)
 
 | 53107 | Theatermalerin EFZ/Theatermaler EFZ Peintre en décors de théâtre CFC Pittrice di scenari AFC/Pittore di scenari AFC |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002<sup>[^2]</sup>,<br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003<sup>[^3]</sup> (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),[^5]
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002<sup>[^2]</sup>,<br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003<sup>[^3]</sup> (BBV) <br>und auf Artikel 4*a* Absatz 1[^4] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^5] (ArGV 5),[^6]
 
 verordnet:
 
@@ -74,7 +74,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
   - 7. Arbeitssicherheit und Gesundheitsschutze sicherstellen,
   - 8. Umweltschutz sicherstellen.
 
-# 3. Abschnitt:[^6] Arbeitssicherheit, Gesundheitsschutz, Umweltschutz und nachhaltige Entwicklung
+# 3. Abschnitt:[^7] Arbeitssicherheit, Gesundheitsschutz, Umweltschutz und nachhaltige Entwicklung
 
 ###### Art. 5
 
@@ -84,7 +84,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 <sup>3</sup> Die berufsspezifischen Aspekte für eine nachhaltige Entwicklung werden an allen Lernorten vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die in Anhang 2 zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^8] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die in Anhang 2 zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden in Anhang 2 zum Bildungsplan als begleitende Mass-nahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -96,7 +96,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 <sup>2</sup> Die schulische Bildung im obligatorischen Unterricht erfolgt in 1620 Lektionen. Davon entfallen auf den Sportunterricht 180 Lektionen.
 
-<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt 37 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.[^7]
+<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt 37 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.[^9]
 
 ###### Art. 7 Unterrichtssprache
 
@@ -110,7 +110,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 ###### Art. 8 Bildungsplan
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt vor.[^9]
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^10] der zuständigen Organisation der Arbeitswelt vor.[^11]
 
 <sup>2</sup>
 
@@ -133,9 +133,9 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 9 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^12] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
-# 6. Abschnitt:[^11] Fachliche Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
+# 6. Abschnitt:[^13] Fachliche Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
 ###### Art. 10 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner
 
@@ -158,15 +158,15 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 <sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentation[^12]
+# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentation[^14]
 
-###### Art. 12[^13] Lerndokumentation
+###### Art. 12[^15] Lerndokumentation
 
 <sup>1</sup> Die lernende Person führt während der Bildung in beruflicher Praxis eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten im Zusammenhang mit den zu erwerbenden Handlungskompetenzen festhält.
 
 <sup>2</sup> Mindestens einmal pro Semester kontrolliert und unterzeichnet die Berufsbildnerin oder der Berufsbildner die Lerndokumentation und bespricht sie mit der lernenden Person.
 
-###### Art. 12a[^14] Bildungsbericht
+###### Art. 12a[^16] Bildungsbericht
 
 <sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
@@ -176,7 +176,7 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 <sup>4</sup> Werden trotz der vereinbarten Massnahmen die Ziele nicht erreicht oder ist der Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
 
-###### Art. 13 Leistungsdokumentation in der schulischen Bildung und in der schulisch organisierten Grundbildung[^15]
+###### Art. 13 Leistungsdokumentation in der schulischen Bildung und in der schulisch organisierten Grundbildung[^17]
 
 Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
@@ -206,7 +206,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 36 bis 40 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 2.5 bis 3 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich und mündlich befragt. Die mündliche Prüfung dauert höchstens 1 Stunde.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^16] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^18] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -265,7 +265,7 @@ Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 - a. die Gesamtnote;
 - b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 19 Absatz 1, die Erfahrungsnote.
 
-# 10. Abschnitt:[^17] Schweizerische Kommission für Berufsentwicklung und Qualität für Theatermalerin und Theatermaler EFZ
+# 10. Abschnitt:[^19] Schweizerische Kommission für Berufsentwicklung und Qualität für Theatermalerin und Theatermaler EFZ
 
 ###### Art. 21
 
@@ -301,8 +301,8 @@ Sie hat insbesondere folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 26. April 1993[^18] über die Ausbildung und die Lehrabschlussprüfung des Theatermaler/der Theatermalerin;
-- b. der Lehrplan vom 26. April 1993[^19] für den beruflichen Unterricht des Theatermalers/der Theatermalerin.
+- a. das Reglement vom 26. April 1993[^20] über die Ausbildung und die Lehrabschlussprüfung des Theatermaler/der Theatermalerin;
+- b. der Lehrplan vom 26. April 1993[^21] für den beruflichen Unterricht des Theatermalers/der Theatermalerin.
 
 ###### Art. 23 Übergangsbestimmungen
 
@@ -310,7 +310,7 @@ Es werden aufgehoben:
 
 <sup>2</sup> Wer die Lehrabschlussprüfung für Theatermalerin/Theatermaler bis zum 31. Dezember 2017 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
 
-###### Art. 23a[^20] Übergangsbestimmung zur Änderung vom 7. Juni 2023
+###### Art. 23a[^22] Übergangsbestimmung zur Änderung vom 7. Juni 2023
 
 Für Lernende, die ihre Bildung als Theatermalerin oder Theatermaler EFZ vor dem Inkrafttreten der Änderung vom 7. Juni 2023 begonnen haben, gelten die Bestimmungen zu den überbetrieblichen Kursen nach bisherigem Recht.
 
@@ -323,20 +323,22 @@ Für Lernende, die ihre Bildung als Theatermalerin oder Theatermaler EFZ vor dem
 [^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 [^2]: SR 412.10
 [^3]: SR 412.101
-[^4]: SR 822.115
-[^5]: Fassung gemäss Ziff. I der V des SBFI vom 7. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 339).
+[^4]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^5]: SR 822.115
 [^6]: Fassung gemäss Ziff. I der V des SBFI vom 7. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 339).
 [^7]: Fassung gemäss Ziff. I der V des SBFI vom 7. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 339).
-[^8]: Der Bildungsplan vom 7. Juni 2023 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^8]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^9]: Fassung gemäss Ziff. I der V des SBFI vom 7. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 339).
-[^10]: SR 412.101.241
+[^10]: Der Bildungsplan vom 7. Juni 2023 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
 [^11]: Fassung gemäss Ziff. I der V des SBFI vom 7. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 339).
-[^12]: Fassung gemäss Ziff. I der V des SBFI vom 7. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 339).
+[^12]: SR 412.101.241
 [^13]: Fassung gemäss Ziff. I der V des SBFI vom 7. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 339).
-[^14]: Eingefügt durch Ziff. I der V des SBFI vom 7. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 339).
+[^14]: Fassung gemäss Ziff. I der V des SBFI vom 7. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 339).
 [^15]: Fassung gemäss Ziff. I der V des SBFI vom 7. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 339).
-[^16]: SR 412.101.241
+[^16]: Eingefügt durch Ziff. I der V des SBFI vom 7. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 339).
 [^17]: Fassung gemäss Ziff. I der V des SBFI vom 7. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 339).
-[^18]: BBl 1993 II 662
-[^19]: BBl 1993 II 662
-[^20]: Eingefügt durch Ziff. I der V des SBFI vom 7. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 339).
+[^18]: SR 412.101.241
+[^19]: Fassung gemäss Ziff. I der V des SBFI vom 7. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 339).
+[^20]: BBl 1993 II 662
+[^21]: BBl 1993 II 662
+[^22]: Eingefügt durch Ziff. I der V des SBFI vom 7. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 339).
