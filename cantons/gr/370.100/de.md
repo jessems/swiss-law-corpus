@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.100"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/237575/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/242162/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9657"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 370.100
 
 Gesetz über die Verwaltungsrechtspflege (VRG)
-Vom 31. August 2006 (Stand 1. Januar 2024)
+Vom 31. August 2006 (Stand 1. April 2024)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -51,7 +51,8 @@ Seite 457
 
 370.100
 2. Allgemeine Grundsätze des Verfahrens
-2.1. VERFAHRENSLEITUNG, AUSSTAND UND FRISTEN *
+2.1. VERFAHRENSLEITUNG, AUSSTAND, FRISTEN UND
+ELEKTRONISCHER RECHTSVERKEHR *
 2.1.1. Verfahrensleitung
 Art. 3
 Beschleunigungsgebot
@@ -154,18 +155,50 @@ Die gleiche Behörde entscheidet, welche Verfahrens- oder Prozesshandlungen zu
 wiederholen sind, wenn ein bereits bestehender Ausstandsgrund erst nachträglich
 bekannt wird.
 
+2.1.2.a Elektronischer Rechtsverkehr *
+Art. 6d *
+Zulässigkeit
+1
+Schriftliche Verfahrenshandlungen können in Papierform oder nach den Vorgaben
+dieses Gesetzes elektronisch erfolgen.
+2
+Sonderbestimmungen zum elektronischen Rechtsverkehr in anderen Erlassen bleiben vorbehalten.
+Art. 6e *
+Elektronische Eingabe
+1
+Eingaben können elektronisch erfolgen, wenn die Behörde an einem Übermittlungssystem angeschlossen ist. Eingaben in elektronischer Form müssen der Partei
+sicher zugeordnet werden können und unveränderbar sein.
+2
+Die Regierung kann in erstinstanzlichen Verfahren Eingaben ausserhalb eines
+Übermittlungssystems zulassen.
+3
+Die Regierung regelt:
+a)
+die anerkannten Übermittlungssysteme;
+b)
+die Anforderungen an die sichere Zuordnung und Unveränderbarkeit der Eingabe;
+c)
+die zulässigen Formate sowie die technische Ausgestaltung der Übermittlung.
+
 2.1.3. Fristen *
 Art. 7
 Berechnung
 1
 Fristen, die durch eine Mitteilung, eine amtliche Publikation oder den Eintritt eines
 Ereignisses ausgelöst werden, beginnen am folgenden Tag zu laufen.
+1bis
+Bei elektronischer Eröffnung gilt die Mitteilung im Zeitpunkt des erstmaligen
+Abrufs beim Übermittlungssystem der Adressatin oder des Adressaten oder der Vertretung als erfolgt, spätestens jedoch am siebten Tag nach der Übermittlung an deren
+elektronische Zustelladresse. *
 2
 Ist der letzte Tag der Frist ein Samstag, ein Sonntag oder ein staatlich anerkannter
 Feiertag, endet sie am nächstfolgenden Werktag.
 3
 Falsche Fristangaben in einem Entscheid dürfen für die betroffene Partei keine
 Nachteile zur Folge haben.
+4
+
+370.100
 Art. 8
 Einhaltung
 1
@@ -180,6 +213,25 @@ b)
 der Zahlungsauftrag zur sofortigen Belastung eines Kontos in der Schweiz der
 Bank oder einer schweizerischen Poststelle übergeben und der Betrag innert
 banküblicher Frist der Behörde gutgeschrieben worden ist.
+Art. 8a *
+Bei elektronischer Einreichung
+1
+Für die Wahrung einer Frist ist der Zeitpunkt massgebend, in welchem das Übermittlungssystem der Behörde die Eingabe quittiert.
+2
+Ist das Übermittlungssystem nicht erreichbar, verlängert sich eine laufende Frist
+auf den Folgetag, nachdem es wieder erreichbar ist. Fällt der Folgetag auf einen
+Samstag, einen Sonntag oder einen staatlich anerkannten Feiertag, so endet die Frist
+am nächstfolgenden Werktag.
+3
+Die Nichterreichbarkeit des Übermittlungssystems ist von der betroffenen Partei
+glaubhaft zu machen.
+Art. 8b *
+Nachreichung in physischer Form
+1
+Die Behörde kann eine Nachreichung in physischer Form verlangen, wenn die Bearbeitung einer Eingabe technisch nicht möglich ist oder Dokumente zur Überprüfung der Echtheit benötigt werden.
+2
+Die Behörde setzt der Partei eine angemessene Frist zur Nachreichung, mit der
+Androhung, dass auf die Eingabe sonst nicht eingetreten werde.
 Art. 9
 Erstreckung
 1
@@ -192,14 +244,11 @@ Wiederherstellung
 1
 Versäumte Fristen können nur wiederhergestellt werden, wenn die Partei beweisen
 kann, dass ihr oder ihrer Vertreterin oder ihrem Vertreter die Einhaltung der Frist infolge eines unverschuldeten Hindernisses nicht möglich war.
-
-4
+2
+Das Gesuch um Wiederherstellung ist innert zehn Tagen seit Wegfall des Hindernisses einzureichen.
+5
 
 370.100
-2
-
-Das Gesuch um Wiederherstellung ist innert zehn Tagen seit Wegfall des Hindernisses einzureichen.
-
 2.2. ERMITTLUNG DES SACHVERHALTS
 Art. 11
 Untersuchungsgrundsatz und Mitwirkungspflicht
@@ -243,15 +292,14 @@ Für Private besteht eine Ausnahme von der Editions- und Auskunftspflicht, wenn
 ihnen nach den Vorschriften der Zivilprozessordnung ein Zeugnisverweigerungsrecht zusteht.
 4
 Die Vorschriften der Zivilprozessordnung über den Urkundenbeweis und das Verweigerungsrecht finden sinngemäss Anwendung.
-
-5
-
-370.100
 Art. 14
 Geheimhaltung
 1
 Wenn bei der Erhebung von Beweismitteln wichtige öffentliche oder schutzwürdige private Interessen gefährdet werden, ordnet die Behörde die notwendigen Schutzmassnahmen an.
 
+6
+
+370.100
 2.3. RECHTE UND PFLICHTEN DER BETEILIGTEN
 Art. 15 *
 Vertretung
@@ -265,7 +313,7 @@ c)
 in anderen Verfahren vor richterlichen Behörden mit Genehmigung der oder
 des Vorsitzenden auf begründetes Gesuch im Einzelfall.
 2
-Die Rechtsvertretung durch eine Person, die im kantonalen Anwaltsregister eingetragen ist oder Freizügigkeit nach dem BGFA1) geniesst, ist in allen Verfahren möglich.
+Die Rechtsvertretung durch eine Person, die im kantonalen Anwaltsregister eingetragen ist oder Freizügigkeit nach dem BGFA4) geniesst, ist in allen Verfahren möglich.
 3
 Die Vertreterin oder der Vertreter hat sich auf Verlangen der Behörde durch
 schriftliche Vollmacht über ihre Vertretungsbefugnis auszuweisen.
@@ -279,11 +327,17 @@ Art. 17
 Akteneinsicht
 1
 Die am Verfahren Beteiligten haben das Recht, in die Akten Einsicht zu nehmen.
+Die Akteneinsicht kann in elektronischer Form gewährt werden. *
+1bis
+Personen, die im Übermittlungssystem registriert sind, kann die Akteneinsicht
+über dieses gewährt werden. *
 2
 Die Einsichtnahme kann zur Wahrung wichtiger öffentlicher oder schutzwürdiger
 privater Interessen verweigert werden. Eine solche Verweigerung ist zu begründen.
 3
 Wird zum Nachteil einer Partei auf Akten abgestellt, in die sie keine Einsicht nehmen kann, ist ihr der belastende Inhalt mitzuteilen und Gelegenheit zur Stellungnahme und zu Beweisanträgen zu geben.
+4
+Die Regierung regelt die Modalitäten und die Sicherheitsanforderungen der elektronischen Akteneinsicht. *
 Art. 18
 Verfahrensdisziplin
 1
@@ -293,11 +347,11 @@ Streitsucht und Trölerei zu vermeiden.
 Mutwillige Einleitung oder Führung eines Verfahrens sowie grobe Verletzung des
 Anstandes gegenüber Behörden und Mitbeteiligten ahndet die in der Sache selbst
 entscheidende Behörde mit Verweis oder Ordnungsbusse bis 1000 Franken.
-1)
-
-6
+4)
 
 SR 935.61
+
+7
 
 370.100
 2.4. ERLEDIGUNG
@@ -330,16 +384,16 @@ Kostenregelung sowie mit der Belehrung über die Möglichkeit und die Frist des 
 Ist die Rechtsmittelbelehrung unterblieben, ist der Weiterzug innert zwei Monaten
 seit der Mitteilung des Entscheids zulässig.
 Art. 23
-Mitteilung des Entscheids
+Schriftliche Mitteilung *
 1
 Entscheide sind den Parteien und, soweit dies gesetzlich vorgeschrieben ist, Dritten
 schriftlich mitzuteilen.
 2
 Die Behörde kann gemeinsam auftretende Parteien verpflichten, eine gemeinsame
-Zustelladresse zu bezeichnen.
+postalische Zustelladresse oder eine elektronische Zustelladresse auf einem Übermittlungssystem zu bezeichnen. *
 3
 Ist eine Partei nicht in der Schweiz wohnhaft, kann die Behörde sie verpflichten,
-eine zustellungsbevollmächtigte Person im Inland zu bezeichnen.
+eine zustellungsbevollmächtigte Person im Inland zu bezeichnen oder eine elektronische Zustelladresse im Übermittlungssystem zu bezeichnen. *
 4
 Ein Entscheid kann durch amtliche Publikation eröffnet werden, wenn:
 a)
@@ -350,10 +404,20 @@ c)
 eine Partei der Aufforderung gemäss Absatz 2 oder 3 nicht nachkommt;
 d)
 dies gesetzlich vorgesehen ist.
-
-7
+8
 
 370.100
+Art. 23a *
+Elektronische Mitteilung
+1
+Entscheide können in elektronischer Form über ein Übermittlungssystem mitgeteilt
+werden, wenn die Partei oder ihre Vertretung im Übermittlungssystem registriert ist
+und der elektronischen Mitteilung zugestimmt hat.
+2
+Entscheide in elektronischer Form müssen der Behörde sicher zugeordnet werden
+können und unveränderbar sein. Sie enthalten die Namen der für die Behörde handelnden Personen.
+3
+Die Regierung regelt die Modalitäten der elektronischen Mitteilung und der Zustimmung.
 Art. 24
 Wiedererwägung
 1
@@ -390,7 +454,12 @@ von Amtes wegen, wenn dies gesetzlich vorgeschrieben oder zur Regelung eines Rec
 b)
 auf Antrag einer Partei, wenn diese ein schutzwürdiges Interesse an einem
 Entscheid hat.
+
+9
+
+370.100
 2
+
 Wird ein Entscheid beantragt und erachtet die Behörde die Voraussetzungen dafür
 als nicht gegeben, erlässt sie einen Nichteintretensentscheid. Dieser ist gleich wie eine Verfügung anfechtbar.
 Art. 27
@@ -400,9 +469,6 @@ Die Einsprache verpflichtet die Verwaltungsbehörde, ihren angefochtenen Entsche
 2
 Die Einsprache ist dort zulässig, wo sie durch Bundes- oder kantonales Recht vorgesehen ist.
 
-8
-
-370.100
 3.2. VERWALTUNGSBESCHWERDE
 3.2.1. Voraussetzungen
 Art. 28
@@ -430,6 +496,10 @@ ausdrücklich als selbstständig anfechtbar erlassen werden, wenn sich das Verfa
 Im Verfahren vor Kollegialbehörden können verfahrensleitende Anordnungen und
 vorsorgliche Massnahmen unter Vorbehalt von Absatz 1 an diese weitergezogen
 werden.
+
+10
+
+370.100
 Art. 30
 Legitimation
 1
@@ -446,10 +516,6 @@ b)
 Mängel des angefochtenen Entscheids, insbesondere unrichtige Rechtsanwendung und Tatsachenfeststellung sowie unzulässiger Gebrauch des Ermessens.
 2
 Neue Tatsachenbehauptungen und Beweisanträge sind zulässig.
-
-9
-
-370.100
 Art. 32
 Frist
 1
@@ -463,9 +529,11 @@ Art. 33
 Rechtsschriften
 1
 Rechtsschriften sind in einer Amtssprache abzufassen und haben einen Antrag und
-eine Begründung zu enthalten.
+eine Begründung zu enthalten. Sie sind unter Beilage der verfügbaren Beweismittel
+und des angefochtenen Entscheids einzureichen. Weitere Beweismittel sind genau
+zu bezeichnen. *
 2
-Sie sind zu unterzeichnen und im Doppel unter Beilage der verfügbaren Beweismittel und des angefochtenen Entscheids einzureichen.
+Rechtsschriften in Papierform sind zu unterzeichnen und im Doppel einzureichen. *
 3
 Genügt eine Eingabe den gesetzlichen Erfordernissen nicht oder ist sie in unziemlicher Form abgefasst, unleserlich oder unnötig umfangreich, wird eine angemessene
 Frist zur Behebung des Mangels angesetzt mit der Androhung, dass auf die Eingabe
@@ -480,6 +548,10 @@ aufschiebende Wirkung erteilen.
 3
 Bei einer Kollegialbehörde ist die oder der Vorsitzende oder ein von ihr oder ihm
 bezeichnetes Mitglied dafür zuständig.
+
+11
+
+370.100
 Art. 35
 Instruktion
 1
@@ -496,10 +568,6 @@ Ansetzung einer angemessenen Frist zur schriftlichen Beantwortung zugestellt.
 Auf einen Schriftenwechsel kann verzichtet werden, wenn die Beschwerde offensichtlich unzulässig oder unbegründet ist.
 3
 Bei Bedarf kann ein weiterer Schriftenwechsel angeordnet werden.
-
-10
-
-370.100
 Art. 37
 Beschwerdeentscheid
 1
@@ -515,11 +583,17 @@ den Parteien vorgängig Gelegenheit zur Stellungnahme sowie zum Rückzug der Bes
 Art. 38
 Rechtsschriften
 1
-Rechtsschriften sind in einer Amtssprache abzufassen und haben das Rechtsbegehren, den Sachverhalt und eine Begründung zu enthalten.
+Rechtsschriften sind in einer Amtssprache abzufassen und haben das Rechtsbegehren, den Sachverhalt und eine Begründung zu enthalten. Sie sind unter Beilage der
+verfügbaren Beweismittel und des angefochtenen Entscheids einzureichen. Weitere
+Beweismittel sind genau zu bezeichnen. *
 2
-Sie sind zu unterzeichnen und im Doppel unter Beilage der verfügbaren Beweismittel und des angefochtenen Entscheids einzureichen. Weitere Beweismittel sind
-genau zu bezeichnen.
+Rechtsschriften in Papierform sind zu unterzeichnen und im Doppel einzureichen. *
+
+12
+
+370.100
 3
+
 Genügt eine Eingabe den gesetzlichen Erfordernissen nicht oder ist sie in unziemlicher Form abgefasst, unleserlich oder unnötig umfangreich, wird eine angemessene
 Frist zur Behebung des Mangels angesetzt mit der Androhung, dass auf die Eingabe
 sonst nicht eingetreten werde.
@@ -539,10 +613,6 @@ a)
 die durch besondere Verfügung der Instruktionsrichterin oder des Instruktionsrichters für dringlich erklärt werden;
 b)
 für die eine abweichende gesetzliche Regelung besteht.
-
-11
-
-370.100
 Art. 40
 Beiladung
 1
@@ -573,6 +643,9 @@ Das Verwaltungsgericht entscheidet in der Regel in der Besetzung mit drei Richte
 Es entscheidet in Fünferbesetzung über *
 a)
 Beschwerden gegen Entscheide der Regierung oder des Grossen Rats;
+13
+
+370.100
 b)
 Beschwerden gegen rechtsetzende Erlasse;
 c) * Rechtsfragen von grundsätzlicher Bedeutung;
@@ -594,9 +667,6 @@ Urteilsfindung
 1
 Das Verwaltungsgericht fällt sein Urteil in der Regel ohne Gerichtsverhandlung
 aufgrund der Akten.
-12
-
-370.100
 Art. 45
 Gerichtsverhandlung
 1
@@ -623,6 +693,10 @@ Das Verwaltungsgericht ist auch zu der für die Beurteilung der Hauptsache unerl
 Es kann das Verfahren aussetzen, bis die Vorfrage durch die ordentlicherweise zuständige Instanz entschieden ist.
 3
 Ist ein Teil des Streitgegenstandes zur Entscheidung reif, kann das Gericht ein Teilurteil erlassen.
+
+14
+
+370.100
 Art. 48
 Verzicht auf Urteilsbegründung
 1
@@ -636,9 +710,6 @@ aufmerksam zu machen.
 Verlangt eine Partei eine Begründung, wird der Entscheid schriftlich begründet und
 den Parteien in vollständiger Ausfertigung mitgeteilt. Die Rechtsmittelfristen beginnen mit dieser Zustellung zu laufen.
 
-13
-
-370.100
 4.2. VERWALTUNGSGERICHTLICHE BESCHWERDE
 4.2.1. Voraussetzungen
 Art. 49
@@ -671,6 +742,10 @@ Entscheide anderer Behörden, soweit dies gesetzlich vorgesehen ist.
 Es beurteilt als kantonales Versicherungsgericht Beschwerden gegen:
 a)
 Einspracheentscheide und Verfügungen in Sozialversicherungssachen, die gemäss Bundesrecht der Beschwerde unterliegen;
+
+15
+
+370.100
 b) * Einspracheentscheide und Verfügungen im Bereich Krankenversicherung und
 Prämienverbilligung, die gemäss kantonalem Recht der Beschwerde unterliegen und sich nicht auf die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenversicherung beziehen;
 c)
@@ -683,14 +758,8 @@ Verfahrensleitende Anordnungen und vorsorgliche Massnahmen sowie andere
 Zwischenentscheide sind nur anfechtbar, wenn sie:
 a)
 für die betroffene Partei einen Nachteil zur Folge haben, der sich später voraussichtlich nicht mehr beheben lässt, oder
-
-14
-
-370.100
 b)
-
 ausdrücklich als selbstständig anfechtbar erlassen werden, wenn sich das Verfahren dadurch möglicherweise vereinfachen lässt.
-
 Art. 50
 Legitimation
 1
@@ -720,6 +789,9 @@ Massnahmen beträgt zehn Tage.
 3
 Für stimmberechtigte Mitglieder einer Körperschaft gilt bei Versammlungsbeschlüssen der Tag der Beschlussfassung als Tag der Kenntnisnahme.
 
+16
+
+370.100
 4.2.2. Verfahren
 Art. 53
 Aufschiebende Wirkung
@@ -736,10 +808,6 @@ Ansetzung einer angemessenen Frist zur schriftlichen Beantwortung zugestellt.
 Auf einen Schriftenwechsel kann verzichtet werden, wenn die Beschwerde offensichtlich unzulässig oder unbegründet ist.
 3
 Bei Bedarf kann ein weiterer Schriftenwechsel angeordnet werden.
-
-15
-
-370.100
 Art. 55
 Abänderung durch Vorinstanz
 1
@@ -771,7 +839,12 @@ a)
 rechtsetzende Erlasse;
 b)
 Eingriffe in das Stimmrecht sowie Wahlen und Abstimmungen;
+
+17
+
+370.100
 c)
+
 endgültige Entscheide von Gemeinden, von anderen Körperschaften und von
 selbstständigen Anstalten des kantonalen Rechts sowie des Grossen Rats, der
 Regierung und der kantonalen Departemente in öffentlichrechtlichen Streitigkeiten.
@@ -787,12 +860,7 @@ Legitimation
 Zu Beschwerden gegen rechtsetzende Erlasse ist legitimiert, wer durch die Anwendung der angefochtenen Vorschrift in absehbarer Zeit in seinen schutzwürdigen Interessen berührt werden könnte.
 2
 Zu Beschwerden gegen Eingriffe in das Stimmrecht sowie Wahlen und Abstimmungen ist legitimiert, wer im betreffenden Wahl- oder Abstimmungskreis stimmberechtigt ist.
-
-16
-
-370.100
 3
-
 Zu Beschwerden wegen Verletzung ihrer Autonomie ist nur die jeweilige Körperschaft legitimiert.
 4
 Im Übrigen ist zur Beschwerde legitimiert, wer durch den angefochtenen Erlass
@@ -821,6 +889,9 @@ Bekanntgabe des Ergebnisses einer Wahl oder Abstimmung.
 3
 Für stimmberechtigte Mitglieder einer Körperschaft gilt bei Versammlungsbeschlüssen der Tag der Beschlussfassung als Tag der Kenntnisnahme. Erfolgt eine
 amtliche Veröffentlichung, ist diese für den Fristbeginn massgebend.
+18
+
+370.100
 Art. 61
 Urteil
 1
@@ -837,9 +908,6 @@ Subsidiäres Recht
 Soweit dieser Abschnitt keine Vorschriften enthält, sind die Bestimmungen über
 das Beschwerdeverfahren vor Verwaltungsgericht anwendbar.
 
-17
-
-370.100
 4.4. VERWALTUNGSGERICHTLICHE KLAGE
 Art. 63
 Zulässigkeit
@@ -862,14 +930,24 @@ g) * Streitigkeiten, an denen die anerkannten Landeskirchen oder ihre Kirchgemei
 Es beurteilt als Versicherungsgericht im Klageverfahren:
 a)
 Streitigkeiten im Sinn von Artikel 73 des Bundesgesetzes über die berufliche
-Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)1);
+Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)5);
 b)
 Streitigkeiten im Sinn von Artikel 47 des Versicherungsaufsichtsgesetzes
-(VAG)2).
+(VAG)6).
 Art. 64
 Rechtshängigkeit
 1
 Die Klage wird durch Einreichung beim Verwaltungsgericht rechtshängig.
+
+5)
+6)
+
+SR 831.40
+SR 961.01
+
+19
+
+370.100
 Art. 65
 Subsidiäres Recht
 1
@@ -878,15 +956,6 @@ das Beschwerdeverfahren vor Verwaltungsgericht anwendbar.
 2
 Kann diesem Gesetz keine Vorschrift entnommen werden, finden die für das Zivilverfahren geltenden Bestimmungen sinngemäss Anwendung.
 
-1)
-2)
-
-18
-
-SR 831.40
-SR 961.01
-
-370.100
 5. Ausserordentliche Rechtsmittel und Rechtsbehelfe
 5.1. ERLÄUTERUNG, BERICHTIGUNG UND REVISION
 Art. 66
@@ -924,18 +993,16 @@ zuerkennen.
 3
 Nach Ablauf von zehn Jahren seit der Mitteilung des Entscheids ist ein Revisionsbegehren nur noch gestützt auf Absatz 1 Litera b zulässig.
 
+20
+
+370.100
 5.2. AUFSICHTSBESCHWERDE
 Art. 68
 Gegenstand
 1
 Gegenstand der Aufsichtsbeschwerde können Handlungen oder Unterlassungen
 von Verwaltungsbehörden sowie Körperschaften und Anstalten des kantonalen öffentlichen Rechts bilden, die der Aufsicht durch die Regierung unterliegen.
-
-19
-
-370.100
 2
-
 Die Beschwerde ist nur zulässig, wenn die behauptete Rechtsverletzung nicht
 durch Rechtsmittel oder Klage beim Verwaltungsgericht oder bei der Regierung gerügt werden kann.
 Art. 69
@@ -970,16 +1037,17 @@ Kostenpflicht im Rechtsmittel- und Klageverfahren
 1
 Im Rechtsmittel- und im Klageverfahren hat in der Regel die unterliegende Partei
 die Kosten zu tragen.
+
+21
+
+370.100
 2
+
 Mehrere Parteien tragen ihre Kosten zu gleichen Teilen, soweit die Behörde nichts
 anderes entscheidet.
 3
 Die Rechtsmittelbehörde kann bei Aufhebung eines Entscheids über die Zuteilung
 der Kosten des Verfahrens vor der Vorinstanz entscheiden.
-
-20
-
-370.100
 Art. 74
 Kostenvorschuss
 1
@@ -1006,11 +1074,11 @@ Die Staatsgebühr beträgt höchstens 20 000 Franken. Sie richtet sich nach dem 
 wird die Staatsgebühr angemessen reduziert.
 3
 Für Verfahren vor kantonalen Verwaltungsbehörden regelt die Regierung die Gebührenansätze für die Staatsgebühr, die Höhe der Gebühren für Ausfertigungen und
-Mitteilungen sowie den Ersatz der Barauslagen durch Verordnung1).
+Mitteilungen sowie den Ersatz der Barauslagen durch Verordnung7).
 4
 Für Verfahren vor Verwaltungsgericht regelt das Verwaltungsgericht die Höhe der
 Gebühren für Ausfertigungen und Mitteilungen sowie den Ersatz der Barauslagen
-durch Verordnung2).
+durch Verordnung8).
 Art. 76
 Unentgeltliche Rechtspflege
 1
@@ -1018,20 +1086,21 @@ Die Behörde kann durch verfahrensleitende Verfügung oder mit dem Entscheid in
 der Hauptsache einer Partei, die nicht über die erforderlichen Mittel verfügt, auf Antrag die unentgeltliche Prozessführung bewilligen, sofern ihr Rechtsstreit nicht offensichtlich mutwillig oder von vornherein aussichtslos ist.
 2
 Die Bewilligung befreit von allen behördlichen Kosten und Gebühren. Die Bestimmungen über die Erstattung bleiben vorbehalten.
-3
-Wo es die Verhältnisse rechtfertigen, bestellt die Behörde auf ihre Kosten eine Anwältin oder einen Anwalt. Die Entschädigung richtet sich nach der Anwaltsgesetzgebung. *
-4
-Entfallen die Voraussetzungen im Laufe des Verfahrens, kann die Behörde die Bewilligung entziehen. *
 
-1)
-2)
+7)
+8)
+
+22
 
 BR 370.120
 BR 370.110
 
-21
-
 370.100
+3
+
+Wo es die Verhältnisse rechtfertigen, bestellt die Behörde auf ihre Kosten eine Anwältin oder einen Anwalt. Die Entschädigung richtet sich nach der Anwaltsgesetzgebung. *
+4
+Entfallen die Voraussetzungen im Laufe des Verfahrens, kann die Behörde die Bewilligung entziehen. *
 Art. 77
 Erstattung erlassener Kosten
 1
@@ -1070,6 +1139,10 @@ b)
 Abschreibungsentscheide;
 c)
 vorsorgliche und verfahrensleitende Verfügungen.
+
+23
+
+370.100
 Art. 80
 Zuständigkeit
 1
@@ -1077,12 +1150,7 @@ Die Verwaltungsbehörden vollstrecken ihre Entscheide selbst. Sie können die Vo
 2
 Der Vollzug eines Beschwerdeentscheids obliegt derjenigen Behörde, die erstinstanzlich befunden hat. Kommt diese ihrer Verpflichtung nicht oder nicht richtig
 nach, kann die Hilfe der Rechtsmittelinstanz in Anspruch genommen werden.
-
-22
-
-370.100
 3
-
 Die Vollstreckung der vom Verwaltungsgericht verfügten oder angeordneten
 Massnahmen obliegt dem für die Justiz zuständigen Departement.
 4
@@ -1093,14 +1161,14 @@ Zwangsmittel und Zwangsandrohung
 Entscheide werden vollstreckt durch:
 a)
 Schuldbetreibung nach dem Bundesgesetz über Schuldbetreibung und
-Konkurs1), wenn sie auf Geldzahlung oder Sicherheitsleistung lauten;
+Konkurs9), wenn sie auf Geldzahlung oder Sicherheitsleistung lauten;
 b)
 Ersatzvornahme auf Kosten der Verpflichteten, wobei die Kosten durch besonderen Entscheid festzusetzen sind;
 c)
 unmittelbaren Zwang gegen die verpflichtete Person oder an ihren Sachen.
 2
 Die Strafverfolgung einer verpflichteten Person bleibt vorbehalten, soweit sie im
-Gesetz vorgesehen ist oder von der Behörde gemäss Artikel 292 des schweizerischen Strafgesetzbuches2) angedroht worden ist.
+Gesetz vorgesehen ist oder von der Behörde gemäss Artikel 292 des schweizerischen Strafgesetzbuches10) angedroht worden ist.
 3
 Bevor die Behörde die Ersatzvornahme oder unmittelbaren Zwang anordnet, ist der
 verpflichteten Person eine angemessene Frist zur Erfüllung anzusetzen unter ausdrücklichem Hinweis auf die Folgen im Falle der Verweigerung. Auf diese Fristansetzung darf nur verzichtet werden, wenn Gefahr im Verzug ist.
@@ -1114,38 +1182,35 @@ Aufhebung von Erlassen
 Mit dem In-Kraft-Treten dieses Gesetzes werden folgende Erlasse aufgehoben:
 a)
 Gesetz über die Verwaltungsgerichtsbarkeit im Kanton Graubünden vom
-9. April 19673);
+9. April 196711);
 b)
 Gesetz über das Verfahren in Verwaltungs- und Verfassungssachen vom
-3. Oktober 19824).
+3. Oktober 198212).
+9)
+
+SR 281.1
+SR 311.0
+11)
+AGS 1967, 339; AGS 1985, 1569; AGS 1995, 3407 und AGS 2006, KA 2006_689; BR
+370.100
+12)
+AGS 1982, 1021 und AGS 2006, KA 2006_689; BR 370.500
+10)
+
+24
+
+370.100
 2
+
 Verweisen geltende Erlasse auf Bestimmungen, die durch dieses Gesetz ersetzt
 werden, finden die entsprechenden Bestimmungen dieses Gesetzes Anwendung.
 Art. 83
 Änderung bisherigen Rechts
 1
-Die Änderung von Gesetzen wird im Anhang5) geregelt.
-1)
-2)
-3)
-
-4)
-5)
-
-SR 281.1
-SR 311.0
-AGS 1967, 339; AGS 1985, 1569; AGS 1995, 3407 und AGS 2006, KA 2006_689; BR
-370.100
-AGS 1982, 1021 und AGS 2006, KA 2006_689; BR 370.500
-Der Anhang ist im BR nicht publiziert, siehe AGS 2006, KA 2006_3308 ff.
-
-23
-
-370.100
+Die Änderung von Gesetzen wird im Anhang13) geregelt.
 2
-
 Soweit grossrätliche Verordnungen, die den Vorgaben von Artikel 32 Absatz 1
-Kantonsverfassung1) nicht entsprechen, diesem Gesetz betreffend Terminologie,
+Kantonsverfassung14) nicht entsprechen, diesem Gesetz betreffend Terminologie,
 Rechtsmittelfrist oder Rechtsweggarantie widersprechen, kann der Grosse Rat sie
 durch Verordnung an dieses Gesetz anpassen.
 Art. 84
@@ -1155,9 +1220,9 @@ Soweit die Bestimmungen über die Kosten dieses Gesetzes keine Anwendung finden,
 Verfassungssachen vom 3. Oktober 1982 bis zum In-Kraft-Treten entsprechender
 gesetzlicher Bestimmungen weiter:
 1.
-Art. 36:2)
+Art. 36:15)
 2.
-Art. 40:3)
+Art. 40:16)
 Art. 85
 Übergangsrecht
 1
@@ -1176,46 +1241,48 @@ Die Verjährung der vor Inkrafttreten der Teilrevision des Anwaltsgesetzes vom
 Art. 85b *
 Zivilrechtliche Beschwerde oder Berufung an das Kantonsgericht
 1
-Erstinstanzliche Endentscheide des Verwaltungsgerichts, die gemäss Artikel 72 Absatz 2 Litera b BGG4) in unmittelbarem Zusammenhang mit Zivilrecht stehen, können mit zivilrechtlicher Beschwerde oder Berufung an das Kantonsgericht
+Erstinstanzliche Endentscheide des Verwaltungsgerichts, die gemäss Artikel 72 Absatz 2 Litera b BGG17) in unmittelbarem Zusammenhang mit Zivilrecht stehen, können mit zivilrechtlicher Beschwerde oder Berufung an das Kantonsgericht
 weitergezogen werden.
-2
-Diese Bestimmung gilt auch für Fälle, die bei ihrem Inkrafttreten am Verwaltungsgericht hängig sind.
-Art. 86
-Referendum und In-Kraft-Treten
-1
-Dieses Gesetz untersteht dem fakultativen Referendum5).
 
-1)
-2)
-3)
-4)
-5)
+13)
 
-24
-
+Der Anhang ist im BR nicht publiziert, siehe AGS 2006, KA 2006_3308 ff.
 BR 110.100
+15)
 Der vollständige Wortlaut findet sich in AGS 2006, KA 2006_3306 ff.
+16)
 Der vollständige Wortlaut findet sich in AGS 2006, KA 2006_3306 ff.
+17)
 SR 173.110
-Die Referendumsfrist ist am 13. Dezember 2006 unbenutzt abgelaufen.
+14)
+
+25
 
 370.100
 2
 
-Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens6).
+Diese Bestimmung gilt auch für Fälle, die bei ihrem Inkrafttreten am Verwaltungsgericht hängig sind.
+Art. 86
+Referendum und In-Kraft-Treten
+1
+Dieses Gesetz untersteht dem fakultativen Referendum18).
+2
+Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens19).
 3
 Artikel 75 Absatz 4 tritt nur in Kraft, wenn die Teilrevision der Kantonsverfassung
 vom 31. August 2006 angenommen worden ist. Wird sie abgelehnt, erhält die Bestimmung folgenden Wortlaut: Für Verfahren vor Verwaltungsgericht regelt die Regierung die Höhe der Gebühren für Ausfertigungen und Mitteilungen sowie den
-Ersatz der Barauslagen durch Verordnung4).
+Ersatz der Barauslagen durch Verordnung20).
 
-6)
-4)
+18)
 
+Die Referendumsfrist ist am 13. Dezember 2006 unbenutzt abgelaufen.
 Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+20)
 Die Teilrevision der Kantonsverfassung vom 31. August 2006 ist am 26. November 2006
 vom Volke angenommen worden.
+19)
 
-25
+26
 
 370.100
 
@@ -1252,8 +1319,24 @@ Beschluss
 02.02.2016
 31.08.2018
 13.06.2023
-
-26
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
 
 Inkrafttreten
 01.01.2007
@@ -1287,6 +1370,24 @@ Inkrafttreten
 01.02.2016
 01.01.2019
 01.01.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
 
 Element
 Erlass
@@ -1320,6 +1421,24 @@ Art. 59 Abs. 1, b)
 Art. 85b
 Art. 43 Abs. 4
 Art. 49 Abs. 2, b)
+Titel 2.1.
+Titel 2.1.2.a
+Art. 6d
+Art. 6e
+Art. 7 Abs. 1bis
+Art. 8a
+Art. 8b
+Art. 17 Abs. 1
+Art. 17 Abs. 1bis
+Art. 17 Abs. 4
+Art. 23
+Art. 23 Abs. 2
+Art. 23 Abs. 3
+Art. 23a
+Art. 33 Abs. 1
+Art. 33 Abs. 2
+Art. 38 Abs. 1
+Art. 38 Abs. 2
 
 Änderung
 Erstfassung
@@ -1353,6 +1472,24 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2010, 2551
@@ -1373,6 +1510,26 @@ AGS Fundstelle
 2016-001
 2018-023
 2023-035
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
+
+27
 
 370.100
 
@@ -1382,12 +1539,30 @@ Erlass
 Art. 2
 Art. 2 Abs. 1
 Titel 2.1.
+Titel 2.1.
 Titel 2.1.2.
 Art. 6a
 Art. 6b
 Art. 6c
+Titel 2.1.2.a
+Art. 6d
+Art. 6e
 Titel 2.1.3.
+Art. 7 Abs. 1bis
+Art. 8a
+Art. 8b
 Art. 15
+Art. 17 Abs. 1
+Art. 17 Abs. 1bis
+Art. 17 Abs. 4
+Art. 23
+Art. 23 Abs. 2
+Art. 23 Abs. 3
+Art. 23a
+Art. 33 Abs. 1
+Art. 33 Abs. 2
+Art. 38 Abs. 1
+Art. 38 Abs. 2
 Art. 43 Abs. 1
 Art. 43 Abs. 2
 Art. 43 Abs. 2, c)
@@ -1410,17 +1585,37 @@ Art. 78 Abs. 1
 Art. 85 Abs. 4
 Art. 85b
 
+28
+
 Beschluss
 31.08.2006
 13.01.2015
 13.01.2015
 16.06.2010
+16.10.2023
 16.06.2010
 16.06.2010
 16.06.2010
 16.06.2010
+16.10.2023
+16.10.2023
+16.10.2023
 16.06.2010
+16.10.2023
+16.10.2023
+16.10.2023
 16.06.2010
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
+16.10.2023
 16.06.2010
 16.06.2010
 16.06.2010
@@ -1448,12 +1643,30 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2011
+01.04.2024
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
+01.04.2024
+01.04.2024
+01.04.2024
 01.01.2011
+01.04.2024
+01.04.2024
+01.04.2024
 01.01.2011
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1482,11 +1695,29 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
 totalrevidiert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -1513,12 +1744,30 @@ AGS Fundstelle
 2015-005
 2015-005
 2010, 2551
+2024-005
 2010, 2551
 2010, 2551
 2010, 2551
 2010, 2551
+2024-005
+2024-005
+2024-005
 2010, 2551
+2024-005
+2024-005
+2024-005
 2010, 2551
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
+2024-005
 2010, 2551
 2010, 2551
 2010, 2551
@@ -1528,5 +1777,3 @@ AGS Fundstelle
 2023-035
 2015-005
 2016-001
-
-27
