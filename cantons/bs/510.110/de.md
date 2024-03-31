@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.110"
 title: "Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2022-12-29"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.110/versions/5765/show_as_json"
+version: "2024-04-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.110/versions/6191/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32082"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt[^1]
 
 (Polizeiverordnung, PolV)
 
-Vom 3. Juni 1997 (Stand 29. Dezember 2022)
+Vom 3. Juni 1997 (Stand 1. April 2024)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Zivile Mitarbeitende der Kantonspolizei sind in strafprozessrechtlichen Ermittlungsverfahren befugt, beschuldigte Personen und Auskunftspersonen einzuvernehmen. Art. 206 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007 ist anwendbar. \*
 
-<sup>2</sup> Die mit der Rheinpolizei sowie der Jagd- und Tierpolizei betrauten Personen sind befugt, die nötigen Anordnungen zu treffen und entsprechende Kontrollen durchzuführen.
+<sup>2</sup> Die mit der Rheinpolizei sowie der Tierpolizei betrauten Personen sind befugt, die nötigen Anordnungen zu treffen und entsprechende Kontrollen durchzuführen. \*
 
 ###### § 1a \* …
 
@@ -387,6 +387,7 @@ KB 11.06.1997
 | 20.12.2022 | 29.12.2022 | § 7 Abs. 3 | eingefügt | KB 24.12.2022 |
 | 20.12.2022 | 29.12.2022 | § 8 | aufgehoben | KB 24.12.2022 |
 | 20.12.2022 | 29.12.2022 | § 18b Abs. 3 | geändert | KB 24.12.2022 |
+| 12.03.2024 | 01.04.2024 | § 1 Abs. 2 | geändert | KB 16.03.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -395,6 +396,7 @@ KB 11.06.1997
 | Erlass | 03.06.1997 | 01.07.1997 | Erstfassung | KB 11.06.1997 |
 | § 1 | 16.06.2020 | 01.07.2020 | Titel geändert | KB 01.07.2020 |
 | § 1 Abs. 1 | 16.06.2020 | 01.07.2020 | geändert | KB 01.07.2020 |
+| § 1 Abs. 2 | 12.03.2024 | 01.04.2024 | geändert | KB 16.03.2024 |
 | § 1a | 17.12.2019 | 01.01.2020 | aufgehoben | KB 21.12.2019 |
 | § 1b | 16.06.2020 | 01.07.2020 | eingefügt | KB 01.07.2020 |
 | § 1c | 16.06.2020 | 01.07.2020 | eingefügt | KB 01.07.2020 |
