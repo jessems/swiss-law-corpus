@@ -4,8 +4,8 @@ sr: "412.101.220.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/290"
 title: "Ordinanza della SEFRI del 27 aprile 2015 sulla formazione professionale di base Installatrice elettricista/Installatore elettricista con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/290/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2015-290-20180101-it-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/290/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2015-290-20240401-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Installatrice elettricista/Installatore elettricista <br>con attestato federale di capacità (AFC)
 
-del 27 aprile 2015 (Stato 1° gennaio 2018)
+del 27 aprile 2015 (Stato 1° aprile 2024)
 
 | 47418 | Installatrice elettricista AFC/Installatore elettricista AFC Elektroinstallateurin EFZ/Elektroinstallateur EFZ Installatrice-électricienne CFC/Installateur-électricien CFC |
 |---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:[^4]
+ordina:[^5]
 
 # Sezione 1: Oggetto e durata
 
@@ -92,7 +92,7 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 7[^5]
+###### Art. 7[^6]
 
 <sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
@@ -100,7 +100,7 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 <sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^7] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -137,23 +137,23 @@ Il piano di formazione:
 - c. designa l’ente responsabile dei corsi interaziendali e definisce l’organizzazione dei corsi e la loro ripartizione sulla durata della formazione professionale di base;
 - d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
 
-<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^6]
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^8]
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
 ###### Art. 12 Requisiti professionali minimi richiesti ai formatori
 
-<sup>1</sup> Sono autorizzate a formare persone in formazione le aziende che dispongono di un’autorizzazione generale d’installazione secondo l’ordinanza del 7 novembre 2001[^8] sugli impianti a bassa tensione (OIBT) oppure impiegano una persona del mestiere secondo l’OIBT. La persona del mestiere designa un formatore secondo il capoverso 2. In un’azienda nella quale viene occupata almeno un’altra persona di cui al capoverso 2 che assicura l’assistenza delle persone in formazione, la persona del mestiere può essere assunta a tempo parziale con un’occupazione almeno del 40 per cento.
+<sup>1</sup> Sono autorizzate a formare persone in formazione le aziende che dispongono di un’autorizzazione generale d’installazione secondo l’ordinanza del 7 novembre 2001[^10] sugli impianti a bassa tensione (OIBT) oppure impiegano una persona del mestiere secondo l’OIBT. La persona del mestiere designa un formatore secondo il capoverso 2. In un’azienda nella quale viene occupata almeno un’altra persona di cui al capoverso 2 che assicura l’assistenza delle persone in formazione, la persona del mestiere può essere assunta a tempo parziale con un’occupazione almeno del 40 per cento.
 
 <sup>2</sup>
 
 I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
 
-- a. attestato federale di capacità di installatore elettricista AFC con almeno tre anni di esperienza professionale sotto la direzione di persone del mestiere secondo l’OIBT[^9];
+- a. attestato federale di capacità di installatore elettricista AFC con almeno tre anni di esperienza professionale sotto la direzione di persone del mestiere secondo l’OIBT[^11];
 - b. attestato federale di capacità di montatore elettricista qualificato con almeno tre anni di esperienza professionale sotto la direzione di persone del mestiere secondo l’OIBT;
 - c. titolo della formazione professionale superiore in ambito pertinente con almeno cinque anni di esperienza professionale nel campo d’insegnamento sotto la direzione di persone del mestiere secondo l’OIBT;
 - d. diploma di scuola universitaria in ambito pertinente con almeno cinque anni di esperienza professionale nel campo d’insegnamento sotto la direzione di persone del mestiere secondo l’OIBT.
@@ -219,7 +219,7 @@ Le scuole professionali documentano le prestazioni delle persone in formazione n
 - b. in un istituto di formazione autorizzato dal Cantone; o
 - c. al di fuori di un ciclo di formazione regolamentato, se
   - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr,
-  - 2. di tale esperienza professionale ha svolto almeno tre anni nel campo dell’installatore elettricista sotto la direzione di persone del mestiere secondo l’OIBT[^10], e
+  - 2. di tale esperienza professionale ha svolto almeno tre anni nel campo dell’installatore elettricista sotto la direzione di persone del mestiere secondo l’OIBT[^12], e
   - 3. rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione.
 
 ###### Art. 20 Oggetto
@@ -234,7 +234,7 @@ Nella procedura di qualificazione con esame finale vengono esaminate, nel modo i
 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di 20 ore. L’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento;
 - b. «conoscenze professionali», della durata di sei ore. L’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di un’ora e mezza;
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^11] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^13] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -250,7 +250,9 @@ La procedura di qualificazione con esame finale è superata se:
 
 <sup>2</sup> La nota complessiva è data dalla media, arrotondata a un decimale, della somma delle note ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata dei luoghi di formazione.
 
-<sup>3</sup> Per nota dei luoghi di formazione si intende la media arrotondata a un decimale delle note relative a
+<sup>3</sup>
+
+Per nota dei luoghi di formazione si intende la media arrotondata a un decimale delle note relative a:
 
 - a. insegnamento professionale;
 - b. corsi interaziendali.
@@ -336,7 +338,7 @@ Essa svolge in particolare i seguenti compiti:
 
 ###### Art. 27 Abrogazione di altri atti normativi
 
-<sup>1</sup> È abrogata l’ordinanza della SEFRI del 20 dicembre 2006<sup>[^12]</sup> sulla formazione professionale di base installatrice elettricista/installatore elettricista con attestato federale di capacità (AFC).
+<sup>1</sup> È abrogata l’ordinanza della SEFRI del 20 dicembre 2006<sup>[^14]</sup> sulla formazione professionale di base installatrice elettricista/installatore elettricista con attestato federale di capacità (AFC).
 
 <sup>2</sup> È revocata l’approvazione del piano di formazione di installatrice elettricista/installatore elettricista del 20 dicembre 2006.
 
@@ -354,13 +356,15 @@ Essa svolge in particolare i seguenti compiti:
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: Nuovo testo giusta il n. I 32 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^5]: Nuovo testo giusta il n. II 32 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: Nuovo testo giusta il n. III 10 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^7]: RS 412.101.241
-[^8]: RS 734.27
-[^9]: RS 734.27
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
+[^5]: Nuovo testo giusta il n. I 32 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Nuovo testo giusta il n. II 32 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^8]: Nuovo testo giusta il n. III 10 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^9]: RS 412.101.241
 [^10]: RS 734.27
-[^11]: RS 412.101.241
-[^12]: RU 2007 607
+[^11]: RS 734.27
+[^12]: RS 734.27
+[^13]: RS 412.101.241
+[^14]: RU 2007 607
