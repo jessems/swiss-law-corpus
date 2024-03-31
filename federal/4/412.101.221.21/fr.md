@@ -4,16 +4,16 @@ sr: "412.101.221.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/817"
 title: "Ordonnance du SEFRI du 6 octobre 2009 sur la formation professionnelle initiale dans le champ professionnel «planification en technique du bâtiment» avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/817/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-817-20190101-fr-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/817/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2009-817-20240401-fr-xml-3.xml"
 format: "akn"
 ---
 
 412.101.221.21
 
-Ordonnance du SEFRI <br>sur la formation professionnelle initiale dans le champ professionnel «Planification en technique du bâtiment» avec certificat fédéral de capacité (CFC)**[^1]*****<sup>[^2]</sup>**
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale dans le champ professionnel «Planification en technique du bâtiment» avec certificat fédéral de capacité (CFC)[^1]*<sup>[^2]</sup>
 
-du 6 octobre 2009 (Etat le 1<sup>er</sup> janvier 2019)
+du 6 octobre 2009 (État le 1<sup>er</sup> avril 2024)
 
 | 64616 | Projeteuse en technique du bâtiment chauffage CFC/ Projeteur en technique du bâtiment chauffage CFC Gebäudetechnikplanerin Heizung EFZ/ Gebäudetechnikplaner Heizung EFZ Progettista nella tecnica della costruzione riscaldamento AFC |
 |---|---|
@@ -22,9 +22,9 @@ du 6 octobre 2009 (Etat le 1<sup>er</sup> janvier 2019)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^3],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^4],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^3],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^4],<br>vu l’art. 4*a*, al. 1[^5], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^6],
 
-arrête:*[^6]*
+arrête:[^7]
 
 # Section 1 Objet et durée
 
@@ -107,7 +107,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 7[^7]
+###### Art. 7[^8]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -115,7 +115,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^9], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -144,9 +144,9 @@ La formation à la pratique professionnelle est dispensée:
 
 # Section 5 Plan de formation et culture générale
 
-###### Art. 10[^8] Plan de formation
+###### Art. 10[^10] Plan de formation
 
-<sup>1</sup> Un plan de formation[^9] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^11] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -162,7 +162,7 @@ Le plan de formation:
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -187,7 +187,7 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
   - 2. par les personnes titulaires d’un diplôme correspondant d’une haute école spécialisée et justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation,
   - 3. par les formateurs qui ne sont pas titulaires d’un diplôme du niveau de la formation professionnelle supérieure au moment de l’entrée en vigueur de la présente ordonnance peuvent continuer à former des personnes s’ils remplissent les exigences visées à l’art. 44 OFPr.
 
-###### Art. 13[^11] Nombre maximal de personnes en formation
+###### Art. 13[^13] Nombre maximal de personnes en formation
 
 <sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
@@ -199,15 +199,15 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 <sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation, rapport de formation et dossiers des prestations[^12]
+# Section 7 Dossier de formation, rapport de formation et dossiers des prestations[^14]
 
-###### Art. 14[^13] Dossier de formation
+###### Art. 14[^15] Dossier de formation
 
 <sup>1</sup> Pendant la formation à la pratique professionnelle, la personne en formation tient un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants concernant les compétences opérationnelles à acquérir.
 
 <sup>2</sup> Au moins une fois par semestre, le formateur contrôle et signe le dossier de formation et en discute avec la personne en formation.
 
-###### Art. 14a[^14] Rapport de formation
+###### Art. 14a[^16] Rapport de formation
 
 <sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
@@ -217,11 +217,11 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 <sup>4</sup> Si les objectifs ne sont pas atteints malgré les mesures prises ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
-###### Art. 15 Dossier des prestations fournies à l’école professionnelle[^15]
+###### Art. 15 Dossier des prestations fournies à l’école professionnelle[^17]
 
 Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
-###### Art. 16 Dossier des prestations fournies durant les cours interentreprises[^16]
+###### Art. 16 Dossier des prestations fournies durant les cours interentreprises[^18]
 
 <sup>1</sup> Les prestataires des cours interentreprises documentent les prestations de la personne en formation sous la forme de contrôles de compétence effectués après chaque cours interentreprises.
 
@@ -245,29 +245,29 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites aux art. 4 à 6 ont été acquises.
 
-###### Art. 19 Etendue et organisation de la procédure de qualification avec examen final
+###### Art. 19 Étendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
 La procédure de qualification avec examen final porte sur les domaines de qualification ci-après selon les modalités suivantes:
 
-- a.[^17]
+- a.[^19]
   travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 21 ¾ heures; les règles suivantes s’appliquent:
   - 1. le domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
   - 2. la personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation,
   - 3. le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aide;
-- b.[^18] …
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^19].
+- b.[^20] …
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^21].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
-###### Art. 20[^20] Conditions de réussite, calcul et pondération des notes
+###### Art. 20[^22] Conditions de réussite, calcul et pondération des notes
 
 <sup>1</sup>
 
 La procédure de qualification avec examen final est réussie si les conditions suivantes sont réunies:
 
-- a. la note du domaine de qualification «travail pratique » est supérieure ou égale à 4;
+- a. la note du domaine de qualification «travail pratique» est supérieure ou égale à 4;
 - b. la note globale est supérieure ou égale à 4.
 
 <sup>2</sup>
@@ -299,7 +299,7 @@ La note d’expérience correspond à la moyenne, arrondie à la première déci
 
 <sup>4</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus les cours interentreprises, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau les deux derniers cours interentreprises évalués, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
 
-###### Art. 22[^21] Qualifications acquises hors du cadre d’une filière de formation réglementée (cas particulier)
+###### Art. 22[^23] Qualifications acquises hors du cadre d’une filière de formation réglementée (cas particulier)
 
 <sup>1</sup> Pour les personnes qui ont acquis les compétences opérationnelles requises hors du cadre de la formation professionnelle initiale réglementée et subi l’examen final régi par la présente ordonnance, il n’y a pas de note d’expérience.
 
@@ -341,11 +341,11 @@ La Commission suisse pour le développement de la profession et la qualité de l
 
 - a. 7 à 8 représentants de l’Association suisse et liechtensteinoise de la technique du bâtiment (suissetec);
 - b. 1 représentant des enseignants des connaissances professionnelles;
-- c. au moins 1 représentant de la Confédération et au moins 1 représentant des cantons.[^22]
+- c. au moins 1 représentant de la Confédération et au moins 1 représentant des cantons.[^24]
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^23]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^25]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -354,7 +354,7 @@ Elle est notamment chargée des tâches suivantes:
 - a. examiner la présente ordonnance et le plan de formation au moins tous les 5 ans en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
 - b. identifier les développements qui requièrent une modification de l’ordonnance et demander à l’organisation du monde du travail compétente de proposer au SEFRI les modifications voulues;
 - c. identifier les développements qui requièrent une adaptation du plan de formation et proposer à l’organisation du monde du travail compétente d’effectuer les adaptations voulues;
-- d. prendre position sur les instruments servant à garantir et à mettre en oeuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives à la procédure de qualification avec examen final. l.[^24]
+- d. prendre position sur les instruments servant à garantir et à mettre en oeuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives à la procédure de qualification avec examen final. l.[^26]
 
 # Section 11 Dispositions finales
 
@@ -364,8 +364,8 @@ Elle est notamment chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 30 septembre 1999 concernant l’apprentissage et l’examen de fin d’apprentissage de projeteur en technique du bâtiment pour les domaines de spécialisation chauffage (64611), ventilation (64613) et installations sanitaires (64614)[^25];
-- b. le programme d’enseignement professionnel du 30 septembre 1999 pour les projeteurs en technique du bâtiment pour les domaines de spécialisation chauffage (64611), ventilation (64613) et installations sanitaires (64614)[^26].
+- a. le règlement du 30 septembre 1999 concernant l’apprentissage et l’examen de fin d’apprentissage de projeteur en technique du bâtiment pour les domaines de spécialisation chauffage (64611), ventilation (64613) et installations sanitaires (64614)[^27];
+- b. le programme d’enseignement professionnel du 30 septembre 1999 pour les projeteurs en technique du bâtiment pour les domaines de spécialisation chauffage (64611), ventilation (64613) et installations sanitaires (64614)[^28].
 
 <sup>2</sup> L’approbation du règlement du 22 août 2000 concernant les cours d’introduction pour les projeteurs en technique du bâtiment est révoquée pour les domaines de spécialisation chauffage (64611), ventilation (64613) et installations sanitaires (64614).
 
@@ -375,7 +375,7 @@ Sont abrogés:
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2015 l’examen de fin d’apprentissage de projeteur en technique du bâtiment verront leurs prestations appréciées selon l’ancien droit.
 
-###### Art. 26a[^27] Dispositions transitoires relatives à la modification du 28 mai 2018
+###### Art. 26a[^29] Dispositions transitoires relatives à la modification du 28 mai 2018
 
 <sup>1</sup> Les personnes qui ont commencé leur formation avant le 1<sup>er</sup> janvier 2019 et qui répètent l’examen de fin d’apprentissage jusqu’au 31 décembre 2024 peuvent, si elles en font la demande, voir leurs prestations appréciées selon l’ancien droit.
 
@@ -393,26 +393,28 @@ Sont abrogés:
 [^2]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
 [^3]: RS 412.10
 [^4]: RS 412.101
-[^5]: RS 822.115
-[^6]: Nouvelle teneur selon le ch. I 89 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^7]: Nouvelle teneur selon le ch. II 89 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^8]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
-[^9]: Le plan de formation du 28 mai 2018 est disponible sur le site internet du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^10]: RS 412.101.241
-[^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
-[^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
+[^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^6]: RS 822.115
+[^7]: Nouvelle teneur selon le ch. I 89 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^8]: Nouvelle teneur selon le ch. II 89 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
+[^11]: Le plan de formation du 28 mai 2018 est disponible sur le site internet du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^12]: RS 412.101.241
 [^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
-[^14]: Introduit par le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
+[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
 [^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
-[^16]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
+[^16]: Introduit par le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
 [^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
-[^18]: Abrogée par le ch. I de l’O du SEFRI du 28 mai 2018, avec effet au 1er janv. 2019 (RO 2018 2899).
-[^19]: RS 412.101.241
-[^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
-[^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
+[^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
+[^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
+[^20]: Abrogée par le ch. I de l’O du SEFRI du 28 mai 2018, avec effet au 1er janv. 2019 (RO 2018 2899).
+[^21]: RS 412.101.241
 [^22]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
-[^23]: RS 172.31
+[^23]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
 [^24]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
-[^25]: FF 1999 8593
-[^26]: FF 1999 8593
-[^27]: Introduit par le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
+[^25]: RS 172.31
+[^26]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
+[^27]: FF 1999 8593
+[^28]: FF 1999 8593
+[^29]: Introduit par le ch. I de l’O du SEFRI du 28 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2899).
