@@ -4,8 +4,8 @@ sr: "412.101.220.38"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/545"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> septembre 2018 sur la formation professionnelle initiale de technologue en textile avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/545/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-545-20190101-fr-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/545/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2018-545-20240401-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale de <br>technologue en textile <br>avec certificat fédéral de capacité (CFC)
 
-du 1<sup>er</sup> septembre 2018 (État le 1<sup>er</sup> janvier 2019)
+du 1<sup>er</sup> septembre 2018 (État le 1<sup>er</sup> avril 2024)
 
 | 26311 | Technologue en textile CFCTextiltechnologin EFZ/Textiltechnologe EFZTecnologa tessile AFC/Tecnologo tessile AFC |
 |---|---|
@@ -26,7 +26,7 @@ du 1<sup>er</sup> septembre 2018 (État le 1<sup>er</sup> janvier 2019)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI), en accord avec le Secrétariat d’État à l’économie (SECO),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2], <br>vu l’art. 4*a*, al. 1[^3], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
 arrête:
 
@@ -147,7 +147,7 @@ Les personnes en formation doivent obligatoirement acquérir les compétences op
 
 <sup>3</sup> Les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^5], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -155,7 +155,7 @@ Les personnes en formation doivent obligatoirement acquérir les compétences op
 
 ###### Art. 6 Parts assumées par les différents lieux de formation
 
-<sup>1</sup> La formation à la pratique professionnelle s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 3 ⅔ jours par semaine.
+La formation à la pratique professionnelle s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 3 ⅔ jours par semaine.
 
 ###### Art. 7 École professionnelle
 
@@ -175,7 +175,7 @@ Les personnes en formation doivent obligatoirement acquérir les compétences op
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école. Les cantons peuvent admettre des langues d’enseignement supplémentaires.
 
@@ -218,16 +218,17 @@ Les cours interentreprises comprennent:
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^5] de l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^7] de l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
 Le plan de formation:
 
-- a. contient le profil de qualification; celui-ci comprend:
-- 1. le profil de la profession,
-- 2. la vue d’ensemble des domaines de compétences opérationnelles et des compétences opérationnelles, et
-- 3. le niveau d’exigences de la profession;
+- a.
+  contient le profil de qualification; celui-ci comprend:
+  - 1. le profil de la profession,
+  - 2. la vue d’ensemble des domaines de compétences opérationnelles et des compétences opérationnelles, et
+  - 3. le niveau d’exigences de la profession;
 - b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement,
 - c. définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation.
 
@@ -295,11 +296,11 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 - a. conformément à la présente ordonnance;
 - b. dans une institution de formation accréditée par le canton, ou
-- a.
+- c.
   dans un autre cadre que celui d’une filière de formation réglementée et qui:
   - 1. a acquis l’expérience professionnelle nécessaire visée à l’art. 32 OFPr,
-  - 2. a effectué 3 ans au minimum de cette expérience dans le domaine d’activité des technologues en textile CFC, et
-  - 3. démontre qu’elle satisfait aux exigences des procédures de qualification.
+  - 1. a effectué 3 ans au minimum de cette expérience dans le domaine d’activité des technologues en textile CFC, et
+  - 1. démontre qu’elle satisfait aux exigences des procédures de qualification.
 
 ###### Art. 17 Objet
 
@@ -311,11 +312,12 @@ Les procédures de qualification visent à démontrer que les compétences opér
 
 La procédure de qualification avec examen final porte sur les compétences opérationnelles dans les domaines de qualification ci-après selon les modalités suivantes:
 
-- a. travail pratique sous la forme d’un travail pratique individuel (TPI) pour les orientations création et mécatronique d’une durée de 40 à 80 heures et d’un travail pratique prescrit (TPP) pour les orientations production, ennoblissement et production et technologie des câbles d’une durée de 15 heures; les règles suivantes sont applicables:
-- 1. ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
-- 2. la personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation,
-- 3. le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides,
-- 4. le TPI porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes:
+- a.
+  travail pratique sous la forme d’un travail pratique individuel (TPI) pour les orientations création et mécatronique d’une durée de 40 à 80 heures et d’un travail pratique prescrit (TPP) pour les orientations production, ennoblissement et production et technologie des câbles d’une durée de 15 heures; les règles suivantes sont applicables:
+  - 1. ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
+  - 2. la personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation,
+  - 3. le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides,
+  - 4. le TPI porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes:
 
 | Point d’appré-ciation | Domaine de compétences opérationnelles | Pondération |
 |---|---|---|
@@ -332,9 +334,10 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 2 | Domaine de compétences opérationnelles spécifique à l’orientation | 60 % |
 | 3 | Entretien professionnel | 20 % |
 
-- b. connaissances professionnelles d’une durée de 3 heures; les règles suivantes s’appliquent:
-- 1. ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
-- 2. le domaine de qualification fait l’objet d’un examen écrit et porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations et des durées suivantes:
+- b.
+  connaissances professionnelles d’une durée de 3 heures; les règles suivantes s’appliquent:
+  - 1. ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
+  - 2. le domaine de qualification fait l’objet d’un examen écrit et porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations et des durées suivantes:
 
 | Point d’appré-ciation | Domaine de compétences opérationnelles | Durée d’examen | Pondération |  |
 |---|---|---|---|---|
@@ -342,7 +345,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1 | Planification et préparation des travaux liés aux processus de production textile Analyse et contrôle des matières liées aux processus de production textile Mise en œuvre des processus de production textile | 60 min |  | 30 % |
 | 2 | Domaine de compétences opérationnelles spécifique à l’orientation | 120 min |  | 70 % |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -446,18 +449,21 @@ Elle est chargée des tâches suivantes:
 
 ###### Art. 24 Organe responsable et organisation des cours interentreprises
 
-- [tab] <sup>1</sup> L’organe responsable des cours interentreprises est Swiss Textiles.
-- [tab] <sup>2</sup> Les cantons peuvent, en concertation avec les organisations du monde du travail compétentes, confier l’organisation des cours interentreprises à une autre institution, notamment si la qualité ou l’organisation de ces cours ne peuvent plus être assurées.
-- [tab] <sup>3</sup> Ils déterminent l’organisation et le déroulement des cours interentreprises avec l’organe responsable.
-- [tab] <sup>4</sup> Les autorités cantonales compétentes ont accès aux cours en tout temps.
+<sup>1</sup> L’organe responsable des cours interentreprises est Swiss Textiles.
+
+<sup>2</sup> Les cantons peuvent, en concertation avec les organisations du monde du travail compétentes, confier l’organisation des cours interentreprises à une autre institution, notamment si la qualité ou l’organisation de ces cours ne peuvent plus être assurées.
+
+<sup>3</sup> Ils déterminent l’organisation et le déroulement des cours interentreprises avec l’organe responsable.
+
+<sup>4</sup> Les autorités cantonales compétentes ont accès aux cours en tout temps.
 
 # Section 11 Dispositions finales
 
 ###### Art. 25 Abrogation d’autres actes
 
-<sup>1</sup> L’ordonnance du SEFRI du 6 décembre 2006 sur la formation professionnelle initiale de technologue en textile avec certificat fédéral de capacité (CFC)[^7] est abrogée.
+<sup>1</sup> L’ordonnance du SEFRI du 6 décembre 2006 sur la formation professionnelle initiale de technologue en textile avec certificat fédéral de capacité (CFC)[^9] est abrogée.
 
-<sup>2</sup> Le règlement de l’Office fédéral de la formation professionnelle et de la technologie du 19 mai 1999 sur l’organisation des cours professionnels intercantonaux pour les apprentis de l’industrie textile et de l’habillement en Suisse alémanique[^8] est abrogé.
+<sup>2</sup> Le règlement de l’Office fédéral de la formation professionnelle et de la technologie du 19 mai 1999 sur l’organisation des cours professionnels intercantonaux pour les apprentis de l’industrie textile et de l’habillement en Suisse alémanique[^10] est abrogé.
 
 ###### Art. 26 Dispositions transitoires et première application de dispositions particulières
 
@@ -473,9 +479,11 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2019.
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: Le plan de formation du 1er septembre 2018 est disponible sur le site internet du SEFRI via la liste des professions accessible à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^4]: RS 822.115
+[^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^6]: RS 412.101.241
-[^7]: [RO 2007 273, 2017 7331 I 27 et II 27]
-[^8]: BBL 2000 196 (n’existe qu’en allemand sous le titre: Reglement über die Durchführung interkantonaler Fachkurse für Lehrtöchter und Lehrlinge in der Textil- und Bekleidungsindustrie der deutschsprachigen Schweiz).
+[^7]: Le plan de formation du 1er septembre 2018 est disponible sur le site internet du SEFRI via la liste des professions accessible à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^8]: RS 412.101.241
+[^9]: [RO 2007 273, 2017 7331 I 27 et II 27]
+[^10]: BBL 2000 196 (n’existe qu’en allemand sous le titre: Reglement über die Durchführung interkantonaler Fachkurse für Lehrtöchter und Lehrlinge in der Textil- und Bekleidungsindustrie der deutschsprachigen Schweiz).
