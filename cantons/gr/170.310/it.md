@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "it"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227428/it"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/242120/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sull'organizzazione del Governo e
 dell'Amministrazione (OOGA)
-del 24 ottobre 2006 (stato 1 gennaio 2023)
+del 24 ottobre 2006 (stato 1 aprile 2024)
 
 emanata dal Governo il 24 ottobre 2006
 visti l'art. 49 della Costituzione cantonale 1) e l'art. 24 della legge sull'organizzazione
@@ -52,11 +52,11 @@ CSC 170.300
 1
 
 170.310
+2
+
 Le proposte e i rapporti voluminosi o di grande portata, specialmente i disegni di
 messaggi a destinazione del Gran Consiglio e i disegni di ordinanze governative, devono essere inoltrati almeno una settimana prima della seduta in singoli esemplari ai
 consiglieri di Stato e al cancelliere.
-2
-
 Art. 4
 Ordine del giorno
 1
@@ -94,13 +94,17 @@ Compilazione e firma
 I decreti vengono compilati dalla Cancelleria dello Stato.
 2
 La compilazione dei decreti destinata al protocollo, una volta munita di timbro,
-viene firmata di proprio pugno dal presidente del Governo e dal cancelliere.
+viene firmata di proprio pugno o con una firma elettronica qualificata conformemente alla legge sulla firma elettronica (FiEle) 3) dal presidente del Governo e dal cancelliere. *
 3
-Per la riproduzione elettronica o meccanica della compilazione, la firma può essere
-apposta con un modello elettronico o un timbro fac-simile, se non è imperativamente
-prescritta la firma autografa.
+Per la riproduzione elettronica o meccanica della compilazione dei decreti, la firma
+può essere apposta con un timbro facsimile, se non è imperativamente prescritta la
+firma autografa. *
+
+3)
 
 2
+
+RS 943.03
 
 170.310
 2. Amministrazione cantonale
@@ -143,7 +147,7 @@ un Dipartimento.
 2
 Per determinati settori specifici essi possono stabilire ulteriori diritti di firma.
 3
-In caso di impedimento del direttore, le decisioni e le decisioni su ricorso del Di partimento vengono firmate dal consigliere di Stato supplente o, se anch'esso è impedito, da un altro consigliere di Stato.
+In caso di impedimento del direttore, le decisioni e le decisioni su ricorso del Dipartimento vengono firmate dal consigliere di Stato supplente o, se anch'esso è impedito, da un altro consigliere di Stato.
 Art. 13
 2. Negli uffici
 1
@@ -155,29 +159,34 @@ Art. 14
 3. Forma di delega della firma, presa in visione pubblica
 1
 La delega del diritto di firma deve avvenire sotto forma di una descrizione generale.
+
 3
 
 170.310
-Su richiesta, agli esterni deve essere consentita la presa in visione dei documenti
-relativi alla delega di firma.
 2
 
+Su richiesta, agli esterni deve essere consentita la presa in visione dei documenti
+relativi alla delega di firma.
 Art. 15
 
 Forme di firma
 1. Decisioni singole e decisioni su ricorso
 1
-Decisioni singole e decisioni su ricorso devono di regola recare una firma autografa.
+Decisioni singole e decisioni su ricorso devono di regola essere firmate di proprio
+pugno o con una firma elettronica qualificata conformemente alla FiEle4). *
 2
-In casi particolari, segnatamente in caso di urgenza o se decisioni singole vengono
-emanate in gran numero, la firma può essere apposta con timbro fac-simile o con
-modello elettronico.
+La firma può venire apposta con un timbro facsimile: *
+a) * in casi particolari, segnatamente in caso di urgenza o se decisioni singole vengono emanate in gran numero;
+b) * in caso di decisioni di prima istanza che accolgono integralmente la richiesta
+delle parti e non ledono diritti di terzi.
 Art. 16
 2. Decisioni collettive
 1
-Decisioni che vengono emanate in gran numero in via elettronica o meccanica,
-possono essere firmate con un timbro fac-simile o con un modello elettronico oppure
-non recare alcuna firma.
+Decisioni che vengono emanate in gran numero in via elettronica o meccanica possono essere firmate con un timbro facsimile o non recare alcuna firma. *
+Art. 16a *
+Scambi interni all'Amministrazione
+1
+Nei casi in cui è richiesta una firma autografa negli scambi interni all'Amministrazione può essere utilizzata anche una firma elettronica qualificata conformemente alla FiEle5).
 
 3. Disposizioni finali
 Art. 17
@@ -186,32 +195,42 @@ Abrogazione del diritto previgente
 I seguenti atti normativi vengono abrogati:
 a)
 Decreto concernente l'assegnazione dei settori specifici ai dipartimenti del 15
-dicembre 19861);
+dicembre 19866);
 b)
-Ordinanza sul diritto di firma per decisioni e decisioni su gravame nei Diparti menti e negli uffici del 31 gennaio 19952).
+Ordinanza sul diritto di firma per decisioni e decisioni su gravame nei Dipartimenti e negli uffici del 31 gennaio 19957).
 Art. 18
 Modifica del diritto previgente
 1
-Le modifiche delle ordinanze sono disciplinate nell'appendice 2 3).
+Le modifiche delle ordinanze sono disciplinate nell'appendice 28).
+
+4)
+5)
+6)
+7)
+8)
+
+4
+
+RS 943.03
+RS 943.03
+AGS 1986, 1740 e modifiche secondo indice AGS; CSC 170.325
+AGS 1995, 3274; CSC 170.600
+Non pubblicata nel CSC; AGS 2006, FUC 4280
+
+170.310
 Art. 19
 Entrata in vigore
 1
 La presente ordinanza entra in vigore insieme alla legge sull'organizzazione del
-Governo e dell'Amministrazione4)5).
+Governo e dell'Amministrazione9)10).
 
-1)
-2)
-3)
-4)
-5)
+9)
+10)
 
-4
-
-AGS 1986, 1740 e modifiche secondo indice AGS; CSC 170.325
-AGS 1995, 3274; CSC 170.600
-Non pubblicata nel CSC; AGS 2006, FUC 4280
 CSC 170.300
 1° gennaio 2007
+
+5
 
 170.310
 
@@ -226,6 +245,16 @@ Decisione
 20.01.2020
 21.12.2021
 22.11.2022
+05.03.2024
+05.03.2024
+05.03.2024
+05.03.2024
+05.03.2024
+05.03.2024
+05.03.2024
+05.03.2024
+
+6
 
 Entrata in vigore
 01.01.2007
@@ -237,6 +266,14 @@ Entrata in vigore
 01.04.2020
 01.01.2022
 01.01.2023
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
 
 Elemento
 atto normativo
@@ -248,6 +285,14 @@ Art. 9 cpv. 1, e)
 Allegato 1
 Allegato 1
 Art. 1a
+Art. 8 cpv. 2
+Art. 8 cpv. 3
+Art. 15 cpv. 1
+Art. 15 cpv. 2
+Art. 15 cpv. 2, a)
+Art. 15 cpv. 2, b)
+Art. 16 cpv. 1
+Art. 16a
 
 Cambiamento
 prima versione
@@ -259,6 +304,14 @@ modifica
 contenuto modificato
 contenuto modificato
 introduzione
+modifica
+modifica
+modifica
+modifica
+introduzione
+introduzione
+modifica
+introduzione
 
 Rimando AGS
 2015-021
@@ -269,8 +322,14 @@ Rimando AGS
 2020-001
 2021-048
 2022-039
-
-5
+2024-008
+2024-008
+2024-008
+2024-008
+2024-008
+2024-008
+2024-008
+2024-008
 
 170.310
 
@@ -278,20 +337,34 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 1a
+Art. 8 cpv. 2
+Art. 8 cpv. 3
 Art. 9 cpv. 1, e)
+Art. 15 cpv. 1
+Art. 15 cpv. 2
+Art. 15 cpv. 2, a)
+Art. 15 cpv. 2, b)
+Art. 16 cpv. 1
+Art. 16a
 Allegato 1
 Allegato 1
 Allegato 1
 Allegato 1
 Allegato 1
 Allegato 1
-
-6
 
 Decisione
 24.10.2006
 22.11.2022
+05.03.2024
+05.03.2024
 20.01.2020
+05.03.2024
+05.03.2024
+05.03.2024
+05.03.2024
+05.03.2024
+05.03.2024
 30.06.2015
 26.09.2017
 27.02.2018
@@ -302,7 +375,15 @@ Decisione
 Entrata in vigore
 01.01.2007
 01.01.2023
+01.04.2024
+01.04.2024
 01.04.2020
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
 01.01.2016
 01.01.2018
 01.03.2018
@@ -314,6 +395,14 @@ Cambiamento
 prima versione
 introduzione
 modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+introduzione
+modifica
+introduzione
 contenuto modificato
 contenuto modificato
 contenuto modificato
@@ -323,13 +412,23 @@ contenuto modificato
 
 Rimando AGS
 2022-039
+2024-008
+2024-008
 2020-001
+2024-008
+2024-008
+2024-008
+2024-008
+2024-008
+2024-008
 2015-021
 2017-035
 2018-004
 2019-021
 2020-001
 2021-048
+
+7
 
 170.310-A1
 
@@ -719,7 +818,7 @@ PROTEZIONE DELL'AMBIENTE
 
 Il Dipartimento dell'educazione, cultura e protezione dell'ambiente si articola come
 segue:
-a) Servizi dipartimentali (incl. Ufficio di coordinamento per le pari opportunità)
+a) Segretariato del Dipartimento (incl. Ufficio di coordinamento per le pari opportunità)
 b) Ufficio per la scuola popolare e lo sport
 c) Ufficio della formazione medio-superiore
 d) Ufficio della formazione professionale

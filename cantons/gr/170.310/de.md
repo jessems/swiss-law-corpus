@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227428/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/242120/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Regierungs- und Verwaltungsorganisationsverordnung
 (RVOV)
-Vom 24. Oktober 2006 (Stand 1. Januar 2023)
+Vom 24. Oktober 2006 (Stand 1. April 2024)
 
 Gestützt auf Art. 49 der Kantonsverfassung1) und Art. 24 des Regierungs- und Verwaltungsorganisationsgesetzes2)
 von der Regierung erlassen am 24. Oktober 2006
@@ -91,17 +91,17 @@ Art. 8
 Ausfertigung und Unterzeichnung
 1
 Die Beschlüsse werden von der Standeskanzlei ausgefertigt.
-2
-Die für das Protokoll bestimmte Beschlussausfertigung wird gestempelt und von
-der Regierungspräsidentin oder vom Regierungspräsidenten und von der Kanzleidirektorin oder dem Kanzleidirektor handschriftlich unterzeichnet.
+
 2
 
 170.310
-Für die elektronische oder mechanische Wiedergabe der Beschlussausfertigung
-kann die Unterzeichnung mit elektronischer Vorlage oder mittels Faksimile-Stempel
-erfolgen, sofern die handschriftliche Unterzeichnung nicht zwingend vorgeschrieben
-ist.
+2
+
+Die für das Protokoll bestimmte Beschlussausfertigung wird gestempelt und von
+der Regierungspräsidentin oder vom Regierungspräsidenten und von der Kanzleidirektorin oder dem Kanzleidirektor handschriftlich oder mit einer qualifizierten elektronischen Signatur gemäss dem Bundesgesetz über die elektronische Signatur (ZertES)3) unterzeichnet. *
 3
+Für die elektronische oder mechanische Wiedergabe der Beschlussausfertigung
+kann die Unterzeichnung mittels Faksimile-Stempel erfolgen, sofern die handschriftliche Unterzeichnung nicht zwingend vorgeschrieben ist. *
 
 2. Kantonale Verwaltung
 Art. 9
@@ -138,13 +138,18 @@ Unterschriftsberechtigung
 Die Departementsvorsteherinnen oder Departementsvorsteher sind für den Aufgabenbereich eines Departementes zeichnungsberechtigt.
 2
 Sie können für bestimmte Sachbereiche weitere Unterschriftsberechtigungen festlegen.
-3
-Verfügungen und Beschwerdeentscheide des Departementes unterzeichnet im Verhinderungsfalle der Vorsteherin oder des Vorstehers das stellvertretende Regierungsmitglied oder, wenn dieses ebenfalls verhindert ist, ein anderes Mitglied der
-Regierung.
+
+3)
+
+SR 943.03
 
 3
 
 170.310
+3
+
+Verfügungen und Beschwerdeentscheide des Departementes unterzeichnet im Verhinderungsfalle der Vorsteherin oder des Vorstehers das stellvertretende Regierungsmitglied oder, wenn dieses ebenfalls verhindert ist, ein anderes Mitglied der
+Regierung.
 Art. 13
 2. In den Ämtern
 1
@@ -163,15 +168,31 @@ Art. 15
 Unterzeichnungsformen
 1. Einzelverfügungen und Beschwerdeentscheide
 1
-Einzelverfügungen und Beschwerdeentscheide sind in der Regel eigenhändig zu
-unterzeichnen.
+Einzelverfügungen und Beschwerdeentscheide sind in der Regel handschriftlich
+oder mit einer qualifizierten elektronischen Signatur gemäss ZertES 4) zu unterzeichnen. *
 2
-In besonderen Fällen, namentlich bei zeitlicher Dringlichkeit oder wenn Einzelverfügungen in grösserer Zahl erlassen werden, kann die Unterzeichnung mit Faksimile-Stempel oder elektronischer Vorlage erfolgen.
+Die Unterzeichnung kann mit Faksimile-Stempel erfolgen: *
+a) * in besonderen Fällen, namentlich bei zeitlicher Dringlichkeit oder wenn Einzelverfügungen in grösserer Zahl erlassen werden;
+b) * bei erstinstanzlichen Entscheiden, die dem Antrag der Parteien vollumfänglich
+entsprechen und nicht in die Rechte Dritter eingreifen.
 Art. 16
 2. Massenverfügungen
 1
-Verfügungen, die in grosser Zahl auf elektronischem oder mechanischem Weg erlassen werden, können mit Faksimile-Stempel oder mit elektronischer Vorlage unterzeichnet werden oder keine Unterschrift tragen.
+Verfügungen, die in grosser Zahl auf elektronischem oder mechanischem Weg erlassen werden, können mit Faksimile-Stempel unterzeichnet werden oder keine Unterschrift tragen. *
+Art. 16a *
+Verwaltungsinterner Verkehr
+1
+Wo im verwaltungsinternen Verkehr eine handschriftliche Unterzeichnung gefordert wird, kann auch eine qualifizierte, elektronische Signatur gemäss ZertES 5) verwendet werden.
 
+4)
+5)
+
+4
+
+SR 943.03
+SR 943.03
+
+170.310
 3. Schlussbestimmungen
 Art. 17
 Aufhebung bisherigen Rechts
@@ -179,35 +200,30 @@ Aufhebung bisherigen Rechts
 Die nachfolgenden Erlasse werden aufgehoben:
 a)
 Beschluss betreffend Zuweisung von Sachgebieten an die Departemente vom
-15. Dezember 19861).
+15. Dezember 19866).
 b)
 Verordnung über die Unterschriftsberechtigung für Verfügungen und Beschwerdeentscheide in den Departementen und Ämtern vom 31. Januar
-19952).
+19957).
 Art. 18
 Änderung bisherigen Rechts
 1
-Die Änderung von Verordnungen wird in Anhang 23) geregelt.
-1)
-2)
-3)
-
-4
-
-AGS 1986, 1740 und Änderungen gemäss Register AGS; BR 170.325
-AGS 1995, 3274; BR 170.600
-Im BR nicht publiziert; AGS 2006, KA 4280
-
-170.310
+Die Änderung von Verordnungen wird in Anhang 28) geregelt.
 Art. 19
 Inkrafttreten
 1
-Diese Verordnung tritt zusammen mit dem Regierungs- und Verwaltungsorganisationsgesetz3) in Kraft4).
+Diese Verordnung tritt zusammen mit dem Regierungs- und Verwaltungsorganisationsgesetz9) in Kraft10).
 
-3)
-4)
+6)
 
+AGS 1986, 1740 und Änderungen gemäss Register AGS; BR 170.325
+AGS 1995, 3274; BR 170.600
+8)
+Im BR nicht publiziert; AGS 2006, KA 4280
+9)
 BR 170.300
+10)
 1. Januar 2007
+7)
 
 5
 
@@ -224,6 +240,14 @@ Beschluss
 20.01.2020
 21.12.2021
 22.11.2022
+05.03.2024
+05.03.2024
+05.03.2024
+05.03.2024
+05.03.2024
+05.03.2024
+05.03.2024
+05.03.2024
 
 6
 
@@ -237,6 +261,14 @@ Inkrafttreten
 01.04.2020
 01.01.2022
 01.01.2023
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
 
 Element
 Erlass
@@ -248,6 +280,14 @@ Art. 9 Abs. 1, e)
 Anhang 1
 Anhang 1
 Art. 1a
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 2, a)
+Art. 15 Abs. 2, b)
+Art. 16 Abs. 1
+Art. 16a
 
 Änderung
 Erstfassung
@@ -258,6 +298,14 @@ Inhalt geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 
 AGS Fundstelle
@@ -269,6 +317,14 @@ AGS Fundstelle
 2020-001
 2021-048
 2022-039
+2024-008
+2024-008
+2024-008
+2024-008
+2024-008
+2024-008
+2024-008
+2024-008
 
 170.310
 
@@ -276,7 +332,15 @@ AGS Fundstelle
 Element
 Erlass
 Art. 1a
+Art. 8 Abs. 2
+Art. 8 Abs. 3
 Art. 9 Abs. 1, e)
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 2, a)
+Art. 15 Abs. 2, b)
+Art. 16 Abs. 1
+Art. 16a
 Anhang 1
 Anhang 1
 Anhang 1
@@ -287,7 +351,15 @@ Anhang 1
 Beschluss
 24.10.2006
 22.11.2022
+05.03.2024
+05.03.2024
 20.01.2020
+05.03.2024
+05.03.2024
+05.03.2024
+05.03.2024
+05.03.2024
+05.03.2024
 30.06.2015
 26.09.2017
 27.02.2018
@@ -298,7 +370,15 @@ Beschluss
 Inkrafttreten
 01.01.2007
 01.01.2023
+01.04.2024
+01.04.2024
 01.04.2020
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
 01.01.2016
 01.01.2018
 01.03.2018
@@ -310,6 +390,14 @@ Inkrafttreten
 Erstfassung
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -319,7 +407,15 @@ Inhalt geändert
 
 AGS Fundstelle
 2022-039
+2024-008
+2024-008
 2020-001
+2024-008
+2024-008
+2024-008
+2024-008
+2024-008
+2024-008
 2015-021
 2017-035
 2018-004
@@ -710,7 +806,7 @@ b) Gebäudeversicherungsanstalt
 ERZIEHUNGS-, KULTUR- UND UMWELTSCHUTZDEPARTEMENT
 
 Das Erziehungs-, Kultur- und Umweltschutzdepartement gliedert sich wie folgt:
-a) Departementsdienste (inkl. Stabsstelle für Chancengleichheit von Frau und
+a) Departementssekretariat (inkl. Stabsstelle für Chancengleichheit von Frau und
 Mann)
 b) Amt für Volksschule und Sport
 c) Amt für Höhere Bildung
