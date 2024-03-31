@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "641.2"
 title: "Gesetz über das Halten von Hunden"
 lang: "de"
-version: "2023-05-01"
-source: "https://www.lexfind.ch/tolv/237328/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/238818/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17744"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 641.2
 
 Gesetz über das Halten von Hunden (HundeG)
-vom 5. Dezember 1983 (Stand 1. Mai 2023)
+vom 5. Dezember 1983 (Stand 1. April 2024)
 
 § 1
 Grundsätze
@@ -24,9 +24,8 @@ Haftpflichtversicherung
 1 Wer einen Hund hält, muss eine Haftpflichtversicherung mit einer Deckungssumme von mindestens drei Millionen Franken abgeschlossen haben.
 § 1b *
 Hundeerziehungskurs
-1 Wer einen Hund mit einem Erwachsenengewicht von mindestens 15 Kilogramm
-hält, muss innerhalb eines Jahres nach Anschaffung des Tieres einen Kurs über eine
-anerkannte praktische Hundeerziehung besuchen.
+1 Wer einen Hund hält, muss innerhalb eines Jahres nach Anschaffung des Tieres
+einen Kurs über eine anerkannte praktische Hundeerziehung besuchen. *
 2 Der Regierungsrat regelt die Anerkennung.
 
 1. Hundehaltung
@@ -344,6 +343,7 @@ Element
 Erlass
 § 1a
 § 1b
+§ 1b Abs. 1
 § 2 Abs. 2
 § 3 Abs. 2bis
 § 3a
@@ -369,6 +369,7 @@ Beschluss
 05.12.1983
 12.09.2007
 12.09.2007
+06.12.2023
 12.09.2007
 23.11.2022
 12.09.2007
@@ -394,6 +395,7 @@ Inkrafttreten
 01.01.1985
 01.01.2008
 01.01.2008
+01.04.2024
 01.01.2008
 01.05.2023
 01.01.2008
@@ -419,6 +421,7 @@ Inkrafttreten
 Erstfassung
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -444,6 +447,7 @@ Amtsblatt
 ABl. 51/1983
 ABl. 38/2007
 ABl. 38/2007
+ABl. 50/2023
 ABl. 38/2007
 ABl. 48/2022
 ABl. 38/2007
