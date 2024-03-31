@@ -3,18 +3,18 @@ jurisdiction: "BS"
 number: "772.830"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend Wasser"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/223006/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/240492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3722"
 format: "pdf"
 ---
 
 772.830
 
-Wasser: Gebührentarif
+Energie- und Wasserversorgung
 
 Gebührentarif der IWB Industrielle Werke Basel betreffend Wasser
-Vom 9. Februar 2018 (Stand 1. Januar 2020)
+Vom 9. Februar 2018 (Stand 1. April 2024)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h, § 23 Abs. 1 lit. b und § 23 Abs. 1 lit. c des Gesetzes über die Indus triellen Werke Basel (IWB-Gesetz) vom 11. Februar 2009 1),
 beschliesst:
@@ -32,7 +32,7 @@ Grundpreis, der anhand des Spitzendurchflusses auf der Anschlussleitung zum einz
 bestimmt wird.
 3
 Einheitspreis
-Der Einheitspreis beträgt Fr. 1.43/m³. 2)
+Der Einheitspreis beträgt Fr. 1.58/m³. *
 4
 Grundpreis
 1
@@ -112,46 +112,44 @@ Die Ablesung erfolgt in der Regel jährlich, mit viermonatlichen Akontozahlungen
 ungefähr einem Drittel der Jahresrechnung entsprechen.
 b)
 Die Abrechnung gewerblicher und industrieller Bezüger kann monatlich erfolgen.
+§ 2
+
+Sondertarife
+
+1
+
+Anwendung
 
 1)
-2)
 
 SG 772.300.
-Fassung vom 25. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019. Übergangsbestimmung siehe Anhang)
 
 1
 
 772.830
 
-Wasser: Gebührentarif
+Energie- und Wasserversorgung
 
-§ 2
-
-Sondertarife
-
-Anwendung
 Diese Tarife gelten für die Benützerinnen und Benützer der Wasserversorgung, die Wasser für beson dere Zwecke einsetzen.
 2
 Temporäre Wasserabgabe
-a) 3)
+a) *
 Einheitspreis
-Fr. 1.43/m³
+Fr. 1.58/m³
 b)
 Grundpreis: Zählerpreis
 Fr 1.25/Zähler/Tag
 c)
 Fixkostenanteil (pro Ausleihung oder Jahr)
-Fr. 150.1
+Fr. 150.3
 
 Wasserabgabe für Kleingärten
-a) 4)
+a) *
 Einheitspreis
 b)
 Grundpreis
 
-3
-
-Fr. 1.43/m³
+Fr. 1.58/m³
 Fr. 150.-/Jahr
 
 (Die Entleerung der Leitung zum Schutz des Zählers vor dem Einfrieren hat die Benützerin oder der
@@ -164,47 +162,45 @@ wird nicht verrechnet.)
 Fr. -.b)
 Grundpreis (Nach Anschlussleistung der Anlage)
 Fr. 65.-/(m³/h)/Jahr
+5
+
 Klima- und Kühlanlagen
-a) 5)
+a) *
 Einheitspreis
 b)
 Grundpreis
 
-5
-
-Fr. 1.43/m³
+Fr. 1.58/m³
 Fr. 60.-/(m³/h)/Jahr
 
 Grundpreis nach Anschlussleistung der Anlage, Minimalpreis Fr. 600.- pro Anlage
 6
 Rohwasserabgabe
-a) 6)
+a) *
 Einheitspreis
-Fr. 0.59/m³
+Fr. 0.65/m³
 b)
 Grundpreis
 gemäss § 1 Abs. 4
 § 3
+1
+
+2
 
 Sondertarif Brauchwasser
 
 Tarif
-
-1
-
 Sockeltarif für den Mindestbezug von 50'000 m³
 
 Einheitspreis: ab 50'000 bis 100'000 m³
 
 Grundpreis
 
-Fr. 50'000 / Jahr 7)
+Fr. 57'000 / Jahr *
 
-Fr. 1.03/m³ 8)
+Fr. 1.14/m³ *
 
 gemäss § 1 Abs. 4
-
-2
 
 Bedingungen für die Brauchwasser-Lieferung:
 a)
@@ -226,33 +222,18 @@ Spezialverträge
 
 Bei einem Trinkwasserbezug von mehr als 120'000 m³ pro Jahr kann der Wasserpreis durch einen
 Spezialvertrag festgelegt werden.
-1
-
-3)
-4)
-5)
-6)
-7)
-8)
-
-Fassung vom 25. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019. Übergangsbestimmung siehe Anhang)
-Fassung vom 25. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019. Übergangsbestimmung siehe Anhang)
-Fassung vom 25. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019. Übergangsbestimmung siehe Anhang)
-Fassung vom 25. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019. Übergangsbestimmung siehe Anhang)
-Fassung vom 25. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019. Übergangsbestimmung siehe Anhang)
-Fassung vom 25. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019. Übergangsbestimmung siehe Anhang)
-
 2
-
-Wasser: Gebührentarif
-
-772.830
-
 Bei einem reinen Brauchwasserbezug von mehr als 100'000 m³ pro Jahr kann der Wasserpreis durch
 einen Spezialvertrag festgelegt werden.
+1
+
 2
 
+Energie- und Wasserversorgung
+
 § 5
+
+772.830
 
 Spezielle Bestimmungen
 
@@ -289,7 +270,7 @@ c)
 Auf allen Wasserpreisen wird die Mehrwertsteuer erhoben.
 d)
 Es wird zusätzlich eine Konzessionsgebühr gemäss § 30 Abs. 3 IWB-Gesetz erhoben.
-e) 9)
+e) *
 Es wird zusätzlich ein Zuschlag für die Aufwendungen der öffentlichen Brunnen gemäss
 § 60 Abs. 4 Ausführungsbestimmungen von IWB Industrielle Werke Basel betreffend die
 Abgabe von Trinkwasser vom 28. November 2011 in Höhe von Fr. 0.08/m³ erhoben.
@@ -298,18 +279,334 @@ Abgabe von Trinkwasser vom 28. November 2011 in Höhe von Fr. 0.08/m³ erhoben.
 
 Übergangsbestimmung
 
-Die Verrechnung von Bezügen, die vor und nach Inkrafttreten 10) dieses Gebührentarifs getätigt wurden, beruht auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode.
+Die Verrechnung von Bezügen, die vor und nach Inkrafttreten 2) dieses Gebührentarifs getätigt wurden, beruht auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode.
 Die Aufteilung erfolgt in einen Anteil vor dem 1. März 2018, der zu den damals gültigen Tarifen in
 Rechnung gestellt wird, und in einen Anteil nach dem 1. März 2018, welcher nach diesem Gebührentarif in Rechnung gestellt wird.
 1
 
-9)
-10)
+2)
 
-Eingefügt am 25. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019. Übergangsbestimmung siehe Anhang)
 Redaktionell berichtigt.
 
 3
+
+772.830
+
+Energie- und Wasserversorgung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+09.02.2018 01.03.2018
+
+Erlass
+
+Erstfassung
+
+KB 03.03.2018
+
+25.10.2019 01.01.2020
+
+§ 1 Abs. 3
+
+geändert
+
+KB 07.12.2019
+
+25.10.2019 01.01.2020
+
+§ 2 Abs. 2, lit. a)
+
+geändert
+
+KB 07.12.2019
+
+25.10.2019 01.01.2020
+
+§ 2 Abs. 3, lit. a)
+
+geändert
+
+KB 07.12.2019
+
+25.10.2019 01.01.2020
+
+§ 2 Abs. 5, lit. a)
+
+geändert
+
+KB 07.12.2019
+
+25.10.2019 01.01.2020
+
+§ 2 Abs. 6, lit. a)
+
+geändert
+
+KB 07.12.2019
+
+25.10.2019 01.01.2020
+
+§ 3 Abs. 1, Tabelle, "Fr. 57'000 / Jahr"
+
+eingefügt
+
+KB 07.12.2019
+
+25.10.2019 01.01.2020
+
+§ 3 Abs. 1, Tabelle, "Fr. 57'000 / Jahr" / "Einheitspreis: ab 50'000 bis
+
+geändert
+
+KB 07.12.2019
+
+100'000 m³"
+25.10.2019 01.01.2020
+
+§ 6 Abs. 1, lit. e)
+
+eingefügt
+
+KB 07.12.2019
+
+25.10.2019 01.01.2020
+
+Anhang 01
+
+eingefügt
+
+KB 07.12.2019
+
+29.06.2023 01.04.2024
+
+§ 1 Abs. 3
+
+geändert
+
+KB 23.03.2024
+
+29.06.2023 01.04.2024
+
+§ 2 Abs. 2, lit. a)
+
+geändert
+
+KB 23.03.2024
+
+29.06.2023 01.04.2024
+
+§ 2 Abs. 3, lit. a)
+
+geändert
+
+KB 23.03.2024
+
+29.06.2023 01.04.2024
+
+§ 2 Abs. 5, lit. a)
+
+geändert
+
+KB 23.03.2024
+
+29.06.2023 01.04.2024
+
+§ 2 Abs. 6, lit. a)
+
+geändert
+
+KB 23.03.2024
+
+29.06.2023 01.04.2024
+
+§ 3 Abs. 1, Tabelle, "Fr. 57'000 / Jahr"
+
+umbenannt
+
+KB 23.03.2024
+
+29.06.2023 01.04.2024
+
+§ 3 Abs. 1, Tabelle, "Fr. 57'000 / Jahr" / "Einheitspreis: ab 50'000 bis
+
+geändert
+
+KB 23.03.2024
+
+100'000 m³"
+29.06.2023 01.04.2024
+
+Anhang 01
+
+Inhalt geändert KB 23.03.2024
+
+4
+
+772.830
+
+Energie- und Wasserversorgung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten Änderung
+
+Fundstelle
+
+Erlass
+
+09.02.2018 01.03.2018
+
+Erstfassung
+
+KB 03.03.2018
+
+§ 1 Abs. 3
+
+25.10.2019 01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 1 Abs. 3
+
+29.06.2023 01.04.2024
+
+geändert
+
+KB 23.03.2024
+
+§ 2 Abs. 2, lit. a)
+
+25.10.2019 01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 2 Abs. 2, lit. a)
+
+29.06.2023 01.04.2024
+
+geändert
+
+KB 23.03.2024
+
+§ 2 Abs. 3, lit. a)
+
+25.10.2019 01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 2 Abs. 3, lit. a)
+
+29.06.2023 01.04.2024
+
+geändert
+
+KB 23.03.2024
+
+§ 2 Abs. 5, lit. a)
+
+25.10.2019 01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 2 Abs. 5, lit. a)
+
+29.06.2023 01.04.2024
+
+geändert
+
+KB 23.03.2024
+
+§ 2 Abs. 6, lit. a)
+
+25.10.2019 01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 2 Abs. 6, lit. a)
+
+29.06.2023 01.04.2024
+
+geändert
+
+KB 23.03.2024
+
+§ 3 Abs. 1, Tabelle, "Fr. 57'000 / Jahr"
+
+25.10.2019 01.01.2020
+
+eingefügt
+
+KB 07.12.2019
+
+§ 3 Abs. 1, Tabelle, "Fr. 57'000 / Jahr"
+
+29.06.2023 01.04.2024
+
+umbenannt
+
+KB 23.03.2024
+
+§ 3 Abs. 1, Tabelle, "Fr. 57'000 / Jahr" / "Einheitspreis: ab 50'000 bis
+
+25.10.2019 01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+29.06.2023 01.04.2024
+
+geändert
+
+KB 23.03.2024
+
+§ 6 Abs. 1, lit. e)
+
+25.10.2019 01.01.2020
+
+eingefügt
+
+KB 07.12.2019
+
+Anhang 01
+
+25.10.2019 01.01.2020
+
+eingefügt
+
+KB 07.12.2019
+
+Anhang 01
+
+29.06.2023 01.04.2024
+
+Inhalt geändert KB 23.03.2024
+
+100'000 m³"
+§ 3 Abs. 1, Tabelle, "Fr. 57'000 / Jahr" / "Einheitspreis: ab 50'000 bis
+100'000 m³"
+
+5
 
 Wasser: Gebührentarif
 
@@ -322,5 +619,12 @@ Die Verrechnung von Bezügen, die vor und nach Inkrafttreten dieses Gebührentar
 beruht auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode. Die
 Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2020, der zu den damals gültigen Tarifen in
 Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2020, welcher nach diesem Gebührentarif in Rechnung gestellt wird.
+
+Übergangsbestimmung zum VR-Beschluss vom 29. Juni 2023 (in Kraft seit 1. April 2024) betreffend
+§ 1 Abs. 3, § 2 Abs. 2, 3, 5 und 6, § 3 Abs.1:
+Die Verrechnung von Bezügen, die vor und nach Inkrafttreten dieses Gebührentarifs getätigt wurden,
+beruht auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode. Die
+Aufteilung erfolgt in einen Anteil vor dem 1. April 2024, der zu den damals gültigen Tarifen in Rechnung gestellt wird, und in einen Anteil nach dem 1. April 2024, welcher nach diesem Gebührentarif in
+Rechnung gestellt wird.
 
 1
