@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "526.21"
 title: "Verordnung zum Gesetz über Jagd, Wild- und Vogelschutz"
 lang: "de"
-version: "2022-02-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/526.21/versions/1409/show_as_json"
+version: "2024-04-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/526.21/versions/1533/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2469"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über Jagd, Wild- und Vogelschutz
 
 (Jagdverordnung)
 
-vom 23.04.2003 (Stand 01.02.2022)
+vom 23.04.2003 (Stand 01.04.2024)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -538,9 +538,9 @@ verordnet:
 
 # (6.) VI. Schlussbestimmung
 
-###### Art. 57a \* Übergangsbestimmung vom 25. Januar 2022
+###### Art. 57a \* Übergangsbestimmung zur Teilrevision vom 25. Januar 2022 \*
 
-<sup>1</sup> Bis zum 31. März 2024 (Ende Jagdjahr 2023/2024) bleibt bleihaltige Jagdkugelmunition zulässig.
+<sup>1</sup> Bis zum 31. März 2025 (Ende Jagdjahr 2024/2025) bleibt bleihaltige Jagdkugelmunition zulässig. \*
 
 ###### Art. 58 Inkrafttreten
 
@@ -612,6 +612,8 @@ Lf. Nr. / Abl. 834
 | 25.01.2022 | 01.02.2022 | Art. 27 | Titel geändert | 1453 / 28.01.2022 |
 | 25.01.2022 | 01.02.2022 | Art. 50 Abs. 3 | aufgehoben | 1453 / 28.01.2022 |
 | 25.01.2022 | 01.02.2022 | Art. 57a | eingefügt | 1453 / 28.01.2022 |
+| 19.03.2024 | 01.04.2024 | Art. 57a | Titel geändert | 1502 / 22.03.2024 |
+| 19.03.2024 | 01.04.2024 | Art. 57a Abs. 1 | geändert | 1502 / 22.03.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -675,6 +677,8 @@ Lf. Nr. / Abl. 834
 | Art. 56 Abs. 1, c) | 20.08.2013 | 01.01.2014 | geändert | 1259 / 2013, S. 932 |
 | Art. 57 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 57a | 25.01.2022 | 01.02.2022 | eingefügt | 1453 / 28.01.2022 |
+| Art. 57a | 19.03.2024 | 01.04.2024 | Titel geändert | 1502 / 22.03.2024 |
+| Art. 57a Abs. 1 | 19.03.2024 | 01.04.2024 | geändert | 1502 / 22.03.2024 |
 
 [^1]: Jagdgesetz (bGS 526.2)
 [^2]: Vgl. Art. 16 Jagdgesetz
