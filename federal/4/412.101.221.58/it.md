@@ -4,8 +4,8 @@ sr: "412.101.221.58"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/102"
 title: "Ordinanza della SEFRI del 1° febbraio 2011 sulla formazione professionale di base Operatrice di palcoscenico/Operatore di palcoscenico con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/102/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2011-102-20210101-it-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/102/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2011-102-20240401-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Operatrice di palcoscenico/Operatore di palcoscenico <br>con attestato federale di capacità (AFC)
 
-del 1° febbraio 2011 (Stato 1° gennaio 2021)
+del 1° febbraio 2011 (Stato 1° aprile 2024)
 
 | 66500 | Operatrice di palcoscenico AFC/ Operatore di palcoscenico AFC Veranstaltungsfachfrau EFZ/ Veranstaltungsfachmann EFZ Techniscéniste CFC |
 |---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:*[^4]*
+ordina:[^5]
 
 # Sezione 1: Oggetto e durata
 
@@ -30,8 +30,8 @@ ordina:*[^4]*
 
 Gli operatori di palcoscenico di livello AFC svolgono, in particolare, le seguenti attività e si contraddistinguono per i seguenti comportamenti:
 
-- a.[^5] installano impianti di illuminazione, audio, video e attrezzatura scenica, li regolano e li manovrano;
-- b.[^6] ...
+- a.[^6] installano impianti di illuminazione, audio, video e attrezzatura scenica, li regolano e li manovrano;
+- b.[^7] ...
 - c. integrano nel settore delle manifestazioni i nuovi media e i relativi controlli e, se necessario, ne curano gli impieghi semplici;
 - d. valutano e analizzano l’impiego di effetti speciali durante la manifestazione o la produzione e li impiegano in determinate parti;
 - e. valutano le attrezzature tecniche di sicurezza e la sicurezza dei locali; inoltre mettono in pratica nel loro lavoro quotidiano le prescrizioni vigenti in materia di sicurezza e protezione della salute;
@@ -53,7 +53,7 @@ Gli operatori di palcoscenico di livello AFC svolgono, in particolare, le seguen
 
 ###### Art. 4 Competenze operative
 
-La formazione comprende le seguenti competenze operative relative a ciascun campo di competenza operativa.
+La formazione comprende le seguenti competenze operative relative a ciascun campo di competenza operativa:
 
 - a.
   Allestimento, installazione e uso della tecnica di illuminazione:
@@ -97,7 +97,7 @@ La formazione comprende le seguenti competenze operative relative a ciascun camp
   - 6. montaggio e fissaggio di scene e decorazioni;
   - 7. valutazione di stabilità e capacità portante di costruzioni temporanee ovvero strutture portanti, impianti e sovrastrutture tecnici di scena e organizzazione dei relativi controlli;
   - 8. manovra delle attrezzature tecniche di scena.
-- e.[^7]
+- e.[^8]
   Gestione di media, computer e reti di dati:
   - 1. messa in servizio di sistemi informatici semplici;
   - 2. collegamento in rete di computer attraverso componenti semplici e relativa messa in servizio;
@@ -106,7 +106,7 @@ La formazione comprende le seguenti competenze operative relative a ciascun camp
 - f.
   Valutazione e impiego di effetti speciali:
   - 1. scelta e impiego di effetti speciali come fumo o nebbia;
-  - 2.[^8] ...
+  - 2.[^9] ...
   - 3. valutazione delle possibilità di impiego di effetti laser conformemente alle prescrizioni;
   - 4. valutazione dell’installazione di un impianto laser.
 - g.
@@ -136,7 +136,7 @@ La formazione comprende le seguenti competenze operative relative a ciascun camp
   - 3. pianificazione e armonizzazione dei programmi in caso di avaria;
   - 4. consegna delle installazioni al cliente e istruzione degli utilizzatori. Redazione dei verbali di collaudo;
   - 5. confronto di prezzi, prestazioni e condizioni;
-  - 6.[^9] elaborazione e attuazione di una pianificazione semplice delle risorse;
+  - 6.[^10] elaborazione e attuazione di una pianificazione semplice delle risorse;
   - 7. rispetto dei diritti d’autore, dei diritti di uso e della personalità, come pure delle norme e sulla protezione dei dati.
 - j.
   Garanzia di una gestione adeguata del materiale:
@@ -148,7 +148,7 @@ La formazione comprende le seguenti competenze operative relative a ciascun camp
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 5[^10]
+###### Art. 5[^11]
 
 <sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
@@ -156,7 +156,7 @@ La formazione comprende le seguenti competenze operative relative a ciascun camp
 
 <sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^12] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -180,9 +180,9 @@ La formazione comprende le seguenti competenze operative relative a ciascun camp
 
 # Sezione 5: Piano di formazione e cultura generale
 
-###### Art. 8[^11] Piano di formazione
+###### Art. 8[^13] Piano di formazione
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^12] delle competenti organizzazioni del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^14] delle competenti organizzazioni del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -197,20 +197,20 @@ Il piano di formazione:
 
 ###### Art. 9 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^13] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^15] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
-# Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda[^14]
+# Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda[^16]
 
-###### Art. 10 Requisiti professionali richiesti ai formatori[^15]
+###### Art. 10 Requisiti professionali richiesti ai formatori[^17]
 
-Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^16]
+Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^18]
 
 - a. attestato federale di capacità di operatore di palcoscenico con almeno tre anni di esperienza professionale nel campo d’insegnamento;
 - b. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo di attività dell’operatore di palcoscenico AFC e almeno cinque anni di esperienza professionale nel campo d’insegnamento;
 - c. titolo della formazione professionale superiore in ambito pertinente;
 - d. diploma di una scuola universitaria professionale o titolo accademico in ambito pertinente e almeno due anni di esperienza professionale nel campo d’insegnamento.
 
-###### Art. 11[^17] Numero massimo di persone in formazione in azienda
+###### Art. 11[^19] Numero massimo di persone in formazione in azienda
 
 <sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
 
@@ -222,15 +222,15 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare un numero maggiore di persone in formazione nelle aziende che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
 
-# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^18]
+# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^20]
 
-###### Art. 12[^19] Documentazione dell’apprendimento
+###### Art. 12[^21] Documentazione dell’apprendimento
 
 <sup>1</sup> Nel corso della formazione professionale pratica la persona in formazione tiene una documentazione dell’apprendimento in cui annota regolarmente i principali lavori eseguiti in relazione alle competenze operative da acquisire.
 
 <sup>2</sup> Almeno una volta al semestre il formatore controlla e firma la documentazione dell’apprendimento e la discute con la persona in formazione.
 
-###### Art. 12a[^20] Rapporto di formazione
+###### Art. 12a[^22] Rapporto di formazione
 
 <sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. A tal fine si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
 
@@ -240,11 +240,11 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 <sup>4</sup> Se nonostante le misure concordate gli obiettivi non sono raggiunti o se è a rischio il buon esito della formazione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
 
-###### Art. 13 Documentazione delle prestazioni nella formazione scolastica e nella formazione di base organizzata dalla scuola[^21]
+###### Art. 13 Documentazione delle prestazioni nella formazione scolastica e nella formazione di base organizzata dalla scuola[^23]
 
 Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
 
-###### Art. 14 Documentazione delle prestazioni nei corsi interaziendali[^22]
+###### Art. 14 Documentazione delle prestazioni nei corsi interaziendali[^24]
 
 <sup>1</sup> Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in formazione mediante controlli delle competenze secondo le disposizioni del piano di formazione.
 
@@ -262,7 +262,7 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
   al di fuori di un ciclo di formazione regolamentato, se:
   - 1. ha maturato l’esperienza di cui all’articolo 32 OFPr;
   - 2. di tale esperienza professionale ha svolto almeno tre anni nel campo dell’operatore di palcoscenico AFC; e
-  - 3.[^23] rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione.
+  - 3.[^25] rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione.
 
 ###### Art. 16 Oggetto
 
@@ -276,7 +276,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico» sotto forma di lavoro pratico prestabilito della durata di otto ore o sotto forma di lavoro pratico individuale della durata da 16 a 40 ore. L’autorità cantonale competente decide di concerto con l’organizzazione del mondo del lavoro responsabile in merito alla forma dell’esame. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali e della letteratura specializzata;
 - b. «conoscenze professionali», della durata da tre a quattro ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di mezz’ora;
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^24] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^26] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -305,7 +305,7 @@ Per nota dei luoghi di formazione si intende la media arrotondata a un decimale 
 - a. insegnamento professionale;
 - b. corsi interaziendali.
 
-<sup>4</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle otto note delle pagelle semestrali.[^25]
+<sup>4</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle otto note delle pagelle semestrali.[^27]
 
 <sup>5</sup> Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al mezzo punto delle note conseguite nei controlli delle competenze.
 
@@ -346,7 +346,7 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 
 # Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità
 
-###### Art. 22[^26]
+###### Art. 22[^28]
 
 <sup>1</sup>
 
@@ -356,11 +356,12 @@ La Commissione svizzera per lo sviluppo professionale e la qualità della formaz
 - b. due rappresentanti dei docenti di materie professionali;
 - c. almeno un rappresentante della Confederazione e almeno uno dei Cantoni.
 
-<sup>2</sup> Per la composizione della Commissione vale inoltre quanto segue:
+<sup>2</sup>
 
-a. si cerca di raggiungere una rappresentanza paritetica di entrambi i sessi;
+Per la composizione della Commissione vale inoltre quanto segue:
 
-b. le regioni linguistiche sono adeguatamente rappresentate.
+- a. si cerca di raggiungere una rappresentanza paritetica di entrambi i sessi;
+- b. le regioni linguistiche sono adeguatamente rappresentate.
 
 <sup>3</sup> La Commissione si autocostituisce.
 
@@ -375,7 +376,7 @@ Essa svolge in particolare i compiti seguenti:
 
 # Sezione 11: Disposizioni finali
 
-###### Art. 22a[^27] Disposizioni transitorie relative alla modifica del 16 novembre 2020 e prima applicazione di singole disposizioni
+###### Art. 22a[^29] Disposizioni transitorie relative alla modifica del 16 novembre 2020 e prima applicazione di singole disposizioni
 
 <sup>1</sup> Le persone che hanno iniziato la formazione di operatore di palcoscenico AFC prima dell’entrata in vigore della modifica del 16 novembre 2020 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2026.
 
@@ -389,28 +390,30 @@ Essa svolge in particolare i compiti seguenti:
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: Nuovo testo giusta il n. I 112 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^5]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
-[^6]: Abrogata dal n. I dell’O della SEFRI del 16 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5211).
-[^7]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
-[^8]: Abrogato dal n. I dell’O della SEFRI del 16 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5211).
-[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
-[^10]: Nuovo testo giusta il n. II 112 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
-[^12]: Il piano di formazione del 1° febbraio 2011 (stato 1° gennaio 2021) è disponibile sul sito SEFRI nell’elenco delle professioni: http://www.bvz.admin.ch > Professioni A‒Z.
-[^13]: RS 412.101.241
-[^14]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
-[^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
+[^5]: Nuovo testo giusta il n. I 112 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
+[^7]: Abrogata dal n. I dell’O della SEFRI del 16 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5211).
+[^8]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
+[^9]: Abrogato dal n. I dell’O della SEFRI del 16 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5211).
+[^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
+[^11]: Nuovo testo giusta il n. II 112 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^12]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
+[^14]: Il piano di formazione del 1° febbraio 2011 (stato 1° gennaio 2021) è disponibile sul sito SEFRI nell’elenco delle professioni: http://www.bvz.admin.ch > Professioni A‒Z
+[^15]: RS 412.101.241
 [^16]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
 [^17]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
 [^18]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
 [^19]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
-[^20]: Introdotto dal n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
+[^20]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
 [^21]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
-[^22]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
+[^22]: Introdotto dal n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
 [^23]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
-[^24]: RS 412.101.241
+[^24]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
 [^25]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
-[^26]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
-[^27]: Introdotto dal n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
+[^26]: RS 412.101.241
+[^27]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
+[^28]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
+[^29]: Introdotto dal n. I dell’O della SEFRI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5211).
