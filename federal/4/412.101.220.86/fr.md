@@ -4,8 +4,8 @@ sr: "412.101.220.86"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/762"
 title: "Ordonnance du SEFRI du 3 novembre 2008 sur la formation professionnelle initiale de dessinatrice-constructrice industrielle/dessinateur-constructeur industriel avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/762/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-762-20180101-fr-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/762/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2008-762-20240401-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de dessinatrice‑constructrice industrielle/dessinateur-constructeur industriel avec certificat fédéral de capacité (CFC)[^1]*
 
-du 3 novembre 2008 (État le 1<sup>er</sup> janvier 2018)
+du 3 novembre 2008 (État le 1<sup>er</sup> avril 2024)
 
 | 64208 | Dessinatrice-constructrice industrielle CFC/ Dessinateur-constructeur industriel CFC Konstrukteurin EFZ/Konstrukteur EFZ Progettista meccanica AFC/ Progettista meccanico AFC |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:[^5]
+arrête:[^6]
 
 # Section 1 Objet et durée
 
@@ -30,9 +30,9 @@ arrête:[^5]
 
 <sup>1</sup> La dénomination officielle de la profession est dessinatrice-constructrice industrielle CFC/dessinateur-constructeur industriel CFC.
 
-<sup>2</sup> Les dessinateurs-constructeurs industriels CFC développent et construisent, en collaboration avec d’autres professionnels, des pièces et des sous-ensembles pour les appareils, les machines ou les installations ainsi que des outils et des dispositifs de production. Ils traitent des mandats, des cahiers des charges ou des parties de projets. Ils établissent les documents relatifs à la production, au montage et au contrôle et élaborent les données nécessaires à la production. Ils rédigent les instructions et les documents concernant l’exploitation et l’entretien des produits. Ils exécutent les travaux en veillant à une utilisation efficace de l’énergie et des ressources[^6].
+<sup>2</sup> Les dessinateurs-constructeurs industriels CFC développent et construisent, en collaboration avec d’autres professionnels, des pièces et des sous-ensembles pour les appareils, les machines ou les installations ainsi que des outils et des dispositifs de production. Ils traitent des mandats, des cahiers des charges ou des parties de projets. Ils établissent les documents relatifs à la production, au montage et au contrôle et élaborent les données nécessaires à la production. Ils rédigent les instructions et les documents concernant l’exploitation et l’entretien des produits. Ils exécutent les travaux en veillant à une utilisation efficace de l’énergie et des ressources.[^7]
 
-Les dessinateurs-constructeurs industriels CFC se distinguent par une approche et une action économiques et écologiques. Ils exécutent les mandats et les projets qui leur ont été confiés de manière systématique et autonome. Ils ont l’habitude de travailler en groupe, ils sont flexibles et ouverts aux nouveautés. Ils respectent les principes de la sécurité au travail, de la protection de la santé et de la protection de l’environnement.
+<sup>3</sup> Les dessinateurs-constructeurs industriels CFC se distinguent par une approche et une action économiques et écologiques. Ils exécutent les mandats et les projets qui leur ont été confiés de manière systématique et autonome. Ils ont l’habitude de travailler en groupe, ils sont flexibles et ouverts aux nouveautés. Ils respectent les principes de la sécurité au travail, de la protection de la santé et de la protection de l’environnement.
 
 ###### Art. 2 Durée et début
 
@@ -87,7 +87,7 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 6[^7]
+###### Art. 6[^8]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -95,7 +95,7 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^9], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -119,7 +119,7 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 
 # Section 5 Plan de formation et culture générale
 
-###### Art. 9 Plan de formation[^8]
+###### Art. 9 Plan de formation[^10]
 
 <sup>1</sup> Un plan de formation, édicté par les organisations compétentes du monde du travail et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
 
@@ -133,11 +133,11 @@ Le plan de formation:
 - d. présente la répartition et l’organisation des cours interentreprises sur toute la durée de la formation initiale;
 - e. établit un rapport direct entre les compétences opérationnelles et la procédure de qualification et décrit les modalités de cette dernière.
 
-<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^9]
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^11]
 
 ###### Art. 10 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -150,7 +150,7 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 - c. les personnes de professions apparentées titulaires d’un CFC et justifiant des connaissances professionnelles requises propres aux dessinateurs-constructeurs industriels CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’elles dispensent;
 - d. les personnes titulaires d’un titre correspondant du degré tertiaire et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’elles dispensent.
 
-###### Art. 12[^11] Nombre maximal de personnes en formation
+###### Art. 12[^13] Nombre maximal de personnes en formation
 
 <sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
@@ -168,15 +168,15 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 <sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis ainsi que les compétences et l’expérience acquises dans l’entreprise.
 
-<sup>2–3</sup> …[^12]
+<sup>2–3</sup> …[^14]
 
-###### Art. 13a[^13] Rapport de formation
+###### Art. 13a[^15] Rapport de formation
 
-<sup>1</sup> A la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. A cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
+<sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
 <sup>2</sup> Le formateur et la personne en formation conviennent si nécessaire de mesures permettant d’atteindre les objectifs de la formation et fixent des délais en conséquence. Ils consignent les décisions et les mesures prises par écrit.
 
-<sup>3</sup> A l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le rapport de formation suivant.
+<sup>3</sup> À l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le rapport de formation suivant.
 
 <sup>4</sup> Si les objectifs liés aux mesures fixées ne sont pas atteints ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
@@ -218,7 +218,7 @@ L’examen final porte sur les domaines de qualification ci-après selon les mod
 
 - a. travail pratique sous la forme d’un travail pratique individuel (TPI) d’une durée de 36 à 120 heures ou sous la forme d’un travail pratique prescrit (TPP) d’une durée de 12 à 16 heures. L’autorité cantonale compétente décide de la forme de l’examen. L’examen comprend une compétence opérationnelle de la formation approfondie. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation, les documents relatifs aux cours interentreprises et la littérature spécialisée peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 4 à 5 heures. La personne en formation subit un examen écrit;
-- c. culture générale. L’examen final est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^14].
+- c. culture générale. L’examen final est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^16].
 
 ###### Art. 18 Conditions de réussite, calcul et pondération des notes
 
@@ -241,7 +241,7 @@ La note globale correspond à la moyenne, arrondie à la première décimale, de
 - d. culture générale: 20 %;
 - e. note d’expérience: 15 %.
 
-<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 8 notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels[^15].
+<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 8 notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels[^17].
 
 ###### Art. 19 Répétitions
 
@@ -268,7 +268,7 @@ Pour le calcul de la note globale, les notes sont pondérées de la manière sui
 
 <sup>1</sup> La personne qui a réussi la procédure de qualification reçoit le certificat fédéral de capacité (CFC).
 
-<sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé de «dessinatrice-constructrice industrielle CFC»/«dessinateur-constructeur industriel CFC»[^16].
+<sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé de «dessinatrice-constructrice industrielle CFC»/«dessinateur-constructeur industriel CFC»[^18].
 
 <sup>3</sup>
 
@@ -279,7 +279,7 @@ Le bulletin de notes mentionne:
 
 # Section 10 Commission suisse pour le développement professionnel et la qualité des formations initiales dans l’industrie des machines, des équipements électriques et des métaux
 
-###### Art. 22[^17]
+###### Art. 22[^19]
 
 <sup>1</sup>
 
@@ -292,7 +292,7 @@ La Commission suisse pour le développement professionnel et la qualité des for
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^18]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^20]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -312,14 +312,16 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 21 août 1997 concernant l’apprentissage et l’examen de fin d’apprentissage de constructeur[^19];
-- b. le programme d’enseignement professionnel du 21 août 1997 pour les constructeurs[^20].
+- a. le règlement du 21 août 1997 concernant l’apprentissage et l’examen de fin d’apprentissage de constructeur[^21];
+- b. le programme d’enseignement professionnel du 21 août 1997 pour les constructeurs[^22].
 
-2 L’approbation des documents suivants est révoquée:
+<sup>2</sup>
+
+L’approbation des documents suivants est révoquée:
 
 - a. le plan de formation de dessinateur-constructeur industriel CFC du 8 novembre 2008;
 - b. le profil de qualification pour les dessinateurs-constructeurs industriels CFC du 4 août 2011;
-- c. les conditions de réussite pour les dessinateurs-constructeurs industriels CFC du 4 août 2011[^21].
+- c. les conditions de réussite pour les dessinateurs-constructeurs industriels CFC du 4 août 2011[^23].
 
 ###### Art. 24 Dispositions transitoires
 
@@ -327,7 +329,7 @@ Sont abrogés:
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2014 l’examen de fin d’apprentissage de constructeur verront leurs prestations appréciées selon l’ancien droit.
 
-###### Art. 24a[^22] Dispositions transitoires
+###### Art. 24a[^24] Dispositions transitoires
 
 <sup>1</sup> La modification du 9 novembre 2015 s’applique à toutes les personnes qui ont commencé leur formation de dessinateur-constructeur industriel CFC après le 1<sup>er</sup> janvier 2016.
 
@@ -344,22 +346,24 @@ Sont abrogés:
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 58 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^7]: Nouvelle teneur selon le ch. II 58 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^8]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^9]: Nouvelle teneur selon le ch. III 17 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^10]: RS 412.101.241
-[^11]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^12]: Abrogé le 9 nov. 2015, avec effet au 1er janv. 2016.
-[^13]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^14]: RS 412.101.241
-[^15]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^16]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 58 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^8]: Nouvelle teneur selon le ch. II 58 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^10]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^11]: Nouvelle teneur selon le ch. III 17 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^12]: RS 412.101.241
+[^13]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^14]: Abrogé le 9 nov. 2015, avec effet au 1er janv. 2016.
+[^15]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^16]: RS 412.101.241
 [^17]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^18]: RS 172.31
-[^19]: FF 1997 IV 874
-[^20]: FF 1997 IV 874
-[^21]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^22]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^18]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^19]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^20]: RS 172.31
+[^21]: FF 1997 IV 874
+[^22]: FF 1997 IV 874
+[^23]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^24]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
