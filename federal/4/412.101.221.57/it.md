@@ -4,8 +4,8 @@ sr: "412.101.221.57"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/80"
 title: "Ordinanza della SEFRI del 20 dicembre 2010 sulla formazione professionale di base Addetta alle cure sociosanitarie/Addetto alle cure sociosanitarie con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/80/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2011-80-20180101-it-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/80/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2011-80-20240401-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Addetta alle cure sociosanitarie/<br>Addetto alle cure sociosanitarie con <br>certificato federale di formazione pratica (CFP)
 
-del 20 dicembre 2010 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
+del 20 dicembre 2010 (Stato 1° aprile 2024)
 
 | 86913 | Addetta alle cure sociosanitarie CFP/ Addetto alle cure sociosanitarie CFP Assistentin Gesundheit und Soziales EBA/ Assistent Gesundheit und Soziales EBA Aide en soins et accompagnement AFP |
 |---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:*[^4]*
+ordina:[^5]
 
 # Sezione 1: Oggetto e durata
 
@@ -31,7 +31,7 @@ ordina:*[^4]*
 Gli addetti alle cure sociosanitarie di livello CFP svolgono, in particolare, le seguenti attività e si contraddistinguono per i seguenti comportamenti:
 
 - a. negli istituti per cure ambulatoriali o stazionarie, l’addetto alle cure sociosanitarie CFP aiuta persone di ogni età, che necessitano di assistenza per affrontare la vita quotidiana;
-- b.[^5] l’addetto alle cure sociosanitarie CFP svolge compiti di cura e accompagnamento secondo gli incarichi ricevuti. Assiste e sostiene i clienti nelle loro attività quotidiane. Esegue lavori domestici. Sbriga semplici lavori amministrativi e logistici in relazione con il proprio settore di attività;
+- b.[^6] l’addetto alle cure sociosanitarie CFP svolge compiti di cura e accompagnamento secondo gli incarichi ricevuti. Assiste e sostiene i clienti nelle loro attività quotidiane. Esegue lavori domestici. Sbriga semplici lavori amministrativi e logistici in relazione con il proprio settore di attività;
 - c. l’addetto alle cure sociosanitarie CFP rispetta la personalità dei clienti, ne tiene conto nello svolgimento della propria attività e utilizza le loro risorse. Il suo agire è orientato ai valori e alle linee guida dell’organizzazione in cui opera;
 - d. l’addetto alle cure sociosanitarie CFP svolge le proprie attività nel quadro delle competenze acquisite, nel rispetto delle norme legali e dei regolamenti aziendali.
 
@@ -51,7 +51,7 @@ Gli addetti alle cure sociosanitarie di livello CFP svolgono, in particolare, le
 
 <sup>3</sup> Allo sviluppo delle competenze operative partecipano in stretta collaborazione tutti i luoghi di formazione, coordinando i loro apporti.
 
-###### Art. 4 Competenze operative[^6]
+###### Art. 4 Competenze operative[^7]
 
 La formazione di addetto alle cure sociosanitarie CFP comprende le seguenti competenze operative relative a ciascun campo di competenza:
 
@@ -72,7 +72,7 @@ La formazione di addetto alle cure sociosanitarie CFP comprende le seguenti comp
   - 4. assiste i clienti nell’assunzione di cibi e bevande;
   - 5. prepara per i clienti, eventualmente con il loro aiuto, la prima colazione e gli spuntini;
   - 6. pone attenzione alla relazione con il cliente che è il punto di riferimento del suo agire;
-  - 7.[^7] assiste i clienti quando riposano e dormono mediante preparativi;
+  - 7.[^8] assiste i clienti quando riposano e dormono mediante preparativi;
   - 8. partecipa all’accompagnamento delle persone in fin di vita;
 - c.
   sostenere i clienti nello svolgimento dei lavori domestici:
@@ -93,13 +93,13 @@ La formazione di addetto alle cure sociosanitarie CFP comprende le seguenti comp
   - 4. partecipa alla gestione del materiale;
 - f.
   sviluppare e rispettare il proprio ruolo professionale e collaborare con il gruppo curante:
-  - 1. [^8] verifica che le proprie risorse siano sufficienti e se necessario chiede l’aiuto di personale specializzato;
-  - 2. [^9] descrive e valuta il proprio agire al fine di migliorare il comportamento futuro;
+  - 1. [^9] verifica che le proprie risorse siano sufficienti e se necessario chiede l’aiuto di personale specializzato;
+  - 2. [^10] descrive e valuta il proprio agire al fine di migliorare il comportamento futuro;
   - 3. lavora con il gruppo curante e conosce il ruolo e le responsabilità dei membri che lo compongono.
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 5[^10]
+###### Art. 5[^11]
 
 <sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
@@ -107,7 +107,7 @@ La formazione di addetto alle cure sociosanitarie CFP comprende le seguenti comp
 
 <sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^12] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -119,7 +119,7 @@ La formazione di addetto alle cure sociosanitarie CFP comprende le seguenti comp
 
 <sup>2</sup> L’insegnamento scolastico obbligatorio comprende 720 lezioni. Di queste, 80 sono dedicate all’insegnamento dello sport.
 
-<sup>3</sup> I corsi interaziendali hanno una durata complessiva di 23–25 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali[^11].
+<sup>3</sup> I corsi interaziendali hanno una durata complessiva di 23–25 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali[^13].
 
 ###### Art. 7 Lingua d’insegnamento
 
@@ -154,7 +154,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 9 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^12] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^14] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
@@ -187,7 +187,7 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 
 <sup>3</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione.
 
-<sup>4</sup> I formatori documentano le prestazioni della persona in formazione nella formazione professionale pratica mediante controlli delle competenze durante il primo, il secondo e il terzo semestre[^13].
+<sup>4</sup> I formatori documentano le prestazioni della persona in formazione nella formazione professionale pratica mediante controlli delle competenze durante il primo, il secondo e il terzo semestre[^15].
 
 <sup>5</sup> I controlli delle competenze vengono espressi in note; esse confluiscono nel calcolo della nota dei luoghi di formazione di cui all’articolo 17 capoverso 4.
 
@@ -207,7 +207,7 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 - b. in un istituto di formazione autorizzato dal Cantone; o
 - c. al di fuori di un ciclo di formazione regolamentato, se
   - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr;
-  - 2. di tale esperienza professionale ha svolto almeno due anni impiegato all’80 per cento nel campo dell’addetto alle cure sociosanitarie CFP[^14];
+  - 2. di tale esperienza professionale ha svolto almeno due anni impiegato all’80 per cento nel campo dell’addetto alle cure sociosanitarie CFP[^16];
   - 3. rende verosimile il possesso dei requisiti per l’esame finale (art. 16).
 
 ###### Art. 15 Oggetto
@@ -216,13 +216,11 @@ Nelle procedure di qualificazione si deve dimostrare di aver acquisito le compet
 
 ###### Art. 16 Durata e svolgimento della procedura di qualificazione con esame finale
 
-<sup>1</sup>
-
 Nella procedura di qualificazione con esame finale vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
 
-- a. «lavoro pratico», sotto forma di lavoro pratico individuale con colloquio professionale della durata da tre a quattro ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali[^15];
-- b. «conoscenze professionali», della durata di due ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame si svolge in forma scritta[^16];
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^17].
+- a. «lavoro pratico», sotto forma di lavoro pratico individuale con colloquio professionale della durata da tre a quattro ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali[^17];
+- b. «conoscenze professionali», della durata di due ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame si svolge in forma scritta[^18];
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^19].
 
 ###### Art. 17 Superamento dell’esame finale, calcolo e ponderazione delle note
 
@@ -318,7 +316,7 @@ La Commissione ha i seguenti compiti:
 - a. adegua costantemente, ma almeno ogni cinque anni, il piano di formazione di cui all’articolo 8 agli sviluppi economici, tecnologici, ecologici e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Gli adeguamenti devono essere approvati dai rappresentanti della Confederazione e dei Cantoni e convalidati dalla SEFRI;
 - b. richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi osservati interessino disposizioni della stessa, segnatamente le competenze operative di cui all’articolo 4.
 
-# Sezione 11: Disposizioni finali[^18]
+# Sezione 11: Disposizioni finali[^20]
 
 ###### Art. 22 Disposizioni transitorie
 
@@ -334,19 +332,21 @@ La Commissione ha i seguenti compiti:
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: Nuovo testo giusta il n. I 111 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^5]: Versione del 15 set. 2011.
-[^6]: Versione del 15 set. 2011.
-[^7]: Versione del 15 set. 2011.
-[^8]: Versione del 15 set. 2011.
-[^9]: Versione del 15 set. 2011.
-[^10]: Nuovo testo giusta il n. II 111 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^11]: Introdotto con la modifica del 15 set. 2011, in vigore dal 1° gen. 2012.
-[^12]: RS 412.101.241.
-[^13]: Introdotto con la modifica del 15 set. 2011, in vigore dal 1° gen. 2012.
-[^14]: Introdotto con la modifica del 15 set. 2011, in vigore dal 1° gen. 2012.
-[^15]: Introdotto con la modifica del 15 set. 2011, in vigore dal 1° gen. 2012.
-[^16]: Introdotto con la modifica del 15 set. 2011, in vigore dal 1° gen. 2012.
-[^17]: RS 412.101.241
-[^18]: Introdotto con la modifica del 15 set. 2011, in vigore dal 1° gen. 2012.
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
+[^5]: Nuovo testo giusta il n. I 111 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Versione del 15 set. 2011, in vigore dal 1° gen. 2012.
+[^7]: Versione del 15 set. 2011, in vigore dal 1° gen. 2012.
+[^8]: Versione del 15 set. 2011, in vigore dal 1° gen. 2012.
+[^9]: Versione del 15 set. 2011, in vigore dal 1° gen. 2012.
+[^10]: Versione del 15 set. 2011, in vigore dal 1° gen. 2012.
+[^11]: Nuovo testo giusta il n. II 111 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^12]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^13]: Introdotto con la mod. del 15 set. 2011, in vigore dal 1° gen. 2012 (RU 2011 5865).
+[^14]: RS 412.101.241.
+[^15]: Introdotto con la mod. del 15 set. 2011, in vigore dal 1° gen. 2012 (RU 2011 5865).
+[^16]: Introdotto con la mod. del 15 set. 2011, in vigore dal 1° gen. 2012 (RU 2011 5865).
+[^17]: Introdotto con la mod. del 15 set. 2011, in vigore dal 1° gen. 2012 (RU 2011 5865).
+[^18]: Introdotto con la mod. del 15 set. 2011, in vigore dal 1° gen. 2012 (RU 2011 5865).
+[^19]: RS 412.101.241
+[^20]: Introdotto con la mod. del 15 set. 2011, in vigore dal 1° gen. 2012 (RU 2011 5865).
