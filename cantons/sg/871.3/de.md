@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "871.3"
 title: "Verordnung über Gebühren, Tarife und Entschädigungen zum Feuerschutz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192869/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/238909/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14057"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über Gebühren, Tarife und Entschädigungen zum Feuerschutz
-vom 13. Oktober 2020 (Stand 1. Januar 2021)
+vom 13. Oktober 2020 (Stand 1. April 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
-in Ausführung des Gesetzes über den Feuerschutz vom 28. Januar 2020 1
+in Ausführung des Gesetzes über den Feuerschutz vom 28. Januar 20201
 als Verordnung:2
 
 I. Allgemeine Bestimmungen
@@ -237,28 +237,32 @@ Die Auszahlung erfolgt einmal jährlich.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Anhang 2
 
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 2020-081
+Inhalt geändert 2024-006
 
 Erlassdatum Vollzugsbeginn
 13.10.2020
 01.01.2021
+27.02.2024
+01.04.2024
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
 13.10.2020
 01.01.2021
 Erlass
+27.02.2024
+01.04.2024
+Anhang 2
 
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 2020-081
+Inhalt geändert 2024-006
 
 5
 
@@ -473,9 +477,14 @@ Richtzeit in Minuten
 nach Aufwand
 
 C Entschädigungshöchstansatz (ohne Mehrwertsteuer)
-Meister und Fachkraft, je Minute anrechenbarer Aufwand höchstens
+Meisterin oder Meister sowie Fachkraft, je Minute anrechenbarer
+Aufwand höchstens 1
 
-Fr. 1.36
+Fr. 1.44
+
+1
+
+Geändert durch Nachtrag vom 27. Februar 2024, nGS 2024-006.
 
 sGS 871.3
 Anhang 3
