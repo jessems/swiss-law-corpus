@@ -4,8 +4,8 @@ sr: "412.101.221.00"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/65"
 title: "Verordnung des SBFI vom 5. Dezember 2008 über die berufliche Grundbildung Korb- und Flechtwerkgestalterin/Korb- und Flechtwerkgestalter mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/65/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2009-65-20180101-de-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/65/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2009-65-20240401-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Korb- und Flechtwerkgestalterin/<br>Korb- und Flechtwerkgestalter mit <br>eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 5. Dezember 2008 (Stand am 1. Januar 2018)
+vom 5. Dezember 2008 (Stand am 1. April 2024)
 
 | 54402 | Korb- und Flechtwerkgestalterin EFZ/ Korb-und Flechtwerkgestalter EFZ Vannière créatrice CFC/Vannier créateur CFC Intrecciatrice AFC/Intrecciatore AFC |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
-verordnet:[^4]
+verordnet:[^5]
 
 # 1. Abschnitt: Gegenstand, und Dauer
 
@@ -87,7 +87,7 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 7[^5]
+###### Art. 7[^6]
 
 <sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
@@ -95,7 +95,7 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 <sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^7] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -145,7 +145,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
 
@@ -219,7 +219,7 @@ In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie fol
 
 - a. Praktische Arbeit im Umfang von 20–24 Stunden. Die lernende Person muss im Rahmen einer vorgegebenen Arbeit oder in gestellten Situationen zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse im Umfang von 3 Stunden. Die lernende Person wird schriftlich und mündlich befragt. Die mündliche Prüfung wird mittels Fachgespräch durchgeführt und dauert höchstens 1 Stunde. Grundlage des Fachgesprächs ist die Lerndokumentation; diese liegt den am Gespräch Beteiligten vor.
-- c. Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 ###### Art. 19 Bestehen, Notenberechnung, Notengewichtung
 
@@ -292,7 +292,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für Korb- un
 
 <sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^8]. Sie konstituiert sich selbst.
+<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^10]. Sie konstituiert sich selbst.
 
 <sup>4</sup>
 
@@ -305,12 +305,10 @@ Die Kommission hat folgende Aufgaben:
 
 ###### Art. 24 Aufhebung bisherigen Rechts
 
-<sup>1</sup>
-
 Es werden aufgehoben:
 
-- a. das Reglement vom 15. Juli 1987[^9] über die Ausbildung und die Lehrabschlussprüfung Korbflechterin/Korbflechter;
-- b. der Lehrplan vom 15. Juli 1987[^10] für den beruflichen Unterricht Korbflechterin/Korbflechter.
+- a. das Reglement vom 15. Juli 1987[^11] über die Ausbildung und die Lehrabschlussprüfung Korbflechterin/Korbflechter;
+- b. der Lehrplan vom 15. Juli 1987[^12] für den beruflichen Unterricht Korbflechterin/Korbflechter.
 
 ###### Art. 25 Übergangsbestimmungen
 
@@ -326,11 +324,13 @@ Es werden aufgehoben:
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: Fassung gemäss Ziff. I 70 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^5]: Fassung gemäss Ziff. II 70 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^6]: SR 412.101.241
-[^7]: SR 412.101.241
-[^8]: SR 172.31
-[^9]: BBl 1988 I 583
-[^10]: BBl 1988 I 583
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: Fassung gemäss Ziff. I 70 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: Fassung gemäss Ziff. II 70 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^8]: SR 412.101.241
+[^9]: SR 412.101.241
+[^10]: SR 172.31
+[^11]: BBl 1988 I 583
+[^12]: BBl 1988 I 583
