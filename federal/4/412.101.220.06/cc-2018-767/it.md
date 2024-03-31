@@ -4,8 +4,8 @@ sr: "412.101.220.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/767"
 title: "Ordinanza della SEFRI del 6 novembre 2018 sulla formazione professionale di base Impiegata di ristorazione/Impiegato di ristorazione con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2019-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/767/20190709/it/xml/fedlex-data-admin-ch-eli-cc-2018-767-20190709-it-xml-6.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/767/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2018-767-20240401-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,14 +13,14 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Impiegata di ristorazione / Impiegato di ristorazione <br>con attestato federale di capacità (AFC)
 
-del 6 novembre 2018 (Stato 9 luglio 2019)
+del 6 novembre 2018 (Stato 1° aprile 2024)
 
 | 78705 | Impiegata di ristorazione AFC / <br>Impiegato di ristorazione AFC Restaurantfachfrau EFZ / Restaurantfachmann EFZ Spécialiste en restauration CFC |
 |---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] dei giovani lavoratori (OLL 5),
 
 ordina:
 
@@ -117,7 +117,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 <sup>3</sup> Tutti i luoghi di formazione trasmettono alle persone in formazione conoscenze in materia di sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^5] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -144,7 +144,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -171,7 +171,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione<sup>[^5]</sup> della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione<sup>[^7]</sup> della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -272,7 +272,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 |---|---|---|
 | 1 | Svolgimento di attività legate alla ristorazione | 20 % |
 | 2 | Organizzazione del servizio bevande Organizzazione del servizio di ristorazione Organizzazione di offerte speciali aziendali speciali, incluso colloquio professionale | 60 % |
-| 3 | Attuazione dei processi economico-aziendali e orientati alla vendita[^6] Garanzia dei processi logistici e del mantenimento del valore | 20 % |
+| 3 | Attuazione dei processi economico-aziendali e orientati alla vendita[^8] Garanzia dei processi logistici e del mantenimento del valore | 20 % |
 
 - b.
   «conoscenze professionali», della durata di tre ore; vale quanto segue:
@@ -285,7 +285,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 2 | Organizzazione del servizio bevande Organizzazione del servizio di ristorazione | 120 min. | 60 % |
 | 3 | Attuazione dei processi economico-aziendali e orientati alla vendita Garanzia dei processi logistici e del mantenimento del valore | 30 min. | 20 % |
 
-- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -388,7 +388,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 25 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 7 dicembre 2004<sup>[^8]</sup> sulla formazione professionale di base Impiegata di ristorazione / Impiegato di ristorazione con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 7 dicembre 2004<sup>[^10]</sup> sulla formazione professionale di base Impiegata di ristorazione / Impiegato di ristorazione con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 26 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -404,9 +404,11 @@ La presente ordinanza entra in vigore il 1° gennaio 2019.
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: Il piano del 6 nov. 2018 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
-[^6]: La correzione del 9 lug. 2019 concerne soltanto il testo tedesco (RU 2019 2109).
-[^7]: RS 412.101.241
-[^8]: [RU 2005 1035, 2017 7331 I 3, II 3]
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
+[^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^6]: RS 412.101.241
+[^7]: Il piano del 6 nov. 2018 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^8]: La correzione del 9 lug. 2019 concerne soltanto il testo tedesco (RU 2019 2109).
+[^9]: RS 412.101.241
+[^10]: [RU 2005 1035; 2017 7331 I 3, II 3]
