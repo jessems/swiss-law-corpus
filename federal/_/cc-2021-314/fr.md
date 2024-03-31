@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/314"
 title: "Ordonnance du SEFRI du 18 mai 2021 sur la formation professionnelle initiale de gestionnaire du commerce de détail avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/314/20220801/fr/xml/fedlex-data-admin-ch-eli-cc-2021-314-20220801-fr-xml-6.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/314/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2021-314-20240401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,14 +12,14 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de gestionnaire du commerce de détail<br>avec certificat fédéral de capacité (CFC)
 
-du 18 mai 2021 (État le 1<sup>er</sup> août 2022)
+du 18 mai 2021 (État le 1<sup>er</sup> avril 2024)
 
 | 71900 | Gestionnaire du commerce de détail CFC Detailhandelsfachfrau EFZ / <br>Detailhandelsfachmann EFZ Impiegata del commercio al dettaglio AFC / <br>Impiegato del commercio al dettaglio AFC |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2], <br>vu l’art. 4*a*, al. 1[^3], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
 arrête:
 
@@ -31,7 +31,7 @@ arrête:
 
 Les gestionnaires du commerce de détail de niveau CFC maîtrisent notamment les activités suivantes et se distinguent par les connaissances, les aptitudes et les comportements ci-après:
 
-- a. ils conseillent, soutiennent et servent la clientèle dans la langue nationale locale et dans une langue étrangère (niveau B1 selon le Cadre européen commun de référence pour les langues [CECR][^4]) en utilisant les canaux de distribution à leur disposition; ils cherchent à construire une relation à long terme avec la clientèle en choisissant les produits et les prestations en conséquence et en adoptant un comportement qui réponde à leurs besoins;
+- a. ils conseillent, soutiennent et servent la clientèle dans la langue nationale locale et dans une langue étrangère (niveau B1 selon le Cadre européen commun de référence pour les langues [CECR][^5]) en utilisant les canaux de distribution à leur disposition; ils cherchent à construire une relation à long terme avec la clientèle en choisissant les produits et les prestations en conséquence et en adoptant un comportement qui réponde à leurs besoins;
 - b. ils mènent des entretiens de conseil et de vente dans la langue nationale locale et dans une langue étrangère (niveau B1 selon le CECR) sur la gamme des produits et prestations proposés par leur entreprise;
 - c. ils mènent des entretiens de conseil et de vente exigeants dans la langue nationale locale sur la gamme des produits et prestations proposés par leur entreprise; ils représentent l’entreprise à l’extérieur, sont responsables et travaillent aussi bien seuls qu’en équipe;
 - d. ils travaillent dans les processus d’entreprise et de gestion de marchandises en utilisant les derniers processus numériques pour assurer la disponibilité des produits à la vente;
@@ -129,7 +129,7 @@ Les personnes en formation doivent obligatoirement acquérir les compétences op
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, dans tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^6], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -157,9 +157,9 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5], sous réserve des al. 4 et 5.
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7], sous réserve des al. 4 et 5.
 
-<sup>4</sup> Une partie des contenus de l’enseignement de culture générale est couvert par l’enseignement des connaissances professionnelles dans les domaines de compétences opérationnelles a à d; le profil spécifique à la profession de gestionnaire du commerce de détail de niveau CFC ainsi que les besoins et les expériences professionnels requis pour cette profession sont pris en compte à cet égard. Les contenus reposent sur le plan d’études cadre du 27 avril 2006 pour l’enseignement de la culture générale dans la formation professionnelle initiale[^6] et sont précisés dans le plan de formation ainsi que dans le plan d’études national du 3 décembre 2020 pour la culture générale chez les gestionnaires du commerce de détail CFC[^7] (annexe 1 du plan de formation). Le plan d’études national précise également les contenus de la culture générale qui ne sont pas couverts par l’enseignement des connaissances professionnelles et qui font l’objet d’un enseignement de culture générale distinct.
+<sup>4</sup> Une partie des contenus de l’enseignement de culture générale est couvert par l’enseignement des connaissances professionnelles dans les domaines de compétences opérationnelles a à d; le profil spécifique à la profession de gestionnaire du commerce de détail de niveau CFC ainsi que les besoins et les expériences professionnels requis pour cette profession sont pris en compte à cet égard. Les contenus reposent sur le plan d’études cadre du 27 avril 2006 pour l’enseignement de la culture générale dans la formation professionnelle initiale[^8] et sont précisés dans le plan de formation ainsi que dans le plan d’études national du 3 décembre 2020 pour la culture générale chez les gestionnaires du commerce de détail CFC[^9] (annexe 1 du plan de formation). Le plan d’études national précise également les contenus de la culture générale qui ne sont pas couverts par l’enseignement des connaissances professionnelles et qui font l’objet d’un enseignement de culture générale distinct.
 
 <sup>5</sup> Le plan d’études national pour la culture générale chez les gestionnaires de détail CFC est placé sous la responsabilité de l’organisation du monde du travail compétente, Formation du commerce de détail Suisse (FCS). Il est édicté par la FCS après prise de position de la Commission suisse pour le développement de la profession et la qualité de la formation dans le commerce de détail. Il remplace les plans d’études école visés à l’art. 5 de l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale.
 
@@ -186,7 +186,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 10
 
-<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^10] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -288,7 +288,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
   - 1. le domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
   - 2. la personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation,
   - 3. le travail pratique a lieu dans le cadre de la branche de formation et d’examens inscrite dans le contrat d’apprentissage et figurant dans l’annexe,
-  - 4.[^9] dans les branches de formation et d’examens (BFE) figurant dans l’annexe, le domaine de qualification porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes:
+  - 4.[^11] dans les branches de formation et d’examens (BFE) figurant dans l’annexe, le domaine de qualification porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes:
 
 | Point d’appréciation | Domaine de compétences opérationnelles | Pondération |  |
 |---|---|---|---|
@@ -447,7 +447,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 27 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 8 décembre 2004 sur la formation professionnelle initiale de gestionnaire du commerce de détail avec certificat fédéral de capacité (CFC)<sup>[^10]</sup> est abrogée.
+L’ordonnance du SEFRI du 8 décembre 2004 sur la formation professionnelle initiale de gestionnaire du commerce de détail avec certificat fédéral de capacité (CFC)<sup>[^12]</sup> est abrogée.
 
 ###### Art. 28 Dispositions transitoires et première application <br>de dispositions particulières
 
@@ -494,11 +494,13 @@ Annexe
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: www.coe.int/fr/web/common-european-framework-reference-languages
-[^5]: RS 412.101.241
-[^6]: Le plan d’études cadre du 27 avril 2006 pour l’enseignement de la culture générale dans la formation professionnelle initiale est disponible sur le site du SEFRI à l’adresse suivante: www.sbfi.admin.ch > Formation > Formation professionnelle initiale > Enseignement de la culture générale
-[^7]: Annexe 1 du plan de formation (art. 10, al. 3)
-[^8]: Le plan de formation du 18 mai 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 17 juin 2022, en vigueur depuis le 1er août 2022 (RO 2022 384).
-[^10]: [RO 2005 721;2010 1453; 2011 4455; 2017 4827]
+[^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^4]: RS 822.115
+[^5]: www.coe.int/fr/web/common-european-framework-reference-languages
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^7]: RS 412.101.241
+[^8]: Le plan d’études cadre du 27 avril 2006 pour l’enseignement de la culture générale dans la formation professionnelle initiale est disponible sur le site du SEFRI à l’adresse suivante: www.sbfi.admin.ch > Formation > Formation professionnelle initiale > Enseignement de la culture générale
+[^9]: Annexe 1 du plan de formation (art. 10, al. 3)
+[^10]: Le plan de formation du 18 mai 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 17 juin 2022, en vigueur depuis le 1er août 2022 (RO 2022 384).
+[^12]: [RO 2005 721;2010 1453; 2011 4455; 2017 4827]
