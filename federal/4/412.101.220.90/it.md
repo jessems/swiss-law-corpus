@@ -4,8 +4,8 @@ sr: "412.101.220.90"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/866"
 title: "Ordinanza della SEFRI del 3 novembre 2008 sulla formazione professionale di base Elettronica/Elettronico con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/866/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2008-866-20180101-it-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/866/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2008-866-20240401-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Elettronica/Elettronico <br>con attestato federale di capacità (AFC)
 
-del 3 novembre 2008 (Stato 1° gennaio 2018)
+del 3 novembre 2008 (Stato 1° aprile 2024)
 
 | 46505 | Elettronica AFC/Elettronico AFC Elektronikerin EFZ/Elektroniker EFZ Electronicienne CFC/Electronicien CFC |
 |---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:[^4]
+ordina:[^5]
 
 # Sezione 1: Oggetto e durata
 
@@ -30,7 +30,7 @@ ordina:[^4]
 
 <sup>1</sup> La denominazione professionale è elettronica AFC/elettronico AFC.
 
-<sup>2</sup> Gli elettronici AFC, in collaborazione con altri specialisti, sviluppano e realizzano hardware e software elettronici. Partecipano all’elaborazione di ordini e progetti, ai lavori di pianificazione e di controllo relativi ai processi di fabbricazione di prodotti elettronici e producono documenti tecnici. Sviluppano apparecchi o installazioni elettronici ed eseguono lavori di misurazione, controllo, messa in funzione e manutenzione. Lavorano nel rispetto dell’efficienza energetica e delle risorse.[^5]
+<sup>2</sup> Gli elettronici AFC, in collaborazione con altri specialisti, sviluppano e realizzano hardware e software elettronici. Partecipano all’elaborazione di ordini e progetti, ai lavori di pianificazione e di controllo relativi ai processi di fabbricazione di prodotti elettronici e producono documenti tecnici. Sviluppano apparecchi o installazioni elettronici ed eseguono lavori di misurazione, controllo, messa in funzione e manutenzione. Lavorano nel rispetto dell’efficienza energetica e delle risorse.[^6]
 
 <sup>3</sup> Gli elettronici AFC si distinguono per il loro modo di pensare e operare nel rispetto dei criteri economici ed ecologici. Realizzano gli ordini e i progetti in modo sistematico e autonomo. Sono abituati a lavorare in gruppo, si dimostrano flessibili e aperti nei confronti delle novità. Rispettano i principi della sicurezza sul lavoro, della protezione della salute e dell’ambiente.
 
@@ -72,16 +72,16 @@ La formazione approfondita comprende le seguenti competenze operative:
 - s.3 sviluppare circuiti stampati;
 - s.4 definire la fattibilità;
 - s.5 allestire concezioni di test ed eseguire test;
-- s.6 sviluppare applicazioni;[^6]
+- s.6 sviluppare applicazioni;[^7]
 - s.7 eseguire incarichi di fabbricazione;
 - s.8 eseguire controlli di funzionamento e di qualità;
 - s.9 pianificare, realizzare e documentare dispositivi di controllo;
 - s.10 controllare la produzione di prodotti microtecnici;
 - s.11 eseguire la manutenzione di apparecchiature e impianti;
 - s.12 panificare, impartire e valutare sequenze di formazione.
-- s.13 sviluppare *embedded software*;[^7]
-- s.14 pianificare, sviluppare e mettere in servizio sistemi tecnici direttamente presso il cliente;[^8]
-- s.15 revisionare apparecchiature e installazioni mediche.[^9]
+- s.13 sviluppare *embedded software*;[^8]
+- s.14 pianificare, sviluppare e mettere in servizio sistemi tecnici direttamente presso il cliente;[^9]
+- s.15 revisionare apparecchiature e installazioni mediche.[^10]
 
 <sup>5</sup> Nella formazione approfondita ogni persona in formazione deve sviluppare almeno due competenze operative.
 
@@ -93,7 +93,7 @@ La formazione approfondita comprende le seguenti competenze operative:
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 6[^10]
+###### Art. 6[^11]
 
 <sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
@@ -101,7 +101,7 @@ La formazione approfondita comprende le seguenti competenze operative:
 
 <sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^12] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -111,7 +111,7 @@ La formazione approfondita comprende le seguenti competenze operative:
 
 <sup>1</sup> La formazione professionale pratica si svolge per tutta la durata della formazione professionale di base, in media su 3,25 giorni alla settimana.
 
-<sup>2</sup> L’insegnamento scolastico obbligatorio comprende 2400 lezioni. Esso include 240 per l’insegnamento dello sport.[^11]
+<sup>2</sup> L’insegnamento scolastico obbligatorio comprende 2400 lezioni. Esso include 240 per l’insegnamento dello sport.[^13]
 
 <sup>3</sup> I corsi interaziendali hanno una durata complessiva minima di 36 e massima di 64 giornate di otto ore e si svolgono nei primi due anni di formazione.
 
@@ -125,7 +125,7 @@ La formazione approfondita comprende le seguenti competenze operative:
 
 # Sezione 5: Piano di formazione e cultura generale
 
-###### Art. 9 Piano di formazione[^12]
+###### Art. 9 Piano di formazione[^14]
 
 <sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione emanato dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
 
@@ -139,11 +139,11 @@ Il piano di formazione:
 - d. definisce l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata della formazione di base;
 - e. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
 
-<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^13]
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^15]
 
 ###### Art. 10 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^14] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^16] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
@@ -156,7 +156,7 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 - c. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo dell’elettronico AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
 - d. diploma di formazione professionale superiore di livello terziario in ambito pertinente e almeno due anni di esperienza professionale nel campo d’insegnamento.
 
-###### Art. 12[^15] Numero massimo di persone in formazione in azienda
+###### Art. 12[^17] Numero massimo di persone in formazione in azienda
 
 <sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
 
@@ -174,9 +174,9 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 
 <sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento, in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
 
-<sup>2–3</sup> …[^16]
+<sup>2–3</sup> …[^18]
 
-###### Art. 13a[^17] Rapporto di formazione
+###### Art. 13a[^19] Rapporto di formazione
 
 <sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. Per farlo si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
 
@@ -224,7 +224,7 @@ Nell’esame finale vengono esaminati i campi di qualificazione sotto elencati n
 
 - a. «lavoro pratico» sotto forma di lavoro pratico individuale (LPI) della durata di 36–120 ore o sotto forma di lavoro pratico prestabilito (LPP) della durata di 12–16 ore. L’autorità cantonale competente decide la forma d’esame. L’esame verte su una competenza operativa della formazione approfondita. La persona in formazione deve dimostrare di essere in grado di eseguire le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento, del materiale relativo ai corsi interaziendali e della letteratura specializzata;
 - b. «conoscenze professionali» della durata di 4–5 ore. L’esame si svolge in forma scritta;
-- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^18] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^20] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 ###### Art. 18 Superamento, calcolo e ponderazione delle note
 
@@ -247,7 +247,7 @@ La nota complessiva è data dalla media, arrotondata a un decimale, delle note d
 - d. cultura generale: 20 per cento;
 - e. nota relativa all’insegnamento professionale: 15 per cento.
 
-<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle 8 note delle pagelle semestrali relative all’insegnamento professionali.[^19]
+<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle 8 note delle pagelle semestrali relative all’insegnamento professionali.[^21]
 
 ###### Art. 19 Ripetizioni
 
@@ -274,7 +274,7 @@ Per il calcolo della nota complessiva valgono le note sotto elencate con la segu
 
 <sup>1</sup> Chi ha superato la procedura di qualificazione, riceve l’attestato federale di capacità (AFC).
 
-<sup>2</sup> L’attestato federale di capacità conferisce al titolare il diritto di avvalersi del titolo legalmente protetto di «elettronica AFC/elettronico AFC».[^20]
+<sup>2</sup> L’attestato federale di capacità conferisce al titolare il diritto di avvalersi del titolo legalmente protetto di «elettronica AFC/elettronico AFC».[^22]
 
 <sup>3</sup>
 
@@ -285,7 +285,7 @@ Nel certificato delle note figurano:
 
 # Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità per la formazione di base nell’industria metalmeccanica ed elettrica svizzera
 
-###### Art. 22[^21]
+###### Art. 22[^23]
 
 <sup>1</sup>
 
@@ -298,7 +298,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità per la forma
 
 <sup>2</sup> Le regioni linguistiche sono adeguatamente rappresentate.
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996 sulle commissioni[^22]. Essa si autocostituisce.
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996 sulle commissioni[^24]. Essa si autocostituisce.
 
 <sup>4</sup>
 
@@ -318,8 +318,8 @@ La Commissione svolge in particolare i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 21 agosto 1997[^23] concernente il tirocinio e l’esame finale di tirocinio per elettronici;
-- b. il programma del 21 agosto 1997[^24] per l’insegnamento professionale degli elettronici.
+- a. il regolamento del 21 agosto 1997[^25] concernente il tirocinio e l’esame finale di tirocinio per elettronici;
+- b. il programma del 21 agosto 1997[^26] per l’insegnamento professionale degli elettronici.
 
 <sup>2</sup>
 
@@ -327,7 +327,7 @@ Sono abrogati:
 
 - a. piano di formazione dell’8 novembre 2008 per elettronici AFC;
 - b. profilo di qualificazione del 4 agosto 2011 per elettronici AFC;
-- c. condizioni di riuscita del 4 agosto 2011 per elettronici AFC.[^25]
+- c. condizioni di riuscita del 4 agosto 2011 per elettronici AFC.[^27]
 
 ###### Art. 24 Disposizioni transitorie
 
@@ -335,7 +335,7 @@ Sono abrogati:
 
 <sup>2</sup> Fino al 31 dicembre 2014, chi ripete l’esame finale di tirocinio per elettronici viene valutato, su richiesta, in base al diritto previgente.
 
-###### Art. 24a[^26] Disposizioni transitorie per la modifica del 9 novembre 2015
+###### Art. 24a[^28] Disposizioni transitorie per la modifica del 9 novembre 2015
 
 <sup>1</sup> La modifica del 9 novembre 2015 si applica alle persone che hanno iniziato la formazione di elettronico AFC dopo il 1° gennaio 2016.
 
@@ -351,27 +351,29 @@ Sono abrogati:
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: Nuovo testo giusta il n. I 62 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^5]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^6]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016
-[^7]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
+[^5]: Nuovo testo giusta il n. I 62 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^7]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016
 [^8]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
 [^9]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^10]: Nuovo testo giusta il n. II 62 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^11]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^12]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^13]: Nuovo testo giusta il n. III 21 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^14]: RS 412.101.241
-[^15]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^16]: Abrogato il 9 nov. 2015, con effetto dal 1° gen. 2016.
-[^17]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^18]: RS 412.101.241
-[^19]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^20]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^10]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^11]: Nuovo testo giusta il n. II 62 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^12]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^13]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^14]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^15]: Nuovo testo giusta il n. III 21 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^16]: RS 412.101.241
+[^17]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^18]: Abrogato il 9 nov. 2015, con effetto dal 1° gen. 2016.
+[^19]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^20]: RS 412.101.241
 [^21]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^22]: RS 172.31
-[^23]: FF 1997 IV 771
-[^24]: FF 1997 IV 771
-[^25]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^26]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^22]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^23]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^24]: [RU 1996 1651, 2000 1157, 2008 5949 II]
+[^25]: FF 1997 IV 771
+[^26]: FF 1997 IV 771
+[^27]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^28]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
