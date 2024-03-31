@@ -4,8 +4,8 @@ sr: "412.101.221.89"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/851"
 title: "Ordinanza della SEFRI del 5 novembre 2012 sulla formazione professionale di base Costruttrice d'impianti e apparecchi/Costruttore d'impianti e apparecchi con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2023-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/851/20230217/it/xml/fedlex-data-admin-ch-eli-cc-2012-851-20230217-it-xml-3.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/851/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2012-851-20240401-it-xml-10.xml"
 format: "akn"
 ---
 
@@ -13,22 +13,20 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Costruttrice d’impianti e apparecchi/<br>Costruttore d’impianti e apparecchi <br>con attestato federale di capacità (AFC)
 
-del 5 novembre 2012 (Stato 17 febbraio 2023)
+del 5 novembre 2012 (Stato 1° aprile 2024)
 
 | 44727 | Anlagen- und Apparatebauerin EFZ/ Anlagen- und Apparatebauer EFZ Constructrice d’appareils industriels CFC/ Constructeur d’appareils industriels CFC Costruttrice d’impianti e apparecchi AFC/ Costruttore d’impianti e apparecchi AFC |
 |---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:[^4]
+ordina:[^5]
 
 # Sezione 1: Oggetto e durata
 
 ###### Art. 1 Profilo professionale
-
-<sup>1</sup>
 
 I costruttori d’impianti e apparecchi di livello AFC svolgono, in particolare, le seguenti attività e si contraddistinguono per i seguenti comportamenti:
 
@@ -48,7 +46,6 @@ La formazione professionale è strutturata in:
 
 - a. formazione di base;
 - b. formazione complementare; e
-- c. formazione approfondita.
 
 # Sezione 2: Obiettivi ed esigenze
 
@@ -93,7 +90,7 @@ La formazione approfondita comprende le seguenti competenze operative:
 - s.14 fabbricare pezzi forgiati;
 - s.15 verificare i prodotti ed eseguire la manutenzione degli strumenti di misura;
 - s.16 fabbricare componenti e apparecchiature;
-- [tab] s.17 pianificare e montare impianti di produzione e metterli in servizio;
+- s.17 pianificare e montare impianti di produzione e metterli in servizio;
 - s.18 pianificare, impartire e analizzare sequenze di formazione;
 
 <sup>5</sup> Durante la formazione approfondita, ogni persona in formazione acquisisce almeno due competenze operative. La formazione approfondita viene impartita negli ultimi due anni di tirocinio.
@@ -106,7 +103,7 @@ La formazione approfondita comprende le seguenti competenze operative:
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 6[^5]
+###### Art. 6[^6]
 
 <sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
@@ -114,7 +111,7 @@ La formazione approfondita comprende le seguenti competenze operative:
 
 <sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^7] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -173,7 +170,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 10 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
@@ -219,7 +216,7 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 
 ###### Art. 15 Formazione nei corsi interaziendali
 
-<sup>1</sup> Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in formazione nei corsi frequentati mediante controlli delle competenze.
+Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in formazione nei corsi frequentati mediante controlli delle competenze.
 
 # Sezione 8: Procedure di qualificazione
 
@@ -246,23 +243,24 @@ Nelle procedure di qualificazione si deve dimostrare di aver acquisito le compet
 
 ###### Art. 18 Durata e svolgimento della procedura di qualificazione con esame finale
 
-<sup>1</sup> Nella procedura di qualificazione con esame finale vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
+<sup>1</sup>
 
-a. «esame parziale», della durata di undici ore. L’esame ha luogo verso la fine del secondo anno di formazione professionale di base. Sono oggetto d’esame lavori professionali di base. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
+Nella procedura di qualificazione con esame finale vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
 
-b.[^7] «lavoro pratico», sotto forma di lavoro pratico individuale (LPI) della durata da 24 a 80 ore o sotto forma di lavoro pratico prestabilito (LPP) della durata da 12 a 16 ore. L’autorità cantonale competente decide la forma d’esame. Il campo di qualificazione verte su una competenza operativa relativa alla formazione approfondita e ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
-
+- a. «esame parziale», della durata di undici ore. L’esame ha luogo verso la fine del secondo anno di formazione professionale di base. Sono oggetto d’esame lavori professionali di base. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
+- b.[^9] «lavoro pratico», sotto forma di lavoro pratico individuale (LPI) della durata da 24 a 80 ore o sotto forma di lavoro pratico prestabilito (LPP) della durata da 12 a 16 ore. L’autorità cantonale competente decide la forma d’esame. Il campo di qualificazione verte su una competenza operativa relativa alla formazione approfondita e ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - c. «conoscenze professionali», della durata di quattro ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame si svolge unicamente in forma scritta;
-- d. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- d. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
 ###### Art. 19 Superamento dell’esame finale, calcolo e ponderazione delle note
 
-<sup>1</sup> La procedura di qualificazione con esame finale è superata se:
+<sup>1</sup>
 
-a. per il campo di qualificazione «esame parziale» viene attribuito il 4 o una nota superiore; e
+La procedura di qualificazione con esame finale è superata se:
 
+- a. per il campo di qualificazione «esame parziale» viene attribuito il 4 o una nota superiore; e
 - b. per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una nota superiore; e
 - c. la media della nota del campo di qualificazione «conoscenze professionali» e della nota relativa all’insegnamento professionale raggiunge o supera il 4; e
 - d. la nota complessiva raggiunge o supera il 4.
@@ -351,8 +349,10 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 28 marzo 2002[^9] concernente il tirocinio e l’esame finale di tirocinio – costruttore d’impianti e apparecchi;
-- b. il programma del 28 marzo 2002[^10] per l’insegnamento professionale – costruttore d’impianti e apparecchi;<sup>2</sup> È revocata l’approvazione del regolamento del 18 marzo 2002 concernente i corsi d’introduzione per costruttori d’impianti e apparecchi.
+- a. il regolamento del 28 marzo 2002[^11] concernente il tirocinio e l’esame finale di tirocinio – costruttore d’impianti e apparecchi;
+- b. il programma del 28 marzo 2002[^12] per l’insegnamento professionale – costruttore d’impianti e apparecchi;
+
+<sup>2</sup> È revocata l’approvazione del regolamento del 18 marzo 2002 concernente i corsi d’introduzione per costruttori d’impianti e apparecchi.
 
 ###### Art. 25 Disposizioni transitorie
 
@@ -370,11 +370,13 @@ Sono abrogati:
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: Nuovo testo giusta il n. I 138 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^5]: Nuovo testo giusta il n. II 138 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: RS 412.101.241
-[^7]: Correzione del 17 feb. 2023 (RU 2023 76).
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
+[^5]: Nuovo testo giusta il n. I 138 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Nuovo testo giusta il n. II 138 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^8]: RS 412.101.241
-[^9]: FF 2002 6555
-[^10]: FF 2002 6555
+[^9]: Correzione del 17 feb. 2023 (RU 2023 76).
+[^10]: RS 412.101.241
+[^11]: FF 2002 6555
+[^12]: FF 2002 6555
