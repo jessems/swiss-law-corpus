@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.2"
 title: "Kantonale Verordnung über Massnahmen zur Unterstützung der Sicherheit von Minderheiten mit besonderen Schutzbedürfnissen"
 lang: "de"
-version: "2022-10-01"
-source: "https://zh.odat.ch/cc/551.2-118.html"
+version: "2024-04-01"
+source: "https://zh.odat.ch/cc/551.2-125.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34046"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -40,7 +40,7 @@ Diese Verordnung regelt die Gewährung von Unterstützung des Kantons und der Ge
 
 <sup>2</sup> Sie vermindert sich in der Höhe des Beitrags, den die betroffene Gemeinde leistet.
 
-<sup>3</sup> Die Beiträge des Kantons betragen insgesamt höchstens 1 Mio. Franken jährlich.
+<sup>3</sup> Die Beiträge des Kantons betragen insgesamt höchstens 2 Mio. Franken jährlich.[^5]
 
 ###### § 5 c. Verfahren
 
@@ -58,3 +58,4 @@ Gesuche um finanzielle Unterstützung sind bei der Sicherheitsdirektion und bei 
 [^2]: Inkrafttreten: 1. Oktober 2022.
 [^3]: SR 311.039.6.
 [^4]: LS 132.2.
+[^5]: Fassung gemäss RRB vom 24. Januar 2024 (OS 79, 163; ABl 2024-02-02). In Kraft seit 1. April 2024.
