@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.300"
 title: "Einführungsgesetz zum Schlichtungs- und Schiedsgerichtsverfahren nach eidgenössischem Sozialversicherungsrecht"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/51141/rm"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/242165/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9683"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 Lescha introductiva tar la procedura da mediaziun e tar la
 procedura davant la dretgira da cumpromiss tenor il dretg
 federal d'assicuranza sociala (LItPMC)
-dals 31-08-2006 (versiun dals 01-01-2011)
+dals 31-08-2006 (versiun dals 01-04-2024)
 
 Il cussegl grond dal chantun Grischun1),
-sa basond sin ils art. 31 e 56 da la constituziun chantunala 2),
-suenter avair gì invista da la missiva da la regenza dals 30 da matg 2006 3),
+sa basond sin ils art. 31 e 56 da la constituziun chantunala2),
+suenter avair gì invista da la missiva da la regenza dals 30 da matg 20063),
 concluda:
 
 1. Cumpetenza ed organisaziun
@@ -88,7 +88,7 @@ Art. 6
 Recusaziun
 1
 La recusaziun sa drizza tenor las disposiziuns da la lescha davart la giurisdicziun
-administrativa1). *
+administrativa4). *
 2
 La parsura u il parsura da la dretgira administrativa giuditgescha sco suletta
 instanza chantunala objecziuns da recusaziun dispitaivlas.
@@ -103,10 +103,10 @@ Per sesidas e per il studi d'actas survegnan las commembras ed ils commembers da
 la dretgira da cumpromiss ina diaria che na dastga betg sutpassar la summa da 300
 francs e betg surpassar la summa da 500 francs.
 3
-La dretgira administrativa regla ils detagls en in'ordinaziun 2) ed adatta
+La dretgira administrativa regla ils detagls en in'ordinaziun 5) ed adatta
 periodicamain la diaria a la chareschia.
-1)
-2)
+4)
+5)
 
 2
 
@@ -121,7 +121,7 @@ Ils custs da la procedura da mediaziun e da la procedura davant la dretgira da
 cumpromiss ston vegnir surpigliads.
 2
 Ils custs, l'indemnisaziun da las partidas e la giurisdicziun gratuita sa drizzan tenor
-las disposiziuns da la lescha davart la giurisdicziun administrativa 2).
+las disposiziuns da la lescha davart la giurisdicziun administrativa6).
 3
 Cunter decisiuns dal post da mediaziun e da la dretgira da cumpromiss concernent
 la giurisdicziun gratuita po vegnir fatg recurs entaifer 10 dis tar la dretgira
@@ -144,6 +144,9 @@ pretensiun da dretg.
 3
 Tras l'inoltraziun da la dumonda da mediaziun daventa la chaussa en dispita
 pendenta.
+4
+Il traffic electronic sa drizza tenor las disposiziuns da la lescha davart la
+giurisdicziun administrativa7). *
 Art. 10
 2. cuntraplant
 1
@@ -158,6 +161,16 @@ naufragi.
 2
 L'extract dal protocol sto cuntegnair la designaziun da las partidas e lur pretensiuns
 da dretg.
+
+6)
+7)
+
+DG 370.100
+DG 370.100
+
+3
+
+370.300
 Art. 12
 
 Dretgira da cumpromiss
@@ -166,15 +179,7 @@ Dretgira da cumpromiss
 Per la partida che ha appellà sco emprima il post da mediaziun fixescha la parsura
 u il parsura da la dretgira da cumpromiss in termin da 30 dis per inoltrar il plant.
 Quest termin po vegnir prolungà ina giada.
-2)
-
-DG 370.100
-
-3
-
-370.300
 2
-
 Sch'ina instanza da mediaziun, ch'è vegnida engaschada tras in contract, è stada en
 funcziun, sto il plant vegnir inoltrà en scrit a la dretgira da cumpromiss, e quai
 entaifer 30 dis dapi la communicaziun dal naufragi da la tractativa da mediaziun.
@@ -199,13 +204,13 @@ applitgadas las disposiziuns da procedura da questa lescha.
 Art. 16
 Referendum ed entrada en vigur
 1
-Questa lescha è suttamessa al referendum facultativ 1).
+Questa lescha è suttamessa al referendum facultativ8).
 2
-La regenza fixescha il termin da l'entrada en vigur 2).
+La regenza fixescha il termin da l'entrada en vigur9).
 
-1)
+8)
 
-2)
+9)
 
 4
 
@@ -219,21 +224,26 @@ Tabella da las modificaziuns - tenor conclus
 Conclus
 31-08-2006
 16-06-2010
+16-06-2010
 
 Entrada en vigur
 01-01-2007
 01-01-2011
+01-04-2024
 
 Element
 relasch
 Art. 6 al. 1
+Art. 9 al. 4
 
 Modificaziun
 emprima versiun
 midada
+integraziun
 
 Publicaziun en la CUL
 2010, 2553
+2024-006
 
 5
 
@@ -243,20 +253,25 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 6 al. 1
+Art. 9 al. 4
 
 6
 
 Conclus
 31-08-2006
 16-06-2010
+16-06-2010
 
 Entrada en vigur
 01-01-2007
 01-01-2011
+01-04-2024
 
 Modificaziun
 emprima versiun
 midada
+integraziun
 
 Publicaziun en la CUL
 2010, 2553
+2024-006
