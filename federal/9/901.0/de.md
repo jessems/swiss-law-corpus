@@ -4,8 +4,8 @@ sr: "901.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/136"
 title: "Bundesgesetz vom 6. Oktober 2006 über Regionalpolitik"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/136/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2007-136-20130101-de-xml-3.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/136/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2007-136-20240401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Bundesgesetz<br>über Regionalpolitik
 
-vom 6. Oktober 2006 (Stand am 1. Januar 2013)
+vom 6. Oktober 2006 (Stand am 1. April 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -89,11 +89,11 @@ Mit Finanzhilfen kann die schweizerische Beteiligung an Programmen, Projekten un
 
 <sup>4</sup> Bei der Förderung der grenzüberschreitenden Zusammenarbeit sind die europäische und die nationale territoriale Zusammenarbeit sowie ihre Umsetzung und ihr Zeitplan zu berücksichtigen.
 
-###### Art. 7 Darlehen für Infrastrukturvorhaben
+###### Art. 7 Darlehen und A-Fonds-perdu-Beiträge für Infrastrukturvorhaben[^3]
 
 <sup>1</sup>
 
-Der Bund kann zinsgünstige oder zinslose Darlehen für die Finanzierung von Infrastrukturvorhaben gewähren, soweit diese:
+Der Bund kann zinsgünstige oder zinslose Darlehen für die Finanzierung von Infrastrukturvorhaben sowie A-Fonds-perdu-Beiträge für die Finanzierung von kleinen Infrastrukturvorhaben gewähren, soweit diese:[^4]
 
 - a. in einem direkten Zusammenhang mit der Realisierung und der Weiterführung von Vorhaben nach Artikel 4 stehen;
 - b. Bestandteil eines Wertschöpfungssystems sindund zu dessen Stärkung beitragen; oder
@@ -101,11 +101,13 @@ Der Bund kann zinsgünstige oder zinslose Darlehen für die Finanzierung von Inf
 
 <sup>2</sup>
 
-Diese Darlehen können nur für Infrastrukturvorhaben gewährt werden:
+Die Darlehen und A-Fonds-perdu-Beiträge nach Absatz 1 können nur für Infrastrukturvorhaben gewährt werden:[^5]
 
 - a. deren Nutzen zum grössten Teil in Regionen anfällt, die mehrheitlich spezifische Entwicklungsprobleme und Entwicklungsmöglichkeiten des Berggebietes und des weiteren ländlichen Raumes aufweisen;
 - b. an deren Finanzierung sich der Kanton mindestens gleichwertig beteiligt; und
 - c. die der Bund nicht schon auf andere Weise unterstützt.
+
+<sup>3</sup> Der Bundesrat legt die Kriterien für die Gewährung und den Höchstbetrag der A‑Fonds-perdu-Beiträge unter Berücksichtigung der Teuerung fest.[^6]
 
 ###### Art. 8 Verzinsung, Rückzahlung der Darlehen und Darlehensverluste
 
@@ -117,27 +119,27 @@ Diese Darlehen können nur für Infrastrukturvorhaben gewährt werden:
 
 ###### Art. 9 Allgemeine Voraussetzungen und Bedingungen
 
-<sup>1</sup> Alle Empfängerinnen und Empfänger von Finanzhilfen nach den Artikeln 4–6 und von Darlehen nach Artikel 7 haben sich angemessen mit eigenen Mitteln am Vorhaben zu beteiligen.
+<sup>1</sup> Alle Empfängerinnen und Empfänger von Finanzhilfen nach den Artikeln 4–7 haben sich angemessen mit eigenen Mitteln am Vorhaben zu beteiligen.[^7]
 
 <sup>2</sup> Sie ergreifen geeignete Massnahmen zur Überwachung der Realisierung und zur Evaluation der geförderten Vorhaben.
 
 <sup>3</sup> Den Zielen der raumrelevanten Sektoralpolitiken des Bundes und der Raumplanung ist soweit möglich Rechnung zu tragen.
 
-<sup>4</sup> Die Finanzhilfen und die Darlehen können im Einzelfall von weiteren Bedingungen abhängig gemacht oder mit weiteren Auflagen verknüpft werden.
+<sup>4</sup> Die Finanzhilfen können im Einzelfall von weiteren Bedingungen abhängig gemacht oder mit weiteren Auflagen verknüpft werden.[^8]
 
 ###### Art. 10 Berggebiet und weiterer ländlicher Raum
 
 Der Bundesrat legt zusammen mit den Kantonen das Gebiet fest, welches mehrheitlich spezifische Entwicklungsprobleme und Entwicklungsmöglichkeiten des Berggebietes und des weiteren ländlichen Raumes aufweist (Art. 4 Abs. 2 Bst. b und 7 Abs. 2 Bst. a).
 
-###### Art. 11 Ausrichtung der Finanzhilfen und Darlehen
+###### Art. 11[^9] Ausrichtung der Finanzhilfen
 
-<sup>1</sup> Die Finanzhilfen nach den Artikeln 4–6 und die Darlehen nach Artikel 7 werden auf der Grundlage von Programmvereinbarungen in Form von Pauschalbeträgen ausgerichtet.
+<sup>1</sup> Die Finanzhilfen nach den Artikeln 4–7 werden auf der Grundlage von Programmvereinbarungen in Form von Pauschalbeträgen ausgerichtet.
 
-<sup>2</sup> Die Höhe der Finanzhilfen und Darlehen richtet sich nach der Gesamtwirkung der Programme und Massnahmen.
+<sup>2</sup> Die Höhe der Finanzhilfen richtet sich nach der Gesamtwirkung der Programme und Massnahmen.
 
 ###### Art. 12 Steuererleichterungen
 
-<sup>1</sup> Soweit ein Kanton Steuererleichterungen nach Artikel 23 Absatz 3 des Bundesgesetzes vom 14. Dezember 1990[^3] über die Harmonisierung der direkten Steuern der Kantone und Gemeinden gewährt, kann der Bund für die direkte Bundessteuer ebenfalls Steuererleichterungen gewähren.
+<sup>1</sup> Soweit ein Kanton Steuererleichterungen nach Artikel 23 Absatz 3 des Bundesgesetzes vom 14. Dezember 1990[^10] über die Harmonisierung der direkten Steuern der Kantone und Gemeinden gewährt, kann der Bund für die direkte Bundessteuer ebenfalls Steuererleichterungen gewähren.
 
 <sup>2</sup>
 
@@ -179,7 +181,7 @@ Die Bundesversammlung legt in einem Mehrjahresprogramm fest:
 
 <sup>2</sup> Sie stellen zusammen mit den Entwicklungsträgern und den regionalen Geschäftsstellen oder anderen regionalen Akteuren die Koordination der regions- und kantonsübergreifenden sowie der grenzüberschreitenden Vorhaben sicher.
 
-<sup>3</sup> Sie entscheiden im Rahmen der verfügbaren Mittel, für welche Vorhaben Finanzhilfen oder Darlehen gewährt werden.
+<sup>3</sup> Sie entscheiden im Rahmen der verfügbaren Mittel, für welche Vorhaben Finanzhilfen gewährt werden.[^11]
 
 ###### Art. 16 Programmvereinbarungen und finanzielle Beteiligung der Kantone
 
@@ -201,7 +203,7 @@ Der Bundesrat sorgt für die wissenschaftliche Evaluation des Mehrjahresprogramm
 
 <sup>1</sup> Der Kanton entscheidet über die Gewährung kantonaler Steuererleichterungen. Er leitet das Gesuch mit seinen Entscheiden und Anträgen an das Staatssekretariat für Wirtschaft (SECO) weiter.
 
-<sup>2</sup> Das SECO prüft die Gesuche zuhanden des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)[^4]. Dieses entscheidet über die Einräumung und das Ausmass von Steuererleichterungen bei der direkten Bundessteuer.
+<sup>2</sup> Das SECO prüft die Gesuche zuhanden des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)[^12]. Dieses entscheidet über die Einräumung und das Ausmass von Steuererleichterungen bei der direkten Bundessteuer.
 
 <sup>3</sup> Die Steuererleichterungen bei der direkten Bundessteuer werden, nach Massgabe des vom WBF getroffenen Entscheides und im Einvernehmen mit dem Eidgenössischen Finanzdepartement, von der für die Veranlagung der Unternehmen zuständigen kantonalen Behörde verfügt.
 
@@ -215,7 +217,7 @@ Der Bundesrat entscheidet, wie die Zusammenarbeit mit den Kantonen, dem Berggebi
 
 <sup>1</sup> Der Bund äufnet zur Finanzierung der Massnahmen nach diesem Gesetz einen Fonds für Regionalentwicklung.
 
-<sup>2</sup> Die jährlichen Zinserträge, Rückzahlungen und Garantieleistungen aus den Darlehen, welche nach dem Bundesgesetz vom 21. März 1997[^5] über Investitionshilfe für Berggebiete (IHG) zugesichert und ausbezahlt worden sind, und aus den Darlehen, die nach Artikel 7 gewährt werden, sind dem Fonds für Regionalentwicklung gutzuschreiben.
+<sup>2</sup> Die jährlichen Zinserträge, Rückzahlungen und Garantieleistungen aus den Darlehen, welche nach dem Bundesgesetz vom 21. März 1997[^13] über Investitionshilfe für Berggebiete (IHG) zugesichert und ausbezahlt worden sind, und aus den Darlehen, die nach Artikel 7 gewährt werden, sind dem Fonds für Regionalentwicklung gutzuschreiben.
 
 <sup>3</sup> Die Fondsentnahmen und Darlehenskonditionen sind unter Berücksichtigung der Verluste aus laufenden Darlehen, den Zinserträgen und der Teuerung festzulegen. Soweit möglich ist eine längerfristige Werterhaltung des Fonds anzustreben.
 
@@ -239,11 +241,11 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 ###### Art. 25 Übergangsbestimmungen
 
-<sup>1</sup> Die Mittel des Investitionshilfefonds nach Artikel 14 IHG[^6] werden auf den Zeitpunkt des Inkrafttretens dieses Gesetzes in den Fonds für Regionalentwicklung überführt.
+<sup>1</sup> Die Mittel des Investitionshilfefonds nach Artikel 14 IHG[^14] werden auf den Zeitpunkt des Inkrafttretens dieses Gesetzes in den Fonds für Regionalentwicklung überführt.
 
 <sup>2</sup> Für die Investitionshilfedarlehen gelten bis zu deren vollständiger Rückzahlung die Bestimmungen des IHG.
 
-<sup>3</sup> Die Auszahlung der Verpflichtungen, welche gestützt auf das IHG, das Bundesgesetz vom 8. Oktober 1999[^7] über die Förderung der schweizerischen Beteiligung an die Gemeinschaftsinitiative für grenzüberschreitende, transnationale und interregionale Zusammenarbeit (INTERREG III) in den Jahren 2000–2006, den Bundesbeschluss vom 21. März 1997[^8] über die Unterstützung des Strukturwandels im ländlichen Raum und den Artikel 6*a* des Bundesbeschlusses vom 6. Oktober 1995[^9] zugunsten wirtschaftlicher Erneuerungsgebiete vom Bund eingegangen wurden, wird nach Inkrafttreten dieses Gesetzes durch den Fonds für Regionalentwicklung sichergestellt.
+<sup>3</sup> Die Auszahlung der Verpflichtungen, welche gestützt auf das IHG, das Bundesgesetz vom 8. Oktober 1999[^15] über die Förderung der schweizerischen Beteiligung an die Gemeinschaftsinitiative für grenzüberschreitende, transnationale und interregionale Zusammenarbeit (INTERREG III) in den Jahren 2000–2006, den Bundesbeschluss vom 21. März 1997[^16] über die Unterstützung des Strukturwandels im ländlichen Raum und den Artikel 6*a* des Bundesbeschlusses vom 6. Oktober 1995[^17] zugunsten wirtschaftlicher Erneuerungsgebiete vom Bund eingegangen wurden, wird nach Inkrafttreten dieses Gesetzes durch den Fonds für Regionalentwicklung sichergestellt.
 
 ###### Art. 26 Referendum und Inkrafttreten
 
@@ -251,7 +253,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Jan. 2008[^10] <br>Art. 14 und 22: 15. März 2007[^11]
+Datum des Inkrafttretens: 1. Jan. 2008[^18] <br>Art. 14 und 22: 15. März 2007[^19]
 
 Anhang
 
@@ -263,28 +265,36 @@ I
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Bundesgesetz vom 8. Oktober 1999[^12] über die Förderung der schweizerischen Beteiligung an der Gemeinschaftsinitiative für grenzüberschreitende, transnationale und interregionale Zusammenarbeit (INTERREG III) in den Jahren 2000–2006.
-- 2. Bundesgesetz vom 21. März 1997[^13] über Investitionshilfe für Berggebiete.
-- 3. Bundesbeschluss vom 21. März 1997[^14] über die Unterstützung des Strukturwandels im ländlichen Raum.
-- 4. Bundesbeschluss vom 6. Oktober 1995[^15] zugunsten wirtschaftlicher Erneuerungsgebiete
+- 1. Bundesgesetz vom 8. Oktober 1999[^20] über die Förderung der schweizerischen Beteiligung an der Gemeinschaftsinitiative für grenzüberschreitende, transnationale und interregionale Zusammenarbeit (INTERREG III) in den Jahren 2000–2006.
+- 2. Bundesgesetz vom 21. März 1997[^21] über Investitionshilfe für Berggebiete.
+- 3. Bundesbeschluss vom 21. März 1997[^22] über die Unterstützung des Strukturwandels im ländlichen Raum.
+- 4. Bundesbeschluss vom 6. Oktober 1995[^23] zugunsten wirtschaftlicher Erneuerungsgebiete
 
 II
 
-…[^16]
+…[^24]
 
 [^1]: SR 101
 [^2]: BBl 2006 231
-[^3]: SR 642.14
-[^4]: Ausdruck gemäss Ziff. I 26 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^5]: [AS 1997 2995, 2000 179 187 Art. 9, 2002 290 2504,2003 267, 2004 3439 Art. 1, 2006 2197 Anhang Ziff. 122 2359 Art. 1]
-[^6]: [AS 1997 2995, 2000 179 187 Art. 9, 2002 290 2504,2003 267, 2004 3439 Art. 1, 2006 2197 Anhang Ziff. 122 2359 Art. 1]
-[^7]: [AS 2000 609, 2006 4275]
-[^8]: [AS 1997 1610, 2000 187 Art. 11, 2006 2197 Anhang Ziff. 124 4297]
-[^9]: [AS 1996 1918, 2001 1911, 2006 2197 Anhang Ziff. 144 4301]
-[^10]: V vom 28. November 2007 (AS 2007 6861)
-[^11]: BRB vom 28. Febr. 2007
-[^12]: [AS 2000 609, 2006 4275]
-[^13]: [AS 1997 2995, 2000 179 187 Art. 9, 2002 290 2504,2003 267, 2004 3439 Art. 1, 2006 2197 Anhang Ziff. 122 2359 Art. 1]
-[^14]: [AS 1997 1610, 2000 187 Art. 11, 2006 2197 Anhang Ziff. 124 4297]
-[^15]: [AS 1996 1918, 2001 1911, 2006 2197 Anhang Ziff. 144 4301]
-[^16]: Die Änderung kann unter AS 2007 681 konsultiert werden.
+[^3]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. April 2024 (AS 2024 86; BBl2023 664).
+[^4]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. April 2024 (AS 2024 86; BBl2023 664).
+[^5]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. April 2024 (AS 2024 86; BBl2023 664).
+[^6]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. April 2024 (AS 2024 86; BBl2023 664).
+[^7]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. April 2024 (AS 2024 86; BBl2023 664).
+[^8]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. April 2024 (AS 2024 86; BBl2023 664).
+[^9]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. April 2024 (AS 2024 86; BBl2023 664).
+[^10]: SR 642.14
+[^11]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023, in Kraft seit 1. April 2024 (AS 2024 86; BBl2023 664).
+[^12]: Ausdruck gemäss Ziff. I 26 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^13]: [AS 1997 2995; 2000 179, 187 Art. 9; 2002 290, 2504;2003 267; 2004 3439 Art. 1; 2006 2197 Anhang Ziff. 122, 2359 Art. 1]
+[^14]: [AS 1997 2995; 2000 179, 187 Art. 9; 2002 290, 2504;2003 267; 2004 3439 Art. 1; 2006 2197 Anhang Ziff. 122, 2359 Art. 1]
+[^15]: [AS 2000 609; 2006 4275]
+[^16]: [AS 1997 1610; 2000 187 Art. 11; 2006 2197 Anhang Ziff. 124, 4297]
+[^17]: [AS 1996 1918; 2001 1911; 2006 2197 Anhang Ziff. 144, 4301]
+[^18]: V vom 28. November 2007 (AS 2007 6861)
+[^19]: BRB vom 28. Febr. 2007
+[^20]: [AS 2000 609; 2006 4275]
+[^21]: [AS 1997 2995; 2000 179, 187 Art. 9; 2002 290, 2504;2003 267; 2004 3439 Art. 1; 2006 2197 Anhang Ziff. 122, 2359 Art. 1]
+[^22]: [AS 1997 1610; 2000 187 Art. 11; 2006 2197 Anhang Ziff. 124, 4297]
+[^23]: [AS 1996 1918; 2001 1911; 2006 2197 Anhang Ziff. 144, 4301]
+[^24]: Die Änderung kann unter AS 2007 681 konsultiert werden.
