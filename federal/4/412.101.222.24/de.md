@@ -4,25 +4,25 @@ sr: "412.101.222.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/630"
 title: "Verordnung des SBFI vom 25. Oktober 2016 über die berufliche Grundbildung Geigenbauerin/Geigenbauer mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2018-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/630/20180801/de/xml/fedlex-data-admin-ch-eli-cc-2016-630-20180801-de-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/630/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2016-630-20240401-de-xml-4.xml"
 format: "akn"
 ---
 
 412.101.222.24
 
-Verordnung des SBFI<br>über die berufliche Grundbildung<br>Geigenbauerin/Geigenbauer <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+Verordnung des SBFI<br>über die berufliche Grundbildung <br>Geigenbauerin/Geigenbauer <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 25. Oktober 2016 (Stand am 1. August 2018)
+vom 25. Oktober 2016 (Stand am 1. April 2024)
 
 | 54213 | Geigenbauerin EFZ/Geigenbauer EFZ Luthière CFC/Luthier CFC Liutaia AFC/Liutaio AFC |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
-verordnet:*[^4]*
+verordnet:[^5]
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -91,7 +91,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 5[^5]
+###### Art. 5[^6]
 
 <sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
@@ -99,7 +99,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 <sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^7] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -125,7 +125,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Geringfügige Abweichungen von der vorgegebenen Anzahl Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes. Die Kantone können neben der Landessprache des Schulortes andere Unterrichtssprachen zulassen.
 
@@ -153,7 +153,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisation der Arbeitswelt vor.[^8]
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^9] der zuständigen Organisation der Arbeitswelt vor.[^10]
 
 <sup>2</sup>
 
@@ -165,9 +165,9 @@ Der Bildungsplan hat folgenden Inhalt:
   - 2. der Übersicht über die Handlungskompetenzbereiche und die Handlungskompetenzen;
   - 3. dem Anforderungsniveau des Berufes.
 - b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
-- c.[^9] …
+- c.[^11] …
 
-<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität mit Angabe der Bezugsquelle.[^10]
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität mit Angabe der Bezugsquelle.[^12]
 
 # 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
@@ -204,7 +204,7 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 <sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
-<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen. Sie halten die getroffenen Entscheide und vereinbarten Massnahmen schriftlich fest.[^11]
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen. Sie halten die getroffenen Entscheide und vereinbarten Massnahmen schriftlich fest.[^13]
 
 <sup>3</sup> Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
 
@@ -216,7 +216,7 @@ Die Berufsfachschulen dokumentieren die Leistungen der Lernenden in den unterric
 
 ###### Art. 15 Leistungsdokumentation in den überbetrieblichen Kursen
 
-<sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in Form je eines Kompetenznachweises der Kurse 2, 3 und 5.[^12]
+<sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in Form je eines Kompetenznachweises der Kurse 2, 3 und 5.[^14]
 
 <sup>2</sup> Die Kompetenznachweise werden in Noten ausgedrückt. Diese fliessen ein in die Berechnung der Erfahrungsnote.
 
@@ -258,7 +258,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3 | Durchführen von Servicearbeiten und Reparaturen von Streichinstrumenten Arbeiten an Bögen | 40 % |
 | 4 | Fachgespräch | 10 % |
 
-- b. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^13] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^15] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -288,7 +288,7 @@ Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Not
 
 - a. Kurs 2 (Maschinen): 25 %;
 - b. Kurs 3 (Dokumentation): 25 %;
-- c. Kurs 5 (Reparieren/Restaurieren): 50 %.[^14]
+- c. Kurs 5 (Reparieren/Restaurieren): 50 %.[^16]
 
 <sup>6</sup>
 
@@ -306,7 +306,7 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 
 <sup>3</sup> Wird die Abschlussprüfung ohne erneuten Besuch des Unterrichts in den Berufskenntnissen wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der Unterricht in den Berufskenntnissen während mindestens zwei Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
-<sup>4</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden die Kurse 2 und 3 wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.[^15]
+<sup>4</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden die Kurse 2 und 3 wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.[^17]
 
 ###### Art. 21 Qualifikationen ausserhalb eines geregelten Bildungsgangs (Spezialfall)
 
@@ -351,7 +351,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität fürGeigenbau
 Für die Zusammensetzung gilt überdies:
 
 - a. Eine paritätische Vertretung beider Geschlechter ist anzustreben.
-- b. Die Sprachregionen müssen gebührend vertreten sein.[^16]
+- b. Die Sprachregionen müssen gebührend vertreten sein.[^18]
 
 <sup>3</sup> Die Kommission konstituiert sich selbst.
 
@@ -362,7 +362,7 @@ Sie hat insbesondere folgende Aufgaben:
 - a. Sie überprüft diese Verordnung und den Bildungsplan mindestens alle fünf Jahre auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
 - b. Beobachtet sie Entwicklungen, die eine Änderung dieser Verordnung erfordern, so ersucht sie die zuständige Organisation der Arbeitswelt, dem SBFI die entsprechende Änderung zu beantragen.
 - c. Beobachtet sie Entwicklungen, die eine Anpassung des Bildungsplans erfordern, so stellt sie der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans.
-- d. Sie nimmt Stellung zu den Instrumenten zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität, insbesondere zu den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.[^17]
+- d. Sie nimmt Stellung zu den Instrumenten zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität, insbesondere zu den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.[^19]
 
 ###### Art. 24 Trägerschaft und Organisation der überbetrieblichen Kurse
 
@@ -380,8 +380,8 @@ Sie hat insbesondere folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 21. Dezember 1993[^18] über die Ausbildung und die Lehrabschlussprüfung der Geigenbauerin oder des Geigenbauers;
-- b. der Lehrplan vom 21. Dezember 1993[^19] für den beruflichen Unterricht der Geigenbauerin oder des Geigenbauers.
+- a. das Reglement vom 21. Dezember 1993[^20] über die Ausbildung und die Lehrabschlussprüfung der Geigenbauerin oder des Geigenbauers;
+- b. der Lehrplan vom 21. Dezember 1993[^21] für den beruflichen Unterricht der Geigenbauerin oder des Geigenbauers.
 
 ###### Art. 26 Übergangsbestimmungen
 
@@ -397,20 +397,22 @@ Diese Verordnung tritt am 1. Januar 2017 in Kraft.
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: Fassung gemäss Ziff. I 167 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^5]: Fassung gemäss Ziff. II 167 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^6]: SR 412.101.241
-[^7]: Der Bildungsplan vom 25. Okt. 2016 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
-[^8]: Fassung gemäss Ziff. I der V des SBFI vom 15. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2557).
-[^9]: Aufgehoben durch Ziff. V 5 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, mit Wirkung seit 1. Jan. 2018 (AS 2017 7331).
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: Fassung gemäss Ziff. I 167 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: Fassung gemäss Ziff. II 167 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^8]: SR 412.101.241
+[^9]: Der Bildungsplan vom 25. Okt. 2016 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
 [^10]: Fassung gemäss Ziff. I der V des SBFI vom 15. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2557).
-[^11]: Fassung gemäss Ziff. I der V des SBFI vom 15. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2557).
+[^11]: Aufgehoben durch Ziff. V 5 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, mit Wirkung seit 1. Jan. 2018 (AS 2017 7331).
 [^12]: Fassung gemäss Ziff. I der V des SBFI vom 15. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2557).
-[^13]: SR 412.101.241
+[^13]: Fassung gemäss Ziff. I der V des SBFI vom 15. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2557).
 [^14]: Fassung gemäss Ziff. I der V des SBFI vom 15. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2557).
-[^15]: Fassung gemäss Ziff. I der V des SBFI vom 15. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2557).
+[^15]: SR 412.101.241
 [^16]: Fassung gemäss Ziff. I der V des SBFI vom 15. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2557).
 [^17]: Fassung gemäss Ziff. I der V des SBFI vom 15. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2557).
-[^18]: BBl 2003 7078
-[^19]: BBl 2003 7078
+[^18]: Fassung gemäss Ziff. I der V des SBFI vom 15. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2557).
+[^19]: Fassung gemäss Ziff. I der V des SBFI vom 15. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2557).
+[^20]: BBl 2003 7078
+[^21]: BBl 2003 7078
