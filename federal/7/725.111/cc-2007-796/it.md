@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/796"
 title: "Ordinanza del 7 novembre 2007 sulle strade nazionali (OSN)"
 short: "OSN"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2007-796-20240101-it-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2007-796-20240401-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle strade nazionali
 
 (OSN)
 
-del 7 novembre 2007 (Stato 1° gennaio 2024)
+del 7 novembre 2007 (Stato 1° aprile 2024)
 
 Il Consiglio federale svizzero,
 
@@ -193,7 +193,7 @@ Il progetto esecutivo deve essere presentato per approvazione al DATEC, corredat
 - e. i profili trasversali in scala 1:100;
 - f. le dimensioni principali delle opere di costruzione;
 - g. il rapporto tecnico comprese le misure complementari;
-- [tab] g<sup>bis</sup>.[^16] breve rapporto sul traffico lento, se del caso;
+- g<sup>bis</sup>.[^16] breve rapporto sul traffico lento, se del caso;
 - h. il piano di drenaggio;
 - i. il rapporto sull’impatto ambientale, 3<sup>a</sup> tappa;
 - j. la stima dei costi;
@@ -496,7 +496,7 @@ Le unità territoriali per l’esecuzione della manutenzione corrente e degli in
 
 ###### Art. 50
 
-<sup>1</sup> Il DATEC emana istruzioni sulla sicurezza nelle gallerie. A tal fine si attiene alla direttiva 2004/54/CE del Parlamento europeo e del Consiglio, del 29 aprile 2004[^45], relativa ai requisiti minimi di sicurezza per le gallerie della Rete stradale transeuropea, o a una regolamentazione successiva.
+Il DATEC emana istruzioni sulla sicurezza nelle gallerie. A tal fine si attiene alla direttiva 2004/54/CE del Parlamento europeo e del Consiglio, del 29 aprile 2004[^45], relativa ai requisiti minimi di sicurezza per le gallerie della Rete stradale transeuropea, o a una regolamentazione successiva.
 
 ## Sezione 3: Gestione del traffico
 
@@ -572,7 +572,7 @@ Allegato 1
 
 (art. 32)
 
-# Tratti realizzati dai Cantoni nel quadro del completamento della rete delle strade nazionali approvata (stato: 31 dicembre 2017)
+# Tratti realizzati dai Cantoni nel quadro del completamento della rete delle strade nazionali approvata (stato: 31 dicembre 2023)
 
 Legenda:
 
@@ -584,72 +584,63 @@ Legenda:
 
 ## 1. Elenco dei tratti in cantiere
 
-| N | Cl. | Sez. | Denominazione | Numero di corsie | Lunghezza (km) in cantiere |
+| N | Cl. | Sez. | Denominazione | Numero di corsie | Lun-ghezza (km) in cantiere |
 |---|---|---|---|---|---|
-|  |  |  | Valais |  |  |
-| N09 | 2 | 55 | Sierre–Gampel | 2 + 2 | 8,0 |
-| N09 | 2 | 56 | Gampel–Brig-Glis | 2 + 2 | 17,0 |
+|  |  |  | Uri |  |  |
+| N04 | 2 | 09 | Neue Axenstrasse<br>Kantonsgrenze SZ–Flüelen (Sisikoner-Tunnel) | 2 | 3,5 |
+|  |  |  | Svitto |  |  |
+| N04 | 2 | 09 | Neue Axenstrasse<br>Anschluss Brunnen–Kantonsgrenze UR <br>(Morschacher- und Sisikoner-Tunnel) | 2 | 7,3 |
+|  |  |  | Obvaldo |  |  |
+| N08 | 2 | 53 | Lungern Nord–Giswil Süd | 2 | 4,0 |
+|  |  |  | Vallese |  |  |
+| N09 | 2 | 55 | Sierre–Gampel | 2+2 | 7,5 |
+| N09 | 2 | 56 | Gampel–Brig-Glis | 2+2 | 5,5 |
 
 ## 2. Elenco dei tratti in esercizio oggetto di lavori o pagamenti residui
 
-| N | Cl. | Sez. | Denominazione |  | Numero di corsie | Lunghezza (km) |
+| N | Cl. | Sez. | Denominazione |  | Numero di corsie | Lun-ghezza (km) |
 |---|---|---|---|---|---|---|
-|  |  |  | Zürich |  |  |  |
+|  |  |  | Zurigo |  |  |  |
 | N04 | 1 | 06 | Fildern–Knonau |  | 2 + 2 | 13,4 |
 | N1c | 1 | 04 | Bergermoos–Fildern |  | 2 + 2 | 5,2 |
-|  |  |  | Bern |  |  |  |
-| N16 | 2 | 02 | Moutier Est–Court |  | 2 / 2 + 2 | 7,8 |
+|  |  |  | Berna |  |  |  |
 | N05 | 2 | 09 | Biel Ost (Längfeld)–Biel Süd (Brüggmoos) |  | 2 + 2 | 7,1 |
 | N16 | 2 | 03 | Court–Loveresse |  | 2 / 2 + 2 | 8,8 |
-|  |  |  | Nidwalden |  |  |  |
-| N02 | 2 | 02 | Obkirchen-Acheregg |  | 2 / 2 + 2 | 1,8 |
-| N08 | 2 | 01 | Loppertunnel/Kirchenwaldtunnel Verbindungstunnel N8 an N2 |  | 2 + 2 2 | 2,0 |
-|  |  |  | Fribourg |  |  |  |
-| N01 | 2 | 01 | Cheyres–Cugy, y compris Domdidier, (mesure de compensation) |  | 2 + 2 | 11,8 |
-|  |  |  | Basel-Stadt |  |  |  |
+|  |  |  | Friburgo |  |  |  |
+| N01 | 2 | 01 | Cheyres–Cugy, Domdidier,<br>(mesure de compensation) |  | 2 + 2 | 11,8 |
+|  |  |  | Basilea Città |  |  |  |
 | N02 | 2 | 08 | Wiese–Landesgrenze F | SN | 2 + 2 | 2,8 |
-|  |  |  | Aargau |  |  |  |
-| N1c | – | 00 | Flankierende Massnahmen |  | 2 |  |
-|  |  |  | Graubünden |  |  |  |
-| N28 | 2/3 | 01 | Landquart–Klosters Selfranga (Trasse Mezzaselva) |  | 2 | 1,1 |
-| N28 | 2/3 | 01 | Landquart-Klosters Selfranga (Umfahrung Küblis und Anschluss Küblis) |  | 2 | 3,3 |
-|  |  |  | Valais |  |  |  |
+|  |  |  | Grigioni |  |  |  |
+| N28 | 2/3 | 01 | Landquart–Klosters Selfranga<br>(Umfahrung Küblis) |  | 2 | 3,3 |
+|  |  |  | Vallese |  |  |  |
 | N09 | 2 | 54 | Sion–Sierre (mesure de compensation) |  | 2 + 2 | 12,1 |
-| N09 | 2 | 55 | Sierre-Gampel |  | 2 + 2 | 7,5 |
+| N09 | 2 | 55 | Sierre–Gampel |  | 2 + 2 | 8,0 |
+| N09 | 2 | 56 | Gampel–Brig-Glis |  | 2 + 2 | 11,5 |
 |  |  |  | Vaud |  |  |  |
 | N01 | 2 | 07 | Yverdon–Arrissoules (Frontière FR) |  | 2 + 2 | 12,2 |
 | N05 | 2 | 02 | Frontière NE–Arnon |  | 2 + 2 | 8,6 |
 |  |  |  | Neuchâtel |  |  |  |
 | N05 | 2 | 04 | Serrières–Areuse (Contournement de Serrières) |  | 2 + 2 | 1,7 |
-|  |  |  | Jura |  |  |  |
+|  |  |  | Giura |  |  |  |
 | N16 | 2 | 02 | Frontière F–Porrentruy Ouest |  | 2/2 + 2 | 13,7 |
 | N16 | 2 | 08 | Delémont Est–Frontière BE |  | 2/2 + 2 | 4,9 |
 
 ## 3. Elenco dei tratti non ancora iniziati
 
-| N | Cl. | Sez. | Denominazione |  | Numero di corsie | Lunghezza (km) |
+| N | Cl. | Sez. | Denominazione |  | Numero di corsie | Lun-ghezza (km) |
 |---|---|---|---|---|---|---|
-|  |  |  | Zürich |  |  |  |
-| N01 | 2 | 01 | Hardturm–Verkehrsdreieck Letten | SN | 3 + 3 | 2,8 |
-| N01 | 2 | 02 | Stadttunnel Letten–Irchel | SN | 3 + 3 | 0,7 |
-| N03 | 2 | 01 | Letten–Sihlhölzli | SN | 3 + 3 | 2,6 |
-|  |  |  | Bern |  |  |  |
+|  |  |  | Berna |  |  |  |
 | N05 | 2 | 08 | Biel Süd (Brüggmoos)–Biel West (See-Vorstadt) |  | 2 + 2 | 5,2 |
 | N05 | 2 | 01 | Zubringer rechtes Bielerseeufer (Porttunnel) | SN | 2 | 2,2 |
 | N05 | 2 | 08 | Biel West–Rusel (Umfahrung Vingelz) |  | 2 | 2,7 |
 | N05 | 3 | 09 | Anschluss Biel Nord |  | 2 + 2 | 0,3 |
 | N08 | 2/3 | 09 | Brienzwiler Ost–Kantonsgrenze OW (Brünigtunnel/Passstrasse) | G | 2 | 5,9 |
-|  |  |  | Uri |  |  |  |
-| N04 | 2 | 09 | Neue Axenstrasse Kantonsgrenze SZ–Flüelen (Sisikoner-Tunnel) |  | 2 | 3,5 |
-|  |  |  | Schwyz |  |  |  |
-| N04 | 2 | 09 | Neue Axenstrasse Anschluss Brunnen–Kantonsgrenze UR (Morschacher- und Sisikoner-Tunnel) |  | 2 | 7,3 |
-|  |  |  | Obwalden |  |  |  |
-| N08 | 3 | 51 | Brünig Kantonsgrenze BE–Lungern Süd (Brünigtunnel/Passstrasse) | G | 2 | 4,8 |
-| N08 | 2 | 53 | Lungern Nord–Giswil Süd |  | 2 | 4,0 |
-|  |  |  | Basel-Stadt |  |  |  |
+|  |  |  | Obvaldo |  |  |  |
+| N08 | 3 | 51 | Brünig<br>Kantonsgrenze BE–Lungern Süd (Brünigtunnel/Passstrasse) | G | 2 | 4,8 |
+|  |  |  | Basilea Città |  |  |  |
 | N02 | 2 | 07 | Zubringer Bahnhof SBB–Gellertdreieck | SN | 2 + 2 | 2,0 |
-|  |  |  | Graubünden |  |  |  |
-| N28 | 2/3 | 01 | Landquart–Klosters Selfranga (Trasse Jenaz–Dalvazza) |  | 2 | 2,9 |
+|  |  |  | Grigioni |  |  |  |
+| N28 | 2/3 | 01 | Landquart–Klosters Selfranga <br>(Trasse Jenaz–Dalvazza) |  | 2 | 2,9 |
 
 Allegato 2
 
