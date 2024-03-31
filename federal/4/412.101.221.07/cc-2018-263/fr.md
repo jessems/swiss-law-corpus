@@ -4,8 +4,8 @@ sr: "412.101.221.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/263"
 title: "Ordonnance du SEFRI du 15 mars 2018 sur la formation professionnelle initiale d'assistante médicale/assistant médical avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/263/20190701/fr/xml/fedlex-data-admin-ch-eli-cc-2018-263-20190701-fr-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/263/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2018-263-20240401-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,14 +13,14 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>d’assistante médicale/assistant médical <br>avec certificat fédéral de capacité (CFC)
 
-du 15 mars 2018 (État le 1<sup>er</sup> juillet 2019)
+du 15 mars 2018 (État le 1<sup>er</sup> avril 2024)
 
 | 86915 | Assistante médicale CFC/Assistant médical CFC Medizinische Praxisassistentin EFZ/<br>Medizinischer Praxisassistent EFZ Assistente di studio medico AFC |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des <br>jeunes travailleurs (OLT 5)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2],<br>vu l’art. 4*a*, al. 1[^3], de l’ordonnance du 28 septembre 2007 sur la protection des <br>jeunes travailleurs (OLT 5)[^4],
 
 arrête:
 
@@ -101,7 +101,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, dans tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^5], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -130,7 +130,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -152,7 +152,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 | 2 | Cours 6 | Contrôler, utiliser, nettoyer et entretenir les appareils d’analyses de laboratoire Exécuter les analyses de laboratoire spécifiques aux patients en respectant les dispositions du management de qualité et évaluer les paramètres des analyses Valider les résultats des analyses, les comparer avec les valeurs standards, les interpréter et les transmettre au médecin | 4 jours |
 | 2 | Cours 7 | Effectuer des processus d’imagerie médicale analogique et numérique à faible dose du thorax et des extrémités en respectant les dispositions légales sur la radioprotection Évaluer la qualité des clichés et les transmettre au médecin | 6 jours |
 | 2 | Cours 8 | Appliquer les processus thérapeutiques conformément aux prescriptions en fonction de la situation des patients | 1 jour |
-| 3 | Cours 9[^5] | Préparer les patients et la salle de consultation pour les processus diagnostiques ou thérapeutiques spécifiques demandés par le médecin Informer les patients de la préparation et du déroulement prévu de la consultation Assister le médecin durant la consultation et exécuter les processus diagnostiques | 1 jour |
+| 3 | Cours 9[^7] | Préparer les patients et la salle de consultation pour les processus diagnostiques ou thérapeutiques spécifiques demandés par le médecin Informer les patients de la préparation et du déroulement prévu de la consultation Assister le médecin durant la consultation et exécuter les processus diagnostiques | 1 jour |
 | 3 | Cours 10 | Contrôler, utiliser, nettoyer et entretenir les appareils d’analyses de laboratoire Exécuter les analyses de laboratoire spécifiques aux patients en respectant les dispositions du management de qualité et évaluer les paramètres des analyses Valider les résultats des analyses, les comparer avec les valeurs standards, les interpréter et les transmettre au médecin | 2 jours |
 | 3 | Cours 11 | Effectuer des processus d’imagerie médicale analogique et numérique à faible dose du thorax et des extrémités en respectant les dispositions légales sur la radioprotection Évaluer la qualité des clichés et les transmettre au médecin | 1 jour |
 | 3 | Cours 12 | Appliquer les processus thérapeutiques conformément aux prescriptions en fonction de la situation des patients Planifier et mettre en œuvre le suivi médical et la prévention conformément aux prescriptions lors de complications | 2 jours |
@@ -164,7 +164,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^6] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -175,7 +175,7 @@ Le plan de formation:
   - 1. le profil de la profession,
   - 2. la vue d’ensemble des domaines de compétences opérationnelles et des compétences opérationnelles,
   - 3. le niveau d’exigences de la profession;
-- b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement; il détaille notamment les exigences concernant la formation en radioprotection des personnes actives dans le domaine médical conformément à l’art. 182, al. 1, let. i, de l’ordonnance du 26 avril 2017 sur la radioprotection[^7] ainsi que les contenus de la formation définis à l’annexe 2, tableaux 1 à 4, de l’ordonnance du 26 avril 2017 sur la formation en radioprotection[^8] en matière d’application des rayonnements ionisants;
+- b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement; il détaille notamment les exigences concernant la formation en radioprotection des personnes actives dans le domaine médical conformément à l’art. 182, al. 1, let. i, de l’ordonnance du 26 avril 2017 sur la radioprotection[^9] ainsi que les contenus de la formation définis à l’annexe 2, tableaux 1 à 4, de l’ordonnance du 26 avril 2017 sur la formation en radioprotection[^10] en matière d’application des rayonnements ionisants;
 - c. définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation.
 
 <sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, avec indication du nom de l’organisme auprès duquel ils peuvent être obtenus.
@@ -267,7 +267,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | Point d’appré-ciation | Domaine de compétences opérationnelles | Forme et durée d’examen | Pondération |  |
 |---|---|---|---|---|
 |  |  | pratique | oral |  |
-| 1[^9] | Organisation et administration du cabinet médical Assistance au médecin durant la consultation et exécution des processus diagnostiques | 20 min. | 10 min. | 15 % |
+| 1[^11] | Organisation et administration du cabinet médical Assistance au médecin durant la consultation et exécution des processus diagnostiques | 20 min. | 10 min. | 15 % |
 | 2 | Exécution des analyses de laboratoire et évaluation des paramètres des analyses | 60 min. |  | 30 % |
 | 3 | Exécution des processus diagnostiques d’imagerie médicale et évaluation de la qualité de l’image | 30 min. | 15 min. | 40 % |
 | 4 | Application des processus thérapeutiques | 45 min. |  | 15 % |
@@ -285,7 +285,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 4 | Exécution des processus diagnostiques d’imagerie médicale et évaluation de la qualité de l’image | 30 min. | 30 % |
 | 5 | Application des processus thérapeutiques | 30 min. | 15 % |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -394,13 +394,13 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 8 juillet 2009 sur la formation professionnelle initiale d’assistant médical avec certificat fédéral de capacité (CFC)[^11] est abrogée.
+L’ordonnance du SEFRI du 8 juillet 2009 sur la formation professionnelle initiale d’assistant médical avec certificat fédéral de capacité (CFC)[^13] est abrogée.
 
 ###### Art. 26 Dispositions transitoires et première application de dispositions particulières
 
-<sup>1</sup> Les certificats DFMS d’aide médicale justifiant de l’autorisation de radiographier obtenus avant le 31 décembre 1998 restent équivalents au certificat fédéral de capacité conformément au règlement du 12 septembre 1994 concernant l’apprentissage et l’examen de fin d’apprentissage d’assistant médical[^12].
+<sup>1</sup> Les certificats DFMS d’aide médicale justifiant de l’autorisation de radiographier obtenus avant le 31 décembre 1998 restent équivalents au certificat fédéral de capacité conformément au règlement du 12 septembre 1994 concernant l’apprentissage et l’examen de fin d’apprentissage d’assistant médical[^14].
 
-<sup>2</sup> Les personnes qui ont commencé leur formation d’assistant médical avant le 1<sup>er</sup> janvier 2019 l’achèvent selon l’ancien droit, mais au plus tard le 31 décembre 2023.[^13]
+<sup>2</sup> Les personnes qui ont commencé leur formation d’assistant médical avant le 1<sup>er</sup> janvier 2019 l’achèvent selon l’ancien droit, mais au plus tard le 31 décembre 2023.[^15]
 
 <sup>3</sup> Les candidats qui répètent la procédure de qualification avec examen final d’assistant médical jusqu’au 31 décembre 2023 voient leurs prestations appréciées selon l’ancien droit. Sur demande écrite, ils sont évalués selon le nouveau droit.
 
@@ -412,14 +412,16 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2019.
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: Erratum du 28 août 2018 (RO 2018 3077).
-[^6]: Le plan de formation du 15 mars 2018 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^7]: RS 814.501
-[^8]: RS 814.501.261
-[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 21 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1655).
-[^10]: RS 412.101.241
-[^11]: [RO 2009 4545, 2012 4577, 2017 7331]
-[^12]: FF 1995 III 317
-[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 21 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1655).
+[^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^4]: RS 822.115
+[^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^6]: RS 412.101.241
+[^7]: Erratum du 28 août 2018 (RO 2018 3077).
+[^8]: Le plan de formation du 15 mars 2018 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^9]: RS 814.501
+[^10]: RS 814.501.261
+[^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 21 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1655).
+[^12]: RS 412.101.241
+[^13]: [RO 2009 4545, 2012 4577, 2017 7331]
+[^14]: FF 1995 III 317
+[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 21 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1655).
