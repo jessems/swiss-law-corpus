@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/885"
 title: "Ordinanza del 28 novembre 2007 sulla politica regionale (OPR)"
 short: "OPR"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/885/20080101/it/xml/fedlex-data-admin-ch-eli-cc-2007-885-20080101-it-xml-3.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/885/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2007-885-20240401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>sulla politica regionale
 
 (OPR)
 
-del 28 novembre 2007 (Stato 1° gennaio 2008)
+del 28 novembre 2007 (Stato 1° aprile 2024)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 10 e 20 della legge federale del 6 ottobre 2006[^1] sulla politica <br>regionale,
+visti gli articoli 7 capoverso 3, 10 e 20 della legge federale del 6 ottobre 2006[^1] sulla politica regionale,[^2]
 
 ordina:
 
@@ -30,8 +30,8 @@ ordina:
 
 La zona che presenta in parte preponderante problemi e potenzialità di sviluppo specifici alle regioni montane e alle altre aree rurali (zona d’impatto territoriale) comprende il territorio della Svizzera, ad eccezione:
 
-- a. dei Comuni degli agglomerati di Zurigo, Basilea, Berna, Losanna e Ginevra conformemente ai risultati del censimento della popolazione del 2000;
-- b. dei Cantoni di Zurigo, Zugo, Soletta, Basilea Città, Basilea Campagna, Argovia e Ginevra.
+- a.[^3] dei Comuni degli agglomerati di Zurigo, Basilea, Berna, Losanna e Ginevra conformemente alla definizione di agglomerati[^4] dell’Ufficio federale di statistica;
+- b.[^5] dei Cantoni di Zurigo, Zugo, Basilea Città, Basilea Campagna, Argovia e Ginevra.
 
 <sup>2</sup>
 
@@ -42,11 +42,24 @@ Nell’ambito delle convenzioni di programma, la Segreteria di Stato dell’econ
 
 <sup>3</sup> Nell’ambito delle convenzioni di programma, la SECO può inserire nella zona d’impatto territoriale anche singoli Comuni se lo ritiene opportuno per realizzare un progetto concreto. L’ammissione di un Comune vale soltanto fino al termine del progetto in questione.
 
-<sup>4</sup> Le proposte di estensione della zona d’impatto territoriale devono essere presentate insieme al programma cantonale d’attuazione.
+<sup>4</sup> Le proposte di estensione della zona d’impatto territoriale devono essere presentate insieme al programma d’attuazione.[^6]
 
 ###### Art. 2 Conferenze ad hoc
 
 Su proposta dei Cantoni e delle regioni, la SECO indice conferenze ad hoc. Queste ultime assicurano la collaborazione con Cantoni, Comuni, regioni montane e altre aree rurali.
+
+###### Art. 2a[^7] Contributi a fondo perso per progetti infrastrutturali
+
+<sup>1</sup>
+
+In base all’articolo 7 capoverso 3 della legge federale sulla politica regionale, si applicano i seguenti criteri:
+
+- a. il progetto deve generare impulsi economici su scala regionale e produrre effetti a livello sovraziendale;
+- b. il progetto deve produrre benefici commerciali per attori terzi, che devono potervi accedere e generare entrate con i loro modelli aziendali;
+- c. il progetto non può essere finanziato con un mutuo. Non genera alcuna entrata diretta, se non marginale, per il gestore che ha investito nel progetto; quest’ultimo è tuttavia in grado di assicurare l’esercizio e la manutenzione dell’infrastruttura;
+- d. il progetto non sarebbe presumibilmente realizzato senza contributi a fondo perso.
+
+<sup>2</sup> L’importo massimo dei contributi a fondo perso per la promozione di progetti infrastrutturali è di 50 000 franchi, tenuto conto del rincaro. A ciò si aggiungono fondi cantonali equivalenti e mezzi propri adeguati del gestore del progetto. Il budget complessivo per un progetto di questo tipo è di al massimo 700 000 franchi.
 
 ###### Art. 3 Conteggio
 
@@ -62,11 +75,17 @@ Su proposta dei Cantoni e delle regioni, la SECO indice conferenze ad hoc. Quest
 
 ###### Art. 5 Diritto previgente: abrogazione
 
-L’ordinanza del 26 novembre 1997<sup>[^2]</sup> sull’aiuto agli investimenti nelle regioni montane è abrogata.
+L’ordinanza del 26 novembre 1997<sup>[^8]</sup> sull’aiuto agli investimenti nelle regioni montane è abrogata.
 
 ###### Art. 6 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
 [^1]: RS 901.0
-[^2]: [RU 1998 79, 2000 187 art. 22 cpv. 1 n. 21]
+[^2]: Nuovo testo giusta il n. I dell’O del 21 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 102).
+[^3]: Nuovo testo giusta il n. I dell’O del 21 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 102).
+[^4]: www.bfs.admin.ch > Trovare statistiche > Temi trasversali > Analisi territoriali > Livelli geografici > Regioni di analisi
+[^5]: Nuovo testo giusta il n. I dell’O del 21 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 102).
+[^6]: Nuovo testo giusta il n. I dell’O del 21 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 102).
+[^7]: Introdotto dal n. I dell’O del 21 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 102).
+[^8]: [RU 1998 79, 2000 187 art. 22 cpv. 1 n. 21]
