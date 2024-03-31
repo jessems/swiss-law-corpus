@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539n"
 title: "Reglement zum Schutz vor sexueller Belästigung an der Universität Luzern"
 lang: "de"
-version: "2023-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/539n/versions/4043/show_as_json"
+version: "2024-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/539n/versions/4193/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34180"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Reglement<br>zum Schutz vor sexueller Belästigung an der Universität Luzern
 
 (RSB UniLU)
 
-vom 21.12.2022 (Stand 01.02.2023)
+vom 21.12.2022 (Stand 01.04.2024)
 
 Der Universitätsrat der Universität Luzern,
 
-gestützt auf § 16 des Universitätsgesetzes vom 17. Januar 2000[^1] sowie auf § 39 Absatz 1 des Statuts der Universität Luzern vom 12. Dezember 2001[^2],
+gestützt auf § 16 des Universitätsgesetzes vom 17. Januar 2000[^1] sowie auf § 52 Absatz 1 des Statuts der Universität Luzern vom 13. Dezember 2023[^2],
 
 in Erwägung, dass
 
@@ -29,7 +29,7 @@ in Erwägung, dass
 
 – die Universität in ihrem Zuständigkeitsbereich für einen respekt- und verantwortungsvollen Umgang der Universitätsangehörigen untereinander sorgt und interveniert, wenn sich ein Fall von sexueller Belästigung abzeichnet oder ereignet, und Universitätsangehörige unterstützt und beschützt, die von sexueller Belästigung betroffen sind,
 
-auf Antrag des Senats,
+auf Antrag des Senats, \*
 
 beschliesst:
 
@@ -41,7 +41,7 @@ beschliesst:
 
 <sup>2</sup> Es legt Strukturen und Verfahrensabläufe im Umgang mit sexueller Belästigung fest und enthält Bestimmungen zur Untersuchung und zu den daran anschliessenden Massnahmen.
 
-<sup>3</sup> Dieses Reglement gilt für alle Angehörigen der Universität. Es ist für Angehörige von An-Instituten gemäss § 21a des Statuts der Universität Luzern[^3] analog anwendbar, sofern die Kooperationsvereinbarung dies vorsieht und die Betroffenen nicht gleichzeitig Angehörige der Universität und dem Reglement damit direkt unterstellt sind.
+<sup>3</sup> Dieses Reglement gilt für alle Angehörigen der Universität. Es ist für Angehörige von extern getragenen Instituten gemäss § 28 des Statuts der Universität Luzern[^3] analog anwendbar, sofern die Kooperationsvereinbarung dies vorsieht und die Betroffenen nicht gleichzeitig Angehörige der Universität und dem Reglement damit direkt unterstellt sind. \*
 
 <sup>4</sup> Belästigendes Verhalten von Universitätsangehörigen unterliegt auch dann diesem Reglement, wenn es sich ausserhalb der universitären Einrichtungen ereignet, aber das Studium oder die Arbeit der betroffenen Person an der Universität Luzern erheblich beeinträchtigt.
 
@@ -146,7 +146,7 @@ beschliesst:
 
 ###### § 10 Weitere Anlaufstellen
 
-<sup>1</sup> Ratsuchende Personen können, anstatt sich an eine der Vertrauenspersonen zu wenden, an die vorgesetzte Person, an den Personaldienst oder an die Ombudsstelle gemäss § 25a des Statuts der Universität Luzern[^10] gelangen oder eine Meldung bei der Hinweis-Meldestelle gemäss § 25b des Statuts der Universität Luzern[^11] erstatten.
+<sup>1</sup> Ratsuchende Personen können, anstatt sich an eine der Vertrauenspersonen zu wenden, an die vorgesetzte Person, an den Personaldienst oder an die Ombudsstelle gemäss § 36 des Statuts der Universität Luzern[^10] gelangen oder eine Meldung bei der Hinweis-Meldestelle gemäss § 37 des Statuts der Universität Luzern[^11] erstatten. \*
 
 <sup>2</sup> Diese Stellen beraten die ratsuchende Person im Rahmen ihrer Möglichkeiten und empfehlen oder veranlassen zweckdienliche Massnahmen. Dabei sind die Persönlichkeitsrechte aller beteiligter Personen zu wahren und die Meldung wird, soweit möglich, vertraulich behandelt.
 
@@ -333,12 +333,18 @@ G 2023-012
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 21.12.2022 | 01.02.2023 | Erstfassung | G 2023-012 |
+| Ingress | 27.03.2024 | 01.04.2024 | geändert | G 2024-009 |
+| § 1 Abs. 3 | 27.03.2024 | 01.04.2024 | geändert | G 2024-009 |
+| § 10 Abs. 1 | 27.03.2024 | 01.04.2024 | geändert | G 2024-009 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 21.12.2022 | 01.02.2023 | Erlass | Erstfassung | G 2023-012 |
+| 27.03.2024 | 01.04.2024 | Ingress | geändert | G 2024-009 |
+| 27.03.2024 | 01.04.2024 | § 1 Abs. 3 | geändert | G 2024-009 |
+| 27.03.2024 | 01.04.2024 | § 10 Abs. 1 | geändert | G 2024-009 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 539c
