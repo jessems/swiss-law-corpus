@@ -4,8 +4,8 @@ sr: "412.101.221.89"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/851"
 title: "Ordonnance du SEFRI du 5 novembre 2012 sur la formation professionnelle initiale de constructrice/constructeur d'appareils industriels avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2023-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/851/20230217/fr/xml/fedlex-data-admin-ch-eli-cc-2012-851-20230217-fr-xml-3.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/851/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2012-851-20240401-fr-xml-10.xml"
 format: "akn"
 ---
 
@@ -13,22 +13,20 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de constructrice d’appareils industriels/ constructeur d’appareils industriels <br>avec certificat fédéral de capacité (CFC)[^1]*
 
-du 5 novembre 2012 (État le 17 février 2023)
+du 5 novembre 2012 (État le 1<sup>er</sup> avril 2024)
 
 | 44727 | Constructrice d’appareils industriels CFC/ Constructeur d’appareils industriels CFC Anlagen- und Apparatebauerin EFZ/ Anlagen- und Apparatebauer EFZ Costruttrice d’impianti e apparecchi AFC/ Costruttore d’impianti e apparecchi AFC |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:[^5]
+arrête:[^6]
 
 # Section 1 Objet et durée
 
 ###### Art. 1 Profil de la profession
-
-<sup>1</sup>
 
 Les constructeurs d’appareils industriels de niveau CFC maîtrisent notamment les activités suivantes et se distinguent par les comportements ci-après:
 
@@ -106,7 +104,7 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 6[^6]
+###### Art. 6[^7]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -114,7 +112,7 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^8], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -173,7 +171,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 10 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -248,17 +246,19 @@ Les procédures de qualification visent à démontrer que les compétences opér
 La procédure de qualification avec examen final porte sur les domaines de qualification ci-après selon les modalités suivantes:
 
 - a. examen partiel d’une durée de 11 heures. Ce domaine de qualification est évalué vers la fin de la deuxième année de formation. L’examen partiel porte sur les travaux professionnels de base. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
-- b.[^8] travail pratique sous la forme d’un travail pratique individuel (TPI) d’une durée de 24 à 80 heures ou sous la forme d’un travail pratique prescrit (TPP) d’une durée de 12 à 16 heures. L’autorité cantonale compétente décide de la forme de l’examen. Ce domaine de qualification porte sur une compétence opérationnelle de la formation approfondie et est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
+- b.[^10] travail pratique sous la forme d’un travail pratique individuel (TPI) d’une durée de 24 à 80 heures ou sous la forme d’un travail pratique prescrit (TPP) d’une durée de 12 à 16 heures. L’autorité cantonale compétente décide de la forme de l’examen. Ce domaine de qualification porte sur une compétence opérationnelle de la formation approfondie et est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - c. connaissances professionnelles d’une durée de 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit uniquement un examen écrit;
-- d. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
-- [tab] <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
+- d. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
+
+<sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
 ###### Art. 19 Conditions de réussite, calcul et pondération des notes
 
-<sup>1</sup> La procédure de qualification avec examen final est réussie si:
+<sup>1</sup>
 
-a. la note du domaine de qualification «examen partiel» est supérieure ou égale à 4;
+La procédure de qualification avec examen final est réussie si:
 
+- a. la note du domaine de qualification «examen partiel» est supérieure ou égale à 4;
 - b. la note du domaine de qualification «travail pratique» est supérieure ou égale à 4;
 - c. la moyenne des notes du domaine de qualification «connaissances professionnelles» et de la note d’expérience est supérieure ou égale à 4, et
 - d. la note globale est supérieure ou égale à 4.
@@ -347,8 +347,8 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 28 mars 2002 concernant l’apprentissage et l’examen de fin d’apprentissage de constructeur d’appareils industriels[^10];
-- b. le programme d’enseignement professionnel du 28 mars 2002 pour les constructeurs d’appareils industriels[^11].
+- a. le règlement du 28 mars 2002 concernant l’apprentissage et l’examen de fin d’apprentissage de constructeur d’appareils industriels[^12];
+- b. le programme d’enseignement professionnel du 28 mars 2002 pour les constructeurs d’appareils industriels[^13].
 
 <sup>2</sup> L’approbation du règlement du 18 mars 2002 concernant les cours d’introduction pour les constructeurs d’appareils industriels est révoquée.
 
@@ -369,11 +369,13 @@ Sont abrogés:
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 138 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Nouvelle teneur selon le ch. II 138 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^7]: RS 412.101.241
-[^8]: Erratum du 17 fév. 2023, ne concerne que le texte italien (RO 2023 76).
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 138 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Nouvelle teneur selon le ch. II 138 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^9]: RS 412.101.241
-[^10]: FF 2002 6834
-[^11]: FF 2002 6834
+[^10]: Erratum du 17 fév. 2023, ne concerne que le texte italien (RO 2023 76).
+[^11]: RS 412.101.241
+[^12]: FF 2002 6834
+[^13]: FF 2002 6834
