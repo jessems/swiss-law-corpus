@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "rm"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227428/rm"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/242120/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Ordinaziun davart l'organisaziun da la regenza e da
 l'administraziun (OORA)
-dals 24-10-2006 (versiun dals 01-01-2023)
+dals 24-10-2006 (versiun dals 01-04-2024)
 
-sa basond sin l'art. 49 da la constituziun chantunala 1) e sin l'art. 24 da la lescha davart
-l'organisaziun da la regenza e da l'administraziun 2)
+sa basond sin l'art. 49 da la constituziun chantunala1) e sin l'art. 24 da la lescha davart
+l'organisaziun da la regenza e da l'administraziun2)
 relaschada da la regenza ils 24 d'october 2006
 
 1. Regenza
@@ -56,13 +56,13 @@ DG 170.300
 1
 
 170.310
+2
+
 Propostas e rapports d'ina dimensiun u d'ina impurtanza pli gronda, en spezial
 sbozs da missivas al cussegl grond e sbozs d'ordinaziuns da la regenza, ston vegnir
 tramess il pli tard in'emna avant il di da la sesida en mintgamai in exemplar a las
 commembras ed als commembers da la regenza sco er a la chanceliera u al
 chancelier.
-2
-
 Art. 4
 Glista da tractandas
 1
@@ -106,14 +106,22 @@ Emissiun e suttascripziun
 Ils conclus vegnan redigids da la chanzlia chantunala.
 2
 L'exemplar dal conclus ch'è destinà per il protocol vegn bullà e suttascrit a maun da
-la presidenta u dal president da la regenza e da la chanceliera u dal chancelier.
-3
-Per la reproducziun electronica u mecanica dal conclus po la suttascripziun
-succeder cun in model electronic u cun in bul da facsimile, sche la suttascripziun a
-maun n'è betg prescritta stringentamain.
+la presidenta u dal president da la Regenza e da la chanceliera u dal chancelier ubain
+cun ina signatura electronica qualifitgada tenor la Lescha federala davart la signatura
+electronica (CertSE)3). *
+3)
+
 2
 
+CS 943.03
+
 170.310
+3
+
+Per la reproducziun electronica u mecanica dal conclus po la suttascripziun
+succeder cun in bul da facsimile, sche la suttascripziun a maun n'è betg prescritta
+stringentamain. *
+
 2. Administraziun chantunala
 Art. 9
 Structuraziun e denominaziun
@@ -160,6 +168,10 @@ Disposiziuns e decisiuns da recurs dal departament suttascriva – en cas
 d'impediment da la scheffa u dal schef – la commembra da la regenza substituta u il
 commember da la regenza substitut ubain, sche quella u quel è medemamain
 impedida u impedì, in'autra commembra u in auter commember da la regenza.
+
+3
+
+170.310
 Art. 13
 2. en ils uffizis
 1
@@ -168,10 +180,6 @@ champ d'incumbensa d'in uffizi u d'ina unitad d'organisaziun equivalenta.
 2
 Per tscherts secturs specifics pon ellas ed els fixar ulteriuras autorisaziuns da
 suttascriver.
-
-3
-
-170.310
 Art. 14
 3. furma da la delegaziun da la suttascripziun, publicitad
 1
@@ -186,18 +194,35 @@ Furmas da suttascripziun
 1. disposiziuns singulas e decisiuns da recurs
 1
 Disposiziuns singulas e decisiuns da recurs ston per regla vegnir suttascrittas a
-maun.
+maun ubain cun ina signatura electronica qualifitgada tenor la CertSE4). *
 2
-En cas spezials, cunzunt sch'igl è urgent areguard il temp u sch'i vegnan
-relaschadas disposiziuns singulas en in dumber pli grond, po la suttascripziun
-succeder cun in bul da facsimile u cun in model electronic.
+La suttascripziun po succeder cun in bul da facsimile: *
+a) * en cas spezials, cunzunt sch'i fa prescha u sche disposiziuns singulas vegnan
+decretadas en in dumber pli grond;
+b) * tar decisiuns d'emprima instanza che acceptan cumplainamain la pretensiun da
+las partidas e che n'intervegnan betg en ils dretgs da terzas persunas.
 Art. 16
 2. disposiziuns en massa
 1
-Disposiziuns che vegnan relaschadas en in grond dumber sin via electronica u
-mecanica pon vegnir suttascrittas cun in bul da facsimile u cun in model electronic
-ubain na ston avair nagina suttascripziun.
+Disposiziuns che vegnan decretadas en in grond dumber sin via electronica u
+mecanica, pon vegnir suttascrittas cun in bul da facsimile u na ston avair nagina
+suttascripziun. *
+Art. 16a *
+Correspundenza entaifer l'administraziun
+1
+Nua ch'ina suttascripziun a maun vegn pretendida per la correspundenza entaifer
+l'administraziun, po vegnir applitgada er ina signatura electronica qualifitgada tenor
+la CertSE5).
 
+4)
+5)
+
+4
+
+CS 943.03
+CS 943.03
+
+170.310
 3. Disposiziuns finalas
 Art. 17
 Aboliziun dal dretg vertent
@@ -205,32 +230,33 @@ Aboliziun dal dretg vertent
 Ils suandants relaschs vegnan abolids:
 a)
 conclus davart l'assegnaziun da secturs specifics als departaments dals 15 da
-december 19861);
+december 19866);
 b)
 ordinaziun davart l'autorisaziun da suttascriver disposiziuns e decisiuns da
-recurs en ils departaments ed uffizis dals 31 da schaner 1995 2).
+recurs en ils departaments ed uffizis dals 31 da schaner 19957).
 Art. 18
 Midada dal dretg vertent
 1
-Las midadas d'ordinaziuns vegnan regladas en l'agiunta 23).
+Las midadas d'ordinaziuns vegnan regladas en l'agiunta 28).
 Art. 19
 Entrada en vigur
 1
-Questa ordinaziun entra en vigur4) ensemen cun lescha davart l'organisaziun da la
-regenza e da l'administraziun5).
-1)
-2)
-3)
-4)
-5)
+Questa ordinaziun entra en vigur9) ensemen cun lescha davart l'organisaziun da la
+regenza e da l'administraziun10).
 
-4
+6)
 
 CUL 1986, 1740 e midadas tenor il register da la CUL; DG 170.325
 CUL 1995, 3274; DG 170.600
+8)
 betg publitgada en il DG; CUL 2006, FUC 4280
+9)
 1. da schaner 2007
+10)
 DG 170.300
+7)
+
+5
 
 170.310
 
@@ -245,6 +271,16 @@ Conclus
 20-01-2020
 21-12-2021
 22-11-2022
+05-03-2024
+05-03-2024
+05-03-2024
+05-03-2024
+05-03-2024
+05-03-2024
+05-03-2024
+05-03-2024
+
+6
 
 Entrada en vigur
 01-01-2007
@@ -256,6 +292,14 @@ Entrada en vigur
 01-04-2020
 01-01-2022
 01-01-2023
+01-04-2024
+01-04-2024
+01-04-2024
+01-04-2024
+01-04-2024
+01-04-2024
+01-04-2024
+01-04-2024
 
 Element
 relasch
@@ -267,6 +311,14 @@ Art. 9 al. 1, e)
 Agiunta 1
 Agiunta 1
 Art. 1a
+Art. 8 al. 2
+Art. 8 al. 3
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 15 al. 2, a)
+Art. 15 al. 2, b)
+Art. 16 al. 1
+Art. 16a
 
 Modificaziun
 emprima versiun
@@ -278,6 +330,14 @@ midada
 midada dal cuntegn
 midada dal cuntegn
 integraziun
+midada
+midada
+midada
+midada
+integraziun
+integraziun
+midada
+integraziun
 
 Publicaziun en la CUL
 2015-021
@@ -288,8 +348,14 @@ Publicaziun en la CUL
 2020-001
 2021-048
 2022-039
-
-5
+2024-008
+2024-008
+2024-008
+2024-008
+2024-008
+2024-008
+2024-008
+2024-008
 
 170.310
 
@@ -297,20 +363,34 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 1a
+Art. 8 al. 2
+Art. 8 al. 3
 Art. 9 al. 1, e)
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 15 al. 2, a)
+Art. 15 al. 2, b)
+Art. 16 al. 1
+Art. 16a
 Agiunta 1
 Agiunta 1
 Agiunta 1
 Agiunta 1
 Agiunta 1
 Agiunta 1
-
-6
 
 Conclus
 24-10-2006
 22-11-2022
+05-03-2024
+05-03-2024
 20-01-2020
+05-03-2024
+05-03-2024
+05-03-2024
+05-03-2024
+05-03-2024
+05-03-2024
 30-06-2015
 26-09-2017
 27-02-2018
@@ -321,7 +401,15 @@ Conclus
 Entrada en vigur
 01-01-2007
 01-01-2023
+01-04-2024
+01-04-2024
 01-04-2020
+01-04-2024
+01-04-2024
+01-04-2024
+01-04-2024
+01-04-2024
+01-04-2024
 01-01-2016
 01-01-2018
 01-03-2018
@@ -333,6 +421,14 @@ Modificaziun
 emprima versiun
 integraziun
 midada
+midada
+midada
+midada
+midada
+integraziun
+integraziun
+midada
+integraziun
 midada dal cuntegn
 midada dal cuntegn
 midada dal cuntegn
@@ -342,13 +438,23 @@ midada dal cuntegn
 
 Publicaziun en la CUL
 2022-039
+2024-008
+2024-008
 2020-001
+2024-008
+2024-008
+2024-008
+2024-008
+2024-008
+2024-008
 2015-021
 2017-035
 2018-004
 2019-021
 2020-001
 2021-048
+
+7
 
 170.310-A1
 
@@ -780,7 +886,7 @@ DEPARTAMENT D'EDUCAZIUN, CULTURA
 E PROTECZIUN DA L'AMBIENT
 
 Il departament d'educaziun, cultura e protecziun da l'ambient è structurà sco suonda:
-a) servetschs dal departament (incl. post da stab per l'egualitad da las schanzas)
+a) secretariat dal departament (incl. post da stab per l'egualitad da las schanzas)
 b) uffizi per la scola populara ed il sport
 c) uffizi per la furmaziun media-superiura
 d) uffizi per la furmaziun professiunala
