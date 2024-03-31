@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.17"
 title: "Verordnung über die Staatsratssitzungen"
 lang: "de"
-version: "2023-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.17/versions/7756/show_as_json"
+version: "2024-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.17/versions/7980/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4836"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Staatsratssitzungen
 
 (SRSVV)
 
-vom 08.04.2014 (Fassung in Kraft getreten am 01.05.2023)
+vom 08.04.2014 (Fassung in Kraft getreten am 01.04.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -147,6 +147,16 @@ beschliesst:
 <sup>1</sup> Dem Staatsrat wird kein Geschäft unterbreitet, bei dem das zuständige Staatsratsmitglied den Antrag und die dazugehörige Dokumentation vorher nicht genehmigt hat.
 
 <sup>2</sup> Sind bei einem Geschäft mehrere Direktionen betroffen, so muss die zuständige Direktion die Stellungnahme der anderen betroffenen Direktionen einholen, bevor sie das Geschäft dem Staatsrat vorlegt.
+
+<sup>3</sup> Bei Bedarf präzisieren die Direktionen in ihren Anträgen die Art der Behandlung des gewünschten Geschäfts.
+
+###### Art. 12a Art der Behandlung der Geschäfte
+
+<sup>1</sup> Die Geschäfte werden dem Staatsrat vorgelegt, damit dieser sie insbesondere:
+
+- a) mit oder ohne Änderungen annehmen kann, wenn sie in seine Zuständigkeit fallen;
+- b) genehmigen oder validieren kann, wenn die Verwaltungszuständigkeit im Wesentlichen bei der Direktion liegt, die sie beantragt;
+- c) mit oder ohne Anmerkungen zur Kenntnis nehmen und damit ihre Existenz offiziell anerkennen kann, wobei die Verantwortung für ihren Inhalt allein bei der Direktion verbleibt, die sie vorlegt.
 
 ###### Art. 13 Traktandenliste und Dokumentation
 
@@ -325,7 +335,7 @@ beschliesst:
 
 ###### Art. 33 Kapitel «Geschäfte zur stillschweigenden Genehmigung»
 
-<sup>1</sup> Die Direktionen tragen im Kapitel «Geschäfte zur stillschweigenden Genehmigung» weniger wichtige Geschäfte ein, für die der Staatsrat zuständig ist.
+<sup>1</sup> Die Direktionen tragen im Kapitel «Geschäfte zur stillschweigenden Genehmigung» weniger wichtige Geschäfte, für die der Staatsrat zuständig ist, und Nachtragskreditbegehren ein.
 
 <sup>2</sup> Grundsätzlich werden die Geschäfte in diesem Kapitel stillschweigend genehmigt.
 
@@ -456,6 +466,9 @@ beschliesst:
 | 04.04.2023 | Art. 39 Abs. 4 | eingefügt | 01.05.2023 | 2023_039 |
 | 04.04.2023 | Art. 39 Abs. 5 | eingefügt | 01.05.2023 | 2023_039 |
 | 04.04.2023 | Art. 39 Abs. 6 | eingefügt | 01.05.2023 | 2023_039 |
+| 27.02.2024 | Art. 12 Abs. 3 | eingefügt | 01.04.2024 | 2024_020 |
+| 27.02.2024 | Art. 12a | eingefügt | 01.04.2024 | 2024_020 |
+| 27.02.2024 | Art. 33 Abs. 1 | geändert | 01.04.2024 | 2024_020 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -483,6 +496,8 @@ beschliesst:
 | Art. 7 Abs. 2, e) | geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 7 Abs. 2, f) | eingefügt | 14.12.2020 | 01.01.2021 | 2020_185 |
 | Art. 9 Abs. 2, b) | geändert | 04.04.2023 | 01.05.2023 | 2023_039 |
+| Art. 12 Abs. 3 | eingefügt | 27.02.2024 | 01.04.2024 | 2024_020 |
+| Art. 12a | eingefügt | 27.02.2024 | 01.04.2024 | 2024_020 |
 | Art. 13 Abs. 2 | geändert | 04.04.2023 | 01.05.2023 | 2023_039 |
 | Art. 14 Abs. 2 | aufgehoben | 04.04.2023 | 01.05.2023 | 2023_039 |
 | Art. 14 Abs. 3 | geändert | 04.04.2023 | 01.05.2023 | 2023_039 |
@@ -507,6 +522,7 @@ beschliesst:
 | Art. 29 Abs. 1, – | eingefügt | 04.04.2023 | 01.05.2023 | 2023_039 |
 | Art. 29 Abs. 2 | geändert | 04.04.2023 | 01.05.2023 | 2023_039 |
 | Art. 29a | eingefügt | 04.04.2023 | 01.05.2023 | 2023_039 |
+| Art. 33 Abs. 1 | geändert | 27.02.2024 | 01.04.2024 | 2024_020 |
 | Art. 35 | aufgehoben | 04.04.2023 | 01.05.2023 | 2023_039 |
 | Art. 37 Abs. 2 | geändert | 04.04.2023 | 01.05.2023 | 2023_039 |
 | Art. 38 | Titel geändert | 04.04.2023 | 01.05.2023 | 2023_039 |
