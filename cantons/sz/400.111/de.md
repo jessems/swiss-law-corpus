@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.111"
 title: "Planungs- und Bauverordnung"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/230385/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/245250/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17415"
 format: "pdf-layout"
 ---
@@ -76,7 +76,7 @@ beschliesst:
 
 <sup>1</sup> Das Volkswirtschaftsdepartement erlässt die kantonalen Nutzungspläne (§ 10 und 11 PBG) und Planungszonen (§ 12 PBG), soweit mehrere Sachgebiete betroffen sind oder nicht eine andere Stelle gemäss Abs. 2 und 3 zuständig ist. Ist die Zuständigkeit umstritten, entscheidet der Regierungsrat.
 
-<sup>2</sup> Das Baudepartement erlässt kantonale Nutzungspläne und Planungszonen gemäss der Strassengesetzgebung.
+<sup>2</sup> Das Baudepartement erlässt Planungszonen gemäss der Strassengesetzgebung.
 
 <sup>3</sup> Das Umweltdepartement erlässt kantonale Nutzungspläne und Planungszonen gemäss der Natur- und Heimatschutzgesetzgebung und für Materialabbau und Deponien (§ 10 Abs. 1 Bst. c PBG).
 
@@ -669,7 +669,7 @@ Zweckänderung
 | – Nichtlandwirtschaftliche Gebäude zu landwirtschaftlicher Nutzung (Wohnraum, Tierhaltung usw.) | x |
 |---|---|
 
-| – Landwirtschaftliche Gebäude zu teilweise nichtlandwirtschaftlicher Nutzung (innere Aufstockung) | x |
+| – Landwirtschaftliche Gebäude zu teilweise nicht landwirtschaftlicher Nutzung (innere Aufstockung) | x |
 |---|---|
 
 | – Landwirtschaftliche Gebäude zu vollständig nichtlandwirtschaftlicher Nutzung |  | x |
@@ -701,14 +701,9 @@ Anlagen
 
 Vorabklärungen Im Rahmen der Vorabklärung gilt es, durch gezielte Fragen (Landflächen, Tierhaltung, Beruf usw.) festzustellen, ob es sich um ein landwirtschaftliches oder nichtlandwirtschaftliches Bauvorhaben handelt. Der Gesuchsteller kann somit eindeutig der zuständigen Amtsstelle zugewiesen werden, damit eine effiziente Beratung erfolgen kann.
 
-Amt für Gewässer Eingriffe in Gewässer
+Amt für Gewässer Eingriffe in Gewässer Alle technischen Eingriffe in fliessende Gewässer (Gewässerverbauungen, Renaturieren von Bächen usw.); Anlagen in und an Bächen/Flüsx sen; Unterirdische Anlagen in Seen für Wasserentnahmen (Wärmepumpen); Anlagen zur Grundwasserentnahme.
 
-| Alle technischen Eingriffe in fliessende Gewässer (Gewässerverbauun- | x |
-|---|---|
-
-gen, Renaturieren von Bächen usw.); Anlagen in und an Bächen/Flüssen; Unterirdische Anlagen in Seen für Wasserentnahmen (Wärmepumpen); Anlagen zur Grundwasserentnahme.
-
-[^1]: GS 19-253 mit Änderungen vom 3. Juli 2001 (mit USG-VV; GS 20-157), vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 23. September 2003 (GS 20-424, vom 21. Dezember 2004 (GS 20-625), vom 18. Juni 2008 (GS 22-19), vom 31. August 2010 (GS 22-113), vom 21. Dezember 2011 (GS 23-24), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7i), vom 23. Juni 2020 (Wasserverordnung, GS 26-10a), vom 1. Juni 2021 (GS 26-49) und vom 7. März 2023 (GS 27-2).
+[^1]: GS 19-253 mit Änderungen vom 3. Juli 2001 (mit USG-VV; GS 20-157), vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 23. September 2003 (GS 20-424, vom 21. Dezember 2004 (GS 20-625), vom 18. Juni 2008 (GS 22-19), vom 31. August 2010 (GS 22-113), vom 21. Dezember 2011 (GS 23-24), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7i), vom 23. Juni 2020 (Wasserverordnung, GS 26-10a), vom 1. Juni 2021 (GS 26-49), vom 7. März 2023 (GS 27-2) und vom 5. März 2024 (StraV, GS 27-29c).
 [^2]: Erlasstitel in der Fassung vom 7. März 2023.
 [^3]: Ingress in der Fassung vom 18. Juni 2008.
 [^4]: SRSZ 400.100.
@@ -717,7 +712,7 @@ gen, Renaturieren von Bächen usw.); Anlagen in und an Bächen/Flüssen; Unterir
 [^7]: Abs. 1 bis 3 in der Fassung vom 18. Juni 2008.
 [^8]: Abs. 1 bis 3 in der Fassung vom 18. Juni 2008.
 [^9]: Abs. 1 in der Fassung vom 18. Juni 2008.
-[^10]: Fassung vom 18. Juni 2008 (Überschrift sowie Abs. 2 und 3 neu); Abs. 3 in der Fassung vom 7. März 2023.
+[^10]: Fassung vom 18. Juni 2008 (Überschrift sowie Abs. 2 und 3 neu); Abs. 3 in der Fassung vom 7. März 2023; Abs. 2 in der Fassung vom 5. März 2024.
 [^11]: Fassung vom 18. Juni 2008.
 [^12]: Abs. 3 in der Fassung vom 18. Juni 2008.
 [^13]: Abs. 2 in der Fassung vom 18. Juni 2008.
@@ -783,6 +778,6 @@ gen, Renaturieren von Bächen usw.); Anlagen in und an Bächen/Flüssen; Unterir
 [^73]: GS 16-161.
 [^74]: GS 17-72, 788, 18-124, 256.
 [^75]: Fassung vom 18. Juni 2008 (bisheriger § 49 wird zu § 51).
-[^76]: Änderungen vom 3. Juli 2001 sind am 1. Juli 2001 (Abl 2001 1197), vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54), vom 23. September 2003 am 3. Oktober 2003 (Abl 2003 1538), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2194, vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323), vom 31. August 2010 am 1. Januar 2011 (Abl 2010 2034), vom 21. Dezember 2011 am 1. Januar 2012 (Abl 2011 2739), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 23. Juni 2020 am 1. Juli 2020 (Abl 2020 1606), vom 1. Juni 2021 am 1. Juli 2021 (Abl 2021 1586) und vom 7. März 2023 am 1. April 2023 (Abl 2023 599) in Kraft getreten.
+[^76]: Änderungen vom 3. Juli 2001 sind am 1. Juli 2001 (Abl 2001 1197), vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54), vom 23. September 2003 am 3. Oktober 2003 (Abl 2003 1538), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2194, vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323), vom 31. August 2010 am 1. Januar 2011 (Abl 2010 2034), vom 21. Dezember 2011 am 1. Januar 2012 (Abl 2011 2739), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 23. Juni 2020 am 1. Juli 2020 (Abl 2020 1606), vom 1. Juni 2021 am 1. Juli 2021 (Abl 2021 1586), vom 7. März 2023 am 1. April 2023 (Abl 2023 599) und vom 5. März 2024 am 1. April 2024 (Abl 2024 680) in Kraft getreten.
 [^77]: Fassung vom 3. Juni 2020.
 [^78]: Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
