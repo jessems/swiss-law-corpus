@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "853.1"
 title: "Gesetz über die Jagd, den Schutz der wildlebenden Säugetiere und Vögel sowie deren Lebensräume"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/853.1/versions/3476/show_as_json"
+version: "2024-04-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/853.1/versions/3478/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15318"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Jagd, den Schutz der wildlebenden Säugetiere und Vögel sow
 
 (JG)
 
-vom 17.11.1994 (Stand 01.08.2023)
+vom 17.11.1994 (Stand 01.04.2024)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -199,7 +199,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> In einem Revier jagen:\*
 
-- a)\* die Pächterinnen und Pächter des Reviers;
+- a)\* die Mitglieder der Jagdgesellschaft;
 - b)\* angehende Jägerinnen und Jäger;
 - c)\* Jagdgäste.
 
@@ -207,13 +207,13 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Jagdgesellschaft ermöglicht angehenden Jägerinnen und Jägern die Jagdausübung.\*
 
-<sup>2</sup> Angehende Jägerinnen und Jäger stehen unter Aufsicht einer Pächterin oder eines Pächters.\*
+<sup>2</sup> Angehende Jägerinnen und Jäger stehen unter Aufsicht eines Mitglieds der Jagdgesellschaft.\*
 
 ###### Art. 19 c) Jagdgäste
 
 <sup>1</sup> Die Jagdgesellschaft kann Gästen die Jagdausübung erlauben.\*
 
-<sup>2</sup> Gäste stehen unter Aufsicht einer Pächterin oder eines Pächters.\*
+<sup>2</sup> Gäste stehen unter Aufsicht eines Mitglieds der Jagdgesellschaft.\*
 
 <sup>3</sup> Die Jagdgesellschaft kann auf die Aufsicht über Gäste mit Fähigkeitsausweis verzichten.
 
@@ -222,6 +222,10 @@ als Gesetz:[^3]
 <sup>1</sup> Die Jagdgesellschaft tritt im öffentlich-rechtlichen Verhältnis in Form eines Vereins nach Art. 60 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^5] auf.\*
 
 <sup>2</sup> Für Verpflichtungen der Jagdgesellschaft haftet das Vereinsvermögen.\*
+
+###### Art. 20<sup>bis</sup>\* Mitteilungspflicht
+
+<sup>1</sup> Die Jagdgesellschaft teilt der zuständigen Stelle des Kantons Änderungen in ihrer Zusammensetzung mit, insbesondere wenn sie die notwendige Mitgliederzahl betreffen. Die Regierung regelt die mitteilungspflichtigen Angaben durch Verordnung.
 
 ## (3.2.) 2. Hegegemeinschaft
 
@@ -244,7 +248,7 @@ als Gesetz:[^3]
 
 - 1. Aufgaben, Befugnisse und Verhältnis gegenüber Jagdgesellschaften und zuständiger Stelle des Kantons;
 - 2. Finanzhaushalt der Hegegemeinschaft sowie das finanzielle Verhältnis zu den Jagdgesellschaften;
-- 3.\* Massnahmen und Sanktionen bei Nichterfüllung der Pflichten durch Hegegemeinschaft, Jagdgesellschaft und Pächterin oder Pächter.
+- 3.\* Massnahmen und Sanktionen bei Nichterfüllung der Pflichten durch Hegegemeinschaft, Jagdgesellschaft und deren Mitglieder.
 
 <sup>3</sup> Die Regierung kann den Erlass der Verordnung nach Abs. 1 dieser Bestimmung auf die zuständige Stelle des Kantons übertragen.\*
 
@@ -371,7 +375,7 @@ als Gesetz:[^3]
 
 ###### Art. 38<sup>ter</sup>\* Jagdausweis und Jagdpass
 
-<sup>1</sup> Pächterinnen und Pächter, Jagdgäste mit Fähigkeitsausweis sowie angehende Jägerinnen und Jäger lösen einen Jagdausweis. Der Jagdausweis bescheinigt die Jagdberechtigung.
+<sup>1</sup> Mitglieder von Jagdgesellschaften, Jagdgäste mit Fähigkeitsausweis sowie angehende Jägerinnen und Jäger lösen einen Jagdausweis. Der Jagdausweis bescheinigt die Jagdberechtigung.\*
 
 <sup>2</sup> Jagdgäste ohne Fähigkeitsausweis lösen einen Jagdpass. Der Jagdpass begründet die Jagdberechtigung.
 
@@ -584,7 +588,7 @@ als Gesetz:[^3]
 
 ###### Art. 59\* b) private Jagdaufsicht\*
 
-<sup>1</sup> Die Jagdgesellschaft kann eine Pächterin oder einen Pächter als Jagdaufsicht bestimmen. Wenn der Vollzug der Aufgaben nach diesem Erlass es erfordert, kann die zuständige Stelle des Kantons die Jagdgesellschaft verpflichten, eine Jagdaufsicht zu bestimmen.\*
+<sup>1</sup> Die Jagdgesellschaft kann ein Mitglied als Jagdaufsicht bestimmen. Wenn der Vollzug der Aufgaben nach diesem Erlass es erfordert, kann die zuständige Stelle des Kantons die Jagdgesellschaft verpflichten, eine Jagdaufsicht zu bestimmen.\*
 
 <sup>2</sup> Die Jagdaufsicht erfüllt die vom zuständigen Departement festgelegten Voraussetzungen.\*
 
@@ -622,7 +626,7 @@ als Gesetz:[^3]
 
 ###### Art. 62<sup>bis</sup>\* Tätigkeiten zu Gunsten von Privaten\*
 
-<sup>1</sup> Für Tätigkeiten der Aufsichtsorgane sowie der Pächterinnen und der Pächter zu Gunsten von Privaten kann eine Gebühr verlangt werden. Gebührenpflichtig sind insbesondere:\*
+<sup>1</sup> Für Tätigkeiten der Aufsichtsorgane sowie der Jagdgesellschaften zu Gunsten von Privaten kann eine Gebühr verlangt werden. Gebührenpflichtig sind insbesondere:\*
 
 - a)\* die Unterstützung Privater bei Selbsthilfemassnahmen gegen jagdbare Tiere und die vom Bundesrat bezeichneten geschützten Tierarten[^16];
 - b) Einsätze bei Verkehrsunfällen mit Wild;
@@ -630,7 +634,7 @@ als Gesetz:[^3]
 
 <sup>2</sup> Gebührenpflichtig sind bei Verkehrsunfällen mit Wild die Fahrzeuglenkerin oder der Fahrzeuglenker, in den übrigen Fällen in erster Linie die Auftraggeberin oder der Auftraggeber, dann die Begünstigte oder der Begünstigte und in letzter Linie die Verursacherin oder der Verursacher.\*
 
-<sup>3</sup> Die Gebühr bestimmt sich nach dem Zeit- und Sachaufwand, bei Pächterinnen und Pächtern zu den Ansätzen, die für die kantonale Wildhut gelten.\*
+<sup>3</sup> Die Gebühr bestimmt sich nach dem Zeit- und Sachaufwand, bei Jagdgesellschaften zu den Ansätzen, die für die kantonale Wildhut gelten.\*
 
 <sup>4</sup> Im Streitfall verfügt die zuständige Stelle des Kantons über Gebührenpflicht und -höhe.\*
 
@@ -836,20 +840,25 @@ nGS 31–50
 | Art. 17 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
 | Art. 17, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
 | Art. 17, Abs. 1, a) | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 17, Abs. 1, a) | geändert | 2023-012 | 15.11.2022 | 01.04.2024 |
 | Art. 17, Abs. 1, b) | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
 | Art. 17, Abs. 1, c) | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
 | Art. 18 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
 | Art. 18, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
 | Art. 18, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 18, Abs. 2 | geändert | 2023-012 | 15.11.2022 | 01.04.2024 |
 | Art. 19, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
 | Art. 19, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 19, Abs. 2 | geändert | 2023-012 | 15.11.2022 | 01.04.2024 |
 | Art. 20 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
 | Art. 20, Abs. 1 | geändert | 2023-012 | 15.11.2022 | 01.08.2023 |
 | Art. 20, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
 | Art. 20, Abs. 2 | geändert | 2023-012 | 15.11.2022 | 01.08.2023 |
+| Art. 20<sup>bis</sup> | eingefügt | 2023-012 | 15.11.2022 | 01.04.2024 |
 | Art. 23 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
 | Art. 23, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
 | Art. 23, Abs. 2, 3. | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 23, Abs. 2, 3. | geändert | 2023-012 | 15.11.2022 | 01.04.2024 |
 | Art. 23, Abs. 3 | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
 | Art. 24 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
 | Gliederungstitel 4. | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
@@ -909,6 +918,7 @@ nGS 31–50
 | Art. 38, Abs. 1, c) | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 38<sup>bis</sup> | eingefügt | 39–123 | 29.06.2004 | *keine Angabe* |
 | Art. 38<sup>ter</sup> | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 38<sup>ter</sup>, Abs. 1 | geändert | 2023-012 | 15.11.2022 | 01.04.2024 |
 | Art. 39 | geändert | 35–9 | 29.11.1998 | *keine Angabe* |
 | Art. 39, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 39, Abs. 1, d) | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
@@ -978,6 +988,7 @@ nGS 31–50
 | Art. 59 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
 | Art. 59 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 59, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 59, Abs. 1 | geändert | 2023-012 | 15.11.2022 | 01.04.2024 |
 | Art. 59, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 59, Abs. 3 | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 60 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
@@ -993,9 +1004,11 @@ nGS 31–50
 | Art. 62<sup>bis</sup> | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
 | Art. 62<sup>bis</sup> | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 62<sup>bis</sup>, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 62<sup>bis</sup>, Abs. 1 | geändert | 2023-012 | 15.11.2022 | 01.04.2024 |
 | Art. 62<sup>bis</sup>, Abs. 1, a) | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 62<sup>bis</sup>, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 62<sup>bis</sup>, Abs. 3 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 62<sup>bis</sup>, Abs. 3 | geändert | 2023-012 | 15.11.2022 | 01.04.2024 |
 | Art. 62<sup>bis</sup>, Abs. 4 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 63 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
 | Art. 63, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
@@ -1290,8 +1303,17 @@ nGS 31–50
 | 15.11.2022 | 01.08.2023 | Art. 14, Abs. 2, c) | geändert | 2023-012 |
 | 15.11.2022 | 01.08.2023 | Art. 14, Abs. 2, d) | eingefügt | 2023-012 |
 | 15.11.2022 | 01.08.2023 | Art. 14, Abs. 3 | geändert | 2023-012 |
+| 15.11.2022 | 01.04.2024 | Art. 17, Abs. 1, a) | geändert | 2023-012 |
+| 15.11.2022 | 01.04.2024 | Art. 18, Abs. 2 | geändert | 2023-012 |
+| 15.11.2022 | 01.04.2024 | Art. 19, Abs. 2 | geändert | 2023-012 |
 | 15.11.2022 | 01.08.2023 | Art. 20, Abs. 1 | geändert | 2023-012 |
 | 15.11.2022 | 01.08.2023 | Art. 20, Abs. 2 | geändert | 2023-012 |
+| 15.11.2022 | 01.04.2024 | Art. 20<sup>bis</sup> | eingefügt | 2023-012 |
+| 15.11.2022 | 01.04.2024 | Art. 23, Abs. 2, 3. | geändert | 2023-012 |
+| 15.11.2022 | 01.04.2024 | Art. 38<sup>ter</sup>, Abs. 1 | geändert | 2023-012 |
+| 15.11.2022 | 01.04.2024 | Art. 59, Abs. 1 | geändert | 2023-012 |
+| 15.11.2022 | 01.04.2024 | Art. 62<sup>bis</sup>, Abs. 1 | geändert | 2023-012 |
+| 15.11.2022 | 01.04.2024 | Art. 62<sup>bis</sup>, Abs. 3 | geändert | 2023-012 |
 | 15.11.2022 | 01.08.2023 | Art. 78 | eingefügt | 2023-012 |
 
 [^1]: ABl 1993, 1928.
