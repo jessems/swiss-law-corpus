@@ -4,8 +4,8 @@ sr: "412.101.221.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/330"
 title: "Ordinanza della SEFRI del 15 aprile 2020 sulla formazione professionale di base Progettista di sistemi di refrigerazione con attestato professionale federale (AFC)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/330/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-330-20210101-it-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/330/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2020-330-20240401-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Progettista di sistemi di refrigerazione <br>con attestato professionale federale (AFC)
 
-del 15 aprile 2020 (Stato 1° gennaio 2021)
+del 15 aprile 2020 (Stato 1° aprile 2024)
 
 | 47807 | Progettista di sistemi di refrigerazione AFC |
 |---|---|
@@ -22,7 +22,7 @@ del 15 aprile 2020 (Stato 1° gennaio 2021)
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
 
 ordina:
 
@@ -104,7 +104,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 <sup>3</sup> Tutti i luoghi di formazione trasmettono alle persone in formazione conoscenze in materia di sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^5] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -133,7 +133,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -158,7 +158,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^5] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -273,7 +273,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 3 | Gestione di progetti di refrigerazione | 20 min. | 10 % |
 | .. |  |  |  |
 
-- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -286,13 +286,14 @@ La procedura di qualificazione con esame finale è superata se:
 - a. per il campo di qualificazione «lavoro pratico» è attribuito almeno il 4; e
 - b. la nota complessiva raggiunge almeno il 4.
 
-<sup>2</sup> La nota complessiva è data dalla media, arrotondata a un decimale, della somma delle note ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata relativa all’insegnamento delle conoscenze professionali; vale la seguente ponderazione:
+<sup>2</sup>
 
-| a. | [tab]lavoro pratico: | [tab]40 per cento; |
-|---|---|---|
-| b. | [tab]conoscenze professionali: | [tab]30 per cento; |
-| c. | [tab]cultura generale: | [tab]20 per cento; |
-| d. | [tab]nota relativa all’insegnamento delle conoscenze professionali: | [tab]10 per cento. |
+La nota complessiva è data dalla media, arrotondata a un decimale, della somma delle note ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata relativa all’insegnamento delle conoscenze professionali; vale la seguente ponderazione:
+
+- a. lavoro pratico: 40 per cento;
+- b. conoscenze professionali: 30 per cento;
+- c. cultura generale: 20 per cento;
+- d. nota relativa all’insegnamento <br> delle conoscenze professionali: 10 per cento.
 
 <sup>3</sup> Per nota relativa all’insegnamento delle conoscenze professionali si intende la media arrotondata al punto o al mezzo punto della somma delle otto note delle pagelle semestrali.
 
@@ -308,12 +309,13 @@ La procedura di qualificazione con esame finale è superata se:
 
 <sup>1</sup> Per i candidati che hanno acquisito le competenze operative necessarie al di fuori di un ciclo di formazione regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza viene meno la nota relativa all’insegnamento delle conoscenze professionali.
 
-<sup>2</sup> In questo caso, per il calcolo della nota complessiva valgono le note sottoelencate con la seguente ponderazione:
+<sup>2</sup>
 
-| a. | [tab]lavoro pratico: | [tab]50 per cento; |
-|---|---|---|
-| b. | [tab]conoscenze professionali: | [tab]30 per cento; |
-| c. | [tab]cultura generale: | [tab]20 per cento. |
+In questo caso, per il calcolo della nota complessiva valgono le note sottoelencate con la seguente ponderazione:
+
+- a. lavoro pratico: 50 per cento;
+- b. conoscenze professionali: 30 per cento;
+- c. cultura generale: 20 per cento.
 
 # Sezione 9: Attestazioni e titolo
 
@@ -369,7 +371,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 4 novembre 2011[^7] sulla formazione professionale di base Progettista di sistemi di refrigerazione con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 4 novembre 2011[^9] sulla formazione professionale di base Progettista di sistemi di refrigerazione con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -385,8 +387,10 @@ La presente ordinanza entra in vigore il 1° gennaio 2021.
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: Il piano del 15 apr. 2020 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z.
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
+[^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: [RU 2011 6113, 2012 3631, 2017 7331 n. I 124 e II 124]
+[^7]: Il piano del 15 apr. 2020 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^8]: RS 412.101.241
+[^9]: [RU 2011 6113, 2012 3631, 2017 7331 n. I 124 e II 124]
