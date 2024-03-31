@@ -4,8 +4,8 @@ sr: "412.101.220.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/867"
 title: "Verordnung des SBFI vom 3. November 2008 über die berufliche Grundbildung Automatikerin/Automatiker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/867/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2008-867-20180101-de-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/867/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2008-867-20240401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Automatikerin/Automatiker <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 3. November 2008 (Stand am 1. Januar 2018)
+vom 3. November 2008 (Stand am 1. April 2024)
 
 | 47416 | Automatikerin EFZ/Automatiker EFZ Automaticienne CFC/Automaticien CFC Operatrice in automazione AFC/ Operatore in automazione AFC |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
-verordnet:[^4]
+verordnet:[^5]
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -30,7 +30,7 @@ verordnet:[^4]
 
 <sup>1</sup> Die Berufsbezeichnung ist Automatikerin EFZ oder Automatiker EFZ.
 
-<sup>2</sup> Automatikerinnen EFZ und Automatiker EFZ bauen in Zusammenarbeit mit anderen Fachleuten elektrische Steuerungen, Apparate, Maschinen, Anlagen oder Automatisierungssysteme, nehmen diese in Betrieb oder führen Instandstellungsarbeiten aus. Sie projektieren und programmieren Lösungen zu Steuerungs- und Automatisierungsaufgaben. Sie erstellen die entsprechenden Anleitungen und Dokumentationen. Sie führen die Arbeiten unter Berücksichtigung der Energie- und Ressourceneffizienz aus.[^5]
+<sup>2</sup> Automatikerinnen EFZ und Automatiker EFZ bauen in Zusammenarbeit mit anderen Fachleuten elektrische Steuerungen, Apparate, Maschinen, Anlagen oder Automatisierungssysteme, nehmen diese in Betrieb oder führen Instandstellungsarbeiten aus. Sie projektieren und programmieren Lösungen zu Steuerungs- und Automatisierungsaufgaben. Sie erstellen die entsprechenden Anleitungen und Dokumentationen. Sie führen die Arbeiten unter Berücksichtigung der Energie- und Ressourceneffizienz aus.[^6]
 
 Automatikerinnen EFZ und Automatiker EFZ zeichnen sich aus durch wirtschaftliches und ökologisches Denken und Handeln. Ihre Aufträge und Projekte realisieren sie systematisch und selbstständig. Sie sind es auch gewohnt im Team zu arbeiten, sind flexibel und aufgeschlossen gegenüber Neuerungen. Sie beachten die Grundsätze der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes.
 
@@ -38,7 +38,7 @@ Automatikerinnen EFZ und Automatiker EFZ zeichnen sich aus durch wirtschaftliche
 
 <sup>1</sup> Die berufliche Grundbildung dauert 4 Jahre.
 
-<sup>1bis</sup> Inhaberinnen und Inhaber des eidgenössischen Fähigkeitszeugnisses als Automatikmonteurin oder Automatikmonteur wird das erste Jahr der beruflichen Grundbildung angerechnet.[^6]
+<sup>1bis</sup> Inhaberinnen und Inhaber des eidgenössischen Fähigkeitszeugnisses als Automatikmonteurin oder Automatikmonteur wird das erste Jahr der beruflichen Grundbildung angerechnet.[^7]
 
 <sup>2</sup> Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der zuständigen Berufsfachschule.
 
@@ -59,7 +59,7 @@ Die Basisausbildung umfasst folgende Handlungskompetenzen:
 - b.1 Werkstücke manuell fertigen, montieren und prüfen;
 - b.2 Verbindungsprogrammierte, speicherprogrammierte oder elektropneumatische Steuerungen fertigen, prüfen und in Betrieb nehmen;
 - b.3 Elektrische Bauelemente und Baugruppen messen und prüfen;
-- b.4 Automationssysteme programmieren und anpassen.[^7]
+- b.4 Automationssysteme programmieren und anpassen.[^8]
 
 <sup>2</sup> Der Aufbau sämtlicher Handlungskompetenzen der Basisausbildung ist für alle Lernenden verbindlich und muss bis spätestens Ende des zweiten Bildungsjahres abgeschlossen sein.
 
@@ -77,14 +77,14 @@ Die Schwerpunktausbildung umfasst folgende Handlungskompetenzen:
 - s.6 Elektrische Wicklungen fertigen und prüfen;
 - s.7 Elektrische Maschinen prüfen, instand stellen und in Betrieb nehmen;
 - s.8 Maschinen oder Anlagen verdrahten und in Betrieb nehmen;
-- s.9 Gebäudeautomationssysteme projektieren, programmieren und in Betrieb nehmen;[^8]
+- s.9 Gebäudeautomationssysteme projektieren, programmieren und in Betrieb nehmen;[^9]
 - s.10 Produktion mikrotechnischer Produkte überwachen;
 - s.11 Speicherprogrammierbare Steuerungen projektieren, programmieren und in Betrieb nehmen;
 - s.12 Störungen in Maschinen oder Anlagen lokalisieren und beheben;
 - s.13 Betriebseinrichtungen warten;
 - s.14 Ausbildungssequenzen planen, durchführen und auswerten;
-- s.15 Gebäudesicherheitssysteme projektieren, programmieren und in Betrieb nehmen;[^9]
-- s.16 Elektrische Steuerungen planen und deren Fertigungsunterlagen erstellen.[^10]
+- s.15 Gebäudesicherheitssysteme projektieren, programmieren und in Betrieb nehmen;[^10]
+- s.16 Elektrische Steuerungen planen und deren Fertigungsunterlagen erstellen.[^11]
 
 <sup>5</sup> In der Schwerpunktausbildung baut jede lernende Person mindestens zwei Handlungskompetenzen auf.
 
@@ -96,7 +96,7 @@ Die Schwerpunktausbildung umfasst folgende Handlungskompetenzen:
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 6[^11]
+###### Art. 6[^12]
 
 <sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
@@ -104,7 +104,7 @@ Die Schwerpunktausbildung umfasst folgende Handlungskompetenzen:
 
 <sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^13] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -128,7 +128,7 @@ Die Schwerpunktausbildung umfasst folgende Handlungskompetenzen:
 
 # 5. Abschnitt: Bildungsplan und Allgemeinbildung
 
-###### Art. 9 Bildungsplan[^12]
+###### Art. 9 Bildungsplan[^14]
 
 <sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von den verantwortlichen Organisationen der Arbeitswelt erlassen und vom SBFI genehmigt wird.
 
@@ -142,11 +142,11 @@ Der Bildungsplan hat folgenden Inhalt:
 - d. er beinhaltet die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung und ihre Organisation;
 - e. er bezieht die Handlungskompetenzen konsistent auf das Qualifikationsverfahren und beschreibt dessen System.
 
-<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^13]
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^15]
 
 ###### Art. 10 Allgemeinbildung
 
-Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^14] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^16] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
 
@@ -159,7 +159,7 @@ Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben 
 - c. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Automatikerin EFZ/des Automatikers EFZ und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
 - d. einschlägiger Abschluss auf der Tertiärstufe und mindestens 2 Jahre berufliche Praxis im Lehrgebiet.
 
-###### Art. 12[^15] Höchstzahl der Lernenden
+###### Art. 12[^17] Höchstzahl der Lernenden
 
 <sup>1</sup> Betriebe, welche eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
@@ -177,9 +177,9 @@ Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben 
 
 <sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
 
-<sup>2–3</sup> …[^16]
+<sup>2–3</sup> …[^18]
 
-###### Art. 13a[^17] Bildungsbericht
+###### Art. 13a[^19] Bildungsbericht
 
 <sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
@@ -227,7 +227,7 @@ In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie fol
 
 - a. Praktische Arbeit als individuelle praktische Arbeit (IPA) im Umfang von 36–120 Stunden oder als vorgegebene praktische Arbeit (VPA) im Umfang von 12–16 Stunden. Die zuständige kantonale Behörde entscheidet über die Prüfungsform. Die Prüfung umfasst eine Handlungskompetenz der Schwerpunktausbildung. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation, die Unterlagen der überbetrieblichen Kurse und die Fachliteratur dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse im Umfang von 4–5 Stunden. Die lernende Person wird schriftlich geprüft.
-- c. Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^18] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^20] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 ###### Art. 18 Bestehen, Notenberechnung, Notengewichtung
 
@@ -250,7 +250,7 @@ Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Note der 
 - d. Allgemeinbildung: 20 %;
 - e. Erfahrungsnote: 15 %.
 
-<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der acht Semesterzeugnisnoten des berufskundlichen Unterrichts.[^19]
+<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der acht Semesterzeugnisnoten des berufskundlichen Unterrichts.[^21]
 
 ###### Art. 19 Wiederholungen
 
@@ -277,7 +277,7 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 
 <sup>1</sup> Wer das Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
 
-<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Automatikerin EFZ» oder «Automatiker EFZ» zu führen.[^20]
+<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Automatikerin EFZ» oder «Automatiker EFZ» zu führen.[^22]
 
 <sup>3</sup>
 
@@ -288,7 +288,7 @@ Im Notenausweis werden aufgeführt:
 
 # 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität für die Grundbildungen der Maschinen-, Elektro- und Metallindustrie
 
-###### Art. 22[^21]
+###### Art. 22[^23]
 
 <sup>1</sup>
 
@@ -301,7 +301,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für die Grun
 
 <sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^22]. Sie konstituiert sich selbst.
+<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^24]. Sie konstituiert sich selbst.
 
 <sup>4</sup>
 
@@ -321,8 +321,8 @@ Die Kommission hat insbesondere folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 21. August 1997[^23] über die Ausbildung und die Lehrabschlussprüfung für Automatiker/Automatikerin;
-- b. der Lehrplan vom 21. August 1997[^24] für den beruflichen Unterricht für Automatiker/Automatikerin.
+- a. das Reglement vom 21. August 1997[^25] über die Ausbildung und die Lehrabschlussprüfung für Automatiker/Automatikerin;
+- b. der Lehrplan vom 21. August 1997[^26] für den beruflichen Unterricht für Automatiker/Automatikerin.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 22. Dezember 1997 über die Einführungskurse für Lehrlinge der Berufe Automatiker/Automatikerin, Elektroniker/Elektronikerin, Konstrukteur/Konstrukteurin, Polymechaniker/Polymechanikerin wird widerrufen.
 
@@ -332,7 +332,7 @@ Die Genehmigungen werden widerrufen für:
 
 - a. den Bildungsplan vom 8. November 2008 für Automatikerin EFZ oder Automatiker EFZ;
 - b. das Qualifikationsprofil vom 4. August 2011 für Automatikerin EFZ oder Automatiker EFZ;
-- c. die Bestehensregeln vom 4. August 2011 für Automatikerin EFZ oder Automatiker EFZ.[^25]
+- c. die Bestehensregeln vom 4. August 2011 für Automatikerin EFZ oder Automatiker EFZ.[^27]
 
 ###### Art. 24 Übergangsbestimmungen
 
@@ -340,7 +340,7 @@ Die Genehmigungen werden widerrufen für:
 
 <sup>2</sup> Wer die Lehrabschlussprüfung für Automatikerin/Automatiker bis zum 31. Dezember 2014 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
 
-###### Art. 24a[^26] Übergangsbestimmungen für die Änderung vom 9. November 2015
+###### Art. 24a[^28] Übergangsbestimmungen für die Änderung vom 9. November 2015
 
 <sup>1</sup> Die Änderung vom 9. November 2015 gilt für alle Lernenden, die ihre Bildung als Automatikerin EFZ oder Automatiker EFZ nach dem 1. Januar 2016 begonnen haben.
 
@@ -356,27 +356,29 @@ Die Genehmigungen werden widerrufen für:
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: Fassung gemäss Ziff. I 63 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^5]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
-[^6]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
-[^7]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: Fassung gemäss Ziff. I 63 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^7]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
 [^8]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
-[^9]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
+[^9]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
 [^10]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
-[^11]: Fassung gemäss Ziff. II 63 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^12]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
-[^13]: Fassung gemäss Ziff. III 22 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^14]: SR 412.101.241
-[^15]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
-[^16]: Aufgehoben am 9. November 2015, mit Wirkung seit 1. Januar 2016
-[^17]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
-[^18]: SR 412.101.241
-[^19]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
-[^20]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^11]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
+[^12]: Fassung gemäss Ziff. II 63 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^13]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^14]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^15]: Fassung gemäss Ziff. III 22 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^16]: SR 412.101.241
+[^17]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^18]: Aufgehoben am 9. November 2015, mit Wirkung seit 1. Januar 2016
+[^19]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
+[^20]: SR 412.101.241
 [^21]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
-[^22]: SR 172.31
-[^23]: BBl 1997 IV 972
-[^24]: BBl 1997 IV 972
-[^25]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
-[^26]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
+[^22]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^23]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^24]: SR 172.31
+[^25]: BBl 1997 IV 972
+[^26]: BBl 1997 IV 972
+[^27]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
+[^28]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
