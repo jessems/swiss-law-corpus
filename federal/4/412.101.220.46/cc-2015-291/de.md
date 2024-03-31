@@ -4,8 +4,8 @@ sr: "412.101.220.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/291"
 title: "Verordnung des SBFI vom 27. April 2015 über die berufliche Grundbildung Elektroplanerin/Elektroplaner mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/291/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2015-291-20180101-de-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/291/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2015-291-20240401-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Elektroplanerin/Elektroplaner mit <br>eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 27. April 2015 (Stand am 1. Januar 2018)
+vom 27. April 2015 (Stand am 1. April 2024)
 
 | 64505 | Elektroplanerin EFZ/Elektroplaner EFZ Planificatrice-électricienne CFC/Planificateur-électricien CFC Pianificatrice elettricista AFC/Pianificatore elettricista AFC |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
-verordnet:[^4]
+verordnet:[^5]
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -93,7 +93,7 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 7[^5]
+###### Art. 7[^6]
 
 <sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
@@ -101,7 +101,7 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 <sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^7] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -115,7 +115,7 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 <sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt mindestens 32 und höchstens 34 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
 
-<sup>4</sup> Die Lernenden absolvieren im Verlaufe der ersten 7 Semester ein Praktikum im Umfang von 6 Monaten. Das Praktikum dient der Aneignung von handwerklichen Fähigkeiten und der Vermittlung von praktischen Kenntnissen über eingesetzte Materialien und Normen. Der Anteil Installationsarbeiten wird in einem Betrieb mit Ausbildungsbewilligung und mit einer allgemeinen Installationsbewilligung gemäss der Verordnung vom 7. November 2001[^6] über elektrische Niederspannungsinstallationen (NIV) absolviert. Ein Besuch von organisierten Praxiskursen wird zeitlich doppelt an das Praktikum angerechnet.
+<sup>4</sup> Die Lernenden absolvieren im Verlaufe der ersten 7 Semester ein Praktikum im Umfang von 6 Monaten. Das Praktikum dient der Aneignung von handwerklichen Fähigkeiten und der Vermittlung von praktischen Kenntnissen über eingesetzte Materialien und Normen. Der Anteil Installationsarbeiten wird in einem Betrieb mit Ausbildungsbewilligung und mit einer allgemeinen Installationsbewilligung gemäss der Verordnung vom 7. November 2001[^8] über elektrische Niederspannungsinstallationen (NIV) absolviert. Ein Besuch von organisierten Praxiskursen wird zeitlich doppelt an das Praktikum angerechnet.
 
 ###### Art. 9 Unterrichtssprache
 
@@ -140,17 +140,17 @@ Der Bildungsplan hat folgenden Inhalt:
 - c. Er bezeichnet die Trägerschaft der überbetrieblichen Kurse und legt deren Organisation und Aufteilung über die Dauer der beruflichen Grundbildung fest;
 - d. Er bezieht die Handlungskompetenzen konsistent auf das Qualifikationsverfahren und beschreibt dessen System.
 
-<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^7]
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^9]
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
 ###### Art. 12 Fachliche Mindestanforderungen an Berufsbildnerinnen <br>und Berufsbildner
 
-<sup>1</sup> Lernende dürfen in Betrieben ausgebildet werden, die Gewähr bieten, dass die Bestimmungen der Verordnung vom 7. November 2001[^9] über elektrische Niederspannungsinstallationen (NIV) über die grundlegenden Anforderungen an die Sicherheit und zur Vermeidung von Störungen erfüllt werden. Dies setzt von der technischen Leiterin oder vom technischen Leiter einen einschlägigen Abschluss der höheren Berufsbildung oder einem einschlägigen Hochschulabschluss und mindestens 3 Jahre Projektierungspraxis voraus.
+<sup>1</sup> Lernende dürfen in Betrieben ausgebildet werden, die Gewähr bieten, dass die Bestimmungen der Verordnung vom 7. November 2001[^11] über elektrische Niederspannungsinstallationen (NIV) über die grundlegenden Anforderungen an die Sicherheit und zur Vermeidung von Störungen erfüllt werden. Dies setzt von der technischen Leiterin oder vom technischen Leiter einen einschlägigen Abschluss der höheren Berufsbildung oder einem einschlägigen Hochschulabschluss und mindestens 3 Jahre Projektierungspraxis voraus.
 
 <sup>2</sup>
 
@@ -227,7 +227,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 20 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation darf als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 4½ Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1½ Stunden.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^12] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -271,7 +271,7 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 
 <sup>3</sup> Wird die Abschlussprüfung ohne erneuten Besuch des Unterrichts in den Berufs-kenntnissen wiederholt, so wird die bisherige Note beibehalten. Wird der Unterricht in den Berufskenntnissen während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
-<sup>3</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+<sup>4</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
 ###### Art. 23 Spezialfall
 
@@ -333,7 +333,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 26 Aufhebung anderer Erlasse
 
-<sup>1</sup> Die Verordnung des SBFI vom 20. Dezember 2006<sup>[^11]</sup> über die berufliche Grundbildung Elektroplanerin/Elektroplaner mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+<sup>1</sup> Die Verordnung des SBFI vom 20. Dezember 2006<sup>[^13]</sup> über die berufliche Grundbildung Elektroplanerin/Elektroplaner mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 <sup>2</sup> Die Genehmigung des Bildungsplans Elektroplanerin/Elektroplaner vom 20. Dezember 2006 wird widerrufen.
 
@@ -351,12 +351,14 @@ Sie hat insbesondere folgende Aufgaben:
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: Fassung gemäss Ziff. I 33 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^5]: Fassung gemäss Ziff. II 33 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^6]: SR 734.27
-[^7]: Fassung gemäss Ziff. III 11 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^8]: SR 412.101.241
-[^9]: SR 734.27
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: Fassung gemäss Ziff. I 33 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: Fassung gemäss Ziff. II 33 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^8]: SR 734.27
+[^9]: Fassung gemäss Ziff. III 11 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^10]: SR 412.101.241
-[^11]: AS 2007 609
+[^11]: SR 734.27
+[^12]: SR 412.101.241
+[^13]: AS 2007 609
